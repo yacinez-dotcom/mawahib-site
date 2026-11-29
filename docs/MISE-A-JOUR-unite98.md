@@ -1,0 +1,50 @@
+# Paquet de mise à jour du dépôt — état de l'unité 98 (2026-11-29)
+
+Ce dossier est le site complet. Il part du dépôt GitHub tel qu'il est sur `main` (commit `6394c6f`, unité 71), avec en plus tout ce qui a pu être reconstitué depuis.
+
+## Fichiers mis à jour ou ajoutés
+
+Données :
+- `data/plan.js` v1.91 (dépôt : v1.64)
+- `data/manifeste.js` v1.43 (dépôt : v1.33)
+- `data/glossaire-p2.js` v1.84 (dépôt : v1.75). Reconstitué : v1.75 du dépôt, plus les 104 termes des unités 72 à 81 recopiés de la v1.84 du Projet.
+- `data/glossaire-p3.js` v1.15 (nouveau)
+- `data/lecons/sal/sal-01-p5.js` v5.4, `sal-01-p6.js` v6.3, `sal-01-p7.js` v7.0 (nouveaux). La v5.4 coupe une citation de 13a après le terme « اللَّيْلُ الشَّرْعِيُّ ». `controle_site.py` le signalait comme terme coupé. Le sens ne change pas.
+
+Documents :
+- `docs/verifications/sal-01-unite90.md` à `sal-01-unite98.md`
+- ce fichier
+
+## Ce qui manque encore (à ajouter avant de publier)
+
+**Sept fichiers de leçons**, absents du dépôt, du Projet et de cette copie de travail :
+
+| Fichier | Unités | Dernière version | Où le retrouver |
+|---|---|---|---|
+| `data/lecons/tah/tah-01-p35.js` | 72–73 | — | `unites72-75.patch` |
+| `data/lecons/tah/tah-01-p36.js` | 74–75 | — | `unites72-75.patch` |
+| `data/lecons/tah/tah-01-p37.js` | 76–78 | v23.2 | `unite76.patch` à `unite78.patch` |
+| `data/lecons/sal/sal-01-p1.js` | 80–81 | v1.1 | `unite80.patch`, `unite81.patch` |
+| `data/lecons/sal/sal-01-p2.js` | 82–83 | v2.1 | `unite82-fichiers.zip` ou `unite83-fichiers.zip` |
+| `data/lecons/sal/sal-01-p3.js` | 84–87 | v3.3 | `unite87-fichiers.zip` ou suivant |
+| `data/lecons/sal/sal-01-p4.js` | 87–90 | v4.3 | `unite90-fichiers.zip` (ou `unite89-fichiers.zip` : v4.2, sans la synthèse) |
+
+Le manifeste les déclare déjà. Tant qu'ils manquent, le site s'ouvre, mais le socle affiche sept erreurs « Fichier de données introuvable » et les fiches de ces parties n'apparaissent pas. Contrôle fait sur ce paquet : 572 fiches et 1 288 termes chargés, sans doublon ; les 47 fiches de sal-01-02 s'affichent, aucun terme coupé, aucun quiz en échec, aucune erreur JS.
+
+**Documents des unités 72 à 89**, qui sont dans le Projet Claude mais pas ici :
+- `docs/verifications/tah-01-unite72.md` à `-unite78.md` et `sal-01-unite79.md` à `-unite89.md` ;
+- `docs/sources/sal-01-segments.md` ;
+- `docs/reprise-A-LIRE-unite76.md`.
+
+Ils sont aussi dans les correctifs et les zips de ces unités.
+
+`docs/changelog-2.md`, `docs/sources/anomalies-textes-2.md` et `docs/reprise.md` sont restés à l'unité 71. Les lignes de journal et les sections d'anomalies des unités 72 à 98 sont dans les rapports, à reporter.
+
+## Mise à jour du dépôt
+
+1. Copier ce dossier sur le dépôt local, en remplaçant les fichiers existants.
+2. Ajouter les sept fichiers de leçons, en prenant **la dernière version de chacun** (tableau ci-dessus).
+3. Ouvrir `index.html` : le panneau d'erreurs du socle ne doit plus rien signaler.
+4. `git add -A && git commit -m "Unités 72 à 98" && git push`.
+
+Ne pas appliquer en plus les correctifs `unite90.patch` à `unite98.patch` : leur contenu est déjà dans ce paquet.

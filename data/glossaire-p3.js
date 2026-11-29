@@ -1,0 +1,215 @@
+/* Données — Glossaire, partie 3 — v1.15
+   Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
+   Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
+   v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
+          10 termes de l’unité 82 (sal-01-01-07 à -11b).
+   v1.1 : 4 termes de l’unité 83 (sal-01-01-12 à -15b) ; « شَكّ » et « الظُّهْرَانِ », déjà dans glossaire.js, restent dans les fiches seulement.
+   v1.2 : 13 termes de l’unité 84 (sal-01-01-16 à -18b) ; « الْوَقْتُ الضَّرُورِيُّ », « عُذْر », « رِدَّة », « اِحْتِلَام », « إِنْبَات »,
+          « إِغْمَاء », « حَيْض » et « نِفَاس », déjà dans glossaire.js ou glossaire-p2.js, restent dans les fiches seulement.
+   v1.3 : 7 termes de l’unité 85 (sal-01-01-18c à -20) ; « مُوَسْوِس », « الْمُشْتَرِكَتَانِ », « المَاءُ المُضَاف » et « فَائِتَة », déjà définis,
+          restent dans les fiches seulement.
+   v1.4 : 12 termes de l’unité 86 (sal-01-01-21a à -22) ; « تَمْيِيز » et « نَفْل », déjà dans glossaire-p2.js, restent dans les fiches seulement.
+   v1.5 : 6 termes de l’unité 87 (sal-01-01-23a à -24) ; « الْفَجْرُ الصَّادِقُ » (glossaire-p2.js) et « مُحْرِم » (glossaire.js, autre sens), déjà définis,
+          restent dans les fiches seulement.
+   v1.6 : 13 termes de l’unité 88 (sal-01-01-25 à -28b) ; « مَقْبَرَة » et « تَعَبُّد » (glossaire-p2.js), déjà définis, restent dans les fiches seulement.
+   v1.7 : 8 termes de l’unité 89 (sal-01-01-29a à -29c) ; « حَدّ » (glossaire.js) et « فَيْء » (glossaire-p2.js, autre sens), déjà définis, restent dans les fiches seulement.
+   v1.8 : 9 termes de l’unité 91 (sal-01-02-01 à -08) ; « فَرْضُ الْكِفَايَةِ », « فَائِتَة », « الْوَقْتُ الضَّرُورِيُّ », « مُؤَذِّن »,
+          « تَنْكِيس », « الشَّهَادَتَان », « صَلَاةُ الْجُمُعَةِ » (glossaire-p2.js), « سُنَّة », « نَوَافِل » et « لَوْ » (glossaire.js),
+          déjà définis, restent dans les fiches seulement.
+   v1.9 : 5 termes de l’unité 92 (sal-01-02-09 à -12) ; « بِنَاء » (glossaire.js) et « اِسْتِئْنَاف » (glossaire-p2.js), déjà définis,
+          restent dans les fiches seulement.
+   v1.10 : 6 termes de l’unité 93 (sal-01-02-13a à -13c).
+   v1.11 : 6 termes de l’unité 94 (sal-01-02-14 à -17b) ; « رِدَّة » et « عَدَالَة » (glossaire-p2.js), déjà définis, restent dans
+          les fiches seulement ; « خُنْثَى » ajouté sous sa forme simple (glossaire-p2.js n’a que « خُنْثَى مُشْكِل »).
+   v1.12 : 16 termes de l’unité 95 (sal-01-02-18 à -22) ; « جُنُب », « إِقَامَة » (glossaire.js), « لَحْن » et « قِبْلَة » (glossaire-p2.js),
+          déjà définis, restent dans les fiches seulement.
+   v1.13 : 14 termes de l’unité 96 (sal-01-02-23a à -23f) ; « حَيْعَلَة », « تَكْبِير » et « تَرْجِيع » (glossaire-p3.js), déjà définis,
+          restent dans les fiches seulement ; « مَثْنًى » ajouté à côté de « مُثَنًّى » (autre mot).
+   v1.14 : 12 termes de l’unité 97 (sal-01-02-24 à -30) ; « فَذّ », « حِكَايَة » (glossaire-p3.js) et « الْمُخْتَار » (glossaire.js),
+          déjà définis, restent dans les fiches seulement.
+   v1.15 : 23 termes de l’unité 98 (sal-01-02-31a à -34) ; « إِمَامَة », « مَكْتُوبَة », « مَظِنَّة » (glossaire-p2.js), « تَلْبِيَة », « مُقِيم »
+          et « رَاكِب » (glossaire-p3.js), déjà définis, restent dans les fiches seulement.
+*/
+App.data.ajouterTermes([
+  /* Unité 82 — sal-01-01-07 à -11b */
+  { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
+  { ar: "تَصْمِيم", translit: "tasmîm", def: "Résolution ferme, décision arrêtée de faire ou de ne pas faire une chose." },
+  { ar: "فَذّ", translit: "fadhdh", def: "Celui qui prie seul, sans groupe." },
+  { ar: "خَوَارِج", translit: "khawârij", def: "Groupe qui tenait pour interdit de retarder la prière après le tout début de son temps ; prier à cet instant même est « de leur fait »." },
+  { ar: "تَقْدِيمٌ نِسْبِيٌّ", translit: "taqdîmoun nisbiyy", def: "Priorité relative : prier tôt, mais après les surérogatoires recommandées avant la prière." },
+  { ar: "تَقْدِيمٌ حَقِيقِيٌّ", translit: "taqdîmoun haqîqiyy", def: "Priorité absolue : prier dès le début du temps, sans rien avant." },
+  { ar: "رُبْعُ الْقَامَةِ", translit: "roubʿou l-qâma", def: "Un quart de la hauteur de l'objet : ombre qui s'ajoute à l'ombre du déclin ; pour un homme, une coudée." },
+  { ar: "إِبْرَاد", translit: "ibrâd", def: "Retarder le ẓuhr par forte chaleur pour prier quand la chaleur tombe (« entrer dans le temps de la fraîcheur »)." },
+  { ar: "أَرْبَاض", translit: "arbâd", def: "Faubourgs : quartiers autour d'une ville, au-delà de ses remparts." },
+  { ar: "حُرُس", translit: "hourous", def: "Les murābiṭūn : gens des postes de garde, dispersés par leur fonction ; on dit aussi haras, forme la plus connue selon al-Dasūqī." },
+  /* Unité 83 — sal-01-01-12 à -15b */
+  { ar: "أَرْبَابُ الضَّرُورَاتِ", translit: "arbâbou d-darourât", def: "Ceux qui ont une excuse (règles, sommeil, enfance…) : eux seuls peuvent retarder la prière jusqu'au temps de nécessité sans péché." },
+  { ar: "طُمَأْنِينَة", translit: "touma'nîna", def: "Le calme : rester un instant immobile dans l'inclinaison, la prosternation et les redressements ; on en compte la durée dans la rakʿa qui fait atteindre le temps." },
+  { ar: "اِقْتِدَاء", translit: "iqtidâ'", def: "Suivre un imām dans la prière." },
+  { ar: "الْمُشْتَرِكَتَانِ", translit: "al-mouchtarikatân", def: "Les deux prières qui partagent un temps : le ẓuhr et le ʿaṣr, le maghrib et le ʿishāʾ." },
+  /* Unité 84 — sal-01-01-16 à -18b */
+  { ar: "إِثْم", translit: "ithm", def: "Péché : ce qui expose à la sanction de Dieu ; ici, retarder la prière sans excuse jusqu'au temps de nécessité." },
+  { ar: "مُضَيِّع", translit: "moudayyiʿ", def: "Celui qui laisse perdre sa prière en la retardant sans excuse (Ibn Rushd)." },
+  { ar: "غَيّ", translit: "ghayy", def: "Mot du verset de Maryam (59) : selon Ibn Rushd, un puits au fond de l'Enfer ; on l'explique aussi par la perte ou le mal." },
+  { ar: "كُفْرٌ أَصْلِيٌّ", translit: "koufroun asliyy", def: "Mécréance d'origine : celle de qui n'a jamais été musulman, par opposition à l'apostasie." },
+  { ar: "الْإِسْلَامُ يَجُبُّ مَا قَبْلَهُ", translit: "al-islâmou yajoubbou mâ qablahou", def: "« L'islam efface ce qui le précède » : le converti n'est pas tenu pour pécheur de ce qu'il a fait ou laissé avant." },
+  { ar: "خِطَابُ الْكُفَّارِ بِفُرُوعِ الشَّرِيعَةِ", translit: "khitâbou l-kouffâr bi-fouroûʿi ch-charîʿa", def: "Question de savoir si les non-musulmans sont tenus, dès avant leur conversion, aux règles pratiques de la Loi (prière, jeûne…)." },
+  { ar: "صِبًا", translit: "siban", def: "Enfance, état de qui n'a pas atteint la puberté ; on dit aussi ṣabâ', avec fatḥa et voyelle longue (d'après al-Ṣiḥāḥ, cité par al-Ḥaṭṭāb)." },
+  { ar: "جُنُون", translit: "jounoûn", def: "Démence : perte de la raison ; celui qui en est atteint n'est pas tenu aux obligations tant qu'elle dure." },
+  { ar: "نُعَاس", translit: "nouʿâs", def: "Somnolence : sommeil léger qui gagne celui qui prie ; « نَاعِس » : celui qui somnole." },
+  { ar: "قِيَامُ اللَّيْلِ", translit: "qiyâmou l-layl", def: "La veille de nuit en prière surérogatoire." },
+  { ar: "اِسْتِغْرَاقُ الْوَقْتِ", translit: "istighrâqou l-waqt", def: "Fait que le sommeil (ou l'excuse) dure tout le temps de la prière, jusqu'à sa sortie." },
+  { ar: "غَفْلَة", translit: "ghafla", def: "Inattention, oubli : ici, ne pas se rappeler qu'on doit une prière (al-Dasūqī : « أَيْ نِسْيَانٌ »)." },
+  { ar: "سُكْر", translit: "soukr", def: "Ivresse ; illicite, elle n'excuse pas le retard de la prière ; non illicite, elle est assimilée à la démence." },
+  /* Unité 85 — sal-01-01-18c à -20 */
+  { ar: "تَقْدِيرُ الطُّهْرِ", translit: "taqdîrou t-touhr", def: "Compter le temps de la purification (ablutions, ghousl ou tayammoum) avant celui de la rakʿa, pour savoir si la prière est due." },
+  { ar: "الْعُذْرُ الْمُسْقِطُ", translit: "al-ʿoudhrou l-mousqit", def: "L'excuse qui fait tomber la prière : règles, lochies, évanouissement, démence ; non le sommeil ni l'oubli." },
+  { ar: "غَيْرُ مَدْخُولٍ عَلَيْهِ", translit: "ghayrou madkhoûlin ʿalayh", def: "Non voulu d'avance : un acte qui n'était pas prévu au départ (ici, la surérogatoire née de la prière commencée) ; il échappe à la réprobation." },
+  { ar: "يَسِيرُ الْفَوَائِتِ", translit: "yasîrou l-fawâ'it", def: "Le petit nombre de prières manquées, qu'on doit faire avant la prière du moment." },
+  { ar: "الْحَاضِرَة", translit: "al-hâdira", def: "La prière du moment, dont le temps est en cours (par opposition à la prière manquée)." },
+  { ar: "الْمُدْرَك", translit: "al-moudrak", def: "La prière « atteinte » : celle qu'on aurait encore dû si l'excuse avait cessé à ce moment ; c'est elle que l'excuse survenue fait tomber." },
+  { ar: "يُعَامَلُ بِنَقِيضِ مَقْصُودِهِ", translit: "youʿâmalou bi-naqîdi maqsoûdihi", def: "« Il est traité à l'inverse de ce qu'il visait » : règle invoquée contre qui use d'un moyen licite pour échapper à une obligation." },
+  /* Unité 86 — sal-01-01-21a à -22 */
+  { ar: "صَبِيّ", translit: "sabiyy", def: "Enfant qui n'a pas atteint la puberté ; ici, garçon ou fille (al-Dardīr : « ذَكَرٌ أَوْ أُنْثَى »)." },
+  { ar: "إِثْغَار", translit: "ithghâr", def: "Perte des dents de lait ; le verbe أَثْغَرَ se dit aussi de leur pousse. Mālik y fixe l'ordre de prier ; pour al-Ḥaṭṭāb, c'est l'âge de sept ans." },
+  { ar: "تَأْدِيب", translit: "ta'dîb", def: "Correction éducative : reprendre l'enfant, d'abord par la parole, puis, s'il le faut, par un coup léger." },
+  { ar: "ضَرْبٌ مُبَرِّحٌ", translit: "darboun moubarrih", def: "Coup violent, qui casse un os ou abîme un membre (al-Dasūqī) ; on ne frappe jamais ainsi l'enfant pour la prière." },
+  { ar: "التَّفْرِقَةُ فِي الْمَضَاجِعِ", translit: "at-tafriqatou fî l-madâjiʿ", def: "Séparer les enfants pour dormir ; pour al-Dardīr, qu'aucun ne dorme près d'un autre sans vêtement ; pour al-Lakhmī, chacun sur sa couche." },
+  { ar: "وَلِيّ", translit: "waliyy", def: "Tuteur : le père, ou celui qui a la charge de l'enfant ; c'est lui qui ordonne la prière." },
+  { ar: "تَكْلِيف", translit: "taklîf", def: "Charge légale : selon la définition rappelée par al-Ḥaṭṭāb, l'obligation de faire ce qui coûte un effort ; l'enfant n'y est pas soumis pour l'obligatoire et l'interdit." },
+  { ar: "الْأَمْرُ بِالْأَمْرِ", translit: "al-amrou bi-l-amr", def: "« L'ordre d'ordonner » : la Loi ordonne au tuteur d'ordonner la prière ; selon l'avis retenu par al-Dasūqī, cet ordre vise aussi l'enfant." },
+  { ar: "النَّفْلُ الْمُطْلَقُ", translit: "an-naflou l-moutlaq", def: "Surérogatoire libre : prière qu'on fait sans qu'elle soit liée à un moment ou à une cause ; c'est d'elle que parle ici al-Ḥaṭṭāb." },
+  { ar: "حَاجِبُ الشَّمْسِ", translit: "hâjibou ch-chams", def: "Le bord du disque solaire ; l'interdiction commence quand il paraît à l'horizon et dure jusqu'à ce que le soleil soit tout entier levé." },
+  { ar: "وَقْتُ نَهْيٍ", translit: "waqtou nahy", def: "Temps de défense : moment où la prière surérogatoire est interdite ou déconseillée." },
+  { ar: "خُطْبَة", translit: "khoutba", def: "Sermon ; celui du vendredi précède la prière du vendredi, et pendant ce temps la surérogatoire est interdite." },
+  /* Unité 87 — sal-01-01-23a à -24 */
+  { ar: "قِيدُ رُمْحٍ", translit: "qîdou roumh", def: "La hauteur d'une lance au-dessus de l'horizon ; selon al-Dardīr, une lance arabe de douze empans moyens." },
+  { ar: "لَفٌّ وَنَشْرٌ مُرَتَّبٌ", translit: "laffoun wa nachroun mourattab", def: "Construction en parallèle : deux termes cités ensemble, puis deux compléments qui s'y rapportent dans le même ordre." },
+  { ar: "وِرْد", translit: "wird", def: "Part habituelle de prière (ou de lecture) que l'on fait la nuit ; on l'appelle aussi « ḥizb »." },
+  { ar: "سُجُودُ التِّلَاوَةِ", translit: "soujoûdou t-tilâwa", def: "Prosternation de lecture : celle que l'on fait en lisant ou en entendant un verset de prosternation du Coran." },
+  { ar: "خُسُوفُ الْقَمَرِ", translit: "khousoûfou l-qamar", def: "Éclipse de lune ; on discute si sa prière se fait après l'aube." },
+  { ar: "اِنْعِقَاد", translit: "inʿiqâd", def: "Le fait qu'un acte d'adoration ait commencé valablement ; l'ordre d'interrompre suppose que la prière a commencé." },
+  /* Unité 88 — sal-01-01-25 à -28b */
+  { ar: "مَرْبِض", translit: "marbid", def: "Endroit où les vaches ou les moutons se couchent (al-Dardīr : « بِمَحَلِّ رُبُوضِ أَيْ بُرُوكِ ») ; on y prie sans tapis." },
+  { ar: "مَرَاح", translit: "marâh", def: "Autre nom de l'endroit où les moutons se couchent pour la sieste et la nuit (al-Dasūqī)." },
+  { ar: "دَارِسَة", translit: "dârisa", def: "Effacé, en ruine : se dit d'un cimetière ou d'une église abandonnés dont les traces ont disparu." },
+  { ar: "تَرْجِيحُ الْأَصْلِ عَلَى الْغَالِبِ", translit: "tarjîhou l-asli ʿalâ l-ghâlib", def: "Faire passer le principe (ici, la pureté du sol) avant ce qui arrive le plus souvent (l'impureté) ; règle suivie par Mālik dans ces lieux." },
+  { ar: "مَزْبَلَة", translit: "mazbala", def: "Dépôt d'ordures et de fumier (« مَوْضِعُ طَرْحِ الزِّبْلِ »)." },
+  { ar: "مَحَجَّة", translit: "mahajja", def: "Le milieu du chemin, la voie principale (al-Dardīr : « جَادَّةُ الطَّرِيقِ أَيْ وَسَطُهَا »)." },
+  { ar: "مَجْزَرَة", translit: "majzara", def: "Abattoir : l'endroit prévu pour égorger les bêtes." },
+  { ar: "كَنِيسَة", translit: "kanîsa", def: "Église ; pour al-Dardīr, tout lieu de culte non musulman (al-Dasūqī : église, synagogue, temple du feu)." },
+  { ar: "تِمْثَال", translit: "timthâl", def: "Image ou statue d'un être animé ; l'une des causes données à la réprobation de prier dans une église." },
+  { ar: "بَطْنُ الْوَادِي", translit: "batnou l-wâdî", def: "Le fond d'une vallée ; adh-Dhakhīra y déconseille la prière, l'appelant refuge des démons ; Ibn ʿAbd al-Barr ne retient pas cette raison." },
+  { ar: "فَائِدَة", translit: "fâ'ida", def: "« Remarque utile » : note où l'auteur ajoute une information au commentaire du matn." },
+  { ar: "مَعْطِن", translit: "maʿtin", def: "Lieu où les chameaux se couchent près de l'eau, entre deux abreuvements (pluriel : مَعَاطِن) ; à l'origine, la poitrine." },
+  { ar: "نَهَل", translit: "nahal", def: "Le premier abreuvement des chameaux ; le second se dit عَلَل (ʿalal)." },
+  /* Unité 89 — sal-01-01-29a à -29c */
+  { ar: "كَسَل", translit: "kasal", def: "Paresse : délaisser la prière sans la nier, par négligence." },
+  { ar: "مُكْرَه", translit: "moukrah", def: "Celui qui agit sous la contrainte ; on discute si sa prière ou sa purification faites sous la menace sont valables." },
+  { ar: "فَاضِل", translit: "fâdil", def: "Homme de mérite, connu pour sa science ou sa piété ; il s'abstient de prier sur certains morts pour détourner les autres de leurs fautes." },
+  { ar: "طَمْسُ الْقَبْرِ", translit: "tamsou l-qabr", def: "Effacer une tombe, la rendre invisible ; on ne le fait pas pour celui qui a subi la peine (al-Dasūqī : déconseillé)." },
+  { ar: "تَسْنِيم", translit: "tasnîm", def: "Bomber la tombe en dos d'âne pour la marquer, comme celles des musulmans." },
+  { ar: "جَاحِد", translit: "jâhid", def: "Celui qui nie : ici, celui qui nie que la prière, ou l'un de ses piliers, soit obligatoire." },
+  { ar: "اِسْتِتَابَة", translit: "istitâba", def: "Invitation au repentir faite à l'apostat avant la peine ; pour al-Dardīr, pendant trois jours." },
+  { ar: "مَعْلُومٌ مِنَ الدِّينِ بِالضَّرُورَةِ", translit: "maʿloûmoun mina d-dîni bi-d-daroûra", def: "Ce que tout musulman sait appartenir à la religion (comme les cinq prières) ; le nier est une apostasie." },
+  /* Unité 91 — sal-01-02-01 à -08 */
+  { ar: "أَذَان", translit: "adhân", def: "Appel à la prière : l'annonce de l'entrée du temps de la prière, par des formules prescrites." },
+  { ar: "مِصْر", translit: "misr", def: "Ville, agglomération : lieu habité où l'adhān est une obligation collective." },
+  { ar: "شِعَار", translit: "chiʿâr", def: "Signe distinctif, marque publique (ici, de l'islam)." },
+  { ar: "شَاذّ", translit: "châdhdh", def: "Isolé : avis qui s'écarte de ce que tient l'école." },
+  { ar: "مُثَنًّى", translit: "mouthannan", def: "Dit deux fois : chaque formule de l'adhān est répétée une fois." },
+  { ar: "جُمْلَة", translit: "joumla", def: "Formule : chacune des phrases de l'adhān ou de la iqāma (pluriel جُمَل)." },
+  { ar: "إِيتَار", translit: "îtâr", def: "Fait de dire une formule une seule fois (verbe أَوْتَرَ) ; contraire de « dire deux fois »." },
+  { ar: "تَرْجِيع", translit: "tarjîʿ", def: "Reprise : redire les deux attestations de l'adhān, d'une voix plus haute, après les avoir dites une première fois." },
+  { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." },
+  /* Unité 92 — sal-01-02-09 à -12 */
+  { ar: "جَزْم", translit: "jazm", def: "Ici : arrêt sur la dernière lettre d'une formule, sans voyelle finale." },
+  { ar: "إِعْرَاب", translit: "iʿrâb", def: "Prononciation des voyelles finales qui marquent la fonction des mots ; « مُعْرَبَة » : dite avec ces voyelles." },
+  { ar: "تَلْبِيَة", translit: "talbiya", def: "Formule « labbayka Llâhoumma labbayk » que le pèlerin répète ; même règle que l'adhān pour le salut." },
+  { ar: "تَشْمِيتُ الْعَاطِسِ", translit: "tachmîtou l-ʿâtis", def: "Dire « yarhamouka Llâh » (que Dieu te fasse miséricorde) à celui qui éternue et loue Dieu." },
+  { ar: "تَحَقُّق", translit: "tahaqqouq", def: "Fait d'être sûr d'une chose ; ici, de l'entrée du temps." },
+  /* Unité 93 — sal-01-02-13a à -13c */
+  { ar: "اللَّيْلُ الشَّرْعِيُّ", translit: "al-laylou ch-charʿiyy", def: "La nuit au sens de la Loi : du coucher du soleil à l'aube vraie." },
+  { ar: "تَثْوِيب", translit: "tathwîb", def: "Appel répété : ici, ce que le muezzin redit entre l'adhān et la iqāma pour rappeler la prière ; aussi, la formule « as-salâtou khayroun mina n-nawm »." },
+  { ar: "تَسْحِير", translit: "tas-hîr", def: "Fait de réveiller les gens pour le repas de l'aube (sahoûr) pendant le Ramaḍān." },
+  { ar: "مُحْدَث", translit: "mouhdath", def: "Chose nouvelle, introduite après l'époque des anciens." },
+  { ar: "بِدْعَةٌ حَسَنَةٌ", translit: "bidʿatoun hasana", def: "« Bonne innovation » : pratique nouvelle que certains savants jugent bonne." },
+  { ar: "غِيلَان", translit: "ghîlân", def: "Selon an-Nawawī, cité par al-Ḥaṭṭāb : une sorte de djinns et de démons qui prennent diverses formes." },
+  /* Unité 94 — sal-01-02-14 à -17b */
+  { ar: "سَكْرَانُ طَافِحٌ", translit: "sakrânoun tâfih", def: "Homme complètement ivre, qui a perdu toute raison." },
+  { ar: "مُمَيِّز", translit: "moumayyiz", def: "Enfant doué de discernement, qui comprend ce qu'on lui dit et sait répondre." },
+  { ar: "ذُكُورَة", translit: "dhoukoûra", def: "Le fait d'être de sexe masculin, condition de validité de l'adhān." },
+  { ar: "خُنْثَى", translit: "khounthâ", def: "Hermaphrodite, dont le sexe n'est pas établi." },
+  { ar: "حُرِّيَّة", translit: "hourriyya", def: "Liberté : le fait de ne pas être esclave ; elle n'est pas exigée du muezzin." },
+  { ar: "بُلُوغ", translit: "bouloûgh", def: "Puberté : l'âge où l'on devient responsable des obligations." },
+  /* Unité 95 — sal-01-02-18 à -22 */
+  { ar: "مُتَطَهِّر", translit: "moutatahhir", def: "Celui qui est en état de pureté : sans ḥadath mineur ni majeur." },
+  { ar: "تُبَّان", translit: "toubbân", def: "Caleçon court, qui ne couvre que le haut des cuisses." },
+  { ar: "صَيِّت", translit: "sayyit", def: "Qui a la voix forte, qui porte loin." },
+  { ar: "تَطْرِيب", translit: "tatrîb", def: "Chant dans l'adhān : couper et faire trembler la voix (aṭ-Ṭirāz) ; selon Ibn Farḥūn, allonger le bref et raccourcir le long." },
+  { ar: "تَحْزِين", translit: "tahzîn", def: "Voix plaintive, triste, prise dans l'adhān ; même règle que le chant." },
+  { ar: "مُتَرَسِّل", translit: "moutarassil", def: "Qui dit l'adhān posément, sans hâte, sans étirer ni trop allonger les sons." },
+  { ar: "مَنَار", translit: "manâr", def: "Minaret ; dans la langue, le repère qui marque la route. On dit aussi مَنَارَة (manâra)." },
+  { ar: "مِئْذَنَة", translit: "mi'dhana", def: "Autre nom du minaret : le lieu d'où l'on fait l'adhān." },
+  { ar: "مِصْطَبَة", translit: "mistaba", def: "Estrade, banc de pierre peu élevé ; selon al-Dasūqī, il ne suffit pas pour l'adhān en hauteur." },
+  { ar: "قَاعِد", translit: "qâʿid", def: "Assis ; l'adhān du qâʿid est déconseillé, sauf excuse." },
+  { ar: "رَاكِب", translit: "râkib", def: "Celui qui est sur une monture ; son adhān est permis." },
+  { ar: "وَصْفٌ طَرْدِيٌّ", translit: "wasfoun tardiyy", def: "Précision sans effet : un détail du cas qui ne change pas la règle (ici, « en voyage »)." },
+  { ar: "اِلْتِفَات", translit: "iltifât", def: "Tourner la tête ou le visage d'un côté, le corps restant en place." },
+  { ar: "دَوَرَان", translit: "dawarân", def: "Tourner tout le corps sur soi-même ; ici, pour faire entendre l'adhān de tous côtés." },
+  { ar: "مَشْرُوع", translit: "machroûʿ", def: "Légitime, prévu par la Loi ; selon al-Ḥaṭṭāb, le mot peut viser aussi ce qui est seulement permis." },
+  { ar: "حَيْعَلَة", translit: "hayʿala", def: "Les formules « hayya ʿalâ s-salâh » et « hayya ʿalâ l-falâh » de l'adhān." },
+  /* Unité 96 — sal-01-02-23a à -23f */
+  { ar: "حِكَايَة", translit: "hikâya", def: "Répétition de l'adhān par celui qui l'entend : dire comme le muezzin." },
+  { ar: "حَوْقَلَة", translit: "hawqala", def: "Dire « lâ hawla wa lâ qouwwata illâ bi-Llâh » (pas de force ni de puissance si ce n'est par Dieu)." },
+  { ar: "قَرِينَةٌ صَارِفَةٌ", translit: "qarînatoun sârifa", def: "Indice qui détourne un ordre de l'obligation vers la recommandation." },
+  { ar: "تَهْلِيل", translit: "tahlîl", def: "Dire « lâ ilâha illâ Llâh »." },
+  { ar: "مَثْنًى", translit: "mathnan", def: "Deux par deux : ici, l'auditeur dit chaque attestation deux fois." },
+  { ar: "تَرْبِيع", translit: "tarbîʿ", def: "Dire le premier takbīr de l'adhān quatre fois ; non prévu dans l'école." },
+  { ar: "وَسِيلَة", translit: "wasîla", def: "À l'origine, ce par quoi on accède à une chose ; dans le hadith, un rang du Paradis." },
+  { ar: "الدَّعْوَةُ التَّامَّةُ", translit: "ad-daʿwatou t-tâmma", def: "« L'appel parfait » : l'adhān, appelé parfait parce qu'il est mention de Dieu et appel à L'adorer." },
+  { ar: "الْمَقَامُ الْمَحْمُودُ", translit: "al-maqâmou l-mahmoûd", def: "« La station louée » : la station de l'intercession." },
+  { ar: "رَكْعَة", translit: "rakʿa", def: "Unité de la prière (station debout, inclinaison, deux prosternations) ; au duel رَكْعَتَانِ, deux unités." },
+  { ar: "اِسْتِنَان", translit: "istinân", def: "Faire d'un acte une sunna : le pratiquer comme s'il était prescrit." },
+  { ar: "مُتَنَفِّل", translit: "moutanaffil", def: "Celui qui fait une prière surérogatoire." },
+  { ar: "مُفْتَرِض", translit: "mouftarid", def: "Celui qui fait une prière obligatoire." },
+  { ar: "مُتَأَوَّل", translit: "mouta'awwal", def: "Qui a agi d'après une interprétation : il a compris le texte d'une manière qui l'autorise, selon lui, à faire l'acte." },
+  /* Unité 97 — sal-01-02-24 à -30 */
+  { ar: "فَلَاة", translit: "falâ", def: "Terre déserte, pleine campagne (pluriel فَلَا)." },
+  { ar: "شَعَائِرُ الْإِسْلَامِ", translit: "chaʿâ'irou l-islâm", def: "Les rites visibles de l'islam, qui le font reconnaître (l'adhān en est un)." },
+  { ar: "حَاضِر", translit: "hâdir", def: "Le résident, qui n'est pas en voyage." },
+  { ar: "رُبُط", translit: "roubout", def: "Pluriel de رِبَاط : lieux où l'on séjourne pour la garde des frontières ou la dévotion." },
+  { ar: "أَعْمَى", translit: "aʿmâ", def: "Aveugle ; son adhān est permis." },
+  { ar: "ثِقَة", translit: "thiqa", def: "Personne sûre, digne de confiance, dont on accepte l'information." },
+  { ar: "تَعَدُّد", translit: "taʿaddoud", def: "Pluralité : le fait qu'il y ait plusieurs (muezzins, adhāns)." },
+  { ar: "مَحْرَس", translit: "mahras", def: "Poste de garde, lieu où se tiennent les gardes." },
+  { ar: "تَرَتُّب", translit: "tarattoub", def: "Succession : les muezzins font l'adhān l'un après l'autre." },
+  { ar: "قُرْعَة", translit: "qourʿa", def: "Tirage au sort, pour départager des personnes à égalité (verbe أُقْرِعَ)." },
+  { ar: "مُقِيم", translit: "mouqîm", def: "Celui qui fait la iqāma." },
+  { ar: "تَجَوُّز", translit: "tajawwouz", def: "Emploi d'un mot au sens figuré ou élargi." },
+  /* Unité 98 — sal-01-02-31a à -34 */
+  { ar: "أُجْرَة", translit: "oujra", def: "Salaire, rémunération d'un travail fixée par un contrat de louage." },
+  { ar: "إِجَارَة", translit: "ijâra", def: "Louage de services : contrat par lequel on engage quelqu'un pour un travail contre un salaire." },
+  { ar: "تَبَع", translit: "tabaʿ", def: "Chose accessoire, qui entre dans un contrat à la suite d'une chose principale (comme la prière jointe à l'adhān)." },
+  { ar: "صَفْقَة", translit: "safqa", def: "Contrat, marché conclu ; « صَفْقَةً وَاحِدَةً » : par un seul contrat." },
+  { ar: "حِصَّة", translit: "hissa", def: "Part : la fraction du salaire qui correspond à une partie du travail." },
+  { ar: "قِيَامُ رَمَضَانَ", translit: "qiyâmou ramadân", def: "Les prières surérogatoires de la nuit pendant le mois de Ramadan." },
+  { ar: "جُرْحَة", translit: "jourha", def: "Tache qui atteint l'intégrité d'une personne et la rend inapte à certaines fonctions (témoin, imam)." },
+  { ar: "بَيْتُ الْمَالِ", translit: "baytou l-mâl", def: "Le trésor public de la communauté musulmane." },
+  { ar: "رِزْق", translit: "rizq", def: "Allocation : ce que l'autorité verse sur le trésor public à ceux qui remplissent une fonction (juge, muezzin…)." },
+  { ar: "أَحْبَاس", translit: "ahbâs", def: "Biens de mainmorte (singulier حُبُس) : biens immobilisés dont le revenu est affecté à une œuvre, comme une mosquée ; on dit aussi وَقْف." },
+  { ar: "وَقْف", translit: "waqf", def: "Bien de mainmorte : bien immobilisé dont le revenu est affecté à une destination fixée par le fondateur." },
+  { ar: "إِعَانَة", translit: "iʿâna", def: "Aide : ce qu'on donne pour soutenir quelqu'un dans une fonction, sans que ce soit le prix de son travail." },
+  { ar: "مُرَتَّب", translit: "mouratab", def: "Traitement fixe versé régulièrement pour une fonction (imam, professeur)." },
+  { ar: "مُلَبٍّ", translit: "moulabbî", def: "Celui qui dit la talbiya (« labbayka Allâhoumma labbayk »), au pèlerinage ou à la ʿoumra." },
+  { ar: "إِشَارَة", translit: "ichâra", def: "Signe de la main ou de la tête, qui tient lieu de parole." },
+  { ar: "قَاضِي الْحَاجَةِ", translit: "qâdî l-hâja", def: "Celui qui satisfait un besoin naturel (urine, selles)." },
+  { ar: "شِطْرَنْج", translit: "chitranj", def: "Le jeu d'échecs." },
+  { ar: "شَابَّة", translit: "châbba", def: "Jeune femme." },
+  { ar: "مُتَجَالَّة", translit: "moutajâlla", def: "Femme âgée, qui n'attire plus les regards." },
+  { ar: "أَهْلُ الذِّمَّةِ", translit: "ahlou dh-dhimma", def: "Les non-musulmans (juifs, chrétiens) vivant sous la protection de l'État musulman." },
+  { ar: "نَازِل", translit: "nâzil", def: "Celui qui est descendu de sa monture, à pied." },
+  { ar: "مُعِيد", translit: "mouʿîd", def: "Celui qui refait une prière déjà faite (ici, pour le mérite du groupe)." },
+  { ar: "فَضْلُ الْجَمَاعَةِ", translit: "fadlou l-jamâʿa", def: "Le mérite de la prière faite en groupe, pour lequel on peut refaire en groupe une prière déjà faite seul." }
+/* FIN-GLOSSAIRE */
+]);

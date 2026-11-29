@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 2 — v1.75
+/* Données — Glossaire, partie 2 — v1.84
    Suite de data/glossaire.js (v1.26, inchangé), chargée après lui par data/manifeste.js. Le socle (B0) réunit les termes
    de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.27 : 10 termes de l'unité 23 (tah-01-03-20 à -25), fusionnés depuis docs/travail/unite23-glossaire.js ; partie créée
@@ -51,6 +51,16 @@
    v1.73 : 11 termes de l'unité 69 (tah-01-09-41 à -46).
    v1.74 : 9 termes de l'unité 70 (tah-01-09-47 à -50c).
    v1.75 : 9 termes de l'unité 71 (tah-01-09-51 à -53).
+   v1.76 : 11 termes de l'unité 72 (tah-01-10-01 à -05b).
+   v1.77 : 7 termes de l'unité 73 (tah-01-10-06 à -10).
+   v1.78 : 12 termes de l'unité 74 (tah-01-11-01 à -06a).
+   v1.79 : 15 termes de l'unité 75 (tah-01-11-06b à -12).
+   v1.80 : 17 termes de l'unité 76 (tah-01-11-13 à -18).
+   v1.81 : 8 termes de l'unité 77 (tah-01-11-19 à -25).
+   v1.82 : 3 termes de l'unité 78 (tah-01-11-26 à -30).
+   v1.83 : 16 termes de l'unité 80 (sal-01-01-01a à -03).
+   v1.84 : 15 termes de l'unité 81 (sal-01-01-04a à -06b).
+   (Reconstitué le 2026-11-29 : v1.75 du dépôt + termes des unités 72 à 81 recopiés de la v1.84 du Projet.)
 */
 App.data.ajouterTermes([
   /* Unité 23 — tah-01-03-20 à -25 */
@@ -598,6 +608,117 @@ App.data.ajouterTermes([
   { ar: "مُقَاوَمَة", translit: "mouqâwama", def: "Mise aux enchères d'un bien commun entre ses copropriétaires." },
   { ar: "إِيمَاء", translit: "îmâ'", def: "Geste qui figure un acte qu'on ne peut accomplir (s'incliner vers le sol pour le tayammoum ou la prosternation)." },
   { ar: "مَرْبُوط", translit: "marboût", def: "Personne attachée, ligotée." },
-  { ar: "شَرْطُ أَدَاءٍ", translit: "chartou adâ'", def: "Condition d'accomplissement : exigée pour faire l'acte, sans que l'obligation en dépende." }
+  { ar: "شَرْطُ أَدَاءٍ", translit: "chartou adâ'", def: "Condition d'accomplissement : exigée pour faire l'acte, sans que l'obligation en dépende." },
+  /* Unités 72 et 73 — tah-01-10-01 à -10 */
+  { ar: "جُرْح", translit: "jourh", def: "Blessure, plaie ; avec ḍamma, l'endroit blessé (c'est lui qu'on essuie)." },
+  { ar: "شَجَّة", translit: "chajja", def: "Blessure à la tête." },
+  { ar: "رَمَد", translit: "ramad", def: "Ophtalmie : inflammation douloureuse des yeux." },
+  { ar: "عِصَابَة", translit: "ʿisâba", def: "Bande, bandage noué par-dessus l'attelle pour la tenir (pluriel : عَصَائِب)." },
+  { ar: "مَأْلُوم", translit: "ma'loûm", def: "Endroit douloureux, atteint par le mal (plaie, inflammation)." },
+  { ar: "قِرْطَاس", translit: "qirtâs", def: "Feuille de papier ; ici, papier collé sur la tempe contre le mal de tête." },
+  { ar: "صُدَاع", translit: "soudâʿ", def: "Mal de tête." },
+  { ar: "انْتِشَار", translit: "intichâr", def: "Fait de s'étendre : la bande dépasse l'endroit malade sur la peau saine." },
+  { ar: "جُلّ", translit: "joull", def: "La plus grande partie d'une chose ; selon al-Dardīr, tout ce qui n'est pas la moindre partie, moitié comprise." },
+  { ar: "جَرِيح", translit: "jarîh", def: "La partie blessée du corps (opposée à la partie saine, الصَّحِيح)." },
+  { ar: "تَافِه", translit: "tâfih", def: "Infime, négligeable ; « التَّافِهُ لَا حُكْمَ لَهُ » : ce qui est infime ne compte pas." },
+  { ar: "تَكَلُّف", translit: "takallouf", def: "Fait de s'imposer un effort qui n'est pas exigé : par exemple laver une plaie alors que l'essuyage est permis." },
+  { ar: "أَشْفَار", translit: "achfâr", def: "Bords des paupières ; une plaie à cet endroit ne peut recevoir d'attelle (« أَشْفَارِ الْعَيْنِ »)." },
+  { ar: "وُضُوءٌ نَاقِص", translit: "woudoû'oun nâqis", def: "Ablutions incomplètes : faites en laissant la partie blessée qu'on ne peut toucher." },
+  { ar: "طَهَارَةٌ مَائِيَّة", translit: "tahâratoun mâ'iyya", def: "Purification par l'eau : ablutions ou ghousl (opposée à la purification par la terre, le tayammoum)." },
+  { ar: "أَحْوَط", translit: "ahwat", def: "Le plus prudent : l'avis qui garantit le mieux que l'obligation est remplie." },
+  { ar: "اِسْتِئْنَاف", translit: "isti'nâf", def: "Fait de recommencer un acte depuis le début (opposé à بِنَاء, la reprise là où on s'était arrêté)." },
+  { ar: "بُرْء", translit: "bour'", def: "Guérison (« حِينَ الْبُرْءِ » : au moment de la guérison)." },
+  /* Unité 74 — tah-01-11-01 à -06a */
+  { ar: "صُفْرَة", translit: "soufra", def: "Écoulement jaunâtre ; selon al-Dardīr, une matière semblable au pus, couverte d'une teinte jaune. Il compte comme règles selon l'avis mashhūr." },
+  { ar: "كُدْرَة", translit: "koudra", def: "Écoulement trouble, ni blanc pur ni noir pur, qui n'a pas la couleur du sang. Il compte comme règles selon l'avis mashhūr." },
+  { ar: "تَرِيَّة", translit: "tariyya", def: "Petit écoulement (goutte de sang, eau teintée, jaunâtre) que la femme voit après la purification de ses règles ; les définitions varient." },
+  { ar: "عُذْرَة", translit: "ʿoudhra", def: "Virginité ; le sang de la ʿoudhra est celui de la défloration, qui n'est pas des règles." },
+  { ar: "عِدَّة", translit: "ʿidda", def: "Délai de viduité : période que la femme divorcée ou veuve attend avant de pouvoir se remarier." },
+  { ar: "بَرَاءَةُ الرَّحِمِ", translit: "barâ'atou r-rahim", def: "Vacuité de l'utérus : le fait d'être sûr qu'il n'y a pas de grossesse ; c'est le but de la ʿidda." },
+  { ar: "طُهْر", translit: "touhr", def: "Pureté : période sans règles entre deux règles ; sa durée minimale est de quinze jours." },
+  { ar: "آيِسَة", translit: "âyisa", def: "Femme ménopausée, qui ne peut plus concevoir ; le seuil est discuté (cinquante, soixante ou soixante-dix ans)." },
+  { ar: "دُفْعَة", translit: "doufʿa", def: "Jet, écoulement bref ; avec fatḥa (دَفْعَة, dafʿa) : une fois. Un seul jet de sang compte comme règles." },
+  { ar: "حَيْضَة", translit: "hayda", def: "Une période de règles comptée dans la ʿidda et l'istibrâ' ; un seul jet est ḥayḍ, mais pas ḥayḍa." },
+  { ar: "مُبْتَدِئَة", translit: "moubtadi'a", def: "La débutante : femme qui a ses règles pour la première fois." },
+  { ar: "مُعْتَادَة", translit: "mouʿtâda", def: "La femme habituée : celle qui a déjà eu ses règles, ne serait-ce qu'une fois." },
+  { ar: "نِصْفُ شَهْرٍ", translit: "nisfou chahr", def: "Un demi-mois : quinze jours, durée maximale des règles hors grossesse." },
+  { ar: "طَاهِرٌ حَقِيقَةً", translit: "tâhiroun haqîqatan", def: "Pure au sens propre : la femme a tous les statuts de la pureté (prière, jeûne, rapports)." },
+  { ar: "اِحْتِيَاط", translit: "ihtiyât", def: "Précaution : agir de façon à être quitte quelle que soit la réalité." },
+  { ar: "كَرِيّ", translit: "kariyy", def: "Le loueur de montures : ici, celui qui loue sa bête à la pèlerine et qu'on retient pour l'attendre pendant ses règles." },
+  { ar: "حَمْل", translit: "haml", def: "Grossesse." },
+  { ar: "دَمُ عِلَّةٍ وَفَسَادٍ", translit: "damou ʿillatin wa fasâd", def: "Sang de maladie et de dérèglement : sang qui dépasse la durée maximale des règles ; il ne dispense pas de la prière." },
+  { ar: "شُيُوخُ إِفْرِيقِيَّةَ", translit: "chouyoûkh ifrîqiya", def: "Les maîtres malikites de l'Ifrīqiya, au Maghreb oriental." },
+  { ar: "وَحَم", translit: "waham", def: "Envies et malaises du début de grossesse, connus des femmes, qui en sont un indice." },
+  { ar: "مُلَفِّقَة", translit: "moulaffiqa", def: "La femme qui additionne ses jours de sang séparés par des jours sans sang." },
+  { ar: "مُؤْتَنَف", translit: "mou'tanaf", def: "Recommencé, nouveau : des règles nouvelles, comptées à part." },
+  { ar: "مُرَاجَعَة", translit: "mourâjaʿa", def: "Reprise par le mari de l'épouse qu'il a divorcée, pendant le délai de viduité." },
+  { ar: "تَمْيِيز", translit: "tamyîz", def: "Distinction : reconnaître le sang des règles par son odeur, sa couleur, sa consistance ou la douleur." },
+  { ar: "عِدَّةُ الْمُرْتَابَةِ", translit: "ʿiddatou l-mourtâba", def: "Délai de viduité de la femme dans le doute sur ses règles : une année, selon al-Dasūqī." },
+  { ar: "تَصْحِيف", translit: "tashîf", def: "Faute de copie : un mot altéré par le copiste." },
+  { ar: "نَقَاء", translit: "naqâ'", def: "Netteté : jours où la femme ne voit pas de sang." },
+  /* Unité 76 — tah-01-11-13 à -18 */
+  { ar: "جُفُوف", translit: "joufoûf", def: "Sécheresse : signe de la fin des règles ; le linge introduit dans le sexe ressort sans sang, sans jaunâtre ni trouble." },
+  { ar: "قَصَّة", translit: "qassa", def: "Liquide blanc qui sort à la fin des règles et en marque la fin ; son nom vient de la chaux (al-qass)." },
+  { ar: "أَبْلَغ", translit: "ablagh", def: "Plus probant : se dit du signe de pureté qui laisse le moins de doute." },
+  { ar: "اِنْتِظَار", translit: "intizâr", def: "Attente : ici, attendre le signe de pureté habituel avant de se laver." },
+  { ar: "عَلَامَة", translit: "ʿalâma", def: "Signe : ici, ce qui montre que les règles sont finies (sécheresse ou qassa)." },
+  { ar: "تَفَقُّد", translit: "tafaqqoud", def: "Vérification attentive : ici, regarder si les règles ont pris fin." },
+  { ar: "وُجُوبٌ مُوَسَّعٌ", translit: "woujoûboun mouwassaʿ", def: "Obligation large : on peut l'accomplir à tout moment du temps prévu, jusqu'à ce qu'il n'en reste que le nécessaire." },
+  { ar: "الْعِشَاءَانِ", translit: "al-ʿichâ'ân", def: "Les deux prières du soir : le maghrib et le ʿishāʾ." },
+  { ar: "اِسْتِثْفَار", translit: "istithfâr", def: "Mettre une garniture de tissu bien serrée pour retenir le sang." },
+  { ar: "طَلَاق", translit: "talâq", def: "Divorce prononcé par le mari." },
+  { ar: "رَجْعَة", translit: "rajʿa", def: "Reprise de l'épouse divorcée par le mari pendant la ʿidda d'un divorce révocable." },
+  { ar: "أَمْرٌ جَدِيدٌ", translit: "amroun jadîd", def: "« Ordre nouveau » : le rattrapage est dû par un nouvel ordre de la Loi, non par la première obligation, qui était tombée." },
+  { ar: "أَقْرَاء", translit: "aqrâ'", def: "Pluriel de qur' : chez les malikites, les périodes de pureté par lesquelles la femme divorcée compte sa ʿidda." },
+  { ar: "مُعَلَّقَة", translit: "mouʿallaqa", def: "Femme « suspendue » : ni en ʿidda, ni avec un mari, ni libre de se remarier." },
+  { ar: "كِتَابِيَّة", translit: "kitâbiyya", def: "Femme juive ou chrétienne (des « gens du Livre »)." },
+  { ar: "خِطَابُ الْوَضْعِ", translit: "khitâbou l-wadʿ", def: "Ordre de la Loi qui fait d'une chose une condition, une cause ou un obstacle, sans en faire un culte (ici, le ghousl comme condition du rapport)." },
+  { ar: "مَجْنُونَة", translit: "majnoûna", def: "Femme démente, privée de raison." },
+  /* Unité 77 — tah-01-11-19 à -25 */
+  { ar: "رُكْبَة", translit: "roukba", def: "Genou." },
+  { ar: "اِسْتِمْتَاع", translit: "istimtâʿ", def: "Jouissance : tout plaisir que le mari prend avec sa femme, rapport ou caresse." },
+  { ar: "اِسْتِمْنَاء", translit: "istimnâ'", def: "Fait de provoquer l'émission du sperme autrement que par le rapport." },
+  { ar: "أَعْكَان", translit: "aʿkân", def: "Plis du ventre (pluriel de عُكْنَة)." },
+  { ar: "ظَاهِرًا", translit: "zâhiran", def: "Par cœur : lire le Coran de mémoire, sans le muṣḥaf." },
+  { ar: "مُكْث", translit: "moukth", def: "Séjour : le fait de rester dans un lieu, opposé au simple passage." },
+  { ar: "عَابِرُ سَبِيلٍ", translit: "ʿâbirou sabîl", def: "Celui qui ne fait que passer (ici, à travers la mosquée)." },
+  { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+  /* Unité 78 — tah-01-11-26 à -30 */
+  { ar: "وِلَادَة", translit: "wilâda", def: "Accouchement, naissance de l'enfant." },
+  { ar: "تَوْأَمَانِ", translit: "taw'amân", def: "Jumeaux : deux enfants d'une même grossesse, nés à moins de six mois d'écart." },
+  { ar: "طُهْرٌ تَامٌّ", translit: "touhroun tâmm", def: "Pureté complète : quinze jours sans sang ; le sang qui vient après est des règles nouvelles." },
+  /* Unité 80 — sal-01-01-01a à -03 */
+  { ar: "أَدَاء", translit: "adâ'", def: "Accomplissement : faire la prière dans son temps (choisi ou de nécessité)." },
+  { ar: "قَضَاء", translit: "qadâ'", def: "Rattrapage : faire la prière après la sortie de son temps." },
+  { ar: "وَقْتُ الْفَضِيلَةِ", translit: "waqtou l-fadîla", def: "Temps de mérite : partie du temps choisi où il vaut mieux prier qu'ailleurs dans ce temps." },
+  { ar: "وَقْتُ التَّوْسِعَةِ", translit: "waqtou t-tawsiʿa", def: "Temps d'élargissement : partie du temps choisi où la prière reste permise, avec moins de mérite." },
+  { ar: "زَوَال", translit: "zawâl", def: "Déclin du soleil : le moment où il quitte le milieu du ciel vers l'ouest ; il marque l'entrée du ẓuhr." },
+  { ar: "قَامَة", translit: "qâma", def: "Hauteur d'un homme debout (ou d'un objet dressé) ; chez les juristes, ombre égale à la hauteur de l'objet." },
+  { ar: "ظِلُّ الزَّوَالِ", translit: "zillou z-zawâl", def: "Ombre du déclin : l'ombre qui reste aux objets au moment du déclin ; on ne la compte pas dans la qāma." },
+  { ar: "فَيْء", translit: "fay'", def: "Ombre qui revient après le déclin, du côté de l'est." },
+  { ar: "شَاخِص", translit: "châkhis", def: "Objet dressé (bâton, piquet) dont on observe l'ombre." },
+  { ar: "تَقْلِيد", translit: "taqlîd", def: "Fait de suivre l'information ou l'avis d'autrui sans le vérifier soi-même (ici, le muezzin pour l'entrée du temps)." },
+  { ar: "مُؤَذِّن", translit: "mou'adhdhin", def: "Muezzin : celui qui fait l'appel à la prière." },
+  { ar: "غَيْم", translit: "ghaym", def: "Nuages qui couvrent le ciel et cachent le soleil." },
+  { ar: "أَسْطُرْلَاب", translit: "asturlâb", def: "Astrolabe : instrument qui mesure la hauteur des astres, dont on tire l'heure." },
+  { ar: "تَطْفِيل", translit: "tatfîl", def: "Fait, pour le soleil, de pencher vers le coucher ; c'est alors que le jaunissement s'installe." },
+  { ar: "الْبَرْدَانِ", translit: "al-bardân", def: "« Les deux fraîches » : le ṣubḥ et le ʿaṣr." },
+  { ar: "اِشْتِرَاك", translit: "ichtirâk", def: "Temps commun : durée où deux prières (ẓuhr et ʿaṣr, maghrib et ʿishāʾ) peuvent l'une et l'autre être faites." },
+  /* Unité 81 — sal-01-01-04a à -06b */
+  { ar: "غُرُوب", translit: "ghouroûb", def: "Coucher du soleil ; pour la Loi, la disparition de tout le disque." },
+  { ar: "شُعَاع", translit: "chouʿâʿ", def: "Rayons, lumière du soleil qui reste sur les murs ou dans le ciel ; elle ne compte pas pour le coucher." },
+  { ar: "صَلَاةُ الشَّاهِدِ", translit: "salâtou ch-châhid", def: "Autre nom du maghrib ; on l'explique par une étoile appelée « shāhid » ou par le voyageur qui la prie comme le résident." },
+  { ar: "اِتِّحَاد", translit: "ittihâd", def: "Temps unique : le temps choisi du maghrib ne s'étend pas au-delà de la durée de la prière et de ses conditions." },
+  { ar: "اِمْتِدَاد", translit: "imtidâd", def: "Prolongement : avis selon lequel le temps choisi du maghrib dure jusqu'à la disparition du crépuscule rouge." },
+  { ar: "اِسْتِدَامَة", translit: "istidâma", def: "Fait de faire durer un acte commencé ; ici, prolonger la prière du maghrib déjà commencée." },
+  { ar: "حُمْرَةُ الشَّفَقِ", translit: "houmratou ch-chafaq", def: "La rougeur du crépuscule ; sa disparition marque le début du ʿishāʾ." },
+  { ar: "عَتَمَة", translit: "ʿatama", def: "Obscurité du premier tiers de la nuit ; nom donné au ʿishāʾ par les Bédouins, déconseillé selon Mālik." },
+  { ar: "الْعِشَاءُ الْآخِرَةُ", translit: "al-ʿichâ'ou l-âkhira", def: "« Le dernier ʿishāʾ » : la prière du ʿishāʾ, distinguée du maghrib ; expression permise." },
+  { ar: "الْفَجْرُ الصَّادِقُ", translit: "al-fajrou s-sâdiq", def: "L'aube vraie : la clarté qui s'étale en largeur sur l'horizon ; elle ouvre le temps du ṣubḥ." },
+  { ar: "الْفَجْرُ الْكَاذِبُ", translit: "al-fajrou l-kâdhib", def: "La fausse aube : une lueur qui monte tout droit dans le ciel, puis l'obscurité revient ; elle n'ouvre pas le temps." },
+  { ar: "مُسْتَطِير", translit: "moustatîr", def: "Qui se répand en largeur (avec rā') : se dit de l'aube vraie." },
+  { ar: "مُسْتَطِيل", translit: "moustatîl", def: "Qui s'allonge en hauteur (avec lām) : se dit de la fausse aube." },
+  { ar: "الصَّلَاةُ الْوُسْطَى", translit: "as-salâtou l-woustâ", def: "La « prière médiane » du Coran (2, 238) ; pour Mālik, le ṣubḥ ; « wusṭā » veut dire la meilleure ou celle du milieu." },
+  { ar: "صَلَاةُ الْغَدَاةِ", translit: "salâtou l-ghadâ", def: "Autre nom du ṣubḥ (al-ghadāt : le début du jour) ; an-Nawawī juge qu'il n'est pas déconseillé." }
 /* FIN-GLOSSAIRE */
 ]);

@@ -1,4 +1,4 @@
-/* Données — Plan du cours — v1.64 — squelette kitāb → bāb → faṣl → masʾala.
+/* Données — Plan du cours — v1.91 — squelette kitāb → bāb → faṣl → masʾala.
    Extrait du texte lu (étape 2), jamais écrit de mémoire ; enrichi au fil des unités, jamais réécrit de zéro.
    v1.1 : Module 0 (kitāb « int »), segments du matn de l'introduction de Khalīl lus dans Mawāhib al-Jalīl,
           tome 1, p. 33–36 (unité 1).
@@ -113,7 +113,58 @@
    v1.63 : tah-01-09-48b, -48c, -50b et -50c ajoutés (segments absents du « ص », n° 609, 611, 616, 617) ; titres de 47 à 50 précisés ;
           compte des segments du faṣl tah-01-09 corrigé ; version de l'en-tête remise à jour (unité 70).
    v1.64 : tah-01-09-51b ajouté (segment absent du « ص », n° 620) ; -52 découpé en -52a et -52b (fin du segment absente du « ص »,
-          n° 621) ; titre_ar de -53 corrigé (« مَاءٍ », n° 624) ; titres de 51 à 53 précisés ; faṣl tah-01-09 achevé (unité 71). */
+          n° 621) ; titre_ar de -53 corrigé (« مَاءٍ », n° 624) ; titres de 51 à 53 précisés ; faṣl tah-01-09 achevé (unité 71).
+   v1.65 : tah-01-10-03b et -04b ajoutés (segments absents du « ص », n° 637, 638) ; -05 découpé en -05a et -05b (fin du segment
+          et segment suivant absents du « ص », n° 639) ; titre_ar de -01 corrigé (« ثُمَّ », n° 631) ; titres de 01 à 05 précisés (unité 72).
+   v1.66 : titres et titre_ar de tah-01-10-06 à -10 précisés ; faṣl tah-01-10 achevé (unité 73).
+   v1.67 : faṣl tah-01-11 : 02 découpé en 02a/02b, 05 en 05a/05b (« كَأَقَلِّ الطُّهْرِ », absent du « ص »), 06 en 06a/06b
+          (« مَا لَمْ تُجَاوِزْهُ », absent du « ص ») ; titres de 01 à 06a précisés (unité 74).
+   v1.68 : faṣl tah-01-11 : 09b ajouté (« وَهَلْ مَا قَبْلَ الثَّلَاثَةِ … قَوْلَانِ », absent du « ص ») ; titre_ar de 11 lu « تَمَّ حَيْضٌ »
+          (le « ص » porte « ثُمَّ حَيْضٍ ») ; titres de 07 à 12 précisés (unité 75).
+   v1.69 : faṣl tah-01-11 : 14b (« فَتَنْتَظِرُهَا لِآخِرِ الْمُخْتَارِ ») et 16b (« وَمَنَعَ صِحَّةَ صَلَاةٍ … وَطَلَاقًا ») ajoutés, absents du « ص » ;
+          titre_ar de 17 et 18 à l'accusatif (« وَبَدْءَ », « وَوَطْءَ ») ; titres de 13 à 18 précisés (unité 76).
+   v1.70 : faṣl tah-01-11 : 20 découpé en 20a et 20b (« هُمَا مَسْأَلَتَانِ ») ; titre_ar de 21, 22, 24 et 25 à l'accusatif
+          (« وَرَفْعَ », « وَدُخُولَ », « وَمَسَّ », « قِرَاءَةً ») ; titres de 19 à 25 précisés (unité 77).
+   v1.71 : faṣl tah-01-11 : 28b (« فَإِنْ تَخَلَّلَهُمَا فَنِفَاسَانِ ») et 28c (« وَتَقَطُّعُهُ ») ajoutés, absents du « ص » ; titre_ar de 28
+          ramené aux témoins (sans « وَلَا حَدَّ لِأَقَلِّهِ ») ; titres de 26 à 30 précisés ; faṣl achevé (unité 78).
+   v1.72 : SQUELETTE du Kitāb al-Ṣalāt (kitāb « sal »), partie 1 (unité 79) : Mawāhib, t. 1, p. 377 – t. 2, p. 254
+          (Shamela 569, pages 376–804), lu le 2026-11-28 ; 751 segments « ص (…) » ; un bāb dans le matn (« بَابُ الْوَقْتِ
+          الْمُخْتَارِ »), découpé en 21 sections : l'ouverture du bāb et les 20 « فَصْلٌ » du matn, confirmés par les titres de
+          l'édition (les funérailles, « كِتَابُ الْجَنَائِزِ » dans l'édition, sont un faṣl du matn). Masāʾil extraites pour les
+          fuṣūl 01 à 05 (119 segments, 116 masāʾil : trois segments qui reprennent les mots du précédent lui sont réunis) ;
+          fuṣūl 06 à 21 déclarés, masāʾil à extraire dans les parties suivantes. Liste et empreintes :
+          docs/sources/sal-01-segments.md.
+   v1.73 : sal-01-01-01 découpé en trois sous-fiches (01a : les temps et leurs sortes ; 01b : le temps choisi du ẓuhr ;
+          01c : savoir que le temps est entré) ; titre_ar de sal-01-01-03 raccourci au début du segment (unité 80).
+   v1.74 : sal-01-01-04 découpé en 04a à 04c, -05 en 05a et 05b, -06 en 06a et 06b ; titre_ar de 04a à 06b alignés sur
+          les fiches ; matn de 04 « بَعْدَ شُرُوطِهَا » (le premier « ص » porte « شُرُوطِهِمَا », n° 750) (unité 81).
+   v1.75 : sal-01-01-11b ajouté (« وَفِيهَا نَدْبُ تَأْخِيرِ الْعِشَاءِ قَلِيلًا », absent du « ص », n° 766) ; titre_ar de 07 et 10 complétés ;
+          titres de 07, 09 et 11 précisés ; pages de 07 à 11 précisées (unité 82).
+   v1.76 : sal-01-01-14 découpé en 14a et 14b ; 15b ajouté (« وَالظُّهْرَانِ وَالْعِشَاءَانِ بِفَضْلِ رَكْعَةٍ … », absent du « ص »,
+          n° 776) ; titre_ar de 12 et 13 complétés ; titres de 12 à 15 précisés (unité 83).
+   v1.77 : 16b, 17b et 18b ajoutés (« بِكُفْرٍ وَإِنْ بِرِدَّةٍ », « وَإِغْمَاءٍ وَجُنُونٍ », « وَغَفْلَةٍ كَحَيْضٍ لَا سُكْرٍ », absents du « ص »,
+          n° 783 à 785) ; titre_ar de 17 d'après al-Dardīr (« وَصِبًا », n° 778) ; titres de 16 à 18 précisés (unité 84).
+   v1.78 : 18c, 18d et 18e ajoutés (« وَالْمَعْذُورُ غَيْرُ كَافِرٍ … », « وَإِنْ ظَنَّ إدْرَاكَهُمَا … », « وَإِنْ تَطَهَّرَ فَأَحْدَثَ … »,
+          absents du « ص », n° 786, 788, 790) ; titre_ar de 19 complété (« فَالْقَضَاءُ », n° 792) et de 20 corrigé (« غَيْرُ نَوْمٍ
+          وَنِسْيَانٍ الْمُدْرَكَ », n° 795) ; titres de 19 et 20 précisés (unité 85).
+   v1.79 : sal-01-01-21 découpé en 21a et 21b (étape 3 : deux règles distinctes, l'âge et la manière ; qui est visé et la
+          récompense) (unité 86).
+   v1.80 : sal-01-01-23 découpé en 23a et 23b (les deux temps déconseillés ; les prières exceptées) (unité 87).
+   v1.81 : 26b et 28b ajoutés (« وَمَزْبَلَةٍ وَمَحَجَّةٍ وَمَجْزَرَةٍ … », « وَلَوْ أَمِنَ وَفِي الْإِعَادَةِ قَوْلَانِ », absents du « ص »,
+          n° 825, 826) ; 27 découpé en 27a et 27b (l'église ; la « فَائِدَةٌ » des quatorze lieux) (unité 88).
+   v1.82 : sal-01-01-29 découpé en 29a, 29b et 29c (la peine ; la prière funéraire et la tombe ; la prière manquée et celui
+          qui nie) (unité 89).
+   v1.83 : faṣl sal-01-01 achevé : fiche de synthèse sal-01-01-syn (affichée par B2/B3 sans entrée au plan) (unité 90).
+   v1.84 : titre_ar de sal-01-02-01 (« فَصْلٌ سُنَّ الْأَذَانُ », n° 834) et -05 (« مُثَنًّى », n° 836) alignés sur les fiches (unité 91).
+   v1.85 : sal-01-02-10 : titre et titre_ar alignés sur le matn corrigé (« لِكَسَلَامٍ », n° 841) (unité 92).
+   v1.86 : sal-01-02-13 découpé en 13a, 13b, 13c ; matn complété « اللَّيْلِ الْأَخِيرِ » (n° 848) (unité 93).
+   v1.87 : titres de sal-01-02-14 à -16 alignés sur les fiches ; sal-01-02-17 découpé en 17a et 17b (unité 94).
+   v1.88 : sal-01-02-19 découpé en 19a, 19b et 19c ; titres de 18, 20 à 22 alignés sur les fiches ; matn de 21 complété
+          « قَائِمٌ إلَّا لِعُذْرٍ » (n° 851) (unité 95).
+   v1.89 : sal-01-02-23 découpé en 23a à 23f (unité 96).
+   v1.90 : titres de sal-01-02-24 à -30 alignés sur les fiches ; titre_ar de 25 et 27 corrigés (n° 858, 859) (unité 97).
+   v1.91 : sal-01-02-31 découpé en 31a, 31b, 31c et sal-01-02-32 en 32a, 32b ; titres de 33 et 34 alignés sur les fiches ;
+          titre_ar de 34 corrigé « مُعِيدٍ » (n° 863) (unité 98). */
 App.data.definirPlan({
   kutub: [
     {
@@ -751,61 +802,390 @@ App.data.definirPlan({
                 { id: "tah-01-09-53", titre: "Ni eau ni sol : la prière et son rattrapage tombent", titre_ar: "وَتَسْقُطُ صَلَاةٌ وَقَضَاؤُهَا بِعَدَمِ مَاءٍ وَصَعِيدٍ" } /* p. 360–361 ; « مَاءٍ » (n° 624, v1.64) */
               ]
             },
-            /* tah-01-10 — t. 1, p. 361–364 (Shamela 569, pages 360–363) — 10 segments du matn */
+            /* tah-01-10 — t. 1, p. 361–364 (Shamela 569, pages 360–363) — 13 segments du matn : 10 numérotés et trois absents du « ص » (03b, 04b, 05b) ; achevé à l'unité 73 (v1.66) */
             {
               id: "tah-01-10",
               titre: "Le mash sur l'attelle (jabîra)",
               titre_ar: "مَسْحُ الجَبِيرَةِ",
               masail: [
-                { id: "tah-01-10-01", titre: "Plaie qu'on craint de laver : essuyer l'attelle (jabîra)", titre_ar: "فَصْلُ إنْ خِيفَ غَسْلُ جُرْحٍ كَالتَّيَمُّمِ …" }, /* p. 361 */
-                { id: "tah-01-10-02", titre: "Puis le bandage", titre_ar: "ثُمَّ عِصَابَتَهُ" }, /* p. 362 */
+                { id: "tah-01-10-01", titre: "Plaie qu'on craint de laver : essuyer la plaie, puis l'attelle", titre_ar: "فَصْلٌ إنْ خِيفَ غَسْلُ جُرْحٍ كَالتَّيَمُّمِ مَسَحَ ثُمَّ جَبِيرَتَهُ" }, /* p. 361–362 ; « ثُمَّ » (n° 631, v1.65) */
+                { id: "tah-01-10-02", titre: "Puis la bande qui tient l'attelle", titre_ar: "ثُمَّ عِصَابَتَهُ" }, /* p. 362 */
                 { id: "tah-01-10-03", titre: "Comme pour une saignée", titre_ar: "كَفَصْدٍ" }, /* p. 362 */
-                { id: "tah-01-10-04", titre: "… même pour le ghousl", titre_ar: "وَإِنْ بِغُسْلٍ" }, /* p. 362 */
-                { id: "tah-01-10-05", titre: "… si la plus grande partie du corps est saine", titre_ar: "إنْ صَحَّ جُلُّ جَسَدِهِ" }, /* p. 362 */
-                { id: "tah-01-10-06", titre: "S'il lave : cela suffit", titre_ar: "وَإِنْ غَسَلَ أَجْزَأَهُ" }, /* p. 362 */
-                { id: "tah-01-10-07", titre: "Impossible d'essuyer, sur les membres du tayammoum", titre_ar: "وَإِنْ تَعَذَّرَ مَسُّهَا وَهِيَ بِأَعْضَاءِ تَيَمُّمِهِ …" }, /* p. 363 */
-                { id: "tah-01-10-08", titre: "Sinon : troisième et quatrième avis", titre_ar: "وَإِلَّا فَثَالِثُهَا يَتَيَمَّمُ إنْ كَثُرَ وَرَابِعُهَا …" }, /* p. 363 */
-                { id: "tah-01-10-09", titre: "Attelle retirée ou tombée, même en prière", titre_ar: "وَإِنْ نَزَعَهَا لِدَوَاءٍ، أَوْ سَقَطَتْ وَإِنْ …" }, /* p. 363 */
-                { id: "tah-01-10-10", titre: "Guérison : laver ; essuyer la tête", titre_ar: "وَإِنْ صَحَّ غَسَلَ وَمَسَحَ مُتَوَضِّئٌ رَأْسَهُ" } /* p. 364 */
+                { id: "tah-01-10-03b", titre: "Le fiel sur l'ongle, le papier sur la tempe, le turban", titre_ar: "وَمَرَارَةٍ وَقِرْطَاسِ صُدْغٍ وَعِمَامَةٍ خِيفَ بِنَزْعِهَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 163–164 (n° 637, v1.65) */
+                { id: "tah-01-10-04", titre: "Même pour le ghousl", titre_ar: "وَإِنْ بِغُسْلٍ" }, /* p. 362 */
+                { id: "tah-01-10-04b", titre: "Attelle posée sans purification, bande qui déborde", titre_ar: "أَوْ بِلَا طُهْرٍ وَانْتَشَرَتْ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 164 (n° 638, v1.65) */
+                { id: "tah-01-10-05a", titre: "Condition : la plus grande partie du corps est saine", titre_ar: "إنْ صَحَّ جُلُّ جَسَدِهِ" }, /* p. 362 (v1.65) */
+                { id: "tah-01-10-05b", titre: "Moindre partie saine, lavage nuisible, une main seule : le tayammoum", titre_ar: "أَوْ أَقَلُّهُ وَلَمْ يَضُرَّ غَسْلُهُ وَإِلَّا فَفَرْضُهُ التَّيَمُّمُ …" }, /* fin du segment et segment suivant absents du « ص » ; al-Dardīr, t. 1, p. 164–165 (n° 639, v1.65) */
+                { id: "tah-01-10-06", titre: "S'il lave quand même : cela suffit", titre_ar: "وَإِنْ غَسَلَ أَجْزَأَهُ" }, /* p. 362 ; « أَجْزَأَ » ailleurs (n° 643, v1.66) */
+                { id: "tah-01-10-07", titre: "Plaie qu'on ne peut toucher, sur un membre du tayammoum : la laisser et faire les ablutions", titre_ar: "وَإِنْ تَعَذَّرَ مَسُّهَا وَهِيَ بِأَعْضَاءِ تَيَمُّمِهِ تَرَكَهَا وَتَوَضَّأَ" }, /* p. 363 (v1.66) */
+                { id: "tah-01-10-08", titre: "Plaie qu'on ne peut toucher, hors des membres du tayammoum : quatre avis", titre_ar: "وَإِلَّا فَثَالِثُهَا يَتَيَمَّمُ إنْ كَثُرَ وَرَابِعُهَا يَجْمَعُهُمَا" }, /* p. 363 (v1.66) */
+                { id: "tah-01-10-09", titre: "Attelle retirée ou tombée, même en prière : la remettre et l'essuyer", titre_ar: "وَإِنْ نَزَعَهَا لِدَوَاءٍ، أَوْ سَقَطَتْ وَإِنْ بِصَلَاةٍ قَطَعَ وَرَدَّهَا وَمَسَحَ" }, /* p. 363–364 (v1.66) */
+                { id: "tah-01-10-10", titre: "Guérison : faire l'acte d'origine (laver, ou essuyer la tête)", titre_ar: "وَإِنْ صَحَّ غَسَلَ وَمَسَحَ مُتَوَضِّئٌ رَأْسَهُ" } /* p. 364 ; faṣl achevé (unité 73, v1.66) */
               ]
             },
-            /* tah-01-11 — t. 1, p. 364–376 (Shamela 569, pages 363–375) — 30 segments du matn */
+            /* tah-01-11 — t. 1, p. 364–377 (Shamela 569, pages 363–376) — 30 segments du matn, plus sept absents du « ص » (05b, 06b, 09b, 14b, 16b, 28b, 28c) et un tanbīh (02b) ; 20 découpé en 20a et 20b ; faṣl achevé (unité 78, v1.71) */
             {
               id: "tah-01-11",
               titre: "Les règles et les lochies",
               titre_ar: "الحَيْضُ وَالنِّفَاسُ",
               masail: [
-                { id: "tah-01-11-01", titre: "Définition des règles (hayd)", titre_ar: "فَصْلٌ الْحَيْضُ دَمٌ كَصُفْرَةٍ أَوْ كُدْرَةٍ" }, /* p. 364 */
-                { id: "tah-01-11-02", titre: "Sang sorti de lui-même", titre_ar: "خَرَجَ بِنَفْسِهِ" }, /* p. 365 */
-                { id: "tah-01-11-03", titre: "Du sexe d'une femme en âge de concevoir", titre_ar: "مِنْ قُبُلِ مَنْ تَحْمِلُ عَادَةً" }, /* p. 367 */
-                { id: "tah-01-11-04", titre: "… même d'un seul jet", titre_ar: "وَإِنْ دَفْعَةً" }, /* p. 367 */
-                { id: "tah-01-11-05", titre: "Durée maximale : la débutante", titre_ar: "وَأَكْثَرُهُ لِمُبْتَدِئَةٍ نِصْفُ شَهْرٍ" }, /* p. 367 */
-                { id: "tah-01-11-06", titre: "La femme habituée : trois jours de plus", titre_ar: "وَلِمُعْتَادَةٍ ثَلَاثَةٌ اسْتِظْهَارًا عَلَى أَكْثَرِ عَادَتِهَا" }, /* p. 368 */
-                { id: "tah-01-11-07", titre: "Puis elle est pure", titre_ar: "ثُمَّ هِيَ طَاهِرٌ" }, /* p. 368 */
-                { id: "tah-01-11-08", titre: "La femme enceinte après trois mois", titre_ar: "وَلِحَامِلٍ بَعْدَ ثَلَاثَةِ أَشْهُرٍ النِّصْفُ وَنَحْوُهُ" }, /* p. 369 */
-                { id: "tah-01-11-09", titre: "Six mois ou plus", titre_ar: "وَفِي سِتَّةٍ فَأَكْثَرَ عِشْرُونَ يَوْمًا وَنَحْوُهَا" }, /* p. 369 */
-                { id: "tah-01-11-10", titre: "Sang intermittent : additionner les jours de sang", titre_ar: "وَإِنْ تَقَطَّعَ طُهْرٌ لَفَّقَتْ أَيَّامَ الدَّمِ …" }, /* p. 369 */
-                { id: "tah-01-11-11", titre: "Sang distinct après une pureté", titre_ar: "وَالْمُمَيَّزُ بَعْدَ طُهْرٍ ثُمَّ حَيْضٍ" }, /* p. 370 */
-                { id: "tah-01-11-12", titre: "Pas de jours en plus (al-asahh)", titre_ar: "وَلَا تَسْتَظْهِرُ عَلَى الْأَصَحِّ" }, /* p. 370 */
-                { id: "tah-01-11-13", titre: "Signes de pureté : sécheresse ou qassa", titre_ar: "وَالطُّهْرُ بِجُفُوفٍ، أَوْ قَصَّةٍ" }, /* p. 370 */
-                { id: "tah-01-11-14", titre: "La qassa, plus probante pour l'habituée", titre_ar: "وَهِيَ أَبْلَغُ لِمُعْتَادَتِهَا" }, /* p. 371 */
-                { id: "tah-01-11-15", titre: "La débutante : hésitation", titre_ar: "وَفِي الْمُبْتَدِئَةِ تَرَدُّدٌ" }, /* p. 371 */
-                { id: "tah-01-11-16", titre: "Vérifier sa pureté : au coucher et à l'aube", titre_ar: "وَلَيْسَ عَلَيْهَا نَظَرُ طُهْرِهَا قَبْلَ الْفَجْرِ …" }, /* p. 372 */
-                { id: "tah-01-11-17", titre: "Début de la ʿidda", titre_ar: "وَبَدْءِ عِدَّةٍ" }, /* p. 373 */
-                { id: "tah-01-11-18", titre: "Rapport dans le sexe", titre_ar: "وَوَطْءِ فَرْجٍ" }, /* p. 373 */
-                { id: "tah-01-11-19", titre: "… ou sous le pagne", titre_ar: "أَوْ تَحْتَ إزَارٍ" }, /* p. 373 */
-                { id: "tah-01-11-20", titre: "… même après la pureté et le tayammoum", titre_ar: "وَلَوْ بَعْدَ نَقَاءٍ وَتَيَمُّمٍ" }, /* p. 374 */
-                { id: "tah-01-11-21", titre: "Lever son hadath, même la janâba", titre_ar: "وَرَفْعِ حَدَثِهَا، وَلَوْ جَنَابَةً" }, /* p. 374 */
-                { id: "tah-01-11-22", titre: "Entrer à la mosquée", titre_ar: "وَدُخُولِ مَسْجِدٍ" }, /* p. 374 */
-                { id: "tah-01-11-23", titre: "Ni iʿtikâf ni tawâf", titre_ar: "فَلَا تَعْتَكِفُ، وَلَا تَطُوفُ" }, /* p. 374 */
-                { id: "tah-01-11-24", titre: "Toucher le Coran", titre_ar: "وَمَسُّ مُصْحَفٍ" }, /* p. 374 */
-                { id: "tah-01-11-25", titre: "Pas la lecture", titre_ar: "لَا قِرَاءَةٍ" }, /* p. 375 */
-                { id: "tah-01-11-26", titre: "Les lochies (nifâs)", titre_ar: "وَالنِّفَاسُ دَمٌ خَرَجَ لِلْوِلَادَةِ" }, /* p. 375 */
-                { id: "tah-01-11-27", titre: "… même entre des jumeaux", titre_ar: "وَلَوْ بَيْنَ تَوْأَمَيْنِ" }, /* p. 375 */
-                { id: "tah-01-11-28", titre: "Durée maximale ; pas de minimum", titre_ar: "وَأَكْثَرُهُ سِتُّونَ يَوْمًا، وَلَا حَدَّ لِأَقَلِّهِ" }, /* p. 376 */
-                { id: "tah-01-11-29", titre: "Interdits comme pour les règles", titre_ar: "وَمَنْعُهُ كَالْحَيْضِ" }, /* p. 376 */
-                { id: "tah-01-11-30", titre: "Liquide précédant l'accouchement (hâdî)", titre_ar: "وَوَجَبَ وُضُوءٌ بِهَادٍ وَالْأَظْهَرُ نَفْيُهُ" } /* p. 376 */
+                { id: "tah-01-11-01", titre: "Définition des règles : le sang, et aussi l'écoulement jaunâtre ou trouble", titre_ar: "فَصْلٌ الْحَيْضُ دَمٌ كَصُفْرَةٍ أَوْ كُدْرَةٍ" }, /* p. 364–365 (v1.67) */
+                { id: "tah-01-11-02a", titre: "Sang sorti de lui-même : ce qui est exclu, et le sang provoqué par un remède", titre_ar: "خَرَجَ بِنَفْسِهِ" }, /* p. 365–366 (v1.67) */
+                { id: "tah-01-11-02b", titre: "Remède pour arrêter ou retarder le sang ; jours sans sang entre deux saignements", titre_ar: "خَرَجَ بِنَفْسِهِ — عَكْسُ الْمَسْأَلَةِ" }, /* p. 366–367 ; tanbīh d'al-Ḥaṭṭāb (v1.67) */
+                { id: "tah-01-11-03", titre: "Du sexe d'une femme en âge de concevoir : la fillette et la femme âgée", titre_ar: "مِنْ قُبُلِ مَنْ تَحْمِلُ عَادَةً" }, /* p. 367 (v1.67) */
+                { id: "tah-01-11-04", titre: "Même d'un seul jet : pas de durée minimale", titre_ar: "وَإِنْ دَفْعَةً" }, /* p. 367 (v1.67) */
+                { id: "tah-01-11-05a", titre: "Durée maximale pour la débutante : quinze jours", titre_ar: "وَأَكْثَرُهُ لِمُبْتَدِئَةٍ نِصْفُ شَهْرٍ" }, /* p. 367–368 (v1.67) */
+                { id: "tah-01-11-05b", titre: "Comme la pureté minimale : quinze jours", titre_ar: "كَأَقَلِّ الطُّهْرِ" }, /* absent du « ص » ; al-Dardīr, p. 168–169 (v1.67) */
+                { id: "tah-01-11-06a", titre: "La femme habituée : trois jours de précaution après sa plus longue habitude", titre_ar: "وَلِمُعْتَادَةٍ ثَلَاثَةٌ اسْتِظْهَارًا عَلَى أَكْثَرِ عَادَتِهَا" }, /* p. 368 (v1.67) */
+                { id: "tah-01-11-06b", titre: "Sans dépasser le demi-mois", titre_ar: "مَا لَمْ تُجَاوِزْهُ" }, /* absent du « ص » ; al-Dardīr, p. 169 (v1.67) */
+                { id: "tah-01-11-07", titre: "Puis elle est pure : après les jours de précaution", titre_ar: "ثُمَّ هِيَ طَاهِرٌ" }, /* p. 368–369 (v1.68) */
+                { id: "tah-01-11-08", titre: "La femme enceinte à partir du troisième mois : vingt jours au plus", titre_ar: "وَلِحَامِلٍ بَعْدَ ثَلَاثَةِ أَشْهُرٍ النِّصْفُ وَنَحْوُهُ" }, /* p. 369 (v1.68) */
+                { id: "tah-01-11-09", titre: "Dès le sixième mois de grossesse : vingt jours et ce qui s'en approche", titre_ar: "وَفِي سِتَّةٍ فَأَكْثَرَ عِشْرُونَ يَوْمًا وَنَحْوُهَا" }, /* p. 369 (v1.68) */
+                { id: "tah-01-11-09b", titre: "Avant le troisième mois : comme après, ou comme l'habituée ? Deux avis", titre_ar: "وَهَلْ مَا قَبْلَ الثَّلَاثَةِ كَمَا بَعْدَهَا أَوْ كَالْمُعْتَادَةِ؟ قَوْلَانِ" }, /* absent du « ص » ; al-Dardīr, p. 169–170 (v1.68) */
+                { id: "tah-01-11-10", titre: "Sang intermittent : additionner les jours de sang, se laver à chaque arrêt", titre_ar: "وَإِنْ تَقَطَّعَ طُهْرٌ لَفَّقَتْ أَيَّامَ الدَّمِ فَقَطْ عَلَى تَفْصِيلِهَا" }, /* p. 369–370 (v1.68) */
+                { id: "tah-01-11-11", titre: "Sang distinct après une pureté complète : ce sont des règles", titre_ar: "وَالْمُمَيَّزُ بَعْدَ طُهْرٍ تَمَّ حَيْضٌ" }, /* p. 370 ; « ص » : « ثُمَّ حَيْضٍ » (v1.68) */
+                { id: "tah-01-11-12", titre: "Pas de jours de précaution pour les règles distinguées (al-aṣaḥḥ)", titre_ar: "وَلَا تَسْتَظْهِرُ عَلَى الْأَصَحِّ" }, /* p. 370 (v1.68) */
+                { id: "tah-01-11-13", titre: "Les signes de la fin des règles : la sécheresse ou la qassa", titre_ar: "وَالطُّهْرُ بِجُفُوفٍ، أَوْ قَصَّةٍ" }, /* p. 370–371 (v1.69) */
+                { id: "tah-01-11-14", titre: "La qassa, signe plus sûr que la sécheresse", titre_ar: "وَهِيَ أَبْلَغُ لِمُعْتَادَتِهَا" }, /* p. 371 (v1.69) */
+                { id: "tah-01-11-14b", titre: "Attendre la qassa jusqu'à la fin du temps choisi", titre_ar: "فَتَنْتَظِرُهَا لِآخِرِ الْمُخْتَارِ" }, /* absent du « ص » ; al-Dardīr, p. 171 (v1.69) */
+                { id: "tah-01-11-15", titre: "La débutante : hésitation sur son signe de pureté", titre_ar: "وَفِي الْمُبْتَدِئَةِ تَرَدُّدٌ" }, /* p. 371–372 (v1.69) */
+                { id: "tah-01-11-16", titre: "Vérifier sa pureté : au coucher et aux heures de prière, non avant l'aube", titre_ar: "وَلَيْسَ عَلَيْهَا نَظَرُ طُهْرِهَا قَبْلَ الْفَجْرِ …" }, /* p. 372–373 (v1.69) */
+                { id: "tah-01-11-16b", titre: "Ce que les règles empêchent : la prière, le jeûne, le divorce", titre_ar: "وَمَنَعَ صِحَّةَ صَلَاةٍ وَصَوْمٍ وَوُجُوبَهُمَا وَطَلَاقًا" }, /* absent du « ص » ; al-Dardīr, p. 172 (v1.69) */
+                { id: "tah-01-11-17", titre: "Les règles empêchent le début de la ʿidda", titre_ar: "وَبَدْءَ عِدَّةٍ" }, /* p. 373 ; « ص » : « وَبَدْءِ » (v1.69) */
+                { id: "tah-01-11-18", titre: "Pas de rapport dans le sexe avant la pureté et le ghousl", titre_ar: "وَوَطْءَ فَرْجٍ" }, /* p. 373 ; « ص » : « وَوَطْءِ » (v1.69) */
+                { id: "tah-01-11-19", titre: "Ni sous le pagne : entre le nombril et le genou", titre_ar: "أَوْ تَحْتَ إزَارٍ" }, /* p. 373–374 (v1.70) */
+                { id: "tah-01-11-20a", titre: "Après l'arrêt du sang : pas de rapport avant le ghousl", titre_ar: "وَلَوْ بَعْدَ نَقَاءٍ" }, /* p. 374 ; « هُمَا مَسْأَلَتَانِ » (v1.70) */
+                { id: "tah-01-11-20b", titre: "Le tayammoum ne permet pas le rapport, sauf longue attente", titre_ar: "وَتَيَمُّمٍ" }, /* p. 374 (v1.70) */
+                { id: "tah-01-11-21", titre: "Pendant les règles, aucun ghousl ne lève son état, même la janâba", titre_ar: "وَرَفْعَ حَدَثِهَا، وَلَوْ جَنَابَةً" }, /* p. 374 ; « ص » : « وَرَفْعِ » (v1.70) */
+                { id: "tah-01-11-22", titre: "Ne pas entrer à la mosquée", titre_ar: "وَدُخُولَ مَسْجِدٍ" }, /* p. 374 ; « ص » : « وَدُخُولِ » (v1.70) */
+                { id: "tah-01-11-23", titre: "Ni retraite à la mosquée ni ṭawâf", titre_ar: "فَلَا تَعْتَكِفُ، وَلَا تَطُوفُ" }, /* p. 374 (v1.70) */
+                { id: "tah-01-11-24", titre: "Ne pas toucher le muṣḥaf", titre_ar: "وَمَسَّ مُصْحَفٍ" }, /* p. 374–375 ; « ص » : « وَمَسُّ » (v1.70) */
+                { id: "tah-01-11-25", titre: "La lecture du Coran reste permise pendant le sang", titre_ar: "لَا قِرَاءَةً" }, /* p. 375 ; « ص » : « لَا قِرَاءَةٍ » (v1.70) */
+                { id: "tah-01-11-26", titre: "Le nifās : le sang qui sort à cause de l'accouchement", titre_ar: "وَالنِّفَاسُ دَمٌ خَرَجَ لِلْوِلَادَةِ" }, /* p. 375 (v1.71) */
+                { id: "tah-01-11-27", titre: "Le sang entre deux jumeaux est du nifās", titre_ar: "وَلَوْ بَيْنَ تَوْأَمَيْنِ" }, /* p. 375–376 (v1.71) */
+                { id: "tah-01-11-28", titre: "Le nifās dure soixante jours au plus, sans minimum", titre_ar: "وَأَكْثَرُهُ سِتُّونَ يَوْمًا" }, /* p. 376 ; « ص » : « … وَلَا حَدَّ لِأَقَلِّهِ », absent des témoins (v1.71) */
+                { id: "tah-01-11-28b", titre: "Soixante jours entre les jumeaux : deux nifās", titre_ar: "فَإِنْ تَخَلَّلَهُمَا فَنِفَاسَانِ" }, /* absent du « ص » ; commenté sous 27 ; al-Dardīr, p. 174–175 (v1.71) */
+                { id: "tah-01-11-28c", titre: "Le sang du nifās qui s'interrompt", titre_ar: "وَتَقَطُّعُهُ" }, /* absent du « ص » ; al-Dardīr, p. 175 (v1.71) */
+                { id: "tah-01-11-29", titre: "Le nifās interdit ce qu'interdisent les règles", titre_ar: "وَمَنْعُهُ كَالْحَيْضِ" }, /* p. 376 (v1.71) */
+                { id: "tah-01-11-30", titre: "Le liquide qui précède l'accouchement (al-hādī) et les ablutions", titre_ar: "وَوَجَبَ وُضُوءٌ بِهَادٍ وَالْأَظْهَرُ نَفْيُهُ" } /* p. 376–377 ; fin du faṣl (v1.71) */
               ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sal",
+      titre: "Le livre de la prière",
+      titre_ar: "كِتَابُ الصَّلَاةِ",
+      abwab: [
+        {
+          id: "sal-01",
+          titre: "La prière : temps, adhān, conditions, actes et prières particulières",
+          titre_ar: "بَابُ الْوَقْتِ الْمُخْتَارِ",
+          fusul: [
+            /* sal-01-01 — t. 1, p. 381–420 (Shamela 569, pages 380–419) — 31 segments, 29 masāʾil, plus dix absents du « ص » (11b, 15b, 16b, 17b, 18b, 18c, 18d, 18e, 26b, 28b) ; 01 et 04 en trois sous-fiches (v1.73, v1.74), 05, 06 (v1.74), 14 (v1.76), 21 (v1.79), 23 (v1.80) et 27 (v1.81) en deux, 29 en trois (v1.82) ; achevé à l'unité 90 (v1.83) */
+            {
+              id: "sal-01-01",
+              titre: "Les temps de la prière (ouverture du bāb)",
+              titre_ar: "مَوَاقِيتُ الصَّلَاةِ",
+              masail: [
+                { id: "sal-01-01-01a", titre: "Les temps de la prière : temps choisi, temps de nécessité, rattrapage", titre_ar: "بَابُ الْوَقْتِ الْمُخْتَارِ" }, /* p. 381–382 ; 2 segments réunis, trois sous-fiches (étape 3, v1.73) */
+                { id: "sal-01-01-01b", titre: "Le temps choisi du ẓuhr : du déclin du soleil à l'ombre égale à l'objet", titre_ar: "لِلظُّهْرِ مِنْ زَوَالِ الشَّمْسِ لِآخِرِ الْقَامَةِ بِغَيْرِ ظِلِّ الزَّوَالِ" }, /* p. 382–385, 388–389 ; sous-fiche de 01 (v1.73) */
+                { id: "sal-01-01-01c", titre: "Savoir que le temps est entré : instruments, muezzin digne de foi, ciel couvert", titre_ar: "بَابُ الْوَقْتِ الْمُخْتَارِ — مَعْرِفَةُ دُخُولِ الْوَقْتِ" }, /* p. 384–388 ; sous-fiche de 01 (v1.73) */
+                { id: "sal-01-01-02", titre: "Le ʿaṣr : de la fin du temps du ẓuhr au jaunissement", titre_ar: "وَهُوَ أَوَّلُ وَقْتِ الْعَصْرِ لِلِاصْفِرَارِ" }, /* p. 389 */
+                { id: "sal-01-01-03", titre: "Le temps commun au ẓuhr et au ʿaṣr : divergence sur sa place", titre_ar: "وَاشْتَرَكَتَا بِقَدْرِ إحْدَاهُمَا" }, /* p. 390 */
+                { id: "sal-01-01-04a", titre: "Le maghrib entre quand tout le disque du soleil a disparu", titre_ar: "وَلِلْمَغْرِبِ غُرُوبُ الشَّمْسِ" }, /* p. 391–392 ; 2 segments réunis, trois sous-fiches (étape 3, v1.74) ; « شُرُوطِهَا » (n° 750) */
+                { id: "sal-01-01-04b", titre: "Le temps choisi du maghrib ne s'étend pas : les deux riwāyas", titre_ar: "تُقَدَّرُ بِفِعْلِهَا بَعْدَ شُرُوطِهَا" }, /* p. 392–395 ; sous-fiche de 04 (v1.74) */
+                { id: "sal-01-01-04c", titre: "Ce que compte le temps du maghrib : purification, habits, adhān, iqāma, trois rakʿas", titre_ar: "تُقَدَّرُ بِفِعْلِهَا بَعْدَ شُرُوطِهَا — حَدُّ الْوَقْتِ" }, /* p. 394–396 ; sous-fiche de 04 (v1.74) */
+                { id: "sal-01-01-05a", titre: "Le ʿishāʾ : de la disparition du crépuscule rouge au premier tiers de la nuit", titre_ar: "وَلِلْعِشَاءِ مِنْ غُرُوبِ حُمْرَةِ الشَّفَقِ لِلثُّلُثِ الْأَوَّلِ" }, /* p. 397–398 ; deux sous-fiches (étape 3, v1.74) */
+                { id: "sal-01-01-05b", titre: "Le nom de la prière : « al-ʿishāʾ », « al-ʿatama », « al-ʿishāʾ al-ākhira »", titre_ar: "وَلِلْعِشَاءِ — تَسْمِيَتُهَا" }, /* p. 396–397 ; sous-fiche de 05 (v1.74) */
+                { id: "sal-01-01-06a", titre: "Le ṣubḥ : de l'aube vraie à la grande clarté", titre_ar: "وَلِلصُّبْحِ مِنْ الْفَجْرِ الصَّادِقِ لِلْإِسْفَارِ الْأَعْلَى" }, /* p. 398–400 ; deux sous-fiches (étape 3, v1.74) */
+                { id: "sal-01-01-06b", titre: "« C'est la prière médiane » : le ṣubḥ, selon Mālik", titre_ar: "وَهِيَ الْوُسْطَى" }, /* p. 400–401 ; sous-fiche de 06 (v1.74) */
+                { id: "sal-01-01-07", titre: "Mourir pendant le temps sans avoir prié : pas de péché, sauf si l'on pensait mourir", titre_ar: "وَإِنْ مَاتَ وَسَطَ الْوَقْتِ بِلَا أَدَاءٍ لَمْ يَعْصِ إلَّا أَنْ يَظُنَّ الْمَوْتَ" }, /* p. 401–402 (v1.75) */
+                { id: "sal-01-01-08", titre: "Le mieux pour qui prie seul : prier au début du temps", titre_ar: "وَالْأَفْضَلُ لِفَذٍّ تَقْدِيمُهَا مُطْلَقًا" }, /* p. 402–404 (v1.75) */
+                { id: "sal-01-01-09", titre: "… et plutôt qu'en groupe à la fin du temps", titre_ar: "وَعَلَى جَمَاعَةٍ آخِرَهُ" }, /* p. 404–405 (v1.75) */
+                { id: "sal-01-01-10", titre: "Le groupe : avancer les prières, retarder le ẓuhr d'un quart de qāma", titre_ar: "وَلِلْجَمَاعَةِ تَقْدِيمُ غَيْرِ الظُّهْرِ وَتَأْخِيرُهَا لِرُبْعِ الْقَامَةِ" }, /* p. 405 (v1.75) */
+                { id: "sal-01-01-11", titre: "Le ẓuhr retardé davantage par forte chaleur (ibrâd)", titre_ar: "وَيُزَادُ لِشِدَّةِ الْحَرِّ" }, /* p. 405 (v1.75) */
+                { id: "sal-01-01-11b", titre: "Le ʿishāʾ un peu retardé selon la Mudawwana : avis jugé faible", titre_ar: "وَفِيهَا نَدْبُ تَأْخِيرِ الْعِشَاءِ قَلِيلًا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 180–181 (n° 766, v1.75) */
+                { id: "sal-01-01-12", titre: "Doute sur l'entrée du temps : la prière ne vaut pas, même tombée dans le temps", titre_ar: "وَإِنْ شَكَّ فِي دُخُولِ الْوَقْتِ لَمْ تَجُزْ، وَلَوْ وَقَعَتْ فِيهِ" }, /* p. 405–406 (v1.76) */
+                { id: "sal-01-01-13", titre: "Le temps de nécessité : il suit le temps choisi, jusqu'au lever, au coucher ou à l'aube", titre_ar: "وَالضَّرُورِيُّ بَعْدَ الْمُخْتَارِ لِلطُّلُوعِ فِي الصُّبْحِ وَلِلْغُرُوبِ فِي الظُّهْرَيْنِ وَلِلْفَجْرِ فِي الْعِشَاءَيْنِ" }, /* p. 406 (v1.76) */
+                { id: "sal-01-01-14a", titre: "Une rakʿa complète, avec ses deux prosternations, suffit à atteindre le temps", titre_ar: "وَتُدْرَكُ فِيهِ الصُّبْحُ بِرَكْعَةٍ لَا أَقَلَّ" }, /* p. 406–408 ; deux sous-fiches (étape 3, v1.76) */
+                { id: "sal-01-01-14b", titre: "Ce qui dépend d'une rakʿa : obligation, chute de la prière, voyage, groupe, vendredi", titre_ar: "وَتُدْرَكُ فِيهِ الصُّبْحُ بِرَكْعَةٍ — أَحْكَامُ إدْرَاكِ الرَّكْعَةِ" }, /* p. 408 ; sous-fiche de 14 (v1.76) */
+                { id: "sal-01-01-15", titre: "Tout ce qui est prié après une rakʿa dans le temps est accompli à temps", titre_ar: "وَالْكُلُّ أَدَاءٌ" }, /* p. 408–409 (v1.76) */
+                { id: "sal-01-01-15b", titre: "Deux prières au temps commun : atteintes ensemble si une rakʿa reste après la première", titre_ar: "وَالظُّهْرَانِ وَالْعِشَاءَانِ بِفَضْلِ رَكْعَةٍ عَنْ الْأُولَى لَا الْأَخِيرَةِ كَحَاضِرٍ سَافَرَ وَقَادِمٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 182–183 (n° 776, v1.76) */
+                { id: "sal-01-01-16", titre: "Retarder la prière jusqu'au temps de nécessité est un péché, sauf excuse", titre_ar: "وَأَثِمَ إلَّا لِعُذْرٍ" }, /* p. 409–410 (v1.77) */
+                { id: "sal-01-01-16b", titre: "Première excuse : la mécréance, même par apostasie", titre_ar: "بِكُفْرٍ وَإِنْ بِرِدَّةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 183–184 (n° 783, v1.77) */
+                { id: "sal-01-01-17", titre: "Deuxième excuse : l'enfance", titre_ar: "وَصِبًا" }, /* p. 410 ; « ص » : « وَصِبَا » (n° 778, v1.77) */
+                { id: "sal-01-01-17b", titre: "Troisième et quatrième excuses : l'évanouissement et la démence", titre_ar: "وَإِغْمَاءٍ وَجُنُونٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 184 (n° 784, v1.77) */
+                { id: "sal-01-01-18", titre: "Cinquième excuse : le sommeil", titre_ar: "وَنَوْمٍ" }, /* p. 410–411 (v1.77) */
+                { id: "sal-01-01-18b", titre: "Dernières excuses : l'oubli et les règles ; l'ivresse illicite n'excuse pas", titre_ar: "وَغَفْلَةٍ كَحَيْضٍ لَا سُكْرٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 184 (n° 785, v1.77) */
+                { id: "sal-01-01-18c", titre: "Celui dont l'excuse cesse : on compte d'abord le temps de sa purification, sauf pour le converti", titre_ar: "وَالْمَعْذُورُ غَيْرُ كَافِرٍ يُقَدَّرُ لَهُ الطُّهْرُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 184 (n° 786, v1.78) */
+                { id: "sal-01-01-18d", titre: "Croire atteindre les deux prières, puis voir le temps sortir après une rakʿa : on ne doit que la seconde", titre_ar: "وَإِنْ ظَنَّ إدْرَاكَهُمَا فَرَكَعَ فَخَرَجَ الْوَقْتُ قَضَى الْأَخِيرَةَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 184–185 (n° 788, v1.78) */
+                { id: "sal-01-01-18e", titre: "Purification annulée ou faite avec une eau non valable : on ne recompte pas le temps", titre_ar: "وَإِنْ تَطَهَّرَ فَأَحْدَثَ أَوْ تَبَيَّنَ عَدَمُ طَهُورِيَّةِ الْمَاءِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 185 (n° 790, v1.78) */
+                { id: "sal-01-01-19", titre: "Se souvenir de prières manquées à faire avant : la prière du moment reste due", titre_ar: "أَوْ ذَكَرَ مَا يُرَتَّبُ فَالْقَضَاءُ" }, /* p. 411 ; « فَالْقَضَاءُ » absent du « ص » (n° 792, v1.78) */
+                { id: "sal-01-01-20", titre: "L'excuse qui survient avant la fin du temps fait tomber la prière, sauf le sommeil et l'oubli", titre_ar: "وَأَسْقَطَ عُذْرٌ حَصَلَ غَيْرُ نَوْمٍ وَنِسْيَانٍ الْمُدْرَكَ" }, /* p. 411–412 ; « ص » : « غَيْرَ نَوْمِ وَنِسْيَانِ الْمُدْرِكِ » (n° 795, v1.78) */
+                { id: "sal-01-01-21a", titre: "L'enfant : lui ordonner la prière à sept ans, le frapper à dix, séparer les enfants pour dormir", titre_ar: "وَأُمِرَ صَبِيٌّ بِهَا لِسَبْعٍ وَضُرِبَ لِعَشْرٍ" }, /* p. 412–414 ; deux sous-fiches (étape 3, v1.79) */
+                { id: "sal-01-01-21b", titre: "Qui est visé par l'ordre de prier, et la récompense de la prière de l'enfant", titre_ar: "وَأُمِرَ صَبِيٌّ بِهَا — الْمَأْمُورُ وَثَوَابُ الصَّبِيِّ" }, /* p. 413–414 (v1.79) */
+                { id: "sal-01-01-22", titre: "Surérogatoire interdite au lever et au coucher du soleil et pendant le sermon du vendredi", titre_ar: "وَمُنِعَ نَفْلٌ وَقْتَ طُلُوعِ شَمْسٍ وَغُرُوبِهَا …" }, /* p. 414 */
+                { id: "sal-01-01-23a", titre: "La surérogatoire est déconseillée après l'aube et après le ʿaṣr", titre_ar: "وَكُرِهَ بَعْدَ فَجْرٍ وَفَرْضِ عَصْرٍ إلَى أَنْ تَرْتَفِعَ قِيدَ رُمْحٍ وَتُصَلَّى الْمَغْرِبُ" }, /* p. 416–418 ; deux sous-fiches (étape 3, v1.80) */
+                { id: "sal-01-01-23b", titre: "Ce qu'on peut prier dans ces deux temps : les deux rakʿas de l'aube, la prière de nuit manquée, le défunt, la prosternation de lecture", titre_ar: "إلَّا رَكْعَتَيْ الْفَجْرِ وَالْوِرْدَ قَبْلَ الْفَرْضِ لِنَائِمٍ عَنْهُ وَجِنَازَةً وَسُجُودَ تِلَاوَةٍ قَبْلَ إسْفَارٍ وَاصْفِرَارٍ" }, /* p. 416–418 (v1.80) */
+                { id: "sal-01-01-24", titre: "Celui qui a commencé une prière en temps interdit l'interrompt", titre_ar: "وَقَطَعَ مُحْرِمٌ بِوَقْتِ نَهْيٍ" }, /* p. 418 */
+                { id: "sal-01-01-25", titre: "Prier dans un enclos de vaches ou de moutons", titre_ar: "وَجَازَتْ بِمَرْبِضِ بَقَرٍ، أَوْ غَنَمٍ" }, /* p. 418 */
+                { id: "sal-01-01-26", titre: "… comme au cimetière, même de non-musulmans", titre_ar: "كَمَقْبَرَةٍ، وَلَوْ لِمُشْرِكٍ" }, /* p. 418 */
+                { id: "sal-01-01-26b", titre: "Le dépôt d'ordures, le milieu du chemin et l'abattoir : permis s'ils sont sûrs", titre_ar: "وَمَزْبَلَةٍ وَمَحَجَّةٍ وَمَجْزَرَةٍ إنْ أُمِنَتْ مِنْ النَّجَسِ …" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 188–189 (n° 825, v1.81) */
+                { id: "sal-01-01-27a", titre: "La prière est déconseillée dans une église ; on ne la refait pas", titre_ar: "وَكُرِهَتْ بِكَنِيسَةٍ، وَلَمْ تُعَدْ" }, /* p. 419 ; deux sous-fiches (v1.81) */
+                { id: "sal-01-01-27b", titre: "Les quatorze lieux où la prière est déconseillée, et un quinzième", titre_ar: "فَائِدَةٌ : تُكْرَهُ الصَّلَاةُ فِي أَرْبَعَةَ عَشَرَ مَوْضِعًا" }, /* p. 419–420 ; « فَائِدَةٌ » d'al-Ḥaṭṭāb (v1.81) */
+                { id: "sal-01-01-28", titre: "… et dans un lieu où se reposent les chameaux", titre_ar: "وَبِمَعْطِنِ إبِلٍ" }, /* p. 420 */
+                { id: "sal-01-01-28b", titre: "Au maʿṭin, la prière reste déconseillée même si l'endroit est sûr ; deux avis sur la reprise", titre_ar: "وَلَوْ أَمِنَ وَفِي الْإِعَادَةِ قَوْلَانِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 189 (n° 826, v1.81) */
+                { id: "sal-01-01-29a", titre: "Celui qui délaisse une prière obligatoire sans la nier : la peine prévue par l'école", titre_ar: "وَمَنْ تَرَكَ فَرْضًا أُخِّرَ لِبَقَاءِ رَكْعَةٍ بِسَجْدَتَيْهَا مِنْ الضَّرُورِيِّ …" }, /* p. 420–421 ; trois sous-fiches (v1.82) */
+                { id: "sal-01-01-29b", titre: "Après la peine : un homme ordinaire prie sur lui, et sa tombe n'est pas effacée", titre_ar: "وَصَلَّى عَلَيْهِ غَيْرُ فَاضِلٍ، وَلَا يُطْمَسُ قَبْرُهُ" }, /* al-Dardīr, t. 1, p. 190–191 ; « غَيْرُ » (n° 827, v1.82) */
+                { id: "sal-01-01-29c", titre: "Pas de peine pour une prière déjà manquée ; celui qui nie l'obligation de la prière est mécréant", titre_ar: "لَا فَائِتَةَ عَلَى الْأَصَحِّ، وَالْجَاحِدُ كَافِرٌ" } /* al-Dardīr, t. 1, p. 191 (v1.82) */
+              ]
+            },
+            /* sal-01-02 — t. 1, p. 421–469 (Shamela 420–468) — 38 segments, 38 masāʾil (v1.72) */
+            {
+              id: "sal-01-02",
+              titre: "L'adhān et l'iqāma",
+              titre_ar: "الْأَذَانُ وَالْإِقَامَةُ",
+              masail: [
+                { id: "sal-01-02-01", titre: "L'adhān, sunna pour un groupe qui en attend d'autres", titre_ar: "فَصْلٌ سُنَّ الْأَذَانُ لِجَمَاعَةٍ طَلَبَتْ غَيْرَهَا" }, /* p. 421 */
+                { id: "sal-01-02-02", titre: "… pour une prière obligatoire", titre_ar: "فِي فَرْضٍ" }, /* p. 423 */
+                { id: "sal-01-02-03", titre: "… faite à son temps", titre_ar: "وَقْتِيٍّ" }, /* p. 423 */
+                { id: "sal-01-02-04", titre: "… même la jumuʿa", titre_ar: "وَلَوْ جُمُعَةً" }, /* p. 424 */
+                { id: "sal-01-02-05", titre: "Les formules de l'adhān sont dites deux fois", titre_ar: "وَهُوَ مُثَنًّى" }, /* p. 424 */
+                { id: "sal-01-02-06", titre: "… même « la prière vaut mieux que le sommeil »", titre_ar: "وَلَوْ الصَّلَاةُ خَيْرٌ مِنْ النَّوْمِ" }, /* p. 425 */
+                { id: "sal-01-02-07", titre: "La reprise (tarjīʿ) des deux attestations", titre_ar: "مُرَجَّعُ الشَّهَادَتَيْنِ" }, /* p. 425 */
+                { id: "sal-01-02-08", titre: "… d'une voix plus haute que la première fois", titre_ar: "بِأَرْفَعَ مِنْ صَوْتِهِ أَوَّلًا" }, /* p. 426 */
+                { id: "sal-01-02-09", titre: "Formules dites sans voyelle finale", titre_ar: "مَجْزُومٌ" }, /* p. 426 */
+                { id: "sal-01-02-10", titre: "Sans interruption, même par un signe pour saluer", titre_ar: "بِلَا فَصْلٍ وَلَوْ بِإِشَارَةٍ لِكَسَلَامٍ" }, /* p. 427 */
+                { id: "sal-01-02-11", titre: "Reprendre l'adhān interrompu, si l'arrêt n'est pas long", titre_ar: "وَبَنَى إنْ لَمْ يُطِلْ" }, /* p. 428 */
+                { id: "sal-01-02-12", titre: "Pas d'adhān avant le temps", titre_ar: "غَيْرُ مُقَدَّمٍ عَلَى الْوَقْتِ" }, /* p. 428 */
+                { id: "sal-01-02-13a", titre: "L'adhān du ṣubḥ, au dernier sixième de la nuit", titre_ar: "إلَّا الصُّبْحَ فَبِسُدُسِ اللَّيْلِ الْأَخِيرِ" }, /* p. 428 */
+                { id: "sal-01-02-13b", titre: "Ce que les muezzins ajoutent à l'adhān : formules de la nuit, tathwīb", titre_ar: "إلَّا الصُّبْحَ فَبِسُدُسِ اللَّيْلِ الْأَخِيرِ" }, /* p. 429–433 */
+                { id: "sal-01-02-13c", titre: "L'adhān en dehors de la prière", titre_ar: "إلَّا الصُّبْحَ فَبِسُدُسِ اللَّيْلِ الْأَخِيرِ" }, /* p. 432–434 */
+                { id: "sal-01-02-14", titre: "Validité de l'adhān : être musulman", titre_ar: "وَصِحَّتُهُ بِإِسْلَامٍ" }, /* p. 434 */
+                { id: "sal-01-02-15", titre: "… doué de raison", titre_ar: "وَعَقْلٍ" }, /* p. 434 */
+                { id: "sal-01-02-16", titre: "… homme", titre_ar: "وَذُكُورَةٍ" }, /* p. 434 */
+                { id: "sal-01-02-17a", titre: "… pubère : l'adhān de l'enfant", titre_ar: "وَبُلُوغٍ" }, /* p. 435 */
+                { id: "sal-01-02-17b", titre: "Le muezzin digne de foi et connaisseur des temps ; l'esclave ; la iqāma", titre_ar: "وَبُلُوغٍ" },
+                { id: "sal-01-02-18", titre: "Recommandé : un muezzin en état de pureté", titre_ar: "وَنُدِبَ مُتَطَهِّرٌ" }, /* p. 436 */
+                { id: "sal-01-02-19a", titre: "… à la voix forte et belle ; le chant dans l'adhān", titre_ar: "صَيِّتٌ" }, /* p. 437 */
+                { id: "sal-01-02-19b", titre: "Les fautes de prononciation des muezzins ; le sens des formules", titre_ar: "صَيِّتٌ" },
+                { id: "sal-01-02-19c", titre: "Mettre les doigts dans les oreilles pendant l'adhān", titre_ar: "صَيِّتٌ" },
+                { id: "sal-01-02-20", titre: "… en hauteur ; le minaret", titre_ar: "مُرْتَفِعٌ" }, /* p. 439 */
+                { id: "sal-01-02-21", titre: "… debout, sauf excuse ; l'adhān assis ou monté", titre_ar: "قَائِمٌ إلَّا لِعُذْرٍ" }, /* p. 441 */
+                { id: "sal-01-02-22", titre: "… tourné vers la qibla, sauf pour se faire entendre", titre_ar: "مُسْتَقْبِلٌ إلَّا لِإِسْمَاعٍ" }, /* p. 441 */
+                { id: "sal-01-02-23a", titre: "Répéter l'adhān en l'entendant : jusqu'où, et la ḥawqala", titre_ar: "وَحِكَايَتُهُ لِسَامِعِهِ لِمُنْتَهَى الشَّهَادَتَيْنِ مَثْنًى وَلَوْ مُتَنَفِّلًا لَا مُفْتَرِضًا" }, /* p. 442 */
+                { id: "sal-01-02-23b", titre: "Après les deux attestations : la fin de l'adhān et « as-salâtou khayr »", titre_ar: "وَحِكَايَتُهُ لِسَامِعِهِ لِمُنْتَهَى الشَّهَادَتَيْنِ مَثْنًى وَلَوْ مُتَنَفِّلًا لَا مُفْتَرِضًا" },
+                { id: "sal-01-02-23c", titre: "« Mathnâ » : les attestations deux fois, sans la reprise ; plusieurs muezzins", titre_ar: "وَحِكَايَتُهُ لِسَامِعِهِ لِمُنْتَهَى الشَّهَادَتَيْنِ مَثْنًى وَلَوْ مُتَنَفِّلًا لَا مُفْتَرِضًا" },
+                { id: "sal-01-02-23d", titre: "Après l'adhān : la prière sur le Prophète ﷺ et la demande de la wasīla", titre_ar: "وَحِكَايَتُهُ لِسَامِعِهِ لِمُنْتَهَى الشَّهَادَتَيْنِ مَثْنًى وَلَوْ مُتَنَفِّلًا لَا مُفْتَرِضًا" },
+                { id: "sal-01-02-23e", titre: "Deux rakʿa après l'adhān ; parler pendant l'adhān", titre_ar: "وَحِكَايَتُهُ لِسَامِعِهِ لِمُنْتَهَى الشَّهَادَتَيْنِ مَثْنًى وَلَوْ مُتَنَفِّلًا لَا مُفْتَرِضًا" },
+                { id: "sal-01-02-23f", titre: "Répéter l'adhān pendant la prière : surérogatoire oui, obligatoire non", titre_ar: "وَحِكَايَتُهُ لِسَامِعِهِ لِمُنْتَهَى الشَّهَادَتَيْنِ مَثْنًى وَلَوْ مُتَنَفِّلًا لَا مُفْتَرِضًا" },
+                { id: "sal-01-02-24", titre: "L'adhān de celui qui prie seul, en voyage", titre_ar: "وَأَذَانُ فَذٍّ إنْ سَافَرَ" }, /* p. 449 */
+                { id: "sal-01-02-25", titre: "Pas d'adhān pour un groupe qui n'en attend pas d'autre", titre_ar: "لَا جَمَاعَةٌ لَمْ تَطْلُبْ غَيْرَهَا عَلَى الْمُخْتَارِ" }, /* p. 451 */
+                { id: "sal-01-02-26", titre: "Le muezzin aveugle est permis", titre_ar: "وَجَازَ أَعْمَى" }, /* p. 451 */
+                { id: "sal-01-02-27", titre: "Plusieurs muezzins", titre_ar: "وَتَعَدُّدُهُ" }, /* p. 452 */
+                { id: "sal-01-02-28", titre: "Muezzins à la suite, sauf au maghrib, ou ensemble", titre_ar: "وَتَرَتُّبُهُمْ إلَّا الْمَغْرِبَ وَجَمْعُهُمْ كُلٌّ عَلَى أَذَانِهِ" }, /* p. 452 */
+                { id: "sal-01-02-29", titre: "L'iqāma faite par un autre que le muezzin", titre_ar: "وَإِقَامَةُ غَيْرِ مَنْ أَذَّنَ" }, /* p. 453 */
+                { id: "sal-01-02-30", titre: "Répéter l'adhān avant le muezzin", titre_ar: "وَحِكَايَتُهُ قَبْلَهُ" }, /* p. 454 */
+                { id: "sal-01-02-31a", titre: "Un salaire pour l'adhān, seul ou avec la prière", titre_ar: "وَأُجْرَةٌ عَلَيْهِ أَوْ مَعَ صَلَاةٍ وَكُرِهَ عَلَيْهَا" }, /* p. 454 */
+                { id: "sal-01-02-31b", titre: "Un salaire pour diriger la prière seule : déconseillé", titre_ar: "وَأُجْرَةٌ عَلَيْهِ أَوْ مَعَ صَلَاةٍ وَكُرِهَ عَلَيْهَا" },
+                { id: "sal-01-02-31c", titre: "L'allocation du trésor public et les biens de mainmorte", titre_ar: "وَأُجْرَةٌ عَلَيْهِ أَوْ مَعَ صَلَاةٍ وَكُرِهَ عَلَيْهَا" },
+                { id: "sal-01-02-32a", titre: "Saluer le muezzin pendant l'adhān : déconseillé", titre_ar: "وَسَلَامٌ عَلَيْهِ كَمُلَبٍّ" }, /* p. 458 */
+                { id: "sal-01-02-32b", titre: "Ceux qu'il est déconseillé de saluer", titre_ar: "وَسَلَامٌ عَلَيْهِ كَمُلَبٍّ" },
+                { id: "sal-01-02-33", titre: "La iqāma faite sur sa monture : déconseillée", titre_ar: "وَإِقَامَةُ رَاكِبٍ" }, /* p. 460 */
+                { id: "sal-01-02-34", titre: "L'adhān et la iqāma de celui qui a déjà prié", titre_ar: "أَوْ مُعِيدٍ لِصَلَاتِهِ كَأَذَانِهِ" }, /* p. 460 */
+                { id: "sal-01-02-35", titre: "L'iqāma : sunna, formules dites une fois, sauf le takbīr", titre_ar: "وَتُسَنُّ إقَامَةٌ مُفْرَدَةٌ وَثَنْيُ تَكْبِيرِهَا لِفَرْضٍ …" }, /* p. 461 */
+                { id: "sal-01-02-36", titre: "La prière reste valide sans iqāma, même laissée exprès", titre_ar: "وَصَحَّتْ وَلَوْ تُرِكَتْ عَمْدًا" }, /* p. 461 */
+                { id: "sal-01-02-37", titre: "L'iqāma de la femme, à voix basse", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ" }, /* p. 463 */
+                { id: "sal-01-02-38", titre: "Se lever pour la prière, pendant ou après l'iqāma", titre_ar: "وَلْيُقِمْ مَعَهَا أَوْ بَعْدَهَا بِقَدْرِ الطَّاقَةِ" } /* p. 469 */
+              ]
+            },
+            /* sal-01-03 — t. 1, p. 469–496 (Shamela 468–495) — 15 segments, 15 masāʾil (v1.72) */
+            {
+              id: "sal-01-03",
+              titre: "La pureté, condition de la prière ; le saignement de nez",
+              titre_ar: "شَرْطُ الصَّلَاةِ",
+              masail: [
+                { id: "sal-01-03-01", titre: "La pureté du ḥadath et de l'impureté, condition de la prière", titre_ar: "فَصْلٌ شَرْطُ الصَّلَاةِ طَهَارَةُ حَدَثٍ وَخَبَثٍ" }, /* p. 469 */
+                { id: "sal-01-03-02", titre: "Saignement de nez avant la prière, qui dure : retarder jusqu'à la fin du temps choisi", titre_ar: "وَإِنْ رَعَفَ قَبْلَهَا وَدَامَ أَخَّرَ لِآخِرِ …" }, /* p. 470 */
+                { id: "sal-01-03-03", titre: "… pendant la prière, quand on le croit durable : la terminer", titre_ar: "أَوْ فِيهَا وَإِنْ عِيدًا أَوْ جِنَازَةً …" }, /* p. 472 */
+                { id: "sal-01-03-04", titre: "Prier par gestes pour éviter le mal ou de salir ses vêtements", titre_ar: "وَأَوْمَأَ لِخَوْفِ تَأَذِّيهِ أَوْ تَلَطُّخِ ثَوْبِهِ …" }, /* p. 474 */
+                { id: "sal-01-03-05", titre: "Saignement léger : le rouler entre les doigts ; au-delà d'un dirham, interrompre", titre_ar: "وَإِنْ لَمْ يَظُنَّ وَرَشَحَ فَتَلَهُ بِأَنَامِلِ …" }, /* p. 475 */
+                { id: "sal-01-03-06", titre: "Sortir en tenant son nez pour se laver, à l'endroit le plus proche", titre_ar: "فَيَخْرُجُ مُمْسِكَ أَنْفِهِ لِيَغْسِلَ إنْ لَمْ …" }, /* p. 478 */
+                { id: "sal-01-03-07", titre: "Reprendre la prière (binā') en groupe ; pour qui prie seul, divergence", titre_ar: "إنْ كَانَ بِجَمَاعَةٍ وَاسْتَخْلَفَ الْإِمَامُ وَفِي …" }, /* p. 484 */
+                { id: "sal-01-03-08", titre: "En reprenant, il ne compte qu'une rakʿa complète", titre_ar: "وَإِذَا بَنَى لَمْ يَعْتَدَّ إلَّا بِرَكْعَةٍ …" }, /* p. 484 */
+                { id: "sal-01-03-09", titre: "Où terminer la prière reprise : sur place, au plus proche, ou en revenant", titre_ar: "وَأَتَمَّ مَكَانَهُ إنْ ظَنَّ فَرَاغَ إمَامِهِ …" }, /* p. 487 */
+                { id: "sal-01-03-10", titre: "À la jumuʿa, sans rakʿa complète : recommencer un ẓuhr", titre_ar: "وَإِنْ لَمْ يُتِمَّ رَكْعَةً فِي الْجُمُعَةِ …" }, /* p. 491 */
+                { id: "sal-01-03-11", titre: "Saignement après le salām de l'imām : saluer et partir", titre_ar: "وَسَلَّمَ وَانْصَرَفَ إنْ رَعَفَ بَعْدَ سَلَامِ …" }, /* p. 491 */
+                { id: "sal-01-03-12", titre: "Pas de reprise pour une autre cause", titre_ar: "وَلَا يَبْنِي بِغَيْرِهِ" }, /* p. 493 */
+                { id: "sal-01-03-13", titre: "… ni quand on se croyait atteint sans l'être", titre_ar: "كَظَنِّهِ فَخَرَجَ فَظَهَرَ نَفْيُهُ" }, /* p. 493 */
+                { id: "sal-01-03-14", titre: "Le vomissement involontaire n'annule pas la prière", titre_ar: "وَمَنْ ذَرَعَهُ قَيْءٌ لَمْ تَبْطُلْ صَلَاتُهُ" }, /* p. 495 */
+                { id: "sal-01-03-15", titre: "Reprise et rattrapage ensemble : la reprise d'abord", titre_ar: "قَدَّمَ الْبِنَاءَ وَجَلَسَ فِي آخِرَةِ الْإِمَامِ …" } /* p. 496 */
+              ]
+            },
+            /* sal-01-04 — t. 1, p. 497–507 (Shamela 496–506) — 18 segments, 17 masāʾil (v1.72) */
+            {
+              id: "sal-01-04",
+              titre: "Couvrir sa ʿawra",
+              titre_ar: "سَتْرُ الْعَوْرَةِ",
+              masail: [
+                { id: "sal-01-04-01", titre: "Couvrir sa ʿawra d'un tissu épais : condition ou obligation (divergence)", titre_ar: "فَصْلٌ هَلْ سَتَرَ عَوْرَتَهُ بِكَثِيفٍ وَإِنْ …" }, /* p. 497 */
+                { id: "sal-01-04-02", titre: "… même seul, pour la prière", titre_ar: "وَإِنْ بِخَلْوَةٍ لِلصَّلَاةِ" }, /* p. 497 */
+                { id: "sal-01-04-03", titre: "La ʿawra de l'homme, de la servante, et de la femme libre devant une femme", titre_ar: "وَهِيَ مِنْ رَجُلٍ وَأَمَةٍ وَإِنْ بِشَائِبَةٍ …" }, /* p. 498 */
+                { id: "sal-01-04-04", titre: "La femme libre devant un homme étranger : tout sauf le visage et les mains", titre_ar: "وَمَعَ أَجْنَبِيٍّ غَيْرِ الْوَجْهِ وَالْكَفَّيْنِ" }, /* p. 499 */
+                { id: "sal-01-04-05", titre: "La servante qui découvre sa cuisse, non sa jambe", titre_ar: "كَكَشْفِ أَمَةٍ فَخْذًا لَا رِجْلًا" }, /* p. 500 */
+                { id: "sal-01-04-06", titre: "La femme libre devant un maḥram : tout sauf le visage et les extrémités", titre_ar: "وَمَعَ مَحْرَمٍ غَيْرِ الْوَجْهِ وَالْأَطْرَافِ" }, /* p. 500 */
+                { id: "sal-01-04-07", titre: "Ce que la femme voit de l'homme étranger", titre_ar: "وَتَرَى مِنْ الْأَجْنَبِيِّ مَا يَرَاهُ مِنْ …" }, /* p. 500 */
+                { id: "sal-01-04-08", titre: "La servante n'a pas à se couvrir la tête", titre_ar: "وَلَا تُطْلَبُ أَمَةٌ بِتَغْطِيَةِ رَأْسٍ" }, /* p. 501 */
+                { id: "sal-01-04-09", titre: "La fille proche de la puberté : reprise jusqu'au jaunissement", titre_ar: "وَأَعَادَتْ إنْ رَاهَقَتْ لِلِاصْفِرَارِ" }, /* p. 501 */
+                { id: "sal-01-04-10", titre: "Retrousser sa manche ou relever ses cheveux pour la prière", titre_ar: "كَكَفْتِ كُمٍّ وَشَعْرٍ لِصَلَاةٍ" }, /* p. 502 */
+                { id: "sal-01-04-11", titre: "Se couvrir le bas du visage", titre_ar: "وَتَلَثُّمٌ" }, /* p. 502 */
+                { id: "sal-01-04-12", titre: "« كَكَشْفِ مُشْتَرٍ » : découvrir la poitrine ou la jambe", titre_ar: "كَكَشْفِ مُشْتَرٍ صَدْرًا أَوْ سَاقًا" }, /* p. 503 */
+                { id: "sal-01-04-13", titre: "S'envelopper sans ouverture (ṣammāʾ), avec un vêtement dessous", titre_ar: "وَصَمَّاءَ بِسِتْرٍ" }, /* p. 503 */
+                { id: "sal-01-04-14", titre: "Prier vêtu de soie ou d'or : péché, prière valide", titre_ar: "وَعَصَى وَصَحَّتْ إنْ لَبِسَ حَرِيرًا أَوْ …" }, /* p. 504–506 ; 2 segments réunis */
+                { id: "sal-01-04-15", titre: "… ou en regardant un interdit pendant la prière", titre_ar: "أَوْ نَظَرَ مُحَرَّمًا فِيهَا" }, /* p. 506 */
+                { id: "sal-01-04-16", titre: "Qui n'a de quoi couvrir qu'une de ses deux parties intimes", titre_ar: "وَإِنْ لَمْ يَجِدْ إلَّا سِتْرًا لِأَحَدِ …" }, /* p. 507 */
+                { id: "sal-01-04-17", titre: "Affranchie pendant la prière, ou vêtement trouvé : se couvrir si c'est proche", titre_ar: "فَإِنْ عَلِمَتْ فِي صَلَاةٍ بِعِتْقٍ مَكْشُوفَةَ …" } /* p. 507 */
+              ]
+            },
+            /* sal-01-05 — t. 1, p. 507–514 (Shamela 506–513) — 17 segments, 17 masāʾil (v1.72) */
+            {
+              id: "sal-01-05",
+              titre: "Se tourner vers la qibla",
+              titre_ar: "اسْتِقْبَالُ الْقِبْلَةِ",
+              masail: [
+                { id: "sal-01-05-01", titre: "À La Mecque, en sécurité : se tourner vers la Kaʿba elle-même", titre_ar: "فَصْلُ وَمَعَ الْأَمْنِ اسْتِقْبَالُ عَيْنِ الْكَعْبَةِ …" }, /* p. 507 */
+                { id: "sal-01-05-02", titre: "Si c'est difficile : l'effort de recherche (question ouverte)", titre_ar: "فَإِنْ شُقَّ فَفِي الِاجْتِهَادِ نَظَرٌ" }, /* p. 508 */
+                { id: "sal-01-05-03", titre: "La prière est nulle si l'on s'écarte de la qibla, même en tombant juste", titre_ar: "وَبَطَلَتْ إنْ خَالَفَهَا وَلَوْ صَادَفَ" }, /* p. 508 */
+                { id: "sal-01-05-04", titre: "Le voyageur monté : la direction de sa route, en voyage de qaṣr", titre_ar: "وَصَوْبَ سَفَرٍ قَصَرَ لِرَاكِبٍ دَابَّةً فَقَطْ" }, /* p. 508 */
+                { id: "sal-01-05-05", titre: "… même dans une litière", titre_ar: "وَإِنْ بِمَحْمَلٍ" }, /* p. 509 */
+                { id: "sal-01-05-06", titre: "… pour une surérogatoire", titre_ar: "فِي نَفْلٍ" }, /* p. 509 */
+                { id: "sal-01-05-07", titre: "… même le witr", titre_ar: "وَإِنْ وَتْرًا" }, /* p. 509 */
+                { id: "sal-01-05-08", titre: "Suivre l'avis d'un autre, connaisseur et responsable", titre_ar: "وَقَلَّدَ غَيْرَهُ عَارِفًا مُكَلَّفًا" }, /* p. 509 */
+                { id: "sal-01-05-09", titre: "Celui qui s'écarte un peu de la qibla", titre_ar: "وَمُنْحَرِفٌ يَسِيرًا" }, /* p. 510 */
+                { id: "sal-01-05-10", titre: "Erreur découverte après la prière : refaire dans le temps", titre_ar: "وَبَعْدَهَا أَعَادَ فِي الْوَقْتِ" }, /* p. 510 */
+                { id: "sal-01-05-11", titre: "La sunna dans la Kaʿba et dans le Ḥijr", titre_ar: "وَجَازَتْ سُنَّةً فِيهَا وَفِي الْحِجْرِ" }, /* p. 510 */
+                { id: "sal-01-05-12", titre: "… vers n'importe quelle direction", titre_ar: "لِأَيِّ جِهَةٍ" }, /* p. 511 */
+                { id: "sal-01-05-13", titre: "Pas l'obligatoire : à refaire dans le temps", titre_ar: "لَا فَرْضٌ فَيُعَادُ فِي الْوَقْتِ" }, /* p. 513 */
+                { id: "sal-01-05-14", titre: "L'obligatoire est nulle sur le toit de la Kaʿba", titre_ar: "وَبَطَلَ فَرْضٌ عَلَى ظَهْرِهَا" }, /* p. 513 */
+                { id: "sal-01-05-15", titre: "« وَإِنْ لِغَيْرِهَا » : même vers une autre direction", titre_ar: "وَإِنْ لِغَيْرِهَا" }, /* p. 514 */
+                { id: "sal-01-05-16", titre: "… sauf dans la boue liquide", titre_ar: "وَإِلَّا لِخَضْخَاضٍ" }, /* p. 514 */
+                { id: "sal-01-05-17", titre: "… ou pour une maladie ; il la fait sur la monture comme au sol", titre_ar: "أَوْ لِمَرَضٍ وَيُؤَدِّيهَا عَلَيْهَا كَالْأَرْضِ فَلَهَا" } /* p. 514 */
+              ]
+            },
+            /* sal-01-06 — t. 1, p. 514–552 (Shamela 513–551) — 78 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-06",
+              titre: "Les obligations de la prière",
+              titre_ar: "فَرَائِضُ الصَّلَاةِ",
+              masail: []
+            },
+            /* sal-01-07 — t. 2, p. 2–7 (Shamela 552–557) — 10 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-07",
+              titre: "La station debout et ce qui la remplace",
+              titre_ar: "الْقِيَامُ وَبَدَلُهُ",
+              masail: []
+            },
+            /* sal-01-08 — t. 2, p. 7–11 (Shamela 557–561) — 6 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-08",
+              titre: "Le rattrapage des prières manquées",
+              titre_ar: "قَضَاءُ الْفَائِتَةِ",
+              masail: []
+            },
+            /* sal-01-09 — t. 2, p. 14–60 (Shamela 564–610) — 128 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-09",
+              titre: "La prosternation de l'oubli",
+              titre_ar: "سُجُودُ السَّهْوِ",
+              masail: []
+            },
+            /* sal-01-10 — t. 2, p. 60–65 (Shamela 610–615) — 14 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-10",
+              titre: "La prosternation de récitation",
+              titre_ar: "سُجُودُ التِّلَاوَةِ",
+              masail: []
+            },
+            /* sal-01-11 — t. 2, p. 66–81 (Shamela 616–631) — 32 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-11",
+              titre: "Les prières surérogatoires",
+              titre_ar: "النَّافِلَةُ",
+              masail: []
+            },
+            /* sal-01-12 — t. 2, p. 81–99 (Shamela 631–649) — 27 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-12",
+              titre: "La prière en groupe",
+              titre_ar: "صَلَاةُ الْجَمَاعَةِ",
+              masail: []
+            },
+            /* sal-01-13 — t. 2, p. 103–134 (Shamela 653–684) — 59 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-13",
+              titre: "Ceux dont l'imāmat est déconseillé ; suite de la prière en groupe",
+              titre_ar: "مَنْ تُكْرَهُ إمَامَتُهُ",
+              masail: []
+            },
+            /* sal-01-14 — t. 2, p. 135–138 (Shamela 685–688) — 5 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-14",
+              titre: "Le remplacement de l'imām",
+              titre_ar: "الِاسْتِخْلَافُ",
+              masail: []
+            },
+            /* sal-01-15 — t. 2, p. 139–158 (Shamela 689–708) — 42 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-15",
+              titre: "La prière du voyageur",
+              titre_ar: "صَلَاةُ السَّفَرِ",
+              masail: []
+            },
+            /* sal-01-16 — t. 2, p. 158–185 (Shamela 708–735) — 54 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-16",
+              titre: "La prière du vendredi",
+              titre_ar: "الْجُمُعَةُ",
+              masail: []
+            },
+            /* sal-01-17 — t. 2, p. 185–188 (Shamela 735–738) — 13 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-17",
+              titre: "La prière de la peur",
+              titre_ar: "صَلَاةُ الْخَوْفِ",
+              masail: []
+            },
+            /* sal-01-18 — t. 2, p. 189–198 (Shamela 739–748) — 30 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-18",
+              titre: "La prière des deux fêtes",
+              titre_ar: "صَلَاةُ الْعِيدَيْنِ",
+              masail: []
+            },
+            /* sal-01-19 — t. 2, p. 199–204 (Shamela 749–754) — 15 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-19",
+              titre: "La prière de l'éclipse",
+              titre_ar: "صَلَاةُ الْكُسُوفِ",
+              masail: []
+            },
+            /* sal-01-20 — t. 2, p. 205–207 (Shamela 755–757) — 11 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-20",
+              titre: "La prière pour la pluie",
+              titre_ar: "صَلَاةُ الِاسْتِسْقَاءِ",
+              masail: []
+            },
+            /* sal-01-21 — t. 2, p. 207–254 (Shamela 757–804) — 108 segments ; « كِتَابُ الْجَنَائِزِ » dans l'édition ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
+            {
+              id: "sal-01-21",
+              titre: "Les funérailles",
+              titre_ar: "الْجَنَائِزُ",
+              masail: []
             }
           ]
         }

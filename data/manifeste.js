@@ -1,4 +1,4 @@
-/* Données — Manifeste — v1.33 — liste des fichiers de données chargés par le socle (B0), dans l'ordre.
+/* Données — Manifeste — v1.43 — liste des fichiers de données chargés par le socle (B0), dans l'ordre.
    Ajouter un bāb = créer data/lecons/<kitab>/<kitab>-<bab>.js puis ajouter son chemin ci-dessous.
    v1.3 : tah-01 découpé en parties de moins de 200 Ko (tah-01-p1.js à tah-01-p4.js), voir docs/contrat.md §5.
    v1.4 : ajout de tah-01-p5.js (unité 11).
@@ -30,11 +30,23 @@
    v1.30 : ajout de tah-01-p31.js (unité 64).
    v1.31 : ajout de tah-01-p32.js (unité 66).
    v1.32 : ajout de tah-01-p33.js (unité 68).
-   v1.33 : ajout de tah-01-p34.js (unité 70). */
+   v1.33 : ajout de tah-01-p34.js (unité 70).
+   v1.34 : ajout de tah-01-p35.js (unité 72, début du faṣl tah-01-10).
+   v1.35 : ajout de tah-01-p36.js (unité 74, début du faṣl tah-01-11).
+   v1.36 : ajout de tah-01-p37.js (unité 76).
+   v1.37 : ajout de data/lecons/sal/sal-01-p1.js (unité 80, début du Kitāb al-Ṣalāt).
+   v1.38 : ajout de data/glossaire-p3.js (suite du glossaire) et de data/lecons/sal/sal-01-p2.js (unité 82).
+   v1.39 : ajout de data/lecons/sal/sal-01-p3.js (unité 84).
+   v1.40 : ajout de data/lecons/sal/sal-01-p4.js (unité 87) ; fichier reconstruit d'après la v1.38 du Projet et la ligne
+           de l'unité 84 (la v1.39 n'était ni dans le dépôt ni dans le zip de l'unité 85).
+   v1.41 : ajout de data/lecons/sal/sal-01-p5.js (unité 91, début du faṣl sal-01-02).
+   v1.42 : ajout de data/lecons/sal/sal-01-p6.js (unité 95).
+   v1.43 : ajout de data/lecons/sal/sal-01-p7.js (unité 98). */
 App.data.manifeste([
   'data/plan.js',
   'data/glossaire.js',
   'data/glossaire-p2.js',
+  'data/glossaire-p3.js',
   'data/lecons/int/int-01.js',
   'data/lecons/tah/tah-01-p1.js',
   'data/lecons/tah/tah-01-p2.js',
@@ -69,5 +81,15 @@ App.data.manifeste([
   'data/lecons/tah/tah-01-p31.js',
   'data/lecons/tah/tah-01-p32.js',
   'data/lecons/tah/tah-01-p33.js',
-  'data/lecons/tah/tah-01-p34.js'
+  'data/lecons/tah/tah-01-p34.js',
+  'data/lecons/tah/tah-01-p35.js',
+  'data/lecons/tah/tah-01-p36.js',
+  'data/lecons/tah/tah-01-p37.js',
+  'data/lecons/sal/sal-01-p1.js',
+  'data/lecons/sal/sal-01-p2.js',
+  'data/lecons/sal/sal-01-p3.js',
+  'data/lecons/sal/sal-01-p4.js',
+  'data/lecons/sal/sal-01-p5.js',
+  'data/lecons/sal/sal-01-p6.js',
+  'data/lecons/sal/sal-01-p7.js'
 ]);
