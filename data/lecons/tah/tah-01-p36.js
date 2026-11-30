@@ -1,11 +1,13 @@
-/* Données — Kitāb al-Ṭahāra, bāb 01 (tah-01) : « بَابٌ يُرْفَعُ الْحَدَثُ وَحُكْمُ الْخَبَثِ » — partie 36 — v22.0r
+/* Données — Kitāb al-Ṭahāra, bāb 01 (tah-01) : « بَابٌ يُرْفَعُ الْحَدَثُ وَحُكْمُ الْخَبَثِ » — partie 36 — v22.1r
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl tah-01-11 (le ḥayḍ), à partir de tah-01-11-01 (unité 74) — t. 1, p. 364 et suivantes.
+   v22.1r : unité 75 refaite le 2026-11-30 (tah-01-11-06b, -07, -08, -09, -09b, -10, -11, -12 ; la v22.1 du 2026-11-27 est perdue) ;
+          06b et 09b d'après al-Dardīr (segments absents du « ص ») ; matn de 11 lu « تَمَّ حَيْضٌ » (n° 698).
    v22.0r : unité 74 refaite le 2026-11-30 (la v22.0 du 2026-11-27 est perdue) — tah-01-11-01, -02a, -02b, -03, -04, -05a, -05b,
           -06a (Mawāhib, t. 1, p. 364–368 ; al-Dardīr / al-Dasūqī, t. 1, p. 167–169), d'après les sources relues sur Shamela et le
           rapport d'origine (docs/verifications/tah-01-unite74.md : mêmes fiches, mêmes positions de quiz) ; 05b d'après al-Dardīr
-          (segment absent du « ص ») ; 06b (« مَا لَمْ تُجَاوِزْهُ ») viendra avec l'unité 75.
+          (segment absent du « ص ») ; 06b (« مَا لَمْ تُجَاوِزْهُ ») est venu avec l'unité 75.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -430,4 +432,415 @@ App.data.ajouterFiches([
     verification: "verifie"
   }
   /* FIN-UNITE-74 */
+  ,
+  {
+    id: "tah-01-11-06b",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 6,
+    titre: "Sans dépasser le demi-mois",
+    titre_ar: "مَا لَمْ تُجَاوِزْهُ",
+    objectif: "Savoir que les trois jours de précaution ne font jamais dépasser quinze jours de règles.",
+    matn: "مَا لَمْ تُجَاوِزْهُ",
+    regle_pratique: "Les trois jours de précaution de la femme habituée ne doivent pas lui faire dépasser quinze jours : si son habitude est de treize jours, elle n'en ajoute que deux ; si elle est de quinze, elle n'en ajoute aucun.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Ces mots manquent dans le « ص » de Mawāhib ; ils sont dans le Mukhtaṣar seul et chez al-Dardīr (voir les alertes).\n\nAl-Dardīr : « وَمَحَلُّ الِاسْتِظْهَارِ بِالثَّلَاثَةِ (مَا لَمْ تُجَاوِزْهُ) أَيْ نِصْفَ الشَّهْرِ ». Le نِصْفُ شَهْرٍ (nisfou chahr), le demi-mois, est la durée maximale des règles hors grossesse. Il donne deux exemples : « وَلَوْ كَانَ عَادَتُهَا ثَلَاثَةَ عَشَرَ فَيَوْمَانِ », et « وَمَنْ اعْتَادَتْهُ فَلَا اسْتِظْهَارَ عَلَيْهَا ».\n\nAl-Dasūqī précise le sens : « مَا لَمْ تُجَاوِزْهُ بِالْأَيَّامِ الثَّلَاثَةِ نِصْفَ شَهْرٍ ». L'اِسْتِظْهَار (istizhâr) est la précaution, les jours ajoutés après l'habitude.",
+    aqwal: [
+      { auteur: "Al-Dardīr", avis: "La précaution s'arrête au demi-mois : deux jours pour l'habituée à treize, aucun pour l'habituée à quinze.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « وَمَحَلُّ الِاسْتِظْهَارِ بِالثَّلَاثَةِ (مَا لَمْ تُجَاوِزْهُ) أَيْ نِصْفَ الشَّهْرِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots, absents de son « ص » ; sous « ثُمَّ هِيَ طَاهِرٌ », il parle de la pureté « بَعْدَ أَيَّامِ الِاسْتِظْهَارِ » (voir tah-01-11-07)."
+    ],
+    divergences: [
+      "Complément d'al-Dardīr : l'exemple de l'habituée à cinq jours dont le sang continue (huit, puis onze, puis quatorze jours) s'arrête à quinze : « فَإِنْ تَمَادَى فِي مَرَّةٍ أُخْرَى فَلَا تَزِيدُ عَلَى الْخَمْسَةَ عَشَرَ »."
+    ],
+    exemple: "Une femme a d'habitude treize jours de règles. Ce mois-ci, le sang continue. Elle n'attend que deux jours de plus, jusqu'au quinzième, puis elle se lave et prie.",
+    erreurs_frequentes: [
+      "Ajouter trois jours même quand cela dépasse quinze jours.",
+      "Croire que la femme habituée à quinze jours prend aussi des jours de précaution.",
+      "Compter les quinze jours à partir de la fin de l'habitude."
+    ],
+    termes: [
+      { ar: "نِصْفُ شَهْرٍ", translit: "nisfou chahr", def: "Un demi-mois : quinze jours, durée maximale des règles hors grossesse." },
+      { ar: "اِسْتِظْهَار", translit: "istizhâr", def: "Précaution : faire un acte de plus pour s'assurer d'une chose." }
+    ],
+    quiz: [
+      { q: "Mise en situation : une femme habituée à treize jours voit son sang continuer. Combien de jours de précaution prend-elle ?", choix: ["Trois", "Deux", "Aucun", "Cinq"], bonne: 1, explication: "« وَلَوْ كَانَ عَادَتُهَا ثَلَاثَةَ عَشَرَ فَيَوْمَانِ »." },
+      { q: "Et celle qui est habituée à quinze jours ?", choix: ["Aucun jour de précaution", "Trois jours", "Un jour", "Deux jours"], bonne: 0, explication: "« وَمَنْ اعْتَادَتْهُ فَلَا اسْتِظْهَارَ عَلَيْهَا »." },
+      { q: "Que désigne le pronom de « مَا لَمْ تُجَاوِزْهُ » ?", choix: ["Son habitude", "Les trois jours", "Le mois", "Le demi-mois"], bonne: 3, explication: "« أَيْ نِصْفَ الشَّهْرِ »." },
+      { q: "Ce segment se trouve-t-il dans le « ص » de Mawāhib ?", choix: ["Oui, avec un long commentaire", "Oui, sans commentaire", "Non : il est dans le Mukhtaṣar seul et chez al-Dardīr", "Il n'est nulle part"], bonne: 2, explication: "Le « ص » passe de « عَلَى أَكْثَرِ عَادَتِهَا » à « ثُمَّ هِيَ طَاهِرٌ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr) et Ḥāshiyat al-Dasūqī", tome: 1, pages: "169" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/367) ; matn d'après le Mukhtaṣar seul (11355, p. 26 : « ما لم تجاوزه ») et al-Dardīr (21604/168).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 169 (Shamela 21604, page 168)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-07",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 7,
+    titre: "Puis elle est pure : après les jours de précaution",
+    titre_ar: "ثُمَّ هِيَ طَاهِرٌ",
+    objectif: "Savoir qu'après les jours de précaution (ou les quinze jours) la femme est réellement pure, et ce qu'on dit d'un second ghousl au quinzième jour.",
+    matn: "ثُمَّ هِيَ طَاهِرٌ",
+    regle_pratique: "Après ses jours de précaution, ou une fois les quinze jours atteints, la femme est pure au sens propre : elle fait le ghousl, prie, jeûne, et son mari peut l'approcher, même si le sang continue (c'est alors une istiḥāḍa) ; un second ghousl au quinzième jour est seulement recommandé selon l'avis mashhūr.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Al-Ḥaṭṭāb : Khalīl indique « أَنَّهَا بَعْدَ أَيَّامِ الِاسْتِظْهَارِ طَاهِرٌ حَقِيقَةً فَتُصَلِّي وَتَصُومُ وَتُوطَأُ ». Elle ne fait pas de ghousl à la fin des quinze jours, et son mari peut la divorcer. C'est la doctrine de la Mudawwana (livre de la Ṭahāra), le texte d'Ibn al-Qāsim dans al-Mawwāziyya, et le sens apparent de la Mudawwana au livre du Ḥajj : on retient pour la pèlerine le loueur de sa monture (كَرِيّ, kariyy) le temps de ses jours et de sa précaution. Être طَاهِرٌ حَقِيقَةً (tâhiroun haqîqatan), c'est avoir tous les statuts de la pureté.\n\nAt-Tawḍīḥ rapporte un second avis : jusqu'aux quinze jours, elle agit par اِحْتِيَاط (ihtiyât), par précaution. Elle se lave après la précaution, jeûne et rattrape le jeûne, prie sans rattraper, « وَلَا يَطَؤُهَا زَوْجُهَا لِاحْتِمَالِ الْحَيْضِ », et se lave une seconde fois au quinzième jour.\n\nAl-Jawāhir, d'après ʿAbd al-Ḥaqq : selon le second avis, le second ghousl est l'obligatoire ; selon le premier, il est recommandé. Al-Ḥaṭṭāb en tire : « يُسْتَحَبُّ لَهَا الْغُسْلُ عَلَى الْمَشْهُورِ عِنْدَ تَمَامِ خَمْسَةَ عَشَرَ يَوْمًا ». Par analogie, il est recommandé au mari de s'abstenir et à elle de rattraper le jeûne.\n\nLes jours de précaution eux-mêmes ne sont pas des jours de pureté : la Mudawwana, « وَأَيَّامُ الِاسْتِظْهَارِ كَأَيَّامِ الْحَيْضِ ».",
+    aqwal: [
+      { auteur: "La Mudawwana (Ṭahāra) ; Ibn al-Qāsim (al-Mawwāziyya)", avis: "Après la précaution, elle est pure au sens propre : prière, jeûne, rapports, divorce possible ; pas de ghousl obligatoire à quinze jours (recommandé selon Ibn Nājī et al-Jawāhir).", statut: "mashhur" },
+      { auteur: "Avis rapporté par at-Tawḍīḥ", avis: "Jusqu'à quinze jours, elle agit par précaution : ghousl, jeûne rattrapé, prière sans rattrapage, pas de rapports, second ghousl obligatoire à quinze jours.", statut: "qawl" },
+      { auteur: "Ibn Hārūn (par at-Tawḍīḥ)", avis: "Ceux qui admettent la précaution s'accordent à faire de ses jours des jours de règles.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (ثُمَّ هِيَ) بَعْدَ الِاسْتِظْهَارِ أَوْ بُلُوغِ نِصْفِ الشَّهْرِ (طَاهِرٌ) حَقِيقَةً فَتَصُومُ وَتُصَلِّي وَتُوطَأُ » ; al-Dasūqī : « هَذَا مَذْهَبُ الْمُدَوَّنَةِ ».",
+    tarjih_hattab: "Contre ce qu'at-Tawḍīḥ rapporte d'al-Māzirī, la prière ne se rattrape pas : « وَهُوَ الصَّوَابُ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb : « وَفُهِمَ مِنْ قَوْلِ الْمُصَنِّفِ هِيَ طَاهِرٌ أَنَّهَا فِي أَيَّامِ الِاسْتِظْهَارِ لَيْسَتْ بِطَاهِرٍ ».",
+      "Pour ceux qui n'admettent pas la précaution, elle se lave à la fin de son habitude ; est-elle alors pure au sens propre, ou par précaution jusqu'à quinze jours ? Deux avis."
+    ],
+    divergences: [
+      "Point à comparer — le second ghousl à quinze jours. Al-Ḥaṭṭāb, d'après Ibn Nājī et al-Jawāhir : recommandé selon le mashhūr. Al-Dardīr et al-Dasūqī n'en parlent pas pour l'avis de la Mudawwana.",
+      "Complément d'al-Dasūqī, sur le second avis (« طَاهِرٌ حُكْمًا ») : on lui interdit les rapports et le divorce, et le mari est contraint de la reprendre ; elle rattrape le jeûne obligatoirement, mais jamais la prière.",
+      "Complément d'al-Dardīr : le sang qui vient ensuite est un sang d'istiḥāḍa, et elle est appelée mustaḥāḍa."
+    ],
+    exemple: "Une femme habituée à six jours voit le sang continuer. Elle attend trois jours de précaution, puis le neuvième jour elle fait le ghousl et reprend prière et jeûne, même si le sang coule encore.",
+    erreurs_frequentes: [
+      "Croire qu'elle reste en règles tant que le sang coule.",
+      "Croire que les jours de précaution sont des jours de pureté.",
+      "Rattraper les prières faites entre la précaution et le quinzième jour."
+    ],
+    termes: [
+      { ar: "طَاهِرٌ حَقِيقَةً", translit: "tâhiroun haqîqatan", def: "Pure au sens propre : la femme a tous les statuts de la pureté (prière, jeûne, rapports)." },
+      { ar: "اِحْتِيَاط", translit: "ihtiyât", def: "Précaution : agir de façon à être quitte quelle que soit la réalité." },
+      { ar: "كَرِيّ", translit: "kariyy", def: "Le loueur de montures : ici, celui qui loue sa bête à la pèlerine et qu'on retient pour l'attendre pendant ses règles." }
+    ],
+    quiz: [
+      { q: "Selon la Mudawwana, quelle est la femme après ses jours de précaution ?", choix: ["Pure au sens propre", "Encore en règles", "Pure seulement pour la prière", "Pure seulement après quinze jours"], bonne: 0, explication: "« طَاهِرٌ حَقِيقَةً فَتُصَلِّي وَتَصُومُ وَتُوطَأُ »." },
+      { q: "Selon l'avis mashhūr, que vaut le ghousl au quinzième jour ?", choix: ["Obligatoire", "Interdit", "Sans objet", "Recommandé"], bonne: 3, explication: "« يُسْتَحَبُّ لَهَا الْغُسْلُ عَلَى الْمَشْهُورِ عِنْدَ تَمَامِ خَمْسَةَ عَشَرَ يَوْمًا »." },
+      { q: "Mise en situation : pendant ses trois jours de précaution, une femme se demande si elle doit prier. Que dit la Mudawwana ?", choix: ["Elle prie", "Elle prie puis rattrape", "Elle ne prie pas : ces jours sont comme les jours de règles", "Elle prie seulement le soir"], bonne: 2, explication: "« وَأَيَّامُ الِاسْتِظْهَارِ كَأَيَّامِ الْحَيْضِ »." },
+      { q: "Selon le second avis (la précaution jusqu'à quinze jours), pourquoi le mari ne l'approche-t-il pas ?", choix: ["Parce qu'elle est en ʿidda", "Parce que les règles sont peut-être encore là", "Parce qu'elle jeûne", "Parce qu'elle n'a pas fait le ghousl"], bonne: 1, explication: "« وَلَا يَطَؤُهَا زَوْجُهَا لِاحْتِمَالِ الْحَيْضِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "368-369" },
+    alertes: [
+      "Lecture : dans « قَدْرَ أَيَّامِهَا وَالِاسْتِظْهَارُ إلَى تَمَامِ خَمْسَةَ عَشَرَ يَوْمًا تَحْتَاطُ » (569/367), le début du second avis n'est pas marqué ; la coupure suit « هَكَذَا حَكَى الْقَوْلَيْنِ فِي التَّوْضِيحِ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 169 (Shamela 21604, page 168)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-08",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 8,
+    titre: "La femme enceinte à partir du troisième mois : vingt jours au plus",
+    titre_ar: "وَلِحَامِلٍ بَعْدَ ثَلَاثَةِ أَشْهُرٍ النِّصْفُ وَنَحْوُهُ",
+    objectif: "Savoir combien de jours de règles, au plus, compte la femme enceinte qui voit du sang à partir du troisième mois.",
+    matn: "وَلِحَامِلٍ بَعْدَ ثَلَاثَةِ أَشْهُرٍ النِّصْفُ وَنَحْوُهُ",
+    regle_pratique: "La femme enceinte qui voit du sang dès l'entrée dans le troisième mois de grossesse (et jusqu'au sixième) le compte comme règles pendant quinze jours et ce qui s'en approche, soit vingt jours au plus ; au-delà, c'est un sang de maladie.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Pour l'école, le sang de la femme enceinte, حَمْل (haml), peut être des règles. Al-Ḥaṭṭāb : « يُرِيدُ بَعْدَ الدُّخُولِ فِي ثَلَاثَةِ أَشْهُرٍ لَا بَعْدَ انْقِضَاءِ الثَّلَاثَةِ أَشْهُرٍ ». La Mudawwana (Ibn al-Qāsim) : si elle le voit dans les trois mois de sa grossesse, « تَرَكَتْ الصَّلَاةَ خَمْسَةَ عَشَرَ يَوْمًا وَنَحْوَهَا ». Le segment suivant du matn le confirme : « وَهَلْ مَا قَبْلَ الثَّلَاثَةِ ».\n\nSur « وَنَحْوُهُ » : « أَيْ: إلَى الْعِشْرِينَ », selon aṭ-Ṭirāz, qui le tient d'al-Jallāb, et selon Ibn Farḥūn dans son commentaire d'Ibn al-Ḥājib.\n\nTanbīh d'al-Ḥaṭṭāb : on ne reproche pas à Khalīl de contredire la Mudawwana, car « après trois mois » peut vouloir dire après le début du troisième ; Ibn al-Ḥājib a rendu la Mudawwana avec des mots semblables.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (la Mudawwana)", avis: "Dans les trois premiers mois, elle laisse la prière quinze jours et ce qui s'en approche.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz (d'après al-Jallāb) ; Ibn Farḥūn", avis: "« Et ce qui s'en approche » va jusqu'à vingt jours.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (بَعْدَ) دُخُولِ (ثَلَاثَةِ أَشْهُرٍ) إلَى السِّتَّةِ (النِّصْفُ وَنَحْوُهُ) خَمْسَةُ أَيَّامٍ » ; al-Dasūqī : « كَانَ أَكْثَرُ الْحَيْضِ فِي حَقِّهَا عِشْرِينَ يَوْمًا ».",
+    tarjih_hattab: "Khalīl ne contredit pas la Mudawwana : « فَيُحْمَلُ كَلَامُهُ عَلَى الثَّانِي » (après le début du troisième mois).",
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite ici la divergence sur le premier et le deuxième mois (voir tah-01-11-09b)."
+    ],
+    divergences: [
+      "Concordance : al-Dardīr lit aussi « après l'entrée dans le troisième mois » (« بَعْدَ دُخُولِ ثَلَاثَةِ أَشْهُرٍ ») et donne vingt jours.",
+      "Complément d'al-Dasūqī : cela vaut pour le troisième, le quatrième et le cinquième mois, que la femme soit débutante ou habituée ; au-delà de vingt jours, « فَهُوَ دَمُ عِلَّةٍ وَفَسَادٍ ». Al-Dardīr explique : le sang augmente à mesure que la grossesse avance."
+    ],
+    exemple: "Au début de son quatrième mois de grossesse, une femme voit du sang, et il continue. Elle cesse de prier. Au bout de vingt jours, si le sang coule encore, elle se lave et reprend la prière.",
+    erreurs_frequentes: [
+      "Croire que le sang de la femme enceinte n'est jamais des règles.",
+      "Compter « après trois mois » à partir de la fin du troisième mois.",
+      "Appliquer à la femme enceinte la limite de quinze jours des autres femmes."
+    ],
+    termes: [
+      { ar: "حَمْل", translit: "haml", def: "Grossesse." }
+    ],
+    quiz: [
+      { q: "Que veut dire Khalīl par « après trois mois » ?", choix: ["Après la fin du troisième mois", "Après le sixième mois", "Dès l'entrée dans le troisième mois", "Après l'accouchement"], bonne: 2, explication: "« يُرِيدُ بَعْدَ الدُّخُولِ فِي ثَلَاثَةِ أَشْهُرٍ لَا بَعْدَ انْقِضَاءِ الثَّلَاثَةِ أَشْهُرٍ »." },
+      { q: "Jusqu'où va « et ce qui s'en approche », selon aṭ-Ṭirāz et Ibn Farḥūn ?", choix: ["Dix-huit jours", "Jusqu'à vingt jours", "Trente jours", "Vingt-cinq jours"], bonne: 1, explication: "« أَيْ: إلَى الْعِشْرِينَ »." },
+      { q: "Mise en situation : une femme enceinte de quatre mois voit du sang pendant vingt-quatre jours. Que sont les quatre derniers jours, selon al-Dasūqī ?", choix: ["Un sang de maladie et de dérèglement", "Des règles", "Des lochies", "Des jours de précaution"], bonne: 0, explication: "« وَمَا زَادَ عَلَى ذَلِكَ فَهُوَ دَمُ عِلَّةٍ وَفَسَادٍ »." },
+      { q: "Pourquoi al-Ḥaṭṭāb refuse-t-il de dire que Khalīl contredit la Mudawwana ?", choix: ["Parce que la Mudawwana ne parle pas de la femme enceinte", "Parce que Khalīl suit al-Jallāb", "Parce que la Mudawwana a été corrigée", "Parce que « après trois mois » peut vouloir dire après le début du troisième"], bonne: 3, explication: "« مُحْتَمِلٌ لَأَنْ يُرِيدَ بَعْدَ فَرَاغِ الثَّلَاثَةِ، أَوْ بَعْدَ الشُّرُوعِ فِي الثَّالِثِ فَيُحْمَلُ كَلَامُهُ عَلَى الثَّانِي »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "369" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 169 (Shamela 21604, page 168)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-09",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 9,
+    titre: "Dès le sixième mois de grossesse : vingt jours et ce qui s'en approche",
+    titre_ar: "وَفِي سِتَّةٍ فَأَكْثَرَ عِشْرُونَ يَوْمًا وَنَحْوُهَا",
+    objectif: "Savoir combien de jours de règles, au plus, compte la femme enceinte à partir du sixième mois, et d'où vient le chiffre.",
+    matn: "وَفِي سِتَّةٍ فَأَكْثَرَ عِشْرُونَ يَوْمًا وَنَحْوُهَا",
+    regle_pratique: "À partir du sixième mois de grossesse et jusqu'à l'accouchement, la femme enceinte qui voit du sang le compte comme règles pendant vingt jours et ce qui s'en approche : trente jours au plus selon al-Dardīr ; au-delà, c'est un sang de maladie.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Al-Ḥaṭṭāb : « أَيْ: فِي الشَّهْرِ السَّادِسِ وَمَا بَعْدَهُ ». La Mudawwana dit « بَعْدَ سِتَّةِ أَشْهُرٍ » ; Khalīl dit « dans six » parce qu'il s'appuie sur « مَا اخْتَارَهُ جَمَاعَةُ الشُّيُوخِ ». Celui qui lui reproche de contredire la Mudawwana « فَغَيْرُ مُصِيبٍ ».\n\nAt-Tawḍīḥ : le sixième mois a-t-il la règle des mois précédents (Ibn Shablūn) ou celle des suivants ? La seconde est l'avis des شُيُوخُ إِفْرِيقِيَّةَ (chouyoûkh ifrîqiya), les maîtres de l'Ifrīqiya, « وَهُوَ أَظْهَرُ ; لِأَنَّ الْحَامِلَ إذَا بَلَغَتْ سِتَّةَ أَشْهُرٍ صَارَتْ فِي أَحْكَامِهَا كَالْمَرِيضَةِ ». On rapporte qu'Ibn Shablūn s'y est rallié.\n\nSur « وَنَحْوُهَا » : Ibn Farḥūn dit jusqu'à vingt-cinq jours ; aṭ-Ṭirāz, d'après al-Jallāb, jusqu'à trente.",
+    aqwal: [
+      { auteur: "Les maîtres de l'Ifrīqiya (at-Tawḍīḥ : « وَهُوَ أَظْهَرُ »)", avis: "Le sixième mois a la règle des mois suivants.", statut: "non_precise" },
+      { auteur: "Ibn Shablūn (rapporté rallié ensuite)", avis: "Le sixième mois a la règle du troisième.", statut: "qawl" },
+      { auteur: "Ibn Farḥūn", avis: "« Et ce qui s'en approche » : jusqu'à vingt-cinq jours.", statut: "qawl" },
+      { auteur: "Aṭ-Ṭirāz (d'après al-Jallāb)", avis: "« Et ce qui s'en approche » : jusqu'à trente jours.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « وَفِي) دُخُولِ (سِتَّةٍ) عَلَى الْمُعْتَمَدِ », et « (عِشْرُونَ يَوْمًا وَنَحْوُهَا) عَشَرَةُ أَيَّامٍ فَالْجُمْلَةُ ثَلَاثُونَ » ; al-Dasūqī : « وَهَذَا هُوَ الْمُعْتَمَدُ ».",
+    tarjih_hattab: "Khalīl a raison de suivre le choix des maîtres plutôt que la lettre de la Mudawwana : « فَمَنْ اعْتَرَضَ عَلَيْهِ بِأَنَّ كَلَامَهُ مُخَالِفٌ لِلْمُدَوَّنَةِ فَغَيْرُ مُصِيبٍ ».",
+    tanbihat: [
+      "Raison donnée par at-Tawḍīḥ : à six mois, la femme enceinte prend les statuts de la malade."
+    ],
+    divergences: [
+      "Point à comparer — la durée de « وَنَحْوُهَا » : al-Ḥaṭṭāb rapporte vingt-cinq (Ibn Farḥūn) et trente jours (aṭ-Ṭirāz) sans trancher ; al-Dardīr retient trente.",
+      "Point à comparer — Mawāhib dit « جَمَاعَةِ شُيُوخِ إفْرِيقِيَّةَ » ; al-Dasūqī dit « جَمِيعُ شُيُوخِ إفْرِيقِيَّةَ ».",
+      "Complément d'al-Dasūqī : le sens apparent de la Mudawwana met le sixième mois avec le troisième, mais l'avis retenu est contraire ; ʿAbd al-Bāqī lit le matn « après six mois »."
+    ],
+    exemple: "Une femme enceinte de sept mois voit du sang, qui continue. Elle cesse de prier. Selon al-Dardīr, elle compte au plus trente jours ; si le sang continue après, elle se lave et prie.",
+    erreurs_frequentes: [
+      "Croire que le sixième mois suit la règle des mois précédents.",
+      "Arrêter à vingt jours exactement, sans « ce qui s'en approche ».",
+      "Compter comme règles un sang qui dépasse trente jours."
+    ],
+    termes: [
+      { ar: "شُيُوخُ إِفْرِيقِيَّةَ", translit: "chouyoûkh ifrîqiya", def: "Les maîtres malikites de l'Ifrīqiya, au Maghreb oriental." },
+      { ar: "دَمُ عِلَّةٍ وَفَسَادٍ", translit: "damou ʿillatin wa fasâd", def: "Sang de maladie et de dérèglement : sang qui dépasse la durée maximale des règles ; il ne dispense pas de la prière." }
+    ],
+    quiz: [
+      { q: "Selon al-Dardīr, combien de jours au plus la femme enceinte de sept mois compte-t-elle comme règles ?", choix: ["Quinze", "Trente", "Vingt", "Quarante"], bonne: 1, explication: "« عَشَرَةُ أَيَّامٍ فَالْجُمْلَةُ ثَلَاثُونَ »." },
+      { q: "Pourquoi le sixième mois a-t-il la règle des mois suivants, selon at-Tawḍīḥ ?", choix: ["Parce que la Mudawwana le dit", "Parce que le sang est plus abondant", "Parce qu'Ibn Shablūn l'a dit", "Parce qu'à six mois la femme enceinte est comme une malade"], bonne: 3, explication: "« لِأَنَّ الْحَامِلَ إذَا بَلَغَتْ سِتَّةَ أَشْهُرٍ صَارَتْ فِي أَحْكَامِهَا كَالْمَرِيضَةِ »." },
+      { q: "Mise en situation : une femme entre dans son sixième mois et voit du sang. Quelle règle suit-elle, selon l'avis retenu ?", choix: ["Celle des mois suivants (jusqu'à trente jours)", "Celle du troisième mois (vingt jours)", "Celle de la femme non enceinte", "Ce n'est pas des règles"], bonne: 0, explication: "Al-Dardīr : « وَفِي) دُخُولِ (سِتَّةٍ) عَلَى الْمُعْتَمَدِ » ; al-Dasūqī : « وَهَذَا هُوَ الْمُعْتَمَدُ »." },
+      { q: "Que dit al-Ḥaṭṭāb de celui qui reproche à Khalīl de contredire la Mudawwana ?", choix: ["Il a raison", "Il faut corriger le matn", "Il se trompe", "Il ne s'en occupe pas"], bonne: 2, explication: "« فَمَنْ اعْتَرَضَ عَلَيْهِ بِأَنَّ كَلَامَهُ مُخَالِفٌ لِلْمُدَوَّنَةِ فَغَيْرُ مُصِيبٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "369" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 169–170 (Shamela 21604, pages 168–169)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-09b",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 9,
+    titre: "Avant le troisième mois : comme après, ou comme l'habituée ? Deux avis",
+    titre_ar: "وَهَلْ مَا قَبْلَ الثَّلَاثَةِ كَمَا بَعْدَهَا أَوْ كَالْمُعْتَادَةِ؟ قَوْلَانِ",
+    objectif: "Connaître les deux avis sur le sang vu au premier ou au deuxième mois de grossesse, et celui qui est jugé le plus fort.",
+    matn: "وَهَلْ مَا قَبْلَ الثَّلَاثَةِ كَمَا بَعْدَهَا أَوْ كَالْمُعْتَادَةِ؟ قَوْلَانِ",
+    regle_pratique: "Pour le sang vu au premier ou au deuxième mois de grossesse, il y a deux avis : quinze jours comme après le troisième mois, ou la règle de la femme habituée (son habitude plus trois jours de précaution) ; le second est jugé le plus fort.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Ces mots manquent dans le « ص » de Mawāhib ; al-Ḥaṭṭāb les cite sous le segment précédent (voir les alertes).\n\nAl-Ḥaṭṭāb, d'après at-Tawḍīḥ et Ibn Nājī : « وَاخْتَلَفَ الشُّيُوخُ فِي الشَّهْرِ الْأَوَّلِ وَالثَّانِي ». Al-Ibyānī : « تَجْلِسُ خَمْسَةَ عَشَرَ بِمَنْزِلَةِ الثَّلَاثَةِ ». Ibn Yūnus : « الَّذِي يَنْبَغِي عَلَى قَوْلِ مَالِكٍ الَّذِي رَجَعَ إلَيْهِ أَنْ تَجْلِسَ فِي الشَّهْرِ وَالشَّهْرَيْنِ قَدْرَ أَيَّامِهَا وَالِاسْتِظْهَارِ ».\n\nAl-Dasūqī explique les deux bases. Le premier avis suppose qu'elle connaît sa grossesse par un indice, comme le وَحَم (waham), les envies du début de grossesse. Le second suppose qu'elle n'a la règle de la femme enceinte qu'une fois la grossesse apparente, ce qui n'arrive qu'au troisième mois. Ibn Yūnus : « لِأَنَّ الْحَمْلَ لَا يَظْهَرُ فِي شَهْرٍ وَلَا فِي شَهْرَيْنِ ».",
+    aqwal: [
+      { auteur: "Al-Ibyānī ; l'ancien avis de Mālik (al-Dasūqī)", avis: "Elle reste quinze jours, comme au troisième mois.", statut: "qawl" },
+      { auteur: "Ibn Yūnus, sur le dernier avis de Mālik", avis: "Elle reste le temps de son habitude, plus la précaution.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (قَوْلَانِ) أَرْجَحُهُمَا الثَّانِي » ; al-Dasūqī : « وَلَكِنَّ الثَّانِي أَرْجَحُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb tire de ces mots la lecture de « بَعْدَ ثَلَاثَةِ أَشْهُرٍ » : « وَإِلَّا لَقَالَ وَهَلْ الثَّلَاثَةُ فَمَا قَبْلَهَا » (voir tah-01-11-08) ; il ne tranche pas entre les deux avis."
+    ],
+    divergences: [
+      "Complément d'al-Dasūqī : certains maîtres ont préféré le premier avis, et Ibn ʿArafa laisse entendre le second ; « فَكُلٌّ مِنْهُمَا قَدْ رَجَّحَ وَلَكِنَّ الثَّانِي أَرْجَحُ ».",
+      "Complément d'al-Dasūqī : selon le second avis, elle prend aussi la précaution, « عَلَى التَّحْقِيقِ » ; ʿAbd al-Bāqī, à la suite de ʿAj, dit sans précaution, et al-Dasūqī le juge contraire à l'examen exact."
+    ],
+    exemple: "Une femme enceinte de six semaines voit du sang ; d'habitude, ses règles durent cinq jours. Selon l'avis jugé le plus fort, elle cesse de prier cinq jours, plus trois jours de précaution si le sang continue.",
+    erreurs_frequentes: [
+      "Appliquer d'office les quinze jours au premier mois.",
+      "Croire que le sang des deux premiers mois n'est jamais des règles.",
+      "Oublier les jours de précaution dans le second avis."
+    ],
+    termes: [
+      { ar: "وَحَم", translit: "waham", def: "Envies et malaises du début de grossesse, connus des femmes, qui en sont un indice." }
+    ],
+    quiz: [
+      { q: "Combien d'avis Khalīl rapporte-t-il sur le sang des deux premiers mois de grossesse ?", choix: ["Un", "Trois", "Quatre", "Deux"], bonne: 3, explication: "« … أَوْ كَالْمُعْتَادَةِ؟ قَوْلَانِ »." },
+      { q: "Quel avis al-Dardīr juge-t-il le plus fort ?", choix: ["Le second : la règle de la femme habituée", "Le premier : quinze jours", "Aucun", "Celui d'al-Ibyānī"], bonne: 0, explication: "« (قَوْلَانِ) أَرْجَحُهُمَا الثَّانِي »." },
+      { q: "Pourquoi, selon Ibn Yūnus, la femme du premier mois suit-elle son habitude ?", choix: ["Parce que son sang est faible", "Parce que Mālik l'a toujours dit", "Parce que la grossesse n'apparaît pas au premier ni au deuxième mois", "Parce qu'elle allaite"], bonne: 2, explication: "« لِأَنَّ الْحَمْلَ لَا يَظْهَرُ فِي شَهْرٍ وَلَا فِي شَهْرَيْنِ »." },
+      { q: "Mise en situation : enceinte d'un mois, une femme habituée à six jours voit son sang continuer. Selon le second avis, que fait-elle ?", choix: ["Elle reste quinze jours", "Elle reste six jours, puis trois jours de précaution", "Elle ne cesse pas de prier", "Elle reste vingt jours"], bonne: 1, explication: "« أَنْ تَجْلِسَ فِي الشَّهْرِ وَالشَّهْرَيْنِ قَدْرَ أَيَّامِهَا وَالِاسْتِظْهَارِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr) et Ḥāshiyat al-Dasūqī", tome: 1, pages: "169-170" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; al-Ḥaṭṭāb le cite sous « وَلِحَامِلٍ » (569/368). Matn d'après le Mukhtaṣar seul (11355, p. 26) et al-Dardīr (21604/168–169).",
+      "Mawāhib écrit « الْإِبْيَانِيُّ » ; al-Dasūqī « الْأَبْيَانِيُّ ». Même personnage.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 169–170 (Shamela 21604, pages 168–169)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-10",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 10,
+    titre: "Sang intermittent : additionner les jours de sang, se laver à chaque arrêt",
+    titre_ar: "وَإِنْ تَقَطَّعَ طُهْرٌ لَفَّقَتْ أَيَّامَ الدَّمِ فَقَطْ عَلَى تَفْصِيلِهَا",
+    objectif: "Savoir comment compter des règles entrecoupées de jours sans sang, et ce que la femme fait pendant ces jours.",
+    matn: "وَإِنْ تَقَطَّعَ طُهْرٌ لَفَّقَتْ أَيَّامَ الدَّمِ فَقَطْ عَلَى تَفْصِيلِهَا ثُمَّ هِيَ مُسْتَحَاضَةٌ وَتَغْتَسِلُ كُلَّمَا انْقَطَعَ وَتَصُومُ وَتُصَلِّي وَتُوطَأُ",
+    regle_pratique: "Si le sang s'interrompt par des jours sans sang avant une pureté complète, la femme additionne seulement les jours de sang jusqu'à sa durée maximale (quinze jours pour la débutante, habitude plus précaution pour l'habituée, et la règle de la femme enceinte) ; ensuite le sang est une istiḥāḍa ; chaque fois que le sang s'arrête, elle se lave, et elle prie, jeûne et peut avoir des rapports.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Le تَلْفِيق (talfîq) est l'addition de plusieurs parties. La مُلَفِّقَة (moulaffiqa) est la femme qui additionne ses jours de sang. Al-Ḥaṭṭāb rappelle que le jour où elle voit le sang, « وَلَوْ دَفْعَةً وَاحِدَةً تَحْسِبُهُ يَوْمَ دَمٍ », « وَأَنَّهَا تَغْتَسِلُ كُلَّمَا انْقَطَعَ عَنْهَا الدَّمُ وَتُصَلِّي وَتُوطَأُ وَتَصُومُ ». Le jour sans sang, elle ne le rattrape pas.\n\nPourquoi Khalīl nomme-t-il le jeûne et les rapports ? « لِمَا تَقَدَّمَ أَنَّ الرَّجْرَاجِيَّ اسْتَشْكَلَ صِحَّةَ الصَّوْمِ », et à cause de l'auteur d'al-Irshād, qui interdit les rapports, avis « غَيْرُ مَعْرُوفٍ فِي الْمَذْهَبِ » (voir tah-01-11-02b).\n\nAl-Dardīr détaille : « فَتُلَفِّقُ الْمُبْتَدَأَةُ نِصْفَ شَهْرٍ وَالْمُعْتَادَةُ عَادَتَهَا وَاسْتِظْهَارُهَا » ; la femme enceinte, selon son mois. Elle se lave « وُجُوبًا » chaque fois que le sang s'arrête ; elle jeûne si elle est pure avant l'aube. Elle peut ainsi prier et jeûner tous les jours de ses règles, si le sang ne vient que la nuit.",
+    aqwal: [
+      { auteur: "Al-Dasūqī", avis: "Additionner les jours de sang et écarter les jours sans sang fait l'accord si les jours sans sang sont moins nombreux ; c'est le mashhūr s'ils sont plus nombreux ou égaux.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (al-Dasūqī)", avis: "Si les jours sans sang égalent ou dépassent ceux du sang, ils ne sont pas écartés : elle est pure ces jours-là et en règles les jours de sang, des règles nouvelles chaque fois.", statut: "qawl" },
+      { auteur: "L'auteur d'al-Irshād", avis: "Elle n'est pas approchée par son mari les jours d'arrêt (non connu dans l'école).", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (لَفَّقَتْ) أَيْ جَمَعَتْ (أَيَّامَ الدَّمِ فَقَطْ) لَا أَيَّامَ الطُّهْرِ », « (وَتَغْتَسِلُ) الْمُلَفِّقَةُ وُجُوبًا » ; al-Dasūqī : « وَتُوطَأُ أَيْ عَلَى الْمَعْرُوفِ مِنْ الْمَذْهَبِ خِلَافًا لِصَاحِبِ الْإِرْشَادِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Les jours sans sang ne comptent pas comme pureté : il faut quinze jours de pureté après la fin des jours de sang (al-Dasūqī)."
+    ],
+    divergences: [
+      "Point à comparer — l'exception au ghousl. Al-Dardīr : sauf si elle pense que le sang reviendra avant la fin du temps de la prière en cours. Al-Bunānī, cité par al-Dasūqī, le conteste : al-Jazūlī, Yūsuf b. ʿUmar et az-Zuhrī interdisent de retarder la prière dans l'espoir des règles (al-Lakhmī : seulement déconseillé).",
+      "Complément d'al-Dardīr : elle peut entrer à la mosquée et faire le ṭawāf al-ifāḍa, « إلَّا أَنَّهُ يَحْرُمُ طَلَاقُهَا وَيُجْبَرُ عَلَى مُرَاجَعَتِهَا ». La مُرَاجَعَة (mourâjaʿa) est la reprise de l'épouse divorcée.",
+      "Complément d'al-Dasūqī : selon l'avis contraire, chaque reprise du sang est un ḥayḍ مُؤْتَنَف (mou'tanaf), nouveau ; la différence se voit dans le sang qui vient après la durée maximale."
+    ],
+    exemple: "Une débutante voit du sang un jour sur deux. Elle compte seulement les jours de sang. Les jours sans sang, elle se lave, prie et jeûne. Quand les jours de sang atteignent quinze, le sang qui suit est une istiḥāḍa.",
+    erreurs_frequentes: [
+      "Compter aussi les jours sans sang dans la durée des règles.",
+      "Attendre la fin de tout le saignement pour prier.",
+      "Croire que le mari ne peut pas l'approcher les jours sans sang."
+    ],
+    termes: [
+      { ar: "تَلْفِيق", translit: "talfîq", def: "Addition de plusieurs petites parties pour juger de leur total." },
+      { ar: "مُلَفِّقَة", translit: "moulaffiqa", def: "La femme qui additionne ses jours de sang séparés par des jours sans sang." },
+      { ar: "مُرَاجَعَة", translit: "mourâjaʿa", def: "Reprise par le mari de l'épouse qu'il a divorcée, pendant le délai de viduité." },
+      { ar: "مُؤْتَنَف", translit: "mou'tanaf", def: "Recommencé, nouveau : des règles nouvelles, comptées à part." }
+    ],
+    quiz: [
+      { q: "Quels jours la femme additionne-t-elle ?", choix: ["Seulement les jours de sang", "Les jours sans sang", "Tous les jours", "Les jours de précaution"], bonne: 0, explication: "« (لَفَّقَتْ) أَيْ جَمَعَتْ (أَيَّامَ الدَّمِ فَقَطْ) لَا أَيَّامَ الطُّهْرِ »." },
+      { q: "Selon al-Dardīr, que vaut le ghousl à chaque arrêt du sang ?", choix: ["Recommandé", "Permis", "Obligatoire", "Déconseillé"], bonne: 2, explication: "« (وَتَغْتَسِلُ) الْمُلَفِّقَةُ وُجُوبًا »." },
+      { q: "Mise en situation : le sang d'une femme s'arrête la nuit et revient le soir suivant. Peut-elle jeûner ce jour-là ?", choix: ["Non", "Seulement si elle rattrape", "Seulement en Ramadan", "Oui, si elle est pure avant l'aube"], bonne: 3, explication: "« (وَتَصُومُ) إنْ كَانَتْ قَبْلَ الْفَجْرِ طَاهِرًا »." },
+      { q: "Pourquoi Khalīl nomme-t-il précisément le jeûne et les rapports ?", choix: ["Parce que la Mudawwana les interdit", "À cause du doute d'al-Rajrājī sur le jeûne et de l'avis d'al-Irshād sur les rapports", "Parce que la prière ne compte pas", "Par oubli"], bonne: 1, explication: "« لِمَا تَقَدَّمَ أَنَّ الرَّجْرَاجِيَّ اسْتَشْكَلَ صِحَّةَ الصَّوْمِ … وَلِقَوْلِ صَاحِبِ الْإِرْشَادِ لَا تُوطَأُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "369-370" },
+    alertes: [
+      "Matn : le « ص » porte « كُلَّمَا انْقَطَعَ » ; al-Dardīr a « كُلَّمَا انْقَطَعَ الدَّمُ » et al-Dasūqī « كُلَّمَا انْقَطَعَ عَنْهَا » ; matn gardé selon le « ص » (n° 695).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 170–171 (Shamela 21604, pages 169–170)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-11",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 11,
+    titre: "Sang distinct après une pureté complète : ce sont des règles",
+    titre_ar: "وَالْمُمَيَّزُ بَعْدَ طُهْرٍ تَمَّ حَيْضٌ",
+    objectif: "Savoir quand la femme en istiḥāḍa peut reconnaître de nouvelles règles par les caractères du sang.",
+    matn: "وَالْمُمَيَّزُ بَعْدَ طُهْرٍ تَمَّ حَيْضٌ",
+    regle_pratique: "La femme en istiḥāḍa qui, après quinze jours complets de pureté, reconnaît un sang différent (odeur, couleur, fluidité, épaisseur, douleur) le compte comme règles ; sans cette distinction, ou si elle la fait avant quinze jours, elle reste en istiḥāḍa.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Le تَمْيِيز (tamyîz) est la distinction : reconnaître le sang des règles par ses caractères. Al-Ḥaṭṭāb : ce sang distingué est des règles « فِي الْعِبَادَةِ اتِّفَاقًا وَفِي الْعِدَّةِ عَلَى الْمَشْهُورِ ».\n\nAl-Dardīr dit comment distinguer : « بِتَغَيُّرِ رَائِحَةٍ أَوْ لَوْنٍ أَوْ رِقَّةٍ أَوْ ثِخَنٍ أَوْ بِتَأَلُّمِهَا », mais non par l'abondance ou la rareté, « لِتَبَعِيَّتِهِمَا لِلْمِزَاجِ ». Le مِزَاج (mizâj) est le tempérament. Il faut une pureté complète de quinze jours. « فَإِنْ لَمْ تُمَيِّزْ فَهِيَ مُسْتَحَاضَةٌ وَلَوْ مَكَثَتْ طُولَ عُمْرِهَا » ; de même si elle distingue avant la fin de la pureté.",
+    aqwal: [
+      { auteur: "Al-Ḥaṭṭāb ; al-Dasūqī", avis: "Le sang distingué est des règles pour les actes d'adoration, par accord.", statut: "non_precise" },
+      { auteur: "Al-Ḥaṭṭāb ; al-Dasūqī", avis: "Il compte aussi pour la ʿidda.", statut: "mashhur" },
+      { auteur: "Ashhab et Ibn al-Mājishūn (par al-Dasūqī)", avis: "Il ne compte pas pour la ʿidda.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (بَعْدَ طُهْرٍ تَمَّ) خَمْسَةَ عَشَرَ يَوْمًا (حَيْض) » ; al-Dasūqī : « أَيْ اتِّفَاقًا فِي الْعِبَادَةِ وَعَلَى الشُّهُورِ فِي الْعِدَّةِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Farʿ d'al-Ḥaṭṭāb (sous le segment suivant) : il faut que la distinction vienne après une pureté complète, mais dans cette pureté elle additionne les jours d'istiḥāḍa aux jours sans sang (voir tah-01-11-12)."
+    ],
+    divergences: [
+      "Complément d'al-Dasūqī : la femme qui ne distingue jamais fait la عِدَّةُ الْمُرْتَابَةِ (ʿiddatou l-mourtâba), d'une année ; une distinction faite avant la pureté complète n'a aucun effet (Abū l-Ḥasan, d'après at-Tūnisī) ; un écoulement jaunâtre ou trouble distingué ne la fait pas sortir de l'istiḥāḍa (Aḥmad az-Zarqānī)."
+    ],
+    exemple: "Une femme saigne depuis des semaines (istiḥāḍa). Dix-huit jours après la fin de ses dernières règles, elle remarque un sang plus foncé, à l'odeur des règles, avec des douleurs. Ce sont de nouvelles règles : elle cesse de prier.",
+    erreurs_frequentes: [
+      "Distinguer le sang par sa seule abondance.",
+      "Compter comme règles un sang distingué avant quinze jours de pureté.",
+      "Croire que ce sang ne compte jamais pour la ʿidda."
+    ],
+    termes: [
+      { ar: "تَمْيِيز", translit: "tamyîz", def: "Distinction : reconnaître le sang des règles par son odeur, sa couleur, sa consistance ou la douleur." },
+      { ar: "مِزَاج", translit: "mizâj", def: "Tempérament : complexion physique d'une personne." },
+      { ar: "عِدَّةُ الْمُرْتَابَةِ", translit: "ʿiddatou l-mourtâba", def: "Délai de viduité de la femme dans le doute sur ses règles : une année, selon al-Dasūqī." }
+    ],
+    quiz: [
+      { q: "Par quoi ne distingue-t-on pas le sang des règles, selon al-Dardīr ?", choix: ["Son odeur", "Sa couleur", "Son abondance", "La douleur"], bonne: 2, explication: "« لَا بِكَثْرَةٍ أَوْ قِلَّةٍ لِتَبَعِيَّتِهِمَا لِلْمِزَاجِ »." },
+      { q: "Pour la ʿidda, le sang distingué compte-t-il ?", choix: ["Oui, selon le mashhūr", "Non, par accord", "Seulement chez la débutante", "Seulement s'il dure trois jours"], bonne: 0, explication: "« وَفِي الْعِدَّةِ عَلَى الْمَشْهُورِ »." },
+      { q: "Mise en situation : dix jours après ses dernières règles, une femme en istiḥāḍa voit un sang différent. Est-ce des règles ?", choix: ["Oui", "Non : la pureté complète de quinze jours n'est pas atteinte", "Oui, si elle a mal", "Oui, si les femmes le disent"], bonne: 1, explication: "« وَكَذَا لَوْ مَيَّزَتْ قَبْلَ تَمَامِ الطُّهْرِ فَهِيَ مُسْتَحَاضَةٌ »." },
+      { q: "Que fait la femme qui ne parvient jamais à distinguer son sang ?", choix: ["Elle laisse la prière chaque mois quinze jours", "Elle suit son ancienne habitude", "Elle consulte un médecin", "Elle reste en istiḥāḍa, même toute sa vie"], bonne: 3, explication: "« فَإِنْ لَمْ تُمَيِّزْ فَهِيَ مُسْتَحَاضَةٌ وَلَوْ مَكَثَتْ طُولَ عُمْرِهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "370" },
+    alertes: [
+      "Matn : le « ص » porte « بَعْدَ طُهْرٍ ثُمَّ حَيْضٍ » (569/369) ; le Mukhtaṣar et al-Dardīr ont « تَمَّ حَيْضٌ », que confirme le commentaire (« بَعْدَ طُهْرٍ تَامٍّ ») ; matn lu « تَمَّ حَيْضٌ » (n° 698).",
+      "Al-Dasūqī écrit « وَعَلَى الشُّهُورِ » ; lu « الْمَشْهُورِ », comme dans Mawāhib.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 171 (Shamela 21604, page 170)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-12",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 12,
+    titre: "Pas de jours de précaution pour les règles distinguées (al-aṣaḥḥ)",
+    titre_ar: "وَلَا تَسْتَظْهِرُ عَلَى الْأَصَحِّ",
+    objectif: "Savoir que la femme qui a reconnu ses règles par distinction s'en tient à son habitude, sauf si le sang garde les caractères des règles.",
+    matn: "وَلَا تَسْتَظْهِرُ عَلَى الْأَصَحِّ",
+    regle_pratique: "La femme qui a reconnu ses règles par distinction s'en tient à la durée de son habitude, sans jours de précaution, puis redevient mustaḥāḍa ; mais si le sang garde les caractères des règles après son habitude, elle prend les jours de précaution, selon l'avis retenu.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Al-Ḥaṭṭāb : c'est l'avis « مَالِكٍ وَابْنِ الْقَاسِمِ وَأَصْبَغَ وَمُقَابِلُهُ لِابْنِ الْمَاجِشُونِ », selon at-Tawḍīḥ. Ibn Farḥūn a rapporté at-Tawḍīḥ à l'envers, en attribuant le refus de la précaution à Ibn al-Mājishūn ; al-Ḥaṭṭāb : « وَلَعَلَّ ذَلِكَ تَصْحِيفٌ فِي نُسْخَتِهِ ». Le تَصْحِيف (tashîf) est une faute de copie.\n\nAl-Dasūqī donne la raison : la précaution sert à espérer l'arrêt du sang, alors qu'ici « قَدْ غَلَبَ عَلَى الظَّنِّ اسْتِمْرَارُهُ ».\n\nFarʿ d'Ibn Jamāʿa : quand l'istiḥāḍa s'arrête, elle commence une pureté complète, « وَلَا تُلَفِّقُ الِاسْتِحَاضَةَ مَعَ الطُّهْرَيْنِ » ; al-Ḥaṭṭāb ajoute : sauf si elle distingue le sang. Ibn ʿArafa : le sang d'istiḥāḍa coupé par une pureté incomplète est comme un sang continu. Al-Ḥaṭṭāb conclut que la distinction doit venir après une pureté complète, « لَكِنْ تُلَفِّقُ فِيهِ أَيَّامَ الِاسْتِحَاضَةِ إلَى أَيَّامِ النَّقَاءِ ». Le نَقَاء (naqâ') désigne les jours sans sang.",
+    aqwal: [
+      { auteur: "Mālik, Ibn al-Qāsim, Aṣbagh (at-Tawḍīḥ)", avis: "Elle ne prend pas de jours de précaution.", statut: "non_precise" },
+      { auteur: "Ibn al-Mājishūn", avis: "Elle prend les jours de précaution au-delà de sa plus longue habitude.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé avec une restriction : al-Dardīr, « بَلْ تَقْتَصِرُ عَلَى عَادَتِهَا (عَلَى الْأَصَحِّ) مَا لَمْ يَسْتَمِرَّ مَا مَيَّزَتْهُ بِصِفَةِ الْحَيْضِ الْمُمَيَّزِ فَإِنْ اسْتَمَرَّ بِصِفَتِهِ اسْتَظْهَرَتْ », selon l'avis retenu (« عَلَى الْمُعْتَمَدِ »).",
+    tarjih_hattab: "Contre Ibn Farḥūn, at-Tawḍīḥ attribue bien le refus de la précaution à Mālik, Ibn al-Qāsim et Aṣbagh : « وَالْمَوْجُودُ فِي التَّوْضِيحِ مَا ذَكَرْنَا ».",
+    tanbihat: [
+      "« الْأَصَحّ » est le terme de Khalīl ; le passage ne dit pas qui l'a jugé ainsi.",
+      "Ibn Farḥūn, d'après Ibn Rāshid : si le sang d'istiḥāḍa s'arrête puis revient après une pureté complète, c'est des règles nouvelles ; sinon il est joint au précédent, sauf s'il se distingue comme sang de règles."
+    ],
+    divergences: [
+      "Complément d'al-Dardīr et d'al-Dasūqī : la restriction (le sang qui garde ses caractères) est l'avis retenu, « خِلَافًا لِمَنْ قَالَ إنَّ عَدَمَ الِاسْتِظْهَارِ عِنْدَ مَالِكٍ وَابْنِ الْقَاسِمِ مُطْلَقٌ ». Al-Ḥaṭṭāb n'en parle pas."
+    ],
+    exemple: "Une femme en istiḥāḍa reconnaît de nouvelles règles ; son habitude est de six jours. Le septième jour, le sang reprend l'aspect de l'istiḥāḍa : elle se lave et prie, sans attendre trois jours. Si le sang gardait l'aspect des règles, elle prendrait les jours de précaution.",
+    erreurs_frequentes: [
+      "Ajouter toujours trois jours de précaution aux règles distinguées.",
+      "Attribuer à Ibn al-Mājishūn le refus de la précaution.",
+      "Additionner l'istiḥāḍa avec deux puretés pour faire une pureté complète."
+    ],
+    termes: [
+      { ar: "تَصْحِيف", translit: "tashîf", def: "Faute de copie : un mot altéré par le copiste." },
+      { ar: "نَقَاء", translit: "naqâ'", def: "Netteté : jours où la femme ne voit pas de sang." }
+    ],
+    quiz: [
+      { q: "Selon l'avis « al-aṣaḥḥ », la femme qui a distingué ses règles prend-elle des jours de précaution ?", choix: ["Non : elle s'en tient à son habitude", "Oui, trois jours", "Oui, deux jours", "Oui, jusqu'à quinze jours"], bonne: 0, explication: "« بَلْ تَقْتَصِرُ عَلَى عَادَتِهَا (عَلَى الْأَصَحِّ) »." },
+      { q: "Qui défend l'avis contraire (prendre la précaution) ?", choix: ["Mālik", "Ibn al-Mājishūn", "Aṣbagh", "Ibn al-Qāsim"], bonne: 1, explication: "« وَمُقَابِلُهُ لِابْنِ الْمَاجِشُونِ »." },
+      { q: "Mise en situation : après son habitude, le sang distingué garde l'odeur et la couleur des règles. Selon al-Dardīr, que fait-elle ?", choix: ["Elle se lave aussitôt", "Elle attend quinze jours", "Elle refait sa ʿidda", "Elle prend les jours de précaution"], bonne: 3, explication: "« فَإِنْ اسْتَمَرَّ بِصِفَتِهِ اسْتَظْهَرَتْ » selon l'avis retenu." },
+      { q: "Comment al-Ḥaṭṭāb explique-t-il l'erreur d'Ibn Farḥūn sur at-Tawḍīḥ ?", choix: ["Ibn Farḥūn a mal compris", "At-Tawḍīḥ se contredit", "Peut-être une faute de copie dans son exemplaire", "Il ne l'explique pas"], bonne: 2, explication: "« وَلَعَلَّ ذَلِكَ تَصْحِيفٌ فِي نُسْخَتِهِ مِنْ التَّوْضِيحِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "370" },
+    alertes: [
+      "Shamela colle « الْمُعْتَمَدِ » au mot suivant (« الْمُعْتَمَدِثُمَّ », 21604/170) ; la citation d'al-Dardīr est coupée avant ce mot.",
+      "Attribution : la citation d'Ibn Rāshid rapportée par Ibn Farḥūn se termine par « انْتَهَى كَلَامُ ابْنِ رُشْدٍ » (569/369) ; lu Ibn Rāshid (n° 701, non résolu).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 171 (Shamela 21604, page 170)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-75 */
 ]);

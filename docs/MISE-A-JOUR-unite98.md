@@ -17,17 +17,16 @@ Documents :
 
 ## Ce qui manque encore (à ajouter avant de publier)
 
-**Trois fichiers de leçons** manquent encore, et `tah-01-p36.js` doit être complété (unité 75). `tah-01-p35.js` est refait en entier (v21.1r, unités 72 et 73 refaites le 2026-11-30, rapports `tah-01-unite72-refaite.md` et `tah-01-unite73-refaite.md`). `sal-01-p3.js` v3.3 et `sal-01-p4.js` v4.2 ont été récupérés (`unite89-fichiers.zip`) et sont dans ce paquet ; il reste à `sal-01-p4.js` la synthèse de l'unité 90 (v4.3).
+**Trois fichiers de leçons** manquent encore. `tah-01-p35.js` (v21.1r, unités 72–73) et `tah-01-p36.js` (v22.1r, unités 74–75) sont refaits en entier le 2026-11-30 (rapports `tah-01-unite72-refaite.md` à `tah-01-unite75-refaite.md`). `sal-01-p3.js` v3.3 et `sal-01-p4.js` v4.2 ont été récupérés (`unite89-fichiers.zip`) et sont dans ce paquet ; il reste à `sal-01-p4.js` la synthèse de l'unité 90 (v4.3).
 
 | Fichier | Unités | Dernière version | Où le retrouver |
 |---|---|---|---|
-| `data/lecons/tah/tah-01-p36.js` | 74–75 | v22.0r | **refait** (unité 74, 2026-11-30) ; la partie de l'unité 75 reste à refaire |
 | `data/lecons/tah/tah-01-p37.js` | 76–78 | v23.2 | `unite76.patch` à `unite78.patch` |
 | `data/lecons/sal/sal-01-p1.js` | 80–81 | v1.1 | `unite80.patch`, `unite81.patch` |
 | `data/lecons/sal/sal-01-p2.js` | 82–83 | v2.1 | `unite82-fichiers.zip` ou `unite83-fichiers.zip` |
 | `data/lecons/sal/sal-01-p4.js` | 90 | v4.3 | présent en v4.2 ; la synthèse `sal-01-01-syn` est à refaire |
 
-Le manifeste les déclare déjà. Tant qu'ils manquent, le site s'ouvre, mais le socle affiche trois erreurs « Fichier de données introuvable » et les fiches de ces parties n'apparaissent pas. Contrôle fait sur ce paquet : 620 fiches et 1 288 termes chargés, sans doublon ; les 27 fiches de sal-01-p3 et -p4 et les 47 de sal-01-02 s’affichent, aucun terme coupé, aucun quiz en échec, aucune erreur JS.
+Le manifeste les déclare déjà. Tant qu'ils manquent, le site s'ouvre, mais le socle affiche trois erreurs « Fichier de données introuvable » et les fiches de ces parties n'apparaissent pas. Contrôle fait sur ce paquet : 628 fiches et 1 288 termes chargés, sans doublon ; les 27 fiches de sal-01-p3 et -p4 et les 47 de sal-01-02 s’affichent, aucun terme coupé, aucun quiz en échec, aucune erreur JS.
 
 **Documents des unités 72 à 89**, qui sont dans le Projet Claude mais pas ici :
 - `docs/verifications/tah-01-unite72.md` à `-unite78.md` et `sal-01-unite79.md` à `-unite89.md` ;
