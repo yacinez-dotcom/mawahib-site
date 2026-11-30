@@ -1,7 +1,8 @@
-/* Données — Kitāb al-Ṭahāra, bāb 01 (tah-01) : « بَابٌ يُرْفَعُ الْحَدَثُ وَحُكْمُ الْخَبَثِ » — partie 35 — v21.0r
+/* Données — Kitāb al-Ṭahāra, bāb 01 (tah-01) : « بَابٌ يُرْفَعُ الْحَدَثُ وَحُكْمُ الْخَبَثِ » — partie 35 — v21.1r
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl tah-01-10 (le mash sur l'attelle), à partir de tah-01-10-01 (unité 72) — t. 1, p. 361 et suivantes.
+   v21.1r : unité 73 refaite le 2026-11-30 (tah-01-10-06 à -10 et synthèse tah-01-10-syn ; la v21.1 du 2026-11-27 est perdue) ; faṣl tah-01-10 terminé.
    v21.0r : unité 72 refaite le 2026-11-30 (la v21.0 du 2026-11-27 est perdue) — tah-01-10-01, -02, -03, -03b, -04, -04b, -05a,
           -05b (Mawāhib, t. 1, p. 361–363 ; al-Dardīr / al-Dasūqī, t. 1, p. 162–165), d'après les sources relues sur Shamela et le
           rapport d'origine (docs/verifications/tah-01-unite72.md : mêmes fiches, mêmes positions de quiz, mêmes anomalies) ;
@@ -400,4 +401,310 @@ App.data.ajouterFiches([
     verification: "verifie"
   }
   /* FIN-UNITE-72 */
+  ,
+  {
+    id: "tah-01-10-06",
+    kitab: "tah", bab: "01", fasl: "10", ordre: 6,
+    titre: "S'il lave quand même : cela suffit",
+    titre_ar: "وَإِنْ غَسَلَ أَجْزَأَهُ",
+    objectif: "Savoir que celui qui pouvait essuyer, ou faire le tayammoum, et qui lave quand même tout l'endroit malade, est quitte.",
+    matn: "وَإِنْ غَسَلَ أَجْزَأَهُ",
+    regle_pratique: "Celui à qui l'essuyage était permis, ou dont le devoir était le tayammoum, et qui s'impose de laver tout le corps, plaie comprise, est quitte, car il a fait l'acte d'origine.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Sans objet : c'est un effort que la Loi n'exigeait pas ; s'il le fait, sa purification vaut."
+    },
+    explication: "Al-Ḥaṭṭāb donne deux lectures. Selon le petit commentaire, celui « مَنْ أُبِيحَ لَهُ الْمَسْحُ عَلَى الْجُرْحِ فَغَسَلَهُ فَإِنَّ ذَلِكَ يُجْزِئُهُ ». Selon le grand commentaire, celui dont le devoir était le tayammoum (le sain très réduit, comme une main, ou le lavage du sain nuisible) « فَتَرَكَ التَّيَمُّمَ فِي الصُّورَتَيْنِ وَغَسَلَ جَمِيعَ بَدَنِهِ الصَّحِيحَ مِنْهُ وَالْجَرِيحَ فَإِنَّهُ يُجْزِئُهُ ». Lui-même : « وَيُحْتَمَلُ أَنْ يُرِيدَ ذَلِكَ جَمِيعًا ».\n\nLe تَكَلُّف (takallouf) est le fait de s'imposer un effort qui n'est pas exigé. Al-Dardīr : « (وَإِنْ) تَكَلَّفَ وَ (غَسَلَ) الْجُرْحَ أَوْ مَعَ الصَّحِيحِ الضَّارِّ غُسْلُهُ (أَجْزَأَ) لِإِتْيَانِهِ بِالْأَصْلِ ». Al-Dasūqī compare : « كَصَلَاةِ مَنْ أُبِيحَ لَهُ الْجُلُوسُ قَائِمًا ».\n\nDans Mawāhib, Ibn Nājī ajoute que celui qui lave un corps en grande partie blessé est quitte, même si son devoir était le tayammoum ; il le tient d'al-Māzirī et d'adh-Dhakhīra, et le rapproche du malade qui jeûne malgré la crainte d'un mal (al-Lakhmī) et du pauvre qui affranchit un esclave dans l'expiation (Ibn al-Ḥājib).",
+    aqwal: [
+      { auteur: "Le commentateur, petit commentaire (« الشَّارِحُ فِي الصَّغِيرِ »)", avis: "Le matn vise celui à qui l'essuyage était permis et qui a lavé.", statut: "non_precise" },
+      { auteur: "Le commentateur, grand commentaire (« الشَّارِحُ فِي الْكَبِيرِ »)", avis: "Le matn vise celui dont le devoir était le tayammoum et qui a lavé tout le corps.", statut: "non_precise" },
+      { auteur: "Al-Māzirī ; adh-Dhakhīra (par Ibn Nājī)", avis: "Celui qui lave un corps en grande partie blessé est quitte, même si son devoir était le tayammoum.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (أَجْزَأَ) لِإِتْيَانِهِ بِالْأَصْلِ », pour les deux cas (le blessé seul, ou avec le sain dont le lavage nuit).",
+    tarjih_hattab: "« وَيُحْتَمَلُ أَنْ يُرِيدَ ذَلِكَ جَمِيعًا » : le matn peut viser les deux cas.",
+    tanbihat: [
+      "Farʿ d'al-Ḥaṭṭāb : celui dont le devoir est le tayammoum et qui lave seulement le sain en essuyant le blessé. S'il ne lui reste qu'une main ou l'équivalent, « فَقَدْ صَرَّحَ ابْنُ الْحَاجِبِ وَغَيْرُهُ بِأَنَّ ذَلِكَ لَا يُجْزِئُهُ » ; si le sain est plus grand mais que son lavage nuit, « فَالظَّاهِرُ مِنْ قَوْلِهِ: فَرْضُهُ التَّيَمُّمُ أَنَّ ذَلِكَ لَا يُجْزِئُهُ ».",
+      "Ibn Nājī (cité) : Abū Bakr ibn ʿAbd ar-Raḥmān juge que celui à qui il ne reste qu'une main ou un pied et qui lave le sain en essuyant les attelles n'est pas quitte ; Ibn Muḥriz le conteste, car l'essuyage de la plaie est prescrit."
+    ],
+    divergences: [
+      "Point à comparer — al-Dasūqī : laver le sain et essuyer le blessé dans les cas du tayammoum « لَا يُجْزِيهِ ذَلِكَ الْفِعْلُ » (avec ʿAbd al-Bāqī), puis « لَكِنْ نُقِلَ ح عَنْ ابْنِ نَاجِيٍّ الْإِجْزَاءُ ». Dans Mawāhib, la phrase rapportée d'Ibn Nājī vise celui qui lave : « أَمَّا لَوْ غَسَلَ جَرِيحٌ أَكْثَرَ الْجَسَدِ فَإِنَّهُ يُجْزِئُهُ » ; la portée de cette lecture d'al-Dasūqī n'est pas tranchée ici."
+    ],
+    exemple: "Un homme dont presque tout le corps est couvert de brûlures pourrait faire le tayammoum. Il préfère, malgré la douleur, faire le ghousl de tout le corps. Son ghousl vaut.",
+    erreurs_frequentes: [
+      "Croire que laver la plaie, quand l'essuyage était permis, annule la purification.",
+      "Confondre le lavage complet, qui suffit, avec le lavage du seul sain en essuyant la plaie, jugé insuffisant par Ibn al-Ḥājib quand il ne reste qu'une main.",
+      "Croire que ce lavage est exigé : c'est un effort permis, non une obligation."
+    ],
+    termes: [
+      { ar: "تَكَلُّف", translit: "takallouf", def: "Fait de s'imposer un effort qui n'est pas exigé : par exemple laver une plaie alors que l'essuyage est permis." }
+    ],
+    quiz: [
+      { q: "Pourquoi celui qui lave la plaie, alors que l'essuyage lui était permis, est-il quitte, selon al-Dardīr ?", choix: ["Parce que l'essuyage est interdit", "Parce que la plaie est guérie", "Parce qu'il a refait la prière", "Parce qu'il a fait l'acte d'origine"], bonne: 3, explication: "« (أَجْزَأَ) لِإِتْيَانِهِ بِالْأَصْلِ »." },
+      { q: "Selon le grand commentaire, qui vise ce matn ?", choix: ["Celui dont le devoir était le tayammoum et qui a lavé tout le corps", "Celui qui a oublié de laver", "Celui qui n'a pas d'eau", "Celui qui porte un khouff"], bonne: 0, explication: "« وَغَسَلَ جَمِيعَ بَدَنِهِ الصَّحِيحَ مِنْهُ وَالْجَرِيحَ فَإِنَّهُ يُجْزِئُهُ »." },
+      { q: "Mise en situation : un homme n'a de sain qu'une main ; il lave cette main et essuie le reste. Est-il quitte ?", choix: ["Oui, comme celui qui lave tout", "Oui, s'il prie aussitôt", "Non, selon Ibn al-Ḥājib et d'autres", "Oui, selon al-Dardīr"], bonne: 2, explication: "« فَقَدْ صَرَّحَ ابْنُ الْحَاجِبِ وَغَيْرُهُ بِأَنَّ ذَلِكَ لَا يُجْزِئُهُ » ; ce n'est pas le lavage complet visé par le matn." },
+      { q: "À quoi al-Dasūqī compare-t-il ce cas ?", choix: ["Au voyageur qui jeûne", "À celui qui pouvait prier assis et prie debout", "Au tayammoum sur la neige", "Au khouff superposé"], bonne: 1, explication: "« كَصَلَاةِ مَنْ أُبِيحَ لَهُ الْجُلُوسُ قَائِمًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "362-363" },
+    alertes: [
+      "Matn : le « ص » porte « أَجْزَأَهُ » (569/361) ; le Mukhtaṣar seul (11355, p. 24) et al-Dardīr ont « أَجْزَأَ ». Le sens est le même ; matn gardé selon le « ص » (n° 643).",
+      "Attribution : le passage « (قُلْتُ) أَمَّا لَوْ غَسَلَ جَرِيحٌ أَكْثَرَ الْجَسَدِ فَإِنَّهُ يُجْزِئُهُ » (569/362) se termine par « انْتَهَى » ; il est lu comme la suite d'Ibn Nājī, comme le fait al-Dasūqī (« نُقِلَ ح عَنْ ابْنِ نَاجِيٍّ », 21604/163).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 165 (Shamela 21604, page 164)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-10-07",
+    kitab: "tah", bab: "01", fasl: "10", ordre: 7,
+    titre: "Plaie qu'on ne peut toucher, sur un membre du tayammoum : la laisser et faire les ablutions",
+    titre_ar: "وَإِنْ تَعَذَّرَ مَسُّهَا وَهِيَ بِأَعْضَاءِ تَيَمُّمِهِ تَرَكَهَا وَتَوَضَّأَ",
+    objectif: "Savoir ce que fait celui dont la plaie, sur le visage ou les mains, ne peut être ni lavée, ni essuyée, ni couverte d'une attelle.",
+    matn: "وَإِنْ تَعَذَّرَ مَسُّهَا وَهِيَ بِأَعْضَاءِ تَيَمُّمِهِ تَرَكَهَا وَتَوَضَّأَ",
+    regle_pratique: "Si la plaie est sur un membre du tayammoum (le visage, les mains) et qu'on ne peut la toucher ni avec l'eau ni avec la terre, ni y poser une attelle, on la laisse sans rien et l'on fait les ablutions avec le reste ; si l'on peut l'essuyer avec la terre, on fait le tayammoum.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Al-Ḥaṭṭāb : on ne peut toucher la plaie « إمَّا بِأَنْ لَا يَقْدِرَ أَنْ يَمَسَّهَا أَصْلًا » ni avec l'eau ni autrement, même sur une attelle, ou parce qu'on ne peut y poser d'attelle, « كَمَا لَوْ كَانَتْ فِي أَشْفَارِ الْعَيْنِ », ou qu'elle ne tient pas, « كَمَا لَوْ كَانَتْ تَحْتَ الْمَارِنِ ». Les أَشْفَار (achfâr) sont les bords des paupières ; le مَارِن (mârin), le bout du nez.\n\nIbn Shās : si l'endroit est dans le lieu du tayammoum et qu'on ne peut pas non plus l'essuyer avec la terre, « فَلَيْسَ إلَّا الْوُضُوءُ وَتَرَكَهُ بِلَا غَسْلٍ وَلَا مَسْحٍ ». Ibn Farḥūn, d'après Ibn Rāshid et at-Tawḍīḥ, explique pourquoi le matn dit « les membres du tayammoum » : « أَنَّهُ لَوْ أَمْكَنَهُ مَسْحُهَا بِالتُّرَابِ انْتَقَلَ عَنْ الْوُضُوءِ إلَى التَّيَمُّمِ », car c'est une purification complète ; sinon on la laisse, « فَالْوُضُوءُ النَّاقِصُ أَوْلَى مِنْ التَّيَمُّمِ النَّاقِصِ ». Le وُضُوءٌ نَاقِص (woudoû'oun nâqis) est l'ablution faite sans la partie blessée. La plaie laissée est « كَعُضْوٍ قُطِعَ ».\n\nAl-Ḥaṭṭāb sur les membres du tayammoum : « الظَّاهِرُ أَنَّ الْمُرَادَ الْوَجْهُ وَالْيَدَانِ إلَى الْمِرْفَقَيْنِ ».",
+    aqwal: [
+      { auteur: "Ibn Shās", avis: "Plaie dans le lieu du tayammoum, qu'on ne peut essuyer même avec la terre : seulement les ablutions, en la laissant.", statut: "non_precise" },
+      { auteur: "Ibn Farḥūn (d'après Ibn Rāshid, at-Tawḍīḥ, Ibn Shās)", avis: "Si l'on peut l'essuyer avec la terre, on passe au tayammoum ; sinon, l'ablution incomplète vaut mieux que le tayammoum incomplet.", statut: "non_precise" },
+      { auteur: "ʿAj et ʿAbd al-Bāqī az-Zurqānī (par al-Dasūqī)", avis: "Les membres du tayammoum sont le visage et les mains jusqu'aux poignets.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (تَرَكَهَا) بِلَا غُسْلٍ وَلَا مَسْحٍ لِتَعَذُّرِ مَسِّهَا (وَتَوَضَّأَ) وُضُوءًا نَاقِصًا », « إذْ لَوْ تَيَمَّمَ لِتَرْكِهَا أَيْضًا وَوُضُوءٌ نَاقِصٌ مُقَدَّمٌ عَلَى تَيَمُّمٍ نَاقِصٍ ».",
+    tarjih_hattab: "Les membres du tayammoum sont ici le visage et les mains jusqu'aux coudes : « الظَّاهِرُ أَنَّ الْمُرَادَ الْوَجْهُ وَالْيَدَانِ إلَى الْمِرْفَقَيْنِ ».",
+    tanbihat: [
+      "Même règle pour le ghousl : al-Dardīr, « وَالْغُسْلُ كَالْوُضُوءِ ».",
+    ],
+    divergences: [
+      "Divergence — l'étendue des membres du tayammoum. Al-Ḥaṭṭāb : jusqu'aux coudes. Al-Dasūqī : « وَاَلَّذِي اخْتَارَهُ عج وعبق أَنَّ الْمُرَادَ بِأَعْضَاءِ التَّيَمُّمِ الْوَجْهُ وَالْيَدَانِ لِلْكُوعَيْنِ » ; il conclut : « وَاخْتَارَهُ شَيْخُنَا مَا قَالَهُ ح ».",
+      "Complément d'al-Dasūqī : deux conditions, que les ablutions soient possibles et que laver le sain ne nuise pas à la plaie ; sinon, il discute s'il prie avec un tayammoum incomplet ou si la prière tombe."
+    ],
+    exemple: "Un homme a une plaie au bord de la paupière : on ne peut ni la mouiller, ni la frotter de terre, ni y poser un pansement. Il fait ses ablutions en évitant seulement cet endroit, et prie.",
+    erreurs_frequentes: [
+      "Faire le tayammoum alors que les ablutions sans la plaie sont possibles.",
+      "Essayer d'essuyer une plaie qu'on ne peut pas toucher.",
+      "Croire que la plaie laissée rend les ablutions nulles."
+    ],
+    termes: [
+      { ar: "أَشْفَار", translit: "achfâr", def: "Bords des paupières ; une plaie à cet endroit ne peut recevoir d'attelle (« أَشْفَارِ الْعَيْنِ »)." },
+      { ar: "مَارِن", translit: "mârin", def: "Bout du nez (adh-Dhakhīra) ; sa partie molle (al-Fākihānī)." },
+      { ar: "وُضُوءٌ نَاقِص", translit: "woudoû'oun nâqis", def: "Ablutions incomplètes : faites en laissant la partie blessée qu'on ne peut toucher." },
+      { ar: "طَهَارَةٌ مَائِيَّة", translit: "tahâratoun mâ'iyya", def: "Purification par l'eau : ablutions ou ghousl (opposée à la purification par la terre, le tayammoum)." }
+    ],
+    quiz: [
+      { q: "Pourquoi l'ablution incomplète passe-t-elle avant le tayammoum incomplet ?", choix: ["Parce que le tayammoum est déconseillé", "Parce que la terre est impure", "Parce que la plaie est guérie", "Parce que l'ablution incomplète vaut mieux que le tayammoum incomplet"], bonne: 3, explication: "« فَالْوُضُوءُ النَّاقِصُ أَوْلَى مِنْ التَّيَمُّمِ النَّاقِصِ »." },
+      { q: "Mise en situation : la plaie est sur le visage ; on ne peut ni la mouiller ni y poser d'attelle, mais on peut y passer la terre. Que fait-il ?", choix: ["Les ablutions sans la plaie", "Le tayammoum", "Rien, il ne prie pas", "Il lave la plaie malgré tout"], bonne: 1, explication: "« أَنَّهُ لَوْ أَمْكَنَهُ مَسْحُهَا بِالتُّرَابِ انْتَقَلَ عَنْ الْوُضُوءِ إلَى التَّيَمُّمِ »." },
+      { q: "Selon al-Ḥaṭṭāb, jusqu'où vont les « membres du tayammoum » ici ?", choix: ["Le visage et les mains jusqu'aux coudes", "Le visage seul", "Les mains jusqu'aux poignets seulement", "Tout le corps"], bonne: 0, explication: "« الظَّاهِرُ أَنَّ الْمُرَادَ الْوَجْهُ وَالْيَدَانِ إلَى الْمِرْفَقَيْنِ »." },
+      { q: "Quel exemple al-Ḥaṭṭāb donne-t-il d'une plaie où l'attelle ne tient pas ?", choix: ["Sur le pied", "Sur la tempe", "Sous le bout du nez", "Sur le dos"], bonne: 2, explication: "« أَوْ لَا تَثْبُتُ كَمَا لَوْ كَانَتْ تَحْتَ الْمَارِنِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "363" },
+    alertes: [
+      "Lecture incertaine : la phrase d'Ibn ʿArafa « فَإِنْ شَقَّ فَعَلَ الْجَبِيرَةَ، أَوْ تَعَذَّرَ غَسْلُ مَا سِوَاهُ إنْ كَانَ بِمَحِلِّ التَّيَمُّمِ » (569/362) est elliptique ; elle n'est pas expliquée.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 165–166 (Shamela 21604, pages 164–165). Le sigle « عج » n'est pas expliqué dans ce passage d'al-Dasūqī."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-10-08",
+    kitab: "tah", bab: "01", fasl: "10", ordre: 8,
+    titre: "Plaie qu'on ne peut toucher, hors des membres du tayammoum : quatre avis",
+    titre_ar: "وَإِلَّا فَثَالِثُهَا يَتَيَمَّمُ إنْ كَثُرَ وَرَابِعُهَا يَجْمَعُهُمَا",
+    objectif: "Connaître les quatre avis sur la plaie qu'on ne peut toucher, quand elle n'est pas sur le visage ou les mains, et savoir qu'aucun n'est désigné comme retenu.",
+    matn: "وَإِلَّا فَثَالِثُهَا يَتَيَمَّمُ إِنْ كَثُرَ وَرَابِعُهَا يَجْمَعُهُمَا",
+    regle_pratique: "Pour une plaie qu'on ne peut toucher, hors du visage et des mains, l'école a quatre avis — faire le tayammoum ; laver le sain et laisser la plaie ; le tayammoum si la plaie est la plus grande partie ; ou faire les deux — et ces textes n'en désignent aucun comme retenu ; al-Ḥaṭṭāb juge le quatrième le plus prudent.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Le matn, à sa manière, donne le troisième et le quatrième avis et sous-entend les deux premiers. Al-Dardīr les énumère : « أَوَّلُهَا يَتَيَمَّمُ لِيَأْتِيَ بِطَهَارَةٍ تُرَابِيَّةٍ كَامِلَةٍ », « ثَانِيهَا يَغْسِلُ مَا صَحَّ وَيَسْقُطُ مَحَلُّ الْجِرَاحِ », le troisième fait le tayammoum si la plaie est plus grande que le sain, « لِأَنَّ الْأَقَلَّ تَابِعٌ لِلْأَكْثَرِ », et le quatrième : « فَيَغْسِلُ الصَّحِيحَ وَيَتَيَمَّمُ لِلْجَرِيحِ وَيُقَدِّمُ الْمَائِيَّةَ ».\n\nAl-Ḥaṭṭāb : Ibn al-Ḥājib et l'auteur d'ash-Shāmil rapportent ces avis « مِنْ غَيْرِ تَرْجِيحٍ » ; at-Tawḍīḥ : « وَلَمْ أَرَ هَذِهِ الْأَقْوَالَ مَعْزُوَّةً ». Al-Ḥaṭṭāb donne leurs auteurs d'après Ibn ʿArafa : « عَزَا ابْنُ عَرَفَةَ الْأَوَّلَ لِعَبْدِ الْحَقِّ وَالثَّانِيَ لِغَيْرِهِ وَالثَّالِثَ لِنَقْلِ ابْنِ بَشِيرٍ وَالرَّابِعَ لِبَعْضِ شُيُوخِ عَبْدِ الْحَقِّ ». Et lui-même : « وَالْقَوْلُ الرَّابِعُ أَحْوَطُ ». L'أَحْوَط (ahwat) est le plus prudent. Ibn ʿAbd as-Salām parle aussi de prudence, à propos de l'usage de l'eau dans le ghousl.",
+    aqwal: [
+      { auteur: "ʿAbd al-Ḥaqq (par Ibn ʿArafa)", avis: "Il fait le tayammoum, pour avoir une purification par la terre complète.", statut: "qawl" },
+      { auteur: "Un autre que ʿAbd al-Ḥaqq (par Ibn ʿArafa) ; Ibn ʿAbd al-Ḥakam et l'auteur d'an-Nawādir (par al-Dasūqī)", avis: "Il lave le sain et la plaie tombe.", statut: "qawl" },
+      { auteur: "Rapporté par Ibn Bashīr (Ibn ʿArafa)", avis: "Il fait le tayammoum si la plaie est plus étendue que le sain ; sinon il lave le sain.", statut: "qawl" },
+      { auteur: "Certains maîtres de ʿAbd al-Ḥaqq (Ibn ʿArafa)", avis: "Il fait les deux : il lave le sain, puis fait le tayammoum pour la plaie.", statut: "qawl" }
+    ],
+    muatamad: "Non désigné : al-Dardīr et al-Dasūqī exposent les quatre avis sans trancher ; Ibn al-Ḥājib et ash-Shāmil les rapportent « مِنْ غَيْرِ تَرْجِيحٍ ».",
+    tarjih_hattab: "« وَالْقَوْلُ الرَّابِعُ أَحْوَطُ ».",
+    tanbihat: [
+      "Selon le quatrième avis, on commence par l'eau, puis le tayammoum, pour ne pas séparer le tayammoum de la prière pour laquelle on se purifie (al-Dardīr).",
+      "Al-Dasūqī : si les ablutions elles-mêmes font craindre une maladie, le tayammoum suffit, selon Ibn Farḥūn ; de même pour le deuxième avis."
+    ],
+    divergences: [
+      "Point à comparer — l'auteur du deuxième avis : « لِغَيْرِهِ » (Ibn ʿArafa, dans Mawāhib) ; « وَهُوَ لِابْنِ عَبْدِ الْحَكَمِ وَصَاحِبِ النَّوَادِرِ » (al-Dasūqī).",
+      "Complément d'al-Dasūqī, sur le quatrième avis : ʿAj fait refaire les deux pour chaque prière ; al-Bunānī : seulement le tayammoum pour les prières suivantes, « إذْ لَا وَجْهَ لِإِعَادَةِ الْوُضُوءِ حَيْثُ لَمْ يَحْصُلْ نَاقِضٌ »."
+    ],
+    exemple: "Une femme a une large brûlure au dos qu'on ne peut ni mouiller ni couvrir. Pour le ghousl, les textes rapportent quatre façons de faire ; la plus prudente, selon al-Ḥaṭṭāb, est de laver tout le reste du corps, puis de faire le tayammoum.",
+    erreurs_frequentes: [
+      "Présenter un des quatre avis comme l'avis retenu de l'école.",
+      "Faire le tayammoum avant l'eau selon le quatrième avis.",
+      "Appliquer ces avis à une plaie du visage ou des mains (voir tah-01-10-07)."
+    ],
+    termes: [
+      { ar: "أَحْوَط", translit: "ahwat", def: "Le plus prudent : l'avis qui garantit le mieux que l'obligation est remplie." },
+      { ar: "طَهَارَةٌ تُرَابِيَّة", translit: "tahâratoun tourâbiyya", def: "Purification par la terre : le tayammoum." }
+    ],
+    quiz: [
+      { q: "Combien d'avis les textes rapportent-ils pour la plaie qu'on ne peut toucher, hors des membres du tayammoum ?", choix: ["Quatre", "Un seul", "Deux", "Six"], bonne: 0, explication: "Al-Dardīr : « فِي الْمَسْأَلَةِ أَرْبَعَةُ أَقْوَالٍ »." },
+      { q: "Quel avis al-Ḥaṭṭāb juge-t-il le plus prudent ?", choix: ["Le premier : le tayammoum", "Le deuxième : laver le sain seulement", "Le quatrième : faire les deux", "Le troisième : selon l'étendue"], bonne: 2, explication: "« وَالْقَوْلُ الرَّابِعُ أَحْوَطُ »." },
+      { q: "Selon le quatrième avis, que fait-on en premier ?", choix: ["Le tayammoum", "L'eau, sur le sain", "La prière", "On choisit"], bonne: 1, explication: "« وَيُقَدِّمُ الْمَائِيَّةَ »." },
+      { q: "Mise en situation : on vous demande l'avis retenu de l'école pour une telle plaie au dos. Que répondre d'après ces textes ?", choix: ["Le tayammoum, avis retenu", "Laver le sain, avis retenu", "Aucun avis n'est valable", "Les textes donnent quatre avis sans désigner le retenu ; al-Ḥaṭṭāb juge le quatrième plus prudent"], bonne: 3, explication: "« مِنْ غَيْرِ تَرْجِيحٍ » ; « وَالْقَوْلُ الرَّابِعُ أَحْوَطُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "363" },
+    alertes: [
+      "Attributions des quatre avis d'après Ibn ʿArafa (cité dans Mawāhib) ; at-Tawḍīḥ dit ne pas les avoir vues attribuées.",
+      "Lecture : la phrase d'Ibn ʿAbd as-Salām « الْأَحْوَطُ اسْتِعْمَالُ الْمَاءِ مِثْلُ مَا لَا يَصِلُ إلَيْهِ الصَّحِيحُ مِنْ جَسَدِهِ فِي الْغُسْلِ » (569/362) n'est pas claire ; elle n'est pas expliquée.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 166 (Shamela 21604, page 165)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-10-09",
+    kitab: "tah", bab: "01", fasl: "10", ordre: 9,
+    titre: "Attelle retirée ou tombée, même en prière : la remettre et l'essuyer",
+    titre_ar: "وَإِنْ نَزَعَهَا لِدَوَاءٍ، أَوْ سَقَطَتْ وَإِنْ بِصَلَاةٍ قَطَعَ وَرَدَّهَا وَمَسَحَ",
+    objectif: "Savoir ce que fait celui dont l'attelle (ou la bande, le turban) est ôtée ou tombe après l'essuyage, en particulier pendant la prière.",
+    matn: "وَإِنْ نَزَعَهَا لِدَوَاءٍ، أَوْ سَقَطَتْ وَإِنْ بِصَلَاةٍ قَطَعَ وَرَدَّهَا وَمَسَحَ",
+    regle_pratique: "Si l'attelle essuyée est ôtée (pour un remède) ou tombe, on la remet aussitôt et on l'essuie de nouveau ; si cela arrive pendant la prière, la prière est rompue : on remet l'attelle, on l'essuie et l'on recommence la prière, sans la reprendre là où on l'a laissée.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Ibn Rushd : s'il tarde jusqu'à ce que le temps soit long, « اسْتَأْنَفَ الْوُضُوءَ أَوْ التَّيَمُّمَ مِنْ أَوَّلِهِ »."
+    },
+    explication: "Al-ʿUtbiyya (audition de Saḥnūn) : celui qui a essuyé ses attelles et dont les attelles tombent pendant la prière « يَقْطَعُ مَا هُوَ فِيهِ وَيُعِيدُ الْجَبَائِرَ ثُمَّ يَمْسَحُ عَلَيْهَا ثُمَّ يَبْتَدِئُ الصَّلَاةَ » ; de même avec le tayammoum.\n\nIbn Rushd l'explique : l'essuyage remplaçait le lavage de l'endroit, « فَإِذَا سَقَطَتْ فِي الصَّلَاةِ انْتَقَضَتْ طَهَارَةُ ذَلِكَ الْمَوْضِعِ » ; on ne peut pas reprendre la prière là où on l'a laissée (بِنَاء, binâ'), « كَمَا لَا يَجُوزُ الْبِنَاءُ فِي الْحَدَثِ بِخِلَافِ الرُّعَافِ », et il ajoute : « وَهَذَا مِمَّا لَا أَعْلَمُ فِيهِ فِي الْمَذْهَبِ خِلَافًا ». Remettre l'attelle et l'essuyer ne vaut que si on le fait vite ; sinon on recommence la purification.\n\nUne remarque sans nom d'auteur : celui qui essuyait son turban, si le turban ou l'attelle tombe dans la prière, « وَجَبَ قَطْعُهَا وَمَسْحُ ذَلِكَ فِي الْحَالِ، وَإِنْ تَأَخَّرَ ذَلِكَ بَطَلَ وُضُوءُهُ؛ لِأَنَّهَا لُمْعَةٌ ». La لَمْعَة (lamʿa) est l'endroit resté sec. Al-Burzulī rapporte la même règle pour le ghousl, et at-Tilimsānī cite al-Bājī : « فَظُهُورُ أَصْلِهِ يُبْطِلُ حُكْمَهُ ».",
+    aqwal: [
+      { auteur: "Al-ʿUtbiyya (audition de Saḥnūn)", avis: "Il interrompt, remet les attelles, les essuie et recommence la prière ; de même avec le tayammoum.", statut: "non_precise" },
+      { auteur: "Ibn Rushd", avis: "Pas de reprise sur ce qui est fait ; on ne remet l'attelle et ne l'essuie que si c'est rapide, sinon on recommence la purification ; pas de divergence connue dans l'école.", statut: "non_precise" },
+      { auteur: "Al-Bājī (par at-Tilimsānī)", avis: "Quand l'endroit couvert réapparaît, l'essuyage sur l'écran perd son effet.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (وَإِنْ) كَانَ (بِصَلَاةٍ قَطَعَ) أَيْ بَطَلَتْ عَلَيْهِ وَعَلَى مَأْمُومِهِ وَلَا يَسْتَخْلِفُ », puis « (وَرَدَّهَا وَمَسَحَ) إنْ لَمْ يُطِلْ الزَّمَنَ أَوْ طَالَ نِسْيَانًا وَأَتَى بِنِيَّةٍ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La remarque sur le turban (« فَائِدَةٌ ») est donnée sans nom d'auteur.",
+      "Al-Ḥaṭṭāb renvoie à l'audition de Saḥnūn et à an-Nawādir (chapitre du mash sur les attelles)."
+    ],
+    divergences: [
+      "Point à comparer — le délai. Ibn Rushd : seulement si c'est rapide, sinon on recommence, sans distinguer l'oubli. Al-Dardīr : si le temps est long par oubli, on remet l'attelle avec l'intention ; al-Dasūqī : on suit la règle de la continuité des ablutions (oubli : reprise avec intention, même après longtemps ; exprès : reprise si c'est proche, sinon on recommence).",
+      "Complément d'al-Dardīr : la prière est nulle pour lui et pour ceux qui prient derrière lui, et il ne désigne pas de remplaçant (اِسْتِخْلَاف, istikhlâf) ; à la jumuʿa, si c'est l'un des douze, elle est nulle pour tous.",
+      "Complément d'al-Dasūqī : « لِدَوَاءٍ » n'est qu'un exemple, la règle vaut pour l'attelle ôtée exprès ou par oubli ; si l'attelle glisse mais que la bande reste sur la plaie, il reste pur ; si la bande quitte la plaie, l'essuyage est annulé même s'il la remet vite."
+    ],
+    exemple: "Pendant la prière, le pansement essuyé aux ablutions tombe du bras d'un homme. Il quitte la prière, remet aussitôt le pansement, le reessuie, et recommence la prière depuis le début.",
+    erreurs_frequentes: [
+      "Continuer la prière après la chute de l'attelle.",
+      "Reprendre la prière là où on l'a laissée, comme pour le saignement de nez.",
+      "Attendre longtemps avant de remettre et d'essuyer l'attelle."
+    ],
+    termes: [
+      { ar: "لَمْعَة", translit: "lamʿa", def: "Petit endroit resté sec dans un membre qu'on devait laver." },
+      { ar: "بِنَاء", translit: "binâ'", def: "Fait de reprendre la prière là où on l'a laissée, sans la recommencer." },
+      { ar: "اِسْتِخْلَاف", translit: "istikhlâf", def: "Fait, pour l'imam qui doit quitter la prière, de désigner un fidèle pour la poursuivre à sa place." },
+      { ar: "اِسْتِئْنَاف", translit: "isti'nâf", def: "Fait de recommencer un acte depuis le début (opposé à بِنَاء, la reprise là où on s'était arrêté)." }
+    ],
+    quiz: [
+      { q: "L'attelle tombe pendant la prière. Pourquoi ne peut-on pas reprendre la prière là où on l'a laissée ?", choix: ["Parce que la prière était surérogatoire", "Parce que la pureté de l'endroit est rompue, comme pour un ḥadath", "Parce que l'attelle est impure", "Parce qu'il faut un remplaçant"], bonne: 1, explication: "« انْتَقَضَتْ طَهَارَةُ ذَلِكَ الْمَوْضِعِ » ; « كَمَا لَا يَجُوزُ الْبِنَاءُ فِي الْحَدَثِ »." },
+      { q: "Mise en situation : un imam voit tomber l'attelle de son bras en pleine prière. Selon al-Dardīr, qu'en est-il de la prière de ceux qui le suivent ?", choix: ["Elle continue avec un remplaçant", "Elle continue sans lui", "Elle reste valable s'ils ne savent pas", "Elle est nulle aussi, sans remplaçant"], bonne: 3, explication: "« بَطَلَتْ عَلَيْهِ وَعَلَى مَأْمُومِهِ وَلَا يَسْتَخْلِفُ »." },
+      { q: "Selon Ibn Rushd, que fait celui qui tarde longtemps à remettre et à essuyer l'attelle ?", choix: ["Il essuie quand il veut", "Il fait le tayammoum seulement", "Il recommence ses ablutions ou son tayammoum", "Il ne fait rien"], bonne: 2, explication: "« اسْتَأْنَفَ الْوُضُوءَ أَوْ التَّيَمُّمَ مِنْ أَوَّلِهِ »." },
+      { q: "Que dit Ibn Rushd de la divergence dans l'école sur ce cas ?", choix: ["Il n'en connaît pas", "Il y a deux avis", "Il y a trois avis", "Il renvoie à ash-Shāfiʿī"], bonne: 0, explication: "« وَهَذَا مِمَّا لَا أَعْلَمُ فِيهِ فِي الْمَذْهَبِ خِلَافًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "363-364" },
+    alertes: [
+      "Lecture : Mawāhib (569/363) imprime « وَإِنَّمَا يَصِحُّ لَهُ وَأَنْ يُعِيدَ الْجَبَائِرَ » ; al-Bayān (21751, p. 144) a « وإنما يصح له أن يعيد الجبائر », sans « وَ » ; sens retenu d'après al-Bayān ; non cité (n° 650).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 166–167 (Shamela 21604, pages 165–166)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-10-10",
+    kitab: "tah", bab: "01", fasl: "10", ordre: 10,
+    titre: "Guérison : faire l'acte d'origine (laver, ou essuyer la tête)",
+    titre_ar: "وَإِنْ صَحَّ غَسَلَ وَمَسَحَ مُتَوَضِّئٌ رَأْسَهُ",
+    objectif: "Savoir ce que fait celui qui essuyait une plaie ou une attelle quand il guérit, et ce qui arrive s'il oublie ou tarde.",
+    matn: "وَإِنْ صَحَّ غَسَلَ وَمَسَحَ مُتَوَضِّئٌ رَأْسَهُ",
+    regle_pratique: "Quand la plaie guérit, celui qui est encore en état de pureté fait aussitôt l'acte d'origine sur l'endroit : il le lave s'il devait être lavé, il essuie sa tête aux ablutions ; s'il tarde, il suit la règle de la continuité, et s'il oublie et prie, il lave l'endroit et refait les prières.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "An-Nawādir : celui qui oublie de laver après la guérison et prie « فَلْيَغْسِلْهُ فَقَطْ وَيُعِيدُ مَا صَلَّى » ; s'il l'a laissé par ignorance ou négligence, il recommence le lavage."
+    },
+    explication: "Al-Ḥaṭṭāb : « يَعْنِي أَنَّ مَنْ أُبِيحَ لَهُ الْمَسْحُ إذَا صَحَّ غَسَلَ جُرْحَهُ إنْ كَانَ فِي الْأَصْلِ مَغْسُولًا », la tête comme le reste, par exemple pour la janâba, « وَمَسَحَ رَأْسَهُ فِي الْوُضُوءِ ». Le بُرْء (bour') est la guérison. Ibn ʿArafa, cité un peu avant : « وَيَجِبُ فِعْلُ الْأَصْلِ حِينَ الْبُرْءِ، وَتَأْخِيرُهُ تَرْكٌ لِلْمُوَالَاةِ ». La مُوَالَاة (mouwâlât) est la continuité.\n\nAn-Nawādir rapporte, par Ibn Ḥabīb, d'Ibn al-Mājishūn, Ibn ʿAbd al-Ḥakam et Aṣbagh : celui qui guérit, oublie de laver l'endroit et prie, si l'endroit n'est pas lavé ensuite par les ablutions, « فَلْيَغْسِلْهُ فَقَطْ وَيُعِيدُ مَا صَلَّى ». D'un autre livre : si les attelles tombent sans qu'il le sache, il lave l'endroit et refait les prières faites depuis, sauf celles qui ont suivi une nouvelle purification qui l'a lavé.\n\nIbn Bashīr : « فَلَوْ صَحَّ فِي الصَّلَاةِ قَطَعَ وَغَسَلَ مَا تَحْتَ الْجَبِيرَةِ أَوْ مَسَحَهُ وَابْتَدَأَ الصَّلَاةَ ».",
+    aqwal: [
+      { auteur: "Ibn ʿArafa", avis: "L'acte d'origine est obligatoire au moment de la guérison ; le retarder, c'est délaisser la continuité.", statut: "non_precise" },
+      { auteur: "Ibn al-Mājishūn, Ibn ʿAbd al-Ḥakam, Aṣbagh (an-Nawādir, par Ibn Ḥabīb)", avis: "Oubli après la guérison : il lave seulement l'endroit et refait ce qu'il a prié ; par ignorance ou négligence, il recommence le lavage.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr", avis: "Guéri pendant la prière : il l'interrompt, lave (ou essuie) l'endroit et recommence la prière.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (وَإِنْ) (صَحَّ) أَيْ بَرِئَ الْجُرْحُ وَمَا فِي مَعْنَاهُ وَهُوَ عَلَى طَهَارَتِهِ (غَسَلَ) الْمَحَلَّ إنْ كَانَ حَقُّهُ الْغَسْلَ », « وَبَنَى بِنِيَّةٍ إنْ نَسِيَ مُطْلَقًا وَإِنْ عَجَزَ مَا لَمْ يُطِلْ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "« مُتَوَضِّئٌ » : celui qui essuyait son turban aux ablutions essuie sa tête à la guérison ; dans le ghousl, la tête se lave."
+    ],
+    divergences: [
+      "Complément d'al-Dardīr : celui qui n'est plus en état de pureté à la guérison (junub, ou sans ablutions) refait tout le ghousl ou toutes les ablutions, et l'endroit y est compris.",
+      "Complément d'al-Dardīr : on essuie ce qui s'essuie à l'origine, comme le conduit de l'oreille (صِمَاخ, simâkh). Al-Dasūqī : « وَلَوْ قَالَ الْمُصَنِّفُ وَإِنْ صَحَّ فِعْلُ الْأَصْلِ كَانَ أَخْصَرَ وَأَشْمَلَ »."
+    ],
+    exemple: "Un homme essuyait depuis une semaine le pansement de son pied aux ablutions. Le médecin le lui retire : son pied est guéri. S'il a encore ses ablutions, il lave aussitôt ce pied ; s'il les a perdues, il refait des ablutions complètes.",
+    erreurs_frequentes: [
+      "Continuer d'essuyer l'endroit guéri jusqu'aux ablutions suivantes.",
+      "Croire qu'il faut toujours refaire toutes les ablutions à la guérison.",
+      "Oublier de laver l'endroit guéri et ne pas refaire les prières faites ensuite."
+    ],
+    termes: [
+      { ar: "بُرْء", translit: "bour'", def: "Guérison (« حِينَ الْبُرْءِ » : au moment de la guérison)." },
+      { ar: "مُوَالَاة", translit: "mouwâlât", def: "Continuité : enchaîner les membres des ablutions sans longue interruption ; aussi appelée immédiateté (fawr)." },
+      { ar: "صِمَاخ", translit: "simâkh", def: "Conduit de l'oreille." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un homme a encore ses ablutions quand on lui retire le pansement de sa main guérie. Que fait-il ?", choix: ["Rien jusqu'aux ablutions suivantes", "Il refait toutes ses ablutions", "Il lave aussitôt sa main", "Il essuie encore la main"], bonne: 2, explication: "« إذَا صَحَّ غَسَلَ جُرْحَهُ إنْ كَانَ فِي الْأَصْلِ مَغْسُولًا » ; Ibn ʿArafa : « حِينَ الْبُرْءِ »." },
+      { q: "Selon Ibn ʿArafa, que vaut le retard de l'acte d'origine après la guérison ?", choix: ["C'est délaisser la continuité", "C'est permis", "C'est recommandé", "Cela annule la prière déjà faite"], bonne: 0, explication: "« وَتَأْخِيرُهُ تَرْكٌ لِلْمُوَالَاةِ »." },
+      { q: "Selon an-Nawādir, celui qui a oublié de laver l'endroit guéri et a prié :", choix: ["Refait toutes ses ablutions et ne refait pas la prière", "Ne fait rien", "Essuie l'endroit", "Lave seulement l'endroit et refait ce qu'il a prié"], bonne: 3, explication: "« فَلْيَغْسِلْهُ فَقَطْ وَيُعِيدُ مَا صَلَّى »." },
+      { q: "Selon Ibn Bashīr, que fait celui qui guérit pendant la prière ?", choix: ["Il termine la prière", "Il l'interrompt, lave l'endroit et la recommence", "Il reprend là où il s'est arrêté", "Il fait le tayammoum"], bonne: 1, explication: "« قَطَعَ وَغَسَلَ مَا تَحْتَ الْجَبِيرَةِ أَوْ مَسَحَهُ وَابْتَدَأَ الصَّلَاةَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "364" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 166–167 (Shamela 21604, pages 165–166)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-10-syn",
+    type: "synthese",
+    kitab: "tah", bab: "01", fasl: "10",
+    titre: "Le mash sur l'attelle : quand, sur quoi, à quelle condition, et ce qui y met fin",
+    quiz: [
+      { q: "Quand essuie-t-on une plaie au lieu de la laver ?",
+        choix: ["Quand on craint, en la lavant, une maladie, son aggravation ou un retard de guérison", "Quand on est pressé", "Quand l'eau est froide", "Jamais : on la lave toujours"],
+        bonne: 0,
+        explication: "Voir la fiche 01." },
+      { q: "Dans quel ordre essuie-t-on ?",
+        choix: ["La bande, puis l'attelle, puis la plaie", "Au choix", "La plaie, sinon l'attelle, sinon la bande", "Seulement l'attelle"],
+        bonne: 2,
+        explication: "Voir les fiches 01 à 03." },
+      { q: "L'essuyage de l'attelle vaut-il pour le ghousl ?",
+        choix: ["Non, seulement pour les ablutions", "Oui, même si le ghousl est dû à un acte interdit", "Seulement si le ghousl est dû à un acte licite", "Seulement en voyage"],
+        bonne: 1,
+        explication: "Voir la fiche 04." },
+      { q: "À quelle condition lave-t-on le sain et essuie-t-on la plaie ?",
+        choix: ["Toujours", "Si la plaie est sur le visage", "Si l'on a de l'eau chaude", "Si la plus grande partie est saine, ou la moindre sans que son lavage nuise"],
+        bonne: 3,
+        explication: "Voir les fiches 05a et 05b." },
+      { q: "Il ne reste de sain qu'une main :",
+        choix: ["On lave la main et on essuie le reste", "On ne prie pas", "On fait le tayammoum", "On lave seulement le visage"],
+        bonne: 2,
+        explication: "Voir la fiche 05b." },
+      { q: "Une plaie du visage qu'on ne peut ni toucher ni couvrir, ni essuyer avec la terre :",
+        choix: ["On la laisse et l'on fait les ablutions avec le reste", "On fait le tayammoum", "On la lave malgré tout", "On ne prie pas"],
+        bonne: 0,
+        explication: "Voir la fiche 07." },
+      { q: "L'attelle tombe pendant la prière :",
+        choix: ["On continue la prière", "On reprend la prière là où on l'a laissée", "On termine puis on refait les ablutions", "On interrompt, on remet l'attelle, on l'essuie et l'on recommence la prière"],
+        bonne: 3,
+        explication: "Voir la fiche 09." },
+      { q: "La plaie guérit alors qu'on est encore en état de pureté :",
+        choix: ["On attend les ablutions suivantes", "On fait aussitôt l'acte d'origine sur l'endroit", "On refait toujours tout le ghousl", "On continue d'essuyer"],
+        bonne: 1,
+        explication: "Voir la fiche 10." }
+    ]
+  }
+  /* FIN-UNITE-73 */
 ]);
