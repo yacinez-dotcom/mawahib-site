@@ -1,9 +1,0 @@
-Unité 76 refaite — fichiers à copier dans le dépôt mawahib-site (en remplaçant ou en ajoutant) :
-
-  data/lecons/tah/tah-01-p37.js                   (nouveau : v23.0r, 8 fiches tah-01-11-13 à -18)
-  docs/verifications/tah-01-unite76-refaite.md    (nouveau : rapport de vérification)
-  docs/MISE-A-JOUR-unite98.md                     (mis à jour : il ne manque plus que sal-01-p1 et sal-01-p2)
-
-Aucun autre fichier ne change (plan.js, glossaires et manifeste sont déjà à jour).
-
-Commit proposé : git add -A && git commit -m "Unité 76 refaite : tah-01-p37 (signes de la pureté)" && git push
