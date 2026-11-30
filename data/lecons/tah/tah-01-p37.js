@@ -1,7 +1,11 @@
-/* Données — Kitāb al-Ṭahāra, bāb 01 (tah-01) : « بَابٌ يُرْفَعُ الْحَدَثُ وَحُكْمُ الْخَبَثِ » — partie 37 — v23.0r
+/* Données — Kitāb al-Ṭahāra, bāb 01 (tah-01) : « بَابٌ يُرْفَعُ الْحَدَثُ وَحُكْمُ الْخَبَثِ » — partie 37 — v23.1r
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl tah-01-11 (le ḥayḍ), à partir de tah-01-11-13 (unité 76) — t. 1, p. 370 et suivantes.
+   v23.1r : unité 77 refaite le 2026-11-30 (la v23.1 du 2026-11-28 est perdue) — tah-01-11-19, -20a, -20b, -21, -22, -23, -24,
+          -25 (Mawāhib, t. 1, p. 373–375 ; al-Dardīr / al-Dasūqī, t. 1, p. 173–174), d'après les sources relues sur Shamela et le
+          rapport d'origine (docs/verifications/tah-01-unite77.md : mêmes fiches, mêmes positions de quiz) ; 20 découpé en deux
+          questions (« هُمَا مَسْأَلَتَانِ ») ; matn de 21, 22, 24 et 25 lus à l'accusatif (n° 723, 727, 731, 732).
    v23.0r : unité 76 refaite le 2026-11-30 (la v23.0 du 2026-11-28 est perdue) — tah-01-11-13, -14, -14b, -15, -16, -16b, -17,
           -18 (Mawāhib, t. 1, p. 370–373 ; al-Dardīr / al-Dasūqī, t. 1, p. 171–173), d'après les sources relues sur Shamela et le
           rapport d'origine (docs/verifications/tah-01-unite76.md : mêmes fiches, mêmes positions de quiz) ; 14b et 16b d'après
@@ -460,6 +464,431 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 173 (Shamela 21604, page 172)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-76 */
+  {
+    id: "tah-01-11-19",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 19,
+    titre: "Ni sous le pagne : entre le nombril et le genou",
+    titre_ar: "أَوْ تَحْتَ إزَارٍ",
+    objectif: "Savoir quelle partie du corps de la femme en règles est interdite au mari et de quoi il peut jouir.",
+    matn: "أَوْ تَحْتَ إزَارٍ",
+    regle_pratique: "Pendant les règles, le mari n'a pas de rapport dans la zone que couvre le pagne, entre le nombril et le genou ; il peut jouir du reste de son corps, au-dessus et en dessous.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Le إِزَار (izâr) est le pagne, qui couvre le corps de la taille vers le bas. Al-Dardīr précise la zone : « يَعْنِي أَنَّهُ يَحْرُمُ الِاسْتِمْتَاعُ بِمَا بَيْنَ السُّرَّةِ وَالرُّكْبَةِ ». La سُرَّة (sourra) est le nombril, la رُكْبَة (roukba) le genou ; tous deux sont hors de la zone. L'اِسْتِمْتَاع (istimtâʿ) est toute jouissance que le mari prend avec sa femme. Le reste est permis : « وَيَجُوزُ بِمَا عَدَا ذَلِكَ كَالِاسْتِمْتَاعِ بِيَدِهَا وَصَدْرِهَا ».\n\nAl-Ḥaṭṭāb cite Ibn Yūnus, d'après Mālik : « وَالْحَائِضُ تَشُدُّ إزَارَهَا وَشَأْنُهُ بِأَعْلَاهَا », rapporté du Prophète, dans al-Bukhārī et le Muwaṭṭaʾ. Ibn al-Qāsim l'explique : « أَيْ: يُجَامِعُهَا فِي أَعْكَانِهَا وَبَطْنِهَا ». Les أَعْكَان (aʿkân) sont les plis du ventre. Ibn Bashīr : « لَا خِلَافَ فِي جَوَازِ الْوَطْءِ فِيمَا فَوْقَ الْإِزَارِ ».\n\nIbn Ghāzī tire du matn que l'اِسْتِمْنَاء (istimnâ') par la main de l'épouse est permis, sans le trouver dit par un malikite ; al-Ḥaṭṭāb : « وَلَا شَكَّ فِي جَوَازِهِ ».",
+    aqwal: [
+      { auteur: "Mālik (par Ibn Yūnus) ; at-Tawḍīḥ", avis: "Ce qui est au-dessus du pagne est permis, ce qui est dessous est interdit.", statut: "mashhur" },
+      { auteur: "Aṣbagh (at-Tawḍīḥ ; al-Muqaddimāt) ; Ibn Ḥabīb et Aṣbagh l'allègent (Ibn ʿArafa)", avis: "Le rapport hors du sexe, sous le pagne, est permis ; l'interdiction protège seulement de ce qui y mène.", statut: "qawl" },
+      { auteur: "Ibn Bashīr", avis: "Pas de divergence sur la permission au-dessus du pagne.", statut: "non_precise" },
+      { auteur: "Ibn Ghāzī", avis: "La lettre du matn permet l'istimnâʾ par la main de l'épouse ; aucun malikite ne l'a dit expressément, Abū Ḥāmid (al-Iḥyāʾ) l'a dit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr (interdit entre le nombril et le genou, permis ailleurs) ; al-Dasūqī : « فَظَهَرَ مِنْ هَذَا أَنَّ الْوَطْءَ فِيمَا تَحْتَ الْإِزَارِ سَوَاءٌ كَانَ فَرْجًا أَوْ غَيْرَهُ حَرَامٌ بِاتِّفَاقٍ ».",
+    tarjih_hattab: "Sur l'istimnâʾ par la main de l'épouse : « وَلَا شَكَّ فِي جَوَازِهِ، وَعُمُومُ نُصُوصِهِمْ كَالصَّرِيحَةِ فِي ذَلِكَ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb répond à Ibn Ghāzī par la parole de Mālik et son explication par Ibn al-Qāsim : « أَوْ مَا شَاءَ مِنْهَا مِمَّا هُوَ أَعْلَاهَا »."
+    ],
+    divergences: [
+      "Point à comparer : la caresse sans rapport sous le pagne. Al-Dardīr l'interdit, « وَلَوْ عَلَى حَائِلٍ ». Al-Bunānī rapporte d'Ibn ʿĀshir et d'al-Misnāwī que seul le rapport y est interdit : « نُصُوصُ الْأَئِمَّةِ تَدُلُّ عَلَى أَنَّ الَّذِي يُمْنَعُ تَحْتَ الْإِزَارِ هُوَ الْوَطْءُ فَقَطْ ». Al-Dasūqī conclut à deux avis, « وَمَشْهُورُهُمَا الْمَنْعُ كَمَا ذَكَرَهُ ح », d'après le Sharḥ al-Waraqāt d'al-Ḥaṭṭāb ; Mawāhib n'en parle pas ici.",
+      "Complément d'al-Dasūqī : le regard n'est pas interdit, « وَأَمَّا النَّظَرُ لِمَا تَحْتَ الْإِزَارِ وَلَوْ الْفَرْجِ فَلَا حُرْمَةَ فِيهِ »."
+    ],
+    exemple: "Pendant les règles de sa femme, un mari peut l'enlacer, l'embrasser et jouir de son ventre au-dessus du nombril ; il évite toute la zone entre le nombril et le genou.",
+    erreurs_frequentes: [
+      "Croire que seul le sexe est interdit pendant les règles.",
+      "Croire que tout contact avec l'épouse en règles est interdit.",
+      "Croire qu'un tissu entre eux rend permis le rapport sous le pagne."
+    ],
+    termes: [
+      { ar: "إِزَار", translit: "izâr", def: "Pagne : pièce d'étoffe qui couvre le corps de la taille vers le bas." },
+      { ar: "سُرَّة", translit: "sourra", def: "Nombril." },
+      { ar: "رُكْبَة", translit: "roukba", def: "Genou." },
+      { ar: "اِسْتِمْتَاع", translit: "istimtâʿ", def: "Jouissance : tout plaisir que le mari prend avec sa femme, rapport ou caresse." },
+      { ar: "أَعْكَان", translit: "aʿkân", def: "Plis du ventre (pluriel de عُكْنَة)." },
+      { ar: "اِسْتِمْنَاء", translit: "istimnâ'", def: "Fait de provoquer l'émission du sperme autrement que par le rapport." }
+    ],
+    quiz: [
+      { q: "Quelle zone est interdite au rapport pendant les règles, selon al-Dardīr ?", choix: ["Le seul sexe", "Le dos", "Entre le nombril et le genou", "Tout le corps"], bonne: 2, explication: "« يَحْرُمُ الِاسْتِمْتَاعُ بِمَا بَيْنَ السُّرَّةِ وَالرُّكْبَةِ »." },
+      { q: "Selon Ibn al-Qāsim, que veut dire « et à lui ce qui est au-dessus » ?", choix: ["Qu'il doit s'éloigner d'elle", "Qu'il peut seulement lui parler", "Qu'elle doit porter deux pagnes", "Qu'il peut jouir des plis du ventre, du ventre et de ce qui est au-dessus"], bonne: 3, explication: "« أَيْ: يُجَامِعُهَا فِي أَعْكَانِهَا وَبَطْنِهَا، أَوْ مَا شَاءَ مِنْهَا مِمَّا هُوَ أَعْلَاهَا »." },
+      { q: "Mise en situation : un mari veut une caresse sans rapport sous le pagne de sa femme en règles. Selon al-Dasūqī, quel est l'avis mashhūr ?", choix: ["C'est interdit, même par-dessus un tissu", "C'est permis sans réserve", "C'est recommandé", "C'est permis s'il n'y a plus de sang"], bonne: 0, explication: "« وَمَشْهُورُهُمَا الْمَنْعُ كَمَا ذَكَرَهُ ح »." },
+      { q: "Quel est l'avis d'al-Ḥaṭṭāb sur l'istimnâʾ par la main de l'épouse en règles ?", choix: ["Il l'interdit", "Il n'a aucun doute qu'il est permis", "Il le juge réprouvé", "Il ne se prononce pas"], bonne: 1, explication: "« وَلَا شَكَّ فِي جَوَازِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "373-374" },
+    alertes: [
+      "Citation abrégée (n° 721, précisé) : Mawāhib cite Ibn Ghāzī ainsi : « ظَاهِرُهُ أَنَّهُ يَجُوزُ لَهُ الِاسْتِمْنَاءُ بِيَدِهَا » (569/372) ; Ibn Ghāzī (14605, p. 50) : « يجوز له الاستمتاع بكلِّ ما عدا ذلك منها حتى الاستمناء بيدها ». Même sens.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 173 (Shamela 21604, page 172)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-20a",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 20,
+    titre: "Après l'arrêt du sang : pas de rapport avant le ghousl",
+    titre_ar: "وَلَوْ بَعْدَ نَقَاءٍ",
+    objectif: "Savoir que l'interdiction du rapport dure après l'arrêt du sang, jusqu'au ghousl.",
+    matn: "وَلَوْ بَعْدَ نَقَاءٍ",
+    regle_pratique: "Même après l'arrêt du sang, le mari n'a pas de rapport avec sa femme (ni sous le pagne) tant qu'elle n'a pas fait son ghousl : c'est l'avis mashhūr.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Al-Ḥaṭṭāb lit deux questions dans ce segment : « هُمَا مَسْأَلَتَانِ ». Cette fiche traite la première ; la seconde (le tayammoum) est à la fiche suivante.\n\nLe نَقَاء (naqâ') est l'arrêt du sang. Ibn ʿArafa rapporte trois avis sur le rapport après l'arrêt du sang et avant le غُسْل (ghousl) : « الْمَشْهُورُ الْمَنْعُ ». La permission est rapportée d'Ibn Nāfiʿ dans al-Mabsūṭa, et ʿIyāḍ dit que certains Bagdadiens ont lu ainsi la parole de Mālik. Le troisième avis, la réprobation, est d'Ibn Bukayr.\n\nAl-Dardīr : « وَيَسْتَمِرُّ الْمَنْعُ (وَلَوْ بَعْدَ نَقَاءٍ) مِنْ الْحَيْضِ ». Selon al-Dasūqī, l'interdiction qui continue vaut pour le sexe et pour la zone sous le pagne.",
+    aqwal: [
+      { auteur: "Mashhūr (Ibn ʿArafa ; at-Tawḍīḥ)", avis: "Le rapport reste interdit jusqu'au ghousl.", statut: "mashhur" },
+      { auteur: "Ibn Nāfiʿ (al-Mabsūṭa) ; lecture de certains Bagdadiens selon ʿIyāḍ", avis: "Le rapport est permis dès l'arrêt du sang.", statut: "qawl" },
+      { auteur: "Ibn Bukayr", avis: "Le rapport est réprouvé avant le ghousl.", statut: "shadh" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « وَيَسْتَمِرُّ الْمَنْعُ (وَلَوْ بَعْدَ نَقَاءٍ) » ; al-Dasūqī : « وَرَدَّ الْمُصَنِّفُ بِلَوْ عَلَى ابْنِ نَافِعٍ الْقَائِلِ بِجَوَازِ وَطْءِ الْفَرْجِ وَمَا تَحْتَ الْإِزَارِ بَعْدَ النَّقَاءِ », et sur Ibn Bukayr.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "At-Tawḍīḥ (14442, p. 251) qualifie l'avis d'Ibn Bukayr : « وهو أن الشاذَّ قولُ ابن بُكَيْرٍ »."
+    ],
+    divergences: [
+      "Concordance : al-Ḥaṭṭāb (mashhūr) et al-Dardīr maintiennent l'interdiction après l'arrêt du sang.",
+      "Complément d'al-Dasūqī : l'interdiction maintenue porte aussi sur la zone sous le pagne, « فَالْمُبَالَغَةُ رَاجِعَةٌ لِوَطْءِ الْفَرْجِ وَلِمَا تَحْتَ الْإِزَارِ »."
+    ],
+    exemple: "Le soir, une femme constate la sécheresse et pense se laver le lendemain matin. Son mari attend qu'elle ait fait son ghousl pour avoir un rapport avec elle.",
+    erreurs_frequentes: [
+      "Croire que le rapport est permis dès l'arrêt du sang.",
+      "Croire que seul le sexe reste interdit après l'arrêt du sang.",
+      "Prendre la réprobation d'Ibn Bukayr pour l'avis de l'école."
+    ],
+    termes: [
+      { ar: "نَقَاء", translit: "naqâ'", def: "Netteté : jours où la femme ne voit pas de sang." },
+      { ar: "غُسْل", translit: "ghousl", def: "Lavage majeur : purification de tout le corps, distincte des ablutions." }
+    ],
+    quiz: [
+      { q: "Le sang s'est arrêté, mais elle ne s'est pas lavée. Quel est l'avis mashhūr sur le rapport ?", choix: ["Interdit", "Permis", "Réprouvé seulement", "Permis la nuit"], bonne: 0, explication: "« الْمَشْهُورُ الْمَنْعُ »." },
+      { q: "Qui permet le rapport après l'arrêt du sang, avant le ghousl (al-Mabsūṭa) ?", choix: ["Ibn Bukayr", "Mālik", "Ibn Nāfiʿ", "Ibn al-Qāsim"], bonne: 2, explication: "« وَالْجَوَازُ فِي الْمَبْسُوطَةِ عَنْ ابْنِ نَافِعٍ »." },
+      { q: "Quel avis at-Tawḍīḥ qualifie-t-il d'isolé (shādhdh) ?", choix: ["L'interdiction", "La réprobation, avis d'Ibn Bukayr", "La permission d'Ibn Nāfiʿ", "Aucun"], bonne: 1, explication: "« الشاذَّ قولُ ابن بُكَيْرٍ »." },
+      { q: "Mise en situation : une femme voit la sécheresse le soir et compte se laver le lendemain. Son mari peut-il avoir un rapport avec elle cette nuit ?", choix: ["Oui, puisque le sang a cessé", "Oui, s'il fait ses ablutions", "Oui, mais c'est réprouvé selon le mashhūr", "Non, pas avant son ghousl"], bonne: 3, explication: "« وَيَسْتَمِرُّ الْمَنْعُ (وَلَوْ بَعْدَ نَقَاءٍ) »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "374" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 173 (Shamela 21604, page 172)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-20b",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 20,
+    titre: "Le tayammoum ne permet pas le rapport, sauf longue attente",
+    titre_ar: "وَتَيَمُّمٍ",
+    objectif: "Savoir que le tayammoum de fin de règles ne rend pas le rapport permis, sauf quand l'absence d'eau dure et nuit.",
+    matn: "وَتَيَمُّمٍ",
+    regle_pratique: "Le tayammoum fait à la fin des règles, faute d'eau, ne rend pas le rapport permis (avis mashhūr) ; mais si l'absence d'eau dure et nuit au mari, comme en long voyage, le rapport devient permis, et il est recommandé qu'elle fasse d'abord le tayammoum avec l'intention de se purifier des règles.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "C'est la seconde question du segment : « وَالْمَسْأَلَةُ الثَّانِيَةُ جَوَازُ الْوَطْءِ بَعْدَ النَّقَاءِ وَالتَّيَمُّمِ إذَا لَمْ يَجِدْ الْمَاءَ ». Le تَيَمُّم (tayammoum) est l'ablution sèche, faite avec la terre pure. Al-Ḥaṭṭāb : « مَذْهَبُ الْمُدَوَّنَةِ الْمَنْعُ وَهُوَ الْمَشْهُورُ ». Ibn Shaʿbān le permet ; Ibn ʿAbd as-Salām a choisi cet avis.\n\nAl-Dardīr explique : le tayammoum permet la prière, mais « لَا يَرْفَعُ الْحَدَثَ وَلَا بُدَّ مِنْ التَّطْهِيرِ بِالْمَاءِ ».\n\nAl-Lakhmī fait une exception : « وَإِنْ كَانَ فِي سَفَرٍ، وَلَمْ يَجِدْ مَاءً وَطَالَ السَّفَرُ جَازَ لَهُ أَنْ يُصِيبَهَا ». Il recommande qu'elle fasse d'abord le tayammoum avec l'intention de se purifier des règles.",
+    aqwal: [
+      { auteur: "La Mudawwana", avis: "Le rapport reste interdit après le tayammoum.", statut: "mashhur" },
+      { auteur: "Ibn Shaʿbān (choisi par Ibn ʿAbd as-Salām)", avis: "Le rapport est permis après le tayammoum.", statut: "qawl" },
+      { auteur: "Al-Lakhmī", avis: "En long voyage sans eau, le rapport est permis ; il est recommandé qu'elle fasse d'abord le tayammoum.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, l'interdiction dure après le tayammoum, « إلَّا لِطُولٍ يَحْصُلُ بِهِ ضَرَرٌ فَلَهُ الْوَطْءُ بَعْدَ التَّيَمُّمِ نَدْبًا ».",
+    tarjih_hattab: "Il approuve l'exception d'al-Lakhmī : « انْتَهَى وَهُوَ ظَاهِرٌ ».",
+    tanbihat: [
+      "Tanbīh d'al-Ḥaṭṭāb : l'exception de la longue attente, d'après al-Lakhmī (voir l'explication)."
+    ],
+    divergences: [
+      "Concordance : al-Dardīr reprend l'exception de la longue attente qui nuit, comme al-Lakhmī cité par al-Ḥaṭṭāb.",
+      "Point à comparer : le tayammoum avant le rapport. Al-Lakhmī et al-Dardīr le disent recommandé ; al-Dasūqī : « قَدْ يُقَالُ مُقْتَضَى النَّظَرِ أَنْ يَكُونَ التَّيَمُّمُ وَاجِبًا », puis justifie la recommandation."
+    ],
+    exemple: "Un couple voyage longtemps dans une région sans eau. La femme sort de ses règles : faute d'eau, elle fait le tayammoum avec l'intention de se purifier des règles ; le rapport est alors permis. Dans une ville où l'eau se trouve, le tayammoum ne suffirait pas.",
+    erreurs_frequentes: [
+      "Croire que le tayammoum, qui permet la prière, permet aussi le rapport.",
+      "Croire que le rapport reste interdit même en long voyage sans eau.",
+      "Attribuer à la Mudawwana la permission d'Ibn Shaʿbān."
+    ],
+    termes: [
+      { ar: "تَيَمُّم", translit: "tayammoum", def: "Ablution sèche, faite avec la terre pure quand l'eau manque ou ne peut être utilisée." },
+      { ar: "نَقَاء", translit: "naqâ'", def: "Netteté : jours où la femme ne voit pas de sang." }
+    ],
+    quiz: [
+      { q: "Après l'arrêt du sang, faute d'eau, elle fait le tayammoum. Quel est l'avis mashhūr sur le rapport ?", choix: ["Il est permis", "Il reste interdit (avis de la Mudawwana)", "Il est réprouvé", "Il est permis la nuit"], bonne: 1, explication: "« مَذْهَبُ الْمُدَوَّنَةِ الْمَنْعُ وَهُوَ الْمَشْهُورُ »." },
+      { q: "Qui permet le rapport après le tayammoum ?", choix: ["Mālik", "Al-Lakhmī, en toute situation", "Ibn Nāfiʿ", "Ibn Shaʿbān, avis choisi par Ibn ʿAbd as-Salām"], bonne: 3, explication: "« وَقَالَ ابْنُ شَعْبَانَ: يَجُوزُ. اخْتَارَهُ ابْنُ عَبْدِ السَّلَامِ »." },
+      { q: "Mise en situation : en long voyage sans eau, la femme est sortie de ses règles. Selon al-Lakhmī, que peuvent-ils faire ?", choix: ["Le rapport est permis ; il est recommandé qu'elle fasse d'abord le tayammoum", "Ils attendent l'eau, quelle que soit la durée", "Le rapport est permis, et le tayammoum lui est interdit", "Elle doit attendre quinze jours"], bonne: 0, explication: "« جَازَ لَهُ أَنْ يُصِيبَهَا وَاسْتُحِبَّ لَهَا أَنْ تَتَيَمَّمَ قَبْلُ »." },
+      { q: "Pourquoi le tayammoum ne suffit-il pas, selon al-Dardīr ?", choix: ["Il ne permet pas la prière", "Il est fait par le mari", "Il ne lève pas l'état d'impureté : l'eau est nécessaire", "Il est fait la nuit"], bonne: 2, explication: "« لَا يَرْفَعُ الْحَدَثَ وَلَا بُدَّ مِنْ التَّطْهِيرِ بِالْمَاءِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "374" },
+    alertes: [
+      "Mot altéré (n° 722, précisé) : le lemme d'al-Dasūqī porte « فَلَهُ الْوَطْءُ بِعَدَمِ التَّيَمُّمِ نَدْبًا » (21604/172) ; le sharḥ, même page : « فَلَهُ الْوَطْءُ بَعْدَ التَّيَمُّمِ نَدْبًا » ; al-ʿAdawī (91, p. 207) : « بَعْدَ أَنْ يَتَيَمَّمَ ». Lire baʿda (après).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 173 (Shamela 21604, page 172)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-21",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 21,
+    titre: "Pendant les règles, aucun ghousl ne lève son état, même la janâba",
+    titre_ar: "وَرَفْعَ حَدَثِهَا، وَلَوْ جَنَابَةً",
+    objectif: "Savoir qu'un lavage fait pendant le sang ne lève pas l'impureté des règles, ni, selon le mashhūr, celle de la janāba.",
+    matn: "وَرَفْعَ حَدَثِهَا، وَلَوْ جَنَابَةً",
+    regle_pratique: "Tant que le sang coule, aucun lavage ne lève l'impureté des règles ; selon le mashhūr, il ne lève pas non plus celle de la janāba : le ghousl de janāba fait pendant les règles ne compte pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Pour l'impureté des règles elles-mêmes, il y a accord : « أَمَّا رَفْعُ حَدَثِهَا مِنْ الْحَيْضِ فَمُتَّفَقٌ عَلَيْهِ », selon ʿAbd al-Wahhāb et Ibn Rushd. Ibn Rushd : le lavage « لَا يَرْفَعُ حُكْمَ الْحَدَثِ مِنْ جِهَتِهِمَا مَا دَامَا مُتَّصِلَيْنِ ». Une phrase sans auteur sûr ajoute l'impureté mineure (alerte n° 726).\n\nPour la جَنَابَة (janâba), il y a divergence : « فَالْمَشْهُورُ أَنَّهُ لَا يَرْتَفِعُ وَقِيلَ إنَّهُ يَرْتَفِعُ ». At-Tawḍīḥ en donne l'enjeu : « وَفَائِدَةُ الْخِلَافِ فِي إبَاحَةِ الْقِرَاءَةِ بِالْغُسْلِ ». Un troisième avis distingue selon ce qui est venu en second.\n\nIbn Rushd, dans al-Muqaddimāt, rapporte trois avis pour la femme junub qui a ensuite ses règles. Le premier : elle peut lire le Coran ظَاهِرًا (zâhiran), par cœur, sans se laver ; il le juge « وَهُوَ الصَّوَابُ ».",
+    aqwal: [
+      { auteur: "ʿAbd al-Wahhāb ; Ibn Rushd (al-Muqaddimāt)", avis: "Accord : le lavage pendant le sang ne lève pas l'impureté des règles.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (n° 726)", avis: "Pas de divergence connue : l'impureté mineure n'est pas levée non plus.", statut: "non_precise" },
+      { auteur: "Mashhūr (al-Ḥaṭṭāb ; at-Tawḍīḥ)", avis: "L'impureté de la janāba n'est pas levée pendant les règles.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (« وَقِيلَ »)", avis: "L'impureté de la janāba est levée par le ghousl.", statut: "qawl" },
+      { auteur: "Troisième avis (at-Tawḍīḥ)", avis: "Si la janāba est venue après les règles, le ghousl ne compte pas ; si les règles sont venues après la janāba, il compte.", statut: "qawl" },
+      { auteur: "Ibn Rushd, premier avis", avis: "L'état de janāba est levé avec les règles : elle peut lire par cœur sans se laver.", statut: "rajih" },
+      { auteur: "Ibn Rushd, deuxième et troisième avis", avis: "Elle ne lit pas par cœur, même lavée de la janāba ; ou elle ne lit qu'après ce lavage.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « فَلَا يَصِحُّ غُسْلُهَا حَالَ حَيْضِهَا إذَا نَوَتْ رَفْعَ حَدَثِ الْحَيْضِ » ni pour la janāba ; al-Dasūqī : « فَإِنَّ الْحَيْضَ يَمْنَعُ حَدَثَ الْجَنَابَةِ عَلَى الْمَشْهُورِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb tire d'at-Tawḍīḥ : « فَيُفْهَمُ مِنْ كَلَامِهِ أَنَّ الْحَائِضَ إذَا كَانَتْ جُنُبًا لَا تَقْرَأُ ».",
+      "Il signale une erreur de copie dans un commentaire : « وَوَقَعَ فِيمَا رَأَيْت مِنْ نُسَخِ الشَّرْحِ الصَّغِيرِ عَكْسُ النَّقْلِ » ; le grand et le moyen commentaires sont justes (le texte ne nomme pas leur auteur)."
+    ],
+    divergences: [
+      "Concordance : al-Ḥaṭṭāb et al-Dardīr / al-Dasūqī retiennent que la janāba n'est pas levée pendant les règles (mashhūr).",
+      "Point à comparer : la conséquence sur la lecture. Al-Dasūqī : « فَعَلَى الْمَشْهُورِ تُمْنَعُ مِنْ الْقِرَاءَةِ », pour la femme qui s'est lavée de la janāba pendant les règles puis dont le sang a cessé. Ibn Rushd juge juste que la janāba soit levée avec les règles. Voir aussi tah-01-11-25."
+    ],
+    exemple: "Une femme en état de janāba a ses règles le lendemain. Si elle se lave de la janāba pendant que le sang coule, ce lavage ne compte pas selon le mashhūr : elle fera un seul ghousl à la fin de ses règles.",
+    erreurs_frequentes: [
+      "Croire qu'un ghousl fait pendant le sang avance la purification.",
+      "Croire que le ghousl de janāba pendant les règles est valide selon l'avis mashhūr.",
+      "Confondre l'impureté des règles, qui n'est levée qu'après l'arrêt du sang, avec la permission de lire."
+    ],
+    termes: [
+      { ar: "جَنَابَة", translit: "janâba", def: "État de celui qui doit faire le ghousl après un rapport ou la sortie du sperme." },
+      { ar: "ظَاهِرًا", translit: "zâhiran", def: "Par cœur : lire le Coran de mémoire, sans le muṣḥaf." }
+    ],
+    quiz: [
+      { q: "Le lavage fait pendant le sang lève-t-il l'impureté des règles ?", choix: ["Oui, s'il est fait avec intention", "Oui, s'il est fait la nuit", "Seulement selon le mashhūr", "Non : il y a accord sur ce point"], bonne: 3, explication: "« أَمَّا رَفْعُ حَدَثِهَا مِنْ الْحَيْضِ فَمُتَّفَقٌ عَلَيْهِ »." },
+      { q: "Selon le mashhūr, la femme en règles qui fait le ghousl de la janāba lève-t-elle sa janāba ?", choix: ["Oui", "Non", "Oui, si la janāba est venue après les règles", "Seulement en voyage"], bonne: 1, explication: "« فَالْمَشْهُورُ أَنَّهُ لَا يَرْتَفِعُ »." },
+      { q: "Mise en situation : une femme junub a ensuite ses règles. Selon l'avis qu'Ibn Rushd juge juste, peut-elle réciter le Coran par cœur sans se laver ?", choix: ["Oui : l'état de janāba est levé avec les règles", "Non, jamais", "Oui, après un ghousl de janāba seulement", "Seulement après la fin des règles"], bonne: 0, explication: "« لِأَنَّ حُكْمَ الْجَنَابَةِ مُرْتَفِعٌ مِنْ الْحَيْضِ وَهُوَ الصَّوَابُ »." },
+      { q: "Selon at-Tawḍīḥ, quel est l'enjeu de la divergence sur la janāba ?", choix: ["Le rattrapage du jeûne", "L'entrée à la mosquée", "La permission de lire le Coran grâce au ghousl", "Le divorce"], bonne: 2, explication: "« وَفَائِدَةُ الْخِلَافِ فِي إبَاحَةِ الْقِرَاءَةِ بِالْغُسْلِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "374" },
+    alertes: [
+      "Cas du matn (n° 723, corrigé) : le « ص » porte « وَرَفْعِ حَدَثِهَا » (569/373) ; Ibn Ghāzī (14605, p. 50) : « ورَفْعَ حَدَثِهَا », complément de « وَمَنَعَ ». Lu à l'accusatif.",
+      "Mot différent (n° 724, corrigé) : la citation d'al-Muqaddimāt porte « أَنَّ الطُّهْرَ مِنْ الْحَيْضِ وَالنِّفَاسِ » (569/373) ; al-Muqaddimāt (21735, p. 128) : « أن التطهر منهما ». Lu « le lavage ».",
+      "Préposition (n° 725, corrigé) : Mawāhib porte « مُرْتَفِعٌ مِنْ الْحَيْضِ » (569/373) ; al-Muqaddimāt (21735, p. 129) : « مرتفع مع الحيض ». Lu « levé avec les règles ».",
+      "Auteur incertain (n° 726, non résolu) : la phrase sur l'impureté mineure suit une citation close (569/373) ; elle manque dans al-Muqaddimāt (21735, p. 128). Rapportée sans attribution ; sans effet sur la règle.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 173–174 (Shamela 21604, pages 172–173)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-22",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 22,
+    titre: "Ne pas entrer à la mosquée",
+    titre_ar: "وَدُخُولَ مَسْجِدٍ",
+    objectif: "Savoir que la femme en règles n'entre pas à la mosquée, même pour la traverser, sauf excuse.",
+    matn: "وَدُخُولَ مَسْجِدٍ",
+    regle_pratique: "La femme en règles n'entre pas à la mosquée, ni pour y rester ni pour la traverser, sauf excuse, comme la peur pour sa personne ou ses biens.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Ibn Rushd compte l'entrée à la mosquée parmi les points d'accord, sans distinguer le مُكْث (moukth), le séjour, du simple passage. Al-Ḥaṭṭāb : « وَظَاهِرُهُ أَنَّ الْجَمِيعَ مُتَّفِقٌ عَلَى مَنْعِهِ ».\n\nAl-Lakhmī rapporte pourtant une divergence. Mālik l'interdit. Zayd b. Aslam le permet à celui qui passe, « إذَا كَانَ عَابِرَ سَبِيلٍ » ; le عَابِرُ سَبِيلٍ (ʿâbirou sabîl) est celui qui ne fait que traverser. Muḥammad b. Maslama le permet au junub mais non à la femme en règles : « لِأَنَّهَا لَا تَأْمَنُ أَنْ يَخْرُجَ مِنْ الْحَيْضَةِ مَا يُنَزَّهُ عَنْهُ الْمَسْجِدُ ». Al-Lakhmī en tire que, protégée par l'اِسْتِثْفَار (istithfâr), elle pourrait y être.\n\nAl-Dardīr : « (وَ) مَنَعَ (دُخُولَ مَسْجِدٍ) إلَّا لِعُذْرٍ كَخَوْفٍ عَلَى نَفْسٍ أَوْ مَالٍ ».",
+    aqwal: [
+      { auteur: "Mālik (par al-Lakhmī) ; Ibn Rushd le compte parmi les points d'accord", avis: "L'entrée à la mosquée est interdite.", statut: "non_precise" },
+      { auteur: "Zayd b. Aslam (par al-Lakhmī)", avis: "Le simple passage est permis.", statut: "qawl" },
+      { auteur: "Muḥammad b. Maslama (par al-Lakhmī)", avis: "Le junub peut entrer ; la femme en règles ne devrait pas, faute d'être à l'abri d'un écoulement.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (n° 728)", avis: "Sur ce raisonnement, tous deux étant purs en eux-mêmes, elle pourrait y être si elle est garnie.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, interdit « إلَّا لِعُذْرٍ كَخَوْفٍ عَلَى نَفْسٍ أَوْ مَالٍ » ; al-Kharashī : « أَيْ وَيَمْنَعُ الْحَيْضُ دُخُولَهَا الْمَسْجِدَ لِمُكْثٍ أَوْ مُرُورٍ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb oppose la présentation d'Ibn Rushd (accord, sans distinguer séjour et passage) à la divergence rapportée par al-Lakhmī."
+    ],
+    divergences: [
+      "Concordance : al-Dardīr et al-Kharashī interdisent aussi le passage, comme le sens apparent d'Ibn Rushd retenu par al-Ḥaṭṭāb.",
+      "Complément d'al-Dardīr : l'excuse (peur pour sa personne ou ses biens) permet d'entrer ; al-Ḥaṭṭāb l'évoque au segment suivant."
+    ],
+    exemple: "Une femme en règles veut rejoindre la rue d'en face en coupant par la cour de la mosquée : elle fait le tour. Si elle était poursuivie par un danger et que la mosquée était son seul refuge, elle pourrait y entrer.",
+    erreurs_frequentes: [
+      "Croire que le simple passage dans la mosquée est permis.",
+      "Croire qu'aucune excuse ne permet d'entrer.",
+      "Attribuer à Mālik la permission de passer."
+    ],
+    termes: [
+      { ar: "مُكْث", translit: "moukth", def: "Séjour : le fait de rester dans un lieu, opposé au simple passage." },
+      { ar: "عَابِرُ سَبِيلٍ", translit: "ʿâbirou sabîl", def: "Celui qui ne fait que passer (ici, à travers la mosquée)." },
+      { ar: "اِسْتِثْفَار", translit: "istithfâr", def: "Mettre une garniture de tissu bien serrée pour retenir le sang." }
+    ],
+    quiz: [
+      { q: "La femme en règles peut-elle traverser la mosquée, selon al-Kharashī ?", choix: ["Non : ni pour y rester ni pour passer", "Oui, pour passer", "Oui, si elle est voilée", "Oui, le vendredi"], bonne: 0, explication: "« دُخُولَهَا الْمَسْجِدَ لِمُكْثٍ أَوْ مُرُورٍ »." },
+      { q: "Qui permet le simple passage, d'après al-Lakhmī ?", choix: ["Mālik", "Zayd b. Aslam", "Ibn Rushd", "Al-Dardīr"], bonne: 1, explication: "« وَأَجَازَهُ زَيْدُ بْنُ أَسْلَمَ إذَا كَانَ عَابِرَ سَبِيلٍ »." },
+      { q: "Pourquoi Muḥammad b. Maslama distingue-t-il la femme en règles du junub ?", choix: ["Elle est impure en elle-même", "Le junub est plus pur qu'elle", "Elle n'est pas à l'abri d'un écoulement dont on préserve la mosquée", "À cause d'un hadith sur le vendredi"], bonne: 2, explication: "« لِأَنَّهَا لَا تَأْمَنُ أَنْ يَخْرُجَ مِنْ الْحَيْضَةِ مَا يُنَزَّهُ عَنْهُ الْمَسْجِدُ »." },
+      { q: "Mise en situation : une femme en règles, poursuivie par un danger, ne trouve refuge que dans une mosquée. Que dit al-Dardīr ?", choix: ["Elle reste dehors", "Elle entre seulement si elle est garnie", "Elle doit d'abord faire le tayammoum", "Elle peut entrer : c'est une excuse"], bonne: 3, explication: "« إلَّا لِعُذْرٍ كَخَوْفٍ عَلَى نَفْسٍ أَوْ مَالٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "374" },
+    alertes: [
+      "Cas du matn (n° 727, corrigé) : le « ص » porte « وَدُخُولِ مَسْجِدٍ » (569/373) ; Ibn Ghāzī (14605, p. 50) et al-Kharashī (91, p. 208) : « وَدُخُولَ مَسْجِدٍ ». Lu à l'accusatif.",
+      "Attribution implicite (n° 728, précisé) : la conséquence sur l'istithfâr suit « قَالَ » sans nom (569/373) ; Ibn ʿArafa (16968, p. 125) : « ومر إلزام اللخمي ابن مسلمة ». Rattachée à al-Lakhmī.",
+      "Vocalisation (n° 729, précisé) : Mawāhib porte « مُتَّفِقٌ عَلَى مَنْعِهِ » (569/373) ; lire muttafaqun (objet d'accord). Sans effet.",
+      "Contrôle (n° 730, confirmé) : Ibn Rushd compte bien l'entrée à la mosquée parmi les points d'accord, al-Muqaddimāt (21735, p. 128) : « والسابع: دخول المسجد ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 173 (Shamela 21604, page 172)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-23",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 23,
+    titre: "Ni retraite à la mosquée ni ṭawâf",
+    titre_ar: "فَلَا تَعْتَكِفُ، وَلَا تَطُوفُ",
+    objectif: "Savoir que la femme en règles ne fait ni iʿtikâf ni ṭawâf, même quand une excuse lui permet d'entrer à la mosquée.",
+    matn: "فَلَا تَعْتَكِفُ، وَلَا تَطُوفُ",
+    regle_pratique: "La femme en règles ne fait ni retraite à la mosquée (iʿtikâf) ni tours de la Kaʿba (ṭawâf), même quand une excuse lui permet d'entrer à la mosquée.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "L'interdiction d'entrer à la mosquée suffirait à les exclure, car tous deux s'y font. Al-Ḥaṭṭāb explique pourquoi Khalīl les nomme quand même : « لِأَنَّهُ قَدْ يُبَاحُ دُخُولُ الْمَسْجِدِ لِخَوْفِ لُصُوصٍ، أَوْ سِبَاعٍ ثُمَّ لَا يُبَاحُ لَهَا الطَّوَافُ، وَلَا الِاعْتِكَافُ ».\n\nLa raison : « إذْ شَرْطُ الطَّوَافِ الطَّهَارَةُ وَشَرْطُ الِاعْتِكَافِ الصَّوْمُ وَالْحَيْضُ يَمْنَعُ مِنْهُمَا ». Le طَوَاف (ṭawâf) est l'ensemble des sept tours de la Kaʿba ; الِاعْتِكَاف (al-iʿtikâf) est la retraite pieuse à la mosquée.",
+    aqwal: [
+      { auteur: "At-Tawḍīḥ (14442, p. 250)", avis: "Le ṭawâf et l'iʿtikâf rentrent dans l'interdiction d'entrer à la mosquée, puisqu'ils ne se font pas ailleurs.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr reprend le matn, « (فَلَا تَعْتَكِفُ وَلَا تَطُوفُ) », à la suite de l'interdiction d'entrer à la mosquée.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb justifie la mention par le cas de l'excuse : entrer peut être permis, l'iʿtikâf et le ṭawâf ne le deviennent pas."
+    ],
+    divergences: [
+      "Point à comparer : l'utilité de la mention. Al-Dasūqī : « لَيْسَا ضَرُورِيَّ الذِّكْرِ مَعَ قَوْلِهِ وَدُخُولُ مَسْجِدٍ ». Al-Ḥaṭṭāb y voit une utilité (le cas de l'excuse).",
+      "Complément d'at-Tawḍīḥ : « ويَنْدَرِجُ فيها الطوافُ والاعتكافُ؛ إذ لا يُوقَعَانِ في غيرِه »."
+    ],
+    exemple: "Une femme en règles a dû se réfugier dans une mosquée par peur des voleurs. Elle y reste le temps nécessaire, mais elle n'en profite pas pour une retraite ; au pèlerinage, elle ne fait pas le ṭawâf avant d'être pure.",
+    erreurs_frequentes: [
+      "Croire que l'iʿtikâf devient permis quand une excuse permet d'entrer à la mosquée.",
+      "Croire que seul le lieu interdit le ṭawâf, et non la condition de pureté.",
+      "Oublier que l'iʿtikâf exige le jeûne, que les règles empêchent."
+    ],
+    termes: [
+      { ar: "الِاعْتِكَاف", translit: "al-iʿtikâf", def: "Retraite pieuse : séjour à la mosquée consacré à l'adoration." },
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." }
+    ],
+    quiz: [
+      { q: "Pourquoi Khalīl nomme-t-il l'iʿtikâf et le ṭawâf après l'entrée à la mosquée, selon al-Ḥaṭṭāb ?", choix: ["Une excuse peut permettre d'entrer sans permettre ces deux actes", "Ils se font hors de la mosquée", "Pour le simple rappel", "Ils sont permis"], bonne: 0, explication: "« لِأَنَّهُ قَدْ يُبَاحُ دُخُولُ الْمَسْجِدِ لِخَوْفِ لُصُوصٍ، أَوْ سِبَاعٍ ثُمَّ لَا يُبَاحُ لَهَا الطَّوَافُ، وَلَا الِاعْتِكَافُ »." },
+      { q: "Quelle condition du ṭawâf al-Ḥaṭṭāb cite-t-il ?", choix: ["Le jeûne", "La présence d'un proche", "Le vendredi", "La pureté rituelle"], bonne: 3, explication: "« إذْ شَرْطُ الطَّوَافِ الطَّهَارَةُ »." },
+      { q: "Mise en situation : une femme en règles a dû se réfugier dans une mosquée par peur des voleurs. Peut-elle en profiter pour un iʿtikâf ?", choix: ["Oui, puisqu'elle y est déjà", "Non : l'iʿtikâf exige le jeûne, que les règles empêchent", "Oui, si elle jeûne", "Oui, une nuit seulement"], bonne: 1, explication: "« وَشَرْطُ الِاعْتِكَافِ الصَّوْمُ وَالْحَيْضُ يَمْنَعُ مِنْهُمَا »." },
+      { q: "Que dit al-Dasūqī de cette mention ?", choix: ["Que c'est une faute de copie", "Qu'elle ajoute une règle nouvelle", "Qu'elle n'était pas nécessaire après l'interdiction d'entrer à la mosquée", "Qu'elle vient d'Ibn Rushd"], bonne: 2, explication: "« لَيْسَا ضَرُورِيَّ الذِّكْرِ مَعَ قَوْلِهِ وَدُخُولُ مَسْجِدٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "374" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 174 (Shamela 21604, page 173)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-24",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 24,
+    titre: "Ne pas toucher le muṣḥaf",
+    titre_ar: "وَمَسَّ مُصْحَفٍ",
+    objectif: "Savoir que la femme en règles ne touche pas le muṣḥaf, et l'exception de l'enseignante et de l'élève.",
+    matn: "وَمَسَّ مُصْحَفٍ",
+    regle_pratique: "La femme en règles ne touche pas le muṣḥaf ; selon al-Dasūqī, elle le peut si elle enseigne le Coran ou l'apprend.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Le مُصْحَف (mous-haf) est l'exemplaire écrit du Coran. Ibn Rushd compte son contact parmi les interdictions qui font accord : « الْخَامِسُ مَسُّ الْمُصْحَفِ وَفِي ذَلِكَ اخْتِلَافٌ شَاذٌّ فِي غَيْرِ الْمَذْهَبِ ». At-Tawḍīḥ le suit.\n\nIbn ʿArafa rapporte pourtant : « وَرَوَى ابْنُ الْعَرَبِيِّ جَوَازَهُ كَقِرَاءَتِهَا ».\n\nAl-Dardīr : « (وَ) مَنَعَ (مَسَّ مُصْحَفٍ) ». Al-Dasūqī ajoute une exception : « أَيْ مَا لَمْ تَكُنْ مُعَلِّمَةً أَوْ مُتَعَلِّمَةً وَإِلَّا جَازَ مَسُّهَا لَهُ » (voir aussi tah-01-06-21b, la tablette de l'enseignant et de l'élève).",
+    aqwal: [
+      { auteur: "Ibn Rushd (al-Muqaddimāt) ; at-Tawḍīḥ", avis: "Accord sur l'interdiction ; la divergence est isolée et hors de l'école.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī (riwāya, par Ibn ʿArafa)", avis: "Le contact est permis, comme la lecture.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (وَ) مَنَعَ (مَسَّ مُصْحَفٍ) » ; avec l'exception d'al-Dasūqī pour l'enseignante et l'élève.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb oppose la présentation d'Ibn Rushd et d'at-Tawḍīḥ (accord) à la riwāya d'Ibn al-ʿArabī rapportée par Ibn ʿArafa."
+    ],
+    divergences: [
+      "Concordance : al-Dardīr et al-Ḥaṭṭāb (par Ibn Rushd) interdisent le contact.",
+      "Complément d'al-Dasūqī : l'exception de l'enseignante et de l'élève ; al-Ḥaṭṭāb n'en parle pas ici."
+    ],
+    exemple: "Pendant ses règles, une femme veut relire une sourate : elle ne prend pas le muṣḥaf en main. Si elle enseigne le Coran à des enfants, al-Dasūqī lui permet de le toucher pour son cours.",
+    erreurs_frequentes: [
+      "Croire que le contact du muṣḥaf est permis à la femme en règles comme la lecture.",
+      "Croire que l'école est divisée sur ce point (Ibn Rushd parle d'un avis isolé, hors de l'école).",
+      "Ignorer l'exception de l'enseignante et de l'élève."
+    ],
+    termes: [
+      { ar: "مُصْحَف", translit: "mous-haf", def: "Exemplaire écrit du Coran." }
+    ],
+    quiz: [
+      { q: "La femme en règles peut-elle toucher le muṣḥaf ?", choix: ["Oui, librement", "Non", "Oui, après des ablutions", "Oui, le vendredi"], bonne: 1, explication: "Al-Dardīr : « (وَ) مَنَعَ (مَسَّ مُصْحَفٍ) »." },
+      { q: "Comment Ibn Rushd qualifie-t-il la divergence sur ce point ?", choix: ["Forte, au sein de l'école", "Inexistante", "Isolée, et hors de l'école", "Rapportée de Mālik"], bonne: 2, explication: "« وَفِي ذَلِكَ اخْتِلَافٌ شَاذٌّ فِي غَيْرِ الْمَذْهَبِ »." },
+      { q: "Qui rapporte la permission de toucher le muṣḥaf, comme la lecture ?", choix: ["Ibn Rushd", "Al-Lakhmī", "At-Tawḍīḥ", "Ibn al-ʿArabī (par Ibn ʿArafa)"], bonne: 3, explication: "« وَرَوَى ابْنُ الْعَرَبِيِّ جَوَازَهُ كَقِرَاءَتِهَا »." },
+      { q: "Mise en situation : une enseignante de Coran a ses règles. Selon al-Dasūqī, peut-elle toucher le muṣḥaf pour son cours ?", choix: ["Oui : l'enseignante et l'élève font exception", "Non, jamais", "Seulement après un tayammoum", "Seulement si l'élève est une fille"], bonne: 0, explication: "« أَيْ مَا لَمْ تَكُنْ مُعَلِّمَةً أَوْ مُتَعَلِّمَةً وَإِلَّا جَازَ مَسُّهَا لَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "374-375" },
+    alertes: [
+      "Cas du matn (n° 731, corrigé) : le « ص » porte « وَمَسُّ مُصْحَفٍ » (569/373) ; Ibn Ghāzī (14605, p. 50) et al-Kharashī (91, p. 208) : « وَمَسَّ مُصْحَفٍ ». Lu à l'accusatif.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 174 (Shamela 21604, page 173)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-25",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 25,
+    titre: "La lecture du Coran reste permise pendant le sang",
+    titre_ar: "لَا قِرَاءَةً",
+    objectif: "Savoir que la femme en règles peut lire le Coran tant que le sang coule, et ce qu'il en est après son arrêt.",
+    matn: "لَا قِرَاءَةً",
+    regle_pratique: "Les règles n'empêchent pas de lire le Coran, par cœur ou dans le muṣḥaf sans le toucher, tant que le sang coule ; une fois le sang arrêté, elle ne lit pas avant son ghousl selon l'avis retenu par al-Dasūqī, sauf si elle craint d'oublier.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Ibn ʿArafa, d'après ʿIyāḍ : « وَقِرَاءَتُهَا فِي الْمُصْحَفِ دُونَ مَسِّهَا إيَّاهُ كَقِرَاءَةِ حِفْظِهَا ». Al-Lakhmī ajoute que les règles n'empêchent pas le سَعْي (saʿy), la station à ʿArafa, ni « ذِكْرَ اللَّهِ كَالتَّسْبِيحِ وَالِاسْتِغْفَارِ وَإِنْ كَثُرَ ».\n\nAprès l'arrêt du sang, avant le ghousl, il y a deux avis. Al-Bājī : « قَالَ أَصْحَابُنَا: تَقْرَأُ وَلَوْ بَعْدَ طُهْرِهَا وَقَبْلَ غُسْلِهَا ». Ibn ʿArafa objecte que la lecture lui est permise parce qu'elle ne peut pas se laver, ce qui n'est plus le cas. ʿAbd al-Ḥaqq : « لَا تَقْرَأُ، وَلَا تَنَامُ حَتَّى تَتَوَضَّأَ كَالْجُنُبِ ».\n\nAt-Tawḍīḥ s'en tient au second : « وَإِلَّا فَهِيَ بَعْدَ النَّقَاءِ مِنْ الدَّمِ كَالْجُنُبِ ».",
+    aqwal: [
+      { auteur: "ʿIyāḍ (par Ibn ʿArafa)", avis: "Lire dans le muṣḥaf sans le toucher est comme lire de mémoire.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī", avis: "Les règles n'empêchent ni le saʿy, ni la station à ʿArafa, ni le dhikr.", statut: "non_precise" },
+      { auteur: "Nos compagnons, selon al-Bājī (par Ibn ʿArafa)", avis: "Elle lit même après l'arrêt du sang, avant le ghousl.", statut: "qawl" },
+      { auteur: "ʿAbd al-Ḥaqq ; at-Tawḍīḥ, Ibn Farḥūn", avis: "Après l'arrêt du sang, elle ne lit pas et ne dort qu'après les ablutions, comme le junub.", statut: "non_precise" }
+    ],
+    muatamad: "Pendant le sang : confirmé, al-Dardīr « (لَا) يَمْنَعُ (قِرَاءَةً) حَالَ نُزُولِهِ » ; al-Dasūqī : « كَمَا أَنَّ الْمُعْتَمَدَ أَنَّهُ يَجُوزُ لَهَا الْقِرَاءَةُ حَالَ اسْتِرْسَالِ الدَّمِ عَلَيْهَا ». Après l'arrêt : al-Dasūqī retient, contre le sharḥ d'al-Dardīr, « وَالْمُعْتَمَدُ مَا قَالَهُ عَبْدُ الْحَقِّ ».",
+    tarjih_hattab: "Il retient l'avis de ʿAbd al-Ḥaqq après l'arrêt du sang : « وَعَلَيْهِ اقْتَصَرَ ابْنُ فَرْحُونٍ وَغَيْرُ وَاحِدٍ وَهُوَ الظَّاهِرُ ».",
+    tanbihat: [
+      "Farʿ d'Ibn ʿArafa : la position des compagnons rapportée par al-Bājī, l'objection d'Ibn ʿArafa et l'avis de ʿAbd al-Ḥaqq (voir l'explication)."
+    ],
+    divergences: [
+      "Divergence : après l'arrêt du sang, al-Dardīr permet la lecture, « إلَّا أَنْ تَكُونَ مُتَلَبِّسَةً بِجَنَابَةٍ قَبْلَهُ فَلَا يَجُوزُ ». Al-Dasūqī juge ce sharḥ « وَهُوَ ضَعِيفٌ » et suit ʿAbd al-Ḥaqq et al-Ḥaṭṭāb (« قَالَ ح وَهُوَ الظَّاهِرُ ») : elle ne lit pas avant le ghousl, junub ou non, sauf crainte d'oublier.",
+      "Concordance pendant le sang : al-Dasūqī la permet « كَانَتْ جُنُبًا أَمْ لَا خَافَتْ النِّسْيَانَ أَمْ لَا », d'après Ibn Rushd et at-Tawḍīḥ.",
+      "Complément d'al-ʿAdawī : « اعْتَمَدَ عج خِلَافَ هَذَا », la lecture après l'arrêt du sang sauf janāba antérieure ; c'est l'avis du sharḥ d'al-Dardīr."
+    ],
+    exemple: "Pendant ses règles, une femme continue à réviser par cœur les sourates qu'elle apprend. Le sang s'arrête à midi : elle attend d'avoir fait son ghousl pour reprendre sa révision, sauf si elle craint d'oublier.",
+    erreurs_frequentes: [
+      "Croire que les règles interdisent toute lecture du Coran.",
+      "Croire que la lecture reste permise après l'arrêt du sang tant qu'on ne s'est pas lavée.",
+      "Croire qu'il faut craindre d'oublier pour lire pendant le sang."
+    ],
+    termes: [
+      { ar: "ظَاهِرًا", translit: "zâhiran", def: "Par cœur : lire le Coran de mémoire, sans le muṣḥaf." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "جَنَابَة", translit: "janâba", def: "État de celui qui doit faire le ghousl après un rapport ou la sortie du sperme." }
+    ],
+    quiz: [
+      { q: "Pendant que le sang coule, la femme en règles peut-elle lire le Coran par cœur ?", choix: ["Non", "Seulement si elle craint d'oublier", "Oui", "Seulement dans le muṣḥaf"], bonne: 2, explication: "« يَجُوزُ لَهَا الْقِرَاءَةُ حَالَ اسْتِرْسَالِ الدَّمِ عَلَيْهَا كَانَتْ جُنُبًا أَمْ لَا خَافَتْ النِّسْيَانَ أَمْ لَا »." },
+      { q: "Lire dans le muṣḥaf sans le toucher, selon ʿIyāḍ ?", choix: ["C'est interdit", "C'est comme lire de mémoire", "C'est réprouvé", "Seulement pour l'enseignante"], bonne: 1, explication: "« وَقِرَاءَتُهَا فِي الْمُصْحَفِ دُونَ مَسِّهَا إيَّاهُ كَقِرَاءَةِ حِفْظِهَا »." },
+      { q: "Selon ʿAbd al-Ḥaqq, que fait-elle une fois le sang arrêté, avant le ghousl ?", choix: ["Elle lit librement", "Elle lit si elle n'était pas junub", "Elle lit et dort sans rien faire", "Elle ne lit pas, et ne dort qu'après les ablutions, comme le junub"], bonne: 3, explication: "« لَا تَقْرَأُ، وَلَا تَنَامُ حَتَّى تَتَوَضَّأَ كَالْجُنُبِ »." },
+      { q: "Mise en situation : le sang s'est arrêté à midi ; elle n'a pas encore fait son ghousl et ne craint pas d'oublier. Selon l'avis retenu par al-Dasūqī, peut-elle réciter ?", choix: ["Non, pas avant son ghousl", "Oui, puisqu'elle n'était pas junub", "Oui, sans condition", "Oui, après de simples ablutions"], bonne: 0, explication: "« لَا تَقْرَأُ حَتَّى تَغْتَسِلَ جُنُبًا كَانَتْ أَوْ لَا إلَّا أَنْ تَخَافَ النِّسْيَانَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "375" },
+    alertes: [
+      "Cas du matn (n° 732, corrigé) : le « ص » porte « لَا قِرَاءَةٍ » (569/374) ; Ibn Ghāzī (14605, p. 50) et al-Dardīr : « قِرَاءَةً » ; al-Kharashī (91, p. 208) : « قِرَاءَةٌ ». Lu « قِرَاءَةً ».",
+      "Variante (n° 733, précisé) : la citation d'Ibn ʿArafa porte « لِعَدَمِ إمْكَانِهَا لِلْغُسْلِ » (569/374) ; Ibn ʿArafa (16968, p. 125) : « بعدم إمكانها الغسل ». Même sens.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 174 (Shamela 21604, page 173)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-77 */
 ]);
