@@ -17,11 +17,10 @@ Documents :
 
 ## Ce qui manque encore (à ajouter avant de publier)
 
-**Deux fichiers de leçons** manquent encore, et un est incomplet. `tah-01-p35.js` (v21.1r, unités 72–73) et `tah-01-p36.js` (v22.1r, unités 74–75) sont refaits en entier le 2026-11-30 (rapports `tah-01-unite72-refaite.md` à `tah-01-unite75-refaite.md`). `tah-01-p37.js` est recréé le même jour en v23.1r avec les unités 76 et 77 (rapports `tah-01-unite76-refaite.md` et `tah-01-unite77-refaite.md`) ; il lui manque l'unité 78. `sal-01-p3.js` v3.3 et `sal-01-p4.js` v4.2 ont été récupérés (`unite89-fichiers.zip`) et sont dans ce paquet ; il reste à `sal-01-p4.js` la synthèse de l'unité 90 (v4.3).
+**Deux fichiers de leçons** manquent encore. `tah-01-p35.js` (v21.1r, unités 72–73) et `tah-01-p36.js` (v22.1r, unités 74–75) sont refaits en entier le 2026-11-30 (rapports `tah-01-unite72-refaite.md` à `tah-01-unite75-refaite.md`). `tah-01-p37.js` est recréé le même jour en v23.2r avec les unités 76 à 78, synthèse du faṣl comprise (rapports `tah-01-unite76-refaite.md` à `tah-01-unite78-refaite.md`) : il est complet. `sal-01-p3.js` v3.3 et `sal-01-p4.js` v4.2 ont été récupérés (`unite89-fichiers.zip`) et sont dans ce paquet ; il reste à `sal-01-p4.js` la synthèse de l'unité 90 (v4.3).
 
 | Fichier | Unités | Dernière version | Où le retrouver |
 |---|---|---|---|
-| `data/lecons/tah/tah-01-p37.js` | 78 | v23.2 | présent en v23.1r (unités 76–77) ; l'unité 78 est à refaire |
 | `data/lecons/sal/sal-01-p1.js` | 80–81 | v1.1 | `unite80.patch`, `unite81.patch` |
 | `data/lecons/sal/sal-01-p2.js` | 82–83 | v2.1 | `unite82-fichiers.zip` ou `unite83-fichiers.zip` |
 | `data/lecons/sal/sal-01-p4.js` | 90 | v4.3 | présent en v4.2 ; la synthèse `sal-01-01-syn` est à refaire |

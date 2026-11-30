@@ -1,7 +1,12 @@
-/* Données — Kitāb al-Ṭahāra, bāb 01 (tah-01) : « بَابٌ يُرْفَعُ الْحَدَثُ وَحُكْمُ الْخَبَثِ » — partie 37 — v23.1r
+/* Données — Kitāb al-Ṭahāra, bāb 01 (tah-01) : « بَابٌ يُرْفَعُ الْحَدَثُ وَحُكْمُ الْخَبَثِ » — partie 37 — v23.2r
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl tah-01-11 (le ḥayḍ), à partir de tah-01-11-13 (unité 76) — t. 1, p. 370 et suivantes.
+   v23.2r : unité 78 refaite le 2026-11-30 (la v23.2 du 2026-11-28 est perdue) — tah-01-11-26, -27, -28, -28b, -28c, -29,
+          -30 et la synthèse tah-01-11-syn (Mawāhib, t. 1, p. 375–377 ; al-Dardīr / al-Dasūqī, t. 1, p. 174–175), d'après les sources
+          relues sur Shamela et le rapport d'origine (docs/verifications/tah-01-unite78.md : mêmes fiches, mêmes positions de quiz) ;
+          28b et 28c d'après les témoins (segments absents du « ص ») ; matn de 28 ramené aux témoins (n° 735). Fin du faṣl
+          tah-01-11 et du Kitāb al-Ṭahāra ; partie pleine.
    v23.1r : unité 77 refaite le 2026-11-30 (la v23.1 du 2026-11-28 est perdue) — tah-01-11-19, -20a, -20b, -21, -22, -23, -24,
           -25 (Mawāhib, t. 1, p. 373–375 ; al-Dardīr / al-Dasūqī, t. 1, p. 173–174), d'après les sources relues sur Shamela et le
           rapport d'origine (docs/verifications/tah-01-unite77.md : mêmes fiches, mêmes positions de quiz) ; 20 découpé en deux
@@ -889,6 +894,394 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 174 (Shamela 21604, page 173)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-77 */
+  {
+    id: "tah-01-11-26",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 26,
+    titre: "Le nifās : le sang qui sort à cause de l'accouchement",
+    titre_ar: "وَالنِّفَاسُ دَمٌ خَرَجَ لِلْوِلَادَةِ",
+    objectif: "Savoir ce qu'est le nifās et comment classer le sang vu avant, pendant et après la naissance.",
+    matn: "وَالنِّفَاسُ دَمٌ خَرَجَ لِلْوِلَادَةِ",
+    regle_pratique: "Le nifās est le sang (ou l'écoulement jaunâtre ou trouble) qui sort à cause de l'accouchement, pendant ou après la naissance ; le sang vu avant la naissance compte comme des règles, selon l'avis retenu par al-Dardīr.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage définit le nifās ; ses effets viennent aux fiches suivantes."
+    },
+    explication: "Le نِفَاس (nifâs) désigne les lochies. Adh-Dhakhīra : « وَالنِّفَاسُ فِي اللُّغَةِ وِلَادَةُ الْمَرْأَةِ لَا نَفْسُ الدَّمِ ». La وِلَادَة (wilâda) est l'accouchement. On dit donc « le sang du nifās », « وَالشَّيْءُ لَا يُضَافُ لِنَفْسِهِ ». La femme est dite نُفَسَاء (noufasâ').\n\nSelon al-Ḥaṭṭāb, les mots « لِلْوِلَادَةِ » comprennent le sang qui sort après la naissance et celui qui sort avec elle ; ils excluent ce qui sort avant. ʿIyāḍ, dans at-Tanbīhāt : pour le sang qui suit la naissance, « لَا خِلَافَ أَنَّهُ الَّذِي يُهْرَاقُ بَعْدَ الْوِلَادَةِ ». Pour celui qui sort avec l'enfant, il y a deux avis.\n\nIbn ʿArafa : « النِّفَاسُ دَمُ إلْقَاءِ حَمْلٍ فَيَدْخُلُ دَمُ إلْقَاءِ الدَّمِ الْمُجْتَمِعِ عَلَى الْمَشْهُورِ ».\n\nAl-Dardīr : le nifās sort « مَعَهَا أَوْ بَعْدَهَا لَا قَبْلَهَا عَلَى الْأَرْجَحِ بَلْ هُوَ حَيْضٌ لَا يُعَدُّ مِنْ السِّتِّينَ يَوْمًا ».",
+    aqwal: [
+      { auteur: "ʿIyāḍ (at-Tanbīhāt)", avis: "Le sang qui suit la naissance est le nifās, sans divergence.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (ʿIyāḍ ; sens apparent de ʿAbd al-Wahhāb)", avis: "Le sang qui sort avec l'enfant n'est pas du nifās, tant qu'il ne vient pas après.", statut: "qawl" },
+      { auteur: "Beaucoup de nos compagnons (ʿIyāḍ) ; « قَوْلُ الْأَكْثَرِ » (Ibn ʿArafa)", avis: "Le sang qui sort avec l'enfant est du nifās.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa", avis: "L'expulsion d'un caillot de sang formé compte comme accouchement : son sang est du nifās.", statut: "mashhur" },
+      { auteur: "Les maîtres, selon ʿIyāḍ (par at-Tawḍīḥ)", avis: "Le sang qui sort avant la naissance, à cause d'elle : des règles, ou du nifās (deux avis).", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, le nifās est le sang « مَعَهَا أَوْ بَعْدَهَا » ; celui d'avant la naissance est des règles « عَلَى الْأَرْجَحِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "L'enjeu de la divergence, d'après Abū l-Ḥasan : la femme déjà mustaḥāḍa qui voit ce sang avec la naissance est-elle en nifās ou en istiḥāḍa ?",
+      "Al-Ḥaṭṭāb (« قُلْتُ ») ajoute un autre enjeu : « فِي ابْتِدَاءِ زَمَنِ النِّفَاسِ », les soixante jours partant du début de ce sang selon l'avis de la majorité."
+    ],
+    divergences: [
+      "Concordance : al-Kharashī, « خَرَجَ لِلْوِلَادَةِ بَعْدَهَا اتِّفَاقًا وَمَعَهَا عَلَى قَوْلِ الْأَكْثَرِ ».",
+      "Point à comparer : le sang vu avant la naissance, à cause d'elle. Al-Dardīr le classe parmi les règles « عَلَى الْأَرْجَحِ », comme al-ʿAdawī (« الرَّاجِحُ أَنَّهُ حَيْضٌ ») ; al-Bunānī lit chez al-Ḥaṭṭāb l'inverse : « وَكَلَامُ ح يُفِيدُ أَنَّ أَرْجَحَ الْقَوْلَيْنِ أَنَّهُ نِفَاسٌ لِأَنَّهُ عَزَاهُ لِلْأَكْثَرِ »."
+    ],
+    exemple: "Une femme voit du sang quelques heures avant d'accoucher, à cause des contractions : selon al-Dardīr, ce sont des règles, non comptées dans le nifās. Le sang qui coule pendant la naissance et après est son nifās.",
+    erreurs_frequentes: [
+      "Croire que le mot nifās désigne d'abord le sang (il désigne l'accouchement).",
+      "Compter dans le nifās le sang vu avant la naissance.",
+      "Croire qu'un écoulement jaunâtre après l'accouchement n'est pas du nifās."
+    ],
+    termes: [
+      { ar: "نِفَاس", translit: "nifâs", def: "Lochies : sang qui suit l'accouchement." },
+      { ar: "وِلَادَة", translit: "wilâda", def: "Accouchement, naissance de l'enfant." },
+      { ar: "نُفَسَاء", translit: "noufasâ'", def: "Femme en période de lochies, après l'accouchement." }
+    ],
+    quiz: [
+      { q: "Le sang qui sort après la naissance est-il du nifās ?", choix: ["Seulement s'il dure trois jours", "Oui, sans divergence", "Non, ce sont des règles", "Seulement après quarante jours"], bonne: 1, explication: "« لَا خِلَافَ أَنَّهُ الَّذِي يُهْرَاقُ بَعْدَ الْوِلَادَةِ »." },
+      { q: "Selon adh-Dhakhīra, que désigne le mot nifās dans la langue ?", choix: ["Le sang lui-même", "La période de quarante jours", "Le ghousl final", "L'accouchement de la femme"], bonne: 3, explication: "« وَالنِّفَاسُ فِي اللُّغَةِ وِلَادَةُ الْمَرْأَةِ لَا نَفْسُ الدَّمِ »." },
+      { q: "Mise en situation : une femme voit du sang quelques heures avant la naissance, à cause d'elle. Selon al-Dardīr, qu'est-ce ?", choix: ["Des règles, non comptées dans les soixante jours", "Du nifās", "Une istiḥāḍa sans effet", "Rien du tout"], bonne: 0, explication: "« لَا قَبْلَهَا عَلَى الْأَرْجَحِ بَلْ هُوَ حَيْضٌ لَا يُعَدُّ مِنْ السِّتِّينَ يَوْمًا »." },
+      { q: "Selon al-Ḥaṭṭāb, quel est l'enjeu de la divergence sur le sang qui sort avec l'enfant ?", choix: ["Le divorce", "Le jeûne de Ramadan", "Le point de départ des soixante jours", "La validité du mariage"], bonne: 2, explication: "« فَعَلَى قَوْلِ الْأَكْثَرِ أَنَّهُ نِفَاسٌ يَكُونُ أَوَّلُ النِّفَاسِ مِنْ ابْتِدَاءِ خُرُوجِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "375" },
+    alertes: [
+      "Duel fautif (n° 734, précisé) : al-Ḥaṭṭāb écrit que le matn comprend le sang sorti avec la naissance « أَوْ عِنْدَهُمَا » (569/374) ; le pronom renvoie à « الْوِلَادَة » : lire « عِنْدَهَا ». Non cité.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 174 (Shamela 21604, page 173)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-27",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 27,
+    titre: "Le sang entre deux jumeaux est du nifās",
+    titre_ar: "وَلَوْ بَيْنَ تَوْأَمَيْنِ",
+    objectif: "Savoir que le sang entre la naissance de deux jumeaux est du nifās, et comment compter après le second.",
+    matn: "وَلَوْ بَيْنَ تَوْأَمَيْنِ",
+    regle_pratique: "Le sang qui coule entre la naissance de deux jumeaux est du nifās (avis mashhūr) ; si le second naît avant la fin des soixante jours, elle reprend le compte du premier selon Abū Muḥammad, ou commence un nouveau nifās selon Abū Isḥāq, avis que ʿIyāḍ juge le plus apparent.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Les تَوْأَمَانِ (taw'amân) sont des jumeaux : « التَّوْأَمَانِ هُمَا الْوَلَدَانِ فِي بَطْنٍ وَاحِدٍ ». Ibn ʿArafa : « التَّوْأَمَانِ مَا لَيْسَ بَيْنَ وَضْعِهِمَا سِتَّةُ أَشْهُرٍ ».\n\nLe sang entre les deux est du nifās, « وَقِيلَ: حَيْضٌ وَالْقَوْلَانِ فِي الْمُدَوَّنَةِ ». Si c'est du nifās, elle reste en nifās jusqu'à sa durée maximale. Si ce sont des règles, elle reste comme la femme enceinte en fin de grossesse, environ vingt jours.\n\nSi le second naît avant la fin du nifās du premier, il y a deux avis. Abū Muḥammad et al-Barādhiʿī : elle reprend le compte, et le tout fait un seul nifās. Abū Isḥāq : l'اِسْتِئْنَاف (isti'nâf), elle recommence un nifās de soixante jours ; « قَالَ فِي التَّنْبِيهَاتِ: وَهُوَ الْأَظْهَرُ ».",
+    aqwal: [
+      { auteur: "La Mudawwana (premier avis)", avis: "Le sang entre les jumeaux est du nifās.", statut: "mashhur" },
+      { auteur: "La Mudawwana (second avis, « وَقِيلَ »)", avis: "C'est un sang de règles.", statut: "qawl" },
+      { auteur: "Abū Muḥammad et al-Barādhiʿī", avis: "Elle reprend le compte du premier : un seul nifās.", statut: "qawl" },
+      { auteur: "Abū Isḥāq (at-Tūnisī)", avis: "Elle commence un nouveau nifās de soixante jours pour le second.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé pour le nifās entre les jumeaux : al-Dasūqī, « ثُمَّ إنَّهُ عَلَى الْمَشْهُورِ مِنْ أَنَّ الَّذِي بَيْنَ التَّوْأَمَيْنِ نِفَاسٌ لَا حَيْضٌ ». Entre la reprise et le nouveau compte, le passage ne tranche pas nettement (voir les divergences).",
+    tarjih_hattab: "Sur le lien entre les deux divergences, il suit at-Tanbīhāt contre Ibn al-Ḥājib : « وَاَلَّذِي فِي التَّنْبِيهَاتِ أَظْهَرُ ».",
+    tanbihat: [
+      "Selon le sens apparent d'at-Tanbīhāt, la question de la reprise ne dépend pas de la nature du sang entre les jumeaux ; Ibn al-Ḥājib l'y rattache. Abū l-Ḥasan l'a aussi relevé.",
+      "La Mudawwana (Ibn al-Qāsim) : deux enfants nés à cinq mois d'écart forment une seule grossesse."
+    ],
+    divergences: [
+      "Concordance : al-Dardīr, le sang entre les jumeaux est du nifās, « خِلَافًا لِمَنْ قَالَ إنَّ الدَّمَ الَّذِي بَيْنَهُمَا حَيْضٌ ».",
+      "Point à comparer : al-Dardīr donne d'abord la reprise (« فَنِفَاسٌ وَاحِدٌ وَتَبْنِي عَلَى الْأَوَّلِ »), puis le nouveau compte, « وَقِيلَ تَسْتَأْنِفُ أَيْضًا وَاسْتَظْهَرَهُ عِيَاضٌ وَاعْتَمَدَهُ غَيْرُهُ ». Al-Ḥaṭṭāb rapporte les deux sans préférence propre.",
+      "Compléments d'al-Dasūqī : il résume trois avis sur la question ; et si le sang s'arrête quinze jours avant le second, elle recommence un nifās « اتِّفَاقًا »."
+    ],
+    exemple: "Une femme met au monde un premier jumeau ; le sang continue, et le second naît vingt jours plus tard. Le sang des vingt jours est du nifās. Selon Abū Isḥāq, elle commence alors un nouveau nifās de soixante jours au plus ; selon Abū Muḥammad, elle continue celui du premier.",
+    erreurs_frequentes: [
+      "Croire que le sang entre deux jumeaux est des règles selon l'avis mashhūr.",
+      "Attribuer le nouveau compte à Abū Muḥammad.",
+      "Appeler jumeaux deux enfants nés à six mois d'écart ou plus."
+    ],
+    termes: [
+      { ar: "تَوْأَمَانِ", translit: "taw'amân", def: "Jumeaux : deux enfants d'une même grossesse, nés à moins de six mois d'écart." },
+      { ar: "اِسْتِئْنَاف", translit: "isti'nâf", def: "Fait de recommencer un acte depuis le début (opposé à بِنَاء, la reprise là où on s'était arrêté)." },
+      { ar: "نِفَاس", translit: "nifâs", def: "Lochies : sang qui suit l'accouchement." }
+    ],
+    quiz: [
+      { q: "Que sont des jumeaux selon Ibn ʿArafa ?", choix: ["Deux enfants nés le même jour", "Deux enfants du même père", "Deux enfants nés à un mois d'écart au plus", "Deux enfants dont les naissances sont séparées de moins de six mois"], bonne: 3, explication: "« التَّوْأَمَانِ مَا لَيْسَ بَيْنَ وَضْعِهِمَا سِتَّةُ أَشْهُرٍ »." },
+      { q: "Selon l'avis mashhūr, le sang entre deux jumeaux est-il du nifās ?", choix: ["Oui", "Non, des règles", "Non, une istiḥāḍa", "Seulement après le second"], bonne: 0, explication: "« عَلَى الْمَشْهُورِ مِنْ أَنَّ الَّذِي بَيْنَ التَّوْأَمَيْنِ نِفَاسٌ لَا حَيْضٌ »." },
+      { q: "Mise en situation : le second jumeau naît vingt jours après le premier, le sang ayant continué. Selon Abū Isḥāq, que fait-elle ?", choix: ["Elle reprend le compte du premier", "Elle n'a plus de nifās", "Elle commence un nouveau nifās de soixante jours", "Elle attend quinze jours"], bonne: 2, explication: "« أَوْ تَسْتَأْنِفُ لِلثَّانِي نِفَاسًا وَهُوَ سِتُّونَ يَوْمًا وَإِلَيْهِ ذَهَبَ أَبُو إِسْحَاقَ »." },
+      { q: "Quel avis ʿIyāḍ juge-t-il le plus apparent ?", choix: ["La reprise du compte (Abū Muḥammad)", "Le nouveau compte (Abū Isḥāq)", "Que le sang entre les jumeaux est des règles", "Aucun"], bonne: 1, explication: "« قَالَ فِي التَّنْبِيهَاتِ: وَهُوَ الْأَظْهَرُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "375-376" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 174–175 (Shamela 21604, pages 173–174)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-28",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 28,
+    titre: "Le nifās dure soixante jours au plus, sans minimum",
+    titre_ar: "وَأَكْثَرُهُ سِتُّونَ يَوْمًا",
+    objectif: "Savoir que le nifās dure soixante jours au plus et qu'il n'a pas de durée minimale.",
+    matn: "وَأَكْثَرُهُ سِتُّونَ يَوْمًا",
+    regle_pratique: "Le nifās dure soixante jours au plus et n'a pas de durée minimale : dès que le sang s'arrête, même peu après l'accouchement, elle se lave et prie ; s'il dépasse soixante jours, elle se lave, sans jours de précaution.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Pas de durée minimale. Ibn Nājī : il n'y a pas de divergence qu'elle se lave quand le sang du nifās s'arrête. Il ajoute : « وَجُمْلَةُ عَوَامِّ إفْرِيقِيَّةَ يَعْتَقِدُونَ أَنَّهَا تَمْكُثُ أَرْبَعِينَ يَوْمًا وَلَوْ انْقَطَعَ عَنْهَا الدَّمُ وَهُوَ جَهْلٌ مِنْهُمْ ». Ibn Ḥabīb, dans an-Nawādir : « وَإِذَا رَأَتْ النُّفَسَاءُ الْجُفُوفَ فَلَا تَنْتَظِرْ وَلْتَغْتَسِلْ وَإِنْ قَرُبَ ذَلِكَ مِنْ وِلَادَتِهَا ».\n\nDurée maximale : soixante jours, « وَهَذَا قَوْلُ مَالِكٍ الْمَرْجُوعُ عَنْهُ ». Mālik est ensuite revenu à ce que disent les femmes. Ibn al-Mājishūn : « وَالسِّتُّونَ أَحَبُّ إلَيَّ مِنْ السَّبْعِينَ وَالْقَوْلُ بِالْأَرْبَعِينَ لَا عَمَلَ عَلَيْهِ ». Ibn Ḥārith rapporte de lui : « الْمُعْتَبَرُ السِّتُّونَ، وَلَا يُسْأَلُ نِسَاءُ الْوَقْتِ لِجَهْلِهِنَّ ».\n\nAu-delà de soixante jours, Ibn Ḥabīb : elle se lave, « وَلَا تَسْتَظْهِرُ ». L'اِسْتِظْهَار (istizhâr) est la précaution de trois jours de la femme habituée.",
+    aqwal: [
+      { auteur: "Mālik (premier avis, la Mudawwana : deux mois)", avis: "Le nifās dure soixante jours au plus.", statut: "mashhur" },
+      { auteur: "Mālik (avis auquel il est revenu)", avis: "On s'en tient à ce que les femmes connaissent de la durée.", statut: "qawl" },
+      { auteur: "Ibn al-Mājishūn (par Ibn ʿArafa, an-Nawādir)", avis: "Soixante jours, préférés à soixante-dix ; l'avis des quarante jours n'est pas suivi ; on n'interroge pas les femmes de l'époque.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (al-Burzulī, par Ibn Nājī)", avis: "Quarante nuits, comme chez Abū Ḥanīfa.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « وَأَقَلُّهُ دَفْعَةٌ (وَأَكْثَرُهُ) سِتُّونَ يَوْمًا وَلَا تَسْتَظْهِرُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb (« قُلْتُ ») trouve chez Ibn ʿArafa une allusion à l'avis des quarante nuits que cherchait al-Burzulī.",
+      "Al-Madkhal relève aussi la croyance des quarante jours."
+    ],
+    divergences: [
+      "Concordance : al-Dardīr, al-Kharashī (« سِتُّونَ يَوْمًا عَلَى الْمَشْهُورِ ») et at-Tawḍīḥ (d'après Ibn Bazīza) retiennent soixante jours, sans précaution au-delà.",
+      "Concordance sur l'absence de minimum : Ibn ʿArafa (« ولا حد لأقله ») ; al-Kharashī : « لَا حَدَّ لِأَقَلِّ النِّفَاسِ كَالْحَيْضِ وَإِنْ دُفْعَةً »."
+    ],
+    exemple: "Dix jours après son accouchement, une femme constate la sécheresse : elle fait le ghousl et prie, sans attendre quarante jours. Une autre saigne encore au soixante et unième jour : elle se lave et prie, sans jours de précaution ; ce sang est une istiḥāḍa.",
+    erreurs_frequentes: [
+      "Attendre quarante jours alors que le sang s'est arrêté.",
+      "Ajouter trois jours de précaution après soixante jours.",
+      "Croire que le nifās a une durée minimale."
+    ],
+    termes: [
+      { ar: "نُفَسَاء", translit: "noufasâ'", def: "Femme en période de lochies, après l'accouchement." },
+      { ar: "اِسْتِظْهَار", translit: "istizhâr", def: "Précaution : faire un acte de plus pour s'assurer d'une chose." },
+      { ar: "جُفُوف", translit: "joufoûf", def: "Sécheresse : signe de la fin des règles ; le linge introduit dans le sexe ressort sans sang, sans jaunâtre ni trouble." }
+    ],
+    quiz: [
+      { q: "Quelle est la durée maximale du nifās selon l'avis mashhūr ?", choix: ["Quarante jours", "Quinze jours", "Soixante jours", "Soixante-dix jours"], bonne: 2, explication: "Al-Kharashī : « سِتُّونَ يَوْمًا عَلَى الْمَشْهُورِ »." },
+      { q: "Que dit Ibn Nājī de la croyance qu'elle doit attendre quarante jours même si le sang s'arrête ?", choix: ["C'est l'avis de Mālik", "C'est une ignorance", "C'est recommandé", "C'est l'avis d'Ibn al-Mājishūn"], bonne: 1, explication: "« وَهُوَ جَهْلٌ مِنْهُمْ »." },
+      { q: "Le sang dépasse soixante jours. Que fait-elle ?", choix: ["Elle ajoute trois jours de précaution", "Elle attend soixante-dix jours", "Elle interroge les femmes", "Elle se lave, sans jours de précaution"], bonne: 3, explication: "« وَأَكْثَرُهُ) سِتُّونَ يَوْمًا وَلَا تَسْتَظْهِرُ »." },
+      { q: "Mise en situation : dix jours après l'accouchement, le sang s'arrête et elle constate la sécheresse. Que fait-elle ?", choix: ["Elle se lave et prie", "Elle attend quarante jours", "Elle attend soixante jours", "Elle attend trois jours"], bonne: 0, explication: "« وَإِذَا رَأَتْ النُّفَسَاءُ الْجُفُوفَ فَلَا تَنْتَظِرْ وَلْتَغْتَسِلْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "376" },
+    alertes: [
+      "Ajout au matn (n° 735, corrigé) : le « ص » porte « وَأَكْثَرُهُ سِتُّونَ يَوْمًا، وَلَا حَدَّ لِأَقَلِّهِ » (569/375) ; le Mukhtaṣar seul (11355, p. 26), Ibn Ghāzī (14605, p. 50), al-Kharashī (91, p. 209) et al-Dardīr (21604/173) n'ont pas « وَلَا حَدَّ لِأَقَلِّهِ ». Matn ramené aux témoins ; la règle (pas de minimum) est gardée d'après Ibn ʿArafa et al-Kharashī.",
+      "Mot absent (n° 736, précisé) : le Mukhtaṣar seul (11355, p. 26) porte « وأكثره ستون » ; Ibn Ghāzī, al-Kharashī et al-Dardīr ont « يَوْمًا ». « يَوْمًا » gardé.",
+      "Variante (n° 737, précisé) : la citation d'at-Tawḍīḥ sur Ibn al-Mājishūn porte « لِقِصَرِ أَعْمَارِهِنَّ » (569/375) ; at-Tawḍīḥ (14442, p. 252) : « لِقِصَرِ عُقُولهِنَّ ». Non citée.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 174 (Shamela 21604, page 173)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-28b",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 28,
+    titre: "Soixante jours entre les jumeaux : deux nifās",
+    titre_ar: "فَإِنْ تَخَلَّلَهُمَا فَنِفَاسَانِ",
+    objectif: "Savoir que chaque jumeau a son propre nifās quand soixante jours de sang séparent leurs naissances.",
+    matn: "فَإِنْ تَخَلَّلَهُمَا فَنِفَاسَانِ",
+    regle_pratique: "Si soixante jours de sang, même additionnés, séparent la naissance des deux jumeaux, chacun a son propre nifās : après le second, elle commence un nouveau nifās complet.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Ces mots manquent dans le « ص » de Mawāhib ; al-Ḥaṭṭāb les commente sous le segment précédent (voir les alertes).\n\nAl-Ḥaṭṭāb : si le second naît après qu'elle a passé pour le premier la durée maximale du nifās, « فَلَا خِلَافَ أَنَّهَا تَسْتَأْنِفُ لِلثَّانِي نِفَاسًا مُسْتَقِلًّا ». Il explique le matn : « أَيْ: وَإِنْ تَخَلَّلَ بَيْنَ التَّوْأَمَيْنِ أَكْثَرُ أَمَدِ النِّفَاسِ فَهُمَا نِفَاسَانِ ».\n\nAl-Dardīr précise : « بِأَنْ اسْتَمَرَّ الدَّمُ سِتِّينَ يَوْمًا وَلَوْ بِالتَّلْفِيقِ ». Le تَلْفِيق (talfîq) est l'addition des jours de sang séparés.",
+    aqwal: [
+      { auteur: "ʿIyāḍ (at-Tanbīhāt, par at-Tawḍīḥ) ; al-Ḥaṭṭāb", avis: "Pas de divergence : après le nifās complet du premier, elle commence un nifās pour le second.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (فَنِفَاسَانِ) لِكُلٍّ مِنْهُمَا نِفَاسٌ مُسْتَقِلٌّ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite ce matn sous tah-01-11-27, avec la forme « فَنِفَاسًا » (n° 739)."
+    ],
+    divergences: [
+      "Concordance : al-Ḥaṭṭāb, al-Dardīr et al-Kharashī donnent deux nifās quand soixante jours séparent les jumeaux.",
+      "Complément d'at-Tawḍīḥ, d'après al-Muqaddimāt : tant que l'autre enfant n'est pas né, le mari garde le droit de reprise, « عليها الرجعةُ مالم تَضَعِ الْوَلَدَ الآخَرَ »."
+    ],
+    exemple: "Une femme met au monde un premier jumeau ; le sang coule soixante jours, puis le second naît. Elle commence pour lui un nouveau nifās, de soixante jours au plus.",
+    erreurs_frequentes: [
+      "Croire qu'un seul nifās couvre les deux naissances, quelle que soit la durée.",
+      "Ne pas additionner les jours de sang séparés par de courtes interruptions.",
+      "Croire que ce point fait divergence."
+    ],
+    termes: [
+      { ar: "تَوْأَمَانِ", translit: "taw'amân", def: "Jumeaux : deux enfants d'une même grossesse, nés à moins de six mois d'écart." },
+      { ar: "تَلْفِيق", translit: "talfîq", def: "Addition de plusieurs petites parties pour juger de leur total." }
+    ],
+    quiz: [
+      { q: "Soixante jours de sang séparent les deux jumeaux. Combien de nifās ?", choix: ["Un seul", "Deux", "Aucun", "Un, prolongé de quinze jours"], bonne: 1, explication: "« فَإِنْ تَخَلَّلَهُمَا فَنِفَاسَانِ »." },
+      { q: "Ce point est-il discuté selon al-Ḥaṭṭāb ?", choix: ["Oui, trois avis", "Oui, deux avis", "Non : il n'y a pas de divergence", "Le texte ne le dit pas"], bonne: 2, explication: "« فَلَا خِلَافَ أَنَّهَا تَسْتَأْنِفُ لِلثَّانِي نِفَاسًا مُسْتَقِلًّا »." },
+      { q: "Mise en situation : le sang a coulé soixante jours, avec quelques jours d'interruption, avant la naissance du second jumeau. Que dit al-Dardīr ?", choix: ["Deux nifās : les jours de sang s'additionnent", "Un seul nifās", "Les interruptions annulent le compte", "Ce sont des règles"], bonne: 0, explication: "« بِأَنْ اسْتَمَرَّ الدَّمُ سِتِّينَ يَوْمًا وَلَوْ بِالتَّلْفِيقِ »." },
+      { q: "Selon al-Muqaddimāt cité par at-Tawḍīḥ, jusqu'à quand le mari peut-il reprendre l'épouse divorcée qui porte encore le second jumeau ?", choix: ["Jusqu'à soixante jours", "Jusqu'à la fin du premier nifās", "Il ne le peut plus", "Tant qu'elle n'a pas mis au monde l'autre enfant"], bonne: 3, explication: "« عليها الرجعةُ مالم تَضَعِ الْوَلَدَ الآخَرَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "376" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/375 : il passe de « وَلَوْ بَيْنَ تَوْأَمَيْنِ » à « وَأَكْثَرُهُ سِتُّونَ يَوْمًا ») (n° 738, limite du texte). Matn d'après le Mukhtaṣar seul (11355, p. 26), Ibn Ghāzī (14605, p. 50), al-Kharashī (91, p. 209) et al-Dardīr (21604/173) ; al-Ḥaṭṭāb le commente sous tah-01-11-27.",
+      "Cas fautif (n° 739, corrigé) : al-Ḥaṭṭāb cite « فَإِنْ تَخَلَّلَهُمَا فَنِفَاسًا » (569/375) ; les quatre témoins portent « فَنِفَاسَانِ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 174–175 (Shamela 21604, pages 173–174)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-28c",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 28,
+    titre: "Le sang du nifās qui s'interrompt",
+    titre_ar: "وَتَقَطُّعُهُ",
+    objectif: "Savoir compter le nifās quand le sang s'interrompt.",
+    matn: "وَتَقَطُّعُهُ",
+    regle_pratique: "Si le sang du nifās s'interrompt, elle additionne les jours de sang jusqu'à soixante, sans compter les jours sans sang, en se lavant et en priant à chaque arrêt ; mais si l'arrêt dure quinze jours, le sang qui revient est des règles.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Ces mots manquent dans le « ص » de Mawāhib ; ils sont dans le Mukhtaṣar seul, chez Ibn Ghāzī, al-Kharashī et al-Dardīr (voir les alertes). Al-Ḥaṭṭāb ne les commente pas.\n\nAl-Dardīr : l'interruption du nifās est comme celle des règles, « فَتُلَفِّقُ سِتِّينَ يَوْمًا مِنْ غَيْرِ نَظَرٍ لِعَادَةٍ وَتُلْغِي أَيَّامَ الِانْقِطَاعِ ». Les jours sans sang, elle est pure : « وَتَغْتَسِلُ كُلَّمَا انْقَطَعَ وَتُصَلِّي وَتَصُومُ وَتَطُوفُ وَتُوطَأُ ».\n\nException : un arrêt de quinze jours, un طُهْرٌ تَامٌّ (touhroun tâmm), une pureté complète. Le sang qui revient ensuite est des règles.",
+    aqwal: [
+      { auteur: "Al-Dardīr ; Ibn ʿArafa (« وتقطعه كالحيض وما بعد طهر تام حيض »)", avis: "Elle additionne les jours de sang jusqu'à soixante ; après une pureté complète, le sang est des règles.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr ; al-Dasūqī précise : « إذْ الْمَنْقُولُ أَنَّهَا تُلَفِّقُ أَكْثَرَهُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots, absents de son « ص » (n° 740)."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb ne traite pas ce segment : pas de comparaison possible.",
+      "Complément d'al-Dasūqī : le matn semblerait faire additionner jusqu'à son habitude de nifās, « وَلَيْسَ كَذَلِكَ » ; elle additionne jusqu'au maximum, puis elle est mustaḥāḍa, sans précaution. Al-Kharashī : « وَظَاهِرُهُ أَنَّهَا لَا تُعَوِّلُ عَلَى عَادَتِهَا خِلَافًا لِمَا فِي الْإِرْشَادِ »."
+    ],
+    exemple: "Après son accouchement, le sang d'une femme s'arrête deux jours au dixième jour, puis reprend. Ces deux jours, elle se lave et prie ; elle continue ensuite à compter les jours de sang jusqu'à soixante. Si le sang s'était arrêté quinze jours, le sang revenu serait des règles.",
+    erreurs_frequentes: [
+      "Compter les jours sans sang dans les soixante jours.",
+      "Additionner seulement jusqu'à son habitude des accouchements passés.",
+      "Croire qu'après quinze jours d'arrêt le sang qui revient est encore du nifās."
+    ],
+    termes: [
+      { ar: "تَلْفِيق", translit: "talfîq", def: "Addition de plusieurs petites parties pour juger de leur total." },
+      { ar: "طُهْرٌ تَامٌّ", translit: "touhroun tâmm", def: "Pureté complète : quinze jours sans sang ; le sang qui vient après est des règles nouvelles." },
+      { ar: "مُسْتَحَاضَة", translit: "moustahâda", def: "Femme atteinte d'istihâda : saignement hors des règles, dû à un trouble." }
+    ],
+    quiz: [
+      { q: "Le sang du nifās s'interrompt. Comment compte-t-elle ?", choix: ["Elle additionne les jours de sang jusqu'à soixante", "Elle recommence à zéro à chaque reprise", "Elle compte aussi les jours sans sang", "Elle suit son habitude des accouchements passés"], bonne: 0, explication: "« فَتُلَفِّقُ سِتِّينَ يَوْمًا مِنْ غَيْرِ نَظَرٍ لِعَادَةٍ »." },
+      { q: "Que fait-elle les jours où le sang s'arrête ?", choix: ["Elle attend sans prier", "Elle jeûne seulement", "Elle prie sans se laver", "Elle se lave, prie, jeûne, et le rapport est permis"], bonne: 3, explication: "« وَتَغْتَسِلُ كُلَّمَا انْقَطَعَ وَتُصَلِّي وَتَصُومُ وَتَطُوفُ وَتُوطَأُ »." },
+      { q: "Mise en situation : le sang du nifās s'arrête quinze jours, puis revient. Qu'est-ce que ce sang ?", choix: ["La suite du nifās", "Des règles", "Une istiḥāḍa", "Rien"], bonne: 1, explication: "« إلَّا أَنْ تَكُونَ نِصْفَ شَهْرٍ فَالدَّمُ الْآتِي بَعْدَهَا حَيْضٌ »." },
+      { q: "Selon al-Dasūqī, jusqu'où additionne-t-elle les jours de sang ?", choix: ["Jusqu'à son habitude", "Jusqu'à son habitude plus trois jours", "Jusqu'au maximum, soixante jours", "Jusqu'à quarante jours"], bonne: 2, explication: "« إذْ الْمَنْقُولُ أَنَّهَا تُلَفِّقُ أَكْثَرَهُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr) et Ḥāshiyat al-Dasūqī", tome: 1, pages: "175" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/375 : il passe de « وَأَكْثَرُهُ سِتُّونَ يَوْمًا » à « وَمَنْعُهُ كَالْحَيْضِ ») (n° 740, limite du texte). Matn d'après le Mukhtaṣar seul (11355, p. 26), Ibn Ghāzī (14605, p. 50), al-Kharashī (91, p. 209) et al-Dardīr (21604/174).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 175 (Shamela 21604, page 174)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-29",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 29,
+    titre: "Le nifās interdit ce qu'interdisent les règles",
+    titre_ar: "وَمَنْعُهُ كَالْحَيْضِ",
+    objectif: "Savoir que la femme en lochies a les mêmes interdits que la femme en règles, y compris la permission de lire.",
+    matn: "وَمَنْعُهُ كَالْحَيْضِ",
+    regle_pratique: "La femme en lochies a les mêmes interdits que la femme en règles (prière, jeûne, divorce, rapport, mosquée, muṣḥaf…) ; comme elle, elle peut lire le Coran tant que le sang coule.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "Les interdits du nifās sont ceux des règles (voir tah-01-11-16b à -25). Al-Dardīr : « فَيَمْنَعُ كُلَّ مَا مَنَعَهُ الْحَيْضُ وَتَجُوزُ الْقِرَاءَةُ ».\n\nIbn al-Ḥājib avait excepté la lecture : « وَحُكْمُهُ كَالْحَيْضِ، وَلَا تَقْرَأُ ». At-Tawḍīḥ relève qu'il est seul à le dire, alors qu'al-Muqaddimāt met la femme en règles et la نُفَسَاء (noufasâ') à égalité. Ibn al-Ḥājib aurait pensé que la lecture est permise par crainte d'oublier, à cause du retour des règles, ce qui ne vaut pas pour le nifās, plus rare. At-Tawḍīḥ répond : « وَفِيهِ نَظَرٌ فَإِنَّ طُولَهُ يَقُومُ مَقَامَ التَّكْرَارِ ».\n\nAl-Ḥaṭṭāb : « وَتَبِعَ ابْنُ الْحَاجِبِ ابْنَ جَمَاعَةَ التُّونُسِيِّ فِي فَرْضِ الْعَيْنِ وَهُوَ خِلَافُ الْمَعْرُوفِ ».",
+    aqwal: [
+      { auteur: "Ibn Rushd (al-Muqaddimāt) ; at-Tawḍīḥ", avis: "La femme en règles et la nufasāʾ sont égales pour la lecture.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib, suivant Ibn Jamāʿa at-Tūnisī (Farḍ al-ʿayn)", avis: "La nufasāʾ ne lit pas.", statut: "qawl" },
+      { auteur: "La Mudawwana (Ṭalāq as-sunna) ; Ibn al-Ḥājib", avis: "Le divorce est interdit pendant le nifās.", statut: "non_precise" },
+      { auteur: "Ibn Rāshid (al-Lubāb)", avis: "Seules les règles empêchent le divorce.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr (mêmes interdits, lecture permise) ; al-Dasūqī : la lecture est permise avant l'arrêt du sang, et après l'arrêt elle ne lit pas avant le ghousl, « هَذَا هُوَ الْمُعْتَمَدُ ».",
+    tarjih_hattab: "Contre Ibn al-Ḥājib sur la lecture : « وَهُوَ خِلَافُ الْمَعْرُوفِ ». Contre Ibn Rāshid sur le divorce : « فِيهِ مُخَالَفَةٌ لِلْمَذْهَبِ ».",
+    tanbihat: [
+      "Tanbīh : le matn montre que le nifās empêche le divorce, « كَمَا صَرَّحَ بِهِ فِي أَوَائِلِ طَلَاقِ السُّنَّةِ مِنْ الْمُدَوَّنَةِ »."
+    ],
+    divergences: [
+      "Concordance : al-Dardīr et al-Kharashī permettent la lecture à la nufasāʾ ; al-Kharashī reprend le jugement d'al-Ḥaṭṭāb sur Ibn al-Ḥājib.",
+      "Complément d'al-Dasūqī : la liste des interdits (validité et obligation de la prière et du jeûne, divorce, début de la ʿidda, rapport et zone sous le pagne, ghousl pendant le sang, mosquée, muṣḥaf hors enseignante et élève)."
+    ],
+    exemple: "Pendant ses lochies, une femme ne prie pas, ne jeûne pas, n'entre pas à la mosquée et ne touche pas le muṣḥaf ; elle peut réviser par cœur les sourates qu'elle connaît. Son mari ne divorce pas d'elle pendant cette période.",
+    erreurs_frequentes: [
+      "Croire que la femme en lochies ne peut pas lire le Coran du tout.",
+      "Croire que le divorce n'est interdit que pendant les règles.",
+      "Croire que les interdits des lochies diffèrent de ceux des règles."
+    ],
+    termes: [
+      { ar: "نُفَسَاء", translit: "noufasâ'", def: "Femme en période de lochies, après l'accouchement." },
+      { ar: "طَلَاق", translit: "talâq", def: "Divorce prononcé par le mari." }
+    ],
+    quiz: [
+      { q: "Le nifās interdit-il les mêmes choses que les règles ?", choix: ["Non, seulement la prière", "Seulement le rapport", "Seulement le jeûne", "Oui, les mêmes"], bonne: 3, explication: "« فَيَمْنَعُ كُلَّ مَا مَنَعَهُ الْحَيْضُ »." },
+      { q: "Que dit al-Ḥaṭṭāb de l'avis d'Ibn al-Ḥājib selon lequel la femme en lochies ne lit pas ?", choix: ["C'est l'avis mashhūr", "Il suit Ibn Jamāʿa at-Tūnisī et s'écarte de l'avis connu", "C'est l'avis de la Mudawwana", "Il l'approuve"], bonne: 1, explication: "« وَتَبِعَ ابْنُ الْحَاجِبِ ابْنَ جَمَاعَةَ التُّونُسِيِّ فِي فَرْضِ الْعَيْنِ وَهُوَ خِلَافُ الْمَعْرُوفِ »." },
+      { q: "Mise en situation : un mari veut divorcer de sa femme pendant ses lochies. Que dit la Mudawwana ?", choix: ["C'est permis : seules les règles l'empêchent", "C'est recommandé", "C'est interdit, comme pendant les règles", "Le divorce serait nul"], bonne: 2, explication: "« عُلِمَ مِنْ كَلَامِ الْمُصَنِّفِ أَنَّهُ يُمْنَعُ الطَّلَاقُ وَهُوَ كَذَلِكَ »." },
+      { q: "Quel argument at-Tawḍīḥ oppose-t-il à l'idée que la permission de lire ne vaut pas pour les lochies, trop rares ?", choix: ["Leur longue durée tient lieu de répétition", "Les lochies sont plus fréquentes", "Un verset l'autorise", "Mālik l'a dit"], bonne: 0, explication: "« فَإِنَّ طُولَهُ يَقُومُ مَقَامَ التَّكْرَارِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "376" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 175 (Shamela 21604, page 174)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-30",
+    kitab: "tah", bab: "01", fasl: "11", ordre: 30,
+    titre: "Le liquide qui précède l'accouchement (al-hādī) et les ablutions",
+    titre_ar: "وَوَجَبَ وُضُوءٌ بِهَادٍ وَالْأَظْهَرُ نَفْيُهُ",
+    objectif: "Savoir ce qu'est le hādī, qu'il est impur, et les deux avis sur les ablutions.",
+    matn: "وَوَجَبَ وُضُوءٌ بِهَادٍ وَالْأَظْهَرُ نَفْيُهُ",
+    regle_pratique: "Le hādī, liquide qui sort avant l'accouchement, est impur ; selon l'avis retenu par al-Dardīr, il annule les ablutions, alors qu'Ibn Rushd juge plus apparent qu'il ne les annule pas ; s'il ne cesse pas et qu'elle craint de manquer le temps de la prière, elle prie avec.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Le texte n'en donne pas."
+    },
+    explication: "الهَادِي (al-hâdî) est un liquide qui sort avant l'accouchement. Le matn donne deux avis : les وُضُوء (woudoû') sont dus, et « الْأَظْهَرُ » est qu'ils ne le sont pas.\n\nAṭ-Ṭirāz explique le premier : « أَنَّ هَذَا الْمَاءَ يَخْرُجُ مِنْ الْحَوَامِلِ عَادَةً قُرْبَ الْوِلَادَةِ », et ce qui sort du sexe d'habitude est un ḥadath. Il ajoute : « فَإِنَّ هَذَا الْمَاءَ لَا يَخْرُجُ إلَّا غَلَبَةً فَهُوَ فِي حُكْمِ السَّلَسِ ». Le سَلَس (salas) est l'incontinence.\n\nPour l'impureté, al-Ḥaṭṭāb : « وَلَا إشْكَالَ فِي نَجَاسَتِهِ ». Il cite at-Talqīn et al-Qarāfī : « كُلُّ مَا يَخْرُجُ مِنْ السَّبِيلَيْنِ فَهُوَ نَجِسٌ ». Si le hādī ne cesse pas, « وَخَافَتْ خُرُوجَ وَقْتِ الصَّلَاةِ صَلَّتْ بِهِ ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (al-ʿUtbiyya, par at-Tawḍīḥ) ; al-Abharī", avis: "Il oblige aux ablutions, comme l'urine.", statut: "qawl" },
+      { auteur: "Mālik (al-ʿUtbiyya, autre passage)", avis: "Ce n'est rien ; elle prie avec.", statut: "qawl" },
+      { auteur: "Ibn Rushd (al-Bayān)", avis: "Plus apparent : il n'oblige pas aux ablutions, car il n'est pas habituel.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé, contre « الْأَظْهَرُ » du matn : al-Dardīr, « وَفِيهِ نَظَرٌ وَالْمُعْتَمَدُ الْأَوَّلُ » ; al-Dasūqī : « أَيْ وَهُوَ أَنَّهُ مِنْ جُمْلَةِ الْأَحْدَاثِ النَّاقِضَةِ لِلْوُضُوءِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb tient le hādī pour impur sans difficulté, d'après at-Talqīn et al-Qarāfī.",
+      "S'il ne cesse pas et qu'elle craint la fin du temps de la prière, elle prie avec."
+    ],
+    divergences: [
+      "Divergence : Khalīl et Ibn Rushd jugent plus apparent que le hādī n'oblige pas aux ablutions ; al-Dardīr retient l'avis contraire (« وَالْمُعْتَمَدُ الْأَوَّلُ »). Al-Ḥaṭṭāb ne tranche pas.",
+      "Concordance sur l'impureté : al-Kharashī, « وَعَلَى كُلٍّ مِنْ الْقَوْلَيْنِ فَهُوَ نَجِسٌ ». C'est ici le passage auquel al-Dasūqī renvoyait à propos de l'impureté de la qassa (tah-01-11-13)."
+    ],
+    exemple: "En fin de grossesse, une femme voit couler un liquide blanc, le hādī. Selon l'avis retenu par al-Dardīr, elle refait ses ablutions avant de prier et lave ce qui a été touché. Si l'écoulement ne s'arrête pas et que le temps de la prière va finir, elle prie avec.",
+    erreurs_frequentes: [
+      "Croire que le hādī est pur.",
+      "Confondre le hādī avec le sang du nifās.",
+      "Prendre l'avis « le plus apparent » du matn pour l'avis retenu par al-Dardīr."
+    ],
+    termes: [
+      { ar: "الهَادِي", translit: "al-hâdî", def: "Liquide qui sort du sexe de la femme avant l'accouchement." },
+      { ar: "وُضُوء", translit: "woudoû'", def: "Ablutions mineures : laver des membres déterminés d'une manière déterminée ; avec fatḥa (waḍoû'), l'eau des ablutions." },
+      { ar: "سَلَس", translit: "salas", def: "Incontinence : écoulement d'urine, de madhy ou d'autre chose qu'on ne peut retenir." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce que le hādī ?", choix: ["Le sang des lochies", "Un liquide qui sort avant l'accouchement", "Le premier lait", "Le sang des règles pendant la grossesse"], bonne: 1, explication: "At-Tawḍīḥ : « الماءُ الأبيضُ يَخرج مِن الحاملِ، ويعرف بالهادِي »." },
+      { q: "Selon l'avis retenu par al-Dardīr, le hādī annule-t-il les ablutions ?", choix: ["Oui", "Non", "Seulement en fin de grossesse", "Seulement s'il est abondant"], bonne: 0, explication: "« وَفِيهِ نَظَرٌ وَالْمُعْتَمَدُ الْأَوَّلُ »." },
+      { q: "Qui juge plus apparent (al-aẓhar) qu'il n'oblige pas aux ablutions ?", choix: ["Ibn al-Qāsim", "Al-Abharī", "Al-Dardīr", "Ibn Rushd"], bonne: 3, explication: "Al-Bayān : « الأظهر في هذا أنه لا يجب فيه وضوء »." },
+      { q: "Mise en situation : le hādī coule sans arrêt et le temps de la prière va finir. Que fait-elle ?", choix: ["Elle attend qu'il s'arrête", "Elle laisse passer la prière", "Elle prie avec", "Elle fait le ghousl"], bonne: 2, explication: "« وَخَافَتْ خُرُوجَ وَقْتِ الصَّلَاةِ صَلَّتْ بِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "376-377" },
+    alertes: [
+      "Mot douteux (n° 741, précisé) : al-Dardīr définit le hādī « وَهُوَ دَمٌ أَبْيَضُ » (21604/174) ; at-Tawḍīḥ (14442, p. 253) : « الماءُ الأبيضُ » ; al-Kharashī (91, p. 209) : « مَاءٌ أَبْيَضُ » ; al-Bayān (21751, p. 137) : « ماء أبيض ». Lu « liquide ».",
+      "Citation abrégée (n° 742, précisé) : la citation d'aṭ-Ṭirāz se termine par « انْتَهَى مُخْتَصَرًا » (569/375) ; « الْقَوْلُ الْأَوَّلُ … » est lu comme la raison du premier avis. Sans témoin.",
+      "Contrôle (n° 743, confirmé) : « الْأَظْهَرُ » est d'Ibn Rushd, al-Bayān (21751, p. 138) : « الأظهر في هذا أنه لا يجب فيه وضوء ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 175 (Shamela 21604, page 174)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "tah-01-11-syn",
+    type: "synthese",
+    kitab: "tah", bab: "01", fasl: "11",
+    titre: "Les règles et les lochies : définition, durées, signes de pureté et interdits",
+    quiz: [
+      { q: "Un écoulement jaunâtre, sans sang, pendant les jours habituels : qu'est-ce ?", choix: ["Rien", "Une istiḥāḍa", "Une impureté sans effet", "Des règles, selon l'avis mashhūr"], bonne: 3, explication: "Voir la fiche 01." },
+      { q: "La débutante dont le sang continue : combien durent ses règles au plus ?", choix: ["Quinze jours", "Trois jours", "Dix jours", "Soixante jours"], bonne: 0, explication: "Voir la fiche 05a." },
+      { q: "Mise en situation : le sang s'arrête, puis revient avant une pureté complète. Que fait-elle ?", choix: ["Elle recommence le compte", "Elle compte aussi les jours sans sang", "Elle additionne les jours de sang et se lave à chaque arrêt", "Elle attend sans prier"], bonne: 2, explication: "Voir les fiches 02b et 10." },
+      { q: "Habituée à la qassa, elle voit d'abord la sécheresse. Que fait-elle ?", choix: ["Elle se lave aussitôt", "Elle attend la qassa, par recommandation, jusqu'à la fin du temps choisi", "Elle attend trois jours", "Elle attend obligatoirement la fin du temps de nécessité"], bonne: 1, explication: "Voir les fiches 14 et 14b." },
+      { q: "Pendant que le sang coule, qu'est-ce qui reste permis à la femme en règles ?", choix: ["Toucher le muṣḥaf", "Entrer à la mosquée", "Jeûner", "Lire le Coran par cœur"], bonne: 3, explication: "Voir les fiches 16b, 22, 24 et 25." },
+      { q: "Mise en situation : le sang s'est arrêté ; faute d'eau, elle a fait le tayammoum, en ville. Le rapport est-il permis ?", choix: ["Non : il faut le ghousl, selon le mashhūr", "Oui, le tayammoum suffit", "Oui, dès l'arrêt du sang", "Oui, la nuit"], bonne: 0, explication: "Voir les fiches 18, 20a et 20b." },
+      { q: "Combien dure le nifās au plus ?", choix: ["Quarante jours", "Soixante jours ; deux nifās si soixante jours séparent deux jumeaux", "Quinze jours", "Soixante-dix jours"], bonne: 1, explication: "Voir les fiches 28 et 28b." },
+      { q: "Le hādī annule-t-il les ablutions, selon l'avis retenu par al-Dardīr ?", choix: ["Non, c'est l'avis le plus apparent", "Seulement en fin de grossesse", "Oui", "Non, car il est pur"], bonne: 2, explication: "Voir la fiche 30." }
+    ]
+  }
+  /* FIN-UNITE-78 */
 ]);
