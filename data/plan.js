@@ -1,4 +1,4 @@
-/* Données — Plan du cours — v1.96 — squelette kitāb → bāb → faṣl → masʾala.
+/* Données — Plan du cours — v1.97 — squelette kitāb → bāb → faṣl → masʾala.
    Extrait du texte lu (étape 2), jamais écrit de mémoire ; enrichi au fil des unités, jamais réécrit de zéro.
    v1.1 : Module 0 (kitāb « int »), segments du matn de l'introduction de Khalīl lus dans Mawāhib al-Jalīl,
           tome 1, p. 33–36 (unité 1).
@@ -173,7 +173,9 @@
    v1.95 : sal-01-03-05 découpé en 05a, 05b, 05c ; sal-01-03-06 en 06a, 06b, 06c et 06d (06d : fin du segment, à rédiger
           à l'unité 103) ; titre_ar de 06 corrigé « وَيَسْتَدْبِرْ … وَيَطَأْ … وَيَتَكَلَّمْ » (n° 884) (unité 102).
    v1.96 : sal-01-03-06d précisé, 06e et 06f ajoutés (fin du segment 06) ; pages de sal-01-02-37a, -37b, -37d et -38
-          corrigées (+1, n° 879) (unité 103). */
+          corrigées (+1, n° 879) (unité 103).
+   v1.97 : sal-01-03-08 découpé en 08a et 08b, sal-01-03-09 en 09a, 09b et 09c ; titres arabes de 07 et 08 complétés ;
+          « لِأَوَّلِ الْجَامِعِ » (n° 886) (unité 104). */
 App.data.definirPlan({
   kutub: [
     {
@@ -1036,9 +1038,12 @@ App.data.definirPlan({
                 { id: "sal-01-03-06d", titre: "Ne pas marcher sur une impureté en allant laver le sang", titre_ar: "وَيَطَأْ نَجَسًا" }, /* p. 481 */
                 { id: "sal-01-03-06e", titre: "Ne pas parler, même par oubli, en allant laver le sang", titre_ar: "وَيَتَكَلَّمْ وَلَوْ سَهْوًا" }, /* p. 482 */
                 { id: "sal-01-03-06f", titre: "Celui qui suit l'imam sort-il de sa direction en allant laver le sang ?", titre_ar: "هَلْ يَخْرُجُ مِنْ حُكْمِ الْإِمَامِ" }, /* p. 483 */
-                { id: "sal-01-03-07", titre: "Reprendre la prière (binā') en groupe ; pour qui prie seul, divergence", titre_ar: "إنْ كَانَ بِجَمَاعَةٍ وَاسْتَخْلَفَ الْإِمَامُ وَفِي …" }, /* p. 484 */
-                { id: "sal-01-03-08", titre: "En reprenant, il ne compte qu'une rakʿa complète", titre_ar: "وَإِذَا بَنَى لَمْ يَعْتَدَّ إلَّا بِرَكْعَةٍ …" }, /* p. 484 */
-                { id: "sal-01-03-09", titre: "Où terminer la prière reprise : sur place, au plus proche, ou en revenant", titre_ar: "وَأَتَمَّ مَكَانَهُ إنْ ظَنَّ فَرَاغَ إمَامِهِ …" }, /* p. 487 */
+                { id: "sal-01-03-07", titre: "Reprendre la prière (binā') en groupe ; pour qui prie seul, divergence", titre_ar: "إنْ كَانَ بِجَمَاعَةٍ وَاسْتَخْلَفَ الْإِمَامُ وَفِي بِنَاءِ الْفَذِّ خِلَافٌ" }, /* p. 484 */
+                { id: "sal-01-03-08a", titre: "En reprenant, il ne compte qu'une rakʿa complète", titre_ar: "وَإِذَا بَنَى لَمْ يَعْتَدَّ إلَّا بِرَكْعَةٍ كَمُلَتْ" }, /* p. 484 */
+                { id: "sal-01-03-08b", titre: "Saigner avant toute rakʿa : reprendre sur la takbīr d'entrée ; revenir sans takbīr", titre_ar: "وَإِذَا بَنَى لَمْ يَعْتَدَّ إلَّا بِرَكْعَةٍ كَمُلَتْ" }, /* p. 486 */
+                { id: "sal-01-03-09a", titre: "S'il pense l'imam fini : terminer sur place, ou au plus proche", titre_ar: "وَأَتَمَّ مَكَانَهُ إنْ ظَنَّ فَرَاغَ إمَامِهِ وَأَمْكَنَ وَإِلَّا فَالْأَقْرَبُ إلَيْهِ" }, /* p. 487 */
+                { id: "sal-01-03-09b", titre: "S'il pense rejoindre l'imam, ou en doute : retourner, même pour le seul tashahhud", titre_ar: "وَرَجَعَ إنْ ظَنَّ بَقَاءَهُ أَوْ شَكَّ وَلَوْ بِتَشَهُّدٍ" }, /* p. 488 */
+                { id: "sal-01-03-09c", titre: "À la prière du vendredi : retourner dans tous les cas à l'entrée de la mosquée", titre_ar: "وَفِي الْجُمُعَةِ مُطْلَقًا لِأَوَّلِ الْجَامِعِ وَإِلَّا بَطَلَتَا" }, /* p. 489 */
                 { id: "sal-01-03-10", titre: "À la jumuʿa, sans rakʿa complète : recommencer un ẓuhr", titre_ar: "وَإِنْ لَمْ يُتِمَّ رَكْعَةً فِي الْجُمُعَةِ …" }, /* p. 491 */
                 { id: "sal-01-03-11", titre: "Saignement après le salām de l'imām : saluer et partir", titre_ar: "وَسَلَّمَ وَانْصَرَفَ إنْ رَعَفَ بَعْدَ سَلَامِ …" }, /* p. 491 */
                 { id: "sal-01-03-12", titre: "Pas de reprise pour une autre cause", titre_ar: "وَلَا يَبْنِي بِغَيْرِهِ" }, /* p. 493 */

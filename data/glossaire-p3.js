@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.20
+/* Données — Glossaire, partie 3 — v1.21
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -38,6 +38,8 @@
           « رُخْصَة » (glossaire.js), déjà définis, restent dans les fiches seulement.
    v1.20 : 2 termes de l’unité 103 (sal-01-03-06d à -06f) ; « مَأْمُوم » (glossaire.js) reste dans la fiche ; « قَشْب » (lecture
           « qachb » d’at-Tanbīhāt) reste dans la fiche, glossaire-p2.js ayant « قِشْب ».
+   v1.21 : 2 termes de l’unité 104 (sal-01-03-07 à -09c) ; « اِسْتِخْلَاف » (glossaire.js), « مُوَالَاة » (glossaire-p2.js) et « فَذّ » (glossaire-p3.js),
+          déjà définis, restent dans les fiches seulement.
 */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
@@ -258,6 +260,9 @@ App.data.ajouterTermes([
   { ar: "اِسْتِدْبَارُ الْقِبْلَةِ", translit: "istidbârou l-qibla", def: "Le fait de tourner le dos à la qibla." },
   /* Unité 103 — sal-01-03-06d à -06f */
   { ar: "أَرْوَاثُ الدَّوَابِّ", translit: "arwâthou d-dawâbb", def: "Fiente des bêtes de somme (chevaux, ânes, mulets), fréquente dans les rues." },
-  { ar: "سَهْو", translit: "sahw", def: "Oubli, inadvertance." }
+  { ar: "سَهْو", translit: "sahw", def: "Oubli, inadvertance." },
+  /* Unité 104 — sal-01-03-07 à -09c */
+  { ar: "إِحْرَام", translit: "ihrâm", def: "Ici, la takbīr d'entrée, qui fait entrer en prière." },
+  { ar: "جَامِع", translit: "jâmiʿ", def: "Mosquée où se fait la prière du vendredi." }
 /* FIN-GLOSSAIRE */
 ]);
