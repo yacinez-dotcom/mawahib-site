@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.18
+/* Données — Glossaire, partie 3 — v1.19
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -34,6 +34,8 @@
    v1.17 : 2 termes de l’unité 100 (sal-01-02-38) ; « la iqāma » harmonisé dans les définitions de l’unité 99.
    v1.18 : 8 termes de l’unité 101 (sal-01-03-01a à -04) ; « شَرْطُ وُجُوبٍ », « شَرْطُ صِحَّةٍ », « بُلُوغُ الدَّعْوَةِ », « إِيمَاء », « صَلَاةُ الْعِيدِ »,
           « جِنَازَة » (glossaire-p2.js), « الحَدَث », « الخَبَث », « رُعَاف », « مُحَصَّب », « حَصِير » (glossaire.js), déjà définis, restent dans les fiches seulement.
+   v1.19 : 7 termes de l’unité 102 (sal-01-03-05a à -06c) ; « إِبْهَام », « مَارِن », « عُذْر » (glossaire-p2.js), « دِرْهَم », « بِنَاء », « قَطْع »,
+          « رُخْصَة » (glossaire.js), déjà définis, restent dans les fiches seulement.
 */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
@@ -243,6 +245,14 @@ App.data.ajouterTermes([
   { ar: "الْوَقْتُ الِاخْتِيَارِيُّ", translit: "al-waqtou l-ikhtiyâriyy", def: "Le temps choisi d'une prière (synonyme du temps « mukhtār »), avant le temps de nécessité." },
   { ar: "فُرُش", translit: "fourouch", def: "Nattes et tapis qui couvrent le sol d'une mosquée (pluriel de فِرَاش)." },
   { ar: "تَلَطُّخ", translit: "talattoukh", def: "Le fait d'être sali, maculé (par le sang, une impureté)." },
-  { ar: "تَأَذٍّ", translit: "ta'adhdhin", def: "Le fait de subir un mal, une douleur ou un dommage au corps." }
+  { ar: "تَأَذٍّ", translit: "ta'adhdhin", def: "Le fait de subir un mal, une douleur ou un dommage au corps." },
+  /* Unité 102 — sal-01-03-05a à -06c */
+  { ar: "رَشْح", translit: "rachh", def: "Suintement : le sang perle sans couler ni goutter." },
+  { ar: "فَتْل", translit: "fatl", def: "Fait de rouler entre les doigts le sang qui suinte du nez, pour l'ôter sans quitter la prière." },
+  { ar: "أَنَامِل", translit: "anâmil", def: "Phalanges du bout des doigts (singulier أُنْمُلَة) ; « les supérieures » sont celles de l'extrémité, « les moyennes » celles qui suivent." },
+  { ar: "تَلَوُّث", translit: "talawwouth", def: "Le fait d'être souillé (ici, le sol ou les tapis de la mosquée par le sang)." },
+  { ar: "رَفْضُ الصَّلَاةِ", translit: "rafdou s-salâ", def: "Rejet de la prière par l'intention, qui l'annule selon l'avis répandu." },
+  { ar: "مُعَاطَاة", translit: "mouʿâtât", def: "Échange sans paroles, de la main à la main (on donne le prix et on reçoit la marchandise)." },
+  { ar: "اِسْتِدْبَارُ الْقِبْلَةِ", translit: "istidbârou l-qibla", def: "Le fait de tourner le dos à la qibla." }
 /* FIN-GLOSSAIRE */
 ]);

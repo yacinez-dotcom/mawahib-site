@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 8 — v8.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 8 — v8.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-03 (la pureté du ḥadath et de l'impureté ; le saignement de nez), à partir de sal-01-03-01a
@@ -7,6 +7,9 @@
           t. 1, p. 200–202) (2026-12-02) ; nouvelle partie : sal-01-p7.js (≈ 148 Ko) ne pouvait pas recevoir l'unité sans
           dépasser 200 Ko ; segment 01 découpé en 01a et 01b, segment 03 en 03a, 03b et 03c ; matn de 01 corrigé (n° 876) ;
           anomalies n° 876 à 879.
+   v8.1 : unité 102 — sal-01-03-05a, -05b, -05c, -06a, -06b, -06c (Mawāhib, t. 1, p. 475–481 ; al-Dardīr / al-Dasūqī,
+          t. 1, p. 202–205) (2026-12-02) ; segment 05 découpé en 05a, 05b et 05c, segment 06 en 06a, 06b, 06c (suite du
+          segment 06 à l'unité 103) ; matn de 06 corrigé (n° 884) ; anomalies n° 880 à 884.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -398,6 +401,352 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 202 (Shamela 21604, page 201) ; témoin : al-Zurqānī et al-Bunānī (14297, p. 295)."
     ],
     verification: "verifie"
+  },
+  {
+    id: "sal-01-03-05a",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 5,
+    titre: "Saignement léger qui suinte : le rouler entre les doigts et continuer",
+    titre_ar: "وَإِنْ لَمْ يَظُنَّ وَرَشَحَ فَتَلَهُ بِأَنَامِلِ يُسْرَاهُ",
+    objectif: "Savoir que faire quand le nez saigne pendant la prière sans qu'on pense que cela durera, et que le sang ne fait que suinter : le rouler du bout des doigts sans interrompre la prière.",
+    matn: "وَإِنْ لَمْ يَظُنَّ وَرَشَحَ فَتَلَهُ بِأَنَامِلِ يُسْرَاهُ فَإِنْ زَادَ عَنْ دِرْهَمٍ قَطَعَ كَأَنْ لَطَّخَهُ أَوْ خَشِيَ تَلَوُّثَ مَسْجِدٍ وَإِلَّا فَلَهُ الْقَطْعُ وَنُدِبَ الْبِنَاءُ",
+    regle_pratique: "Si le nez saigne pendant la prière, qu'on ne pense pas que cela durera, et que le sang ne fait que suinter sans couler ni goutter, on ne quitte pas la prière : on roule le sang du bout des doigts de la main gauche et on continue.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Al-Ḥaṭṭāb : celui qui interrompt alors sa prière la rend nulle ; s'il est imam, il la rend nulle pour lui et pour ceux qui le suivent."
+    },
+    explication: "Ce segment est l'autre branche du cas vu aux fiches 03a à 04 : « هَذَا قَسِيمُ قَوْلِهِ وَظَنَّ دَوَامَهُ ». Le saignement survient pendant la prière, et l'on ne pense pas qu'il durera jusqu'à la fin du temps choisi ; al-Ḥaṭṭāb distingue alors « فَلَهُ ثَلَاثُ حَالَاتٍ ». Cette fiche traite la première ; les fiches 05b et 05c, les autres.\n\nPremière situation : « الْأُولَى أَنْ يَكُونَ يَسِيرًا يُذْهِبُهُ الْفَتْلُ بَلْ يَكُونُ الدَّمُ يَرْشَحُ وَلَا يَسِيلُ وَلَا يَقْطُرُ ». Le رَشْح (rachh) est le suintement ; le فَتْل (fatl) est le fait de rouler le sang entre les doigts. Alors « فَهَذَا لَا يَجُوزُ لَهُ قَطْعُ الصَّلَاةِ وَلَا أَنْ يَخْرُجَ مِنْهَا » ; « فَإِنْ قَطَعَ » … « أَفْسَدَ صَلَاتَهُ وَإِنْ كَانَ إمَامًا أَفْسَدَ عَلَيْهِ وَعَلَى الْمَأْمُومِينَ ».\n\nLa manière : « وَكَيْفِيَّةُ فَتْلِهِ أَنْ يَجْعَلَ أُنْمُلَةَ الْإِصْبَعِ فِي أَنْفِهِ وَيُحَرِّكُهَا مُدِيرًا لَهَا ». Les أَنَامِل (anâmil) sont les phalanges du bout des doigts. Une main ou les deux ? « هَلْ هُوَ بِالْيَدَيْنِ جَمِيعًا وَهُوَ ظَاهِرُ الْمُدَوَّنَةِ وَصَرَّحَ بِهِ أَبُو الْحَسَنِ الصَّغِيرُ », « أَوْ بِيَدٍ وَاحِدَةٍ وَهُوَ الَّذِي حَكَاهُ الْبَاجِيُّ عَنْ مَالِكٍ وَابْنِ نَافِعٍ » ; Ibn Yūnus le rapporte de Mālik dans al-Majmūʿa, « وَجَعَلَهُ ابْنُ عَبْدِ السَّلَامِ الْمَذْهَبَ ». Quelle main ? « فَهَلْ بِالْيَدِ الْيُسْرَى وَهُوَ الَّذِي حَكَاهُ الْبَاجِيُّ وَغَيْرُهُ أَوْ بِالْيَدِ الْيُمْنَى حَكَاهُ فِي التَّوْضِيحِ عَنْ الشَّارْمَسَاحِيِّ » ; dans les deux cas, « وَعَلَيْهِمَا فَالْفَتْلُ بِالْأَنَامِلِ الْعُلْيَا الْخَمْسِ ». Khalīl a suivi ce qui est rapporté de l'école : « وَقَدْ عَلِمْت أَنَّهُ مَشَى عَلَى أَنَّ الْفَتْلَ بِيَدٍ وَاحِدَةٍ كَمَا هُوَ الْمَذْهَبُ وَأَنَّهُ بِالْيُسْرَى ».",
+    aqwal: [
+      { auteur: "Al-Bājī, d'après Mālik et Ibn Nāfiʿ ; Ibn Yūnus, d'après Mālik (al-Majmūʿa)", avis: "On roule le sang d'une seule main ; Ibn ʿAbd as-Salām en fait l'avis de l'école.", statut: "non_precise" },
+      { auteur: "Abū l-Ḥasan aṣ-Ṣaghīr (sens apparent de la Mudawwana)", avis: "On le roule des deux mains.", statut: "qawl" },
+      { auteur: "Al-Bājī et d'autres", avis: "D'une seule main, la gauche.", statut: "non_precise" },
+      { auteur: "Ash-Shārmasāḥī (rapporté par at-Tawḍīḥ)", avis: "D'une seule main, la droite.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (وَرَشْحٌ) أَيْ لَمْ يَسِلْ وَلَمْ يَقْطُرْ وَأَمْكَنَ فَتْلَهُ بِأَنْ لَمْ يَكْثُرْ وَجَبَ التَّمَادِي فِيهِمَا » ; al-Dasūqī : « أَيْ وُجُوبًا وَقَوْلُهُ بِأَنَامِلِ يُسْرَاهُ أَيْ نَدْبًا », « وَالْفَتْلُ بِيَدٍ وَاحِدَةٍ لَا بِأَنَامِلِ الْيَدَيْنِ مَعًا عَلَى أَرْجَحِ الطَّرِيقَيْنِ ».",
+    tarjih_hattab: "Tout sang que le roulement fait disparaître, même s'il coule, n'oblige pas à interrompre : « وَهَذَا هُوَ الظَّاهِرُ فَكُلُّ مَا يُذْهِبُهُ الْفَتْلُ فَلَا يَقْطَعُ لِأَجْلِهِ الصَّلَاةَ ».",
+    tanbihat: [
+      "Première remarque : « قَوْلُهُ وَإِنْ لَمْ يَظُنَّ شَامِلٌ لِمَا إذَا شَكَّ فِي الدَّوَامِ أَوْ رَجَا الِانْقِطَاعَ » (Ibn Hārūn, rapporté par l'auteur d'al-Jamʿ).",
+      "Deuxième remarque : « ظَاهِرُ كَلَامِ الْمُصَنِّفِ أَنَّ الْفَتْلَ إنَّمَا يُؤْمَرُ بِهِ فِيمَا إذَا كَانَ يَرْشَحُ فَقَطْ », comme chez al-Lakhmī : « الرُّعَافُ أَرْبَعَةُ أَقْسَامٍ ». Pour le sang abondant mais épais, que le roulement enlève, il rapporte deux positions : « وَكَثِيرٌ يُذْهِبُهُ الْفَتْلُ لِثَخَانَتِهِ وَاخْتُلِفَ فِيهِ هَلْ يَفْتِلُهُ وَيَمْضِي أَوْ يَخْرُجُ بِغَسْلِهِ ».",
+      "Ibn Ḥabīb a vu Ibn al-Mājishūn, saignant en prière, essuyer le sang « فَيَمْسَحُهُ بِأَصَابِعِهِ حَتَّى تَخْتَضِبَ فَيَغْمِسَ أَصَابِعَهُ فِي حَصْبَاءِ الْمَسْجِدِ », puis continuer. Mālik (al-Mabsūṭ) : « فَإِنْ كَانَ يَسِيرًا فَلَا بَأْسَ بِهِ وَإِنْ كَانَ كَثِيرًا فَلَا أُحِبُّ ذَلِكَ حَتَّى يَغْسِلَ أَثَرَ الدَّمِ ».",
+      "La Mudawwana : « وَيَنْصَرِفُ مِنْ الرُّعَافِ فِي الصَّلَاةِ إذَا سَالَ أَوْ قَطَرَ قَلَّ ذَلِكَ أَوْ كَثُرَ » ; « وَإِنْ كَانَ غَيْرَ سَائِلٍ وَلَا قَاطِرٍ فَلْيَفْتِلْهُ بِأُصْبُعِهِ ». « وَحَمَلَ صَاحِبُ الطِّرَازِ كَلَامَ الْمُدَوَّنَةِ وَكَلَامَ ابْنِ حَبِيبٍ عَلَى الْوِفَاقِ » : le sang qui coule permet de partir sans y être obligé, et « فَإِنْ لَمْ يَنْصَرِفْ وَتَرَبَّصَ وَانْقَطَعَ بِالْفَتْلِ فَلَا تَفْسُدُ صَلَاتُهُ »."
+    ],
+    divergences: [
+      "Concordance — continuer la prière. Al-Ḥaṭṭāb : « لَا يَجُوزُ لَهُ قَطْعُ الصَّلَاةِ ». Al-Dardīr : « وَجَبَ التَّمَادِي فِيهِمَا » ; al-Dasūqī : « أَيْ وَحَرُمَ قَطْعُهَا بِسَلَامٍ أَوْ كَلَامٍ فَإِنْ خَرَجَ لِغَسْلِ الدَّمِ مِنْ غَيْرِ سَلَامٍ وَلَا كَلَامٍ فَسَدَتْ عَلَيْهِ وَعَلَى مَأْمُومِيهِ ».",
+      "Concordance — le sang épais qui coule. Al-Ḥaṭṭāb : « فَكُلُّ مَا يُذْهِبُهُ الْفَتْلُ فَلَا يَقْطَعُ لِأَجْلِهِ الصَّلَاةَ ». Al-Dasūqī, contre le sens apparent du matn : « بَلْ كُلُّ مَا يُذْهِبُهُ الْفَتْلُ فَلَا يُقْطَعُ لِأَجْلِهِ الصَّلَاةُ وَيَفْتِلُهُ كَمَا فِي ح عَنْ الطِّرَازِ » (ح : Muḥammad al-Ḥaṭṭāb).",
+      "Point à comparer — la manière de rouler. Al-Ḥaṭṭāb : « أَنْ يَجْعَلَ أُنْمُلَةَ الْإِصْبَعِ فِي أَنْفِهِ وَيُحَرِّكُهَا مُدِيرًا لَهَا ». Al-Dardīr : « بِأَنْ يُدْخِلَ الْأُنْمُلَةَ فِي أَنْفِهِ ثُمَّ يَفْتِلُهَا بَعْدَ انْفِصَالِهَا بِأُنْمُلَةِ الْإِبْهَامِ », jusqu'à ce que les cinq soient teintées ; « وَقِيلَ يَضَعُهَا عَلَى الْأَنْفِ مِنْ غَيْرِ إدْخَالٍ ».",
+      "Complément — les degrés. Al-Dasūqī : le roulement est obligatoire, la main gauche recommandée (« أَيْ وُجُوبًا وَقَوْلُهُ بِأَنَامِلِ يُسْرَاهُ أَيْ نَدْبًا »)."
+    ],
+    exemple: "Pendant le ʿaṣr, Nadia sent que son nez suinte un peu de sang, sans qu'il coule. Elle pose le bout d'un doigt de la main gauche contre la narine, roule le sang entre ses doigts et poursuit sa prière jusqu'au salut.",
+    erreurs_frequentes: [
+      "Quitter la prière pour un simple suintement : c'est interdit, et la prière est alors nulle.",
+      "Croire que le saignement de nez annule la prière dès qu'il apparaît.",
+      "Croire que tout sang qui coule oblige à sortir : s'il disparaît quand on le roule, on peut continuer (al-Ḥaṭṭāb, al-Dasūqī)."
+    ],
+    termes: [
+      { ar: "رَشْح", translit: "rachh", def: "Suintement : le sang perle sans couler ni goutter." },
+      { ar: "فَتْل", translit: "fatl", def: "Fait de rouler entre les doigts le sang qui suinte du nez, pour l'ôter sans quitter la prière." },
+      { ar: "أَنَامِل", translit: "anâmil", def: "Phalanges du bout des doigts (singulier أُنْمُلَة) ; « les supérieures » sont celles de l'extrémité, « les moyennes » celles qui suivent." },
+      { ar: "إِبْهَام", translit: "ibhâm", def: "Pouce." }
+    ],
+    quiz: [
+      { q: "Mise en situation : pendant le maghrib, le nez d'un homme suinte légèrement, sans couler ; il pense que cela s'arrêtera vite. Que fait-il ?", choix: ["Il sort laver le sang", "Il roule le sang du bout des doigts et continue sa prière", "Il recommence la prière", "Il prie le reste par gestes"], bonne: 1, explication: "« فَهَذَا لَا يَجُوزُ لَهُ قَطْعُ الصَّلَاةِ وَلَا أَنْ يَخْرُجَ مِنْهَا » ; « فَتَلَهُ بِأَنَامِلِ يُسْرَاهُ »." },
+      { q: "Que se passe-t-il s'il interrompt quand même la prière pour un simple suintement ?", choix: ["Rien, c'est permis", "Il fait une prosternation d'oubli", "Elle est recommandée", "Sa prière est nulle, et celle de ceux qui le suivent s'il est imam"], bonne: 3, explication: "« أَفْسَدَ صَلَاتَهُ وَإِنْ كَانَ إمَامًا أَفْسَدَ عَلَيْهِ وَعَلَى الْمَأْمُومِينَ »." },
+      { q: "D'après al-Ḥaṭṭāb, quel avis Khalīl a-t-il suivi pour la main ?", choix: ["Une seule main, la gauche", "Les deux mains", "La main droite", "Aucune : on ne roule pas"], bonne: 0, explication: "« أَنَّهُ مَشَى عَلَى أَنَّ الْفَتْلَ بِيَدٍ وَاحِدَةٍ كَمَا هُوَ الْمَذْهَبُ وَأَنَّهُ بِالْيُسْرَى »." },
+      { q: "Selon al-Ḥaṭṭāb (et al-Dasūqī), que fait-on d'un sang abondant mais épais, que le roulement enlève ?", choix: ["On doit sortir le laver", "On recommence la prière", "On le roule et on n'interrompt pas la prière", "On prie par gestes"], bonne: 2, explication: "« فَكُلُّ مَا يُذْهِبُهُ الْفَتْلُ فَلَا يَقْطَعُ لِأَجْلِهِ الصَّلَاةَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "475–476" },
+    alertes: [
+      "Variante du matn (n° 883) : Mawāhib (569/474) et al-Kharashī (91/238) « وَرَشَحَ » (verbe) ; al-Dardīr (21604/201) « (وَرَشْحٌ) » (nom). Le sens ne change pas ; le matn suit Mawāhib.",
+      "Segment 05 découpé en trois sous-fiches d'après les trois situations d'al-Ḥaṭṭāb : 05a (le suintement), 05b (au-delà d'un dirham ; le sang qui salit ; la mosquée), 05c (le sang qui coule : interrompre ou reprendre).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 202–203 (Shamela 21604, pages 201–202) ; témoin : at-Tawḍīḥ (14442, p. 81)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-05b",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 5,
+    titre: "Au-delà d'un dirham, ou le sang qui salit, ou la crainte pour la mosquée : la prière s'arrête",
+    titre_ar: "فَإِنْ زَادَ عَنْ دِرْهَمٍ قَطَعَ كَأَنْ لَطَّخَهُ أَوْ خَشِيَ تَلَوُّثَ مَسْجِدٍ",
+    objectif: "Savoir quand le saignement de nez met fin à la prière : sang roulé au-delà d'un dirham, sang qui salit le vêtement ou le corps au-delà de ce qui est toléré, crainte de salir la mosquée.",
+    matn: "وَإِنْ لَمْ يَظُنَّ وَرَشَحَ فَتَلَهُ بِأَنَامِلِ يُسْرَاهُ فَإِنْ زَادَ عَنْ دِرْهَمٍ قَطَعَ كَأَنْ لَطَّخَهُ أَوْ خَشِيَ تَلَوُّثَ مَسْجِدٍ وَإِلَّا فَلَهُ الْقَطْعُ وَنُدِبَ الْبِنَاءُ",
+    regle_pratique: "Si le sang roulé dépasse, sur les phalanges moyennes, la surface d'un dirham, ou si le sang qui coule tache le vêtement ou le corps au-delà de ce qui est toléré, la prière prend fin et on la recommence ; de même, on interrompt si l'on craint de salir le sol de la mosquée en roulant le sang.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Selon al-Ḥaṭṭāb et al-Muqaddimāt, le sang qui tache au-delà de ce qui est toléré rend la prière nulle, par accord : on ne peut ni la poursuivre ni la reprendre ; al-Dasūqī rapporte, d'après Ṭfā, qu'elle resterait valide si on la terminait (voir les divergences)."
+    },
+    explication: "Le matn : « فَإِنْ زَادَ عَنْ دِرْهَمٍ قَطَعَ ». Le roulement se fait d'abord avec les phalanges supérieures ; at-Tawḍīḥ : « وَالْمُرَادُ بِالْأَنَامِلِ الْأَنَامِلُ الْعُلْيَا فَإِنْ زَادَ إلَى الْوُسْطَى قَطَعَ هَكَذَا حَكَى الْبَاجِيُّ ». Khalīl précise la mesure : « أَيْ فَإِنْ زَادَ عَلَى الْأَنَامِلِ الْوُسْطَى وَزَادَ عَنْ دِرْهَمٍ قَطَعَ ». Ibn Rushd rapportait que le sang « abondant » atteint les phalanges moyennes de la surface d'un دِرْهَم (dirham) chez Ibn Ḥabīb, et davantage dans la riwāya d'Ibn Ziyād : al-Ḥaṭṭāb l'explique ainsi : « إذَا بَلَغَ الَّذِي فِي الْوُسْطَى قَدْرَ الدِّرْهَمِ فِي قَوْلِ ابْنِ حَبِيبٍ أَوْ زَادَ عَلَيْهِ فِي رِوَايَةِ ابْنِ زِيَادٍ ».\n\n« كَأَنْ لَطَّخَهُ » : al-Ḥaṭṭāb insiste sur la lecture « كَأَنْ » : « يَتَعَيَّنُ أَنْ يَكُونَ هَكَذَا بِكَافِ التَّشْبِيهِ الدَّاخِلَةِ عَلَى أَنْ الشَّرْطِيَّةِ ». C'est la deuxième situation : « وَهِيَ أَنْ يَسِيلَ الدَّمُ أَوْ يَقْطُرَ وَيَتَلَطَّخَ بِهِ فِي ثِيَابِهِ أَوْ بَدَنِهِ بِأَكْثَرِ الْقَدْرِ الْمَعْفُوِّ عَنْهُ ». Al-Muqaddimāt : « مِنْ شُرُوطِ الْبِنَاءِ أَنْ لَا يَسْقُطَ عَلَى ثَوْبِهِ أَوْ بَدَنِهِ مِنْ الدَّمِ مَا لَا يُغْتَفَرُ لِكَثْرَتِهِ », sinon « بَطَلَتْ صَلَاتُهُ بِاتِّفَاقٍ ». Donc, pour al-Ḥaṭṭāb : « فَمَعْنَى قَوْلِ الْمُصَنِّفِ قَطَعَ أَنَّهُ بَطَلَتْ صَلَاتُهُ فَلَا يَجُوزُ لَهُ التَّمَادِي فِيهَا وَلَوْ بَنَى عَلَيْهَا لَمْ تَصِحَّ ». Sans le « ka », la phrase deviendrait une condition et perdrait son sens (al-Bisāṭī s'y était heurté) : « فَيَتَعَيَّنُ إثْبَاتُ الْكَافِ لِيَزُولَ بِذَلِكَ الْإِشْكَالُ ».\n\n« أَوْ خَشِيَ تَلَوُّثَ مَسْجِدٍ » : « فَهُوَ مِنْ تَمَامِ الْمَسْأَلَةِ الْأُولَى » (celui qui roule le sang). Al-Qarāfī, d'après Sanad : « وَالْفَتْلُ إنَّمَا شُرِعَ فِي مَسْجِدٍ مُحَصَّبٍ غَيْرِ مَفْرُوشٍ حَتَّى يَنْزِلَ الْمَفْتُولُ فِي خِلَالِ الْحَصْبَاءِ » ; « أَمَّا الْمَفْرُوشُ فَيَخْرُجُ مِنْ أَوَّلِ مَا يَسِيلُ أَوْ يَقْطُرُ أَحْسَنُ لِأَنَّهُ يُنَجِّسُ الْمَوْضِعَ ». Sanad ajoute : « فَإِنْ فَتَلَهُ فَذَلِكَ خَفِيفٌ لِأَنَّ ذَلِكَ يُسْتَهْلَكُ ».",
+    aqwal: [
+      { auteur: "Al-Bājī (rapporté par at-Tawḍīḥ)", avis: "Si le sang atteint les phalanges moyennes, on interrompt.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (rapporté par Ibn Rushd)", avis: "Le sang « abondant » est celui qui atteint les phalanges moyennes à hauteur d'un dirham.", statut: "qawl" },
+      { auteur: "Riwāya d'Ibn Ziyād (rapportée par Ibn Rushd)", avis: "Il faut plus qu'un dirham sur les phalanges moyennes.", statut: "qawl" },
+      { auteur: "Ibn Rushd (al-Muqaddimāt)", avis: "Le sang tombé sur le vêtement ou le corps au-delà de ce qui est toléré rend la prière nulle, par accord.", statut: "non_precise" },
+      { auteur: "Sanad (rapporté par al-Qarāfī)", avis: "On ne roule le sang que hors de la mosquée ou dans une mosquée de gravier sans tapis ; dans une mosquée couverte, il vaut mieux sortir dès le début.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour la règle : al-Dardīr, « وَإِنْ (زَادَ) مَا فِي أَنَامِلِ الْوُسْطَى (عَنْ دِرْهَمٍ قَطَعَ) صَلَاتَهُ وُجُوبًا » ; « أَيْ كَمَا يَقْطَعُ إنْ لَطَّخَهُ بِالْفِعْلِ بِمَا زَادَ عَنْ دِرْهَمٍ وَاتَّسَعَ الْوَقْتُ » ; « (أَوْ خَشِيَ) وَلَوْ تَوَهُّمًا (تَلَوُّثَ) فُرُشِ (مَسْجِدٍ) وَلَوْ ضَاقَ الْوَقْتُ ». Sur l'effet (nullité ou ordre d'interrompre), divergence non tranchée (voir les divergences).",
+    tarjih_hattab: "Le « قَطَعَ » du sang qui salit veut dire que la prière est nulle (d'après al-Muqaddimāt) ; et il faut lire « كَأَنْ ».",
+    tanbihat: [
+      "Troisième remarque (Ibn Ghāzī) : Khalīl compte ici le dirham dans le « peu » et, au chapitre des impuretés tolérées, dans le « beaucoup » : « مِنْ حَيِّزِ الْيَسِيرِ وَجَعَلَهُ فِي الْمَعْفُوَّاتِ مِنْ حَيِّزِ الْكَثِيرِ ». Al-Ḥaṭṭāb : « لِأَنَّ بَابَ الرُّعَافِ بَابُ ضَرُورَةٍ فَسُومِحَ فِيهِ ».",
+      "Le sang roulé qui reste sous un dirham, ou égal à un dirham, ne fait pas cesser la prière : al-Dardīr, « فَإِنْ قَطَعَهُ وَهُوَ دُونَ دِرْهَمٍ أَوْ دِرْهَمٌ فَصَحِيحَةٌ أَيْضًا »."
+    ],
+    divergences: [
+      "Divergence — que veut dire « قَطَعَ » pour le sang qui salit ? Al-Ḥaṭṭāb : « أَنَّهُ بَطَلَتْ صَلَاتُهُ فَلَا يَجُوزُ لَهُ التَّمَادِي فِيهَا ». Al-Dasūqī rapporte Ṭfā : « وَحَاصِلُهُ أَنَّ الصَّلَاةَ صَحِيحَةٌ وَيُؤْمَرُ بِقَطْعِهَا فَإِنْ خَالَفَ وَأَتَمَّهَا أَجْزَأَتْهُ » ; puis : « وَقَالَ ح وَالشَّيْخُ سَالِمٌ وَمَنْ تَبِعَهُمَا قَوْلُهُ قَطَعَ أَيْ بَطَلَتْ صَلَاتُهُ » (ح : Muḥammad al-Ḥaṭṭāb), et بن (Muḥammad al-Bunānī) soutient al-Ḥaṭṭāb : « وَكَلَامُ ابْنُ رُشْدٍ فِي الْمُقَدِّمَاتِ صَرِيحٌ فِيمَا قَالَهُ ح ». La condition d'al-Dardīr « وَاتَّسَعَ الْوَقْتُ » suit Ṭfā (al-Dasūqī).",
+      "Concordance — la crainte pour la mosquée vise celui qui roule le sang. Al-Ḥaṭṭāb : « فَهُوَ مِنْ تَمَامِ الْمَسْأَلَةِ الْأُولَى ». Al-Dasūqī : « رَدَّهُ ابْنُ غَازِيٍّ وَح إلَى مَا يُفْتَلُ » ; « وَهَذَا هُوَ الْمُتَعَيِّنُ ».",
+      "Complément — la mosquée couverte. Al-Dasūqī : « فَإِنْ كَانَ بِمَسْجِدٍ مَفْرُوشٍ فَلَا يَجُوزُ لَهُ الْفَتْلُ بَلْ يَقْطَعُ وَيَخْرُجُ مِنْهُ مِنْ أَوَّلِ مَا يَرْشَحُ ». Sanad (chez al-Ḥaṭṭāb) disait seulement que sortir était « أَحْسَنُ », et que rouler y était « خَفِيفٌ »."
+    ],
+    exemple: "Pendant le ẓuhr, chez lui, Omar roule du sang qui suinte de son nez ; le sang déborde sur les phalanges moyennes de sa main gauche et dépasse la surface d'un dirham. Sa prière prend fin : il lave le sang et recommence le ẓuhr.",
+    erreurs_frequentes: [
+      "Croire qu'on peut rouler indéfiniment le sang, quelle que soit sa quantité.",
+      "Lire « كَانَ لَطَّخَهُ » (« il l'avait sali ») au lieu de « كَأَنْ لَطَّخَهُ » (« comme s'il le salit »).",
+      "Rouler le sang au-dessus des tapis d'une mosquée et les salir."
+    ],
+    termes: [
+      { ar: "دِرْهَم", translit: "dirham", def: "Pièce d'argent ; ici, mesure de surface d'une tache de sang." },
+      { ar: "تَلَوُّث", translit: "talawwouth", def: "Le fait d'être souillé (ici, le sol ou les tapis de la mosquée par le sang)." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un homme roule le sang de son nez pendant la prière ; le sang dépasse un dirham sur les phalanges moyennes. Que se passe-t-il ?", choix: ["Il continue", "Il roule avec l'autre main", "Il prie par gestes", "Sa prière prend fin : il lave le sang et recommence"], bonne: 3, explication: "« أَيْ فَإِنْ زَادَ عَلَى الْأَنَامِلِ الْوُسْطَى وَزَادَ عَنْ دِرْهَمٍ قَطَعَ »." },
+      { q: "Selon al-Ḥaṭṭāb, que signifie « قَطَعَ » quand le sang a taché le vêtement au-delà de ce qui est toléré ?", choix: ["La prière est nulle : on ne peut ni la poursuivre ni la reprendre", "On peut la poursuivre", "On la termine puis on la refait dans le temps", "C'est une simple recommandation"], bonne: 0, explication: "« فَمَعْنَى قَوْلِ الْمُصَنِّفِ قَطَعَ أَنَّهُ بَطَلَتْ صَلَاتُهُ »." },
+      { q: "Pourquoi al-Ḥaṭṭāb tient-il à lire « كَأَنْ لَطَّخَهُ » ?", choix: ["Pour la rime", "Parce que Mālik l'a dit", "Parce que, sans le « ka » de comparaison, la phrase deviendrait une condition et perdrait son sens", "Parce que c'est plus court"], bonne: 2, explication: "« فَيَتَعَيَّنُ إثْبَاتُ الْكَافِ لِيَزُولَ بِذَلِكَ الْإِشْكَالُ »." },
+      { q: "Pourquoi le dirham compte-t-il ici dans le « peu », alors qu'il compte ailleurs dans le « beaucoup » ?", choix: ["Par erreur de copiste", "Parce que le saignement de nez est un cas de nécessité, traité avec indulgence", "Parce que le sang du nez n'est pas impur", "Parce que la prière est surérogatoire"], bonne: 1, explication: "« لِأَنَّ بَابَ الرُّعَافِ بَابُ ضَرُورَةٍ فَسُومِحَ فِيهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "476–477" },
+    alertes: [
+      "Corrigé (campagne de correction) : n° 880. Dans le premier passage sur la mesure (569/475), Mawāhib porte « فِي قَوْلِ ابْنِ حَبِيبٍ وَأَكْثَرِ الْعُلْيَا » ; at-Tawḍīḥ (14442, p. 81), source citée, porte « بقدر الدرهم في قول ابن حبيب وأكثر منه في رواية ابن زياد », et al-Ḥaṭṭāb le reprend lui-même ainsi (« أَوْ زَادَ عَلَيْهِ فِي رِوَايَةِ ابْنِ زِيَادٍ », 569/476). La fiche suit at-Tawḍīḥ.",
+      "Corrigé (campagne de correction) : n° 881. Dans la citation d'Ibn Ghāzī (569/475), Mawāhib porte « وَحَكَى ابْنُ رَاشِدٍ » ; at-Tawḍīḥ (14442, p. 81) porte « وحكى ابن رشد », et la phrase suivante (« وَفَهِمَ ابْنُ عَرَفَةَ قَوْلَ ابْنِ رُشْدٍ ») le confirme : Ibn Rushd.",
+      "Signalé (n° 882) : al-Ḥaṭṭāb écrit « وَقَوْلُهُ كَانَ لَطَّخَهُ » (569/476) en expliquant qu'il faut lire « كَأَنْ » ; le lemme « ص » porte bien « كَأَنْ لَطَّخَهُ ». Erreur d'impression dans la citation, sans effet.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 203 (Shamela 21604, page 202)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-05c",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 5,
+    titre: "Le sang qui coule sans salir : interrompre ou reprendre la prière (binā'), la reprise recommandée",
+    titre_ar: "وَإِلَّا فَلَهُ الْقَطْعُ وَنُدِبَ الْبِنَاءُ",
+    objectif: "Savoir que celui dont le sang coule sans tacher peut interrompre sa prière ou la reprendre après avoir lavé le sang, que la reprise est recommandée, et comment on quitte la prière si l'on choisit de la recommencer.",
+    matn: "وَإِنْ لَمْ يَظُنَّ وَرَشَحَ فَتَلَهُ بِأَنَامِلِ يُسْرَاهُ فَإِنْ زَادَ عَنْ دِرْهَمٍ قَطَعَ كَأَنْ لَطَّخَهُ أَوْ خَشِيَ تَلَوُّثَ مَسْجِدٍ وَإِلَّا فَلَهُ الْقَطْعُ وَنُدِبَ الْبِنَاءُ",
+    regle_pratique: "Si le sang coule ou goutte, que le roulement ne l'enlève pas et qu'il ne tache pas au-delà de ce qui est toléré, on peut interrompre la prière et la recommencer, ou sortir laver le sang et la reprendre là où on l'a laissée (binā') ; la reprise est recommandée.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Celui qui préfère recommencer doit quitter la prière par un salut, une parole ou un acte qui l'annule ; sinon, d'après Ibn al-Qāsim (al-Majmūʿa), il refait la prière."
+    },
+    explication: "« وَإِلَّا » : c'est la troisième situation, quand le sang « وَهِيَ أَنْ يَسِيلَ الدَّمُ أَوْ يَقْطُرَ بِحَيْثُ لَا يُذْهِبُهُ الْفَتْلُ », sans tacher le vêtement ou le corps, ou en les tachant d'un dirham au plus. Il a alors le choix.\n\nInterrompre (قَطْع, qatʿ) : « فَيَجُوزُ الْقَطْعُ وَهُوَ الَّذِي يَقْتَضِيهِ الْقِيَاسُ », car une prière se fait d'un seul tenant. Mais « إلَّا أَنَّهُ قَدْ جَاءَ عَنْ جُمْهُورِ الصَّحَابَةِ وَالتَّابِعِينَ إجَازَةُ الْبِنَاءِ فِي » … « الصَّلَاةِ بَعْدَ غَسْلِ الدَّمِ ». Le بِنَاء (binâ') est la reprise de la prière là où on l'a laissée.\n\nLequel est préférable ? Al-Muqaddimāt : « فَاخْتَارَ ابْنُ الْقَاسِمِ الْقَطْعَ بِسَلَامٍ أَوْ كَلَامٍ عَلَى الْقِيَاسِ » ; « وَاخْتَارَ مَالِكٌ - رَحِمَهُ اللَّهُ - الْبِنَاءَ عَلَى اتِّبَاعِ السَّلَفِ », selon son principe : « لِأَنَّ عَمَلَ السَّلَفِ الْمُتَّصِلِ لَا يَكُونُ أَصْلُهُ إلَّا عَنْ تَوْقِيفٍ ». « وَذَكَرَ ابْنُ حَبِيبٍ مَا يَدُلُّ عَلَى وُجُوبِ البِنَاءِ » : pour lui, l'imam qui désigne un remplaçant en parlant annule la prière des fidèles ; Ibn Rushd : « وَالصَّوَابُ مَا فِي الْمُدَوَّنَةِ أَنَّ صَلَاتَهُمْ لَا تَبْطُلُ ». Ibn ʿArafa et Ibn Nājī ajoutent un quatrième avis, « قَوْلًا رَابِعًا بِأَنَّهُمَا سَوَاءٌ لَا مَزِيَّةَ لِأَحَدِهِمَا عَلَى الْآخَرِ », et Ibn ʿArafa un cinquième : « وَزَادَ ابْنُ عَرَفَةَ خَامِسًا بِأَنَّهُ يَقْطَعُ ».\n\n« وَمَشَى الْمُصَنِّفُ عَلَى اسْتِحْبَابِ الْبِنَاءِ لِأَنَّهُ قَوْلُ مَالِكٍ ». Pourtant al-Bājī rapporte de Mālik, « عَنْ مَالِكٍ مِنْ رِوَايَةِ ابْنِ نَافِعٍ وَعَلِيِّ بْنِ زِيَادٍ تَرْجِيحُ الْقَطْعِ وَعَلَيْهِ اقْتَصَرَ ابْنُ بَشِيرٍ », avec cette raison : « بِأَنَّهُ يَخْرُجُ مِنْ الْخِلَافِ وَيُؤَدِّي الصَّلَاةَ بِاتِّفَاقٍ ». Zarrūq : « وَقَدْ رَجَّحَ قَوْمٌ الْقَطْعَ وَهُوَ أَوْلَى بِالْعَامِّيِّ ».",
+    aqwal: [
+      { auteur: "Mālik (al-Muqaddimāt), suivi par Khalīl", avis: "La reprise (binā') est préférable, par fidélité à la pratique des Anciens.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (al-Muqaddimāt)", avis: "Interrompre (par un salut ou une parole) est préférable, selon le raisonnement par analogie.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (d'après Ibn Rushd)", avis: "Ses paroles impliquent que la reprise est obligatoire ; Ibn Rushd juge juste la Mudawwana, qui ne l'impose pas.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa et Ibn Nājī, d'après l'auteur d'at-Talqīn et d'autres", avis: "Les deux se valent.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa", avis: "Un cinquième avis : il interrompt.", statut: "qawl" },
+      { auteur: "Al-Bājī, d'après Mālik (riwāya d'Ibn Nāfiʿ et de ʿAlī b. Ziyād) ; Ibn Bashīr", avis: "Interrompre est préférable : on sort de la divergence et la prière est valide par accord.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (فَلَهُ الْقَطْعُ) وَلَهُ التَّمَادِي » … « (وَنُدِبَ الْبِنَاءُ) أَيْ إنْ لَمْ يَخْشَ خُرُوجَ الْوَقْتِ وَإِلَّا وَجَبَ الْبِنَاءُ » ; al-Dasūqī : « وَمَا ذَكَرَهُ الْمُصَنِّفُ مِنْ نَدْبِ الْبِنَاءِ هُوَ مَا عَلَيْهِ جُمْهُورُ أَصْحَابِ الْإِمَامِ ».",
+    tarjih_hattab: "Pour quitter la prière : le rejet par l'intention suffit, selon l'avis répandu : « قُلْتُ: وَالْمَشْهُورُ أَنَّ الرَّفْضَ مُبْطِلٌ فَيَكْفِي فِي الْخُرُوجِ مِنْ الصَّلَاةِ رَفْضُهَا وَإِبْطَالُهَا ».",
+    tanbihat: [
+      "Remarque : comment quitter la prière pour la recommencer. Al-Muqaddimāt : « وَلَا يَخْرُجُ الرَّاعِفُ عَنْ حُكْمِ الصَّلَاةِ وَحُرْمَتِهَا » pour qui admet la reprise, « إلَّا بِأَنْ يَقْطَعَ بِسَلَامٍ أَوْ كَلَامٍ أَوْ فِعْلِ مَا لَا يَصِحُّ فِعْلُهُ فِي الصَّلَاةِ ». C'est pourquoi, chez Ibn Ḥabīb, se relever de la position assise, de la prosternation ou de l'inclinaison à cause du saignement compte dans la prière.",
+      "Aṭ-Ṭirāz : celui qui veut recommencer doit d'abord rompre la prière par un acte qui l'annule ; Ibn al-Qāsim (al-Majmūʿa) : « إنْ ابْتَدَأَ وَلَمْ يَتَكَلَّمْ أَعَادَ الصَّلَاةَ », car s'il avait prié une rakʿa puis recommencé quatre, il « صَارَ كَمَنْ صَلَّى خَمْسًا جَاهِلًا ». Al-Ḥaṭṭāb ajoute que le rejet de la prière par l'intention suffit (tarjīḥ)."
+    ],
+    divergences: [
+      "Concordance — le choix et la préférence. Al-Ḥaṭṭāb : « وَمَشَى الْمُصَنِّفُ عَلَى اسْتِحْبَابِ الْبِنَاءِ لِأَنَّهُ قَوْلُ مَالِكٍ ». Al-Dasūqī : « هُوَ مَا عَلَيْهِ جُمْهُورُ أَصْحَابِ الْإِمَامِ » ; il rapporte aussi Ibn al-Qāsim, Zarrūq (« قَالَ زَرُّوقٌ »), « وَقِيلَ هُمَا سِيَّانِ » et Ibn Ḥabīb.",
+      "Concordance — quitter la prière. Al-Ḥaṭṭāb : « فَيَكْفِي فِي الْخُرُوجِ مِنْ الصَّلَاةِ رَفْضُهَا ». Al-Dasūqī : « أَيْ بِسَلَامٍ أَوْ كَلَامٍ أَوْ مُنَافٍ وَيَخْرُجُ لِغَسْلِ الدَّمِ ثُمَّ يَبْتَدِئُهَا مِنْ أَوَّلِهَا », et il cite « قَالَ ح وَالْمَشْهُورُ أَنَّ الرَّفْضَ مُبْطِلٌ » (ح : Muḥammad al-Ḥaṭṭāb).",
+      "Point à comparer — la reprise obligatoire. Al-Dardīr ajoute : « وَإِلَّا وَجَبَ الْبِنَاءُ » si l'on craint la fin du temps ; al-Dasūqī : « وَكَانَ الْأَوْلَى حَذْفُ هَذَا الشَّرْطِ » (on ne pense pas que le sang durera jusqu'à la fin du temps). Al-Ḥaṭṭāb ne parle pas de ce cas."
+    ],
+    exemple: "Pendant le ʿishā' en groupe, le nez de Hamza se met à couler. Le sang ne s'en va pas quand il le roule, mais n'a pas taché ses vêtements. Il choisit, comme il est recommandé, de sortir laver le sang puis de reprendre sa prière là où il l'avait laissée.",
+    erreurs_frequentes: [
+      "Croire qu'on doit toujours recommencer la prière quand le nez saigne.",
+      "Recommencer la prière après avoir lavé le sang sans l'avoir d'abord rompue (par un salut, une parole ou l'intention de la rejeter).",
+      "Croire que la reprise est obligatoire : Khalīl la dit recommandée."
+    ],
+    termes: [
+      { ar: "بِنَاء", translit: "binâ'", def: "Fait de reprendre la prière là où on l'a laissée, sans la recommencer." },
+      { ar: "قَطْع", translit: "qatʿ", def: "Interruption de la prière commencée." },
+      { ar: "رَفْضُ الصَّلَاةِ", translit: "rafdou s-salâ", def: "Rejet de la prière par l'intention, qui l'annule selon l'avis répandu." }
+    ],
+    quiz: [
+      { q: "Mise en situation : le nez d'un fidèle coule pendant la prière ; le sang ne part pas en le roulant, mais n'a rien taché. Que lui est-il recommandé ?", choix: ["Sortir laver le sang et reprendre sa prière là où il l'a laissée", "Continuer sans rien faire", "Prier le reste par gestes", "Attendre la fin du temps"], bonne: 0, explication: "« وَنُدِبَ الْبِنَاءُ » ; « وَمَشَى الْمُصَنِّفُ عَلَى اسْتِحْبَابِ الْبِنَاءِ لِأَنَّهُ قَوْلُ مَالِكٍ »." },
+      { q: "Pourquoi Ibn al-Qāsim préfère-t-il interrompre ?", choix: ["À cause d'un ḥadīth", "Parce que Mālik l'a dit", "Par le raisonnement par analogie : une prière se fait d'un seul tenant", "Parce que le sang annule les ablutions"], bonne: 2, explication: "« فَاخْتَارَ ابْنُ الْقَاسِمِ الْقَطْعَ بِسَلَامٍ أَوْ كَلَامٍ عَلَى الْقِيَاسِ »." },
+      { q: "Pourquoi Mālik préfère-t-il la reprise ?", choix: ["Par analogie avec le jeûne", "Pour suivre la pratique continue des Anciens", "Parce que c'est plus rapide", "Parce qu'Ibn al-Qāsim l'a dit"], bonne: 1, explication: "« وَاخْتَارَ مَالِكٌ - رَحِمَهُ اللَّهُ - الْبِنَاءَ عَلَى اتِّبَاعِ السَّلَفِ »." },
+      { q: "Celui qui préfère recommencer la prière, que doit-il faire d'abord ?", choix: ["Rien : il recommence directement", "Refaire ses ablutions", "Faire une prosternation d'oubli", "Rompre la prière (salut, parole, acte qui l'annule, ou intention de la rejeter)"], bonne: 3, explication: "« إلَّا بِأَنْ يَقْطَعَ بِسَلَامٍ أَوْ كَلَامٍ » ; « فَيَكْفِي فِي الْخُرُوجِ مِنْ الصَّلَاةِ رَفْضُهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "477–478" },
+    alertes: [
+      "Al-Ḥaṭṭāb cite le matn « وَنَدْبُ الْبِنَاءِ » dans son commentaire (569/476) ; le lemme « ص » et les témoins ont « وَنُدِبَ » : matn inchangé.",
+      "Le cinquième avis d'Ibn ʿArafa est rapporté en deux mots (« بِأَنَّهُ يَقْطَعُ ») ; sa différence avec l'avis d'Ibn al-Qāsim n'est pas expliquée dans le passage.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 203–204 (Shamela 21604, pages 202–203)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-06a",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 6,
+    titre: "Sortir en tenant son nez pour aller laver le sang",
+    titre_ar: "فَيَخْرُجُ مُمْسِكَ أَنْفِهِ لِيَغْسِلَ",
+    objectif: "Savoir comment sort celui qui reprendra sa prière après un saignement de nez, et pourquoi il tient son nez.",
+    matn: "فَيَخْرُجُ مُمْسِكَ أَنْفِهِ لِيَغْسِلَ إنْ لَمْ يُجَاوِزْ أَقْرَبَ مَكَانٍ مُمْكِنٍ قَرُبَ وَيَسْتَدْبِرْ قِبْلَةً بِلَا عُذْرٍ وَيَطَأْ نَجَسًا وَيَتَكَلَّمْ وَلَوْ سَهْوًا",
+    regle_pratique: "Celui qui choisit de reprendre sa prière sort, en tenant son nez, pour laver le sang et rien d'autre ; tenir son nez est un conseil pour ne pas se tacher, non une condition : ce qui compte est de se garder de l'impureté.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Ne pas tenir son nez n'annule rien s'il s'est gardé de l'impureté (Ibn ʿAbd as-Salām, al-Ḥaṭṭāb) ; si le sang le tache au-delà de ce qui est toléré, la reprise n'est plus possible (fiche 05b)."
+    },
+    explication: "Après la reprise recommandée, Khalīl dit comment elle se fait : « فَيَخْرُجُ مُمْسِكَ أَنْفِهِ ». Le « fa » marque la conséquence. Il tient son nez « فَيُمْسِكُ أَنْفَهُ لِئَلَّا يَتَطَايَرَ عَلَيْهِ الدَّمُ فَيُلَطِّخَ ثَوْبَهُ أَوْ جَسَدَهُ فَتَبْطُلُ صَلَاتُهُ ».\n\nEst-ce une condition ? Ibn ʿAbd as-Salām : non, « لِأَنَّ ذَلِكَ مَحْضُ إرْشَادٍ إلَى مَا يُعِينُهُ عَلَى تَقْلِيلِ النَّجَاسَةِ », « لَا أَنَّ ذَلِكَ شَرْطٌ فِي صِحَّةِ الْبِنَاءِ ». Adh-Dhakhīra, au contraire : « وَإِذَا خَرَجَ فَلَهُ شُرُوطٌ سِتَّةٌ أَنْ يُمْسِكَ أَنْفَهُ ». La plupart des auteurs de l'école en parlent comme d'une manière de sortir, sans dire si c'est une condition. Al-Ḥaṭṭāb : « وَالظَّاهِرُ مَا قَالَهُ ابْنُ عَبْدِ السَّلَامِ وَيُحْمَلُ كَلَامُ الذَّخِيرَةِ عَلَى أَنَّ الشَّرْطَ التَّحَفُّظُ مِنْ النَّجَاسَةِ ».\n\nPar où tenir le nez ? Ibn ʿAbd as-Salām rapporte : « اشْتَرَطَ بَعْضُ أَهْلِ الْعَصْرِ أَنْ يُمْسِكَ أَنْفَهُ مِنْ أَعْلَاهُ », pour retenir le sang dans les veines, car le sang resté dans le nez serait comme sur la surface du corps ; il juge : « وَفِيهِ تَكَلُّفٌ، وَالْمَوْضِعُ مَحِلُّ ضَرُورَةٍ مُنَاسِبٌ لِلتَّخْفِيفِ ». Khalīl (at-Tawḍīḥ) et Ibn Nājī attribuent cette condition à Ibn Hārūn (« وَنَسَبَ الْمُصَنِّفُ الِاشْتِرَاطَ لِابْنِ هَارُونَ ») ; al-Ḥaṭṭāb note qu'Ibn Farḥūn et l'auteur d'al-Jamʿ rapportent d'Ibn Hārūn « أَنَّهُ ذَكَرَ ذَلِكَ عَنْ بَعْضِهِمْ وَلَمْ يَذْكُرَا عَنْهُ أَنَّهُ قَالَهُ مِنْ عِنْدِهِ ». Il conclut : « وَاَلَّذِي قَالَهُ ابْنُ عَبْدِ السَّلَامِ مِنْ التَّخْفِيفِ ظَاهِرٌ لَا شَكَّ فِيهِ ».\n\nEnfin « لِيَغْسِلَ » : « وَقَوْلُ الْمُصَنِّفِ لِيَغْسِلَ بَيَانٌ لِمَا يَفْعَلُهُ إذَا خَرَجَ ».",
+    aqwal: [
+      { auteur: "Ibn ʿAbd as-Salām", avis: "Tenir son nez est un simple conseil pour réduire l'impureté, non une condition de la reprise.", statut: "non_precise" },
+      { auteur: "Adh-Dhakhīra (al-Qarāfī)", avis: "Tenir son nez est la première des six conditions de celui qui sort.", statut: "qawl" },
+      { auteur: "« Certains contemporains » (Ibn ʿAbd as-Salām) ; Ibn Hārūn selon at-Tawḍīḥ et Ibn Nājī", avis: "Il faut tenir le nez par le haut, sinon le sang reste dans le nez.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour la sortie : al-Dardīr, « (فَيَخْرُجُ مُمْسِكَ أَنْفِهِ) مِنْ أَعْلَاهُ وَهُوَ مَارِنُهُ لِئَلَّا يَبْقَى فِيهِ الدَّمُ إنْ أَمْسَكَهُ مِنْ أَسْفَلِهِ » ; al-Dasūqī : « هَذَا إرْشَادٌ لِأَحْسَنِ الْكَيْفِيَّاتِ الَّتِي تُعِينُ عَلَى تَقْلِيلِ النَّجَاسَةِ », « كَمَا اخْتَارَهُ ح وِفَاقًا لِابْنِ عَبْدِ السَّلَامِ ».",
+    tarjih_hattab: "Tenir son nez n'est pas une condition ; la condition est de se garder de l'impureté : « وَالظَّاهِرُ مَا قَالَهُ ابْنُ عَبْدِ السَّلَامِ ».",
+    tanbihat: [
+      "Première remarque : Ibn ʿAbd as-Salām dit qu'Ibn al-Ḥājib n'en parle pas, alors qu'Ibn al-Ḥājib écrit : « وَكَيْفِيَّتُهُ أَنْ يَخْرُجَ مُمْسِكًا لِأَنْفِهِ » ; à moins qu'il ait voulu dire qu'il n'en fait pas une condition.",
+      "Al-Ḥaṭṭāb : on a toléré, dans la première situation, que les phalanges se teintent de sang ; à plus forte raison l'intérieur du nez, d'où sort le sang.",
+      "Ce qui reste de cette discussion pour la pureté : « وَهُوَ كَوْنُ دَاخِلِ الْأَنْفِ حُكْمُهُ حُكْمُ ظَاهِرِ الْجَسَدِ فِي إزَالَةِ النَّجَاسَةِ », admis par Ibn Hārūn, Ibn ʿAbd as-Salām et Khalīl."
+    ],
+    divergences: [
+      "Concordance — un conseil, non une condition. Al-Ḥaṭṭāb : « وَالظَّاهِرُ مَا قَالَهُ ابْنُ عَبْدِ السَّلَامِ ». Al-Dasūqī : « وَلَيْسَ بِشَرْطٍ فِي الْبِنَاءِ بَلْ الشَّرْطُ التَّحَفُّظُ مِنْ النَّجَاسَةِ », « فَيَكُونُ الْمَسْكُ مِنْ أَعْلَى الْأَنْفِ عَلَى جِهَةِ الْأَوْلَوِيَّةِ فَقَطْ كَمَا فِي خش » (al-Kharashī), « خِلَافًا لِمَا ذَكَرَهُ ابْنُ هَارُونَ ».",
+      "Point à comparer — tenir le nez par le haut. Al-Dardīr l'écrit dans le sharḥ (« مِنْ أَعْلَاهُ وَهُوَ مَارِنُهُ »), comme une manière de faire ; al-Ḥaṭṭāb rapporte qu'Ibn ʿAbd as-Salām y voyait « وَفِيهِ تَكَلُّفٌ ».",
+      "Complément — sortir pour laver seulement. Al-Dasūqī : « أَيْ لَا يَخْرُجُ إلَّا لِغَسْلِ الدَّمِ فَإِنْ اشْتَغَلَ بِغَيْرِهِ بَعْدَ خُرُوجِهِ بَطَلَتْ صَلَاتُهُ » ; au retour, « وَلِهَذَا لَا يُكَبِّرُ إحْرَامًا إذَا رَجَعَ لِتَكْمِيلِ صَلَاتِهِ بَعْدَ الْغَسْلِ »."
+    ],
+    exemple: "Le nez d'Ali coule pendant le ẓuhr en groupe. Il sort du rang en pinçant le haut de son nez pour que le sang ne tombe pas sur sa chemise, va droit au point d'eau, lave le sang et revient reprendre sa prière, sans refaire la takbīr d'entrée.",
+    erreurs_frequentes: [
+      "Croire que la reprise est nulle si l'on n'a pas tenu son nez : ce qui compte est de ne pas se tacher.",
+      "Profiter de la sortie pour faire autre chose que laver le sang.",
+      "Refaire la takbīr d'entrée en revenant reprendre la prière."
+    ],
+    termes: [
+      { ar: "مَارِن", translit: "mârin", def: "Partie souple du nez ; al-Dardīr l'identifie ici au haut du nez." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un homme sort reprendre sa prière après un saignement ; il ne tient pas son nez, mais se penche pour qu'aucune goutte ne le touche. Sa reprise est-elle valide ?", choix: ["Non, tenir son nez est une condition", "Seulement s'il refait la takbīr", "Oui : tenir son nez est un conseil, la condition est de se garder de l'impureté", "Seulement en groupe"], bonne: 2, explication: "« وَيُحْمَلُ كَلَامُ الذَّخِيرَةِ عَلَى أَنَّ الشَّرْطَ التَّحَفُّظُ مِنْ النَّجَاسَةِ »." },
+      { q: "Pour Ibn ʿAbd as-Salām, tenir son nez en sortant est…", choix: ["un simple conseil pour réduire l'impureté", "une condition de validité", "un pilier de la prière", "déconseillé"], bonne: 0, explication: "« لِأَنَّ ذَلِكَ مَحْضُ إرْشَادٍ إلَى مَا يُعِينُهُ عَلَى تَقْلِيلِ النَّجَاسَةِ »." },
+      { q: "Pourquoi sort-il ?", choix: ["Pour refaire ses ablutions", "Pour laver le sang, et rien d'autre", "Pour parler à quelqu'un", "Pour changer de vêtement"], bonne: 1, explication: "« وَقَوْلُ الْمُصَنِّفِ لِيَغْسِلَ بَيَانٌ لِمَا يَفْعَلُهُ إذَا خَرَجَ »." },
+      { q: "Que pense Ibn ʿAbd as-Salām de l'exigence de tenir le nez par le haut ?", choix: ["Il l'approuve", "Il l'attribue à Mālik", "Il en fait un pilier", "Il la juge excessive : c'est un cas de nécessité qui appelle l'allègement"], bonne: 3, explication: "« وَفِيهِ تَكَلُّفٌ، وَالْمَوْضِعُ مَحِلُّ ضَرُورَةٍ مُنَاسِبٌ لِلتَّخْفِيفِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "478–479" },
+    alertes: [
+      "Corrigé (campagne de correction) : matn (n° 884). Mawāhib (569/477) et al-Kharashī (91/239) vocalisent « وَيَسْتَدْبِرُ … وَيَطَأُ … وَيَتَكَلَّمُ » ; ces verbes dépendent de « إنْ لَمْ » et al-Dardīr (21604/203–204) porte « يَسْتَدْبِرْ », « يَطَأْ », « يَتَكَلَّمْ » ; al-Ḥaṭṭāb glose « أَنْ لَا يَسْتَدْبِرَ ». Matn : « وَيَسْتَدْبِرْ … وَيَطَأْ … وَيَتَكَلَّمْ ». « نَجَسًا » (Mawāhib) est gardé ; al-Dardīr et al-Kharashī ont « نَجِسًا ».",
+      "Segment 06 découpé d'après les conditions énumérées par al-Ḥaṭṭāb : 06a (la sortie), 06b (le lieu le plus proche, qui doit être proche), 06c (ne pas tourner le dos à la qibla) ; la suite du segment (ne pas marcher sur une impureté, ne pas parler) est laissée à l'unité suivante.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 204 (Shamela 21604, page 203)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-06b",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 6,
+    titre: "Aller au lieu le plus proche où l'on peut laver le sang, et qu'il ne soit pas trop loin",
+    titre_ar: "إنْ لَمْ يُجَاوِزْ أَقْرَبَ مَكَانٍ مُمْكِنٍ قَرُبَ",
+    objectif: "Connaître les deux premières conditions de la reprise : ne pas dépasser le lieu le plus proche où l'on peut laver le sang, et que ce lieu ne soit pas trop éloigné.",
+    matn: "فَيَخْرُجُ مُمْسِكَ أَنْفِهِ لِيَغْسِلَ إنْ لَمْ يُجَاوِزْ أَقْرَبَ مَكَانٍ مُمْكِنٍ قَرُبَ وَيَسْتَدْبِرْ قِبْلَةً بِلَا عُذْرٍ وَيَطَأْ نَجَسًا وَيَتَكَلَّمْ وَلَوْ سَهْوًا",
+    regle_pratique: "Pour pouvoir reprendre sa prière, celui qui saigne lave le sang au lieu le plus proche où il le peut, sans aller au-delà (quelques pas de trop ne nuisent pas), et ce lieu ne doit pas être excessivement loin ; sinon, la prière est nulle.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Dépasser le lieu le plus proche où l'on pouvait laver le sang annule la prière (par accord, d'après al-Muqaddimāt) ; un lieu excessivement éloigné l'annule aussi."
+    },
+    explication: "Première condition : « وَهُوَ أَنْ لَا يُجَاوِزَ أَقْرَبَ مَكَان يُمْكِنُهُ غَسْلُ الدَّمِ فِيهِ فَإِنْ تَعَدَّى الْأَقْرَبَ إلَى غَيْرِهِ بَطَلَتْ صَلَاتُهُ ». Al-Muqaddimāt : « قَالَ فِي الْمُقَدِّمَاتِ بِاتِّفَاقٍ وَذَلِكَ لِأَنَّهُ أَتَى فِي الصَّلَاةِ بِزِيَادَةٍ مُسْتَغْنًى عَنْهَا ». Ibn ʿAbd as-Salām et at-Tawḍīḥ notent : « هَكَذَا قَالُوا وَلَمْ يَفْصِلُوا بَيْنَ الزِّيَادَةِ الْكَثِيرَةِ وَالْقَلِيلَةِ ». Ibn Nājī répond que la sortie est une رُخْصَة (roukhsa), une dispense : « لِأَنَّ خُرُوجَهُ وَغَسْلَ الدَّمِ وَبِنَاءَهُ رُخْصَةٌ فَإِذَا انْضَافَ إلَى ذَلِكَ أَمْرٌ مُسْتَغْنًى عَنْهُ كَثُرَ الْمُنَافِي ». Ibn Farḥūn rapporte d'un commentaire d'al-Jallāb « أَنَّ فِي الزِّيَادَةِ الْيَسِيرَةِ قَوْلَيْنِ ». Al-Ḥaṭṭāb : « وَيَنْبَغِي أَنَّهُ لَا يَخْتَلِفُ فِي أَنَّ مُجَاوَزَتَهُ بِنَحْوِ الْخُطْوَتَيْنِ وَالثَّلَاثِ لَا تَضُرُّ ».\n\n« مُمْكِنٍ » : dépasser un lieu plus proche ne nuit que si l'on pouvait y laver le sang ; « وَأَمَّا إذَا لَمْ يُمْكِنْهُ الْغَسْلُ فِيهِ فَلَا تَضُرُّ مُجَاوَزَتُهُ فِي الْبِنَاءِ », et « وَالْمُرَادُ بِالْمُمْكِنِ مَا يُمْكِنُهُ الْوُصُولُ إلَيْهِ قَالَهُ ابْنُ رَاشِدٍ ».\n\nSeconde condition, « قَرُبَ » : « وَقَوْلُهُ قَرُبَ هَذَا هُوَ الشَّرْطُ الثَّانِي » ; « فَإِنْ كَانَ بَعِيدًا بَطَلَتْ الصَّلَاةُ ». Le « plus proche » peut être loin en lui-même, d'où ce second mot. Mais al-Ḥaṭṭāb remarque : « شَرْطُ الْمُصَنِّفِ أَنْ يَكُونَ الْمَكَانُ قَرِيبًا وَاَلَّذِي فِي كَلَامِ غَيْرِهِ إلَّا أَنْ يَكُونَ الْمَكَانُ بَعِيدًا جِدًّا ». Al-Lakhmī et Ibn Ḥabīb : « وَيَطْلُبُ الْمَاءَ مَا لَمْ يَبْعُدْ جِدًّا » ; al-Muqaddimāt : « مَا لَمْ يَتَفَاحَشْ بُعْدُ الْمَوْضِعِ الَّذِي يَغْسِلُ فِيهِ ». D'où sa conclusion : « وَالظَّاهِرُ مَا تَقَدَّمَ وَأَنَّ الصَّلَاةَ لَا تَبْطُلُ إلَّا إذَا تَفَاحَشَ بُعْدُ الْمَكَانِ ».",
+    aqwal: [
+      { auteur: "Ibn Rushd (al-Muqaddimāt)", avis: "Dépasser le lieu le plus proche annule la prière, par accord.", statut: "non_precise" },
+      { auteur: "Un commentaire d'al-Jallāb (rapporté par Ibn Farḥūn ; l'auteur d'al-Jamʿ selon al-Ḥaṭṭāb)", avis: "Pour un petit dépassement, deux avis.", statut: "qawl" },
+      { auteur: "Al-Lakhmī ; Ibn Ḥabīb (aṭ-Ṭirāz) ; al-Muqaddimāt ; adh-Dhakhīra ; at-Tawḍīḥ", avis: "Seul un lieu excessivement éloigné empêche la reprise.", statut: "non_precise" },
+      { auteur: "Ibn Hārūn (d'après Ibn Nājī)", avis: "Il rapporte « on a dit » qu'un éloignement excessif oblige à interrompre, comme s'il s'en démarquait ; Ibn Nājī en déduit qu'il admettrait la reprise même alors.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (إنْ لَمْ يُجَاوِزْ أَقْرَبَ مَكَان مُمْكِنٍ) فِيهِ الْغُسْلُ إلَى أَبْعَدَ مِنْهُ فَإِنْ لَمْ يُمْكِنْ لَمْ تَضُرَّ مُجَاوَرَتُهُ » ; « وَيُشْتَرَطُ فِي الْأَقْرَبِ مِنْ غَيْرِهِ أَنْ يَكُونَ قَرِيبًا فِي نَفْسِهِ » ; al-Dasūqī : « أَيْ تَفَاحَشَ بُعْدُهُ كَمَا فِي عِبَارَاتِهِمْ فَمُطْلَقُ الْبُعْدِ لَا يَمْنَعُ مِنْ الْبِنَاءِ ».",
+    tarjih_hattab: "Deux ou trois pas de trop ne nuisent pas ; et seul un éloignement excessif annule : « وَالظَّاهِرُ مَا تَقَدَّمَ وَأَنَّ الصَّلَاةَ لَا تَبْطُلُ إلَّا إذَا تَفَاحَشَ بُعْدُ الْمَكَانِ ».",
+    tanbihat: [
+      "Farʿ : l'eau vendue au prix habituel, qu'il peut payer sans en avoir besoin, et qu'il dépasse pour aller ailleurs : « فَالظَّاهِرُ أَنَّ ذَلِكَ يُبْطِلُ صَلَاتَهُ وَلَمْ أَرَهُ مَنْصُوصًا » ; s'il n'a pas le prix, en a besoin ou qu'on lui demande plus, il peut aller plus loin.",
+      "Farʿ : « وَيَجُوزُ لَهُ أَنْ يَشْتَرِيَ الْمَاءَ فِي الصَّلَاةِ بِالْإِشَارَةِ وَالْمُعَاطَاةِ », comme Ibn Farḥūn permet de conclure une vente par un geste léger en prière ; à plus forte raison pour la nécessité de la prière. La مُعَاطَاة (mouʿâtât) est l'échange sans paroles, de la main à la main.",
+      "Ibn Hārūn : al-Ḥaṭṭāb refuse de lui prêter la reprise malgré un éloignement excessif : « لَا يَنْبَغِي أَنْ يُحْمَلَ كَلَامُ ابْنِ هَارُونَ عَلَى الْبِنَاءِ وَلَوْ تَفَاحَشَ الْبُعْدُ », contraire aux textes de l'école.",
+      "Farʿ (l'auteur d'al-Jamʿ) : « إذَا رَعَفَ الْمُتَيَمِّمُ فِي الصَّلَاةِ وَوَجَدَ مَا يَغْسِلُ بِهِ الدَّمَ فَإِنَّهُ يَغْسِلُهُ وَيَبْنِي وَلَا يَبْطُلُ تَيَمُّمُهُ » ; aṭ-Ṭirāz se demande s'il en va de même pour qui a choisi d'interrompre."
+    ],
+    divergences: [
+      "Concordance — quelques pas de trop. Al-Ḥaṭṭāb : « بِنَحْوِ الْخُطْوَتَيْنِ وَالثَّلَاثِ لَا تَضُرُّ ». Al-Dasūqī : « فَظَاهِرُ كَلَامِهِمْ بُطْلَانُهَا وَلَوْ كَانَتْ الْمُجَاوَزَةُ بِمِثْلِ مَا يُغْتَفَرُ لِسُتْرَةٍ أَوْ فُرْجَةٍ » ; « وَلَكِنْ قَالَ ح يَنْبَغِي الْجَزْمُ بِاغْتِفَارِ الْمُجَاوَزَةِ بِمِثْلِ الْخُطْوَتَيْنِ وَالثَّلَاثِ » (ح : Muḥammad al-Ḥaṭṭāb).",
+      "Concordance — seul l'éloignement excessif. Al-Ḥaṭṭāb : « إلَّا إذَا تَفَاحَشَ بُعْدُ الْمَكَانِ ». Al-Dasūqī : « فَمُطْلَقُ الْبُعْدِ لَا يَمْنَعُ مِنْ الْبِنَاءِ » (d'après son maître al-ʿAdawī, « قَالَهُ شَيْخُنَا »).",
+      "Concordance — acheter l'eau. Al-Ḥaṭṭāb : « بِالْإِشَارَةِ وَالْمُعَاطَاةِ ». Al-Dasūqī : « وَيَجِبُ عَلَيْهِ شِرَاءُ الْمَاءِ إذَا وَجَدَهُ يُبَاعُ فِي أَقْرَبِ مَكَان بِالْمُعَاطَاةِ ».",
+      "Complément — acheter en parlant. Al-Dasūqī, d'après عبق (ʿAbd al-Bāqī az-Zurqānī) : « فَإِنْ لَمْ يُمْكِنْ شِرَاؤُهُ بِالْإِشَارَةِ فَبِالْكَلَامِ وَلَا يَضُرُّ ذَلِكَ لِأَنَّهُ كَلَامٌ لِإِصْلَاحِهَا ». Al-Ḥaṭṭāb ne le dit pas dans ce passage.",
+      "Concordance — celui qui a fait le tayammoum. Al-Ḥaṭṭāb (al-Jamʿ) : « وَلَا يَبْطُلُ تَيَمُّمُهُ ». Al-Dasūqī : « وَلَوْ كَانَ مُتَيَمِّمًا لِأَنَّ مَا يَحْصُلُ مِنْهُ مُلْحَقٌ بِأَحْكَامِ الصَّلَاةِ »."
+    ],
+    exemple: "Pendant la prière à la mosquée, le nez de Mehdi coule. Il y a un robinet dans la cour, à vingt pas, et la salle d'ablutions est plus loin. Il va au robinet de la cour : s'il passait devant pour aller à la salle d'ablutions, il ne pourrait plus reprendre sa prière.",
+    erreurs_frequentes: [
+      "Aller au point d'eau qu'on préfère plutôt qu'au plus proche.",
+      "Croire que deux ou trois pas de trop annulent la prière.",
+      "Croire qu'un point d'eau un peu éloigné empêche la reprise : seul un éloignement excessif l'empêche."
+    ],
+    termes: [
+      { ar: "رُخْصَة", translit: "roukhsa", def: "Dispense, allègement accordé contre la règle ordinaire (ici, sortir laver le sang puis reprendre la prière)." },
+      { ar: "مُعَاطَاة", translit: "mouʿâtât", def: "Échange sans paroles, de la main à la main (on donne le prix et on reçoit la marchandise)." }
+    ],
+    quiz: [
+      { q: "Mise en situation : en allant laver le sang, un fidèle passe devant un robinet en état de marche pour aller à un autre, plus loin. Peut-il reprendre sa prière ?", choix: ["Non : il a dépassé le lieu le plus proche où il pouvait laver le sang", "Oui, toujours", "Oui, s'il revient vite", "Oui, s'il prie par gestes"], bonne: 0, explication: "« فَإِنْ تَعَدَّى الْأَقْرَبَ إلَى غَيْرِهِ بَطَلَتْ صَلَاتُهُ »." },
+      { q: "Et si le robinet le plus proche était hors d'usage ?", choix: ["Sa prière est nulle", "Il peut aller au suivant sans dommage", "Il doit prier par gestes", "Il doit faire le tayammoum"], bonne: 1, explication: "« وَأَمَّا إذَا لَمْ يُمْكِنْهُ الْغَسْلُ فِيهِ فَلَا تَضُرُّ مُجَاوَزَتُهُ فِي الْبِنَاءِ »." },
+      { q: "Selon al-Ḥaṭṭāb, quel éloignement empêche la reprise ?", choix: ["Tout éloignement", "Plus de dix pas", "Seul un éloignement excessif", "Aucun"], bonne: 2, explication: "« وَأَنَّ الصَّلَاةَ لَا تَبْطُلُ إلَّا إذَا تَفَاحَشَ بُعْدُ الْمَكَانِ »." },
+      { q: "Comment peut-il acheter l'eau sans quitter la prière ?", choix: ["Il ne peut pas", "En négociant à voix haute", "Après le salut seulement", "Par un geste, en donnant le prix de la main à la main"], bonne: 3, explication: "« وَيَجُوزُ لَهُ أَنْ يَشْتَرِيَ الْمَاءَ فِي الصَّلَاةِ بِالْإِشَارَةِ وَالْمُعَاطَاةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "479–480" },
+    alertes: [
+      "Al-Ḥaṭṭāb devine que le « commentaire d'al-Jallāb » cité par Ibn Farḥūn est l'auteur d'al-Jamʿ (« وَكَأَنَّهُ يُشِيرُ إلَى صَاحِبِ الْجَمْعِ ») ; identification non certaine.",
+      "Matn corrigé comme dans la fiche 06a (n° 884).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 204 (Shamela 21604, page 203)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-06c",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 6,
+    titre: "Ne pas tourner le dos à la qibla sans excuse",
+    titre_ar: "وَيَسْتَدْبِرْ قِبْلَةً بِلَا عُذْرٍ",
+    objectif: "Connaître la troisième condition de la reprise : ne pas tourner le dos à la qibla en allant laver le sang, sauf si l'eau est dans cette direction.",
+    matn: "فَيَخْرُجُ مُمْسِكَ أَنْفِهِ لِيَغْسِلَ إنْ لَمْ يُجَاوِزْ أَقْرَبَ مَكَانٍ مُمْكِنٍ قَرُبَ وَيَسْتَدْبِرْ قِبْلَةً بِلَا عُذْرٍ وَيَطَأْ نَجَسًا وَيَتَكَلَّمْ وَلَوْ سَهْوًا",
+    regle_pratique: "En allant laver le sang, on ne tourne pas le dos à la qibla sans raison ; si l'eau est derrière soi, on peut lui tourner le dos ; sans excuse, la reprise n'est plus possible.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Tourner le dos à la qibla sans excuse annule la prière, d'après al-Ḥaṭṭāb ; le dos tourné par oubli est discuté (voir les divergences)."
+    },
+    explication: "Troisième condition : « وَهُوَ أَنْ لَا يَسْتَدْبِرَ الْقِبْلَةَ مِنْ غَيْرِ عُذْرٍ فَإِنْ اسْتَدْبَرَهَا مِنْ غَيْرِ عُذْرٍ بَطَلَتْ صَلَاتُهُ ». L'اِسْتِدْبَارُ الْقِبْلَةِ (istidbârou l-qibla) est le fait de lui tourner le dos.\n\nAl-Lakhmī : « وَإِذَا اسْتَدْبَرَ الرَّاعِفُ الْقِبْلَةَ لِطَلَبِهِ الْمَاءَ لَمْ تَبْطُلْ صَلَاتُهُ ». Aṭ-Ṭirāz : « إنْ أَمْكَنَهُ طَلَبُ الْمَاءِ وَهُوَ مُسْتَقْبِلٌ الْقِبْلَةَ فَلَا يَسْتَدْبِرُهَا وَإِنْ اسْتَدْبَرَهَا لِلضَّرُورَةِ فَلَا شَيْءَ عَلَيْهِ ». Adh-Dhakhīra : « وَلَا يُشْتَرَطُ اسْتِقْبَالُ الْقِبْلَةِ قَالَهُ اللَّخْمِيّ وَصَاحِبُ الطِّرَازِ », c'est-à-dire en cas de nécessité ; Ibn Nājī dit de même d'après le sens apparent de la Mudawwana. Al-Ḥaṭṭāb en tire le sens de « sans excuse » : « وَقَدْ عُلِمَ مِنْ كَلَامِهِمْ أَنَّ الضَّرُورَةَ هُوَ كَوْنُ الْمَاءِ فِي غَيْرِ جِهَةِ الْقِبْلَةِ ». Ibn Ghāzī : « كَذَا صَرَّحَ بِهِ ابْنُ الْعَرَبِيِّ وَهُوَ الْمَفْهُومُ مِنْ كَلَامِ اللَّخْمِيِّ وَسَنَد ».",
+    aqwal: [
+      { auteur: "Al-Lakhmī ; aṭ-Ṭirāz ; adh-Dhakhīra ; Ibn Nājī (sens apparent de la Mudawwana), suivis par Khalīl", avis: "On ne tourne pas le dos à la qibla sans nécessité ; pour aller à l'eau, on le peut.", statut: "non_precise" },
+      { auteur: "Al-Qāḍī ʿAbd al-Wahhāb (rapporté par Ibn Farḥūn)", avis: "Il sort comme il peut, qu'il tourne le dos à la qibla ou non ; il est recommandé de lui faire face autant que possible.", statut: "non_precise" },
+      { auteur: "Al-Qāḍī Abū Bakr (rapporté par Ibn Farḥūn)", avis: "Il ne sort qu'à condition de ne pas tourner le dos à la qibla ; Ibn Farḥūn : « وَهُوَ قَوْلٌ بَعِيدٌ ».", statut: "qawl" },
+      { auteur: "Avis rapporté par ash-Shabībī (« غَيْرُهُ »)", avis: "Tourner le dos à la qibla, même pour l'eau, annule la prière.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (وَ) إنْ لَمْ (يَسْتَدْبِرْ قِبْلَةً بِلَا عُذْرٍ) فَإِنْ اسْتَدْبَرَهَا لِغَيْرِهِ بَطَلَتْ » ; al-Dasūqī : « وَمَا ذَكَرَهُ الْمُصَنِّفُ مِنْ اشْتِرَاطِ الِاسْتِقْبَالِ فِي الْبِنَاءِ إلَّا لِعُذْرٍ هُوَ الْمَشْهُورُ مِنْ الْمَذْهَبِ ».",
+    tarjih_hattab: "Si l'eau proche est derrière lui et une eau plus lointaine devant, il va à la plus proche : « وَاَلَّذِي أَرَاهُ أَنْ يَذْهَبَ إلَى الْمَكَانِ الْقَرِيبِ وَإِنْ اسْتَدْبَرَ الْقِبْلَةَ » … « لِأَنَّ تَرْكَ الِاسْتِقْبَالِ أَخَفُّ مِنْ كَثْرَةِ الْأَفْعَالِ الْمُنَافِيَةِ لِلصَّلَاةِ ».",
+    tanbihat: [
+      "Première remarque : Ibn Ghāzī donne Ibn al-ʿArabī comme favorable à Khalīl, mais Ibn Farḥūn et l'auteur d'al-Jamʿ rapportent le contraire : « الْمَعْرُوفُ مِنْ الْمَذْهَبِ أَنَّهُ يَخْرُجُ كَيْفَمَا أَمْكَنَهُ سَوَاءٌ اسْتَدْبَرَ الْقِبْلَةَ فِي خُرُوجِهِ أَوْ لَا », « إلَّا أَنَّهُ يُسْتَحَبُّ لَهُ الْمُحَافَظَةُ عَلَى اسْتِقْبَالِ الْقِبْلَةِ مَا أَمْكَنَهُ قَالَهُ الْقَاضِي عَبْدُ الْوَهَّابِ » ; « وَقَالَ الْقَاضِي أَبُو بَكْرٍ لَا يَخْرُجُ إلَّا بِشَرْطِ أَنْ لَا يَسْتَدْبِرَ الْقِبْلَةَ وَهُوَ قَوْلٌ بَعِيدٌ ».",
+      "Deuxième remarque : le début de ce que disent Ibn Farḥūn et l'auteur d'al-Jamʿ s'accorde avec Khalīl, mais la recommandation de faire face à la qibla s'en écarte : « أَوَّلُهُ مُوَافِقٌ لِكَلَامِ الْمُصَنِّفِ وَمَا تَقَدَّمَ وَقَوْلُهُ إلَّا أَنَّهُ يُسْتَحَبُّ لَهُ مُخَالِفٌ لَهُ ».",
+      "Ash-Shabībī, après avoir cité al-Lakhmī : « وَخَالَفَهُ غَيْرُهُ فِي ذَلِكَ وَقَالَ بِالْبُطْلَانِ ».",
+      "Troisième remarque : eau proche derrière soi, eau plus lointaine vers la qibla. Al-Ḥaṭṭāb n'a pas trouvé de texte ; il choisit l'eau proche (tarjīḥ)."
+    ],
+    divergences: [
+      "Concordance — la condition, sauf excuse. Al-Ḥaṭṭāb : « فَإِنْ اسْتَدْبَرَهَا مِنْ غَيْرِ عُذْرٍ بَطَلَتْ صَلَاتُهُ ». Al-Dardīr : « فَإِنْ اسْتَدْبَرَهَا لِغَيْرِهِ بَطَلَتْ » ; al-Dasūqī : « أَيْ بِأَنْ لَمْ يَسْتَدْبِرْ أَصْلًا أَوْ اسْتَدْبَرَ عَمْدًا لِعُذْرٍ كَكَوْنِ الْمَاءِ جِهَةَ الِاسْتِدْبَارِ ».",
+      "Point à comparer — à qui attribuer « il sort comme il peut ». Al-Ḥaṭṭāb (d'après Ibn Farḥūn) l'attribue à ʿAbd al-Wahhāb et prête au Qāḍī Abū Bakr la condition stricte. Al-Dasūqī : « وَقَالَ عَبْدُ الْوَهَّابِ وَابْنُ الْعَرَبِيِّ وَجَمَاعَةٌ يَخْرُجُ كَيْفَمَا أَمْكَنَهُ ». Ibn Ghāzī (chez al-Ḥaṭṭāb) donnait Ibn al-ʿArabī comme tenant de la condition de Khalīl.",
+      "Complément — le dos tourné par oubli. Al-Dasūqī : « وَإِنْ اسْتَدْبَرَ الْقِبْلَةَ نَاسِيًا بِلَا عُذْرٍ فَهَلْ هُوَ كَالِاسْتِدْبَارِ عَمْدًا أَوْ يَكُونُ كَالْكَلَامِ نِسْيَانًا قَالَ شَيْخُنَا وَالظَّاهِرُ الثَّانِي » (son maître al-ʿAdawī). Al-Ḥaṭṭāb n'en parle pas.",
+      "Complément — choisir entre deux chemins. Al-Ḥaṭṭāb : l'eau proche, même en tournant le dos. Al-Dasūqī, d'après عبق (ʿAbd al-Bāqī az-Zurqānī) : « يُقَدِّمُ اسْتِدْبَارًا لَا يُلَابِسُ فِيهِ نَجِسًا عَلَى اسْتِقْبَالٍ مَعَ وَطْءِ نَجِسٍ لَا يُغْتَفَرُ » ; d'après المج (al-Majmūʿ d'al-Amīr) : « وَالظَّاهِرُ تَقْدِيمُ الْقَرِيبِ مَعَ مُلَابَسَةِ نَجَاسَةٍ عَلَى بَعِيدٍ خَلَا مِنْهَا »."
+    ],
+    exemple: "Dans une mosquée, le seul point d'eau est derrière les rangs. Le nez de Rayan coule pendant la prière : il se retourne, tourne donc le dos à la qibla, va laver le sang et revient reprendre sa prière. Son retournement est excusé, car l'eau est derrière lui.",
+    erreurs_frequentes: [
+      "Croire qu'il est interdit de tourner le dos à la qibla même quand l'eau est derrière soi.",
+      "Se retourner sans raison (pour regarder quelqu'un, par exemple) en allant laver le sang.",
+      "Faire un grand détour pour garder la qibla en face, au lieu d'aller à l'eau la plus proche."
+    ],
+    termes: [
+      { ar: "اِسْتِدْبَارُ الْقِبْلَةِ", translit: "istidbârou l-qibla", def: "Le fait de tourner le dos à la qibla." },
+      { ar: "عُذْر", translit: "ʿoudhr", def: "Excuse : circonstance qui justifie une dispense (ici, l'eau qui se trouve derrière soi)." }
+    ],
+    quiz: [
+      { q: "Mise en situation : le seul point d'eau est derrière les rangs ; celui qui saigne se retourne pour y aller. Peut-il reprendre sa prière ?", choix: ["Oui : l'eau derrière lui est une excuse", "Non, jamais", "Seulement s'il marche à reculons", "Seulement s'il prie par gestes"], bonne: 0, explication: "« وَقَدْ عُلِمَ مِنْ كَلَامِهِمْ أَنَّ الضَّرُورَةَ هُوَ كَوْنُ الْمَاءِ فِي غَيْرِ جِهَةِ الْقِبْلَةِ »." },
+      { q: "Que se passe-t-il s'il tourne le dos à la qibla sans aucune raison ?", choix: ["Rien", "Il fait une prosternation d'oubli", "Il refait la takbīr", "Sa prière est nulle"], bonne: 3, explication: "« فَإِنْ اسْتَدْبَرَهَا مِنْ غَيْرِ عُذْرٍ بَطَلَتْ صَلَاتُهُ »." },
+      { q: "Eau proche derrière lui, eau plus lointaine devant : que choisit al-Ḥaṭṭāb ?", choix: ["L'eau lointaine, pour garder la qibla", "Il interrompt la prière", "L'eau proche, car laisser la qibla est plus léger que multiplier les gestes", "Il attend sur place"], bonne: 2, explication: "« لِأَنَّ تَرْكَ الِاسْتِقْبَالِ أَخَفُّ مِنْ كَثْرَةِ الْأَفْعَالِ الْمُنَافِيَةِ لِلصَّلَاةِ »." },
+      { q: "Comment Ibn Farḥūn juge-t-il l'avis du Qāḍī Abū Bakr (ne jamais tourner le dos à la qibla) ?", choix: ["C'est l'avis de l'école", "C'est un avis éloigné, sur lequel personne ne s'appuie", "C'est l'avis de Mālik", "C'est le plus prudent"], bonne: 1, explication: "« وَهُوَ قَوْلٌ بَعِيدٌ لَمْ يُعَوِّلْ عَلَيْهِ أَحَدٌ مِنْ الشُّيُوخِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "480–481" },
+    alertes: [
+      "Le passage ne dit pas qui est « al-Qāḍī Abū Bakr » ; al-Ḥaṭṭāb, en opposant ce rapport à celui d'Ibn Ghāzī sur Ibn al-ʿArabī, semble l'identifier à lui. Identification non affirmée dans la fiche.",
+      "Matn corrigé comme dans la fiche 06a (n° 884).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 204–205 (Shamela 21604, pages 203–204)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-101 */
+  /* FIN-UNITE-102 */
 ]);

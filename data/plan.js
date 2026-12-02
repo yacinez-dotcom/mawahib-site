@@ -1,4 +1,4 @@
-/* Données — Plan du cours — v1.94 — squelette kitāb → bāb → faṣl → masʾala.
+/* Données — Plan du cours — v1.95 — squelette kitāb → bāb → faṣl → masʾala.
    Extrait du texte lu (étape 2), jamais écrit de mémoire ; enrichi au fil des unités, jamais réécrit de zéro.
    v1.1 : Module 0 (kitāb « int »), segments du matn de l'introduction de Khalīl lus dans Mawāhib al-Jalīl,
           tome 1, p. 33–36 (unité 1).
@@ -169,7 +169,9 @@
    v1.93 : faṣl sal-01-02 achevé : fiche de synthèse sal-01-02-syn (affichée par B2/B3 sans entrée au plan) ; titre_ar de 38
           corrigé « وَلْيَقُمْ » (n° 874) ; « la iqāma » harmonisé dans les titres de 35 à 38 (unité 100).
    v1.94 : sal-01-03-01 découpé en 01a et 01b, sal-01-03-03 en 03a, 03b et 03c ; titre_ar de 01 corrigé « شُرِطَ لِصَلَاةٍ »
-          (n° 876) ; titres de 02 et 04 complétés (unité 101). */
+          (n° 876) ; titres de 02 et 04 complétés (unité 101).
+   v1.95 : sal-01-03-05 découpé en 05a, 05b, 05c ; sal-01-03-06 en 06a, 06b, 06c et 06d (06d : fin du segment, à rédiger
+          à l'unité 103) ; titre_ar de 06 corrigé « وَيَسْتَدْبِرْ … وَيَطَأْ … وَيَتَكَلَّمْ » (n° 884) (unité 102). */
 App.data.definirPlan({
   kutub: [
     {
@@ -1023,8 +1025,13 @@ App.data.definirPlan({
                 { id: "sal-01-03-03b", titre: "… à la prière de la fête ou funéraire : continuer avec l'imam ou aller laver le sang", titre_ar: "أَوْ فِيهَا وَإِنْ عِيدًا أَوْ جِنَازَةً وَظَنَّ دَوَامَهُ لَهُ أَتَمَّهَا …" }, /* p. 472–474 */
                 { id: "sal-01-03-03c", titre: "… sauf s'il risque de salir les nattes de la mosquée : interrompre et sortir", titre_ar: "… أَتَمَّهَا إنْ لَمْ يُلَطِّخْ فُرُشَ مَسْجِدٍ" }, /* p. 474 */
                 { id: "sal-01-03-04", titre: "Prier par gestes pour éviter le mal ou de salir ses vêtements", titre_ar: "وَأَوْمَأَ لِخَوْفِ تَأَذِّيهِ أَوْ تَلَطُّخِ ثَوْبِهِ لَا جَسَدِهِ" }, /* p. 474 */
-                { id: "sal-01-03-05", titre: "Saignement léger : le rouler entre les doigts ; au-delà d'un dirham, interrompre", titre_ar: "وَإِنْ لَمْ يَظُنَّ وَرَشَحَ فَتَلَهُ بِأَنَامِلِ …" }, /* p. 475 */
-                { id: "sal-01-03-06", titre: "Sortir en tenant son nez pour se laver, à l'endroit le plus proche", titre_ar: "فَيَخْرُجُ مُمْسِكَ أَنْفِهِ لِيَغْسِلَ إنْ لَمْ …" }, /* p. 478 */
+                { id: "sal-01-03-05a", titre: "Saignement léger qui suinte : le rouler entre les doigts et continuer", titre_ar: "وَإِنْ لَمْ يَظُنَّ وَرَشَحَ فَتَلَهُ بِأَنَامِلِ يُسْرَاهُ" }, /* p. 475 */
+                { id: "sal-01-03-05b", titre: "Au-delà d'un dirham, ou le sang qui salit, ou la crainte pour la mosquée : la prière s'arrête", titre_ar: "فَإِنْ زَادَ عَنْ دِرْهَمٍ قَطَعَ كَأَنْ لَطَّخَهُ أَوْ خَشِيَ تَلَوُّثَ مَسْجِدٍ" }, /* p. 476 */
+                { id: "sal-01-03-05c", titre: "Le sang qui coule sans salir : interrompre ou reprendre la prière (binā'), la reprise recommandée", titre_ar: "وَإِلَّا فَلَهُ الْقَطْعُ وَنُدِبَ الْبِنَاءُ" }, /* p. 477 */
+                { id: "sal-01-03-06a", titre: "Sortir en tenant son nez pour aller laver le sang", titre_ar: "فَيَخْرُجُ مُمْسِكَ أَنْفِهِ لِيَغْسِلَ" }, /* p. 478 */
+                { id: "sal-01-03-06b", titre: "Aller au lieu le plus proche où l'on peut laver le sang, et qu'il ne soit pas trop loin", titre_ar: "إنْ لَمْ يُجَاوِزْ أَقْرَبَ مَكَانٍ مُمْكِنٍ قَرُبَ" }, /* p. 479 */
+                { id: "sal-01-03-06c", titre: "Ne pas tourner le dos à la qibla sans excuse", titre_ar: "وَيَسْتَدْبِرْ قِبْلَةً بِلَا عُذْرٍ" }, /* p. 480 */
+                { id: "sal-01-03-06d", titre: "… ni marcher sur une impureté, ni parler, même par oubli", titre_ar: "وَيَطَأْ نَجَسًا وَيَتَكَلَّمْ وَلَوْ سَهْوًا" }, /* p. 481 */
                 { id: "sal-01-03-07", titre: "Reprendre la prière (binā') en groupe ; pour qui prie seul, divergence", titre_ar: "إنْ كَانَ بِجَمَاعَةٍ وَاسْتَخْلَفَ الْإِمَامُ وَفِي …" }, /* p. 484 */
                 { id: "sal-01-03-08", titre: "En reprenant, il ne compte qu'une rakʿa complète", titre_ar: "وَإِذَا بَنَى لَمْ يَعْتَدَّ إلَّا بِرَكْعَةٍ …" }, /* p. 484 */
                 { id: "sal-01-03-09", titre: "Où terminer la prière reprise : sur place, au plus proche, ou en revenant", titre_ar: "وَأَتَمَّ مَكَانَهُ إنْ ظَنَّ فَرَاغَ إمَامِهِ …" }, /* p. 487 */
