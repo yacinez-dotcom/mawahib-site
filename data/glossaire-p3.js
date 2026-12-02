@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.23
+/* Données — Glossaire, partie 3 — v1.24
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -43,6 +43,8 @@
    v1.22 : 4 termes de l’unité 105 (sal-01-03-10 à -13b).
    v1.23 : 4 termes de l’unité 106 (sal-01-03-14a à -15b) ; « قَيْء », « قَلْس » (glossaire.js) déjà définis, et « قَضَاء »
           (glossaire.js, autre sens), restent dans les fiches seulement.
+   v1.24 : 13 termes de l’unité 107 (sal-01-04-01a à -04) ; « عَوْرَة », « كَثِيف », « سُرَّة », « رُكْبَة », « مِنَّة », « مَحْرَم » (glossaire-p2.js),
+          « حَرِير », « مُتَنَجِّس » (glossaire.js) et « مُتَجَالَّة » (glossaire-p3.js) déjà définis ; « كَثِيف » et « مِنَّة » y ont un autre sens d’emploi.
 */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
@@ -276,6 +278,20 @@ App.data.ajouterTermes([
   { ar: "مَسْبُوق", translit: "masboûq", def: "Celui qui a rejoint l'imam en retard, après une ou plusieurs rakʿa." },
   { ar: "أُمُّ الْقُرْآن", translit: "oummou l-qour'ân", def: "« La mère du Coran » : la Fātiḥa, première sourate." },
   { ar: "مُسَافِر", translit: "mousâfir", def: "Le voyageur, qui raccourcit les prières de quatre rakʿa à deux." },
-  { ar: "صَلَاةُ الْخَوْف", translit: "salâtou l-khawf", def: "Prière de la peur : prière en groupe en situation de danger, l'imam partageant les fidèles en deux groupes." }
+  { ar: "صَلَاةُ الْخَوْف", translit: "salâtou l-khawf", def: "Prière de la peur : prière en groupe en situation de danger, l'imam partageant les fidèles en deux groupes." },
+  /* Unité 107 — sal-01-04-01a à -04 */
+  { ar: "عَوْرَةٌ مُغَلَّظَة", translit: "ʿawratoun moughallaza", def: "La ʿawra « grave » : sa découverte en prière fait refaire la prière même après son temps." },
+  { ar: "إِعَارَة", translit: "iʿâra", def: "Prêt d'usage : on prête une chose pour s'en servir, puis on la rend." },
+  { ar: "نَجِسُ الذَّات", translit: "najisou dh-dhât", def: "Impur en soi, comme la peau de chien ou de porc dans l'exemple d'al-Dardīr ; par opposition au souillé (moutanajjis)." },
+  { ar: "خَلْوَة", translit: "khalwa", def: "Le fait d'être seul, à l'abri des regards." },
+  { ar: "سَوْأَتَان", translit: "saw'atân", def: "Les deux parties intimes : devant, le sexe et les testicules ; derrière, ce qui est entre les fesses." },
+  { ar: "فَخِذ", translit: "fakhidh", def: "La cuisse." },
+  { ar: "عَوْرَةٌ مُخَفَّفَة", translit: "ʿawratoun moukhaffafa", def: "La ʿawra « légère » : on doit la couvrir, mais sa découverte en prière ne fait refaire la prière que dans son temps, ou pas du tout selon les cas." },
+  { ar: "أَمَة", translit: "ama", def: "Servante non libre." },
+  { ar: "حُرَّة", translit: "hourra", def: "Femme libre." },
+  { ar: "شَائِبَةُ حُرِّيَّةٍ", translit: "châ'ibatou hourriyya", def: "Une part de liberté chez une servante : mère d'un enfant de son maître (oummou walad), mukātaba, mudabbara, affranchie en partie." },
+  { ar: "أُمُّ وَلَدٍ", translit: "oummou walad", def: "Servante qui a eu un enfant de son maître." },
+  { ar: "أَجْنَبِيّ", translit: "ajnabiyy", def: "Homme étranger : qui n'est pas pour la femme un proche qu'elle ne peut jamais épouser." },
+  { ar: "فِتْنَة", translit: "fitna", def: "Ici : la tentation, le risque d'attirer un désir interdit." }
 /* FIN-GLOSSAIRE */
 ]);
