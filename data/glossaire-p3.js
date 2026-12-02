@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.17
+/* Données — Glossaire, partie 3 — v1.18
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -32,6 +32,8 @@
    v1.16 : 15 termes de l’unité 99 (sal-01-02-35 à -37d) ; « إِقَامَة », « عَامِد » (glossaire.js), « قَضَاء », « عَوْرَة » (glossaire-p2.js),
           « مُقِيم » et « حِكَايَة » (glossaire-p3.js), déjà définis, restent dans les fiches seulement.
    v1.17 : 2 termes de l’unité 100 (sal-01-02-38) ; « la iqāma » harmonisé dans les définitions de l’unité 99.
+   v1.18 : 8 termes de l’unité 101 (sal-01-03-01a à -04) ; « شَرْطُ وُجُوبٍ », « شَرْطُ صِحَّةٍ », « بُلُوغُ الدَّعْوَةِ », « إِيمَاء », « صَلَاةُ الْعِيدِ »,
+          « جِنَازَة » (glossaire-p2.js), « الحَدَث », « الخَبَث », « رُعَاف », « مُحَصَّب », « حَصِير » (glossaire.js), déjà définis, restent dans les fiches seulement.
 */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
@@ -232,6 +234,15 @@ App.data.ajouterTermes([
   { ar: "مُنَافِق", translit: "mounâfiq", def: "Hypocrite : celui qui montre la foi sans l'avoir ; Ibn Rushd nomme ainsi celui qui quitte la mosquée par refus de la prière." },
   /* Unité 100 — sal-01-02-38 */
   { ar: "طَاقَة", translit: "tâqa", def: "Force, capacité : chacun se lève pour la prière selon la sienne." },
-  { ar: "قِيَام", translit: "qiyâm", def: "Le fait de se lever ou de se tenir debout ; ici, se lever pour la prière pendant la iqāma." }
+  { ar: "قِيَام", translit: "qiyâm", def: "Le fait de se lever ou de se tenir debout ; ici, se lever pour la prière pendant la iqāma." },
+  /* Unité 101 — sal-01-03-01a à -04 */
+  { ar: "إِكْرَاه", translit: "ikrâh", def: "Contrainte exercée sur quelqu'un (menace de mort, de coups, de prison) ; pour al-Ḥaṭṭāb, celui qu'on contraint à laisser la prière n'y est pas tenu, ce que conteste al-Dardīr." },
+  { ar: "مَانِع", translit: "mâniʿ", def: "Empêchement : ce dont la présence empêche le jugement (par exemple, parler pendant la prière) ; le doute sur lui n'empêche pas le jugement, au contraire du doute sur une condition." },
+  { ar: "رُكْن", translit: "roukn", def: "Pilier : partie constitutive d'un acte, à l'intérieur de celui-ci, au contraire de la condition." },
+  { ar: "مَاهِيَّة", translit: "mâhiyya", def: "Essence d'une chose, ce qui la constitue ; la condition est hors de l'essence de la prière, le pilier en fait partie." },
+  { ar: "الْوَقْتُ الِاخْتِيَارِيُّ", translit: "al-waqtou l-ikhtiyâriyy", def: "Le temps choisi d'une prière (synonyme du temps « mukhtār »), avant le temps de nécessité." },
+  { ar: "فُرُش", translit: "fourouch", def: "Nattes et tapis qui couvrent le sol d'une mosquée (pluriel de فِرَاش)." },
+  { ar: "تَلَطُّخ", translit: "talattoukh", def: "Le fait d'être sali, maculé (par le sang, une impureté)." },
+  { ar: "تَأَذٍّ", translit: "ta'adhdhin", def: "Le fait de subir un mal, une douleur ou un dommage au corps." }
 /* FIN-GLOSSAIRE */
 ]);
