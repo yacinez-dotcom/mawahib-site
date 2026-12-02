@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 4 — v4.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 4 — v4.3r
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-01 (les temps de la prière), à partir de sal-01-01-23 (unité 87) — t. 1, p. 416 et suivantes.
@@ -11,6 +11,9 @@
           alertes de 23a, 23b, 24, 26b, 28b complétées) ; puis sal-01-01-29a, -29b, -29c (Mawāhib, t. 1, p. 420–421 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 189–191) (2026-11-29) ; 29 découpé en trois sous-fiches ; matn corrigé (n° 827) ;
           anomalies n° 827 à 833.
+   v4.3r : unité 90 refaite le 2026-12-01 (la v4.3 du 2026-11-29 est perdue) — synthèse du faṣl sal-01-01 (sal-01-01-syn,
+          8 questions dont 3 mises en situation), d'après le rapport d'origine (docs/verifications/sal-01-unite90.md :
+          mêmes questions, mêmes positions) ; réponses contrôlées sur les règles pratiques des 51 fiches du faṣl.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -906,6 +909,51 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 191 (Shamela 21604, page 190) ; témoin : al-Mawwāq (21611, p. 346)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-89 */
+  {
+    id: "sal-01-01-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "01",
+    titre: "Les temps de la prière : temps choisi, temps de nécessité, temps et lieux déconseillés",
+    quiz: [
+      { q: "Quand commence le temps choisi du ʿishāʾ ?",
+        choix: ["Dès le coucher du soleil", "Au premier tiers de la nuit", "Au milieu de la nuit", "Quand la rougeur du crépuscule a disparu"],
+        bonne: 3,
+        explication: "Voir la fiche 05a : de la disparition de la rougeur du crépuscule à la fin du premier tiers de la nuit." },
+      { q: "Mise en situation : seul chez vous au début du temps du ṣubḥ, vous savez qu'un groupe priera vers la fin du temps choisi. Que vaut-il mieux ?",
+        choix: ["Prier seul tout de suite, puis refaire la prière avec le groupe si vous le trouvez", "Attendre le groupe", "Prier avec le groupe après le lever du soleil", "Ne prier qu'en groupe, même hors du temps"],
+        bonne: 0,
+        explication: "Voir les fiches 08 et 09 : prier seul au début du temps vaut mieux qu'en groupe à la fin ; on refait ensuite la prière avec le groupe pour en avoir aussi le mérite." },
+      { q: "Mise en situation : par ciel couvert, vous priez le ẓuhr en doutant que le temps soit entré ; vous apprenez ensuite que la prière est tombée dans le temps. Que vaut-elle ?",
+        choix: ["Elle est valide, puisqu'elle est tombée dans le temps", "Elle ne vaut pas", "Elle vaut si vous étiez en groupe", "Elle vaut si le doute est venu pendant la prière"],
+        bonne: 1,
+        explication: "Voir la fiche 12 : la prière faite dans le doute ne vaut pas, même tombée dans le temps ; il faut attendre la certitude ou une opinion forte." },
+      { q: "Sans excuse, un homme prie le ʿaṣr après que la lumière du soleil a jauni. Qu'en est-il ?",
+        choix: ["Sa prière est nulle", "C'est un rattrapage", "Elle est faite à temps, mais il a péché", "Il n'y a rien à lui reprocher"],
+        bonne: 2,
+        explication: "Voir les fiches 02, 13 et 16 : après le jaunissement commence le temps de nécessité ; la prière y est un accomplissement, mais la retarder jusque-là sans excuse est un péché." },
+      { q: "Quelles excuses, survenues avant la fin du temps, font tomber la prière ?",
+        choix: ["Les règles, les lochies, l'évanouissement et la démence ; non le sommeil ni l'oubli", "Le sommeil et l'oubli seulement", "Toutes les excuses, sommeil compris", "Aucune"],
+        bonne: 0,
+        explication: "Voir la fiche 20." },
+      { q: "Mise en situation : après avoir prié le ʿaṣr, quelqu'un commence une prière surérogatoire, puis se rappelle que c'est un temps déconseillé. Que fait-il ?",
+        choix: ["Il la termine normalement", "Il la termine, puis la rattrape", "Il prie le maghrib à la place", "Il l'interrompt, par recommandation, sans la rattraper"],
+        bonne: 3,
+        explication: "Voir les fiches 23a et 24 : après le ʿaṣr, la surérogatoire est déconseillée ; commencée dans un temps déconseillé, on l'interrompt par recommandation, sans la rattraper." },
+      { q: "Où la prière est-elle déconseillée ?",
+        choix: ["Là où se couchent les vaches", "Là où se couchent les moutons", "Là où les chameaux se couchent près de l'eau, entre deux abreuvements", "Là où les chameaux passent seulement la nuit"],
+        bonne: 2,
+        explication: "Voir les fiches 25, 28 et 28b : on peut prier là où se couchent vaches et moutons ; selon al-Ḥaṭṭāb, l'endroit où les chameaux passent la nuit n'est pas un maʿṭin." },
+      { q: "Quelle différence l'école fait-elle entre celui qui délaisse la prière par paresse et celui qui nie son obligation ?",
+        choix: ["Aucune : tous deux sont mécréants", "Le premier, après sommation par l'autorité, subit la peine légale (ḥadd) en restant musulman ; le second est mécréant", "Le premier est mécréant, le second non", "Ni l'un ni l'autre ne subit de peine"],
+        bonne: 1,
+        explication: "Voir les fiches 29a, 29b et 29c." }
+    ],
+    alertes: [
+      "Synthèse sans fragment arabe : chaque explication renvoie aux fiches qui la fondent et ne dit pas plus que leur règle pratique (contrôle fait sur les 51 fiches du faṣl, parties sal-01-p1 à sal-01-p4)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-90 */
 ]);
