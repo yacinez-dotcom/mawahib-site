@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 8 — v8.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 8 — v8.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-03 (la pureté du ḥadath et de l'impureté ; le saignement de nez), à partir de sal-01-03-01a
@@ -10,6 +10,9 @@
    v8.1 : unité 102 — sal-01-03-05a, -05b, -05c, -06a, -06b, -06c (Mawāhib, t. 1, p. 475–481 ; al-Dardīr / al-Dasūqī,
           t. 1, p. 202–205) (2026-12-02) ; segment 05 découpé en 05a, 05b et 05c, segment 06 en 06a, 06b, 06c (suite du
           segment 06 à l'unité 103) ; matn de 06 corrigé (n° 884) ; anomalies n° 880 à 884.
+   v8.2 : unité 103 — audit des n° 874 à 884 (alertes de 04, 05a, 05b et 06a complétées) ; sal-01-03-06d, -06e, -06f
+          (Mawāhib, t. 1, p. 481–484 ; al-Dardīr / al-Dasūqī, t. 1, p. 205–206) (2026-12-02) ; segment 06 achevé ;
+          anomalie n° 885.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -397,7 +400,7 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "474–475" },
     alertes: [
-      "Signalé (n° 878) : la quatrième remarque est imprimée « لَوْ ظَنَّ الدَّوَامَ وَصَلَّى آثِمًا ثُمَّ زَالَ قَبْلَ خُرُوجِ الْوَقْتِ لَمْ يُعِدْ » (569/474) ; « آثِمًا » (« en pécheur ») ne s'accorde pas avec le contexte ; Minaḥ (21614/198) rapporte la même règle d'Ibn Rushd avec « بَعْدَ صَلَاتِهِ بِهِ مُومِئًا ». Aucun témoin ne porte la phrase d'al-Ḥaṭṭāb : lecture non corrigée ; la fiche rend le sens de la règle sans le mot.",
+      "Précisé (campagne de correction) : n° 878. La quatrième remarque est imprimée « لَوْ ظَنَّ الدَّوَامَ وَصَلَّى آثِمًا ثُمَّ زَالَ قَبْلَ خُرُوجِ الْوَقْتِ لَمْ يُعِدْ » (569/474) ; « آثِمًا » (« en pécheur ») ne s'accorde pas avec le contexte ; Minaḥ (21614/198) rapporte la même règle d'Ibn Rushd avec « بَعْدَ صَلَاتِهِ بِهِ مُومِئًا ». Al-Muqaddimāt (21735, p. 97), source citée, donne la règle pour celui qui a prié par gestes : « فإن انقطع عنه الرعاف في بقية من الوقت وقدر على الصلاة راكعا أو ساجدا لم تجب عليه إعادة لأن إيماءه ». Aucun témoin ne porte la phrase d'al-Ḥaṭṭāb elle-même : mot non corrigé ; la fiche rend le sens de la règle sans le mot.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 202 (Shamela 21604, page 201) ; témoin : al-Zurqānī et al-Bunānī (14297, p. 295)."
     ],
     verification: "verifie"
@@ -456,7 +459,7 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "475–476" },
     alertes: [
-      "Variante du matn (n° 883) : Mawāhib (569/474) et al-Kharashī (91/238) « وَرَشَحَ » (verbe) ; al-Dardīr (21604/201) « (وَرَشْحٌ) » (nom). Le sens ne change pas ; le matn suit Mawāhib.",
+      "Variante du matn (n° 883) : Mawāhib (569/474), al-Kharashī (91/238) et Minaḥ (21614/198, audit de l'unité 103) « وَرَشَحَ » (verbe) ; al-Dardīr (21604/201) « (وَرَشْحٌ) » (nom). Le sens ne change pas ; le matn suit Mawāhib.",
       "Segment 05 découpé en trois sous-fiches d'après les trois situations d'al-Ḥaṭṭāb : 05a (le suintement), 05b (au-delà d'un dirham ; le sang qui salit ; la mosquée), 05c (le sang qui coule : interrompre ou reprendre).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 202–203 (Shamela 21604, pages 201–202) ; témoin : at-Tawḍīḥ (14442, p. 81)."
     ],
@@ -512,8 +515,8 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "476–477" },
     alertes: [
-      "Corrigé (campagne de correction) : n° 880. Dans le premier passage sur la mesure (569/475), Mawāhib porte « فِي قَوْلِ ابْنِ حَبِيبٍ وَأَكْثَرِ الْعُلْيَا » ; at-Tawḍīḥ (14442, p. 81), source citée, porte « بقدر الدرهم في قول ابن حبيب وأكثر منه في رواية ابن زياد », et al-Ḥaṭṭāb le reprend lui-même ainsi (« أَوْ زَادَ عَلَيْهِ فِي رِوَايَةِ ابْنِ زِيَادٍ », 569/476). La fiche suit at-Tawḍīḥ.",
-      "Corrigé (campagne de correction) : n° 881. Dans la citation d'Ibn Ghāzī (569/475), Mawāhib porte « وَحَكَى ابْنُ رَاشِدٍ » ; at-Tawḍīḥ (14442, p. 81) porte « وحكى ابن رشد », et la phrase suivante (« وَفَهِمَ ابْنُ عَرَفَةَ قَوْلَ ابْنِ رُشْدٍ ») le confirme : Ibn Rushd.",
+      "Corrigé (campagne de correction) : n° 880. Dans le premier passage sur la mesure (569/475), Mawāhib porte « فِي قَوْلِ ابْنِ حَبِيبٍ وَأَكْثَرِ الْعُلْيَا » ; at-Tawḍīḥ (14442, p. 81), source citée, porte « بقدر الدرهم في قول ابن حبيب وأكثر منه في رواية ابن زياد », et al-Ḥaṭṭāb le reprend lui-même ainsi (« أَوْ زَادَ عَلَيْهِ فِي رِوَايَةِ ابْنِ زِيَادٍ », 569/476). La fiche suit at-Tawḍīḥ ; Ibn Ghāzī (14605/59) cite at-Tawḍīḥ avec la même phrase (audit de l'unité 103).",
+      "Corrigé (campagne de correction) : n° 881. Dans la citation d'Ibn Ghāzī (569/475), Mawāhib porte « وَحَكَى ابْنُ رَاشِدٍ » ; at-Tawḍīḥ (14442, p. 81) porte « وحكى ابن رشد », et la phrase suivante (« وَفَهِمَ ابْنُ عَرَفَةَ قَوْلَ ابْنِ رُشْدٍ ») le confirme : Ibn Rushd. Ibn Ghāzī lui-même (14605/59) porte « وحكى ابن رشد » (audit de l'unité 103).",
       "Signalé (n° 882) : al-Ḥaṭṭāb écrit « وَقَوْلُهُ كَانَ لَطَّخَهُ » (569/476) en expliquant qu'il faut lire « كَأَنْ » ; le lemme « ص » porte bien « كَأَنْ لَطَّخَهُ ». Erreur d'impression dans la citation, sans effet.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 203 (Shamela 21604, page 202)."
     ],
@@ -625,8 +628,8 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "478–479" },
     alertes: [
-      "Corrigé (campagne de correction) : matn (n° 884). Mawāhib (569/477) et al-Kharashī (91/239) vocalisent « وَيَسْتَدْبِرُ … وَيَطَأُ … وَيَتَكَلَّمُ » ; ces verbes dépendent de « إنْ لَمْ » et al-Dardīr (21604/203–204) porte « يَسْتَدْبِرْ », « يَطَأْ », « يَتَكَلَّمْ » ; al-Ḥaṭṭāb glose « أَنْ لَا يَسْتَدْبِرَ ». Matn : « وَيَسْتَدْبِرْ … وَيَطَأْ … وَيَتَكَلَّمْ ». « نَجَسًا » (Mawāhib) est gardé ; al-Dardīr et al-Kharashī ont « نَجِسًا ».",
-      "Segment 06 découpé d'après les conditions énumérées par al-Ḥaṭṭāb : 06a (la sortie), 06b (le lieu le plus proche, qui doit être proche), 06c (ne pas tourner le dos à la qibla) ; la suite du segment (ne pas marcher sur une impureté, ne pas parler) est laissée à l'unité suivante.",
+      "Corrigé (campagne de correction) : matn (n° 884). Mawāhib (569/477) et al-Kharashī (91/239) vocalisent « وَيَسْتَدْبِرُ … وَيَطَأُ … وَيَتَكَلَّمُ » ; ces verbes dépendent de « إنْ لَمْ » et al-Dardīr (21604/203–204) porte « يَسْتَدْبِرْ », « يَطَأْ », « يَتَكَلَّمْ » ; al-Ḥaṭṭāb glose « أَنْ لَا يَسْتَدْبِرَ » ; Minaḥ (21614/200) vocalise aussi « وَيَسْتَدْبِرْ » (audit de l'unité 103). Matn : « وَيَسْتَدْبِرْ … وَيَطَأْ … وَيَتَكَلَّمْ ». « نَجَسًا » (Mawāhib) est gardé ; al-Dardīr et al-Kharashī ont « نَجِسًا ».",
+      "Segment 06 découpé d'après les conditions énumérées par al-Ḥaṭṭāb : 06a (la sortie), 06b (le lieu le plus proche, qui doit être proche), 06c (ne pas tourner le dos à la qibla) ; la suite du segment est dans les fiches 06d (impureté), 06e (parole) et 06f (celui qui suit l'imam).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 204 (Shamela 21604, page 203)."
     ],
     verification: "verifie"
@@ -747,6 +750,175 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 204–205 (Shamela 21604, pages 203–204)."
     ],
     verification: "verifie"
+  },
+  {
+    id: "sal-01-03-06d",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 6,
+    titre: "Ne pas marcher sur une impureté en allant laver le sang",
+    titre_ar: "وَيَطَأْ نَجَسًا",
+    objectif: "Savoir quelles impuretés foulées en chemin empêchent la reprise de la prière, et lesquelles sont tolérées.",
+    matn: "فَيَخْرُجُ مُمْسِكَ أَنْفِهِ لِيَغْسِلَ إنْ لَمْ يُجَاوِزْ أَقْرَبَ مَكَانٍ مُمْكِنٍ قَرُبَ وَيَسْتَدْبِرْ قِبْلَةً بِلَا عُذْرٍ وَيَطَأْ نَجَسًا وَيَتَكَلَّمْ وَلَوْ سَهْوًا",
+    regle_pratique: "En allant laver le sang, celui qui veut reprendre sa prière ne doit pas marcher sur une impureté : des excréments humains frais annulent la prière dans tous les cas ; la fiente et l'urine des bêtes, inévitables dans les rues, sont tolérées si on les foule par oubli ou par nécessité, non exprès.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Fouler des excréments frais annule la prière, par accord ; les fouler secs par oubli : deux avis (nullité ou non) ; fouler exprès, sans nécessité, même la fiente des bêtes : nullité selon al-Ḥaṭṭāb et al-Dasūqī."
+    },
+    explication: "Quatrième condition de la reprise : « وَهُوَ أَنْ لَا يَطَأَ فِي مَشْيِهِ عَلَى نَجَاسَةٍ ». Le matn parle sans distinction : « وَظَاهِرُهُ مُطْلَقًا سَوَاءٌ كَانَتْ رَطْبَةً أَوْ يَابِسَةً », fiente des bêtes ou autre chose, exprès ou par oubli. Ibn al-Ḥājib : « غَيْرُ مُتَكَلِّمٍ وَلَا مَاشٍ عَلَى نَجَاسَةٍ », et il rapporte quatre avis, dont « فَثَالِثُهَا يَبْطُلُ فِي الْمُضِيِّ لَا فِي الْعَوْدِ إلَيْهَا وَرَابِعُهَا عَكْسُهُ ».\n\nLes textes de l'école distinguent. Al-Muqaddimāt : « إنْ وَطِئَ عَلَى نَجَاسَةٍ رَطْبَةٍ اُنْتُقِضَتْ صَلَاتُهُ بِاتِّفَاقٍ » ; pour le قَشْب (qachb), l'excrément sec, « وَاخْتُلِفَ إنْ مَشَى عَلَى قَشَبٍ يَابِسٍ فَقَالَ ابْنُ سَحْنُونٍ تُنْتَقَضُ صَلَاتُهُ وَقَالَ ابْنُ عَبْدُوسٍ لَا تُنْتَقَضُ ». La fiente et l'urine des bêtes dans la rue ne l'annulent pas, « لِأَنَّهُ مُضْطَرٌّ إلَى الْمَشْيِ فِي الطَّرِيقِ لِغَسْلِ الدَّمِ » (« قَالَهُ ابْنُ حَارِثٍ »). L'auteur d'al-Jamʿ réserve la divergence à celui qui ne savait pas : « وَأَمَّا إذَا تَعَمَّدَ الْمَشْيَ عَلَيْهَا بَطَلَتْ صَلَاتُهُ بِلَا خِلَافٍ ». Ibn Farḥūn explique la tolérance des bêtes « فَمُعَلَّلٌ بِضَرُورَةِ الْمَشْيِ عَلَيْهَا لِكَثْرَتِهَا فِي الطُّرُقَاتِ وَلِلِاخْتِلَافِ أَيْضًا فِي نَجَاسَتِهَا » ; le sang au-delà du toléré, « وَزِبْلُ الْكِلَابِ وَمَا فِي مَعْنَى ذَلِكَ مِنْ النَّجَاسَاتِ فَغَيْرُ مُغْتَفَرٍ ». At-Tawḍīḥ : « وَلَمْ أَرَ فِي مَسْأَلَةِ النَّجَاسَةِ إلَّا الْقَوْلَيْنِ ».\n\nBilan d'al-Ḥaṭṭāb : « تَحَصَّلَ مِنْ هَذَا أَنَّ مَشْيَهُ عَلَى أَرْوَاثِ الدَّوَابِّ وَأَبْوَالِهَا غَيْرُ مُبْطِلٍ », et « وَظَاهِرُ كَلَامِهِمْ أَنَّ ذَلِكَ لَا يُبْطِلُ وَلَوْ كَانَتْ رَطْبَةً » ; al-Jazūlī : « وَالنَّجَاسَةُ الْمُرَادَةُ هِيَ الْعُذْرَةُ ». Les autres impuretés (excréments humains, urine, sang, fiente des chiens et des poules qui mangent des impuretés) : « فَإِنْ كَانَتْ رَطْبَةً بَطَلَتْ صَلَاتُهُ بِاتِّفَاقٍ وَكَذَا إنْ كَانَتْ يَابِسَةً وَوَطِئَهَا عَامِدًا » ; sèches et foulées par oubli, deux avis, et « فَظَاهِرُ كَلَامِ الْمُصَنِّفِ أَنَّهُ مَشَى عَلَى الْبُطْلَانِ وَهُوَ الْقِيَاسُ ».",
+    aqwal: [
+      { auteur: "Ibn Rushd (al-Muqaddimāt) ; l'auteur d'al-Jamʿ ; Ibn Farḥūn", avis: "Marcher sur une impureté fraîche (excréments) annule la prière, par accord.", statut: "non_precise" },
+      { auteur: "Ibn Saḥnūn (al-Muqaddimāt)", avis: "Marcher sur des excréments secs annule la prière.", statut: "qawl" },
+      { auteur: "Ibn ʿAbdūs (al-Muqaddimāt)", avis: "Marcher sur des excréments secs ne l'annule pas.", statut: "qawl" },
+      { auteur: "Ibn Ḥārith (al-Muqaddimāt) ; Ibn Rāshid (al-Jamʿ) ; al-Jazūlī", avis: "La fiente et l'urine des bêtes, foulées dans la rue en allant laver le sang, ne l'annulent pas.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib", avis: "Quatre avis, dont : nullité à l'aller seulement, ou au retour seulement.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé avec la distinction des impuretés : al-Dardīr, « (وَ) إنْ لَمْ (يَطَأْ نَجِسًا) عَامِدًا مُخْتَارًا » ; al-Dasūqī : « وَاَلَّذِي يُفِيدُهُ النَّقْلُ كَمَا فِي ح وَالْمَوَّاقِ أَنَّ مَا كَانَ مِنْ أَرْوَاثِ الدَّوَابِّ وَأَبْوَالِهَا فَهُوَ غَيْرُ مُبْطِلٍ إذَا وَطِئَهَا نِسْيَانًا أَوْ اضْطِرَارًا » ; pour les excréments humains, « فَإِنْ كَانَ رَطْبًا فَمُبْطِلٌ اتِّفَاقًا » ; secs et foulés par oubli ou nécessité, « فَقَوْلَانِ الْبُطْلَانُ لِابْنِ سَحْنُونٍ وَهُوَ الْأَظْهَرُ وَالثَّانِي عَدَمُ الْبُطْلَانِ لِابْنِ عَبْدُوسٍ ».",
+    tarjih_hattab: "La fiente des bêtes n'est tolérée que foulée par oubli ou par nécessité : « قُلْتُ وَيَنْبَغِي أَنْ يُقَيَّدَ بِمَا إذَا وَطِئَهَا نَاسِيًا أَوْ مُضْطَرًّا لِذَلِكَ » ; exprès, sans excuse, « فَيَنْبَغِي أَنْ تَبْطُلَ صَلَاتُهُ لِانْتِفَاءِ الْعِلَّةِ الَّتِي هِيَ الضَّرُورَةُ ».",
+    tanbihat: [
+      "Deuxième remarque : toucher le sang de son nez en le lavant est toléré : « مُبَاشَرَتُهُ لِغَسْلِ الدَّمِ مِنْ أَنْفِهِ مُغْتَفَرٌ أَيْضًا ».",
+      "Troisième remarque : la nullité suppose qu'il s'en aperçoit avant la fin de la prière : « وَأَمَّا إنْ لَمْ يَعْلَمْ بِذَلِكَ إلَّا بَعْدَ الصَّلَاةِ فَإِنَّهُ يُعِيدُ فِي الْوَقْتِ ».",
+      "Quatrième remarque (at-Tanbīhāt) : « الْقَشْبُ بِفَتْحِ الْقَافِ وَسُكُونِ الشِّينِ الْمُعْجَمَةِ الْعُذْرَةُ الْيَابِسَةُ » ; « وَفَسَّرَهُ بَعْضُهُمْ بِأَرْوَاثِ الدَّوَابِّ وَأَبْوَالِهَا وَلَيْسَ بِصَحِيحٍ ».",
+      "Cinquième remarque : le matn est général, « لَكِنْ يُسْتَثْنَى مِنْهُ أَرْوَاثُ الدَّوَابِّ وَأَبْوَالُهَا وَقَدْ اسْتَثْنَاهَا فِي الشَّامِلِ »."
+    ],
+    divergences: [
+      "Concordance — la fiente des bêtes. Al-Ḥaṭṭāb : tolérée par oubli ou nécessité, non exprès. Al-Dasūqī : « وَإِنْ وَطِئَهَا عَمْدًا مُخْتَارًا بَطَلَتْ » ; et pour le matn : « فَمُرَادُ الْمُصَنِّفِ بِالنَّجِسِ الْعَذِرَةُ وَنَحْوُهَا دُونَ أَرْوَاثِ الدَّوَابِّ وَأَبْوَالِهَا ».",
+      "Concordance — les excréments secs foulés par oubli. Al-Ḥaṭṭāb : « وَهُوَ الْقِيَاسُ » (nullité). Al-Dasūqī : « الْبُطْلَانُ لِابْنِ سَحْنُونٍ وَهُوَ الْأَظْهَرُ ».",
+      "Point à comparer — la formule d'al-Dardīr. Al-Dardīr : « عَامِدًا مُخْتَارًا » (seul le pas volontaire compterait). Al-Dasūqī : « وَهَذَا مُخَالِفٌ لِلنَّقْلِ », car les excréments frais annulent même par oubli.",
+      "Point à comparer — celui qui ne s'en aperçoit qu'après la prière. Al-Ḥaṭṭāb : « فَإِنَّهُ يُعِيدُ فِي الْوَقْتِ ». Al-Dasūqī, sur les deux avis pour l'oubli : « ظَاهِرُهُ سَوَاءً عَلِمَ النَّاسُ بِذَلِكَ وَهُوَ فِي الصَّلَاةِ أَوْ بَعْدَهَا وَهُوَ كَذَلِكَ خِلَافًا لِمَا فِي عبق » (ʿAbd al-Bāqī az-Zurqānī)."
+    ],
+    exemple: "En sortant de la mosquée pour laver le sang de son nez, Karim traverse une ruelle où passent des ânes ; il ne peut éviter un peu de fiente. Sa reprise reste possible. S'il avait marché exprès dans des excréments frais au lieu de les contourner, il ne pourrait plus reprendre sa prière.",
+    erreurs_frequentes: [
+      "Croire que toute impureté foulée en chemin annule la prière : la fiente et l'urine des bêtes, inévitables dans les rues, sont tolérées.",
+      "Croire qu'on peut marcher exprès dans la fiente des bêtes quand on peut l'éviter.",
+      "Confondre le qachb (excrément humain sec) avec la fiente des bêtes."
+    ],
+    termes: [
+      { ar: "قَشْب", translit: "qachb", def: "Excrément humain sec (selon at-Tanbīhāt), non la fiente des bêtes." },
+      { ar: "أَرْوَاثُ الدَّوَابِّ", translit: "arwâthou d-dawâbb", def: "Fiente des bêtes de somme (chevaux, ânes, mulets), fréquente dans les rues." }
+    ],
+    quiz: [
+      { q: "Mise en situation : en allant laver le sang, un fidèle marche par inadvertance sur de la fiente d'âne dans la rue. Peut-il reprendre sa prière ?", choix: ["Non, jamais", "Seulement s'il refait ses ablutions", "Oui : la fiente des bêtes, foulée par oubli ou nécessité, est tolérée", "Seulement si elle est sèche"], bonne: 2, explication: "« تَحَصَّلَ مِنْ هَذَا أَنَّ مَشْيَهُ عَلَى أَرْوَاثِ الدَّوَابِّ وَأَبْوَالِهَا غَيْرُ مُبْطِلٍ »." },
+      { q: "Et s'il marche sur des excréments humains frais ?", choix: ["Sa prière est nulle, par accord", "Il peut reprendre", "Il fait une prosternation d'oubli", "Il essuie sa chaussure et reprend"], bonne: 0, explication: "« إنْ وَطِئَ عَلَى نَجَاسَةٍ رَطْبَةٍ اُنْتُقِضَتْ صَلَاتُهُ بِاتِّفَاقٍ »." },
+      { q: "Que pense al-Ḥaṭṭāb de celui qui foule exprès la fiente des bêtes alors qu'il pouvait l'éviter ?", choix: ["C'est toléré", "C'est recommandé", "Il doit refaire ses ablutions", "Sa prière devrait être nulle, car la raison de la tolérance (la nécessité) manque"], bonne: 3, explication: "« فَيَنْبَغِي أَنْ تَبْطُلَ صَلَاتُهُ لِانْتِفَاءِ الْعِلَّةِ الَّتِي هِيَ الضَّرُورَةُ »." },
+      { q: "Que désigne le mot « qachb » selon at-Tanbīhāt ?", choix: ["La fiente des bêtes", "L'excrément humain sec", "L'urine des bêtes", "La boue"], bonne: 1, explication: "« الْقَشْبُ … الْعُذْرَةُ الْيَابِسَةُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "481–482" },
+    alertes: [
+      "Le matn est cité ainsi par al-Ḥaṭṭāb : « وَقَوْلُهُ وَيَطَأُ نَجَاسَةً » (569/480) ; le lemme « ص » porte « وَيَطَأُ نَجَسًا » ; matn corrigé (« وَيَطَأْ ») comme dans la fiche 06a (n° 884).",
+      "Sur 569/480, « قَالَ وَصَاحِبُ الْجَمْعِ » : un « قَالَ » de trop, sans effet.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 205 (Shamela 21604, page 204)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-06e",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 6,
+    titre: "Ne pas parler, même par oubli, en allant laver le sang",
+    titre_ar: "وَيَتَكَلَّمْ وَلَوْ سَهْوًا",
+    objectif: "Savoir que parler pendant la sortie pour laver le sang empêche la reprise, et connaître les avis sur la parole par oubli.",
+    matn: "فَيَخْرُجُ مُمْسِكَ أَنْفِهِ لِيَغْسِلَ إنْ لَمْ يُجَاوِزْ أَقْرَبَ مَكَانٍ مُمْكِنٍ قَرُبَ وَيَسْتَدْبِرْ قِبْلَةً بِلَا عُذْرٍ وَيَطَأْ نَجَسًا وَيَتَكَلَّمْ وَلَوْ سَهْوًا",
+    regle_pratique: "Celui qui sort laver le sang pour reprendre sa prière ne doit pas parler : parler exprès ou par ignorance l'en empêche, par accord ; selon Khalīl, même une parole par oubli l'en empêche, mais d'autres savants de l'école la tolèrent (voir les divergences).",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Parler exprès ou par ignorance annule la prière, par accord (al-Muqaddimāt) ; par oubli, nullité selon Khalīl, validité selon d'autres."
+    },
+    explication: "Cinquième condition : « وَهُوَ أَنْ لَا يَتَكَلَّمَ فَإِنْ تَكَلَّمَ عَامِدًا أَوْ جَاهِلًا بَطَلَتْ صَلَاتُهُ بِاتِّفَاقٍ » (al-Muqaddimāt). Par oubli, al-Muqaddimāt rapporte deux avis. Ibn Ḥabīb : « لَا يَبْنِي لِأَنَّ السُّنَّةَ إنَّمَا جَاءَتْ فِي بِنَاءِ الرَّاعِفِ مَا لَمْ يَتَكَلَّمْ », sans distinguer l'oubli. Saḥnūn, par son fils : « وَحَكَى ابْنُ سَحْنُونٍ عَنْ أَبِيهِ أَنَّهُ يَبْنِي وَيَسْجُدُ لِسَهْوِهِ », « إلَّا أَنْ يَكُونَ كَلَامُهُ وَالْإِمَامُ لَمْ يَفْرُغْ مِنْ صَلَاتِهِ فَإِنَّهُ يَحْمِلُهُ عَنْهُ ». Al-Ḥaṭṭāb : « قُلْتُ وَهَذَا الْحُكْمُ جَارٍ عَلَى حُكْمِ الْكَلَامِ فِي الصَّلَاةِ فِي غَيْرِ الرَّاعِفِ », tandis que « وَالْأَوَّلُ قَصَرَ الرُّخْصَةَ عَلَى مَحِلِّ وُرُودِهَا ».\n\nTroisième avis, d'Ibn al-Mājishūn (Ibn Yūnus) : « أَنَّهُ إنْ تَكَلَّمَ فِي ذَهَابِهِ أُبْطِلَ وَإِنْ تَكَلَّمَ فِي رُجُوعِهِ لِلصَّلَاةِ لَمْ تُبْطَلْ ». Ibn Yūnus : « وَهَذَا لَيْسَ بِقَوِيٍّ لِأَنَّ حُكْمَ الصَّلَاةِ عَلَيْهِ قَائِمٌ سَوَاءٌ تَكَلَّمَ فِي سَيْرِهِ أَوْ فِي رُجُوعِهِ ». At-Tawḍīḥ rapporte d'Ibn Bashīr et d'Ibn Shās un quatrième, « رَابِعًا عَكْسَ الثَّالِثِ » ; al-Ḥaṭṭāb : « قُلْتُ عَزَوْهُ لِابْنِ بَشِيرٍ سَهْوًا وَإِنَّمَا ذَكَرَهُ ابْنُ شَاسٍ », et Ibn ʿArafa l'a contesté : « وَنَقَلَ ابْنُ شَاسٍ الثَّالِثَ مَعْكُوسًا خِلَافَ مَا تَقَدَّمَ ».\n\nPourquoi Khalīl a gardé la nullité : « وَاقْتَصَرَ الْمُصَنِّفُ عَلَى الْقَوْلِ بِالْبُطْلَانِ وَلَوْ كَانَ الْكَلَامُ سَهْوًا لِأَنَّهُ مُوَافِقٌ لِظَاهِرِ الْمُدَوَّنَةِ ». La Mudawwana, sur l'imam qui désigne un remplaçant : « وَإِنْ قَالَ: يَا فُلَانُ تَقَدَّمْ فَإِنْ كَانَ رَاعِفًا فَقَدْ أَفْسَدَ عَلَى نَفْسِهِ وَلَا يَبْنِي » ; et Ibn al-Mājishūn (Ibn Yūnus) : « تَكَلَّمَ سَهْوًا أَوْ عَمْدًا ».",
+    aqwal: [
+      { auteur: "Ibn Rushd (al-Muqaddimāt)", avis: "Parler exprès ou par ignorance annule la prière, par accord.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb, suivi par Khalīl (sens apparent de la Mudawwana)", avis: "Même par oubli, la parole empêche la reprise.", statut: "qawl" },
+      { auteur: "Saḥnūn (par son fils)", avis: "Par oubli, il reprend et fait une prosternation d'oubli, sauf si l'imam, encore en prière, la porte pour lui.", statut: "qawl" },
+      { auteur: "Ibn al-Mājishūn (Ibn Yūnus)", avis: "La parole à l'aller annule, non au retour ; Ibn Yūnus : « لَيْسَ بِقَوِيٍّ ».", statut: "qawl" },
+      { auteur: "Ibn Shās (attribué aussi à Ibn Bashīr par at-Tawḍīḥ)", avis: "L'inverse : la parole au retour annule, non à l'aller ; al-Ḥaṭṭāb, Ibn ʿArafa, Ibn Nājī et l'auteur d'al-Jamʿ y voient une erreur de report.", statut: "qawl" }
+    ],
+    muatamad: "Non tranché pour la parole par oubli : al-Dardīr suit le matn, « (وَ) إنْ لَمْ (يَتَكَلَّمْ) فَإِنْ تَكَلَّمَ (وَلَوْ سَهْوًا) وَإِنْ قَلَّ بَطَلَتْ », et al-Dasūqī le dit « وَالْمَشْهُورُ الْبُطْلَانُ هُنَا وَلَوْ قَلَّ لِكَثْرَةِ الْمُنَافَيَاتِ » ; mais il rapporte aussi : « قَالَ شَيْخُنَا وَالْمُعْتَمَدُ مَا قَالَهُ الْمَوَّاقُ كَمَا قَرَّرَهُ شَيْخُنَا الصَّغِيرُ لَا ظَاهِرُ الْمُصَنِّفِ » (validité). Confirmé pour la parole exprès ou par ignorance : « إذَا تَكَلَّمَ عَامِدًا أَوْ جَاهِلًا بَطَلَتْ اتِّفَاقًا ».",
+    tarjih_hattab: "Le « même par oubli » du matn a un sens, contre al-Bisāṭī : « بَلْ الَّذِي يَظْهَرُ أَنَّ لِذَلِكَ فَائِدَةٍ » ; et parler exprès pour corriger la prière ne l'annule pas : « وَالظَّاهِرُ أَنَّهُ لَا تَبْطُلُ الصَّلَاةُ ».",
+    tanbihat: [
+      "Première remarque : aṭ-Ṭirāz attribue la nullité absolue à Ibn al-Mājishūn et la distinction aller / retour à Ibn Ḥabīb, à l'inverse d'Ibn Yūnus : « فَلَعَلَّ لِكُلِّ وَاحِدٍ قَوْلَيْنِ أَوْ وَقَعَ ذَلِكَ مِنْهُ سَهْوًا ».",
+      "Al-Bisāṭī : « لَا يَظْهَرُ لِقَوْلِهِ وَلَوْ سَهْوًا مَعْنًى », ces conditions étant toutes négatives. Al-Ḥaṭṭāb : le mot insiste sur l'exigence de ne pas parler, même par oubli.",
+      "Deuxième remarque : « لَوْ تَكَلَّمَ عَمْدًا لِإِصْلَاحِ الصَّلَاةِ » : « لَمْ أَرَ فِيهِ نَصًّا وَالظَّاهِرُ أَنَّهُ لَا تَبْطُلُ الصَّلَاةُ »."
+    ],
+    divergences: [
+      "Divergence — la parole par oubli. Al-Ḥaṭṭāb (avec le matn et la Mudawwana) : nullité. Al-Dasūqī : « وَاَلَّذِي فِي الْمَوَّاقِ أَنَّهُ إنْ تَكَلَّمَ سَهْوًا حَالَ رُجُوعِهِ بَعْدَ غَسْلِ الدَّمِ فَالصَّلَاةُ صَحِيحَةٌ اتِّفَاقًا » ; à l'aller, « فَقَالَ سَحْنُونٌ الْحُكْمُ وَاحِدٌ مِنْ الصِّحَّةِ وَرَجَّحَهُ ابْنُ يُونُسَ وَقَالَ ابْنُ حَبِيبٍ تَبْطُلُ صَلَاتُهُ » ; son maître al-ʿAdawī (« شَيْخُنَا ») tient pour muʿtamad l'avis d'al-Mawwāq, « لَا ظَاهِرُ الْمُصَنِّفِ ».",
+      "Point à comparer — la position d'Ibn Yūnus. Al-Ḥaṭṭāb le cite contre la distinction d'Ibn al-Mājishūn (« لَيْسَ بِقَوِيٍّ ») et comme commentant le ḥadīth « مَا لَمْ يَتَكَلَّمْ » dans son sens général ; al-Dasūqī (d'après al-Mawwāq) : « وَرَجَّحَهُ ابْنُ يُونُسَ » (la validité).",
+      "Concordance — parler pour corriger la prière. Al-Ḥaṭṭāb : « وَالظَّاهِرُ أَنَّهُ لَا تَبْطُلُ الصَّلَاةُ ». Al-Dasūqī : « وَأَمَّا الْكَلَامُ لِإِصْلَاحِهَا فَلَا يُبْطِلُهَا كَمَا ذَكَرَهُ ح وَغَيْرُهُ » (ح : Muḥammad al-Ḥaṭṭāb)."
+    ],
+    exemple: "En allant laver le sang de son nez, Sami croise un ami qui lui demande ce qui se passe ; il répond « ce n'est rien ». Ayant parlé exprès, il ne peut plus reprendre sa prière : il la recommence.",
+    erreurs_frequentes: [
+      "Saluer ou répondre à quelqu'un pendant la sortie, en croyant qu'on n'est plus en prière.",
+      "Croire que l'imam qui saigne peut désigner son remplaçant en parlant (« Untel, avance ! ») et garder la possibilité de reprendre : selon la Mudawwana, il a gâté sa propre prière.",
+      "Croire que la parole par oubli est tolérée sans discussion : Khalīl la compte comme empêchement."
+    ],
+    termes: [
+      { ar: "سَهْو", translit: "sahw", def: "Oubli, inadvertance." }
+    ],
+    quiz: [
+      { q: "Mise en situation : en allant laver le sang, un fidèle répond exprès à quelqu'un qui l'interroge. Peut-il reprendre sa prière ?", choix: ["Non : parler exprès l'en empêche, par accord", "Oui, si c'était court", "Oui, s'il fait une prosternation d'oubli", "Oui, s'il revient vite"], bonne: 0, explication: "« فَإِنْ تَكَلَّمَ عَامِدًا أَوْ جَاهِلًا بَطَلَتْ صَلَاتُهُ بِاتِّفَاقٍ »." },
+      { q: "Selon Saḥnūn, que fait celui qui a parlé par oubli ?", choix: ["Il recommence la prière", "Il prie par gestes", "Il reprend et fait une prosternation d'oubli, sauf si l'imam la porte pour lui", "Il refait ses ablutions"], bonne: 2, explication: "« أَنَّهُ يَبْنِي وَيَسْجُدُ لِسَهْوِهِ إلَّا أَنْ يَكُونَ كَلَامُهُ وَالْإِمَامُ لَمْ يَفْرُغْ »." },
+      { q: "Pourquoi Khalīl a-t-il gardé la nullité même pour la parole par oubli ?", choix: ["Par analogie avec le jeûne", "Parce qu'elle s'accorde avec le sens apparent de la Mudawwana", "Parce que Saḥnūn l'a dit", "Sans raison"], bonne: 1, explication: "« لِأَنَّهُ مُوَافِقٌ لِظَاهِرِ الْمُدَوَّنَةِ »." },
+      { q: "Et celui qui parle exprès pour corriger la prière (par exemple pour acheter l'eau quand le geste ne suffit pas) ?", choix: ["Sa prière est nulle", "Il fait deux prosternations", "Il recommence", "Selon al-Ḥaṭṭāb, sa prière n'est pas annulée"], bonne: 3, explication: "« وَالظَّاهِرُ أَنَّهُ لَا تَبْطُلُ الصَّلَاةُ » ; al-Dasūqī : « كَمَا ذَكَرَهُ ح »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "482–483" },
+    alertes: [
+      "Muʿtamad non tranché pour la parole par oubli : al-Dardīr et le « mashhūr » d'al-Dasūqī suivent le matn ; son maître al-ʿAdawī tient pour muʿtamad la validité (al-Mawwāq). La fiche rapporte les deux sans trancher.",
+      "Matn corrigé comme dans la fiche 06a (n° 884).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 205 (Shamela 21604, page 204)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-06f",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 6,
+    titre: "Celui qui suit l'imam sort-il de sa direction en allant laver le sang ?",
+    titre_ar: "هَلْ يَخْرُجُ مِنْ حُكْمِ الْإِمَامِ",
+    objectif: "Connaître les quatre avis sur la situation de celui qui suit l'imam pendant qu'il va laver le sang, et leurs conséquences (nullité de la prière de l'imam, oubli, prosternation de lecture).",
+    matn: "فَيَخْرُجُ مُمْسِكَ أَنْفِهِ لِيَغْسِلَ إنْ لَمْ يُجَاوِزْ أَقْرَبَ مَكَانٍ مُمْكِنٍ قَرُبَ وَيَسْتَدْبِرْ قِبْلَةً بِلَا عُذْرٍ وَيَطَأْ نَجَسًا وَيَتَكَلَّمْ وَلَوْ سَهْوًا",
+    regle_pratique: "Selon l'avis retenu, celui qui suit l'imam et sort laver le sang n'est plus sous sa direction jusqu'à ce qu'il revienne : si l'imam annule entre-temps sa prière, celle du fidèle reste valide ; l'oubli de l'imam ne le concerne pas, et le sien n'est pas porté par l'imam.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Sans objet : la fiche expose une situation et ses conséquences, non un acte à faire."
+    },
+    explication: "Troisième remarque d'al-Ḥaṭṭāb sur ce segment : « اُخْتُلِفَ فِي الْمَأْمُومِ إذَا انْصَرَفَ لِغَسْلِ الدَّمِ هَلْ يَخْرُجُ مِنْ حُكْمِ الْإِمَامِ أَمْ لَا », sur quatre avis rapportés par al-Muqaddimāt.\n\n1) « أَنَّهُ يَخْرُجُ مِنْ حُكْمِهِ حَتَّى يَرْجِعَ إلَيْهِ جُمْلَةً مِنْ غَيْرِ تَفْصِيلٍ ». 2) « أَنَّهُ لَا يَخْرُجُ مِنْ حُكْمِهِ جُمْلَةً مِنْ غَيْرِ تَفْصِيلٍ ». 3) S'il saigne avant d'avoir accompli une rakʿa avec l'imam, il sort de sa direction jusqu'à son retour ; s'il saigne après, il n'en sort pas (al-Muqaddimāt). 4) « النَّظَرُ إلَى مَا آلَ إلَيْهِ أَمْرُهُ » : s'il rattrape une rakʿa avec l'imam après son retour, il était sous sa direction pendant sa sortie ; sinon, non.\n\nConséquences, selon al-Muqaddimāt. Avec le premier avis : « إنْ أَفْسَدَ الْإِمَامُ صَلَاتَهُ مُتَعَمِّدًا قَبْلَ أَنْ يَرْجِعْ لَمْ تَفْسُدْ عَلَيْهِ » ; « وَإِنْ تَكَلَّمَ سَهْوًا سَجَدَ بَعْدَ السَّلَامِ وَلَمْ يَحْمِلْ عَنْهُ ذَلِكَ الْإِمَامُ » ; s'il termine sur place en croyant l'imam fini, puis apprend qu'il l'aurait rejoint, sa prière vaut ; « وَإِنْ سَهَا الْإِمَامُ لَمْ يَلْزَمْهُ سَهْوُهُ ». Avec le deuxième : « إنْ أَفْسَدَ الْإِمَامُ صَلَاتَهُ مُتَعَمِّدًا فَسَدَتْ عَلَيْهِ هُوَ صَلَاتُهُ » ; terminer sur place par erreur ne vaut pas ; « وَإِنْ سَهَا الْإِمَامُ لَزِمَهُ سَهْوُهُ وَإِنْ تَكَلَّمَ سَاهِيًا حَمَلَهُ عَنْهُ الْإِمَامُ » ; et si l'imam a lu un verset de prosternation et s'est prosterné pendant son absence, « كَانَ عَلَيْهِ أَنْ يَقْرَأهَا وَيَسْجُدَهَا قَالَهُ ابْنُ الْمَوَّازِ ».\n\nAl-Ḥaṭṭāb : « قُلْتُ وَالْجَارِي عَلَى الْمَشْهُورِ هُوَ الْقَوْلُ الْأَوَّلُ », « لِأَنَّهُ سَيَأْتِي أَنَّهُ إذَا فَرَغَ الْإِمَامُ أَتَمَّ مَكَانَهُ وَصَحَّتْ صَلَاتُهُ وَإِنْ تُبُيِّنَ خَطَؤُهُ ». Il ajoute : « وَصَوَّبَ ابْنُ يُونُسَ بُطْلَانَ صَلَاتِهِ إذَا بَطَلَتْ صَلَاةُ الْإِمَامِ ».",
+    aqwal: [
+      { auteur: "Premier avis (al-Muqaddimāt ; tiré aussi d'Ibn Yūnus par Ibn Nājī)", avis: "Il sort de la direction de l'imam jusqu'à son retour, sans distinction.", statut: "rajih" },
+      { auteur: "Deuxième avis (al-Muqaddimāt)", avis: "Il ne sort pas de sa direction, sans distinction.", statut: "qawl" },
+      { auteur: "Troisième avis (al-Muqaddimāt)", avis: "Il en sort s'il a saigné avant d'accomplir une rakʿa avec l'imam ; après, il n'en sort pas.", statut: "qawl" },
+      { auteur: "Quatrième avis (al-Muqaddimāt)", avis: "On juge d'après la suite : s'il rattrape une rakʿa avec l'imam, il était sous sa direction ; sinon, non.", statut: "qawl" },
+      { auteur: "Ibn Yūnus (rapporté par al-Ḥaṭṭāb)", avis: "Il juge juste que sa prière soit nulle si celle de l'imam l'est.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dasūqī, « بِنَاءً عَلَى الرَّاجِحِ مِنْ أَنَّ الرَّاعِفَ يَخْرُجُ عَنْ حُكْمِ الْإِمَامِ بِمُجَرَّدِ خُرُوجِهِ لِغَسْلِ الدَّمِ حَتَّى يَرْجِعَ إلَيْهِ فَلَا يَسْرِي إلَيْهِ سَهْوُهُ » ; puis « وَقِيلَ إنَّهُ فِي حُكْمِهِ مُطْلَقًا وَقِيلَ إنَّهُ فِي حُكْمِهِ إنْ أَدْرَكَ رَكْعَةً قَبْلَ خُرُوجِهِ لِغَسْلِ الدَّمِ اُنْظُرْ ح » (ح : Muḥammad al-Ḥaṭṭāb).",
+    tarjih_hattab: "Le premier avis est celui qui s'accorde avec l'avis répandu : « قُلْتُ وَالْجَارِي عَلَى الْمَشْهُورِ هُوَ الْقَوْلُ الْأَوَّلُ ».",
+    tanbihat: [
+      "Ibn Nājī (commentaire de la Mudawwana) tire d'Ibn Yūnus les trois premiers avis.",
+      "Le premier avis s'accorde avec ce que Khalīl dira plus loin : celui qui croit l'imam fini termine sur place, et sa prière vaut même s'il s'est trompé (segment 09 du plan)."
+    ],
+    divergences: [
+      "Concordance — le premier avis. Al-Ḥaṭṭāb : « وَالْجَارِي عَلَى الْمَشْهُورِ هُوَ الْقَوْلُ الْأَوَّلُ ». Al-Dasūqī : « بِنَاءً عَلَى الرَّاجِحِ مِنْ أَنَّ الرَّاعِفَ يَخْرُجُ عَنْ حُكْمِ الْإِمَامِ ».",
+      "Point à comparer — le troisième avis. Al-Ḥaṭṭāb (d'après al-Muqaddimāt) : il reste sous la direction de l'imam s'il a saigné après avoir accompli une rakʿa avec lui. Al-Dasūqī : « وَقِيلَ إنَّهُ فِي حُكْمِهِ إنْ أَدْرَكَ رَكْعَةً قَبْلَ خُرُوجِهِ لِغَسْلِ الدَّمِ » : même sens, autre formulation."
+    ],
+    exemple: "Pendant le ẓuhr en groupe, Adam sort laver le sang de son nez. Pendant son absence, l'imam rompt volontairement sa prière. Selon l'avis retenu, la prière d'Adam n'est pas atteinte : il revient et la poursuit.",
+    erreurs_frequentes: [
+      "Croire que celui qui est sorti laver le sang reste lié à toutes les erreurs de l'imam pendant son absence.",
+      "Croire que l'imam porte l'oubli de celui qui est sorti : selon l'avis retenu, ce dernier fait lui-même la prosternation d'oubli.",
+      "Confondre le troisième avis (une rakʿa accomplie avant le saignement) et le quatrième (une rakʿa rattrapée après le retour)."
+    ],
+    termes: [
+      { ar: "مَأْمُوم", translit: "ma'moûm", def: "Celui qui prie derrière l'imam et le suit." }
+    ],
+    quiz: [
+      { q: "Mise en situation : pendant qu'un fidèle est sorti laver le sang, l'imam annule volontairement sa prière. Selon l'avis retenu, qu'en est-il de la prière du fidèle ?", choix: ["Elle est nulle aussi", "Il doit la recommencer en groupe", "Elle n'est pas atteinte : il n'était plus sous la direction de l'imam", "Il fait une prosternation d'oubli"], bonne: 2, explication: "« إنْ أَفْسَدَ الْإِمَامُ صَلَاتَهُ مُتَعَمِّدًا قَبْلَ أَنْ يَرْجِعْ لَمْ تَفْسُدْ عَلَيْهِ »." },
+      { q: "Selon ce même avis, qui fait la prosternation pour une parole dite par oubli pendant la sortie ?", choix: ["Personne", "L'imam", "Le premier rang", "Le fidèle lui-même, après le salut"], bonne: 3, explication: "« وَإِنْ تَكَلَّمَ سَهْوًا سَجَدَ بَعْدَ السَّلَامِ وَلَمْ يَحْمِلْ عَنْهُ ذَلِكَ الْإِمَامُ »." },
+      { q: "Quel avis al-Ḥaṭṭāb juge-t-il conforme à l'avis répandu ?", choix: ["Le premier : il sort de la direction de l'imam jusqu'à son retour", "Le deuxième", "Le troisième", "Le quatrième"], bonne: 0, explication: "« قُلْتُ وَالْجَارِي عَلَى الْمَشْهُورِ هُوَ الْقَوْلُ الْأَوَّلُ »." },
+      { q: "Selon le deuxième avis, que doit faire le fidèle si l'imam a fait une prosternation de lecture pendant son absence ?", choix: ["Rien", "Lire lui-même le verset et se prosterner", "Recommencer la prière", "Faire deux prosternations d'oubli"], bonne: 1, explication: "« كَانَ عَلَيْهِ أَنْ يَقْرَأهَا وَيَسْجُدَهَا قَالَهُ ابْنُ الْمَوَّازِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "483–484" },
+    alertes: [
+      "Corrigé (campagne de correction) : n° 885. Le troisième avis est imprimé (569/482) « إنْ رَعَفَ قَبْلَ أَنْ يَعْقِدَ مَعَهُ رَكْعَةً خَرَجَ مِنْ حُكْمِهِ … وَإِنْ لَمْ يَعْقِدْ مَعَهُ رَكْعَةً لَمْ يَخْرُجْ مِنْ حُكْمِهِ » : les deux branches se contredisent. Al-Muqaddimāt (21735, p. 101), source citée, porte « وإن رعف بعد أن قيد معه ركعة لم يخرج عن حكمه » (« قيد » pour « عقد »). La fiche suit al-Muqaddimāt : après une rakʿa accomplie, il n'en sort pas.",
+      "Titre arabe tiré de la question d'al-Ḥaṭṭāb (« هَلْ يَخْرُجُ مِنْ حُكْمِ الْإِمَامِ ») ; ce n'est pas un segment du matn.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 206 (Shamela 21604, page 205)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-102 */
+  /* FIN-UNITE-103 */
 ]);

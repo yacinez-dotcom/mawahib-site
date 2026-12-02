@@ -1,4 +1,4 @@
-/* Données — Plan du cours — v1.95 — squelette kitāb → bāb → faṣl → masʾala.
+/* Données — Plan du cours — v1.96 — squelette kitāb → bāb → faṣl → masʾala.
    Extrait du texte lu (étape 2), jamais écrit de mémoire ; enrichi au fil des unités, jamais réécrit de zéro.
    v1.1 : Module 0 (kitāb « int »), segments du matn de l'introduction de Khalīl lus dans Mawāhib al-Jalīl,
           tome 1, p. 33–36 (unité 1).
@@ -171,7 +171,9 @@
    v1.94 : sal-01-03-01 découpé en 01a et 01b, sal-01-03-03 en 03a, 03b et 03c ; titre_ar de 01 corrigé « شُرِطَ لِصَلَاةٍ »
           (n° 876) ; titres de 02 et 04 complétés (unité 101).
    v1.95 : sal-01-03-05 découpé en 05a, 05b, 05c ; sal-01-03-06 en 06a, 06b, 06c et 06d (06d : fin du segment, à rédiger
-          à l'unité 103) ; titre_ar de 06 corrigé « وَيَسْتَدْبِرْ … وَيَطَأْ … وَيَتَكَلَّمْ » (n° 884) (unité 102). */
+          à l'unité 103) ; titre_ar de 06 corrigé « وَيَسْتَدْبِرْ … وَيَطَأْ … وَيَتَكَلَّمْ » (n° 884) (unité 102).
+   v1.96 : sal-01-03-06d précisé, 06e et 06f ajoutés (fin du segment 06) ; pages de sal-01-02-37a, -37b, -37d et -38
+          corrigées (+1, n° 879) (unité 103). */
 App.data.definirPlan({
   kutub: [
     {
@@ -1005,11 +1007,11 @@ App.data.definirPlan({
                 { id: "sal-01-02-34", titre: "L'adhān et la iqāma de celui qui a déjà prié", titre_ar: "أَوْ مُعِيدٍ لِصَلَاتِهِ كَأَذَانِهِ" }, /* p. 460 */
                 { id: "sal-01-02-35", titre: "La iqāma : sunna, formules dites une fois, sauf le takbīr", titre_ar: "وَتُسَنُّ إقَامَةٌ مُفْرَدَةٌ وَثُنِّيَ تَكْبِيرُهَا لِفَرْضٍ …" }, /* p. 461 */
                 { id: "sal-01-02-36", titre: "La prière reste valide sans iqāma, même laissée exprès", titre_ar: "وَصَحَّتْ وَلَوْ تُرِكَتْ عَمْدًا" }, /* p. 461 */
-                { id: "sal-01-02-37a", titre: "La iqāma de la femme : recommandée, à voix basse, pour elle-même", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ" }, /* p. 462 */
-                { id: "sal-01-02-37b", titre: "Relier la iqāma à la prière ; ce qui se fait entre les deux", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ — اتِّصَالُ الْإِقَامَةِ بِالصَّلَاةِ" }, /* p. 464 */
+                { id: "sal-01-02-37a", titre: "La iqāma de la femme : recommandée, à voix basse, pour elle-même", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ" }, /* p. 463 */
+                { id: "sal-01-02-37b", titre: "Relier la iqāma à la prière ; ce qui se fait entre les deux", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ — اتِّصَالُ الْإِقَامَةِ بِالصَّلَاةِ" }, /* p. 465 */
                 { id: "sal-01-02-37c", titre: "Qui fait la iqāma, et dans quel état", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ — الْمُقِيمُ وَصِفَتُهُ" }, /* p. 465 */
-                { id: "sal-01-02-37d", titre: "Le retardataire, celui qui prie chez lui, et la sortie de la mosquée après l'appel", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ — إقَامَةُ الْمُنْفَرِدِ وَالْخُرُوجُ بَعْدَ الْأَذَانِ" }, /* p. 466 */
-                { id: "sal-01-02-38", titre: "Se lever pour la prière, pendant ou après la iqāma", titre_ar: "وَلْيَقُمْ مَعَهَا أَوْ بَعْدَهَا بِقَدْرِ الطَّاقَةِ" } /* p. 468 */
+                { id: "sal-01-02-37d", titre: "Le retardataire, celui qui prie chez lui, et la sortie de la mosquée après l'appel", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ — إقَامَةُ الْمُنْفَرِدِ وَالْخُرُوجُ بَعْدَ الْأَذَانِ" }, /* p. 467 */
+                { id: "sal-01-02-38", titre: "Se lever pour la prière, pendant ou après la iqāma", titre_ar: "وَلْيَقُمْ مَعَهَا أَوْ بَعْدَهَا بِقَدْرِ الطَّاقَةِ" } /* p. 469 */
               ]
             },
             /* sal-01-03 — t. 1, p. 469–496 (Shamela 468–495) — 15 segments, 15 masāʾil (v1.72) */
@@ -1031,7 +1033,9 @@ App.data.definirPlan({
                 { id: "sal-01-03-06a", titre: "Sortir en tenant son nez pour aller laver le sang", titre_ar: "فَيَخْرُجُ مُمْسِكَ أَنْفِهِ لِيَغْسِلَ" }, /* p. 478 */
                 { id: "sal-01-03-06b", titre: "Aller au lieu le plus proche où l'on peut laver le sang, et qu'il ne soit pas trop loin", titre_ar: "إنْ لَمْ يُجَاوِزْ أَقْرَبَ مَكَانٍ مُمْكِنٍ قَرُبَ" }, /* p. 479 */
                 { id: "sal-01-03-06c", titre: "Ne pas tourner le dos à la qibla sans excuse", titre_ar: "وَيَسْتَدْبِرْ قِبْلَةً بِلَا عُذْرٍ" }, /* p. 480 */
-                { id: "sal-01-03-06d", titre: "… ni marcher sur une impureté, ni parler, même par oubli", titre_ar: "وَيَطَأْ نَجَسًا وَيَتَكَلَّمْ وَلَوْ سَهْوًا" }, /* p. 481 */
+                { id: "sal-01-03-06d", titre: "Ne pas marcher sur une impureté en allant laver le sang", titre_ar: "وَيَطَأْ نَجَسًا" }, /* p. 481 */
+                { id: "sal-01-03-06e", titre: "Ne pas parler, même par oubli, en allant laver le sang", titre_ar: "وَيَتَكَلَّمْ وَلَوْ سَهْوًا" }, /* p. 482 */
+                { id: "sal-01-03-06f", titre: "Celui qui suit l'imam sort-il de sa direction en allant laver le sang ?", titre_ar: "هَلْ يَخْرُجُ مِنْ حُكْمِ الْإِمَامِ" }, /* p. 483 */
                 { id: "sal-01-03-07", titre: "Reprendre la prière (binā') en groupe ; pour qui prie seul, divergence", titre_ar: "إنْ كَانَ بِجَمَاعَةٍ وَاسْتَخْلَفَ الْإِمَامُ وَفِي …" }, /* p. 484 */
                 { id: "sal-01-03-08", titre: "En reprenant, il ne compte qu'une rakʿa complète", titre_ar: "وَإِذَا بَنَى لَمْ يَعْتَدَّ إلَّا بِرَكْعَةٍ …" }, /* p. 484 */
                 { id: "sal-01-03-09", titre: "Où terminer la prière reprise : sur place, au plus proche, ou en revenant", titre_ar: "وَأَتَمَّ مَكَانَهُ إنْ ظَنَّ فَرَاغَ إمَامِهِ …" }, /* p. 487 */

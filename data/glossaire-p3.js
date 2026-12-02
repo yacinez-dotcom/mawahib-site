@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.19
+/* Données — Glossaire, partie 3 — v1.20
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -36,6 +36,8 @@
           « جِنَازَة » (glossaire-p2.js), « الحَدَث », « الخَبَث », « رُعَاف », « مُحَصَّب », « حَصِير » (glossaire.js), déjà définis, restent dans les fiches seulement.
    v1.19 : 7 termes de l’unité 102 (sal-01-03-05a à -06c) ; « إِبْهَام », « مَارِن », « عُذْر » (glossaire-p2.js), « دِرْهَم », « بِنَاء », « قَطْع »,
           « رُخْصَة » (glossaire.js), déjà définis, restent dans les fiches seulement.
+   v1.20 : 2 termes de l’unité 103 (sal-01-03-06d à -06f) ; « مَأْمُوم » (glossaire.js) reste dans la fiche ; « قَشْب » (lecture
+          « qachb » d’at-Tanbīhāt) reste dans la fiche, glossaire-p2.js ayant « قِشْب ».
 */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
@@ -253,6 +255,9 @@ App.data.ajouterTermes([
   { ar: "تَلَوُّث", translit: "talawwouth", def: "Le fait d'être souillé (ici, le sol ou les tapis de la mosquée par le sang)." },
   { ar: "رَفْضُ الصَّلَاةِ", translit: "rafdou s-salâ", def: "Rejet de la prière par l'intention, qui l'annule selon l'avis répandu." },
   { ar: "مُعَاطَاة", translit: "mouʿâtât", def: "Échange sans paroles, de la main à la main (on donne le prix et on reçoit la marchandise)." },
-  { ar: "اِسْتِدْبَارُ الْقِبْلَةِ", translit: "istidbârou l-qibla", def: "Le fait de tourner le dos à la qibla." }
+  { ar: "اِسْتِدْبَارُ الْقِبْلَةِ", translit: "istidbârou l-qibla", def: "Le fait de tourner le dos à la qibla." },
+  /* Unité 103 — sal-01-03-06d à -06f */
+  { ar: "أَرْوَاثُ الدَّوَابِّ", translit: "arwâthou d-dawâbb", def: "Fiente des bêtes de somme (chevaux, ânes, mulets), fréquente dans les rues." },
+  { ar: "سَهْو", translit: "sahw", def: "Oubli, inadvertance." }
 /* FIN-GLOSSAIRE */
 ]);

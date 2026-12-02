@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 7 — v7.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 7 — v7.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-02 (l'adhān et la iqāma), à partir de sal-01-02-31a (unité 98) — t. 1, p. 454 et suivantes.
@@ -10,6 +10,9 @@
    v7.2 : unité 100 — audit des n° 863 à 873 (lectures n° 871 et 873 rétablies dans 37a et 37b) ; « la iqāma » harmonisé
           dans 35 à 37d ; sal-01-02-38 (Mawāhib, t. 1, p. 468 ; al-Dardīr / al-Dasūqī, t. 1, p. 200) et synthèse du faṣl
           sal-01-02-syn (2026-12-01) ; matn de 38 corrigé (n° 874) ; anomalies n° 874 et 875.
+   v7.3 : audit de l'unité 103 (2026-12-02) — n° 879 corrigé : références de 37a à 38 décalées d'une page (page Shamela prise
+          pour la page imprimée) : 37a « 463–464 », 37b « 465–468 », 37c « 465–467 », 37d « 467–469 », 38 « 469 » ; renvois
+          569/… des alertes de 37a, 37b et 38 rectifiés.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -579,9 +582,9 @@ App.data.ajouterFiches([
       { q: "Mise en situation : un homme prie seul chez lui. À quelle voix dit-il la iqāma ?", choix: ["À voix haute, comme l'adhān", "À voix basse, comme la femme", "Il ne la dit pas", "Il la fait dire par sa femme"], bonne: 1, explication: "« ظَاهِرُ كَلَامِهِمْ أَنَّ الْمَطْلُوبَ فِي إقَامَةِ الْمُنْفَرِدِ أَنْ يَكُونَ سِرًّا » ; al-Dardīr : « وَمِثْلُهَا فِي نَدْبِ السِّرِّيَّةِ لِلرَّجُلِ الْمُنْفَرِدِ »." },
       { q: "Pourquoi la iqāma est-elle demandée à la femme, alors que l'adhān ne l'est pas ?", choix: ["La iqāma prépare celui qui va prier ; l'adhān appelle les autres", "La iqāma est plus courte", "La femme ne prie jamais en groupe", "L'adhān est réservé au vendredi"], bonne: 0, explication: "« وَالْإِقَامَةُ شُرِعَتْ لِإِعْلَامِ النَّفْسِ بِالتَّأَهُّبِ لِلصَّلَاةِ »." }
     ],
-    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "462–463" },
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "463–464" },
     alertes: [
-      "Corrigé (lecture, n° 871) : tanbīh 2, Mawāhib (569/462) imprime « إذَا صَلَّى الصُّبْحَ لِنَفْسِهِ فَإِنَّهُ يُؤْمَرُ بِالْإِقَامَةِ » puis « وَإِنْ صَلَّى الصُّبْحَ لِنَفْسِهِ فَلْيُقِمْ ». Al-Ḥaṭṭāb dit que ce texte d'al-Majmūʿa est rapporté par Ibn ʿArafa ; or Ibn ʿArafa (16968, p. 147) porte « وروى يحيى ابن القاسم: إن صلى صبي أقام », et al-Kharashī (91/236) « وَإِذَا صَلَّى الصَّبِيُّ لِنَفْسِهِ فَلْيُقِمْ » ; al-Dardīr (21604/199), Minaḥ (21614/195) et al-Zurqānī (14297, p. 291) étendent la iqāma au garçon. La fiche lit « الصَّبِيُّ » (le garçon).",
+      "Corrigé (lecture, n° 871) : tanbīh 2, Mawāhib (569/463) imprime « إذَا صَلَّى الصُّبْحَ لِنَفْسِهِ فَإِنَّهُ يُؤْمَرُ بِالْإِقَامَةِ » puis « وَإِنْ صَلَّى الصُّبْحَ لِنَفْسِهِ فَلْيُقِمْ ». Al-Ḥaṭṭāb dit que ce texte d'al-Majmūʿa est rapporté par Ibn ʿArafa ; or Ibn ʿArafa (16968, p. 147) porte « وروى يحيى ابن القاسم: إن صلى صبي أقام », et al-Kharashī (91/236) « وَإِذَا صَلَّى الصَّبِيُّ لِنَفْسِهِ فَلْيُقِمْ » ; al-Dardīr (21604/199), Minaḥ (21614/195) et al-Zurqānī (14297, p. 291) étendent la iqāma au garçon. La fiche lit « الصَّبِيُّ » (le garçon).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 200 (Shamela 21604, page 199) ; témoins : al-Kharashī (91/235–236), Minaḥ (21614/195)."
     ],
     verification: "verifie"
@@ -641,10 +644,10 @@ App.data.ajouterFiches([
       { q: "Mise en situation : après la iqāma, avant la takbīr, un fidèle boit une gorgée d'eau. Est-ce permis ?", choix: ["Oui : « لَا بَأْسَ »", "Non, cela annule la iqāma", "Seulement s'il est l'imam", "Seulement le vendredi"], bonne: 0, explication: "« وَلَا بَأْسَ أَنْ يَشْرَبَ الْمَاءَ بَعْدَ الْإِقَامَةِ وَقَبْلَ التَّكْبِيرِ »." },
       { q: "Selon Ibn Nājī, quelle conduite montre le savoir de l'imam ?", choix: ["Allonger la takbīr d'entrée", "Dire lui-même la iqāma", "Commencer avant la fin de la iqāma", "N'entrer dans le miḥrāb qu'après la iqāma"], bonne: 3, explication: "« وَالثَّالِثَةُ: دُخُولُ الْمِحْرَابِ بَعْدَ الْإِقَامَةِ »." }
     ],
-    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "464–468" },
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "465–468" },
     alertes: [
-      "Coquille (n° 872, précisé) : al-Ḥaṭṭāb cite aṭ-Ṭirāz « وَأَحْرَمَ مِنْ غَيْرِ كَبِيرِ شُغْلٍ » (569/463), puis le reprend « مِنْ غَيْرِ تَكْبِيرِ شُغْلٍ » (569/464) ; la seconde forme est une coquille de la première.",
-      "Corrigé (lecture, n° 873) : tanbīh 23, Mawāhib (569/467) imprime « مَا إذَا رَعَفَ الْمُقِيمُ فِي الصَّلَاةِ ». Le passage auquel il renvoie (569/426, sur « بِلَا فَصْلٍ ») porte « أَشْهَبُ إنْ رَعَفَ مُقِيمٌ » et, d'après Ibn Nājī, « فِي الْإِقَامَةِ » : il s'agit du muqīm pendant la iqāma, non pendant la prière. La fiche suit ce passage.",
+      "Coquille (n° 872, précisé) : al-Ḥaṭṭāb cite aṭ-Ṭirāz « وَأَحْرَمَ مِنْ غَيْرِ كَبِيرِ شُغْلٍ » (569/464), puis le reprend « مِنْ غَيْرِ تَكْبِيرِ شُغْلٍ » (569/464) ; la seconde forme est une coquille de la première.",
+      "Corrigé (lecture, n° 873) : tanbīh 23, Mawāhib (569/468) imprime « مَا إذَا رَعَفَ الْمُقِيمُ فِي الصَّلَاةِ ». Le passage auquel il renvoie (569/426, sur « بِلَا فَصْلٍ ») porte « أَشْهَبُ إنْ رَعَفَ مُقِيمٌ » et, d'après Ibn Nājī, « فِي الْإِقَامَةِ » : il s'agit du muqīm pendant la iqāma, non pendant la prière. La fiche suit ce passage.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 200 (Shamela 21604, page 199) ; témoin : Minaḥ (21614/195)."
     ],
     verification: "verifie"
@@ -701,7 +704,7 @@ App.data.ajouterFiches([
       { q: "Mise en situation : le muezzin, malade, dit la iqāma assis. Que vaut-elle ?", choix: ["Elle est nulle", "Elle vaut seulement pour lui", "Il faut que l'imam la refasse", "Elle vaut, même si la station debout est demandée au départ"], bonne: 3, explication: "« وَالظَّاهِرُ أَنَّ ذَلِكَ مَطْلُوبٌ ابْتِدَاءً فَإِنْ أَقَامَ جَالِسًا أَجْزَأَهُ »." },
       { q: "Selon al-Dasūqī, quel avis est retenu sur la pureté de celui qui dit la iqāma ?", choix: ["Elle est une condition (Ibn ʿArafa)", "Elle est sans importance", "Elle est recommandée, comme le rapporte al-Ḥaṭṭāb", "Elle n'est demandée que le vendredi"], bonne: 2, explication: "« وَالْمُعْتَمَدُ مَا ذَكَرَهُ ح كَمَا فِي عبق »." }
     ],
-    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "464–466" },
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "465–467" },
     alertes: [
       "Croisement : Ḥāshiyat al-Dasūqī, t. 1, p. 199–200 (Shamela 21604, pages 198–199) ; témoin : Minaḥ (21614/195)."
     ],
@@ -758,7 +761,7 @@ App.data.ajouterFiches([
       { q: "Mise en situation : vous entrez dans la mosquée et rejoignez l'imam par la takbīr pendant son dernier assis. Dites-vous la iqāma ?", choix: ["Oui, avant de le rejoindre", "Oui, après son salut", "Non : vous êtes dans sa prière", "Oui, à voix haute"], bonne: 2, explication: "« وَمَنْ دَخَلَ بِتَكْبِيرَةٍ فِي آخِرِ جُلُوسِ الْإِمَامِ فَلَا يُقِيمُ »." },
       { q: "Selon al-Ḥaṭṭāb, à partir de quand est-il interdit de sortir de la mosquée ?", choix: ["Dès l'entrée du temps", "Une fois la iqāma dite", "Dès le début de l'adhān", "Jamais"], bonne: 1, explication: "« إنَّمَا يَحْرُمُ الْخُرُوجُ بِالْإِقَامَةِ وَأَمَّا قَبْلَهَا فَيَجُوزُ »." }
     ],
-    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "466–468" },
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "467–469" },
     alertes: [
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 199 (Shamela 21604, page 198)."
     ],
@@ -813,9 +816,9 @@ App.data.ajouterFiches([
       { q: "Selon Mālik (al-Majmūʿa), quand les gens doivent-ils être debout ?", choix: ["Avant l'adhān", "Au début de la iqāma", "Après la takbīr de l'imam", "Quand les rangs sont droits et la iqāma finie"], bonne: 3, explication: "« وَلْيَقُومُوا بِقَدْرِ مَا اسْتَوَتْ الصُّفُوفُ وَفَرَغَتْ الْإِقَامَةُ »." },
       { q: "Que dit al-Ḥaṭṭāb, d'après al-Zāhī, à celui qui se lève pour la prière ?", choix: ["Il dit « Allâhou akbar »", "Il dit « soubhâna rabbiya l-ʿazîmi wa bi-hamdih »", "Il garde le silence", "Il répète la iqāma"], bonne: 1, explication: "« فَحَقٌّ عَلَى كُلِّ قَائِمٍ لِلصَّلَاةِ أَنْ يَقُولَ سُبْحَانَ رَبِّيَ الْعَظِيمِ وَبِحَمْدِهِ »." }
     ],
-    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "468" },
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "469" },
     alertes: [
-      "Corrigé (campagne de correction) : matn (n° 874). Mawāhib (569/467), al-Dardīr (21604/199) et al-Kharashī (91/236) vocalisent « وَلْيُقِمْ » (de أَقَامَ, « qu'il fasse la iqāma ») ; Ibn Ghāzī (14605/56) et la ligne du matn de Minaḥ (21614/195) « وَلْيُقَمْ » ; le Mukhtaṣar seul (11355, p. 29) n'est pas vocalisé. Minaḥ précise dans son commentaire : « (وَلْيَقُمْ) بِفَتْحٍ فَضَمٍّ مِنْ الْقِيَامِ », et tous les commentaires l'expliquent par le fait de se lever (al-Ḥaṭṭāb « قِيَامِ الْمُصَلِّي », al-Dardīr « يَشْرَعُ فِي الْقِيَامِ »). Matn et titre arabe : « وَلْيَقُمْ ».",
+      "Corrigé (campagne de correction) : matn (n° 874). Mawāhib (569/468), al-Dardīr (21604/199) et al-Kharashī (91/236) vocalisent « وَلْيُقِمْ » (de أَقَامَ, « qu'il fasse la iqāma ») ; Ibn Ghāzī (14605/56) et la ligne du matn de Minaḥ (21614/195) « وَلْيُقَمْ » ; le Mukhtaṣar seul (11355, p. 29) n'est pas vocalisé. Minaḥ précise dans son commentaire : « (وَلْيَقُمْ) بِفَتْحٍ فَضَمٍّ مِنْ الْقِيَامِ », et tous les commentaires l'expliquent par le fait de se lever (al-Ḥaṭṭāb « قِيَامِ الْمُصَلِّي », al-Dardīr « يَشْرَعُ فِي الْقِيَامِ »). Matn et titre arabe : « وَلْيَقُمْ ».",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 200 (Shamela 21604, page 199) ; témoins : Minaḥ (21614/195), al-Kharashī (91/236), al-Zurqānī (14297, p. 291)."
     ],
     verification: "verifie"
