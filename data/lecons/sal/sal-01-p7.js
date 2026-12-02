@@ -1,12 +1,15 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 7 — v7.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 7 — v7.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : suite du faṣl sal-01-02 (l'adhān et l'iqāma), à partir de sal-01-02-31a (unité 98) — t. 1, p. 454 et suivantes.
+   Cette partie : suite du faṣl sal-01-02 (l'adhān et la iqāma), à partir de sal-01-02-31a (unité 98) — t. 1, p. 454 et suivantes.
    v7.0 : unité 98 — audit des n° 856 à 862 ; sal-01-02-31a à -34 (Mawāhib, t. 1, p. 454–461 ; al-Dardīr / al-Dasūqī, t. 1,
           p. 198–199) (2026-11-29) ; nouvelle partie : sal-01-p6.js (≈ 182 Ko) est pleine ; segment 31 découpé en 31a, 31b et
           31c, segment 32 en 32a et 32b ; matn de 34 corrigé (n° 863) ; anomalies n° 863 à 867.
    v7.1 : unité 99 — sal-01-02-35 à -37d (Mawāhib, t. 1, p. 461–468 ; al-Dardīr / al-Dasūqī, t. 1, p. 199–200)
           (2026-12-01) ; segment 37 découpé en 37a, 37b, 37c et 37d ; matn de 35 corrigé (n° 868) ; anomalies n° 868 à 873.
+   v7.2 : unité 100 — audit des n° 863 à 873 (lectures n° 871 et 873 rétablies dans 37a et 37b) ; « la iqāma » harmonisé
+          dans 35 à 37d ; sal-01-02-38 (Mawāhib, t. 1, p. 468 ; al-Dardīr / al-Dasūqī, t. 1, p. 200) et synthèse du faṣl
+          sal-01-02-syn (2026-12-01) ; matn de 38 corrigé (n° 874) ; anomalies n° 874 et 875.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -402,11 +405,11 @@ App.data.ajouterFiches([
   {
     id: "sal-01-02-35",
     kitab: "sal", bab: "01", fasl: "02", ordre: 35,
-    titre: "L'iqāma : sunna, formules dites une fois, sauf le takbīr",
+    titre: "La iqāma : sunna, formules dites une fois, sauf le takbīr",
     titre_ar: "وَتُسَنُّ إقَامَةٌ مُفْرَدَةٌ وَثُنِّيَ تَكْبِيرُهَا لِفَرْضٍ …",
-    objectif: "Savoir quel est le statut de l'iqāma, comment se disent ses formules et pour quelles prières on la dit.",
+    objectif: "Savoir quel est le statut de la iqāma, comment se disent ses formules et pour quelles prières on la dit.",
     matn: "وَتُسَنُّ إقَامَةٌ مُفْرَدَةٌ وَثُنِّيَ تَكْبِيرُهَا لِفَرْضٍ وَإِنْ قَضَاءً",
-    regle_pratique: "Avant toute prière obligatoire, même rattrapée, l'iqāma est une sunna : chacune de ses formules se dit une fois, même « qad qâmati s-salâ », sauf le takbīr du début et de la fin, dit deux fois ; on la laisse si elle ferait sortir la prière de son temps.",
+    regle_pratique: "Avant toute prière obligatoire, même rattrapée, la iqāma est une sunna : chacune de ses formules se dit une fois, même « qad qâmati s-salâ », sauf le takbīr du début et de la fin, dit deux fois ; on la laisse si elle ferait sortir la prière de son temps.",
     qualification: {
       hukm: "sunna",
       nature: "autre",
@@ -416,47 +419,47 @@ App.data.ajouterFiches([
     aqwal: [
       { auteur: "Khalīl ; al-Ḥaṭṭāb (« وَهَذَا هُوَ الْمَشْهُورُ »)", avis: "Les formules sont dites une fois, sauf le takbīr du début et de la fin.", statut: "mashhur" },
       { auteur: "Les Égyptiens d'après Mālik", avis: "On double « qad qâmati s-salâ ».", statut: "qawl" },
-      { auteur: "Avis répandu (al-Ḥaṭṭāb)", avis: "Doublée par erreur, l'iqāma ne vaut pas.", statut: "mashhur" },
+      { auteur: "Avis répandu (al-Ḥaṭṭāb)", avis: "Doublée par erreur, la iqāma ne vaut pas.", statut: "mashhur" },
       { auteur: "Certains compagnons (rapportés par al-Māzirī, Ibn ʿArafa et Ibn Nājī)", avis: "Doublée par erreur, elle vaut.", statut: "qawl" },
       { auteur: "Ibn Ḥabīb (al-Wāḍiḥa, rapporté par aṭ-Ṭirāz)", avis: "Pour celui qui prie seul : « إنْ أَقَامَ فَحَسَنٌ ».", statut: "qawl" },
-      { auteur: "Ibn Bashīr", avis: "L'iqāma vaut pour toute prière obligatoire, à l'heure ou rattrapée ; elle est plus forte en groupe que pour qui prie seul, et pour les hommes que pour les femmes.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr", avis: "La iqāma vaut pour toute prière obligatoire, à l'heure ou rattrapée ; elle est plus forte en groupe que pour qui prie seul, et pour les hommes que pour les femmes.", statut: "non_precise" },
       { auteur: "Ash-Shabībī (sur la Risāla), cité par al-Ḥaṭṭāb", avis: "Les formules se disent avec leurs voyelles finales ; « وَقِيلَ: مَبْنِيَّةً ».", statut: "non_precise" }
     ],
     muatamad: "Confirmé : al-Dardīr, « لِلصَّلَاةِ عَيْنًا عَلَى كُلِّ ذَكَرٍ بَالِغٍ يُصَلِّي فَذًّا أَوْ مَعَ نِسَاءٍ فَقَطْ وَكِفَايَةً لِجَمَاعَةِ ذُكُورٍ بَالِغِينَ » ; les formules, « وَلَوْ قَدْ قَامَتْ الصَّلَاةُ وَبَطَلَتْ إنْ شَفَعَهَا أَوْ جُلَّهَا وَلَوْ غَلَطًا » ; le temps, « وَإِلَّا وَجَبَ تَرْكُهَا كَالسُّورَةِ ».",
-    tarjih_hattab: "L'iqāma est plus forte que l'adhān parce qu'elle s'adresse à tous et que son omission délibérée est discutée : « وَلَا إشْكَالَ أَنَّهَا مِنْ هَذِهِ الْحَيْثِيَّةِ أَوْكَدُ » ; mais l'adhān, signe de l'islam, l'emporte de ce point de vue : « فَهُوَ أَوْكَدُ ».",
+    tarjih_hattab: "La iqāma est plus forte que l'adhān parce qu'elle s'adresse à tous et que son omission délibérée est discutée : « وَلَا إشْكَالَ أَنَّهَا مِنْ هَذِهِ الْحَيْثِيَّةِ أَوْكَدُ » ; mais l'adhān, signe de l'islam, l'emporte de ce point de vue : « فَهُوَ أَوْكَدُ ».",
     tanbihat: [
       "Al-Māzirī : « وَالْإِقَامَةُ آكَدُ مِنْ الْأَذَانِ؛ لِأَنَّهَا أُهْبَةٌ لِلصَّلَاةِ » : la أُهْبَة (ouhba), la préparation ; elle s'adresse à celui qui prie seul comme au groupe.",
       "Ibn ʿAbd as-Salām : on ne rapporte pas de divergence dans l'école sur la sunna, bien qu'on parle de demander pardon pour qui la laisse, et de refaire dans le temps pour elle et pour l'adhān.",
       "La règle exposée ici est celle de l'homme ; celle de la femme vient plus loin (fiche 37a).",
-      "Ashhab (an-Nawādir) : ceux qui rattrapent le ẓuhr à la limite de son temps disent seulement l'iqāma ; et s'ils craignent de perdre le temps même par elle, « فَصَلَاتُهُمْ إيَّاهَا فِي الْوَقْتِ بِغَيْرِ إقَامَةٍ أَحَبُّ إلَيَّ مِنْ فَوْتِهَا »."
+      "Ashhab (an-Nawādir) : ceux qui rattrapent le ẓuhr à la limite de son temps disent seulement la iqāma ; et s'ils craignent de perdre le temps même par elle, « فَصَلَاتُهُمْ إيَّاهَا فِي الْوَقْتِ بِغَيْرِ إقَامَةٍ أَحَبُّ إلَيَّ مِنْ فَوْتِهَا »."
     ],
     divergences: [
-      "Concordance — l'iqāma doublée par erreur. Al-Ḥaṭṭāb : « فَالْمَشْهُورُ أَنَّهَا لَا تُجْزِئُ ». Al-Dardīr : « وَبَطَلَتْ إنْ شَفَعَهَا أَوْ جُلَّهَا وَلَوْ غَلَطًا » ; al-Dasūqī : « لَا إنْ رَأَى الْمُقِيمُ شَفْعَهَا مَذْهَبًا فَإِنَّهُ لَا يَضُرُّ ».",
+      "Concordance — la iqāma doublée par erreur. Al-Ḥaṭṭāb : « فَالْمَشْهُورُ أَنَّهَا لَا تُجْزِئُ ». Al-Dardīr : « وَبَطَلَتْ إنْ شَفَعَهَا أَوْ جُلَّهَا وَلَوْ غَلَطًا » ; al-Dasūqī : « لَا إنْ رَأَى الْمُقِيمُ شَفْعَهَا مَذْهَبًا فَإِنَّهُ لَا يَضُرُّ ».",
       "Concordance — « qad qâmati s-salâ » dite une fois. Al-Ḥaṭṭāb : l'avis répandu, contre la riwāya des Égyptiens. Al-Dasūqī : « أَيْ عَلَى الْمَشْهُورِ خِلَافًا لِرِوَايَةِ الْمِصْرِيِّينَ عَنْ مَالِكٍ ».",
-      "Complément — sunna individuelle ou collective. Al-Dardīr : « عَيْنًا » pour l'homme pubère qui prie seul ou ne dirige que des femmes, « وَكِفَايَةً » pour un groupe d'hommes ; pour la prière surérogatoire, « فَلَا تُسَنُّ لَهُ بَلْ تُكْرَهُ ». Al-Ḥaṭṭāb rapporte la divergence sur l'iqāma de celui qui prie seul (fiche 37d).",
+      "Complément — sunna individuelle ou collective. Al-Dardīr : « عَيْنًا » pour l'homme pubère qui prie seul ou ne dirige que des femmes, « وَكِفَايَةً » pour un groupe d'hommes ; pour la prière surérogatoire, « فَلَا تُسَنُّ لَهُ بَلْ تُكْرَهُ ». Al-Ḥaṭṭāb rapporte la divergence sur la iqāma de celui qui prie seul (fiche 37d).",
       "Complément — plusieurs prières rattrapées. Al-Dardīr : « وَتَتَعَدَّدُ بِتَعَدُّدِهِ ».",
       "Concordance — la crainte de perdre le temps. Al-Ḥaṭṭāb : « مَا لَمْ يَخَفْ فَوَاتَ الْوَقْتِ بِالْإِقَامَةِ ». Al-Dardīr : « وَإِلَّا وَجَبَ تَرْكُهَا كَالسُّورَةِ » ; al-Dasūqī : le temps, « سَوَاءً كَانَ ضَرُورِيًّا أَوْ اخْتِيَارِيًّا »."
     ],
-    exemple: "Un homme prie seul chez lui le ʿaṣr. Il dit l'iqāma : « Allâhou akbar, Allâhou akbar », puis chaque formule une seule fois, « qad qâmati s-salâ » comprise, et le takbīr final deux fois. Quand il rattrape le ṣubḥ manqué, il dit aussi l'iqāma. Si le temps de la prière est sur le point de finir, il prie sans elle.",
+    exemple: "Un homme prie seul chez lui le ʿaṣr. Il dit la iqāma : « Allâhou akbar, Allâhou akbar », puis chaque formule une seule fois, « qad qâmati s-salâ » comprise, et le takbīr final deux fois. Quand il rattrape le ṣubḥ manqué, il dit aussi la iqāma. Si le temps de la prière est sur le point de finir, il prie sans elle.",
     erreurs_frequentes: [
-      "Doubler toutes les formules de l'iqāma comme celles de l'adhān.",
-      "Croire qu'on ne dit pas l'iqāma pour une prière rattrapée.",
-      "Dire l'iqāma pour une prière surérogatoire (al-Dardīr : déconseillé).",
-      "Dire l'iqāma au risque de faire sortir la prière de son temps."
+      "Doubler toutes les formules de la iqāma comme celles de l'adhān.",
+      "Croire qu'on ne dit pas la iqāma pour une prière rattrapée.",
+      "Dire la iqāma pour une prière surérogatoire (al-Dardīr : déconseillé).",
+      "Dire la iqāma au risque de faire sortir la prière de son temps."
     ],
     termes: [
       { ar: "إِقَامَة", translit: "iqâma", def: "Le second appel, dit juste avant la prière obligatoire." },
-      { ar: "مُفْرَدَة", translit: "moufrada", def: "Dite une seule fois : se dit des formules de l'iqāma, sauf le takbīr." },
-      { ar: "تَثْنِيَة", translit: "tathniya", def: "Le fait de dire une formule deux fois ; dans l'iqāma, le takbīr du début et de la fin." },
-      { ar: "أُهْبَة", translit: "ouhba", def: "Préparation : l'iqāma prépare celui qui va prier (al-Māzirī)." },
-      { ar: "سُنَّةُ الْكِفَايَةِ", translit: "sounnatou l-kifâya", def: "Sunna collective : faite par l'un, elle vaut pour tout le groupe ; ainsi l'iqāma pour un groupe d'hommes (al-Dardīr)." },
+      { ar: "مُفْرَدَة", translit: "moufrada", def: "Dite une seule fois : se dit des formules de la iqāma, sauf le takbīr." },
+      { ar: "تَثْنِيَة", translit: "tathniya", def: "Le fait de dire une formule deux fois ; dans la iqāma, le takbīr du début et de la fin." },
+      { ar: "أُهْبَة", translit: "ouhba", def: "Préparation : la iqāma prépare celui qui va prier (al-Māzirī)." },
+      { ar: "سُنَّةُ الْكِفَايَةِ", translit: "sounnatou l-kifâya", def: "Sunna collective : faite par l'un, elle vaut pour tout le groupe ; ainsi la iqāma pour un groupe d'hommes (al-Dardīr)." },
       { ar: "قَضَاء", translit: "qadâ'", def: "Rattrapage d'un acte après son temps." }
     ],
     quiz: [
-      { q: "Combien de fois dit-on « qad qâmati s-salâ » dans l'iqāma, selon l'avis répandu ?", choix: ["Deux fois", "Trois fois", "Une fois", "On ne la dit pas"], bonne: 2, explication: "« حَتَّى قَوْلِهِ قَدْ قَامَتْ الصَّلَاةُ » … « وَهَذَا هُوَ الْمَشْهُورُ »." },
-      { q: "Quelle formule de l'iqāma dit-on deux fois ?", choix: ["Le takbīr du début et de la fin", "L'attestation de foi", "« Venez à la prière »", "Aucune"], bonne: 0, explication: "« إلَّا التَّكْبِيرَ فِي أَوَّلِهَا وَآخِرِهَا فَإِنَّهُ مُثَنَّى »." },
-      { q: "Mise en situation : vous rattrapez seul le ṣubḥ manqué ce matin. Faut-il dire l'iqāma ?", choix: ["Non, jamais pour un rattrapage", "Seulement en groupe", "Seulement le vendredi", "Oui : elle vaut pour toute prière obligatoire, même rattrapée"], bonne: 3, explication: "« يَعْنِي بِهِ أَنَّ الْإِقَامَةَ سُنَّةٌ لِكُلِّ فَرْضٍ أَدَاءً كَانَ أَوْ قَضَاءً »." },
-      { q: "Que fait-on si dire l'iqāma ferait sortir la prière de son temps ?", choix: ["On la dit quand même", "On prie sans elle", "On la dit après la prière", "On remet la prière au lendemain"], bonne: 1, explication: "Aṭ-Ṭirāz : « فَإِنَّ مُرَاعَاةَ الْوَقْتِ فَرْضٌ وَالْإِقَامَةَ فَضْلٌ »." }
+      { q: "Combien de fois dit-on « qad qâmati s-salâ » dans la iqāma, selon l'avis répandu ?", choix: ["Deux fois", "Trois fois", "Une fois", "On ne la dit pas"], bonne: 2, explication: "« حَتَّى قَوْلِهِ قَدْ قَامَتْ الصَّلَاةُ » … « وَهَذَا هُوَ الْمَشْهُورُ »." },
+      { q: "Quelle formule de la iqāma dit-on deux fois ?", choix: ["Le takbīr du début et de la fin", "L'attestation de foi", "« Venez à la prière »", "Aucune"], bonne: 0, explication: "« إلَّا التَّكْبِيرَ فِي أَوَّلِهَا وَآخِرِهَا فَإِنَّهُ مُثَنَّى »." },
+      { q: "Mise en situation : vous rattrapez seul le ṣubḥ manqué ce matin. Faut-il dire la iqāma ?", choix: ["Non, jamais pour un rattrapage", "Seulement en groupe", "Seulement le vendredi", "Oui : elle vaut pour toute prière obligatoire, même rattrapée"], bonne: 3, explication: "« يَعْنِي بِهِ أَنَّ الْإِقَامَةَ سُنَّةٌ لِكُلِّ فَرْضٍ أَدَاءً كَانَ أَوْ قَضَاءً »." },
+      { q: "Que fait-on si dire la iqāma ferait sortir la prière de son temps ?", choix: ["On la dit quand même", "On prie sans elle", "On la dit après la prière", "On remet la prière au lendemain"], bonne: 1, explication: "Aṭ-Ṭirāz : « فَإِنَّ مُرَاعَاةَ الْوَقْتِ فَرْضٌ وَالْإِقَامَةَ فَضْلٌ »." }
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "461" },
     alertes: [
@@ -481,7 +484,7 @@ App.data.ajouterFiches([
     },
     explication: "La Mudawwana : « مَنْ صَلَّى بِغَيْرِ إقَامَةٍ عَامِدًا أَجْزَأَهُ وَلْيَسْتَغْفِرْ اللَّهَ الْعَامِدُ ». Par « وَلَوْ », Khalīl signale l'avis contraire à l'avis répandu.\n\nCet avis contraire est celui d'Ibn Kināna, d'Ibn al-Mājishūn, d'Ibn Ziyād et d'Ibn Nāfiʿ, selon Ibn Yūnus : « مَنْ تَرَكَ الْإِقَامَةَ فَلْيُعِدْ صَلَاتَهُ ». Les raisons des deux avis : pour Mālik, « أَنَّهَا سُنَّةٌ مُنْفَصِلَةٌ لَا تَفْسُدُ بِفَسَادِهَا الصَّلَاةُ » ; pour l'autre, la laisser exprès est un عَبَث (ʿabath), un jeu avec la prière.\n\nOù refaire, selon l'avis contraire ? Al-Ḥaṭṭāb dégage deux voies : à jamais (Ibn Yūnus, al-Lakhmī, Ibn Bashīr, Ibn Hārūn) ; dans le temps seulement (aṭ-Ṭirāz, al-Qarāfī, Ibn Rāshid). Pour celui qui l'a oubliée, « أَنَّهُ لَا خِلَافَ فِي عَدَمِ الْإِعَادَةِ ».\n\nPourquoi l'اِسْتِغْفَار (istighfâr), demander pardon, pour une sunna laissée, qui n'est pas une faute ? Al-Qarāfī répond que Dieu peut priver le serviteur de la proximité que donnent les actes d'adoration, en punition de ses fautes ; en demandant pardon, il s'en garde.",
     aqwal: [
-      { auteur: "Mālik (Mudawwana) ; Ibn Bashīr (« الْمَشْهُورُ »)", avis: "La prière est valide, même si l'iqāma est laissée exprès ; celui qui l'a laissée exprès demande pardon.", statut: "mashhur" },
+      { auteur: "Mālik (Mudawwana) ; Ibn Bashīr (« الْمَشْهُورُ »)", avis: "La prière est valide, même si la iqāma est laissée exprès ; celui qui l'a laissée exprès demande pardon.", statut: "mashhur" },
       { auteur: "Ibn Kināna, Ibn al-Mājishūn, Ibn Ziyād et Ibn Nāfiʿ (selon Ibn Yūnus) ; Ibn Kināna seul selon al-Lakhmī et an-Nawādir", avis: "Celui qui la laisse exprès refait sa prière ; Ibn Bashīr dit cet avis isolé (« وَالشَّاذُّ: أَنَّهَا تَبْطُلُ »).", statut: "shadh" },
       { auteur: "Aṭ-Ṭirāz, al-Qarāfī, Ibn Rāshid (rapport d'Ibn Saḥnūn d'après Ibn Kināna)", avis: "Selon cet avis contraire, la reprise se fait dans le temps.", statut: "qawl" },
       { auteur: "Ash-Shabībī (sur la Risāla)", avis: "Pas de reprise selon l'avis répandu ; on dit aussi : dans le temps, ou à jamais.", statut: "non_precise" }
@@ -489,8 +492,8 @@ App.data.ajouterFiches([
     muatamad: "Confirmé : al-Dardīr, « وَلَا إعَادَةَ فِي وَقْتٍ وَلَا غَيْرِهِ فَإِنْ سَجَدَ لَهَا قَبْلَ السَّلَامِ بَطَلَتْ » ; al-Dasūqī : « أَيْ خِلَافًا لِابْنِ كِنَانَةَ الْقَائِلِ بِبُطْلَانِهَا إذَا تُرِكَتْ عَمْدًا لِاسْتِخْفَافِهِ بِالسُّنَّةِ ».",
     tarjih_hattab: "Celui qui laisse l'adhān exprès n'a rien à refaire : « وَهُوَ كَذَلِكَ », malgré l'avis isolé rapporté par Ibn ʿAbd as-Salām ; les riwāyas d'aṭ-Ṭabarī et d'Ashhab qui font refaire sont « خِلَافُ الْمَعْرُوفِ مِنْ الْمَذْهَبِ ».",
     tanbihat: [
-      "Celui qui oublie l'iqāma ne fait pas de prosternation d'oubli. S'il se prosterne après le salut, aṭ-Ṭirāz : « فَصَلَاتُهُ تَامَّةٌ وَسُجُودُهُ لَغْوٌ » ; avant le salut, al-Ṭulayṭilī le fait refaire. Al-Ḥaṭṭāb relève qu'adh-Dhakhīra a abrégé ce passage au point de le rendre trompeur.",
-      "Celui qui se rappelle pendant la prière qu'il a laissé l'iqāma n'interrompt pas, même s'il l'a laissée exprès. Mālik (al-Majmūʿa, par an-Nawādir) : s'il dit l'iqāma après être entré en prière, puis prie, « فَقَدْ أَسَاءَ وَلْيَسْتَغْفِرْ اللَّهَ » ; aṭ-Ṭirāz l'entend de celui qui refait ensuite la takbīr d'entrée ; s'il continuait sur sa première entrée, il referait la prière.",
+      "Celui qui oublie la iqāma ne fait pas de prosternation d'oubli. S'il se prosterne après le salut, aṭ-Ṭirāz : « فَصَلَاتُهُ تَامَّةٌ وَسُجُودُهُ لَغْوٌ » ; avant le salut, al-Ṭulayṭilī le fait refaire. Al-Ḥaṭṭāb relève qu'adh-Dhakhīra a abrégé ce passage au point de le rendre trompeur.",
+      "Celui qui se rappelle pendant la prière qu'il a laissé la iqāma n'interrompt pas, même s'il l'a laissée exprès. Mālik (al-Majmūʿa, par an-Nawādir) : s'il dit la iqāma après être entré en prière, puis prie, « فَقَدْ أَسَاءَ وَلْيَسْتَغْفِرْ اللَّهَ » ; aṭ-Ṭirāz l'entend de celui qui refait ensuite la takbīr d'entrée ; s'il continuait sur sa première entrée, il referait la prière.",
       "Le pardon pour une sunna laissée : al-Wānnūghī juge faible la réponse d'al-Qarāfī ; al-Mashadhdhālī répond : « لَيْسَ هُوَ بِضَعِيفٍ ». Ibn Nājī y ajoute la négligence de la sunna, avec le mot de Khuwayz Mandād : « إنَّ تَرْكَ السُّنَنِ فِسْقٌ »."
     ],
     divergences: [
@@ -498,22 +501,22 @@ App.data.ajouterFiches([
       "Concordance — la prosternation avant le salut. Al-Ḥaṭṭāb (Ibn Nājī, d'après al-Ṭulayṭilī) : « وَمَنْ سَجَدَ لِتَرْكِ الْإِقَامَةِ قَبْلَ السَّلَامِ بَطَلَتْ صَلَاتُهُ ». Al-Dardīr : « فَإِنْ سَجَدَ لَهَا قَبْلَ السَّلَامِ بَطَلَتْ ».",
       "Complément — pourquoi « وَلَوْ » ici et non pour l'adhān. Al-Kharashī : « وَلَمَّا قَوِيَ الْقَوْلُ بِبُطْلَانِ صَلَاةِ تَارِكِ الْإِقَامَةِ اعْتَنَى الْمُؤَلِّفُ بِرَدِّهِ بِلَوْ »."
     ],
-    exemple: "Pressé, un homme commence le ẓuhr seul sans dire l'iqāma. Il s'en rend compte pendant la prière : il continue. Sa prière est valide ; comme il l'a laissée exprès, il demande pardon à Dieu. Il ne fait pas de prosternation d'oubli pour cela.",
+    exemple: "Pressé, un homme commence le ẓuhr seul sans dire la iqāma. Il s'en rend compte pendant la prière : il continue. Sa prière est valide ; comme il l'a laissée exprès, il demande pardon à Dieu. Il ne fait pas de prosternation d'oubli pour cela.",
     erreurs_frequentes: [
       "Croire qu'une prière sans iqāma est nulle.",
-      "Interrompre la prière pour dire l'iqāma oubliée.",
-      "Faire une prosternation d'oubli avant le salut pour l'iqāma oubliée : cela annule la prière."
+      "Interrompre la prière pour dire la iqāma oubliée.",
+      "Faire une prosternation d'oubli avant le salut pour la iqāma oubliée : cela annule la prière."
     ],
     termes: [
-      { ar: "اِسْتِغْفَار", translit: "istighfâr", def: "Demander pardon à Dieu ; ici, pour l'iqāma laissée exprès." },
+      { ar: "اِسْتِغْفَار", translit: "istighfâr", def: "Demander pardon à Dieu ; ici, pour la iqāma laissée exprès." },
       { ar: "عَبَث", translit: "ʿabath", def: "Jeu, légèreté : laisser exprès une sunna de la prière est, pour un avis, un jeu avec la prière." },
       { ar: "عَامِد", translit: "ʿâmid", def: "Celui qui agit exprès, en connaissance de cause." }
     ],
     quiz: [
       { q: "Celui qui prie sans iqāma, l'ayant laissée exprès, doit-il refaire sa prière, selon l'avis répandu ?", choix: ["Oui, à jamais", "Oui, dans le temps", "Oui, s'il priait seul", "Non ; il demande pardon à Dieu"], bonne: 3, explication: "« مَنْ صَلَّى بِغَيْرِ إقَامَةٍ عَامِدًا أَجْزَأَهُ وَلْيَسْتَغْفِرْ اللَّهَ الْعَامِدُ »." },
-      { q: "Qui dit qu'il faut refaire la prière quand l'iqāma est laissée exprès ?", choix: ["Mālik dans la Mudawwana", "Ibn Kināna, et d'autres selon Ibn Yūnus", "Al-Dardīr", "Ibn Bashīr"], bonne: 1, explication: "« مَنْ تَرَكَ الْإِقَامَةَ فَلْيُعِدْ صَلَاتَهُ » ; Ibn Bashīr : « وَالشَّاذُّ: أَنَّهَا تَبْطُلُ »." },
-      { q: "Mise en situation : pendant la prière, vous vous rappelez avoir oublié l'iqāma. Que faites-vous ?", choix: ["Vous interrompez et dites l'iqāma", "Vous dites l'iqāma sans interrompre", "Vous continuez votre prière", "Vous faites une prosternation d'oubli avant le salut"], bonne: 2, explication: "« إذَا تَذَكَّرَ فِي أَثْنَاءِ الصَّلَاةِ أَنَّهُ تَرَكَ الْإِقَامَةَ لَمْ يَقْطَعْ »." },
-      { q: "Que se passe-t-il si l'on se prosterne avant le salut pour l'iqāma oubliée ?", choix: ["La prière est nulle", "La prière est parfaite", "Il faut refaire l'iqāma", "Rien"], bonne: 0, explication: "Al-Dardīr : « فَإِنْ سَجَدَ لَهَا قَبْلَ السَّلَامِ بَطَلَتْ »." }
+      { q: "Qui dit qu'il faut refaire la prière quand la iqāma est laissée exprès ?", choix: ["Mālik dans la Mudawwana", "Ibn Kināna, et d'autres selon Ibn Yūnus", "Al-Dardīr", "Ibn Bashīr"], bonne: 1, explication: "« مَنْ تَرَكَ الْإِقَامَةَ فَلْيُعِدْ صَلَاتَهُ » ; Ibn Bashīr : « وَالشَّاذُّ: أَنَّهَا تَبْطُلُ »." },
+      { q: "Mise en situation : pendant la prière, vous vous rappelez avoir oublié la iqāma. Que faites-vous ?", choix: ["Vous interrompez et dites la iqāma", "Vous dites la iqāma sans interrompre", "Vous continuez votre prière", "Vous faites une prosternation d'oubli avant le salut"], bonne: 2, explication: "« إذَا تَذَكَّرَ فِي أَثْنَاءِ الصَّلَاةِ أَنَّهُ تَرَكَ الْإِقَامَةَ لَمْ يَقْطَعْ »." },
+      { q: "Que se passe-t-il si l'on se prosterne avant le salut pour la iqāma oubliée ?", choix: ["La prière est nulle", "La prière est parfaite", "Il faut refaire la iqāma", "Rien"], bonne: 0, explication: "Al-Dardīr : « فَإِنْ سَجَدَ لَهَا قَبْلَ السَّلَامِ بَطَلَتْ »." }
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "461–463" },
     alertes: [
@@ -525,60 +528,60 @@ App.data.ajouterFiches([
   {
     id: "sal-01-02-37a",
     kitab: "sal", bab: "01", fasl: "02", ordre: 37,
-    titre: "L'iqāma de la femme : recommandée, à voix basse, pour elle-même",
+    titre: "La iqāma de la femme : recommandée, à voix basse, pour elle-même",
     titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ",
-    objectif: "Savoir ce que dit l'école de l'iqāma de la femme, et à quelle voix se fait l'iqāma de celui qui prie seul.",
+    objectif: "Savoir ce que dit l'école de la iqāma de la femme, et à quelle voix se fait la iqāma de celui qui prie seul.",
     matn: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ",
-    regle_pratique: "La femme qui prie seule fait l'iqāma pour elle-même, à voix basse : c'est recommandé, non une sunna ; si elle prie avec un groupe, l'iqāma du groupe lui suffit, et elle ne fait jamais l'iqāma pour le groupe.",
+    regle_pratique: "La femme qui prie seule fait la iqāma pour elle-même, à voix basse : c'est recommandé, non une sunna ; si elle prie avec un groupe, la iqāma du groupe lui suffit, et elle ne fait jamais la iqāma pour le groupe.",
     qualification: {
       hukm: "mandub",
       nature: "autre",
-      effet_si_omis: "Le passage ne prévoit aucune conséquence : l'iqāma n'est pas demandée à la femme comme une sunna."
+      effet_si_omis: "Le passage ne prévoit aucune conséquence : la iqāma n'est pas demandée à la femme comme une sunna."
     },
-    explication: "Al-Ḥaṭṭāb : « يَعْنِي أَنَّ الْمَرْأَةَ إنْ صَلَّتْ وَحْدَهَا فَإِنَّ الْإِقَامَةَ فِي حَقِّهَا حَسَنَةٌ يَعْنِي مُسْتَحَبَّةً، وَلَيْسَتْ سُنَّةً كَمَا فِي حَقِّ الرَّجُلِ ». Le mot حَسَن (hasan), « bien », vaut ici « recommandé ».\n\nSi elle prie avec un groupe, l'iqāma du groupe lui suffit. Elle ne peut pas faire l'iqāma pour le groupe, « لِأَنَّ صَوْتَهَا عَوْرَةٌ », et la sunna ne serait pas accomplie par elle. Aṭ-Ṭirāz : « يُرِيدُ إنَّهَا أَقَامَتْ لِنَفْسِهَا لَا أَنَّهَا تُقِيمُ فِي الْمَسَاجِدِ لِلْجَمَاعَةِ ».\n\nÀ voix basse : c'est le إِسْرَار (isrâr), dire sans élever la voix. Al-Ḥaṭṭāb n'a vu personne le réserver à la femme : « بَلْ ظَاهِرُ كَلَامِهِمْ أَنَّ الْمَطْلُوبَ فِي إقَامَةِ الْمُنْفَرِدِ أَنْ يَكُونَ سِرًّا ». Ash-Shabībī résume : l'iqāma se dit « جَهْرًا لِلْجَمَاعَةِ سِرًّا لِلْفَذِّ » ; le جَهْر (jahr) est le fait de dire à voix haute.",
+    explication: "Al-Ḥaṭṭāb : « يَعْنِي أَنَّ الْمَرْأَةَ إنْ صَلَّتْ وَحْدَهَا فَإِنَّ الْإِقَامَةَ فِي حَقِّهَا حَسَنَةٌ يَعْنِي مُسْتَحَبَّةً، وَلَيْسَتْ سُنَّةً كَمَا فِي حَقِّ الرَّجُلِ ». Le mot حَسَن (hasan), « bien », vaut ici « recommandé ».\n\nSi elle prie avec un groupe, la iqāma du groupe lui suffit. Elle ne peut pas faire la iqāma pour le groupe, « لِأَنَّ صَوْتَهَا عَوْرَةٌ », et la sunna ne serait pas accomplie par elle. Aṭ-Ṭirāz : « يُرِيدُ إنَّهَا أَقَامَتْ لِنَفْسِهَا لَا أَنَّهَا تُقِيمُ فِي الْمَسَاجِدِ لِلْجَمَاعَةِ ».\n\nÀ voix basse : c'est le إِسْرَار (isrâr), dire sans élever la voix. Al-Ḥaṭṭāb n'a vu personne le réserver à la femme : « بَلْ ظَاهِرُ كَلَامِهِمْ أَنَّ الْمَطْلُوبَ فِي إقَامَةِ الْمُنْفَرِدِ أَنْ يَكُونَ سِرًّا ». Ash-Shabībī résume : la iqāma se dit « جَهْرًا لِلْجَمَاعَةِ سِرًّا لِلْفَذِّ » ; le جَهْر (jahr) est le fait de dire à voix haute.",
     aqwal: [
-      { auteur: "Ibn al-Qāsim ; la Mudawwana (« وَإِنْ أَقَامَتْ فَحَسَنٌ »)", avis: "L'iqāma de la femme est recommandée ; al-Ḥaṭṭāb : « هُوَ الْمَشْهُورُ وَهُوَ مَذْهَبُ الْمُدَوَّنَةِ ».", statut: "mashhur" },
+      { auteur: "Ibn al-Qāsim ; la Mudawwana (« وَإِنْ أَقَامَتْ فَحَسَنٌ »)", avis: "La iqāma de la femme est recommandée ; al-Ḥaṭṭāb : « هُوَ الْمَشْهُورُ وَهُوَ مَذْهَبُ الْمُدَوَّنَةِ ».", statut: "mashhur" },
       { auteur: "Ibn ʿAbd al-Ḥakam (al-Jallāb)", avis: "« وَلَيْسَ عَلَى النِّسَاءِ أَذَانٌ وَلَا إقَامَةٌ » ; at-Tawḍīḥ en fait un avis distinct, tandis que le commentateur (« الشَّارِحُ فِي الْكَبِيرِ ») et Ibn ʿArafa le ramènent à celui d'Ibn al-Qāsim.", statut: "qawl" },
-      { auteur: "Mālik (riwāya rapportée par aṭ-Ṭirāz ; samāʿ d'Ashhab)", avis: "L'iqāma de la femme n'est pas recommandée : « مَا آمُرُهَا بِذَلِكَ » ; at-Tawḍīḥ et ash-Shabībī prêtent à Ashhab un avis de réprobation.", statut: "qawl" },
+      { auteur: "Mālik (riwāya rapportée par aṭ-Ṭirāz ; samāʿ d'Ashhab)", avis: "La iqāma de la femme n'est pas recommandée : « مَا آمُرُهَا بِذَلِكَ » ; at-Tawḍīḥ et ash-Shabībī prêtent à Ashhab un avis de réprobation.", statut: "qawl" },
       { auteur: "Ibn al-Ḥājib", avis: "« وَالْمَرْأَةُ كَالرَّجُلِ عَلَى الْمَشْهُورِ » ; Ibn Hārūn le juge difficile, et d'autres copies portent « وَفِي الْمَرْأَةِ حَسَنٌ عَلَى الْمَشْهُورِ ».", statut: "non_precise" },
-      { auteur: "Ibn al-Musayyab et Ibn al-Munkadir (Mudawwana)", avis: "Celui qui prie seul dit l'iqāma à voix basse : « وَمَنْ صَلَّى وَحْدَهُ فَلْيُسِرَّ الْإِقَامَةَ فِي نَفْسِهِ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Musayyab et Ibn al-Munkadir (Mudawwana)", avis: "Celui qui prie seul dit la iqāma à voix basse : « وَمَنْ صَلَّى وَحْدَهُ فَلْيُسِرَّ الْإِقَامَةَ فِي نَفْسِهِ ».", statut: "non_precise" },
       { auteur: "Ashhab (an-Nawādir)", avis: "« أَحَبُّ إلَيَّ رَفْعُ الصَّوْتِ بِالْإِقَامَةِ ».", statut: "qawl" }
     ],
     muatamad: "Confirmé : al-Dardīr, « (فَحَسَنٌ) أَيْ مَنْدُوبٌ وَأَمَّا إنْ صَلَّتْ مَعَ جَمَاعَةٍ فَتَكْتَفِي بِإِقَامَتِهِمْ » ; la voix basse, « وَقِيلَ السِّرِّيَّةُ مَنْدُوبٌ ثَانٍ وَهُوَ الْأَظْهَرُ وَمِثْلُهَا فِي نَدْبِ السِّرِّيَّةِ لِلرَّجُلِ الْمُنْفَرِدِ ».",
     tarjih_hattab: "Le commentateur a raison de ne pas compter l'avis d'Ibn ʿAbd al-Ḥakam comme un troisième avis : « وَمَا قَالَهُ ظَاهِرٌ ». Et la parole d'Ashhab sur la voix haute vise le groupe : « بَلْ ظَاهِرُ كَلَامِهِ الَّذِي حَكَاهُ عَنْ أَشْهَبَ إنَّمَا هُوَ فِي الْجَمَاعَةِ ».",
     tanbihat: [
-      "Pourquoi l'iqāma, et non l'adhān, est demandée à la femme : l'adhān annonce l'entrée du temps et appelle à venir, « وَالْإِقَامَةُ شُرِعَتْ لِإِعْلَامِ النَّفْسِ بِالتَّأَهُّبِ لِلصَّلَاةِ », d'où « وَشُرِعَتْ الْإِقَامَةُ لِلْجَمِيعِ ».",
-      "Deuxième tanbīh : « وَإِنْ صَلَّى الصُّبْحَ لِنَفْسِهِ فَلْيُقِمْ » (Ibn al-Qāsim d'après Mālik, al-Majmūʿa). Les témoins lisent « le garçon » au lieu du « ṣubḥ » (voir alertes).",
+      "Pourquoi la iqāma, et non l'adhān, est demandée à la femme : l'adhān annonce l'entrée du temps et appelle à venir, « وَالْإِقَامَةُ شُرِعَتْ لِإِعْلَامِ النَّفْسِ بِالتَّأَهُّبِ لِلصَّلَاةِ », d'où « وَشُرِعَتْ الْإِقَامَةُ لِلْجَمِيعِ ».",
+      "Deuxième tanbīh : le garçon qui prie seul dit la iqāma (Ibn al-Qāsim d'après Mālik, al-Majmūʿa ; Ibn ʿArafa : « إن صلى صبي أقام »). Mawāhib imprime ici « الصُّبْحَ » au lieu de « الصَّبِيُّ » (voir alertes).",
       "Ibn ʿAbd as-Salām aurait préféré la voix haute pour celui qui prie seul, « لِأَنَّ الشَّيْطَانَ إذَا سَمِعَ التَّثْوِيبَ أَدْبَرَ ».",
-      "Aṭ-Ṭirāz : celui qui fait l'iqāma dans une mosquée après la prière de ses fidèles ne le fait pas à voix haute, « لِمَا فِيهِ مِنْ اللِّبْسَةِ وَالدُّلْسَةِ » : on le croirait en rupture avec l'imam et le groupe."
+      "Aṭ-Ṭirāz : celui qui fait la iqāma dans une mosquée après la prière de ses fidèles ne le fait pas à voix haute, « لِمَا فِيهِ مِنْ اللِّبْسَةِ وَالدُّلْسَةِ » : on le croirait en rupture avec l'imam et le groupe."
     ],
     divergences: [
       "Concordance — recommandée, et non sunna. Al-Ḥaṭṭāb : « حَسَنَةٌ يَعْنِي مُسْتَحَبَّةً ». Al-Dardīr : « أَيْ مَنْدُوبٌ ».",
       "Complément — la voix basse, une seconde recommandation. Al-Dardīr : « وَظَاهِرُهُ أَنَّ الْإِقَامَةَ بِوَصْفِ السِّرِّيَّةِ مَنْدُوبٌ قَوْلًا وَاحِدًا وَعَلَيْهِ بَعْضُ الشُّرَّاحِ وَقِيلَ السِّرِّيَّةُ مَنْدُوبٌ ثَانٍ وَهُوَ الْأَظْهَرُ ». Al-Ḥaṭṭāb ne tranche pas ce point.",
-      "Complément — le garçon. Al-Dardīr : « وَكَذَا تُنْدَبُ لِصَبِيٍّ صَلَّى لِنَفْسِهِ » ; al-Dasūqī : « عُلِمَ مِنْهُ أَنَّ الْإِقَامَةَ مَنْدُوبَةٌ عَيْنًا لِصَبِيٍّ وَامْرَأَةٍ إلَّا أَنْ يُصَاحِبَا ذُكُورًا بَالِغِينَ ».",
+      "Concordance — le garçon. Al-Ḥaṭṭāb (tanbīh 2, lecture rétablie) : le garçon qui prie seul dit la iqāma. Al-Dardīr : « وَكَذَا تُنْدَبُ لِصَبِيٍّ صَلَّى لِنَفْسِهِ » ; al-Dasūqī : « عُلِمَ مِنْهُ أَنَّ الْإِقَامَةَ مَنْدُوبَةٌ عَيْنًا لِصَبِيٍّ وَامْرَأَةٍ إلَّا أَنْ يُصَاحِبَا ذُكُورًا بَالِغِينَ ».",
       "Point à comparer — l'avis d'Ashhab. Al-Ḥaṭṭāb : « لَمْ يَحْكِ صَاحِبُ الطِّرَازِ عَنْ أَشْهَبَ الْكَرَاهَةَ ». Al-Kharashī (témoin) : « وَكَرِهَ لَهَا أَشْهَبُ الْإِقَامَةَ »."
     ],
-    exemple: "Une femme prie seule le maghrib chez elle. Elle dit l'iqāma à voix basse, pour elle-même, puis prie. Le vendredi, elle prie le ʿaṣr derrière l'imam de la mosquée : l'iqāma du muezzin lui suffit, elle n'en dit pas une seconde.",
+    exemple: "Une femme prie seule le maghrib chez elle. Elle dit la iqāma à voix basse, pour elle-même, puis prie. Le vendredi, elle prie le ʿaṣr derrière l'imam de la mosquée : la iqāma du muezzin lui suffit, elle n'en dit pas une seconde.",
     erreurs_frequentes: [
-      "Croire que l'iqāma est une sunna pour la femme comme pour l'homme.",
-      "Croire qu'une femme peut faire l'iqāma pour un groupe d'hommes.",
+      "Croire que la iqāma est une sunna pour la femme comme pour l'homme.",
+      "Croire qu'une femme peut faire la iqāma pour un groupe d'hommes.",
       "Croire que la voix basse ne concerne que la femme : elle concerne tous ceux qui prient seuls."
     ],
     termes: [
       { ar: "حَسَن", translit: "hasan", def: "« Bien » : dans le Mukhtaṣar, ici, recommandé (mandūb)." },
-      { ar: "إِسْرَار", translit: "isrâr", def: "Dire à voix basse ; ainsi l'iqāma de celui qui prie seul." },
-      { ar: "جَهْر", translit: "jahr", def: "Dire à voix haute ; ainsi l'iqāma faite pour un groupe." },
-      { ar: "عَوْرَة", translit: "ʿawra", def: "Ce qui doit être couvert ou retenu ; la voix de la femme l'est, d'où l'interdiction qu'elle fasse l'iqāma pour le groupe." }
+      { ar: "إِسْرَار", translit: "isrâr", def: "Dire à voix basse ; ainsi la iqāma de celui qui prie seul." },
+      { ar: "جَهْر", translit: "jahr", def: "Dire à voix haute ; ainsi la iqāma faite pour un groupe." },
+      { ar: "عَوْرَة", translit: "ʿawra", def: "Ce qui doit être couvert ou retenu ; la voix de la femme l'est, d'où l'interdiction qu'elle fasse la iqāma pour le groupe." }
     ],
     quiz: [
-      { q: "Quel est le statut de l'iqāma pour la femme qui prie seule, selon l'avis répandu ?", choix: ["Obligatoire", "Sunna comme pour l'homme", "Recommandée", "Réprouvée"], bonne: 2, explication: "« حَسَنَةٌ يَعْنِي مُسْتَحَبَّةً، وَلَيْسَتْ سُنَّةً كَمَا فِي حَقِّ الرَّجُلِ »." },
-      { q: "Une femme peut-elle faire l'iqāma pour le groupe ?", choix: ["Oui, si aucun homme ne la fait", "Oui, à voix basse", "Oui, dans sa maison", "Non : sa voix est ʿawra et la sunna n'est pas accomplie par elle"], bonne: 3, explication: "« وَلَا يَجُوزُ أَنْ تَكُونَ هِيَ الْمُقِيمَةُ لِلْجَمَاعَةِ؛ لِأَنَّ صَوْتَهَا عَوْرَةٌ »." },
-      { q: "Mise en situation : un homme prie seul chez lui. À quelle voix dit-il l'iqāma ?", choix: ["À voix haute, comme l'adhān", "À voix basse, comme la femme", "Il ne la dit pas", "Il la fait dire par sa femme"], bonne: 1, explication: "« ظَاهِرُ كَلَامِهِمْ أَنَّ الْمَطْلُوبَ فِي إقَامَةِ الْمُنْفَرِدِ أَنْ يَكُونَ سِرًّا » ; al-Dardīr : « وَمِثْلُهَا فِي نَدْبِ السِّرِّيَّةِ لِلرَّجُلِ الْمُنْفَرِدِ »." },
-      { q: "Pourquoi l'iqāma est-elle demandée à la femme, alors que l'adhān ne l'est pas ?", choix: ["L'iqāma prépare celui qui va prier ; l'adhān appelle les autres", "L'iqāma est plus courte", "La femme ne prie jamais en groupe", "L'adhān est réservé au vendredi"], bonne: 0, explication: "« وَالْإِقَامَةُ شُرِعَتْ لِإِعْلَامِ النَّفْسِ بِالتَّأَهُّبِ لِلصَّلَاةِ »." }
+      { q: "Quel est le statut de la iqāma pour la femme qui prie seule, selon l'avis répandu ?", choix: ["Obligatoire", "Sunna comme pour l'homme", "Recommandée", "Réprouvée"], bonne: 2, explication: "« حَسَنَةٌ يَعْنِي مُسْتَحَبَّةً، وَلَيْسَتْ سُنَّةً كَمَا فِي حَقِّ الرَّجُلِ »." },
+      { q: "Une femme peut-elle faire la iqāma pour le groupe ?", choix: ["Oui, si aucun homme ne la fait", "Oui, à voix basse", "Oui, dans sa maison", "Non : sa voix est ʿawra et la sunna n'est pas accomplie par elle"], bonne: 3, explication: "« وَلَا يَجُوزُ أَنْ تَكُونَ هِيَ الْمُقِيمَةُ لِلْجَمَاعَةِ؛ لِأَنَّ صَوْتَهَا عَوْرَةٌ »." },
+      { q: "Mise en situation : un homme prie seul chez lui. À quelle voix dit-il la iqāma ?", choix: ["À voix haute, comme l'adhān", "À voix basse, comme la femme", "Il ne la dit pas", "Il la fait dire par sa femme"], bonne: 1, explication: "« ظَاهِرُ كَلَامِهِمْ أَنَّ الْمَطْلُوبَ فِي إقَامَةِ الْمُنْفَرِدِ أَنْ يَكُونَ سِرًّا » ; al-Dardīr : « وَمِثْلُهَا فِي نَدْبِ السِّرِّيَّةِ لِلرَّجُلِ الْمُنْفَرِدِ »." },
+      { q: "Pourquoi la iqāma est-elle demandée à la femme, alors que l'adhān ne l'est pas ?", choix: ["La iqāma prépare celui qui va prier ; l'adhān appelle les autres", "La iqāma est plus courte", "La femme ne prie jamais en groupe", "L'adhān est réservé au vendredi"], bonne: 0, explication: "« وَالْإِقَامَةُ شُرِعَتْ لِإِعْلَامِ النَّفْسِ بِالتَّأَهُّبِ لِلصَّلَاةِ »." }
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "462–463" },
     alertes: [
-      "Mot douteux (n° 871, non résolu) : tanbīh 2, « إذَا صَلَّى الصُّبْحَ لِنَفْسِهِ فَإِنَّهُ يُؤْمَرُ بِالْإِقَامَةِ » puis « وَإِنْ صَلَّى الصُّبْحَ لِنَفْسِهِ فَلْيُقِمْ » (569/462). Al-Kharashī (91/236) rapporte le même texte d'al-Majmūʿa ainsi : « وَإِذَا صَلَّى الصَّبِيُّ لِنَفْسِهِ فَلْيُقِمْ », et al-Dardīr (21604/199) comme Minaḥ (21614/195) étendent l'iqāma au garçon qui prie seul. Lecture proposée, d'après ces témoins : الصَّبِيُّ (le garçon) au lieu de الصُّبْحَ. La fiche ne tire aucune règle sur le ṣubḥ de ce passage.",
+      "Corrigé (lecture, n° 871) : tanbīh 2, Mawāhib (569/462) imprime « إذَا صَلَّى الصُّبْحَ لِنَفْسِهِ فَإِنَّهُ يُؤْمَرُ بِالْإِقَامَةِ » puis « وَإِنْ صَلَّى الصُّبْحَ لِنَفْسِهِ فَلْيُقِمْ ». Al-Ḥaṭṭāb dit que ce texte d'al-Majmūʿa est rapporté par Ibn ʿArafa ; or Ibn ʿArafa (16968, p. 147) porte « وروى يحيى ابن القاسم: إن صلى صبي أقام », et al-Kharashī (91/236) « وَإِذَا صَلَّى الصَّبِيُّ لِنَفْسِهِ فَلْيُقِمْ » ; al-Dardīr (21604/199), Minaḥ (21614/195) et al-Zurqānī (14297, p. 291) étendent la iqāma au garçon. La fiche lit « الصَّبِيُّ » (le garçon).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 200 (Shamela 21604, page 199) ; témoins : al-Kharashī (91/235–236), Minaḥ (21614/195)."
     ],
     verification: "verifie"
@@ -586,42 +589,42 @@ App.data.ajouterFiches([
   {
     id: "sal-01-02-37b",
     kitab: "sal", bab: "01", fasl: "02", ordre: 37,
-    titre: "Relier l'iqāma à la prière ; ce qui se fait entre les deux",
+    titre: "Relier la iqāma à la prière ; ce qui se fait entre les deux",
     titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ — اتِّصَالُ الْإِقَامَةِ بِالصَّلَاةِ",
-    objectif: "Savoir quel intervalle est permis entre l'iqāma et la prière, et ce que l'imam et les fidèles font entre les deux.",
+    objectif: "Savoir quel intervalle est permis entre la iqāma et la prière, et ce que l'imam et les fidèles font entre les deux.",
     matn: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ",
-    regle_pratique: "La prière suit l'iqāma : un court intervalle, comme le temps d'aligner les rangs, ne nuit pas, mais un long intervalle oblige à refaire l'iqāma ; l'imam attend que les rangs soient droits avant la takbīr d'entrée, et l'on cesse de parler dès qu'il l'a prononcée.",
+    regle_pratique: "La prière suit la iqāma : un court intervalle, comme le temps d'aligner les rangs, ne nuit pas, mais un long intervalle oblige à refaire la iqāma ; l'imam attend que les rangs soient droits avant la takbīr d'entrée, et l'on cesse de parler dès qu'il l'a prononcée.",
     qualification: {
       hukm: "sunna",
       nature: "autre",
-      effet_si_omis: "Un long intervalle annule l'iqāma, qu'on refait (« وَالْكَثِيرَ يُبْطِلُ الْإِقَامَةَ ») ; un court intervalle ne nuit pas."
+      effet_si_omis: "Un long intervalle annule la iqāma, qu'on refait (« وَالْكَثِيرَ يُبْطِلُ الْإِقَامَةَ ») ; un court intervalle ne nuit pas."
     },
-    explication: "Al-Lakhmī : « مِنْ شَرْطِ الْإِقَامَةِ أَنْ تَعْقُبَهَا الصَّلَاةُ فَإِنْ تَرَاخَى مَا بَيْنَهُمَا أَعَادَ الْإِقَامَةَ ». Aṭ-Ṭirāz parle plutôt d'une chose recommandée : « إذَا كَانَ الْمُسْتَحَبُّ إيصَالَ الْإِقَامَةِ بِالصَّلَاةِ ». Al-Ḥaṭṭāb concilie les deux : le court intervalle est seulement à éviter ; le long oblige à refaire l'iqāma. Mālik, dans al-Majmūʿa : si l'imam retarde la prière, « فَإِنْ كَانَ قَرِيبًا كَفَتْهُمْ تِلْكَ الْإِقَامَةُ، وَإِنْ بَعُدَ أَعَادَ الْإِقَامَةَ ».\n\nAprès l'iqāma, l'imam attend un peu avant la تَكْبِيرَةُ الْإِحْرَامِ (takbîratou l-ihrâm), la takbīr qui fait entrer en prière. La Mudawwana : « وَيَنْتَظِرُ الْإِمَامُ بَعْدَ الْإِقَامَةِ قَلِيلًا قَدْرَ مَا تَسْتَوِي الصُّفُوفُ ». C'est la تَسْوِيَةُ الصُّفُوفِ (taswiyatou s-soufoûf), l'alignement des rangs.\n\nParler entre l'iqāma et la prière est permis : « لَا بَأْسَ بِالْكَلَامِ بَيْنَ الْإِقَامَةِ وَالصَّلَاةِ », tant que cela ne dure pas. Mais une fois que l'imam a dit la takbīr d'entrée, on se tait.",
+    explication: "Al-Lakhmī : « مِنْ شَرْطِ الْإِقَامَةِ أَنْ تَعْقُبَهَا الصَّلَاةُ فَإِنْ تَرَاخَى مَا بَيْنَهُمَا أَعَادَ الْإِقَامَةَ ». Aṭ-Ṭirāz parle plutôt d'une chose recommandée : « إذَا كَانَ الْمُسْتَحَبُّ إيصَالَ الْإِقَامَةِ بِالصَّلَاةِ ». Al-Ḥaṭṭāb concilie les deux : le court intervalle est seulement à éviter ; le long oblige à refaire la iqāma. Mālik, dans al-Majmūʿa : si l'imam retarde la prière, « فَإِنْ كَانَ قَرِيبًا كَفَتْهُمْ تِلْكَ الْإِقَامَةُ، وَإِنْ بَعُدَ أَعَادَ الْإِقَامَةَ ».\n\nAprès la iqāma, l'imam attend un peu avant la تَكْبِيرَةُ الْإِحْرَامِ (takbîratou l-ihrâm), la takbīr qui fait entrer en prière. La Mudawwana : « وَيَنْتَظِرُ الْإِمَامُ بَعْدَ الْإِقَامَةِ قَلِيلًا قَدْرَ مَا تَسْتَوِي الصُّفُوفُ ». C'est la تَسْوِيَةُ الصُّفُوفِ (taswiyatou s-soufoûf), l'alignement des rangs.\n\nParler entre la iqāma et la prière est permis : « لَا بَأْسَ بِالْكَلَامِ بَيْنَ الْإِقَامَةِ وَالصَّلَاةِ », tant que cela ne dure pas. Mais une fois que l'imam a dit la takbīr d'entrée, on se tait.",
     aqwal: [
-      { auteur: "Al-Lakhmī", avis: "Que la prière suive l'iqāma est une condition de l'iqāma ; en cas de retard, on la refait.", statut: "non_precise" },
-      { auteur: "Aṭ-Ṭirāz ; al-Qarāfī (adh-Dhakhīra)", avis: "Relier l'iqāma à la prière est recommandé (aṭ-Ṭirāz) ; c'est la sunna (al-Qarāfī : « لِأَنَّ السُّنَّةَ اتِّصَالُ الْإِقَامَةِ بِالصَّلَاةِ »).", statut: "non_precise" },
-      { auteur: "Mālik (al-Majmūʿa et al-Mukhtaṣar, rapportés par an-Nawādir)", avis: "Retard court : l'iqāma suffit ; retard long : on la refait.", statut: "non_precise" },
-      { auteur: "Ashhab ; Ibn al-Qāsim (al-ʿUtbiyya) ; Mālik (al-Majmūʿa)", avis: "Ashhab préfère l'iqāma dans la cour de la mosquée, près de l'imam ; Ibn al-Qāsim admet qu'on sorte de la mosquée pour se faire entendre ; Mālik : « لَا بَأْسَ بِذَلِكَ ».", statut: "non_precise" },
-      { auteur: "Abū Ḥanīfa (rapporté par Ibn Nājī et aṭ-Ṭirāz)", avis: "L'imam entre en prière quand l'iqāma dit « qad qâmati s-salâ » ; l'école ne le suit pas.", statut: "non_precise" }
+      { auteur: "Al-Lakhmī", avis: "Que la prière suive la iqāma est une condition de la iqāma ; en cas de retard, on la refait.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz ; al-Qarāfī (adh-Dhakhīra)", avis: "Relier la iqāma à la prière est recommandé (aṭ-Ṭirāz) ; c'est la sunna (al-Qarāfī : « لِأَنَّ السُّنَّةَ اتِّصَالُ الْإِقَامَةِ بِالصَّلَاةِ »).", statut: "non_precise" },
+      { auteur: "Mālik (al-Majmūʿa et al-Mukhtaṣar, rapportés par an-Nawādir)", avis: "Retard court : la iqāma suffit ; retard long : on la refait.", statut: "non_precise" },
+      { auteur: "Ashhab ; Ibn al-Qāsim (al-ʿUtbiyya) ; Mālik (al-Majmūʿa)", avis: "Ashhab préfère la iqāma dans la cour de la mosquée, près de l'imam ; Ibn al-Qāsim admet qu'on sorte de la mosquée pour se faire entendre ; Mālik : « لَا بَأْسَ بِذَلِكَ ».", statut: "non_precise" },
+      { auteur: "Abū Ḥanīfa (rapporté par Ibn Nājī et aṭ-Ṭirāz)", avis: "L'imam entre en prière quand la iqāma dit « qad qâmati s-salâ » ; l'école ne le suit pas.", statut: "non_precise" }
     ],
-    muatamad: "Confirmé pour l'attente de l'imam : al-Dardīr, « وَنُدِبَ لِإِمَامٍ تَأْخِيرُ إحْرَامٍ بَعْدَهَا بِقَدْرِ تَسْوِيَةِ الصُّفُوفِ » ; le délai qui annule l'iqāma n'est pas traité par le passage fourni d'al-Dardīr / al-Dasūqī.",
+    muatamad: "Confirmé pour l'attente de l'imam : al-Dardīr, « وَنُدِبَ لِإِمَامٍ تَأْخِيرُ إحْرَامٍ بَعْدَهَا بِقَدْرِ تَسْوِيَةِ الصُّفُوفِ » ; le délai qui annule la iqāma n'est pas traité par le passage fourni d'al-Dardīr / al-Dasūqī.",
     tarjih_hattab: "« فَتَحَصَّلَ مِنْ هَذَا: أَنَّ اتِّصَالَ الْإِقَامَةِ بِالصَّلَاةِ سُنَّةٌ، وَأَنَّ الْفَصْلَ الْيَسِيرَ لَا يَضُرُّ، وَالْكَثِيرَ يُبْطِلُ الْإِقَامَةَ ». Et parler dans le rang après la takbīr de l'imam est plus grave encore : « بَلْ قَدْ يَحْرُمُ ذَلِكَ إذَا كَانَ فِيهِ تَشْوِيشٌ عَلَى مَنْ إلَى جَانِبِهِمَا مِنْ الْمُصَلِّينَ ».",
     tanbihat: [
       "Deux hommes qui parlent au fond de la mosquée quand l'imam entre en prière : Mālik, « أَرَى أَنْ يَتْرُكَا الْكَلَامَ إذَا أَحْرَمَ الْإِمَامُ » ; Ibn Rushd : « مِنْ الْمَكْرُوهِ الْبَيِّنِ ».",
-      "Le Prophète ﷺ s'entretenait longuement avec un homme après l'iqāma, avant la takbīr (rapport de ʿUrwa, Mukhtaṣar al-Wāḍiḥa) ; al-Ḥaṭṭāb : « وَهَذَا مَا لَمْ يُطِلْ ».",
+      "Le Prophète ﷺ s'entretenait longuement avec un homme après la iqāma, avant la takbīr (rapport de ʿUrwa, Mukhtaṣar al-Wāḍiḥa) ; al-Ḥaṭṭāb : « وَهَذَا مَا لَمْ يُطِلْ ».",
       "Mālik : « وَلَا بَأْسَ أَنْ يَشْرَبَ الْمَاءَ بَعْدَ الْإِقَامَةِ وَقَبْلَ التَّكْبِيرِ ».",
       "ʿUmar et ʿUthmān chargeaient un homme d'aligner les rangs, et faisaient la takbīr quand il annonçait qu'ils étaient droits (Mudawwana).",
       "Ibn Nājī : trois choses montrent le savoir de l'imam, dont « دُخُولُ الْمِحْرَابِ بَعْدَ الْإِقَامَةِ ». Le مِحْرَاب (mihrâb) est la niche de l'imam, face à la qibla.",
-      "Ibn al-ʿArabī : si l'iqāma a été dite pour un imam précis qui fait défaut, on la refait pour un autre ; Ibn ʿArafa : « وَفِيهِ نَظَرٌ ».",
-      "Celui qui fait l'iqāma avant le temps et prie dans le temps ne refait pas la prière (an-Nawādir, d'après Ashhab).",
-      "Le muqīm qui saigne du nez, perd sa pureté ou s'évanouit, puis reprend son iqāma, ou un autre qui la reprend, cela vaut (Ibn ʿArafa d'après Ashhab ; voir alertes)."
+      "Ibn al-ʿArabī : si la iqāma a été dite pour un imam précis qui fait défaut, on la refait pour un autre ; Ibn ʿArafa : « وَفِيهِ نَظَرٌ ».",
+      "Celui qui fait la iqāma avant le temps et prie dans le temps ne refait pas la prière (an-Nawādir, d'après Ashhab).",
+      "Le muqīm qui saigne du nez ou perd sa pureté pendant la iqāma s'arrête, et un autre la fait (Ibn Nājī : « وَإِنْ رَعَفَ أَوْ أَحْدَثَ فِي الْإِقَامَةِ فَلْيَقْطَعْ وَيُقِمْ غَيْرَهُ ») ; s'il reprend lui-même sur sa iqāma, ou si un autre reprend sur elle, cela vaut (Ibn ʿArafa d'après Ashhab : « فَإِنْ بَنَى هُوَ أَوْ غَيْرُهُ أَجْزَأَ »). Al-Ḥaṭṭāb renvoie à ce qu'il a dit plus haut (voir alertes)."
     ],
     divergences: [
       "Concordance — l'attente de l'imam. Al-Ḥaṭṭāb (Mudawwana) : « قَدْرَ مَا تَسْتَوِي الصُّفُوفُ ». Al-Dardīr : « بِقَدْرِ تَسْوِيَةِ الصُّفُوفِ ».",
       "Complément — l'invocation. Al-Dardīr : « وَاشْتِغَالٌ بِدُعَاءٍ مِنْ إمَامٍ وَمَأْمُومٍ » ; al-Dasūqī : « أَيْ بَعْدَهَا وَقَبْلَ تَسْوِيَةِ الصُّفُوفِ بِدُعَاءٍ ». Al-Ḥaṭṭāb (fiche 37c) rapporte la recommandation de l'invocation d'après Zarrūq et Ibn Rushd.",
       "Concordance — le miḥrāb. Al-Dardīr : « وَلَا يَدْخُلُ الْإِمَامُ الْمِحْرَابَ إلَّا بَعْدَ تَمَامِهِ » ; al-Dasūqī : « وَفِي ح (al-Ḥaṭṭāb) وَغَيْرِهِ أَنَّهَا ثَلَاثٌ يُعْرَفُ بِهَا فِقْهُ الْإِمَامِ »."
     ],
-    exemple: "Le muezzin dit l'iqāma. L'imam reste un instant face aux fidèles le temps qu'ils s'alignent, puis entre dans le miḥrāb et dit « Allâhou akbar ». Deux fidèles qui finissaient une conversation se taisent aussitôt. Un autre jour, l'imam est retenu une demi-heure après l'iqāma : on la refait avant de prier.",
+    exemple: "Le muezzin dit la iqāma. L'imam reste un instant face aux fidèles le temps qu'ils s'alignent, puis entre dans le miḥrāb et dit « Allâhou akbar ». Deux fidèles qui finissaient une conversation se taisent aussitôt. Un autre jour, l'imam est retenu une demi-heure après la iqāma : on la refait avant de prier.",
     erreurs_frequentes: [
       "Croire que l'imam doit dire la takbīr d'entrée dès « qad qâmati s-salâ ».",
       "Continuer de parler dans le rang après la takbīr de l'imam.",
@@ -629,19 +632,19 @@ App.data.ajouterFiches([
     ],
     termes: [
       { ar: "تَكْبِيرَةُ الْإِحْرَامِ", translit: "takbîratou l-ihrâm", def: "La takbīr qui fait entrer en prière." },
-      { ar: "تَسْوِيَةُ الصُّفُوفِ", translit: "taswiyatou s-soufoûf", def: "L'alignement des rangs, que l'imam attend après l'iqāma." },
+      { ar: "تَسْوِيَةُ الصُّفُوفِ", translit: "taswiyatou s-soufoûf", def: "L'alignement des rangs, que l'imam attend après la iqāma." },
       { ar: "مِحْرَاب", translit: "mihrâb", def: "Niche de la mosquée où se place l'imam, face à la qibla." }
     ],
     quiz: [
-      { q: "Que fait-on si un long intervalle sépare l'iqāma de la prière ?", choix: ["Rien : l'iqāma reste valable", "On refait l'iqāma", "On refait l'adhān", "On prie sans iqāma"], bonne: 1, explication: "« وَالْكَثِيرَ يُبْطِلُ الْإِقَامَةَ » ; Mālik : « وَإِنْ بَعُدَ أَعَادَ الْإِقَامَةَ »." },
-      { q: "Combien de temps l'imam attend-il après l'iqāma avant la takbīr d'entrée ?", choix: ["Jusqu'à la fin de l'adhān suivant", "Il n'attend pas", "Le temps que les rangs soient alignés", "Le temps d'une rakʿa"], bonne: 2, explication: "« وَيَنْتَظِرُ الْإِمَامُ بَعْدَ الْإِقَامَةِ قَلِيلًا قَدْرَ مَا تَسْتَوِي الصُّفُوفُ »." },
-      { q: "Mise en situation : après l'iqāma, avant la takbīr, un fidèle boit une gorgée d'eau. Est-ce permis ?", choix: ["Oui : « لَا بَأْسَ »", "Non, cela annule l'iqāma", "Seulement s'il est l'imam", "Seulement le vendredi"], bonne: 0, explication: "« وَلَا بَأْسَ أَنْ يَشْرَبَ الْمَاءَ بَعْدَ الْإِقَامَةِ وَقَبْلَ التَّكْبِيرِ »." },
-      { q: "Selon Ibn Nājī, quelle conduite montre le savoir de l'imam ?", choix: ["Allonger la takbīr d'entrée", "Dire lui-même l'iqāma", "Commencer avant la fin de l'iqāma", "N'entrer dans le miḥrāb qu'après l'iqāma"], bonne: 3, explication: "« وَالثَّالِثَةُ: دُخُولُ الْمِحْرَابِ بَعْدَ الْإِقَامَةِ »." }
+      { q: "Que fait-on si un long intervalle sépare la iqāma de la prière ?", choix: ["Rien : la iqāma reste valable", "On refait la iqāma", "On refait l'adhān", "On prie sans iqāma"], bonne: 1, explication: "« وَالْكَثِيرَ يُبْطِلُ الْإِقَامَةَ » ; Mālik : « وَإِنْ بَعُدَ أَعَادَ الْإِقَامَةَ »." },
+      { q: "Combien de temps l'imam attend-il après la iqāma avant la takbīr d'entrée ?", choix: ["Jusqu'à la fin de l'adhān suivant", "Il n'attend pas", "Le temps que les rangs soient alignés", "Le temps d'une rakʿa"], bonne: 2, explication: "« وَيَنْتَظِرُ الْإِمَامُ بَعْدَ الْإِقَامَةِ قَلِيلًا قَدْرَ مَا تَسْتَوِي الصُّفُوفُ »." },
+      { q: "Mise en situation : après la iqāma, avant la takbīr, un fidèle boit une gorgée d'eau. Est-ce permis ?", choix: ["Oui : « لَا بَأْسَ »", "Non, cela annule la iqāma", "Seulement s'il est l'imam", "Seulement le vendredi"], bonne: 0, explication: "« وَلَا بَأْسَ أَنْ يَشْرَبَ الْمَاءَ بَعْدَ الْإِقَامَةِ وَقَبْلَ التَّكْبِيرِ »." },
+      { q: "Selon Ibn Nājī, quelle conduite montre le savoir de l'imam ?", choix: ["Allonger la takbīr d'entrée", "Dire lui-même la iqāma", "Commencer avant la fin de la iqāma", "N'entrer dans le miḥrāb qu'après la iqāma"], bonne: 3, explication: "« وَالثَّالِثَةُ: دُخُولُ الْمِحْرَابِ بَعْدَ الْإِقَامَةِ »." }
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "464–468" },
     alertes: [
       "Coquille (n° 872, précisé) : al-Ḥaṭṭāb cite aṭ-Ṭirāz « وَأَحْرَمَ مِنْ غَيْرِ كَبِيرِ شُغْلٍ » (569/463), puis le reprend « مِنْ غَيْرِ تَكْبِيرِ شُغْلٍ » (569/464) ; la seconde forme est une coquille de la première.",
-      "Mot douteux (n° 873, non résolu) : tanbīh 23, « مَا إذَا رَعَفَ الْمُقِيمُ فِي الصَّلَاةِ » (569/467) ; le contexte (reprendre « عَلَى إقَامَتِهِ ») fait attendre « فِي الْإِقَامَةِ ». La fiche rend le cas comme celui du muqīm interrompu pendant l'iqāma.",
+      "Corrigé (lecture, n° 873) : tanbīh 23, Mawāhib (569/467) imprime « مَا إذَا رَعَفَ الْمُقِيمُ فِي الصَّلَاةِ ». Le passage auquel il renvoie (569/426, sur « بِلَا فَصْلٍ ») porte « أَشْهَبُ إنْ رَعَفَ مُقِيمٌ » et, d'après Ibn Nājī, « فِي الْإِقَامَةِ » : il s'agit du muqīm pendant la iqāma, non pendant la prière. La fiche suit ce passage.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 200 (Shamela 21604, page 199) ; témoin : Minaḥ (21614/195)."
     ],
     verification: "verifie"
@@ -649,23 +652,23 @@ App.data.ajouterFiches([
   {
     id: "sal-01-02-37c",
     kitab: "sal", bab: "01", fasl: "02", ordre: 37,
-    titre: "Qui fait l'iqāma, et dans quel état",
+    titre: "Qui fait la iqāma, et dans quel état",
     titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ — الْمُقِيمُ وَصِفَتُهُ",
-    objectif: "Savoir qui fait l'iqāma pour le groupe, ce que font les autres pendant ce temps, et dans quel état se tient le muqīm.",
+    objectif: "Savoir qui fait la iqāma pour le groupe, ce que font les autres pendant ce temps, et dans quel état se tient le muqīm.",
     matn: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ",
-    regle_pratique: "C'est le muezzin qui fait l'iqāma pour le groupe : ni l'imam ni les fidèles ne la refont pour eux-mêmes, ils invoquent Dieu pendant ce temps ; celui qui la fait se tient de préférence debout, en état de pureté et tourné vers la qibla, mais dite assis, elle vaut.",
+    regle_pratique: "C'est le muezzin qui fait la iqāma pour le groupe : ni l'imam ni les fidèles ne la refont pour eux-mêmes, ils invoquent Dieu pendant ce temps ; celui qui la fait se tient de préférence debout, en état de pureté et tourné vers la qibla, mais dite assis, elle vaut.",
     qualification: {
       hukm: "mandub",
       nature: "adab",
-      effet_si_omis: "Dite assis, elle vaut (« فَإِنْ أَقَامَ جَالِسًا أَجْزَأَهُ ») ; l'iqāma de l'imam vaut aussi (« وَإِقَامَةَ الْإِمَامِ مُجْزِئَةٌ »)."
+      effet_si_omis: "Dite assis, elle vaut (« فَإِنْ أَقَامَ جَالِسًا أَجْزَأَهُ ») ; la iqāma de l'imam vaut aussi (« وَإِقَامَةَ الْإِمَامِ مُجْزِئَةٌ »)."
     },
-    explication: "Mālik, interrogé sur celui qui est dans la mosquée et refait l'iqāma pour lui-même pendant qu'on la dit : « لَا » ; et s'il le fait, « هَذَا مُخَالِفٌ ». Ibn Rushd explique : « لِأَنَّ السُّنَّةَ أَنْ يُقِيمَ الْمُؤَذِّنُ لِلصَّلَاةِ دُونَ الْإِمَامِ وَالنَّاسِ ». Ce que doivent faire les gens pendant l'iqāma, c'est invoquer Dieu, « لِأَنَّهَا سَاعَةُ الدُّعَاءِ ».\n\nL'état du مُقِيم (mouqîm), celui qui dit l'iqāma : debout, et le passage dit ce qui se passe s'il est assis. Al-Ḥaṭṭāb : « وَالظَّاهِرُ أَنَّ ذَلِكَ مَطْلُوبٌ ابْتِدَاءً فَإِنْ أَقَامَ جَالِسًا أَجْزَأَهُ ». Ash-Shabībī : « وَصِفَةُ الْمُقِيمِ أَنْ يَكُونَ مُتَطَهِّرًا عَلَى الْمَشْهُورِ ». Pour l'اِسْتِقْبَالُ الْقِبْلَةِ (istiqbâlou l-qibla), Ibn ʿĀt : « وَيُسْتَحَبُّ التَّوَجُّهُ إلَى الْقِبْلَةِ فِي الْإِقَامَةِ عِنْدَنَا ».",
+    explication: "Mālik, interrogé sur celui qui est dans la mosquée et refait la iqāma pour lui-même pendant qu'on la dit : « لَا » ; et s'il le fait, « هَذَا مُخَالِفٌ ». Ibn Rushd explique : « لِأَنَّ السُّنَّةَ أَنْ يُقِيمَ الْمُؤَذِّنُ لِلصَّلَاةِ دُونَ الْإِمَامِ وَالنَّاسِ ». Ce que doivent faire les gens pendant la iqāma, c'est invoquer Dieu, « لِأَنَّهَا سَاعَةُ الدُّعَاءِ ».\n\nL'état du مُقِيم (mouqîm), celui qui dit la iqāma : debout, et le passage dit ce qui se passe s'il est assis. Al-Ḥaṭṭāb : « وَالظَّاهِرُ أَنَّ ذَلِكَ مَطْلُوبٌ ابْتِدَاءً فَإِنْ أَقَامَ جَالِسًا أَجْزَأَهُ ». Ash-Shabībī : « وَصِفَةُ الْمُقِيمِ أَنْ يَكُونَ مُتَطَهِّرًا عَلَى الْمَشْهُورِ ». Pour l'اِسْتِقْبَالُ الْقِبْلَةِ (istiqbâlou l-qibla), Ibn ʿĀt : « وَيُسْتَحَبُّ التَّوَجُّهُ إلَى الْقِبْلَةِ فِي الْإِقَامَةِ عِنْدَنَا ».",
     aqwal: [
-      { auteur: "Mālik (samāʿ d'Ibn al-Qāsim) ; Ibn Rushd", avis: "Ni l'imam ni les fidèles ne refont l'iqāma pour eux-mêmes ; c'est contraire à la sunna.", statut: "non_precise" },
+      { auteur: "Mālik (samāʿ d'Ibn al-Qāsim) ; Ibn Rushd", avis: "Ni l'imam ni les fidèles ne refont la iqāma pour eux-mêmes ; c'est contraire à la sunna.", statut: "non_precise" },
       { auteur: "Certains (rapportés par Ibn ʿArafa)", avis: "Ils tirent l'avis contraire de la riwāya d'Ibn Wahb (iʿtikāf) ; Ibn ʿArafa rejette cette déduction : « وَيُرَدُّ بِأَنَّ الْمُعْتَبَرَ فِي الْإِقَامَةِ الْكُلِّيَّةُ لَا الْجُزْئِيَّةُ ».", statut: "qawl" },
-      { auteur: "Certains (rapportés par Ibn ʿArafa)", avis: "Il est réprouvé que l'imam fasse l'iqāma pour lui-même ; Ibn ʿArafa : « لَا أَعْرِفُهُ ».", statut: "qawl" },
+      { auteur: "Certains (rapportés par Ibn ʿArafa)", avis: "Il est réprouvé que l'imam fasse la iqāma pour lui-même ; Ibn ʿArafa : « لَا أَعْرِفُهُ ».", statut: "qawl" },
       { auteur: "Un des maîtres (rapporté par Ibn Nājī)", avis: "Être debout est une condition pour le muqīm : « يُشْتَرَطُ فِيهِ أَنْ يَكُونَ قَائِمًا ».", statut: "non_precise" },
-      { auteur: "Ash-Shabībī", avis: "L'iqāma des hommes et la station debout pour elle comptent parmi les sunnas de la prière ; le muqīm est en état de pureté « عَلَى الْمَشْهُورِ ».", statut: "mashhur" },
+      { auteur: "Ash-Shabībī", avis: "La iqāma des hommes et la station debout pour elle comptent parmi les sunnas de la prière ; le muqīm est en état de pureté « عَلَى الْمَشْهُورِ ».", statut: "mashhur" },
       { auteur: "Ibn ʿĀt ; Ibn Hārūn", avis: "Ibn ʿĀt : se tourner vers la qibla est recommandé ; Ibn Hārūn : c'est contraire au sens apparent de la Mudawwana (« وَيُقِيمُونَ عَرْضًا »).", statut: "non_precise" }
     ],
     muatamad: "Confirmé pour l'état du muqīm : al-Dasūqī, « ذَكَرَ ح (al-Ḥaṭṭāb) أَنَّهُ يُنْدَبُ لِلْمُقِيمِ طَهَارَةٌ وَقِيَامٌ وَاسْتِقْبَالٌ » … « وَالْمُعْتَمَدُ مَا ذَكَرَهُ ح كَمَا فِي عبق (ʿAbd al-Bāqī az-Zurqānī) ».",
@@ -673,30 +676,30 @@ App.data.ajouterFiches([
     tanbihat: [
       "Plusieurs muqīm à la fois : Ibn Nājī le déduit de la Mudawwana (« تَعَدُّدُ الْمُقِيمِ »), et al-Ḥaṭṭāb : « وَهُوَ ظَاهِرٌ ».",
       "Zarrūq (sur al-Irshād) : « وَالدُّعَاءُ عِنْدَهَا مُسْتَحَبٌّ ».",
-      "Zarrūq (sur la Waghlīsiyya) : on ne répète pas les paroles de l'iqāma (pas de حِكَايَة, hikâya) ; aṭ-Ṭirāz laisse pourtant entendre que l'imam répond au muezzin pendant qu'il attend : « يُجَاوِبُ الْإِمَامُ الْمُؤَذِّنَ ».",
-      "« Ils font l'iqāma de travers » (« عَرْضًا ») : à Médine, les muezzins sortaient avec l'imam, dont la maison était à l'est ou à l'ouest de la mosquée ; al-Ḥaṭṭāb y voit que le demandé reste de se tourner vers la qibla."
+      "Zarrūq (sur la Waghlīsiyya) : on ne répète pas les paroles de la iqāma (pas de حِكَايَة, hikâya) ; aṭ-Ṭirāz laisse pourtant entendre que l'imam répond au muezzin pendant qu'il attend : « يُجَاوِبُ الْإِمَامُ الْمُؤَذِّنَ ».",
+      "« Ils font la iqāma de travers » (« عَرْضًا ») : à Médine, les muezzins sortaient avec l'imam, dont la maison était à l'est ou à l'ouest de la mosquée ; al-Ḥaṭṭāb y voit que le demandé reste de se tourner vers la qibla."
     ],
     divergences: [
       "Point à comparer — la pureté du muqīm. Al-Dasūqī : « ذَكَرَ ح أَنَّهُ يُنْدَبُ لِلْمُقِيمِ طَهَارَةٌ وَقِيَامٌ وَاسْتِقْبَالٌ », tandis qu'Ibn ʿArafa, d'après la glose d'al-Barmūnī, fait du wuḍūʾ une condition (« أَنَّ الْوُضُوءَ شَرْطٌ فِيهَا بِخِلَافِ الْأَذَانِ ») ; il retient al-Ḥaṭṭāb, puis ajoute : « لَكِنَّ الَّذِي فِي بْن (al-Bunānī) أَنَّ مَا قَالَهُ ابْنُ عَرَفَةَ هُوَ ظَاهِرُ الْمُدَوَّنَةِ ». Le passage d'al-Ḥaṭṭāb rapporte la pureté par ash-Shabībī (« مُتَطَهِّرًا عَلَى الْمَشْهُورِ »).",
-      "Complément — al-Māzirī et as-Suyūrī faisaient leur propre iqāma. Al-Dasūqī (d'après al-Bunānī) : « كَانَ السُّيُورِيُّ يُقِيمُ لِنَفْسِهِ وَلَا يَكْتَفِي بِإِقَامَةِ الْمُؤَذِّنِ », parce que l'iqāma demande une intention que l'homme du commun n'a pas ; son maître al-ʿAdawī répond : « وَالْحَقُّ أَنَّ الْإِقَامَةَ يَكْفِي فِيهَا نِيَّةُ الْفِعْلِ كَالْأَذَانِ وَلَا تَتَوَقَّفُ عَلَى نِيَّةِ الْقُرْبَةِ ».",
+      "Complément — al-Māzirī et as-Suyūrī faisaient leur propre iqāma. Al-Dasūqī (d'après al-Bunānī) : « كَانَ السُّيُورِيُّ يُقِيمُ لِنَفْسِهِ وَلَا يَكْتَفِي بِإِقَامَةِ الْمُؤَذِّنِ », parce que la iqāma demande une intention que l'homme du commun n'a pas ; son maître al-ʿAdawī répond : « وَالْحَقُّ أَنَّ الْإِقَامَةَ يَكْفِي فِيهَا نِيَّةُ الْفِعْلِ كَالْأَذَانِ وَلَا تَتَوَقَّفُ عَلَى نِيَّةِ الْقُرْبَةِ ».",
       "Concordance — la station debout du muqīm. Al-Dasūqī : « وَأَمَّا هُوَ فَتَقَدَّمَ أَنَّهُ يُنْدَبُ قِيَامُهُ حَالَ الْإِقَامَةِ »."
     ],
-    exemple: "Le muezzin se lève, en état de pureté, tourné vers la qibla, et dit l'iqāma. L'imam et les fidèles ne la redisent pas pour eux-mêmes : ils invoquent Dieu à voix basse. Un jour, le muezzin, blessé à la jambe, la dit assis : elle vaut.",
+    exemple: "Le muezzin se lève, en état de pureté, tourné vers la qibla, et dit la iqāma. L'imam et les fidèles ne la redisent pas pour eux-mêmes : ils invoquent Dieu à voix basse. Un jour, le muezzin, blessé à la jambe, la dit assis : elle vaut.",
     erreurs_frequentes: [
-      "Redire l'iqāma pour soi pendant que le muezzin la dit.",
-      "Croire que l'iqāma de l'imam lui-même ne vaut pas.",
+      "Redire la iqāma pour soi pendant que le muezzin la dit.",
+      "Croire que la iqāma de l'imam lui-même ne vaut pas.",
       "Croire qu'une iqāma dite assis est nulle."
     ],
     termes: [
-      { ar: "مُقِيم", translit: "mouqîm", def: "Celui qui dit l'iqāma." },
-      { ar: "نِيَّةُ الْقُرْبَةِ", translit: "niyyatou l-qourba", def: "Intention de faire l'acte pour se rapprocher de Dieu ; pour al-ʿAdawī, l'iqāma n'en dépend pas : l'intention de faire l'acte suffit." },
-      { ar: "حِكَايَة", translit: "hikâya", def: "Le fait de répéter les paroles de l'appel ; Zarrūq l'écarte pour l'iqāma." }
+      { ar: "مُقِيم", translit: "mouqîm", def: "Celui qui dit la iqāma." },
+      { ar: "نِيَّةُ الْقُرْبَةِ", translit: "niyyatou l-qourba", def: "Intention de faire l'acte pour se rapprocher de Dieu ; pour al-ʿAdawī, la iqāma n'en dépend pas : l'intention de faire l'acte suffit." },
+      { ar: "حِكَايَة", translit: "hikâya", def: "Le fait de répéter les paroles de l'appel ; Zarrūq l'écarte pour la iqāma." }
     ],
     quiz: [
-      { q: "Qui fait l'iqāma pour le groupe, selon la sunna rapportée par Ibn Rushd ?", choix: ["Chaque fidèle pour lui-même", "Le muezzin", "La femme la plus âgée", "Le plus jeune des présents"], bonne: 1, explication: "« لِأَنَّ السُّنَّةَ أَنْ يُقِيمَ الْمُؤَذِّنُ لِلصَّلَاةِ دُونَ الْإِمَامِ وَالنَّاسِ »." },
-      { q: "Que font les fidèles pendant que le muezzin dit l'iqāma ?", choix: ["Ils invoquent Dieu", "Ils la redisent pour eux-mêmes", "Ils récitent la Fātiḥa", "Ils sortent de la mosquée"], bonne: 0, explication: "« وَإِنَّمَا الَّذِي يَجِبُ لِلنَّاسِ فِي حَالِ الْإِقَامَةِ أَنْ يَدْعُوَ؛ لِأَنَّهَا سَاعَةُ الدُّعَاءِ »." },
-      { q: "Mise en situation : le muezzin, malade, dit l'iqāma assis. Que vaut-elle ?", choix: ["Elle est nulle", "Elle vaut seulement pour lui", "Il faut que l'imam la refasse", "Elle vaut, même si la station debout est demandée au départ"], bonne: 3, explication: "« وَالظَّاهِرُ أَنَّ ذَلِكَ مَطْلُوبٌ ابْتِدَاءً فَإِنْ أَقَامَ جَالِسًا أَجْزَأَهُ »." },
-      { q: "Selon al-Dasūqī, quel avis est retenu sur la pureté de celui qui dit l'iqāma ?", choix: ["Elle est une condition (Ibn ʿArafa)", "Elle est sans importance", "Elle est recommandée, comme le rapporte al-Ḥaṭṭāb", "Elle n'est demandée que le vendredi"], bonne: 2, explication: "« وَالْمُعْتَمَدُ مَا ذَكَرَهُ ح كَمَا فِي عبق »." }
+      { q: "Qui fait la iqāma pour le groupe, selon la sunna rapportée par Ibn Rushd ?", choix: ["Chaque fidèle pour lui-même", "Le muezzin", "La femme la plus âgée", "Le plus jeune des présents"], bonne: 1, explication: "« لِأَنَّ السُّنَّةَ أَنْ يُقِيمَ الْمُؤَذِّنُ لِلصَّلَاةِ دُونَ الْإِمَامِ وَالنَّاسِ »." },
+      { q: "Que font les fidèles pendant que le muezzin dit la iqāma ?", choix: ["Ils invoquent Dieu", "Ils la redisent pour eux-mêmes", "Ils récitent la Fātiḥa", "Ils sortent de la mosquée"], bonne: 0, explication: "« وَإِنَّمَا الَّذِي يَجِبُ لِلنَّاسِ فِي حَالِ الْإِقَامَةِ أَنْ يَدْعُوَ؛ لِأَنَّهَا سَاعَةُ الدُّعَاءِ »." },
+      { q: "Mise en situation : le muezzin, malade, dit la iqāma assis. Que vaut-elle ?", choix: ["Elle est nulle", "Elle vaut seulement pour lui", "Il faut que l'imam la refasse", "Elle vaut, même si la station debout est demandée au départ"], bonne: 3, explication: "« وَالظَّاهِرُ أَنَّ ذَلِكَ مَطْلُوبٌ ابْتِدَاءً فَإِنْ أَقَامَ جَالِسًا أَجْزَأَهُ »." },
+      { q: "Selon al-Dasūqī, quel avis est retenu sur la pureté de celui qui dit la iqāma ?", choix: ["Elle est une condition (Ibn ʿArafa)", "Elle est sans importance", "Elle est recommandée, comme le rapporte al-Ḥaṭṭāb", "Elle n'est demandée que le vendredi"], bonne: 2, explication: "« وَالْمُعْتَمَدُ مَا ذَكَرَهُ ح كَمَا فِي عبق »." }
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "464–466" },
     alertes: [
@@ -709,26 +712,26 @@ App.data.ajouterFiches([
     kitab: "sal", bab: "01", fasl: "02", ordre: 37,
     titre: "Le retardataire, celui qui prie chez lui, et la sortie de la mosquée après l'appel",
     titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ — إقَامَةُ الْمُنْفَرِدِ وَالْخُرُوجُ بَعْدَ الْأَذَانِ",
-    objectif: "Savoir quand l'iqāma du groupe suffit ou non, ce que dit l'école de la sortie de la mosquée après l'appel, et la règle de l'iqāma quand on joint deux prières.",
+    objectif: "Savoir quand la iqāma du groupe suffit ou non, ce que dit l'école de la sortie de la mosquée après l'appel, et la règle de la iqāma quand on joint deux prières.",
     matn: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ",
-    regle_pratique: "Celui qui arrive dans une mosquée après la prière du groupe, ou qui prie chez lui, dit sa propre iqāma : celle du groupe ne lui suffit pas ; quand on joint deux prières, on dit l'iqāma pour chacune ; et après l'appel, on ne quitte pas la mosquée sans intention d'y revenir.",
+    regle_pratique: "Celui qui arrive dans une mosquée après la prière du groupe, ou qui prie chez lui, dit sa propre iqāma : celle du groupe ne lui suffit pas ; quand on joint deux prières, on dit la iqāma pour chacune ; et après l'appel, on ne quitte pas la mosquée sans intention d'y revenir.",
     qualification: {
       hukm: "sunna",
       nature: "autre",
-      effet_si_omis: "La prière reste valide (fiche 36). Sortir de la mosquée après l'appel est réprouvé, et interdit une fois l'iqāma dite (« إنَّمَا يَحْرُمُ الْخُرُوجُ بِالْإِقَامَةِ »)."
+      effet_si_omis: "La prière reste valide (fiche 36). Sortir de la mosquée après l'appel est réprouvé, et interdit une fois la iqāma dite (« إنَّمَا يَحْرُمُ الْخُرُوجُ بِالْإِقَامَةِ »)."
     },
-    explication: "La Mudawwana : « وَمَنْ دَخَلَ مَسْجِدًا قَدْ صَلَّى أَهْلُهُ فَلْيَبْتَدِئْ الْإِقَامَةَ لِنَفْسِهِ » ; et : « وَمَنْ صَلَّى فِي بَيْتِهِ لَمْ تُجْزِهِ إقَامَةُ أَهْلِ الْمِصْرِ ». La raison, selon Sanad : « فَإِنَّهُ إذَا كَانَ لَيْسَ مَعَهُمْ فِي صَلَاةٍ لَمْ تُجْزِهِ إقَامَتُهُمْ ».\n\nCelui qui rejoint l'imam est dans sa prière : l'iqāma du groupe lui suffit. An-Nawādir : « وَمَنْ دَخَلَ بِتَكْبِيرَةٍ فِي آخِرِ جُلُوسِ الْإِمَامِ فَلَا يُقِيمُ ». Mais celui qui arrive au vendredi quand l'imam est dans la dernière prosternation, sans entrer avec lui, prie seul : « يُقِيمُ لِنَفْسِهِ وَلَا يُجْزِئُهُ إقَامَةُ النَّاسِ ».\n\nLe جَمْع (jamʿ), joindre deux prières en un seul temps : al-Māzirī, « وَاتَّفَقَ عِنْدَنَا أَنَّهُ يُقَامُ لِكُلِّ صَلَاةٍ ». Pour l'adhān, l'avis répandu est d'appeler pour chacune.\n\nSortir de la mosquée après l'appel : Saʿīd ibn al-Musayyab retint un pèlerin qui voulait partir ; il partit quand même, tomba de sa monture et se brisa un membre. Ibn Rushd y voit « عُقُوبَةٌ مُعَجَّلَةٌ ». Celui qui sort par refus de la prière est un مُنَافِق (mounâfiq), un hypocrite.",
+    explication: "La Mudawwana : « وَمَنْ دَخَلَ مَسْجِدًا قَدْ صَلَّى أَهْلُهُ فَلْيَبْتَدِئْ الْإِقَامَةَ لِنَفْسِهِ » ; et : « وَمَنْ صَلَّى فِي بَيْتِهِ لَمْ تُجْزِهِ إقَامَةُ أَهْلِ الْمِصْرِ ». La raison, selon Sanad : « فَإِنَّهُ إذَا كَانَ لَيْسَ مَعَهُمْ فِي صَلَاةٍ لَمْ تُجْزِهِ إقَامَتُهُمْ ».\n\nCelui qui rejoint l'imam est dans sa prière : la iqāma du groupe lui suffit. An-Nawādir : « وَمَنْ دَخَلَ بِتَكْبِيرَةٍ فِي آخِرِ جُلُوسِ الْإِمَامِ فَلَا يُقِيمُ ». Mais celui qui arrive au vendredi quand l'imam est dans la dernière prosternation, sans entrer avec lui, prie seul : « يُقِيمُ لِنَفْسِهِ وَلَا يُجْزِئُهُ إقَامَةُ النَّاسِ ».\n\nLe جَمْع (jamʿ), joindre deux prières en un seul temps : al-Māzirī, « وَاتَّفَقَ عِنْدَنَا أَنَّهُ يُقَامُ لِكُلِّ صَلَاةٍ ». Pour l'adhān, l'avis répandu est d'appeler pour chacune.\n\nSortir de la mosquée après l'appel : Saʿīd ibn al-Musayyab retint un pèlerin qui voulait partir ; il partit quand même, tomba de sa monture et se brisa un membre. Ibn Rushd y voit « عُقُوبَةٌ مُعَجَّلَةٌ ». Celui qui sort par refus de la prière est un مُنَافِق (mounâfiq), un hypocrite.",
     aqwal: [
       { auteur: "Mālik (Mudawwana) ; Sanad", avis: "Celui qui arrive après la prière du groupe dit sa propre iqāma ; Sanad : « يَقْتَضِي أَنَّهَا مُتَأَكَّدَةٌ فِي حَقِّهِ ».", statut: "non_precise" },
       { auteur: "Mālik (al-Mabsūṭ) ; Ibn Ḥabīb (al-Wāḍiḥa)", avis: "« يُقِيمُ لِنَفْسِهِ أَحَبُّ إلَيَّ » : recommandée ; Ibn Ḥabīb pour celui qui prie seul : « فَإِنْ أَقَامَ فَحَسَنٌ ».", statut: "qawl" },
       { auteur: "Al-Lakhmī", avis: "« اسْتَحَبَّهُ وَلَمْ يَرَهُ سُنَّةً ».", statut: "qawl" },
-      { auteur: "Ibn Maslama", avis: "« إنَّمَا الْإِقَامَةُ لِمَنْ يَؤُمُّ » : l'imam fait l'iqāma pour lui et pour ceux qui viennent après lui ; al-Māzirī y voit un écho de l'avis d'une autre école.", statut: "qawl" },
-      { auteur: "Al-Māzirī", avis: "« وَمَذْهَبُ مَالِكٍ أَنَّهُ يُخَاطِبُ بِهَا » : celui qui prie seul est concerné par l'iqāma.", statut: "non_precise" },
+      { auteur: "Ibn Maslama", avis: "« إنَّمَا الْإِقَامَةُ لِمَنْ يَؤُمُّ » : l'imam fait la iqāma pour lui et pour ceux qui viennent après lui ; al-Māzirī y voit un écho de l'avis d'une autre école.", statut: "qawl" },
+      { auteur: "Al-Māzirī", avis: "« وَمَذْهَبُ مَالِكٍ أَنَّهُ يُخَاطِبُ بِهَا » : celui qui prie seul est concerné par la iqāma.", statut: "non_precise" },
       { auteur: "Ibn al-Ḥājib ; at-Tawḍīḥ", avis: "Dans la jonction, on appelle pour chaque prière : « مَشْهُورُهَا: يُؤَذِّنُ لِكُلِّ صَلَاةٍ مِنْهَا » ; d'autres : pas d'appel, ou un appel pour la première seulement.", statut: "mashhur" },
       { auteur: "Ibn ʿAbd al-Barr", avis: "Il n'est pas permis de sortir de la mosquée après l'appel, sauf pour faire ses ablutions avec l'intention de revenir : « فَلَا يَحِلُّ لَهُ الْخُرُوجُ مِنْ الْمَسْجِدِ بِإِجْمَاعٍ ».", statut: "non_precise" }
     ],
-    muatamad: "Confirmé pour celui qui prie seul : al-Dardīr, la sunna de l'iqāma « عَيْنًا عَلَى كُلِّ ذَكَرٍ بَالِغٍ يُصَلِّي فَذًّا » ; le retardataire, la prière à la maison, la jonction et la sortie de la mosquée ne sont pas traités par le passage fourni d'al-Dardīr / al-Dasūqī.",
-    tarjih_hattab: "Sur la sortie de la mosquée, « لَا يَحِلُّ » veut dire réprouvé (« أَيْ: يُكْرَهُ لَهُ الْخُرُوجُ ») ; le sens apparent d'interdiction ne vaut qu'après l'iqāma : « وَلَيْسَ كَذَلِكَ إنَّمَا يَحْرُمُ الْخُرُوجُ بِالْإِقَامَةِ وَأَمَّا قَبْلَهَا فَيَجُوزُ ». Et sur la prière à la maison : « وَوَجْهُ الْمَذْهَبِ ظَاهِرٌ ».",
+    muatamad: "Confirmé pour celui qui prie seul : al-Dardīr, la sunna de la iqāma « عَيْنًا عَلَى كُلِّ ذَكَرٍ بَالِغٍ يُصَلِّي فَذًّا » ; le retardataire, la prière à la maison, la jonction et la sortie de la mosquée ne sont pas traités par le passage fourni d'al-Dardīr / al-Dasūqī.",
+    tarjih_hattab: "Sur la sortie de la mosquée, « لَا يَحِلُّ » veut dire réprouvé (« أَيْ: يُكْرَهُ لَهُ الْخُرُوجُ ») ; le sens apparent d'interdiction ne vaut qu'après la iqāma : « وَلَيْسَ كَذَلِكَ إنَّمَا يَحْرُمُ الْخُرُوجُ بِالْإِقَامَةِ وَأَمَّا قَبْلَهَا فَيَجُوزُ ». Et sur la prière à la maison : « وَوَجْهُ الْمَذْهَبِ ظَاهِرٌ ».",
     tanbihat: [
       "Ibn Rushd : « بَلَغَنِي » d'Ibn al-Musayyab remonte au Prophète ﷺ, « إذْ لَا يُقَالُ مِثْلُهُ بِالرَّأْيِ ».",
       "Abū Hurayra, voyant un homme sortir de la mosquée après l'appel : « أَمَّا هَذَا فَقَدْ عَصَى أَبَا الْقَاسِمِ » (at-Tamhīd).",
@@ -736,12 +739,12 @@ App.data.ajouterFiches([
       "Ibn ʿAbd as-Salām : l'appel pour chaque prière vaut que la jonction soit une sunna, comme à ʿArafa, ou une permission, comme la nuit de pluie ; al-Lakhmī et d'autres y ajoutent la jonction en voyage. Le détail viendra au chapitre du raccourcissement et de la jonction."
     ],
     divergences: [
-      "Complément — celui qui prie seul. Al-Dardīr fait de l'iqāma une sunna individuelle pour l'homme pubère qui prie seul (« عَيْنًا عَلَى كُلِّ ذَكَرٍ بَالِغٍ يُصَلِّي فَذًّا »), là où al-Ḥaṭṭāb rapporte aussi l'avis d'al-Lakhmī (« اسْتَحَبَّهُ وَلَمْ يَرَهُ سُنَّةً »).",
-      "Concordance — l'iqāma du groupe pour qui est avec lui. Al-Dasūqī (d'après al-Bunānī) : « سَمِعَ ابْنَ الْقَاسِمِ لَا يُقِيمُ أَحَدٌ لِنَفْسِهِ بَعْدَ الْإِقَامَةِ » ; al-Ḥaṭṭāb : celui qui entre avec l'imam « فَلَا يُقِيمُ »."
+      "Complément — celui qui prie seul. Al-Dardīr fait de la iqāma une sunna individuelle pour l'homme pubère qui prie seul (« عَيْنًا عَلَى كُلِّ ذَكَرٍ بَالِغٍ يُصَلِّي فَذًّا »), là où al-Ḥaṭṭāb rapporte aussi l'avis d'al-Lakhmī (« اسْتَحَبَّهُ وَلَمْ يَرَهُ سُنَّةً »).",
+      "Concordance — la iqāma du groupe pour qui est avec lui. Al-Dasūqī (d'après al-Bunānī) : « سَمِعَ ابْنَ الْقَاسِمِ لَا يُقِيمُ أَحَدٌ لِنَفْسِهِ بَعْدَ الْإِقَامَةِ » ; al-Ḥaṭṭāb : celui qui entre avec l'imam « فَلَا يُقِيمُ »."
     ],
-    exemple: "Un homme arrive à la mosquée après la prière du ʿaṣr en groupe : il dit sa propre iqāma, à voix basse, et prie seul. En voyage, il joint le ẓuhr et le ʿaṣr : il dit l'iqāma avant chacune. Assis à la mosquée quand l'appel retentit, il n'en sort pas sans intention d'y revenir.",
+    exemple: "Un homme arrive à la mosquée après la prière du ʿaṣr en groupe : il dit sa propre iqāma, à voix basse, et prie seul. En voyage, il joint le ẓuhr et le ʿaṣr : il dit la iqāma avant chacune. Assis à la mosquée quand l'appel retentit, il n'en sort pas sans intention d'y revenir.",
     erreurs_frequentes: [
-      "Croire que l'iqāma faite pour le groupe suffit à celui qui prie seul après lui, ou chez lui.",
+      "Croire que la iqāma faite pour le groupe suffit à celui qui prie seul après lui, ou chez lui.",
       "Dire une seule iqāma pour deux prières jointes.",
       "Quitter la mosquée après l'appel sans intention de revenir."
     ],
@@ -750,16 +753,116 @@ App.data.ajouterFiches([
       { ar: "مُنَافِق", translit: "mounâfiq", def: "Hypocrite : celui qui montre la foi sans l'avoir ; Ibn Rushd nomme ainsi celui qui quitte la mosquée par refus de la prière." }
     ],
     quiz: [
-      { q: "Un homme arrive dans une mosquée après la prière du groupe. Que dit la Mudawwana ?", choix: ["Il dit sa propre iqāma", "L'iqāma du groupe lui suffit", "Il ne prie pas sans groupe", "Il refait l'adhān à voix haute"], bonne: 0, explication: "« وَمَنْ دَخَلَ مَسْجِدًا قَدْ صَلَّى أَهْلُهُ فَلْيَبْتَدِئْ الْإِقَامَةَ لِنَفْسِهِ »." },
-      { q: "Quand on joint deux prières, combien d'iqāma dit-on ?", choix: ["Aucune", "Une seule, avant la première", "Une seule, avant la seconde", "Une pour chaque prière"], bonne: 3, explication: "Al-Māzirī : « وَاتَّفَقَ عِنْدَنَا أَنَّهُ يُقَامُ لِكُلِّ صَلَاةٍ »." },
-      { q: "Mise en situation : vous entrez dans la mosquée et rejoignez l'imam par la takbīr pendant son dernier assis. Dites-vous l'iqāma ?", choix: ["Oui, avant de le rejoindre", "Oui, après son salut", "Non : vous êtes dans sa prière", "Oui, à voix haute"], bonne: 2, explication: "« وَمَنْ دَخَلَ بِتَكْبِيرَةٍ فِي آخِرِ جُلُوسِ الْإِمَامِ فَلَا يُقِيمُ »." },
-      { q: "Selon al-Ḥaṭṭāb, à partir de quand est-il interdit de sortir de la mosquée ?", choix: ["Dès l'entrée du temps", "Une fois l'iqāma dite", "Dès le début de l'adhān", "Jamais"], bonne: 1, explication: "« إنَّمَا يَحْرُمُ الْخُرُوجُ بِالْإِقَامَةِ وَأَمَّا قَبْلَهَا فَيَجُوزُ »." }
+      { q: "Un homme arrive dans une mosquée après la prière du groupe. Que dit la Mudawwana ?", choix: ["Il dit sa propre iqāma", "La iqāma du groupe lui suffit", "Il ne prie pas sans groupe", "Il refait l'adhān à voix haute"], bonne: 0, explication: "« وَمَنْ دَخَلَ مَسْجِدًا قَدْ صَلَّى أَهْلُهُ فَلْيَبْتَدِئْ الْإِقَامَةَ لِنَفْسِهِ »." },
+      { q: "Quand on joint deux prières, combien de iqāma dit-on ?", choix: ["Aucune", "Une seule, avant la première", "Une seule, avant la seconde", "Une pour chaque prière"], bonne: 3, explication: "Al-Māzirī : « وَاتَّفَقَ عِنْدَنَا أَنَّهُ يُقَامُ لِكُلِّ صَلَاةٍ »." },
+      { q: "Mise en situation : vous entrez dans la mosquée et rejoignez l'imam par la takbīr pendant son dernier assis. Dites-vous la iqāma ?", choix: ["Oui, avant de le rejoindre", "Oui, après son salut", "Non : vous êtes dans sa prière", "Oui, à voix haute"], bonne: 2, explication: "« وَمَنْ دَخَلَ بِتَكْبِيرَةٍ فِي آخِرِ جُلُوسِ الْإِمَامِ فَلَا يُقِيمُ »." },
+      { q: "Selon al-Ḥaṭṭāb, à partir de quand est-il interdit de sortir de la mosquée ?", choix: ["Dès l'entrée du temps", "Une fois la iqāma dite", "Dès le début de l'adhān", "Jamais"], bonne: 1, explication: "« إنَّمَا يَحْرُمُ الْخُرُوجُ بِالْإِقَامَةِ وَأَمَّا قَبْلَهَا فَيَجُوزُ »." }
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "466–468" },
     alertes: [
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 199 (Shamela 21604, page 198)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-99 */
+  {
+    id: "sal-01-02-38",
+    kitab: "sal", bab: "01", fasl: "02", ordre: 38,
+    titre: "Se lever pour la prière, pendant ou après la iqāma",
+    titre_ar: "وَلْيَقُمْ مَعَهَا أَوْ بَعْدَهَا بِقَدْرِ الطَّاقَةِ",
+    objectif: "Savoir à quel moment celui qui va prier se lève pendant la iqāma, et ce que dit l'école des moments fixés par d'autres.",
+    matn: "وَلْيَقُمْ مَعَهَا أَوْ بَعْدَهَا بِقَدْرِ الطَّاقَةِ",
+    regle_pratique: "Celui qui va prier se lève pendant la iqāma ou après, selon ses forces : l'école ne fixe aucun moment précis ; on se lève de façon à être dans le rang quand la iqāma finit.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Le passage ne prévoit aucune conséquence."
+    },
+    explication: "Le verbe du matn vient de « se lever » (قِيَام, qiyâm). Al-Ḥaṭṭāb : « يَعْنِي أَنَّهُ لَا تَحْدِيدَ عِنْدَنَا فِي وَقْتِ قِيَامِ الْمُصَلِّي لِلصَّلَاةِ حَالَ الْإِقَامَةِ كَمَا يَقُولُهُ غَيْرُنَا ». La mesure est la طَاقَة (tâqa), la force de chacun.\n\nLa Mudawwana : « وَكَانَ مَالِكٌ لَا يُوَقِّتُ وَقْتًا إذَا أُقِيمَتْ الصَّلَاةُ يَقُومُونَ عِنْدَ ذَلِكَ » ; il disait : « عَلَى قَدْرِ طَاقَةِ النَّاسِ فَمِنْهُمْ الْقَوِيُّ، وَمِنْهُمْ الضَّعِيفُ ». Interrogé sur le moment où les gens se lèvent, Mālik répond (al-Majmūʿa, rapporté par an-Nawādir) : « مَا سَمِعْتُ فِيهِ حَدًّا وَلْيَقُومُوا بِقَدْرِ مَا اسْتَوَتْ الصُّفُوفُ وَفَرَغَتْ الْإِقَامَةُ ».\n\nD'autres fixent un moment. Ibn ʿUmar ne se levait pas avant d'entendre « qad qâmati s-salâ » (Ibn Ḥabīb). Abū Ḥanīfa : à « hayya ʿalâ l-falâh », « كَبَّرَ الْإِمَامُ ». Saʿīd : on se lève au premier « Allâhou akbar », les rangs sont droits à « hayya ʿalâ s-salâh », et l'imam fait la takbīr à « lâ ilâha illâ Llâh ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana ; al-Majmūʿa, par an-Nawādir)", avis: "Pas de moment fixé : chacun se lève selon ses forces, de façon que les rangs soient droits quand la iqāma finit.", statut: "non_precise" },
+      { auteur: "Ibn ʿUmar (rapporté par Ibn Ḥabīb)", avis: "Il ne se levait pas avant d'entendre « qad qâmati s-salâ ».", statut: "qawl" },
+      { auteur: "Abū Ḥanīfa (rapporté par al-Ḥaṭṭāb)", avis: "L'imam fait la takbīr à « hayya ʿalâ l-falâh ».", statut: "qawl" },
+      { auteur: "Saʿīd (Ibn Jubayr selon al-Dasūqī)", avis: "On se lève au premier « Allâhou akbar » ; les rangs sont droits à « hayya ʿalâ s-salâh » ; la takbīr se fait à « lâ ilâha illâ Llâh ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (وَلْيُقِمْ) مَرِيدُ الصَّلَاةِ أَيْ يَشْرَعُ فِي الْقِيَامِ (مَعَهَا) أَوَّلَهَا أَوْ أَثْنَاءَهَا أَوْ آخِرَهَا (أَوْ بَعْدَهَا) » … « فَلَا يُحَدُّ الْقِيَامُ بِحَدٍّ » ; al-Dasūqī : « أَيْ نَدْبًا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Farʿ d'al-Ḥaṭṭāb, d'après al-Zāhī, sur le verset « وَسَبِّحْ بِحَمْدِ رَبِّكَ حِينَ تَقُومُ » [aṭ-Ṭūr : 48] : « فَحَقٌّ عَلَى كُلِّ قَائِمٍ لِلصَّلَاةِ أَنْ يَقُولَ سُبْحَانَ رَبِّيَ الْعَظِيمِ وَبِحَمْدِهِ ».",
+      "Le passage s'adresse à celui qui va prier ; celui qui dit la iqāma se tient déjà debout (voir la fiche 37c)."
+    ],
+    divergences: [
+      "Concordance — pas de moment fixé. Al-Ḥaṭṭāb : « لَا تَحْدِيدَ عِنْدَنَا ». Al-Dardīr : « فَلَا يُحَدُّ الْقِيَامُ بِحَدٍّ بَلْ (بِقَدْرِ الطَّاقَةِ) ».",
+      "Complément — qui est visé. Al-Dasūqī : « وَقَوْلُهُ مَرِيدُ الصَّلَاةِ أَيْ غَيْرُ الْمُقِيمِ وَأَمَّا هُوَ فَتَقَدَّمَ أَنَّهُ يُنْدَبُ قِيَامُهُ حَالَ الْإِقَامَةِ ».",
+      "Point à comparer — l'avis d'Abū Ḥanīfa. Al-Ḥaṭṭāb lui prête la takbīr de l'imam à « hayya ʿalâ l-falâh » (« كَبَّرَ الْإِمَامُ ») ; al-Dasūqī lui prête le fait de se lever à ce moment : « فَإِنَّهُ يَقُولُ يَقُومُ عِنْدَ حَيَّ عَلَى الْفَلَاحِ ».",
+      "Point à comparer — le statut. Al-Dasūqī : « أَيْ نَدْبًا ». Al-Zurqānī (témoin, sans voyelles) : « وجوبًا إن كان بمسجد والإقامة لراتبة ». La fiche suit al-Dasūqī."
+    ],
+    exemple: "Pendant la iqāma, un jeune homme se lève dès les premières formules ; un vieil homme fatigué se lève plus lentement et rejoint le rang à la fin de la iqāma. Tous deux suivent la règle : chacun se lève selon ses forces.",
+    erreurs_frequentes: [
+      "Croire qu'il faut absolument attendre une formule précise de la iqāma pour se lever.",
+      "Reprocher à un fidèle âgé de se lever seulement à la fin de la iqāma.",
+      "Lire le verbe du matn « وَلْيُقِمْ » (qu'il fasse la iqāma) : il s'agit de se lever."
+    ],
+    termes: [
+      { ar: "طَاقَة", translit: "tâqa", def: "Force, capacité : chacun se lève pour la prière selon la sienne." },
+      { ar: "قِيَام", translit: "qiyâm", def: "Le fait de se lever ou de se tenir debout ; ici, se lever pour la prière pendant la iqāma." }
+    ],
+    quiz: [
+      { q: "Selon Mālik, à quelle formule de la iqāma faut-il se lever ?", choix: ["Au premier « Allâhou akbar »", "À « hayya ʿalâ l-falâh »", "À aucune en particulier : chacun selon ses forces", "À « lâ ilâha illâ Llâh »"], bonne: 2, explication: "« وَكَانَ مَالِكٌ لَا يُوَقِّتُ وَقْتًا » ; « عَلَى قَدْرِ طَاقَةِ النَّاسِ »." },
+      { q: "Mise en situation : un fidèle âgé se lève lentement et n'est debout qu'à la fin de la iqāma. Qu'en dit l'école ?", choix: ["C'est conforme : on se lève selon ses forces", "Il aurait dû se lever au premier takbīr", "Sa prière est déconseillée", "Il doit refaire la iqāma"], bonne: 0, explication: "« فَمِنْهُمْ الْقَوِيُّ، وَمِنْهُمْ الضَّعِيفُ » ; al-Dardīr : « فَلَا يُحَدُّ الْقِيَامُ بِحَدٍّ »." },
+      { q: "Selon Mālik (al-Majmūʿa), quand les gens doivent-ils être debout ?", choix: ["Avant l'adhān", "Au début de la iqāma", "Après la takbīr de l'imam", "Quand les rangs sont droits et la iqāma finie"], bonne: 3, explication: "« وَلْيَقُومُوا بِقَدْرِ مَا اسْتَوَتْ الصُّفُوفُ وَفَرَغَتْ الْإِقَامَةُ »." },
+      { q: "Que dit al-Ḥaṭṭāb, d'après al-Zāhī, à celui qui se lève pour la prière ?", choix: ["Il dit « Allâhou akbar »", "Il dit « soubhâna rabbiya l-ʿazîmi wa bi-hamdih »", "Il garde le silence", "Il répète la iqāma"], bonne: 1, explication: "« فَحَقٌّ عَلَى كُلِّ قَائِمٍ لِلصَّلَاةِ أَنْ يَقُولَ سُبْحَانَ رَبِّيَ الْعَظِيمِ وَبِحَمْدِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "468" },
+    alertes: [
+      "Corrigé (campagne de correction) : matn (n° 874). Mawāhib (569/467), al-Dardīr (21604/199) et al-Kharashī (91/236) vocalisent « وَلْيُقِمْ » (de أَقَامَ, « qu'il fasse la iqāma ») ; Ibn Ghāzī (14605/56) et la ligne du matn de Minaḥ (21614/195) « وَلْيُقَمْ » ; le Mukhtaṣar seul (11355, p. 29) n'est pas vocalisé. Minaḥ précise dans son commentaire : « (وَلْيَقُمْ) بِفَتْحٍ فَضَمٍّ مِنْ الْقِيَامِ », et tous les commentaires l'expliquent par le fait de se lever (al-Ḥaṭṭāb « قِيَامِ الْمُصَلِّي », al-Dardīr « يَشْرَعُ فِي الْقِيَامِ »). Matn et titre arabe : « وَلْيَقُمْ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 200 (Shamela 21604, page 199) ; témoins : Minaḥ (21614/195), al-Kharashī (91/236), al-Zurqānī (14297, p. 291)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-02-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "02",
+    titre: "L'adhān et la iqāma",
+    quiz: [
+      { q: "Pour quelle prière fait-on l'adhān ?",
+        choix: ["Pour une prière obligatoire faite dans son temps choisi, par un groupe qui en attend d'autres", "Pour toute prière, même surérogatoire", "Pour les prières manquées seulement", "Pour la prière funéraire et les fêtes"],
+        bonne: 0,
+        explication: "Voir les fiches 01 à 03 : l'adhān est une sunna pour un groupe qui attend d'autres fidèles, pour une prière obligatoire faite dans son temps choisi ; il est déconseillé pour une prière manquée, une prière funéraire ou une prière de fête." },
+      { q: "Combien de fois dit-on les formules de l'adhān et celles de la iqāma ?",
+        choix: ["Une fois dans les deux", "Deux fois dans les deux", "Deux fois dans l'adhān, sauf la dernière ; une fois dans la iqāma, sauf le takbīr du début et de la fin", "Une fois dans l'adhān, deux fois dans la iqāma"],
+        bonne: 2,
+        explication: "Voir les fiches 05 et 35." },
+      { q: "Mise en situation : un muezzin veut faire l'adhān avant l'entrée du temps. Est-ce possible ?",
+        choix: ["Oui, pour toutes les prières", "Seulement pour le ṣubḥ, au dernier sixième de la nuit", "Jamais, même pour le ṣubḥ", "Seulement le vendredi"],
+        bonne: 1,
+        explication: "Voir les fiches 12 et 13a : fait avant le temps, l'adhān est interdit et ne compte pas, sauf celui du ṣubḥ, recommandé au dernier sixième de la nuit." },
+      { q: "Lequel de ces adhāns ne compte pas ?",
+        choix: ["Celui d'un aveugle digne de confiance", "Celui d'un esclave", "Celui fait sur une monture", "Celui d'une femme"],
+        bonne: 3,
+        explication: "Voir les fiches 16, 17b, 21 et 26 : l'adhān n'est valable que fait par un homme ; l'esclave et l'aveugle digne de confiance peuvent le faire, et l'adhān sur une monture est permis." },
+      { q: "Mise en situation : vous entendez l'adhān pendant une prière obligatoire. Que faites-vous ?",
+        choix: ["Vous le répétez en entier", "Vous le répétez jusqu'aux attestations", "Vous ne le répétez pas pendant la prière ; vous le répétez après avoir fini", "Vous interrompez la prière pour l'écouter"],
+        bonne: 2,
+        explication: "Voir la fiche 23f : pendant une prière surérogatoire on le répète ; pendant une prière obligatoire, non, et l'on répète après avoir fini." },
+      { q: "Un muezzin peut-il recevoir un salaire ?",
+        choix: ["Oui, pour l'adhān seul ou avec la direction de la prière ; c'est le salaire pour la seule direction de la prière qui est déconseillé", "Non, jamais", "Seulement pour diriger la prière", "Seulement s'il prie seul"],
+        bonne: 0,
+        explication: "Voir les fiches 31a à 31c : l'allocation du trésor public ou des biens de mainmorte n'est pas non plus déconseillée." },
+      { q: "Mise en situation : un homme a prié le ẓuhr sans iqāma, en la laissant exprès. Que vaut sa prière ?",
+        choix: ["Elle est nulle et doit être refaite à jamais", "Elle doit être refaite dans le temps", "Elle vaut s'il fait une prosternation d'oubli avant le salut", "Elle est valide ; il demande pardon à Dieu"],
+        bonne: 3,
+        explication: "Voir la fiche 36 : selon l'avis répandu, la prière est valide ; une prosternation d'oubli avant le salut pour la iqāma annulerait la prière." },
+      { q: "Que dit l'école de la iqāma de la femme qui prie seule ?",
+        choix: ["Elle est une sunna, comme pour l'homme", "Elle est recommandée, dite à voix basse et pour elle-même seulement", "Elle est interdite", "Elle la fait à voix haute pour le groupe s'il n'y a pas d'homme"],
+        bonne: 1,
+        explication: "Voir la fiche 37a : la femme ne fait jamais la iqāma pour le groupe." }
+    ],
+    alertes: [
+      "Synthèse sans fragment arabe : chaque explication renvoie aux fiches qui la fondent et ne dit pas plus que leur règle pratique (contrôle fait sur les 54 fiches du faṣl, parties sal-01-p5 à sal-01-p7)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-100 */
 ]);

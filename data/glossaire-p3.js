@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.16
+/* Données — Glossaire, partie 3 — v1.17
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -31,6 +31,7 @@
           et « رَاكِب » (glossaire-p3.js), déjà définis, restent dans les fiches seulement.
    v1.16 : 15 termes de l’unité 99 (sal-01-02-35 à -37d) ; « إِقَامَة », « عَامِد » (glossaire.js), « قَضَاء », « عَوْرَة » (glossaire-p2.js),
           « مُقِيم » et « حِكَايَة » (glossaire-p3.js), déjà définis, restent dans les fiches seulement.
+   v1.17 : 2 termes de l’unité 100 (sal-01-02-38) ; « la iqāma » harmonisé dans les définitions de l’unité 99.
 */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
@@ -214,20 +215,23 @@ App.data.ajouterTermes([
   { ar: "مُعِيد", translit: "mouʿîd", def: "Celui qui refait une prière déjà faite (ici, pour le mérite du groupe)." },
   { ar: "فَضْلُ الْجَمَاعَةِ", translit: "fadlou l-jamâʿa", def: "Le mérite de la prière faite en groupe, pour lequel on peut refaire en groupe une prière déjà faite seul." },
   /* Unité 99 — sal-01-02-35 à -37d */
-  { ar: "مُفْرَدَة", translit: "moufrada", def: "Dite une seule fois : se dit des formules de l'iqāma, sauf le takbīr." },
-  { ar: "تَثْنِيَة", translit: "tathniya", def: "Le fait de dire une formule deux fois ; dans l'iqāma, le takbīr du début et de la fin." },
-  { ar: "أُهْبَة", translit: "ouhba", def: "Préparation : l'iqāma prépare celui qui va prier (al-Māzirī)." },
-  { ar: "سُنَّةُ الْكِفَايَةِ", translit: "sounnatou l-kifâya", def: "Sunna collective : faite par l'un, elle vaut pour tout le groupe ; ainsi l'iqāma pour un groupe d'hommes (al-Dardīr)." },
-  { ar: "اِسْتِغْفَار", translit: "istighfâr", def: "Demander pardon à Dieu ; ici, pour l'iqāma laissée exprès." },
+  { ar: "مُفْرَدَة", translit: "moufrada", def: "Dite une seule fois : se dit des formules de la iqāma, sauf le takbīr." },
+  { ar: "تَثْنِيَة", translit: "tathniya", def: "Le fait de dire une formule deux fois ; dans la iqāma, le takbīr du début et de la fin." },
+  { ar: "أُهْبَة", translit: "ouhba", def: "Préparation : la iqāma prépare celui qui va prier (al-Māzirī)." },
+  { ar: "سُنَّةُ الْكِفَايَةِ", translit: "sounnatou l-kifâya", def: "Sunna collective : faite par l'un, elle vaut pour tout le groupe ; ainsi la iqāma pour un groupe d'hommes (al-Dardīr)." },
+  { ar: "اِسْتِغْفَار", translit: "istighfâr", def: "Demander pardon à Dieu ; ici, pour la iqāma laissée exprès." },
   { ar: "عَبَث", translit: "ʿabath", def: "Jeu, légèreté : laisser exprès une sunna de la prière est, pour un avis, un jeu avec la prière." },
   { ar: "حَسَن", translit: "hasan", def: "« Bien » : dans le Mukhtaṣar, ici, recommandé (mandūb)." },
-  { ar: "إِسْرَار", translit: "isrâr", def: "Dire à voix basse ; ainsi l'iqāma de celui qui prie seul." },
-  { ar: "جَهْر", translit: "jahr", def: "Dire à voix haute ; ainsi l'iqāma faite pour un groupe." },
+  { ar: "إِسْرَار", translit: "isrâr", def: "Dire à voix basse ; ainsi la iqāma de celui qui prie seul." },
+  { ar: "جَهْر", translit: "jahr", def: "Dire à voix haute ; ainsi la iqāma faite pour un groupe." },
   { ar: "تَكْبِيرَةُ الْإِحْرَامِ", translit: "takbîratou l-ihrâm", def: "La takbīr qui fait entrer en prière." },
-  { ar: "تَسْوِيَةُ الصُّفُوفِ", translit: "taswiyatou s-soufoûf", def: "L'alignement des rangs, que l'imam attend après l'iqāma." },
+  { ar: "تَسْوِيَةُ الصُّفُوفِ", translit: "taswiyatou s-soufoûf", def: "L'alignement des rangs, que l'imam attend après la iqāma." },
   { ar: "مِحْرَاب", translit: "mihrâb", def: "Niche de la mosquée où se place l'imam, face à la qibla." },
-  { ar: "نِيَّةُ الْقُرْبَةِ", translit: "niyyatou l-qourba", def: "Intention de faire l'acte pour se rapprocher de Dieu ; pour al-ʿAdawī, l'iqāma n'en dépend pas : l'intention de faire l'acte suffit." },
+  { ar: "نِيَّةُ الْقُرْبَةِ", translit: "niyyatou l-qourba", def: "Intention de faire l'acte pour se rapprocher de Dieu ; pour al-ʿAdawī, la iqāma n'en dépend pas : l'intention de faire l'acte suffit." },
   { ar: "جَمْع", translit: "jamʿ", def: "Jonction de deux prières en un seul temps (à ʿArafa, la nuit de pluie, en voyage)." },
-  { ar: "مُنَافِق", translit: "mounâfiq", def: "Hypocrite : celui qui montre la foi sans l'avoir ; Ibn Rushd nomme ainsi celui qui quitte la mosquée par refus de la prière." }
+  { ar: "مُنَافِق", translit: "mounâfiq", def: "Hypocrite : celui qui montre la foi sans l'avoir ; Ibn Rushd nomme ainsi celui qui quitte la mosquée par refus de la prière." },
+  /* Unité 100 — sal-01-02-38 */
+  { ar: "طَاقَة", translit: "tâqa", def: "Force, capacité : chacun se lève pour la prière selon la sienne." },
+  { ar: "قِيَام", translit: "qiyâm", def: "Le fait de se lever ou de se tenir debout ; ici, se lever pour la prière pendant la iqāma." }
 /* FIN-GLOSSAIRE */
 ]);

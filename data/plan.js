@@ -1,4 +1,4 @@
-/* Données — Plan du cours — v1.92 — squelette kitāb → bāb → faṣl → masʾala.
+/* Données — Plan du cours — v1.93 — squelette kitāb → bāb → faṣl → masʾala.
    Extrait du texte lu (étape 2), jamais écrit de mémoire ; enrichi au fil des unités, jamais réécrit de zéro.
    v1.1 : Module 0 (kitāb « int »), segments du matn de l'introduction de Khalīl lus dans Mawāhib al-Jalīl,
           tome 1, p. 33–36 (unité 1).
@@ -165,7 +165,9 @@
    v1.90 : titres de sal-01-02-24 à -30 alignés sur les fiches ; titre_ar de 25 et 27 corrigés (n° 858, 859) (unité 97).
    v1.91 : sal-01-02-31 découpé en 31a, 31b, 31c et sal-01-02-32 en 32a, 32b ; titres de 33 et 34 alignés sur les fiches ;
           titre_ar de 34 corrigé « مُعِيدٍ » (n° 863) (unité 98).
-   v1.92 : sal-01-02-37 découpé en 37a, 37b, 37c et 37d ; titre_ar de 35 corrigé « وَثُنِّيَ تَكْبِيرُهَا » (n° 868) (unité 99). */
+   v1.92 : sal-01-02-37 découpé en 37a, 37b, 37c et 37d ; titre_ar de 35 corrigé « وَثُنِّيَ تَكْبِيرُهَا » (n° 868) (unité 99).
+   v1.93 : faṣl sal-01-02 achevé : fiche de synthèse sal-01-02-syn (affichée par B2/B3 sans entrée au plan) ; titre_ar de 38
+          corrigé « وَلْيَقُمْ » (n° 874) ; « la iqāma » harmonisé dans les titres de 35 à 38 (unité 100). */
 App.data.definirPlan({
   kutub: [
     {
@@ -997,13 +999,13 @@ App.data.definirPlan({
                 { id: "sal-01-02-32b", titre: "Ceux qu'il est déconseillé de saluer", titre_ar: "وَسَلَامٌ عَلَيْهِ كَمُلَبٍّ" },
                 { id: "sal-01-02-33", titre: "La iqāma faite sur sa monture : déconseillée", titre_ar: "وَإِقَامَةُ رَاكِبٍ" }, /* p. 460 */
                 { id: "sal-01-02-34", titre: "L'adhān et la iqāma de celui qui a déjà prié", titre_ar: "أَوْ مُعِيدٍ لِصَلَاتِهِ كَأَذَانِهِ" }, /* p. 460 */
-                { id: "sal-01-02-35", titre: "L'iqāma : sunna, formules dites une fois, sauf le takbīr", titre_ar: "وَتُسَنُّ إقَامَةٌ مُفْرَدَةٌ وَثُنِّيَ تَكْبِيرُهَا لِفَرْضٍ …" }, /* p. 461 */
+                { id: "sal-01-02-35", titre: "La iqāma : sunna, formules dites une fois, sauf le takbīr", titre_ar: "وَتُسَنُّ إقَامَةٌ مُفْرَدَةٌ وَثُنِّيَ تَكْبِيرُهَا لِفَرْضٍ …" }, /* p. 461 */
                 { id: "sal-01-02-36", titre: "La prière reste valide sans iqāma, même laissée exprès", titre_ar: "وَصَحَّتْ وَلَوْ تُرِكَتْ عَمْدًا" }, /* p. 461 */
-                { id: "sal-01-02-37a", titre: "L'iqāma de la femme : recommandée, à voix basse, pour elle-même", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ" }, /* p. 462 */
-                { id: "sal-01-02-37b", titre: "Relier l'iqāma à la prière ; ce qui se fait entre les deux", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ — اتِّصَالُ الْإِقَامَةِ بِالصَّلَاةِ" }, /* p. 464 */
-                { id: "sal-01-02-37c", titre: "Qui fait l'iqāma, et dans quel état", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ — الْمُقِيمُ وَصِفَتُهُ" }, /* p. 465 */
+                { id: "sal-01-02-37a", titre: "La iqāma de la femme : recommandée, à voix basse, pour elle-même", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ" }, /* p. 462 */
+                { id: "sal-01-02-37b", titre: "Relier la iqāma à la prière ; ce qui se fait entre les deux", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ — اتِّصَالُ الْإِقَامَةِ بِالصَّلَاةِ" }, /* p. 464 */
+                { id: "sal-01-02-37c", titre: "Qui fait la iqāma, et dans quel état", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ — الْمُقِيمُ وَصِفَتُهُ" }, /* p. 465 */
                 { id: "sal-01-02-37d", titre: "Le retardataire, celui qui prie chez lui, et la sortie de la mosquée après l'appel", titre_ar: "وَإِنْ أَقَامَتْ الْمَرْأَةُ سِرًّا فَحَسَنٌ — إقَامَةُ الْمُنْفَرِدِ وَالْخُرُوجُ بَعْدَ الْأَذَانِ" }, /* p. 466 */
-                { id: "sal-01-02-38", titre: "Se lever pour la prière, pendant ou après l'iqāma", titre_ar: "وَلْيُقِمْ مَعَهَا أَوْ بَعْدَهَا بِقَدْرِ الطَّاقَةِ" } /* p. 469 */
+                { id: "sal-01-02-38", titre: "Se lever pour la prière, pendant ou après la iqāma", titre_ar: "وَلْيَقُمْ مَعَهَا أَوْ بَعْدَهَا بِقَدْرِ الطَّاقَةِ" } /* p. 468 */
               ]
             },
             /* sal-01-03 — t. 1, p. 469–496 (Shamela 468–495) — 15 segments, 15 masāʾil (v1.72) */
