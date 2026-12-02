@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.21
+/* Données — Glossaire, partie 3 — v1.22
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -40,6 +40,7 @@
           « qachb » d’at-Tanbīhāt) reste dans la fiche, glossaire-p2.js ayant « قِشْب ».
    v1.21 : 2 termes de l’unité 104 (sal-01-03-07 à -09c) ; « اِسْتِخْلَاف » (glossaire.js), « مُوَالَاة » (glossaire-p2.js) et « فَذّ » (glossaire-p3.js),
           déjà définis, restent dans les fiches seulement.
+   v1.22 : 4 termes de l’unité 105 (sal-01-03-10 à -13b).
 */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
@@ -263,6 +264,11 @@ App.data.ajouterTermes([
   { ar: "سَهْو", translit: "sahw", def: "Oubli, inadvertance." },
   /* Unité 104 — sal-01-03-07 à -09c */
   { ar: "إِحْرَام", translit: "ihrâm", def: "Ici, la takbīr d'entrée, qui fait entrer en prière." },
-  { ar: "جَامِع", translit: "jâmiʿ", def: "Mosquée où se fait la prière du vendredi." }
+  { ar: "جَامِع", translit: "jâmiʿ", def: "Mosquée où se fait la prière du vendredi." },
+  /* Unité 105 — sal-01-03-10 à -13b */
+  { ar: "ظُهْر", translit: "zouhr", def: "Prière de midi, de quatre rakʿa ; elle remplace la prière du vendredi pour qui ne peut pas l'accomplir." },
+  { ar: "سَلَام", translit: "salâm", def: "Salut final (« as-salâmou ʿalaykoum ») qui termine la prière." },
+  { ar: "تَشَهُّد", translit: "tachahhoud", def: "Formule de témoignage récitée en position assise, notamment à la fin de la prière, juste avant le salut." },
+  { ar: "مَزْحُوم", translit: "mazhoûm", def: "Celui que la foule empêche de suivre l'imam dans un mouvement de la prière." }
 /* FIN-GLOSSAIRE */
 ]);

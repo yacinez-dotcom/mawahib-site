@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 9 — v9.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 9 — v9.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-03 (le saignement de nez), à partir de sal-01-03-07 (unité 104) — t. 1, p. 484 et suivantes.
    v9.0 : unité 104 — sal-01-03-07, -08a, -08b, -09a, -09b, -09c (Mawāhib, t. 1, p. 484–491 ; al-Dardīr / al-Dasūqī,
           t. 1, p. 205–207) (2026-12-02) ; nouvelle partie : sal-01-p8.js (≈ 191 Ko) est pleine ; segment 08 découpé en 08a et
           08b, segment 09 en 09a, 09b et 09c ; matn de 09 corrigé (n° 886) ; n° 887 signalé.
+   v9.1 : unité 105 — sal-01-03-10, -11a, -11b, -12, -13a, -13b (Mawāhib, t. 1, p. 491–495 ; al-Dardīr / al-Dasūqī,
+          t. 1, p. 207–208) (2026-12-02) ; segment 11 découpé en 11a et 11b, segment 13 en 13a et 13b ; anomalies n° 888
+          à 891 (signalées, sans effet).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -327,6 +330,324 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 207 (Shamela 21604, page 206)."
     ],
     verification: "verifie"
+  },
+  {
+    id: "sal-01-03-10",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 10,
+    titre: "À la prière du vendredi, sans rakʿa complète : recommencer un ẓuhr",
+    titre_ar: "وَإِنْ لَمْ يُتِمَّ رَكْعَةً فِي الْجُمُعَةِ ابْتَدَأَ ظُهْرًا بِإِحْرَامٍ",
+    objectif: "Savoir que celui qui saigne à la prière du vendredi avant d'avoir achevé une rakʿa, et ne peut plus en rattraper une avec l'imam, prie un ẓuhr de quatre rakʿa en refaisant la takbīr d'entrée.",
+    matn: "وَإِنْ لَمْ يُتِمَّ رَكْعَةً فِي الْجُمُعَةِ ابْتَدَأَ ظُهْرًا بِإِحْرَامٍ",
+    regle_pratique: "Celui qui saigne du nez à la prière du vendredi avant d'avoir achevé une rakʿa avec ses deux prosternations, et qui ne peut plus en rattraper une avec l'imam, interrompt sa prière et prie un ẓuhr de quatre rakʿa, avec une nouvelle takbīr d'entrée, à l'endroit qu'il veut.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il garde sa première takbīr et prie quatre rakʿa, al-Ḥaṭṭāb n'a pas trouvé de texte explicite ; il penche pour la validité."
+    },
+    explication: "« يَعْنِي أَنَّ مَنْ حَصَلَ لَهُ الرُّعَافُ فِي الْجُمُعَةِ قَبْلَ أَنْ يُتِمَّ رَكْعَةً بِسَجْدَتَيْهَا وَلَمْ يَلْحَقْ مِنْهَا بَعْدَ ذَلِكَ رَكْعَةً مَعَ الْإِمَامِ فَإِنَّهُ يُصَلِّي ظُهْرًا أَرْبَعًا اتِّفَاقًا » (at-Tawḍīḥ). La prière du vendredi n'est donc plus possible pour lui ; il fait un ظُهْر (zouhr), la prière de midi, en quatre rakʿa.\n\nReste à savoir s'il garde sa première takbīr. At-Tawḍīḥ : « الْمَشْهُورُ لَا بُدَّ مِنْ ابْتِدَائِهِ » ; Saḥnūn : « يَبْنِي عَلَى إحْرَامِهِ » ; Ashhab laisse le choix : « إنْ شَاءَ قَطَعَ وَابْتَدَأَ كَالْمَذْهَبِ وَإِنْ شَاءَ بَنَى عَلَى إحْرَامِهِ », et selon Ibn Yūnus et Ibn Rushd il préfère qu'on interrompe. Ibn Yūnus fait de l'avis de Saḥnūn l'explication de la Mudawwana : « ظَاهِرُ الْمُدَوَّنَةِ عِنْدِي أَنَّهُ يَبْنِي عَلَى إحْرَامِهِ » ; « وَحَمَلَهُ اللَّخْمِيُّ وَابْنُ رُشْدٍ عَلَى الْخِلَافِ ». Al-Lakhmī rapporte la Mudawwana : « يَبْتَدِئُ الظُّهْرَ أَرْبَعًا ».\n\nOù prier ce ẓuhr ? Al-Ḥaṭṭāb, à la fin de la fiche précédente : « فَإِنَّهُ يَقْطَعُ وَيَبْتَدِئُ ظُهْرًا فِي مَحِلِّهِ أَوْ فِي أَيْ مَحِلٍّ شَاءَ عَلَى الْمَشْهُورِ ».",
+    aqwal: [
+      { auteur: "Avis répandu (at-Tawḍīḥ) ; la Mudawwana selon al-Lakhmī et Ibn Rushd", avis: "Il interrompt et commence un ẓuhr de quatre rakʿa avec une nouvelle takbīr d'entrée.", statut: "mashhur" },
+      { auteur: "Saḥnūn ; sens apparent de la Mudawwana selon Ibn Yūnus", avis: "Il garde sa takbīr d'entrée et prie un ẓuhr de quatre rakʿa.", statut: "qawl" },
+      { auteur: "Ashhab", avis: "Au choix : interrompre et recommencer, garder la takbīr, ou garder aussi ce qu'il a déjà fait ; il préfère qu'on interrompe (Ibn Yūnus, Ibn Rushd, al-Lakhmī).", statut: "qawl" },
+      { auteur: "Al-Lakhmī, par déduction (takhrīj) d'un avis d'Ashhab", avis: "S'il ne lui manquait qu'une prosternation de la première rakʿa, il la fait, ajoute une rakʿa, et sa prière du vendredi vaut.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (ابْتَدَأَ ظُهْرًا بِإِحْرَامٍ) جَدِيدٍ وَلَا يَبْنِي عَلَى إحْرَامِهِ الْأَوَّلِ فِي أَيْ مَكَان شَاءَ » ; al-Dasūqī : « وَالْقَوْلُ بِعَدَمِ الْبِنَاءِ عَلَى إحْرَامِهِ هُوَ الْمَشْهُورُ ».",
+    tarjih_hattab: "S'il a gardé sa takbīr d'entrée, sa prière vaut, par égard pour l'avis de Saḥnūn et d'Ashhab : « مُرَاعَاةً لِقَوْلِ سَحْنُونٍ وَأَشْهَبَ وَهُوَ الظَّاهِرُ », sans texte explicite trouvé.",
+    tanbihat: [
+      "Première remarque : at-Tawḍīḥ dit « اتِّفَاقًا » (sans divergence) qu'il ne termine pas en prière du vendredi, comme aṭ-Ṭirāz ; cela contredit la déduction d'al-Lakhmī, sauf si Khalīl ne vise que les avis rapportés expressément. Al-Māzarī a longuement discuté cette déduction de son maître al-Lakhmī.",
+      "Deuxième remarque : s'il n'interrompt pas et garde sa takbīr d'entrée, sa prière vaut-elle ? Al-Ḥaṭṭāb : « لَمْ أَرَ فِيهِ نَصَّا صَرِيحًا », mais il penche pour la validité."
+    ],
+    divergences: [
+      "Concordance — recommencer avec une nouvelle takbīr, où l'on veut. Al-Ḥaṭṭāb : « فِي مَحِلِّهِ أَوْ فِي أَيْ مَحِلٍّ شَاءَ عَلَى الْمَشْهُورِ ». Al-Dardīr : « وَلَا يَبْنِي عَلَى إحْرَامِهِ الْأَوَّلِ فِي أَيْ مَكَان شَاءَ ».",
+      "Concordance — la validité s'il a gardé sa takbīr. Al-Dasūqī : « فَلَوْ بَنَى عَلَى إحْرَامِهِ وَصَلَّى أَرْبَعًا فَالظَّاهِرُ الصِّحَّةُ كَمَا قَالَ ح » (ح : Muḥammad al-Ḥaṭṭāb).",
+      "Point à comparer — qui garde la takbīr. Al-Ḥaṭṭāb : Saḥnūn (et Ashhab au choix). Al-Dasūqī : « وَقَالَ ابْنُ الْقَاسِمِ يَبْنِي عَلَى إحْرَامِهِ وَيُصَلِّي أَرْبَعًا » ; il rapporte aussi l'avis de Saḥnūn, que « لَكِنْ ضَعَّفَهُ أَشْيَاخُنَا ».",
+      "Complément — s'il peut encore trouver une prière du vendredi. Al-Dasūqī, d'après al-Bāsiṭī : il prie un ẓuhr « مَا لَمْ يَرْجُ إدْرَاكَ الْجُمُعَةِ فِي بَلْدَةٍ أُخْرَى قَرِيبَةٍ أَوْ فِي مَسْجِدٍ آخَرَ بِالْبَلَدِ وَإِلَّا وَجَبَ صَلَاتُهَا جُمُعَةً », ce que بن (Muḥammad al-Bunānī) juge apparent. Al-Ḥaṭṭāb n'en parle pas.",
+      "Complément — le cas visé. Al-Dardīr : il a quitté pour se laver « وَظَنَّ عَدَمَ إدْرَاكِ الرَّكْعَةِ الثَّانِيَةِ أَوْ ظَنَّ إدْرَاكَهَا فَتَخَلَّفَ ظَنُّهُ » ; al-Dasūqī : s'il pense la rattraper et la rattrape, il retourne et ne prie pas de ẓuhr."
+    ],
+    exemple: "Un vendredi, Karim saigne du nez pendant la première rakʿa, avant la première prosternation. Le temps de laver le sang, il sait que l'imam aura salué avant son retour. Il ne retourne pas : il fait une nouvelle takbīr d'entrée et prie le ẓuhr en quatre rakʿa, là où il se trouve.",
+    erreurs_frequentes: [
+      "Terminer en prière du vendredi (deux rakʿa) sans avoir achevé une rakʿa avec l'imam.",
+      "Garder sa première takbīr d'entrée, contre l'avis répandu.",
+      "Croire qu'il faut retourner à la mosquée pour prier ce ẓuhr."
+    ],
+    termes: [
+      { ar: "ظُهْر", translit: "zouhr", def: "Prière de midi, de quatre rakʿa ; elle remplace la prière du vendredi pour qui ne peut pas l'accomplir." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un vendredi, un fidèle saigne du nez avant d'avoir achevé la première rakʿa ; il ne pourra pas rattraper la seconde. Que prie-t-il ?", choix: ["Deux rakʿa de prière du vendredi", "Un ẓuhr de quatre rakʿa, avec une nouvelle takbīr", "Rien : il attend le vendredi suivant", "Trois rakʿa"], bonne: 1, explication: "« فَإِنَّهُ يُصَلِّي ظُهْرًا أَرْبَعًا اتِّفَاقًا » ; at-Tawḍīḥ : « الْمَشْهُورُ لَا بُدَّ مِنْ ابْتِدَائِهِ »." },
+      { q: "Selon Saḥnūn, que fait-il de sa première takbīr d'entrée ?", choix: ["Il la refait deux fois", "Il la remplace par la iqāma", "Il la refait en revenant à la mosquée", "Il la garde et prie un ẓuhr"], bonne: 3, explication: "« وَقَالَ سَحْنُونٌ: يَبْنِي عَلَى إحْرَامِهِ »." },
+      { q: "Où prie-t-il ce ẓuhr ?", choix: ["Là où il veut", "Obligatoirement à la mosquée du vendredi", "Au premier rang", "Dans une autre ville"], bonne: 0, explication: "« فِي مَحِلِّهِ أَوْ فِي أَيْ مَحِلٍّ شَاءَ عَلَى الْمَشْهُورِ »." },
+      { q: "Il a gardé sa première takbīr et prié quatre rakʿa. Qu'en pense al-Ḥaṭṭāb ?", choix: ["Sa prière est nulle sans discussion", "Il doit la refaire dans le temps", "Il n'a pas trouvé de texte explicite, mais penche pour la validité", "Il doit ajouter deux prosternations"], bonne: 2, explication: "« مُرَاعَاةً لِقَوْلِ سَحْنُونٍ وَأَشْهَبَ وَهُوَ الظَّاهِرُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "491" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 207 (Shamela 21604, page 206)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-11a",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 11,
+    titre: "Saigner après le salut de l'imam : saluer et partir",
+    titre_ar: "وَسَلَّمَ وَانْصَرَفَ إنْ رَعَفَ بَعْدَ سَلَامِ إمَامِهِ",
+    objectif: "Savoir que celui qui suit l'imam et saigne du nez après le salut de celui-ci fait son propre salut tout de suite, puis s'en va, sans sortir d'abord laver le sang.",
+    matn: "وَسَلَّمَ وَانْصَرَفَ إنْ رَعَفَ بَعْدَ سَلَامِ إمَامِهِ لَا قَبْلَهُ",
+    regle_pratique: "Celui qui suit l'imam et saigne du nez après que l'imam a salué fait son salut tout de suite, malgré le sang, puis s'en va : sa prière est finie, et il ne sort pas laver le sang pour revenir saluer.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas de conséquence."
+    },
+    explication: "« يَعْنِي أَنَّ الْمَأْمُومَ إذَا رَعَفَ بَعْدَ سَلَامِ الْإِمَامِ فَإِنَّهُ يُسَلِّمُ وَيَنْصَرِفُ عَلَى الْمَشْهُورِ ». Le سَلَام (salâm) est le salut qui termine la prière. Saḥnūn s'y oppose si le sang est abondant : il ne salue qu'après avoir lavé le sang, car le salut est un pilier de la prière, qu'on n'accomplit pas en portant une impureté : « السَّلَامَ رُكْنٌ مِنْ أَرْكَانِ الصَّلَاةِ فَلَا يَأْتِي بِهِ فِي حَالِ تَلَبُّسِهِ بِالنَّجَاسَةِ ».\n\nPourquoi l'avis répandu : « وَالْمَشْهُورُ مَذْهَبُ الْمُدَوَّنَةِ وَوَجْهُهُ أَنَّهُ اُسْتُخِفَّ سَلَامُهُ بِالنَّجَاسَةِ عَلَى خُرُوجِهِ لِغَسْلِ الدَّمِ لِمَا فِي الْخُرُوجِ مِنْ كَثْرَةِ الْمَنَافِي وَخِفَّةِ لَفْظِ السَّلَامِ » : sortir multiplie les gestes contraires à la prière, alors que le salut n'est qu'un mot. Certains en ont tiré que le salut n'est pas obligatoire ; Ibn Nājī : « وَالْأَكْثَرُونَ لَمْ يَعْرُجُوا عَلَيْهِ ».\n\nPremière remarque : la règle n'est pas propre à la prière du vendredi : « أَنَّ هَذَا الْحُكْمَ غَيْرُ خَاصٍّ بِالْجُمُعَةِ بَلْ جَارٍ فِي الْجُمُعَةِ وَغَيْرِهَا » ; at-Tawḍīḥ la limitait au vendredi, ce qu'Ibn Farḥūn et Ibn Hārūn rejettent : « وَلَيْسَ كَذَلِكَ ».",
+    aqwal: [
+      { auteur: "Mudawwana (avis répandu)", avis: "Il salue tout de suite, malgré le sang, puis s'en va.", statut: "mashhur" },
+      { auteur: "Saḥnūn", avis: "Si le sang est abondant, il ne salue qu'après l'avoir lavé, car le salut est un pilier.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (« certains »)", avis: "On en déduit que le salut n'est pas obligatoire ; Ibn Nājī : la plupart n'ont pas retenu cette déduction.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (وَسَلَّمَ) وُجُوبًا (وَانْصَرَفَ إنْ) (رَعَفَ بَعْدَ سَلَامِ إمَامِهِ) لِأَنَّ سَلَامَ حَامِلِ النَّجَاسَةِ أَخَفُّ مِنْ خُرُوجِهِ لِغَسْلِ الدَّمِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Première remarque : la règle vaut pour toutes les prières, comme le laisse comprendre la Mudawwana et comme l'indique aṭ-Ṭirāz ; at-Tawḍīḥ la réservait à la prière du vendredi."
+    ],
+    divergences: [
+      "Concordance — saluer plutôt que sortir. Al-Ḥaṭṭāb : « لِمَا فِي الْخُرُوجِ مِنْ كَثْرَةِ الْمَنَافِي وَخِفَّةِ لَفْظِ السَّلَامِ ». Al-Dardīr : « لِأَنَّ سَلَامَ حَامِلِ النَّجَاسَةِ أَخَفُّ مِنْ خُرُوجِهِ لِغَسْلِ الدَّمِ ».",
+      "Complément — le sens de « et s'en va ». Al-Dasūqī : Khalīl répond à Ibn Ḥabīb, « الْقَائِلِ إنَّهُ يُسَلِّمُ ثُمَّ يَذْهَبُ لِيَغْسِلَ الدَّمَ ثُمَّ يَرْجِعُ يَتَشَهَّدُ وَيُسَلِّمُ » ; il s'en va donc pour de bon. Al-Ḥaṭṭāb nomme ici Saḥnūn comme contradicteur, pas Ibn Ḥabīb.",
+      "Complément — le salut est obligatoire. Al-Dardīr : « وُجُوبًا ». Al-Ḥaṭṭāb rapporte la déduction contraire (le salut non obligatoire), que la plupart n'ont pas retenue."
+    ],
+    exemple: "À la fin du ʿaṣr, l'imam vient de saluer quand le nez de Bilal se met à saigner. Bilal fait aussitôt son salut, puis se lève pour aller se laver : sa prière est terminée.",
+    erreurs_frequentes: [
+      "Sortir laver le sang pour revenir ensuite faire le salut.",
+      "Croire que la règle ne vaut que pour la prière du vendredi.",
+      "En conclure que le salut n'est pas obligatoire."
+    ],
+    termes: [
+      { ar: "سَلَام", translit: "salâm", def: "Salut final (« as-salâmou ʿalaykoum ») qui termine la prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : l'imam vient de saluer quand un fidèle se met à saigner du nez. Que fait-il ?", choix: ["Il salue tout de suite, puis s'en va", "Il sort laver le sang, puis revient saluer", "Il recommence la prière", "Il attend que le sang s'arrête pour saluer"], bonne: 0, explication: "« فَإِنَّهُ يُسَلِّمُ وَيَنْصَرِفُ عَلَى الْمَشْهُورِ »." },
+      { q: "Pourquoi l'avis répandu préfère-t-il le salut immédiat ?", choix: ["Parce que le sang est pur", "Parce que l'imam le demande", "Parce que sortir multiplie les gestes contraires à la prière, alors que le salut n'est qu'un mot", "Parce que le temps est fini"], bonne: 2, explication: "« لِمَا فِي الْخُرُوجِ مِنْ كَثْرَةِ الْمَنَافِي وَخِفَّةِ لَفْظِ السَّلَامِ »." },
+      { q: "Que soutient Saḥnūn si le sang est abondant ?", choix: ["Il salue deux fois", "Il ne salue pas du tout", "Il salue assis", "Il ne salue qu'après avoir lavé le sang"], bonne: 3, explication: "« خِلَافًا لِسَحْنُونٍ فِي مَنْعِهِ أَنْ يُسَلِّمَ حَتَّى يَغْسِلَ الدَّمَ إنْ كَانَ الدَّمُ كَثِيرًا »." },
+      { q: "Cette règle ne vaut-elle que pour la prière du vendredi ?", choix: ["Oui, seulement le vendredi", "Non, elle vaut pour toutes les prières", "Seulement pour le fajr", "Seulement pour l'imam"], bonne: 1, explication: "« أَنَّ هَذَا الْحُكْمَ غَيْرُ خَاصٍّ بِالْجُمُعَةِ بَلْ جَارٍ فِي الْجُمُعَةِ وَغَيْرِهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "491–492" },
+    alertes: [
+      "Segment 11 découpé en deux sous-fiches : 11a (saignement après le salut de l'imam), 11b (saignement avant le salut de l'imam).",
+      "Signalé (n° 889) : sur 569/490, la raison de Saḥnūn est introduite par « إلَّا أَنَّ السَّلَامَ رُكْنٌ », où le sens demande « لِأَنَّ » ; lu comme une raison ; sans effet sur la règle.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 207 (Shamela 21604, page 206)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-11b",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 11,
+    titre: "Saigner avant le salut de l'imam : sortir, puis refaire le tashahhud avant de saluer",
+    titre_ar: "لَا قَبْلَهُ",
+    objectif: "Savoir que celui qui saigne avant le salut de l'imam sort laver le sang sans l'attendre, revient ou termine selon le cas, et refait le tashahhud avant son salut.",
+    matn: "وَسَلَّمَ وَانْصَرَفَ إنْ رَعَفَ بَعْدَ سَلَامِ إمَامِهِ لَا قَبْلَهُ",
+    regle_pratique: "Celui qui suit l'imam et saigne du nez avant son salut ne salue pas : il sort aussitôt laver le sang, sans attendre l'imam, puis revient s'il espère le rattraper (et le vendredi, il revient à la mosquée dans tous les cas) ; sinon il termine sur place ; dans tous les cas, il refait le tashahhud avant de saluer, même s'il l'avait déjà fait.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas de conséquence."
+    },
+    explication: "« يَعْنِي أَنَّهُ إذَا رَعَفَ الْمَأْمُومُ قَبْلَ سَلَامِ إمَامِهِ فَإِنَّهُ يَنْصَرِفُ لِغَسْلِ الدَّمِ وَلَا يَنْتَظِرُ الْإِمَامَ حَتَّى يُسَلِّمَ ». Ensuite : « فَإِنْ طَمَعَ بِإِدْرَاكِ الْإِمَامِ قَبْلَ أَنْ يُسَلِّمَ رَجَعَ عَلَى الْمَشْهُورِ خِلَافًا لِابْنِ شَعْبَانَ » ; sinon, « فَإِنْ كَانَ فِي الْجُمُعَةِ فَلَا بُدَّ مِنْ رُجُوعِهِ لِأَوَّلِ الْجَامِعِ وَإِنْ كَانَ فِي غَيْرِ الْجُمُعَةِ جَلَسَ مَكَانَهُ وَتَشَهَّدَ وَسَلَّمَ ». Le تَشَهُّد (tachahhoud) est la formule récitée assis à la fin de la prière, avant le salut.\n\nDeuxième remarque : refait-il le tashahhud s'il l'avait déjà dit ? At-Tawḍīḥ et Ibn ʿAbd as-Salām : non. Ibn ʿArafa répond que c'est « خِلَافُ نَصِّهَا الْمَقْبُولِ », la Mudawwana disant : « وَإِذَا رَعَفَ الْمَأْمُومُ بَعْدَ فَرَاغِهِ مِنْ التَّشَهُّدِ قَبْلَ أَنْ يُسَلِّمَ الْإِمَامُ ذَهَبَ فَغَسَلَ الدَّمَ ثُمَّ رَجَعَ فَتَشَهَّدَ وَسَلَّمَ ». Ibn Nājī : « هُوَ الْمَشْهُورُ ». Ibn Daqīq al-ʿĪd en donne la raison : « لِأَنَّ مِنْ حَقِّهِ أَنْ يَتَّصِلَ بِالسَّلَامِ ».\n\nTroisième remarque : si l'imam salue avant qu'il soit parti, il salue avec lui. Ibn Yūnus : « وَإِنَّمَا الَّذِي يَنْصَرِفُ مَنْ رَعَفَ وَالْإِمَامُ يَتَشَهَّدُ لِأَنَّهُ لَا يَنْبَغِي لَهُ أَنْ يَنْتَظِرَهُ حَتَّى يُسَلِّمَ وَهُوَ رَاعِفٌ ».\n\nCinquième remarque : pour l'imam ou celui qui prie seul, al-Ḥaṭṭāb n'a pas trouvé de texte. Il pense que, s'ils ont dit la part sunna du tashahhud, « فَإِنَّهُ يُسَلِّمُ وَالْإِمَامُ وَالْفَذُّ فِي ذَلِكَ سَوَاءٌ » ; sinon l'imam se fait remplacer et devient suiveur, et celui qui prie seul sort, puis termine sur place.",
+    aqwal: [
+      { auteur: "Mudawwana ; Ibn Nājī (avis répandu) ; Ibn Daqīq al-ʿĪd ; Abū l-Ḥasan aṣ-Ṣaghīr ; aṭ-Ṭirāz", avis: "En revenant, il refait le tashahhud avant de saluer, même s'il l'avait déjà dit.", statut: "mashhur" },
+      { auteur: "Ibn ʿAbd as-Salām ; Khalīl (at-Tawḍīḥ) ; l'auteur d'ash-Shāmil", avis: "S'il avait déjà dit le tashahhud, il salue seulement.", statut: "qawl" },
+      { auteur: "Avis répandu", avis: "Il retourne vers l'imam s'il espère le rattraper avant son salut.", statut: "mashhur" },
+      { auteur: "Ibn Shaʿbān", avis: "Il ne retourne pas dans ce cas (voir la fiche 09b).", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (لَا) إنْ رَعَفَ (قَبْلَهُ) أَيْ قَبْلَ سَلَامِ إمَامِهِ وَبَعْدَ فَرَاغِهِ مِنْ التَّشَهُّدِ فَلَا يُسَلِّمُ بَلْ يَخْرُجُ لِغَسْلِهِ مَا لَمْ يُسَلِّمْ الْإِمَامُ قَبْلَ الِانْصِرَافِ فَيُسَلِّمُ وَيَنْصَرِفُ » ; al-Dasūqī : « أَيْ ثُمَّ يَرْجِعُ يَتَشَهَّدُ وَيُسَلِّمُ وَلَوْ كَانَ قَدْ تَشَهَّدَ قَبْلَ سَلَامِ إمَامِهِ ».",
+    tarjih_hattab: "Contre Ibn ʿAbd as-Salām, at-Tawḍīḥ et ash-Shāmil sur le tashahhud : « وَالصَّوَابُ خِلَافُهُ كَمَا عَلِمْت » ; et sur l'imam qui salue avant le départ : « وَقَدْ عَلِمْت أَنَّ الْأَوَّلَ الْمَذْهَبُ ».",
+    tanbihat: [
+      "Troisième remarque : la formule d'Ibn al-Ḥājib laisse croire qu'il ne salue pas même si l'imam salue avant son départ ; Ibn Yūnus et al-Lakhmī disent qu'il salue alors « وَيُجْزِئُهُ » ; Ibn Nājī : « وَكُلُّ أَشْيَاخِي يَحْمِلُونَ ذَلِكَ عَلَى التَّفْسِيرِ لِلْمُدَوَّنَةِ ».",
+      "Quatrième remarque : en revenant, il ne refait pas de takbīr (voir la fiche 08b).",
+      "Cinquième remarque : l'imam ou celui qui prie seul qui saigne avant son salut : opinion d'al-Ḥaṭṭāb, faute de texte."
+    ],
+    divergences: [
+      "Concordance — refaire le tashahhud. Al-Ḥaṭṭāb : « وَالصَّوَابُ خِلَافُهُ ». Al-Dasūqī : « لِأَجْلِ أَنْ يَتَّصِلَ بِهِ سَلَامُهُ كَمَا فِي الْمُدَوَّنَةِ خِلَافًا لِابْنِ عَبْدِ السَّلَامِ وَالتَّوْضِيحِ ».",
+      "Concordance — l'imam qui salue avant le départ. Al-Ḥaṭṭāb (Ibn Yūnus, al-Lakhmī) : il salue. Al-Dardīr : « مَا لَمْ يُسَلِّمْ الْإِمَامُ قَبْلَ الِانْصِرَافِ فَيُسَلِّمُ وَيَنْصَرِفُ ».",
+      "Complément — jusqu'où il peut encore saluer avec l'imam. Al-Dasūqī : « وَالظَّاهِرُ أَنَّ مُرَادَهُ بِالِانْصِرَافِ الْمَشْيُ الْكَثِيرُ », comme le dit as-Sūdānī (Aḥmad Bābā) : s'il entend l'imam saluer après avoir passé deux ou trois rangs, il salue ; plus loin, il va laver le sang. Al-Ḥaṭṭāb ne précise pas.",
+      "Concordance — l'imam ou celui qui prie seul. Al-Dasūqī reprend l'opinion d'al-Ḥaṭṭāb (« فَقَالَ ح لَمْ أَرَ فِيهِ نَصًّا ») et précise la part sunna du tashahhud : « بِأَنْ أَتَى بِبَعْضٍ لَهُ بَالٌ »."
+    ],
+    exemple: "Pendant le dernier tashahhud du ʿishā', avant le salut de l'imam, Sofiane saigne du nez. Il ne salue pas et sort laver le sang. À son retour, l'imam a salué : comme ce n'est pas la prière du vendredi, il s'assoit à l'endroit où il a lavé le sang, refait le tashahhud, puis salue.",
+    erreurs_frequentes: [
+      "Rester assis à attendre le salut de l'imam en saignant.",
+      "Saluer seulement, sans refaire le tashahhud, parce qu'on l'avait déjà dit.",
+      "Sortir alors que l'imam salue au moment même où l'on se lève."
+    ],
+    termes: [
+      { ar: "تَشَهُّد", translit: "tachahhoud", def: "Formule de témoignage récitée en position assise, notamment à la fin de la prière, juste avant le salut." }
+    ],
+    quiz: [
+      { q: "Mise en situation : pendant le dernier tashahhud, avant le salut de l'imam, un fidèle saigne du nez. Que fait-il ?", choix: ["Il salue tout de suite", "Il attend le salut de l'imam", "Il recommence la prière", "Il sort laver le sang sans attendre l'imam"], bonne: 3, explication: "« فَإِنَّهُ يَنْصَرِفُ لِغَسْلِ الدَّمِ وَلَا يَنْتَظِرُ الْإِمَامَ حَتَّى يُسَلِّمَ »." },
+      { q: "Il avait déjà dit le tashahhud. En revenant, que fait-il selon l'avis répandu ?", choix: ["Il refait le tashahhud, puis salue", "Il salue seulement", "Il refait toute la rakʿa", "Il ne salue pas"], bonne: 0, explication: "« ذَهَبَ فَغَسَلَ الدَّمَ ثُمَّ رَجَعَ فَتَشَهَّدَ وَسَلَّمَ » ; Ibn Nājī : « هُوَ الْمَشْهُورُ »." },
+      { q: "L'imam salue juste avant qu'il ait quitté sa place. Que fait-il ?", choix: ["Il sort quand même laver le sang", "Il salue avec lui, et cela suffit", "Il recommence la prière", "Il refait le tashahhud d'abord"], bonne: 1, explication: "« فَإِنَّهُ يُسَلِّمُ وَيُجْزِئُهُ »." },
+      { q: "Hors de la prière du vendredi, s'il n'espère plus rattraper l'imam, où termine-t-il ?", choix: ["À sa place dans le rang", "Au premier rang", "Là où il est : il s'assoit, fait le tashahhud et salue", "Il ne termine pas"], bonne: 2, explication: "« وَإِنْ كَانَ فِي غَيْرِ الْجُمُعَةِ جَلَسَ مَكَانَهُ وَتَشَهَّدَ وَسَلَّمَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "491–493" },
+    alertes: [
+      "Titre arabe : la seconde partie du segment, « لَا قَبْلَهُ » ; le matn complet figure dans le champ matn.",
+      "Qualification « wajib » : le passage dit « وَلَا يَنْتَظِرُ الْإِمَامَ » ; al-Dardīr : « فَلَا يُسَلِّمُ بَلْ يَخْرُجُ لِغَسْلِهِ ».",
+      "Signalé (n° 888) : sur 569/491, quatrième remarque, « ابْنَ رُشْدٍ أَنَّهُ لَا يَرْجِعُ بِغَيْرِ تَكْبِيرٍ » contredit la phrase qui précède (« رَجَعَ بِغَيْرِ تَكْبِيرٍ ») et la raison qui suit ; même règle en 569/486 (fiche 08b), sans négation. La remarque n'est reprise ici que par renvoi à 08b.",
+      "Signalé : sur 569/491, « تَشْهَدْهُ » (pour « تَشَهُّدِهِ ») dans la citation d'Ibn ʿArafa ; non cité ; rattaché au n° 888.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 207 (Shamela 21604, page 206)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-12",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 12,
+    titre: "Pas de reprise pour une autre cause que le saignement de nez",
+    titre_ar: "وَلَا يَبْنِي بِغَيْرِهِ",
+    objectif: "Savoir que la reprise (binā') est réservée au saignement de nez : toute autre cause qui annule la prière oblige à la recommencer.",
+    matn: "وَلَا يَبْنِي بِغَيْرِهِ",
+    regle_pratique: "La reprise de la prière n'est permise que pour le saignement de nez : si l'on perd ses ablutions, si l'on s'en souvient, si une impureté tombe sur soi ou qu'on la découvre, ou pour toute autre cause qui annule la prière, on interrompt et on recommence la prière.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Celui qui reprend pour une autre cause que le saignement de nez n'a pas valablement prié : il recommence."
+    },
+    explication: "« بِغَيْرِهِ » : « الْبَاءُ فِي قَوْلِهِ بِغَيْرِهِ بِمَعْنَى فِي أَيْ فِي غَيْرِ الرُّعَافِ أَوْ لِلسَّبَبِيَّةِ ». Le sens : « أَنَّ مَنْ حَصَلَ لَهُ شَيْءٌ مِمَّا يُنَافِي الصَّلَاةَ مِنْ سَبْقِ حَدَثٍ أَوْ تَذَكُّرِهِ أَوْ سُقُوطِ نَجَاسَةٍ أَوْ تَذَكُّرِهَا … فَإِنَّهُ لَا يَبْنِي عَلَى مَا مَضَى مِنْ صَلَاتِهِ بَلْ يَقْطَعُهَا وَيَسْتَأْنِفُ الصَّلَاةَ وَهَذَا هُوَ الْمَذْهَبُ ». La Mudawwana : « وَلَا يَبْنِي إلَّا فِي الرُّعَافِ وَحْدَهُ ».\n\nKhalīl répond ainsi à d'autres avis : hors de l'école, « فَأَجَازَ أَبُو حَنِيفَةَ الْبِنَاءَ فِي الْحَدَثِ الْغَالِبِ » ; dans l'école, « وَأَجَازَ أَشْهَبُ لِمَنْ رَأَى فِي ثَوْبِهِ أَوْ جَسَدِهِ نَجَاسَةً أَنْ يَغْسِلَهَا وَيَبْنِي », tout en préférant, selon al-Lakhmī, qu'on recommence : « قَالَ أَحَبُّ إلَيَّ أَنْ يَسْتَأْنِفَ ». At-Tawḍīḥ juge cet avis d'Ashhab « بَعِيدٌ عَنْ أَصْلِ الْمَذْهَبِ ».\n\nCe qui n'est pas visé : la reprise après une cause qui annule. « فَلَا يَرُدُّ عَلَيْهِ الْمَزْحُومُ وَالنَّاعِسُ حَتَّى يُسَلِّمَ الْإِمَامُ فَإِنَّهُمَا يَبْنِيَانِ عَلَى مَا مَضَى مِنْ صَلَاتِهِمَا » : le مَزْحُوم (mazhoûm), empêché par la foule de suivre l'imam, et celui qui s'est assoupi complètent ce qu'ils ont manqué. Pour une plaie qui s'ouvre et saigne abondamment, Ibn al-Ḥājib : « لَا يَبْنِي فِي قُرْحَةٍ ».\n\nRemarque d'Ibn Farḥūn : après une première reprise, un second saignement « لَمْ يَبْنِ وَبَطَلَتْ صَلَاتُهُ ». Al-Ḥaṭṭāb : « وَلَمْ أَقِفْ عَلَيْهِ لِغَيْرِهِ صَرِيحًا إلَّا مَا ذَكَرَهُ صَاحِبُ الْجَمْعِ », et les propos d'Ibn ʿAbd as-Salām « يَقْتَضِي عَدَمَ الْبُطْلَانِ ».",
+    aqwal: [
+      { auteur: "Mudawwana ; « l'avis de l'école » (al-Ḥaṭṭāb)", avis: "Pas de reprise hors du saignement de nez : on interrompt et on recommence. Statut : « وَهَذَا هُوَ الْمَذْهَبُ ».", statut: "non_precise" },
+      { auteur: "Ashhab (rapporté par al-Lakhmī, aṭ-Ṭirāz, al-Māzarī, Ibn al-ʿArabī)", avis: "Celui qui découvre une impureté sur son vêtement ou son corps la lave et reprend ; il préfère toutefois qu'on recommence ; at-Tawḍīḥ : loin du fond de l'école.", statut: "qawl" },
+      { auteur: "Abū Ḥanīfa (hors de l'école)", avis: "Reprise permise pour la perte d'ablutions involontaire, dont le saignement de nez fait partie selon lui.", statut: "qawl" },
+      { auteur: "Ibn Farḥūn ; l'auteur d'al-Jamʿ", avis: "Un second saignement après une première reprise : pas de nouvelle reprise, la prière est nulle ; Ibn ʿAbd as-Salām implique le contraire.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (وَلَا يَبْنِي) الْمُصَلِّي (بِغَيْرِهِ) أَيْ غَيْرِ الرُّعَافِ … بَلْ يَسْتَأْنِفُهَا لِأَنَّ الْبِنَاءَ رُخْصَةٌ يُقْتَصَرُ فِيهَا عَلَى مَا وَرَدَ وَهُوَ إنَّمَا وَرَدَ فِي الرُّعَافِ » ; pour le second saignement : « لَا يَبْنِي بِهِ مَرَّةً ثَانِيَةً فَتَبْطُلُ وَلَوْ ضَاقَ الْوَقْتُ لِكَثْرَةِ الْمُنَافِي ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb relève que ce qu'Ibn Nājī rapporte d'Ibn al-ʿArabī (Ashhab permettant la reprise après la perte d'ablutions) est « وَهَذَا غَرِيبٌ ».",
+      "Al-Ḥaṭṭāb rapproche l'avis d'Ashhab de ce qu'on lui prête au livre du pèlerinage : qui découvre une impureté pendant la circumambulation l'interrompt et la recommence."
+    ],
+    divergences: [
+      "Concordance — la règle et sa raison. Al-Ḥaṭṭāb : « وَهَذَا هُوَ الْمَذْهَبُ ». Al-Dardīr : « لِأَنَّ الْبِنَاءَ رُخْصَةٌ يُقْتَصَرُ فِيهَا عَلَى مَا وَرَدَ ».",
+      "Point à comparer — le second saignement. Al-Ḥaṭṭāb ne trouve la nullité que chez Ibn Farḥūn et l'auteur d'al-Jamʿ, et note qu'Ibn ʿAbd as-Salām implique le contraire. Al-Dardīr l'affirme sans réserve : « لَا يَبْنِي بِهِ مَرَّةً ثَانِيَةً فَتَبْطُلُ ». Al-Dasūqī rapporte la réserve d'al-Ḥaṭṭāb : « هَذَا مَا نَقَلَهُ ح عَنْ ابْنِ فَرْحُونٍ ».",
+      "Concordance — celui que la foule empêche et celui qui s'assoupit. Al-Ḥaṭṭāb : « فَإِنَّهُمَا يَبْنِيَانِ ». Al-Dasūqī : « فَلَا يُنَافِي أَنَّهُ يَبْنِي لِلِازْدِحَامِ وَالنُّعَاسِ لِأَنَّهُ خَفِيفٌ لَا يَنْقُضُ الْوُضُوءَ »."
+    ],
+    exemple: "Pendant le maghrib, Nabil découvre une tache d'impureté sur sa manche. Il ne peut pas sortir la laver puis reprendre sa prière comme pour un saignement de nez : il interrompt, lave la tache, puis recommence le maghrib depuis le début.",
+    erreurs_frequentes: [
+      "Étendre la reprise du saignement de nez à la perte d'ablutions ou à une impureté découverte.",
+      "Croire que celui que la foule a empêché de suivre l'imam doit recommencer.",
+      "Reprendre une seconde fois après un second saignement dans la même prière."
+    ],
+    termes: [
+      { ar: "مَزْحُوم", translit: "mazhoûm", def: "Celui que la foule empêche de suivre l'imam dans un mouvement de la prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : en pleine prière, un fidèle se souvient qu'il a perdu ses ablutions. Peut-il sortir se laver et reprendre là où il s'était arrêté ?", choix: ["Non : il interrompt et recommence la prière", "Oui, comme pour le saignement de nez", "Oui, s'il revient vite", "Oui, s'il est derrière un imam"], bonne: 0, explication: "« فَإِنَّهُ لَا يَبْنِي عَلَى مَا مَضَى مِنْ صَلَاتِهِ بَلْ يَقْطَعُهَا وَيَسْتَأْنِفُ الصَّلَاةَ »." },
+      { q: "Pourquoi la reprise est-elle réservée au saignement de nez, selon al-Dardīr ?", choix: ["Parce que le sang est pur", "Parce que la foule l'exige", "Parce que l'imam l'autorise", "Parce que c'est une facilité qu'on limite au cas où elle a été transmise"], bonne: 3, explication: "« لِأَنَّ الْبِنَاءَ رُخْصَةٌ يُقْتَصَرُ فِيهَا عَلَى مَا وَرَدَ »." },
+      { q: "Que dit Ashhab de celui qui découvre une impureté sur son vêtement ?", choix: ["Il continue sans rien faire", "Il la lave et reprend, mais il préfère qu'on recommence", "Sa prière est nulle sans discussion", "Il prie par gestes"], bonne: 1, explication: "« أَنْ يَغْسِلَهَا وَيَبْنِي » ; « قَالَ أَحَبُّ إلَيَّ أَنْ يَسْتَأْنِفَ »." },
+      { q: "Celui que la foule a empêché de suivre l'imam doit-il recommencer ?", choix: ["Oui, toujours", "Oui, s'il a manqué une rakʿa", "Non : il complète ce qu'il a manqué", "Seulement le vendredi"], bonne: 2, explication: "« فَلَا يَرُدُّ عَلَيْهِ الْمَزْحُومُ وَالنَّاعِسُ حَتَّى يُسَلِّمَ الْإِمَامُ فَإِنَّهُمَا يَبْنِيَانِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "493" },
+    alertes: [
+      "Statut de l'avis de la Mudawwana : le passage dit « وَهَذَا هُوَ الْمَذْهَبُ » sans employer « mashhūr » ; statut « non_precise ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 207–208 (Shamela 21604, pages 206–207)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-13a",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 13,
+    titre: "Sortir pour un saignement qui n'en était pas un : la prière est à recommencer",
+    titre_ar: "كَظَنِّهِ فَخَرَجَ فَظَهَرَ نَفْيُهُ",
+    objectif: "Savoir que celui qui quitte sa prière en croyant saigner du nez, puis découvre qu'il ne saignait pas, ne reprend pas : sa prière est nulle et il la recommence.",
+    matn: "كَظَنِّهِ فَخَرَجَ فَظَهَرَ نَفْيُهُ",
+    regle_pratique: "Celui qui quitte sa prière parce qu'il croit saigner du nez, puis découvre que ce n'était pas du sang (de l'eau, par exemple), ne reprend pas sa prière : elle est nulle, et il la recommence depuis le début.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "S'il reprend quand même, sa prière n'est pas valable selon l'avis répandu."
+    },
+    explication: "« يَعْنِي أَنَّ مَنْ ظَنَّ أَنَّهُ حَصَلَ لَهُ رُعَافٌ فِي الصَّلَاةِ فَخَرَجَ لِيَغْسِلَهُ فَتَبَيَّنَ أَنَّهُ لَيْسَ بِرُعَافِ وَإِنَّمَا هُوَ مَاءٌ فَإِنَّهُ لَا يَبْنِي عَلَى مَا مَضَى مِنْ صَلَاتِهِ لِأَنَّهَا بَطَلَتْ بَلْ يَبْتَدِئُهَا وَهَذَا هُوَ الْمَشْهُور وَمَذْهَبُ الْمُدَوَّنَةِ ». La Mudawwana : « وَمَنْ انْصَرَفَ مِنْ صَلَاتِهِ لَحَدَثٍ أَوْ رُعَافٍ ظَنَّ أَنَّهُ أَصَابَهُ ثُمَّ تَبَيَّنَ لَهُ أَنَّهُ لَا شَيْءَ بِهِ ابْتَدَأَ ».\n\nAl-Lakhmī rapporte deux avis : « فَقَالَ مَالِكٌ يَبْتَدِئُ وَلَا يَبْنِي » ; Ibn ʿAbd al-Ḥakam : « يَبْنِي وَلَا يُبْطِلُ عَلَى مَنْ خَلْفَهُ بِمَنْزِلَةِ مِنْ ظَنَّ أَنَّهُ سَلَّمَ فَخَرَجَ ثُمَّ عَادَ فَسَلَّمَ », qu'al-Lakhmī juge « وَهُوَ أَقْيَسُ لِحَدِيثِ ذِي الْيَدَيْنِ ». Adh-Dhakhīra et aṭ-Ṭirāz (livre de la purification) attribuent cet avis à Saḥnūn ; al-Ḥaṭṭāb note qu'aṭ-Ṭirāz, au livre de la prière, ne le prête qu'à Ibn ʿAbd al-Ḥakam : « فَلَعَلَّهُ نَقَلَهُ عَنْ سَحْنُونٍ أَيْضًا أَوْ وَقَعَ مِنْهُ فِي الطَّهَارَةِ سَهْوٌ ».\n\nRemarque d'Ibn Bashīr : s'il pouvait vérifier avant de sortir et ne l'a pas fait, « بَطَلَتْ صَلَاتُهُ بِلَا خِلَافٍ » ; s'il ne le pouvait pas (nuit noire) et s'est trompé de bonne foi, « فَفِي بِنَائِهِ قَوْلَانِ: أَحَدُهُمَا أَنَّهُ لَا يَبْنِي وَهُوَ الْمَشْهُورُ، وَالشَّاذُّ أَنَّهُ يَبْنِي ». Pour la perte d'ablutions crue à tort, al-Ḥaṭṭāb : « قُلْتُ الظَّاهِرُ فِي الْحَدَثِ الْبُطْلَانُ مُطْلَقًا ».",
+    aqwal: [
+      { auteur: "Mālik ; Mudawwana (avis répandu)", avis: "Il ne reprend pas : sa prière est nulle, il la recommence.", statut: "mashhur" },
+      { auteur: "Ibn ʿAbd al-Ḥakam (al-Lakhmī : « أَقْيَسُ ») ; attribué à Saḥnūn par adh-Dhakhīra et aṭ-Ṭirāz", avis: "Il reprend, comme celui qui croyait avoir salué, puis revient.", statut: "qawl" },
+      { auteur: "Avis rapporté par Ibn Bashīr", avis: "Dans la nuit noire, s'il s'est trompé de bonne foi, il reprend.", statut: "shadh" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (كَظَنِّهِ) أَيْ الرُّعَافَ (فَخَرَجَ) لِغَسْلِهِ (فَظَهَرَ) لَهُ (نَفِيهِ) أَيْ نَفْيُ الرُّعَافِ فَلَا يَبْنِي وَتَبْطُلُ صَلَاتُهُ » ; al-Dasūqī : « أَيْ لِأَنَّهُ مُفَرِّطٌ وَهَذَا هُوَ الْمُعْتَمَدُ ».",
+    tarjih_hattab: "Pour la perte d'ablutions crue à tort, nullité dans tous les cas : « قُلْتُ الظَّاهِرُ فِي الْحَدَثِ الْبُطْلَانُ مُطْلَقًا » ; et pour le cas d'Ibn Yūnus (ci-dessous), nullité dès qu'il a décidé de quitter la prière.",
+    tanbihat: [
+      "Ibn Bashīr distingue le saignement (il sort pour laver puis reprendre) de la perte d'ablutions (il sort en tenant sa prière pour nulle) ; al-Ḥaṭṭāb : celui qui croyait avoir perdu ses ablutions n'est pas comme celui qui croyait avoir salué, puisqu'il est sorti « عَلَى اعْتِقَادِ الْبُطْلَانِ ».",
+      "Cas rapporté par Ibn Yūnus d'après Saḥnūn : sorti pour un saignement, il doute de ses ablutions en lavant le sang, refait ses ablutions, puis se rappelle qu'il les avait : « فَقَدْ بَطَلَتْ صَلَاتُهُ » ; s'il se le rappelle au moment d'y aller, avant d'avoir rien fait, il reprend. Al-Ḥaṭṭāb : « إذَا عَزَمَ عَلَى رَفْضِ الصَّلَاةِ وَهَمَّ بِالْوُضُوءِ فَالظَّاهِرُ بُطْلَانُ الصَّلَاةِ »."
+    ],
+    divergences: [
+      "Concordance — la nullité. Al-Ḥaṭṭāb : « لِأَنَّهَا بَطَلَتْ بَلْ يَبْتَدِئُهَا ». Al-Dardīr : « فَلَا يَبْنِي وَتَبْطُلُ صَلَاتُهُ ».",
+      "Complément — la raison. Al-Dasūqī : « أَيْ لِأَنَّهُ مُفَرِّطٌ » (il a été négligent en ne vérifiant pas). Al-Ḥaṭṭāb ne donne pas cette raison.",
+      "Point à comparer — à qui attribuer la reprise. Al-Ḥaṭṭāb : Ibn ʿAbd al-Ḥakam, d'après al-Lakhmī ; l'attribution à Saḥnūn par adh-Dhakhīra et aṭ-Ṭirāz est peut-être une erreur. Al-Dasūqī : « وَقَالَ سَحْنُونٌ يَبْنِي لِأَنَّهُ فَعَلَ مَا يَجُوزُ لَهُ »."
+    ],
+    exemple: "Pendant le ẓuhr, Walid sent couler quelque chose de son nez et sort aussitôt, sans vérifier. Devant le lavabo, il voit que ce n'est que de l'eau. Il ne reprend pas sa prière là où il l'avait laissée : il la recommence depuis la takbīr d'entrée.",
+    erreurs_frequentes: [
+      "Reprendre la prière là où on l'avait laissée après s'être rendu compte que ce n'était pas du sang.",
+      "Sortir sans vérifier alors qu'on pouvait voir si c'était du sang.",
+      "Assimiler ce cas à celui qui croyait avoir salué."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : un fidèle quitte sa prière en croyant saigner du nez ; dehors, il voit que c'est de l'eau. Que fait-il ?", choix: ["Il reprend là où il s'était arrêté", "Il fait une prosternation d'oubli", "Il termine par le salut seulement", "Il recommence la prière depuis le début"], bonne: 3, explication: "« فَإِنَّهُ لَا يَبْنِي عَلَى مَا مَضَى مِنْ صَلَاتِهِ لِأَنَّهَا بَطَلَتْ بَلْ يَبْتَدِئُهَا »." },
+      { q: "Pourquoi, selon al-Dasūqī, sa prière est-elle nulle ?", choix: ["Parce que l'eau est impure", "Parce qu'il a parlé", "Parce qu'il a été négligent", "Parce qu'il était seul"], bonne: 2, explication: "« أَيْ لِأَنَّهُ مُفَرِّطٌ وَهَذَا هُوَ الْمُعْتَمَدُ »." },
+      { q: "Selon Ibn ʿAbd al-Ḥakam, que fait-il ?", choix: ["Il recommence", "Il reprend, comme celui qui croyait avoir salué", "Il prie par gestes", "Il attend la prière suivante"], bonne: 1, explication: "« يَبْنِي وَلَا يُبْطِلُ عَلَى مَنْ خَلْفَهُ بِمَنْزِلَةِ مِنْ ظَنَّ أَنَّهُ سَلَّمَ فَخَرَجَ ثُمَّ عَادَ فَسَلَّمَ »." },
+      { q: "En pleine nuit noire, sans pouvoir vérifier, il s'est trompé de bonne foi. Selon l'avis répandu rapporté par Ibn Bashīr ?", choix: ["Il ne reprend pas : il recommence", "Il reprend", "Il refait seulement le salut", "Il n'a rien à faire"], bonne: 0, explication: "« أَحَدُهُمَا أَنَّهُ لَا يَبْنِي وَهُوَ الْمَشْهُورُ، وَالشَّاذُّ أَنَّهُ يَبْنِي »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "493–495" },
+    alertes: [
+      "Segment 13 découpé en deux sous-fiches : 13a (celui qui sort à tort), 13b (s'il était imam : la prière de ceux qui le suivaient).",
+      "Signalé (n° 890) : sur 569/494, « انْتَفَى ابْنُ يُونُسَ » à la fin de la citation de Saḥnūn, pour « انْتَهَى » ; non cité ; sans effet.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 208 (Shamela 21604, page 207)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-13b",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 13,
+    titre: "S'il était imam : la prière de ceux qui le suivaient est nulle aussi",
+    titre_ar: "كَظَنِّهِ فَخَرَجَ فَظَهَرَ نَفْيُهُ",
+    objectif: "Savoir que, si l'imam quitte la prière en croyant saigner du nez à tort, la prière de ceux qui le suivent est nulle aussi selon l'avis jugé le plus fort, et connaître les deux autres avis.",
+    matn: "كَظَنِّهِ فَخَرَجَ فَظَهَرَ نَفْيُهُ",
+    regle_pratique: "Si l'imam quitte la prière en croyant saigner du nez, puis découvre qu'il ne saignait pas, sa prière est nulle, et celle de ceux qui le suivaient aussi selon l'avis jugé le plus fort : tous recommencent.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Selon l'avis jugé le plus fort, ceux qui ont continué derrière un remplaçant n'ont pas valablement prié."
+    },
+    explication: "Al-Lakhmī rapporte deux avis sur ceux qui suivaient l'imam : « أَحَدُهُمَا أَنَّهَا لَا تَبْطُلُ عَلَيْهِمْ وَيَسْتَخْلِفُ أَوْ يَسْتَخْلِفُونَ مَنْ يُتِمُّ بِهِمْ، وَالثَّانِي أَنَّهَا تَبْطُلُ إلَّا أَنْ يَكُونُوا فِي لَيْلٍ مُظْلِمٍ ». La raison de ce dernier (Saḥnūn, d'après son fils) : « لِأَنَّهُ لَا يَسْتَطِيعُ أَنْ يَعْلَمَ مَا خَرَجَ مِنْهُ قَبْلَ أَنْ يَخْرُجَ مِنْ الْمِحْرَاب إلَّا أَنْ يَكُونَ فِي لَيْلٍ مُظْلِمٍ ». Al-Lakhmī tire d'Ibn al-Qāsim qu'elle ne s'annule pas pour eux « لِأَنَّهُ لَمْ يَتَعَمَّدْ ».\n\nUn troisième avis : « وَفِي الْمَسْأَلَةِ قَوْلٌ ثَالِثٌ أَنَّهَا تَبْطُلُ مُطْلَقًا حَكَاهُ الْقَاضِي فِي التَّنْبِيهَاتِ ». ʿIyāḍ l'attribue à la plupart des commentateurs de la Mudawwana, par comparaison avec l'imam qui interrompt exprès sa prière, et juge : « وَالْأَوَّلُ أَظْهَرُ ». Ibn ʿArafa répartit les trois avis entre de nombreux maîtres ; al-Ḥaṭṭāb en conclut : « فَيَكُونُ لِسَحْنُونٍ ثَلَاثَةُ أَقْوَالٍ ». Ibn Yūnus rapporte de la Mudawwana : « وَلَوْ كَانَ إمَامًا أَفْسَدَ عَلَى مَنْ خَلْفَهُ ».\n\nIbn Nājī trouve l'avis d'al-Lakhmī plus apparent, mais al-Ḥaṭṭāb conclut : « فَظَهَرَ أَنَّ الْقَوْلَ بِبُطْلَانِ صَلَاةِ الْمَأْمُومِينَ أَرْجَحُ لِكَوْنِهِ مَذْهَبَ الْمُدَوَّنَةِ ». L'auteur d'al-Jamʿ : « إنَّهُ الصَّحِيحُ ».",
+    aqwal: [
+      { auteur: "Mudawwana (Ibn Yūnus) ; la plupart des commentateurs (ʿIyāḍ) ; Saḥnūn selon Ibn Ḥārith ; al-Bājī d'après Ibn al-Qāsim", avis: "La prière de ceux qui le suivent est nulle dans tous les cas ; al-Ḥaṭṭāb : « أَرْجَحُ » ; l'auteur d'al-Jamʿ : « الصَّحِيحُ ».", statut: "rajih" },
+      { auteur: "Ibn al-Qāsim selon al-Lakhmī ; Saḥnūn selon al-Bājī et ash-Shaykh ; Ibn ʿAbdūs et Yaḥyā b. ʿUmar selon Ibn Ḥārith", avis: "Leur prière vaut : l'imam se fait remplacer, ou ils désignent un remplaçant ; Ibn Nājī le trouve plus apparent.", statut: "qawl" },
+      { auteur: "Saḥnūn, d'après son fils (al-Lakhmī) ; aṣ-Ṣaqallī", avis: "Leur prière est nulle, sauf dans la nuit noire, où l'imam ne pouvait pas vérifier.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé comme l'avis le plus fort : al-Dasūqī, « أَيْ وَلَوْ كَانَ إمَامًا وَكَذَا تَبْطُلُ صَلَاةُ مَأْمُومِيهِ أَيْضًا مُطْلَقًا عَلَى الرَّاجِحِ مِنْ أَقْوَالٍ ثَلَاثَةٍ ».",
+    tarjih_hattab: "« فَظَهَرَ أَنَّ الْقَوْلَ بِبُطْلَانِ صَلَاةِ الْمَأْمُومِينَ أَرْجَحُ لِكَوْنِهِ مَذْهَبَ الْمُدَوَّنَةِ ».",
+    tanbihat: [
+      "ʿAbd al-Ḥaqq rapporte, d'après Saḥnūn et Ibn al-Qāsim, la nullité pour l'imam et ceux qui le suivent, puis la restreint au cas où l'imam pouvait vérifier ; il fait ainsi du troisième avis une explication de la Mudawwana.",
+      "Aṭ-Ṭirāz ne rapporte que les deux avis d'al-Lakhmī ; Ibn Nājī rapporte les trois."
+    ],
+    divergences: [
+      "Concordance — la nullité pour ceux qui suivent. Al-Ḥaṭṭāb : « أَرْجَحُ ». Al-Dasūqī : « مُطْلَقًا عَلَى الرَّاجِحِ مِنْ أَقْوَالٍ ثَلَاثَةٍ ».",
+      "Concordance — les deux autres avis. Al-Dasūqī : « ثَانِيهَا لَا بُطْلَانَ عَلَيْهِمْ مُطْلَقًا ثَالِثُهَا تَبْطُلُ إنْ كَانَ بِنَهَارٍ وَتَصِحُّ إنْ كَانَ بِلَيْلٍ لِعُذْرِ الْإِمَامِ ». Al-Ḥaṭṭāb parle de « nuit noire » (« لَيْلٍ مُظْلِمٍ ») ; al-Dasūqī de la nuit en général."
+    ],
+    exemple: "Pendant le maghrib, l'imam sent couler quelque chose de son nez, désigne un remplaçant et sort. Dehors, il voit que ce n'était pas du sang. Selon l'avis jugé le plus fort, sa prière est nulle, et celle des fidèles qui ont continué derrière le remplaçant aussi : tous refont le maghrib.",
+    erreurs_frequentes: [
+      "Croire que seule la prière de l'imam est nulle.",
+      "Penser que le remplacement de l'imam suffit à sauver la prière de tous.",
+      "Confondre ce cas avec un vrai saignement, où les fidèles continuent derrière le remplaçant."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : l'imam sort en croyant saigner du nez, puis voit que ce n'était pas du sang. Les fidèles ont fini derrière un remplaçant. Selon l'avis jugé le plus fort ?", choix: ["Seule la prière de l'imam est nulle", "Seule la prière du remplaçant est nulle", "La prière des fidèles est nulle aussi", "Personne n'a rien à refaire"], bonne: 2, explication: "« فَظَهَرَ أَنَّ الْقَوْلَ بِبُطْلَانِ صَلَاةِ الْمَأْمُومِينَ أَرْجَحُ لِكَوْنِهِ مَذْهَبَ الْمُدَوَّنَةِ »." },
+      { q: "Sur quoi al-Ḥaṭṭāb fonde-t-il sa préférence ?", choix: ["Sur la Mudawwana", "Sur un rêve", "Sur l'avis d'Abū Ḥanīfa", "Sur la coutume locale"], bonne: 0, explication: "« أَرْجَحُ لِكَوْنِهِ مَذْهَبَ الْمُدَوَّنَةِ »." },
+      { q: "Selon le troisième avis (Saḥnūn, d'après son fils), quand la prière des fidèles reste-t-elle valable ?", choix: ["Toujours", "Jamais", "Seulement le vendredi", "Si c'était la nuit noire et que l'imam ne pouvait pas vérifier"], bonne: 3, explication: "« إلَّا أَنْ يَكُونَ فِي لَيْلٍ مُظْلِمٍ »." },
+      { q: "Pourquoi, selon al-Lakhmī d'après Ibn al-Qāsim, leur prière ne serait-elle pas nulle ?", choix: ["Parce que l'imam a parlé", "Parce que l'imam ne l'a pas fait exprès", "Parce que le remplaçant est plus savant", "Parce que c'était la nuit"], bonne: 1, explication: "« لِأَنَّهُ لَمْ يَتَعَمَّدْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "493–494" },
+    alertes: [
+      "Muʿtamad : al-Dasūqī qualifie l'avis de « رَاجِح » (le plus fort) sans employer « مُعْتَمَد » ; formulé ainsi dans le champ muatamad.",
+      "Signalé (n° 891) : sur 569/493, « لَلْمَشْهُورُ » dans la citation d'Ibn ʿArafa, pour « لِلْمَشْهُورِ » (attribution à l'avis répandu) ; non cité ; sans effet.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 208 (Shamela 21604, page 207)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-104 */
+  /* FIN-UNITE-105 */
 ]);
