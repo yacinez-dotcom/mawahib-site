@@ -17,14 +17,13 @@ Documents :
 
 ## Ce qui manque encore (à ajouter avant de publier)
 
-**Aucun fichier de leçons ne manque plus**, mais deux sont incomplets. `sal-01-p2.js` est recréé le 2026-12-01 en v2.0r avec l'unité 82 (rapport `sal-01-unite82-refaite.md`) ; il lui manque l'unité 83 (sal-01-01-12 à -15b, v2.1r). `sal-01-p1.js` est recréé le 2026-11-30 en v1.1r avec les unités 80 et 81 (rapports `sal-01-unite80-refaite.md` et `sal-01-unite81-refaite.md`) : il est complet. `tah-01-p35.js` (v21.1r, unités 72–73) et `tah-01-p36.js` (v22.1r, unités 74–75) sont refaits en entier le 2026-11-30 (rapports `tah-01-unite72-refaite.md` à `tah-01-unite75-refaite.md`). `tah-01-p37.js` est recréé le même jour en v23.2r avec les unités 76 à 78, synthèse du faṣl comprise (rapports `tah-01-unite76-refaite.md` à `tah-01-unite78-refaite.md`) : il est complet. `sal-01-p3.js` v3.3 et `sal-01-p4.js` v4.2 ont été récupérés (`unite89-fichiers.zip`) et sont dans ce paquet ; il reste à `sal-01-p4.js` la synthèse de l'unité 90 (v4.3).
+**Aucun fichier de leçons ne manque plus**, et un seul est incomplet. `sal-01-p2.js` est recréé le 2026-12-01 en v2.1r avec les unités 82 et 83 (rapports `sal-01-unite82-refaite.md` et `sal-01-unite83-refaite.md`) : il est complet. `sal-01-p1.js` est recréé le 2026-11-30 en v1.1r avec les unités 80 et 81 (rapports `sal-01-unite80-refaite.md` et `sal-01-unite81-refaite.md`) : il est complet. `tah-01-p35.js` (v21.1r, unités 72–73) et `tah-01-p36.js` (v22.1r, unités 74–75) sont refaits en entier le 2026-11-30 (rapports `tah-01-unite72-refaite.md` à `tah-01-unite75-refaite.md`). `tah-01-p37.js` est recréé le même jour en v23.2r avec les unités 76 à 78, synthèse du faṣl comprise (rapports `tah-01-unite76-refaite.md` à `tah-01-unite78-refaite.md`) : il est complet. `sal-01-p3.js` v3.3 et `sal-01-p4.js` v4.2 ont été récupérés (`unite89-fichiers.zip`) et sont dans ce paquet ; il reste à `sal-01-p4.js` la synthèse de l'unité 90 (v4.3).
 
 | Fichier | Unités | Dernière version | Où le retrouver |
 |---|---|---|---|
-| `data/lecons/sal/sal-01-p2.js` | 83 | v2.1 | présent en v2.0r (unité 82) ; l'unité 83 (sal-01-01-12 à -15b) est à refaire |
 | `data/lecons/sal/sal-01-p4.js` | 90 | v4.3 | présent en v4.2 ; la synthèse `sal-01-01-syn` est à refaire |
 
-Le site s'ouvre sans erreur : le socle ne signale plus de fichier introuvable. Seules manquent à l'affichage les six fiches de l'unité 83 et la synthèse de l'unité 90. Contrôle fait sur ce paquet (2026-12-01, après l'unité 82 refaite) : 669 fiches et 1 288 termes chargés, sans doublon ni erreur du socle ; les 45 fiches du faṣl sal-01-01 s'affichent, aucun terme coupé, aucun quiz en échec, aucune erreur JS.
+Le site s'ouvre sans erreur : le socle ne signale plus de fichier introuvable. Seule manque à l'affichage la synthèse de l'unité 90. Contrôle fait sur ce paquet (2026-12-01, après l'unité 83 refaite) : 675 fiches et 1 288 termes chargés, sans doublon ni erreur du socle ; les 51 fiches du faṣl sal-01-01 s'affichent, aucun terme coupé, aucun quiz en échec, aucune erreur JS.
 
 **Documents des unités 72 à 89**, qui sont dans le Projet Claude mais pas ici :
 - `docs/verifications/tah-01-unite72.md` à `-unite78.md` et `sal-01-unite79.md` à `-unite89.md` ;
