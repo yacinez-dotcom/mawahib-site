@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.22
+/* Données — Glossaire, partie 3 — v1.23
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -41,6 +41,8 @@
    v1.21 : 2 termes de l’unité 104 (sal-01-03-07 à -09c) ; « اِسْتِخْلَاف » (glossaire.js), « مُوَالَاة » (glossaire-p2.js) et « فَذّ » (glossaire-p3.js),
           déjà définis, restent dans les fiches seulement.
    v1.22 : 4 termes de l’unité 105 (sal-01-03-10 à -13b).
+   v1.23 : 4 termes de l’unité 106 (sal-01-03-14a à -15b) ; « قَيْء », « قَلْس » (glossaire.js) déjà définis, et « قَضَاء »
+          (glossaire.js, autre sens), restent dans les fiches seulement.
 */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
@@ -269,6 +271,11 @@ App.data.ajouterTermes([
   { ar: "ظُهْر", translit: "zouhr", def: "Prière de midi, de quatre rakʿa ; elle remplace la prière du vendredi pour qui ne peut pas l'accomplir." },
   { ar: "سَلَام", translit: "salâm", def: "Salut final (« as-salâmou ʿalaykoum ») qui termine la prière." },
   { ar: "تَشَهُّد", translit: "tachahhoud", def: "Formule de témoignage récitée en position assise, notamment à la fin de la prière, juste avant le salut." },
-  { ar: "مَزْحُوم", translit: "mazhoûm", def: "Celui que la foule empêche de suivre l'imam dans un mouvement de la prière." }
+  { ar: "مَزْحُوم", translit: "mazhoûm", def: "Celui que la foule empêche de suivre l'imam dans un mouvement de la prière." },
+  /* Unité 106 — sal-01-03-14a à -15b */
+  { ar: "مَسْبُوق", translit: "masboûq", def: "Celui qui a rejoint l'imam en retard, après une ou plusieurs rakʿa." },
+  { ar: "أُمُّ الْقُرْآن", translit: "oummou l-qour'ân", def: "« La mère du Coran » : la Fātiḥa, première sourate." },
+  { ar: "مُسَافِر", translit: "mousâfir", def: "Le voyageur, qui raccourcit les prières de quatre rakʿa à deux." },
+  { ar: "صَلَاةُ الْخَوْف", translit: "salâtou l-khawf", def: "Prière de la peur : prière en groupe en situation de danger, l'imam partageant les fidèles en deux groupes." }
 /* FIN-GLOSSAIRE */
 ]);

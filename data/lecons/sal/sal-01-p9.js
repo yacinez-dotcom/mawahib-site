@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 9 — v9.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 9 — v9.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-03 (le saignement de nez), à partir de sal-01-03-07 (unité 104) — t. 1, p. 484 et suivantes.
@@ -8,6 +8,9 @@
    v9.1 : unité 105 — sal-01-03-10, -11a, -11b, -12, -13a, -13b (Mawāhib, t. 1, p. 491–495 ; al-Dardīr / al-Dasūqī,
           t. 1, p. 207–208) (2026-12-02) ; segment 11 découpé en 11a et 11b, segment 13 en 13a et 13b ; anomalies n° 888
           à 891 (signalées, sans effet).
+   v9.2 : unité 106 — sal-01-03-14a, -14b, -15a, -15b et fiche de synthèse sal-01-03-syn (fin du faṣl) (Mawāhib, t. 1,
+          p. 486, 495–497 ; al-Dardīr / al-Dasūqī, t. 1, p. 208–210) (2026-12-02) ; segments 14 et 15 découpés en a et b ;
+          audit des n° 885 à 892 : alertes de 11b et 13b précisées (n° 888, 891) ; anomalie n° 892.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -489,7 +492,7 @@ App.data.ajouterFiches([
     alertes: [
       "Titre arabe : la seconde partie du segment, « لَا قَبْلَهُ » ; le matn complet figure dans le champ matn.",
       "Qualification « wajib » : le passage dit « وَلَا يَنْتَظِرُ الْإِمَامَ » ; al-Dardīr : « فَلَا يُسَلِّمُ بَلْ يَخْرُجُ لِغَسْلِهِ ».",
-      "Signalé (n° 888) : sur 569/491, quatrième remarque, « ابْنَ رُشْدٍ أَنَّهُ لَا يَرْجِعُ بِغَيْرِ تَكْبِيرٍ » contredit la phrase qui précède (« رَجَعَ بِغَيْرِ تَكْبِيرٍ ») et la raison qui suit ; même règle en 569/486 (fiche 08b), sans négation. La remarque n'est reprise ici que par renvoi à 08b.",
+      "Signalé (n° 888) : sur 569/491, quatrième remarque, « ابْنَ رُشْدٍ أَنَّهُ لَا يَرْجِعُ بِغَيْرِ تَكْبِيرٍ » contredit la phrase qui précède (« رَجَعَ بِغَيْرِ تَكْبِيرٍ ») et la raison qui suit ; même règle en 569/486 (fiche 08b), sans négation. La remarque n'est reprise ici que par renvoi à 08b. Précisé (campagne de correction) : al-Kharashī (91/241) rapporte la riwāya d'Ibn al-Qāsim sans négation : « ثُمَّ رَجَعَ بِغَيْرِ تَكْبِيرٍ فَيَجْلِسُ وَيَتَشَهَّدُ وَيُسَلِّمُ » ; lecture « يَرْجِعُ بِغَيْرِ تَكْبِيرٍ » appuyée ; non corrigé, non cité.",
       "Signalé : sur 569/491, « تَشْهَدْهُ » (pour « تَشَهُّدِهِ ») dans la citation d'Ibn ʿArafa ; non cité ; rattaché au n° 888.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 207 (Shamela 21604, page 206)."
     ],
@@ -644,10 +647,269 @@ App.data.ajouterFiches([
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "493–494" },
     alertes: [
       "Muʿtamad : al-Dasūqī qualifie l'avis de « رَاجِح » (le plus fort) sans employer « مُعْتَمَد » ; formulé ainsi dans le champ muatamad.",
-      "Signalé (n° 891) : sur 569/493, « لَلْمَشْهُورُ » dans la citation d'Ibn ʿArafa, pour « لِلْمَشْهُورِ » (attribution à l'avis répandu) ; non cité ; sans effet.",
+      "Signalé (n° 891) : sur 569/493, « لَلْمَشْهُورُ » dans la citation d'Ibn ʿArafa ; non cité ; sans effet. Précisé (campagne de correction) : le texte d'Ibn ʿArafa (16968/48) porte « فَبَانَ كَذِبُهُ الْمَشْهُورُ وَاللَّخْمِيُّ مَعَ ابْنِ عَبْدِ الْحَكَمِ », sans lām : lecture « الْمَشْهُورُ ».",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 208 (Shamela 21604, page 207)."
     ],
     verification: "verifie"
+  },
+  {
+    id: "sal-01-03-14a",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 14,
+    titre: "Le vomissement involontaire n'annule pas la prière",
+    titre_ar: "وَمَنْ ذَرَعَهُ قَيْءٌ لَمْ تَبْطُلْ صَلَاتُهُ",
+    objectif: "Savoir quand un vomissement pendant la prière l'annule ou non : involontaire, pur et en petite quantité, il ne l'annule pas ; volontaire, impur ou ravalé, il l'annule.",
+    matn: "وَمَنْ ذَرَعَهُ قَيْءٌ لَمْ تَبْطُلْ صَلَاتُهُ",
+    regle_pratique: "Celui que le vomissement surprend pendant la prière continue sa prière, qui reste valide, si ce qu'il rejette est pur (pas transformé comme les excréments) et peu abondant, et s'il ne le ravale pas ; s'il vomit exprès, si le vomi est impur, ou s'il le ravale volontairement, sa prière est nulle ; et s'il sort se laver, elle est nulle aussi.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Sortir pour se laver annule la prière : la reprise n'existe que pour le saignement de nez."
+    },
+    explication: "« ذَرَعَهُ بِالذَّالِ الْمُعْجَمَةِ أَيْ غَلَبَهُ » : le vomissement l'a pris de force. « وَالْمَعْنَى أَنَّ مَنْ غَلَبَهُ الْقَيْءُ فِي الصَّلَاةِ لَمْ تَبْطُلْ صَلَاتُهُ وَيَتَمَادَى فِيهَا فَإِنْ خَرَجَ لِغَسْلِهِ بَطَلَتْ صَلَاتُهُ ». À l'inverse : « وَمَفْهُومُ كَلَامِهِ أَنَّهُ لَوْ تَعَمَّدَ الْقَيْءَ بَطَلَتْ صَلَاتُهُ وَهُوَ كَذَلِكَ ». Le قَيْء (qay') est le vomissement.\n\nDeux réserves. Si le vomi est impur, « بِأَنْ تَغَيَّرَ عَنْ هَيْئَةِ الطَّعَام عَلَى الْمَشْهُورِ أَوْ قَارَبَ أَوْصَافَ الْعُذْرَةِ عَلَى مَا اخْتَارَهُ اللَّخْمِيُّ وَابْنُ رُشْدٍ بَطَلَتْ الصَّلَاةُ ». S'il le ravale après qu'il est arrivé là où il pouvait le rejeter : par oubli ou malgré lui, « فَفِي بُطْلَانِ صَلَاتِهِ قَوْلَانِ » ; volontairement, « فَلَا خِلَافَ فِي بُطْلَانِ صَلَاتِهِ ».\n\nIbn Rushd : « وَالْمَشْهُورُ أَنَّ مَنْ ذَرَعَهُ الْقَيْءُ لَا تَفْسُدُ صَلَاتُهُ كَمَا لَا يَفْسُدُ صِيَامُهُ بِخِلَافِ الَّذِي يَسْتَقِي طَائِعًا وَهُوَ قَوْلُ ابْنِ الْقَاسِمِ » ; le vomissement n'oblige pas non plus à refaire ses ablutions. Al-Ḥaṭṭāb résume : « فَتَحَصَّلَ مِنْ هَذَا أَنَّ مَنْ ذَرَعَهُ الْقَيْءُ غَلَبَةً فَالْمَشْهُورُ وَهُوَ قَوْلُ ابْنِ الْقَاسِمِ أَنَّ صَلَاتَهُ صَحِيحَةٌ ».\n\nLa Mudawwana pose une difficulté : « وَمَنْ تَقَيَّأَ عَامِدًا أَوْ غَيْرَ عَامِدٍ ابْتَدَأَ الصَّلَاةَ ». Al-Ḥaṭṭāb : « فَقَوْلُهُ فِي الْمُدَوَّنَةِ عَامِدًا أَوْ غَيْرَ عَامِدٍ مُشْكِلٌ ». Selon des notes rapportées par Ibn Ghāzī, elle vise peut-être le vomi abondant, impur ou ravalé ; ou, selon une remarque faite à Abū l-Ḥasan aṣ-Ṣaghīr, celui qui sort pour vomir et ne peut pas revenir reprendre. Pour l'abondance, Ibn Bashīr : « لَكِنَّهُ إنْ خَرَجَ فِي الصَّلَاةِ وَكَثُرَ قَطَعَ لَيْسَ لِنَجَاسَتِهِ بَلْ لِأَنَّهُ مُشْغِلٌ عَنْ الصَّلَاةِ، وَإِنْ قَلَّ لَمْ يَقْطَعْ ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (Ibn Rushd)", avis: "Vomir malgré soi n'annule ni la prière ni le jeûne.", statut: "mashhur" },
+      { auteur: "Mudawwana (lettre du texte)", avis: "Celui qui vomit, exprès ou non, recommence la prière ; al-Ḥaṭṭāb : texte difficile, que les maîtres interprètent.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, deux avis (Ibn Rushd) ; Ibn ʿArafa en rapporte trois", avis: "Ravalé par oubli ou malgré soi : la prière est nulle, ou elle ne l'est pas ; le troisième avis distingue l'oubli.", statut: "qawl" },
+      { auteur: "Ibn Bashīr (sur le liquide qui remonte de l'estomac), suivi par Abū l-Ḥasan", avis: "S'il est abondant, il interrompt la prière, non parce qu'il est impur mais parce qu'il en distrait ; peu abondant, il continue.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (وَمَنْ) (ذَرَعَهُ) أَيْ غَلَبَهُ وَسَبَقَهُ (قَيْءٌ) طَاهِرٌ يَسِيرٌ وَلَمْ يَزْدَرِدْ مِنْهُ شَيْئًا (لَمْ تَبْطُلْ صَلَاتُهُ) فَإِنْ كَانَ نَجِسًا أَوْ كَثِيرًا أَوْ ازْدَرَدَ مِنْهُ شَيْئًا عَمْدًا لَا نِسْيَانًا بَطَلَتْ » ; al-Dasūqī : « أَيْ عِنْدَ ابْنِ الْقَاسِمِ وَهُوَ الْمَشْهُورُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn ʿArafa : « وَعَمْدُ قَيْئِهِ وَابْتِلَاعُهُ بَعْدَ فَصْلِهِ مُبْطِلٌ ». Ibn Rushd : « إنَّ الْمَغْلُوبَ أَعْذَرُ مِنْ النَّاسِي ».",
+      "Ash-Shabībī comprend la Risāla comme annulant la prière par le vomi ravalé dans tous les cas, oubli, contrainte ou volonté."
+    ],
+    divergences: [
+      "Concordance — vomi pur, peu abondant, non ravalé. Al-Ḥaṭṭāb pose les mêmes réserves (impureté, abondance selon Ibn Bashīr, vomi ravalé). Al-Dardīr : « قَيْءٌ) طَاهِرٌ يَسِيرٌ وَلَمْ يَزْدَرِدْ مِنْهُ شَيْئًا ».",
+      "Point à comparer — la Mudawwana. Al-Ḥaṭṭāb tient sa formule pour difficile et rapporte des interprétations qui la concilient avec l'avis répandu. Al-Dasūqī en fait l'avis contraire : « وَمُقَابِلُهُ مَا فِي الْمُدَوَّنَةِ مَنْ تَقَايَأَ فِي الصَّلَاةِ عَامِدًا أَوْ غَيْرَ عَامِدٍ، ابْتَدَأَ الصَّلَاةَ ».",
+      "Complément — le vomi ravalé par oubli ou malgré soi. Al-Ḥaṭṭāb : deux avis (trois chez Ibn ʿArafa). Al-Dasūqī : « فَقَوْلَانِ إلَّا أَنَّهُمَا عَلَى حَدٍّ سَوَاءٍ فِي الْغَلَبَةِ وَالرَّاجِحُ الصِّحَّةُ فِي النِّسْيَانِ » ; al-Dardīr ajoute : « وَيَسْجُدُ لِلنِّسْيَانِ بَعْدَ السَّلَامِ ».",
+      "Complément — le jeûne. Al-Dasūqī : pour le jeûne, l'avis le plus fort est qu'il est rompu quand on ravale, par oubli ou malgré soi ; al-Ḥaṭṭāb rapporte d'Ibn Rushd que vomir malgré soi ne le rompt pas."
+    ],
+    exemple: "Pendant le ʿaṣr, Idriss est pris d'une remontée soudaine et rejette un peu de nourriture non transformée, sans la ravaler. Il continue sa prière : elle reste valide. S'il était sorti pour se rincer la bouche, il aurait dû recommencer la prière.",
+    erreurs_frequentes: [
+      "Sortir se laver puis reprendre la prière comme après un saignement de nez.",
+      "Croire que tout vomissement annule la prière.",
+      "Ravaler volontairement ce qui est remonté jusqu'à la bouche."
+    ],
+    termes: [
+      { ar: "قَيْء", translit: "qay'", def: "Vomissement ; ce qui est rejeté de l'estomac par la bouche." }
+    ],
+    quiz: [
+      { q: "Mise en situation : pendant la prière, un fidèle est pris malgré lui d'un petit vomissement de nourriture non transformée, qu'il ne ravale pas. Que vaut sa prière ?", choix: ["Elle est nulle", "Il doit sortir se laver puis la reprendre", "Il doit faire une prosternation d'oubli", "Elle reste valide : il continue"], bonne: 3, explication: "« وَالْمَعْنَى أَنَّ مَنْ غَلَبَهُ الْقَيْءُ فِي الصَّلَاةِ لَمْ تَبْطُلْ صَلَاتُهُ وَيَتَمَادَى فِيهَا »." },
+      { q: "Et s'il vomit exprès ?", choix: ["Sa prière est nulle", "Sa prière vaut", "Il fait une prosternation d'oubli", "Il la reprend après s'être lavé"], bonne: 0, explication: "« أَنَّهُ لَوْ تَعَمَّدَ الْقَيْءَ بَطَلَتْ صَلَاتُهُ وَهُوَ كَذَلِكَ »." },
+      { q: "Quand le vomi est-il impur selon l'avis répandu ?", choix: ["Toujours", "Jamais", "Quand il a changé d'aspect par rapport à la nourriture", "Seulement s'il est abondant"], bonne: 2, explication: "« بِأَنْ تَغَيَّرَ عَنْ هَيْئَةِ الطَّعَام عَلَى الْمَشْهُورِ »." },
+      { q: "S'il sort pour se laver, peut-il reprendre sa prière là où il l'avait laissée ?", choix: ["Oui, comme pour le saignement de nez", "Non : sa prière est nulle", "Oui, s'il revient vite", "Oui, s'il prie seul"], bonne: 1, explication: "« فَإِنْ خَرَجَ لِغَسْلِهِ بَطَلَتْ صَلَاتُهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "495–496" },
+    alertes: [
+      "Segment 14 découpé en deux sous-fiches : 14a (le vomissement), 14b (le liquide acide qui remonte de l'estomac, al-qals).",
+      "Signalé (n° 892) : sur 569/494, « وَهَذَا إذَا كَانَ الْقَيْءُ طَاهِرًا أَوْ لَمْ يَرُدُّهُ » ; le sens demande la conjonction « وَ » au lieu de « أَوْ » (deux conditions réunies, comme l'indique la suite du passage) et le verbe au mode apocopé ; non cité ; aucun témoin consulté ne reprend la phrase ; lu ainsi dans la règle pratique.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 208 (Shamela 21604, page 207)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-14b",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 14,
+    titre: "Le liquide acide qui remonte de l'estomac (qals) : même règle que le vomissement",
+    titre_ar: "وَمَنْ ذَرَعَهُ قَيْءٌ لَمْ تَبْطُلْ صَلَاتُهُ",
+    objectif: "Savoir que le liquide acide qui remonte de l'estomac suit la règle du vomissement : involontaire et non transformé, il n'annule pas la prière.",
+    matn: "وَمَنْ ذَرَعَهُ قَيْءٌ لَمْ تَبْطُلْ صَلَاتُهُ",
+    regle_pratique: "Le liquide acide qui remonte de l'estomac (qals) suit la règle du vomissement : s'il remonte malgré soi et n'est pas transformé, la prière reste valide ; si on le provoque exprès, ou si on le ravale exprès après qu'il est arrivé là où on pouvait le rejeter, la prière est nulle.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Le provoquer ou le ravaler exprès annule la prière ; ravalé par oubli ou malgré soi, l'école diverge."
+    },
+    explication: "Remarque : « (الْقَلْسُ) مَاءٌ حَامِضٌ كَذَا فَسَّرَهُ ابْنُ رُشْدٍ » ; at-Tawḍīḥ : « الْقَلْسُ مَاءٌ حَامِضٌ تَقْذِفُهُ الْمَعِدَةُ ». Le قَلْس (qals) est ce liquide acide que l'estomac fait remonter. Ibn Bashīr : « وَهُوَ مَا يَخْرُجُ عِنْدَ الِامْتِلَاءِ أَوْ بَرْدِ الْمِزَاجِ ».\n\nSa règle : « وَحُكْمُهُ حُكْمُ الْقَيْءِ فَإِنْ كَانَ مُتَغَيِّرًا فَهُوَ نَجِسٌ ». Non transformé, « فَلَا يُفْسِدُ الصَّلَاةَ لِأَنَّهُ لَا يَكُونُ غَالِبًا إلَّا غَلَبَةً فَإِنْ تَعَمَّدَ الْقَلْسَ فَحُكْمُهُ حُكْمُ تَعَمُّدِ الْقَيْءِ فَتَبْطُلُ صَلَاتُهُ ». S'il le ravale après qu'il est arrivé là où il pouvait le rejeter, par oubli ou malgré lui, « فَاخْتُلِفَ فِي بُطْلَانِ الصَّلَاةِ بِذَلِكَ ».\n\nRavalé exprès : Ibn ʿArafa rapporte deux avis, la nullité (ash-Shaykh, d'après Ibn al-Qāsim) et, selon une riwāya d'Ibn Nāfiʿ rapportée par Ibn Rushd, « أَسَاءَ وَلَا قَضَاءَ عَلَيْهِ ». Al-Ḥaṭṭāb : « وَالظَّاهِرُ مِنْ الْقَوْلَيْنِ مَا نَقَلَهُ الشَّيْخُ », car Ibn Rushd lui-même juge la riwāya d'Ibn Nāfiʿ « وَهُوَ بَعِيدٌ ».\n\nIbn Rushd tient le qals pour pur, selon son avis propre sur le vomi transformé ; « وَأَمَّا عَلَى الْمَشْهُورِ فَيَفْصِلُ فِي الْقَلْسِ كَمَا يَفْصِلُ فِي الْقَيْءِ ».",
+    aqwal: [
+      { auteur: "Avis rapporté sans attribution (al-Ḥaṭṭāb)", avis: "Le qals suit la règle du vomissement : non transformé et involontaire, il n'annule pas la prière ; provoqué exprès, il l'annule.", statut: "non_precise" },
+      { auteur: "Ash-Shaykh d'après Ibn al-Qāsim (Ibn ʿArafa)", avis: "Ravalé exprès, il annule la prière ; al-Ḥaṭṭāb : « وَالظَّاهِرُ مِنْ الْقَوْلَيْنِ ».", statut: "qawl" },
+      { auteur: "Ibn Nāfiʿ, riwāya rapportée par Ibn Rushd", avis: "Ravalé exprès, il a mal agi mais ne refait pas la prière ; Ibn Rushd : « وَهُوَ بَعِيدٌ ».", statut: "qawl" },
+      { auteur: "Ibn Rushd", avis: "Le qals est pur, selon son avis sur le vomi transformé qui ne ressemble pas aux excréments.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « وَالْقَلْسُ كَالْقَيْءِ » ; al-Dasūqī : « أَيْ فِي التَّفْصِيلِ الْمُتَقَدِّمِ مِنْ أَنَّهُ إذَا غَلَبَهُ شَيْءٌ مِنْهُ وَكَانَ طَاهِرًا يَسِيرًا وَلَمْ يَرْجِعْ مِنْهُ شَيْءٌ فَإِنَّ الصَّلَاةَ لَا تَبْطُلُ ».",
+    tarjih_hattab: "Pour le qals ravalé exprès, la nullité : « وَالظَّاهِرُ مِنْ الْقَوْلَيْنِ مَا نَقَلَهُ الشَّيْخُ ».",
+    tanbihat: [
+      "Ibn Bashīr : le qals abondant fait interrompre la prière parce qu'il en distrait, non parce qu'il est impur ; Abū l-Ḥasan l'a rapporté et accepté.",
+      "Ibn ʿArafa : « وَغَلَبَةُ الْقَلْسِ لَغْوٌ » (le qals involontaire est sans effet)."
+    ],
+    divergences: [
+      "Concordance — même règle que le vomissement. Al-Ḥaṭṭāb : « وَحُكْمُهُ حُكْمُ الْقَيْءِ ». Al-Dardīr : « وَالْقَلْسُ كَالْقَيْءِ ».",
+      "Concordance — provoqué exprès. Al-Ḥaṭṭāb : « فَتَبْطُلُ صَلَاتُهُ ». Al-Dasūqī : « وَإِنْ تَعَمَّدَ إخْرَاجَهُ أَوْ كَانَ نَجِسًا أَوْ كَثِيرًا أَبْطَلَ »."
+    ],
+    exemple: "Après un repas copieux, pendant le ʿishā', Mehdi sent remonter dans sa bouche un liquide acide, sans l'avoir voulu. Il ne le ravale pas et continue sa prière : elle reste valide.",
+    erreurs_frequentes: [
+      "Croire que le qals annule toujours la prière.",
+      "Le ravaler exprès une fois arrivé dans la bouche.",
+      "Croire qu'il a une règle différente de celle du vomissement."
+    ],
+    termes: [
+      { ar: "قَلْس", translit: "qals", def: "Liquide acide que l'estomac fait remonter jusqu'à la bouche." }
+    ],
+    quiz: [
+      { q: "Mise en situation : pendant la prière, un liquide acide remonte malgré lui dans la bouche d'un fidèle, sans être transformé. Que vaut sa prière ?", choix: ["Elle reste valide", "Elle est nulle", "Il doit sortir se rincer et reprendre", "Il doit refaire ses ablutions"], bonne: 0, explication: "« وَإِنْ كَانَ غَيْرَ مُتَغَيِّرٍ فَلَا يُفْسِدُ الصَّلَاةَ لِأَنَّهُ لَا يَكُونُ غَالِبًا إلَّا غَلَبَةً »." },
+      { q: "Quelle est la règle du qals ?", choix: ["Il est toujours impur", "Il n'a aucune règle", "Il ne concerne que le jeûne", "Celle du vomissement"], bonne: 3, explication: "« وَحُكْمُهُ حُكْمُ الْقَيْءِ »." },
+      { q: "Qu'est-ce que le qals ?", choix: ["Du sang", "Un liquide acide que l'estomac fait remonter", "De la salive", "De l'eau de pluie"], bonne: 1, explication: "« الْقَلْسُ مَاءٌ حَامِضٌ تَقْذِفُهُ الْمَعِدَةُ »." },
+      { q: "S'il provoque exprès ce liquide, que vaut sa prière ?", choix: ["Elle vaut", "Elle vaut s'il le rejette", "Elle est nulle", "Il fait une prosternation d'oubli"], bonne: 2, explication: "« فَإِنْ تَعَمَّدَ الْقَلْسَ فَحُكْمُهُ حُكْمُ تَعَمُّدِ الْقَيْءِ فَتَبْطُلُ صَلَاتُهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "496" },
+    alertes: [
+      "Statut de la règle générale : le passage ne la dit ni mashhūr ni attribuée ; « non_precise ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 208 (Shamela 21604, page 207)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-15a",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 15,
+    titre: "Reprise et rattrapage dans la même prière : la reprise d'abord (cas du saignement de nez)",
+    titre_ar: "وَإِذَا اجْتَمَعَ بِنَاءٌ وَقَضَاءٌ لِرَاعِفٍ أَدْرَكَ الْوُسْطَيَيْنِ أَوْ إحْدَاهُمَا",
+    objectif: "Savoir distinguer, chez celui qui suit l'imam, ce qu'il a manqué avant de le rejoindre et ce qu'il a manqué ensuite à cause d'un saignement de nez, et dans quel ordre il le refait.",
+    matn: "وَإِذَا اجْتَمَعَ بِنَاءٌ وَقَضَاءٌ لِرَاعِفٍ أَدْرَكَ الْوُسْطَيَيْنِ أَوْ إحْدَاهُمَا أَوْ لِحَاضِرٍ أَدْرَكَ ثَانِيَةَ صَلَاةِ مُسَافِرٍ أَوْ خَوْفٍ بِحَضَرٍ قَدَّمَ الْبِنَاءَ وَجَلَسَ فِي آخِرَةِ الْإِمَامِ وَلَوْ لَمْ تَكُنْ ثَانِيَتَهُ",
+    regle_pratique: "Celui qui a rejoint l'imam en retard, puis manqué une ou deux autres rakʿa à cause d'un saignement de nez, refait d'abord ce qu'il a manqué après l'avoir rejoint (la reprise), puis ce qu'il avait manqué avant (le rattrapage) ; et il s'assoit à la rakʿa qui était la dernière de l'imam, même si ce n'est pas sa deuxième à lui.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas de conséquence."
+    },
+    explication: "Al-Ḥaṭṭāb donne ici au mot بِنَاء (binâ') un troisième sens : « وَيُطْلَقُ الْبِنَاءُ فِي هَذَا الْبَابِ عَلَى مَعْنًى ثَالِثٍ فِي مُقَابَلَةِ الْقَضَاءِ وَهُوَ مَا فَاتَ الْمَأْمُومَ بَعْدَ دُخُولِهِ مَعَ الْإِمَامِ إذَا خَرَجَ لِغَسْلِ الدَّمِ ». Le قَضَاء (qadâ'), ici, est ce qu'a manqué le مَسْبُوق (masboûq), celui qui a rejoint l'imam en retard, avant de le rejoindre. Al-Dardīr : « وَهُوَ مَا يَأْتِي بِهِ الْمَسْبُوقُ عِوَضًا عَمَّا فَاتَهُ قَبْلَ دُخُولِهِ مَعَهُ ».\n\nLe matn nomme cinq cas où les deux se rencontrent ; les premiers concernent celui qui saigne du nez dans une prière de quatre rakʿa et qui a suivi l'imam pour les deux rakʿa du milieu, ou pour l'une d'elles. Al-Ḥaṭṭāb : la règle « قَدَّمَ الْبِنَاءَ » « هَذَا رَاجِعٌ إلَى الْمَسَائِلِ الْخَمْسِ كُلِّهَا ».\n\nAl-Ḥaṭṭāb ne détaille pas ici les cas du saignement ; al-Dardīr le fait. Pour celui qui a manqué la première rakʿa avant de rejoindre l'imam, suivi les deux du milieu, puis manqué la quatrième à cause du saignement : il refait d'abord la quatrième, « فَيَأْتِي بِرَكْعَةٍ بِأُمِّ الْقُرْآنِ فَقَطْ سِرًّا وَيَجْلِسُ لِأَنَّهَا آخِرَةُ إمَامِهِ وَإِنْ لَمْ تَكُنْ ثَانِيَتَهُ هُوَ », puis la première, « ثُمَّ بِرَكْعَةٍ بِأُمِّ الْقُرْآنِ وَسُورَةٍ جَهْرًا لِأَنَّهَا أُولَى الْإِمَامِ ». La أُمُّ الْقُرْآن (oummou l-qour'ân) est la Fātiḥa.",
+    aqwal: [
+      { auteur: "Khalīl (matn) ; Ibn al-Qāsim (al-Dardīr)", avis: "La reprise d'abord, puis le rattrapage ; il s'assoit à la dernière rakʿa de l'imam même si ce n'est pas sa deuxième.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (قَدَّمَ الْبِنَاءَ) فِي الصُّوَرِ الْخَمْسِ عِنْدَ ابْنِ الْقَاسِمِ لِانْسِحَابِ حُكْمِ الْمَأْمُومِيَّةِ عَلَيْهِ فَكَانَ أَحَقَّ بِتَقْدِيمِهِ عَلَى الْقَضَاءِ » ; al-Dasūqī, sur l'assise : « وَهَذَا هُوَ الْمَشْهُورُ خِلَافًا لِابْنِ حَبِيبٍ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb renvoie à ce segment dès sa sixième remarque sur le mot « binā' » (voir la fiche 08b)."
+    ],
+    divergences: [
+      "Complément — l'avis contraire sur l'ordre. Al-Dasūqī : « سَحْنُونٌ يُقَدَّمُ الْقَضَاءُ لِأَنَّهُ سَبَقَ ». Al-Ḥaṭṭāb ne le rapporte pas ici.",
+      "Complément — l'avis contraire sur l'assise. Al-Dasūqī : « خِلَافًا لِابْنِ حَبِيبٍ الْقَائِلِ إذَا قَدَّمَ الْبِنَاءَ فَإِنَّهُ لَا يَجْلِسُ فِي آخِرَةِ الْإِمَامِ إلَّا إذَا كَانَتْ ثَانِيَتَهُ هُوَ ». Al-Ḥaṭṭāb ne le rapporte pas ici.",
+      "Complément — les autres cas du saignement. Al-Dardīr : avec une seule rakʿa du milieu, deux situations, « وَتُلَقَّبُ بِالْمَقْلُوبَةِ » et « وَتُسَمَّى ذَاتَ الْجَنَاحَيْنِ » ; il étend la règle à celui qui s'assoupit, se distrait ou que la foule empêche : « كَنَاعِسٍ وَغَافِلٍ وَمَزْحُومٍ ».",
+      "Complément — la raison de l'ordre. Al-Dardīr : « لِانْسِحَابِ حُكْمِ الْمَأْمُومِيَّةِ عَلَيْهِ » (ce qu'il a manqué après avoir rejoint l'imam reste sous la direction de l'imam)."
+    ],
+    exemple: "Au ʿishā', Hamza arrive après la première rakʿa et suit l'imam pour la deuxième et la troisième. Pendant la quatrième, il saigne du nez et sort se laver ; à son retour, l'imam a salué. Il fait d'abord une rakʿa avec la seule Fātiḥa, à voix basse, et s'assoit ; puis une rakʿa avec la Fātiḥa et une sourate, à voix haute, et salue.",
+    erreurs_frequentes: [
+      "Commencer par la rakʿa manquée avant d'avoir rejoint l'imam.",
+      "Ne pas s'asseoir après la rakʿa qui était la dernière de l'imam, parce que ce n'est pas sa deuxième.",
+      "Confondre ici « qaḍā' » avec le rattrapage d'une prière dont le temps est passé."
+    ],
+    termes: [
+      { ar: "مَسْبُوق", translit: "masboûq", def: "Celui qui a rejoint l'imam en retard, après une ou plusieurs rakʿa." },
+      { ar: "أُمُّ الْقُرْآن", translit: "oummou l-qour'ân", def: "« La mère du Coran » : la Fātiḥa, première sourate." }
+    ],
+    quiz: [
+      { q: "Mise en situation : arrivé après la première rakʿa du ʿishā', un fidèle suit les deux du milieu, puis manque la quatrième à cause d'un saignement de nez. Par quoi commence-t-il après le salut de l'imam ?", choix: ["Par la première rakʿa, manquée avant de rejoindre l'imam", "Par la quatrième, manquée à cause du saignement", "Il recommence toute la prière", "Peu importe l'ordre"], bonne: 1, explication: "« قَدَّمَ الْبِنَاءَ » ; al-Ḥaṭṭāb : « وَهُوَ مَا فَاتَ الْمَأْمُومَ بَعْدَ دُخُولِهِ مَعَ الْإِمَامِ إذَا خَرَجَ لِغَسْلِ الدَّمِ »." },
+      { q: "Après cette rakʿa, s'assoit-il ?", choix: ["Non, car ce n'est pas sa deuxième", "Seulement s'il est seul", "Oui, car c'était la dernière de l'imam", "Seulement le vendredi"], bonne: 2, explication: "« وَجَلَسَ فِي آخِرَةِ الْإِمَامِ وَلَوْ لَمْ تَكُنْ ثَانِيَتَهُ »." },
+      { q: "Que désigne ici le mot « qaḍā' » ?", choix: ["Ce qu'il a manqué avant de rejoindre l'imam", "La prière faite après son temps", "Ce qu'il a manqué pendant le saignement", "La prosternation d'oubli"], bonne: 0, explication: "Al-Dardīr : « وَهُوَ مَا يَأْتِي بِهِ الْمَسْبُوقُ عِوَضًا عَمَّا فَاتَهُ قَبْلَ دُخُولِهِ مَعَهُ »." },
+      { q: "À combien de cas du matn la règle « la reprise d'abord » s'applique-t-elle, selon al-Ḥaṭṭāb ?", choix: ["Au seul saignement de nez", "Au seul vendredi", "À aucun", "Aux cinq cas cités"], bonne: 3, explication: "« هَذَا رَاجِعٌ إلَى الْمَسَائِلِ الْخَمْسِ كُلِّهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "486, 496" },
+    alertes: [
+      "Segment 15 découpé en deux sous-fiches : 15a (le principe et le cas du saignement de nez), 15b (le résident derrière un imam en voyage, et la prière de la peur).",
+      "Matn : Mawāhib ne cite en lemme que la fin du segment (« قَدَّمَ الْبِنَاءَ … ثَانِيَتَهُ », 569/495) ; le début est donné d'après al-Dardīr (21604/207–209), vocalisé, et concorde avec le Mukhtaṣar seul (11355/30) et Ibn Ghāzī (14605/61).",
+      "Al-Ḥaṭṭāb ne commente pas en détail le cas du saignement : l'exemple chiffré et les termes de la règle pratique viennent du matn et d'al-Dardīr (cité comme tel) ; statut « non_precise » chez al-Ḥaṭṭāb, l'avis répandu étant indiqué par al-Dasūqī.",
+      "« قَضَاء » a dans le glossaire (glossaire.js) le sens de rattrapage d'une prière après son temps ; le sens de cette fiche est donné dans l'explication et dans les erreurs fréquentes.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 208–210 (Shamela 21604, pages 207–209)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-15b",
+    kitab: "sal", bab: "01", fasl: "03", ordre: 15,
+    titre: "Le résident derrière un imam en voyage, et la prière de la peur en ville",
+    titre_ar: "أَوْ لِحَاضِرٍ أَدْرَكَ ثَانِيَةَ صَلَاةِ مُسَافِرٍ أَوْ خَوْفٍ بِحَضَرٍ",
+    objectif: "Savoir comment le résident qui n'a rattrapé que la seconde rakʿa d'un imam en voyage complète sa prière : la reprise d'abord, en s'asseyant après chacune.",
+    matn: "وَإِذَا اجْتَمَعَ بِنَاءٌ وَقَضَاءٌ لِرَاعِفٍ أَدْرَكَ الْوُسْطَيَيْنِ أَوْ إحْدَاهُمَا أَوْ لِحَاضِرٍ أَدْرَكَ ثَانِيَةَ صَلَاةِ مُسَافِرٍ أَوْ خَوْفٍ بِحَضَرٍ قَدَّمَ الْبِنَاءَ وَجَلَسَ فِي آخِرَةِ الْإِمَامِ وَلَوْ لَمْ تَكُنْ ثَانِيَتَهُ",
+    regle_pratique: "Le résident qui rejoint un imam en voyage à sa seconde rakʿa (l'imam priant deux rakʿa) fait, après le salut de l'imam, une rakʿa avec la seule Fātiḥa et s'assoit, puis une autre avec la seule Fātiḥa et s'assoit encore (avis répandu), puis une rakʿa avec la Fātiḥa et une sourate ; même règle pour la prière de la peur faite en ville.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas de conséquence."
+    },
+    explication: "La règle « la reprise d'abord » vaut pour les cinq cas, « حَتَّى فِي مَسْأَلَةِ الْحَاضِرِ الَّذِي أَدْرَكَ ثَانِيَةَ إمَامٍ مُسَافِرٍ ». Le مُسَافِر (mousâfir), en voyage, raccourcit à deux rakʿa ; le résident, qui doit quatre rakʿa, a manqué la première avant de le rejoindre (le rattrapage) et doit les deux dernières que l'imam ne fait pas (la reprise).\n\nAl-Ḥaṭṭāb : « فَإِنَّهُ يَبْدَأُ بِالْبِنَاءِ فَيَأْتِي بِرَكْعَةٍ بِأُمِّ الْقُرْآنِ ثُمَّ يَجْلِسُ ثُمَّ يَقُومُ فَيَأْتِي بِرَكْعَةٍ بِأُمِّ الْقُرْآنِ وَيُخْتَلَفُ هَلْ يَجْلِسُ أَمْ لَا فَعَلَى الْمَشْهُورِ يَجْلِسُ ثُمَّ يَأْتِي بِأُخْرَى بِأُمِّ الْقُرْآنِ وَسُورَةٍ ». Il s'assoit donc après chaque rakʿa.\n\nDe même pour la صَلَاةُ الْخَوْف (salâtou l-khawf), la prière de la peur, faite en ville : l'imam partage les fidèles en deux groupes. Ibn Farḥūn décrit le cas d'un imam en voyage qui la fait en ville : il prie une rakʿa avec le premier groupe, les résidents de ce groupe complètent trois rakʿa, puis il prie la seconde avec le second groupe et salue ; « فَيَكُونُ فِي صَلَاةِ الطَّائِفَةِ الثَّانِيَةِ الْقَضَاءُ وَهِيَ الرَّكْعَةُ الْأُولَى وَالْبِنَاءُ وَهُوَ الرَّكْعَتَانِ الْأَخِيرَتَانِ ». Le shaykh Bahrām présente le cas de celui qui a rejoint la seconde rakʿa d'une prière de la peur en ville.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Ḥaṭṭāb)", avis: "Il s'assoit aussi après la deuxième rakʿa ajoutée, qui correspond à la quatrième de l'imam.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution", avis: "Il ne s'assoit pas après cette rakʿa.", statut: "qawl" },
+      { auteur: "Ibn Hārūn (rapporté par l'auteur d'al-Jamʿ) ; Ibn Bashīr, qui y voit un texte des anciens ; Ibn Farḥūn (d'après al-Lakhmī)", avis: "La même règle vaut pour la prière de la peur en ville.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « فَيَأْتِي الْحَاضِرُ بَعْدَ سَلَامِ إمَامِهِ الْمُسَافِرِ بِرَكْعَةٍ بِأُمِّ الْقُرْآنِ فَقَطْ وَيَجْلِسُ لِأَنَّهَا ثَانِيَتُهُ ثُمَّ بِرَكْعَةٍ بِأُمِّ الْقُرْآنِ فَقَطْ وَيَجْلِسُ لِأَنَّهَا رَابِعَةُ الْإِمَامِ أَنْ لَوْ كَانَ يُصَلِّيهَا ثُمَّ بِرَكْعَةٍ بِأُمِّ الْقُرْآنِ وَسُورَةٍ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Deux façons de présenter la prière de la peur : Bahrām (celui qui rejoint la seconde rakʿa d'une prière de la peur en ville) ; Ibn Farḥūn (l'imam en voyage qui la fait en ville, d'après al-Lakhmī)."
+    ],
+    divergences: [
+      "Concordance — l'ordre et l'assise. Al-Ḥaṭṭāb : « فَعَلَى الْمَشْهُورِ يَجْلِسُ ». Al-Dardīr : « وَيَجْلِسُ لِأَنَّهَا رَابِعَةُ الْإِمَامِ أَنْ لَوْ كَانَ يُصَلِّيهَا ».",
+      "Complément — la prière de la peur. Al-Dardīr : « قَسَمَ الْإِمَامُ فِيهِ الْقَوْمَ طَائِفَتَيْنِ » … « وَتَصِيرُ صَلَاتُهُ كُلُّهَا جُلُوسًا » ; et s'il a rejoint aussi la quatrième, « فَلَيْسَ إلَّا قَضَاءً خَاصَّةً ».",
+      "Complément — l'avis de Saḥnūn. Al-Dasūqī : selon Saḥnūn, qui fait passer le rattrapage d'abord, le résident commence par une rakʿa avec la Fātiḥa et une sourate et s'assoit, puis deux rakʿa avec la Fātiḥa seule. Al-Ḥaṭṭāb ne le rapporte pas ici.",
+      "Complément — le cas où il n'y a que reprise. Al-Dasūqī : « وَأَمَّا لَوْ أَدْرَكَ الْأُولَى وَفَاتَتْهُ الثَّانِيَةُ بِكَرُعَافٍ فَلَيْسَ مَعَهُ إلَّا بِنَاءٌ فَقَطْ »."
+    ],
+    exemple: "En ville, Anas, qui réside sur place, rejoint pour le ẓuhr un imam en voyage alors que celui-ci est déjà dans sa seconde et dernière rakʿa. Après le salut de l'imam, Anas fait une rakʿa avec la Fātiḥa seule et s'assoit, une autre avec la Fātiḥa seule et s'assoit encore, puis une rakʿa avec la Fātiḥa et une sourate, et salue.",
+    erreurs_frequentes: [
+      "Commencer par la rakʿa avec la Fātiḥa et une sourate (le rattrapage).",
+      "Ne pas s'asseoir après la deuxième rakʿa ajoutée.",
+      "Saluer avec l'imam en voyage alors qu'on est résident."
+    ],
+    termes: [
+      { ar: "مُسَافِر", translit: "mousâfir", def: "Le voyageur, qui raccourcit les prières de quatre rakʿa à deux." },
+      { ar: "صَلَاةُ الْخَوْف", translit: "salâtou l-khawf", def: "Prière de la peur : prière en groupe en situation de danger, l'imam partageant les fidèles en deux groupes." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un résident rejoint un imam en voyage à sa seconde rakʿa du ẓuhr. Après le salut de l'imam, que fait-il d'abord ?", choix: ["Une rakʿa avec la Fātiḥa et une sourate", "Il salue avec l'imam", "Une rakʿa avec la seule Fātiḥa, puis il s'assoit", "Deux rakʿa d'un seul tenant"], bonne: 2, explication: "« فَإِنَّهُ يَبْدَأُ بِالْبِنَاءِ فَيَأْتِي بِرَكْعَةٍ بِأُمِّ الْقُرْآنِ ثُمَّ يَجْلِسُ »." },
+      { q: "Après la deuxième rakʿa ajoutée, s'assoit-il selon l'avis répandu ?", choix: ["Oui", "Non", "Seulement s'il est seul", "Seulement le vendredi"], bonne: 0, explication: "« وَيُخْتَلَفُ هَلْ يَجْلِسُ أَمْ لَا فَعَلَى الْمَشْهُورِ يَجْلِسُ »." },
+      { q: "Que lit-il dans la dernière rakʿa qu'il ajoute ?", choix: ["Rien", "La seule Fātiḥa", "Deux sourates", "La Fātiḥa et une sourate"], bonne: 3, explication: "« ثُمَّ يَأْتِي بِأُخْرَى بِأُمِّ الْقُرْآنِ وَسُورَةٍ »." },
+      { q: "Dans la prière de la peur faite en ville par un imam en voyage, qu'est-ce qui revient au second groupe de résidents ?", choix: ["Seulement une reprise", "Un rattrapage (la première rakʿa) et une reprise (les deux dernières)", "Seulement un rattrapage", "Rien : ils saluent avec l'imam"], bonne: 1, explication: "« فَيَكُونُ فِي صَلَاةِ الطَّائِفَةِ الثَّانِيَةِ الْقَضَاءُ وَهِيَ الرَّكْعَةُ الْأُولَى وَالْبِنَاءُ وَهُوَ الرَّكْعَتَانِ الْأَخِيرَتَانِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "496–497" },
+    alertes: [
+      "Titre arabe : partie du segment propre à cette sous-fiche ; le matn complet figure dans le champ matn (voir la fiche 15a pour sa source).",
+      "Sur 569/495–496, al-Ḥaṭṭāb cite le matn sous la forme « وَخَوْفٌ بِحَضَرٍ » ; le matn, d'après al-Dardīr et le Mukhtaṣar seul, porte « أَوْ خَوْفٍ بِحَضَرٍ » ; variante de citation, sans effet.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 210 (Shamela 21604, page 209)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-03-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "03",
+    titre: "La pureté, condition de la prière ; le saignement de nez",
+    quiz: [
+      { q: "Mise en situation : vous découvrez pendant la prière une impureté sur votre vêtement. Pouvez-vous sortir la laver et reprendre comme pour un saignement de nez ?",
+        choix: ["Non : la reprise est réservée au saignement de nez ; on recommence la prière", "Oui, toujours", "Oui, si l'on revient vite", "Oui, si l'on prie derrière un imam"],
+        bonne: 0,
+        explication: "Voir les fiches 01b et 12 : la prière n'est valide qu'avec un vêtement pur, et la reprise n'existe que pour le saignement de nez." },
+      { q: "Le nez saigne pendant la prière ; le sang coule sans tacher au-delà de ce qui est toléré, et l'on ne pense pas qu'il durera. Que recommande l'école ?",
+        choix: ["Terminer la prière avec le sang", "Prier par gestes", "Sortir laver le sang et reprendre la prière (binā')", "Attendre la fin du temps"],
+        bonne: 2,
+        explication: "Voir la fiche 05c : on peut interrompre ou reprendre ; la reprise est recommandée. Si l'on pense que le sang durera, on termine la prière dans son état (fiche 03a)." },
+      { q: "En allant laver le sang, lequel de ces actes empêche de reprendre la prière ?",
+        choix: ["Tenir son nez", "Aller au point d'eau le plus proche", "Tourner le dos à la qibla parce que l'eau est derrière soi", "Parler exprès"],
+        bonne: 3,
+        explication: "Voir les fiches 06a à 06e : parler exprès ou par ignorance empêche la reprise ; tenir son nez est un conseil, et tourner le dos à la qibla est permis avec une excuse." },
+      { q: "En reprenant, que compte-t-il de la prière faite avant le saignement ?",
+        choix: ["Tout ce qu'il a fait", "Seulement les rakʿa achevées avec leurs deux prosternations", "Rien du tout", "Seulement la lecture"],
+        bonne: 1,
+        explication: "Voir les fiches 08a et 08b : une rakʿa interrompue est refaite depuis la Fātiḥa ; avant toute rakʿa, il reprend sur sa takbīr d'entrée, sans la refaire." },
+      { q: "Mise en situation : après avoir lavé le sang, vous pensez que l'imam est encore au tashahhud. Que faites-vous ?",
+        choix: ["Vous terminez sur place", "Vous recommencez la prière", "Vous retournez le rejoindre au lieu le plus proche d'où vous pouvez le suivre", "Vous attendez la fin de l'imam"],
+        bonne: 2,
+        explication: "Voir les fiches 09a à 09c : on retourne même pour le seul tashahhud ; si l'on pense l'imam fini, on termine sur place, sauf le vendredi, où l'on retourne dans tous les cas à la mosquée." },
+      { q: "Mise en situation : un vendredi, vous saignez du nez avant d'avoir achevé la première rakʿa et ne pourrez pas rattraper la seconde. Que priez-vous ?",
+        choix: ["Un ẓuhr de quatre rakʿa, avec une nouvelle takbīr d'entrée", "Deux rakʿa de prière du vendredi", "Rien", "Trois rakʿa"],
+        bonne: 0,
+        explication: "Voir la fiche 10 : à l'endroit que l'on veut, selon l'avis répandu." },
+      { q: "Vous saignez du nez juste après le salut de l'imam. Que faites-vous ?",
+        choix: ["Vous sortez laver le sang, puis revenez saluer", "Vous recommencez la prière", "Vous refaites le tashahhud", "Vous saluez tout de suite, puis vous partez"],
+        bonne: 3,
+        explication: "Voir les fiches 11a et 11b : avant le salut de l'imam, en revanche, on sort laver le sang, puis on refait le tashahhud avant de saluer." },
+      { q: "Mise en situation : un fidèle quitte la prière en croyant saigner du nez ; ce n'était que de l'eau. Que vaut sa prière ?",
+        choix: ["Il reprend là où il s'était arrêté", "Elle est nulle : il la recommence", "Elle vaut sans rien faire", "Il fait une prosternation d'oubli"],
+        bonne: 1,
+        explication: "Voir les fiches 13a et 13b : s'il était imam, la prière de ceux qui le suivaient est nulle aussi selon l'avis jugé le plus fort. Un vomissement involontaire, pur et léger, n'annule pas la prière (fiche 14a)." }
+    ],
+    alertes: [
+      "Synthèse sans fragment arabe : chaque explication renvoie aux fiches qui la fondent et ne dit pas plus que leur règle pratique (contrôle fait sur les 32 fiches du faṣl, parties sal-01-p8 et sal-01-p9)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-105 */
+  /* FIN-UNITE-106 */
 ]);

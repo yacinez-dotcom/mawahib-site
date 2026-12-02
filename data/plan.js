@@ -1,4 +1,4 @@
-/* Données — Plan du cours — v1.98 — squelette kitāb → bāb → faṣl → masʾala.
+/* Données — Plan du cours — v1.99 — squelette kitāb → bāb → faṣl → masʾala.
    Extrait du texte lu (étape 2), jamais écrit de mémoire ; enrichi au fil des unités, jamais réécrit de zéro.
    v1.1 : Module 0 (kitāb « int »), segments du matn de l'introduction de Khalīl lus dans Mawāhib al-Jalīl,
           tome 1, p. 33–36 (unité 1).
@@ -176,7 +176,9 @@
           corrigées (+1, n° 879) (unité 103).
    v1.97 : sal-01-03-08 découpé en 08a et 08b, sal-01-03-09 en 09a, 09b et 09c ; titres arabes de 07 et 08 complétés ;
           « لِأَوَّلِ الْجَامِعِ » (n° 886) (unité 104).
-   v1.98 : sal-01-03-11 découpé en 11a et 11b, sal-01-03-13 en 13a et 13b ; titres de 10 et 12 précisés (unité 105). */
+   v1.98 : sal-01-03-11 découpé en 11a et 11b, sal-01-03-13 en 13a et 13b ; titres de 10 et 12 précisés (unité 105).
+   v1.99 : sal-01-03-14 découpé en 14a et 14b, sal-01-03-15 en 15a et 15b (début du matn de 15 ajouté) ; faṣl sal-01-03 achevé :
+          fiche de synthèse sal-01-03-syn (affichée par B2/B3 sans entrée au plan) (unité 106). */
 App.data.definirPlan({
   kutub: [
     {
@@ -1051,8 +1053,10 @@ App.data.definirPlan({
                 { id: "sal-01-03-12", titre: "Pas de reprise pour une autre cause que le saignement de nez", titre_ar: "وَلَا يَبْنِي بِغَيْرِهِ" }, /* p. 493 */
                 { id: "sal-01-03-13a", titre: "Sortir pour un saignement qui n'en était pas un : la prière est à recommencer", titre_ar: "كَظَنِّهِ فَخَرَجَ فَظَهَرَ نَفْيُهُ" }, /* p. 493 */
                 { id: "sal-01-03-13b", titre: "S'il était imam : la prière de ceux qui le suivaient est nulle aussi", titre_ar: "كَظَنِّهِ فَخَرَجَ فَظَهَرَ نَفْيُهُ" }, /* p. 494 */
-                { id: "sal-01-03-14", titre: "Le vomissement involontaire n'annule pas la prière", titre_ar: "وَمَنْ ذَرَعَهُ قَيْءٌ لَمْ تَبْطُلْ صَلَاتُهُ" }, /* p. 495 */
-                { id: "sal-01-03-15", titre: "Reprise et rattrapage ensemble : la reprise d'abord", titre_ar: "قَدَّمَ الْبِنَاءَ وَجَلَسَ فِي آخِرَةِ الْإِمَامِ …" } /* p. 496 */
+                { id: "sal-01-03-14a", titre: "Le vomissement involontaire n'annule pas la prière", titre_ar: "وَمَنْ ذَرَعَهُ قَيْءٌ لَمْ تَبْطُلْ صَلَاتُهُ" }, /* p. 495 */
+                { id: "sal-01-03-14b", titre: "Le liquide acide qui remonte de l'estomac (qals) : même règle que le vomissement", titre_ar: "وَمَنْ ذَرَعَهُ قَيْءٌ لَمْ تَبْطُلْ صَلَاتُهُ" }, /* p. 496 */
+                { id: "sal-01-03-15a", titre: "Reprise et rattrapage dans la même prière : la reprise d'abord (cas du saignement de nez)", titre_ar: "وَإِذَا اجْتَمَعَ بِنَاءٌ وَقَضَاءٌ لِرَاعِفٍ أَدْرَكَ الْوُسْطَيَيْنِ أَوْ إحْدَاهُمَا" }, /* p. 496 */
+                { id: "sal-01-03-15b", titre: "Le résident derrière un imam en voyage, et la prière de la peur en ville", titre_ar: "أَوْ لِحَاضِرٍ أَدْرَكَ ثَانِيَةَ صَلَاةِ مُسَافِرٍ أَوْ خَوْفٍ بِحَضَرٍ" } /* p. 496 */
               ]
             },
             /* sal-01-04 — t. 1, p. 497–507 (Shamela 496–506) — 18 segments, 17 masāʾil (v1.72) */
