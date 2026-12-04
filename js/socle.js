@@ -1,4 +1,4 @@
-/* Bloc B0 — Socle — v1.3 — dépendances : aucune — événements émis : app:pret, vue:changee — événements écoutés : vue:activer, route:change (émis par B1), theme:appliquer (émis par B8), arabe:echelle (émis par B8) */
+/* Bloc B0 — Socle — v1.4 — dépendances : aucune — événements émis : app:pret, vue:changee — événements écoutés : vue:activer, route:change (émis par B1), theme:appliquer (émis par B8), arabe:echelle (émis par B8) */
 
 /*
  * Le socle fournit à tous les blocs :
@@ -12,6 +12,9 @@
  *
  * Démarrage : 1) fichiers de data/manifeste.js  2) verrouillage du registre
  *             3) chargement des blocs B1 à B8 présents  4) init() de chaque bloc  5) événement app:pret
+ * v1.4 : les fichiers (données, puis blocs) sont téléchargés en parallèle et exécutés dans l'ordre du manifeste
+ *        (script.async = false) ; les fichiers des blocs sont préchargés pendant le chargement des données ;
+ *        les avertissements de données ne sont plus écrits un à un dans la console (résumé ; détail avec ?debug).
  * Le contrat complet est décrit dans docs/contrat.md.
  */
 
@@ -23,7 +26,7 @@
     return;
   }
 
-  var VERSION = '1.3';
+  var VERSION = '1.4';
   var DEBUG = /[?&]debug\b/.test(window.location.search);
 
   /* Blocs connus, dans l'ordre d'initialisation. Un fichier absent est simplement signalé. */
@@ -161,12 +164,25 @@
     verrouille: false
   };
   var fichierCourant = null;
+  var avertissementsTus = 0;
+
+  /* Fichier de données à l'origine d'un appel : celui qui s'exécute (attribut data-source posé par le
+     chargeur), sinon celui que le socle a fixé (contrôle de cohérence, manifeste). Les fichiers étant
+     téléchargés en parallèle (v1.4), une variable fixée avant le chargement ne suffit plus. */
+  function sourceCourante() {
+    var cs = document.currentScript;
+    var src = cs && cs.getAttribute && cs.getAttribute('data-source');
+    return src || fichierCourant || null;
+  }
 
   function signaler(niveau, message, id) {
-    var a = Object.freeze({ niveau: niveau, source: fichierCourant || '—', id: id || null, message: message });
+    var source = sourceCourante();
+    var a = Object.freeze({ niveau: niveau, source: source || '—', id: id || null, message: message });
     registre.anomalies.push(a);
-    var log = niveau === 'erreur' ? console.error : console.warn;
-    log('[données] ' + (id ? id + ' — ' : '') + message + (fichierCourant ? ' (' + fichierCourant + ')' : ''));
+    var texte = '[données] ' + (id ? id + ' — ' : '') + message + (source ? ' (' + source + ')' : '');
+    if (niveau === 'erreur') console.error(texte);
+    else if (DEBUG) console.warn(texte);
+    else avertissementsTus++;
   }
 
   function ecritureAutorisee(op) {
@@ -446,7 +462,7 @@
           return;
         }
         if (!validerFiche(f)) return;
-        registre.fiches.set(f.id, { fiche: geler(cloner(f)), source: fichierCourant || '—' });
+        registre.fiches.set(f.id, { fiche: geler(cloner(f)), source: sourceCourante() || '—' });
       });
     },
 
@@ -681,15 +697,27 @@
     });
   }
 
-  function chargerScript(src) {
+  function chargerScript(src, attributs) {
     return new Promise(function (resoudre) {
       var s = document.createElement('script');
       s.src = src;
-      s.async = false;
+      s.async = false; /* téléchargement en parallèle, exécution dans l'ordre d'insertion */
+      if (attributs) Object.keys(attributs).forEach(function (k) { s.setAttribute(k, attributs[k]); });
       s.onload = function () { resoudre(true); };
       s.onerror = function () { s.remove(); resoudre(false); };
       document.head.appendChild(s);
     });
+  }
+
+  /* Précharge un fichier sans l'exécuter (ignoré sans erreur là où rel=preload n'existe pas, ex. file://) */
+  function precharger(href, type) {
+    try {
+      var l = document.createElement('link');
+      l.rel = 'preload';
+      l.as = type;
+      l.href = href;
+      document.head.appendChild(l);
+    } catch (_) { /* sans effet sur le chargement */ }
   }
 
   function chargerCss(href) {
@@ -714,48 +742,51 @@
       fichierCourant = null;
       return Promise.resolve();
     }
-    return liste.reduce(function (p, src) {
-      return p.then(function () {
+    /* Tous les fichiers sont demandés d'un coup ; le navigateur les exécute dans l'ordre du manifeste. */
+    return Promise.all(liste.map(function (src) {
+      return chargerScript(src, { 'data-source': src });
+    })).then(function (resultats) {
+      liste.forEach(function (src, i) {
         fichierCourant = src;
-        return chargerScript(src).then(function (ok) {
-          var errs = erreursDe(src);
-          var entree = { src: src, etat: 'charge', detail: '' };
-          if (!ok) {
-            entree.etat = 'introuvable';
-            signaler('erreur', 'Fichier de données introuvable.');
-          } else if (errs.length) {
-            entree.etat = 'erreur';
-            entree.detail = errs[0].message + ' (ligne ' + errs[0].ligne + ')';
-            signaler('erreur', 'Erreur JavaScript dans le fichier : ' + entree.detail + '. Son contenu n\'a pas été chargé, ou seulement en partie.');
-          }
-          registre.fichiers.push(entree);
-        });
+        var errs = erreursDe(src);
+        var entree = { src: src, etat: 'charge', detail: '' };
+        if (!resultats[i]) {
+          entree.etat = 'introuvable';
+          signaler('erreur', 'Fichier de données introuvable.');
+        } else if (errs.length) {
+          entree.etat = 'erreur';
+          entree.detail = errs[0].message + ' (ligne ' + errs[0].ligne + ')';
+          signaler('erreur', 'Erreur JavaScript dans le fichier : ' + entree.detail + '. Son contenu n\'a pas été chargé, ou seulement en partie.');
+        }
+        registre.fichiers.push(entree);
       });
-    }, Promise.resolve()).then(function () { fichierCourant = null; });
+      fichierCourant = null;
+    });
   }
 
   function chargerBlocs() {
-    return BLOCS.reduce(function (p, b) {
-      return p.then(function () {
-        return chargerScript(b.js).then(function (ok) {
-          if (!ok) { b.etat = 'absent'; return; }
-          var errs = erreursDe(b.js);
-          if (errs.length) {
-            b.etat = 'erreur';
-            b.detail = errs[0].message + ' (ligne ' + errs[0].ligne + ')';
-            return;
-          }
-          var obj = App.blocks[b.nom];
-          if (!obj || typeof obj.init !== 'function') {
-            b.etat = 'erreur';
-            b.detail = 'Le fichier ne définit pas App.blocks.' + b.nom + ' avec une méthode init().';
-            return;
-          }
-          b.etat = 'charge';
-          if (b.css) return chargerCss(b.css).then(function (cssOk) { if (!cssOk) b.detail = 'Feuille ' + b.css + ' introuvable.'; });
-        });
+    /* Scripts des blocs demandés ensemble (exécution dans l'ordre B1 → B8), puis feuilles de style ensemble */
+    return Promise.all(BLOCS.map(function (b) { return chargerScript(b.js); })).then(function (resultats) {
+      var css = [];
+      BLOCS.forEach(function (b, i) {
+        if (!resultats[i]) { b.etat = 'absent'; return; }
+        var errs = erreursDe(b.js);
+        if (errs.length) {
+          b.etat = 'erreur';
+          b.detail = errs[0].message + ' (ligne ' + errs[0].ligne + ')';
+          return;
+        }
+        var obj = App.blocks[b.nom];
+        if (!obj || typeof obj.init !== 'function') {
+          b.etat = 'erreur';
+          b.detail = 'Le fichier ne définit pas App.blocks.' + b.nom + ' avec une méthode init().';
+          return;
+        }
+        b.etat = 'charge';
+        if (b.css) css.push(chargerCss(b.css).then(function (cssOk) { if (!cssOk) b.detail = 'Feuille ' + b.css + ' introuvable.'; }));
       });
-    }, Promise.resolve());
+      return Promise.all(css);
+    });
   }
 
   function initialiserBlocs() {
@@ -856,9 +887,16 @@
 
   function demarrer() {
     installerInterface();
+    BLOCS.forEach(function (b) {
+      precharger(b.js, 'script');
+      if (b.css) precharger(b.css, 'style');
+    });
     chargerDonnees()
       .then(function () {
         controlerCoherence();
+        if (avertissementsTus) {
+          console.info('[données] ' + avertissementsTus + ' avertissement(s) de contrôle : voir « État technique » sur la page d\'accueil, ou ouvrir le site avec ?debug pour les lire ici.');
+        }
         registre.verrouille = true;
         return chargerBlocs();
       })
