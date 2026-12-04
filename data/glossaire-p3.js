@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.25
+/* Données — Glossaire, partie 3 — v1.26
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -47,6 +47,8 @@
           « حَرِير », « مُتَنَجِّس » (glossaire.js) et « مُتَجَالَّة » (glossaire-p3.js) déjà définis ; « كَثِيف » et « مِنَّة » y ont un autre sens d’emploi.
    v1.25 : 7 termes de l’unité 108 (sal-01-04-04b à -08) ; « مَحْرَم » (glossaire-p2.js), « أَمَة », « فَخِذ », « أَجْنَبِيّ », « أُمُّ وَلَدٍ »,
           « عَوْرَةٌ مُخَفَّفَة » et « عَوْرَةٌ مُغَلَّظَة » (glossaire-p3.js) déjà définis.
+   v1.26 : 4 termes de l’unité 109 (sal-01-04-08b à -09d) ; « أَلْيَة », « مُرَاهِق » (glossaire-p2.js), « فَائِتَة », « سَرَاوِيل », « مِئْزَر »,
+          « حَرِير », « مُتَنَجِّس » (glossaire.js), « وَلِيّ », « خَلْوَة », « سَوْأَتَان », « قِنَاع », « أُمُّ وَلَدٍ » (glossaire-p3.js) déjà définis.
 */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
@@ -302,6 +304,11 @@ App.data.ajouterTermes([
   { ar: "شَهْوَة", translit: "chahwa", def: "Le désir charnel." },
   { ar: "قِنَاع", translit: "qinâʿ", def: "Voile qui couvre la tête." },
   { ar: "مُكَاتَبَة", translit: "moukâtaba", def: "Servante qui a convenu avec son maître d'acheter sa liberté par versements." },
-  { ar: "مُدَبَّرَة", translit: "moudabbara", def: "Servante que son maître a déclarée libre à sa mort." }
+  { ar: "مُدَبَّرَة", translit: "moudabbara", def: "Servante que son maître a déclarée libre à sa mort." },
+  /* Unité 109 — sal-01-04-08b à -09d */
+  { ar: "عَانَة", translit: "ʿâna", def: "Le pubis." },
+  { ar: "مُرَاهِقَة", translit: "mourâhiqa", def: "Fillette proche de la puberté, sans l'avoir atteinte." },
+  { ar: "عُرْيَان", translit: "ʿouryân", def: "Nu, sans vêtement." },
+  { ar: "مُحَدِّد", translit: "mouhaddid", def: "Se dit du vêtement qui dessine les formes de la ʿawra." }
 /* FIN-GLOSSAIRE */
 ]);

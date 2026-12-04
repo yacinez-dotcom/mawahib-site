@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 10 — v10.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 10 — v10.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-04 (couvrir sa ʿawra), à partir de sal-01-04-01a (unité 107) — t. 1, p. 497 et suivantes.
@@ -9,6 +9,9 @@
    v10.1 : unité 108 — sal-01-04-04b, -05, -06, -07, -07b, -08 (Mawāhib, t. 1, p. 500–501 ; al-Dardīr / al-Dasūqī,
            t. 1, p. 214–215) (2026-12-02) ; 04b et 07b d'après al-Dardīr (segments absents du « ص ») ; témoin : al-Mawwāq
            (21611/398–401) ; anomalies n° 898 à 900.
+   v10.2 : unité 109 — sal-01-04-08b, -08c, -09, -09b, -09c, -09d (Mawāhib, t. 1, p. 501–502 et 507 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 215–218) (2026-12-02) ; 08b, 08c, 09b, 09c, 09d : segments absents du « ص » et du squelette, d'après al-Dardīr ;
+           témoin : al-Mawwāq (21611/401–403) ; 09c : muʿtamad contraire au matn ; anomalie n° 901.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -746,6 +749,333 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 215 (Shamela 21604, page 214)."
     ],
     verification: "verifie"
+  },
+  {
+    id: "sal-01-04-08b",
+    kitab: "sal", bab: "01", fasl: "04", ordre: 8,
+    titre: "Couvrir ses parties intimes même seul, hors prière : recommandé",
+    titre_ar: "وَنُدِبَ سَتْرُهَا بِخَلْوَةٍ",
+    objectif: "Savoir que, hors prière et même seul, il est recommandé de couvrir ses parties intimes et ce qui les entoure.",
+    matn: "وَنُدِبَ سَتْرُهَا بِخَلْوَةٍ",
+    regle_pratique: "Hors prière, même seul, il est recommandé de couvrir ses parties intimes et ce qui les entoure (pubis, fesses), par pudeur envers les anges, et il est réprouvé de les découvrir sans besoin ; pour la prière, se couvrir reste obligatoire même seul (fiche 02).",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Al-Dardīr : les découvrir sans besoin est réprouvé (« وَكُرِهَ كَشْفُهَا لِغَيْرِ حَاجَةٍ »)."
+    },
+    explication: "Al-Ḥaṭṭāb ne commente pas ce segment : cette fiche suit al-Dardīr et al-Dasūqī.\n\nAl-Dardīr : la recommandation vise celui qui ne prie pas, « لِغَيْرِ مُصَلٍّ مِنْ رَجُلٍ أَوْ امْرَأَةٍ », en خَلْوَة (khalwa), seul, « حَيَاءً مِنْ الْمَلَائِكَةِ وَكُرِهَ كَشْفُهَا لِغَيْرِ حَاجَةٍ ». Ce qu'il faut couvrir, selon Ibn ʿAbd al-Salām : « السَّوْأَتَانِ وَمَا قَارَبَهُمَا مِنْ كُلِّ شَخْصٍ ». Al-Dasūqī explique ce qui les entoure : « أَيْ وَهُوَ الْأَلْيَتَانِ وَالْعَانَةُ وَلَا يَدْخُلُ فِي ذَلِكَ الْفَخِذُ مِنْ رَجُلٍ أَوْ مَرْأَةٍ وَلَا الْبَطْنُ مِنْ الْمَرْأَةِ ». La عَانَة (ʿâna) est le pubis ; les أَلْيَة (alya) sont les fesses.\n\nAl-Dasūqī précise que la solitude comprend la présence d'un être sans raison : « مِنْ جُمْلَتِهَا مُصَاحَبَةُ غَيْرِ الْعَاقِلِ ».",
+    aqwal: [
+      { auteur: "Ibn ʿAbd al-Salām (rapporté par al-Dardīr)", avis: "Ce qu'on couvre seul, ce sont les parties intimes et ce qui les entoure, pour toute personne.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (al-Dasūqī, « وَقِيلَ »)", avis: "On couvre seul la ʿawra grave, qui varie selon les personnes : la femme libre y ajoute le dos, le ventre et la cuisse.", statut: "qawl" },
+      { auteur: "Ibn Rushd (rapporté par al-Mawwāq)", avis: "Se mettre nu sans besoin est réprouvé, en plein air comme ailleurs.", statut: "non_precise" },
+      { auteur: "Al-Māzarī (rapporté par al-Mawwāq)", avis: "Il est recommandé de se couvrir quand on est seul.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé. Al-Dasūqī, pour la voie d'Ibn ʿAbd al-Salām : « وَهَذِهِ الطَّرِيقَةُ هِيَ الْمُعْتَمَدَةُ » ; il en tire : « يَجُوزُ لِكُلٍّ مِنْ الرَّجُلِ وَالْمَرْأَةِ وَلَوْ حُرَّةً أَنْ يَكْشِفَ فِي الْخَلْوَةِ مَا عَدَا السَّوْأَتَيْنِ وَمَا قَارَبَهُمَا مِنْ الْعَانَةِ وَالْأَلْيَةِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment (absent du « ص » de Mawāhib) ; aucune remarque propre à lui ici."
+    ],
+    divergences: [
+      "Complément — deux voies. Al-Dasūqī reproche à al-Dardīr d'avoir mêlé les deux voies (« وَشَارِحُنَا قَدْ لَفَّقَ بَيْنَ الطَّرِيقَتَيْنِ ») : al-Dardīr écrit « الْعَوْرَةُ الْمُغَلَّظَةُ » puis donne la définition d'Ibn ʿAbd al-Salām.",
+      "Complément — en prière. Al-Dasūqī : « فَالْمُعْتَمَدُ أَنَّ سَتْرَهَا فِي حَقِّهِ وَاجِبٌ صَلَّى فِي خَلْوَةٍ أَوْ جَلْوَةٍ » (voir la fiche 02).",
+      "Témoin — al-Mawwāq (21611/401) cite ce segment ; Ibn Rushd : « يُكْرَهُ التَّجَرُّدُ لِغَيْرِ حَاجَةٍ فِي الْفَضَاءِ وَغَيْرِهِ » ; al-Māzarī : « وَيُسْتَحَبُّ السَّتْرُ فِي الْخَلْوَةِ »."
+    ],
+    exemple: "Seule chez elle, Amina sort de la douche : il lui est recommandé de couvrir tout de suite ses parties intimes et ce qui les entoure ; rester nue sans besoin est réprouvé. Ses bras ou ses jambes découverts, seule, ne posent pas de problème.",
+    erreurs_frequentes: [
+      "Croire que, seul, on peut rester nu sans aucune réserve.",
+      "Croire qu'il est obligatoire, hors prière et seul, de couvrir tout ce qu'on couvre devant les gens.",
+      "Confondre cette recommandation avec l'obligation de se couvrir pour prier seul."
+    ],
+    termes: [
+      { ar: "خَلْوَة", translit: "khalwa", def: "Le fait d'être seul, à l'abri des regards." },
+      { ar: "سَوْأَتَان", translit: "saw'atân", def: "Les deux parties intimes : devant, le sexe et les testicules ; derrière, ce qui est entre les fesses." },
+      { ar: "عَانَة", translit: "ʿâna", def: "Le pubis." },
+      { ar: "أَلْيَة", translit: "alya", def: "Fesse." }
+    ],
+    quiz: [
+      { q: "Mise en situation : seul chez vous, vous restez nu sans raison. Qu'en dit al-Dardīr ?", choix: ["C'est permis sans réserve", "C'est un péché grave", "Couvrir ses parties intimes est recommandé ; les découvrir sans besoin est réprouvé", "C'est obligatoire de couvrir tout le corps"], bonne: 2, explication: "« حَيَاءً مِنْ الْمَلَائِكَةِ وَكُرِهَ كَشْفُهَا لِغَيْرِ حَاجَةٍ »." },
+      { q: "Pour quelle raison al-Dardīr recommande-t-il de se couvrir seul ?", choix: ["Par pudeur envers les anges", "Pour la santé", "À cause du froid", "Par crainte d'être vu"], bonne: 0, explication: "« حَيَاءً مِنْ الْمَلَائِكَةِ »." },
+      { q: "Selon la voie d'Ibn ʿAbd al-Salām, que vise cette recommandation ?", choix: ["Tout le corps", "La tête", "La cuisse et le ventre", "Les parties intimes et ce qui les entoure (pubis, fesses)"], bonne: 3, explication: "« السَّوْأَتَانِ وَمَا قَارَبَهُمَا مِنْ كُلِّ شَخْصٍ » ; al-Dasūqī : « أَيْ وَهُوَ الْأَلْيَتَانِ وَالْعَانَةُ »." },
+      { q: "Et pour prier seul, se couvrir est :", choix: ["Recommandé seulement", "Obligatoire", "Permis", "Réprouvé"], bonne: 1, explication: "« فَالْمُعْتَمَدُ أَنَّ سَتْرَهَا فِي حَقِّهِ وَاجِبٌ صَلَّى فِي خَلْوَةٍ أَوْ جَلْوَةٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "501 (segment absent du commentaire)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (vérifié sur 569/480–520) : fiche rédigée d'après al-Dardīr et al-Dasūqī ; matn d'après al-Dardīr (21604/214) et al-Mawwāq (21611/401), qui le citent tous deux.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 215–216 (Shamela 21604, pages 214–215)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-04-08c",
+    kitab: "sal", bab: "01", fasl: "04", ordre: 8,
+    titre: "La mère d'un enfant du maître et la fillette libre : se couvrir comme la femme libre, recommandé",
+    titre_ar: "وَلِأُمِّ وَلَدٍ وَصَغِيرَةٍ سَتْرٌ وَاجِبٌ عَلَى الْحُرَّةِ",
+    objectif: "Savoir ce qu'il est recommandé à la servante mère d'un enfant de son maître et à la fillette libre de couvrir en prière.",
+    matn: "وَلِأُمِّ وَلَدٍ وَصَغِيرَةٍ سَتْرٌ وَاجِبٌ عَلَى الْحُرَّةِ",
+    regle_pratique: "Il est recommandé à la servante mère d'un enfant de son maître, et à la fillette libre qu'on exhorte à prier, de se couvrir en prière comme doit le faire la femme libre adulte (tête, cou, poitrine, épaules, dos, ventre, jambes, dessus des pieds) ; couvrir ce qui est entre le nombril et le genou leur est obligatoire.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Reprise dans le temps pour la mère d'un enfant du maître et pour la fillette proche de la puberté (fiche 09)."
+    },
+    explication: "Al-Ḥaṭṭāb ne commente pas ce segment : cette fiche suit al-Dardīr et al-Dasūqī.\n\nAl-Dardīr : c'est recommandé à la أُمُّ وَلَدٍ (oummou walad) seule, et à la fillette libre qui « تُؤْمَرُ بِالصَّلَاةِ » ; « وَكَذَا الصَّغِيرُ الْمَأْمُورُ بِهَا يُنْدَبُ لَهُ سَتْرٌ وَاجِبٌ عَلَى الْبَالِغِ ».\n\nAl-Dasūqī précise : « أَيْ دُونَ غَيْرِهَا مِمَّنْ فِيهِ شَائِبَةُ حُرِّيَّةٍ » ; la fillette, « أَيْ وَلَوْ كَانَتْ غَيْرَ مُرَاهِقَةٍ ». Ce qui est recommandé, c'est ce que la femme libre adulte couvre en plus : « أَيْ كَسَتْرِ رَأْسِهَا وَعُنُقِهَا وَصَدْرِهَا وَأَكْتَافِهَا وَظَهْرِهَا وَبَطْنِهَا وَسَاقِهَا وَظُهُورِ قَدَمَيْهَا ». Le reste est obligatoire : « وَإِلَّا فَسَتْرُ عَوْرَةِ أُمِّ الْوَلَدِ وَالصَّغِيرَةِ وَاجِبٌ وَالْوُجُوبُ فِي الصَّغِيرَةِ مُتَعَلِّقٌ بِوَلِيِّهَا » : pour la fillette, l'obligation pèse sur son وَلِيّ (waliyy), son tuteur.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, rapportée par al-Mawwāq)", avis: "La mère d'un enfant du maître ne prie qu'avec un voile de tête, comme la femme libre, et couvre le dessus de ses pieds ; si elle prie sans voile, il préfère qu'elle refasse la prière dans le temps, sans l'y obliger.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (rapporté par al-Mawwāq)", avis: "La fillette libre de onze ans, exhortée à prier, doit couvrir en prière ce que couvre la femme libre adulte.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « نُدِبَ لِأُمِّ وَلَدٍ فَقَطْ », et pour le garçon « يُنْدَبُ لَهُ سَتْرٌ وَاجِبٌ عَلَى الْبَالِغِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment (absent du « ص » de Mawāhib) ; aucune remarque propre à lui ici."
+    ],
+    divergences: [
+      "Complément — le garçon. Al-Dasūqī : il couvre « السَّوْأَتَيْنِ وَالْعَانَةِ وَالْأَلْيَتَيْنِ فَإِنْ صَلَّى الصَّغِيرُ الْمَأْمُورُ بِهَا كَاشِفًا لِشَيْءٍ مِنْ ذَلِكَ أَعَادَ بِوَقْتٍ » ; il juge meilleur de dire « مَطْلُوبٍ » au lieu de « وَاجِبٌ », pour inclure la cuisse.",
+      "Témoin — al-Mawwāq (21611/402) cite ce segment avec la Mudawwana : « لَا تُصَلِّي أُمُّ وَلَدٍ إلَّا بِقِنَاعٍ كَالْحُرَّةِ وَتَسْتُرُ ظُهُورَ قَدَمَيْهَا » ; « وَلَا أُوجِبُهُ عَلَيْهَا كَوُجُوبِهِ » sur la femme libre.",
+      "Rapprochement — fiche 08 : la servante en général n'a pas à couvrir sa tête ; la mère d'un enfant du maître fait exception."
+    ],
+    exemple: "Zahra a dix ans ; ses parents l'exhortent à prier. Il lui est recommandé de prier couverte comme sa mère : cheveux, cou, bras, jambes et dessus des pieds. Ce qui va du nombril au genou doit être couvert, et c'est à son père d'y veiller.",
+    erreurs_frequentes: [
+      "Croire que la fillette peut prier sans rien couvrir puisqu'elle n'est pas pubère.",
+      "Étendre la recommandation à toute servante ayant une part de liberté : elle ne vise que la mère d'un enfant du maître.",
+      "Oublier que l'obligation de couvrir la ʿawra de la fillette pèse sur son tuteur."
+    ],
+    termes: [
+      { ar: "أُمُّ وَلَدٍ", translit: "oummou walad", def: "Servante qui a eu un enfant de son maître." },
+      { ar: "وَلِيّ", translit: "waliyy", def: "Tuteur : le père, ou celui qui a la charge de l'enfant." },
+      { ar: "قِنَاع", translit: "qinâʿ", def: "Voile qui couvre la tête." }
+    ],
+    quiz: [
+      { q: "Mise en situation : une fillette libre de dix ans, exhortée à prier, prie. Que lui est-il recommandé de couvrir ?", choix: ["Rien", "Seulement du nombril au genou", "Seulement la tête", "Ce que couvre la femme libre adulte"], bonne: 3, explication: "Al-Dasūqī : « أَيْ كَسَتْرِ رَأْسِهَا وَعُنُقِهَا وَصَدْرِهَا وَأَكْتَافِهَا وَظَهْرِهَا وَبَطْنِهَا وَسَاقِهَا وَظُهُورِ قَدَمَيْهَا »." },
+      { q: "Parmi les servantes ayant une part de liberté, laquelle est visée ?", choix: ["Toutes", "Seulement la mère d'un enfant de son maître", "Seulement la mukātaba", "Aucune"], bonne: 1, explication: "« أَيْ دُونَ غَيْرِهَا مِمَّنْ فِيهِ شَائِبَةُ حُرِّيَّةٍ »." },
+      { q: "Sur qui pèse l'obligation de couvrir la ʿawra de la fillette ?", choix: ["Sur son tuteur", "Sur l'imam", "Sur personne", "Sur elle seule"], bonne: 0, explication: "« وَالْوُجُوبُ فِي الصَّغِيرَةِ مُتَعَلِّقٌ بِوَلِيِّهَا »." },
+      { q: "Que couvre le garçon exhorté à prier, selon al-Dasūqī ?", choix: ["Tout le corps", "Rien", "Ses parties intimes, le pubis et les fesses", "La tête"], bonne: 2, explication: "« السَّوْأَتَيْنِ وَالْعَانَةِ وَالْأَلْيَتَيْنِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "501 (segment absent du commentaire)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (vérifié sur 569/480–520) et du squelette : ajouté au plan (v2.02) ; matn d'après al-Dardīr (21604/215) et al-Mawwāq (21611/402).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 216 (Shamela 21604, page 215)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-04-09",
+    kitab: "sal", bab: "01", fasl: "04", ordre: 9,
+    titre: "La fillette proche de la puberté qui prie sans voile : reprise jusqu'au jaunissement",
+    titre_ar: "وَأَعَادَتْ إنْ رَاهَقَتْ لِلِاصْفِرَارِ كَكَبِيرَةٍ إنْ تَرَكَا الْقِنَاعَ",
+    objectif: "Savoir quand la fillette et la mère d'un enfant du maître qui prient sans voile refont leur prière, et jusqu'à quand.",
+    matn: "وَأَعَادَتْ إنْ رَاهَقَتْ لِلِاصْفِرَارِ كَكَبِيرَةٍ إنْ تَرَكَا الْقِنَاعَ",
+    regle_pratique: "La fillette libre proche de la puberté, et la servante mère d'un enfant de son maître, qui prient sans voile de tête (ou sans couvrir ce que couvre la femme libre adulte) refont la prière, à titre recommandé, jusqu'au jaunissement du soleil pour le ẓuhr et le ʿaṣr, jusqu'à l'aube pour les prières du soir ; la fillette plus jeune ne refait pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Reprise recommandée dans le temps (al-Dasūqī : « لِأَنَّ الْإِعَادَةَ مُسْتَحَبَّةٌ »)."
+    },
+    explication: "La مُرَاهِقَة (mourâhiqa) est la fillette proche de la puberté.\n\nAl-Ḥaṭṭāb cite Ibn Nājī, qui rapporte Ashhab : « وَكَذَا الصَّبِيُّ يُصَلِّي عُرْيَانًا » ; et s'ils prient sans ablutions, « وَإِنْ صَلَّيَا بِغَيْرِ وُضُوءٍ » … « أَعَادَا أَبَدًا ». Saḥnūn : « يُعِيدَانِ فِيمَا قَرُبَ وَلَا يُعِيدَانِ بَعْدَ ثَلَاثَةِ أَيَّامٍ ». Ibn Nājī juge : « وَقَوْلُ أَشْهَبَ بَعِيدٌ جِدًّا؛ لِأَنَّهُ قَلَبَ النَّفَلَ فَرْضًا » ; l'avis de Saḥnūn se comprend « لِأَنَّهُ كَالْإِعَادَةِ فِي الْوَقْتِ تَمْرِينًا ».\n\nAl-Dardīr : la fillette qui a laissé le voile refait « إنْ رَاهَقَتْ » dans le temps, « قَالَهُ أَشْهَبُ », jusqu'au jaunissement pour le ẓuhr et le ʿaṣr, « وَلِلطُّلُوعِ فِي غَيْرِهِمَا ». Al-Dasūqī : « إنَّمَا لَمْ تَكُنْ لِلْغُرُوبِ لِأَنَّ الْإِعَادَةَ مُسْتَحَبَّةٌ فَهِيَ كَالنَّافِلَةِ ».",
+    aqwal: [
+      { auteur: "Ashhab", avis: "La fillette proche de la puberté qui prie sans voile refait dans le temps ; de même le garçon qui prie nu ; s'ils prient sans ablutions, ils refont toujours.", statut: "non_precise" },
+      { auteur: "Saḥnūn (rapporté par Ibn Yūnus)", avis: "Sans ablutions, ils refont la prière si c'est récent, non après trois jours.", statut: "non_precise" },
+      { auteur: "Saḥnūn (rapporté par al-Rajrājī, cité par al-Dasūqī)", avis: "La fillette proche de la puberté qui prie sans voile ne refait pas.", statut: "qawl" },
+      { auteur: "Mālik (Mudawwana, rapportée par al-Mawwāq)", avis: "La mère d'un enfant du maître qui prie sans voile : « فَأَحَبُّ إلَيَّ أَنْ تُعِيدَ فِي الْوَقْتِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé. Al-Dardīr suit Ashhab (« قَالَهُ أَشْهَبُ ») ; al-Dasūqī répond à l'objection de ʿAj par al-Rajrājī, qui restreint l'avis d'Ashhab à la fillette proche de la puberté : « وَحِينَئِذٍ فَلَا اعْتِرَاضَ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Nājī juge l'avis d'Ashhab (refaire toujours la prière faite sans ablutions) « بَعِيدٌ جِدًّا », car la prière de l'enfant est surérogatoire."
+    ],
+    divergences: [
+      "Complément — qui est visé. Al-Dardīr aurait préféré « كَأُمِّ وَلَدٍ » ou « وَأَعَادَتَا » : la femme libre adulte a déjà sa règle (fiche 04b). Al-Dasūqī : la reprise vaut pour la mère d'un enfant du maître et pour la fillette proche de la puberté.",
+      "Complément — le voile n'est qu'un exemple. Al-Dasūqī : « لَا مَفْهُومَ لِلْقِنَاعِ » : il s'agit de tout ce que couvre la femme libre adulte au-delà du nombril-genou.",
+      "Complément — l'objection de ʿAj (sigle non défini dans la liste d'al-Dasūqī) : le matn irait contre la Mudawwana (pas de reprise) et contre Ashhab (reprise non restreinte) ; réponse par al-Rajrājī : « قَوْلَانِ الْأَوَّلُ لِأَشْهَبَ وَالثَّانِي لِسَحْنُونٍ » ; et pour la plus jeune, « كَبِنْتِ ثَمَانِ سِنِينَ », pas de reprise.",
+      "Témoin — al-Mawwāq (21611/402–403) cite le segment avec « إنْ تَرَكَتْ الْقِنَاعَ » et donne Ashhab : « فَإِنْ صَلَّتْ بِغَيْرِ قِنَاعٍ أَعَادَتْ فِي الْوَقْتِ »."
+    ],
+    exemple: "Layla, douze ans, proche de la puberté, prie le ʿaṣr cheveux découverts. Il lui est recommandé de refaire sa prière avant que le soleil jaunisse. Sa petite sœur de huit ans, dans le même cas, ne refait rien.",
+    erreurs_frequentes: [
+      "Faire refaire la prière jusqu'au coucher du soleil : la reprise s'arrête au jaunissement.",
+      "Croire que la reprise est obligatoire : elle est recommandée.",
+      "Faire refaire la fillette jeune : seule celle proche de la puberté refait."
+    ],
+    termes: [
+      { ar: "مُرَاهِقَة", translit: "mourâhiqa", def: "Fillette proche de la puberté, sans l'avoir atteinte." },
+      { ar: "قِنَاع", translit: "qinâʿ", def: "Voile qui couvre la tête." }
+    ],
+    quiz: [
+      { q: "Mise en situation : une fillette libre de douze ans, proche de la puberté, prie le ʿaṣr cheveux découverts. Que fait-elle ?", choix: ["Elle refait la prière avant le jaunissement du soleil (recommandé)", "Rien", "Elle refait toujours", "Elle refait jusqu'au coucher du soleil"], bonne: 0, explication: "« وَأَعَادَتْ إنْ رَاهَقَتْ لِلِاصْفِرَارِ » ; al-Dardīr : « قَالَهُ أَشْهَبُ »." },
+      { q: "Pourquoi la reprise s'arrête-t-elle au jaunissement et non au coucher du soleil ?", choix: ["Par erreur du copiste", "Parce que l'enfant est fatigué", "Parce que le ʿaṣr finit au jaunissement", "Parce que cette reprise est recommandée, comme une prière surérogatoire"], bonne: 3, explication: "« لِأَنَّ الْإِعَادَةَ مُسْتَحَبَّةٌ فَهِيَ كَالنَّافِلَةِ »." },
+      { q: "Une fillette de huit ans prie sans voile. Que fait-elle ?", choix: ["Elle refait dans le temps", "Pas de reprise", "Elle refait toujours", "Elle refait le lendemain"], bonne: 1, explication: "Al-Rajrājī : « كَبِنْتِ ثَمَانِ سِنِينَ » ; pas de reprise." },
+      { q: "De qui vient l'avis de la reprise pour la fillette proche de la puberté ?", choix: ["Saḥnūn", "Ibn al-Qāsim", "Ashhab", "Ibn Nājī"], bonne: 2, explication: "Al-Dardīr : « قَالَهُ أَشْهَبُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "501–502" },
+    alertes: [
+      "Matn : le lemme de Mawāhib (569/500) s'arrête à « لِلِاصْفِرَارِ » ; la fin (كَكَبِيرَةٍ إنْ تَرَكَا الْقِنَاعَ) est donnée d'après al-Dardīr (21604/215), qui la commente par morceaux ; al-Mawwāq porte « إنْ تَرَكَتْ الْقِنَاعَ » ; variante sans effet.",
+      "Shamela (569/501) imprime « وَقَالَ سَحْنُونٌ: قَرِيبٌ؛ لِأَنَّهُ كَالْإِعَادَةِ فِي الْوَقْتِ تَمْرِينًا » : sans doute un jugement d'Ibn Nājī sur l'avis de Saḥnūn (peut-être pour قَوْلُ سَحْنُونٍ قَرِيبٌ : conjecture) ; lecture non éclaircie (n° 901).",
+      "Le passage d'Ibn Nājī cité par al-Ḥaṭṭāb commence par « وَكَذَا الصَّبِيُّ » sans énoncer la règle de la fillette ; al-Mawwāq la donne (Ashhab).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 216 (Shamela 21604, page 215)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-04-09b",
+    kitab: "sal", bab: "01", fasl: "04", ordre: 9,
+    titre: "Prier vêtu de soie ou d'un vêtement impur : reprise dans le temps",
+    titre_ar: "كَمُصَلٍّ بِحَرِيرٍ وَإِنْ انْفَرَدَ أَوْ بِنَجِسٍ بِغَيْرٍ أَوْ بِوُجُودِ مُطَهِّرٍ",
+    objectif: "Savoir que celui qui a prié vêtu de soie, ou d'un vêtement impur faute de mieux ou par oubli, refait sa prière dans le temps.",
+    matn: "كَمُصَلٍّ بِحَرِيرٍ وَإِنْ انْفَرَدَ أَوْ بِنَجِسٍ بِغَيْرٍ أَوْ بِوُجُودِ مُطَهِّرٍ وَإِنْ ظَنَّ عَدَمَ صَلَاتِهِ وَصَلَّى بِطَاهِرٍ",
+    regle_pratique: "Celui qui a prié vêtu de soie, ou d'un vêtement impur faute d'autre ou par oubli, refait la prière dans son temps avec un autre vêtement (ou après avoir lavé le sien) ; s'il l'a déjà refaite en croyant ne pas l'avoir faite, il la refait encore une fois.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Reprise dans le temps ; pour le vêtement impur porté exprès, reprise toujours (al-Dasūqī)."
+    },
+    explication: "Al-Ḥaṭṭāb ne commente pas ce segment ici (voir le segment 14, sur la soie) : cette fiche suit al-Dardīr et al-Dasūqī.\n\nLa soie : celui qui prie vêtu de soie, « عَجْزًا أَوْ نِسْيَانًا أَوْ عَمْدًا مُخْتَارًا فَيُعِيدُ فِي الْوَقْتِ ». « وَإِنْ انْفَرَدَ » : même s'il ne porte que la soie alors qu'il avait autre chose, contre Ibn Ḥabīb (reprise toujours) ; ou même s'il n'avait rien d'autre, contre Aṣbagh (pas de reprise).\n\nLe vêtement impur : porté faute d'autre ou par oubli, reprise dans le temps ; al-Dasūqī : « أَيْ وَأَمَّا عَمْدًا فَيُعِيدُ أَبَدًا كَمَا تَقَدَّمَ ». La reprise se fait avec un autre vêtement (« بِغَيْرٍ »), ou quand on trouve de quoi laver le sien, « إنْ اتَّسَعَ الْوَقْتُ لِلتَّطْهِيرِ ».\n\nLa troisième prière : s'il a oublié avoir prié ainsi et refait la prière avec un vêtement pur, puis s'en souvient, « فَيُعِيدُ ثَالِثَةً لِأَنَّ الثَّانِيَةَ لَمْ تَقَعْ جَابِرَةً لِلْأُولَى » ; al-Dasūqī : « لِأَنَّهُ نَوَى بِهَا الْفَرِيضَةَ مَعَ أَنَّ الْمَطْلُوبَ مِنْهُ صَلَاتُهَا بِنِيَّةِ النَّدْبِ ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (Ibn Rushd d'après Saḥnūn, rapporté par al-Mawwāq)", avis: "Celui qui prie vêtu de soie par-dessus un autre vêtement refait dans le temps.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb", avis: "Celui qui ne porte que la soie alors qu'il avait autre chose refait toujours.", statut: "qawl" },
+      { auteur: "Ibn Wahb (rapporté par al-Mawwāq)", avis: "Dans ce cas, pas de reprise.", statut: "qawl" },
+      { auteur: "Ashhab (rapporté par al-Mawwāq)", avis: "Dans ce cas, reprise dans le temps ; Ibn Yūnus justifie cet avis.", statut: "non_precise" },
+      { auteur: "Aṣbagh (selon al-Dasūqī)", avis: "Pas de reprise pour qui n'avait rien d'autre que la soie.", statut: "qawl" },
+      { auteur: "ʿAbd al-Malik (al-Nawādir, d'après al-Majmūʿa)", avis: "Celui qui a refait en vêtement pur en croyant ne pas avoir prié, puis se souvient, refait dans le temps.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « فَيُعِيدُ فِي الْوَقْتِ » « خِلَافًا لِمَنْ قَالَ بِالْإِعَادَةِ أَبَدًا حِينَئِذٍ » ; al-Dasūqī : « فَإِنَّهُ يُطَالَبُ بِإِعَادَةِ تِلْكَ الصَّلَاةِ فِي الْوَقْتِ لِلِاصْفِرَارِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment (absent du « ص » de Mawāhib) ; la soie est traitée au segment 14 (« وَعَصَى وَصَحَّتْ إنْ لَبِسَ حَرِيرًا »)."
+    ],
+    divergences: [
+      "Complément — l'or. Al-Dasūqī : « وَمِثْلُ الْحَرِيرِ الذَّهَبُ وَلَوْ خَاتَمًا كَمَا فِي المج » (المج : al-Majmūʿ de Muḥammad al-Amīr) ; celui qui porte la soie dans sa manche ou sa poche ne refait pas.",
+      "Complément — avec quoi refaire. Al-Dasūqī : celui qui a prié en soie ne refait ni en soie ni en vêtement impur, et inversement.",
+      "Témoin — al-Mawwāq (21611/403) cite ce segment ; Mudawwana : « مَنْ لَمْ يَكُنْ مَعَهُ غَيْرُ ثَوْبٍ نَجِسٍ صَلَّى بِهِ فَإِنْ وَجَدَ غَيْرَهُ أَوْ مَاءً يَغْسِلُهُ بِهِ أَعَادَ فِي الْوَقْتِ » ; il renvoie au segment « وَعَصَى وَصَحَّتْ إنْ لَبِسَ حَرِيرًا »."
+    ],
+    exemple: "En voyage, Ilyās n'a qu'une chemise tachée d'urine et prie le ẓuhr avec. Arrivé à un point d'eau avant le jaunissement du soleil, il lave sa chemise et refait le ẓuhr.",
+    erreurs_frequentes: [
+      "Croire qu'une prière faite en vêtement impur faute d'autre est définitivement en règle : on la refait dans le temps.",
+      "Refaire la prière dans un vêtement de soie ou impur.",
+      "Croire qu'une prière refaite par erreur avec l'intention de l'obligatoire suffit : elle ne répare pas la première."
+    ],
+    termes: [
+      { ar: "حَرِير", translit: "harîr", def: "Soie." },
+      { ar: "مُتَنَجِّس", translit: "moutanajjis", def: "Chose pure en soi devenue souillée par une impureté." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un homme prie le ẓuhr vêtu seulement de soie alors qu'il avait un autre vêtement. Selon al-Dardīr, que fait-il ?", choix: ["Il refait toujours", "Il refait dans le temps", "Rien", "Sa prière est nulle"], bonne: 1, explication: "« عَجْزًا أَوْ نِسْيَانًا أَوْ عَمْدًا مُخْتَارًا فَيُعِيدُ فِي الْوَقْتِ » ; « خِلَافًا لِمَنْ قَالَ بِالْإِعَادَةِ أَبَدًا »." },
+      { q: "Et celui qui prie exprès dans un vêtement impur ?", choix: ["Il refait toujours", "Il refait dans le temps", "Rien", "Une prosternation"], bonne: 0, explication: "Al-Dasūqī : « أَيْ وَأَمَّا عَمْدًا فَيُعِيدُ أَبَدًا »." },
+      { q: "Il a oublié avoir prié en vêtement impur et a refait la prière en vêtement pur, puis il s'en souvient. Que fait-il ?", choix: ["Rien de plus", "Il annule la seconde", "Il prie une troisième fois dans le temps", "Il prie deux fois de plus"], bonne: 2, explication: "« فَيُعِيدُ ثَالِثَةً لِأَنَّ الثَّانِيَةَ لَمْ تَقَعْ جَابِرَةً لِلْأُولَى »." },
+      { q: "Selon al-Dasūqī, qu'est-ce qui est assimilé à la soie ?", choix: ["Le coton", "La laine", "Le cuir", "L'or, même une bague"], bonne: 3, explication: "« وَمِثْلُ الْحَرِيرِ الذَّهَبُ وَلَوْ خَاتَمًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "501 (segment absent du commentaire)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (vérifié sur 569/480–520) et du squelette : ajouté au plan (v2.02) ; matn d'après al-Dardīr (21604/215–216) et al-Mawwāq (21611/403).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 216–217 (Shamela 21604, pages 215–216)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-04-09c",
+    kitab: "sal", bab: "01", fasl: "04", ordre: 9,
+    titre: "Celui qui a prié nu faute de vêtement ; la prière rattrapée",
+    titre_ar: "لَا عَاجِزٌ صَلَّى عُرْيَانًا كَفَائِتَةٍ",
+    objectif: "Savoir si celui qui a prié nu faute de vêtement refait sa prière, et qu'une prière rattrapée ne se refait pas.",
+    matn: "لَا عَاجِزٌ صَلَّى عُرْيَانًا كَفَائِتَةٍ",
+    regle_pratique: "Celui qui a prié nu faute de quoi se couvrir, puis trouve un vêtement après la prière, la refait dans son temps selon l'avis retenu par al-Dardīr (le matn de Khalīl et al-Ḥaṭṭāb disent qu'il ne la refait pas) ; une prière en retard rattrapée en soie ou en vêtement impur ne se refait pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Selon l'avis retenu (al-Dardīr), reprise dans le temps ; selon le matn, aucune."
+    },
+    explication: "Le عُرْيَان (ʿouryân) est celui qui est nu.\n\nKhalīl dit qu'il ne refait pas. Al-Ḥaṭṭāb y revient plus loin (segment 17) : s'il ne trouve un vêtement qu'après la prière, « فَلَا إعَادَةَ عَلَيْهِ كَمَا تَقَدَّمَ فِي قَوْلِهِ لَا عَاجِزَ صَلَّى عُرْيَانًا » ; Ibn al-Qāsim, sur le naufragé qui trouve un vêtement dans le temps : « لَا يُعِيدُ الصَّلَاةَ » ; Ibn Rushd : « هَذَا صَحِيحٌ لِأَنَّ الْفَرْضَ فِي سِتْرِ الْعَوْرَةِ قَدْ سَقَطَ عَنْهُ بِعَدَمِ الْقُدْرَةِ عَلَيْهِ فِي الْوَقْتِ الَّذِي صَلَّاهَا فِيهِ ».\n\nAl-Dardīr ne suit pas le matn : « صَلَّى عُرْيَانًا ثُمَّ وَجَدَ ثَوْبًا وَالْمُعْتَمَدُ الْإِعَادَةُ فِي الْوَقْتِ ». Sa raison : celui qui a prié en soie ou en vêtement impur faute d'autre refait dans le temps ; celui qui a prié nu le doit à plus forte raison.\n\n« كَفَائِتَةٍ » : une فَائِتَة (fâ'ita), prière manquée et rattrapée, faite en soie ou en vêtement impur, ne se refait pas, « لِانْقِضَاءِ وَقْتِهَا بِفَرَاغِهَا ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (samāʿ de ʿĪsā)", avis: "Celui qui a prié nu faute de vêtement ne refait pas, même s'il en trouve un dans le temps.", statut: "qawl" },
+      { auteur: "Ibn Rushd", avis: "C'est juste : l'obligation de se couvrir est tombée faute de moyen au moment de la prière ; il dit « هَذَا صَحِيحٌ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (Mudawwana, selon al-Dasūqī) ; al-Māzarī", avis: "Il refait dans le temps ; al-Māzarī : c'est l'avis de l'école (« وَهُوَ الْمَذْهَبُ »).", statut: "non_precise" },
+      { auteur: "Ibn Wahb (rapporté par al-Mawwāq)", avis: "Celui qui rattrape une prière et découvre ensuite une impureté sur son vêtement la refait.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé, contre le matn. Al-Dardīr : « وَالْمُعْتَمَدُ الْإِعَادَةُ فِي الْوَقْتِ » ; al-Dasūqī : le matn suit Ibn al-Qāsim dans le samāʿ de ʿĪsā, « وَحِينَئِذٍ فَمَا ذَكَرَهُ الْمُصَنِّفُ ضَعِيفٌ مَبْنِيٌّ عَلَى ضَعِيفٍ » ; la reprise « وَهُوَ قَوْلُ ابْنِ الْقَاسِمِ فِي الْمُدَوَّنَةِ قَالَ الْمَازِرِيُّ وَهُوَ الْمَذْهَبُ ».",
+    tarjih_hattab: "Al-Ḥaṭṭāb suit le matn (pas de reprise) et cite Ibn Rushd, « هَذَا صَحِيحٌ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb explique ce segment en commentant le segment 17 (569/506) : celui qui trouve un vêtement pendant la prière se couvre s'il est proche ; sinon il termine et refait dans le temps ; s'il ne le trouve qu'après, pas de reprise."
+    ],
+    divergences: [
+      "Divergence — la reprise. Al-Ḥaṭṭāb et le matn : pas de reprise (Ibn al-Qāsim, samāʿ de ʿĪsā ; Ibn Rushd) ; al-Dardīr et al-Dasūqī : reprise dans le temps (Ibn al-Qāsim dans la Mudawwana ; al-Māzarī). Al-Dasūqī : l'avis du matn repose sur l'idée que prier nu passe avant se couvrir de soie ou d'impur, « وَقَدْ تَقَدَّمَ أَنَّهُ خِلَافُ الْمَشْهُورِ » (fiche 01c).",
+      "Complément — la prière rattrapée. Ibn Rushd (par al-Mawwāq) : l'avis d'Ibn Wahb est « خِلَافُ مَذْهَبِ ابْنِ الْقَاسِمِ وَسَائِرِ أَصْحَابِ مَالِكٍ ».",
+      "Témoin — al-Mawwāq (21611/403) cite ce segment (« لَا عَاجِزٍ ») ; al-Bājī : « مَنْ لَمْ يَكُنْ عِنْدَهُ مَا يَسْتُرُ بِهِ عَوْرَتَهُ سَقَطَ عَنْهُ فَرْضُهَا وَصَلَّى قَائِمًا » ; Mālik : « وَيَرْكَعُ وَيَسْجُدُ وَلَا يُومِئُ وَلَا يُصَلِّي قَاعِدًا » ; al-Māzarī : « الْمَذْهَبُ يُعِيدُ فِي الْوَقْتِ »."
+    ],
+    exemple: "Après un naufrage, Ḥasan prie le ẓuhr nu, n'ayant rien pour se couvrir ; il le fait debout, avec inclinaison et prosternation. On lui donne un vêtement avant le jaunissement du soleil : selon l'avis retenu par al-Dardīr, il refait le ẓuhr.",
+    erreurs_frequentes: [
+      "Ne pas prier du tout faute de vêtement : on prie nu.",
+      "Prier nu assis ou par gestes : Mālik dit qu'il s'incline et se prosterne normalement.",
+      "Refaire une prière rattrapée en découvrant qu'on l'a faite en vêtement impur ou en soie."
+    ],
+    termes: [
+      { ar: "عُرْيَان", translit: "ʿouryân", def: "Nu, sans vêtement." },
+      { ar: "فَائِتَة", translit: "fâ'ita", def: "Prière manquée, rattrapée après son temps." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un naufragé prie nu, puis on lui donne un vêtement avant la fin du temps. Selon l'avis retenu par al-Dardīr ?", choix: ["Rien", "Il refait toujours", "Il refait la prière dans le temps", "Sa prière est nulle"], bonne: 2, explication: "« وَالْمُعْتَمَدُ الْإِعَادَةُ فِي الْوَقْتِ »." },
+      { q: "Et selon le matn de Khalīl et Ibn al-Qāsim dans le samāʿ de ʿĪsā ?", choix: ["Reprise toujours", "Reprise dans le temps", "Prière nulle", "Pas de reprise"], bonne: 3, explication: "« لَا يُعِيدُ الصَّلَاةَ » ; Ibn Rushd : « هَذَا صَحِيحٌ »." },
+      { q: "Comment prie celui qui n'a rien pour se couvrir, selon Mālik (par al-Mawwāq) ?", choix: ["Assis, par gestes", "Debout, en s'inclinant et en se prosternant", "Il ne prie pas", "Allongé"], bonne: 1, explication: "« وَيَرْكَعُ وَيَسْجُدُ وَلَا يُومِئُ وَلَا يُصَلِّي قَاعِدًا »." },
+      { q: "Une prière rattrapée a été faite en vêtement impur ; on trouve ensuite un vêtement pur. Que faire ?", choix: ["Rien : son temps a pris fin avec elle", "La refaire dans le temps", "La refaire toujours", "Une prosternation"], bonne: 0, explication: "« فَلَا يُعِيدُهَا لِانْقِضَاءِ وَقْتِهَا بِفَرَاغِهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "501 (segment absent du commentaire) ; 507" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib et du squelette : ajouté au plan (v2.02) ; al-Ḥaṭṭāb le cite en commentant le segment 17 (569/506 : « لَا عَاجِزَ »). Matn d'après al-Dardīr (21604/216), qui vocalise عَاجِزٌ ; al-Mawwāq : « لَا عَاجِزٍ » ; variantes de vocalisation sans effet.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 217 (Shamela 21604, page 216)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-04-09d",
+    kitab: "sal", bab: "01", fasl: "04", ordre: 9,
+    titre: "Le vêtement qui moule le corps est réprouvé, sauf s'il est plaqué par le vent",
+    titre_ar: "وَكُرِهَ مُحَدِّدٌ لَا بِرِيحٍ",
+    objectif: "Savoir qu'il est réprouvé de porter un vêtement qui dessine la ʿawra, et dans quels cas ce n'est pas réprouvé.",
+    matn: "وَكُرِهَ مُحَدِّدٌ لَا بِرِيحٍ",
+    regle_pratique: "Il est réprouvé de porter, en prière ou non, un vêtement qui dessine la ʿawra, par sa finesse, par une ceinture ou par son étroitesse (comme le pantalon porté seul) ; ce n'est pas réprouvé si c'est le vent ou l'humidité qui le plaque, ni si l'on porte un vêtement par-dessus.",
+    qualification: {
+      hukm: "makruh",
+      nature: "adab",
+      effet_si_omis: "Réprouvé, non interdit, selon l'avis retenu (al-Dasūqī : « لِلتَّنْزِيهِ عَلَى الْمُعْتَمَدِ لَا لِلتَّحْرِيمِ ») ; pour le tissu transparent, voir la fiche 01b."
+    },
+    explication: "Al-Ḥaṭṭāb ne commente pas ce segment : cette fiche suit al-Dardīr et al-Dasūqī.\n\nLe vêtement مُحَدِّد (mouhaddid) dessine la ʿawra. Al-Dardīr : « وَكُرِهَ لِبَاسٌ مُحَدِّدٌ لِلْعَوْرَةِ بِذَاتِهِ لِرِقَّتِهِ أَوْ بِغَيْرِهِ كَحِزَامٍ » ; ou « لِضِيقِهِ وَإِحَاطَتِهِ » ; … « كَسَرَاوِيلَ وَلَوْ بِغَيْرِ صَلَاةٍ لِأَنَّهُ لَيْسَ مِنْ زِيِّ السَّلَفِ ». Le سَرَاوِيل (sarâwîl) est le pantalon.\n\n« لَا بِرِيحٍ » : « لَا إنْ كَانَ التَّحْدِيدُ بِرِيحٍ أَوْ بَلَلٍ فَلَا يُكْرَهُ ».\n\nAl-Dasūqī borne la réprobation : la ceinture n'est pas réprouvée quand c'est l'usage d'un groupe ou pour un travail, « مَا لَمْ يَكُنْ ذَلِكَ عَادَةَ قَوْمٍ أَوْ فَعَلَ ذَلِكَ لِشُغْلٍ » ; et le pantalon ne l'est pas si l'on porte un vêtement par-dessus.",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib (rapporté par al-Mawwāq)", avis: "Ce qui décrit le corps par sa finesse ou le dessine est réprouvé, comme le pantalon.", statut: "non_precise" },
+      { auteur: "Mālik (Mudawwana, rapportée par al-Mawwāq)", avis: "Il réprouve la prière en pantalon.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (rapporté par al-Mawwāq)", avis: "Le pantalon décrit le corps ; le pagne vaut mieux ; celui qui prie dans un vêtement fin qui décrit refait, sauf s'il ne décrit qu'au vent.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī (rapporté par al-Dasūqī)", avis: "Le mi'zar compris comme une grande pièce dont on s'enveloppe n'est pas réprouvé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « وَكُرِهَ لِبَاسٌ مُحَدِّدٌ » ; al-Dasūqī : « وَتَقَدَّمَ أَنَّ كَرَاهَةَ لُبْسِهِ لِلتَّنْزِيهِ عَلَى الْمُعْتَمَدِ لَا لِلتَّحْرِيمِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment (absent du « ص » de Mawāhib) ; il cite plus loin (segment 13) la Mudawwana sur la prière en pantalon ou en pagne."
+    ],
+    divergences: [
+      "Complément — le pantalon. Al-Dasūqī : deux raisons, la forme dessinée et l'usage des anciens ; il n'est réprouvé que « إذَا لَمْ يَلْبَسْ فَوْقَهُ ثَوْبًا وَلَوْ تَرَدَّى عَلَى ذَلِكَ بِرِدَاءٍ وَإِلَّا فَلَا كَرَاهَةَ ».",
+      "Complément — le pagne. Al-Dasūqī : réprouvé s'il s'agit d'un pagne noué à la taille ; non réprouvé s'il s'agit d'une grande pièce dont on s'enveloppe (Ibn al-ʿArabī).",
+      "Complément — les épaules. Al-Dardīr ajoute : « وَكُرِهَ صَلَاةٌ بِثَوْبٍ لَيْسَ عَلَى أَكْتَافِهِ مِنْهُ شَيْءٌ » (al-Ḥaṭṭāb en parle au segment 10).",
+      "Témoin — al-Mawwāq (21611/403) cite ce segment ; Ibn Yūnus : « مَنْ صَلَّى فِي ثَوْبٍ رَقِيقٍ يَصِفُ أَعَادَ إلَّا أَنْ يَكُونَ رَقِيقًا لَا يَصِفُ إلَّا عِنْدَ رِيحٍ فَلَا يُعِيدُ »."
+    ],
+    exemple: "Karim prie en pantalon de sport moulant, sans rien par-dessus : c'est réprouvé. S'il met une longue chemise par-dessus, ce ne l'est plus. Si c'est le vent qui plaque son vêtement ample contre lui, ce n'est pas réprouvé.",
+    erreurs_frequentes: [
+      "Croire que le vêtement moulant annule la prière : il est réprouvé.",
+      "Croire que le vent qui plaque le vêtement rend la prière réprouvable.",
+      "Oublier qu'un vêtement porté par-dessus le pantalon lève la réprobation."
+    ],
+    termes: [
+      { ar: "مُحَدِّد", translit: "mouhaddid", def: "Se dit du vêtement qui dessine les formes de la ʿawra." },
+      { ar: "سَرَاوِيل", translit: "sarâwîl", def: "Pantalon large porté à même le corps." },
+      { ar: "مِئْزَر", translit: "mi'zar", def: "Pagne noué à la taille." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un homme prie en pantalon moulant sans rien par-dessus. Qu'en dit al-Dardīr ?", choix: ["C'est interdit et la prière est nulle", "C'est réprouvé", "C'est recommandé", "C'est obligatoire"], bonne: 1, explication: "« وَكُرِهَ لِبَاسٌ مُحَدِّدٌ » ; al-Dasūqī : « لِلتَّنْزِيهِ »." },
+      { q: "Le vent plaque contre lui son vêtement ample pendant la prière. Est-ce réprouvé ?", choix: ["Oui", "Oui, et il refait", "Non", "Seulement en voyage"], bonne: 2, explication: "« لَا إنْ كَانَ التَّحْدِيدُ بِرِيحٍ أَوْ بَلَلٍ فَلَا يُكْرَهُ »." },
+      { q: "Quand le pantalon cesse-t-il d'être réprouvé selon al-Dasūqī ?", choix: ["Quand on porte un vêtement par-dessus", "Quand il est noir", "Quand on prie seul", "Jamais"], bonne: 0, explication: "« إذَا لَمْ يَلْبَسْ فَوْقَهُ ثَوْبًا » … « وَإِلَّا فَلَا كَرَاهَةَ »." },
+      { q: "Une ceinture serrée portée pour un travail est-elle réprouvée en prière ?", choix: ["Oui, toujours", "Elle est interdite", "Elle annule la prière", "Non, quand c'est pour un travail ou l'usage d'un groupe"], bonne: 3, explication: "« مَا لَمْ يَكُنْ ذَلِكَ عَادَةَ قَوْمٍ أَوْ فَعَلَ ذَلِكَ لِشُغْلٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "501 (segment absent du commentaire)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (vérifié sur 569/480–520) et du squelette : ajouté au plan (v2.02) ; matn d'après al-Dardīr (21604/216–217) et al-Mawwāq (21611/403).",
+      "La phrase d'al-Dardīr « لِضِيقِهِ وَإِحَاطَتِهِ » est coupée par la ḥāshiya entre les pages 216 et 217 ; citée en deux morceaux.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 217–218 (Shamela 21604, pages 216–217)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-108 */
+  /* FIN-UNITE-109 */
 ]);
