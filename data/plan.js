@@ -1,9 +1,11 @@
-/* Données — Plan du cours — v2.00 — squelette kitāb → bāb → faṣl → masʾala.
+/* Données — Plan du cours — v2.01 — squelette kitāb → bāb → faṣl → masʾala.
    Extrait du texte lu (étape 2), jamais écrit de mémoire ; enrichi au fil des unités, jamais réécrit de zéro.
    Historique des versions v1.1 à v1.99 : docs/sources/plan-historique.md (déplacé à l'unité 107 : taille du fichier).
    v2.00 : sal-01-04-01 découpé en 01a, 01b, 01c (titre_ar corrigé « هَلْ سَتْرُ عَوْرَتِهِ », n° 893), sal-01-04-03 en 03a et 03b ;
           sal-01-04-04b ajouté (« وَأَعَادَتْ لِصَدْرِهَا وَأَطْرَافِهَا بِوَقْتٍ », absent du « ص » de Mawāhib, à rédiger) ;
-          titres de sal-01-04-05 corrigés (« لَا رَجُلٌ », n° 896) (unité 107). */
+          titres de sal-01-04-05 corrigés (« لَا رَجُلٌ », n° 896) (unité 107).
+   v2.01 : sal-01-04-07b (« وَمِنْ الْمَحْرَمِ كَرَجُلٍ مَعَ مِثْلِهِ ») et sal-01-04-08b (« وَنُدِبَ سَتْرُهَا بِخَلْوَةٍ », à rédiger) ajoutés,
+          absents du « ص » de Mawāhib ; titre arabe de 07 complété ; 04b rédigé (unité 108). */
 App.data.definirPlan({
   kutub: [
     {
@@ -900,8 +902,10 @@ App.data.definirPlan({
                 { id: "sal-01-04-04b", titre: "La femme libre qui découvre en prière sa poitrine ou ses extrémités refait la prière dans le temps", titre_ar: "وَأَعَادَتْ لِصَدْرِهَا وَأَطْرَافِهَا بِوَقْتٍ" }, /* absent du « ص » de Mawāhib ; al-Dardīr, t. 1, p. 214 (v2.00) */
                 { id: "sal-01-04-05", titre: "Comme la servante qui découvre sa cuisse, non l'homme", titre_ar: "كَكَشْفِ أَمَةٍ فَخِذًا لَا رَجُلٌ" }, /* p. 500 */
                 { id: "sal-01-04-06", titre: "La femme libre devant un maḥram : tout sauf le visage et les extrémités", titre_ar: "وَمَعَ مَحْرَمٍ غَيْرِ الْوَجْهِ وَالْأَطْرَافِ" }, /* p. 500 */
-                { id: "sal-01-04-07", titre: "Ce que la femme voit de l'homme étranger", titre_ar: "وَتَرَى مِنْ الْأَجْنَبِيِّ مَا يَرَاهُ مِنْ …" }, /* p. 500 */
+                { id: "sal-01-04-07", titre: "Ce que la femme voit de l'homme étranger", titre_ar: "وَتَرَى مِنْ الْأَجْنَبِيِّ مَا يَرَاهُ مِنْ مَحْرَمِهِ" }, /* p. 500–501 */
+                { id: "sal-01-04-07b", titre: "Ce que la femme voit de son proche interdit : comme un homme devant un homme", titre_ar: "وَمِنْ الْمَحْرَمِ كَرَجُلٍ مَعَ مِثْلِهِ" }, /* absent du « ص » de Mawāhib ; al-Dardīr, t. 1, p. 215 (v2.01) */
                 { id: "sal-01-04-08", titre: "La servante n'a pas à se couvrir la tête", titre_ar: "وَلَا تُطْلَبُ أَمَةٌ بِتَغْطِيَةِ رَأْسٍ" }, /* p. 501 */
+                { id: "sal-01-04-08b", titre: "Couvrir sa ʿawra grave même seul, hors prière (recommandé)", titre_ar: "وَنُدِبَ سَتْرُهَا بِخَلْوَةٍ" }, /* absent du « ص » de Mawāhib ; al-Dardīr, t. 1, p. 215 (v2.01) */
                 { id: "sal-01-04-09", titre: "La fille proche de la puberté : reprise jusqu'au jaunissement", titre_ar: "وَأَعَادَتْ إنْ رَاهَقَتْ لِلِاصْفِرَارِ" }, /* p. 501 */
                 { id: "sal-01-04-10", titre: "Retrousser sa manche ou relever ses cheveux pour la prière", titre_ar: "كَكَفْتِ كُمٍّ وَشَعْرٍ لِصَلَاةٍ" }, /* p. 502 */
                 { id: "sal-01-04-11", titre: "Se couvrir le bas du visage", titre_ar: "وَتَلَثُّمٌ" }, /* p. 502 */
