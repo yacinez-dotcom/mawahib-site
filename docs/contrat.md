@@ -1,4 +1,4 @@
-# Contrat entre blocs — v1.15
+# Contrat entre blocs — v1.17
 
 Ce document fait foi pour toute interaction entre blocs. Il est mis à jour à chaque livraison qui ajoute ou modifie un événement, une API du socle ou un format de données.
 
@@ -13,9 +13,9 @@ Ce document fait foi pour toute interaction entre blocs. Il est mis à jour à c
 ## 2. Démarrage
 
 1. `index.html` charge `js/socle.js`, puis `data/manifeste.js`.
-2. Le socle charge, dans l'ordre, chaque fichier listé par le manifeste.
+2. Le socle charge chaque fichier listé par le manifeste : depuis B0 v1.4 (contrat v1.16), tous sont téléchargés en même temps et **exécutés dans l'ordre du manifeste** (`script.async = false`) ; l'ordre d'exécution, seul garanti, est inchangé. Pendant ce temps, le socle précharge (sans les exécuter) les fichiers des blocs.
 3. Il contrôle la cohérence des données (fiches absentes du plan…), puis **verrouille le registre** : toute écriture ultérieure est refusée et signalée.
-4. Il charge les blocs B1 à B8 dont le fichier existe (un fichier absent est signalé « pas encore construit », sans erreur), puis la feuille CSS de chacun.
+4. Il charge les blocs B1 à B8 dont le fichier existe (un fichier absent est signalé « pas encore construit », sans erreur), puis la feuille CSS de chacun ; depuis B0 v1.4, les scripts des blocs sont demandés ensemble et exécutés dans l'ordre B1 → B8, puis les feuilles CSS sont demandées ensemble.
 5. Il appelle `init()` de chaque bloc, dans l'ordre B1 → B8.
 6. Il émet `app:pret`.
 
@@ -134,7 +134,7 @@ B1 émet `route:change` une première fois à réception de `app:pret`, puis à 
 
 ## 4 septies. Recherche (B7)
 
-- Index construit au démarrage à partir de `App.data.fiches()` (tous les champs textuels du gabarit, **hors quiz**) et des termes (glossaire + termes des fiches). Les synthèses sont indexées par leur titre.
+- Index construit à partir de `App.data.fiches()` (tous les champs textuels du gabarit, **hors quiz**) et des termes (glossaire + termes des fiches). Les synthèses sont indexées par leur titre. Depuis B7 v1.1 (contrat v1.17), l'index n'est plus construit pendant `init()` : il l'est en arrière-plan, par tranches, après `app:pret` (B7 écoute désormais `app:pret`) ; une recherche demandée avant la fin l'achève aussitôt. Contenu et classement des résultats inchangés.
 - Normalisation : minuscules, accents latins et signes ʿ / ʾ / apostrophes supprimés ; arabe sans voyelles ni tatweel, alif unifiés, ى → ي, ة → ه.
 - Tous les mots de la requête doivent être présents (ET). Classement : poids du champ (titre, règle pratique, vocabulaire, matn…), bonus en début de mot, puis ordre du cours. 50 résultats affichés au plus. Extrait pris dans le champ qui contient le plus de mots de la requête.
 - B7 possède la vue `recherche` et un emplacement dans `outils` (icône + « Rechercher », icône seule sur petit écran). Pendant la saisie, l'adresse devient `#/recherche/<texte>` via `history.replaceState` (sans `route:change`), ce qui permet le retour arrière et le partage du lien.
@@ -201,7 +201,7 @@ App.data.ajouterTermes([ { ar: "وُضُوء", translit: "woudoû'", def: "Ablut
 **Glossaire réparti sur plusieurs fichiers (v1.15, décision de l'utilisateur du 2026-11-07).** Le glossaire peut être continué dans des fichiers de suite `data/glossaire-p2.js`, `-p3.js`…, chacun listé dans le manifeste après `data/glossaire.js`. Chaque fichier appelle `App.data.ajouterTermes([...])` ; le socle accepte plusieurs appels, dans l'ordre du manifeste. Un terme déjà défini (même écriture arabe exacte) est signalé et ignoré : seule la première définition est conservée. Aucun fichier de code ne change (B0 v1.3, B4 v1.0 lisent `App.data.termes()` sans savoir de quel fichier vient un terme).
 
 ### Contrôle au chargement
-Le socle vérifie chaque fiche (champs, valeurs admises, quiz, références, vocalisation présente, cohérence id / plan) et affiche les anomalies dans « État technique » sur la page d'accueil. Une fiche avec erreur reste chargée, pour ne rien masquer ; ses anomalies sont consultables par `App.data.anomalies({ id })`.
+Le socle vérifie chaque fiche (champs, valeurs admises, quiz, références, vocalisation présente, cohérence id / plan) et affiche les anomalies dans « État technique » sur la page d'accueil. Depuis B0 v1.4, la console ne reçoit que les erreurs, une par une, et une ligne de résumé pour les avertissements ; avec `?debug` dans l'adresse, chaque avertissement y est écrit comme avant. Le fichier d'origine de chaque anomalie (`source`) est celui du script qui s'exécute (`document.currentScript`, attribut `data-source`). Une fiche avec erreur reste chargée, pour ne rien masquer ; ses anomalies sont consultables par `App.data.anomalies({ id })`.
 
 ## 6. Variables CSS partagées (`css/socle.css`)
 
