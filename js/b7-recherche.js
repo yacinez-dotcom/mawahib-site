@@ -1,4 +1,4 @@
-/* Bloc B7 — Recherche — v1.0 — dépendances : B0 Socle v1.0, B1 Routeur v1.0 (route « recherche ») — événements émis : vue:activer (vue « recherche ») — événements écoutés : route:change */
+/* Bloc B7 — Recherche — v1.1 — dépendances : B0 Socle v1.0, B1 Routeur v1.0 (route « recherche ») — événements émis : vue:activer (vue « recherche ») — événements écoutés : app:pret, route:change */
 
 /*
  * Recherche plein texte dans les fiches publiées et le glossaire.
@@ -10,6 +10,10 @@
  * Vue « recherche » (#/recherche, #/recherche/<texte>) : champ de saisie, résultats au fil de la frappe,
  * extrait surligné. L'adresse suit la saisie (history.replaceState, sans déclencher de navigation).
  * Lien « Rechercher » dans la zone d'outils ; raccourci clavier « / ».
+ * v1.1 : l'index n'est plus construit pendant init() (≈ 0,5 s avant l'affichage du site) mais en arrière-plan,
+ *        par petites tranches, après app:pret ; une recherche lancée avant la fin l'achève aussitôt ;
+ *        motif de l'arabe (RE_ARABE) écrit en séquences \u… (le caractère U+FEFF écrit tel quel empêchait
+ *        l'envoi du fichier par l'interface web de GitHub).
  */
 
 (function () {
@@ -17,7 +21,7 @@
 
   var MAX_RESULTATS = 50;
   var RAYON_EXTRAIT = 70;
-  var RE_ARABE = /[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]+(?:[  ]+[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]+)*/g;
+  var RE_ARABE = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+(?:[ \u00A0]+[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+)*/g;  /* caractères écrits en \u… : fichier sans caractère invisible (v1.1) */
 
   /* Champs indexés, avec leur poids et leur libellé dans les résultats */
   var CHAMPS = [
@@ -39,6 +43,9 @@
   ];
 
   var index = [];          // { type, id, titre, lien, chemin, ordre, champs: [{label, poids, brut, norm}] }
+  var taches = null;       // éléments restant à indexer (fonctions), dans l'ordre de l'index
+  var posTache = 0;
+  var indexPret = false;
   var vueEl, champEl, resultatsEl, resumeEl, lienEl;
   var minuterie = null;
   var routeActive = false;
@@ -139,31 +146,58 @@
     ].join(' › ');
   }
 
-  function construireIndex() {
-    index = [];
-    App.data.fiches().forEach(function (f, ordre) {
-      var champs = [];
-      if (f.type === 'synthese') {
-        var t = texte(f.titre) || f.id;
-        champs.push({ label: 'Titre', poids: 6, brut: t, norm: normaliser(t) });
-      } else {
-        CHAMPS.forEach(function (c) {
-          var brut = valeurChamp(f, c.cle);
-          if (brut) champs.push({ label: c.label, poids: c.poids, brut: brut, norm: normaliser(brut) });
-        });
-      }
-      index.push({
-        type: f.type === 'synthese' ? 'synthese' : 'fiche',
-        id: f.id,
-        titre: f.type === 'synthese' ? 'Synthèse : ' + (texte(f.titre) || f.id) : (texte(f.titre) || f.id),
-        titreAr: f.type === 'synthese' ? null : texte(f.titre_ar),
-        lien: lienLecon(f.id),
-        chemin: chemin(f),
-        ordre: ordre,
-        champs: champs
+  function indexerFiche(f, ordre) {
+    var champs = [];
+    if (f.type === 'synthese') {
+      var t = texte(f.titre) || f.id;
+      champs.push({ label: 'Titre', poids: 6, brut: t, norm: normaliser(t) });
+    } else {
+      CHAMPS.forEach(function (c) {
+        var brut = valeurChamp(f, c.cle);
+        if (brut) champs.push({ label: c.label, poids: c.poids, brut: brut, norm: normaliser(brut) });
       });
+    }
+    index.push({
+      type: f.type === 'synthese' ? 'synthese' : 'fiche',
+      id: f.id,
+      titre: f.type === 'synthese' ? 'Synthèse : ' + (texte(f.titre) || f.id) : (texte(f.titre) || f.id),
+      titreAr: f.type === 'synthese' ? null : texte(f.titre_ar),
+      lien: lienLecon(f.id),
+      chemin: chemin(f),
+      ordre: ordre,
+      champs: champs
     });
+  }
 
+  function indexerTerme(t, i) {
+    var champs = [
+      { label: 'Terme', poids: 6, brut: t.ar, norm: normaliser(t.ar) },
+      texte(t.translit) ? { label: 'Transcription', poids: 6, brut: t.translit, norm: normaliser(t.translit) } : null,
+      texte(t.def) ? { label: 'Définition', poids: 2, brut: t.def, norm: normaliser(t.def) } : null
+    ].filter(Boolean);
+    index.push({
+      type: 'terme',
+      id: t.ar,
+      titre: t.ar,
+      translit: texte(t.translit),
+      def: texte(t.def),
+      lien: '#/glossaire/' + encodeURIComponent(t.ar),
+      chemin: 'Glossaire',
+      ordre: 100000 + i,
+      champs: champs
+    });
+  }
+
+  /* Liste des éléments à indexer : les fiches dans l'ordre du cours, puis les termes (glossaire, puis termes des
+     fiches absents du glossaire). Même contenu et même ordre que l'index construit d'un coup en v1.0. */
+  function preparerTaches() {
+    if (taches) return;
+    index = [];
+    posTache = 0;
+    taches = [];
+    App.data.fiches().forEach(function (f, ordre) {
+      taches.push(function () { indexerFiche(f, ordre); });
+    });
     var vus = new Set();
     var termes = App.data.termes().slice();
     App.data.fiches({ type: 'masala' }).forEach(function (f) {
@@ -172,22 +206,42 @@
     termes.forEach(function (t, i) {
       if (!t || !texte(t.ar) || vus.has(t.ar)) return;
       vus.add(t.ar);
-      var champs = [
-        { label: 'Terme', poids: 6, brut: t.ar, norm: normaliser(t.ar) },
-        texte(t.translit) ? { label: 'Transcription', poids: 6, brut: t.translit, norm: normaliser(t.translit) } : null,
-        texte(t.def) ? { label: 'Définition', poids: 2, brut: t.def, norm: normaliser(t.def) } : null
-      ].filter(Boolean);
-      index.push({
-        type: 'terme',
-        id: t.ar,
-        titre: t.ar,
-        translit: texte(t.translit),
-        def: texte(t.def),
-        lien: '#/glossaire/' + encodeURIComponent(t.ar),
-        chemin: 'Glossaire',
-        ordre: 100000 + i,
-        champs: champs
+      taches.push(function () { indexerTerme(t, i); });
+    });
+  }
+
+  /* Indexe au moins un élément, puis continue tant que encore() le permet */
+  function avancer(encore) {
+    if (indexPret) return;
+    preparerTaches();
+    do {
+      if (posTache < taches.length) taches[posTache++]();
+    } while (posTache < taches.length && encore());
+    if (posTache >= taches.length) {
+      indexPret = true;
+      taches = [];
+    }
+  }
+
+  /* Termine l'index tout de suite (recherche demandée avant la fin de l'indexation en arrière-plan) */
+  function assurerIndex() {
+    avancer(function () { return true; });
+  }
+
+  /* Indexation en arrière-plan, par tranches, quand le navigateur est inactif */
+  function indexerEnFond() {
+    if (indexPret) return;
+    var planifier = window.requestIdleCallback
+      ? function (cb) { window.requestIdleCallback(cb, { timeout: 1000 }); }
+      : function (cb) { setTimeout(function () { cb(null); }, 30); };
+    planifier(function (delai) {
+      var n = 0;
+      avancer(function () {
+        n++;
+        if (delai && !delai.didTimeout && typeof delai.timeRemaining === 'function') return delai.timeRemaining() > 3;
+        return n < 15;
       });
+      if (!indexPret) indexerEnFond();
     });
   }
 
@@ -196,6 +250,7 @@
      ---------------------------------------------------------------------- */
 
   function rechercher(q) {
+    assurerIndex();
     var mots = motsRequete(q);
     if (!mots.length || mots.join('').length < 2) return { mots: mots, resultats: [] };
 
@@ -304,6 +359,7 @@
   var ETIQUETTES = { fiche: 'Fiche', synthese: 'Synthèse', terme: 'Glossaire' };
 
   function afficherResultats(q) {
+    assurerIndex();
     var r = rechercher(q);
     resultatsEl.textContent = '';
 
@@ -420,7 +476,8 @@
 
   App.blocks.Recherche = {
     init: function () {
-      construireIndex();
+      /* Index construit après l'affichage du site (v1.1) */
+      App.bus.on('app:pret', indexerEnFond);
 
       vueEl = App.vue('b7', 'recherche');
       vueEl.classList.add('b7-vue');
