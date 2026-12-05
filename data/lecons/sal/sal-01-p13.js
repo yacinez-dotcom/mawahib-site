@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 13 — v13.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 13 — v13.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-05 (se tourner vers la qibla), à partir de sal-01-05-09 (unité 115) — t. 1, p. 510 et suivantes.
@@ -7,6 +7,11 @@
            d'après al-Dardīr (segments absents du « ص ») ; matn de 09, 10 et 11 corrigés (n° 939, 940, 941) ; témoins :
            al-Kharashī et al-ʿAdawī (91/259–261), al-Mawwāq (21611/413–417), al-Zurqānī et al-Bunānī (14297/332–337),
            le Mukhtaṣar seul (11355/34), Ibn Ghāzī (14605/66) ; anomalies n° 939 à 948.
+   v13.1 : unité 116 — sal-01-05-14b, -15, -15b, -16, -17, -17b et synthèse sal-01-05-syn (Mawāhib, t. 1, p. 514 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 229–231) (2026-12-05) ; **faṣl sal-01-05 terminé** ; 14b, 15b, 17b d'après al-Dardīr
+           (segments absents du « ص », n° 922) ; audit des n° 939 à 948 et audit de fin de faṣl ; témoins : al-Kharashī et al-ʿAdawī
+           (91/261–263), al-Mawwāq (21611/417–419), az-Zurqānī et al-Bunānī (14297/340–342), le Mukhtaṣar seul (11355/34),
+           Ibn Ghāzī (14605/67) ; anomalies n° 949 à 952.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -440,6 +445,355 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 229 (Shamela 21604, page 228)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-115 */
+  {
+    id: "sal-01-05-14b",
+    kitab: "sal", bab: "01", fasl: "05", ordre: 14,
+    titre: "Comme sur une monture, sauf dans la mêlée ou par peur d'une bête",
+    titre_ar: "كَالرَّاكِبِ إلَّا لِالْتِحَامٍ أَوْ خَوْفٍ مِنْ كَسَبُعٍ",
+    objectif: "Savoir que la prière obligatoire faite sur une monture est nulle, et dans quels cas elle y est permise.",
+    matn: "كَالرَّاكِبِ إلَّا لِالْتِحَامٍ أَوْ خَوْفٍ مِنْ كَسَبُعٍ",
+    regle_pratique: "Celui qui est en bonne santé et en sécurité ne prie pas l'obligatoire sur sa monture : elle serait nulle et à refaire toujours ; mais le combattant au cœur de la mêlée, ou celui qui craint une bête féroce ou un voleur s'il descend, la prie sur sa monture par gestes, face à la qibla s'il le peut.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Hors de ces excuses, l'obligatoire priée sur la monture est refaite toujours (al-Kharashī : « يُعِيدُ أَبَدًا حَيْثُ كَانَ صَحِيحًا آمِنًا »)."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī et al-Mawwāq. Al-Ḥaṭṭāb y renvoie au segment 17 : « يَعْنِي أَنَّ صَلَاةَ الرَّاكِبِ بَاطِلَةٌ إلَّا أَنْ يَكُونَ الرُّكُوبُ لِمَا تَقَدَّمَ أَوْ لِمَرَضٍ ».\n\nPourquoi nulle : al-Dardīr, « كَبُطْلَانِ صَلَاةِ فَرْضٍ لِرَاكِبٍ لِتَرْكِهِ كَثِيرًا مِنْ فَرَائِضِهَا لِغَيْرِ عُذْرٍ ». Al-Dasūqī précise : la nullité vaut pour celui qui prie sur la monture par gestes, ou assis ; « وَأَمَّا لَوْ صَلَّى عَلَى الدَّابَّةِ قَائِمًا بِرُكُوعٍ وَسُجُودٍ مُسْتَقْبِلًا لِلْقِبْلَةِ كَانَتْ صَحِيحَةً عَلَى الْمُعْتَمَدِ كَمَا قَالَهُ سَنَدٌ خِلَافًا لِسَحْنُونٍ ».\n\nPremière excuse : le اِلْتِحَام (iltiḥâm), la mêlée du combat, « فِي قِتَالِ عَدُوٍّ كَافِرٍ أَوْ غَيْرِهِ مِنْ كُلِّ قِتَالٍ جَائِزٍ » (al-Dardīr) ; al-Dasūqī donne pour exemple le combat « لِأَجْلِ الدَّفْعِ عَنْ نَفْسٍ أَوْ مَالٍ أَوْ حَرِيمٍ ». Ibn Yūnus, par al-Mawwāq : « يُؤَخِّرُونَ لِآخِرِ الْوَقْتِ، ثُمَّ يُصَلُّونَ حِينَئِذٍ عَلَى خُيُولِهِمْ يُومِئُونَ مُقْبِلِينَ وَمُدْبِرِينَ ».\n\nSeconde excuse : la peur d'une bête féroce ou d'un voleur en descendant. La Mudawwana, par al-Mawwāq : « مَنْ خَافَ إنْ نَزَلَ مِنْ سِبَاعٍ، أَوْ غَيْرِهَا صَلَّى عَلَى دَابَّتِهِ إيمَاءً أَيْنَمَا تَوَجَّهَتْ بِهِ ». Al-Dasūqī : la particule « كَ » de « كَسَبُعٍ » inclut le voleur (« أَدْخَلَتْ الْكَافُ اللِّصَّ »).\n\nComment : par le إِيمَاء (îmâ'), geste qui remplace l'inclinaison et la prosternation ; « وَيُومِئُ لِلْأَرْضِ لَا لِقَرَبُوسِ الدَّابَّةِ », face à la qibla « إنْ قَدَرَ عَلَى التَّوَجُّهِ » (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "Celui qui craint les bêtes féroces ou autre chose s'il descend prie sur sa monture par gestes, où qu'elle aille.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb et Muḥammad (par al-Mawwāq)", avis: "Dans le combat, on prie ainsi à la fin du temps.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Dasūqī)", avis: "Prier l'obligatoire sur la monture, debout, avec inclinaison et prosternation, face à la qibla, est valide.", statut: "rajih" },
+      { auteur: "Saḥnūn (par al-Dasūqī)", avis: "Cette prière n'est pas valide.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : nullité hors de ces excuses (al-Dardīr) ; validité de la prière complète face à la qibla sur la monture, « عَلَى الْمُعْتَمَدِ كَمَا قَالَهُ سَنَدٌ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī rapporte de ʿAbd al-Ḥaqq trois cas pour celui qui craint une bête : « فَالْأَوَّلُ يُؤَخِّرُ الصَّلَاةَ عَلَى الدَّابَّةِ لِآخِرِ الْوَقْتِ الْمُخْتَارِ وَالثَّانِي يُصَلِّي عَلَيْهَا أَوَّلَهُ وَالثَّالِثُ يُؤَخِّرُ الصَّلَاةَ عَلَيْهَا لِوَسَطِهِ » : celui qui est sûr que la peur cessera avant la fin du temps attend la fin du temps de choix ; celui qui désespère prie au début ; celui qui espère, au milieu.",
+      "Al-Mawwāq, à propos du segment 17 : « وَمَا عَنَى بِالرَّاكِبِ هُنَاكَ إلَّا الصَّحِيحَ » : le cavalier visé ici est le bien-portant."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb (segment 17) : « يَعْنِي أَنَّ صَلَاةَ الرَّاكِبِ بَاطِلَةٌ إلَّا أَنْ يَكُونَ الرُّكُوبُ لِمَا تَقَدَّمَ » ; al-Dardīr : « كَبُطْلَانِ صَلَاةِ فَرْضٍ لِرَاكِبٍ »."
+    ],
+    exemple: "Hamza traverse à cheval une région où rôdent des loups ; l'heure du ʿaṣr arrive et il craint, s'il descend, d'être attaqué. Il prie son ʿaṣr sur sa monture, par gestes, en se tournant vers la qibla s'il le peut. Sans cette crainte, il devrait descendre pour prier.",
+    erreurs_frequentes: [
+      "Croire qu'on peut prier l'obligatoire sur sa monture pour gagner du temps : sans excuse, la prière est nulle.",
+      "Faire le geste de prosternation vers le pommeau de la selle : on le fait vers le sol.",
+      "Croire que la peur d'une bête dispense toujours de se tourner vers la qibla : on s'y tourne si on le peut."
+    ],
+    termes: [
+      { ar: "اِلْتِحَام", translit: "iltiḥâm", def: "Mêlée : moment où les combattants sont aux prises." },
+      { ar: "إِيمَاء", translit: "îmâ'", def: "Geste qui remplace l'inclinaison et la prosternation, pour qui ne peut les faire." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Hamza, à cheval, craint d'être attaqué par des loups s'il descend. Comment prie-t-il son ʿaṣr ?", choix: ["Sur sa monture, par gestes, face à la qibla s'il le peut", "Il descend malgré tout", "Il ne prie pas", "Sur sa monture, vers où il veut, même s'il peut se tourner"], bonne: 0, explication: "Mudawwana (al-Mawwāq) : « صَلَّى عَلَى دَابَّتِهِ إيمَاءً » ; al-Dasūqī : « لِلْقِبْلَةِ … إنْ قَدَرَ عَلَى التَّوَجُّهِ »." },
+      { q: "Pourquoi l'obligatoire priée sans excuse sur une monture est-elle nulle, selon al-Dardīr ?", choix: ["Parce que la monture est impure", "Parce qu'on ne voit pas la qibla", "Parce qu'on y délaisse beaucoup de ses piliers", "Parce que c'est réservé aux voyageurs"], bonne: 2, explication: "« لِتَرْكِهِ كَثِيرًا مِنْ فَرَائِضِهَا لِغَيْرِ عُذْرٍ »." },
+      { q: "Vers où le cavalier excusé fait-il le geste de prosternation ?", choix: ["Vers le pommeau de la selle", "Vers le sol", "Vers le ciel", "Vers le cou de la bête"], bonne: 1, explication: "Al-Dasūqī : « وَيُومِئُ لِلْأَرْضِ لَا لِقَرَبُوسِ الدَّابَّةِ »." },
+      { q: "Un homme prie l'obligatoire sur sa monture arrêtée, debout, avec inclinaison et prosternation, face à la qibla. Selon l'avis retenu ?", choix: ["Sa prière est nulle", "Il refait dans le temps", "C'est réprouvé", "Sa prière est valide"], bonne: 3, explication: "Al-Dasūqī : « كَانَتْ صَحِيحَةً عَلَى الْمُعْتَمَدِ كَمَا قَالَهُ سَنَدٌ خِلَافًا لِسَحْنُونٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "514 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (n° 922) : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/228–229), al-Kharashī (91/261) et al-Mawwāq (21611/417) ; matn d'après le Mukhtaṣar seul (11355/34) et Ibn Ghāzī (14605/67).",
+      "Hukm : les pages croisées disent la prière nulle sans la qualifier ; « haram » suit la règle donnée par al-Kharashī pour le toit de la Kaʿba (« وَمِنْ لَازِمِ الْبُطْلَانِ عَلَى ظَهْرِهَا الْمَنْعُ »).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 229–230 (Shamela 21604, pages 228–229)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-05-15",
+    kitab: "sal", bab: "01", fasl: "05", ordre: 15,
+    titre: "Même vers une autre direction que la qibla, s'il ne peut s'y tourner",
+    titre_ar: "وَإِنْ لِغَيْرِهَا",
+    objectif: "Savoir que le combattant et celui qui craint une bête prient même hors de la qibla quand ils ne peuvent s'y tourner, et pas autrement.",
+    matn: "وَإِنْ لِغَيْرِهَا",
+    regle_pratique: "Le combattant dans la mêlée et celui qui craint une bête ou un voleur prient sur leur monture même vers une autre direction que la qibla, s'ils ne peuvent pas s'y tourner ; s'ils le peuvent, ils doivent s'y tourner.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "S'il pouvait se tourner vers la qibla, il le doit : « وَإِلَّا تَعَيَّنَ التَّوَجُّهُ إلَيْهَا » (al-Dardīr)."
+    },
+    explication: "Al-Dardīr : « حَيْثُ لَمْ يُمْكِنْ التَّوَجُّهُ إلَيْهَا وَإِلَّا تَعَيَّنَ التَّوَجُّهُ إلَيْهَا ». Al-Kharashī : ils prient par gestes face à la qibla s'ils le peuvent, « أَوْ إنْ تَعَذَّرَ التَّوَجُّهُ إلَيْهَا صَلَّيَا لِغَيْرِهَا ».\n\nLa Mudawwana, par al-Mawwāq : « إذَا اشْتَدَّ الْخَوْفُ صَلَّوْا عَلَى قَدْرِ طَاقَتِهِمْ يَرْكَعُونَ إيمَاءً مُسْتَقْبِلِينَ الْقِبْلَةَ، أَوْ غَيْرَهَا وَيَقْرَءُونَ ». Al-Lakhmī, par al-Mawwāq, compte parmi ceux qui sont dispensés de la qibla celui qui se bat à l'épée contre l'ennemi et celui qui craint voleurs et bêtes, « إذَا كَانَ يَخْشَى مَتَى وَقَفَ أَدْرَكَهُ الْعَدُوُّ، أَوْ اللُّصُوصُ، أَوْ السِّبَاعُ ».\n\nLa prière de la peur faite par groupes, la صَلَاةُ الْقِسْمَةِ (salâtou l-qisma), n'est pas concernée : al-Dardīr, « وَاحْتَرَزَ بِالِالْتِحَامِ مِنْ صَلَاةِ الْقِسْمَةِ فَإِنَّهَا لَا تَصِحُّ عَلَى ظَهْرِ الدَّابَّةِ لِإِمْكَانِ النُّزُولِ عَنْهَا ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "Quand la peur s'aggrave, ils prient selon leurs moyens, par gestes, face à la qibla ou non.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "La qibla tombe pour l'attaché, le lié, l'enseveli, le combattant à l'épée et celui qui craint voleurs et bêtes, s'il craint d'être rattrapé en s'arrêtant.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « حَيْثُ لَمْ يُمْكِنْ التَّوَجُّهُ إلَيْهَا وَإِلَّا تَعَيَّنَ التَّوَجُّهُ إلَيْهَا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : ce mot fait double emploi avec « وَعَدَمُ تَوَجُّهٍ », dit plus loin par Khalīl dans la prière de la peur : « يُمْكِنُ أَنْ يُقَالَ يُسْتَغْنَى عَنْ هَذَا بِقَوْلِهِ فِي صَلَاةِ الْخَوْفِ وَعَدَمُ تَوَجُّهٍ أَوْ بِهَذَا عَنْ ذَلِكَ ».",
+      "Al-Kharashī : « وَاحْتَرَزَ بِقَوْلِهِ إلَّا لِالْتِحَامٍ مِنْ صَلَاةِ الْقِسْمَةِ فَإِنَّ الِاسْتِقْبَالَ فِيهَا شَرْطٌ »."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī et la Mudawwana (al-Mawwāq) s'accordent : une autre direction seulement si l'on ne peut se tourner vers la qibla."
+    ],
+    exemple: "Poursuivi par une bande de voleurs, Ismaël ne peut ni s'arrêter ni faire demi-tour. Il prie son maghrib sur sa monture, par gestes, dans le sens où il fuit. S'il avait pu se tourner vers la qibla sans danger, il l'aurait dû.",
+    erreurs_frequentes: [
+      "Croire que la peur dispense de la qibla dans tous les cas : seulement si l'on ne peut s'y tourner.",
+      "Appliquer cette tolérance à la prière de la peur faite par groupes : là, la qibla reste une condition."
+    ],
+    termes: [
+      { ar: "صَلَاةُ الْقِسْمَةِ", translit: "salâtou l-qisma", def: "Prière de la peur faite par groupes successifs, derrière un imam, quand on n'est pas encore dans la mêlée." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Ismaël, poursuivi par des voleurs, ne peut ni s'arrêter ni se tourner. Vers où prie-t-il ?", choix: ["Il doit s'arrêter pour se tourner vers la qibla", "Il ne prie pas", "Vers la direction où il peut, même hors de la qibla", "Il prie quatre fois"], bonne: 2, explication: "« وَإِنْ لِغَيْرِهَا » ; al-Dardīr : « حَيْثُ لَمْ يُمْكِنْ التَّوَجُّهُ إلَيْهَا »." },
+      { q: "Le même homme peut se tourner vers la qibla sans danger. Que doit-il faire ?", choix: ["Se tourner vers la qibla", "Prier vers la route", "Choisir librement", "Ne pas prier"], bonne: 0, explication: "« وَإِلَّا تَعَيَّنَ التَّوَجُّهُ إلَيْهَا »." },
+      { q: "La prière de la peur faite par groupes (ṣalāt al-qisma) peut-elle se faire sur la monture ?", choix: ["Oui, toujours", "Oui, vers n'importe quelle direction", "Seulement de nuit", "Non : on peut descendre, et la qibla y reste une condition"], bonne: 3, explication: "Al-Dardīr : « فَإِنَّهَا لَا تَصِحُّ عَلَى ظَهْرِ الدَّابَّةِ لِإِمْكَانِ النُّزُولِ عَنْهَا »." },
+      { q: "Selon al-Ḥaṭṭāb, que peut-on dire de ce segment ?", choix: ["Il contredit la Mudawwana", "Il fait double emploi avec un passage de la prière de la peur", "Il ne vaut que pour la surérogatoire", "Il est absent du Mukhtaṣar"], bonne: 1, explication: "« يُمْكِنُ أَنْ يُقَالَ يُسْتَغْنَى عَنْ هَذَا بِقَوْلِهِ فِي صَلَاةِ الْخَوْفِ وَعَدَمُ تَوَجُّهٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "514" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 230 (Shamela 21604, page 229)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-05-15b",
+    kitab: "sal", bab: "01", fasl: "05", ordre: 15,
+    titre: "Revenu en sécurité, celui qui avait peur refait dans le temps",
+    titre_ar: "وَإِنْ أَمِنَ أَعَادَ الْخَائِفُ بِوَقْتٍ",
+    objectif: "Savoir quand celui qui a prié sur sa monture par peur d'une bête refait sa prière, et pourquoi le combattant ne la refait pas.",
+    matn: "وَإِنْ أَمِنَ أَعَادَ الْخَائِفُ بِوَقْتٍ",
+    regle_pratique: "Celui qui a prié sur sa monture par peur d'une bête ou d'un voleur, puis s'aperçoit qu'il n'y avait pas de danger, refait sa prière par recommandation tant que dure le temps ; s'il y avait bien un danger, ou s'il ne sait pas, il ne refait pas ; le combattant ne refait jamais.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Pas de péché : la reprise est recommandée (« فَأَحَبُّ إلَيَّ أَنْ يُعِيدَ », Mudawwana ; « يُنْدَبُ لَهُ الْإِعَادَةُ », al-Kharashī)."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī et al-Mawwāq.\n\nLa Mudawwana, par al-Mawwāq : « فَإِنْ أَمِنَ فِي الْوَقْتِ فَأَحَبُّ إلَيَّ أَنْ » … « يُعِيدَ بِخِلَافِ الْعَدُوِّ ». Al-Dardīr : « أَيْ وَإِنْ حَصَلَ أَمَانٌ بَعْدَ الْفَرَاغِ مِنْهَا », il refait « لِلِاصْفِرَارِ فِي الظُّهْرَيْنِ إنْ تَبَيَّنَ عَدَمُ مَا خَافَهُ فَإِنْ تَبَيَّنَ مَا خَافَهُ أَوْ لَمْ يَتَبَيَّنْ شَيْءٌ فَلَا إعَادَةَ » ; al-Dasūqī complète : l'aube pour le maghrib et le ʿishāʾ, le lever du soleil pour le ṣubḥ.\n\nLe combattant ne refait pas : « وَأَمَّا الْمُلْتَحِمُ فَلَا إعَادَةَ عَلَيْهِ » (al-Dardīr), même si le danger s'avère imaginaire. Al-Dasūqī en donne la raison : « قُوَّةُ الْمُلْتَحِمِ بِوُرُودِ النَّصِّ فِيهِ وَالْخَوْفُ مِنْ لِصٍّ أَوْ سَبُعٍ مَقِيسٌ عَلَيْهِ ». Al-Kharashī cite pour le combattant le verset « فَإِنْ خِفْتُمْ فَرِجَالا أَوْ رُكْبَانًا » et ajoute : « وَحُرْمَةُ النَّفْسِ أَعْلَى مِنْ حُرْمَةِ الْمَالِ فَأَمْرُ الْعَدُوِّ أَشَدُّ ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "S'il retrouve la sécurité dans le temps, il est préférable qu'il refasse, à la différence de celui qui craignait l'ennemi.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Le temps de la reprise est celui de la prière obligatoire.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Ḥaqq (Tahdhīb, par al-Kharashī)", avis: "Le temps de la reprise va jusqu'au coucher du soleil.", statut: "non_precise" },
+      { auteur: "Al-Kharashī ; az-Zurqānī", avis: "Il refait tant que dure le temps de choix.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : reprise seulement si le danger s'avère absent, jusqu'au jaunissement pour le ẓuhr et le ʿaṣr (al-Dardīr), l'aube et le lever du soleil pour les autres (al-Dasūqī) ; al-ʿAdawī le confirme contre al-Kharashī : « بَلْ مَحَلُّ الْإِعَادَةِ إذَا تَبَيَّنَ عَدَمُ مَا خَافَهُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī : pour le combattant, « لَمَّا وَرَدَ النَّصُّ الصَّرِيحُ بِالْأَمْرِ بِالصَّلَاةِ عَلَى تِلْكَ الْحَالَةِ وَلَمْ يَذْكُرْ مَعَهُ إعَادَةً دَلَّ عَلَى أَنَّهُ لَا إعَادَةَ » ; pour celui qui craint une bête, on refait par précaution."
+    ],
+    divergences: [
+      "Point à comparer — qui refait. Al-Kharashī : « إذَا حَصَلَ لَهُ الْأَمْنُ بَعْدَ أَنْ صَلَّى فَإِنَّهُ يُنْدَبُ لَهُ الْإِعَادَةُ ». Al-ʿAdawī : « ظَاهِرُهُ سَوَاءٌ تَبَيَّنَ عَدَمُ مَا خَافَهُ أَوْ لَا وَلَيْسَ كَذَلِكَ » ; al-Dardīr : seulement « إنْ تَبَيَّنَ عَدَمُ مَا خَافَهُ ».",
+      "Divergence — le temps de la reprise. Al-Kharashī : « مَا دَامَ الْوَقْتُ الْمُخْتَارُ » ; az-Zurqānī : « بوقت مختار ». Al-Dardīr : « لِلِاصْفِرَارِ فِي الظُّهْرَيْنِ » ; al-ʿAdawī : « وَقَدْ تَقَدَّمَ أَنَّ ظَاهِرَ اللَّفْظِ لَيْسَ بِمُرَادٍ ». ʿAbd al-Ḥaqq (al-Kharashī) : « وَقْتُهُ لِلْغُرُوبِ »."
+    ],
+    exemple: "Hamza a prié son ʿaṣr sur sa monture par peur des loups. Arrivé au village avant que le soleil ne jaunisse, il apprend qu'il n'y avait aucun loup dans la région : il lui est recommandé de refaire son ʿaṣr. Si des loups avaient bien été là, ou s'il n'en savait rien, il n'aurait rien à refaire.",
+    erreurs_frequentes: [
+      "Croire qu'il faut refaire dès que la peur cesse : seulement si le danger s'avère absent.",
+      "Croire que le combattant refait aussi : il ne refait jamais.",
+      "Croire que la reprise est obligatoire : elle est recommandée."
+    ],
+    termes: [
+      { ar: "مُلْتَحِم", translit: "moultaḥim", def: "Combattant pris dans la mêlée." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Hamza a prié sur sa monture par peur des loups ; avant le jaunissement, il apprend qu'il n'y en avait pas. Que fait-il ?", choix: ["Il lui est recommandé de refaire son ʿaṣr", "Il doit le refaire toujours", "Rien", "Il fait une prosternation d'oubli"], bonne: 0, explication: "Al-Dardīr : « إنْ تَبَيَّنَ عَدَمُ مَا خَافَهُ » ; Mudawwana : « فَأَحَبُّ إلَيَّ أَنْ يُعِيدَ »." },
+      { q: "Il apprend au contraire que les loups étaient bien là. Que fait-il ?", choix: ["Il refait dans le temps", "Il refait toujours", "Il refait le lendemain", "Rien"], bonne: 3, explication: "« فَإِنْ تَبَيَّنَ مَا خَافَهُ أَوْ لَمْ يَتَبَيَّنْ شَيْءٌ فَلَا إعَادَةَ »." },
+      { q: "Pourquoi le combattant dans la mêlée ne refait-il pas, selon al-Dasūqī ?", choix: ["Parce que sa prière était complète", "Parce qu'un texte révélé porte sur lui, alors que la peur des bêtes lui est assimilée par analogie", "Parce qu'il était face à la qibla", "Parce que la guerre efface les dettes"], bonne: 1, explication: "« قُوَّةُ الْمُلْتَحِمِ بِوُرُودِ النَّصِّ فِيهِ وَالْخَوْفُ مِنْ لِصٍّ أَوْ سَبُعٍ مَقِيسٌ عَلَيْهِ »." },
+      { q: "Selon al-Dardīr, jusqu'à quand refait-on le ẓuhr dans ce cas ?", choix: ["Jusqu'au coucher du soleil", "Jusqu'au début du ʿaṣr", "Jusqu'au jaunissement du soleil", "Toute la nuit"], bonne: 2, explication: "« لِلِاصْفِرَارِ فِي الظُّهْرَيْنِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "514 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (n° 922) : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/229), al-Kharashī et al-ʿAdawī (91/261–262), al-Mawwāq (21611/417–418) et az-Zurqānī (14297/340) ; matn d'après le Mukhtaṣar seul (11355/34) et Ibn Ghāzī (14605/67).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 230 (Shamela 21604, page 229)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-05-16",
+    kitab: "sal", bab: "01", fasl: "05", ordre: 16,
+    titre: "… sauf dans la boue liquide où l'on ne peut descendre",
+    titre_ar: "وَإِلَّا لِخَضْخَاضٍ لَا يُطِيقُ النُّزُولَ بِهِ",
+    objectif: "Savoir comment prie celui que l'heure surprend dans la boue ou l'eau, monté ou à pied.",
+    matn: "وَإِلَّا لِخَضْخَاضٍ لَا يُطِيقُ النُّزُولَ بِهِ",
+    regle_pratique: "Celui que la fin du temps surprend dans une boue liquide (ou de l'eau) où il ne peut descendre de sa monture prie l'obligatoire sur elle, par gestes, face à la qibla ; s'il peut descendre, il prie debout dans la boue en faisant le geste de prosternation plus bas que celui de l'inclinaison.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "S'il pouvait descendre, la prière sur la monture ne vaut pas : « فَإِنْ أَطَاقَ النُّزُولَ بِهِ لَزِمَهُ أَنْ يُؤَدِّيَهَا عَلَى الْأَرْضِ » (al-Dardīr)."
+    },
+    explication: "Le خَضْخَاض (khaḍkhâḍ) est, selon al-Dasūqī, « الطِّينُ الْمُخْتَلِطُ بِمَاءٍ وَمِثْلُ الْخِضْخَاضِ الْمَاءُ وَحْدَهُ ». Peu importe qu'il soit en voyage ou non : Zarrūq, cité par al-Ḥaṭṭāb, « الْمُسَافِرُ لَيْسَ بِشَرْطٍ وَإِنَّمَا خُرِّجَ لِلْغَالِبِ وَالْحُكْمُ فِيهِ وَفِي الْحَاضِرِ سَوَاءٌ ».\n\nLa Risāla, par al-Mawwāq : « وَالْمُسَافِرُ يَأْخُذُهُ الْوَقْتُ فِي طِينٍ خَضْخَاضٍ لَا يَجِدُ أَيْنَ يُصَلِّي فَلْيَنْزِلْ عَنْ دَابَّتِهِ وَيُصَلِّ فِيهِ قَائِمًا يُومِئُ بِالسُّجُودِ أَخْفَضَ مِنْ الرُّكُوعِ، فَإِنْ لَمْ يَقْدِرْ أَنْ يَنْزِلَ فِيهِ صَلَّى عَلَى دَابَّتِهِ إلَى الْقِبْلَةِ ». Al-Dardīr : il prie ainsi s'il « وَخَشِيَ خُرُوجَ الْوَقْتِ » ; Zarrūq : celui que l'heure surprend est « الَّذِي لَا يُمْكِنُهُ تَأْخِيرُهُ بِحَيْثُ يَضِيقُ جِدًّا ». Par son geste, « فَيَنْوِي بِإِيمَائِهِ مَوَاضِعَهُ مِنْ الرُّكُوعِ وَالسُّجُودِ وَالْجُلُوسِ لِلتَّشَهُّدِ » (Zarrūq).\n\nPourquoi il ne peut descendre. Al-Dasūqī : « أَيْ لِخَوْفِ غَرَقِهِ كَمَا قَالَ النَّاصِرُ أَوْ لِخَوْفِ غَرَقِهِ أَوْ تَلَوُّثِ ثِيَابِهِ كَمَا قَالَ تت ». Al-Ḥaṭṭāb cite Ibn Nājī : la règle vaut « وَإِنْ كَانَ إنَّمَا يَخْشَى عَلَى ثِيَابِهِ فَقَطْ وَهُوَ قَوْلُ مَالِكٍ وَهُوَ الْمَشْهُورُ », contre Ibn ʿAbd al-Ḥakam, d'après Ashhab et Ibn Nāfiʿ : « يَسْجُدُ وَإِنْ تَلَطَّخَتْ ثِيَابُهُ ». Al-Dardīr en tire : « وَخَشْيَةُ تَلَطُّخِ الثِّيَابِ تُوجِبُ صِحَّةَ الصَّلَاةِ عَلَى الدَّابَّةِ إيمَاءً ».",
+    aqwal: [
+      { auteur: "Mālik (par Ibn Nājī, dans al-Ḥaṭṭāb)", avis: "Même s'il ne craint que pour ses habits, il prie par gestes.", statut: "mashhur" },
+      { auteur: "Ibn ʿAbd al-Ḥakam, d'après Ashhab et Ibn Nāfiʿ (par Ibn Nājī, dans al-Ḥaṭṭāb)", avis: "Il se prosterne même si ses habits sont salis.", statut: "qawl" },
+      { auteur: "An-Nāṣir al-Laqānī (par al-Dasūqī et al-ʿAdawī)", avis: "« Ne pas pouvoir descendre » veut dire craindre de se noyer.", statut: "non_precise" },
+      { auteur: "At-Tatāʾī (« تت », par al-Dasūqī)", avis: "C'est craindre de se noyer ou de salir ses habits.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la crainte de salir ses habits suffit pour prier par gestes sur la monture ; al-Dasūqī : « وَعِنْدَ تت يُبَاحُ لَهُ صَلَاتُهُ بِالْإِيمَاءِ عَلَى الدَّابَّةِ وَهُوَ الْمُعْتَمَدُ » ; à pied, la même crainte permet de prier par gestes au sol, « وَهُوَ الْمُعْتَمَدُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : faut-il que les habits soient de ceux que le lavage abîme ? « الثَّانِي نَقَلَهُ ابْنُ عَرَفَةَ نَصًّا وَالْأَوَّلُ نَقَلَهُ تَخْرِيجًا وَهُوَ يُفِيدُ ضَعْفَهُ », d'après son maître al-ʿAdawī.",
+      "Al-ʿAdawī : celui qui peut s'incliner s'incline et ne fait par geste que la prosternation ; Bahrām le rapporte d'Ibn Ḥabīb : « يَرْكَعُ مِنْ قِيَامٍ وَيُومِئُ لِلسُّجُودِ ».",
+      "Al-ʿAdawī : ce qui précède vaut à la fin du temps ; au début, on suit les règles de l'ablution sèche (celui qui désespère, qui hésite, qui espère), « كَمَا قَالَهُ الشَّيْخُ أَبُو الْحَسَنِ »."
+    ],
+    divergences: [
+      "Divergence — la crainte de salir ses habits permet-elle de prier sur la monture ? Al-Dardīr : oui, « كَمَا نَقَلَهُ الْحَطَّابُ عَنْ ابْنِ نَاجِيٍّ عَنْ مَالِكٍ » ; al-Dasūqī : « وَهُوَ الْمُعْتَمَدُ » (avec at-Tatāʾī, contre an-Nāṣir). Al-Kharashī : non, « وَأَمَّا خَشْيَةُ تَلَوُّثِ الثِّيَابِ فَلَا تُوجِبُ صِحَّةَ الصَّلَاةِ عَلَى الدَّابَّةِ وَإِنَّمَا هِيَ مُبِيحَةٌ لِلصَّلَاةِ إيمَاءً فِي الْأَرْضِ », et il critique al-Ḥaṭṭāb et ash-Shaykh Sālim. Al-ʿAdawī rapporte de ʿAj (sigle non défini dans la liste d'al-Dasūqī) : « فَالصَّوَابُ مَا قَالَهُ الْحَطَّابُ ».",
+      "Point à comparer — ce que dit al-Ḥaṭṭāb. Al-Dardīr et al-Kharashī lui prêtent la prière sur la monture ; al-Bunānī (14297/340) lui rattache la prière par gestes au sol : « فخوف تلوث ثيابه مبيح للإيماء بها على الأرض » … « هذا هو الذي في ح ». Le passage de Mawāhib cite seulement Ibn Nājī sur la Risāla."
+    ],
+    exemple: "Sur une piste inondée, Malik avance à cheval dans une boue épaisse ; l'heure du maghrib est presque passée et il n'y a aucun endroit sec. S'il peut descendre sans danger, il prie debout dans la boue, par gestes. S'il risque de s'enliser ou de gâter ses habits, il prie sur sa monture arrêtée, par gestes, face à la qibla, selon l'avis retenu.",
+    erreurs_frequentes: [
+      "Croire que la règle ne vaut qu'en voyage : elle vaut aussi pour le résident (Zarrūq, al-Dasūqī).",
+      "Prier sur sa monture alors qu'on pourrait descendre sans danger ni dommage : on prie alors au sol.",
+      "Faire le geste de prosternation au même niveau que l'inclinaison : il se fait plus bas."
+    ],
+    termes: [
+      { ar: "خَضْخَاض", translit: "khaḍkhâḍ", def: "Boue mêlée d'eau ; l'eau seule est traitée de même (al-Dasūqī)." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Malik, à cheval, est pris dans une boue profonde où il risque de s'enliser ; le temps va sortir. Comment prie-t-il ?", choix: ["Il attend d'être sorti, même après le temps", "Sur sa monture arrêtée, par gestes, face à la qibla", "Il descend et se prosterne dans la boue", "Il ne prie pas"], bonne: 1, explication: "La Risāla (al-Mawwāq) : « فَإِنْ لَمْ يَقْدِرْ أَنْ يَنْزِلَ فِيهِ صَلَّى عَلَى دَابَّتِهِ إلَى الْقِبْلَةِ »." },
+      { q: "S'il peut descendre sans danger, comment prie-t-il ?", choix: ["Assis sur sa monture", "Il se prosterne dans la boue", "Debout dans la boue, la prosternation par un geste plus bas que l'inclinaison", "Il refait plus tard"], bonne: 2, explication: "Al-Dardīr : « لَزِمَهُ أَنْ يُؤَدِّيَهَا عَلَى الْأَرْضِ إيمَاءً لِلسُّجُودِ أَخْفَضَ مِنْ الرُّكُوعِ »." },
+      { q: "Selon l'avis retenu (al-Dasūqī), la seule crainte de salir ses habits permet-elle de prier par gestes sur la monture ?", choix: ["Oui", "Non, jamais", "Seulement en voyage", "Seulement pour la surérogatoire"], bonne: 0, explication: "« وَعِنْدَ تت يُبَاحُ لَهُ صَلَاتُهُ بِالْإِيمَاءِ عَلَى الدَّابَّةِ وَهُوَ الْمُعْتَمَدُ »." },
+      { q: "La règle de la boue vaut-elle pour celui qui n'est pas en voyage ?", choix: ["Non, seulement pour le voyageur", "Seulement en pays étranger", "Seulement s'il est malade", "Oui : le voyage n'est cité que parce que c'est le cas le plus fréquent"], bonne: 3, explication: "Zarrūq : « الْمُسَافِرُ لَيْسَ بِشَرْطٍ وَإِنَّمَا خُرِّجَ لِلْغَالِبِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "514" },
+    alertes: [
+      "Fin du segment absente du « ص » de Mawāhib (569/513), qui cite « (وَإِلَّا لِخَضْخَاضٍ) » (n° 922) ; « لَا يُطِيقُ النُّزُولَ بِهِ » d'après le Mukhtaṣar seul, Ibn Ghāzī, al-Dardīr, al-Kharashī et al-Mawwāq.",
+      "Vocalisation : « خَضْخَاض » dans le lemme de Mawāhib, d'al-Dardīr, d'al-Kharashī et dans la Risāla (al-Mawwāq) ; « الْخِضْخَاضِ » dans l'explication d'al-Dardīr, chez al-Dasūqī et al-ʿAdawī ; la fiche suit les lemmes (n° 949).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 230 (Shamela 21604, page 229)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-05-17",
+    kitab: "sal", bab: "01", fasl: "05", ordre: 17,
+    titre: "… ou pour une maladie ; il la fait sur la monture comme au sol",
+    titre_ar: "أَوْ لِمَرَضٍ وَيُؤَدِّيهَا عَلَيْهَا كَالْأَرْضِ فَلَهَا",
+    objectif: "Savoir quand le malade peut prier l'obligatoire sur sa monture.",
+    matn: "أَوْ لِمَرَضٍ وَيُؤَدِّيهَا عَلَيْهَا كَالْأَرْضِ فَلَهَا",
+    regle_pratique: "Le malade qui pourrait descendre, mais qui au sol ne prierait de toute façon que par gestes, peut prier l'obligatoire sur sa monture arrêtée, face à la qibla, en faisant le geste de prosternation vers le sol ; s'il peut s'incliner et se prosterner au sol, même assis, il doit descendre.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "S'il pouvait s'incliner et se prosterner au sol, la prière sur la monture ne vaut pas : « فَإِنْ قَدَرَ عَلَى الرُّكُوعِ وَالسُّجُودِ بِالْأَرْضِ وَلَوْ مِنْ جُلُوسٍ فَلَا تَصِحُّ عَلَى الدَّابَّةِ » (al-Dardīr)."
+    },
+    explication: "Al-Ḥaṭṭāb : « يَعْنِي أَنَّ صَلَاةَ الرَّاكِبِ بَاطِلَةٌ إلَّا أَنْ يَكُونَ الرُّكُوبُ لِمَا تَقَدَّمَ أَوْ لِمَرَضٍ », le malade « يُؤَدِّيهَا أَيْ الصَّلَاةَ عَلَيْهَا أَيْ عَلَى الدَّابَّةِ كَالْأَرْضِ », c'est-à-dire « أَنَّهُ لِأَجْلِ الْمَرَضِ لَا يُؤَدِّيهَا عَلَى الْأَرْضِ إلَّا إيمَاءً ». Il cite la Risāla : « فَلْيُصَلِّ عَلَى الدَّابَّةِ بَعْدَ أَنْ تُوقَفَ لَهُ وَيَسْتَقْبِلَ بِهَا الْقِبْلَةَ ».\n\nLe malade visé peut descendre : al-Dardīr, « يُطِيقُ النُّزُولَ مَعَهُ ». Al-ʿAdawī : la comparaison est inversée, « وَالْأَصْلُ وَيُؤَدِّيهَا عَلَى الْأَرْضِ كَعَلَيْهَا ». « فَلَهَا » renvoie à la qibla, pour lui comme pour celui de la boue : « فَيُصَلِّيهَا لِلْقِبْلَةِ بَعْدَ أَنْ تُوقَفَ الدَّابَّةُ لَهُ فِي صُورَتَيْ الْخِضْخَاضِ وَالْمَرَضِ » (al-Dardīr).\n\nLe geste : al-Madkhal, cité par al-Ḥaṭṭāb, « لَكِنْ يُومِئُ إلَى الْأَرْضِ بِالسُّجُودِ لَا إلَى كُورِ الرَّاحِلَةِ فَإِنْ أَوْمَأَ إلَيْهِ فَصَلَاتُهُ بَاطِلَةٌ ».\n\nLe malade qui ne peut pas descendre du tout prie sur la monture sans autre condition : al-Dardīr, « وَأَمَّا مَنْ لَا يُطِيقُ النُّزُولَ عَنْهَا فَيُصَلِّيهَا عَلَيْهَا وَلَا يُعْتَبَرُ كَوْنُهُ يُؤَدِّيهَا عَلَيْهَا كَالْأَرْضِ ».",
+    aqwal: [
+      { auteur: "Ibn Abī Zayd (Risāla, par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Le malade qui, descendu, ne prierait qu'assis et par gestes, prie sur sa monture arrêtée, face à la qibla.", statut: "non_precise" },
+      { auteur: "Al-Madkhal (par al-Ḥaṭṭāb)", avis: "Il fait le geste vers le sol, non vers la selle ; vers la selle, sa prière est nulle.", statut: "non_precise" },
+      { auteur: "At-Tatāʾī, suivant le commentateur (par al-Kharashī)", avis: "Il s'agit du malade qui ne peut descendre.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr (malade qui peut descendre, monture arrêtée, face à la qibla) ; voir la fiche 17b pour la réserve de la Mudawwana.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : « فَقَوْلُ التَّتَّائِيِّ تَبَعًا لِلشَّارِحِ أَوْ لِمَرَضٍ لَا يُطِيقُ النُّزُولَ بِهِ غَيْرُ ظَاهِرٍ » : le segment vise celui qui peut descendre."
+    ],
+    divergences: [
+      "Divergence — le geste au sol serait plus complet. Al-Dardīr permet tout de même la monture : « وَإِنْ كَانَ الْإِيمَاءُ بِالْأَرْضِ أَتَمَّ ». Al-Kharashī l'interdit : « وَمَفْهُومُ التَّسْوِيَةِ مَنْعُهَا عَلَى الدَّابَّةِ إنْ كَانَتْ بِالْأَرْضِ أَتَمَّ ». Al-ʿAdawī, d'après ʿAbd al-Bāqī (« عب »), n'en fait pas une condition : « إذَا كَانَتْ حَالَتُهُ مُسْتَوِيَةً لَيْسَ بِشَرْطٍ »."
+    ],
+    exemple: "Âgé et malade, Abdelkader voyage dans une charrette tirée par une mule. Au sol, il ne pourrait prier qu'assis et par gestes. Il fait arrêter la mule, se tourne vers la qibla et prie son ẓuhr sur place, en faisant le geste de prosternation vers le sol. S'il pouvait se prosterner au sol, même assis, il devrait descendre.",
+    erreurs_frequentes: [
+      "Croire que tout malade peut prier sur sa monture : seulement celui qui, au sol, ne prierait que par gestes.",
+      "Prier pendant que la monture avance, ou hors de la qibla : elle doit être arrêtée et tournée vers la qibla.",
+      "Faire le geste vers la selle : sa prière serait nulle (al-Madkhal)."
+    ],
+    termes: [
+      { ar: "كُور", translit: "koûr", def: "Selle du chameau." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Abdelkader, malade, ne pourrait prier au sol qu'assis et par gestes. Peut-il prier son ẓuhr sur sa monture ?", choix: ["Non, jamais", "Oui, pendant qu'elle avance, vers la route", "Oui, monture arrêtée, face à la qibla, le geste vers le sol", "Oui, mais il doit la refaire"], bonne: 2, explication: "Risāla (al-Ḥaṭṭāb) : « فَلْيُصَلِّ عَلَى الدَّابَّةِ بَعْدَ أَنْ تُوقَفَ لَهُ وَيَسْتَقْبِلَ بِهَا الْقِبْلَةَ »." },
+      { q: "Selon al-Madkhal, que vaut la prière s'il fait le geste vers la selle ?", choix: ["Elle est valide", "Elle est nulle", "Elle est réprouvée", "Elle est à refaire dans le temps"], bonne: 1, explication: "« فَإِنْ أَوْمَأَ إلَيْهِ فَصَلَاتُهُ بَاطِلَةٌ »." },
+      { q: "Le même malade pourrait, au sol, s'incliner et se prosterner en restant assis. Que dit al-Dardīr ?", choix: ["Il prie sur la monture", "Il choisit", "Il prie quatre fois", "Il doit descendre : la monture ne vaut pas"], bonne: 3, explication: "« فَإِنْ قَدَرَ عَلَى الرُّكُوعِ وَالسُّجُودِ بِالْأَرْضِ وَلَوْ مِنْ جُلُوسٍ فَلَا تَصِحُّ عَلَى الدَّابَّةِ »." },
+      { q: "Selon al-Kharashī, le segment vise-t-il le malade qui ne peut pas descendre du tout ?", choix: ["Non : il vise celui qui peut descendre", "Oui, uniquement", "Oui, et le malade en voyage", "Non : il vise le bien-portant"], bonne: 0, explication: "« فَقَوْلُ التَّتَّائِيِّ … أَوْ لِمَرَضٍ لَا يُطِيقُ النُّزُولَ بِهِ غَيْرُ ظَاهِرٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "514" },
+    alertes: [
+      "Variante du matn : Ibn Ghāzī (14605/67) « فَيُؤَدِّيهَا » ; Mawāhib, le Mukhtaṣar seul, al-Kharashī, al-Dardīr et al-Mawwāq « وَيُؤَدِّيهَا » ; la fiche suit ces derniers (n° 950).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 230 (Shamela 21604, page 229)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-05-17b",
+    kitab: "sal", bab: "01", fasl: "05", ordre: 17,
+    titre: "La Mudawwana réprouve le dernier cas (lectures divergentes)",
+    titre_ar: "وَفِيهَا كَرَاهَةُ الْأَخِيرِ",
+    objectif: "Savoir que la Mudawwana émet une réserve sur la prière du malade sur sa monture, et comment les savants l'ont lue.",
+    matn: "وَفِيهَا كَرَاهَةُ الْأَخِيرِ",
+    regle_pratique: "Pour le malade qui prie l'obligatoire sur sa monture, la Mudawwana dit « cela ne me plaît pas » : selon les uns c'est seulement réprouvé, selon d'autres interdit, et pour Ibn Abī Zayd la réserve ne vise que celui qui prie pendant que la monture va où elle veut, non celui dont la monture est arrêtée face à la qibla.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Les pages croisées ne précisent pas de reprise propre à ce cas."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī, al-Mawwāq et az-Zurqānī.\n\n« الْأَخِيرِ » est le dernier des quatre cas (combat, peur, boue, maladie) : al-Dardīr, « أَيْ الْمَرِيضُ الْمُؤَدِّي لَهَا عَلَى الدَّابَّةِ كَالْأَرْضِ يُكْرَهُ لَهُ الصَّلَاةُ عَلَى ظَهْرِهَا ».\n\nMais la Mudawwana ne dit pas « réprouvé ». Al-ʿAdawī en cite le texte : « وَالشَّدِيدُ الْمَرَضِ الَّذِي لَا يَقْدِرُ أَنْ يَجْلِسَ لَا يُعْجِبُنِي أَنْ يُصَلِّيَ الْمَكْتُوبَةَ فِي الْمَحْمِلِ لَكِنْ فِي الْأَرْضِ ». Trois lectures :\n— la réprobation : « فَحَمَلَهَا اللَّخْمِيُّ وَالْمَازِرِيُّ عَلَى الْكَرَاهَةِ » (al-Dardīr) ; al-Dasūqī : « وَهُوَ الْمُتَبَادِرُ مِنْ اللَّفْظِ » ;\n— l'interdiction : « وَابْنُ رُشْدٍ وَغَيْرُهُ عَلَى الْمَنْعِ » ; al-Dasūqī : « وَرَجَّحَهُ بَعْضُهُمْ ». Ibn Rushd, par al-Mawwāq : « أَنَّ الْمَرِيضَ لَا يُصَلِّي الْمَكْتُوبَةَ عَلَى الْمَحْمَلِ أَصْلًا » ;\n— la marche : Ibn Abī Zayd, rapporté par al-Dasūqī, « مَعْنَى قَوْلِهِ لَا يُعْجِبُنِي أَيْ إذَا صَلَّى حَيْثُمَا تَوَجَّهَتْ بِهِ الدَّابَّةُ » … « وَأَمَّا لَوْ وَقَفَتْ لَهُ اسْتَقْبَلَ بِهَا الْقِبْلَةَ لَجَازَ وَهُوَ وِفَاقٌ قَالَهُ ابْنُ يُونُسَ ».\n\nAl-Dardīr conclut que Khalīl aurait dû écrire : « وَفِيهَا فِي الْأَخِيرِ لَا يُعْجِبُنِي وَهَلْ عَلَى الْكَرَاهَةُ وَهُوَ الْمُخْتَارُ أَوْ عَلَى الْمَنْعِ وَهُوَ الْأَظْهَرُ تَأْوِيلَانِ ». Az-Zurqānī ajoute la troisième lecture et la dit « وهو الأرجح ».",
+    aqwal: [
+      { auteur: "Al-Lakhmī et al-Māzirī (par al-Dardīr, al-Mawwāq et al-ʿAdawī)", avis: "« Cela ne me plaît pas » signifie : c'est réprouvé.", statut: "non_precise" },
+      { auteur: "Ibn Rushd et at-Tūnisī (par al-Dardīr, al-Mawwāq et al-ʿAdawī)", avis: "Cela signifie : c'est interdit ; le malade ne prie jamais l'obligatoire sur la litière.", statut: "non_precise" },
+      { auteur: "Ibn Abī Zayd et Ibn Yūnus (par al-Dasūqī, al-Mawwāq et al-ʿAdawī)", avis: "La réserve vise celui qui prie pendant que la monture va où elle veut ; arrêtée et tournée vers la qibla, c'est permis.", statut: "non_precise" }
+    ],
+    muatamad: "Non tranché : al-Dardīr présente deux interprétations, « وَهُوَ الْمُخْتَارُ » pour la réprobation et « وَهُوَ الْأَظْهَرُ » pour l'interdiction, sans les départager ; al-Dasūqī rapporte que l'interdiction « وَرَجَّحَهُ بَعْضُهُمْ » et ajoute la lecture d'Ibn Abī Zayd.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī, citant un auteur désigné par « ك » : « بَلْ مُقْتَضَى عَزْوِ الْمَنْعِ لِابْنِ رُشْدٍ وَالتُّونِسِيِّ قُوَّتُهُ عَلَى تَأْوِيلِ الْكَرَاهَةِ » ; Khalīl aurait dû rapporter le mot même de la Mudawwana.",
+      "Al-Mawwāq rapporte d'Ibn Rushd que l'interdiction est « مَذْهَبُ ابْنِ الْقَاسِمِ وَظَاهِرُ رِوَايَتِهِ عَنْ مَالِكٍ وَمَا فِي الْمُدَوَّنَةِ »."
+    ],
+    divergences: [
+      "Divergence — quelle lecture de « لَا يُعْجِبُنِي » l'emporte ? Al-Dardīr : réprobation « وَهُوَ الْمُخْتَارُ », interdiction « وَهُوَ الْأَظْهَرُ ». Al-Dasūqī : « وَهُوَ الْمُتَبَادِرُ مِنْ اللَّفْظِ » pour la réprobation, « وَرَجَّحَهُ بَعْضُهُمْ » pour l'interdiction. Az-Zurqānī ajoute la lecture d'Ibn Abī Zayd, « وهو الأرجح ». Al-Kharashī renvoie à son grand commentaire sans trancher.",
+      "Point à comparer — Khalīl (segment 17) et la Risāla permettent ce cas ; pour Ibn Rushd, par al-Mawwāq, la Mudawwana l'interdit : « وَإِنْ لَمْ يَقْدِرْ بِالْأَرْضِ عَلَى السُّجُودِ وَلَا عَلَى الْجُلُوسِ »."
+    ],
+    exemple: "Abdelkader, malade, prie sur sa monture arrêtée, face à la qibla. Selon al-Lakhmī et al-Māzirī, il fait une chose réprouvée ; selon Ibn Rushd et at-Tūnisī, une chose interdite ; selon Ibn Abī Zayd, la réserve de la Mudawwana ne le vise pas, puisque sa monture est arrêtée et tournée vers la qibla.",
+    erreurs_frequentes: [
+      "Croire que la Mudawwana dit en toutes lettres « réprouvé » : elle dit « cela ne me plaît pas ».",
+      "Croire que la question est tranchée : les commentateurs divergent sur la portée de ce mot.",
+      "Oublier la lecture d'Ibn Abī Zayd : la réserve viserait seulement la prière pendant la marche."
+    ],
+    termes: [
+      { ar: "لَا يُعْجِبُنِي", translit: "lâ youʿjibounî", def: "« Cela ne me plaît pas » : formule de Mālik, lue comme réprobation ou comme interdiction selon les savants." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un malade prie l'obligatoire sur sa monture qui avance, vers la route. Selon la lecture d'Ibn Abī Zayd, est-ce ce que vise la réserve de la Mudawwana ?", choix: ["Non : seule la monture arrêtée est visée", "Non : la Mudawwana l'encourage", "Oui, mais seulement la nuit", "Oui : la réserve vise la prière pendant que la monture va où elle veut"], bonne: 3, explication: "« أَيْ إذَا صَلَّى حَيْثُمَا تَوَجَّهَتْ بِهِ الدَّابَّةُ »." },
+      { q: "Quel mot la Mudawwana emploie-t-elle réellement ?", choix: ["« Cela ne me plaît pas »", "« C'est réprouvé »", "« C'est interdit »", "« C'est nul »"], bonne: 0, explication: "Al-Dardīr : « وَإِنَّمَا قَالَ لَا يُعْجِبُنِي »." },
+      { q: "Qui lit ce mot comme une interdiction ?", choix: ["Al-Lakhmī et al-Māzirī", "Ibn Abī Zayd", "Ibn Rushd et at-Tūnisī", "Ibn Yūnus"], bonne: 2, explication: "« وَابْنُ رُشْدٍ وَغَيْرُهُ عَلَى الْمَنْعِ » ; al-Mawwāq : « فَسَّرَهُ ابْنُ رُشْدٍ وَالتُّونُسِيُّ بِالْمَنْعِ »." },
+      { q: "Selon al-Dasūqī, quelle lecture « vient d'abord à l'esprit » à partir du mot ?", choix: ["L'interdiction", "La réprobation", "La permission", "L'obligation"], bonne: 1, explication: "« فَحَمَلَهَا اللَّخْمِيُّ وَالْمَازِرِيُّ عَلَى الْكَرَاهَةِ) أَيْ وَهُوَ الْمُتَبَادِرُ مِنْ اللَّفْظِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "514 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (n° 922) : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/229–230), al-Kharashī et al-ʿAdawī (91/263), al-Mawwāq (21611/417–419) et az-Zurqānī (14297/342) ; matn d'après le Mukhtaṣar seul (11355/34) et Ibn Ghāzī (14605/67).",
+      "Al-Dardīr (21604/229) : « وَهَلْ عَلَى الْكَرَاهَةُ » (nominatif après « عَلَى ») ; sens clair (n° 951).",
+      "Al-Mawwāq (21611/419) : « طَرِيقَةُ ابْنِ رُشْدٍ وَالتُّونُسِيِّ أَنَّ الْمَرِيضَ لَا يَجُوزُ لَهُ النُّزُولُ أَصْلًا وَحَمْلًا » paraît altéré ; la fiche suit la citation d'Ibn Rushd donnée plus haut par al-Mawwāq (21611/417) (n° 952).",
+      "Le sigle « ك », chez al-ʿAdawī, n'est pas défini dans les pages lues.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 230–231 (Shamela 21604, pages 229–230)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-05-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "05",
+    titre: "Se tourner vers la qibla",
+    quiz: [
+      { q: "Mise en situation : un homme à La Mecque, chez lui, ne voit pas la Kaʿba. Lui suffit-il d'estimer la direction ?",
+        choix: ["Non : il doit faire face à la Kaʿba elle-même, avec certitude (en montant sur un toit, par des signes certains)", "Oui, comme partout", "Oui, s'il est pressé", "Il prie vers le miḥrāb le plus proche, même mal orienté"],
+        bonne: 0,
+        explication: "Voir les fiches 01b et 02 : à La Mecque, l'effort d'appréciation ne suffit pas, sauf à qui ne peut pas du tout s'aligner." },
+      { q: "Un voyageur en voyage de qaṣr, sur sa monture, veut prier une surérogatoire. Vers où ?",
+        choix: ["Obligatoirement vers la qibla", "Il doit descendre", "Il ne peut pas prier en route", "Vers la direction de sa route, même dans une litière"],
+        bonne: 3,
+        explication: "Voir les fiches 04, 05 et 06 : seulement pour la surérogatoire, et pas dans un bateau (fiche 07c)." },
+      { q: "Mise en situation : une femme ne sait pas trouver la qibla. Qui suit-elle ?",
+        choix: ["N'importe qui", "Un adulte fiable qui sait s'orienter, ou un miḥrāb", "Un enfant du quartier", "Personne : elle prie quatre fois"],
+        bonne: 1,
+        explication: "Voir la fiche 08 ; faute de guide, elle choisit une direction et prie une fois (fiche 08b)." },
+      { q: "Un voyant découvre pendant la prière qu'il fait face à l'ouest, très loin de la qibla. Que fait-il ?",
+        choix: ["Il se tourne et continue", "Il continue sans rien changer", "Il interrompt et recommence avec l'iqāma", "Il termine et ne refait rien"],
+        bonne: 2,
+        explication: "Voir la fiche 09 ; découverte après la prière, la même erreur se refait dans le temps, par recommandation (fiche 10)." },
+      { q: "Mise en situation : une sunna, le witr, est priée à l'intérieur de la Kaʿba. Selon l'avis retenu ?",
+        choix: ["Réprouvé d'emblée, mais elle vaut une fois faite", "Obligatoire", "Nulle, à refaire toujours", "Recommandé"],
+        bonne: 0,
+        explication: "Voir la fiche 11 ; l'obligatoire, lui, se refait dans le temps (fiches 13 et 13b)." },
+      { q: "Que vaut l'obligatoire priée sur le toit de la Kaʿba ?",
+        choix: ["Elle est réprouvée mais valide", "Elle se refait dans le temps", "Elle est recommandée", "Elle est nulle et se refait toujours"],
+        bonne: 3,
+        explication: "Voir la fiche 14 : on doit faire face à la construction tout entière." },
+      { q: "Mise en situation : un cavalier en bonne santé et en sécurité prie le ẓuhr sur sa monture pour ne pas perdre de temps. Que vaut sa prière ?",
+        choix: ["Elle est valide", "Elle est réprouvée", "Elle est nulle et à refaire toujours", "Elle se refait dans le temps"],
+        bonne: 2,
+        explication: "Voir la fiche 14b ; seuls la mêlée, la peur d'une bête ou d'un voleur, la boue et la maladie l'excusent (fiches 14b, 16, 17)." },
+      { q: "Celui qui a prié sur sa monture par peur d'une bête apprend ensuite qu'il n'y avait aucun danger. Que fait-il ?",
+        choix: ["Rien", "Il lui est recommandé de refaire dans le temps", "Il refait toujours", "Il fait une prosternation d'oubli"],
+        bonne: 1,
+        explication: "Voir la fiche 15b ; le combattant, lui, ne refait pas." }
+    ]
+  }
+  /* FIN-UNITE-116 */
 ]);

@@ -1,4 +1,4 @@
-/* Données — Plan du cours — v2.08 — squelette kitāb → bāb → faṣl → masʾala.
+/* Données — Plan du cours — v2.09 — squelette kitāb → bāb → faṣl → masʾala.
    Extrait du texte lu (étape 2), jamais écrit de mémoire ; enrichi au fil des unités, jamais réécrit de zéro.
    Historique des versions v1.1 à v1.99 : docs/sources/plan-historique.md (déplacé à l'unité 107 : taille du fichier).
    v2.00 : sal-01-04-01 découpé en 01a, 01b, 01c (titre_ar corrigé « هَلْ سَتْرُ عَوْرَتِهِ », n° 893), sal-01-04-03 en 03a et 03b ;
@@ -16,7 +16,8 @@
    v2.06 : faṣl sal-01-05 : squelette complété (le « ص » de Mawāhib omet 02b, 07b, 07c, 07d, 08b, 10b, 13b, 14b, 15b, 17b et des fins de
           segment, n° 922) d'après al-Dardīr, le Mukhtaṣar seul et Ibn Ghāzī ; 01 découpé en 01a, 01b ; matn de 02 et 04 corrigés (unité 113).
    v2.07 : sal-01-05-07 « وَإِنْ وِتْرًا » (n° 931) ; sal-01-05-08 « وَقَلَّدَ غَيْرُهُ » (n° 934) ; 05 à 08b rédigés (unité 114).
-   v2.08 : sal-01-05-12, titre précisé (la Kaʿba, non le Ḥijr) ; notes du « ص » pour 10 et 11 (n° 940, 941) ; 09 à 14 rédigés (unité 115). */
+   v2.08 : sal-01-05-12, titre précisé (la Kaʿba, non le Ḥijr) ; notes du « ص » pour 10 et 11 (n° 940, 941) ; 09 à 14 rédigés (unité 115).
+   v2.09 : titres de sal-01-05-15 et -17b précisés ; 14b à 17b rédigés ; faṣl sal-01-05 terminé (unité 116). */
 App.data.definirPlan({
   kutub: [
     {
@@ -968,12 +969,12 @@ App.data.definirPlan({
                 { id: "sal-01-05-13", titre: "Pas l'obligatoire : à refaire dans le temps", titre_ar: "لَا فَرْضٌ فَيُعَادُ فِي الْوَقْتِ" }, /* p. 513 */
                 { id: "sal-01-05-13b", titre: "Deux interprétations : l'oubli seulement, ou dans tous les cas", titre_ar: "وَأُوِّلَ بِالنِّسْيَانِ وَبِالْإِطْلَاقِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 229 (v2.06) */
                 { id: "sal-01-05-14", titre: "L'obligatoire est nulle sur le toit de la Kaʿba", titre_ar: "وَبَطَلَ فَرْضٌ عَلَى ظَهْرِهَا" }, /* p. 513 */
-                { id: "sal-01-05-14b", titre: "Comme sur une monture, sauf dans la mêlée ou par peur d'une bête", titre_ar: "كَالرَّاكِبِ إلَّا لِالْتِحَامٍ أَوْ خَوْفٍ مِنْ كَسَبُعٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 229 (v2.06), à rédiger */
-                { id: "sal-01-05-15", titre: "« وَإِنْ لِغَيْرِهَا » : même vers une autre direction", titre_ar: "وَإِنْ لِغَيْرِهَا" }, /* p. 514 */
-                { id: "sal-01-05-15b", titre: "Revenu en sécurité, celui qui avait peur refait dans le temps", titre_ar: "وَإِنْ أَمِنَ أَعَادَ الْخَائِفُ بِوَقْتٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 230 (v2.06), à rédiger */
+                { id: "sal-01-05-14b", titre: "Comme sur une monture, sauf dans la mêlée ou par peur d'une bête", titre_ar: "كَالرَّاكِبِ إلَّا لِالْتِحَامٍ أَوْ خَوْفٍ مِنْ كَسَبُعٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 229 (v2.06) */
+                { id: "sal-01-05-15", titre: "Même vers une autre direction que la qibla, s'il ne peut s'y tourner", titre_ar: "وَإِنْ لِغَيْرِهَا" }, /* p. 514 */
+                { id: "sal-01-05-15b", titre: "Revenu en sécurité, celui qui avait peur refait dans le temps", titre_ar: "وَإِنْ أَمِنَ أَعَادَ الْخَائِفُ بِوَقْتٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 230 (v2.06) */
                 { id: "sal-01-05-16", titre: "… sauf dans la boue liquide où l'on ne peut descendre", titre_ar: "وَإِلَّا لِخَضْخَاضٍ لَا يُطِيقُ النُّزُولَ بِهِ" }, /* p. 514 ; fin du segment absente du « ص » (v2.06) */
                 { id: "sal-01-05-17", titre: "… ou pour une maladie ; il la fait sur la monture comme au sol", titre_ar: "أَوْ لِمَرَضٍ وَيُؤَدِّيهَا عَلَيْهَا كَالْأَرْضِ فَلَهَا" }, /* p. 514 */
-                { id: "sal-01-05-17b", titre: "La Mudawwana réprouve le dernier cas (deux lectures)", titre_ar: "وَفِيهَا كَرَاهَةُ الْأَخِيرِ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 230 (v2.06), à rédiger */
+                { id: "sal-01-05-17b", titre: "La Mudawwana réprouve le dernier cas (lectures divergentes)", titre_ar: "وَفِيهَا كَرَاهَةُ الْأَخِيرِ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 230 (v2.06) */
               ]
             },
             /* sal-01-06 — t. 1, p. 514–552 (Shamela 513–551) — 78 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */

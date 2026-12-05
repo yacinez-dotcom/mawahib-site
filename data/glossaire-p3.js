@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.32
+/* Données — Glossaire, partie 3 — v1.33
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -59,6 +59,7 @@
           « مُجْتَهِد », « مِصْر » (autre sens au glossaire) non repris.
    v1.32 : 12 termes de l’unité 115 (sal-01-05-09 à -14) ; « قَطْع », « بِنَاء », « نَاسِي », « خِطَابُ الْوَضْعِ », « تَأْوِيل »,
           « الإِعَادَةُ فِي الوَقْتِ » et « الْوَقْتُ الْمُخْتَارُ », déjà définis, restent dans les fiches seulement.
+   v1.33 : 5 termes de l’unité 116 (sal-01-05-14b à -17b) ; « إِيمَاء » et « خَضْخَاض », déjà définis, restent dans les fiches seulement.
 */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
@@ -384,6 +385,12 @@ App.data.ajouterTermes([
   { ar: "بَعْدَ الْوُقُوعِ وَالنُّزُولِ", translit: "baʿda l-wouqoûʿi wa n-nouzoûl", def: "Une fois l'acte accompli : il vaut après coup, sans être permis d'emblée." },
   { ar: "هَوَاءُ الْكَعْبَةِ", translit: "hawâ'ou l-kaʿba", def: "L'espace d'air au droit de la Kaʿba ; pour l'école, c'est à la construction tout entière qu'on doit faire face (al-Qarāfī)." },
   { ar: "شَاذَرْوَان", translit: "châdharwân", def: "Rebord au pied du mur de la Kaʿba ; Khalīl et ceux qui le suivent le comptent dans la Maison (al-Ḥaṭṭāb)." },
-  { ar: "ظَهْرُ الْكَعْبَةِ", translit: "ẓahrou l-kaʿba", def: "Le toit de la Kaʿba." }
+  { ar: "ظَهْرُ الْكَعْبَةِ", translit: "ẓahrou l-kaʿba", def: "Le toit de la Kaʿba." },
+  /* Unité 116 — sal-01-05-14b à -17b */
+  { ar: "اِلْتِحَام", translit: "iltiḥâm", def: "Mêlée : moment où les combattants sont aux prises." },
+  { ar: "مُلْتَحِم", translit: "moultaḥim", def: "Combattant pris dans la mêlée." },
+  { ar: "صَلَاةُ الْقِسْمَةِ", translit: "salâtou l-qisma", def: "Prière de la peur faite par groupes successifs, derrière un imam, quand on n'est pas encore dans la mêlée." },
+  { ar: "كُور", translit: "koûr", def: "Selle du chameau." },
+  { ar: "لَا يُعْجِبُنِي", translit: "lâ youʿjibounî", def: "« Cela ne me plaît pas » : formule de Mālik, lue comme réprobation ou comme interdiction selon les savants." }
 /* FIN-GLOSSAIRE */
 ]);
