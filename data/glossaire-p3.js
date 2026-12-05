@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.28
+/* Données — Glossaire, partie 3 — v1.29
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -52,7 +52,8 @@
    v1.27 : 14 termes de l’unité 110 (sal-01-04-09e à -13b) ; « غُلُوّ », « كُمّ », « حَبْوَة » (glossaire-p2.js), « سَرَاوِيل », « مِئْزَر »
           (glossaire-p3.js) déjà définis, laissés dans les fiches.
    v1.28 : 7 termes de l’unité 111 (sal-01-04-14a à -15) ; « حَرِير » (glossaire.js), « خَاتَم » (glossaire-p2.js) déjà définis,
-          laissés dans les fiches ; « تَجَمُّل » (glossaire.js, autre sens) non repris en terme.
+          laissés dans les fiches ; « تَجَمُّل » (glossaire.js, autre sens) non repris en terme.   v1.29 : 3 termes de l’unité 112 (sal-01-04-16 à -17b) ; « فَرْج », « قُبُل », « دُبُر » (glossaire-p2.js), « عُرْيَان », « قُرْعَة »,
+          « إِعَارَة » (glossaire-p3.js) déjà définis, laissés dans les fiches.
 */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
@@ -336,6 +337,10 @@ App.data.ajouterTermes([
   { ar: "رَايَة", translit: "râya", def: "Drapeau, étendard." },
   { ar: "مُعَصْفَر", translit: "mouʿaṣfar", def: "Teint au carthame (couleur rouge-orangé)." },
   { ar: "ذَهَب", translit: "dhahab", def: "Or." },
-  { ar: "سَرِقَة", translit: "sariqa", def: "Vol : prendre en cachette le bien d'autrui." }
+  { ar: "سَرِقَة", translit: "sariqa", def: "Vol : prendre en cachette le bien d'autrui." },
+  /* Unité 112 — sal-01-04-16 à -17b */
+  { ar: "غَضُّ الْبَصَرِ", translit: "ghaḍḍ al-baṣar", def: "Fait de baisser le regard pour ne pas voir ce qui est interdit." },
+  { ar: "أَفْذَاذ", translit: "afdhâdh", def: "Ceux qui prient chacun seul, sans imam." },
+  { ar: "عِتْق", translit: "ʿitq", def: "Affranchissement d'un esclave." }
 /* FIN-GLOSSAIRE */
 ]);

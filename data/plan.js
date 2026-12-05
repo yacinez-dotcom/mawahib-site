@@ -1,4 +1,4 @@
-/* Données — Plan du cours — v2.04 — squelette kitāb → bāb → faṣl → masʾala.
+/* Données — Plan du cours — v2.05 — squelette kitāb → bāb → faṣl → masʾala.
    Extrait du texte lu (étape 2), jamais écrit de mémoire ; enrichi au fil des unités, jamais réécrit de zéro.
    Historique des versions v1.1 à v1.99 : docs/sources/plan-historique.md (déplacé à l'unité 107 : taille du fichier).
    v2.00 : sal-01-04-01 découpé en 01a, 01b, 01c (titre_ar corrigé « هَلْ سَتْرُ عَوْرَتِهِ », n° 893), sal-01-04-03 en 03a et 03b ;
@@ -10,7 +10,9 @@
           -09d, -09e (à rédiger) ; titre de 09 complété (« كَكَبِيرَةٍ إنْ تَرَكَا الْقِنَاعَ ») (unité 109).
    v2.03 : sal-01-04-13b ajouté (« وَإِلَّا مُنِعَتْ كَاحْتِبَاءٍ لَا سِتْرَ مَعَهُ », absent du « ص » et du squelette) ; titre_ar de 13 corrigé
           « وَصَمَّاءُ بِسِتْرٍ » (n° 909) ; titre de 12 reformulé (unité 110).
-   v2.04 : sal-01-04-14 découpé en 14a, 14b, 14c, 14d ; titre_ar de 15 complété « أَوْ سَرَقَ أَوْ نَظَرَ مُحَرَّمًا فِيهَا » (n° 913) (unité 111). */
+   v2.04 : sal-01-04-14 découpé en 14a, 14b, 14c, 14d ; titre_ar de 15 complété « أَوْ سَرَقَ أَوْ نَظَرَ مُحَرَّمًا فِيهَا » (n° 913) (unité 111).
+   v2.05 : sal-01-04-16b, -16c, -17b ajoutés (segments absents du « ص » et du squelette) ; titre_ar de 16 complété ; « مَكْشُوفَةُ » corrigé
+          dans 17 (n° 921) ; faṣl sal-01-04 terminé (unité 112). */
 App.data.definirPlan({
   kutub: [
     {
@@ -927,8 +929,11 @@ App.data.definirPlan({
                 { id: "sal-01-04-14c", titre: "La soie et l'or pour les garçons ; les couleurs ; se parer pour la prière", titre_ar: "وَكَرِهَ لُبْسَ الْحَرِيرِ وَالذَّهَبِ لِلصِّبْيَانِ الذُّكُورِ" }, /* p. 505–506 */
                 { id: "sal-01-04-14d", titre: "Prier en portant de l'or : péché, prière valide", titre_ar: "أَوْ ذَهَبًا" }, /* p. 506 */
                 { id: "sal-01-04-15", titre: "Voler ou regarder une chose interdite pendant la prière", titre_ar: "أَوْ سَرَقَ أَوْ نَظَرَ مُحَرَّمًا فِيهَا" }, /* p. 506–507 ; « أَوْ سَرَقَ » ajouté (v2.04) */
-                { id: "sal-01-04-16", titre: "Qui n'a de quoi couvrir qu'une de ses deux parties intimes", titre_ar: "وَإِنْ لَمْ يَجِدْ إلَّا سِتْرًا لِأَحَدِ …" }, /* p. 507 */
-                { id: "sal-01-04-17", titre: "Affranchie pendant la prière, ou vêtement trouvé : se couvrir si c'est proche", titre_ar: "فَإِنْ عَلِمَتْ فِي صَلَاةٍ بِعِتْقٍ مَكْشُوفَةَ …" } /* p. 507 */
+                { id: "sal-01-04-16", titre: "Qui n'a de quoi couvrir qu'une de ses deux parties intimes", titre_ar: "وَإِنْ لَمْ يَجِدْ إلَّا سِتْرًا لِأَحَدِ فَرْجَيْهِ فَثَالِثُهَا يُخَيَّرُ" }, /* p. 507 ; titre_ar complété (v2.05) */
+                { id: "sal-01-04-16b", titre: "Qui ne peut se couvrir prie nu, avec inclinaison et prosternation", titre_ar: "وَمَنْ عَجَزَ صَلَّى عُرْيَانًا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 221 (v2.05) */
+                { id: "sal-01-04-16c", titre: "Plusieurs personnes nues : dans l'obscurité, ensemble ; sinon séparées ; sinon debout, regard baissé", titre_ar: "فَإِنْ اجْتَمَعُوا بِظَلَامٍ فَكَالْمَسْتُورِينَ وَإِلَّا تَفَرَّقُوا فَإِنْ لَمْ يُمْكِنْ صَلَّوْا قِيَامًا غَاضِّينَ إمَامُهُمْ وَسْطَهُمْ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 221 (v2.05) */
+                { id: "sal-01-04-17", titre: "Affranchie pendant la prière, ou vêtement trouvé : se couvrir si c'est proche", titre_ar: "فَإِنْ عَلِمَتْ فِي صَلَاةٍ بِعِتْقٍ مَكْشُوفَةُ رَأْسٍ أَوْ وَجَدَ عُرْيَانٌ ثَوْبًا اسْتَتَرَا إنْ قَرُبَ وَإِلَّا أَعَادَا بِوَقْتٍ" }, /* p. 507 ; « مَكْشُوفَةُ » corrigé (v2.05) */
+                { id: "sal-01-04-17b", titre: "Un seul vêtement pour plusieurs personnes nues ; le prêter", titre_ar: "وَإِنْ كَانَ لِعُرَاةٍ ثَوْبٌ صَلَّوْا أَفْذَاذًا وَلِأَحَدِهِمْ نُدِبَ لَهُ إعَارَتُهُمْ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 222 (v2.05) */
               ]
             },
             /* sal-01-05 — t. 1, p. 507–514 (Shamela 506–513) — 17 segments, 17 masāʾil (v1.72) */

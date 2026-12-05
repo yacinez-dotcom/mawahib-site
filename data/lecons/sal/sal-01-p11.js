@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 11 — v11.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 11 — v11.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-04 (couvrir sa ʿawra), à partir de sal-01-04-09e (unité 110) — t. 1, p. 502 et suivantes.
@@ -13,6 +13,10 @@
            (soie, usages de la soie, garçons et couleurs, or) ; 15 complété « أَوْ سَرَقَ » (absent du « ص », n° 913) ; 15 : muʿtamad (al-Dasūqī)
            contraire à l'exception d'al-Dardīr ; témoins : al-Mawwāq (21611/406–408), al-Kharashī et al-ʿAdawī (91/251–252),
            al-Zurqānī et al-Bunānī (14297/320–324), Ibn ʿArafa (16968/159–160) ; anomalies n° 911 à 917.
+   v11.2 : unité 112 — sal-01-04-16, -16b, -16c, -17, -17b et synthèse sal-01-04-syn (Mawāhib, t. 1, p. 507 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 220–222) (2026-12-05) ; **faṣl sal-01-04 terminé** ; 16b, 16c, 17b : segments absents du « ص »
+           et du squelette, d'après al-Dardīr ; matn de 16 complété (« فَثَالِثُهَا يُخَيَّرُ ») ; « مَكْشُوفَةُ » corrigé (n° 921) ;
+           audit de fin de faṣl ; anomalies n° 918 à 921.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -641,6 +645,306 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 220–221 (Shamela 21604, pages 219–220)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-111 */
+  {
+    id: "sal-01-04-16",
+    kitab: "sal", bab: "01", fasl: "04", ordre: 16,
+    titre: "Qui n'a de quoi couvrir qu'une de ses deux parties intimes",
+    titre_ar: "وَإِنْ لَمْ يَجِدْ إلَّا سِتْرًا لِأَحَدِ فَرْجَيْهِ فَثَالِثُهَا يُخَيَّرُ",
+    objectif: "Savoir que l'on couvre ce que l'on peut de sa ʿawra, et connaître les trois avis sur la partie intime à couvrir quand on ne peut en couvrir qu'une.",
+    matn: "وَإِنْ لَمْ يَجِدْ إلَّا سِتْرًا لِأَحَدِ فَرْجَيْهِ فَثَالِثُهَا يُخَيَّرُ",
+    regle_pratique: "Celui qui n'a de quoi couvrir qu'une de ses deux parties intimes doit couvrir ce qu'il peut ; trois avis existent sur laquelle choisir (l'arrière, l'avant, au choix), sans avis répandu ; al-Dasūqī juge plus apparent de couvrir l'avant.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Les textes lus ne précisent pas d'effet pour ce cas."
+    },
+    explication: "Le فَرْج (farj) désigne ici chacune des deux parties intimes : le قُبُل (qoubul), l'avant, et le دُبُر (doubour), l'arrière.\n\nAl-Ḥaṭṭāb ne cite qu'at-Tawḍīḥ, d'après al-Māzarī : « يَجِبُ عَلَيْهِ سِتْرُ مَا قَدَرَ مِنْ عَوْرَتِهِ إذَا لَمْ يَجِدْ مَا يَكْفِيهِ إلَّا لِبَعْضِهَا ».\n\n« فَثَالِثُهَا يُخَيَّرُ » : selon le troisième avis, il choisit. Al-Dardīr : « وَثَانِيهَا الْقُبُلُ وَأَوَّلُهَا الدُّبُرُ ». Al-Dasūqī : les deux sont égales en gravité ; « وَلَمَّا لَمْ يَكُنْ فِي تِلْكَ الْأَقْوَالِ قَوْلٌ مَشْهُورٌ وَلَا مُرَجِّحٌ عِنْدَهُ أَطْلَقَ تِلْكَ الْأَقْوَالَ » ; puis : « وَالظَّاهِرُ مِنْهَا أَنَّهُ يَسْتُرُ الْقُبُلَ لِأَنَّهُ ظَاهِرٌ دَائِمًا », alors que l'arrière ne paraît qu'à l'inclinaison et à la prosternation.\n\nS'il a un mur derrière lui, il couvre l'arrière par le mur et l'avant par l'étoffe, d'un commun accord (al-Bisāṭī, rapporté par al-Dasūqī).",
+    aqwal: [
+      { auteur: "Al-Māzarī (rapporté par at-Tawḍīḥ, cité par al-Ḥaṭṭāb)", avis: "Il doit couvrir ce qu'il peut de sa ʿawra.", statut: "non_precise" },
+      { auteur: "Al-Kāfī (rapporté par al-Mawwāq)", avis: "Il couvre l'avant.", statut: "non_precise" },
+      { auteur: "Certains de « nos compagnons » (rapporté par al-Kāfī)", avis: "Il couvre celle qu'il veut.", statut: "non_precise" },
+      { auteur: "Al-Ṭurṭūshī (rapporté par al-Mawwāq)", avis: "Il couvre l'arrière.", statut: "non_precise" }
+    ],
+    muatamad: "Non tranché : al-Dasūqī dit qu'aucun des trois avis n'est mashhūr ni préféré (« قَوْلٌ مَشْهُورٌ وَلَا مُرَجِّحٌ ») ; il juge plus apparent de couvrir l'avant (« وَالظَّاهِرُ مِنْهَا أَنَّهُ يَسْتُرُ الْقُبُلَ »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb ne commente que la première partie du segment, par la citation d'at-Tawḍīḥ (chapitre du tayammum) : l'obligation de couvrir ce qu'on peut."
+    ],
+    divergences: [
+      "Complément — l'ordre des trois avis. Al-Dardīr : « وَثَانِيهَا الْقُبُلُ وَأَوَّلُهَا الدُّبُرُ » ; al-Kharashī : « وَلَمَّا لَمْ يَكُنْ فِي ذَلِكَ مَشْهُورٌ وَلَا قَوْلٌ مُرَجَّحٌ », comme al-Dasūqī.",
+      "Point à comparer — le mur ou l'arbre. Al-Dasūqī, d'après al-Bisāṭī : avec un mur derrière soi, on couvre l'avant de l'étoffe, d'un commun accord ; « وَتَعَقَّبَهُ تت » (sigle non défini dans la liste d'al-Dasūqī) : les avis valent dans tous les cas."
+    ],
+    exemple: "Après un naufrage, un homme n'a qu'un morceau d'étoffe assez grand pour une seule partie intime. Il doit au moins couvrir ce qu'il peut ; selon al-Dasūqī, il vaut mieux couvrir l'avant, qui est toujours visible.",
+    erreurs_frequentes: [
+      "Croire qu'on peut laisser tout découvert faute de couvrir le tout : on couvre ce qu'on peut.",
+      "Croire que Khalīl donne un avis répandu : il cite trois avis sans en retenir un.",
+      "Ignorer le cas du mur, qui permet de couvrir les deux d'un commun accord (al-Bisāṭī)."
+    ],
+    termes: [
+      { ar: "فَرْج", translit: "farj", def: "Partie intime (l'avant ou l'arrière)." },
+      { ar: "قُبُل", translit: "qoubul", def: "Partie intime de devant." },
+      { ar: "دُبُر", translit: "doubour", def: "Partie intime de derrière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un naufragé n'a qu'un petit morceau d'étoffe. Doit-il s'en couvrir ?", choix: ["Non, puisqu'il ne couvre pas tout", "C'est seulement recommandé", "Oui, il couvre ce qu'il peut", "Seulement s'il prie en groupe"], bonne: 2, explication: "« يَجِبُ عَلَيْهِ سِتْرُ مَا قَدَرَ مِنْ عَوْرَتِهِ »." },
+      { q: "Selon l'avis que Khalīl cite en troisième, que fait-il ?", choix: ["Il choisit", "Il couvre forcément l'arrière", "Il couvre forcément l'avant", "Il ne prie pas"], bonne: 0, explication: "« فَثَالِثُهَا يُخَيَّرُ »." },
+      { q: "Selon al-Dasūqī, y a-t-il un avis mashhūr parmi les trois ?", choix: ["Oui, l'arrière", "Oui, l'avant", "Oui, le choix", "Non"], bonne: 3, explication: "« وَلَمَّا لَمْ يَكُنْ فِي تِلْكَ الْأَقْوَالِ قَوْلٌ مَشْهُورٌ »." },
+      { q: "Quelle partie al-Dasūqī juge-t-il plus apparent de couvrir, et pourquoi ?", choix: ["L'arrière, parce qu'il est plus grave", "L'avant, parce qu'il est toujours visible", "Aucune", "Celle de droite"], bonne: 1, explication: "« وَالظَّاهِرُ مِنْهَا أَنَّهُ يَسْتُرُ الْقُبُلَ لِأَنَّهُ ظَاهِرٌ دَائِمًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "507" },
+    alertes: [
+      "Le « ص » de Mawāhib (569/506) s'arrête à « لِأَحَدِ فَرْجَيْهِ » ; « فَثَالِثُهَا يُخَيَّرُ » est complété d'après le Mukhtaṣar seul (11355/32), al-Dardīr (21604/220), et al-Kharashī (91/252) ; al-Mawwāq (21611/409) cite « وَمَنْ لَمْ يَجِدْ إلَّا سَاتِرًا » (n° 918).",
+      "Le Mukhtaṣar seul (11355/32) imprime la suite du faṣl sans voyelles ni ordre de segments : les segments « وَمَنْ عَجَزَ … » et « وَإِنْ كَانَ لِعُرَاةٍ … » y figurent, absents du « ص » (fiches 16b, 16c, 17b).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 220–221 (Shamela 21604, pages 219–220)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-04-16b",
+    kitab: "sal", bab: "01", fasl: "04", ordre: 16,
+    titre: "Qui ne peut se couvrir prie nu, avec inclinaison et prosternation",
+    titre_ar: "وَمَنْ عَجَزَ صَلَّى عُرْيَانًا",
+    objectif: "Savoir que celui qui ne peut se couvrir prie nu, sans laisser la prière, et pourquoi la prière ne tombe pas comme pour celui qui n'a ni eau ni terre.",
+    matn: "وَمَنْ عَجَزَ صَلَّى عُرْيَانًا",
+    regle_pratique: "Celui qui n'a rien pour se couvrir doit prier nu, avec inclinaison et prosternation ; selon l'avis retenu, il refait dans le temps s'il trouve ensuite un vêtement (voir la fiche 09c).",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Reprise dans le temps selon l'avis retenu (al-Dardīr : « وَأَعَادَ بِوَقْتٍ عَلَى الْمَذْهَبِ وَقَدْ مَرَّ »)."
+    },
+    explication: "Ce segment manque au « ص » de Mawāhib ; al-Ḥaṭṭāb n'en traite que par renvoi (« لَا عَاجِزَ صَلَّى عُرْيَانًا », fiche 09c). La fiche suit al-Dardīr et al-Dasūqī.\n\nAl-Dardīr : il prie nu « وُجُوبًا وَأَعَادَ بِوَقْتٍ عَلَى الْمَذْهَبِ وَقَدْ مَرَّ ». Al-Dasūqī : « أَيْ عَنْ كُلِّ مَا يَجِبُ الِاسْتِتَارُ بِهِ » ; il prie « أَيْ بِالرُّكُوعِ وَالسُّجُودِ ».\n\nPourquoi la prière ne tombe-t-elle pas, alors qu'elle tombe pour qui n'a pas de quoi se purifier ? Al-Dasūqī : « إنَّ الْفَرْقَ أَنَّ الطَّهَارَةَ شَرْطٌ فِي الْوُجُوبِ وَالصِّحَّةِ مَعًا », alors que couvrir sa ʿawra « فَهُوَ شَرْطٌ فِي الصِّحَّةِ إنْ ذَكَرَ وَقَدَرَ ».",
+    aqwal: [
+      { auteur: "Al-Dardīr", avis: "Il prie nu, obligatoirement, et refait dans le temps selon l'avis de l'école.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : prière nue obligatoire, avec inclinaison et prosternation (al-Dardīr : « وُجُوبًا » ; al-Dasūqī : « أَيْ بِالرُّكُوعِ وَالسُّجُودِ ») ; reprise dans le temps « عَلَى الْمَذْهَبِ » (voir la divergence de la fiche 09c).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment ; au segment 17, il rappelle que celui qui ne trouve un vêtement qu'après la prière ne refait pas, « كَمَا تَقَدَّمَ فِي قَوْلِهِ لَا عَاجِزَ صَلَّى عُرْيَانًا »."
+    ],
+    divergences: [
+      "Divergence — la reprise. Al-Ḥaṭṭāb (fiche 09c et segment 17) : pas de reprise pour qui trouve un vêtement après la prière (Ibn al-Qāsim, samāʿ de ʿĪsā). Al-Dardīr : « وَأَعَادَ بِوَقْتٍ عَلَى الْمَذْهَبِ وَقَدْ مَرَّ »."
+    ],
+    exemple: "Un voyageur dépouillé de ses vêtements arrive à l'heure de la prière sans rien pour se couvrir : il prie nu, debout, en s'inclinant et en se prosternant. S'il trouve un vêtement avant la fin du temps, il refait selon l'avis retenu par al-Dardīr.",
+    erreurs_frequentes: [
+      "Croire qu'on laisse la prière faute de vêtement, comme celui qui n'a ni eau ni terre.",
+      "Croire qu'on prie nu par simples gestes : al-Dasūqī dit « بِالرُّكُوعِ وَالسُّجُودِ ».",
+      "Oublier la divergence sur la reprise (fiche 09c)."
+    ],
+    termes: [
+      { ar: "عُرْيَان", translit: "ʿouryân", def: "Nu, sans vêtement." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un voyageur n'a absolument rien pour se couvrir à l'heure de la prière. Que fait-il ?", choix: ["Il prie nu", "Il laisse la prière", "Il attend d'avoir un vêtement, même après le temps", "Il prie seulement par la pensée"], bonne: 0, explication: "« وَمَنْ عَجَزَ صَلَّى عُرْيَانًا » ; al-Dardīr : « وُجُوبًا »." },
+      { q: "Comment prie-t-il ?", choix: ["Assis, par gestes", "Couché", "Avec inclinaison et prosternation", "Sans réciter"], bonne: 2, explication: "Al-Dasūqī : « أَيْ بِالرُّكُوعِ وَالسُّجُودِ »." },
+      { q: "Pourquoi la prière ne tombe-t-elle pas pour lui, selon al-Dasūqī ?", choix: ["Parce qu'il est en voyage", "Parce que couvrir sa ʿawra n'est une condition de validité que si l'on s'en souvient et le peut", "Parce que la nudité est permise", "Parce qu'il refera toujours"], bonne: 1, explication: "« فَهُوَ شَرْطٌ فِي الصِّحَّةِ إنْ ذَكَرَ وَقَدَرَ »." },
+      { q: "Selon al-Dardīr, s'il trouve un vêtement avant la fin du temps…", choix: ["il ne fait rien", "il refait toujours", "il jeûne un jour", "il refait dans le temps"], bonne: 3, explication: "« وَأَعَادَ بِوَقْتٍ عَلَى الْمَذْهَبِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "507 (segment absent du commentaire)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib et du squelette : ajouté au plan (v2.05) ; matn d'après le Mukhtaṣar seul (11355/32), Ibn Ghāzī (14605/65), al-Dardīr (21604/220) et al-Mawwāq (21611/409) (n° 919).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 221 (Shamela 21604, page 220)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-04-16c",
+    kitab: "sal", bab: "01", fasl: "04", ordre: 16,
+    titre: "Plusieurs personnes nues : dans l'obscurité, ensemble ; sinon séparées ; sinon debout, regard baissé",
+    titre_ar: "فَإِنْ اجْتَمَعُوا بِظَلَامٍ فَكَالْمَسْتُورِينَ وَإِلَّا تَفَرَّقُوا فَإِنْ لَمْ يُمْكِنْ صَلَّوْا قِيَامًا غَاضِّينَ إمَامُهُمْ وَسْطَهُمْ",
+    objectif: "Savoir comment prient plusieurs personnes nues réunies : dans l'obscurité, en groupe ; à la lumière, séparées ; et si c'est impossible, en groupe, debout, le regard baissé, l'imam au milieu.",
+    matn: "فَإِنْ اجْتَمَعُوا بِظَلَامٍ فَكَالْمَسْتُورِينَ وَإِلَّا تَفَرَّقُوا فَإِنْ لَمْ يُمْكِنْ صَلَّوْا قِيَامًا غَاضِّينَ إمَامُهُمْ وَسْطَهُمْ",
+    regle_pratique: "Des gens nus réunis dans l'obscurité prient comme des gens couverts, l'imam devant ; à la lumière, ils se séparent et prient chacun seul ; s'ils ne peuvent se séparer, ils prient en groupe, debout, en un seul rang, le regard baissé, l'imam au milieu d'eux.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Séparation négligée : al-Dardīr cite une reprise toujours, « وَفِيهِ نَظَرٌ » ; al-Dasūqī préfère la reprise dans le temps ; regard non baissé : la prière n'est pas annulée selon al-Dardīr."
+    },
+    explication: "Ce segment manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī et al-Mawwāq.\n\nDans l'obscurité, ils sont « فَكَالْمَسْتُورِينَ » ; al-Dardīr : « وَيَجِبُ عَلَيْهِمْ تَحْصِيلُهُ بِطَفْءِ السِّرَاجِ إلَّا لِضَرُورَةٍ ». Al-Dasūqī : ils prient avec station debout, inclinaison et prosternation, « وَيَتَقَدَّمُهُمْ إمَامُهُمْ ».\n\nÀ la lumière, ils se séparent obligatoirement, si c'est possible, et prient seuls. La Mudawwana (par al-Mawwāq) : « صَلَّوْا أَفْذَاذًا مُتَبَاعِدِينَ قِيَامًا يَرْكَعُونَ وَيَسْجُدُونَ وَلَا يُؤَمُّونَ ».\n\nS'ils ne peuvent se séparer (crainte pour leurs biens ou leur vie, lieu étroit comme un bateau), ils prient en groupe, debout, avec inclinaison et prosternation, « صَفًّا وَاحِدًا », le regard baissé (غَضُّ الْبَصَرِ, ghaḍḍ al-baṣar), l'imam au milieu. Al-Dasūqī : le groupe vaut mieux, car séparés ils se verraient autant.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, rapportée par al-Mawwāq)", avis: "Sans vêtements, ils prient seuls, éloignés, debout, avec inclinaison et prosternation, sans imam ; dans l'obscurité, ils se réunissent et leur imam les précède.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (rapporté par al-Mawwāq)", avis: "S'ils ne peuvent s'éloigner : deux avis, assis par gestes, ou debout le regard baissé.", statut: "non_precise" },
+      { auteur: "ʿAj (sigle عج, rapporté par al-Dasūqī)", avis: "S'ils ne se séparent pas alors qu'ils le peuvent, ils refont toujours.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : prière debout avec inclinaison et prosternation, en groupe, regard baissé, quand on ne peut se séparer (al-Dasūqī : « هُوَ الْمُعْتَمَدُ خِلَافًا لِمَنْ قَالَ يُصَلُّونَ مِنْ جُلُوسٍ بِالْإِيمَاءِ ») ; pour la séparation négligée, al-Dasūqī préfère la reprise dans le temps (« فَالْأَحْسَنُ مَا قَالَهُ غَيْرُهُ »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment (absent du « ص » de Mawāhib)."
+    ],
+    divergences: [
+      "Divergence — la séparation négligée. Al-Dardīr : « فَإِنْ تَرَكُوهُ أَعَادُوا أَبَدًا فِيمَا يَظْهَرُ كَذَا قِيلَ وَفِيهِ نَظَرٌ » ; al-Dasūqī : « قَائِلُهُ عج وَمَنْ تَبِعَهُ » ; il préfère la reprise dans le temps, d'après son maître al-ʿAdawī, car la séparation est « أَمْرًا وَاجِبًا لَيْسَ بِشَرْطٍ ».",
+      "Divergence — l'obscurité négligée. Al-Dasūqī : on a dit que leur prière est nulle s'ils ne font pas l'obscurité alors qu'ils le peuvent ; « وَالْحَقُّ أَنَّهَا صَحِيحَةٌ وَإِنَّمَا يُعِيدُونَ فِي الْوَقْتِ ».",
+      "Point à comparer — debout ou assis. Ibn ʿArafa (par al-Mawwāq) rapporte deux avis ; al-Dasūqī retient la prière debout et objecte à al-Bisāṭī, qui parle de gestes debout : « وَلَمْ يَقُلْ أَحَدٌ إنَّهُمْ يُصَلُّونَ قِيَامًا بِالْإِيمَاءِ ».",
+      "Complément — le regard non baissé. Al-Dardīr : « فَإِنْ لَمْ يَغُضُّوا لَمْ تَبْطُلْ فِيمَا يَظْهَرُ » ; al-Dasūqī : c'est ce qu'a approuvé « بْن » (al-Bunānī), contre ʿAj (sigle عج) ; même le regard volontaire n'annule pas selon l'avis retenu, sauf plaisir (fiche 15)."
+    ],
+    exemple: "Après un naufrage, cinq hommes nus sont sur un petit radeau et ne peuvent s'éloigner. Ils prient ensemble, debout, en un seul rang, le regard baissé, l'imam au milieu d'eux. S'ils étaient sur une plage la nuit, sans lumière, ils prieraient comme des gens habillés, l'imam devant.",
+    erreurs_frequentes: [
+      "Croire qu'ils prient assis par gestes : l'avis retenu est debout, avec inclinaison et prosternation.",
+      "Placer l'imam devant quand on ne peut se séparer : il se met au milieu, en un seul rang.",
+      "Croire que ne pas baisser le regard annule la prière : non, selon al-Dardīr et al-Dasūqī."
+    ],
+    termes: [
+      { ar: "غَضُّ الْبَصَرِ", translit: "ghaḍḍ al-baṣar", def: "Fait de baisser le regard pour ne pas voir ce qui est interdit." },
+      { ar: "أَفْذَاذ", translit: "afdhâdh", def: "Ceux qui prient chacun seul, sans imam." }
+    ],
+    quiz: [
+      { q: "Mise en situation : cinq hommes nus sur un radeau ne peuvent s'éloigner les uns des autres. Comment prient-ils ?", choix: ["Chacun seul, assis par gestes", "En groupe, debout, en un rang, regard baissé, l'imam au milieu", "Ils ne prient pas", "En groupe, l'imam devant"], bonne: 1, explication: "« فَإِنْ لَمْ يُمْكِنْ صَلَّوْا قِيَامًا غَاضِّينَ إمَامُهُمْ وَسْطَهُمْ »." },
+      { q: "Ils sont réunis dans une obscurité complète. Comment prient-ils ?", choix: ["Séparés", "Assis", "Sans inclinaison", "Comme des gens couverts, l'imam devant"], bonne: 3, explication: "« فَكَالْمَسْتُورِينَ » ; al-Dasūqī : « وَيَتَقَدَّمُهُمْ إمَامُهُمْ »." },
+      { q: "En plein jour, s'ils peuvent s'éloigner, que font-ils ?", choix: ["Ils se séparent et prient chacun seul", "Ils prient en groupe", "Ils attendent la nuit", "Ils prient assis"], bonne: 0, explication: "« وَإِلَّا تَفَرَّقُوا » ; la Mudawwana : « صَلَّوْا أَفْذَاذًا مُتَبَاعِدِينَ »." },
+      { q: "Selon al-Dasūqī, que doivent-ils s'ils ne se séparent pas alors qu'ils le pouvaient ?", choix: ["Rien", "Refaire toujours", "Refaire dans le temps", "Une prosternation d'oubli"], bonne: 2, explication: "« فَالْأَحْسَنُ مَا قَالَهُ غَيْرُهُ » : reprise dans le temps." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "507 (segment absent du commentaire)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib et du squelette : ajouté au plan (v2.05) ; matn d'après al-Mawwāq (21611/409 : « إمَامُهُمْ وَسْطَهُمْ »), al-Dardīr (21604/220 : « بِسُكُونِ السِّينِ »), le Mukhtaṣar seul (11355/32) et Ibn Ghāzī (14605/65), qui impriment « وَسَطَهُمْ » (n° 919, n° 920).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 221–222 (Shamela 21604, pages 220–221)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-04-17",
+    kitab: "sal", bab: "01", fasl: "04", ordre: 17,
+    titre: "Affranchie pendant la prière, ou vêtement trouvé : se couvrir si c'est proche",
+    titre_ar: "فَإِنْ عَلِمَتْ فِي صَلَاةٍ بِعِتْقٍ مَكْشُوفَةُ رَأْسٍ أَوْ وَجَدَ عُرْيَانٌ ثَوْبًا اسْتَتَرَا إنْ قَرُبَ وَإِلَّا أَعَادَا بِوَقْتٍ",
+    objectif: "Savoir ce que font, pendant la prière, la servante qui apprend son affranchissement la tête découverte et la personne nue qui trouve un vêtement.",
+    matn: "فَإِنْ عَلِمَتْ فِي صَلَاةٍ بِعِتْقٍ مَكْشُوفَةُ رَأْسٍ أَوْ وَجَدَ عُرْيَانٌ ثَوْبًا اسْتَتَرَا إنْ قَرُبَ وَإِلَّا أَعَادَا بِوَقْتٍ",
+    regle_pratique: "La servante qui apprend en prière qu'elle est affranchie, la tête découverte, et la personne nue qui trouve un vêtement pendant la prière se couvrent sans interrompre la prière si le voile ou le vêtement est proche ; sinon, elles achèvent leur prière et la refont dans le temps.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'ils ne se couvrent pas alors que c'est proche : reprise dans le temps, recommandée (al-Dardīr : « أَعَادَا نَدْبًا بِوَقْتٍ »)."
+    },
+    explication: "Al-Ḥaṭṭāb explique : si la servante apprend son affranchissement en prière, « فَإِنَّهَا تَسْتُرُ رَأْسَهَا إنْ وَجَدَتْ عِنْدَهَا شَيْئًا قَرِيبًا » ; sinon, « فَإِنَّهَا تُكْمِلُ صَلَاتَهَا وَتُعِيدُ فِي الْوَقْتِ ». De même pour celui qui prie nu et trouve un vêtement. S'il ne trouve un vêtement qu'après la prière, « فَلَا إعَادَةَ عَلَيْهِ » ; Ibn al-Qāsim, sur le naufragé : « لَا يُعِيدُ الصَّلَاةَ » ; Ibn Rushd : « هَذَا صَحِيحٌ ».\n\nAl-Dardīr fixe la proximité : « كَقُرْبِ الْمَشْيِ لِلسُّتْرَةِ يَدِبُّ كَالصَّفَّيْنِ » ; il comprend « وَإِلَّا » autrement : s'ils ne se couvrent pas alors que c'est proche, « أَعَادَا نَدْبًا بِوَقْتٍ ».\n\nAl-Dasūqī : si elle apprend l'affranchissement avant d'entrer en prière, c'est la règle de la fiche 04b ; et, à la différence de celui qui trouve de l'eau après son tayammum, on peut ici obtenir la condition sans annuler la prière.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (samāʿ de ʿĪsā, rapporté par al-Ḥaṭṭāb)", avis: "Le naufragé qui a prié nu puis trouve un vêtement dans le temps ne refait pas.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (rapporté par al-Mawwāq)", avis: "La servante affranchie pendant la prière qui ne trouve ni n'atteint de voile ne refait pas ; si elle pouvait le prendre et ne l'a pas pris, elle refait dans le temps ; de même la personne nue.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (samāʿ de Mūsā b. Muʿāwiya, rapporté par al-Dasūqī)", avis: "Si le vêtement est loin, ils achèvent et refont dans le temps.", statut: "non_precise" },
+      { auteur: "Saḥnūn (rapporté par al-Dasūqī)", avis: "La personne nue qui trouve un vêtement interrompt sa prière dans tous les cas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : se couvrir si c'est proche, sans interrompre (al-Dasūqī : « وَمَا ذَكَرَهُ الْمُصَنِّفُ مِنْ التَّفْصِيلِ بَيْنَ قُرْبِ السَّاتِرِ وَبُعْدِهِ هُوَ الْمُعْتَمَدُ ») ; pour le cas éloigné, deux avis sur la reprise (voir la divergence).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : celui qui ne trouve un vêtement qu'après la prière ne refait pas, « كَمَا تَقَدَّمَ فِي قَوْلِهِ لَا عَاجِزَ صَلَّى عُرْيَانًا » (fiche 09c) ; Ibn Rushd en donne la raison : l'obligation était tombée au moment où il a prié, « إذْ هُوَ وَقْتُ الْوُجُوبِ عَلَى الصَّحِيحِ مِنْ الْأَقْوَالِ »."
+    ],
+    divergences: [
+      "Divergence — le sens de « وَإِلَّا ». Al-Ḥaṭṭāb : si le voile n'est pas proche, elle achève et refait dans le temps. Al-Dardīr : « وَإِلَّا يَسْتَتِرَا مَعَ الْقُرْبِ أَعَادَا نَدْبًا بِوَقْتٍ ».",
+      "Divergence — le vêtement éloigné. Al-Dasūqī : ils achèvent puis refont dans le temps, « كَمَا فِي ح » (al-Ḥaṭṭāb), avis d'Ibn al-Qāsim dans le samāʿ de Mūsā ; ou ils achèvent sans reprise, « وَاسْتَظْهَرَهُ طفى » (Muṣṭafā ar-Rammāṣī), avis d'Ibn al-Qāsim dans le samāʿ de ʿĪsā, que préfère Ibn al-Ḥājib ; Saḥnūn : il interrompt. Al-Mawwāq rapporte d'Ibn al-Qāsim, pour la servante qui ne trouve ni n'atteint de voile : « لَمْ تُعِدْ ».",
+      "Complément — la servante. Al-Dasūqī : « مَكْشُوفَةُ رَأْسٍ » vaut aussi pour la jambe, la poitrine ou le cou, que la servante peut découvrir."
+    ],
+    exemple: "Une servante prie la tête découverte et apprend pendant la prière que son maître l'a affranchie : si un voile est à portée, à la distance d'un ou deux rangs, elle le prend et continue sa prière ; s'il n'y en a pas, elle achève et la refait tant que le temps n'est pas passé.",
+    erreurs_frequentes: [
+      "Croire qu'il faut interrompre la prière pour se couvrir : on se couvre sans l'interrompre si c'est proche.",
+      "Croire qu'on refait la prière si l'on ne trouve le vêtement qu'après : al-Ḥaṭṭāb dit que non.",
+      "Confondre ce cas avec celui de l'eau trouvée après le tayammum, où l'on continue sans rien prendre."
+    ],
+    termes: [
+      { ar: "عِتْق", translit: "ʿitq", def: "Affranchissement d'un esclave." }
+    ],
+    quiz: [
+      { q: "Mise en situation : une servante en prière, tête découverte, apprend qu'elle est affranchie ; un voile est à un pas. Que fait-elle ?", choix: ["Elle interrompt et recommence", "Elle ne fait rien", "Elle termine puis refait toujours", "Elle prend le voile et continue"], bonne: 3, explication: "« اسْتَتَرَا إنْ قَرُبَ »." },
+      { q: "Et s'il n'y a pas de voile à proximité, selon al-Ḥaṭṭāb ?", choix: ["Elle interrompt", "Elle achève et refait dans le temps", "Elle refait toujours", "Rien n'est dû"], bonne: 1, explication: "« فَإِنَّهَا تُكْمِلُ صَلَاتَهَا وَتُعِيدُ فِي الْوَقْتِ »." },
+      { q: "Un homme qui a prié nu trouve un vêtement après la fin de sa prière. Refait-il ?", choix: ["Oui, dans le temps", "Oui, toujours", "Non", "Seulement s'il était imam"], bonne: 2, explication: "« فَلَا إعَادَةَ عَلَيْهِ » ; Ibn Rushd : « هَذَا صَحِيحٌ »." },
+      { q: "Selon al-Dardīr, jusqu'où le vêtement est-il « proche » ?", choix: ["Comme la distance d'un ou deux rangs", "Dans la même ville", "À un jour de marche", "Seulement s'il le touche"], bonne: 0, explication: "« كَقُرْبِ الْمَشْيِ لِلسُّتْرَةِ يَدِبُّ كَالصَّفَّيْنِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "507" },
+    alertes: [
+      "Corrigé : le lemme de Mawāhib (569/506) porte « مَكْشُوفَةَ رَأْسٍ » ; al-Dardīr précise « فَاعِلُ عَلَمَتْ », et le Mukhtaṣar seul (11355/32), Ibn Ghāzī (14605/65) et al-Mawwāq (21611/409) portent « مَكْشُوفَةُ » ; matn et titre du plan corrigés (n° 921).",
+      "Variante : « فَإِنْ عَلِمَتْ » (Mawāhib, Ibn Ghāzī, al-Mawwāq) / « وَإِنْ عَلِمَتْ » (Mukhtaṣar seul, al-Dardīr) ; lemme de Mawāhib gardé.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 222 (Shamela 21604, page 221)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-04-17b",
+    kitab: "sal", bab: "01", fasl: "04", ordre: 17,
+    titre: "Un seul vêtement pour plusieurs personnes nues ; le prêter",
+    titre_ar: "وَإِنْ كَانَ لِعُرَاةٍ ثَوْبٌ صَلَّوْا أَفْذَاذًا وَلِأَحَدِهِمْ نُدِبَ لَهُ إعَارَتُهُمْ",
+    objectif: "Savoir comment prient plusieurs personnes nues qui ont un seul vêtement, et ce que doit celui à qui il appartient.",
+    matn: "وَإِنْ كَانَ لِعُرَاةٍ ثَوْبٌ صَلَّوْا أَفْذَاذًا وَلِأَحَدِهِمْ نُدِبَ لَهُ إعَارَتُهُمْ",
+    regle_pratique: "Des gens nus qui ont ensemble un seul vêtement prient l'un après l'autre avec lui, chacun seul ; s'il appartient à l'un d'eux, il lui est recommandé de le leur prêter après sa prière, et obligatoire si le vêtement est plus grand que ce qu'il lui faut.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Prêt recommandé ; obligatoire s'il y a un surplus (al-Dasūqī, d'après Ibn Rushd)."
+    },
+    explication: "Ce segment manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī et al-Mawwāq.\n\nAl-Dardīr : s'ils possèdent le vêtement, ou son usage, ils prient avec lui « وَاحِدٌ بَعْدَ وَاحِدٍ إنْ اتَّسَعَ الْوَقْتُ وَإِلَّا فَالظَّاهِرُ الْقُرْعَةُ », le tirage au sort (قُرْعَة, qourʿa). Al-Dasūqī : chacun est alors capable de se couvrir, « وَلَا يَجُوزُ لِلْقَادِرِ أَنْ يُصَلِّيَ عُرْيَانًا ».\n\nS'il appartient à l'un d'eux : « نُدِبَ لَهُ إعَارَتُهُمْ », après avoir prié avec ; il reste nu jusqu'à ce qu'ils aient prié. Al-Dasūqī : celui qui l'emprunte doit l'accepter, « وَلَوْ تَحَقَّقَ الْمِنَّةُ » ; le prêt n'est pas obligatoire, car nul ne doit se découvrir pour couvrir un autre ; mais s'il y a un surplus, « وَجَبَ إعَارَتُهُمْ ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (rapporté par al-Mawwāq)", avis: "S'ils trouvent un vêtement, ils prient avec lui chacun seul ; personne ne les dirige avec lui.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (rapporté par Ibn ʿArafa et al-Dasūqī)", avis: "Si le vêtement dépasse ce qu'il faut à son propriétaire, celui-ci est contraint de le prêter.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (rapporté par Ibn ʿArafa et al-Dasūqī)", avis: "Le prêt est seulement recommandé ; al-Dasūqī : « وَهُوَ ضَعِيفٌ ».", statut: "qawl" },
+      { auteur: "Aṭ-Ṭirāz (rapporté par al-Mawwāq)", avis: "S'il n'a pas d'autre vêtement, il est recommandé de le donner à un autre pour qu'il prie avec.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : prêt recommandé (« نُدِبَ لَهُ إعَارَتُهُمْ ») ; obligatoire s'il y a un surplus, « كَمَا قَالَ ابْنُ رُشْدٍ وَهُوَ الْمُعْتَمَدُ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment (absent du « ص » de Mawāhib)."
+    ],
+    divergences: [
+      "Divergence — le vêtement avec surplus. Ibn Rushd : prêt obligatoire ; al-Lakhmī : recommandé. Al-Dasūqī : « وَجَبَ إعَارَتُهُمْ أَيْ كَمَا قَالَ ابْنُ رُشْدٍ وَهُوَ الْمُعْتَمَدُ » ; « وَقَالَ اللَّخْمِيُّ تُسْتَحَبُّ الْإِعَارَةُ وَهُوَ ضَعِيفٌ ».",
+      "Complément — qui passe en premier. Al-Dasūqī, d'après « بْن » (al-Bunānī) : si les uns possèdent le vêtement et les autres son usage, celui qui en a l'usage passe d'abord ; si le temps est court, tirage au sort ; s'il ne suffit pas au tirage, « فَالظَّاهِرُ تَرْكُهَا وَيُصَلُّونَ عُرَاةً »."
+    ],
+    exemple: "Trois rescapés n'ont qu'une chemise, celle d'Ahmed. Ahmed prie d'abord avec, puis il lui est recommandé de la prêter aux deux autres, qui prient l'un après l'autre ; s'il avait une grande couverture dont il pouvait céder une partie, il devrait la prêter.",
+    erreurs_frequentes: [
+      "Croire qu'ils prient ensemble avec un imam : ils prient chacun seul avec le vêtement.",
+      "Croire que le propriétaire doit prêter dans tous les cas : c'est recommandé, sauf s'il y a un surplus.",
+      "Croire qu'on peut refuser le prêt par fierté : al-Dasūqī dit qu'on doit l'accepter."
+    ],
+    termes: [
+      { ar: "قُرْعَة", translit: "qourʿa", def: "Tirage au sort." },
+      { ar: "إِعَارَة", translit: "iʿâra", def: "Prêt à usage, sans contrepartie." }
+    ],
+    quiz: [
+      { q: "Mise en situation : trois personnes nues ont un seul vêtement en commun, et le temps est large. Comment prient-elles ?", choix: ["Ensemble, nues", "Ensemble, l'une portant le vêtement comme imam", "L'une après l'autre avec le vêtement, chacune seule", "Elles ne prient pas"], bonne: 2, explication: "« صَلَّوْا أَفْذَاذًا » ; al-Dardīr : « وَاحِدٌ بَعْدَ وَاحِدٍ »." },
+      { q: "Et si le temps est trop court pour toutes ?", choix: ["On tire au sort", "Le plus âgé passe en premier", "Elles prient nues ensemble", "On refait plus tard"], bonne: 0, explication: "« وَإِلَّا فَالظَّاهِرُ الْقُرْعَةُ »." },
+      { q: "Le vêtement appartient à l'un d'eux et ne dépasse pas ce qu'il lui faut. Doit-il le prêter ?", choix: ["Oui, c'est obligatoire", "Non, c'est interdit", "C'est réprouvé", "C'est recommandé"], bonne: 3, explication: "« نُدِبَ لَهُ إعَارَتُهُمْ »." },
+      { q: "Selon al-Dasūqī, quand le prêt devient-il obligatoire ?", choix: ["Jamais", "Quand le vêtement dépasse ce qu'il faut au propriétaire", "Quand on le demande", "Le vendredi"], bonne: 1, explication: "« وَجَبَ إعَارَتُهُمْ أَيْ كَمَا قَالَ ابْنُ رُشْدٍ وَهُوَ الْمُعْتَمَدُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "507 (segment absent du commentaire)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib et du squelette : ajouté au plan (v2.05) ; matn d'après al-Dardīr (21604/221) et al-Mawwāq (21611/410) ; le Mukhtaṣar seul (11355/32) imprime « ندب ل إعارتهم » et Ibn Ghāzī (14605/65) « أو لأحدهم » (n° 919).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 222 (Shamela 21604, page 221)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-04-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "04",
+    titre: "Couvrir sa ʿawra pour la prière",
+    quiz: [
+      { q: "Mise en situation : un homme se rend compte, après la prière, qu'il a prié la ʿawra découverte alors qu'il pouvait se couvrir et s'en souvenait. Que dit l'avis retenu ?",
+        choix: ["Rien n'est dû", "Il refait dans le temps seulement", "Il fait une prosternation d'oubli", "Sa prière est nulle : couvrir sa ʿawra est une condition pour qui s'en souvient et le peut"],
+        bonne: 3,
+        explication: "Voir la fiche 01a : condition de validité pour qui s'en souvient et le peut, selon l'avis retenu." },
+      { q: "Quelle est la ʿawra de l'homme en prière ?",
+        choix: ["Du nombril au genou", "Seulement les parties intimes", "Tout le corps sauf le visage", "Le torse et les cuisses"],
+        bonne: 0,
+        explication: "Voir la fiche 03a." },
+      { q: "Mise en situation : une femme libre prie la poitrine découverte. Que fait-elle ?",
+        choix: ["Rien", "Elle refait toujours", "Elle refait dans le temps", "Elle fait une prosternation d'oubli"],
+        bonne: 2,
+        explication: "Voir la fiche 04b : la poitrine et les extrémités donnent une reprise dans le temps ; le ventre et la zone du nombril au genou, toujours." },
+      { q: "Un homme prie vêtu de soie pure alors qu'il a d'autres habits. Qu'en est-il ?",
+        choix: ["La prière est nulle", "Il pèche, la prière est valide, et il refait dans le temps", "C'est permis", "C'est seulement réprouvé"],
+        bonne: 1,
+        explication: "Voir les fiches 09b et 14a." },
+      { q: "Mise en situation : un homme prie dans un pantalon moulant, sans rien par-dessus. Statut ?",
+        choix: ["Réprouvé", "Interdit, la prière est nulle", "Obligatoire", "Recommandé"],
+        bonne: 0,
+        explication: "Voir la fiche 09d : le vêtement qui dessine la ʿawra est réprouvé, sauf s'il est plaqué par le vent." },
+      { q: "Une femme prie avec son niqâb. Qu'en dit l'école ?",
+        choix: ["La prière est nulle", "C'est obligatoire", "C'est recommandé", "C'est réprouvé, sans reprise"],
+        bonne: 3,
+        explication: "Voir la fiche 09e ; le lithâm de l'homme et de la femme aussi est réprouvé (fiche 11)." },
+      { q: "Mise en situation : pendant la prière, un fidèle regarde exprès la ʿawra découverte de l'imam, sans plaisir. Selon l'avis retenu par al-Dasūqī ?",
+        choix: ["Sa prière est nulle", "Sa prière reste valide, mais il a péché", "Il refait toujours", "Il doit quitter la prière"],
+        bonne: 1,
+        explication: "Voir la fiche 15 : al-Dasūqī retient al-Tūnisī ; al-Dardīr annulait la prière." },
+      { q: "Plusieurs personnes nues, en plein jour, ne peuvent s'éloigner les unes des autres. Comment prient-elles ?",
+        choix: ["Chacune seule, assise", "Elles ne prient pas", "En groupe, debout, en un rang, regard baissé, l'imam au milieu", "En groupe, l'imam devant"],
+        bonne: 2,
+        explication: "Voir la fiche 16c ; dans l'obscurité, elles prient comme des gens couverts." }
+    ]
+  }
+  /* FIN-UNITE-112 */
 ]);
