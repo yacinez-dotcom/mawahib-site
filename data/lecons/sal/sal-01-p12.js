@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 12 — v12.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 12 — v12.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-05 (se tourner vers la qibla), à partir de sal-01-05-01a (unité 113) — t. 1, p. 507 et suivantes.
@@ -7,6 +7,11 @@
            squelette du faṣl complété (plan v2.06 : dix segments absents du « ص » ajoutés) ; segment 01 découpé en 01a et 01b ;
            02b d'après al-Dardīr (segment absent du « ص ») ; matn de 02 et de 04 corrigés (n° 923, 924) ; témoins : al-Mawwāq
            (21611/410–411), le Mukhtaṣar seul (11355/33–34), Ibn Ghāzī (14605/66) ; anomalies n° 922 à 927.
+   v12.1 : unité 114 — sal-01-05-05, -06, -07, -07b, -07c, -07d, -08, -08b (Mawāhib, t. 1, p. 509–510 ; al-Dardīr /
+           al-Dasūqī, t. 1, p. 225–227) (2026-12-05) ; 07b, 07c, 07d, 08b d'après al-Dardīr (segments absents du « ص ») ;
+           matn de 05 complété (« بَدَلٌ », n° 927), de 07 et 08 corrigés (n° 931, 934) ; audit des n° 922 à 927 : fiche 02,
+           Ibn Rāshid pour « الصَّوَابُ الْمَنْعُ » (n° 925, d'après al-Dasūqī et al-Kharashī, 91/255) ; témoins : al-Kharashī et
+           al-ʿAdawī (91/256–258), al-Mawwāq (21611/411–413) ; anomalies n° 928 à 938.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -133,7 +138,7 @@ App.data.ajouterFiches([
     explication: "Le نَظَر (nazar) est, chez Khalīl, une question qu'un savant tardif laisse à examiner. L'اِجْتِهَاد (ijtihâd) est ici l'effort d'appréciation d'après des indices.\n\nAl-Dardīr : il s'agit de celui qui pourrait s'aligner, mais pour qui c'est pénible, « لِمَرَضٍ أَوْ كِبَرٍ » ; « (نَظَرٌ) أَيْ تَرَدُّدٌ وَالرَّاجِحُ الثَّانِي ». Al-Dasūqī : le second avis est « أَنَّهُ لَا بُدَّ مِنْ مُسَامَتَتِهِ لَهَا يَقِينًا ».\n\nAt-Tawḍīḥ (rapporté par al-Ḥaṭṭāb) : « وَالتَّرَدُّدُ حَكَاهُ ابْنُ شَاسٍ عَنْ بَعْضِ الْمُتَأَخِّرِينَ » ; Ibn Farḥūn : « قَالَ ابْنُ رُشْدٍ: الصَّوَابُ الْمَنْعُ ».\n\nCelui qui ne le peut d'aucune façon (malade grave, infirme, attaché) : « فَيَتَعَيَّنُ عَلَيْهِ الِاجْتِهَادُ فِي الْعَيْنِ اتِّفَاقًا » (al-Dardīr).",
     aqwal: [
       { auteur: "Certains savants tardifs (rapportés par Ibn Shās)", avis: "Hésitation : l'effort d'appréciation suffit-il à qui ne voit la Kaʿba qu'avec peine ?", statut: "non_precise" },
-      { auteur: "Ibn Rushd (rapporté par Ibn Farḥūn, cité par al-Ḥaṭṭāb)", avis: "Le plus juste est de l'interdire.", statut: "non_precise" },
+      { auteur: "Ibn Rāshid (lecture d'al-Dasūqī et d'al-Kharashī ; Mawāhib, par Ibn Farḥūn : « ابْنُ رُشْدٍ »)", avis: "Le plus juste est de l'interdire.", statut: "non_precise" },
       { auteur: "Avis rapporté sans attribution (al-Dasūqī)", avis: "L'effort d'appréciation suffit, pour éviter la gêne dans la religion.", statut: "non_precise" }
     ],
     muatamad: "Confirmé : al-Dardīr, « وَالرَّاجِحُ الثَّانِي » ; al-Dasūqī : « أَنَّهُ لَا بُدَّ مِنْ مُسَامَتَتِهِ لَهَا يَقِينًا وَلَا يَكْفِي الِاجْتِهَادُ ».",
@@ -142,7 +147,7 @@ App.data.ajouterFiches([
       "Al-Ḥaṭṭāb ne commente ce segment que par la phrase d'Ibn Farḥūn ; l'origine de l'hésitation (Ibn Shās) vient de la citation d'at-Tawḍīḥ sous le segment 01."
     ],
     divergences: [
-      "Point à comparer — qui a jugé l'interdiction plus juste. Ibn Farḥūn (par al-Ḥaṭṭāb) : « قَالَ ابْنُ رُشْدٍ: الصَّوَابُ الْمَنْعُ » ; al-Dasūqī : « وَصَوَّبَهُ ابْنُ رَاشِدٍ » (voir alertes).",
+      "Point à comparer — qui a jugé l'interdiction plus juste. Ibn Farḥūn (par al-Ḥaṭṭāb) : « قَالَ ابْنُ رُشْدٍ: الصَّوَابُ الْمَنْعُ » ; al-Dasūqī : « وَصَوَّبَهُ ابْنُ رَاشِدٍ » ; al-Kharashī : « ابْنُ رَاشِدٍ وَهُوَ الصَّوَابُ » (voir alertes).",
       "Complément — al-Dasūqī répond à une objection : l'obligation de se tenir debout tombe avec la peine, mais pas celle-ci, car « قَدْ يَفُوقُ الشَّرْطَ الرُّكْنُ فِي الْقُوَّةِ »."
     ],
     exemple: "Un vieil homme, à La Mecque, pourrait monter sur sa terrasse pour voir la Kaʿba, mais au prix d'un grand effort. Selon l'avis retenu, il doit quand même s'aligner avec certitude ; s'il en était totalement incapable, l'effort d'appréciation lui suffirait.",
@@ -159,12 +164,12 @@ App.data.ajouterFiches([
       { q: "Mise en situation : à La Mecque, un vieillard pourrait voir la Kaʿba depuis son toit, mais au prix d'une grande peine. Selon l'avis retenu ?", choix: ["Il doit s'aligner avec certitude", "L'effort d'appréciation lui suffit", "Il prie vers n'importe où", "Il est dispensé de prier"], bonne: 0, explication: "Al-Dardīr : « وَالرَّاجِحُ الثَّانِي » ; al-Dasūqī : « لَا بُدَّ مِنْ مُسَامَتَتِهِ لَهَا يَقِينًا »." },
       { q: "Que signifie « نَظَرٌ » dans ce segment selon al-Dardīr ?", choix: ["Un regard", "Une interdiction", "Une hésitation des savants", "Un avis répandu"], bonne: 2, explication: "« (نَظَرٌ) أَيْ تَرَدُّدٌ »." },
       { q: "Et celui qui ne peut d'aucune façon s'aligner (malade grave) ?", choix: ["Il ne prie pas", "Il prie vers l'est", "Il attend de guérir", "Il fait l'effort d'appréciation, d'un commun accord"], bonne: 3, explication: "« فَيَتَعَيَّنُ عَلَيْهِ الِاجْتِهَادُ فِي الْعَيْنِ اتِّفَاقًا »." },
-      { q: "Selon Ibn Farḥūn, qu'a jugé plus juste Ibn Rushd ?", choix: ["L'effort d'appréciation", "L'interdiction de l'effort d'appréciation", "Le choix libre", "La prière vers la direction générale"], bonne: 1, explication: "« قَالَ ابْنُ رُشْدٍ: الصَّوَابُ الْمَنْعُ »." }
+      { q: "Qu'a jugé plus juste Ibn Rāshid (nommé Ibn Rushd dans la citation d'Ibn Farḥūn) ?", choix: ["L'effort d'appréciation", "L'interdiction de l'effort d'appréciation", "Le choix libre", "La prière vers la direction générale"], bonne: 1, explication: "« قَالَ ابْنُ رُشْدٍ: الصَّوَابُ الْمَنْعُ » ; al-Kharashī : « ابْنُ رَاشِدٍ وَهُوَ الصَّوَابُ »." }
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "508" },
     alertes: [
       "Corrigé : le lemme de Mawāhib (569/507) porte « فَإِنْ شُقَّ » (passif) ; al-Dardīr (21604/222) et al-Mawwāq (21611/411) portent « فَإِنْ شَقَّ » ; matn et titre du plan corrigés (n° 923).",
-      "Ibn Rushd (Ibn Farḥūn par al-Ḥaṭṭāb) / Ibn Rāshid (al-Dasūqī) pour « الصَّوَابُ الْمَنْعُ » / « وَصَوَّبَهُ » : l'auteur reste incertain (n° 925).",
+      "Corrigé (audit de l'unité 114) : Ibn Farḥūn (par al-Ḥaṭṭāb) nomme « ابْنُ رُشْدٍ » ; al-Dasūqī (« وَصَوَّبَهُ ابْنُ رَاشِدٍ ») et al-Kharashī (91/255 : « ابْنُ رَاشِدٍ وَهُوَ الصَّوَابُ ») nomment Ibn Rāshid : la fiche suit leur lecture (n° 925).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 223 (Shamela 21604, page 222)."
     ],
     verification: "verifie"
@@ -326,6 +331,442 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 225–226 (Shamela 21604, pages 224–225)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-113 */
+  {
+    id: "sal-01-05-05",
+    kitab: "sal", bab: "01", fasl: "05", ordre: 5,
+    titre: "… même dans une litière : la direction de la route tient lieu de qibla",
+    titre_ar: "وَإِنْ بِمَحْمِلٍ بَدَلٌ",
+    objectif: "Savoir que le voyageur assis dans une litière sur sa monture garde la même facilité, et comment il prie sur sa monture.",
+    matn: "وَإِنْ بِمَحْمِلٍ بَدَلٌ",
+    regle_pratique: "Le voyageur qui remplit les conditions peut prier ses surérogatoires vers la direction de sa route même s'il est assis dans une litière (maḥmil) sur sa monture : cette direction remplace pour lui la qibla.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas de conséquence propre à la litière."
+    },
+    explication: "Le مَحْمِل (maḥmil) est la litière posée sur la monture. Al-Dardīr : « بِفَتْحِ الْمِيمِ الْأُولَى وَكَسْرِ الثَّانِيَةِ مَا يُرْكَبُ فِيهِ مِنْ شُقْدُفٍ وَنَحْوِهِ » ; avec les voyelles inverses, précise al-Dasūqī, le mot désigne le baudrier de l'épée (« فَهُوَ خَاصٌّ بِعَلَّاقَةِ السَّيْفِ »). Le بَدَل (badal) est ce qui tient lieu d'autre chose : « أَيْ عِوَضٌ عَنْ تَوَجُّهِ الْقِبْلَةِ » (al-Dardīr) ; al-ʿAdawī : « صَوْبَ مُبْتَدَأٌ وَقَوْلُهُ بَدَلٌ بِمَعْنَى عِوَضٌ خَبَرٌ عَنْ صَوْبٍ ». Al-Kharashī : « وَالْمَحْمِلُ كَالدَّابَّةِ ».\n\nLa posture dans la litière, d'après Ibn ʿArafa (cité par al-Ḥaṭṭāb) : « فَقِيَامُهُ تَرَبُّعٌ وَيَرْكَعُ كَذَلِكَ وَيَدَاهُ عَلَى رُكْبَتَيْهِ » ; pour la prosternation, « وَيُومِئُ بِالسُّجُودِ وَقَدْ ثَنَى رِجْلَيْهِ فَإِنْ لَمْ يَقْدِر أَوْمَأَ مُتَرَبِّعًا ». Dans le samāʿ d'Ibn al-Qāsim, celui qui se fatigue et allonge les jambes : « أَرْجُو خِفَّتَهُ » ; mais « وَلَا يُصَلِّي مُحَوِّلًا وَجْهَهُ لِدُبُرِ الْبَعِيرِ », et Ibn Rushd ajoute : « وَلَوْ كَانَ تَحَوُّلُهُ تِلْقَاءَ الْكَعْبَةِ ».\n\nSur toute monture, al-Dardīr permet de faire « مَا لَا يُسْتَغْنَى عَنْهُ مِنْ مَسْكِ عِنَانٍ وَتَحْرِيكِ رِجْلٍ وَضَرْبٍ بِسَوْطٍ » ; le geste de prosternation se fait vers le sol, « وَيُومِئُ لِلْأَرْضِ بِسُجُودِهِ لَا لِقَرَبُوسِ الدَّابَّةِ », sans que ce sol doive être pur, et il écarte son turban de son front.",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (cité par al-Ḥaṭṭāb et par al-Mawwāq)", avis: "Dans la litière, il se tient en tailleur pour la station debout et l'inclinaison, les mains sur les genoux, et fait la prosternation par geste, les jambes repliées ; s'il ne le peut pas, il fait le geste en tailleur.", statut: "non_precise" },
+      { auteur: "Samāʿ d'Ibn al-Qāsim (par Ibn ʿArafa, cité par al-Ḥaṭṭāb)", avis: "Allonger les jambes par fatigue : « أَرْجُو خِفَّتَهُ » ; ne pas prier le visage tourné vers l'arrière du chameau.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par Ibn ʿArafa, cité par al-Ḥaṭṭāb)", avis: "Il ne se tourne pas vers l'arrière du chameau, même si ce retournement le mettait face à la Kaʿba.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par Ibn ʿArafa, cité par al-Ḥaṭṭāb)", avis: "Il ne se prosterne pas sur le pommeau de la selle ; il peut frapper sa monture ou une autre ; il ne parle pas.", statut: "non_precise" },
+      { auteur: "Al-Dardīr", avis: "Dans la litière, il s'assied en tailleur, s'incline de même et se prosterne (sur le plancher de la litière, selon al-Dasūqī).", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour la règle : la direction de la route tient lieu de qibla, même dans une litière (al-Dardīr : « أَيْ عِوَضٌ عَنْ تَوَجُّهِ الْقِبْلَةِ »). Pour la prosternation dans la litière, voir les divergences : al-Dasūqī rapporte la position d'al-Dardīr sans la trancher (« كَذَا قَرَّرَ الشَّارِحُ »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī étend « وَنَحْوِهِ » à d'autres véhicules : « أَيْ كَمِحَفَّةٍ وَعَرَبَةٍ وَتَخْتَرْوَانٍ » ; al-ʿAdawī se demande si la miḥaffa est comme la litière ou comme le bateau, « وَالظَّاهِرُ الْأَوَّلُ ».",
+      "« الْقَرِينَانِ » (les deux compagnons, sans autre précision dans le passage) : « لَا بَأْسَ بِتَنْحِيَةِ وَجْهِهِ عَنْ الشَّمْسِ تَسْتَقْبِلُهُ » (al-Mawwāq : « أَرْجُو أَنْ لَا بَأْسَ »).",
+      "Al-Lakhmī rapporte : « يَرْفَعُ عِمَامَتَهُ عَنْ جَبْهَتِهِ إذَا أَوْمَأَ وَيَقْصِدُ الْأَرْضَ »."
+    ],
+    divergences: [
+      "La prosternation dans la litière. Ibn ʿArafa (par al-Ḥaṭṭāb et al-Mawwāq) : par geste, « وَيُومِئُ بِالسُّجُودِ » ; al-Dardīr : « وَيُجْلَسُ فِيهِ مُتَرَبِّعًا وَيَرْكَعُ كَذَلِكَ وَيَسْجُدُ », et al-Dasūqī précise : « أَيْ عَلَى أَرْضِ الْمَحْمَلِ وَلَا يُومِئُ بِالسُّجُودِ كَالرَّاكِبِ فِي غَيْرِ مَحْمَلٍ كَذَا قَرَّرَ الشَّارِحُ ».",
+      "Le geste vers le pommeau. Al-Dardīr : « لَا لِقَرَبُوسِ الدَّابَّةِ وِفَاقًا لِلَّخْمِيِّ » ; al-Dasūqī : « أَيْ خِلَافًا لِمَا فِي عبق » (ʿAbd al-Bāqī)."
+    ],
+    exemple: "Fatima fait un voyage de plusieurs jours, assise dans une litière sur un chameau. Elle peut prier ses surérogatoires vers la direction de la route, assise en tailleur. Elle ne se retourne pas vers l'arrière du chameau, même si la qibla s'y trouve.",
+    erreurs_frequentes: [
+      "Croire que la litière fait perdre la facilité accordée au voyageur monté.",
+      "Se retourner vers l'arrière de la monture pour faire face à la qibla : ce n'est pas permis, même dans ce cas (Ibn Rushd).",
+      "Faire le geste de prosternation vers le pommeau de la selle au lieu du sol."
+    ],
+    termes: [
+      { ar: "مَحْمِل", translit: "maḥmil", def: "Litière posée sur la monture, où l'on voyage assis." },
+      { ar: "بَدَل", translit: "badal", def: "Ce qui tient lieu d'autre chose (ici, la direction de la route au lieu de la qibla)." },
+      { ar: "شُقْدُف", translit: "shouqdouf", def: "Sorte de litière posée sur le chameau (exemple donné par al-Dardīr)." },
+      { ar: "قَرَبُوس", translit: "qarabous", def: "Pommeau : partie relevée de l'avant de la selle." },
+      { ar: "عِنَان", translit: "ʿinân", def: "Rênes de la monture." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Fatima, en voyage de qaṣr, est assise dans une litière sur un chameau. Peut-elle prier une surérogatoire vers la direction de la route ?", choix: ["Non, la litière l'oblige à faire face à la qibla", "Oui, la direction de la route tient lieu de qibla", "Seulement si la litière est arrêtée", "Seulement le witr"], bonne: 1, explication: "« وَإِنْ بِمَحْمِلٍ بَدَلٌ » ; al-Dardīr : « أَيْ عِوَضٌ عَنْ تَوَجُّهِ الْقِبْلَةِ »." },
+      { q: "Selon Ibn ʿArafa, comment se tient-il « debout » dans sa litière ?", choix: ["Debout, appuyé", "À genoux", "Allongé", "Assis en tailleur"], bonne: 3, explication: "« فَقِيَامُهُ تَرَبُّعٌ »." },
+      { q: "Il voudrait se retourner vers l'arrière du chameau parce que la qibla est de ce côté. Que dit Ibn Rushd ?", choix: ["Il ne le fait pas, même dans ce cas", "Il doit le faire", "C'est recommandé", "C'est permis s'il est fatigué"], bonne: 0, explication: "« وَلَا يُصَلِّي مُحَوِّلًا وَجْهَهُ لِدُبُرِ الْبَعِيرِ » ; Ibn Rushd : « وَلَوْ كَانَ تَحَوُّلُهُ تِلْقَاءَ الْكَعْبَةِ »." },
+      { q: "Sur sa monture, hors d'une litière, vers où fait-il le geste de prosternation ?", choix: ["Vers le pommeau de la selle", "Vers le ciel", "Vers le sol", "Vers la qibla obligatoirement"], bonne: 2, explication: "Al-Dardīr : « وَيُومِئُ لِلْأَرْضِ بِسُجُودِهِ لَا لِقَرَبُوسِ الدَّابَّةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "509" },
+    alertes: [
+      "Corrigé : le « ص » de Mawāhib (569/508) porte « وَإِنْ بِمَحْمَلٍ » sans « بَدَلٌ » ; al-Dardīr, al-Kharashī (91/256), Ibn Ghāzī (14605/66) et le Mukhtaṣar seul (11355/33) portent « بَدَلٌ », khabar de « وَصَوْبُ » (fiche 04) ; matn complété (n° 927).",
+      "Vocalisation : al-Dardīr prescrit « بِفَتْحِ الْمِيمِ الْأُولَى وَكَسْرِ الثَّانِيَةِ » ; Mawāhib et al-Mawwāq impriment « مَحْمَلٍ » ; la fiche suit al-Dardīr et Ibn Ghāzī (n° 928).",
+      "Variante : Ibn Ḥabīb, dans Mawāhib, « وَلَا يَسْجُدْ عَلَى قَرَبُوسِهِ » ; dans al-Mawwāq (21611/412), « وَلَا يَجْلِسُ عَلَى قَرَبُوسَةٍ » ; la fiche suit Mawāhib, appuyé par al-Dardīr (« لَا لِقَرَبُوسِ الدَّابَّةِ ») (n° 929).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 225 (Shamela 21604, page 224)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-05-06",
+    kitab: "sal", bab: "01", fasl: "05", ordre: 6,
+    titre: "… pour une surérogatoire seulement",
+    titre_ar: "فِي نَفْلٍ",
+    objectif: "Savoir que la facilité du voyageur monté ne vaut que pour les prières surérogatoires, non pour les obligatoires ni pour la prière funéraire.",
+    matn: "فِي نَفْلٍ",
+    regle_pratique: "La direction de la route ne remplace la qibla que pour les prières surérogatoires ; les prières obligatoires, même d'obligation collective comme la prière funéraire, ne se font pas sur la monture vers la route.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le passage ne dit pas expressément ce que vaut une obligatoire faite ainsi ; il l'exclut de la facilité (al-Dardīr : « لَا فَرْضَ وَلَوْ كِفَائِيًّا »)."
+    },
+    explication: "Le نَفْل (nafl) est la prière surérogatoire. Al-Dardīr : « (فِي) صَلَاةِ (نَفْلٍ) فَقَطْ », puis « لَا فَرْضَ وَلَوْ كِفَائِيًّا » : pas d'obligatoire, même d'obligation collective. Al-Dasūqī : la direction du voyage tient lieu de qibla « فِي النَّوَافِلِ وَإِنْ وِتْرًا وَأَحْرَى رَكْعَتَا الْفَجْرِ وَسَجْدَةُ التِّلَاوَةِ ».\n\nAl-Ḥaṭṭāb : cette précision « يَخْرُجُ بِهِ صَلَاةُ الْجِنَازَةِ عَلَى الْقَوْلِ بِوُجُوبِهَا وَهُوَ الظَّاهِرُ ». Al-Qarāfī dit expressément qu'on ne la prie pas sur la monture, « نَاقِلًا لَهُ عَنْ الْجَوَاهِرِ » ; aṭ-Ṭirāz : « وَلَا يُصَلِّي فَرِيضَةً وَلَا صَلَاةَ جِنَازَةٍ عَلَى رَاحِلَتِهِ ».\n\nAutre chose est la prière complète sur la monture, face à la qibla. Al-Dasūqī : « تَجُوزُ الصَّلَاةُ فَرْضًا وَنَفْلًا عَلَى الدَّابَّةِ بِالرُّكُوعِ وَالسُّجُودِ إذَا أَمْكَنَهُ ذَلِكَ وَكَانَ مُسْتَقْبِلًا لِلْقِبْلَةِ », d'après Sanad dans aṭ-Ṭirāz ; Saḥnūn la refuse, « لِدُخُولِهِ عَلَى الْغُرُورِ ».",
+    aqwal: [
+      { auteur: "Al-Ḥaṭṭāb", avis: "La précision exclut la prière funéraire, sur l'avis qu'elle est obligatoire.", statut: "non_precise" },
+      { auteur: "Al-Qarāfī, d'après al-Jawāhir (cité par al-Ḥaṭṭāb)", avis: "La prière funéraire ne se fait pas sur la monture.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz (cité par al-Ḥaṭṭāb)", avis: "On ne prie sur sa monture ni une obligatoire ni une prière funéraire.", statut: "non_precise" },
+      { auteur: "Sanad, aṭ-Ṭirāz (par al-Dasūqī et al-ʿAdawī)", avis: "Obligatoire ou surérogatoire, la prière faite sur la monture avec inclinaisons et prosternations complètes, face à la qibla, est valide.", statut: "rajih" },
+      { auteur: "Saḥnūn (par al-Dasūqī et al-ʿAdawī)", avis: "Une telle prière ne vaut pas, car il s'expose au risque de ne pas l'achever.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : la facilité ne vaut que pour la surérogatoire (al-Dardīr : « لَا فَرْضَ وَلَوْ كِفَائِيًّا »). Pour la prière complète sur la monture face à la qibla : l'avis de Sanad, « وَمَا قَالَهُ سَنَدٌ هُوَ الرَّاجِحُ كَذَا قَرَّرَ شَيْخُنَا » (al-Dasūqī, d'après al-ʿAdawī).",
+    tarjih_hattab: "« وَهُوَ الظَّاهِرُ » : la précision exclut la prière funéraire, sur l'avis qu'elle est obligatoire (voir alertes sur la portée de l'expression).",
+    tanbihat: [
+      "Al-Ḥaṭṭāb signale qu'al-Jawāhir en traite « فِي أَوَّلِ بَابِ الِاسْتِقْبَالِ ».",
+      "Al-ʿAdawī sur la prière complète sur la monture : « أَجْزَأَهُ عَلَى الْمَذْهَبِ قَالَهُ صَاحِبُ الطِّرَازِ » ; « وَقَوْلُ صَاحِبِ الطِّرَازِ هُوَ الرَّاجِحُ »."
+    ],
+    divergences: [],
+    exemple: "En long voyage à cheval, Youssef veut prier les deux rakʿa surérogatoires de l'aube : il peut les prier sur sa monture, vers sa route. Pour la prière obligatoire de midi, ou une prière funéraire, il descend et fait face à la qibla.",
+    erreurs_frequentes: [
+      "Croire qu'on peut faire une prière obligatoire sur sa monture vers la direction de la route.",
+      "Croire que la prière funéraire, parce qu'elle est d'obligation collective, se fait comme une surérogatoire.",
+      "Confondre cette règle avec la prière complète sur la monture face à la qibla, que Sanad déclare valide."
+    ],
+    termes: [
+      { ar: "نَفْل", translit: "nafl", def: "Prière ou œuvre surérogatoire (pluriel نَوَافِل)." },
+      { ar: "رَاحِلَة", translit: "râḥila", def: "Monture de voyage." },
+      { ar: "فَرْضُ الْكِفَايَةِ", translit: "fardou l-kifâya", def: "Obligation collective : quand une partie des musulmans l'accomplit, les autres en sont déchargés." }
+    ],
+    quiz: [
+      { q: "Mise en situation : en voyage de qaṣr à cheval, l'heure de la prière obligatoire de midi arrive. Peut-il la prier sur sa monture vers sa route ?", choix: ["Non, la facilité ne vaut que pour les surérogatoires", "Oui, comme les surérogatoires", "Oui, s'il est pressé", "Oui, mais en raccourcissant la prière"], bonne: 0, explication: "Al-Dardīr : « (فِي) صَلَاةِ (نَفْلٍ) فَقَطْ » ; « لَا فَرْضَ وَلَوْ كِفَائِيًّا »." },
+      { q: "Qu'exclut la précision « فِي نَفْلٍ » selon al-Ḥaṭṭāb ?", choix: ["Le witr", "Les deux rakʿa de l'aube", "La prière funéraire", "La prosternation de lecture"], bonne: 2, explication: "« يَخْرُجُ بِهِ صَلَاةُ الْجِنَازَةِ عَلَى الْقَوْلِ بِوُجُوبِهَا »." },
+      { q: "Que dit aṭ-Ṭirāz, d'après Mawāhib ?", choix: ["On peut prier l'obligatoire sur sa monture vers sa route", "La prière funéraire se fait sur la monture", "Seul le witr est exclu", "Ni obligatoire ni prière funéraire sur sa monture"], bonne: 3, explication: "« وَلَا يُصَلِّي فَرِيضَةً وَلَا صَلَاةَ جِنَازَةٍ عَلَى رَاحِلَتِهِ »." },
+      { q: "Selon Sanad, que vaut une prière, même obligatoire, faite sur la monture avec inclinaisons et prosternations complètes, face à la qibla ?", choix: ["Elle est nulle", "Elle est valide", "Elle est réprouvée et à refaire", "Elle ne vaut que pour la surérogatoire"], bonne: 1, explication: "Al-Dasūqī : « تَجُوزُ الصَّلَاةُ فَرْضًا وَنَفْلًا عَلَى الدَّابَّةِ بِالرُّكُوعِ وَالسُّجُودِ » ; contre Saḥnūn, « وَمَا قَالَهُ سَنَدٌ هُوَ الرَّاجِحُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "509" },
+    alertes: [
+      "Aṭ-Ṭirāz, dans Mawāhib (569/508), commence par « الثَّانِي: الَّذِي يَسْتَقْبِلُ فِيهِ » sans que le premier cas soit cité ; seule la phrase qui suit est utilisée (n° 930).",
+      "« وَهُوَ الظَّاهِرُ » peut porter sur l'avis que la prière funéraire est obligatoire ou sur son exclusion ; la règle ne change pas, al-Dardīr excluant toute obligatoire, « وَلَوْ كِفَائِيًّا ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 225 (Shamela 21604, page 224)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-05-07",
+    kitab: "sal", bab: "01", fasl: "05", ordre: 7,
+    titre: "… même le witr",
+    titre_ar: "وَإِنْ وِتْرًا",
+    objectif: "Savoir que le witr peut lui aussi être prié sur la monture vers la route, mais qu'il vaut mieux le prier au sol.",
+    matn: "وَإِنْ وِتْرًا",
+    regle_pratique: "Le voyageur monté peut prier même le witr sur sa monture, vers la direction de sa route ; mais il vaut mieux le prier au sol, même s'il compte faire ensuite d'autres surérogatoires sur sa monture.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Prier le witr sur la monture est permis (« لَا بَأْسَ ») ; le prier au sol est seulement meilleur."
+    },
+    explication: "Le وِتْر (witr) est la prière impaire de la nuit. Le « وَإِنْ » indique que même lui entre dans la facilité. Al-Kharashī en donne la raison : « لِفِعْلِهِ - عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ - ذَلِكَ ». Al-Dasūqī : « أَيْ وَأَوْلَى رَكْعَتَا الْفَجْرِ وَسَجْدَةُ التِّلَاوَةِ ».\n\nLa Mudawwana (par al-Mawwāq) : Mālik dit « لَا بَأْسَ أَنْ يُوتِرَ عَلَى الرَّاحِلَةِ فِي سَفَرٍ تُقْصَرُ فِيهِ الصَّلَاةُ حَيْثُمَا كَانَ وَجْهُهُ » ; s'il prie au sol et qu'il lui reste une part de la nuit, « فَلْيُوتِرْ عَلَى الْأَرْضِ، ثُمَّ يَرْكَبُ دَابَّتَهُ فَيَتَنَفَّلُ مَا أَحَبَّ ».\n\nAl-Ḥaṭṭāb, d'après la Mudawwana : « وَلَكِنَّ الْأَفْضَلَ لَهُ أَنْ يُصَلِّيَ وَتْرَهُ بِالْأَرْضِ وَلَوْ كَانَتْ نِيَّتُهُ أَنْ يَتَنَفَّلَ عَلَى دَابَّتِهِ ». Ibn Shās (par al-Mawwāq) : « وَهَذَا لِلرَّاكِبِ، وَأَمَّا الْمَاشِي فَلَا ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "Pas de mal à prier le witr sur la monture en voyage de qaṣr, où que soit tourné son visage ; s'il prie au sol avec une part de la nuit devant lui, qu'il prie le witr au sol, puis remonte et prie les surérogatoires qu'il veut.", statut: "non_precise" },
+      { auteur: "La Mudawwana (citée par al-Ḥaṭṭāb)", avis: "Mieux vaut prier le witr au sol, même si l'on compte faire ses surérogatoires sur la monture.", statut: "non_precise" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "Cette facilité est pour celui qui est monté, non pour celui qui marche.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « (وَإِنْ) كَانَ (وِتْرًا) » ; al-Dasūqī : « فِي النَّوَافِلِ وَإِنْ وِتْرًا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : la facilité vaut a fortiori pour les deux rakʿa de l'aube et la prosternation de lecture.",
+      "Al-ʿAdawī reprend la remarque d'al-Ḥaṭṭāb sur le witr au sol, « قَالَهُ فِي الْمُدَوَّنَةِ »."
+    ],
+    divergences: [],
+    exemple: "Lors d'un long voyage à dos de chameau, Ali se réveille à la fin de la nuit sur sa monture : il peut y prier le witr, vers la route. S'il campe au sol et qu'il lui reste du temps de nuit, il vaut mieux qu'il prie le witr au sol, puis remonte et prie d'autres surérogatoires en route.",
+    erreurs_frequentes: [
+      "Croire que le witr doit toujours être prié au sol face à la qibla : sur la monture, il est permis.",
+      "Croire que, si l'on compte prier d'autres surérogatoires sur la monture, il vaut mieux y prier aussi le witr.",
+      "Étendre la facilité à celui qui voyage à pied."
+    ],
+    termes: [
+      { ar: "وِتْر", translit: "witr", def: "Prière impaire de la nuit (le mot signifie « impair »)." }
+    ],
+    quiz: [
+      { q: "Mise en situation : en voyage de qaṣr, Ali est sur son chameau à la fin de la nuit. Peut-il y prier le witr vers sa route ?", choix: ["Non, jamais", "Seulement en marchant à côté", "Seulement face à la qibla", "Oui, c'est permis"], bonne: 3, explication: "La Mudawwana : « لَا بَأْسَ أَنْ يُوتِرَ عَلَى الرَّاحِلَةِ فِي سَفَرٍ تُقْصَرُ فِيهِ الصَّلَاةُ »." },
+      { q: "Qu'est-ce qui est préférable selon la Mudawwana, citée par al-Ḥaṭṭāb ?", choix: ["Prier le witr au sol", "Prier le witr sur la monture", "Retarder le witr jusqu'à l'arrivée", "Ne pas prier le witr en voyage"], bonne: 0, explication: "« وَلَكِنَّ الْأَفْضَلَ لَهُ أَنْ يُصَلِّيَ وَتْرَهُ بِالْأَرْضِ »." },
+      { q: "Selon al-Dasūqī, qu'est-ce qui bénéficie a fortiori de la même facilité ?", choix: ["La prière du vendredi", "La prière funéraire", "Les deux rakʿa de l'aube et la prosternation de lecture", "La prière de l'éclipse"], bonne: 2, explication: "« أَيْ وَأَوْلَى رَكْعَتَا الْفَجْرِ وَسَجْدَةُ التِّلَاوَةِ »." },
+      { q: "Et le voyageur qui marche ?", choix: ["Il peut prier le witr en marchant", "La facilité ne s'applique pas à lui", "Il le prie vers sa route en marchant lentement", "Il le prie par gestes"], bonne: 1, explication: "Ibn Shās : « وَهَذَا لِلرَّاكِبِ، وَأَمَّا الْمَاشِي فَلَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "509" },
+    alertes: [
+      "Corrigé (vocalisation) : le « ص » de Mawāhib porte « وَإِنْ وَتْرًا » (et le commentaire « وَتْرَهُ ») ; al-Dardīr, al-Kharashī, al-Mawwāq et Ibn Ghāzī portent « وِتْرًا » ; la fiche suit ces témoins (n° 931).",
+      "Al-Mawwāq (21611/411–412) : la phrase de la Mudawwana est coupée par le changement de page, avant « أَجْزَأَ عَنْهُ وِتْرَهُ » ; cette fin n'est pas utilisée.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 225 (Shamela 21604, page 224)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-05-07b",
+    kitab: "sal", bab: "01", fasl: "05", ordre: 7,
+    titre: "… même s'il est facile de commencer face à la qibla",
+    titre_ar: "وَإِنْ سَهُلَ الِابْتِدَاءُ لَهَا",
+    objectif: "Savoir que le voyageur monté n'est pas tenu de commencer sa surérogatoire face à la qibla, même quand ce serait facile.",
+    matn: "وَإِنْ سَهُلَ الِابْتِدَاءُ لَهَا",
+    regle_pratique: "Le voyageur monté peut commencer sa prière surérogatoire vers la direction de sa route, même s'il lui serait facile de la commencer face à la qibla (monture arrêtée ou attachée en file) : il n'en a pas l'obligation.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Aucune obligation de commencer face à la qibla (al-Kharashī : « وَلَا يَجِبُ عَلَيْهِ أَنْ يَبْتَدِئَهُ إلَى جِهَةِ الْقِبْلَةِ »)."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī, al-ʿAdawī et al-Mawwāq.\n\nL'اِبْتِدَاء (ibtidâ') est le début de la prière, la consécration. Al-Dardīr : la facilité vaut quand il est difficile de commencer face à la qibla, « بَلْ (وَإِنْ سَهُلَ الِابْتِدَاءُ لَهَا) خِلَافًا لِابْنِ حَبِيبٍ فِي إيجَابِهِ الِابْتِدَاءَ لَهَا حِينَئِذٍ ». Al-Dasūqī donne les cas où c'est facile : « بِأَنْ كَانَتْ الدَّابَّةُ مَقْطُورَةً أَوْ وَاقِفَةً ».\n\nIbn Bashīr (par al-Mawwāq) : « لَا يَلْزَمُهُ التَّوَجُّهُ إلَى الْقِبْلَةِ فِي الْإِحْرَامِ وَلَا فِي غَيْرِهِ » ; mais il « يَجْعَلُ الْمَكَانَ الَّذِي يَتَوَجَّهُ إلَيْهِ كَالْقِبْلَةِ فِي حَقِّهِ فَلَا يَلْتَفِتُ عَنْهُ ».",
+    aqwal: [
+      { auteur: "Khalīl, suivi par al-Dardīr et al-Kharashī", avis: "Pas d'obligation de commencer face à la qibla, même quand c'est facile.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Dardīr et al-Kharashī)", avis: "Quand c'est facile, il doit commencer face à la qibla.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Aucune obligation de faire face à la qibla, ni à la consécration ni ensuite ; il traite sa direction comme sa qibla et ne s'en détourne pas.", statut: "non_precise" },
+      { auteur: "Al-ʿAdawī", avis: "Le « même si » vise ce qui est déjà fait ; il reste recommandé de commencer face à la qibla.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr retient le matn, contre Ibn Ḥabīb (« خِلَافًا لِابْنِ حَبِيبٍ فِي إيجَابِهِ الِابْتِدَاءَ لَهَا حِينَئِذٍ »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī : « فَلَا يُنَافِيَ أَنَّهُ يُسْتَحَبُّ التَّوَجُّهُ لِلْقِبْلَةِ ابْتِدَاءً ».",
+      "Ibn Bashīr : une fois sa direction prise, il ne s'en détourne pas (voir la fiche 04 sur le détournement volontaire)."
+    ],
+    divergences: [],
+    exemple: "Au départ d'une étape, la caravane de Bilal est encore arrêtée, et il pourrait facilement tourner sa monture vers la qibla. Il peut tout de même commencer sa surérogatoire vers la direction de la route ; selon al-ʿAdawī, commencer face à la qibla reste recommandé.",
+    erreurs_frequentes: [
+      "Croire qu'il faut au moins commencer face à la qibla quand c'est facile : c'est l'avis d'Ibn Ḥabīb, que Khalīl écarte.",
+      "Croire qu'une fois la prière commencée vers la route, on peut se tourner librement d'un côté à l'autre."
+    ],
+    termes: [
+      { ar: "اِبْتِدَاء", translit: "ibtidâ'", def: "Commencement ; ici, le début de la prière, par la consécration." },
+      { ar: "مَقْطُورَة", translit: "maqṭoûra", def: "(Monture) attachée en file à une autre, dans une caravane." }
+    ],
+    quiz: [
+      { q: "Mise en situation : la monture de Bilal est arrêtée ; il pourrait facilement se tourner vers la qibla. Doit-il commencer sa surérogatoire face à la qibla ?", choix: ["Oui, c'est obligatoire", "Oui, sinon la prière est nulle", "Non, il peut commencer vers sa route", "Il doit descendre de sa monture"], bonne: 2, explication: "« (وَإِنْ سَهُلَ الِابْتِدَاءُ لَهَا) خِلَافًا لِابْنِ حَبِيبٍ »." },
+      { q: "Qui exigeait de commencer face à la qibla dans ce cas ?", choix: ["Ibn Ḥabīb", "Ibn Bashīr", "Al-Dardīr", "Al-Kharashī"], bonne: 0, explication: "Al-Dardīr : « خِلَافًا لِابْنِ حَبِيبٍ فِي إيجَابِهِ الِابْتِدَاءَ لَهَا حِينَئِذٍ »." },
+      { q: "Selon al-Dasūqī, quand est-il facile de commencer face à la qibla ?", choix: ["Quand il fait jour", "Quand le voyage est court", "Quand il marche", "Quand la monture est attachée en file ou arrêtée"], bonne: 3, explication: "« بِأَنْ كَانَتْ الدَّابَّةُ مَقْطُورَةً أَوْ وَاقِفَةً »." },
+      { q: "Selon Ibn Bashīr, que fait-il de la direction vers laquelle il se trouve ?", choix: ["Il en change à chaque rakʿa", "Il la traite comme sa qibla et ne s'en détourne pas", "Il revient vers la qibla pour la prosternation", "Il n'en tient pas compte"], bonne: 1, explication: "« يَجْعَلُ الْمَكَانَ الَّذِي يَتَوَجَّهُ إلَيْهِ كَالْقِبْلَةِ فِي حَقِّهِ فَلَا يَلْتَفِتُ عَنْهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "509 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (n° 922) : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/224), al-Kharashī et al-ʿAdawī (91/257), al-Mawwāq (21611/412).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 225 (Shamela 21604, page 224)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-05-07c",
+    kitab: "sal", bab: "01", fasl: "05", ordre: 7,
+    titre: "Pas le passager d'un bateau : il tourne vers la qibla ; deux interprétations",
+    titre_ar: "لَا سَفِينَةٍ فَيَدُورُ مَعَهَا إنْ أَمْكَنَ وَهَلْ إنْ أَوْمَأَ أَوْ مُطْلَقًا تَأْوِيلَانِ",
+    objectif: "Savoir que le passager d'un bateau doit faire face à la qibla et se tourner quand le bateau vire, et connaître les deux interprétations de la Mudawwana.",
+    matn: "لَا سَفِينَةٍ فَيَدُورُ مَعَهَا إنْ أَمْكَنَ وَهَلْ إنْ أَوْمَأَ أَوْ مُطْلَقًا تَأْوِيلَانِ",
+    regle_pratique: "Dans un bateau, la direction du voyage ne remplace pas la qibla, même pour une surérogatoire : le passager prie face à la qibla et se tourne vers elle chaque fois que le bateau vire, s'il le peut ; s'il ne le peut pas, il prie dans la direction du bateau.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "La surérogatoire vers la direction du voyage est interdite comme l'obligatoire (« فَيَمْتَنِعُ النَّفَلُ جِهَةَ السَّفَرِ كَالْفَرْضِ ») ; le passage ne dit pas expressément ce que vaut la prière faite ainsi."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī, al-ʿAdawī et al-Mawwāq.\n\nLa سَفِينَة (safîna) est le bateau. Al-Dardīr : Khalīl énonce ici ce qu'exclut le mot « monture » (fiche 04), parce que la question est discutée ; dans le bateau « فَلَيْسَ جِهَةُ السَّفَرِ بَدَلًا عَنْ الْقِبْلَةِ », car il est facile d'y faire face « بِدَوَرَانِهِ لِجِهَةِ الْقِبْلَةِ إذَا دَارَتْ عَنْهَا ». S'il ne peut pas tourner : « وَإِلَّا صَلَّى حَيْثُ تَوَجَّهَتْ وَلَا فَرْقَ فِي هَذَا بَيْنَ الْفَرْضِ وَالنَّفَلِ ». Ibn Yūnus (par al-Mawwāq) : « لِأَنَّهُ فِي السَّفِينَةِ يَدُورُ إلَى الْقِبْلَةِ وَلَا يَقْطَعُ ذَلِكَ طَرِيقَهُ بِخِلَافِ الدَّابَّةِ ».\n\nLes deux تَأْوِيلَانِ (ta'wîlâni) portent sur la Mudawwana : Mālik n'a pas accordé au passager du bateau ce qu'il accorde au voyageur monté (al-Mawwāq : « لَمْ يُوَسِّعْ مَالِكٌ لِمَنْ فِي السَّفِينَةِ أَنْ يُصَلِّيَ النَّافِلَةَ إيمَاءً حَيْثُ كَانَ وَجْهُهُ »). Selon la première, l'interdiction ne vise que celui qui prie par gestes : s'il fait inclinaison et prosternation complètes, il peut prier dans la direction du bateau, « وَهُوَ فَهْمُ ابْنِ التَّبَّانِ وَأَبِي إبْرَاهِيمَ ». Selon la seconde, elle vaut dans tous les cas, « وَهُوَ فَهْمُ أَبِي مُحَمَّدٍ » ; al-Dasūqī : « الْمُرَادُ بِهِ ابْنُ أَبِي زَيْدٍ ». Al-Dardīr : « وَالْأَظْهَرُ التَّأْوِيلُ الثَّانِي ».\n\nDans les deux cas, al-Dasūqī : « لَا يُومِئُ لِغَيْرِ الْقِبْلَةِ فِي السَّفِينَةِ اتِّفَاقًا ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "Le passager d'un bateau ne prie pas la surérogatoire par gestes là où il est tourné, comme le voyageur monté ou en litière.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Dans le bateau, on peut tourner vers la qibla sans interrompre sa route, à la différence de la monture.", statut: "non_precise" },
+      { auteur: "Ibn at-Tabbān et Abū Ibrāhīm (première interprétation)", avis: "L'interdiction ne vise que celui qui prie par gestes ; avec inclinaison et prosternation, il prie dans la direction du bateau, même s'il pouvait tourner.", statut: "non_precise" },
+      { auteur: "Abū Muḥammad Ibn Abī Zayd (seconde interprétation)", avis: "L'interdiction vaut dans tous les cas, par gestes ou non (jugée la plus apparente par al-Dardīr).", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : dans le bateau, on fait face à la qibla et l'on tourne avec les virages si possible, pour l'obligatoire comme pour la surérogatoire (al-Dardīr : « وَلَا فَرْقَ فِي هَذَا بَيْنَ الْفَرْضِ وَالنَّفَلِ ») ; des deux interprétations, « وَالْأَظْهَرُ التَّأْوِيلُ الثَّانِي ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le pronom de « مَعَهَا » : la qibla, selon al-Bisāṭī, ou le bateau, « كَمَا قَالَ الشَّارِحُ » ; al-Kharashī : « فَالْأَوْلَى عَوْدُ الضَّمِيرِ عَلَى الْقِبْلَةِ » ; al-Dardīr donne les deux lectures.",
+      "L'obligatoire dans le bateau (al-ʿAdawī) : on tourne si possible ; sinon on prie dans la direction du bateau, « وَإِنْ اتَّسَعَ الْوَقْتُ كَمَا هُوَ ظَاهِرُ الْمُدَوَّنَةِ »."
+    ],
+    divergences: [
+      "Le cas visé par la première interprétation. Al-Kharashī l'applique à celui qui prie par gestes pour une excuse (« إنْ كَانَ يُصَلِّي إيمَاءً لِعُذْرٍ اقْتَضَى صَلَاتَهُ إيمَاءً لِمَرَضٍ وَنَحْوِهِ ») ; al-Dardīr : « وَكَلَامُ الْمُصَنِّفِ مَفْرُوضٌ فِي صَحِيحٍ قَادِرٍ عَلَى الرُّكُوعِ وَالسُّجُودِ » ; al-Dasūqī : « خِلَافًا لخش » ; al-ʿAdawī donne raison à al-Dardīr (« وَالصَّوَابُ مَعَ ذَلِكَ الْقَائِلِ قَالَهُ مُحَشِّي تت »)."
+    ],
+    exemple: "Sur un ferry, Karim veut prier une surérogatoire. Il se met face à la qibla ; quand le bateau vire, il se tourne pour rester face à elle. S'il ne peut pas bouger (foule, mer agitée), il prie dans la direction où va le bateau.",
+    erreurs_frequentes: [
+      "Croire que le passager d'un bateau a la même facilité que le voyageur monté.",
+      "Prier par gestes vers une autre direction que la qibla dans le bateau : aucune des deux interprétations ne le permet (al-Dasūqī).",
+      "Croire qu'il faut renoncer à prier quand on ne peut pas tourner : on prie alors dans la direction du bateau."
+    ],
+    termes: [
+      { ar: "سَفِينَة", translit: "safîna", def: "Bateau, navire." },
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." },
+      { ar: "دَوَرَان", translit: "dawarân", def: "Fait de tourner sur soi ; ici, se tourner vers la qibla quand le bateau vire." }
+    ],
+    quiz: [
+      { q: "Mise en situation : sur un bateau, Karim prie une surérogatoire. Le bateau vire. Que fait-il ?", choix: ["Il se tourne pour rester face à la qibla, s'il le peut", "Il continue dans la direction du bateau, comme un voyageur monté", "Il interrompt la prière", "Il termine par gestes"], bonne: 0, explication: "« فَيَدُورُ مَعَهَا إنْ أَمْكَنَ » ; al-Dardīr : « بِدَوَرَانِهِ لِجِهَةِ الْقِبْلَةِ إذَا دَارَتْ عَنْهَا »." },
+      { q: "Et s'il lui est impossible de tourner ?", choix: ["Il ne prie pas", "Il attend l'arrivée", "Il prie par gestes vers la route", "Il prie dans la direction du bateau"], bonne: 3, explication: "Al-Dardīr : « وَإِلَّا صَلَّى حَيْثُ تَوَجَّهَتْ »." },
+      { q: "Selon la seconde interprétation (Abū Muḥammad), l'interdiction de prier vers la direction du bateau vise…", choix: ["seulement celui qui prie par gestes", "tous les cas, par gestes ou avec inclinaison complète", "seulement l'obligatoire", "seulement la nuit"], bonne: 1, explication: "« (أَوْ) مَنْعُهُ فِيهَا حَيْثُ تَوَجَّهَتْ بِهِ (مُطْلَقًا) »." },
+      { q: "Quelle interprétation al-Dardīr juge-t-il la plus apparente ?", choix: ["La première (Ibn at-Tabbān)", "Aucune des deux", "La seconde (Abū Muḥammad)", "Celle d'Ibn Ḥabīb"], bonne: 2, explication: "« وَالْأَظْهَرُ التَّأْوِيلُ الثَّانِي »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "509 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (n° 922) : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/225), al-Kharashī et al-ʿAdawī (91/257), al-Mawwāq (21611/412–413).",
+      "Variante : al-Kharashī imprime le lemme « لَا سَفِينَةٌ » ; al-Dardīr, Ibn Ghāzī et al-Mawwāq portent « سَفِينَةٍ » ; la fiche suit ces derniers.",
+      "Al-Dardīr cite la Mudawwana sous la forme « لَا يَنْتَفِلُ فِي السَّفِينَةِ » (sans doute pour « يَتَنَفَّلُ ») ; la fiche cite la Mudawwana d'après al-Mawwāq (n° 932).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 226 (Shamela 21604, page 225)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-05-07d",
+    kitab: "sal", bab: "01", fasl: "05", ordre: 7,
+    titre: "Le connaisseur ne suit ni un autre ni un miḥrāb, sauf celui d'une grande ville ; même aveugle, il s'informe des indices",
+    titre_ar: "وَلَا يُقَلِّدُ مُجْتَهِدٌ غَيْرَهُ وَلَا مِحْرَابًا إلَّا لِمِصْرٍ وَإِنْ أَعْمَى وَسَأَلَ عَنْ الْأَدِلَّةِ",
+    objectif: "Savoir que celui qui connaît les indices de la qibla doit la chercher lui-même, quand il peut suivre un miḥrāb, et ce que fait le connaisseur aveugle.",
+    matn: "وَلَا يُقَلِّدُ مُجْتَهِدٌ غَيْرَهُ وَلَا مِحْرَابًا إلَّا لِمِصْرٍ وَإِنْ أَعْمَى وَسَأَلَ عَنْ الْأَدِلَّةِ",
+    regle_pratique: "Celui qui sait trouver la qibla par ses indices doit la chercher lui-même : il ne suit ni l'avis d'un autre ni le miḥrāb d'une mosquée, sauf celui d'une grande ville dont les miḥrābs ont été placés par des savants ; s'il est aveugle, il interroge une personne fiable sur les indices et en déduit lui-même la direction.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas ce que vaut la prière du connaisseur qui a suivi un autre alors qu'il pouvait chercher lui-même."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī et al-Mawwāq.\n\nIci le مُجْتَهِد (moujtahid) n'est pas le juriste : al-Dardīr le définit « وَهُوَ الْعَارِفُ بِأَدِلَّةِ الْقِبْلَةِ ». Il ne suit pas un autre, « لِأَنَّ الْقُدْرَةَ عَلَى الِاجْتِهَادِ تَمْنَعُ مِنْ التَّقْلِيدِ فَالِاجْتِهَادُ وَاجِبٌ ». Al-Kharashī précise : pas de تَقْلِيد (taqlîd) « مَعَ اتِّسَاعِ الْوَقْتِ وَظُهُورِ الْأَدِلَّةِ ».\n\nLe miḥrāb : il ne le suit pas non plus, sauf celui d'une grande ville (مِصْر, miṣr) « مِنْ الْأَمْصَارِ الَّتِي يُعْلَمُ أَنَّ مَحَارِيبَهَا إنَّمَا نُصِبَتْ بِاجْتِهَادِ الْعُلَمَاءِ وَلَوْ خَرِبَتْ كَبَغْدَادَ وَإِسْكَنْدَرِيَّةَ وَالْفُسْطَاطِ » ; non un lieu en ruine dont on ignore qui a placé le miḥrāb, ni une ville habitée « قُطِعَ فِيهَا بِالْخَطَأِ » (al-Dardīr). Ibn al-Qaṣṣār (par al-Mawwāq) : « يَجُوزُ تَقْلِيدُ مَحَارِيبِ الْبِلَادِ الَّتِي تَكَرَّرَتْ صَلَوَاتُهَا وَنَصَبَتْهَا الْأَئِمَّةُ » ; al-Qabbāb ajoute : « وَهَذَا إذَا لَمْ تَكُنْ مُخْتَلِفَةً وَلَا مَطْعُونًا عَلَيْهَا ».\n\nLe connaisseur aveugle ne suit pas un autre non plus ; il « (سَأَلَ عَنْ الْأَدِلَّةِ) لِيَهْتَدِيَ بِهَا إلَى الْقِبْلَةِ » (al-Dardīr). Al-Kharashī : « وَلَكِنْ يَسْأَلُ الْمُكَلَّفَ الْعَارِفَ الْعَدْلَ الرِّوَايَةِ عَنْ الْأَدِلَّةِ », par exemple « كَسُؤَالِهِ عَنْ الْقُطْبِ فِي أَيِّ جِهَةٍ أَوْ عَنْ الْكَوْكَبِ الْفُلَانِيِّ ».",
+    aqwal: [
+      { auteur: "Khalīl, suivi par al-Dardīr", avis: "Le connaisseur, même aveugle, ne suit ni un autre ni un miḥrāb, sauf celui d'une grande ville ; l'aveugle s'informe des indices.", statut: "non_precise" },
+      { auteur: "Ibn al-Qaṣṣār (par al-Mawwāq)", avis: "On peut suivre les miḥrābs des villes où l'on prie depuis longtemps et que les imams ont placés.", statut: "non_precise" },
+      { auteur: "Al-Qabbāb (par al-Mawwāq)", avis: "À condition que ces miḥrābs ne divergent pas entre eux et ne soient pas contestés.", statut: "non_precise" },
+      { auteur: "Al-Kharashī ; ʿAbd al-Bāqī (par al-Dasūqī)", avis: "Le connaisseur doit suivre le miḥrāb d'une grande ville.", statut: "non_precise" },
+      { auteur: "Al-Bunānī (par al-Dasūqī), d'après Ibn al-Qaṣṣār, Ibn ʿArafa, al-Qalshānī et al-Miʿyār", avis: "Il lui est seulement permis de le suivre, sans obligation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour l'interdiction de suivre autrui (al-Dardīr). Pour le miḥrāb d'une grande ville, al-Dasūqī retient, d'après al-Bunānī, la simple permission : « وَقَدْ صَرَّحَ فِي الْمِعْيَارِ بِالْجَوَازِ وَنَفَى الْوُجُوبَ قَائِلًا وَهُوَ التَّحْقِيقُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : si les indices sont visibles mais que le temps manque pour s'en servir, « قَلَّدَ مُجْتَهِدًا غَيْرَهُ » ; s'ils sont cachés, il interroge d'autres connaisseurs et suit celui dont la justesse lui apparaît ; sinon il attend, tant qu'il ne craint pas de laisser passer le temps.",
+      "« إلَّا لِمِصْرٍ » se lit avec tanwīn (al-Dasūqī, d'après al-Bunānī) : « لِأَنَّ الْمُرَادَ أَيُّ مِصْرٍ كَانَ ».",
+      "Al-Dasūqī, d'après Ibn ʿĀshir : le miḥrāb d'une ville tombée en ruine se suit encore, « وَلَوْ قَيَّدَ بِالْعَامِرِ لَزِمَ أَنَّهُ لَوْ طَرَأَ خَرَابُهُ لَمْ يُقَلَّدْ مِحْرَابُهُ وَهُوَ لَا يَصِحُّ ».",
+      "Al-Dardīr cite des villes aux miḥrābs erronés (Rashīd, la Qarāfa du Caire, Munyat Ibn Khuṣayb) ; al-Dasūqī précise pour Rashīd : « هَذَا بِاعْتِبَارِ الزَّمَانِ الْقَدِيمِ » ; ses miḥrābs ont été rectifiés depuis.",
+      "ʿAbd al-Wahhāb (par al-Mawwāq) : « إنْ اخْتَلَفَ مُجْتَهِدَانِ لَمْ يَأْتَمَّا »."
+    ],
+    divergences: [
+      "Suivre le miḥrāb d'une grande ville : obligatoire selon al-Kharashī (« فَإِنَّهُ يَجِبُ أَنْ يُقَلِّدَهُ ») et ʿAbd al-Bāqī (« فَيَجِبُ تَقْلِيدُهُ ») ; seulement permis selon al-Bunānī, par al-Dasūqī : « فِيهِ نَظَرٌ لِأَنَّ ابْنَ الْقَصَّارِ وَابْنَ عَرَفَةَ وَالْقَلْشَانِيَّ إنَّمَا قَالُوا بِجَوَازِ تَقْلِيدِهِ »."
+    ],
+    exemple: "Sami sait s'orienter par le soleil et les étoiles. En voyage, il entre dans une petite mosquée de village au miḥrāb incertain : il cherche lui-même la qibla au lieu de suivre le miḥrāb. Dans la grande mosquée d'une ville ancienne dont les miḥrābs ont été placés par des savants, il peut suivre le miḥrāb.",
+    erreurs_frequentes: [
+      "Croire que celui qui sait s'orienter peut se contenter de demander la direction à quelqu'un.",
+      "Suivre le miḥrāb de n'importe quelle mosquée alors qu'on sait s'orienter.",
+      "Croire que le connaisseur aveugle demande simplement où est la qibla : il s'informe des indices et en déduit lui-même la direction."
+    ],
+    termes: [
+      { ar: "مُجْتَهِد", translit: "moujtahid", def: "Ici : celui qui connaît les indices de la qibla et sait s'en servir." },
+      { ar: "أَدِلَّةُ الْقِبْلَةِ", translit: "adillatou l-qibla", def: "Indices qui permettent de trouver la direction de la qibla (soleil, étoiles, vents…)." },
+      { ar: "مِحْرَاب", translit: "mihrâb", def: "Niche de la mosquée où se place l'imam, face à la qibla." },
+      { ar: "مِصْر", translit: "miṣr", def: "Ici : grande ville, dont les miḥrābs ont été placés par des savants." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Sami sait s'orienter par les étoiles. Il entre dans la mosquée d'un petit village. Que fait-il ?", choix: ["Il suit le miḥrāb du village", "Il demande la direction à l'imam et le suit", "Il prie vers l'est", "Il cherche lui-même la qibla par les indices"], bonne: 3, explication: "« لِأَنَّ الْقُدْرَةَ عَلَى الِاجْتِهَادِ تَمْنَعُ مِنْ التَّقْلِيدِ فَالِاجْتِهَادُ وَاجِبٌ »." },
+      { q: "Quel miḥrāb le connaisseur peut-il suivre ?", choix: ["Celui de n'importe quelle mosquée", "Celui d'une grande ville dont les miḥrābs ont été placés par des savants", "Celui d'un lieu en ruine dont on ignore l'auteur", "Aucun, jamais"], bonne: 1, explication: "« مِنْ الْأَمْصَارِ الَّتِي يُعْلَمُ أَنَّ مَحَارِيبَهَا إنَّمَا نُصِبَتْ بِاجْتِهَادِ الْعُلَمَاءِ »." },
+      { q: "Que fait le connaisseur aveugle ?", choix: ["Il suit le premier venu", "Il prie dans n'importe quelle direction", "Il interroge une personne fiable sur les indices et déduit lui-même la direction", "Il prie quatre fois"], bonne: 2, explication: "Al-Kharashī : « وَلَكِنْ يَسْأَلُ الْمُكَلَّفَ الْعَارِفَ الْعَدْلَ الرِّوَايَةِ عَنْ الْأَدِلَّةِ »." },
+      { q: "Selon al-Bunānī (par al-Dasūqī), suivre le miḥrāb d'une grande ville est, pour le connaisseur…", choix: ["permis, sans obligation", "obligatoire", "interdit", "réprouvé"], bonne: 0, explication: "« إنَّمَا قَالُوا بِجَوَازِ تَقْلِيدِهِ » ; « بِالْجَوَازِ وَنَفَى الْوُجُوبَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "509 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (n° 922) : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/225), al-Kharashī et al-ʿAdawī (91/257–258), al-Mawwāq (21611/413).",
+      "Al-Dardīr (Shamela) vocalise le lemme « وَلَا يُقَلَّدُ مُجْتَهِدٌ » au passif ; le Mukhtaṣar seul, Ibn Ghāzī, al-Kharashī et al-Mawwāq : « وَلَا يُقَلِّدُ » ; la fiche suit ces derniers (n° 933).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 226 (Shamela 21604, page 225)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-05-08",
+    kitab: "sal", bab: "01", fasl: "05", ordre: 8,
+    titre: "Celui qui ne sait pas s'orienter suit un connaisseur fiable, ou un miḥrāb",
+    titre_ar: "وَقَلَّدَ غَيْرُهُ مُكَلَّفًا عَارِفًا أَوْ مِحْرَابًا",
+    objectif: "Savoir qui doit suivre autrui pour la qibla, quelle personne il peut suivre, et qu'il peut aussi suivre un miḥrāb.",
+    matn: "وَقَلَّدَ غَيْرُهُ مُكَلَّفًا عَارِفًا أَوْ مِحْرَابًا",
+    regle_pratique: "Celui qui ne sait pas trouver la qibla par les indices (aveugle ou voyant ignorant) suit un connaisseur fiable — adulte responsable, honnête et qui sait s'orienter — ou le miḥrāb d'une mosquée, même hors d'une grande ville.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Al-Dasūqī : s'il pouvait suivre un connaisseur ou un miḥrāb et a choisi lui-même une direction, sa prière vaut tant que l'erreur n'apparaît pas ; si l'erreur apparaît après la prière, deux avis : refaire toujours, ou dans le temps."
+    },
+    explication: "« غَيْرُهُ » est le sujet : celui qui n'est pas connaisseur. Le commentateur cité par al-Ḥaṭṭāb : « الضَّمِيرُ الْمَخْفُوضُ بِغَيْرِ رَاجِعٌ إلَى الْمُجْتَهِدِ أَيْ وَقَلَّدَ غَيْرَ الْمُجْتَهِدِ وَهُوَ الْأَعْمَى الْعَاجِزُ وَالْبَصِيرُ الْجَاهِلُ ». Al-Kharashī : c'est « الْعَاجِزُ عَنْهُ بِالْفِعْلِ وَالْقُوَّةِ بَصِيرًا أَوْ أَعْمَى ».\n\nLe voyant ignorant, d'après al-Jawāhir cité par al-Ḥaṭṭāb : s'il pouvait apprendre à se servir des indices, « لَزِمَهُ السُّؤَالُ وَلَا يُقَلِّدُ » ; sinon son devoir est de suivre autrui.\n\nQui suivre : al-Dardīr exige un مُكَلَّف (moukallaf), honnête et عَارِف (ʿârif), « مُكَلَّفًا عَدْلًا عَارِفًا بِطَرِيقِ الِاجْتِهَادِ », « لَا صَبِيًّا وَكَافِرًا وَفَاسِقًا », ni un ignorant. Al-Kharashī rappelle qu'Ibn al-Ḥājib ajoute la condition d'être musulman, et at-Tawḍīḥ « وَيَنْبَغِي أَنْ يُزَادَ عَدْلًا » ; Khalīl aurait donc mieux dit, selon lui, « بَدَلَ مُكَلَّفًا بِعَدْلِ رِوَايَةٍ », « لِأَنَّ الْعَدَالَةَ تَسْتَلْزِمُ التَّكْلِيفَ وَتَسْتَلْزِمُ الْإِسْلَامَ ». Al-Māzirī (par al-Mawwāq) : « فَاقِدُ الِاجْتِهَادِ كَالْعَامِّيِّ يُقَلِّدُ عَدْلًا عَالِمًا ».\n\nLe miḥrāb : pour lui, al-Dardīr admet tout miḥrāb, « وَلَوْ لِغَيْرِ مِصْرٍ ». Al-Dasūqī : « ظَاهِرُ الْمُصَنِّفِ التَّخْيِيرُ », mais on fait passer le connaisseur avant le miḥrāb d'un petit village, et le miḥrāb d'une grande ville avant le connaisseur (« قَالَهُ الْبَاسِطِيُّ »).",
+    aqwal: [
+      { auteur: "Le commentateur (« الشَّارِحُ », cité par al-Ḥaṭṭāb)", avis: "« غَيْرُهُ » désigne celui qui n'est pas connaisseur : l'aveugle incapable et le voyant ignorant.", statut: "non_precise" },
+      { auteur: "Al-Jawāhir (cité par al-Ḥaṭṭāb)", avis: "Le voyant ignorant qui pourrait apprendre doit s'informer et ne suit pas ; s'il ne le peut pas, son devoir est de suivre.", statut: "non_precise" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "L'aveugle incapable suit une personne responsable, musulmane, qui connaît les indices de la qibla.", statut: "non_precise" },
+      { auteur: "Al-Māzirī (par al-Mawwāq)", avis: "Celui qui ne sait pas chercher suit, comme le profane, une personne honnête et savante.", statut: "non_precise" },
+      { auteur: "Al-Bāsiṭī (par al-Dasūqī)", avis: "Le connaisseur passe avant le miḥrāb d'un petit village, et le miḥrāb d'une grande ville avant le connaisseur.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr ; al-Dasūqī : « وَاعْلَمْ أَنَّ غَيْرَ الْمُجْتَهِدِ يَجِبُ عَلَيْهِ أَنْ يُقَلِّدَ إمَّا مُكَلَّفًا عَارِفًا أَوْ مِحْرَابًا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : le « أَوْ » de « أَوْ مِحْرَابًا » est « مَانِعَةُ خُلُوٍّ لَا مَانِعَةُ جَمْعٍ » : on peut s'appuyer sur les deux à la fois.",
+      "Al-Dasūqī : celui qui pouvait suivre un connaisseur ou un miḥrāb et a choisi une direction lui-même : « كَانَتْ صَلَاتُهُ صَحِيحَةً إنْ لَمْ يَتَبَيَّنْ خَطَؤُهُ » ; si l'erreur apparaît pendant la prière, il l'interrompt quand l'écart est grand ; après, « فَقَوْلَانِ بِالْإِعَادَةِ أَبَدًا وَفِي الْوَقْتِ »."
+    ],
+    divergences: [],
+    exemple: "Nadia ne sait pas s'orienter. Dans une ville inconnue, elle demande la qibla à un voisin musulman adulte, honnête, qui connaît la direction ; elle peut aussi suivre le miḥrāb de la mosquée du quartier. Elle ne se fie pas à un enfant.",
+    erreurs_frequentes: [
+      "Croire qu'on peut suivre n'importe qui : il faut un adulte responsable, fiable et qui sait s'orienter (ni un enfant, ni un non-musulman, ni un débauché).",
+      "Croire que, pour qui ne sait pas s'orienter, seul le miḥrāb d'une grande ville peut être suivi : tout miḥrāb convient (al-Dardīr).",
+      "Croire que le voyant qui pourrait apprendre à s'orienter se contente de suivre : al-Jawāhir lui impose de s'informer."
+    ],
+    termes: [
+      { ar: "مُكَلَّف", translit: "moukallaf", def: "Personne responsable devant la Loi : pubère et saine d'esprit." },
+      { ar: "عَارِف", translit: "ʿârif", def: "Connaisseur ; ici, celui qui sait trouver la qibla par les indices." },
+      { ar: "تَقْلِيد", translit: "taqlîd", def: "Fait de suivre l'indication ou l'avis d'autrui sans le vérifier soi-même." },
+      { ar: "مُقَلِّد", translit: "mouqallid", def: "Celui qui suit l'indication ou l'avis d'autrui." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Nadia ne sait pas s'orienter. Qui peut-elle suivre pour la qibla ?", choix: ["Un enfant qui connaît le quartier", "N'importe quel passant", "Un adulte fiable qui sait s'orienter, ou le miḥrāb d'une mosquée", "Personne : elle doit chercher seule"], bonne: 2, explication: "Al-Dardīr : « مُكَلَّفًا عَدْلًا عَارِفًا بِطَرِيقِ الِاجْتِهَادِ » ; « لَا صَبِيًّا وَكَافِرًا وَفَاسِقًا »." },
+      { q: "Selon le commentateur cité par al-Ḥaṭṭāb, qui désigne « غَيْرُهُ » ?", choix: ["Celui qui n'est pas connaisseur : l'aveugle incapable et le voyant ignorant", "Le connaisseur", "L'imam", "Le miḥrāb"], bonne: 0, explication: "« أَيْ وَقَلَّدَ غَيْرَ الْمُجْتَهِدِ وَهُوَ الْأَعْمَى الْعَاجِزُ وَالْبَصِيرُ الْجَاهِلُ »." },
+      { q: "Selon al-Jawāhir, que doit faire le voyant ignorant qui pourrait apprendre les indices ?", choix: ["Suivre le premier venu", "S'informer, et non suivre", "Prier quatre fois", "Suivre seulement le miḥrāb"], bonne: 1, explication: "« لَزِمَهُ السُّؤَالُ وَلَا يُقَلِّدُ »." },
+      { q: "Pour qui ne sait pas s'orienter, quel miḥrāb peut être suivi selon al-Dardīr ?", choix: ["Seulement celui de La Mecque", "Seulement celui d'une grande ville", "Aucun", "Même celui d'une mosquée hors d'une grande ville"], bonne: 3, explication: "« وَلَوْ لِغَيْرِ مِصْرٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "509–510" },
+    alertes: [
+      "Corrigé (vocalisation et ordre) : le « ص » de Mawāhib (569/508) porte « وَقَلَّدَ غَيْرَهُ عَارِفًا مُكَلَّفًا » ; Ibn Ghāzī et al-Kharashī vocalisent « وَقَلَّدَ غَيْرُهُ » (sujet), comme l'explique le commentateur cité par al-Ḥaṭṭāb ; l'ordre « مُكَلَّفًا عَارِفًا » est celui du Mukhtaṣar seul, d'al-Dardīr, d'al-Mawwāq et de ce commentateur ; matn et titre du plan corrigés (n° 934).",
+      "Al-Dardīr (21604/225) imprime « أَيْ يَجِبُ عَلَى الْمُجْتَهِدِ أَنْ يُقَلِّدَ » là où le contexte et al-Dasūqī visent celui qui n'est pas connaisseur ; la fiche suit al-Dasūqī (n° 935).",
+      "Al-Jawāhir, dans Mawāhib (569/509) : « وَإِنْ لَمْ يَكُنْ بِحَيْثُ يُهْتَدَى يَجْتَهِدُ » paraît altéré ; le sens de la suite (son devoir est de suivre) reste clair (n° 936).",
+      "Al-Dasūqī écrit « قَالَهُ الْبَاسِطِيُّ » ; al-Kharashī nomme ailleurs al-Bisāṭī (« كَمَا قَالَ الْبِسَاطِيُّ ») ; nom laissé tel qu'imprimé (n° 937).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 226–227 (Shamela 21604, pages 225–226)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-05-08b",
+    kitab: "sal", bab: "01", fasl: "05", ordre: 8,
+    titre: "Faute de guide, ou si le connaisseur hésite : il choisit une direction ; prier vers les quatre",
+    titre_ar: "فَإِنْ لَمْ يَجِدْ أَوْ تَحَيَّرَ مُجْتَهِدٌ تَخَيَّرَ وَلَوْ صَلَّى أَرْبَعًا لَحَسُنَ وَاخْتِيرَ",
+    objectif: "Savoir ce que fait celui qui ne trouve ni guide ni miḥrāb, ou le connaisseur pour qui les indices se brouillent.",
+    matn: "فَإِنْ لَمْ يَجِدْ أَوْ تَحَيَّرَ مُجْتَهِدٌ تَخَيَّرَ وَلَوْ صَلَّى أَرْبَعًا لَحَسُنَ وَاخْتِيرَ",
+    regle_pratique: "Si celui qui ne sait pas s'orienter ne trouve ni guide ni miḥrāb, ou si le connaisseur ne peut plus se servir des indices, il choisit l'une des quatre directions et y prie une seule fois ; prier quatre fois, une vers chaque direction, a été jugé bon par certains, mais l'avis retenu est la prière unique.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "En priant ainsi une fois, il est quitte : « وَسَقَطَ عَنْهُ الطَّلَبُ لِعَجْزِهِ » (al-Dardīr)."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī et al-Mawwāq.\n\nDeux cas : celui qui n'est pas connaisseur et ne trouve ni connaisseur ni miḥrāb ; et le connaisseur مُتَحَيِّر (moutaḥayyir), perplexe, « بِأَنْ خَفِيَتْ عَلَيْهِ أَدِلَّةُ الْقِبْلَةِ بِحَبْسٍ أَوْ غَيْمٍ أَوْ الْتَبَسَتْ عَلَيْهِ » (al-Dardīr). Le تَخَيُّر (takhayyour) est le choix : il prend « جِهَةً مِنْ الْجِهَاتِ الْأَرْبَعِ وَصَلَّى إلَيْهَا صَلَاةً وَاحِدَةً ».\n\nPrier quatre fois, une prière vers chaque direction : al-Dardīr, « (لَحَسُنَ) عِنْدَ ابْنِ عَبْدِ الْحَكَمِ (وَاخْتِيرَ) عِنْدَ اللَّخْمِيِّ وَالْمُعْتَمَدُ الْأَوَّلُ ». Al-Mawwāq rapporte d'Ibn ʿAbd al-Ḥakam : « يُصَلِّي حَيْثُ شَاءَ » ; prier quatre fois serait, selon lui, une position soutenable ; al-Lakhmī : « هَذَا أَصَحُّ » ; Sanad : « الْقَوْلُ الْأَوَّلُ هُوَ قَوْلُ الْكَافَّةِ ».\n\nSi le doute ne porte que sur certaines directions, il écarte d'abord celles qu'il sait ne pas être la qibla (« وَإِلَّا تَرَكَ مَا يَعْتَقِدُ أَنَّهُ لَيْسَ بِقِبْلَةٍ ») ; puis il prie une fois vers l'une des autres, ou, selon le second avis, autant de fois qu'il reste de directions douteuses (al-Dardīr).",
+    aqwal: [
+      { auteur: "Ibn ʿAbd al-Ḥakam (par al-Mawwāq et al-Kharashī) ; Sanad : « قَوْلُ الْكَافَّةِ »", avis: "Il prie où il veut, une seule fois, vers la direction choisie.", statut: "non_precise" },
+      { auteur: "Ibn Maslama (selon al-Dardīr), jugé bon par Ibn ʿAbd al-Ḥakam et retenu par al-Lakhmī", avis: "Il prie quatre fois, une prière vers chaque direction.", statut: "non_precise" },
+      { auteur: "Adh-Dhakhīra (par al-Mawwāq)", avis: "Le connaisseur perplexe suit un autre connaisseur.", statut: "non_precise" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "Pour le connaisseur perplexe, trois avis : prier quatre fois, suivre un autre, ou choisir une direction.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : une seule prière vers la direction choisie, al-Dardīr : « وَالْمُعْتَمَدُ الْأَوَّلُ ». Le connaisseur dont les indices sont seulement cachés suit d'abord un connaisseur ou un miḥrāb s'il en trouve ; al-Dasūqī réserve le choix à celui dont les indices se contredisent : « وَالْأَوْلَى قَصْرُ التَّحَيُّرِ عَلَى هَذَا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dardīr : Khalīl aurait dû écrire « وَهُوَ الْمُخْتَارُ », car prier quatre fois est l'avis d'Ibn Maslama, « مُخَالِفًا بِهِ قَوْلَ الْكَافَّةِ وَاسْتَحْسَنَهُ ابْنُ عَبْدِ الْحَكَمِ وَاخْتَارَهُ اللَّخْمِيُّ لَا أَنَّهُ اخْتَارَهُ مِنْ نَفْسِهِ ».",
+      "Al-Dasūqī : s'il prie quatre fois, « أَيْ وَلَا بُدَّ مِنْ جَزْمِ النِّيَّةِ عِنْدَ كُلِّ صَلَاةٍ ».",
+      "Al-Dasūqī : le connaisseur perplexe suit un autre connaisseur s'il en trouve un, « إلَّا أَنْ يَجِدَ مُجْتَهِدًا فَيَتْبَعَهُ إنْ ظَهَرَ صَوَابُهُ أَوْ جَهِلَ وَضَاقَ الْوَقْتُ »."
+    ],
+    divergences: [
+      "Le connaisseur dont les indices sont cachés. Al-Dardīr (avec al-Kharashī) le range parmi les perplexes qui choisissent : « بِأَنْ خَفِيَتْ عَلَيْهِ أَدِلَّةُ الْقِبْلَةِ بِحَبْسٍ أَوْ غَيْمٍ » ; al-Dasūqī, d'après Sanad et al-Bunānī, le traite comme celui qui suit autrui : « فَلَا يَخْتَارُ لَهُ جِهَةً إلَّا إذَا لَمْ يَجِدْ مُجْتَهِدًا يُقَلِّدُهُ وَلَا مِحْرَابًا »."
+    ],
+    exemple: "Enfermé dans une pièce sans fenêtre, sans boussole ni personne à interroger, Omar ne peut pas trouver la qibla. Il choisit une direction et y prie une seule fois. S'il priait quatre fois, une vers chaque direction, avec une intention ferme à chaque fois, il suivrait l'avis jugé bon par Ibn ʿAbd al-Ḥakam et retenu par al-Lakhmī, non l'avis retenu pour la pratique.",
+    erreurs_frequentes: [
+      "Croire qu'il faut obligatoirement prier quatre fois : l'avis retenu est une seule prière.",
+      "Choisir une direction qu'on sait ne pas être la qibla : on écarte d'abord les directions exclues.",
+      "Choisir soi-même une direction alors qu'un connaisseur ou un miḥrāb est disponible."
+    ],
+    termes: [
+      { ar: "مُتَحَيِّر", translit: "moutaḥayyir", def: "Perplexe ; ici, le connaisseur qui ne peut plus se servir des indices de la qibla." },
+      { ar: "تَخَيُّر", translit: "takhayyour", def: "Choix : choisir soi-même une direction, faute de mieux." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Omar, enfermé sans fenêtre ni personne à interroger, ignore la qibla. Que fait-il selon l'avis retenu ?", choix: ["Il ne prie pas", "Il choisit une direction et y prie une fois", "Il prie obligatoirement quatre fois", "Il attend d'être libéré"], bonne: 1, explication: "Al-Dardīr : « جِهَةً مِنْ الْجِهَاتِ الْأَرْبَعِ وَصَلَّى إلَيْهَا صَلَاةً وَاحِدَةً » ; « وَالْمُعْتَمَدُ الْأَوَّلُ »." },
+      { q: "Selon al-Dardīr, qui a jugé bon de prier quatre fois ?", choix: ["Mālik", "Sanad", "Ibn ʿAbd al-Ḥakam", "Al-Qarāfī"], bonne: 2, explication: "« (لَحَسُنَ) عِنْدَ ابْنِ عَبْدِ الْحَكَمِ »." },
+      { q: "Selon al-Dardīr, pourquoi le mot « وَاخْتِيرَ » prête-t-il à confusion ?", choix: ["Parce que c'est l'avis de la majorité", "Parce que Khalīl rejette cet avis", "Parce qu'al-Lakhmī n'en parle pas", "Parce qu'al-Lakhmī n'a pas choisi cet avis de lui-même : il a retenu celui d'Ibn Maslama"], bonne: 3, explication: "« وَاخْتَارَهُ اللَّخْمِيُّ لَا أَنَّهُ اخْتَارَهُ مِنْ نَفْسِهِ »." },
+      { q: "Son doute ne porte que sur deux directions ; il sait que les deux autres ne sont pas la qibla. Que fait-il ?", choix: ["Il écarte les directions exclues et choisit parmi les autres", "Il prie vers les quatre directions", "Il prie vers n'importe laquelle des quatre", "Il ne prie pas"], bonne: 0, explication: "« وَإِلَّا تَرَكَ مَا يَعْتَقِدُ أَنَّهُ لَيْسَ بِقِبْلَةٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "510 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (n° 922) : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/226), al-Kharashī (91/258), al-Mawwāq (21611/413).",
+      "Al-Kharashī rattache à Ibn ʿAbd al-Ḥakam la prière unique (« قَالَهُ ابْنُ عَبْدِ الْحَكَمِ وَعَزَاهُ سَنَدٌ لِلْكَافَّةِ ») ; al-Dardīr lui rattache « لَحَسُنَ » (les quatre prières) ; al-Mawwāq rapporte de lui les deux à la fois : pas de contradiction (n° 938).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 227 (Shamela 21604, page 226)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-114 */
 ]);

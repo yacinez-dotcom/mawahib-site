@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.30
+/* Données — Glossaire, partie 3 — v1.31
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -54,7 +54,9 @@
    v1.28 : 7 termes de l’unité 111 (sal-01-04-14a à -15) ; « حَرِير » (glossaire.js), « خَاتَم » (glossaire-p2.js) déjà définis,
           laissés dans les fiches ; « تَجَمُّل » (glossaire.js, autre sens) non repris en terme.   v1.29 : 3 termes de l’unité 112 (sal-01-04-16 à -17b) ; « فَرْج », « قُبُل », « دُبُر » (glossaire-p2.js), « عُرْيَان », « قُرْعَة »,
           « إِعَارَة » (glossaire-p3.js) déjà définis, laissés dans les fiches.   v1.30 : 9 termes de l’unité 113 (sal-01-05-01a à -04) ; « قِبْلَة », « اِجْتِهَاد » (glossaire-p2.js), « نَظَر » (glossaire.js), « مِحْرَاب »
-          (glossaire-p3.js) déjà définis, laissés dans les fiches.
+          (glossaire-p3.js) déjà définis, laissés dans les fiches.   v1.31 : 14 termes de l’unité 114 (sal-01-05-05 à -08b) ; « بَدَل », « نَفْل »,
+          « فَرْضُ الْكِفَايَةِ », « تَأْوِيلَانِ », « تَقْلِيد », « مِحْرَاب » déjà définis, laissés dans les fiches ; « وِتْر », « دَوَرَان »,
+          « مُجْتَهِد », « مِصْر » (autre sens au glossaire) non repris.
 */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
@@ -352,6 +354,21 @@ App.data.ajouterTermes([
   { ar: "مُصَادَفَة", translit: "mouṣâdafa", def: "Fait de tomber juste par hasard (ici, sur la qibla)." },
   { ar: "صَوْب", translit: "ṣawb", def: "Direction (ici, celle de la route du voyageur)." },
   { ar: "سَفَرُ قَصْرٍ", translit: "safar qaṣr", def: "Voyage assez long pour permettre de raccourcir les prières de quatre rakʿa." },
-  { ar: "دَابَّة", translit: "dâbba", def: "Monture, bête qu'on monte." }
+  { ar: "دَابَّة", translit: "dâbba", def: "Monture, bête qu'on monte." },
+  /* Unité 114 — sal-01-05-05 à -08b */
+  { ar: "مَحْمِل", translit: "maḥmil", def: "Litière posée sur la monture, où l'on voyage assis." },
+  { ar: "شُقْدُف", translit: "shouqdouf", def: "Sorte de litière posée sur le chameau (exemple donné par al-Dardīr)." },
+  { ar: "قَرَبُوس", translit: "qarabous", def: "Pommeau : partie relevée de l'avant de la selle." },
+  { ar: "عِنَان", translit: "ʿinân", def: "Rênes de la monture." },
+  { ar: "رَاحِلَة", translit: "râḥila", def: "Monture de voyage." },
+  { ar: "اِبْتِدَاء", translit: "ibtidâ'", def: "Commencement ; ici, le début de la prière, par la consécration." },
+  { ar: "مَقْطُورَة", translit: "maqṭoûra", def: "(Monture) attachée en file à une autre, dans une caravane." },
+  { ar: "سَفِينَة", translit: "safîna", def: "Bateau, navire." },
+  { ar: "أَدِلَّةُ الْقِبْلَةِ", translit: "adillatou l-qibla", def: "Indices qui permettent de trouver la direction de la qibla (soleil, étoiles, vents…)." },
+  { ar: "مُكَلَّف", translit: "moukallaf", def: "Personne responsable devant la Loi : pubère et saine d'esprit." },
+  { ar: "عَارِف", translit: "ʿârif", def: "Connaisseur ; ici, celui qui sait trouver la qibla par les indices." },
+  { ar: "مُقَلِّد", translit: "mouqallid", def: "Celui qui suit l'indication ou l'avis d'autrui." },
+  { ar: "مُتَحَيِّر", translit: "moutaḥayyir", def: "Perplexe ; ici, le connaisseur qui ne peut plus se servir des indices de la qibla." },
+  { ar: "تَخَيُّر", translit: "takhayyour", def: "Choix : choisir soi-même une direction, faute de mieux." }
 /* FIN-GLOSSAIRE */
 ]);
