@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 14 — v14.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 14 — v14.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ »), à partir de sal-01-06-01 (unité 117) — t. 1, p. 514 et suivantes.
@@ -11,6 +11,11 @@
            t. 1, p. 234–236) (2026-12-05) ; 05b et 08b d'après al-Dardīr (segments absents du « ص ») ; matn de 06 et 07
            d'après le Mukhtaṣar seul (n° 965, 966) ; témoins : al-Kharashī et al-ʿAdawī (91/265–267), al-Mawwāq
            (21611/421–424), le Mukhtaṣar seul (11355/35), Ibn Ghāzī (14605/69–70) ; anomalies n° 965 à 970.
+   v14.2 : unité 119 — audit des n° 953 à 970 (aucune fiche modifiée) ; sal-01-06-10, -11, -12, -13, -14, -14b
+           (Mawāhib, t. 1, p. 518–519 ; al-Dardīr / al-Dasūqī, t. 1, p. 236–238) (2026-12-05) ; 14b d'après al-Dardīr
+           (segment absent du « ص ») ; matn de 12, 13 et 14 d'après le Mukhtaṣar seul (n° 971, 972, 975) ; témoins :
+           al-Kharashī et al-ʿAdawī (91/267–269), al-Mawwāq (21611/424–426), az-Zurqānī et al-Bunānī (14297/347–351),
+           le Mukhtaṣar seul (11355/35), Ibn Ghāzī (14605/70) ; anomalies n° 971 à 976.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -636,6 +641,307 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 236 (Shamela 21604, page 235)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-118 */
+  {
+    id: "sal-01-06-10",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 10,
+    titre: "L'intention qui précède le takbīr : nulle si l'écart est long",
+    titre_ar: "وَبَطَلَتْ بِسَبْقِهَا إنْ كَثُرَ وَإِلَّا فَخِلَافٌ",
+    objectif: "Savoir à quel moment former l'intention par rapport au takbīr d'entrée, et ce que vaut la prière si l'intention le précède ou le suit.",
+    matn: "وَبَطَلَتْ بِسَبْقِهَا إنْ كَثُرَ وَإِلَّا فَخِلَافٌ",
+    regle_pratique: "L'intention se forme au moment du takbīr d'entrée : si elle a été formée longtemps avant, ou seulement après le takbīr, la prière est nulle ; si elle l'a précédé de peu (formée en partant à la mosquée, puis oubliée au takbīr), il y a divergence, et les textes retiennent la validité.",
+    qualification: {
+      hukm: "fard",
+      nature: "mubtil",
+      effet_si_omis: "Intention formée longtemps avant le takbīr, ou après lui : prière nulle (al-Dardīr : « وَبَطَلَتْ الصَّلَاةُ اتِّفَاقًا » ; al-Dasūqī : « سَوَاءً كَثُرَ التَّأْخِيرُ أَوْ قَلَّ »)."
+    },
+    explication: "Le passage parle du سَبْق (sabq), l'avance de l'intention sur le takbīr d'entrée. Al-Dardīr : « وَبَطَلَتْ الصَّلَاةُ اتِّفَاقًا (بِسَبْقِهَا) أَيْ النِّيَّةِ لِتَكْبِيرَةِ الْإِحْرَامِ (إنْ كَثُرَ) السَّبْقُ كَأَنْ تَأَخَّرَتْ عَنْهَا ». Une intention venue après le takbīr est donc nulle aussi ; al-Dasūqī précise : « سَوَاءً كَثُرَ التَّأْخِيرُ أَوْ قَلَّ ».\n\nSi l'avance est courte, il y a divergence. Al-Kharashī : l'avance courte, c'est « أَنْ يَنْوِيَ فِي بَيْتِهِ ثُمَّ تَذْهَبَ عَنْهُ النِّيَّةُ حِينَ يَتَلَبَّسُ بِالتَّكْبِيرِ لَهَا فِي الْمَسْجِدِ ». La divergence dépend de la مُقَارَنَة (mouqârana), l'exigence que l'intention soit jointe au takbīr ; al-Dasūqī, d'après son maître : il s'agit de « عَدَمُ الْفَصْلِ بَيْنَ النِّيَّةِ وَالتَّكْبِيرِ ».\n\nAl-Dardīr penche d'abord pour la nullité, puis conclut : « إلَّا أَنَّ الْمَأْخُوذَ مِنْ كَلَامِهِمْ اعْتِمَادُ الصِّحَّةِ ».\n\nAl-Dasūqī rappelle que le cas est rare : celui qui, interrogé sur ce qu'il fait, répondrait qu'il prie a une prière valide « اتِّفَاقًا لِأَنَّ النِّيَّةَ الْحُكْمِيَّةَ مُقَارِنَةٌ ».",
+    aqwal: [
+      { auteur: "ʿAbd al-Wahhāb, Ibn al-Jallāb et Ibn Abī Zayd (par al-Dasūqī) ; Ibn al-Ḥājib s'en tient à cet avis", avis: "Une avance même courte annule la prière : l'intention doit être jointe au takbīr.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Mawwāq, al-Dasūqī et al-Kharashī)", avis: "Une courte avance est permise, comme pour les ablutions, le ghusl et le jeûne (« الْأَصَحُّ »).", statut: "rajih" },
+      { auteur: "Ibn ʿAbd al-Barr (par al-Mawwāq et al-Kharashī)", avis: "Selon la doctrine de Mālik, l'intention qui s'éclipse après être parti à la mosquée pour la prière ne nuit pas, tant qu'il ne l'a pas tournée vers autre chose.", statut: "non_precise" },
+      { auteur: "Ibn ʿĀt (par al-Dasūqī)", avis: "La validité est le sens apparent de l'école.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "L'intention doit être jointe au takbīr ; permettre l'avance par analogie avec les ablutions est une grave ignorance.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : l'avance longue annule ; pour l'avance courte, al-Dardīr : « الْمَأْخُوذَ مِنْ كَلَامِهِمْ اعْتِمَادُ الصِّحَّةِ » ; al-Dasūqī : « وَهُوَ الظَّاهِرُ كَمَا قَالَ الْمُصَنِّفُ فِي التَّوْضِيحِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite seulement Ibn al-ʿArabī (al-ʿĀriḍa) : l'intention de la prière est admise par tous et sert de base, celle des ablutions est discutée et en dérive, « وَمِنْ الْجَهْلِ حَمْلُ الْأَصْلِ عَلَى الْفَرْعِ »."
+    ],
+    divergences: [
+      "Divergence — l'avance courte. Al-Dardīr : « وَيَنْبَغِي اعْتِمَادُ الْأَوَّلِ هُنَا لِوُجُوبِ اتِّصَالِ أَرْكَانِ الصَّلَاةِ », puis la validité d'après les autres. Ibn Rushd (al-Mawwāq) la valide par analogie avec les ablutions ; Ibn al-ʿArabī (al-Ḥaṭṭāb) rejette cette analogie, et al-Mawwāq rapporte de lui : « أَجْمَعُوا عَلَى مُقَارَنَتِهَا لِلْإِحْرَامِ »."
+    ],
+    exemple: "Chez lui, Samir se lève pour aller prier le ʿishāʾ à la mosquée voisine, avec cette intention. Arrivé, il dit « Allāhu akbar » sans y repenser. Si on lui avait demandé ce qu'il faisait, il aurait répondu « je prie » : sa prière est valide.",
+    erreurs_frequentes: [
+      "Former l'intention après le takbīr : la prière est nulle, que l'écart soit long ou court.",
+      "Croire qu'il faut réciter une formule d'intention juste avant le takbīr pour qu'elle soit « jointe » : il suffit de savoir ce que l'on fait."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : Samir a l'intention de prier en partant de chez lui vers la mosquée voisine, puis dit le takbīr sans y repenser. Que retiennent les textes ?", choix: ["Prière nulle", "Prière valide seulement en groupe", "Il doit répéter son intention à voix haute", "Prière valide"], bonne: 3, explication: "Al-Dardīr : « إلَّا أَنَّ الْمَأْخُوذَ مِنْ كَلَامِهِمْ اعْتِمَادُ الصِّحَّةِ »." },
+      { q: "Que vaut une intention formée après le takbīr d'entrée ?", choix: ["La prière est nulle, que l'écart soit long ou court", "La prière est valide", "Elle vaut si l'écart est court", "Elle vaut pour une surérogatoire"], bonne: 0, explication: "Al-Dasūqī : « سَوَاءً كَثُرَ التَّأْخِيرُ أَوْ قَلَّ »." },
+      { q: "Selon al-Dasūqī, quand la prière est-elle valide par accord ?", choix: ["Quand l'intention est prononcée", "Quand l'imam l'a vue", "Quand, interrogé, il répondrait qu'il prie", "Quand il prie seul"], bonne: 2, explication: "« لِأَنَّ النِّيَّةَ الْحُكْمِيَّةَ مُقَارِنَةٌ »." },
+      { q: "Qui a jugé « plus juste » la validité d'une courte avance, par analogie avec les ablutions ?", choix: ["Ibn al-ʿArabī", "Ibn Rushd", "ʿAbd al-Wahhāb", "Ibn al-Jallāb"], bonne: 1, explication: "Al-Mawwāq : « ابْنُ رُشْدٍ: الْأَصَحُّ أَنْ تَقَدُّمَ النِّيَّةِ قَبْلَ الْإِحْرَامِ بِيَسِيرٍ جَائِزٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "518" },
+    alertes: [
+      "Al-Dardīr (21604/235) : « بِأَنْ نَوَى فِي نِيَّتِهِ الْقَرِيبَ مِنْ الْمَسْجِدِ » ; le sens et al-Kharashī (« أَنْ يَنْوِيَ فِي بَيْتِهِ ») invitent à lire « فِي بَيْتِهِ » (n° 973).",
+      "Al-Kharashī (91/268) attribue la nullité « لِابْنِ الْحَاجِبِ وَتِلْمِيذِهِ عَبْدِ الْوَهَّابِ » ; al-Dasūqī la rapporte de ʿAbd al-Wahhāb, Ibn al-Jallāb et Ibn Abī Zayd, Ibn al-Ḥājib s'en tenant à elle ; la fiche suit al-Dasūqī (n° 974).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 236 (Shamela 21604, page 235)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-11",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 11,
+    titre: "La Fātiḥa, en remuant la langue",
+    titre_ar: "وَفَاتِحَةٌ بِحَرَكَةِ لِسَانٍ",
+    objectif: "Savoir que réciter la Fātiḥa est un pilier, qu'elle doit être prononcée avec la langue et non seulement parcourue dans le cœur.",
+    matn: "وَفَاتِحَةٌ بِحَرَكَةِ لِسَانٍ",
+    regle_pratique: "Réciter la Fātiḥa est un pilier de la prière : il faut la prononcer en remuant la langue, avec toutes ses lettres ; la parcourir seulement dans son cœur ne suffit pas.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "La parcourir dans le cœur ne suffit pas (al-Dasūqī : « فَلَا يَكْفِي ») ; al-Madkhal (par al-Ḥaṭṭāb) : qui ne la récite pas correctement, s'il n'est pas derrière un imam, « فَصَلَاتُهُ بَاطِلَةٌ »."
+    },
+    explication: "Cinquième pilier : la الْفَاتِحَة (al-fâtiḥa), première sourate du Coran. Al-Dardīr : « أَيْ قِرَاءَتُهَا (بِحَرَكَةِ لِسَانٍ) ». Al-Dasūqī : c'est la récitation qui est due, car « لَا تَكْلِيفَ إلَّا بِفِعْلٍ » ; les mots « en remuant la langue » écartent « عَمَّا إذَا أَجْرَاهَا عَلَى قَلْبِهِ فَلَا يَكْفِي ». Mālik, dans la Mudawwana (par al-Mawwāq) : « وَلَا تُجْزِئُ الْقِرَاءَةُ فِي الصَّلَاةِ حَتَّى يُحَرِّكَ بِهَا لِسَانَهُ ».\n\nAl-Ḥaṭṭāb cite al-Madkhal : la lecture obligatoire est « قِرَاءَةُ أُمِّ الْقُرْآنِ عَلَى كُلِّ مُصَلٍّ بِجَمِيعِ حُرُوفِهَا وَحَرَكَاتِهَا وَشَدَّاتِهَا » ; la sourate qui l'accompagne est une sunna, le reste un mérite. C'est pourquoi le savant doit vérifier la lecture des siens, sauf pour ceux qui ne peuvent prononcer l'arabe : « فَلَا حَرَجَ ».\n\nCelui qui commet des fautes en la récitant : al-Dasūqī rapporte de ʿAj qu'il la récite, si l'on tient que la faute n'annule pas la prière, même quand elle change le sens, « كَمَا هُوَ الْمُعْتَمَدُ » ; son maître répond que la lecture fautive « لَا تُعَدُّ قِرَاءَةً », et que son auteur est traité comme un incapable.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "La récitation dans la prière ne vaut que si l'on remue la langue.", statut: "non_precise" },
+      { auteur: "Al-Madkhal (par al-Ḥaṭṭāb)", avis: "La Fātiḥa est due par tout priant avec toutes ses lettres, voyelles et redoublements ; la sourate qui suit est une sunna.", statut: "non_precise" },
+      { auteur: "Al-Burzulī (par al-Ḥaṭṭāb)", avis: "Dans les prières autres que les obligatoires, réciter la Fātiḥa est une sunna.", statut: "mashhur" },
+      { auteur: "ʿAj (par al-Dasūqī ; al-Kharashī, « كَمَا فِي شَرْحِ الْأُجْهُورِيِّ »)", avis: "Celui qui fait des fautes la récite, si l'on tient que la faute n'annule pas la prière.", statut: "non_precise" },
+      { auteur: "Le maître d'al-Dasūqī", avis: "La lecture fautive ne compte pas comme lecture : son auteur est traité comme celui qui ne peut pas la réciter.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, la Fātiḥa récitée en remuant la langue est le cinquième pilier ; al-Dasūqī : la réciter dans le cœur « فَلَا يَكْفِي ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb renvoie à al-Burzulī : « أَنَّ الْمَشْهُورَ أَنَّ قِرَاءَةَ أُمِّ الْقُرْآنِ فِيمَا عَدَا الْفَرَائِضِ سُنَّةٌ فَتَأَمَّلْهُ ».",
+      "Al-Dasūqī, d'après al-Ḥaṭṭāb : réciter dans la prière un passage de la Torah, des Psaumes ou de l'Évangile l'annule, « وَهُوَ كَالْكَلَامِ الْأَجْنَبِيِّ »."
+    ],
+    divergences: [
+      "Divergence — la Fātiḥa dans la surérogatoire. Al-Dasūqī : due par l'imam et qui prie seul « سَوَاءً كَانَتْ الصَّلَاةُ فَرِيضَةً أَوْ نَافِلَةً » ; al-Kharashī : « فِي الْفَرْضِ وَالنَّفَلِ ». Al-Ḥaṭṭāb rapporte d'al-Burzulī qu'elle est une sunna hors des obligatoires, avec « فَتَأَمَّلْهُ ».",
+      "Point à comparer — la lecture fautive : ʿAj et al-Kharashī d'un côté, le maître d'al-Dasūqī (« اسْتِظْهَارٌ بَعِيدٌ ») de l'autre."
+    ],
+    exemple: "Fatima a l'habitude de « lire » la Fātiḥa en pensée, sans bouger les lèvres. Elle apprend qu'il faut la prononcer : elle remue désormais la langue en la récitant, même à voix très basse.",
+    erreurs_frequentes: [
+      "Réciter la Fātiḥa seulement dans sa tête : il faut remuer la langue.",
+      "Avaler des lettres ou des redoublements : la Fātiḥa se récite avec toutes ses lettres, voyelles et redoublements."
+    ],
+    termes: [
+      { ar: "الْفَاتِحَة", translit: "al-fâtiḥa", def: "La sourate d'ouverture du Coran, récitée à chaque prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Fatima récite la Fātiḥa dans sa tête, sans bouger les lèvres. Est-ce suffisant ?", choix: ["Non : il faut la prononcer en remuant la langue", "Oui, si elle la connaît bien", "Oui, dans une prière silencieuse", "Oui, derrière un imam seulement"], bonne: 0, explication: "Al-Dasūqī : « وَاحْتَرَزَ بِهِ عَمَّا إذَا أَجْرَاهَا عَلَى قَلْبِهِ فَلَا يَكْفِي »." },
+      { q: "Selon al-Madkhal (cité par al-Ḥaṭṭāb), qu'est-ce que la sourate récitée après la Fātiḥa ?", choix: ["Un pilier", "Une condition", "Une sunna", "Un acte réprouvé"], bonne: 2, explication: "« وَالسُّنَّةُ سُورَةٌ مَعَهَا »." },
+      { q: "Que dit al-Dasūqī, d'après al-Ḥaṭṭāb, de celui qui récite un passage de la Torah dans sa prière ?", choix: ["C'est permis", "Sa prière est nulle : c'est comme une parole étrangère à la prière", "C'est réprouvé seulement", "Il fait une prosternation d'oubli"], bonne: 1, explication: "« بَطَلَتْ وَهُوَ كَالْكَلَامِ الْأَجْنَبِيِّ »." },
+      { q: "Selon Mālik (Mudawwana), quand la récitation dans la prière est-elle valable ?", choix: ["Quand on l'entend clairement", "Quand l'imam l'approuve", "Quand on la lit dans un livre", "Quand on remue la langue"], bonne: 3, explication: "« وَلَا تُجْزِئُ الْقِرَاءَةُ فِي الصَّلَاةِ حَتَّى يُحَرِّكَ بِهَا لِسَانَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "518" },
+    alertes: [
+      "Précisé : le sigle « عج » d'al-Dasūqī correspond ici à « الْأُجْهُورِيِّ » chez al-Kharashī (même avis, même formulation) ; le sigle reste laissé tel quel ailleurs.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 236–237 (Shamela 21604, pages 235–236)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-12",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 12,
+    titre: "… pour l'imam et pour qui prie seul, même sans s'entendre",
+    titre_ar: "عَلَى إمَامٍ وَفَذٍّ وَإِنْ لَمْ يُسْمِعْ نَفْسَهُ",
+    objectif: "Savoir qui doit réciter la Fātiḥa (l'imam et qui prie seul, non celui qui suit l'imam) et qu'il suffit de la prononcer sans s'entendre.",
+    matn: "عَلَى إمَامٍ وَفَذٍّ وَإِنْ لَمْ يُسْمِعْ نَفْسَهُ",
+    regle_pratique: "La Fātiḥa est due par l'imam et par celui qui prie seul ; celui qui suit l'imam n'en est pas tenu, car l'imam la porte pour lui ; il suffit de la prononcer en remuant la langue, même sans s'entendre, mais mieux vaut s'entendre soi-même.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "Prononcée sans s'entendre, elle vaut (al-Dasūqī : « فَإِنَّهُ يَكْفِي فِي أَدَاءِ الْوَاجِبِ ») ; pour celui qui suit l'imam, elle n'est pas due (« لَا عَلَى مَأْمُومٍ »)."
+    },
+    explication: "Al-Dardīr : la Fātiḥa est due « عَلَى إمَامٍ وَفَذٍّ أَيْ مُنْفَرِدٍ لَا عَلَى مَأْمُومٍ ». Al-Ḥaṭṭāb : « وَأَمَّا الْمَأْمُومُ فَالْإِمَامُ يَحْمِلُهَا عَنْهُ ». Al-Kharashī donne le hadith : « قِرَاءَةُ الْإِمَامِ قِرَاءَةُ الْمَأْمُومِ ».\n\nCela vaut dans la صَلَاةٌ جَهْرِيَّةٌ (ṣalâtoun jahriyya), où l'imam récite à voix haute, comme dans la صَلَاةٌ سِرِّيَّةٌ (ṣalâtoun sirriyya), où il récite à voix basse. Al-Dasūqī : « خِلَافًا لِابْنِ الْعَرَبِيِّ الْقَائِلِ بِلُزُومِهَا لِلْمَأْمُومِ فِي السِّرِّيَّةِ وَهُوَ ضَعِيفٌ » ; elle lui est seulement recommandée dans ce cas.\n\n« وَإِنْ لَمْ يُسْمِعْ نَفْسَهُ » : remuer la langue suffit. Ibn al-Qāsim, par al-Mawwāq : « تَحْرِيكُ لِسَانِ الْمُسِرِّ فَقَطْ يُجْزِئُهُ وَلَوْ أَسْمَعَ أُذُنَيْهِ كَانَ أَحَبَّ إلَيَّ ». Al-Dasūqī : s'entendre est mieux, « مُرَاعَاةً لِمَذْهَبِ الشَّافِعِيِّ ».",
+    aqwal: [
+      { auteur: "Ibn al-ʿArabī (par al-Dasūqī et al-Mawwāq)", avis: "Celui qui suit l'imam doit réciter la Fātiḥa dans la prière à voix basse.", statut: "qawl" },
+      { auteur: "Ibn Nāfiʿ (par al-Mawwāq)", avis: "Dans la prière à voix haute, celui qui n'entend pas l'imam récite.", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Remuer la langue suffit à celui qui récite à voix basse ; s'entendre est préférable.", statut: "non_precise" },
+      { auteur: "Al-Māzirī (Sharḥ at-Talqīn, par al-Ḥaṭṭāb)", avis: "L'imam porte la récitation sans avoir besoin de le vouloir ; s'il veut ne pas la porter, son intention est sans effet.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « لَا عَلَى مَأْمُومٍ » ; al-Dasūqī : « وَالْمُعْتَمَدُ عَدَمُ لُزُومِهَا لَهُ » ; prononcer sans s'entendre suffit.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite al-Māzirī : « فَلَوْ نَوَى الْإِمَامُ أَنْ لَا يَحْمِلَ الْقِرَاءَةَ أَوْ السَّهْوَ فَلَا أَثَرَ لِنِيَّتِهِ »."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī, al-Kharashī et Ibn ʿArafa (al-Mawwāq) : la Fātiḥa n'est pas due par qui suit l'imam ; elle lui est recommandée dans la prière à voix basse (al-Dasūqī : « وَإِنَّمَا اُسْتُحِبَّ لَهُ قِرَاءَتُهَا فِي هَذِهِ الْحَالَةِ فَقَطْ »)."
+    ],
+    exemple: "Derrière l'imam, au ẓuhr (prière à voix basse), Nassim récite la Fātiḥa à voix très basse : c'est recommandé, non obligatoire. Au maghrib, quand l'imam récite à voix haute, il écoute sans réciter. Priant seul, il récite en remuant la langue, de préférence assez pour s'entendre.",
+    erreurs_frequentes: [
+      "Croire que celui qui suit l'imam doit réciter la Fātiḥa : l'imam la porte pour lui.",
+      "Croire qu'il faut s'entendre pour que la récitation compte : remuer la langue suffit."
+    ],
+    termes: [
+      { ar: "صَلَاةٌ جَهْرِيَّةٌ", translit: "ṣalâtoun jahriyya", def: "Prière où l'imam récite à voix haute." },
+      { ar: "صَلَاةٌ سِرِّيَّةٌ", translit: "ṣalâtoun sirriyya", def: "Prière où la récitation se fait à voix basse." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Nassim, priant seul, récite la Fātiḥa en remuant la langue, mais si bas qu'il ne s'entend pas. Sa récitation ?", choix: ["Ne compte pas", "Compte seulement dans la prière à voix haute", "Compte, mais mieux vaut s'entendre", "Doit être refaite à la fin"], bonne: 2, explication: "Al-Dasūqī : « فَإِنَّهُ يَكْفِي فِي أَدَاءِ الْوَاجِبِ … نَعَمْ إسْمَاعُ نَفْسِهِ أَوْلَى »." },
+      { q: "Pourquoi celui qui suit l'imam n'est-il pas tenu de réciter la Fātiḥa ?", choix: ["Parce qu'elle est une sunna", "Parce que l'imam la porte pour lui", "Parce qu'il prie à voix basse", "Parce qu'il la récite après le salut"], bonne: 1, explication: "Al-Ḥaṭṭāb : « وَأَمَّا الْمَأْمُومُ فَالْإِمَامُ يَحْمِلُهَا عَنْهُ »." },
+      { q: "Selon al-Dasūqī, que vaut l'avis d'Ibn al-ʿArabī (obligation pour qui suit l'imam dans la prière à voix basse) ?", choix: ["C'est l'avis retenu", "C'est l'avis de Mālik", "C'est un avis répandu", "C'est un avis faible"], bonne: 3, explication: "« خِلَافًا لِابْنِ الْعَرَبِيِّ … وَهُوَ ضَعِيفٌ »." },
+      { q: "Selon al-Māzirī, l'imam qui veut ne pas porter la récitation de ceux qui le suivent…", choix: ["n'y change rien : son intention est sans effet", "les oblige à réciter", "annule leur prière", "doit le leur annoncer"], bonne: 0, explication: "« فَلَوْ نَوَى الْإِمَامُ أَنْ لَا يَحْمِلَ الْقِرَاءَةَ … فَلَا أَثَرَ لِنِيَّتِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "518" },
+    alertes: [
+      "Le « ص » de Mawāhib (569/517) cite « (عَلَى إمَامٍ وَفَذٍّ) » sans « وَإِنْ لَمْ يُسْمِعْ نَفْسَهُ » ; matn d'après le Mukhtaṣar seul, Ibn Ghāzī, al-Dardīr et al-Kharashī (n° 971).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 236–237 (Shamela 21604, pages 235–236)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-13",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 13,
+    titre: "Se tenir debout pour la Fātiḥa ; l'apprendre si possible",
+    titre_ar: "وَقِيَامٌ لَهَا فَيَجِبُ تَعَلُّمُهَا إنْ أَمْكَنَ",
+    objectif: "Savoir qu'on récite la Fātiḥa debout dans l'obligatoire, et que celui qui ne la connaît pas doit l'apprendre s'il le peut.",
+    matn: "وَقِيَامٌ لَهَا فَيَجِبُ تَعَلُّمُهَا إنْ أَمْكَنَ",
+    regle_pratique: "Dans la prière obligatoire, l'imam et celui qui prie seul récitent la Fātiḥa debout s'ils le peuvent ; et tout musulman responsable qui ne la connaît pas doit l'apprendre s'il le peut, même s'il lui faut longtemps ou un maître payé.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "Celui qui néglige de l'apprendre alors qu'il le pouvait refait, après l'avoir apprise, les prières faites seul au-delà du temps où il aurait pu l'apprendre (al-Dasūqī ; al-Kharashī, d'après al-Lakhmī)."
+    },
+    explication: "Sixième pilier : al-Dardīr, « قِيَامٌ لَهَا أَيْ لِلْفَاتِحَةِ فِي صَلَاةِ الْفَرْضِ لِلْقَادِرِ عَلَيْهِ ». Ibn Yūnus, par al-Mawwāq : cette station debout, pour l'imam et qui prie seul, est « مِنْ الْفُرُوضِ الْمُتَّفَقِ عَلَيْهَا ».\n\nCette station debout est-elle due pour la Fātiḥa ou pour elle-même ? Al-Ḥaṭṭāb cite at-Tawḍīḥ : « هَلْ هُوَ لِأَجْلِهَا أَوْ فَرْضٌ مُسْتَقِلٌّ », la différence apparaissant pour qui ne peut réciter mais peut se tenir debout. Al-Dasūqī : « لَا أَنَّهُ فَرْضٌ مُسْتَقِلٌّ بِنَفْسِهِ وَهَذَا هُوَ الْمُعْتَمَدُ وَعَلَيْهِ لَوْ عَجَزَ عَنْهَا سَقَطَ الْقِيَامُ ». Celui qui suit l'imam n'est pas tenu de se tenir debout pour elle : s'il s'appuie pendant la récitation, « صَحَّتْ صَلَاتُهُ ».\n\nPuisque la Fātiḥa est un pilier, « فَيَجِبُ عَلَى كُلِّ مُكَلَّفٍ تَعَلُّمُهَا إنْ أَمْكَنَ » (al-Dardīr) : s'il peut apprendre « وَلَوْ فِي أَزْمِنَةٍ طَوِيلَةٍ وَأَيَّامٍ كَثِيرَةٍ », s'il y met tout son effort quand il retient difficilement, et s'il trouve « مُعَلِّمًا وَلَوْ بِأُجْرَةٍ ».",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "La station debout, pour l'imam et qui prie seul, le temps de la Fātiḥa, fait partie des piliers admis par tous.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (al-Dasūqī, al-Kharashī)", avis: "La station debout est un pilier à part entière : elle ne tombe pas pour qui ne peut réciter.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Kharashī)", avis: "Celui qui a négligé d'apprendre refait ce qu'il a prié seul après le temps nécessaire pour apprendre.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la station debout est due pour la Fātiḥa (al-Dasūqī : « وَهَذَا هُوَ الْمُعْتَمَدُ ») ; l'apprendre est obligatoire si c'est possible (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après at-Tawḍīḥ : celui qui suit l'imam n'est tenu de se tenir debout pour la Fātiḥa que pour ne pas se démarquer de l'imam, chez ceux qui en font un devoir lié à elle.",
+      "Al-Dasūqī : celui qui peut se tenir debout pour une partie seulement récite cette partie debout et s'assoit pour le reste : « قَوْلَانِ مَشْهُورُهُمَا الثَّانِي »."
+    ],
+    divergences: [
+      "Complément — celui qui suit l'imam et s'assoit pendant la récitation puis se lève pour l'inclinaison. Al-Dasūqī : sa prière est nulle « لِكَثِيرِ الْفِعْلِ لَا لِمُخَالَفَتِهِ لِلْإِمَامِ » ; al-Kharashī : « مِنْ حَيْثُ الْمُخَالَفَةُ لِإِمَامِهِ ».",
+      "Complément — al-Kharashī ajoute que celui qui sait doit l'enseigner : obligation immédiate si le temps presse et qu'il est seul à pouvoir le faire, sinon obligation sans urgence (« وَإِلَّا فَوَاجِبٌ مُوَسَّعٌ »)."
+    ],
+    exemple: "Converti depuis peu, Lucas ne connaît pas encore la Fātiḥa. Il s'inscrit au cours de la mosquée et y travaille chaque jour, même si cela lui prend des semaines : c'est une obligation. Quand il prie seul l'obligatoire, il se tient debout pour la récitation.",
+    erreurs_frequentes: [
+      "Croire qu'on peut remettre indéfiniment l'apprentissage de la Fātiḥa : il est obligatoire dès qu'il est possible.",
+      "Croire que la station debout reste due pour elle-même à qui ne peut pas réciter : selon l'avis retenu, elle tombe avec la Fātiḥa."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : Lucas ne connaît pas la Fātiḥa et un cours payant existe près de chez lui. Doit-il l'apprendre ?", choix: ["Non, ce n'est qu'une sunna", "Oui, même si cela prend longtemps ou coûte", "Seulement s'il est imam", "Seulement si le cours est gratuit"], bonne: 1, explication: "Al-Dardīr : « وَلَوْ فِي أَزْمِنَةٍ طَوِيلَةٍ … وَوَجَدَ مُعَلِّمًا وَلَوْ بِأُجْرَةٍ »." },
+      { q: "Selon l'avis retenu (al-Dasūqī), pourquoi se tient-on debout pendant la Fātiḥa ?", choix: ["Pour elle-même, comme pilier séparé", "Pour l'imam", "Par politesse", "Pour la Fātiḥa : qui ne peut la réciter en est dispensé"], bonne: 3, explication: "« لَا أَنَّهُ فَرْضٌ مُسْتَقِلٌّ بِنَفْسِهِ وَهَذَا هُوَ الْمُعْتَمَدُ وَعَلَيْهِ لَوْ عَجَزَ عَنْهَا سَقَطَ الْقِيَامُ »." },
+      { q: "Celui qui a négligé d'apprendre la Fātiḥa alors qu'il le pouvait…", choix: ["refait, après l'avoir apprise, les prières faites seul au-delà du temps nécessaire pour l'apprendre", "ne refait rien", "refait toutes les prières de sa vie", "fait une prosternation d'oubli"], bonne: 0, explication: "Al-Dasūqī : « قَضَى مِنْ الصَّلَوَاتِ بَعْدَ تَعَلُّمِهِ مَا صَلَّاهُ فَذًّا فِي غَيْرِ الزَّمَانِ الَّذِي يُمْكِنُ أَنْ يَتَعَلَّمَ فِيهِ »." },
+      { q: "Celui qui suit l'imam s'appuie contre un pilier pendant la récitation. Sa prière ?", choix: ["Nulle", "Valide seulement s'il est malade", "Valide", "À refaire dans le temps"], bonne: 2, explication: "Al-Dasūqī : « فَلَوْ اسْتَنَدَ حَالَ قِرَاءَتِهَا لِعِمَادٍ … صَحَّتْ صَلَاتُهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "518" },
+    alertes: [
+      "Le « ص » de Mawāhib (569/517) cite « (وَقِيَامٌ لَهَا) » seul ; « فَيَجِبُ تَعَلُّمُهَا إنْ أَمْكَنَ » d'après le Mukhtaṣar seul, Ibn Ghāzī, al-Dardīr et al-Kharashī (n° 972) ; al-Ḥaṭṭāb ne commente pas l'obligation d'apprendre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 237 (Shamela 21604, page 236)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-14",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 14,
+    titre: "Sinon, suivre un imam ; à défaut des deux, elle tombe",
+    titre_ar: "وَإِلَّا ائْتَمَّ فَإِنْ لَمْ يُمْكِنَا فَالْمُخْتَارُ سُقُوطُهُمَا",
+    objectif: "Savoir ce que fait celui qui ne peut apprendre la Fātiḥa : prier derrière un imam qui la connaît, et, s'il n'en trouve pas, prier sans elle.",
+    matn: "وَإِلَّا ائْتَمَّ فَإِنْ لَمْ يُمْكِنَا فَالْمُخْتَارُ سُقُوطُهُمَا",
+    regle_pratique: "Celui qui ne peut apprendre la Fātiḥa doit prier derrière un imam qui la récite bien, s'il en trouve un (prier seul rend alors sa prière nulle) ; s'il n'en trouve pas, il prie seul, et selon l'avis retenu il n'a ni à remplacer la Fātiḥa par une invocation, ni à rester debout à sa place.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui trouve un imam et prie seul : prière nulle (al-Dardīr : « ائْتَمَّ وُجُوبًا بِمَنْ يُحْسِنُهَا إنْ وَجَدَهُ وَتَبْطُلُ إنْ تَرَكَهُ »)."
+    },
+    explication: "Le أُمِّيّ (oummiyy), qui ne sait pas réciter la Fātiḥa, et ne peut l'apprendre (pas de maître, temps trop court, mémoire qui ne retient pas) : al-Dardīr, « ائْتَمَّ وُجُوبًا بِمَنْ يُحْسِنُهَا إنْ وَجَدَهُ ». Al-Dasūqī en donne la raison : « لِأَنَّ قِرَاءَتَهَا وَاجِبَةٌ وَلَا يُتَوَصَّلُ بِذَلِكَ الْوَاجِبِ إلَّا بِالِائْتِمَامِ ». Aṭ-Ṭirāz, par al-Ḥaṭṭāb : s'il prie seul, « ظَاهِرُ الْمَذْهَبِ أَنَّ صَلَاتَهُ بَاطِلَةٌ ».\n\nS'il ne trouve pas d'imam : « فَالْمُخْتَارُ سُقُوطُهُمَا ». Al-Dardīr explique : personne ne dit que la Fātiḥa reste due à qui ne peut la réciter ; la divergence porte sur l'obligation de la remplacer par un ذِكْر (dhikr), une invocation, « وَاخْتَارَ اللَّخْمِيُّ الثَّانِيَ وَهُوَ الْمُعَوَّلُ عَلَيْهِ ». Al-Dasūqī : l'obligation du remplacement est l'avis de Muḥammad ibn Saḥnūn, son absence celui d'al-Qāḍī ʿAbd al-Wahhāb, « وَهُوَ الْمُعْتَمَدُ ». Al-Kharashī : « فَاخْتَارَ اللَّخْمِيُّ قَوْلَ عَبْدِ الْوَهَّابِ بِسُقُوطِ الْقِيَامِ وَبَدَلِ الْفَاتِحَةِ ».\n\nIbn Farḥūn, par al-Ḥaṭṭāb : « وَلَا خِلَافَ أَنَّهُ لَا يُعَوِّضَ الْقِرَاءَةَ بِمَعْنَاهَا فِي لُغَتِهِ ».",
+    aqwal: [
+      { auteur: "Al-Qāḍī ʿAbd al-Wahhāb, choisi par al-Lakhmī (par al-Dasūqī, al-Kharashī et al-Mawwāq)", avis: "Pas d'obligation de remplacer la Fātiḥa par une invocation ; la station debout tombe aussi.", statut: "non_precise" },
+      { auteur: "Muḥammad ibn Saḥnūn (par al-Dasūqī et al-Mawwāq ; « سَحْنُون » chez al-Kharashī)", avis: "Il doit invoquer Allah à la place de la récitation, debout le temps qu'il peut.", statut: "qawl" },
+      { auteur: "Ibn Saḥnūn, Ibn al-Qāsim et Ashhab (Ibn ʿArafa, par al-Mawwāq)", avis: "Son devoir est d'invoquer Allah.", statut: "qawl" },
+      { auteur: "Ashhab, et Muḥammad avec Saḥnūn (Ibn ʿArafa, par al-Ḥaṭṭāb)", avis: "Deux avis sur la validité de la prière de celui qui pouvait suivre un imam et prie seul.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "Le sens apparent de l'école est que cette prière est nulle.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : suivre un imam est obligatoire s'il en trouve un ; sinon, pas de remplacement obligatoire (al-Dardīr : « وَهُوَ الْمُعَوَّلُ عَلَيْهِ » ; al-Dasūqī : « وَهُوَ الْمُعْتَمَدُ »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, farʿ (al-Māzirī) : si un homme qui sait réciter arrive pendant la prière du أُمِّيّ, celui-ci « لَمْ يَلْزَمْهُ أَنْ يَقْطَعَ لِيَأْتَمَّ بِهِ ».",
+      "Al-Ḥaṭṭāb, farʿ (Ibn Saḥnūn, par al-Qurṭubī) : celui qui apprend la Fātiḥa pendant sa prière en l'entendant « فَلَا يَسْتَأْنِفُ الصَّلَاةَ ».",
+      "Al-Ḥaṭṭāb, farʿ (Ashhab, par at-Tawḍīḥ) : réciter dans la prière un passage de la Torah ou des Psaumes « فَقَدْ أَفْسَدَ صَلَاتَهُ وَهُوَ كَالْكَلَامِ ».",
+      "Al-Ḥaṭṭāb, farʿ : « وَيَكْفِي الْأَخْرَسَ نِيَّتُهُ » (Ibn ʿArafa) ; Ibn Nājī : « لَا خِلَافَ فِيهِ »."
+    ],
+    divergences: [
+      "Point à comparer — ce que vise « سُقُوطُهُمَا ». Al-Dardīr : ce qui tombe n'est pas la Fātiḥa, déjà impossible, mais son remplacement : « فَكَانَ عَلَى الْمُصَنِّفِ أَنْ يَقُولَ فَالْمُخْتَارُ سُقُوطُ بَدَلِهَا » ; al-Kharashī : la station debout et le remplacement. Le duel « يُمْكِنَا » : al-Dardīr et ʿAbd ar-Raḥmān ibn Qāsim (al-Kharashī) préfèrent le singulier.",
+      "Complément — prier seul quand on pouvait suivre un imam : al-Dardīr et al-Dasūqī, nulle ; Ibn Farḥūn (al-Ḥaṭṭāb) : nulle « عِنْدَ أَصْحَابِ مَالِكٍ، وَقِيلَ: يُجْزِئُهُ لِعَجْزِهِ »."
+    ],
+    exemple: "Ahmed vient d'embrasser l'islam et n'arrive pas encore à retenir la Fātiḥa. À l'heure du ẓuhr, il cherche à prier derrière quelqu'un qui la récite bien. Seul dans un lieu sans mosquée, il prie seul sans la Fātiḥa, et selon l'avis retenu il n'a pas à la remplacer par une invocation.",
+    erreurs_frequentes: [
+      "Prier seul alors qu'on ne connaît pas la Fātiḥa et qu'un imam est disponible : la prière est nulle.",
+      "Remplacer la Fātiḥa par sa traduction : cela ne la remplace pas.",
+      "Croire que celui qui ne la connaît pas ne peut pas prier du tout : sans imam, il prie sans elle."
+    ],
+    termes: [
+      { ar: "أُمِّيّ", translit: "oummiyy", def: "Ici : celui qui ne sait pas réciter la Fātiḥa." },
+      { ar: "ذِكْر", translit: "dhikr", def: "Invocation, évocation d'Allah (formules de glorification, de louange…)." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Ahmed ne sait pas encore la Fātiḥa ; un frère qui la récite bien prie à la mosquée. Ahmed prie seul dans un coin. Sa prière ?", choix: ["Valide", "Valide avec une prosternation d'oubli", "Valide s'il invoque Allah", "Nulle : il devait prier derrière lui"], bonne: 3, explication: "Al-Dardīr : « ائْتَمَّ وُجُوبًا بِمَنْ يُحْسِنُهَا إنْ وَجَدَهُ وَتَبْطُلُ إنْ تَرَكَهُ »." },
+      { q: "Ahmed ne trouve aucun imam. Selon l'avis retenu, doit-il remplacer la Fātiḥa par une invocation ?", choix: ["Non", "Oui, obligatoirement", "Oui, par sa traduction", "Il ne doit pas prier"], bonne: 0, explication: "Al-Dasūqī : « وَعَدَمُ وُجُوبِهِ أَيْ وَهُوَ قَوْلُ الْقَاضِي عَبْدِ الْوَهَّابِ وَهُوَ الْمُعْتَمَدُ »." },
+      { q: "Selon al-Dardīr, qu'aurait dû dire Khalīl ?", choix: ["Que la Fātiḥa reste due", "Qu'il faut refaire la prière", "Que c'est le remplacement de la Fātiḥa qui tombe", "Qu'il faut réciter une traduction"], bonne: 2, explication: "« فَكَانَ عَلَى الْمُصَنِّفِ أَنْ يَقُولَ فَالْمُخْتَارُ سُقُوطُ بَدَلِهَا »." },
+      { q: "Ahmed apprend la Fātiḥa pendant sa prière en l'entendant. Selon le farʿ cité par al-Ḥaṭṭāb ?", choix: ["Il recommence sa prière", "Il ne recommence pas", "Il fait deux prosternations", "Il refait la rakʿa"], bonne: 1, explication: "« فَلَا يَسْتَأْنِفُ الصَّلَاةَ؛ لِأَنَّهُ أَدَّى مَا مَضَى عَلَى حَسَبِ مَا أُمِرَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "518–519" },
+    alertes: [
+      "Le « ص » de Mawāhib (569/517) cite « (وَإِلَّا ائْتَمَّ) » seul ; « فَإِنْ لَمْ يُمْكِنَا فَالْمُخْتَارُ سُقُوطُهُمَا » d'après le Mukhtaṣar seul, Ibn Ghāzī, al-Dardīr et al-Kharashī ; al-Ḥaṭṭāb ne commente pas cette fin (n° 975).",
+      "Al-Kharashī (91/269) nomme « سَحْنُون » pour l'avis du remplacement ; al-Dasūqī et al-Mawwāq : Muḥammad ibn Saḥnūn (n° 976).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 237–238 (Shamela 21604, pages 236–237)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-14b",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 14,
+    titre: "Recommandé : un temps d'arrêt entre takbīr et inclinaison",
+    titre_ar: "وَنُدِبَ فَصْلٌ بَيْنَ تَكْبِيرِهِ وَرُكُوعِهِ",
+    objectif: "Savoir que celui qui ne peut réciter la Fātiḥa marque un temps d'arrêt entre le takbīr et l'inclinaison, et comment.",
+    matn: "وَنُدِبَ فَصْلٌ بَيْنَ تَكْبِيرِهِ وَرُكُوعِهِ",
+    regle_pratique: "Celui qui ne peut réciter la Fātiḥa reste un moment debout entre le takbīr et l'inclinaison, en silence ou mieux en invoquant Allah (ou en récitant ce qu'il sait du Coran) ; c'est recommandé, et s'il s'incline aussitôt, sa prière vaut.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Sans arrêt, la prière vaut (al-Dasūqī : « فَإِنْ لَمْ يَفْصِلْ وَرَكَعَ أَجْزَأَهُ »)."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī et al-Mawwāq.\n\nIl concerne celui qui ne peut réciter la Fātiḥa, selon l'avis choisi par al-Lakhmī (pas de remplacement obligatoire). Al-Dardīr : « (فَصْلٌ) بِسُكُوتٍ أَوْ ذِكْرٍ وَهُوَ أَوْلَى ». Al-Dasūqī : « بِأَنْ يَقِفَ بَعْدَ تَكْبِيرِهِ وُقُوفًا مَا », pour une raison précise : « لِئَلَّا تَلْتَبِسَ تَكْبِيرَةُ الْقِيَامِ بِتَكْبِيرَةِ الرُّكُوعِ ». Et s'il connaît un autre passage du Coran, « كَانَ الْفَصْلُ بِهِ أَوْلَى مِنْ غَيْرِهِ مِنْ الْإِذْكَارِ ».\n\nAl-Kharashī : selon l'avis contraire (remplacement obligatoire), l'arrêt existe forcément, « فَلَا يُتَصَوَّرُ نَدْبُهُ ».",
+    aqwal: [
+      { auteur: "Al-Qāḍī ʿAbd al-Wahhāb (par al-Mawwāq)", avis: "Rien ne lui est imposé ; il lui est recommandé de rester un moment debout ; s'il s'incline aussitôt, sa prière vaut.", statut: "non_precise" },
+      { auteur: "Ibn Maslama (par al-Dasūqī)", avis: "Il est recommandé de rester debout le temps de la Fātiḥa et d'une sourate.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Dasūqī et al-Mawwāq)", avis: "L'avis d'Ibn Maslama n'est pas clair : la station debout sert à réciter ; sans récitation, elle est sans objet.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, l'arrêt est recommandé, par silence ou mieux par une invocation.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — silence ou invocation. Al-Dardīr : l'invocation « أَوْلَى » ; al-Kharashī : le mot couvre les deux, « وَلَكِنْ يَنْبَغِي حَمْلُهُ عَلَى التَّسْبِيحِ »."
+    ],
+    exemple: "Ahmed, qui ne sait pas encore la Fātiḥa, prie seul. Après « Allāhu akbar », il reste un instant debout en disant « Subḥāna llāh », puis s'incline, pour que son takbīr d'entrée ne se confonde pas avec celui de l'inclinaison.",
+    erreurs_frequentes: [
+      "Croire qu'il faut rester debout le temps d'une Fātiḥa et d'une sourate : al-Lakhmī juge cet avis peu clair.",
+      "Croire que s'incliner aussitôt annule la prière : l'arrêt n'est que recommandé."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : Ahmed, qui ne sait pas la Fātiḥa, prie seul. Que lui est-il recommandé après le takbīr ?", choix: ["Un instant debout, de préférence en invoquant Allah, avant de s'incliner", "S'incliner aussitôt", "Réciter une traduction", "Rester debout le temps de la Fātiḥa et d'une sourate"], bonne: 0, explication: "Al-Dardīr : « فَصْلٌ بِسُكُوتٍ أَوْ ذِكْرٍ وَهُوَ أَوْلَى »." },
+      { q: "Pourquoi cet arrêt, selon al-Dasūqī ?", choix: ["Pour attendre l'imam", "Pour que le takbīr d'entrée ne se confonde pas avec celui de l'inclinaison", "Pour reposer ses jambes", "Pour réciter l'intention"], bonne: 1, explication: "« لِئَلَّا تَلْتَبِسَ تَكْبِيرَةُ الْقِيَامِ بِتَكْبِيرَةِ الرُّكُوعِ »." },
+      { q: "Il s'incline aussitôt après le takbīr, sans arrêt. Sa prière ?", choix: ["Nulle", "Valide avec une prosternation d'oubli", "À refaire dans le temps", "Valide"], bonne: 3, explication: "Al-Dasūqī : « فَإِنْ لَمْ يَفْصِلْ وَرَكَعَ أَجْزَأَهُ »." },
+      { q: "Il connaît une autre sourate que la Fātiḥa. Que vaut-il mieux faire pendant l'arrêt ?", choix: ["Se taire", "Dire « Allāhu akbar »", "La réciter", "Faire une invocation personnelle"], bonne: 2, explication: "Al-Dasūqī : « فَإِنْ حَفِظَ غَيْرَهَا مِنْ الْقُرْآنِ كَانَ الْفَصْلُ بِهِ أَوْلَى »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "519 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/236–237), al-Kharashī (91/269) et al-Mawwāq (21611/426) ; matn d'après le Mukhtaṣar seul (11355/35), Ibn Ghāzī (14605/70) et al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 237–238 (Shamela 21604, pages 236–237)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-119 */
 ]);
