@@ -1,4 +1,4 @@
-/* Données — Plan du cours — v2.02 — squelette kitāb → bāb → faṣl → masʾala.
+/* Données — Plan du cours — v2.03 — squelette kitāb → bāb → faṣl → masʾala.
    Extrait du texte lu (étape 2), jamais écrit de mémoire ; enrichi au fil des unités, jamais réécrit de zéro.
    Historique des versions v1.1 à v1.99 : docs/sources/plan-historique.md (déplacé à l'unité 107 : taille du fichier).
    v2.00 : sal-01-04-01 découpé en 01a, 01b, 01c (titre_ar corrigé « هَلْ سَتْرُ عَوْرَتِهِ », n° 893), sal-01-04-03 en 03a et 03b ;
@@ -7,7 +7,9 @@
    v2.01 : sal-01-04-07b (« وَمِنْ الْمَحْرَمِ كَرَجُلٍ مَعَ مِثْلِهِ ») et sal-01-04-08b (« وَنُدِبَ سَتْرُهَا بِخَلْوَةٍ », à rédiger) ajoutés,
           absents du « ص » de Mawāhib ; titre arabe de 07 complété ; 04b rédigé (unité 108).
    v2.02 : segments absents du « ص » de Mawāhib et du squelette, d'après al-Dardīr et al-Mawwāq : sal-01-04-08c, -09b, -09c,
-          -09d, -09e (à rédiger) ; titre de 09 complété (« كَكَبِيرَةٍ إنْ تَرَكَا الْقِنَاعَ ») (unité 109). */
+          -09d, -09e (à rédiger) ; titre de 09 complété (« كَكَبِيرَةٍ إنْ تَرَكَا الْقِنَاعَ ») (unité 109).
+   v2.03 : sal-01-04-13b ajouté (« وَإِلَّا مُنِعَتْ كَاحْتِبَاءٍ لَا سِتْرَ مَعَهُ », absent du « ص » et du squelette) ; titre_ar de 13 corrigé
+          « وَصَمَّاءُ بِسِتْرٍ » (n° 909) ; titre de 12 reformulé (unité 110). */
 App.data.definirPlan({
   kutub: [
     {
@@ -916,8 +918,9 @@ App.data.definirPlan({
                 { id: "sal-01-04-09e", titre: "Le voile du visage de la femme en prière est réprouvé", titre_ar: "وَانْتِقَابُ امْرَأَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 218 (v2.02) */
                 { id: "sal-01-04-10", titre: "Retrousser sa manche ou relever ses cheveux pour la prière", titre_ar: "كَكَفْتِ كُمٍّ وَشَعْرٍ لِصَلَاةٍ" }, /* p. 502 */
                 { id: "sal-01-04-11", titre: "Se couvrir le bas du visage", titre_ar: "وَتَلَثُّمٌ" }, /* p. 502 */
-                { id: "sal-01-04-12", titre: "« كَكَشْفِ مُشْتَرٍ » : découvrir la poitrine ou la jambe", titre_ar: "كَكَشْفِ مُشْتَرٍ صَدْرًا أَوْ سَاقًا" }, /* p. 503 */
-                { id: "sal-01-04-13", titre: "S'envelopper sans ouverture (ṣammāʾ), avec un vêtement dessous", titre_ar: "وَصَمَّاءَ بِسِتْرٍ" }, /* p. 503 */
+                { id: "sal-01-04-12", titre: "L'acheteur qui découvre la poitrine ou la jambe d'une servante", titre_ar: "كَكَشْفِ مُشْتَرٍ صَدْرًا أَوْ سَاقًا" }, /* p. 503 */
+                { id: "sal-01-04-13", titre: "S'envelopper sans ouverture (ṣammāʾ), avec un vêtement dessous", titre_ar: "وَصَمَّاءُ بِسِتْرٍ" }, /* p. 503 ; « وَصَمَّاءُ » corrigé (v2.03) */
+                { id: "sal-01-04-13b", titre: "Sans vêtement dessous, la ṣammâ' est interdite, comme l'iḥtibâ' sans rien qui couvre", titre_ar: "وَإِلَّا مُنِعَتْ كَاحْتِبَاءٍ لَا سِتْرَ مَعَهُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 219 (v2.03) */
                 { id: "sal-01-04-14", titre: "Prier vêtu de soie ou d'or : péché, prière valide", titre_ar: "وَعَصَى وَصَحَّتْ إنْ لَبِسَ حَرِيرًا أَوْ …" }, /* p. 504–506 ; 2 segments réunis */
                 { id: "sal-01-04-15", titre: "… ou en regardant un interdit pendant la prière", titre_ar: "أَوْ نَظَرَ مُحَرَّمًا فِيهَا" }, /* p. 506 */
                 { id: "sal-01-04-16", titre: "Qui n'a de quoi couvrir qu'une de ses deux parties intimes", titre_ar: "وَإِنْ لَمْ يَجِدْ إلَّا سِتْرًا لِأَحَدِ …" }, /* p. 507 */

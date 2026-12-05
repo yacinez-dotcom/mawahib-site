@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 10 — v10.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 10 — v10.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-04 (couvrir sa ʿawra), à partir de sal-01-04-01a (unité 107) — t. 1, p. 497 et suivantes.
@@ -12,6 +12,8 @@
    v10.2 : unité 109 — sal-01-04-08b, -08c, -09, -09b, -09c, -09d (Mawāhib, t. 1, p. 501–502 et 507 ; al-Dardīr / al-Dasūqī,
            t. 1, p. 215–218) (2026-12-02) ; 08b, 08c, 09b, 09c, 09d : segments absents du « ص » et du squelette, d'après al-Dardīr ;
            témoin : al-Mawwāq (21611/401–403) ; 09c : muʿtamad contraire au matn ; anomalie n° 901.
+   v10.3 : audit des n° 893 à 901 (unité 110, 2026-12-05) : n° 895 précisé d'après at-Tawḍīḥ (14442/299), alerte de 03b complétée ;
+           partie fermée (≈ 162 Ko) : suite du faṣl dans sal-01-p11.js.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -352,7 +354,7 @@ App.data.ajouterFiches([
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "498–499" },
     alertes: [
       "Al-Qabbāb, cité sur « وَإِنْ بِشَائِبَةٍ », donne à l'affranchie en partie la règle de la femme libre, ce qui ne s'accorde pas avec la lecture d'al-Dardīr et d'al-Dasūqī ; al-Ḥaṭṭāb ne concilie pas. Rapporté sans trancher.",
-      "Shamela (569/497) imprime dans la citation d'al-Tawḍīḥ « كَحُكْمِ الرِّجْلِ مَعَ الرَّجُلِ » (« الرِّجْلِ » vocalisé comme « le pied ») ; le sens est « l'homme » (n° 895, sans effet ; citation non reprise).",
+      "Shamela (569/497) imprime dans la citation d'al-Tawḍīḥ « كَحُكْمِ الرِّجْلِ مَعَ الرَّجُلِ » (« الرِّجْلِ » vocalisé comme « le pied ») ; le sens est « l'homme » (n° 895, sans effet ; citation non reprise). Précisé (campagne de correction) : at-Tawḍīḥ (14442/299) a « كحكم الرجل مع الرجل، وقيل كحكم الرجل مع ذوات محارمه » : il s'agit bien de l'homme.",
       "Shamela (21604/212) imprime « فَعَوْرَةُ الْحُرَّةِ الْمُسْلِمَةُ مَعَهَا » (ḍamma au lieu de kasra) ; sans effet (n° 897, citation coupée après ce mot).",
       "Titre arabe : partie du segment propre à cette sous-fiche ; le matn complet figure dans le champ matn.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 213–214 (Shamela 21604, pages 212–213)."
