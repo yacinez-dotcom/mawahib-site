@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.34
+/* Données — Glossaire, partie 3 — v1.35
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -61,7 +61,9 @@
           « الإِعَادَةُ فِي الوَقْتِ » et « الْوَقْتُ الْمُخْتَارُ », déjà définis, restent dans les fiches seulement.
    v1.33 : 5 termes de l’unité 116 (sal-01-05-14b à -17b) ; « إِيمَاء » et « خَضْخَاض », déjà définis, restent dans les fiches seulement.
    v1.34 : 4 termes de l’unité 117 (sal-01-06-01 à -05) ; « تَكْبِيرَةُ الْإِحْرَامِ », « إِحْرَام », « مَسْبُوق », « قِيَام », « لَحْن », « عَاجِز », « نِيَّة »,
-          « تَعْيِين », « خِلَافُ الْأَوْلَى » et « مُتَلَاعِب », déjà définis, restent dans les fiches seulement. */
+          « تَعْيِين », « خِلَافُ الْأَوْلَى » et « مُتَلَاعِب », déjà définis, restent dans les fiches seulement.
+   v1.35 : 3 termes de l’unité 118 (sal-01-06-05b à -09) ; « عُزُوبُ النِّيَّةِ », « أَدَاء », « قَضَاء », « مَأْمُوم », « مُسَافِر », « مُقِيم » et « نِيَّةُ الِاقْتِدَاءِ »
+          (« اِقْتِدَاء »), déjà définis, restent dans le texte des fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -396,6 +398,9 @@ App.data.ajouterTermes([
   { ar: "فَرَائِضُ الصَّلَاةِ", translit: "farâ'iḍou ṣ-ṣalât", def: "Les piliers de la prière : ce dont dépend sa validité." },
   { ar: "تَوْقِيف", translit: "tawqîf", def: "Ce qui est fixé par la révélation et ne se modifie pas par raisonnement." },
   { ar: "عُجْمَة", translit: "ʿoujma", def: "Le fait de ne pas savoir parler l'arabe." },
-  { ar: "عَقْد", translit: "ʿaqd", def: "L'intention formée dans le cœur." }
+  { ar: "عَقْد", translit: "ʿaqd", def: "L'intention formée dans le cœur." },
+  { ar: "رَفْض", translit: "rafḍ", def: "Rejet d'un acte d'adoration : l'intention de l'annuler." },
+  { ar: "إِشْفَاع", translit: "ichfâʿ", def: "Ajouter une rakʿa à une rakʿa déjà faite pour finir sur deux, avant de quitter la prière." },
+  { ar: "إِمَام", translit: "imâm", def: "Celui qui dirige la prière et que les autres suivent." }
 /* FIN-GLOSSAIRE */
 ]);

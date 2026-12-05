@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 14 — v14.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 14 — v14.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ »), à partir de sal-01-06-01 (unité 117) — t. 1, p. 514 et suivantes.
@@ -7,6 +7,10 @@
            (segment absent du « ص ») ; matn de 02 et 05 d'après le Mukhtaṣar seul (n° 953, 956) ; témoins : al-Kharashī et
            al-ʿAdawī (91/263–265), al-Mawwāq (21611/419–421), le Mukhtaṣar seul (11355/35), Ibn Ghāzī (14605/69) ;
            anomalies n° 953 à 956.
+   v14.1 : unité 118 — sal-01-06-05b, -06, -07, -08, -08b, -09 (Mawāhib, t. 1, p. 516–518 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 234–236) (2026-12-05) ; 05b et 08b d'après al-Dardīr (segments absents du « ص ») ; matn de 06 et 07
+           d'après le Mukhtaṣar seul (n° 965, 966) ; témoins : al-Kharashī et al-ʿAdawī (91/265–267), al-Mawwāq
+           (21611/421–424), le Mukhtaṣar seul (11355/35), Ibn Ghāzī (14605/69–70) ; anomalies n° 965 à 970.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -324,7 +328,314 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 233–234 (Shamela 21604, pages 232–233)."
     ],
     verification: "verifie"
-  }
-
+  },
   /* FIN-UNITE-117 */
+  {
+    id: "sal-01-06-05b",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 5,
+    titre: "Rejeter l'intention annule la prière",
+    titre_ar: "وَالرَّفْضُ مُبْطِلٌ",
+    objectif: "Savoir que décider d'annuler sa prière pendant qu'on la fait l'annule, et ce qu'il en est si on le décide après l'avoir finie.",
+    matn: "وَالرَّفْضُ مُبْطِلٌ",
+    regle_pratique: "Celui qui, pendant sa prière, décide dans son cœur de l'annuler l'a annulée, même s'il continue les gestes ; s'il le décide après l'avoir terminée, sa prière reste valide selon l'avis le plus fort.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Rejetée pendant qu'on la fait, la prière est nulle (al-Dardīr : « مُبْطِلٌ لَهَا اتِّفَاقًا إنْ وَقَعَ فِي الْأَثْنَاءِ ») ; après la fin, deux avis, le plus fort étant « عَدَمُ الْبُطْلَانِ »."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī et al-Mawwāq.\n\nLe رَفْض (rafḍ), c'est-à-dire le rejet de la prière, est défini par al-Dardīr : « وَهُوَ نِيَّةُ إبْطَالِ الْعَمَلِ ». Il distingue deux moments. Pendant la prière : « مُبْطِلٌ لَهَا اتِّفَاقًا إنْ وَقَعَ فِي الْأَثْنَاءِ ». Après la fin : « وَعَلَى أَحَدِ مُرَجِّحَيْنِ إنْ وَقَعَ بَعْدَ الْفَرَاغِ مِنْهَا وَأَرْجَحُهُمَا عَدَمُ الْبُطْلَانِ ». Il ajoute : « وَالصَّوْمُ كَالصَّلَاةِ ».\n\nAl-Dasūqī détaille les deux avis sur le rejet après la fin : « قِيلَ إنَّهُ يُبْطِلُهَا وَرَجَّحَهُ الْقَرَافِيُّ وَقِيلَ إنَّهُ لَا يُبْطِلُهَا وَرَجَّحَهُ سَنَدٌ وَابْنُ جَمَاعَةَ وَابْنُ رَاشِدٍ وَاللَّخْمِيُّ ». Al-Kharashī rapproche la prière du jeûne, à la différence des ablutions et du pèlerinage : « يُبْطِلُهَا كَالصَّوْمِ بِخِلَافِ الْوُضُوءِ وَالْحَجِّ ».\n\nLe rejet n'est pas la simple distraction. Al-Māzirī, par al-Mawwāq : « اُغْتُفِرَ عُزُوبُ النِّيَّةِ لِلْمَشَقَّةِ », mais si l'intention lui revient à l'esprit et qu'il veut la rejeter et faire le reste « لَهْوًا », « فَلَا يُجْزِئُهُ لِقَطْعِهِ النِّيَّةَ ».",
+    aqwal: [
+      { auteur: "At-Tawḍīḥ (par al-Dasūqī)", avis: "Le rejet pendant la prière l'annule.", statut: "mashhur" },
+      { auteur: "Sanad, Ibn Jamāʿa, Ibn Rāshid et al-Lakhmī (par al-Dasūqī et al-Kharashī)", avis: "Le rejet après la fin n'annule pas la prière.", statut: "rajih" },
+      { auteur: "Al-Qarāfī (par al-Dasūqī et al-Kharashī)", avis: "Le rejet après la fin annule la prière.", statut: "qawl" },
+      { auteur: "Al-Māzirī (par al-Mawwāq)", avis: "La distraction est pardonnée ; vouloir rejeter l'intention et faire le reste sans elle rend la prière invalide.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, nulle si le rejet a lieu pendant la prière ; après la fin, « وَأَرْجَحُهُمَا عَدَمُ الْبُطْلَانِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : le jeûne rejeté pendant la journée est nul « قَوْلًا وَاحِدًا » ; rejeté après la fin, deux avis, « وَأَرْجَحُهُمَا عَدَمُ الْبُطْلَانِ »."
+    ],
+    divergences: [
+      "Point à comparer — le rejet pendant la prière. Al-Dardīr : nulle « اتِّفَاقًا ». Al-Dasūqī : « فِيهِ نَظَرٌ فَإِنَّ الَّذِي فِي التَّوْضِيحِ أَنَّهُ مُبْطِلٌ عَلَى الْمَشْهُورِ », avec renvoi à al-Bunānī.",
+      "Complément — al-Kharashī : le matn semble viser le rejet pendant et après la prière ; ash-Shāmil : « أَنَّهُمَا إذَا رُفِضَا بَعْدَ تَمَامِهِمَا فَلَا يَرْتَفِضَانِ » ; « وَظَاهِرُ كَلَامِ الْقَرَافِيِّ تَرْجِيحُ الْقَوْلِ بِتَأْثِيرِهِ »."
+    ],
+    exemple: "Au milieu du ẓuhr, Karim se dit : « J'arrête cette prière, je la referai plus tard », puis, gêné, continue les gestes jusqu'au salut. Sa prière est annulée par cette décision : il doit la refaire. Nadia, elle, a fini son ʿaṣr, puis se dit qu'elle ne compte pas : selon l'avis le plus fort, sa prière reste valide.",
+    erreurs_frequentes: [
+      "Croire qu'il suffit de continuer les gestes : la décision d'annuler a déjà annulé la prière.",
+      "Confondre la distraction, pardonnée, avec le rejet voulu de la prière."
+    ],
+    termes: [
+      { ar: "رَفْض", translit: "rafḍ", def: "Rejet d'un acte d'adoration : l'intention de l'annuler." }
+    ],
+    quiz: [
+      { q: "Mise en situation : au milieu du ẓuhr, Karim décide dans son cœur d'abandonner sa prière, puis continue les gestes jusqu'au salut. Sa prière ?", choix: ["Elle est valide, puisqu'il a continué", "Elle est valide avec une prosternation d'oubli", "Elle est nulle", "Elle devient une surérogatoire"], bonne: 2, explication: "Al-Dardīr : « مُبْطِلٌ لَهَا اتِّفَاقًا إنْ وَقَعَ فِي الْأَثْنَاءِ »." },
+      { q: "Qu'est-ce que le rafḍ, selon al-Dardīr ?", choix: ["L'intention d'annuler l'acte", "Un doute sur le nombre de rakʿas", "L'oubli de l'intention", "Le salut dit trop tôt"], bonne: 0, explication: "« وَهُوَ نِيَّةُ إبْطَالِ الْعَمَلِ »." },
+      { q: "Nadia a fini sa prière, puis décide qu'elle ne compte pas. Selon l'avis le plus fort ?", choix: ["Sa prière est nulle", "Elle la refait dans le temps", "Elle fait deux prosternations", "Sa prière reste valide"], bonne: 3, explication: "Al-Dardīr : « وَأَرْجَحُهُمَا عَدَمُ الْبُطْلَانِ »." },
+      { q: "Selon al-Dasūqī, qui a jugé plus fort que le rejet après la prière l'annule ?", choix: ["Sanad", "Al-Qarāfī", "Ibn Rāshid", "Al-Lakhmī"], bonne: 1, explication: "« قِيلَ إنَّهُ يُبْطِلُهَا وَرَجَّحَهُ الْقَرَافِيُّ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "516 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/233), al-Kharashī (91/265) et al-Mawwāq (21611/421–422) ; matn d'après le Mukhtaṣar seul (11355/35), Ibn Ghāzī (14605/69) et al-Dardīr.",
+      "Précisé : hukm « wajib » = obligation de refaire la prière annulée, conséquence de « مُبْطِلٌ » ; les textes ne qualifient pas l'acte de rejet lui-même.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 234 (Shamela 21604, page 233)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-06",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 6,
+    titre: "Comme qui salue, ou croit avoir salué, puis achève par une surérogatoire",
+    titre_ar: "كَسَلَامٍ أَوْ ظَنِّهِ فَأَتَمَّ بِنَفْلٍ إنْ طَالَتْ أَوْ رَكَعَ وَإِلَّا فَلَا",
+    objectif: "Savoir ce que devient la prière obligatoire de celui qui, croyant l'avoir finie, en commence une autre, selon qu'il a prolongé la récitation ou s'est incliné.",
+    matn: "كَسَلَامٍ أَوْ ظَنِّهِ فَأَتَمَّ بِنَفْلٍ إنْ طَالَتْ أَوْ رَكَعَ وَإِلَّا فَلَا",
+    regle_pratique: "Celui qui salue (ou croit avoir salué) en pensant avoir fini son obligatoire, alors qu'il ne l'a pas finie, puis commence une autre prière : s'il y a commencé la sourate après la Fātiḥa ou s'est incliné, l'obligatoire est nulle ; sinon, il revient là où il l'a quittée, la complète et se prosterne après le salut.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Récitation longue ou inclinaison : l'obligatoire est nulle (Ibn al-Qāsim, par al-Mawwāq : « اسْتَأْنَفَ الصَّلَاةَ ») ; sinon on revient à l'obligatoire et l'on se prosterne après le salut (al-Dardīr)."
+    },
+    explication: "Al-Dardīr rattache ce cas au rejet qui annule (« ثُمَّ شَبَّهَ فِي الْبُطْلَانِ »). Deux situations : il a vraiment salué, par exemple après deux rakʿas d'une prière de quatre, « لِظَنِّهِ الْإِتْمَامَ » ; ou il croit avoir salué, sans l'avoir fait. Puis « فَأَتَمَّ يَعْنِي أَحْرَمَ فِي الصُّورَتَيْنِ بِنَفْلٍ أَوْ فَرْضٍ ». Al-Dasūqī explique le mot « أَتَمَّ » : commencer la surérogatoire revient, en apparence, à compléter la première prière.\n\nLa première prière est nulle « إنْ طَالَتْ » : al-Dardīr, « بِأَنْ شَرَعَ فِي السُّورَةِ بَعْدَ الْفَاتِحَةِ وَلَوْ لَمْ يَرْكَعْ » ; ou « أَوْ رَكَعَ بِالِانْحِنَاءِ وَلَوْ لَمْ يَطُلْ ». Al-Ḥaṭṭāb renvoie au « سَمَاعِ عِيسَى » et au « سَمَاعِ سَحْنُونٍ ». Ibn al-Qāsim, par al-Mawwāq : « وَإِنْ كَانَ رَكَعَ اسْتَأْنَفَ أَيْضًا طَالَ، أَوْ لَمْ يَطُلْ ».\n\nSi la première est nulle, la seconde : « فَيُتِمُّ النَّفَلَ الَّذِي شَرَعَ فِيهِ إنْ اتَّسَعَ وَقْتُ الْفَرْضِ الَّذِي بَطَلَ أَوْ عَقَدَ رَكْعَةً بِسَجْدَتَيْهَا » ; s'il s'agissait d'une obligatoire, « وَيَقْطَعُ الْفَرْضَ الْمَشْرُوعَ فِيهِ وَنُدِبَ الْإِشْفَاعُ إنْ عَقَدَ مِنْهُ رَكْعَةً ». La raison : « لِأَنَّ النَّفَلَ إذَا لَمْ نَقُلْ بِإِتْمَامِهِ يَفُوتُ إذْ لَا يُقْضَى ».\n\nSinon (« وَإِلَّا فَلَا ») : « فَلَا تَبْطُلُ وَلَا يُعْتَدُّ بِمَا فَعَلَهُ بَلْ يَرْجِعُ لِلْحَالَةِ الَّتِي فَارَقَ فِيهَا الْفَرْضَ فَيَجْلِسُ ثُمَّ يَقُومُ وَيُعِيدُ الْفَاتِحَةَ وَيَسْجُدُ بَعْدَ السَّلَامِ ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq ; al-Kharashī)", avis: "Récitation longue ou inclinaison dans la seconde prière : il recommence l'obligatoire ; s'il s'en rend compte aussitôt levé, il la complète et se prosterne.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Ce qui a été prié avec l'intention de la surérogatoire ne compte pas pour l'obligatoire : il le refait.", statut: "non_precise" },
+      { auteur: "ʿAj (sigle non défini dans la liste d'al-Dasūqī), par al-Dasūqī", avis: "Finir la Fātiḥa n'est pas une récitation longue.", statut: "non_precise" },
+      { auteur: "Ibrāhīm al-Laqānī (par al-Dasūqī)", avis: "Finir la Fātiḥa est déjà une récitation longue.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr (récitation longue = commencer la sourate ; inclinaison ; sinon retour à l'obligatoire et prosternation après le salut).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : la règle vaut dans les deux situations (salut réel ou cru), d'après « أَوَّلِ رَسْمِ أَسْلَمَ مِنْ سَمَاعِ عِيسَى » et « الْمَسْأَلَةِ الثَّانِيَةِ مِنْ سَمَاعِ سَحْنُونٍ ».",
+      "Al-Dasūqī : il s'assoit avant de se relever, « بِنَاءً عَلَى أَنَّ الْحَرَكَةَ لِلرُّكْنِ مَقْصُودَةٌ كَمَا هُوَ الْمُعْتَمَدُ »."
+    ],
+    divergences: [
+      "Point à comparer — la récitation « longue ». Al-Dardīr : commencer la sourate ; al-Dasūqī : « وَأَمَّا مُجَرَّدُ الْفَرَاغِ مِنْ الْفَاتِحَةِ فَلَيْسَ طُولًا كَمَا قَالَ عج ». Al-Laqānī : finir la Fātiḥa suffit ; al-Dardīr : « وَاسْتُبْعِدَ ». Al-Kharashī : « بِأَنْ خَرَجَ مِنْ الْفَاتِحَةِ ».",
+      "Complément — al-Ḥaṭṭāb parle de celui qui commence une surérogatoire (« ثُمَّ أَحْرَمَ بِنَافِلَةٍ ») ; al-Dardīr et al-Kharashī étendent la règle à celui qui commence une obligatoire (« بِنَفْلٍ أَوْ فَرْضٍ »)."
+    ],
+    exemple: "Sofiane salue après deux rakʿas du ʿaṣr, croyant l'avoir fini, puis se lève pour une surérogatoire. Il s'en rend compte en récitant la sourate après la Fātiḥa : son ʿaṣr est nul, il le refera ; il termine sa surérogatoire si le temps du ʿaṣr le permet. S'il s'en était rendu compte pendant la Fātiḥa, il serait revenu s'asseoir, se serait relevé pour compléter son ʿaṣr et se serait prosterné après le salut.",
+    erreurs_frequentes: [
+      "Croire qu'on peut toujours reprendre l'obligatoire là où on l'a laissée : après la sourate ou l'inclinaison, elle est nulle.",
+      "Croire que la simple fin de la Fātiḥa suffit à l'annuler (al-Dardīr écarte cet avis).",
+      "Oublier, quand on revient à l'obligatoire, la prosternation après le salut."
+    ],
+    termes: [
+      { ar: "إِشْفَاع", translit: "ichfâʿ", def: "Ajouter une rakʿa à une rakʿa déjà faite pour finir sur deux, avant de quitter la prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Sofiane salue après deux rakʿas du ʿaṣr, croyant avoir fini, puis commence une surérogatoire ; il s'en rend compte en récitant la sourate après la Fātiḥa. Son ʿaṣr ?", choix: ["Valide : il le complète", "Valide, avec une prosternation avant le salut", "Complété par la surérogatoire", "Nul : la récitation s'est prolongée"], bonne: 3, explication: "Al-Dardīr : « إنْ طَالَتْ … بِأَنْ شَرَعَ فِي السُّورَةِ بَعْدَ الْفَاتِحَةِ »." },
+      { q: "Il s'en rend compte avant la fin de la Fātiḥa, sans s'être incliné. Que fait-il, selon al-Dardīr ?", choix: ["Il recommence le ʿaṣr", "Il revient s'asseoir, se relève, complète son ʿaṣr et se prosterne après le salut", "Il continue la surérogatoire", "Rien de particulier"], bonne: 1, explication: "« بَلْ يَرْجِعُ لِلْحَالَةِ الَّتِي فَارَقَ فِيهَا الْفَرْضَ فَيَجْلِسُ ثُمَّ يَقُومُ … وَيَسْجُدُ بَعْدَ السَّلَامِ »." },
+      { q: "Selon al-Dardīr, quand la récitation devient-elle « longue » ?", choix: ["Quand on commence la sourate après la Fātiḥa", "Dès le takbīr", "À la moitié de la Fātiḥa", "Seulement à l'inclinaison"], bonne: 0, explication: "« بِأَنْ شَرَعَ فِي السُّورَةِ بَعْدَ الْفَاتِحَةِ وَلَوْ لَمْ يَرْكَعْ »." },
+      { q: "Selon Ibn al-Qāsim (par al-Mawwāq), s'incliner dans la seconde prière annule-t-il la première ?", choix: ["Seulement si la récitation a été longue", "Non", "Oui, que la récitation ait été longue ou non", "Seulement en groupe"], bonne: 2, explication: "« وَإِنْ كَانَ رَكَعَ اسْتَأْنَفَ أَيْضًا طَالَ، أَوْ لَمْ يَطُلْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "516" },
+    alertes: [
+      "Le « ص » de Mawāhib (569/515) porte « أَوْ ظَنَّهُ » (verbe) ; matn d'après le Mukhtaṣar seul, Ibn Ghāzī, al-Dardīr et al-Kharashī (« أَوْ ظَنِّهِ ») (n° 965).",
+      "Al-Mawwāq (21611/422) cite le lemme sous la forme « فَأَتَى بِنَفْلٍ » au lieu de « فَأَتَمَّ » (n° 967).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 234–235 (Shamela 21604, pages 233–234)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-07",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 7,
+    titre: "Sans le croire, ou si l'intention s'est éclipsée : rien",
+    titre_ar: "كَأَنْ لَمْ يَظُنَّهُ أَوْ عَزَبَتْ",
+    objectif: "Savoir que se croire par erreur dans une surérogatoire, sans avoir cru saluer, ou perdre de vue son intention, n'annule pas la prière.",
+    matn: "كَأَنْ لَمْ يَظُنَّهُ أَوْ عَزَبَتْ",
+    regle_pratique: "Celui qui, sans croire avoir salué, se met par erreur à penser qu'il fait une surérogatoire garde sa prière obligatoire, et ce qu'il a fait compte ; de même, l'intention qui s'éclipse de l'esprit après avoir été formée n'annule pas la prière.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "La prière reste valide (al-Dardīr : « فَلَا تَبْطُلُ وَيُجْزِئُهُ مَا صَلَّى بِنِيَّةِ النَّفْلِ عَنْ فَرْضِهِ » ; pour l'intention éclipsée : « فَلَا تَبْطُلُ لِمَشَقَّةِ الِاسْتِصْحَابِ »)."
+    },
+    explication: "Al-Dardīr ouvre ici une série de cas qui n'annulent pas : « وَشَبَّهَ فِي عَدَمِ الْبُطْلَانِ خَمْسَ مَسَائِلَ ».\n\nPremier cas : « كَأَنْ لَمْ يَظُنَّهُ أَيْ السَّلَامَ بَلْ ظَنَّ أَنَّهُ فِي نَافِلَةٍ ». Al-Ḥaṭṭāb : « فَإِنَّ صَلَاتَهُ صَحِيحَةٌ وَيُجْزِئُهُ مَا صَلَّى بِنِيَّتِهِ النَّافِلَةَ كَمَا صَرَّحَ بِذَلِكَ ابْنُ الْحَاجِبِ وَغَيْرُهُ ». La différence avec le cas précédent, selon al-Dasūqī : là, il a voulu sortir de l'obligatoire, puisqu'il a salué ou cru saluer ; ici, « لَمْ يُوجَدْ مِنْهُ قَصْدُ الْخُرُوجِ مِنْ الْفَرْضِ ». Al-Ḥaṭṭāb y joint celui qui a l'intention du ẓuhr, l'oublie et se croit dans le ʿaṣr.\n\nSecond cas : « أَوْ عَزَبَتْ نِيَّتُهُ أَيْ غَابَتْ ذَهَبَتْ بَعْدَ الْإِتْيَانِ بِهَا وَلَوْ لِأَمْرٍ دُنْيَوِيٍّ » (al-Dardīr). C'est le عُزُوبُ النِّيَّةِ (ʿouzoûbou n-niyya). La raison : « لِمَشَقَّةِ الِاسْتِصْحَابِ », garder l'intention présente tout le long étant trop pénible ; mais « وَكُرِهَ التَّفَكُّرُ بِدُنْيَوِيٍّ ». Al-Dasūqī : peu importe que la pensée porte sur ce monde ou sur l'autre, qu'elle vienne d'avant la prière ou pendant.",
+    aqwal: [
+      { auteur: "Ashhab (par al-Dasūqī)", avis: "Celui dont l'intention passe par erreur à une surérogatoire garde sa prière.", statut: "non_precise" },
+      { auteur: "Yaḥyā ibn ʿUmar (par al-Dasūqī)", avis: "Sa prière est nulle.", statut: "qawl" },
+      { auteur: "Ibn Farḥūn (par al-Ḥaṭṭāb)", avis: "S'il change d'intention exprès en voulant rejeter l'obligatoire, elle est nulle ; sans vouloir la rejeter, l'intention de surérogatoire ne la contredit pas.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Ḥaqq (an-Nukat, par al-Dasūqī)", avis: "Celui dont l'intention passe exprès à une surérogatoire a gâté son acte, sans divergence.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa et al-Māzirī (par al-Mawwāq)", avis: "L'intention qui s'éclipse est pardonnée, à cause de la peine.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la prière reste valide (al-Dardīr ; al-Dasūqī, pour l'avis d'Ashhab : « وَهُوَ الْمُعْتَمَدُ »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : Ibn Rushd rapporte deux avis sur ce cas (« وَذَكَرَ ابْنُ رُشْدٍ فِي الرَّسْمِ الْمَذْكُورِ فِي ذَلِكَ قَوْلَيْنِ »).",
+      "Al-Ḥaṭṭāb, tanbīh : pour celui qui le fait exprès, il cite Ibn Farḥūn (« فَإِنْ قَصَدَ بِنِيَّتِهِ رَفْعَ الْفَرِيضَةِ وَرَفْضَهَا بَطَلَتْ »)."
+    ],
+    divergences: [
+      "Divergence — changer d'intention exprès. Al-Ḥaṭṭāb, d'après Ibn Farḥūn : nulle seulement si l'on veut rejeter l'obligatoire. Al-Dasūqī : « لَكِنَّهُ مُخَالِفٌ لِمَا فِي الْمَوَّاقِ » d'après ʿAbd al-Ḥaqq, qui juge la prière gâtée sans détail, « وَهُوَ ظَاهِرٌ », avec renvoi à al-Bunānī.",
+      "Complément — al-Dasūqī : l'avis retenu par Khalīl est celui d'Ashhab, « لِتَرْجِيحِهِ عِنْدَهُ » ; Yaḥyā ibn ʿUmar juge la prière nulle."
+    ],
+    exemple: "Leïla prie le ẓuhr. Après deux rakʿas, distraite, elle se croit dans la surérogatoire qu'elle fait d'habitude et continue ainsi, sans avoir cru saluer. Son ẓuhr est valide et ces rakʿas comptent. Yassine, lui, pense à son travail pendant la prière et perd de vue son intention : sa prière est valide, mais penser aux affaires du monde dans la prière est réprouvé.",
+    erreurs_frequentes: [
+      "Croire qu'il faut garder l'intention présente à l'esprit jusqu'au salut : elle peut s'éclipser sans nuire.",
+      "Confondre ce cas avec celui qui croit avoir salué : là, il a voulu sortir de l'obligatoire.",
+      "Croire que penser aux affaires du monde est sans importance : la prière vaut, mais c'est réprouvé."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : sans croire avoir salué, Leïla se croit dans une surérogatoire pendant les deux dernières rakʿas du ẓuhr. Sa prière ?", choix: ["Valide, et ces rakʿas comptent", "Nulle", "Valide, mais elle refait ces deux rakʿas", "Elle refait le ẓuhr dans le temps"], bonne: 0, explication: "Al-Dardīr : « فَلَا تَبْطُلُ وَيُجْزِئُهُ مَا صَلَّى بِنِيَّةِ النَّفْلِ عَنْ فَرْضِهِ »." },
+      { q: "Pendant la prière, Yassine pense à son travail et perd de vue son intention. Selon al-Dardīr ?", choix: ["Sa prière est nulle", "Il doit renouveler l'intention à voix haute", "Sa prière vaut, mais penser aux affaires du monde est réprouvé", "Il se prosterne avant le salut"], bonne: 2, explication: "« فَلَا تَبْطُلُ لِمَشَقَّةِ الِاسْتِصْحَابِ وَكُرِهَ التَّفَكُّرُ بِدُنْيَوِيٍّ »." },
+      { q: "Pourquoi l'intention qui s'éclipse ne nuit-elle pas ?", choix: ["Parce que l'imam la porte", "Parce que la garder présente tout le long serait trop pénible", "Parce qu'elle n'est pas un pilier", "Parce qu'on l'a prononcée"], bonne: 1, explication: "Al-Dardīr : « لِمَشَقَّةِ الِاسْتِصْحَابِ » ; al-Māzirī : « اُغْتُفِرَ عُزُوبُ النِّيَّةِ لِلْمَشَقَّةِ »." },
+      { q: "Selon al-Dasūqī, qu'est-ce qui distingue ce cas de celui qui croit avoir salué ?", choix: ["Rien", "Le nombre de rakʿas", "Le temps de la prière", "Ici, il n'a pas voulu sortir de l'obligatoire"], bonne: 3, explication: "« وَفِي هَذِهِ لَمْ يُوجَدْ مِنْهُ قَصْدُ الْخُرُوجِ مِنْ الْفَرْضِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "516" },
+    alertes: [
+      "Le « ص » de Mawāhib (569/515) cite « (كَأَنْ لَمْ يَظُنَّهُ) » sans « أَوْ عَزَبَتْ » ; matn d'après le Mukhtaṣar seul, Ibn Ghāzī, al-Dardīr et al-Kharashī (n° 966). Ibn Ghāzī vocalise « عَزُبَتْ » ; al-Dasūqī : « مِنْ بَابِ نَصَرَ وَضَرَبَ » (n° 969).",
+      "Al-Mawwāq (21611/423) : « (كَأَنْ لَمْ يَظُنَّهُ) الْجَلَّابُ » sans citation d'al-Jallāb (n° 968).",
+      "Précisé : hukm « mubah » au sens où la prière reste valide ; penser aux affaires du monde dans la prière est réprouvé (« وَكُرِهَ التَّفَكُّرُ بِدُنْيَوِيٍّ »).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 235 (Shamela 21604, page 234)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-08",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 8,
+    titre: "Ne pas viser le nombre de rakʿas, ni « à temps » ou « en rattrapage »",
+    titre_ar: "أَوْ لَمْ يَنْوِ الرَّكَعَاتِ أَوْ الْأَدَاءَ أَوْ ضِدَّهُ",
+    objectif: "Savoir qu'il n'est pas nécessaire de viser le nombre de rakʿas, ni le fait de prier à temps ou en rattrapage, ni le jour.",
+    matn: "أَوْ لَمْ يَنْوِ الرَّكَعَاتِ أَوْ الْأَدَاءَ أَوْ ضِدَّهُ",
+    regle_pratique: "Pour l'intention, il suffit de viser la prière précise (« le ẓuhr ») : il n'est pas nécessaire de penser au nombre de rakʿas, ni de préciser « à son temps » ou « en rattrapage », ni le jour.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "La prière est valide sans ces précisions (al-Dardīr : « إذْ كُلُّ صَلَاةٍ تَسْتَلْزِمُ عَدَدَ رَكَعَاتِهَا » ; « لِاسْتِلْزَامِ الْوَقْتِ الْأَدَاءَ وَعَدَمِهِ الْقَضَاءَ »)."
+    },
+    explication: "La série des cas qui n'annulent pas se poursuit. Le nombre de rakʿas : al-Dardīr, « أَيْ عَدَدَهَا إذْ كُلُّ صَلَاةٍ تَسْتَلْزِمُ عَدَدَ رَكَعَاتِهَا ». Al-Dasūqī : celui qui ne le vise pas a une prière valide « اتِّفَاقًا عِنْدَ ابْنِ رُشْدٍ ».\n\nLe أَدَاء (adâ'), prier à son temps, et son contraire, le قَضَاء (qaḍâ'), le rattrapage : il ne faut viser ni l'un ni l'autre, « بَلْ أَطْلَقَ لِاسْتِلْزَامِ الْوَقْتِ الْأَدَاءَ وَعَدَمِهِ الْقَضَاءَ » (al-Dardīr). Zarrūq, cité par al-Ḥaṭṭāb : « الْمَشْهُورُ عَدَمُ وُجُوبِ نِيَّةِ الْقَضَاءِ وَالْأَدَاءِ وَكَذَا ذِكْرُ الْيَوْمِ الَّذِي هُوَ فِيهِ ».\n\nLe jour : al-Ḥaṭṭāb, « وَلَا يَنْوِي الْأَيَّامَ اتِّفَاقًا ». Il cite al-Māzirī : son maître ʿAbd al-Ḥamīd désapprouva un homme connu pour ses doutes qui disait en entrant en prière « الْمَغْرِبَ لَيْلَةَ كَذَا ».",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Mawwāq, al-Dasūqī et al-Kharashī)", avis: "Ne pas viser le nombre de rakʿas ne nuit pas, par accord.", statut: "non_precise" },
+      { auteur: "Al-Māzirī et Ibn Bashīr (par al-Mawwāq)", avis: "Deux avis sur l'obligation de viser le nombre de rakʿas.", statut: "non_precise" },
+      { auteur: "Zarrūq (par al-Ḥaṭṭāb)", avis: "Viser le rattrapage, le temps ou le jour n'est pas obligatoire.", statut: "mashhur" },
+      { auteur: "Al-Lakhmī et Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "Celui qui a prié le ẓuhr avant le zénith plusieurs jours refait celui de tous ces jours.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, ni le nombre de rakʿas, ni le temps ou le rattrapage ne sont à viser.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, masʾala : celui qui a prié le ẓuhr avant le zénith plusieurs jours « فَيُعِيدُ الصَّلَاةَ لِجَمِيعِ الْأَيَّامِ » ; la prière d'un jour ne compte pas pour le jour précédent.",
+      "Al-Ḥaṭṭāb, farʿ : l'intention de rattrapage vaut-elle pour la prière à temps, et l'inverse ? Il renvoie à at-Tawḍīḥ et à Ibn ʿArafa, et cite aṭ-Ṭirāz : « لَا يَجُوزُ أَدَاءُ ظُهْرِ يَوْمٍ بِتَحْرِيمِهِ ظُهْرَ يَوْمٍ آخَرَ »."
+    ],
+    divergences: [
+      "Divergence — l'intention de rattrapage pour la prière à temps, et l'inverse. Al-Dasūqī : « وَالْحُكْمُ صِحَّةُ النِّيَابَةِ إنْ اتَّحَدَتْ الْعِبَادَةُ وَلَمْ يَتَعَمَّدْ » (celui qui croyait le temps encore là et l'avait passé est quitte). Al-Kharashī : « لَكِنْ لَا تَنُوبُ نِيَّةُ الْقَضَاءِ عَنْ الْأَدَاءِ وَلَا عَكْسِهِ ». Al-Ḥaṭṭāb laisse la question en renvoi.",
+      "Point à comparer — le nombre de rakʿas. Al-Kharashī : « اتِّفَاقًا عِنْدَ ابْنِ رُشْدٍ وَعَلَى الْأَصَحِّ عِنْدَ غَيْرِهِ » ; al-Dasūqī, d'après al-Qalshānī : les deux avis d'Ibn al-Ḥājib portent sur autre chose, être tenu ou non par le nombre visé (le voyageur qui voulait raccourcir et veut compléter)."
+    ],
+    exemple: "Ousmane se réveille après le lever du soleil. Il prie le fajr en visant « le fajr », sans penser « en rattrapage » ni au nombre de rakʿas : sa prière est valide.",
+    erreurs_frequentes: [
+      "Croire qu'il faut dire ou penser « deux rakʿas », « quatre rakʿas » : la prière visée les contient.",
+      "Croire que le rattrapage n'est valable que si l'on pense « en rattrapage ».",
+      "Ajouter le jour ou la date à son intention : al-Māzirī rapporte que son maître l'a désapprouvé."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : Ousmane prie le fajr après le lever du soleil en visant « le fajr », sans penser « en rattrapage ». Sa prière ?", choix: ["Nulle", "À refaire avec l'intention du rattrapage", "Valide", "Valide seulement en groupe"], bonne: 2, explication: "Al-Dardīr : « بَلْ أَطْلَقَ لِاسْتِلْزَامِ الْوَقْتِ الْأَدَاءَ وَعَدَمِهِ الْقَضَاءَ »." },
+      { q: "Pourquoi n'est-il pas nécessaire de viser le nombre de rakʿas, selon al-Dardīr ?", choix: ["Parce que l'imam le connaît", "Parce qu'on peut les compter ensuite", "Parce que c'est une sunna", "Parce que chaque prière implique son nombre de rakʿas"], bonne: 3, explication: "« إذْ كُلُّ صَلَاةٍ تَسْتَلْزِمُ عَدَدَ رَكَعَاتِهَا »." },
+      { q: "Faut-il viser le jour (« le ẓuhr de mardi ») ?", choix: ["Non, par accord (al-Ḥaṭṭāb)", "Oui, toujours", "Seulement pour un rattrapage", "Seulement le vendredi"], bonne: 0, explication: "« وَلَا يَنْوِي الْأَيَّامَ اتِّفَاقًا »." },
+      { q: "Selon al-Ḥaṭṭāb (al-Lakhmī), celui qui a prié le ẓuhr avant le zénith plusieurs jours…", choix: ["ne refait que le premier jour", "refait le ẓuhr de tous ces jours", "ne refait rien", "refait le dernier jour"], bonne: 1, explication: "« فَيُعِيدُ الصَّلَاةَ لِجَمِيعِ الْأَيَّامِ وَلَا يَحْتَسِبُ بِصَلَاةِ الْيَوْمِ الثَّانِي عَنْ الْأَوَّلِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "516–517" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 235 (Shamela 21604, page 234)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-08b",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 8,
+    titre: "L'intention de suivre l'imam, pour celui qui le suit",
+    titre_ar: "وَنِيَّةُ اقْتِدَاءِ الْمَأْمُومِ",
+    objectif: "Savoir que celui qui prie derrière un imam doit avoir l'intention de le suivre, et ce qui arrive s'il le suit sans elle.",
+    matn: "وَنِيَّةُ اقْتِدَاءِ الْمَأْمُومِ",
+    regle_pratique: "Celui qui prie derrière un imam doit avoir l'intention de le suivre : s'il le suit (par exemple en ne récitant pas la Fātiḥa) sans cette intention, sa prière est nulle ; l'imam, lui, n'a pas en règle générale à avoir l'intention d'être imam.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "Al-Dardīr : « فَإِنْ لَمْ يَنْوِ الِاقْتِدَاءَ بِهِ وَتَابَعَهُ مُتَابَعَةَ الْمَأْمُومِ بِأَنْ يَتْرُكَ الْفَاتِحَةَ مَثَلًا بَطَلَتْ »."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī et al-Mawwāq.\n\nQuatrième pilier : l'intention, pour le مَأْمُوم (ma'moûm), celui qui prie derrière un imam, de le suivre, la نِيَّةُ الِاقْتِدَاءِ (niyyatou l-iqtidâ'). Al-Dasūqī : « أَيْ نِيَّةُ مُتَابَعَتِهِ لِإِمَامِهِ ». Al-Kharashī : « فَإِنْ لَمْ يَنْوِ ذَلِكَ بَطَلَتْ صَلَاتُهُ قَالَهُ فِي الْجَوَاهِرِ » ; pour l'إِمَام (imâm), « فَلَا يَجِبُ عَلَيْهِ أَنْ يَنْوِيَ الْإِمَامَةَ إلَّا فِي مَسَائِلَ تَأْتِي ».\n\nPilier ou condition ? Khalīl dira plus loin que cette intention est une condition pour suivre l'imam. Al-Dasūqī concilie : « نِيَّةَ الِاقْتِدَاءِ رُكْنٌ بِالنِّسْبَةِ لِلصَّلَاةِ وَشَرْطٌ فِي الِاقْتِدَاءِ ». Al-Kharashī rapporte la même réponse d'un maître d'at-Tatāʾī : « لِاخْتِلَافِ الْجِهَةِ ».",
+    aqwal: [
+      { auteur: "Al-Jawāhir (par al-Kharashī)", avis: "Sans l'intention de suivre l'imam, la prière de celui qui le suit est nulle.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "L'intention de suivre l'imam est une condition de validité de la prière de celui qui le suit, dans tous les cas.", statut: "non_precise" },
+      { auteur: "Un maître d'at-Tatāʾī (par al-Kharashī)", avis: "Pilier pour la prière, condition pour le fait de suivre : il n'y a pas de contradiction.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « رَابِعُهَا نِيَّةُ اقْتِدَاءِ الْمَأْمُومِ » ; sans elle, la prière de qui suit l'imam est nulle.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : les cas où l'imam doit avoir l'intention d'être imam sont exposés plus loin (« إلَّا فِي مَسَائِلَ تَأْتِي »)."
+    ],
+    divergences: [
+      "Point à comparer — pilier ou condition. Al-Dardīr la compte parmi les piliers ; Ibn ʿArafa (al-Mawwāq) parle de « شَرْطُ صِحَّةِ صَلَاةِ الْمَأْمُومِ » ; al-Dasūqī et al-Kharashī : pilier de la prière, condition du fait de suivre."
+    ],
+    exemple: "Hamid prie seul au fond de la mosquée pendant que le groupe prie. Sans avoir eu l'intention de suivre l'imam, il calque ses gestes sur les siens et ne récite pas la Fātiḥa. Sa prière est nulle : pour suivre l'imam, il fallait en avoir l'intention dès le début.",
+    erreurs_frequentes: [
+      "Croire qu'il suffit de faire les gestes en même temps que l'imam : il faut l'intention de le suivre.",
+      "Croire que l'imam doit toujours avoir l'intention d'être imam : ce n'est exigé que dans certains cas."
+    ],
+    termes: [
+      { ar: "إِمَام", translit: "imâm", def: "Celui qui dirige la prière et que les autres suivent." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Hamid suit les gestes de l'imam et omet la Fātiḥa, sans avoir eu l'intention de le suivre. Selon al-Dardīr ?", choix: ["Sa prière est valide", "Valide, avec une prosternation d'oubli", "Il récite la Fātiḥa à la fin", "Sa prière est nulle"], bonne: 3, explication: "« فَإِنْ لَمْ يَنْوِ الِاقْتِدَاءَ بِهِ وَتَابَعَهُ مُتَابَعَةَ الْمَأْمُومِ … بَطَلَتْ »." },
+      { q: "Selon al-Kharashī, l'imam doit-il avoir l'intention d'être imam ?", choix: ["Non, sauf dans certains cas exposés plus loin", "Oui, toujours", "Seulement s'il a plus de trois personnes derrière lui", "Seulement la nuit"], bonne: 0, explication: "« وَأَمَّا الْإِمَامُ فَلَا يَجِبُ عَلَيْهِ أَنْ يَنْوِيَ الْإِمَامَةَ إلَّا فِي مَسَائِلَ تَأْتِي »." },
+      { q: "Comment al-Dasūqī concilie-t-il « pilier » et « condition » ?", choix: ["C'est une sunna", "Ce n'est qu'une condition", "Pilier pour la prière, condition pour le fait de suivre l'imam", "Il laisse la question ouverte"], bonne: 2, explication: "« رُكْنٌ بِالنِّسْبَةِ لِلصَّلَاةِ وَشَرْطٌ فِي الِاقْتِدَاءِ »." },
+      { q: "Selon Ibn ʿArafa (par al-Mawwāq), cette intention est…", choix: ["recommandée", "une condition de validité de la prière de celui qui suit l'imam", "inutile le vendredi", "réservée à l'imam"], bonne: 1, explication: "« شَرْطُ صِحَّةِ صَلَاةِ الْمَأْمُومِ مُطْلَقًا نِيَّةُ اتِّبَاعِهِ إمَامَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "517 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/234–235), al-Kharashī (91/267) et al-Mawwāq (21611/424) ; matn d'après le Mukhtaṣar seul (11355/35), Ibn Ghāzī (14605/69) et al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 235–236 (Shamela 21604, pages 234–235)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-09",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 9,
+    titre: "Entrer en prière avec l'intention de l'imam, sans la connaître",
+    titre_ar: "وَجَازَ لَهُ دُخُولٌ عَلَى مَا أَحْرَمَ بِهِ الْإِمَامُ",
+    objectif: "Savoir dans quels cas on peut entrer en prière en visant « la prière de l'imam », sans savoir laquelle il fait.",
+    matn: "وَجَازَ لَهُ دُخُولٌ عَلَى مَا أَحْرَمَ بِهِ الْإِمَامُ",
+    regle_pratique: "Celui qui rejoint un imam sans savoir s'il prie le jumuʿa ou le ẓuhr, ou s'il prie en voyageur ou en résident, peut entrer avec l'intention de faire la prière de l'imam, et elle vaut pour ce qu'elle se révèle être ; selon l'interprétation retenue, cela ne vaut pas pour qui ignore si l'imam prie le ẓuhr ou le ʿaṣr.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "La prière vaut pour ce qu'elle se révèle être ; le résident derrière un voyageur complète après le salut de l'imam, le voyageur derrière un résident complète avec lui (al-Dardīr)."
+    },
+    explication: "Al-Dasūqī : ce passage restreint la règle précédente (viser une prière précise) : « إلَّا أَنْ يَنْوِيَ مَا أَحْرَمَ بِهِ الْإِمَامُ ».\n\nAl-Dardīr : « مَحْمُولٌ عَلَى صُورَتَيْنِ فَقَطْ عَلَى التَّحْقِيقِ ». Premier cas : il ne sait pas si l'imam prie le jumuʿa ou le ẓuhr : « فَيُجْزِئُ مَا تَبَيَّنَ مِنْهُمَا ». Second cas : il ne sait pas si l'imam est مُسَافِر (mousâfir), voyageur qui raccourcit, ou مُقِيم (mouqîm), résident : « فَيُجْزِئُهُ مَا تَبَيَّنَ مِنْ سَفَرِيَّةٍ أَوْ حَضَرِيَّةٍ » ; « لَكِنْ إنْ كَانَ الْمَأْمُومُ مُقِيمًا فَإِنَّهُ يُتِمُّ بَعْدَ سَلَامِ إمَامِهِ الْمُسَافِرِ وَيَلْزَمُهُ إنْ كَانَ مُسَافِرًا مُتَابَعَةُ إمَامِهِ الْمُقِيمِ ».\n\nAl-Ḥaṭṭāb tire ces deux cas d'an-Nawādir : Saḥnūn pour le voyageur et le résident, Ashhab pour le jumuʿa et le jeudi. Il conclut : « وَيَتَعَيَّنُ أَنْ يُحْمَلَ قَوْلُهُ … عَلَى مَسْأَلَةِ السَّفَرِ وَالْإِقَامَةِ وَعَلَى مَسْأَلَةِ يَوْمِ الْخَمِيسِ وَالْجُمُعَةِ ». On ne peut l'étendre à qui ignore si l'imam prie le ẓuhr ou le ʿaṣr, « فَإِنَّهُ لَا بُدَّ مِنْ مُسَاوَاةِ فَرْضِ الْإِمَامِ لِلْمَأْمُومِ » et de viser une prière précise.\n\nPour Ashhab, viser l'une des deux prières et tomber sur l'autre ne vaut dans aucun des deux sens (« فَلَا تُجْزِئُهُ عِنْدَ أَشْهَبَ فِي الْوَجْهَيْنِ ») ; celui qui vise la prière de l'imam est quitte, car « نِيَّتَهُ غَيْرُ مُخَالِفَةٍ لَهُ ».",
+    aqwal: [
+      { auteur: "Saḥnūn (an-Nawādir, par al-Ḥaṭṭāb)", avis: "Voyageur ou résident entré derrière un imam dont il ignore l'état, avec l'intention de faire sa prière : elle vaut ; le résident complète après, le voyageur complète avec lui.", statut: "non_precise" },
+      { auteur: "Ashhab (an-Nawādir, par al-Ḥaṭṭāb)", avis: "Entré sans savoir si c'est le jumuʿa ou le ẓuhr, avec l'intention de la prière de l'imam : elle vaut pour ce qu'elle se révèle être ; entré en visant l'une et tombé sur l'autre : elle ne vaut pas.", statut: "non_precise" },
+      { auteur: "Ibn Nājī (par al-Ḥaṭṭāb)", avis: "La règle vaut aussi pour qui ignore si l'imam prie le ẓuhr ou le ʿaṣr ; il a vu son maître donner cet avis.", statut: "qawl" },
+      { auteur: "Plusieurs maîtres (Ibn ʿAbd as-Salām, par at-Tawḍīḥ dans al-Ḥaṭṭāb)", avis: "Celui qui entre à la mosquée sans savoir quelle prière se fait peut entrer avec l'intention de l'imam.", statut: "qawl" },
+      { auteur: "At-Tatāʾī et Bahrām (par al-Dasūqī)", avis: "Même règle pour qui ignore si l'imam prie le ẓuhr ou le ʿaṣr.", statut: "qawl" },
+      { auteur: "Sanad (aṭ-Ṭirāz, par al-Ḥaṭṭāb)", avis: "L'avis d'Ashhab pose problème, car l'obligatoire exige une intention précise.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, deux cas seulement « عَلَى التَّحْقِيقِ » ; al-Dasūqī : « وَهُوَ مَا قَالَهُ ابْنُ غَازِيٍّ وَح وَالشَّيْخُ سَالِمٌ ».",
+    tarjih_hattab: "Al-Ḥaṭṭāb restreint le matn aux deux cas (voyageur ou résident ; jumuʿa ou ẓuhr du jeudi) : « وَيَتَعَيَّنُ أَنْ يُحْمَلَ … » ; l'étendre au ẓuhr et au ʿaṣr « لَا يُمْكِنُ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après at-Tawḍīḥ : dans la question du jumuʿa et du ẓuhr crus l'un pour l'autre, trois avis ; l'avis répandu valide la prière de celui qui a cru que le ẓuhr de l'imam était le jumuʿa, non l'inverse, car « شُرُوطَ الْجُمُعَةِ أَخَصُّ وَنِيَّةُ الْأَخَصِّ تَسْتَلْزِمُ نِيَّةَ الْأَعَمِّ ».",
+      "Al-Ḥaṭṭāb : l'objection de Sanad vise celui qui ignore tout de la prière de l'imam ; or ce qu'an-Nawādir rapporte d'Ashhab concerne seulement le jumuʿa et le ẓuhr.",
+      "Al-Dasūqī : celui qui doit le ẓuhr et découvre que l'imam fait le ʿaṣr « يَتَمَادَى مَعَهُ عَلَى صَلَاةٍ بَاطِلَةٍ »."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, Ibn Ghāzī (« خاص بمسألة الجمعة والظهر، ومسألة السفر والإقامة ») et al-Kharashī (« تَبَعًا لِلْمَنْقُولِ خِلَافًا لِمَنْ عَمَّمَ ») limitent la règle aux deux cas.",
+      "Point à comparer — viser l'une et tomber sur l'autre. Ashhab (an-Nawādir, par al-Ḥaṭṭāb) : nulle dans les deux sens. Ibn al-Ḥājib (par al-Ḥaṭṭāb ; rappelé par al-Kharashī) : « مَشْهُورُهَا تُجْزِئُ فِي الْأُولَى » (qui a cru le ẓuhr jumuʿa).",
+      "Divergence — l'extension au ẓuhr et au ʿaṣr : Ibn Nājī, plusieurs maîtres (at-Tawḍīḥ), at-Tatāʾī et Bahrām l'admettent ; al-Dasūqī : « وَهَذَا الَّذِي قَالَاهُ خِلَافُ النَّقْلِ »."
+    ],
+    exemple: "Arrivé dans une ville, Malik, qui y réside, rejoint un imam sans savoir s'il prie en voyageur. Il vise « la prière de l'imam ». L'imam salue après deux rakʿas : Malik se lève et complète seul ses quatre rakʿas.",
+    erreurs_frequentes: [
+      "Étendre la règle à qui ignore si l'imam prie le ẓuhr ou le ʿaṣr : selon l'interprétation retenue, elle ne vaut pas.",
+      "Viser le ẓuhr alors que l'imam fait le jumuʿa : la prière ne vaut pas (Ashhab, et l'avis répandu chez Ibn al-Ḥājib).",
+      "Pour le résident derrière un voyageur, saluer avec l'imam après deux rakʿas : il complète après lui."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : Malik, résident, rejoint un imam sans savoir s'il prie en voyageur ; il vise la prière de l'imam, qui salue après deux rakʿas. Que fait-il ?", choix: ["Il se lève et complète sa prière après le salut de l'imam", "Il salue avec l'imam : deux rakʿas suffisent", "Il recommence sa prière", "Sa prière est nulle"], bonne: 0, explication: "Al-Dardīr : « فَإِنَّهُ يُتِمُّ بَعْدَ سَلَامِ إمَامِهِ الْمُسَافِرِ »." },
+      { q: "Selon al-Dardīr, à quels cas la permission se limite-t-elle ?", choix: ["À toutes les prières", "Jumuʿa ou ẓuhr, et voyageur ou résident", "Au seul jumuʿa", "Ẓuhr ou ʿaṣr"], bonne: 1, explication: "« مَحْمُولٌ عَلَى صُورَتَيْنِ فَقَطْ عَلَى التَّحْقِيقِ »." },
+      { q: "Un homme entre en visant le ẓuhr, croyant être jeudi, alors que l'imam prie le jumuʿa. Sa prière vaut-elle ?", choix: ["Oui", "Oui, avec une prosternation", "Il la complète en ẓuhr après l'imam", "Non"], bonne: 3, explication: "Ashhab : « فَلَا تُجْزِئُهُ … فِي الْوَجْهَيْنِ » ; Ibn al-Ḥājib : « مَشْهُورُهَا تُجْزِئُ فِي الْأُولَى », c'est-à-dire seulement dans le cas inverse." },
+      { q: "D'après al-Dasūqī, qui étendait la règle à qui ignore si l'imam prie le ẓuhr ou le ʿaṣr ?", choix: ["Ibn Ghāzī", "Ash-Shaykh Sālim", "At-Tatāʾī et Bahrām", "Al-Ḥaṭṭāb"], bonne: 2, explication: "« خِلَافًا لتت وَبَهْرَامَ حَيْثُ حَمَلَا كَلَامَ الْمُصَنِّفِ عَلَى عُمُومِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "517–518" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 236 (Shamela 21604, page 235)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-118 */
 ]);
