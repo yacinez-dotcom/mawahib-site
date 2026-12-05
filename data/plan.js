@@ -1,4 +1,4 @@
-/* Données — Plan du cours — v2.05 — squelette kitāb → bāb → faṣl → masʾala.
+/* Données — Plan du cours — v2.06 — squelette kitāb → bāb → faṣl → masʾala.
    Extrait du texte lu (étape 2), jamais écrit de mémoire ; enrichi au fil des unités, jamais réécrit de zéro.
    Historique des versions v1.1 à v1.99 : docs/sources/plan-historique.md (déplacé à l'unité 107 : taille du fichier).
    v2.00 : sal-01-04-01 découpé en 01a, 01b, 01c (titre_ar corrigé « هَلْ سَتْرُ عَوْرَتِهِ », n° 893), sal-01-04-03 en 03a et 03b ;
@@ -12,7 +12,9 @@
           « وَصَمَّاءُ بِسِتْرٍ » (n° 909) ; titre de 12 reformulé (unité 110).
    v2.04 : sal-01-04-14 découpé en 14a, 14b, 14c, 14d ; titre_ar de 15 complété « أَوْ سَرَقَ أَوْ نَظَرَ مُحَرَّمًا فِيهَا » (n° 913) (unité 111).
    v2.05 : sal-01-04-16b, -16c, -17b ajoutés (segments absents du « ص » et du squelette) ; titre_ar de 16 complété ; « مَكْشُوفَةُ » corrigé
-          dans 17 (n° 921) ; faṣl sal-01-04 terminé (unité 112). */
+          dans 17 (n° 921) ; faṣl sal-01-04 terminé (unité 112).
+   v2.06 : faṣl sal-01-05 : squelette complété (le « ص » de Mawāhib omet 02b, 07b, 07c, 07d, 08b, 10b, 13b, 14b, 15b, 17b et des fins de
+          segment, n° 922) d'après al-Dardīr, le Mukhtaṣar seul et Ibn Ghāzī ; 01 découpé en 01a, 01b ; matn de 02 et 04 corrigés (unité 113). */
 App.data.definirPlan({
   kutub: [
     {
@@ -936,29 +938,40 @@ App.data.definirPlan({
                 { id: "sal-01-04-17b", titre: "Un seul vêtement pour plusieurs personnes nues ; le prêter", titre_ar: "وَإِنْ كَانَ لِعُرَاةٍ ثَوْبٌ صَلَّوْا أَفْذَاذًا وَلِأَحَدِهِمْ نُدِبَ لَهُ إعَارَتُهُمْ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 222 (v2.05) */
               ]
             },
-            /* sal-01-05 — t. 1, p. 507–514 (Shamela 506–513) — 17 segments, 17 masāʾil (v1.72) */
+            /* sal-01-05 — t. 1, p. 507–514 (Shamela 506–513) — 28 segments (v2.06 : squelette complété d'après al-Dardīr et le Mukhtaṣar seul) */
             {
               id: "sal-01-05",
               titre: "Se tourner vers la qibla",
               titre_ar: "اسْتِقْبَالُ الْقِبْلَةِ",
               masail: [
-                { id: "sal-01-05-01", titre: "À La Mecque, en sécurité : se tourner vers la Kaʿba elle-même", titre_ar: "فَصْلُ وَمَعَ الْأَمْنِ اسْتِقْبَالُ عَيْنِ الْكَعْبَةِ …" }, /* p. 507 */
-                { id: "sal-01-05-02", titre: "Si c'est difficile : l'effort de recherche (question ouverte)", titre_ar: "فَإِنْ شُقَّ فَفِي الِاجْتِهَادِ نَظَرٌ" }, /* p. 508 */
-                { id: "sal-01-05-03", titre: "La prière est nulle si l'on s'écarte de la qibla, même en tombant juste", titre_ar: "وَبَطَلَتْ إنْ خَالَفَهَا وَلَوْ صَادَفَ" }, /* p. 508 */
-                { id: "sal-01-05-04", titre: "Le voyageur monté : la direction de sa route, en voyage de qaṣr", titre_ar: "وَصَوْبَ سَفَرٍ قَصَرَ لِرَاكِبٍ دَابَّةً فَقَطْ" }, /* p. 508 */
-                { id: "sal-01-05-05", titre: "… même dans une litière", titre_ar: "وَإِنْ بِمَحْمَلٍ" }, /* p. 509 */
+                { id: "sal-01-05-01a", titre: "Se tourner vers la qibla : une condition, avec la sécurité et la capacité", titre_ar: "فَصْلُ وَمَعَ الْأَمْنِ اسْتِقْبَالُ عَيْنِ الْكَعْبَةِ لِمَنْ بِمَكَّةَ" }, /* p. 507–508 ; 01 découpé en 01a, 01b (v2.06) */
+                { id: "sal-01-05-01b", titre: "À La Mecque : faire face à la Kaʿba elle-même, de tout son corps", titre_ar: "اسْتِقْبَالُ عَيْنِ الْكَعْبَةِ لِمَنْ بِمَكَّةَ" }, /* p. 508 */
+                { id: "sal-01-05-02", titre: "À La Mecque, si c'est pénible : l'effort d'appréciation suffit-il ? (question ouverte)", titre_ar: "فَإِنْ شَقَّ فَفِي الِاجْتِهَادِ نَظَرٌ" }, /* p. 508 ; « شَقَّ » corrigé (v2.06) */
+                { id: "sal-01-05-02b", titre: "Loin de La Mecque : la direction de la Kaʿba, par l'effort d'appréciation", titre_ar: "وَإِلَّا فَالْأَظْهَرُ جِهَتُهَا اجْتِهَادًا كَأَنْ نُقِضَتْ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 224 (v2.06) */
+                { id: "sal-01-05-03", titre: "La prière est nulle si l'on prie à l'opposé de son effort d'appréciation, même en tombant juste", titre_ar: "وَبَطَلَتْ إنْ خَالَفَهَا وَلَوْ صَادَفَ" }, /* p. 508 */
+                { id: "sal-01-05-04", titre: "Le voyageur monté : la direction de sa route remplace la qibla, en voyage de qaṣr", titre_ar: "وَصَوْبُ سَفَرِ قَصْرٍ لِرَاكِبِ دَابَّةٍ فَقَطْ" }, /* p. 508–509 ; matn corrigé (v2.06) */
+                { id: "sal-01-05-05", titre: "… même dans une litière : elle tient lieu de qibla", titre_ar: "وَإِنْ بِمَحْمِلٍ بَدَلٌ" }, /* p. 509 ; « بَدَلٌ » absent du « ص » (v2.06), à rédiger */
                 { id: "sal-01-05-06", titre: "… pour une surérogatoire", titre_ar: "فِي نَفْلٍ" }, /* p. 509 */
                 { id: "sal-01-05-07", titre: "… même le witr", titre_ar: "وَإِنْ وَتْرًا" }, /* p. 509 */
-                { id: "sal-01-05-08", titre: "Suivre l'avis d'un autre, connaisseur et responsable", titre_ar: "وَقَلَّدَ غَيْرَهُ عَارِفًا مُكَلَّفًا" }, /* p. 509 */
-                { id: "sal-01-05-09", titre: "Celui qui s'écarte un peu de la qibla", titre_ar: "وَمُنْحَرِفٌ يَسِيرًا" }, /* p. 510 */
-                { id: "sal-01-05-10", titre: "Erreur découverte après la prière : refaire dans le temps", titre_ar: "وَبَعْدَهَا أَعَادَ فِي الْوَقْتِ" }, /* p. 510 */
-                { id: "sal-01-05-11", titre: "La sunna dans la Kaʿba et dans le Ḥijr", titre_ar: "وَجَازَتْ سُنَّةً فِيهَا وَفِي الْحِجْرِ" }, /* p. 510 */
+                { id: "sal-01-05-07b", titre: "… même s'il est facile de commencer vers la qibla", titre_ar: "وَإِنْ سَهُلَ الِابْتِدَاءُ لَهَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 225 (v2.06), à rédiger */
+                { id: "sal-01-05-07c", titre: "Pas le passager d'un bateau : il tourne avec lui ; deux interprétations", titre_ar: "لَا سَفِينَةٍ فَيَدُورُ مَعَهَا إنْ أَمْكَنَ وَهَلْ إنْ أَوْمَأَ أَوْ مُطْلَقًا تَأْوِيلَانِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 226 (v2.06), à rédiger */
+                { id: "sal-01-05-07d", titre: "Le connaisseur ne suit ni un autre ni un miḥrāb, sauf celui d'une grande ville ; même aveugle, il s'informe des indices", titre_ar: "وَلَا يُقَلِّدُ مُجْتَهِدٌ غَيْرَهُ وَلَا مِحْرَابًا إلَّا لِمِصْرٍ وَإِنْ أَعْمَى وَسَأَلَ عَنْ الْأَدِلَّةِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 226 (v2.06), à rédiger */
+                { id: "sal-01-05-08", titre: "Celui qui ne sait pas suit un connaisseur responsable, ou un miḥrāb", titre_ar: "وَقَلَّدَ غَيْرَهُ مُكَلَّفًا عَارِفًا أَوْ مِحْرَابًا" }, /* p. 509 ; « ص » : « عَارِفًا مُكَلَّفًا » (v2.06) */
+                { id: "sal-01-05-08b", titre: "Faute de guide, ou si le connaisseur hésite : il choisit ; prier vers les quatre directions", titre_ar: "فَإِنْ لَمْ يَجِدْ أَوْ تَحَيَّرَ مُجْتَهِدٌ تَخَيَّرَ وَلَوْ صَلَّى أَرْبَعًا لَحَسُنَ وَاخْتِيرَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 227 (v2.06), à rédiger */
+                { id: "sal-01-05-09", titre: "Erreur découverte pendant la prière : on l'interrompt, sauf l'aveugle et celui qui s'écarte peu", titre_ar: "وَإِنْ تَبَيَّنَ خَطَأٌ بِصَلَاةٍ قَطَعَ غَيْرُ أَعْمَى وَمُنْحَرِفٍ يَسِيرًا فَيَسْتَقْبِلَانِهَا" }, /* p. 510 ; « ص » : « وَمُنْحَرِفٌ يَسِيرًا » (v2.06) */
+                { id: "sal-01-05-10", titre: "Erreur découverte après la prière : refaire dans le temps", titre_ar: "وَبَعْدَهَا أَعَادَ فِي الْوَقْتِ الْمُخْتَارِ" }, /* p. 510 */
+                { id: "sal-01-05-10b", titre: "L'oublieux refait-il toujours ? (divergence)", titre_ar: "وَهَلْ يُعِيدُ النَّاسِي أَبَدًا خِلَافٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 228 (v2.06), à rédiger */
+                { id: "sal-01-05-11", titre: "La sunna dans la Kaʿba et dans le Ḥijr", titre_ar: "وَجَازَتْ سُنَّةٌ فِيهَا وَفِي الْحِجْرِ" }, /* p. 510 */
                 { id: "sal-01-05-12", titre: "… vers n'importe quelle direction", titre_ar: "لِأَيِّ جِهَةٍ" }, /* p. 511 */
                 { id: "sal-01-05-13", titre: "Pas l'obligatoire : à refaire dans le temps", titre_ar: "لَا فَرْضٌ فَيُعَادُ فِي الْوَقْتِ" }, /* p. 513 */
+                { id: "sal-01-05-13b", titre: "Deux interprétations : l'oubli seulement, ou dans tous les cas", titre_ar: "وَأُوِّلَ بِالنِّسْيَانِ وَبِالْإِطْلَاقِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 229 (v2.06), à rédiger */
                 { id: "sal-01-05-14", titre: "L'obligatoire est nulle sur le toit de la Kaʿba", titre_ar: "وَبَطَلَ فَرْضٌ عَلَى ظَهْرِهَا" }, /* p. 513 */
+                { id: "sal-01-05-14b", titre: "Comme sur une monture, sauf dans la mêlée ou par peur d'une bête", titre_ar: "كَالرَّاكِبِ إلَّا لِالْتِحَامٍ أَوْ خَوْفٍ مِنْ كَسَبُعٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 229 (v2.06), à rédiger */
                 { id: "sal-01-05-15", titre: "« وَإِنْ لِغَيْرِهَا » : même vers une autre direction", titre_ar: "وَإِنْ لِغَيْرِهَا" }, /* p. 514 */
-                { id: "sal-01-05-16", titre: "… sauf dans la boue liquide", titre_ar: "وَإِلَّا لِخَضْخَاضٍ" }, /* p. 514 */
-                { id: "sal-01-05-17", titre: "… ou pour une maladie ; il la fait sur la monture comme au sol", titre_ar: "أَوْ لِمَرَضٍ وَيُؤَدِّيهَا عَلَيْهَا كَالْأَرْضِ فَلَهَا" } /* p. 514 */
+                { id: "sal-01-05-15b", titre: "Revenu en sécurité, celui qui avait peur refait dans le temps", titre_ar: "وَإِنْ أَمِنَ أَعَادَ الْخَائِفُ بِوَقْتٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 230 (v2.06), à rédiger */
+                { id: "sal-01-05-16", titre: "… sauf dans la boue liquide où l'on ne peut descendre", titre_ar: "وَإِلَّا لِخَضْخَاضٍ لَا يُطِيقُ النُّزُولَ بِهِ" }, /* p. 514 ; fin du segment absente du « ص » (v2.06) */
+                { id: "sal-01-05-17", titre: "… ou pour une maladie ; il la fait sur la monture comme au sol", titre_ar: "أَوْ لِمَرَضٍ وَيُؤَدِّيهَا عَلَيْهَا كَالْأَرْضِ فَلَهَا" }, /* p. 514 */
+                { id: "sal-01-05-17b", titre: "La Mudawwana réprouve le dernier cas (deux lectures)", titre_ar: "وَفِيهَا كَرَاهَةُ الْأَخِيرِ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 230 (v2.06), à rédiger */
               ]
             },
             /* sal-01-06 — t. 1, p. 514–552 (Shamela 513–551) — 78 segments ; masāʾil à extraire (squelette, parties suivantes) (v1.72) */
