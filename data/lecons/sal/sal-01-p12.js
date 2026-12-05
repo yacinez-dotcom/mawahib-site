@@ -12,6 +12,9 @@
            matn de 05 complété (« بَدَلٌ », n° 927), de 07 et 08 corrigés (n° 931, 934) ; audit des n° 922 à 927 : fiche 02,
            Ibn Rāshid pour « الصَّوَابُ الْمَنْعُ » (n° 925, d'après al-Dasūqī et al-Kharashī, 91/255) ; témoins : al-Kharashī et
            al-ʿAdawī (91/256–258), al-Mawwāq (21611/411–413) ; anomalies n° 928 à 938.
+   v12.2 : audit des n° 928 à 938 (unité 115, 2026-12-05) : fiche 08, al-Bisāṭī (n° 937, d'après al-ʿAdawī, 91/258) ;
+           alertes des n° 935 et 936 précisées (al-Zurqānī, 14297/335 ; al-ʿAdawī, 91/258) ; fiche 05, n° 929 appuyé par
+           al-Zurqānī (14297/332). Partie fermée : les fiches suivantes sont dans sal-01-p13.js.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -388,7 +391,7 @@ App.data.ajouterFiches([
     alertes: [
       "Corrigé : le « ص » de Mawāhib (569/508) porte « وَإِنْ بِمَحْمَلٍ » sans « بَدَلٌ » ; al-Dardīr, al-Kharashī (91/256), Ibn Ghāzī (14605/66) et le Mukhtaṣar seul (11355/33) portent « بَدَلٌ », khabar de « وَصَوْبُ » (fiche 04) ; matn complété (n° 927).",
       "Vocalisation : al-Dardīr prescrit « بِفَتْحِ الْمِيمِ الْأُولَى وَكَسْرِ الثَّانِيَةِ » ; Mawāhib et al-Mawwāq impriment « مَحْمَلٍ » ; la fiche suit al-Dardīr et Ibn Ghāzī (n° 928).",
-      "Variante : Ibn Ḥabīb, dans Mawāhib, « وَلَا يَسْجُدْ عَلَى قَرَبُوسِهِ » ; dans al-Mawwāq (21611/412), « وَلَا يَجْلِسُ عَلَى قَرَبُوسَةٍ » ; la fiche suit Mawāhib, appuyé par al-Dardīr (« لَا لِقَرَبُوسِ الدَّابَّةِ ») (n° 929).",
+      "Précisé (campagne de correction) : Ibn Ḥabīb, dans Mawāhib, « وَلَا يَسْجُدْ عَلَى قَرَبُوسِهِ » ; dans al-Mawwāq (21611/412), « وَلَا يَجْلِسُ عَلَى قَرَبُوسَةٍ » ; al-Zurqānī (14297/332) : « ولا يسجد على قربوس سرجه » ; la fiche suit Mawāhib, appuyé par al-Dardīr (« لَا لِقَرَبُوسِ الدَّابَّةِ ») et al-Zurqānī (n° 929).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 225 (Shamela 21604, page 224)."
     ],
     verification: "verifie"
@@ -671,13 +674,13 @@ App.data.ajouterFiches([
       nature: "autre",
       effet_si_omis: "Al-Dasūqī : s'il pouvait suivre un connaisseur ou un miḥrāb et a choisi lui-même une direction, sa prière vaut tant que l'erreur n'apparaît pas ; si l'erreur apparaît après la prière, deux avis : refaire toujours, ou dans le temps."
     },
-    explication: "« غَيْرُهُ » est le sujet : celui qui n'est pas connaisseur. Le commentateur cité par al-Ḥaṭṭāb : « الضَّمِيرُ الْمَخْفُوضُ بِغَيْرِ رَاجِعٌ إلَى الْمُجْتَهِدِ أَيْ وَقَلَّدَ غَيْرَ الْمُجْتَهِدِ وَهُوَ الْأَعْمَى الْعَاجِزُ وَالْبَصِيرُ الْجَاهِلُ ». Al-Kharashī : c'est « الْعَاجِزُ عَنْهُ بِالْفِعْلِ وَالْقُوَّةِ بَصِيرًا أَوْ أَعْمَى ».\n\nLe voyant ignorant, d'après al-Jawāhir cité par al-Ḥaṭṭāb : s'il pouvait apprendre à se servir des indices, « لَزِمَهُ السُّؤَالُ وَلَا يُقَلِّدُ » ; sinon son devoir est de suivre autrui.\n\nQui suivre : al-Dardīr exige un مُكَلَّف (moukallaf), honnête et عَارِف (ʿârif), « مُكَلَّفًا عَدْلًا عَارِفًا بِطَرِيقِ الِاجْتِهَادِ », « لَا صَبِيًّا وَكَافِرًا وَفَاسِقًا », ni un ignorant. Al-Kharashī rappelle qu'Ibn al-Ḥājib ajoute la condition d'être musulman, et at-Tawḍīḥ « وَيَنْبَغِي أَنْ يُزَادَ عَدْلًا » ; Khalīl aurait donc mieux dit, selon lui, « بَدَلَ مُكَلَّفًا بِعَدْلِ رِوَايَةٍ », « لِأَنَّ الْعَدَالَةَ تَسْتَلْزِمُ التَّكْلِيفَ وَتَسْتَلْزِمُ الْإِسْلَامَ ». Al-Māzirī (par al-Mawwāq) : « فَاقِدُ الِاجْتِهَادِ كَالْعَامِّيِّ يُقَلِّدُ عَدْلًا عَالِمًا ».\n\nLe miḥrāb : pour lui, al-Dardīr admet tout miḥrāb, « وَلَوْ لِغَيْرِ مِصْرٍ ». Al-Dasūqī : « ظَاهِرُ الْمُصَنِّفِ التَّخْيِيرُ », mais on fait passer le connaisseur avant le miḥrāb d'un petit village, et le miḥrāb d'une grande ville avant le connaisseur (« قَالَهُ الْبَاسِطِيُّ »).",
+    explication: "« غَيْرُهُ » est le sujet : celui qui n'est pas connaisseur. Le commentateur cité par al-Ḥaṭṭāb : « الضَّمِيرُ الْمَخْفُوضُ بِغَيْرِ رَاجِعٌ إلَى الْمُجْتَهِدِ أَيْ وَقَلَّدَ غَيْرَ الْمُجْتَهِدِ وَهُوَ الْأَعْمَى الْعَاجِزُ وَالْبَصِيرُ الْجَاهِلُ ». Al-Kharashī : c'est « الْعَاجِزُ عَنْهُ بِالْفِعْلِ وَالْقُوَّةِ بَصِيرًا أَوْ أَعْمَى ».\n\nLe voyant ignorant, d'après al-Jawāhir cité par al-Ḥaṭṭāb : s'il pouvait apprendre à se servir des indices, « لَزِمَهُ السُّؤَالُ وَلَا يُقَلِّدُ » ; sinon son devoir est de suivre autrui.\n\nQui suivre : al-Dardīr exige un مُكَلَّف (moukallaf), honnête et عَارِف (ʿârif), « مُكَلَّفًا عَدْلًا عَارِفًا بِطَرِيقِ الِاجْتِهَادِ », « لَا صَبِيًّا وَكَافِرًا وَفَاسِقًا », ni un ignorant. Al-Kharashī rappelle qu'Ibn al-Ḥājib ajoute la condition d'être musulman, et at-Tawḍīḥ « وَيَنْبَغِي أَنْ يُزَادَ عَدْلًا » ; Khalīl aurait donc mieux dit, selon lui, « بَدَلَ مُكَلَّفًا بِعَدْلِ رِوَايَةٍ », « لِأَنَّ الْعَدَالَةَ تَسْتَلْزِمُ التَّكْلِيفَ وَتَسْتَلْزِمُ الْإِسْلَامَ ». Al-Māzirī (par al-Mawwāq) : « فَاقِدُ الِاجْتِهَادِ كَالْعَامِّيِّ يُقَلِّدُ عَدْلًا عَالِمًا ».\n\nLe miḥrāb : pour lui, al-Dardīr admet tout miḥrāb, « وَلَوْ لِغَيْرِ مِصْرٍ ». Al-Dasūqī : « ظَاهِرُ الْمُصَنِّفِ التَّخْيِيرُ », mais on fait passer le connaisseur avant le miḥrāb d'un petit village, et le miḥrāb d'une grande ville avant le connaisseur (« قَالَهُ الْبَاسِطِيُّ » : al-Bisāṭī, que cite aussi al-ʿAdawī).",
     aqwal: [
       { auteur: "Le commentateur (« الشَّارِحُ », cité par al-Ḥaṭṭāb)", avis: "« غَيْرُهُ » désigne celui qui n'est pas connaisseur : l'aveugle incapable et le voyant ignorant.", statut: "non_precise" },
       { auteur: "Al-Jawāhir (cité par al-Ḥaṭṭāb)", avis: "Le voyant ignorant qui pourrait apprendre doit s'informer et ne suit pas ; s'il ne le peut pas, son devoir est de suivre.", statut: "non_precise" },
       { auteur: "Ibn Shās (par al-Mawwāq)", avis: "L'aveugle incapable suit une personne responsable, musulmane, qui connaît les indices de la qibla.", statut: "non_precise" },
       { auteur: "Al-Māzirī (par al-Mawwāq)", avis: "Celui qui ne sait pas chercher suit, comme le profane, une personne honnête et savante.", statut: "non_precise" },
-      { auteur: "Al-Bāsiṭī (par al-Dasūqī)", avis: "Le connaisseur passe avant le miḥrāb d'un petit village, et le miḥrāb d'une grande ville avant le connaisseur.", statut: "non_precise" }
+      { auteur: "Al-Bisāṭī (par al-Dasūqī et al-ʿAdawī)", avis: "Le connaisseur passe avant le miḥrāb d'un petit village, et le miḥrāb d'une grande ville avant le connaisseur.", statut: "non_precise" }
     ],
     muatamad: "Confirmé : al-Dardīr ; al-Dasūqī : « وَاعْلَمْ أَنَّ غَيْرَ الْمُجْتَهِدِ يَجِبُ عَلَيْهِ أَنْ يُقَلِّدَ إمَّا مُكَلَّفًا عَارِفًا أَوْ مِحْرَابًا ».",
     tarjih_hattab: null,
@@ -707,9 +710,9 @@ App.data.ajouterFiches([
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "509–510" },
     alertes: [
       "Corrigé (vocalisation et ordre) : le « ص » de Mawāhib (569/508) porte « وَقَلَّدَ غَيْرَهُ عَارِفًا مُكَلَّفًا » ; Ibn Ghāzī et al-Kharashī vocalisent « وَقَلَّدَ غَيْرُهُ » (sujet), comme l'explique le commentateur cité par al-Ḥaṭṭāb ; l'ordre « مُكَلَّفًا عَارِفًا » est celui du Mukhtaṣar seul, d'al-Dardīr, d'al-Mawwāq et de ce commentateur ; matn et titre du plan corrigés (n° 934).",
-      "Al-Dardīr (21604/225) imprime « أَيْ يَجِبُ عَلَى الْمُجْتَهِدِ أَنْ يُقَلِّدَ » là où le contexte et al-Dasūqī visent celui qui n'est pas connaisseur ; la fiche suit al-Dasūqī (n° 935).",
-      "Al-Jawāhir, dans Mawāhib (569/509) : « وَإِنْ لَمْ يَكُنْ بِحَيْثُ يُهْتَدَى يَجْتَهِدُ » paraît altéré ; le sens de la suite (son devoir est de suivre) reste clair (n° 936).",
-      "Al-Dasūqī écrit « قَالَهُ الْبَاسِطِيُّ » ; al-Kharashī nomme ailleurs al-Bisāṭī (« كَمَا قَالَ الْبِسَاطِيُّ ») ; nom laissé tel qu'imprimé (n° 937).",
+      "Précisé (campagne de correction) : al-Dardīr (21604/225) imprime « أَيْ يَجِبُ عَلَى الْمُجْتَهِدِ أَنْ يُقَلِّدَ » là où le contexte et al-Dasūqī visent celui qui n'est pas connaisseur ; al-Zurqānī (14297/335) explique le lemme par « أي غير المجتهد وهو الجاهل » ; la fiche suit al-Dasūqī (n° 935).",
+      "Précisé (campagne de correction) : al-Jawāhir, dans Mawāhib (569/509) : « وَإِنْ لَمْ يَكُنْ بِحَيْثُ يُهْتَدَى يَجْتَهِدُ » ; al-ʿAdawī (91/258) cite le même passage : « وَإِنْ لَمْ يَكُنْ بِحَيْثُ يَهْتَدِي لَزِمَهُ التَّقْلِيدُ » ; le sens (son devoir est de suivre) est confirmé (n° 936).",
+      "Corrigé (campagne de correction) : al-Dasūqī écrit « قَالَهُ الْبَاسِطِيُّ » ; al-ʿAdawī (91/258) rapporte le même propos sous le nom d'al-Bisāṭī (« قَالَ الْبِسَاطِيُّ وَظَاهِرُ الْمُصَنِّفِ التَّخْيِيرُ ») et al-Ḥaṭṭāb écrit « الْبِسَاطِيُّ » (569/511–512) : nom corrigé en al-Bisāṭī (n° 937).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 226–227 (Shamela 21604, pages 225–226)."
     ],
     verification: "verifie"

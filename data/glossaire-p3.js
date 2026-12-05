@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.31
+/* Données — Glossaire, partie 3 — v1.32
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -57,6 +57,8 @@
           (glossaire-p3.js) déjà définis, laissés dans les fiches.   v1.31 : 14 termes de l’unité 114 (sal-01-05-05 à -08b) ; « بَدَل », « نَفْل »,
           « فَرْضُ الْكِفَايَةِ », « تَأْوِيلَانِ », « تَقْلِيد », « مِحْرَاب » déjà définis, laissés dans les fiches ; « وِتْر », « دَوَرَان »,
           « مُجْتَهِد », « مِصْر » (autre sens au glossaire) non repris.
+   v1.32 : 12 termes de l’unité 115 (sal-01-05-09 à -14) ; « قَطْع », « بِنَاء », « نَاسِي », « خِطَابُ الْوَضْعِ », « تَأْوِيل »,
+          « الإِعَادَةُ فِي الوَقْتِ » et « الْوَقْتُ الْمُخْتَارُ », déjà définis, restent dans les fiches seulement.
 */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
@@ -369,6 +371,19 @@ App.data.ajouterTermes([
   { ar: "عَارِف", translit: "ʿârif", def: "Connaisseur ; ici, celui qui sait trouver la qibla par les indices." },
   { ar: "مُقَلِّد", translit: "mouqallid", def: "Celui qui suit l'indication ou l'avis d'autrui." },
   { ar: "مُتَحَيِّر", translit: "moutaḥayyir", def: "Perplexe ; ici, le connaisseur qui ne peut plus se servir des indices de la qibla." },
-  { ar: "تَخَيُّر", translit: "takhayyour", def: "Choix : choisir soi-même une direction, faute de mieux." }
+  { ar: "تَخَيُّر", translit: "takhayyour", def: "Choix : choisir soi-même une direction, faute de mieux." },
+  /* Unité 115 — sal-01-05-09 à -14 */
+  { ar: "اِنْحِرَاف", translit: "inḥirâf", def: "Écart par rapport à la qibla ; grand s'il va jusqu'à l'est ou l'ouest (Mudawwana), petit en deçà." },
+  { ar: "بَصِير", translit: "baṣîr", def: "Voyant, par opposition à l'aveugle." },
+  { ar: "ذَاهِل", translit: "dhâhil", def: "Distrait : celui à qui une règle qu'il connaît échappe sur le moment." },
+  { ar: "جَاهِل", translit: "jâhil", def: "Ignorant ; ici, celui qui ne sait pas que la qibla est obligatoire, ou qui en ignore la direction." },
+  { ar: "الْمُعَوَّلُ عَلَيْهِ", translit: "al-mouʿawwalou ʿalayh", def: "L'avis sur lequel on s'appuie : formule d'al-Dardīr pour l'avis retenu." },
+  { ar: "حِجْر", translit: "ḥijr", def: "Le Ḥijr : espace attenant à la Kaʿba, compté comme partie d'elle (al-Dardīr)." },
+  { ar: "نَفْلٌ مُطْلَقٌ", translit: "nafloun moutlaq", def: "Surérogatoire libre, sans moment ni occasion propre." },
+  { ar: "رَوَاتِب", translit: "rawâtib", def: "Surérogatoires régulières attachées aux prières, comme les quatre rakʿas avant le ẓuhr (al-Dardīr)." },
+  { ar: "بَعْدَ الْوُقُوعِ وَالنُّزُولِ", translit: "baʿda l-wouqoûʿi wa n-nouzoûl", def: "Une fois l'acte accompli : il vaut après coup, sans être permis d'emblée." },
+  { ar: "هَوَاءُ الْكَعْبَةِ", translit: "hawâ'ou l-kaʿba", def: "L'espace d'air au droit de la Kaʿba ; pour l'école, c'est à la construction tout entière qu'on doit faire face (al-Qarāfī)." },
+  { ar: "شَاذَرْوَان", translit: "châdharwân", def: "Rebord au pied du mur de la Kaʿba ; Khalīl et ceux qui le suivent le comptent dans la Maison (al-Ḥaṭṭāb)." },
+  { ar: "ظَهْرُ الْكَعْبَةِ", translit: "ẓahrou l-kaʿba", def: "Le toit de la Kaʿba." }
 /* FIN-GLOSSAIRE */
 ]);
