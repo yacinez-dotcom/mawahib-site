@@ -1,4 +1,4 @@
-/* Bloc B0 — Socle — v1.4 — dépendances : aucune — événements émis : app:pret, vue:changee — événements écoutés : vue:activer, route:change (émis par B1), theme:appliquer (émis par B8), arabe:echelle (émis par B8) */
+/* Bloc B0 — Socle — v1.5 — dépendances : aucune — événements émis : app:pret, vue:changee — événements écoutés : vue:activer, route:change (émis par B1), theme:appliquer (émis par B8), arabe:echelle (émis par B8) */
 
 /*
  * Le socle fournit à tous les blocs :
@@ -15,6 +15,8 @@
  * v1.4 : les fichiers (données, puis blocs) sont téléchargés en parallèle et exécutés dans l'ordre du manifeste
  *        (script.async = false) ; les fichiers des blocs sont préchargés pendant le chargement des données ;
  *        les avertissements de données ne sont plus écrits un à un dans la console (résumé ; détail avec ?debug).
+ * v1.5 : le plan peut être continué dans des fichiers de suite (data/plan-p2.js…) par App.data.completerPlan(fragment) :
+ *        les nœuds déjà présents (même id) sont complétés, les nouveaux ajoutés à la suite (contrat v1.18).
  * Le contrat complet est décrit dans docs/contrat.md.
  */
 
@@ -26,7 +28,7 @@
     return;
   }
 
-  var VERSION = '1.4';
+  var VERSION = '1.5';
   var DEBUG = /[?&]debug\b/.test(window.location.search);
 
   /* Blocs connus, dans l'ordre d'initialisation. Un fichier absent est simplement signalé. */
@@ -387,6 +389,50 @@
     return true;
   }
 
+  /* v1.5 — Fusion d'un fragment de plan (fichiers de suite) dans le plan déjà défini.
+     Un nœud du fragment dont l'id existe déjà au même endroit est complété (ses enfants sont fusionnés à leur tour) ;
+     un nœud nouveau est ajouté à la fin de la liste de son parent. Une masʾala déjà présente, ou un id déjà employé
+     ailleurs dans le plan, est signalé et ignoré. Renvoie le nombre de nœuds ajoutés. */
+  var CLES_PLAN = ['kutub', 'abwab', 'fusul', 'masail'];
+
+  function fusionnerPlan(cible, fragment, existants) {
+    var ajoutes = 0;
+    function fusionner(listeCible, listeFrag, profondeur) {
+      var cle = CLES_PLAN[profondeur + 1];
+      listeFrag.forEach(function (n) {
+        if (!est.objet(n) || !est.chaine(n.id)) return;
+        var present = null;
+        for (var i = 0; i < listeCible.length; i++) {
+          if (est.objet(listeCible[i]) && listeCible[i].id === n.id) { present = listeCible[i]; break; }
+        }
+        if (present) {
+          if (!cle) { signaler('erreur', 'Suite du plan : masʾala « ' + n.id + ' » déjà présente dans le plan ; ignorée.'); return; }
+          if (est.tableau(n[cle])) {
+            if (!est.tableau(present[cle])) present[cle] = [];
+            fusionner(present[cle], n[cle], profondeur + 1);
+          }
+          return;
+        }
+        var doublon = null;
+        (function verifier(x) {
+          if (doublon || !est.objet(x)) return;
+          if (est.chaine(x.id) && existants.has(x.id)) { doublon = x.id; return; }
+          CLES_PLAN.forEach(function (c) { if (est.tableau(x[c])) x[c].forEach(verifier); });
+        })(n);
+        if (doublon) { signaler('erreur', 'Suite du plan : identifiant « ' + doublon + ' » déjà employé ailleurs dans le plan ; « ' + n.id + ' » ignoré.'); return; }
+        listeCible.push(n);
+        (function compter(x) {
+          if (!est.objet(x)) return;
+          ajoutes++;
+          if (est.chaine(x.id)) existants.add(x.id);
+          CLES_PLAN.forEach(function (c) { if (est.tableau(x[c])) x[c].forEach(compter); });
+        })(n);
+      });
+    }
+    fusionner(cible.kutub, fragment.kutub, 0);
+    return ajoutes;
+  }
+
   function idsDuPlan() {
     var ids = new Set();
     function parcourir(n) {
@@ -450,6 +496,17 @@
       if (registre.plan) { signaler('erreur', 'Le plan est défini deux fois ; seule la première définition est conservée.'); return; }
       if (!validerPlan(plan)) return;
       registre.plan = geler(cloner(plan));
+    },
+
+    /* v1.5 — Suite du plan (data/plan-p<n>.js), même format que definirPlan ; à placer après data/plan.js dans le manifeste. */
+    completerPlan: function (fragment) {
+      if (!ecritureAutorisee('completerPlan')) return;
+      if (!registre.plan) { signaler('erreur', 'Suite du plan ignorée : data/plan.js doit être chargé avant (App.data.definirPlan).'); return; }
+      if (!validerPlan(fragment)) return;
+      var plan = cloner(registre.plan);
+      var n = fusionnerPlan(plan, cloner(fragment), idsDuPlan());
+      registre.plan = geler(plan);
+      if (!n) signaler('avertissement', 'Suite du plan : aucun élément nouveau.');
     },
 
     ajouterFiches: function (liste) {
