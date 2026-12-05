@@ -1,0 +1,136 @@
+/* Données — Plan du cours, suite 2 — v1.0 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+   Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
+   les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
+   v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
+          80 lemmes du « ص » de Mawāhib (t. 1, p. 514–552, Shamela 569/513–551) et 26 segments absents du « ص », d'après
+          le Mukhtaṣar seul (11355/35–41), Ibn Ghāzī (14605/69–72) et al-Dardīr (t. 1, p. 231–255, Shamela 21604/230–254) ;
+          pages imprimées de Mawāhib en commentaire (unité 117). */
+App.data.completerPlan({
+  kutub: [
+    {
+      id: "sal",
+      titre: "Kitāb al-Ṣalāt",
+      abwab: [
+        {
+          id: "sal-01",
+          titre: "Le bāb des temps de la prière",
+          fusul: [
+            /* sal-01-06 — déjà présent dans data/plan.js (titre, masāʾil vides) : ses masāʾil sont ajoutées ici */
+            {
+              id: "sal-01-06",
+              titre: "Les obligations de la prière",
+              masail: [
+                { id: "sal-01-06-01", titre: "Premier pilier : le takbīr d'entrée en prière", titre_ar: "فَرَائِضُ الصَّلَاةِ تَكْبِيرَةُ الْإِحْرَامِ" }, /* p. 514 */
+                { id: "sal-01-06-02", titre: "Se tenir debout pour ce takbīr ; le retardataire : deux interprétations", titre_ar: "وَقِيَامٌ لَهَا إلَّا لِمَسْبُوقٍ فَتَأْوِيلَانِ" }, /* p. 514 ; « ص » sans « وَقِيَامٌ لَهَا » */
+                { id: "sal-01-06-03", titre: "Seule la formule « Allāhu akbar » est valable", titre_ar: "وَإِنَّمَا يُجْزِئُ اللَّهُ أَكْبَرُ" }, /* p. 514 */
+                { id: "sal-01-06-03b", titre: "Celui qui ne peut la prononcer en est dispensé", titre_ar: "فَإِنْ عَجَزَ سَقَطَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 233 */
+                { id: "sal-01-06-04", titre: "L'intention de la prière déterminée", titre_ar: "وَنِيَّةُ الصَّلَاةِ الْمُعَيَّنَةِ" }, /* p. 515 */
+                { id: "sal-01-06-05", titre: "Formuler l'intention est permis ; si la parole et l'intention diffèrent, l'intention compte", titre_ar: "وَلَفْظُهُ وَاسِعٌ وَإِنْ تَخَالَفَا فَالْعَقْدُ" }, /* p. 516 ; lemme du « ص » déplacé */
+                { id: "sal-01-06-05b", titre: "Rejeter l'intention annule la prière", titre_ar: "وَالرَّفْضُ مُبْطِلٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 234 */
+                { id: "sal-01-06-06", titre: "Comme qui salue, ou croit avoir salué, puis achève par une surérogatoire", titre_ar: "كَسَلَامٍ أَوْ ظَنِّهِ فَأَتَمَّ بِنَفْلٍ إنْ طَالَتْ أَوْ رَكَعَ وَإِلَّا فَلَا" }, /* p. 516 */
+                { id: "sal-01-06-07", titre: "Sans le croire, ou si l'intention s'est éclipsée : rien", titre_ar: "كَأَنْ لَمْ يَظُنَّهُ أَوْ عَزَبَتْ" }, /* p. 516 ; « ص » sans « أَوْ عَزَبَتْ » */
+                { id: "sal-01-06-08", titre: "Ne pas viser le nombre de rakʿas, ni « à temps » ou « en rattrapage »", titre_ar: "أَوْ لَمْ يَنْوِ الرَّكَعَاتِ أَوْ الْأَدَاءَ أَوْ ضِدَّهُ" }, /* p. 516 */
+                { id: "sal-01-06-08b", titre: "L'intention de suivre l'imam, pour celui qui le suit", titre_ar: "وَنِيَّةُ اقْتِدَاءِ الْمَأْمُومِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 235 */
+                { id: "sal-01-06-09", titre: "Entrer en prière avec l'intention de l'imam, sans la connaître", titre_ar: "وَجَازَ لَهُ دُخُولٌ عَلَى مَا أَحْرَمَ بِهِ الْإِمَامُ" }, /* p. 517 */
+                { id: "sal-01-06-10", titre: "L'intention qui précède le takbīr : nulle si l'écart est long", titre_ar: "وَبَطَلَتْ بِسَبْقِهَا إنْ كَثُرَ وَإِلَّا فَخِلَافٌ" }, /* p. 518 */
+                { id: "sal-01-06-11", titre: "La Fātiḥa, en remuant la langue", titre_ar: "وَفَاتِحَةٌ بِحَرَكَةِ لِسَانٍ" }, /* p. 518 */
+                { id: "sal-01-06-12", titre: "… pour l'imam et pour qui prie seul, même sans s'entendre", titre_ar: "عَلَى إمَامٍ وَفَذٍّ وَإِنْ لَمْ يُسْمِعْ نَفْسَهُ" }, /* p. 518 ; « ص » sans « وَإِنْ لَمْ يُسْمِعْ نَفْسَهُ » */
+                { id: "sal-01-06-13", titre: "Se tenir debout pour la Fātiḥa ; l'apprendre si possible", titre_ar: "وَقِيَامٌ لَهَا فَيَجِبُ تَعَلُّمُهَا إنْ أَمْكَنَ" }, /* p. 518 ; « ص » : « وَقِيَامٌ لَهَا » */
+                { id: "sal-01-06-14", titre: "Sinon, suivre un imam ; à défaut des deux, elle tombe", titre_ar: "وَإِلَّا ائْتَمَّ فَإِنْ لَمْ يُمْكِنَا فَالْمُخْتَارُ سُقُوطُهُمَا" }, /* p. 518 ; « ص » : « وَإِلَّا ائْتَمَّ » */
+                { id: "sal-01-06-14b", titre: "Recommandé : un temps d'arrêt entre takbīr et inclinaison", titre_ar: "وَنُدِبَ فَصْلٌ بَيْنَ تَكْبِيرِهِ وَرُكُوعِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 237–238 */
+                { id: "sal-01-06-14c", titre: "La Fātiḥa dans chaque rakʿa, ou dans la plupart ? (divergence)", titre_ar: "وَهَلْ تَجِبُ الْفَاتِحَةُ فِي كُلِّ رَكْعَةٍ أَوْ الْجُلِّ خِلَافٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 238 */
+                { id: "sal-01-06-15", titre: "Omettre un verset de la Fātiḥa : prosternation d'oubli", titre_ar: "وَإِنْ تَرَكَ آيَةً مِنْهَا سَجَدَ" }, /* p. 519 */
+                { id: "sal-01-06-16", titre: "L'inclinaison : les paumes près des genoux ; ce qui y est recommandé", titre_ar: "وَرُكُوعٌ تَقْرُبُ رَاحَتَاهُ فِيهِ مِنْ رُكْبَتَيْهِ وَنُدِبَ تَمْكِينُهُمَا مِنْهُمَا وَنَصْبُهُمَا" }, /* p. 519 ; « ص » : « تُقَرَّبُ » */
+                { id: "sal-01-06-16b", titre: "Se redresser de l'inclinaison", titre_ar: "وَرَفْعٌ مِنْهُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 239 */
+                { id: "sal-01-06-17", titre: "La prosternation sur le front", titre_ar: "وَسُجُودٌ عَلَى جَبْهَتِهِ" }, /* p. 520 */
+                { id: "sal-01-06-18", titre: "Sans le nez : refaire dans le temps", titre_ar: "وَأَعَادَ لِتَرْكِ أَنْفِهِ بِوَقْتٍ" }, /* p. 521 */
+                { id: "sal-01-06-19", titre: "Sunna : sur la pointe des pieds et les genoux, comme sur les mains", titre_ar: "وَسُنَّ عَلَى أَطْرَافِ قَدَمَيْهِ وَرُكْبَتَيْهِ كَيَدَيْهِ عَلَى الْأَصَحِّ" }, /* p. 521 */
+                { id: "sal-01-06-20", titre: "Se redresser de la prosternation", titre_ar: "وَرَفْعٌ مِنْهُ" }, /* p. 522 */
+                { id: "sal-01-06-20b", titre: "La position assise du salut final", titre_ar: "وَجُلُوسٌ لِسَلَامٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 240 */
+                { id: "sal-01-06-21", titre: "Le salut final, avec l'article « as- »", titre_ar: "وَسَلَامٌ عُرِّفَ بِأَلْ" }, /* p. 522 */
+                { id: "sal-01-06-22", titre: "Faut-il l'intention de sortir de la prière par le salut ? (divergence)", titre_ar: "وَفِي اشْتِرَاطِ نِيَّةِ الْخُرُوجِ بِهِ خِلَافٌ" }, /* p. 523 */
+                { id: "sal-01-06-22b", titre: "Pour le salut de réponse, « salāmun ʿalaykum » ou « wa ʿalayka s-salām » suffit", titre_ar: "وَأَجْزَأَ فِي تَسْلِيمِهِ الرَّدُّ سَلَامٌ عَلَيْكُمْ وَعَلَيْك السَّلَامُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 241 */
+                { id: "sal-01-06-22c", titre: "Le calme dans chaque position", titre_ar: "وَطُمَأْنِينَةٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 241 */
+                { id: "sal-01-06-22d", titre: "L'ordre des piliers", titre_ar: "وَتَرْتِيبُ أَدَاءٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 241 */
+                { id: "sal-01-06-23", titre: "Se redresser droit : pilier selon l'avis le plus sûr, nié par la majorité", titre_ar: "وَاعْتِدَالٌ عَلَى الْأَصَحِّ وَالْأَكْثَرُ عَلَى نَفْيِهِ" }, /* p. 524 */
+                { id: "sal-01-06-24", titre: "Sunna : une sourate après la Fātiḥa, dans les deux premières rakʿas", titre_ar: "وَسُنَنُهَا سُورَةٌ بَعْدَ الْفَاتِحَةِ فِي الْأُولَى وَالثَّانِيَةِ" }, /* p. 524 ; « ص » sans « فِي الْأُولَى وَالثَّانِيَةِ » */
+                { id: "sal-01-06-24b", titre: "Se tenir debout pour la sourate", titre_ar: "وَقِيَامٌ لَهَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 242 */
+                { id: "sal-01-06-25", titre: "La récitation à voix haute : au moins s'entendre soi-même et son voisin", titre_ar: "وَجَهْرٌ أَقَلُّهُ أَنْ يُسْمِعَ نَفْسَهُ وَمَنْ يَلِيهِ" }, /* p. 525 */
+                { id: "sal-01-06-25b", titre: "La récitation à voix basse là où elle est prescrite", titre_ar: "وَسِرٌّ بِمَحَلِّهِمَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 243 */
+                { id: "sal-01-06-26", titre: "Chaque takbīr, sauf celui d'entrée", titre_ar: "وَكُلُّ تَكْبِيرَةٍ إلَّا الْإِحْرَامَ" }, /* p. 525 ; « ص » sans « إلَّا الْإِحْرَامَ » */
+                { id: "sal-01-06-27", titre: "« Samiʿa llāhu li-man ḥamidah », pour l'imam et qui prie seul", titre_ar: "وَسَمِعَ اللَّهُ لِمَنْ حَمِدَهُ لِإِمَامٍ وَفَذٍّ" }, /* p. 525 ; « ص » sans « لِإِمَامٍ وَفَذٍّ » */
+                { id: "sal-01-06-27b", titre: "Chaque tashahhud", titre_ar: "وَكُلُّ تَشَهُّدٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 243 */
+                { id: "sal-01-06-27c", titre: "La première position assise, et le surplus des autres", titre_ar: "وَالْجُلُوسُ الْأَوَّلُ وَالزَّائِدُ عَلَى قَدْرِ السَّلَامِ مِنْ الثَّانِي وَعَلَى الطُّمَأْنِينَةِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 243–244 */
+                { id: "sal-01-06-28", titre: "Le salut de réponse à l'imam, puis à gauche", titre_ar: "وَرَدُّ مُقْتَدٍ عَلَى إمَامِهِ ثُمَّ يَسَارِهِ وَبِهِ أَحَدٌ" }, /* p. 526 */
+                { id: "sal-01-06-29", titre: "Dire à voix haute le salut de sortie seulement", titre_ar: "وَجَهْرٌ بِتَسْلِيمَةِ التَّحْلِيلِ فَقَطْ" }, /* p. 532 */
+                { id: "sal-01-06-30", titre: "Saluer d'abord à gauche puis parler : la prière n'est pas nulle", titre_ar: "وَإِنْ سَلَّمَ عَلَى الْيَسَارِ ثُمَّ تَكَلَّمَ لَمْ تَبْطُلْ" }, /* p. 532 */
+                { id: "sal-01-06-31", titre: "La sutra, pour l'imam et qui prie seul", titre_ar: "وَسُتْرَةٌ لِإِمَامٍ وَفَذٍّ" }, /* p. 532 */
+                { id: "sal-01-06-32", titre: "… s'ils craignent un passage", titre_ar: "إنْ خَشِيَا مُرُورًا" }, /* p. 532 */
+                { id: "sal-01-06-33", titre: "Ce qui sert de sutra : chose pure, fixe, de l'épaisseur d'une lance", titre_ar: "بِطَاهِرٍ ثَابِتٍ غَيْرِ مُشْغِلٍ فِي غِلَظِ رُمْحٍ وَطُولِ ذِرَاعٍ" }, /* p. 532 */
+                { id: "sal-01-06-34", titre: "Ce qui ne sert pas de sutra", titre_ar: "لَا دَابَّةٍ وَحَجَرٍ وَاحِدٍ وَخَطٍّ وَأَجْنَبِيَّةٍ وَفِي الْمَحْرَمِ قَوْلَانِ" }, /* p. 533 ; « ص » : « لَا دَابَّةٌ » */
+                { id: "sal-01-06-35", titre: "Le péché de qui passe devant, et de qui prie en travers du passage", titre_ar: "وَأَثِمَ مَارٌّ لَهُ مَنْدُوحَةٌ وَمُصَلٍّ تَعَرَّضَ" }, /* p. 534 ; « ص » sans « وَمُصَلٍّ تَعَرَّضَ » */
+                { id: "sal-01-06-36", titre: "Le silence de qui suit l'imam, même si l'imam se tait", titre_ar: "وَإِنْصَاتُ مُقْتَدٍ وَلَوْ سَكَتَ إمَامُهُ" }, /* p. 536 */
+                { id: "sal-01-06-37", titre: "Recommandé : lever les mains au takbīr d'entrée", titre_ar: "وَنُدِبَتْ إنْ أَسَرَّ كَرَفْعِ يَدَيْهِ مَعَ إحْرَامِهِ حِينَ شُرُوعِهِ" }, /* p. 536 ; « ص » sans « وَنُدِبَتْ إنْ أَسَرَّ » */
+                { id: "sal-01-06-38", titre: "Allonger la récitation au ṣubḥ, un peu moins au ẓuhr", titre_ar: "وَتَطْوِيلُ قِرَاءَةٍ بِصُبْحٍ وَالظُّهْرُ تَلِيهَا" }, /* p. 537 ; « ص » : « وَتَطْوِيلُ قِرَاءَةِ صُبْحٍ » */
+                { id: "sal-01-06-38b", titre: "L'abréger au maghrib et au ʿaṣr, moyenne au ʿishāʾ", titre_ar: "وَتَقْصِيرُهَا بِمَغْرِبٍ وَعَصْرٍ كَتَوَسُّطٍ بِعِشَاءٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 247 */
+                { id: "sal-01-06-39", titre: "La deuxième rakʿa plus courte que la première", titre_ar: "وَثَانِيَةٍ عَنْ أُولَى" }, /* p. 537 */
+                { id: "sal-01-06-40", titre: "La première position assise plus courte", titre_ar: "وَجُلُوسٍ أَوَّلٍ" }, /* p. 538 ; « ص » : « وَجُلُوسٌ أَوَّلٌ » */
+                { id: "sal-01-06-41", titre: "« Rabbanā wa laka l-ḥamd » pour qui suit et qui prie seul", titre_ar: "وَقَوْلُ مُقْتَدٍ وَفَذٍّ رَبَّنَا وَلَك الْحَمْدُ" }, /* p. 538 */
+                { id: "sal-01-06-42", titre: "Les glorifications dans l'inclinaison et la prosternation", titre_ar: "وَتَسْبِيحٌ بِرُكُوعٍ وَسُجُودٍ" }, /* p. 538 */
+                { id: "sal-01-06-43", titre: "Le « āmīn » de qui prie seul", titre_ar: "وَتَأْمِينُ فَذٍّ مُطْلَقًا" }, /* p. 538 */
+                { id: "sal-01-06-43b", titre: "Le « āmīn » de l'imam et de qui le suit ; le dire à voix basse", titre_ar: "وَإِمَامٍ بِسِرٍّ وَمَأْمُومٍ بِسِرٍّ أَوْ جَهْرٍ إنْ سَمِعَهُ عَلَى الْأَظْهَرِ وَإِسْرَارُهُمْ بِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 248 */
+                { id: "sal-01-06-44", titre: "Le qunūt, à voix basse, au ṣubḥ seulement, avant l'inclinaison", titre_ar: "وَقُنُوتٌ سِرًّا بِصُبْحٍ فَقَطْ وَقَبْلَ الرُّكُوعِ" }, /* p. 538–539 */
+                { id: "sal-01-06-44b", titre: "Ses mots : « Allāhumma innā nastaʿīnuka… »", titre_ar: "وَلَفْظُهُ وَهُوَ اللَّهُمَّ إنَّا نَسْتَعِينُك إلَى آخِرِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 248 */
+                { id: "sal-01-06-45", titre: "Le takbīr en commençant chaque mouvement, sauf en se levant après deux rakʿas", titre_ar: "وَتَكْبِيرُهُ فِي الشُّرُوعِ إلَّا فِي قِيَامِهِ مِنْ اثْنَتَيْنِ فَلِاسْتِقْلَالِهِ" }, /* p. 540 */
+                { id: "sal-01-06-45b", titre: "Comment s'asseoir : pied gauche à plat, pied droit dressé", titre_ar: "وَالْجُلُوسُ كُلُّهُ بِإِفْضَاءِ الْيُسْرَى لِلْأَرْضِ وَالْيُمْنَى عَلَيْهَا وَإِبْهَامِهَا لِلْأَرْضِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 249 */
+                { id: "sal-01-06-45c", titre: "Les mains sur les genoux à l'inclinaison, près des oreilles à la prosternation", titre_ar: "وَوَضْعُ يَدَيْهِ عَلَى رُكْبَتَيْهِ بِرُكُوعِهِ وَوَضْعُهُمَا حَذْوَ أُذُنَيْهِ أَوْ قُرْبَهُمَا بِسُجُودٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 249 */
+                { id: "sal-01-06-45d", titre: "L'homme écarte ventre et cuisses, coudes et genoux", titre_ar: "وَمُجَافَاةُ رَجُلٍ فِيهِ بَطْنَهُ فَخِذَيْهِ وَمِرْفَقَيْهِ رُكْبَتَيْهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 249 */
+                { id: "sal-01-06-46", titre: "Le manteau (ridāʾ)", titre_ar: "وَالرِّدَاءُ" }, /* p. 540 */
+                { id: "sal-01-06-47", titre: "Laisser pendre les bras ; croiser les mains : interprétations", titre_ar: "وَسَدْلُ يَدَيْهِ وَهَلْ يَجُوزُ الْقَبْضُ فِي النَّفْلِ أَوْ إنْ طَوَّلَ وَهَلْ كَرَاهَتُهُ فِي الْفَرْضِ لِلِاعْتِمَادِ أَوْ خِيفَةَ اعْتِقَادِ وُجُوبِهِ أَوْ إظْهَارِ خُشُوعٍ تَأْوِيلَاتٌ" }, /* p. 541 ; « ص » : « وَسَدَلَ » */
+                { id: "sal-01-06-48", titre: "Poser les mains avant les genoux en se prosternant", titre_ar: "وَتَقْدِيمُ يَدَيْهِ فِي سُجُودِهِ" }, /* p. 541 */
+                { id: "sal-01-06-49", titre: "Les lever après les genoux en se relevant", titre_ar: "وَتَأْخِيرُهُمَا عِنْدَ الْقِيَامِ" }, /* p. 541 */
+                { id: "sal-01-06-50", titre: "Fermer la main droite au tashahhud, index et pouce tendus", titre_ar: "وَعَقْدُ يُمْنَاهُ فِي تَشَهُّدَيْهِ الثَّلَاثَ مَادًّا السَّبَّابَةَ وَالْإِبْهَامَ" }, /* p. 541 ; « ص » : « وَعَقْدُهُ » */
+                { id: "sal-01-06-51", titre: "Remuer l'index sans cesse", titre_ar: "وَتَحْرِيكُهَا دَائِمًا" }, /* p. 542 */
+                { id: "sal-01-06-52", titre: "Tourner à droite pour le salut", titre_ar: "وَتَيَامُنٌ بِالسَّلَامِ" }, /* p. 542 */
+                { id: "sal-01-06-53", titre: "L'invocation au second tashahhud", titre_ar: "وَدُعَاءٌ بِتَشَهُّدٍ ثَانٍ" }, /* p. 543 */
+                { id: "sal-01-06-54", titre: "Les mots du tashahhud et la prière sur le Prophète : sunna ou mérite ? (divergence)", titre_ar: "وَهَلْ لَفْظُ التَّشَهُّدِ وَالصَّلَاةِ عَلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ سُنَّةٌ أَوْ فَضِيلَةٌ خِلَافٌ" }, /* p. 543 */
+                { id: "sal-01-06-54b", titre: "Pas de basmala dans le tashahhud", titre_ar: "وَلَا بَسْمَلَةَ فِيهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 251 */
+                { id: "sal-01-06-55", titre: "La basmala et la formule de refuge, permises dans la surérogatoire", titre_ar: "وَجَازَتْ كَتَعَوُّذٍ بِنَفْلٍ" }, /* p. 544 */
+                { id: "sal-01-06-56", titre: "… réprouvées dans l'obligatoire", titre_ar: "وَكُرِهَا بِفَرْضٍ" }, /* p. 544 */
+                { id: "sal-01-06-57", titre: "Réprouvé : l'invocation avant la récitation", titre_ar: "كَدُعَاءٍ قَبْلَ قِرَاءَةٍ" }, /* p. 544 */
+                { id: "sal-01-06-58", titre: "… après la Fātiḥa", titre_ar: "وَبَعْدَ فَاتِحَةٍ" }, /* p. 544 */
+                { id: "sal-01-06-59", titre: "… pendant la Fātiḥa ou la sourate", titre_ar: "وَأَثْنَاءَهَا وَأَثْنَاءَ سُورَةٍ" }, /* p. 544 */
+                { id: "sal-01-06-59b", titre: "… dans l'inclinaison, et avant le tashahhud", titre_ar: "وَرُكُوعٍ وَقَبْلَ تَشَهُّدٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 252 */
+                { id: "sal-01-06-60", titre: "… après le salut de l'imam", titre_ar: "وَبَعْدَ سَلَامِ إمَامٍ" }, /* p. 545 ; « ص » : « صَلَاةِ » */
+                { id: "sal-01-06-61", titre: "… dans le premier tashahhud", titre_ar: "وَتَشَهُّدٍ أَوَّلٍ" }, /* p. 545 */
+                { id: "sal-01-06-62", titre: "Mais non entre les deux prosternations", titre_ar: "لَا بَيْنَ سَجْدَتَيْهِ" }, /* p. 545 */
+                { id: "sal-01-06-62b", titre: "Invoquer ce qu'on veut, même pour ce monde, et nommer qui on veut", titre_ar: "وَدَعَا بِمَا أَحَبَّ وَإِنْ لِدُنْيَا وَسَمَّى مَنْ أَحَبَّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 252 */
+                { id: "sal-01-06-63", titre: "« Ô untel, qu'Allah te fasse ceci » ne rend pas la prière nulle", titre_ar: "وَلَوْ قَالَ يَا فُلَانُ فَعَلَ اللَّهُ بِك كَذَا لَمْ تَبْطُلْ" }, /* p. 545 */
+                { id: "sal-01-06-64", titre: "Réprouvé : se prosterner sur un tissu, non sur une natte", titre_ar: "وَكُرِهَ سُجُودٌ عَلَى ثَوْبٍ لَا حَصِيرٍ وَتَرْكُهُ أَحْسَنُ" }, /* p. 545 */
+                { id: "sal-01-06-64b", titre: "Celui qui prie par gestes lève vers lui de quoi se prosterner", titre_ar: "وَرَفْعُ مُومٍ مَا يَسْجُدُ عَلَيْهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 252 */
+                { id: "sal-01-06-65", titre: "Se prosterner sur un pli du turban ou un bout de manche", titre_ar: "وَسُجُودٌ عَلَى كَوْرِ عِمَامَتِهِ أَوْ طَرَفِ كُمٍّ" }, /* p. 547 ; « ص » : « عِمَامَةٍ » */
+                { id: "sal-01-06-65b", titre: "Déplacer des cailloux de l'ombre vers sa place, à la mosquée", titre_ar: "وَنَقْلُ حَصْبَاءَ مِنْ ظِلٍّ لَهُ بِمَسْجِدٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 253 */
+                { id: "sal-01-06-66", titre: "Réciter le Coran dans l'inclinaison ou la prosternation", titre_ar: "وَقِرَاءَةٌ بِرُكُوعٍ أَوْ سُجُودٍ" }, /* p. 547–548 */
+                { id: "sal-01-06-67", titre: "Une invocation exclusive", titre_ar: "وَدُعَاءٌ خَاصٌّ" }, /* p. 548 */
+                { id: "sal-01-06-68", titre: "… ou en langue étrangère, pour qui sait l'arabe", titre_ar: "أَوْ بِعَجَمِيَّةٍ لِقَادِرٍ" }, /* p. 548 */
+                { id: "sal-01-06-69", titre: "Se retourner sans besoin", titre_ar: "وَالْتِفَاتٌ بِلَا حَاجَةٍ" }, /* p. 548 ; « ص » sans « بِلَا حَاجَةٍ » */
+                { id: "sal-01-06-70", titre: "Croiser les doigts, les faire craquer", titre_ar: "وَتَشْبِيكُ أَصَابِعَ وَفَرْقَعَتُهَا" }, /* p. 550 */
+                { id: "sal-01-06-71", titre: "S'accroupir (iqʿāʾ)", titre_ar: "وَإِقْعَاءٌ" }, /* p. 550 */
+                { id: "sal-01-06-72", titre: "Les mains sur les hanches", titre_ar: "وَتَخَصُّرٌ" }, /* p. 550 */
+                { id: "sal-01-06-73", titre: "Fermer les yeux", titre_ar: "وَتَغْمِيضُ بَصَرِهِ" }, /* p. 550 */
+                { id: "sal-01-06-74", titre: "Lever un pied, poser un pied sur l'autre", titre_ar: "وَرَفْعُهُ رِجْلًا وَوَضْعُ قَدَمٍ عَلَى أُخْرَى" }, /* p. 550 */
+                { id: "sal-01-06-75", titre: "Joindre les deux pieds", titre_ar: "وَإِقْرَانُهُمَا" }, /* p. 551 */
+                { id: "sal-01-06-76", titre: "Penser aux choses de ce monde", titre_ar: "وَتَفَكُّرٌ بِدُنْيَوِيٍّ" }, /* p. 551 */
+                { id: "sal-01-06-77", titre: "Porter quelque chose dans la manche ou la bouche", titre_ar: "وَحَمْلُ شَيْءٍ بِكُمٍّ أَوْ فَمٍ" }, /* p. 551 */
+                { id: "sal-01-06-78", titre: "Décorer le mur de la qibla", titre_ar: "وَتَزْوِيقُ قِبْلَةٍ" }, /* p. 551 */
+                { id: "sal-01-06-79", titre: "Placer exprès un Coran devant soi pour prier vers lui", titre_ar: "وَتَعَمُّدُ مُصْحَفٍ فِيهِ لِيُصَلِّيَ لَهُ" }, /* p. 552 */
+                { id: "sal-01-06-80", titre: "Jouer avec sa barbe ou autre chose", titre_ar: "وَعَبَثٌ بِلِحْيَةٍ أَوْ غَيْرِهَا" }, /* p. 552 */
+                { id: "sal-01-06-80b", titre: "Comme bâtir une mosquée non orientée ; y prier : deux avis", titre_ar: "كَبِنَاءِ مَسْجِدٍ غَيْرِ مُرَبَّعٍ وَفِي كُرْهِ الصَّلَاةِ بِهِ قَوْلَانِ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 255 */
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+});
