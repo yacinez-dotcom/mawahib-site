@@ -1,4 +1,4 @@
-/* Bloc B2 — Plan — v1.0 — dépendances : B0 Socle v1.0, B1 Routeur v1.0 (adresses #/lecon/<id>) — événements émis : aucun — événements écoutés : route:change */
+/* Bloc B2 — Plan — v1.1 — dépendances : B0 Socle v1.0, B1 Routeur v1.0 (adresses #/lecon/<id>) — événements émis : aucun — événements écoutés : route:change */
 
 /*
  * Affiche, dans la colonne latérale, l'arborescence lue dans App.data.plan() :
@@ -6,6 +6,9 @@
  * - Une masʾala n'est cliquable que si sa fiche existe dans le registre ; sinon elle est marquée « à venir ».
  * - Une fiche dont la vérification est « a_revoir » porte la mention « à revoir ».
  * - La leçon affichée (route « lecon ») est mise en évidence et ses niveaux parents sont dépliés.
+ * - v1.1 (2026-12-06, demande de l'utilisateur) : tous les nœuds sont repliés au départ (les kutub compris) ;
+ *   un kitāb qui n'a qu'un seul bāb affiche ses fuṣūl directement, sans le niveau intermédiaire du bāb
+ *   (un kitāb à plusieurs abwāb les garde, pour ne pas mélanger leurs fuṣūl).
  * Le plan n'est jamais complété à partir des fiches : seul data/plan.js fait foi.
  */
 
@@ -116,10 +119,15 @@
     ]);
   }
 
-  function elementBab(b) {
+  function listeFusul(b) {
     var ul = el('ul', { class: 'b2-liste' });
     liste(b.fusul).forEach(function (f) { if (f && texte(f.id)) ul.appendChild(elementFasl(f)); });
     if (!ul.children.length) ul.appendChild(el('li', { class: 'b2-vide', text: 'Fuṣūl non encore relevés.' }));
+    return ul;
+  }
+
+  function elementBab(b) {
+    var ul = listeFusul(b);
     return el('li', { class: 'b2-bab' }, [
       el('details', { class: 'b2-noeud b2-noeud--bab', 'data-id': b.id }, [
         el('summary', { class: 'b2-resume' }, [titres(b, 'b2-titres--bab')]),
@@ -129,11 +137,18 @@
   }
 
   function elementKitab(k) {
-    var ul = el('ul', { class: 'b2-liste' });
-    liste(k.abwab).forEach(function (b) { if (b && texte(b.id)) ul.appendChild(elementBab(b)); });
-    if (!ul.children.length) ul.appendChild(el('li', { class: 'b2-vide', text: 'Abwāb non encore relevés.' }));
+    var abwab = liste(k.abwab).filter(function (b) { return b && texte(b.id); });
+    var ul;
+    if (abwab.length === 1) {
+      /* Un seul bāb : ses fuṣūl sont rattachés directement au kitāb */
+      ul = listeFusul(abwab[0]);
+    } else {
+      ul = el('ul', { class: 'b2-liste' });
+      abwab.forEach(function (b) { ul.appendChild(elementBab(b)); });
+      if (!ul.children.length) ul.appendChild(el('li', { class: 'b2-vide', text: 'Abwāb non encore relevés.' }));
+    }
     return el('li', { class: 'b2-kitab' }, [
-      el('details', { class: 'b2-noeud b2-noeud--kitab', 'data-id': k.id, open: true }, [
+      el('details', { class: 'b2-noeud b2-noeud--kitab', 'data-id': k.id }, [
         el('summary', { class: 'b2-resume' }, [titres(k, 'b2-titres--kitab')]),
         ul
       ])
