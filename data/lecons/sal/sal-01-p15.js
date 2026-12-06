@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 15 — v15.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 15 — v15.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ »), à partir de sal-01-06-14c (unité 120) — t. 1, p. 519 et suivantes.
@@ -11,6 +11,10 @@
            (Mawāhib, t. 1, p. 521–524 ; al-Dardīr / al-Dasūqī, t. 1, p. 240–241) (2026-12-05) ; 20b et 22b d'après al-Dardīr
            (segments absents du « ص ») ; témoins : al-Kharashī (91/271–273), al-Mawwāq (21611/430–433), az-Zurqānī et
            al-Bunānī (14297/351–357, audit), le Mukhtaṣar seul (11355/35), Ibn Ghāzī (14605/69) ; anomalies n° 980 à 982.
+   v15.2 : unité 122 — sal-01-06-22c, -22d, -23, -24, -24b, -25, -25b (Mawāhib, t. 1, p. 524–525 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 241–243) (2026-12-06) ; 22c, 22d, 24b et 25b d'après al-Dardīr (segments absents du « ص ») ; témoins :
+           al-Kharashī et al-ʿAdawī (91/273–274), al-Mawwāq (21611/433–436), az-Zurqānī et al-Bunānī (14297/357, 360),
+           le Mukhtaṣar seul (11355/36–37), Ibn Ghāzī (14605/69) ; anomalies n° 983 à 991.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -616,4 +620,389 @@ App.data.ajouterFiches([
     verification: "verifie"
   }
   /* FIN-UNITE-121 */
+  ,
+  {
+    id: "sal-01-06-22c",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 22,
+    titre: "Le calme dans chaque position",
+    titre_ar: "وَطُمَأْنِينَةٌ",
+    objectif: "Savoir rester un instant immobile dans chaque pilier de la prière, et connaître la divergence sur le statut de ce calme.",
+    matn: "وَطُمَأْنِينَةٌ",
+    regle_pratique: "Dans chaque pilier (inclinaison, prosternation, redressements, positions assises), on laisse un instant ses membres se poser et rester immobiles : Khalīl et al-Dardīr comptent ce calme parmi les obligations, même si l'avis le plus répandu de l'école, selon al-Dasūqī, n'en fait qu'une sunna.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "Selon l'avis le plus répandu rapporté par al-Dasūqī, d'après Zarrūq : « مَنْ تَرَكَ الطُّمَأْنِينَةَ أَعَادَ فِي الْوَقْتِ عَلَى الْمَشْهُورِ » ; les textes lus ne précisent pas l'effet de l'omission selon l'avis qui en fait une obligation."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī et al-Mawwāq.\n\nAl-Dardīr compte la طُمَأْنِينَة (touma'nîna) comme la treizième obligation, « فِي جَمِيعِ الْأَرْكَانِ وَهِيَ اسْتِقْرَارُ الْأَعْضَاءِ زَمَنًا مَا » : les membres se posent et restent immobiles un court instant. Al-Kharashī précise que ce calme s'ajoute à ce qui fait le pilier lui-même : « زِيَادَةً عَلَى مَا يَحْصُلُ بِهِ الْوَاجِبُ مِنْ اعْتِدَالٍ وَانْحِنَاءٍ ».\n\nCe calme n'est pas le redressement (fiche 23). Al-Dasūqī : les deux se trouvent ensemble quand on se tient droit, debout ou assis, assez longtemps pour que les membres se posent ; le redressement seul, quand on se tient droit sans rester ; le calme seul, dans l'inclinaison et la prosternation.\n\nSon statut est discuté. Al-Dasūqī : « الْقَوْلُ بِفَرْضِيَّتِهَا صَحَّحَهُ ابْنُ الْحَاجِبِ وَالْمَشْهُورُ مِنْ الْمَذْهَبِ أَنَّهَا سُنَّةٌ » ; d'où Zarrūq : celui qui l'omet refait la prière dans son temps. Un troisième avis en fait une simple vertu : « وَقِيلَ إنَّهَا فَضِيلَةٌ ».\n\nAl-Mawwāq rapporte les autorités anciennes. Abū ʿUmar, dans son al-Kāfī, tient le redressement pour obligatoire sans désaccord : « وَإِنَّمَا اخْتَلَفُوا فِي الطُّمَأْنِينَةِ بَعْدَ الِاعْتِدَالِ ». ʿIyāḍ : « فَرَائِضُ الصَّلَاةِ الطُّمَأْنِينَةُ فِي أَرْكَانِهَا ». Ibn ʿArafa cite al-Jallāb, « إنَّ الطُّمَأْنِينَةَ فَرْضٌ », et Ibn Rushd, d'après l'audition de ʿĪsā, qui en fait une sunna : « سُنَّةٌ وَصَوَّبَهُ ». Pour le minimum, al-Lakhmī : « أَقَلُّ مَا يُجْزِئُهُ مِنْ الطُّمَأْنِينَةِ مَا يَقَعُ عَلَيْهِ اسْمُ طُمَأْنِينَةٍ ».",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib (par al-Dasūqī et al-Kharashī)", avis: "Le calme est obligatoire dans tous les piliers ; il juge cet avis correct (« صَحَّحَهُ »).", statut: "non_precise" },
+      { auteur: "Avis le plus répandu de l'école (par al-Dasūqī ; Zarrūq, par al-Bunānī)", avis: "Le calme est une sunna ; qui l'omet refait la prière dans son temps.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (par al-Dasūqī et al-ʿAdawī)", avis: "Le calme est une simple vertu.", statut: "qawl" },
+      { auteur: "ʿIyāḍ (par al-Mawwāq)", avis: "Le calme dans les piliers fait partie des obligations de la prière.", statut: "non_precise" },
+      { auteur: "Al-Jallāb (par Ibn ʿArafa, dans al-Mawwāq)", avis: "Le calme est obligatoire.", statut: "non_precise" },
+      { auteur: "Ibn Rushd, d'après l'audition de ʿĪsā (par Ibn ʿArafa, dans al-Mawwāq)", avis: "Le calme est une sunna ; il juge cet avis juste.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Le minimum suffisant est ce qui mérite le nom de calme ; celui qui prie seul peut l'allonger à son gré.", statut: "non_precise" }
+    ],
+    muatamad: "Non tranché : al-Dardīr compte le calme parmi les obligations (« الثَّالِثَةَ عَشَرَ »), mais al-Dasūqī rapporte que l'avis le plus répandu de l'école en fait une sunna (« وَالْمَشْهُورُ مِنْ الْمَذْهَبِ أَنَّهَا سُنَّةٌ »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, sous la fiche 20, cite Ibn ʿArafa d'après al-Bājī : la position assise entre les deux prosternations est-elle obligatoire ou sunna ? Et si elle est obligatoire, « وَعَلَى الْفَرْضِ فِي فَرْضِ الطُّمَأْنِينَةِ خِلَافٌ »."
+    ],
+    divergences: [
+      "Point à comparer — le statut du calme. Al-Dardīr : treizième obligation, « فِي جَمِيعِ الْأَرْكَانِ » ; al-Kharashī : « عَلَى الْأَصَحِّ عِنْدَ ابْنِ الْحَاجِبِ ». Al-Dasūqī : « وَالْمَشْهُورُ مِنْ الْمَذْهَبِ أَنَّهَا سُنَّةٌ ». Al-ʿAdawī, sur al-Kharashī : « مُقَابِلُهُ قَوْلَانِ قِيلَ سُنَّةٌ وَقِيلَ فَضِيلَةٌ ».",
+      "Complément — calme et redressement. Al-Mawwāq signale que le commentateur d'at-Tahdhīb dit « يُعَبَّرُ عَنْ الطُّمَأْنِينَةِ بِالِاعْتِدَالِ وَعَنْ الِاعْتِدَالِ بِالطُّمَأْنِينَةِ » ; al-Māzarī : « الِاعْتِدَالُ هَاهُنَا الطُّمَأْنِينَةُ ». Al-Kharashī les distingue : « فَبَيْنَهُمَا عُمُومٌ وَخُصُوصٌ مِنْ وَجْهٍ » ; al-Dasūqī de même.",
+      "Point à comparer — la lettre du matn. Al-Dardīr, al-Kharashī et al-Mawwāq : « وَطُمَأْنِينَةٌ » ; Ibn Ghāzī : « وطُمَأْنِينَتُهُ », rattaché à ce qui précède, comme le Mukhtaṣar seul (n° 983)."
+    ],
+    exemple: "Pressé, Karim enchaîne les mouvements : à peine incliné, il se relève ; à peine prosterné, il se redresse. Il doit, dans chaque position, laisser ses membres se poser un instant avant de passer à la suivante.",
+    erreurs_frequentes: [
+      "Croire que le calme est une longue pause : un court instant suffit (« زَمَنًا مَا »).",
+      "Confondre le calme et le redressement : on peut se tenir droit sans rester immobile.",
+      "Croire que l'école est unanime sur son statut : obligation chez al-Dardīr, sunna selon l'avis le plus répandu rapporté par al-Dasūqī."
+    ],
+    termes: [
+      { ar: "طُمَأْنِينَة", translit: "touma'nîna", def: "Le calme : laisser un instant les membres se poser et rester immobiles, dans chaque pilier de la prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Karim se relève de l'inclinaison dès qu'il l'a atteinte, sans s'arrêter. Que lui manque-t-il, selon al-Dardīr ?", choix: ["Le calme dans l'inclinaison", "La récitation d'une sourate", "Le salut final", "L'intention de sortir de la prière"], bonne: 0, explication: "Al-Dardīr : « فِي جَمِيعِ الْأَرْكَانِ » : le calme est dû dans chaque pilier." },
+      { q: "Comment al-Dardīr définit-il le calme ?", choix: ["Une pause d'au moins trois respirations", "Le fait de fermer les yeux", "La stabilité des membres pendant un court instant", "Le silence de l'imam"], bonne: 2, explication: "« وَهِيَ اسْتِقْرَارُ الْأَعْضَاءِ زَمَنًا مَا »." },
+      { q: "Selon al-Dasūqī, quel est l'avis le plus répandu de l'école sur le calme ?", choix: ["Il est obligatoire", "Il est réprouvé", "Il n'est qu'une simple vertu", "Il est sunna"], bonne: 3, explication: "« وَالْمَشْهُورُ مِنْ الْمَذْهَبِ أَنَّهَا سُنَّةٌ »." },
+      { q: "Selon Zarrūq, rapporté par al-Dasūqī, que fait celui qui omet le calme ?", choix: ["Rien", "Il refait la prière dans son temps", "Il la refait toujours, même après le temps", "Il se prosterne après le salut"], bonne: 1, explication: "« مَنْ تَرَكَ الطُّمَأْنِينَةَ أَعَادَ فِي الْوَقْتِ عَلَى الْمَشْهُورِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "524 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/240–241), al-Kharashī et al-ʿAdawī (91/273) et al-Mawwāq (21611/433–434) ; matn d'après al-Dardīr ; « وطمأنينته » dans le Mukhtaṣar seul (11355/36) et Ibn Ghāzī (14605/69) (n° 983).",
+      "Qualification : « fard » / « rukn » d'après al-Dardīr (treizième obligation) ; l'avis le plus répandu rapporté par al-Dasūqī en fait une sunna : voir le muʿtamad, non tranché.",
+      "Statuts : « mashhur » pour la sunna, d'après al-Dasūqī (« وَالْمَشْهُورُ مِنْ الْمَذْهَبِ ») ; « qawl » pour la vertu (« وَقِيلَ ») ; l'avis d'Ibn al-Ḥājib, qu'il dit correct (« صَحَّحَهُ », « عَلَى الْأَصَحِّ عِنْدَ ابْنِ الْحَاجِبِ »), est noté « non_precise ».",
+      "Abū ʿUmar : nommé ainsi par al-Mawwāq, avec son al-Kāfī (« وَقَالَ فِي كَافِيهِ ») ; la fiche ne l'identifie pas davantage.",
+      "Ibn ʿArafa, par al-Mawwāq : « فَقَالَ اللَّخْمِيِّ: الْأَحْسَنُ مَا فِي الْمُدَوَّنَةِ. وَالْجَلَّابُ: إنَّ الطُّمَأْنِينَةَ فَرْضٌ » ; la ponctuation de l'édition rattache l'obligation à al-Jallāb seul, ce que suit la fiche.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 241–242 (Shamela 21604, pages 240–241)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-22d",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 22,
+    titre: "L'ordre des piliers",
+    titre_ar: "وَتَرْتِيبُ أَدَاءٍ",
+    objectif: "Savoir que les obligations de la prière s'accomplissent dans leur ordre, et ce qu'il advient quand on inverse une sunna.",
+    matn: "وَتَرْتِيبُ أَدَاءٍ",
+    regle_pratique: "Les obligations de la prière se font dans leur ordre : l'intention avant le takbīr, le takbīr avant la récitation, la récitation avant l'inclinaison, et ainsi jusqu'à la fin ; cet ordre n'est exigé qu'entre les obligations, et celui qui récite la sourate avant la Fātiḥa garde sa prière mais reprend la sourate.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "Obligations inversées : prière invalide (al-Qabbāb, par al-Mawwāq : « لَمْ تَجْزِهِ صَلَاتُهُ بِإِجْمَاعٍ ») ; sourate récitée avant la Fātiḥa : prière valide, on reprend la sourate (al-Dasūqī : « لَمْ تَبْطُلْ وَيُطَالَبُ بِإِعَادَةِ السُّورَةِ عَلَى الْمَشْهُورِ »)."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī et al-Mawwāq.\n\nAl-Dardīr compte l'ordre comme la quatorzième obligation : « بِأَنْ يُقَدِّمَ النِّيَّةَ عَلَى التَّكْبِيرِ ثُمَّ هُوَ عَلَى الْقِرَاءَةِ ثُمَّ هِيَ عَلَى الرُّكُوعِ إلَى آخِرِ الصَّلَاةِ ». Le mot « أَدَاء » vise ici ce que l'on accomplit : « أَيْ الْمُؤَدَّى مِنْ فَرَائِضِهَا ». C'est le تَرْتِيبُ الْأَدَاءِ (tartîbou l-adâ').\n\nAl-Dasūqī : seul l'ordre des obligations entre elles est exigé ; « وَأَمَّا تَرْتِيبُ السُّنَنِ فِي أَنْفُسِهَا أَوْ مَعَ الْفَرَائِضِ فَلَيْسَ بِوَاجِبٍ ». Ainsi, celui qui récite la sourate avant la Fātiḥa ne perd pas sa prière ; selon l'avis le plus répandu, il reprend la sourate après la Fātiḥa. Doit-il alors se prosterner après le salut ? « قَوْلَانِ لِسَحْنُونٍ وَابْنِ حَبِيبٍ ». S'il ne peut plus réparer, parce qu'il s'est déjà incliné (al-ʿAdawī : « بِأَنْ انْحَنَى »), c'est comme s'il avait omis la sourate : il se prosterne avant le salut.\n\nAl-Mawwāq : ʿIyāḍ, « مِنْ فَرَائِضِ الصَّلَاةِ التَّرْتِيبُ فِي أَدَائِهَا » ; al-Qabbāb : celui qui inverserait sa prière, s'asseyant avant de se tenir debout ou se prosternant avant de s'incliner, n'aurait pas de prière valide, par consensus.",
+    aqwal: [
+      { auteur: "ʿIyāḍ (par al-Mawwāq)", avis: "L'ordre dans l'accomplissement fait partie des obligations de la prière.", statut: "non_precise" },
+      { auteur: "Al-Qabbāb (par al-Mawwāq)", avis: "Celui qui inverse sa prière (assis avant debout, prosternation avant inclinaison) n'a pas de prière valide, par consensus.", statut: "non_precise" },
+      { auteur: "Avis le plus répandu (par al-Dasūqī)", avis: "Celui qui récite la sourate avant la Fātiḥa reprend la sourate ; sa prière vaut.", statut: "mashhur" },
+      { auteur: "Saḥnūn et Ibn Ḥabīb (par al-Dasūqī)", avis: "Deux avis sur la prosternation après le salut dans ce cas : elle est due, ou non ; le passage ne dit pas lequel tient chaque avis.", statut: "non_precise" },
+      { auteur: "Az-Zurqānī, d'après le commentaire de la Waghlīsiyya (par al-Kharashī)", avis: "Deux avis sur l'obligation de l'ordre entre la Fātiḥa et la sourate ; selon celui qui l'exige, qui lit la sourate d'abord la reprend.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, quatorzième obligation, limitée à l'ordre des obligations entre elles (al-Dasūqī : « إنَّمَا هُوَ تَرْتِيبُ الْفَرَائِضِ فِي أَنْفُسِهَا »).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — la sourate récitée avant la Fātiḥa. Al-Dasūqī : « لَمْ تَبْطُلْ وَيُطَالَبُ بِإِعَادَةِ السُّورَةِ عَلَى الْمَشْهُورِ ». Al-Kharashī : « لَا تَبْطُلُ صَلَاتُهُ غَايَتُهُ أَنَّهُ مَكْرُوهٌ » ; il cite ensuite az-Zurqānī : « فُرِّعَ فِي لُزُومِ تَرْتِيبِ الْفَاتِحَةِ مَعَ السُّورَةِ قَوْلَانِ فَلَوْ قَرَأَ السُّورَةَ قَبْلَ الْفَاتِحَةِ أَعَادَ ». Al-ʿAdawī : il reprend la sourate (« أَيْ السُّورَةَ »).",
+      "Point à comparer — la lettre du matn. Al-Dardīr : « تَرْتِيبُ أَدَاءِ », « أَيْ الْمُؤَدَّى » ; al-Kharashī et al-Mawwāq : « وَتَرْتِيبُ أَدَاءً », et al-ʿAdawī : « أَيْ مُؤَدًّى وَيَلْزَمُ مِنْهُ تَرْتِيبُ الْأَدَاءِ » ; Ibn Ghāzī : « وتَرْتِيبُ أَدَاءٍ » (n° 984)."
+    ],
+    exemple: "Distrait, Samir récite une courte sourate, puis s'aperçoit qu'il n'a pas récité la Fātiḥa ; il ne s'est pas encore incliné. Il récite la Fātiḥa, puis reprend une sourate : sa prière vaut. S'il s'était prosterné avant de s'incliner, sa prière n'aurait pas valu.",
+    erreurs_frequentes: [
+      "Croire que toute inversion annule la prière : seul l'ordre des obligations entre elles est exigé.",
+      "Croire qu'une sourate récitée avant la Fātiḥa compte pour la sunna : il faut la reprendre après la Fātiḥa."
+    ],
+    termes: [
+      { ar: "تَرْتِيبُ الْأَدَاءِ", translit: "tartîbou l-adâ'", def: "L'ordre des obligations de la prière : chacune à sa place, de l'intention jusqu'à la fin." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Samir récite une sourate, puis s'aperçoit, avant de s'incliner, qu'il n'a pas récité la Fātiḥa. Que fait-il, selon al-Dasūqī ?", choix: ["Il recommence la prière", "Il continue sans rien faire", "Il s'incline aussitôt", "Il récite la Fātiḥa puis reprend la sourate"], bonne: 3, explication: "« لَمْ تَبْطُلْ وَيُطَالَبُ بِإِعَادَةِ السُّورَةِ عَلَى الْمَشْهُورِ »." },
+      { q: "Quel ordre est exigé, selon al-Dasūqī ?", choix: ["Celui des obligations entre elles", "Celui des sunan entre elles", "Celui des sunan avec les obligations", "Aucun"], bonne: 0, explication: "« إنَّمَا هُوَ تَرْتِيبُ الْفَرَائِضِ فِي أَنْفُسِهَا »." },
+      { q: "Selon al-Qabbāb, cité par al-Mawwāq, que vaut la prière de celui qui se prosterne avant de s'incliner ?", choix: ["Elle vaut avec la prosternation d'oubli", "Il la refait dans son temps seulement", "Elle ne vaut pas, par consensus", "Elle vaut, avec réprobation"], bonne: 2, explication: "« أَوْ بِالسُّجُودِ قَبْلَ الرُّكُوعِ وَمَا أَشْبَهَ ذَلِكَ لَمْ تَجْزِهِ صَلَاتُهُ بِإِجْمَاعٍ »." },
+      { q: "Celui qui a récité la sourate avant la Fātiḥa s'est déjà incliné. Que fait-il, selon al-Dasūqī ?", choix: ["Il revient se tenir debout", "Il se prosterne avant le salut", "Il recommence la prière", "Rien"], bonne: 1, explication: "« فَإِنْ فَاتَ التَّلَافِي كَانَ كَإِسْقَاطِ السُّورَةِ فَيَسْجُدُ قَبْلَ السَّلَامِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "524 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/240), al-Kharashī et al-ʿAdawī (91/273) et al-Mawwāq (21611/433).",
+      "Matn d'après le plan et Ibn Ghāzī (« أَدَاءٍ ») ; al-Dardīr lit « أَدَاءِ », al-Kharashī et al-Mawwāq « أَدَاءً » ; le sens est le même : l'ordre de ce que l'on accomplit (n° 984).",
+      "Saḥnūn et Ibn Ḥabīb : al-Dasūqī donne « قَوْلَانِ لِسَحْنُونٍ وَابْنِ حَبِيبٍ » sans dire lequel tient chaque avis ; la fiche ne les répartit pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 241 (Shamela 21604, page 240)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-23",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 23,
+    titre: "Se redresser droit : pilier selon l'avis le plus sûr, nié par la majorité",
+    titre_ar: "وَاعْتِدَالٌ عَلَى الْأَصَحِّ وَالْأَكْثَرُ عَلَى نَفْيِهِ",
+    objectif: "Savoir qu'il faut se tenir droit en se relevant de l'inclinaison et de la prosternation, et connaître les deux avis sur ce redressement.",
+    matn: "وَاعْتِدَالٌ عَلَى الْأَصَحِّ وَالْأَكْثَرُ عَلَى نَفْيِهِ",
+    regle_pratique: "En se relevant de l'inclinaison ou de la prosternation, on se tient droit, sans rester penché ; Khalīl en fait une obligation selon l'avis le plus sûr, mais la majorité des savants en fait une sunna, dont l'omission volontaire annule pourtant la prière.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "Selon l'avis « le plus sûr » : prière nulle, même par oubli (al-Dardīr : « فَإِنْ تَرَكَهُ وَلَوْ سَهْوًا بَطَلَتْ ») ; selon la majorité : prosternation d'oubli s'il est oublié, prière nulle s'il est omis exprès (al-Dardīr : « فَيَسْجُدُ لِتَرْكِهِ سَهْوًا وَبَطَلَتْ بِتَرْكِهِ عَمْدًا »)."
+    },
+    explication: "Le اِعْتِدَال (iʿtidâl), c'est se tenir droit après s'être relevé de l'inclinaison ou de la prosternation, « بِأَنْ لَا يَكُونَ مُنْحَنِيًا » (al-Dardīr). Khalīl le compte comme obligation « عَلَى الْأَصَحِّ », puis ajoute que la plupart des savants nient qu'il soit obligatoire.\n\nSelon le premier avis, l'omettre, même par oubli, annule la prière. Selon le second, c'est une sunna : on fait la prosternation d'oubli si on l'a oublié ; l'omettre exprès annule la prière « قَطْعًا فِيمَا يَظْهَرُ », dit al-Dardīr, car c'est une سُنَّةٌ شُهِرَتْ فَرْضِيَّتُهَا (sounnatoun chouhirat farḍiyyatouhâ), une sunna connue comme obligatoire.\n\nAl-Kharashī : Ibn Rushd dit que la plupart nient cette obligation, « وَهُوَ سُنَّةٌ » ; l'indice en est la réponse d'Ibn al-Qāsim : celui qui se relève sans se tenir droit et se prosterne ainsi « اسْتَغْفَرَ اللَّهَ وَلَا يُعِيدُ ».\n\nAl-Ḥaṭṭāb ne commente que le second avis : « مَا عَلَيْهِ الْأَكْثَرُ هُوَ الظَّاهِرُ مِنْ مَذْهَبِ الْمُدَوَّنَةِ ». Il en voit l'indice dans la Mudawwana, à propos du bateau : « وَصَلَاتُهُمْ عَلَى ظَهْرِهَا أَفْذَاذًا أَحَبُّ إلَيَّ مِنْ صَلَاتِهِمْ فِي جَمَاعَةٍ مُنْحَنِيَةً » (la tête courbée sous le plafond). Ibn Bashīr : cela s'entend d'une forte inclinaison ; si elle est légère, « لَكَانَ الْجَمْعُ … أَوْلَى ».",
+    aqwal: [
+      { auteur: "Avis rapporté sans attribution (Khalīl : « عَلَى الْأَصَحِّ »)", avis: "Le redressement est obligatoire ; l'omettre, même par oubli, annule la prière.", statut: "non_precise" },
+      { auteur: "La plupart des savants (Ibn Rushd, par al-Kharashī ; al-Dardīr)", avis: "Le redressement est une sunna : prosternation d'oubli s'il est oublié ; prière nulle s'il est omis exprès.", statut: "rajih" },
+      { auteur: "Ibn al-Qāsim (par al-Kharashī et al-Mawwāq)", avis: "Celui qui se relève sans se tenir droit et se prosterne ainsi demande pardon à Allah et ne refait pas la prière.", statut: "non_precise" },
+      { auteur: "Abū ʿUmar (par al-Mawwāq)", avis: "Le redressement est obligatoire, sans désaccord.", statut: "non_precise" },
+      { auteur: "L'auteur d'at-Talqīn (par al-Mawwāq)", avis: "Le redressement est obligatoire ; il en faut ce qui est plus proche de la station debout que de l'inclinaison.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (par al-Mawwāq)", avis: "Le redressement est une sunna dans sa liste des actes de la prière ; ailleurs, il rapporte un désaccord sur son obligation.", statut: "non_precise" }
+    ],
+    muatamad: "Non tranché : al-Dardīr expose les deux avis sans trancher ; al-Dasūqī rapporte que son maître al-ʿAdawī juge plus fort l'avis de la majorité, « كَمَا يُسْتَفَادُ مِنْ ح » (d'après al-Ḥaṭṭāb), mais qu'ash-Shabrakhītī (« شب ») le dit faible.",
+    tarjih_hattab: "L'avis de la majorité est le sens apparent de la Mudawwana : « مَا عَلَيْهِ الْأَكْثَرُ هُوَ الظَّاهِرُ مِنْ مَذْهَبِ الْمُدَوَّنَةِ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après le shaykh Abū l-Ḥasan : « وَكَذَا انْحِنَاءُ مِثْلِ السَّفِينَةِ » ; il renvoie au passage d'Ibn Bashīr, à la fin du chapitre du raccourcissement de la prière dans son at-Tanbīh."
+    ],
+    divergences: [
+      "Point à comparer — l'avis le plus fort. Al-Dasūqī : « قَالَ شَيْخُنَا هَذَا هُوَ الرَّاجِحُ كَمَا يُسْتَفَادُ مِنْ ح إلَّا أَنَّ الَّذِي فِي شب أَنَّهُ ضَعِيفٌ وَهُوَ ظَاهِرُ صَنِيعِ الْمُصَنِّفِ » : son maître al-ʿAdawī tient l'avis de la majorité pour le plus fort, comme on le tire d'al-Ḥaṭṭāb (« ح ») ; ash-Shabrakhītī (« شب ») le dit faible, ce que suggère la manière de Khalīl. Al-ʿAdawī, sur al-Kharashī, dit de même : « هُوَ الرَّاجِحُ كَمَا يُسْتَفَادُ مِنْ الْحَطَّابِ ».",
+      "Point à comparer — l'omission volontaire selon l'avis de la sunna. Al-Dardīr : la prière est annulée « قَطْعًا فِيمَا يَظْهَرُ », sans la divergence qui touche l'omission volontaire des autres sunan ; al-Dasūqī : « خِلَافًا لِمَا ذَكَرَهُ شَيْخُنَا فِي حَاشِيَةِ خش », contre ce que son maître al-ʿAdawī a écrit dans sa glose sur al-Kharashī (« خش »).",
+      "Complément — la position assise entre les deux prosternations. Al-Dardīr : « وَتَرَكَ الْمُصَنِّفُ الْجُلُوسَ بَيْنَ السَّجْدَتَيْنِ وَلَا بُدَّ مِنْ ذِكْرِهِ », car le redressement et le calme pourraient se faire en se relevant debout (voir la fiche 20).",
+      "Point à comparer — la réponse d'Ibn al-Qāsim. Al-Kharashī : « فَلَمْ يَعْتَدِلْ قَائِمًا أَوْ سَاجِدًا » ; al-ʿAdawī : « الْمُنَاسِبُ جَالِسًا بَدَلَ قَوْلِهِ سَاجِدًا » ; al-Mawwāq : « فَلَمْ يَعْتَدِلْ قَائِمًا، أَوْ جَالِسًا » (n° 990)."
+    ],
+    exemple: "En se relevant de l'inclinaison, Nadir se redresse à moitié, puis descend se prosterner. Selon l'avis « le plus sûr » de Khalīl, sa prière est nulle même s'il l'a fait par oubli ; selon la majorité, il fait la prosternation d'oubli s'il l'a oublié, et sa prière est nulle s'il l'a fait exprès.",
+    erreurs_frequentes: [
+      "Croire que se relever un peu suffit : il faut se tenir droit, sans rester penché.",
+      "Croire que l'école est unanime : Khalīl donne l'obligation comme l'avis le plus sûr, mais la majorité en fait une sunna.",
+      "Croire que, selon l'avis de la sunna, l'omettre exprès est sans conséquence : la prière est annulée, selon al-Dardīr."
+    ],
+    termes: [
+      { ar: "اِعْتِدَال", translit: "iʿtidâl", def: "Se tenir droit, sans rester penché, après s'être relevé de l'inclinaison ou de la prosternation." },
+      { ar: "سُنَّةٌ شُهِرَتْ فَرْضِيَّتُهَا", translit: "sounnatoun chouhirat farḍiyyatouhâ", def: "Sunna connue comme obligatoire : l'omettre exprès annule la prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : par oubli, Nadir se redresse à moitié après l'inclinaison et se prosterne. Selon l'avis de la majorité, que fait-il ?", choix: ["La prosternation d'oubli", "Il recommence la prière", "Rien du tout", "Il refait seulement l'inclinaison"], bonne: 0, explication: "Al-Dardīr : « فَيَسْجُدُ لِتَرْكِهِ سَهْوًا »." },
+      { q: "Selon l'avis « le plus sûr » de Khalīl, que vaut la prière de celui qui oublie le redressement ?", choix: ["Elle vaut sans rien", "Elle vaut avec la prosternation d'oubli", "Elle vaut, mais il la refait dans son temps", "Elle est nulle"], bonne: 3, explication: "Al-Dardīr : « فَإِنْ تَرَكَهُ وَلَوْ سَهْوًا بَطَلَتْ (عَلَى الْأَصَحِّ) »." },
+      { q: "D'où al-Ḥaṭṭāb tire-t-il que l'avis de la majorité est celui de la Mudawwana ?", choix: ["De la prière du malade", "De la prière sur un bateau", "De la prière sur une monture", "De la prière de la peur"], bonne: 1, explication: "« وَصَلَاتُهُمْ عَلَى ظَهْرِهَا أَفْذَاذًا أَحَبُّ إلَيَّ مِنْ صَلَاتِهِمْ فِي جَمَاعَةٍ مُنْحَنِيَةً »." },
+      { q: "Selon al-Dasūqī, qui juge faible l'avis de la majorité ?", choix: ["Al-ʿAdawī", "Al-Ḥaṭṭāb", "Ash-Shabrakhītī", "Ibn Rushd"], bonne: 2, explication: "« إلَّا أَنَّ الَّذِي فِي شب أَنَّهُ ضَعِيفٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "524" },
+    alertes: [
+      "Qualification : « fard » / « rukn » d'après le matn (obligation « عَلَى الْأَصَحِّ ») ; selon la majorité, sunna dont l'omission volontaire annule la prière ; le muʿtamad reste non tranché.",
+      "Statuts : « rajih » pour l'avis de la majorité, d'après al-ʿAdawī (« هَذَا هُوَ الرَّاجِحُ », par al-Dasūqī) ; l'avis du matn, « عَلَى الْأَصَحِّ », est noté « non_precise ».",
+      "Al-Ḥaṭṭāb ne commente pas l'avis « le plus sûr » ; sa phrase sur la majorité est rangée dans `tarjih_hattab`.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 241–242 (Shamela 21604, pages 240–241)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-24",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 24,
+    titre: "Sunna : une sourate après la Fātiḥa, dans les deux premières rakʿas",
+    titre_ar: "وَسُنَنُهَا سُورَةٌ بَعْدَ الْفَاتِحَةِ فِي الْأُولَى وَالثَّانِيَةِ",
+    objectif: "Savoir quand et comment réciter une sourate après la Fātiḥa, et ce que l'on fait si on l'omet.",
+    matn: "وَسُنَنُهَا سُورَةٌ بَعْدَ الْفَاتِحَةِ فِي الْأُولَى وَالثَّانِيَةِ",
+    regle_pratique: "Dans la première et la deuxième rakʿa d'une prière obligatoire, il est sunna de réciter, après la Fātiḥa, une sourate ou au moins un verset ; lire une sourate complète est recommandé, et dans la prière surérogatoire cette récitation n'est que recommandée.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Rien ajouté à la Fātiḥa : prosternation d'oubli (Ibn Farḥūn, par al-Ḥaṭṭāb : « وَلَوْ لَمْ يَزِدْ شَيْئًا عَلَى أُمِّ الْقُرْآنِ لَزِمَهُ السُّجُودُ ») ; dans la prière surérogatoire et le witr, pas de prosternation (al-Ḥaṭṭāb : « فَلَا سُجُودَ عَلَيْهِ »)."
+    },
+    explication: "Ici commencent les sunan de la prière. Al-Dardīr : la سُورَة (soûra) désigne toute récitation ajoutée à la Fātiḥa, « وَلَوْ آيَةً أَوْ بَعْضَ آيَةٍ لَهُ بَالٌ », dans chacune des deux premières rakʿas, « عَلَى الْأَظْهَرِ ». Elle n'est sunna que dans la prière obligatoire faite dans son temps, quand ce temps est large : pas dans la prière surérogatoire ni dans la prière funéraire ; si le temps risque de sortir, il faut la laisser.\n\nAl-Ḥaṭṭāb : « يُرِيدُ فِي الْفَرْضِ لَا فِي النَّفْلِ وَالْوَتْرِ » ; qui l'y omet ne se prosterne pas. Zarrūq en donne la raison : « لِأَنَّ سُنَنَ الْفَرَائِضِ فَضَائِلُ السُّنَنِ ». D'après at-Tawḍīḥ, al-Bayān dit la récitation ajoutée à la Fātiḥa recommandée, non sunna, dans la prière surérogatoire.\n\nIbn Farḥūn, cité par al-Ḥaṭṭāb, précise : « وَإِنَّمَا السُّنَّةُ مُطْلَقُ الزِّيَادَةِ عَلَى أُمِّ الْقُرْآنِ » ; lire une sourate complète est recommandé ; une partie de sourate suffit, sans prosternation ; ne rien ajouter oblige à se prosterner.",
+    aqwal: [
+      { auteur: "Mālik et Ashhab (par al-Mawwāq)", avis: "La sourate après la Fātiḥa, pour celui qui ne suit pas d'imam, au début de la prière obligatoire, est une sunna.", statut: "non_precise" },
+      { auteur: "Al-Bayān (par at-Tawḍīḥ, dans al-Ḥaṭṭāb)", avis: "Dans la prière surérogatoire, la récitation ajoutée à la Fātiḥa est recommandée, non sunna.", statut: "non_precise" },
+      { auteur: "Ibn Qaddāḥ (par l'auteur d'al-Alghāz, dans al-Ḥaṭṭāb)", avis: "Dans le witr, omettre la sourate exprès ne demande rien ; par oubli, on se prosterne ; omettre la Fātiḥa par oubli : prosternation, sans refaire la prière.", statut: "non_precise" },
+      { auteur: "Yūsuf ibn ʿUmar (par al-Ḥaṭṭāb)", avis: "Ajouter une seconde sourate est réprouvé ; on ne se prosterne pas pour cela.", statut: "mashhur" },
+      { auteur: "Mālik, deux récits (par al-Dardīr et al-Dasūqī)", avis: "Se limiter à une partie de sourate est réprouvé, selon un récit ; permis, selon l'autre.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, sunna dans la première et la deuxième rakʿa de la prière obligatoire faite dans son temps, quand ce temps est large ; « وَلَوْ آيَةً », « فِي كُلِّ رَكْعَةٍ بِانْفِرَادِهَا عَلَى الْأَظْهَرِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Farḥūn : la réprobation de la seconde sourate vise l'imam et celui qui prie seul ; celui qui suit l'imam, dans la prière à voix basse, continue à lire après sa sourate, « وَهُوَ أَفْضَلُ مِنْ سُكُوتِهِ وَلَهُ أَنْ يَدْعُوَ ».",
+      "Al-Ḥaṭṭāb, d'après an-Nawādir : si l'imam s'incline alors que l'on est au milieu de la sourate ou du verset, « قَطَعَهَا وَرَكَعَ », et l'on commence la rakʿa suivante par une autre sourate.",
+      "Al-Ḥaṭṭāb : celui qui a commencé une sourate avec l'intention de la lire doit de préférence ne pas s'incliner avant d'en avoir lu l'équivalent ; Ibn Rushd : « لَمَّا فَتَحَ سُورَةً فَقَدْ نَوَى إتْمَامَهَا »."
+    ],
+    divergences: [
+      "Point à comparer — une sunna dans chaque rakʿa, ou pour les deux ensemble ? Al-Dardīr : « فِي كُلِّ رَكْعَةٍ بِانْفِرَادِهَا عَلَى الْأَظْهَرِ » ; al-Dasūqī oppose cela au sens apparent du matn, selon lequel la sourate est « سُنَّةٌ فِي مَجْمُوعِ الرَّكْعَتَيْنِ » (n° 991).",
+      "Point à comparer — la partie de sourate. Al-Dardīr : « وَكُرِهَ الِاقْتِصَارُ عَلَى بَعْضِ السُّورَةِ عَلَى إحْدَى الرِّوَايَتَيْنِ » ; al-Dasūqī : l'autre récit la permet, et « وَمَا فِي عبق مِنْ أَنَّ ح شَهَرَ الْكَرَاهَةَ فِيهِ نَظَرٌ إذْ لَيْسَ فِيهِ تَشْهِيرٌ » : az-Zurqānī (« عبق ») dit qu'al-Ḥaṭṭāb (« ح ») a déclaré la réprobation plus répandue, à tort selon al-Dasūqī. Al-Ḥaṭṭāb, d'après Yūsuf ibn ʿUmar : « فَلَا شَيْءَ عَلَيْهِ وَفَعَلَ مَكْرُوهًا ».",
+      "Point à comparer — deux sourates dans une rakʿa. Al-Ḥaṭṭāb, d'après Yūsuf ibn ʿUmar : « يُكْرَهُ أَنْ يَزِيدَ عَلَى السُّورَةِ سُورَةً أُخْرَى » ; Ibn Farḥūn : seulement pour l'imam et celui qui prie seul. Al-Dardīr : réprouvé dans la prière obligatoire ; al-Dasūqī excepte celui qui suit l'imam et craint, en se taisant, des pensées réprouvées : « فَلَا كَرَاهَةَ فِي حَقِّهِ ».",
+      "Complément — la place après la Fātiḥa. Al-Dardīr : « فَلَوْ قَدَّمَهَا لَمْ تَحْصُلْ السُّنَّةُ » ; al-Dasūqī en déduit que cette place est une condition de la sunna, non une sunna à part (voir la fiche 22d).",
+      "Complément — les dernières rakʿas. Al-Dasūqī : « وَأَمَّا قِرَاءَتُهَا فِي ثَالِثَةِ ثُلَاثِيَّةٍ أَوْ فِي أَخِيرَتَيْ رَبَاعِيَةٍ فَمَكْرُوهٌ ».",
+      "Complément — al-Dasūqī : « وَفِي ح إنْ قَرَأَ فِي الرَّكْعَةِ الْأُولَى بِسُورَةِ النَّاسِ فَقِرَاءَةُ مَا فَوْقَهَا فِي الرَّكْعَةِ الثَّانِيَةِ أَوْلَى مِنْ تَكْرَارِهَا » ; ce passage d'al-Ḥaṭṭāb (« ح ») n'a pas été trouvé dans les pages lues de Mawāhib."
+    ],
+    exemple: "Au ʿaṣr, Hamid, qui prie seul, récite après la Fātiḥa un verset dans la première rakʿa, puis un autre dans la deuxième ; dans les deux dernières, il ne récite que la Fātiḥa. Il a accompli la sunna ; lire une sourate entière aurait été meilleur. S'il n'avait, par oubli, rien ajouté à la Fātiḥa, il ferait la prosternation d'oubli.",
+    erreurs_frequentes: [
+      "Croire qu'il faut une sourate entière : un verset suffit pour la sunna ; la sourate complète est recommandée.",
+      "Réciter une sourate dans la troisième rakʿa du maghrib ou les deux dernières des prières de quatre rakʿas : c'est réprouvé.",
+      "Croire que la sourate est sunna dans la prière surérogatoire : elle y est seulement recommandée, sans prosternation si on l'omet."
+    ],
+    termes: [
+      { ar: "سُورَة", translit: "soûra", def: "Sourate, chapitre du Coran ; dans la prière, toute récitation ajoutée à la Fātiḥa, ne serait-ce qu'un verset." }
+    ],
+    quiz: [
+      { q: "Mise en situation : au ʿaṣr, Hamid récite après la Fātiḥa un seul verset dans chacune des deux premières rakʿas. Qu'en est-il ?", choix: ["Il doit refaire la rakʿa avec une sourate entière", "Il fait la prosternation d'oubli", "Il a manqué la sunna", "Il a accompli la sunna"], bonne: 3, explication: "Al-Dardīr : « وَالْمُرَادُ قِرَاءَةُ مَا زَادَ عَلَى أُمِّ الْقُرْآنِ وَلَوْ آيَةً »." },
+      { q: "Selon al-Ḥaṭṭāb, que fait celui qui omet la sourate dans le witr ou la prière surérogatoire ?", choix: ["Il se prosterne avant le salut", "Rien : pas de prosternation", "Il refait la prière", "Il se prosterne après le salut"], bonne: 1, explication: "« يُرِيدُ فِي الْفَرْضِ لَا فِي النَّفْلِ وَالْوَتْرِ فَإِنْ تَرَكَ السُّورَةَ فِيهِ فَلَا سُجُودَ عَلَيْهِ »." },
+      { q: "Selon al-Dasūqī, réciter une sourate dans la troisième rakʿa du maghrib est :", choix: ["Réprouvé", "Sunna", "Obligatoire", "Recommandé"], bonne: 0, explication: "« وَأَمَّا قِرَاءَتُهَا فِي ثَالِثَةِ ثُلَاثِيَّةٍ … فَمَكْرُوهٌ »." },
+      { q: "Selon an-Nawādir, cité par al-Ḥaṭṭāb, que fait-on si l'imam s'incline pendant qu'on est au milieu de sa sourate ?", choix: ["On termine la sourate, puis on s'incline", "On recommence la rakʿa", "On s'arrête et on s'incline", "On s'incline sans avoir lu la Fātiḥa"], bonne: 2, explication: "« أَوْ الْآيَةِ قَطَعَهَا وَرَكَعَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "524–525" },
+    alertes: [
+      "Le « ص » de Mawāhib s'arrête à « بَعْدَ الْفَاتِحَةِ » ; « فِي الْأُولَى وَالثَّانِيَةِ » d'après al-Dardīr, al-Kharashī, al-Mawwāq, le Mukhtaṣar seul (11355/37) et Ibn Ghāzī (14605/69).",
+      "Statuts : « mashhur » pour Yūsuf ibn ʿUmar (« فَلَا سُجُودَ عَلَيْهِ عَلَى الْمَشْهُورِ ») ; les autres « non_precise ».",
+      "Al-Dasūqī renvoie à « ح » pour la sourate an-Nās ; passage non trouvé dans Mawāhib, Shamela 569/504–539.",
+      "Al-Dasūqī, sur « عَلَى الْأَظْهَرِ » : « أَيْ خِلَافًا فَالظَّاهِرُ الْمَتْنُ » ; lecture douteuse, sans témoin (n° 991) ; le sens retenu, opposé au sens apparent du matn, ne change pas la règle.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 242 (Shamela 21604, page 241)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-24b",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 24,
+    titre: "Se tenir debout pour la sourate",
+    titre_ar: "وَقِيَامٌ لَهَا",
+    objectif: "Savoir que la station debout pendant la sourate est une sunna liée à la sourate, et ce qu'il advient si l'on s'appuie ou si l'on s'assoit.",
+    matn: "وَقِيَامٌ لَهَا",
+    regle_pratique: "Se tenir debout pendant la sourate est une sunna liée à la sourate : celui qui ne peut pas réciter de sourate s'incline juste après la Fātiḥa ; celui qui s'appuie sur un support pendant la sourate garde une prière valide, mais celui qui s'assoit pour la réciter puis se relève l'annule.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "S'appuyer pendant la sourate : prière valide (al-Dasūqī : « إذْ غَايَتُهُ أَنَّهُ تَرَكَ سُنَّةً ») ; s'asseoir pour la réciter : prière nulle, « لِكَثْرَةِ الْفِعْلِ لَا لِتَرْكِ السُّنَّةِ »."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī, al-Mawwāq et az-Zurqānī.\n\nAl-Dardīr : la station debout pour la sourate est la deuxième sunna, car le temps où l'on fait un acte prend le statut de cet acte ; az-Zurqānī : « لِأَنَّ حُكْمَ الظَّرْفِ حُكْمُ الْمَظْرُوفِ » (n° 985). Al-Dasūqī : « فَالْقِيَامُ سُنَّةٌ لِغَيْرِهِ لَا لِنَفْسِهِ ». Aussi celui qui ne peut pas réciter de sourate « فَيَرْكَعُ إنْ عَجَزَ عَنْ السُّورَةِ إثْرَ الْفَاتِحَةِ وَلَا يَقُومُ قَدْرَهَا ». Al-Kharashī donne la même raison : « لِأَنَّهُ وَسِيلَةٌ لِقِرَاءَةِ السُّورَةِ ».\n\nConséquence : celui qui, pendant la sourate, s'appuie sur un support au point qu'il tomberait si on le retirait, garde une prière valide ; il n'a laissé qu'une sunna. Mais s'il s'assoit pour la réciter, puis se relève pour s'incliner, sa prière est nulle : à cause de l'excès de mouvement, non de la sunna omise.",
+    aqwal: [
+      { auteur: "Avis rapporté sans attribution (al-Dardīr, al-Kharashī ; « كَمَا أَطْلَقُوهُ », par Ibn ʿArafa)", avis: "La station debout pour la sourate est une sunna.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq ; al-Kharashī ; al-Bunānī)", avis: "La station debout pour la sourate est obligatoire pour celui qui la récite, comme l'ablution pour la prière surérogatoire ; sinon, il s'assiérait pour la réciter.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī et Ibn Rushd (par Ibn ʿArafa, dans al-Mawwāq)", avis: "Celui qui ne peut pas rester debout pour la sourate s'incline juste après la Fātiḥa.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, deuxième sunna ; prière valide si l'on s'appuie, nulle si l'on s'assoit (« لَا إنْ جَلَسَ »).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Divergence — Ibn ʿArafa. Al-Mawwāq le cite : « لِأَنَّ قِيَامَ السُّورَةِ لِقَارِئِهَا فَرْضٌ كَوُضُوءِ النَّفْلِ لَا سُنَّةٌ كَمَا أَطْلَقُوهُ، وَإِلَّا جَلَسَ وَقَرَأَهَا ». Al-Kharashī : d'après lui, s'appuyer annulerait la prière, « إلَّا أَنَّهُمْ لَمْ يُسَلِّمُوا لِابْنِ عَرَفَةَ فِي هَذَا ». Al-ʿAdawī répond qu'Ibn ʿArafa veut dire qu'on ne peut pas s'asseoir pour la réciter, la nullité pour l'appui étant une déduction : « تَفْرِيعٌ عَلَى كَلَامِ ابْنِ عَرَفَةَ لَا أَنَّهُ مِنْهُ ». Al-Bunānī, sur az-Zurqānī : « وَإِنَّمَا مُرَادُهُ أَنَّ الْقِيَامَ لِلسُّورَةِ فَرْضٌ لَهَا أَيْ شَرْطٌ فِي صِحَّتِهَا كَوُضُوءِ النَّافِلَةِ »."
+    ],
+    exemple: "Âgé, Moussa se fatigue debout. Pendant la sourate, il s'appuie contre un pilier de la mosquée : sa prière vaut, il n'a laissé qu'une sunna. Mais il ne doit pas s'asseoir pour réciter la sourate puis se relever pour s'incliner : sa prière serait nulle.",
+    erreurs_frequentes: [
+      "Croire qu'on peut s'asseoir pendant la sourate puisque la station debout n'y est que sunna : s'asseoir puis se relever annule la prière.",
+      "Croire que celui qui ne connaît pas de sourate reste debout le temps d'en réciter une : il s'incline juste après la Fātiḥa."
+    ],
+    termes: [
+      { ar: "الْقِيَامُ لِلسُّورَةِ", translit: "al-qiyâmou li-s-soûra", def: "La station debout pendant la récitation de la sourate : sunna liée à la sourate elle-même." }
+    ],
+    quiz: [
+      { q: "Mise en situation : pendant la sourate, Moussa s'appuie contre un pilier, si fort qu'il tomberait si on le retirait. Que vaut sa prière ?", choix: ["Elle est nulle", "Elle vaut : il n'a laissé qu'une sunna", "Il refait la rakʿa", "Il la refait dans son temps"], bonne: 1, explication: "Al-Dardīr : « فَتَصِحُّ إنْ اسْتَنَدَ حَالَ قِرَاءَتِهَا بِحَيْثُ لَوْ أُزِيلَ مَا اسْتَنَدَ إلَيْهِ لَسَقَطَ »." },
+      { q: "Pourquoi, selon al-Dasūqī, la prière est-elle nulle si l'on s'assoit pour la sourate puis se relève ?", choix: ["Parce que la sourate est obligatoire", "Parce que la station debout est un pilier", "Parce que l'imam l'interdit", "À cause de l'excès de mouvement"], bonne: 3, explication: "« وَإِنَّمَا بَطَلَتْ لِكَثْرَةِ الْفِعْلِ لَا لِتَرْكِ السُّنَّةِ »." },
+      { q: "Que fait celui qui ne peut pas réciter de sourate, selon al-Dasūqī ?", choix: ["Il s'incline juste après la Fātiḥa", "Il reste debout le temps d'une sourate", "Il répète la Fātiḥa", "Il s'assoit"], bonne: 0, explication: "« فَيَرْكَعُ إنْ عَجَزَ عَنْ السُّورَةِ إثْرَ الْفَاتِحَةِ وَلَا يَقُومُ قَدْرَهَا »." },
+      { q: "Selon al-Bunānī, que voulait dire Ibn ʿArafa en disant la station debout « obligatoire » ?", choix: ["Qu'elle est un pilier de la prière", "Qu'elle est une simple vertu", "Qu'elle est une condition de validité de la sourate", "Qu'elle est une sunna"], bonne: 2, explication: "« وَإِنَّمَا مُرَادُهُ أَنَّ الْقِيَامَ لِلسُّورَةِ فَرْضٌ لَهَا أَيْ شَرْطٌ فِي صِحَّتِهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "525 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/241), al-Kharashī et al-ʿAdawī (91/274), al-Mawwāq (21611/435) et az-Zurqānī / al-Bunānī (14297/360).",
+      "Corrigé : al-Dardīr (21604/241) imprime « لِأَنَّ حُكْمَ الظَّرْفِ حُكْمُ الظُّرُوفِ » ; az-Zurqānī (14297/360) porte « حكم المظروف », retenu (n° 985).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 242 (Shamela 21604, page 241)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-25",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 25,
+    titre: "La récitation à voix haute : au moins s'entendre soi-même et son voisin",
+    titre_ar: "وَجَهْرٌ أَقَلُّهُ أَنْ يُسْمِعَ نَفْسَهُ وَمَنْ يَلِيهِ",
+    objectif: "Savoir à quel volume réciter dans les prières à voix haute, pour l'homme, la femme et l'imam.",
+    matn: "وَجَهْرٌ أَقَلُّهُ أَنْ يُسْمِعَ نَفْسَهُ وَمَنْ يَلِيهِ",
+    regle_pratique: "Dans les prières à voix haute, l'homme récite au minimum de façon à s'entendre lui-même et à être entendu de son voisin ; il n'y a pas de limite haute, mais on ne gêne pas celui qui prie à côté, et la femme récite en s'entendant seulement elle-même.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Omise dans la Fātiḥa d'une rakʿa : prosternation d'oubli (al-Dasūqī : « مِنْ السُّجُودِ لِتَرْكِ أَحَدِهِمَا فِي الْفَاتِحَةِ مِنْ رَكْعَةٍ »)."
+    },
+    explication: "Le جَهْر (jahr) est la récitation à voix haute. Al-Ḥaṭṭāb cite Ibn Nājī : « وَأَدْنَى الْجَهْرِ أَنْ يُسْمِعَ نَفْسَهُ وَمَنْ يَلِيهِ وَأَعْلَاهُ لَا حَدَّ لَهُ ». Al-Dardīr précise : c'est pour l'homme, et le voisin compte s'il écoute, « إنْ أَنْصَتَ لَهُ ». La voix haute de la femme est de s'entendre seulement elle-même ; de même l'homme dont la voix haute embrouillerait ceux qui sont près de lui.\n\nAl-Ḥaṭṭāb rapporte d'autres précisions. Ibn Nājī, dans son commentaire de la Mudawwana : « فَمَنْ قَرَأَ فِي قَلْبِهِ فِي الصَّلَاةِ فَكَالْعَدَمِ ». Ibn ʿArafa cite Ibn Rushd : la voix haute, c'est se faire entendre d'autrui. Az-Zanātī, sur la Risāla, rapporté par d'autres : celui près de qui prie un autre est, pour la voix haute, comme la femme ; l'imam, lui, « يُبَالِغُ فِي رَفْعِ صَوْتِهِ بِقَدْرِ مَا يُسْمِعُهُمْ ».",
+    aqwal: [
+      { auteur: "Ibn Nājī (par al-Ḥaṭṭāb ; al-Kharashī)", avis: "Le minimum de la voix haute est de s'entendre soi-même et son voisin ; elle n'a pas de limite haute.", statut: "non_precise" },
+      { auteur: "La Mudawwana (par Ibn ʿArafa, dans al-Mawwāq)", avis: "On s'entend soi-même dans la voix haute, et un peu au-dessus ; la femme est en dessous et s'entend elle-même.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Abbī, dans al-Ḥaṭṭāb)", avis: "Il n'est pas permis, à la mosquée, d'élever la voix en récitant quand un autre prie à côté, même avec une belle voix.", statut: "non_precise" },
+      { auteur: "Az-Zanātī (rapporté par d'autres, dans al-Ḥaṭṭāb)", avis: "Celui près de qui prie un autre récite comme la femme ; l'imam élève la voix autant qu'il faut pour être entendu.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, sunna ; minimum, pour l'homme, s'entendre soi-même et son voisin s'il écoute ; pour la femme, s'entendre seulement elle-même.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après al-Madkhal : celui qui rattrape les rakʿas manquées d'une prière à voix haute récite « بِأَقَلِّ مَرَاتِبِ الْجَهْرِ », pour ne pas gêner les autres retardataires ; et « الْمَسْجِدُ إنَّمَا بُنِيَ لِلصَّلَاةِ » : la lecture du Coran qui gêne la prière y est interdite.",
+      "Al-Ḥaṭṭāb, d'après al-Abbī, citant Ibn Rushd : « وَلَا يَجُوزُ لِمُصَلٍّ بِالْمَسْجِدِ وَبِجَنْبِهِ مُصَلٍّ آخَرُ رَفْعُ صَوْتِهِ بِالْقِرَاءَةِ وَإِنْ كَانَ حَسَنَ الصَّوْتِ ».",
+      "Al-Ḥaṭṭāb, d'après Ibn Nājī : la lecture faite dans le cœur ne compte pas, « وَلِذَلِكَ يَجُوزُ لِلْجُنُبِ أَنْ يَقْرَأَ فِي قَلْبِهِ »."
+    ],
+    divergences: [
+      "Divergence — la voix haute et la voix basse de la femme. Al-Ḥaṭṭāb, d'après al-Aqfahsī : elle s'entend seulement elle-même, « فَيَكُونُ أَعْلَى جَهْرِهَا وَأَدْنَاهُ وَاحِدًا وَعَلَى هَذَا يَسْتَوِي فِي حَقِّهَا السِّرُّ وَالْجَهْرُ » ; de même al-Kharashī et, selon al-Dasūqī, az-Zurqānī (« عبق »). Al-Dasūqī : « وَفِيهِ نَظَرٌ » ; sa voix haute est de s'entendre elle-même, sa voix basse de remuer la langue ; « فَإِذَا اقْتَصَرَتْ عَلَى تَحْرِيكِ لِسَانِهَا فِي الصَّلَاةِ الْجَهْرِيَّةِ سَجَدَتْ قَبْلَ السَّلَامِ », d'après al-Bunānī (« بْن ») et Ibn ʿArafa.",
+      "Complément — la raison. Al-Kharashī : « لِأَنَّ صَوْتَهَا عَوْرَةٌ وَرُبَّمَا كَانَ فِتْنَةً » ; al-ʿAdawī : « الْمُعْتَمَدُ » … « أَنَّهُ لَيْسَ بِعَوْرَةٍ », d'après an-Nāṣir al-Laqānī.",
+      "Complément — la Mudawwana, par Ibn ʿArafa dans al-Mawwāq : « يُسْمِعُ نَفْسَهُ فِي الْجَهْرِ وَفَوْقَهُ قَلِيلًا »."
+    ],
+    exemple: "Au ʿishāʾ, Yanis prie seul à la mosquée, à côté d'un autre fidèle qui prie de son côté. Dans les deux premières rakʿas, il récite de façon à s'entendre lui-même, sans élever la voix : son voisin ne doit pas être gêné. Seul chez lui, il récite assez fort pour que celui qui est près de lui l'entende.",
+    erreurs_frequentes: [
+      "Croire que réciter dans son cœur suffit : ce n'est pas une récitation.",
+      "Élever la voix à la mosquée à côté de quelqu'un qui prie : Ibn Rushd l'interdit, même avec une belle voix.",
+      "Croire que la femme récite à voix haute comme l'homme : elle s'entend seulement elle-même."
+    ],
+    termes: [
+      { ar: "جَهْر", translit: "jahr", def: "Récitation à voix haute : au moins s'entendre soi-même et son voisin." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Yanis prie seul à la mosquée, et un autre fidèle prie juste à côté. Selon az-Zanātī, comment récite-t-il dans une prière à voix haute ?", choix: ["Aussi fort que l'imam", "Il ne récite pas", "Dans son cœur", "Comme la femme : en s'entendant lui-même"], bonne: 3, explication: "« احْتَرَزَ بِقَوْلِهِ: وَحْدَهُ مِمَّنْ يَقْرُبُ مِنْهُ مُصَلٍّ آخَرُ فَحُكْمُهُ فِي جَهْرِهِ حُكْمُ الْمَرْأَةِ »." },
+      { q: "Selon Ibn Nājī, quel est le plus haut degré de la voix haute ?", choix: ["S'entendre soi-même", "Se faire entendre du voisin", "Il n'a pas de limite", "Se faire entendre de toute la mosquée"], bonne: 2, explication: "« وَأَعْلَاهُ لَا حَدَّ لَهُ »." },
+      { q: "Selon Ibn Nājī, que vaut la lecture faite dans le cœur pendant la prière ?", choix: ["Rien : elle est comme inexistante", "Elle vaut voix basse", "Elle vaut voix haute", "Elle suffit pour la Fātiḥa"], bonne: 0, explication: "« فَمَنْ قَرَأَ فِي قَلْبِهِ فِي الصَّلَاةِ فَكَالْعَدَمِ »." },
+      { q: "Selon al-Dasūqī, que fait la femme qui ne fait que remuer la langue dans une prière à voix haute ?", choix: ["Rien", "Elle se prosterne avant le salut", "Elle refait la prière", "Elle se prosterne après le salut"], bonne: 1, explication: "« فَإِذَا اقْتَصَرَتْ عَلَى تَحْرِيكِ لِسَانِهَا فِي الصَّلَاةِ الْجَهْرِيَّةِ سَجَدَتْ قَبْلَ السَّلَامِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "525" },
+    alertes: [
+      "Mawāhib (569/524) : « وَسَمَعُ سَحْنُونِ ابْنِ الْقَاسِمِ » et « دُونَ الرِّجْلِ » ; vocalisation fautive (lire « وَسَمِعَ سَحْنُونٌ ابْنَ الْقَاسِمِ », « دُونَ الرَّجُلِ », al-Kharashī) ; non cités (n° 988).",
+      "Mawāhib (569/524), après la phrase d'al-Aqfahsī : « إذْ غِيَاءُ سِرِّ الرَّجُلِ » ; mot douteux, sans témoin ; la fiche ne cite pas ce passage (n° 987).",
+      "Effet de l'omission : d'après al-Dasūqī sous « بِمَحِلِّهِمَا » (fiche 25b) ; Mawāhib ne le précise pas ici.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 242–243 (Shamela 21604, pages 241–242)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-25b",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 25,
+    titre: "La récitation à voix basse là où elle est prescrite",
+    titre_ar: "وَسِرٌّ بِمَحَلِّهِمَا",
+    objectif: "Savoir réciter à voix basse, et connaître les prières et les rakʿas où l'on récite à voix haute ou à voix basse.",
+    matn: "وَسِرٌّ بِمَحَلِّهِمَا",
+    regle_pratique: "Dans les prières à voix basse, on récite au moins en remuant la langue et au plus en s'entendant soi-même ; la voix haute se fait au ṣubḥ, au vendredi et dans les deux premières rakʿas du maghrib et du ʿishāʾ, la voix basse dans tout le reste.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Omise dans la Fātiḥa d'une rakʿa : prosternation d'oubli, car « وَتَرْكُ الْبَعْضِ الَّذِي لَهُ بَالٌ كَتَرْكِ الْكُلِّ » (al-Dasūqī)."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī et al-Mawwāq, avec ce qu'al-Ḥaṭṭāb dit de la voix basse sous la fiche 25.\n\nLe سِرّ (sirr) est la récitation à voix basse. Al-Dardīr : « أَقَلُّهُ حَرَكَةُ لِسَانٍ وَأَعْلَاهُ إسْمَاعُ نَفْسِهِ فَقَطْ ». Al-Kharashī : sans remuer la langue, la récitation ne vaut pas, « لِأَنَّهُ لَا يُعَدُّ قِرَاءَةً بِدَلِيلِ جَوَازِهَا لِلْجُنُبِ ». Al-Ḥaṭṭāb cite de même Ibn Nājī et al-Aqfahsī.\n\n« بِمَحَلِّهِمَا » : chacune à sa place. Al-Dardīr : « وَمَحِلُّ الْجَهْرِ الصُّبْحُ وَالْجُمُعَةُ وَأَوَّلَتَا الْمَغْرِبِ وَالْعِشَاءِ وَمَحِلُّ السِّرِّ مَا عَدَا ذَلِكَ ». Al-Dasūqī : chacune est une sunna à sa place, non une sunna par rakʿa ; on se prosterne pourtant si on les omet dans la Fātiḥa d'une rakʿa, car laisser une part importante d'une sunna revient à la laisser toute.\n\nCes deux sunan, comme la sourate et la station debout pour elle, ne valent que pour la prière obligatoire (al-Dardīr : « وَكَذَا النَّفَلُ إلَّا الْأَرْبَعَةَ الْأُوَلَ »).",
+    aqwal: [
+      { auteur: "Saḥnūn, d'après Ibn al-Qāsim (par Ibn ʿArafa, dans al-Ḥaṭṭāb)", avis: "Remuer la langue suffit à celui qui récite à voix basse ; il est préférable qu'il s'entende lui-même.", statut: "non_precise" },
+      { auteur: "Ibn Nājī et al-Aqfahsī (par al-Ḥaṭṭāb)", avis: "Le plus bas degré de la voix basse est de remuer la langue, le plus haut de s'entendre seulement soi-même.", statut: "non_precise" },
+      { auteur: "L'auteur d'at-Talqīn (par al-Mawwāq)", avis: "La voix haute à sa place et la voix basse à la sienne sont deux sunan.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, quatrième sunna ; voix basse au moins en remuant la langue, au plus en s'entendant soi-même ; chacune à sa place.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après at-Tawḍīḥ : la voix haute et la voix basse sont deux des cinq cas où l'oubli dans la prière surérogatoire ne se traite pas comme dans l'obligatoire : « وَالثَّانِيَةُ الْجَهْرُ فِيمَا يُجْهَرُ فِيهِ وَالثَّالِثَةُ السِّرُّ فِيمَا يُسَرُّ فِيهِ »."
+    ],
+    divergences: [
+      "Point à comparer — « le plus haut » et « le plus bas » de la voix basse. Al-Dasūqī : c'est un usage des juristes, « وَإِلَّا فَالتَّحْقِيقُ أَنَّ أَعْلَى السِّرِّ هُوَ أَقْوَاهُ » ; il écarte ainsi l'objection d'al-Bunānī (« بْن »), pour qui les deux mots seraient inversés. Al-ʿAdawī, sur al-Kharashī, dit de même.",
+      "Point à comparer — une sunna pour toute la prière, ou une par rakʿa ? Al-Dasūqī : « لَا إنَّ كُلَّ وَاحِدٍ مِنْهُمَا سُنَّةٌ فِي كُلِّ رَكْعَةٍ » ; al-ʿAdawī : « وَظَاهِرُ الْمُصَنِّفِ أَنَّ الْجَهْرَ جَمِيعَهُ فِي مَحَلِّهِ سُنَّةٌ وَاحِدَةٌ وَكَذَا السِّرُّ وَعَلَيْهِ حَلَّ الْمَوَّاقُ ».",
+      "Point à comparer — la lettre du matn : « بِمَحِلِّهِمَا » chez al-Dardīr, « بِمَحَلِّهِمَا » chez Ibn Ghāzī et al-Kharashī (n° 986)."
+    ],
+    exemple: "Au ẓuhr, Ilyas, qui prie seul, récite la Fātiḥa et la sourate en remuant les lèvres et la langue, assez pour s'entendre lui-même. Au ṣubḥ, il récite à voix haute. S'il récitait au ẓuhr seulement dans son cœur, sans remuer la langue, sa récitation ne compterait pas.",
+    erreurs_frequentes: [
+      "Réciter à voix basse sans remuer la langue : ce n'est pas une récitation.",
+      "Croire que la voix haute vaut dans toutes les rakʿas du maghrib et du ʿishāʾ : seulement dans les deux premières.",
+      "Croire que ces deux sunan valent aussi pour la prière surérogatoire : elles ne valent que pour l'obligatoire."
+    ],
+    termes: [
+      { ar: "سِرّ", translit: "sirr", def: "Récitation à voix basse : au moins remuer la langue, au plus s'entendre soi-même." }
+    ],
+    quiz: [
+      { q: "Mise en situation : au ẓuhr, Ilyas récite dans son cœur, sans remuer la langue. Qu'en dit al-Kharashī ?", choix: ["Sa récitation ne compte pas", "C'est le plus haut degré de la voix basse", "C'est le plus bas degré de la voix basse", "C'est permis pour la sourate"], bonne: 0, explication: "« فَإِنْ لَمْ يُحَرِّكْ لِسَانَهُ لَمْ يَجْزِهِ؛ لِأَنَّهُ لَا يُعَدُّ قِرَاءَةً »." },
+      { q: "Dans quelles prières récite-t-on à voix haute, selon al-Dardīr ?", choix: ["Le ẓuhr et le ʿaṣr", "Toutes les rakʿas du maghrib", "Seulement le vendredi", "Le ṣubḥ, le vendredi et les deux premières rakʿas du maghrib et du ʿishāʾ"], bonne: 3, explication: "« وَمَحِلُّ الْجَهْرِ الصُّبْحُ وَالْجُمُعَةُ وَأَوَّلَتَا الْمَغْرِبِ وَالْعِشَاءِ »." },
+      { q: "Quel est le plus haut degré de la voix basse, selon al-Dardīr ?", choix: ["Se faire entendre du voisin", "Remuer les lèvres sans la langue", "S'entendre seulement soi-même", "Réciter dans le cœur"], bonne: 2, explication: "« وَأَعْلَاهُ إسْمَاعُ نَفْسِهِ فَقَطْ »." },
+      { q: "Pourquoi se prosterne-t-on, selon al-Dasūqī, quand on omet la voix haute dans la Fātiḥa d'une seule rakʿa ?", choix: ["Parce que chaque rakʿa a sa propre sunna", "Parce que laisser une part importante d'une sunna revient à la laisser toute", "Parce que la Fātiḥa est annulée", "Parce que l'imam l'exige"], bonne: 1, explication: "« لِأَنَّهُ تَرْكٌ لِبَعْضِ سُنَّةٍ لَهُ بَالٌ وَتَرْكُ الْبَعْضِ الَّذِي لَهُ بَالٌ كَتَرْكِ الْكُلِّ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "525 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/242), al-Kharashī et al-ʿAdawī (91/274) et al-Mawwāq (21611/435–436), avec Mawāhib 569/524 (fiche 25) ; matn d'après le plan, Ibn Ghāzī et al-Kharashī ; al-Dardīr : « بِمَحِلِّهِمَا » (n° 986).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 243 (Shamela 21604, page 242)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-122 */
 ]);
