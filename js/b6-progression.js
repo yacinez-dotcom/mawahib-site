@@ -1,4 +1,4 @@
-/* Bloc B6 — Progression — v1.0 — dépendances : B0 Socle v1.0, B1 Routeur v1.0 (route « progression »), B3 Fiche v1.0 (fiche:affichee), B5 Quiz v1.0 (quiz:termine) — événements émis : vue:activer (vue « progression ») — événements écoutés : route:change, fiche:affichee, quiz:termine (et l'événement « storage » du navigateur) */
+/* Bloc B6 — Progression — v1.1 — dépendances : B0 Socle v1.0, B1 Routeur v1.0 (route « progression »), B3 Fiche v1.0 (fiche:affichee), B5 Quiz v1.0 (quiz:termine) — événements émis : vue:activer (vue « progression ») — événements écoutés : route:change, fiche:affichee, quiz:termine (et l'événement « storage » du navigateur) */
 
 /*
  * Suivi personnel, enregistré uniquement dans le navigateur (localStorage, clé « mawahib.progression.v1 ») :
@@ -8,6 +8,9 @@
  * (navigation privée, blocage), la progression est gardée en mémoire le temps de la visite et un message le dit.
  * Vue « progression » (#/progression) : résumé, reprise, détail par faṣl, effacement avec confirmation.
  * Lien « Progression x/N » dans la zone d'outils de l'en-tête.
+ * v1.1 (2026-12-06, demande de l'utilisateur) : bouton « Reprendre » dans la même zone, juste avant « Progression » :
+ *   il mène à la dernière fiche consultée (date « derniere » du stockage). Masqué tant qu'aucune fiche n'a été
+ *   consultée, et pendant l'affichage de cette fiche elle-même. Icône seule sur petit écran.
  */
 
 (function () {
@@ -17,7 +20,8 @@
   var etat = vierge();
   var stockageOk = true;
   var donneesCorrompues = false;
-  var vueEl, lienEl, compteurEl;
+  var vueEl, lienEl, compteurEl, repriseEl;
+  var leconAffichee = null;
   var routeActive = false;
   var confirmation = false;
 
@@ -188,7 +192,26 @@
      Lien de l'en-tête
      ---------------------------------------------------------------------- */
 
+  function titreFiche(f) {
+    var t = texte(f.titre) || f.id;
+    return f.type === 'synthese' ? 'Synthèse : ' + t : t;
+  }
+
+  function majReprise() {
+    if (!repriseEl) return;
+    var der = derniereConsultee();
+    if (!der || der.id === leconAffichee) {
+      repriseEl.hidden = true;
+      return;
+    }
+    repriseEl.hidden = false;
+    repriseEl.setAttribute('href', lienLecon(der.id));
+    repriseEl.setAttribute('title', 'Reprendre : ' + titreFiche(der));
+    repriseEl.setAttribute('aria-label', 'Reprendre la dernière fiche consultée : ' + titreFiche(der));
+  }
+
   function majLien() {
+    majReprise();
     if (!compteurEl) return;
     var total = App.data.fiches({ type: 'masala' }).length;
     var lues = App.data.fiches({ type: 'masala' }).filter(function (f) { return etat.fiches[f.id]; }).length;
@@ -361,6 +384,28 @@
       vueEl.classList.add('b6-vue');
 
       var emplacement = App.emplacement('b6', 'outils');
+      emplacement.classList.add('b6-outils');
+
+      /* Bouton « Reprendre » (v1.1) */
+      var iconeR = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      iconeR.setAttribute('viewBox', '0 0 24 24');
+      iconeR.setAttribute('width', '16');
+      iconeR.setAttribute('height', '16');
+      iconeR.setAttribute('aria-hidden', 'true');
+      iconeR.setAttribute('focusable', 'false');
+      iconeR.setAttribute('class', 'b6-lien-icone');
+      var traceR = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      traceR.setAttribute('d', 'M6 3h12v18l-6-4.5L6 21z');
+      traceR.setAttribute('fill', 'none');
+      traceR.setAttribute('stroke', 'currentColor');
+      traceR.setAttribute('stroke-width', '2');
+      traceR.setAttribute('stroke-linejoin', 'round');
+      iconeR.appendChild(traceR);
+      repriseEl = el('a', { class: 'b6-lien-outil b6-reprise-outil', href: '#/progression', hidden: true }, [
+        iconeR, el('span', { class: 'b6-lien-texte', text: 'Reprendre' })
+      ]);
+      emplacement.appendChild(repriseEl);
+
       compteurEl = el('span', { class: 'b6-lien-compte', hidden: true });
       var icone = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
       icone.setAttribute('viewBox', '0 0 24 24');
@@ -386,6 +431,8 @@
       App.bus.on('quiz:termine', noterQuiz);
 
       App.bus.on('route:change', function (r) {
+        leconAffichee = r && r.nom === 'lecon' && r.params ? r.params.id : null;
+        majReprise();
         routeActive = !!(r && r.nom === 'progression');
         if (routeActive) lienEl.setAttribute('aria-current', 'page'); else lienEl.removeAttribute('aria-current');
         if (routeActive) {

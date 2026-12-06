@@ -1,6 +1,11 @@
-/* Bloc B6 — Progression — v1.0 — dépendances : variables de css/socle.css (B0 v1.0) — événements émis/écoutés : aucun (feuille de style) */
+/* Bloc B6 — Progression — v1.1 — dépendances : variables de css/socle.css (B0 v1.0) — événements émis/écoutés : aucun (feuille de style) */
 
-/* --- Lien dans l'en-tête --- */
+/* --- Liens dans l'en-tête --- */
+.b6-outils {
+  display: flex;
+  align-items: center;
+  gap: var(--espace-2);
+}
 .b6-lien-outil {
   display: inline-flex;
   align-items: center;
@@ -31,6 +36,11 @@
   font-variant-numeric: tabular-nums;
 }
 .b6-lien-compte[hidden] { display: none; }
+
+/* Bouton « Reprendre » (v1.1) */
+.b6-reprise-outil { color: var(--c-accent); border-color: var(--c-accent); }
+.b6-reprise-outil:hover { background: var(--c-accent-doux); }
+.b6-reprise-outil[hidden] { display: none; }
 .b6-lien-outil[aria-current="page"] .b6-lien-compte { background: var(--c-accent-texte); }
 
 /* --- Vue --- */

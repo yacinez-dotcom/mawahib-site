@@ -129,7 +129,7 @@ B1 émet `route:change` une première fois à réception de `app:pret`, puis à 
 
 - Stockage : `localStorage`, clé **`mawahib.progression.v1`**, format `{ version: 1, fiches: { <id>: { premiere, derniere, vues } }, quiz: { <id>: { meilleur: {score, total}, dernier: {score, total, date}, tentatives } } }`. Seul B6 lit et écrit cette clé. Toute lecture / écriture est protégée par try/catch ; données illisibles → ignorées avec message ; stockage indisponible → progression gardée en mémoire pour la visite, avec message.
 - Une fiche est « consultée » dès qu'elle a été affichée (`fiche:affichee`). Un quiz est enregistré à chaque `quiz:termine` (dernier score, meilleur score en proportion, nombre de tentatives).
-- B6 possède la vue `progression` (résumé, reprise, détail par faṣl, effacement en deux temps) et un emplacement dans `outils` (lien « Progression » + compteur fiches consultées / publiées ; icône seule sur petit écran).
+- B6 possède la vue `progression` (résumé, reprise, détail par faṣl, effacement en deux temps) et un emplacement dans `outils` (lien « Progression » + compteur fiches consultées / publiées ; icône seule sur petit écran). Depuis B6 v1.1, le même emplacement contient avant ce lien un bouton « Reprendre » vers la dernière fiche consultée (date `derniere` de la clé de stockage), masqué si aucune fiche n'a été consultée ou si cette fiche est affichée ; aucun événement ni format nouveau.
 - Synchronisation entre onglets par l'événement `storage` du navigateur.
 - Aucun nouvel événement.
 
