@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 16 — v16.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 16 — v16.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ »), à partir de sal-01-06-26 (unité 123) — t. 1, p. 525 et suivantes.
@@ -10,6 +10,10 @@
    v16.1 : unité 124 — sal-01-06-29 à -35 (Mawāhib, t. 1, p. 532–536 ; al-Dardīr / al-Dasūqī, t. 1, p. 244–247) (2026-12-06) ;
            matn de 34 et 35 d'après al-Dardīr ; sal-01-06-28 : divergence complétée (az-Zurqānī) ; témoins : al-Kharashī et
            al-ʿAdawī (91/276–279), al-Mawwāq (21611/438–442), az-Zurqānī et al-Bunānī (14297/365–370) ; anomalies n° 994 à 996.
+   v16.2 : unité 125 — sal-01-06-36, -36b, -37, -38, -38b, -39, -40, -41 (Mawāhib, t. 1, p. 536–538 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 247–248) (2026-12-06) ; 36b (séparé de 37) et 38b d'après al-Dardīr ; sal-01-06-33 et -34 complétées par l'audit
+           des n° 992 à 996 ; témoins : al-Kharashī et al-ʿAdawī (91/279–281), al-Mawwāq (21611/443–447), az-Zurqānī et al-Bunānī
+           (14297/370–373), Minaḥ (21614/245–248), Ibn Ghāzī (14605/71), la Mudawwana (587/53–56, 90) ; anomalies n° 997 à 1003.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -522,7 +526,7 @@ App.data.ajouterFiches([
     ],
     divergences: [
       "Point à comparer — la hauteur minimale. La Mudawwana : environ l'os de l'avant-bras ; Ibn Ḥabīb : on peut moins ; al-Jallāb : « مَا عُلُوُّهُ ذِرَاعٌ فِي غِلَظِ الرُّمْحِ » ; al-Dardīr : « لَا مَا دُونَهُمَا » ; al-Dasūqī, d'après al-Bunānī : « لَا بُدَّ فِيهَا أَنْ تَكُونَ طُولَ ذِرَاعٍ فَأَكْثَرَ ».",
-      "Point à comparer — la phrase de Mālik sur la lance. Al-Ḥaṭṭāb : « وَإِنِّي لَا أُحِبُّ » ; al-Mawwāq : « وَإِنِّي لَأُحِبُّ أَنْ يَكُونَ فِي جُلَّةِ الرُّمْحِ », ce qui s'accorde avec « وَإِنَّمَا كُرِهَ مَا دَقَّ جِدًّا » (Ibn ʿArafa, dans al-Ḥaṭṭāb) ; la fiche suit al-Mawwāq (n° 995).",
+      "Point à comparer — la phrase de Mālik sur la lance. Al-Ḥaṭṭāb : « وَإِنِّي لَا أُحِبُّ » ; al-Mawwāq : « وَإِنِّي لَأُحِبُّ أَنْ يَكُونَ فِي جُلَّةِ الرُّمْحِ », ce qui s'accorde avec « وَإِنَّمَا كُرِهَ مَا دَقَّ جِدًّا » (Ibn ʿArafa, dans al-Ḥaṭṭāb) ; la Mudawwana porte aussi « وَإِنِّي لَأُحِبُّ أَنْ يَكُونَ فِي جُلَّةِ الرُّمْحِ أَوْ الْحَرْبَةِ ». La fiche suit donc al-Mawwāq (n° 995).",
       "Complément — la prière funéraire. Al-Dasūqī, d'après al-Majmūʿ : « وَالْمَيِّتُ فِي الْجِنَازَةِ كَافٍ »."
     ],
     exemple: "À la mosquée, Nabil veut prier une prière surérogatoire près d'un passage fréquenté. Il pose devant lui un bâton épais, haut d'une coudée, bien calé ; un fouet ou une corde posés à terre ne suffiraient pas.",
@@ -542,7 +546,7 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "532–533" },
     alertes: [
-      "Mawāhib (569/532) : « وَإِنِّي لَا أُحِبُّ أَنْ يَكُونَ فِي جِلَّةِ الرُّمْحِ » ; al-Mawwāq (21611/440) : « لَأُحِبُّ » ; lecture d'al-Mawwāq retenue (n° 995).",
+      "Mawāhib (569/532) : « وَإِنِّي لَا أُحِبُّ أَنْ يَكُونَ فِي جِلَّةِ الرُّمْحِ » ; al-Mawwāq (21611/440) : « لَأُحِبُّ » ; lecture d'al-Mawwāq retenue, confirmée par la Mudawwana, t. 1, p. 202 (587/90) (n° 995).",
       "« ذِرَاع » : le glossaire général garde une définition liée à un autre passage ; la fiche donne celle d'al-Dasūqī.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 246 (Shamela 21604, page 245)."
     ],
@@ -597,9 +601,9 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "533–534" },
     alertes: [
-      "Matn : le « ص » de Mawāhib (569/532) porte les noms au nominatif et « الْمُحْرِمِ » ; la fiche suit al-Dardīr (21604/245) et al-Kharashī (91/278) : génitif et « الْمَحْرَمِ » (n° 994).",
+      "Matn : le « ص » de Mawāhib (569/532) porte les noms au nominatif et « الْمُحْرِمِ » ; la fiche suit al-Dardīr (21604/245) et al-Kharashī (91/278) : génitif et « الْمَحْرَمِ » ; az-Zurqānī (14297/369) l'entend de même, de la parenté, du lait ou de l'alliance (n° 994).",
       "Qualification : « makruh » d'après al-Dardīr (« فَيُكْرَهُ فِي الْجَمِيعِ ») pour ce qui est réprouvé ; la fiche porte surtout sur ce qui ne vaut pas sutra.",
-      "Al-Dardīr écrit « لِخَوْفِ وَزَوَالِهَا » ; le « و » paraît de trop (lire : khawfi zawâlihâ, la crainte qu'elle s'en aille) ; sans témoin, non corrigé dans la citation (n° 996).",
+      "Al-Dardīr écrit « لِخَوْفِ وَزَوَالِهَا » ; le « و » paraît de trop (lire : khawfi zawâlihâ, la crainte qu'elle s'en aille) ; non corrigé dans la citation, mais Minaḥ al-Jalīl (21614/245) appuie ce sens : « وَإِمَّا لِعَدَمِ ثُبُوتِهَا كَالشَّاةِ » (n° 996).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 246 (Shamela 21604, page 245)."
     ],
     verification: "verifie"
@@ -667,6 +671,442 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 246–247 (Shamela 21604, pages 245–246)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-124 */
+  /* Unité 125 */
+  {
+    id: "sal-01-06-36",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 36,
+    titre: "Le silence de qui suit l'imam, même si l'imam se tait",
+    titre_ar: "وَإِنْصَاتُ مُقْتَدٍ وَلَوْ سَكَتَ إمَامُهُ",
+    objectif: "Savoir se taire derrière l'imam dans les prières récitées à voix haute, y compris quand on ne l'entend pas.",
+    matn: "وَإِنْصَاتُ مُقْتَدٍ وَلَوْ سَكَتَ إمَامُهُ",
+    regle_pratique: "Derrière un imam, dans une prière récitée à voix haute, on se tait : on ne récite ni la Fātiḥa ni une sourate, même pendant les silences de l'imam et même si on ne l'entend pas.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Réciter derrière l'imam dans une prière à voix haute est réprouvé (al-Dardīr : « فَتُكْرَهُ قِرَاءَتُهُ وَلَوْ لَمْ يَسْمَعْهُ ») ; les textes lus ne disent pas que la prière en soit annulée."
+    },
+    explication: "C'est la quinzième sunna chez al-Dardīr : « إنْصَاتُ مُقْتَدٍ … لِقِرَاءَةِ إمَامِهِ فِي صَلَاةٍ جَهْرِيَّةٍ ». Elle vaut même si l'imam se tait, « بَيْنَ تَكْبِيرٍ وَفَاتِحَةٍ أَوْ بَيْنَ فَاتِحَةٍ وَسُورَةٍ », ou si on ne l'entend pas. Al-Dasūqī ajoute : même si l'imam récite à voix basse, exprès ou par oubli, dans une prière qui se récite à voix haute.\n\nLe mot إِنْصَات (inṣât) désigne ici le silence, pas l'écoute. Al-ʿAdawī l'explique : on n'écoute rien quand l'imam se tait ; « بَلْ الْمُرَادُ بِهِ السُّكُوتُ ».\n\nAl-Ḥaṭṭāb cite Zarrūq sur la récitation de celui qui suit l'imam : « لِأَنَّهَا سَاقِطَةٌ بَلْ مَكْرُوهَةٌ » ; at-Tawḍīḥ dit aussi qu'elle est réprouvée dans une prière à voix haute. Il pose ensuite la question de celui qui n'entend pas l'imam, et rapporte les avis. Zarrūq : « وَالْمَشْهُورُ لَا يَقْرَأُ إذَا لَمْ يَسْمَعْ قِرَاءَةَ الْإِمَامِ ».",
+    aqwal: [
+      { auteur: "Avis répandu, d'après al-Dasūqī", avis: "Le silence de celui qui suit l'imam est une sunna.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (par al-Dasūqī)", avis: "Ce silence est obligatoire.", statut: "qawl" },
+      { auteur: "Avis répandu, d'après Zarrūq (par al-Ḥaṭṭāb)", avis: "On ne récite pas, même si on n'entend pas l'imam.", statut: "mashhur" },
+      { auteur: "Abū Muṣʿab (par Zarrūq, dans al-Ḥaṭṭāb)", avis: "Celui qui n'entend pas la récitation récite pour lui-même.", statut: "qawl" },
+      { auteur: "Ibn Farḥūn (par al-Ḥaṭṭāb)", avis: "Celui qui est à un endroit où il n'entend pas l'imam peut réciter.", statut: "qawl" },
+      { auteur: "Ibn Qaddāḥ (par al-Ḥaṭṭāb)", avis: "Le vendredi, celui qui n'entend pas l'imam et craint les pensées obsédantes récite ; al-Burzulī n'y voit qu'une préférence, l'avis répandu étant de se taire.", statut: "qawl" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Ce qui est connu dans l'école : on ne récite pas quand l'imam se tait.", statut: "non_precise" },
+      { auteur: "Mālik, transmis par Ibn Nāfiʿ (par al-Bājī, dans al-Mawwāq)", avis: "Si l'imam se tait entre le takbīr et la récitation, on récite la Fātiḥa à ce moment.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : silence dans la prière à voix haute, même si l'imam se tait ou si on ne l'entend pas ; y réciter est réprouvé.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Rāshid : à la prière du vendredi, « أَنَّهُ يَجِبُ الْإِنْصَاتُ وَإِنْ لَمْ يَسْمَعْ ».",
+      "Al-Ḥaṭṭāb, d'après Ibn Nājī, sur la Risāla : on se tait même sans entendre la voix de l'imam, « وَهُوَ كَذَلِكَ عَلَى الْمَنْصُوصِ »."
+    ],
+    divergences: [
+      "Point à comparer — la transmission d'Ibn Nāfiʿ. Al-Ḥaṭṭāb : Sanad y voit un avis opposé, « فَحَمَلَ رِوَايَةَ ابْنِ نَافِعٍ عَلَى الْخِلَافِ », ce qui n'est pas ce que suppose at-Tawḍīḥ. Al-Bunānī : at-Tawḍīḥ la donne comme une précision de la règle, ce qui est aussi l'apparence chez Ibn ʿArafa. Al-Dasūqī : Khalīl la rejette ici par son « وَلَوْ ».",
+      "Complément — une exception. Al-Dasūqī : la récitation est réprouvée « مَا لَمْ يَقْصِدْ بِهَا الْخُرُوجَ مِنْ خِلَافِ الشَّافِعِيِّ وَإِلَّا فَلَا كَرَاهَةَ » : pas de réprobation pour qui veut sortir du désaccord avec ash-Shāfiʿī."
+    ],
+    exemple: "Au maghrib, Karim prie au dernier rang et n'entend presque pas l'imam. Il garde le silence pendant toute la récitation de l'imam à voix haute ; il ne profite pas non plus du court silence de l'imam après la Fātiḥa pour la réciter à son tour.",
+    erreurs_frequentes: [
+      "Réciter la Fātiḥa pendant les silences de l'imam dans une prière à voix haute.",
+      "Croire qu'on doit réciter dès qu'on n'entend plus l'imam : l'avis répandu est de se taire.",
+      "Garder le silence aussi dans les prières à voix basse : là, il est recommandé de réciter (fiche suivante)."
+    ],
+    termes: [
+      { ar: "إِنْصَات", translit: "inṣât", def: "Ici : silence de celui qui suit l'imam, qui ne récite pas, qu'il entende l'imam ou non." },
+      { ar: "صَلَاةٌ جَهْرِيَّةٌ", translit: "ṣalâtoun jahriyya", def: "Prière où l'imam récite à voix haute." }
+    ],
+    quiz: [
+      { q: "Mise en situation : au maghrib, Karim est loin de l'imam et ne l'entend pas réciter. Que fait-il, selon l'avis répandu ?", choix: ["Il récite la Fātiḥa à voix basse", "Il récite à voix haute", "Il se tait", "Il quitte le groupe"], bonne: 2, explication: "Zarrūq : « وَالْمَشْهُورُ لَا يَقْرَأُ إذَا لَمْ يَسْمَعْ قِرَاءَةَ الْإِمَامِ »." },
+      { q: "Selon al-Dardīr, que vaut la récitation derrière l'imam dans une prière à voix haute ?", choix: ["Elle est réprouvée", "Elle est obligatoire", "Elle est recommandée", "Elle annule la prière"], bonne: 0, explication: "« فَتُكْرَهُ قِرَاءَتُهُ وَلَوْ لَمْ يَسْمَعْهُ »." },
+      { q: "Selon al-ʿAdawī, que désigne ici le mot inṣât ?", choix: ["L'écoute attentive", "La récitation à voix basse", "L'invocation", "Le silence"], bonne: 3, explication: "« بَلْ الْمُرَادُ بِهِ السُّكُوتُ »." },
+      { q: "Quel avis Khalīl rejette-t-il en disant « même si son imam se tait » ?", choix: ["Celui de Saḥnūn", "La transmission d'Ibn Nāfiʿ d'après Mālik", "Celui de Sanad", "Celui de Zarrūq"], bonne: 1, explication: "Al-Dasūqī : « وَرَدَّ الْمُصَنِّفُ بِلَوْ عَلَى رِوَايَةِ ابْنِ نَافِعٍ عَنْ مَالِكٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "536" },
+    alertes: [
+      "Mawāhib (569/535) : la fin de la phrase d'al-Burzulī (« وَعَلَى الْمَشْهُورِ يَصْمُتُ … ») est altérée dans l'édition ; son sens, se taire, est clair (n° 997).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 247 (Shamela 21604, page 246)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-36b",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 36,
+    titre: "Réciter derrière l'imam dans les prières à voix basse",
+    titre_ar: "وَنُدِبَتْ إنْ أَسَرَّ",
+    objectif: "Savoir que celui qui suit l'imam récite dans les prières à voix basse.",
+    matn: "وَنُدِبَتْ إنْ أَسَرَّ",
+    regle_pratique: "Derrière un imam, dans une prière récitée à voix basse, il est recommandé de réciter soi-même la Fātiḥa et la sourate, assez bas, mais en s'entendant.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Acte recommandé pour celui qui suit l'imam ; les textes lus ne mentionnent aucune conséquence de son omission."
+    },
+    explication: "Ce segment manque au « ص » de Mawāhib : al-Ḥaṭṭāb ne le commente pas à part.\n\nAl-Dardīr : « (وَنُدِبَتْ) قِرَاءَتُهُ (إنْ أَسَرَّ) الْإِمَامُ أَيْ إنْ كَانَتْ الصَّلَاةُ سَرِيَّةً ». Il s'agit de la prière à voix basse, صَلَاةٌ سِرِّيَّةٌ (ṣalâtoun sirriyya), et non de toute récitation à voix basse de l'imam. D'où sa remarque : « وَلَوْ قَالَ فِي السِّرِّيَّةِ لَكَانَ أَقْعَدَ ». Al-Dasūqī précise les deux cas :\n– si l'imam récite à voix basse dans une prière à voix haute, celui qui le suit ne récite pas ;\n– si l'imam récite à voix haute dans une prière à voix basse, celui qui le suit récite quand même.\n\nAl-Dardīr recommande aussi de s'entendre soi-même : « وَنُدِبَ فِي السِّرِّيَّةِ أَنْ يُسْمِعَ نَفْسَهُ ». Al-Kharashī : ce qu'on récite est « الْفَاتِحَةِ أَوْ السُّورَةِ فِي مَحَلِّهَا ».",
+    aqwal: [
+      { auteur: "Avis répandu, d'après Ibn ʿArafa (par al-Mawwāq)", avis: "Réciter la Fātiḥa dans la prière à voix basse est recommandé à celui qui suit l'imam.", statut: "mashhur" },
+      { auteur: "Ibn al-ʿArabī (par Ibn Farḥūn, dans al-Ḥaṭṭāb)", avis: "L'avis correct est que cette récitation est obligatoire dans la prière à voix basse.", statut: "qawl" },
+      { auteur: "ʿIyāḍ (par al-Mawwāq)", avis: "Celui qui suit l'imam récite à voix basse là où l'imam récite à voix basse, et ne récite pas là où il récite à voix haute.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : réciter est recommandé dans la prière à voix basse.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — recommandé ou obligatoire. Al-Ḥaṭṭāb rapporte, dans le segment précédent, l'avis d'Ibn al-ʿArabī, « الصَّحِيحُ وُجُوبُهَا فِي السِّرِّيَّةِ » ; al-Dardīr et Ibn ʿArafa s'en tiennent à la recommandation.",
+      "Complément — pourquoi s'entendre soi-même. Az-Zurqānī : pour sortir de l'avis d'ash-Shāfiʿī, selon qui remuer la langue ne suffit pas."
+    ],
+    exemple: "Au ẓuhr, Amine prie derrière l'imam. Il récite lui-même la Fātiḥa, puis une sourate, assez bas pour ne pas gêner son voisin, mais en s'entendant.",
+    erreurs_frequentes: [
+      "Se taire derrière l'imam au ẓuhr ou au ʿaṣr comme dans une prière à voix haute.",
+      "Réciter parce que l'imam a baissé la voix par oubli dans une prière à voix haute : c'est la nature de la prière qui compte.",
+      "Réciter en pensée seulement : il est recommandé de s'entendre."
+    ],
+    termes: [
+      { ar: "صَلَاةٌ سِرِّيَّةٌ", translit: "ṣalâtoun sirriyya", def: "Prière où la récitation se fait à voix basse." }
+    ],
+    quiz: [
+      { q: "Mise en situation : au ʿaṣr, Amine prie derrière l'imam. Que lui est-il recommandé ?", choix: ["De réciter lui-même, à voix basse", "De se taire", "De réciter à voix haute", "De répéter après l'imam"], bonne: 0, explication: "Al-Dardīr : « (وَنُدِبَتْ) قِرَاءَتُهُ … إنْ كَانَتْ الصَّلَاةُ سَرِيَّةً »." },
+      { q: "L'imam récite à voix basse, par oubli, dans une prière à voix haute. Celui qui le suit récite-t-il, selon al-Dasūqī ?", choix: ["Oui, toujours", "Oui, la Fātiḥa seulement", "Non", "Oui, à voix haute"], bonne: 2, explication: "Al-Dasūqī, sur ce cas : « وَلَيْسَ كَذَلِكَ كَمَا مَرَّ » : seule compte la nature de la prière." },
+      { q: "Selon Ibn al-ʿArabī, cité par al-Ḥaṭṭāb, que vaut cette récitation ?", choix: ["Elle est réprouvée", "Elle est obligatoire", "Elle est interdite", "Elle est indifférente"], bonne: 1, explication: "« الصَّحِيحُ وُجُوبُهَا فِي السِّرِّيَّةِ »." },
+      { q: "Selon al-Dardīr, comment récite-t-on dans ce cas ?", choix: ["En pensée seulement", "Assez haut pour le voisin", "Comme on veut, aucune manière n'est préférée", "De façon à s'entendre soi-même"], bonne: 3, explication: "« وَنُدِبَ فِي السِّرِّيَّةِ أَنْ يُسْمِعَ نَفْسَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "536" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/535) ; matn d'après al-Dardīr (21604/246), al-Kharashī (91/279), al-Mawwāq (21611/444) et Ibn Ghāzī (14605/71). Il était joint à sal-01-06-37 dans le plan ; séparé à l'unité 125, car c'est une autre règle.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 247 (Shamela 21604, page 246)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-37",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 37,
+    titre: "Recommandé : lever les mains au takbīr d'entrée",
+    titre_ar: "كَرَفْعِ يَدَيْهِ مَعَ إحْرَامِهِ حِينَ شُرُوعِهِ",
+    objectif: "Savoir quand et comment lever les mains en entrant en prière.",
+    matn: "كَرَفْعِ يَدَيْهِ مَعَ إحْرَامِهِ حِينَ شُرُوعِهِ",
+    regle_pratique: "Au takbīr d'entrée, il est recommandé de lever les deux mains à hauteur des épaules, au moment où l'on commence à dire « Allāhu akbar » ; on ne les lève à aucun autre moment de la prière.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Acte recommandé ; aucune conséquence n'est mentionnée s'il est omis. Lever les mains avant le takbīr ou après est réprouvé (al-Dasūqī : « وَكُرِهَ رَفْعُهُمَا قَبْلَ التَّكْبِيرِ أَوْ بَعْدَهُ »)."
+    },
+    explication: "Khalīl commence ici les actes recommandés de la prière. Al-Dardīr : tout fidèle lève les mains « حَذْوَ مَنْكِبَيْهِ », à hauteur des épaules (مَنْكِب, mankib), « (مَعَ إحْرَامِهِ) فَقَطْ لَا مَعَ رُكُوعِهِ وَلَا رَفْعِهِ وَلَا مَعَ قِيَامٍ مِنْ اثْنَتَيْنِ » : ni à l'inclinaison, ni en s'en relevant, ni en se levant après deux rakʿas. Le moment est « (حِينَ شُرُوعِهِ) فِي التَّكْبِيرِ لَا قَبْلَهُ كَمَا يَفْعَلُهُ أَكْثَرُ الْعَوَامّ ». On découvre les mains et on les laisse redescendre avec calme.\n\nLa position des mains est discutée. Al-Dasūqī rapporte trois descriptions :\n– à plat, le dos vers le ciel, comme celui qui craint (صِفَةُ الرَّاهِبِ, ṣifatou r-râhib) : Saḥnūn ; c'est celle que donne al-Dardīr ;\n– à plat, les paumes vers le ciel, comme celui qui demande : ʿIyāḍ ;\n– dressées, les paumes à hauteur des épaules et les doigts à hauteur des oreilles, comme celui qui rejette une chose (صِفَةُ النَّابِذِ, ṣifatou n-nâbidh) : Zarrūq ; al-Māzirī la dit répandue.\n\nAl-Ḥaṭṭāb cite at-Tawḍīḥ sur le moment, « عِنْدَ الْأَخْذِ فِي التَّكْبِيرِ », puis Sanad sur la façon de redescendre les mains.",
+    aqwal: [
+      { auteur: "Mālik, la plus répandue des transmissions (al-Ikmāl, par al-Mawwāq)", avis: "On ne lève les mains qu'à l'ouverture de la prière.", statut: "mashhur" },
+      { auteur: "Mālik, autre transmission (al-Ikmāl, par al-Mawwāq)", avis: "On les lève à l'ouverture, à l'inclinaison et en s'en relevant ; transmission dite elle aussi « مَشْهُورَةٌ عَنْ مَالِكٍ ».", statut: "qawl" },
+      { auteur: "Mālik, autre transmission (Ibn Shaʿbān, Ibn Khuwayz Mandād, Ibn al-Qaṣṣār, par al-Mawwāq)", avis: "On ne les lève à aucun moment.", statut: "qawl" },
+      { auteur: "Khalīl, dans at-Tawḍīḥ (par al-Bunānī et al-Dasūqī)", avis: "Il paraît qu'on les lève à l'entrée, à l'inclinaison, en s'en relevant et en se levant après deux rakʿas, en raison des hadiths authentiques.", statut: "qawl" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Lever les mains à l'entrée est un mérite (faḍīla) ; il rapporte aussi que ce serait une sunna.", statut: "non_precise" },
+      { auteur: "Al-Māzirī (par al-Mawwāq)", avis: "Mains dressées, paumes à hauteur des épaules, doigts à hauteur des oreilles.", statut: "mashhur" },
+      { auteur: "Saḥnūn (par al-Mawwāq et al-Dasūqī)", avis: "Mains à plat, paumes vers la terre ; préféré par « عج » et suivi par al-Dardīr.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (par al-Dasūqī ; selon al-Mawwāq, il ne fait que le rapporter)", avis: "Mains à plat, paumes vers le ciel.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : lever les mains au seul takbīr d'entrée, en le commençant. Pour la position des mains, al-Dardīr donne celle de Saḥnūn ; al-Dasūqī rapporte que d'autres préfèrent celle d'al-Māzirī, sans trancher.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Redescendre les mains. Al-Ḥaṭṭāb, d'après Sanad : « لَمْ أَرَ فِيهِ نَصًّا وَالْأَظْهَرُ عِنْدِي أَنْ يُرْسِلَهُمَا حَالَ التَّكْبِيرِ », et avec douceur.",
+      "Découvrir les mains. Al-Ḥaṭṭāb, d'après an-Nawādir : « وَاسْتَحَبَّ مَالِكٌ أَنْ يَكْشِفَ يَدَيْهِ عِنْدَ الْإِحْرَامِ » ; les lever sous le vêtement par paresse est blâmé, mais la prière est valide (Sanad).",
+      "Les manches longues. Al-Ḥaṭṭāb, d'après al-Burzulī : celui qui prie sans jamais sortir les mains de ses longues manches a une prière « صَحِيحَةٌ مَعَ كَرَاهَةٍ »."
+    ],
+    divergences: [
+      "Point à comparer — la position des mains. Al-Dardīr : le dos vers le ciel (Saḥnūn). Al-Kharashī : mains dressées, « عَلَى صُورَةِ النَّابِذِ لِلشَّيْءِ لَا عَلَى صُورَةِ الرَّاهِبِ ». Al-Dasūqī : al-Māzirī dit répandue la position dressée, « وَرَجَّحَهُ اللَّقَانِيُّ أَيْضًا ». Az-Zurqānī tient la position de Saḥnūn pour celle de l'école, d'après al-Fākihānī ; al-Bunānī le conteste.",
+      "Point à comparer — les autres moments. Al-Dasūqī dit de la levée au seul takbīr d'entrée : « وَهُوَ الَّذِي عَلَيْهِ عَمَلُ أَكْثَرِ الْأَصْحَابِ » ; al-Ikmāl, dans al-Mawwāq, dit de la transmission opposée que beaucoup de disciples de Mālik l'ont suivie.",
+      "Complément — la femme. La Mudawwana : « وَالْمَرْأَةُ فِي ذَلِكَ بِمَنْزِلَةِ الرَّجُلِ » ; az-Zurqānī : c'est l'avis répandu, mais al-Qarāfī dit qu'elle lève les mains moins haut que l'homme, par consensus."
+    ],
+    exemple: "Bilal entre en prière. Il sort les mains de ses manches, et, en commençant « Allāhu akbar », les lève à hauteur des épaules, puis les laisse redescendre avec calme. Il ne les lève plus, ni pour s'incliner ni pour se redresser.",
+    erreurs_frequentes: [
+      "Lever les mains avant de commencer le takbīr, ou une fois qu'il est fini : c'est réprouvé.",
+      "Garder les mains sous le vêtement par paresse : c'est blâmé.",
+      "Croire que la prière de celui qui lève aussi les mains à l'inclinaison est mauvaise : une transmission de Mālik le rapporte."
+    ],
+    termes: [
+      { ar: "مَنْكِب", translit: "mankib", def: "Épaule." },
+      { ar: "صِفَةُ الرَّاهِبِ", translit: "ṣifatou r-râhib", def: "Position des mains à plat, le dos vers le ciel et les paumes vers la terre, comme celui qui craint." },
+      { ar: "صِفَةُ النَّابِذِ", translit: "ṣifatou n-nâbidh", def: "Position des mains dressées, paumes à hauteur des épaules et doigts à hauteur des oreilles, comme celui qui rejette une chose." }
+    ],
+    quiz: [
+      { q: "Selon al-Dardīr, à quel moment de la prière lève-t-on les mains ?", choix: ["À chaque takbīr", "Au seul takbīr d'entrée", "À l'inclinaison seulement", "En saluant"], bonne: 1, explication: "« (مَعَ إحْرَامِهِ) فَقَطْ لَا مَعَ رُكُوعِهِ وَلَا رَفْعِهِ »." },
+      { q: "Jusqu'à quelle hauteur lève-t-on les mains, selon al-Dardīr ?", choix: ["Le nombril", "Le sommet de la tête", "La poitrine", "Les épaules"], bonne: 3, explication: "« حَذْوَ مَنْكِبَيْهِ »." },
+      { q: "Mise en situation : Bilal lève les mains, les redescend, puis dit « Allāhu akbar ». Qu'en dit al-Dasūqī ?", choix: ["C'est réprouvé", "C'est recommandé", "Sa prière est nulle", "C'est obligatoire"], bonne: 0, explication: "« وَكُرِهَ رَفْعُهُمَا قَبْلَ التَّكْبِيرِ أَوْ بَعْدَهُ »." },
+      { q: "Selon Sanad, cité par al-Ḥaṭṭāb, quand redescend-on les mains ?", choix: ["Après la Fātiḥa", "À l'inclinaison", "Pendant le takbīr", "On ne les redescend pas"], bonne: 2, explication: "« وَالْأَظْهَرُ عِنْدِي أَنْ يُرْسِلَهُمَا حَالَ التَّكْبِيرِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "536–537" },
+    alertes: [
+      "Al-Kharashī (91/279) décrit la position de « celui qui demande » avec les mots de celle de « celui qui rejette » ; al-ʿAdawī le relève. La fiche suit al-Dasūqī et al-Mawwāq (n° 998).",
+      "Al-Dardīr (21604/246) écrit « فَلَا يَدْفَعُ بِهِمَا إمَامَهُ » ; le dernier mot doit se lire amāmahu, « devant lui », comme chez az-Zurqānī (14297/371) : on ne pousse pas les mains en avant (n° 999).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 247 (Shamela 21604, page 246) ; témoin : la Mudawwana, t. 1, p. 165 (587/53)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-38",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 38,
+    titre: "Allonger la récitation au ṣubḥ, un peu moins au ẓuhr",
+    titre_ar: "وَتَطْوِيلُ قِرَاءَةٍ بِصُبْحٍ وَالظُّهْرُ تَلِيهَا",
+    objectif: "Savoir quelles sourates réciter au ṣubḥ et au ẓuhr, seul ou comme imam.",
+    matn: "وَتَطْوِيلُ قِرَاءَةٍ بِصُبْحٍ وَالظُّهْرُ تَلِيهَا",
+    regle_pratique: "Celui qui prie seul récite de préférence de longues sourates au ṣubḥ (à partir d'al-Ḥujurāt) et un peu moins longues au ẓuhr ; l'imam, lui, abrège, sauf si un groupe précis et capable lui demande d'allonger.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "La prière est valide : Ibn Rushd, par al-Ḥaṭṭāb, dit de celui qui récite al-Ikhlāṣ au ṣubḥ : « تُجْزِئُهُ صَلَاتُهُ بِإِجْمَاعٍ »."
+    },
+    explication: "Al-Dardīr : au ṣubḥ, on récite « مِنْ طِوَالِ الْمُفَصَّلِ إلَّا لِضَرُورَةٍ أَوْ خَوْفِ خُرُوجِ وَقْتٍ ». Le مُفَصَّل (moufaṣṣal) est la dernière partie du Coran, ainsi nommée « لِكَثْرَةِ الْفَصْلِ بَيْنَ سُوَرِهِ ». Il commence à la sourate al-Ḥujurāt, « عَلَى الْمُعْتَمَدِ » (al-Dasūqī). Ses longues sourates, طِوَالُ الْمُفَصَّلِ (ṭiwâlou l-moufaṣṣal), vont de là jusqu'à ʿAbasa, non comprise (al-ʿAdawī).\n\nLe ẓuhr vient juste après : au ṣubḥ, les plus longues de ces sourates ; au ẓuhr, les plus courtes d'entre elles (al-Dasūqī : « وَفِي الظُّهْرِ مِنْ أَقْصَرِ طِوَالِ الْمُفَصَّلِ »).\n\nCela vaut pour celui qui prie seul. L'imam doit plutôt abréger. Il n'allonge que sous quatre conditions (al-Dardīr et al-Dasūqī) : le groupe est précis ; il a demandé l'allongement ; l'imam sait qu'il le supporte ; il sait ou pense qu'aucun n'a d'empêchement.\n\nAl-Ḥaṭṭāb cite Ibn al-Munayyir, qui donne pour exemple les sourates commençant par « Ḥā Mīm », tant qu'on ne craint pas que le jour ne s'éclaire.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Les prières à la récitation la plus longue sont le ṣubḥ et le ẓuhr.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Kharashī) ; Yaḥyā (par al-Mawwāq)", avis: "Le ṣubḥ est plus long que le ẓuhr.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Mawwāq et al-Kharashī)", avis: "Le ẓuhr est comme le ṣubḥ.", statut: "qawl" },
+      { auteur: "Avis rapportés par at-Tādilī (dans al-Ḥaṭṭāb)", avis: "Celui qui commence une longue sourate puis change d'avis : il doit la finir ; il ne le doit pas ; il ne le doit que s'il l'a vouée. Ibn Nājī ne connaît pas de texte là-dessus.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : allonger au ṣubḥ, le ẓuhr un peu moins ; l'imam abrège, sauf demande d'un groupe précis.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Se tromper de longueur. Al-Ḥaṭṭāb, d'après Ibn ʿArafa (transmission d'Ibn Ḥabīb) : celui qui commence une courte sourate à la place d'une longue la quitte ; s'il l'a finie, il en ajoute une autre ; s'il s'est incliné, il n'a pas de prosternation à faire.",
+      "Le temps qui presse. Al-Ḥaṭṭāb, d'après al-Bājī : si la longueur de la récitation fait accomplir une rakʿa hors de son temps, on l'allège."
+    ],
+    divergences: [
+      "Point à comparer — le début du moufaṣṣal. Al-Dasūqī : al-Ḥujurāt, « عَلَى الْمُعْتَمَدِ » ; al-ʿAdawī : « وَهُوَ الرَّاجِحُ ». Al-Kharashī cite aussi ash-Shūrā ; al-Mawwāq, d'après an-Nawādir, trois autres débuts : la sourate qui s'ouvre par alladhīna kafarū, Ṣād, ar-Raḥmān.",
+      "Point à comparer — le ẓuhr. Al-Dasūqī : les plus courtes des longues sourates ; Minaḥ al-Jalīl : « مِنْ وَسَطِ الْمُفَصَّلِ », les sourates moyennes.",
+      "Point à comparer — l'imam qui ignore l'état de son groupe. Selon « عب », mieux vaut alléger ; al-ʿAdawī juge plus apparent que, si le groupe a demandé d'allonger, on le tient pour capable.",
+      "Complément — l'imam trop long. Al-Dasūqī : si l'imam allonge au-delà de l'usage et qu'on craint une perte ou un dommage grave, al-Māzirī permet de le quitter et d'achever seul ; ʿIyāḍ rapporte deux avis d'Ibn al-ʿArabī."
+    ],
+    exemple: "Salim prie seul le ṣubḥ, avec du temps devant lui : il récite une longue sourate, par exemple Qāf. Le lendemain, il dirige la prière dans une mosquée de passage : il choisit une récitation plus courte, car il ne connaît pas les fidèles.",
+    erreurs_frequentes: [
+      "Allonger comme imam sans que le groupe l'ait demandé.",
+      "Allonger au point de sortir du temps de la prière.",
+      "Croire nulle une prière du ṣubḥ faite avec une courte sourate : elle est valide."
+    ],
+    termes: [
+      { ar: "مُفَصَّل", translit: "moufaṣṣal", def: "Dernière partie du Coran, à partir de la sourate al-Ḥujurāt (avis retenu), nommée ainsi pour les nombreuses séparations entre ses sourates." },
+      { ar: "طِوَالُ الْمُفَصَّلِ", translit: "ṭiwâlou l-moufaṣṣal", def: "Les longues sourates du moufaṣṣal : d'al-Ḥujurāt jusqu'avant ʿAbasa." }
+    ],
+    quiz: [
+      { q: "Selon al-Dasūqī, par quelle sourate commence le moufaṣṣal, d'après l'avis retenu ?", choix: ["Yā-Sīn", "ʿAbasa", "Aḍ-Ḍuḥā", "Al-Ḥujurāt"], bonne: 3, explication: "« أَيْ وَأَوَّلِ الْمُفَصَّلِ عَلَى الْمُعْتَمَدِ », à propos d'al-Ḥujurāt, nommée par al-Dardīr." },
+      { q: "Mise en situation : Salim dirige le ṣubḥ dans une mosquée où il ne connaît personne. Que lui convient-il ?", choix: ["Réciter le plus long possible", "Abréger", "Réciter seulement la Fātiḥa", "Demander à chacun son avis"], bonne: 1, explication: "Al-Dardīr, sur l'imam : « فَيَنْبَغِي لَهُ التَّقْصِيرُ إلَّا أَنْ يَكُونَ إمَامًا بِجَمَاعَةٍ مُعَيَّنَةٍ وَطَلَبُوا مِنْهُ التَّطْوِيلَ »." },
+      { q: "Quelle est, d'après le matn, la prière qui suit le ṣubḥ pour la longueur ?", choix: ["Le maghrib", "Le ʿaṣr", "Le ẓuhr", "Le ʿishāʾ"], bonne: 2, explication: "« وَالظُّهْرُ تَلِيهَا »." },
+      { q: "Selon Ibn Rushd, que vaut le ṣubḥ de celui qui y récite al-Ikhlāṣ ?", choix: ["Sa prière est valide, par consensus", "Sa prière est nulle", "Il doit se prosterner pour l'oubli", "Il doit la refaire dans le temps"], bonne: 0, explication: "« تُجْزِئُهُ صَلَاتُهُ بِإِجْمَاعٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "537" },
+    alertes: [
+      "Matn : le « ص » de Mawāhib (569/536) porte « وَتَطْوِيلُ قِرَاءَةِ صُبْحٍ » et s'arrête là (de même al-Kharashī, az-Zurqānī et Ibn Ghāzī pour ces mots) ; la fiche suit al-Dardīr (21604/246) et al-Mawwāq (21611/445) (n° 1000).",
+      "Mawāhib (569/536) : la phrase d'Ibn al-Munayyir porte « الْأَسْفَارَ » pour l'éclaircissement du jour (al-isfār) ; elle est paraphrasée (n° 1001).",
+      "L'exemple de la sourate Qāf est une illustration : elle vient après al-Ḥujurāt, donc parmi les longues sourates.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 247 (Shamela 21604, page 246)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-38b",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 38,
+    titre: "L'abréger au maghrib et au ʿaṣr, moyenne au ʿishāʾ",
+    titre_ar: "وَتَقْصِيرُهَا بِمَغْرِبٍ وَعَصْرٍ كَتَوَسُّطٍ بِعِشَاءٍ",
+    objectif: "Savoir quelles sourates réciter au maghrib, au ʿaṣr et au ʿishāʾ.",
+    matn: "وَتَقْصِيرُهَا بِمَغْرِبٍ وَعَصْرٍ كَتَوَسُّطٍ بِعِشَاءٍ",
+    regle_pratique: "Au maghrib et au ʿaṣr, il est recommandé de réciter une sourate courte (d'aḍ-Ḍuḥā à la fin du Coran) ; au ʿishāʾ, une sourate moyenne (de ʿAbasa jusqu'avant aḍ-Ḍuḥā).",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Acte recommandé : réciter plus long est permis ; Zarrūq, par al-Ḥaṭṭāb, dit que les longues récitations rapportées au maghrib sont venues « لِبَيَانِ الْجَوَازِ »."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots, mais al-Ḥaṭṭāb en parle dans le segment précédent. Matn d'après al-Dardīr.\n\nAl-Dardīr, sur le maghrib et le ʿaṣr : « بِأَنْ يَقْرَأَ فِيهِمَا مِنْ قِصَارِهِ وَأَوَّلُهُ وَالضُّحَى » : ce sont les courtes sourates du moufaṣṣal, قِصَارُ الْمُفَصَّلِ (qiṣârou l-moufaṣṣal), à partir d'aḍ-Ḍuḥā. Sur le ʿishāʾ : « بِأَنْ يَقْرَأَ فِيهَا مِنْ وَسَطٍ وَأَوَّلُهُ مِنْ عَبَسَ » : les sourates moyennes, وَسَطُ الْمُفَصَّلِ (wasaṭou l-moufaṣṣal), de ʿAbasa à aḍ-Ḍuḥā (al-Kharashī), celle-ci non comprise.\n\nAl-Kharashī : c'est la règle quand on a le choix ; en cas de nécessité, comme en voyage, on allège selon ce qu'on peut.\n\nAz-Zurqānī en donne la raison : le temps du maghrib est étroit, et le ʿaṣr vient à une heure d'occupation.",
+    aqwal: [
+      { auteur: "Un autre que Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "On allège la récitation au ʿaṣr et au maghrib, et on la fait moyenne au ʿishāʾ.", statut: "non_precise" },
+      { auteur: "Mālik (par al-ʿAdawī et az-Zurqānī)", avis: "Maghrib et ʿaṣr sont égaux en brièveté ; Zarrūq dit cet avis répandu, al-Ḥaṭṭāb le conteste.", statut: "mashhur" },
+      { auteur: "Zarrūq (par al-Ḥaṭṭāb)", avis: "Ils ont en commun la brièveté, mais le ʿaṣr est un peu plus long.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (par al-ʿAdawī)", avis: "Le ʿaṣr est plus court que le maghrib.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : courtes sourates au maghrib et au ʿaṣr, moyennes au ʿishāʾ ; al-Dasūqī : les deux premières à égalité, « وَهُمَا سِيَّانِ فِي التَّقْصِيرِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn ʿArafa (transmission d'Ibn Ḥabīb) : « إنْ افْتَتَحَ فِي الْعَصْرِ طَوِيلَةً تَرَكَهَا وَإِنْ قَرَأَ نِصْفَهَا رَكَعَ ».",
+      "Al-Ḥaṭṭāb, d'après Zarrūq : le Prophète ﷺ a récité al-Aʿrāf, aṭ-Ṭūr et al-Mursalāt au maghrib, et les deux dernières sourates du Coran au ṣubḥ, pour montrer que c'est permis."
+    ],
+    divergences: [
+      "Point à comparer — maghrib et ʿaṣr. Zarrūq rapporte l'avis qu'ils sont égaux et le dit répandu ; al-Ḥaṭṭāb : « وَمَا شَهَرَهُ غَيْرُ مَشْهُورٍ ». Al-ʿAdawī suit Zarrūq : « وَالْمَشْهُورُ كَمَا قَالَ زَرُّوقٌ أَنَّهُمَا سَوَاءٌ وَهُوَ قَوْلُ مَالِكٍ » ; al-Dasūqī aussi les dit égaux."
+    ],
+    exemple: "Au maghrib, Yasmine récite al-ʿAṣr puis al-Ikhlāṣ, deux sourates courtes. Au ʿishāʾ, elle choisit une sourate moyenne, comme al-Aʿlā.",
+    erreurs_frequentes: [
+      "Réciter aussi long au maghrib qu'au ṣubḥ, en croyant que c'est mieux.",
+      "Croire interdit de réciter une longue sourate au maghrib : c'est permis.",
+      "Prendre au ʿishāʾ les mêmes sourates très courtes qu'au maghrib : la moyenne est préférée."
+    ],
+    termes: [
+      { ar: "قِصَارُ الْمُفَصَّلِ", translit: "qiṣârou l-moufaṣṣal", def: "Les courtes sourates du moufaṣṣal : d'aḍ-Ḍuḥā à la fin du Coran." },
+      { ar: "وَسَطُ الْمُفَصَّلِ", translit: "wasaṭou l-moufaṣṣal", def: "Les sourates moyennes du moufaṣṣal : de ʿAbasa jusqu'avant aḍ-Ḍuḥā." }
+    ],
+    quiz: [
+      { q: "Selon al-Dardīr, par quelle sourate commencent les courtes sourates du moufaṣṣal ?", choix: ["ʿAbasa", "Al-Ḥujurāt", "Aḍ-Ḍuḥā", "Al-Ikhlāṣ"], bonne: 2, explication: "« مِنْ قِصَارِهِ وَأَوَّلُهُ وَالضُّحَى »." },
+      { q: "Mise en situation : Yasmine prie seule le ʿishāʾ et a du temps. Que récite-t-elle de préférence ?", choix: ["Une sourate très longue", "La Fātiḥa seule", "Une sourate très courte", "Une sourate moyenne"], bonne: 3, explication: "« كَتَوَسُّطٍ بِعِشَاءٍ »." },
+      { q: "Selon al-Dasūqī, lequel du maghrib et du ʿaṣr a la récitation la plus courte ?", choix: ["Ils sont égaux", "Le maghrib", "Le ʿaṣr", "Cela dépend de la saison"], bonne: 0, explication: "« وَهُمَا سِيَّانِ فِي التَّقْصِيرِ »." },
+      { q: "D'après Zarrūq, pourquoi le Prophète ﷺ a-t-il parfois récité de longues sourates au maghrib ?", choix: ["Parce que c'est obligatoire", "Pour montrer que c'est permis", "Parce que le temps était long", "Parce qu'on le lui avait demandé"], bonne: 1, explication: "« إنَّمَا وَرَدَ لِبَيَانِ الْجَوَازِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "537" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; matn d'après al-Dardīr (21604/246), al-Kharashī (91/280) et Ibn Ghāzī (14605/71).",
+      "Les sourates de l'exemple sont une illustration, choisies selon les limites données par al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 247 (Shamela 21604, page 246)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-39",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 39,
+    titre: "La deuxième rakʿa plus courte que la première",
+    titre_ar: "وَثَانِيَةٍ عَنْ أُولَى",
+    objectif: "Savoir répartir la récitation entre les deux premières rakʿas et dans quel ordre choisir les sourates.",
+    matn: "وَثَانِيَةٍ عَنْ أُولَى",
+    regle_pratique: "Dans une prière obligatoire, il est recommandé que la récitation de la deuxième rakʿa soit un peu plus courte que celle de la première ; la faire beaucoup plus courte, ou plus longue, est réprouvé.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "La prière reste valide : al-Jazūlī, par al-Ḥaṭṭāb, dit de celui qui réduit la deuxième à la moitié : « أَجْزَأَهُ وَلَكِنَّهُ فَعَلَ مَكْرُوهًا »."
+    },
+    explication: "Al-Dardīr : il est recommandé d'abréger la récitation de la deuxième rakʿa par rapport à la première, « فِي فَرْضٍ ». Puis : « وَتُكْرَهُ الْمُبَالَغَةُ فِي التَّقْصِيرِ فَالْأَقَلِّيَّةُ بِالرُّبُعِ فَدُونَ » : on retire un quart ou moins. Une deuxième rakʿa plus longue est réprouvée ; l'égalité entre les deux est « خِلَافُ الْأَوْلَى فِيمَا يَظْهَرُ », c'est-à-dire moins bien, sans être réprouvée.\n\nFaut-il abréger la récitation ou le temps ? Pour al-Dardīr, la récitation : al-Dasūqī en déduit que celui qui récite moins dans la deuxième, mais plus lentement, a fait l'acte recommandé, même si elle dure plus longtemps. Pour d'autres, c'est la durée qui compte.\n\nAl-Ḥaṭṭāb cite Yūsuf ibn ʿUmar : réciter plus long dans la deuxième est réprouvé, et beaucoup plus court aussi, « حَتَّى يَكُونَ نِصْفَهَا أَوْ دُونَ ذَلِكَ ». Dans la prière surérogatoire, d'après al-Madkhal, celui qui y trouve de la douceur peut allonger.\n\nAl-Ḥaṭṭāb ajoute la question de l'ordre des sourates : vaut-il mieux réciter dans la deuxième une sourate placée après celle de la première ? Il y a deux transmissions de Mālik ; Ibn Ḥabīb, Ibn ʿAbd al-Ḥakam et Ibn Rushd le préfèrent, mais « وَالْأَمْرُ فِي ذَلِكَ وَاسِعٌ » (Ibn Rushd).",
+    aqwal: [
+      { auteur: "Al-Wāḍiḥa (citée par al-Mawwāq)", avis: "Abréger la deuxième rakʿa est recommandé.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī (par al-Mawwāq)", avis: "La première rakʿa est plus longue que la deuxième dans la Loi ; les faire égales est une grave ignorance.", statut: "non_precise" },
+      { auteur: "Al-Mukhtaṣar (cité par al-Mawwāq)", avis: "Il n'y a pas de mal à ce que la deuxième rakʿa d'une prière obligatoire soit plus longue que la première.", statut: "qawl" },
+      { auteur: "Rāshid (par al-Kharashī)", avis: "On retire un quart de la récitation, ou moins.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb, Ibn ʿAbd al-Ḥakam, Ibn Rushd ; al-Jallāb (par at-Tawḍīḥ, dans al-Ḥaṭṭāb)", avis: "Réciter dans la deuxième rakʿa une sourate placée après celle de la première est meilleur (une des deux transmissions de Mālik).", statut: "non_precise" },
+      { auteur: "Mālik, transmis par Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "Réciter dans la deuxième une sourate placée avant : pas de mal, « هَذَا كُلُّهُ سَوَاءٌ ».", statut: "non_precise" },
+      { auteur: "Avis répandu, d'après al-Burzulī (par al-Ḥaṭṭāb)", avis: "Réciter dans la deuxième une sourate placée avant n'est pas réprouvé ; répéter la même sourate l'est.", statut: "mashhur" },
+      { auteur: "Al-Bājī (par Ibn ʿArafa, dans al-Ḥaṭṭāb)", avis: "Réciter dans la deuxième une sourate placée avant celle de la première est réprouvé.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : deuxième rakʿa un peu plus courte dans la prière obligatoire ; trop courte ou plus longue : réprouvé ; égale : moins bien. Pour l'ordre des sourates : non confirmé (non traité dans le passage lu d'al-Dardīr et d'al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Après an-Nās. Al-Ḥaṭṭāb, d'après al-Burzulī : celui qui a récité la dernière sourate dans la première rakʿa récite dans la deuxième une sourate placée avant, « وَلَا يُكَرِّرُهَا ».",
+      "Répéter la même sourate. Al-Ḥaṭṭāb, d'après Ibn ʿArafa : c'est réprouvé ; mais, selon une transmission d'Ibn Ḥabīb, celui qui s'en aperçoit l'achève.",
+      "L'ordre dans une même rakʿa. Al-Ḥaṭṭāb, d'après ʿIyāḍ : d'une rakʿa à l'autre, réciter une sourate placée avant est permis sans désaccord ; ce n'est réprouvé que « فِي رَكْعَةٍ وَاحِدَةٍ ».",
+      "Les deux prosternations. Al-Jazūlī, par al-Aqfahsī, n'a pas vu de texte sur la longueur de la seconde prosternation."
+    ],
+    divergences: [
+      "Point à comparer — abréger la récitation ou la durée. Al-Dardīr et al-Kharashī : la récitation. At-Tawḍīḥ, d'après al-ʿAdawī : la durée, même si l'on récite davantage dans la deuxième, « وَهُوَ الظَّاهِرُ » ; al-Dasūqī rapporte que certains ont jugé cet avis plus apparent.",
+      "Point à comparer — l'égalité. Al-Kharashī laisse la question ouverte, d'après al-Aqfahsī ; al-Dardīr : moins bien, sans réprobation ; Ibn al-ʿArabī, dans al-Mawwāq, la blâme sévèrement.",
+      "Point à comparer — une sourate placée avant. ʿIyāḍ ne connaît pas de désaccord sur sa permission ; al-Bājī la réprouve ; al-Lubāb range l'ordre inverse parmi les actes réprouvés ; al-Burzulī : l'avis répandu ne la réprouve pas."
+    ],
+    exemple: "Au ṣubḥ, Idris récite seul une sourate de quarante versets environ dans la première rakʿa, puis une autre, placée après elle dans le Coran et un peu plus courte, dans la deuxième. Il ne reprend pas la même sourate.",
+    erreurs_frequentes: [
+      "Réciter une longue sourate dans la première rakʿa et une toute petite dans la deuxième : c'est réprouvé.",
+      "Réciter plus long dans la deuxième rakʿa d'une prière obligatoire : c'est réprouvé.",
+      "Répéter la même sourate dans les deux rakʿas."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Selon al-Dardīr, de combien abrège-t-on la deuxième rakʿa ?", choix: ["D'un quart ou moins", "De la moitié", "Des trois quarts", "On ne l'abrège pas"], bonne: 0, explication: "« فَالْأَقَلِّيَّةُ بِالرُّبُعِ فَدُونَ »." },
+      { q: "Mise en situation : Idris récite la même sourate dans les deux rakʿas du ṣubḥ. Qu'en dit l'avis répandu, selon al-Burzulī ?", choix: ["C'est recommandé", "C'est réprouvé", "Sa prière est nulle", "C'est obligatoire"], bonne: 1, explication: "« وَالْمَشْهُورُ كَرَاهَةُ تَكْرِيرِ السُّورَةِ »." },
+      { q: "Selon al-Madkhal, cité par al-Ḥaṭṭāb, que peut-on faire dans une prière surérogatoire ?", choix: ["Ne rien réciter dans la deuxième rakʿa", "Répéter deux fois la Fātiḥa", "Réciter dans la langue de son choix", "Allonger, si l'on y trouve de la douceur"], bonne: 3, explication: "« إنَّهُ إذَا وَجَدَ الْحَلَاوَةَ فَلَهُ أَنْ يُطَوِّلَ »." },
+      { q: "Selon al-Dardīr, que vaut une deuxième rakʿa de même longueur que la première ?", choix: ["Elle annule la prière", "Elle est interdite", "C'est moins bien, sans plus", "C'est le mieux"], bonne: 2, explication: "« وَالْمُسَاوَاةُ خِلَافُ الْأَوْلَى فِيمَا يَظْهَرُ » ; al-Dasūqī : « أَيْ لَا أَنَّهُ مَكْرُوهٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "537–538" },
+    alertes: [
+      "Mawāhib (569/536) : la mesure de Rāshid (« أَقَلُّ مِثْلٍ الرُّبُعُ … ») est obscure dans l'édition ; la fiche la prend chez al-Kharashī (91/280) (n° 1002).",
+      "Mawāhib (569/537) nomme un ouvrage « التَّأَمُّلِ », sans doute une erreur de copie ; il n'est pas cité (n° 1003).",
+      "« Al-Mukhtaṣar » cité par al-Mawwāq (21611/446) : l'auteur n'est pas précisé.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 247–248 (Shamela 21604, pages 246–247)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-40",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 40,
+    titre: "La première position assise plus courte",
+    titre_ar: "وَجُلُوسٍ أَوَّلٍ",
+    objectif: "Savoir abréger toute position assise autre que celle du salut.",
+    matn: "وَجُلُوسٍ أَوَّلٍ",
+    regle_pratique: "Il est recommandé d'abréger la première position assise, et toute position assise qui n'est pas celle du salut : on s'arrête à la fin du tashahhud, aux mots « wa rasūluh ».",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Acte recommandé ; les textes lus ne mentionnent aucune conséquence pour celui qui prolonge la première position assise."
+    },
+    explication: "Le mot du matn continue la phrase : il est recommandé d'abréger « جُلُوسٍ أَوَّلٍ ». Al-Dardīr l'élargit : « يَعْنِي غَيْرَ جُلُوسِ السَّلَامِ عَنْ جُلُوسِهِ بِأَنْ لَا يَزِيدَ عَلَى وَرَسُولِهِ » : toute position assise autre que celle du salut, sans rien ajouter après « wa rasūluh ». Al-Dasūqī y compte la position assise de la prosternation de l'oubli ; al-Kharashī : tout ce qui n'est pas la dernière position assise.\n\nAl-Ḥaṭṭāb cite seulement Ibn Nājī : abréger la première position assise est l'un des signes auxquels on reconnaît qu'un imam connaît le fiqh ; le deuxième est de prononcer vite le takbīr d'entrée et le salut ; le troisième, d'entrer dans le miḥrāb après l'iqāma.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Abréger la première position assise est un mérite (faḍīla).", statut: "non_precise" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Interrogé sur l'imam qui, au ẓuhr, invoque Dieu à son gré après le tashahhud des deux premières rakʿas, il répond : oui.", statut: "non_precise" },
+      { auteur: "Ibn Rushd, sur la réponse de Mālik (par al-Mawwāq)", avis: "Mais il ne prolonge pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : abréger toute position assise autre que celle du salut, sans dépasser « وَرَسُولِهِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Nājī : « وَهَذِهِ إحْدَى الْمَسَائِلِ الَّتِي يُسْتَدَلُّ بِهَا عَلَى فِقْهِ الْإِمَامِ ».",
+      "Al-Mawwāq, d'après Ibn Rushd : l'invocation n'est réprouvée qu'en trois endroits de la prière : dans l'inclinaison, assis avant le tashahhud, et debout avant la récitation."
+    ],
+    divergences: [
+      "Point à comparer — invoquer après le premier tashahhud. Mālik, dans al-Mawwāq, l'admet pour l'imam, et Ibn Rushd précise « لَكِنَّهُ لَا يَطُولُ » ; al-Dardīr recommande de ne rien ajouter après « وَرَسُولِهِ »."
+    ],
+    exemple: "Au ʿishāʾ, après deux rakʿas, Hamza s'assied et dit le tashahhud jusqu'à « … wa rasūluh ». Il se lève aussitôt, et garde ses invocations pour la dernière position assise.",
+    erreurs_frequentes: [
+      "Ajouter de longues invocations dans la première position assise.",
+      "Faire les deux positions assises de même longueur."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Selon al-Dardīr, où s'arrête-t-on dans la première position assise ?", choix: ["À la première phrase du tashahhud", "À la fin du tashahhud, aux mots « wa rasūluh »", "Après la prière sur le Prophète ﷺ et les invocations", "Au salut"], bonne: 1, explication: "« بِأَنْ لَا يَزِيدَ عَلَى وَرَسُولِهِ »." },
+      { q: "Selon al-Dasūqī, la position assise de la prosternation de l'oubli est-elle concernée ?", choix: ["Oui, on l'abrège aussi", "Non, on l'allonge", "Non, elle n'existe pas", "Seulement au vendredi"], bonne: 0, explication: "« أَيْ وَمِنْ الْغَيْرِ جُلُوسُ سُجُودِ السَّهْوِ »." },
+      { q: "Mise en situation : au ẓuhr, Hamza, imam, dit une courte invocation après le premier tashahhud. Qu'en dit Mālik, rapporté par al-Mawwāq ?", choix: ["Sa prière est nulle", "Il doit se prosterner pour l'oubli", "Il l'admet", "C'est obligatoire"], bonne: 2, explication: "Mālik, dans al-Mawwāq : « قَالَ: نَعَمْ » ; Ibn Rushd : « لَكِنَّهُ لَا يَطُولُ »." },
+      { q: "Selon Ibn Nājī, cité par al-Ḥaṭṭāb, que montre un imam qui abrège la première position assise ?", choix: ["Sa hâte", "Sa négligence", "Son ignorance", "Sa connaissance du fiqh"], bonne: 3, explication: "« الَّتِي يُسْتَدَلُّ بِهَا عَلَى فِقْهِ الْإِمَامِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "538" },
+    alertes: [
+      "Matn : le « ص » de Mawāhib (569/537) porte « وَجُلُوسٌ أَوَّلٌ », au nominatif ; la fiche suit al-Dardīr (21604/247) et al-Kharashī (91/280) : le mot dépend de « abréger ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 248 (Shamela 21604, page 247)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-41",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 41,
+    titre: "« Rabbanā wa laka l-ḥamd » pour qui suit et qui prie seul",
+    titre_ar: "وَقَوْلُ مُقْتَدٍ وَفَذٍّ رَبَّنَا وَلَك الْحَمْدُ",
+    objectif: "Savoir qui dit « rabbanā wa laka l-ḥamd » en se redressant de l'inclinaison.",
+    matn: "وَقَوْلُ مُقْتَدٍ وَفَذٍّ رَبَّنَا وَلَك الْحَمْدُ",
+    regle_pratique: "En se redressant de l'inclinaison, celui qui suit l'imam dit « rabbanā wa laka l-ḥamd » ; celui qui prie seul dit d'abord « samiʿa llāhu li-man ḥamidah », puis « rabbanā wa laka l-ḥamd » ; l'imam ne dit que la première formule.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Acte recommandé ; les textes lus ne mentionnent aucune conséquence de son omission. Az-Zurqānī se demande si celui qui prie seul et s'en tient à la première formule fait une chose réprouvée ou seulement moins bonne."
+    },
+    explication: "Al-Dardīr : il est recommandé à celui qui suit l'imam et au فَذّ (fadhdh), celui qui prie seul, de dire « رَبّنَا وَلَك الْحَمْدُ », « Notre Seigneur, et à Toi la louange », après « samiʿa llāhu li-man ḥamidah » : celui qui prie seul, après l'avoir dit ; celui qui suit, après l'avoir entendu de l'imam. « وَلَا يَزِيدُهَا الْإِمَامُ ».\n\nAl-Dasūqī résume : celui qui prie seul a une sunna et un acte recommandé ; l'imam, la sunna seulement ; celui qui le suit, l'acte recommandé seulement.\n\nLa Mudawwana le dit déjà : l'imam ne dit pas cette formule, « وَلْيَقُلْ مَنْ خَلْفَهُ اللَّهُمَّ رَبَّنَا وَلَكَ الْحَمْدُ », et celui qui prie seul la dit aussi.\n\nAl-Ḥaṭṭāb remarque que rien, dans les mots de Khalīl, n'indique que celui qui prie seul dit la seconde formule après la première, « كَمَا صَرَّحَ بِهِ صَاحِبُ الرِّسَالَةِ وَغَيْرُهُ ».",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Pour celui qui suit l'imam, cette formule est un mérite (faḍīla).", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "C'est une sunna.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Pour celui qui prie seul : la sunna est « samiʿa llāhu li-man ḥamidah », le mérite « rabbanā wa laka l-ḥamd ».", statut: "non_precise" },
+      { auteur: "Mālik, transmis par Ibn al-Qāsim (al-Mawwāq ; la Mudawwana)", avis: "La formule se dit avec « wa » : « wa laka l-ḥamd ».", statut: "non_precise" },
+      { auteur: "Ibn Wahb (par az-Zurqānī)", avis: "Sans « wa » : « laka l-ḥamd ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : recommandé à celui qui suit l'imam et à celui qui prie seul, non à l'imam.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : celui qui prie seul dit la seconde formule après la première ; il le tient de la Risāla et d'autres, non de la lettre de Khalīl."
+    ],
+    divergences: [
+      "Point à comparer — la remarque d'al-Ḥaṭṭāb. Al-Kharashī la discute sans nommer son auteur : Khalīl a cité celui qui prie seul deux fois, pour la sunna et pour l'acte recommandé ; il doit donc dire les deux. Dire qu'on ne peut le tirer de ses mots, « فِيهِ نَظَرٌ ». Quant à l'ordre, al-Kharashī écrit : « وَالظَّاهِرُ أَنَّهُ مُسْتَحَبٌّ ».",
+      "Point à comparer — « Allāhumma » avant la formule. La Mudawwana : des deux façons, Mālik préfère « اللَّهُمَّ رَبَّنَا وَلَكَ الْحَمْدُ » ; Ibn ʿArafa, par al-Mawwāq, rapporte deux voies sur cet ajout ; Khalīl et al-Dardīr ne l'ont pas.",
+      "Complément — l'imam. Az-Zurqānī, d'après Ibn ʿAbd as-Salām : il lui est recommandé de ne pas joindre les deux formules."
+    ],
+    exemple: "Zayd prie seul : en se redressant, il dit « samiʿa llāhu li-man ḥamidah », puis « rabbanā wa laka l-ḥamd ». Le soir, derrière l'imam, il ne dit que « rabbanā wa laka l-ḥamd », après avoir entendu l'imam.",
+    erreurs_frequentes: [
+      "Dire « samiʿa llāhu li-man ḥamidah » derrière l'imam : celui qui suit ne dit que « rabbanā wa laka l-ḥamd ».",
+      "Comme imam, dire les deux formules.",
+      "En priant seul, ne dire que l'une des deux."
+    ],
+    termes: [
+      { ar: "فَذّ", translit: "fadhdh", def: "Celui qui prie seul, sans groupe." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Zayd prie derrière l'imam, qui vient de dire « samiʿa llāhu li-man ḥamidah ». Que dit Zayd ?", choix: ["La même formule que l'imam", "Les deux formules", "« Rabbanā wa laka l-ḥamd » seulement", "Rien"], bonne: 2, explication: "Al-Dasūqī : « وَالْمَأْمُومُ مُخَاطَبٌ بِمَنْدُوبٍ فَقَطْ »." },
+      { q: "Selon al-Dardīr, l'imam dit-il « rabbanā wa laka l-ḥamd » ?", choix: ["Oui, toujours", "Non", "Oui, à voix basse", "Seulement au ṣubḥ"], bonne: 1, explication: "« وَلَا يَزِيدُهَا الْإِمَامُ »." },
+      { q: "Quel est le statut de cette formule chez al-Dardīr ?", choix: ["Obligatoire", "Réprouvée", "Interdite", "Recommandée"], bonne: 3, explication: "« (وَ) نُدِبَ (قَوْلُ مُقْتَدٍ وَفَذٍّ) »." },
+      { q: "Que dit celui qui prie seul en se redressant ?", choix: ["« Samiʿa llāhu… », puis « rabbanā wa laka l-ḥamd »", "« Rabbanā wa laka l-ḥamd » seulement", "« Samiʿa llāhu… » seulement", "« Allāhu akbar »"], bonne: 0, explication: "Al-Dardīr : « فَالْفَذُّ مُخَاطَبٌ بِسُنَّةٍ وَمَنْدُوبٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "538" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 248 (Shamela 21604, page 247) ; témoin : la Mudawwana, t. 1, p. 167–168 (587/55–56)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-125 */
 ]);

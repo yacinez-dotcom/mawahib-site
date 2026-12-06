@@ -1,10 +1,12 @@
-/* Données — Plan du cours, suite 2 — v1.0 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.1 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
           80 lemmes du « ص » de Mawāhib (t. 1, p. 514–552, Shamela 569/513–551) et 26 segments absents du « ص », d'après
           le Mukhtaṣar seul (11355/35–41), Ibn Ghāzī (14605/69–72) et al-Dardīr (t. 1, p. 231–255, Shamela 21604/230–254) ;
-          pages imprimées de Mawāhib en commentaire (unité 117). */
+          pages imprimées de Mawāhib en commentaire (unité 117).
+   v1.1 : sal-01-06-36b (« وَنُدِبَتْ إنْ أَسَرَّ ») séparé de sal-01-06-37, car c'est une autre règle : 107 segments, dont 27 absents
+          du « ص » (unité 125). */
 App.data.completerPlan({
   kutub: [
     {
@@ -70,7 +72,8 @@ App.data.completerPlan({
                 { id: "sal-01-06-34", titre: "Ce qui ne sert pas de sutra", titre_ar: "لَا دَابَّةٍ وَحَجَرٍ وَاحِدٍ وَخَطٍّ وَأَجْنَبِيَّةٍ وَفِي الْمَحْرَمِ قَوْلَانِ" }, /* p. 533 ; « ص » : « لَا دَابَّةٌ » */
                 { id: "sal-01-06-35", titre: "Le péché de qui passe devant, et de qui prie en travers du passage", titre_ar: "وَأَثِمَ مَارٌّ لَهُ مَنْدُوحَةٌ وَمُصَلٍّ تَعَرَّضَ" }, /* p. 534 ; « ص » sans « وَمُصَلٍّ تَعَرَّضَ » */
                 { id: "sal-01-06-36", titre: "Le silence de qui suit l'imam, même si l'imam se tait", titre_ar: "وَإِنْصَاتُ مُقْتَدٍ وَلَوْ سَكَتَ إمَامُهُ" }, /* p. 536 */
-                { id: "sal-01-06-37", titre: "Recommandé : lever les mains au takbīr d'entrée", titre_ar: "وَنُدِبَتْ إنْ أَسَرَّ كَرَفْعِ يَدَيْهِ مَعَ إحْرَامِهِ حِينَ شُرُوعِهِ" }, /* p. 536 ; « ص » sans « وَنُدِبَتْ إنْ أَسَرَّ » */
+                { id: "sal-01-06-36b", titre: "Réciter derrière l'imam dans les prières à voix basse", titre_ar: "وَنُدِبَتْ إنْ أَسَرَّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 247 */
+                { id: "sal-01-06-37", titre: "Recommandé : lever les mains au takbīr d'entrée", titre_ar: "كَرَفْعِ يَدَيْهِ مَعَ إحْرَامِهِ حِينَ شُرُوعِهِ" }, /* p. 536 */
                 { id: "sal-01-06-38", titre: "Allonger la récitation au ṣubḥ, un peu moins au ẓuhr", titre_ar: "وَتَطْوِيلُ قِرَاءَةٍ بِصُبْحٍ وَالظُّهْرُ تَلِيهَا" }, /* p. 537 ; « ص » : « وَتَطْوِيلُ قِرَاءَةِ صُبْحٍ » */
                 { id: "sal-01-06-38b", titre: "L'abréger au maghrib et au ʿaṣr, moyenne au ʿishāʾ", titre_ar: "وَتَقْصِيرُهَا بِمَغْرِبٍ وَعَصْرٍ كَتَوَسُّطٍ بِعِشَاءٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 247 */
                 { id: "sal-01-06-39", titre: "La deuxième rakʿa plus courte que la première", titre_ar: "وَثَانِيَةٍ عَنْ أُولَى" }, /* p. 537 */
