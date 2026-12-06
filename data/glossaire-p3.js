@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.37
+/* Données — Glossaire, partie 3 — v1.38
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -67,7 +67,8 @@
    v1.36 : 5 termes de l’unité 119 (sal-01-06-10 à -14b) ; « مُقَارَنَة », « نِيَّةٌ حُكْمِيَّةٌ », « أُمُّ الْقُرْآن », « اِئْتِمَام », « بَدَل », « لَحْن »
           et « الْمُخْتَار », déjà définis, restent dans le texte des fiches seulement.
    v1.37 : 7 termes de l’unité 120 (sal-01-06-14c à -18) ; « إِيمَاء », « الْوَقْتُ الضَّرُورِيُّ », « خِلَاف », « نَاصِيَة » et « رَكْعَة »,
-          déjà définis, restent dans le texte des fiches seulement. */
+          déjà définis, restent dans le texte des fiches seulement.
+   v1.38 : 4 termes de l’unité 121 (sal-01-06-19 à -22b) ; « سَلَام », « سُنَّة » et « تَشَهُّد », déjà définis, restent dans le texte des fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -417,6 +418,10 @@ App.data.ajouterTermes([
   { ar: "رُكُوع", translit: "roukoûʿ", def: "Inclinaison du buste dans la prière." },
   { ar: "رَاحَة", translit: "râḥa", def: "Paume de la main." },
   { ar: "سُجُود", translit: "soujoûd", def: "Prosternation : poser le front au sol." },
-  { ar: "جَبْهَة", translit: "jabha", def: "Le front, de l'espace entre les sourcils jusqu'à la naissance des cheveux." }
+  { ar: "جَبْهَة", translit: "jabha", def: "Le front, de l'espace entre les sourcils jusqu'à la naissance des cheveux." },
+  { ar: "الْحَفَظَة", translit: "al-ḥafaẓa", def: "Les anges gardiens qui accompagnent chaque personne." },
+  { ar: "نِيَّةُ الْخُرُوجِ", translit: "niyyatou l-khouroûj", def: "L'intention de sortir de la prière par le salut final." },
+  { ar: "تَحْلِيل", translit: "taḥlîl", def: "Le salut qui fait sortir de la prière." },
+  { ar: "تَسْلِيمَةُ الرَّدِّ", translit: "taslîmatou r-radd", def: "Le salut de réponse, adressé à l'imam ou au voisin après le salut de sortie." }
 /* FIN-GLOSSAIRE */
 ]);

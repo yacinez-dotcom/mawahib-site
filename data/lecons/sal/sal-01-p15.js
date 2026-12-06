@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 15 — v15.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 15 — v15.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ »), à partir de sal-01-06-14c (unité 120) — t. 1, p. 519 et suivantes.
@@ -7,6 +7,10 @@
            al-Dardīr (segments absents du « ص ») ; matn de 16 corrigé (« تَقْرُبُ », n° 957) ; témoins : al-Kharashī et
            al-ʿAdawī (91/269–271), al-Mawwāq (21611/427–430), le Mukhtaṣar seul (11355/35), Ibn Ghāzī (14605/70) ;
            anomalies n° 977 à 979.
+   v15.1 : unité 121 — audit des n° 971 à 979 (aucune fiche modifiée) ; sal-01-06-19, -20, -20b, -21, -22, -22b
+           (Mawāhib, t. 1, p. 521–524 ; al-Dardīr / al-Dasūqī, t. 1, p. 240–241) (2026-12-05) ; 20b et 22b d'après al-Dardīr
+           (segments absents du « ص ») ; témoins : al-Kharashī (91/271–273), al-Mawwāq (21611/430–433), az-Zurqānī et
+           al-Bunānī (14297/351–357, audit), le Mukhtaṣar seul (11355/35), Ibn Ghāzī (14605/69) ; anomalies n° 980 à 982.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -316,7 +320,300 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 239–240 (Shamela 21604, pages 238–239)."
     ],
     verification: "verifie"
-  }
-
+  },
   /* FIN-UNITE-120 */
+  {
+    id: "sal-01-06-19",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 19,
+    titre: "Sunna : sur la pointe des pieds et les genoux, comme sur les mains",
+    titre_ar: "وَسُنَّ عَلَى أَطْرَافِ قَدَمَيْهِ وَرُكْبَتَيْهِ كَيَدَيْهِ عَلَى الْأَصَحِّ",
+    objectif: "Savoir que se prosterner aussi sur la pointe des pieds, les genoux et les paumes est une sunna, et ce que vaut la prière si on y manque.",
+    matn: "وَسُنَّ عَلَى أَطْرَافِ قَدَمَيْهِ وَرُكْبَتَيْهِ كَيَدَيْهِ عَلَى الْأَصَحِّ",
+    regle_pratique: "Dans la prosternation, il est sunna de poser aussi la pointe des pieds (talons relevés), les genoux et les paumes sur le sol ; celui qui y manque n'annule pas sa prière.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "La prière ne devient pas nulle (al-Dardīr : « لَمْ تَبْطُلْ ») ; s'il manque à tout cela par oubli, il se prosterne pour l'oubli ; s'il le fait exprès, « جَرَى عَلَى الْخِلَافِ »."
+    },
+    explication: "Al-Dardīr : il est sunna de se prosterner sur la pointe des pieds, « بِأَنْ يَجْعَلَ صَدْرَهُمَا عَلَى الْأَرْضِ رَافِعًا عَقِبَيْهِ », ainsi que sur les genoux et les paumes. Celui qui se prosterne sur le dessus ou le côté des pieds, les genoux levés ou les mains sur les genoux : « لَمْ تَبْطُلْ وَقَالَ الشَّافِعِيُّ بِوُجُوبِ ذَلِكَ ».\n\nPourquoi « sunna » ? Al-Ḥaṭṭāb cite le commentateur (« الشَّارِحُ ») : « لَمْ أَرَ مَنْ صَرَّحَ بِسُنِّيَّةِ شَيْءٍ مِمَّا ذُكِرَ », sauf Ibn al-Qaṣṣār : « الَّذِي يَقْوَى فِي نَفْسِي أَنَّهُ سُنَّةٌ فِي الْمَذْهَبِ ». Pour les mains, deux avis viennent d'un désaccord rapporté par Saḥnūn sur celui qui ne les relève pas du sol entre les deux prosternations : « فَعَلَى الْقَوْلِ بِالْبُطْلَانِ يَكُونُ السُّجُودُ عَلَيْهِمَا وَاجِبًا وَإِلَّا فَلَا ». Sanad, cité par l'auteur du Taṣḥīḥ d'Ibn al-Ḥājib d'après adh-Dhakhīra (dans al-Ḥaṭṭāb) : « إنَّ الْأَصَحَّ عَدَمُ الْإِعَادَةِ ».\n\nAl-Dardīr : c'est, semble-t-il, une sunna confirmée, due dans chaque rakʿa ; d'où la prosternation d'oubli si l'omission se répète.",
+    aqwal: [
+      { auteur: "Ibn al-Qaṣṣār (par al-Ḥaṭṭāb, al-Dasūqī, al-Kharashī et al-Mawwāq)", avis: "Se prosterner sur les genoux et la pointe des pieds est, à son sentiment, une sunna dans l'école.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (Ibn al-Ḥājib, par al-Ḥaṭṭāb ; al-Dasūqī)", avis: "Se prosterner sur eux est obligatoire.", statut: "qawl" },
+      { auteur: "Sanad (par le Taṣḥīḥ d'Ibn al-Ḥājib, d'après adh-Dhakhīra, dans al-Ḥaṭṭāb ; al-Dasūqī)", avis: "Pour les mains, l'avis le plus juste : pas de reprise de la prière.", statut: "non_precise" },
+      { auteur: "Compagnons de Saḥnūn (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Celui qui ne relève pas les mains du sol entre les deux prosternations : prière invalide selon les uns, valide selon les autres.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, sunna « عَلَى الْأَصَحِّ » ; l'omission n'annule pas la prière.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Zarrūq (Mudawwana) : on oriente les mains vers la qibla ; s'il ne le fait pas alors qu'il y fait face de tout son corps, « لَمْ يَضُرَّهُ ذَلِكَ ».",
+      "Al-Ḥaṭṭāb, farʿ (Ibn Bashīr) : « وَيُكْرَهُ سَتْرُ الْيَدَيْنِ بِالْكُمَّيْنِ إلَّا أَنْ تَدْعُوَ إلَى ذَلِكَ ضَرُورَةُ حَرٍّ أَوْ بَرْدٍ ».",
+      "Al-Ḥaṭṭāb, masʾala (al-Burzulī) : le mouvement vers les piliers est-il dû pour lui-même ? « الْمَشْهُورُ الْأَوَّلُ خِلَافًا لِابْنِ حَبِيبٍ »."
+    ],
+    divergences: [
+      "Divergence — l'avis de Sanad sur les mains. Al-Ḥaṭṭāb (d'après adh-Dhakhīra) et al-Dasūqī : « عَدَمُ الْإِعَادَةِ ». Al-Kharashī : « لِقَوْلِ سَنَدٍ الْأَصَحُّ إعَادَةُ مَنْ تَرَكَ السُّجُودَ عَلَى يَدَيْهِ » (n° 980).",
+      "Point à comparer — la portée de « عَلَى الْأَصَحِّ ». Al-Dasūqī : il vise les mains seules (correction de Sanad) ; at-Tatāʾī : les mains et ce qui précède. Le commentateur cité par al-Ḥaṭṭāb : « وَفِي تَعْيِينِهِ الْأَصَحَّ فِي مَسْأَلَةِ الْيَدَيْنِ نَظَرٌ » ; l'auteur du Taṣḥīḥ nomme Bahrām comme ayant objecté à Khalīl."
+    ],
+    exemple: "En se prosternant, Mehdi pose le front, puis vérifie que ses paumes sont à plat sur le tapis, ses genoux au sol et ses orteils pliés, talons relevés. Un jour, distrait, il garde les pieds à plat sur leur dessus : sa prière reste valide.",
+    erreurs_frequentes: [
+      "Croire que poser le dessus des pieds au sol annule la prière : c'est seulement manquer une sunna.",
+      "Poser les mains sur les genoux pendant la prosternation au lieu de les mettre au sol.",
+      "Couvrir ses mains de ses manches sans raison de chaleur ou de froid : c'est réprouvé."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : en se prosternant, Mehdi pose le dessus de ses pieds au sol au lieu de la pointe. Sa prière ?", choix: ["Elle reste valide", "Elle est nulle", "Il doit la refaire dans le temps", "Elle n'est valide qu'en groupe"], bonne: 0, explication: "Al-Dardīr : « فَإِنْ سَجَدَ وَظُهُورُ الْقَدَمَيْنِ عَلَى الْأَرْضِ … لَمْ تَبْطُلْ »." },
+      { q: "Comment poser les pieds dans la prosternation, selon al-Dardīr ?", choix: ["À plat sur leur dessus", "Sur le côté", "Levés du sol", "La plante des orteils au sol, les talons relevés"], bonne: 3, explication: "« بِأَنْ يَجْعَلَ صَدْرَهُمَا عَلَى الْأَرْضِ رَافِعًا عَقِبَيْهِ »." },
+      { q: "Qui a dit, à son sentiment, que se prosterner sur les genoux et la pointe des pieds est une sunna dans l'école ?", choix: ["Saḥnūn", "Ibn al-Qaṣṣār", "Ibn Ḥabīb", "Bahrām"], bonne: 1, explication: "« الَّذِي يَقْوَى فِي نَفْسِي أَنَّهُ سُنَّةٌ فِي الْمَذْهَبِ »." },
+      { q: "Que dit Ibn Bashīr (cité par al-Ḥaṭṭāb) de couvrir ses mains de ses manches dans la prière ?", choix: ["C'est obligatoire", "C'est recommandé", "C'est réprouvé, sauf par nécessité de chaleur ou de froid", "Cela annule la prière"], bonne: 2, explication: "« وَيُكْرَهُ سَتْرُ الْيَدَيْنِ بِالْكُمَّيْنِ إلَّا أَنْ تَدْعُوَ إلَى ذَلِكَ ضَرُورَةُ حَرٍّ أَوْ بَرْدٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "521–522" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 240 (Shamela 21604, page 239)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-20",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 20,
+    titre: "Se redresser de la prosternation",
+    titre_ar: "وَرَفْعٌ مِنْهُ",
+    objectif: "Savoir que se redresser de la prosternation, pour séparer les deux prosternations, est un pilier.",
+    matn: "وَرَفْعٌ مِنْهُ",
+    regle_pratique: "Se redresser de la prosternation est un pilier : entre les deux prosternations, il faut se relever et s'asseoir, sinon elles n'en font qu'une ; celui qui, assis, laisse ses mains au sol a une prière valide s'il s'est bien redressé.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "Sans séparation, il n'y a pas deux prosternations (al-Kharashī : « لَا تُتَصَوَّرُ سَجْدَتَيْنِ ») ; garder les mains au sol en étant assis ne nuit pas (al-Dardīr)."
+    },
+    explication: "Dixième pilier : se redresser de la prosternation. Al-Kharashī en donne la raison : « لِأَنَّ السَّجْدَةَ وَإِنْ طَالَتْ لَا تُتَصَوَّرُ سَجْدَتَيْنِ فَلَا بُدَّ مِنْ فَصْلِ السَّجْدَتَيْنِ ». Al-Māzirī, par al-Dasūqī : « أَمَّا الْفَصْلُ بَيْنَ السَّجْدَتَيْنِ فَوَاجِبٌ اتِّفَاقًا ». At-Talqīn, par al-Mawwāq : « الْفَصْلُ بَيْنَ السَّجْدَتَيْنِ مِنْ أَرْكَانِ الصَّلَاةِ ».\n\nLes mains : al-Dardīr, « وَالْمُعْتَمَدُ صِحَّةُ صَلَاةِ مَنْ لَمْ يَرْفَعْ يَدَيْهِ عَنْ الْأَرْضِ حَالَ الْجُلُوسِ بَيْنَ السَّجْدَتَيْنِ حَيْثُ اعْتَدَلَ ».\n\nLa position assise entre les deux prosternations : al-Ḥaṭṭāb cite Ibn ʿArafa, d'après al-Bājī, « فِي كَوْنِ الْجِلْسَةِ بَيْنَ السَّجْدَتَيْنِ فَرْضًا أَوْ سُنَّةً خِلَافٌ ». Mais al-Qurṭubī la compte parmi les piliers sans divergence, ash-Shabībī la dit « فَوَاجِبٌ عَلَى الْمَشْهُورِ », Ibn Juzayy « فَوَاجِبٌ إجْمَاعًا ». Al-Ḥaṭṭāb conclut : « فَقَدْ قَوِيَ الْقَوْلُ بِوُجُوبِ الْجُلُوسِ بَيْنَ السَّجْدَتَيْنِ ».",
+    aqwal: [
+      { auteur: "Al-Māzirī (par al-Dasūqī)", avis: "Séparer les deux prosternations est obligatoire, par accord.", statut: "non_precise" },
+      { auteur: "Al-Bājī (par Ibn ʿArafa, dans al-Ḥaṭṭāb)", avis: "Divergence : la position assise entre les deux prosternations est-elle un pilier ou une sunna ?", statut: "non_precise" },
+      { auteur: "Ash-Shabībī (par al-Ḥaṭṭāb)", avis: "S'asseoir pour séparer les deux prosternations est obligatoire selon l'avis le plus répandu ; on a dit : sunna.", statut: "mashhur" },
+      { auteur: "Ibn Juzayy (par al-Ḥaṭṭāb)", avis: "S'asseoir entre les deux prosternations est obligatoire, par consensus.", statut: "non_precise" },
+      { auteur: "Compagnons de Saḥnūn (par al-Mawwāq)", avis: "Celui qui ne relève pas les mains ne s'acquitte pas, selon les uns ; d'autres l'ont allégé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, pilier ; garder les mains au sol en étant redressé ne nuit pas (« وَالْمُعْتَمَدُ صِحَّةُ صَلَاةِ مَنْ لَمْ يَرْفَعْ يَدَيْهِ »).",
+    tarjih_hattab: "Al-Ḥaṭṭāb renforce l'obligation de s'asseoir entre les deux prosternations : « فَقَدْ قَوِيَ الْقَوْلُ بِوُجُوبِ الْجُلُوسِ بَيْنَ السَّجْدَتَيْنِ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, sur le consensus d'Ibn Juzayy : Zarrūq rapporte qu'on met en garde « مِنْ إجْمَاعَاتِ ابْنِ عَبْدِ الْبَرِّ وَمَنْ اتِّفَاقِيَّاتِ ابْنِ رُشْدٍ وَمَنْ خِلَافِيَّاتِ الْبَاجِيِّ ».",
+      "Al-Ḥaṭṭāb, d'après at-Tawḍīḥ : celui qui a oublié une prosternation s'assoit avant de la faire ; selon un autre avis, il revient prosterné sans s'asseoir ; s'il était déjà assis, il se prosterne directement, par accord."
+    ],
+    divergences: [
+      "Point à comparer — la position assise entre les deux prosternations. Al-Dardīr reproche à Khalīl de l'avoir omise : « وَلَا بُدَّ مِنْ ذِكْرِهِ » ; al-Kharashī pense que Khalīl l'a comprise dans le redressement droit (« فَاسْتَغْنَى الْمُؤَلِّفُ عَنْهُ بِذِكْرِ الِاعْتِدَالِ »).",
+      "Concordance — al-Dasūqī, d'après al-Bunānī et at-Tatāʾī : la divergence d'al-Bājī porte sur le redressement droit dans cette position, non sur la séparation elle-même, « وَهُوَ حَسَنٌ »."
+    ],
+    exemple: "Entre ses deux prosternations, Yacine se relève et s'assoit bien droit avant de se prosterner à nouveau. Un jour, il laisse ses paumes au sol en étant assis : comme il s'est bien redressé, sa prière vaut.",
+    erreurs_frequentes: [
+      "Enchaîner les deux prosternations en relevant à peine la tête : il faut les séparer.",
+      "Croire que garder les mains au sol en étant assis annule la prière : selon l'avis retenu, non, si l'on s'est redressé."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : entre ses deux prosternations, Yacine s'assoit bien droit mais laisse ses paumes au sol. Sa prière ?", choix: ["Nulle", "Valide avec une prosternation d'oubli", "À refaire dans le temps", "Valide, puisqu'il s'est redressé"], bonne: 3, explication: "Al-Dardīr : « وَالْمُعْتَمَدُ صِحَّةُ صَلَاةِ مَنْ لَمْ يَرْفَعْ يَدَيْهِ … حَيْثُ اعْتَدَلَ »." },
+      { q: "Pourquoi faut-il se redresser entre les deux prosternations ?", choix: ["Sans séparation, une prosternation même longue n'en fait pas deux", "Pour reposer le front", "Pour réciter la Fātiḥa", "Par simple politesse"], bonne: 0, explication: "Al-Kharashī : « لِأَنَّ السَّجْدَةَ وَإِنْ طَالَتْ لَا تُتَصَوَّرُ سَجْدَتَيْنِ »." },
+      { q: "Quelle conclusion al-Ḥaṭṭāb tire-t-il sur la position assise entre les deux prosternations ?", choix: ["Elle est seulement recommandée", "C'est une sunna", "L'avis qui la rend obligatoire s'est renforcé", "Elle est réprouvée"], bonne: 2, explication: "« فَقَدْ قَوِيَ الْقَوْلُ بِوُجُوبِ الْجُلُوسِ بَيْنَ السَّجْدَتَيْنِ »." },
+      { q: "Selon al-Māzirī (cité par al-Dasūqī), séparer les deux prosternations est…", choix: ["une sunna", "obligatoire, par accord", "recommandé", "discuté"], bonne: 1, explication: "« أَمَّا الْفَصْلُ بَيْنَ السَّجْدَتَيْنِ فَوَاجِبٌ اتِّفَاقًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "522" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 240 (Shamela 21604, page 239)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-20b",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 20,
+    titre: "La position assise du salut final",
+    titre_ar: "وَجُلُوسٌ لِسَلَامٍ",
+    objectif: "Savoir que le salut final se dit assis, et quelle part de cette position assise est un pilier.",
+    matn: "وَجُلُوسٌ لِسَلَامٍ",
+    regle_pratique: "Le salut final se dit assis : le moment de la position assise où l'on prononce le salut est un pilier, ce qui le précède (le temps du tashahhud) est une sunna ; celui qui salue debout a manqué ce pilier.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "Celui qui s'assoit, fait le tashahhud, puis se lève et salue debout « كَانَ آتِيًا بِالسُّنَّةِ تَارِكًا لِلْفَرْضِ » (al-Dasūqī)."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Dasūqī, al-Kharashī et al-Mawwāq.\n\nOnzième pilier : s'asseoir pour le salut, « أَيْ لِأَجْلِهِ » (al-Dardīr). Ibn ʿArafa, par al-Mawwāq : « مِنْ فُرُوضِ الصَّلَاةِ جُلُوسٌ قَدْرَ التَّسْلِيمِ ».\n\nAl-Kharashī et al-Dasūqī précisent : « فَالْجُزْءُ الْأَخِيرُ مِنْ الْجُلُوسِ الَّذِي يُوقَعُ فِيهِ السَّلَامُ فَرْضٌ وَمَا قَبْلَهُ سُنَّةٌ ». Trois cas :\n- se relever de la prosternation, s'asseoir droit et saluer : le pilier est fait, la sunna manquée ;\n- s'asseoir, faire le tashahhud, puis saluer : pilier et sunna faits ;\n- s'asseoir, faire le tashahhud, puis se lever et saluer debout : sunna faite, pilier manqué.",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "S'asseoir le temps du salut fait partie des piliers.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, onzième pilier ; al-Dasūqī : la dernière part de la position assise, où le salut est prononcé, est un pilier.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — la formulation de Khalīl. Al-Dardīr : « وَلَوْ قَالَ وَسَلَامٌ وَجُلُوسٌ لَهُ كَانَ أَوْضَحَ ». Ibn Ghāzī (14605/69) porte « وَسُجُودٌ … لِسَلَامٍ » (n° 964)."
+    ],
+    exemple: "À la fin du ʿaṣr, Nora fait le tashahhud assise, puis dit « as-salāmu ʿalaykum » toujours assise : elle a accompli le pilier et la sunna. Si elle s'était levée pour saluer, elle aurait manqué le pilier.",
+    erreurs_frequentes: [
+      "Se lever avant d'avoir dit le salut final.",
+      "Croire que toute la position assise finale est un pilier : seule la part où l'on salue l'est, le reste est sunna."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : Nora, après le tashahhud final, se lève et dit le salut debout. Selon al-Dasūqī ?", choix: ["Elle a accompli la sunna, mais manqué le pilier", "Tout est accompli", "Elle a manqué la sunna seulement", "C'est recommandé"], bonne: 0, explication: "« ثُمَّ اسْتَقَلَّ قَائِمًا وَسَلَّمَ كَانَ آتِيًا بِالسُّنَّةِ تَارِكًا لِلْفَرْضِ »." },
+      { q: "Quelle part de la position assise finale est un pilier ?", choix: ["Toute la position assise", "Le temps du tashahhud", "La dernière part, où l'on prononce le salut", "Aucune"], bonne: 2, explication: "« فَالْجُزْءُ الْأَخِيرُ مِنْ الْجُلُوسِ الَّذِي يُوقَعُ فِيهِ السَّلَامُ فَرْضٌ وَمَا قَبْلَهُ سُنَّةٌ »." },
+      { q: "Un homme se relève de la dernière prosternation, s'assoit droit et salue aussitôt, sans tashahhud. Qu'a-t-il fait ?", choix: ["Il a manqué le pilier", "Il a accompli le pilier et manqué la sunna", "Il a tout accompli", "Sa prière est nulle"], bonne: 1, explication: "« كَانَ ذَلِكَ الْجُلُوسُ هُوَ الْوَاجِبَ وَفَاتَتْهُ السُّنَّةُ »." },
+      { q: "Comment al-Dardīr aurait-il préféré que Khalīl formule ce pilier ?", choix: ["« Le tashahhud et le salut »", "« S'asseoir pour le tashahhud »", "« Le salut assis ou debout »", "« Le salut, et s'asseoir pour lui »"], bonne: 3, explication: "« وَلَوْ قَالَ وَسَلَامٌ وَجُلُوسٌ لَهُ كَانَ أَوْضَحَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "522 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/239–240), al-Kharashī (91/272) et al-Mawwāq (21611/431) ; matn d'après le Mukhtaṣar seul (11355/35) et al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 240–241 (Shamela 21604, pages 239–240)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-21",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 21,
+    titre: "Le salut final, avec l'article « as- »",
+    titre_ar: "وَسَلَامٌ عُرِّفَ بِأَلْ",
+    objectif: "Savoir que la prière se termine par la formule exacte « as-salāmu ʿalaykum », et quelles formes ne valent pas.",
+    matn: "وَسَلَامٌ عُرِّفَ بِأَلْ",
+    regle_pratique: "La prière se termine par le salut, prononcé exactement « as-salāmu ʿalaykum », en arabe, avec l'article, au pluriel et dans cet ordre ; « salāmī », « salāmu llāh », « salāmun ʿalaykum » ou une traduction ne valent pas pour qui sait le dire ; ajouter « wa raḥmatu llāh » ne nuit pas.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "Pour qui sait le dire, une autre formule rend la prière nulle (al-Dardīr : « فَإِنْ أَتَى بِمُرَادِفِهِ بَطَلَتْ ») ; le muet sort de la prière par l'intention."
+    },
+    explication: "Douzième pilier : le salut, « عُرِّفَ بِأَلْ لَا بِإِضَافَةٍ كَسَلَامِي أَوْ سَلَامُ اللَّهِ وَلَا بِالتَّنْكِيرِ » (al-Dardīr). Il faut donc dire « السَّلَامُ عَلَيْكُمْ », « بِالْعَرَبِيَّةِ وَتَأْخِيرُ عَلَيْكُمْ ». At-Talqīn, par al-Mawwāq : « الْوَاجِبُ مِنْ التَّسْلِيمِ مَرَّةً وَلَفْظُهُ مُتَعَيَّنٌ ».\n\nLe pluriel « ʿalaykum » vaut même pour qui prie seul : al-Dasūqī, « إذْ لَا يَخْلُو مِنْ جَمَاعَةٍ مِنْ الْمَلَائِكَةِ مُصَاحِبِينَ لَهُ أَقَلُّهُمْ الْحَفَظَةُ ». Les الْحَفَظَة (al-ḥafaẓa) sont les anges gardiens qui accompagnent chacun. Sans le mīm (« ʿalayka ») : « لَمْ يُجْزِهِ ».\n\nIl faut le prononcer : al-Aqfahsī, par al-Ḥaṭṭāb, « وَلَوْ سَلَّمَ بِالنِّيَّةِ لَمْ يُجْزِهِ ». Al-Ḥaṭṭāb ajoute que, pour le muet, l'intention suffit, comme pour le takbīr (Ibn ʿArafa ; Ibn Nājī : « بِلَا خِلَافٍ »).\n\n« وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ » : Zarrūq, par al-Ḥaṭṭāb, « كَلِمَةٌ خَارِجَةٌ عَنْ الصَّلَاةِ لَا تَضُرُّ فِيهَا », mais l'école ne la tient pas pour sunna, car la pratique de Médine ne l'a pas retenue.",
+    aqwal: [
+      { auteur: "At-Talqīn (par al-Mawwāq)", avis: "Un seul salut est dû, et sa formule est fixée : « as-salāmu ʿalaykum », nulle autre.", statut: "non_precise" },
+      { auteur: "Ibn Nājī (par al-Ḥaṭṭāb)", avis: "Selon le sens apparent de la Mudawwana, « as-salām » seul ne vaut pas : « وَبِهِ أَقُولُ » ; « ʿalaykumu s-salām » : deux avis, l'apparent est la nullité.", statut: "non_precise" },
+      { auteur: "Le maître d'Ibn Nājī (par al-Ḥaṭṭāb)", avis: "« As-salām » seul vaut, le complément pouvant être sous-entendu.", statut: "qawl" },
+      { auteur: "Az-Zanātī (par al-Jazūlī, dans al-Ḥaṭṭāb)", avis: "Celui qui dit « as-salāmun ʿalaykum » (article et tanwīn) : deux avis ; le plus répandu, sa prière vaut.", statut: "mashhur" },
+      { auteur: "Ibn al-ʿArabī (al-ʿĀriḍa, par al-Ḥaṭṭāb)", avis: "La forme indéfinie ou « ʿalaykumu s-salām » : deux avis ; le plus juste, s'en tenir à la formule, car c'est un acte d'adoration.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, « فَلَا بُدَّ مِنْ (السَّلَامُ عَلَيْكُمْ) بِالْعَرَبِيَّةِ وَتَأْخِيرُ عَلَيْكُمْ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Nājī : toutes ces divergences portent sur ce qui a déjà été fait ; « وَأَمَّا ابْتِدَاءً فَالْمَطْلُوبُ عَدَمُهُ ».",
+      "Al-Ḥaṭṭāb, d'après Zarrūq : ajouter « wa raḥmatu llāh » est correct si le salut est une condition (il est alors hors de la prière), mais « فِيهِ بَحْثٌ » si c'est un pilier."
+    ],
+    divergences: [
+      "Divergence — le salut traduit, chez qui ne sait pas l'arabe. Al-Dasūqī : il sort par l'intention ; s'il dit une traduction, ʿAj juge la prière nulle, d'autres maîtres la valident par analogie avec l'invocation en langue étrangère.",
+      "Complément — al-Dasūqī, d'après al-Bunānī : « أَمْ » à la place de l'article (parler de Ḥimyar), « وَالْمُعْتَمَدُ عَدَمُ الْإِجْزَاءِ » ; ce qu'al-Bājī rapporte d'Ibn al-Qāsim (le ḥadath en fin de prière la termine) est rejeté par Ibn Zarqūn, « مَرْدُودٌ نَقْلًا وَمَعْنًى ».",
+      "Point à comparer — al-Dasūqī : la forme avec article et tanwīn, certains la rejettent, d'autres la valident ; at-Tatāʾī la rattache aux fautes de récitation. Ibn Nājī (al-Ḥaṭṭāb) : les maîtres tardifs la rejettent ; az-Zanātī (al-Jazūlī) : la validité est l'avis le plus répandu."
+    ],
+    exemple: "Priant seul, Inès termine en disant « as-salāmu ʿalaykum ». Elle ne dit pas « salāmun ʿalaykum » ni « as-salāmu ʿalayki » : même seule, elle emploie le pluriel. Ajouter « wa raḥmatu llāh » ne nuirait pas.",
+    erreurs_frequentes: [
+      "Dire « salāmun ʿalaykum » (sans l'article) : cela ne vaut pas.",
+      "Dire « as-salāmu ʿalayka » quand on prie seul : le pluriel est dû.",
+      "Sortir de la prière en pensée, sans prononcer le salut, quand on peut parler."
+    ],
+    termes: [
+      { ar: "الْحَفَظَة", translit: "al-ḥafaẓa", def: "Les anges gardiens qui accompagnent chaque personne." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Inès, priant seule, termine par « as-salāmu ʿalayka » (au singulier). Selon al-Dasūqī ?", choix: ["C'est valable, elle est seule", "Cela ne vaut pas : le pluriel est dû", "C'est recommandé", "C'est valable pour une surérogatoire"], bonne: 1, explication: "« فَلَوْ أَسْقَطَ الْمِيمَ مِنْ أَحَدِ اللَّفْظَيْنِ لَمْ يُجْزِهِ »." },
+      { q: "Pourquoi le pluriel même pour qui prie seul ?", choix: ["Par politesse envers les absents", "Pour saluer l'imam", "Parce que c'est plus long", "Parce qu'il est toujours accompagné d'anges, au moins les anges gardiens"], bonne: 3, explication: "« إذْ لَا يَخْلُو مِنْ جَمَاعَةٍ مِنْ الْمَلَائِكَةِ مُصَاحِبِينَ لَهُ أَقَلُّهُمْ الْحَفَظَةُ »." },
+      { q: "Que vaut « salāmu llāhi ʿalaykum » ?", choix: ["Cela ne vaut pas : il faut l'article, non l'annexion", "Cela vaut", "C'est recommandé", "Cela vaut en groupe"], bonne: 0, explication: "Al-Dardīr : « عُرِّفَ بِأَلْ لَا بِإِضَافَةٍ كَسَلَامِي أَوْ سَلَامُ اللَّهِ »." },
+      { q: "Ajouter « wa raḥmatu llāhi wa barakātuh » au salut final…", choix: ["annule la prière", "est obligatoire", "ne nuit pas, sans être une sunna", "est une sunna confirmée"], bonne: 2, explication: "Al-Dasūqī : « وَلَا يَضُرُّ زِيَادَةُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ … وَظَاهِرُ كَلَامِ أَهْلِ الْمَذْهَبِ أَنَّهَا غَيْرُ سُنَّةٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "522–523" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 240–241 (Shamela 21604, pages 239–240)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-22",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 22,
+    titre: "Faut-il l'intention de sortir de la prière par le salut ? (divergence)",
+    titre_ar: "وَفِي اشْتِرَاطِ نِيَّةِ الْخُرُوجِ بِهِ خِلَافٌ",
+    objectif: "Savoir s'il faut, en disant le salut, avoir l'intention de sortir de la prière, et ce que l'on peut viser par ce salut.",
+    matn: "وَفِي اشْتِرَاطِ نِيَّةِ الْخُرُوجِ بِهِ خِلَافٌ",
+    regle_pratique: "Il est bon d'avoir, en disant le salut final, l'intention de sortir de la prière ; mais selon l'avis jugé le plus fort, ce n'est pas une condition : celui qui salue sans y penser est quitte, car son intention de départ couvre toute la prière.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Selon l'avis retenu, la prière vaut sans cette intention (Ibn Rushd, par al-Mawwāq : « أَجْزَأَ ذَلِكَ عَنْهُ لِمَا تَقَدَّمَ مِنْ نِيَّتِهِ »)."
+    },
+    explication: "Khalīl écrit « خِلَافٌ » : deux avis, chacun déclaré le plus répandu. La نِيَّةُ الْخُرُوجِ (niyyatou l-khouroûj) est l'intention de sortir de la prière par le salut. Al-Dasūqī : faut-il la renouveler au salut, « لِأَجْلِ أَنْ يَتَمَيَّزَ عَنْ جِنْسِهِ كَافْتِقَارِ تَكْبِيرَةِ الْإِحْرَامِ إلَيْهَا » ? Sanad : « وَهُوَ ظَاهِرُ الْمَذْهَبِ ». Ou n'est-elle que recommandée, l'intention de départ s'étendant jusque-là ? Ibn al-Fākihānī : « وَهُوَ الْمَشْهُورُ », et Ibn ʿArafa laisse entendre que c'est l'avis retenu. Al-Dardīr : ne pas l'exiger, « وَهُوَ الْأَرْجَحُ ».\n\nIbn Rushd, par al-Mawwāq : on sort par un salut où l'on a l'intention de sortir, comme on entre par un takbīr ; mais celui qui salue sans intention « أَجْزَأَ ذَلِكَ عَنْهُ لِمَا تَقَدَّمَ مِنْ نِيَّتِهِ ؛ إذْ لَيْسَ عَلَيْهِ أَنْ يُجَدِّدَ الْإِحْرَامَ لِكُلِّ رُكْنٍ ».\n\nSelon l'avis qui l'exige, al-Kharashī détaille : l'imam vise la sortie et le salut à ceux qui le suivent et aux anges ; celui qui le suit vise la sortie et les anges, puis la réponse par le second salut ; celui qui prie seul vise la sortie et les anges.",
+    aqwal: [
+      { auteur: "Sanad (par al-Dasūqī et al-Kharashī)", avis: "Il faut renouveler au salut l'intention de sortir ; sans elle, le salut ne vaut pas. C'est le sens apparent de l'école.", statut: "mashhur" },
+      { auteur: "Ibn al-Fākihānī (par al-Dasūqī et al-Kharashī)", avis: "Ce n'est pas une condition, seulement une recommandation.", statut: "mashhur" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "On sort par un salut avec intention ; s'il n'a pas eu d'intention, son intention de départ suffit.", statut: "non_precise" },
+      { auteur: "Ibn al-Mājishūn (par al-Mawwāq)", avis: "Il faut renouveler l'intention de sortir.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī (al-ʿĀriḍa, par al-Ḥaṭṭāb)", avis: "Ce qui a été noué avec une intention ne se défait qu'avec une intention : l'intention doit accompagner le salut.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : pas de condition (al-Dardīr : « وَهُوَ الْأَرْجَحُ » ; al-Dasūqī : Ibn al-Fākihānī « الْمَشْهُورُ », et Ibn ʿArafa laisse entendre que c'est l'avis retenu).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après ash-Shifāʾ : il est recommandé de viser, au salut, « كُلَّ عَبْدٍ صَالِحٍ فِي السَّمَاءِ وَالْأَرْضِ مِنْ الْمَلَائِكَةِ وَبَنِي آدَمَ وَالْجِنِّ ».",
+      "Al-Ḥaṭṭāb, d'après aṭ-Ṭirāz : l'avis le plus répandu est de ne pas répéter le salut sur le Prophet avant le salut final ; ʿAlī rapporte de Mālik, dans al-Majmūʿa, qu'il est recommandé à celui qui suit l'imam, quand l'imam a salué, de dire « السَّلَامُ عَلَيْك أَيُّهَا النَّبِيُّ … » puis de saluer."
+    ],
+    divergences: [
+      "Point à comparer — Ibn al-ʿArabī. Dans al-Ḥaṭṭāb, il exige l'intention et réfute ce que « ʿAbd al-Malik » a rapporté (sortir sans intention, comme du pèlerinage). Dans al-Mawwāq, après l'avis d'Ibn al-Mājishūn qui l'exige, il dit : « الْمَعْرُوفُ مِنْ الْمَذْهَبِ خِلَافُ هَذَا ». Les deux citations semblent se contredire (n° 982).",
+      "Complément — al-Dasūqī rapporte de son maître une objection à l'avis retenu : l'intention de départ fait entrer dans la prière, alors que le salut appelle une intention de sortie."
+    ],
+    exemple: "À la fin du maghrib, Walid dit le salut en pensant à sortir de la prière et à saluer les anges et ceux qui prient avec lui. Un autre jour, il salue machinalement, sans y penser : selon l'avis retenu, sa prière vaut.",
+    erreurs_frequentes: [
+      "Croire que la prière est nulle si l'on n'a pas pensé à sortir en saluant : selon l'avis retenu, l'intention du début suffit.",
+      "Croire qu'il faut prononcer une intention de sortie : il s'agit d'une intention du cœur, recommandée."
+    ],
+    termes: [
+      { ar: "نِيَّةُ الْخُرُوجِ", translit: "niyyatou l-khouroûj", def: "L'intention de sortir de la prière par le salut final." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Walid dit le salut final machinalement, sans penser à sortir de la prière. Selon l'avis jugé le plus fort ?", choix: ["Sa prière est nulle", "Il refait le salut", "Il se prosterne pour l'oubli", "Sa prière vaut"], bonne: 3, explication: "Al-Dardīr : « وَعَدَمِ اشْتِرَاطِهَا وَهُوَ الْأَرْجَحُ »." },
+      { q: "Pourquoi, selon Ibn Rushd, celui qui salue sans intention est-il quitte ?", choix: ["Parce que le salut n'est pas un pilier", "Parce que son intention de départ couvre la prière", "Parce que l'imam l'a eue pour lui", "Parce qu'il l'a prononcée"], bonne: 1, explication: "« أَجْزَأَ ذَلِكَ عَنْهُ لِمَا تَقَدَّمَ مِنْ نِيَّتِهِ »." },
+      { q: "Qui, selon al-Dasūqī, a dit que l'exigence de cette intention est le sens apparent de l'école ?", choix: ["Ibn al-Fākihānī", "Ibn ʿArafa", "Sanad", "Ibn Rushd"], bonne: 2, explication: "« فَلَوْ سَلَّمَ مِنْ غَيْرِ تَجْدِيدِ نِيَّةٍ لَمْ يُجْزِهِ قَالَ سَنَدٌ وَهُوَ ظَاهِرُ الْمَذْهَبِ »." },
+      { q: "Selon ash-Shifāʾ (cité par al-Ḥaṭṭāb), qui est-il recommandé de viser par le salut ?", choix: ["Tout serviteur vertueux du ciel et de la terre : anges, humains et djinns", "L'imam seul", "Personne", "Les seuls présents"], bonne: 0, explication: "« أَنْ يَنْوِيَ الْإِنْسَانُ حِينَ سَلَامِهِ كُلَّ عَبْدٍ صَالِحٍ فِي السَّمَاءِ وَالْأَرْضِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "523–524" },
+    alertes: [
+      "Statuts : « mashhur » pour les deux avis, d'après Sanad (« ظَاهِرُ الْمَذْهَبِ ») et Ibn al-Fākihānī (« الْمَشْهُورُ ») ; Khalīl note la divergence par « خِلَافٌ ».",
+      "Al-Ḥaṭṭāb (569/522) cite Ibn al-ʿArabī : « وَقَدْ رَوَى عَبْدُ الْمَلِكِ أَنَّهُ لَا يَكُونُ الْخُرُوجُ عَنْ الصَّلَاةِ إلَّا بِغَيْرِ نِيَّةٍ » ; l'identité de ʿAbd al-Malik n'est pas précisée dans le passage (n° 982).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 241 (Shamela 21604, page 240)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-22b",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 22,
+    titre: "Pour le salut de réponse, « salāmun ʿalaykum » ou « wa ʿalayka s-salām » suffit",
+    titre_ar: "وَأَجْزَأَ فِي تَسْلِيمِهِ الرَّدُّ سَلَامٌ عَلَيْكُمْ وَعَلَيْك السَّلَامُ",
+    objectif: "Savoir que le salut par lequel on répond à l'imam ou à son voisin peut prendre une forme plus libre que le salut de sortie.",
+    matn: "وَأَجْزَأَ فِي تَسْلِيمِهِ الرَّدُّ سَلَامٌ عَلَيْكُمْ وَعَلَيْك السَّلَامُ",
+    regle_pratique: "Le salut par lequel celui qui suit l'imam répond à l'imam ou à son voisin de gauche peut se dire « salāmun ʿalaykum » ou « wa ʿalayka s-salām » ; le mieux reste de le dire comme le salut de sortie, « as-salāmu ʿalaykum ».",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Ces formes suffisent ; la meilleure est celle du salut de sortie (al-Dardīr : « وَأَشْعَرَ قَوْلُهُ أَجْزَأَ أَنَّ الْأَفْضَلَ كَوْنُهُ كَالتَّحْلِيلِ »)."
+    },
+    explication: "Ce passage manque au « ص » de Mawāhib ; la fiche suit al-Dardīr, al-Kharashī et al-Mawwāq.\n\nLe تَحْلِيل (taḥlîl) est le salut qui fait sortir de la prière, celui de la fiche précédente : sa formule est fixée. La تَسْلِيمَةُ الرَّدِّ (taslîmatou r-radd), le salut de réponse, est autre chose : celui qui suit l'imam l'adresse, après son salut de sortie, « عَلَى الْإِمَامِ وَمَنْ عَلَى الْيَسَارِ » (al-Dardīr). Pour lui, « سَلَامٌ عَلَيْكُمْ » ou « وَعَلَيْك السَّلَامُ » suffisent.\n\nAl-Dardīr : le mot « أَجْزَأَ » (« suffit ») indique que le mieux est de le dire comme le salut de sortie. Al-Kharashī : « يَعْنِي أَنَّ الْأَوْلَى أَنْ تَكُونَ تَسْلِيمَةً غَيْرَ التَّحْلِيلِ كَالتَّحْلِيلِ ». La Mudawwana, par al-Mawwāq, préfère pour la réponse « السَّلَامُ عَلَيْكُمْ » à « عَلَيْك السَّلَامُ ».",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "Pour la réponse, « as-salāmu ʿalaykum » est préférable à « ʿalayka s-salām ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, ces formes suffisent pour le salut de réponse, le mieux étant la formule du salut de sortie.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — la formule du matn. Al-Dardīr et al-Kharashī : « فِي تَسْلِيمِهِ الرَّدُّ … وَعَلَيْك السَّلَامُ » ; al-Mawwāq : « فِي تَسْلِيمَةِ الرَّدِّ » ; Ibn Ghāzī : « فِي تَسْلِيمَةِ الرَّدِ … وعَلَيْكُمُ السَّلامُ » ; al-Kharashī ajoute « أَوْ عَلَيْك أَوْ عَلَيْكُمْ السَّلَامُ » (n° 981)."
+    ],
+    exemple: "Derrière l'imam, Bilal dit d'abord « as-salāmu ʿalaykum » pour sortir de la prière, puis répond à l'imam et à son voisin de gauche. S'il dit pour cette réponse « wa ʿalayka s-salām », cela suffit ; il aurait mieux fait de redire « as-salāmu ʿalaykum ».",
+    erreurs_frequentes: [
+      "Confondre le salut de sortie, à la formule fixée, avec le salut de réponse, plus libre.",
+      "Croire que la réponse dite « wa ʿalayka s-salām » annule la prière : elle suffit."
+    ],
+    termes: [
+      { ar: "تَحْلِيل", translit: "taḥlîl", def: "Le salut qui fait sortir de la prière." },
+      { ar: "تَسْلِيمَةُ الرَّدِّ", translit: "taslîmatou r-radd", def: "Le salut de réponse, adressé à l'imam ou au voisin après le salut de sortie." }
+    ],
+    quiz: [
+      { q: "Mise en situation : derrière l'imam, Bilal sort de la prière par « as-salāmu ʿalaykum », puis répond à son voisin de gauche par « wa ʿalayka s-salām ». Est-ce valable ?", choix: ["Non : seule la formule complète vaut", "Non : il ne doit pas répondre", "Oui : pour la réponse, cela suffit", "Oui, mais il doit se prosterner"], bonne: 2, explication: "Al-Dardīr : « وَأَجْزَأَ فِي تَسْلِيمِهِ الرَّدُّ … وَعَلَيْك السَّلَامُ »." },
+      { q: "À qui s'adresse le salut de réponse, selon al-Dardīr ?", choix: ["À l'imam et à celui qui est à gauche", "À l'imam seul", "Aux anges seulement", "À toute la mosquée"], bonne: 0, explication: "« الرَّدُّ عَلَى الْإِمَامِ وَمَنْ عَلَى الْيَسَارِ »." },
+      { q: "Quelle est la meilleure forme pour le salut de réponse ?", choix: ["« Salāmun ʿalaykum »", "« Wa ʿalayka s-salām »", "« Salām »", "Celle du salut de sortie : « as-salāmu ʿalaykum »"], bonne: 3, explication: "« وَأَشْعَرَ قَوْلُهُ أَجْزَأَ أَنَّ الْأَفْضَلَ كَوْنُهُ كَالتَّحْلِيلِ »." },
+      { q: "Comment appelle-t-on le salut qui fait sortir de la prière ?", choix: ["Taslīmat ar-radd", "Taḥlīl", "Takbīr", "Tashahhud"], bonne: 1, explication: "Al-Kharashī : « أَنْ تَكُونَ تَسْلِيمَةً غَيْرَ التَّحْلِيلِ كَالتَّحْلِيلِ » : le taḥlīl est le salut de sortie." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "524 (segment absent du « ص »)" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib : fiche rédigée d'après al-Dardīr / al-Dasūqī (21604/240), al-Kharashī (91/273) et al-Mawwāq (21611/433) ; matn d'après al-Dardīr et al-Kharashī ; variantes chez al-Mawwāq et Ibn Ghāzī (n° 981).",
+      "Précisé : hukm « mubah » au sens où ces formes suffisent (« أَجْزَأَ ») ; les textes lus ne qualifient pas ici le salut de réponse lui-même.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 241 (Shamela 21604, page 240)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-121 */
 ]);
