@@ -784,7 +784,7 @@ App.data.ajouterFiches([
     alertes: [
       "Qualification : « fard » / « rukn » d'après le matn (obligation « عَلَى الْأَصَحِّ ») ; selon la majorité, sunna dont l'omission volontaire annule la prière ; le muʿtamad reste non tranché.",
       "Statuts : « rajih » pour l'avis de la majorité, d'après al-ʿAdawī (« هَذَا هُوَ الرَّاجِحُ », par al-Dasūqī) ; l'avis du matn, « عَلَى الْأَصَحِّ », est noté « non_precise ».",
-      "Al-Ḥaṭṭāb ne commente pas l'avis « le plus sûr » ; sa phrase sur la majorité est rangée dans `tarjih_hattab`.",
+      "Al-Ḥaṭṭāb ne commente pas l'avis « le plus sûr » ; sa phrase sur la majorité est donnée comme sa préférence.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 241–242 (Shamela 21604, pages 240–241)."
     ],
     verification: "verifie"
