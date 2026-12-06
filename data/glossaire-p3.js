@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.39
+/* Données — Glossaire, partie 3 — v1.40
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -70,7 +70,9 @@
           déjà définis, restent dans le texte des fiches seulement.
    v1.38 : 4 termes de l’unité 121 (sal-01-06-19 à -22b) ; « سَلَام », « سُنَّة » et « تَشَهُّد », déjà définis, restent dans le texte des fiches seulement.
    v1.39 : 5 termes de l’unité 122 (sal-01-06-22c à -25b) ; « طُمَأْنِينَة », « سُنَّةٌ شُهِرَتْ فَرْضِيَّتُهَا » et « جَهْر », déjà définis
-          (« جَهْر » au sens de l’iqāma), restent dans le texte des fiches seulement. */
+          (« جَهْر » au sens de l’iqāma), restent dans le texte des fiches seulement.
+   v1.40 : 2 termes de l’unité 123 (sal-01-06-26 à -28) ; « تَكْبِير », « تَكْبِيرَةُ الْإِحْرَامِ », « فَذّ », « تَشَهُّد », « طُمَأْنِينَة » et
+          « مَسْبُوق », déjà définis, restent dans le texte des fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -430,6 +432,9 @@ App.data.ajouterTermes([
   { ar: "اِعْتِدَال", translit: "iʿtidâl", def: "Se tenir droit, sans rester penché, après s'être relevé de l'inclinaison ou de la prosternation." },
   { ar: "سُورَة", translit: "soûra", def: "Sourate, chapitre du Coran ; dans la prière, toute récitation ajoutée à la Fātiḥa, ne serait-ce qu'un verset." },
   { ar: "الْقِيَامُ لِلسُّورَةِ", translit: "al-qiyâmou li-s-soûra", def: "La station debout pendant la récitation de la sourate : sunna liée à la sourate elle-même." },
-  { ar: "سِرّ", translit: "sirr", def: "Récitation à voix basse : au moins remuer la langue, au plus s'entendre soi-même." }
+  { ar: "سِرّ", translit: "sirr", def: "Récitation à voix basse : au moins remuer la langue, au plus s'entendre soi-même." },
+  /* Unité 123 — sal-01-06-26 à -28 */
+  { ar: "تَسْمِيع", translit: "tasmîʿ", def: "Dire « samiʿa llâhou li-man ḥamidah » (Allah entend celui qui Le loue) en se relevant de l'inclinaison." },
+  { ar: "الْمُقْتَدِي", translit: "al-mouqtadî", def: "Celui qui prie derrière un imam et le suit (synonyme de مَأْمُوم)." }
 /* FIN-GLOSSAIRE */
 ]);

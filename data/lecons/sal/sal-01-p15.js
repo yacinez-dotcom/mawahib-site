@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 15 — v15.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 15 — v15.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ »), à partir de sal-01-06-14c (unité 120) — t. 1, p. 519 et suivantes.
@@ -15,6 +15,8 @@
            t. 1, p. 241–243) (2026-12-06) ; 22c, 22d, 24b et 25b d'après al-Dardīr (segments absents du « ص ») ; témoins :
            al-Kharashī et al-ʿAdawī (91/273–274), al-Mawwāq (21611/433–436), az-Zurqānī et al-Bunānī (14297/357, 360),
            le Mukhtaṣar seul (11355/36–37), Ibn Ghāzī (14605/69) ; anomalies n° 983 à 991.
+   v15.3 : unité 123 — audit des n° 980 à 991 avec az-Zurqānī et al-Bunānī (14297/357–358) : sal-01-06-24, divergence
+           complétée (lecture d'az-Zurqānī, n° 991) ; autres fiches inchangées (2026-12-06). Partie fermée : suite dans sal-01-p16.js.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -818,7 +820,7 @@ App.data.ajouterFiches([
       "Al-Ḥaṭṭāb : celui qui a commencé une sourate avec l'intention de la lire doit de préférence ne pas s'incliner avant d'en avoir lu l'équivalent ; Ibn Rushd : « لَمَّا فَتَحَ سُورَةً فَقَدْ نَوَى إتْمَامَهَا »."
     ],
     divergences: [
-      "Point à comparer — une sunna dans chaque rakʿa, ou pour les deux ensemble ? Al-Dardīr : « فِي كُلِّ رَكْعَةٍ بِانْفِرَادِهَا عَلَى الْأَظْهَرِ » ; al-Dasūqī oppose cela au sens apparent du matn, selon lequel la sourate est « سُنَّةٌ فِي مَجْمُوعِ الرَّكْعَتَيْنِ » (n° 991).",
+      "Point à comparer — une sunna dans chaque rakʿa, ou pour les deux ensemble ? Al-Dardīr : « فِي كُلِّ رَكْعَةٍ بِانْفِرَادِهَا عَلَى الْأَظْهَرِ » ; al-Dasūqī oppose cela au sens apparent du matn, selon lequel la sourate est « سُنَّةٌ فِي مَجْمُوعِ الرَّكْعَتَيْنِ » (n° 991). Az-Zurqānī lit au contraire le matn comme visant chaque rakʿa : Khalīl a mieux dit que « dans les deux premières », « لَا بِمَجْمُوعِهِمَا », tout en admettant que le matn puisse le porter.",
       "Point à comparer — la partie de sourate. Al-Dardīr : « وَكُرِهَ الِاقْتِصَارُ عَلَى بَعْضِ السُّورَةِ عَلَى إحْدَى الرِّوَايَتَيْنِ » ; al-Dasūqī : l'autre récit la permet, et « وَمَا فِي عبق مِنْ أَنَّ ح شَهَرَ الْكَرَاهَةَ فِيهِ نَظَرٌ إذْ لَيْسَ فِيهِ تَشْهِيرٌ » : az-Zurqānī (« عبق ») dit qu'al-Ḥaṭṭāb (« ح ») a déclaré la réprobation plus répandue, à tort selon al-Dasūqī. Al-Ḥaṭṭāb, d'après Yūsuf ibn ʿUmar : « فَلَا شَيْءَ عَلَيْهِ وَفَعَلَ مَكْرُوهًا ».",
       "Point à comparer — deux sourates dans une rakʿa. Al-Ḥaṭṭāb, d'après Yūsuf ibn ʿUmar : « يُكْرَهُ أَنْ يَزِيدَ عَلَى السُّورَةِ سُورَةً أُخْرَى » ; Ibn Farḥūn : seulement pour l'imam et celui qui prie seul. Al-Dardīr : réprouvé dans la prière obligatoire ; al-Dasūqī excepte celui qui suit l'imam et craint, en se taisant, des pensées réprouvées : « فَلَا كَرَاهَةَ فِي حَقِّهِ ».",
       "Complément — la place après la Fātiḥa. Al-Dardīr : « فَلَوْ قَدَّمَهَا لَمْ تَحْصُلْ السُّنَّةُ » ; al-Dasūqī en déduit que cette place est une condition de la sunna, non une sunna à part (voir la fiche 22d).",
@@ -845,7 +847,7 @@ App.data.ajouterFiches([
       "Le « ص » de Mawāhib s'arrête à « بَعْدَ الْفَاتِحَةِ » ; « فِي الْأُولَى وَالثَّانِيَةِ » d'après al-Dardīr, al-Kharashī, al-Mawwāq, le Mukhtaṣar seul (11355/37) et Ibn Ghāzī (14605/69).",
       "Statuts : « mashhur » pour Yūsuf ibn ʿUmar (« فَلَا سُجُودَ عَلَيْهِ عَلَى الْمَشْهُورِ ») ; les autres « non_precise ».",
       "Al-Dasūqī renvoie à « ح » pour la sourate an-Nās ; passage non trouvé dans Mawāhib, Shamela 569/504–539.",
-      "Al-Dasūqī, sur « عَلَى الْأَظْهَرِ » : « أَيْ خِلَافًا فَالظَّاهِرُ الْمَتْنُ » ; lecture douteuse, sans témoin (n° 991) ; le sens retenu, opposé au sens apparent du matn, ne change pas la règle.",
+      "Al-Dasūqī, sur « عَلَى الْأَظْهَرِ » : « أَيْ خِلَافًا فَالظَّاهِرُ الْمَتْنُ » ; lettre douteuse, sans témoin de la phrase ; le sens (contre le sens apparent du matn) est appuyé par az-Zurqānī (14297/358), audit de l'unité 123 (n° 991) ; la règle ne change pas.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 242 (Shamela 21604, page 241)."
     ],
     verification: "verifie"
