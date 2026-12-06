@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.40
+/* Données — Glossaire, partie 3 — v1.41
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -72,7 +72,9 @@
    v1.39 : 5 termes de l’unité 122 (sal-01-06-22c à -25b) ; « طُمَأْنِينَة », « سُنَّةٌ شُهِرَتْ فَرْضِيَّتُهَا » et « جَهْر », déjà définis
           (« جَهْر » au sens de l’iqāma), restent dans le texte des fiches seulement.
    v1.40 : 2 termes de l’unité 123 (sal-01-06-26 à -28) ; « تَكْبِير », « تَكْبِيرَةُ الْإِحْرَامِ », « فَذّ », « تَشَهُّد », « طُمَأْنِينَة » et
-          « مَسْبُوق », déjà définis, restent dans le texte des fiches seulement. */
+          « مَسْبُوق », déjà définis, restent dans le texte des fiches seulement.
+   v1.41 : 5 termes de l’unité 124 (sal-01-06-29 à -35) ; « مَحْرَم » et « ذِرَاع », déjà définis (« ذِرَاع » dans un autre sens),
+          restent dans le texte des fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -435,6 +437,12 @@ App.data.ajouterTermes([
   { ar: "سِرّ", translit: "sirr", def: "Récitation à voix basse : au moins remuer la langue, au plus s'entendre soi-même." },
   /* Unité 123 — sal-01-06-26 à -28 */
   { ar: "تَسْمِيع", translit: "tasmîʿ", def: "Dire « samiʿa llâhou li-man ḥamidah » (Allah entend celui qui Le loue) en se relevant de l'inclinaison." },
-  { ar: "الْمُقْتَدِي", translit: "al-mouqtadî", def: "Celui qui prie derrière un imam et le suit (synonyme de مَأْمُوم)." }
+  { ar: "الْمُقْتَدِي", translit: "al-mouqtadî", def: "Celui qui prie derrière un imam et le suit (synonyme de مَأْمُوم)." },
+  /* Unité 124 — sal-01-06-29 à -35 */
+  { ar: "تَسْلِيمَةُ التَّحْلِيلِ", translit: "taslîmatou t-taḥlîl", def: "Le salut de sortie : le premier salut, qui rend permis ce que la prière interdisait." },
+  { ar: "تَيَامُن", translit: "tayâmoun", def: "Commencer par la droite ; ici, faire le salut de sortie vers la droite, ce qui est une vertu." },
+  { ar: "سُتْرَة", translit: "soutra", def: "Objet que l'imam ou celui qui prie seul place devant lui pour marquer son emplacement quand on peut passer devant lui." },
+  { ar: "مَنْدُوحَة", translit: "mandoûḥa", def: "Latitude : avoir un autre chemin possible, sans être obligé de passer devant celui qui prie." },
+  { ar: "حَرِيمُ الْمُصَلِّي", translit: "ḥarîmou l-mouṣallî", def: "L'espace protégé devant celui qui prie, où il est interdit de passer." }
 /* FIN-GLOSSAIRE */
 ]);

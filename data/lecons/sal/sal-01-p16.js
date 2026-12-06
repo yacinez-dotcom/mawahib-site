@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 16 — v16.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 16 — v16.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ »), à partir de sal-01-06-26 (unité 123) — t. 1, p. 525 et suivantes.
@@ -7,6 +7,9 @@
            al-Dardīr (segments absents du « ص ») ; matn de 26 et 27 complété d'après al-Dardīr ; témoins : al-Kharashī et
            al-ʿAdawī (91/274–276), al-Mawwāq (21611/436–437), az-Zurqānī et al-Bunānī (14297/361–365), Ibn Ghāzī (14605/69) ;
            anomalies n° 992 et 993.
+   v16.1 : unité 124 — sal-01-06-29 à -35 (Mawāhib, t. 1, p. 532–536 ; al-Dardīr / al-Dasūqī, t. 1, p. 244–247) (2026-12-06) ;
+           matn de 34 et 35 d'après al-Dardīr ; sal-01-06-28 : divergence complétée (az-Zurqānī) ; témoins : al-Kharashī et
+           al-ʿAdawī (91/276–279), al-Mawwāq (21611/438–442), az-Zurqānī et al-Bunānī (14297/365–370) ; anomalies n° 994 à 996.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -254,7 +257,7 @@ App.data.ajouterFiches([
       "Si l'imam fait deux saluts, le retardataire attend qu'il ait fini pour se relever ; s'il se relève après le premier, sa prière vaut, « وَبِئْسَ مَا صَنَعَ » (audition de ʿAbd al-Malik, commentée par Ibn Rushd)."
     ],
     divergences: [
-      "Point à comparer — une sunna ou deux. Al-Ḥaṭṭāb : une seule ; al-Dardīr : deux, « وَهَذِهِ هِيَ السُّنَّةُ الثَّانِيَةَ عَشْرَةَ ». Al-Bunānī, sur az-Zurqānī, défend la lecture d'al-Ḥaṭṭāb comme sens apparent du matn : « وَفِي رَدِّهِ عَلَى حَمْلِ ح لِلْمُصَنِّفِ عَلَى أَنَّ مَجْمُوعَ الرَّدَّيْنِ سُنَّةٌ نَظَرٌ », tout en la disant « مَرْجُوحًا مِنْ جِهَةِ النَّقْلِ ».",
+      "Point à comparer — une sunna ou deux. Al-Ḥaṭṭāb : une seule ; al-Dardīr : deux, « وَهَذِهِ هِيَ السُّنَّةُ الثَّانِيَةَ عَشْرَةَ ». Al-Bunānī, sur az-Zurqānī, défend la lecture d'al-Ḥaṭṭāb comme sens apparent du matn : « وَفِي رَدِّهِ عَلَى حَمْلِ ح لِلْمُصَنِّفِ عَلَى أَنَّ مَجْمُوعَ الرَّدَّيْنِ سُنَّةٌ نَظَرٌ », tout en la disant « مَرْجُوحًا مِنْ جِهَةِ النَّقْلِ ». Az-Zurqānī, qu'il commente, rapportait de « عج » que cette lecture était « لَيْسَ عَلَى مَا يَنْبَغِي » ; selon lui, la réponse à l'imam seule serait la sunna « عَلَى الْمُعْتَمَدِ », d'après Ibn Yūnus, Ibn Rushd et al-Qarāfī.",
       "Point à comparer — qui est « à gauche ». Al-Dardīr : quelqu'un qui a prié une rakʿa avec l'imam, « وَلَوْ صَبِيًّا ». Al-Dasūqī, d'après son maître : apparemment à la même hauteur, proche ou loin, avec ou sans obstacle entre eux, « كَعَمُودٍ أَوْ كُرْسِيٍّ » ; al-ʿAdawī dit de même sur al-Kharashī.",
       "Point à comparer — l'ordre. Al-Dasūqī : répondre d'abord à l'imam, « وَهُوَ الْمَشْهُورُ وَمُقَابِلُهُ مَا قَالَهُ بَعْضُهُمْ مِنْ عَكْسِ ذَلِكَ ». Al-Ḥaṭṭāb rapporte cet avis inverse d'Ashhab, d'après Mālik ; il juge que l'avis selon lequel on salue à gauche même sans personne « يُقَوِّي الْقَوْلَ الَّذِي يَقُولُ بِتَقْدِيمِ الرَّدِّ عَلَى الْيَسَارِ ».",
       "Complément — saluer l'imam avant le salut de sortie. Az-Zurqānī : « وَفُهِمَ مِنْ قَوْلِهِ رَدٌّ أَنَّهُ لَا يُسَلِّمُ عَلَى الْإِمَامِ قَبْلَ التَّحْلِيلِ » ; s'il le fait, il se prosterne après le salut, d'après le shaykh Sālim.",
@@ -287,4 +290,383 @@ App.data.ajouterFiches([
     verification: "verifie"
   }
   /* FIN-UNITE-123 */
+  ,
+  {
+    id: "sal-01-06-29",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 29,
+    titre: "Dire à voix haute le salut de sortie seulement",
+    titre_ar: "وَجَهْرٌ بِتَسْلِيمَةِ التَّحْلِيلِ فَقَطْ",
+    objectif: "Savoir quel salut se dit à voix haute, et ce que l'imam dit à voix haute pour être suivi.",
+    matn: "وَجَهْرٌ بِتَسْلِيمَةِ التَّحْلِيلِ فَقَطْ",
+    regle_pratique: "Le salut de sortie, le premier, se dit à voix haute, et lui seul : les saluts de réponse se disent à voix basse ; l'imam, en plus, dit à voix haute ses takbīrs et « samiʿa llāhu li-man ḥamidah », et prononce brièvement le takbīr d'entrée et le salut pour ne pas être devancé.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Les textes lus ici ne précisent pas l'effet de l'omission."
+    },
+    explication: "La تَسْلِيمَةُ التَّحْلِيلِ (taslîmatou t-taḥlîl) est le salut de sortie ; al-Dasūqī : « أَيْ بِالتَّسْلِيمَةِ الَّتِي يَحِلُّ بِهَا كُلُّ مَا كَانَ مَمْنُوعًا فِي الصَّلَاةِ ».\n\nAl-Dardīr en fait la treizième sunna : la voix haute, pour l'homme, imam ou suiveur, « كَفَذٍّ فِيمَا يَظْهَرُ », au salut de sortie seulement, « دُونَ تَسْلِيمِ الرَّدِّ بَلْ يُنْدَبُ السِّرُّ فِيهِ ».\n\nAl-Ḥaṭṭāb en donne la raison, d'après Ibn Yūnus : celui qui suit l'imam dit à voix haute le premier salut, « لِأَنَّهَا تَسْتَدْعِي الرَّدَّ عَلَيْهِ » ; pour les autres, « فَالْأَحَبُّ فِيهِ السِّرُّ ». Il ajoute, pour celui qui prie seul : « وَانْظُرْ مَا حُكْمُ الْفَذِّ فَإِنِّي لَمْ أَجِدْهُ الْآنَ مَنْقُولًا ».\n\nPour l'imam, al-Ḥaṭṭāb cite ʿIyāḍ, d'après an-Nawādir : il abrège le takbīr d'entrée et le salut, « لِئَلَّا يَسْبِقَهُ بِهِمَا مَنْ وَرَاءَهُ », et il dit à voix haute tous ses takbīrs et « samiʿa llāh… », « لِيَقْتَدِيَ بِهِ مَنْ وَرَاءَهُ ».",
+    aqwal: [
+      { auteur: "Mālik, par Ibn Wahb (par al-Mawwāq)", avis: "Celui qui suit l'imam dit le salut de sortie à voix haute, de façon à être entendu de son voisin ; d'après ʿAlī, il dit le second à voix basse.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Ḥaṭṭāb)", avis: "Pour celui qui suit l'imam, seul le premier salut se dit à voix haute ; pour les autres, la voix basse est préférable.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ, d'après an-Nawādir (par al-Ḥaṭṭāb)", avis: "L'imam abrège le takbīr d'entrée et le salut, et dit à voix haute tous ses takbīrs et « samiʿa llāh… ».", statut: "non_precise" },
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "La réponse à son voisin de gauche se dit de façon à s'entendre soi-même et son voisin, sans forte voix ; le salut après la prosternation d'oubli se dit comme celui de la prière.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr, treizième sunna : voix haute au salut de sortie seulement, pour l'homme, imam ou suiveur, et apparemment pour celui qui prie seul (« كَفَذٍّ فِيمَا يَظْهَرُ »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après an-Nawādir : le salut de l'imam après la prosternation d'oubli se dit à voix haute comme celui de la prière, « وَإِنْ كَانَ دُونَهُ فَحَسَنٌ ».",
+      "Al-Ḥaṭṭāb, d'après Zarrūq : « وَيُسْتَحَبُّ الْجَهْرُ بِتَكْبِيرَةِ الْإِحْرَامِ », apparemment pour l'imam, celui qui le suit et celui qui prie seul."
+    ],
+    divergences: [
+      "Point à comparer — celui qui prie seul. Al-Ḥaṭṭāb n'a pas trouvé de texte ; al-Dardīr : comme les autres, « كَفَذٍّ فِيمَا يَظْهَرُ » ; al-Dasūqī, d'après al-Bunānī : le sens apparent d'at-Tawḍīḥ est qu'il ne le dit pas à voix haute, car « سَلَامَ الْفَذِّ لَا يَسْتَدْعِي رَدًّا ».",
+      "Complément — la femme. Al-Kharashī : la règle vise l'homme qui ne gêne personne par sa voix ; « وَأَمَّا الْمَرْأَةُ فَجَهْرُهَا أَنْ تُسْمِعَ نَفْسَهَا ».",
+      "Complément — pourquoi le salut de sortie est sunna à voix haute, et le takbīr d'entrée seulement recommandé. Al-Dasūqī : le takbīr d'entrée est plus fort, car il s'accompagne de l'intention obligatoire, alors que l'intention au salut est discutée."
+    ],
+    exemple: "Au maghrib, derrière l'imam, Sami dit « as-salāmu ʿalaykum » à voix haute pour sortir de la prière, assez pour que son voisin l'entende. Il répond ensuite à l'imam, puis à son voisin de gauche, à voix basse.",
+    erreurs_frequentes: [
+      "Dire tous les saluts à voix haute : seul le salut de sortie l'est.",
+      "Croire que celui qui suit l'imam dit le salut de sortie à voix basse : il le dit à voix haute, assez pour être entendu de son voisin.",
+      "Allonger le takbīr d'entrée ou le salut quand on est imam : on les dit brièvement."
+    ],
+    termes: [
+      { ar: "تَسْلِيمَةُ التَّحْلِيلِ", translit: "taslîmatou t-taḥlîl", def: "Le salut de sortie : le premier salut, qui rend permis ce que la prière interdisait." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Sami, derrière l'imam, salue trois fois. Lequel de ces saluts dit-il à voix haute ?", choix: ["Le premier, le salut de sortie", "Les trois", "Aucun", "Le dernier, vers la gauche"], bonne: 0, explication: "Al-Dardīr : « (بِتَسْلِيمَةِ التَّحْلِيلِ فَقَطْ) دُونَ تَسْلِيمِ الرَّدِّ »." },
+      { q: "Pourquoi le salut de sortie se dit-il à voix haute, selon al-Ḥaṭṭāb d'après Ibn Yūnus ?", choix: ["Pour réveiller les fidèles", "Pour marquer la fin de la prière du vendredi", "Parce qu'il est obligatoire", "Parce qu'il appelle une réponse"], bonne: 3, explication: "« لِأَنَّهَا تَسْتَدْعِي الرَّدَّ عَلَيْهِ »." },
+      { q: "Selon al-Ḥaṭṭāb, d'après ʿIyāḍ, comment l'imam dit-il le takbīr d'entrée et le salut ?", choix: ["En les allongeant", "Brièvement, pour ne pas être devancé", "À voix basse", "Deux fois chacun"], bonne: 1, explication: "« لِئَلَّا يَسْبِقَهُ بِهِمَا مَنْ وَرَاءَهُ »." },
+      { q: "Selon al-Dasūqī, d'après al-Bunānī, que suggère at-Tawḍīḥ pour celui qui prie seul ?", choix: ["Il dit tous ses saluts à voix haute", "Il salue deux fois", "Il ne dit pas son salut à voix haute, aucune réponse n'étant attendue", "Il ne salue pas"], bonne: 2, explication: "« وَمَعْلُومٌ أَنَّ سَلَامَ الْفَذِّ لَا يَسْتَدْعِي رَدًّا فَلَا يُطْلَبُ مِنْهُ جَهْرٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "532" },
+    alertes: [
+      "Effet de l'omission : non précisé dans les passages lus.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 244 (Shamela 21604, page 243)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-30",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 30,
+    titre: "Saluer d'abord à gauche puis parler : la prière n'est pas nulle",
+    titre_ar: "وَإِنْ سَلَّمَ عَلَى الْيَسَارِ ثُمَّ تَكَلَّمَ لَمْ تَبْطُلْ",
+    objectif: "Savoir ce que vaut la prière de celui qui fait son premier salut vers la gauche, selon son intention.",
+    matn: "وَإِنْ سَلَّمَ عَلَى الْيَسَارِ ثُمَّ تَكَلَّمَ لَمْ تَبْطُلْ",
+    regle_pratique: "Celui qui fait son salut de sortie vers la gauche au lieu de la droite, avec l'intention de sortir de la prière, puis parle, garde une prière valide : il n'a manqué que la vertu de commencer par la droite ; mais s'il voulait faire par ce salut celui de la vertu, avant le salut de sortie, sa prière est nulle selon al-Dardīr.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Commencer par la gauche avec l'intention de sortir : prière valide, vertu manquée ; saluer à gauche pour la vertu, avant le salut de sortie : prière nulle dès ce salut (al-Dardīr : « فَتَبْطُلُ بِمُجَرَّدِهِ لِتَلَاعُبِهِ »)."
+    },
+    explication: "Le salut de sortie se fait vers la droite : c'est le تَيَامُن (tayâmoun), une vertu. Al-Ḥaṭṭāb : le matn vise celui qui salue à gauche « قَاصِدًا بِذَلِكَ التَّحْلِيلَ », « فَأَمَّا إنْ قَصَدَ بِهِ الْفَضِيلَةَ فَتَبْطُلُ كَمَا صَوَّبَهُ ابْنُ عَرَفَةَ ».\n\nAl-Dardīr distingue trois cas. S'il salue à gauche pour sortir, la prière vaut, « لِأَنَّهُ إنَّمَا فَاتَهُ فَضِيلَةُ التَّيَامُنِ ». S'il n'a rien voulu, elle vaut aussi pour l'imam, celui qui prie seul et celui qui suit l'imam sans personne à gauche, car on veut d'ordinaire sortir de la prière. Mais s'il voulait faire le salut de la vertu, elle est nulle aussitôt.\n\nPour celui qui suit l'imam avec quelqu'un à sa gauche et qui n'avait pas d'intention précise, al-Dardīr ajoute : sa prière vaut s'il n'a pas parlé, ou a parlé par oubli, puis fait vite le salut de sortie et se prosterne après ; s'il a tardé, elle est nulle.",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb et al-Dasūqī)", avis: "Celui qui salue à gauche en visant la vertu annule sa prière, même s'il comptait revenir au salut de sortie.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Dasūqī et al-Kharashī)", avis: "S'il comptait revenir au salut de sortie et le fait vite, sans avoir parlé exprès, la prière vaut ; s'il a parlé exprès ou tardé, elle est nulle.", statut: "non_precise" },
+      { auteur: "Ibn Shaʿbān (par al-Mawwāq)", avis: "Celui qui salue à gauche puis parle annule sa prière.", statut: "non_precise" },
+      { auteur: "Abū Muḥammad (par al-Mawwāq)", avis: "Rien ne justifie la nullité : il n'a laissé que le côté droit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr ; prière valide si l'on salue à gauche pour sortir ; nulle si l'on vise la vertu (avis d'Ibn ʿArafa, retenu par al-Ḥaṭṭāb et par « عج ») ; al-Dasūqī note que at-Tawḍīḥ et Bahrām s'appuient plutôt sur al-Lakhmī.",
+    tarjih_hattab: "Al-Ḥaṭṭāb lit le matn de celui qui salue à gauche pour sortir ; s'il vise la vertu, la prière est nulle, « كَمَا صَوَّبَهُ ابْنُ عَرَفَةَ ».",
+    tanbihat: [],
+    divergences: [
+      "Divergence — saluer à gauche pour la vertu en comptant revenir au salut de sortie. Al-Dasūqī : la nullité immédiate « هُوَ مَا صَرَّحَ بِهِ ابْنُ عَرَفَةَ وَاقْتَصَرَ عَلَيْهِ ح وَاخْتَارَهُ عج » ; « وَلَكِنَّ مُقْتَضَى كَلَامِ التَّوْضِيحِ وَالشَّارِحِ بَهْرَامَ اعْتِمَادُ مَا قَالَهُ اللَّخْمِيُّ » : la prière vaut s'il revient vite, sans avoir parlé exprès. Al-Kharashī suit aussi al-Lakhmī.",
+      "Point à comparer — à qui vise le détail d'al-Lakhmī. Al-Kharashī : « خَاصٌّ بِالْمَأْمُومِ الَّذِي عَلَى يَسَارِهِ غَيْرُهُ كَمَا قَالَهُ الْحَطَّابُ » ; sans personne à gauche, la prière vaut, « لِأَنَّ الْغَالِبَ أَنَّهُ لَا يَقْصِدُ بِهِ إلَّا الْخُرُوجَ مِنْ الصَّلَاةِ ».",
+      "Complément — sans intention précise. Al-Dasūqī : le détail d'al-Lakhmī concilie « قَوْلِ الزَّاهِي بِالْبُطْلَانِ وَمُطَرِّفٌ بِعَدَمِ الْبُطْلَانِ »."
+    ],
+    exemple: "À la fin du ʿaṣr, seul, Adam tourne d'abord la tête à gauche en disant « as-salāmu ʿalaykum », pour sortir de la prière, puis il parle à son fils. Sa prière vaut ; il a seulement manqué de commencer par la droite.",
+    erreurs_frequentes: [
+      "Croire que saluer d'abord à gauche annule toujours la prière : avec l'intention de sortir, elle vaut.",
+      "Saluer à gauche en pensant faire un salut de réponse, avant le salut de sortie : la prière est nulle selon al-Dardīr."
+    ],
+    termes: [
+      { ar: "تَيَامُن", translit: "tayâmoun", def: "Commencer par la droite ; ici, faire le salut de sortie vers la droite, ce qui est une vertu." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Adam, seul, salue d'abord à gauche pour sortir de la prière, puis parle. Que vaut sa prière ?", choix: ["Elle est nulle", "Elle vaut : il n'a manqué que la vertu de la droite", "Elle vaut seulement s'il refait le salut à droite", "Il doit faire la prosternation d'oubli"], bonne: 1, explication: "Al-Dardīr : « لِأَنَّهُ إنَّمَا فَاتَهُ فَضِيلَةُ التَّيَامُنِ »." },
+      { q: "Selon al-Dardīr, que perd celui qui sort par un salut vers la gauche ?", choix: ["La vertu de commencer par la droite", "Une obligation", "Toute sa prière", "Rien"], bonne: 0, explication: "« فَضِيلَةُ التَّيَامُنِ »." },
+      { q: "Selon al-Dardīr, que vaut la prière de celui qui salue à gauche pour la vertu, avant le salut de sortie ?", choix: ["Elle vaut", "Elle vaut s'il se prosterne", "Elle est nulle dès ce salut", "Elle vaut s'il ne parle pas"], bonne: 2, explication: "« لَا إنْ نَوَى الْفَضِيلَةَ فَتَبْطُلُ بِمُجَرَّدِهِ لِتَلَاعُبِهِ »." },
+      { q: "Sur qui at-Tawḍīḥ et Bahrām s'appuient-ils, selon al-Dasūqī, pour ce salut de vertu ?", choix: ["Ibn ʿArafa", "Ibn Shaʿbān", "L'auteur désigné par « عج »", "Al-Lakhmī"], bonne: 3, explication: "« مُقْتَضَى كَلَامِ التَّوْضِيحِ وَالشَّارِحِ بَهْرَامَ اعْتِمَادُ مَا قَالَهُ اللَّخْمِيُّ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "532" },
+    alertes: [
+      "Qualification : « mandub » vise la vertu de commencer par la droite (al-Dasūqī : « وَهُوَ مَنْدُوبٌ ») ; la fiche porte surtout sur la validité de la prière.",
+      "Le sigle « عج » est laissé tel quel, comme ailleurs dans le cours.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 244–245 (Shamela 21604, pages 243–244)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-31",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 31,
+    titre: "La sutra, pour l'imam et qui prie seul",
+    titre_ar: "وَسُتْرَةٌ لِإِمَامٍ وَفَذٍّ",
+    objectif: "Savoir qui doit prier devant une sutra et quel est son statut.",
+    matn: "وَسُتْرَةٌ لِإِمَامٍ وَفَذٍّ",
+    regle_pratique: "L'imam et celui qui prie seul placent devant eux une sutra, un objet qui marque leur emplacement, quand ils craignent qu'on passe devant eux ; celui qui suit l'imam n'en a pas besoin, l'imam lui en tient lieu ; l'avis retenu en fait un acte recommandé, non une sunna.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Rien contre la prière : Ibn Maslama, par al-Ḥaṭṭāb : « وَمَنْ تَرَكَ السُّتْرَةَ فَقَدْ أَخْطَأَ وَلَا شَيْءَ عَلَيْهِ » ; pour le péché de celui qui s'expose au passage, voir la fiche 35."
+    },
+    explication: "La سُتْرَة (soutra) est l'objet que l'on place devant soi en priant. Al-Dardīr en fait la quatorzième sunna du matn : « أَيْ نَصَبَهَا أَمَامَهُ خَوْفَ الْمُرُورِ بَيْنَ يَدَيْهِ وَالْمُعْتَمَدُ اسْتِحْبَابُهَا ». Elle concerne l'imam et celui qui prie seul, « لَا مَأْمُومٍ لِأَنَّ إمَامَهُ سُتْرَةٌ لَهُ أَوْ لِأَنَّ سُتْرَةَ الْإِمَامِ سُتْرَةٌ لَهُ ». Al-Dasūqī : dans toute prière, obligatoire ou surérogatoire, et même pour la prosternation d'oubli ou de récitation.\n\nAl-Ḥaṭṭāb relève que Khalīl la range parmi les sunan, « وَهُوَ خِلَافُ مَا صَدَّرَ بِهِ صَاحِبُ الشَّامِلِ وَابْنُ عَرَفَةَ ». Il rapporte les avis d'après Ibn ʿArafa et Ibn Nājī : recommandée (ʿIyāḍ, al-Bājī), appuyée (Ibn al-ʿArabī), bonne ou sunna (al-Kāfī). Ibn ʿAbd as-Salām a voulu la tirer obligatoire du péché de celui qui passe ; Ibn ʿArafa répond que le péché n'est lié qu'au passage, « نَصٌّ فِي عَدَمِ الْوُجُوبِ ». D'autres la comptent parmi les vertus de la prière (Abū l-Ḥasan, ʿIyāḍ, Ibn Rushd).",
+    aqwal: [
+      { auteur: "ʿIyāḍ (par Ibn ʿArafa et Ibn Nājī, dans al-Ḥaṭṭāb)", avis: "La sutra est recommandée (« مُسْتَحَبَّةٌ »).", statut: "non_precise" },
+      { auteur: "Al-Bājī (par Ibn ʿArafa, dans al-Ḥaṭṭāb)", avis: "Elle est recommandée (« مَنْدُوبَةٌ »).", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī (par Ibn ʿArafa, dans al-Ḥaṭṭāb)", avis: "Elle est fortement appuyée (« مُتَأَكِّدَةٌ »).", statut: "non_precise" },
+      { auteur: "Al-Kāfī (par Ibn ʿArafa et Ibn Nājī, dans al-Ḥaṭṭāb)", avis: "Elle est bonne (« حَسَنَةٌ ») ; Ibn Nājī lui attribue l'avis de la sunna.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par at-Tawḍīḥ, dans al-Ḥaṭṭāb)", avis: "« السُّنَّةُ الصَّلَاةُ إلَى السُّتْرَةِ », qui fait partie de la tenue de la prière.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par Ibn Nājī et Ibn ʿArafa)", avis: "Obligatoire, déduit du péché de celui qui passe ; Ibn ʿArafa le réfute.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « وَالْمُعْتَمَدُ اسْتِحْبَابُهَا » ; al-ʿAdawī, sur « تُسَنُّ » d'al-Kharashī : « هَذَا ضَعِيفٌ وَالْمُعْتَمَدُ أَنَّ السُّتْرَةَ مُسْتَحَبَّةٌ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après at-Tawḍīḥ : « وَالْإِجْمَاعُ عَلَى الْأَمْرِ بِالسُّتْرَةِ », rapporté par Ibn Bashīr.",
+      "Al-Ḥaṭṭāb, d'après at-Tūnisī : interrogé sur le fait d'exhorter celui qui prie sans sutra, Mālik a répondu « لَا أَدْرِي وَلَكِنَّهُ حَسَنٌ »."
+    ],
+    divergences: [
+      "Point à comparer — le statut. Khalīl : parmi les sunan ; al-Kharashī : « تُسَنُّ لِلْإِمَامِ وَالْفَذِّ » ; al-Dardīr : « وَالْمُعْتَمَدُ اسْتِحْبَابُهَا » ; al-ʿAdawī : « هَذَا ضَعِيفٌ وَالْمُعْتَمَدُ أَنَّ السُّتْرَةَ مُسْتَحَبَّةٌ ».",
+      "Point à comparer — pourquoi celui qui suit l'imam n'en a pas besoin. Al-Dasūqī : Mālik, dans la Mudawwana : « لِأَنَّ إمَامَهُ سُتْرَةٌ لَهُ » ; ʿAbd al-Wahhāb : la sutra de l'imam est la sienne. Al-Dasūqī : « وَالْحَقُّ أَنَّ الْخِلَافَ حَقِيقِيٌّ وَالْمُعْتَمَدُ قَوْلُ مَالِكٍ كَمَا قَالَ شَيْخُنَا » : il est donc interdit de passer entre l'imam et le premier rang, mais permis entre les rangs suivants.",
+      "Complément — l'intérêt de la sutra. Al-ʿAdawī : « قَبْضُ الْخَوَاطِرِ عَنْ الِانْتِشَارِ », pour que le fidèle soit tout entier à sa prière."
+    ],
+    exemple: "Dans une salle de prière fréquentée, Leïla prie seule une prière surérogatoire : elle place devant elle un objet haut d'une coudée. À la prière en groupe, derrière l'imam, elle n'en place pas : l'imam lui en tient lieu.",
+    erreurs_frequentes: [
+      "Croire que celui qui suit l'imam doit avoir une sutra : l'imam lui en tient lieu.",
+      "Croire que la prière sans sutra est nulle : la sutra n'est qu'un acte recommandé, selon l'avis retenu.",
+      "Passer entre l'imam et le premier rang : c'est passer devant la sutra de ce rang, selon l'avis de Mālik retenu par al-Dasūqī."
+    ],
+    termes: [
+      { ar: "سُتْرَة", translit: "soutra", def: "Objet que l'imam ou celui qui prie seul place devant lui pour marquer son emplacement quand on peut passer devant lui." }
+    ],
+    quiz: [
+      { q: "Mise en situation : derrière l'imam, Leïla doit-elle placer une sutra devant elle ?", choix: ["Non : l'imam lui en tient lieu", "Oui, toujours", "Oui, si elle est au premier rang", "Seulement le vendredi"], bonne: 0, explication: "Al-Dardīr : « لَا مَأْمُومٍ لِأَنَّ إمَامَهُ سُتْرَةٌ لَهُ »." },
+      { q: "Selon al-Dardīr, quel est l'avis retenu sur la sutra ?", choix: ["Elle est obligatoire", "C'est une sunna appuyée", "Elle est recommandée", "Elle est réprouvée"], bonne: 2, explication: "« وَالْمُعْتَمَدُ اسْتِحْبَابُهَا »." },
+      { q: "Qui a voulu tirer l'obligation de la sutra du péché de celui qui passe ?", choix: ["Ibn ʿArafa", "ʿIyāḍ", "Al-Bājī", "Ibn ʿAbd as-Salām"], bonne: 3, explication: "Ibn Nājī : « الثَّالِثُ وَاجِبَةٌ خَرَّجَهُ ابْنُ عَبْدِ السَّلَامِ مِنْ تَأْثِيمِ الْمَارِّ »." },
+      { q: "Selon al-Dasūqī, d'après l'avis de Mālik qu'il retient, entre qui est-il interdit de passer ?", choix: ["Entre deux rangs quelconques", "Entre l'imam et le premier rang", "Derrière le dernier rang", "Entre deux fidèles d'un même rang"], bonne: 1, explication: "« فَيَمْتَنِعُ عَلَى قَوْلِ مَالِكٍ الْمُرُورُ بَيْنَ الْإِمَامِ وَبَيْنَ الصَّفِّ الَّذِي خَلْفَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "532" },
+    alertes: [
+      "Qualification : « mandub » d'après l'avis retenu (al-Dardīr, al-ʿAdawī), contre le matn qui la range parmi les sunan.",
+      "Al-Kāfī : Ibn ʿArafa lui prête « حَسَنَةٌ » et rapporte à part « وَقِيلَ: سُنَّةٌ » ; Ibn Nājī lui attribue l'avis de la sunna. Les deux citations sont dans al-Ḥaṭṭāb ; la fiche donne les deux.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 244–245 (Shamela 21604, pages 243–244)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-32",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 32,
+    titre: "… s'ils craignent un passage",
+    titre_ar: "إنْ خَشِيَا مُرُورًا",
+    objectif: "Savoir quand la sutra est demandée, et quand on peut s'en passer.",
+    matn: "إنْ خَشِيَا مُرُورًا",
+    regle_pratique: "La sutra n'est demandée que si l'on craint qu'on passe devant soi, même en cas de simple doute ; là où personne ne passe, comme en plein désert, on peut prier sans sutra, selon l'avis le plus répandu.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Sans crainte de passage, la sutra n'est pas demandée (al-Dasūqī : « فَلَا يُطْلَبُ بِهَا »)."
+    },
+    explication: "Al-Ḥaṭṭāb cite la Mudawwana : « وَيُصَلِّي فِي السَّفَرِ وَالْحَضَرِ فِي مَوْضِعٍ يَأْمَنُ فِيهِ مِنْ مُرُورِ شَيْءٍ بَيْنَ يَدَيْهِ إلَى غَيْرِ سُتْرَةٍ » ; Ibn Nājī : c'est l'avis le plus répandu. Mālik, dans la ʿUtbiyya, la demande en toute circonstance ; al-Lakhmī choisit cet avis, et c'est celui d'Ibn Ḥabīb.\n\nAl-Dardīr : si l'imam et celui qui prie seul craignent un passage devant eux, « وَلَوْ شَكَّ », mais pas s'ils ne le craignent pas. Al-Dasūqī précise : la crainte vaut même pour un animal, « كَهِرَّةٍ » ; elle vaut si le passage est certain, probable ou douteux, « لَا إنْ تَوَهَّمَهُ ». Pas de sutra, par exemple, dans un désert où personne ne passe, ou en un lieu élevé quand on passe en contrebas.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Ḥaṭṭāb ; Ibn Nājī)", avis: "Là où l'on est à l'abri d'un passage, on prie sans sutra.", statut: "mashhur" },
+      { auteur: "Mālik, dans la ʿUtbiyya (par al-Ḥaṭṭāb)", avis: "La sutra est demandée en toute circonstance ; al-Lakhmī choisit cet avis, et Ibn Ḥabīb le tient.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : sutra si l'on craint un passage, « وَلَوْ شَكَّ » ; al-Dasūqī : ce détail « هُوَ الْمَشْهُورُ ».",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — le degré de crainte. Al-Dardīr et al-Dasūqī : même le doute suffit, non la simple supposition ; al-ʿAdawī : « أَيْ ظَنًّا أَوْ شَكًّا لَا وَهْمًا ».",
+      "Complément — Ibn al-Qāsim, par al-Mawwāq : celui qui prie en un lieu élevé peut s'en passer si les têtes des passants sont hors de sa vue ; sinon il en prend une, « وَالسُّتْرَةُ أَحَبُّ إلَيَّ »."
+    ],
+    exemple: "En randonnée, Omar prie le ẓuhr au milieu d'un champ où personne ne passe : il peut prier sans sutra. À la gare, où les passants vont et viennent, il se place derrière un pilier.",
+    erreurs_frequentes: [
+      "Croire qu'il faut une sutra même seul au désert : selon l'avis le plus répandu, non.",
+      "Négliger la sutra quand on doute qu'on passera : le doute suffit à la demander."
+    ],
+    termes: [
+      { ar: "سُتْرَة", translit: "soutra", def: "Objet que l'imam ou celui qui prie seul place devant lui pour marquer son emplacement quand on peut passer devant lui." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Omar prie seul au milieu d'un champ où personne ne passe. Que dit l'avis le plus répandu ?", choix: ["Il doit placer une sutra", "Sa prière est nulle sans sutra", "Il peut prier sans sutra", "Il doit prier assis"], bonne: 2, explication: "La Mudawwana : « فِي مَوْضِعٍ يَأْمَنُ فِيهِ مِنْ مُرُورِ شَيْءٍ بَيْنَ يَدَيْهِ إلَى غَيْرِ سُتْرَةٍ »." },
+      { q: "Selon al-Dardīr, faut-il une sutra si l'on doute seulement qu'on passera ?", choix: ["Non", "Oui, même en cas de doute", "Seulement le vendredi", "Seulement pour l'imam"], bonne: 1, explication: "« إنْ خَشِيَا مُرُورًا بَيْنَ يَدَيْهِمَا وَلَوْ شَكَّ »." },
+      { q: "Selon Ibn Nājī, quel avis est le plus répandu ?", choix: ["Celui de la Mudawwana : pas de sutra là où l'on est à l'abri du passage", "Celui de la ʿUtbiyya : une sutra toujours", "Jamais de sutra", "Une sutra seulement en voyage"], bonne: 0, explication: "« ابْنُ نَاجِي مَا ذَكَرَهُ هُوَ الْمَشْهُورُ »." },
+      { q: "Selon al-Dasūqī, quel passage fait-on craindre ?", choix: ["Seulement celui d'un adulte", "Seulement celui d'une femme", "Seulement celui d'un fidèle en prière", "Même celui d'un animal, comme un chat"], bonne: 3, explication: "« أَيْ وَلَوْ بِحَيَوَانٍ غَيْرِ عَاقِلٍ كَهِرَّةٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "532" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 245–246 (Shamela 21604, pages 244–245)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-33",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 33,
+    titre: "Ce qui sert de sutra : chose pure, fixe, de l'épaisseur d'une lance",
+    titre_ar: "بِطَاهِرٍ ثَابِتٍ غَيْرِ مُشْغِلٍ فِي غِلَظِ رُمْحٍ وَطُولِ ذِرَاعٍ",
+    objectif: "Savoir quel objet peut servir de sutra : sa nature et sa taille.",
+    matn: "بِطَاهِرٍ ثَابِتٍ غَيْرِ مُشْغِلٍ فِي غِلَظِ رُمْحٍ وَطُولِ ذِرَاعٍ",
+    regle_pratique: "La sutra est un objet pur, stable et qui ne distrait pas, au moins aussi épais qu'une lance et haut d'une coudée (du coude au bout du majeur) ; un fouet ou une corde ne suffisent pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "shart",
+      effet_si_omis: "Objet qui ne remplit pas ces conditions : il ne vaut pas sutra (al-Dasūqī : ce sont les qualités « الَّتِي لَا تُجْزِي بِدُونِهَا »)."
+    },
+    explication: "Al-Dardīr explique la nature de la sutra : « (بِطَاهِرٍ) لَا نَجِسٍ (ثَابِتٍ) غَيْرِ حَجَرٍ وَاحِدٍ لَا كَسَوْطٍ (غَيْرِ مُشْغِلٍ) لِلْمُصَلِّي », puis sa taille : « (فِي غِلَظِ رُمْحٍ وَطُولِ ذِرَاعٍ) لَا مَا دُونَهُمَا ». Al-Dasūqī : la ذِرَاع (dhirâʿ), la coudée, va « مِنْ الْمُرْفَقِ لِآخِرِ الْإِصْبَعِ الْوُسْطَى » ; plus épais vaut mieux ; moins épais ne suffit pas. Un fouet ou une corde ne sont pas stables.\n\nAl-Ḥaṭṭāb cite la Mudawwana : une sutra « قَدْرِ مُؤَخِّرَةِ الرَّحْلِ », l'arrière de la selle, « هُوَ نَحْوٌ مِنْ عَظْمِ الذِّرَاعِ », et « وَلَيْسَ السَّوْطُ بِسُتْرَةٍ ». ʿIyāḍ explique le mot de la Mudawwana : « وَجِلَّةُ الرُّمْحِ بِكَسْرِ الْجِيمِ وَتَشْدِيدِ اللَّامِ غِلَظُهُ ». Ibn ʿArafa ajoute que la sutra doit être, de ce fait, « طَاهِرٍ ثَابِتٍ غَيْرِ مُشَوِّشٍ » ; d'après Ibn Ḥabīb, un bonnet ou un coussin assez hauts suffisent.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Hauteur : environ l'os de l'avant-bras ; épaisseur préférée : celle d'une lance.", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb (par Ibn Rushd, dans al-Ḥaṭṭāb ; al-Mawwāq)", avis: "Une sutra moins haute que l'arrière de la selle et moins épaisse qu'une lance est permise.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par Ibn Hārūn, dans al-Ḥaṭṭāb)", avis: "Une hauteur d'un empan est permise ; ce n'est pas un autre avis, car c'est à peu près l'os de l'avant-bras.", statut: "non_precise" },
+      { auteur: "Al-Jallāb (par al-Ḥaṭṭāb)", avis: "Au moins une coudée de haut, de l'épaisseur d'une lance.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : pure, stable, ne distrayant pas, au moins « فِي غِلَظِ رُمْحٍ وَطُولِ ذِرَاعٍ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Nājī : Ibn ʿArafa et Abū Mahdī jugent qu'un rideau de porte suffit, et des cultures serrées aussi ; Ibn Nājī admet les cultures, mais doute du rideau, « لِرِقَّتِهِ »."
+    ],
+    divergences: [
+      "Point à comparer — la hauteur minimale. La Mudawwana : environ l'os de l'avant-bras ; Ibn Ḥabīb : on peut moins ; al-Jallāb : « مَا عُلُوُّهُ ذِرَاعٌ فِي غِلَظِ الرُّمْحِ » ; al-Dardīr : « لَا مَا دُونَهُمَا » ; al-Dasūqī, d'après al-Bunānī : « لَا بُدَّ فِيهَا أَنْ تَكُونَ طُولَ ذِرَاعٍ فَأَكْثَرَ ».",
+      "Point à comparer — la phrase de Mālik sur la lance. Al-Ḥaṭṭāb : « وَإِنِّي لَا أُحِبُّ » ; al-Mawwāq : « وَإِنِّي لَأُحِبُّ أَنْ يَكُونَ فِي جُلَّةِ الرُّمْحِ », ce qui s'accorde avec « وَإِنَّمَا كُرِهَ مَا دَقَّ جِدًّا » (Ibn ʿArafa, dans al-Ḥaṭṭāb) ; la fiche suit al-Mawwāq (n° 995).",
+      "Complément — la prière funéraire. Al-Dasūqī, d'après al-Majmūʿ : « وَالْمَيِّتُ فِي الْجِنَازَةِ كَافٍ »."
+    ],
+    exemple: "À la mosquée, Nabil veut prier une prière surérogatoire près d'un passage fréquenté. Il pose devant lui un bâton épais, haut d'une coudée, bien calé ; un fouet ou une corde posés à terre ne suffiraient pas.",
+    erreurs_frequentes: [
+      "Prendre un objet trop fin ou trop bas : il faut au moins l'épaisseur d'une lance et la hauteur d'une coudée.",
+      "Prendre un objet impur ou qui peut tomber : la sutra doit être pure et stable.",
+      "Prendre pour sutra une chose qui distrait le regard ou l'esprit."
+    ],
+    termes: [
+      { ar: "ذِرَاع", translit: "dhirâʿ", def: "Coudée : du coude au bout du majeur." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Nabil pose devant lui un fouet en cuir comme sutra. Qu'en est-il ?", choix: ["C'est une bonne sutra", "Ça ne suffit pas : un fouet n'est pas une sutra", "C'est mieux qu'un bâton", "Ça suffit s'il est long"], bonne: 1, explication: "La Mudawwana : « وَلَيْسَ السَّوْطُ بِسُتْرَةٍ » ; al-Dardīr : « ثَابِتٍ … لَا كَسَوْطٍ »." },
+      { q: "Selon al-Dasūqī, qu'est-ce qu'une coudée ?", choix: ["La largeur de la main", "Un pas", "Un empan", "Du coude au bout du majeur"], bonne: 3, explication: "« أَيْ مِنْ الْمُرْفَقِ لِآخِرِ الْإِصْبَعِ الْوُسْطَى »." },
+      { q: "Quelle épaisseur minimale, selon al-Dardīr ?", choix: ["Celle d'un doigt", "Celle d'un fil", "Celle d'une lance", "Celle d'un mur"], bonne: 2, explication: "« (فِي غِلَظِ رُمْحٍ وَطُولِ ذِرَاعٍ) لَا مَا دُونَهُمَا »." },
+      { q: "Selon Ibn Nājī, quelle mesure est la plus répandue d'après la Mudawwana ?", choix: ["La hauteur de l'arrière d'une selle, environ l'os de l'avant-bras", "Un empan seulement", "Trois coudées", "Aucune mesure"], bonne: 0, explication: "Ibn Nājī : « مَا ذَكَرَهُ هُوَ الْمَشْهُورُ فِي الْكِتَابِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "532–533" },
+    alertes: [
+      "Mawāhib (569/532) : « وَإِنِّي لَا أُحِبُّ أَنْ يَكُونَ فِي جِلَّةِ الرُّمْحِ » ; al-Mawwāq (21611/440) : « لَأُحِبُّ » ; lecture d'al-Mawwāq retenue (n° 995).",
+      "« ذِرَاع » : le glossaire général garde une définition liée à un autre passage ; la fiche donne celle d'al-Dasūqī.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 246 (Shamela 21604, page 245)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-34",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 34,
+    titre: "Ce qui ne sert pas de sutra",
+    titre_ar: "لَا دَابَّةٍ وَحَجَرٍ وَاحِدٍ وَخَطٍّ وَأَجْنَبِيَّةٍ وَفِي الْمَحْرَمِ قَوْلَانِ",
+    objectif: "Savoir quels objets et quelles personnes ne servent pas de sutra.",
+    matn: "لَا دَابَّةٍ وَحَجَرٍ وَاحِدٍ وَخَطٍّ وَأَجْنَبِيَّةٍ وَفِي الْمَحْرَمِ قَوْلَانِ",
+    regle_pratique: "Ne servent pas de sutra : une bête (sauf si ses déjections sont pures et qu'elle est attachée), une seule pierre quand on trouve autre chose, un trait tracé au sol, ni le dos d'une femme étrangère ; pour le dos d'une femme proche (maḥram), il y a deux avis, et le plus fort le permet.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Ces objets ne réalisent pas la sutra (al-Dasūqī, pour la bête : « فَلَا تَحْصُلُ السُّنَّةُ أَوْ الْمَنْدُوبُ بِالِاسْتِتَارِ بِهَا ») ; la prière n'est pas annulée pour autant."
+    },
+    explication: "Al-Dardīr explique chaque exclusion. La bête : « إمَّا لِنَجَاسَةِ فَضْلَتِهَا كَالْبِغَالِ وَإِمَّا لِخَوْفِ وَزَوَالِهَا » ; si ses déjections sont pures et qu'elle est attachée, c'est permis. Une seule pierre : réprouvée si l'on trouve autre chose, « خَوْفَ التَّشْبِيهِ بِعَبَدَةِ الْأَصْنَامِ » ; à défaut, on la place à droite ou à gauche, et ainsi pour toute sutra ; plusieurs pierres sont permises. Le trait tracé au sol ne compte pas, pas plus qu'un trou, de l'eau ou du feu.\n\nNe servent pas non plus ce qui distrait : un dormeur, un cercle où l'on parle (mais pas des gens assis en silence), un mécréant ou un débauché, une personne qui fait face à celui qui prie. Ni le dos d'une femme « أَجْنَبِيَّةٍ أَيْ غَيْرِ مَحْرَمٍ ». Pour une femme مَحْرَم (maḥram), « قَوْلَانِ بِالْكَرَاهَةِ وَالْجَوَازِ ». Al-Dasūqī résume : se mettre face à quelqu'un est toujours réprouvé ; derrière le dos d'un homme musulman, c'est permis sans réprobation ; derrière une femme proche, deux avis, « وَالرَّاجِحُ الْجَوَازُ ».\n\nAl-Ḥaṭṭāb cite la Mudawwana : « وَالْخَطُّ بَاطِلٌ », et la liste d'az-Zāhī.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Le trait tracé au sol ne vaut rien ; le chameau peut servir de sutra, non le cheval, à cause de son impureté.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Celui qui s'abrite derrière chevaux, mulets ou ânes a mal fait ; celui qui passe derrière eux ne pèche pas.", statut: "non_precise" },
+      { auteur: "Al-Jallāb (par al-Mawwāq)", avis: "On ne s'abrite pas derrière une femme, sauf une proche (maḥram).", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (par al-Dardīr)", avis: "Le dos d'une femme proche : réprouvé.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (par al-Dardīr ; al-Dasūqī)", avis: "Le dos d'une femme proche : permis, sans réprobation.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : al-Dardīr ; pour la femme proche, al-Dasūqī : « وَالرَّاجِحُ مِنْهُمَا الْجَوَازُ وَعَدَمُ الْكَرَاهَةِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après az-Zāhī : celui qui prie vers un dormeur ne refait pas sa prière ; on peut s'abriter sur le côté d'un homme, ou derrière un bonnet, un coussin ou un accoudoir assez hauts ; le feu, l'eau et le ravin ne sont pas des sutras ; on ne s'abrite ni derrière son propre manteau, ni derrière une chose qui peut tomber, ni derrière un exemplaire du Coran ; un enfant peut servir.",
+      "Al-Ḥaṭṭāb, d'après Ibn Rushd : il n'est pas permis de prier face au visage d'un homme, à cause de la distraction ; « وَلِهَذَا الْمَعْنَى كُرِهَتْ الصَّلَاةُ إلَى الْمُتَحَلِّقِينَ »."
+    ],
+    divergences: [
+      "Point à comparer — la lettre du matn. Le « ص » de Mawāhib vocalise « لَا دَابَّةٌ وَحَجَرٌ وَاحِدٌ وَخَطٌّ وَأَجْنَبِيَّةٌ وَفِي الْمُحْرِمِ قَوْلَانِ » ; al-Dardīr et al-Kharashī lisent « الْمَحْرَمِ », la femme proche, ce que confirment leurs explications et al-Jallāb, « إلَّا أَنْ تَكُونَ مِنْ ذَوَاتِ مَحَارِمِهِ » (n° 994).",
+      "Point à comparer — la femme proche. Al-Dasūqī : la permission est l'avis le plus fort ; al-ʿAdawī : « وَالظَّاهِرُ مِنْ الْقَوْلَيْنِ الْجَوَازُ », et la question ne vise que la femme : un homme proche sert de sutra par son dos. Al-Kharashī : l'épouse est comme l'étrangère, « وَكَذَا زَوْجَتُهُ وَأَمَتُهُ ».",
+      "Point à comparer — la bête. Al-Kharashī : exclue comme impure (le mulet), ou instable, ou les deux ; al-Dardīr : permise si ses déjections sont pures et qu'elle est attachée ; la Mudawwana, par al-Mawwāq : « لَا بَأْسَ بِالْبَعِيرِ »."
+    ],
+    exemple: "En voyage, Ismaïl prie en plein air. Il ne prend pas pour sutra son mulet détaché, ni une seule grosse pierre s'il trouve autre chose, ni un trait tracé dans le sable. Il peut prier derrière le dos de son frère assis immobile ; derrière le dos de sa sœur, les avis divergent, et le plus fort le permet.",
+    erreurs_frequentes: [
+      "Tracer un trait au sol en guise de sutra : il ne vaut rien.",
+      "Prier face au visage de quelqu'un : c'est réprouvé.",
+      "Placer une pierre unique droit devant soi : on la met un peu à droite ou à gauche."
+    ],
+    termes: [
+      { ar: "مَحْرَم", translit: "maḥram", def: "Proche parente qu'on ne peut jamais épouser, par la parenté, l'alliance ou le lait." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Ismaïl trace un trait dans le sable devant lui en guise de sutra. Qu'en est-il ?", choix: ["C'est la meilleure sutra", "C'est une sutra s'il est long", "Ça suffit en voyage", "Ça ne sert pas de sutra"], bonne: 3, explication: "La Mudawwana : « وَالْخَطُّ بَاطِلٌ »." },
+      { q: "Selon al-Dardīr, pourquoi éviter une seule pierre quand on trouve autre chose ?", choix: ["Pour ne pas ressembler aux adorateurs d'idoles", "Parce qu'elle est impure", "Parce qu'elle est trop petite", "Parce qu'elle distrait"], bonne: 0, explication: "« خَوْفَ التَّشْبِيهِ بِعَبَدَةِ الْأَصْنَامِ »." },
+      { q: "Selon al-Dasūqī, quel avis est le plus fort pour le dos d'une femme proche ?", choix: ["La réprobation", "La permission, sans réprobation", "L'interdiction", "La nullité de la prière"], bonne: 1, explication: "« وَالرَّاجِحُ مِنْهُمَا الْجَوَازُ وَعَدَمُ الْكَرَاهَةِ »." },
+      { q: "Selon al-Dardīr, peut-on prendre pour sutra une bête aux déjections pures, attachée ?", choix: ["Non, jamais", "Seulement un chameau", "Oui", "Seulement en voyage"], bonne: 2, explication: "« فَإِنْ كَانَتْ طَاهِرَةَ الْفَضْلَةِ وَثَبَتَتْ بِرَبْطٍ وَنَحْوِهِ جَازَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "533–534" },
+    alertes: [
+      "Matn : le « ص » de Mawāhib (569/532) porte les noms au nominatif et « الْمُحْرِمِ » ; la fiche suit al-Dardīr (21604/245) et al-Kharashī (91/278) : génitif et « الْمَحْرَمِ » (n° 994).",
+      "Qualification : « makruh » d'après al-Dardīr (« فَيُكْرَهُ فِي الْجَمِيعِ ») pour ce qui est réprouvé ; la fiche porte surtout sur ce qui ne vaut pas sutra.",
+      "Al-Dardīr écrit « لِخَوْفِ وَزَوَالِهَا » ; le « و » paraît de trop (lire : khawfi zawâlihâ, la crainte qu'elle s'en aille) ; sans témoin, non corrigé dans la citation (n° 996).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 246 (Shamela 21604, page 245)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-35",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 35,
+    titre: "Le péché de qui passe devant, et de qui prie en travers du passage",
+    titre_ar: "وَأَثِمَ مَارٌّ لَهُ مَنْدُوحَةٌ وَمُصَلٍّ تَعَرَّضَ",
+    objectif: "Savoir quand passer devant quelqu'un qui prie est un péché, et quand celui qui prie pèche lui aussi.",
+    matn: "وَأَثِمَ مَارٌّ لَهُ مَنْدُوحَةٌ وَمُصَلٍّ تَعَرَّضَ",
+    regle_pratique: "Passer devant quelqu'un qui prie est un péché quand on pouvait passer ailleurs ; celui qui prie sans sutra là où l'on passe pèche aussi si quelqu'un passe devant lui ; la prière, elle, n'est pas annulée par le passage.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le passage n'annule pas la prière : Mālik, par al-Mawwāq : « وَلَا يَقْطَعُ الصَّلَاةَ شَيْءٌ يَمُرُّ بَيْنَ يَدَيْ الْمُصَلِّي »."
+    },
+    explication: "Le « ص » de Mawāhib s'arrête à « لَهُ مَنْدُوحَةٌ » ; « وَمُصَلٍّ تَعَرَّضَ » d'après al-Dardīr, al-Kharashī et al-Mawwāq.\n\nAl-Dardīr : pèche celui qui passe devant celui qui prie, dans l'espace qui lui revient, ou qui tend un objet ou parle à quelqu'un par-dessus lui, s'il avait une مَنْدُوحَة (mandoûḥa), « أَيْ سَعَةٌ فِي تَرْكِ ذَلِكَ », que l'autre prie vers une sutra ou non. Pèche aussi celui qui prie « بِلَا سُتْرَةٍ بِمَحِلٍّ يُظَنُّ بِهِ الْمُرُورُ », si quelqu'un passe. D'où quatre cas, déjà chez al-Lakhmī : tous deux pèchent ; aucun ; seul celui qui passe ; seul celui qui prie.\n\nExceptions (al-Dardīr) : celui qui fait les tournées autour de la Kaʿba dans la Mosquée sacrée, et celui qui prie et passe pour atteindre une sutra, une place vide dans un rang, ou parce qu'il saigne du nez.\n\nL'espace protégé, le حَرِيمُ الْمُصَلِّي (ḥarîmou l-mouṣallî) : al-Dardīr retient Ibn al-ʿArabī : l'espace dont il a besoin pour se tenir debout, s'incliner et se prosterner.\n\nAl-Ḥaṭṭāb cite al-Kāfī : « وَالْكَرَاهَةُ شَدِيدَةٌ فِي الْمَارِّ بَيْنَ يَدَيْ الْمُصَلِّي وَفَاعِلُ ذَلِكَ عَامِدًا آثِمٌ ». Il n'y a pas de contradiction avec une sutra seulement recommandée, d'après at-Tawḍīḥ : « إذْ النَّدْبُ مُتَعَلِّقٌ بِفِعْلِ السُّتْرَةِ وَالْإِثْمُ بِالتَّعَرُّضِ ».",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Les quatre cas : tous deux pèchent, aucun, celui qui passe seul, ou celui qui prie seul.", statut: "non_precise" },
+      { auteur: "Al-Kāfī (par al-Ḥaṭṭāb)", avis: "Passer exprès devant celui qui prie est un péché ; celui qui le fait souvent et à la légère perd sa probité.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī (par Ibn ʿArafa, dans al-Ḥaṭṭāb ; al-Dardīr)", avis: "L'espace protégé est celui de la station debout, de l'inclinaison et de la prosternation ; les autres mesures sont des erreurs.", statut: "rajih" },
+      { auteur: "Avis rapportés sans attribution (par Ibn al-ʿArabī)", avis: "L'espace protégé va jusqu'à un jet de pierre, une portée de flèche, une lance, ou la portée d'un coup de sabre.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (par Ibn Hilāl, dans al-Dasūqī)", avis: "L'espace où le passage le gênerait, environ vingt coudées ; il choisit ensuite l'avis d'Ibn al-ʿArabī.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : péché de celui qui passe alors qu'il avait le choix, et de celui qui prie sans sutra là où l'on passe ; espace protégé : « ثُمَّ الْأَرْجَحُ مَا لِابْنِ الْعَرَبِيِّ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La distance à la sutra : un empan (al-Lakhmī, par Ibn ʿArafa) ou trois coudées ; un maître d'Ibn ʿArafa se tenait à un empan et reculait pour s'incliner ; az-Zāhī : « قَدْرُ مَمَرِّ الشَّاةِ ».",
+      "Repousser celui qui passe : « فَالْمَذْهَبُ أَنَّهُ يَدْفَعُهُ دَفْعًا خَفِيفًا لَمْ يَشْغَلْهُ عَنْ الصَّلَاةِ » ; s'il est loin, on lui fait signe (Ashhab).",
+      "La sutra se place un peu à droite (al-Lakhmī) ou à gauche (Abū ʿUmar) : « لَا يُصْمَدُ لَهُ صَمْدًا ».",
+      "Un chat qui veut passer : on le retient du pied, ou l'on se colle à la sutra pour qu'il passe derrière (Ibn Farḥūn).",
+      "On ne tend rien et on ne parle pas, par-dessus celui qui prie, de quelqu'un à sa droite à quelqu'un à sa gauche (la Mudawwana, par Ibn ʿArafa).",
+      "Passer entre les rangs pendant la prière de groupe est permis : « لَا أَكْرَهُ الْمُرُورَ بَيْنَ الصُّفُوفِ وَالْإِمَامُ يُصَلِّي » (Mālik, par Ibn Farḥūn).",
+      "À la Mosquée sacrée, d'après Ibn Rushd : celui qui y prie sans sutra ne repousse pas ceux qui passent, et passer devant lui est permis ; celui qui prie vers une sutra ne voit passer devant lui que celui qui fait les tournées, s'il n'a pas d'autre chemin."
+    ],
+    divergences: [
+      "Point à comparer — l'espace protégé. Al-Dardīr : « ثُمَّ الْأَرْجَحُ مَا لِابْنِ الْعَرَبِيِّ » ; Ibn ʿArafa, par al-Ḥaṭṭāb et al-Mawwāq, objecte que les savants ont accepté la parole d'Ashhab sur le signe fait au passant éloigné ; al-Dasūqī, d'après Ibn Hilāl : Ibn ʿArafa le fixait d'abord à « مَا لَا يُشَوِّشُ عَلَيْهِ الْمُرُورُ فِيهِ », puis a choisi l'avis d'Ibn al-ʿArabī.",
+      "Point à comparer — la Mosquée sacrée. Al-Dasūqī : y passer est interdit si l'on a le choix et que l'autre prie vers une sutra ; sinon permis ; celui qui fait les tournées ne pèche pas, mais c'est réprouvé s'il y a une sutra. Al-Kharashī : sans sutra, « فَإِنَّهُ لَا يَحْرُمُ الْمُرُورُ بَيْنَ يَدَيْهِ وَلَوْ كَانَ لِلْمَارِّ مَنْدُوحَةٌ ».",
+      "Complément — le péché de celui qui prie. Al-Dasūqī rapporte l'objection (le passage n'est pas son acte) et la réponse : « يَجِبُ عَلَيْهِ سَدُّ طَرِيقِ الْإِثْمِ ».",
+      "Complément — repousser trop fort. Al-Dasūqī : un geste excessif annule la prière ; celui qui, en repoussant, cause un dommage le répare ; si le passant meurt, sa compensation est due par la famille solidaire de celui qui l'a repoussé, « عَلَى الْمُعْتَمَدِ » ; al-Ḥaṭṭāb rapporte d'autres avis."
+    ],
+    exemple: "À la mosquée, Yassine veut sortir ; devant lui, un fidèle prie près d'un pilier, et il peut faire le tour derrière lui. S'il passe devant, il pèche. De même, celui qui prie au milieu d'une allée sans sutra pèche si quelqu'un qui n'avait pas d'autre chemin passe devant lui.",
+    erreurs_frequentes: [
+      "Croire que le passage annule la prière : il ne l'annule pas.",
+      "Croire que seul celui qui passe peut pécher : celui qui prie sans sutra dans un passage pèche aussi.",
+      "Repousser violemment celui qui passe : on le repousse légèrement, sans se laisser distraire.",
+      "Croire qu'il est interdit de passer entre les rangs pendant la prière en groupe : Mālik ne le réprouve pas."
+    ],
+    termes: [
+      { ar: "مَنْدُوحَة", translit: "mandoûḥa", def: "Latitude : avoir un autre chemin possible, sans être obligé de passer devant celui qui prie." },
+      { ar: "حَرِيمُ الْمُصَلِّي", translit: "ḥarîmou l-mouṣallî", def: "L'espace protégé devant celui qui prie, où il est interdit de passer." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Yassine pouvait faire le tour d'un fidèle en prière, mais il passe devant lui. Qu'en est-il ?", choix: ["Rien", "Il annule la prière de l'autre", "Il doit refaire sa propre prière", "Il pèche"], bonne: 3, explication: "Al-Dardīr : « (وَأَثِمَ) (مَارٌّ) … (لَهُ مَنْدُوحَةٌ) »." },
+      { q: "Selon Mālik, rapporté par al-Mawwāq, le passage d'un âne devant celui qui prie :", choix: ["Annule la prière", "Oblige à la prosternation d'oubli", "N'annule pas la prière", "Oblige à recommencer la rakʿa"], bonne: 2, explication: "« وَلَا يَقْطَعُ الصَّلَاةَ شَيْءٌ يَمُرُّ بَيْنَ يَدَيْ الْمُصَلِّي لَا حَائِضٌ وَلَا حِمَارٌ »." },
+      { q: "Selon al-Dardīr, quel espace devant celui qui prie est protégé, d'après l'avis le plus fort ?", choix: ["Celui qu'il occupe debout, incliné et prosterné", "Un jet de pierre", "Vingt coudées", "Toute la mosquée"], bonne: 0, explication: "« لَا يَسْتَحِقُّ زِيَادَةً عَلَى مِقْدَارِ مَا يَحْتَاجُهُ لِقِيَامِهِ وَرُكُوعِهِ وَسُجُودِهِ »." },
+      { q: "Comment repousse-t-on celui qui passe, selon l'école rapportée par al-Ḥaṭṭāb ?", choix: ["Violemment", "Légèrement, sans se laisser distraire", "On ne le repousse jamais", "En interrompant la prière"], bonne: 1, explication: "« فَالْمَذْهَبُ أَنَّهُ يَدْفَعُهُ دَفْعًا خَفِيفًا لَمْ يَشْغَلْهُ عَنْ الصَّلَاةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "534–536" },
+    alertes: [
+      "Matn : le « ص » de Mawāhib (569/533) s'arrête à « لَهُ مَنْدُوحَةٌ » ; « وَمُصَلٍّ تَعَرَّضَ » d'après al-Dardīr (21604/245), al-Kharashī (91/278), al-Mawwāq (21611/442) et Ibn Ghāzī.",
+      "Long commentaire (Mawāhib, Shamela 569/533–535) : furūʿ sur la sutra, le passage et la Mosquée sacrée ; la fiche en garde les règles pratiques. Le passage sur l'avis de l'école d'Aḥmad, cité d'az-Zarkashī, n'est pas repris.",
+      "Qualification : « haram » vise le passage de celui qui avait le choix (al-Dasūqī : « حَرُمَ عَلَيْهِ الْمُرُورُ »).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 246–247 (Shamela 21604, pages 245–246)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-124 */
 ]);
