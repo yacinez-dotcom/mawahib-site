@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.2 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.3 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -7,7 +7,8 @@
           pages imprimées de Mawāhib en commentaire (unité 117).
    v1.1 : sal-01-06-36b (« وَنُدِبَتْ إنْ أَسَرَّ ») séparé de sal-01-06-37, car c'est une autre règle : 107 segments, dont 27 absents
           du « ص » (unité 125).
-   v1.2 : titre de sal-01-06-45b corrigé (unité 126). */
+   v1.2 : titre de sal-01-06-45b corrigé (unité 126).
+   v1.3 : titre de sal-01-06-80b corrigé (« non carrée », et non « non orientée ») (unité 132). */
 App.data.completerPlan({
   kutub: [
     {
@@ -129,7 +130,7 @@ App.data.completerPlan({
                 { id: "sal-01-06-78", titre: "Décorer le mur de la qibla", titre_ar: "وَتَزْوِيقُ قِبْلَةٍ" }, /* p. 551 */
                 { id: "sal-01-06-79", titre: "Placer exprès un Coran devant soi pour prier vers lui", titre_ar: "وَتَعَمُّدُ مُصْحَفٍ فِيهِ لِيُصَلِّيَ لَهُ" }, /* p. 552 */
                 { id: "sal-01-06-80", titre: "Jouer avec sa barbe ou autre chose", titre_ar: "وَعَبَثٌ بِلِحْيَةٍ أَوْ غَيْرِهَا" }, /* p. 552 */
-                { id: "sal-01-06-80b", titre: "Comme bâtir une mosquée non orientée ; y prier : deux avis", titre_ar: "كَبِنَاءِ مَسْجِدٍ غَيْرِ مُرَبَّعٍ وَفِي كُرْهِ الصَّلَاةِ بِهِ قَوْلَانِ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 255 */
+                { id: "sal-01-06-80b", titre: "Bâtir une mosquée qui n'est pas carrée ; y prier : deux avis", titre_ar: "كَبِنَاءِ مَسْجِدٍ غَيْرِ مُرَبَّعٍ وَفِي كُرْهِ الصَّلَاةِ بِهِ قَوْلَانِ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 255 */
               ]
             }
           ]

@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 18 — v18.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 18 — v18.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ »), à partir de sal-01-06-59b (unité 129) — t. 1, p. 545 et suivantes.
@@ -16,6 +16,10 @@
            témoins : al-Kharashī et al-ʿAdawī (91/292–293), al-Mawwāq (21611/463–465), az-Zurqānī et al-Bunānī (14297/387–388),
            Minaḥ (21614/260–261), la Mudawwana (587/84–85), at-Tawḍīḥ (14442/392–393), Bahrām (147313/314–316),
            al-Bayān (21751/245) ; anomalies n° 1034 à 1040.
+   v18.3 : unité 132 — sal-01-06-80, -80b et la synthèse sal-01-06-syn (Mawāhib, t. 1, p. 552 ; al-Dardīr / al-Dasūqī, t. 1, p. 255)
+           (2026-12-07) ; 80b d'après al-Dardīr (segment absent du « ص ») ; témoins : al-Kharashī (91/293), al-Mawwāq (21611/465–466),
+           az-Zurqānī (14297/388), Minaḥ (21614/261–262), Bahrām (147313/316), at-Tawḍīḥ (14442/393), al-Bayān (21751/262–263, 288) ;
+           audit des n° 1022 à 1040 : sal-01-06-78 complétée (n° 1039 résolu) ; anomalies n° 1041 à 1043. Fin du faṣl sal-01-06.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -1090,7 +1094,7 @@ App.data.ajouterFiches([
     tarjih_hattab: null,
     tanbihat: [
       "Al-Ḥaṭṭāb, d'après Ibn Rushd : pour la même raison, orner les exemplaires du Coran est réprouvé.",
-      "Les images. Al-Ḥaṭṭāb, d'après un commentaire d'Ibn al-Ḥājib : l'image de ce qui n'est pas un animal, comme un arbre, est permise ; celle d'un être vivant, en relief et durable, est interdite par consensus ; sans relief, elle est réprouvée si elle est mise à l'honneur, et mieux vaut l'éviter si elle ne l'est pas."
+      "Les images. Al-Ḥaṭṭāb, d'après at-Tawḍīḥ : l'image de ce qui n'est pas un animal, comme un arbre, est permise ; celle d'un être vivant, en relief et durable, est interdite par consensus ; si elle ne dure pas, comme une figure en pâte, elle l'est aussi, contre l'avis d'Aṣbagh (al-Dardīr, t. 2, p. 337 : interdite « عَلَى الرَّاجِحِ », selon l'avis le plus fort) ; sans relief, elle est réprouvée si elle est mise à l'honneur, et mieux vaut l'éviter si elle ne l'est pas."
     ],
     divergences: [
       "Complément — les autres bâtiments. Al-Dasūqī : hors de la mosquée, décorer avec de l'or est réprouvé, avec autre chose, c'est permis."
@@ -1114,7 +1118,7 @@ App.data.ajouterFiches([
     alertes: [
       "L'édition d'al-Dardīr (21604/254) porte des mots déplacés (« وَشَبَهُهُ مَسْجِدٌ بِذَهَبٍ وَتَزْوِيقٌ ») ; rétablis d'après al-Dasūqī et az-Zurqānī (n° 1038).",
       "Mawāhib (569/550) : « حَتَّى جَعْلٌ بِالذَّهَبِ » pour « حين » ; corrigé d'après al-Bayān wa t-taḥṣīl, t. 1, p. 270 (21751/245) ; la réponse attribuée à Ibn Rushd dans l'audition de Mūsā paraît être celle d'Ibn al-Qāsim (n° 1037).",
-      "Mawāhib (569/551), sur l'image faite d'une matière qui ne dure pas : phrase incomplète, non reprise (n° 1039).",
+      "Mawāhib (569/551), sur l'image faite d'une matière qui ne dure pas : phrase incomplète (« كَالْعَجِينِ خِلَافًا ») ; complétée d'après at-Tawḍīḥ, t. 1, p. 290 (14442/288) : « خلافا لأصبغ » (n° 1039).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 255 (Shamela 21604, page 254) ; témoin : la Mudawwana, t. 1, p. 197 (587/85)."
     ],
     verification: "verifie"
@@ -1164,4 +1168,149 @@ App.data.ajouterFiches([
     verification: "verifie"
   }
   /* FIN-UNITE-131 */
+  ,
+  /* Unité 132 */
+  {
+    id: "sal-01-06-80",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 80,
+    titre: "Jouer avec sa barbe ou autre chose",
+    titre_ar: "وَعَبَثٌ بِلِحْيَةٍ أَوْ غَيْرِهَا",
+    objectif: "Savoir distinguer, dans la prière, le geste inutile du geste qui aide à bien prier.",
+    matn: "وَعَبَثٌ بِلِحْيَةٍ أَوْ غَيْرِهَا",
+    regle_pratique: "Dans la prière, il est réprouvé de jouer avec sa barbe, ses doigts, sa bague ou autre chose ; mais faire passer sa bague d'un doigt à l'autre pour ne pas se tromper dans le compte des rakʿas est permis.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le faire est réprouvé ; la prière reste valide, même si des poils de la barbe se détachent (al-Dasūqī)."
+    },
+    explication: "Le عَبَث (ʿabath), c'est le geste inutile. Khalīl cite la barbe « ou autre chose » ; al-Dardīr précise : une autre partie du corps, et al-Dasūqī donne l'exemple de la bague. ʿIyāḍ, cité par al-Mawwāq, compte parmi les actes réprouvés : « الْعَبَثُ بِأَصَابِعِهِ، أَوْ بِخَاتَمِهِ أَوْ بِلِحْيَتِهِ », jouer avec ses doigts, sa bague ou sa barbe.\n\nAl-Ḥaṭṭāb y ajoute, d'après al-Lubāb, le fait de s'éventer avec sa manche ou autre chose.\n\nLe geste qui aide à bien prier. Al-ʿUtbiyya parle de celui qui fait passer sa bague d'un doigt à l'autre pour compter ses inclinaisons. Réponse : « لَا بَأْسَ بِذَلِكَ », pas de mal à cela, et il n'a pas à se prosterner pour l'oubli. Ibn Rushd explique : même une petite occupation est réprouvée dans la prière, mais lui ne cherche que « إصْلَاحَ صَلَاتِهِ », à bien faire sa prière.\n\nEt si des poils se détachent de la barbe ? Al-Dasūqī : la prière n'est pas annulée, même s'il y en a beaucoup, car l'avis retenu est que le corps humain reste pur après la mort.",
+    aqwal: [
+      { auteur: "ʿIyāḍ (par al-Mawwāq)", avis: "Jouer avec ses doigts, sa bague ou sa barbe est réprouvé dans la prière.", statut: "non_precise" },
+      { auteur: "Al-Lubāb (par al-Ḥaṭṭāb)", avis: "S'éventer avec sa manche ou autre chose est réprouvé dans la prière.", statut: "non_precise" },
+      { auteur: "Al-ʿUtbiyya, audition d'Ibn al-Qāsim (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Faire passer sa bague d'un doigt à l'autre pour compter : pas de mal, et pas de prosternation d'oubli.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : jouer avec sa barbe ou autre chose est réprouvé ; déplacer sa bague pour compter ses rakʿas est permis ; les poils qui se détachent n'annulent pas la prière.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Rushd, cité par al-Ḥaṭṭāb : celui qui déplacerait sa bague en ayant oublié qu'il est en prière doit-il se prosterner pour l'oubli ? On peut en tirer deux avis.",
+      "La bague à la main droite. Al-Ḥaṭṭāb, d'après al-ʿUtbiyya : mettre sa bague à la main droite, ou y nouer un fil, pour se rappeler une affaire : Mālik n'y voit pas de mal. Ibn Rushd : porter la bague à gauche est préférable, non obligatoire."
+    ],
+    divergences: [
+      "Complément — les poils de la barbe. Al-Dasūqī : pour ceux qui disent impur le corps humain après la mort, jusqu'à trois poils la prière reste valide ; au-delà, elle est nulle."
+    ],
+    exemple: "Pendant le ʿishāʾ, Bilal se surprend à lisser sa barbe : il cesse, et sa prière est valide. Un soir de grande fatigue, il fait passer sa bague d'un doigt à l'autre à chaque rakʿa, pour ne pas se tromper : c'est permis.",
+    erreurs_frequentes: [
+      "Garder l'habitude de toucher sa barbe, sa montre ou ses doigts en priant.",
+      "Croire la prière nulle parce qu'un poil s'est détaché de la barbe.",
+      "Croire réprouvé tout geste : celui qui sert à bien prier ne l'est pas."
+    ],
+    termes: [
+      { ar: "عَبَث", translit: "ʿabath", def: "Jeu, geste inutile." },
+      { ar: "خَاتَم", translit: "khâtam", def: "Bague." }
+    ],
+    quiz: [
+      { q: "Que vaut jouer avec sa barbe pendant la prière ?", choix: ["C'est interdit", "C'est permis", "C'est réprouvé", "C'est recommandé"], bonne: 2, explication: "Khalīl le compte parmi les actes réprouvés : « وَعَبَثٌ بِلِحْيَةٍ أَوْ غَيْرِهَا »." },
+      { q: "Pourquoi peut-on déplacer sa bague d'un doigt à l'autre pour compter ses rakʿas ?", choix: ["On le fait pour bien prier", "La bague est un bijou", "Le geste ne se voit pas", "La bague est en argent"], bonne: 0, explication: "Al-Dasūqī : « لِأَنَّهُ فُعِلَ لِإِصْلَاحِهَا »." },
+      { q: "Mise en situation : en lissant sa barbe pendant la prière, Bilal en détache plusieurs poils. Que devient sa prière, d'après l'avis retenu ?", choix: ["Elle est nulle", "Il la refait dans le temps", "Il se prosterne pour l'oubli", "Elle reste valide"], bonne: 3, explication: "Al-Dasūqī : « فَلَا تَبْطُلُ وَلَوْ كَانَ كَثِيرًا »." },
+      { q: "Quel geste réprouvé al-Ḥaṭṭāb ajoute-t-il, d'après al-Lubāb ?", choix: ["Remuer l'index", "S'éventer avec sa manche", "Tourner la tête au salut", "Poser les mains sur les genoux"], bonne: 1, explication: "« التَّرَوُّحُ بِكُمِّهِ أَوْ غَيْرِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "552" },
+    alertes: [
+      "Mawāhib (569/551) porte « رَسْمِ طَلَّقَ ابْنُ حَبِيبٍ », comme si Ibn Ḥabīb était l'auteur ; c'est le nom d'un cahier d'al-ʿUtbiyya, « طلق بن حبيب » (al-Bayān wa t-taḥṣīl, t. 1, p. 287 ; 21751/262) (n° 1041).",
+      "Sur la bague mise à la main droite, Mawāhib (569/551) ajoute « وَهُوَ فِي الصَّلَاةِ » ; ces mots manquent dans l'édition d'al-Bayān (t. 1, p. 313 ; 21751/288) (n° 1042).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 255 (Shamela 21604, page 254) ; témoins : al-Kharashī (91/293), al-Mawwāq (21611/465–466), az-Zurqānī (14297/388)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-80b",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 80,
+    titre: "Bâtir une mosquée qui n'est pas carrée ; y prier : deux avis",
+    titre_ar: "كَبِنَاءِ مَسْجِدٍ غَيْرِ مُرَبَّعٍ وَفِي كُرْهِ الصَّلَاةِ بِهِ قَوْلَانِ",
+    objectif: "Savoir pourquoi la forme de la mosquée compte, et ce qu'on dit d'y prier.",
+    matn: "كَبِنَاءِ مَسْجِدٍ غَيْرِ مُرَبَّعٍ وَفِي كُرْهِ الصَّلَاةِ بِهِ قَوْلَانِ",
+    regle_pratique: "Il est réprouvé de bâtir une mosquée ronde, triangulaire, ou dont la qibla tombe dans un coin, car les rangs n'y sont pas droits ; quant à y prier, deux avis existent, réprouvé ou non, sans que l'un soit préféré.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Bâtir ainsi est réprouvé ; aucun texte lu ne dit nulle la prière faite dans une telle mosquée."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr, al-Dasūqī et al-Kharashī.\n\nLa construction. « كَبِنَاءِ », « comme bâtir » : c'est réprouvé aussi. مُرَبَّع (mourabbaʿ) veut dire carré. Al-Dardīr donne deux formes à éviter, le rond et le triangle, et la raison : « لِعَدَمِ اسْتِقَامَةِ الصُّفُوفِ فِيهِ », les rangs n'y sont pas droits. Il y joint la mosquée carrée dont la qibla est dans un coin.\n\nC'est donc la raison qui compte. Al-Kharashī le dit : Khalīl aurait été plus complet en parlant d'une mosquée où les rangs ne sont pas droits.\n\nLa prière dans une telle mosquée. Deux avis :\n– elle est réprouvée, pour la même raison ;\n– elle ne l'est pas, car, explique al-Dasūqī, si l'on partait prier ailleurs, « لَضَاعَ الْوَقْتُ », le temps serait perdu.\n\nAl-Dardīr précise que les deux avis sont donnés « مِنْ غَيْرِ تَرْجِيحٍ », sans préférence.",
+    aqwal: [
+      { auteur: "Ibn Ghallāb (par Bahrām)", avis: "Bâtir une mosquée non carrée est réprouvé : le plus souvent, on ne peut pas y aligner les rangs.", statut: "non_precise" },
+      { auteur: "Premier avis, rapporté sans attribution", avis: "Prier dans une telle mosquée est réprouvé, car les rangs n'y sont pas alignés.", statut: "qawl" },
+      { auteur: "Second avis, rapporté sans attribution", avis: "Y prier n'est pas réprouvé.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour la construction : al-Dardīr et al-Dasūqī la disent réprouvée. Pour la prière dans cette mosquée, al-Dardīr donne les deux avis sans trancher.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Complément — l'argent illicite. Al-Dasūqī : prier dans une mosquée bâtie avec de l'argent illicite est réprouvé, mais non interdit."
+    ],
+    exemple: "Une association fait dessiner sa mosquée. L'architecte propose une salle ronde ; elle préfère une salle carrée, le mur de la qibla bien en face, pour que tous les rangs soient droits.",
+    erreurs_frequentes: [
+      "Croire nulle la prière faite dans une mosquée ronde.",
+      "Dessiner une salle carrée sans vérifier que la qibla tombe sur un mur et non dans un coin.",
+      "Présenter l'un des deux avis sur la prière comme le seul de l'école."
+    ],
+    termes: [
+      { ar: "مُرَبَّع", translit: "mourabbaʿ", def: "Carré." },
+      { ar: "صُفُوف", translit: "soufoûf", def: "Rangs de ceux qui prient ensemble." }
+    ],
+    quiz: [
+      { q: "Pourquoi est-il réprouvé de bâtir une mosquée ronde ?", choix: ["Les rangs n'y sont pas droits", "Elle coûte plus cher", "On y entend mal l'imam", "Elle ressemble à un marché"], bonne: 0, explication: "Al-Dardīr : « لِعَدَمِ اسْتِقَامَةِ الصُّفُوفِ فِيهِ »." },
+      { q: "Que dit-on de la prière dans une mosquée ronde ?", choix: ["Elle est nulle", "Elle est interdite", "Réprouvée ou non : deux avis", "Elle est recommandée"], bonne: 2, explication: "Khalīl : « وَفِي كُرْهِ الصَّلَاةِ بِهِ قَوْلَانِ » ; al-Dardīr : « مِنْ غَيْرِ تَرْجِيحٍ »." },
+      { q: "Mise en situation : le plan d'une mosquée est carré, mais la qibla tombe dans un coin. Que vaut ce plan ?", choix: ["Il est recommandé", "Il est réprouvé", "Il est interdit", "Il est obligatoire"], bonne: 1, explication: "Al-Dardīr : « وَكَذَا مُرَبَّعٌ قِبْلَتُهُ أَحَدُ أَرْكَانِهِ »." },
+      { q: "Selon al-Dasūqī, que vaut prier dans une mosquée bâtie avec de l'argent illicite ?", choix: ["C'est interdit", "C'est recommandé", "C'est sans aucune réserve", "C'est réprouvé, non interdit"], bonne: 3, explication: "« وَكَذَا تُكْرَهُ الصَّلَاةُ فِي مَسْجِدٍ بُنِيَ بِمَالٍ حَرَامٍ وَلَمْ تَحْرُمْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "552" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/551) ; matn d'après al-Dardīr (21604/254), al-Kharashī (91/293) et Bahrām (147313/316). La référence donne la page du segment voisin.",
+      "Minaḥ al-Jalīl (21614/262) explique qu'il s'agit de prier « فِي الْمَسْجِدِ الْمُرَبَّعِ » ; il manque « non » : le matn porte « غَيْرِ مُرَبَّعٍ » (n° 1043).",
+      "Bahrām (147313/316) : le nom d'Ibn Ghallāb est écrit « ابن غالب » dans un manuscrit, d'après l'éditeur.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 255 (Shamela 21604, page 254)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "06",
+    titre: "Les obligations de la prière",
+    quiz: [
+      { q: "Lequel de ces actes est un pilier de la prière ?",
+        choix: ["Lever les mains au takbīr d'entrée", "Se redresser de l'inclinaison", "Dire le tashahhud", "Réciter une sourate après la Fātiḥa"],
+        bonne: 1,
+        explication: "Voir la fiche 16b ; lever les mains est recommandé (fiche 37), le tashahhud et la sourate sont des sunan (fiches 27b et 24)." },
+      { q: "Mise en situation : Samir, qui sait dire « Allāhu akbar », entre en prière en disant « Allāhu aʿẓam ». Que vaut cette entrée en prière ?",
+        choix: ["Elle est valide", "Elle est réprouvée mais valide", "Elle vaut s'il se prosterne pour l'oubli", "Elle ne vaut pas"],
+        bonne: 3,
+        explication: "Voir les fiches 01 et 03 : seule la formule « Allāhu akbar » est valable." },
+      { q: "Derrière un imam qui récite à voix haute, que fait-on ?",
+        choix: ["On se tait", "On récite la Fātiḥa à voix basse", "On récite la sourate seulement", "On récite pendant ses silences"],
+        bonne: 0,
+        explication: "Voir la fiche 36 ; dans les prières à voix basse, il est recommandé de réciter (fiche 36b)." },
+      { q: "Mise en situation : Nadia s'est prosternée sur le front sans poser le nez. Que fait-elle après sa prière ?",
+        choix: ["Rien, le nez ne compte pas", "Elle doit la refaire toujours, elle est nulle", "Il lui est recommandé de la refaire dans le temps", "Elle se prosterne deux fois de plus"],
+        bonne: 2,
+        explication: "Voir la fiche 18 ; le front, lui, est un pilier (fiche 17)." },
+      { q: "Combien de fois salue celui qui prie derrière un imam, quand d'autres ont prié à sa gauche ?",
+        choix: ["Trois fois", "Une fois", "Deux fois", "Quatre fois"],
+        bonne: 0,
+        explication: "Voir la fiche 28 : pour sortir de la prière, pour répondre à l'imam, pour répondre à gauche ; l'imam et celui qui prie seul saluent une fois." },
+      { q: "À quel endroit de la prière l'invocation n'est-elle pas réprouvée ?",
+        choix: ["Entre le takbīr d'entrée et la Fātiḥa", "Dans l'inclinaison", "Après le premier tashahhud", "Entre les deux prosternations"],
+        bonne: 3,
+        explication: "Voir la fiche 62 ; pour les trois autres, voir les fiches 57, 59b et 61." },
+      { q: "Mise en situation : Karim prie derrière une sutra ; Yanis passe entre les deux, alors qu'il pouvait passer ailleurs. Qu'en est-il ?",
+        choix: ["La prière de Karim est nulle", "Karim a péché", "Yanis a péché, et la prière de Karim reste valide", "Personne n'a péché"],
+        bonne: 2,
+        explication: "Voir la fiche 35 ; sur la sutra elle-même, voir les fiches 31 à 34." },
+      { q: "Lequel de ces gestes est réprouvé dans la prière ?",
+        choix: ["Remuer l'index pendant le tashahhud", "Jouer avec sa barbe", "Poser les mains avant les genoux en se prosternant", "Déplacer sa bague pour compter ses rakʿas"],
+        bonne: 1,
+        explication: "Voir la fiche 80 ; remuer l'index et poser d'abord les mains sont recommandés (fiches 51 et 48)." }
+    ]
+  }
+  /* FIN-UNITE-132 */
 ]);
