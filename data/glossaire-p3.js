@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.49
+/* Données — Glossaire, partie 3 — v1.50
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -83,7 +83,8 @@
    v1.46 : 1 terme de l’unité 129 (sal-01-06-59b à -64b).
    v1.47 : 5 termes de l’unité 130 (sal-01-06-65 à -71).
    v1.48 : 3 termes de l’unité 131 (sal-01-06-72 à -79).
-   v1.49 : 2 termes de l’unité 132 (sal-01-06-80b) ; « عَبَث » (déjà ici) et « خَاتَم » (glossaire-p2.js) restent dans la fiche 80 seulement. */
+   v1.49 : 2 termes de l’unité 132 (sal-01-06-80b) ; « عَبَث » (déjà ici) et « خَاتَم » (glossaire-p2.js) restent dans la fiche 80 seulement.
+   v1.50 : 4 termes de l’unité 133 (sal-01-07-01 à -04b). */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -486,6 +487,10 @@ App.data.ajouterTermes([
   { ar: "تَرْوِيحُ الرِّجْلَيْنِ", translit: "tarwîḥou r-rijlayn", def: "Reposer ses pieds tour à tour, debout dans la prière, en s'appuyant sur l'un puis sur l'autre." },
   { ar: "إِقْرَان", translit: "iqrân", def: "Joindre les deux pieds, debout dans la prière." },
   { ar: "مُرَبَّع", translit: "mourabbaʿ", def: "Carré." },
-  { ar: "صُفُوف", translit: "soufoûf", def: "Rangs de ceux qui prient ensemble." }
+  { ar: "صُفُوف", translit: "soufoûf", def: "Rangs de ceux qui prient ensemble." },
+  { ar: "اسْتِنَاد", translit: "istinâd", def: "Dans la prière : s'appuyer sur quelque chose ou sur quelqu'un." },
+  { ar: "اضْطِجَاع", translit: "idtijâʿ", def: "Position couchée." },
+  { ar: "تَرَبُّع", translit: "tarabbouʿ", def: "Position assise en tailleur ; celui qui prie assis la prend à la place de la station debout." },
+  { ar: "عِمَاد", translit: "ʿimâd", def: "Appui, support sur lequel on se tient." }
 /* FIN-GLOSSAIRE */
 ]);

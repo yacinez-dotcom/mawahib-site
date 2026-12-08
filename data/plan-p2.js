@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.3 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.4 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -8,7 +8,10 @@
    v1.1 : sal-01-06-36b (« وَنُدِبَتْ إنْ أَسَرَّ ») séparé de sal-01-06-37, car c'est une autre règle : 107 segments, dont 27 absents
           du « ص » (unité 125).
    v1.2 : titre de sal-01-06-45b corrigé (unité 126).
-   v1.3 : titre de sal-01-06-80b corrigé (« non carrée », et non « non orientée ») (unité 132). */
+   v1.3 : titre de sal-01-06-80b corrigé (« non carrée », et non « non orientée ») (unité 132).
+   v1.4 : faṣl sal-01-07 (« فَصْلٌ يَجِبُ بِفَرْضٍ قِيَامٌ »), 20 segments : 10 lemmes du « ص » de Mawāhib (t. 2, p. 2–7, Shamela 569/552–557),
+          dont un découpé en deux, et 9 segments absents du « ص », d'après le Mukhtaṣar seul (11355/42), Ibn Ghāzī (14605/73–74)
+          et al-Dardīr (t. 1, p. 255–262, Shamela 21604/254–261) (unité 133). */
 App.data.completerPlan({
   kutub: [
     {
@@ -131,6 +134,33 @@ App.data.completerPlan({
                 { id: "sal-01-06-79", titre: "Placer exprès un Coran devant soi pour prier vers lui", titre_ar: "وَتَعَمُّدُ مُصْحَفٍ فِيهِ لِيُصَلِّيَ لَهُ" }, /* p. 552 */
                 { id: "sal-01-06-80", titre: "Jouer avec sa barbe ou autre chose", titre_ar: "وَعَبَثٌ بِلِحْيَةٍ أَوْ غَيْرِهَا" }, /* p. 552 */
                 { id: "sal-01-06-80b", titre: "Bâtir une mosquée qui n'est pas carrée ; y prier : deux avis", titre_ar: "كَبِنَاءِ مَسْجِدٍ غَيْرِ مُرَبَّعٍ وَفِي كُرْهِ الصَّلَاةِ بِهِ قَوْلَانِ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 255 */
+              ]
+            },
+            /* sal-01-07 — déjà présent dans data/plan.js (titre, masāʾil vides) : ses masāʾil sont ajoutées ici (v1.4) */
+            {
+              id: "sal-01-07",
+              titre: "La station debout et ce qui la remplace",
+              masail: [
+                { id: "sal-01-07-01", titre: "Se tenir debout dans la prière obligatoire, sauf difficulté", titre_ar: "يَجِبُ بِفَرْضٍ قِيَامٌ إلَّا لِمَشَقَّةٍ" }, /* t. 2, p. 2 */
+                { id: "sal-01-07-01b", titre: "… ou crainte d'un mal, comme pour le tayammum", titre_ar: "أَوْ لِخَوْفِهِ بِهِ فِيهَا أَوْ قَبْلُ ضَرَرًا كَالتَّيَمُّمِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 256 */
+                { id: "sal-01-07-01c", titre: "Celui qui ne peut se tenir debout sans lâcher un vent", titre_ar: "كَخُرُوجِ رِيحٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 256 */
+                { id: "sal-01-07-02", titre: "Sinon, debout en s'appuyant ; pas sur une personne en janāba ou en règles", titre_ar: "ثُمَّ اسْتِنَادٌ لَا لِجُنُبٍ وَحَائِضٍ وَلَهُمَا أَعَادَ بِوَقْتٍ" }, /* t. 2, p. 3 */
+                { id: "sal-01-07-02b", titre: "Sinon, assis : sans appui, puis appuyé", titre_ar: "ثُمَّ جُلُوسٌ كَذَلِكَ" }, /* t. 2, p. 3 ; « ص » joint au précédent, sans « كَذَلِكَ » */
+                { id: "sal-01-07-03", titre: "S'asseoir en tailleur à la place de la station debout", titre_ar: "وَتَرَبَّعَ كَالْمُتَنَفِّلِ وَغَيَّرَ جِلْسَتَهُ بَيْنَ سَجْدَتَيْهِ" }, /* t. 2, p. 3 ; « ص » : les deux premiers mots */
+                { id: "sal-01-07-04", titre: "S'appuyer alors qu'on peut tenir seul", titre_ar: "وَلَوْ سَقَطَ قَادِرٌ بِزَوَالِ عِمَادٍ بَطَلَتْ وَإِلَّا كُرِهَ" }, /* t. 2, p. 4 ; « ص » sans « وَإِلَّا كُرِهَ » */
+                { id: "sal-01-07-04b", titre: "Sinon, couché : sur le côté droit, puis le gauche, puis le dos", titre_ar: "ثُمَّ نُدِبَ عَلَى أَيْمَنَ ثُمَّ أَيْسَرَ ثُمَّ ظَهْرٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 258 */
+                { id: "sal-01-07-04c", titre: "Faire par gestes ce qu'on ne peut pas faire", titre_ar: "وَأَوْمَأَ عَاجِزٌ إلَّا عَنْ الْقِيَامِ وَمَعَ الْجُلُوسِ أَوْمَأَ لِلسُّجُودِ مِنْهُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 258 */
+                { id: "sal-01-07-04d", titre: "Se pencher autant qu'on peut ? Se prosterner sur le nez ? (interprétations)", titre_ar: "وَهَلْ يَجِبُ فِيهِ الْوُسْعُ وَيُجْزِئُ إنْ سَجَدَ عَلَى أَنْفِهِ تَأْوِيلَانِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 259 */
+                { id: "sal-01-07-04e", titre: "Les mains, le turban, dans la prosternation par gestes (interprétations)", titre_ar: "وَهَلْ يُومِئُ بِيَدَيْهِ أَوْ يَضَعُهُمَا عَلَى الْأَرْضِ وَهُوَ الْمُخْتَارُ كَحَسْرِ عِمَامَتِهِ بِسُجُودٍ تَأْوِيلَانِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 259–260 */
+                { id: "sal-01-07-04f", titre: "Celui qui, une fois prosterné, ne peut plus se relever", titre_ar: "وَإِنْ قَدَرَ عَلَى الْكُلِّ وَإِنْ سَجَدَ لَا يَنْهَضُ أَتَمَّ رَكْعَةً ثُمَّ جَلَسَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 260 */
+                { id: "sal-01-07-05", titre: "Celui qui va mieux pendant la prière", titre_ar: "وَإِنْ خَفَّ مَعْذُورٌ انْتَقَلَ لِلْأَعْلَى" }, /* t. 2, p. 5 */
+                { id: "sal-01-07-06", titre: "Celui qui ne peut réciter la Fātiḥa debout", titre_ar: "وَإِنْ عَجَزَ عَنْ فَاتِحَةٍ قَائِمًا جَلَسَ" }, /* t. 2, p. 5 */
+                { id: "sal-01-07-06b", titre: "Celui qui ne peut plus rien faire, sinon l'intention ou un geste des yeux", titre_ar: "وَإِنْ لَمْ يَقْدِرْ إلَّا عَلَى نِيَّةٍ أَوْ مَعَ إيمَاءٍ بِطَرْفٍ فَقَالَ وَغَيْرُهُ لَا نَصَّ وَمُقْتَضَى الْمَذْهَبِ الْوُجُوبُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 261 */
+                { id: "sal-01-07-07", titre: "Se faire opérer de la cataracte, si l'on doit ensuite prier assis ou couché", titre_ar: "وَجَازَ قَدْحُ عَيْنٍ أَدَّى لِجُلُوسٍ لَا اسْتِلْقَاءٍ فَيُعِيدُ أَبَدًا وَصُحِّحَ عُذْرُهُ أَيْضًا" }, /* t. 2, p. 6 ; « ص » jusqu'à « اسْتِلْقَاءٍ » */
+                { id: "sal-01-07-08", titre: "Couvrir une place impure d'un tissu pur pour y prier", titre_ar: "وَلِمَرِيضٍ سَتْرُ نَجَسٍ بِطَاهِرٍ لِيُصَلِّيَ عَلَيْهِ كَالصَّحِيحِ عَلَى الْأَرْجَحِ" }, /* t. 2, p. 6 ; « ص » jusqu'à « بِطَاهِرٍ » */
+                { id: "sal-01-07-09", titre: "Prier assis une surérogatoire", titre_ar: "وَلِمُتَنَفِّلٍ جُلُوسٌ وَلَوْ فِي أَثْنَائِهَا" }, /* t. 2, p. 6 */
+                { id: "sal-01-07-10", titre: "… sauf si l'on s'est engagé à la finir debout", titre_ar: "إنْ لَمْ يَدْخُلْ عَلَى الْإِتْمَامِ" }, /* t. 2, p. 7 */
+                { id: "sal-01-07-10b", titre: "Mais non couché, même dès le début", titre_ar: "لَا اضْطِجَاعٌ وَإِنْ أَوَّلًا" } /* absent du « ص » ; al-Dardīr, t. 1, p. 262 */
               ]
             }
           ]
