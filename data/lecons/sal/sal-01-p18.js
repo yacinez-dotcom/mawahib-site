@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 18 — v18.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 18 — v18.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ »), à partir de sal-01-06-59b (unité 129) — t. 1, p. 545 et suivantes.
@@ -12,6 +12,10 @@
            (2026-12-07) ; 65b d'après al-Dardīr (segment absent du « ص ») ; témoins : al-Kharashī et al-ʿAdawī (91/290–292),
            al-Mawwāq (21611/461–463), az-Zurqānī et al-Bunānī (14297/385–387), Minaḥ (21614/258–259), la Mudawwana (587/49, 56,
            58, 84), at-Tawḍīḥ (14442/352, 358, 368, 392), Bahrām (147313/311–313), al-Bayān (21751/338) ; anomalies n° 1029 à 1033.
+   v18.2 : unité 131 — sal-01-06-72 à -79 (Mawāhib, t. 1, p. 550–552 ; al-Dardīr / al-Dasūqī, t. 1, p. 254–255) (2026-12-07) ;
+           témoins : al-Kharashī et al-ʿAdawī (91/292–293), al-Mawwāq (21611/463–465), az-Zurqānī et al-Bunānī (14297/387–388),
+           Minaḥ (21614/260–261), la Mudawwana (587/84–85), at-Tawḍīḥ (14442/392–393), Bahrām (147313/314–316),
+           al-Bayān (21751/245) ; anomalies n° 1034 à 1040.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -786,6 +790,378 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 254 (Shamela 21604, page 253) ; témoin : at-Tawḍīḥ (14442/352)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-130 */
+  {
+    id: "sal-01-06-72",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 72,
+    titre: "Les mains sur les hanches",
+    titre_ar: "وَتَخَصُّرٌ",
+    objectif: "Savoir qu'on ne met pas les mains sur les hanches pendant la prière.",
+    matn: "وَتَخَصُّرٌ",
+    regle_pratique: "Pendant la prière, il est réprouvé de mettre les mains, ou une main, sur les hanches.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le faire est réprouvé ; aucun texte lu ne dit la prière nulle."
+    },
+    explication: "Le تَخَصُّر (takhassour), c'est poser la main sur la hanche. Al-Dardīr : « بِأَنْ يَضَعَ يَدَيْهِ فِي خَصْرِهِ فِي الْقِيَامِ », quand on est debout. Al-Dasūqī précise l'endroit : là où l'on attache sa ceinture.\n\nPourquoi ? Al-Dasūqī et al-Kharashī : cette posture ne convient pas à la prière, « تُنَافِي هَيْئَةَ الصَّلَاةِ ». ʿIyāḍ, cité par al-Mawwāq, donne une autre raison : c'est un usage des juifs ; al-ʿAdawī précise : dans leur prière.\n\nAl-Ḥaṭṭāb ne fait que renvoyer à un autre ouvrage.",
+    aqwal: [
+      { auteur: "ʿIyāḍ (par al-Mawwāq)", avis: "Poser la main sur la hanche, debout, fait partie des actes réprouvés de la prière.", statut: "non_precise" },
+      { auteur: "Mālik, dans al-Mukhtaṣar (par Bahrām)", avis: "C'est réprouvé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : mettre les mains sur les hanches, debout, est réprouvé.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Complément — debout seulement ? Al-Dardīr, al-Kharashī et al-Mawwāq parlent de la station debout ; Minaḥ al-Jalīl ajoute la position assise."
+    ],
+    exemple: "Fatigué, Hicham pose une main sur la hanche pendant une longue récitation. Il s'en aperçoit et laisse retomber le bras.",
+    erreurs_frequentes: [
+      "Se tenir les mains sur les hanches pour se reposer pendant une longue prière.",
+      "Croire nulle la prière de celui qui l'a fait."
+    ],
+    termes: [
+      { ar: "تَخَصُّر", translit: "takhassour", def: "Poser la main sur la hanche pendant la prière." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce que le takhaṣṣur ?", choix: ["Poser les mains sur les hanches", "Croiser les bras", "Fermer les yeux", "Baisser la tête"], bonne: 0, explication: "Al-Dardīr : « بِأَنْ يَضَعَ يَدَيْهِ فِي خَصْرِهِ »." },
+      { q: "Pourquoi est-ce réprouvé, selon al-Dasūqī ?", choix: ["Cela fatigue", "Cela fait du bruit", "Cette posture ne convient pas à la prière", "Cela cache le vêtement"], bonne: 2, explication: "« تُنَافِي هَيْئَةَ الصَّلَاةِ »." },
+      { q: "Mise en situation : Hicham a gardé la main sur la hanche pendant une rakʿa. Que vaut sa prière ?", choix: ["Elle est nulle", "Elle est valide, mais il a fait une chose réprouvée", "Il doit refaire la rakʿa", "Il doit se prosterner pour l'oubli"], bonne: 1, explication: "Khalīl range « وَتَخَصُّرٌ » parmi les actes réprouvés ; aucun texte lu ne dit la prière nulle." },
+      { q: "Quel commentateur étend la règle à la position assise ?", choix: ["Al-Dardīr", "Al-Kharashī", "Al-Mawwāq", "L'auteur de Minaḥ al-Jalīl"], bonne: 3, explication: "Minaḥ al-Jalīl : « فِي قِيَامِهِ وَجُلُوسِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "550" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ce mot (il renvoie à al-ʿĀriḍa et à at-Tirmidhī) ; l'explication repose sur al-Dardīr, al-Dasūqī, al-Kharashī et al-Mawwāq.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 254 (Shamela 21604, page 253) ; témoins : Bahrām (147313/314) ; Minaḥ al-Jalīl (21614/260)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-73",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 73,
+    titre: "Fermer les yeux",
+    titre_ar: "وَتَغْمِيضُ بَصَرِهِ",
+    objectif: "Savoir quand on peut fermer les yeux pendant la prière.",
+    matn: "وَتَغْمِيضُ بَصَرِهِ",
+    regle_pratique: "Pendant la prière, on garde les yeux ouverts : les fermer est réprouvé, sauf si l'on a devant soi ce qui distrait ou ce qu'il est interdit de regarder.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le faire sans raison est réprouvé ; aucun texte lu ne dit la prière nulle."
+    },
+    explication: "Al-Dardīr donne la raison : « لِئَلَّا يَتَوَهَّمَ أَنَّهُ مَطْلُوبٌ فِيهَا » : pour qu'on ne croie pas que c'est demandé dans la prière.\n\nL'exception. Al-Ḥaṭṭāb : « هَذَا مَا لَمْ يَكُنْ فَتْحُ عَيْنَيْهِ يُشَوِّشُهُ » : c'est réprouvé tant que garder les yeux ouverts ne trouble pas. Il cite al-Burzulī : on peut les fermer si l'on a devant soi de quoi être troublé. Al-Dasūqī ajoute : ou si l'on craint de voir ce qu'il est interdit de regarder.\n\nOù regarder, alors ? Mālik, dans la Mudawwana, citée par al-Mawwāq : « وَيَضَعُ بَصَرَهُ فِي الصَّلَاةِ أَمَامَ قِبْلَتِهِ », devant soi, vers la qibla (voir sal-01-06-69).\n\nLe recueillement n'est pas dans les yeux fermés ni dans la tête baissée. Minaḥ al-Jalīl rapporte que ʿUmar dit à un homme qui priait la tête penchée : « ارْفَعْ رَأْسَك فَإِنَّمَا الْخُشُوعُ فِي الْقَلْبِ », relève la tête, le recueillement est dans le cœur.",
+    aqwal: [
+      { auteur: "Ibn Qaddāḥ (par al-Burzulī, dans al-Ḥaṭṭāb)", avis: "Fermer les yeux est réprouvé, sauf si l'on a devant soi de quoi être troublé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : fermer les yeux est réprouvé, sauf pour éviter un trouble ou un regard interdit.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "À l'aéroport, Zineb prie dans un coin face à une baie vitrée où passent des gens. Troublée, elle ferme les yeux : ce n'est pas réprouvé. Chez elle, face à un mur nu, elle les garde ouverts.",
+    erreurs_frequentes: [
+      "Croire que fermer les yeux est la bonne façon de se recueillir.",
+      "Reprocher de fermer les yeux à celui qui a devant lui de quoi être distrait."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Pourquoi fermer les yeux est-il réprouvé, selon al-Dardīr ?", choix: ["On risque de s'endormir", "On risque de tomber", "Pour qu'on ne croie pas que c'est demandé", "Parce que c'est une impureté"], bonne: 2, explication: "« لِئَلَّا يَتَوَهَّمَ أَنَّهُ مَطْلُوبٌ فِيهَا »." },
+      { q: "Mise en situation : Zineb prie devant des passants qui la troublent et ferme les yeux. Que lui dit-on ?", choix: ["C'est interdit", "Sa prière est nulle", "C'est réprouvé", "Ce n'est pas réprouvé"], bonne: 3, explication: "Al-Ḥaṭṭāb : la réprobation vaut « مَا لَمْ يَكُنْ فَتْحُ عَيْنَيْهِ يُشَوِّشُهُ »." },
+      { q: "Où est le recueillement, d'après la parole de ʿUmar ?", choix: ["Dans le cœur", "Dans les yeux fermés", "Dans la tête baissée", "Dans la voix"], bonne: 0, explication: "Minaḥ al-Jalīl : « فَإِنَّمَا الْخُشُوعُ فِي الْقَلْبِ »." },
+      { q: "Où regarde-t-on dans la prière, d'après la Mudawwana ?", choix: ["Vers le plafond", "Devant soi, vers la qibla", "Vers l'imam seulement", "Vers ses mains"], bonne: 1, explication: "Par al-Mawwāq : « وَيَضَعُ بَصَرَهُ فِي الصَّلَاةِ أَمَامَ قِبْلَتِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "550" },
+    alertes: [
+      "Minaḥ al-Jalīl (21614/260), sur le fait de lever les yeux au ciel, porte l'inverse d'al-Kharashī et d'az-Zurqānī (« لِغَيْرِ الِاعْتِبَارِ فَلَا بَأْسَ ») ; non repris (n° 1035).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 254 (Shamela 21604, page 253)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-74",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 74,
+    titre: "Lever un pied, poser un pied sur l'autre",
+    titre_ar: "وَرَفْعُهُ رِجْلًا وَوَضْعُ قَدَمٍ عَلَى أُخْرَى",
+    objectif: "Savoir se tenir sur ses deux pieds, et reposer l'un ou l'autre quand la prière est longue.",
+    matn: "وَرَفْعُهُ رِجْلًا وَوَضْعُ قَدَمٍ عَلَى أُخْرَى",
+    regle_pratique: "Debout dans la prière, il est réprouvé de lever un pied ou de le poser sur l'autre ; si l'on reste longtemps debout, on peut reposer un pied en s'appuyant sur l'autre.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le faire sans besoin est réprouvé ; aucun texte lu ne dit la prière nulle."
+    },
+    explication: "Deux gestes sont réprouvés :\n– lever un pied du sol. Al-Dardīr excepte la nécessité, « كَطُولِ قِيَامٍ », comme une longue station debout. Al-Dasūqī donne la raison : c'est manquer de tenue envers Allah, devant qui l'on se tient ;\n– poser un pied sur l'autre : « لِأَنَّهُ مِنْ الْعَبَثِ », c'est un jeu.\n\nAl-Ḥaṭṭāb relève une difficulté. Khalīl réprouve ici de lever le pied, mais il dit dans le chapitre de l'oubli que reposer ses pieds tour à tour, تَرْوِيحُ الرِّجْلَيْنِ (tarwîḥou r-rijlayn), est toléré. Et l'apparence de la Mudawwana le permet dans tous les cas.\n\nIl concilie ainsi : c'est réprouvé quand on ne reste pas longtemps debout, toléré quand on y reste longtemps. C'est ce que dit Ibn ʿAbd as-Salām.\n\nʿIyāḍ, cité par al-Ḥaṭṭāb, décrit la bonne façon : écarter les pieds et s'appuyer tantôt sur l'un, tantôt sur l'autre, tantôt sur les deux.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana", avis: "Pas de mal à reposer ses pieds tour à tour dans la prière.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par at-Tawḍīḥ, dans al-Ḥaṭṭāb)", avis: "C'est toléré quand on reste longtemps debout ; sinon, c'est réprouvé.", statut: "non_precise" },
+      { auteur: "Ibn Farḥūn (par al-Ḥaṭṭāb)", avis: "C'est réprouvé, sauf longue station debout.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq et Bahrām)", avis: "On ne pose pas un pied sur l'autre dans la prière.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : lever un pied est réprouvé, sauf nécessité comme une longue station debout ; poser un pied sur l'autre est réprouvé.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : pris à la lettre, Khalīl contredit ici la Mudawwana, Ibn ʿAbd as-Salām et son propre chapitre de l'oubli ; il faut l'entendre de celui qui ne reste pas longtemps debout."
+    ],
+    divergences: [
+      "Point à comparer — l'apparence de la Mudawwana est la permission dans tous les cas ; al-Ḥaṭṭāb note que Khalīl suit ici Ibn ʿAbd as-Salām, et non elle."
+    ],
+    exemple: "Pendant une longue veillée de Ramadan, Tarek a mal aux jambes : il s'appuie sur le pied droit, puis sur le gauche. Ce n'est pas réprouvé. Au maghrib, qui est court, il se tient sur ses deux pieds.",
+    erreurs_frequentes: [
+      "Se tenir sur un pied ou balancer l'autre par impatience.",
+      "Poser un pied sur l'autre pour se gratter ou par jeu.",
+      "Croire interdit de changer d'appui pendant une longue récitation."
+    ],
+    termes: [
+      { ar: "تَرْوِيحُ الرِّجْلَيْنِ", translit: "tarwîḥou r-rijlayn", def: "Reposer ses pieds tour à tour, debout dans la prière, en s'appuyant sur l'un puis sur l'autre." }
+    ],
+    quiz: [
+      { q: "Pourquoi poser un pied sur l'autre est-il réprouvé, selon al-Dardīr ?", choix: ["C'est douloureux", "C'est impur", "C'est l'usage des malades", "C'est un jeu"], bonne: 3, explication: "« لِأَنَّهُ مِنْ الْعَبَثِ »." },
+      { q: "Quand peut-on lever un pied sans réprobation, selon al-Dardīr ?", choix: ["Quand on reste longtemps debout", "Quand on prie seul", "Jamais", "Quand on est imam"], bonne: 0, explication: "Al-Dardīr excepte la nécessité, « كَطُولِ قِيَامٍ »." },
+      { q: "Comment al-Ḥaṭṭāb concilie-t-il les deux passages de Khalīl ?", choix: ["Il rejette les deux", "C'est réprouvé sans longue station debout, toléré avec", "C'est réprouvé dans tous les cas", "C'est recommandé dans tous les cas"], bonne: 1, explication: "« عَلَى مَا إذَا لَمْ يَكُنْ ذَلِكَ لِطُولِ قِيَامٍ »." },
+      { q: "Mise en situation : pendant une longue veillée, Tarek s'appuie tantôt sur un pied, tantôt sur l'autre. Que dit Mālik dans la Mudawwana ?", choix: ["Sa prière est nulle", "C'est interdit", "Pas de mal à cela", "Il doit s'asseoir"], bonne: 2, explication: "« لَا بَأْسَ بِذَلِكَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "550–551" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 254 (Shamela 21604, page 253) ; témoins : la Mudawwana, t. 1, p. 196 (587/84) ; at-Tawḍīḥ (14442/392)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-75",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 75,
+    titre: "Joindre les deux pieds",
+    titre_ar: "وَإِقْرَانُهُمَا",
+    objectif: "Savoir comment placer ses pieds debout dans la prière.",
+    matn: "وَإِقْرَانُهُمَا",
+    regle_pratique: "Debout dans la prière, on se tient les pieds naturellement écartés : les serrer l'un contre l'autre est réprouvé, comme les écarter à l'excès.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le faire est réprouvé ; aucun texte lu ne dit la prière nulle."
+    },
+    explication: "L'إِقْرَان (iqrân), c'est joindre les deux pieds. Mālik le désapprouve dans la Mudawwana : « فَعَابَ ذَلِكَ وَلَمْ يَرَهُ شَيْئًا ».\n\nEn quoi consiste-t-il ? Al-Dasūqī rapporte deux explications :\n– serrer les pieds l'un contre l'autre, comme un prisonnier aux pieds liés. C'est celle d'al-Dardīr, « كَالْمُكَبَّلِ », et de ʿIyāḍ ;\n– porter toujours un poids égal sur les deux, pieds joints ou non, en croyant que la prière le demande. C'est celle d'Abū Muḥammad. Si l'on change d'appui quand on veut, ou si l'on n'y voit pas une obligation, ce n'est pas réprouvé.\n\nPourquoi ? Ibn Yūnus, cité par al-Mawwāq : on s'en préoccupe au lieu de s'occuper de sa prière.\n\nEt les écarter ? Al-Ḥaṭṭāb rapporte deux paroles de Mālik : « تَفْرِيقُ الْقَدَمَيْنِ مِنْ عَيْبِ الصَّلَاةِ », c'est un défaut ; et : joindre ou écarter, c'est au choix. ʿIyāḍ concilie : rien n'est fixé ; on fait ce qui est aisé, sans en faire une sunna.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana", avis: "Joindre les pieds en s'appuyant sur les deux à la fois est blâmable.", statut: "non_precise" },
+      { auteur: "Abū Muḥammad (par at-Tawḍīḥ, dans al-Ḥaṭṭāb)", avis: "Le blâme vise celui qui répartit toujours son poids également ; qui change d'appui quand il veut peut le faire.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (par Ibn Nājī, dans al-Ḥaṭṭāb)", avis: "Ce qui est interdit, c'est d'en faire une règle de la prière, pour joindre comme pour écarter ; on fait ce qui est aisé.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz (par Minaḥ al-Jalīl et az-Zurqānī)", avis: "Écarter les pieds plus que d'habitude manque de dignité ; les joindre est excès de zèle.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : joindre les pieds comme un homme entravé est réprouvé ; al-Dasūqī : les écarter ne l'est pas, sauf à l'excès.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après az-Zāhī : coller un pied à l'autre ou les écarter, « وَاسِعٌ » ; il n'est pas d'usage de rester debout sans que rien ne bouge en soi."
+    ],
+    divergences: [
+      "Point à comparer — ce qui est réprouvé. Al-Dardīr : serrer les pieds, quel que soit l'appui. Al-ʿAdawī, d'après az-Zurqānī et ash-Shabrakhītī, exige trois choses ensemble : les pieds serrés, le poids toujours sur les deux, et la croyance que c'est la sunna."
+    ],
+    exemple: "Au début de sa prière, Nour se tient les pieds serrés « comme un soldat ». On lui explique qu'il suffit de les écarter normalement, sans mesurer ni se tendre.",
+    erreurs_frequentes: [
+      "Coller ses deux pieds l'un à l'autre en croyant que c'est la bonne tenue.",
+      "Écarter les jambes à l'excès.",
+      "Se préoccuper sans cesse de la place de ses pieds."
+    ],
+    termes: [
+      { ar: "إِقْرَان", translit: "iqrân", def: "Joindre les deux pieds, debout dans la prière." }
+    ],
+    quiz: [
+      { q: "À qui al-Dardīr compare-t-il celui qui serre les pieds ?", choix: ["À un soldat", "À un homme entravé", "À un arbre", "À un cavalier"], bonne: 1, explication: "« كَالْمُكَبَّلِ »." },
+      { q: "Pourquoi est-ce réprouvé, d'après Ibn Yūnus ?", choix: ["Cela abîme les chaussures", "Cela gêne l'imam", "Cela annule les ablutions", "On s'en préoccupe au lieu de sa prière"], bonne: 3, explication: "Al-Mawwāq : « يَشْتَغِلُ بِذَلِكَ عَنْ الصَّلَاةِ »." },
+      { q: "Que conclut ʿIyāḍ sur la place des pieds ?", choix: ["Il faut les joindre", "Il faut les écarter d'un mètre", "On fait ce qui est aisé, sans en faire une sunna", "Il faut en lever un"], bonne: 2, explication: "Par al-Ḥaṭṭāb : « يَفْعَلُ مِنْ ذَلِكَ مَا يَسْهُلُ عَلَيْهِ »." },
+      { q: "Mise en situation : Nour se tient les pieds naturellement écartés. Que lui dit-on ?", choix: ["C'est bien ainsi", "C'est réprouvé", "Sa prière est nulle", "Elle doit joindre les pieds"], bonne: 0, explication: "Al-Dasūqī : « لَا كَرَاهَةَ فِيهِ », tant que l'écart n'est pas excessif." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "550–551" },
+    alertes: [
+      "L'édition d'at-Tawḍīḥ (14442/392) porte « يفرق » et « الصفق » ; al-Ḥaṭṭāb, qui la cite, a « يَقْرِنَ » et « الصَّفْدُ », conformes à la Mudawwana (n° 1034).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 254 (Shamela 21604, page 253) ; témoin : la Mudawwana, t. 1, p. 196 (587/84)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-76",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 76,
+    titre: "Penser aux choses de ce monde",
+    titre_ar: "وَتَفَكُّرٌ بِدُنْيَوِيٍّ",
+    objectif: "Savoir quoi faire quand l'esprit s'est échappé pendant la prière.",
+    matn: "وَتَفَكُّرٌ بِدُنْيَوِيٍّ",
+    regle_pratique: "Penser aux affaires de ce monde pendant la prière est réprouvé, sans l'annuler ; si l'on ne sait plus combien de rakʿas on a faites, on retient le nombre le plus petit et l'on complète ; si l'on ne sait plus du tout ce qu'on a prié, al-Dardīr dit de refaire la prière.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Distraction légère : la prière est valide. Doute sur le nombre de rakʿas : on retient le plus petit et l'on complète. On ne sait plus du tout ce qu'on a prié : on refait la prière (al-Dardīr)."
+    },
+    explication: "Al-Kharashī donne la raison : cela conduit à ne plus suivre sa prière et au manque de recueillement, « وَقِلَّةِ الْخُشُوعِ ».\n\nAl-Dardīr distingue quatre degrés :\n– la pensée ne détourne pas de la prière : réprouvée, sans plus ;\n– elle occupe plus que d'ordinaire, mais on sait ce qu'on a prié : on refait la prière dans son temps ; c'est une simple recommandation, dit al-ʿAdawī ;\n– on doute du nombre de rakʿas : « بَنَى عَلَى الْيَقِينِ », on s'en tient à ce dont on est sûr, le plus petit nombre, et l'on complète ;\n– on ne sait plus du tout ce qu'on a prié : on refait la prière, même après son temps. Al-Ḥaṭṭāb le rapporte d'al-Lubāb : c'est l'apparence de l'école.\n\nPenser à l'au-delà n'est pas réprouvé : « بِخِلَافِ الْأُخْرَوِيِّ » (al-Dardīr).",
+    aqwal: [
+      { auteur: "Al-Lubāb (par al-Ḥaṭṭāb)", avis: "Celui qui est absorbé au point de ne plus savoir ce qu'il a prié refait la prière ; c'est l'apparence de l'école.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Dasūqī et al-Bunānī)", avis: "Il est à l'origine de cette règle : il compare la pensée qui absorbe aux gestes nombreux, qui annulent la prière.", statut: "qawl" },
+      { auteur: "Autre avis (par al-Dasūqī) ; son maître al-ʿAdawī le juge juste", avis: "Même celui qui ne sait plus rien ne recommence pas : il tient seulement pour acquise son entrée en prière, et reprend à partir de là.", statut: "qawl" },
+      { auteur: "ʿIyāḍ (par al-Mawwāq)", avis: "Se parler à soi-même des affaires de ce monde est un acte réprouvé de la prière.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : réprouvé ; à refaire si l'on ne sait plus du tout ce qu'on a prié. Sur ce dernier cas, al-Dasūqī signale que son maître al-ʿAdawī juge plus juste l'autre avis, qui ne fait pas refaire la prière.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — celui qui ne sait plus rien de sa prière. Al-Ḥaṭṭāb (d'après al-Lubāb) et al-Dardīr : il la refait. Al-ʿAdawī, par al-Dasūqī : il reprend à partir de son entrée en prière, comme tout homme qui doute ; al-Bunānī rapporte les objections faites au premier avis.",
+      "Complément — celui que le doute poursuit sans cesse. Al-Dasūqī : il retient le nombre le plus grand, et non le plus petit.",
+      "Complément — penser à l'au-delà. Az-Zurqānī donne l'exemple de ʿUmar, qui organisait une armée pendant sa prière."
+    ],
+    exemple: "Pendant le ẓuhr, Ryad pense à un entretien d'embauche. Il se reprend, sans savoir s'il en est à trois ou quatre rakʿas : il compte trois et en ajoute une.",
+    erreurs_frequentes: [
+      "Croire nulle la prière à la moindre distraction.",
+      "Recommencer sa prière dès qu'on doute du nombre de rakʿas : on retient le plus petit et l'on complète.",
+      "Se laisser aller à ses soucis en se disant que la prière est valide : c'est réprouvé."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : distrait, Ryad ne sait plus s'il a fait trois ou quatre rakʿas. Que fait-il ?", choix: ["Il recommence tout", "Il salue aussitôt", "Il compte trois et en ajoute une", "Il compte quatre"], bonne: 2, explication: "Al-Dardīr : « بَنَى عَلَى الْيَقِينِ وَأَتَى بِمَا شَكَّ فِيهِ »." },
+      { q: "Que vaut une légère distraction, selon al-Dardīr ?", choix: ["Elle annule la prière", "Elle est réprouvée, sans plus", "Elle est recommandée", "Elle oblige à refaire la rakʿa"], bonne: 1, explication: "Khalīl range « وَتَفَكُّرٌ بِدُنْيَوِيٍّ » parmi les actes réprouvés." },
+      { q: "D'après al-Lubāb, cité par al-Ḥaṭṭāb, celui qui ne sait plus du tout ce qu'il a prié…", choix: ["refait sa prière", "continue sans rien faire", "salue et demande pardon", "jeûne un jour"], bonne: 0, explication: "« فَظَاهِرُ الْمَذْهَبِ أَنَّهُ يُعِيدُ أَبَدًا »." },
+      { q: "Que vaut penser à l'au-delà pendant la prière, selon al-Dardīr ?", choix: ["C'est interdit", "C'est réprouvé", "Cela annule la prière", "Ce n'est pas réprouvé"], bonne: 3, explication: "« بِخِلَافِ الْأُخْرَوِيِّ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "551" },
+    alertes: [
+      "L'édition d'al-Dasūqī (21604/254) porte « وَنَقَلَهُ بْن وَسَلَمَةُ » ; lire, d'après Minaḥ al-Jalīl, qu'al-Bunānī l'a rapporté et admis (n° 1040).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 254–255 (Shamela 21604, pages 253–254)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-77",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 77,
+    titre: "Porter quelque chose dans la manche ou la bouche",
+    titre_ar: "وَحَمْلُ شَيْءٍ بِكُمٍّ أَوْ فَمٍ",
+    objectif: "Savoir qu'on se débarrasse de ce qui encombre avant de prier.",
+    matn: "وَحَمْلُ شَيْءٍ بِكُمٍّ أَوْ فَمٍ",
+    regle_pratique: "Il est réprouvé de prier avec quelque chose dans la bouche ou la manche bourrée d'objets, car cela distrait ; si l'objet empêche de prononcer les lettres, c'est interdit.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Celui qui a prié ainsi ne refait pas sa prière (Ibn al-Qāsim, dans la Mudawwana : « فَإِنْ فَعَلَ فَلَا أَرَى عَلَيْهِ إعَادَةً »), tant que l'objet n'empêche pas de prononcer."
+    },
+    explication: "Dans la Mudawwana, Mālik réprouve deux choses :\n– prier avec, dans la bouche, « دِينَارٌ أَوْ دِرْهَمٌ أَوْ شَيْءٌ », une pièce ou autre chose ;\n– prier la manche bourrée de pain ou d'autre chose. Les larges manches servaient alors de poches.\n\nPourquoi ? Ibn Rushd, cité par al-Ḥaṭṭāb, l'explique pour la bouche : l'objet occupe quand on récite, au lieu d'être tout à sa prière.\n\nEn revanche, garder une pièce dans l'oreille n'est pas réprouvé : « لِأَنَّ ذَلِكَ مِمَّا لَا يَشْغَلُهُ », cela ne distrait pas.\n\nLa limite. Al-Dardīr : c'est seulement réprouvé « مَا لَمْ يَمْنَعْهُ مِنْ إخْرَاجِ الْحُرُوفِ ». Si l'objet empêche de prononcer les lettres, dit al-Dasūqī, c'est interdit.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana", avis: "Il réprouve de prier avec un objet dans la bouche, ou la manche bourrée.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, dans la Mudawwana", avis: "Celui qui a prié avec un objet dans la bouche ne refait pas sa prière.", statut: "non_precise" },
+      { auteur: "Audition de Mūsā ibn Muʿāwiya (par al-Ḥaṭṭāb)", avis: "Une pièce dans la bouche est réprouvée ; dans l'oreille, pas de mal.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Kharashī)", avis: "Une pièce gêne la prononciation de certains, non d'autres ; qui craint d'être gêné l'évite.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : réprouvé, tant que l'objet n'empêche pas de prononcer les lettres ; sinon, interdit.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "En ajustant son voile, Leïla garde une épingle entre les lèvres et entre en prière. Elle aurait dû la poser avant. Sa prière reste valide si elle a bien prononcé sa récitation.",
+    erreurs_frequentes: [
+      "Entrer en prière avec une épingle, un cure-dent ou une pièce dans la bouche.",
+      "Garder dans ses manches des objets qui encombrent.",
+      "Croire qu'il faut toujours refaire la prière : elle est valide si la récitation n'a pas été gênée."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Pourquoi garder un objet dans la bouche est-il réprouvé, d'après Ibn Rushd ?", choix: ["Il occupe pendant la récitation", "Il est impur", "Il abîme les dents", "Il gêne les voisins"], bonne: 0, explication: "Al-Ḥaṭṭāb rapporte de lui : « مِنْ الِاشْتِغَالِ بِهِ عِنْدَ قِرَاءَتِهِ »." },
+      { q: "Quand cela devient-il interdit, selon al-Dasūqī ?", choix: ["Si l'objet est en or", "Si l'objet empêche de prononcer les lettres", "Si l'on est imam", "Si l'on prie la nuit"], bonne: 1, explication: "Al-Dardīr pose la limite « مَا لَمْ يَمْنَعْهُ مِنْ إخْرَاجِ الْحُرُوفِ » ; au-delà, c'est interdit." },
+      { q: "Mise en situation : Leïla a prié une épingle entre les lèvres, sans être gênée pour réciter. Que fait-elle ?", choix: ["Elle refait sa prière", "Elle se prosterne pour l'oubli", "Elle refait la Fātiḥa", "Rien : sa prière est valide"], bonne: 3, explication: "Ibn al-Qāsim : « فَلَا أَرَى عَلَيْهِ إعَادَةً »." },
+      { q: "Que dit l'audition de Mūsā d'une pièce gardée dans l'oreille ?", choix: ["C'est interdit", "Cela annule la prière", "Pas de mal à cela", "C'est recommandé"], bonne: 2, explication: "Ibn Rushd : « لِأَنَّ ذَلِكَ مِمَّا لَا يَشْغَلُهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "551" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 255 (Shamela 21604, page 254) ; témoin : la Mudawwana, t. 1, p. 196 (587/84)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-78",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 78,
+    titre: "Décorer le mur de la qibla",
+    titre_ar: "وَتَزْوِيقُ قِبْلَةٍ",
+    objectif: "Savoir ce que l'école dit de la décoration des mosquées.",
+    matn: "وَتَزْوِيقُ قِبْلَةٍ",
+    regle_pratique: "Il est réprouvé de décorer le mur de la qibla, ou le reste de la mosquée, avec de l'or ou des ornements, et d'écrire sur ce mur, même du Coran, car cela distrait ; bien bâtir la mosquée et l'enduire est au contraire recommandé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Décorer ainsi est réprouvé ; aucun texte lu ne dit nulle la prière faite dans une telle mosquée."
+    },
+    explication: "Le تَزْوِيق (tazwîq), c'est la décoration. Al-Dardīr : il s'agit de la niche de la mosquée, ornée d'or ou d'autre chose ; il en va de même d'y écrire. Al-Dasūqī ajoute : « أَيْ وَلَوْ كَانَ الْمَكْتُوبُ قُرْآنًا », même si c'est du Coran, et même règle pour le plafond et les murs de la mosquée.\n\nPourquoi ? Dans la Mudawwana, Mālik parle de la décoration de la mosquée de Médine : « كَرِهَ ذَلِكَ النَّاسُ حِينَ فَعَلُوهُ وَذَلِكَ لِأَنَّهُ يَشْغَلُ النَّاسَ فِي صَلَاتِهِمْ » : les gens l'ont désapprouvée, car elle distrait de la prière.\n\nCe qui est recommandé. Ibn Rushd, cité par al-Ḥaṭṭāb : « وَتَحْسِينُ بِنَاءِ الْمَسَاجِدِ وَتَحْصِينُهَا مِمَّا يُسْتَحَبُّ » : bien bâtir les mosquées et les rendre solides. Al-Dardīr y joint l'enduit.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana", avis: "Les gens ont désapprouvé la décoration de la qibla de la mosquée de Médine, car elle distrait.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Ḥaṭṭāb, d'après l'audition de Mūsā)", avis: "Écrire du Coran ou peindre des ornements sur le mur de la qibla est réprouvé.", statut: "non_precise" },
+      { auteur: "Ibn Wahb et Ibn Nāfiʿ (par Ibn Rushd, dans al-Ḥaṭṭāb)", avis: "Une décoration légère, ou une inscription sur la qibla, est permise, tant qu'elle n'est pas abondante.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : décorer la qibla ou la mosquée d'or ou d'ornements, et écrire sur la qibla, est réprouvé ; l'enduire est recommandé.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Rushd : pour la même raison, orner les exemplaires du Coran est réprouvé.",
+      "Les images. Al-Ḥaṭṭāb, d'après un commentaire d'Ibn al-Ḥājib : l'image de ce qui n'est pas un animal, comme un arbre, est permise ; celle d'un être vivant, en relief et durable, est interdite par consensus ; sans relief, elle est réprouvée si elle est mise à l'honneur, et mieux vaut l'éviter si elle ne l'est pas."
+    ],
+    divergences: [
+      "Complément — les autres bâtiments. Al-Dasūqī : hors de la mosquée, décorer avec de l'or est réprouvé, avec autre chose, c'est permis."
+    ],
+    exemple: "Une association rénove sa mosquée. Au lieu d'une frise dorée et d'une calligraphie sur le mur de la qibla, elle choisit un enduit clair et uni, et consacre l'argent à la toiture.",
+    erreurs_frequentes: [
+      "Croire qu'un verset écrit sur le mur de la qibla échappe à la règle.",
+      "Confondre décorer et bien bâtir : bien bâtir est recommandé.",
+      "Croire nulle la prière faite dans une mosquée décorée."
+    ],
+    termes: [
+      { ar: "تَزْوِيق", translit: "tazwîq", def: "Décoration, enjolivement (des murs, d'une mosquée)." }
+    ],
+    quiz: [
+      { q: "Pourquoi la décoration de la qibla est-elle réprouvée, d'après Mālik ?", choix: ["Elle coûte cher", "Elle s'abîme", "Elle est impure", "Elle distrait de la prière"], bonne: 3, explication: "La Mudawwana : « لِأَنَّهُ يَشْغَلُ النَّاسَ فِي صَلَاتِهِمْ »." },
+      { q: "Et si l'inscription est un verset du Coran ? Que dit al-Dasūqī ?", choix: ["C'est réprouvé aussi", "C'est recommandé", "C'est obligatoire", "C'est permis"], bonne: 0, explication: "« أَيْ وَلَوْ كَانَ الْمَكْتُوبُ قُرْآنًا »." },
+      { q: "Que vaut bâtir une mosquée belle et solide, selon Ibn Rushd ?", choix: ["C'est réprouvé", "C'est interdit", "C'est recommandé", "C'est indifférent"], bonne: 2, explication: "Par al-Ḥaṭṭāb : « وَتَحْسِينُ بِنَاءِ الْمَسَاجِدِ وَتَحْصِينُهَا مِمَّا يُسْتَحَبُّ »." },
+      { q: "Mise en situation : une association hésite, pour le mur de la qibla, entre un enduit uni et une frise dorée. Que conseille la règle ?", choix: ["La frise dorée", "L'enduit uni", "Les deux", "Une grande photographie"], bonne: 1, explication: "Al-Dardīr réprouve la dorure et recommande l'enduit : « بِخِلَافِ تَجْصِيصِهِ فَيُسْتَحَبُّ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "551–552" },
+    alertes: [
+      "L'édition d'al-Dardīr (21604/254) porte des mots déplacés (« وَشَبَهُهُ مَسْجِدٌ بِذَهَبٍ وَتَزْوِيقٌ ») ; rétablis d'après al-Dasūqī et az-Zurqānī (n° 1038).",
+      "Mawāhib (569/550) : « حَتَّى جَعْلٌ بِالذَّهَبِ » pour « حين » ; corrigé d'après al-Bayān wa t-taḥṣīl, t. 1, p. 270 (21751/245) ; la réponse attribuée à Ibn Rushd dans l'audition de Mūsā paraît être celle d'Ibn al-Qāsim (n° 1037).",
+      "Mawāhib (569/551), sur l'image faite d'une matière qui ne dure pas : phrase incomplète, non reprise (n° 1039).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 255 (Shamela 21604, page 254) ; témoin : la Mudawwana, t. 1, p. 197 (587/85)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-79",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 79,
+    titre: "Placer exprès un Coran devant soi pour prier vers lui",
+    titre_ar: "وَتَعَمُّدُ مُصْحَفٍ فِيهِ لِيُصَلِّيَ لَهُ",
+    objectif: "Savoir qu'on ne met pas un Coran devant soi dans le but de prier vers lui.",
+    matn: "وَتَعَمُّدُ مُصْحَفٍ فِيهِ لِيُصَلِّيَ لَهُ",
+    regle_pratique: "Il est réprouvé de placer exprès un exemplaire du Coran du côté de la qibla pour prier tourné vers lui ; s'il se trouve là parce que c'est sa place habituelle, ce n'est pas réprouvé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le faire est réprouvé ; aucun texte lu ne dit la prière nulle."
+    },
+    explication: "« فِيهِ », « dedans », renvoie à la niche de la mosquée, le مِحْرَاب (mihrâb) ; le مُصْحَف (mous-haf) est l'exemplaire écrit du Coran.\n\nTout est dans l'intention. Mālik, dans la Mudawwana, citée par al-Mawwāq : « إذَا جَعَلَ الْمُصْحَفَ فِي الْقِبْلَةِ لِيُصَلِّيَ لَهُ فَلَا خَيْرَ فِيهِ، وَإِنْ كَانَ ذَلِكَ مَوْضِعَهُ فَلَا بَأْسَ بِهِ » :\n– si on l'a mis là pour prier vers lui, il n'y a là rien de bon ;\n– si c'est sa place, il n'y a pas de mal.\n\nC'est pourquoi Khalīl dit « وَتَعَمُّدُ », le faire exprès. Al-Dardīr le souligne : s'il est à l'endroit où on l'accroche d'habitude, ce n'est pas réprouvé.\n\nLire dans un exemplaire du Coran pendant la prière est une autre question. Al-Ḥaṭṭāb la renvoie au chapitre des prières surérogatoires.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Rien de bon à mettre un Coran devant soi pour prier vers lui ; pas de mal si c'est sa place.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : réprouvé si on l'y place exprès ; non réprouvé si c'est sa place habituelle.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Complément — une pierre. Al-Mawwāq, d'après la Mudawwana : prier vers une pierre isolée sur le chemin est réprouvé, car cela rappelle les idoles dressées ; vers plusieurs pierres, c'est permis."
+    ],
+    exemple: "Dans sa chambre, Sofiane prie face à une étagère où son Coran est rangé d'habitude : pas de mal. Mais il ne le descend pas pour le dresser devant lui et prier dans sa direction.",
+    erreurs_frequentes: [
+      "Dresser un Coran devant soi en croyant honorer sa prière.",
+      "Déplacer par scrupule un Coran rangé depuis toujours du côté de la qibla : ce n'est pas réprouvé."
+    ],
+    termes: [
+      { ar: "مِحْرَاب", translit: "mihrâb", def: "Niche de la mosquée où se place l'imam, face à la qibla." },
+      { ar: "مُصْحَف", translit: "mous-haf", def: "Exemplaire écrit du Coran." }
+    ],
+    quiz: [
+      { q: "Quand est-il réprouvé d'avoir un Coran devant soi dans la prière ?", choix: ["Toujours", "Quand il est ouvert", "Quand on l'y a mis exprès pour prier vers lui", "Quand il est rangé à sa place"], bonne: 2, explication: "Mālik : « إذَا جَعَلَ الْمُصْحَفَ فِي الْقِبْلَةِ لِيُصَلِّيَ لَهُ فَلَا خَيْرَ فِيهِ »." },
+      { q: "Mise en situation : Sofiane prie face à une étagère où son Coran est toujours rangé. Que lui dit-on ?", choix: ["Pas de mal à cela", "Sa prière est nulle", "Il doit retirer le Coran", "C'est interdit"], bonne: 0, explication: "Mālik : « وَإِنْ كَانَ ذَلِكَ مَوْضِعَهُ فَلَا بَأْسَ بِهِ »." },
+      { q: "Quel mot de Khalīl montre que l'intention compte ?", choix: ["« فِيهِ »", "« مُصْحَفٍ »", "« لَهُ »", "« وَتَعَمُّدُ »"], bonne: 3, explication: "« وَتَعَمُّدُ » veut dire « le faire exprès »." },
+      { q: "Où al-Ḥaṭṭāb renvoie-t-il la lecture dans un Coran pendant la prière ?", choix: ["Au chapitre des ablutions", "Au chapitre des prières surérogatoires", "Au chapitre du jeûne", "Au chapitre du pèlerinage"], bonne: 1, explication: "« فَيَأْتِي الْكَلَامُ عَلَى ذَلِكَ فِي فَصْلِ النَّفْلِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "552" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 255 (Shamela 21604, page 254) ; témoins : la Mudawwana, t. 1, p. 197 (587/85) ; Bahrām (147313/315–316)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-131 */
 ]);

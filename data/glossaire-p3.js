@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.47
+/* Données — Glossaire, partie 3 — v1.48
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -81,7 +81,8 @@
    v1.44 : 4 termes de l’unité 127 (sal-01-06-45d à -52) ; six termes déjà définis restent dans les fiches seulement.
    v1.45 : 3 termes de l’unité 128 (sal-01-06-53 à -59).
    v1.46 : 1 terme de l’unité 129 (sal-01-06-59b à -64b).
-   v1.47 : 5 termes de l’unité 130 (sal-01-06-65 à -71). */
+   v1.47 : 5 termes de l’unité 130 (sal-01-06-65 à -71).
+   v1.48 : 3 termes de l’unité 131 (sal-01-06-72 à -79). */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -479,6 +480,9 @@ App.data.ajouterTermes([
   { ar: "عَجَمِيَّة", translit: "ʿajamiyya", def: "Toute langue autre que l'arabe." },
   { ar: "الْتِفَات", translit: "iltifât", def: "Dans la prière : tourner le visage ou le corps d'un côté ou de l'autre." },
   { ar: "فَرْقَعَة", translit: "farqaʿa", def: "Faire craquer ses doigts." },
-  { ar: "إِقْعَاء", translit: "iqʿâ'", def: "Mauvaise façon de s'asseoir dans la prière : sur les talons, pieds dressés (réprouvé), ou comme un chien (interdit)." }
+  { ar: "إِقْعَاء", translit: "iqʿâ'", def: "Mauvaise façon de s'asseoir dans la prière : sur les talons, pieds dressés (réprouvé), ou comme un chien (interdit)." },
+  { ar: "تَخَصُّر", translit: "takhassour", def: "Poser la main sur la hanche pendant la prière." },
+  { ar: "تَرْوِيحُ الرِّجْلَيْنِ", translit: "tarwîḥou r-rijlayn", def: "Reposer ses pieds tour à tour, debout dans la prière, en s'appuyant sur l'un puis sur l'autre." },
+  { ar: "إِقْرَان", translit: "iqrân", def: "Joindre les deux pieds, debout dans la prière." }
 /* FIN-GLOSSAIRE */
 ]);
