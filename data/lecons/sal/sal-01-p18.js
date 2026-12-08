@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 18 — v18.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 18 — v18.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ »), à partir de sal-01-06-59b (unité 129) — t. 1, p. 545 et suivantes.
@@ -8,6 +8,10 @@
            az-Zurqānī et al-Bunānī (14297/383–385), Minaḥ (21614/256–257), la Mudawwana (587/58, 60, 80), at-Tawḍīḥ
            (14442/358, 360–361), Bahrām (147313/308–311), Ibn ʿArafa (16968/198), al-Bayān (21751/393), al-Kāfī (7367/83) ;
            anomalies n° 1022 à 1028.
+   v18.1 : unité 130 — sal-01-06-65, -65b, -66 à -71 (Mawāhib, t. 1, p. 547–550 ; al-Dardīr / al-Dasūqī, t. 1, p. 253–254)
+           (2026-12-07) ; 65b d'après al-Dardīr (segment absent du « ص ») ; témoins : al-Kharashī et al-ʿAdawī (91/290–292),
+           al-Mawwāq (21611/461–463), az-Zurqānī et al-Bunānī (14297/385–387), Minaḥ (21614/258–259), la Mudawwana (587/49, 56,
+           58, 84), at-Tawḍīḥ (14442/352, 358, 368, 392), Bahrām (147313/311–313), al-Bayān (21751/338) ; anomalies n° 1029 à 1033.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -397,6 +401,391 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 252–253 (Shamela 21604, pages 251–252)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-129 */
+  {
+    id: "sal-01-06-65",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 65,
+    titre: "Se prosterner sur un pli du turban ou un bout de manche",
+    titre_ar: "وَسُجُودٌ عَلَى كَوْرِ عِمَامَتِهِ أَوْ طَرَفِ كُمٍّ",
+    objectif: "Savoir qu'on dégage le front et les mains pour se prosterner.",
+    matn: "وَسُجُودٌ عَلَى كَوْرِ عِمَامَتِهِ أَوْ طَرَفِ كُمٍّ",
+    regle_pratique: "On dégage le front et les mains pour se prosterner : poser le front sur le bord de son turban, ou le front ou les mains sur un pan de son vêtement, est réprouvé, sauf contre la chaleur ou le froid ; et si un turban épais empêche le front de se poser, la prière est nulle.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Turban d'un ou deux tours sur le front : rien à refaire. Plus de deux tours : on refait la prière dans son temps. Si le turban empêche le front de toucher le sol : la prière est nulle (al-Dardīr). Pan de vêtement : la prière est valide."
+    },
+    explication: "Le كَوْرُ الْعِمَامَةِ (kawrou l-ʿimâma), ce sont les tours du turban serrés sur le front.\n\nMālik, dans la Mudawwana, citée par al-Mawwāq : il préfère qu'on relève le turban pour qu'une partie du front touche le sol ; si l'on se prosterne sur le turban, « كَرِهْته وَلَا يُعِيدُ ».\n\nAl-Dardīr distingue trois cas :\n– un ou deux tours sur le front : réprouvé, rien à refaire ;\n– plus de deux tours, si le front se pose quand même : on refait la prière dans son temps ;\n– le turban empêche le front de se poser au sol : la prière est nulle.\n\nLe bout de manche. Al-Ḥaṭṭāb, d'après Ibn ʿArafa : tout vêtement qu'on porte a la même règle que la manche. C'est réprouvé « مَا لَمْ يَكُنْ حَرٌّ أَوْ بَرْدٌ ».\n\nAl-Burzulī, cité par al-Ḥaṭṭāb, parle d'un vêtement à longues manches d'où l'on ne sort pas les mains : la prière est valide, mais c'est réprouvé, « فِيهِ ضَرْبٌ مِنْ التَّكَبُّرِ », il y a là une sorte d'orgueil.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Se prosterner sur le turban est réprouvé ; on ne refait pas la prière.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "On ne refait pas si le turban fait deux tours ; on refait s'il est épais. At-Tūnisī y voit une explication de la Mudawwana.", statut: "non_precise" },
+      { auteur: "Ibn Maslama (par al-Mawwāq)", avis: "Il ne convient pas de se prosterner sur le vêtement qu'on porte, ni les mains dans les manches.", statut: "non_precise" },
+      { auteur: "Al-Māzirī (par al-Mawwāq)", avis: "Découvrir les mains est recommandé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : réprouvé sans chaleur ni froid ; au-delà de deux tours, à refaire dans le temps ; nulle si le front ne peut pas se poser.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après ash-Shabībī : entrer en prière les mains dans les manches est aussi réprouvé, sans nécessité."
+    ],
+    divergences: [
+      "Point à comparer — Ibn Ḥabīb explique-t-il la Mudawwana ou la contredit-il ? At-Tawḍīḥ et Bahrām signalent les deux lectures ; at-Tūnisī retient l'explication, et al-Dardīr suit."
+    ],
+    exemple: "L'hiver, dans une salle glaciale, Adam garde les mains dans ses manches pour se prosterner : ce n'est pas réprouvé. Au printemps, il les sort. Son oncle, qui porte un turban, le remonte pour que le front touche le sol.",
+    erreurs_frequentes: [
+      "Garder sur le front un turban épais qui empêche de le poser au sol : la prière serait nulle.",
+      "Se prosterner les mains cachées dans les manches, sans besoin.",
+      "Croire nulle la prière de celui dont un simple pli de turban couvre le front."
+    ],
+    termes: [
+      { ar: "كَوْرُ الْعِمَامَةِ", translit: "kawrou l-ʿimâma", def: "Tours du turban serrés sur le front." }
+    ],
+    quiz: [
+      { q: "Mālik, dans la Mudawwana : celui qui s'est prosterné sur le bord de son turban…", choix: ["refait toujours sa prière", "fait une chose réprouvée et ne refait pas", "fait une chose recommandée", "doit jeûner un jour"], bonne: 1, explication: "Par al-Mawwāq : « كَرِهْته وَلَا يُعِيدُ »." },
+      { q: "Dans quel cas la prière est-elle nulle, selon al-Dardīr ?", choix: ["Le turban fait un seul tour", "Le turban est blanc", "Les mains sont dans les manches", "Le turban empêche le front de se poser au sol"], bonne: 3, explication: "« مَنَعَتْ لُصُوقَ الْجَبْهَةِ بِالْأَرْضِ فَبَاطِلَةٌ »." },
+      { q: "Mise en situation : Adam prie dans une salle glaciale et se prosterne les mains dans ses manches. Que lui dit-on ?", choix: ["Ce n'est pas réprouvé, à cause du froid", "Sa prière est nulle", "Il doit refaire sa prière dans le temps", "C'est interdit"], bonne: 0, explication: "Al-Ḥaṭṭāb : la réprobation vaut « مَا لَمْ يَكُنْ حَرٌّ أَوْ بَرْدٌ »." },
+      { q: "Pourquoi al-Burzulī réprouve-t-il de garder les mains dans de longues manches ?", choix: ["Cela salit le vêtement", "Cela fait du bruit", "Il y a là une sorte d'orgueil", "Cela gêne les voisins"], bonne: 2, explication: "Par al-Ḥaṭṭāb : « فِيهِ ضَرْبٌ مِنْ التَّكَبُّرِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "547" },
+    alertes: [
+      "Le « ص » de Mawāhib (569/546) porte « عِمَامَةٍ » ; la fiche suit al-Dardīr : « عِمَامَتِهِ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 253 (Shamela 21604, page 252) ; témoins : at-Tawḍīḥ (14442/358) ; Bahrām (147313/311)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-65b",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 65,
+    titre: "Déplacer des cailloux de l'ombre vers sa place, à la mosquée",
+    titre_ar: "وَنَقْلُ حَصْبَاءَ مِنْ ظِلٍّ لَهُ بِمَسْجِدٍ",
+    objectif: "Savoir qu'on n'abîme pas le sol de la mosquée pour son confort.",
+    matn: "وَنَقْلُ حَصْبَاءَ مِنْ ظِلٍّ لَهُ بِمَسْجِدٍ",
+    regle_pratique: "Dans une mosquée au sol de gravier ou de terre, il est réprouvé d'en déplacer pour s'y prosterner plus à l'aise, quand cela creuse le sol ; ailleurs qu'à la mosquée, ce n'est pas réprouvé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le faire est réprouvé ; aucun texte lu ne dit la prière nulle."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Kharashī.\n\nBeaucoup de mosquées anciennes avaient un sol de gravier, حَصْبَاء (hasbâ'). En plein soleil, on prenait des cailloux frais, à l'ombre, pour les mettre sous son front. Mālik, dans la Mudawwana : « وَلَا يُعْجِبُنِي أَنْ يَحْمِلَ الرَّجُلُ الْحَصْبَاءَ أَوْ التُّرَابَ مِنْ مَوْضِعِ الظِّلِّ إلَى مَوْضِعِ الشَّمْسِ يَسْجُدُ عَلَيْهِ ».\n\nLa raison, d'après Ibn Yūnus, cité par al-Mawwāq : « لِأَنَّهُ يَحْفِرُهَا وَيُؤْذِي الْمُصَلِّيَ وَالْمَاشِيَ فِيهَا » : cela creuse le sol, et gêne celui qui prie et celui qui marche.\n\nAl-Dasūqī en tire la règle complète : c'est réprouvé à la mosquée si le sol en est abîmé, que ce soit pour se prosterner ou pour autre chose ; sinon, ce n'est pas réprouvé.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana", avis: "Il n'aime pas qu'on porte du gravier ou de la terre de l'ombre au soleil pour s'y prosterner.", statut: "non_precise" },
+      { auteur: "Avis rapporté par Ibn Yūnus (dans al-Mawwāq)", avis: "Cela ne vise que les mosquées, parce qu'on y creuse le sol et qu'on gêne les gens.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : réprouvé à la mosquée si le sol en est abîmé ; non réprouvé ailleurs.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Complément — le gravier emporté sans le vouloir. Minaḥ al-Jalīl : celui qui sort de la mosquée avec des cailloux dans la main, par oubli, ou dans sa chaussure, fait bien de les rapporter, mais il n'y est pas tenu."
+    ],
+    exemple: "En voyage, Idris prie dans la cour d'une vieille mosquée couverte de gravier brûlant. Au lieu de creuser un coin d'ombre pour en prendre, il étend un pan de tissu sous son front, ce qui n'est pas réprouvé par cette chaleur.",
+    erreurs_frequentes: [
+      "Creuser ou déplacer le sol d'une mosquée pour son confort.",
+      "Étendre la règle au jardin ou à la plage : hors de la mosquée, ce n'est pas réprouvé."
+    ],
+    termes: [
+      { ar: "حَصْبَاء", translit: "hasbâ'", def: "Gravier, petits cailloux." }
+    ],
+    quiz: [
+      { q: "Pourquoi ce déplacement est-il réprouvé, d'après Ibn Yūnus ?", choix: ["Le gravier est impur", "Le gravier appartient à l'imam", "L'ombre est réservée aux malades", "Cela creuse le sol et gêne les gens"], bonne: 3, explication: "Par al-Mawwāq : « لِأَنَّهُ يَحْفِرُهَا وَيُؤْذِي الْمُصَلِّيَ وَالْمَاشِيَ فِيهَا »." },
+      { q: "Où cette réprobation s'applique-t-elle, selon al-Dardīr ?", choix: ["Partout", "À la mosquée", "Dans le désert", "Chez soi"], bonne: 1, explication: "« فَلَا يُكْرَهُ فِي غَيْرِ الْمَسْجِدِ »." },
+      { q: "Mise en situation : sur une plage, Idris rassemble du sable frais pour y poser le front. Que lui dit-on ?", choix: ["C'est réprouvé", "Sa prière est nulle", "Ce n'est pas réprouvé", "C'est interdit"], bonne: 2, explication: "Ce n'est pas une mosquée : « فَلَا يُكْرَهُ فِي غَيْرِ الْمَسْجِدِ »." },
+      { q: "Selon al-Dasūqī, si le déplacement n'abîme pas le sol de la mosquée…", choix: ["il n'est pas réprouvé", "il est interdit", "il est obligatoire", "il annule la prière"], bonne: 0, explication: "Al-Dasūqī : s'il n'a pas cet effet, « فَلَا كَرَاهَةَ فِيهِ مُطْلَقًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "547" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/546) ; matn d'après al-Dardīr (21604/252), al-Kharashī (91/290) et al-Mawwāq (21611/461). La référence donne la page du segment voisin.",
+      "L'édition d'al-Dardīr et d'al-Dasūqī (21604/252) porte « لِتَحْقِيرِهِ » (mépriser la mosquée) ; al-Kharashī, az-Zurqānī, Minaḥ al-Jalīl et Ibn Yūnus : « تحفير » (creuser) ; cette lecture est retenue (n° 1029).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 253 (Shamela 21604, page 252) ; témoins : la Mudawwana, t. 1, p. 170 (587/58) ; Bahrām (147313/312)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-66",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 66,
+    titre: "Réciter le Coran dans l'inclinaison ou la prosternation",
+    titre_ar: "وَقِرَاءَةٌ بِرُكُوعٍ أَوْ سُجُودٍ",
+    objectif: "Savoir qu'on ne récite le Coran que debout.",
+    matn: "وَقِرَاءَةٌ بِرُكُوعٍ أَوْ سُجُودٍ",
+    regle_pratique: "Incliné ou prosterné, on ne récite pas le Coran : c'est réprouvé ; incliné, on magnifie Allah ; prosterné, on L'invoque.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Réciter le Coran dans ces positions est réprouvé ; aucun texte lu ne dit la prière nulle."
+    },
+    explication: "Al-Dardīr cite le hadith : « نُهِيت أَنْ أَقْرَأَ الْقُرْآنَ رَاكِعًا أَوْ سَاجِدًا فَأَمَّا الرُّكُوعُ فَعَظِّمُوا فِيهِ الرَّبَّ وَأَمَّا السُّجُودُ فَادْعُوا فِيهِ » : « Il m'a été interdit de réciter le Coran incliné ou prosterné. Dans l'inclinaison, magnifiez-y le Seigneur ; dans la prosternation, invoquez. » Et il ajoute que l'invocation y mérite d'être exaucée.\n\nAl-Dasūqī donne la raison : l'inclinaison et la prosternation sont, en apparence, des états d'abaissement ; le Coran demande, en apparence, une position élevée, par respect pour lui. L'humilité du cœur, elle, reste demandée à celui qui récite.\n\nAl-Ḥaṭṭāb ajoute, d'après al-Lubāb : « وَكَذَا فِي التَّشَهُّدِ » : il en va de même dans le tashahhud.",
+    aqwal: [
+      { auteur: "ʿIyāḍ (par al-Mawwāq)", avis: "Les juristes des différentes contrées interdisent la récitation dans l'inclinaison et la prosternation ; certains anciens l'ont permise.", statut: "non_precise" },
+      { auteur: "Al-Lubāb (par al-Ḥaṭṭāb)", avis: "Réciter dans le tashahhud est aussi réprouvé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : réciter le Coran incliné ou prosterné est réprouvé.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Complément — le tashahhud. Al-Ḥaṭṭāb (d'après al-Lubāb) et al-Kharashī ajoutent le tashahhud à la liste ; al-Dardīr n'en parle pas ici."
+    ],
+    exemple: "Prosternée, Lina commence par habitude à réciter une sourate. Elle s'arrête, glorifie Allah, puis Lui demande ce dont elle a besoin.",
+    erreurs_frequentes: [
+      "Finir sa sourate pendant qu'on s'incline : on la termine debout.",
+      "Réviser le Coran appris par cœur pendant la prosternation."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Que fait-on dans l'inclinaison, d'après le hadith ?", choix: ["On récite une sourate", "On se tait", "On magnifie le Seigneur", "On salue"], bonne: 2, explication: "« فَأَمَّا الرُّكُوعُ فَعَظِّمُوا فِيهِ الرَّبَّ »." },
+      { q: "Pourquoi ne récite-t-on pas le Coran incliné ou prosterné, selon al-Dasūqī ?", choix: ["Par respect pour le Coran, car ce sont des états d'abaissement", "Parce qu'on n'a pas assez de souffle", "Parce que l'imam ne l'entend pas", "Parce que la récitation est trop longue"], bonne: 0, explication: "« لِأَنَّهُمَا حَالَتَا ذُلٍّ فِي الظَّاهِرِ »." },
+      { q: "Quelle autre position al-Ḥaṭṭāb ajoute-t-il, d'après al-Lubāb ?", choix: ["La station debout", "Le tashahhud", "L'appel à la prière", "Le salut"], bonne: 1, explication: "« وَكَذَا فِي التَّشَهُّدِ »." },
+      { q: "Mise en situation : prosternée, Lina s'aperçoit qu'elle récite une sourate. Que fait-elle ?", choix: ["Elle la termine", "Elle recommence sa prière", "Elle se relève aussitôt", "Elle s'arrête et invoque Allah"], bonne: 3, explication: "Le hadith : « وَأَمَّا السُّجُودُ فَادْعُوا فِيهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "547–548" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 253 (Shamela 21604, page 252)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-67",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 67,
+    titre: "Une invocation exclusive",
+    titre_ar: "وَدُعَاءٌ خَاصٌّ",
+    objectif: "Savoir varier ses invocations et y associer les autres musulmans.",
+    matn: "وَدُعَاءٌ خَاصٌّ",
+    regle_pratique: "Dans la prière, il est réprouvé de s'en tenir toujours à une même invocation en refusant les autres ; on varie ses demandes, et l'on prie aussi pour les autres musulmans, surtout si l'on est imam.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "S'en tenir à une seule invocation est réprouvé ; aucun texte lu ne dit la prière nulle."
+    },
+    explication: "Que veut dire « خَاصٌّ », exclusive ou particulière ? Al-Ḥaṭṭāb donne trois lectures possibles :\n– une invocation qu'on fait pour soi seul, « لَمْ يُشْرِكْ الْمُسْلِمِينَ فِيهِ », sans y associer les musulmans. C'est contraire au recommandé, et plus encore pour l'imam : un hadith dit de lui « أَنَّهُ خَانَهُمْ », qu'il a trahi ceux qui prient derrière lui ;\n– une invocation fixe réservée à l'inclinaison, et une autre à la prosternation ; c'est ce que dit at-Tawḍīḥ ;\n– les deux à la fois.\n\nAl-Dardīr explique : une invocation « لَا يَدْعُو بِغَيْرِهِ », en dehors de laquelle on n'en dit aucune autre. Il rappelle que Mālik a refusé de fixer une formule ou un nombre, parce que les récits rapportés varient.\n\nAl-Dasūqī donne le sens profond : Allah est généreux sans limite ; demander toujours la même chose laisse croire que Sa générosité s'arrête là.",
+    aqwal: [
+      { auteur: "Mālik (par al-Dardīr)", avis: "Il a refusé de fixer une invocation, un nombre ou une formule de glorification, parce que les récits varient.", statut: "non_precise" },
+      { auteur: "Al-Madkhal et d'autres (par al-Ḥaṭṭāb)", avis: "L'imam qui n'invoque que pour lui-même a trahi ceux qui le suivent, d'après un hadith.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : s'en tenir à une seule invocation est réprouvé, sauf si elle a un sens général.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Complément — l'exception. Al-Dasūqī, comme az-Zurqānī : ce n'est pas réprouvé si la formule a un sens général, comme « اللَّهُمَّ اُرْزُقْنِي سَعَادَةَ الدَّارَيْنِ وَاكْفِنِي هَمَّهُمَا » : « Ô Allah, donne-moi le bonheur des deux demeures et épargne-moi leurs soucis. »",
+      "Point à comparer — invoquer pour soi seul. Al-Ḥaṭṭāb et al-Kharashī en font un sens possible du matn ; az-Zurqānī : plusieurs demandes pour soi ne sont pas réprouvées, mais y associer tout le monde est meilleur."
+    ],
+    exemple: "Depuis des années, Yacoub ne dit dans sa prosternation que « Ô Allah, accorde-moi une maison ». Il apprend à varier : il demande le pardon, la guidée, et prie pour ses parents et pour tous les musulmans.",
+    erreurs_frequentes: [
+      "Se fixer une seule demande et n'en faire jamais d'autre.",
+      "Imam, n'invoquer que pour soi dans les invocations faites au nom de tous.",
+      "Croire qu'il est réprouvé de répéter souvent une invocation : c'est s'y limiter qui l'est."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Que veut dire « invocation exclusive », selon al-Dardīr ?", choix: ["Une invocation en dehors de laquelle on n'en dit aucune autre", "Une invocation secrète", "Une invocation très longue", "Une invocation du Coran"], bonne: 0, explication: "« لَا يَدْعُو بِغَيْرِهِ »." },
+      { q: "Que dit un hadith, cité par al-Ḥaṭṭāb, de l'imam qui n'invoque que pour lui-même ?", choix: ["Sa prière est nulle", "Il est récompensé deux fois", "Il a trahi ceux qui le suivent", "Il doit refaire la rakʿa"], bonne: 2, explication: "« أَنَّهُ خَانَهُمْ »." },
+      { q: "Pourquoi Mālik n'a-t-il pas fixé de formule ?", choix: ["Il n'en connaissait aucune", "Il préférait le silence", "Il voulait raccourcir la prière", "Les récits rapportés varient"], bonne: 3, explication: "Al-Dardīr : « لِاخْتِلَافِ الْآثَارِ الْوَارِدَةِ فِي ذَلِكَ »." },
+      { q: "Mise en situation : Yacoub dit toujours « Ô Allah, donne-moi le bonheur des deux demeures ». Est-ce réprouvé, selon al-Dasūqī ?", choix: ["Oui, toujours", "Non : cette formule a un sens général", "Oui, s'il est imam", "Oui, sa prière est nulle"], bonne: 1, explication: "Al-Dasūqī l'excepte, car « مَعْنَاهُ عَامًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "548" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 253 (Shamela 21604, page 252) ; témoin : Bahrām (147313/312–313)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-68",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 68,
+    titre: "… ou en langue étrangère, pour qui sait l'arabe",
+    titre_ar: "أَوْ بِعَجَمِيَّةٍ لِقَادِرٍ",
+    objectif: "Savoir dans quelle langue faire ses invocations personnelles dans la prière.",
+    matn: "أَوْ بِعَجَمِيَّةٍ لِقَادِرٍ",
+    regle_pratique: "Dans la prière, celui qui peut s'exprimer en arabe fait ses invocations en arabe : les faire dans une autre langue est réprouvé ; celui qui ne peut pas s'exprimer en arabe invoque dans sa langue, sans réprobation.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Réprouvé seulement, pour celui qui peut s'exprimer en arabe : la prière n'est pas nulle. Aṭ-Ṭirāz dit la prière nulle ; al-Ḥaṭṭāb n'a trouvé cela chez personne d'autre."
+    },
+    explication: "L'عَجَمِيَّة (ʿajamiyya), c'est toute langue autre que l'arabe. Il s'agit ici des invocations personnelles ; le takbīr d'entrée, la Fātiḥa et le salut ont leurs propres règles, vues plus haut.\n\nPour qui peut s'exprimer en arabe. Mālik, dans la Mudawwana : « أَكْرَهُ أَنْ يَدْعُوَ الرَّجُلُ بِالْأَعْجَمِيَّةِ فِي الصَّلَاةِ ».\n\nPour qui ne le peut pas. On interrogea Mālik sur un non-Arabe qui invoque dans sa langue, sans bien parler l'arabe. Al-Mawwāq rapporte sa réponse, un verset : « Allah n'impose à chacun que ce qu'il peut porter » (2, 286). Al-Dasūqī conclut que c'est permis « لِلْعَاجِزِ عَنْ الْعَرَبِيَّةِ », et Minaḥ al-Jalīl précise : « هَذَا هُوَ الْمَشْهُورُ ».\n\nHors de la prière, invoquer dans une autre langue est permis à tous (al-Dasūqī).\n\nUn avis contraire. Al-Ḥaṭṭāb rapporte d'aṭ-Ṭirāz que la prière de celui qui invoque dans une autre langue est nulle, même s'il ne sait pas l'arabe. Il note que ni at-Tawḍīḥ ni Ibn ʿArafa n'en disent rien ; az-Zurqānī juge cet avis faible.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana", avis: "Il réprouve qu'on invoque en langue étrangère dans la prière.", statut: "non_precise" },
+      { auteur: "Avis répandu, d'après Minaḥ al-Jalīl", avis: "Celui qui ne peut pas s'exprimer en arabe invoque dans sa langue sans réprobation.", statut: "mashhur" },
+      { auteur: "Mālik, audition d'Ibn al-Qāsim (par al-Mawwāq)", avis: "Interrogé sur un non-Arabe qui parle mal l'arabe, il cite le verset 2, 286, comme pour l'excuser.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz (par adh-Dhakhīra, dans al-Ḥaṭṭāb)", avis: "La prière est nulle, même pour celui qui ne sait pas l'arabe ; avis qu'az-Zurqānī juge faible.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Il tire de la Mudawwana que c'est permis à qui connaît le nom d'Allah dans cette langue.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : réprouvé dans la prière pour celui qui peut s'exprimer en arabe ; permis à celui qui ne le peut pas, et à tous hors de la prière.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — la prière est-elle nulle ? Aṭ-Ṭirāz : oui ; al-Dardīr, al-Dasūqī, al-Kharashī et Minaḥ : non. Al-Ḥaṭṭāb signale l'avis d'aṭ-Ṭirāz sans l'adopter.",
+      "Complément — parler une autre langue à la mosquée. ʿUmar l'a déconseillé. Al-Dasūqī rapporte deux explications : pour certains, cela vise la mosquée ; pour d'autres, celui qui parle une langue devant quelqu'un qui ne la comprend pas."
+    ],
+    exemple: "Claire, convertie depuis deux mois, connaît la Fātiḥa en arabe mais ne sait pas encore s'exprimer dans cette langue. Prosternée, elle dit en français : « Ô Allah, guide-moi. » Ce n'est pas réprouvé. Son mari, qui parle arabe, fait ses demandes en arabe.",
+    erreurs_frequentes: [
+      "Croire nulle la prière du débutant qui invoque dans sa langue.",
+      "Étendre cette permission à la Fātiḥa ou au takbīr d'entrée : ils ne se disent pas en traduction.",
+      "S'interdire d'invoquer Allah dans sa langue hors de la prière : c'est permis."
+    ],
+    termes: [
+      { ar: "عَجَمِيَّة", translit: "ʿajamiyya", def: "Toute langue autre que l'arabe." }
+    ],
+    quiz: [
+      { q: "Pour qui est-il réprouvé d'invoquer en langue étrangère dans la prière ?", choix: ["Pour tout le monde", "Pour les enfants", "Pour celui qui peut s'exprimer en arabe", "Pour le malade"], bonne: 2, explication: "Khalīl : « أَوْ بِعَجَمِيَّةٍ لِقَادِرٍ »." },
+      { q: "Mise en situation : Claire ne sait pas s'exprimer en arabe. Prosternée, elle invoque en français. Que dit l'avis répandu ?", choix: ["Sa prière est nulle", "Ce n'est pas réprouvé", "Elle doit refaire la rakʿa", "Elle doit se taire"], bonne: 1, explication: "Al-Dasūqī le dit permis « لِلْعَاجِزِ عَنْ الْعَرَبِيَّةِ »." },
+      { q: "Que vaut l'invocation en langue étrangère hors de la prière, selon al-Dasūqī ?", choix: ["Elle est interdite", "Elle est réprouvée", "Elle est obligatoire", "Elle est permise"], bonne: 3, explication: "Al-Dasūqī : « فِي غَيْرِ الصَّلَاةِ فَهُوَ جَائِزٌ »." },
+      { q: "Quel ouvrage dit nulle la prière de celui qui invoque en langue étrangère ?", choix: ["Aṭ-Ṭirāz", "La Mudawwana", "Le Mukhtaṣar de Khalīl", "Minaḥ al-Jalīl"], bonne: 0, explication: "Al-Ḥaṭṭāb rapporte cet avis d'aṭ-Ṭirāz et ne l'a trouvé chez personne d'autre." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "548" },
+    alertes: [
+      "Mawāhib (569/547) : « نَهَى مَالِكٌ عَنْ رَطَانَةِ الْأَعَاجِمِ » ; d'après la Mudawwana (t. 1, p. 161 ; 587/49), c'est une parole de ʿUmar que Mālik rapporte (n° 1031).",
+      "Le récit que Mawāhib tire d'une histoire de La Mecque n'est pas repris : le nom de l'auteur paraît douteux (n° 1032).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 253–254 (Shamela 21604, pages 252–253) ; témoins : la Mudawwana, t. 1, p. 161 (587/49) ; at-Tawḍīḥ (14442/368) ; Minaḥ al-Jalīl (21614/259)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-69",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 69,
+    titre: "Se retourner sans besoin",
+    titre_ar: "وَالْتِفَاتٌ بِلَا حَاجَةٍ",
+    objectif: "Savoir où regarder dans la prière, et quand se retourner annule la prière.",
+    matn: "وَالْتِفَاتٌ بِلَا حَاجَةٍ",
+    regle_pratique: "Dans la prière, on regarde devant soi : se retourner sans besoin est réprouvé, mais n'annule pas la prière tant que les pieds restent tournés vers la qibla.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Se retourner, même de tout le corps, n'annule pas la prière tant que les pieds restent vers la qibla (al-Dardīr) ; si l'on se détourne aussi des pieds, elle est nulle."
+    },
+    explication: "L'الْتِفَات (iltifât), c'est tourner le visage ou le corps d'un côté ou de l'autre. Al-Ḥaṭṭāb cite la réponse du Prophète ﷺ à ʿĀʾisha : « هُوَ اخْتِلَاسٌ يَخْتَلِسُهُ الشَّيْطَانُ مِنْ صَلَاةِ الْعَبْدِ », c'est ce que Satan dérobe à la prière du serviteur.\n\nAvec un besoin, c'est permis. Aṭ-Ṭirāz, cité par al-Ḥaṭṭāb, rappelle qu'Abū Bakr se retourna dans la prière quand le Prophète ﷺ arriva derrière lui.\n\nLa prière est-elle nulle ? La Mudawwana, dans al-Ḥaṭṭāb : non, « وَإِنْ كَانَ بِجَمِيعِ جَسَدِهِ », même de tout le corps. Mais à une condition : que les pieds restent vers la qibla. Si l'on tourne aussi les pieds, jusqu'à avoir la qibla de côté ou dans le dos, elle est nulle (Abū l-Ḥasan, qui dit : plein est, plein ouest ou dos à la qibla).\n\nLes degrés. Al-Ḥaṭṭāb : tourner seulement la joue est plus léger que tourner le cou ; tourner le cou, plus léger que tourner la poitrine.\n\nOù regarder ? Mālik, par Ibn Rushd : devant soi, vers la qibla, sans baisser la tête. Suivre quelque chose des yeux, sans se tourner, n'est pas une gêne. Lever les yeux au ciel est réprouvé, « وَلَوْ كَانَ فِي وَقْتِ الدُّعَاءِ », même en invoquant.",
+    aqwal: [
+      { auteur: "Mālik (par Ibn Rushd, dans al-Ḥaṭṭāb)", avis: "Le regard se porte devant soi, vers la qibla, sans se tourner ni baisser la tête.", statut: "non_precise" },
+      { auteur: "Al-Lubāb (par al-Ḥaṭṭāb)", avis: "Il est recommandé de regarder l'endroit où l'on se prosterne ; lever les yeux au ciel est réprouvé.", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim, dans la Mudawwana (par al-Ḥaṭṭāb)", avis: "Se tourner de tout le corps ou en partie : c'est pareil, la prière n'est pas nulle.", statut: "non_precise" },
+      { auteur: "Abū l-Ḥasan aṣ-Ṣaghīr (par al-Ḥaṭṭāb)", avis: "Cela suppose que les pieds restent vers la qibla ; si l'on a la qibla dans le dos ou tout à fait de côté, la prière est nulle.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī (par al-Ḥaṭṭāb)", avis: "Celui qui prie face à la Kaʿba même et s'en détourne annule sa prière, fût-ce vers la gauche.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : réprouvé sans besoin, même de tout le corps, la prière restant valide tant que les pieds sont vers la qibla.",
+    tarjih_hattab: "Tourner seulement la joue : al-Ḥaṭṭāb juge que ce n'est permis qu'en cas de nécessité, « وَالظَّاهِرُ أَنَّ ذَلِكَ إنَّمَا هُوَ لِلضَّرُورَةِ » ; sinon, c'est déjà se retourner.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb : Khalīl ne précise pas ici « sans besoin », dans le texte qu'il lit ; mais il le dit dans le chapitre de l'oubli, et l'on comprend l'un par l'autre."
+    ],
+    divergences: [
+      "Point à comparer — tourner seulement la joue. Al-Jallāb et l'apparence d'aṭ-Ṭirāz : pas de mal ; al-Ḥaṭṭāb : seulement en cas de nécessité. Al-Dasūqī rapporte les deux.",
+      "Point à comparer — l'endroit du regard. Mālik : devant soi. Al-Lubāb : là où l'on se prosterne ; az-Zurqānī signale que ʿIyāḍ le compte parmi les actes recommandés."
+    ],
+    exemple: "Pendant la prière, Sami entend son bébé pleurer derrière lui. Il tourne la tête pour s'assurer que tout va bien : il en a besoin, ce n'est pas réprouvé. Le lendemain, il se retourne pour voir qui vient d'entrer : c'est réprouvé, mais sa prière est valide.",
+    erreurs_frequentes: [
+      "Tourner la tête par curiosité pendant la prière.",
+      "Lever les yeux au ciel en invoquant.",
+      "Croire nulle la prière de celui qui a tourné la tête : elle ne l'est que s'il quitte la qibla, pieds compris."
+    ],
+    termes: [
+      { ar: "الْتِفَات", translit: "iltifât", def: "Dans la prière : tourner le visage ou le corps d'un côté ou de l'autre." }
+    ],
+    quiz: [
+      { q: "Où regarde-t-on dans la prière, d'après Mālik ?", choix: ["Vers le ciel", "Devant soi, vers la qibla", "Vers son voisin", "Les yeux fermés"], bonne: 1, explication: "Ibn Rushd, par al-Ḥaṭṭāb : « أَنْ يَكُونَ بَصَرُ الْمُصَلِّي أَمَامَ قِبْلَتِهِ »." },
+      { q: "Mise en situation : Sami tourne la tête pour voir qui entre, sans bouger les pieds. Que vaut sa prière ?", choix: ["Elle est valide, mais c'est réprouvé", "Elle est nulle", "Elle est valide et c'est recommandé", "Il doit refaire la rakʿa"], bonne: 0, explication: "La Mudawwana, dans al-Ḥaṭṭāb : « لَمْ يَقْطَعْ ذَلِكَ صَلَاتَهُ »." },
+      { q: "Quand se tourner de tout le corps annule-t-il la prière ?", choix: ["Toujours", "Jamais", "Si les pieds quittent aussi la qibla", "Si l'on prie en groupe"], bonne: 2, explication: "Al-Dardīr pose la condition : « حَيْثُ بَقِيَتْ رِجْلَاهُ لِلْقِبْلَةِ »." },
+      { q: "Que vaut lever les yeux au ciel pendant une invocation dans la prière ?", choix: ["C'est recommandé", "C'est obligatoire", "C'est permis", "C'est réprouvé"], bonne: 3, explication: "Al-Ḥaṭṭāb : « وَلَوْ كَانَ فِي وَقْتِ الدُّعَاءِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "548–550" },
+    alertes: [
+      "Le « ص » de Mawāhib n'a pas « بِلَا حَاجَةٍ » ; matn d'après al-Dardīr (21604/252–253).",
+      "Mawāhib (569/548) : « قَالَ أَبُو الْحَسَنِ: إلَّا أَنْ يَسْتَدْبِرَ الْقِبْلَةَ » ; la phrase est d'al-Ḥasan, comme l'écrivent la même page et al-Mawwāq (n° 1030).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 253–254 (Shamela 21604, pages 252–253) ; témoin : at-Tawḍīḥ (14442/392)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-70",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 70,
+    titre: "Croiser les doigts, les faire craquer",
+    titre_ar: "وَتَشْبِيكُ أَصَابِعَ وَفَرْقَعَتُهَا",
+    objectif: "Savoir garder les mains calmes pendant la prière.",
+    matn: "وَتَشْبِيكُ أَصَابِعَ وَفَرْقَعَتُهَا",
+    regle_pratique: "Pendant la prière, il est réprouvé d'entrecroiser ses doigts ou de les faire craquer ; hors de la prière, ce n'est pas réprouvé, même à la mosquée, d'après l'avis le plus fort.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le faire est réprouvé ; aucun texte lu ne dit la prière nulle."
+    },
+    explication: "Deux gestes :\n– le تَشْبِيك (tachbîk) : entrecroiser les doigts des deux mains ;\n– la فَرْقَعَة (farqaʿa) : les faire craquer.\n\nDans la prière, les deux sont réprouvés (al-Dardīr). Ibn Yūnus, cité par al-Mawwāq, en donne la raison pour le craquement : on s'occupe d'autre chose que de la prière.\n\nHors de la prière, entrecroiser les doigts : « لَا بَأْسَ بِهِ حَتَّى فِي الْمَسْجِدِ » (al-Ḥaṭṭāb). On fit un jour signe à Mālik, qui avait les doigts entrecroisés, de les défaire ; il répondit : « إنَّمَا يُكْرَهُ فِي الصَّلَاةِ ». Le Prophète ﷺ l'a fait lui-même à la mosquée, rappelle Ibn Rushd.\n\nHors de la prière, les faire craquer : al-Ḥaṭṭāb rapporte que Mālik le réprouve à la mosquée et ailleurs, et Ibn al-Qāsim à la mosquée seulement. Al-Dardīr retient au contraire que ce n'est pas réprouvé, « وَلَوْ فِي الْمَسْجِدِ عَلَى الْأَرْجَحِ ».",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana", avis: "Il réprouve qu'on fasse craquer ses doigts dans la prière.", statut: "non_precise" },
+      { auteur: "Avis le plus fort, d'après al-Dardīr", avis: "Hors de la prière, faire craquer ses doigts n'est pas réprouvé, même à la mosquée.", statut: "rajih" },
+      { auteur: "Mālik, dans la ʿUtbiyya (par Ibn ʿArafa, dans al-Ḥaṭṭāb ; al-Bayān)", avis: "C'est réprouvé aussi hors de la prière, à la mosquée et ailleurs.", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim (par Ibn ʿArafa, dans al-Ḥaṭṭāb ; al-Bayān)", avis: "Hors de la prière, ce n'est réprouvé qu'à la mosquée.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : les deux gestes ne sont réprouvés que dans la prière.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — faire craquer ses doigts à la mosquée, hors de la prière. Al-Ḥaṭṭāb rapporte que Mālik et Ibn al-Qāsim le réprouvent ; al-Kharashī et al-Dasūqī disent de ne pas s'y fier : c'est la version de la ʿUtbiyya, et l'apparence de la Mudawwana est la permission.",
+      "Complément — entrecroiser les doigts hors de la prière. Al-Dasūqī : ce n'est pas réprouvé, mais mieux vaut l'éviter, car cela évoque les affaires qui s'emmêlent."
+    ],
+    exemple: "En attendant la prière à la mosquée, Omar croise les doigts sur ses genoux : pas de mal. Une fois la prière commencée, il garde les mains immobiles et ne fait pas craquer ses doigts.",
+    erreurs_frequentes: [
+      "Faire craquer ses doigts par nervosité pendant la prière.",
+      "Reprocher à quelqu'un de croiser les doigts à la mosquée hors de la prière."
+    ],
+    termes: [
+      { ar: "تَشْبِيك", translit: "tachbîk", def: "Entrecroiser les doigts des deux mains." },
+      { ar: "فَرْقَعَة", translit: "farqaʿa", def: "Faire craquer ses doigts." }
+    ],
+    quiz: [
+      { q: "Que répondit Mālik à qui lui reprochait d'avoir les doigts entrecroisés ?", choix: ["« Ce n'est réprouvé que dans la prière »", "« C'est une sunna »", "« Je ne le savais pas »", "« C'est interdit partout »"], bonne: 0, explication: "Par al-Ḥaṭṭāb : « إنَّمَا يُكْرَهُ فِي الصَّلَاةِ »." },
+      { q: "Faire craquer ses doigts à la mosquée, hors de la prière : que retient al-Dardīr ?", choix: ["C'est interdit", "C'est obligatoire", "C'est réprouvé", "Ce n'est pas réprouvé"], bonne: 3, explication: "« وَلَوْ فِي الْمَسْجِدِ عَلَى الْأَرْجَحِ »." },
+      { q: "Mise en situation : pendant la prière, Omar fait craquer ses doigts. Que lui dit-on ?", choix: ["Sa prière est nulle", "C'est réprouvé", "C'est permis", "Il doit refaire la rakʿa"], bonne: 1, explication: "Khalīl range « وَفَرْقَعَتُهَا » parmi les actes réprouvés." },
+      { q: "Pourquoi le craquement est-il réprouvé dans la prière, d'après Ibn Yūnus ?", choix: ["Il abîme les doigts", "Il annule les ablutions", "On s'occupe d'autre chose que de la prière", "Il rappelle les cloches"], bonne: 2, explication: "Par al-Mawwāq : « لِاشْتِغَالِهِ عَنْ الصَّلَاةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "550" },
+    alertes: [
+      "Le « ص » de Mawāhib (569/549) imprime « أَصَابِعً » ; matn d'après al-Dardīr.",
+      "Az-Zurqānī (14297/387) attribue à al-Ḥaṭṭāb une phrase qui n'est pas chez lui ; al-Bunānī le relève. Non repris (n° 1033).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 254 (Shamela 21604, page 253) ; témoins : la Mudawwana, t. 1, p. 196 (587/84) ; al-Bayān wa t-taḥṣīl, t. 1, p. 363 (21751/338)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-71",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 71,
+    titre: "S'accroupir (iqʿāʾ)",
+    titre_ar: "وَإِقْعَاءٌ",
+    objectif: "Savoir comment ne pas s'asseoir dans la prière.",
+    matn: "وَإِقْعَاءٌ",
+    regle_pratique: "Dans la prière, il est réprouvé de s'asseoir sur ses talons, les pieds dressés sur les orteils ; s'asseoir comme un chien, les fesses au sol, les cuisses dressées et les mains par terre, est interdit.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Réprouvé. La posture du chien est interdite, mais, à ce qu'il semble, n'annule pas la prière (al-Dasūqī : « وَالظَّاهِرُ أَنَّهُ لَا تَبْطُلُ بِهِ الصَّلَاةُ »)."
+    },
+    explication: "L'إِقْعَاء (iqʿâ') est une mauvaise façon de s'asseoir. Al-Ḥaṭṭāb : c'est réprouvé « فِي كُلِّ جُلُوسٍ », au tashahhud, entre les deux prosternations, et pour celui qui prie assis.\n\nMālik, dans la Mudawwana, citée par al-Mawwāq : « مَا أَدْرَكْتُ أَحَدًا مِنْ أَهْلِ الْعِلْمِ إلَّا وَهُوَ يَنْهَى عَنْ الْإِقْعَاءِ » : il n'a connu aucun savant qui ne l'interdise.\n\nDeux postures portent ce nom :\n– s'asseoir sur l'avant des pieds. Al-Dasūqī décrit : les orteils au sol, les pieds dressés, les fesses sur les talons. C'est l'explication de Mālik ; c'est réprouvé ;\n– s'asseoir comme un chien : les fesses au sol, les cuisses dressées, les mains par terre. C'est l'explication d'Abū ʿUbayda ; al-Dardīr la dit « فَمَمْنُوعٌ », interdite.\n\nAl-Dasūqī rattache à la posture réprouvée trois autres façons de s'asseoir : sur les pieds, le dessus des pieds contre le sol ; entre les deux pieds, le dessus contre le sol ; entre les deux pieds dressés sur les orteils.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "L'iqʿāʾ est s'asseoir sur l'avant des pieds ; tous les savants qu'il a connus l'interdisent.", statut: "non_precise" },
+      { auteur: "Abū ʿUbayda (par Ibn Yūnus, dans al-Mawwāq)", avis: "L'iqʿāʾ est s'asseoir comme un chien ; Ibn Yūnus trouve l'explication de Mālik plus claire.", statut: "qawl" },
+      { auteur: "Ibn Zarqūn (par al-Mawwāq)", avis: "Mālik réprouve les deux postures.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : s'asseoir sur l'avant des pieds est réprouvé ; s'asseoir comme un chien est interdit.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — la posture du chien. Ibn Zarqūn dit que Mālik la réprouve ; al-Dardīr, comme Abū l-Ḥasan (par az-Zurqānī), la dit interdite."
+    ],
+    exemple: "Entre les deux prosternations, Jalil se pose sur ses talons, les pieds dressés, pour aller plus vite. Il apprend à s'asseoir comme au tashahhud : les fesses au sol, le pied droit dressé, la jambe gauche repliée.",
+    erreurs_frequentes: [
+      "S'asseoir sur ses talons entre les deux prosternations.",
+      "S'asseoir les genoux levés et les mains au sol.",
+      "Croire que cela ne concerne que le tashahhud : toutes les positions assises sont visées."
+    ],
+    termes: [
+      { ar: "إِقْعَاء", translit: "iqʿâ'", def: "Mauvaise façon de s'asseoir dans la prière : sur les talons, pieds dressés (réprouvé), ou comme un chien (interdit)." }
+    ],
+    quiz: [
+      { q: "Dans quelles positions assises l'iqʿāʾ est-il réprouvé, selon al-Ḥaṭṭāb ?", choix: ["Au tashahhud seulement", "Entre les prosternations seulement", "Pour les malades seulement", "Dans toutes"], bonne: 3, explication: "« فِي كُلِّ جُلُوسٍ »." },
+      { q: "Quelle est la posture réprouvée, selon l'explication de Mālik ?", choix: ["S'asseoir sur l'avant des pieds", "S'asseoir en tailleur", "S'asseoir sur une chaise", "S'asseoir adossé à un mur"], bonne: 0, explication: "Al-Mawwāq : « وَهُوَ أَنْ يَرْجِعَ عَلَى صُدُورِ قَدَمَيْهِ »." },
+      { q: "Que dit al-Dardīr de celui qui s'assied comme un chien ?", choix: ["C'est permis", "C'est recommandé", "C'est interdit", "C'est une sunna"], bonne: 2, explication: "« كَإِقْعَاءِ الْكَلْبِ فَمَمْنُوعٌ »." },
+      { q: "Mise en situation : entre les deux prosternations, Jalil s'assied sur ses talons, pieds dressés. Que lui dit-on ?", choix: ["Sa prière est nulle", "C'est réprouvé", "C'est recommandé", "Il doit refaire la rakʿa"], bonne: 1, explication: "Al-Dardīr réprouve l'iqʿāʾ « فِي جُلُوسِهِ كُلِّهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "550" },
+    alertes: [
+      "Al-Ḥaṭṭāb renvoie à al-Jawāhir sans le citer ici ; l'explication repose surtout sur al-Dardīr, al-Dasūqī et al-Mawwāq.",
+      "Sujet discuté entre les écoles : la fiche expose l'école malikite d'après les textes lus.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 254 (Shamela 21604, page 253) ; témoin : at-Tawḍīḥ (14442/352)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-130 */
 ]);
