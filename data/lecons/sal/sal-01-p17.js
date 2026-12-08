@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 17 — v17.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 17 — v17.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ »), à partir de sal-01-06-42 (unité 126) — t. 1, p. 538 et suivantes.
@@ -9,6 +9,10 @@
    v17.1 : unité 127 — sal-01-06-45d, -46 à -52 (Mawāhib, t. 1, p. 540–543 ; al-Dardīr / al-Dasūqī, t. 1, p. 249–251) (2026-12-06) ;
            45d d'après al-Dardīr ; sal-01-06-44 et -45c complétées (audit des n° 997 à 1009) ; nouveaux témoins : at-Tawḍīḥ
            (14442/333, 356–357, 363), Bahrām (147313/300–304) ; anomalies n° 1010 à 1016.
+   v17.2 : unité 128 — sal-01-06-53, -54, -54b, -55 à -59 (Mawāhib, t. 1, p. 543–545 ; al-Dardīr / al-Dasūqī, t. 1, p. 251–252)
+           (2026-12-07) ; témoins : al-Kharashī (91/287–289), al-Mawwāq (21611/455–458), az-Zurqānī (14297/380–383),
+           Mudawwana (587/49–50, 114), at-Tawḍīḥ (14442/334, 360–361), Bahrām (147313/305–306), al-Kāfī (7367/75, 80),
+           al-Bayān (21751/221) ; anomalies n° 1017 à 1021.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -844,6 +848,407 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 251 (Shamela 21604, page 250)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-127 */
+  {
+    id: "sal-01-06-53",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 53,
+    titre: "L'invocation au second tashahhud",
+    titre_ar: "وَدُعَاءٌ بِتَشَهُّدٍ ثَانٍ",
+    objectif: "Savoir qu'on invoque Allah après le dernier tashahhud, et dans quel ordre.",
+    matn: "وَدُعَاءٌ بِتَشَهُّدٍ ثَانٍ",
+    regle_pratique: "Après le tashahhud qui précède le salut, il est recommandé d'invoquer Allah, avec les mots que l'on veut.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Acte recommandé ; aucune conséquence n'est mentionnée s'il est omis."
+    },
+    explication: "Al-Dardīr : le « second tashahhud » désigne ici « تَشَهُّدَ السَّلَامِ », celui qui précède le salut, et l'invocation se fait « بِأَيِّ صِيغَةٍ كَانَتْ », avec n'importe quelle formule. Al-Dasūqī : peu importe que ce تَشَهُّد (tachahhoud) soit le premier, le deuxième, le troisième ou le quatrième de la prière ; l'invocation vient après lui.\n\nL'ordre est donc : le tashahhud, puis la prière sur le Prophète ﷺ, puis l'invocation (al-Dardīr, sur le segment suivant).\n\nAl-Ḥaṭṭāb cite l'audition d'Ashhab, qui dit cette invocation permise « وَلَمْ يَحْكِ فِيهِ خِلَافًا ». Il cite aussi al-Kāfī : tout musulman ne devrait pas délaisser la prière sur le Prophète ﷺ à ce moment ; son invocation a plus de chances d'être exaucée.",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "L'invocation après le dernier tashahhud est recommandée.", statut: "non_precise" },
+      { auteur: "Audition d'Ashhab (par al-Ḥaṭṭāb)", avis: "Elle est permise, sans désaccord rapporté.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : invocation recommandée après le tashahhud du salut, avec n'importe quelle formule.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui a oublié le tashahhud jusqu'au salut de l'imam. Al-Ḥaṭṭāb, d'après la ʿUtbiyya (Mālik, par Ibn al-Qāsim) : « فَلْيَتَشَهَّدْ وَلَا يَدْعُو بَعْدَهُ وَلْيُسَلِّمْ » : il dit le tashahhud, n'invoque pas et salue."
+    ],
+    divergences: [
+      "Point à comparer — la prière sur le Prophète ﷺ compte-t-elle comme invocation ? Al-ʿAdawī : oui ; az-Zurqānī : non."
+    ],
+    exemple: "À la fin du ẓuhr, Nadia dit le tashahhud, puis la prière sur le Prophète ﷺ. Avant de saluer, elle demande à Allah la santé de ses parents et le pardon de ses fautes.",
+    erreurs_frequentes: [
+      "Invoquer avant d'avoir dit le tashahhud : l'invocation vient après.",
+      "Croire qu'il faut une formule fixe : toute formule convient.",
+      "Continuer d'invoquer après le salut de l'imam quand on avait oublié le tashahhud : on le dit et on salue."
+    ],
+    termes: [
+      { ar: "تَشَهُّد", translit: "tachahhoud", def: "Formule de témoignage récitée en position assise, notamment à la fin de la prière, juste avant le salut." }
+    ],
+    quiz: [
+      { q: "Que désigne ici le « second tashahhud », selon al-Dardīr ?", choix: ["Le tashahhud qui précède le salut", "Celui de la deuxième rakʿa", "Celui de la prosternation de récitation", "Un tashahhud répété deux fois"], bonne: 0, explication: "« يَعْنِي تَشَهُّدَ السَّلَامِ »." },
+      { q: "Avec quelle formule invoque-t-on, selon al-Dardīr ?", choix: ["Celle du qunūt seulement", "Un verset du Coran seulement", "Celle que dit l'imam", "N'importe laquelle"], bonne: 3, explication: "« بِأَيِّ صِيغَةٍ كَانَتْ »." },
+      { q: "Dans quel ordre se suivent ces trois choses à la fin de la prière ?", choix: ["Invocation, tashahhud, prière sur le Prophète ﷺ", "Tashahhud, prière sur le Prophète ﷺ, invocation", "Prière sur le Prophète ﷺ, invocation, tashahhud", "Tashahhud, invocation, prière sur le Prophète ﷺ"], bonne: 1, explication: "Al-Dardīr place la prière sur le Prophète ﷺ « بَعْدَ التَّشَهُّدِ وَقَبْلَ الدُّعَاءِ »." },
+      { q: "Mise en situation : Nadia prie derrière l'imam et s'aperçoit, une fois qu'il a salué, qu'elle a oublié le tashahhud. Que fait-elle ?", choix: ["Elle salue sans le dire", "Elle refait la prière", "Elle le dit, n'invoque pas, et salue", "Elle le dit, puis invoque longuement"], bonne: 2, explication: "Mālik, par al-Ḥaṭṭāb : « فَلْيَتَشَهَّدْ وَلَا يَدْعُو بَعْدَهُ وَلْيُسَلِّمْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "543" },
+    alertes: [
+      "Mawāhib (569/542) fait dire à al-Kāfī, de celui qui invoque après le premier tashahhud, « فَإِنْ دَعَا تَفْسُدُ صَلَاتُهُ » (sa prière est nulle). L'édition lue d'al-Kāfī (t. 1, p. 205 ; 7367/80) n'a pas cette phrase, et aucun autre texte lu ne dit cette prière nulle : une négation a sans doute été perdue. Non repris ; voir sal-01-06-61 (n° 1017).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 251 (Shamela 21604, page 250)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-54",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 54,
+    titre: "Les mots du tashahhud et la prière sur le Prophète : sunna ou mérite ? (divergence)",
+    titre_ar: "وَهَلْ لَفْظُ التَّشَهُّدِ وَالصَّلَاةِ عَلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ سُنَّةٌ أَوْ فَضِيلَةٌ خِلَافٌ",
+    objectif: "Connaître les mots du tashahhud choisis par Mālik et la prière sur le Prophète ﷺ, et leur rang.",
+    matn: "وَهَلْ لَفْظُ التَّشَهُّدِ وَالصَّلَاةِ عَلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ سُنَّةٌ أَوْ فَضِيلَةٌ خِلَافٌ",
+    regle_pratique: "On dit de préférence le tashahhud avec les mots de ʿUmar, que Mālik a choisis, puis, dans le dernier, la prière sur le Prophète ﷺ ; les savants divergent pour savoir si c'est une sunna ou un simple mérite.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "D'autres mots rapportés du Prophète ﷺ suffisent pour la sunna du tashahhud (al-Dardīr). Celui qui omet la prière sur le Prophète ﷺ : sa prière n'est pas nulle (al-Kāfī, par al-Ḥaṭṭāb)."
+    },
+    explication: "Les mots du tashahhud choisis par Mālik sont ceux que ʿUmar enseigna du haut de la chaire, devant les Compagnons, sans qu'aucun les conteste. Al-Ḥaṭṭāb les donne d'après la Mudawwana :\n– « التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ » (at-taḥiyyâtou li-llâh, az-zâkiyâtou li-llâh, aṭ-ṭayyibâtou ṣ-ṣalawâtou li-llâh) : les salutations sont à Allah, les œuvres pures sont à Allah, les bonnes paroles et les prières sont à Allah ;\n– « السَّلَامُ عَلَيْك أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ » (as-salâmou ʿalayka ayyouhâ n-nabiyyou wa raḥmatou llâhi wa barakâtouh) : que la paix soit sur toi, ô Prophète, ainsi que la miséricorde d'Allah et Ses bénédictions ;\n– « السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ » (as-salâmou ʿalaynâ wa ʿalâ ʿibâdi llâhi ṣ-ṣâliḥîn) : que la paix soit sur nous et sur les serviteurs vertueux d'Allah ;\n– « أَشْهَدُ أَنْ لَا إلَهَ إلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ » (ach-hadou an lâ ilâha illâ llâhou waḥdahou lâ charîka lah) : j'atteste qu'il n'y a de dieu qu'Allah, Seul, sans associé ;\n– « وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ » (wa ach-hadou anna Mouḥammadan ʿabdouhou wa rasoûlouh) : et j'atteste que Muḥammad est Son serviteur et Son messager.\n\nLa prière sur le Prophète ﷺ se dit après le dernier tashahhud, avec n'importe quelle formule. La meilleure, d'après al-Dardīr :\n– « اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْت عَلَى إبْرَاهِيمَ وَعَلَى آلِ إبْرَاهِيمَ » (Allâhoumma ṣalli ʿalâ Mouḥammadin wa ʿalâ âli Mouḥammad, kamâ ṣallayta ʿalâ Ibrâhîma wa ʿalâ âli Ibrâhîm) : Ô Allah, prie sur Muḥammad et sur la famille de Muḥammad, comme Tu as prié sur Ibrāhīm et sur la famille d'Ibrāhīm ;\n– « وَبَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْت عَلَى إبْرَاهِيمَ وَعَلَى آلِ إبْرَاهِيمَ فِي الْعَالَمِينَ » (wa bârik ʿalâ Mouḥammadin wa ʿalâ âli Mouḥammad, kamâ bârakta ʿalâ Ibrâhîma wa ʿalâ âli Ibrâhîma fî l-ʿâlamîn) : et bénis Muḥammad et la famille de Muḥammad, comme Tu as béni Ibrāhīm et la famille d'Ibrāhīm, parmi les mondes ;\n– « إنَّك حَمِيدٌ مَجِيدٌ » (innaka ḥamîdoun majîd) : Tu es digne de louange et de gloire.\n\nKhalīl dit « خِلَافٌ » : des savants ont déclaré répandu l'un ou l'autre avis, sunna ou mérite, فَضِيلَة (fadîla). Al-Dasūqī résume : le tashahhud lui-même est une sunna, sans doute possible ou selon l'avis le plus fort ; dire précisément les mots de ʿUmar est recommandé.",
+    aqwal: [
+      { auteur: "Certains Bagdadiens (par al-Māzirī, dans al-Ḥaṭṭāb)", avis: "Mālik tient fermement aux mots de ʿUmar, comme si les autres n'étaient pas prescrits.", statut: "qawl" },
+      { auteur: "Ad-Dāwudī (par al-Māzirī et al-Bājī, dans al-Ḥaṭṭāb)", avis: "Mālik préfère ces mots, mais toute autre formule du tashahhud est permise.", statut: "qawl" },
+      { auteur: "Avis répandu sur le tashahhud lui-même, d'après Bahrām", avis: "Le tashahhud est une sunna, quels qu'en soient les mots.", statut: "mashhur" },
+      { auteur: "Ibn al-Jallāb (par Bahrām)", avis: "Le tashahhud est seulement recommandé.", statut: "qawl" },
+      { auteur: "Un groupe de maîtres (par Bahrām)", avis: "La prière sur le Prophète ﷺ est une sunna ; ils le jugent correct.", statut: "non_precise" },
+      { auteur: "Ibn ʿAṭāʾ Allāh (par al-Kharashī et Bahrām)", avis: "Elle est un mérite ; il dit cet avis répandu.", statut: "mashhur" },
+      { auteur: "Muḥammad (par al-Mawwāq)", avis: "Elle est obligatoire ; Ibn Muḥriz pense qu'il veut dire en général, non dans la prière.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour le tashahhud : al-Dasūqī : sunna en lui-même, recommandé avec les mots de ʿUmar. Pour la prière sur le Prophète ﷺ, al-Dardīr et al-Dasūqī laissent la divergence ouverte.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "À voix basse. Al-Ḥaṭṭāb, d'après al-Istidhkār : dire le tashahhud à voix basse est une sunna pour tous ; le dire à voix haute est « بِدْعَةٌ وَجَهْلٌ ».",
+      "La famille du Prophète ﷺ. Al-Ḥaṭṭāb, d'après an-Nawādir : elle comprend ses épouses, ses descendants et tous ceux qui l'ont suivi ; selon un autre avis, tout homme pieux.",
+      "Al-Ḥaṭṭāb, d'après Ibn Nājī : son maître tire de ces mots que celui qui dit à quelqu'un « untel te salue », sans l'avoir entendu d'untel, ne ment pas : dans le tashahhud, le salut « aux serviteurs vertueux d'Allah » atteint chacun d'eux. Ibn Nājī pose une réserve : il faut savoir qu'untel comprend ce qu'il dit en récitant."
+    ],
+    divergences: [
+      "Point à comparer — sur quoi porte la divergence. Al-Ḥaṭṭāb, comme al-Bisāṭī et Sālim : sur les mots de ʿUmar, le tashahhud étant une sunna. Bahrām et ar-Rammāṣī : sur le tashahhud lui-même, les mots de ʿUmar étant recommandés à coup sûr. Al-Bunānī critique les deux lectures.",
+      "Point à comparer — conséquence. Al-Dasūqī : si la lecture d'al-Ḥaṭṭāb est suivie, on comprend l'avis connu selon lequel omettre la prosternation d'oubli pour le tashahhud annule la prière ; mais cet avis n'est pas unanime.",
+      "Point à comparer — les mots. Al-Ḥaṭṭāb cite la Mudawwana avec « وَبَرَكَاتُهُ » et « وَحْدَهُ لَا شَرِيكَ لَهُ » ; l'édition lue de la Mudawwana n'a ni l'un ni l'autre (n° 1018)."
+    ],
+    exemple: "Issa a appris un tashahhud qui commence par « at-taḥiyyātu li-llāhi wa ṣ-ṣalawātu wa ṭ-ṭayyibāt », rapporté d'Ibn Masʿūd. Son tashahhud est valable. Pour suivre le choix de Mālik, il apprend aussi celui de ʿUmar.",
+    erreurs_frequentes: [
+      "Croire nulle la prière de celui qui dit un autre tashahhud rapporté.",
+      "Dire le tashahhud à voix haute.",
+      "Placer l'invocation avant la prière sur le Prophète ﷺ : elle vient après."
+    ],
+    termes: [
+      { ar: "تَشَهُّد", translit: "tachahhoud", def: "Formule de témoignage récitée en position assise, notamment à la fin de la prière, juste avant le salut." },
+      { ar: "فَضِيلَة", translit: "fadîla", def: "Mérite : acte recommandé, d'un rang inférieur à la sunna." }
+    ],
+    quiz: [
+      { q: "De quel Compagnon Mālik a-t-il choisi le tashahhud ?", choix: ["Ibn Masʿūd", "ʿUmar", "Ibn ʿAbbās", "ʿAlī"], bonne: 1, explication: "Al-Dardīr : « وَهُوَ الَّذِي عَلَّمَهُ عُمَرُ بْنُ الْخَطَّابِ لِلنَّاسِ عَلَى الْمِنْبَرِ »." },
+      { q: "Selon al-Dasūqī, quel est le rang du tashahhud lui-même ?", choix: ["Sunna", "Réprouvé", "Permis, sans plus", "Interdit"], bonne: 0, explication: "« فَأَصْلُ التَّشَهُّدِ سُنَّةٌ قَطْعًا أَوْ عَلَى الرَّاجِحِ »." },
+      { q: "Mise en situation : Issa a omis la prière sur le Prophète ﷺ avant de saluer. Qu'en dit al-Kāfī, cité par al-Ḥaṭṭāb ?", choix: ["Il doit refaire la prière", "Il doit refaire la dernière rakʿa", "Il doit se prosterner, sinon sa prière est nulle", "Sa prière n'est pas nulle"], bonne: 3, explication: "« فَإِنْ لَمْ يَفْعَلْ لَمْ تَفْسُدْ، صَلَاتُهُ »." },
+      { q: "Comment al-Istidhkār, cité par al-Ḥaṭṭāb, juge-t-il le tashahhud dit à voix haute ?", choix: ["Comme une sunna", "Comme un mérite", "Comme une innovation", "Comme une obligation"], bonne: 2, explication: "« وَإِعْلَانُهُ بِدْعَةٌ وَجَهْلٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "543–544" },
+    alertes: [
+      "Transcription et traduction françaises : établies pour l'élève, d'après les explications d'al-Kharashī (91/287–288).",
+      "La Mudawwana (t. 1, p. 226 ; 587/114) donne le tashahhud de ʿUmar sans « وَبَرَكَاتُهُ » ni « وَحْدَهُ لَا شَرِيكَ لَهُ » ; la fiche suit al-Ḥaṭṭāb et al-Dasūqī (n° 1018).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 251 (Shamela 21604, page 250) ; témoin : Bahrām, Taḥbīr al-Mukhtaṣar (147313/305)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-54b",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 54,
+    titre: "Pas de basmala dans le tashahhud",
+    titre_ar: "وَلَا بَسْمَلَةَ فِيهِ",
+    objectif: "Savoir commencer le tashahhud sans la basmala.",
+    matn: "وَلَا بَسْمَلَةَ فِيهِ",
+    regle_pratique: "On commence le tashahhud par « at-taḥiyyātu li-llāh », sans dire « bismi llāhi r-raḥmāni r-raḥīm » avant : c'est réprouvé, même dans une prière surérogatoire.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Dire la basmala avant le tashahhud est réprouvé (al-Dardīr : « أَيْ يُكْرَهُ فِيمَا يَظْهَرُ ») ; aucun texte lu ne dit la prière nulle."
+    },
+    explication: "La بَسْمَلَة (basmala), c'est dire « bismi llāhi r-raḥmāni r-raḥīm ». Le « ص » de Mawāhib n'a pas ces mots ; al-Ḥaṭṭāb ne les commente pas. Fiche rédigée d'après al-Dardīr.\n\nAl-Dardīr : pas de basmala dans le tashahhud ; la dire est réprouvé, à ce qu'il semble. Al-Dasūqī ajoute : « أَيْ وَلَوْ كَانَ تَشَهُّدَ نَفْلٍ ».\n\nLa règle vient de Mālik, dans la Mudawwana : « لَا أَعْرِفُ فِي التَّشَهُّدِ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ، وَلَكِنْ يُبْدَأُ بِالتَّحِيَّاتِ لِلَّهِ ».",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana", avis: "Il ne connaît pas de basmala dans le tashahhud ; on commence par « at-taḥiyyātu li-llāh ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : réprouvée, à ce qu'il semble, même dans le tashahhud d'une surérogatoire.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — la lettre du matn. Al-Kharashī : certaines copies portent « فِيهَا », au féminin ; Bahrām le comprend de la Fātiḥa (la basmala n'en fait pas partie), al-Bisāṭī de la prière.",
+      "Complément — les récits contraires. Az-Zurqānī : on rapporte un tashahhud avec la basmala, mais la pratique ne l'a pas suivi, et plusieurs savants disent ce récit non authentique."
+    ],
+    exemple: "Assise pour le tashahhud, Aïcha commence aussitôt par « at-taḥiyyātu li-llāh ». Elle ne dit pas la basmala avant.",
+    erreurs_frequentes: [
+      "Dire la basmala par habitude au début du tashahhud.",
+      "Croire que c'est permis dans les surérogatoires : la permission vise la récitation, non le tashahhud."
+    ],
+    termes: [
+      { ar: "بَسْمَلَة", translit: "basmala", def: "Dire « bismi llâhi r-raḥmâni r-raḥîm » (« Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux »)." }
+    ],
+    quiz: [
+      { q: "Par quels mots commence-t-on le tashahhud, selon Mālik ?", choix: ["« Bismi llāh »", "« Aʿūdhu bi-llāh »", "« Allāhu akbar »", "« At-taḥiyyātu li-llāh »"], bonne: 3, explication: "La Mudawwana : « وَلَكِنْ يُبْدَأُ بِالتَّحِيَّاتِ لِلَّهِ »." },
+      { q: "Que vaut la basmala avant le tashahhud, selon al-Dardīr ?", choix: ["Elle est obligatoire", "Elle est réprouvée", "Elle est recommandée", "Elle annule la prière"], bonne: 1, explication: "« أَيْ يُكْرَهُ فِيمَا يَظْهَرُ »." },
+      { q: "Mise en situation : Aïcha prie une surérogatoire. Peut-elle dire la basmala avant le tashahhud ?", choix: ["Oui, c'est recommandé", "Oui, à voix haute", "Non : c'est réprouvé là aussi", "Oui, si elle est seule"], bonne: 2, explication: "Al-Dasūqī : « أَيْ وَلَوْ كَانَ تَشَهُّدَ نَفْلٍ »." },
+      { q: "Dans quel ouvrage Mālik dit-il ne pas connaître la basmala dans le tashahhud ?", choix: ["La Mudawwana", "La Risāla", "Al-Kāfī", "Le Mukhtaṣar de Khalīl"], bonne: 0, explication: "La Mudawwana, t. 1, p. 226 : « لَا أَعْرِفُ فِي التَّشَهُّدِ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "544" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/543) ; matn d'après al-Dardīr (21604/250), al-Kharashī (91/288) et al-Mawwāq (21611/455–456). La référence donne la page du segment voisin.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 251 (Shamela 21604, page 250) ; témoin : la Mudawwana, t. 1, p. 226 (587/114)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-55",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 55,
+    titre: "La basmala et la formule de refuge, permises dans la surérogatoire",
+    titre_ar: "وَجَازَتْ كَتَعَوُّذٍ بِنَفْلٍ",
+    objectif: "Savoir qu'on peut dire la basmala et la formule de refuge dans une prière surérogatoire.",
+    matn: "وَجَازَتْ كَتَعَوُّذٍ بِنَفْلٍ",
+    regle_pratique: "Dans une prière surérogatoire, il est permis de dire la basmala et « aʿūdhu bi-llāhi mina sh-shayṭāni r-rajīm » avant la Fātiḥa ou avant la sourate.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Aucune conséquence : Mālik, dans la Mudawwana, sur la basmala dans la surérogatoire : « إنْ أَحَبَّ فَعَلَ، وَإِنْ أَحَبَّ تَرَكَ، ذَلِكَ وَاسِعٌ »."
+    },
+    explication: "Deux formules :\n– la بَسْمَلَة (basmala) : « bismi llāhi r-raḥmāni r-raḥīm » ;\n– le تَعَوُّذ (taʿawwoudh), la formule de refuge : « aʿūdhu bi-llāhi mina sh-shayṭāni r-rajīm ».\n\nAl-Dardīr : les deux sont permises dans la surérogatoire, « فِي الْفَاتِحَةِ وَفِي السُّورَةِ ».\n\nQue veut dire ici « permis » ? Al-Dasūqī rapporte deux explications de son maître al-ʿAdawī : soit non réprouvé, mais il vaut mieux s'en passer ; soit vraiment indifférent.\n\nAl-Ḥaṭṭāb pose une question : dit-on la formule de refuge à voix basse ou à voix haute ? Deux avis. D'après Ibn Rushd, l'audition d'Ashhab réprouve de la dire à voix haute en Ramadan, « خِلَافُهَا », contrairement à la Mudawwana.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana", avis: "Dans la surérogatoire, on dit la basmala ou non, au choix ; la formule de refuge se dit dans les veillées de Ramadan.", statut: "non_precise" },
+      { auteur: "Mālik, audition d'Ashhab (par al-Ḥaṭṭāb)", avis: "Dire la formule de refuge à voix haute en Ramadan est réprouvé.", statut: "qawl" },
+      { auteur: "Apparence de la Mudawwana (par al-Dasūqī)", avis: "La formule de refuge est permise à voix haute ou basse.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : basmala et formule de refuge permises dans la surérogatoire, à la Fātiḥa et à la sourate. Pour la voix haute, al-Dasūqī rapporte les deux avis, et « شب » (ash-Shabrakhītī) semble préférer la réprobation.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — où dire la formule de refuge. Al-Dardīr et al-Kharashī : avant la Fātiḥa ou avant la sourate. Al-Mawwāq : l'apparence de la Mudawwana et le texte d'al-Majmūʿa la placent après la Fātiḥa ; Ibn al-ʿArabī le réfute avec force.",
+      "Point à comparer — le sens de « permis ». Al-ʿAdawī, dans sa glose d'al-Kharashī : indifférent ; dans son cours, rapporté par al-Dasūqī : il vaut mieux s'en passer."
+    ],
+    exemple: "Pendant les veillées de Ramadan, l'imam dit « aʿūdhu bi-llāh… » et « bismi llāh… » à voix basse avant de réciter. Le lendemain, au ṣubḥ, il commence directement par « al-ḥamdu li-llāh ».",
+    erreurs_frequentes: [
+      "Étendre cette permission aux prières obligatoires : elles ont une autre règle (fiche suivante).",
+      "Croire la prière surérogatoire incomplète sans la basmala : c'est au choix."
+    ],
+    termes: [
+      { ar: "بَسْمَلَة", translit: "basmala", def: "Dire « bismi llâhi r-raḥmâni r-raḥîm » (« Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux »)." },
+      { ar: "تَعَوُّذ", translit: "taʿawwoudh", def: "Formule de refuge : « aʿoûdhou bi-llâhi mina ch-chayṭâni r-rajîm » (« Je cherche refuge auprès d'Allah contre Satan le banni »)." }
+    ],
+    quiz: [
+      { q: "Selon Khalīl, que vaut la basmala dans une prière surérogatoire ?", choix: ["Elle est obligatoire", "Elle est réprouvée", "Elle est permise", "Elle annule la prière"], bonne: 2, explication: "« وَجَازَتْ كَتَعَوُّذٍ بِنَفْلٍ »." },
+      { q: "Mise en situation : un imam dit « aʿūdhu bi-llāh… » à voix haute dans les veillées de Ramadan. Qu'en dit l'audition d'Ashhab ?", choix: ["C'est obligatoire", "C'est une sunna", "La prière est nulle", "C'est réprouvé"], bonne: 3, explication: "Ibn Rushd, par al-Ḥaṭṭāb : « سَمَاعُ أَشْهَبَ يُكْرَهُ الْجَهْرُ بِهِ فِي رَمَضَانَ »." },
+      { q: "Selon al-Dardīr, où peut-on dire ces formules dans la surérogatoire ?", choix: ["À la Fātiḥa et à la sourate", "Au tashahhud seulement", "Dans l'inclinaison", "Nulle part"], bonne: 0, explication: "« فِي الْفَاتِحَةِ وَفِي السُّورَةِ »." },
+      { q: "Qu'est-ce que le taʿawwudh ?", choix: ["Dire « bismi llāh »", "La formule de refuge contre Satan", "Le salut final", "L'invocation du ṣubḥ"], bonne: 1, explication: "Le taʿawwudh est la formule de refuge, « aʿūdhu bi-llāh… »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "544" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 251 (Shamela 21604, page 250) ; témoin : la Mudawwana, t. 1, p. 162 (587/50)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-56",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 56,
+    titre: "… réprouvées dans l'obligatoire",
+    titre_ar: "وَكُرِهَا بِفَرْضٍ",
+    objectif: "Savoir ce que l'école dit de la basmala et de la formule de refuge dans les prières obligatoires.",
+    matn: "وَكُرِهَا بِفَرْضٍ",
+    regle_pratique: "Dans une prière obligatoire, il est réprouvé de dire la basmala ou la formule de refuge, à voix basse comme à voix haute ; la prière reste valide, et des savants de l'école disent la basmala tout bas, au début de la Fātiḥa, pour sortir du désaccord avec ash-Shāfiʿī.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Celui qui dit la basmala : sa prière est valide, selon Mālik, « عَلَى قَوْلٍ وَاحِدٍ », sans désaccord (al-Māzirī, par al-Ḥaṭṭāb)."
+    },
+    explication: "Al-Dasūqī : la بَسْمَلَة (basmala) et le تَعَوُّذ (taʿawwoudh), la formule de refuge, sont réprouvés dans l'obligatoire « لِلْإِمَامِ وَغَيْرِهِ سِرًّا أَوْ جَهْرًا فِي الْفَاتِحَةِ أَوْ غَيْرِهَا ». Ibn ʿAbd al-Barr : « وَهَذَا هُوَ الْمَشْهُورُ عِنْدَ مَالِكٍ ».\n\nPourquoi ? Al-Dasūqī : parce que la basmala n'est pas un verset du Coran, sauf dans la sourate an-Naml. Et dans la Mudawwana, Mālik dit de son abandon : « وَهِيَ السُّنَّةُ وَعَلَيْهَا أَدْرَكْتُ النَّاسَ ».\n\nAl-Ḥaṭṭāb cite al-Fākihānī, qui distingue trois points : la basmala ne fait partie ni de la Fātiḥa ni du reste du Coran, sauf dans an-Naml ; il n'est pas recommandé de la dire dans la prière ; si on la dit, on ne le fait pas à voix haute, ce qui serait réprouvé.\n\nSortir du désaccord. Pour ash-Shāfiʿī, la prière sans basmala est nulle. D'après Zarrūq, cité par al-Ḥaṭṭāb, al-Māzirī la disait : chez Mālik, la dire n'annule pas la prière ; chez ash-Shāfiʿī, l'omettre l'annule. Al-Dardīr rapporte d'al-Qarāfī et d'autres que le scrupule (waraʿ) est de la dire au début de la Fātiḥa, « خُرُوجًا مِنْ الْخِلَافِ ».",
+    aqwal: [
+      { auteur: "Avis répandu, d'après Ibn ʿAbd al-Barr (par al-Dasūqī)", avis: "La basmala et la formule de refuge sont réprouvées dans l'obligatoire.", statut: "mashhur" },
+      { auteur: "Mālik, dans al-Mabsūṭ (par at-Tawḍīḥ)", avis: "La basmala est permise dans l'obligatoire.", statut: "qawl" },
+      { auteur: "Ibn Maslama (par at-Tawḍīḥ)", avis: "Elle est recommandée.", statut: "qawl" },
+      { auteur: "Ibn Nāfiʿ (par at-Tawḍīḥ)", avis: "Elle est obligatoire.", statut: "qawl" },
+      { auteur: "Al-Qarāfī et d'autres (par al-Dardīr)", avis: "Le scrupule est de la dire au début de la Fātiḥa, pour sortir du désaccord.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : réprouvées dans l'obligatoire ; mais recommandé de dire la basmala tout bas, au début de la Fātiḥa, à celui qui veut sortir du désaccord, sans la tenir pour obligatoire ni pour surérogatoire.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui se trompe en récitant. Al-Ḥaṭṭāb, d'après l'audition d'Ibn al-Qāsim : Mālik espère que dire alors la formule de refuge est sans gravité ; Ibn Rushd : parce que l'erreur vient de Satan."
+    ],
+    divergences: [
+      "Point à comparer — réprouvé ou recommandé ? Al-Dasūqī concilie les deux : c'est réprouvé si on la dit comme obligatoire ou comme surérogatoire, et même, à ce qu'il semble, sans intention particulière ; recommandé si l'on veut sortir du désaccord, sans la tenir pour obligatoire ni pour surérogatoire.",
+      "Point à comparer — l'intention de sortir du désaccord. Az-Zurqānī : elle lève la réprobation, même si l'on tient alors la basmala pour obligatoire ; al-Dasūqī : pas dans ce cas ; al-Bunānī : personne n'a ainsi limité la réprobation, et al-Māzirī admettait faire une chose réprouvée pour que sa prière soit valide aux yeux de tous."
+    ],
+    exemple: "Au maghrib, l'imam commence par « al-ḥamdu li-llāhi rabbi l-ʿālamīn », sans basmala à voix haute. Khalid, qui prie seul et souhaite que sa prière soit valide pour toutes les écoles, dit la basmala tout bas, sans la tenir pour obligatoire ni pour surérogatoire.",
+    erreurs_frequentes: [
+      "Croire nulle la prière malikite de celui qui a dit la basmala.",
+      "Dire la basmala à voix haute dans une prière obligatoire.",
+      "Reprocher à un imam malikite de ne pas dire la basmala : Mālik dit que c'est la sunna, et la pratique qu'il a trouvée chez les gens."
+    ],
+    termes: [
+      { ar: "بَسْمَلَة", translit: "basmala", def: "Dire « bismi llâhi r-raḥmâni r-raḥîm » (« Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux »)." },
+      { ar: "تَعَوُّذ", translit: "taʿawwoudh", def: "Formule de refuge : « aʿoûdhou bi-llâhi mina ch-chayṭâni r-rajîm » (« Je cherche refuge auprès d'Allah contre Satan le banni »)." }
+    ],
+    quiz: [
+      { q: "Selon l'avis répandu, que vaut la basmala dans une prière obligatoire ?", choix: ["Elle est réprouvée", "Elle est obligatoire", "Elle est interdite et annule la prière", "Elle est une sunna"], bonne: 0, explication: "Ibn ʿAbd al-Barr, par al-Dasūqī : « وَهَذَا هُوَ الْمَشْهُورُ عِنْدَ مَالِكٍ »." },
+      { q: "Mise en situation : Khalid a dit la basmala dans le maghrib. Que vaut sa prière selon Mālik ?", choix: ["Elle est nulle", "Il doit se prosterner pour l'oubli", "Elle est valide", "Il doit refaire la Fātiḥa"], bonne: 2, explication: "Al-Māzirī, par al-Ḥaṭṭāb : « فَلَا تَبْطُلُ صَلَاتُهُ »." },
+      { q: "Pourquoi al-Qarāfī conseille-t-il de dire la basmala tout de même ?", choix: ["Parce qu'elle est un verset de la Fātiḥa", "Pour sortir du désaccord entre les écoles", "Parce que Mālik l'a ordonné", "Pour allonger la récitation"], bonne: 1, explication: "Al-Dardīr : « الْوَرَعُ الْبَسْمَلَةُ أَوَّلَ الْفَاتِحَةِ خُرُوجًا مِنْ الْخِلَافِ »." },
+      { q: "Dans quelle sourate la basmala est-elle un verset, selon al-Fākihānī ?", choix: ["Al-Fātiḥa", "Al-Baqara", "Al-Ikhlāṣ", "An-Naml"], bonne: 3, explication: "« إلَّا مِنْ سُورَةِ النَّمْلِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "544" },
+    alertes: [
+      "Mawāhib (569/543), sur le récitant qui se trompe : la question posée à Mālik est altérée (« وَهُوَ يُلَقَّنُ فَلَا يُلَقَّنُ … ») ; al-Bayān wa t-taḥṣīl (t. 1, p. 246 ; 21751/221) montre qu'on lui demande s'il dit la formule de refuge (n° 1019).",
+      "Al-Dasūqī (21604/250) cite al-Dardīr « أَوْ الْفَاتِحَةُ » ; al-Dardīr a « أَوَّلَ الْفَاتِحَةِ », retenu (n° 1020).",
+      "Sujet discuté entre les écoles : la fiche expose l'école malikite d'après les textes lus.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 251–252 (Shamela 21604, pages 250–251) ; témoins : la Mudawwana, t. 1, p. 162 (587/50) ; at-Tawḍīḥ (14442/334) ; al-Kāfī, t. 1, p. 201 (7367/75)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-57",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 57,
+    titre: "Réprouvé : l'invocation avant la récitation",
+    titre_ar: "كَدُعَاءٍ قَبْلَ قِرَاءَةٍ",
+    objectif: "Savoir qu'on commence la Fātiḥa aussitôt après le takbīr d'entrée.",
+    matn: "كَدُعَاءٍ قَبْلَ قِرَاءَةٍ",
+    regle_pratique: "Après le takbīr d'entrée, on commence aussitôt la Fātiḥa : il est réprouvé de faire une invocation entre les deux, même la formule « subḥānaka llāhumma wa bi-ḥamdik… ».",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Faire cette invocation est réprouvé ; aucun texte lu ne dit la prière nulle."
+    },
+    explication: "Khalīl commence la liste des endroits de la prière où l'invocation est réprouvée. Le premier : entre le takbīr d'entrée (« بَعْدَ إحْرَامٍ », al-Dardīr) et la récitation. On appelle cette invocation دُعَاءُ التَّوَجُّهِ (douʿâ'ou t-tawajjouh), l'invocation d'ouverture.\n\nAl-Dardīr : c'est réprouvé, « وَلَوْ سُبْحَانَك اللَّهُمَّ وَبِحَمْدِك », « لِأَنَّهُ لَمْ يَصْحَبْهُ عَمَلٌ » : parce que la pratique ne l'a pas accompagnée. Al-Dasūqī précise : « أَيْ وَإِنْ وَرَدَ الْحَدِيثُ بِهِ », bien qu'un hadith l'ait rapportée. Dans la Mudawwana, Mālik dit de l'imam, de celui qui le suit et de celui qui prie seul : « وَلَكِنْ يُكَبِّرُوا ثُمَّ يُبْتَدَءُوا الْقِرَاءَةَ ».\n\nPeut-on la dire avant le takbīr d'entrée ? Al-Ḥaṭṭāb rapporte d'Ibn Ḥabīb : oui, après l'iqāma ; al-Bayān : « وَذَلِكَ حَسَنٌ » ; Zarrūq en doute.",
+    aqwal: [
+      { auteur: "Avis répandu, d'après at-Tawḍīḥ", avis: "L'invocation entre le takbīr d'entrée et la récitation est réprouvée.", statut: "mashhur" },
+      { auteur: "Mālik, autres transmissions (par at-Tawḍīḥ)", avis: "Il permet les formules d'ouverture rapportées ; selon une autre transmission, il les approuve.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb ; al-Bayān l'approuve (par at-Tawḍīḥ, dans al-Ḥaṭṭāb)", avis: "On les dit après l'iqāma et avant le takbīr d'entrée.", statut: "qawl" },
+      { auteur: "Ibn ʿAbd ar-Raḥmān (par al-Mawwāq)", avis: "L'invocation avant la Fātiḥa n'est réprouvée que dans la première rakʿa.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : réprouvée entre le takbīr d'entrée et la récitation, même avec une formule rapportée.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après al-Ikmāl : ash-Shāfiʿī et d'autres donnent à l'imam trois silences, dont un après le takbīr d'entrée ; « وَذَهَبَ مَالِكٌ إلَى إنْكَارِ جَمِيعِهَا ».",
+      "Al-Ḥaṭṭāb, d'après al-Jallāb : pas de mal à invoquer debout après la récitation, dans la prosternation, entre les deux prosternations et après les deux tashahhud ; dans l'inclinaison, c'est réprouvé."
+    ],
+    divergences: [
+      "Point à comparer — avant le takbīr d'entrée. Al-Ḥaṭṭāb cite l'approbation d'al-Bayān et le doute de Zarrūq ; az-Zurqānī explique ce doute : ce pourrait être réprouvé aussi, ou seulement moins bien."
+    ],
+    exemple: "Après « Allāhu akbar », Moussa commence aussitôt « al-ḥamdu li-llāhi rabbi l-ʿālamīn ». La formule « subḥānaka llāhumma… » qu'il a apprise ailleurs, il peut la dire après l'iqāma, avant d'entrer en prière, selon l'avis d'Ibn Ḥabīb.",
+    erreurs_frequentes: [
+      "Marquer une pause entre le takbīr d'entrée et la Fātiḥa pour y placer une invocation.",
+      "Dire à un chafiite ou à un hanbalite que sa formule d'ouverture est sans fondement : un hadith la rapporte, mais l'école s'en tient à la pratique."
+    ],
+    termes: [
+      { ar: "دُعَاءُ التَّوَجُّهِ", translit: "douʿâ'ou t-tawajjouh", def: "Invocation d'ouverture de la prière, comme « soubḥânaka llâhoumma wa bi-ḥamdik… »." }
+    ],
+    quiz: [
+      { q: "Que fait-on après le takbīr d'entrée, selon Mālik dans la Mudawwana ?", choix: ["On dit « subḥānaka llāhumma… »", "On commence la récitation", "On se tait un moment", "On invoque à voix basse"], bonne: 1, explication: "« وَلَكِنْ يُكَبِّرُوا ثُمَّ يُبْتَدَءُوا الْقِرَاءَةَ »." },
+      { q: "Pour quelle raison al-Dardīr dit-il cette invocation réprouvée ?", choix: ["La pratique ne l'a pas accompagnée", "Elle est trop longue", "Elle est en prose", "Aucun hadith ne la rapporte"], bonne: 0, explication: "« لِأَنَّهُ لَمْ يَصْحَبْهُ عَمَلٌ »." },
+      { q: "Mise en situation : Moussa tient à dire une invocation d'ouverture. Quand Ibn Ḥabīb lui permet-il de la dire ?", choix: ["Après la Fātiḥa", "Dans l'inclinaison", "Après l'iqāma, avant le takbīr d'entrée", "Après le salut"], bonne: 2, explication: "Par al-Ḥaṭṭāb : « يَقُولُهُ بَعْدَ الْإِقَامَةِ وَقَبْلَ الْإِحْرَامِ »." },
+      { q: "Selon al-Ikmāl, que pense Mālik des silences de l'imam ?", choix: ["Il en demande trois", "Il en demande deux", "Il en demande un", "Il les rejette tous"], bonne: 3, explication: "« وَذَهَبَ مَالِكٌ إلَى إنْكَارِ جَمِيعِهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "544" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 251–252 (Shamela 21604, pages 250–251) ; témoins : la Mudawwana, t. 1, p. 161 (587/49) ; at-Tawḍīḥ (14442/334 et 360)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-58",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 58,
+    titre: "… après la Fātiḥa",
+    titre_ar: "وَبَعْدَ فَاتِحَةٍ",
+    objectif: "Savoir si l'on peut invoquer entre la Fātiḥa et la sourate.",
+    matn: "وَبَعْدَ فَاتِحَةٍ",
+    regle_pratique: "Khalīl réprouve l'invocation entre la Fātiḥa et la sourate, mais l'avis le plus fort est qu'elle est permise.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Aucune conséquence : c'est un acte permis (al-Dardīr : « وَالرَّاجِحُ الْجَوَازُ »)."
+    },
+    explication: "Le deuxième endroit cité par Khalīl est après la Fātiḥa, « قَبْلَ السُّورَةِ » (al-Dardīr). Sa raison : la sourate est une sunna, et l'invocation retarde une sunna par ce qui n'en est pas une (at-Tawḍīḥ, par al-ʿAdawī).\n\nMais ici, l'avis de Khalīl n'est pas le plus fort. Al-Ḥaṭṭāb cite aṭ-Ṭirāz : on invoque si l'on veut après la Fātiḥa et avant la sourate, « وَقَدْ دَعَا الصَّالِحُونَ », et des gens vertueux l'ont fait. Il conclut : « وَالظَّاهِرُ مَا فِي الطِّرَازِ ». At-Tilimsānī dit aussi que c'est permis et non réprouvé.\n\nAl-Dardīr tranche de même : « وَالرَّاجِحُ الْجَوَازُ ». Al-Dasūqī renvoie à al-Ḥaṭṭāb : « وَقَالَ ح إنَّهُ الظَّاهِرُ ».",
+    aqwal: [
+      { auteur: "Certains savants (par at-Tawḍīḥ, dans al-Ḥaṭṭāb) ; Khalīl", avis: "L'invocation entre la Fātiḥa et la sourate est réprouvée.", statut: "qawl" },
+      { auteur: "Sanad, dans aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "On invoque si l'on veut : c'est permis.", statut: "rajih" },
+      { auteur: "At-Tilimsānī, sur al-Jallāb (par al-Ḥaṭṭāb)", avis: "C'est permis, non réprouvé.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : l'avis le plus fort est la permission, « وَالرَّاجِحُ الْجَوَازُ » ; al-Dasūqī l'appuie.",
+    tarjih_hattab: "Al-Ḥaṭṭāb préfère la permission : « وَالظَّاهِرُ مَا فِي الطِّرَازِ، فَتَأَمَّلْهُ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après at-Tilimsānī : c'est permis aussi pendant la sourate dans la surérogatoire, après la sourate et avant l'inclinaison, et après s'être relevé de l'inclinaison."
+    ],
+    divergences: [
+      "Point à comparer — Khalīl et ses commentateurs. Khalīl réprouve ; al-Ḥaṭṭāb, al-Dardīr et al-Dasūqī retiennent la permission.",
+      "Point à comparer — at-Tawḍīḥ. Khalīl y range cet endroit parmi ceux où l'invocation est réprouvée d'un commun accord, tout en disant que « certains » le rapportent ; aṭ-Ṭirāz et at-Tilimsānī montrent que l'accord n'existe pas.",
+      "Complément — la troisième rakʿa. Az-Zurqānī y étend la réprobation ; al-Bunānī le refuse : il n'y a pas de sourate à retarder."
+    ],
+    exemple: "Au ẓuhr, Salma vient de finir la Fātiḥa. Elle demande brièvement le pardon d'Allah, puis récite une sourate. D'après l'avis le plus fort, elle n'a rien fait de réprouvé.",
+    erreurs_frequentes: [
+      "S'en tenir à la lettre de Khalīl et reprocher cette invocation : ses commentateurs retiennent la permission.",
+      "La prolonger au point d'oublier la sourate : réciter la sourate est une sunna."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Quel est, selon al-Dardīr, l'avis le plus fort sur l'invocation entre la Fātiḥa et la sourate ?", choix: ["Elle est obligatoire", "Elle est interdite", "Elle est permise", "Elle annule la prière"], bonne: 2, explication: "« وَالرَّاجِحُ الْجَوَازُ »." },
+      { q: "Que préfère al-Ḥaṭṭāb ?", choix: ["L'avis de Khalīl", "L'avis d'aṭ-Ṭirāz : c'est permis", "L'avis d'ash-Shāfiʿī", "Il ne se prononce pas"], bonne: 1, explication: "« وَالظَّاهِرُ مَا فِي الطِّرَازِ »." },
+      { q: "Pour quelle raison Khalīl réprouve-t-il cette invocation, d'après al-ʿAdawī ?", choix: ["Elle gêne les voisins", "Elle est trop courte", "Elle se dit en arabe", "Elle retarde la sourate, qui est une sunna"], bonne: 3, explication: "« بِأَنَّهُ يُشْغِلُ عَنْ قِرَاءَةِ السُّورَةِ وَهِيَ سُنَّةٌ بِمَا لَيْسَ بِسُنَّةٍ »." },
+      { q: "Mise en situation : Salma invoque brièvement après la Fātiḥa. Que lui dit-on d'après l'avis le plus fort ?", choix: ["Rien : c'est permis", "Sa prière est nulle", "Elle doit refaire la Fātiḥa", "Elle doit se prosterner pour l'oubli"], bonne: 0, explication: "Al-Ḥaṭṭāb, d'après at-Tilimsānī : « مُبَاحٌ وَلَيْسَ بِمَكْرُوهٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "544" },
+    alertes: [
+      "Le statut « permis » est celui des commentateurs ; Khalīl, dans le matn, range cette invocation parmi les actes réprouvés.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 252 (Shamela 21604, page 251) ; témoin : at-Tawḍīḥ (14442/360)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-59",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 59,
+    titre: "… pendant la Fātiḥa ou la sourate",
+    titre_ar: "وَأَثْنَاءَهَا وَأَثْنَاءَ سُورَةٍ",
+    objectif: "Savoir quand on peut interrompre sa récitation ou écouter l'imam en invoquant.",
+    matn: "وَأَثْنَاءَهَا وَأَثْنَاءَ سُورَةٍ",
+    regle_pratique: "Dans une prière obligatoire, il est réprouvé d'interrompre sa Fātiḥa ou sa sourate par une invocation ; c'est permis dans une surérogatoire, et à celui qui écoute l'imam, s'il le fait à voix basse, brièvement, en entendant un verset qui y appelle.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Interrompre ainsi sa récitation dans l'obligatoire est réprouvé ; aucun texte lu ne dit la prière nulle."
+    },
+    explication: "Pendant la Fātiḥa. Al-Dardīr : il est réprouvé d'y glisser une invocation, « لِاشْتِمَالِهَا عَلَى الدُّعَاءِ فَهِيَ أَوْلَى » : la Fātiḥa contient elle-même une invocation, qui passe avant.\n\nPendant la sourate. C'est réprouvé « لِمَنْ يَقْرَؤُهَا مِنْ إمَامٍ وَفَذٍّ », à celui qui la récite, imam ou seul.\n\nAl-Ḥaṭṭāb précise : « هَذَا فِي الْفَرِيضَةِ وَأَمَّا فِي النَّافِلَةِ فَجَائِزٌ » : dans la surérogatoire, c'est permis.\n\nCelui qui suit l'imam peut invoquer pendant que l'imam récite, à trois conditions (al-Dasūqī) : à voix basse, brièvement, et en entendant ce qui y appelle. Al-Ḥaṭṭāb en donne des exemples :\n– on mentionne le Prophète ﷺ : on prie sur lui ;\n– on mentionne le Paradis ou l'Enfer : on demande l'un, on cherche refuge contre l'autre, « الْمَرَّةَ بَعْدَ الْمَرَّةِ », de temps en temps ;\n– l'imam récite « Celui-là n'est-il pas capable de ressusciter les morts ? » (75, 40) : on répond « بَلَى إنَّهُ عَلَى كُلِّ شَيْءٍ قَدِيرٌ », « Si, Il est capable de toute chose ».",
+    aqwal: [
+      { auteur: "Sanad, dans aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "Pendant la Fātiḥa ou la sourate, l'invocation est permise dans la surérogatoire.", statut: "non_precise" },
+      { auteur: "Al-Masāʾil al-malqūṭa (par al-Ḥaṭṭāb)", avis: "Pas de mal à ce que celui qui suit l'imam prie sur le Prophète ﷺ, demande le Paradis ou cherche refuge contre l'Enfer quand ils sont mentionnés, de temps en temps.", statut: "non_precise" },
+      { auteur: "Mālik, dans l'abrégé d'al-Wāḍiḥa et la ʿUtbiyya (par al-Ḥaṭṭāb)", avis: "Celui qui dit « tel est Allah » en entendant l'imam réciter al-Ikhlāṣ n'a pas dit une parole contraire à la prière.", statut: "non_precise" },
+      { auteur: "La Mudawwana (par az-Zurqānī)", avis: "Celui qui suit l'imam ne cherche pas refuge quand l'Enfer est mentionné ; s'il le fait, c'est en lui-même.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : réprouvée pendant la Fātiḥa et la sourate à celui qui récite, dans l'obligatoire ; permise à celui qui suit l'imam, à voix basse, si elle est brève et en entend la cause.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Az-Zurqānī : si celui qui suit l'imam répond « Si, Il est le plus juste des juges » ou « Si, Il en est capable » aux versets qui posent la question, sa prière n'est pas nulle."
+    ],
+    divergences: [
+      "Point à comparer — qui répond au verset. Dans al-Ḥaṭṭāb, c'est celui qui suit l'imam qui dit « Si, Il est capable de toute chose » ; az-Zurqānī, qui cite al-Ḥaṭṭāb, met ces mots dans la bouche de l'imam ; al-Bunānī le relève.",
+      "Point à comparer — la limite de la permission. La Mudawwana, citée par az-Zurqānī, y est plus réticente qu'al-Dardīr ; les deux s'accordent sur la voix basse."
+    ],
+    exemple: "Au ʿishāʾ, l'imam récite un verset sur le Paradis. Yasin dit tout bas, en une phrase : « Ô Allah, je Te demande le Paradis », puis se remet à écouter. Quand il prie seul un obligatoire, il ne coupe pas sa récitation pour invoquer.",
+    erreurs_frequentes: [
+      "Répondre à voix haute aux versets récités par l'imam.",
+      "Invoquer longuement pendant que l'imam récite.",
+      "Couper sa propre Fātiḥa par des invocations dans une prière obligatoire."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Pourquoi est-il réprouvé d'invoquer pendant la Fātiḥa, selon al-Dardīr ?", choix: ["Elle est trop courte", "Elle se récite à voix haute", "C'est une sunna", "Elle contient elle-même une invocation"], bonne: 3, explication: "« لِاشْتِمَالِهَا عَلَى الدُّعَاءِ فَهِيَ أَوْلَى »." },
+      { q: "Dans quel genre de prière est-il permis d'invoquer pendant la sourate, selon al-Ḥaṭṭāb ?", choix: ["L'obligatoire", "Le vendredi", "La surérogatoire", "Aucune"], bonne: 2, explication: "« هَذَا فِي الْفَرِيضَةِ وَأَمَّا فِي النَّافِلَةِ فَجَائِزٌ »." },
+      { q: "Mise en situation : Yasin entend l'imam mentionner l'Enfer. Que peut-il faire ?", choix: ["Chercher refuge auprès d'Allah, tout bas et brièvement", "Crier « āmīn »", "Réciter une sourate", "Quitter la prière"], bonne: 0, explication: "Al-Dasūqī donne trois conditions : « كَوْنِ الدُّعَاءِ سِرًّا وَقَلِيلًا وَعِنْدَ سَمَاعِ سَبَبِهِ »." },
+      { q: "Que dit Mālik de celui qui dit « tel est Allah » en entendant l'imam réciter al-Ikhlāṣ ?", choix: ["Sa prière est nulle", "Ce n'est pas une parole contraire à la prière", "Il doit se prosterner pour l'oubli", "C'est obligatoire"], bonne: 1, explication: "« هَذَا لَيْسَ كَلَامًا يُنَافِي الصَّلَاةَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "544–545" },
+    alertes: [
+      "Az-Zurqānī (14297/383) cite ash-Shāmil avec « بجامع خطبة » ; al-Bunānī y voit une altération. Passage non utilisé (n° 1021).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 252 (Shamela 21604, page 251)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-128 */
 ]);
