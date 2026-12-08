@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 17 — v17.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 17 — v17.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ »), à partir de sal-01-06-42 (unité 126) — t. 1, p. 538 et suivantes.
@@ -13,6 +13,8 @@
            (2026-12-07) ; témoins : al-Kharashī (91/287–289), al-Mawwāq (21611/455–458), az-Zurqānī (14297/380–383),
            Mudawwana (587/49–50, 114), at-Tawḍīḥ (14442/334, 360–361), Bahrām (147313/305–306), al-Kāfī (7367/75, 80),
            al-Bayān (21751/221) ; anomalies n° 1017 à 1021.
+   v17.3 : audit des n° 1010 à 1021 (unité 129, 2026-12-07) — sal-01-06-47, -49 et -54 complétées (n° 1011, 1013, 1018 résolus) ;
+           aucune règle modifiée.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -569,7 +571,7 @@ App.data.ajouterFiches([
     divergences: [
       "Point à comparer — celui qui croise les mains pour suivre la Sunna. Al-Dardīr : ce n'est pas réprouvé. Al-ʿAdawī va plus loin : « قَصَدَ التَّسَنُّنَ أَوْ لَمْ يَقْصِدْ شَيْئًا مَنْدُوبٌ وَهَذَا هُوَ التَّحْقِيقُ » : c'est recommandé.",
       "Point à comparer — le fond de la question. Al-Bunānī rappelle que de nombreux savants de l'école recommandent de croiser les mains (al-Lakhmī, Ibn ʿAbd al-Barr, Ibn al-ʿArabī, Ibn Rushd, Ibn ʿAbd as-Salām) et cite un savant qui juge qu'il faut suivre les hadiths. Minaḥ al-Jalīl répond que l'usage des Compagnons et de leurs successeurs à Médine indique que la pratique a été abrogée, « وَإِنْ صَحَّ بِهِ الْحَدِيثُ ». Al-Dardīr note que Khalīl n'a pas cité cette raison.",
-      "Point à comparer — Ibn Rushd et la crainte de l'obligation. Al-Kharashī et al-Dasūqī lui attribuent cette raison ; az-Zurqānī dit qu'il l'a jugée peu vraisemblable (n° 1011)."
+      "Point à comparer — Ibn Rushd et la crainte de l'obligation. Al-Kharashī et al-Dasūqī lui attribuent cette raison. Dans al-Bayān (t. 1, p. 395), il la rapporte, mais juge plus vraisemblable que Mālik ait eu plusieurs avis, comme le dit az-Zurqānī ; lui-même préfère l'avis qui recommande de croiser les mains (n° 1011)."
     ],
     exemple: "À la mosquée, Ilyès prie les bras le long du corps, comme il l'a appris. À côté de lui, Hakim croise les mains parce qu'il veut suivre le Prophète ﷺ. D'après l'avis retenu par al-Dardīr, aucun des deux n'a fait une chose réprouvée.",
     erreurs_frequentes: [
@@ -594,7 +596,7 @@ App.data.ajouterFiches([
       "Matn : le « ص » de Mawāhib (569/540) porte « وَسَدَلَ » ; la fiche suit al-Dardīr (21604/249), al-Kharashī et al-Mawwāq : « وَسَدْلُ ».",
       "« سَدْل » seul a un autre sens dans le glossaire (laisser pendre les pans du vêtement) ; le terme est donc donné ici avec « الْيَدَيْنِ ».",
       "Sujet discuté entre les écoles : la fiche expose l'école malikite d'après les textes lus, sans trancher entre les écoles.",
-      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 250 (Shamela 21604, page 249) ; témoins : la Mudawwana, t. 1, p. 169 (587/57) ; at-Tawḍīḥ (14442/333)."
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 250 (Shamela 21604, page 249) ; témoins : la Mudawwana, t. 1, p. 169 (587/57) ; at-Tawḍīḥ (14442/333) ; al-Bayān wa t-taḥṣīl, t. 1, p. 395 (21751/370)."
     ],
     verification: "verifie"
   },
@@ -669,7 +671,7 @@ App.data.ajouterFiches([
     tarjih_hattab: null,
     tanbihat: [],
     divergences: [
-      "Point à comparer — la troisième transmission. Al-Ḥaṭṭāb cite at-Tawḍīḥ ainsi : s'appuyer est approuvé et l'abandonner réprouvé ; l'édition d'at-Tawḍīḥ porte qu'il est recommandé de l'abandonner. La suite du raisonnement (le hadith du chameau) appuie la lecture d'al-Ḥaṭṭāb (n° 1013)."
+      "Point à comparer — la troisième transmission. Al-Ḥaṭṭāb cite at-Tawḍīḥ ainsi : s'appuyer est approuvé et l'abandonner réprouvé ; l'édition d'at-Tawḍīḥ porte qu'il est recommandé de l'abandonner. Al-Bayān lui-même (t. 1, p. 345) confirme al-Ḥaṭṭāb (n° 1013)."
     ],
     exemple: "Après la seconde prosternation de la première rakʿa, Farid lève d'abord les genoux, garde les mains au sol pour s'appuyer, puis se redresse.",
     erreurs_frequentes: [
@@ -685,7 +687,7 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "541" },
     alertes: [
-      "Mawāhib (569/540) : « وَمَرَّةً اسْتَحْسَنَهُ وَكَرِهَ تَرْكَهُ » ; l'édition d'at-Tawḍīḥ (14442/357) diffère ; lecture d'al-Ḥaṭṭāb retenue (n° 1013).",
+      "Mawāhib (569/540) : « وَمَرَّةً اسْتَحْسَنَهُ وَكَرِهَ تَرْكَهُ » ; l'édition d'at-Tawḍīḥ (14442/357) diffère ; al-Bayān wa t-taḥṣīl (t. 1, p. 345 ; 21751/320) confirme al-Ḥaṭṭāb (n° 1013).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 250 (Shamela 21604, page 249)."
     ],
     verification: "verifie"
@@ -931,7 +933,7 @@ App.data.ajouterFiches([
     divergences: [
       "Point à comparer — sur quoi porte la divergence. Al-Ḥaṭṭāb, comme al-Bisāṭī et Sālim : sur les mots de ʿUmar, le tashahhud étant une sunna. Bahrām et ar-Rammāṣī : sur le tashahhud lui-même, les mots de ʿUmar étant recommandés à coup sûr. Al-Bunānī critique les deux lectures.",
       "Point à comparer — conséquence. Al-Dasūqī : si la lecture d'al-Ḥaṭṭāb est suivie, on comprend l'avis connu selon lequel omettre la prosternation d'oubli pour le tashahhud annule la prière ; mais cet avis n'est pas unanime.",
-      "Point à comparer — les mots. Al-Ḥaṭṭāb cite la Mudawwana avec « وَبَرَكَاتُهُ » et « وَحْدَهُ لَا شَرِيكَ لَهُ » ; l'édition lue de la Mudawwana n'a ni l'un ni l'autre (n° 1018)."
+      "Point à comparer — les mots. Al-Ḥaṭṭāb cite la Mudawwana avec « وَبَرَكَاتُهُ » et « وَحْدَهُ لَا شَرِيكَ لَهُ » ; l'édition lue de la Mudawwana n'a ni l'un ni l'autre, mais Ibn al-Ḥājib la cite comme al-Ḥaṭṭāb (n° 1018)."
     ],
     exemple: "Issa a appris un tashahhud qui commence par « at-taḥiyyātu li-llāhi wa ṣ-ṣalawātu wa ṭ-ṭayyibāt », rapporté d'Ibn Masʿūd. Son tashahhud est valable. Pour suivre le choix de Mālik, il apprend aussi celui de ʿUmar.",
     erreurs_frequentes: [
@@ -952,7 +954,7 @@ App.data.ajouterFiches([
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "543–544" },
     alertes: [
       "Transcription et traduction françaises : établies pour l'élève, d'après les explications d'al-Kharashī (91/287–288).",
-      "La Mudawwana (t. 1, p. 226 ; 587/114) donne le tashahhud de ʿUmar sans « وَبَرَكَاتُهُ » ni « وَحْدَهُ لَا شَرِيكَ لَهُ » ; la fiche suit al-Ḥaṭṭāb et al-Dasūqī (n° 1018).",
+      "La Mudawwana (t. 1, p. 226 ; 587/114) donne le tashahhud de ʿUmar sans « وَبَرَكَاتُهُ » ni « وَحْدَهُ لَا شَرِيكَ لَهُ » ; Ibn al-Ḥājib, dans at-Tawḍīḥ (14442/364), la cite avec ces mots, comme al-Ḥaṭṭāb : lecture d'al-Ḥaṭṭāb confirmée (n° 1018).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 251 (Shamela 21604, page 250) ; témoin : Bahrām, Taḥbīr al-Mukhtaṣar (147313/305)."
     ],
     verification: "verifie"

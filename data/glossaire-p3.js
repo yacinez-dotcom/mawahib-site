@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.45
+/* Données — Glossaire, partie 3 — v1.46
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -79,7 +79,8 @@
           à voix basse) restent dans les fiches seulement.
    v1.43 : 6 termes de l’unité 126 (sal-01-06-42 à -45c) ; « مَسْبُوق », déjà défini, reste dans la fiche seulement.
    v1.44 : 4 termes de l’unité 127 (sal-01-06-45d à -52) ; six termes déjà définis restent dans les fiches seulement.
-   v1.45 : 3 termes de l’unité 128 (sal-01-06-53 à -59). */
+   v1.45 : 3 termes de l’unité 128 (sal-01-06-53 à -59).
+   v1.46 : 1 terme de l’unité 129 (sal-01-06-59b à -64b). */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -471,6 +472,7 @@ App.data.ajouterTermes([
   { ar: "بِنْصَر", translit: "binṣar", def: "Annulaire, le doigt entre le majeur et l'auriculaire." },
   { ar: "بَسْمَلَة", translit: "basmala", def: "Dire « bismi llâhi r-raḥmâni r-raḥîm » (« Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux »)." },
   { ar: "تَعَوُّذ", translit: "taʿawwoudh", def: "Formule de refuge : « aʿoûdhou bi-llâhi mina ch-chayṭâni r-rajîm » (« Je cherche refuge auprès d'Allah contre Satan le banni »)." },
-  { ar: "دُعَاءُ التَّوَجُّهِ", translit: "douʿâ'ou t-tawajjouh", def: "Invocation d'ouverture de la prière, comme « soubḥânaka llâhoumma wa bi-ḥamdik… »." }
+  { ar: "دُعَاءُ التَّوَجُّهِ", translit: "douʿâ'ou t-tawajjouh", def: "Invocation d'ouverture de la prière, comme « soubḥânaka llâhoumma wa bi-ḥamdik… »." },
+  { ar: "خُمْرَة", translit: "khoumra", def: "Petite natte de palmes tressées sur laquelle on pose le visage en se prosternant." }
 /* FIN-GLOSSAIRE */
 ]);
