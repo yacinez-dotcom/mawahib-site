@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.1 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.2 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -6,7 +6,8 @@
           le Mukhtaṣar seul (11355/35–41), Ibn Ghāzī (14605/69–72) et al-Dardīr (t. 1, p. 231–255, Shamela 21604/230–254) ;
           pages imprimées de Mawāhib en commentaire (unité 117).
    v1.1 : sal-01-06-36b (« وَنُدِبَتْ إنْ أَسَرَّ ») séparé de sal-01-06-37, car c'est une autre règle : 107 segments, dont 27 absents
-          du « ص » (unité 125). */
+          du « ص » (unité 125).
+   v1.2 : titre de sal-01-06-45b corrigé (unité 126). */
 App.data.completerPlan({
   kutub: [
     {
@@ -85,7 +86,7 @@ App.data.completerPlan({
                 { id: "sal-01-06-44", titre: "Le qunūt, à voix basse, au ṣubḥ seulement, avant l'inclinaison", titre_ar: "وَقُنُوتٌ سِرًّا بِصُبْحٍ فَقَطْ وَقَبْلَ الرُّكُوعِ" }, /* p. 538–539 */
                 { id: "sal-01-06-44b", titre: "Ses mots : « Allāhumma innā nastaʿīnuka… »", titre_ar: "وَلَفْظُهُ وَهُوَ اللَّهُمَّ إنَّا نَسْتَعِينُك إلَى آخِرِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 248 */
                 { id: "sal-01-06-45", titre: "Le takbīr en commençant chaque mouvement, sauf en se levant après deux rakʿas", titre_ar: "وَتَكْبِيرُهُ فِي الشُّرُوعِ إلَّا فِي قِيَامِهِ مِنْ اثْنَتَيْنِ فَلِاسْتِقْلَالِهِ" }, /* p. 540 */
-                { id: "sal-01-06-45b", titre: "Comment s'asseoir : pied gauche à plat, pied droit dressé", titre_ar: "وَالْجُلُوسُ كُلُّهُ بِإِفْضَاءِ الْيُسْرَى لِلْأَرْضِ وَالْيُمْنَى عَلَيْهَا وَإِبْهَامِهَا لِلْأَرْضِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 249 */
+                { id: "sal-01-06-45b", titre: "Comment s'asseoir : la hanche gauche au sol, le pied droit dressé", titre_ar: "وَالْجُلُوسُ كُلُّهُ بِإِفْضَاءِ الْيُسْرَى لِلْأَرْضِ وَالْيُمْنَى عَلَيْهَا وَإِبْهَامِهَا لِلْأَرْضِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 249 */
                 { id: "sal-01-06-45c", titre: "Les mains sur les genoux à l'inclinaison, près des oreilles à la prosternation", titre_ar: "وَوَضْعُ يَدَيْهِ عَلَى رُكْبَتَيْهِ بِرُكُوعِهِ وَوَضْعُهُمَا حَذْوَ أُذُنَيْهِ أَوْ قُرْبَهُمَا بِسُجُودٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 249 */
                 { id: "sal-01-06-45d", titre: "L'homme écarte ventre et cuisses, coudes et genoux", titre_ar: "وَمُجَافَاةُ رَجُلٍ فِيهِ بَطْنَهُ فَخِذَيْهِ وَمِرْفَقَيْهِ رُكْبَتَيْهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 249 */
                 { id: "sal-01-06-46", titre: "Le manteau (ridāʾ)", titre_ar: "وَالرِّدَاءُ" }, /* p. 540 */

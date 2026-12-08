@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.42
+/* Données — Glossaire, partie 3 — v1.43
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -76,7 +76,8 @@
    v1.41 : 5 termes de l’unité 124 (sal-01-06-29 à -35) ; « مَحْرَم » et « ذِرَاع », déjà définis (« ذِرَاع » dans un autre sens),
           restent dans le texte des fiches seulement.
    v1.42 : 7 termes de l’unité 125 (sal-01-06-36 à -41) ; quatre termes déjà définis (« فَذّ », « مَنْكِب », prières à voix haute et
-          à voix basse) restent dans les fiches seulement. */
+          à voix basse) restent dans les fiches seulement.
+   v1.43 : 6 termes de l’unité 126 (sal-01-06-42 à -45c) ; « مَسْبُوق », déjà défini, reste dans la fiche seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -453,6 +454,13 @@ App.data.ajouterTermes([
   { ar: "مُفَصَّل", translit: "moufaṣṣal", def: "Dernière partie du Coran, à partir de la sourate al-Ḥujurāt (avis retenu), nommée ainsi pour les nombreuses séparations entre ses sourates." },
   { ar: "طِوَالُ الْمُفَصَّلِ", translit: "ṭiwâlou l-moufaṣṣal", def: "Les longues sourates du moufaṣṣal : d'al-Ḥujurāt jusqu'avant ʿAbasa." },
   { ar: "وَسَطُ الْمُفَصَّلِ", translit: "wasaṭou l-moufaṣṣal", def: "Les sourates moyennes du moufaṣṣal : de ʿAbasa jusqu'avant aḍ-Ḍuḥā." },
-  { ar: "قِصَارُ الْمُفَصَّلِ", translit: "qiṣârou l-moufaṣṣal", def: "Les courtes sourates du moufaṣṣal : d'aḍ-Ḍuḥā à la fin du Coran." }
+  { ar: "قِصَارُ الْمُفَصَّلِ", translit: "qiṣârou l-moufaṣṣal", def: "Les courtes sourates du moufaṣṣal : d'aḍ-Ḍuḥā à la fin du Coran." },
+  /* Unité 126 — sal-01-06-42 à -45c */
+  { ar: "تَسْبِيح", translit: "tasbîḥ", def: "Glorification : dire « soubḥâna… », déclarer Allah pur de toute imperfection." },
+  { ar: "تَأْمِين", translit: "ta'mîn", def: "Dire « âmîn » (« Ô Allah, exauce ») après la Fâtiḥa." },
+  { ar: "قُنُوت", translit: "qounoût", def: "Dans la prière : invocation faite à voix basse dans la deuxième rakʿa du ṣubḥ, avant l'inclinaison." },
+  { ar: "تَعْمِير", translit: "taʿmîr", def: "Remplir un mouvement de la prière par son takbîr ou sa formule, du début à la fin du mouvement." },
+  { ar: "وَرِك", translit: "warik", def: "Hanche : ce qui est au-dessus de la cuisse." },
+  { ar: "تَفَرُّش", translit: "tafarrouch", def: "S'asseoir dans la prière sur son pied gauche étendu ; moins bien que de s'asseoir au sol." }
 /* FIN-GLOSSAIRE */
 ]);
