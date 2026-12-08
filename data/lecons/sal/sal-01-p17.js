@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 17 — v17.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 17 — v17.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 1 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ »), à partir de sal-01-06-42 (unité 126) — t. 1, p. 538 et suivantes.
@@ -6,6 +6,9 @@
            t. 1, p. 248–249) (2026-12-06) ; nouvelle partie : sal-01-p16.js (≈ 159 Ko) est fermée ; 43b, 44b, 45b et 45c d'après
            al-Dardīr (segments absents du « ص ») ; témoins : al-Kharashī et al-ʿAdawī (91/280–284), al-Mawwāq (21611/447–450),
            az-Zurqānī et al-Bunānī (14297/373–377), Minaḥ (21614/248–250), la Mudawwana (587/55–57, 80) ; anomalies n° 1004 à 1009.
+   v17.1 : unité 127 — sal-01-06-45d, -46 à -52 (Mawāhib, t. 1, p. 540–543 ; al-Dardīr / al-Dasūqī, t. 1, p. 249–251) (2026-12-06) ;
+           45d d'après al-Dardīr ; sal-01-06-44 et -45c complétées (audit des n° 997 à 1009) ; nouveaux témoins : at-Tawḍīḥ
+           (14442/333, 356–357, 363), Bahrām (147313/300–304) ; anomalies n° 1010 à 1016.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -176,7 +179,7 @@ App.data.ajouterFiches([
     explication: "Le قُنُوت (qounoût) est ici une invocation (al-Dardīr : « أَيْ دُعَاءٌ »). Khalīl en donne trois règles.\n\nAu ṣubḥ seulement. Al-Ḥaṭṭāb : « وَهَذَا هُوَ الْمَشْهُورُ ». Al-Dasūqī : ni au witr, ni dans les autres prières en cas de besoin, comme la cherté ou l'épidémie ; il y serait réprouvé, sans annuler la prière.\n\nÀ voix basse. Al-Ḥaṭṭāb : « يَعْنِي أَنَّ الْمَطْلُوبَ فِي الْقُنُوتِ الْإِسْرَارُ بِهِ وَهَذَا هُوَ الْمَشْهُورُ ».\n\nAvant l'inclinaison. Dans la Mudawwana, Mālik admet les deux moments, et choisit pour lui-même « قَبْلَ الرُّكُوعِ ». Al-Dasūqī : cela facilite la tâche au retardataire, مَسْبُوق (masboûq).\n\nCelui qui l'oublie et s'en souvient une fois penché ne revient pas : il le fait après s'être relevé de l'inclinaison. Al-Dasūqī : « فَلَوْ رَجَعَ لَهُ بَعْدَ الِانْحِنَاءِ بَطَلَتْ صَلَاتُهُ ».",
     aqwal: [
       { auteur: "Avis répandu, d'après al-Ḥaṭṭāb", avis: "Le qunūt est recommandé, au ṣubḥ seulement, à voix basse.", statut: "mashhur" },
-      { auteur: "Ibn Saḥnūn, selon al-Ḥaṭṭāb (Saḥnūn, selon al-Dasūqī)", avis: "C'est une sunna.", statut: "qawl" },
+      { auteur: "Ibn Saḥnūn (par al-Ḥaṭṭāb et Bahrām ; al-Dasūqī écrit : Saḥnūn)", avis: "C'est une sunna.", statut: "qawl" },
       { auteur: "Yaḥyā ibn ʿUmar (par al-Ḥaṭṭāb)", avis: "Il n'est pas prescrit.", statut: "qawl" },
       { auteur: "Ibn Ziyād (par al-Ḥaṭṭāb)", avis: "La prière de celui qui le délaisse est nulle, ce qui indique qu'il le tient pour obligatoire.", statut: "qawl" },
       { auteur: "Avis rapporté sans attribution (par al-Ḥaṭṭāb)", avis: "On le fait à voix haute.", statut: "qawl" },
@@ -196,7 +199,7 @@ App.data.ajouterFiches([
       "Point à comparer — revenir de l'inclinaison pour le qunūt. Yūsuf ibn ʿUmar : la prière est nulle. Al-Ḥaṭṭāb : cette nullité ne s'accorde pas avec ce que Khalīl donne pour répandu quand on revient à la première position assise ; elle s'accorde avec Ibn ʿArafa et al-Fākihānī. Al-Dasūqī maintient la nullité et refuse la comparaison : « لِأَنَّ الْجُلُوسَ أَشَدُّ مِنْ الْقُنُوتِ ».",
       "Point à comparer — le malikite derrière un chafiite qui fait le qunūt à voix haute. Al-Ḥaṭṭāb, d'après Ibn Farḥūn : il dit « āmīn » et ne fait pas le qunūt avec lui ; al-ʿAdawī : « قَنَتَ مَعَهُ سِرًّا فِي نَفْسِهِ » ; az-Zurqānī rapporte une objection à Ibn Farḥūn.",
       "Point à comparer — le retardataire. Ibn Rushd : celui qui a eu l'inclinaison de la deuxième rakʿa ne fait pas le qunūt en rattrapant, qu'il ait eu celui de l'imam ou non ; l'auteur de la remarque « قُلْت », dans al-Ḥaṭṭāb, relève que les mots de Mālik supposent le contraire pour celui qui n'a pas eu le qunūt.",
-      "Point à comparer — qui tient le qunūt pour une sunna. Al-Ḥaṭṭāb : « ابْنُ سَحْنُونٍ » ; al-Dasūqī, qui le cite : « سَحْنُونٌ » (n° 1006)."
+      "Point à comparer — qui tient le qunūt pour une sunna. Al-Ḥaṭṭāb : « ابْنُ سَحْنُونٍ », de même que Bahrām ; al-Dasūqī, qui cite al-Ḥaṭṭāb : « سَحْنُونٌ » (n° 1006)."
     ],
     exemple: "Au ṣubḥ, dans la deuxième rakʿa, Omar finit sa sourate, puis récite le qunūt à voix basse avant de s'incliner. Un autre jour, il s'incline en l'oubliant : il ne se redresse pas pour le faire ; il le dit une fois relevé de l'inclinaison.",
     erreurs_frequentes: [
@@ -217,7 +220,7 @@ App.data.ajouterFiches([
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "538–540" },
     alertes: [
       "Long commentaire (Mawāhib, Shamela 569/537–539) : la fiche en garde les règles pratiques.",
-      "Mawāhib (569/538) : « ابْنُ سَحْنُونٍ » ; al-Dasūqī (21604/247) et al-Bunānī (14297/374), qui renvoient à al-Ḥaṭṭāb, écrivent « سَحْنُونٌ » ; non tranché (n° 1006).",
+      "Mawāhib (569/538) : « ابْنُ سَحْنُونٍ » ; al-Dasūqī (21604/247) et al-Bunānī (14297/374), qui renvoient à al-Ḥaṭṭāb, écrivent « سَحْنُونٌ » ; Bahrām (147313/300) confirme Ibn Saḥnūn, retenu (n° 1006).",
       "« Deuxième rakʿa » : d'après Ibn al-Ḥājib, cité par al-Ḥaṭṭāb (« فِي ثَانِيَةِ الصُّبْحِ »).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 248 (Shamela 21604, page 247) ; témoin : la Mudawwana, t. 1, p. 192 (587/80)."
     ],
@@ -403,7 +406,7 @@ App.data.ajouterFiches([
     tanbihat: [],
     divergences: [
       "Point à comparer — la lettre du matn. Al-Dardīr et al-Kharashī, d'après Ibn Ghāzī : certaines copies n'ont pas « بِرُكُوعِهِ » et parlent de la position assise ; al-Bunānī rapporte d'Ibn Ghāzī que cela ressemble à une correction. Al-Kharashī cite une autre explication : poser les mains est un acte recommandé, les appuyer fermement en est un autre, plus élevé.",
-      "Point à comparer — les mains dans la position assise. Az-Zurqānī : l'avis retenu est de les poser près des genoux, ou sur les cuisses.",
+      "Point à comparer — les mains dans la position assise. Az-Zurqānī : l'avis retenu est de les poser près des genoux, ou sur les cuisses. Al-Ḥaṭṭāb cite plus loin Ibn Bashīr : sur les genoux (voir sal-01-06-50).",
       "Point à comparer — le « ou » du matn. Pour la Risāla, les deux places se valent ; « شب » et le grand commentaire d'al-Kharashī, par al-Dasūqī : le « ou » rapporte deux avis."
     ],
     exemple: "À l'inclinaison, Adam pose les paumes sur les genoux. À la prosternation, il pose les mains au sol, de part et d'autre de la tête, à hauteur des oreilles, les doigts vers la qibla.",
@@ -425,6 +428,422 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 249 (Shamela 21604, page 248) ; témoin : la Mudawwana, t. 1, p. 169 (587/57)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-126 */
+  {
+    id: "sal-01-06-45d",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 45,
+    titre: "L'homme écarte ventre et cuisses, coudes et genoux",
+    titre_ar: "وَمُجَافَاةُ رَجُلٍ فِيهِ بَطْنَهُ فَخِذَيْهِ وَمِرْفَقَيْهِ رُكْبَتَيْهِ",
+    objectif: "Savoir comment tenir le corps dans la prosternation, pour l'homme et pour la femme.",
+    matn: "وَمُجَافَاةُ رَجُلٍ فِيهِ بَطْنَهُ فَخِذَيْهِ وَمِرْفَقَيْهِ رُكْبَتَيْهِ",
+    regle_pratique: "Dans la prosternation, l'homme écarte de préférence le ventre des cuisses, et les coudes des genoux et des flancs, sans exagérer ; la femme, elle, se resserre.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Acte recommandé ; aucune conséquence n'est mentionnée s'il est omis. Dans la Mudawwana, Mālik réprouve seulement d'étendre les avant-bras au sol."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; al-Ḥaṭṭāb ne les commente pas. Fiche rédigée d'après al-Dardīr.\n\nLa مُجَافَاة (moujâfât), c'est l'écartement. Al-Dardīr : dans la prosternation, l'homme éloigne le ventre des cuisses et les coudes des genoux ; il les éloigne aussi des flancs, « مُجَنِّحًا بِهِمَا تَجْنِيحًا وَسَطًا » : écartés comme des ailes, avec mesure. Il est aussi recommandé d'écarter les genoux l'un de l'autre. Al-Dasūqī ajoute : lever les avant-bras au-dessus du sol.\n\nCela vaut pour la prière obligatoire et pour la surérogatoire courte. Dans une surérogatoire longue, on peut poser les avant-bras sur les cuisses, « لِطُولِ السُّجُودِ فِيهِ ».\n\nLe matn dit « un homme » : pour la femme, il est recommandé d'être « مُنْضَمَّةً فِي رُكُوعِهَا وَسُجُودِهَا », resserrée. Al-Dasūqī : elle colle le ventre aux cuisses et les coudes aux genoux.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana", avis: "L'homme écarte le ventre des cuisses et les bras des flancs, sans exagérer ; il ne pose les avant-bras sur les cuisses que dans les surérogatoires, quand la prosternation est longue.", statut: "non_precise" },
+      { auteur: "La Risāla (par al-Mawwāq)", avis: "La femme se resserre dans la prosternation, la position assise et toute la prière.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (par al-Kharashī)", avis: "La femme fait comme l'homme.", statut: "qawl" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "Il est recommandé d'écarter les genoux.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : l'homme écarte, avec mesure ; la femme se resserre ; dans une longue surérogatoire, on peut poser les avant-bras sur les cuisses.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — la femme. Al-Dardīr et la Risāla : elle se resserre ; la Mudawwana : sa prosternation est « كَسُجُودِ الرِّجَالِ » ; al-Kharashī rapporte les deux avis.",
+      "Complément — Al-Dasūqī compte sept actes recommandés dans la prosternation ; Khalīl n'en cite que deux."
+    ],
+    exemple: "Dans la prosternation, Rachid tient le ventre loin des cuisses et les coudes un peu écartés, sans gêner son voisin. Sa femme, qui prie chez elle, garde les coudes contre les genoux.",
+    erreurs_frequentes: [
+      "Étendre les avant-bras au sol : Mālik le réprouve.",
+      "Écarter les coudes à l'excès, au point de gêner les voisins : l'écart est modéré.",
+      "Poser les avant-bras sur les cuisses dans une prière obligatoire."
+    ],
+    termes: [
+      { ar: "مُجَافَاة", translit: "moujâfât", def: "Dans la prosternation : tenir écartés le ventre et les cuisses, les coudes et les genoux." }
+    ],
+    quiz: [
+      { q: "Selon al-Dardīr, de combien l'homme écarte-t-il les coudes ?", choix: ["Le plus possible", "Pas du tout", "D'une coudée", "Avec mesure"], bonne: 3, explication: "« مُجَنِّحًا بِهِمَا تَجْنِيحًا وَسَطًا »." },
+      { q: "Mise en situation : Rachid prie une longue surérogatoire la nuit et se fatigue dans la prosternation. Que peut-il faire ?", choix: ["Poser les avant-bras sur les cuisses", "Étendre les avant-bras au sol", "Quitter la prière", "Se prosterner sur le côté"], bonne: 0, explication: "Al-Dardīr : « لَا إنْ طَوَّلَ فَلَهُ وَضْعُ ذِرَاعَيْهِ عَلَى فَخِذَيْهِ لِطُولِ السُّجُودِ فِيهِ »." },
+      { q: "Que réprouve Mālik dans la Mudawwana ?", choix: ["Écarter le ventre des cuisses", "Lever les coudes", "Étendre les avant-bras au sol", "Tourner les mains vers la qibla"], bonne: 2, explication: "« كَرِهَ أَنْ يَفْتَرِشَ الرَّجُلُ ذِرَاعَيْهِ فِي السُّجُودِ »." },
+      { q: "Selon al-Dardīr, comment la femme se tient-elle dans l'inclinaison et la prosternation ?", choix: ["Comme l'homme, exactement", "Resserrée", "Les bras étendus au sol", "Comme elle veut, sans préférence"], bonne: 1, explication: "« يُنْدَبُ كَوْنُهَا مُنْضَمَّةً فِي رُكُوعِهَا وَسُجُودِهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "540" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/539) ; matn d'après al-Dardīr (21604/248), al-Kharashī (91/284) et al-Mawwāq (21611/450). La référence donne la page du segment voisin.",
+      "Minaḥ al-Jalīl (21614/250) porte « لَا يُنْدَبُ لَهَا كَوْنُهَا مُنْضَمَّةً », puis décrit la femme resserrée ; la négation paraît de trop ; la fiche suit al-Dardīr (n° 1010).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 249–250 (Shamela 21604, pages 248–249) ; témoin : la Mudawwana, t. 1, p. 168–169 (587/56–57)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-46",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 46,
+    titre: "Le manteau (ridāʾ)",
+    titre_ar: "وَالرِّدَاءُ",
+    objectif: "Savoir qu'il est recommandé de prier avec un manteau sur les épaules, et pour qui surtout.",
+    matn: "وَالرِّدَاءُ",
+    regle_pratique: "Il est recommandé de prier avec un manteau (ridāʾ) posé sur les épaules par-dessus ses vêtements, surtout pour l'imam d'une mosquée ; un burnous en tient lieu, et l'on ne s'en couvre pas la tête.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Pour l'imam d'une mosquée, prier sans manteau est réprouvé (az-Zurqānī) ; pour les autres, c'est seulement moins bien (al-ʿAdawī : « خِلَافُ الْأَوْلَى فِي حَقِّ غَيْرِهِ »)."
+    },
+    explication: "Le رِدَاء (ridâ') est défini par an-Nihāya, que cite al-Ḥaṭṭāb : le vêtement qu'on pose « عَلَى عَاتِقَيْهِ وَبَيْنَ كَتِفَيْهِ فَوْقَ ثِيَابِهِ ». Al-Dardīr : il est recommandé « لِكُلِّ مُصَلٍّ وَلَوْ نَافِلَةً », plus encore aux imams des mosquées, puis à qui y prie seul, puis aux autres imams. Al-Dasūqī excepte le voyageur.\n\nAl-Kharashī, d'après Abū l-Ḥasan : un burnous ou un vêtement semblable en tient lieu.\n\nAttention à la tête. Al-Ḥaṭṭāb cite al-Madkhal : si l'on s'en couvre la tête et qu'on en rejette le bord sur une épaule, il devient un قِنَاع (qinâʿ), « وَهُوَ مَكْرُوهٌ » pour l'homme, « إلَّا مِنْ ضَرُورَةِ حَرٍّ أَوْ بَرْدٍ » ou pour une autre excuse. Al-Dasūqī ajoute : ce n'est pas réprouvé pour ceux dont c'est la tenue habituelle.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb) ; ʿIyāḍ (par al-Mawwāq)", avis: "Le manteau est recommandé.", statut: "non_precise" },
+      { auteur: "Al-Abharī (par al-Ḥaṭṭāb)", avis: "C'est une sunna.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : recommandé à quiconque prie, plus encore aux imams des mosquées.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après al-Madkhal : pour la femme, le voile (qināʿ) compte parmi les sunan de la prière.",
+      "La ṭaylasān. Al-Ḥaṭṭāb, d'après al-Madkhal : ce grand châle est réprouvé, sauf besoin (chaleur, froid), sans recherche ni orgueil.",
+      "Le turban. Al-Ḥaṭṭāb, d'après al-Madkhal : sans pan qui retombe ni tour sous le menton, c'est une innovation réprouvée ; faire l'un des deux suffit à éviter la réprobation. D'autres savants qu'il cite en discutent."
+    ],
+    divergences: [
+      "Point à comparer — la taille. Al-Madkhal, par al-Ḥaṭṭāb : environ quatre coudées et demie ; al-Dardīr : six coudées sur trois ; al-ʿAdawī : c'est cette dernière mesure qui est rapportée des imams de l'école.",
+      "Point à comparer — le turban sans pan. Al-Ḥaṭṭāb rapporte d'an-Nawawī qu'il n'y a pas de réprobation ; al-Bunānī rapporte l'objection faite à al-Madkhal.",
+      "Complément — celui qui suit l'imam. Al-ʿAdawī : il vient sans doute entre l'imam et celui qui prie seul ; Minaḥ al-Jalīl le place juste après l'imam."
+    ],
+    exemple: "Cheikh Mustapha dirige la prière à la mosquée : il met toujours un burnous par-dessus ses vêtements. Son voisin, qui prie chez lui en simple qamis, n'a rien à se reprocher, mais un manteau vaudrait mieux.",
+    erreurs_frequentes: [
+      "Croire que le manteau est une condition de la prière : il est seulement recommandé.",
+      "Se couvrir la tête de son manteau sans besoin : c'est réprouvé pour l'homme.",
+      "Croire qu'il n'est demandé qu'à l'imam : il l'est à tous, à des degrés différents."
+    ],
+    termes: [
+      { ar: "رِدَاء", translit: "ridâ'", def: "Manteau : pièce d'étoffe posée sur les épaules, par-dessus les autres vêtements." },
+      { ar: "قِنَاع", translit: "qinâʿ", def: "Voile qui couvre la tête." }
+    ],
+    quiz: [
+      { q: "Pour qui le manteau est-il le plus fortement recommandé, selon al-Dardīr ?", choix: ["L'imam d'une mosquée", "Le voyageur", "Celui qui prie seul chez lui", "L'enfant"], bonne: 0, explication: "« وَتَأَكَّدَ لِأَئِمَّةِ الْمَسَاجِدِ »." },
+      { q: "Mise en situation : l'imam n'a pas de ridāʾ, mais un burnous. Que lui dit-on, d'après al-Kharashī ?", choix: ["Sa prière est nulle", "Il doit laisser sa place", "Le burnous en tient lieu", "Il doit emprunter un ridāʾ"], bonne: 2, explication: "« أَوْ مَا فِي مَعْنَاهَا مِنْ الْغَفَائِرِ وَالْبَرَانِسِ »." },
+      { q: "Que vaut, pour l'homme, de se couvrir la tête du manteau sans besoin ?", choix: ["C'est recommandé", "C'est réprouvé", "C'est obligatoire", "Cela annule la prière"], bonne: 1, explication: "Al-Madkhal, par al-Ḥaṭṭāb : « وَهُوَ مَكْرُوهٌ »." },
+      { q: "Selon al-Abharī, cité par al-Ḥaṭṭāb, quel est le statut du manteau ?", choix: ["Obligatoire", "Réprouvé", "Indifférent", "Sunna"], bonne: 3, explication: "« وَقَالَ الْأَبْهَرِيُّ: سُنَّةٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "540–541" },
+    alertes: [
+      "Le passage sur le turban (Mawāhib, 569/540) cite surtout des savants d'autres écoles ; la fiche n'en garde que l'avis d'al-Madkhal et l'existence du désaccord.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 249–250 (Shamela 21604, pages 248–249)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-47",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 47,
+    titre: "Laisser pendre les bras ; croiser les mains : interprétations",
+    titre_ar: "وَسَدْلُ يَدَيْهِ وَهَلْ يَجُوزُ الْقَبْضُ فِي النَّفْلِ أَوْ إنْ طَوَّلَ وَهَلْ كَرَاهَتُهُ فِي الْفَرْضِ لِلِاعْتِمَادِ أَوْ خِيفَةَ اعْتِقَادِ وُجُوبِهِ أَوْ إظْهَارِ خُشُوعٍ تَأْوِيلَاتٌ",
+    objectif: "Savoir ce que l'école dit des bras pendants et des mains croisées, et pourquoi les avis divergent.",
+    matn: "وَسَدْلُ يَدَيْهِ وَهَلْ يَجُوزُ الْقَبْضُ فِي النَّفْلِ أَوْ إنْ طَوَّلَ وَهَلْ كَرَاهَتُهُ فِي الْفَرْضِ لِلِاعْتِمَادِ أَوْ خِيفَةَ اعْتِقَادِ وُجُوبِهِ أَوْ إظْهَارِ خُشُوعٍ تَأْوِيلَاتٌ",
+    regle_pratique: "Debout dans la prière, il est recommandé de laisser pendre les bras le long du corps ; croiser les mains est permis dans la surérogatoire et réprouvé dans l'obligatoire, sauf, d'après l'avis retenu, si on le fait pour suivre la Sunna et non pour s'appuyer.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "D'après l'avis retenu, croiser les mains dans la prière obligatoire est tout au plus réprouvé (al-Dardīr : « وَكُرِهَ الْقَبْضُ بِفَرْضٍ ») ; aucun des commentaires lus ne dit la prière nulle."
+    },
+    explication: "Deux mots à connaître :\n– سَدْلُ الْيَدَيْنِ (sadlou l-yadayn) : laisser pendre les bras le long du corps ;\n– قَبْض (qabḍ) : saisir le poignet gauche avec la main droite, « تَحْتَ الصَّدْرِ وَفَوْقَ السُّرَّةِ ».\n\nLaisser pendre les bras est recommandé à quiconque prie (al-Dardīr), « عَلَى الْمَشْهُورِ » (al-Kharashī).\n\nCroiser les mains : tout part de la Mudawwana. Mālik y dit de cette pratique : « لَا أَعْرِفُ ذَلِكَ فِي الْفَرِيضَةِ وَكَانَ يَكْرَهُهُ », mais qu'il n'y a pas de mal dans les surérogatoires si l'on reste longtemps debout, « يُعِينُ بِهِ نَفْسَهُ ». Les commentateurs ont compris ces mots de plusieurs façons ; d'où le « تَأْوِيلَاتٌ » de Khalīl : cinq en tout, dit al-Dardīr.\n\nDans la surérogatoire, deux lectures : c'est permis dans tous les cas ; ou seulement si l'on reste longtemps debout. Al-Dasūqī retient la première : « وَهُوَ الْمُعْتَمَدُ ».\n\nDans l'obligatoire, trois raisons proposées à la réprobation :\n– s'appuyer (ʿAbd al-Wahhāb) : celui qui croise les mains pour suivre le Prophète ﷺ n'est donc pas concerné ;\n– la crainte que les gens le croient obligatoire ;\n– la crainte de montrer un recueillement qu'on n'a pas dans le cœur (ʿIyāḍ).\nAl-Dardīr dit de la première : « وَهَذَا التَّعْلِيلُ هُوَ الْمُعْتَمَدُ ».\n\nAl-Ḥaṭṭāb se borne à trois avis : permis partout ; interdit partout ; réprouvé dans l'obligatoire et permis dans la surérogatoire, « وَهُوَ ظَاهِرُ الْمُدَوَّنَةِ ».",
+    aqwal: [
+      { auteur: "Avis répandu, d'après al-Kharashī", avis: "Il est recommandé de laisser pendre les bras.", statut: "mashhur" },
+      { auteur: "Mālik, dans la Mudawwana", avis: "Croiser les mains : réprouvé dans l'obligatoire ; pas de mal dans la surérogatoire quand on reste longtemps debout.", statut: "non_precise" },
+      { auteur: "Commentateurs de la Mudawwana autres qu'Ibn Rushd (par al-Dasūqī)", avis: "Dans la surérogatoire, c'est permis, longue ou non.", statut: "rajih" },
+      { auteur: "Ibn Rushd (par al-Dasūqī)", avis: "Dans la surérogatoire, ce n'est permis que si l'on reste longtemps debout.", statut: "qawl" },
+      { auteur: "ʿAbd al-Wahhāb (par al-Dasūqī)", avis: "La réprobation vise celui qui s'appuie ; sinon, elle tombe.", statut: "rajih" },
+      { auteur: "Al-Bājī et Ibn Rushd (par al-Dasūqī)", avis: "La réprobation vient de la crainte que l'ignorant le croie obligatoire.", statut: "qawl" },
+      { auteur: "ʿIyāḍ (par al-Dasūqī)", avis: "La réprobation vient de la crainte de montrer un recueillement feint.", statut: "qawl" },
+      { auteur: "Mālik, dans al-Wāḍiḥa ; choix d'al-Lakhmī et d'Ibn Rushd (par at-Tawḍīḥ)", avis: "Croiser les mains est recommandé, dans l'obligatoire et la surérogatoire.", statut: "qawl" },
+      { auteur: "Mālik, transmis par Ashhab (par at-Tawḍīḥ)", avis: "Les deux sont permis, dans l'obligatoire et la surérogatoire.", statut: "qawl" },
+      { auteur: "Les Irakiens (par al-Ḥaṭṭāb)", avis: "Croiser les mains est interdit partout ; avis jugé isolé par un savant que cite al-Bunānī.", statut: "shadh" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : bras pendants recommandés ; mains croisées permises dans la surérogatoire ; dans l'obligatoire, réprouvées si c'est pour s'appuyer, non si c'est pour suivre la Sunna, ni, semble-t-il, sans intention particulière.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — celui qui croise les mains pour suivre la Sunna. Al-Dardīr : ce n'est pas réprouvé. Al-ʿAdawī va plus loin : « قَصَدَ التَّسَنُّنَ أَوْ لَمْ يَقْصِدْ شَيْئًا مَنْدُوبٌ وَهَذَا هُوَ التَّحْقِيقُ » : c'est recommandé.",
+      "Point à comparer — le fond de la question. Al-Bunānī rappelle que de nombreux savants de l'école recommandent de croiser les mains (al-Lakhmī, Ibn ʿAbd al-Barr, Ibn al-ʿArabī, Ibn Rushd, Ibn ʿAbd as-Salām) et cite un savant qui juge qu'il faut suivre les hadiths. Minaḥ al-Jalīl répond que l'usage des Compagnons et de leurs successeurs à Médine indique que la pratique a été abrogée, « وَإِنْ صَحَّ بِهِ الْحَدِيثُ ». Al-Dardīr note que Khalīl n'a pas cité cette raison.",
+      "Point à comparer — Ibn Rushd et la crainte de l'obligation. Al-Kharashī et al-Dasūqī lui attribuent cette raison ; az-Zurqānī dit qu'il l'a jugée peu vraisemblable (n° 1011)."
+    ],
+    exemple: "À la mosquée, Ilyès prie les bras le long du corps, comme il l'a appris. À côté de lui, Hakim croise les mains parce qu'il veut suivre le Prophète ﷺ. D'après l'avis retenu par al-Dardīr, aucun des deux n'a fait une chose réprouvée.",
+    erreurs_frequentes: [
+      "Croire que les bras pendants ou les mains croisées sont une condition de la prière : il s'agit d'actes recommandés, permis ou réprouvés.",
+      "Reprocher à son voisin sa manière de faire : l'école elle-même rapporte plusieurs avis de Mālik.",
+      "Croire que l'école réprouve les mains croisées dans tous les cas : dans la surérogatoire, c'est permis."
+    ],
+    termes: [
+      { ar: "سَدْلُ الْيَدَيْنِ", translit: "sadlou l-yadayn", def: "Laisser pendre les bras le long du corps quand on est debout dans la prière." },
+      { ar: "قَبْض", translit: "qabḍ", def: "Dans la prière : tenir le poignet gauche avec la main droite, sous la poitrine et au-dessus du nombril." },
+      { ar: "تَأْوِيلَاتٌ", translit: "ta'wîlâtoun", def: "« Des interprétations » : plus de deux lectures d'un passage de la Mudawwana par ses commentateurs." }
+    ],
+    quiz: [
+      { q: "Selon l'avis répandu, que fait-on des bras quand on est debout dans la prière ?", choix: ["On les croise obligatoirement", "On les laisse pendre, c'est recommandé", "On les lève", "On les met dans le dos"], bonne: 1, explication: "Al-Kharashī : « يُنْدَبُ لِكُلِّ مُصَلٍّ عَلَى الْمَشْهُورِ سَدْلُ أَيْ إرْسَالُ يَدَيْهِ »." },
+      { q: "Quelle raison de réprouver les mains croisées al-Dardīr retient-il ?", choix: ["La crainte de l'orgueil", "La longueur de la prière", "La crainte qu'on le croie obligatoire", "Le fait de s'appuyer"], bonne: 3, explication: "« وَهَذَا التَّعْلِيلُ هُوَ الْمُعْتَمَدُ », à propos de « لِلِاعْتِمَادِ »." },
+      { q: "Mise en situation : Hakim croise les mains dans une prière obligatoire, pour suivre le Prophète ﷺ. Qu'en est-il selon al-Dardīr ?", choix: ["Ce n'est pas réprouvé", "Sa prière est nulle", "Il doit se prosterner pour l'oubli", "C'est interdit"], bonne: 0, explication: "« فَلَوْ فَعَلَهُ لَا لِلِاعْتِمَادِ بَلْ اسْتِنَانًا لَمْ يُكْرَهْ »." },
+      { q: "Selon al-Dasūqī, que vaut de croiser les mains dans une prière surérogatoire courte, d'après l'avis retenu ?", choix: ["C'est interdit", "Cela annule la prière", "C'est permis", "C'est obligatoire"], bonne: 2, explication: "« وَهُوَ الْمُعْتَمَدُ لِجَوَازِ الِاعْتِمَادِ فِي النَّفْلِ مِنْ غَيْرِ ضَرُورَةٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "541" },
+    alertes: [
+      "Le commentaire d'al-Ḥaṭṭāb tient en deux lignes ; l'explication repose surtout sur al-Dardīr, al-Dasūqī et al-Kharashī.",
+      "Matn : le « ص » de Mawāhib (569/540) porte « وَسَدَلَ » ; la fiche suit al-Dardīr (21604/249), al-Kharashī et al-Mawwāq : « وَسَدْلُ ».",
+      "« سَدْل » seul a un autre sens dans le glossaire (laisser pendre les pans du vêtement) ; le terme est donc donné ici avec « الْيَدَيْنِ ».",
+      "Sujet discuté entre les écoles : la fiche expose l'école malikite d'après les textes lus, sans trancher entre les écoles.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 250 (Shamela 21604, page 249) ; témoins : la Mudawwana, t. 1, p. 169 (587/57) ; at-Tawḍīḥ (14442/333)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-48",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 48,
+    titre: "Poser les mains avant les genoux en se prosternant",
+    titre_ar: "وَتَقْدِيمُ يَدَيْهِ فِي سُجُودِهِ",
+    objectif: "Savoir dans quel ordre poser mains et genoux pour se prosterner.",
+    matn: "وَتَقْدِيمُ يَدَيْهِ فِي سُجُودِهِ",
+    regle_pratique: "En descendant pour se prosterner, il est recommandé de poser les mains au sol avant les genoux.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Acte recommandé ; aucune conséquence n'est mentionnée s'il est omis. Une transmission de Mālik laisse le choix."
+    },
+    explication: "Al-Dardīr : il est recommandé de mettre les mains en premier « هَوِيِّ (سُجُودِهِ) », en descendant vers la prosternation.\n\nAl-Ḥaṭṭāb : c'est ce que dit Ibn al-Ḥājib, « وَتَقْدِيمُ يَدَيْهِ قَبْلَ رُكْبَتَيْهِ أَحْسَنُ ». Il cite, d'après at-Tawḍīḥ, le hadith rapporté par Abū Dāwūd et an-Nasāʾī : ne pas s'agenouiller comme le chameau, mais poser les mains avant les genoux. Al-Dasūqī l'explique : les genoux du chameau dont il s'agit sont ceux de ses pattes avant, qu'il pose en premier ; celui qui prie fait l'inverse.\n\nIl rapporte ensuite, d'après Ibn ʿArafa, trois transmissions de Mālik, et conclut : « وَاَلَّذِي مَشَى عَلَيْهِ الْمُصَنِّفُ رِوَايَةُ الْمَبْسُوطِ ».",
+    aqwal: [
+      { auteur: "Mālik, dans al-Mabsūṭ (par Ibn ʿArafa, dans al-Ḥaṭṭāb)", avis: "Les mains avant les genoux ; c'est l'avis que suit Khalīl.", statut: "non_precise" },
+      { auteur: "Mālik, transmis par Ibn Shaʿbān (par Ibn ʿArafa, dans al-Ḥaṭṭāb)", avis: "Les genoux avant les mains.", statut: "qawl" },
+      { auteur: "Mālik, transmis par Ibn Ḥabīb (par Ibn ʿArafa, dans al-Ḥaṭṭāb) ; par Ibn ʿAbd al-Ḥakam (par at-Tawḍīḥ)", avis: "Pas d'ordre fixé : on a le choix.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : recommandé de poser les mains avant les genoux.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Nājī : les trois avis sont de Mālik, « فَالثَّلَاثَةُ لِمَالِكٍ »."
+    ],
+    divergences: [
+      "Point à comparer — un hadith inversé dans l'édition. Mawāhib cite, d'après at-Tawḍīḥ, un second hadith (Abū Dāwūd, at-Tirmidhī) où le Prophète ﷺ pose les mains avant les genoux ; dans at-Tawḍīḥ, ce hadith dit l'inverse : les genoux avant les mains. Il fonde donc l'avis opposé, et non celui de Khalīl (n° 1012)."
+    ],
+    exemple: "Pour se prosterner, Walid se penche, pose d'abord les mains au sol, puis les genoux. Son père, âgé, pose les genoux d'abord, car c'est plus facile pour lui : sa prière est valable.",
+    erreurs_frequentes: [
+      "Se laisser tomber sur les genoux en croyant que c'est l'ordre recommandé par Khalīl : il recommande les mains d'abord.",
+      "Croire nulle la prière de celui qui pose les genoux en premier."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Selon le matn, que pose-t-on en premier pour se prosterner ?", choix: ["Le front", "Les genoux", "Les coudes", "Les mains"], bonne: 3, explication: "« وَتَقْدِيمُ يَدَيْهِ فِي سُجُودِهِ »." },
+      { q: "Quelle transmission de Mālik Khalīl suit-il, selon al-Ḥaṭṭāb ?", choix: ["Celle d'Ibn Shaʿbān", "Celle d'Ibn Ḥabīb", "Celle d'al-Mabsūṭ", "Celle d'Ashhab"], bonne: 2, explication: "« وَاَلَّذِي مَشَى عَلَيْهِ الْمُصَنِّفُ رِوَايَةُ الْمَبْسُوطِ »." },
+      { q: "Mise en situation : le père de Walid pose les genoux avant les mains. Que vaut sa prière ?", choix: ["Elle est nulle", "Elle est valable : une transmission de Mālik l'admet", "Il doit se prosterner pour l'oubli", "Il doit refaire la rakʿa"], bonne: 1, explication: "Ibn ʿArafa rapporte trois transmissions ; Ibn Nājī : « فَالثَّلَاثَةُ لِمَالِكٍ »." },
+      { q: "À quel animal le hadith demande-t-il de ne pas ressembler ?", choix: ["Le chameau", "Le chien", "Le cheval", "Le coq"], bonne: 0, explication: "« فَلَا يَبْرُكْ كَمَا يَبْرُكُ الْبَعِيرُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "541" },
+    alertes: [
+      "Mawāhib (569/540), second hadith : « وَضْع يَدَيْهِ قَبْلَ رُكْبَتَيْهِ » ; at-Tawḍīḥ (14442/357), qu'il cite, porte les genoux avant les mains ; l'édition de Mawāhib paraît fautive ; la fiche ne s'appuie pas sur ce hadith (n° 1012).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 250 (Shamela 21604, page 249)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-49",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 49,
+    titre: "Les lever après les genoux en se relevant",
+    titre_ar: "وَتَأْخِيرُهُمَا عِنْدَ الْقِيَامِ",
+    objectif: "Savoir comment se relever de la prosternation vers la station debout.",
+    matn: "وَتَأْخِيرُهُمَا عِنْدَ الْقِيَامِ",
+    regle_pratique: "Pour se relever de la prosternation vers la station debout, il est recommandé de lever les genoux d'abord et les mains en dernier, en s'appuyant sur elles.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Acte recommandé ; aucune conséquence n'est mentionnée s'il est omis. Dans la Mudawwana, s'appuyer ou non est indifférent."
+    },
+    explication: "C'est l'inverse de la descente : on pose les mains en premier, on les lève en dernier. Minaḥ al-Jalīl l'explique : lever les mains du sol après en avoir levé les genoux.\n\nAl-Ḥaṭṭāb cite at-Tawḍīḥ, qui rapporte d'al-Bayān trois transmissions de Mālik :\n– s'appuyer sur les mains ou non est égal, « وَهُوَ مَذْهَبُهُ فِي الْمُدَوَّنَةِ » ;\n– s'appuyer est recommandé, et ne pas le faire est toléré ;\n– s'appuyer est bien, et ne pas le faire est réprouvé.\nLa troisième est dite « أَوْلَى الْأَقْوَالِ بِالصَّوَابِ », d'après le hadith du chameau : puisqu'on pose les mains en premier pour ne pas descendre comme lui, il faut aussi les garder au sol pour ne pas se lever comme lui.\n\nAl-Mawwāq rapporte une parole de Mālik : s'appuyer sur les mains en se levant de la position assise est ce qu'il préfère, « وَهُوَ أَقْرَبُ لِلسَّكِينَةِ », plus proche du calme.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par at-Tawḍīḥ, dans al-Ḥaṭṭāb)", avis: "S'appuyer sur les mains en se levant, ou non, est égal.", statut: "non_precise" },
+      { auteur: "Mālik, deuxième transmission (par at-Tawḍīḥ, dans al-Ḥaṭṭāb)", avis: "S'appuyer est recommandé ; ne pas le faire est toléré.", statut: "qawl" },
+      { auteur: "Mālik, troisième transmission ; Ibn Rushd la préfère (par Minaḥ al-Jalīl ; at-Tawḍīḥ, dans al-Ḥaṭṭāb)", avis: "S'appuyer est bien ; ne pas le faire est réprouvé.", statut: "rajih" },
+      { auteur: "Mālik, dans al-Majmūʿa (par al-Mawwāq)", avis: "S'appuyer sur les mains en se levant de la position assise est préférable, dans toute la prière.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Il recommande de lever les mains après les genoux.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : recommandé de lever les mains en dernier en se relevant.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — la troisième transmission. Al-Ḥaṭṭāb cite at-Tawḍīḥ ainsi : s'appuyer est approuvé et l'abandonner réprouvé ; l'édition d'at-Tawḍīḥ porte qu'il est recommandé de l'abandonner. La suite du raisonnement (le hadith du chameau) appuie la lecture d'al-Ḥaṭṭāb (n° 1013)."
+    ],
+    exemple: "Après la seconde prosternation de la première rakʿa, Farid lève d'abord les genoux, garde les mains au sol pour s'appuyer, puis se redresse.",
+    erreurs_frequentes: [
+      "Lever les mains avant les genoux en croyant que c'est ce que recommande Khalīl.",
+      "Croire interdit de s'appuyer sur les mains pour se lever : c'est recommandé."
+    ],
+    termes: [],
+    quiz: [
+      { q: "En se relevant, que lève-t-on en dernier, selon le matn ?", choix: ["Les genoux", "Le front", "Les mains", "Les pieds"], bonne: 2, explication: "« وَتَأْخِيرُهُمَا عِنْدَ الْقِيَامِ »." },
+      { q: "Selon la Mudawwana, d'après at-Tawḍīḥ, que vaut de s'appuyer ou non sur les mains ?", choix: ["Les deux se valent", "S'appuyer est interdit", "S'appuyer est obligatoire", "Ne pas s'appuyer annule la prière"], bonne: 0, explication: "« وَرَأَى ذَلِكَ سَوَاءً، وَهُوَ مَذْهَبُهُ فِي الْمُدَوَّنَةِ »." },
+      { q: "Mise en situation : Farid s'appuie sur les mains pour se lever. Qu'en dit Mālik, rapporté par al-Mawwāq ?", choix: ["C'est réprouvé", "C'est plus proche du calme", "C'est réservé aux malades", "C'est une innovation"], bonne: 1, explication: "« أَحَبُّ إلَيَّ وَهُوَ أَقْرَبُ لِلسَّكِينَةِ »." },
+      { q: "Pourquoi garder les mains au sol en se levant, d'après le raisonnement cité par al-Ḥaṭṭāb ?", choix: ["Pour aller plus vite", "Pour reposer le dos", "Pour attendre l'imam", "Pour ne pas se lever comme le chameau"], bonne: 3, explication: "« حَتَّى لَا يُشْبِهُ الْبَعِيرَ فِي قِيَامِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "541" },
+    alertes: [
+      "Mawāhib (569/540) : « وَمَرَّةً اسْتَحْسَنَهُ وَكَرِهَ تَرْكَهُ » ; l'édition d'at-Tawḍīḥ (14442/357) diffère ; lecture d'al-Ḥaṭṭāb retenue (n° 1013).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 250 (Shamela 21604, page 249)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-50",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 50,
+    titre: "Fermer la main droite au tashahhud, index et pouce tendus",
+    titre_ar: "وَعَقْدُ يُمْنَاهُ فِي تَشَهُّدَيْهِ الثَّلَاثَ مَادًّا السَّبَّابَةَ وَالْإِبْهَامَ",
+    objectif: "Savoir placer les mains pendant le tashahhud.",
+    matn: "وَعَقْدُ يُمْنَاهُ فِي تَشَهُّدَيْهِ الثَّلَاثَ مَادًّا السَّبَّابَةَ وَالْإِبْهَامَ",
+    regle_pratique: "Pendant le tashahhud, il est recommandé de fermer trois doigts de la main droite (l'auriculaire, l'annulaire et le majeur), de tendre l'index, le côté vers le haut, et d'allonger le pouce à côté ; la main gauche reste ouverte sur la cuisse.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Acte recommandé ; aucune conséquence n'est mentionnée s'il est omis."
+    },
+    explication: "Al-Dardīr décrit la main droite :\n– l'auriculaire (خِنْصَر, khinsar), l'annulaire (بِنْصَر, binṣar) et le majeur sont repliés, le bout « عَلَى اللَّحْمَةِ الَّتِي تَحْتَ الْإِبْهَامِ », sur la chair au bas du pouce ;\n– l'index (سَبَّابَة, sabbâba) est tendu, son côté tourné vers le ciel ;\n– le pouce est allongé à côté de l'index, sur le majeur.\nIl ajoute : « وَهَذَا هُوَ قَوْلُ الْأَكْثَرِ ». La main gauche est ouverte, doigts joints, sur la cuisse.\n\nLes Anciens comptaient sur leurs doigts, et chaque position valait un nombre. C'est pourquoi les textes parlent de la « position du vingt-neuf » : trois doigts repliés pour neuf, index et pouce tendus pour vingt. Al-Ḥaṭṭāb rapporte ce système d'après Ibn ʿArafa.\n\nCela vaut pour tout tashahhud. Entre les deux prosternations, les deux mains restent ouvertes (Ibn Bashīr, par al-Ḥaṭṭāb).",
+    aqwal: [
+      { auteur: "La plupart, d'après al-Dardīr ; Ibn al-Ḥājib (par Ibn ʿArafa, dans al-Ḥaṭṭāb)", avis: "La position du vingt-neuf : bout des trois doigts au bas du pouce, index et pouce tendus.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par Ibn ʿArafa, dans al-Ḥaṭṭāb)", avis: "La position du vingt-trois : les trois doigts repliés au creux de la main.", statut: "qawl" },
+      { auteur: "Al-Bājī (par at-Tawḍīḥ, dans al-Ḥaṭṭāb)", avis: "La position du cinquante-trois : le pouce est en outre plié.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : trois doigts repliés, index et pouce tendus, « صِفَةَ التِّسْعَةِ وَالْعِشْرِينَ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui n'a pas de main droite. Al-Ḥaṭṭāb, d'après Ibn Nājī : an-Nawawī dit qu'il ne passe pas à la gauche, dont la place est d'être ouverte ; at-Tādilī en doute.",
+      "Al-Ḥaṭṭāb, d'après Ibn al-Munayyir : on fait signe de l'index en proclamant l'unicité, au moment de « illā » (« sauf Allah »), non au moment de la négation.",
+      "Al-Ḥaṭṭāb corrige at-Tawḍīḥ, qui prête à Ibn Bashīr la position du trente-trois : « وَالصَّوَابُ كَمَا قَالَهُ ابْنُ عَرَفَةَ », c'est le vingt-trois."
+    ],
+    divergences: [
+      "Point à comparer — la place du pouce. Al-Ḥaṭṭāb lit dans at-Tawḍīḥ que le pouce se met « تَحْتَهَا », sous l'index, et l'explique : « يَعْنِي إلَى جَانِبِهَا ». Al-Bunānī rapporte que ce mot ne figure pas dans les bonnes copies d'at-Tawḍīḥ ; l'édition lue (14442/363) ne l'a pas non plus (n° 1014).",
+      "Point à comparer — les mains sur les genoux ou les cuisses. Ibn Bashīr, par al-Ḥaṭṭāb : « وَيَجْعَلُ يَدَيْهِ عَلَى رُكْبَتَيْهِ » ; al-Dardīr : la main gauche « عَلَى فَخِذِهِ », sur la cuisse (voir sal-01-06-45c)."
+    ],
+    exemple: "Au tashahhud, Sofiane pose les mains sur les cuisses. Il garde la gauche ouverte, ferme trois doigts de la droite, tend l'index et allonge le pouce à côté.",
+    erreurs_frequentes: [
+      "Fermer aussi la main gauche : elle reste ouverte.",
+      "Garder la main droite ouverte pendant le tashahhud : il est recommandé de la fermer.",
+      "Fermer la main droite entre les deux prosternations : à ce moment, les deux mains sont ouvertes."
+    ],
+    termes: [
+      { ar: "خِنْصَر", translit: "khinsar", def: "Petit doigt, auriculaire." },
+      { ar: "بِنْصَر", translit: "binṣar", def: "Annulaire, le doigt entre le majeur et l'auriculaire." },
+      { ar: "سَبَّابَة", translit: "sabbâba", def: "Index, le doigt qui suit le pouce." }
+    ],
+    quiz: [
+      { q: "Quels doigts de la main droite ferme-t-on au tashahhud, selon al-Dardīr ?", choix: ["L'auriculaire, l'annulaire et le majeur", "Tous", "Le pouce et l'index", "Aucun"], bonne: 0, explication: "« الْخِنْصَرِ وَالْبِنْصِرِ وَالْوُسْطَى »." },
+      { q: "Mise en situation : Sofiane est assis entre les deux prosternations. Comment tient-il les mains, d'après Ibn Bashīr ?", choix: ["La droite fermée", "Les deux fermées", "La gauche fermée", "Les deux ouvertes"], bonne: 3, explication: "Par al-Ḥaṭṭāb : « أَمَّا فِي جُلُوسِهِ بَيْنَ السَّجْدَتَيْنِ فَيَضَعُهُمَا مَبْسُوطَتَيْنِ »." },
+      { q: "À quel nombre correspond la position retenue par la plupart ?", choix: ["Trente-trois", "Cinquante-trois", "Vingt-neuf", "Vingt-trois"], bonne: 2, explication: "Al-Dardīr : « صِفَةَ التِّسْعَةِ وَالْعِشْرِينَ وَهَذَا هُوَ قَوْلُ الْأَكْثَرِ »." },
+      { q: "Comment tient-on la main gauche pendant le tashahhud ?", choix: ["Fermée", "Ouverte, doigts joints, sur la cuisse", "Sur la main droite", "Levée"], bonne: 1, explication: "Al-Dardīr : « وَأَمَّا الْيُسْرَى فَيَبْسُطُهَا مَقْرُونَةَ الْأَصَابِعِ عَلَى فَخِذِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "541–542" },
+    alertes: [
+      "Matn : le « ص » de Mawāhib (569/540) porte « وَعَقْدُهُ يُمْنَاهُ … الثَّلَاثِ », comme al-Kharashī ; la fiche suit al-Dardīr pour « وَعَقْدُ يُمْنَاهُ », et Minaḥ al-Jalīl (21614/252) pour « الثَّلَاثَ ».",
+      "Al-Dardīr (21604/249) porte, dans le lemme, « مَا عَدَا السَّبَّابَةَ » pour « مَادًّا السَّبَّابَةَ », que cite al-Dasūqī : faute d'édition (n° 1015).",
+      "La liste des nombres comptés sur les doigts (Mawāhib, 569/540–541) est incomplète dans l'édition ; elle n'est pas reprise (n° 1016).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 250–251 (Shamela 21604, pages 249–250)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-51",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 51,
+    titre: "Remuer l'index sans cesse",
+    titre_ar: "وَتَحْرِيكُهَا دَائِمًا",
+    objectif: "Savoir quand et comment remuer l'index pendant le tashahhud.",
+    matn: "وَتَحْرِيكُهَا دَائِمًا",
+    regle_pratique: "Pendant tout le tashahhud, il est recommandé de remuer l'index droit de droite à gauche, sans s'arrêter ; l'avis le plus fort est de continuer jusqu'au salut.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Acte recommandé ; aucune conséquence n'est mentionnée s'il est omis."
+    },
+    explication: "Al-Dardīr : il est recommandé de remuer l'index, سَبَّابَة (sabbâba), « يَمِينًا وَشِمَالًا (دَائِمًا) فِي جَمِيعِ التَّشَهُّدِ ». Al-Dasūqī précise : pas de haut en bas.\n\nPourquoi ? Pour rester attentif : ce mouvement « يُذَكِّرُهُ أَحْوَالَ الصَّلَاةِ فَلَا يُوقِعُهُ الشَّيْطَانُ فِي سَهْوٍ » (al-Dasūqī) ; il rappelle qu'on est en prière, et Satan ne fait pas tomber dans l'oubli.\n\nJusqu'à quand ? D'après la lettre d'al-Dardīr, jusqu'à la fin du tashahhud. Mais la raison donnée veut qu'on continue jusqu'au salut (al-Dasūqī) ; al-ʿAdawī : « أَنَّ الرَّاجِحَ أَنَّهُ يُحَرِّكُهَا إلَى السَّلَامِ ».\n\nAl-Ḥaṭṭāb : c'est ce qui est rapporté de Mālik dans la ʿUtbiyya, et ce qu'Ibn al-Ḥājib et Ibn Shās donnent en premier. Ibn al-ʿArabī s'y oppose vivement : « إيَّاكُمْ وَتَحْرِيكَ أَصَابِعِكُمْ فِي التَّشَهُّدِ ».",
+    aqwal: [
+      { auteur: "Mālik, dans la ʿUtbiyya (par al-Ḥaṭṭāb)", avis: "On remue l'index sans cesse.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Le remuer est la sunna.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī (par Ibn ʿArafa, dans al-Ḥaṭṭāb)", avis: "Il ne faut pas le remuer ; le récit de la ʿUtbiyya est à écarter.", statut: "qawl" },
+      { auteur: "Yaḥyā ibn ʿUmar (par Bahrām)", avis: "Il le remuait au moment du témoignage « lā ilāha illā llāh ».", statut: "qawl" },
+      { auteur: "Al-ʿAdawī ; az-Zurqānī, d'après l'usage des savants de son temps", avis: "On le remue jusqu'au salut.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : remuer l'index de droite à gauche pendant tout le tashahhud ; jusqu'au salut selon l'avis le plus fort (al-ʿAdawī ; al-Dasūqī l'appuie).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb signale qu'Ibn Bashīr a concilié ces avis, sans dire comment."
+    ],
+    divergences: [
+      "Point à comparer — Ibn al-Qāsim. Al-Mawwāq rapporte de lui qu'on fait signe du doigt, ce qu'il comprend comme le remuer avec insistance ; Bahrām rapporte de lui qu'on tend l'index sans le remuer.",
+      "Point à comparer — jusqu'à quand. La lettre d'al-Dardīr : le temps du tashahhud ; al-Dasūqī, al-Kharashī et al-ʿAdawī : jusqu'au salut, d'après la raison de ce geste."
+    ],
+    exemple: "Assis pour le dernier tashahhud, Tarek remue doucement l'index de droite à gauche, et continue pendant la prière sur le Prophète ﷺ et ses invocations, jusqu'au salut.",
+    erreurs_frequentes: [
+      "Remuer l'index de haut en bas : il se remue de droite à gauche.",
+      "Le lever une seule fois, au témoignage : c'est un avis rapporté, mais Khalīl recommande de le remuer sans cesse.",
+      "Blâmer celui qui ne remue pas l'index : des savants de l'école sont de cet avis."
+    ],
+    termes: [
+      { ar: "سَبَّابَة", translit: "sabbâba", def: "Index, le doigt qui suit le pouce." }
+    ],
+    quiz: [
+      { q: "Selon al-Dardīr, dans quel sens remue-t-on l'index ?", choix: ["De haut en bas", "En rond", "De droite à gauche", "D'avant en arrière"], bonne: 2, explication: "« يَمِينًا وَشِمَالًا »." },
+      { q: "Pourquoi remue-t-on l'index, selon al-Dasūqī ?", choix: ["Pour saluer les anges", "Pour rester attentif à la prière", "Pour compter les invocations", "Pour se détendre la main"], bonne: 1, explication: "« يُذَكِّرُهُ أَحْوَالَ الصَّلَاةِ فَلَا يُوقِعُهُ الشَّيْطَانُ فِي سَهْوٍ »." },
+      { q: "Mise en situation : Tarek a fini le dernier tashahhud et commence ses invocations. Que fait-il de l'index, selon al-ʿAdawī ?", choix: ["Il continue de le remuer jusqu'au salut", "Il ferme la main", "Il le lève vers le ciel", "Il remue l'index gauche"], bonne: 0, explication: "« أَنَّ الرَّاجِحَ أَنَّهُ يُحَرِّكُهَا إلَى السَّلَامِ »." },
+      { q: "Quel savant met en garde contre le fait de remuer les doigts, selon al-Ḥaṭṭāb ?", choix: ["Ibn Rushd", "Ibn Shās", "Ibn al-Ḥājib", "Ibn al-ʿArabī"], bonne: 3, explication: "« إيَّاكُمْ وَتَحْرِيكَ أَصَابِعِكُمْ فِي التَّشَهُّدِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "542" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 250–251 (Shamela 21604, pages 249–250) ; témoin : Bahrām, Taḥbīr al-Mukhtaṣar (147313/304)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-06-52",
+    kitab: "sal", bab: "01", fasl: "06", ordre: 52,
+    titre: "Tourner à droite pour le salut",
+    titre_ar: "وَتَيَامُنٌ بِالسَّلَامِ",
+    objectif: "Savoir tourner la tête pour le salut de sortie, selon qu'on est imam, seul ou derrière un imam.",
+    matn: "وَتَيَامُنٌ بِالسَّلَامِ",
+    regle_pratique: "Pour le salut de sortie, l'imam et celui qui prie seul commencent face à la qibla et tournent un peu la tête à droite sur la fin du mot « ʿalaykum » ; celui qui suit l'imam dit tout le salut tourné vers la droite.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "L'imam ou celui qui prie seul, s'il salue à droite sans avoir commencé face à la qibla : son salut suffit, « فَالْمَشْهُورُ أَنَّهُ يُجْزِئُهُ » (al-Aqfahsī, par al-Ḥaṭṭāb)."
+    },
+    explication: "Le تَيَامُن (tayâmoun), c'est aller vers la droite. Al-Dardīr distingue deux cas.\n\nL'imam et celui qui prie seul tournent la tête « عِنْدَ النُّطْقِ بِالْكَافِ وَالْمِيمِ », en prononçant la fin de « ʿalaykum », assez pour que celui qui est derrière voie le côté de leur visage ; ce qui précède se dit face à la qibla.\n\nCelui qui suit l'imam « فَيَتَيَامَنُ بِجَمِيعِهِ عَلَى الْمُعْتَمَدِ » : il dit tout le salut vers la droite. Al-Dasūqī : c'est ce que dit la Mudawwana en apparence.\n\nAl-Ḥaṭṭāb cite al-Aqfahsī et Yūsuf ibn ʿUmar dans le même sens pour les deux premiers, puis Ibn al-Munayyir contre une habitude des gens : s'incliner devant soi avant de saluer, ce qui est « بِدْعَةٌ ».",
+    aqwal: [
+      { auteur: "Al-Bājī et ʿAbd al-Ḥaqq ; apparence de la Mudawwana (par al-Dasūqī)", avis: "Celui qui suit l'imam dit tout le salut vers la droite.", statut: "rajih" },
+      { auteur: "Avis rapporté par ʿIyāḍ sans attribution (dans al-Kharashī)", avis: "Celui qui suit l'imam salue comme l'imam : face à la qibla, puis un peu à droite.", statut: "qawl" },
+      { auteur: "Avis répandu, d'après al-Aqfahsī (par al-Ḥaṭṭāb)", avis: "Celui qui salue à droite sans avoir commencé face à la qibla : son salut suffit.", statut: "mashhur" },
+      { auteur: "Le livre de Muḥammad ibn Saḥnūn (par al-Aqfahsī, dans al-Ḥaṭṭāb)", avis: "Il ne suffit pas, et on refait le salut.", statut: "qawl" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Tourner à droite pour le salut est une sunna.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : l'imam et celui qui prie seul tournent la tête sur la fin de « ʿalaykum » ; celui qui suit l'imam, dès le début.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn al-Munayyir : on salue à droite en tournant légèrement la tête, sans rien faire avant ; s'incliner devant soi puis saluer est une innovation.",
+      "Al-Ḥaṭṭāb, d'après al-Jazūlī : al-Lakhmī parle d'aller à droite par la parole et par le geste ; un autre précise : sur la lettre « mīm »."
+    ],
+    divergences: [
+      "Point à comparer — ce que dit le livre d'Ibn Saḥnūn. Al-Aqfahsī, dans al-Ḥaṭṭāb : le salut ne suffit pas et se refait ; Yūsuf ibn ʿUmar, dans al-Ḥaṭṭāb : la prière est nulle.",
+      "Point à comparer — celui qui suit l'imam. Al-Ḥaṭṭāb laisse la question ouverte, d'après Yūsuf ibn ʿUmar ; al-Dardīr, al-ʿAdawī et az-Zurqānī retiennent le salut entier vers la droite. Al-Mawwāq relève qu'Ibn Yūnus ne distingue pas."
+    ],
+    exemple: "Bachir prie seul : il dit « as-salāmu ʿalay- » face à la qibla et tourne la tête à droite sur « -kum ». Le vendredi, derrière l'imam, il tourne la tête à droite dès le début du salut.",
+    erreurs_frequentes: [
+      "Baisser la tête devant soi avant de saluer : c'est une innovation.",
+      "Comme imam, tourner la tête dès le début du salut : on commence face à la qibla.",
+      "Croire la prière nulle parce qu'on a salué directement à droite : l'avis répandu est que le salut suffit."
+    ],
+    termes: [
+      { ar: "تَيَامُن", translit: "tayâmoun", def: "Commencer par la droite ; ici, faire le salut de sortie vers la droite, ce qui est une vertu." }
+    ],
+    quiz: [
+      { q: "Sur quelles lettres l'imam tourne-t-il la tête, selon al-Dardīr ?", choix: ["Le début de « as-salāmu »", "Le kāf et le mīm de « ʿalaykum »", "Il ne tourne pas la tête", "Après le salut"], bonne: 1, explication: "« عِنْدَ النُّطْقِ بِالْكَافِ وَالْمِيمِ »." },
+      { q: "Mise en situation : Bachir prie derrière l'imam. Comment dit-il le salut de sortie, selon l'avis retenu ?", choix: ["Tout entier vers la droite", "Tout entier face à la qibla", "D'abord vers la gauche", "La tête baissée"], bonne: 0, explication: "Al-Dardīr : « فَيَتَيَامَنُ بِجَمِيعِهِ عَلَى الْمُعْتَمَدِ »." },
+      { q: "Comment Ibn al-Munayyir juge-t-il le fait de s'incliner devant soi avant de saluer ?", choix: ["Comme une sunna", "Comme une obligation", "Comme un acte recommandé", "Comme une innovation"], bonne: 3, explication: "« فَذَلِكَ بِدْعَةٌ »." },
+      { q: "L'imam salue à droite sans avoir commencé face à la qibla. Qu'en dit l'avis répandu ?", choix: ["La prière est nulle", "Il refait la dernière rakʿa", "Son salut suffit", "Il refait le salut trois fois"], bonne: 2, explication: "« فَالْمَشْهُورُ أَنَّهُ يُجْزِئُهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 1, pages: "542–543" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 251 (Shamela 21604, page 250)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-127 */
 ]);
