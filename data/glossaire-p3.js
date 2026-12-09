@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.55
+/* Données — Glossaire, partie 3 — v1.56
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -89,7 +89,8 @@
    v1.52 : 1 terme de l’unité 135 (sal-01-07-10).
    v1.53 : 4 termes de l’unité 136 (sal-01-08-01a à -02).
    v1.54 : 4 termes de l’unité 137 (sal-01-08-04b à -06a) ; « اِسْتِخْلَاف » et « مَنْسِيَّة », déjà définis, restent dans les fiches seulement.
-   v1.55 : 3 termes de l’unité 138 (sal-01-08-06e et -06g). */
+   v1.55 : 3 termes de l’unité 138 (sal-01-08-06e et -06g).
+   v1.56 : 3 termes de l’unité 139 (sal-01-09-01c et -01d). */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -512,6 +513,9 @@ App.data.ajouterTermes([
   { ar: "لَيْلِيَّة", translit: "layliyya", def: "Prière de nuit : le maghrib ou le ʿishāʾ." },
   { ar: "مُتَمَاثِلَتَانِ", translit: "moutamâthilatân", def: "Deux prières semblables : la même prière, de deux jours différents." },
   { ar: "حَضَرِيَّة", translit: "hadariyya", def: "Prière de chez soi, faite complète." },
-  { ar: "سَفَرِيَّة", translit: "safariyya", def: "Prière de voyage, raccourcie à deux rakʿas." }
+  { ar: "سَفَرِيَّة", translit: "safariyya", def: "Prière de voyage, raccourcie à deux rakʿas." },
+  { ar: "زِيَادَة", translit: "ziyâda", def: "Ajout : ce qu'on fait en trop dans la prière." },
+  { ar: "قَبْلِيّ", translit: "qabliyy", def: "« D'avant » : la prosternation d'oubli faite avant le salut." },
+  { ar: "بَعْدِيّ", translit: "baʿdiyy", def: "« D'après » : la prosternation d'oubli faite après le salut." }
 /* FIN-GLOSSAIRE */
 ]);

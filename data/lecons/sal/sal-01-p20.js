@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 20 — v20.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 20 — v20.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-08 (« فَصْلٌ وَجَبَ قَضَاءُ فَائِتَةٍ مُطْلَقًا »), à partir de sal-01-08-01a (unité 136) — t. 2, p. 7 et suivantes.
@@ -19,6 +19,7 @@
            al-ʿAdawī (91/302–306), al-Mawwāq (21611/480–482), az-Zurqānī et al-Bunānī (14297/406–408), Minaḥ (21614/276–280),
            Bahrām (147313/332–335), Ibn Ghāzī (14605/80–81), at-Tawḍīḥ (14442/376–379), ash-Sharḥ aṣ-ṣaghīr et as-Sāwī
            (21607/369–373) ; anomalies n° 1071 à 1076 ; fin du faṣl sal-01-08.
+   v20.3 : unité 139 — audit des n° 1063 à 1076 : alerte n° 1068 tranchée (même page de Mawāhib, at-Tawḍīḥ 14442/376).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 136 */
@@ -693,7 +694,7 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "11–13" },
     alertes: [
-      "Sur le jour inconnu, Mawāhib (569/563) porte « مَجْهُولًا لَا فِي الْأُسْبُوعِ », où la négation ne va pas ; plus bas, la même page a « أَوْ فِي الْأُسْبُوعِ كُلِّهِ » : elle est sans doute de trop (n° 1068). La règle n'en dépend pas.",
+      "Sur le jour inconnu, Mawāhib (569/563) porte « مَجْهُولًا لَا فِي الْأُسْبُوعِ », où la négation ne va pas ; plus bas, la même page a « أَوْ فِي الْأُسْبُوعِ كُلِّهِ » : elle est de trop (n° 1068). La règle n'en dépend pas.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 268 (Shamela 21604, page 267) ; témoins : al-Kharashī et al-ʿAdawī (91/301–302) ; al-Mawwāq (21611/479–480) ; Minaḥ (21614/275–276) ; Bahrām (147313/331)."
     ],
     verification: "verifie"

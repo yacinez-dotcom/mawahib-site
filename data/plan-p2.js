@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.7 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.8 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -17,7 +17,11 @@
           Shamela 569/557–564), dont le premier découpé en quatre et le dernier en neuf, et 4 segments absents du « ص »,
           d'après le Mukhtaṣar seul (11355/43–44), Ibn Ghāzī (14605/78–81) et al-Dardīr (t. 1, p. 263–273, Shamela 21604/262–272)
           (unité 136).
-   v1.7 : titres de sal-01-08-04, -04b, -05 et -06b complétés, pour qu'ils se comprennent seuls (unité 137). */
+   v1.7 : titres de sal-01-08-04, -04b, -05 et -06b complétés, pour qu'ils se comprennent seuls (unité 137).
+   v1.8 : faṣl sal-01-09 (« فَصْلٌ سُنَّ لِسَهْوٍ »), 112 segments : 76 lemmes du « ص » de Mawāhib (t. 2, p. 14–60, Shamela 569/564–610),
+          dont le premier découpé en quatre, et 33 segments absents du « ص », d'après le Mukhtaṣar seul (11355/45–48) et al-Dardīr
+          (t. 1, p. 273–306, Shamela 21604/272–305) ; à partir de la p. 50, l'édition coupe le « ص » mot à mot : segments
+          reconstitués (unité 139). */
 App.data.completerPlan({
   kutub: [
     {
@@ -195,6 +199,125 @@ App.data.completerPlan({
                 { id: "sal-01-08-06g", titre: "Ne plus savoir si on les a manquées en voyage", titre_ar: "وَمَعَ الشَّكِّ فِي الْقَصْرِ أَعَادَ إثْرَ كُلِّ حَضَرِيَّةٍ سَفَرِيَّةً" }, /* t. 2, p. 12 */
                 { id: "sal-01-08-06h", titre: "Trois à cinq prières connues, sans savoir dans quel ordre", titre_ar: "وَثَلَاثًا كَذَلِكَ سَبْعًا وَأَرْبَعًا ثَلَاثَ عَشْرَةَ وَخَمْسًا إحْدَى وَعِشْرِينَ" }, /* t. 2, p. 12 */
                 { id: "sal-01-08-06i", titre: "Trois à cinq prières qui se suivent, sans savoir la première", titre_ar: "وَصَلَّى فِي ثَلَاثٍ مُرَتَّبَةٍ مِنْ يَوْمٍ لَا يَعْلَمُ الْأُولَى سَبْعًا وَأَرْبَعًا ثَمَانِيًا وَخَمْسًا تِسْعًا" } /* t. 2, p. 12 */
+              ]
+            },
+            /* sal-01-09 — déjà présent dans data/plan.js (titre, masāʾil vides) : ses masāʾil sont ajoutées ici */
+            {
+              id: "sal-01-09",
+              titre: "La prosternation de l'oubli",
+              masail: [
+                { id: "sal-01-09-01a", titre: "La prosternation d'oubli, pour une sunna importante oubliée", titre_ar: "سُنَّ لِسَهْوٍ وَإِنْ تَكَرَّرَ بِنَقْصِ سُنَّةٍ مُؤَكَّدَةٍ أَوْ مَعَ زِيَادَةٍ سَجْدَتَانِ قَبْلَ سَلَامِهِ" }, /* t. 2, p. 14 ; un seul segment, quatre sous-fiches */
+                { id: "sal-01-09-01b", titre: "Deux prosternations en tout, même pour plusieurs oublis", titre_ar: "وَإِنْ تَكَرَّرَ" }, /* t. 2, p. 15 */
+                { id: "sal-01-09-01c", titre: "Un oubli et un ajout dans la même prière", titre_ar: "أَوْ مَعَ زِيَادَةٍ" }, /* t. 2, p. 16 */
+                { id: "sal-01-09-01d", titre: "Deux prosternations, juste avant le salut", titre_ar: "سَجْدَتَانِ قَبْلَ سَلَامِهِ" }, /* t. 2, p. 16 */
+                { id: "sal-01-09-02", titre: "Pour la prière du vendredi : les faire à la mosquée", titre_ar: "وَبِالْجَامِعِ فِي الْجُمُعَةِ" }, /* t. 2, p. 17 */
+                { id: "sal-01-09-03", titre: "Redire le tashahhud avant de saluer", titre_ar: "وَأَعَادَ تَشَهُّدَهُ" }, /* t. 2, p. 17 */
+                { id: "sal-01-09-04", titre: "Oublier la voix haute, ou la sourate", titre_ar: "كَتَرْكِ جَهْرٍ وَسُورَةٍ بِفَرْضٍ" }, /* t. 2, p. 18 */
+                { id: "sal-01-09-04b", titre: "Oublier le tashahhud", titre_ar: "وَتَشَهُّدَيْنِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 275 */
+                { id: "sal-01-09-04c", titre: "Pour un simple ajout : après le salut", titre_ar: "وَإِلَّا فَبَعْدَهُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 275 */
+                { id: "sal-01-09-05", titre: "Douter du nombre de rakʿas et compléter", titre_ar: "كَمُتِمٍّ لِشَكٍّ" }, /* t. 2, p. 18 */
+                { id: "sal-01-09-06", titre: "Douter entre le shafʿ et le witr", titre_ar: "وَمُقْتَصِرٍ عَلَى شَفْعٍ شَكَّ أَهُوَ بِهِ أَوْ بِوَتْرٍ" }, /* t. 2, p. 19 */
+                { id: "sal-01-09-06b", titre: "Réciter à voix haute au lieu de la voix basse", titre_ar: "أَوْ تَرْكِ سِرٍّ بِفَرْضٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 276 */
+                { id: "sal-01-09-07", titre: "Celui qui doute sans cesse", titre_ar: "أَوْ اسْتَنْكَحَهُ الشَّكُّ وَلَهِيَ عَنْهُ" }, /* t. 2, p. 19 */
+                { id: "sal-01-09-08", titre: "S'attarder là où il ne le faut pas", titre_ar: "كَطُولٍ بِمَحَلٍّ لَمْ يُشْرَعْ بِهِ عَلَى الْأَظْهَرِ" }, /* t. 2, p. 20 */
+                { id: "sal-01-09-09", titre: "Les prosternations d'après le salut, même un mois plus tard", titre_ar: "وَإِنْ بَعْدَ شَهْرٍ" }, /* t. 2, p. 20 */
+                { id: "sal-01-09-10", titre: "Comment faire les prosternations d'après le salut", titre_ar: "بِإِحْرَامٍ وَتَشَهُّدٍ وَسَلَامٍ جَهْرًا" }, /* t. 2, p. 21 */
+                { id: "sal-01-09-11", titre: "Les faire avant le salut au lieu d'après, ou l'inverse", titre_ar: "وَصَحَّ إنْ قَدَّمَ أَوْ أَخَّرَ" }, /* t. 2, p. 22 */
+                { id: "sal-01-09-11b", titre: "Celui qui oublie sans cesse", titre_ar: "لَا إنْ اسْتَنْكَحَهُ السَّهْوُ وَيُصْلِحُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 278 */
+                { id: "sal-01-09-12", titre: "Douter si l'on a oublié quelque chose", titre_ar: "أَوْ شَكَّ هَلْ سَهَا" }, /* t. 2, p. 22 */
+                { id: "sal-01-09-13", titre: "Douter si l'on a salué", titre_ar: "أَوْ سَلَّمَ" }, /* t. 2, p. 23 */
+                { id: "sal-01-09-13b", titre: "Douter si l'on a fait une ou deux prosternations d'oubli", titre_ar: "أَوْ سَجَدَ وَاحِدَةً فِي شَكِّهِ فِيهِ هَلْ سَجَدَ اثْنَتَيْنِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 278 */
+                { id: "sal-01-09-13c", titre: "Ajouter une sourate dans les deux dernières rakʿas", titre_ar: "أَوْ زَادَ سُورَةً فِي أُخْرَيَيْهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 279 */
+                { id: "sal-01-09-14", titre: "Passer d'une sourate à une autre", titre_ar: "أَوْ خَرَجَ مِنْ سُورَةٍ لِغَيْرِهَا" }, /* t. 2, p. 23 */
+                { id: "sal-01-09-14b", titre: "Vomir ou avoir un renvoi malgré soi", titre_ar: "أَوْ قَاءَ غَلَبَةً أَوْ قَلَسَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 279 */
+                { id: "sal-01-09-15", titre: "Pas de prosternation pour un acte obligatoire oublié", titre_ar: "وَلَا لِفَرِيضَةٍ" }, /* t. 2, p. 23 */
+                { id: "sal-01-09-16", titre: "Pas de prosternation pour une sunna légère", titre_ar: "وَلَا غَيْرِ مُؤَكَّدَةٍ كَتَشَهُّدٍ" }, /* t. 2, p. 23 */
+                { id: "sal-01-09-16b", titre: "Un peu de voix haute ou de voix basse", titre_ar: "وَيَسِيرِ جَهْرٍ أَوْ سِرٍّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 279 */
+                { id: "sal-01-09-17", titre: "Faire entendre un verset", titre_ar: "وَإِعْلَانٍ بِكَآيَةٍ" }, /* t. 2, p. 25 */
+                { id: "sal-01-09-18", titre: "Redire la sourate à la bonne voix", titre_ar: "وَإِعَادَةِ سُورَةٍ فَقَطْ لَهُمَا" }, /* t. 2, p. 25 */
+                { id: "sal-01-09-18b", titre: "Oublier un seul takbīr", titre_ar: "وَلِتَكْبِيرَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 280 */
+                { id: "sal-01-09-19", titre: "Dire « samiʿa llāh » au lieu du takbīr, ou l'inverse", titre_ar: "وَفِي إبْدَالِهَا بِسَمِعَ اللَّهُ لِمَنْ حَمِدَهُ أَوْ عَكْسِهِ تَأْوِيلَانِ" }, /* t. 2, p. 26 */
+                { id: "sal-01-09-19b", titre: "Faire changer de côté celui qui nous suit", titre_ar: "وَلَا لِإِدَارَةِ مُؤْتَمٍّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 280 */
+                { id: "sal-01-09-20", titre: "Remettre son vêtement, ou relever la sutra tombée", titre_ar: "وَإِصْلَاحِ رِدَاءٍ أَوْ سُتْرَةٍ سَقَطَتْ" }, /* t. 2, p. 27 ; « ص » : « أَوْ سُتْرَةٍ سَقَطَتْ » */
+                { id: "sal-01-09-21", titre: "Faire quelques pas pour une sutra, un rang, un passant ou une bête", titre_ar: "أَوْ كَمَشْيِ صَفَّيْنِ لِسُتْرَةٍ أَوْ فُرْجَةٍ أَوْ دَفْعِ مَارٍّ أَوْ ذَهَابِ دَابَّتِهِ وَإِنْ بِجَنْبٍ أَوْ قَهْقَرَةً" }, /* t. 2, p. 27 */
+                { id: "sal-01-09-22", titre: "Souffler à l'imam qui s'arrête", titre_ar: "وَفَتْحٍ عَلَى إمَامِهِ إنْ وَقَفَ" }, /* t. 2, p. 27 */
+                { id: "sal-01-09-23", titre: "Se couvrir la bouche, cracher dans un tissu, se racler la gorge", titre_ar: "وَسَدِّ فِيهِ لِتَثَاؤُبٍ وَنَفْثٍ بِثَوْبٍ لِحَاجَةٍ كَتَنَحْنُحٍ" }, /* t. 2, p. 28 */
+                { id: "sal-01-09-24", titre: "Se racler la gorge sans besoin", titre_ar: "وَالْمُخْتَارُ عَدَمُ الْإِبْطَالِ بِهِ لِغَيْرِهَا" }, /* t. 2, p. 29 */
+                { id: "sal-01-09-25", titre: "Dire « subḥāna llāh » pour prévenir", titre_ar: "وَتَسْبِيحِ رَجُلٍ أَوْ امْرَأَةٍ لِضَرُورَةٍ وَلَا يُصَفِّقْنَ" }, /* t. 2, p. 29 */
+                { id: "sal-01-09-26", titre: "Parler pour corriger la prière, après le salut", titre_ar: "وَكَلَامٍ لِإِصْلَاحِهَا بَعْدَ سَلَامٍ" }, /* t. 2, p. 29 */
+                { id: "sal-01-09-27", titre: "L'imam que deux fidèles reprennent", titre_ar: "وَرَجَعَ إمَامٌ فَقَطْ لِعَدْلَيْنِ إنْ لَمْ يَتَيَقَّنْ إلَّا لِكَثْرَتِهِمْ جِدًّا" }, /* t. 2, p. 30 */
+                { id: "sal-01-09-27b", titre: "Dire « al-ḥamdu li-llāh » en éternuant", titre_ar: "وَلَا لِحَمْدِ عَاطِسٍ أَوْ مُبَشَّرٍ وَنُدِبَ تَرْكُهُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 283 */
+                { id: "sal-01-09-27c", titre: "Écouter un instant quelqu'un qui informe", titre_ar: "وَلَا لِجَائِزٍ كَإِنْصَاتٍ قَلَّ لِمُخْبِرٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 284 */
+                { id: "sal-01-09-28", titre: "Se reposer sur un pied, puis sur l'autre", titre_ar: "وَتَرْوِيحِ رِجْلَيْهِ" }, /* t. 2, p. 31 */
+                { id: "sal-01-09-29", titre: "Tuer un scorpion", titre_ar: "وَقَتْلِ عَقْرَبٍ تُرِيدُهُ" }, /* t. 2, p. 31 */
+                { id: "sal-01-09-30", titre: "Répondre à un salut par un geste", titre_ar: "وَإِشَارَةٍ لِسَلَامٍ أَوْ حَاجَةٍ" }, /* t. 2, p. 32 */
+                { id: "sal-01-09-31", titre: "Le geste en réponse à un souhait, après un éternuement", titre_ar: "لَا عَلَى مُشَمِّتٍ" }, /* t. 2, p. 33 */
+                { id: "sal-01-09-31b", titre: "Gémir de douleur", titre_ar: "كَأَنِينٍ لِوَجَعٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 284 */
+                { id: "sal-01-09-32", titre: "Pleurer de recueillement", titre_ar: "وَبُكَاءِ تَخَشُّعٍ وَإِلَّا فَكَالْكَلَامِ" }, /* t. 2, p. 33 */
+                { id: "sal-01-09-32b", titre: "Saluer quelqu'un qui prie", titre_ar: "كَسَلَامٍ عَلَى مُفْتَرِضٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 285 */
+                { id: "sal-01-09-33", titre: "Sourire", titre_ar: "وَلَا لِتَبَسُّمٍ" }, /* t. 2, p. 33 */
+                { id: "sal-01-09-33b", titre: "Faire craquer ses doigts, tourner la tête", titre_ar: "وَفَرْقَعَةِ أَصَابِعَ وَالْتِفَاتٍ بِلَا حَاجَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 285 */
+                { id: "sal-01-09-34", titre: "Avaler ce qu'on a entre les dents", titre_ar: "وَتَعَمُّدِ بَلْعِ مَا بَيْنَ أَسْنَانِهِ" }, /* t. 2, p. 33 */
+                { id: "sal-01-09-34b", titre: "Se gratter", titre_ar: "وَحَكِّ جَسَدِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 285 */
+                { id: "sal-01-09-35", titre: "Dire une formule pour se faire comprendre", titre_ar: "وَذِكْرٍ قُصِدَ التَّفْهِيمُ بِهِ بِمَحَلِّهِ وَإِلَّا بَطَلَتْ" }, /* t. 2, p. 34 */
+                { id: "sal-01-09-35b", titre: "Souffler à quelqu'un qui ne prie pas avec soi", titre_ar: "كَفَتْحٍ عَلَى مَنْ لَيْسَ مَعَهُ فِي صَلَاةٍ عَلَى الْأَصَحِّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 285 */
+                { id: "sal-01-09-36", titre: "Rire aux éclats", titre_ar: "وَبَطَلَتْ بِقَهْقَهَةٍ" }, /* t. 2, p. 34 */
+                { id: "sal-01-09-37", titre: "Celui qui rit derrière un imam", titre_ar: "وَتَمَادَى الْمَأْمُومُ إنْ لَمْ يَقْدِرْ عَلَى التَّرْكِ" }, /* t. 2, p. 35 */
+                { id: "sal-01-09-37b", titre: "Deux autres cas où l'on continue derrière l'imam", titre_ar: "كَتَكْبِيرِهِ لِلرُّكُوعِ بِلَا نِيَّةِ إحْرَامٍ وَذِكْرِ فَائِتَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 286 */
+                { id: "sal-01-09-37c", titre: "Perdre ses ablutions", titre_ar: "وَبِحَدَثٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 287 */
+                { id: "sal-01-09-38", titre: "Se prosterner pour un acte recommandé, ou pour un seul takbīr", titre_ar: "وَبِسُجُودِهِ لِفَضِيلَةٍ أَوْ لِتَكْبِيرَةٍ" }, /* t. 2, p. 35 */
+                { id: "sal-01-09-38b", titre: "Être trop gêné pour accomplir un acte de la prière", titre_ar: "وَبِمُشْغِلٍ عَنْ فَرْضٍ وَعَنْ سُنَّةٍ يُعِيدُ فِي الْوَقْتِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 288 */
+                { id: "sal-01-09-38c", titre: "Ajouter quatre rakʿas, ou deux à une prière de deux", titre_ar: "وَبِزِيَادَةِ أَرْبَعٍ كَرَكْعَتَيْنِ فِي الثُّنَائِيَّةِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 288 */
+                { id: "sal-01-09-39", titre: "Ajouter exprès une prosternation", titre_ar: "وَبِتَعَمُّدِ كَسَجْدَةٍ" }, /* t. 2, p. 36 */
+                { id: "sal-01-09-40", titre: "Souffler exprès", titre_ar: "أَوْ نَفْخٍ" }, /* t. 2, p. 36 */
+                { id: "sal-01-09-40b", titre: "Manger, boire ou vomir exprès", titre_ar: "أَوْ أَكْلٍ أَوْ شُرْبٍ أَوْ قَيْءٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 289 */
+                { id: "sal-01-09-41", titre: "Parler exprès, même sous la contrainte", titre_ar: "أَوْ كَلَامٍ وَإِنْ بِكُرْهٍ" }, /* t. 2, p. 36 */
+                { id: "sal-01-09-42", titre: "Parler pour sauver quelqu'un", titre_ar: "أَوْ وَجَبَ لِإِنْقَاذِ أَعْمَى" }, /* t. 2, p. 36 */
+                { id: "sal-01-09-43", titre: "Beaucoup parler pour corriger la prière", titre_ar: "إلَّا لِإِصْلَاحِهَا فَبِكَثِيرِهِ" }, /* t. 2, p. 37 */
+                { id: "sal-01-09-44", titre: "Saluer, manger et boire par oubli", titre_ar: "وَبِسَلَامٍ وَأَكْلٍ وَشُرْبٍ" }, /* t. 2, p. 37 ; « ص » : « وَبِسَلَامٍ » */
+                { id: "sal-01-09-44b", titre: "Manger ou boire par oubli, d'après la Mudawwana", titre_ar: "وَفِيهَا إنْ أَكَلَ أَوْ شَرِبَ انْجَبَرَ وَهَلْ اخْتِلَافٌ أَوْ لَا لِلسَّلَامِ فِي الْأُولَى أَوْ لِلْجَمْعِ تَأْوِيلَانِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 289 */
+                { id: "sal-01-09-44c", titre: "Quitter la prière en croyant avoir perdu ses ablutions", titre_ar: "وَبِانْصِرَافٍ لِحَدَثٍ ثُمَّ تَبَيَّنَ نَفْيُهُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 290 */
+                { id: "sal-01-09-45", titre: "Saluer en doutant d'avoir fini", titre_ar: "كَمُسَلِّمٍ شَكَّ فِي الْإِتْمَامِ ثُمَّ ظَهَرَ الْكَمَالُ عَلَى الْأَظْهَرِ" }, /* t. 2, p. 38 */
+                { id: "sal-01-09-46", titre: "Le retardataire qui se prosterne avec l'imam", titre_ar: "وَبِسُجُودِ الْمَسْبُوقِ مَعَ الْإِمَامِ بَعْدِيًّا أَوْ قَبْلِيًّا إنْ لَمْ يَلْحَقْ رَكْعَةً" }, /* t. 2, p. 38 */
+                { id: "sal-01-09-47", titre: "Le retardataire qui a eu une rakʿa avec l'imam", titre_ar: "وَإِلَّا سَجَدَ وَلَوْ تَرَكَ إمَامُهُ أَوْ لَمْ يُدْرِكْ مُوجِبَهُ" }, /* t. 2, p. 38 */
+                { id: "sal-01-09-47b", titre: "Le retardataire et les prosternations d'après le salut", titre_ar: "وَأَخَّرَ الْبَعْدِيَّ" }, /* t. 2, p. 40 */
+                { id: "sal-01-09-48", titre: "L'oubli de celui qui suit l'imam", titre_ar: "وَلَا سَهْوَ عَلَى مُؤْتَمٍّ حَالَةَ الْقُدْوَةِ" }, /* t. 2, p. 41 */
+                { id: "sal-01-09-49", titre: "Laisser les prosternations dues pour trois sunan", titre_ar: "وَبِتَرْكِ قَبْلِيٍّ عَنْ ثَلَاثِ سُنَنٍ وَطَالَ" }, /* t. 2, p. 42 */
+                { id: "sal-01-09-49b", titre: "Laisser les prosternations dues pour moins de trois sunan", titre_ar: "لَا أَقَلَّ فَلَا سُجُودَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 291 */
+                { id: "sal-01-09-50", titre: "S'en souvenir dans une autre prière, la première étant nulle", titre_ar: "وَإِنْ ذَكَرَهُ فِي صَلَاةٍ وَبَطَلَتْ فَكَذَاكِرِهَا" }, /* t. 2, p. 42 */
+                { id: "sal-01-09-51", titre: "Se souvenir, dans une autre prière, d'un acte manqué dans une obligatoire", titre_ar: "وَإِلَّا فَكَبَعْضٍ فَمِنْ فَرْضٍ إنْ أَطَالَ الْقِرَاءَةَ أَوْ رَكَعَ بَطَلَتْ" }, /* t. 2, p. 42 */
+                { id: "sal-01-09-52", titre: "Finir ou interrompre la seconde prière", titre_ar: "وَأَتَمَّ النَّفَلَ وَقَطَعَ غَيْرَهُ" }, /* t. 2, p. 43 */
+                { id: "sal-01-09-52b", titre: "Interrompre après une rakʿa, ou avant", titre_ar: "وَنُدِبَ الْإِشْفَاعُ إنْ عَقَدَ رَكْعَةً وَإِلَّا رَجَعَ بِلَا سَلَامٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 292 */
+                { id: "sal-01-09-52c", titre: "Quand l'acte manqué vient d'une surérogatoire", titre_ar: "وَمِنْ نَفْلٍ فِي فَرْضٍ تَمَادَى كَفِي نَفْلٍ إنْ أَطَالَهَا أَوْ رَكَعَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 292 */
+                { id: "sal-01-09-53", titre: "Laisser exprès une sunna (divergence)", titre_ar: "وَهَلْ بِتَعَمُّدِ تَرْكِ سُنَّةٍ أَوْ لَا وَلَا سُجُودَ خِلَافٌ" }, /* t. 2, p. 43 */
+                { id: "sal-01-09-53b", titre: "Laisser un pilier ou une condition", titre_ar: "وَبِتَرْكِ رُكْنٍ وَطَالَ كَشَرْطٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 293 */
+                { id: "sal-01-09-53c", titre: "Rattraper un pilier oublié", titre_ar: "وَتَدَارَكَهُ إنْ لَمْ يُسَلِّمْ وَلَمْ يَعْقِدْ رُكُوعًا وَهُوَ رَفْعُ رَأْسٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 293 */
+                { id: "sal-01-09-54", titre: "Rattraper une inclinaison oubliée", titre_ar: "إلَّا لِتَرْكِ رُكُوعٍ فَبِالِانْحِنَاءِ" }, /* t. 2, p. 44 */
+                { id: "sal-01-09-54b", titre: "Ce qu'on ne rattrape plus une fois incliné", titre_ar: "كَسِرٍّ وَتَكْبِيرِ عِيدٍ وَسَجْدَةِ تِلَاوَةٍ وَذِكْرِ بَعْضٍ وَإِقَامَةِ مَغْرِبٍ عَلَيْهِ وَهُوَ بِهَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 294 */
+                { id: "sal-01-09-55", titre: "Reprendre une prière quittée trop tôt", titre_ar: "وَبَنَى إنْ قَرُبَ وَلَمْ يَخْرُجْ مِنْ الْمَسْجِدِ بِإِحْرَامٍ وَلَمْ تَبْطُلْ بِتَرْكِهِ وَجَلَسَ لَهُ عَلَى الْأَظْهَرِ" }, /* t. 2, p. 45 */
+                { id: "sal-01-09-56", titre: "Oublier le salut : redire le tashahhud", titre_ar: "وَأَعَادَ تَارِكُ السَّلَامِ التَّشَهُّدَ" }, /* t. 2, p. 45 */
+                { id: "sal-01-09-57", titre: "Oublier le salut et se détourner de la qibla", titre_ar: "وَسَجَدَ إنْ انْحَرَفَ عَنْ الْقِبْلَةِ" }, /* t. 2, p. 46 */
+                { id: "sal-01-09-58", titre: "Oublier la première position assise : avant d'avoir quitté le sol", titre_ar: "وَرَجَعَ تَارِكُ الْجُلُوسِ الْأَوَّلِ إنْ لَمْ يُفَارِقْ الْأَرْضَ بِيَدَيْهِ وَرُكْبَتَيْهِ وَلَا سُجُودَ" }, /* t. 2, p. 46 */
+                { id: "sal-01-09-59", titre: "Oublier la première position assise : une fois levé", titre_ar: "وَإِلَّا فَلَا وَلَا تَبْطُلُ إنْ رَجَعَ وَلَوْ اسْتَقَلَّ" }, /* t. 2, p. 46 */
+                { id: "sal-01-09-60", titre: "Celui qui revient s'asseoir, et ceux qui le suivent", titre_ar: "وَتَبِعَهُ مَأْمُومُهُ وَسَجَدَ بَعْدَهُ" }, /* t. 2, p. 47 */
+                { id: "sal-01-09-61", titre: "Se lever pour une troisième rakʿa dans une surérogatoire", titre_ar: "كَنَفْلٍ لَمْ يَعْقِدْ ثَالِثَتَهُ" }, /* t. 2, p. 48 */
+                { id: "sal-01-09-61b", titre: "Compléter à quatre ; la cinquième rakʿa", titre_ar: "وَإِلَّا كَمَّلَ أَرْبَعًا وَفِي الْخَامِسَةِ مُطْلَقًا وَسَجَدَ قَبْلَهُ فِيهِمَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 296 */
+                { id: "sal-01-09-62", titre: "Oublier l'inclinaison : revenir debout", titre_ar: "وَتَارِكُ رُكُوعٍ يَرْجِعُ قَائِمًا وَنُدِبَ أَنْ يَقْرَأَ" }, /* t. 2, p. 48 */
+                { id: "sal-01-09-63", titre: "Oublier une prosternation, ou deux", titre_ar: "وَسَجْدَةٍ يَجْلِسُ لَا سَجْدَتَيْنِ" }, /* t. 2, p. 48 */
+                { id: "sal-01-09-63b", titre: "L'inclinaison d'une rakʿa et la prosternation d'une autre", titre_ar: "وَلَا يُجْبَرُ رُكُوعُ أُولَاهُ بِسُجُودِ ثَانِيَتِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 298 */
+                { id: "sal-01-09-64", titre: "Oublier quatre prosternations, une par rakʿa", titre_ar: "وَبَطَلَ بِأَرْبَعِ سَجَدَاتٍ مِنْ أَرْبَعِ رَكَعَاتٍ الْأُوَلُ" }, /* t. 2, p. 50 */
+                { id: "sal-01-09-65", titre: "La première rakʿa nulle, la deuxième prend sa place", titre_ar: "وَرَجَعَتْ الثَّانِيَةُ أُولَى بِبُطْلَانِهَا لِفَذٍّ وَإِمَامٍ" }, /* t. 2, p. 50 */
+                { id: "sal-01-09-66", titre: "Douter d'une prosternation, sans savoir de quelle rakʿa", titre_ar: "وَإِنْ شَكَّ فِي سَجْدَةٍ لَمْ يَدْرِ مَحَلَّهَا سَجَدَهَا وَفِي الْأَخِيرَةِ يَأْتِي بِرَكْعَةٍ وَقِيَامِ ثَالِثَتِهِ بِثَلَاثٍ وَرَابِعَتِهِ بِرَكْعَتَيْنِ وَتَشَهُّدٍ" }, /* t. 2, p. 50 */
+                { id: "sal-01-09-67", titre: "L'imam qui oublie une prosternation", titre_ar: "وَإِنْ سَجَدَ إمَامٌ سَجْدَةً لَمْ يُتَّبَعْ وَسُبِّحَ بِهِ فَإِذَا خِيفَ عَقْدُهُ قَامُوا فَإِذَا جَلَسَ قَامُوا كَقُعُودِهِ بِثَالِثَةٍ فَإِذَا سَلَّمَ أَتَوْا بِرَكْعَةٍ وَأَمَّهُمْ أَحَدُهُمْ وَسَجَدُوا قَبْلَهُ" }, /* t. 2, p. 51 */
+                { id: "sal-01-09-68", titre: "Être empêché de suivre l'imam : l'inclinaison", titre_ar: "وَإِنْ زُوحِمَ مُؤْتَمٌّ عَنْ رُكُوعٍ أَوْ نَعَسَ أَوْ نَحْوُهُ اتَّبَعَهُ فِي غَيْرِ الْأُولَى مَا لَمْ يَرْفَعْ مِنْ سُجُودِهَا" }, /* t. 2, p. 54 */
+                { id: "sal-01-09-68b", titre: "Être empêché de suivre l'imam : la prosternation", titre_ar: "أَوْ سَجْدَةٍ فَإِنْ لَمْ يَطْمَعْ فِيهَا قَبْلَ عَقْدِ إمَامِهِ تَمَادَى وَقَضَى رَكْعَةً وَإِلَّا سَجَدَهَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 303 */
+                { id: "sal-01-09-69", titre: "Être empêché de suivre l'imam : faut-il réparer ?", titre_ar: "وَلَا سُجُودَ عَلَيْهِ إنْ تَيَقَّنَ" }, /* t. 2, p. 56 */
+                { id: "sal-01-09-70", titre: "L'imam qui se lève pour une cinquième rakʿa", titre_ar: "وَإِنْ قَامَ إمَامٌ لِخَامِسَةٍ فَمُتَيَقِّنُ انْتِفَاءِ مُوجِبِهَا يَجْلِسُ وَإِلَّا اتَّبَعَهُ" }, /* t. 2, p. 56 */
+                { id: "sal-01-09-71", titre: "Ne pas faire ce qu'on devait derrière cet imam", titre_ar: "فَإِنْ خَالَفَ عَمْدًا بَطَلَتْ فِيهِمَا لَا سَهْوًا فَيَأْتِي الْجَالِسُ بِرَكْعَةٍ وَيُعِيدُهَا الْمُتَّبِعُ" }, /* t. 2, p. 57 */
+                { id: "sal-01-09-72", titre: "L'imam qui dit s'être levé pour une raison", titre_ar: "وَإِنْ قَالَ قُمْت لِمُوجِبٍ صَحَّتْ لِمَنْ لَزِمَهُ اتِّبَاعُهُ وَتَبِعَهُ وَلِمُقَابِلِهِ إنْ سَبَّحَ" }, /* t. 2, p. 58 */
+                { id: "sal-01-09-72b", titre: "Celui qui l'a suivi, ou non, par erreur", titre_ar: "كَمُتَّبِعٍ تَأَوَّلَ وُجُوبَهُ عَلَى الْمُخْتَارِ لَا لِمَنْ لَزِمَهُ اتِّبَاعُهُ فِي نَفْسِ الْأَمْرِ وَلَمْ يَتَّبِعْ" }, /* t. 2, p. 58 */
+                { id: "sal-01-09-73", titre: "Le retardataire et la cinquième rakʿa", titre_ar: "وَلَمْ تُجْزِ مَسْبُوقًا عَلِمَ بِخَامِسِيَّتِهَا وَهَلْ كَذَا إنْ لَمْ يَعْلَمْ أَوْ تُجْزِئُ إلَّا أَنْ يُجْمِعَ مَأْمُومُهُ عَلَى نَفْيِ الْمُوجِبِ قَوْلَانِ" }, /* t. 2, p. 59 */
+                { id: "sal-01-09-74", titre: "Ajouter exprès une cinquième rakʿa, quand on a oublié une prosternation", titre_ar: "وَتَارِكُ سَجْدَةٍ مِنْ كَأُولَاهُ لَا تُجْزِئُهُ الْخَامِسَةُ إنْ تَعَمَّدَهَا" } /* t. 2, p. 60 */
               ]
             }
           ]
