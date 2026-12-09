@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.57
+/* Données — Glossaire, partie 3 — v1.58
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -91,7 +91,8 @@
    v1.54 : 4 termes de l’unité 137 (sal-01-08-04b à -06a) ; « اِسْتِخْلَاف » et « مَنْسِيَّة », déjà définis, restent dans les fiches seulement.
    v1.55 : 3 termes de l’unité 138 (sal-01-08-06e et -06g).
    v1.56 : 3 termes de l’unité 139 (sal-01-09-01c et -01d).
-   v1.57 : 5 termes de l’unité 140 (sal-01-09-04c à -08). */
+   v1.57 : 5 termes de l’unité 140 (sal-01-09-04c à -08).
+   v1.58 : 3 termes de l’unité 143 (sal-01-09-21, -22). */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -522,6 +523,9 @@ App.data.ajouterTermes([
   { ar: "تَرْغِيمُ الشَّيْطَانِ", translit: "targhîmou ch-chaytân", def: "Humilier Satan : raison donnée à la prosternation d'oubli." },
   { ar: "يَقِين", translit: "yaqîn", def: "Certitude." },
   { ar: "اِسْتِنْكَاح", translit: "istinkâh", def: "Le fait d'être envahi par un doute ou un oubli qui revient sans cesse." },
-  { ar: "مُسْتَوْفِز", translit: "moustawfiz", def: "Celui qui s'appuie sur les mains et les genoux pour se relever." }
+  { ar: "مُسْتَوْفِز", translit: "moustawfiz", def: "Celui qui s'appuie sur les mains et les genoux pour se relever." },
+  { ar: "فُرْجَة", translit: "fourja", def: "Vide dans un rang de prière." },
+  { ar: "قَهْقَرَى", translit: "qahqarâ", def: "Marche à reculons, le visage tourné vers l'avant." },
+  { ar: "فَتْح", translit: "fath", def: "Dans la prière : souffler à l'imam la suite de sa récitation." }
 /* FIN-GLOSSAIRE */
 ]);

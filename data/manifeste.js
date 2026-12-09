@@ -1,4 +1,4 @@
-/* Données — Manifeste — v1.57 — liste des fichiers de données chargés par le socle (B0), dans l'ordre.
+/* Données — Manifeste — v1.58 — liste des fichiers de données chargés par le socle (B0), dans l'ordre.
    Ajouter un bāb = créer data/lecons/<kitab>/<kitab>-<bab>.js puis ajouter son chemin ci-dessous.
    v1.3 : tah-01 découpé en parties de moins de 200 Ko (tah-01-p1.js à tah-01-p4.js), voir docs/contrat.md §5.
    v1.4 : ajout de tah-01-p5.js (unité 11).
@@ -55,7 +55,8 @@
    v1.54 : ajout de data/lecons/sal/sal-01-p18.js (unité 129).
    v1.55 : ajout de data/lecons/sal/sal-01-p19.js (unité 133, début du faṣl sal-01-07).
    v1.56 : ajout de data/lecons/sal/sal-01-p20.js (unité 136, début du faṣl sal-01-08).
-   v1.57 : ajout de data/lecons/sal/sal-01-p21.js (unité 139, début du faṣl sal-01-09). */
+   v1.57 : ajout de data/lecons/sal/sal-01-p21.js (unité 139, début du faṣl sal-01-09).
+   v1.58 : ajout de data/lecons/sal/sal-01-p22.js (unité 143, suite du faṣl sal-01-09). */
 App.data.manifeste([
   'data/plan.js',
   'data/plan-p2.js',
@@ -120,5 +121,6 @@ App.data.manifeste([
   'data/lecons/sal/sal-01-p18.js',
   'data/lecons/sal/sal-01-p19.js',
   'data/lecons/sal/sal-01-p20.js',
-  'data/lecons/sal/sal-01-p21.js'
+  'data/lecons/sal/sal-01-p21.js',
+  'data/lecons/sal/sal-01-p22.js'
 ]);
