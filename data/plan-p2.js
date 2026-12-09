@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.4 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.5 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -11,7 +11,8 @@
    v1.3 : titre de sal-01-06-80b corrigé (« non carrée », et non « non orientée ») (unité 132).
    v1.4 : faṣl sal-01-07 (« فَصْلٌ يَجِبُ بِفَرْضٍ قِيَامٌ »), 20 segments : 10 lemmes du « ص » de Mawāhib (t. 2, p. 2–7, Shamela 569/552–557),
           dont un découpé en deux, et 9 segments absents du « ص », d'après le Mukhtaṣar seul (11355/42), Ibn Ghāzī (14605/73–74)
-          et al-Dardīr (t. 1, p. 255–262, Shamela 21604/254–261) (unité 133). */
+          et al-Dardīr (t. 1, p. 255–262, Shamela 21604/254–261) (unité 133).
+   v1.5 : titre de sal-01-07-07 revu (« de l'œil », au plus près du texte) (unité 134). */
 App.data.completerPlan({
   kutub: [
     {
@@ -156,7 +157,7 @@ App.data.completerPlan({
                 { id: "sal-01-07-05", titre: "Celui qui va mieux pendant la prière", titre_ar: "وَإِنْ خَفَّ مَعْذُورٌ انْتَقَلَ لِلْأَعْلَى" }, /* t. 2, p. 5 */
                 { id: "sal-01-07-06", titre: "Celui qui ne peut réciter la Fātiḥa debout", titre_ar: "وَإِنْ عَجَزَ عَنْ فَاتِحَةٍ قَائِمًا جَلَسَ" }, /* t. 2, p. 5 */
                 { id: "sal-01-07-06b", titre: "Celui qui ne peut plus rien faire, sinon l'intention ou un geste des yeux", titre_ar: "وَإِنْ لَمْ يَقْدِرْ إلَّا عَلَى نِيَّةٍ أَوْ مَعَ إيمَاءٍ بِطَرْفٍ فَقَالَ وَغَيْرُهُ لَا نَصَّ وَمُقْتَضَى الْمَذْهَبِ الْوُجُوبُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 261 */
-                { id: "sal-01-07-07", titre: "Se faire opérer de la cataracte, si l'on doit ensuite prier assis ou couché", titre_ar: "وَجَازَ قَدْحُ عَيْنٍ أَدَّى لِجُلُوسٍ لَا اسْتِلْقَاءٍ فَيُعِيدُ أَبَدًا وَصُحِّحَ عُذْرُهُ أَيْضًا" }, /* t. 2, p. 6 ; « ص » jusqu'à « اسْتِلْقَاءٍ » */
+                { id: "sal-01-07-07", titre: "Se faire opérer de l'œil, si l'on doit ensuite prier assis ou couché", titre_ar: "وَجَازَ قَدْحُ عَيْنٍ أَدَّى لِجُلُوسٍ لَا اسْتِلْقَاءٍ فَيُعِيدُ أَبَدًا وَصُحِّحَ عُذْرُهُ أَيْضًا" }, /* t. 2, p. 6 ; « ص » jusqu'à « اسْتِلْقَاءٍ » */
                 { id: "sal-01-07-08", titre: "Couvrir une place impure d'un tissu pur pour y prier", titre_ar: "وَلِمَرِيضٍ سَتْرُ نَجَسٍ بِطَاهِرٍ لِيُصَلِّيَ عَلَيْهِ كَالصَّحِيحِ عَلَى الْأَرْجَحِ" }, /* t. 2, p. 6 ; « ص » jusqu'à « بِطَاهِرٍ » */
                 { id: "sal-01-07-09", titre: "Prier assis une surérogatoire", titre_ar: "وَلِمُتَنَفِّلٍ جُلُوسٌ وَلَوْ فِي أَثْنَائِهَا" }, /* t. 2, p. 6 */
                 { id: "sal-01-07-10", titre: "… sauf si l'on s'est engagé à la finir debout", titre_ar: "إنْ لَمْ يَدْخُلْ عَلَى الْإِتْمَامِ" }, /* t. 2, p. 7 */

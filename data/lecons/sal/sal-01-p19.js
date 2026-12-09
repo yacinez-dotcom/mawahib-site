@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 19 — v19.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 19 — v19.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-07 (« فَصْلٌ يَجِبُ بِفَرْضٍ قِيَامٌ »), à partir de sal-01-07-01 (unité 133) — t. 2, p. 2 et suivantes.
@@ -7,6 +7,10 @@
            al-Dardīr (segments absents du « ص ») ; témoins : al-Kharashī et al-ʿAdawī (91/293–295), al-Mawwāq (21611/467–469),
            az-Zurqānī et al-Bunānī (14297/389–393), Bahrām (147313/316–319), Ibn Ghāzī (14605/73), la Mudawwana (587/59),
            at-Tawḍīḥ (14442/347, 349), al-Bayān (21751/493) ; anomalies n° 1044 à 1047.
+   v19.1 : unité 134 — sal-01-07-04c, -04d, -04e, -04f, -05, -06, -06b, -07 (Mawāhib, t. 2, p. 5–6 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 258–262) (2026-12-08) ; 04c à 04f et 06b d'après al-Dardīr (segments absents du « ص ») ; témoins : al-Kharashī et
+           al-ʿAdawī (91/296–298), al-Mawwāq (21611/469–472), az-Zurqānī et al-Bunānī (14297/393–397), Ibn Ghāzī (14605/73–76),
+           Bahrām (147313/320–322), la Mudawwana (587/59–60), at-Tawḍīḥ (14442/348–350) ; anomalies n° 1048 à 1050.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -396,4 +400,389 @@ App.data.ajouterFiches([
     verification: "verifie"
   }
   /* FIN-UNITE-133 */
+  ,
+  /* Unité 134 */
+  {
+    id: "sal-01-07-04c",
+    kitab: "sal", bab: "01", fasl: "07", ordre: 4,
+    titre: "Faire par gestes ce qu'on ne peut pas faire",
+    titre_ar: "وَأَوْمَأَ عَاجِزٌ إلَّا عَنْ الْقِيَامِ وَمَعَ الْجُلُوسِ أَوْمَأَ لِلسُّجُودِ مِنْهُ",
+    objectif: "Savoir prier par gestes quand on ne peut ni s'incliner ni se prosterner.",
+    matn: "وَأَوْمَأَ عَاجِزٌ إلَّا عَنْ الْقِيَامِ وَمَعَ الْجُلُوسِ أَوْمَأَ لِلسُّجُودِ مِنْهُ",
+    regle_pratique: "Celui qui ne peut que se tenir debout fait debout, par gestes, l'inclinaison et la prosternation, en se penchant davantage pour la prosternation ; s'il peut aussi s'asseoir, il fait debout le geste de l'inclinaison et assis celui de la prosternation.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui peut s'asseoir et ne fait pas assis le geste de la prosternation annule sa prière (al-Dasūqī)."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr, al-Dasūqī et la Mudawwana.\n\nPrier par gestes, c'est l'إِيمَاء (îmâ'). On demande à Ibn al-Qāsim, dans la Mudawwana, si ce geste se fait de la tête seule : « بَلْ يُومِئُ بِظَهْرِهِ وَبِرَأْسِهِ », du dos et de la tête.\n\nDeux cas :\n– on ne peut que se tenir debout : tout se fait debout. Le geste de la prosternation est plus bas que celui de l'inclinaison : al-Dardīr, « أَخْفَضَ مِنْ الْإِيمَاءِ لِلرُّكُوعِ » ;\n– on peut aussi s'asseoir : le geste de l'inclinaison se fait debout, celui de la prosternation assis, obligatoirement.\n\nLa règle derrière ces cas, dans at-Tawḍīḥ : « أنه لا يسقط عندنا ركن للعجز عن آخر » : ne pas pouvoir faire un pilier n'en fait pas tomber un autre. Celui qui peut s'incliner s'incline donc vraiment.\n\nCouché aussi, on fait les gestes de la tête. Mālik, dans la Mudawwana : « وَلَا يَدَعْ الْإِيمَاءَ وَإِنْ كَانَ مُضْطَجِعًا ».",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana", avis: "Celui qui ne peut ni s'incliner ni se prosterner fait debout le geste de l'inclinaison, les mains tendues vers les genoux, et assis celui de la prosternation ; s'il ne peut que se tenir debout, il fait tout debout.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Dasūqī)", avis: "S'il peut s'asseoir, il fait assis le geste des deux prosternations.", statut: "qawl" },
+      { auteur: "Les maîtres, d'après Ibn Bashīr (par al-Dasūqī)", avis: "Le geste de la première prosternation se fait debout, car on ne s'assoit pas avant elle.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : debout, tout par gestes ; si l'on peut s'asseoir, le geste des deux prosternations se fait assis.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Divergence — la première prosternation. Al-Dasūqī retient qu'on fait assis le geste des deux, et rapporte l'autre lecture ; at-Tawḍīḥ suit cette autre lecture.",
+      "Complément — viser chaque geste. Faut-il penser que tel geste vaut inclinaison ou prosternation, ou l'intention de départ suffit-elle ? Al-Dasūqī rapporte la question sans réponse."
+    ],
+    exemple: "Opéré du dos, Mourad tient debout et assis, mais ne peut pas se pencher jusqu'au bout. Debout, il baisse le dos et la tête pour l'inclinaison ; puis il s'assoit et se penche un peu plus bas pour chaque prosternation.",
+    erreurs_frequentes: [
+      "Prier entièrement assis, alors qu'on tient debout, parce qu'on ne peut pas se prosterner.",
+      "Faire le même geste pour l'inclinaison et pour la prosternation.",
+      "Ne plus bouger la tête parce qu'on est couché."
+    ],
+    termes: [
+      { ar: "إِيمَاء", translit: "îmâ'", def: "Geste qui remplace un acte qu'on ne peut pas accomplir." }
+    ],
+    quiz: [
+      { q: "Comment se prosterne celui qui ne peut que se tenir debout ?", choix: ["Il saute la prosternation", "Par un geste, debout", "Par un geste, assis", "Par un geste, couché"], bonne: 1, explication: "La Mudawwana : s'il ne peut que se tenir debout, il fait tout debout, par gestes." },
+      { q: "Comment distingue-t-il ses deux gestes ?", choix: ["Par la voix", "Par le regard", "Par la main droite", "Il se penche plus bas pour la prosternation"], bonne: 3, explication: "Al-Dardīr : « أَخْفَضَ مِنْ الْإِيمَاءِ لِلرُّكُوعِ »." },
+      { q: "Mise en situation : Mourad tient debout et assis, mais ne peut ni s'incliner ni se prosterner. Comment fait-il le geste de la prosternation ?", choix: ["Assis", "Debout", "Couché", "Comme il préfère"], bonne: 0, explication: "Khalīl : « وَمَعَ الْجُلُوسِ أَوْمَأَ لِلسُّجُودِ مِنْهُ »." },
+      { q: "Avec quoi fait-on le geste, d'après la Mudawwana ?", choix: ["Les yeux seulement", "Les mains seulement", "Le dos et la tête", "Les épaules"], bonne: 2, explication: "« بَلْ يُومِئُ بِظَهْرِهِ وَبِرَأْسِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "4–5" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/554–555) ; matn d'après al-Dardīr (21604/257–258), al-Kharashī (91/296) et Ibn Ghāzī (14605/73). La référence donne les pages des segments voisins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 258–259 (Shamela 21604, pages 257–258) ; témoins : la Mudawwana, t. 1, p. 171–172 (587/59–60) ; at-Tawḍīḥ (14442/348) ; al-Mawwāq (21611/469)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-07-04d",
+    kitab: "sal", bab: "01", fasl: "07", ordre: 4,
+    titre: "Se pencher autant qu'on peut ? Se prosterner sur le nez ? (interprétations)",
+    titre_ar: "وَهَلْ يَجِبُ فِيهِ الْوُسْعُ وَيُجْزِئُ إنْ سَجَدَ عَلَى أَنْفِهِ تَأْوِيلَانِ",
+    objectif: "Connaître deux questions discutées sur la prière par gestes.",
+    matn: "وَهَلْ يَجِبُ فِيهِ الْوُسْعُ وَيُجْزِئُ إنْ سَجَدَ عَلَى أَنْفِهِ تَأْوِيلَانِ",
+    regle_pratique: "Celui qui prie par gestes se penche autant qu'il peut : pour les uns c'est obligatoire, pour les autres un simple geste suffit ; celui dont le front est blessé fait un geste sans poser le nez au sol, et s'il l'y pose, on diverge sur la validité.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Se pencher moins qu'on ne peut, exprès ou par ignorance : prière nulle, mais selon la première interprétation seulement."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī. Chaque question a deux réponses : « تَأْوِيلَانِ » (ta'wîlâni), deux interprétations.\n\n1. Jusqu'où se pencher ? Le وُسْع (wousʿ), c'est tout ce dont on est capable.\n– Première réponse : il faut aller au bout de ce qu'on peut. Al-Dardīr : « حَتَّى لَوْ قَصَّرَ عَنْهُ بَطَلَتْ », en faire moins annule la prière.\n– Seconde réponse : un geste suffit, mais celui de la prosternation doit se distinguer de celui de l'inclinaison.\n\n2. Le front blessé. Ibn al-Qāsim, dans la Mudawwana, cité par al-Mawwāq : « فَلْيُومِئْ وَلَا يَسْجُدْ عَلَى أَنْفِهِ », qu'il fasse un geste, sans se prosterner sur le nez. Et s'il l'a fait ?\n– Ashhab : c'est valable. Pour certains, Ibn al-Qāsim ne dit pas autre chose : se pencher jusqu'à toucher le sol, c'est un geste de plus, non de moins.\n– Pour d'autres, Ibn al-Qāsim dit le contraire : ce malade devait faire un geste, et il ne l'a pas fait.",
+    aqwal: [
+      { auteur: "Version rapportée par Ibn Shaʿbān (dans al-Kharashī)", avis: "Il faut se pencher autant qu'on peut.", statut: "qawl" },
+      { auteur: "Al-Lakhmī et al-Māzarī, d'après la Mudawwana (par al-Kharashī)", avis: "Un geste suffit, sans aller au bout de ses capacités.", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim, dans la Mudawwana (par al-Mawwāq)", avis: "Celui dont le front est blessé fait un geste, sans se prosterner sur le nez.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Dasūqī)", avis: "S'il s'est prosterné sur le nez, c'est valable.", statut: "qawl" }
+    ],
+    muatamad: "Non tranché : al-Dardīr donne deux interprétations pour chaque question. Sur le nez, al-Dasūqī signale que certains retiennent pour la pratique que ce n'est pas valable.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — jusqu'où se pencher. Khalīl, dans at-Tawḍīḥ, juge plus juste qu'on se penche autant qu'on peut, car c'est plus proche de l'acte remplacé.",
+      "Point à comparer — le nez. Le texte d'Ibn Yūnus cité par al-Mawwāq préfère l'idée qu'Ibn al-Qāsim et Ashhab sont d'accord. Al-Dasūqī juge qu'ils le sont si le malade voulait faire un geste, non se prosterner vraiment sur le nez.",
+      "Complément — le mot « interprétations ». Al-Dasūqī, d'après al-Bunānī : sur la première question, ce sont deux avis d'al-Lakhmī, non deux lectures de la Mudawwana."
+    ],
+    exemple: "Rachid a le front couvert de plaies. Il ne pose pas le nez au sol : assis, il se penche aussi bas qu'il le peut. Il agit ainsi comme le veulent les deux réponses à chaque question.",
+    erreurs_frequentes: [
+      "Remuer à peine la tête, alors qu'on peut se pencher davantage.",
+      "Se prosterner sur le nez seul quand le front est blessé.",
+      "Présenter une seule des réponses comme celle de toute l'école."
+    ],
+    termes: [
+      { ar: "وُسْع", translit: "wousʿ", def: "Capacité : tout ce dont on est capable." },
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations »." }
+    ],
+    quiz: [
+      { q: "Jusqu'où se pencher ? Que juge plus juste Khalīl, dans at-Tawḍīḥ ?", choix: ["Un clin d'œil suffit", "Il ne faut pas se pencher", "Il faut toucher le sol", "Autant qu'on peut"], bonne: 3, explication: "C'est plus proche de l'acte remplacé, dit-il." },
+      { q: "Pour ceux à qui un simple geste suffit, quelle condition reste exigée ?", choix: ["Que les deux gestes se distinguent", "Qu'ils soient identiques", "Qu'on ferme les yeux", "Qu'on lève les mains"], bonne: 0, explication: "Al-Dardīr : il faut distinguer l'inclinaison de la prosternation." },
+      { q: "Mise en situation : Rachid a le front blessé, mais le nez intact. Que fait-il, d'après Ibn al-Qāsim ?", choix: ["Il pose le nez au sol", "Il pose la joue au sol", "Il fait un geste, sans poser le nez", "Il saute la prosternation"], bonne: 2, explication: "« فَلْيُومِئْ وَلَا يَسْجُدْ عَلَى أَنْفِهِ »." },
+      { q: "S'il a tout de même posé le nez, que dit Ashhab ?", choix: ["Sa prière est nulle", "C'est valable", "Il refait dans le temps", "Il se prosterne pour l'oubli"], bonne: 1, explication: "Al-Dasūqī : « فَقَالَ أَشْهَبُ يُجْزِئُهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "4–5" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/554–555) ; matn d'après al-Dardīr (21604/258), al-Kharashī (91/296) et Ibn Ghāzī (14605/73). La référence donne les pages des segments voisins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 259 (Shamela 21604, page 258) ; témoins : al-Mawwāq (21611/469), az-Zurqānī et al-Bunānī (14297/394), at-Tawḍīḥ (14442/350), Bahrām (147313/320–321)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-07-04e",
+    kitab: "sal", bab: "01", fasl: "07", ordre: 4,
+    titre: "Les mains, le turban, dans la prosternation par gestes (interprétations)",
+    titre_ar: "وَهَلْ يُومِئُ بِيَدَيْهِ أَوْ يَضَعُهُمَا عَلَى الْأَرْضِ وَهُوَ الْمُخْتَارُ كَحَسْرِ عِمَامَتِهِ بِسُجُودٍ تَأْوِيلَانِ",
+    objectif: "Savoir que faire de ses mains et de son turban quand on se prosterne par gestes.",
+    matn: "وَهَلْ يُومِئُ بِيَدَيْهِ أَوْ يَضَعُهُمَا عَلَى الْأَرْضِ وَهُوَ الْمُخْتَارُ كَحَسْرِ عِمَامَتِهِ بِسُجُودٍ تَأْوِيلَانِ",
+    regle_pratique: "Celui qui se prosterne par gestes dégage son front du turban : c'est obligatoire ; quant aux mains, al-Lakhmī a choisi de les poser au sol si l'on est assis et qu'on le peut, sinon de les tendre vers le sol, et d'autres n'en demandent rien.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Front non dégagé : prière nulle, sauf si ce qui le couvre est léger (al-Dasūqī). Mains : les textes lus ne disent pas la prière nulle."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr, al-Dasūqī et al-Kharashī.\n\nLes mains. Celui qui prie normalement les pose au sol pour se prosterner. Et celui qui ne fait qu'un geste ?\n– Première réponse, celle d'al-Lakhmī, que Khalīl désigne par « وَهُوَ الْمُخْتَارُ » : assis, il les pose au sol s'il le peut ; s'il ne le peut pas, ou s'il fait le geste debout, il les tend vers le sol.\n– Seconde réponse, celle d'Abū ʿImrān : il n'en fait rien ; assis, il les laisse sur les genoux. Al-Dasūqī en donne la raison : on pose les mains au sol parce qu'on y pose le front, et lui ne l'y pose pas.\n\nLe turban. Là, tous sont d'accord : le front doit être dégagé. Al-Dasūqī : « لِأَنَّهُ لَوْ لَمْ يَحْسُرُهَا لَكَانَ مُومِئًا بِهَا لَا بِجَبْهَتِهِ » : sinon, c'est le turban qui ferait le geste, non le front.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Dardīr et al-Dasūqī)", avis: "Les mains au sol si l'on est assis et qu'on le peut ; sinon, tendues vers le sol.", statut: "qawl" },
+      { auteur: "Abū ʿImrān (par al-Dasūqī) et Ibn Nāfiʿ (par al-Kharashī)", avis: "On ne fait rien de ses mains.", statut: "qawl" }
+    ],
+    muatamad: "Pour le turban, confirmé : dégager le front est obligatoire (al-Dardīr et al-Dasūqī). Pour les mains, al-Dardīr donne les deux interprétations, la première étant le choix d'al-Lakhmī.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Divergence — chez ceux qui demandent d'utiliser les mains. Al-Dasūqī : pour les uns c'est obligatoire, pour les autres recommandé.",
+      "Complément — le geste de l'inclinaison. Al-Dasūqī : debout, on tend les mains vers les genoux ; assis, on les y pose, sans divergence.",
+      "Complément — le mot « interprétations ». Al-Dasūqī, d'après al-Bunānī : ce sont deux avis de savants tardifs ; Khalīl aurait dû dire « hésitation » (taraddud)."
+    ],
+    exemple: "Hassan prie assis et ne peut pas poser le front au sol. Il remonte son turban pour dégager son front, se penche, et pose les mains au sol devant lui.",
+    erreurs_frequentes: [
+      "Garder le front couvert d'un turban épais en pensant qu'un geste n'en souffre pas.",
+      "Blâmer celui qui garde les mains sur les genoux : c'est aussi un avis de l'école."
+    ],
+    termes: [
+      { ar: "عِمَامَة", translit: "ʿimâma", def: "Turban." }
+    ],
+    quiz: [
+      { q: "Assis, où al-Lakhmī fait-il mettre les mains pour le geste de la prosternation ?", choix: ["Au sol, si l'on peut", "Sur la tête", "Le long du corps", "Derrière le dos"], bonne: 0, explication: "Al-Dardīr : « يَضَعُهُمَا عَلَى الْأَرْضِ »." },
+      { q: "Pourquoi l'autre avis ne demande-t-il rien des mains ?", choix: ["Cela fatigue le malade", "Les mains sont impures", "Les mains suivent le front, qui ne touche pas le sol", "La prière est déjà finie"], bonne: 2, explication: "Al-Dasūqī : on pose les mains au sol parce qu'on y pose le front." },
+      { q: "Mise en situation : Hassan prie par gestes, le front couvert d'un turban épais. Que doit-il faire ?", choix: ["Rien", "Dégager son front", "Poser le turban au sol", "Serrer le turban"], bonne: 1, explication: "Al-Dardīr : « فَيَجِبُ عَلَيْهِ حَسْرُهَا »." },
+      { q: "Assis, où met-on les mains pour le geste de l'inclinaison ?", choix: ["Au sol", "Sur la poitrine", "Sur les épaules", "Sur les genoux"], bonne: 3, explication: "Al-Dasūqī : « وَضَعَهُمَا عَلَى رُكْبَتَيْهِ مِنْ غَيْرِ خِلَافٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "4–5" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/554–555) ; matn d'après al-Dardīr (21604/258–259), al-Kharashī (91/296) et Ibn Ghāzī (14605/73). La référence donne les pages des segments voisins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 259–260 (Shamela 21604, pages 258–259) ; témoins : al-Bunānī (14297/394–395), Bahrām (147313/322), at-Tawḍīḥ (14442/348)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-07-04f",
+    kitab: "sal", bab: "01", fasl: "07", ordre: 4,
+    titre: "Celui qui, une fois prosterné, ne peut plus se relever",
+    titre_ar: "وَإِنْ قَدَرَ عَلَى الْكُلِّ وَإِنْ سَجَدَ لَا يَنْهَضُ أَتَمَّ رَكْعَةً ثُمَّ جَلَسَ",
+    objectif: "Savoir comment prier quand on ne peut plus se remettre debout après la prosternation.",
+    matn: "وَإِنْ قَدَرَ عَلَى الْكُلِّ وَإِنْ سَجَدَ لَا يَنْهَضُ أَتَمَّ رَكْعَةً ثُمَّ جَلَسَ",
+    regle_pratique: "Celui qui peut tout faire, mais ne pourrait plus se remettre debout après s'être prosterné, fait la première rakʿa en entier, debout, puis finit sa prière assis.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Les textes lus ne précisent pas le statut de la prière de celui qui suit l'autre avis."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\nCe fidèle doit choisir : rester debout, ou se prosterner. S'il se prosterne, il perd la station debout pour les rakʿas suivantes ; s'il reste debout, il perd la prosternation.\n\nKhalīl retient la prosternation. Al-Dardīr : « لِأَنَّ السُّجُودَ أَعْظَمُ مِنْ الْقِيَامِ », elle compte plus que la station debout. Donc une rakʿa complète, puis le reste assis ; al-Dasūqī précise : en s'inclinant et en se prosternant depuis la position assise.\n\nUn autre avis : il prie debout et s'incline, mais ne fait qu'un geste pour la prosternation, sauf à la dernière rakʿa, où il se prosterne vraiment. Al-Dasūqī compare : le premier avis fait perdre trois stations debout, le second les prosternations de trois rakʿas.",
+    aqwal: [
+      { auteur: "Al-Lakhmī, at-Tūnisī et Ibn Yūnus (par al-Dasūqī)", avis: "Une rakʿa complète, puis le reste assis.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (al-Dardīr)", avis: "Debout, avec un geste pour la prosternation, sauf à la dernière rakʿa.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : il fait la première rakʿa en entier, puis finit assis ; l'autre avis est donné en « on a dit ».",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Complément — l'autre avis. Al-Bunānī : at-Tawḍīḥ y ajoute un geste pour l'inclinaison ; c'est une erreur, on s'incline vraiment."
+    ],
+    exemple: "Zineb, très âgée, prie debout, mais une fois au sol, elle ne peut plus se relever. Pour le ẓuhr, elle fait la première rakʿa normalement, puis les trois autres assise, en s'inclinant et en se prosternant depuis cette position.",
+    erreurs_frequentes: [
+      "Prier toute la prière assis parce qu'on sait qu'on ne pourra pas se relever.",
+      "Renoncer à la prosternation pour rester debout."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Que fait celui qui ne pourrait plus se relever après la prosternation ?", choix: ["Il prie assis dès le début", "Il prie couché", "Une rakʿa complète, puis le reste assis", "Il ne se prosterne jamais"], bonne: 2, explication: "Khalīl : « أَتَمَّ رَكْعَةً ثُمَّ جَلَسَ »." },
+      { q: "Pourquoi, selon al-Dardīr ?", choix: ["La station debout fatigue", "La prosternation compte plus que la station debout", "La première rakʿa est la plus longue", "La position assise est plus humble"], bonne: 1, explication: "« لِأَنَّ السُّجُودَ أَعْظَمُ مِنْ الْقِيَامِ »." },
+      { q: "Que fait-on de la prosternation, dans l'autre avis ?", choix: ["On la fait à chaque rakʿa", "On la fait à la première rakʿa", "On ne la fait jamais", "Un geste, sauf à la dernière rakʿa"], bonne: 3, explication: "Al-Dardīr : « إلَّا الْأَخِيرَةَ فَيَرْكَعُ وَيَسْجُدُ فِيهَا »." },
+      { q: "Mise en situation : Zineb ne peut plus se relever une fois au sol. Comment prie-t-elle la deuxième rakʿa du ẓuhr, d'après Khalīl ?", choix: ["Assise", "Debout", "Couchée", "Elle recommence la première"], bonne: 0, explication: "Elle a fait une rakʿa complète ; elle finit assise." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "4–5" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/554–555) ; matn d'après al-Dardīr (21604/259), al-Kharashī (91/297) et Ibn Ghāzī (14605/73). La référence donne les pages des segments voisins.",
+      "L'édition d'al-Dardīr (21604/259) porte « لِكُلٍّ » devant « إنْ سَجَدَ » ; al-Dasūqī, qui le cite, a « وَلَكِنْ » (n° 1050).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 260 (Shamela 21604, page 259) ; témoins : al-Mawwāq (21611/470), al-Bunānī (14297/395)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-07-05",
+    kitab: "sal", bab: "01", fasl: "07", ordre: 5,
+    titre: "Celui qui va mieux pendant la prière",
+    titre_ar: "وَإِنْ خَفَّ مَعْذُورٌ انْتَقَلَ لِلْأَعْلَى",
+    objectif: "Savoir que faire quand on retrouve ses forces, ou qu'on les perd, en pleine prière.",
+    matn: "وَإِنْ خَفَّ مَعْذُورٌ انْتَقَلَ لِلْأَعْلَى",
+    regle_pratique: "Celui qui va mieux pendant sa prière prend la position plus haute dont il redevient capable, et continue sans recommencer ; s'il reste, par exemple, assis alors qu'il peut se tenir debout, sa prière est nulle.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Rester dans la position plus basse : prière nulle, sauf là où l'ordre n'est que recommandé, comme entre le côté gauche et le côté droit."
+    },
+    explication: "« مَعْذُورٌ », celui qui a une excuse : il prie assis, couché ou par gestes. S'il va mieux, l'excuse tombe. Al-Ḥaṭṭāb : « لِأَنَّهُ لَمَّا زَالَ الْعُذْرُ عَنْهُ وَجَبَ أَنْ يَأْتِيَ بِالْأَصْلِ » : il doit revenir à la règle de départ.\n\nAl-Dardīr précise : c'est obligatoire là où l'ordre des positions l'est (de couché à assis, par exemple), et recommandé là où il n'est que recommandé (du côté gauche au côté droit).\n\nQuand le fait-il ? Al-Jawāhir, cité par al-Ḥaṭṭāb : pendant la récitation, « فَلْيُبَادِرْ إلَى الْقِيَامِ », qu'il se lève aussitôt ; s'il va mieux après l'avoir finie, il se lève pour descendre vers l'inclinaison.\n\nL'inverse aussi. Ibn al-Qāsim, dans la Mudawwana, cité par al-Mawwāq : celui qui commence debout et tombe malade finit assis, et c'est valable.\n\nAprès la prière, rien à refaire : voir la fiche sal-01-07-01b.",
+    aqwal: [
+      { auteur: "L'école (al-Ḥaṭṭāb)", avis: "Il passe à la position plus haute et continue.", statut: "non_precise" },
+      { auteur: "Avis déduit, rapporté sans attribution (al-Ḥaṭṭāb)", avis: "Il recommence sa prière.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : il passe à la position plus haute ; sinon la prière est nulle, là où c'est obligatoire.",
+    tarjih_hattab: "Finir dans la position plus basse n'est pas valable : al-Ḥaṭṭāb le tient pour certain (« وَهَذَا لَا شَكَّ فِيهِ »), bien que certains aient hésité faute de texte explicite.",
+    tanbihat: [],
+    divergences: [
+      "Divergence — d'assis sans appui à debout appuyé. Al-Dasūqī : recommandé si l'on suit al-Dardīr ; obligatoire, sous peine de nullité, si l'on suit al-Bunānī (voir la fiche 02b).",
+      "Complément — le naufragé. Az-Zurqānī rapporte d'Ashhab que celui qui a prié par gestes dans l'eau refait dans le temps une fois sauvé, à la différence du malade guéri."
+    ],
+    exemple: "Prise de vertige, Lina a commencé le ʿaṣr assise. À la deuxième rakʿa, le malaise passe : elle se lève et continue debout, sans recommencer.",
+    erreurs_frequentes: [
+      "Finir assis « parce qu'on a commencé assis ».",
+      "Recommencer la prière depuis le début.",
+      "Quitter la prière parce qu'un malaise oblige à s'asseoir."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Que fait celui qui va mieux pendant sa prière ?", choix: ["Il finit comme il a commencé", "Il recommence", "Il salue aussitôt", "Il prend la position plus haute et continue"], bonne: 3, explication: "Khalīl : « انْتَقَلَ لِلْأَعْلَى »." },
+      { q: "S'il reste assis alors qu'il peut de nouveau se tenir debout ?", choix: ["Sa prière est nulle", "Elle est valide", "C'est seulement réprouvé", "Il se prosterne pour l'oubli"], bonne: 0, explication: "Al-Dasūqī : « فَإِنْ لَمْ يَنْتَقِلْ بَطَلَتْ صَلَاتُهُ فِيمَا وَجَبَ »." },
+      { q: "Mise en situation : Lina récite la Fātiḥa assise, à cause d'un vertige ; soudain, le malaise passe. Que fait-elle ?", choix: ["Elle finit la rakʿa assise", "Elle se lève aussitôt", "Elle recommence la prière", "Elle attend le tashahhud"], bonne: 1, explication: "Al-Jawāhir, par al-Ḥaṭṭāb : « فَلْيُبَادِرْ إلَى الْقِيَامِ »." },
+      { q: "Que fait celui qui tombe malade alors qu'il priait debout ?", choix: ["Il s'arrête", "Il recommence assis", "Il finit assis", "Il reste debout à tout prix"], bonne: 2, explication: "La Mudawwana, par al-Mawwāq : « أَتَمَّ جَالِسًا وَأَجْزَأَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "5" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 260 (Shamela 21604, page 259) ; témoins : al-Kharashī (91/297), al-Mawwāq (21611/470), az-Zurqānī (14297/395)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-07-06",
+    kitab: "sal", bab: "01", fasl: "07", ordre: 6,
+    titre: "Celui qui ne peut réciter la Fātiḥa debout",
+    titre_ar: "وَإِنْ عَجَزَ عَنْ فَاتِحَةٍ قَائِمًا جَلَسَ",
+    objectif: "Savoir partager sa récitation entre la station debout et la position assise.",
+    matn: "وَإِنْ عَجَزَ عَنْ فَاتِحَةٍ قَائِمًا جَلَسَ",
+    regle_pratique: "Celui qui ne peut pas réciter toute la Fātiḥa debout dit le takbīr d'entrée debout, récite debout ce qu'il peut, s'assoit pour le reste, puis se relève pour s'incliner s'il en est capable.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Les textes lus ne précisent pas le statut de la prière de celui qui fait autrement."
+    },
+    explication: "Un vertige, par exemple, empêche de réciter la Fātiḥa debout jusqu'au bout, mais on peut la réciter assis. On s'assoit donc. Al-Dardīr : « لِأَنَّ الْقِيَامَ كَانَ لَهَا ثُمَّ يَقُومُ لِيَرْكَعَ » : la station debout était due pour elle ; ensuite, on se lève pour s'incliner.\n\nAttention à ne pas lire trop vite. Les mots de Khalīl semblent dire que la station debout tombe tout à fait, même pour le takbīr d'entrée. Ibn Farḥūn, cité par al-Ḥaṭṭāb, répond : « وَلَيْسَ كَذَلِكَ », il n'en est rien.\n\nIl en va de même pour celui qui ne sait pas la Fātiḥa par cœur et peut la lire, assis, dans un exemplaire du Coran (al-Dasūqī).\n\nEt la sourate ? Celui qui peut réciter la Fātiḥa debout, mais pas la sourate, la laisse, et s'incline juste après la Fātiḥa (al-Kharashī).",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "Il s'assoit.", statut: "mashhur" },
+      { auteur: "Avis rapporté par Ibn Farḥūn (dans al-Ḥaṭṭāb)", avis: "Il prie debout sans la réciter, et s'assoit à la dernière rakʿa pour la réciter.", statut: "shadh" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "Il fait ce qu'il peut, debout ou en récitant, et le reste tombe.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Celui qui ne tient pas debout toute la Fātiḥa s'assoit pour la finir ; rien ne tombe.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : le takbīr d'entrée debout, la Fātiḥa assis, puis debout pour l'inclinaison.",
+    tarjih_hattab: "Al-Ḥaṭṭāb conclut que celui qui peut en réciter une partie debout y est tenu, et qu'il finit assis ; puis, s'il peut se lever, « فَيَجِبُ عَلَيْهِ الْقِيَامُ لِيَأْتِيَ بِالرُّكُوعِ », il doit se lever pour s'incliner.",
+    tanbihat: [
+      "Al-Lakhmī, cité par al-Ḥaṭṭāb : celui qui peut se tenir debout, mais sans pouvoir réciter, prie assis."
+    ],
+    divergences: [
+      "Complément — plus faible encore. Al-ʿAdawī et al-Dasūqī : celui qui ne peut la réciter que couché se couche pour elle."
+    ],
+    exemple: "Convalescent, Anis dit le takbīr debout et commence la Fātiḥa. Au troisième verset, la tête lui tourne : il s'assoit, la termine, puis se relève pour s'incliner.",
+    erreurs_frequentes: [
+      "Faire assis le takbīr d'entrée, alors qu'on peut le dire debout.",
+      "Sauter la fin de la Fātiḥa pour rester debout.",
+      "S'incliner depuis la position assise, alors qu'on peut se relever."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Que fait celui qui ne peut réciter la Fātiḥa debout ?", choix: ["Il ne la récite pas", "Il s'assoit pour la réciter", "Il la remplace par une invocation", "Il la récite dans son cœur"], bonne: 1, explication: "Khalīl : « جَلَسَ »." },
+      { q: "Comment dit-il le takbīr d'entrée, s'il le peut ?", choix: ["Assis", "Couché", "Debout", "Il ne le dit pas"], bonne: 2, explication: "Ibn Farḥūn, par al-Ḥaṭṭāb : la station debout ne tombe pas pour le takbīr." },
+      { q: "Mise en situation : au troisième verset de la Fātiḥa, un vertige oblige Anis à s'asseoir. Que fait-il ?", choix: ["Il la finit assis, puis se relève pour s'incliner s'il peut", "Il recommence sa prière", "Il saute le reste et s'incline", "Il salue et prie plus tard"], bonne: 0, explication: "Al-Dardīr : « ثُمَّ يَقُومُ لِيَرْكَعَ »." },
+      { q: "Et celui qui peut réciter debout la Fātiḥa, mais pas la sourate ?", choix: ["Il s'assoit pour la sourate", "Il se couche", "Il recommence la Fātiḥa", "Il s'incline juste après la Fātiḥa"], bonne: 3, explication: "Al-Kharashī : il laisse la sourate et s'incline après la Fātiḥa." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "5–6" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 260–261 (Shamela 21604, pages 259–260) ; témoins : al-Kharashī et al-ʿAdawī (91/297), al-Mawwāq (21611/470–471), al-Bunānī (14297/395–396)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-07-06b",
+    kitab: "sal", bab: "01", fasl: "07", ordre: 6,
+    titre: "Celui qui ne peut plus rien faire, sinon l'intention ou un geste des yeux",
+    titre_ar: "وَإِنْ لَمْ يَقْدِرْ إلَّا عَلَى نِيَّةٍ أَوْ مَعَ إيمَاءٍ بِطَرْفٍ فَقَالَ وَغَيْرُهُ لَا نَصَّ وَمُقْتَضَى الْمَذْهَبِ الْوُجُوبُ",
+    objectif: "Savoir ce qui reste de la prière pour celui qui ne peut plus bouger.",
+    matn: "وَإِنْ لَمْ يَقْدِرْ إلَّا عَلَى نِيَّةٍ أَوْ مَعَ إيمَاءٍ بِطَرْفٍ فَقَالَ وَغَيْرُهُ لَا نَصَّ وَمُقْتَضَى الْمَذْهَبِ الْوُجُوبُ",
+    regle_pratique: "Celui qui ne peut plus bouger que les yeux prie par l'intention et par ce mouvement ; celui à qui il ne reste que l'intention prie par elle seule : l'école n'a pas de texte explicite, mais l'obligation de prier découle de ses principes.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "D'après ce qui est retenu, la prière reste due."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\n« فَقَالَ », « il a dit », sans nom : il s'agit d'al-Māzarī ; « وَغَيْرُهُ », « et un autre », est Ibn Bashīr (al-Dardīr).\n\nCelui qui peut encore bouger les yeux (طَرْف, tarf). Al-Māzarī, cité par al-Dasūqī : « يُومِئُ بِطَرْفِهِ وَحَاجِبِهِ وَيَكُونُ مُصَلِّيًا بِهِ مَعَ النِّيَّةِ » : il prie d'un mouvement des yeux et des sourcils, avec l'intention. Ibn Bashīr va plus loin : il prie en bougeant ce qu'il peut, sans divergence.\n\nCelui à qui il ne reste que l'intention. Ibn Bashīr ne trouve pas de texte dans l'école. Il rapporte qu'ash-Shāfiʿī l'oblige à viser la prière, qu'Abū Ḥanīfa l'en dispense, et juge le premier avis plus prudent.\n\nQue fait-il alors ? Al-Dasūqī : « قَصْدِ الصَّلَاةِ وَمُلَاحَظَةِ أَجْزَائِهَا بِقَلْبِهِ » : il vise la prière et en suit les parties dans son cœur.",
+    aqwal: [
+      { auteur: "Al-Māzarī (par al-Dasūqī)", avis: "Celui qui peut bouger les yeux prie ainsi, avec l'intention : c'est ce qui découle de l'école.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Dasūqī)", avis: "Celui qui n'a que l'intention : pas de texte dans l'école ; l'obliger à viser la prière est plus prudent.", statut: "non_precise" },
+      { auteur: "Mālik, d'après Maʿn (Ibn ʿArafa, par al-Mawwāq)", avis: "La prière tombe pour celui qu'on a ligoté et qui ne peut faire ni geste ni autre chose.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr explique et reprend ce que dit Khalīl : pas de texte explicite, mais l'obligation découle de l'école, dans les deux cas.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Divergence — qui a dit quoi. Ibn Ghāzī reproche à Khalīl de prêter les mêmes mots aux deux auteurs, alors que chacun parle d'un cas. Al-Dardīr répond que chacun dit l'un en clair et l'autre à demi-mot. Al-ʿAdawī doute de cette réponse.",
+      "Point à comparer — un texte existe-t-il ? Ibn ʿArafa, cité par al-Mawwāq, reproche à ces auteurs d'avoir manqué la version de Maʿn. Par ailleurs, at-Tawḍīḥ relève qu'Ibn al-Jallāb dit que la prière ne tombe pas tant qu'il reste de la raison."
+    ],
+    exemple: "Après un accident, Idir est paralysé ; il comprend tout et bouge les yeux. À l'heure du ẓuhr, il forme l'intention, suit la prière dans son cœur et marque d'un mouvement des yeux l'inclinaison et la prosternation.",
+    erreurs_frequentes: [
+      "Croire la prière levée dès qu'on ne peut plus bouger, alors qu'on a toute sa raison.",
+      "Prendre pour celui de l'école l'avis d'Abū Ḥanīfa, qui lève alors la prière."
+    ],
+    termes: [
+      { ar: "طَرْف", translit: "tarf", def: "L'œil, le regard." }
+    ],
+    quiz: [
+      { q: "Qui Khalīl désigne-t-il par « فَقَالَ », « il a dit » ?", choix: ["Al-Māzarī", "Mālik", "Ibn al-Qāsim", "Al-Ḥaṭṭāb"], bonne: 0, explication: "Al-Dardīr le précise ; « l'autre » est Ibn Bashīr." },
+      { q: "Mise en situation : Idir, paralysé mais conscient, ne bouge que les yeux. Comment prie-t-il, d'après al-Māzarī ?", choix: ["Il ne prie plus", "Un proche prie pour lui", "Il attend de guérir", "Par l'intention et un mouvement des yeux"], bonne: 3, explication: "« يُومِئُ بِطَرْفِهِ وَحَاجِبِهِ »." },
+      { q: "Et s'il ne lui reste que l'intention ?", choix: ["Un texte de Mālik l'oblige à jeûner", "Les savants l'en dispensent tous", "Pas de texte explicite, mais l'obligation découle de l'école", "Il fait prier un proche"], bonne: 2, explication: "Khalīl : « لَا نَصَّ وَمُقْتَضَى الْمَذْهَبِ الْوُجُوبُ »." },
+      { q: "En quoi consiste alors sa prière, selon al-Dasūqī ?", choix: ["Écouter le Coran", "Viser la prière et en suivre les parties dans son cœur", "Donner une aumône", "Dormir tourné vers la qibla"], bonne: 1, explication: "« قَصْدِ الصَّلَاةِ وَمُلَاحَظَةِ أَجْزَائِهَا بِقَلْبِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "6" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/556) ; matn d'après al-Dardīr (21604/260), al-Kharashī (91/298) et Ibn Ghāzī (14605/74). La référence donne la page du segment voisin. L'édition du Mukhtaṣar seul (11355/42) nomme al-Māzarī.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 261 (Shamela 21604, page 260) ; témoins : Ibn Ghāzī (14605/74–76), al-ʿAdawī (91/298), al-Mawwāq (21611/471), at-Tawḍīḥ (14442/349)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-07-07",
+    kitab: "sal", bab: "01", fasl: "07", ordre: 7,
+    titre: "Se faire opérer de l'œil, si l'on doit ensuite prier assis ou couché",
+    titre_ar: "وَجَازَ قَدْحُ عَيْنٍ أَدَّى لِجُلُوسٍ لَا اسْتِلْقَاءٍ فَيُعِيدُ أَبَدًا وَصُحِّحَ عُذْرُهُ أَيْضًا",
+    objectif: "Savoir si l'on peut se soigner quand le soin empêche de prier debout.",
+    matn: "وَجَازَ قَدْحُ عَيْنٍ أَدَّى لِجُلُوسٍ لَا اسْتِلْقَاءٍ فَيُعِيدُ أَبَدًا وَصُحِّحَ عُذْرُهُ أَيْضًا",
+    regle_pratique: "Il est permis de se faire opérer pour retrouver la vue, ou de soigner une autre partie du corps, même si l'on doit ensuite prier assis et, d'après l'avis retenu, même si l'on doit prier couché sur le dos.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Prières faites couché après ce soin : valides d'après l'avis retenu ; à refaire toujours, pour Ibn al-Qāsim."
+    },
+    explication: "Le قَدْح (qadh) de l'œil : al-Dardīr l'explique par « إخْرَاجُ مَائِهَا لِلرُّؤْيَةِ », en retirer l'eau pour retrouver la vue. Ce soin oblige ensuite à rester assis ou couché : peut-on s'y soumettre, alors qu'on était capable de prier debout ?\n\n– Pour calmer une douleur : oui, sans divergence, même s'il faut prier couché. Al-Ḥaṭṭāb, d'après les Nawāzil d'Ibn al-Ḥājj : « فَذَلِكَ جَائِزٌ لَهُ بِلَا اخْتِلَافٍ ».\n– Pour retrouver la vue, s'il faut prier assis : oui, même par gestes, et même plus de quarante jours (al-Dasūqī).\n– Pour retrouver la vue, s'il faut prier couché sur le dos, اسْتِلْقَاء (istilqâ') : Ibn al-Qāsim l'interdit et fait refaire ces prières, toujours. Ashhab le permet, et Ibn al-Ḥājib lui donne raison : c'est ce que Khalīl note par « وَصُحِّحَ ».\n\nAl-Dardīr conclut pour Ashhab : « وَهُوَ الَّذِي تَجِبُ بِهِ الْفَتْوَى », c'est d'après cet avis qu'il faut répondre, car la Loi est facilité. Il ajoute que la règle vaut pour le soin de toute autre partie du corps.",
+    aqwal: [
+      { auteur: "Ashhab (par al-Dardīr et al-Ḥaṭṭāb)", avis: "Permis, même s'il faut prier couché ; jugé juste par Ibn al-Ḥājib ; d'après Ibn Nājī, on répond ainsi en Ifrīqiya.", statut: "rajih" },
+      { auteur: "Ibn al-Qāsim (par al-Dardīr et al-Mawwāq)", avis: "Non permis s'il faut prier couché ; les prières ainsi faites sont à refaire, toujours.", statut: "qawl" },
+      { auteur: "Mālik, d'après Ibn Wahb (par al-Mawwāq)", avis: "Il s'y montrait accommodant.", statut: "qawl" },
+      { auteur: "Mālik, d'après Ibn Ḥabīb (par al-Mawwāq)", avis: "Réprouvé s'il faut rester sur le dos jusqu'à quarante jours ; pas de mal pour un jour ou à peu près.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : permis, même s'il faut prier couché (« وَهُوَ الَّذِي تَجِبُ بِهِ الْفَتْوَى »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après al-Qawānīn : celui dont l'ophtalmie ne guérit qu'en restant couché prie couché."
+    ],
+    divergences: [
+      "Complément — pourquoi Ibn al-Qāsim distingue. Al-Dasūqī : assis, on remplace l'inclinaison et la prosternation par un geste de la tête ; couché sur le dos, on n'a que l'intention.",
+      "Point à comparer — s'il faut prier assis. Al-Kharashī rapporte, là aussi, deux versions quand on cherche seulement à retrouver la vue : la permission (Ibn Wahb), l'interdiction (Ibn al-Qāsim). Khalīl et al-Dardīr retiennent la permission."
+    ],
+    exemple: "Fatima doit se faire opérer de l'œil. Le chirurgien la prévient : deux jours allongée sur le dos. Elle accepte, prie couchée pendant ces deux jours, et n'a rien à refaire d'après l'avis retenu.",
+    erreurs_frequentes: [
+      "Refuser un soin utile de peur de ne plus pouvoir prier debout.",
+      "Cesser de prier pendant la convalescence.",
+      "Croire que la règle ne concerne que l'œil."
+    ],
+    termes: [
+      { ar: "قَدْح", translit: "qadh", def: "Ici : opération qui retire l'eau de l'œil pour rendre la vue." },
+      { ar: "اسْتِلْقَاء", translit: "istilqâ'", def: "Position couchée sur le dos." }
+    ],
+    quiz: [
+      { q: "De quoi parle Khalīl par « قَدْحُ عَيْنٍ » ?", choix: ["D'un collyre", "D'un bandage", "D'une opération pour retrouver la vue", "D'un lavage des yeux"], bonne: 2, explication: "Al-Dardīr : « إخْرَاجُ مَائِهَا لِلرُّؤْيَةِ »." },
+      { q: "Et si l'opération vise à calmer une douleur ?", choix: ["Elle est permise, même s'il faut prier couché", "Elle est interdite", "Elle est réprouvée", "Elle est permise si l'on peut prier assis seulement"], bonne: 0, explication: "Al-Ḥaṭṭāb : « فَذَلِكَ جَائِزٌ لَهُ بِلَا اخْتِلَافٍ »." },
+      { q: "Mise en situation : opérée de l'œil, Fatima prie couchée pendant deux jours. Que valent ses prières, d'après l'avis retenu ?", choix: ["Elles sont à refaire toujours", "Elles sont à refaire dans le temps", "Elles sont suspendues", "Elles sont valides"], bonne: 3, explication: "Al-Dardīr retient l'avis d'Ashhab : « وَهُوَ الَّذِي تَجِبُ بِهِ الْفَتْوَى »." },
+      { q: "Qui disait qu'il faut refaire ces prières, toujours ?", choix: ["Ashhab", "Ibn al-Qāsim", "Ibn al-Ḥājib", "Ibn Nājī"], bonne: 1, explication: "Al-Dardīr : « عِنْدَ ابْنِ الْقَاسِمِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "6" },
+    alertes: [
+      "Le « ص » de Mawāhib (569/556) s'arrête à « اسْتِلْقَاءٍ » ; matn complété d'après al-Dardīr (21604/261), Ibn Ghāzī (14605/74) et al-Mawwāq (21611/472).",
+      "Mawāhib (569/556) porte « نَوَازِلِ ابْنِ الْحَاجِبِ » ; al-Bunānī (14297/397), citant al-Ḥaṭṭāb, et al-Mawwāq : Ibn al-Ḥājj (n° 1048).",
+      "Al-Kharashī (91/298) porte « بِالْقَصْدِ » ; al-Mawwāq : « بِالْفَصْدِ », la saignée, comparée à ce soin. Non repris (n° 1049).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 261–262 (Shamela 21604, pages 260–261) ; témoins : al-Mawwāq (21611/472), la Mudawwana, t. 1, p. 172 (587/60)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-134 */
 ]);

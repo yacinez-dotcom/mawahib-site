@@ -1,4 +1,4 @@
-# Contrat entre blocs — v1.17
+# Contrat entre blocs — v1.18
 
 Ce document fait foi pour toute interaction entre blocs. Il est mis à jour à chaque livraison qui ajoute ou modifie un événement, une API du socle ou un format de données.
 
@@ -60,6 +60,7 @@ Identifiants de bloc pour `App.emplacement` et `App.vue` : `b1` à `b8`.
 |---|---|
 | `manifeste([chemins])` | `data/manifeste.js` |
 | `definirPlan(plan)` | `data/plan.js` |
+| `completerPlan(fragment)` | `data/plan-p2.js`, `-p3.js`… (suites du plan, B0 v1.5) |
 | `ajouterFiches([fiches])` | `data/lecons/<kitab>/<kitab>-<bab>.js` (ou une de ses parties `-p<n>.js`) |
 | `ajouterTermes([termes])` | `data/glossaire.js` (ou une de ses suites, `data/glossaire-p<n>.js`) |
 
@@ -128,7 +129,7 @@ B1 émet `route:change` une première fois à réception de `app:pret`, puis à 
 
 - Stockage : `localStorage`, clé **`mawahib.progression.v1`**, format `{ version: 1, fiches: { <id>: { premiere, derniere, vues } }, quiz: { <id>: { meilleur: {score, total}, dernier: {score, total, date}, tentatives } } }`. Seul B6 lit et écrit cette clé. Toute lecture / écriture est protégée par try/catch ; données illisibles → ignorées avec message ; stockage indisponible → progression gardée en mémoire pour la visite, avec message.
 - Une fiche est « consultée » dès qu'elle a été affichée (`fiche:affichee`). Un quiz est enregistré à chaque `quiz:termine` (dernier score, meilleur score en proportion, nombre de tentatives).
-- B6 possède la vue `progression` (résumé, reprise, détail par faṣl, effacement en deux temps) et un emplacement dans `outils` (lien « Progression » + compteur fiches consultées / publiées ; icône seule sur petit écran).
+- B6 possède la vue `progression` (résumé, reprise, détail par faṣl, effacement en deux temps) et un emplacement dans `outils` (lien « Progression » + compteur fiches consultées / publiées ; icône seule sur petit écran). Depuis B6 v1.1, le même emplacement contient avant ce lien un bouton « Reprendre » vers la dernière fiche consultée (date `derniere` de la clé de stockage), masqué si aucune fiche n'a été consultée ou si cette fiche est affichée ; aucun événement ni format nouveau.
 - Synchronisation entre onglets par l'événement `storage` du navigateur.
 - Aucun nouvel événement.
 
@@ -169,6 +170,16 @@ App.data.definirPlan({
 });
 ```
 Chaque identifiant commence par celui de son parent. Le contenu est extrait du texte fourni (étape 2), jamais écrit de mémoire.
+
+**Plan réparti sur plusieurs fichiers (v1.18, décision de l'utilisateur du 2026-12-05 ; B0 v1.5).** `data/plan.js` approchant 200 Ko, le plan peut être continué dans des fichiers de suite `data/plan-p2.js`, `-p3.js`…, listés dans le manifeste **juste après** `data/plan.js`. Chacun appelle `App.data.completerPlan({ kutub: [ … ] })`, au même format que `definirPlan` :
+```js
+App.data.completerPlan({
+  kutub: [ { id: "sal", titre, abwab: [
+    { id: "sal-01", titre, fusul: [
+      { id: "sal-01-06", titre, masail: [ { id: "sal-01-06-01", titre, titre_ar } ] } ] } ] } ]
+});
+```
+Fusion par identifiant : un kitāb, un bāb ou un faṣl déjà présent (même `id`, au même endroit) est **complété** — ses enfants sont fusionnés de la même façon, ses autres champs (titre…) restent ceux du premier fichier ; un nœud nouveau est ajouté **à la fin** de la liste de son parent. Erreurs signalées, nœud ignoré : masʾala déjà présente ; identifiant déjà employé ailleurs dans le plan ; suite chargée avant `data/plan.js`. Le plan reste un seul objet gelé : `App.data.plan()` et les blocs B2 à B8 sont inchangés.
 
 Affichage par B2 : une masʾala n'est cliquable que si une fiche du même `id` existe (sinon « à venir ») ; une fiche `verification: "a_revoir"` porte la mention « à revoir » ; la synthèse d'un faṣl n'a pas besoin d'entrée dans le plan : B2 l'affiche en fin de faṣl dès qu'une fiche `<id du faṣl>-syn` de `type: "synthese"` existe.
 
