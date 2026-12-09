@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.5 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.6 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -12,7 +12,11 @@
    v1.4 : faṣl sal-01-07 (« فَصْلٌ يَجِبُ بِفَرْضٍ قِيَامٌ »), 20 segments : 10 lemmes du « ص » de Mawāhib (t. 2, p. 2–7, Shamela 569/552–557),
           dont un découpé en deux, et 9 segments absents du « ص », d'après le Mukhtaṣar seul (11355/42), Ibn Ghāzī (14605/73–74)
           et al-Dardīr (t. 1, p. 255–262, Shamela 21604/254–261) (unité 133).
-   v1.5 : titre de sal-01-07-07 revu (« de l'œil », au plus près du texte) (unité 134). */
+   v1.5 : titre de sal-01-07-07 revu (« de l'œil », au plus près du texte) (unité 134).
+   v1.6 : faṣl sal-01-08 (« فَصْلٌ وَجَبَ قَضَاءُ فَائِتَةٍ مُطْلَقًا »), 21 segments : 6 lemmes du « ص » de Mawāhib (t. 2, p. 7–14,
+          Shamela 569/557–564), dont le premier découpé en quatre et le dernier en neuf, et 4 segments absents du « ص »,
+          d'après le Mukhtaṣar seul (11355/43–44), Ibn Ghāzī (14605/78–81) et al-Dardīr (t. 1, p. 263–273, Shamela 21604/262–272)
+          (unité 136). */
 App.data.completerPlan({
   kutub: [
     {
@@ -162,6 +166,34 @@ App.data.completerPlan({
                 { id: "sal-01-07-09", titre: "Prier assis une surérogatoire", titre_ar: "وَلِمُتَنَفِّلٍ جُلُوسٌ وَلَوْ فِي أَثْنَائِهَا" }, /* t. 2, p. 6 */
                 { id: "sal-01-07-10", titre: "… sauf si l'on s'est engagé à la finir debout", titre_ar: "إنْ لَمْ يَدْخُلْ عَلَى الْإِتْمَامِ" }, /* t. 2, p. 7 */
                 { id: "sal-01-07-10b", titre: "Mais non couché, même dès le début", titre_ar: "لَا اضْطِجَاعٌ وَإِنْ أَوَّلًا" } /* absent du « ص » ; al-Dardīr, t. 1, p. 262 */
+              ]
+            },
+            /* sal-01-08 — déjà présent dans data/plan.js (titre, masāʾil vides) : ses masāʾil sont ajoutées ici */
+            {
+              id: "sal-01-08",
+              titre: "Le rattrapage des prières manquées",
+              masail: [
+                { id: "sal-01-08-01a", titre: "Rattraper toute prière manquée, sans tarder", titre_ar: "وَجَبَ قَضَاءُ فَائِتَةٍ مُطْلَقًا" }, /* t. 2, p. 7 ; un seul segment, quatre sous-fiches */
+                { id: "sal-01-08-01b", titre: "Rattraper la prière telle qu'elle était due", titre_ar: "صِفَةُ قَضَاءِ الْفَائِتَةِ" }, /* t. 2, p. 8 */
+                { id: "sal-01-08-01c", titre: "Pas de surérogatoires tant qu'il reste des prières à rattraper", titre_ar: "تَنَفُّلُ مَنْ عَلَيْهِ فَوَائِتُ" }, /* t. 2, p. 7 */
+                { id: "sal-01-08-01d", titre: "Prières dont on ignore le nombre ; simple doute", titre_ar: "الشَّكُّ فِي الْفَوَائِتِ" }, /* t. 2, p. 8 */
+                { id: "sal-01-08-01e", titre: "Le ẓuhr avant le ʿaṣr, le maghrib avant le ʿishāʾ", titre_ar: "وَمَعَ ذِكْرٍ تَرْتِيبُ حَاضِرَتَيْنِ شَرْطًا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 265 */
+                { id: "sal-01-08-02", titre: "Rattraper les prières manquées dans leur ordre", titre_ar: "وَالْفَوَائِتِ فِي أَنْفُسِهَا" }, /* t. 2, p. 9 */
+                { id: "sal-01-08-02b", titre: "Peu de prières manquées : les faire avant celle du moment", titre_ar: "وَيَسِيرِهَا مَعَ حَاضِرَةٍ وَإِنْ خَرَجَ وَقْتُهَا وَهَلْ أَرْبَعٌ أَوْ خَمْسٌ خِلَافٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 266 */
+                { id: "sal-01-08-02c", titre: "Avoir fait d'abord la prière du moment", titre_ar: "فَإِنْ خَالَفَ وَلَوْ عَمْدًا أَعَادَ بِوَقْتِ الضَّرُورَةِ وَفِي إعَادَةِ مَأْمُومِهِ خِلَافٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 266 */
+                { id: "sal-01-08-03", titre: "Se souvenir d'une prière manquée en priant seul", titre_ar: "وَإِنْ ذَكَرَ الْيَسِيرَ فِي صَلَاةٍ وَلَوْ جُمُعَةً قَطَعَ فَذٌّ وَشَفَعَ إنْ رَكَعَ" }, /* t. 2, p. 10 ; « ص » : « قَطَعَ فَذٌّ » */
+                { id: "sal-01-08-04", titre: "… en étant imam", titre_ar: "وَإِمَامٌ وَمَأْمُومُهُ" }, /* t. 2, p. 10 ; « ص » : « وَإِمَامٌ » */
+                { id: "sal-01-08-04b", titre: "… en priant derrière un imam", titre_ar: "لَا مُؤْتَمٌّ فَيُعِيدُ فِي الْوَقْتِ وَلَوْ جُمُعَةً" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 267 */
+                { id: "sal-01-08-05", titre: "… quand la prière est presque finie", titre_ar: "وَكَمَّلَ فَذٌّ بَعْدَ شَفْعٍ مِنْ الْمَغْرِبِ كَثَلَاثٍ مِنْ غَيْرِهَا" }, /* t. 2, p. 10 */
+                { id: "sal-01-08-06a", titre: "Ne plus savoir quelle prière on a manquée", titre_ar: "وَإِنْ جَهِلَ عَيْنَ مَنْسِيَّةٍ مُطْلَقًا صَلَّى خَمْسًا" }, /* t. 2, p. 11 ; un seul segment, neuf sous-fiches */
+                { id: "sal-01-08-06b", titre: "La connaître, sans savoir de quel jour", titre_ar: "وَإِنْ عَلِمَهَا دُونَ يَوْمِهَا صَلَّاهَا نَاوِيًا لَهُ" }, /* t. 2, p. 11 */
+                { id: "sal-01-08-06c", titre: "Deux prières qui se suivent, sans savoir lesquelles", titre_ar: "وَإِنْ نَسِيَ صَلَاةً وَثَانِيَتَهَا صَلَّى سِتًّا وَنُدِبَ تَقْدِيمُ ظُهْرٍ" }, /* t. 2, p. 11 */
+                { id: "sal-01-08-06d", titre: "Deux prières séparées par d'autres, sans savoir lesquelles", titre_ar: "وَفِي ثَالِثَتِهَا أَوْ رَابِعَتِهَا أَوْ خَامِسَتِهَا كَذَلِكَ يُثَنِّي بِالْمَنْسِيِّ" }, /* t. 2, p. 11 */
+                { id: "sal-01-08-06e", titre: "La même prière de deux jours, sans savoir laquelle", titre_ar: "وَصَلَّى الْخَمْسَ مَرَّتَيْنِ فِي سَادِسَتِهَا وَحَادِيَةَ عَشْرَتِهَا" }, /* t. 2, p. 11 */
+                { id: "sal-01-08-06f", titre: "Deux prières connues de deux jours, sans savoir laquelle vient d'abord", titre_ar: "وَفِي صَلَاتَيْنِ مِنْ يَوْمَيْنِ مُعَيَّنَتَيْنِ لَا يَدْرِي السَّابِقَةَ صَلَّاهُمَا وَأَعَادَ الْمُبْتَدَأَةَ" }, /* t. 2, p. 12 */
+                { id: "sal-01-08-06g", titre: "Ne plus savoir si on les a manquées en voyage", titre_ar: "وَمَعَ الشَّكِّ فِي الْقَصْرِ أَعَادَ إثْرَ كُلِّ حَضَرِيَّةٍ سَفَرِيَّةً" }, /* t. 2, p. 12 */
+                { id: "sal-01-08-06h", titre: "Trois à cinq prières connues, sans savoir dans quel ordre", titre_ar: "وَثَلَاثًا كَذَلِكَ سَبْعًا وَأَرْبَعًا ثَلَاثَ عَشْرَةَ وَخَمْسًا إحْدَى وَعِشْرِينَ" }, /* t. 2, p. 12 */
+                { id: "sal-01-08-06i", titre: "Trois à cinq prières qui se suivent, sans savoir la première", titre_ar: "وَصَلَّى فِي ثَلَاثٍ مُرَتَّبَةٍ مِنْ يَوْمٍ لَا يَعْلَمُ الْأُولَى سَبْعًا وَأَرْبَعًا ثَمَانِيًا وَخَمْسًا تِسْعًا" } /* t. 2, p. 12 */
               ]
             }
           ]
