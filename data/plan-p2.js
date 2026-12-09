@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.6 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.7 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -16,7 +16,8 @@
    v1.6 : faṣl sal-01-08 (« فَصْلٌ وَجَبَ قَضَاءُ فَائِتَةٍ مُطْلَقًا »), 21 segments : 6 lemmes du « ص » de Mawāhib (t. 2, p. 7–14,
           Shamela 569/557–564), dont le premier découpé en quatre et le dernier en neuf, et 4 segments absents du « ص »,
           d'après le Mukhtaṣar seul (11355/43–44), Ibn Ghāzī (14605/78–81) et al-Dardīr (t. 1, p. 263–273, Shamela 21604/262–272)
-          (unité 136). */
+          (unité 136).
+   v1.7 : titres de sal-01-08-04, -04b, -05 et -06b complétés, pour qu'ils se comprennent seuls (unité 137). */
 App.data.completerPlan({
   kutub: [
     {
@@ -182,11 +183,11 @@ App.data.completerPlan({
                 { id: "sal-01-08-02b", titre: "Peu de prières manquées : les faire avant celle du moment", titre_ar: "وَيَسِيرِهَا مَعَ حَاضِرَةٍ وَإِنْ خَرَجَ وَقْتُهَا وَهَلْ أَرْبَعٌ أَوْ خَمْسٌ خِلَافٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 266 */
                 { id: "sal-01-08-02c", titre: "Avoir fait d'abord la prière du moment", titre_ar: "فَإِنْ خَالَفَ وَلَوْ عَمْدًا أَعَادَ بِوَقْتِ الضَّرُورَةِ وَفِي إعَادَةِ مَأْمُومِهِ خِلَافٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 266 */
                 { id: "sal-01-08-03", titre: "Se souvenir d'une prière manquée en priant seul", titre_ar: "وَإِنْ ذَكَرَ الْيَسِيرَ فِي صَلَاةٍ وَلَوْ جُمُعَةً قَطَعَ فَذٌّ وَشَفَعَ إنْ رَكَعَ" }, /* t. 2, p. 10 ; « ص » : « قَطَعَ فَذٌّ » */
-                { id: "sal-01-08-04", titre: "… en étant imam", titre_ar: "وَإِمَامٌ وَمَأْمُومُهُ" }, /* t. 2, p. 10 ; « ص » : « وَإِمَامٌ » */
-                { id: "sal-01-08-04b", titre: "… en priant derrière un imam", titre_ar: "لَا مُؤْتَمٌّ فَيُعِيدُ فِي الْوَقْتِ وَلَوْ جُمُعَةً" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 267 */
-                { id: "sal-01-08-05", titre: "… quand la prière est presque finie", titre_ar: "وَكَمَّلَ فَذٌّ بَعْدَ شَفْعٍ مِنْ الْمَغْرِبِ كَثَلَاثٍ مِنْ غَيْرِهَا" }, /* t. 2, p. 10 */
+                { id: "sal-01-08-04", titre: "Se souvenir d'une prière manquée en étant imam", titre_ar: "وَإِمَامٌ وَمَأْمُومُهُ" }, /* t. 2, p. 10 ; « ص » : « وَإِمَامٌ » */
+                { id: "sal-01-08-04b", titre: "Se souvenir d'une prière manquée derrière un imam", titre_ar: "لَا مُؤْتَمٌّ فَيُعِيدُ فِي الْوَقْتِ وَلَوْ جُمُعَةً" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 267 */
+                { id: "sal-01-08-05", titre: "Se souvenir d'une prière manquée quand on a presque fini", titre_ar: "وَكَمَّلَ فَذٌّ بَعْدَ شَفْعٍ مِنْ الْمَغْرِبِ كَثَلَاثٍ مِنْ غَيْرِهَا" }, /* t. 2, p. 10 */
                 { id: "sal-01-08-06a", titre: "Ne plus savoir quelle prière on a manquée", titre_ar: "وَإِنْ جَهِلَ عَيْنَ مَنْسِيَّةٍ مُطْلَقًا صَلَّى خَمْسًا" }, /* t. 2, p. 11 ; un seul segment, neuf sous-fiches */
-                { id: "sal-01-08-06b", titre: "La connaître, sans savoir de quel jour", titre_ar: "وَإِنْ عَلِمَهَا دُونَ يَوْمِهَا صَلَّاهَا نَاوِيًا لَهُ" }, /* t. 2, p. 11 */
+                { id: "sal-01-08-06b", titre: "Connaître la prière manquée, sans savoir de quel jour", titre_ar: "وَإِنْ عَلِمَهَا دُونَ يَوْمِهَا صَلَّاهَا نَاوِيًا لَهُ" }, /* t. 2, p. 11 */
                 { id: "sal-01-08-06c", titre: "Deux prières qui se suivent, sans savoir lesquelles", titre_ar: "وَإِنْ نَسِيَ صَلَاةً وَثَانِيَتَهَا صَلَّى سِتًّا وَنُدِبَ تَقْدِيمُ ظُهْرٍ" }, /* t. 2, p. 11 */
                 { id: "sal-01-08-06d", titre: "Deux prières séparées par d'autres, sans savoir lesquelles", titre_ar: "وَفِي ثَالِثَتِهَا أَوْ رَابِعَتِهَا أَوْ خَامِسَتِهَا كَذَلِكَ يُثَنِّي بِالْمَنْسِيِّ" }, /* t. 2, p. 11 */
                 { id: "sal-01-08-06e", titre: "La même prière de deux jours, sans savoir laquelle", titre_ar: "وَصَلَّى الْخَمْسَ مَرَّتَيْنِ فِي سَادِسَتِهَا وَحَادِيَةَ عَشْرَتِهَا" }, /* t. 2, p. 11 */

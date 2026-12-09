@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.53
+/* Données — Glossaire, partie 3 — v1.54
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -87,7 +87,8 @@
    v1.50 : 4 termes de l’unité 133 (sal-01-07-01 à -04b).
    v1.51 : 4 termes de l’unité 134 (sal-01-07-04c à -07).
    v1.52 : 1 terme de l’unité 135 (sal-01-07-10).
-   v1.53 : 4 termes de l’unité 136 (sal-01-08-01a à -02). */
+   v1.53 : 4 termes de l’unité 136 (sal-01-08-01a à -02).
+   v1.54 : 4 termes de l’unité 137 (sal-01-08-04b à -06a) ; « اِسْتِخْلَاف » et « مَنْسِيَّة », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -503,6 +504,10 @@ App.data.ajouterTermes([
   { ar: "تَرَاخٍ", translit: "tarâkhin", def: "Délai : pouvoir attendre avant de faire une chose due. Contraire : fawr." },
   { ar: "بَرَاءَةُ الذِّمَّةِ", translit: "barâ'atou dh-dhimma", def: "Le fait d'être quitte de ce qu'on devait." },
   { ar: "الْحَاضِرَتَانِ", translit: "al-hâdiratân", def: "Deux prières qui partagent un même temps encore en cours : ẓuhr et ʿaṣr, ou maghrib et ʿishāʾ." },
-  { ar: "تَرْتِيبُ الْفَوَائِتِ", translit: "tartîbou l-fawâ'it", def: "L'ordre des prières manquées : rattraper d'abord la première manquée." }
+  { ar: "تَرْتِيبُ الْفَوَائِتِ", translit: "tartîbou l-fawâ'it", def: "L'ordre des prières manquées : rattraper d'abord la première manquée." },
+  { ar: "مُؤْتَمّ", translit: "mou'tamm", def: "Celui qui suit un imam dans la prière (même sens que ma'moûm)." },
+  { ar: "مَسَاجِينُ الْإِمَامِ", translit: "masâjînou l-imâm", def: "« Prisonniers de l'imam » : ceux qui doivent finir avec l'imam une prière que, seuls, ils interrompraient." },
+  { ar: "نَهَارِيَّة", translit: "nahâriyya", def: "Prière de jour : le ṣubḥ, le ẓuhr ou le ʿaṣr." },
+  { ar: "لَيْلِيَّة", translit: "layliyya", def: "Prière de nuit : le maghrib ou le ʿishāʾ." }
 /* FIN-GLOSSAIRE */
 ]);

@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 20 — v20.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 20 — v20.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-08 (« فَصْلٌ وَجَبَ قَضَاءُ فَائِتَةٍ مُطْلَقًا »), à partir de sal-01-08-01a (unité 136) — t. 2, p. 7 et suivantes.
@@ -8,6 +8,12 @@
            az-Zurqānī et al-Bunānī (14297/399–402), Minaḥ (21614/271–273), Bahrām (147313/327–329), Ibn Ghāzī (14605/78–80),
            la Mudawwana (587/102–105), at-Tawḍīḥ (14442/368–372), ash-Sharḥ aṣ-ṣaghīr et as-Sāwī (21607/362–366) ;
            anomalies n° 1055 à 1062.
+   v20.1 : unité 137 — sal-01-08-03, -04, -04b, -05, -06a, -06b (Mawāhib, t. 2, p. 10–13 ; al-Dardīr / al-Dasūqī, t. 1, p. 266–268)
+           (2026-12-08) ; 04b d'après al-Dardīr (segment absent du « ص ») ; témoins en plus : al-Kharashī et al-ʿAdawī (91/300–302),
+           al-Mawwāq (21611/478–480), az-Zurqānī et al-Bunānī (14297/403–404), Minaḥ (21614/274–276), Bahrām (147313/330–332),
+           at-Tawḍīḥ (14442/371–374), ash-Sharḥ aṣ-ṣaghīr et as-Sāwī (21607/366–368), Zarrūq sur la Risāla (14556/298–301) ;
+           audit des n° 1051 à 1062 : alerte de sal-01-08-01a corrigée (n° 1056) ; renvoi de sal-01-08-01e précisé ;
+           anomalies n° 1063 à 1070.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 136 */
@@ -62,7 +68,7 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "7–9" },
     alertes: [
-      "Dans Mawāhib (569/558), l'avis d'Abū Muḥammad Ṣāliḥ est aussi donné d'après « Ibn al-ʿArabī » ; al-Mawwāq (21611/475) le donne d'après Ibn Abī Yaḥyā, et prête à Ibn al-ʿArabī un autre avis : le nom est sans doute fautif (n° 1056). La fiche suit la page 559.",
+      "Dans Mawāhib (569/558), l'avis d'Abū Muḥammad Ṣāliḥ semble rapporté par Ibn al-ʿArabī : « قَالَ ابْنُ الْعَرَبِيِّ عَنْ أَبِي مُحَمَّدٍ صَالِحٍ ». Un « et » manque : Zarrūq, sur la Risāla (14556/298), sépare les deux noms, « لا كما قال ابن العربي. وعن أبي محمد صالح » (n° 1056). La fiche suit la page 559.",
       "Les éditions portent « مُفْرِطًا » (excessif) pour « مُفَرِّطًا » (négligent) en 569/559 et 21604/262 ; la bonne forme est aussi en 569/559 et dans al-ʿAdawī (91/299) (n° 1057).",
       "Sur le travailleur, Mawāhib (569/559) porte « الْحَضَرِيَّةِ » (la prière de chez soi), là où le sens demande la prière du moment ; aucun témoin trouvé (n° 1058). La fiche n'en dépend pas.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 263–265 (Shamela 21604, pages 262–264) ; témoins : la Mudawwana, t. 1, p. 215 (587/103) ; Ibn Ghāzī (14605/78–79) ; al-Mawwāq (21611/475–476) ; al-Kharashī et al-ʿAdawī (91/299) ; Minaḥ (21614/271)."
@@ -232,7 +238,7 @@ App.data.ajouterFiches([
       nature: "shart",
       effet_si_omis: "Inversées en le sachant, ou par ignorance de la règle : la seconde est à refaire sans limite de temps. Inversées par oubli : la seconde est valide."
     },
-    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\nLes الْحَاضِرَتَانِ (al-hâdiratân) sont deux prières qui partagent un même temps encore en cours : le ẓuhr et le ʿaṣr, ou le maghrib et le ʿishāʾ.\n\n« شَرْطًا » : l'ordre est une condition. Al-Dardīr : « يَلْزَمُ مِنْ عَدَمِهِ الْعَدَمُ », sans lui, la seconde prière ne vaut pas.\n\n« مَعَ ذِكْرٍ » : à condition de se souvenir de la première. Trois cas :\n– on s'en souvient avant de commencer la seconde : la seconde est nulle ;\n– on s'en souvient pendant la seconde : al-Dardīr la dit nulle ; al-Dasūqī retient qu'elle ne l'est pas, et qu'on fait comme celui qui, dans une prière, se souvient d'une prière manquée (cas traité plus loin) ;\n– on s'en souvient après le salut : la seconde est valide ; on fait la première, puis il est recommandé de refaire la seconde, tant que son temps dure.\n\nEt s'il ne reste que le temps d'une prière ? La Mudawwana, sur le ẓuhr et le ʿaṣr : « يَبْدَأُ بِالظُّهْرِ وَإِنْ غَابَتْ الشَّمْسُ ثُمَّ يُصَلِّي الْعَصْرَ », on commence par le ẓuhr, même si le soleil se couche, puis on fait le ʿaṣr. Al-Dardīr et al-Dasūqī : l'ordre reste alors obligatoire, mais n'est plus une condition.",
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\nLes الْحَاضِرَتَانِ (al-hâdiratân) sont deux prières qui partagent un même temps encore en cours : le ẓuhr et le ʿaṣr, ou le maghrib et le ʿishāʾ.\n\n« شَرْطًا » : l'ordre est une condition. Al-Dardīr : « يَلْزَمُ مِنْ عَدَمِهِ الْعَدَمُ », sans lui, la seconde prière ne vaut pas.\n\n« مَعَ ذِكْرٍ » : à condition de se souvenir de la première. Trois cas :\n– on s'en souvient avant de commencer la seconde : la seconde est nulle ;\n– on s'en souvient pendant la seconde : al-Dardīr la dit nulle ; al-Dasūqī retient qu'elle ne l'est pas, et qu'on fait comme celui qui, dans une prière, se souvient d'une prière manquée (fiches sal-01-08-03 à -05) ;\n– on s'en souvient après le salut : la seconde est valide ; on fait la première, puis il est recommandé de refaire la seconde, tant que son temps dure.\n\nEt s'il ne reste que le temps d'une prière ? La Mudawwana, sur le ẓuhr et le ʿaṣr : « يَبْدَأُ بِالظُّهْرِ وَإِنْ غَابَتْ الشَّمْسُ ثُمَّ يُصَلِّي الْعَصْرَ », on commence par le ẓuhr, même si le soleil se couche, puis on fait le ʿaṣr. Al-Dardīr et al-Dasūqī : l'ordre reste alors obligatoire, mais n'est plus une condition.",
     aqwal: [
       { auteur: "Ibn Rushd, dans al-Muqaddimāt (par Khalīl, dans at-Tawḍīḥ)", avis: "L'ordre est obligatoire ; qui l'inverse refait la seconde sans limite de temps. Il n'y a pas de divergence.", statut: "non_precise" },
       { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Inversées par oubli : on refait la seconde dans le temps ; après, on ne la refait plus.", statut: "mashhur" },
@@ -419,6 +425,316 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 266 (Shamela 21604, page 265) ; témoins : la Mudawwana, t. 1, p. 217 (587/105) ; al-Kharashī et al-ʿAdawī (91/300) ; al-Mawwāq (21611/478) ; az-Zurqānī et al-Bunānī (14297/402) ; Bahrām (147313/329) ; at-Tawḍīḥ (14442/371–372) ; ash-Sharḥ aṣ-ṣaghīr (21607/366)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-136 */
+  /* Unité 137 */
+  {
+    id: "sal-01-08-03",
+    kitab: "sal", bab: "01", fasl: "08", ordre: 3,
+    titre: "Se souvenir d'une prière manquée en priant seul",
+    titre_ar: "وَإِنْ ذَكَرَ الْيَسِيرَ فِي صَلَاةٍ وَلَوْ جُمُعَةً قَطَعَ فَذٌّ وَشَفَعَ إنْ رَكَعَ",
+    objectif: "Savoir que faire quand, en priant seul, on se souvient d'une prière manquée.",
+    matn: "وَإِنْ ذَكَرَ الْيَسِيرَ فِي صَلَاةٍ وَلَوْ جُمُعَةً قَطَعَ فَذٌّ وَشَفَعَ إنْ رَكَعَ",
+    regle_pratique: "Celui qui prie seul et se souvient qu'il doit quatre prières ou moins interrompt sa prière s'il n'a pas encore fini une rakʿa ; s'il en a fini une, il en ajoute une seconde et salue. Il fait alors les prières manquées, puis recommence celle qu'il a quittée.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui va quand même au bout : sa prière est valide, d'après l'avis le plus répandu (at-Tawḍīḥ, par al-Ḥaṭṭāb) ; il lui est recommandé de la refaire après la prière manquée (al-Dasūqī)."
+    },
+    explication: "Le « ص » de Mawāhib n'a que « قَطَعَ فَذٌّ » ; le reste du matn est donné d'après al-Dardīr.\n\nLe فَذّ (fadhdh) est celui qui prie seul. Il a commencé la prière du moment, puis il se souvient de quelques prières manquées. Il aurait dû les faire d'abord (fiche sal-01-08-02b). Que fait-il ?\n\n– Il n'a pas encore fini une rakʿa, avec ses deux prosternations : il interrompt. C'est le قَطْع (qatʿ).\n– Il a fini une rakʿa : il en ajoute une seconde et salue. Ces deux rakʿas comptent comme une prière surérogatoire. C'est le sens de « وَشَفَعَ إنْ رَكَعَ ». Al-Dardīr : même pour le ṣubḥ.\n– Il a presque fini : voir la fiche sal-01-08-05.\n\nEnsuite, il fait ce qu'il a manqué, puis la prière qu'il a quittée. Mālik, dans la Mudawwana : « فَلْيَقْطَعْ وَلْيُصَلِّ الَّتِي نَسِيَ ثُمَّ يُصَلِّي هَذِهِ الَّتِي كَانَ فِيهَا ».\n\nInterrompre est-il obligatoire ? Oui, dit al-Ḥaṭṭāb, « لَكِنَّهُ لَيْسَ بِشَرْطٍ » : la validité n'en dépend pas. Celui qui n'interrompt pas a une prière valide, d'après l'avis le plus répandu.\n\nComment interrompt-on ? Al-Ḥaṭṭāb, d'après Ibn Nājī : Abū Ibrāhīm dit « بِغَيْرِ سَلَامٍ », sans salut. Il rapporte aussi que, par principe, « النِّيَّةَ كَافِيَةٌ فِي الْقَطْعِ » : l'intention suffit pour interrompre.\n\nEt si l'on se souvient de beaucoup de prières ? On continue : « يَمْضِي عَلَيْهَا » (la Mudawwana, d'après Mālik).\n\n« وَلَوْ جُمُعَةً », même le vendredi, ne concerne pas celui qui prie seul, car cette prière ne se fait pas seul (al-Dardīr) : voir les deux fiches suivantes.",
+    aqwal: [
+      { auteur: "La Mudawwana ; Bahrām dit cet avis le plus répandu", avis: "Avant la fin d'une rakʿa, on interrompt ; après, on finit deux rakʿas et l'on salue.", statut: "mashhur" },
+      { auteur: "Mālik, dans l'audition d'Ashhab (Ibn Rushd, par al-Bunānī)", avis: "On finit deux rakʿas dans tous les cas.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution, tiré d'un mot de Mālik sur la surérogatoire (Ibn Rushd, par al-Bunānī)", avis: "On interrompt dans tous les cas.", statut: "qawl" },
+      { auteur: "Al-Maghribī, qui comprend ainsi la Mudawwana (Ibn Nājī, par al-Ḥaṭṭāb)", avis: "Interrompre est seulement recommandé.", statut: "qawl" },
+      { auteur: "Mālik, rapporté par Ibn al-Mājishūn (at-Tawḍīḥ)", avis: "Celui qui n'interrompt pas n'a pas de prière valide.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr dit l'interruption obligatoire ; al-Dasūqī : « وَأَنَّ الْمُعْتَمَدَ مِنْهَا مَذْهَبُ الْمُدَوَّنَةِ وَهُوَ الْقَطْعُ إنْ لَمْ يَرْكَعْ أَوْ الشَّفْعُ إنْ رَكَعَ ». Réserve : le maghrib après une rakʿa, où l'on diverge (voir plus bas).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — comment interrompre. Dans Mawāhib, Abū Ibrāhīm dit : sans salut. Al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr, dit : par un salut, « وَيَقْطَعُ مَنْ ذَكَرَ بِسَلَامٍ لِأَنَّهَا مُنْعَقِدَةٌ », car la prière a bien commencé.",
+      "Point à comparer — le maghrib, après une rakʿa. 1) On interrompt : al-Dardīr ; la Mudawwana, au premier livre de la prière ; Abū l-Ḥasan. 2) On finit deux rakʿas : la Mudawwana, au second livre ; al-Dasūqī dit cet avis affaibli, mais as-Sāwī rapporte qu'al-Dardīr l'enseignait comme retenu. 3) On finit le maghrib : Ibn ʿArafa.",
+      "Complément — le temps presse. Al-ʿAdawī : si l'on craint que passe le temps de la prière dont on s'est souvenu (le ẓuhr, en plein ʿaṣr, juste avant le coucher du soleil), on interrompt, même après une rakʿa.",
+      "Complément — dans une surérogatoire. La Mudawwana : on interrompt avant la fin d'une rakʿa ; après, on finit deux rakʿas. Al-Kharashī : on interrompt toujours. Al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr : on la finit, sauf si l'on craint que passe le temps de la prière du moment et qu'on n'a pas fini une rakʿa."
+    ],
+    exemple: "Sofia commence le ẓuhr, seule. Pendant la récitation, elle se rappelle qu'elle n'a pas fait le ṣubḥ. Elle interrompt, prie le ṣubḥ, puis recommence le ẓuhr. Si elle avait déjà fini une rakʿa, elle en aurait ajouté une et salué, avant de prier le ṣubḥ, puis le ẓuhr.",
+    erreurs_frequentes: [
+      "Finir la prière du moment sans rien changer, alors qu'on vient de se souvenir d'une prière manquée.",
+      "Croire nulle la prière qu'on n'a pas interrompue.",
+      "Compter pour la prière du moment les deux rakʿas qu'on vient de finir : elles sont surérogatoires."
+    ],
+    termes: [
+      { ar: "فَذّ", translit: "fadhdh", def: "Celui qui prie seul, sans groupe." },
+      { ar: "قَطْع", translit: "qatʿ", def: "Interruption de la prière commencée." },
+      { ar: "يَسِيرُ الْفَوَائِتِ", translit: "yasîrou l-fawâ'it", def: "Le petit nombre de prières manquées, qu'on doit faire avant la prière du moment." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Sofia commence le ẓuhr, seule. Avant la fin de la première rakʿa, elle se rappelle qu'elle n'a pas fait le ṣubḥ. Que fait-elle ?", choix: ["Elle finit le ẓuhr, sans rien de plus", "Elle interrompt, prie le ṣubḥ, puis le ẓuhr", "Elle change d'intention et finit le ṣubḥ", "Elle interrompt et attend le lendemain"], bonne: 1, explication: "Mālik : « فَلْيَقْطَعْ وَلْيُصَلِّ الَّتِي نَسِيَ »." },
+      { q: "Si elle s'en souvient après avoir fini une rakʿa du ẓuhr, que fait-elle d'abord ?", choix: ["Elle interrompt aussitôt", "Elle finit les quatre rakʿas", "Elle prie trois rakʿas", "Elle ajoute une rakʿa, puis salue"], bonne: 3, explication: "« وَشَفَعَ إنْ رَكَعَ » : elle finit deux rakʿas surérogatoires." },
+      { q: "Celui qui n'interrompt pas et va au bout : sa prière…", choix: ["est valide, d'après l'avis le plus répandu", "est nulle, d'après l'avis le plus répandu", "compte pour la prière manquée", "devient surérogatoire"], bonne: 0, explication: "Al-Ḥaṭṭāb : « لَصَحَّتْ صَلَاتُهُ عَلَى الْمَشْهُورِ »." },
+      { q: "En pleine prière, on se souvient de vingt prières manquées. D'après la Mudawwana…", choix: ["on interrompt", "on ajoute une rakʿa et l'on salue", "on continue sa prière", "on salue deux fois"], bonne: 2, explication: "Elles sont nombreuses : « يَمْضِي عَلَيْهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "10" },
+    alertes: [
+      "Le « ص » de Mawāhib (569/560) n'a que deux mots, et l'édition les vocalise « قَطْعُ فَذٍّ » ; matn et lecture « قَطَعَ فَذٌّ » d'après al-Dardīr (21604/265), al-Kharashī (91/300) et Bahrām (147313/330) (n° 1063). L'édition d'al-Kharashī (91/301) vocalise « وَشَفْعٌ » pour « وَشَفَعَ » (n° 1069).",
+      "Sur le maghrib, l'édition d'al-Dasūqī (21604/266) porte « وَاعْتَمَدَ أَبُو الْحَسَنِ فِي كِتَابِ الصَّلَاةِ الثَّانِي », comme si Abū l-Ḥasan suivait le second livre ; az-Zurqānī (14297/403–404) et Minaḥ (21614/274) montrent qu'il suit le premier : « وَاعْتَمَدَهُ أَبُو الْحَسَنِ » (n° 1064).",
+      "L'édition d'as-Sāwī (21607/367) porte « وَهُوَ الْقَطْعُ وَإِنْ لَمْ يَرْكَعْ » (même s'il n'a pas fini de rakʿa) ; al-Dasūqī (21604/266), qu'il suit, a « إنْ لَمْ يَرْكَعْ » (s'il n'en a pas fini) (n° 1065).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 266–267 (Shamela 21604, pages 265–266) ; témoins : la Mudawwana, t. 1, p. 214–215 (587/102–103) ; al-Kharashī et al-ʿAdawī (91/300–301) ; al-Mawwāq (21611/478–479) ; az-Zurqānī et al-Bunānī (14297/403–404) ; Minaḥ (21614/274) ; Bahrām (147313/330) ; at-Tawḍīḥ (14442/371–373) ; ash-Sharḥ aṣ-ṣaghīr et as-Sāwī (21607/366–368) ; Zarrūq sur la Risāla (14556/300)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-08-04",
+    kitab: "sal", bab: "01", fasl: "08", ordre: 4,
+    titre: "Se souvenir d'une prière manquée en étant imam",
+    titre_ar: "وَإِمَامٌ وَمَأْمُومُهُ",
+    objectif: "Savoir que faire quand l'imam se souvient, en pleine prière, d'une prière manquée.",
+    matn: "وَإِمَامٌ وَمَأْمُومُهُ",
+    regle_pratique: "L'imam qui se souvient, en pleine prière, qu'il doit quatre prières ou moins interrompt, ou finit deux rakʿas s'il en a déjà fait une ; ceux qui prient derrière lui s'arrêtent avec lui. Il ne désigne pas de remplaçant.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'imam va quand même au bout : sa prière est valide, et il lui est recommandé de la refaire après la prière manquée (al-Dasūqī)."
+    },
+    explication: "Le « ص » de Mawāhib n'a que « وَإِمَامٌ » ; « وَمَأْمُومُهُ » est donné d'après al-Dardīr.\n\nLe verbe est celui de la fiche précédente : « قَطَعَ ». L'imam aussi interrompt ; et son مَأْمُوم (ma'moûm), celui qui prie derrière lui, interrompt avec lui. Mālik, dans la Mudawwana, sur l'imam qui se souvient d'une prière oubliée : « أَرَى أَنْ يَقْطَعَ وَيُعْلِمُهُمْ وَيَقْطَعُوا », il interrompt, les prévient, et ils interrompent.\n\nIl n'y a pas d'اِسْتِخْلَاف (istikhlâf) : l'imam ne charge personne de finir à sa place. Al-Dasūqī : « عَلَى الْمَشْهُورِ ». Mālik ne traite donc pas ce cas comme celui de l'imam qui perd ses ablutions : « وَلَمْ يَرَهُ مِثْلَ الْحَدَثِ » (la Mudawwana).\n\nEt s'il a déjà fini une rakʿa ? Al-Ḥaṭṭāb rapporte deux avis :\n– Sanad : si les fidèles s'arrêtent avec lui, l'imam suit la règle de celui qui prie seul. Al-Dardīr dit de même : « وَشَفَعَ إنْ رَكَعَ ».\n– Ibn Farḥūn : l'imam interrompt dans tous les cas. Al-Ḥaṭṭāb remarque que cela contredit Sanad.\n\n« وَلَوْ جُمُعَةً » (fiche précédente) : même la prière du vendredi. Ibn Ghāzī : ces mots visent l'imam et ceux qui le suivent.",
+    aqwal: [
+      { auteur: "Mālik, rapporté par Ibn al-Qāsim (Bahrām)", avis: "L'imam interrompt, les fidèles aussi ; pas de remplaçant.", statut: "mashhur" },
+      { auteur: "Mālik, rapporté par Ashhab (Bahrām)", avis: "L'imam désigne un remplaçant.", statut: "qawl" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Si les fidèles s'arrêtent avec lui, l'imam suit la règle de celui qui prie seul.", statut: "non_precise" },
+      { auteur: "Ibn Farḥūn (par al-Ḥaṭṭāb)", avis: "L'imam interrompt dans tous les cas. Al-ʿAdawī : avis faible.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (Bahrām)", avis: "On continue, imam ou fidèle.", statut: "qawl" },
+      { auteur: "Ibn Kināna (Bahrām)", avis: "Avant la fin d'une rakʿa, il désigne un remplaçant ; après, il finit avec eux.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : l'imam interrompt, ou finit deux rakʿas s'il en a fait une ; les fidèles s'arrêtent avec lui, « وَلَا يَسْتَخْلِفُ », et il ne désigne pas de remplaçant. Al-Dasūqī le confirme.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Sanad : sur l'avis qui prévoit un remplaçant, on interrompt à quelque moment qu'on s'en souvienne."
+    ],
+    divergences: [
+      "Point à comparer — après une rakʿa. Al-Kharashī, d'après le Tahdhīb, et az-Zurqānī, d'après Sanad : l'imam et les fidèles finissent deux rakʿas. Ibn Farḥūn et Ḥulūlū : ils interrompent.",
+      "Complément — les fidèles. Al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr : le fidèle ne peut finir ni par lui-même, ni derrière un remplaçant.",
+      "Complément — l'imam qui ne s'en souvient qu'après le salut : fiche sal-01-08-02c."
+    ],
+    exemple: "Bilal dirige le ẓuhr. Au début de la première rakʿa, il se rappelle qu'il n'a pas prié le ṣubḥ. Il interrompt et prévient les fidèles, qui s'arrêtent aussi. Il prie le ṣubḥ, puis son ẓuhr ; eux recommencent leur ẓuhr.",
+    erreurs_frequentes: [
+      "Désigner un remplaçant, comme le fait l'imam qui perd ses ablutions.",
+      "Continuer sa prière quand l'imam s'est arrêté pour cette raison."
+    ],
+    termes: [
+      { ar: "مَأْمُوم", translit: "ma'moûm", def: "Celui qui prie derrière un imam." },
+      { ar: "اِسْتِخْلَاف", translit: "istikhlâf", def: "Le fait, pour l'imam, de charger quelqu'un de finir la prière à sa place." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Bilal dirige le ẓuhr. Au début de la première rakʿa, il se rappelle qu'il n'a pas prié le ṣubḥ. Que fait-il ?", choix: ["Il finit sans rien dire", "Il désigne un remplaçant et s'en va", "Il change d'intention et leur fait prier le ṣubḥ", "Il interrompt et prévient les fidèles"], bonne: 3, explication: "Mālik : « أَرَى أَنْ يَقْطَعَ وَيُعْلِمُهُمْ »." },
+      { q: "Et ceux qui prient derrière lui ?", choix: ["Ils s'arrêtent avec lui", "Ils finissent chacun de leur côté", "Ils choisissent un autre imam", "Ils l'attendent sans bouger"], bonne: 0, explication: "La Mudawwana : « وَيَقْطَعُوا » ; leur prière suit celle de l'imam." },
+      { q: "Selon al-Dardīr, que fait l'imam qui a déjà fini une rakʿa quand il s'en souvient ?", choix: ["Il interrompt aussitôt", "Il finit les quatre rakʿas", "Il finit deux rakʿas et salue", "Il recommence au début"], bonne: 2, explication: "« وَشَفَعَ إنْ رَكَعَ »." },
+      { q: "Qui rapporte de Mālik que l'imam désigne alors un remplaçant ?", choix: ["Ibn al-Qāsim", "Ashhab", "Sanad", "Ibn Farḥūn"], bonne: 1, explication: "Al-Dasūqī : « خِلَافًا لِرِوَايَةِ أَشْهَبَ ». L'avis le plus répandu est l'inverse." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "10" },
+    alertes: [
+      "Le « ص » de Mawāhib (569/560) n'a qu'un mot, que l'édition vocalise « وَإِمَامٍ » ; matn et lecture « وَإِمَامٌ » d'après al-Dardīr (21604/266) et Bahrām (147313/330) (n° 1063).",
+      "Dans le propos de Sanad, Mawāhib (569/560) porte « ذَكَرُوا عَلَى الْقَوْلِ بِأَنَّهُمْ يَقْطَعُونَ مَعَهُ » : un « et » manque entre les deux avis. Az-Zurqānī (14297/404) confirme le sens : « وشفعا إن ركعا أيضًا كما قال سند » (n° 1066).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 266–267 (Shamela 21604, pages 265–266) ; témoins : la Mudawwana, t. 1, p. 217 (587/105) ; Ibn Ghāzī (14605/80) ; al-Kharashī et al-ʿAdawī (91/301) ; al-Mawwāq (21611/478) ; az-Zurqānī (14297/404) ; Minaḥ (21614/274) ; Bahrām (147313/330–331) ; at-Tawḍīḥ (14442/374) ; ash-Sharḥ aṣ-ṣaghīr (21607/366)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-08-04b",
+    kitab: "sal", bab: "01", fasl: "08", ordre: 4,
+    titre: "Se souvenir d'une prière manquée derrière un imam",
+    titre_ar: "لَا مُؤْتَمٌّ فَيُعِيدُ فِي الْوَقْتِ وَلَوْ جُمُعَةً",
+    objectif: "Savoir que faire quand, en priant derrière un imam, on se souvient d'une prière manquée.",
+    matn: "لَا مُؤْتَمٌّ فَيُعِيدُ فِي الْوَقْتِ وَلَوْ جُمُعَةً",
+    regle_pratique: "Celui qui prie derrière un imam et se souvient qu'il doit quatre prières ou moins continue avec l'imam jusqu'au salut. Il fait ensuite ce qu'il a manqué ; puis il lui est recommandé de refaire, s'il en est encore temps, la prière faite avec l'imam.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\nLe مُؤْتَمّ (mou'tamm) est celui qui suit un imam. Ici, c'est lui qui se souvient, et non l'imam. « لَا » : lui n'interrompt pas.\n\n– Il finit avec l'imam : « بَلْ يَتَمَادَى مَعَهُ » (al-Dardīr), qu'il ait déjà fini une rakʿa ou non. Sa prière est valide (al-Dasūqī).\n– Il fait ensuite les prières manquées.\n– Puis il refait, de préférence, la prière faite avec l'imam, tant que son temps dure.\n\nPourquoi n'interrompt-il pas ? Al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr : il est l'un des مَسَاجِينُ الْإِمَامِ (masâjînou l-imâm), les « prisonniers de l'imam », tenus de finir avec lui. Minaḥ : c'est un droit de l'imam.\n\nAu maghrib aussi. La Mudawwana : il salue avec l'imam, « وَلَمْ يُضِفْ إلَيْهَا رَكْعَةً أُخْرَى », sans ajouter de rakʿa ; il fait la prière manquée, puis refait le maghrib.\n\n« وَلَوْ جُمُعَةً » : même le vendredi. Il finit avec l'imam, fait la prière manquée, puis refait la prière du vendredi s'il trouve une assemblée ; sinon, il fait un ẓuhr (al-Dasūqī).\n\nEt s'il avait déjà fait une autre prière, dont le temps dure encore ? Il la refait aussi. Exemple d'al-Mawwāq, d'après la Mudawwana : on se souvient du ṣubḥ en priant le ʿaṣr avec l'imam. Après le salut, on fait le ṣubḥ, puis on refait le ẓuhr et le ʿaṣr.",
+    aqwal: [
+      { auteur: "La Mudawwana (al-Dasūqī)", avis: "Il continue avec l'imam, dans tous les cas.", statut: "rajih" },
+      { auteur: "Ibn Kināna (Ibn Zarqūn, par al-Dasūqī)", avis: "Il interrompt dans tous les cas.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (al-Māzarī, par al-Dasūqī)", avis: "Il interrompt, sauf au maghrib.", statut: "qawl" },
+      { auteur: "Ashhab, sur le vendredi (Bahrām)", avis: "S'il sait qu'il aura encore une rakʿa avec l'imam après avoir fait la prière manquée, il interrompt ; sinon, il continue, et ne refait pas de ẓuhr.", statut: "qawl" },
+      { auteur: "Ibn Rushd, sur le vendredi (al-Mawwāq)", avis: "S'il en est certain, il sort ; sinon, il continue, et refait un ẓuhr.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr ; al-Dasūqī : « وَالْمُعْتَمَدُ مِنْهَا مَذْهَبُ الْمُدَوَّنَةِ وَهُوَ تَمَادِيهِ مَعَ إمَامِهِ مُطْلَقًا عَلَى صَلَاةٍ صَحِيحَةٍ ».",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — se souvenir du ẓuhr en plein ʿaṣr, ou du maghrib en plein ʿishāʾ. On continue avec l'imam ; mais al-Kharashī et az-Zurqānī font ensuite refaire la seconde prière sans limite de temps, alors qu'al-Bunānī et Minaḥ ne la font refaire que dans son temps (voir la fiche sal-01-08-01e).",
+      "Point à comparer — le vendredi. Al-Dardīr : on refait la prière du vendredi si possible. Bahrām : on refait un ẓuhr, et c'est l'avis de l'école. Al-Mawwāq préfère l'avis d'Ibn Rushd."
+    ],
+    exemple: "Hamza prie le ẓuhr à la mosquée. Dans la deuxième rakʿa, il se rappelle qu'il n'a pas prié le ṣubḥ. Il finit le ẓuhr avec l'imam. Il prie ensuite le ṣubḥ, puis, de préférence, refait le ẓuhr.",
+    erreurs_frequentes: [
+      "Quitter la prière en commun dès qu'on se souvient d'une prière manquée.",
+      "Ajouter une quatrième rakʿa au maghrib fait avec l'imam.",
+      "Faire la prière manquée, mais oublier que refaire ensuite celle du moment est recommandé."
+    ],
+    termes: [
+      { ar: "مُؤْتَمّ", translit: "mou'tamm", def: "Celui qui suit un imam dans la prière (même sens que ma'moûm)." },
+      { ar: "مَسَاجِينُ الْإِمَامِ", translit: "masâjînou l-imâm", def: "« Prisonniers de l'imam » : ceux qui doivent finir avec l'imam une prière que, seuls, ils interrompraient." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Hamza prie le ẓuhr derrière un imam. Dans la deuxième rakʿa, il se rappelle qu'il n'a pas prié le ṣubḥ. Que fait-il aussitôt ?", choix: ["Il continue avec l'imam", "Il interrompt", "Il salue au bout de deux rakʿas", "Il change d'intention pour le ṣubḥ"], bonne: 0, explication: "Al-Dardīr : « بَلْ يَتَمَادَى مَعَهُ »." },
+      { q: "Que fait-il après le salut de l'imam ?", choix: ["Le ẓuhr, puis le ṣubḥ", "Rien de plus", "Le ṣubḥ, mais le lendemain", "Le ṣubḥ, puis de préférence le ẓuhr"], bonne: 3, explication: "« فَيُعِيدُ فِي الْوَقْتِ » : il refait le ẓuhr à temps, après le ṣubḥ ; c'est recommandé." },
+      { q: "Si cela lui arrive au maghrib, derrière l'imam, que dit la Mudawwana ?", choix: ["Il ajoute une quatrième rakʿa", "Il salue avec l'imam, sans rien ajouter", "Il salue au bout de deux rakʿas", "Il interrompt"], bonne: 1, explication: "« وَلَمْ يُضِفْ إلَيْهَا رَكْعَةً أُخْرَى »." },
+      { q: "Le vendredi, il a fini la prière avec l'imam, puis rattrapé le ṣubḥ. Il ne trouve plus d'assemblée. Que refait-il, selon al-Dasūqī ?", choix: ["Deux rakʿas, seul", "Rien", "Un ẓuhr", "Le ṣubḥ"], bonne: 2, explication: "« وَإِلَّا أَعَادَهَا ظُهْرًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "10" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/560) ; matn d'après al-Dardīr (21604/266), al-Kharashī (91/301) et Bahrām (147313/330). La référence donne la page des segments voisins.",
+      "Sur l'avis d'Ibn Kināna, l'édition de Minaḥ (21614/275) porte « وَقِيلَ مُطْلَقًا » ; al-Dasūqī (21604/266) : « وَقِيلَ يَقْطَعُ مُطْلَقًا » (n° 1067).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 267 (Shamela 21604, page 266) ; témoins : la Mudawwana, t. 1, p. 214–215 (587/102–103) ; al-Kharashī et al-ʿAdawī (91/301) ; al-Mawwāq (21611/478–479) ; az-Zurqānī et al-Bunānī (14297/403–404) ; Minaḥ (21614/274–275) ; Bahrām (147313/331) ; at-Tawḍīḥ (14442/374) ; ash-Sharḥ aṣ-ṣaghīr (21607/368) ; Zarrūq sur la Risāla (14556/301)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-08-05",
+    kitab: "sal", bab: "01", fasl: "08", ordre: 5,
+    titre: "Se souvenir d'une prière manquée quand on a presque fini",
+    titre_ar: "وَكَمَّلَ فَذٌّ بَعْدَ شَفْعٍ مِنْ الْمَغْرِبِ كَثَلَاثٍ مِنْ غَيْرِهَا",
+    objectif: "Savoir à partir de quand on finit sa prière au lieu de l'interrompre.",
+    matn: "وَكَمَّلَ فَذٌّ بَعْدَ شَفْعٍ مِنْ الْمَغْرِبِ كَثَلَاثٍ مِنْ غَيْرِهَا",
+    regle_pratique: "Celui qui se souvient qu'il doit quatre prières ou moins, alors qu'il a déjà fini deux rakʿas du maghrib, ou trois rakʿas du ẓuhr, du ʿaṣr ou du ʿishāʾ, finit sa prière comme prière obligatoire. Il fait ensuite ce qu'il a manqué ; puis il lui est recommandé de refaire à temps celle qu'il vient de finir.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "« كَمَّلَ » : il complète sa prière, au lieu de l'interrompre. Deux cas :\n– au maghrib, après deux rakʿas complètes ;\n– dans une prière de quatre rakʿas, après trois rakʿas complètes.\n\nPourquoi ? Al-Dardīr : « مَا قَارَبَ الشَّيْءَ يُعْطَى حُكْمَهُ », ce qui approche d'une chose en suit la règle. La prière est presque finie. Pour le maghrib, il donne une autre raison : s'arrêter à deux rakʿas, ce serait faire un نَفْل (nafl), une surérogatoire, avant le maghrib.\n\nAvec quelle intention ? Al-Ḥaṭṭāb : « بِنِيَّةِ الْفَرِيضَةِ », celle de la prière obligatoire. Il cite Sanad, d'après l'auteur d'an-Nukat, et Ibn Yūnus : on ne la change pas en surérogatoire. Khalīl, dans at-Tawḍīḥ : on est alors comme celui qui se souvient après le salut (fiche sal-01-08-02c).\n\nL'imam fait de même, à plus forte raison (al-Dardīr).\n\nEn résumé, pour celui qui prie seul et pour l'imam :\n– avant la fin de la première rakʿa : on interrompt ;\n– après une rakʿa : on en fait deux et l'on salue (au maghrib, on diverge : fiche sal-01-08-03) ;\n– après deux rakʿas d'une prière de quatre, ou dans la troisième : on revient s'asseoir si l'on s'est levé, on dit le tashahhud et l'on salue ;\n– après deux rakʿas du maghrib, ou trois d'une prière de quatre : on finit ;\n– après les deux rakʿas du ṣubḥ : il est complet, on salue (at-Tawḍīḥ).",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (al-Mawwāq)", avis: "Après trois rakʿas, on finit les quatre.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, dans la Mudawwana", avis: "Après trois rakʿas, il préfère qu'on interrompe.", statut: "qawl" },
+      { auteur: "L'auteur d'an-Nukat (Sanad, par al-Ḥaṭṭāb) ; Ibn Yūnus (par al-Ḥaṭṭāb)", avis: "On finit avec l'intention de la prière obligatoire.", statut: "non_precise" },
+      { auteur: "Al-Māzarī (par al-Mawwāq)", avis: "Après deux rakʿas du maghrib, on salue.", statut: "qawl" },
+      { auteur: "Aṭ-Ṭulayṭilī, avis préféré par Ibn ʿArafa (al-Mawwāq)", avis: "Au maghrib, on continue dès qu'une rakʿa est faite.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : il finit obligatoirement, puis refait à temps ; al-Dasūqī : « بِنِيَّةِ الْفَرْضِيَّةِ », avec l'intention de la prière obligatoire.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — se souvenir du ẓuhr après trois rakʿas du ʿaṣr. Al-Bunānī, al-Dasūqī et Minaḥ : même règle, on finit. Az-Zurqānī, et al-Ajhūrī cité par al-Kharashī : non, car ce souvenir annule le ʿaṣr (voir la fiche sal-01-08-01e).",
+      "Complément — le ṣubḥ, après une rakʿa. Al-Dasūqī : l'avis de l'école est de finir deux rakʿas surérogatoires, « وَهَذَا هُوَ الْمَذْهَبُ ». Abū l-Ḥasan, cité par az-Zurqānī : on finit le ṣubḥ, car il est presque fini."
+    ],
+    exemple: "Lina prie le ẓuhr, seule. Elle a fini trois rakʿas quand elle se rappelle qu'elle n'a pas prié le ṣubḥ. Elle fait la quatrième et salue. Elle prie ensuite le ṣubḥ, puis, de préférence, refait le ẓuhr.",
+    erreurs_frequentes: [
+      "Interrompre le ẓuhr à la dernière rakʿa.",
+      "Saluer au bout de deux rakʿas du maghrib.",
+      "Finir en changeant sa prière en surérogatoire."
+    ],
+    termes: [
+      { ar: "نَفْل", translit: "nafl", def: "Prière ou œuvre surérogatoire, qu'on n'est pas obligé de faire." },
+      { ar: "فَرِيضَة", translit: "farîda", def: "Prière ou œuvre obligatoire." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Lina, seule, a fini trois rakʿas du ẓuhr quand elle se rappelle qu'elle n'a pas prié le ṣubḥ. Que fait-elle d'abord ?", choix: ["Elle interrompt aussitôt", "Elle salue sans faire la quatrième rakʿa", "Elle recommence le ẓuhr", "Elle fait la quatrième rakʿa et salue"], bonne: 3, explication: "« كَثَلَاثٍ مِنْ غَيْرِهَا » : après trois rakʿas, on finit." },
+      { q: "Avec quelle intention finit-elle ?", choix: ["Celle d'une surérogatoire", "Celle de la prière obligatoire", "Celle du ṣubḥ", "Celle d'un vœu"], bonne: 1, explication: "Al-Ḥaṭṭāb : « بِنِيَّةِ الْفَرِيضَةِ »." },
+      { q: "Au maghrib, à partir de quand finit-on sa prière, d'après le matn ?", choix: ["Après deux rakʿas complètes", "Dès qu'on l'a commencée", "Après la première inclinaison", "Seulement au salut"], bonne: 0, explication: "« بَعْدَ شَفْعٍ مِنْ الْمَغْرِبِ »." },
+      { q: "On vient de se lever pour la troisième rakʿa du ẓuhr quand on se souvient du ṣubḥ. Que fait-on d'abord, selon al-Dardīr ?", choix: ["On finit les quatre rakʿas", "On quitte la prière sans saluer", "On se rassied, on dit le tashahhud et l'on salue", "On commence le ṣubḥ sans s'arrêter"], bonne: 2, explication: "« رَجَعَ فَتَشَهَّدَ وَسَلَّمَ بِنِيَّةِ النَّافِلَةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "10" },
+    alertes: [
+      "L'édition d'al-Dardīr (21604/266) vocalise « يُعْطِي » ; la forme « يُعْطَى » est dans al-Kharashī (91/301) et Minaḥ (21614/275) (n° 1070).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 267 (Shamela 21604, page 266) ; témoins : la Mudawwana, t. 1, p. 214 (587/102) ; al-Kharashī et al-ʿAdawī (91/301) ; al-Mawwāq (21611/478–479) ; az-Zurqānī et al-Bunānī (14297/403–404) ; Minaḥ (21614/275) ; Bahrām (147313/331) ; at-Tawḍīḥ (14442/373) ; ash-Sharḥ aṣ-ṣaghīr (21607/367–368)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-08-06a",
+    kitab: "sal", bab: "01", fasl: "08", ordre: 6,
+    titre: "Ne plus savoir quelle prière on a manquée",
+    titre_ar: "وَإِنْ جَهِلَ عَيْنَ مَنْسِيَّةٍ مُطْلَقًا صَلَّى خَمْسًا",
+    objectif: "Savoir comment rattraper une prière quand on ignore laquelle on a manquée.",
+    matn: "وَإِنْ جَهِلَ عَيْنَ مَنْسِيَّةٍ مُطْلَقًا صَلَّى خَمْسًا",
+    regle_pratique: "Celui qui est sûr d'avoir manqué une prière, sans savoir laquelle, fait les cinq. S'il sait que c'est une prière de jour, il fait le ṣubḥ, le ẓuhr et le ʿaṣr ; si c'est une prière de nuit, le maghrib et le ʿishāʾ.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "On n'est pas quitte : « فَلَا تَبْرَأُ الذِّمَّةُ مِنْهَا إلَّا بِيَقِينٍ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)."
+    },
+    explication: "La مَنْسِيَّة (mansiyya) est la prière oubliée. Al-Dardīr étend le mot à toute prière manquée, même exprès. On est sûr d'en devoir une ; mais laquelle ?\n\n« صَلَّى خَمْسًا » : on fait les cinq. Al-Dasūqī : chacune des cinq peut être celle qu'on doit ; il faut donc les faire toutes.\n\nLe principe vient d'Ibn al-Ḥājib, cité par al-Ḥaṭṭāb : il faut être certain de sa بَرَاءَةُ الذِّمَّةِ (barâ'atou dh-dhimma), c'est-à-dire d'être quitte. Dans le doute, on fait « عَدَدًا يُحِيطُ بِحَالَاتِ الشُّكُوكِ », assez de prières pour couvrir tous les cas possibles. Khalīl, dans at-Tawḍīḥ : une probabilité ne suffit pas.\n\n« مُطْلَقًا » : al-Ḥaṭṭāb donne deux sens possibles.\n– Qu'on sache ou non de quel jour elle est : cela n'y change rien.\n– Quand on ne sait pas si elle est de jour ou de nuit : c'est le sens que donne al-Dardīr.\n\nCar si on le sait, on en fait moins :\n– نَهَارِيَّة (nahâriyya), prière de jour : trois, le ṣubḥ, le ẓuhr et le ʿaṣr ;\n– لَيْلِيَّة (layliyya), prière de nuit : deux, le maghrib et le ʿishāʾ.\n\nDans quel ordre ? Al-Dardīr : « يَبْدَأُ بِالظُّهْرِ وَيَخْتِمُ بِالصُّبْحِ », on commence par le ẓuhr et l'on finit par le ṣubḥ.\n\nAvec quelle intention ? Al-Dasūqī : « وَيَجْزِمُ النِّيَّةَ فِي كُلِّ وَاحِدَةٍ بِالْفَرْضِيَّةِ », pour chacune, l'intention ferme d'une prière obligatoire.\n\nSi l'on n'est pas sûr d'avoir manqué une prière, voir la fiche sal-01-08-01d.",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "Il faut être certain d'être quitte ; dans le doute, on fait assez de prières pour couvrir tous les cas.", statut: "non_precise" },
+      { auteur: "Khalīl, dans at-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "Une probabilité ne suffit pas.", statut: "non_precise" },
+      { auteur: "Al-Māzarī (par al-Mawwāq)", avis: "On fait les cinq, car chacune peut être celle qu'on a oubliée.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : cinq ; trois si l'on sait que c'est une prière de jour ; le maghrib et le ʿishāʾ si c'est une prière de nuit. Al-Dasūqī le confirme.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après un commentateur de Khalīl : la règle vaut pour une prière de voyage comme pour une prière de chez soi."
+    ],
+    divergences: [
+      "Point à comparer — par laquelle commencer. Al-Dardīr : par le ẓuhr. Al-ʿAdawī : par celles de la nuit si l'on sait que la nuit venait d'abord, par celles du jour si c'était le jour ; si l'on ne sait pas, au choix."
+    ],
+    exemple: "Rayan est sûr d'avoir manqué une prière, mais ne sait plus laquelle. Il fait le ẓuhr, le ʿaṣr, le maghrib, le ʿishāʾ, puis le ṣubḥ. S'il savait que c'était une prière de nuit, le maghrib et le ʿishāʾ suffiraient.",
+    erreurs_frequentes: [
+      "Ne faire que la prière qu'on croit la plus probable.",
+      "Ne rien rattraper, parce qu'on ne sait plus laquelle c'était."
+    ],
+    termes: [
+      { ar: "مَنْسِيَّة", translit: "mansiyya", def: "Prière oubliée ; chez al-Dardīr, ici, toute prière manquée, même exprès." },
+      { ar: "بَرَاءَةُ الذِّمَّةِ", translit: "barâ'atou dh-dhimma", def: "Le fait d'être quitte de ce qu'on devait." },
+      { ar: "نَهَارِيَّة", translit: "nahâriyya", def: "Prière de jour : le ṣubḥ, le ẓuhr ou le ʿaṣr." },
+      { ar: "لَيْلِيَّة", translit: "layliyya", def: "Prière de nuit : le maghrib ou le ʿishāʾ." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Rayan est sûr d'avoir manqué une prière, sans savoir laquelle. Que fait-il ?", choix: ["Une seule prière, au choix", "Les cinq prières", "Deux rakʿas", "Rien, faute de savoir"], bonne: 1, explication: "« صَلَّى خَمْسًا »." },
+      { q: "S'il sait que c'était une prière de nuit, que fait-il ?", choix: ["Les cinq prières", "Le ʿishāʾ seulement", "Le maghrib et le ʿishāʾ", "Le ʿishāʾ et le ṣubḥ"], bonne: 2, explication: "Al-Dardīr : « أَوْ لَيْلِيَّةٌ صَلَّى الْمَغْرِبَ وَالْعِشَاءَ »." },
+      { q: "S'il sait que c'était une prière de jour, combien en fait-il ?", choix: ["Une", "Deux", "Quatre", "Trois"], bonne: 3, explication: "Le ṣubḥ, le ẓuhr et le ʿaṣr." },
+      { q: "Il pense que c'était sans doute le ʿaṣr, sans en être sûr. Faire le ʿaṣr suffit-il ?", choix: ["Non, il faut être certain d'être quitte", "Oui, une probabilité suffit", "Oui, s'il le fait deux fois", "Oui, s'il le fait en groupe"], bonne: 0, explication: "At-Tawḍīḥ, par al-Ḥaṭṭāb : « لَا يُكْتَفَى بِالظَّنِّ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "11–13" },
+    alertes: [
+      "Sur le jour inconnu, Mawāhib (569/563) porte « مَجْهُولًا لَا فِي الْأُسْبُوعِ », où la négation ne va pas ; plus bas, la même page a « أَوْ فِي الْأُسْبُوعِ كُلِّهِ » : elle est sans doute de trop (n° 1068). La règle n'en dépend pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 268 (Shamela 21604, page 267) ; témoins : al-Kharashī et al-ʿAdawī (91/301–302) ; al-Mawwāq (21611/479–480) ; Minaḥ (21614/275–276) ; Bahrām (147313/331)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-08-06b",
+    kitab: "sal", bab: "01", fasl: "08", ordre: 6,
+    titre: "Connaître la prière manquée, sans savoir de quel jour",
+    titre_ar: "وَإِنْ عَلِمَهَا دُونَ يَوْمِهَا صَلَّاهَا نَاوِيًا لَهُ",
+    objectif: "Savoir rattraper une prière dont on a oublié le jour.",
+    matn: "وَإِنْ عَلِمَهَا دُونَ يَوْمِهَا صَلَّاهَا نَاوِيًا لَهُ",
+    regle_pratique: "Celui qui sait quelle prière il a manquée, sans savoir de quel jour, la fait une seule fois. Il est recommandé de la faire pour le jour où on l'a manquée, même si l'on ignore lequel.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Sans l'intention du jour, la prière reste valide : al-Dardīr ne la dit que recommandée."
+    },
+    explication: "On sait, par exemple, qu'on a manqué un ẓuhr. Était-ce samedi ou dimanche ? On ne sait plus.\n\nOn le fait une seule fois. Al-Māzarī, cité par al-Mawwāq : « لِأَنَّ الصَّلَاةَ لَا تَخْتَلِفُ بِاخْتِلَافِ الْأَيَّامِ », la prière ne change pas d'un jour à l'autre. Al-Kharashī : inutile de la répéter pour chaque jour de la semaine, car on viserait à chaque fois un jour qu'on ignore.\n\n« نَاوِيًا لَهُ » : en la faisant pour ce jour-là. Al-Dardīr : pour le jour où on l'a manquée. Al-Dasūqī : ou pour le jour que Dieu sait être le sien.\n\nCette intention est-elle obligatoire ? Al-Dardīr la dit recommandée : « لِأَنَّ تَعْيِينَ الزَّمَنِ لَا يُشْتَرَطُ فِي صِحَّةِ الصَّلَاةِ ». Le تَعْيِين (taʿyîn), c'est préciser son intention : la validité de la prière ne demande pas qu'on précise le jour.\n\nEt si l'on sait le jour ? Al-Ḥaṭṭāb : « صَلَّاهَا نَاوِيًا بِهَا الْقَضَاءَ عَنْهُ », on la fait en rattrapage de ce jour. Khalīl n'en parle pas, car c'est clair.",
+    aqwal: [
+      { auteur: "Al-Māzarī (par al-Mawwāq)", avis: "On la fait sans tenir compte des jours.", statut: "non_precise" },
+      { auteur: "Al-Dardīr", avis: "Viser le jour est recommandé, à ce qu'il lui semble.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : on la fait en visant le jour où on l'a manquée, et cette intention est recommandée. Al-ʿAdawī : l'école n'exige pas qu'on précise le jour.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Mariam est sûre d'avoir manqué un ʿaṣr cette semaine, mais ne sait plus quel jour. Elle prie un seul ʿaṣr, pour le jour où elle l'a manqué.",
+    erreurs_frequentes: [
+      "Refaire la prière pour chaque jour de la semaine.",
+      "Croire qu'elle ne vaut rien si l'on ne peut pas nommer le jour."
+    ],
+    termes: [
+      { ar: "تَعْيِين", translit: "taʿyîn", def: "Désignation : préciser dans l'intention l'acte visé (telle prière, obligatoire ou surérogatoire)." },
+      { ar: "قَضَاء", translit: "qadâ'", def: "Rattrapage : faire la prière après la sortie de son temps." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Mariam est sûre d'avoir manqué un ʿaṣr cette semaine, mais ne sait plus quel jour. Combien de ʿaṣr rattrape-t-elle ?", choix: ["Sept", "Cinq", "Un seul", "Deux"], bonne: 2, explication: "« صَلَّاهَا » : elle le fait, sans le répéter pour chaque jour." },
+      { q: "Pourquoi une fois suffit-elle ?", choix: ["La prière ne change pas d'un jour à l'autre", "Les prières de la semaine sont facultatives", "Le ʿaṣr ne se rattrape pas", "L'oubli efface les autres"], bonne: 0, explication: "Al-Māzarī : « لِأَنَّ الصَّلَاةَ لَا تَخْتَلِفُ بِاخْتِلَافِ الْأَيَّامِ »." },
+      { q: "Viser, dans son intention, le jour où on l'a manquée est, selon al-Dardīr…", choix: ["une condition", "recommandé", "interdit", "réprouvé"], bonne: 1, explication: "Préciser le jour n'est pas exigé pour que la prière soit valide." },
+      { q: "On sait quelle prière on a manquée, et de quel jour. Que dit al-Ḥaṭṭāb ?", choix: ["On fait les cinq prières", "On n'a rien à faire", "On la fait deux fois", "On la fait en rattrapage de ce jour"], bonne: 3, explication: "« صَلَّاهَا نَاوِيًا بِهَا الْقَضَاءَ عَنْهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "11–13" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 268 (Shamela 21604, page 267) ; témoins : al-Kharashī et al-ʿAdawī (91/302) ; al-Mawwāq (21611/480) ; Minaḥ (21614/276) ; Bahrām (147313/332)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-137 */
 ]);
