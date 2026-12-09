@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 21 — v21.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 21 — v21.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-09 (« فَصْلٌ سُنَّ لِسَهْوٍ »), à partir de sal-01-09-01a (unité 139) — t. 2, p. 14 et suivantes.
@@ -17,6 +17,10 @@
            al-ʿAdawī (91/313–314), al-Mawwāq (21611/489–492), az-Zurqānī et al-Bunānī (14297/419–420), Minaḥ (21614/285–286),
            Bahrām (147313/339), at-Tawḍīḥ (14442/381–383), la Mudawwana (587/106–112) ; sal-01-09-04b complétée (avis
            d'al-Ḥaṭṭāb sur un seul tashahhud, Mawāhib 569/573–574, al-Dasūqī 21604/278) ; anomalies n° 1097 à 1101.
+   v21.3 : unité 142 — sal-01-09-13c, -14, -14b, -15, -16, -16b, -17 (Mawāhib, t. 2, p. 23–25 ; al-Dardīr / al-Dasūqī, t. 1,
+           p. 279) (2026-12-09) ; 13c, 14b et 16b d'après al-Dardīr (segments absents du « ص ») ; témoins en plus : al-Kharashī
+           et al-ʿAdawī (91/315–317), al-Mawwāq (21611/492–494), Ibn ʿArafa (16968/224) ; audit des n° 1090 à 1101 ;
+           alerte de sal-01-09-04b mise à jour ; anomalie n° 1102 (non résolue, sans effet).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 139 */
@@ -432,7 +436,7 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "18" },
     alertes: [
-      "L'avis d'al-Ḥaṭṭāb vient du segment « وَغَيْرُ مُؤَكَّدَةٍ كَتَشَهُّدٍ » (Mawāhib 569/573–574 ; fiche sal-01-09-16), lu en partie ; sa conclusion est citée par al-Dasūqī (21604/278) et Minaḥ (21614/282).",
+      "L'avis d'al-Ḥaṭṭāb vient du segment « وَغَيْرُ مُؤَكَّدَةٍ كَتَشَهُّدٍ » (Mawāhib 569/573–575 ; fiche sal-01-09-16), lu en entier ; sa conclusion est citée par al-Dasūqī (21604/278) et Minaḥ (21614/282).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 275 (Shamela 21604, page 274) ; témoins : al-Kharashī et al-ʿAdawī (91/309) ; al-Mawwāq (21611/486) ; az-Zurqānī et al-Bunānī (14297/415–416) ; Minaḥ (21614/282) ; Ibn Ghāzī (14605/81–82) ; as-Sāwī (21607/377)."
     ],
     verification: "verifie"
@@ -1075,6 +1079,321 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 278–279 (Shamela 21604, pages 277–278) ; témoins : al-Mawwāq (21611/492) ; Minaḥ (21614/286) ; la Mudawwana (587/112) ; Ibn ʿArafa (16968/219)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-141 */
+  /* Unité 142 */
+  {
+    id: "sal-01-09-13c",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 13,
+    titre: "Ajouter une sourate dans les deux dernières rakʿas",
+    titre_ar: "أَوْ زَادَ سُورَةً فِي أُخْرَيَيْهِ",
+    objectif: "Savoir qu'une sourate récitée en trop ne demande pas de prosternation.",
+    matn: "أَوْ زَادَ سُورَةً فِي أُخْرَيَيْهِ",
+    regle_pratique: "Celui qui récite par oubli une sourate après la Fātiḥa dans les deux dernières rakʿas, ou une seconde sourate dans l'une des deux premières, ne se prosterne pas ; le faire exprès est déconseillé.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\n« أَوْ زَادَ سُورَةً فِي أُخْرَيَيْهِ » : il ajoute une sourate dans ses deux dernières rakʿas, où l'on ne récite que la Fātiḥa. Al-Dardīr ajoute le cas d'une seconde sourate dans l'une des deux premières rakʿas.\n\nPas de prosternation. Al-Dardīr en donne la raison : « لِأَنَّهُ لَمْ يَأْتِ بِخَارِجٍ عَنْ الصَّلَاةِ », il n'a rien fait d'étranger à la prière. Mais il ajoute : « وَكُرِهَ تَعَمُّدُ ذَلِكَ », le faire exprès est déconseillé.\n\nAl-Dasūqī précise :\n– c'est l'avis le plus répandu ; il tient compte de ceux qui demandent une sourate aussi dans les deux dernières rakʿas ;\n– une sourate dans une seule des deux dernières : pas de prosternation, et tous sont d'accord.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Une sourate ajoutée par oubli dans chacune des deux dernières rakʿas : pas de prosternation.", statut: "mashhur" },
+      { auteur: "Ashhab (al-Dasūqī ; al-Kharashī)", avis: "On se prosterne.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « فَلَا سُجُودَ عَلَيْهِ » ; al-Dasūqī : « فَلَا سُجُودَ عَلَيْهِ عَلَى الْمَشْهُورِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Yūnus, par al-Mawwāq — il n'a ajouté que du Coran, comme celui qui récite deux ou trois sourates par rakʿa dans les deux premières ; Ibn ʿUmar, priant seul, récitait une sourate dans les quatre rakʿas."
+    ],
+    divergences: [
+      "Point à comparer — Ashhab demande une prosternation ; al-Dardīr, al-Dasūqī et al-Kharashī suivent l'avis le plus répandu."
+    ],
+    exemple: "Au ʿishāʾ, Yahya récite par habitude une sourate après la Fātiḥa dans la troisième rakʿa. Il n'a rien à faire.",
+    erreurs_frequentes: [
+      "Se prosterner pour une sourate ajoutée.",
+      "Prendre l'habitude d'en ajouter exprès."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : au ʿishāʾ, Yahya récite par oubli une sourate dans la troisième rakʿa. Que fait-il ?", choix: ["Il se prosterne avant le salut", "Il se prosterne après le salut", "Rien", "Il refait la rakʿa"], bonne: 2, explication: "« فَلَا سُجُودَ عَلَيْهِ عَلَى الْمَشْهُورِ »." },
+      { q: "Pourquoi pas de prosternation ?", choix: ["Il n'a rien fait d'étranger à la prière", "Parce que c'est obligatoire", "Parce que c'est trop court", "Parce que l'imam le porte"], bonne: 0, explication: "Al-Dardīr : « لِأَنَّهُ لَمْ يَأْتِ بِخَارِجٍ عَنْ الصَّلَاةِ »." },
+      { q: "Et s'il le fait exprès ?", choix: ["C'est recommandé", "Sa prière est nulle", "Il se prosterne", "C'est déconseillé"], bonne: 3, explication: "« وَكُرِهَ تَعَمُّدُ ذَلِكَ »." },
+      { q: "Qui demande une prosternation dans ce cas ?", choix: ["Mālik", "Ashhab", "Ibn Yūnus", "Al-Dardīr"], bonne: 1, explication: "Al-Dasūqī : « مَا قَالَهُ أَشْهَبُ مِنْ السُّجُودِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "23" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 279 (Shamela 21604, page 278) ; témoins : al-Kharashī et al-ʿAdawī (91/315) ; al-Mawwāq (21611/492–493) ; Minaḥ (21614/286)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-14",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 14,
+    titre: "Passer d'une sourate à une autre",
+    titre_ar: "أَوْ خَرَجَ مِنْ سُورَةٍ لِغَيْرِهَا",
+    objectif: "Savoir ce que vaut le passage d'une sourate à une autre pendant la récitation.",
+    matn: "أَوْ خَرَجَ مِنْ سُورَةٍ لِغَيْرِهَا",
+    regle_pratique: "Celui qui passe par oubli d'une sourate à une autre avant d'avoir fini la première ne se prosterne pas ; le faire exprès est déconseillé, sauf pour quitter une sourate courte quand la prière demande une récitation longue.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Par oubli, rien à réparer (al-Ḥaṭṭāb : « فَلَا شَيْءَ عَلَيْهِ »)."
+    },
+    explication: "« أَوْ خَرَجَ مِنْ سُورَةٍ لِغَيْرِهَا » : il quitte une sourate pour une autre, avant de l'avoir finie.\n\nAl-Ḥaṭṭāb : « إذَا فَعَلَ ذَلِكَ سَهْوًا فَلَا شَيْءَ عَلَيْهِ », par oubli, rien à faire, « لِأَنَّهُ لَمْ يَأْتِ بِشَيْءٍ خَارِجٍ عَنْ جِنْسِ الصَّلَاةِ », car il n'a rien fait d'étranger à la prière.\n\nExprès ? At-Tilimsānī, cité par al-Ḥaṭṭāb : c'est déconseillé, pour deux raisons :\n– on récite le Coran sans suivre l'ordre du muṣḥaf ;\n– on embrouille celui qui écoute.\nIl ajoute : passer d'une lecture du Coran à une autre est déjà déconseillé ; passer d'une sourate à une autre l'est davantage.\n\nAl-Dardīr fait une exception : on a commencé une sourate courte dans une prière où la récitation doit être longue. On peut alors la quitter pour une longue. Al-ʿAdawī : c'est même recommandé.",
+    aqwal: [
+      { auteur: "At-Tilimsānī, sur al-Jallāb (par al-Ḥaṭṭāb)", avis: "Le faire exprès est déconseillé.", statut: "non_precise" },
+      { auteur: "Mālik, rapporté par Ibn al-Qāsim et ʿAlī (par al-Mawwāq)", avis: "Commencer par une sourate et finir par une autre : pas de mal.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « فَلَا سُجُودَ عَلَيْهِ » ; « وَكُرِهَ تَعَمُّدُ ذَلِكَ إلَّا أَنْ يَفْتَتِحَ بِسُورَةٍ قَصِيرَةٍ فِي صَلَاةٍ شُرِعَ فِيهَا التَّطْوِيلُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Mālik, par al-Mawwāq — celui qui passe par oubli à une sourate qui contient une prosternation de récitation : s'il n'en a lu qu'un peu, il fait la prosternation et revient à la première sourate ; s'il en a lu la plus grande partie, il la termine."
+    ],
+    divergences: [
+      "Point à comparer — exprès. At-Tilimsānī et al-Dardīr : déconseillé ; la version de Mālik rapportée par al-Mawwāq : « فَلَا بَأْسَ », pas de mal."
+    ],
+    exemple: "Au ṣubḥ, Zakaria commence une sourate et, par distraction, enchaîne sur une autre. Il n'a rien à faire.",
+    erreurs_frequentes: [
+      "Se prosterner pour avoir changé de sourate par oubli.",
+      "Sauter exprès d'une sourate à l'autre en récitant."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : au ṣubḥ, Zakaria passe par distraction d'une sourate à une autre. Que fait-il ?", choix: ["Rien", "Il se prosterne avant le salut", "Il se prosterne après le salut", "Il recommence la première sourate"], bonne: 0, explication: "Al-Ḥaṭṭāb : « فَلَا شَيْءَ عَلَيْهِ »." },
+      { q: "Le faire exprès, c'est…", choix: ["obligatoire", "recommandé", "permis sans réserve", "déconseillé"], bonne: 3, explication: "Al-Dardīr : « وَكُرِهَ تَعَمُّدُ ذَلِكَ »." },
+      { q: "Dans quel cas peut-on le faire exprès ?", choix: ["Jamais", "Pour quitter une sourate courte quand la prière demande une récitation longue", "Quand on prie seul", "Dans la dernière rakʿa"], bonne: 1, explication: "Al-Dardīr : « إلَّا أَنْ يَفْتَتِحَ بِسُورَةٍ قَصِيرَةٍ »." },
+      { q: "Pourquoi at-Tilimsānī le déconseille-t-il ?", choix: ["Parce que la prière devient nulle", "Parce que c'est trop long", "On ne suit pas l'ordre du muṣḥaf, et on embrouille celui qui écoute", "Parce que l'imam l'interdit"], bonne: 2, explication: "Al-Ḥaṭṭāb, d'après at-Tilimsānī." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "23" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 279 (Shamela 21604, page 278) ; témoins : al-Kharashī et al-ʿAdawī (91/315) ; al-Mawwāq (21611/493) ; Minaḥ (21614/286)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-14b",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 14,
+    titre: "Vomir ou avoir un renvoi malgré soi",
+    titre_ar: "أَوْ قَاءَ غَلَبَةً أَوْ قَلَسَ",
+    objectif: "Savoir ce que deviennent la prière et la prosternation d'oubli quand on vomit malgré soi.",
+    matn: "أَوْ قَاءَ غَلَبَةً أَوْ قَلَسَ",
+    regle_pratique: "Celui qui vomit ou a un renvoi malgré lui, en petite quantité et d'une matière pure, sans en ravaler exprès, ne se prosterne pas et sa prière reste valable ; abondant, impur, ou ravalé exprès, il annule la prière.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Ravalé par oubli : il continue et se prosterne après le salut (al-Dardīr)."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\n« قَاءَ غَلَبَةً » : il vomit malgré lui. « أَوْ قَلَسَ » : ou il a un قَلْس (qals), un renvoi. Ibn Muzayn, cité par al-Mawwāq : c'est de l'eau, parfois du vomi, parfois de la nourriture.\n\nAl-Dardīr : « فَلَا سُجُودَ عَلَيْهِ وَلَا تَبْطُلُ », pas de prosternation, et la prière reste valable, à trois conditions :\n– c'est pur ;\n– c'est peu ;\n– il n'en ravale rien exprès.\n\nSinon, al-Dardīr et al-Dasūqī distinguent :\n– impur ou abondant : la prière est nulle ;\n– ravalé exprès : nulle aussi ;\n– ravalé par oubli : il continue, et se prosterne après le salut ;\n– ravalé malgré lui : deux avis sur la nullité.\n\nAl-Kharashī : il en va de même pour le jeûne.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Celui que le vomi ou le renvoi prend malgré lui, et qui ne le ravale pas, n'a rien à faire, ni pour sa prière ni pour son jeûne.", statut: "mashhur" },
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Celui qui vomit dans la prière, exprès ou non, la recommence.", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim (Ibn Rushd, par al-Mawwāq)", avis: "Ravalé par oubli ou malgré soi : deux avis.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « فَلَا سُجُودَ عَلَيْهِ وَلَا تَبْطُلُ إنْ كَانَ طَاهِرًا يَسِيرًا وَلَمْ يَزْدَرِدْ مِنْهُ شَيْئًا عَمْدًا » ; ravalé par oubli, « تَمَادَى وَسَجَدَ بَعْدَ السَّلَامِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Muzayn, par al-Mawwāq — si le renvoi est abondant, on interrompt la prière, on se rince la bouche et on la recommence."
+    ],
+    divergences: [
+      "Point à comparer — la Mudawwana, citée par al-Mawwāq, fait recommencer la prière même pour un vomissement involontaire ; Ibn Rushd donne pour avis le plus répandu qu'il n'y a rien à faire, et al-Dardīr le suit.",
+      "Point à comparer — ravalé malgré soi. Al-Dasūqī, d'après al-Kharashī : deux avis d'égale force ; al-ʿAdawī juge la nullité plus apparente."
+    ],
+    exemple: "Au ʿaṣr, une petite gorgée d'eau remonte à la bouche de Walid sans qu'il puisse la retenir. Il ne la ravale pas et continue sa prière. Il n'a rien à faire.",
+    erreurs_frequentes: [
+      "Ravaler exprès ce qui est remonté.",
+      "Continuer la prière après un vomissement abondant."
+    ],
+    termes: [
+      { ar: "قَلْس", translit: "qals", def: "Renvoi : liquide ou nourriture qui remonte de l'estomac à la bouche." }
+    ],
+    quiz: [
+      { q: "Mise en situation : au ʿaṣr, une petite gorgée d'eau remonte malgré lui à la bouche de Walid ; il ne la ravale pas. Que fait-il ?", choix: ["Il interrompt sa prière", "Il se prosterne après le salut", "Il se prosterne avant le salut", "Il continue ; rien à faire"], bonne: 3, explication: "Al-Dardīr : « فَلَا سُجُودَ عَلَيْهِ وَلَا تَبْطُلُ »." },
+      { q: "Et s'il la ravale exprès ?", choix: ["Rien", "Sa prière est nulle", "Il se prosterne après le salut", "Il se prosterne avant le salut"], bonne: 1, explication: "La condition : « وَلَمْ يَزْدَرِدْ مِنْهُ شَيْئًا عَمْدًا »." },
+      { q: "S'il la ravale par oubli ?", choix: ["Sa prière est nulle", "Rien", "Il continue, et se prosterne après le salut", "Il recommence"], bonne: 2, explication: "« فَإِنْ ازْدَرَدَهُ سَهْوًا تَمَادَى وَسَجَدَ بَعْدَ السَّلَامِ »." },
+      { q: "Un vomissement abondant, malgré soi ?", choix: ["La prière est nulle", "Rien", "Prosternation avant le salut", "Prosternation après le salut"], bonne: 0, explication: "Al-Dasūqī : « فَإِنْ كَانَ نَجِسًا أَوْ كَثِيرًا بَطَلَتْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "23" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 279 (Shamela 21604, page 278) ; témoins : al-Kharashī et al-ʿAdawī (91/315) ; al-Mawwāq (21611/493) ; Ibn ʿArafa (16968/224)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-15",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 15,
+    titre: "Pas de prosternation pour un acte obligatoire oublié",
+    titre_ar: "وَلَا لِفَرِيضَةٍ",
+    objectif: "Savoir qu'un acte obligatoire oublié ne se répare pas par la prosternation d'oubli.",
+    matn: "وَلَا لِفَرِيضَةٍ",
+    regle_pratique: "Un acte obligatoire de la prière oublié, comme une inclinaison ou une prosternation, ne se répare pas par la prosternation d'oubli : il faut l'accomplir, ou, s'il est trop tard, compter la rakʿa comme non faite et en faire une autre.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "Tant qu'il n'est pas accompli, la rakʿa ne compte pas (al-Dardīr : « وَإِلَّا أَلْغَى الرَّكْعَةَ بِتَمَامِهَا »)."
+    },
+    explication: "« وَلَا لِفَرِيضَةٍ » : pas de prosternation d'oubli pour une فَرِيضَة (farîda), un acte obligatoire de la prière.\n\nAl-Ḥaṭṭāb : « لِأَنَّ الْفَرَائِضَ لَا تُجْبَرُ بِالسُّجُودِ وَلَا بُدَّ مِنْ الْإِتْيَانِ بِهَا ». La prosternation ne remplace pas un acte obligatoire ; il faut l'accomplir.\n\nAl-Dardīr : « بَلْ يَأْتِي بِهَا إنْ أَمْكَنَ وَإِلَّا أَلْغَى الرَّكْعَةَ بِتَمَامِهَا وَأَتَى بِغَيْرِهَا ». On le fait s'il en est encore temps ; sinon, la rakʿa entière est perdue, et l'on en fait une autre. Khalīl donne le détail plus loin (fiches sal-01-09-53b et suivantes).\n\nEt la Fātiḥa ? Al-Dasūqī : la version de Mālik selon laquelle la prosternation la répare suit l'avis qui ne la rend pas obligatoire dans chaque rakʿa.",
+    aqwal: [
+      { auteur: "At-Talqīn (par al-Mawwāq)", avis: "Un acte obligatoire ne se répare qu'en l'accomplissant.", statut: "non_precise" },
+      { auteur: "Mālik, version rapportée (al-Dasūqī ; al-Kharashī)", avis: "La Fātiḥa oubliée se répare par la prosternation.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « لِعَدَمِ جَبْرِهَا بَلْ يَأْتِي بِهَا إنْ أَمْكَنَ وَإِلَّا أَلْغَى الرَّكْعَةَ بِتَمَامِهَا وَأَتَى بِغَيْرِهَا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après al-Kāfī — celui qui sait avoir oublié un acte obligatoire sans savoir lequel : s'il doute même de son entrée en prière, il la compte comme manquée et entre de nouveau ; sûr de son entrée, il compte la Fātiḥa comme manquée ; sûr de l'entrée et de la Fātiḥa, il compte l'inclinaison comme manquée ; puis il complète et se prosterne après le salut."
+    ],
+    divergences: [],
+    exemple: "Au ẓuhr, debout dans la deuxième rakʿa, Idris se rend compte qu'il n'a fait qu'une prosternation dans la première. Deux prosternations d'oubli à la fin ne la remplaceraient pas : il revient la faire (fiche sal-01-09-63).",
+    erreurs_frequentes: [
+      "Croire que deux prosternations à la fin remplacent une inclinaison ou une prosternation oubliée."
+    ],
+    termes: [
+      { ar: "فَرِيضَة", translit: "farîda", def: "Acte obligatoire." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Idris s'aperçoit, debout dans la deuxième rakʿa, qu'il a oublié une prosternation dans la première. Que fait-il ?", choix: ["Il se prosterne deux fois avant le salut, et c'est tout", "Il revient faire la prosternation manquante", "Il n'a rien à faire", "Il se prosterne deux fois après le salut"], bonne: 1, explication: "« وَلَا بُدَّ مِنْ الْإِتْيَانِ بِهَا »." },
+      { q: "Pourquoi la prosternation d'oubli ne suffit-elle pas ?", choix: ["Elle ne répare pas un acte obligatoire", "Elle est trop courte", "Elle n'est valable que pour l'imam", "Elle est déconseillée"], bonne: 0, explication: "« لِأَنَّ الْفَرَائِضَ لَا تُجْبَرُ بِالسُّجُودِ »." },
+      { q: "Et s'il est trop tard pour accomplir l'acte oublié ?", choix: ["La prière est perdue", "Il se prosterne", "Rien", "La rakʿa ne compte pas ; il en fait une autre"], bonne: 3, explication: "« وَإِلَّا أَلْغَى الرَّكْعَةَ بِتَمَامِهَا وَأَتَى بِغَيْرِهَا »." },
+      { q: "Selon al-Kāfī, celui qui a oublié un acte obligatoire sans savoir lequel, mais est sûr d'être entré en prière, compte comme manquée…", choix: ["l'inclinaison", "le salut", "la Fātiḥa", "la dernière prosternation"], bonne: 2, explication: "« أَنْزَلَهُ فَاتِحَةَ الْكِتَابِ فَأَتَى بِهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "23" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 279 (Shamela 21604, page 278) ; témoins : al-Kharashī et al-ʿAdawī (91/315) ; al-Mawwāq (21611/493)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-16",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 16,
+    titre: "Pas de prosternation pour une sunna légère",
+    titre_ar: "وَلَا غَيْرِ مُؤَكَّدَةٍ كَتَشَهُّدٍ",
+    objectif: "Savoir qu'une sunna légère oubliée ne demande pas de prosternation, et ce qu'il en est du tashahhud.",
+    matn: "وَلَا غَيْرِ مُؤَكَّدَةٍ كَتَشَهُّدٍ",
+    regle_pratique: "Une sunna légère oubliée seule, comme un seul takbīr, ne demande pas de prosternation, et se prosterner pour elle avant le salut annule la prière ; le tashahhud, que Khalīl donne en exemple, demande pourtant une prosternation selon l'avis retenu.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Se prosterner pour elle avant le salut annule la prière (al-Dardīr : « وَبَطَلَتْ إنْ سَجَدَ لَهَا قَبْلَ السَّلَامِ »)."
+    },
+    explication: "« وَلَا غَيْرِ مُؤَكَّدَةٍ » : pas de prosternation pour une sunna légère. Al-Dasūqī donne l'exemple d'un seul takbīr ou d'un seul « samiʿa llāh », oublié seul. Avec un ajout, on se prosterne (fiche sal-01-09-01c).\n\nAttention : se prosterner pour elle avant le salut annule la prière. Al-Dardīr : « وَبَطَلَتْ إنْ سَجَدَ لَهَا قَبْلَ السَّلَامِ ».\n\n« كَتَشَهُّدٍ » : Khalīl donne le tashahhud en exemple : s'être assis, mais avoir oublié les mots. Al-Ḥaṭṭāb montre que c'est disputé :\n– pas de prosternation : Khalīl dans at-Tawḍīḥ, Ibn ʿAbd as-Salām, al-Jallāb, et l'auteur d'aṭ-Ṭirāz, qui en fait l'avis de l'école ;\n– prosternation : al-Lakhmī, Ibn Rushd, qui le compte parmi les huit sunan importantes ; Ibn Juzayy et al-Hawwārī, pour qui c'est l'avis le plus répandu ; an-Nawādir et Ibn ʿArafa.\n\nSa conclusion : « فَالْحَاصِلُ أَنَّ فِيهِ طَرِيقَيْنِ أَظْهَرُهُمَا السُّجُودُ », deux voies, dont la plus claire est de se prosterner. Al-Dardīr est plus net : l'avis de Khalīl est faible (fiche sal-01-09-04b).",
+    aqwal: [
+      { auteur: "Ibn Juzayy et al-Hawwārī (par al-Ḥaṭṭāb)", avis: "Un tashahhud oublié, même assis : on se prosterne avant le salut.", statut: "mashhur" },
+      { auteur: "Al-Lakhmī et Ibn Rushd (par al-Ḥaṭṭāb)", avis: "On se prosterne pour un seul tashahhud.", statut: "non_precise" },
+      { auteur: "Al-Jallāb, aṭ-Ṭirāz, Ibn ʿAbd as-Salām ; Khalīl dans at-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "Un seul tashahhud, assis : pas de prosternation.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : sunna légère, pas de prosternation, « وَبَطَلَتْ إنْ سَجَدَ لَهَا قَبْلَ السَّلَامِ » ; pour le tashahhud, « وَالْمُعْتَمَدُ السُّجُودُ وَمَا مَشَى عَلَيْهِ الْمُصَنِّفُ ضَعِيفٌ ».",
+    tarjih_hattab: "Pour le tashahhud : « فَالْحَاصِلُ أَنَّ فِيهِ طَرِيقَيْنِ أَظْهَرُهُمَا السُّجُودُ ». Il relève aussi que la déduction de Bahrām repose sur l'abrégé de la Mudawwana par Abū Saʿīd, et ne se tire pas du texte de la Mudawwana elle-même.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb — le dernier tashahhud oublié jusqu'au salut : d'après le Tahdhīb, on revient, on dit le tashahhud, on salue, et on se prosterne après le salut ; d'après Ibn Yūnus, si l'on s'en souvient longtemps après, rien, car « وَلَيْسَ كُلُّ النَّاسِ يَعْرِفُ التَّشَهُّدَ ».",
+      "Al-Ḥaṭṭāb, d'après an-Nawādir — celui qui suit l'imam et oublie le dernier tashahhud jusqu'au salut de l'imam le dit sans invocation, puis salue ; le premier, oublié jusqu'à ce que l'imam se lève : il se lève sans le dire."
+    ],
+    divergences: [
+      "Point à comparer — le tashahhud unique : Khalīl n'en demande pas ; al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī et al-ʿAdawī retiennent la prosternation."
+    ],
+    exemple: "Au ʿaṣr, Lina oublie une seule fois de dire « Allāhu akbar » en descendant pour une prosternation. Elle ne se prosterne pas pour cela.",
+    erreurs_frequentes: [
+      "Se prosterner avant le salut pour un seul takbīr oublié.",
+      "Conclure du texte de Khalīl qu'un tashahhud oublié ne demande rien."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : au ʿaṣr, Lina oublie une seule fois de dire « Allāhu akbar » en descendant. Que fait-elle ?", choix: ["Elle se prosterne avant le salut", "Elle se prosterne après le salut", "Elle refait sa prière", "Rien"], bonne: 3, explication: "« وَلَا غَيْرِ مُؤَكَّدَةٍ »." },
+      { q: "Et si elle se prosterne exprès pour cela, avant le salut ?", choix: ["Sa prière est nulle", "C'est recommandé", "Rien", "Elle se prosterne encore après"], bonne: 0, explication: "Al-Dardīr : « وَبَطَلَتْ إنْ سَجَدَ لَهَا قَبْلَ السَّلَامِ »." },
+      { q: "Pour le tashahhud oublié en restant assis, l'avis retenu est…", choix: ["rien", "de refaire la prière", "de se prosterner avant le salut", "de se prosterner après le salut"], bonne: 2, explication: "Al-Dardīr : « وَالْمُعْتَمَدُ السُّجُودُ »." },
+      { q: "Quelle est la conclusion d'al-Ḥaṭṭāb sur le tashahhud ?", choix: ["Pas de prosternation", "Deux voies, la plus claire est la prosternation", "La prière est nulle", "Au choix"], bonne: 1, explication: "« أَظْهَرُهُمَا السُّجُودُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "23–25" },
+    alertes: [
+      "Le segment se lit « وَلَا غَيْرِ » chez al-Dardīr, « وَغَيْرُ » dans le « ص » de Mawāhib, « أَوْ غَيْرِ » chez al-Kharashī et al-Mawwāq : même sens.",
+      "Mawāhib (569/575) rapporte d'Ibn ʿArafa que le Tahdhīb s'oppose à « قَوْلِ الْمَازِرِيِّ فِي الْمُدَوَّنَةِ » ; l'attribution paraît douteuse et n'a pas pu être vérifiée (n° 1102). La fiche ne s'en sert pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 279 (Shamela 21604, page 278) ; témoins : al-Kharashī et al-ʿAdawī (91/315–316) ; al-Mawwāq (21611/493–494) ; Minaḥ (21614/282) ; Ibn Ghāzī (14605/81)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-16b",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 16,
+    titre: "Un peu de voix haute ou de voix basse",
+    titre_ar: "وَيَسِيرِ جَهْرٍ أَوْ سِرٍّ",
+    objectif: "Savoir quand une récitation à la mauvaise voix ne demande pas de prosternation.",
+    matn: "وَيَسِيرِ جَهْرٍ أَوْ سِرٍّ",
+    regle_pratique: "Dans une prière à voix basse, réciter en se faisant entendre seulement de soi et de son voisin, ou, dans une prière à voix haute, en s'entendant seulement soi-même, ne demande pas de prosternation.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\n« وَيَسِيرِ جَهْرٍ » : un peu de voix haute. Al-Dardīr : dans une prière à voix basse, « بِأَنْ أَسْمَعَ نَفْسَهُ وَمَنْ يَلِيهِ فَقَطْ », se faire entendre seulement de soi et de son voisin.\n\n« أَوْ سِرٍّ » : ou un peu de voix basse. Al-Dardīr : dans une prière à voix haute, s'entendre seulement soi-même.\n\nDans les deux cas, pas de prosternation. On reste près de la bonne voix. Une vraie voix haute à la place de la voix basse, ou l'inverse, demande une prosternation (fiches sal-01-09-04 et -06b).\n\nAl-Dasūqī, d'après al-Bunānī, confirme cette lecture : elle suit le commentaire de Khalīl sur la Mudawwana, l'abrégé d'Ibn Abī Zayd et Ibn Yūnus. Il juge erronée une autre lecture, celle du shaykh Sālim.",
+    aqwal: [
+      { auteur: "Ibn Abī Zayd, dans son abrégé (al-ʿAdawī ; al-Dasūqī)", avis: "Une voix haute pas très forte, ou une voix basse pas très faible : pas de prosternation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « (و) لَا سُجُودَ فِي (يَسِيرِ جَهْرٍ) فِي سِرِّيَّةٍ بِأَنْ أَسْمَعَ نَفْسَهُ وَمَنْ يَلِيهِ فَقَطْ » ; un peu de voix basse dans une prière à voix haute, s'entendre soi-même.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Ghāzī et at-Tawḍīḥ — « un peu » veut dire sans exagérer, même sur toute la récitation ; ce n'est donc pas le même cas que le verset entendu (fiche sal-01-09-17)."
+    ],
+    divergences: [
+      "Point à comparer — al-Kharashī y voit une voix intermédiaire, plus haute que « s'entendre soi-même », sans atteindre le voisin ; al-ʿAdawī, son glossateur, juge plus conforme aux textes la lecture de ʿAj, que suit al-Dardīr."
+    ],
+    exemple: "Au ẓuhr, Sara récite de façon que sa voisine l'entende un peu. Elle n'a rien à faire.",
+    erreurs_frequentes: [
+      "Se prosterner pour une voix à peine plus haute ou plus basse que prescrit."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : au ẓuhr, Sara récite de façon que sa voisine l'entende un peu. Que fait-elle ?", choix: ["Elle se prosterne avant le salut", "Elle se prosterne après le salut", "Rien", "Elle recommence sa récitation"], bonne: 2, explication: "« بِأَنْ أَسْمَعَ نَفْسَهُ وَمَنْ يَلِيهِ فَقَطْ » : pas de prosternation." },
+      { q: "Au maghrib, il s'entend seulement lui-même en récitant la Fātiḥa.", choix: ["Prosternation avant le salut", "Prosternation après le salut", "Prière nulle", "Rien"], bonne: 3, explication: "Un peu de voix basse : pas de prosternation." },
+      { q: "Et s'il récite la Fātiḥa d'une voix forte au ẓuhr ?", choix: ["Prosternation après le salut", "Rien", "Prosternation avant le salut", "Prière nulle"], bonne: 0, explication: "Ce n'est plus « un peu » (fiche sal-01-09-06b)." },
+      { q: "Pour al-Dardīr, « un peu de voix haute » dans une prière à voix basse, c'est…", choix: ["crier", "s'entendre soi-même et son voisin", "remuer les lèvres", "réciter dans son cœur"], bonne: 1, explication: "« بِأَنْ أَسْمَعَ نَفْسَهُ وَمَنْ يَلِيهِ فَقَطْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "25" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 279 (Shamela 21604, page 278) ; témoins : al-Kharashī et al-ʿAdawī (91/316) ; al-Mawwāq (21611/494) ; Ibn Ghāzī (14605/82)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-17",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 17,
+    titre: "Faire entendre un verset",
+    titre_ar: "وَإِعْلَانٍ بِكَآيَةٍ",
+    objectif: "Savoir qu'un verset récité à la mauvaise voix ne demande pas de prosternation.",
+    matn: "وَإِعْلَانٍ بِكَآيَةٍ",
+    regle_pratique: "Dans une prière à voix basse, réciter à voix haute un verset ou deux, ou, dans une prière à voix haute, un verset à voix basse, ne demande pas de prosternation.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "« وَإِعْلَانٍ بِكَآيَةٍ » : faire entendre un verset, ou à peu près, à voix haute.\n\nAl-Ḥaṭṭāb cite la Mudawwana : « وَإِنْ كَانَ شَيْئًا خَفِيفًا مِنْ جَهْرٍ أَوْ إسْرَارٍ وَكَإِعْلَانِهِ بِالْآيَةِ وَنَحْوِهَا فِي الْإِسْرَارِ فَلَا سُجُودَ عَلَيْهِ ». Un peu de voix haute ou basse, ou un verset à voix haute dans une prière à voix basse : pas de prosternation.\n\nAl-Dardīr ajoute l'inverse : un verset à voix basse dans une prière à voix haute. Al-Dasūqī : « بِكَآيَةٍ » comprend deux versets ; pour trois, la question reste posée.\n\nCe n'est pas le cas précédent. Ibn Ghāzī, cité par al-Ḥaṭṭāb : « un peu de voix » veut dire sans exagérer, même sur toute la récitation ; ici, il s'agit d'un verset.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Ḥaṭṭāb)", avis: "Un verset ou à peu près, à voix haute dans une prière à voix basse : pas de prosternation.", statut: "non_precise" },
+      { auteur: "Al-Jallāb (par al-Ḥaṭṭāb)", avis: "De même pour un verset à voix basse dans une prière à voix haute.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « (و) لَا فِي (إعْلَانٍ) أَوْ إسْرَارٍ (بِكَآيَةٍ) فِي مَحَلِّ سِرٍّ أَوْ جَهْرٍ ».",
+    tarjih_hattab: "Le texte de Khalīl ne vise pas le verset dit à voix basse : « وَأَمَّا الْإِسْرَارُ بِنَحْوِ الْآيَةِ فَلَا يُؤْخَذُ مِنْ كَلَامِهِ » ; al-Jallāb le dit expressément.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb — on attribue cette règle à l'abrégé d'Ibn Abī Zayd, alors qu'elle est dans la Mudawwana, comme la cite Ibn Yūnus ; c'est pourquoi Ibn ʿArafa ne la rapporte qu'à la Mudawwana.",
+      "Al-Ḥaṭṭāb, d'après Sanad — le « peu de voix haute » de la Mudawwana peut se comprendre de deux façons : une voix qui n'atteint que le voisin, ou un verset à voix haute ; les deux sont légers."
+    ],
+    divergences: [
+      "Point à comparer — al-Kharashī lit le texte de Khalīl de façon qu'il couvre aussi le verset dit à voix basse ; al-Ḥaṭṭāb et Ibn Ghāzī disent qu'il ne le couvre pas."
+    ],
+    exemple: "Au ʿaṣr, Hamza, absorbé, prononce un verset à voix haute, puis se reprend. Il n'a rien à faire.",
+    erreurs_frequentes: [
+      "Se prosterner pour un verset dit à la mauvaise voix."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : au ʿaṣr, Hamza prononce un verset à voix haute, puis se reprend. Que fait-il ?", choix: ["Il se prosterne avant le salut", "Il se prosterne après le salut", "Il refait la rakʿa", "Rien"], bonne: 3, explication: "La Mudawwana : « فَلَا سُجُودَ عَلَيْهِ »." },
+      { q: "Et un verset à voix basse au ʿishāʾ ?", choix: ["Rien", "Prosternation avant le salut", "Prosternation après le salut", "Prière nulle"], bonne: 0, explication: "Al-Dardīr : « أَوْ إسْرَارٍ (بِكَآيَةٍ) »." },
+      { q: "Deux versets à voix haute au ẓuhr ?", choix: ["Prosternation après le salut", "Prosternation avant le salut", "Rien, comme pour un verset", "Prière nulle"], bonne: 2, explication: "Al-Dasūqī : la particule « كَ » comprend deux versets." },
+      { q: "Selon al-Ḥaṭṭāb, le texte de Khalīl vise-t-il le verset dit à voix basse ?", choix: ["Oui, expressément", "Non ; c'est al-Jallāb qui le dit", "Oui, par la Mudawwana", "Seulement pour l'imam"], bonne: 1, explication: "« فَلَا يُؤْخَذُ مِنْ كَلَامِهِ وَقَدْ صَرَّحَ بِهِ ابْنُ الْجَلَّابِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "25" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 279 (Shamela 21604, page 278) ; témoins : al-Kharashī et al-ʿAdawī (91/316) ; al-Mawwāq (21611/486, 494) ; Ibn Ghāzī (14605/82) ; at-Tawḍīḥ, cité par al-Ḥaṭṭāb ; Ibn ʿArafa (16968/232)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-142 */
 ]);
