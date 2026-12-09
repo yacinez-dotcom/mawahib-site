@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 19 — v19.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 19 — v19.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-07 (« فَصْلٌ يَجِبُ بِفَرْضٍ قِيَامٌ »), à partir de sal-01-07-01 (unité 133) — t. 2, p. 2 et suivantes.
@@ -11,6 +11,11 @@
            t. 1, p. 258–262) (2026-12-08) ; 04c à 04f et 06b d'après al-Dardīr (segments absents du « ص ») ; témoins : al-Kharashī et
            al-ʿAdawī (91/296–298), al-Mawwāq (21611/469–472), az-Zurqānī et al-Bunānī (14297/393–397), Ibn Ghāzī (14605/73–76),
            Bahrām (147313/320–322), la Mudawwana (587/59–60), at-Tawḍīḥ (14442/348–350) ; anomalies n° 1048 à 1050.
+   v19.2 : unité 135 — sal-01-07-08, -09, -10, -10b et la synthèse sal-01-07-syn (Mawāhib, t. 2, p. 6–7 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 262–263) (2026-12-08) ; 10b d'après al-Dardīr (segment absent du « ص ») ; témoins : al-Kharashī et al-ʿAdawī (91/299),
+           al-Mawwāq (21611/472–475), az-Zurqānī et al-Bunānī (14297/398–399), Minaḥ (21614/263–269), Bahrām (147313/324–325),
+           la Mudawwana (587/61) ; audit des n° 1041 à 1050 : sal-01-07-01 et -02b complétées ; anomalies n° 1051 à 1054.
+           Fin du faṣl sal-01-07.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   {
@@ -24,7 +29,7 @@ App.data.ajouterFiches([
     qualification: {
       hukm: "fard",
       nature: "rukn",
-      effet_si_omis: "Celui qui peut tenir une position et en prend une plus basse annule sa prière (Bahrām)."
+      effet_si_omis: "Celui qui prie assis une prière obligatoire alors qu'il peut se tenir debout doit la refaire, même après son temps (la Mudawwana)."
     },
     explication: "La station debout, قِيَام (qiyâm). Al-Dardīr en donne les moments : « اسْتِقْلَالًا لِلْإِحْرَامِ وَالْقِرَاءَةِ وَهُوِيِّ الرُّكُوعِ » : debout par soi-même, pour le takbīr d'entrée, la récitation et la descente vers l'inclinaison. Pendant la sourate, on peut s'appuyer, mais non s'asseoir (voir la fiche sal-01-06-24b).\n\n« إلَّا لِمَشَقَّةٍ », sauf difficulté. Laquelle ? Al-Dasūqī distingue :\n– celui qui ne peut pas du tout se tenir debout prie assis ;\n– celui qui craint de tomber malade aussi (fiche suivante) ;\n– celui qui ne craint qu'une peine passagère, qui finit avec la prière, « لَا يُصَلِّي إلَّا قَائِمًا عَلَى الْمَشْهُورِ » : il ne prie que debout, d'après l'avis le plus répandu ;\n– celui pour qui la peine est lourde reste debout s'il est en bonne santé, d'après l'avis le plus fort ; s'il est malade, les avis diffèrent.\n\nSur ce malade qui tiendrait debout, mais avec peine et fatigue, Ashhab a répondu qu'il peut prier assis : « وَدِينُ اللَّهِ يُسْرٌ », la religion d'Allah est facilité.",
     aqwal: [
@@ -61,7 +66,7 @@ App.data.ajouterFiches([
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "2–3" },
     alertes: [
       "Mawāhib (569/553), sur celui qu'on empêche : « مَنْ مَنَعَهُ وَقَهَرَهُ عَلَى فِعْلِ الصَّلَاةِ » ; az-Zurqānī (14297/389), qui cite le même texte, a « عن » : c'est bien d'empêchement qu'il s'agit (n° 1046).",
-      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 255–256 (Shamela 21604, pages 254–255) ; témoins : al-Mawwāq (21611/467), Bahrām (147313/319), az-Zurqānī et al-Bunānī (14297/389–391)."
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 255–256 (Shamela 21604, pages 254–255) ; témoins : la Mudawwana, t. 1, p. 173 (587/61), al-Mawwāq (21611/467), Bahrām (147313/319), az-Zurqānī et al-Bunānī (14297/389–391)."
     ],
     verification: "verifie"
   },
@@ -232,7 +237,7 @@ App.data.ajouterFiches([
       "Al-Ḥaṭṭāb rapporte les deux avis sur ce passage et invite à examiner la question, sans choisir."
     ],
     divergences: [
-      "Divergence — debout appuyé ou assis sans appui. Al-Dardīr : « وَالْمُعْتَمَدُ أَنَّ التَّرْتِيبَ بَيْنَ الْقِيَامِ مُسْتَنِدًا وَبَيْنَ الْجُلُوسِ مُسْتَقِلًّا مَنْدُوبٌ فَقَطْ » ; al-Kharashī et az-Zurqānī, de même. Al-Dasūqī, d'après al-Bunānī : ce n'est pas l'avis à retenir, car Ibn Nājī, al-Māzarī, at-Tawḍīḥ et d'autres tiennent l'ordre pour obligatoire."
+      "Divergence — debout appuyé ou assis sans appui. Al-Dardīr : « وَالْمُعْتَمَدُ أَنَّ التَّرْتِيبَ بَيْنَ الْقِيَامِ مُسْتَنِدًا وَبَيْنَ الْجُلُوسِ مُسْتَقِلًّا مَنْدُوبٌ فَقَطْ » ; al-Kharashī et az-Zurqānī, de même. Al-Dasūqī, d'après al-Bunānī : ce n'est pas l'avis à retenir, car Ibn Nājī, al-Māzarī, at-Tawḍīḥ et d'autres tiennent l'ordre pour obligatoire ; Minaḥ al-Jalīl conclut de même."
     ],
     exemple: "À l'hôpital, Nour ne peut plus se lever. Calée contre des coussins, elle reste assise : elle prie ainsi, et ne s'allonge pas pour prier.",
     erreurs_frequentes: [
@@ -785,4 +790,245 @@ App.data.ajouterFiches([
     verification: "verifie"
   }
   /* FIN-UNITE-134 */
+  ,
+  /* Unité 135 */
+  {
+    id: "sal-01-07-08",
+    kitab: "sal", bab: "01", fasl: "07", ordre: 8,
+    titre: "Couvrir une place impure d'un tissu pur pour y prier",
+    titre_ar: "وَلِمَرِيضٍ سَتْرُ نَجَسٍ بِطَاهِرٍ لِيُصَلِّيَ عَلَيْهِ كَالصَّحِيحِ عَلَى الْأَرْجَحِ",
+    objectif: "Savoir prier quand le lit ou le sol est impur.",
+    matn: "وَلِمَرِيضٍ سَتْرُ نَجَسٍ بِطَاهِرٍ لِيُصَلِّيَ عَلَيْهِ كَالصَّحِيحِ عَلَى الْأَرْجَحِ",
+    regle_pratique: "Le malade peut prier sur un lit ou un sol impur en y étendant un tissu pur et épais, autre que la soie s'il en trouve un ; celui qui est en bonne santé le peut aussi, d'après l'avis retenu.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le tissu doit être pur, épais et, si l'on a le choix, autre que la soie (al-Dardīr)."
+    },
+    explication: "Le lit du malade est souillé, et il ne peut pas toujours en changer. Mālik, dans la Mudawwana citée par al-Mawwāq, n'y voit pas de mal « إذَا بَسَطَ عَلَيْهِ ثَوْبًا طَاهِرًا كَثِيفًا », s'il étend dessus un tissu pur et épais. C'est sur le tissu qu'il prie, et le tissu est pur.\n\nAl-Dardīr ajoute une condition : que ce ne soit pas de la soie, sauf si l'on n'a rien d'autre.\n\n« كَالصَّحِيحِ », comme celui qui est en bonne santé. Là, on a divergé : pour certains, seul le malade a cette facilité, car l'homme valide ferait bouger l'impureté. « عَلَى الْأَرْجَحِ » désigne le choix d'Ibn Yūnus : elle vaut pour les deux, puisqu'une matière pure sépare le fidèle de l'impureté.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Pas de mal à ce que le malade prie sur un lit impur couvert d'un tissu pur et épais.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "C'est permis aussi à celui qui est en bonne santé.", statut: "rajih" },
+      { auteur: "Un maître d'Ibn Yūnus, non nommé (par al-Mawwāq)", avis: "Cette facilité n'est que pour le malade.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : permis au malade, et à celui qui est en bonne santé d'après le choix d'Ibn Yūnus.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La sandale. Al-Ḥaṭṭāb, d'après Ibn Nājī : si le dessous de la sandale est impur, l'enlever et se tenir debout dessus est permis ; on répond d'après cet avis.",
+      "Un tissu étendu sur de la soie. Ibn Nājī, cité par al-Ḥaṭṭāb, ne connaît pas de texte de l'école sur ce cas."
+    ],
+    divergences: [
+      "Complément — celui qui est en bonne santé. Al-ʿAdawī : pour lui, c'est permis mais réprouvé, car on lui demande de s'écarter de l'impureté.",
+      "Divergence — le tissu étendu sur de la soie. Al-Kharashī ne le permet pas ; al-ʿAdawī le permet à celui qui n'a pas d'autre place. Al-Bunānī rappelle qu'al-Māzarī et ʿIyāḍ interdisent de s'asseoir sur de la soie, même couverte.",
+      "Divergence — étendre un pan du vêtement qu'on porte. Al-Dasūqī rapporte l'interdiction, puis qu'an-Nafrāwī penche pour la permission, à partir du cas de la sandale."
+    ],
+    exemple: "À l'hôpital, le drap de Salim est souillé et l'on tarde à le changer. Il étend dessus une serviette propre et épaisse, et prie.",
+    erreurs_frequentes: [
+      "Retarder la prière parce que le lit est souillé, alors qu'un tissu pur suffit.",
+      "Étendre un tissu trop fin."
+    ],
+    termes: [
+      { ar: "حَرِير", translit: "harîr", def: "Soie." }
+    ],
+    quiz: [
+      { q: "Comment le malade peut-il prier sur un lit impur ?", choix: ["En s'y tenant debout", "En priant plus vite", "En y étendant un tissu pur et épais", "En s'y couchant sur le ventre"], bonne: 2, explication: "La Mudawwana, par al-Mawwāq : « إذَا بَسَطَ عَلَيْهِ ثَوْبًا طَاهِرًا كَثِيفًا »." },
+      { q: "Celui qui est en bonne santé peut-il faire de même ?", choix: ["Oui, d'après l'avis retenu", "Non, jamais", "Seulement en voyage", "Seulement le vendredi"], bonne: 0, explication: "Khalīl : « كَالصَّحِيحِ عَلَى الْأَرْجَحِ »." },
+      { q: "Mise en situation : le drap d'hôpital de Salim est souillé ; il a une serviette propre et épaisse. Que fait-il à l'heure de la prière ?", choix: ["Il attend un drap propre, même après l'heure", "Il prie sur le drap souillé", "Il ne prie pas", "Il étend la serviette et prie dessus"], bonne: 3, explication: "Il prie ainsi sur une matière pure." },
+      { q: "Quel tissu évite-t-on, si l'on en a un autre ?", choix: ["Le coton", "La soie", "La laine", "Le lin"], bonne: 1, explication: "Al-Dardīr : « غَيْرِ حَرِيرٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "6" },
+    alertes: [
+      "Le « ص » de Mawāhib (569/556) s'arrête à « بِطَاهِرٍ » ; matn complété d'après al-Dardīr (21604/261), Ibn Ghāzī (14605/74) et Bahrām (147313/324).",
+      "Mawāhib (569/556), sur la soie : « وَيُجْزِئُ … وَلَا إجْزَاءَ » ; az-Zurqānī (14297/398), qui cite le même texte d'Ibn Nājī : « ويجري … ولا إجراء » (déduire un cas d'un autre, non déclarer valable) (n° 1053).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 262 (Shamela 21604, page 261) ; témoins : al-Kharashī et al-ʿAdawī (91/299), al-Mawwāq (21611/472–473), al-Bunānī (14297/398), Bahrām (147313/325)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-07-09",
+    kitab: "sal", bab: "01", fasl: "07", ordre: 9,
+    titre: "Prier assis une surérogatoire",
+    titre_ar: "وَلِمُتَنَفِّلٍ جُلُوسٌ وَلَوْ فِي أَثْنَائِهَا",
+    objectif: "Savoir quand on peut prier assis sans excuse.",
+    matn: "وَلِمُتَنَفِّلٍ جُلُوسٌ وَلَوْ فِي أَثْنَائِهَا",
+    regle_pratique: "On peut prier assis une prière surérogatoire même si l'on tient debout, dès le début ou en cours de prière, mais debout vaut mieux ; dans une prière qui a le rang de sunna, s'asseoir sans excuse est réprouvé.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "La prière assise vaut la moitié de la prière debout (hadith rapporté par Ibn Bashīr, dans al-Ḥaṭṭāb)."
+    },
+    explication: "Le مُتَنَفِّل (moutanaffil), c'est celui qui fait une prière surérogatoire. Il peut s'asseoir, et changer en cours de prière. La Mudawwana, citée par al-Ḥaṭṭāb, envisage les deux sens :\n– il commence assis et veut se lever : il le peut, sans divergence ;\n– il commence debout et veut s'asseoir : il le peut, d'après l'avis le plus répandu.\n\nC'est ce second cas que Khalīl vise par « وَلَوْ فِي أَثْنَائِهَا », même au milieu.\n\nPermis ne veut pas dire égal. Al-Dardīr : « وَالْمُرَادُ بِالْجَوَازِ خِلَافُ الْأَوْلَى », on entend par là que le contraire vaut mieux. Et dans les prières qui ont le rang de sunna, s'asseoir est réprouvé.\n\nSi l'on peut s'asseoir, on peut à plus forte raison s'appuyer debout (al-Dardīr).\n\nPrier assis divise la récompense par deux. Est-ce aussi pour celui qui ne peut pas faire autrement ? On diverge. Ibn ʿAbd al-Barr et Ibn Ḥabīb, cités par al-Ḥaṭṭāb, ne l'appliquent qu'à celui qui tient debout.",
+    aqwal: [
+      { auteur: "La Mudawwana (Ibn Nājī, par al-Ḥaṭṭāb)", avis: "Celui qui a commencé debout peut s'asseoir.", statut: "mashhur" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Il ne s'assoit pas sans excuse.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (Ibn Nājī, par al-Ḥaṭṭāb)", avis: "S'il a eu l'intention de rester debout, il y est tenu ; sinon, non.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : permis, même en cours de prière, mais moins bien que debout ; réprouvé dans les sunan.",
+    tarjih_hattab: "Celui qui a commencé debout, puis s'est assis, peut se relever : c'est ce qui paraît juste à al-Ḥaṭṭāb ; de même pour celui qui s'était engagé à rester assis.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn ʿAbd as-Salām : la permission vaut hors des sunan fortes, comme le witr et la prière de l'éclipse ; Ibn Farḥūn y joint les deux fêtes. Sur le witr, voir aussi la fiche sal-01-07-01.",
+      "Al-Ḥaṭṭāb, d'après Ibn ʿArafa : pour Ibn Ḥabīb, celui qui prie assis peut étendre une jambe s'il est fatigué."
+    ],
+    divergences: [
+      "Complément — aller et venir entre les deux positions. Al-Dasūqī : leurs mots laissent entendre qu'on peut en changer plusieurs fois ; certains y mettent une limite, d'autres non.",
+      "Complément — le tarāwīḥ. Al-Dasūqī, d'après son maître : celui qui a manqué une rakʿa et craint, en la rattrapant debout, de manquer la suite avec l'imam fait mieux de la rattraper assis."
+    ],
+    exemple: "La nuit, Meryem prie deux rakʿas surérogatoires. Elle commence debout, se fatigue pendant une longue sourate et s'assoit pour la finir. Sa prière est valide ; debout, elle aurait eu davantage.",
+    erreurs_frequentes: [
+      "S'asseoir sans excuse dans une prière obligatoire, comme on le fait dans une surérogatoire.",
+      "Croire qu'on ne peut plus s'asseoir parce qu'on a commencé debout."
+    ],
+    termes: [
+      { ar: "مُتَنَفِّل", translit: "moutanaffil", def: "Celui qui fait une prière surérogatoire." }
+    ],
+    quiz: [
+      { q: "Peut-on prier assis une surérogatoire quand on tient debout ?", choix: ["Oui, mais debout vaut mieux", "Non, jamais", "Seulement la nuit", "Seulement si l'on est âgé"], bonne: 0, explication: "Al-Dardīr : « وَالْمُرَادُ بِالْجَوَازِ خِلَافُ الْأَوْلَى »." },
+      { q: "Mise en situation : Meryem a commencé debout une surérogatoire et veut s'asseoir à la seconde rakʿa. Que dit l'avis le plus répandu ?", choix: ["Sa prière serait nulle", "Elle doit recommencer", "Elle le peut", "Elle doit saluer d'abord"], bonne: 2, explication: "La Mudawwana, par al-Ḥaṭṭāb : « فَذَلِكَ لَهُ »." },
+      { q: "Que vaut la prière assise, d'après le hadith rapporté dans al-Ḥaṭṭāb ?", choix: ["Autant que debout", "La moitié de la prière debout", "Le quart de la prière debout", "Le double"], bonne: 1, explication: "« صَلَاةَ الْجَالِسِ عَلَى النِّصْفِ مِنْ صَلَاةِ الْقَائِمِ »." },
+      { q: "Selon al-Dardīr, que vaut s'asseoir sans excuse dans une prière de rang sunna ?", choix: ["C'est recommandé", "C'est interdit", "C'est obligatoire", "C'est réprouvé"], bonne: 3, explication: "« إذْ الْجُلُوسُ فِيهَا مَكْرُوهٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "6–7" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 262 (Shamela 21604, page 261) ; témoins : la Mudawwana, t. 1, p. 173 (587/61) ; al-Kharashī et al-ʿAdawī (91/299) ; az-Zurqānī (14297/398).",
+      "L'édition d'al-Dasūqī (21604/261) porte « وَرَدَّ الْمُصَنِّفُ بِأَوْ » ; plus bas, sur la même page, elle a bien « بِلَوْ », le mot de Khalīl (n° 1054)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-07-10",
+    kitab: "sal", bab: "01", fasl: "07", ordre: 10,
+    titre: "… sauf si l'on s'est engagé à la finir debout",
+    titre_ar: "إنْ لَمْ يَدْخُلْ عَلَى الْإِتْمَامِ",
+    objectif: "Savoir ce qui oblige à rester debout dans une surérogatoire.",
+    matn: "إنْ لَمْ يَدْخُلْ عَلَى الْإِتْمَامِ",
+    regle_pratique: "On ne peut plus s'asseoir dans une surérogatoire si l'on a fait vœu, en le prononçant, de la prier debout ; avoir seulement eu l'intention de rester debout n'y oblige pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui avait fait ce vœu et finit assis a péché, mais sa prière n'est pas nulle (al-Kharashī)."
+    },
+    explication: "Mot à mot : « s'il n'y est pas entré pour la finir » debout. Qu'est-ce que Khalīl vise ?\n\nAl-Dardīr l'explique par le نَذْر (nadhr), le vœu : « فَإِنْ نَذَرَ الْقِيَامَ بِاللَّفْظِ وَجَبَ الْقِيَامُ », si l'on a fait vœu, en paroles, de rester debout, on y est tenu. Quant à l'intention, « فَلَا يَلْزَمُ بِهَا قِيَامٌ », elle n'oblige à rien.\n\nAinsi, celui qui a eu l'intention de finir debout, celui qui a eu l'intention de s'asseoir et celui qui n'y a pas pensé peuvent tous s'asseoir (al-Dasūqī).\n\nAl-Ḥaṭṭāb lit ici la pensée d'al-Lakhmī : celui qui s'est engagé ne s'assoit pas ; celui qui voulait s'asseoir s'assoit ; pour celui qui voulait rester debout sans s'y engager, deux avis, et Khalīl suit Ibn al-Qāsim : il peut s'asseoir.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, expliqué par Ibn Rushd (par al-Mawwāq)", avis: "Celui qui a commencé debout, avec l'intention de finir debout, peut finir assis : Ibn Rushd le juge plus juste (« الْأَظْهَرُ »).", statut: "rajih" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Il ne le peut pas.", statut: "qawl" },
+      { auteur: "Un des maîtres de ʿAbd al-Ḥaqq (Ibn ʿArafa, par al-Ḥaṭṭāb)", avis: "L'intention de rester debout oblige, comme un vœu.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : seul le vœu prononcé oblige à rester debout ; l'intention, non.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Abū ʿImrān, cité par al-Ḥaṭṭāb : de même, celui qui a commencé une longue sourate n'est pas tenu de la finir."
+    ],
+    divergences: [
+      "Divergence — sur quoi portait le désaccord entre Ibn al-Qāsim et Ashhab ? Al-Dasūqī : pour Ibn Rushd et Abū ʿImrān, sur tous ceux qui n'ont pas fait de vœu ; pour al-Lakhmī, sur celui qui voulait rester debout. Ibn ʿArafa préfère la première lecture.",
+      "Divergence — le vœu est-il rempli si l'on a fini assis ? Al-Dasūqī rapporte que l'un de ses maîtres fait refaire la prière, et qu'al-ʿAdawī juge le vœu rempli."
+    ],
+    exemple: "Yassine commence une surérogatoire en se disant qu'il restera debout. Fatigué, il peut s'asseoir. S'il avait dit « Je fais vœu de prier deux rakʿas debout », il devrait rester debout.",
+    erreurs_frequentes: [
+      "Se croire lié par une simple intention de rester debout.",
+      "Prononcer un vœu à la légère : il engage."
+    ],
+    termes: [
+      { ar: "نَذْر", translit: "nadhr", def: "Vœu par lequel on s'oblige à une œuvre." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce qui oblige à finir debout une surérogatoire ?", choix: ["L'avoir commencée debout", "En avoir fait le vœu, en le prononçant", "En avoir eu l'intention", "La faire à la mosquée"], bonne: 1, explication: "Al-Dardīr : « فَإِنْ نَذَرَ الْقِيَامَ بِاللَّفْظِ وَجَبَ الْقِيَامُ »." },
+      { q: "Mise en situation : Yassine voulait prier debout deux rakʿas surérogatoires, sans l'avoir promis ; il se fatigue. Que peut-il faire ?", choix: ["Rester debout à tout prix", "Saluer et recommencer", "Se coucher", "S'asseoir"], bonne: 3, explication: "Al-Dardīr, sur l'intention : « فَلَا يَلْزَمُ بِهَا قِيَامٌ »." },
+      { q: "Qui pensait que l'intention oblige comme un vœu ?", choix: ["Ibn al-Qāsim", "Ibn Rushd", "Un des maîtres de ʿAbd al-Ḥaqq", "Abū ʿImrān"], bonne: 2, explication: "Ibn ʿArafa, cité par al-Ḥaṭṭāb : « يَصِيرُ بِالنِّيَّةِ كَنَذْرٍ »." },
+      { q: "Celui qui avait fait ce vœu et finit assis ?", choix: ["Il a péché, mais sa prière n'est pas nulle", "Sa prière est nulle", "Il n'a rien fait de mal", "Il se prosterne pour l'oubli"], bonne: 0, explication: "Al-Kharashī : « أَثِمَ وَلَا تَبْطُلُ صَلَاتُهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "7" },
+    alertes: [
+      "L'édition d'al-Dasūqī (21604/261) porte « أَتَمَّ وَلَا تَبْطُلُ صَلَاتُهُ » (« il a fini ») ; al-Kharashī (91/299) et az-Zurqānī (14297/399) : « أَثِمَ », « il a péché » (n° 1051).",
+      "L'édition d'al-Kharashī (91/299) porte « نَدَرَ » et « وَأَمَانِيَّهُ ذَلِكَ » ; al-ʿAdawī, qui le cite : « نَذَرَ » et « وَأَمَّا نِيَّةُ ذَلِكَ » (n° 1052).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 262 (Shamela 21604, page 261) ; témoins : al-Mawwāq (21611/474), al-Bunānī (14297/398–399)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-07-10b",
+    kitab: "sal", bab: "01", fasl: "07", ordre: 10,
+    titre: "Mais non couché, même dès le début",
+    titre_ar: "لَا اضْطِجَاعٌ وَإِنْ أَوَّلًا",
+    objectif: "Savoir qui peut prier couché une surérogatoire.",
+    matn: "لَا اضْطِجَاعٌ وَإِنْ أَوَّلًا",
+    regle_pratique: "Celui qui peut s'asseoir, même en s'appuyant, ne prie pas couché une surérogatoire, qu'il soit malade ou non, et même s'il l'a commencée couché ; celui qui ne peut que rester couché la prie couché.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Surérogatoire faite couché par celui qui peut s'asseoir : non valide (al-Dasūqī)."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\nLa facilité donnée pour les surérogatoires s'arrête à la position assise. L'اضْطِجَاع (idtijâʿ), la position couchée, n'est pas permis à celui qui peut faire mieux. Al-Dasūqī : « بَلْ وَلَا يَصِحُّ النَّفَلُ فِي هَذِهِ الْحَالَةِ », une telle prière n'est même pas valide.\n\n« وَإِنْ أَوَّلًا », même dès le début : qu'on se couche en cours de prière ou qu'on la commence couché, c'est pareil (al-Dardīr).\n\nLe malade ? S'il peut s'asseoir, la règle est la même pour lui : al-Dasūqī, « وَهُوَ كَذَلِكَ عَلَى الْمُعْتَمَدِ ». S'il ne peut que rester couché, il prie ses surérogatoires couché, « بِاتِّفَاقٍ », d'un commun accord.",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib (par al-Dasūqī)", avis: "Celui qui peut s'asseoir ne prie pas couché une surérogatoire (« عَلَى الْأَصَحِّ »).", statut: "rajih" },
+      { auteur: "Ibn al-Jallāb (al-Lakhmī, par al-Dasūqī)", avis: "C'est permis au malade seulement.", statut: "qawl" },
+      { auteur: "Al-Abharī (al-Lakhmī, par al-Dasūqī)", avis: "C'est permis même à celui qui est en bonne santé.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : non permis à celui qui peut s'asseoir, malade ou non (« عَلَى الْمُعْتَمَدِ ») ; permis à celui qui ne peut que rester couché.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Divergence — le malade. Al-Kharashī le permet au malade, sans préciser. Az-Zurqānī place le désaccord chez celui qui ne peut que rester couché ; al-Bunānī et al-Dasūqī jugent cela faux : le désaccord porte sur celui qui peut s'asseoir."
+    ],
+    exemple: "Grippé, Samir garde le lit, mais il peut s'asseoir contre son oreiller : pour ses surérogatoires, il s'assoit. Son voisin de chambre, qui ne peut pas se redresser, les prie couché.",
+    erreurs_frequentes: [
+      "Croire que, puisqu'on peut prier assis une surérogatoire, on peut aussi la prier couché.",
+      "Priver de surérogatoires celui qui ne peut que rester couché."
+    ],
+    termes: [
+      { ar: "اضْطِجَاع", translit: "idtijâʿ", def: "Position couchée." }
+    ],
+    quiz: [
+      { q: "Que vaut une surérogatoire faite couché par celui qui peut s'asseoir ?", choix: ["La moitié de la prière debout", "Elle est seulement réprouvée", "Elle est valide s'il est fatigué", "Elle n'est pas valide"], bonne: 3, explication: "Al-Dasūqī : « بَلْ وَلَا يَصِحُّ النَّفَلُ فِي هَذِهِ الْحَالَةِ »." },
+      { q: "Et s'il l'a commencée couché ?", choix: ["Elle devient valide", "Cela n'y change rien", "Il la finit debout", "Il perd la moitié de la récompense"], bonne: 1, explication: "Khalīl : « وَإِنْ أَوَّلًا »." },
+      { q: "Mise en situation : le voisin de Samir ne peut que rester couché. Peut-il faire des surérogatoires ?", choix: ["Oui, couché", "Non", "Seulement une fois guéri", "Seulement si on le soutient assis"], bonne: 0, explication: "Al-Dasūqī : c'est permis « بِاتِّفَاقٍ »." },
+      { q: "Qui le permettait même à celui qui est en bonne santé ?", choix: ["Ibn al-Ḥājib", "Al-Dardīr", "Al-Abharī", "Ibn al-Jallāb"], bonne: 2, explication: "Al-Dasūqī : « وَأَجَازَهُ الْأَبْهَرِيُّ حَتَّى لِلصَّحِيحِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "7" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib (569/557) ; matn d'après al-Dardīr (21604/261), al-Kharashī (91/299) et Bahrām (147313/324). La référence donne la page du segment voisin.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 262–263 (Shamela 21604, pages 261–262) ; témoins : az-Zurqānī et al-Bunānī (14297/399)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-07-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "07",
+    titre: "La station debout et ce qui la remplace",
+    quiz: [
+      { q: "Dans quel ordre descend-on quand on ne peut plus se tenir debout seul ?",
+        choix: ["Debout appuyé, assis sans appui, assis appuyé, couché", "Assis sans appui, couché, debout appuyé, assis appuyé", "Couché, assis appuyé, assis sans appui, debout appuyé", "Assis appuyé, assis sans appui, debout appuyé, couché"],
+        bonne: 0,
+        explication: "Voir les fiches 02, 02b et 04b." },
+      { q: "Mise en situation : Hicham, en bonne santé mais fatigué, prie assis le ʿishāʾ obligatoire. Qu'en est-il ?",
+        choix: ["Sa prière est valide", "Sa prière est réprouvée, mais valide", "Il se prosterne pour l'oubli", "Sa prière ne vaut pas, il doit la refaire"],
+        bonne: 3,
+        explication: "Voir la fiche 01." },
+      { q: "Comment s'assoit de préférence celui qui prie assis, à la place de la station debout ?",
+        choix: ["Sur les talons", "En tailleur", "Les jambes allongées", "Les cuisses dressées"],
+        bonne: 1,
+        explication: "Voir la fiche 03." },
+      { q: "Mise en situation : priant seul le ẓuhr, un homme valide s'adosse exprès à un mur pendant la Fātiḥa, au point qu'il tomberait sans lui. Que devient sa prière ?",
+        choix: ["Elle est valide", "Elle est seulement réprouvée", "Elle est nulle", "Il perd une rakʿa"],
+        bonne: 2,
+        explication: "Voir la fiche 04 ; par oubli, il ne perdrait que la rakʿa." },
+      { q: "Celui qui prie couché sur le dos, que met-il du côté de la qibla ?",
+        choix: ["Les pieds", "La tête", "L'épaule droite", "L'épaule gauche"],
+        bonne: 0,
+        explication: "Voir la fiche 04b." },
+      { q: "Que fait celui qui prie assis et redevient capable de se tenir debout ?",
+        choix: ["Il finit assis", "Il se lève et continue", "Il recommence sa prière", "Il salue et attend"],
+        bonne: 1,
+        explication: "Voir la fiche 05." },
+      { q: "Mise en situation : Walid, paralysé mais conscient, ne peut bouger que les yeux. Que devient sa prière ?",
+        choix: ["Elle est levée", "Un proche la fait pour lui", "Il la rattrapera une fois guéri", "Il prie par l'intention et un mouvement des yeux"],
+        bonne: 3,
+        explication: "Voir la fiche 06b." },
+      { q: "Dans quelle prière peut-on s'asseoir sans excuse ?",
+        choix: ["Le ṣubḥ", "Le maghrib", "Une surérogatoire", "Le ʿaṣr"],
+        bonne: 2,
+        explication: "Voir la fiche 09 ; mais non s'y coucher (fiche 10b)." }
+    ]
+  }
+  /* FIN-UNITE-135 */
 ]);
