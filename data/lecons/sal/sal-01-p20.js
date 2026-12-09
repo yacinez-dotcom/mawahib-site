@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 20 — v20.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 20 — v20.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-08 (« فَصْلٌ وَجَبَ قَضَاءُ فَائِتَةٍ مُطْلَقًا »), à partir de sal-01-08-01a (unité 136) — t. 2, p. 7 et suivantes.
@@ -14,6 +14,11 @@
            at-Tawḍīḥ (14442/371–374), ash-Sharḥ aṣ-ṣaghīr et as-Sāwī (21607/366–368), Zarrūq sur la Risāla (14556/298–301) ;
            audit des n° 1051 à 1062 : alerte de sal-01-08-01a corrigée (n° 1056) ; renvoi de sal-01-08-01e précisé ;
            anomalies n° 1063 à 1070.
+   v20.2 : unité 138 — sal-01-08-06c à -06i et la synthèse sal-01-08-syn (Mawāhib, t. 2, p. 11–14 ; al-Dardīr / al-Dasūqī, t. 1,
+           p. 268–273) (2026-12-08) ; 06g, 06h et 06i d'après al-Dardīr (cités dans le « ص », non commentés) ; témoins : al-Kharashī et
+           al-ʿAdawī (91/302–306), al-Mawwāq (21611/480–482), az-Zurqānī et al-Bunānī (14297/406–408), Minaḥ (21614/276–280),
+           Bahrām (147313/332–335), Ibn Ghāzī (14605/80–81), at-Tawḍīḥ (14442/376–379), ash-Sharḥ aṣ-ṣaghīr et as-Sāwī
+           (21607/369–373) ; anomalies n° 1071 à 1076 ; fin du faṣl sal-01-08.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 136 */
@@ -735,6 +740,379 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 268 (Shamela 21604, page 267) ; témoins : al-Kharashī et al-ʿAdawī (91/302) ; al-Mawwāq (21611/480) ; Minaḥ (21614/276) ; Bahrām (147313/332)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-137 */
+  /* Unité 138 */
+  {
+    id: "sal-01-08-06c",
+    kitab: "sal", bab: "01", fasl: "08", ordre: 6,
+    titre: "Deux prières qui se suivent, sans savoir lesquelles",
+    titre_ar: "وَإِنْ نَسِيَ صَلَاةً وَثَانِيَتَهَا صَلَّى سِتًّا وَنُدِبَ تَقْدِيمُ ظُهْرٍ",
+    objectif: "Savoir rattraper deux prières qui se suivent quand on ignore lesquelles.",
+    matn: "وَإِنْ نَسِيَ صَلَاةً وَثَانِيَتَهَا صَلَّى سِتًّا وَنُدِبَ تَقْدِيمُ ظُهْرٍ",
+    regle_pratique: "Celui qui a manqué deux prières qui se suivent, sans savoir lesquelles, fait les cinq dans l'ordre, de préférence à partir du ẓuhr : cela suffit, d'après l'avis le plus fort. Khalīl en demande une sixième : refaire la première.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'on ne fait pas la sixième, on est quitte, d'après l'avis le plus fort (al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr)."
+    },
+    explication: "On sait qu'on a manqué « une prière et sa deuxième », c'est-à-dire deux prières de suite. Mais lesquelles ? Al-Dardīr énumère les cas possibles :\n– le ẓuhr et le ʿaṣr ;\n– le ʿaṣr et le maghrib ;\n– le maghrib et le ʿishāʾ ;\n– le ʿishāʾ et le ṣubḥ ;\n– le ṣubḥ et le ẓuhr.\n\n« صَلَّى سِتًّا » : Khalīl demande six prières : ẓuhr, ʿaṣr, maghrib, ʿishāʾ, ṣubḥ, puis de nouveau le ẓuhr. Pourquoi ce second ẓuhr ? Parce qu'on a peut-être manqué le ṣubḥ, puis le ẓuhr : pour les rattraper dans cet ordre, il faut un ẓuhr après le ṣubḥ.\n\nMais cette sixième prière ne sert qu'à l'ordre. Or l'ordre des prières manquées est obligatoire, sans être une condition (fiche sal-01-08-02) : une fois faites, elles comptent. Al-Dasūqī dit donc de la règle des six : « فَرْعٌ مَشْهُورٌ مَبْنِيٌّ عَلَى ضَعِيفٍ », une règle répandue, mais bâtie sur un avis faible. Dans ash-Sharḥ aṣ-ṣaghīr, al-Dardīr s'en tient à cinq : « وَعَلَيْهِ فَلَا يُصَلِّي إلَّا خَمْسًا ».\n\n« وَنُدِبَ تَقْدِيمُ ظُهْرٍ » : il est recommandé de commencer par le ẓuhr. Al-Ḥaṭṭāb : « لِأَنَّهَا أَوَّلُ صَلَاةٍ بَدَأَ بِهَا جِبْرِيلُ », l'ange Jibrīl a commencé par elle. Pour celui qui suit la règle des six, « وَأَيُّ صَلَاةٍ بَدَأَ بِهَا أَعَادَهَا » : celle par où il commence est celle qu'il refait à la fin.",
+    aqwal: [
+      { auteur: "Khalīl (al-Dasūqī)", avis: "Six prières : les cinq, puis la première de nouveau.", statut: "mashhur" },
+      { auteur: "Ibn Rushd et d'autres (al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr)", avis: "Cinq suffisent.", statut: "rajih" },
+      { auteur: "Avis rapporté par Abū ṭ-Ṭāhir (al-Ḥaṭṭāb)", avis: "On commence par le ṣubḥ, qui ouvre le jour.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (al-Mawwāq)", avis: "Commencer par le ṣubḥ est préférable.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : cinq suffisent. Al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr, le dit l'avis le plus fort, et as-Sāwī l'avis retenu ; al-Dasūqī dit la règle des six bâtie sur un avis faible.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — al-Dardīr. Dans al-Sharḥ al-kabīr, il explique les six prières de Khalīl ; dans ash-Sharḥ aṣ-ṣaghīr, il n'en demande que cinq.",
+      "Complément — si l'on en sait plus. Al-Dasūqī : deux prières de nuit, on fait le maghrib et le ʿishāʾ ; deux de jour, les trois prières de jour ; une de jour puis une de nuit, le ʿaṣr et le maghrib ; une de nuit puis une de jour, le ʿishāʾ et le ṣubḥ."
+    ],
+    exemple: "Zaynab sait qu'elle a manqué deux prières de suite, mais ne sait plus lesquelles. Elle fait le ẓuhr, le ʿaṣr, le maghrib, le ʿishāʾ et le ṣubḥ. Si elle veut suivre Khalīl, elle refait le ẓuhr.",
+    erreurs_frequentes: [
+      "Choisir deux prières au hasard.",
+      "Croire que la sixième prière est exigée par tous."
+    ],
+    termes: [
+      { ar: "تَرْتِيبُ الْفَوَائِتِ", translit: "tartîbou l-fawâ'it", def: "L'ordre des prières manquées : rattraper d'abord la première manquée." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Zaynab a manqué deux prières de suite, sans savoir lesquelles. D'après l'avis le plus fort, combien de prières suffisent ?", choix: ["Cinq", "Deux", "Trois", "Dix"], bonne: 0, explication: "Al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr : « فَلَا يُصَلِّي إلَّا خَمْسًا »." },
+      { q: "Khalīl en demande six. Quelle est la sixième ?", choix: ["Le witr", "Deux rakʿas surérogatoires", "La première, refaite", "La quatrième, refaite"], bonne: 2, explication: "Al-Ḥaṭṭāb : « وَأَيُّ صَلَاةٍ بَدَأَ بِهَا أَعَادَهَا »." },
+      { q: "Par quelle prière Khalīl recommande-t-il de commencer ?", choix: ["Le ṣubḥ", "Le ẓuhr", "Le maghrib", "Le ʿishāʾ"], bonne: 1, explication: "« وَنُدِبَ تَقْدِيمُ ظُهْرٍ »." },
+      { q: "Si elle sait que c'étaient deux prières de nuit, que fait-elle ?", choix: ["Les cinq prières", "Le ʿishāʾ et le ṣubḥ", "Le ʿaṣr et le maghrib", "Le maghrib et le ʿishāʾ"], bonne: 3, explication: "Al-Dasūqī : « صَلَّى الْمَغْرِبَ وَالْعِشَاءَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "11–13" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 268 (Shamela 21604, page 267) ; témoins : ash-Sharḥ aṣ-ṣaghīr et as-Sāwī (21607/369–372) ; al-Mawwāq (21611/480) ; al-Kharashī (91/302) ; az-Zurqānī (14297/406) ; Minaḥ (21614/276) ; Bahrām (147313/332) ; at-Tawḍīḥ (14442/379)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-08-06d",
+    kitab: "sal", bab: "01", fasl: "08", ordre: 6,
+    titre: "Deux prières séparées par d'autres, sans savoir lesquelles",
+    titre_ar: "وَفِي ثَالِثَتِهَا أَوْ رَابِعَتِهَا أَوْ خَامِسَتِهَا كَذَلِكَ يُثَنِّي بِالْمَنْسِيِّ",
+    objectif: "Savoir rattraper deux prières dont on connaît seulement l'écart.",
+    matn: "وَفِي ثَالِثَتِهَا أَوْ رَابِعَتِهَا أَوْ خَامِسَتِهَا كَذَلِكَ يُثَنِّي بِالْمَنْسِيِّ",
+    regle_pratique: "Celui qui a manqué deux prières, en sachant combien d'autres les séparent mais non lesquelles, fait les cinq : cela suffit, d'après l'avis le plus fort. Il passe chaque fois à celle qui vient au même écart. Khalīl en demande une sixième : refaire la première.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'on ne fait pas la sixième, on est quitte, d'après l'avis le plus fort (al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr)."
+    },
+    explication: "On compte à partir de la première prière manquée, en la comptant elle-même :\n– « ثَالِثَتِهَا », sa troisième : une prière les sépare (comme le ẓuhr et le maghrib) ;\n– « رَابِعَتِهَا », sa quatrième : deux prières les séparent (comme le ẓuhr et le ʿishāʾ) ;\n– « خَامِسَتِهَا », sa cinquième : trois prières les séparent (comme le ẓuhr et le ṣubḥ).\n\n« كَذَلِكَ », de même : Khalīl demande encore six prières, de préférence à partir du ẓuhr. D'après l'avis le plus fort, cinq suffisent, comme dans la fiche précédente.\n\n« يُثَنِّي بِالْمَنْسِيِّ » : il fait suivre chaque prière de l'autre prière manquée. Al-Dardīr explique : « فَكُلَّمَا شَرَعَ فِي صَلَاةٍ قَدَّرَ أَنَّهَا الْأُولَى مِنْ الْمَنْسِيِّ ». À chaque prière, on suppose que c'est la première des deux ; on fait donc ensuite celle qui serait la seconde. Et ainsi de suite.\n\nEn commençant par le ẓuhr, cela donne (al-Dasūqī) :\n– une prière d'écart : ẓuhr, maghrib, ṣubḥ, ʿaṣr, ʿishāʾ ;\n– deux prières d'écart : ẓuhr, ʿishāʾ, ʿaṣr, ṣubḥ, maghrib ;\n– trois prières d'écart : ẓuhr, ṣubḥ, ʿishāʾ, maghrib, ʿaṣr.\n\nPour suivre Khalīl, on ajoute à la fin un second ẓuhr.",
+    aqwal: [
+      { auteur: "Khalīl (as-Sāwī)", avis: "Six prières.", statut: "mashhur" },
+      { auteur: "Ibn Rushd et d'autres (al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr)", avis: "Cinq suffisent.", statut: "rajih" },
+      { auteur: "Al-Māzarī (al-Mawwāq)", avis: "Six prières, en commençant par le ṣubḥ.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : cinq suffisent, en gardant l'alternance. Al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr : « لَا سِتًّا كَمَا قَالَ الشَّيْخُ », et non six comme l'a dit Khalīl ; as-Sāwī : c'est l'avis retenu.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — al-Dardīr. Dans al-Sharḥ al-kabīr, il explique les six prières de Khalīl ; dans ash-Sharḥ aṣ-ṣaghīr, il n'en demande que cinq."
+    ],
+    exemple: "Younes sait qu'il a manqué deux prières, avec une seule prière entre les deux. Il fait le ẓuhr, le maghrib, le ṣubḥ, le ʿaṣr et le ʿishāʾ. Si c'étaient le ʿaṣr et le ʿishāʾ, par exemple, il les a bien faits, dans cet ordre.",
+    erreurs_frequentes: [
+      "Compter l'écart sans compter la première prière : la « troisième » n'est séparée que par une prière.",
+      "Croire que la sixième prière est exigée par tous."
+    ],
+    termes: [
+      { ar: "مَنْسِيَّة", translit: "mansiyya", def: "Prière oubliée, qu'on doit rattraper." }
+    ],
+    quiz: [
+      { q: "« Une prière et sa troisième » : combien de prières les séparent ?", choix: ["Aucune", "Une", "Deux", "Trois"], bonne: 1, explication: "Al-Dardīr : « وَهُمَا مَا بَيْنَهُمَا وَاحِدَةٌ »." },
+      { q: "Mise en situation : Younes a manqué deux prières séparées par une seule. Il a commencé par le ẓuhr. Laquelle fait-il ensuite ?", choix: ["Le maghrib", "Le ʿaṣr", "Le ʿishāʾ", "Le ṣubḥ"], bonne: 0, explication: "Si le ẓuhr est la première manquée, la seconde est le maghrib." },
+      { q: "Et si deux prières les séparaient ?", choix: ["Le ʿaṣr", "Le maghrib", "Le ṣubḥ", "Le ʿishāʾ"], bonne: 3, explication: "La quatrième, en comptant le ẓuhr, est le ʿishāʾ." },
+      { q: "D'après l'avis le plus fort, combien de prières suffisent ?", choix: ["Deux", "Trois", "Cinq", "Six"], bonne: 2, explication: "Al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr : « لَا سِتًّا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "11–13" },
+    alertes: [
+      "Pour la « cinquième », l'édition d'al-Dasūqī (21604/268) porte « مَا بَيْنَهُمَا أَرْبَعُ صَلَوَاتٍ » (quatre prières entre les deux) ; Minaḥ (21614/277) et az-Zurqānī (14297/407) : trois, ce que confirment les exemples d'al-Dasūqī lui-même (n° 1071).",
+      "Dans son exemple, Mawāhib (569/563) porte « فَفِي صَلَاةٍ وَثَانِيَتِهَا يُثَنِّي بِثَالِثَةِ الصَّلَاةِ » ; le calcul montre qu'il s'agit d'une prière et de sa troisième, comme dans al-Kharashī (91/302) (n° 1072).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 268–269 (Shamela 21604, pages 267–268) ; témoins : ash-Sharḥ aṣ-ṣaghīr et as-Sāwī (21607/369–370) ; al-Kharashī (91/302–303) ; al-Mawwāq (21611/480–481) ; Minaḥ (21614/277) ; Bahrām (147313/332–333)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-08-06e",
+    kitab: "sal", bab: "01", fasl: "08", ordre: 6,
+    titre: "La même prière de deux jours, sans savoir laquelle",
+    titre_ar: "وَصَلَّى الْخَمْسَ مَرَّتَيْنِ فِي سَادِسَتِهَا وَحَادِيَةَ عَشْرَتِهَا",
+    objectif: "Savoir rattraper une même prière, manquée deux jours, quand on ignore laquelle.",
+    matn: "وَصَلَّى الْخَمْسَ مَرَّتَيْنِ فِي سَادِسَتِهَا وَحَادِيَةَ عَشْرَتِهَا",
+    regle_pratique: "Celui qui a manqué la même prière deux jours différents, sans savoir laquelle, fait deux fois les cinq prières ; s'il sait laquelle, il la fait deux fois.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "On compte à partir d'une prière, en la comptant elle-même. « سَادِسَتِهَا », sa sixième, est la même prière, le lendemain. « حَادِيَةَ عَشْرَتِهَا », sa onzième, est la même, le surlendemain. Ce sont مُتَمَاثِلَتَانِ (moutamâthilatân), deux prières semblables, de deux jours.\n\nOn sait donc qu'on a manqué deux fois la même prière. Mais laquelle : deux ẓuhr, deux ʿaṣr ?\n\n« وَصَلَّى الْخَمْسَ مَرَّتَيْنِ » : on fait deux fois les cinq. Al-Dardīr en donne la raison : pour une prière inconnue, on en fait cinq (fiche sal-01-08-06a) ; ici, il y en a deux.\n\nComment s'y prendre ? Les cinq à la suite, puis encore les cinq. C'est le choix d'Ibn ʿArafa : dans son intention, on ne passe ainsi qu'une fois d'un jour à l'autre. Al-Ḥaṭṭāb y voit le sens des mots de Khalīl.\n\nEt si l'on sait que c'était le ẓuhr ? Al-Kharashī : « صَلَّى ظُهْرَيْنِ فَقَطْ », on fait seulement deux ẓuhr.",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "On fait les cinq prières, puis on les refait.", statut: "non_precise" },
+      { auteur: "Al-Māzarī (Ibn ʿArafa, par al-Ḥaṭṭāb)", avis: "On fait chaque prière deux fois : deux ẓuhr, deux ʿaṣr, et ainsi de suite.", statut: "qawl" },
+      { auteur: "Al-Bisāṭī (par al-Ḥaṭṭāb)", avis: "De la sixième à la onzième, on fait toujours dix prières.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : les cinq à la suite, puis encore les cinq ; as-Sāwī : « وَهَذَا الْحُكْمُ مُتَّفَقٌ عَلَيْهِ فِي الْمَذْهَبِ », toute l'école est d'accord sur les dix prières.",
+    tarjih_hattab: "Contre al-Bisāṭī, qui demande dix prières de la sixième à la onzième : « وَالصَّوَابُ مَا قَدَّمْنَاهُ ». Pour la septième, la huitième, la neuvième et la dixième, six prières suffisent.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn ʿArafa — les autres écarts. On divise le nombre par cinq ; le reste donne l'écart équivalent : une prière et sa septième se traitent comme une prière et sa deuxième (fiche sal-01-08-06c), la huitième comme la troisième, la neuvième comme la quatrième, et la dixième comme la cinquième (fiche sal-01-08-06d).",
+      "Al-Ḥaṭṭāb — deux prières dont on ignore tout, même l'écart : d'un même jour, on fait les cinq, du ṣubḥ au ʿishāʾ ; de deux jours, ou si l'on ne sait pas, on fait deux fois les cinq.",
+      "Al-Ḥaṭṭāb, d'après Saḥnūn — cinq prières de cinq jours, sans savoir lesquelles : on fait cinq jours de prières."
+    ],
+    divergences: [
+      "Point à comparer — de la septième à la dixième. Al-Kharashī donne raison à al-Bisāṭī ; al-Bunānī, Minaḥ et as-Sāwī donnent raison à al-Ḥaṭṭāb."
+    ],
+    exemple: "Anas sait qu'il a manqué la même prière samedi et dimanche, mais ne sait plus laquelle. Il fait les cinq prières, puis il les refait. S'il savait que c'était le ʿaṣr, deux ʿaṣr suffiraient.",
+    erreurs_frequentes: [
+      "Ne faire que les cinq prières une fois, alors qu'on en doit deux.",
+      "Faire dix prières alors qu'on sait laquelle on a manquée."
+    ],
+    termes: [
+      { ar: "مُتَمَاثِلَتَانِ", translit: "moutamâthilatân", def: "Deux prières semblables : la même prière, de deux jours différents." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Anas a manqué la même prière samedi et dimanche, sans savoir laquelle. Que fait-il ?", choix: ["Deux prières, au choix", "Les cinq prières, une fois", "Six prières", "Les cinq prières, deux fois"], bonne: 3, explication: "« وَصَلَّى الْخَمْسَ مَرَّتَيْنِ »." },
+      { q: "S'il sait que c'était le ẓuhr, les deux jours ?", choix: ["Dix prières", "Deux ẓuhr", "Un seul ẓuhr", "Cinq ẓuhr"], bonne: 1, explication: "Al-Kharashī : « صَلَّى ظُهْرَيْنِ فَقَطْ »." },
+      { q: "La « sixième » d'une prière, c'est…", choix: ["la dernière du jour", "la prière d'avant", "la même prière, le lendemain", "une surérogatoire"], bonne: 2, explication: "Al-Dardīr : « وَهِيَ مُمَاثِلَتُهَا مِنْ الْيَوْمِ الثَّانِي »." },
+      { q: "Pour al-Ḥaṭṭāb, une prière et sa septième se traitent…", choix: ["comme une prière et sa deuxième", "comme une prière et sa sixième", "comme une seule prière", "comme sept prières"], bonne: 0, explication: "7 divisé par 5 : il reste 2." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "11–14" },
+    alertes: [
+      "Dans un exemple, Mawāhib (569/563) dit la huitième semblable « لِثَالِثَتِهَا وَرَابِعَتِهَا » (à la troisième et à la quatrième) ; « et à la quatrième » est de trop : la même page et al-Bunānī (14297/408) donnent la neuvième pour la quatrième (n° 1073).",
+      "Mawāhib (569/564) place une citation d'al-Jawāhir, qui explique les dix prières, dans un passage sur six prières, et la rattache au segment suivant du matn : le texte semble lacunaire (n° 1074). La fiche n'en dépend pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 269 (Shamela 21604, page 268) ; témoins : ash-Sharḥ aṣ-ṣaghīr et as-Sāwī (21607/370–372) ; al-Kharashī et al-ʿAdawī (91/303) ; al-Mawwāq (21611/481) ; az-Zurqānī et al-Bunānī (14297/407–408) ; Minaḥ (21614/277–278)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-08-06f",
+    kitab: "sal", bab: "01", fasl: "08", ordre: 6,
+    titre: "Deux prières connues de deux jours, sans savoir laquelle vient d'abord",
+    titre_ar: "وَفِي صَلَاتَيْنِ مِنْ يَوْمَيْنِ مُعَيَّنَتَيْنِ لَا يَدْرِي السَّابِقَةَ صَلَّاهُمَا وَأَعَادَ الْمُبْتَدَأَةَ",
+    objectif: "Savoir rattraper deux prières connues dont on ignore l'ordre.",
+    matn: "وَفِي صَلَاتَيْنِ مِنْ يَوْمَيْنِ مُعَيَّنَتَيْنِ لَا يَدْرِي السَّابِقَةَ صَلَّاهُمَا وَأَعَادَ الْمُبْتَدَأَةَ",
+    regle_pratique: "Celui qui a manqué deux prières qu'il connaît, de deux jours différents, sans savoir laquelle vient d'abord, fait chacune une fois : cela suffit, d'après l'avis le plus fort. Khalīl demande de refaire ensuite la première.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'on ne refait pas la première, on est quitte, d'après l'avis le plus fort (al-Dardīr)."
+    },
+    explication: "On sait, par exemple, qu'on a manqué un ẓuhr et un ʿaṣr, de deux jours différents. « مُعَيَّنَتَيْنِ », connues, se dit ici des deux prières (al-Dardīr). Mais on ne sait pas laquelle on a manquée d'abord.\n\n« صَلَّاهُمَا وَأَعَادَ الْمُبْتَدَأَةَ » : Khalīl demande de les faire, puis de refaire celle par où l'on a commencé. Cela donne un ʿaṣr entre deux ẓuhr, ou un ẓuhr entre deux ʿaṣr. Ainsi, quel que soit le vrai ordre, on l'a respecté.\n\nMais cette reprise ne sert qu'à l'ordre, et l'ordre des prières manquées n'est pas une condition (fiche sal-01-08-02). Al-Dardīr conclut : « وَأَمَّا عَلَى الرَّاجِحِ فَلَا يُعِيدُ الْمُبْتَدَأَةَ لِأَنَّ التَّرْتِيبَ إنَّمَا يَجِبُ قَبْلَ فِعْلِهَا », d'après l'avis le plus fort, on ne refait pas la première, car l'ordre n'est dû qu'avant de les faire. Khalīl lui-même, dans at-Tawḍīḥ, trouve plus clair l'avis qui s'en tient aux deux prières : « وهو أظهر ».",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib, qui dit cet avis juste (al-Ḥaṭṭāb)", avis: "On les fait, puis on refait la première.", statut: "mashhur" },
+      { auteur: "Ibn Rushd, d'après la Mudawwana (al-Mawwāq)", avis: "Les deux prières suffisent.", statut: "rajih" },
+      { auteur: "Ibn al-Qāsim et d'autres, quand on connaît les deux jours (al-Mawwāq)", avis: "On fait les deux prières pour chacun des deux jours.", statut: "qawl" },
+      { auteur: "Saḥnūn et Ibn al-Mawwāz ; Ibn Yūnus leur donne raison (al-Mawwāq)", avis: "Connaître les jours ou non n'y change rien : on refait la première.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : les deux prières suffisent. Al-Dardīr le dit l'avis le plus fort ; al-Dasūqī, au segment sal-01-08-06h, le dit retenu.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — pour qui suit Khalīl, refaire la première. Al-Dasūqī, d'après aṭ-Ṭakhkhīkhī : c'est obligatoire. Az-Zurqānī rapporte que d'autres le disent recommandé."
+    ],
+    exemple: "Salma sait qu'elle a manqué un ẓuhr et un ʿaṣr, de deux jours, mais ne sait plus lequel d'abord. Elle fait un ẓuhr et un ʿaṣr. Si elle veut suivre Khalīl, elle refait le ẓuhr.",
+    erreurs_frequentes: [
+      "Faire les cinq prières, alors qu'on sait lesquelles on a manquées.",
+      "Croire que refaire la première est exigé par tous."
+    ],
+    termes: [
+      { ar: "تَرْتِيبُ الْفَوَائِتِ", translit: "tartîbou l-fawâ'it", def: "L'ordre des prières manquées : rattraper d'abord la première manquée." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Salma a manqué un ẓuhr et un ʿaṣr, de deux jours, sans savoir lequel d'abord. D'après l'avis le plus fort, que fait-elle ?", choix: ["Un seul des deux", "Les cinq prières", "Le ẓuhr et le ʿaṣr, une fois chacun", "Dix prières"], bonne: 2, explication: "Al-Dardīr : « وَأَمَّا عَلَى الرَّاجِحِ فَلَا يُعِيدُ الْمُبْتَدَأَةَ »." },
+      { q: "Khalīl demande d'ajouter une prière. Laquelle ?", choix: ["Le witr", "Le maghrib", "La seconde, refaite", "La première, refaite"], bonne: 3, explication: "« وَأَعَادَ الْمُبْتَدَأَةَ »." },
+      { q: "À quoi sert cet ajout ?", choix: ["À respecter l'ordre, quel qu'il soit", "À réparer un oubli dans la prière", "À faire les cinq prières", "À prier pour chaque jour"], bonne: 0, explication: "Al-Dasūqī : « لِأَجْلِ حُصُولِ التَّرْتِيبِ »." },
+      { q: "Pourquoi al-Dardīr ne le retient-il pas ?", choix: ["Parce qu'on ignore les jours", "Parce que l'ordre n'est dû qu'avant de les faire", "Parce que le ʿaṣr ne se refait pas", "Parce que l'oubli efface tout"], bonne: 1, explication: "« لِأَنَّ التَّرْتِيبَ إنَّمَا يَجِبُ قَبْلَ فِعْلِهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "12–14" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 269–270 (Shamela 21604, pages 268–269) ; témoins : Ibn Ghāzī (14605/80–81) ; al-Mawwāq (21611/480–481) ; al-Kharashī et al-ʿAdawī (91/303–304) ; az-Zurqānī (14297/408) ; Minaḥ (21614/278) ; Bahrām (147313/333–334) ; at-Tawḍīḥ (14442/376–377) ; as-Sāwī (21607/372–373)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-08-06g",
+    kitab: "sal", bab: "01", fasl: "08", ordre: 6,
+    titre: "Ne plus savoir si on les a manquées en voyage",
+    titre_ar: "وَمَعَ الشَّكِّ فِي الْقَصْرِ أَعَادَ إثْرَ كُلِّ حَضَرِيَّةٍ سَفَرِيَّةً",
+    objectif: "Savoir rattraper une prière quand on ignore si on l'a manquée chez soi ou en voyage.",
+    matn: "وَمَعَ الشَّكِّ فِي الْقَصْرِ أَعَادَ إثْرَ كُلِّ حَضَرِيَّةٍ سَفَرِيَّةً",
+    regle_pratique: "Celui qui ne sait plus s'il a manqué ses prières chez lui ou en voyage fait chacune complète ; il lui est recommandé de la refaire ensuite raccourcie. S'il commence par la raccourcie, il doit la refaire complète. Cela ne concerne ni le ṣubḥ ni le maghrib.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Celui qui ne fait que la prière complète est quitte ; celui qui ne fait que la raccourcie ne l'est pas à coup sûr (al-Dasūqī)."
+    },
+    explication: "Al-Ḥaṭṭāb ne commente pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\nKhalīl ajoute un doute à celui de la fiche précédente : a-t-on manqué ces prières chez soi ou en voyage ? Chez soi, on les doit complètes ; en voyage, raccourcies (fiche sal-01-08-01b).\n\n– La حَضَرِيَّة (hadariyya) est la prière de chez soi, en quatre rakʿas.\n– La سَفَرِيَّة (safariyya) est la prière de voyage, en deux rakʿas.\n\nOn fait d'abord la prière complète. Elle compte dans les deux cas, dit al-Dasūqī, car « تُجْزِي عَمَّا تَرَتَّبَ فِي الذِّمَّةِ سَوَاءٌ كَانَتْ حَضَرِيَّةً أَوْ سَفَرِيَّةً ». Puis on la refait raccourcie : ce n'est que recommandé (« أَعَادَ نَدْبًا », al-Dardīr).\n\nDans l'autre sens, c'est différent. La prière raccourcie ne compte pas si l'on devait la complète. Celui qui commence par elle doit donc refaire la complète : « أَعَادَهَا حَضَرِيَّةً وُجُوبًا » (al-Dardīr).\n\nLe ṣubḥ et le maghrib ne se raccourcissent pas : rien à refaire.\n\n« إثْرَ », à la suite : al-Dasūqī précise que la refaire aussitôt n'est pas exigé.",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib, qui dit cet avis juste et qu'Ibn al-Qāsim y est revenu (at-Tawḍīḥ)", avis: "Après chaque prière complète, on fait la même raccourcie.", statut: "rajih" },
+      { auteur: "Avis transmis d'Ibn al-Qāsim (al-Dasūqī)", avis: "Pour un ẓuhr et un ʿaṣr : les deux complets, les deux raccourcis, puis les deux complets.", statut: "qawl" },
+      { auteur: "Ibn Rushd (al-Mawwāq)", avis: "Une fois le temps passé, la prière complète ne remplace pas celle du voyage. Al-Dasūqī : avis faible.", statut: "qawl" },
+      { auteur: "Khalīl, dans at-Tawḍīḥ", avis: "D'après le principe de l'école, les prières complètes suffisent.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī : la refaire raccourcie est recommandé ; as-Sāwī : « فَهُوَ بِاتِّفَاقٍ », on s'accorde là-dessus.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — l'utilité de refaire. Khalīl, dans at-Tawḍīḥ, s'en étonne : le voyageur qui a prié sans raccourcir ne refait que dans le temps, et le temps est passé. Al-Dasūqī répond qu'on tient compte de l'avis d'Ibn Rushd, par prudence."
+    ],
+    exemple: "Rachid doit rattraper un ẓuhr, mais ne sait plus s'il l'a manqué chez lui ou en voyage. Il le prie en quatre rakʿas. De préférence, il le refait en deux.",
+    erreurs_frequentes: [
+      "Ne faire que la prière raccourcie.",
+      "Vouloir raccourcir le maghrib ou le ṣubḥ."
+    ],
+    termes: [
+      { ar: "حَضَرِيَّة", translit: "hadariyya", def: "Prière de chez soi, faite complète." },
+      { ar: "سَفَرِيَّة", translit: "safariyya", def: "Prière de voyage, raccourcie à deux rakʿas." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Rachid rattrape un ẓuhr, sans savoir s'il l'a manqué chez lui ou en voyage. Que fait-il d'abord, de préférence ?", choix: ["Un ẓuhr complet", "Un ẓuhr raccourci", "Un ẓuhr de trois rakʿas", "Rien, tant qu'il ne sait pas"], bonne: 0, explication: "La prière complète compte dans les deux cas." },
+      { q: "Le refaire ensuite raccourci est…", choix: ["une condition", "interdit", "obligatoire", "recommandé"], bonne: 3, explication: "Al-Dardīr : « أَعَادَ نَدْبًا »." },
+      { q: "Et s'il a commencé par le ẓuhr raccourci ?", choix: ["Il n'a rien à ajouter", "Il doit le refaire complet", "Il le refait raccourci", "Il attend son prochain voyage"], bonne: 1, explication: "Al-Dardīr : « أَعَادَهَا حَضَرِيَّةً وُجُوبًا »." },
+      { q: "Pour quelles prières ce doute ne change-t-il rien ?", choix: ["Le ẓuhr et le ʿaṣr", "Le ʿishāʾ seulement", "Le ṣubḥ et le maghrib", "Toutes"], bonne: 2, explication: "Al-Dardīr : « وَلَا إعَادَةَ فِي صُبْحٍ وَلَا مَغْرِبٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "12" },
+    alertes: [
+      "Al-Ḥaṭṭāb cite ces mots dans le « ص » (569/562), mais ne les commente pas (569/563–564).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 270 (Shamela 21604, page 269) ; témoins : al-Kharashī et al-ʿAdawī (91/304) ; al-Mawwāq (21611/481–482) ; Minaḥ (21614/278) ; Bahrām (147313/334) ; at-Tawḍīḥ (14442/378–379) ; as-Sāwī (21607/373)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-08-06h",
+    kitab: "sal", bab: "01", fasl: "08", ordre: 6,
+    titre: "Trois à cinq prières connues, sans savoir dans quel ordre",
+    titre_ar: "وَثَلَاثًا كَذَلِكَ سَبْعًا وَأَرْبَعًا ثَلَاثَ عَشْرَةَ وَخَمْسًا إحْدَى وَعِشْرِينَ",
+    objectif: "Savoir rattraper plusieurs prières connues dont on ignore l'ordre.",
+    matn: "وَثَلَاثًا كَذَلِكَ سَبْعًا وَأَرْبَعًا ثَلَاثَ عَشْرَةَ وَخَمْسًا إحْدَى وَعِشْرِينَ",
+    regle_pratique: "Celui qui a manqué trois, quatre ou cinq prières qu'il connaît, de jours différents, sans savoir dans quel ordre, fait chacune une fois : c'est l'avis retenu. Khalīl en demande sept, treize ou vingt et une, pour respecter l'ordre dans tous les cas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui fait chaque prière une seule fois est quitte (al-Dardīr)."
+    },
+    explication: "Al-Ḥaṭṭāb ne commente pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\n« كَذَلِكَ », de même que les deux prières de la fiche sal-01-08-06f : on sait lesquelles on a manquées (un ṣubḥ, un ẓuhr et un ʿaṣr, par exemple), de jours différents, mais on ignore dans quel ordre.\n\nCe que demande Khalīl :\n– trois prières : sept. On les fait deux fois de suite, puis on refait la première ;\n– quatre prières : treize. On les fait trois fois de suite, puis on refait la première ;\n– cinq prières : vingt et une. On les fait quatre fois de suite, puis on refait la première.\n\nLe calcul (al-Dasūqī) : on multiplie le nombre de prières par ce nombre moins un, et l'on ajoute un. Pour trois : 3 × 2 + 1 = 7.\n\nMais tout cela ne sert qu'à l'ordre, qui n'est pas une condition (fiche sal-01-08-02). Al-Dardīr : « وَبَرَاءَةُ الذِّمَّةِ تَحْصُلُ بِفِعْلِ الْفَوَائِتِ مَرَّةً », on est quitte en faisant les prières manquées une fois. La بَرَاءَةُ الذِّمَّةِ (barâ'atou dh-dhimma), c'est être quitte de ce qu'on devait. Al-Dasūqī, sur les trois prières : « وَأَمَّا عَلَى مَا يَأْتِي مِنْ الْمُعْتَمَدِ فَيَبْرَأُ بِثَلَاثِ صَلَوَاتٍ », d'après l'avis retenu, trois suffisent.",
+    aqwal: [
+      { auteur: "Khalīl (as-Sāwī)", avis: "Sept, treize ou vingt et une prières.", statut: "mashhur" },
+      { auteur: "Ibn Rushd (al-Dardīr)", avis: "On n'a pas à les refaire : une fois chacune suffit.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : chacune une fois. Al-Dardīr : « وَالرَّاجِحُ عَلَى مَا عِنْدَ ابْنِ رُشْدٍ أَنَّهُ لَا يُطَالَبُ بِالْإِعَادَةِ » ; al-Dasūqī le dit retenu (« الْمُعْتَمَدِ »).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Complément — as-Sāwī remarque qu'al-Dardīr a laissé ces cas hors d'ash-Sharḥ aṣ-ṣaghīr : ils sont difficiles et bâtis sur un avis faible, même s'ils sont répandus dans l'école."
+    ],
+    exemple: "Ilyas sait qu'il a manqué un ṣubḥ, un ẓuhr et un ʿaṣr, de trois jours différents, mais pas dans quel ordre. Il fait un ṣubḥ, un ẓuhr et un ʿaṣr. Il est quitte.",
+    erreurs_frequentes: [
+      "Se décourager devant les nombres de Khalīl et ne rien rattraper.",
+      "Confondre avec le cas où l'on ignore lesquelles on a manquées."
+    ],
+    termes: [
+      { ar: "بَرَاءَةُ الذِّمَّةِ", translit: "barâ'atou dh-dhimma", def: "Le fait d'être quitte de ce qu'on devait." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Ilyas a manqué un ṣubḥ, un ẓuhr et un ʿaṣr, de trois jours, sans savoir dans quel ordre. D'après l'avis retenu, combien de prières suffisent ?", choix: ["Une", "Trois", "Sept", "Treize"], bonne: 1, explication: "Al-Dasūqī : « فَيَبْرَأُ بِثَلَاثِ صَلَوَاتٍ »." },
+      { q: "Combien Khalīl en demande-t-il dans ce cas ?", choix: ["Cinq", "Six", "Sept", "Neuf"], bonne: 2, explication: "« وَثَلَاثًا كَذَلِكَ سَبْعًا »." },
+      { q: "Pourquoi tant de prières, chez Khalīl ?", choix: ["Pour respecter l'ordre dans tous les cas", "Pour punir celui qui a oublié", "Pour prier chaque jour de la semaine", "Pour compléter les rakʿas"], bonne: 0, explication: "Al-Dardīr : « لِيُحِيطَ بِحَالَاتِ الشُّكُوكِ »." },
+      { q: "Comment retrouve-t-on le nombre de Khalīl pour quatre prières ?", choix: ["4 + 4", "4 × 4", "4 × 5", "4 × 3 + 1"], bonne: 3, explication: "Le nombre, multiplié par ce nombre moins un, plus un : treize." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "12" },
+    alertes: [
+      "Al-Ḥaṭṭāb cite ces mots dans le « ص », mais ne les commente pas. L'édition (569/562) y porte « وَأَرْبَعًا وَثَلَاثَ عَشْرَةَ » : le second « et » est de trop ; matn d'après Bahrām (147313/333), al-Dardīr (21604/270) et al-Kharashī (91/304) (n° 1075).",
+      "Pour quatre prières, l'édition d'al-Kharashī (91/305) écrit trois fois « وَيُعِيدُهَا », ce qui ferait dix-sept prières ; al-Dardīr (21604/270) : les quatre, trois fois en tout, plus une (n° 1076).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 270–272 (Shamela 21604, pages 269–271) ; témoins : al-Mawwāq (21611/482) ; Minaḥ (21614/278–280) ; Bahrām (147313/334–335) ; at-Tawḍīḥ (14442/377) ; as-Sāwī (21607/373)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-08-06i",
+    kitab: "sal", bab: "01", fasl: "08", ordre: 6,
+    titre: "Trois à cinq prières qui se suivent, sans savoir la première",
+    titre_ar: "وَصَلَّى فِي ثَلَاثٍ مُرَتَّبَةٍ مِنْ يَوْمٍ لَا يَعْلَمُ الْأُولَى سَبْعًا وَأَرْبَعًا ثَمَانِيًا وَخَمْسًا تِسْعًا",
+    objectif: "Savoir rattraper plusieurs prières qui se suivent quand on ignore la première.",
+    matn: "وَصَلَّى فِي ثَلَاثٍ مُرَتَّبَةٍ مِنْ يَوْمٍ لَا يَعْلَمُ الْأُولَى سَبْعًا وَأَرْبَعًا ثَمَانِيًا وَخَمْسًا تِسْعًا",
+    regle_pratique: "Celui qui a manqué trois, quatre ou cinq prières qui se suivent, d'un jour et de sa nuit, sans savoir par laquelle cela a commencé, fait les cinq dans l'ordre : cela suffit, d'après l'avis le plus fort. Khalīl en demande sept, huit ou neuf.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'on s'en tient aux cinq, on est quitte, d'après l'avis le plus fort (al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr)."
+    },
+    explication: "Al-Ḥaṭṭāb ne commente pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\n« مُرَتَّبَةٍ » veut dire ici : qui se suivent (al-Dasūqī). On a manqué trois prières de suite, ou quatre, ou cinq ; mais on ne sait pas par laquelle cela a commencé. « مِنْ يَوْمٍ » : d'un jour et de sa nuit (al-Dardīr).\n\nC'est la suite de la fiche sal-01-08-06c. Ibn Ghāzī donne la règle de Khalīl : cinq pour une prière inconnue, puis une de plus à chaque prière manquée en plus.\n– une prière : cinq ;\n– deux qui se suivent : six ;\n– trois : sept ;\n– quatre : huit ;\n– cinq : neuf.\n\nExemple d'al-Dasūqī pour trois : ṣubḥ, ẓuhr, ʿaṣr, maghrib, ʿishāʾ, ṣubḥ, ẓuhr. On y trouve, dans l'ordre, toutes les suites possibles de trois prières.\n\nMais là encore, ce qui dépasse cinq ne sert qu'à l'ordre, qui n'est pas une condition (fiche sal-01-08-02). Al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr, demande cinq prières seulement : « هُوَ الرَّاجِحُ عِنْدَ ابْنِ رُشْدٍ وَغَيْرِهِ مِنْ الْأَشْيَاخِ », c'est l'avis le plus fort pour Ibn Rushd et d'autres.\n\nÀ ne pas confondre avec la fiche précédente : là-bas, on sait quelles prières on a manquées ; ici, on sait seulement qu'elles se suivent.",
+    aqwal: [
+      { auteur: "Khalīl (as-Sāwī)", avis: "Sept, huit ou neuf prières.", statut: "mashhur" },
+      { auteur: "Ibn Rushd et d'autres (al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr)", avis: "Cinq suffisent.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : cinq suffisent. Al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr : « وَبِفِعْلِهَا خَرَجَ وَقْتُهَا وَبَرِئَ مِنْهَا فَلَا تُعَادُ لِلتَّرْتِيبِ », une fois faites, on en est quitte, et on ne les refait pas pour l'ordre.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — al-Dardīr. Dans al-Sharḥ al-kabīr, il explique les nombres de Khalīl ; dans ash-Sharḥ aṣ-ṣaghīr, il n'en demande que cinq.",
+      "Complément — trois prières, en partie de jour et en partie de nuit. Al-Dasūqī : si l'on sait lequel venait d'abord, quatre prières suffisent : à partir du ẓuhr si c'était le jour, à partir du maghrib si c'était la nuit."
+    ],
+    exemple: "Nadia sait qu'elle a manqué trois prières de suite, mais ne sait plus par laquelle cela a commencé. Elle fait le ẓuhr, le ʿaṣr, le maghrib, le ʿishāʾ et le ṣubḥ. Si elle veut suivre Khalīl, elle refait le ẓuhr et le ʿaṣr.",
+    erreurs_frequentes: [
+      "Choisir au hasard trois prières qui se suivent.",
+      "Confondre avec les prières qu'on connaît, mais dont on ignore l'ordre."
+    ],
+    termes: [
+      { ar: "تَرْتِيبُ الْفَوَائِتِ", translit: "tartîbou l-fawâ'it", def: "L'ordre des prières manquées : rattraper d'abord la première manquée." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Nadia a manqué trois prières de suite, sans savoir par laquelle cela a commencé. D'après l'avis le plus fort, que fait-elle ?", choix: ["Trois prières, au choix", "Sept prières", "Les cinq prières, dans l'ordre", "Dix prières"], bonne: 2, explication: "Al-Dardīr, dans ash-Sharḥ aṣ-ṣaghīr : cinq, « وَهُوَ الرَّاجِحُ »." },
+      { q: "Combien Khalīl en demande-t-il pour ces trois prières ?", choix: ["Sept", "Huit", "Neuf", "Treize"], bonne: 0, explication: "« سَبْعًا » ; huit pour quatre, neuf pour cinq." },
+      { q: "Quelle est la règle qu'Ibn Ghāzī tire de Khalīl ?", choix: ["On double le nombre de prières", "On ajoute trois", "On multiplie par cinq", "Cinq pour une, puis une de plus à chaque prière en plus"], bonne: 3, explication: "Cinq, six, sept, huit, neuf." },
+      { q: "Que veut dire ici « مُرَتَّبَةٍ » ?", choix: ["Connues", "Qui se suivent", "De jours différents", "Faites en groupe"], bonne: 1, explication: "Al-Dasūqī : « أَيْ مُتَوَالِيَةٍ وَمُتَلَاصِقَةٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "12" },
+    alertes: [
+      "Al-Ḥaṭṭāb cite ces mots dans le « ص », mais ne les commente pas. L'édition (569/562) y porte « فِي ثَلَاثَةٍ مُرَتَّبَةٍ » ; matn d'après Bahrām (147313/333), al-Dardīr (21604/271) et al-Kharashī (91/305) (n° 1075).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 272–273 (Shamela 21604, pages 271–272) ; témoins : Ibn Ghāzī (14605/81) ; ash-Sharḥ aṣ-ṣaghīr et as-Sāwī (21607/372) ; al-Kharashī et al-ʿAdawī (91/305–306) ; al-Mawwāq (21611/482) ; Minaḥ (21614/280) ; Bahrām (147313/335)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-08-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "08",
+    titre: "Le rattrapage des prières manquées",
+    quiz: [
+      { q: "Quand rattrape-t-on une prière manquée ?",
+        choix: ["Sans tarder, à toute heure", "Seulement la nuit", "Quand on en a envie", "Seulement à la même heure"],
+        bonne: 0,
+        explication: "Voir la fiche 01a." },
+      { q: "Mise en situation : Samir doit le maghrib et le ʿishāʾ d'hier. Il n'a pas encore prié le ṣubḥ, et le soleil va se lever. Par quoi commence-t-il ?",
+        choix: ["Par le ṣubḥ", "Au choix", "Par les deux prières manquées", "Par une surérogatoire"],
+        bonne: 2,
+        explication: "Voir la fiche 02b : jusqu'à quatre prières manquées, on les fait d'abord." },
+      { q: "On a rattrapé deux prières d'avant-hier dans le mauvais ordre. Que doit-on refaire ?",
+        choix: ["Les deux", "Rien", "La première", "La seconde"],
+        bonne: 1,
+        explication: "Voir la fiche 02." },
+      { q: "Mise en situation : seule, avant la fin de la première rakʿa du ẓuhr, Dina se rappelle qu'elle n'a pas fait le ṣubḥ. Que fait-elle ?",
+        choix: ["Elle finit le ẓuhr", "Elle ajoute une rakʿa et salue", "Elle rattrapera le lendemain", "Elle interrompt, fait le ṣubḥ, puis le ẓuhr"],
+        bonne: 3,
+        explication: "Voir la fiche 03." },
+      { q: "Et si cela lui arrive derrière un imam ?",
+        choix: ["Elle finit avec lui, puis fait le ṣubḥ", "Elle interrompt aussi", "Elle salue au bout de deux rakʿas", "Elle n'a rien à rattraper"],
+        bonne: 0,
+        explication: "Voir la fiche 04b ; refaire ensuite le ẓuhr est recommandé." },
+      { q: "Mise en situation : Omar est sûr d'avoir manqué une prière, sans savoir laquelle. Combien en fait-il ?",
+        choix: ["Une", "Cinq", "Six", "Dix"],
+        bonne: 1,
+        explication: "Voir la fiche 06a." },
+      { q: "On a manqué la même prière deux jours, sans savoir laquelle. Combien de prières fait-on ?",
+        choix: ["Deux", "Cinq", "Six", "Dix"],
+        bonne: 3,
+        explication: "Voir la fiche 06e." },
+      { q: "On rattrape chez soi un ʿaṣr manqué en voyage. En combien de rakʿas ?",
+        choix: ["Quatre", "Trois", "Deux", "Une"],
+        bonne: 2,
+        explication: "Voir la fiche 01b." }
+    ]
+  }
+  /* FIN-UNITE-138 */
 ]);
