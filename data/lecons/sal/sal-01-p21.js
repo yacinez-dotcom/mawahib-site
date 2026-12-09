@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 21 — v21.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 21 — v21.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-09 (« فَصْلٌ سُنَّ لِسَهْوٍ »), à partir de sal-01-09-01a (unité 139) — t. 2, p. 14 et suivantes.
@@ -12,6 +12,11 @@
            al-Kharashī et al-ʿAdawī (91/309–312), al-Mawwāq (21611/486–488), az-Zurqānī et al-Bunānī (14297/415–418),
            Minaḥ (21614/282–284), Bahrām (147313/337–338), Ibn Ghāzī (14605/81–82), Ibn ʿArafa (16968/225, 232) ;
            audit des n° 1077 à 1089 : alerte n° 1088 de sal-01-09-03 tranchée (Ibn ʿArafa) ; anomalies n° 1090 à 1096.
+   v21.2 : unité 141 — sal-01-09-09, -10, -11, -11b, -12, -13, -13b (Mawāhib, t. 2, p. 16, 19–23 ; al-Dardīr / al-Dasūqī, t. 1,
+           p. 277–279) (2026-12-09) ; 11b et 13b d'après al-Dardīr (segments absents du « ص ») ; témoins en plus : al-Kharashī et
+           al-ʿAdawī (91/313–314), al-Mawwāq (21611/489–492), az-Zurqānī et al-Bunānī (14297/419–420), Minaḥ (21614/285–286),
+           Bahrām (147313/339), at-Tawḍīḥ (14442/381–383), la Mudawwana (587/106–112) ; sal-01-09-04b complétée (avis
+           d'al-Ḥaṭṭāb sur un seul tashahhud, Mawāhib 569/573–574, al-Dasūqī 21604/278) ; anomalies n° 1097 à 1101.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 139 */
@@ -401,10 +406,11 @@ App.data.ajouterFiches([
     aqwal: [
       { auteur: "Al-Dasūqī", avis: "Oublier la position assise et le tashahhud, même une fois : on se prosterne.", statut: "non_precise" },
       { auteur: "Al-Dasūqī ; Minaḥ, d'après al-Ḥaṭṭāb", avis: "Assis, mais sans le tashahhud, même une fois : on se prosterne.", statut: "rajih" },
+      { auteur: "Ibn Juzayy et al-Hawwārī (par al-Ḥaṭṭāb)", avis: "Un tashahhud oublié, même assis : on se prosterne avant le salut.", statut: "mashhur" },
       { auteur: "Ibn Ghāzī, d'après le Tahdhīb d'Abū Saʿīd", avis: "On se prosterne pour deux tashahhuds oubliés ; un seul, comme un seul takbīr, ne demande rien.", statut: "qawl" }
     ],
     muatamad: "Confirmé : al-Dardīr : un seul tashahhud oublié, « مُوجِبٌ لِلسُّجُودِ عَلَى الْمَذْهَبِ » ; al-Dasūqī : « وَالْمُعْتَمَدُ السُّجُودُ ».",
-    tarjih_hattab: null,
+    tarjih_hattab: "Sur un segment suivant (« وَغَيْرُ مُؤَكَّدَةٍ كَتَشَهُّدٍ »), al-Ḥaṭṭāb oppose à Khalīl al-Lakhmī, Ibn Rushd, Ibn Juzayy et al-Hawwārī ; al-Dasūqī cite sa conclusion, par al-Bunānī : « فِيهِ طَرِيقَتَيْنِ أَظْهَرُهُمَا السُّجُودُ ».",
     tanbihat: [
       "Al-Dasūqī — le tashahhud et la position assise sont chacun une sunna ; le tashahhud oublié est une sunna importante.",
       "Ibn Ghāzī — al-Qarāfī objecte qu'on ne peut oublier deux tashahhuds avant le salut ; on lui répond par les rakʿas rattrapées derrière l'imam, où l'on s'assoit trois fois ou plus."
@@ -426,7 +432,7 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "18" },
     alertes: [
-      "Minaḥ (21614/282) dit qu'al-Ḥaṭṭāb préfère la prosternation pour un seul tashahhud (« كَمَا أَفَادَهُ الْحَطّ ») ; al-Ḥaṭṭāb en parle sur un segment suivant (« وَغَيْرُ مُؤَكَّدَةٍ كَتَشَهُّدٍ », fiche sal-01-09-16), non encore lu.",
+      "L'avis d'al-Ḥaṭṭāb vient du segment « وَغَيْرُ مُؤَكَّدَةٍ كَتَشَهُّدٍ » (Mawāhib 569/573–574 ; fiche sal-01-09-16), lu en partie ; sa conclusion est citée par al-Dasūqī (21604/278) et Minaḥ (21614/282).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 275 (Shamela 21604, page 274) ; témoins : al-Kharashī et al-ʿAdawī (91/309) ; al-Mawwāq (21611/486) ; az-Zurqānī et al-Bunānī (14297/415–416) ; Minaḥ (21614/282) ; Ibn Ghāzī (14605/81–82) ; as-Sāwī (21607/377)."
     ],
     verification: "verifie"
@@ -738,6 +744,337 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 276–277 (Shamela 21604, pages 275–276) ; témoins : al-Kharashī et al-ʿAdawī (91/312) ; az-Zurqānī et al-Bunānī (14297/418) ; Minaḥ (21614/284) ; Bahrām (147313/338) ; Ibn ʿArafa (16968/225) ; la Mudawwana (587/108)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-140 */
+  /* Unité 141 */
+  {
+    id: "sal-01-09-09",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 9,
+    titre: "Les prosternations d'après le salut, même un mois plus tard",
+    titre_ar: "وَإِنْ بَعْدَ شَهْرٍ",
+    objectif: "Savoir rattraper des prosternations d'après le salut oubliées.",
+    matn: "وَإِنْ بَعْدَ شَهْرٍ",
+    regle_pratique: "Celui qui a oublié les prosternations d'après le salut les fait dès qu'il s'en souvient, même un mois plus tard ou davantage ; s'il est alors en prière, il la finit d'abord.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "La prière reste complète (la Mudawwana, par al-Ḥaṭṭāb : « وَصَلَاتُهُ فِي ذَلِكَ كُلِّهِ تَامَّةٌ »)."
+    },
+    explication: "« وَإِنْ بَعْدَ شَهْرٍ » : même un mois plus tard. Il s'agit des prosternations d'après le salut, dues pour un ajout (fiche sal-01-09-04c).\n\nAl-Dardīr : « (وَإِنْ) ذَكَرَهُ (بَعْدَ شَهْرٍ) أَوْ أَكْثَرَ ». Le mois n'est pas une limite. Al-Dasūqī : Khalīl reprend le mot de la Mudawwana ; c'est une façon de dire « longtemps après ».\n\nPourquoi pas de délai ? Al-Dasūqī oppose les deux sortes de prosternations :\n– celles d'après le salut humilient Satan, et cela n'a pas de temps ;\n– celles d'avant le salut réparent la prière ; elles doivent la suivre de près.\n\nLa Mudawwana, citée par al-Ḥaṭṭāb, ajoute : s'il a perdu ses ablutions, il les refait et se prosterne. Sa prière reste complète, « لِأَنَّهُمَا لَيْسَتَا مِنْ الصَّلَاةِ », car ces prosternations ne font pas partie de la prière.\n\nEt s'il s'en souvient pendant une autre prière ? Al-Dasūqī : il la finit, puis se prosterne ; aucune des deux n'est gâtée.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Ḥaṭṭāb ; al-Mawwāq)", avis: "Il se prosterne dès qu'il s'en souvient, même un mois plus tard.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Ḥaqq, d'après certains de ses maîtres (par al-Ḥaṭṭāb)", avis: "Dues pour une prière obligatoire, à tout moment ; pour une surérogatoire, pas aux heures où elle est déconseillée.", statut: "qawl" },
+      { auteur: "L'auteur d'aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "La Mudawwana ne fait pas cette différence.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (Ibn ʿAbd as-Salām, Ibn Nājī, par al-Ḥaṭṭāb)", avis: "Pas aux heures déconseillées, même pour une prière obligatoire.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « (وَإِنْ) ذَكَرَهُ (بَعْدَ شَهْرٍ) أَوْ أَكْثَرَ » ; al-Dasūqī : « يَفْعَلُهُ مَتَى مَا ذَكَرَهُ وَلَوْ كَانَ الْوَقْتُ وَقْتَ نَهْيٍ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La Mudawwana, par al-Ḥaṭṭāb — s'il perd ses ablutions pendant ces prosternations, ou après, il refait ses ablutions et les refait ; s'il ne les refait pas, elles lui suffisent.",
+      "Al-Ḥaṭṭāb, d'après al-Mashadhdhālī — celui qui rejoint l'imam pendant ses prosternations d'après le salut, s'assoit avec lui, puis complète sa prière : deux avis sur sa validité, puisque ces prosternations ne font pas partie de la prière."
+    ],
+    divergences: [
+      "Point à comparer — les heures déconseillées. Al-Dasūqī : même alors ; ʿAbd al-Ḥaqq rapporte une exception pour les prières surérogatoires."
+    ],
+    exemple: "Au ʿaṣr, Rania a fait par oubli une rakʿa de trop, sans se prosterner ensuite. Elle s'en souvient le lendemain, pendant le ẓuhr. Elle finit le ẓuhr, puis fait les deux prosternations.",
+    erreurs_frequentes: [
+      "Croire que ces prosternations tombent après un certain temps.",
+      "Interrompre une prière en cours pour les faire."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : Rania se souvient le lendemain, pendant le ẓuhr, des prosternations d'après le salut oubliées au ʿaṣr. Que fait-elle ?", choix: ["Elle interrompt le ẓuhr pour se prosterner", "C'est trop tard", "Elle finit le ẓuhr, puis se prosterne", "Elle refait le ʿaṣr"], bonne: 2, explication: "Al-Dasūqī : elle finit sa prière, puis se prosterne." },
+      { q: "Et si elle s'en souvient un mois plus tard ?", choix: ["Elle se prosterne", "C'est trop tard", "Elle refait la prière", "Elle donne une aumône"], bonne: 0, explication: "« وَإِنْ بَعْدَ شَهْرٍ »." },
+      { q: "Pourquoi celles d'après le salut n'ont-elles pas de délai ?", choix: ["Parce qu'elles sont obligatoires", "Parce qu'elles sont plus courtes", "Parce que l'imam les fait", "Parce qu'elles humilient Satan, alors que celles d'avant réparent la prière"], bonne: 3, explication: "Al-Dasūqī : « الْبَعْدِيَّ لِتَرْغِيمِ أَنْفِ الشَّيْطَانِ وَالْقَبْلِيَّ جَابِرٌ »." },
+      { q: "Si elle a perdu ses ablutions entre-temps ?", choix: ["Sa prière est nulle", "Elle refait ses ablutions et se prosterne ; sa prière reste complète", "Elle n'a plus à se prosterner", "Elle refait la prière et se prosterne"], bonne: 1, explication: "La Mudawwana : « لِأَنَّهُمَا لَيْسَتَا مِنْ الصَّلَاةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "20–21" },
+    alertes: [
+      "Mawāhib (569/571) cite la Mudawwana : « فَإِنْ لَمْ يُعِدْهُمَا أَجْزَأْنَاهُ » ; le sens demande « أَجْزَأَتَاهُ », elles lui suffisent (n° 1097).",
+      "Mawāhib (569/571), dans la citation d'al-Mashadhdhālī : « وَبَطُلَتْ عِنْدَ عِيسَى بْنِ رُشْدٍ هَذَا هُوَ الْقِيَاسُ » ; il faut séparer : « عند عيسى. ابن رشد: هذا هو القياس » (n° 1098).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 277 (Shamela 21604, page 276) ; témoins : al-Kharashī et al-ʿAdawī (91/313) ; al-Mawwāq (21611/489–490) ; az-Zurqānī (14297/419) ; Minaḥ (21614/285) ; Bahrām (147313/339) ; at-Tawḍīḥ (14442/383) ; la Mudawwana (587/109–110)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-10",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 10,
+    titre: "Comment faire les prosternations d'après le salut",
+    titre_ar: "بِإِحْرَامٍ وَتَشَهُّدٍ وَسَلَامٍ جَهْرًا",
+    objectif: "Savoir accomplir les prosternations d'après le salut.",
+    matn: "بِإِحْرَامٍ وَتَشَهُّدٍ وَسَلَامٍ جَهْرًا",
+    regle_pratique: "Pour les prosternations d'après le salut, on prend l'intention en disant « Allāhu akbar » pour descendre, on fait les deux prosternations, on dit le tashahhud, puis on salue à voix haute ; sans l'intention, elles ne comptent pas.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Sans l'intention, les prosternations ne valent rien ; sans le tashahhud, les takbīrs ou le salut, elles restent valables (al-Dardīr ; al-Dasūqī)."
+    },
+    explication: "Al-Dardīr explique chaque mot :\n– « بِإِحْرَامٍ » : l'intention, « وُجُوبًا شَرْطًا », obligatoire, et condition de validité ;\n– « وَتَشَهُّدٍ » : le tashahhud, sunna ; de même le takbīr en descendant et en se relevant ;\n– « وَسَلَامٍ » : le salut, « وُجُوبًا غَيْرُ شَرْطٍ », obligatoire, sans être une condition ;\n– « جَهْرًا » : à voix haute, sunna.\n\nAl-Ḥaṭṭāb précise : il n'y a pas de takbīr d'entrée en plus de celui de la descente. La question est seulement de savoir si ce takbīr porte l'intention d'entrer. Pour un seul takbīr, Ibn Rāshid cite le Muwaṭṭaʾ, sur le jour de Dhū l-Yadayn : « ثُمَّ كَبَّرَ فَسَجَدَ ». Lever les mains ? Al-Ḥaṭṭāb : « لَمْ أَرَ مَنْ صَرَّحَ بِهِ », il n'a trouvé personne pour le dire.\n\nLe salut : Ibn Rushd, cité par al-Ḥaṭṭāb, le dit obligatoire selon Mālik, mais sans refaire les prosternations si on l'oublie.\n\nEt les prosternations d'avant le salut ? Faites à leur place, elles n'ont pas besoin d'intention : elles sont dans la prière (al-Dardīr). Repoussées après le salut, elles deviennent comme celles d'après (Minaḥ).",
+    aqwal: [
+      { auteur: "Ibn ʿAṭāʾ Allāh (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "Il faut un iḥrām, une entrée, pour ces prosternations.", statut: "mashhur" },
+      { auteur: "Mālik, dans al-Mawwāziyya (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "Pas d'iḥrām.", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim, dans al-Majmūʿa (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "Un iḥrām seulement si on les a oubliées et qu'un long moment a passé.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Tous sont d'accord : pas d'iḥrām quand on les fait aussitôt.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « (بِإِحْرَامٍ) أَيْ نِيَّةٍ وُجُوبًا شَرْطًا (وَتَشَهُّدٍ) اسْتِنَانًا » ; le salut « وُجُوبًا غَيْرُ شَرْطٍ » ; à voix haute, « اسْتِنَانًا ».",
+    tarjih_hattab: "Puisque l'oubli du salut n'annule pas ces prosternations, l'oubli du takbīr d'entrée non plus : « فَمِنْ بَابِ أَحْرَى الْإِحْرَامُ لِلسُّجُودِ الْبَعْدِيِّ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après aṭ-Ṭirāz — tous s'accordent à dire le tashahhud et le salut ; le tashahhud n'est pas une condition.",
+      "Al-Ḥaṭṭāb, d'après Ibn Farḥūn et Ibn Ḥabīb — après ce tashahhud, ni invocation, ni longueur.",
+      "Al-Dasūqī — avec l'intention seule, sans takbīr, tashahhud ni salut, les prosternations semblent valables."
+    ],
+    divergences: [
+      "Point à comparer — l'iḥrām. Ibn Rushd rapporte l'accord pour s'en passer quand on se prosterne aussitôt ; al-Dardīr exige toujours l'intention. Al-Kharashī concilie : le takbīr peut manquer, « وَأَمَّا النِّيَّةُ فَلَا بُدَّ مِنْهَا ».",
+      "Complément — al-Ḥaṭṭāb rapporte d'Ibn Farḥūn, d'après al-Wāḍiḥa, un avis à deux takbīrs."
+    ],
+    exemple: "Après son ʿaṣr, Karim doit deux prosternations d'après le salut. Il salue, puis, avec l'intention de les faire, dit « Allāhu akbar » en descendant, fait les deux prosternations, s'assoit, dit le tashahhud et salue à voix haute.",
+    erreurs_frequentes: [
+      "Dire un takbīr d'entrée en plus de celui de la descente.",
+      "Se prosterner sans intention, par simple habitude.",
+      "Ajouter des invocations après le tashahhud."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : Karim doit faire des prosternations d'après le salut. Dans quel ordre ?", choix: ["Intention et takbīr, deux prosternations, tashahhud, salut à voix haute", "Deux prosternations, puis il se lève", "Takbīr d'entrée mains levées, Fātiḥa, prosternations", "Tashahhud, puis deux prosternations sans salut"], bonne: 0, explication: "« بِإِحْرَامٍ وَتَشَهُّدٍ وَسَلَامٍ جَهْرًا »." },
+      { q: "Qu'est-ce qui est une condition de validité ?", choix: ["Le salut", "Le tashahhud", "Le salut à voix haute", "L'intention"], bonne: 3, explication: "Al-Dardīr : « نِيَّةٍ وُجُوبًا شَرْطًا »." },
+      { q: "Combien de takbīrs pour commencer ?", choix: ["Deux : un d'entrée, un pour descendre", "Un seul, celui de la descente", "Aucun", "Trois"], bonne: 1, explication: "Al-Ḥaṭṭāb : pas de takbīr d'entrée en plus." },
+      { q: "Il oublie le salut qui termine ces prosternations.", choix: ["Il refait la prière", "Il refait les prosternations", "Elles restent valables", "Elles sont nulles"], bonne: 2, explication: "Le salut est « وُجُوبًا غَيْرُ شَرْطٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "21–22" },
+    alertes: [
+      "Bahrām (147313/339) : « هكذا روى عن مالك بن عطاء الله وهو المشهور » ; il faut séparer : « روى عن مالك. ابن عطاء الله: وهو المشهور » (at-Tawḍīḥ, Mawāhib) (n° 1099).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 277 (Shamela 21604, page 276) ; témoins : al-Kharashī et al-ʿAdawī (91/313–314) ; al-Mawwāq (21611/490) ; az-Zurqānī (14297/419–420) ; Minaḥ (21614/285) ; Bahrām (147313/339) ; at-Tawḍīḥ (14442/381–382)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-11",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 11,
+    titre: "Les faire avant le salut au lieu d'après, ou l'inverse",
+    titre_ar: "وَصَحَّ إنْ قَدَّمَ أَوْ أَخَّرَ",
+    objectif: "Savoir ce que vaut une prosternation d'oubli faite à la mauvaise place.",
+    matn: "وَصَحَّ إنْ قَدَّمَ أَوْ أَخَّرَ",
+    regle_pratique: "Celui qui fait avant le salut des prosternations dues après, ou après le salut des prosternations dues avant, a une prière valable ; mais exprès, avancer celles d'après est interdit, et retarder celles d'avant est déconseillé.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "La prière reste valable, que ce soit par oubli ou exprès (al-Dardīr)."
+    },
+    explication: "« وَصَحَّ » : c'est valable. « إنْ قَدَّمَ » : si l'on avance avant le salut des prosternations dues après. « أَوْ أَخَّرَ » : ou si l'on repousse après le salut des prosternations dues avant.\n\nAl-Dardīr : « فَعَلَ ذَلِكَ عَمْدًا أَوْ سَهْوًا », par oubli ou exprès. Mais il ajoute : « إلَّا أَنَّ تَعَمُّدَ التَّقْدِيمِ حَرَامٌ وَتَعَمُّدَ التَّأْخِيرِ مَكْرُوهٌ ». Exprès, avancer est interdit, retarder est déconseillé.\n\nPourquoi interdit ? Al-Dasūqī : « لِإِدْخَالِهِ فِي الصَّلَاةِ مَا لَيْسَ مِنْهَا », on met dans la prière ce qui n'en fait pas partie.\n\nPourquoi valable quand même ? Al-Dasūqī : l'école connaît d'autres avis sur la place de la prosternation : toujours avant, toujours après, au choix. On en tient compte. Al-Kharashī cite ash-Shāfiʿī, pour qui elle est toujours avant, et Abū Ḥanīfa, pour qui elle est toujours après.",
+    aqwal: [
+      { auteur: "Ibn Rushd, sur la Mudawwana et le samāʿ de ʿĪsā (par al-Mawwāq)", avis: "Celui qui a fait avant le salut celles d'après ne les refait pas, par oubli ou exprès, par égard pour le désaccord.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, dans la ʿUtbiyya (at-Tawḍīḥ)", avis: "Par oubli, il les refait après le salut.", statut: "qawl" },
+      { auteur: "Ashhab (at-Tawḍīḥ)", avis: "Les avancer exprès, ou par ignorance, oblige à refaire la prière.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Repousser celles d'avant le salut est pardonné.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « فَعَلَ ذَلِكَ عَمْدًا أَوْ سَهْوًا إلَّا أَنَّ تَعَمُّدَ التَّقْدِيمِ حَرَامٌ وَتَعَمُّدَ التَّأْخِيرِ مَكْرُوهٌ ».",
+    tarjih_hattab: "Par oubli, c'est clair ; exprès, Ibn Bashīr rapporte un désaccord, « وَالظَّاهِرُ الْإِجْزَاءُ », et cela paraît suffire.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Bashīr, Ibn Nājī et at-Tādalī — celui qui doit des prosternations avant le salut, les laisse et refait toute sa prière : cette nouvelle prière ne lui suffit pas, il doit toujours ces prosternations.",
+      "Al-Dasūqī — derrière l'imam : celui qui suit peut avancer ou repousser seul, et sa prière reste valable. Si l'imam repousse celles d'avant, deux avis : les faire avant quand même (Ibn ʿArafa), ou le suivre."
+    ],
+    divergences: [
+      "Point à comparer — Ashhab, cité par at-Tawḍīḥ, annule la prière quand on avance exprès ; al-Dardīr la tient pour valable."
+    ],
+    exemple: "Omar a fait au ẓuhr une rakʿa de trop par oubli. Par distraction, il se prosterne deux fois avant de saluer, au lieu d'après. Sa prière est valable ; il n'a rien à refaire.",
+    erreurs_frequentes: [
+      "Refaire les prosternations après les avoir faites à la mauvaise place.",
+      "Avancer exprès les prosternations d'après le salut."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : par oubli, Omar fait avant le salut des prosternations dues après. Que fait-il ?", choix: ["Il les refait après le salut", "Il refait sa prière", "Sa prière est nulle", "Rien : sa prière est valable"], bonne: 3, explication: "« وَصَحَّ إنْ قَدَّمَ »." },
+      { q: "Avancer exprès les prosternations d'après le salut, c'est…", choix: ["recommandé", "interdit", "permis", "déconseillé"], bonne: 1, explication: "Al-Dardīr : « تَعَمُّدَ التَّقْدِيمِ حَرَامٌ »." },
+      { q: "Et repousser exprès celles d'avant le salut ?", choix: ["Interdit", "Obligatoire", "Déconseillé", "Recommandé"], bonne: 2, explication: "« وَتَعَمُّدَ التَّأْخِيرِ مَكْرُوهٌ »." },
+      { q: "Celui qui laisse les prosternations dues avant le salut et refait toute sa prière ?", choix: ["Elle ne lui suffit pas : il doit toujours ces prosternations", "La nouvelle prière suffit", "Il doit une troisième prière", "Il n'a rien à faire"], bonne: 0, explication: "Al-Ḥaṭṭāb, d'après Ibn Bashīr." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "22" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 278 (Shamela 21604, page 277) ; témoins : al-Kharashī et al-ʿAdawī (91/314) ; al-Mawwāq (21611/491) ; az-Zurqānī et al-Bunānī (14297/420) ; Minaḥ (21614/285) ; at-Tawḍīḥ (14442/382–383)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-11b",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 11,
+    titre: "Celui qui oublie sans cesse",
+    titre_ar: "لَا إنْ اسْتَنْكَحَهُ السَّهْوُ وَيُصْلِحُ",
+    objectif: "Savoir comment prie celui qui oublie presque chaque jour quelque chose dans sa prière.",
+    matn: "لَا إنْ اسْتَنْكَحَهُ السَّهْوُ وَيُصْلِحُ",
+    regle_pratique: "Celui qui oublie presque chaque jour quelque chose dans sa prière, en sachant ce qu'il a oublié, répare ce qui peut encore l'être, mais ne fait pas de prosternation d'oubli.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il se prosterne quand même avant le salut, sa prière reste valable, selon ce qui paraît juste à al-ʿAdawī (al-Dasūqī)."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī. Al-Ḥaṭṭāb en parle plus haut, à propos du doute (fiche sal-01-09-07).\n\n« لَا إنْ اسْتَنْكَحَهُ السَّهْوُ » : pas de prosternation pour celui que l'oubli envahit. Al-Dardīr : « بِأَنْ يَأْتِيَهُ كُلَّ يَوْمٍ وَلَوْ مَرَّةً », s'il revient chaque jour, ne serait-ce qu'une fois. La raison : « لِلْمَشَقَّةِ », ce serait trop pénible.\n\n« وَيُصْلِحُ » : il répare, si c'est encore possible. Al-Dardīr donne des exemples :\n– il a oublié une prosternation dans la première rakʿa et s'en souvient avant l'inclinaison de la suivante : il revient s'asseoir, la fait, se relève et récite de nouveau, obligatoirement ;\n– il ne s'en souvient qu'une fois incliné : la deuxième rakʿa devient la première, sans prosternation d'oubli ;\n– il oublie d'habitude le premier tashahhud : s'il s'en souvient avant d'avoir quitté le sol des mains et des genoux, il revient le faire ; sinon, c'est perdu, sans prosternation.\n\nOubli ou doute ? Al-Dasūqī : « أَنَّ الْأَوَّلَ يَضْبِطُ مَا تَرَكَهُ », celui qui oublie sait ce qu'il a laissé ; celui qui doute ne le sait pas.",
+    aqwal: [
+      { auteur: "La Risāla (par al-Mawwāq)", avis: "S'il oublie souvent, il répare sa prière et ne se prosterne pas.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "Pas de prosternation pour lui.", statut: "non_precise" },
+      { auteur: "Abū l-Ḥasan, sur la Risāla (al-Dasūqī)", avis: "Il revient au premier tashahhud même après s'être levé tout droit.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « فَلَا سُجُودَ عَلَيْهِ » ; « (وَيُصْلِحُ) إنْ أَمْكَنَهُ الْإِصْلَاحُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb — les quatre cas : le doute rare, le doute fréquent, l'oubli rare, l'oubli fréquent (fiche sal-01-09-07) ; pour ce dernier : « وَإِلَيْهِ أَشَارَ بِقَوْلِهِ لَا إنْ اسْتَنْكَحَهُ السَّهْوُ وَيُصْلِحُ ».",
+      "Al-Dasūqī — s'il se prosterne quand même : interdit ou déconseillé, la question est posée ; avant le salut, ʿAj se demande si la prière est nulle, et al-ʿAdawī la juge valable. Al-Bunānī : pas de prosternation, et la prière est valable."
+    ],
+    divergences: [
+      "Point à comparer — le premier tashahhud. Al-Dardīr : perdu une fois le sol quitté ; Abū l-Ḥasan, cité par al-Dasūqī, permet d'y revenir même debout.",
+      "Complément — al-Mawwāq rapporte qu'Ibn Rushd mentionne un désaccord sur la prosternation, pour l'oubli comme pour le doute fréquents."
+    ],
+    exemple: "Mehdi oublie souvent une prosternation. Au ẓuhr, debout dans la deuxième rakʿa, il se rend compte qu'il n'en a fait qu'une dans la première ; il n'est pas encore incliné. Il s'assoit, fait la prosternation, se relève et récite de nouveau, sans prosternation d'oubli à la fin.",
+    erreurs_frequentes: [
+      "Ne rien réparer, sous prétexte qu'on oublie souvent.",
+      "Se prosterner à la fin pour cet oubli."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : Mehdi, qui oublie souvent, s'aperçoit debout dans la deuxième rakʿa qu'il a oublié une prosternation dans la première. Que fait-il ?", choix: ["Il continue sans rien faire", "Il s'assoit, fait la prosternation, se relève et récite de nouveau", "Il se prosterne deux fois après le salut", "Il recommence sa prière"], bonne: 1, explication: "« وَيُصْلِحُ »." },
+      { q: "Fait-il une prosternation d'oubli à la fin ?", choix: ["Non", "Oui, avant le salut", "Oui, après le salut", "Seulement s'il est imam"], bonne: 0, explication: "Al-Dardīr : « فَلَا سُجُودَ عَلَيْهِ »." },
+      { q: "Et s'il ne s'en souvient qu'une fois incliné dans la deuxième rakʿa ?", choix: ["Il revient faire la prosternation", "Il recommence sa prière", "Il se prosterne avant le salut", "La deuxième rakʿa devient la première, sans prosternation d'oubli"], bonne: 3, explication: "Al-Dardīr : « انْقَلَبَتْ الثَّانِيَةُ أُولَى وَلَا سُجُودَ عَلَيْهِ »." },
+      { q: "Qu'est-ce qui distingue l'oubli du doute ?", choix: ["Rien", "Le doute ne porte que sur les rakʿas", "Celui qui oublie sait ce qu'il a laissé ; celui qui doute ne le sait pas", "L'oubli n'arrive qu'aux imams"], bonne: 2, explication: "Al-Dasūqī : « أَنَّ الْأَوَّلَ يَضْبِطُ مَا تَرَكَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "19" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 276 et 278 (Shamela 21604, pages 275 et 277) ; témoins : al-Kharashī et al-ʿAdawī (91/314) ; al-Mawwāq (21611/488, 491) ; az-Zurqānī et al-Bunānī (14297/420) ; Minaḥ (21614/286)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-12",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 12,
+    titre: "Douter si l'on a oublié quelque chose",
+    titre_ar: "أَوْ شَكَّ هَلْ سَهَا",
+    objectif: "Savoir que faire quand on se demande si l'on a oublié quelque chose.",
+    matn: "أَوْ شَكَّ هَلْ سَهَا",
+    regle_pratique: "Celui qui se demande s'il a oublié quelque chose, réfléchit, puis constate qu'il n'a rien oublié, ne se prosterne pas ; mais s'il a réfléchi longuement là où la prière ne doit pas durer, il se prosterne après le salut.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "« أَوْ شَكَّ هَلْ سَهَا » : il doute d'avoir oublié quelque chose. Pas de prosternation.\n\nAl-Ḥaṭṭāb met en garde : pris à la lettre, cela voudrait dire qu'aucun doute ne demande de prosternation. « وَلَيْسَ كَذَلِكَ ». Car « الشَّكَّ فِي النُّقْصَانِ كَتَحَقُّقِهِ » : douter d'un manque, c'est comme en être sûr.\n\nCe que Khalīl veut dire, selon Bahrām cité par al-Ḥaṭṭāb : on doute, on réfléchit un peu, puis on est sûr de n'avoir rien oublié. C'est le texte de la Mudawwana. Al-Dardīr : « ثُمَّ ظَهَرَ لَهُ أَنَّهُ لَمْ يَسْهُ فَلَا سُجُودَ عَلَيْهِ ».\n\nEt si la réflexion a été longue ? Al-Dasūqī : pas de prosternation non plus, « لِأَنَّ الشَّكَّ بِانْفِرَادِهِ لَا يُوجِبُ سُجُودَ سَهْوٍ ». Sauf si l'on s'est attardé là où la prière ne doit pas durer (fiche sal-01-09-08).\n\nAl-Ḥaṭṭāb explique aussi un mot d'al-Jallāb : « فَلَا شَيْءَ عَلَيْهِ », rien à faire. Il vise un doute sans appui ni signe, proche d'une simple idée ; non un doute qui porte sur quelque chose de précis.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "Celui qui doute, réfléchit un peu, puis est sûr de n'avoir rien oublié ne se prosterne pas.", statut: "non_precise" },
+      { auteur: "Abū l-Ḥasan (par al-Ḥaṭṭāb)", avis: "De même s'il a réfléchi longuement : réfléchir est volontaire.", statut: "non_precise" },
+      { auteur: "Ashhab (Abū l-Ḥasan, par al-Ḥaṭṭāb)", avis: "Il se prosterne, sauf s'il a réfléchi là où la prière est faite pour durer.", statut: "qawl" },
+      { auteur: "Al-Jallāb (par al-Ḥaṭṭāb)", avis: "Celui qui ne sait pas s'il a oublié quelque chose n'a rien à faire.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « ثُمَّ ظَهَرَ لَهُ أَنَّهُ لَمْ يَسْهُ فَلَا سُجُودَ عَلَيْهِ » ; al-Dasūqī : sauf réflexion longue là où la prière ne doit pas durer.",
+    tarjih_hattab: "Contre la lecture à la lettre : « وَلَيْسَ كَذَلِكَ » ; douter d'un manque, c'est comme en être sûr. Il retient l'explication de Bahrām : on finit par être sûr de n'avoir rien oublié.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après al-Ghassānī et al-Qarāfī — un doute sans cause n'est pas pris en compte : « الشَّكُّ الَّذِي لَا سَبَبَ لَهُ يُلْغَى ». Mālik dit de même pour celui qui doute d'avoir divorcé.",
+      "Al-Ḥaṭṭāb, d'après Sanad — si l'on a réfléchi là où la prière est faite pour durer, tous s'accordent : pas de prosternation ; ailleurs, Ibn al-Qāsim et Ashhab divergent.",
+      "Al-Ḥaṭṭāb, d'après ar-Rajrājī, al-Jazūlī et ash-Shabībī — l'oubli prend huit formes, selon que l'ajout ou le manque est sûr ou douteux ; on se prosterne après le salut dans deux d'entre elles, quand l'ajout est sûr ou douteux, et avant dans les six autres."
+    ],
+    divergences: [
+      "Complément — al-Mawwāq cite al-Qarāfī : distinguer ce cas de celui qui doute entre trois et quatre rakʿas est l'une des questions les plus difficiles."
+    ],
+    exemple: "Pendant son ʿishāʾ, debout, Salim se demande s'il a récité la sourate dans la première rakʿa. Il réfléchit un instant et se souvient l'avoir récitée. Il n'a rien à faire.",
+    erreurs_frequentes: [
+      "Se prosterner chaque fois qu'un doute traverse l'esprit.",
+      "Croire qu'aucun doute ne demande de prosternation."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : debout, Salim se demande s'il a récité la sourate, réfléchit un instant et s'en souvient. Que fait-il ?", choix: ["Rien", "Une prosternation avant le salut", "Une prosternation après le salut", "Il refait sa prière"], bonne: 0, explication: "Al-Dardīr : « فَلَا سُجُودَ عَلَيْهِ »." },
+      { q: "Et s'il ne parvient pas à s'en souvenir ?", choix: ["Rien", "Il recommence sa prière", "Il compte la sourate comme oubliée, et se prosterne avant le salut", "Il se prosterne après le salut"], bonne: 2, explication: "Al-Ḥaṭṭāb : « الشَّكَّ فِي النُّقْصَانِ كَتَحَقُّقِهِ »." },
+      { q: "Il a réfléchi longuement, assis entre les deux prosternations, puis s'est souvenu.", choix: ["Rien", "Une prosternation après le salut", "Une prosternation avant le salut", "Il refait sa prière"], bonne: 1, explication: "Al-Dasūqī : il s'est attardé là où la prière ne doit pas durer." },
+      { q: "Un vague doute, sans rien de précis ni de signe ?", choix: ["Une prosternation avant le salut", "Une prosternation après le salut", "Refaire la prière", "On n'en tient pas compte"], bonne: 3, explication: "« الشَّكُّ الَّذِي لَا سَبَبَ لَهُ يُلْغَى »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "22–23" },
+    alertes: [
+      "Mawāhib (569/572), citant ash-Shabībī : « وَفِي السُّنَّةِ الْبَاقِيَةِ قَبْلَ السَّلَامِ » ; il faut lire « السِّتَّةِ », les six cas restants, sur huit (n° 1100).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 278 (Shamela 21604, page 277) ; témoins : al-Mawwāq (21611/491–492) ; Minaḥ (21614/286) ; la Mudawwana (587/106, 108) ; Ibn ʿArafa (16968/225)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-13",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 13,
+    titre: "Douter si l'on a salué",
+    titre_ar: "أَوْ سَلَّمَ",
+    objectif: "Savoir que faire quand on ne sait plus si l'on a salué.",
+    matn: "أَوْ سَلَّمَ",
+    regle_pratique: "Celui qui doute d'avoir salué salue, sans se prosterner, s'il s'en aperçoit aussitôt, toujours à sa place et tourné vers la qibla ; après un délai moyen, ou s'il a quitté sa place, il reprend avec l'intention, dit le tashahhud, salue et se prosterne ; après un très long délai, sa prière est nulle.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Après un très long délai, la prière est nulle (al-Dardīr : « فَإِنْ طَالَ جِدًّا بَطَلَتْ »)."
+    },
+    explication: "« أَوْ سَلَّمَ » : il doute d'avoir salué. Al-Dardīr : « فَإِنَّهُ يُسَلِّمُ وَلَا سُجُودَ عَلَيْهِ ». Il salue, sans prosternation, à trois conditions :\n– c'est aussitôt après la prière ;\n– il ne s'est pas détourné de la qibla ;\n– il n'a pas quitté sa place.\n\nSinon, al-Dardīr distingue :\n– un très long délai : la prière est nulle ;\n– détourné de la qibla : il se remet face à elle, salue et se prosterne ;\n– un délai moyen, ou il a quitté sa place : il reprend avec l'intention, dit le tashahhud, salue et se prosterne.\n\nAl-Ḥaṭṭāb dit de même, d'après Ibn Nājī et Zarrūq : « وَأَمَّا إنْ طَالَ جِدًّا بَطُلَتْ صَلَاتُهُ وَإِنْ ذَكَرَهُ بَعْدَ طُولٍ مُتَوَسِّطٍ سَجَدَ ».\n\nKhalīl revient plus loin sur celui qui est sûr d'avoir oublié le salut (fiches sal-01-09-56 et -57).",
+    aqwal: [
+      { auteur: "La Risāla (par al-Mawwāq)", avis: "Celui qui ne sait pas s'il a salué salue, sans prosternation.", statut: "non_precise" },
+      { auteur: "Ibn Nājī et Zarrūq (par al-Ḥaṭṭāb)", avis: "Très long délai : prière nulle ; délai moyen : il se prosterne.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « فَإِنَّهُ يُسَلِّمُ وَلَا سُجُودَ عَلَيْهِ إنْ قَرُبَ وَلَمْ يَنْحَرِفْ عَنْ الْقِبْلَةِ وَلَمْ يُفَارِقْ مَكَانَهُ » ; « فَإِنْ طَالَ جِدًّا بَطَلَتْ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī — « إنْ قَرُبَ » : si l'on est encore près de la prière ; « طَالَ جِدًّا » : quand on s'en est éloigné."
+    ],
+    divergences: [],
+    exemple: "Après son maghrib, Ibrahim, toujours assis face à la qibla, se demande s'il a salué. Il salue aussitôt, sans prosternation.",
+    erreurs_frequentes: [
+      "Se lever et partir sans lever le doute.",
+      "Saluer après s'être détourné de la qibla, sans se remettre face à elle."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : Ibrahim, assis face à la qibla, se demande aussitôt s'il a salué. Que fait-il ?", choix: ["Il refait sa prière", "Il se prosterne, puis salue", "Il salue, sans prosternation", "Il ne fait rien"], bonne: 2, explication: "Al-Dardīr : « فَإِنَّهُ يُسَلِّمُ وَلَا سُجُودَ عَلَيْهِ »." },
+      { q: "Il s'en aperçoit après s'être détourné de la qibla, encore à sa place.", choix: ["Rien", "Il refait sa prière", "Il salue sans se retourner", "Il se remet face à la qibla, salue et se prosterne"], bonne: 3, explication: "« وَإِنْ انْحَرَفَ اسْتَقْبَلَ وَسَلَّمَ وَسَجَدَ »." },
+      { q: "Et après un très long moment ?", choix: ["Sa prière est nulle", "Il salue", "Il se prosterne", "Il ne fait rien"], bonne: 0, explication: "« فَإِنْ طَالَ جِدًّا بَطَلَتْ »." },
+      { q: "Après un délai moyen, ayant quitté sa place ?", choix: ["Il salue simplement", "Il reprend avec l'intention, dit le tashahhud, salue et se prosterne", "Sa prière est nulle", "Rien"], bonne: 1, explication: "« بَنَى بِإِحْرَامٍ وَتَشَهُّدٍ وَسَلَّمَ وَسَجَدَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "23" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 278 (Shamela 21604, page 277) ; témoins : al-Mawwāq (21611/492) ; Minaḥ (21614/286)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-13b",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 13,
+    titre: "Douter si l'on a fait une ou deux prosternations d'oubli",
+    titre_ar: "أَوْ سَجَدَ وَاحِدَةً فِي شَكِّهِ فِيهِ هَلْ سَجَدَ اثْنَتَيْنِ",
+    objectif: "Savoir que faire quand on doute du nombre de prosternations d'oubli déjà faites.",
+    matn: "أَوْ سَجَدَ وَاحِدَةً فِي شَكِّهِ فِيهِ هَلْ سَجَدَ اثْنَتَيْنِ",
+    regle_pratique: "Celui qui ne sait plus s'il a fait une ou deux prosternations d'oubli en fait une de plus, sans prosternation pour ce doute ; s'il doute de les avoir faites, il fait les deux, sans plus.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\nOn fait ses prosternations d'oubli, puis on ne sait plus si l'on en a fait une ou deux. Al-Dardīr : « فَإِنَّهُ يَبْنِي عَلَى الْيَقِينِ فَيَأْتِي بِالثَّانِيَةِ وَلَا سُجُودَ عَلَيْهِ ثَانِيًا ». On s'en tient au sûr : une ; on fait la seconde ; et ce doute ne demande pas de nouvelle prosternation.\n\nPourquoi ? Al-Dardīr : « إذْ لَوْ أُمِرَ بِالسُّجُودِ لَهُ لَأَمْكَنَ أَنْ يَشُكَّ أَيْضًا فَيَتَسَلْسَلُ ». On pourrait douter encore de cette prosternation, puis de la suivante, sans fin.\n\nDe même, s'il doute de les avoir faites du tout : il fait les deux, sans plus (al-Dardīr). Cela vaut avant comme après le salut (Minaḥ).\n\nMālik le dit dans la Mudawwana : « لَيْسَ فِي سَجْدَتَيْ السَّهْوِ سَهْوٌ », pas de prosternation pour un oubli dans les prosternations d'oubli.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana", avis: "S'il ne sait plus s'il en a fait une ou deux, il en fait une autre, dit le tashahhud et salue ; rien de plus.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « فَإِنَّهُ يَبْنِي عَلَى الْيَقِينِ فَيَأْتِي بِالثَّانِيَةِ وَلَا سُجُودَ عَلَيْهِ ثَانِيًا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn al-Qāsim, par al-Mawwāq — celui qui croit avoir manqué quelque chose, se prosterne une ou deux fois avant le salut, puis se rappelle n'avoir rien manqué : il n'ajoute pas de prosternation, et se prosterne deux fois après le salut. Ibn Rushd : c'est conforme à la Mudawwana."
+    ],
+    divergences: [
+      "Complément — al-Ḥaṭṭāb distingue ce doute de trois prosternations faites avec certitude, où al-Lakhmī demande de se prosterner encore (fiche sal-01-09-01d)."
+    ],
+    exemple: "Après le ʿaṣr, Anis fait ses prosternations d'après le salut, puis ne sait plus s'il en a fait une ou deux. Il en fait une autre, dit le tashahhud et salue.",
+    erreurs_frequentes: [
+      "Refaire les deux prosternations.",
+      "Ajouter deux prosternations pour ce doute."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Mise en situation : Anis ne sait plus s'il a fait une ou deux prosternations d'oubli. Que fait-il ?", choix: ["Il refait les deux", "Il en fait une autre, puis deux de plus pour le doute", "Rien", "Il en fait une autre, sans plus"], bonne: 3, explication: "Al-Dardīr : « فَيَأْتِي بِالثَّانِيَةِ وَلَا سُجُودَ عَلَيْهِ ثَانِيًا »." },
+      { q: "Pourquoi pas de prosternation pour ce doute ?", choix: ["Sinon on pourrait douter encore, sans fin", "Parce que c'est un ajout", "Parce que l'imam le porte", "Parce que c'est rare"], bonne: 0, explication: "« فَيَتَسَلْسَلُ »." },
+      { q: "Et s'il doute de les avoir faites du tout ?", choix: ["Rien", "Il en fait une", "Il fait les deux, sans plus", "Il refait sa prière"], bonne: 2, explication: "Al-Dardīr : « فَيَسْجُدُهُمَا وَلَا سَهْوَ عَلَيْهِ »." },
+      { q: "Cette règle vaut pour…", choix: ["les prosternations d'avant le salut seulement", "celles d'avant et d'après le salut", "celles d'après le salut seulement", "la prière du vendredi seulement"], bonne: 1, explication: "Minaḥ : « سَوَاءٌ كَانَ قَبْلِيًّا أَوْ بَعْدِيًّا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "16" },
+    alertes: [
+      "Al-Dardīr (21604/277) : « ثُمَّ شَكَّ هَلْ شَكُّهُ سَجَدَ لَهُ وَاحِدَةً » et « (اثْنَتَيْنِ) وَوَاحِدَةً » ; il faut lire « هَلْ سَجَدَ لَهُ » et « أَوْ وَاحِدَةً » (Minaḥ) (n° 1101).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 278–279 (Shamela 21604, pages 277–278) ; témoins : al-Mawwāq (21611/492) ; Minaḥ (21614/286) ; la Mudawwana (587/112) ; Ibn ʿArafa (16968/219)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-141 */
 ]);
