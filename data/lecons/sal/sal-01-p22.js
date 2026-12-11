@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 22 — v22.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 22 — v22.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-09 (« فَصْلٌ سُنَّ لِسَهْوٍ »), à partir de sal-01-09-18 (unité 143) — t. 2, p. 25 et suivantes.
@@ -10,6 +10,10 @@
            t. 1, p. 281–284) (2026-12-11) ; 27b et 27c d'après al-Dardīr (segments absents du « ص ») ; matn de 23, 25, 26, 28 lu
            d'après al-Dardīr, al-Kharashī et al-Mawwāq (n° 1105, 1106) ; témoins : al-Kharashī et al-ʿAdawī (91/318–322),
            al-Mawwāq (21611/499–505) ; anomalies n° 1105 à 1111.
+   v22.2 : unité 145 — sal-01-09-29, -30, -31, -31b, -32, -32b, -33, -33b (Mawāhib, t. 2, p. 31–33 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 284–285) (2026-12-11) ; 31b, 32b et 33b d'après al-Dardīr (segments absents du « ص ») ; matn de 29, 30, 32
+           lu d'après al-Dardīr, al-Kharashī et al-Mawwāq (n° 1114, 1115) ; témoins : al-Kharashī et al-ʿAdawī (91/322–324),
+           al-Mawwāq (21611/505–509) ; anomalies n° 1114 à 1118.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 143 */
@@ -786,6 +790,414 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 284 (Shamela 21604, page 283) ; témoins : al-Kharashī et al-ʿAdawī (91/322) ; al-Mawwāq (21611/505)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-144 */
+  /* Unité 145 */
+  {
+    id: "sal-01-09-29",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 29,
+    titre: "Tuer un scorpion",
+    titre_ar: "وَقَتْلِ عَقْرَبٍ تُرِيدُهُ",
+    objectif: "Savoir quand celui qui prie peut tuer un scorpion ou un serpent, et quand ce geste annule la prière.",
+    matn: "وَقَتْلِ عَقْرَبٍ تُرِيدُهُ",
+    regle_pratique: "Celui qui prie tue le scorpion ou le serpent qui vient vers lui, sans prosternation ; s'il ne vient pas vers lui, le tuer est réprouvé ; s'il faut beaucoup de gestes pour l'atteindre, il le tue et recommence la prière.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "S'il faut beaucoup de gestes, la prière est à recommencer (Ibn al-ʿArabī, par al-Ḥaṭṭāb) ; tuer un autre animal est réprouvé et n'annule la prière que si l'occupation est grande."
+    },
+    explication: "Pas de prosternation pour avoir tué un عَقْرَب (ʿaqrab), un scorpion, « تُرِيدُهُ » : qui le veut. Al-Dardīr explique : « أَيْ مُقْبِلَةٍ عَلَيْهِ », qui vient vers lui. Puis : « فَإِنْ لَمْ تُرِدْهُ كُرِهَ لَهُ تَعَمُّدُ قَتْلِهَا ».\n\nAl-Dasūqī ajoute le serpent, « أَيْ أَوْ ثُعْبَانٍ ». Pour les autres bêtes : « وَأَمَّا غَيْرُهُمَا مِنْ طَيْرٍ أَوْ دُودَةٍ أَوْ نَحْلَةٍ فَيُكْرَهُ قَتْلُهَا مُطْلَقًا أَرَادَتْهُ أَمْ لَا ».\n\nAl-Ḥaṭṭāb juge le geste obligatoire quand la bête vient vers lui : « وَهُوَ وَاجِبٌ ». Il s'appuie sur Ibn Rushd, par Ibn ʿArafa : « إنْ وَجَبَ فِعْلُهُ لِقَتْلِ حَيَّةٍ أَرَادَتْهُ لَمْ يُسْجَدْ لَهُ ».\n\nLa distance compte. Ibn al-ʿArabī, dans al-ʿĀriḍa, cité par al-Ḥaṭṭāb : si la bête est proche, « وَتَمَكَّنَ مِنْهَا بِعَمَلٍ يَسِيرٍ قَتَلَهَا ». Si elle est loin et qu'il faut beaucoup de gestes : « قَتَلَهَا وَاسْتَأْنَفَ الصَّلَاةَ ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, d'après Mālik (par al-Mawwāq)", avis: "Si un serpent vient vers celui qui prie, il le tue ; Ibn Rushd : il continue tant que ce n'est pas long.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par Ibn ʿArafa, dans al-Ḥaṭṭāb)", avis: "Tuer exprès une bête qui ne lui veut rien, alors que c'est réprouvé : deux avis sur la prosternation.", statut: "qawl" },
+      { auteur: "Ibn Rushd, dans al-Muqaddimāt (par al-Mawwāq)", avis: "Il a oublié qu'il priait et a tué un scorpion qui ne venait pas vers lui : il se prosterne, ou bien sa prière est nulle (deux avis).", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « أَيْ مُقْبِلَةٍ عَلَيْهِ فَإِنْ لَمْ تُرِدْهُ كُرِهَ لَهُ تَعَمُّدُ قَتْلِهَا » ; al-Dasūqī, sur la prosternation dans ce dernier cas : « وَالْمُعْتَمَدُ مِنْهُمَا عَدَمُ السُّجُودِ ». Le geste de se baisser pour prendre une pierre : non tranché (voir divergences).",
+    tarjih_hattab: "Tuer la bête qui vient vers lui est obligatoire, et non seulement permis comme le laisse entendre le texte : « وَهُوَ وَاجِبٌ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après le samāʿ de Mūsā — prendre un arc ou une pierre à portée de main, assis, pour tirer sur un oiseau n'annule pas la prière si ce n'est pas long ; debout, se baisser pour les prendre : « وَأَمَّا لَوْ كَانَ قَائِمًا فَتَنَاوَلَ الْحَجَرَ وَالْقَوْسَ مِنْ الْأَرْضِ وَرَمَى بِهِ لَكَانَ مُبْطِلًا ».",
+      "Al-Ḥaṭṭāb — même chose pour un objet qu'on retourne : debout, se baisser pour le prendre, « فَالظَّاهِرُ بُطْلَانُ صَلَاتِهِ ».",
+      "Al-Burzulī, par al-Ḥaṭṭāb — « وَإِذَا خَافَ عَلَى السِّرَاجِ فَلَا بَأْسَ أَنْ يُصْلِحَهُ وَهُوَ فِي الصَّلَاةِ »."
+    ],
+    divergences: [
+      "Divergence — se baisser, debout, pour prendre une pierre. Al-Dardīr : « وَلَا تَبْطُلُ بِانْحِطَاطِهِ لِأَخْذِ حَجَرٍ يَرْمِيهَا بِهِ فِي الْقِسْمَيْنِ ». Al-Dasūqī, d'après al-Bunānī : « لَكِنَّ الَّذِي يُفِيدُهُ ح أَنَّ الِانْحِطَاطَ مِنْ قِيَامٍ لِأَخْذِ حَجَرٍ أَوْ قَوْسٍ مِنْ الْفِعْلِ الْكَثِيرِ الْمُبْطِلِ لِلصَّلَاةِ مُطْلَقًا » ; « فَالتَّفْرِيقُ فِي ذَلِكَ غَيْرُ ظَاهِرٍ اهـ بْن » (ح : al-Ḥaṭṭāb ; بْن : Muḥammad al-Bunānī).",
+      "Point à comparer — le jugement du geste. Al-Ḥaṭṭāb : obligatoire (« وَهُوَ وَاجِبٌ ») ; Khalīl le range parmi les actes permis, al-Dardīr aussi (« وَلَا سُجُودَ لِجَائِزٍ »)."
+    ],
+    exemple: "Au ʿishāʾ, dans une maison de campagne, Nadia voit un scorpion avancer vers elle. Elle l'écrase de sa sandale, d'un geste court, puis continue. Elle ne se prosterne pas.",
+    erreurs_frequentes: [
+      "Laisser approcher un scorpion de peur d'annuler la prière.",
+      "Tuer un insecte inoffensif pendant la prière.",
+      "Se lever, marcher et chercher un objet pour tuer une bête éloignée sans recommencer la prière."
+    ],
+    termes: [
+      { ar: "عَقْرَب", translit: "ʿaqrab", def: "Scorpion." }
+    ],
+    quiz: [
+      { q: "Mise en situation : au ʿishāʾ, un scorpion avance vers Nadia ; elle l'écrase d'un geste court. Que doit-elle ?", choix: ["Recommencer la prière", "Une prosternation après le salut", "Rien", "Une prosternation avant le salut"], bonne: 2, explication: "« وَقَتْلِ عَقْرَبٍ تُرِيدُهُ » : pas de prosternation." },
+      { q: "Tuer une abeille qui ne lui veut rien, pendant la prière, est…", choix: ["réprouvé", "obligatoire", "recommandé", "annulatif dans tous les cas"], bonne: 0, explication: "Al-Dasūqī : « فَيُكْرَهُ قَتْلُهَا مُطْلَقًا أَرَادَتْهُ أَمْ لَا »." },
+      { q: "Le scorpion est loin et il faut beaucoup de gestes pour l'atteindre. Selon Ibn al-ʿArabī…", choix: ["il le laisse et continue", "il le tue sans rien d'autre", "il se prosterne après le salut", "il le tue et recommence la prière"], bonne: 3, explication: "« قَتَلَهَا وَاسْتَأْنَفَ الصَّلَاةَ »." },
+      { q: "Pour al-Ḥaṭṭāb, tuer le scorpion qui vient vers soi est…", choix: ["réprouvé", "obligatoire", "seulement toléré", "annulatif"], bonne: 1, explication: "« وَهُوَ وَاجِبٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "31–32" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « وَقَتْلُ » ; « وَقَتْلِ » d'après al-Dardīr, al-Kharashī et al-Mawwāq.",
+      "La citation d'Ibn al-ʿArabī passe d'une page à l'autre (569/581–582) : « إنْ كَانَتْ دَانِيَةً مِنْهُ » … « وَتَمَكَّنَ مِنْهَا بِعَمَلٍ يَسِيرٍ قَتَلَهَا ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 284 (Shamela 21604, page 283) ; témoins : al-Kharashī et al-ʿAdawī (91/322) ; al-Mawwāq (21611/505–506)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-30",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 30,
+    titre: "Répondre à un salut par un geste",
+    titre_ar: "وَإِشَارَةٍ لِسَلَامٍ أَوْ حَاجَةٍ",
+    objectif: "Savoir comment répondre, dans la prière, à quelqu'un qui salue, et faire signe pour un besoin.",
+    matn: "وَإِشَارَةٍ لِسَلَامٍ أَوْ حَاجَةٍ",
+    regle_pratique: "Celui qui prie répond par un signe de la main ou de la tête à qui le salue, et il le doit selon l'avis le plus fort ; il peut aussi faire un léger signe pour un besoin ; répondre au salut par la parole annule la prière si c'est exprès ou par ignorance.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Répondre par la parole : nul si c'est exprès ou par ignorance ; par oubli, prosternation (al-Dasūqī)."
+    },
+    explication: "Pas de prosternation pour la إِشَارَة (ichâra), le signe, fait pour répondre à un salut ou pour un besoin. Al-Dardīr : « بِيَدٍ أَوْ رَأْسٍ ». Puis : « أَيْ لِرَدِّهِ لَا ابْتِدَائِهِ فَإِنَّهُ مَكْرُوهٌ وَأَمَّا رَدُّهُ بِاللَّفْظِ فَمُبْطِلٌ وَالرَّاجِحُ أَنَّ الْإِشَارَةَ لِلرَّدِّ وَاجِبَةٌ ».\n\nLa Mudawwana, citée par al-Ḥaṭṭāb : « وَلَا يُكْرَهُ السَّلَامُ عَلَى الْمُصَلِّي فِي فَرْضٍ أَوْ نَافِلَةٍ وَلْيَرُدَّ مُشِيرًا بِيَدِهِ أَوْ بِرَأْسِهِ ». Al-Ḥaṭṭāb tire l'obligation du mot « qu'il réponde » : « مِنْ قَوْلِ الْمُدَوَّنَةِ وَلْيَرُدَّ أَنَّ الرَّدَّ وَاجِبٌ كَمَا تَقَدَّمَ فِي كَلَامِ ابْنِ رُشْدٍ ».\n\nIbn Rushd, dans al-Bayān, appuie cette obligation sur le verset du salut : « وَالْأَظْهَرُ مِنْ الْقَوْلَيْنِ عِنْدَ تَعَارُضِ الْأَثَرَيْنِ وُجُوبُ رَدِّ السَّلَامِ إشَارَةً ».\n\nPour un besoin, le signe doit rester léger. Al-Dasūqī : « وَهَذَا جَائِزٌ إذَا كَانَتْ الْإِشَارَةُ خَفِيفَةً وَإِلَّا مُنِعَتْ ». Ibn Rushd ajoute : « فَالْأَوْلَى وَالْأَحْسَنُ أَنْ يُقْبِلَ عَلَى صَلَاتِهِ وَلَا يَشْتَغِلَ بِذَلِكَ », sauf si, sans ce signe, son esprit resterait occupé.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Ḥaṭṭāb ; al-Mawwāq)", avis: "Saluer celui qui prie n'est pas réprouvé ; il répond par un signe de la main ou de la tête.", statut: "non_precise" },
+      { auteur: "Mālik, rapporté par Ziyād (par Ibn Rushd, dans al-Ḥaṭṭāb)", avis: "Il est réprouvé de saluer celui qui prie, et pour lui de répondre par un signe.", statut: "qawl" },
+      { auteur: "Ibn al-Mājishūn (par al-Ḥaṭṭāb)", avis: "Le signe pour un besoin est réprouvé ; pas celui qui répond au salut.", statut: "qawl" },
+      { auteur: "Ibn Wahb, dans le samāʿ de ʿAbd al-Malik (par al-Ḥaṭṭāb)", avis: "Pas de mal à faire signe « non » ou « oui » dans la prière.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « وَالرَّاجِحُ أَنَّ الْإِشَارَةَ لِلرَّدِّ وَاجِبَةٌ » ; pour le signe qui commence le salut, al-Dasūqī : « وَالْمُعْتَمَدُ الْجَوَازُ » (voir divergences).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, deuxième remarque — répondre par la parole, d'après al-Burzulī : « وَالصَّوَابُ إبْطَالُهَا مُطْلَقًا فِي الْجَهْلِ وَالْعَمْدِ ».",
+      "Al-Ḥaṭṭāb, troisième remarque — « لَا فَرْقَ فِي الْإِشَارَةِ بَيْنَ أَنْ تَكُونَ بِالرَّأْسِ أَوْ بِالْيَدِ ».",
+      "Ibn al-ʿArabī, par al-Ḥaṭṭāb — un muet a fait des signes dans sa prière, à Bagdad : pour certains, sa prière est nulle, « لِأَنَّ إشَارَةَ الْأَبْكَمِ كَكَلَامِهِ » ; pour d'autres, non, « لِأَنَّ الْإِشَارَةَ فِي الصَّلَاةِ جَائِزَةٌ ».",
+      "Ibn al-Mājishūn, par an-Nawādir dans al-Ḥaṭṭāb — « وَلَا بَأْسَ بِالْمُصَافَحَةِ فِي الصَّلَاةِ »."
+    ],
+    divergences: [
+      "Divergence — faire signe le premier pour saluer. Al-Dardīr : « لَا ابْتِدَائِهِ فَإِنَّهُ مَكْرُوهٌ » ; al-Kharashī de même, « خِلَافًا لِابْنِ الْحَاجِبِ ». Al-Ḥaṭṭāb, d'après Sanad : « وَلَا فَرْقَ فِي الْإِشَارَةِ بَيْنَ الْجَوَابِ وَبَيْنَ الِابْتِدَاءِ ». Al-Dasūqī : « الصَّوَابُ أَنَّهُ لَا فَرْقَ بَيْنَ الِابْتِدَاءِ وَالرَّدِّ فِي أَنَّ كُلًّا مِنْهُمَا لَيْسَ بِمَكْرُوهٍ كَمَا فِي ح عَنْ سَنَدٍ » (ح : al-Ḥaṭṭāb) ; « وَالْمُعْتَمَدُ الْجَوَازُ ».",
+      "Concordance — l'obligation de répondre par un signe : Ibn Rushd (« وُجُوبُ رَدِّ السَّلَامِ إشَارَةً »), al-Ḥaṭṭāb (« أَنَّ الرَّدَّ وَاجِبٌ »), al-Dardīr (« وَالرَّاجِحُ أَنَّ الْإِشَارَةَ لِلرَّدِّ وَاجِبَةٌ »)."
+    ],
+    exemple: "Pendant que Bilal prie le ẓuhr, un ami entre et lui dit « as-salāmu ʿalaykum ». Bilal répond d'un léger signe de la main, sans parler, et continue. Il ne se prosterne pas.",
+    erreurs_frequentes: [
+      "Répondre « wa ʿalaykum as-salām » à voix haute pendant la prière.",
+      "Ignorer complètement celui qui salue, alors qu'on doit lui répondre d'un signe.",
+      "Faire de grands gestes pour expliquer quelque chose pendant la prière."
+    ],
+    termes: [
+      { ar: "إِشَارَة", translit: "ichâra", def: "Signe de la main ou de la tête, qui tient lieu de parole." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un ami salue Bilal pendant qu'il prie le ẓuhr. Que fait Bilal ?", choix: ["Il répond « wa ʿalaykum as-salām »", "Il ne répond pas du tout", "Il interrompt la prière pour répondre", "Il répond d'un signe de la main ou de la tête"], bonne: 3, explication: "« وَلْيَرُدَّ مُشِيرًا بِيَدِهِ أَوْ بِرَأْسِهِ »." },
+      { q: "Selon al-Dardīr, répondre au salut par un signe est…", choix: ["réprouvé", "seulement permis", "obligatoire selon l'avis le plus fort", "annulatif"], bonne: 2, explication: "« وَالرَّاجِحُ أَنَّ الْإِشَارَةَ لِلرَّدِّ وَاجِبَةٌ »." },
+      { q: "Quelqu'un répond exprès au salut par la parole pendant sa prière. Sa prière…", choix: ["est nulle", "demande une prosternation", "est valable", "est valable s'il parle bas"], bonne: 0, explication: "« وَأَمَّا رَدُّهُ بِاللَّفْظِ فَمُبْطِلٌ »." },
+      { q: "Faire signe pour un besoin, dans la prière, est permis à quelle condition (al-Dasūqī) ?", choix: ["Que ce soit avec la tête seulement", "Que le signe soit léger", "Que ce soit après la Fātiḥa", "Aucune condition"], bonne: 1, explication: "« وَهَذَا جَائِزٌ إذَا كَانَتْ الْإِشَارَةُ خَفِيفَةً وَإِلَّا مُنِعَتْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "32–33" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « وَإِشَارَةٌ لِكَسَلَامٍ أَوْ حَاجَةٍ » ; « وَإِشَارَةٍ لِسَلَامٍ » d'après al-Dardīr, al-Kharashī et al-Mawwāq.",
+      "« الْقَاضِي » qui commente le samāʿ de ʿAbd al-Malik est Ibn Rushd : al-Ḥaṭṭāb y renvoie ensuite par « كَمَا تَقَدَّمَ فِي كَلَامِ ابْنِ رُشْدٍ », et al-Kharashī : « وَصَرَّحَ ابْنُ رُشْدٍ بِوُجُوبِهِ ».",
+      "La quatrième remarque d'al-Ḥaṭṭāb passe d'une page à l'autre (569/582–583) : citée à partir de « مِنْ قَوْلِ الْمُدَوَّنَةِ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 284 (Shamela 21604, page 283) ; témoins : al-Kharashī et al-ʿAdawī (91/322) ; al-Mawwāq (21611/506–507)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-31",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 31,
+    titre: "Le geste en réponse à un souhait, après un éternuement",
+    titre_ar: "لَا عَلَى مُشَمِّتٍ",
+    objectif: "Savoir que celui qui prie ne répond pas à qui lui souhaite la miséricorde après son éternuement.",
+    matn: "لَا عَلَى مُشَمِّتٍ",
+    regle_pratique: "Celui qui prie ne répond pas, même par un signe, à celui qui lui dit « yarḥamuka llāh » après son éternuement : c'est réprouvé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le signe de réponse est réprouvé ; le texte lu ne dit pas la prière nulle."
+    },
+    explication: "« لَا عَلَى مُشَمِّتٍ » : pas de signe pour répondre au مُشَمِّت (mouchammit), celui qui fait le تَشْمِيتُ الْعَاطِسِ (tachmîtou l-ʿâtis), le souhait « yarḥamuka llāh » à qui éternue.\n\nAl-Dardīr sort ce cas des actes permis : « أَيْ فَلَيْسَ بِجَائِزٍ بَلْ مَكْرُوهٌ ». Sa raison : « إذْ يُكْرَهُ لَهُ أَنْ يَحْمَدَ فَيُكْرَهُ تَشْمِيتُهُ إنْ حَمِدَ وَأَوْلَى إنْ لَمْ يَحْمَدْ ». Comme il ne devait pas louer Allah (fiche 27b), le souhait ne lui est pas dû, et y répondre est réprouvé.\n\nLa Mudawwana, citée par al-Ḥaṭṭāb : « وَلَا يَرُدُّ عَلَى مُشَمِّتِهِ ». Al-Kharashī en donne la raison : « لِأَنَّ الرَّدَّ هُنَا فِي مَعْنَى الْمُحَادَثَةِ ». Répondre ressemble à une conversation.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Ḥaṭṭāb ; al-Mawwāq)", avis: "Il ne répond pas à celui qui lui souhaite la miséricorde, pas même par un signe.", statut: "non_precise" },
+      { auteur: "Al-Burzulī (par al-Ḥaṭṭāb)", avis: "Celui qui prie dit « al-ḥamdu li-llāh », un autre qui prie lui dit « raḥimaka llāh » : rien pour aucun des deux, car c'est un dhikr.", statut: "non_precise" },
+      { auteur: "Al-Qurṭubī (par al-Ḥaṭṭāb)", avis: "Souhaiter la miséricorde à celui qui éternue est une parole adressée à quelqu'un : cela annule la prière.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « (لَا) الْإِشَارَةِ لِلرَّدِّ (عَلَى مُشَمِّتٍ) أَيْ فَلَيْسَ بِجَائِزٍ بَلْ مَكْرُوهٌ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Wānnūghī, par al-Mashadhdhālī dans al-Ḥaṭṭāb — le cas est difficile à concevoir, puisque celui qui prie ne loue pas Allah : « فِي تَصَوُّرِهِ عَلَى الْمَشْهُورِ عُسْرٌ ». Réponse : « يُمْكِنُ فَرْضُهُ إذَا عَطَسَ وَحَمِدَ جَهْرًا قَبْلَ الْإِحْرَامِ », puis il est entré en prière et l'autre lui a fait le souhait.",
+      "Sanad, dans aṭ-Ṭirāz, par al-Ḥaṭṭāb — « لَوْ شَمَّتَ الْعَاطِسَ أَوْ رَدَّ السَّلَامَ تَبْطُلُ صَلَاتُهُ », car c'est s'adresser à quelqu'un.",
+      "Ibn al-ʿArabī, dans al-ʿĀriḍa, par al-Ḥaṭṭāb — le Prophète a interdit ce souhait dans la prière ; « وَمَنْ فَعَلَهُ الْآنَ بَطَلَتْ صَلَاتُهُ »."
+    ],
+    divergences: [
+      "Point à comparer — celui qui prie et fait le souhait à un autre. Al-Burzulī : « فَلَا شَيْءَ عَلَيْهِمَا؛ لِأَنَّهُ ذِكْرٌ ». Al-Qurṭubī : « فَهُوَ كَلَامٌ مَعَ مُخَاطَبٍ يُفْسِدُ الصَّلَاةَ » ; Sanad et Ibn al-ʿArabī de même. Al-Dardīr et al-Dasūqī ne traitent pas ce cas dans la page lue.",
+      "Complément — al-Dasūqī : il serait plus juste de dire que ce cas est sorti de la permission du signe pour un besoin : « الْأَوْلَى أَنْ يَقُولَ مِنْ جَوَازِ الْإِشَارَةِ لِلْحَاجَةِ »."
+    ],
+    exemple: "Avant le maghrib, Omar éternue, dit « al-ḥamdu li-llāh » à voix haute, puis commence sa prière. Son voisin lui dit « yarḥamuka llāh ». Omar ne répond pas, ni par la parole ni par un signe.",
+    erreurs_frequentes: [
+      "Répondre « yahdīkumu llāh » pendant la prière.",
+      "Faire un signe de remerciement à celui qui a fait le souhait.",
+      "Faire soi-même le souhait à quelqu'un qui éternue pendant qu'on prie."
+    ],
+    termes: [
+      { ar: "مُشَمِّت", translit: "mouchammit", def: "Celui qui dit « yarhamouka Llâh » à celui qui a éternué." },
+      { ar: "تَشْمِيتُ الْعَاطِسِ", translit: "tachmîtou l-ʿâtis", def: "Dire « yarhamouka Llâh » (que Dieu te fasse miséricorde) à celui qui éternue et loue Dieu." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Omar prie ; son voisin lui dit « yarḥamuka llāh ». Que fait Omar ?", choix: ["Il ne répond pas, même par un signe", "Il répond d'un signe de la tête", "Il répond à voix basse", "Il interrompt la prière pour répondre"], bonne: 0, explication: "« وَلَا يَرُدُّ عَلَى مُشَمِّتِهِ » ; al-Dardīr : « بَلْ مَكْرُوهٌ »." },
+      { q: "Pourquoi le signe de réponse est-il réprouvé selon al-Dardīr ?", choix: ["Parce que tout signe annule la prière", "Parce que le souhait est obligatoire", "Parce qu'il faut répondre après le salut seulement", "Parce que la louange elle-même est réprouvée dans la prière"], bonne: 3, explication: "« إذْ يُكْرَهُ لَهُ أَنْ يَحْمَدَ فَيُكْرَهُ تَشْمِيتُهُ »." },
+      { q: "Selon al-Qurṭubī, celui qui prie et fait le souhait à quelqu'un qui éternue…", choix: ["n'a rien à faire", "annule sa prière", "se prosterne après le salut", "fait un acte recommandé"], bonne: 1, explication: "« فَهُوَ كَلَامٌ مَعَ مُخَاطَبٍ يُفْسِدُ الصَّلَاةَ »." },
+      { q: "Selon al-Kharashī, à quoi ressemble cette réponse ?", choix: ["À une récitation", "À un dhikr", "À une conversation", "À un geste de la prière"], bonne: 2, explication: "« لِأَنَّ الرَّدَّ هُنَا فِي مَعْنَى الْمُحَادَثَةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "33" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 284 (Shamela 21604, page 283) ; témoins : al-Kharashī et al-ʿAdawī (91/323) ; al-Mawwāq (21611/507–508)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-31b",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 31,
+    titre: "Gémir de douleur",
+    titre_ar: "كَأَنِينٍ لِوَجَعٍ",
+    objectif: "Savoir que le gémissement arraché par la douleur n'annule pas la prière, et ce qu'il en est sinon.",
+    matn: "كَأَنِينٍ لِوَجَعٍ",
+    regle_pratique: "Le malade à qui la douleur arrache un gémissement pendant la prière ne se prosterne pas, et sa prière reste valable ; gémir sans y être contraint est traité comme la parole.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Gémir sans y être contraint : exprès, la prière est nulle, peu ou beaucoup ; par oubli, elle est nulle si c'est beaucoup, et l'on se prosterne si c'est peu (al-Dasūqī)."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots, et al-Ḥaṭṭāb ne les commente pas ici ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\n« كَأَنِينٍ لِوَجَعٍ » : comme le أَنِين (anîn), le gémissement, causé par la douleur. Al-Dasūqī : « أَيْ كَأَنِينٍ غَلَبَهُ لِأَجْلِ وَجَعٍ ». Le gémissement le domine. Et : « وَظَاهِرُهُ قَلِيلًا أَوْ كَثِيرًا ».\n\nKhalīl dit « comme » et non « et ». Al-Dardīr explique : « تَشْبِيهٌ فِي عَدَمِ السُّجُودِ لَا فِي الْجَوَازِ لِأَنَّ مَا وَقَعَ غَلَبَةً لَا يُوصَفُ بِجَوَازٍ وَلَا غَيْرِهِ ». Ce qui échappe à la volonté n'est ni permis ni défendu.\n\nSans contrainte, al-Dardīr : « (وَإِلَّا) يَكُنْ لِوَجَعٍ وَلَا لِخُشُوعٍ (فَكَالْكَلَامِ) ». Al-Dasūqī détaille : « فَالْعَمْدُ مُبْطِلٌ مُطْلَقًا قَلَّ أَوْ كَثُرَ وَالسَّهْوُ يُبْطِلُ إنْ كَانَ كَثِيرًا وَيَسْجُدُ لَهُ إنْ قَلَّ ».",
+    aqwal: [
+      { auteur: "Al-Māzarī (par al-Mawwāq)", avis: "Le gémissement de la douleur est pardonné.", statut: "non_precise" },
+      { auteur: "Ibn Ghāzī (par al-Dasūqī)", avis: "Il faudrait lire « وَكَأَنِينٍ », avec « wa », comme un acte permis parmi d'autres.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « (كَأَنِينٍ لِوَجَعٍ وَبُكَاءِ تَخَشُّعٍ) … تَشْبِيهٌ فِي عَدَمِ السُّجُودِ لَا فِي الْجَوَازِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, sous le raclement de gorge — al-Jazūlī range le gémissement parmi les sons discutés quand ils sont faits sans besoin : « وَكَذَلِكَ التَّأَوُّحُ وَالتَّأَوُّهُ وَالْأَنِينُ وَالْبُكَاءُ بِالصَّوْتِ » (voir la fiche 24)."
+    ],
+    divergences: [
+      "Point à comparer — la place du gémissement dans le texte. Ibn Ghāzī voulait « وَكَأَنِينٍ », parmi les actes permis ; al-Dasūqī : « فَانْدَفَعَ قَوْلُ ابْنِ غَازِيٍّ صَوَابُهُ وَكَأَنِينٍ بِالْوَاوِ », car le gémissement arraché n'est pas un acte choisi. Al-Kharashī de même : « فَفِي كَلَامِ ابْنِ غَازِيٍّ نَظَرٌ »."
+    ],
+    exemple: "Saïd, opéré récemment, prie assis. Une douleur vive lui arrache un gémissement pendant la prosternation. Il continue sa prière, sans prosternation d'oubli.",
+    erreurs_frequentes: [
+      "Croire que la prière du malade qui gémit malgré lui est nulle.",
+      "Gémir volontairement pour se plaindre pendant la prière.",
+      "Se prosterner pour un gémissement arraché par la douleur."
+    ],
+    termes: [
+      { ar: "أَنِين", translit: "anîn", def: "Gémissement." }
+    ],
+    quiz: [
+      { q: "Mise en situation : une douleur vive arrache un gémissement à Saïd pendant sa prière. Sa prière…", choix: ["est nulle", "reste valable, sans prosternation", "demande une prosternation avant le salut", "demande une prosternation après le salut"], bonne: 1, explication: "« كَأَنِينٍ لِوَجَعٍ » : pas de prosternation." },
+      { q: "Pourquoi Khalīl dit-il « comme » (ka) et non « et » (wa) ?", choix: ["Par erreur de copie", "Parce que le gémissement est recommandé", "Parce qu'un acte arraché n'est ni permis ni défendu", "Parce que le gémissement annule la prière"], bonne: 2, explication: "« لِأَنَّ مَا وَقَعَ غَلَبَةً لَا يُوصَفُ بِجَوَازٍ وَلَا غَيْرِهِ »." },
+      { q: "Quelqu'un gémit exprès, sans douleur qui l'y pousse. Sa prière…", choix: ["n'est nulle que si c'est beaucoup", "demande une prosternation après le salut", "est valable", "est nulle, même si c'est peu"], bonne: 3, explication: "« فَالْعَمْدُ مُبْطِلٌ مُطْلَقًا قَلَّ أَوْ كَثُرَ »." },
+      { q: "Le même gémissement volontaire, mais peu, par oubli :", choix: ["prosternation", "prière nulle", "rien du tout", "refaire la rakʿa"], bonne: 0, explication: "« وَيَسْجُدُ لَهُ إنْ قَلَّ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "284" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib et non commenté par al-Ḥaṭṭāb à cet endroit ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 284 (Shamela 21604, page 283) ; témoins : al-Kharashī et al-ʿAdawī (91/324) ; al-Mawwāq (21611/508)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-32",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 32,
+    titre: "Pleurer de recueillement",
+    titre_ar: "وَبُكَاءِ تَخَشُّعٍ وَإِلَّا فَكَالْكَلَامِ",
+    objectif: "Savoir quand les pleurs dans la prière sont sans effet, et quand ils sont traités comme la parole.",
+    matn: "وَبُكَاءِ تَخَشُّعٍ وَإِلَّا فَكَالْكَلَامِ",
+    regle_pratique: "Pleurer de recueillement, quand les pleurs vous submergent, n'annule pas la prière et ne demande pas de prosternation ; pleurer avec un son pour un malheur ou une douleur est traité comme la parole ; verser des larmes sans son ne nuit pas.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Pleurs avec un son, hors recueillement : exprès, la prière est nulle ; par oubli, nulle si c'est beaucoup, prosternation si c'est peu (al-Dardīr, al-Dasūqī)."
+    },
+    explication: "Pas de prosternation pour le بُكَاء (boukâ'), les pleurs, de تَخَشُّع (takhachchouʿ), de recueillement. Al-Dardīr : « أَيْ خُشُوعٍ ». Al-Kharashī précise : « وَالْمُرَادُ بِالتَّخَشُّعِ الْخُشُوعُ فَلَيْسَ التَّفَعُّلُ عَلَى بَابِهِ؛ لِأَنَّهُ يُكْرَهُ إظْهَارُ التَّخَشُّعِ فِي الصَّلَاةِ ». Il ne s'agit pas d'afficher son recueillement.\n\n« وَإِلَّا فَكَالْكَلَامِ » : sinon, c'est comme la parole. Al-Dardīr : « يُفَرَّقُ بَيْنَ عَمْدِهِ وَسَهْوِهِ قَلِيلِهِ وَكَثِيرِهِ ». Cela vaut pour les pleurs avec un son : « وَهَذَا فِي الْبُكَاءِ الْمَمْدُودِ » … « وَهُوَ مَا كَانَ بِصَوْتٍ ». Pour les pleurs sans son : « وَأَمَّا الْمَقْصُورُ وَهُوَ مَا كَانَ بِلَا صَوْتٍ فَلَا يَضُرُّ وَلَوْ اخْتِيَارًا مَا لَمْ يَكْثُرْ الِاخْتِيَارُ ». Al-Dasūqī : « أَيْ بِأَنْ كَانَ مُجَرَّدَ إرْسَالِ دُمُوعٍ ».\n\nAl-Ḥaṭṭāb cite Sanad : « وَقَدْ اتَّفَقَ النَّاسُ فِي الْبُكَاءِ لِلْمُصِيبَةِ وَلِلْوَجَعِ إذَا كَانَ بِصَوْتٍ أَنَّهُ يَقْطَعُ الصَّلَاةَ ».",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb ; al-Mawwāq)", avis: "Tous s'accordent : les pleurs avec un son, pour un malheur ou une douleur, annulent la prière ; ceux du recueillement, non.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (par al-Mawwāq)", avis: "Le ḥadīth d'Abū Bakr, que ses pleurs empêchaient de se faire entendre, montre que pleurer dans la prière est permis et ne l'annule pas.", statut: "non_precise" },
+      { auteur: "Ibn ʿAṭāʾ Allāh (par al-Kharashī)", avis: "Les pleurs de recueillement sont sans effet quand ils submergent.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « (وَإِلَّا) يَكُنْ لِوَجَعٍ وَلَا لِخُشُوعٍ (فَكَالْكَلَامِ) يُفَرَّقُ بَيْنَ عَمْدِهِ وَسَهْوِهِ قَلِيلِهِ وَكَثِيرِهِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ubbī, par al-Ḥaṭṭāb, sur le ḥadīth d'Abū Bakr — l'imam ne doit pas trop pleurer : « أَنَّهُ لَا يَنْبَغِي لِلْإِمَامِ أَنْ يُكْثِرَ مِنْ ذَلِكَ؛ لِأَنَّهُ يُشَوِّشُ عَلَى », il trouble ceux qui prient.",
+      "Sanad, par al-Ḥaṭṭāb — remuer les lèvres sans parler n'annule rien ; pousser un cri sans remuer les lèvres annule la prière. Al-Ḥaṭṭāb en tire : « فَيُفْهَمُ مِنْهُ أَنَّ النَّفْخَ لَا يُبْطِلُ الصَّلَاةَ إذَا كَانَ مِنْ الْأَنْفِ »."
+    ],
+    divergences: [
+      "Point à comparer — la volonté. Al-Kharashī : le recueillement est sans effet si les pleurs submergent, « وَقَيَّدَهُ ابْنُ عَطَاءِ اللَّهِ بِالْغَلَبَةِ ». Al-Dasūqī, pour les larmes sans son : « وَلَوْ اخْتِيَارًا كَانَ تَخَشُّعًا أَمْ لَا »."
+    ],
+    exemple: "Au fajr, l'imam récite un passage sur le Jour dernier. Khadija, derrière lui, ne peut retenir ses sanglots. Elle continue sa prière, sans prosternation.",
+    erreurs_frequentes: [
+      "Croire que toute larme versée dans la prière l'annule.",
+      "Pleurer à voix haute pour un souci personnel en pensant que c'est sans effet.",
+      "Chercher à pleurer de façon visible pour montrer son recueillement."
+    ],
+    termes: [
+      { ar: "بُكَاء", translit: "boukâ'", def: "Pleurs. Al-Dardīr distingue la forme longue du mot, les pleurs avec un son, et la forme brève, les larmes sans son." },
+      { ar: "تَخَشُّع", translit: "takhachchouʿ", def: "Recueillement, humilité devant Allah ; ici, le recueillement réel, non affiché." }
+    ],
+    quiz: [
+      { q: "Mise en situation : au fajr, Khadija sanglote, submergée par la récitation. Sa prière…", choix: ["est nulle", "reste valable, sans prosternation", "demande une prosternation avant le salut", "demande une prosternation après le salut"], bonne: 1, explication: "« وَبُكَاءِ تَخَشُّعٍ » : pas de prosternation." },
+      { q: "Quelqu'un pleure avec un son, exprès, pour un malheur. Sa prière…", choix: ["est valable", "demande une prosternation après le salut", "est nulle", "est valable si c'est peu"], bonne: 2, explication: "« وَإِلَّا فَكَالْكَلَامِ » ; Sanad : « أَنَّهُ يَقْطَعُ الصَّلَاةَ »." },
+      { q: "Verser des larmes sans aucun son, même volontairement :", choix: ["ne nuit pas, si ce n'est pas excessif", "annule la prière", "demande une prosternation", "est obligatoire"], bonne: 0, explication: "« فَلَا يَضُرُّ وَلَوْ اخْتِيَارًا مَا لَمْ يَكْثُرْ الِاخْتِيَارُ »." },
+      { q: "Selon al-Ubbī, l'imam qui pleure beaucoup…", choix: ["annule la prière de tous", "doit se prosterner", "fait un acte recommandé", "trouble ceux qui prient : il ne doit pas en faire trop"], bonne: 3, explication: "« أَنَّهُ لَا يَنْبَغِي لِلْإِمَامِ أَنْ يُكْثِرَ مِنْ ذَلِكَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "33" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « وَبُكَاءُ » ; « وَبُكَاءِ » d'après al-Dardīr, al-Kharashī et al-Mawwāq.",
+      "La phrase d'al-Dardīr sur les pleurs avec un son passe d'une page à l'autre (21604/283–284) : citée en deux morceaux.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 284–285 (Shamela 21604, pages 283–284) ; témoins : al-Kharashī et al-ʿAdawī (91/324) ; al-Mawwāq (21611/508)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-32b",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 32,
+    titre: "Saluer quelqu'un qui prie",
+    titre_ar: "كَسَلَامٍ عَلَى مُفْتَرِضٍ",
+    objectif: "Savoir qu'on peut saluer quelqu'un qui prie, même une prière obligatoire.",
+    matn: "كَسَلَامٍ عَلَى مُفْتَرِضٍ",
+    regle_pratique: "On peut saluer quelqu'un qui prie, même une prière obligatoire, et à plus forte raison une prière surérogatoire : ce n'est pas réprouvé.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Aucun effet sur la prière : celui qui salue ne prie pas (al-Dardīr)."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī, avec ce que cite al-Ḥaṭṭāb sous le segment du signe (fiche 30).\n\n« كَسَلَامٍ عَلَى مُفْتَرِضٍ » : comme le salut adressé à un مُفْتَرِض (mouftarid), celui qui fait une prière obligatoire. Al-Dardīr : « أَيْ ابْتِدَائِهِ », il s'agit de saluer le premier. Puis : « وَأَوْلَى مُتَنَفِّلٌ فَإِنَّهُ يَجُوزُ ».\n\nLe « comme » ne porte que sur la permission : « فَهُوَ تَشْبِيهٌ بِمَا قَبْلَهُ فِي مُطْلَقِ الْجَوَازِ لَا بِقَيْدِ الْمَنْفِيِّ عَنْهُ السُّجُودُ لِأَنَّ الْمُسَلِّمَ لَيْسَ بِمُصَلٍّ ». Celui qui salue ne prie pas : la question de la prosternation ne se pose pas pour lui.\n\nLa Mudawwana, citée par al-Ḥaṭṭāb : « وَلَا يُكْرَهُ السَّلَامُ عَلَى الْمُصَلِّي فِي فَرْضٍ أَوْ نَافِلَةٍ ».",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Ḥaṭṭāb ; al-Mawwāq)", avis: "Saluer celui qui prie, prière obligatoire ou surérogatoire, n'est pas réprouvé.", statut: "non_precise" },
+      { auteur: "Mālik, rapporté par Ziyād (par Ibn Rushd, dans al-Ḥaṭṭāb)", avis: "Il est réprouvé de saluer celui qui prie.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « (كَسَلَامٍ) أَيْ ابْتِدَائِهِ (عَلَى) مُصَلٍّ (مُفْتَرِضٍ) وَأَوْلَى مُتَنَفِّلٌ فَإِنَّهُ يَجُوزُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Rushd, par al-Ḥaṭṭāb — la riwāya de Ziyād s'appuie sur le récit d'Ibn Masʿūd, qui salua le Prophète en prière sans recevoir de réponse ; Ibn Rushd retient pourtant l'obligation de répondre par un signe (fiche 30)."
+    ],
+    divergences: [
+      "Complément — al-Kharashī : Khalīl aurait mieux dit « un homme qui prie » : « وَلَوْ قَالَ عَلَى مُصَلٍّ بَدَلَ مُفْتَرِضٍ لَكَانَ أَشْمَلَ وَأَخْصَرَ »."
+    ],
+    exemple: "Youssef entre à la mosquée et voit son ami Hamza en train de prier le ʿaṣr. Il lui dit « as-salāmu ʿalaykum ». Hamza répond d'un signe de la main.",
+    erreurs_frequentes: [
+      "Croire qu'il est interdit de saluer quelqu'un qui prie.",
+      "Attendre une réponse orale de celui qui prie."
+    ],
+    termes: [
+      { ar: "مُفْتَرِض", translit: "mouftarid", def: "Celui qui fait une prière obligatoire." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Youssef voit Hamza prier le ʿaṣr et le salue. Qu'en est-il ?", choix: ["C'est interdit", "C'est réprouvé", "C'est permis", "Cela annule la prière de Hamza"], bonne: 2, explication: "« وَلَا يُكْرَهُ السَّلَامُ عَلَى الْمُصَلِّي فِي فَرْضٍ أَوْ نَافِلَةٍ »." },
+      { q: "Et si Hamza fait une prière surérogatoire ?", choix: ["C'est permis à plus forte raison", "C'est réprouvé", "C'est interdit", "Il faut attendre la fin"], bonne: 0, explication: "« وَأَوْلَى مُتَنَفِّلٌ فَإِنَّهُ يَجُوزُ »." },
+      { q: "Pourquoi la question de la prosternation ne se pose-t-elle pas pour celui qui salue ?", choix: ["Parce que le salut est obligatoire", "Parce qu'il est imam", "Parce qu'il salue à voix basse", "Parce qu'il ne prie pas"], bonne: 3, explication: "« لِأَنَّ الْمُسَلِّمَ لَيْسَ بِمُصَلٍّ »." },
+      { q: "Selon la riwāya de Ziyād, saluer celui qui prie est…", choix: ["obligatoire", "réprouvé", "recommandé", "annulatif"], bonne: 1, explication: "Ibn Rushd : « أَنَّهُ كَرِهَ أَنْ يُسَلَّمَ عَلَى الْمُصَلِّي »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "285" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr, avec la Mudawwana et Ibn Rushd cités par al-Ḥaṭṭāb sous « وَإِشَارَةٌ لِكَسَلَامٍ » (569/582) ; `ref` sur al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 285 (Shamela 21604, page 284) ; témoins : al-Kharashī (91/324) ; al-Mawwāq (21611/508)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-33",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 33,
+    titre: "Sourire",
+    titre_ar: "وَلَا لِتَبَسُّمٍ",
+    objectif: "Savoir ce qu'il en est de sourire pendant la prière.",
+    matn: "وَلَا لِتَبَسُّمٍ",
+    regle_pratique: "Sourire un peu pendant la prière ne demande pas de prosternation ; le faire exprès est réprouvé ; sourire beaucoup annule la prière.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Beaucoup : prière nulle, exprès ou par oubli ; moyennement : par oubli, prosternation, exprès, prière nulle (al-Dardīr, « فِيمَا يَظْهَرُ »)."
+    },
+    explication: "Pas de prosternation pour le تَبَسُّم (tabassoum), le sourire. Al-Dasūqī le définit : « أَيْ وَهُوَ انْبِسَاطُ الْوَجْهِ وَاتِّسَاعُهُ مَعَ ظُهُورِ الْبُشْرَى مِنْ غَيْرِ صَوْتٍ ». C'est un sourire sans son ; avec un son, c'est le ضَحِك (dahik), le rire.\n\nAl-Dardīr : « إنْ قَلَّ وَكُرِهَ عَمْدُهُ فَإِنْ كَثُرَ أَبْطَلَ مُطْلَقًا لِأَنَّهُ مِنْ الْأَفْعَالِ الْكَثِيرَةِ ». Entre les deux : « وَإِنْ تَوَسَّطَ بِالْعُرْفِ سَجَدَ لِسَهْوِهِ فِيمَا يَظْهَرُ وَأَبْطَلَ عَمْدُهُ ».\n\nAl-Kharashī donne la raison de la règle : « لِأَنَّ التَّبَسُّمَ حَرَكَةُ الشَّفَتَيْنِ », comme le mouvement des paupières ou des pieds.\n\nAl-Ḥaṭṭāb cite al-Aqfahsī : « الضَّحِكُ عَلَى وَجْهَيْنِ بِغَيْرِ صَوْتٍ وَهُوَ التَّبَسُّمُ وَبِصَوْتٍ ».",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana ; Ibn al-Qāsim (par al-Mawwāq)", avis: "Rien pour celui qui sourit dans la prière, par oubli ou exprès.", statut: "non_precise" },
+      { auteur: "Aṣbagh (par an-Nawādir, dans al-Ḥaṭṭāb)", avis: "Rien pour le sourire, sauf le sourire excessif qui ressemble au rire : il préfère qu'on refasse la prière s'il est exprès, et qu'on se prosterne s'il est par oubli.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « (وَلَا) سُجُودَ (لِتَبَسُّمٍ) إنْ قَلَّ وَكُرِهَ عَمْدُهُ فَإِنْ كَثُرَ أَبْطَلَ مُطْلَقًا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Jazūlī, par al-Ḥaṭṭāb — « التَّبَسُّمُ هُوَ أَوَّلُ الضَّحِكِ وَانْشِرَاحُ الْوَجْهِ وَإِظْهَارُ الْفَرَحِ ».",
+      "Sanad, dans aṭ-Ṭirāz, par al-Ḥaṭṭāb — si l'on ne sait plus si c'était un sourire ou un rire, Aṣbagh garde sa règle ; « وَعَلَى مَذْهَبِ الْكِتَابِ يُعْمَلُ بِالْأَحْوَطِ مَتَى أَشْكَلَ »."
+    ],
+    divergences: [
+      "Point à comparer — le sourire voulu. Ibn al-Qāsim, par al-Mawwāq : rien, « سَاهِيًا كَانَ، أَوْ عَامِدًا ». Al-Dardīr : « وَكُرِهَ عَمْدُهُ » ; al-Dasūqī réserve même « إنْ قَلَّ » à l'oubli : « أَيْ وَكَانَ سَهْوًا ».",
+      "Point à comparer — le sourire excessif. Aṣbagh : « فَأَحَبُّ إلَيَّ أَنْ يُعِيدَ فِي عَمْدِهِ وَيَسْجُدَ فِي سَهْوِهِ ». Al-Dardīr : « فَإِنْ كَثُرَ أَبْطَلَ مُطْلَقًا » ; al-Dasūqī : « أَيْ عَمْدًا أَوْ سَهْوًا »."
+    ],
+    exemple: "Pendant le ʿaṣr, un enfant passe en faisant une grimace ; Ali sourit un instant sans bruit, puis se reprend. Il ne se prosterne pas, mais il évite de laisser aller son attention.",
+    erreurs_frequentes: [
+      "Croire qu'un léger sourire annule la prière.",
+      "Confondre le sourire avec le rire, qui a un son.",
+      "Se laisser aller à sourire longuement pendant la prière."
+    ],
+    termes: [
+      { ar: "تَبَسُّم", translit: "tabassoum", def: "Sourire : le visage s'épanouit et montre la joie, sans aucun son." },
+      { ar: "ضَحِك", translit: "dahik", def: "Rire ; dans la prière, le rire avec un son, distinct du sourire." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Ali sourit un instant sans bruit pendant le ʿaṣr. Que doit-il ?", choix: ["Rien", "Une prosternation avant le salut", "Une prosternation après le salut", "Recommencer la prière"], bonne: 0, explication: "« وَلَا لِتَبَسُّمٍ » : pas de prosternation." },
+      { q: "Sourire beaucoup pendant la prière, même par oubli :", choix: ["n'a aucun effet", "demande une prosternation", "annule la prière", "est seulement réprouvé"], bonne: 2, explication: "« فَإِنْ كَثُرَ أَبْطَلَ مُطْلَقًا » ; al-Dasūqī : « أَيْ عَمْدًا أَوْ سَهْوًا »." },
+      { q: "Qu'est-ce qui distingue le sourire du rire ?", choix: ["Sa durée", "L'absence de son", "Le mouvement des yeux", "Rien, c'est la même chose"], bonne: 1, explication: "« الضَّحِكُ عَلَى وَجْهَيْنِ بِغَيْرِ صَوْتٍ وَهُوَ التَّبَسُّمُ وَبِصَوْتٍ »." },
+      { q: "Sourire peu, mais exprès, est selon al-Dardīr…", choix: ["obligatoire", "annulatif", "recommandé", "réprouvé"], bonne: 3, explication: "« إنْ قَلَّ وَكُرِهَ عَمْدُهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "33" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 285 (Shamela 21604, page 284) ; témoins : al-Kharashī (91/324) ; al-Mawwāq (21611/508–509)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-33b",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 33,
+    titre: "Faire craquer ses doigts, tourner la tête",
+    titre_ar: "وَفَرْقَعَةِ أَصَابِعَ وَالْتِفَاتٍ بِلَا حَاجَةٍ",
+    objectif: "Savoir que faire craquer ses doigts ou tourner la tête sans besoin ne demande pas de prosternation, et quand ces gestes annulent la prière.",
+    matn: "وَفَرْقَعَةِ أَصَابِعَ وَالْتِفَاتٍ بِلَا حَاجَةٍ",
+    regle_pratique: "Faire craquer ses doigts ou tourner la tête sans besoin, un peu, est réprouvé mais ne demande pas de prosternation ; si c'est beaucoup, la prière est nulle.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Beaucoup : prière nulle, exprès ou par oubli ; moyennement : exprès, prière nulle, par oubli, prosternation (al-Dasūqī)."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\nPas de prosternation pour la فَرْقَعَة (farqaʿa), faire craquer ses doigts, ni pour le الْتِفَات (iltifât), tourner la tête, sans besoin. Al-Dardīr renvoie aux gestes réprouvés : « وَتَقَدَّمَ كَرَاهَةُ ذَلِكَ وَجَازَ الْتِفَاتٌ لَهَا ». Voir les fiches sal-01-06-69 et sal-01-06-70. Avec un besoin, se tourner est permis.\n\nAl-Dasūqī donne la limite : « اعْلَمْ أَنَّهُمَا إنْ كَثُرَا أَبْطَلَا الصَّلَاةَ مُطْلَقًا وَإِنْ تَوَسَّطَا أَبْطَلَ عَمْدُهُمَا وَسَجَدَ لِسَهْوِهِمَا ». Le texte de Khalīl vise donc le peu : « فَكَلَامُ الْمُصَنِّفِ مَحْمُولٌ عَلَى الْيَسِيرِ مِنْهُمَا ».",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "Tous s'accordent : se tourner légèrement n'annule pas la prière, et c'est réprouvé sans raison.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « (و) لَا سُجُودَ فِي (فَرْقَعَةِ أَصَابِعَ وَالْتِفَاتٍ بِلَا حَاجَةٍ) وَتَقَدَّمَ كَرَاهَةُ ذَلِكَ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment ; il a traité les deux gestes parmi les actes réprouvés de la prière (fiches sal-01-06-69 et -70)."
+    ],
+    divergences: [
+      "Concordance — al-Bājī, par al-Mawwāq : « لَا خِلَافَ أَنَّ الِالْتِفَاتَ الْخَفِيفَ لَا يُبْطِلُ وَيُكْرَهُ لِغَيْرِ سَبَبٍ » ; al-Dardīr : « وَتَقَدَّمَ كَرَاهَةُ ذَلِكَ »."
+    ],
+    exemple: "Pendant le ẓuhr, Malik fait craquer ses doigts une fois, par habitude, et jette un coup d'œil sur le côté. Il ne se prosterne pas, mais il s'efforce de garder les mains et le regard calmes.",
+    erreurs_frequentes: [
+      "Se prosterner pour un craquement de doigts.",
+      "Croire qu'on peut se retourner sans cesse tant que les pieds restent vers la qibla.",
+      "Penser que tourner la tête par besoin est réprouvé."
+    ],
+    termes: [
+      { ar: "فَرْقَعَة", translit: "farqaʿa", def: "Faire craquer ses doigts." },
+      { ar: "الْتِفَات", translit: "iltifât", def: "Dans la prière : tourner le visage ou le corps d'un côté ou de l'autre." }
+    ],
+    quiz: [
+      { q: "Mise en situation : pendant le ẓuhr, Malik fait craquer ses doigts une fois. Que doit-il ?", choix: ["Recommencer la prière", "Rien : c'est seulement réprouvé", "Une prosternation avant le salut", "Une prosternation après le salut"], bonne: 1, explication: "« (و) لَا سُجُودَ فِي (فَرْقَعَةِ أَصَابِعَ …) وَتَقَدَّمَ كَرَاهَةُ ذَلِكَ »." },
+      { q: "Quelqu'un tourne la tête sans besoin, beaucoup, par oubli. Sa prière…", choix: ["est valable", "demande une prosternation après le salut", "est seulement réprouvée", "est nulle"], bonne: 3, explication: "« إنْ كَثُرَا أَبْطَلَا الصَّلَاةَ مُطْلَقًا »." },
+      { q: "Ces gestes, en quantité moyenne et par oubli :", choix: ["n'ont aucun effet", "annulent la prière", "demandent une prosternation", "sont recommandés"], bonne: 2, explication: "« وَإِنْ تَوَسَّطَا أَبْطَلَ عَمْدُهُمَا وَسَجَدَ لِسَهْوِهِمَا »." },
+      { q: "Se tourner un peu pour un besoin est…", choix: ["permis", "réprouvé", "annulatif", "obligatoire"], bonne: 0, explication: "Al-Dardīr : « وَجَازَ الْتِفَاتٌ لَهَا »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "285" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib et non commenté par al-Ḥaṭṭāb à cet endroit ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 285 (Shamela 21604, page 284) ; témoin : al-Mawwāq (21611/509)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-145 */
 ]);
