@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.61
+/* Données — Glossaire, partie 3 — v1.62
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -98,7 +98,9 @@
    v1.60 : 7 termes de l’unité 145 (sal-01-09-29 à -33b) ; « إِشَارَة », « تَشْمِيتُ الْعَاطِسِ », « مُفْتَرِض », « فَرْقَعَة » et « الْتِفَات »,
            déjà définis, restent dans les fiches seulement.
    v1.61 : 3 termes de l’unité 146 (sal-01-09-34 à -37c) ; « سِوَاك », « نُخَامَة », « ذِكْر », « فَتْح », « قَهْقَهَة », « تَمَادِي »,
-           « مُرَاعَاةُ الْخِلَافِ », « تَكْبِيرَةُ الْإِحْرَامِ », « فَائِتَة », « مَسَاجِينُ الْإِمَامِ » et « نَاقِض », déjà définis, restent dans les fiches seulement. */
+           « مُرَاعَاةُ الْخِلَافِ », « تَكْبِيرَةُ الْإِحْرَامِ », « فَائِتَة », « مَسَاجِينُ الْإِمَامِ » et « نَاقِض », déjà définis, restent dans les fiches seulement.
+   v1.62 : 11 termes de l’unité 147 (sal-01-09-38 à -42) ; « فَضِيلَة », « سُنَّةٌ مُؤَكَّدَة », « إِقَامَة », « قُنُوت », « قَيْء », « قَلْس »
+           et « إِكْرَاه », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -550,6 +552,17 @@ App.data.ajouterTermes([
   { ar: "ضَحِك", translit: "dahik", def: "Rire ; dans la prière, le rire avec un son, distinct du sourire." },
   { ar: "حَكّ", translit: "hakk", def: "Se gratter." },
   { ar: "تَفْهِيم", translit: "tafhîm", def: "Faire comprendre quelque chose à quelqu'un." },
-  { ar: "حَدَث", translit: "hadath", def: "Ce qui annule les ablutions (vent, urine…) ; ici, tout annulatif des ablutions." }
+  { ar: "حَدَث", translit: "hadath", def: "Ce qui annule les ablutions (vent, urine…) ; ici, tout annulatif des ablutions." },
+  { ar: "مُشْغِل", translit: "mouchghil", def: "Ce qui accapare le fidèle dans la prière (envie pressante, gargouillement, nausée) ; al-Dardīr : « أَيْ مَانِعٍ »." },
+  { ar: "حَقْن", translit: "haqn", def: "Fait d'être retenu par l'envie d'uriner (al-Dasūqī)." },
+  { ar: "غَثَيَان", translit: "ghathayân", def: "Nausée : « ثَوَرَانُ النَّفْسِ » (al-Dasūqī)." },
+  { ar: "ثُنَائِيَّة", translit: "thounâ'iyya", def: "Prière de deux rakʿas à l'origine, comme le ṣubḥ et la jumuʿa." },
+  { ar: "نَفْلٌ مَحْدُود", translit: "naflun mahdoûd", def: "Prière surérogatoire au nombre de rakʿas fixé, comme le witr, le fajr, les deux ʿīd, l'istisqāʾ et le kusūf." },
+  { ar: "رُكْنٌ فِعْلِيّ", translit: "rouknoun fiʿliyy", def: "Pilier gestuel : pilier de la prière fait avec le corps, comme la prosternation ou l'inclinaison." },
+  { ar: "رُكْنٌ قَوْلِيّ", translit: "rouknoun qawliyy", def: "Pilier dit : pilier de la prière fait de paroles, comme la Fātiḥa." },
+  { ar: "نَفْخ", translit: "nafkh", def: "Souffle expulsé par la bouche ; dans la prière, il est comme la parole (Mālik)." },
+  { ar: "صَوْتٌ سَاذَج", translit: "sawtoun sâdhaj", def: "Son simple, émis sans lettre articulée." },
+  { ar: "إِنْقَاذ", translit: "inqâdh", def: "Sauvetage : tirer quelqu'un d'un danger." },
+  { ar: "مَهْوَاة", translit: "mahwâ", def: "Fosse, trou où l'on peut tomber (« أَيْ حُفْرَةٍ », al-ʿAdawī)." }
 /* FIN-GLOSSAIRE */
 ]);
