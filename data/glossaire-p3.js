@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.58
+/* Données — Glossaire, partie 3 — v1.59
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -92,7 +92,9 @@
    v1.55 : 3 termes de l’unité 138 (sal-01-08-06e et -06g).
    v1.56 : 3 termes de l’unité 139 (sal-01-09-01c et -01d).
    v1.57 : 5 termes de l’unité 140 (sal-01-09-04c à -08).
-   v1.58 : 3 termes de l’unité 143 (sal-01-09-21, -22). */
+   v1.58 : 3 termes de l’unité 143 (sal-01-09-21, -22).
+   v1.59 : 8 termes de l’unité 144 (sal-01-09-23 à -28) ; « بَلْغَم », « عَبَث », « تَسْبِيح », « عَدْل », « فَذّ », « مُخْبِر »,
+           « خِلَافُ الْأَوْلَى » et « تَرْوِيحُ الرِّجْلَيْنِ », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -526,6 +528,14 @@ App.data.ajouterTermes([
   { ar: "مُسْتَوْفِز", translit: "moustawfiz", def: "Celui qui s'appuie sur les mains et les genoux pour se relever." },
   { ar: "فُرْجَة", translit: "fourja", def: "Vide dans un rang de prière." },
   { ar: "قَهْقَرَى", translit: "qahqarâ", def: "Marche à reculons, le visage tourné vers l'avant." },
-  { ar: "فَتْح", translit: "fath", def: "Dans la prière : souffler à l'imam la suite de sa récitation." }
+  { ar: "فَتْح", translit: "fath", def: "Dans la prière : souffler à l'imam la suite de sa récitation." },
+  { ar: "تَثَاؤُب", translit: "tathâ'oub", def: "Bâillement." },
+  { ar: "نَفْث", translit: "nafth", def: "Dans la prière : cracher un peu de salive sans bruit (al-Dardīr) ; d'autres l'entendent d'un souffle sans salive." },
+  { ar: "تَنَحْنُح", translit: "tanahnouh", def: "Se racler la gorge en émettant un son." },
+  { ar: "تَصْفِيق", translit: "tasfîq", def: "Frapper des mains l'une contre l'autre." },
+  { ar: "اسْتِخْلَاف", translit: "istikhlâf", def: "Remplacement de l'imam empêché par un fidèle qui achève la prière à sa place." },
+  { ar: "الْعِلْمُ الضَّرُورِيُّ", translit: "al-ʿilmou d-daroûrî", def: "Connaissance qui s'impose à l'esprit sans réflexion, comme celle que donne une information transmise par un très grand nombre." },
+  { ar: "اسْتِرْجَاع", translit: "istirjâʿ", def: "Dire « innâ li-Llâhi wa innâ ilayhi râjiʿoûn » (nous sommes à Allah et c'est à Lui que nous retournons) à l'annonce d'un malheur." },
+  { ar: "تَرَوُّح", translit: "tarawwouh", def: "Se faire de l'air, avec un éventail, sa manche ou autre, contre la chaleur." }
 /* FIN-GLOSSAIRE */
 ]);
