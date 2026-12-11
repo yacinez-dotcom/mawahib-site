@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.60
+/* Données — Glossaire, partie 3 — v1.61
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -96,7 +96,9 @@
    v1.59 : 8 termes de l’unité 144 (sal-01-09-23 à -28) ; « بَلْغَم », « عَبَث », « تَسْبِيح », « عَدْل », « فَذّ », « مُخْبِر »,
            « خِلَافُ الْأَوْلَى » et « تَرْوِيحُ الرِّجْلَيْنِ », déjà définis, restent dans les fiches seulement.
    v1.60 : 7 termes de l’unité 145 (sal-01-09-29 à -33b) ; « إِشَارَة », « تَشْمِيتُ الْعَاطِسِ », « مُفْتَرِض », « فَرْقَعَة » et « الْتِفَات »,
-           déjà définis, restent dans les fiches seulement. */
+           déjà définis, restent dans les fiches seulement.
+   v1.61 : 3 termes de l’unité 146 (sal-01-09-34 à -37c) ; « سِوَاك », « نُخَامَة », « ذِكْر », « فَتْح », « قَهْقَهَة », « تَمَادِي »,
+           « مُرَاعَاةُ الْخِلَافِ », « تَكْبِيرَةُ الْإِحْرَامِ », « فَائِتَة », « مَسَاجِينُ الْإِمَامِ » et « نَاقِض », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -545,6 +547,9 @@ App.data.ajouterTermes([
   { ar: "بُكَاء", translit: "boukâ'", def: "Pleurs. Al-Dardīr distingue la forme longue du mot, les pleurs avec un son, et la forme brève, les larmes sans son." },
   { ar: "تَخَشُّع", translit: "takhachchouʿ", def: "Recueillement, humilité devant Allah ; ici, le recueillement réel, non affiché." },
   { ar: "تَبَسُّم", translit: "tabassoum", def: "Sourire : le visage s'épanouit et montre la joie, sans aucun son." },
-  { ar: "ضَحِك", translit: "dahik", def: "Rire ; dans la prière, le rire avec un son, distinct du sourire." }
+  { ar: "ضَحِك", translit: "dahik", def: "Rire ; dans la prière, le rire avec un son, distinct du sourire." },
+  { ar: "حَكّ", translit: "hakk", def: "Se gratter." },
+  { ar: "تَفْهِيم", translit: "tafhîm", def: "Faire comprendre quelque chose à quelqu'un." },
+  { ar: "حَدَث", translit: "hadath", def: "Ce qui annule les ablutions (vent, urine…) ; ici, tout annulatif des ablutions." }
 /* FIN-GLOSSAIRE */
 ]);
