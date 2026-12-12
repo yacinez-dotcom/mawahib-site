@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 24 — v24.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 24 — v24.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-09 (« فَصْلٌ سُنَّ لِسَهْوٍ »), à partir de sal-01-09-43 (unité 148) — t. 2, p. 37 et suivantes.
@@ -6,6 +6,10 @@
            t. 1, p. 289–291) (2026-12-11) ; nouvelle partie : sal-01-p23.js est figé à ≈ 126 Ko (l'unité 148 l'aurait porté
            à ≈ 190 Ko) ; 44b et 44c d'après al-Dardīr (segments absents du « ص », n° 1135) ; matn de 45 d'après le plan et
            al-Dardīr (n° 1136) ; témoins : al-Kharashī et al-ʿAdawī (91/329–331), al-Mawwāq (21611/513–517) ; anomalies n° 1135 à 1141.
+   v24.1 : unité 149 — sal-01-09-48, -49, -49b, -50, -51, -52, -52b, -52c (Mawāhib, t. 2, p. 41–43 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 291–292) (2026-12-11), citations contrôlées sur Shamela (141 sur 141) ; 49b, 52b et 52c d'après al-Dardīr (segments absents du « ص », n° 1145) ; matn de 48
+           (« الْقَدْوَةِ », plan-p2 v1.9), 50 et 52 d'après al-Dardīr (n° 1142–1144, 1147) ; témoins : al-Kharashī et al-ʿAdawī
+           (91/331–333), al-Mawwāq (21611/518–521) ; anomalies n° 1142 à 1147.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 148 */
@@ -443,6 +447,426 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 291 (Shamela 21604, page 290) ; témoins : al-Kharashī et al-ʿAdawī (91/331) ; al-Mawwāq (21611/516–517)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-148 */
+  /* Unité 149 */
+  {
+    id: "sal-01-09-48",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 48,
+    titre: "L'oubli de celui qui suit l'imam",
+    titre_ar: "وَلَا سَهْوَ عَلَى مُؤْتَمٍّ حَالَةَ الْقَدْوَةِ",
+    objectif: "Savoir que le fidèle qui suit l'imam ne se prosterne pas pour ses propres oublis, et ce que l'imam ne porte pas pour lui.",
+    matn: "وَلَا سَهْوَ عَلَى مُؤْتَمٍّ حَالَةَ الْقَدْوَةِ",
+    regle_pratique: "Le fidèle qui oublie une sunna pendant qu'il suit l'imam ne fait pas de prosternation d'oubli : l'imam la porte pour lui ; mais l'imam ne porte pas un pilier oublié, ni ce qui arrive après que le fidèle s'est levé pour rattraper seul.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Pilier omis derrière l'imam (intention, takbīr d'entrée, inclinaison, prosternation) : non porté par l'imam (al-Dasūqī)."
+    },
+    explication: "« وَلَا سَهْوَ عَلَى مُؤْتَمٍّ حَالَةَ الْقَدْوَةِ » : pas de prosternation d'oubli pour le مُؤْتَمّ (mou'tamm), celui qui suit l'imam, pendant la قَدْوَة (qadwa), le fait de le suivre. Al-Dardīr lit le mot avec un a : « بِفَتْحِ الْقَافِ بِمَعْنَى الِاقْتِدَاءِ ».\n\n« Pas d'oubli » veut dire : pas de prosternation. Al-Kharashī : « فَالْمَنْفِيُّ فِي كَلَامِ الْمُؤَلِّفِ السُّجُودُ لَا السَّهْوُ ». La raison, selon al-Dardīr : « لِحَمْلِهِ الْإِمَامَ عَنْهُ وَلَوْ نَوَى عَدَمَ حَمْلِهِ ». Al-Kharashī cite le ḥadīth : « الْإِمَامُ ضَامِنٌ » ; il l'entend « لِلْقِرَاءَةِ وَالسُّجُودِ لَا بِالذِّمَّةِ ».\n\nTrois limites, selon al-Dardīr :\n1. Pas seulement l'oubli : al-Dasūqī : « بَلْ إذَا تَعَمَّدَ تَرْكَ السُّنَنِ كُلِّهَا فَإِنَّ الْإِمَامَ يَحْمِلُهَا عَنْهُ ».\n2. Après la fin de la qadwa, non : « فَإِنْ انْقَطَعَتْ الْقُدْوَةُ بِأَنْ قَامَ لِقَضَاءِ مَا عَلَيْهِ فَلَا يَحْمِلُهُ الْإِمَامُ عَنْهُ لِأَنَّهُ صَارَ مُنْفَرِدًا ».\n3. Jamais un pilier : « وَلَا يَحْمِلُهُ عَنْهُ رُكْنًا وَلَوْ تَرَكَهُ حَالَةَ الْقُدْوَةِ ». Al-Dasūqī précise : « كَالنِّيَّةِ وَتَكْبِيرَةِ الْإِحْرَامِ وَالرُّكُوعِ وَالسُّجُودِ فَخَرَجَتْ الْفَاتِحَةُ ».\n\nAl-Ḥaṭṭāb ajoute, d'après al-Māzarī : même si l'imam a l'intention de ne pas porter l'oubli du fidèle, « لَمْ يَضُرَّهُ ».",
+    aqwal: [
+      { auteur: "al-Māzarī (par al-Ḥaṭṭāb)", avis: "L'intention de l'imam de ne pas porter l'oubli du fidèle ne change rien.", statut: "non_precise" },
+      { auteur: "La Risāla (par al-Mawwāq)", avis: "L'imam porte tout oubli du fidèle, sauf une rakʿa, une prosternation, le takbīr d'entrée, le salut ou l'intention de la prière obligatoire.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « لِحَمْلِهِ الْإِمَامَ عَنْهُ وَلَوْ نَوَى عَدَمَ حَمْلِهِ وَلَا مَفْهُومَ لِسَهْوٍ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn ʿArafa — le fidèle salue en croyant que l'imam a salué, puis revient : s'il revient avant le salut de l'imam, « حَمَلَهُ عَنْهُ إمَامُهُ » ; après, il salue ; pour la prosternation, « وَأَحْبَبْت سُجُودَهُ بَعْدُ », mais Ibn al-Qāsim rapporte de Mālik qu'il se prosterne avant.",
+      "Al-Ḥaṭṭāb, d'après Ibn Rushd — la question dépend de savoir si le salut fait par oubli fait sortir de la prière : « صَحِيحٌ عَلَى الْقَوْلِ بِأَنَّ السَّلَامَ عَلَى طَرِيقِ السَّهْوِ يُخْرِجُ الْمُصَلِّيَ عَنْ صَلَاتِهِ »."
+    ],
+    divergences: [
+      "Point à comparer — la vocalisation : al-Dardīr et al-ʿAdawī lisent « الْقَدْوَةِ » (« بِفَتْحِ الْقَافِ فَقَطْ ») ; la phrase d'al-Dardīr qui suit porte « الْقُدْوَةُ » ; le plan est corrigé (n° 1142).",
+      "Complément — variante du matn : le « ص » de Mawāhib et celui d'al-Mawwāq portent « حَالَ الْقُدْوَةِ » (n° 1143)."
+    ],
+    exemple: "Derrière l'imam, au ʿaṣr, Hicham oublie de dire « samiʿa Llâhou li-man ḥamidah ». Il ne fait aucune prosternation d'oubli : l'imam la porte pour lui. S'il avait oublié une prosternation, il devrait la faire : l'imam ne porte pas un pilier.",
+    erreurs_frequentes: [
+      "Faire seul une prosternation d'oubli derrière l'imam pour une sunna oubliée.",
+      "Croire que l'imam porte un pilier oublié, comme une prosternation.",
+      "Croire que l'imam porte aussi les oublis commis pendant le rattrapage."
+    ],
+    termes: [
+      { ar: "مُؤْتَمّ", translit: "mou'tamm", def: "Celui qui suit un imam dans la prière (même sens que ma'moûm)." },
+      { ar: "قَدْوَة", translit: "qadwa", def: "Le fait de suivre l'imam dans la prière (« بِمَعْنَى الِاقْتِدَاءِ », al-Dardīr)." }
+    ],
+    quiz: [
+      { q: "Mise en situation : derrière l'imam, Hicham oublie le « samiʿa Llâhou li-man ḥamidah ». Que fait-il ?", choix: ["Il se prosterne avant le salut", "Il se prosterne après le salut", "Rien : l'imam le porte", "Il refait la prière"], bonne: 2, explication: "« لِحَمْلِهِ الْإِمَامَ عَنْهُ »." },
+      { q: "Il oublie une prosternation derrière l'imam. L'imam la porte-t-il ?", choix: ["Non : c'est un pilier", "Oui, toujours", "Oui, s'il prie le ṣubḥ", "Oui, si l'imam le veut"], bonne: 0, explication: "« وَلَا يَحْمِلُهُ عَنْهُ رُكْنًا »." },
+      { q: "Le retardataire oublie une sunna pendant qu'il rattrape seul. L'imam la porte-t-il ?", choix: ["Oui", "Oui, s'il a eu une rakʿa", "Oui, s'il prie le vendredi", "Non"], bonne: 3, explication: "« فَإِنْ انْقَطَعَتْ الْقُدْوَةُ … فَلَا يَحْمِلُهُ الْإِمَامُ عَنْهُ »." },
+      { q: "L'imam a l'intention de ne pas porter les oublis des fidèles. Selon al-Māzarī…", choix: ["les fidèles se prosternent", "cela ne change rien", "la prière est nulle", "l'imam doit se prosterner deux fois"], bonne: 1, explication: "« لَمْ يَضُرَّهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "41–42" },
+    alertes: [
+      "Hukm : le passage ne qualifie pas l'acte ; « mubah » retenu pour l'absence de prosternation, nature « autre ».",
+      "Matn : vocalisé « الْقَدْوَةِ » d'après al-Dardīr et al-ʿAdawī ; le plan portait « الْقُدْوَةِ » (corrigé, plan-p2 v1.9, n° 1142).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 291 (Shamela 21604, page 290) ; témoins : al-Kharashī et al-ʿAdawī (91/331–332) ; al-Mawwāq (21611/518)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-49",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 49,
+    titre: "Laisser les prosternations dues pour trois sunan",
+    titre_ar: "وَبِتَرْكِ قَبْلِيٍّ عَنْ ثَلَاثِ سُنَنٍ وَطَالَ",
+    objectif: "Savoir que la prosternation d'avant le salut due pour trois sunnas, omise trop longtemps, annule la prière.",
+    matn: "وَبِتَرْكِ قَبْلِيٍّ عَنْ ثَلَاثِ سُنَنٍ وَطَالَ",
+    regle_pratique: "Celui qui devait la prosternation d'avant le salut pour avoir omis trois sunnas, et l'oublie jusqu'à ce qu'un long moment passe, a une prière nulle ; s'il la laisse exprès, la prière est nulle même sans attendre.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Oubli puis long délai : prière nulle ; s'en souvenir vite : il la fait ; la prosternation d'après le salut ne l'annule jamais, il la fait quand il s'en souvient."
+    },
+    explication: "« وَبِتَرْكِ قَبْلِيٍّ عَنْ ثَلَاثِ سُنَنٍ وَطَالَ » : la prière est annulée quand on laisse le قَبْلِيّ (qabliyy), la prosternation d'avant le salut, dû pour trois sunnas, et qu'un long moment passe.\n\nExemples d'al-Dardīr : « كَثَلَاثِ تَكْبِيرَاتٍ وَكَتَرْكِ السُّورَةِ ». Al-Ḥaṭṭāb explique la سُورَة (soûra) : celui qui la laisse sans se tenir debout pour elle laisse trois sunnas, « فَإِنَّهُ تَرَكَ السُّورَةَ وَالْقِيَامَ لَهَا وَصِفَةَ الْقِرَاءَةِ مِنْ الْجَهْرِ وَالْإِسْرَارِ » ; s'il s'est tenu debout, « فَلَا شَيْءَ عَلَيْهِ ».\n\nLe طُول (toûl), le long délai : al-Dasūqī : « بِأَنْ لَمْ يَأْتِ بِهِ بَعْدَ السَّلَامِ بِقُرْبٍ ». Al-Kharashī : « وَالطُّولُ مُعْتَبَرٌ بِالْعُرْفِ عِنْدَ ابْنِ الْقَاسِمِ وَبِالْخُرُوجِ مِنْ الْمَسْجِدِ عِنْدَ أَشْهَبَ ». Un empêchement vaut un long délai ; al-Dasūqī, d'après Ibn Hārūn : « كَالْحَدَثِ وَكَذَا إذَا تَكَلَّمَ أَوْ لَابَسَ نَجَاسَةً أَوْ اسْتَدْبَرَ قِبْلَةً عَمْدًا ».\n\nLaissé exprès, al-Dardīr : « وَأَمَّا عَمْدًا فَتَبْطُلُ وَإِنْ لَمْ يُطِلْ ».\n\nLa prosternation d'après le salut, elle, n'annule jamais ; al-Dasūqī : « فَيَسْجُدُهُ مَتَى ذَكَرَهُ ».",
+    aqwal: [
+      { auteur: "al-Lakhmī, d'après la Mudawwana (par Ibn ʿArafa, dans al-Mawwāq)", avis: "Si un long moment passe, la prière est nulle ; Ibn Bashīr : c'est l'avis répandu.", statut: "mashhur" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "La prière n'est nulle que si la prosternation était due pour trois sunnas.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par Ibn Yūnus, dans al-Mawwāq)", avis: "Ses avis ont varié sur celui qui a laissé trois takbīrs ou trois tasmīʿ et s'en souvient longtemps après.", statut: "non_precise" },
+      { auteur: "Aṣbagh (par Ibn Yūnus, dans al-Mawwāq)", avis: "Il ne refait pas la prière ; Ibn Yūnus : « وَبِهِ أَقُولُ » ; mais celui qui a laissé la première assise refait la prière, sans divergence.", statut: "qawl" },
+      { auteur: "Shaykh Sālim (par al-Dasūqī ; al-ʿAdawī)", avis: "Pas de différence entre l'oubli et l'acte voulu : il faut, dans les deux cas, un long délai.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « كَثَلَاثِ تَكْبِيرَاتٍ وَكَتَرْكِ السُّورَةِ », « إنْ تَرَكَهُ سَهْوًا وَأَمَّا عَمْدًا فَتَبْطُلُ وَإِنْ لَمْ يُطِلْ ».",
+    tarjih_hattab: "Le retardataire qui oublie la première assise pendant son rattrapage puis oublie la prosternation jusqu'au long délai : al-Hawwārī ne lui demande pas de refaire la prière, à cause de la divergence ; al-Ḥaṭṭāb approuve : « وَهُوَ الظَّاهِرُ ».",
+    tanbihat: [
+      "Al-Kharashī — le cas de la sourate est discuté : « عَلَى خِلَافٍ بَيْنَ شُرَّاحِ الرِّسَالَةِ فِي هَذِهِ » ; al-ʿAdawī explique : pour certains, la station debout et la voix ne sont que des qualités de la sourate.",
+      "Al-Kharashī, d'après Ashhab — en plein air, on se prosterne tant qu'on ne s'est pas éloigné au-delà de l'endroit où l'on pourrait encore suivre l'imam."
+    ],
+    divergences: [
+      "Point à comparer — l'acte voulu : al-Dardīr l'annule même sans long délai ; Shaykh Sālim (par al-Dasūqī et al-ʿAdawī) : « لَا فَرْقَ فِي التَّرْكِ بَيْنَ الْعَمْدِ وَالسَّهْوِ ».",
+      "Concordance — al-Kharashī : « يَعْنِي أَنَّ الصَّلَاةَ تَبْطُلُ بِتَرْكِ سُجُودِ السَّهْوِ الَّذِي قَبْلَ السَّلَامِ إذَا كَانَ عَنْ نَقْصِ ثَلَاثِ سُنَنٍ وَطَالَ »."
+    ],
+    exemple: "Au maghrib, Rachid oublie la sourate dans la première rakʿa et passe directement à l'inclinaison, sans se tenir debout pour elle. Il doit la prosternation d'avant le salut, l'oublie, salue et rentre chez lui. Sa prière est nulle : il la refait.",
+    erreurs_frequentes: [
+      "Rentrer chez soi sans faire la prosternation d'avant le salut due pour trois sunnas.",
+      "Laisser exprès cette prosternation en pensant la faire plus tard.",
+      "Croire que la prosternation d'après le salut oubliée annule la prière."
+    ],
+    termes: [
+      { ar: "قَبْلِيّ", translit: "qabliyy", def: "« D'avant » : la prosternation d'oubli faite avant le salut." },
+      { ar: "سُورَة", translit: "soûra", def: "Sourate, chapitre du Coran ; dans la prière, toute récitation ajoutée à la Fātiḥa, ne serait-ce qu'un verset." },
+      { ar: "طُول", translit: "toûl", def: "Long délai, jugé selon l'usage (Ibn al-Qāsim), après lequel on ne peut plus réparer la prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Rachid, au maghrib, saute la sourate sans se tenir debout pour elle, oublie la prosternation d'avant le salut et rentre chez lui. Sa prière…", choix: ["est valable", "demande une prosternation chez lui", "est valable s'il se prosterne dans la prière suivante", "est nulle"], bonne: 3, explication: "« فَإِنَّهُ تَرَكَ السُّورَةَ وَالْقِيَامَ لَهَا وَصِفَةَ الْقِرَاءَةِ » ; « وَطَالَ »." },
+      { q: "Selon Ibn al-Qāsim, comment juge-t-on le long délai ?", choix: ["À la sortie de la mosquée", "À une heure", "Selon l'usage", "À la prière suivante"], bonne: 2, explication: "« وَالطُّولُ مُعْتَبَرٌ بِالْعُرْفِ عِنْدَ ابْنِ الْقَاسِمِ »." },
+      { q: "Il laisse exprès cette prosternation, puis s'en souvient aussitôt. Selon al-Dardīr, sa prière…", choix: ["est nulle", "est valable s'il la fait vite", "est réprouvée", "demande une autre prosternation"], bonne: 0, explication: "« وَأَمَّا عَمْدًا فَتَبْطُلُ وَإِنْ لَمْ يُطِلْ »." },
+      { q: "Il oublie la prosternation d'après le salut et s'en souvient le lendemain. Que fait-il ?", choix: ["Il refait la prière", "Il se prosterne quand il s'en souvient", "Rien", "Il refait la prière dans son temps"], bonne: 1, explication: "« فَيَسْجُدُهُ مَتَى ذَكَرَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "42" },
+    alertes: [
+      "Hukm : le passage ne donne pas le degré de la prosternation ; « wajib » retenu parce que la laisser annule la prière.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 291 (Shamela 21604, page 290) ; témoins : al-Kharashī et al-ʿAdawī (91/332) ; al-Mawwāq (21611/519)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-49b",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 49,
+    titre: "Laisser les prosternations dues pour moins de trois sunan",
+    titre_ar: "لَا أَقَلَّ فَلَا سُجُودَ",
+    objectif: "Savoir que la prosternation d'avant le salut due pour une ou deux sunnas, oubliée trop longtemps, n'annule pas la prière et ne se fait plus.",
+    matn: "لَا أَقَلَّ فَلَا سُجُودَ",
+    regle_pratique: "Si la prosternation d'avant le salut était due pour une ou deux sunnas seulement et qu'on l'oublie jusqu'à un long délai, la prière reste valable et on ne la fait plus.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Pas de nullité, et plus de prosternation après le long délai (Ibn al-Qāsim)."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots, et al-Ḥaṭṭāb ne les commente pas ici ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\n« لَا أَقَلَّ » : la prière n'est pas annulée par l'oubli d'une prosternation due pour moins de trois sunnas. Al-Dardīr : « لَا بِتَرْكِ قَبْلِيٍّ تَرَتَّبَ عَنْ أَقَلَّ مِنْ ثَلَاثِ سُنَنٍ كَتَكْبِيرَتَيْنِ ».\n\n« فَلَا سُجُودَ » : après le long délai, on ne la fait plus. Al-Dardīr : « وَإِذَا لَمْ تَبْطُلْ وَطَالَ … فَلَا سُجُودَ عَلَيْهِ ». La raison, selon al-Dasūqī : « لِأَنَّ السُّجُودَ الْقَبْلِيَّ سُنَّةٌ مُرْتَبِطَةٌ بِالصَّلَاةِ وَتَابِعَةٌ لَهَا وَمِنْ حُكْمِ التَّابِعِ أَنْ يُلْحَقَ بِالْمَتْبُوعِ بِالْقُرْبِ ».\n\nLe matn est mal tourné, selon al-Dasūqī : « لَا مُلَاءَمَةَ بَيْنَ عَدَمِ الْبُطْلَانِ وَتَرْكِ السُّجُودِ » ; il aurait mieux valu « et pas de prosternation ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Dasūqī ; al-Kharashī ; al-ʿAdawī)", avis: "Après le long délai, il ne se prosterne plus.", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb selon al-Dasūqī ; Ibn ʿAbd al-Ḥakam selon al-ʿAdawī", avis: "Il se prosterne, même après un long délai.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « وَإِذَا لَمْ تَبْطُلْ وَطَالَ … فَلَا سُجُودَ عَلَيْهِ » ; al-ʿAdawī : l'avis d'Ibn al-Qāsim « وَهُوَ الْمُعْتَمَدُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Mawwāq — Khalīl suit ici la Risāla, non la voie d'al-Lakhmī et d'al-Māzarī : « فِي الرِّسَالَةِ وَلَمْ يَبْنِ عَلَى طَرِيقَةِ اللَّخْمِيِّ وَالْمَازِرِيِّ ».",
+      "Al-ʿAdawī — la prosternation d'après le salut n'annule jamais la prière, même après un long délai : « وَسَجَدَهُ مَتَى ذَكَرَهُ »."
+    ],
+    divergences: [
+      "Point à comparer — l'auteur de l'avis contraire : al-Dasūqī : « وَمُقَابِلُهُ لِابْنِ حَبِيبٍ يَسْجُدُ وَإِنْ طَالَ » ; al-ʿAdawī : « وَمُقَابِلُهُ لِابْنِ عَبْدِ الْحَكَمِ يَسْجُدُ وَإِنْ طَالَ » (n° 1146).",
+      "Concordance — al-Kharashī : « فَلَا تَبْطُلُ فِي هَذِهِ الْحَالَةِ وَلَا سُجُودَ حِينَئِذٍ عِنْدَ ابْنِ الْقَاسِمِ »."
+    ],
+    exemple: "Au ẓuhr, Nora oublie deux takbīrs de transition. Elle doit la prosternation d'avant le salut, l'oublie et ne s'en souvient qu'une heure après. Sa prière est valable, et elle ne fait plus la prosternation.",
+    erreurs_frequentes: [
+      "Refaire la prière pour une prosternation oubliée due à une ou deux sunnas.",
+      "Faire cette prosternation longtemps après la prière.",
+      "Confondre ce cas avec celui des trois sunnas, qui annule la prière."
+    ],
+    termes: [
+      { ar: "قَبْلِيّ", translit: "qabliyy", def: "« D'avant » : la prosternation d'oubli faite avant le salut." },
+      { ar: "طُول", translit: "toûl", def: "Long délai, jugé selon l'usage (Ibn al-Qāsim), après lequel on ne peut plus réparer la prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Nora oublie deux takbīrs, puis la prosternation d'avant le salut, et s'en souvient une heure après. Que fait-elle ?", choix: ["Rien : sa prière est valable", "Elle refait la prière", "Elle se prosterne maintenant", "Elle refait la prière dans son temps"], bonne: 0, explication: "« وَإِذَا لَمْ تَبْطُلْ وَطَالَ … فَلَا سُجُودَ عَلَيْهِ »." },
+      { q: "Pourquoi ne se prosterne-t-elle plus, selon al-Dasūqī ?", choix: ["Parce que l'oubli est pardonné", "Parce que la prière est nulle", "Parce qu'elle priait seule", "Parce que cette prosternation suit la prière et ne s'y rattache qu'à bref délai"], bonne: 3, explication: "« وَمِنْ حُكْمِ التَّابِعِ أَنْ يُلْحَقَ بِالْمَتْبُوعِ بِالْقُرْبِ »." },
+      { q: "Selon quel avis se prosterne-t-on même après un long délai ?", choix: ["Ibn al-Qāsim", "Ibn Ḥabīb, selon al-Dasūqī", "al-Dardīr", "Mālik dans la Risāla"], bonne: 1, explication: "« وَمُقَابِلُهُ لِابْنِ حَبِيبٍ يَسْجُدُ وَإِنْ طَالَ »." },
+      { q: "Quel avis al-ʿAdawī donne-t-il pour retenu ?", choix: ["Celui d'Ibn ʿAbd al-Ḥakam", "Celui d'Ashhab", "Celui d'Ibn al-Qāsim", "Aucun"], bonne: 2, explication: "« عِنْدَ ابْنِ الْقَاسِمِ » ; « وَهُوَ الْمُعْتَمَدُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "291–292" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib et non commenté par al-Ḥaṭṭāb à cet endroit ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr (n° 1145).",
+      "Hukm : « sunna » retenu pour la prosternation d'après « لِأَنَّ السُّجُودَ الْقَبْلِيَّ سُنَّةٌ » (al-Dasūqī).",
+      "L'auteur de l'avis contraire diffère entre al-Dasūqī et al-ʿAdawī (n° 1146).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 291–292 (Shamela 21604, pages 290–291) ; témoins : al-Kharashī et al-ʿAdawī (91/332) ; al-Mawwāq (21611/519–520)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-50",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 50,
+    titre: "S'en souvenir dans une autre prière, la première étant nulle",
+    titre_ar: "وَإِنْ ذَكَرَهُ فِي صَلَاةٍ وَبَطَلَتْ فَكَذَاكِرِهَا",
+    objectif: "Savoir quoi faire quand on se souvient, dans une autre prière, d'une prosternation qui annule la première, et quand la première n'est pas encore annulée.",
+    matn: "وَإِنْ ذَكَرَهُ فِي صَلَاةٍ وَبَطَلَتْ فَكَذَاكِرِهَا",
+    regle_pratique: "Celui qui se souvient, pendant une autre prière, de la prosternation d'avant le salut due pour trois sunnas, alors qu'un long délai a passé entre les deux prières, est comme celui qui se souvient d'une prière manquée ; s'il n'y a pas eu de long délai, il est comme celui qui se souvient d'une partie oubliée de la première.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Première prière nulle : on suit la règle de la prière oubliée retrouvée pendant une autre (le fidèle seul interrompt s'il ne s'est pas incliné ; le fidèle derrière l'imam continue puis refait) (al-Dasūqī)."
+    },
+    explication: "« وَإِنْ ذَكَرَهُ فِي صَلَاةٍ » : le pronom vise la prosternation d'avant le salut due pour trois sunnas. Al-Ḥaṭṭāb : « الضَّمِيرُ فِي ذَكَرَهُ عَائِدٌ عَلَى السُّجُودِ الْقَبْلِيِّ الَّذِي تَرَتَّبَ عَنْ ثَلَاثِ سُنَنٍ » ; et « فِي صَلَاةٍ أَيْ غَيْرِ الصَّلَاةِ الَّتِي تَرَتَّبَ فِيهَا ».\n\nDeux cas :\n1. La première prière est nulle, parce qu'un long délai a passé ; al-Dardīr : « لِلطُّولِ الَّذِي حَصَلَ بَيْنَ الْخُرُوجِ مِنْهَا وَالشُّرُوعِ فِي الثَّانِيَةِ ». Il est « فَكَذَاكِرِ صَلَاةٍ فِي أُخْرَى ». Al-Dasūqī rappelle la règle : « فَيَقْطَعُ الْفَذُّ إنْ لَمْ يَرْكَعْ وَيَشْفَعُ إنْ رَكَعَ وَكَذَلِكَ الْإِمَامُ وَمَأْمُومُهُ وَأَمَّا الْمُؤْتَمُّ فَلَا يَقْطَعُ بَلْ يَتَمَادَى ».\n2. Pas de long délai : il est comme celui qui se souvient, dans une prière, d'une partie oubliée d'une autre ; al-Dardīr : « كَرُكُوعٍ أَوْ سُجُودٍ فِي أُخْرَى » (fiches suivantes).\n\nLa prosternation qui n'annule pas la prière (pour une ou deux sunnas, ou celle d'après le salut) n'interrompt rien. Al-Ḥaṭṭāb, d'après la Mudawwana : « لَمْ تَفْسُدْ وَاحِدَةٌ مِنْهُمَا فَإِذَا أَتَمَّهَا سَجَدَهُمَا ».",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par Ibn Nājī, dans al-Ḥaṭṭāb ; al-Kharashī)", avis: "La prosternation d'avant le salut qui n'annule pas la prière, retrouvée dans une autre prière, n'interrompt ni l'une ni l'autre.", statut: "mashhur" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Ce qui annule la prière s'il est laissé, retrouvé dans une autre prière commencée après un long délai, est comme la prière elle-même retrouvée ; avant le long délai, comme une partie de prière retrouvée.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « أَيْ فَكَذَاكِرِ صَلَاةٍ فِي أُخْرَى » ; « فَكَ ذَاكِرِ بَعْضٍ مِنْ صَلَاةٍ كَرُكُوعٍ أَوْ سُجُودٍ فِي أُخْرَى ».",
+    tarjih_hattab: "Al-Ḥaṭṭāb relève que l'apparent du matn étendrait la règle à la prosternation due pour une ou deux sunnas, « وَلَيْسَ الْحُكْمُ كَذَلِكَ عَلَى الْمَشْهُورِ ».",
+    tanbihat: [
+      "Al-Kharashī — la prosternation qui n'annule pas : « بَلْ يَتَمَادَى ثُمَّ يَأْتِي بِالْبَعْدِيِّ وَيَسْقُطُ الْقَبْلِيُّ ».",
+      "Al-Dasūqī, d'après al-Bunānī — le matn aurait dû dire « وَبَطَلَتْ هِيَ », pour qu'on sache que c'est la première prière qui est nulle."
+    ],
+    divergences: [
+      "Concordance — al-Kharashī : « وَقَدْ حُكِمَ بِبُطْلَانِ الْأُولَى بِأَنْ طَالَ مَا بَيْنَ الْخُرُوجِ مِنْهَا وَالذِّكْرِ فَكَذَاكِرِ صَلَاةٍ فِي أُخْرَى ».",
+      "Complément — variante du matn : le « ص » de Mawāhib et al-Kharashī portent « فَكَذَا كُرْهًا », al-Mawwāq « وَإِنْ كَرِهَ … فَكَذَا كَرِهَا » ; la fiche suit al-Dardīr et le plan, que confirme l'explication même d'al-Kharashī (n° 1144)."
+    ],
+    exemple: "Karim a oublié la sourate dans une rakʿa du ẓuhr sans se tenir debout pour elle, et n'a pas fait la prosternation d'avant le salut. Une heure après, en priant le ʿaṣr seul, il s'en souvient avant de s'incliner. Son ẓuhr est nul : il interrompt le ʿaṣr, prie le ẓuhr, puis le ʿaṣr.",
+    erreurs_frequentes: [
+      "Continuer la seconde prière comme si de rien n'était quand la première est nulle.",
+      "Interrompre une prière pour une prosternation qui n'annule pas la première.",
+      "Interrompre la prière derrière l'imam : le fidèle qui suit l'imam continue."
+    ],
+    termes: [
+      { ar: "قَبْلِيّ", translit: "qabliyy", def: "« D'avant » : la prosternation d'oubli faite avant le salut." },
+      { ar: "فَذّ", translit: "fadhdh", def: "Celui qui prie seul, sans groupe." },
+      { ar: "بَعْض", translit: "baʿd", def: "Partie oubliée d'une prière (inclinaison, prosternation, rakʿa), dont on se souvient dans une autre prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : une heure après son ẓuhr, Karim, priant seul le ʿaṣr, se souvient avant de s'incliner qu'il a laissé la prosternation due pour trois sunnas. Que fait-il ?", choix: ["Il continue le ʿaṣr", "Il interrompt, prie le ẓuhr puis le ʿaṣr", "Il se prosterne dans le ʿaṣr", "Il ne fait rien"], bonne: 1, explication: "« فَيَقْطَعُ الْفَذُّ إنْ لَمْ يَرْكَعْ »." },
+      { q: "Même cas, mais Karim prie derrière un imam. Que fait-il ?", choix: ["Il continue avec l'imam", "Il interrompt", "Il quitte le rang", "Il se prosterne seul"], bonne: 0, explication: "« وَأَمَّا الْمُؤْتَمُّ فَلَا يَقْطَعُ بَلْ يَتَمَادَى »." },
+      { q: "Il se souvient dans une autre prière d'une prosternation due pour deux sunnas. Selon l'avis répandu…", choix: ["il interrompt", "la première est nulle", "aucune des deux prières n'est touchée", "il refait les deux"], bonne: 2, explication: "« وَلَيْسَ الْحُكْمُ كَذَلِكَ عَلَى الْمَشْهُورِ »." },
+      { q: "Il se souvient d'une prosternation d'après le salut pendant une autre prière. Quand la fait-il ?", choix: ["Aussitôt", "Jamais", "Le lendemain", "Après avoir fini la seconde prière"], bonne: 3, explication: "« فَإِذَا أَتَمَّهَا سَجَدَهُمَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "42–43" },
+    alertes: [
+      "Matn : le « ص » de Mawāhib et al-Kharashī portent « فَكَذَا كُرْهًا » ; lu « فَكَذَاكِرِهَا » d'après al-Dardīr (n° 1144).",
+      "Hukm : le passage ne donne pas de degré ; « wajib » retenu pour la conduite à tenir quand la première prière est nulle.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 292 (Shamela 21604, page 291) ; témoins : al-Kharashī et al-ʿAdawī (91/332) ; al-Mawwāq (21611/520)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-51",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 51,
+    titre: "Se souvenir, dans une autre prière, d'un acte manqué dans une obligatoire",
+    titre_ar: "وَإِلَّا فَكَبَعْضٍ فَمِنْ فَرْضٍ إنْ أَطَالَ الْقِرَاءَةَ أَوْ رَكَعَ بَطَلَتْ",
+    objectif: "Savoir quand la prière obligatoire où l'on a oublié une prosternation ou un pilier devient nulle, une fois qu'on a commencé une autre prière.",
+    matn: "وَإِلَّا فَكَبَعْضٍ فَمِنْ فَرْضٍ إنْ أَطَالَ الْقِرَاءَةَ أَوْ رَكَعَ بَطَلَتْ",
+    regle_pratique: "Si l'oubli vient d'une prière obligatoire et qu'on s'en souvient dans une autre prière, la première devient nulle dès qu'on a trop avancé dans la seconde : récitation prolongée ou inclinaison commencée.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Avant ce point, on revient réparer la première prière (fiche 52b)."
+    },
+    explication: "« فَمِنْ فَرْضٍ » : l'oubli vient d'une prière obligatoire. Al-Dardīr : « وَذَكَرَهُ فِي فَرْضٍ أَوْ نَفْلٍ ». La première est nulle si l'on a :\n1. prolongé la récitation de la seconde : al-Dardīr : « مِنْ غَيْرِ رُكُوعٍ بِأَنْ فَرَغَ مِنْ الْفَاتِحَةِ » ;\n2. ou commencé à s'incliner : « بِالِانْحِنَاءِ فِي غَيْرِ قِرَاءَةِ كَمَأْمُومٍ أَوْ أُمِّيٍّ ».\n\nLa raison : « لِفَوَاتِ التَّلَافِي بِالْإِتْيَانِ بِمَا فَاتَ مِنْهَا ». Le تَلَافِي (talâfî), c'est la réparation.\n\nComment parler de « long » alors qu'on suppose qu'il n'y a pas eu de long délai ? Al-Dardīr : « وَالطُّولُ هُنَا دَاخِلَ الصَّلَاةِ فَلَا يُنَافِي كَوْنَ الْمَوْضُوعِ أَنْ لَا طُولَ ». Al-Ḥaṭṭāb donne la même réponse d'après at-Tawḍīḥ : « الطُّولُ الْمُنْتَفِي أَوَّلًا الطُّولُ فِي غَيْرِ الصَّلَاةِ ».",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "Celui qui se souvient d'une partie oubliée a quatre cas ; une obligatoire dans une obligatoire : si c'est long, la première est nulle ; sinon, il répare la première.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, dans la Mudawwana (par al-Mawwāq)", avis: "S'il prolonge la récitation dans la seconde prière ou s'incline, même sans se relever, la première est nulle.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « بَطَلَتْ الصَّلَاةُ الْمَتْرُوكُ مِنْهَا لِفَوَاتِ التَّلَافِي » ; pour ce qu'est une récitation « prolongée », voir divergences.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī — tout cela suppose qu'il a salué la première, ou cru l'avoir fait ; sinon, la première n'est pas nulle : il y revient et compte ce qu'il a fait.",
+      "Al-Mawwāq, d'après Ibn ʿArafa et la Mudawwana — avant ce point, il revient à la première prière, « كَانَ وَحْدَهُ أَوْ إمَامًا » ; Ibn ʿArafa ajoute : « أَوْ مَأْمُومًا »."
+    ],
+    divergences: [
+      "Divergence — ce qu'est une récitation « prolongée » : al-Dardīr et al-Kharashī : finir la Fātiḥa (« بَعْدَ الْفَرَاغِ مِنْ الْفَاتِحَةِ وَهُوَ الْمُرَادُ بِالطُّولِ ») ; al-Dasūqī rappelle deux avis et retient qu'il faut dépasser la Fātiḥa : « وَقِيلَ لَا بُدَّ مِنْ الزِّيَادَةِ عَلَى الْفَاتِحَةِ وَتَقَدَّمَ أَنَّ هَذَا هُوَ الْمُعْتَمَدُ »."
+    ],
+    exemple: "Sami a oublié une prosternation dans la dernière rakʿa du ẓuhr et a salué. Peu après, il commence le ʿaṣr et, pendant la sourate qui suit la Fātiḥa, s'en souvient. Son ẓuhr est nul : il est trop avancé pour revenir le réparer.",
+    erreurs_frequentes: [
+      "Revenir réparer la première prière alors qu'on s'est déjà incliné dans la seconde.",
+      "Croire que la première prière reste valable tant qu'on n'a pas fini la seconde.",
+      "Oublier que le fidèle qui s'incline sans réciter, derrière l'imam, a déjà trop avancé."
+    ],
+    termes: [
+      { ar: "تَلَافِي", translit: "talâfî", def: "Réparation d'un oubli, en accomplissant ce qui manque tant qu'il est encore temps." },
+      { ar: "بَعْض", translit: "baʿd", def: "Partie oubliée d'une prière (inclinaison, prosternation, rakʿa), dont on se souvient dans une autre prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Sami se souvient, pendant la sourate du ʿaṣr, d'une prosternation oubliée au ẓuhr. Son ẓuhr…", choix: ["reste valable", "se répare par une prosternation", "est nul", "se répare s'il revient vite"], bonne: 2, explication: "« إنْ أَطَالَ الْقِرَاءَةَ أَوْ رَكَعَ بَطَلَتْ »." },
+      { q: "Pourquoi la première prière devient-elle nulle ?", choix: ["Parce qu'il a parlé", "Parce que le temps est passé", "Parce qu'il prie seul", "Parce qu'il ne peut plus la réparer"], bonne: 3, explication: "« لِفَوَاتِ التَّلَافِي »." },
+      { q: "Derrière l'imam, il s'incline dans la seconde prière sans avoir récité. La première…", choix: ["est déjà nulle", "reste réparable", "est valable", "est nulle seulement s'il s'est relevé"], bonne: 0, explication: "« بِالِانْحِنَاءِ فِي غَيْرِ قِرَاءَةِ كَمَأْمُومٍ »." },
+      { q: "Selon l'avis qu'al-Dasūqī dit retenu, quand la récitation est-elle « prolongée » ?", choix: ["Dès le début de la Fātiḥa", "Quand on dépasse la Fātiḥa", "À la fin de la rakʿa", "Après deux rakʿas"], bonne: 1, explication: "« لَا بُدَّ مِنْ الزِّيَادَةِ عَلَى الْفَاتِحَةِ » ; « هُوَ الْمُعْتَمَدُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "43" },
+    alertes: [
+      "Hukm : le passage ne donne pas de degré ; « wajib » retenu pour la réparation tant qu'elle est possible.",
+      "La mesure de la récitation « prolongée » diffère entre al-Dardīr et al-Dasūqī : la règle pratique ne la chiffre pas (voir divergences).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 292 (Shamela 21604, page 291) ; témoins : al-Kharashī et al-ʿAdawī (91/332–333) ; al-Mawwāq (21611/520)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-52",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 52,
+    titre: "Finir ou interrompre la seconde prière",
+    titre_ar: "وَأَتَمَّ النَّفَلَ وَقَطَعَ غَيْرَهُ",
+    objectif: "Savoir si l'on achève ou si l'on interrompt la seconde prière quand la première est devenue nulle.",
+    matn: "وَأَتَمَّ النَّفَلَ وَقَطَعَ غَيْرَهُ",
+    regle_pratique: "Quand la première prière est devenue nulle, on achève la seconde si elle est surérogatoire (sauf si le temps presse), et on l'interrompt si elle est obligatoire, sauf derrière un imam, où l'on continue avant de refaire les deux.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Interrompre la seconde prière obligatoire est dû à l'ordre des prières (« لِوُجُوبِ التَّرْتِيبِ », al-Dardīr)."
+    },
+    explication: "« وَأَتَمَّ النَّفَلَ » : si la seconde prière est un نَفْل (nafl), une surérogatoire, on l'achève. Al-Ḥaṭṭāb : « يُرِيدُ إلَّا أَنْ يَضِيقَ الْوَقْتُ فَيُقْطَعُ ». Al-Dardīr détaille : « إنْ اتَّسَعَ الْوَقْتُ لِإِدْرَاكِ الْأُولَى عَقَدَ مِنْهُ رَكْعَةً أَمْ لَا أَوْ ضَاقَ وَأَتَمَّ رَكْعَةً بِسَجْدَتَيْهَا وَإِلَّا قَطَعَ وَأَحْرَمَ بِالْأُولَى ».\n\n« وَقَطَعَ غَيْرَهُ » : si elle est obligatoire, on l'interrompt. Al-Dardīr : « بِسَلَامٍ أَوْ غَيْرِهِ لِوُجُوبِ التَّرْتِيبِ إنْ كَانَ فَذًّا أَوْ إمَامًا وَتَبِعَهُ مَأْمُومُهُ لَا مَأْمُومٌ ». Al-Ḥaṭṭāb : « يُرِيدُ إلَّا أَنْ يَكُونَ خَلْفَ إمَامٍ فَيَتَمَادَى وَيُعِيدُهُمَا ».\n\nPourquoi achever la surérogatoire ? Al-Dardīr la distingue de l'obligatoire : l'obligatoire se rattrape, la surérogatoire « لِأَنَّهُ لَا يُقْضَى ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, dans la Mudawwana (par al-Mawwāq)", avis: "Si la seconde prière est surérogatoire, il l'achève, qu'il se soit incliné ou non.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Si le temps presse, il l'interrompt, comme celui qui se souvient d'une obligatoire dans une surérogatoire ; si la seconde est obligatoire et qu'il prie seul, il interrompt ; derrière l'imam, il continue puis refait les deux.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « حَيْثُ بَطَلَتْ الْأُولَى أَتَمَّ النَّفَلَ » ; « وَقَطَعَ غَيْرَهُ أَيْ غَيْرَ النَّفْلِ وَهُوَ الْفَرْضُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī — la surérogatoire comprend ici la sunna et l'acte recommandé : « أَيْ الْمُقَابِلَ لِلْفَرْضِ فَيَشْمَلُ السُّنَّةَ وَالْمَنْدُوبَ ».",
+      "Al-ʿAdawī — on ne sait pas si la surérogatoire vouée par un vœu suit l'obligatoire ou la surérogatoire : « وَانْظُرْ هَلْ النَّفَلُ الْمَنْذُورُ كَالْفَرْضِ أَوْ كَالنَّفْلِ »."
+    ],
+    divergences: [
+      "Point à comparer — le temps qui presse : al-Dardīr : on achève la surérogatoire si l'on a fait une rakʿa complète, sinon on l'interrompt ; al-Kharashī : « فَإِنْ ضَاقَ الْوَقْتُ قَطَعَ إنْ لَمْ يَرْكَعْ » ; Ibn Yūnus (par al-Mawwāq) : « قَطَعَ، وَإِنْ لَمْ يَرْكَعْ »."
+    ],
+    exemple: "Après un ẓuhr devenu nul, Yasmine s'en rend compte pendant deux rakʿas surérogatoires, alors que le temps est large. Elle les achève, puis refait le ẓuhr. Si elle avait été en train de prier le ʿaṣr seule, elle l'aurait interrompu pour prier le ẓuhr d'abord.",
+    erreurs_frequentes: [
+      "Interrompre la prière surérogatoire quand le temps est large.",
+      "Continuer seul une prière obligatoire alors que la précédente est nulle.",
+      "Interrompre une prière faite derrière l'imam : on continue puis on refait les deux."
+    ],
+    termes: [
+      { ar: "نَفْل", translit: "nafl", def: "Prière ou œuvre surérogatoire (pluriel نَوَافِل) ; chez al-Dardīr, ici, tout ce qui n'est pas obligatoire." },
+      { ar: "فَذّ", translit: "fadhdh", def: "Celui qui prie seul, sans groupe." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Yasmine apprend, pendant deux rakʿas surérogatoires, que son ẓuhr est nul ; le temps est large. Que fait-elle ?", choix: ["Elle interrompt aussitôt", "Elle ne refait rien", "Elle se prosterne seulement", "Elle achève, puis refait le ẓuhr"], bonne: 3, explication: "« وَأَتَمَّ النَّفَلَ » ; « إنْ اتَّسَعَ الْوَقْتُ »." },
+      { q: "Elle priait le ʿaṣr seule. Que fait-elle ?", choix: ["Elle achève le ʿaṣr", "Elle interrompt le ʿaṣr", "Elle se prosterne", "Elle continue puis refait"], bonne: 1, explication: "« وَقَطَعَ غَيْرَهُ » ; « لِوُجُوبِ التَّرْتِيبِ »." },
+      { q: "Elle priait le ʿaṣr derrière un imam. Selon al-Ḥaṭṭāb…", choix: ["elle continue, puis refait les deux", "elle interrompt", "elle quitte l'imam", "elle ne refait rien"], bonne: 0, explication: "« إلَّا أَنْ يَكُونَ خَلْفَ إمَامٍ فَيَتَمَادَى وَيُعِيدُهُمَا »." },
+      { q: "Pourquoi achève-t-on la surérogatoire ?", choix: ["Parce qu'elle est obligatoire", "Parce qu'elle est plus longue", "Parce qu'elle ne se rattrape pas", "Parce qu'elle annule la première"], bonne: 2, explication: "« لِأَنَّهُ لَا يُقْضَى »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "43" },
+    alertes: [
+      "Hukm : le passage ne donne pas de degré ; « wajib » retenu d'après « لِوُجُوبِ التَّرْتِيبِ » (al-Dardīr).",
+      "Matn : le « ص » de Mawāhib porte « وَقَطَعَ غَيْرُهُ » (nominatif) ; la fiche suit le plan et al-Dardīr (« غَيْرَهُ ») (n° 1147).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 292 (Shamela 21604, page 291) ; témoins : al-Kharashī et al-ʿAdawī (91/333) ; al-Mawwāq (21611/520)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-52b",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 52,
+    titre: "Interrompre après une rakʿa, ou avant",
+    titre_ar: "وَنُدِبَ الْإِشْفَاعُ إنْ عَقَدَ رَكْعَةً وَإِلَّا رَجَعَ بِلَا سَلَامٍ",
+    objectif: "Savoir comment interrompre la seconde prière obligatoire, et comment revenir à la première quand elle n'est pas encore nulle.",
+    matn: "وَنُدِبَ الْإِشْفَاعُ إنْ عَقَدَ رَكْعَةً وَإِلَّا رَجَعَ بِلَا سَلَامٍ",
+    regle_pratique: "S'il doit interrompre la seconde prière obligatoire après une rakʿa complète, il est recommandé d'en faire deux avant de quitter (sauf au maghrib) ; et s'il n'a ni prolongé la récitation ni commencé à s'incliner, il revient réparer la première sans saluer la seconde.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "S'il salue la seconde avant de revenir, la première est nulle (al-Dardīr)."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots, et al-Ḥaṭṭāb ne les commente pas ici ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\n1. « وَنُدِبَ الْإِشْفَاعُ » : l'إِشْفَاع (ichfâʿ), ajouter une rakʿa pour finir sur deux, est recommandé avant d'interrompre. Al-Dardīr : « وَلَوْ بِصُبْحٍ وَجُمُعَةٍ إلَّا الْمَغْرِبَ », à condition d'avoir achevé une rakʿa « بِسَجْدَتَيْهَا » et que le temps soit large. Al-Kharashī : « وَهَذَا فِي حَقِّ الْإِمَامِ وَالْفَذِّ لَا الْمَأْمُومِ ».\n\n2. « وَإِلَّا رَجَعَ بِلَا سَلَامٍ » : s'il n'a pas trop avancé dans la seconde prière, il revient réparer la première, sans saluer. Al-Dardīr : « فَإِنْ سَلَّمَ بَطَلَتْ الْأُولَى ». Il revient même derrière un imam ; al-Dasūqī : « أَيْ وَلَوْ كَانَ مَأْمُومًا ». La raison : « لِئَلَّا يُدْخِلَ عَلَى نَفْسِهِ بِالسَّلَامِ زِيَادَةً فِي الْأُولَى ».\n\nAprès avoir réparé la première, il se prosterne pour l'oubli (voir divergences sur le moment).",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, dans la Mudawwana (par Ibn Yūnus, dans al-Mawwāq)", avis: "Celui qui prie seul et a fait une rakʿa de l'obligatoire, puis se souvient des prosternations d'avant le salut, en fait deux : « فَلِيَشْفَعهُمَا أَحَبُّ إلَيَّ », puis prie la première.", statut: "non_precise" },
+      { auteur: "Ḥulūlū (par al-Kharashī)", avis: "On ne fait deux rakʿas que si le temps est large.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « وَنُدِبَ الْإِشْفَاعُ وَلَوْ بِصُبْحٍ وَجُمُعَةٍ إلَّا الْمَغْرِبَ » ; « رَجَعَ لِإِصْلَاحِ الْأُولَى بِلَا سَلَامٍ مِنْ الثَّانِيَةِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī — on n'exclut ni le ṣubḥ ni la jumuʿa si l'on finit les deux rakʿas comme surérogatoires, « وَهُوَ الْمَذْهَبُ ».",
+      "Al-Dasūqī — le fidèle derrière l'imam revient ici, contrairement au cas où la première est déjà nulle, « لِانْسِحَابِ حُكْمِ الصَّلَاةِ الْأُولَى عَلَيْهِ »."
+    ],
+    divergences: [
+      "Divergence — saluer la seconde quand l'oubli est la prosternation d'avant le salut : al-Dardīr : la première est nulle, car la seconde prière multiplie les actes contraires (« فَيَكْثُرُ الْمُنَافِي ») ; al-Kharashī : « حَيْثُ كَانَ الْمَتْرُوكُ غَيْرَ السُّجُودِ الْقَبْلِيِّ وَإِلَّا فَلَا بُطْلَانَ ».",
+      "Point à comparer — le moment de la prosternation après réparation : al-Dasūqī et al-Kharashī : « سَجَدَ بَعْدَ السَّلَامِ » ; al-Bunānī, par al-Dasūqī, pour la prosternation d'avant oubliée : « فَإِنَّهُ يَسْجُدُ قَبْلَ السَّلَامِ لَا بَعْدَهُ »."
+    ],
+    exemple: "Mounir a oublié la prosternation d'avant le salut due pour trois sunnas au ẓuhr. Juste après, il commence le ʿaṣr seul et s'en souvient pendant la Fātiḥa. Il revient au ẓuhr sans saluer le ʿaṣr, fait ce qui manque, salue, puis prie le ʿaṣr.",
+    erreurs_frequentes: [
+      "Saluer la seconde prière avant de revenir réparer la première.",
+      "Ajouter une rakʿa au maghrib pour finir sur deux.",
+      "Faire deux rakʿas quand le temps de la prière est presque fini."
+    ],
+    termes: [
+      { ar: "إِشْفَاع", translit: "ichfâʿ", def: "Ajouter une rakʿa à une rakʿa déjà faite pour finir sur deux, avant de quitter la prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Mounir se souvient, pendant la Fātiḥa du ʿaṣr, de la prosternation laissée au ẓuhr juste avant. Que fait-il ?", choix: ["Il salue le ʿaṣr puis revient", "Il achève le ʿaṣr", "Il refait les deux", "Il revient au ẓuhr sans saluer le ʿaṣr"], bonne: 3, explication: "« رَجَعَ لِإِصْلَاحِ الْأُولَى بِلَا سَلَامٍ مِنْ الثَّانِيَةِ »." },
+      { q: "Il salue le ʿaṣr avant de revenir. Selon al-Dardīr…", choix: ["la première est nulle", "rien ne change", "il se prosterne deux fois", "seule la seconde est nulle"], bonne: 0, explication: "« فَإِنْ سَلَّمَ بَطَلَتْ الْأُولَى »." },
+      { q: "Il doit interrompre le maghrib après une rakʿa complète. Fait-il une deuxième rakʿa ?", choix: ["Oui, c'est recommandé", "Oui, c'est obligatoire", "Non : le maghrib est exclu", "Non, sauf derrière l'imam"], bonne: 2, explication: "« وَلَوْ بِصُبْحٍ وَجُمُعَةٍ إلَّا الْمَغْرِبَ »." },
+      { q: "Le fidèle derrière l'imam, dont la première prière n'est pas encore nulle…", choix: ["continue avec l'imam", "revient lui aussi réparer la première", "fait deux rakʿas", "refait seulement la seconde"], bonne: 1, explication: "« أَيْ وَلَوْ كَانَ مَأْمُومًا »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "292" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib et non commenté par al-Ḥaṭṭāb à cet endroit ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr (n° 1145).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 292 (Shamela 21604, page 291) ; témoins : al-Kharashī et al-ʿAdawī (91/333) ; al-Mawwāq (21611/520)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-52c",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 52,
+    titre: "Quand l'acte manqué vient d'une surérogatoire",
+    titre_ar: "وَمِنْ نَفْلٍ فِي فَرْضٍ تَمَادَى كَفِي نَفْلٍ إنْ أَطَالَهَا أَوْ رَكَعَ",
+    objectif: "Savoir quoi faire quand l'oubli vient d'une prière surérogatoire et qu'on s'en souvient dans une autre prière.",
+    matn: "وَمِنْ نَفْلٍ فِي فَرْضٍ تَمَادَى كَفِي نَفْلٍ إنْ أَطَالَهَا أَوْ رَكَعَ",
+    regle_pratique: "Si l'oubli vient d'une prière surérogatoire et qu'on s'en souvient dans une obligatoire, on continue toujours l'obligatoire ; dans une autre surérogatoire, on continue si l'on a prolongé la récitation ou commencé à s'incliner, sinon on revient réparer la première.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Rien à rattraper : ni la première surérogatoire perdue (al-Kharashī), ni la seconde, laissée pour revenir à la première (al-Dardīr)."
+    },
+    explication: "Le « ص » de Mawāhib n'a pas ces mots, et al-Ḥaṭṭāb ne les commente pas ici ; fiche rédigée d'après al-Dardīr et al-Dasūqī.\n\n1. « وَمِنْ نَفْلٍ فِي فَرْضٍ تَمَادَى » : l'oubli vient d'une surérogatoire et on s'en souvient dans une obligatoire : on continue l'obligatoire. Al-Dasūqī : « أَيْ سَوَاءٌ أَطَالَ الْقِرَاءَةَ فِي الَّتِي شَرَعَ فِيهَا أَمْ لَا ». Al-Kharashī en donne la raison : « لِحُرْمَةِ الْفَرْضِ عَلَى النَّفْلِ ».\n\n2. « كَفِي نَفْلٍ إنْ أَطَالَهَا أَوْ رَكَعَ » : dans une autre surérogatoire, on continue si l'on a prolongé la récitation ou commencé à s'incliner. Sinon, al-Dardīr : « وَإِلَّا رَجَعَ لِإِصْلَاحِ الْأُولَى وَلَوْ دُونَ الْمَذْكُورِ فِيهِ بِلَا سَلَامٍ وَيَتَشَهَّدُ وَيُسَلِّمُ ».\n\nRien n'est à rattraper : ni la première surérogatoire perdue, al-Kharashī : « ثُمَّ لَا قَضَاءَ عَلَيْهِ لِذَلِكَ النَّفْلِ » ; ni la seconde, laissée pour revenir à la première, al-Dardīr : « وَلَا يَجِبُ عَلَيْهِ قَضَاءُ الثَّانِيَةِ إذْ لَمْ يَتَعَمَّدْ إبْطَالَهَا ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Les prosternations d'avant le salut d'une surérogatoire, retrouvées dans une obligatoire, ne lui nuisent pas, et il n'a rien à faire.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Retrouvées dans une autre surérogatoire avant de s'éloigner et sans s'être incliné, il revient, se prosterne, fait le tashahhud, salue, et recommence la seconde s'il le veut.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par al-Mawwāq)", avis: "Une rakʿa ou une prosternation d'une surérogatoire retrouvée dans une autre : s'il s'est incliné, la première est perdue et ne se rattrape pas, « لِأَنَّ مَنْ دَخَلَ فِي نَفْلٍ فَغُلِبَ عَنْ تَمَامِهِ لَمْ يَقْضِهِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « مِنْ نَفْلٍ فِي فَرْضٍ تَمَادَى مُطْلَقًا » ; « وَإِلَّا رَجَعَ لِإِصْلَاحِ الْأُولَى ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī — tout cela suppose qu'il a salué la première, ou cru le faire : « وَأَمَّا إنْ لَمْ يُسَلِّمْ وَلَا ظَنَّهُ فَإِنَّهُ يَعْتَدُّ بِمَا فَعَلَهُ » ; al-ʿAdawī précise que cela vaut pour un oubli de même nature que ce qu'il fait ensuite, non pour la prosternation d'oubli.",
+      "Al-Mawwāq — ni al-Lakhmī ni Ibn Yūnus ne parlent ici du long délai : « وَلَمْ يَذْكُرْ الطُّولَ لَا هُوَ وَلَا ابْنُ يُونُسَ »."
+    ],
+    divergences: [
+      "Point à comparer — la prosternation après réparation : al-Dardīr : « وَيَسْجُدُ بَعْدَ السَّلَامِ » ; al-Bunānī, par al-Dasūqī : « هَذَا إنَّمَا هُوَ فِي مَسْأَلَةِ ذِكْرِ الْبَعْدِيِّ » ; pour la prosternation d'avant oubliée, « فَإِنَّهُ يَسْجُدُ قَبْلَ السَّلَامِ لَا بَعْدَهُ ».",
+      "Concordance — al-Lakhmī (par al-Mawwāq) et al-Kharashī : la surérogatoire perdue ne se rattrape pas."
+    ],
+    exemple: "Après deux rakʿas surérogatoires, Ilyas oublie la prosternation d'avant le salut qu'il devait pour trois sunnas. Il commence le ẓuhr et s'en souvient pendant la Fātiḥa. Il continue le ẓuhr : la surérogatoire est perdue, et il n'a pas à la rattraper.",
+    erreurs_frequentes: [
+      "Interrompre une prière obligatoire pour réparer une surérogatoire.",
+      "Croire qu'on doit rattraper la surérogatoire perdue.",
+      "Continuer une seconde surérogatoire à peine commencée au lieu de revenir réparer la première."
+    ],
+    termes: [
+      { ar: "نَفْل", translit: "nafl", def: "Prière ou œuvre surérogatoire (pluriel نَوَافِل) ; chez al-Dardīr, ici, tout ce qui n'est pas obligatoire." },
+      { ar: "بَعْض", translit: "baʿd", def: "Partie oubliée d'une prière (inclinaison, prosternation, rakʿa), dont on se souvient dans une autre prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Ilyas se souvient, pendant la Fātiḥa du ẓuhr, d'un oubli qui annule la surérogatoire qu'il vient de prier. Que fait-il ?", choix: ["Il continue le ẓuhr", "Il revient à la surérogatoire", "Il interrompt le ẓuhr", "Il refait les deux"], bonne: 0, explication: "« مِنْ نَفْلٍ فِي فَرْضٍ تَمَادَى مُطْلَقًا »." },
+      { q: "Doit-il rattraper la surérogatoire perdue ?", choix: ["Oui, aussitôt", "Oui, avant le ʿaṣr", "Non", "Oui, s'il prie seul"], bonne: 2, explication: "« لِأَنَّهُ لَمْ يَتَعَمَّدْ إبْطَالَهُ »." },
+      { q: "Il s'en souvient au début d'une autre surérogatoire, avant d'avoir prolongé la récitation. Que fait-il ?", choix: ["Il continue la seconde", "Il revient réparer la première sans saluer", "Il salue puis revient", "Il ne fait rien"], bonne: 1, explication: "« وَإِلَّا رَجَعَ لِإِصْلَاحِ الْأُولَى … بِلَا سَلَامٍ »." },
+      { q: "Pourquoi continue-t-on l'obligatoire, selon al-Kharashī ?", choix: ["Parce qu'elle est plus courte", "Parce que le temps presse", "Parce qu'il prie seul", "Parce que l'obligatoire est plus sacrée que la surérogatoire"], bonne: 3, explication: "« لِحُرْمَةِ الْفَرْضِ عَلَى النَّفْلِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "292" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib et non commenté par al-Ḥaṭṭāb à cet endroit ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr (n° 1145).",
+      "Hukm : le passage ne donne pas de degré ; « wajib » retenu pour la conduite à tenir.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 292 (Shamela 21604, page 291) ; témoins : al-Kharashī et al-ʿAdawī (91/333) ; al-Mawwāq (21611/520–521)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-149 */
 ]);

@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.63
+/* Données — Glossaire, partie 3 — v1.64
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -102,7 +102,9 @@
    v1.62 : 11 termes de l’unité 147 (sal-01-09-38 à -42) ; « فَضِيلَة », « سُنَّةٌ مُؤَكَّدَة », « إِقَامَة », « قُنُوت », « قَيْء », « قَلْس »
            et « إِكْرَاه », déjà définis, restent dans les fiches seulement.
    v1.63 : 5 termes de l’unité 148 (sal-01-09-43 à -47b) ; « تَسْبِيح », « سَلَام », « تَأْوِيلَانِ », « حَدَث », « شَكّ », « الأَظْهَر »,
-           « مَسْبُوق », « قَبْلِيّ » et « بَعْدِيّ », déjà définis, restent dans les fiches seulement. */
+           « مَسْبُوق », « قَبْلِيّ » et « بَعْدِيّ », déjà définis, restent dans les fiches seulement.
+   v1.64 : 3 termes de l’unité 149 (sal-01-09-48 à -52c) ; « مُؤْتَمّ », « قَبْلِيّ », « سُورَة », « فَذّ », « تَلَافِي », « نَفْل » et
+           « إِشْفَاع », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -570,6 +572,9 @@ App.data.ajouterTermes([
   { ar: "مُنَافٍ", translit: "mounâfin", def: "Ce qui est contraire à la prière et l'annule (parole, manger, boire…)." },
   { ar: "وِفَاق", translit: "wifâq", def: "Accord : lecture qui concilie deux textes en apparence contraires." },
   { ar: "انْصِرَاف", translit: "insirâf", def: "Fait de quitter la prière ; pour al-Dardīr, s'en détourner par l'intention ; pour al-Bunānī, quitter sa place." },
-  { ar: "إِعْرَاض", translit: "iʿrâd", def: "Fait de se détourner de la prière par l'intention." }
+  { ar: "إِعْرَاض", translit: "iʿrâd", def: "Fait de se détourner de la prière par l'intention." },
+  { ar: "قَدْوَة", translit: "qadwa", def: "Le fait de suivre l'imam dans la prière (« بِمَعْنَى الِاقْتِدَاءِ », al-Dardīr)." },
+  { ar: "طُول", translit: "toûl", def: "Long délai, jugé selon l'usage (Ibn al-Qāsim), après lequel on ne peut plus réparer la prière." },
+  { ar: "بَعْض", translit: "baʿd", def: "Partie oubliée d'une prière (inclinaison, prosternation, rakʿa), dont on se souvient dans une autre prière." }
 /* FIN-GLOSSAIRE */
 ]);

@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.8 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.9 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -21,7 +21,9 @@
    v1.8 : faṣl sal-01-09 (« فَصْلٌ سُنَّ لِسَهْوٍ »), 112 segments : 76 lemmes du « ص » de Mawāhib (t. 2, p. 14–60, Shamela 569/564–610),
           dont le premier découpé en quatre, et 33 segments absents du « ص », d'après le Mukhtaṣar seul (11355/45–48) et al-Dardīr
           (t. 1, p. 273–306, Shamela 21604/272–305) ; à partir de la p. 50, l'édition coupe le « ص » mot à mot : segments
-          reconstitués (unité 139). */
+          reconstitués (unité 139).
+   v1.9 : sal-01-09-48, titre arabe : « الْقَدْوَةِ » (fatḥa sur le qāf, « بِمَعْنَى الِاقْتِدَاءِ » selon al-Dardīr, « بِفَتْحِ الْقَافِ فَقَطْ »
+          selon al-ʿAdawī) au lieu de « الْقُدْوَةِ » (unité 149, n° 1142). */
 App.data.completerPlan({
   kutub: [
     {
@@ -281,7 +283,7 @@ App.data.completerPlan({
                 { id: "sal-01-09-46", titre: "Le retardataire qui se prosterne avec l'imam", titre_ar: "وَبِسُجُودِ الْمَسْبُوقِ مَعَ الْإِمَامِ بَعْدِيًّا أَوْ قَبْلِيًّا إنْ لَمْ يَلْحَقْ رَكْعَةً" }, /* t. 2, p. 38 */
                 { id: "sal-01-09-47", titre: "Le retardataire qui a eu une rakʿa avec l'imam", titre_ar: "وَإِلَّا سَجَدَ وَلَوْ تَرَكَ إمَامُهُ أَوْ لَمْ يُدْرِكْ مُوجِبَهُ" }, /* t. 2, p. 38 */
                 { id: "sal-01-09-47b", titre: "Le retardataire et les prosternations d'après le salut", titre_ar: "وَأَخَّرَ الْبَعْدِيَّ" }, /* t. 2, p. 40 */
-                { id: "sal-01-09-48", titre: "L'oubli de celui qui suit l'imam", titre_ar: "وَلَا سَهْوَ عَلَى مُؤْتَمٍّ حَالَةَ الْقُدْوَةِ" }, /* t. 2, p. 41 */
+                { id: "sal-01-09-48", titre: "L'oubli de celui qui suit l'imam", titre_ar: "وَلَا سَهْوَ عَلَى مُؤْتَمٍّ حَالَةَ الْقَدْوَةِ" }, /* t. 2, p. 41 */
                 { id: "sal-01-09-49", titre: "Laisser les prosternations dues pour trois sunan", titre_ar: "وَبِتَرْكِ قَبْلِيٍّ عَنْ ثَلَاثِ سُنَنٍ وَطَالَ" }, /* t. 2, p. 42 */
                 { id: "sal-01-09-49b", titre: "Laisser les prosternations dues pour moins de trois sunan", titre_ar: "لَا أَقَلَّ فَلَا سُجُودَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 291 */
                 { id: "sal-01-09-50", titre: "S'en souvenir dans une autre prière, la première étant nulle", titre_ar: "وَإِنْ ذَكَرَهُ فِي صَلَاةٍ وَبَطَلَتْ فَكَذَاكِرِهَا" }, /* t. 2, p. 42 */
