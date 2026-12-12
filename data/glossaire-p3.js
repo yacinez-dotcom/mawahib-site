@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.62
+/* Données — Glossaire, partie 3 — v1.63
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -100,7 +100,9 @@
    v1.61 : 3 termes de l’unité 146 (sal-01-09-34 à -37c) ; « سِوَاك », « نُخَامَة », « ذِكْر », « فَتْح », « قَهْقَهَة », « تَمَادِي »,
            « مُرَاعَاةُ الْخِلَافِ », « تَكْبِيرَةُ الْإِحْرَامِ », « فَائِتَة », « مَسَاجِينُ الْإِمَامِ » et « نَاقِض », déjà définis, restent dans les fiches seulement.
    v1.62 : 11 termes de l’unité 147 (sal-01-09-38 à -42) ; « فَضِيلَة », « سُنَّةٌ مُؤَكَّدَة », « إِقَامَة », « قُنُوت », « قَيْء », « قَلْس »
-           et « إِكْرَاه », déjà définis, restent dans les fiches seulement. */
+           et « إِكْرَاه », déjà définis, restent dans les fiches seulement.
+   v1.63 : 5 termes de l’unité 148 (sal-01-09-43 à -47b) ; « تَسْبِيح », « سَلَام », « تَأْوِيلَانِ », « حَدَث », « شَكّ », « الأَظْهَر »,
+           « مَسْبُوق », « قَبْلِيّ » et « بَعْدِيّ », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -563,6 +565,11 @@ App.data.ajouterTermes([
   { ar: "نَفْخ", translit: "nafkh", def: "Souffle expulsé par la bouche ; dans la prière, il est comme la parole (Mālik)." },
   { ar: "صَوْتٌ سَاذَج", translit: "sawtoun sâdhaj", def: "Son simple, émis sans lettre articulée." },
   { ar: "إِنْقَاذ", translit: "inqâdh", def: "Sauvetage : tirer quelqu'un d'un danger." },
-  { ar: "مَهْوَاة", translit: "mahwâ", def: "Fosse, trou où l'on peut tomber (« أَيْ حُفْرَةٍ », al-ʿAdawī)." }
+  { ar: "مَهْوَاة", translit: "mahwâ", def: "Fosse, trou où l'on peut tomber (« أَيْ حُفْرَةٍ », al-ʿAdawī)." },
+  { ar: "مِرَاء", translit: "mirâ'", def: "Dispute : échange de paroles où chacun conteste l'autre." },
+  { ar: "مُنَافٍ", translit: "mounâfin", def: "Ce qui est contraire à la prière et l'annule (parole, manger, boire…)." },
+  { ar: "وِفَاق", translit: "wifâq", def: "Accord : lecture qui concilie deux textes en apparence contraires." },
+  { ar: "انْصِرَاف", translit: "insirâf", def: "Fait de quitter la prière ; pour al-Dardīr, s'en détourner par l'intention ; pour al-Bunānī, quitter sa place." },
+  { ar: "إِعْرَاض", translit: "iʿrâd", def: "Fait de se détourner de la prière par l'intention." }
 /* FIN-GLOSSAIRE */
 ]);
