@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.64
+/* Données — Glossaire, partie 3 — v1.65
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -104,7 +104,9 @@
    v1.63 : 5 termes de l’unité 148 (sal-01-09-43 à -47b) ; « تَسْبِيح », « سَلَام », « تَأْوِيلَانِ », « حَدَث », « شَكّ », « الأَظْهَر »,
            « مَسْبُوق », « قَبْلِيّ » et « بَعْدِيّ », déjà définis, restent dans les fiches seulement.
    v1.64 : 3 termes de l’unité 149 (sal-01-09-48 à -52c) ; « مُؤْتَمّ », « قَبْلِيّ », « سُورَة », « فَذّ », « تَلَافِي », « نَفْل » et
-           « إِشْفَاع », déjà définis, restent dans les fiches seulement. */
+           « إِشْفَاع », déjà définis, restent dans les fiches seulement.
+   v1.65 : 6 termes de l’unité 150 (sal-01-09-53 à -57) ; « سُنَّةٌ مُؤَكَّدَة », « فَذّ », « رُكْن », « بِنَاء », « إِحْرَام », « تَشَهُّد »,
+           « سَلَام » et « بَعْدِيّ », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -575,6 +577,12 @@ App.data.ajouterTermes([
   { ar: "إِعْرَاض", translit: "iʿrâd", def: "Fait de se détourner de la prière par l'intention." },
   { ar: "قَدْوَة", translit: "qadwa", def: "Le fait de suivre l'imam dans la prière (« بِمَعْنَى الِاقْتِدَاءِ », al-Dardīr)." },
   { ar: "طُول", translit: "toûl", def: "Long délai, jugé selon l'usage (Ibn al-Qāsim), après lequel on ne peut plus réparer la prière." },
-  { ar: "بَعْض", translit: "baʿd", def: "Partie oubliée d'une prière (inclinaison, prosternation, rakʿa), dont on se souvient dans une autre prière." }
+  { ar: "بَعْض", translit: "baʿd", def: "Partie oubliée d'une prière (inclinaison, prosternation, rakʿa), dont on se souvient dans une autre prière." },
+  { ar: "شَرْط", translit: "chart", def: "Condition : élément hors de la prière dont dépend sa validité, comme la pureté ou l'orientation vers la qibla." },
+  { ar: "تَدَارُك", translit: "tadârouk", def: "Rattrapage d'un pilier oublié : le faire seul, sans recommencer la rakʿa (al-Dardīr)." },
+  { ar: "عَقْدُ الرَّكْعَة", translit: "ʿaqdou r-rakʿa", def: "Fait de « lier » la rakʿa : relever la tête de l'inclinaison selon Ibn al-Qāsim, simple inclinaison selon Ashhab ; il empêche de rattraper la rakʿa d'avant." },
+  { ar: "انْحِنَاء", translit: "inhinâ'", def: "Fait de se pencher pour l'inclinaison." },
+  { ar: "سَجْدَةُ التِّلَاوَة", translit: "sajdatou t-tilâwa", def: "Prosternation de récitation : prosternation faite en récitant certains versets du Coran." },
+  { ar: "رَاتِب", translit: "râtib", def: "Imam attitré d'une mosquée." }
 /* FIN-GLOSSAIRE */
 ]);
