@@ -1,4 +1,4 @@
-/* Données — Manifeste — v1.62 — liste des fichiers de données chargés par le socle (B0), dans l'ordre.
+/* Données — Manifeste — v1.63 — liste des fichiers de données chargés par le socle (B0), dans l'ordre.
    Ajouter un bāb = créer data/lecons/<kitab>/<kitab>-<bab>.js puis ajouter son chemin ci-dessous.
    v1.3 : tah-01 découpé en parties de moins de 200 Ko (tah-01-p1.js à tah-01-p4.js), voir docs/contrat.md §5.
    v1.4 : ajout de tah-01-p5.js (unité 11).
@@ -60,7 +60,8 @@
    v1.59 : ajout de data/lecons/sal/sal-01-p23.js (unité 146, suite du faṣl sal-01-09 ; sal-01-p22.js figé).
    v1.60 : ajout de data/lecons/sal/sal-01-p24.js (unité 148, suite du faṣl sal-01-09 ; sal-01-p23.js figé).
    v1.61 : ajout de data/lecons/sal/sal-01-p25.js (unité 150, suite du faṣl sal-01-09 ; sal-01-p24.js figé).
-   v1.62 : ajout de data/lecons/sal/sal-01-p26.js (unité 152, suite du faṣl sal-01-09 ; sal-01-p25.js figé). */
+   v1.62 : ajout de data/lecons/sal/sal-01-p26.js (unité 152, suite du faṣl sal-01-09 ; sal-01-p25.js figé).
+   v1.63 : ajout de data/lecons/sal/sal-01-p27.js (unité 154, début du faṣl sal-01-10 ; sal-01-p26.js figé). */
 App.data.manifeste([
   'data/plan.js',
   'data/plan-p2.js',
@@ -130,5 +131,6 @@ App.data.manifeste([
   'data/lecons/sal/sal-01-p23.js',
   'data/lecons/sal/sal-01-p24.js',
   'data/lecons/sal/sal-01-p25.js',
-  'data/lecons/sal/sal-01-p26.js'
+  'data/lecons/sal/sal-01-p26.js',
+  'data/lecons/sal/sal-01-p27.js'
 ]);

@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.9 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.10 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -23,7 +23,10 @@
           (t. 1, p. 273–306, Shamela 21604/272–305) ; à partir de la p. 50, l'édition coupe le « ص » mot à mot : segments
           reconstitués (unité 139).
    v1.9 : sal-01-09-48, titre arabe : « الْقَدْوَةِ » (fatḥa sur le qāf, « بِمَعْنَى الِاقْتِدَاءِ » selon al-Dardīr, « بِفَتْحِ الْقَافِ فَقَطْ »
-          selon al-ʿAdawī) au lieu de « الْقُدْوَةِ » (unité 149, n° 1142). */
+          selon al-ʿAdawī) au lieu de « الْقُدْوَةِ » (unité 149, n° 1142).
+   v1.10 : faṣl sal-01-10 (« فَصْلٌ سَجَدَ بِشَرْطِ الصَّلَاةِ »), 28 segments : 14 lemmes du « ص » de Mawāhib (t. 2, p. 60–66, Shamela 569/610–616)
+          et 14 segments absents du « ص », d'après le Mukhtaṣar seul (11355/48–49), al-Dardīr (t. 1, p. 306–312, Shamela 21604/305–311)
+          et al-Kharashī (91/347–355) ; le « ص » ne donne souvent que le début du segment : segments complétés (unité 154). */
 App.data.completerPlan({
   kutub: [
     {
@@ -320,6 +323,41 @@ App.data.completerPlan({
                 { id: "sal-01-09-72b", titre: "Celui qui l'a suivi, ou non, par erreur", titre_ar: "كَمُتَّبِعٍ تَأَوَّلَ وُجُوبَهُ عَلَى الْمُخْتَارِ لَا لِمَنْ لَزِمَهُ اتِّبَاعُهُ فِي نَفْسِ الْأَمْرِ وَلَمْ يَتَّبِعْ" }, /* t. 2, p. 58 */
                 { id: "sal-01-09-73", titre: "Le retardataire et la cinquième rakʿa", titre_ar: "وَلَمْ تُجْزِ مَسْبُوقًا عَلِمَ بِخَامِسِيَّتِهَا وَهَلْ كَذَا إنْ لَمْ يَعْلَمْ أَوْ تُجْزِئُ إلَّا أَنْ يُجْمِعَ مَأْمُومُهُ عَلَى نَفْيِ الْمُوجِبِ قَوْلَانِ" }, /* t. 2, p. 59 */
                 { id: "sal-01-09-74", titre: "Ajouter exprès une cinquième rakʿa, quand on a oublié une prosternation", titre_ar: "وَتَارِكُ سَجْدَةٍ مِنْ كَأُولَاهُ لَا تُجْزِئُهُ الْخَامِسَةُ إنْ تَعَمَّدَهَا" } /* t. 2, p. 60 */
+              ]
+            },
+            /* sal-01-10 — déjà présent dans data/plan.js (titre, masāʾil vides) : ses masāʾil sont ajoutées ici */
+            {
+              id: "sal-01-10",
+              titre: "La prosternation de récitation",
+              masail: [
+                { id: "sal-01-10-01", titre: "Comment se fait la prosternation de récitation", titre_ar: "سَجَدَ بِشَرْطِ الصَّلَاةِ بِلَا إحْرَامٍ وَسَلَامٍ قَارِئٌ" }, /* t. 2, p. 60 ; « ص » jusqu'à « إحْرَامٍ », la suite d'après al-Kharashī */
+                { id: "sal-01-10-01b", titre: "Celui qui écoute pour apprendre", titre_ar: "وَمُسْتَمِعٌ فَقَطْ إنْ جَلَسَ لِيَتَعَلَّمَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 307 */
+                { id: "sal-01-10-02", titre: "Même si le lecteur ne se prosterne pas ; un lecteur apte à diriger la prière", titre_ar: "وَلَوْ تَرَكَ الْقَارِئُ إنْ صَلَحَ لِيَؤُمَّ" }, /* t. 2, p. 60–61 ; « ص » : « إنْ صَلَحَ لِيَؤُمَّ » */
+                { id: "sal-01-10-02b", titre: "Le lecteur qui s'assoit pour se faire entendre", titre_ar: "وَلَمْ يَجْلِسْ لِيَسْمَعَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 307 */
+                { id: "sal-01-10-03", titre: "Les onze versets de prosternation", titre_ar: "فِي إحْدَى عَشْرَةَ لَا ثَانِيَةِ الْحَجِّ وَالنَّجْمِ وَالِانْشِقَاقِ وَالْقَلَمِ" }, /* t. 2, p. 61 ; « ص » : « فِي إحْدَى عَشْرَةَ » */
+                { id: "sal-01-10-03b", titre: "Sunna ou simple mérite ?", titre_ar: "وَهَلْ سُنَّةٌ أَوْ فَضِيلَةٌ خِلَافٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 308 */
+                { id: "sal-01-10-03c", titre: "Le takbīr en descendant et en se relevant", titre_ar: "وَكَبَّرَ لِخَفْضٍ وَرَفْعٍ وَلَوْ بِغَيْرِ صَلَاةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 308 */
+                { id: "sal-01-10-03d", titre: "L'endroit de la prosternation dans Ṣād et Fuṣṣilat", titre_ar: "وَص وَأَنَابَ وَفُصِّلَتْ تَعْبُدُونَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 308 */
+                { id: "sal-01-10-04", titre: "Se prosterner par gratitude, ou lors d'un séisme", titre_ar: "وَكُرِهَ سُجُودُ شُكْرٍ أَوْ زَلْزَلَةٍ" }, /* t. 2, p. 61–62 ; « ص » : « وَكُرِهَ سُجُودُ شُكْرٍ » */
+                { id: "sal-01-10-05", titre: "Lire à voix haute à la mosquée", titre_ar: "وَجَهْرٌ بِهَا بِمَسْجِدٍ" }, /* t. 2, p. 62 */
+                { id: "sal-01-10-06", titre: "Lire le Coran en le modulant comme un chant", titre_ar: "وَقِرَاءَةٌ بِتَلْحِينٍ" }, /* t. 2, p. 62–63 */
+                { id: "sal-01-10-07", titre: "Lire ensemble, d'une même voix", titre_ar: "كَجَمَاعَةٍ" }, /* t. 2, p. 63–64 */
+                { id: "sal-01-10-07b", titre: "S'asseoir seulement pour la prosternation", titre_ar: "وَجُلُوسٌ لَهَا لَا لِتَعْلِيمٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 308 */
+                { id: "sal-01-10-07c", titre: "Faire lever le lecteur qui lit à voix haute à la mosquée", titre_ar: "وَأُقِيمَ الْقَارِئُ فِي الْمَسْجِدِ يَوْمَ خَمِيسٍ أَوْ غَيْرِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 308 */
+                { id: "sal-01-10-08", titre: "Plusieurs élèves qui lisent ensemble devant un seul maître", titre_ar: "وَفِي كُرْهِ قِرَاءَةِ الْجَمَاعَةِ عَلَى الْوَاحِدِ رِوَايَتَانِ" }, /* t. 2, p. 64 */
+                { id: "sal-01-10-08b", titre: "Se réunir pour invoquer le jour de ʿArafa", titre_ar: "وَاجْتِمَاعٌ لِدُعَاءِ يَوْمِ عَرَفَةَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 309 */
+                { id: "sal-01-10-09", titre: "Passer le verset de prosternation", titre_ar: "وَمُجَاوَزَتُهَا لِمُتَطَهِّرٍ وَقْتَ جَوَازٍ وَإِلَّا فَهَلْ يُجَاوِزُ مَحَلَّهَا أَوْ الْآيَةَ تَأْوِيلَانِ" }, /* t. 2, p. 64 */
+                { id: "sal-01-10-09b", titre: "Ne lire que le verset de prosternation", titre_ar: "وَاقْتِصَارٌ عَلَيْهَا وَأُوِّلَ بِالْكَلِمَةِ وَالْآيَةِ قَالَ وَهُوَ الْأَشْبَهُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 309 */
+                { id: "sal-01-10-10", titre: "Choisir exprès un verset de prosternation dans une prière obligatoire ou un sermon", titre_ar: "وَتَعَمُّدُهَا بِفَرِيضَةٍ أَوْ خُطْبَةٍ لَا نَفْلٍ مُطْلَقًا" }, /* t. 2, p. 64–65 ; « ص » : « وَتَعَمَّدَهَا بِفَرِيضَةٍ » */
+                { id: "sal-01-10-11", titre: "Le verset lu dans une prière obligatoire, ou dans un sermon", titre_ar: "وَإِنْ قَرَأَهَا فِي فَرْضٍ سَجَدَ لَا خُطْبَةٍ" }, /* t. 2, p. 65 ; « ص » : « وَإِنْ قَرَأَ فِي فَرْضٍ سَجَدَ » */
+                { id: "sal-01-10-12", titre: "L'imam d'une prière à voix basse", titre_ar: "وَجَهَرَ إمَامُ السِّرِّيَّةِ وَإِلَّا اُتُّبِعَ" }, /* t. 2, p. 65 ; « ص » : « وَإِلَّا اُتُّبِعَ » */
+                { id: "sal-01-10-13", titre: "Le verset dépassé de peu", titre_ar: "وَمُجَاوِزُهَا بِيَسِيرٍ يَسْجُدُ" }, /* t. 2, p. 65 */
+                { id: "sal-01-10-13b", titre: "Le verset dépassé de beaucoup", titre_ar: "وَبِكَثِيرٍ يُعِيدُهَا بِالْفَرْضِ وَلَمْ يَنْحَنِ وَبِالنَّفْلِ فِي ثَانِيَتِهِ فَفِي فِعْلِهَا قَبْلَ الْفَاتِحَةِ قَوْلَانِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 310–311 */
+                { id: "sal-01-10-13c", titre: "S'incliner par oubli au lieu de se prosterner", titre_ar: "وَإِنْ قَصَدَهَا فَرَكَعَ سَهْوًا اُعْتُدَّ بِهِ وَلَا سَهْوَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 311 */
+                { id: "sal-01-10-13d", titre: "Répéter la prosternation, ou la faire trop tôt, par oubli", titre_ar: "بِخِلَافِ تَكْرِيرِهَا أَوْ سُجُودٍ قَبْلَهَا سَهْوًا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 311 */
+                { id: "sal-01-10-14", titre: "Se prosterner à chaque fois qu'on répète le passage", titre_ar: "قَالَ وَأَصْلُ الْمَذْهَبِ تَكْرِيرُهَا إنْ كَرَّرَ حِزْبًا إلَّا الْمُعَلِّمَ وَالْمُتَعَلِّمَ فَأَوَّلُ مَرَّةٍ" }, /* t. 2, p. 65–66 ; « ص » : « إلَّا الْمُعَلِّمَ وَالْمُتَعَلِّمَ فَأَوَّلُ مَرَّةٍ », le début d'après al-Dardīr */
+                { id: "sal-01-10-14b", titre: "Lire après la prosternation d'al-Aʿrāf, avant de s'incliner", titre_ar: "وَنُدِبَ لِسَاجِدِ الْأَعْرَافِ قِرَاءَةٌ قَبْلَ رُكُوعِهِ وَلَا يَكْفِي عَنْهَا رُكُوعٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 311–312 */
+                { id: "sal-01-10-14c", titre: "S'incliner au lieu de se prosterner, exprès ou par oubli", titre_ar: "وَإِنْ تَرَكَهَا وَقَصَدَهُ صَحَّ وَكُرِهَ وَسَهْوًا اُعْتُدَّ بِهِ عِنْدَ مَالِكٍ لَا ابْنِ الْقَاسِمِ فَيَسْجُدُ إنْ اطْمَأَنَّ بِهِ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 312 */
               ]
             }
           ]

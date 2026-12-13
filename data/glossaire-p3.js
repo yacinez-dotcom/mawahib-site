@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.68
+/* Données — Glossaire, partie 3 — v1.69
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -112,7 +112,9 @@
    v1.67 : 6 termes de l’unité 152 (sal-01-09-64 à -69) ; « تَدَارُك », « أُمُّ الْقُرْآن », « شَكّ », « تَسْبِيح », « اسْتِخْلَاف »,
            « يَقِين », déjà définis, restent dans les fiches seulement.
    v1.68 : 3 termes de l’unité 153 (sal-01-09-70 à -74) ; « يَقِين », « تَسْبِيح », « المُخْتَار », « مَسْبُوق », « إِجْزَاء »,
-           « رَكْعَةُ النَّقْص », déjà définis, restent dans les fiches seulement. */
+           « رَكْعَةُ النَّقْص », déjà définis, restent dans les fiches seulement.
+   v1.69 : 6 termes de l’unité 154 (sal-01-10-01 à -03d) ; « سُجُودُ التِّلَاوَةِ », « إِحْرَام », « شَرْط », « إِيمَاء », « خُنْثَى »,
+           « فَاسِق », « مُفَصَّل », « سُنَّة », « فَضِيلَة », « خِلَاف », « مَنْدُوب », « تَكْبِير », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -605,6 +607,12 @@ App.data.ajouterTermes([
   { ar: "رَكْعَةُ النَّقْص", translit: "rakʿatou n-naqṣ", def: "La rakʿa à laquelle il manque un pilier." },
   { ar: "مُوجِب", translit: "moûjib", def: "Ce qui rend une chose obligatoire ; ici, l'oubli qui oblige l'imam à ajouter une rakʿa." },
   { ar: "نَفْسُ الْأَمْر", translit: "nafsou l-amr", def: "La réalité des faits, par opposition à ce que l'on croyait." },
-  { ar: "مُتَأَوِّل", translit: "mouta'awwil", def: "Celui qui agit selon une interprétation erronée de la règle, en croyant bien faire." }
+  { ar: "مُتَأَوِّل", translit: "mouta'awwil", def: "Celui qui agit selon une interprétation erronée de la règle, en croyant bien faire." },
+  { ar: "مُسْتَمِع", translit: "moustamiʿ", def: "Auditeur : celui qui écoute volontairement une lecture." },
+  { ar: "سَامِع", translit: "sâmiʿ", def: "Celui qui entend sans avoir cherché à écouter." },
+  { ar: "رِيَاء", translit: "riyâ'", def: "Ostentation : faire un acte d'adoration pour être vu ou admiré des gens." },
+  { ar: "عَزَائِمُ السُّجُود", translit: "ʿazâ'imou s-soujoûd", def: "Les onze prosternations du Coran auxquelles on appelle fermement les gens." },
+  { ar: "عَمَلُ أَهْلِ الْمَدِينَة", translit: "ʿamalou ahli l-madîna", def: "Pratique des savants de Médine ; l'école la fait passer avant un hadith qu'elle contredit, car elle en montre l'abrogation." },
+  { ar: "نَسْخ", translit: "naskh", def: "Abrogation : une règle est remplacée par une règle venue après elle." }
 /* FIN-GLOSSAIRE */
 ]);
