@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.72
+/* Données — Glossaire, partie 3 — v1.73
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -120,7 +120,9 @@
    v1.71 : 2 termes de l’unité 156 (sal-01-10-09 à -13c) ; « مُتَطَهِّر », « تَأْوِيلَانِ », « فَرِيضَة », « خُطْبَة », « نَفْل », « وَقْتُ نَهْيٍ »,
            « صَلَاةٌ سِرِّيَّةٌ », « انْحِنَاء », « تَرَدُّد », « الْحَرَكَةُ لِلرُّكْن », « سُجُودُ السَّهْوِ », « طُمَأْنِينَة », déjà définis, restent dans les fiches seulement.
    v1.72 : 1 terme de l’unité 157 (sal-01-10-13d à -14c) ; « سُجُودُ السَّهْوِ », « بَعْدِيّ », « وِرْد », « رُكُوع », « سُجُودُ التِّلَاوَةِ »,
-           « طُمَأْنِينَة », déjà définis, restent dans les fiches seulement. */
+           « طُمَأْنِينَة », déjà définis, restent dans les fiches seulement.
+   v1.73 : 4 termes de l’unité 158 (sal-01-11-01 à -05c) ; « نَفْل », « مَنْدُوب », « رَغِيبَة », « رَوَاتِب », « زَوَال », « سِرّ », « جَهْر », « وِرْد »,
+           « وَقْتُ نَهْيٍ », « مُجْتَاز », « نِيَابَة », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -628,6 +630,10 @@ App.data.ajouterTermes([
   { ar: "يَوْمُ عَرَفَة", translit: "yawmou ʿarafa", def: "Le jour où les pèlerins se tiennent à ʿArafa." },
   { ar: "مُجَاوَزَة", translit: "moujâwaza", def: "Ici : lire un verset de prosternation, ou le sauter, sans se prosterner." },
   { ar: "الأَشْبَه", translit: "al-achbah", def: "« Le plus conforme » (aux règles de l'école) ; ici, choix d'al-Māzarī entre deux interprétations de la Mudawwana." },
-  { ar: "حِزْب", translit: "hizb", def: "Ici : portion du Coran que l'on récite, courte ou longue (son wird)." }
+  { ar: "حِزْب", translit: "hizb", def: "Ici : portion du Coran que l'on récite, courte ou longue (son wird)." },
+  { ar: "الضُّحَى", translit: "aḍ-ḍouḥâ", def: "La matinée, quand le soleil est monté ; la prière surérogatoire faite à ce moment (al-Kharashī)." },
+  { ar: "الْوِتْر", translit: "al-witr", def: "Prière surérogatoire d'une seule rakʿa (al-Dardīr) ; à ne pas confondre avec « witr », nombre impair." },
+  { ar: "تَحِيَّةُ الْمَسْجِدِ", translit: "taḥiyyatou l-masjid", def: "Salutation de la mosquée : deux rakʿa que prie, avant de s'asseoir, celui qui y entre avec ses ablutions à un moment permis (al-Dardīr)." },
+  { ar: "مَارّ", translit: "mârr", def: "Passant : ici, celui qui traverse la mosquée sans vouloir s'y asseoir (al-Kharashī)." }
 /* FIN-GLOSSAIRE */
 ]);

@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.11 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.12 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -28,7 +28,10 @@
           et 14 segments absents du « ص », d'après le Mukhtaṣar seul (11355/48–49), al-Dardīr (t. 1, p. 306–312, Shamela 21604/305–311)
           et al-Kharashī (91/347–355) ; le « ص » ne donne souvent que le début du segment : segments complétés (unité 154).
    v1.11 : sal-01-10-08b : « لِدُعَاءٍ يَوْمَ عَرَفَةَ » (tanwīn), d'après al-Kharashī (« بِالتَّنْوِينِ لَا بِالْإِضَافَةِ »), al-Mawwāq et al-Dasūqī,
-          au lieu de « لِدُعَاءِ يَوْمِ عَرَفَةَ » (al-Dardīr) (unité 155, n° 1169). */
+          au lieu de « لِدُعَاءِ يَوْمِ عَرَفَةَ » (al-Dardīr) (unité 155, n° 1169).
+   v1.12 : faṣl sal-01-11 (« فَصْلٌ نَدْبُ نَفْلٍ », les prières surérogatoires), 45 segments : 32 lemmes du « ص » de Mawāhib (t. 2, p. 66–81,
+           Shamela 569/616–631) et 13 segments absents du « ص », d'après le Mukhtaṣar seul (11355/50) et al-Dardīr (t. 1, p. 312–319,
+           Shamela 21604/311–318) ; segments complétés quand le « ص » n'en donne qu'une partie (unité 158, n° 1173). */
 App.data.completerPlan({
   kutub: [
     {
@@ -360,6 +363,58 @@ App.data.completerPlan({
                 { id: "sal-01-10-14", titre: "Se prosterner à chaque fois qu'on répète le passage", titre_ar: "قَالَ وَأَصْلُ الْمَذْهَبِ تَكْرِيرُهَا إنْ كَرَّرَ حِزْبًا إلَّا الْمُعَلِّمَ وَالْمُتَعَلِّمَ فَأَوَّلُ مَرَّةٍ" }, /* t. 2, p. 65–66 ; « ص » : « إلَّا الْمُعَلِّمَ وَالْمُتَعَلِّمَ فَأَوَّلُ مَرَّةٍ », le début d'après al-Dardīr */
                 { id: "sal-01-10-14b", titre: "Lire après la prosternation d'al-Aʿrāf, avant de s'incliner", titre_ar: "وَنُدِبَ لِسَاجِدِ الْأَعْرَافِ قِرَاءَةٌ قَبْلَ رُكُوعِهِ وَلَا يَكْفِي عَنْهَا رُكُوعٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 311–312 */
                 { id: "sal-01-10-14c", titre: "S'incliner au lieu de se prosterner, exprès ou par oubli", titre_ar: "وَإِنْ تَرَكَهَا وَقَصَدَهُ صَحَّ وَكُرِهَ وَسَهْوًا اُعْتُدَّ بِهِ عِنْدَ مَالِكٍ لَا ابْنِ الْقَاسِمِ فَيَسْجُدُ إنْ اطْمَأَنَّ بِهِ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 312 */
+              ]
+            },
+            /* sal-01-11 — déjà présent dans data/plan.js (titre, masāʾil vides) : ses masāʾil sont ajoutées ici */
+            {
+              id: "sal-01-11",
+              titre: "Les prières surérogatoires",
+              masail: [
+                { id: "sal-01-11-01", titre: "Les prières surérogatoires sont recommandées", titre_ar: "نَدْبُ نَفْلٍ" }, /* t. 2, p. 66 ; « ص » : « فَصْلٌ نَدْبُ نَفْلٍ » */
+                { id: "sal-01-11-02", titre: "Les surérogatoires plus appuyées, avant ou après certaines prières", titre_ar: "وَتَأَكَّدَ بَعْدَ مَغْرِبٍ كَظُهْرٍ وَقَبْلَهَا كَعَصْرٍ بِلَا حَدٍّ" }, /* t. 2, p. 66 */
+                { id: "sal-01-11-03", titre: "La prière du ḍuḥā", titre_ar: "وَالضُّحَى" }, /* t. 2, p. 67 */
+                { id: "sal-01-11-04", titre: "Voix basse le jour, voix haute la nuit", titre_ar: "وَسِرٌّ بِهِ نَهَارًا وَجَهْرٌ لَيْلًا" }, /* t. 2, p. 68 ; « ص » : « وَجَهْرٌ لَيْلًا », le début d'après al-Dardīr */
+                { id: "sal-01-11-04b", titre: "La voix haute, plus appuyée dans le witr", titre_ar: "وَتَأَكَّدَ بِوَتْرٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 313 */
+                { id: "sal-01-11-05", titre: "La salutation de la mosquée", titre_ar: "وَتَحِيَّةُ مَسْجِدٍ" }, /* t. 2, p. 68 */
+                { id: "sal-01-11-05b", titre: "Celui qui ne fait que traverser la mosquée", titre_ar: "وَجَازَ تَرْكُ مَارٍّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 314 */
+                { id: "sal-01-11-05c", titre: "Une prière obligatoire tient lieu de salutation", titre_ar: "وَتَأَدَّتْ بِفَرْضٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 314 */
+                { id: "sal-01-11-05d", titre: "À la mosquée de Médine, la salutation avant de saluer le Prophète", titre_ar: "وَبَدْءٌ بِهَا بِمَسْجِدِ الْمَدِينَةِ قَبْلَ السَّلَامِ عَلَيْهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 314 */
+                { id: "sal-01-11-05e", titre: "À la mosquée de Médine : où prier la surérogatoire et l'obligatoire", titre_ar: "وَإِيقَاعُ نَفْلٍ بِهِ بِمُصَلَّاهُ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَالْفَرْضِ بِالصَّفِّ الْأَوَّلِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 314–315 */
+                { id: "sal-01-11-06", titre: "À la mosquée de La Mecque, la salutation est la circumambulation", titre_ar: "وَتَحِيَّةُ مَسْجِدِ مَكَّةَ الطَّوَافُ" }, /* t. 2, p. 69 */
+                { id: "sal-01-11-07", titre: "Les tarāwīḥ", titre_ar: "وَتَرَاوِيحُ" }, /* t. 2, p. 70 */
+                { id: "sal-01-11-07b", titre: "Prier les tarāwīḥ chez soi, si les mosquées ne sont pas délaissées", titre_ar: "وَانْفِرَادٌ بِهَا إنْ لَمْ تُعَطِّلْ الْمَسَاجِدَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 315 */
+                { id: "sal-01-11-08", titre: "Lire tout le Coran pendant les tarāwīḥ", titre_ar: "وَالْخَتْمُ فِيهَا" }, /* t. 2, p. 71 */
+                { id: "sal-01-11-08b", titre: "Une seule sourate pour tout le mois suffit", titre_ar: "وَسُورَةٌ تُجْزِئُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 315 */
+                { id: "sal-01-11-09", titre: "Le nombre de rakʿa des tarāwīḥ", titre_ar: "ثَلَاثٌ وَعِشْرُونَ ثُمَّ جُعِلَتْ تِسْعًا وَثَلَاثِينَ" }, /* t. 2, p. 71 ; « ص » : « ثُمَّ جُعِلَتْ تِسْعًا وَثَلَاثِينَ », le début d'après al-Dardīr ; al-Dardīr et le Mukhtaṣar seul : « سِتًّا وَثَلَاثِينَ » (n° 1173) */
+                { id: "sal-01-11-09b", titre: "Le retardataire aux tarāwīḥ", titre_ar: "وَخَفَّفَ مَسْبُوقُهَا ثَانِيَتَهُ وَلَحِقَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 315 */
+                { id: "sal-01-11-10", titre: "Les sourates du shafʿ et du witr", titre_ar: "وَقِرَاءَةُ شَفْعٍ بِسَبِّحْ وَالْكَافِرُونَ وَوَتْرٍ بِإِخْلَاصٍ وَمُعَوِّذَتَيْنِ" }, /* t. 2, p. 71 */
+                { id: "sal-01-11-10b", titre: "Celui qui a une portion habituelle de Coran", titre_ar: "إلَّا لِمَنْ لَهُ حِزْبٌ فَمِنْهُ فِيهِمَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 315–316 */
+                { id: "sal-01-11-11", titre: "Le witr en fin de nuit, pour qui se réveille", titre_ar: "وَفِعْلُهُ لِمُنْتَبِهٍ آخِرَ اللَّيْلِ" }, /* t. 2, p. 71 */
+                { id: "sal-01-11-12", titre: "Ne pas refaire le witr fait tôt ; prier après le witr", titre_ar: "وَلَمْ يُعِدْهُ مُقَدِّمٌ ثُمَّ صَلَّى وَجَازَ" }, /* t. 2, p. 72 */
+                { id: "sal-01-11-13", titre: "Le witr après un shafʿ séparé par un salut", titre_ar: "وَعَقِيبَ شَفْعٍ مُنْفَصِلٍ عَنْهُ بِسَلَامٍ" }, /* t. 2, p. 72 ; « ص » sans « عَنْهُ », ajouté d'après al-Dardīr et le Mukhtaṣar seul */
+                { id: "sal-01-11-14", titre: "Sauf derrière un imam qui les enchaîne", titre_ar: "إلَّا لِاقْتِدَاءٍ بِوَاصِلٍ" }, /* t. 2, p. 73 */
+                { id: "sal-01-11-14b", titre: "Enchaîner le witr au shafʿ, ou ne prier qu'une rakʿa", titre_ar: "وَكُرِهَ وَصْلُهُ وَوَتْرٌ بِوَاحِدَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 316 */
+                { id: "sal-01-11-14c", titre: "Le second imam des tarāwīḥ qui ne reprend pas la lecture du premier", titre_ar: "وَقِرَاءَةُ ثَانٍ مِنْ غَيْرِ انْتِهَاءِ الْأَوَّلِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 316 */
+                { id: "sal-01-11-15", titre: "Lire dans le muṣḥaf pendant la prière", titre_ar: "وَنَظَرٌ بِمُصْحَفٍ فِي فَرْضٍ أَوْ أَثْنَاءِ نَفْلٍ لَا أَوَّلَهُ" }, /* t. 2, p. 73 ; « ص » : « وَنَظَرٌ بِمُصْحَفٍ فِي فَرْضٍ وَأَثْنَاءِ نَفْلٍ », la fin d'après al-Dardīr */
+                { id: "sal-01-11-16", titre: "Une surérogatoire en grand groupe, ou en un lieu fréquenté", titre_ar: "وَجَمْعٌ كَثِيرٌ لِنَفْلٍ أَوْ بِمَكَانٍ اُشْتُهِرَ وَإِلَّا فَلَا" }, /* t. 2, p. 73 ; « ص » jusqu'à « اُشْتُهِرَ » (al-Dardīr : « مُشْتَهَرٍ »), la fin d'après al-Dardīr */
+                { id: "sal-01-11-17", titre: "Parler après la prière du ṣubḥ, avant le lever du soleil", titre_ar: "وَكَلَامٌ بَعْدَ صَلَاةِ صُبْحٍ لِقُرْبِ الطُّلُوعِ لَا بَعْدَ فَجْرٍ" }, /* t. 2, p. 74 ; « ص » jusqu'à « الطُّلُوعِ », la fin d'après al-Dardīr */
+                { id: "sal-01-11-18", titre: "S'allonger entre les deux rakʿa du fajr et le ṣubḥ", titre_ar: "وَضِجْعَةٌ بَيْنَ صُبْحٍ وَرَكْعَتَيْ الْفَجْرِ" }, /* t. 2, p. 75 */
+                { id: "sal-01-11-19", titre: "Le witr, la plus appuyée des sunan ; puis l'ʿīd, l'éclipse et la demande de pluie", titre_ar: "وَالْوَتْرُ سُنَّةٌ آكَدُ ثُمَّ عِيدٌ ثُمَّ كُسُوفٌ ثُمَّ اسْتِسْقَاءٌ" }, /* t. 2, p. 75 */
+                { id: "sal-01-11-20", titre: "Le temps choisi du witr", titre_ar: "وَوَقْتُهُ بَعْدَ عِشَاءٍ صَحِيحَةٍ وَشَفَقٍ لِلْفَجْرِ" }, /* t. 2, p. 75 */
+                { id: "sal-01-11-21", titre: "Le temps de nécessité du witr", titre_ar: "وَضَرُورِيُّهُ لِلصُّبْحِ" }, /* t. 2, p. 76 ; « ص » : « وَضَرُورِيَّةٌ » ; lu « وَضَرُورِيُّهُ » d'après al-Dardīr et le Mukhtaṣar seul (n° 1173) */
+                { id: "sal-01-11-22", titre: "Interrompre le ṣubḥ pour un witr oublié", titre_ar: "وَنُدِبَ قَطْعُهَا لِفَذٍّ لَا مُؤْتَمٍّ وَفِي الْإِمَامِ رِوَايَتَانِ" }, /* t. 2, p. 76 */
+                { id: "sal-01-11-23", titre: "Peu de temps avant la fin du temps : laisser ou non le witr", titre_ar: "وَإِنْ لَمْ يَتَّسِعْ الْوَقْتُ إلَّا لِرَكْعَتَيْنِ تَرَكَهُ لَا لِثَلَاثٍ" }, /* t. 2, p. 77 */
+                { id: "sal-01-11-24", titre: "Assez de temps pour cinq rakʿa : le shafʿ aussi", titre_ar: "وَلِخَمْسٍ صَلَّى الشَّفْعَ وَلَوْ قَدَّمَ" }, /* t. 2, p. 78 */
+                { id: "sal-01-11-25", titre: "Assez de temps pour sept rakʿa : les deux rakʿa du fajr aussi", titre_ar: "وَلِسَبْعٍ زَادَ الْفَجْرَ" }, /* t. 2, p. 78 */
+                { id: "sal-01-11-26", titre: "Les deux rakʿa du fajr : une raghība qui demande une intention propre", titre_ar: "وَهِيَ رَغِيبَةٌ تَفْتَقِرُ لِنِيَّةٍ تَخُصُّهَا" }, /* t. 2, p. 78 */
+                { id: "sal-01-11-27", titre: "Les deux rakʿa du fajr commencées avant l'aube", titre_ar: "وَلَا تُجْزِئُ إنْ تَبَيَّنَ تَقَدُّمُ إحْرَامِهَا لِلْفَجْرِ وَلَوْ بِتَحَرٍّ" }, /* t. 2, p. 79 */
+                { id: "sal-01-11-27b", titre: "N'y lire que la Fātiḥa", titre_ar: "وَنُدِبَ الِاقْتِصَارُ عَلَى الْفَاتِحَةِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 318 */
+                { id: "sal-01-11-27c", titre: "Les prier à la mosquée", titre_ar: "وَإِيقَاعُهَا بِمَسْجِدٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 318 */
+                { id: "sal-01-11-28", titre: "Elles tiennent lieu de salutation de la mosquée", titre_ar: "وَنَابَتْ عَنْ التَّحِيَّةِ" }, /* t. 2, p. 79 */
+                { id: "sal-01-11-29", titre: "Les avoir priées chez soi, puis venir à la mosquée", titre_ar: "وَإِنْ فَعَلَهَا بِبَيْتِهِ لَمْ يَرْكَعْ" }, /* t. 2, p. 79 */
+                { id: "sal-01-11-30", titre: "Seules les deux rakʿa du fajr se rattrapent, jusqu'au zénith", titre_ar: "وَلَا يَقْضِي غَيْرَ فَرْضٍ إلَّا هِيَ فَلِلزَّوَالِ" }, /* t. 2, p. 79 */
+                { id: "sal-01-11-31", titre: "L'iqāma du ṣubḥ avant les deux rakʿa du fajr", titre_ar: "وَإِنْ أُقِيمَتْ الصُّبْحُ وَهُوَ بِمَسْجِدٍ تَرَكَهَا وَخَارِجَهُ رَكَعَهَا إنْ لَمْ يَخَفْ فَوَاتَ رَكْعَةٍ" }, /* t. 2, p. 80 */
+                { id: "sal-01-11-32", titre: "Beaucoup de rakʿa, ou de longues stations debout ?", titre_ar: "وَهَلْ الْأَفْضَلُ كَثْرَةُ السُّجُودِ أَوْ طُولُ الْقِيَامِ قَوْلَانِ" } /* t. 2, p. 81 */
               ]
             }
           ]

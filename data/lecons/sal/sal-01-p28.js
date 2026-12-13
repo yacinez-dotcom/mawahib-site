@@ -1,7 +1,8 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 28 — v28.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 28 — v28.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : suite du faṣl sal-01-10 (« فَصْلٌ سَجَدَ بِشَرْطِ الصَّلَاةِ » : la prosternation de récitation) — t. 2, p. 64 et suivantes.
+   Cette partie : suite du faṣl sal-01-10 (« فَصْلٌ سَجَدَ بِشَرْطِ الصَّلَاةِ » : la prosternation de récitation) — t. 2, p. 64 et suivantes ;
+   puis faṣl sal-01-11 (« فَصْلٌ نَدْبُ نَفْلٍ » : les prières surérogatoires) — t. 2, p. 66 et suivantes.
    v28.0 : unité 156 — sal-01-10-09, -09b, -10, -11, -12, -13, -13b, -13c (Mawāhib, t. 2, p. 64–65 ; al-Dardīr / al-Dasūqī,
            t. 1, p. 309–311) (2026-12-12) ; nouvelle partie : sal-01-p27.js est figé à ≈ 117 Ko ; 09b, 13b, 13c d'après al-Dardīr
            (segments absents du « ص », n° 1164) ; témoins : al-Kharashī et al-ʿAdawī (91/352–354), al-Mawwāq (21611/550–552) ;
@@ -9,6 +10,9 @@
    v28.1 : unité 157 — sal-01-10-13d, -14, -14b, -14c et synthèse sal-01-10-syn (Mawāhib, t. 2, p. 65–66 ; al-Dardīr / al-Dasūqī,
            t. 1, p. 311–312) (2026-12-12) ; fin du faṣl sal-01-10 ; 13d, 14b, 14c d'après al-Dardīr (n° 1164) ;
            témoins : al-Kharashī et al-ʿAdawī (91/354–355), al-Mawwāq (21611/544, 552–553) ; anomalie n° 1172.
+   v28.2 : unité 158 — sal-01-11-01, -02, -03, -04, -04b, -05, -05b, -05c (Mawāhib, t. 2, p. 66–69 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 312–314) (2026-12-12) ; début du faṣl sal-01-11 ; 04b, 05b, 05c d'après al-Dardīr (n° 1164) ;
+           témoins : al-Kharashī et al-ʿAdawī (91/356–360), al-Mawwāq (21611/553–558).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 156 */
@@ -681,6 +685,420 @@ App.data.ajouterFiches([
         bonne: 1,
         explication: "Voir la fiche 14." }
     ]
-  }
+  },
   /* FIN-UNITE-157 */
+  /* Unité 158 */
+  {
+    id: "sal-01-11-01",
+    kitab: "sal", bab: "01", fasl: "11", ordre: 1,
+    titre: "Les prières surérogatoires sont recommandées",
+    titre_ar: "نَدْبُ نَفْلٍ",
+    objectif: "Savoir que les prières surérogatoires sont recommandées, et quand les faire avant l'obligatoire.",
+    matn: "نَدْبُ نَفْلٍ",
+    regle_pratique: "Prier des surérogatoires est recommandé, à tout moment où la prière surérogatoire est permise ; si le temps de l'obligatoire est court, on commence par l'obligatoire.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Pas de péché à les laisser ; si le temps de l'obligatoire est court, une surérogatoire avant elle n'est pas permise (al-Bājī, par al-Ḥaṭṭāb)."
+    },
+    explication: "« نَدْبُ » : être recommandé, مَنْدُوب (mandoûb). « نَفْلٍ » : al-Ḥaṭṭāb pense que Khalīl prend ici le mot نَفْل (nafl) dans son sens de la langue : « وَهُوَ الزِّيَادَةُ لَا النَّفَلُ الَّذِي تَقَدَّمَ أَنَّهُ مِنْ أَقْسَامِ الْمَنْدُوبِ » ; donc les prières qui s'ajoutent aux obligatoires et aux sunan appuyées « فَحُكْمُهُ النَّدْبُ أَيْ الِاسْتِحْبَابُ ».\n\nAl-Dardīr : « فِي كُلِّ وَقْتٍ يَحِلُّ فِيهِ ». Al-Dasūqī : le nafl, dans la langue, est l'ajout ; ici, ce qui s'ajoute à l'obligatoire, à la sunna et à la رَغِيبَة (raghîba), puisque Khalīl les cite ensuite.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "Celui qui entre dans une mosquée où l'on a déjà prié peut faire une surérogatoire avant l'obligatoire « إنْ كَانَ فِي بَقِيَّةٍ مِنْ الْوَقْتِ » ; Ibn ʿUmar commençait par l'obligatoire.", statut: "non_precise" },
+      { auteur: "al-Bājī (par al-Ḥaṭṭāb)", avis: "Si le temps est court, on commence par l'obligatoire ; s'il est large, on a le choix, et commencer par l'obligatoire « وَهُوَ الْأَظْهَرُ مِنْ فِعْلِ ابْنِ عُمَرَ ».", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī, al-Qabas (par al-Ḥaṭṭāb, d'après at-Tawḍīḥ)", avis: "« وَالْأَفْضَلُ لِلْمُنْفَرِدِ تَقْدِيمُ الْفَرْضِ عَلَى النَّفْلِ ثُمَّ يَتَنَفَّلُ بَعْدَ الصَّلَاةِ » ; at-Tawḍīḥ le restreint aux prières après lesquelles la surérogatoire est permise, non le ʿaṣr et le ṣubḥ.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājj, Manāsik (par al-Ḥaṭṭāb)", avis: "Faire la surérogatoire avant l'obligatoire, puis l'obligatoire dans son temps, est mieux.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « نُدِبَ نَفْلٌ » « فِي كُلِّ وَقْتٍ يَحِلُّ فِيهِ ».",
+    tarjih_hattab: "Il conclut des propos cités « أَنَّ الْأَوْلَى تَقْدِيمُ الْفَرِيضَةِ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après la Mudawwana — celui qui se souvient d'une prière qu'il doit encore « فَلَا يَتَنَفَّلُ قَبْلَهَا وَلْيَبْدَأْ بِهَا », sauf si le temps est large ; Ibn Rushd : il ne fait aucune surérogatoire « إلَّا وَتْرَ لَيْلَتِهِ وَفَجْرَ يَوْمِهِ » ; Ibn al-ʿArabī : il peut en faire."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr (« فِي كُلِّ وَقْتٍ يَحِلُّ فِيهِ ») et al-Dasūqī suivent al-Ḥaṭṭāb : le nafl recommandé est ce qui s'ajoute aux obligatoires et aux sunan."
+    ],
+    exemple: "Karim arrive à la mosquée pour le ẓuhr : le temps est large, il peut prier des surérogatoires avant ; mais il est préférable de commencer par l'obligatoire. S'il ne reste que le temps du ẓuhr, il le prie tout de suite.",
+    erreurs_frequentes: [
+      "Croire qu'on peut prier une surérogatoire alors que le temps de l'obligatoire est sur le point de finir.",
+      "Prier des surérogatoires à un moment où elles sont défendues.",
+      "Croire qu'on pèche en laissant une surérogatoire."
+    ],
+    termes: [
+      { ar: "نَفْل", translit: "nafl", def: "Prière ou œuvre surérogatoire (pluriel نَوَافِل) ; chez al-Dardīr, ici, tout ce qui n'est pas obligatoire." },
+      { ar: "مَنْدُوب", translit: "mandoûb", def: "Recommandé. Chez Khalīl : synonyme de mustaḥabb." },
+      { ar: "رَغِيبَة", translit: "raghîba", def: "Singulier de raghāʾib ; chez Ibn Bashīr, autre nom de la faḍīla." }
+    ],
+    quiz: [
+      { q: "Quel est le statut des prières surérogatoires ?", choix: ["Recommandées", "Obligatoires", "Réprouvées", "Interdites"], bonne: 0, explication: "« فَحُكْمُهُ النَّدْبُ أَيْ الِاسْتِحْبَابُ »." },
+      { q: "Mise en situation : Karim arrive au ẓuhr ; il ne reste que le temps de l'obligatoire. Que fait-il ?", choix: ["Il prie d'abord des surérogatoires", "Il attend le ʿaṣr", "Il prie le ẓuhr tout de suite", "Il prie deux rakʿa de salutation"], bonne: 2, explication: "Al-Bājī : si le temps est court, on commence par l'obligatoire, et une surérogatoire avant elle n'est pas permise." },
+      { q: "Quand le temps est large, qu'est-il préférable de faire, d'après al-Ḥaṭṭāb ?", choix: ["Attendre la fin du temps", "Commencer par une longue surérogatoire", "Ne pas faire de surérogatoire du tout", "Commencer par l'obligatoire"], bonne: 3, explication: "« أَنَّ الْأَوْلَى تَقْدِيمُ الْفَرِيضَةِ »." },
+      { q: "Selon Ibn Rushd, celui qui doit encore des prières manquées…", choix: ["prie toutes les surérogatoires", "ne fait aucune surérogatoire, sauf le witr de sa nuit et le fajr de son jour", "ne prie que le ḍuḥā", "ne prie plus rien"], bonne: 1, explication: "« إلَّا وَتْرَ لَيْلَتِهِ وَفَجْرَ يَوْمِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "66–67" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 312 (Shamela 21604, page 311) ; témoins : al-Kharashī (91/356–357) ; al-Mawwāq (21611/553)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-11-02",
+    kitab: "sal", bab: "01", fasl: "11", ordre: 2,
+    titre: "Les surérogatoires plus appuyées, avant ou après certaines prières",
+    titre_ar: "وَتَأَكَّدَ بَعْدَ مَغْرِبٍ كَظُهْرٍ وَقَبْلَهَا كَعَصْرٍ بِلَا حَدٍّ",
+    objectif: "Connaître les moments où la surérogatoire est plus fortement recommandée, et savoir qu'elle n'a pas de nombre fixe.",
+    matn: "وَتَأَكَّدَ بَعْدَ مَغْرِبٍ كَظُهْرٍ وَقَبْلَهَا كَعَصْرٍ بِلَا حَدٍّ",
+    regle_pratique: "La surérogatoire est plus fortement recommandée après le maghrib, après et avant le ẓuhr, et avant le ʿaṣr (si le temps est large) ; il n'y a pas de nombre fixe : deux, quatre ou six rakʿa conviennent.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Pas de péché à les laisser ; avant le ʿaṣr, si le temps n'est pas large, elle est interdite (al-Dasūqī)."
+    },
+    explication: "« وَتَأَكَّدَ » : la recommandation devient plus forte. « بَعْدَ مَغْرِبٍ » : al-Dardīr : après le maghrib « وَبَعْدَ الذِّكْرِ الْوَارِدِ ». « كَظُهْرٍ » : de même après le ẓuhr ; « وَقَبْلَهَا » : et avant lui ; « كَعَصْرٍ » : comme avant le ʿaṣr ; al-Dasūqī : « أَيْ إنْ كَانَ الْوَقْتُ مُتَّسِعًا وَإِلَّا مُنِعَ ».\n\n« بِلَا حَدٍّ » : sans nombre qui conditionne la recommandation ; al-Dardīr : « بَلْ يَأْتِي بِرَكْعَتَيْنِ وَبِأَرْبَعٍ وَبِسِتٍّ وَإِنْ كَانَ الْأَكْمَلُ مَا وَرَدَ مِنْ أَرْبَعٍ قَبْلَ الظُّهْرِ وَأَرْبَعٍ بَعْدَهَا وَأَرْبَعٍ قَبْلَ الْعَصْرِ وَسِتٍّ بَعْدَ الْمَغْرِبِ ». Al-Kharashī : les nombres des hadiths « لَيْسَتْ لِلتَّحْدِيدِ ».\n\nCe sont les رَوَاتِب (rawâtib).",
+    aqwal: [
+      { auteur: "Mālik (la Mudawwana, par al-Mawwāq)", avis: "« لَمْ يُوَقِّتْ مَالِكٌ قَبْلَ الصَّلَاةِ وَلَا بَعْدَهَا رُكُوعًا مَعْلُومًا ».", statut: "non_precise" },
+      { auteur: "« al-Shaykh » (par al-Mawwāq)", avis: "Quatre rakʿa après le ẓuhr, de deux en deux, de même avant lui et avant le ʿaṣr ; deux après le maghrib ; la Risāla : six « فَحَسَنٌ » ; Ibn al-Jallāb : les deux après le maghrib sont recommandées comme celles du fajr.", statut: "non_precise" },
+      { auteur: "ʿAj (par al-Dasūqī)", avis: "Les surérogatoires d'avant la prière ne sont demandées qu'au groupe qui en attend d'autres ; le priant seul commence par l'obligatoire.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « بِلَا حَدٍّ » ; al-Dasūqī : les surérogatoires d'avant la prière sont demandées à tout priant quand le temps est large.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb — Khalīl ne cite pas le ʿishāʾ, car il en parle avec le shafʿ et le witr ; avant le ʿishāʾ, rien de précis n'est rapporté, mais il y a le hadith « entre chaque deux appels, une prière » ; le maghrib en est excepté « عَلَى الْمَشْهُورِ ».",
+      "Al-Ḥaṭṭāb — après le ṣubḥ, pas de surérogatoire ; avant lui, seulement les deux rakʿa du fajr.",
+      "Al-Ḥaṭṭāb, d'après al-Madkhal — prier ces surérogatoires à la mosquée est mieux, sauf après le vendredi et après le maghrib, que le Prophète faisait chez lui.",
+      "Al-Kharashī, d'après Ibn ʿArafa — ne pas les prier avec l'intention de réparer l'obligatoire : « وَلَيْسَ مِنْ عَمَلِ النَّاسِ أَنْ يَتَنَفَّلَ وَيَقُولَ: أَخَافُ أَنِّي نَقَصْتُ مِنْ الْفَرَائِضِ » ; al-Dasūqī : « لَكِنَّهُ يُكْرَهُ نِيَّةُ الْجَبْرِ بِهِ »."
+    ],
+    divergences: [
+      "Divergence — les surérogatoires d'avant la prière : al-Dasūqī, avec al-Ḥaṭṭāb (« كَمَا مَرَّ عَنْ ح »), les demande à tout priant quand le temps est large ; ʿAj seulement au groupe qui en attend d'autres."
+    ],
+    exemple: "Après le maghrib et ses invocations, Yanis prie deux rakʿa ; un autre soir, il en prie six. Les deux font bien : il n'y a pas de nombre imposé.",
+    erreurs_frequentes: [
+      "Croire que la surérogatoire est perdue si l'on ne fait pas exactement quatre rakʿa.",
+      "Prier une surérogatoire avant le ʿaṣr quand le temps ne le permet plus.",
+      "Prier ces surérogatoires avec l'intention de réparer les fautes de l'obligatoire."
+    ],
+    termes: [
+      { ar: "رَوَاتِب", translit: "rawâtib", def: "Surérogatoires régulières attachées aux prières, comme les quatre rakʿas avant le ẓuhr (al-Dardīr)." }
+    ],
+    quiz: [
+      { q: "Après quelle prière la surérogatoire est-elle plus fortement recommandée, selon le matn ?", choix: ["Le ṣubḥ", "Le ʿaṣr", "Le maghrib", "Aucune"], bonne: 2, explication: "« وَتَأَكَّدَ بَعْدَ مَغْرِبٍ »." },
+      { q: "Mise en situation : Yanis prie deux rakʿa après le maghrib au lieu de six. Selon al-Dardīr…", choix: ["il a fait la recommandation", "il a perdu la recommandation", "sa prière est réprouvée", "il doit compléter à six"], bonne: 0, explication: "« بَلْ يَأْتِي بِرَكْعَتَيْنِ وَبِأَرْبَعٍ وَبِسِتٍّ »." },
+      { q: "Avant le ʿaṣr, la surérogatoire est demandée…", choix: ["toujours", "si le temps est large", "jamais", "seulement le vendredi"], bonne: 1, explication: "« أَيْ إنْ كَانَ الْوَقْتُ مُتَّسِعًا وَإِلَّا مُنِعَ »." },
+      { q: "Que dit Mālik, selon la Mudawwana ?", choix: ["Quatre rakʿa exactement avant le ẓuhr", "Six rakʿa après le maghrib", "Deux rakʿa avant le ʿaṣr", "Il n'a pas fixé de nombre de rakʿa avant ou après la prière"], bonne: 3, explication: "« لَمْ يُوَقِّتْ مَالِكٌ قَبْلَ الصَّلَاةِ وَلَا بَعْدَهَا رُكُوعًا مَعْلُومًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "66–67" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 312–313 (Shamela 21604, pages 311–312) ; témoins : al-Kharashī (91/357) ; al-Mawwāq (21611/553–554)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-11-03",
+    kitab: "sal", bab: "01", fasl: "11", ordre: 3,
+    titre: "La prière du ḍuḥā",
+    titre_ar: "وَالضُّحَى",
+    objectif: "Connaître le rang, le nombre de rakʿa et le temps de la prière du ḍuḥā.",
+    matn: "وَالضُّحَى",
+    regle_pratique: "La prière du ḍuḥā est une surérogatoire fortement recommandée : au moins deux rakʿa, au plus huit selon l'école ; on la prie entre le moment où la surérogatoire redevient permise après le lever du soleil et le zénith ; qui la laisse ne pèche pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Aucun : « وَمَنْ تَرَكَهَا فَلَا إثْمَ عَلَيْهِ، وَلَا حَرَجَ » (al-Ḥaṭṭāb)."
+    },
+    explication: "« وَالضُّحَى » : al-Kharashī et al-Dasūqī le rattachent à « تَأَكَّدَ » : le الضُّحَى (aḍ-ḍouḥâ) fait partie des surérogatoires appuyées ; al-Kharashī : « فَهُوَ أَرْفَعُ مِنْ النَّفْلِ ».\n\nAl-Dardīr : « وَأَقَلُّهُ رَكْعَتَانِ وَأَوْسَطُهُ سِتٌّ وَأَكْثَرُهُ ثَمَانِيَةٌ وَكُرِهَ مَا زَادَ عَلَيْهَا وَوَقْتُهُ مِنْ حِلِّ النَّافِلَةِ لِلزَّوَالِ ».\n\nAl-Ḥaṭṭāb : son temps commence quand le soleil est monté et blanc et que sa rougeur est partie, et finit au زَوَال (zawâl) (al-Jazūlī et Zarrūq) ; le mieux : quand le soleil est à l'est comme il est à l'ouest au temps du ʿaṣr.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb, d'après at-Tawḍīḥ)", avis: "« وَأَكْثَرُ الضُّحَى ثَمَانِ رَكَعَاتٍ، وَأَقَلُّهُ رَكْعَتَانِ ».", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (par al-Ḥaṭṭāb)", avis: "Huit rakʿa ; les récits varient de deux à douze.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī (par al-Kharashī ; al-Mawwāq)", avis: "Le ḍuḥā compte parmi les surérogatoires les plus appuyées.", statut: "non_precise" },
+      { auteur: "at-Talqīn et la Risāla (par Ibn ʿArafa, dans al-Mawwāq)", avis: "« أَنَّ صَلَاةَ الضُّحَى نَافِلَةٌ ».", statut: "non_precise" },
+      { auteur: "Abū ʿUmar (par al-Mawwāq)", avis: "Une faḍīla, de huit rakʿa ; elle a aussi été comptée parmi les sunan.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « وَأَقَلُّهُ رَكْعَتَانِ وَأَوْسَطُهُ سِتٌّ وَأَكْثَرُهُ ثَمَانِيَةٌ » ; « وَوَقْتُهُ مِنْ حِلِّ النَّافِلَةِ لِلزَّوَالِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb — croyance répandue chez les gens que qui prie le ḍuḥā doit le faire toujours, sinon il deviendra aveugle : « وَذَلِكَ بَاطِلٌ » ; son statut est celui des autres surérogatoires, on aime la régularité, mais « وَمَنْ تَرَكَهَا فَلَا إثْمَ عَلَيْهِ، وَلَا حَرَجَ ».",
+      "Al-Ḥaṭṭāb, d'après al-Ikmāl — ʿĀʾisha aurait nié le ḍuḥā ; on concilie : elle niait la façon habituelle des gens (huit rakʿa), le Prophète en priant quatre, puis davantage s'il le voulait."
+    ],
+    divergences: [
+      "Divergence — au-delà de huit rakʿa : al-Dardīr : réprouvé ; al-Dasūqī, d'après Bannānī : c'est l'avis de ʿAj et il n'est pas apparent, « وَالصَّوَابُ كَمَا قَالَ الْبَاجِيُّ أَنَّهَا لَا تَنْحَصِرُ فِي عَدَدٍ » ; huit est le plus grand nombre rapporté.",
+      "Point à comparer — « six, la moyenne » : al-Dasūqī : « مَشْهُورٌ مَبْنِيٌّ عَلَى ضَعِيفٍ », celui qui fait de douze le maximum."
+    ],
+    exemple: "Un matin de congé, quand le soleil est bien monté, Leïla prie quatre rakʿa de ḍuḥā. Le lendemain elle n'a pas le temps et ne le prie pas : elle n'a rien à se reprocher.",
+    erreurs_frequentes: [
+      "Croire qu'il faut prier le ḍuḥā tous les jours une fois qu'on a commencé, sous peine d'un malheur.",
+      "Le prier juste au lever du soleil, avant qu'il soit monté.",
+      "Croire qu'il faut toujours prier huit rakʿa."
+    ],
+    termes: [
+      { ar: "الضُّحَى", translit: "aḍ-ḍouḥâ", def: "La matinée, quand le soleil est monté ; la prière surérogatoire faite à ce moment (al-Kharashī)." },
+      { ar: "زَوَال", translit: "zawâl", def: "Déclin du soleil : le moment où il quitte le milieu du ciel vers l'ouest ; il marque l'entrée du ẓuhr." }
+    ],
+    quiz: [
+      { q: "Combien de rakʿa compte au moins la prière du ḍuḥā ?", choix: ["Une", "Deux", "Quatre", "Huit"], bonne: 1, explication: "« وَأَقَلُّهُ رَكْعَتَانِ »." },
+      { q: "Mise en situation : Leïla a prié le ḍuḥā hier mais pas aujourd'hui. Selon al-Ḥaṭṭāb…", choix: ["elle doit le rattraper", "elle a péché", "elle doit faire une prosternation d'oubli", "elle n'a ni péché ni faute"], bonne: 3, explication: "« وَمَنْ تَرَكَهَا فَلَا إثْمَ عَلَيْهِ، وَلَا حَرَجَ »." },
+      { q: "Jusqu'à quand peut-on prier le ḍuḥā ?", choix: ["Jusqu'au zénith", "Jusqu'au ʿaṣr", "Jusqu'au maghrib", "Jusqu'au lever du soleil"], bonne: 0, explication: "« وَوَقْتُهُ مِنْ حِلِّ النَّافِلَةِ لِلزَّوَالِ »." },
+      { q: "Selon al-Dardīr, prier plus de huit rakʿa de ḍuḥā est…", choix: ["le mieux", "obligatoire", "réprouvé", "nul"], bonne: 2, explication: "« وَكُرِهَ مَا زَادَ عَلَيْهَا » ; al-Dasūqī rapporte un avis contraire d'après al-Bājī." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "67–68" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 313 (Shamela 21604, pages 311–312) ; témoins : al-Kharashī (91/357–358) ; al-Mawwāq (21611/554–555)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-11-04",
+    kitab: "sal", bab: "01", fasl: "11", ordre: 4,
+    titre: "Voix basse le jour, voix haute la nuit",
+    titre_ar: "وَسِرٌّ بِهِ نَهَارًا وَجَهْرٌ لَيْلًا",
+    objectif: "Savoir à quelle voix lire dans les surérogatoires du jour et de la nuit.",
+    matn: "وَسِرٌّ بِهِ نَهَارًا وَجَهْرٌ لَيْلًا",
+    regle_pratique: "Dans les surérogatoires, il est recommandé de lire à voix basse le jour et à voix haute la nuit, sans gêner quelqu'un qui prie à côté ; lire à voix basse la nuit est permis.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Lire à voix haute le jour : deux avis, réprouvé ou seulement contraire au mieux (al-Dardīr ; al-Dasūqī) ; à voix basse la nuit : permis."
+    },
+    explication: "« وَسِرٌّ بِهِ نَهَارًا » : le سِرّ (sirr) dans la surérogatoire du jour ; al-Dardīr : « وَفِي كَرَاهَةِ الْجَهْرِ بِهِ قَوْلَانِ مَا عَدَا الْوِرْدَ إذَا صَلَّاهُ نَهَارًا فَإِنَّهُ يَجْهَرُ بِهِ نَظَرًا لِأَصْلِهِ ». Le وِرْد (wird) de la nuit, fait le jour, garde la voix haute.\n\n« وَجَهْرٌ لَيْلًا » : le جَهْر (jahr) la nuit ; al-Dardīr : « مَا لَمْ يُشَوِّشْ عَلَى مُصَلٍّ آخَرَ وَالسِّرُّ بِهِ جَائِزٌ ». Al-Dasūqī : « بِمَعْنَى أَنَّهُ خِلَافُ الْأَوْلَى ».\n\nAl-Ḥaṭṭāb : le witr entre dans cette règle ; la Risāla : « ثُمَّ تُصَلِّي الشَّفْعَ وَالْوِتْرِ جَهْرًا ».",
+    aqwal: [
+      { auteur: "Avis rapportés sans attribution (al-Dardīr ; al-Kharashī)", avis: "Lire à voix haute le jour est réprouvé, ou seulement contraire au mieux (al-Dasūqī).", statut: "non_precise" },
+      { auteur: "La Risāla (par al-Mawwāq)", avis: "« وَإِنْ جَهَرَ فِي النَّهَارِ فِي نَفْلِهِ فَذَلِكَ وَاسِعٌ ».", statut: "non_precise" },
+      { auteur: "Samāʿ d'Ashhab et d'Ibn al-Qāsim (par Ibn ʿArafa, dans al-Mawwāq)", avis: "Ashhab : pas de mal à élever la voix dans sa prière chez soi, seul ; Ibn al-Qāsim : c'est recommandé ; Ibn Rushd : pour celui dont l'état est bon, afin qu'on le suive.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « مَا لَمْ يُشَوِّشْ عَلَى مُصَلٍّ آخَرَ وَالسِّرُّ بِهِ جَائِزٌ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb — al-Māzarī compte le witr parmi les lieux de la voix haute « إلَّا لِمَانِعٍ » (voir la fiche 04b).",
+      "Al-Kharashī — raisons rapportées de la voix haute la nuit : avertir les passants dans l'obscurité qu'on prie là, et lire quand les mécréants qui raillaient le Coran dorment."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī et al-Mawwāq : voix haute la nuit, sauf si elle gêne un autre priant ; Ibn Rushd (par al-Mawwāq) : « لَا يَجُوزُ لِمُصَلٍّ بِالْمَسْجِدِ إلَى جَنْبِهِ مُصَلٍّ رَفْعُ صَوْتِهِ بِالْقِرَاءَةِ »."
+    ],
+    exemple: "La nuit, seul chez lui, Ilyes lit à voix haute dans ses deux rakʿa. À la mosquée, un frère prie à côté : il baisse la voix pour ne pas le gêner.",
+    erreurs_frequentes: [
+      "Lire fort la nuit à côté d'un autre qui prie.",
+      "Croire que lire à voix basse la nuit est interdit.",
+      "Lire à voix haute dans les surérogatoires du jour comme si c'était la règle."
+    ],
+    termes: [
+      { ar: "سِرّ", translit: "sirr", def: "Récitation à voix basse : au moins remuer la langue, au plus s'entendre soi-même." },
+      { ar: "جَهْر", translit: "jahr", def: "Dire à voix haute ; ainsi la iqāma faite pour un groupe." },
+      { ar: "وِرْد", translit: "wird", def: "Part habituelle de prière (ou de lecture) que l'on fait la nuit ; on l'appelle aussi « ḥizb »." }
+    ],
+    quiz: [
+      { q: "Dans une surérogatoire de la nuit, qu'est-il recommandé ?", choix: ["Lire à voix haute", "Ne rien lire", "Lire à voix basse", "Lire seulement la Fātiḥa"], bonne: 0, explication: "« وَجَهْرٌ لَيْلًا »." },
+      { q: "Mise en situation : à la mosquée, la nuit, un frère prie à côté d'Ilyes. Que fait Ilyes ?", choix: ["Il change de qibla", "Il lit plus fort", "Il arrête sa prière", "Il baisse la voix pour ne pas le gêner"], bonne: 3, explication: "« مَا لَمْ يُشَوِّشْ عَلَى مُصَلٍّ آخَرَ »." },
+      { q: "Ilyes prie le jour son wird habituel de la nuit. À quelle voix lit-il ?", choix: ["À voix basse, comme les prières du jour", "À voix haute, comme à son origine, la nuit", "Au choix, sans préférence", "Sans lire"], bonne: 1, explication: "« مَا عَدَا الْوِرْدَ إذَا صَلَّاهُ نَهَارًا فَإِنَّهُ يَجْهَرُ بِهِ نَظَرًا لِأَصْلِهِ »." },
+      { q: "Lire à voix basse dans une surérogatoire de la nuit est…", choix: ["interdit", "obligatoire", "permis", "annulant"], bonne: 2, explication: "« وَالسِّرُّ بِهِ جَائِزٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "68" },
+    alertes: [
+      "Le « ص » de Mawāhib ne donne que « وَجَهْرٌ لَيْلًا » ; le début d'après al-Dardīr, al-Kharashī et le Mukhtaṣar seul (11355/50).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 313 (Shamela 21604, pages 311–312) ; témoins : al-Kharashī (91/358) ; al-Mawwāq (21611/555–556)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-11-04b",
+    kitab: "sal", bab: "01", fasl: "11", ordre: 4,
+    titre: "La voix haute, plus appuyée dans le witr",
+    titre_ar: "وَتَأَكَّدَ بِوَتْرٍ",
+    objectif: "Savoir que la voix haute est plus fortement demandée dans le witr.",
+    matn: "وَتَأَكَّدَ بِوَتْرٍ",
+    regle_pratique: "La lecture à voix haute est plus fortement recommandée dans le witr, qu'on le prie la nuit ou après l'aube ; à la mosquée, celui qui le prie seul baisse la voix pour ne pas gêner les autres.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Selon al-Ibyānī : prosternation avant le salut si l'on a lu bas par oubli, prière à refaire si c'est exprès ou par ignorance ; avis jugé faible par ʿAbd al-Ḥaqq (al-Kharashī ; al-Mawwāq)."
+    },
+    explication: "« وَتَأَكَّدَ » : la voix haute est plus appuyée ; al-Kharashī : « أَيْ: وَتَأَكَّدَ الْجَهْرُ الْمَذْكُورُ قَبْلَهُ بِوِتْرٍ ». « بِوَتْرٍ » : dans le الْوِتْر (al-witr) ; al-Dasūqī : « سَوَاءٌ صَلَّاهُ لَيْلًا أَوْ بَعْدَ الْفَجْرِ ». Al-Dardīr ajoute : « وَعِيدٍ وَاسْتِسْقَاءٍ ».\n\nAl-Kharashī : le shafʿ entre déjà dans « وَجَهْرٌ لَيْلًا » ; la voix haute est plus appuyée dans le witr « لِأَجْلِ الْخِلَافِ الَّذِي فِيهِ ».",
+    aqwal: [
+      { auteur: "al-Ibyānī et Yaḥyā b. ʿUmar (par al-Mawwāq ; al-Ibyānī seul par al-Kharashī)", avis: "Au choix dans le shafʿ, imposée dans le witr : lue bas par oubli, prosternation avant le salut ; par ignorance, prière nulle.", statut: "qawl" },
+      { auteur: "ʿAbd al-Ḥaqq (par al-Mawwāq ; al-Kharashī)", avis: "Il juge faible la nullité : « وَاسْتَبْعَدَ عَبْدُ الْحَقِّ الْبُطْلَانَ ».", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "« قِيلَ لَا شَيْءَ عَلَيْهِ إنْ أَسَرَّ فِي الْوِتْرِ ».", statut: "qawl" },
+      { auteur: "al-Bājī (par al-Mawwāq ; al-Ḥaṭṭāb, d'après Ibn ʿArafa)", avis: "« يَجْهَرُ بِهِ الْإِمَامُ وَأَمَّا الْأَفْذَاذُ فِي الْمَسْجِدِ فَيُسِرُّونَهُ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « وَتَأَكَّدَ نَدْبُ الْجَهْرِ بِوَتْرٍ وَعِيدٍ وَاسْتِسْقَاءٍ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb — la Risāla fait prier le shafʿ et le witr à voix haute ; al-Māzarī compte le witr parmi les lieux de la voix haute « إلَّا لِمَانِعٍ » ; un maître avisé (sans doute al-Bājī) : l'imam lit à voix haute, et ceux qui font le witr à la mosquée lisent bas « لِئَلَّا يَجْهَرَ بَعْضُهُمْ عَلَى بَعْضٍ »."
+    ],
+    divergences: [
+      "Divergence — les autres sunan : al-Dardīr rend la voix haute aussi appuyée dans l'ʿīd et la demande de pluie ; al-Kharashī : d'après Khalīl, la voix haute dans les autres sunan, comme les deux ʿīd, n'est pas appuyée et suit la règle des autres surérogatoires.",
+      "Point à comparer — Ibn ʿAllāq (par al-Mawwāq) discute l'avis d'al-Bājī sur ceux qui prient seuls."
+    ],
+    exemple: "Au Ramadan, l'imam lit à voix haute dans le witr. Hamza, arrivé en retard, fait son witr seul dans un coin de la mosquée : il lit bas pour ne pas gêner les autres.",
+    erreurs_frequentes: [
+      "Lire le witr à voix basse quand on dirige la prière.",
+      "Lire fort son witr seul à la mosquée au milieu d'autres priants.",
+      "Croire que la voix haute ne vaut pour le witr que la nuit."
+    ],
+    termes: [
+      { ar: "الْوِتْر", translit: "al-witr", def: "Prière surérogatoire d'une seule rakʿa (al-Dardīr) ; à ne pas confondre avec « witr », nombre impair." },
+      { ar: "جَهْر", translit: "jahr", def: "Dire à voix haute ; ainsi la iqāma faite pour un groupe." }
+    ],
+    quiz: [
+      { q: "Dans quelle prière la voix haute est-elle plus fortement recommandée, selon le matn ?", choix: ["Le ḍuḥā", "Le witr", "La salutation de la mosquée", "Les deux rakʿa du fajr"], bonne: 1, explication: "« وَتَأَكَّدَ بِوَتْرٍ »." },
+      { q: "Mise en situation : Hamza fait son witr seul à la mosquée, entouré d'autres priants. Selon al-Bājī…", choix: ["il lit très fort", "il ne lit rien", "il lit à voix basse", "il attend que tous aient fini"], bonne: 2, explication: "« وَأَمَّا الْأَفْذَاذُ فِي الْمَسْجِدِ فَيُسِرُّونَهُ »." },
+      { q: "Selon al-Dasūqī, la voix haute dans le witr vaut…", choix: ["qu'on le prie la nuit ou après l'aube", "seulement la nuit", "seulement en groupe", "seulement au Ramadan"], bonne: 0, explication: "« سَوَاءٌ صَلَّاهُ لَيْلًا أَوْ بَعْدَ الْفَجْرِ »." },
+      { q: "Pourquoi la voix haute est-elle plus appuyée dans le witr, selon al-Kharashī ?", choix: ["Parce que le witr est obligatoire", "Parce que c'est la prière la plus longue", "Parce que l'imam l'a décidé", "À cause de la divergence à son sujet"], bonne: 3, explication: "« لِأَجْلِ الْخِلَافِ الَّذِي فِيهِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "313" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb n'en parle que sous « وَجَهْرٌ لَيْلًا » (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 313 (Shamela 21604, pages 311–312) ; témoins : al-Kharashī (91/358–359) ; al-Mawwāq (21611/556–557) ; Mawāhib, t. 2, p. 68."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-11-05",
+    kitab: "sal", bab: "01", fasl: "11", ordre: 5,
+    titre: "La salutation de la mosquée",
+    titre_ar: "وَتَحِيَّةُ مَسْجِدٍ",
+    objectif: "Savoir qui prie la salutation de la mosquée, quand, et ce qui la remplace aux moments défendus.",
+    matn: "وَتَحِيَّةُ مَسْجِدٍ",
+    regle_pratique: "Celui qui entre dans une mosquée avec ses ablutions, à un moment où la surérogatoire est permise, et veut s'y asseoir, prie de préférence deux rakʿa avant de s'asseoir ; s'asseoir avant est réprouvé et ne les fait pas tomber.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "S'asseoir avant elle est réprouvé, et elle reste demandée (al-Dardīr)."
+    },
+    explication: "« وَتَحِيَّةُ مَسْجِدٍ » : la تَحِيَّةُ الْمَسْجِدِ (taḥiyyatou l-masjid) ; al-Dardīr : « رَكْعَتَانِ لِدَاخِلٍ مُتَوَضِّئٍ وَقْتَ جَوَازٍ يُرِيدُ جُلُوسًا وَكُرِهَ الْجُلُوسُ قَبْلَهَا وَلَا تَسْقُطُ بِهِ ». Le mot « مَسْجِدٍ » est indéfini « لِيَعُمَّ مَسْجِدَ الْجُمُعَةِ وَغَيْرَهُ ».\n\nAl-Dardīr : « فَإِنْ تَكَرَّرَ دُخُولُهُ كَفَتْهُ الْأُولَى إنْ قَرُبَ رُجُوعُهُ عُرْفًا وَإِلَّا كَرَّرَهَا ». Al-Ḥaṭṭāb : un endroit qu'on a pris pour prier, sans être une mosquée, ne demande pas de salutation.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "« وَلَيْسَتْ بِوَاجِبَةٍ » ; ʿIyāḍ : une faḍīla.", statut: "non_precise" },
+      { auteur: "Ibn Farḥūn (par al-Ḥaṭṭāb)", avis: "Celui qui l'a priée, est sorti pour un besoin et revient bientôt « لَمْ يَلْزَمْهُ أَنْ يَرْكَعَ ثَانِيَةً ».", statut: "non_precise" },
+      { auteur: "Abū Muṣʿab (par al-Kharashī)", avis: "Celui qui entre souvent se contente de sa première.", statut: "non_precise" },
+      { auteur: "Ibn ʿĀshir (par al-Dasūqī)", avis: "Elle fait partie des surérogatoires appuyées.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « رَكْعَتَانِ لِدَاخِلٍ مُتَوَضِّئٍ وَقْتَ جَوَازٍ يُرِيدُ جُلُوسًا ».",
+    tarjih_hattab: "Il juge « حَسَنٌ » de dire, aux moments défendus, les quatre louanges quatre fois à la place de la salutation (d'après Zarrūq).",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Zarrūq — selon al-Ghazālī et d'autres, dire quatre fois « سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إلَهَ إلَّا اللَّهُ وَاَللَّهُ أَكْبَرُ » tient lieu de salutation ; an-Nawawī : à faire aux moments défendus ; al-Dasūqī : aussi au moment permis si l'on n'a pas ses ablutions ; avec les ablutions, au moment permis, il faut les deux rakʿa.",
+      "Al-Dasūqī — l'intention vise Dieu, non la mosquée : « تَحِيَّةُ الْمَسْجِدِ تَحِيَّةُ رَبِّ الْمَسْجِدِ ».",
+      "Al-Dasūqī, d'après al-ʿAdawī — on peut la prier là où l'on veut s'asseoir, même au fond ; selon un autre avis, le mieux est de la prier en entrant, puis d'aller où l'on veut s'asseoir ; Ibn ʿUmar ne cite que ce second avis."
+    ],
+    divergences: [
+      "Point à comparer — le rang : al-Dardīr la met parmi les simples recommandations (« وَنُدِبَ ») ; Ibn ʿĀshir (par al-Dasūqī) : « الصَّوَابُ عَطْفُهُ عَلَى مَا عُطِفَ عَلَيْهِ الضُّحَى », donc parmi les surérogatoires appuyées."
+    ],
+    exemple: "Sami entre à la mosquée avant l'iqāma du ʿishāʾ, avec ses ablutions, pour s'asseoir et attendre : il prie d'abord deux rakʿa. Après le ʿaṣr, moment défendu, il dit à la place quatre fois les quatre louanges.",
+    erreurs_frequentes: [
+      "S'asseoir d'abord en pensant que la salutation est alors perdue.",
+      "Prier deux rakʿa de salutation après le ʿaṣr, moment défendu.",
+      "Refaire la salutation à chaque fois qu'on ressort un instant et revient."
+    ],
+    termes: [
+      { ar: "تَحِيَّةُ الْمَسْجِدِ", translit: "taḥiyyatou l-masjid", def: "Salutation de la mosquée : deux rakʿa que prie, avant de s'asseoir, celui qui y entre avec ses ablutions à un moment permis (al-Dardīr)." },
+      { ar: "وَقْتُ نَهْيٍ", translit: "waqtou nahy", def: "Temps de défense : moment où la prière surérogatoire est interdite ou déconseillée." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Sami entre à la mosquée, avec ses ablutions, à un moment permis, pour s'asseoir. Que fait-il ?", choix: ["Il s'assoit directement", "Il prie quatre rakʿa", "Il prie deux rakʿa avant de s'asseoir", "Il fait une prosternation"], bonne: 2, explication: "« رَكْعَتَانِ لِدَاخِلٍ مُتَوَضِّئٍ وَقْتَ جَوَازٍ يُرِيدُ جُلُوسًا »." },
+      { q: "Sami s'est assis avant de prier la salutation. Selon al-Dardīr…", choix: ["c'est réprouvé, et elle reste demandée", "elle est perdue", "c'est sans importance", "il doit quitter la mosquée"], bonne: 0, explication: "« وَكُرِهَ الْجُلُوسُ قَبْلَهَا وَلَا تَسْقُطُ بِهِ »." },
+      { q: "Après le ʿaṣr (moment défendu), que peut dire celui qui entre, d'après al-Ḥaṭṭāb ?", choix: ["Rien du tout", "Deux rakʿa malgré tout", "Le adhān", "Quatre fois « soubḥâna Llâh, al-ḥamdou li-Llâh, lâ ilâha illa Llâh, Allâhou akbar »"], bonne: 3, explication: "An-Nawawī : « يَنْبَغِي أَنْ يَسْتَعْمِلَ ذَلِكَ فِي أَوْقَاتِ النَّهْيِ » ; al-Ḥaṭṭāb : « وَهُوَ حَسَنٌ »." },
+      { q: "Sami est sorti un instant pour un besoin et revient vite. Selon Ibn Farḥūn…", choix: ["il refait la salutation", "il n'est pas tenu de la refaire", "il prie quatre rakʿa", "il doit refaire ses ablutions"], bonne: 1, explication: "« لَمْ يَلْزَمْهُ أَنْ يَرْكَعَ ثَانِيَةً »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "68–69" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 313–314 (Shamela 21604, pages 312–313) ; témoins : al-Kharashī (91/359) ; al-Mawwāq (21611/557)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-11-05b",
+    kitab: "sal", bab: "01", fasl: "11", ordre: 5,
+    titre: "Celui qui ne fait que traverser la mosquée",
+    titre_ar: "وَجَازَ تَرْكُ مَارٍّ",
+    objectif: "Savoir si celui qui traverse une mosquée doit prier la salutation.",
+    matn: "وَجَازَ تَرْكُ مَارٍّ",
+    regle_pratique: "Celui qui ne fait que traverser la mosquée, sans vouloir s'y asseoir, peut ne pas prier la salutation ; traverser la mosquée est permis, tant qu'on n'en fait pas un passage fréquent.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Aucun pour le passant ; s'il prie, al-Kharashī en fait une surérogatoire simple."
+    },
+    explication: "« وَجَازَ » : il est permis. « تَرْكُ مَارٍّ » : que le مَارّ (mârr) laisse la salutation ; al-Kharashī : « أَيْ: وَهُوَ الَّذِي لَا يُرِيدُ الْجُلُوسَ ». Al-Mawwāq, d'après la Mudawwana : « جَائِزٌ لِلْمُجْتَازِ أَنْ يَمُرَّ فِي الْمَسْجِدِ وَلَا يَرْكَعَ، وَيُكْرَهُ لِغَيْرِهِ الْقُعُودُ دُونَ رُكُوعٍ ».\n\nAl-Kharashī et al-Dasūqī : la formule de Khalīl fait penser que le passant est concerné par la salutation et en est dispensé à cause de la peine ; mais Bahrām et Khalīl dans at-Tawḍīḥ disent qu'il n'est pas concerné, ce qui s'accorde avec la règle : elle n'est demandée qu'à celui qui entre pour s'asseoir.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq ; al-Kharashī)", avis: "Le passant peut traverser la mosquée sans prier ; s'asseoir sans prier est réprouvé pour les autres.", statut: "non_precise" },
+      { auteur: "Bahrām et at-Tawḍīḥ (par al-Kharashī ; al-Dasūqī)", avis: "« أَنَّ الْمَارَّ غَيْرُ مُخَاطَبٍ بِهَا ».", statut: "non_precise" },
+      { auteur: "Certains (par al-Kharashī ; al-Dasūqī)", avis: "Traverser la mosquée n'est permis que si ce n'est pas fréquent ; sinon interdit (al-Dasūqī : « أَيْ كُرِهَ »).", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « وَجَازَ تَرْكُ مَارٍّ بِالْمَسْجِدِ وَالتَّحِيَّةُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī — d'autres dispenses du même genre, à cause de la peine : le passant au marché ne salue pas chacun, etc.",
+      "Al-Dasūqī, d'après Bannānī — la salutation ne demande pas d'intention propre : « فَأَيُّ صَلَاةٍ وَقَعَتْ عِنْدَ دُخُولِ الْمَسْجِدِ فَهِيَ التَّحِيَّةُ »."
+    ],
+    divergences: [
+      "Point à comparer — la prière du passant : al-Kharashī : s'il la prie, « تَكُونُ مِنْ النَّفْلِ الْمُطْلَقِ » ; al-Dasūqī se demande s'il s'agit d'une surérogatoire simple ou de la salutation, puis, d'après Bannānī, toute prière faite en entrant est la salutation."
+    ],
+    exemple: "Pour aller plus vite à l'arrêt de bus, Nabil traverse la cour couverte de la mosquée sans s'arrêter : il n'a pas à prier la salutation. Mais il n'en fait pas son chemin de tous les jours.",
+    erreurs_frequentes: [
+      "Croire que celui qui ne fait que passer doit s'arrêter pour prier deux rakʿa.",
+      "Faire de la mosquée un passage habituel.",
+      "Penser que celui qui s'assoit est dispensé comme le passant."
+    ],
+    termes: [
+      { ar: "مَارّ", translit: "mârr", def: "Passant : ici, celui qui traverse la mosquée sans vouloir s'y asseoir (al-Kharashī)." },
+      { ar: "مُجْتَاز", translit: "moujtâz", def: "Celui qui traverse un lieu sans s'y arrêter." }
+    ],
+    quiz: [
+      { q: "Qui est dispensé de la salutation de la mosquée, selon le matn ?", choix: ["Celui qui ne fait que passer", "L'imam", "Celui qui veut s'asseoir", "Celui qui vient écouter un cours"], bonne: 0, explication: "« وَجَازَ تَرْكُ مَارٍّ »." },
+      { q: "Mise en situation : Nabil traverse la mosquée pour aller plus vite, sans s'arrêter. Que dit la Mudawwana ?", choix: ["Il doit prier deux rakʿa", "Il doit faire une prosternation", "Traverser est interdit", "Il peut passer sans prier"], bonne: 3, explication: "« جَائِزٌ لِلْمُجْتَازِ أَنْ يَمُرَّ فِي الْمَسْجِدِ وَلَا يَرْكَعَ »." },
+      { q: "Selon Bahrām et at-Tawḍīḥ, le passant…", choix: ["doit la prier", "n'est pas concerné par la salutation", "doit la rattraper", "la prie à la sortie"], bonne: 1, explication: "« أَنَّ الْمَارَّ غَيْرُ مُخَاطَبٍ بِهَا »." },
+      { q: "Traverser la mosquée de façon fréquente, selon certains…", choix: ["est recommandé", "est obligatoire", "est interdit (al-Kharashī), c'est-à-dire réprouvé (al-Dasūqī)", "n'a aucune importance"], bonne: 2, explication: "Al-Kharashī : « فَإِنْ كَثُرَ مُنِعَ » ; al-Dasūqī précise : réprouvé." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "314" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 314 (Shamela 21604, pages 312–313) ; témoins : al-Kharashī (91/359) ; al-Mawwāq (21611/558)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-11-05c",
+    kitab: "sal", bab: "01", fasl: "11", ordre: 5,
+    titre: "Une prière obligatoire tient lieu de salutation",
+    titre_ar: "وَتَأَدَّتْ بِفَرْضٍ",
+    objectif: "Savoir qu'une autre prière faite en entrant remplace la salutation de la mosquée, et quand on en a la récompense.",
+    matn: "وَتَأَدَّتْ بِفَرْضٍ",
+    regle_pratique: "Une prière obligatoire faite en entrant dans la mosquée tient lieu de salutation (de même une sunna ou une raghība) ; on en a aussi la récompense si l'on a eu l'intention de la salutation avec l'obligatoire, ou que l'obligatoire la remplace.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Sans cette intention, la demande tombe, sans la récompense de la salutation (al-Dardīr)."
+    },
+    explication: "« وَتَأَدَّتْ » : la salutation s'accomplit. « بِفَرْضٍ » : par une obligatoire ; al-Dardīr : « أَيْ قَامَ مَقَامَهَا فِي إشْغَالِ الْبُقْعَةِ وَإِسْقَاطِ الطَّلَبِ وَيُحَصِّلُ ثَوَابَهَا إنْ نَوَى الْفَرْضَ وَالتَّحِيَّةَ أَوْ نِيَابَتَهُ عَنْهَا حَيْثُ طُلِبَتْ ».\n\nKhalīl ne nomme que l'obligatoire « لِأَنَّهُ الْمُتَوَهِّمُ » : al-Dasūqī : comme elle n'est pas de la même espèce, on pourrait croire qu'elle ne suffit pas, à la différence de la sunna et de la raghība. Al-Kharashī : les deux rakʿa ne sont pas voulues pour elles-mêmes, « إذْ الْقَصْدُ مِنْهُمَا تَمْيِيزُ الْمَسَاجِدِ عَنْ سَائِرِ الْبُيُوتِ ».",
+    aqwal: [
+      { auteur: "Ibn al-Jallāb (par al-Mawwāq)", avis: "Celui qui entre souvent ne la refait pas ; qui s'est assis sans elle la rattrape ; l'obligatoire suffit.", statut: "non_precise" },
+      { auteur: "Certains (par al-Dasūqī)", avis: "Celui qui a l'intention de l'obligatoire et de la salutation en a la récompense même à un moment défendu.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « وَتَأَدَّتْ التَّحِيَّةُ بِفَرْضٍ » ; récompense « إنْ نَوَى الْفَرْضَ وَالتَّحِيَّةَ أَوْ نِيَابَتَهُ عَنْهَا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī — la prière funéraire n'en tient pas lieu « عَلَى الْأَظْهَرِ », car elle est réprouvée à la mosquée (d'après al-Majmūʿ).",
+      "Al-Dasūqī — par « sunna », on entend une prière avec inclinaison et prosternation ; la prosternation de récitation ne la remplace pas, selon certains."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī et al-Dasūqī : la sunna et la raghība en tiennent lieu aussi ; al-Kharashī : « وَلَا مَفْهُومَ لِفَرْضٍ »."
+    ],
+    exemple: "Sami arrive juste à l'iqāma du maghrib et entre directement dans le rang. Il a prié l'obligatoire en ayant aussi l'intention de la salutation : elle est faite et il en a la récompense.",
+    erreurs_frequentes: [
+      "Prier deux rakʿa de salutation alors que l'iqāma est faite.",
+      "Croire que seule une prière nommée « salutation » compte.",
+      "Croire que la prière funéraire tient lieu de salutation."
+    ],
+    termes: [
+      { ar: "تَحِيَّةُ الْمَسْجِدِ", translit: "taḥiyyatou l-masjid", def: "Salutation de la mosquée : deux rakʿa que prie, avant de s'asseoir, celui qui y entre avec ses ablutions à un moment permis (al-Dardīr)." },
+      { ar: "نِيَابَة", translit: "niyâba", def: "Fait de tenir lieu d'une autre chose : un ghousl qui en remplace un autre." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Sami entre à l'iqāma du maghrib et rejoint le rang. Doit-il ensuite prier la salutation ?", choix: ["Oui, deux rakʿa après le maghrib", "Oui, le lendemain", "Oui, avant de partir", "Non, l'obligatoire en a tenu lieu"], bonne: 3, explication: "« وَتَأَدَّتْ التَّحِيَّةُ بِفَرْضٍ »." },
+      { q: "Quand a-t-on la récompense de la salutation en priant l'obligatoire ?", choix: ["Si l'on a eu l'intention de la salutation avec l'obligatoire, ou qu'elle la remplace", "Jamais", "Toujours", "Seulement le vendredi"], bonne: 0, explication: "« وَيُحَصِّلُ ثَوَابَهَا إنْ نَوَى الْفَرْضَ وَالتَّحِيَّةَ أَوْ نِيَابَتَهُ عَنْهَا »." },
+      { q: "Une sunna ou une raghība faite en entrant tient-elle lieu de salutation ?", choix: ["Seulement la sunna", "Non", "Oui", "Seulement la raghība"], bonne: 2, explication: "Al-Kharashī : « وَلَا مَفْهُومَ لِفَرْضٍ؛ لِأَنَّ السُّنَّةَ كَذَلِكَ وَكَذَا الرَّغِيبَةُ »." },
+      { q: "Selon al-Dasūqī, la prière funéraire…", choix: ["tient toujours lieu de salutation", "n'en tient pas lieu, selon l'avis le plus apparent", "annule la salutation", "remplace l'obligatoire"], bonne: 1, explication: "« أَيْ غَيْرِ صَلَاةِ الْجِنَازَةِ عَلَى الْأَظْهَرِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "314" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 314 (Shamela 21604, pages 312–313) ; témoins : al-Kharashī (91/359–360) ; al-Mawwāq (21611/558)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-158 */
 ]);
