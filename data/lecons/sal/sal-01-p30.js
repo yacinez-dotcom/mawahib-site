@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 30 — v30.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 30 — v30.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-11 (« فَصْلٌ نَدْبُ نَفْلٍ » : les prières surérogatoires) — t. 2, p. 73 et suivantes.
@@ -9,6 +9,9 @@
    v30.1 : unité 162 — sal-01-11-22, -23, -24, -25, -26, -27, -27b, -27c (Mawāhib, t. 2, p. 76–79 ; al-Dardīr / al-Dasūqī,
            t. 1, p. 317–319) (2026-12-13) ; 27b, 27c d'après al-Dardīr (n° 1164) ; témoins : al-Kharashī (91/367–369),
            al-Mawwāq (21611/567–570).
+   v30.2 : unité 163 — sal-01-11-28, -29, -30, -31, -32 et synthèse sal-01-11-syn (Mawāhib, t. 2, p. 79–81 ; al-Dardīr /
+           al-Dasūqī, t. 1, p. 319) (2026-12-13) ; fin du faṣl sal-01-11 ; n° 1185 et 1186 précisés ; témoins : al-Kharashī
+           (91/369–370), al-Mawwāq (21611/570–574), az-Zurqānī et al-Bunānī (14297/506–508).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 161 */
@@ -830,6 +833,299 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 318–319 (Shamela 21604, pages 317–318) ; témoins : al-Kharashī (91/369) ; al-Mawwāq (21611/570)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-162 */
+  /* Unité 163 */
+  {
+    id: "sal-01-11-28",
+    kitab: "sal", bab: "01", fasl: "11", ordre: 28,
+    titre: "Elles tiennent lieu de salutation de la mosquée",
+    titre_ar: "وَنَابَتْ عَنْ التَّحِيَّةِ",
+    objectif: "Savoir si l'on prie la salutation de la mosquée en plus des deux rakʿa du fajr.",
+    matn: "وَنَابَتْ عَنْ التَّحِيَّةِ",
+    regle_pratique: "Celui qui entre à la mosquée après l'aube sans avoir prié les deux rakʿa du fajr les prie, et elles tiennent lieu de salutation de la mosquée : il ne prie pas deux rakʿa de salutation en plus ; il en a aussi la récompense s'il en a l'intention.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Sans l'intention de la salutation, la demande tombe, sans sa récompense (al-Dardīr ; al-Kharashī)."
+    },
+    explication: "« وَنَابَتْ » : elles tiennent lieu ; « عَنْ التَّحِيَّةِ » : de la salutation de la mosquée. Al-Dardīr : pour celui qui entre après l'aube, « وَيَحْصُلُ لَهُ ثَوَابُ التَّحِيَّةِ إنْ نَوَاهَا بِنَاءً عَلَى طَلَبِهَا فِي هَذَا الْوَقْتِ ». Al-Dasūqī : « أَيْ فِي إشْغَالِ الْبُقْعَةِ وَفِي سُقُوطِ الطَّلَبِ ».\n\nAl-Ḥaṭṭāb, d'après Zarrūq : « هَذَا هُوَ الْمَشْهُورُ » ; al-Qābisī disait qu'on prie la salutation, puis les deux rakʿa du fajr.",
+    aqwal: [
+      { auteur: "Avis répandu (par al-Ḥaṭṭāb, d'après Zarrūq)", avis: "Les deux rakʿa du fajr tiennent lieu de salutation.", statut: "mashhur" },
+      { auteur: "al-Qābisī (par al-Ḥaṭṭāb ; al-Dasūqī ; al-Mawwāq)", avis: "On prie deux rakʿa de salutation, puis les deux rakʿa du fajr.", statut: "qawl" },
+      { auteur: "Abū ʿImrān (par al-Mawwāq)", avis: "Il juge faible l'avis d'al-Qābisī : « إذَا بَدَأَ بِرَكْعَتَيْ الْفَجْرِ فَهِيَ تَنُوبُ لَهُ عَنْ تَحِيَّةِ الْمَسْجِدِ كَمَا تَنُوبُ عَنْهَا الْفَرِيضَةُ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « وَنَابَتْ لِمَنْ دَخَلَهُ بَعْدَ طُلُوعِ الْفَجْرِ عَنْ التَّحِيَّةِ » ; al-Dasūqī : Khalīl écarte ainsi l'avis d'al-Qābisī.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī — la substitution vaut pour l'occupation du lieu, non pour la récompense, sauf si l'on a eu l'intention de la salutation."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb (« هَذَا هُوَ الْمَشْهُورُ »), al-Dardīr, al-Dasūqī et Abū ʿImrān (par al-Mawwāq) écartent l'avis d'al-Qābisī."
+    ],
+    exemple: "Arrivé à la mosquée après l'adhān du ṣubḥ, Karim prie les deux rakʿa du fajr avec aussi l'intention de saluer la mosquée, puis s'assoit pour attendre l'iqāma.",
+    erreurs_frequentes: [
+      "Prier quatre rakʿa : deux de salutation et deux du fajr.",
+      "Oublier d'avoir l'intention de la salutation, et en perdre la récompense.",
+      "Croire que la salutation est interdite à ce moment et ne rien prier."
+    ],
+    termes: [
+      { ar: "تَحِيَّةُ الْمَسْجِدِ", translit: "taḥiyyatou l-masjid", def: "Salutation de la mosquée : deux rakʿa que prie, avant de s'asseoir, celui qui y entre avec ses ablutions à un moment permis (al-Dardīr)." },
+      { ar: "رَكْعَتَا الْفَجْرِ", translit: "rakʿatâ l-fajr", def: "Les deux unités que l'on prie à l'aube, avant la prière obligatoire du ṣubḥ." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Karim entre à la mosquée après l'aube sans avoir prié les deux rakʿa du fajr. Que prie-t-il ?", choix: ["Les deux rakʿa du fajr, qui valent aussi salutation", "Deux rakʿa de salutation, puis deux du fajr", "Rien avant le ṣubḥ", "Deux rakʿa de salutation seulement"], bonne: 0, explication: "« وَنَابَتْ لِمَنْ دَخَلَهُ بَعْدَ طُلُوعِ الْفَجْرِ عَنْ التَّحِيَّةِ »." },
+      { q: "A-t-il la récompense de la salutation ?", choix: ["Jamais", "Toujours", "Seulement en groupe", "S'il en a eu l'intention"], bonne: 3, explication: "« وَيَحْصُلُ لَهُ ثَوَابُ التَّحِيَّةِ إنْ نَوَاهَا »." },
+      { q: "Qui disait qu'on prie la salutation puis les deux rakʿa du fajr ?", choix: ["Abū ʿImrān", "al-Qābisī", "al-Dardīr", "Zarrūq"], bonne: 1, explication: "« وَقَالَ الْقَابِسِيُّ يَرْكَعُ التَّحِيَّةَ ثُمَّ يَرْكَعُ »." },
+      { q: "Selon al-Ḥaṭṭāb, que les deux rakʿa du fajr tiennent lieu de salutation est…", choix: ["un avis faible", "un avis étranger à l'école", "l'avis répandu", "interdit"], bonne: 2, explication: "« هَذَا هُوَ الْمَشْهُورُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "79" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 319 (Shamela 21604, page 318) ; témoins : al-Kharashī (91/369) ; al-Mawwāq (21611/570–571)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-11-29",
+    kitab: "sal", bab: "01", fasl: "11", ordre: 29,
+    titre: "Les avoir priées chez soi, puis venir à la mosquée",
+    titre_ar: "وَإِنْ فَعَلَهَا بِبَيْتِهِ لَمْ يَرْكَعْ",
+    objectif: "Savoir ce que fait à la mosquée celui qui a déjà prié les deux rakʿa du fajr chez lui.",
+    matn: "وَإِنْ فَعَلَهَا بِبَيْتِهِ لَمْ يَرْكَعْ",
+    regle_pratique: "Celui qui a prié les deux rakʿa du fajr chez lui, puis vient à la mosquée avant le ṣubḥ, ne prie ni les deux rakʿa du fajr ni la salutation : il s'assoit, car la surérogatoire est déconseillée après les deux rakʿa du fajr.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit pas de conséquence."
+    },
+    explication: "« وَإِنْ فَعَلَهَا بِبَيْتِهِ » : s'il les a priées chez lui ; « لَمْ يَرْكَعْ » : al-Dardīr : « فَجْرًا وَلَا تَحِيَّةً بَلْ يَجْلِسُ ». Al-Dasūqī : pas les deux rakʿa, « لِأَنَّهُ صَلَّاهُ فِي بَيْتِهِ », ni la salutation, « لِكَرَاهَةِ النَّافِلَةِ بَعْدَ صَلَاةِ الْفَجْرِ إلَى أَنْ تَرْتَفِعَ الشَّمْسُ » ; « وَهَذَا قَوْلُ مَالِكٍ وَرَجَّحَهُ ابْنُ يُونُسَ كَمَا فِي بْن ».\n\nAl-Ḥaṭṭāb : « وَهَذَا هُوَ الْمَشْهُورُ عِنْدَ الْمُؤَلِّفِ » ; Ibn Bashīr tient aussi pour répandu l'avis contraire.",
+    aqwal: [
+      { auteur: "Mālik (par al-Dasūqī ; la Mudawwana, dans al-Mawwāq)", avis: "« مَنْ رَكَعَهَا فِي بَيْتِهِ أَحَبُّ إلَيَّ أَنْ لَا يَرْكَعَ إذَا أَتَى الْمَسْجِدَ » ; auparavant, il disait qu'il prie.", statut: "mashhur" },
+      { auteur: "Ibn al-Qāsim (par al-Dardīr)", avis: "« يَرْكَعُ التَّحِيَّةَ ».", statut: "qawl" },
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "L'avis contraire (il prie) est aussi répandu ; l'intention serait alors une surérogatoire, ou la reprise des deux rakʿa : deux avis des tardifs.", statut: "qawl" },
+      { auteur: "Abū ʿUmar (at-Tamhīd, par al-Mawwāq)", avis: "« الْأَوْلَى أَنْ يَرْكَعَ لِأَنَّهُ فِعْلُ خَيْرٍ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « لَمْ يَرْكَعْ فَجْرًا وَلَا تَحِيَّةً بَلْ يَجْلِسُ » ; al-Kharashī : « عَلَى الْمَشْهُورِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī, d'après Ibn ʿArafa — Ibn Bashīr rapporte de certains tardifs qu'on les refait avec l'intention de les reprendre : « لَا أَعْرِفُهُ »."
+    ],
+    divergences: [
+      "Point à comparer — Ibn Yūnus : al-Mawwāq lui prête le choix de prier (« وَبِالرُّكُوعِ أَقُولُ ») ; al-Bunānī (14297/507) donne le texte d'Ibn Yūnus, qui choisit de ne pas prier, et parle d'une altération chez al-Mawwāq ; al-Dasūqī suit al-Bunānī (n° 1185, précisé)."
+    ],
+    exemple: "Ilyes prie les deux rakʿa du fajr chez lui, puis va à la mosquée pour le ṣubḥ. Arrivé avant l'iqāma, il s'assoit sans prier.",
+    erreurs_frequentes: [
+      "Refaire les deux rakʿa du fajr à la mosquée.",
+      "Prier deux rakʿa de salutation après avoir prié le fajr chez soi.",
+      "Croire que s'asseoir sans salutation est ici une faute."
+    ],
+    termes: [
+      { ar: "تَحِيَّةُ الْمَسْجِدِ", translit: "taḥiyyatou l-masjid", def: "Salutation de la mosquée : deux rakʿa que prie, avant de s'asseoir, celui qui y entre avec ses ablutions à un moment permis (al-Dardīr)." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Ilyes a prié les deux rakʿa du fajr chez lui et arrive à la mosquée avant le ṣubḥ. Que fait-il ?", choix: ["Il refait les deux rakʿa du fajr", "Il prie deux rakʿa de salutation", "Il prie quatre rakʿa", "Il s'assoit sans prier"], bonne: 3, explication: "« لَمْ يَرْكَعْ فَجْرًا وَلَا تَحِيَّةً بَلْ يَجْلِسُ »." },
+      { q: "Pourquoi ne prie-t-il pas la salutation, selon al-Dasūqī ?", choix: ["Parce que la surérogatoire est déconseillée après les deux rakʿa du fajr jusqu'à ce que le soleil soit monté", "Parce qu'il n'a pas d'ablutions", "Parce que la mosquée est petite", "Parce que l'imam est là"], bonne: 0, explication: "« لِكَرَاهَةِ النَّافِلَةِ بَعْدَ صَلَاةِ الْفَجْرِ إلَى أَنْ تَرْتَفِعَ الشَّمْسُ »." },
+      { q: "Qui disait qu'il prie la salutation ?", choix: ["al-Dasūqī", "al-Kharashī", "Ibn al-Qāsim", "Ibn ʿArafa"], bonne: 2, explication: "« وَقَالَ ابْنُ الْقَاسِمِ يَرْكَعُ التَّحِيَّةَ »." },
+      { q: "Selon al-Bunānī, qu'a choisi Ibn Yūnus ?", choix: ["De prier", "De ne pas prier", "De prier quatre rakʿa", "De sortir de la mosquée"], bonne: 1, explication: "« فَمُخْتَارُ ابْنِ يُونُسَ هُوَ عَدَمُ الرُّكُوعِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "79" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 319 (Shamela 21604, page 318) ; témoins : al-Kharashī (91/369) ; al-Mawwāq (21611/571) ; az-Zurqānī et al-Bunānī (14297/507)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-11-30",
+    kitab: "sal", bab: "01", fasl: "11", ordre: 30,
+    titre: "Seules les deux rakʿa du fajr se rattrapent, jusqu'au zénith",
+    titre_ar: "وَلَا يَقْضِي غَيْرَ فَرْضٍ إلَّا هِيَ فَلِلزَّوَالِ",
+    objectif: "Savoir quelles prières on rattrape, et jusqu'à quand les deux rakʿa du fajr.",
+    matn: "وَلَا يَقْضِي غَيْرَ فَرْضٍ إلَّا هِيَ فَلِلزَّوَالِ",
+    regle_pratique: "On ne rattrape que les prières obligatoires, et parmi les autres seulement les deux rakʿa du fajr : on les rattrape du moment où la surérogatoire redevient permise jusqu'au zénith ; celui qui a manqué le ṣubḥ jusqu'au lever du soleil prie d'abord le ṣubḥ, puis les deux rakʿa.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Rattraper une autre surérogatoire est interdit selon certains (al-Dardīr), seulement réprouvé selon al-ʿAdawī (par al-Dasūqī)."
+    },
+    explication: "« وَلَا يَقْضِي غَيْرَ فَرْضٍ » : al-Dardīr : « أَيْ يَحْرُمُ كَمَا قَالَ بَعْضٌ ». « إلَّا هِيَ » : sauf les deux rakʿa du fajr ; « فَلِلزَّوَالِ » : al-Dardīr : « تُقْضَى مِنْ حِلِّ النَّافِلَةِ لِلزَّوَالِ وَمَنْ نَامَ حَتَّى طَلَعَتْ الشَّمْسُ قَدَّمَ الصُّبْحَ عَلَى الْمُعْتَمَدِ ».\n\nAl-Ḥaṭṭāb : « هَذَا هُوَ الْمَشْهُورُ، وَقِيلَ: لَا يَقْضِيهِمَا ». Al-Kharashī : c'est un rattrapage véritable « عَلَى الْمَشْهُورِ » ; selon un autre avis, deux rakʿa qui en tiennent lieu.",
+    aqwal: [
+      { auteur: "Mālik (adh-Dhakhīra et al-Bājī, par al-Ḥaṭṭāb)", avis: "Celui qui a dormi jusqu'après le lever du soleil prie le ṣubḥ seul, pas les deux rakʿa avant : « وَمَا بَلَغَنِي أَنَّهُ - عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ - قَضَاهُمَا يَوْمَ الْوَادِي ».", statut: "mashhur" },
+      { auteur: "Ashhab et ʿAlī b. Ziyād (par al-Ḥaṭṭāb)", avis: "Il prie les deux rakʿa du fajr, puis le ṣubḥ, d'après le hadith de la vallée.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (par al-Ḥaṭṭāb)", avis: "« وَقِيلَ: لَا يَقْضِيهِمَا ».", statut: "qawl" },
+      { auteur: "Ibn Shaʿbān et al-Bājī (par al-Mawwāq)", avis: "Ibn Shaʿbān : « مَا لَمْ تَزُلْ الشَّمْسُ » ; al-Bājī : « وَقْتُهُمَا إلَى الضُّحَى ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « تُقْضَى مِنْ حِلِّ النَّافِلَةِ لِلزَّوَالِ » ; « قَدَّمَ الصُّبْحَ عَلَى الْمُعْتَمَدِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après ʿIyāḍ — « وَمَشْهُورُ مَذْهَبِ مَالِكٍ: أَنَّهُ لَا يُصَلِّيهِمَا قَبْلَ الصُّبْحِ الْفَائِتَةِ ».",
+      "Al-Ḥaṭṭāb, d'après ash-Shāmil — après le zénith, ni la nuit ni le jour, contre Ashhab ; est-ce un rattrapage ou deux rakʿa qui en tiennent lieu : deux avis.",
+      "Al-Dasūqī — « لَا مَفْهُومَ لِنَامَ » : celui qui a retardé le ṣubḥ exprès jusqu'au lever du soleil fait de même."
+    ],
+    divergences: [
+      "Divergence — rattraper une autre surérogatoire : al-Dardīr : « أَيْ يَحْرُمُ كَمَا قَالَ بَعْضٌ » ; al-ʿAdawī (par al-Dasūqī) : « هَذَا بَعِيدٌ جِدًّا وَلَيْسَ مَنْقُولًا » ; « وَالظَّاهِرُ أَنَّ الْقَضَاءَ غَيْرُ الْفَرَائِضِ مَكْرُوهٌ فَقَطْ ».",
+      "Point à comparer — limite : le zénith (Khalīl, al-Dardīr, Ibn Shaʿbān) ; « إلَى الضُّحَى » (al-Bājī, par al-Mawwāq)."
+    ],
+    exemple: "Bilal se réveille après le lever du soleil sans avoir prié le ṣubḥ. Il prie d'abord le ṣubḥ ; puis, le soleil étant monté, il rattrape les deux rakʿa du fajr avant midi.",
+    erreurs_frequentes: [
+      "Rattraper les quatre rakʿa d'avant le ẓuhr une fois le ẓuhr passé.",
+      "Prier les deux rakʿa du fajr avant le ṣubḥ manqué.",
+      "Rattraper les deux rakʿa du fajr l'après-midi."
+    ],
+    termes: [
+      { ar: "قَضَاء", translit: "qadâ'", def: "Rattrapage : faire la prière après la sortie de son temps." },
+      { ar: "زَوَال", translit: "zawâl", def: "Déclin du soleil : le moment où il quitte le milieu du ciel vers l'ouest ; il marque l'entrée du ẓuhr." }
+    ],
+    quiz: [
+      { q: "Quelle surérogatoire peut-on rattraper ?", choix: ["Les deux rakʿa du fajr", "Le witr", "Les quatre rakʿa avant le ẓuhr", "Le ḍuḥā"], bonne: 0, explication: "« وَلَا يَقْضِي غَيْرَ فَرْضٍ إلَّا هِيَ »." },
+      { q: "Jusqu'à quand les rattrape-t-on ?", choix: ["Jusqu'au ʿaṣr", "Jusqu'au lendemain", "Jusqu'au zénith", "Jusqu'au maghrib"], bonne: 2, explication: "« تُقْضَى مِنْ حِلِّ النَّافِلَةِ لِلزَّوَالِ »." },
+      { q: "Mise en situation : Bilal se réveille après le lever du soleil sans avoir prié le ṣubḥ. Que prie-t-il d'abord, selon l'avis retenu ?", choix: ["Les deux rakʿa du fajr", "Le witr", "Le ḍuḥā", "Le ṣubḥ"], bonne: 3, explication: "« وَمَنْ نَامَ حَتَّى طَلَعَتْ الشَّمْسُ قَدَّمَ الصُّبْحَ عَلَى الْمُعْتَمَدِ »." },
+      { q: "Selon al-ʿAdawī (par al-Dasūqī), rattraper une autre surérogatoire est…", choix: ["interdit", "seulement réprouvé", "recommandé", "obligatoire"], bonne: 1, explication: "« وَالظَّاهِرُ أَنَّ الْقَضَاءَ غَيْرُ الْفَرَائِضِ مَكْرُوهٌ فَقَطْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "79–80" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 319 (Shamela 21604, page 318) ; témoins : al-Kharashī (91/369–370) ; al-Mawwāq (21611/571–572)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-11-31",
+    kitab: "sal", bab: "01", fasl: "11", ordre: 31,
+    titre: "L'iqāma du ṣubḥ avant les deux rakʿa du fajr",
+    titre_ar: "وَإِنْ أُقِيمَتْ الصُّبْحُ وَهُوَ بِمَسْجِدٍ تَرَكَهَا وَخَارِجَهُ رَكَعَهَا إنْ لَمْ يَخَفْ فَوَاتَ رَكْعَةٍ",
+    objectif: "Savoir quoi faire des deux rakʿa du fajr quand l'iqāma du ṣubḥ commence.",
+    matn: "وَإِنْ أُقِيمَتْ الصُّبْحُ وَهُوَ بِمَسْجِدٍ تَرَكَهَا وَخَارِجَهُ رَكَعَهَا إنْ لَمْ يَخَفْ فَوَاتَ رَكْعَةٍ",
+    regle_pratique: "Si l'iqāma du ṣubḥ est faite alors qu'on est dans la mosquée ou ses dépendances sans avoir prié les deux rakʿa du fajr, on les laisse, on rejoint l'imam et on les rattrape une fois le soleil monté ; si l'on est encore dehors, on les prie dehors, à condition de ne pas craindre de manquer la première rakʿa avec l'imam.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit pas de conséquence ; on ne les prie pas pendant l'iqāma, même si l'imam allonge la première rakʿa (al-Dasūqī)."
+    },
+    explication: "« وَإِنْ أُقِيمَتْ الصُّبْحُ وَهُوَ بِمَسْجِدٍ » : al-Dardīr : « أَوْ رَحْبَتِهِ ». « تَرَكَهَا » : « وُجُوبًا وَدَخَلَ مَعَ الْإِمَامِ ثُمَّ قَضَاهَا وَقْتَ حِلِّ النَّافِلَةِ ». « وَخَارِجَهُ » : « أَيْ الْمَسْجِدِ وَخَارِجَ رَحْبَتِهِ ». « رَكَعَهَا إنْ لَمْ يَخَفْ فَوَاتَ رَكْعَةٍ » : de la prière avec l'imam ; « وَإِلَّا دَخَلَ مَعَهُ نَدْبًا وَقَضَاهَا وَقْتَ حِلِّ النَّافِلَةِ لَا قَبْلَهُ ».\n\nAl-Mawwāq, d'après la Mudawwana : il les prie dehors, « فِي غَيْرِ أَفْنِيَةِ الْمَسْجِدِ الَّتِي تُصَلَّى فِيهَا الْجُمُعَةُ اللَّاصِقَةُ بِهِ ».",
+    aqwal: [
+      { auteur: "Mālik (la Mudawwana, par al-Mawwāq)", avis: "Dans la mosquée, il ne les prie pas et entre avec l'imam ; dehors, s'il ne craint pas de manquer une rakʿa, « فَأَحَبُّ إلَيَّ أَنْ يَرْكَعَهُمَا خَارِجًا ».", statut: "non_precise" },
+      { auteur: "Mālik, samāʿ d'Ibn al-Qāsim (par al-Ḥaṭṭāb ; al-Mawwāq)", avis: "Celui qui trouve l'imam assis à la fin du ṣubḥ prononce le takbīr et le rejoint ; Ibn al-Qāsim : il prie les deux rakʿa une fois le soleil levé.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par Ibn Rushd, dans al-Ḥaṭṭāb)", avis: "Il ne le rejoint pas, attend le salut, puis prie les deux rakʿa ; Ibn Rushd : l'avis de Mālik « أَوْلَى وَأَحْسَنُ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « تَرَكَهَا وُجُوبًا وَدَخَلَ مَعَ الْإِمَامِ » ; dehors, « رَكَعَهَا إنْ لَمْ يَخَفْ فَوَاتَ رَكْعَةٍ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après al-Burzulī — as-Suyūrī : prier les deux rakʿa au moment de l'iqāma est réprouvé ; pour le witr, il faut sortir et le prier, car il est perdu après le ṣubḥ.",
+      "Al-Ḥaṭṭāb, d'après an-Nawādir — Mālik : pour le witr, il sort le prier même après l'iqāma, mais pas pour les deux rakʿa du fajr.",
+      "Al-Dardīr — l'imam ne fait pas taire celui qui fait l'iqāma pour les deux rakʿa du fajr, à la différence du witr."
+    ],
+    divergences: [
+      "Divergence — l'imam qui n'a pas prié les deux rakʿa : al-Ḥaṭṭāb, al-Dasūqī et Ibn ʿArafa (par al-Bunānī) : al-Bājī rapporte de l'école qu'il fait taire celui qui fait l'iqāma ; le samāʿ d'Ibn al-Qāsim et Ibn Yūnus : non. Al-Mawwāq et al-Kharashī rapportent d'al-Bājī le refus (n° 1186, précisé)."
+    ],
+    exemple: "Sami arrive au parking de la mosquée au moment où l'iqāma commence ; il sait que l'imam lit longuement : il prie les deux rakʿa sur le parking, puis rejoint la première rakʿa. Son frère, déjà dans la salle, rejoint directement l'imam et les rattrapera après le lever du soleil.",
+    erreurs_frequentes: [
+      "Prier les deux rakʿa du fajr dans la mosquée pendant l'iqāma.",
+      "Les prier dehors au risque de manquer la première rakʿa.",
+      "Les rattraper juste après le ṣubḥ, avant que la surérogatoire soit de nouveau permise."
+    ],
+    termes: [
+      { ar: "إِقَامَة", translit: "iqâma", def: "Second appel, dit juste avant de commencer la prière obligatoire." },
+      { ar: "رَحْبَة", translit: "raḥba", def: "Cour attenante à la mosquée, qui en suit le statut (al-Dardīr ; al-Kharashī)." }
+    ],
+    quiz: [
+      { q: "L'iqāma du ṣubḥ commence alors qu'on est dans la mosquée sans avoir prié le fajr. Que fait-on ?", choix: ["On prie le fajr rapidement", "On sort le prier", "On rejoint l'imam et on rattrape le fajr plus tard", "On attend la fin de la prière"], bonne: 2, explication: "« وُجُوبًا وَدَخَلَ مَعَ الْإِمَامِ ثُمَّ قَضَاهَا وَقْتَ حِلِّ النَّافِلَةِ »." },
+      { q: "Mise en situation : Sami est encore dehors quand l'iqāma commence et ne craint pas de manquer la première rakʿa. Que fait-il ?", choix: ["Il prie les deux rakʿa dehors, puis rejoint l'imam", "Il entre directement", "Il prie dans la cour attenante", "Il rentre chez lui"], bonne: 0, explication: "« وَخَارِجَهُ رَكَعَهَا إنْ لَمْ يَخَفْ فَوَاتَ رَكْعَةٍ »." },
+      { q: "Quand rattrape-t-on les deux rakʿa laissées ?", choix: ["Juste après le salut", "Une fois la surérogatoire de nouveau permise", "Avant le ṣubḥ du lendemain", "Le soir"], bonne: 1, explication: "« وَقَضَاهَا وَقْتَ حِلِّ النَّافِلَةِ لَا قَبْلَهُ »." },
+      { q: "Selon Ibn Rushd, celui qui trouve l'imam assis à la fin du ṣubḥ…", choix: ["prie le fajr à côté", "attend le salut pour prier le fajr", "sort de la mosquée", "le rejoint, comme le dit Mālik"], bonne: 3, explication: "Ibn Rushd : l'avis de Mālik « أَوْلَى وَأَحْسَنُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "80–81" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 319 (Shamela 21604, page 318) ; témoins : al-Kharashī (91/370) ; al-Mawwāq (21611/572–573) ; az-Zurqānī et al-Bunānī (14297/507–508)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-11-32",
+    kitab: "sal", bab: "01", fasl: "11", ordre: 32,
+    titre: "Beaucoup de rakʿa, ou de longues stations debout ?",
+    titre_ar: "وَهَلْ الْأَفْضَلُ كَثْرَةُ السُّجُودِ أَوْ طُولُ الْقِيَامِ قَوْلَانِ",
+    objectif: "Connaître la divergence sur ce qui est meilleur dans la surérogatoire : beaucoup de rakʿa ou de longues stations.",
+    matn: "وَهَلْ الْأَفْضَلُ كَثْرَةُ السُّجُودِ أَوْ طُولُ الْقِيَامِ قَوْلَانِ",
+    regle_pratique: "Dans la surérogatoire, à durée égale, on ne sait pas avec certitude s'il vaut mieux prier beaucoup de rakʿa ou rester longtemps debout à lire : deux avis ; si l'une des deux manières dure plus longtemps, c'est elle la meilleure, sans divergence.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit pas de conséquence."
+    },
+    explication: "« وَهَلْ الْأَفْضَلُ » : dans la surérogatoire ; « كَثْرَةُ السُّجُودِ » : al-Dardīr : « أَيْ الرَّكَعَاتِ » ; « أَوْ طُولُ الْقِيَامِ » : « بِالْقِرَاءَةِ » ; « قَوْلَانِ ».\n\nAl-Dardīr : « مَحَلُّهُمَا مَعَ اتِّحَادِ زَمَانَيْهِمَا » ; al-Dasūqī : « وَأَمَّا إذَا تَفَاوَتَا زَمَنًا فَالْأَفْضَلُ مِنْهُمَا مَا كَانَ أَطْوَلَ زَمَنًا اتِّفَاقًا ».",
+    aqwal: [
+      { auteur: "Avis rapporté sans attribution (par Ibn Rushd, dans al-Ḥaṭṭāb et al-Mawwāq)", avis: "Beaucoup de rakʿa et de prosternations est meilleur, d'après le hadith « qui fait une inclinaison et une prosternation, Dieu l'élève d'un degré ».", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution, jugé plus apparent par Ibn Rushd (par al-Ḥaṭṭāb ; al-Mawwāq)", avis: "La longue station est meilleure, d'après le hadith « la meilleure prière est la longue station » ; « وَهَذَا الْقَوْلُ أَظْهَرُ ».", statut: "rajih" },
+      { auteur: "Avis rapporté par al-Māzarī (par al-Mawwāq)", avis: "Le jour, beaucoup de prosternations ; la nuit, la longue station.", statut: "qawl" }
+    ],
+    muatamad: "Non tranché : al-Dardīr penche pour beaucoup de rakʿa (« وَلَعَلَّ الْأَظْهَرَ الْأَوَّلُ ») ; al-Dasūqī, d'après al-Majmūʿ : « أَنَّ الرَّاجِحَ الثَّانِي أَيْ أَفْضَلِيَّةُ طُولِ الْقِيَامِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī, d'après al-Ḥaṭṭāb — il en va sans doute de même du ṭawāf et des autres actes d'adoration."
+    ],
+    divergences: [
+      "Divergence — l'avis à préférer : Ibn Rushd (par al-Ḥaṭṭāb et al-Mawwāq) et al-Majmūʿ (par al-Dasūqī) : la longue station ; al-Dardīr : « وَلَعَلَّ الْأَظْهَرَ الْأَوَّلُ », pour la multiplication des obligations de la prière et des invocations."
+    ],
+    exemple: "Pour sa prière de nuit, Ayoub dispose d'une demi-heure : il peut prier huit rakʿa courtes ou quatre rakʿa longues. Les deux avis existent ; s'il prie plus longtemps d'une des deux façons, c'est celle-là la meilleure.",
+    erreurs_frequentes: [
+      "Croire que la question est tranchée dans l'école.",
+      "Comparer deux prières de durées différentes comme si elles étaient égales.",
+      "Raccourcir la prière en pensant que seul le nombre de rakʿa compte."
+    ],
+    termes: [
+      { ar: "طُولُ الْقِيَامِ", translit: "ṭoûlou l-qiyâm", def: "La longue station debout, avec la lecture, dans la prière (al-Dardīr)." }
+    ],
+    quiz: [
+      { q: "À durée égale, qu'est-il meilleur dans la surérogatoire, selon Khalīl ?", choix: ["Beaucoup de rakʿa, sans divergence", "Deux avis : beaucoup de rakʿa ou une longue station", "La longue station, sans divergence", "Ni l'un ni l'autre"], bonne: 1, explication: "« قَوْلَانِ »." },
+      { q: "Si l'une des deux manières dure plus longtemps…", choix: ["la plus courte est meilleure", "elles se valent", "on ne sait pas", "la plus longue est meilleure, sans divergence"], bonne: 3, explication: "« فَالْأَفْضَلُ مِنْهُمَا مَا كَانَ أَطْوَلَ زَمَنًا اتِّفَاقًا »." },
+      { q: "Quel avis Ibn Rushd juge-t-il plus apparent ?", choix: ["La longue station", "Beaucoup de rakʿa", "Prier seulement la nuit", "Prier seulement le jour"], bonne: 0, explication: "« وَهَذَا الْقَوْلُ أَظْهَرُ »." },
+      { q: "Mise en situation : Ayoub hésite entre huit rakʿa courtes et quatre longues, pour la même durée. Vers quoi penche al-Dardīr ?", choix: ["Quatre rakʿa longues", "Aucune des deux", "Huit rakʿa courtes", "Deux rakʿa seulement"], bonne: 2, explication: "« وَلَعَلَّ الْأَظْهَرَ الْأَوَّلُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "81" },
+    alertes: [
+      "Muʿtamad non tranché : al-Dardīr et al-Dasūqī (d'après al-Majmūʿ) penchent pour des avis opposés ; la règle pratique expose les deux.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 319 (Shamela 21604, page 318) ; témoins : al-Kharashī (91/370) ; al-Mawwāq (21611/573–574)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-11-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "11",
+    titre: "Les prières surérogatoires",
+    quiz: [
+      { q: "Après le maghrib, combien de rakʿa surérogatoires faut-il prier pour avoir la recommandation ?",
+        choix: ["Deux, quatre ou six : il n'y a pas de nombre fixe", "Exactement six", "Exactement deux", "Aucune"],
+        bonne: 0,
+        explication: "Voir la fiche 02." },
+      { q: "Mise en situation : Sami entre à la mosquée avec ses ablutions, à un moment permis, pour s'asseoir. Que fait-il ?",
+        choix: ["Il s'assoit directement", "Il fait le ṭawāf", "Il prie quatre rakʿa", "Il prie deux rakʿa avant de s'asseoir"],
+        bonne: 3,
+        explication: "Voir la fiche 05." },
+      { q: "Combien de rakʿa comptent les tarāwīḥ selon la pratique retenue par al-Dardīr, shafʿ et witr compris ?",
+        choix: ["Onze", "Vingt-trois", "Trente-neuf", "Huit"],
+        bonne: 1,
+        explication: "Voir la fiche 09." },
+      { q: "Que lit-on de préférence dans la rakʿa du witr, après la Fātiḥa ?",
+        choix: ["Al-Baqara", "Une seule sourate au choix", "Al-Ikhlāṣ et les deux sourates protectrices", "Rien"],
+        bonne: 2,
+        explication: "Voir la fiche 10." },
+      { q: "Quelle est la sunna la plus appuyée parmi celles que cite Khalīl ?",
+        choix: ["La demande de pluie", "L'éclipse", "Les deux fêtes", "Le witr"],
+        bonne: 3,
+        explication: "Voir la fiche 19." },
+      { q: "Mise en situation : réveillé tard, Yanis n'a plus que le temps de deux rakʿa avant le lever du soleil, sans avoir prié le witr. Que prie-t-il ?",
+        choix: ["Le ṣubḥ seulement", "Le witr seulement", "Le witr puis le ṣubḥ", "Les deux rakʿa du fajr"],
+        bonne: 0,
+        explication: "Voir la fiche 23." },
+      { q: "Quelle surérogatoire se rattrape, jusqu'au zénith ?",
+        choix: ["Le ḍuḥā", "Le witr", "Les deux rakʿa du fajr", "Les tarāwīḥ"],
+        bonne: 2,
+        explication: "Voir la fiche 30." },
+      { q: "L'iqāma du ṣubḥ commence alors qu'on est dans la mosquée sans avoir prié le fajr. Que fait-on ?",
+        choix: ["On prie le fajr rapidement", "On rejoint l'imam et on rattrape le fajr plus tard", "On sort le prier", "On attend la fin de la prière"],
+        bonne: 1,
+        explication: "Voir la fiche 31." }
+    ]
+  }
+  /* FIN-UNITE-163 */
 ]);

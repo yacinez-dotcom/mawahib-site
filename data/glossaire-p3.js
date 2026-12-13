@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.76
+/* Données — Glossaire, partie 3 — v1.77
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -129,7 +129,9 @@
            « سَلَام », « شَرْطُ صِحَّةٍ », « مَأْمُوم », « مُسَافِر », déjà définis, restent dans les fiches seulement.
    v1.76 : 6 termes de l’unité 161 (sal-01-11-14c à -21) ; « التَّرَاوِيح », « قِيَامُ رَمَضَانَ », « مُصْحَف », « نَفْل », « رِيَاء », « بِدْعَة »,
            « ذِكْر », « رَكْعَتَا الْفَجْرِ », « سُنَّةٌ مُؤَكَّدَة », « صَلَاةُ الْعِيدِ », « الْوَقْتُ الْمُخْتَارُ », « شَفَق », « جَمْع »,
-           « الْوَقْتُ الضَّرُورِيُّ », « قَضَاء », déjà définis, restent dans les fiches seulement. */
+           « الْوَقْتُ الضَّرُورِيُّ », « قَضَاء », déjà définis, restent dans les fiches seulement.
+   v1.77 : 2 termes de l’unité 163 (sal-01-11-28 à -32) ; « تَحِيَّةُ الْمَسْجِدِ », « رَكْعَتَا الْفَجْرِ », « قَضَاء », « زَوَال », « إِقَامَة »,
+           déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -660,6 +662,8 @@ App.data.ajouterTermes([
   { ar: "كُسُوفُ الشَّمْسِ", translit: "kousoûfou ch-chams", def: "Éclipse de soleil ; sa prière est une sunna, placée par Khalīl après celle des fêtes (al-Ḥaṭṭāb)." },
   { ar: "اسْتِسْقَاء", translit: "istisqâ'", def: "Demande de la pluie : prière faite en temps de sécheresse." },
   { ar: "فِسْق", translit: "fisq", def: "Perversité : état de celui qui commet ouvertement un péché ; il perd la qualité de témoin." },
-  { ar: "لَغْو", translit: "laghw", def: "Sans effet : acte qui ne compte pas et doit être refait (al-Dardīr, à propos du witr prié trop tôt)." }
+  { ar: "لَغْو", translit: "laghw", def: "Sans effet : acte qui ne compte pas et doit être refait (al-Dardīr, à propos du witr prié trop tôt)." },
+  { ar: "رَحْبَة", translit: "raḥba", def: "Cour attenante à la mosquée, qui en suit le statut (al-Dardīr ; al-Kharashī)." },
+  { ar: "طُولُ الْقِيَامِ", translit: "ṭoûlou l-qiyâm", def: "La longue station debout, avec la lecture, dans la prière (al-Dardīr)." }
 /* FIN-GLOSSAIRE */
 ]);
