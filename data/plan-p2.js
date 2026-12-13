@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.12 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.13 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -31,7 +31,11 @@
           au lieu de « لِدُعَاءِ يَوْمِ عَرَفَةَ » (al-Dardīr) (unité 155, n° 1169).
    v1.12 : faṣl sal-01-11 (« فَصْلٌ نَدْبُ نَفْلٍ », les prières surérogatoires), 45 segments : 32 lemmes du « ص » de Mawāhib (t. 2, p. 66–81,
            Shamela 569/616–631) et 13 segments absents du « ص », d'après le Mukhtaṣar seul (11355/50) et al-Dardīr (t. 1, p. 312–319,
-           Shamela 21604/311–318) ; segments complétés quand le « ص » n'en donne qu'une partie (unité 158, n° 1173). */
+           Shamela 21604/311–318) ; segments complétés quand le « ص » n'en donne qu'une partie (unité 158, n° 1173).
+   v1.13 : faṣl sal-01-12 (« فَصْلٌ الْجَمَاعَةُ بِفَرْضٍ », la prière en groupe), 36 segments : 27 lemmes du « ص » de Mawāhib (t. 2, p. 81–99,
+           Shamela 569/631–649) et 9 segments absents du « ص », d'après le Mukhtaṣar seul (11355/51) et al-Dardīr (t. 1, p. 319–329,
+           Shamela 21604/318–328) ; s'arrête avant « وَأَعَادَ بِوَقْتٍ فِي كَحَرُورِيٍّ » (début de sal-01-13 dans data/plan.js) ;
+           07 et 15 complétés ; 22 et 26 vocalisés d'après al-Dardīr et le commentaire d'al-Ḥaṭṭāb (unité 164, n° 1187). */
 App.data.completerPlan({
   kutub: [
     {
@@ -415,6 +419,49 @@ App.data.completerPlan({
                 { id: "sal-01-11-30", titre: "Seules les deux rakʿa du fajr se rattrapent, jusqu'au zénith", titre_ar: "وَلَا يَقْضِي غَيْرَ فَرْضٍ إلَّا هِيَ فَلِلزَّوَالِ" }, /* t. 2, p. 79 */
                 { id: "sal-01-11-31", titre: "L'iqāma du ṣubḥ avant les deux rakʿa du fajr", titre_ar: "وَإِنْ أُقِيمَتْ الصُّبْحُ وَهُوَ بِمَسْجِدٍ تَرَكَهَا وَخَارِجَهُ رَكَعَهَا إنْ لَمْ يَخَفْ فَوَاتَ رَكْعَةٍ" }, /* t. 2, p. 80 */
                 { id: "sal-01-11-32", titre: "Beaucoup de rakʿa, ou de longues stations debout ?", titre_ar: "وَهَلْ الْأَفْضَلُ كَثْرَةُ السُّجُودِ أَوْ طُولُ الْقِيَامِ قَوْلَانِ" } /* t. 2, p. 81 */
+              ]
+            },
+            /* sal-01-12 — déjà présent dans data/plan.js (titre, masāʾil vides) : ses masāʾil sont ajoutées ici */
+            {
+              id: "sal-01-12",
+              titre: "La prière en groupe",
+              masail: [
+                { id: "sal-01-12-01", titre: "La prière en groupe est une sunna", titre_ar: "الْجَمَاعَةُ بِفَرْضٍ غَيْرِ جُمُعَةٍ سُنَّةٌ" }, /* t. 2, p. 81 ; « ص » : « فَصْلٌ الْجَمَاعَةُ بِفَرْضٍ غَيْرِ جُمُعَةٍ سُنَّةٌ » */
+                { id: "sal-01-12-02", titre: "Les groupes ne diffèrent pas en mérite", titre_ar: "وَلَا تَتَفَاضَلُ" }, /* t. 2, p. 82 */
+                { id: "sal-01-12-03", titre: "Le mérite du groupe s'obtient avec une rakʿa", titre_ar: "وَإِنَّمَا يَحْصُلُ فَضْلُهَا بِرَكْعَةٍ" }, /* t. 2, p. 82 */
+                { id: "sal-01-12-04", titre: "Refaire en groupe la prière faite sans le mérite du groupe", titre_ar: "وَنُدِبَ لِمَنْ لَمْ يُحَصِّلْهُ" }, /* t. 2, p. 83 */
+                { id: "sal-01-12-04b", titre: "Avoir prié avec un enfant, ou avec une femme", titre_ar: "كَمُصَلٍّ بِصَبِيٍّ لَا امْرَأَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 320 ; Mukhtaṣar seul : « إلا امرأة » */
+                { id: "sal-01-12-05", titre: "Refaire la prière en s'en remettant à Dieu, et derrière un imam", titre_ar: "أَنْ يُعِيدَ مُفَوِّضًا مَأْمُومًا" }, /* t. 2, p. 85–86 */
+                { id: "sal-01-12-06", titre: "Refaire même avec une seule personne", titre_ar: "وَلَوْ مَعَ وَاحِدٍ" }, /* t. 2, p. 87 */
+                { id: "sal-01-12-06b", titre: "Ne pas refaire le maghrib, ni le ʿishāʾ après le witr", titre_ar: "غَيْرَ مَغْرِبٍ كَعِشَاءٍ بَعْدَ وِتْرٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 321 */
+                { id: "sal-01-12-07", titre: "Avoir commencé à refaire le maghrib : interrompre, ou finir sur deux rakʿa", titre_ar: "فَإِنْ أَعَادَ وَلَمْ يَعْقِدْ قَطَعَ وَإِلَّا شَفَعَ" }, /* t. 2, p. 87 ; « ص » : « وَإِلَّا شَفَعَ », le début d'après al-Dardīr (t. 1, p. 321) */
+                { id: "sal-01-12-07b", titre: "Avoir refait le maghrib en entier : ajouter une quatrième rakʿa", titre_ar: "وَإِنْ أَتَمَّ وَلَوْ سَلَّمَ أَتَى بِرَابِعَةٍ إنْ قَرُبَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 322 */
+                { id: "sal-01-12-08", titre: "Ceux qui ont suivi un imam qui refaisait sa prière la refont seuls", titre_ar: "وَأَعَادَ مُؤْتَمٌّ بِمُعِيدٍ أَبَدًا أَفْذَاذًا" }, /* t. 2, p. 87 */
+                { id: "sal-01-12-08b", titre: "La première prière n'avait pas été faite, ou était nulle : la seconde suffit", titre_ar: "وَإِنْ تَبَيَّنَ عَدَمُ الْأُولَى أَوْ فَسَادُهَا أَجْزَأَتْ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 323 */
+                { id: "sal-01-12-09", titre: "L'imam ne prolonge pas l'inclinaison pour celui qui arrive", titre_ar: "وَلَا يُطَالُ رُكُوعٌ لِدَاخِلٍ" }, /* t. 2, p. 87 */
+                { id: "sal-01-12-10", titre: "L'imam attitré compte comme un groupe", titre_ar: "وَالْإِمَامُ الرَّاتِبُ كَجَمَاعَةٍ" }, /* t. 2, p. 88 ; al-Dardīr : « وَالْإِمَامِ الرَّاتِبِ » */
+                { id: "sal-01-12-11", titre: "Ne pas commencer une prière après l'iqāma", titre_ar: "وَلَا تُبْتَدَأُ صَلَاةٌ بَعْدَ الْإِقَامَةِ" }, /* t. 2, p. 88 */
+                { id: "sal-01-12-12", titre: "L'iqāma pendant qu'on prie : interrompre si l'on risque de manquer une rakʿa", titre_ar: "وَإِنْ أُقِيمَتْ وَهُوَ فِي صَلَاةٍ قَطَعَ إنْ خَشِيَ فَوَاتَ رَكْعَةٍ" }, /* t. 2, p. 90 */
+                { id: "sal-01-12-13", titre: "Sinon, achever la surérogatoire ou l'autre prière obligatoire", titre_ar: "وَإِلَّا أَتَمَّ النَّافِلَةَ أَوْ فَرِيضَةً غَيْرَهَا" }, /* t. 2, p. 90 */
+                { id: "sal-01-12-14", titre: "L'iqāma de la prière même qu'on fait : la quitter après deux rakʿa, ou après une", titre_ar: "وَإِلَّا انْصَرَفَ فِي الثَّالِثَةِ عَنْ شَفْعٍ كَالْأُولَى إنْ عَقَدَهَا" }, /* t. 2, p. 91 */
+                { id: "sal-01-12-14b", titre: "Comment on interrompt : par la salutation finale ou un acte qui annule", titre_ar: "وَالْقَطْعُ بِسَلَامٍ أَوْ مُنَافٍ وَإِلَّا أَعَادَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 324 */
+                { id: "sal-01-12-14c", titre: "L'iqāma à la mosquée, pour qui a déjà le mérite du groupe : il sort", titre_ar: "وَإِنْ أُقِيمَتْ بِمَسْجِدٍ عَلَى مُحَصِّلِ الْفَضْلِ وَهُوَ بِهِ خَرَجَ وَلَمْ يُصَلِّهَا وَلَا غَيْرَهَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 324–325 */
+                { id: "sal-01-12-15", titre: "Sinon, il doit la prier avec eux", titre_ar: "وَإِلَّا لَزِمَتْهُ كَمَنْ لَمْ يُصَلِّهَا" }, /* t. 2, p. 92 ; « ص » : « وَإِلَّا لَزِمَتْهُ », la fin d'après al-Dardīr (t. 1, p. 325) */
+                { id: "sal-01-12-15b", titre: "L'iqāma pendant qu'il prie chez lui : il achève sa prière", titre_ar: "وَبِبَيْتِهِ يُتِمُّهَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 325 */
+                { id: "sal-01-12-16", titre: "Nullité derrière un imam qui se révèle non-musulman", titre_ar: "وَبَطَلَتْ بِاقْتِدَاءٍ بِمَنْ بَانَ كَافِرًا" }, /* t. 2, p. 92 */
+                { id: "sal-01-12-16b", titre: "Nullité derrière une femme, ou un khunthā indéterminé", titre_ar: "أَوْ امْرَأَةً أَوْ خُنْثَى مُشْكِلًا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 326 */
+                { id: "sal-01-12-17", titre: "Nullité derrière un fou", titre_ar: "أَوْ مَجْنُونًا" }, /* t. 2, p. 92 */
+                { id: "sal-01-12-18", titre: "Nullité derrière un pervers par ses actes", titre_ar: "أَوْ فَاسِقًا بِجَارِحَةٍ" }, /* t. 2, p. 92 */
+                { id: "sal-01-12-19", titre: "Nullité derrière quelqu'un qui suit lui-même un imam", titre_ar: "أَوْ مَأْمُومًا" }, /* t. 2, p. 95 */
+                { id: "sal-01-12-20", titre: "Nullité derrière un imam sans ablutions, s'il le fait exprès ou si le suiveur le sait", titre_ar: "أَوْ مُحْدِثًا إنْ تَعَمَّدَ أَوْ عَلِمَ مُؤْتَمُّهُ" }, /* t. 2, p. 96 */
+                { id: "sal-01-12-21", titre: "Nullité derrière un imam incapable d'un pilier", titre_ar: "وَبِعَاجِزٍ عَنْ رُكْنٍ" }, /* t. 2, p. 97 */
+                { id: "sal-01-12-22", titre: "Nullité derrière un imam qui ignore ce qui rend la prière valide", titre_ar: "أَوْ عِلْمٍ" }, /* t. 2, p. 97 ; « ص » : « أَوْ عَلِمَ », lu « عِلْمٍ » avec al-Dardīr et le commentaire d'al-Ḥaṭṭāb (n° 1187) */
+                { id: "sal-01-12-23", titre: "Exception : l'imam assis qui dirige des gens assis comme lui", titre_ar: "إلَّا كَالْقَاعِدِ بِمِثْلِهِ فَجَائِزٌ" }, /* t. 2, p. 97 */
+                { id: "sal-01-12-24", titre: "Nullité derrière un illettré, s'il y a quelqu'un qui sait lire", titre_ar: "أَوْ بِأُمِّيٍّ إنْ وُجِدَ قَارِئٌ" }, /* t. 2, p. 98 */
+                { id: "sal-01-12-25", titre: "Nullité derrière celui qui lit selon la lecture d'Ibn Masʿūd", titre_ar: "أَوْ قَارِئًا بِكَقِرَاءَةِ ابْنِ مَسْعُودٍ" }, /* t. 2, p. 98 ; al-Dardīr : « قَارِئٌ » ; al-Kharashī : « قَارِئٍ » */
+                { id: "sal-01-12-25b", titre: "Nullité derrière un esclave au vendredi, ou un enfant dans une prière obligatoire", titre_ar: "أَوْ عَبْدٍ فِي جُمُعَةٍ أَوْ صَبِيٍّ فِي فَرْضٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 328–329 */
+                { id: "sal-01-12-26", titre: "Derrière un enfant, hors de l'obligatoire, la prière est valide", titre_ar: "وَبِغَيْرِهِ تَصِحُّ وَإِنْ لَمْ تَجُزْ" }, /* t. 2, p. 99 ; « ص » : « تَجْزِ », lu « تَجُزْ » avec al-Dardīr, al-Kharashī et le commentaire d'al-Ḥaṭṭāb (n° 1187) */
+                { id: "sal-01-12-27", titre: "Derrière celui qui fait des fautes de lecture, ou ne distingue pas ḍād et ẓāʾ", titre_ar: "وَهَلْ بِلَاحِنٍ مُطْلَقًا أَوْ فِي الْفَاتِحَةِ وَبِغَيْرِ مُمَيِّزٍ بَيْنَ ضَادٍ وَظَاءٍ خِلَافٌ" } /* t. 2, p. 99 */
               ]
             }
           ]

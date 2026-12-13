@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.77
+/* Données — Glossaire, partie 3 — v1.78
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -131,7 +131,9 @@
            « ذِكْر », « رَكْعَتَا الْفَجْرِ », « سُنَّةٌ مُؤَكَّدَة », « صَلَاةُ الْعِيدِ », « الْوَقْتُ الْمُخْتَارُ », « شَفَق », « جَمْع »,
            « الْوَقْتُ الضَّرُورِيُّ », « قَضَاء », déjà définis, restent dans les fiches seulement.
    v1.77 : 2 termes de l’unité 163 (sal-01-11-28 à -32) ; « تَحِيَّةُ الْمَسْجِدِ », « رَكْعَتَا الْفَجْرِ », « قَضَاء », « زَوَال », « إِقَامَة »,
-           déjà définis, restent dans les fiches seulement. */
+           déjà définis, restent dans les fiches seulement.
+   v1.78 : 4 termes de l’unité 164 (sal-01-12-01 à -05) ; « سُنَّةٌ مُؤَكَّدَة », « فَرْضُ الْكِفَايَةِ », « صَلَاةُ الْجُمُعَةِ », « فَضْلُ الْجَمَاعَةِ »,
+           « رَكْعَة », « فَذّ », « مُعِيد », « تَفْوِيض », « مَأْمُوم », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -664,6 +666,10 @@ App.data.ajouterTermes([
   { ar: "فِسْق", translit: "fisq", def: "Perversité : état de celui qui commet ouvertement un péché ; il perd la qualité de témoin." },
   { ar: "لَغْو", translit: "laghw", def: "Sans effet : acte qui ne compte pas et doit être refait (al-Dardīr, à propos du witr prié trop tôt)." },
   { ar: "رَحْبَة", translit: "raḥba", def: "Cour attenante à la mosquée, qui en suit le statut (al-Dardīr ; al-Kharashī)." },
-  { ar: "طُولُ الْقِيَامِ", translit: "ṭoûlou l-qiyâm", def: "La longue station debout, avec la lecture, dans la prière (al-Dardīr)." }
+  { ar: "طُولُ الْقِيَامِ", translit: "ṭoûlou l-qiyâm", def: "La longue station debout, avec la lecture, dans la prière (al-Dardīr)." },
+  { ar: "صَلَاةُ الْجَمَاعَةِ", translit: "salâtou l-jamâʿa", def: "La prière faite en groupe, avec un imam et au moins un suiveur." },
+  { ar: "تَفَاضُل", translit: "tafâdoul", def: "Le fait que des choses diffèrent en mérite ; ici, que des groupes de prière n'aient pas le même mérite." },
+  { ar: "إِدْرَاكُ الرَّكْعَةِ", translit: "idrâkou r-rakʿa", def: "Rattraper une rakʿa avec l'imam : se pencher pour l'inclinaison avant qu'il ne se relève, puis faire les deux prosternations avec lui." },
+  { ar: "الْمَسَاجِدُ الثَّلَاثَةُ", translit: "al-masâjidou th-thalâtha", def: "Les trois mosquées de mérite : la mosquée sacrée de La Mecque, la mosquée du Prophète à Médine et la mosquée de Jérusalem." }
 /* FIN-GLOSSAIRE */
 ]);
