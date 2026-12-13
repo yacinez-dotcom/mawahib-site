@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.65
+/* Données — Glossaire, partie 3 — v1.66
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -106,7 +106,9 @@
    v1.64 : 3 termes de l’unité 149 (sal-01-09-48 à -52c) ; « مُؤْتَمّ », « قَبْلِيّ », « سُورَة », « فَذّ », « تَلَافِي », « نَفْل » et
            « إِشْفَاع », déjà définis, restent dans les fiches seulement.
    v1.65 : 6 termes de l’unité 150 (sal-01-09-53 à -57) ; « سُنَّةٌ مُؤَكَّدَة », « فَذّ », « رُكْن », « بِنَاء », « إِحْرَام », « تَشَهُّد »,
-           « سَلَام » et « بَعْدِيّ », déjà définis, restent dans les fiches seulement. */
+           « سَلَام » et « بَعْدِيّ », déjà définis, restent dans les fiches seulement.
+   v1.66 : 7 termes de l’unité 151 (sal-01-09-58 à -63b) ; « مُرَاعَاةُ الْخِلَافِ », « مَأْمُوم », « بَعْدِيّ », « نَفْل », « رَكْعَتَا الْفَجْرِ »,
+           « عَقْدُ الرَّكْعَة » et « قَبْلِيّ », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -583,6 +585,13 @@ App.data.ajouterTermes([
   { ar: "عَقْدُ الرَّكْعَة", translit: "ʿaqdou r-rakʿa", def: "Fait de « lier » la rakʿa : relever la tête de l'inclinaison selon Ibn al-Qāsim, simple inclinaison selon Ashhab ; il empêche de rattraper la rakʿa d'avant." },
   { ar: "انْحِنَاء", translit: "inhinâ'", def: "Fait de se pencher pour l'inclinaison." },
   { ar: "سَجْدَةُ التِّلَاوَة", translit: "sajdatou t-tilâwa", def: "Prosternation de récitation : prosternation faite en récitant certains versets du Coran." },
-  { ar: "رَاتِب", translit: "râtib", def: "Imam attitré d'une mosquée." }
+  { ar: "رَاتِب", translit: "râtib", def: "Imam attitré d'une mosquée." },
+  { ar: "الْجُلُوسُ الْأَوَّل", translit: "al-jouloûsou l-awwal", def: "La position assise du milieu de la prière (après la deuxième rakʿa), avec son tashahhud ; pour al-Dardīr, toute assise autre que celle du salut." },
+  { ar: "تَزَحْزُح", translit: "tazahzouḥ", def: "Début de mouvement pour se lever, sans avoir encore décollé du sol les deux mains et les deux genoux." },
+  { ar: "اسْتِقْلَال", translit: "istiqlâl", def: "Fait de se tenir debout complètement, bien droit." },
+  { ar: "مُحْدَوْدِب", translit: "mouḥdawdib", def: "À demi incliné, le dos courbé, sans être debout." },
+  { ar: "الْحَرَكَةُ لِلرُّكْن", translit: "al-ḥarakatou li-r-roukn", def: "Le mouvement qui mène à un pilier (descendre vers l'inclinaison, vers la prosternation) ; l'école discute s'il est voulu pour lui-même (« مَقْصُودَة »)." },
+  { ar: "انْحِطَاط", translit: "inḥiṭâṭ", def: "Descente vers la prosternation (ou l'inclinaison) depuis la station debout." },
+  { ar: "جَبْر", translit: "jabr", def: "Ici, compléter une rakʿa en lui joignant des actes faits pour une autre (al-Dasūqī : « الضَّمّ », joindre)." }
 /* FIN-GLOSSAIRE */
 ]);
