@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 26 — v26.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 26 — v26.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-09 (« فَصْلٌ سُنَّ لِسَهْوٍ »), à partir de sal-01-09-64 (unité 152) — t. 2, p. 50 et suivantes.
@@ -7,6 +7,9 @@
            au-delà de 200 Ko) ; 68b d'après al-Dardīr (segment absent du « ص », n° 1157) ; 67 : le matn suit Saḥnūn, la règle
            pratique suit l'avis retenu (Ibn al-Qāsim) ; témoins : al-Kharashī et al-ʿAdawī (91/340–344), al-Mawwāq
            (21611/531–537) ; anomalies n° 1157 à 1159.
+   v26.1 : unité 153 — sal-01-09-70, -71, -72, -72b, -73, -74 et la synthèse sal-01-09-syn (Mawāhib, t. 2, p. 56–60 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 303–306) (2026-12-12) ; fin du faṣl sal-01-09 ; témoins : al-Kharashī et al-ʿAdawī
+           (91/344–347), al-Mawwāq (21611/537–543) ; anomalies n° 1161 à 1163.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 152 */
@@ -383,6 +386,367 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 303 (Shamela 21604, page 302) ; témoins : al-Kharashī (91/344) ; al-Mawwāq (21611/536–537)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-152 */
+  /* Unité 153 */
+  {
+    id: "sal-01-09-70",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 70,
+    titre: "L'imam qui se lève pour une cinquième rakʿa",
+    titre_ar: "وَإِنْ قَامَ إمَامٌ لِخَامِسَةٍ فَمُتَيَقِّنُ انْتِفَاءِ مُوجِبِهَا يَجْلِسُ وَإِلَّا اتَّبَعَهُ",
+    objectif: "Savoir s'il faut suivre l'imam qui se lève pour une rakʿa en trop, selon qu'on est sûr ou non qu'il ne manquait rien.",
+    matn: "وَإِنْ قَامَ إمَامٌ لِخَامِسَةٍ فَمُتَيَقِّنُ انْتِفَاءِ مُوجِبِهَا يَجْلِسُ وَإِلَّا اتَّبَعَهُ",
+    regle_pratique: "Quand l'imam se lève pour une rakʿa en trop, le fidèle sûr que rien ne manquait reste assis et lui dit « soubḥâna Llâh » (puis lui fait signe, puis lui parle s'il ne comprend pas) ; le fidèle qui sait, pense, ou se demande s'il manquait quelque chose le suit.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le fidèle sûr qui reste assis sans dire « soubḥâna Llâh » a une prière nulle (al-Dardīr)."
+    },
+    explication: "« وَإِنْ قَامَ إمَامٌ لِخَامِسَةٍ » : l'imam se lève pour une rakʿa en trop. Al-Ḥaṭṭāb : cinquième d'une prière de quatre, ou quatrième d'une prière de trois, ou troisième d'une prière de deux. Al-Dardīr : « وَلَوْ قَالَ لِزَائِدَةٍ … لَكَانَ أَشْمَلَ ».\n\nLes fidèles se répartissent en cinq cas, selon al-Ḥaṭṭāb : « فَالْمَأْمُومُونَ عَلَى خَمْسَةِ أَقْسَامٍ كَمَا يُفْهَمُ مِنْ التَّوْضِيحِ » : sûr qu'il n'y a pas de raison (le مُوجِب, moûjib) ; sûr qu'il y en a une ; le pensant ; pensant le contraire ; doutant.\n\n« فَمُتَيَقِّنُ انْتِفَاءِ مُوجِبِهَا يَجْلِسُ » : celui qui est sûr (يَقِين) que rien ne manquait reste assis ; al-Ḥaṭṭāb : « لِعِلْمِهِ بِكَمَالِ صَلَاتِهِ وَصَلَاةِ إمَامِهِ ». Al-Dardīr : « وُجُوبًا وَتَصِحُّ لَهُ إنْ سُبِّحَ لَهُ وَلَمْ يَتَغَيَّرْ يَقِينُهُ » ; « فَإِنْ لَمْ يُسَبَّحْ لَهُ بَطَلَتْ عَلَيْهِ », « لِأَنَّهُ لَوْ سُبِّحَ لَرُبَّمَا رَجَعَ الْإِمَامُ ». Al-Dasūqī : « الْحَقُّ أَنَّهُ إذَا لَمْ يَفْهَمْ بِالتَّسْبِيحِ يُشِيرُونَ إلَيْهِ فَإِنْ لَمْ يَفْهَمْ بِالْإِشَارَةِ كَلَّمُوهُ », et c'est une obligation collective.\n\n« وَإِلَّا اتَّبَعَهُ » : les quatre autres le suivent. Al-Dardīr : « اتَّبَعَهُ وُجُوبًا فِي الْأَرْبَعِ » ; s'il apparaît ensuite que l'imam s'est levé par oubli, « سَجَدَ الْإِمَامُ وَسَجَدَ مَعَهُ الْمُتَّبِعُ لَهُ ». Al-Kharashī : « لِأَنَّ الشَّخْصَ إنَّمَا يُعْتَدُّ مِنْ صَلَاتِهِ بِمَا تَيَقَّنَ أَدَاءَهُ ».",
+    aqwal: [
+      { auteur: "al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Il reste assis, dit « soubḥâna Llâh », et l'un d'eux lui parle s'il ne comprend pas ; si l'imam reste sûr de lui et qu'ils sont peu nombreux, il achève ; s'ils sont très nombreux, il se range à eux selon Ibn Maslama.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par al-Hawwārī, dans al-Ḥaṭṭāb ; al-Dasūqī)", avis: "Même sûrs de leur propre prière, ils ne comptent que ce que compte l'imam : ils doivent le suivre s'il manque quelque chose à la sienne.", statut: "qawl" },
+      { auteur: "Ibn al-Mawwāz (par al-Hawwārī, dans al-Ḥaṭṭāb)", avis: "Sûrs de leur prière, ils ne le suivent pas : « لَكِنْ يَنْتَظِرُونَهُ جُلُوسًا حَتَّى يَقْضِيَ رَكْعَتَهُ », puis saluent et se prosternent avec lui.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « يَجْلِسُ » « وُجُوبًا » ; « اتَّبَعَهُ وُجُوبًا فِي الْأَرْبَعِ ».",
+    tarjih_hattab: "Le matn suit ici l'avis de Saḥnūn (la certitude porte sur sa prière et sur celle de l'imam) : « هُوَ الْجَارِي عَلَى قَوْلِ سَحْنُونٍ الَّذِي قَدَّمَهُ الْمُصَنِّفُ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après at-Tawḍīḥ et Ibn Nājī — suivre sa supposition est l'avis d'Ibn al-Ḥājib ; al-Bājī rapporte de Mālik : « وَإِنَّمَا يُعْتَدُّ مِنْ صَلَاتِهِ بِمَا تَيَقَّنَ أَدَاءَهُ » ; Ibn Nājī : par « certitude », al-Bājī entend « الِاعْتِقَادَ الْجَازِمَ ».",
+      "Al-Ḥaṭṭāb, d'après Ibn ʿArafa et Ibn al-Mawwāz — l'imam qui doute doit se ranger aux fidèles ; s'ils sont tous d'accord et qu'il continue : « وَلَوْ أَجْمَعُوا فَخَالَفَهُمْ لِشَكِّهِ بَطَلَتْ عَلَيْهِ، وَعَلَيْهِمْ ».",
+      "Al-Dasūqī — la règle vaut aussi pour le retardataire : « أَيْ سَوَاءٌ كَانَ مَسْبُوقًا أَمْ لَا » ; il reste assis jusqu'au salut de l'imam, puis rattrape ce qui lui manque."
+    ],
+    divergences: [
+      "Point à comparer — de quoi le fidèle est-il sûr ? Al-Dasūqī : « أَيْ عَنْ نَفْسِهِ وَعَنْ إمَامِهِ أَوْ عَنْ نَفْسِهِ فَقَطْ » ; le premier est l'avis de Saḥnūn, le second celui d'Ibn al-Qāsim. Al-Ḥaṭṭāb : le matn suit Saḥnūn.",
+      "Concordance — l'ordre « soubḥâna Llâh », signe, parole : al-Dasūqī précise le texte d'al-Dardīr, qui passe directement à la parole (« فَإِنْ لَمْ يَفْهَمْ بِالتَّسْبِيحِ كَلَّمُوهُ »)."
+    ],
+    exemple: "Au ẓuhr, l'imam se lève pour une cinquième rakʿa. Bilal est sûr que l'imam et lui ont prié quatre rakʿas complètes : il reste assis et dit « soubḥâna Llâh ». Son voisin, qui n'est pas sûr, se lève avec l'imam.",
+    erreurs_frequentes: [
+      "Se lever avec l'imam alors qu'on est sûr que rien ne manquait.",
+      "Rester assis en silence, sans dire « soubḥâna Llâh ».",
+      "Rester assis alors qu'on doute : dans le doute, on suit l'imam."
+    ],
+    termes: [
+      { ar: "مُوجِب", translit: "moûjib", def: "Ce qui rend une chose obligatoire ; ici, l'oubli qui oblige l'imam à ajouter une rakʿa." },
+      { ar: "يَقِين", translit: "yaqîn", def: "Certitude." }
+    ],
+    quiz: [
+      { q: "Mise en situation : l'imam se lève pour une cinquième rakʿa ; Bilal est sûr que la prière de l'imam et la sienne sont complètes. Que fait-il ?", choix: ["Il se lève avec l'imam", "Il quitte la prière", "Il reste assis et dit « soubḥâna Llâh »", "Il salue tout de suite"], bonne: 2, explication: "« فَمُتَيَقِّنُ انْتِفَاءِ مُوجِبِهَا يَجْلِسُ » ; « وَتَصِحُّ لَهُ إنْ سُبِّحَ لَهُ »." },
+      { q: "Son voisin doute qu'il manquait quelque chose. Que fait-il ?", choix: ["Il suit l'imam", "Il reste assis", "Il recommence la prière", "Il quitte la prière"], bonne: 0, explication: "« اتَّبَعَهُ وُجُوبًا فِي الْأَرْبَعِ »." },
+      { q: "Selon al-Dardīr, le fidèle sûr reste assis mais ne dit pas « soubḥâna Llâh ». Sa prière…", choix: ["est valable", "demande une prosternation", "demande une rakʿa", "est nulle"], bonne: 3, explication: "« فَإِنْ لَمْ يُسَبَّحْ لَهُ بَطَلَتْ عَلَيْهِ »." },
+      { q: "Selon al-Dasūqī, l'imam ne comprend pas « soubḥâna Llâh ». Que font les fidèles ?", choix: ["Ils lui parlent aussitôt", "Ils lui font signe, puis lui parlent s'il ne comprend pas", "Ils se lèvent", "Ils quittent la prière"], bonne: 1, explication: "« يُشِيرُونَ إلَيْهِ فَإِنْ لَمْ يَفْهَمْ بِالْإِشَارَةِ كَلَّمُوهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "56–57" },
+    alertes: [
+      "Matn : al-Dardīr vocalise « فَمُتَيَقِّنٌ انْتِفَاءَ » ; al-Ḥaṭṭāb et le plan : « فَمُتَيَقِّنُ انْتِفَاءِ » ; même sens (n° 1163).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 303–304 (Shamela 21604, pages 302–303) ; témoins : al-Kharashī (91/344–345) ; al-Mawwāq (21611/537–538)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-71",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 71,
+    titre: "Ne pas faire ce qu'on devait derrière cet imam",
+    titre_ar: "فَإِنْ خَالَفَ عَمْدًا بَطَلَتْ فِيهِمَا لَا سَهْوًا فَيَأْتِي الْجَالِسُ بِرَكْعَةٍ وَيُعِيدُهَا الْمُتَّبِعُ",
+    objectif: "Savoir ce que devient la prière de celui qui, exprès ou par oubli, ne fait pas ce qu'il devait quand l'imam se lève pour une rakʿa en trop.",
+    matn: "فَإِنْ خَالَفَ عَمْدًا بَطَلَتْ فِيهِمَا لَا سَهْوًا فَيَأْتِي الْجَالِسُ بِرَكْعَةٍ وَيُعِيدُهَا الْمُتَّبِعُ",
+    regle_pratique: "Celui qui fait exprès le contraire de ce qu'il devait (se lever au lieu de rester assis, ou rester assis au lieu de suivre) a une prière nulle, sauf s'il s'avère que son geste correspondait à la réalité ; par oubli, elle reste valable : si l'imam dit ensuite s'être levé pour une raison, celui qui est resté assis ajoute une rakʿa, et celui qui a suivi refait cette rakʿa.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'imam ne dit pas s'être levé pour une raison, aucun des deux n'ajoute rien (al-Dasūqī)."
+    },
+    explication: "« فَإِنْ خَالَفَ عَمْدًا بَطَلَتْ فِيهِمَا » : exprès, la prière est nulle dans les deux cas (celui qui devait rester assis et s'est levé ; celui qui devait suivre et est resté assis). Al-Dardīr : « عَمْدًا أَوْ جَهْلًا غَيْرَ مُتَأَوِّلٍ بَطَلَتْ », « إنْ لَمْ يَتَبَيَّنْ أَنَّ مُخَالَفَتَهُ مُوَافِقَةٌ لِمَا فِي الْوَاقِعِ ». Al-Dasūqī : « بَطَلَتْ » veut donc dire « exposée à la nullité » (« تَهَيَّأَتْ لِلْبُطْلَانِ لَا أَنَّهَا بَطَلَتْ بِالْفِعْلِ »). La réalité des faits, c'est نَفْسُ الْأَمْر (nafsou l-amr).\n\n« لَا سَهْوًا » : par oubli, la prière n'est pas nulle. « فَيَأْتِي الْجَالِسُ بِرَكْعَةٍ » : celui qui devait suivre et est resté assis par oubli ajoute une rakʿa. « وَيُعِيدُهَا الْمُتَّبِعُ » : celui qui devait rester assis et a suivi par oubli refait la rakʿa, si la raison de l'imam lui apparaît, ou s'il la pense ou en doute (al-Ḥaṭṭāb, d'après al-Hawwārī). Al-Dardīr rattache ces deux mesures au cas où l'imam dit « قُمْت لِمُوجِبٍ » ; al-Dasūqī : sinon, « فَلَا يَأْتِي الْجَالِسُ بِرَكْعَةٍ وَلَا يُعِيدُهَا الْمُتَّبِعُ ».\n\nAl-Ḥaṭṭāb : « وَلِهَذَا كَانَ الْأَوْلَى أَنْ يُؤَخِّرَ هَذَا الْكَلَامَ عَنْ قَوْلِهِ قُمْت لِمُوجِبٍ كَمَا فَعَلَ ابْنُ الْحَاجِبِ ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "L'imam qui prie cinq rakʿas : « فَصَلَاةُ الْإِمَامِ، وَمَنْ سَهَا مَعَهُ، أَوْ جَلَسَ تَامَّةٌ، وَيَسْجُدُونَ مَعَهُ لِسَهْوِهِ، وَتَفْسُدُ صَلَاةُ الْعَامِدِينَ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par al-Hawwārī, dans al-Ḥaṭṭāb ; al-Dasūqī ; al-Kharashī)", avis: "Celui qui devait rester assis, a suivi exprès, et dont l'imam avait bien une raison : la prière est valable.", statut: "qawl" },
+      { auteur: "al-Lakhmī (par al-Hawwārī, dans al-Ḥaṭṭāb ; al-Dasūqī)", avis: "Dans ce même cas, la prière est nulle : « وَرَأَى اللَّخْمِيُّ أَنَّ الصَّوَابَ أَنْ تَبْطُلَ ».", statut: "qawl" },
+      { auteur: "Ibn ʿAbd as-Salām et Ibn Hārūn (par al-Ḥaṭṭāb ; al-Dasūqī)", avis: "Celui qui a suivi par oubli refait la rakʿa : c'est le fondement de l'avis répandu ; un autre avis : la rakʿa faite avec l'imam lui suffit.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « عَمْدًا أَوْ جَهْلًا غَيْرَ مُتَأَوِّلٍ بَطَلَتْ » ; « فَيَأْتِي الْجَالِسُ » et « وَيُعِيدُهَا » « إنْ قَالَ الْإِمَامُ قُمْت لِمُوجِبٍ ».",
+    tarjih_hattab: "Celui qui devait suivre, est resté assis exprès, et dont l'imam s'est levé sans raison : « فَالظَّاهِرُ: أَنَّ صَلَاتَهُ تَصِحُّ، وَلَا تَضُرُّهُ مُخَالَفَتُهُ، وَلَمْ أَرَ فِي ذَلِكَ نَصًّا » (repris par al-Kharashī et al-Dasūqī).",
+    tanbihat: [
+      "Al-Dasūqī, d'après al-Bunānī — celui qui devait suivre et est resté assis en se trompant sur la règle : « وَإِنْ خَالَفَ مُتَأَوِّلًا فَكَالْعَامِدِ عَلَى الْمُعْتَمَدِ ».",
+      "Al-Dasūqī — d'après al-Majmūʿ, celui qui a suivi exprès, la prière étant valable selon Ibn al-Mawwāz, ne compte pas cette rakʿa : « عَمَلًا بِقَصْدِهِ », et il en ajoute une."
+    ],
+    divergences: [
+      "Divergence — refaire la rakʿa pour celui qui a suivi par oubli : le matn le dit, d'après Ibn ʿAbd as-Salām et Ibn Hārūn ; al-Bunānī, par al-Dasūqī : « قَدْ أَنْكَرَ ابْنُ عَرَفَةَ وُجُودَ الْقَوْلِ بِالْإِعَادَةِ الَّذِي اقْتَصَرَ عَلَيْهِ الْمُصَنِّفُ » ; Ibn ʿArafa : la rakʿa lui suffit.",
+      "Point à comparer — al-Dardīr rattache ces mesures à « قُمْت لِمُوجِبٍ » et voudrait lire le matn suivant sans son « وَ » ; al-Ḥaṭṭāb aurait voulu que Khalīl place ce passage après « قُمْت لِمُوجِبٍ »."
+    ],
+    exemple: "L'imam se lève pour une cinquième rakʿa. Karim, qui devait le suivre, reste assis par distraction ; après le salut, l'imam dit qu'il avait oublié une prosternation. Karim ajoute une rakʿa avant de saluer.",
+    erreurs_frequentes: [
+      "Croire que suivre exprès un imam qui ajoute une rakʿa est sans conséquence.",
+      "Ajouter une rakʿa alors que l'imam ne dit pas s'être levé pour une raison.",
+      "Confondre celui qui est resté assis (il ajoute une rakʿa) et celui qui a suivi (il refait la rakʿa)."
+    ],
+    termes: [
+      { ar: "نَفْسُ الْأَمْر", translit: "nafsou l-amr", def: "La réalité des faits, par opposition à ce que l'on croyait." },
+      { ar: "مُوجِب", translit: "moûjib", def: "Ce qui rend une chose obligatoire ; ici, l'oubli qui oblige l'imam à ajouter une rakʿa." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Karim devait suivre l'imam dans sa cinquième rakʿa, mais est resté assis par oubli ; l'imam dit ensuite qu'il avait oublié une prosternation. Que fait Karim ?", choix: ["Rien", "Il recommence la prière", "Il se prosterne seulement", "Il ajoute une rakʿa"], bonne: 3, explication: "« فَيَأْتِي الْجَالِسُ بِرَكْعَةٍ »." },
+      { q: "Celui qui devait rester assis suit l'imam exprès, et l'imam s'est levé sans raison. Sa prière…", choix: ["est valable", "est nulle", "demande une rakʿa", "demande une prosternation"], bonne: 1, explication: "« فَإِنْ خَالَفَ عَمْدًا بَطَلَتْ فِيهِمَا »." },
+      { q: "Selon al-Dasūqī, l'imam ne dit pas s'être levé pour une raison. Celui qui a suivi par oubli…", choix: ["n'a rien à refaire", "refait la rakʿa", "recommence la prière", "ajoute deux rakʿas"], bonne: 0, explication: "« فَلَا يَأْتِي الْجَالِسُ بِرَكْعَةٍ وَلَا يُعِيدُهَا الْمُتَّبِعُ »." },
+      { q: "Selon al-Ḥaṭṭāb, celui qui devait suivre reste assis exprès, puis il s'avère que l'imam s'est levé sans raison. Sa prière…", choix: ["est nulle", "demande une rakʿa", "est apparemment valable", "est à refaire dans le temps"], bonne: 2, explication: "« فَالظَّاهِرُ: أَنَّ صَلَاتَهُ تَصِحُّ، وَلَا تَضُرُّهُ مُخَالَفَتُهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "57–58" },
+    alertes: [
+      "Mawāhib : « وَأُصَلِّ الْمَشْهُورِ الْإِعَادَةُ » (Shamela 569/608) ; al-Dasūqī cite la même phrase : « وَأَصْلُ الْمَشْهُورِ الْإِعَادَةُ » ; la fiche suit al-Dasūqī (n° 1161).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 304–305 (Shamela 21604, pages 303–304) ; témoins : al-Kharashī (91/345) ; al-Mawwāq (21611/538–539)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-72",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 72,
+    titre: "L'imam qui dit s'être levé pour une raison",
+    titre_ar: "وَإِنْ قَالَ قُمْت لِمُوجِبٍ صَحَّتْ لِمَنْ لَزِمَهُ اتِّبَاعُهُ وَتَبِعَهُ وَلِمُقَابِلِهِ إنْ سَبَّحَ",
+    objectif: "Savoir pour qui la prière reste valable quand l'imam dit, après le salut, avoir eu une raison d'ajouter une rakʿa.",
+    matn: "وَإِنْ قَالَ قُمْت لِمُوجِبٍ صَحَّتْ لِمَنْ لَزِمَهُ اتِّبَاعُهُ وَتَبِعَهُ وَلِمُقَابِلِهِ إنْ سَبَّحَ",
+    regle_pratique: "Si l'imam dit après le salut s'être levé pour une raison (une Fātiḥa ou une prosternation oubliée), la prière est valable pour celui qui devait le suivre et l'a suivi, et pour celui qui devait rester assis et l'est resté, à condition qu'il ait dit « soubḥâna Llâh » et qu'il reste sûr que rien ne manquait.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui est resté assis sans dire « soubḥâna Llâh » a une prière nulle et la refait toujours (al-Kharashī)."
+    },
+    explication: "« وَإِنْ قَالَ قُمْت لِمُوجِبٍ » : après le salut, l'imam explique sa rakʿa en plus ; al-Ḥaṭṭāb : « بِأَنْ يَقُولَ أَسْقَطْت الْفَاتِحَةَ أَوْ أَسْقَطْت سَجْدَةً مِنْ رَكْعَةٍ مِنْ الرَّكَعَاتِ ».\n\n« صَحَّتْ لِمَنْ لَزِمَهُ اتِّبَاعُهُ وَتَبِعَهُ » : valable pour celui qui devait suivre et a suivi ; al-Ḥaṭṭāb ajoute : « يُرِيدُ أَوْ جَلَسَ سَهْوًا », en ajoutant une rakʿa. Al-Dasūqī : pour celui-là, « أَيْ سَوَاءٌ قَالَ الْإِمَامُ قُمْت لِمُوجِبٍ أَمْ لَا ».\n\n« وَلِمُقَابِلِهِ إنْ سَبَّحَ » : et pour l'autre ; al-Dardīr : « صَحَّتْ لِمُقَابِلِهِ وَهُوَ مَنْ لَزِمَهُ الْجُلُوسُ وَجَلَسَ », s'il a dit « soubḥâna Llâh ». Al-Ḥaṭṭāb : c'est celui qui reste sûr de lui, « وَلَمْ يُؤَثِّرْ عِنْدَهُ قَوْلُ الْإِمَامِ قُمْت لِمُوجِبٍ شَيْئًا ». Al-Kharashī : deux conditions, « وَالْقَيْدُ الْأَوَّلُ لِسَحْنُونٍ وَالثَّانِي لِابْنِ الْمَوَّازِ ».\n\nLa condition du « soubḥâna Llâh » vient de Saḥnūn ; at-Tawḍīḥ, par al-Ḥaṭṭāb : « شَرَطَ سَحْنُونٌ فِي صِحَّةِ صَلَاةِ الْجَالِسِ التَّسْبِيحَ وَاسْتَبْعَدَهُ أَبُو عِمْرَانَ وَرَأَى ابْنِ رُشْدٍ أَنَّهُ تَفْسِيرٌ لِلْمَذْهَبِ ».",
+    aqwal: [
+      { auteur: "Saḥnūn (par al-Mawwāq)", avis: "« وَإِنَّمَا تَصِحُّ صَلَاةُ مَنْ جَلَسَ وَلَمْ يَتَّبِعْهُ إذَا أَيْقَنَ أَنَّهُ لَمْ يُسْقِطْ شَيْئًا وَسَبَّحَ بِهِ ».", statut: "non_precise" },
+      { auteur: "Abū ʿImrān (par at-Tawḍīḥ, dans al-Ḥaṭṭāb)", avis: "Il trouve cette condition peu fondée.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par at-Tawḍīḥ, dans al-Ḥaṭṭāb)", avis: "La condition explique l'école ; Khalīl s'appuie sur lui : « وَاعْتَمَدَ الْمُصَنِّفُ كَلَامَ ابْنِ رُشْدٍ ».", statut: "non_precise" },
+      { auteur: "Ibn Nājī (par al-Ḥaṭṭāb)", avis: "Celui qui est resté assis ajoute une rakʿa s'il croit l'imam ou doute ; « وَإِنْ كَذَّبَهُ لَمْ يَلْزَمْهُ شَيْءٌ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « صَحَّتْ لِمُقَابِلِهِ وَهُوَ مَنْ لَزِمَهُ الْجُلُوسُ وَجَلَسَ » « إنْ سَبَّحَ » ; al-Dasūqī : « أَيْ وَلَمْ يَتَغَيَّرْ يَقِينُهُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après al-Hawwārī — celui qui est sûr, resté assis, ou qui a suivi par oubli ou par mauvaise compréhension de la règle, a une prière valable si l'imam dit après le salut avoir laissé un pilier.",
+      "Al-Mawwāq, d'après al-Māzarī — dans ce cas, la prière des distraits est valable, celle des assis aussi s'ils étaient sûrs ; ceux qui ont suivi exprès en étant sûrs ont une prière nulle."
+    ],
+    divergences: [
+      "Point à comparer — lecture du matn : al-Dardīr : « صَوَابُهُ إسْقَاطُ الْوَاوِ مِنْهُ وَإِدْخَالُهَا عَلَى قَوْلِهِ » (« قُمْت لِمُوجِبٍ » serait la condition de la fiche précédente, et « وَصَحَّتْ » commencerait une phrase) ; al-Ḥaṭṭāb et al-Kharashī lisent le matn tel quel."
+    ],
+    exemple: "Après le salut, l'imam explique qu'il s'est levé pour une cinquième rakʿa parce qu'il avait oublié la Fātiḥa dans une rakʿa. Nora, sûre que rien ne manquait, était restée assise et avait dit « soubḥâna Llâh » ; elle reste sûre d'elle : sa prière est valable. Sami, qui doutait, avait suivi l'imam : sa prière est valable aussi.",
+    erreurs_frequentes: [
+      "Rester assis sans dire « soubḥâna Llâh », puis croire sa prière valable.",
+      "Croire que la parole de l'imam annule la prière de ceux qui sont restés assis, même s'ils restent sûrs.",
+      "Oublier d'ajouter une rakʿa quand on est resté assis par oubli et qu'on croit l'imam."
+    ],
+    termes: [
+      { ar: "تَسْبِيح", translit: "tasbîḥ", def: "Glorification : dire « soubḥâna… », déclarer Allah pur de toute imperfection." },
+      { ar: "يَقِين", translit: "yaqîn", def: "Certitude." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Nora, sûre que rien ne manquait, est restée assise et a dit « soubḥâna Llâh » ; l'imam dit ensuite avoir oublié la Fātiḥa. Nora reste sûre d'elle. Sa prière…", choix: ["est nulle", "est valable", "demande une rakʿa", "demande une prosternation"], bonne: 1, explication: "« وَلِمُقَابِلِهِ إنْ سَبَّحَ »." },
+      { q: "Même cas, mais Nora n'a pas dit « soubḥâna Llâh ». Sa prière…", choix: ["est valable", "demande une prosternation", "demande une rakʿa", "est nulle"], bonne: 3, explication: "« شَرَطَ سَحْنُونٌ فِي صِحَّةِ صَلَاةِ الْجَالِسِ التَّسْبِيحَ »." },
+      { q: "Sami devait suivre l'imam et l'a suivi. Sa prière…", choix: ["est nulle", "demande une rakʿa", "est valable", "demande une prosternation seulement"], bonne: 2, explication: "« صَحَّتْ لِمَنْ لَزِمَهُ اتِّبَاعُهُ وَتَبِعَهُ »." },
+      { q: "Selon Ibn Nājī, celui qui est resté assis ne croit pas l'imam. Que doit-il ?", choix: ["Rien", "Une rakʿa", "Une prosternation", "Refaire la prière"], bonne: 0, explication: "« وَإِنْ كَذَّبَهُ لَمْ يَلْزَمْهُ شَيْءٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "58" },
+    alertes: [
+      "Hukm : « wajib » pour la condition du « soubḥâna Llâh » ; le passage ne donne pas de degré.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 305 (Shamela 21604, page 304) ; témoins : al-Kharashī (91/345) ; al-Mawwāq (21611/539–540)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-72b",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 72,
+    titre: "Celui qui l'a suivi, ou non, par erreur",
+    titre_ar: "كَمُتَّبِعٍ تَأَوَّلَ وُجُوبَهُ عَلَى الْمُخْتَارِ لَا لِمَنْ لَزِمَهُ اتِّبَاعُهُ فِي نَفْسِ الْأَمْرِ وَلَمْ يَتَّبِعْ",
+    objectif: "Savoir ce que devient la prière de celui qui a suivi l'imam par erreur sur la règle, et de celui qui est resté assis alors qu'il manquait bien quelque chose.",
+    matn: "كَمُتَّبِعٍ تَأَوَّلَ وُجُوبَهُ عَلَى الْمُخْتَارِ لَا لِمَنْ لَزِمَهُ اتِّبَاعُهُ فِي نَفْسِ الْأَمْرِ وَلَمْ يَتَّبِعْ",
+    regle_pratique: "Celui qui devait rester assis mais a suivi l'imam en croyant devoir le suivre garde une prière valable (choix d'al-Lakhmī) ; celui qui, sûr que rien ne manquait, est resté assis, puis apprend de l'imam qu'il manquait quelque chose et le croit ou en doute, a une prière nulle.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui a suivi par erreur sur la règle, puis voit apparaître la raison de l'imam : faut-il refaire la rakʿa ? Deux avis (al-Ḥaṭṭāb, d'après al-Hawwārī)."
+    },
+    explication: "« كَمُتَّبِعٍ تَأَوَّلَ وُجُوبَهُ عَلَى الْمُخْتَارِ » : comme pour la fiche précédente, la prière est valable pour celui qui a suivi l'imam par une interprétation erronée, le مُتَأَوِّل (mouta'awwil). Al-Dardīr : il « تَأَوَّلَ بِجَهْلِهِ وُجُوبَهُ », alors qu'il devait rester assis, sûr que rien ne manquait ; « عِنْدَ اللَّخْمِيِّ لِعُذْرِهِ بِتَأْوِيلِهِ ». Al-Dasūqī : il s'appuie, par exemple, sur le hadith « l'imam a été établi pour être suivi ». C'est المُخْتَار (al-moukhtâr) d'al-Lakhmī ; al-Ḥaṭṭāb : « وَالْجَارِي عَلَى الْمَشْهُورِ إلْحَاقُ الْجَاهِلِ بِالْعَامِدِ لَكِنْ مَشَى الْمُؤَلِّفُ هُنَا عَلَى اخْتِيَارِ اللَّخْمِيِّ ».\n\n« لَا لِمَنْ لَزِمَهُ اتِّبَاعُهُ فِي نَفْسِ الْأَمْرِ وَلَمْ يَتَّبِعْ » : pas pour celui qui devait en réalité suivre et ne l'a pas fait. Al-Ḥaṭṭāb : sûr que rien ne manquait, il est resté assis ; l'imam dit ensuite s'être levé pour une raison, et il le croit ou en doute : « فَإِنَّ صَلَاتَهُ بَاطِلَةٌ؛ لِأَنَّهُ كَانَ يَلْزَمُهُ أَنْ يَتَّبِعَ الْإِمَامَ فِي نَفْسِ الْأَمْرِ ». Al-Kharashī : « فَهُوَ مُؤَاخَذٌ بِالظَّاهِرِ تَارَةً وَبِمَا فِي نَفْسِ الْأَمْرِ أُخْرَى ».",
+    aqwal: [
+      { auteur: "al-Lakhmī (par al-Ḥaṭṭāb ; al-Dardīr ; al-Kharashī)", avis: "Celui qui a suivi en croyant devoir le faire a une prière valable ; al-Kharashī : « فَإِنَّ كَلَامَ اللَّخْمِيِّ هُوَ الْمَذْهَبُ ».", statut: "rajih" },
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "Deux avis sur la nullité, « وَهُمَا عَلَى الْخِلَافِ فِي الْجَاهِلِ، هَلْ هُوَ كَالْعَامِدِ أَوْ كَالنَّاسِي؟ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par at-Tawḍīḥ et al-Hawwārī, dans al-Ḥaṭṭāb)", avis: "Celui qui est resté assis puis croit l'imam ou doute a une prière nulle.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Dans ce second cas aussi, la prière est valable : « وَالصَّوَابُ: أَنْ يُتِمَّ؛ لِأَنَّهُ جَلَسَ مُتَأَوِّلًا ».", statut: "qawl" },
+      { auteur: "Ibn Yūnus (par Ibn Nājī, dans al-Ḥaṭṭāb)", avis: "Selon Ibn al-Mawwāz, la nullité ne vaut que s'ils ne sont pas sûrs de leur prière : « فَإِنْ أَيْقَنُوا أَنَّهُمْ لَمْ يَتْرُكُوا شَيْئًا فَصَلَاتُهُمْ تَامَّةٌ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « تَأَوَّلَ بِجَهْلِهِ وُجُوبَهُ » « عِنْدَ اللَّخْمِيِّ لِعُذْرِهِ بِتَأْوِيلِهِ » ; « لَا تَصِحُّ لِمَنْ لَزِمَهُ اتِّبَاعُهُ فِي نَفْسِ الْأَمْرِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Ghāzī — pourquoi Khalīl suit al-Lakhmī dans le premier cas et non dans le second : « لِأَنَّ اخْتِيَارَهُ فِي الْأُولَى وَافَقَ فِيهِ مَنْصُوصًا », alors que dans le second son avis contredit le texte transmis.",
+      "Al-Ḥaṭṭāb, d'après al-Hawwārī — quand la raison de l'imam apparaît à celui qui a suivi, la rakʿa est-elle à refaire ? Khalīl demande au distrait de la refaire, et al-Hawwārī : « الْمُتَأَوِّلُ أَحْرَى »."
+    ],
+    divergences: [
+      "Point à comparer — al-Māzarī, par al-Mawwāq : ceux qui ont suivi exprès en étant sûrs ont une prière nulle, « إلَّا أَنْ يَتَأَوَّلُوا وُجُوبَ اتِّبَاعِهِ فَتَكُونَ إعَادَتُهُمْ مُسْتَحَبَّةً » ; le matn et al-Dardīr ne parlent pas de refaire la prière.",
+      "Concordance — al-Dasūqī et al-Kharashī : celui qui est resté assis sûr de lui, puis croit l'imam, a une prière nulle."
+    ],
+    exemple: "L'imam se lève pour une cinquième rakʿa. Ilyes, sûr que rien ne manquait, se lève quand même, car il croit qu'on doit toujours suivre l'imam : sa prière est valable selon l'avis choisi. Son voisin, sûr aussi, reste assis ; après le salut, l'imam dit avoir oublié une prosternation, et le voisin le croit : sa prière est nulle, il la refait.",
+    erreurs_frequentes: [
+      "Croire que suivre l'imam par erreur sur la règle annule toujours la prière.",
+      "Croire que rester assis sûr de soi protège dans tous les cas, même si l'on croit ensuite l'imam.",
+      "Confondre celui qui suit par erreur sur la règle et celui qui suit exprès en sachant qu'il ne le doit pas."
+    ],
+    termes: [
+      { ar: "مُتَأَوِّل", translit: "mouta'awwil", def: "Celui qui agit selon une interprétation erronée de la règle, en croyant bien faire." },
+      { ar: "المُخْتَار", translit: "al-moukhtâr", def: "Forme nominale : choix d'al-Lakhmī parmi des avis déjà transmis." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Ilyes, sûr que rien ne manquait, suit quand même l'imam dans sa cinquième rakʿa parce qu'il croit qu'on doit toujours le suivre. Selon l'avis choisi, sa prière…", choix: ["est à refaire dans le temps", "est nulle", "demande une rakʿa", "est valable"], bonne: 3, explication: "« كَمُتَّبِعٍ تَأَوَّلَ وُجُوبَهُ عَلَى الْمُخْتَارِ »." },
+      { q: "Son voisin, sûr aussi, reste assis ; après le salut, il croit l'imam qui dit avoir oublié une prosternation. Sa prière…", choix: ["est nulle", "demande une rakʿa", "est valable", "demande une prosternation"], bonne: 0, explication: "« لَا لِمَنْ لَزِمَهُ اتِّبَاعُهُ فِي نَفْسِ الْأَمْرِ وَلَمْ يَتَّبِعْ »." },
+      { q: "Selon al-Ḥaṭṭāb, que donnerait l'avis répandu sur l'ignorant, pour celui qui suit par erreur sur la règle ?", choix: ["La validité", "La nullité, car l'ignorant est traité comme celui qui agit exprès", "Une prosternation", "Une rakʿa"], bonne: 1, explication: "« وَالْجَارِي عَلَى الْمَشْهُورِ إلْحَاقُ الْجَاهِلِ بِالْعَامِدِ »." },
+      { q: "Selon Ibn Ghāzī, pourquoi Khalīl suit-il al-Lakhmī dans le premier cas seulement ?", choix: ["Par hasard", "Parce que le second cas est rare", "Parce que dans le premier, son choix rejoint un texte transmis", "Parce qu'Ibn al-Qāsim l'a demandé"], bonne: 2, explication: "« لِأَنَّ اخْتِيَارَهُ فِي الْأُولَى وَافَقَ فِيهِ مَنْصُوصًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "58–59" },
+    alertes: [
+      "Statut « rajih » pour al-Lakhmī d'après al-Kharashī (« هُوَ الْمَذْهَبُ ») ; le texte ne dit pas « rājiḥ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 305 (Shamela 21604, page 304) ; témoins : al-Kharashī (91/345–346) ; al-Mawwāq (21611/539–542)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-73",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 73,
+    titre: "Le retardataire et la cinquième rakʿa",
+    titre_ar: "وَلَمْ تُجْزِ مَسْبُوقًا عَلِمَ بِخَامِسِيَّتِهَا وَهَلْ كَذَا إنْ لَمْ يَعْلَمْ أَوْ تُجْزِئُ إلَّا أَنْ يُجْمِعَ مَأْمُومُهُ عَلَى نَفْيِ الْمُوجِبِ قَوْلَانِ",
+    objectif: "Savoir si le retardataire peut compter la rakʿa en trop de l'imam à la place de celle qu'il a manquée.",
+    matn: "وَلَمْ تُجْزِ مَسْبُوقًا عَلِمَ بِخَامِسِيَّتِهَا وَهَلْ كَذَا إنْ لَمْ يَعْلَمْ أَوْ تُجْزِئُ إلَّا أَنْ يُجْمِعَ مَأْمُومُهُ عَلَى نَفْيِ الْمُوجِبِ قَوْلَانِ",
+    regle_pratique: "Le retardataire ne suit pas l'imam dans une rakʿa qu'il sait être en trop ; s'il le fait, il ne la compte pas et rattrape sa rakʿa après le salut, et sa prière n'est valable que si l'imam dit s'être levé pour une raison sans que tous les fidèles le contredisent ; s'il ne savait pas, deux avis sur le fait de la compter.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "S'il l'a suivi en le sachant, et que l'imam ne dit pas s'être levé pour une raison, ou que tous les fidèles le contredisent, la prière est nulle (al-Dardīr)."
+    },
+    explication: "« وَلَمْ تُجْزِ مَسْبُوقًا عَلِمَ بِخَامِسِيَّتِهَا » : le مَسْبُوق (masboûq), le retardataire, qui suit l'imam dans une rakʿa qu'il sait être la cinquième ne peut pas la compter. Al-Dardīr : « وَسَوَاءٌ كَانَتْ أُولَى الْمَسْبُوقِ أَمْ لَا ». Al-Dasūqī : c'est l'effet après coup ; « وَأَمَّا الْقُدُومُ عَلَى اتِّبَاعِهِ فَهُوَ حَرَامٌ ». Elle ne compte pas parce qu'il l'a faite comme une rakʿa en trop, non pour rattraper la sienne.\n\nSa prière : al-Dardīr : « وَتَصِحُّ صَلَاتُهُ وَيَأْتِي بِمَا فَاتَهُ إنْ قَالَ الْإِمَامُ قُمْت لِمُوجِبٍ وَلَمْ يُجْمِعْ مَأْمُومُهُ عَلَى نَفْيِهِ » ; « فَإِنْ لَمْ يَقُلْ قُمْت لِمُوجِبٍ أَوْ أَجْمَعَ الْمَأْمُومُ عَلَى نَفْيِهِ بَطَلَتْ الصَّلَاةُ ». Al-Ḥaṭṭāb, d'après at-Tawḍīḥ (Ibn Yūnus, al-Māzarī) : si l'imam n'avait rien oublié, « بَطَلَتْ صَلَاةُ الْمَسْبُوقِ؛ لِأَنَّهُ كَانَ يَجِبُ عَلَيْهِ أَنْ لَا يَتَّبِعَهُ فِيهَا حَيْثُ عَلِمَ بِخَامِسِيَّتِهَا ».\n\n« وَهَلْ كَذَا إنْ لَمْ يَعْلَمْ أَوْ تُجْزِئُ إلَّا أَنْ يُجْمِعَ مَأْمُومُهُ عَلَى نَفْيِ الْمُوجِبِ قَوْلَانِ » : s'il ne savait pas, la rakʿa ne compte-t-elle pas non plus, ou compte-t-elle sauf si tous les fidèles sont d'accord qu'il n'y avait pas de raison ? Deux avis. Al-Dardīr : si l'imam ne dit pas s'être levé pour une raison, « لَمْ تَجُزْ الرَّكْعَةُ قَطْعًا وَصَحَّتْ الصَّلَاةُ ».",
+    aqwal: [
+      { auteur: "Mālik (par al-Lakhmī, dans al-Mawwāq ; at-Tawḍīḥ, dans al-Ḥaṭṭāb ; al-Kharashī)", avis: "Le retardataire qui prie la cinquième en le sachant ne la compte pas ; si l'imam n'avait rien oublié : « فَصَلَّاهَا مَعَهُ عَالِمًا أَنَّهَا خَامِسَةٌ بَطَلَتْ صَلَاتُهُ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par at-Tawḍīḥ, dans al-Ḥaṭṭāb ; al-Dasūqī ; al-Kharashī)", avis: "Elle compte : « لِأَنَّ الْغَيْبَ كَشَفَ أَنَّهَا رَابِعَةٌ » ; mais il vaut mieux ne pas le suivre (al-Mawwāq).", statut: "qawl" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Mawwāq)", avis: "« وَالْأَظْهَرُ مِنْ الْقَوْلَيْنِ نِيَابَتُهَا لِلْمَسْبُوقِ عَنْ رَكْعَةٍ », car l'imam y reprend sa prière.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus et al-Hawwārī (par al-Ḥaṭṭāb)", avis: "Sans savoir : elle compte, sauf si tous les fidèles sont d'accord qu'il n'y avait pas de raison.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « وَتَصِحُّ صَلَاتُهُ وَيَأْتِي بِمَا فَاتَهُ إنْ قَالَ الْإِمَامُ قُمْت لِمُوجِبٍ وَلَمْ يُجْمِعْ مَأْمُومُهُ عَلَى نَفْيِهِ » ; pour celui qui ne savait pas, le matn laisse deux avis.",
+    tarjih_hattab: "Le premier avis du matn (sans savoir, elle ne compte jamais) n'est pas connu de lui : « أَنَّ الْقَوْلَ الْأَوَّلَ يَقُولُ بِعَدَمِ الْإِجْزَاءِ مُطْلَقًا، وَلَمْ أَقِفْ عَلَيْهِ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Ghāzī — « nier la raison » s'entend de leurs propres prières, non de celle de l'imam ; al-Ḥaṭṭāb répond que, selon l'avis de Saḥnūn suivi par Khalīl, cela vise aussi la prière de l'imam.",
+      "Al-Ḥaṭṭāb, d'après Ibn Bashīr — le retardataire qui sait pourquoi l'imam ajoute une rakʿa : deux avis, selon que l'imam rattrape (قَضَاء) ou poursuit sa prière (بِنَاء) dans cette rakʿa ; « وَالْمَشْهُورُ أَنَّهَا بِنَاءٌ فَيَتَّبِعُهُ فِيهَا »."
+    ],
+    divergences: [
+      "Divergence — l'existence du premier avis : al-Ḥaṭṭāb ne le connaît pas, et al-Dardīr reprend l'objection (« وَاعْتَرَضَ عَلَيْهِ بِأَنَّ الْقَوْلَ الْأَوَّلَ لَيْسَ بِمَوْجُودٍ ») ; Ṭufā, par al-Dasūqī, le retrouve : « وَتَعَقَّبَهُ طفى بِأَنَّ ابْنَ بَشِيرٍ ذَكَرَهُ », ainsi qu'Ibn ʿArafa, Ibn Shās et Ibn al-Ḥājib.",
+      "Point à comparer — al-Kharashī : quand les fidèles ne sont pas tous d'accord, elle compte « مِنْ غَيْرِ خِلَافٍ »."
+    ],
+    exemple: "Hamza a rejoint l'imam à la deuxième rakʿa du ʿaṣr. L'imam se lève pour une cinquième rakʿa ; Hamza sait que c'est la cinquième de l'imam. Il ne le suit pas : il reste assis, puis, après le salut de l'imam, se lève pour rattraper la rakʿa qu'il a manquée.",
+    erreurs_frequentes: [
+      "Suivre l'imam dans une rakʿa qu'on sait être en trop, pour « rattraper » sa rakʿa manquée.",
+      "Compter cette rakʿa à la place de celle qu'on a manquée.",
+      "Croire que la prière reste valable même si l'imam ne dit pas s'être levé pour une raison."
+    ],
+    termes: [
+      { ar: "مَسْبُوق", translit: "masboûq", def: "Celui qui a rejoint l'imam en retard, après une ou plusieurs rakʿa." },
+      { ar: "إِجْزَاء", translit: "ijzâ'", def: "Fait qu'un acte suffit et acquitte de l'obligation, même s'il n'est pas la manière demandée." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Hamza, arrivé à la deuxième rakʿa, sait que l'imam se lève pour sa cinquième rakʿa. Que fait-il ?", choix: ["Il reste assis et rattrape sa rakʿa après le salut", "Il suit l'imam pour rattraper sa rakʿa", "Il quitte la prière", "Il salue avec les autres"], bonne: 0, explication: "« وَأَمَّا الْقُدُومُ عَلَى اتِّبَاعِهِ فَهُوَ حَرَامٌ »." },
+      { q: "Il l'a suivi en le sachant. Peut-il compter cette rakʿa ?", choix: ["Oui", "Oui, s'il a récité la sourate", "Non", "Seulement au vendredi"], bonne: 2, explication: "« وَلَمْ تُجْزِ مَسْبُوقًا عَلِمَ بِخَامِسِيَّتِهَا »." },
+      { q: "Toujours en le sachant, l'imam ne dit pas après le salut s'être levé pour une raison. Selon al-Dardīr, la prière de Hamza…", choix: ["est valable", "demande une prosternation", "demande deux rakʿas", "est nulle"], bonne: 3, explication: "« فَإِنْ لَمْ يَقُلْ قُمْت لِمُوجِبٍ … بَطَلَتْ الصَّلَاةُ »." },
+      { q: "Selon Ibn al-Mawwāz, pourquoi la rakʿa pourrait-elle compter ?", choix: ["Parce que l'imam est plus savant", "Parce qu'il s'avère qu'elle était en réalité une quatrième", "Parce que le retardataire a récité", "Parce que c'est une sunna"], bonne: 1, explication: "« لِأَنَّ الْغَيْبَ كَشَفَ أَنَّهَا رَابِعَةٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "59–60" },
+    alertes: [
+      "Hukm : « haram » pour le fait de suivre en sachant, d'après al-Dasūqī.",
+      "Matn : al-Kharashī lit « مَأْمُومُوهُ » ; al-Dardīr, al-Mawwāq et le plan « مَأْمُومُهُ » ; même sens (n° 1163).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 305–306 (Shamela 21604, pages 304–305) ; témoins : al-Kharashī (91/346–347) ; al-Mawwāq (21611/542–543)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-74",
+    kitab: "sal", bab: "01", fasl: "09", ordre: 74,
+    titre: "Ajouter exprès une cinquième rakʿa, quand on a oublié une prosternation",
+    titre_ar: "وَتَارِكُ سَجْدَةٍ مِنْ كَأُولَاهُ لَا تُجْزِئُهُ الْخَامِسَةُ إنْ تَعَمَّدَهَا",
+    objectif: "Savoir si une rakʿa ajoutée exprès peut remplacer une rakʿa perdue par l'oubli d'une prosternation.",
+    matn: "وَتَارِكُ سَجْدَةٍ مِنْ كَأُولَاهُ لَا تُجْزِئُهُ الْخَامِسَةُ إنْ تَعَمَّدَهَا",
+    regle_pratique: "Celui qui a perdu une rakʿa par l'oubli d'une prosternation, sans s'en apercevoir, et ajoute exprès une rakʿa qu'il croit en trop, ne peut pas la compter pour la rakʿa perdue : il doit encore faire une rakʿa ; s'il l'avait ajoutée par oubli, elle compte selon l'avis répandu.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Validité de la prière : al-Dardīr la tient pour valable ; al-Ḥaṭṭāb rapporte qu'elle est nulle selon l'avis répandu (voir divergences)."
+    },
+    explication: "« وَتَارِكُ سَجْدَةٍ مِنْ كَأُولَاهُ » : il a oublié une prosternation de la première rakʿa (ou d'une autre), et la rakʿa est perdue parce qu'il a lié la suivante ; al-Dardīr : il ne s'en est pas aperçu, « وَاعْتَقَدَ كَمَالَ صَلَاتِهِ وَأَتَى بِرَكْعَةٍ خَامِسَةٍ ».\n\n« لَا تُجْزِئُهُ الْخَامِسَةُ إنْ تَعَمَّدَهَا » : cette rakʿa ne compte pas s'il l'a ajoutée exprès. Al-Dardīr : « لِأَنَّهُ لَمْ يَأْتِ بِهَا بِنِيَّةِ الْجَبْرِ وَلَا بُدَّ مِنْ إتْيَانِهِ بِرَكْعَةٍ ». Al-Ḥaṭṭāb salue la formule : « أَجَادَ - رَحِمَهُ اللَّهُ تَعَالَى - فِيمَا قَالَهُ ». Al-Kharashī, d'après Ibn Ghallāb : « لِأَنَّهُ لَاعِبٌ ».\n\nPar oubli, elle compte ; al-Ḥaṭṭāb : « وَهُوَ اخْتِيَارُ ابْنِ الْمَوَّازِ وَقَالَ: إنَّهُ الصَّوَابُ » ; Ibn Ghallāb : « فَالْمَشْهُورُ: أَنَّهَا تُجْزِئُهُ ».\n\nS'il s'était aperçu de l'oubli avant de faire cette rakʿa, elle n'est pas en trop ; al-Dasūqī : « لِأَنَّهُ عِوَضٌ عَمَّا حَصَلَ فِيهِ الْخَلَلُ ». Al-Kharashī : « وَلَا مَفْهُومَ لِخَامِسَةٍ » (même règle pour la quatrième d'une prière de trois).",
+    aqwal: [
+      { auteur: "Saḥnūn ; approuvé par Ibn al-Mawwāz (par al-Kharashī)", avis: "Ajoutée exprès, elle ne compte pas ; Ibn Ghallāb : « وَهُوَ الْمَشْهُورُ ».", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (par Ibn Ghallāb, dans al-Ḥaṭṭāb)", avis: "Ajoutée exprès, elle compte.", statut: "qawl" },
+      { auteur: "Ibn al-Mawwāz (par al-Ḥaṭṭāb) ; Ibn Ghallāb", avis: "Ajoutée par oubli, elle compte ; « فَالْمَشْهُورُ: أَنَّهَا تُجْزِئُهُ ».", statut: "mashhur" },
+      { auteur: "Ibn al-Qāsim (par adh-Dhakhīra, dans al-Ḥaṭṭāb ; al-Dasūqī)", avis: "Même par oubli, elle ne compte pas : « لَا تُجْزِئهُ، وَيَأْتِي بِرَكْعَةٍ، وَصَلَاتُهُ صَحِيحَةٌ عَلَى الْقَوْلَيْنِ جَمِيعًا ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « لَا تُجْزِئُهُ » ; « وَلَا بُدَّ مِنْ إتْيَانِهِ بِرَكْعَةٍ وَلَمْ تَبْطُلْ صَلَاتُهُ » ; al-Dasūqī : « وَهُوَ مَا قَالَهُ ابْنُ غَلَّابٍ وَهُوَ الْمَشْهُورُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb — Khalīl ne dit pas que la prière est nulle, car il l'a déjà dit d'un ajout voulu comme une prosternation, et à plus forte raison d'une rakʿa.",
+      "Al-Kharashī — la règle vaut pour celui qui prie seul, l'imam et celui qui suit l'imam, mais pas pour le retardataire (fiche précédente)."
+    ],
+    divergences: [
+      "Divergence — validité de la prière après une rakʿa ajoutée exprès : al-Ḥaṭṭāb : « فَالْمَشْهُورُ: تَبْطُلُ صَلَاتُهُ بِزِيَادَةِ تِلْكَ الرَّكْعَةِ، وَقِيلَ: تَصِحُّ نَقَلَهُ الْهَوَّارِيُّ » ; al-Dardīr : « وَلَمْ تَبْطُلْ صَلَاتُهُ » « نَظَرًا لِمَا فِي نَفْسِ الْأَمْرِ مِنْ انْقِلَابِ رَكَعَاتِهِ » ; al-Dasūqī : l'avis répandu d'Ibn Ghallāb, contre « وَقَالَ الْهَوَّارِيُّ الْمَشْهُورُ الْبُطْلَانُ حِينَئِذٍ نَظَرًا لِلتَّلَاعُبِ فِي قَصْدِهِ ».",
+      "Point à comparer — conciliation proposée par al-Dasūqī : « وَيُمْكِنُ حَمْلُ مَا قَالَهُ الْهَوَّارِيُّ عَلَى الْفَذِّ وَالْإِمَامِ وَمَا لِابْنِ غَلَّابٍ عَلَى الْمَأْمُومِ »."
+    ],
+    exemple: "Au ẓuhr, seul, Yassine a oublié une prosternation de la première rakʿa sans s'en apercevoir. Après quatre rakʿas, il ajoute exprès une cinquième rakʿa, qu'il croit en trop, puis se souvient de la prosternation oubliée. Cette cinquième ne remplace pas la rakʿa perdue : selon al-Dardīr, il doit encore faire une rakʿa.",
+    erreurs_frequentes: [
+      "Compter une rakʿa ajoutée exprès à la place d'une rakʿa perdue.",
+      "Croire que la règle ne vaut que pour la cinquième rakʿa d'une prière de quatre.",
+      "Croire qu'une rakʿa ajoutée par oubli ne compte jamais."
+    ],
+    termes: [
+      { ar: "رَكْعَةُ النَّقْص", translit: "rakʿatou n-naqṣ", def: "La rakʿa à laquelle il manque un pilier." },
+      { ar: "نَفْسُ الْأَمْر", translit: "nafsou l-amr", def: "La réalité des faits, par opposition à ce que l'on croyait." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Yassine a perdu une rakʿa en oubliant une prosternation, puis a ajouté exprès une cinquième rakʿa. Peut-il la compter pour la rakʿa perdue ?", choix: ["Oui", "Oui, s'il prie seul", "Non : il doit encore faire une rakʿa", "Oui, s'il a récité la sourate"], bonne: 2, explication: "« لَا تُجْزِئُهُ الْخَامِسَةُ إنْ تَعَمَّدَهَا »." },
+      { q: "Pourquoi ne compte-t-elle pas ?", choix: ["Parce qu'il ne l'a pas faite pour réparer la rakʿa perdue", "Parce qu'elle est trop courte", "Parce qu'il prie seul", "Parce que c'est le ẓuhr"], bonne: 0, explication: "« لِأَنَّهُ لَمْ يَأْتِ بِهَا بِنِيَّةِ الْجَبْرِ »." },
+      { q: "Et s'il l'avait ajoutée par oubli ?", choix: ["Elle ne compte pas", "Elle compte, selon l'avis répandu", "La prière est nulle", "Il recommence"], bonne: 1, explication: "« فَالْمَشْهُورُ: أَنَّهَا تُجْزِئُهُ »." },
+      { q: "Selon al-Dardīr, sa prière après la rakʿa ajoutée exprès…", choix: ["est nulle", "demande seulement une prosternation", "est à refaire dans le temps", "reste valable, avec une rakʿa à ajouter"], bonne: 3, explication: "« وَلَا بُدَّ مِنْ إتْيَانِهِ بِرَكْعَةٍ وَلَمْ تَبْطُلْ صَلَاتُهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "60" },
+    alertes: [
+      "Al-Dasūqī attribue la validité de la prière (« لم تبطل ») à Ibn Ghallāb ; dans al-Ḥaṭṭāb et al-Kharashī, Ibn Ghallāb parle seulement du fait que la rakʿa ne compte pas (« لَا تُجْزِئُهُ، وَهُوَ الْمَشْهُورُ ») (n° 1162).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 306 (Shamela 21604, page 305) ; témoins : al-Kharashī (91/347) ; al-Mawwāq (21611/543)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-09-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "09",
+    titre: "La prosternation d'oubli et la réparation des oublis",
+    quiz: [
+      { q: "Celui qui oublie la sourate dans une prière obligatoire, quand fait-il ses deux prosternations ?",
+        choix: ["Après le salut", "Avant le salut", "Il n'en fait pas", "Au début de la rakʿa suivante"],
+        bonne: 1,
+        explication: "Voir la fiche 01a : pour un manque, avant le salut." },
+      { q: "Mise en situation : Sami ajoute par oubli une rakʿa entière, sans rien oublier. Quand se prosterne-t-il ?",
+        choix: ["Avant le salut", "Il recommence la prière", "Il ne se prosterne pas", "Après le salut"],
+        bonne: 3,
+        explication: "Voir la fiche 04c : pour un ajout, après le salut." },
+      { q: "On doute d'avoir prié trois ou quatre rakʿas. Que fait-on ?",
+        choix: ["On compte trois, on ajoute une rakʿa et on se prosterne après le salut", "On compte quatre et on salue", "On recommence la prière", "On compte quatre et on se prosterne avant le salut"],
+        bonne: 0,
+        explication: "Voir la fiche 05." },
+      { q: "Une inclinaison oubliée peut-elle se réparer par la prosternation d'oubli ?",
+        choix: ["Oui, avant le salut", "Oui, après le salut", "Non : il faut la faire, ou faire la rakʿa", "Oui, si l'on prie seul"],
+        bonne: 2,
+        explication: "Voir les fiches 15, 53c et 54." },
+      { q: "Mise en situation : Inès oublie l'assise du milieu et se retrouve debout. Que fait-elle ?",
+        choix: ["Elle revient s'asseoir", "Elle recommence la prière", "Elle salue", "Elle continue et se prosterne avant le salut"],
+        bonne: 3,
+        explication: "Voir les fiches 58 et 59." },
+      { q: "Parler exprès dans la prière, même un mot, hors du cas où l'on corrige la prière…",
+        choix: ["annule la prière", "demande une prosternation avant le salut", "demande une prosternation après le salut", "est sans effet"],
+        bonne: 0,
+        explication: "Voir les fiches 41 et 43." },
+      { q: "Mise en situation : Bilal, debout, se souvient d'avoir oublié une seule prosternation de la rakʿa précédente. Que fait-il ?",
+        choix: ["Il descend se prosterner directement", "Il continue", "Il s'assoit, puis se prosterne", "Il refait la rakʿa"],
+        bonne: 2,
+        explication: "Voir la fiche 63." },
+      { q: "L'imam se lève pour une cinquième rakʿa ; on est sûr que rien ne manquait. Que fait-on ?",
+        choix: ["On le suit", "On reste assis et on dit « soubḥâna Llâh »", "On quitte la prière", "On salue tout de suite"],
+        bonne: 1,
+        explication: "Voir la fiche 70." }
+    ]
+  }
+  /* FIN-UNITE-153 */
 ]);
