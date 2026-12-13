@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.13 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.14 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -35,7 +35,8 @@
    v1.13 : faṣl sal-01-12 (« فَصْلٌ الْجَمَاعَةُ بِفَرْضٍ », la prière en groupe), 36 segments : 27 lemmes du « ص » de Mawāhib (t. 2, p. 81–99,
            Shamela 569/631–649) et 9 segments absents du « ص », d'après le Mukhtaṣar seul (11355/51) et al-Dardīr (t. 1, p. 319–329,
            Shamela 21604/318–328) ; s'arrête avant « وَأَعَادَ بِوَقْتٍ فِي كَحَرُورِيٍّ » (début de sal-01-13 dans data/plan.js) ;
-           07 et 15 complétés ; 22 et 26 vocalisés d'après al-Dardīr et le commentaire d'al-Ḥaṭṭāb (unité 164, n° 1187). */
+           07 et 15 complétés ; 22 et 26 vocalisés d'après al-Dardīr et le commentaire d'al-Ḥaṭṭāb (unité 164, n° 1187).
+   v1.14 : titre de sal-01-12-08 sans « seuls », car al-Dardīr juge faible le « أَفْذَاذًا » de Khalīl (unité 165). */
 App.data.completerPlan({
   kutub: [
     {
@@ -436,7 +437,7 @@ App.data.completerPlan({
                 { id: "sal-01-12-06b", titre: "Ne pas refaire le maghrib, ni le ʿishāʾ après le witr", titre_ar: "غَيْرَ مَغْرِبٍ كَعِشَاءٍ بَعْدَ وِتْرٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 321 */
                 { id: "sal-01-12-07", titre: "Avoir commencé à refaire le maghrib : interrompre, ou finir sur deux rakʿa", titre_ar: "فَإِنْ أَعَادَ وَلَمْ يَعْقِدْ قَطَعَ وَإِلَّا شَفَعَ" }, /* t. 2, p. 87 ; « ص » : « وَإِلَّا شَفَعَ », le début d'après al-Dardīr (t. 1, p. 321) */
                 { id: "sal-01-12-07b", titre: "Avoir refait le maghrib en entier : ajouter une quatrième rakʿa", titre_ar: "وَإِنْ أَتَمَّ وَلَوْ سَلَّمَ أَتَى بِرَابِعَةٍ إنْ قَرُبَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 322 */
-                { id: "sal-01-12-08", titre: "Ceux qui ont suivi un imam qui refaisait sa prière la refont seuls", titre_ar: "وَأَعَادَ مُؤْتَمٌّ بِمُعِيدٍ أَبَدًا أَفْذَاذًا" }, /* t. 2, p. 87 */
+                { id: "sal-01-12-08", titre: "Ceux qui ont suivi un imam qui refaisait sa prière la refont", titre_ar: "وَأَعَادَ مُؤْتَمٌّ بِمُعِيدٍ أَبَدًا أَفْذَاذًا" }, /* t. 2, p. 87 */
                 { id: "sal-01-12-08b", titre: "La première prière n'avait pas été faite, ou était nulle : la seconde suffit", titre_ar: "وَإِنْ تَبَيَّنَ عَدَمُ الْأُولَى أَوْ فَسَادُهَا أَجْزَأَتْ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 323 */
                 { id: "sal-01-12-09", titre: "L'imam ne prolonge pas l'inclinaison pour celui qui arrive", titre_ar: "وَلَا يُطَالُ رُكُوعٌ لِدَاخِلٍ" }, /* t. 2, p. 87 */
                 { id: "sal-01-12-10", titre: "L'imam attitré compte comme un groupe", titre_ar: "وَالْإِمَامُ الرَّاتِبُ كَجَمَاعَةٍ" }, /* t. 2, p. 88 ; al-Dardīr : « وَالْإِمَامِ الرَّاتِبِ » */
