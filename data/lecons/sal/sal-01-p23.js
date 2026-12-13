@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 23 — v23.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 23 — v23.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-09 (« فَصْلٌ سُنَّ لِسَهْوٍ »), à partir de sal-01-09-34 (unité 146) — t. 2, p. 33 et suivantes.
@@ -12,6 +12,7 @@
            al-Mawwāq (21611/512–514) ; anomalies n° 1125 à 1134.
    v23.2 : unité 147, contrôle des citations sur Shamela (161 sur 162 ; le manquant est le matn de 38, cité d'après le plan, n° 1125)
            et des attributions : 11 passages d'al-Dardīr ou d'al-Dasūqī désormais nommées (38, 38b, 38c, 39) (2026-12-11).
+   v23.3 : audit de l'unité 162 (2026-12-13) — sal-01-09-38 : alerte n° 1126 précisée (témoin az-Zurqānī et al-Bunānī, 14297/439–440).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 146 */
@@ -488,7 +489,7 @@ App.data.ajouterFiches([
     alertes: [
       "Matn : le « ص » de Mawāhib porte « وَسُجُودِهِ لِفَضِيلَةٍ أَوْ تَكْبِيرَةٍ » ; la fiche suit la lecture du plan, d'al-Dardīr et d'al-Kharashī (n° 1125).",
       "Hukm : le texte ne donne pas de degré ; « haram » retenu parce que l'acte annule la prière.",
-      "La nullité pour un seul takbīr est contestée par al-Bunānī ; la fiche suit al-Dardīr et signale la divergence (n° 1126).",
+      "La nullité pour un seul takbīr est contestée par al-Bunānī ; la fiche suit al-Dardīr et signale la divergence (n° 1126, précisé à l'audit de l'unité 162 : même constat d'al-Bunānī dans sa ḥāshiya sur az-Zurqānī, 14297/440 ; az-Zurqānī rattache la nullité à at-Tawḍīḥ, 14297/439).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 288 (Shamela 21604, page 287) ; témoins : al-Kharashī et al-ʿAdawī (91/327) ; al-Mawwāq (21611/512)."
     ],
     verification: "verifie"

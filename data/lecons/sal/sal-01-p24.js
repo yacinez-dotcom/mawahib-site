@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 24 — v24.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 24 — v24.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-09 (« فَصْلٌ سُنَّ لِسَهْوٍ »), à partir de sal-01-09-43 (unité 148) — t. 2, p. 37 et suivantes.
@@ -10,6 +10,8 @@
            t. 1, p. 291–292) (2026-12-11), citations contrôlées sur Shamela (141 sur 141) ; 49b, 52b et 52c d'après al-Dardīr (segments absents du « ص », n° 1145) ; matn de 48
            (« الْقَدْوَةِ », plan-p2 v1.9), 50 et 52 d'après al-Dardīr (n° 1142–1144, 1147) ; témoins : al-Kharashī et al-ʿAdawī
            (91/331–333), al-Mawwāq (21611/518–521) ; anomalies n° 1142 à 1147.
+   v24.2 : audit de l'unité 162 (2026-12-13) — sal-01-09-45 : la nullité « عَلَى الْمَشْهُورِ » rattachée aux fatwas citées par al-Burzulī (n° 1141) ;
+           sal-01-09-46 : témoin az-Zurqānī pour l'avis de Sufyān (n° 1138).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 148 */
@@ -257,7 +259,7 @@ App.data.ajouterFiches([
     ],
     divergences: [
       "Divergence — le sens du doute : al-Bunānī, par al-Dasūqī : « الْمُرَادُ بِالشَّكِّ هُنَا التَّرَدُّدُ عَلَى حَدٍّ سَوَاءٍ » ; saluer en pensant probablement avoir fini n'annule pas. Al-Kharashī : « وَهُوَ غَيْرُ مُتَيَقِّنٍ الْإِتْمَامَ » ; al-ʿAdawī : « فِيهِ إشَارَةٌ إلَى أَنَّ الْمُرَادَ بِالشَّكِّ عَدَمُ الْيَقِينِ ».",
-      "Point à comparer — le statut : al-Burzulī, par al-Ḥaṭṭāb : nullité « عَلَى الْمَشْهُورِ » ; mais il ajoute : « النَّصُّ فِيهَا الصِّحَّةُ ».",
+      "Point à comparer — le statut : al-Burzulī, par al-Ḥaṭṭāb, rapporte des fatwas de « بَعْضِ الْإِفْرِيقِيِّينَ » : nullité « عَلَى الْمَشْهُورِ » ; lui-même objecte : « النَّصُّ فِيهَا الصِّحَّةُ » (n° 1141, précisé à l'audit de l'unité 162).",
       "Point à comparer — al-Dasūqī et al-ʿAdawī discutent l'argument prêté à Ibn Ḥabīb (doute sur l'empêchement, qui ne nuit pas) : « وَلَكِنْ رَدَّ ذَلِكَ بِأَنَّ الْمَانِعَ أَمْرٌ وُجُودِيٌّ »."
     ],
     exemple: "À la fin du ʿaṣr, Leila ne sait plus si elle a prié trois ou quatre rakʿas, avec un doute égal. Elle salue quand même. Elle apprend ensuite qu'elle en avait bien prié quatre. Sa prière est nulle : elle devait prier une rakʿa de plus, sur ce qui était certain.",
@@ -280,7 +282,7 @@ App.data.ajouterFiches([
     alertes: [
       "Matn : le « ص » de Mawāhib et celui d'al-Mawwāq portent « كَمُسْلِمٍ » ; la fiche suit le plan, al-Dardīr et al-Kharashī (« كَمُسَلِّمٍ ») (n° 1136).",
       "Hukm : le texte ne donne pas de degré ; « haram » retenu parce que l'acte annule la prière.",
-      "Statut : « mashhur » pour la nullité d'après al-Burzulī (« عَلَى الْمَشْهُورِ »), qui dit aussi « النَّصُّ فِيهَا الصِّحَّةُ » ; voir divergences.",
+      "Statut : « mashhur » pour la nullité d'après les fatwas citées par al-Burzulī (« عَلَى الْمَشْهُورِ ») ; al-Burzulī lui-même : « النَّصُّ فِيهَا الصِّحَّةُ » ; voir divergences.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 290 (Shamela 21604, page 289) ; témoins : al-Kharashī et al-ʿAdawī (91/330) ; al-Mawwāq (21611/515–516)."
     ],
     verification: "verifie"
@@ -314,7 +316,7 @@ App.data.ajouterFiches([
     divergences: [
       "Divergence — l'ignorant : al-Dasūqī tient l'avis d'Ibn al-Qāsim pour le plus fort (« وَهُوَ الرَّاجِحُ »), puis rapporte de son maître que certains maîtres préfèrent ʿĪsā : « وَهُوَ الظَّاهِرُ ».",
       "Point à comparer — la portée de la condition « s'il n'a pas eu une rakʿa » : al-Kharashī, d'après aṭ-Ṭikhīkhī : « قَيْدٌ فِي الْقَبْلِيِّ » ; al-Dasūqī et al-ʿAdawī : « الْأَوْلَى رُجُوعُ الشَّرْطِ » aux deux. Le résultat pratique est le même (fiche 47b).",
-      "Point à comparer — l'avis de Sufyān : al-Mawwāq, d'après Ibn Rushd, lui prête qu'on ne se prosterne pas avec l'imam (« وَهُوَ قَوْلُ سُفْيَانَ الثَّوْرِيِّ فِي الْمُدَوَّنَةِ ») ; al-Ḥaṭṭāb (Mudawwana) et al-ʿAdawī lui prêtent le contraire (n° 1138)."
+      "Point à comparer — l'avis de Sufyān : al-Mawwāq, d'après Ibn Rushd, lui prête qu'on ne se prosterne pas avec l'imam (« وَهُوَ قَوْلُ سُفْيَانَ الثَّوْرِيِّ فِي الْمُدَوَّنَةِ ») ; al-Ḥaṭṭāb (Mudawwana) et al-ʿAdawī lui prêtent le contraire, comme az-Zurqānī (14297/445) : Ibn al-Qāsim épargne l'ignorant « مُرَاعَاةً لِقَوْلِ سُفْيَانَ بِوُجُوبِ سُجُودِهِ مَعَهُ » (n° 1138, précisé à l'audit de l'unité 162)."
     ],
     exemple: "Nadia rejoint l'imam alors qu'il est assis pour le dernier tashahhud. L'imam fait la prosternation d'oubli d'avant le salut ; Nadia la fait exprès avec lui. Elle n'a eu aucune rakʿa : sa prière est nulle. Elle aurait dû rester assise et attendre.",
     erreurs_frequentes: [
