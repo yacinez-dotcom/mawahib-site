@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.75
+/* Données — Glossaire, partie 3 — v1.76
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -126,7 +126,10 @@
    v1.74 : 4 termes de l’unité 159 (sal-01-11-05d à -09) ; « تَحِيَّةُ الْمَسْجِدِ », « رَوَاتِب », « طَوَاف », « قِيَامُ رَمَضَانَ », « رِيَاء », « عُرْف »,
            « خِلَافُ الْأَوْلَى », « رَكْعَة », déjà définis, restent dans les fiches seulement.
    v1.75 : 7 termes de l’unité 160 (sal-01-11-09b à -14b) ; « مَسْبُوق », « الْوِتْر », « الْفَاتِحَة », « حِزْب », « قِيَامُ اللَّيْلِ », « نَفْل »,
-           « سَلَام », « شَرْطُ صِحَّةٍ », « مَأْمُوم », « مُسَافِر », déjà définis, restent dans les fiches seulement. */
+           « سَلَام », « شَرْطُ صِحَّةٍ », « مَأْمُوم », « مُسَافِر », déjà définis, restent dans les fiches seulement.
+   v1.76 : 6 termes de l’unité 161 (sal-01-11-14c à -21) ; « التَّرَاوِيح », « قِيَامُ رَمَضَانَ », « مُصْحَف », « نَفْل », « رِيَاء », « بِدْعَة »,
+           « ذِكْر », « رَكْعَتَا الْفَجْرِ », « سُنَّةٌ مُؤَكَّدَة », « صَلَاةُ الْعِيدِ », « الْوَقْتُ الْمُخْتَارُ », « شَفَق », « جَمْع »,
+           « الْوَقْتُ الضَّرُورِيُّ », « قَضَاء », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -650,6 +653,13 @@ App.data.ajouterTermes([
   { ar: "الْمُعَوِّذَتَانِ", translit: "al-mouʿawwidhatâni", def: "Les deux sourates « protectrices », qui commencent par « Dis : je cherche protection auprès du Seigneur… » (al-Kharashī) ; al-Ḥaṭṭāb vocalise le w avec i (mouʿawwidh-)." },
   { ar: "اسْتِظْهَار", translit: "istiẓhâr", def: "Ce qui paraît le plus juste à un savant au terme de son propre examen ; ici, selon al-Dasūqī, l'avis d'al-Māzirī repris par Khalīl." },
   { ar: "شَرْطُ كَمَالٍ", translit: "chartou kamâl", def: "Condition de perfection : son absence ôte un mérite sans rendre l'acte nul (al-Dasūqī, à propos du shafʿ)." },
-  { ar: "وَاصِل", translit: "wâṣil", def: "Ici, l'imam qui enchaîne le shafʿ et le witr sans salut entre eux (al-Dardīr)." }
+  { ar: "وَاصِل", translit: "wâṣil", def: "Ici, l'imam qui enchaîne le shafʿ et le witr sans salut entre eux (al-Dardīr)." },
+  /* Unité 161 — sal-01-11-14c à -21 */
+  { ar: "ضِجْعَة", translit: "dijʿa", def: "Façon de s'allonger ; ici, se coucher sur le côté droit entre les deux rakʿa du fajr et le ṣubḥ (al-Dardīr)." },
+  { ar: "اسْتِنَان", translit: "istinân", def: "Faire un acte comme une sunna, avec l'idée qu'il est recommandé (al-Dardīr ; al-Mawwāq)." },
+  { ar: "كُسُوفُ الشَّمْسِ", translit: "kousoûfou ch-chams", def: "Éclipse de soleil ; sa prière est une sunna, placée par Khalīl après celle des fêtes (al-Ḥaṭṭāb)." },
+  { ar: "اسْتِسْقَاء", translit: "istisqâ'", def: "Demande de la pluie : prière faite en temps de sécheresse." },
+  { ar: "فِسْق", translit: "fisq", def: "Perversité : état de celui qui commet ouvertement un péché ; il perd la qualité de témoin." },
+  { ar: "لَغْو", translit: "laghw", def: "Sans effet : acte qui ne compte pas et doit être refait (al-Dardīr, à propos du witr prié trop tôt)." }
 /* FIN-GLOSSAIRE */
 ]);
