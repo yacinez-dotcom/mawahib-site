@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 28 — v28.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 28 — v28.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-10 (« فَصْلٌ سَجَدَ بِشَرْطِ الصَّلَاةِ » : la prosternation de récitation) — t. 2, p. 64 et suivantes.
@@ -6,6 +6,9 @@
            t. 1, p. 309–311) (2026-12-12) ; nouvelle partie : sal-01-p27.js est figé à ≈ 117 Ko ; 09b, 13b, 13c d'après al-Dardīr
            (segments absents du « ص », n° 1164) ; témoins : al-Kharashī et al-ʿAdawī (91/352–354), al-Mawwāq (21611/550–552) ;
            anomalies n° 1170 et 1171.
+   v28.1 : unité 157 — sal-01-10-13d, -14, -14b, -14c et synthèse sal-01-10-syn (Mawāhib, t. 2, p. 65–66 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 311–312) (2026-12-12) ; fin du faṣl sal-01-10 ; 13d, 14b, 14c d'après al-Dardīr (n° 1164) ;
+           témoins : al-Kharashī et al-ʿAdawī (91/354–355), al-Mawwāq (21611/544, 552–553) ; anomalie n° 1172.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 156 */
@@ -426,6 +429,258 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 311 (Shamela 21604, page 310) ; témoins : al-Kharashī et al-ʿAdawī (91/354) ; al-Mawwāq (21611/552)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-156 */
+  /* Unité 157 */
+  {
+    id: "sal-01-10-13d",
+    kitab: "sal", bab: "01", fasl: "10", ordre: 13,
+    titre: "Répéter la prosternation, ou la faire trop tôt, par oubli",
+    titre_ar: "بِخِلَافِ تَكْرِيرِهَا أَوْ سُجُودٍ قَبْلَهَا سَهْوًا",
+    objectif: "Savoir comment réparer, en prière, une prosternation de récitation répétée ou faite avant le verset.",
+    matn: "بِخِلَافِ تَكْرِيرِهَا أَوْ سُجُودٍ قَبْلَهَا سَهْوًا",
+    regle_pratique: "En prière, celui qui, par oubli, fait une seconde prosternation de récitation, ou se prosterne avant le verset en croyant y être arrivé, fait une prosternation d'oubli après le salut ; s'il le fait exprès ou par ignorance, sa prière est nulle.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Fait exprès ou par ignorance, la prière est nulle (al-Dardīr ; al-Dasūqī)."
+    },
+    explication: "« بِخِلَافِ » : à la différence du cas précédent (fiche 13c), où il n'y a pas de prosternation d'oubli.\n\n« تَكْرِيرِهَا » : répéter la prosternation ; al-Dardīr : « بِأَنْ يَسْجُدَ مَعَهَا أُخْرَى سَهْوًا فَإِنَّهُ يَسْجُدُ بَعْدَ السَّلَامِ ». Al-Dasūqī précise : « وَالْحَالُ أَنَّهُ فِي صَلَاةٍ ».\n\n« أَوْ سُجُودٍ قَبْلَهَا » : se prosterner avant le verset ; al-Dardīr : « أَيْ قَبْلَ قِرَاءَةِ مَحَلِّهَا يَظُنُّهَا السَّجْدَةَ », « سَوَاءٌ قَرَأَهَا وَسَجَدَ لَهَا ثَانِيًا أَمْ لَا فَإِنَّهُ يَسْجُدُ لِلزِّيَادَةِ بَعْدَ السَّلَامِ ». C'est le سُجُودُ السَّهْوِ (soujoûdou s-sahw) بَعْدِيّ (baʿdiyy).\n\n« سَهْوًا » : par oubli ; al-Dardīr : « فَقَوْلُهُ سَهْوًا قَيْدٌ فِي الْمَسْأَلَتَيْنِ فَلَوْ تَعَمَّدَ بَطَلَتْ فِيهِمَا ». Al-Dasūqī : « وَأَمَّا لَوْ كَرَّرَهَا عَمْدًا أَوْ جَهْلًا فَإِنَّ الصَّلَاةَ تَبْطُلُ ».",
+    aqwal: [
+      { auteur: "Mālik (par al-Kharashī ; al-Mawwāq)", avis: "S'il répète la prosternation par oubli, prosternation d'oubli après le salut ; s'il s'est prosterné avant le verset, « فَلْيَقْرَأْ السَّجْدَةَ فِي بَاقِي صَلَاتِهِ », s'y prosterne, puis fait la prosternation d'oubli après le salut.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « فَإِنَّهُ يَسْجُدُ لِلزِّيَادَةِ بَعْدَ السَّلَامِ » ; « فَلَوْ تَعَمَّدَ بَطَلَتْ فِيهِمَا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī — le doute vaut la certitude : « فَمَنْ شَكَّ هَلْ سَجَدَهَا أَمْ لَا فَإِنَّهُ يَسْجُدُهَا وَيَسْجُدُ بَعْدَ السَّلَامِ ».",
+      "Al-ʿAdawī — lire le verset dans le reste de la prière, même dans une prière obligatoire où le lire exprès est réprouvé : ayant déjà lu le verset qui le précède, il est mieux qu'il lise la suite."
+    ],
+    divergences: [
+      "Point à comparer — se prosterner avant le verset : Mālik (par al-Kharashī et al-Mawwāq) dit de lire le verset dans le reste de la prière et de s'y prosterner ; al-Dardīr et al-Dasūqī : la prosternation d'oubli est due « سَوَاءٌ قَرَأَهَا وَسَجَدَ لَهَا ثَانِيًا أَمْ لَا »."
+    ],
+    exemple: "Dans une prière surérogatoire, Amine se prosterne au verset qui précède celui de la prosternation, croyant y être arrivé. Il lit ensuite le bon verset et se prosterne, puis, après le salut, il fait la prosternation d'oubli.",
+    erreurs_frequentes: [
+      "Oublier la prosternation d'oubli après une seconde prosternation de récitation faite par distraction.",
+      "Faire cette prosternation d'oubli avant le salut.",
+      "Croire qu'une prosternation de récitation répétée exprès est sans effet."
+    ],
+    termes: [
+      { ar: "سُجُودُ السَّهْوِ", translit: "soujoûdou s-sahw", def: "Prosternation d'oubli : deux prosternations faites pour réparer un oubli dans la prière." },
+      { ar: "بَعْدِيّ", translit: "baʿdiyy", def: "« D'après » : la prosternation d'oubli faite après le salut." }
+    ],
+    quiz: [
+      { q: "Mise en situation : en prière, Amine fait par distraction deux prosternations de récitation au lieu d'une. Que fait-il ?", choix: ["Rien", "Une prosternation d'oubli après le salut", "Une prosternation d'oubli avant le salut", "Il recommence la prière"], bonne: 1, explication: "« بِأَنْ يَسْجُدَ مَعَهَا أُخْرَى سَهْوًا فَإِنَّهُ يَسْجُدُ بَعْدَ السَّلَامِ »." },
+      { q: "Et s'il les avait faites exprès ?", choix: ["Prosternation d'oubli avant le salut", "Prosternation d'oubli après le salut", "Rien", "Sa prière est nulle"], bonne: 3, explication: "« فَلَوْ تَعَمَّدَ بَطَلَتْ فِيهِمَا »." },
+      { q: "Il s'est prosterné avant le verset, en croyant y être arrivé. Selon al-Dardīr…", choix: ["il fait une prosternation d'oubli après le salut", "sa prière est nulle", "il n'a rien à faire", "il doit recommencer la sourate"], bonne: 0, explication: "« فَإِنَّهُ يَسْجُدُ لِلزِّيَادَةِ بَعْدَ السَّلَامِ »." },
+      { q: "Selon al-ʿAdawī, celui qui doute d'avoir fait la prosternation de récitation…", choix: ["ne fait rien", "recommence la prière", "la fait, puis fait une prosternation d'oubli après le salut", "fait une prosternation d'oubli avant le salut"], bonne: 2, explication: "« فَمَنْ شَكَّ هَلْ سَجَدَهَا أَمْ لَا فَإِنَّهُ يَسْجُدُهَا وَيَسْجُدُ بَعْدَ السَّلَامِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "311" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 311 (Shamela 21604, page 310) ; témoins : al-Kharashī et al-ʿAdawī (91/354) ; al-Mawwāq (21611/552)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-10-14",
+    kitab: "sal", bab: "01", fasl: "10", ordre: 14,
+    titre: "Se prosterner à chaque fois qu'on répète le passage",
+    titre_ar: "قَالَ وَأَصْلُ الْمَذْهَبِ تَكْرِيرُهَا إنْ كَرَّرَ حِزْبًا إلَّا الْمُعَلِّمَ وَالْمُتَعَلِّمَ فَأَوَّلُ مَرَّةٍ",
+    objectif: "Savoir si l'on se prosterne de nouveau quand on relit un passage qui contient un verset de prosternation.",
+    matn: "قَالَ وَأَصْلُ الْمَذْهَبِ تَكْرِيرُهَا إنْ كَرَّرَ حِزْبًا إلَّا الْمُعَلِّمَ وَالْمُتَعَلِّمَ فَأَوَّلُ مَرَّةٍ",
+    regle_pratique: "Celui qui relit plusieurs fois un passage contenant un verset de prosternation se prosterne à chaque fois, même dans la même séance ; mais le maître et l'élève qui répètent un passage pour l'enseignement ne se prosternent que la première fois.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit pas de conséquence ; celui qui lit tout le Coran, même maître ou élève, fait toutes ses prosternations (al-Dasūqī)."
+    },
+    explication: "« قَالَ » : c'est al-Māzarī ; al-Dardīr : « الْمَازِرِيُّ مِنْ عِنْدِ نَفْسِهِ ». « وَأَصْلُ الْمَذْهَبِ » : « أَيْ قَاعِدَتُهُ ».\n\n« تَكْرِيرُهَا إنْ كَرَّرَ حِزْبًا » : répéter la prosternation quand on répète un حِزْب (hizb) ; al-Dardīr : « فِيهِ سَجْدَةٌ أَوْ سَجَدَاتٌ وَلَوْ فِي وَقْتٍ وَاحِدٍ وَلَا يَقْتَصِرُ عَلَى الْأُولَى ». Al-Dasūqī : « أَيْ جُمْلَةً مِنْ الْقُرْآنِ قَلِيلَةً أَوْ كَثِيرَةً » ; al-Kharashī : « وَالْمُرَادُ بِالْحِزْبِ الْوَرْدُ الَّذِي يَقْرَؤُهُ », le وِرْد (wird).\n\n« إلَّا الْمُعَلِّمَ وَالْمُتَعَلِّمَ فَأَوَّلُ مَرَّةٍ » : sauf le maître et l'élève ; al-Dardīr : « إذَا كَرَّرَ أَحَدُهُمَا وَالثَّانِي يَسْمَعُ », « فَقَطْ عِنْدَ مَالِكٍ وَابْنِ الْقَاسِمِ وَاخْتَارَهُ الْمَازِرِيُّ ». Al-Kharashī, d'après al-Māzarī : parce que la répétition leur revient souvent, et « إذَا كَانَا بَالِغَيْنِ ».",
+    aqwal: [
+      { auteur: "al-Māzarī (par al-Mawwāq ; al-Kharashī ; al-Dardīr)", avis: "Répéter la prosternation à chaque relecture : « وَهُوَ أَصْلُ الْمَذْهَبِ عِنْدِي ».", statut: "non_precise" },
+      { auteur: "Mālik et Ibn al-Qāsim (par al-Dardīr ; al-Kharashī ; al-Mawwāq)", avis: "Le maître et l'élève se prosternent la première fois seulement ; al-Māzarī choisit cet avis.", statut: "non_precise" },
+      { auteur: "Aṣbagh et Ibn ʿAbd al-Ḥakam (par al-Kharashī ; al-Mawwāq ; al-Dasūqī)", avis: "« لَا سُجُودَ عَلَيْهِمَا وَلَا فِي أَوَّلِ مَرَّةٍ ».", statut: "qawl" },
+      { auteur: "Ibn Zarqūn (par al-Mawwāq)", avis: "Pour le maître qui écoute l'élève, les deux avis (la première fois, ou jamais) sont de Mālik : « الْقَوْلَانِ لِمَالِكٍ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « وَلَوْ فِي وَقْتٍ وَاحِدٍ وَلَا يَقْتَصِرُ عَلَى الْأُولَى » ; pour le maître et l'élève, « فَقَطْ عِنْدَ مَالِكٍ وَابْنِ الْقَاسِمِ وَاخْتَارَهُ الْمَازِرِيُّ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb — l'exception vise le maître qui lit lui-même : « يُرِيدُ إذَا كَانَ الْمُعَلِّمُ هُوَ الْقَارِئَ » ; sinon, elle s'accorde mal avec la condition du début du faṣl (s'asseoir pour apprendre, fiche 01b).",
+      "Al-Ḥaṭṭāb, d'après al-Māzarī et al-Fākihānī — si plusieurs élèves lisent l'un après l'autre devant un seul maître, « فَإِنَّهُ يَسْجُدُ كُلَّ وَاحِدٍ مِنْ الْمُتَعَلِّمِينَ ».",
+      "Al-Dasūqī — celui qui lit tout le Coran fait toutes ses prosternations « بِاتِّفَاقٍ وَلَوْ كَانَ مُعَلِّمًا أَوْ مُتَعَلِّمًا »."
+    ],
+    divergences: [
+      "Point à comparer — le maître qui écoute : al-Ḥaṭṭāb y voit une difficulté avec la condition « إنْ جَلَسَ لِيَتَعَلَّمَ » ; al-Dasūqī, d'après la ḥāshiya de son maître sur al-Kharashī, et al-ʿAdawī répondent que le maître se prosterne bien qu'il écoute, la condition voulant dire « أَوْ لِيُعَلِّمَ ».",
+      "Point à comparer — la formule de Khalīl : al-Dardīr : l'exception n'est pas d'al-Māzarī lui-même, qui l'a choisie parmi des avis, et Khalīl aurait dû ajouter « عَلَى الْقَوْلِ » ; al-Kharashī relève aussi que la formule la fait passer pour un avis d'al-Māzarī."
+    ],
+    exemple: "Pour apprendre par cœur la fin de la sourate al-Aʿrāf, Hamza la relit cinq fois seul dans la soirée : il se prosterne à chaque fois. Au cours, son maître lui fait répéter ce passage : maître et élève ne se prosternent que la première fois.",
+    erreurs_frequentes: [
+      "Ne se prosterner qu'une fois quand on relit seul plusieurs fois le même passage.",
+      "Faire se prosterner maître et élève à chaque répétition pendant la leçon.",
+      "Croire que le maître et l'élève ne font pas les prosternations quand ils lisent tout le Coran."
+    ],
+    termes: [
+      { ar: "حِزْب", translit: "hizb", def: "Ici : portion du Coran que l'on récite, courte ou longue (son wird)." },
+      { ar: "وِرْد", translit: "wird", def: "Part habituelle de prière (ou de lecture) que l'on fait la nuit ; on l'appelle aussi « ḥizb »." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Hamza relit seul cinq fois la fin d'al-Aʿrāf dans la soirée pour l'apprendre. Combien de fois se prosterne-t-il ?", choix: ["Cinq fois", "Une seule fois", "Jamais", "Deux fois"], bonne: 0, explication: "« وَلَوْ فِي وَقْتٍ وَاحِدٍ وَلَا يَقْتَصِرُ عَلَى الْأُولَى »." },
+      { q: "Au cours, le maître fait répéter ce passage à Hamza. Que font-ils ?", choix: ["Ils se prosternent à chaque fois", "Ils ne se prosternent jamais", "Ils se prosternent la première fois seulement", "Seul le maître se prosterne"], bonne: 2, explication: "« إلَّا الْمُعَلِّمَ وَالْمُتَعَلِّمَ فَأَوَّلُ مَرَّةٍ »." },
+      { q: "Selon Aṣbagh et Ibn ʿAbd al-Ḥakam, que font le maître et l'élève ?", choix: ["Ils se prosternent à chaque fois", "Ils se prosternent la première fois", "Seul l'élève se prosterne", "Ils ne se prosternent pas, même la première fois"], bonne: 3, explication: "« لَا سُجُودَ عَلَيْهِمَا وَلَا فِي أَوَّلِ مَرَّةٍ »." },
+      { q: "Selon al-Dasūqī, le maître qui lit tout le Coran d'un bout à l'autre…", choix: ["ne se prosterne qu'une fois", "fait toutes les prosternations", "ne se prosterne pas", "ne fait que les prosternations d'al-Aʿrāf"], bonne: 1, explication: "« بِاتِّفَاقٍ وَلَوْ كَانَ مُعَلِّمًا أَوْ مُتَعَلِّمًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "65–66" },
+    alertes: [
+      "Le « ص » de Mawāhib ne donne que « إلَّا الْمُعَلِّمَ وَالْمُتَعَلِّمَ فَأَوَّلُ مَرَّةٍ » ; le début d'après al-Dardīr et al-Kharashī ; al-Dardīr : « إلَّا الْمُعَلِّمُ وَالْمُتَعَلِّمُ » ; al-Mawwāq : « تَكْرِيرُهُ … فَأَوَّلَ مَرَّةٍ » (n° 1172).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 311 (Shamela 21604, page 310) ; témoins : al-Kharashī et al-ʿAdawī (91/354) ; al-Mawwāq (21611/544, 552)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-10-14b",
+    kitab: "sal", bab: "01", fasl: "10", ordre: 14,
+    titre: "Lire après la prosternation d'al-Aʿrāf, avant de s'incliner",
+    titre_ar: "وَنُدِبَ لِسَاجِدِ الْأَعْرَافِ قِرَاءَةٌ قَبْلَ رُكُوعِهِ وَلَا يَكْفِي عَنْهَا رُكُوعٌ",
+    objectif: "Savoir quoi faire, en prière, après une prosternation de récitation faite en fin de sourate, et si l'inclinaison peut la remplacer.",
+    matn: "وَنُدِبَ لِسَاجِدِ الْأَعْرَافِ قِرَاءَةٌ قَبْلَ رُكُوعِهِ وَلَا يَكْفِي عَنْهَا رُكُوعٌ",
+    regle_pratique: "En prière, celui qui se prosterne pour le verset de la fin d'al-Aʿrāf (ou un autre verset de fin de sourate) se relève et lit, de préférence, quelques versets d'une autre sourate avant de s'incliner ; et l'inclinaison ne remplace jamais la prosternation de récitation.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Faire une inclinaison à la place de la prosternation, pour elle : interdit et annulant selon certains, réprouvé et non annulant selon d'autres (al-Dasūqī)."
+    },
+    explication: "« وَنُدِبَ لِسَاجِدِ الْأَعْرَافِ » : il est recommandé à celui qui se prosterne à la fin d'al-Aʿrāf ; al-Dardīr : « مَثَلًا ». Al-Dasūqī : « أَشَارَ بِذَلِكَ إلَى أَنَّهُ لَا مَفْهُومَ لِلْأَعْرَافِ » ; Khalīl la cite pour qu'on ne croie pas qu'il faut s'en tenir à une seule sourate.\n\n« قِرَاءَةٌ قَبْلَ رُكُوعِهِ » : lire (al-Anfāl ou une autre sourate) avant de s'incliner ; al-Dardīr : « لِيَقَعَ الرُّكُوعُ عَقِبَ قِرَاءَةٍ ». Al-Mawwāq, d'après la Risāla : « قَامَ فَقَرَأَ مِنْ الْأَنْفَالِ، أَوْ مِنْ غَيْرِهَا مَا تَيَسَّرَ عَلَيْهِ، ثُمَّ رَكَعَ وَسَجَدَ ».\n\n« وَلَا يَكْفِي عَنْهَا رُكُوعٌ » : le رُكُوع (roukoûʿ) ne la remplace pas ; al-Dardīr : « أَيْ لَا يُجْعَلُ الرُّكُوعُ عِوَضًا عَنْهَا لِأَنَّهُ إنْ قُصِدَ بِهِ الرُّكُوعُ لِلصَّلَاةِ فَلَمْ يَسْجُدْهَا وَإِنْ قُصِدَ بِهِ السُّجُودُ فَقَدْ أَحَالَهَا عَنْ صِفَتِهَا وَذَلِكَ غَيْرُ جَائِزٍ ».",
+    aqwal: [
+      { auteur: "Mālik (par la Mudawwana, dans al-Mawwāq et al-Kharashī)", avis: "« لَا يَرْكَعُ بِهَا فِي الصَّلَاةِ، أَوْ غَيْرِهَا ».", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq ; al-ʿAdawī)", avis: "L'inclinaison, voulue comme rukūʿ, laisse la prosternation ; voulue comme prosternation, elle la dénature : « وَذَلِكَ غَيْرُ جَائِزٍ ».", statut: "non_precise" },
+      { auteur: "Les ḥanafites (par al-Dasūqī)", avis: "« وَقَالَتْ الْحَنَفِيَّةُ يَكْفِي عَنْهَا الرُّكُوعُ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « لِيَقَعَ الرُّكُوعُ عَقِبَ قِرَاءَةٍ » ; « أَيْ لَا يُجْعَلُ الرُّكُوعُ عِوَضًا عَنْهَا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī — la prosternation de la prière ne peut pas non plus la remplacer, car elle est perdue dès qu'on s'incline : « لِأَنَّهَا تَفُوتُ بِالِانْحِنَاءِ ».",
+      "Al-Dasūqī — si l'on fait l'inclinaison pour la prosternation, la question de savoir si ce rukūʿ suffit ou s'il en faut un autre reste ouverte : « مَحَلُّ نَظَرٍ »."
+    ],
+    divergences: [
+      "Divergence — l'inclinaison faite à la place de la prosternation : al-Dasūqī : interdite et annulant la prière selon certains ; réprouvée, sans nullité, selon d'autres, avis jugé apparent par son maître ; al-ʿAdawī : le shaykh Sālim juge la prière nulle, alors qu'Ibn al-Qāsim, dans la ʿUtbiyya, la tient pour valable.",
+      "Point à comparer — le raisonnement « وَذَلِكَ غَيْرُ جَائِزٍ » : al-Mawwāq et al-ʿAdawī le donnent à Ibn Yūnus, al-Kharashī à Abū l-Ḥasan."
+    ],
+    exemple: "Au ʿishāʾ, l'imam termine sa lecture par la fin de la sourate al-Aʿrāf et se prosterne. En se relevant, il lit quelques versets de la sourate al-Anfāl, puis s'incline.",
+    erreurs_frequentes: [
+      "S'incliner aussitôt après s'être relevé de la prosternation de récitation, sans rien lire.",
+      "Faire une inclinaison à la place de la prosternation de récitation.",
+      "Croire que la règle ne vaut que pour la sourate al-Aʿrāf."
+    ],
+    termes: [
+      { ar: "رُكُوع", translit: "roukoûʿ", def: "Inclinaison du buste dans la prière." },
+      { ar: "سُجُودُ التِّلَاوَةِ", translit: "soujoûdou t-tilâwa", def: "Prosternation de lecture : celle que l'on fait en lisant ou en entendant un verset de prosternation du Coran." }
+    ],
+    quiz: [
+      { q: "Mise en situation : l'imam termine sa lecture par la fin d'al-Aʿrāf et se prosterne. En se relevant, que fait-il, de préférence ?", choix: ["Il s'incline aussitôt", "Il salue", "Il lit quelques versets d'une autre sourate, puis s'incline", "Il se prosterne une seconde fois"], bonne: 2, explication: "« لِيَقَعَ الرُّكُوعُ عَقِبَ قِرَاءَةٍ »." },
+      { q: "L'imam peut-il faire une inclinaison à la place de cette prosternation ?", choix: ["Non", "Oui, s'il est pressé", "Oui, dans une prière à voix basse", "Oui, toujours"], bonne: 0, explication: "« أَيْ لَا يُجْعَلُ الرُّكُوعُ عِوَضًا عَنْهَا »." },
+      { q: "Pourquoi Khalīl cite-t-il al-Aʿrāf ?", choix: ["Parce qu'on n'y fait pas de prosternation", "Parce que c'est la seule concernée", "Parce qu'al-Aʿrāf est la plus longue", "Parce que c'est un exemple : la règle vaut pour d'autres sourates"], bonne: 3, explication: "« أَشَارَ بِذَلِكَ إلَى أَنَّهُ لَا مَفْهُومَ لِلْأَعْرَافِ »." },
+      { q: "Qui dit que l'inclinaison suffit à la place de la prosternation ?", choix: ["Mālik", "Les ḥanafites, selon al-Dasūqī", "Ibn Yūnus", "al-Dardīr"], bonne: 1, explication: "« وَقَالَتْ الْحَنَفِيَّةُ يَكْفِي عَنْهَا الرُّكُوعُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "311–312" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Vocalisation : al-Kharashī : « قِرَاءَةً » ; al-Dardīr et al-Mawwāq : « قِرَاءَةٌ » (n° 1172).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 311–312 (Shamela 21604, pages 310–311) ; témoins : al-Kharashī et al-ʿAdawī (91/354–355) ; al-Mawwāq (21611/552–553)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-10-14c",
+    kitab: "sal", bab: "01", fasl: "10", ordre: 14,
+    titre: "S'incliner au lieu de se prosterner, exprès ou par oubli",
+    titre_ar: "وَإِنْ تَرَكَهَا وَقَصَدَهُ صَحَّ وَكُرِهَ وَسَهْوًا اُعْتُدَّ بِهِ عِنْدَ مَالِكٍ لَا ابْنِ الْقَاسِمِ فَيَسْجُدُ إنْ اطْمَأَنَّ بِهِ",
+    objectif: "Savoir ce que devient le rukūʿ de celui qui laisse la prosternation de récitation, exprès ou par oubli, et s'incline.",
+    matn: "وَإِنْ تَرَكَهَا وَقَصَدَهُ صَحَّ وَكُرِهَ وَسَهْوًا اُعْتُدَّ بِهِ عِنْدَ مَالِكٍ لَا ابْنِ الْقَاسِمِ فَيَسْجُدُ إنْ اطْمَأَنَّ بِهِ",
+    regle_pratique: "En prière, celui qui laisse exprès la prosternation de récitation et s'incline pour le rukūʿ a une inclinaison valable, mais c'est réprouvé ; s'il l'a oubliée et s'est incliné pour le rukūʿ, son inclinaison compte aussi (avis de Mālik ; selon al-Dardīr, Ibn al-Qāsim est d'accord dans ce cas).",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Selon Ibn al-Qāsim tel que le rapporte le matn : il se prosterne, reprend la rakʿa, et fait une prosternation d'oubli après le salut s'il était resté calme dans l'inclinaison."
+    },
+    explication: "« وَإِنْ تَرَكَهَا وَقَصَدَهُ » : il laisse la prosternation et vise le rukūʿ ; al-Dardīr : « عَمْدًا », en descendant directement pour le rukūʿ. « صَحَّ وَكُرِهَ » : al-Dardīr : « صَحَّ » « رُكُوعُهُ » « وَكُرِهَ » « لَهُ ذَلِكَ ». Al-Mawwāq, d'après Ibn Rushd : « وَلَا خِلَافَ أَنَّهَا تُجْزِئُهُ ».\n\n« وَسَهْوًا اُعْتُدَّ بِهِ عِنْدَ مَالِكٍ » : par oubli, l'inclinaison compte selon Mālik ; al-Dardīr : « مِنْ رِوَايَةِ أَشْهَبَ ». « لَا ابْنِ الْقَاسِمِ » : selon lui, il se prosterne ; al-Dardīr : « فَيَخِرُّ سَاجِدًا ثُمَّ يَقُومُ فَيَبْتَدِئُ الرَّكْعَةَ ». « فَيَسْجُدُ إنْ اطْمَأَنَّ بِهِ » : il fait alors la prosternation d'oubli après le salut s'il était resté calme (طُمَأْنِينَة, touma'nîna) dans cette inclinaison, pour l'inclinaison ajoutée.\n\nCe que retient al-Dardīr : ce cas répète celui de la fiche 13c ; s'il a visé le rukūʿ en oubliant la prosternation, « فَيَتَّفِقُ مَالِكٌ وَابْنُ الْقَاسِمِ عَلَى الصِّحَّةِ كَمَا ذَكَرَهُ الطَّخِّيخِيُّ وَهُوَ الْحَقُّ ».",
+    aqwal: [
+      { auteur: "Mālik, rapporté par Ashhab (par al-Dardīr ; al-Kharashī)", avis: "Par oubli, l'inclinaison compte.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Dardīr ; al-Kharashī ; al-Mawwāq)", avis: "Il se prosterne, reprend la rakʿa, lit un peu et s'incline ; prosternation d'oubli après le salut s'il était resté calme dans l'inclinaison.", statut: "qawl" },
+      { auteur: "Samāʿ de ʿĪsā (par al-Mawwāq)", avis: "S'il s'est incliné exprès : « أَجْزَأَتْهُ تِلْكَ الرَّكْعَةُ وَلَا أُحِبُّ لَهُ ذَلِكَ », et il lit le verset dans la rakʿa suivante pour s'y prosterner.", statut: "non_precise" },
+      { auteur: "al-Ṭakhkhīkhī (par al-Dardīr ; al-Dasūqī)", avis: "S'il s'incline pour le rukūʿ en oubliant la prosternation, l'inclinaison compte, par accord de Mālik et d'Ibn al-Qāsim (voie d'al-Lakhmī).", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « صَحَّ » et « كُرِهَ » pour celui qui laisse exprès la prosternation ; par oubli, en visant le rukūʿ, accord de Mālik et d'Ibn al-Qāsim : « وَهُوَ الْحَقُّ فَغَيْرُهُ لَا يُعَوَّلُ عَلَيْهِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī — « وَقَصَدَهُ » veut dire, d'après Abū l-Ḥasan, qu'il fait de l'inclinaison un remplacement de la prosternation ; al-Ṭakhkhīkhī l'entend comme le simple fait de viser le rukūʿ.",
+      "Al-Kharashī — Khalīl ne cite que Mālik dans la fiche 13c et le met en premier ici, ce qui « يُشْعِرُ بِرُجْحَانِيَّتِهِ »."
+    ],
+    divergences: [
+      "Divergence — portée de la divergence du matn : al-Dardīr et al-Ṭakhkhīkhī (voie d'al-Lakhmī) : quand on vise le rukūʿ en oubliant la prosternation, Mālik et Ibn al-Qāsim s'accordent, et la divergence ne vaut que pour le cas de la fiche 13c ; Ibn Ghāzī, Bahrām et al-Bisāṭī (par al-Dasūqī) lisent ici un cas distinct, et Ibn Yūnus rapporte la divergence dans les deux cas (al-Dasūqī ; al-Kharashī)."
+    ],
+    exemple: "Au maghrib, l'imam lit un verset de prosternation, puis, distrait, descend directement pour le rukūʿ ; une fois incliné, il se souvient de la prosternation. Selon al-Dardīr, son inclinaison compte : il se relève et poursuit sa prière.",
+    erreurs_frequentes: [
+      "Laisser exprès la prosternation de récitation en croyant que ce n'est pas réprouvé.",
+      "Croire que la prière est nulle quand on a laissé la prosternation et fait le rukūʿ.",
+      "Confondre ce cas avec celui où l'on descend pour la prosternation et s'arrête à l'inclinaison (fiche 13c)."
+    ],
+    termes: [
+      { ar: "طُمَأْنِينَة", translit: "touma'nîna", def: "Le calme : rester un instant immobile dans l'inclinaison, la prosternation et les redressements ; on en compte la durée dans la rakʿa qui fait atteindre le temps." },
+      { ar: "رُكُوع", translit: "roukoûʿ", def: "Inclinaison du buste dans la prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : en prière, l'imam lit un verset de prosternation et choisit exprès de ne pas se prosterner ; il s'incline pour le rukūʿ. Son rukūʿ…", choix: ["est valable, mais son geste est réprouvé", "est nul", "doit être refait", "doit être suivi d'une prosternation d'oubli"], bonne: 0, explication: "« صَحَّ » « رُكُوعُهُ » « وَكُرِهَ » « لَهُ ذَلِكَ »." },
+      { q: "Distrait, il descend pour le rukūʿ en oubliant la prosternation, et s'en souvient incliné. Selon al-Dardīr…", choix: ["il doit se prosterner et reprendre la rakʿa", "sa prière est nulle", "son inclinaison compte, Mālik et Ibn al-Qāsim étant d'accord", "il fait une prosternation d'oubli avant le salut"], bonne: 2, explication: "« فَيَتَّفِقُ مَالِكٌ وَابْنُ الْقَاسِمِ عَلَى الصِّحَّةِ »." },
+      { q: "Selon Ibn al-Qāsim tel que le rapporte le matn, quand fait-on la prosternation d'oubli ?", choix: ["Toujours", "Jamais", "Seulement en prière surérogatoire", "S'il était resté calme dans l'inclinaison"], bonne: 3, explication: "« فَيَسْجُدُ إنْ اطْمَأَنَّ بِهِ »." },
+      { q: "Selon Ibn Rushd (par al-Mawwāq), celui qui s'incline exprès sans faire la prosternation…", choix: ["doit refaire la rakʿa", "a une rakʿa valable, sans divergence", "a une prière nulle", "fait une prosternation d'oubli"], bonne: 1, explication: "« وَلَا خِلَافَ أَنَّهَا تُجْزِئُهُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "312" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "La règle pratique suit al-Dardīr, qui lit ici une répétition de la fiche 13c ; la lettre du matn rapporte une divergence (voir divergences).",
+      "Vocalisation : al-Kharashī : « اعْتَدَّا بِهِ » ; al-Dardīr : « اُعْتُدَّ بِهِ » (n° 1172).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 312 (Shamela 21604, page 311) ; témoins : al-Kharashī et al-ʿAdawī (91/355) ; al-Mawwāq (21611/553)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-10-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "10",
+    titre: "La prosternation de récitation",
+    quiz: [
+      { q: "Mise en situation : Sofiane, venu apprendre, écoute son maître lire un verset de prosternation ; le maître ne se prosterne pas. Que fait Sofiane ?",
+        choix: ["Il ne se prosterne pas", "Il attend la fin du cours", "Il fait deux prosternations", "Il se prosterne quand même"],
+        bonne: 3,
+        explication: "Voir les fiches 01b et 02." },
+      { q: "Comment se fait la prosternation de récitation ?",
+        choix: ["Deux prosternations et un salut", "Une prosternation, aux conditions de la prière, sans takbīr d'entrée ni salut", "Une inclinaison", "Une prosternation, sans ablutions"],
+        bonne: 1,
+        explication: "Voir la fiche 01." },
+      { q: "Combien de prosternations de récitation l'école compte-t-elle ?",
+        choix: ["Onze", "Quinze", "Quatorze", "Quatre"],
+        bonne: 0,
+        explication: "Voir la fiche 03." },
+      { q: "Quel est le rang de la prosternation de récitation selon l'avis retenu ?",
+        choix: ["Obligation", "Acte réprouvé", "Sunna non confirmée", "Acte interdit"],
+        bonne: 2,
+        explication: "Voir la fiche 03b." },
+      { q: "Mise en situation : Samir apprend une bonne nouvelle et veut se prosterner pour remercier Dieu. Selon l'avis répandu de l'école, c'est…",
+        choix: ["réprouvé", "une sunna", "obligatoire", "une condition de validité"],
+        bonne: 0,
+        explication: "Voir la fiche 04." },
+      { q: "Inès, sans ablutions, arrive au verset de prosternation. Que fait-elle ?",
+        choix: ["Elle se prosterne quand même", "Elle arrête sa lecture", "Elle fait le tayammoum", "Elle saute le verset et ne le rattrape pas"],
+        bonne: 3,
+        explication: "Voir la fiche 09." },
+      { q: "Après la prière du ʿaṣr, moment défendu, Karim rattrape une prière obligatoire manquée et y lit un verset de prosternation. Que fait-il ?",
+        choix: ["Il ne se prosterne pas", "Il se prosterne après le salut", "Il se prosterne, même si c'est un moment défendu", "Il recommence la prière"],
+        bonne: 2,
+        explication: "Voir la fiche 11." },
+      { q: "Hamza relit seul plusieurs fois le même passage contenant un verset de prosternation. Que fait-il ?",
+        choix: ["Il se prosterne une seule fois", "Il se prosterne à chaque fois", "Il ne se prosterne pas", "Il se prosterne la dernière fois"],
+        bonne: 1,
+        explication: "Voir la fiche 14." }
+    ]
+  }
+  /* FIN-UNITE-157 */
 ]);
