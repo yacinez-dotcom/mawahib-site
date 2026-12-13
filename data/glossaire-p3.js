@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.74
+/* Données — Glossaire, partie 3 — v1.75
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -124,7 +124,9 @@
    v1.73 : 4 termes de l’unité 158 (sal-01-11-01 à -05c) ; « نَفْل », « مَنْدُوب », « رَغِيبَة », « رَوَاتِب », « زَوَال », « سِرّ », « جَهْر », « وِرْد »,
            « وَقْتُ نَهْيٍ », « مُجْتَاز », « نِيَابَة », déjà définis, restent dans les fiches seulement.
    v1.74 : 4 termes de l’unité 159 (sal-01-11-05d à -09) ; « تَحِيَّةُ الْمَسْجِدِ », « رَوَاتِب », « طَوَاف », « قِيَامُ رَمَضَانَ », « رِيَاء », « عُرْف »,
-           « خِلَافُ الْأَوْلَى », « رَكْعَة », déjà définis, restent dans les fiches seulement. */
+           « خِلَافُ الْأَوْلَى », « رَكْعَة », déjà définis, restent dans les fiches seulement.
+   v1.75 : 7 termes de l’unité 160 (sal-01-11-09b à -14b) ; « مَسْبُوق », « الْوِتْر », « الْفَاتِحَة », « حِزْب », « قِيَامُ اللَّيْلِ », « نَفْل »,
+           « سَلَام », « شَرْطُ صِحَّةٍ », « مَأْمُوم », « مُسَافِر », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -640,6 +642,14 @@ App.data.ajouterTermes([
   { ar: "مُصَلًّى", translit: "mouṣallâ", def: "Lieu de prière ; ici, l'endroit où priait le Prophète dans sa mosquée (al-Dardīr)." },
   { ar: "آفَاقِيّ", translit: "âfâqiyy", def: "Celui qui ne réside pas à La Mecque, venu d'ailleurs (al-Dardīr ; al-Dasūqī)." },
   { ar: "التَّرَاوِيح", translit: "at-tarâwîḥ", def: "Prière de nuit du Ramadan, faite après le ʿishāʾ ; nommée ainsi parce qu'on se reposait entre ses groupes de rakʿa (al-Kharashī)." },
-  { ar: "الْخَتْم", translit: "al-khatm", def: "Lecture du Coran jusqu'à la fin ; ici, sur l'ensemble des tarāwīḥ du mois (al-Dardīr)." }
+  { ar: "الْخَتْم", translit: "al-khatm", def: "Lecture du Coran jusqu'à la fin ; ici, sur l'ensemble des tarāwīḥ du mois (al-Dardīr)." },
+  /* Unité 160 — sal-01-11-09b à -14b */
+  { ar: "تَرْوِيحَة", translit: "tarwîḥa", def: "Groupe de rakʿa des tarāwīḥ, entre deux pauses ; ici, selon al-ʿAdawī, les deux rakʿa conclues par un salut." },
+  { ar: "الشَّفْع", translit: "ach-chafʿ", def: "Les deux rakʿa surérogatoires qui précèdent le witr (al-ʿAdawī) ; à ne pas confondre avec « chafʿ », le deuxième lavage d'un membre aux ablutions." },
+  { ar: "الْإِخْلَاص", translit: "al-ikhlâṣ", def: "Sourate du culte pur, qui commence par « Dis : Il est Allah, Unique » (al-Kharashī)." },
+  { ar: "الْمُعَوِّذَتَانِ", translit: "al-mouʿawwidhatâni", def: "Les deux sourates « protectrices », qui commencent par « Dis : je cherche protection auprès du Seigneur… » (al-Kharashī) ; al-Ḥaṭṭāb vocalise le w avec i (mouʿawwidh-)." },
+  { ar: "اسْتِظْهَار", translit: "istiẓhâr", def: "Ce qui paraît le plus juste à un savant au terme de son propre examen ; ici, selon al-Dasūqī, l'avis d'al-Māzirī repris par Khalīl." },
+  { ar: "شَرْطُ كَمَالٍ", translit: "chartou kamâl", def: "Condition de perfection : son absence ôte un mérite sans rendre l'acte nul (al-Dasūqī, à propos du shafʿ)." },
+  { ar: "وَاصِل", translit: "wâṣil", def: "Ici, l'imam qui enchaîne le shafʿ et le witr sans salut entre eux (al-Dardīr)." }
 /* FIN-GLOSSAIRE */
 ]);
