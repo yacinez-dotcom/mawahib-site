@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.69
+/* Données — Glossaire, partie 3 — v1.70
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -114,7 +114,9 @@
    v1.68 : 3 termes de l’unité 153 (sal-01-09-70 à -74) ; « يَقِين », « تَسْبِيح », « المُخْتَار », « مَسْبُوق », « إِجْزَاء »,
            « رَكْعَةُ النَّقْص », déjà définis, restent dans les fiches seulement.
    v1.69 : 6 termes de l’unité 154 (sal-01-10-01 à -03d) ; « سُجُودُ التِّلَاوَةِ », « إِحْرَام », « شَرْط », « إِيمَاء », « خُنْثَى »,
-           « فَاسِق », « مُفَصَّل », « سُنَّة », « فَضِيلَة », « خِلَاف », « مَنْدُوب », « تَكْبِير », déjà définis, restent dans les fiches seulement. */
+           « فَاسِق », « مُفَصَّل », « سُنَّة », « فَضِيلَة », « خِلَاف », « مَنْدُوب », « تَكْبِير », déjà définis, restent dans les fiches seulement.
+   v1.70 : 6 termes de l’unité 155 (sal-01-10-04 à -08b) ; « جَهْر », « بِدْعَة », « وَقْف », « مَشَقَّة », « سُجُودُ التِّلَاوَةِ »,
+           déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -613,6 +615,12 @@ App.data.ajouterTermes([
   { ar: "رِيَاء", translit: "riyâ'", def: "Ostentation : faire un acte d'adoration pour être vu ou admiré des gens." },
   { ar: "عَزَائِمُ السُّجُود", translit: "ʿazâ'imou s-soujoûd", def: "Les onze prosternations du Coran auxquelles on appelle fermement les gens." },
   { ar: "عَمَلُ أَهْلِ الْمَدِينَة", translit: "ʿamalou ahli l-madîna", def: "Pratique des savants de Médine ; l'école la fait passer avant un hadith qu'elle contredit, car elle en montre l'abrogation." },
-  { ar: "نَسْخ", translit: "naskh", def: "Abrogation : une règle est remplacée par une règle venue après elle." }
+  { ar: "نَسْخ", translit: "naskh", def: "Abrogation : une règle est remplacée par une règle venue après elle." },
+  { ar: "سُجُودُ الشُّكْر", translit: "soujoûdou ch-choukr", def: "Prosternation de gratitude : se prosterner pour remercier Dieu d'une bonne nouvelle ou d'un mal écarté." },
+  { ar: "زَلْزَلَة", translit: "zalzala", def: "Séisme, tremblement de terre." },
+  { ar: "تَلْحِين", translit: "talhîn", def: "Moduler la voix en lisant le Coran, comme dans un chant." },
+  { ar: "وَاقِف", translit: "wâqif", def: "Fondateur d'un waqf : celui qui immobilise un bien et en fixe la destination." },
+  { ar: "رِوَايَة", translit: "riwâya", def: "Rapport : avis d'un imam (ici Mālik) transmis par un de ses disciples." },
+  { ar: "يَوْمُ عَرَفَة", translit: "yawmou ʿarafa", def: "Le jour où les pèlerins se tiennent à ʿArafa." }
 /* FIN-GLOSSAIRE */
 ]);

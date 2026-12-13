@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.10 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.11 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -26,7 +26,9 @@
           selon al-ʿAdawī) au lieu de « الْقُدْوَةِ » (unité 149, n° 1142).
    v1.10 : faṣl sal-01-10 (« فَصْلٌ سَجَدَ بِشَرْطِ الصَّلَاةِ »), 28 segments : 14 lemmes du « ص » de Mawāhib (t. 2, p. 60–66, Shamela 569/610–616)
           et 14 segments absents du « ص », d'après le Mukhtaṣar seul (11355/48–49), al-Dardīr (t. 1, p. 306–312, Shamela 21604/305–311)
-          et al-Kharashī (91/347–355) ; le « ص » ne donne souvent que le début du segment : segments complétés (unité 154). */
+          et al-Kharashī (91/347–355) ; le « ص » ne donne souvent que le début du segment : segments complétés (unité 154).
+   v1.11 : sal-01-10-08b : « لِدُعَاءٍ يَوْمَ عَرَفَةَ » (tanwīn), d'après al-Kharashī (« بِالتَّنْوِينِ لَا بِالْإِضَافَةِ »), al-Mawwāq et al-Dasūqī,
+          au lieu de « لِدُعَاءِ يَوْمِ عَرَفَةَ » (al-Dardīr) (unité 155, n° 1169). */
 App.data.completerPlan({
   kutub: [
     {
@@ -345,7 +347,7 @@ App.data.completerPlan({
                 { id: "sal-01-10-07b", titre: "S'asseoir seulement pour la prosternation", titre_ar: "وَجُلُوسٌ لَهَا لَا لِتَعْلِيمٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 308 */
                 { id: "sal-01-10-07c", titre: "Faire lever le lecteur qui lit à voix haute à la mosquée", titre_ar: "وَأُقِيمَ الْقَارِئُ فِي الْمَسْجِدِ يَوْمَ خَمِيسٍ أَوْ غَيْرِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 308 */
                 { id: "sal-01-10-08", titre: "Plusieurs élèves qui lisent ensemble devant un seul maître", titre_ar: "وَفِي كُرْهِ قِرَاءَةِ الْجَمَاعَةِ عَلَى الْوَاحِدِ رِوَايَتَانِ" }, /* t. 2, p. 64 */
-                { id: "sal-01-10-08b", titre: "Se réunir pour invoquer le jour de ʿArafa", titre_ar: "وَاجْتِمَاعٌ لِدُعَاءِ يَوْمِ عَرَفَةَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 309 */
+                { id: "sal-01-10-08b", titre: "Se réunir pour invoquer le jour de ʿArafa", titre_ar: "وَاجْتِمَاعٌ لِدُعَاءٍ يَوْمَ عَرَفَةَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 309 */
                 { id: "sal-01-10-09", titre: "Passer le verset de prosternation", titre_ar: "وَمُجَاوَزَتُهَا لِمُتَطَهِّرٍ وَقْتَ جَوَازٍ وَإِلَّا فَهَلْ يُجَاوِزُ مَحَلَّهَا أَوْ الْآيَةَ تَأْوِيلَانِ" }, /* t. 2, p. 64 */
                 { id: "sal-01-10-09b", titre: "Ne lire que le verset de prosternation", titre_ar: "وَاقْتِصَارٌ عَلَيْهَا وَأُوِّلَ بِالْكَلِمَةِ وَالْآيَةِ قَالَ وَهُوَ الْأَشْبَهُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 309 */
                 { id: "sal-01-10-10", titre: "Choisir exprès un verset de prosternation dans une prière obligatoire ou un sermon", titre_ar: "وَتَعَمُّدُهَا بِفَرِيضَةٍ أَوْ خُطْبَةٍ لَا نَفْلٍ مُطْلَقًا" }, /* t. 2, p. 64–65 ; « ص » : « وَتَعَمَّدَهَا بِفَرِيضَةٍ » */

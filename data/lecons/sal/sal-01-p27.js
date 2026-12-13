@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 27 — v27.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 27 — v27.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-10 (« فَصْلٌ سَجَدَ بِشَرْطِ الصَّلَاةِ » : la prosternation de récitation) — t. 2, p. 60 et suivantes.
@@ -6,6 +6,9 @@
            t. 1, p. 306–308) (2026-12-12) ; nouvelle partie : sal-01-p26.js est figé à ≈ 118 Ko (fin du faṣl sal-01-09) ;
            01b, 02b, 03b, 03c, 03d d'après al-Dardīr (segments absents du « ص », n° 1164) ; témoins : al-Kharashī et al-ʿAdawī
            (91/347–350), al-Mawwāq (21611/544–546) ; anomalies n° 1164 à 1167.
+   v27.1 : unité 155 — sal-01-10-04, -05, -06, -07, -07b, -07c, -08, -08b (Mawāhib, t. 2, p. 61–64 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 308–309) (2026-12-12) ; 07b, 07c, 08b d'après al-Dardīr (segments absents du « ص », n° 1164) ; témoins :
+           al-Kharashī et al-ʿAdawī (91/350–352), al-Mawwāq (21611/546–550) ; anomalies n° 1168 et 1169.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 154 */
@@ -448,6 +451,423 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 308 (Shamela 21604, page 307) ; témoins : al-Kharashī et al-ʿAdawī (91/350) ; al-Mawwāq (21611/545–546)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-154 */
+  /* Unité 155 */
+  {
+    id: "sal-01-10-04",
+    kitab: "sal", bab: "01", fasl: "10", ordre: 4,
+    titre: "Se prosterner par gratitude, ou lors d'un séisme",
+    titre_ar: "وَكُرِهَ سُجُودُ شُكْرٍ أَوْ زَلْزَلَةٍ",
+    objectif: "Savoir ce que l'école dit de la prosternation de gratitude et de la prosternation lors d'un séisme.",
+    matn: "وَكُرِهَ سُجُودُ شُكْرٍ أَوْ زَلْزَلَةٍ",
+    regle_pratique: "Il est réprouvé de se prosterner pour remercier Dieu d'une bonne nouvelle ou d'un mal écarté, et de prier pour cela ; il est aussi réprouvé de se prosterner lors d'un séisme, mais prier lors d'un séisme est demandé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit pas de conséquence : l'acte est seulement réprouvé."
+    },
+    explication: "« وَكُرِهَ سُجُودُ شُكْرٍ » : la prosternation de gratitude, سُجُودُ الشُّكْر (soujoûdou ch-choukr), est réprouvée ; al-Dardīr : « وَكَذَا الصَّلَاةُ لَهُ عِنْدَ بِشَارَةٍ بِمَسَرَّةٍ أَوْ دَفْعِ مَضَرَّةٍ ». C'est l'avis répandu ; al-Kharashī : « وَكُرِهَ عَلَى الْمَشْهُورِ سُجُودُ شُكْرٍ », à cause de la pratique ; al-Dasūqī : « وَوَجْهُ الْمَشْهُورِ الْعَمَلُ ». Al-Kharashī rapporte que Mālik niait que Abū Bakr se soit prosterné à la nouvelle de la mort de Musaylima : « مَا سَمِعْته قَطُّ وَأَرَاهُمْ كَذَبُوا عَلَيْهِ ».\n\n« أَوْ زَلْزَلَةٍ » : ou se prosterner lors d'un séisme (زَلْزَلَة, zalzala) ; al-Kharashī ajoute l'obscurité et le vent violent (« أَوْ ظُلْمَةٍ أَوْ رِيحٍ شَدِيدَةٍ »). La prière, elle, est demandée ; al-Dardīr : « بِخِلَافِ الصَّلَاةِ فَلَا تُكْرَهُ بَلْ تُطْلَبُ ». Al-Dasūqī : de même la prière contre l'épidémie : « الصَّلَاةُ لِدَفْعِ الْوَبَاءِ أَوْ الطَّاعُونِ » ; on la fait seul ou en groupe, et elle devient obligatoire si l'imam y appelle : « مَا لَمْ يَجْمَعْهُمَا الْإِمَامُ وَإِلَّا وَجَبَتْ ».",
+    aqwal: [
+      { auteur: "Mālik (par al-Kharashī ; la Mudawwana, dans al-Mawwāq)", avis: "Prosternation de gratitude réprouvée ; « أَنْكَرَ مَالِكٌ السُّجُودَ فِي الزَّلَازِلِ ».", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb (par al-Dasūqī)", avis: "Il permet la prosternation de gratitude, d'après un hadith rapporté par at-Tirmidhī.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Sur la prosternation de gratitude : permise, réprouvée ou interdite, « ثَلَاثُ رِوَايَاتٍ » ; la permission est rapportée par Ibn al-Qaṣṣār.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī (par al-Mawwāq)", avis: "Il conteste l'avis de Mālik : « فَإِذَا وُجِدَ أَدْنَى سَبَبٍ لِلسُّجُودِ فَلْيَغْتَنِمْ ».", statut: "qawl" },
+      { auteur: "al-ʿUtbiyya (par al-Mawwāq)", avis: "Sur la prosternation lors des séismes : « هُوَ ضَلَالٌ مُجْمَعٌ عَلَى تَرْكِهِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « وَكَذَا الصَّلَاةُ لَهُ عِنْدَ بِشَارَةٍ بِمَسَرَّةٍ أَوْ دَفْعِ مَضَرَّةٍ » ; pour le séisme, « بِخِلَافِ الصَّلَاةِ فَلَا تُكْرَهُ بَلْ تُطْلَبُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Nājī — selon l'avis qui admet la prosternation de gratitude, elle exige la pureté : « وَهُوَ كَذَلِكَ عَلَى ظَاهِرِ الْمَذْهَبِ » ; un maître de Kairouan rencontré par Ibn Nājī ne l'exige pas, car en attendant de se purifier « زَالَ سِرُّ الْمَعْنَى الَّذِي أَتَى بِسُجُودِهِ لَهُ ».",
+      "Al-ʿAdawī — an-Nawawī rapporte le consensus sur la pureté pour la prière, la prière funéraire, la prosternation de récitation et celle de gratitude."
+    ],
+    divergences: [
+      "Divergence — l'avis répandu (réprouvée) contre Ibn Ḥabīb (al-Dasūqī), Ibn al-Qaṣṣār (permise, par Ibn ʿArafa) et Ibn al-ʿArabī (par al-Mawwāq) ; al-ʿAdawī, d'après Bahrām : en face de l'avis répandu, la permission.",
+      "Point à comparer — la prière : al-Dardīr et al-ʿAdawī : la prière de gratitude est réprouvée comme la prosternation ; al-Kharashī tire du matn que la prière (séisme, obscurité, vent) est demandée ; al-ʿAdawī répond que le matn ne l'indique pas : « لَا دَلَالَةَ؛ لِأَنَّهُ مَفْهُومُ لَقَبٍ لَا يُعْتَبَرُ »."
+    ],
+    exemple: "Samir apprend la naissance de son fils et veut se prosterner de joie. Selon l'avis répandu de l'école, cette prosternation est réprouvée. Lors d'un séisme, il ne se prosterne pas non plus, mais il peut prier.",
+    erreurs_frequentes: [
+      "Croire que la prosternation de gratitude est une sunna dans l'école.",
+      "Se prosterner lors d'un séisme au lieu de prier.",
+      "Croire que la prière lors d'un séisme est réprouvée."
+    ],
+    termes: [
+      { ar: "سُجُودُ الشُّكْر", translit: "soujoûdou ch-choukr", def: "Prosternation de gratitude : se prosterner pour remercier Dieu d'une bonne nouvelle ou d'un mal écarté." },
+      { ar: "زَلْزَلَة", translit: "zalzala", def: "Séisme, tremblement de terre." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Samir apprend une bonne nouvelle et veut se prosterner pour remercier Dieu. Selon l'avis répandu de l'école, cette prosternation est…", choix: ["réprouvée", "obligatoire", "une sunna confirmée", "une condition de validité de sa prière"], bonne: 0, explication: "« وَكُرِهَ عَلَى الْمَشْهُورِ سُجُودُ شُكْرٍ »." },
+      { q: "Pourquoi l'avis répandu la réprouve-t-il ?", choix: ["Parce qu'elle annule les ablutions", "Parce qu'elle est trop longue", "Parce qu'elle se fait sans qibla", "À cause de la pratique (ʿamal), qui ne l'a pas retenue"], bonne: 3, explication: "« وَوَجْهُ الْمَشْهُورِ الْعَمَلُ »." },
+      { q: "Lors d'un séisme, que dit al-Dardīr ?", choix: ["Se prosterner est demandé", "Prier est demandé, se prosterner est réprouvé", "Rien n'est demandé", "Prier est réprouvé"], bonne: 1, explication: "« بِخِلَافِ الصَّلَاةِ فَلَا تُكْرَهُ بَلْ تُطْلَبُ »." },
+      { q: "Selon al-Dasūqī, la prière contre une épidémie devient obligatoire quand…", choix: ["on la fait seul", "elle dure deux rakʿa", "l'imam y appelle les gens", "on la fait à la mosquée"], bonne: 2, explication: "« مَا لَمْ يَجْمَعْهُمَا الْإِمَامُ وَإِلَّا وَجَبَتْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "61–62" },
+    alertes: [
+      "Le « ص » ne donne que « وَكُرِهَ سُجُودُ شُكْرٍ » ; al-Ḥaṭṭāb ne commente pas « أَوْ زَلْزَلَةٍ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 308 (Shamela 21604, page 307) ; témoins : al-Kharashī et al-ʿAdawī (91/350) ; al-Mawwāq (21611/546)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-10-05",
+    kitab: "sal", bab: "01", fasl: "10", ordre: 5,
+    titre: "Lire à voix haute à la mosquée",
+    titre_ar: "وَجَهْرٌ بِهَا بِمَسْجِدٍ",
+    objectif: "Savoir s'il est permis de lire le Coran à voix haute à la mosquée.",
+    matn: "وَجَهْرٌ بِهَا بِمَسْجِدٍ",
+    regle_pratique: "Il est réprouvé de lire le Coran à voix haute à la mosquée ; si cela gêne quelqu'un qui prie, c'est interdit.",
+    qualification: {
+      hukm: "makruh",
+      nature: "adab",
+      effet_si_omis: "Si la lecture à voix haute gêne la prière de quelqu'un, elle est interdite (al-Madkhal, par al-Ḥaṭṭāb)."
+    },
+    explication: "« وَجَهْرٌ بِهَا » : lire à voix haute (جَهْر, jahr) ; al-Ḥaṭṭāb : « أَيْ بِالْقِرَاءَةِ ». Al-Dardīr : « أَيْ رَفْعُ صَوْتٍ » ; et il aurait préféré que Khalīl place ce passage après « وَقِرَاءَةٌ بِتَلْحِينٍ », pour que « بِهَا » renvoie à un mot déjà cité : « وَالْأَوْلَى تَأْخِيرُ هَذَا عَنْ قَوْلِهِ ».\n\n« بِمَسْجِدٍ » : à la mosquée. Al-Ḥaṭṭāb, d'après al-Madkhal : « الْمَسْجِدُ إنَّمَا بُنِيَ لِلصَّلَاةِ », et la lecture la suit tant qu'elle ne la gêne pas : « فَإِذَا أَضَرَّتْ بِهَا مُنِعَتْ ». Aucun savant ancien ne l'a permise quand un fidèle en prière est gêné : « مَعَ وُجُودِ مُصَلٍّ يَقَعُ لَهُ التَّشْوِيشُ بِسَبَبِهِ ».\n\nAl-Dasūqī : la lecture à voix haute est réprouvée même si l'on n'en fait pas une habitude : « لِأَنَّ الْجَهْرَ بِالْقِرَاءَةِ مَكْرُوهٌ وَإِنْ لَمْ يَتَّخِذْهُ عَادَةً » ; la fiche 07c traite de celui qui en fait une habitude.",
+    aqwal: [
+      { auteur: "Mālik (par al-Madkhal, dans al-Ḥaṭṭāb)", avis: "Il réprouve d'élever la voix en lisant à la mosquée ; il réprouve même d'élever la voix pour enseigner : « عِلْمٌ وَرَفْعُ صَوْتٍ ».", statut: "non_precise" },
+      { auteur: "« تت » (par al-Kharashī)", avis: "« بِهَا » vise la prosternation : faire la prosternation de récitation ostensiblement et régulièrement à la mosquée est réprouvé, « خَوْفَ اعْتِقَادِ وُجُوبِهَا ».", statut: "qawl" },
+      { auteur: "Ibn Ghāzī (par al-Kharashī)", avis: "Le texte semble viser la prosternation faite devant les gens : « وَلَمْ أَقِفْ عَلَى هَذَا مَنْصُوصًا لِغَيْرِهِ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « أَيْ رَفْعُ صَوْتٍ » à la lecture, à la mosquée ; al-Dasūqī : « وَهَذَا الْحَمْلُ فِي الْمُصَنِّفِ هُوَ الظَّاهِرُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après al-Madkhal — on ne peut pas tirer argument de l'enseignement à la mosquée pour permettre la lecture ou le dhikr à voix haute ou en groupe : dans les cercles de science, on parlait à voix basse, et celui qui élevait la voix était sorti : « وَأُخْرِجَ مَنْ فَعَلَ ذَلِكَ »."
+    ],
+    divergences: [
+      "Divergence — sens de « بِهَا » : al-Ḥaṭṭāb, al-Dardīr et al-Dasūqī : la lecture ; al-Kharashī, d'après « تت » : la prosternation faite ostensiblement et régulièrement ; Ibn Ghāzī : la prosternation faite devant les gens à la mosquée.",
+      "Point à comparer — répétition avec la fiche 07c : al-Kharashī objecte à la lecture « la lecture » qu'elle répéterait « وَأُقِيمَ الْقَارِئُ » ; al-Dasūqī répond que la réprobation vaut même sans habitude, alors que faire lever le lecteur suppose l'habitude."
+    ],
+    exemple: "À la mosquée, pendant que d'autres prient, Hichem lit le Coran à voix haute : c'est interdit, car il gêne leur prière. Même sans personne en prière, lire à voix haute à la mosquée reste réprouvé ; il lit donc à voix basse.",
+    erreurs_frequentes: [
+      "Lire à voix haute à la mosquée à côté de personnes qui prient.",
+      "Croire que lire le Coran à voix haute à la mosquée est toujours recommandé.",
+      "Élever la voix dans un cours à la mosquée."
+    ],
+    termes: [
+      { ar: "جَهْر", translit: "jahr", def: "Dire à voix haute ; ainsi la iqāma faite pour un groupe." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Hichem lit le Coran à voix haute à la mosquée, à côté de personnes qui prient et qu'il gêne. Son acte est…", choix: ["recommandé", "permis", "réprouvé seulement", "interdit"], bonne: 3, explication: "« فَإِذَا أَضَرَّتْ بِهَا مُنِعَتْ »." },
+      { q: "Et s'il n'y a personne en prière ?", choix: ["C'est recommandé", "C'est réprouvé", "C'est obligatoire", "C'est interdit"], bonne: 1, explication: "« لِأَنَّ الْجَهْرَ بِالْقِرَاءَةِ مَكْرُوهٌ »." },
+      { q: "Selon al-Madkhal, pourquoi la mosquée a-t-elle été construite ?", choix: ["Pour la prière", "Pour l'enseignement", "Pour la lecture du Coran", "Pour les réunions"], bonne: 0, explication: "« الْمَسْجِدُ إنَّمَا بُنِيَ لِلصَّلَاةِ »." },
+      { q: "Selon al-Kharashī, d'après « تت », que vise aussi ce passage ?", choix: ["Le dhikr à voix basse", "Le sermon du vendredi", "La prosternation de récitation faite ostensiblement et régulièrement", "L'appel à la prière"], bonne: 2, explication: "« خَوْفَ اعْتِقَادِ وُجُوبِهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "62" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 308 (Shamela 21604, page 307) ; témoins : al-Kharashī et al-ʿAdawī (91/350–351) ; al-Mawwāq (21611/546)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-10-06",
+    kitab: "sal", bab: "01", fasl: "10", ordre: 6,
+    titre: "Lire le Coran en le modulant comme un chant",
+    titre_ar: "وَقِرَاءَةٌ بِتَلْحِينٍ",
+    objectif: "Savoir jusqu'où l'on peut embellir la voix en lisant le Coran.",
+    matn: "وَقِرَاءَةٌ بِتَلْحِينٍ",
+    regle_pratique: "Il est réprouvé de lire le Coran en modulant la voix comme dans un chant ; si la modulation déforme la lecture (allonger une voyelle brève, défaire une assimilation) ou rend le sens incompréhensible, c'est interdit.",
+    qualification: {
+      hukm: "makruh",
+      nature: "adab",
+      effet_si_omis: "Si la modulation fait sortir la lecture des limites du Coran, elle est interdite (al-Kharashī) ; si elle rend le sens incompréhensible, c'est interdit par accord (al-Madkhal, par al-Ḥaṭṭāb)."
+    },
+    explication: "« وَقِرَاءَةٌ بِتَلْحِينٍ » : lire avec تَلْحِين (talḥîn), c'est-à-dire moduler la voix ; al-Dardīr : « أَيْ تَطْرِيبِ صَوْتٍ لَا يُخْرِجُهُ عَنْ حَدِّ الْقِرَاءَةِ ». Al-Dasūqī : « أَرَادَ أَيْ بِأَنْغَامٍ ».\n\nLa limite ; al-Kharashī : « أَيْ تَرْجِيعِهِ تَرْجِيعًا لَا يُخْرِجُهُ عَنْ حَدِّ الْقُرْآنِ وَإِلَّا حَرُمَ كَمَدِّ الْمَقْصُورِ وَفَكِّ الْمُدْغَمِ وَعَكْسِهِمَا ». Al-Ḥaṭṭāb, d'après al-Madkhal : si le sens n'est plus compris, « فَذَلِكَ حَرَامٌ بِالِاتِّفَاقِ ».\n\nLe statut ; al-Dasūqī : « هُوَ الْمَشْهُورُ مِنْ مَذْهَبِ الْجُمْهُورِ », alors qu'ash-Shāfiʿī et Ibn al-ʿArabī le permettent.",
+    aqwal: [
+      { auteur: "La majorité ; avis de l'école (par al-Dasūqī ; al-ʿAdawī)", avis: "Réprouvé.", statut: "mashhur" },
+      { auteur: "Mālik et la majorité des savants (par al-Madkhal, dans al-Ḥaṭṭāb)", avis: "« فَذَهَبَ مَالِكٌ وَجُمْهُورُ أَهْلِ الْعِلْمِ إلَى أَنَّ ذَلِكَ لَا يَجُوزُ ».", statut: "non_precise" },
+      { auteur: "ash-Shāfiʿī (par al-Madkhal, dans al-Ḥaṭṭāb ; al-Dasūqī)", avis: "Permis.", statut: "qawl" },
+      { auteur: "Ibn al-ʿArabī (par al-Mawwāq ; al-Dasūqī)", avis: "« وَالْقِرَاءَةُ بِالتَّلْحِينِ سُنَّةٌ » ; il rapporte que beaucoup de juristes des grandes villes l'ont trouvée bonne.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : réprouvé, « أَيْ تَطْرِيبِ صَوْتٍ لَا يُخْرِجُهُ عَنْ حَدِّ الْقِرَاءَةِ » ; al-Dasūqī : « هُوَ الْمَشْهُورُ مِنْ مَذْهَبِ الْجُمْهُورِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après la Risāla — « وَلَا قِرَاءَةِ الْقُرْآنِ بِاللُّحُونِ الْمُرَجِّعَةِ كَتَرْجِيعِ الْغِنَاءِ » ; al-Ḥaṭṭāb : « فَجُعِلَ ذَلِكَ مَمْنُوعًا ».",
+      "Al-Ḥaṭṭāb, d'après al-Madkhal — la divergence ne porte que sur une modulation qui n'empêche pas de comprendre le sens ; au-delà, interdit par accord, comme chez les lecteurs d'Égypte qui lisent devant les rois et les convois funèbres."
+    ],
+    divergences: [
+      "Divergence — le statut : al-Ḥaṭṭāb, d'après la Risāla et al-Madkhal : interdit (« مَمْنُوعًا », « لَا يَجُوزُ ») ; al-Dardīr et al-Dasūqī : réprouvé, tant que la lecture reste correcte, l'interdiction étant réservée à la lecture déformée.",
+      "Point à comparer — Ibn al-ʿArabī (par al-Mawwāq et al-Dasūqī) : la modulation est une sunna ; l'école la réprouve."
+    ],
+    exemple: "Un récitant allonge des voyelles brèves et fait trembler sa voix comme un chanteur, au point de déformer les mots : c'est interdit. Un autre embellit sa voix sans rien changer aux règles de lecture ni au sens : selon l'avis répandu, c'est seulement réprouvé.",
+    erreurs_frequentes: [
+      "Allonger une voyelle brève ou défaire une assimilation pour suivre une mélodie.",
+      "Croire que toute belle voix est réprouvée : seule la modulation chantée l'est.",
+      "Croire que la modulation qui rend le sens incompréhensible est seulement réprouvée."
+    ],
+    termes: [
+      { ar: "تَلْحِين", translit: "talhîn", def: "Moduler la voix en lisant le Coran, comme dans un chant." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un récitant allonge des voyelles brèves pour suivre une mélodie. Sa lecture est…", choix: ["recommandée", "interdite", "permise", "seulement réprouvée"], bonne: 1, explication: "« وَإِلَّا حَرُمَ كَمَدِّ الْمَقْصُورِ »." },
+      { q: "Un autre module sa voix sans rien changer aux règles de lecture. Selon l'avis répandu, c'est…", choix: ["obligatoire", "interdit", "réprouvé", "une sunna"], bonne: 2, explication: "« هُوَ الْمَشْهُورُ مِنْ مَذْهَبِ الْجُمْهُورِ »." },
+      { q: "Selon al-Madkhal, la modulation qui rend le sens incompréhensible est…", choix: ["interdite par accord", "réprouvée", "permise", "recommandée"], bonne: 0, explication: "« فَذَلِكَ حَرَامٌ بِالِاتِّفَاقِ »." },
+      { q: "Qui tient la lecture modulée pour une sunna ?", choix: ["Mālik", "al-Dardīr", "La Risāla", "Ibn al-ʿArabī"], bonne: 3, explication: "« وَالْقِرَاءَةُ بِالتَّلْحِينِ سُنَّةٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "62–63" },
+    alertes: [
+      "Al-Dardīr (21604/307) : « وَالْإِحْرَامِ » après « حَدِّ الْقِرَاءَةِ » ; lire « وَإِلَّا حَرُمَ », d'après al-Kharashī et la même formule d'al-Dardīr pour la lecture en groupe (n° 1168).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 308 (Shamela 21604, page 307) ; témoins : al-Kharashī et al-ʿAdawī (91/351) ; al-Mawwāq (21611/546–547)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-10-07",
+    kitab: "sal", bab: "01", fasl: "10", ordre: 7,
+    titre: "Lire ensemble, d'une même voix",
+    titre_ar: "كَجَمَاعَةٍ",
+    objectif: "Savoir ce que dit l'école de la lecture du Coran en groupe, d'une même voix.",
+    matn: "كَجَمَاعَةٍ",
+    regle_pratique: "Il est réprouvé qu'un groupe lise ensemble le même passage du Coran d'une même voix ; si cela fait couper les mots, c'est interdit ; ce n'est pas réprouvé si le fondateur d'un waqf l'a exigé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "adab",
+      effet_si_omis: "Si la lecture en groupe fait couper les mots, elle est interdite (al-Dardīr)."
+    },
+    explication: "« كَجَمَاعَةٍ » : comme la lecture d'un groupe, réprouvée de même ; al-Dardīr : « يَجْتَمِعُونَ فَيَقْرَءُونَ مَعًا إنْ لَمْ يُؤَدِّ إلَى تَقْطِيعِ الْكَلِمَاتِ وَإِلَّا حَرُمَ ». Al-Dasūqī : « لِأَنَّهُ خِلَافُ الْعَمَلِ », et parce qu'ils se mélangent et ne s'écoutent pas.\n\nAl-Ḥaṭṭāb, d'après al-Madkhal : l'avis de Mālik n'a pas varié, « أَنَّ الْقِرَاءَةَ جَمَاعَةً وَالذِّكْرَ جَمَاعَةً مِنْ الْبِدَعِ الْمَكْرُوهَةِ », une بِدْعَة (bidʿa). Al-Kharashī, d'après Ibn Yūnus : « وَكَرِهَ مَالِكٌ اجْتِمَاعَ الْقُرَّاءِ يَقْرَءُونَ فِي سُورَةٍ وَاحِدَةٍ ».\n\nSi le fondateur d'un وَقْف (waqf) l'a exigé ; al-Kharashī : « مَا لَمْ يَشْتَرِطْ ذَلِكَ الْوَاقِفُ وَإِلَّا وَجَبَ فِعْلُهُ ».",
+    aqwal: [
+      { auteur: "Mālik (par al-Madkhal, dans al-Ḥaṭṭāb ; Ibn Yūnus, dans al-Kharashī et al-Mawwāq)", avis: "Réprouvé, c'est une innovation : « وَرَآهَا بِدْعَةً ».", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Mālik l'a réprouvé « لِأَنَّهُ أَمْرٌ مُبْتَدَعٌ », et parce qu'on y cherche des mélodies comme dans le chant.", statut: "non_precise" },
+      { auteur: "al-Māzarī (par al-Mawwāq)", avis: "Le hadith semble permettre de se réunir pour lire le Coran à la mosquée, bien que Mālik l'ait réprouvé.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « يَجْتَمِعُونَ فَيَقْرَءُونَ مَعًا إنْ لَمْ يُؤَدِّ إلَى تَقْطِيعِ الْكَلِمَاتِ وَإِلَّا حَرُمَ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī — c'est réprouvé même si chacun suit sa propre lecture : « وَظَاهِرُ كَلَامِهِ الْكَرَاهَةُ وَلَوْ بَنَى كُلُّ وَاحِدٍ عَلَى قِرَاءَةِ نَفْسِهِ ».",
+      "Al-ʿAdawī — pas de réprobation si chacun lit une sourate distincte : « وَإِلَّا فَلَا كَرَاهَةَ لِلْفَصْلِ بِالسُّوَرِ »."
+    ],
+    divergences: [
+      "Point à comparer — la lecture à tour de rôle (l'un lit un quart de ḥizb, puis le suivant) : réprouvée selon certains (al-Dasūqī) et selon Mālik (al-ʿAdawī) ; an-Nawawī rapporte de Mālik qu'elle est permise, et al-Bunānī, par al-Dasūqī : « وَهُوَ الصَّوَابُ إذْ لَا وَجْهَ لِلْكَرَاهَةِ ».",
+      "Point à comparer — al-Māzarī (par al-Mawwāq) : le sens apparent du hadith permet de se réunir pour lire ; l'école retient la réprobation de Mālik."
+    ],
+    exemple: "Après la prière, un groupe lit la même sourate d'une seule voix, si vite que les fins de mots sont avalées : c'est interdit. Lire ensemble sans couper les mots reste réprouvé.",
+    erreurs_frequentes: [
+      "Croire que lire le Coran d'une même voix en groupe est une sunna.",
+      "Couper ou avaler les mots pour suivre le rythme du groupe.",
+      "Croire que la réprobation vaut même quand le fondateur du waqf a exigé cette lecture."
+    ],
+    termes: [
+      { ar: "بِدْعَة", translit: "bidʿa", def: "Innovation : pratique introduite dans la religion sans fondement dans la sunna." },
+      { ar: "وَقْف", translit: "waqf", def: "Bien de mainmorte : bien immobilisé dont le revenu est affecté à une destination fixée par le fondateur." },
+      { ar: "وَاقِف", translit: "wâqif", def: "Fondateur d'un waqf : celui qui immobilise un bien et en fixe la destination." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un groupe lit la même sourate d'une seule voix, en avalant la fin des mots. Cette lecture est…", choix: ["recommandée", "interdite", "seulement réprouvée", "obligatoire"], bonne: 1, explication: "« إنْ لَمْ يُؤَدِّ إلَى تَقْطِيعِ الْكَلِمَاتِ وَإِلَّا حَرُمَ »." },
+      { q: "Le groupe lit ensemble sans couper les mots. C'est…", choix: ["une sunna", "interdit", "obligatoire", "réprouvé"], bonne: 3, explication: "« وَكَرِهَ مَالِكٌ اجْتِمَاعَ الْقُرَّاءِ يَقْرَءُونَ فِي سُورَةٍ وَاحِدَةٍ »." },
+      { q: "Selon al-Kharashī, que faire si le fondateur d'un waqf a exigé cette lecture en groupe ?", choix: ["La lire comme il l'a exigé", "L'abandonner", "La lire à voix basse", "La lire seul"], bonne: 0, explication: "« مَا لَمْ يَشْتَرِطْ ذَلِكَ الْوَاقِفُ وَإِلَّا وَجَبَ فِعْلُهُ »." },
+      { q: "Selon al-Bunānī, la lecture à tour de rôle (un quart de ḥizb chacun) est…", choix: ["interdite", "réprouvée", "sans raison d'être réprouvée", "obligatoire"], bonne: 2, explication: "« وَهُوَ الصَّوَابُ إذْ لَا وَجْهَ لِلْكَرَاهَةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "63–64" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 308 (Shamela 21604, page 307) ; témoins : al-Kharashī et al-ʿAdawī (91/351) ; al-Mawwāq (21611/548–549)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-10-07b",
+    kitab: "sal", bab: "01", fasl: "10", ordre: 7,
+    titre: "S'asseoir seulement pour la prosternation",
+    titre_ar: "وَجُلُوسٌ لَهَا لَا لِتَعْلِيمٍ",
+    objectif: "Savoir dans quel but on peut s'asseoir auprès d'un lecteur.",
+    matn: "وَجُلُوسٌ لَهَا لَا لِتَعْلِيمٍ",
+    regle_pratique: "Il est réprouvé de s'asseoir auprès d'un lecteur uniquement pour faire la prosternation de récitation avec lui ; s'asseoir pour apprendre ou pour enseigner n'est pas réprouvé, c'est même demandé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "adab",
+      effet_si_omis: "Le passage ne prévoit pas de conséquence : l'acte est seulement réprouvé."
+    },
+    explication: "« وَجُلُوسٌ لَهَا » : s'asseoir pour la prosternation ; al-Dardīr : « أَيْ لِأَجْلٍ سُجُودِهَا خَاصَّةً ». Al-Kharashī : « أَيْ: لَيْسَ الْحَامِلُ لَهُ عَلَى الْجُلُوسِ إلَّا السَّجْدَةُ ».\n\n« لَا لِتَعْلِيمٍ » : pas pour enseigner, ni pour apprendre ; al-Dardīr : dans ces cas, « فَلَا يُكْرَهُ الْجُلُوسُ بَلْ يُطْلَبُ ». Il fait remarquer que ces mots complètent ce qui précède : « فَقَوْلُهُ لَا لِتَعْلِيمٍ مِنْ تَتِمَّةِ مَا قَبْلَهُ ». Al-ʿAdawī : le mot vise l'enseignement au sens propre et l'apprentissage par extension.\n\nAl-Mawwāq, d'après la Mudawwana : « كَرِهَ مَالِكٌ أَنْ يَجْلِسَ إلَيْهِ لَا يُرِيدُ تَعْلِيمًا ».",
+    aqwal: [
+      { auteur: "Mālik (par la Mudawwana, dans al-Mawwāq)", avis: "Réprouvé de s'asseoir auprès du lecteur sans vouloir apprendre.", statut: "non_precise" },
+      { auteur: "Abū l-Ḥasan (par al-Kharashī)", avis: "Pas réprouvé non plus pour la récompense : « لَا لِتَعْلِيمٍ يُرِيدُ وَلَا لِثَوَابٍ كَمَا قَالَهُ أَبُو الْحَسَنِ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « أَيْ لِأَجْلٍ سُجُودِهَا خَاصَّةً » ; sinon « فَلَا يُكْرَهُ الْجُلُوسُ بَلْ يُطْلَبُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dardīr — Khalīl aurait été plus bref et plus complet en écrivant « seulement » : « فَلَوْ قَالَ بَدَلَهُ فَقَطْ كَانَ أَخْصَرَ وَأَشْمَلَ »."
+    ],
+    divergences: [
+      "Point à comparer — s'asseoir pour la récompense : al-Dardīr et Abū l-Ḥasan (par al-Kharashī) : le fait de s'asseoir n'est pas réprouvé ; al-ʿAdawī note que cela va contre l'avis du plus grand nombre (« وَهَذَا عَلَى خِلَافِ قَوْلِ الْأَكْثَرِ »), selon lequel il ne se prosterne pas (fiche 01b)."
+    ],
+    exemple: "Un homme apprend qu'un lecteur va lire la sourate Maryam et vient s'asseoir près de lui uniquement pour faire la prosternation : c'est réprouvé. Son voisin, venu apprendre à lire, fait bien de s'asseoir.",
+    erreurs_frequentes: [
+      "Rejoindre un lecteur seulement pour la prosternation.",
+      "Croire qu'il est réprouvé de s'asseoir auprès d'un lecteur pour apprendre."
+    ],
+    termes: [
+      { ar: "سُجُودُ التِّلَاوَةِ", translit: "soujoûdou t-tilâwa", def: "Prosternation de lecture : celle que l'on fait en lisant ou en entendant un verset de prosternation du Coran." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un homme rejoint un lecteur uniquement pour faire la prosternation avec lui. Son geste est…", choix: ["recommandé", "réprouvé", "obligatoire", "une condition de la prosternation"], bonne: 1, explication: "« أَيْ لِأَجْلٍ سُجُودِهَا خَاصَّةً »." },
+      { q: "Son voisin s'assoit pour apprendre à lire. Selon al-Dardīr, c'est…", choix: ["réprouvé", "interdit", "permis seulement hors de la mosquée", "demandé"], bonne: 3, explication: "« فَلَا يُكْرَهُ الْجُلُوسُ بَلْ يُطْلَبُ »." },
+      { q: "Selon al-Kharashī, quand le fait de s'asseoir est-il réprouvé ?", choix: ["Quand seule la prosternation l'y pousse", "Quand il apprend", "Quand il enseigne", "Toujours"], bonne: 0, explication: "« أَيْ: لَيْسَ الْحَامِلُ لَهُ عَلَى الْجُلُوسِ إلَّا السَّجْدَةُ »." },
+      { q: "Selon Abū l-Ḥasan (par al-Kharashī), s'asseoir pour la récompense…", choix: ["est interdit", "est réprouvé", "n'est pas réprouvé", "est obligatoire"], bonne: 2, explication: "« لَا لِتَعْلِيمٍ يُرِيدُ وَلَا لِثَوَابٍ كَمَا قَالَهُ أَبُو الْحَسَنِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "308" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 308 (Shamela 21604, page 307) ; témoins : al-Kharashī et al-ʿAdawī (91/351) ; al-Mawwāq (21611/549)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-10-07c",
+    kitab: "sal", bab: "01", fasl: "10", ordre: 7,
+    titre: "Faire lever le lecteur qui lit à voix haute à la mosquée",
+    titre_ar: "وَأُقِيمَ الْقَارِئُ فِي الْمَسْجِدِ يَوْمَ خَمِيسٍ أَوْ غَيْرِهِ",
+    objectif: "Savoir quand on fait lever celui qui lit à voix haute à la mosquée.",
+    matn: "وَأُقِيمَ الْقَارِئُ فِي الْمَسْجِدِ يَوْمَ خَمِيسٍ أَوْ غَيْرِهِ",
+    regle_pratique: "Celui qui s'installe régulièrement à la mosquée, le jeudi ou un autre jour, pour lire le Coran à voix haute est, de préférence, invité à se lever ; s'il ne le fait pas régulièrement, on ne le fait pas lever, mais on lui demande de se taire ou de lire à voix basse ; si le fondateur du waqf a exigé cette lecture, on la fait.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit pas de conséquence ; si le fondateur du waqf a exigé la lecture, il faut la faire (al-Dasūqī)."
+    },
+    explication: "« وَأُقِيمَ الْقَارِئُ » : on fait lever le lecteur ; al-Dardīr : « نَدْبًا », le lecteur « جَهْرًا ». « يَوْمَ خَمِيسٍ أَوْ غَيْرِهِ » ; al-Dardīr : « أَيْ كُلَّ خَمِيسٍ أَوْ جُمُعَةٍ إنْ قُصِدَ دَوَامُ ذَلِكَ وَإِلَّا فَلَا يُقَامُ وَإِنْ كُرِهَ ».\n\nLes conditions ; al-Dasūqī : « أَنْ تَكُونَ قِرَاءَتُهُ جَهْرًا بِرَفْعِ صَوْتٍ وَقَصْدِ دَوَامِ ذَلِكَ », et que le fondateur d'un waqf ne l'ait pas exigé, sinon « إلَّا وَجَبَ فِعْلُهُ ». On le fait lever même s'il est pauvre : « وَلَوْ كَانَ فَقِيرًا مُحْتَاجًا ». S'il ne lit pas régulièrement : « وَيُؤْمَرُ بِالسُّكُوتِ أَوْ الْقِرَاءَةِ سِرًّا ».\n\nLa raison ; al-Dasūqī : quand il en fait une habitude, « كَانَ الْغَالِبُ قَصْدَهُ بِالْقِرَاءَةِ الدُّنْيَا ».",
+    aqwal: [
+      { auteur: "Mālik (par la Mudawwana, dans al-Mawwāq)", avis: "« يُقَامُ الَّذِي يَقْعُدُ فِي الْمَسْجِدِ يَوْمَ الْخَمِيسِ ».", statut: "non_precise" },
+      { auteur: "al-ʿUtbiyya (par al-Mawwāq)", avis: "« وَالْقِرَاءَةُ فِي الْمَسَاجِدِ مُحْدَثَةٌ » ; Mālik réprouvait qu'on choisisse un homme à la belle voix pour lire aux gens.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Réprouvé si l'on cherche la belle voix, mais pas si l'on veut adoucir les cœurs : « اسْتِدْعَاءً لِرِقَّةِ قُلُوبِهِمْ ».", statut: "non_precise" },
+      { auteur: "al-Bisāṭī (par al-ʿAdawī)", avis: "Lire à voix haute sans habitude est aussi réprouvé, mais on ne fait pas lever le lecteur.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : « نَدْبًا » ; « إنْ قُصِدَ دَوَامُ ذَلِكَ وَإِلَّا فَلَا يُقَامُ وَإِنْ كُرِهَ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī, d'après al-ʿAdawī — lire le Coran aux portes et dans les rues pour obtenir de l'argent est interdit, et il n'est pas permis de donner à celui qui le fait : « قَصْدًا لِطَلَبِ الدُّنْيَا حَرَامٌ ».",
+      "Al-Dasūqī — enseigner la science à la mosquée est une sunna ancienne : « فَمِنْ السُّنَّةِ الْقَدِيمَةِ », sans élever la voix au-delà du besoin.",
+      "Al-ʿAdawī — si le lecteur ne lit pas de la manière permise, il faut le faire lever : « وَإِلَّا وَجَبَتْ إقَامَتُهُ »."
+    ],
+    divergences: [
+      "Divergence — la voix haute comme condition : al-Kharashī : « وَظَاهِرُهُ وَلَوْ لَمْ يَرْفَعْ صَوْتَهُ بِهَا » ; al-Dardīr, al-Dasūqī et al-ʿAdawī : seulement s'il lit à voix haute (« وَهُوَ ظَاهِرٌ », al-ʿAdawī).",
+      "Point à comparer — al-ʿAdawī : la raison donnée (rechercher le monde) justifierait de le faire lever même sans habitude."
+    ],
+    exemple: "Chaque jeudi, un homme s'installe à la mosquée et lit le Coran à voix haute en attendant qu'on lui donne de l'argent : on l'invite à se lever. Un visiteur qui lit une fois à voix haute n'est pas renvoyé, mais on lui demande de lire à voix basse.",
+    erreurs_frequentes: [
+      "Croire qu'on fait lever tout lecteur à la mosquée, même celui qui lit à voix basse.",
+      "Faire lever un lecteur dont la lecture a été exigée par le fondateur du waqf.",
+      "Croire que la pauvreté du lecteur empêche de le faire lever."
+    ],
+    termes: [
+      { ar: "وَاقِف", translit: "wâqif", def: "Fondateur d'un waqf : celui qui immobilise un bien et en fixe la destination." },
+      { ar: "جَهْر", translit: "jahr", def: "Dire à voix haute ; ainsi la iqāma faite pour un groupe." }
+    ],
+    quiz: [
+      { q: "Mise en situation : chaque jeudi, un homme lit le Coran à voix haute à la mosquée. Que dit l'école ?", choix: ["On l'invite à se lever", "On le laisse", "On lui demande de lire plus fort", "On le félicite"], bonne: 0, explication: "« إنْ قُصِدَ دَوَامُ ذَلِكَ »." },
+      { q: "Un visiteur lit une seule fois à voix haute. Selon al-Dasūqī…", choix: ["on le fait lever", "on le laisse lire à voix haute", "on lui demande de se taire ou de lire à voix basse", "on lui donne de l'argent"], bonne: 2, explication: "« وَيُؤْمَرُ بِالسُّكُوتِ أَوْ الْقِرَاءَةِ سِرًّا »." },
+      { q: "Le fondateur du waqf de la mosquée a exigé cette lecture. Que fait-on ?", choix: ["On fait lever le lecteur", "On lui demande de lire à voix basse", "On interdit la lecture", "On doit faire la lecture exigée"], bonne: 3, explication: "« إلَّا وَجَبَ فِعْلُهُ »." },
+      { q: "Selon al-Dasūqī, pourquoi fait-on lever celui qui lit régulièrement à voix haute ?", choix: ["Parce qu'il lit mal", "Parce que son but est le plus souvent d'obtenir des biens de ce monde", "Parce que le jeudi est un jour réprouvé", "Parce qu'il est pauvre"], bonne: 1, explication: "« كَانَ الْغَالِبُ قَصْدَهُ بِالْقِرَاءَةِ الدُّنْيَا »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "308–309" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Vocalisation : « يَوْمَ خَمِيسٍ أَوْ غَيْرِهِ » (al-Dardīr) ; « يَوْمَ الْخَمِيسِ أَوْ غَيْرَهُ » (al-Kharashī) ; même sens (n° 1169).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 308–309 (Shamela 21604, pages 307–308) ; témoins : al-Kharashī et al-ʿAdawī (91/351) ; al-Mawwāq (21611/549)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-10-08",
+    kitab: "sal", bab: "01", fasl: "10", ordre: 8,
+    titre: "Plusieurs élèves qui lisent ensemble devant un seul maître",
+    titre_ar: "وَفِي كُرْهِ قِرَاءَةِ الْجَمَاعَةِ عَلَى الْوَاحِدِ رِوَايَتَانِ",
+    objectif: "Savoir si plusieurs élèves peuvent lire en même temps devant un seul maître.",
+    matn: "وَفِي كُرْهِ قِرَاءَةِ الْجَمَاعَةِ عَلَى الْوَاحِدِ رِوَايَتَانِ",
+    regle_pratique: "Que plusieurs élèves lisent en même temps devant un seul maître fait l'objet de deux rapports de Mālik : réprouvé (le maître ne peut pas tout entendre), ou permis quand il serait pénible de les écouter un par un ; s'il n'y a pas de difficulté, c'est réprouvé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "adab",
+      effet_si_omis: "Le passage ne prévoit pas de conséquence ; sans difficulté à écouter les élèves un par un, c'est réprouvé par accord (al-Dasūqī, d'après al-ʿAdawī)."
+    },
+    explication: "« قِرَاءَةِ الْجَمَاعَةِ عَلَى الْوَاحِدِ » : plusieurs élèves, « مُجْتَمِعِينَ », lisent en même temps devant un seul maître (al-Dardīr) ; al-Dasūqī : « الْمُرَادُ بِهَا مَا زَادَ عَلَى الْوَاحِدِ ».\n\n« رِوَايَتَانِ » : deux rapports, chacun une رِوَايَة (riwâya), de Mālik ; al-Dardīr : réprouvé « مَخَافَةَ التَّخْلِيطِ », ou permis. Al-Dasūqī : le maître ne peut pas entendre l'un pendant qu'il écoute l'autre, et l'élève croirait que sa faute a été acceptée ; la permission vient de la difficulté, la مَشَقَّة (machaqqa), d'écouter chacun séparément.\n\nMālik est revenu sur la réprobation ; al-Dasūqī : « فَكَانَ أَوَّلًا يَكْرَهُ ذَلِكَ وَلَا يَرَاهُ صَوَابًا ثُمَّ رَجَعَ وَخَفَّفَهُ ». Mais la divergence ne vaut qu'en cas de difficulté : « فَإِنْ انْتَفَتْ الْمَشَقَّةُ فَالْكَرَاهَةُ اتِّفَاقًا ».",
+    aqwal: [
+      { auteur: "Mālik, première riwāya (par Ibn Rushd, dans al-Mawwāq ; al-Dardīr)", avis: "Réprouvé : « كَانَ مَالِكٌ يَكْرَهُ هَذَا وَلَا يَرْضَاهُ صَوَابًا ».", statut: "qawl" },
+      { auteur: "Mālik, seconde riwāya (par le samāʿ d'Ibn al-Qāsim, dans al-Mawwāq)", avis: "Sur les lecteurs d'Égypte qui font lire plusieurs élèves : « ذَلِكَ حَسَنٌ ».", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "« لَا أَرَى بِهِ بَأْسًا ».", statut: "non_precise" }
+    ],
+    muatamad: "Non tranché par al-Dardīr (« رِوَايَتَانِ ») ; al-Dasūqī rapporte de son maître al-ʿAdawī : « وَالظَّاهِرُ مِنْ الرِّوَايَتَيْنِ الْكَرَاهَةُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb renvoie seulement aux passages de la ʿUtbiyya : « اُنْظُرْ رَسْمَ سِنٍّ مِنْ سَمَاعِ ابْنِ الْقَاسِمِ مِنْ كِتَابِ الصَّلَاةِ », ainsi qu'aux samāʿ de ʿĪsā et d'Ashhab.",
+      "Al-Dasūqī — pourquoi citer la réprobation dont Mālik est revenu : « بِأَنَّ قَوَاعِدَ الْمَذْهَبِ لَمَّا كَانَتْ تَقْتَضِيهَا صَحَّ نِسْبَتُهَا لِلْإِمَامِ »."
+    ],
+    divergences: [
+      "Divergence — l'avis à retenir : al-Dasūqī, d'après al-ʿAdawī : la réprobation, « لِأَنَّ كَلَامَ اللَّهِ يَنْبَغِي مَزِيدُ الِاحْتِيَاطِ فِيهِ » ; al-ʿAdawī, dans sa ḥāshiya sur al-Kharashī : l'allègement de Mālik atteint le rang de l'avis le plus fort (« وَصَلَ إلَى دَرَجَةِ الرَّاجِحِيَّةِ »).",
+      "Point à comparer — portée de la divergence : al-Dasūqī et un commentateur cité par al-ʿAdawī : seulement s'il est pénible d'écouter chacun ; al-ʿAdawī tire des mots « إذْ قَدْ يَكْثُرُونَ » qu'elle vaut dans tous les cas."
+    ],
+    exemple: "Au cours du soir, vingt élèves attendent de lire devant un seul maître. Pour qu'aucun ne soit renvoyé, le maître en fait lire trois à la fois : selon le second rapport de Mālik, c'est permis. Avec deux élèves seulement, il les écoute l'un après l'autre.",
+    erreurs_frequentes: [
+      "Faire lire plusieurs élèves en même temps sans aucune difficulté à les écouter séparément.",
+      "Croire que l'école n'a qu'un seul avis sur cette question.",
+      "Croire qu'une faute non corrigée par le maître a été approuvée."
+    ],
+    termes: [
+      { ar: "رِوَايَة", translit: "riwâya", def: "Rapport : avis d'un imam (ici Mālik) transmis par un de ses disciples." },
+      { ar: "مَشَقَّة", translit: "machaqqa", def: "Difficulté, peine ; selon son degré, elle fait tomber ou non une obligation." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un maître a vingt élèves et peu de temps ; il en fait lire trois à la fois. Selon le second rapport de Mālik…", choix: ["c'est interdit", "c'est obligatoire", "c'est permis", "c'est annulé"], bonne: 2, explication: "« ثُمَّ رَجَعَ وَخَفَّفَهُ »." },
+      { q: "Pourquoi la première riwāya le réprouve-t-elle ?", choix: ["Le maître ne peut pas bien entendre chacun et une faute peut passer", "Parce que les élèves sont jeunes", "Parce que c'est à la mosquée", "Parce que c'est le soir"], bonne: 0, explication: "« مَخَافَةَ التَّخْلِيطِ »." },
+      { q: "Le maître n'a que deux élèves et tout son temps. Selon al-Dasūqī, les faire lire ensemble est…", choix: ["permis", "obligatoire", "recommandé", "réprouvé par accord"], bonne: 3, explication: "« فَإِنْ انْتَفَتْ الْمَشَقَّةُ فَالْكَرَاهَةُ اتِّفَاقًا »." },
+      { q: "Selon al-Dasūqī, quel avis son maître al-ʿAdawī juge-t-il apparent ?", choix: ["La permission", "La réprobation", "L'obligation", "L'interdiction"], bonne: 1, explication: "« وَالظَّاهِرُ مِنْ الرِّوَايَتَيْنِ الْكَرَاهَةُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "64" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne donne que des renvois à la ʿUtbiyya ; le contenu de la fiche vient d'al-Dardīr, d'al-Dasūqī et des témoins.",
+      "Muʿtamad non tranché par al-Dardīr ; hukm « makruh » d'après l'avis du maître d'al-Dasūqī.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 309 (Shamela 21604, page 308) ; témoins : al-Kharashī et al-ʿAdawī (91/351) ; al-Mawwāq (21611/549–550)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-10-08b",
+    kitab: "sal", bab: "01", fasl: "10", ordre: 8,
+    titre: "Se réunir pour invoquer le jour de ʿArafa",
+    titre_ar: "وَاجْتِمَاعٌ لِدُعَاءٍ يَوْمَ عَرَفَةَ",
+    objectif: "Savoir si l'on peut se réunir pour invoquer Dieu le jour de ʿArafa, loin du pèlerinage.",
+    matn: "وَاجْتِمَاعٌ لِدُعَاءٍ يَوْمَ عَرَفَةَ",
+    regle_pratique: "Il est réprouvé de se réunir, à la mosquée ou ailleurs, pour invoquer Dieu le jour de ʿArafa si l'on veut imiter les pèlerins ou si l'on en fait une sunna de ce jour ; si l'on veut seulement profiter du mérite de ce moment, ce n'est pas réprouvé, c'est même recommandé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "adab",
+      effet_si_omis: "Le passage ne prévoit pas de conséquence : l'acte est seulement réprouvé."
+    },
+    explication: "« وَاجْتِمَاعٌ لِدُعَاءٍ » : se réunir pour n'importe quelle invocation ; al-Kharashī : « بِالتَّنْوِينِ لَا بِالْإِضَافَةِ », car ce jour n'a pas d'invocation imposée. Al-Dasūqī : « أَيْ بِأَيِّ دُعَاءٍ كَانَ وَمِثْلُهُ الذِّكْرُ ».\n\n« يَوْمَ عَرَفَةَ » : le jour de ʿArafa, يَوْمُ عَرَفَة (yawmou ʿarafa), loin du lieu du pèlerinage. Al-Dardīr : « بِمَسْجِدٍ كَغَيْرِهِ إنْ قُصِدَ التَّشْبِيهُ بِالْحَاجِّ أَوْ جُعِلَ مِنْ سُنَّةِ ذَلِكَ الْيَوْمِ وَإِلَّا فَلَا كَرَاهَةَ بَلْ يُنْدَبُ ». Al-Dasūqī : s'il veut profiter du mérite du moment, « فَلَا كَرَاهَةَ وَلَوْ كَانَ الِاجْتِمَاعُ فِي الْمَسْجِدِ ».\n\nLa raison de la réprobation ; Ibn Rushd, par al-Mawwāq : « لِأَنَّ الِاجْتِمَاعَ لِذَلِكَ الْيَوْمِ بِدْعَةٌ ».",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq ; al-Kharashī)", avis: "Interrogé sur la réunion à la mosquée, l'après-midi de ʿArafa, pour invoquer : « فَكَرِهَ ذَلِكَ » ; « وَمَقَامُ الرَّجُلِ فِي مَنْزِلِهِ أَحَبُّ إلَيَّ ».", statut: "non_precise" },
+      { auteur: "Ashhab (par Saḥnūn, dans al-Mawwāq et al-ʿAdawī)", avis: "Il restait à la grande mosquée d'Égypte, le jour de ʿArafa, jusqu'au coucher du soleil ; al-ʿAdawī : « وَاعْلَمْ أَنَّ أَشْهَبَ كَانَ يَقُولُ بِجَوَازِ ذَلِكَ ».", statut: "qawl" },
+      { auteur: "Aḥmad b. Ḥanbal (par al-Mawwāq)", avis: "« أَرْجُو أَنْ لَا يَكُونَ بِهِ بَأْسٌ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr : réprouvé « إنْ قُصِدَ التَّشْبِيهُ بِالْحَاجِّ أَوْ جُعِلَ مِنْ سُنَّةِ ذَلِكَ الْيَوْمِ », sinon « فَلَا كَرَاهَةَ بَلْ يُنْدَبُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī — la réprobation est à limiter à celui qui en fait une sunna de ce jour : « بِمَنْ يَفْعَلُهُ عَلَى أَنَّهُ مِنْ سُنَّةِ ذَلِكَ الْيَوْمِ ».",
+      "Al-Mawwāq, d'après al-Jazūlī — selon al-Ḥasan, le premier à réunir les gens dans les mosquées le jour de ʿArafa, à l'image des gens de ʿArafa, fut Ibn ʿAbbās."
+    ],
+    divergences: [
+      "Point à comparer — hors de la mosquée : al-Dardīr : « بِمَسْجِدٍ كَغَيْرِهِ » ; al-Kharashī tire d'un commentateur qu'hors de la mosquée ce n'est pas réprouvé ; al-ʿAdawī répond que la condition (en faire une sunna du jour) vaut aussi hors de la mosquée.",
+      "Point à comparer — Ashhab (par al-ʿAdawī et al-Mawwāq) et Aḥmad (par al-Mawwāq) l'admettent ; Mālik le réprouve."
+    ],
+    exemple: "Le jour de ʿArafa, des fidèles se réunissent à la mosquée de leur quartier après le ʿaṣr pour invoquer Dieu jusqu'au coucher du soleil, en disant que c'est la sunna de ce jour : c'est réprouvé. Une famille qui invoque chez elle pour profiter du mérite de cette journée fait bien.",
+    erreurs_frequentes: [
+      "Croire que se réunir le jour de ʿArafa pour invoquer est une sunna loin du pèlerinage.",
+      "Croire qu'il est réprouvé d'invoquer le jour de ʿArafa.",
+      "Croire que ce jour a une invocation imposée."
+    ],
+    termes: [
+      { ar: "يَوْمُ عَرَفَة", translit: "yawmou ʿarafa", def: "Le jour où les pèlerins se tiennent à ʿArafa." },
+      { ar: "بِدْعَة", translit: "bidʿa", def: "Innovation : pratique introduite dans la religion sans fondement dans la sunna." }
+    ],
+    quiz: [
+      { q: "Mise en situation : des fidèles se réunissent à la mosquée le jour de ʿArafa pour invoquer, en disant que c'est la sunna de ce jour. C'est…", choix: ["une sunna", "obligatoire", "réprouvé", "permis sans réserve"], bonne: 2, explication: "« أَوْ جُعِلَ مِنْ سُنَّةِ ذَلِكَ الْيَوْمِ »." },
+      { q: "Une famille se réunit pour invoquer, seulement pour profiter du mérite de ce jour. Selon al-Dardīr…", choix: ["c'est réprouvé", "c'est recommandé", "c'est interdit", "c'est obligatoire"], bonne: 1, explication: "« وَإِلَّا فَلَا كَرَاهَةَ بَلْ يُنْدَبُ »." },
+      { q: "Pourquoi al-Kharashī lit-il « لِدُعَاءٍ » avec tanwīn ?", choix: ["Parce que ce jour n'a pas d'invocation imposée", "Parce que c'est un pluriel", "Parce que l'invocation est interdite", "Parce que c'est un nom propre"], bonne: 0, explication: "« بِالتَّنْوِينِ لَا بِالْإِضَافَةِ »." },
+      { q: "Selon Ibn Rushd (par al-Mawwāq), pourquoi Mālik le réprouve-t-il ?", choix: ["Parce que l'invocation est mauvaise", "Parce que la mosquée est fermée", "Parce que c'est réservé aux savants", "Parce que se réunir pour ce jour est une innovation"], bonne: 3, explication: "« لِأَنَّ الِاجْتِمَاعَ لِذَلِكَ الْيَوْمِ بِدْعَةٌ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "309" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Matn : « لِدُعَاءٍ يَوْمَ عَرَفَةَ » (tanwīn) d'après al-Kharashī, al-Mawwāq et al-Dasūqī ; al-Dardīr : « لِدُعَاءِ يَوْمِ عَرَفَةَ » ; plan corrigé (n° 1169).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 309 (Shamela 21604, page 308) ; témoins : al-Kharashī et al-ʿAdawī (91/351–352) ; al-Mawwāq (21611/550)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-155 */
 ]);
