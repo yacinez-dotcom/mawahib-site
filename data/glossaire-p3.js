@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.79
+/* Données — Glossaire, partie 3 — v1.80
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -135,7 +135,9 @@
    v1.78 : 4 termes de l’unité 164 (sal-01-12-01 à -05) ; « سُنَّةٌ مُؤَكَّدَة », « فَرْضُ الْكِفَايَةِ », « صَلَاةُ الْجُمُعَةِ », « فَضْلُ الْجَمَاعَةِ »,
            « رَكْعَة », « فَذّ », « مُعِيد », « تَفْوِيض », « مَأْمُوم », déjà définis, restent dans les fiches seulement.
    v1.79 : 1 terme de l’unité 165 (sal-01-12-06 à -10) ; « رَاتِب », « مُعِيد », « مَغْرِب », « الْوِتْر », « عَقْدُ الرَّكْعَة », « سُجُودُ السَّهْوِ »,
-           « بَعْدِيّ », « مُؤْتَمّ », « مُتَنَفِّل », « مُفْتَرِض », « تَفْوِيض », « رُكُوع », « فَذّ », « فَضْلُ الْجَمَاعَةِ », déjà définis, restent dans les fiches seulement. */
+           « بَعْدِيّ », « مُؤْتَمّ », « مُتَنَفِّل », « مُفْتَرِض », « تَفْوِيض », « رُكُوع », « فَذّ », « فَضْلُ الْجَمَاعَةِ », déjà définis, restent dans les fiches seulement.
+   v1.80 : 2 termes de l’unité 166 (sal-01-12-11 à -15b) ; « إِقَامَة », « رَاتِب », « رَحْبَة », « قَطْع », « نَافِلَة », « سَلَام », « رَفْض »,
+           « مُنَافٍ », « عَقْدُ الرَّكْعَة », « فَضْلُ الْجَمَاعَةِ », « تَفْوِيض », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -673,6 +675,8 @@ App.data.ajouterTermes([
   { ar: "تَفَاضُل", translit: "tafâdoul", def: "Le fait que des choses diffèrent en mérite ; ici, que des groupes de prière n'aient pas le même mérite." },
   { ar: "إِدْرَاكُ الرَّكْعَةِ", translit: "idrâkou r-rakʿa", def: "Rattraper une rakʿa avec l'imam : se pencher pour l'inclinaison avant qu'il ne se relève, puis faire les deux prosternations avec lui." },
   { ar: "الْمَسَاجِدُ الثَّلَاثَةُ", translit: "al-masâjidou th-thalâtha", def: "Les trois mosquées de mérite : la mosquée sacrée de La Mecque, la mosquée du Prophète à Médine et la mosquée de Jérusalem." },
-  { ar: "دَاخِل", translit: "dâkhil", def: "Celui qui arrive et entre dans la prière derrière l'imam déjà commencée." }
+  { ar: "دَاخِل", translit: "dâkhil", def: "Celui qui arrive et entre dans la prière derrière l'imam déjà commencée." },
+  { ar: "انْصِرَافٌ عَنْ شَفْعٍ", translit: "insirâfoun ʿan chafʿ", def: "Finir une prière sur deux rakʿa : s'asseoir, faire le tashahhud et saluer après la deuxième." },
+  { ar: "طَعْنٌ فِي الْإِمَامِ", translit: "taʿnoun fî l-imâm", def: "Mettre l'imam en cause : laisser croire, en restant assis ou en priant à part pendant sa prière, qu'on le désapprouve." }
 /* FIN-GLOSSAIRE */
 ]);

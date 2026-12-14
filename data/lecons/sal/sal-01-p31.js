@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 31 — v31.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 31 — v31.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-12 (« فَصْلٌ الْجَمَاعَةُ بِفَرْضٍ غَيْرِ جُمُعَةٍ سُنَّةٌ » : la prière en groupe) — t. 2, p. 81 et suivantes.
@@ -9,6 +9,9 @@
    v31.1 : unité 165 — sal-01-12-06, -06b, -07, -07b, -08, -08b, -09, -10 (Mawāhib, t. 2, p. 87–88 ; al-Dardīr / al-Dasūqī,
            t. 1, p. 321–323) (2026-12-13) ; 06b, 07b, 08b d'après al-Dardīr (n° 1164) ; n° 1188 ; témoins : al-Kharashī et
            al-ʿAdawī (91/372–374), al-Mawwāq (21611/579–583).
+   v31.2 : unité 166 — sal-01-12-11, -12, -13, -14, -14b, -14c, -15, -15b (Mawāhib, t. 2, p. 88–92 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 323–325) (2026-12-14) ; 14b, 14c, 15b d'après al-Dardīr (n° 1164) ; témoins : al-Kharashī (91/374–376),
+           al-Mawwāq (21611/583–588). Partie figée ensuite (≈ 165 Ko) : la suite ira dans sal-01-p32.js.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 164 */
@@ -775,6 +778,426 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 323 (Shamela 21604, page 322) ; témoins : al-Kharashī (91/374) ; al-Mawwāq (21611/583)."
     ],
     verification: "verifie"
+  },
+  /* Unité 166 */
+  {
+    id: "sal-01-12-11",
+    kitab: "sal", bab: "01", fasl: "12", ordre: 11,
+    titre: "Ne pas commencer une prière après l'iqāma",
+    titre_ar: "وَلَا تُبْتَدَأُ صَلَاةٌ بَعْدَ الْإِقَامَةِ",
+    objectif: "Savoir ce qu'on ne fait plus à la mosquée dès que l'iqāma a commencé.",
+    matn: "وَلَا تُبْتَدَأُ صَلَاةٌ بَعْدَ الْإِقَامَةِ",
+    regle_pratique: "Dès que l'iqāma de l'imam attitré a commencé, on ne commence aucune autre prière, obligatoire ou surérogatoire, seul ou en groupe, dans la mosquée ou dans sa cour : c'est interdit. Celui qui le fait quand même a mal agi, mais sa prière est valide.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "La prière ainsi commencée est valide, avec faute : al-Dasūqī, d'après Bannānī, rapporte d'al-Ḥaṭṭāb : « وَإِذَا فَعَلَ أَجْزَأَتْهُ وَأَسَاءَ »."
+    },
+    explication: "« وَلَا تُبْتَدَأُ صَلَاةٌ » : al-Dardīr : « فَرْضًا أَوْ نَفْلًا مِنْ فَذٍّ أَوْ جَمَاعَةٍ » ; « أَيْ يَحْرُمُ ابْتِدَاؤُهَا بِالْمَسْجِدِ أَوْ رَحْبَتِهِ » ; « بَعْدَ » le début de « الْإِقَامَةِ » faite « لِلرَّاتِبِ ». Al-Dasūqī : c'est interdit « لِمَا فِي ذَلِكَ مِنْ الطَّعْنِ فِي الْإِمَامِ ».\n\nLa Mudawwana dit seulement « كُرِهَ التَّنَفُّلُ » ; Ibn Hārūn (par Ibn Nājī, dans al-Ḥaṭṭāb) : « وَالْمُرَادُ بِالْكَرَاهَةِ التَّحْرِيمُ ». Le Muwaṭṭaʾ (par al-Ḥaṭṭāb) rapporte la parole du Prophète à des gens qui priaient pendant l'iqāma : « أَصَلَاتَانِ مَعًا؟ ».",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "« مُنِعَ فِيهِ ابْتِدَاءُ غَيْرِهَا، وَالْجُلُوسُ فِيهِ ».", statut: "non_precise" },
+      { auteur: "Mālik (Mudawwana, par al-Ḥaṭṭāb) ; Ibn Hārūn et Ibn ʿAbd al-Salām (par Ibn Nājī)", avis: "« وَإِذَا أُقِيمَتْ الصَّلَاةُ كُرِهَ التَّنَفُّلُ حِينَئِذٍ » ; cette réprobation veut dire interdiction.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Burzulī, dans al-Ḥaṭṭāb)", avis: "Prier le ṣubḥ pendant que l'imam prie le ẓuhr : « لَا يَنْبَغِي أَنْ يُصَلِّيَ الصُّبْحَ ».", statut: "qawl" },
+      { auteur: "al-Zanātī (par al-Burzulī, dans al-Ḥaṭṭāb ; al-Kharashī)", avis: "Le witr pendant les tarāwīḥ de l'imam : deux avis des tardifs, « أَصَحُّهُمَا الْمَنْعُ ».", statut: "rajih" },
+      { auteur: "Abū l-Walīd Hishām b. ʿAwwād (par Ibn Rāshid, dans al-Ḥaṭṭāb)", avis: "Le shafʿ et le witr pendant que l'imam prie les ishfāʿ : « ذَلِكَ جَائِزٌ، وَلَا كَرَاهَةَ فِيهِ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : interdit (al-Dardīr : « أَيْ يَحْرُمُ ») ; la prière reste valide, avec faute (al-Dasūqī). Quand l'imam attitré prie une surérogatoire (les tarāwīḥ), seule la surérogatoire est interdite : on peut prier le ʿishāʾ ou une prière en retard ; pour le witr, al-Dasūqī, d'après al-ʿAdawī : « وَقِيلَ لَا وَهُوَ الظَّاهِرُ ».",
+    tarjih_hattab: "Il comprend le « لَا يَنْبَغِي » d'Ibn Rushd comme une interdiction (« لَعَلَّهُ يُرِيدُ الْمَنْعَ ») ; pour la validité, il cite al-Ubbī (« نَفَى الْكَمَالَ لَا الْإِجْزَاءَ »), at-Tawḍīḥ et al-Bājī, pour qui la prière vaut.",
+    tanbihat: [
+      "Ibn ʿAbd al-Barr (al-Istidhkār, par al-Ḥaṭṭāb) : le hadith n'empêche pas celui qui a manqué le ʿishāʾ de le prier pendant que les gens prient les ishfāʿ, « لِأَنَّ النَّهْيَ فِي ذَلِكَ إنَّمَا وَرَدَ عَنْ الِاشْتِغَالِ بِنَافِلَةٍ عَنْ فَرِيضَةٍ ».",
+      "Ibn Abī Zayd (par al-Burzulī, dans al-Ḥaṭṭāb) : deux groupes avec deux imams dans une mosquée, l'un dedans et l'autre sur le toit ou dans la cour : « صَلَاتُهُمْ تَامَّةٌ، وَلَا يُعِيدُونَ » ; al-Burzulī : s'il y a un imam attitré, c'est valide mais ne convient pas.",
+      "« إذَا أُقِيمَتْ » : quand le muʾadhdhin commence l'iqāma (« إذَا أَخَذَ الْمُؤَذِّنُ فِي الْإِقَامَةِ », par Ibn Nājī, dans al-Ḥaṭṭāb).",
+      "Al-Dasūqī : la cour compte, mais non les rues attenantes ; la règle vaut pour l'imam attitré et la mosquée, comme le dit Ibn Ḥabīb."
+    ],
+    divergences: [
+      "Divergence — la validité : al-Qabbāb, d'après ʿIyāḍ : « فَإِنْ فَعَلَ أَسَاءَ، وَتُجْزِئْهُ » ; al-Ḥaṭṭāb ne le trouve pas chez ʿIyāḍ, dont les Qawāʿid comptent ce cas parmi les causes de nullité ; al-Ubbī, at-Tawḍīḥ, al-Bājī et al-Dasūqī : valide.",
+      "Point à comparer — le witr pendant les tarāwīḥ : interdit selon le plus correct des deux avis (al-Zanātī ; al-ʿAdawī, par al-Dasūqī) ; permis selon Hishām b. ʿAwwād pour le shafʿ et le witr pendant les ishfāʿ.",
+      "Concordance — al-Kharashī : interdit, seul ou en groupe, dans la mosquée et les cours où se prie le vendredi ; il cite le hadith « إذَا أُقِيمَتْ الصَّلَاةُ فَلَا صَلَاةَ إلَّا الْمَكْتُوبَةُ »."
+    ],
+    exemple: "Anas entre à la mosquée pour le ẓuhr au moment où le muʾadhdhin commence l'iqāma. Il ne commence pas les rakʿa surérogatoires d'avant le ẓuhr : il rejoint directement les rangs.",
+    erreurs_frequentes: [
+      "Commencer une surérogatoire pendant l'iqāma pour « gagner du temps ».",
+      "Prier seul une autre obligatoire dans la mosquée pendant que l'imam dirige la prière.",
+      "Croire que la prière commencée ainsi est nulle."
+    ],
+    termes: [
+      { ar: "إِقَامَة", translit: "iqâma", def: "Second appel, dit juste avant de commencer la prière obligatoire." },
+      { ar: "رَاتِب", translit: "râtib", def: "Imam attitré d'une mosquée." },
+      { ar: "طَعْنٌ فِي الْإِمَامِ", translit: "taʿnoun fî l-imâm", def: "Mettre l'imam en cause : laisser croire, en restant assis ou en priant à part pendant sa prière, qu'on le désapprouve." }
+    ],
+    quiz: [
+      { q: "Peut-on commencer une prière surérogatoire à la mosquée une fois l'iqāma commencée ?", choix: ["Non, c'est interdit", "Oui, si elle est courte", "Oui, si c'est la sunna du fajr", "Oui, si l'on est seul"], bonne: 0, explication: "« أَيْ يَحْرُمُ ابْتِدَاؤُهَا »." },
+      { q: "Et une autre prière obligatoire ?", choix: ["Oui, si on la prie seul", "Oui, si elle est en retard", "Non plus, ni seul ni en groupe", "Oui, dans la cour de la mosquée"], bonne: 2, explication: "« فَرْضًا أَوْ نَفْلًا مِنْ فَذٍّ أَوْ جَمَاعَةٍ »." },
+      { q: "Celui qui commence quand même une prière après l'iqāma : sa prière est-elle valide, selon al-Dasūqī ?", choix: ["Non, elle est nulle", "Valide seulement s'il est imam", "Valide seulement le vendredi", "Valide, mais il a mal agi"], bonne: 3, explication: "« وَإِذَا فَعَلَ أَجْزَأَتْهُ وَأَسَاءَ »." },
+      { q: "Mise en situation : l'imam attitré commence les tarāwīḥ ; Karim n'a pas encore prié le ʿishāʾ. Peut-il le prier seul dans la mosquée ?", choix: ["Non, jamais", "Oui", "Seulement après les tarāwīḥ", "Seulement derrière l'imam"], bonne: 1, explication: "Al-Dasūqī : « فَلَكَ أَنْ تُصَلِّيَ الْعِشَاءَ الْحَاضِرَةَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "88–90" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 323–324 (Shamela 21604, pages 322–323) ; témoins : al-Kharashī (91/374) ; al-Mawwāq (21611/583–584)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-12-12",
+    kitab: "sal", bab: "01", fasl: "12", ordre: 12,
+    titre: "L'iqāma pendant qu'on prie : interrompre si l'on risque de manquer une rakʿa",
+    titre_ar: "وَإِنْ أُقِيمَتْ وَهُوَ فِي صَلَاةٍ قَطَعَ إنْ خَشِيَ فَوَاتَ رَكْعَةٍ",
+    objectif: "Savoir quand on interrompt sa prière pour rejoindre l'imam.",
+    matn: "وَإِنْ أُقِيمَتْ وَهُوَ فِي صَلَاةٍ قَطَعَ إنْ خَشِيَ فَوَاتَ رَكْعَةٍ",
+    regle_pratique: "Si l'iqāma de l'imam attitré commence alors qu'on est déjà dans une prière à la mosquée, et qu'en la continuant on risque de manquer une rakʿa avec l'imam, on l'interrompt et on rejoint l'imam. Si c'était une autre obligatoire, on refait ensuite les deux prières dans l'ordre ; une surérogatoire interrompue ainsi ne se rattrape pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Il refait les deux prières si celle qu'il a interrompue était une autre obligatoire, pour l'ordre ; une surérogatoire ne se rattrape pas, « لِأَنَّهُ لَمْ يَتَعَمَّدْ قَطْعَهَا » (Mudawwana, par al-Ḥaṭṭāb)."
+    },
+    explication: "« وَإِنْ أُقِيمَتْ » : la prière de l'imam attitré ; « وَهُوَ فِي صَلَاةٍ » : al-Dardīr : « نَافِلَةٍ أَوْ فَرِيضَةٍ بِالْمَسْجِدِ أَوْ رَحْبَتِهِ » ; « قَطَعَ » : « صَلَاتَهُ وَدَخَلَ مَعَ الْإِمَامِ عَقَدَ رَكْعَةً أَمْ لَا » ; « إنْ خَشِيَ » en la finissant « فَوَاتَ رَكْعَةٍ » avec l'imam.\n\nAl-Ḥaṭṭāb : « يَعْنِي يَقْطَعُ وَيَدْخُلُ مَعَ الْإِمَامِ وَيُعِيدُ الصَّلَاتَيْنِ لِلتَّرْتِيبِ », si la prière interrompue était une autre obligatoire.",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "« فَإِنْ عَلِمَ أَنَّهُ لَا يُدْرِكُ الْإِمَامَ فِي الرَّكْعَةِ الْأُولَى قَطَعَ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, par samāʿ (par al-Mawwāq)", avis: "Dans une autre obligatoire : s'il espère finir et rattraper la prière, il finit ; sinon il interrompt, prie avec l'imam, puis recommence les deux prières.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il interrompt s'il risque de manquer une rakʿa, qu'il ait achevé une rakʿa ou non (al-Dardīr). Al-Dasūqī, d'après Ṭafā : pour une autre prière, le risque se juge en la finissant ; pour la prière même de l'imam, en finissant sur deux rakʿa (fiche 14).",
+    tarjih_hattab: "Suivre un imam devient obligatoire dès qu'on l'a commencé, mais celui qui l'interrompt n'a pas à le refaire avec l'imam : « لَكِنَّهُ إذَا قَطَعَ لَا تَلْزَمُهُ الْإِعَادَةُ مَعَ الْإِمَامِ », comme le pensait at-Tawḍīḥ.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb énumère, d'après Ibn al-Ḥājib et at-Tawḍīḥ, sept actes qu'il faut achever une fois commencés : la prière, le jeûne, la retraite à la mosquée, le ḥajj, la ʿumra, le fait de suivre un imam et la circumambulation ; qui les interrompt exprès les refait.",
+      "Zarrūq (par al-Ḥaṭṭāb) : « أَنَّ كُلَّ عِبَادَةٍ تَوَقَّفَ أَوَّلُهَا عَلَى آخِرِهَا يَجِبُ إتْمَامُهَا », au contraire des ablutions, de la lecture du Coran et du dhikr.",
+      "Al-Dasūqī, d'après le shaykh Sālim : celui qui n'est pas concerné par la prière de l'imam (il l'a déjà faite en groupe, ou c'est le maghrib, qu'on ne refait pas) n'interrompt pas ; selon « شب », il interrompt quand même, car le droit de l'imam à ne pas être mis en cause passe avant."
+    ],
+    divergences: [
+      "Point à comparer — qui doit interrompre : le shaykh Sālim (par al-Dasūqī) limite la règle à celui qui doit prier avec l'imam ; « شب » l'étend à tous.",
+      "Concordance — al-Kharashī : il interrompt dans tous les cas où il risque de manquer une rakʿa, « عَقَدَ رَكْعَةً أَمْ لَا », sauf le maghrib dont il a achevé deux rakʿa, qu'il complète."
+    ],
+    exemple: "Mehdi prie les deux rakʿa surérogatoires d'avant le ẓuhr dans la mosquée quand l'iqāma commence. Il voit qu'en les terminant, il manquerait la première rakʿa avec l'imam : il les interrompt par la salutation et rejoint l'imam ; il n'aura pas à les rattraper.",
+    erreurs_frequentes: [
+      "Terminer sa surérogatoire en sachant qu'on manquera une rakʿa avec l'imam.",
+      "Rattraper ensuite la surérogatoire interrompue pour rejoindre l'imam.",
+      "Oublier, après avoir interrompu une autre obligatoire, de refaire les deux prières dans l'ordre."
+    ],
+    termes: [
+      { ar: "قَطْع", translit: "qatʿ", def: "Interruption de la prière commencée." },
+      { ar: "نَافِلَة", translit: "nâfila", def: "Œuvre surérogatoire ; chez Ibn Rushd et al-Māzirī, troisième rang du recommandé." }
+    ],
+    quiz: [
+      { q: "L'iqāma commence pendant qu'on prie une surérogatoire à la mosquée, et l'on risque de manquer une rakʿa avec l'imam. Que fait-on ?", choix: ["On termine sa prière", "On la prolonge", "On prie seul l'obligatoire", "On l'interrompt et on rejoint l'imam"], bonne: 3, explication: "« قَطَعَ إنْ خَشِيَ فَوَاتَ رَكْعَةٍ »." },
+      { q: "Faut-il rattraper ensuite la surérogatoire interrompue ?", choix: ["Non, car on ne l'a pas interrompue exprès", "Oui, toujours", "Oui, avant le ʿaṣr", "Oui, si elle était longue"], bonne: 0, explication: "« لِأَنَّهُ لَمْ يَتَعَمَّدْ قَطْعَهَا »." },
+      { q: "Celui qui interrompt une autre obligatoire (le ẓuhr, pour l'iqāma du ʿaṣr) : que fait-il ensuite ?", choix: ["Rien", "Il refait les deux prières, pour l'ordre", "Il refait seulement le ʿaṣr", "Il fait la prosternation d'oubli"], bonne: 1, explication: "« وَيُعِيدُ الصَّلَاتَيْنِ لِلتَّرْتِيبِ »." },
+      { q: "Mise en situation : Mehdi a déjà achevé une rakʿa de sa surérogatoire quand l'iqāma commence ; s'il continue, il manquera la première rakʿa de l'imam. Que fait-il ?", choix: ["Il continue, puisqu'il a achevé une rakʿa", "Il ajoute une rakʿa, puis rejoint l'imam", "Il interrompt, qu'il ait achevé une rakʿa ou non", "Il attend le tashahhud"], bonne: 2, explication: "Al-Dardīr : « عَقَدَ رَكْعَةً أَمْ لَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "90" },
+    alertes: [
+      "Hukm : le passage ne donne pas de degré ; « wajib » retenu pour la conduite à tenir.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 324 (Shamela 21604, page 323) ; témoins : al-Kharashī (91/374–375) ; al-Mawwāq (21611/584–585)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-12-13",
+    kitab: "sal", bab: "01", fasl: "12", ordre: 13,
+    titre: "Sinon, achever la surérogatoire ou l'autre prière obligatoire",
+    titre_ar: "وَإِلَّا أَتَمَّ النَّافِلَةَ أَوْ فَرِيضَةً غَيْرَهَا",
+    objectif: "Savoir quand on achève sa prière malgré l'iqāma.",
+    matn: "وَإِلَّا أَتَمَّ النَّافِلَةَ أَوْ فَرِيضَةً غَيْرَهَا",
+    regle_pratique: "S'il ne risque pas de manquer une rakʿa avec l'imam, il achève la surérogatoire qu'il priait, ou l'autre obligatoire (par exemple le ẓuhr quand on fait l'iqāma du ʿaṣr), qu'il en ait achevé une rakʿa ou non, puis il rejoint l'imam.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit pas de conséquence propre ; al-Dasūqī : il est recommandé d'achever la surérogatoire assis (« وَيَنْدُبُ أَنْ يُتِمَّهَا جَالِسًا كَمَا فِي الْمَوَّاقِ »)."
+    },
+    explication: "« وَإِلَّا » : s'il ne craint pas, al-Dardīr : « يَخْشَ فَوَاتَ رَكْعَةٍ مَعَهُ » ; « أَتَمَّ النَّافِلَةَ » : « عَقَدَ مِنْهَا رَكْعَةً أَمْ لَا » ; « أَوْ فَرِيضَةً غَيْرَهَا » : « أَيْ غَيْرَ الْمُقَامَةِ بِأَنْ كَانَ فِي ظُهْرٍ فَأُقِيمَتْ عَلَيْهِ الْعَصْرُ ».\n\nLa Mudawwana (par al-Ḥaṭṭāb) : celui qui a commencé une surérogatoire et sait alléger ses deux rakʿa avant l'inclinaison de l'imam « صَلَّاهَا، وَدَخَلَ مَعَهُ » ; sinon il interrompt par la salutation. Ibn Nājī : la Mudawwana ajoute qu'il ne récite que la Fātiḥa.",
+    aqwal: [
+      { auteur: "Mālik (par Ibn al-Qāsim, dans al-Mawwāq)", avis: "« يَمْضِي عَلَى نَافِلَتِهِ وَلَا يَقْطَعُهَا إلَّا أَنْ يَخَافَ فَوَاتَ الرَّكْعَةِ ».", statut: "non_precise" },
+      { auteur: "Mālik, selon at-Tawḍīḥ et al-Qābisī ; déclaré mashhūr dans al-Shāmil (par al-Ḥaṭṭāb)", avis: "C'est l'avis suivi par Khalīl : « وَصَرَّحَ فِي الشَّامِلِ بِتَشْهِيرِهِ ».", statut: "mashhur" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Par analogie avec celui qui est dans le ẓuhr quand on fait l'iqāma du ẓuhr, il interrompt la surérogatoire s'il n'a pas fait l'inclinaison : « وَالصَّوَابُ أَنْ لَا فَرْقَ بَيْنَهُمَا ».", statut: "qawl" },
+      { auteur: "ʿAbd al-Ḥaqq, préféré par Ibn Yūnus (par al-Mawwāq)", avis: "Il distingue : l'obligatoire interrompue se refait, la surérogatoire non.", statut: "qawl" },
+      { auteur: "al-Lakhmī et al-Māzarī (par al-Mawwāq)", avis: "Pas de différence entre l'iqāma de la prière même et celle d'une autre obligatoire.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : il achève, qu'il ait achevé une rakʿa ou non (al-Dardīr) ; al-Dasūqī : « وَهَذَا قَوْلُ مَالِكٍ الَّذِي دَرَجَ عَلَيْهِ الْمُصَنِّفُ », qui distingue la prière même de l'imam et une autre prière.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un passage cité par al-Ḥaṭṭāb, sans nom d'auteur, conclut que l'avis suivi par Khalīl est celui de Mālik, déclaré mashhūr dans al-Shāmil : « فَسَقَطَ قَوْلُ الْبِسَاطِيِّ ».",
+      "Ibn Nājī (par al-Ḥaṭṭāb) tire de la Mudawwana que celui qui a commencé une prière quand l'imam monte en chaire continue, en ne récitant que la Fātiḥa ; s'il est au tashahhud, il salue sans invocation ; Ibn Ḥabīb : il prolonge son invocation à son gré.",
+      "Ibn al-Qāsim, par samāʿ (par al-Mawwāq) : après avoir interrompu une autre obligatoire, il prie avec l'imam, puis recommence les deux prières ; Ibn Rushd s'interroge, car il prie alors avec l'imam comme une surérogatoire alors qu'une obligatoire lui reste."
+    ],
+    divergences: [
+      "Divergence — la surérogatoire sans inclinaison faite : la Mudawwana, Mālik (par al-Mawwāq), Khalīl et al-Dardīr : il l'achève ; Ibn Rushd (par al-Mawwāq) : par analogie, il l'interrompt ; ʿAbd al-Ḥaqq et Ibn Yūnus distinguent.",
+      "Point à comparer — l'autre obligatoire : Khalīl et al-Dardīr la distinguent de la prière même de l'imam ; al-Lakhmī et al-Māzarī (par al-Mawwāq) les traitent de la même façon."
+    ],
+    exemple: "Ilyès prie le ẓuhr en retard dans la mosquée quand l'iqāma du ʿaṣr commence. Il est sûr de finir avant que l'imam ne s'incline dans la première rakʿa : il achève son ẓuhr, puis rejoint l'imam pour le ʿaṣr.",
+    erreurs_frequentes: [
+      "Interrompre une surérogatoire alors qu'on peut la finir sans manquer de rakʿa.",
+      "Croire qu'on ne peut l'achever que si l'on a déjà fait une rakʿa.",
+      "Interrompre sans nécessité une autre obligatoire, puis devoir tout refaire."
+    ],
+    termes: [
+      { ar: "نَافِلَة", translit: "nâfila", def: "Œuvre surérogatoire ; chez Ibn Rushd et al-Māzirī, troisième rang du recommandé." }
+    ],
+    quiz: [
+      { q: "L'iqāma commence pendant une surérogatoire, mais on peut la finir sans manquer de rakʿa avec l'imam. Que fait-on ?", choix: ["On l'achève, puis on rejoint l'imam", "On l'interrompt", "On la prolonge", "On la refait plus tard"], bonne: 0, explication: "« وَإِلَّا أَتَمَّ النَّافِلَةَ »." },
+      { q: "Faut-il avoir achevé une rakʿa pour pouvoir la terminer ?", choix: ["Oui, toujours", "Oui, pour une obligatoire", "Oui, sauf le vendredi", "Non : qu'on en ait achevé une ou non"], bonne: 3, explication: "« عَقَدَ مِنْهَا رَكْعَةً أَمْ لَا »." },
+      { q: "Où l'avis de Mālik suivi ici par Khalīl est-il déclaré mashhūr ?", choix: ["Chez al-Bisāṭī", "Chez Ibn Rushd", "Dans al-Shāmil", "Chez al-Lakhmī"], bonne: 2, explication: "« وَصَرَّحَ فِي الشَّامِلِ بِتَشْهِيرِهِ »." },
+      { q: "Mise en situation : Ilyès prie le ẓuhr en retard quand l'iqāma du ʿaṣr commence ; il finira avant que l'imam ne s'incline. Que fait-il ?", choix: ["Il interrompt et rejoint l'imam", "Il achève son ẓuhr, puis rejoint l'imam", "Il prie le ʿaṣr seul", "Il sort de la mosquée"], bonne: 1, explication: "« أَوْ فَرِيضَةً غَيْرَهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "90–91" },
+    alertes: [
+      "Hukm : le passage ne donne pas de degré ; « wajib » retenu pour la conduite à tenir.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 324 (Shamela 21604, pages 323–324) ; témoins : al-Kharashī (91/375) ; al-Mawwāq (21611/585–586)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-12-14",
+    kitab: "sal", bab: "01", fasl: "12", ordre: 14,
+    titre: "L'iqāma de la prière même qu'on fait : la quitter après deux rakʿa, ou après une",
+    titre_ar: "وَإِلَّا انْصَرَفَ فِي الثَّالِثَةِ عَنْ شَفْعٍ كَالْأُولَى إنْ عَقَدَهَا",
+    objectif: "Savoir quoi faire quand on fait seul la prière dont l'iqāma commence.",
+    matn: "وَإِلَّا انْصَرَفَ فِي الثَّالِثَةِ عَنْ شَفْعٍ كَالْأُولَى إنْ عَقَدَهَا",
+    regle_pratique: "Si l'iqāma est celle de la prière même qu'il fait seul (par exemple le ʿaṣr) et qu'il ne risque pas de manquer une rakʿa : dans la troisième rakʿa non achevée, il revient s'asseoir, salue après deux rakʿa et rejoint l'imam ; il fait de même s'il a achevé la première. Pour le maghrib, il interrompt même après une rakʿa achevée.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il a achevé la troisième rakʿa, il ajoute la quatrième et garde la prière comme obligatoire, al-Dardīr : « كَمَّلَهَا فَرِيضَةً بِرَكْعَةٍ وَلَا يَجْعَلُهَا نَافِلَةً », puis il rejoint l'imam. S'il n'a pas achevé la première, il interrompt (al-Dasūqī)."
+    },
+    explication: "« وَإِلَّا » : al-Dardīr : « بِأَنْ كَانَتْ عَيْنُهَا كَأَنْ أُقِيمَتْ الْعَصْرُ وَهُوَ فِيهَا » ; « انْصَرَفَ فِي » la rakʿa « الثَّالِثَةِ » qu'il n'a pas achevée, « عَنْ شَفْعٍ » : « بِأَنْ يَرْجِعَ وَيَجْلِسَ وَيُسَلِّمَ ثُمَّ يَدْخُلَ مَعَ الْإِمَامِ » ; « كَالْأُولَى إنْ عَقَدَهَا » : il finit aussi sur deux rakʿa s'il a achevé la première.\n\nIci, la rakʿa est achevée quand on finit ses prosternations : « بِالْفَرَاغِ مِنْ سُجُودِهَا عَلَى الْمُعْتَمَدِ » (al-Dardīr).",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (Mudawwana, par al-Mawwāq)", avis: "Dans le ẓuhr, après une troisième rakʿa : il en prie une quatrième, « وَلَا يَجْعَلُهَا نَافِلَةً », salue et rejoint l'imam ; après une rakʿa, il en prie une seconde et salue.", statut: "non_precise" },
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb et al-Dasūqī) ; Ibn al-Ḥājib et at-Tawḍīḥ", avis: "Le maghrib : « قَطَعَ وَدَخَلَ مَعَ الْإِمَامِ عَقَدَ رَكْعَةً أَمْ لَا » ; après deux rakʿa, il le complète à trois et sort : « فَالْمَشْهُورُ: يُتِمُّ وَيَنْصَرِفُ » (Ibn al-Ḥājib).", statut: "mashhur" },
+      { auteur: "Ibn al-Qāsim et Ashhab (al-Majmūʿa, par at-Tawḍīḥ dans al-Ḥaṭṭāb) ; al-Mughīra (par Ibn Bashīr)", avis: "Le maghrib se traite comme les autres prières : « وَقِيلَ: كَغَيْرِهَا ».", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim (al-Majmūʿa, par at-Tawḍīḥ dans al-Ḥaṭṭāb)", avis: "Après deux rakʿa du maghrib, il salue, car compléter la prière le met en désaccord avec l'imam.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : finir sur deux rakʿa dans la troisième non achevée, ou après la première achevée ; la rakʿa est achevée par la fin de ses prosternations (al-Dardīr ; al-Dasūqī, d'après Bannānī : « وَهُوَ صَوَابٌ إذْ هُوَ ظَاهِرُ الْمُدَوَّنَةِ »). Le maghrib s'interrompt même après une rakʿa achevée (al-Dardīr ; al-Dasūqī, d'après la Mudawwana). Pour le ṣubḥ, al-Dardīr l'assimile au maghrib, al-Dasūqī non (voir les divergences).",
+    tarjih_hattab: "Il note que le texte de Khalīl paraît viser aussi le maghrib, alors que la règle ne vaut que « وَهَذَا فِي غَيْرِ الْمَغْرِبِ » ; et qu'en complétant la troisième, on complète l'obligatoire : « فَإِنَّمَا يَشْفَعُهَا بِنِيَّةِ كَمَالِهَا لَا أَنَّهُ يَجْعَلُهَا نَافِلَةً ».",
+    tanbihat: [
+      "Ibn ʿArafa (par al-Ḥaṭṭāb), pour le maghrib : dans la première rakʿa, il interrompt, Ibn Rushd « اتِّفَاقًا » (al-Lakhmī, d'après Ibn Ḥabīb : il l'achève comme surérogatoire) ; dans la deuxième et après elle, deux avis ; après avoir achevé la troisième, il l'achève « اتِّفَاقًا ».",
+      "Ibn Bashīr (par al-Ḥaṭṭāb), pour le maghrib : sans inclinaison, il interrompt ; après l'inclinaison de la première, mashhūr : interrompre ; après celle de la deuxième, mashhūr : ajouter la troisième et partir.",
+      "Ce que veut dire « achever » ici : at-Tawḍīḥ y voit une divergence connue (« وَالْعَقْدُ فِيهِ خِلَافٌ مَشْهُورٌ ») ; selon al-Bayān (par al-Ḥaṭṭāb), c'est finir la rakʿa avec ses deux prosternations."
+    ],
+    divergences: [
+      "Divergence — achever la rakʿa : par la fin des prosternations (al-Dardīr ; al-Dasūqī d'après Bannānī ; Abū l-Ḥasan ; al-Bayān, par al-Ḥaṭṭāb) ; en relevant la tête de l'inclinaison (Bahrām, al-Tatāʾī et le shaykh Sālim, par al-Dasūqī).",
+      "Divergence — le ṣubḥ : al-Dardīr et al-Kharashī (« وَمِثْلُ الْمَغْرِبِ الصُّبْحُ ») l'assimilent au maghrib ; al-Dasūqī, d'après Bannānī : Ibn ʿArafa ne l'excepte pas, et al-Misnāwī juge cette exception « مُخَالِفٌ لِظَاهِرِ كَلَامِ الْأَئِمَّةِ أَوْ صَرِيحِهِ ».",
+      "Point à comparer — le maghrib après deux rakʿa : mashhūr : le compléter à trois et sortir (Mudawwana ; Ibn al-Ḥājib ; at-Tawḍīḥ) ; Ibn al-Qāsim (al-Majmūʿa) : saluer après deux."
+    ],
+    exemple: "Fouad prie le ʿaṣr seul dans la mosquée ; il s'est levé pour la troisième rakʿa quand l'iqāma du ʿaṣr commence. Il revient s'asseoir, fait le tashahhud, salue après deux rakʿa, puis rejoint l'imam pour le ʿaṣr.",
+    erreurs_frequentes: [
+      "Continuer seul jusqu'à la fin pendant que l'imam commence la même prière.",
+      "Faire de la prière complétée après trois rakʿa une simple surérogatoire.",
+      "Finir le maghrib sur deux rakʿa comme les autres prières."
+    ],
+    termes: [
+      { ar: "انْصِرَافٌ عَنْ شَفْعٍ", translit: "insirâfoun ʿan chafʿ", def: "Finir une prière sur deux rakʿa : s'asseoir, faire le tashahhud et saluer après la deuxième." },
+      { ar: "عَقْدُ الرَّكْعَة", translit: "ʿaqdou r-rakʿa", def: "Fait de « lier » la rakʿa : relever la tête de l'inclinaison selon Ibn al-Qāsim, simple inclinaison selon Ashhab ; il empêche de rattraper la rakʿa d'avant." }
+    ],
+    quiz: [
+      { q: "L'iqāma du ʿaṣr commence alors qu'on prie le ʿaṣr seul et qu'on s'est levé pour la troisième rakʿa, sans l'achever. Que fait-on ?", choix: ["On continue jusqu'à la fin", "On interrompt sans saluer", "On revient s'asseoir, on salue après deux rakʿa et on rejoint l'imam", "On prie une cinquième rakʿa"], bonne: 2, explication: "« انْصَرَفَ فِي الثَّالِثَةِ عَنْ شَفْعٍ »." },
+      { q: "Et si l'on a déjà achevé la troisième rakʿa ?", choix: ["On salue tout de suite", "On ajoute la quatrième, on garde la prière comme obligatoire, puis on rejoint l'imam", "On la transforme en surérogatoire", "On rejoint l'imam sans terminer"], bonne: 1, explication: "« كَمَّلَهَا فَرِيضَةً بِرَكْعَةٍ وَلَا يَجْعَلُهَا نَافِلَةً »." },
+      { q: "Quand la rakʿa est-elle « achevée » ici, selon al-Dardīr ?", choix: ["À la fin de ses prosternations", "À la takbīr", "Au début de l'inclinaison", "À la fin de la Fātiḥa"], bonne: 0, explication: "« بِالْفَرَاغِ مِنْ سُجُودِهَا عَلَى الْمُعْتَمَدِ »." },
+      { q: "Mise en situation : Fouad prie le maghrib seul ; l'iqāma du maghrib commence alors qu'il a achevé la première rakʿa. Que fait-il ?", choix: ["Il ajoute une rakʿa et salue", "Il termine les trois rakʿa", "Il continue et rejoint l'imam à la fin", "Il interrompt et rejoint l'imam"], bonne: 3, explication: "Le maghrib : « قَطَعَ وَدَخَلَ مَعَ الْإِمَامِ عَقَدَ رَكْعَةً أَمْ لَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "91–92" },
+    alertes: [
+      "Hukm : le passage ne donne pas de degré ; « wajib » retenu pour la conduite à tenir.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 324 (Shamela 21604, page 323) ; témoins : al-Kharashī (91/375) ; al-Mawwāq (21611/586–587)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-12-14b",
+    kitab: "sal", bab: "01", fasl: "12", ordre: 14,
+    titre: "Comment on interrompt : par la salutation finale ou un acte qui annule",
+    titre_ar: "وَالْقَطْعُ بِسَلَامٍ أَوْ مُنَافٍ وَإِلَّا أَعَادَ",
+    objectif: "Savoir comment interrompre sa prière pour rejoindre l'imam.",
+    matn: "وَالْقَطْعُ بِسَلَامٍ أَوْ مُنَافٍ وَإِلَّا أَعَادَ",
+    regle_pratique: "Pour interrompre sa prière et rejoindre l'imam, on fait la salutation finale, ou un acte qui annule la prière (une parole, le rejet de la prière). Celui qui entre derrière l'imam sans avoir ainsi quitté sa première prière doit refaire la prière de l'imam, et aussi la première si c'était une obligatoire.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "« وَإِلَّا » : il refait les deux prières, « لِأَنَّهُ أَحْرَمَ بِصَلَاةٍ وَهُوَ فِي صَلَاةٍ », mais la première seulement si c'était une obligatoire (al-Dardīr)."
+    },
+    explication: "« وَالْقَطْعُ » : là où il est prescrit ; « بِسَلَامٍ أَوْ » : « مُطْلَقِ » ; « مُنَافٍ » : « مِنْ كَلَامٍ أَوْ رَفْضٍ » (al-Dardīr). Al-Kharashī ajoute le fait de manger, et compte le rejet « عَلَى الْمَشْهُورِ ». « وَإِلَّا أَعَادَ » : al-Dardīr : il entre derrière l'imam sans salutation ni acte qui annule, et « أَعَادَ كُلًّا مِنْ الصَّلَاتَيْنِ ».",
+    aqwal: [
+      { auteur: "Mālik (par Ibn al-Qāsim, dans al-Mawwāq)", avis: "« فَلْيَقْطَعْ بِسَلَامٍ فَإِنْ لَمْ يُسَلِّمْ أَعَادَ الصَّلَاةَ؛ لِأَنَّهُ عَلَى إحْرَامِهِ الْأَوَّلِ » ; l'intention d'interrompre en faisant la takbīr derrière l'imam ne suffit pas.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (par al-Mawwāq)", avis: "« وَالْقَطْعُ بِسَلَامٍ، أَوْ مُنَافٍ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : par la salutation ou un acte qui annule (al-Dardīr) ; à défaut, il refait les deux prières, la première seulement si elle était obligatoire.",
+    tarjih_hattab: null,
+    tanbihat: [
+    ],
+    divergences: [
+      "Point à comparer — le rejet (rafḍ) : al-Dardīr le compte parmi les actes qui annulent ; al-Kharashī aussi, « عَلَى الْمَشْهُورِ », contre « الشَّارِح » (« خِلَافًا لِلشَّارِحِ »)."
+    ],
+    exemple: "Mehdi décide d'interrompre sa surérogatoire pour rejoindre l'imam : il fait la salutation finale, puis la takbīr derrière l'imam. S'il avait fait la takbīr sans saluer, il devrait refaire la prière obligatoire faite avec l'imam.",
+    erreurs_frequentes: [
+      "Entrer derrière l'imam avec une simple intention, sans saluer.",
+      "Croire qu'il suffit de penser qu'on arrête sa prière.",
+      "Oublier de refaire la prière faite avec l'imam quand on n'avait pas quitté la première."
+    ],
+    termes: [
+      { ar: "سَلَام", translit: "salâm", def: "Salut final (« as-salâmou ʿalaykoum ») qui termine la prière." },
+      { ar: "مُنَافٍ", translit: "mounâfin", def: "Ce qui est contraire à la prière et l'annule (parole, manger, boire…)." },
+      { ar: "رَفْض", translit: "rafḍ", def: "Rejet d'un acte d'adoration : l'intention de l'annuler." }
+    ],
+    quiz: [
+      { q: "Comment interrompt-on sa prière pour rejoindre l'imam ?", choix: ["Par la simple intention", "Par la salutation, ou un acte qui annule la prière", "En faisant la takbīr derrière l'imam", "En se taisant"], bonne: 1, explication: "« وَالْقَطْعُ بِسَلَامٍ أَوْ مُنَافٍ »." },
+      { q: "Lequel de ces actes peut aussi servir à interrompre ?", choix: ["Lever les mains", "Dire « Âmîn »", "Se prosterner", "Parler"], bonne: 3, explication: "« مِنْ كَلَامٍ أَوْ رَفْضٍ »." },
+      { q: "Celui qui entre derrière l'imam sans avoir quitté sa première prière…", choix: ["refait la prière de l'imam, et la première si elle était obligatoire", "n'a rien à refaire", "refait seulement la première", "fait la prosternation d'oubli"], bonne: 0, explication: "« أَعَادَ كُلًّا مِنْ الصَّلَاتَيْنِ »." },
+      { q: "Mise en situation : Mehdi était dans une surérogatoire ; il fait la takbīr derrière l'imam sans avoir salué. Que doit-il faire ?", choix: ["Rien", "Rattraper sa surérogatoire", "Refaire la prière obligatoire faite avec l'imam", "Se prosterner pour l'oubli"], bonne: 2, explication: "Il est entré « وَهُوَ فِي صَلَاةٍ » ; la surérogatoire, elle, ne se refait pas." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "324" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 324 (Shamela 21604, page 323) ; témoins : al-Dasūqī ne commente pas ces mots ; al-Kharashī (91/375) ; al-Mawwāq (21611/585, 587)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-12-14c",
+    kitab: "sal", bab: "01", fasl: "12", ordre: 14,
+    titre: "L'iqāma à la mosquée, pour qui a déjà le mérite du groupe : il sort",
+    titre_ar: "وَإِنْ أُقِيمَتْ بِمَسْجِدٍ عَلَى مُحَصِّلِ الْفَضْلِ وَهُوَ بِهِ خَرَجَ وَلَمْ يُصَلِّهَا وَلَا غَيْرَهَا",
+    objectif: "Savoir ce que fait, pendant l'iqāma, celui qui a déjà prié cette prière en groupe.",
+    matn: "وَإِنْ أُقِيمَتْ بِمَسْجِدٍ عَلَى مُحَصِّلِ الْفَضْلِ وَهُوَ بِهِ خَرَجَ وَلَمْ يُصَلِّهَا وَلَا غَيْرَهَا",
+    regle_pratique: "Celui qui a déjà prié cette prière en groupe et se trouve à la mosquée quand on fait son iqāma doit sortir : il ne la prie pas avec eux, ni aucune autre prière obligatoire, pour ne pas mettre l'imam en cause.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Il sort en tenant son nez, comme celui qui saigne du nez (al-Dasūqī). Prier derrière l'imam une surérogatoire est permis : « وَأَمَّا لَوْ صَلَّى خَلْفَهُ نَفْلًا جَازَ » (al-Dasūqī)."
+    },
+    explication: "« وَإِنْ أُقِيمَتْ » la prière d'un imam attitré « بِمَسْجِدٍ » ; « عَلَى مُحَصِّلِ الْفَضْلِ » : « بِأَنْ سَبَقَ لَهُ إيقَاعُهَا بِجَمَاعَةٍ » ; « خَرَجَ » : « مِنْهُ أَوْ مِنْ رَحْبَتِهِ وُجُوبًا لِئَلَّا يَطْعَنَ فِي الْإِمَامِ » ; « وَلَمْ يُصَلِّهَا » : « لِامْتِنَاعِ إعَادَتِهَا جَمَاعَةً » ; « وَلَا » une obligatoire « غَيْرَهَا » (al-Dardīr).",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "« مَنْ صَلَّى فِي جَمَاعَةٍ مَعَ وَاحِدٍ فَأَكْثَرَ فَلَا يُعِيدُ فِي جَمَاعَةٍ كَانَ إمَامًا، أَوْ مَأْمُومًا وَلْيَخْرُجْ مِنْ الْمَسْجِدِ إذَا أُقِيمَتْ الصَّلَاةُ ».", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Il est défendu de commencer une autre prière, et de rester assis : « مُنِعَ فِي ابْتِدَاءِ غَيْرِهَا وَالْجُلُوسِ فِيهِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il sort obligatoirement (al-Dardīr : « وُجُوبًا »). Al-Dasūqī, d'après son shaykh : l'obligation tient à la mise en cause de l'imam ; là où l'usage est de rester dans la mosquée pendant l'iqāma, comme à al-Azhar, il n'est pas tenu de sortir.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : « مُحَصِّلُ الْفَضْلِ » est celui qui a prié avec une personne ou plus ; dans l'une des trois mosquées, il entre avec eux.",
+      "Ibn Rushd (par al-Ḥaṭṭāb et al-Mawwāq) : celui qui sort pour une prière qu'il ne refait pas pose la main sur son nez, d'après un samāʿ de Saḥnūn.",
+      "Al-Dasūqī : la surérogatoire derrière l'imam est permise, comme Khalīl le dira plus loin : « إلَّا نَفْلًا خَلْفَ فَرْضٍ »."
+    ],
+    divergences: [
+      "Concordance — al-Kharashī et al-Mawwāq (Mudawwana : « مَعَ وَاحِدٍ فَأَكْثَرَ ») : même règle et même raison."
+    ],
+    exemple: "Sami a prié le ʿishāʾ en groupe au travail, puis vient à la mosquée pour une leçon. Quand l'iqāma du ʿishāʾ commence, il sort discrètement, la main sur le nez ; il ne refait pas le ʿishāʾ et ne prie pas d'autre obligatoire pendant ce temps.",
+    erreurs_frequentes: [
+      "Rester assis dans la mosquée pendant que les autres prient.",
+      "Refaire en groupe une prière déjà faite en groupe.",
+      "Profiter de ce moment pour prier une prière en retard."
+    ],
+    termes: [
+      { ar: "فَضْلُ الْجَمَاعَةِ", translit: "fadlou l-jamâʿa", def: "Le mérite de la prière faite en groupe, pour lequel on peut refaire en groupe une prière déjà faite seul." },
+      { ar: "رَحْبَة", translit: "raḥba", def: "Cour attenante à la mosquée, qui en suit le statut (al-Dardīr ; al-Kharashī)." },
+      { ar: "طَعْنٌ فِي الْإِمَامِ", translit: "taʿnoun fî l-imâm", def: "Mettre l'imam en cause : laisser croire, en restant assis ou en priant à part pendant sa prière, qu'on le désapprouve." }
+    ],
+    quiz: [
+      { q: "Celui qui a déjà prié en groupe est à la mosquée quand l'iqāma de cette prière commence. Que fait-il ?", choix: ["Il prie avec eux", "Il reste assis", "Il prie une autre obligatoire", "Il sort de la mosquée"], bonne: 3, explication: "« خَرَجَ وَلَمْ يُصَلِّهَا وَلَا غَيْرَهَا »." },
+      { q: "Pourquoi doit-il sortir ?", choix: ["Pour ne pas mettre l'imam en cause", "Pour faire ses ablutions", "Parce que la mosquée est pleine", "Pour prier chez lui"], bonne: 0, explication: "« لِئَلَّا يَطْعَنَ فِي الْإِمَامِ »." },
+      { q: "Peut-il prier derrière l'imam une surérogatoire, selon al-Dasūqī ?", choix: ["Non, jamais", "Seulement le vendredi", "Oui", "Seulement s'il est imam"], bonne: 2, explication: "« وَأَمَّا لَوْ صَلَّى خَلْفَهُ نَفْلًا جَازَ »." },
+      { q: "Mise en situation : Sami, qui a prié le ʿishāʾ en groupe, assiste à une leçon dans une mosquée où l'usage est de rester assis pendant l'iqāma. Doit-il sortir, selon le shaykh d'al-Dasūqī ?", choix: ["Oui, toujours", "Non", "Seulement s'il est seul", "Seulement après la prière"], bonne: 1, explication: "« فَلَا يَجِبُ الْخُرُوجُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "324–325" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 324–325 (Shamela 21604, pages 323–324) ; témoins : al-Kharashī (91/375) ; al-Mawwāq (21611/587)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-12-15",
+    kitab: "sal", bab: "01", fasl: "12", ordre: 15,
+    titre: "Sinon, il doit la prier avec eux",
+    titre_ar: "وَإِلَّا لَزِمَتْهُ كَمَنْ لَمْ يُصَلِّهَا",
+    objectif: "Savoir ce que fait, pendant l'iqāma, celui qui a prié seul ou n'a pas encore prié.",
+    matn: "وَإِلَّا لَزِمَتْهُ كَمَنْ لَمْ يُصَلِّهَا",
+    regle_pratique: "S'il n'a pas eu le mérite du groupe (il a prié seul, ou avec un enfant) et qu'il s'agit d'une prière qu'on peut refaire, il doit la prier avec l'imam, en s'en remettant à Dieu, comme celui qui ne l'a pas encore priée. Si c'est le maghrib, ou le ʿishāʾ après le witr, il sort.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Il la prie « مَعَ الْإِمَامِ خَوْفَ الطَّعْنِ عَلَيْهِ بِخُرُوجِهِ أَوْ مُكْثه » (al-Dardīr) ; al-Kharashī : cette obligation vient de là, et ne contredit pas le fait que le groupe soit une sunna et la répétition une recommandation."
+    },
+    explication: "« وَإِلَّا » : al-Dardīr : « يَكُنْ حَصَلَ الْفَضْلُ بِأَنْ صَلَّاهَا وَحْدَهُ أَوْ بِصَبِيٍّ وَهِيَ مِمَّا تُعَادُ لِفَضْلِ الْجَمَاعَةِ » ; « لَزِمَتْهُ » avec l'imam, « وَيَنْوِي مُفَوِّضًا مَأْمُومًا » ; « كَمَنْ لَمْ يُصَلِّهَا » : lui aussi doit entrer avec l'imam.\n\nAl-Ḥaṭṭāb : « ظَاهِرُهُ سَوَاءٌ صَلَّى مَا قَبْلَهَا أَمْ لَمْ يُصَلِّ » : même s'il doit encore la prière précédente.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, l'un de ses deux avis ; déclaré mashhūr par al-Hawwārī (par al-Ḥaṭṭāb)", avis: "Celui qui doit encore la prière précédente entre aussi avec l'imam : « قَالَ الْهَوَّارِيُّ، وَهُوَ الْمَشْهُورُ » ; selon Ibn ʿArafa, avec l'intention d'une surérogatoire.", statut: "mashhur" },
+      { auteur: "Ibn ʿAbd al-Ḥakam (par al-Lakhmī, dans al-Ḥaṭṭāb et al-Dasūqī)", avis: "Il sort de la mosquée : « وَقِيلَ: يَخْرُجُ » ; conforme à la Mudawwana, « لَا يَتَنَفَّلُ مَنْ عَلَيْهِ فَرْضٌ » ; Ibn ʿArafa paraît le préférer, selon al-Dasūqī.", statut: "qawl" },
+      { auteur: "Deux autres avis (par al-Dasūqī)", avis: "Il entre avec l'intention de la prière de l'imam (avis jugé invraisemblable) ; ou avec l'intention de la prière qu'il doit, en suivant l'imam en apparence seulement : « وَهَذَا أَقْوَى الْأَقْوَالِ » selon le shaykh d'al-Dasūqī.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "« وَلَزِمَتْ مَنْ لَمْ يُصَلِّهَا، أَوْ صَلَّاهَا فَذًّا وَهِيَ مِمَّا تُعَادُ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il prie avec l'imam en s'en remettant à Dieu (al-Dardīr) ; al-Dasūqī, d'après Mayyāra : à condition de remplir les conditions de la prière et de ne pas être imam d'une autre mosquée. Pour celui qui doit encore la prière précédente, al-Dasūqī rapporte quatre avis (voir les divergences).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : il doit entrer si la prière lui est due personnellement ; ce n'est pas le cas du voyageur qui assiste au vendredi.",
+      "Al-Kharashī : Khalīl aurait pu se contenter de « وَإِلَّا لَزِمَتْهُ », mais il nomme chaque cas pour plus de clarté.",
+      "Le maghrib, ou le ʿishāʾ après le witr : il sort (al-Dardīr ; al-Kharashī), car ces prières ne se refont pas (fiche 06b)."
+    ],
+    divergences: [
+      "Divergence — celui qui doit encore la prière précédente : entrer avec l'imam, avec l'intention d'une surérogatoire (Ibn al-Qāsim, mashhūr selon al-Hawwārī) ; sortir (Ibn ʿAbd al-Ḥakam, préféré selon al-Dasūqī par Ibn ʿArafa) ; entrer avec l'intention de la prière due, en suivant l'imam en apparence (le plus fort selon le shaykh d'al-Dasūqī).",
+      "Concordance — al-Kharashī : même règle, à cause de la mise en cause de l'imam."
+    ],
+    exemple: "Yanis a prié le ẓuhr seul chez lui, puis vient à la mosquée ; l'iqāma du ẓuhr commence. Il prie avec le groupe, avec l'intention du ẓuhr, en s'en remettant à Dieu. Si c'était le maghrib, il sortirait.",
+    erreurs_frequentes: [
+      "Sortir de la mosquée alors qu'on a prié seul une prière qu'on peut refaire.",
+      "Rester assis pendant que le groupe prie.",
+      "Refaire le maghrib avec eux."
+    ],
+    termes: [
+      { ar: "تَفْوِيض", translit: "tafwîd", def: "Ici : prier en s'en remettant à Dieu pour savoir si la prière compte comme obligatoire ou non." },
+      { ar: "فَضْلُ الْجَمَاعَةِ", translit: "fadlou l-jamâʿa", def: "Le mérite de la prière faite en groupe, pour lequel on peut refaire en groupe une prière déjà faite seul." }
+    ],
+    quiz: [
+      { q: "Celui qui a prié seul est à la mosquée quand on fait l'iqāma de cette prière. Que fait-il ?", choix: ["Il la prie avec l'imam", "Il sort", "Il reste assis", "Il prie une surérogatoire"], bonne: 0, explication: "« وَإِلَّا لَزِمَتْهُ »." },
+      { q: "Pourquoi doit-il la prier avec eux ?", choix: ["Parce que sa première prière est nulle", "Parce que le groupe est obligatoire", "Pour ne pas mettre l'imam en cause en sortant ou en restant assis", "Parce que c'est le vendredi"], bonne: 2, explication: "« خَوْفَ الطَّعْنِ عَلَيْهِ بِخُرُوجِهِ أَوْ مُكْثه »." },
+      { q: "Et si c'est le maghrib ?", choix: ["Il le prie avec eux", "Il sort", "Il prie quatre rakʿa", "Il attend assis la fin de la prière"], bonne: 1, explication: "Al-Dardīr : « فَإِنْ كَانَتْ مَغْرِبًا أَوْ عِشَاءً بَعْدَ وِتْرٍ خَرَجَ »." },
+      { q: "Mise en situation : à la mosquée, Yanis n'a pas encore prié le ẓuhr quand on fait l'iqāma du ʿaṣr. Quel avis al-Hawwārī déclare-t-il mashhūr ?", choix: ["Il sort de la mosquée", "Il prie le ẓuhr seul pendant l'iqāma", "Il prie le ʿaṣr avec l'intention du ʿaṣr", "Il entre avec l'imam (avec l'intention d'une surérogatoire, selon Ibn ʿArafa)"], bonne: 3, explication: "« قَالَ الْهَوَّارِيُّ، وَهُوَ الْمَشْهُورُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "92" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 325 (Shamela 21604, page 324) ; témoins : al-Kharashī (91/375–376) ; al-Mawwāq (21611/583, 587–588)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-12-15b",
+    kitab: "sal", bab: "01", fasl: "12", ordre: 15,
+    titre: "L'iqāma pendant qu'il prie chez lui : il achève sa prière",
+    titre_ar: "وَبِبَيْتِهِ يُتِمُّهَا",
+    objectif: "Savoir si l'on interrompt une prière commencée hors de la mosquée quand on entend l'iqāma.",
+    matn: "وَبِبَيْتِهِ يُتِمُّهَا",
+    regle_pratique: "Celui qui a commencé une prière chez lui, ou ailleurs hors de la mosquée et de sa cour, et entend l'iqāma de la mosquée, achève sa prière, même s'il risque de manquer une rakʿa avec l'imam.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Il ne l'interrompt pas ; Ibn Yūnus (par al-Mawwāq) : « إذْ لَيْسَ بِصَلَاتَيْنِ مَعًا »."
+    },
+    explication: "« وَبِبَيْتِهِ » : al-Dardīr : « يَعْنِي خَارِجَ الْمَسْجِدِ وَرَحْبَتِهِ » ; « يُتِمُّهَا » : « وُجُوبًا كَانَتْ الْمُقَامَةَ أَوْ غَيْرَهَا عَقَدَ مِنْهَا رَكْعَةً أَمْ لَا خَشِيَ فَوَاتَ رَكْعَةٍ مِنْ الْمُقَامَةِ » ou non.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq) ; Ibn Yūnus", avis: "« مَنْ أَحْرَمَ فِي بَيْتِهِ، ثُمَّ سَمِعَ الْإِقَامَةَ وَهُوَ يَعْلَمُ أَنَّهُ يُدْرِكُهَا فَلَا يَقْطَعُ وَلْيَتَمَادَ » ; Ibn Yūnus cite le verset « وَلا تُبْطِلُوا أَعْمَالَكُمْ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il achève obligatoirement (al-Dardīr). Al-Dasūqī : mieux vaut ne pas dire « que ce soit la prière de l'imam ou une autre », car il s'agit de la prière même qu'il a commencée dehors.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : la « maison » désigne ce qui est hors de la mosquée et des cours où le vendredi est valide."
+    ],
+    divergences: [
+      "Point à comparer — la Mudawwana (par al-Mawwāq) parle de celui qui sait qu'il rattrapera la prière ; al-Dardīr et al-Kharashī : il achève même s'il risque de manquer une rakʿa (« سَوَاءٌ خَشِيَ فَوَاتَ رَكْعَةٍ أَمْ لَا »)."
+    ],
+    exemple: "Bilal a commencé le ʿishāʾ chez lui quand il entend l'iqāma de la mosquée voisine. Il achève sa prière chez lui, même s'il manquera le début de la prière en groupe.",
+    erreurs_frequentes: [
+      "Interrompre sa prière à la maison pour courir à la mosquée.",
+      "Croire que la règle de la fiche 12 vaut aussi hors de la mosquée.",
+      "Croire que la cour de la mosquée compte comme « la maison »."
+    ],
+    termes: [
+      { ar: "رَحْبَة", translit: "raḥba", def: "Cour attenante à la mosquée, qui en suit le statut (al-Dardīr ; al-Kharashī)." }
+    ],
+    quiz: [
+      { q: "On a commencé une prière chez soi et l'on entend l'iqāma de la mosquée. Que fait-on ?", choix: ["On interrompt et on court à la mosquée", "On interrompt si l'on risque de manquer une rakʿa", "On achève sa prière", "On la transforme en surérogatoire"], bonne: 2, explication: "« وَبِبَيْتِهِ يُتِمُّهَا »." },
+      { q: "Qu'entend al-Dardīr par « sa maison » ?", choix: ["Tout lieu hors de la mosquée et de sa cour", "Seulement son propre domicile", "La cour de la mosquée", "Seulement le lieu de travail"], bonne: 0, explication: "« يَعْنِي خَارِجَ الْمَسْجِدِ وَرَحْبَتِهِ »." },
+      { q: "Pourquoi n'interrompt-on pas, selon Ibn Yūnus ?", choix: ["Parce que la prière en groupe est seulement recommandée", "Parce que la maison est loin", "Parce qu'on ne peut pas sortir en priant", "Parce que ce ne sont pas « deux prières en même temps »"], bonne: 3, explication: "« إذْ لَيْسَ بِصَلَاتَيْنِ مَعًا »." },
+      { q: "Mise en situation : Bilal prie le ʿishāʾ dans la cour de la mosquée quand l'iqāma du ʿishāʾ commence, et il risque de manquer une rakʿa. Que fait-il ?", choix: ["Il achève, comme à la maison", "Il interrompt et rejoint l'imam", "Il ajoute une rakʿa et sort", "Il continue en priant plus vite"], bonne: 1, explication: "La cour n'est pas « la maison » : la règle de la fiche 12 s'applique." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "325" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 325 (Shamela 21604, page 324) ; témoins : al-Kharashī (91/376) ; al-Mawwāq (21611/588)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-165 */
+  /* FIN-UNITE-166 */
 ]);
