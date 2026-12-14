@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.82
+/* Données — Glossaire, partie 3 — v1.83
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -141,7 +141,9 @@
    v1.81 : 3 termes de l’unité 167 (sal-01-12-16 à -22) ; « إِمَامَة », « مُؤْتَمّ », « خُنْثَى مُشْكِل », « عَدَالَة », « مَسْبُوق », « مَأْمُوم »,
            « جُنُب », « اسْتِخْلَاف », « رُكْن », « رُكْنٌ قَوْلِيّ », « رُكْنٌ فِعْلِيّ », déjà définis, restent dans les fiches seulement.
    v1.82 : 6 termes de l’unité 168 (sal-01-12-23 à -27) ; « إِيمَاء », « أُمِّيّ », « صَبِيّ », « مُتَنَفِّل », « نَافِلَة »,
-           déjà définis, restent dans les fiches seulement. */
+           déjà définis, restent dans les fiches seulement.
+   v1.83 : 5 termes de l’unité 169 (sal-01-13-01 à -04b) ; « بِدْعَة », « الْوَقْتُ الِاخْتِيَارِيُّ », « أَقْطَع », « سَلَس », « مُسْتَنْكِح »,
+           « إِمَامَة », « خَصِيّ », « رَاتِب », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -690,6 +692,11 @@ App.data.ajouterTermes([
   { ar: "رَسْمُ الْمُصْحَفِ", translit: "rasmou l-mouṣḥaf", def: "Tracé du muṣḥaf : l'écriture du Coran dans le muṣḥaf de ʿUthmān." },
   { ar: "مُبَعَّض", translit: "moubaʿʿaḍ", def: "Esclave en partie affranchi." },
   { ar: "لَاحِن", translit: "lâḥin", def: "Celui qui fait des fautes dans la lecture du Coran (voyelles ou lettres)." },
-  { ar: "أَلْكَن", translit: "alkan", def: "Celui dont la lecture reste indistincte, par un défaut naturel de la parole (d'après Ibn Rushd)." }
+  { ar: "أَلْكَن", translit: "alkan", def: "Celui dont la lecture reste indistincte, par un défaut naturel de la parole (d'après Ibn Rushd)." },
+  { ar: "حَرُورِيّ", translit: "ḥaroûriyy", def: "Membre de la Ḥarūriyya : gens sortis contre ʿAlī à Ḥarūrāʾ, près de Kūfa, qui tenaient pour mécréant l'auteur d'un péché (al-Dardīr)." },
+  { ar: "أَشَلّ", translit: "achall", def: "Celui qui a un membre paralysé ; la paralysie est le dessèchement de la main (al-Dasūqī)." },
+  { ar: "أَعْرَابِيّ", translit: "aʿrâbiyy", def: "Bédouin : habitant du désert, qu'il parle arabe ou non (ʿIyāḍ, par al-Dasūqī)." },
+  { ar: "قُرُوح", translit: "qouroûḥ", def: "Plaies ; ici, celles qui coulent (al-Dardīr)." },
+  { ar: "مَأْبُون", translit: "ma'boûn", def: "Selon al-Dardīr : celui qui parle avec des manières de femme, ou qui est soupçonné d'un vice honteux sans l'avoir commis, ou qui s'en est repenti mais dont on parle encore." }
 /* FIN-GLOSSAIRE */
 ]);

@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 32 — v32.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 32 — v32.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-12 (la prière en groupe) — les conditions de l'imam.
@@ -9,6 +9,9 @@
            al-Dardīr / al-Dasūqī, t. 1, p. 327–329) (2026-12-14) ; fin du faṣl sal-01-12 ; 25b d'après al-Dardīr (n° 1164) ;
            sal-01-12-21 corrigée (le vieillard courbé : muʿtamad d'al-Dasūqī, n° 1190) ;
            témoins : al-Kharashī et al-ʿAdawī (91/378–380), al-Mawwāq (21611/594–597).
+   v32.2 : unité 169 — début du faṣl sal-01-13 : sal-01-13-01, -02, -02b, -03, -04, -04b (Mawāhib, t. 2, p. 103–105 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 329–330) (2026-12-14) ; 01, 02b et 04b d'après al-Dardīr (n° 1164) ;
+           témoins : al-Kharashī et al-ʿAdawī (91/380–382), al-Mawwāq (21611/597–600).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 167 */
@@ -814,6 +817,324 @@ App.data.ajouterFiches([
         bonne: 3,
         explication: "Voir la fiche 27." }
     ]
+  },
+  /* Unité 169 */
+  {
+    id: "sal-01-13-01",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 1,
+    titre: "Refaire dans le temps la prière faite derrière un innovateur, comme un ḥarūrī",
+    titre_ar: "وَأَعَادَ بِوَقْتٍ فِي كَحَرُورِيٍّ",
+    objectif: "Savoir ce que devient la prière faite derrière un imam innovateur.",
+    matn: "وَأَعَادَ بِوَقْتٍ فِي كَحَرُورِيٍّ",
+    regle_pratique: "Il est interdit, selon l'avis retenu, de prier derrière un innovateur dont la mécréance est discutée, comme un ḥarūrī ; celui qui l'a fait refait sa prière tant que dure son temps choisi. Derrière celui dont la mécréance est certaine, on la refait toujours ; derrière celui dont l'innovation est légère, on ne la refait pas.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Celui qui a prié derrière lui refait sa prière dans le temps choisi (« بِوَقْتٍ » : al-Dardīr : « اخْتِيَارِيٍّ »)."
+    },
+    explication: "« وَأَعَادَ بِوَقْتٍ » : al-Dardīr : « اخْتِيَارِيٍّ », « فِي » la prière faite derrière « بِإِمَامٍ بِدْعِيٍّ مُخْتَلَفٍ فِي تَكْفِيرِهِ وَالْأَصَحُّ عَدَمُ الْكُفْرِ », « كَحَرُورِيٍّ » et le qadarī. Les Ḥarūriyya sont des gens sortis contre ʿAlī à Ḥarūrāʾ, près de Kūfa, qui lui reprochaient l'arbitrage et « وَكَفَّرُوا بِالذَّنْبِ ».\n\nAl-Dasūqī : Khalīl donne ici le jugement après coup ; quant à prier derrière lui, « فَقِيلَ مَمْنُوعٌ وَقِيلَ مَكْرُوهٌ وَالْأَوَّلُ هُوَ الْمُعْتَمَدُ ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "« إذَا أَيْقَنْت أَنَّ الْإِمَامَ قَدَرِيٌّ أَوْ حَرُورِيٌّ، أَوْ غَيْرُهُ مِنْ أَهْلِ الْأَهْوَاءِ فَلَا تُصَلِّ خَلْفَهُمْ وَلَا الْجُمُعَةَ » ; si on le craint, on prie le vendredi avec lui et on le refait en ẓuhr.", statut: "non_precise" },
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "Il s'est abstenu de se prononcer : « وَوَقَفَ مَالِكٌ فِي إعَادَةِ مَنْ صَلَّى خَلْفَ مُبْتَدِعٍ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (Mudawwana, par al-Mawwāq)", avis: "« يُعِيدُ فِي الْوَقْتِ ».", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Celui qui a prié par crainte avait l'intention de refaire, donc sa première prière ne suffit pas ; celui qui a voulu le suivre comme pour son obligation : « فَالصَّوَابُ أَنْ تُجْزِئَهُ ».", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : refaire dans le temps choisi (al-Dardīr ; al-Kharashī : « فِي الْوَقْتِ الِاخْتِيَارِيِّ ») ; prier derrière lui est interdit selon l'avis retenu (al-Dasūqī : « وَالْأَوَّلُ هُوَ الْمُعْتَمَدُ »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : sont exclus celui dont la mécréance est certaine, comme celui qui prétend que Dieu ne connaît pas les choses dans le détail (on refait toujours), et celui dont l'innovation est légère, comme celui qui préfère ʿAlī à Abū Bakr, ʿUmar et ʿUthmān (« فَهَذَا لَا إعَادَةَ عَلَى مَنْ اقْتَدَى بِهِ »).",
+      "Al-Kharashī : celui qui nie l'attribut de la science en disant que Dieu sait par Son essence fait partie de ceux dont la mécréance est discutée ; al-ʿAdawī : « وَالرَّاجِحُ عَدَمُ تَكْفِيرِهِ »."
+    ],
+    divergences: [
+      "Point à comparer — prier derrière lui : interdit selon l'avis retenu, réprouvé selon un autre avis (al-Dasūqī) ; Mālik (Mudawwana) : « فَلَا تُصَلِّ خَلْفَهُمْ ».",
+      "Point à comparer — la répétition : Mālik s'est abstenu ; Ibn al-Qāsim : dans le temps (c'est ce que retient Khalīl) ; Ibn Yūnus : la prière suffit à qui l'a faite comme son obligation (par al-Mawwāq)."
+    ],
+    exemple: "En voyage, Malik prie derrière un imam qu'il découvre ensuite partisan d'une doctrine qui fait du pécheur un mécréant. Il refait sa prière tant que dure son temps choisi ; il évite ensuite de prier derrière lui.",
+    erreurs_frequentes: [
+      "Croire que la prière derrière tout innovateur est à refaire toujours.",
+      "Croire qu'il n'y a jamais rien à refaire derrière un innovateur.",
+      "Choisir de prier derrière un tel imam alors que l'avis retenu l'interdit."
+    ],
+    termes: [
+      { ar: "حَرُورِيّ", translit: "ḥaroûriyy", def: "Membre de la Ḥarūriyya : gens sortis contre ʿAlī à Ḥarūrāʾ, près de Kūfa, qui tenaient pour mécréant l'auteur d'un péché (al-Dardīr)." },
+      { ar: "بِدْعَة", translit: "bidʿa", def: "Innovation : pratique introduite dans la religion sans fondement dans la sunna." },
+      { ar: "الْوَقْتُ الِاخْتِيَارِيُّ", translit: "al-waqtou l-ikhtiyâriyy", def: "Le temps choisi d'une prière (synonyme du temps « mukhtār »), avant le temps de nécessité." }
+    ],
+    quiz: [
+      { q: "On a prié derrière un innovateur dont la mécréance est discutée, comme un ḥarūrī. Que fait-on ?", choix: ["Rien", "On refait sa prière tant que dure son temps choisi", "On la refait toujours", "On fait une prosternation d'oubli"], bonne: 1, explication: "« وَأَعَادَ بِوَقْتٍ » : al-Dardīr : « اخْتِيَارِيٍّ »." },
+      { q: "Et derrière celui dont la mécréance est certaine ?", choix: ["On ne refait pas", "On refait dans le temps", "On refait si c'était le vendredi", "On refait toujours"], bonne: 3, explication: "Al-Dasūqī : « وَيُعِيدُ الْمُقْتَدِي بِهِ أَبَدًا »." },
+      { q: "Que dit al-Dasūqī du fait de prier derrière lui, selon l'avis retenu ?", choix: ["C'est interdit", "C'est permis", "C'est recommandé", "C'est obligatoire en voyage"], bonne: 0, explication: "« فَقِيلَ مَمْنُوعٌ وَقِيلَ مَكْرُوهٌ وَالْأَوَّلُ هُوَ الْمُعْتَمَدُ »." },
+      { q: "Mise en situation : Malik a prié le ʿaṣr derrière un imam qui tient l'auteur d'un péché pour mécréant ; il l'apprend avant le coucher du soleil. Que fait-il, selon Ibn al-Qāsim ?", choix: ["Rien", "Une prosternation d'oubli", "Il refait son ʿaṣr dans le temps", "Il refait tous ses ʿaṣr de la semaine"], bonne: 2, explication: "Ibn al-Qāsim : « يُعِيدُ فِي الْوَقْتِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "329" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 329 (Shamela 21604, page 328) ; témoins : al-Kharashī et al-ʿAdawī (91/380–381) ; al-Mawwāq (21611/597–598)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-02",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 2,
+    titre: "L'amputé et le paralysé d'un membre comme imams",
+    titre_ar: "وَكُرِهَ أَقْطَعُ وَأَشَلُّ",
+    objectif: "Savoir si l'amputé ou le paralysé d'un membre peut diriger la prière.",
+    matn: "وَكُرِهَ أَقْطَعُ وَأَشَلُّ",
+    regle_pratique: "Selon l'avis retenu, l'amputé et le paralysé d'une main ou d'un pied peuvent diriger la prière, même des gens valides. Khalīl, à la suite d'Ibn Wahb, la déclare réprouvée, s'ils ne posent pas ce membre au sol.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Pas de répétition : selon le mashhūr, cela n'empêche pas la validité (Ibn Bashīr et l'auteur d'al-ʿUmda, par al-Ḥaṭṭāb)."
+    },
+    explication: "Avec ce passage, Khalīl commence ceux dont l'imāmat est réprouvée. Al-Ḥaṭṭāb : il y en a deux sortes, ceux dont l'imāmat est réprouvée dans tous les cas, et ceux dont elle l'est seulement s'ils sont imams attitrés ; l'amputé et le paralysé sont de la première.\n\nAl-Dardīr : « يَدٍ أَوْ رِجْلٍ أَيْ إمَامَتُهُمَا وَلَوْ لِمِثْلِهِمَا حَيْثُ لَا يَضَعَانِ الْعُضْوَ عَلَى الْأَرْضِ », puis : « وَالْمُعْتَمَدُ عَدَمُ الْكَرَاهَةِ مُطْلَقًا ».",
+    aqwal: [
+      { auteur: "Ibn Wahb (par Ibn Rushd, dans al-Mawwāq ; al-Dasūqī)", avis: "« وَكَرِهَ ابْنُ وَهْبٍ إمَامَةَ الْأَقْطَعِ وَالْأَشَلِّ » ; c'est l'avis que suit Khalīl ; selon al-Ḥaṭṭāb, sa riwāya semble même empêcher la validité.", statut: "qawl" },
+      { auteur: "Mālik, par riwāya d'Ibn Nāfiʿ (al-Māzarī et al-Bājī, par al-Mawwāq et al-Dasūqī)", avis: "La majorité des compagnons de l'école : « لَا بَأْسَ بِإِمَامَةِ الْأَقْطَعِ وَالْأَشَلِّ », pour leurs pareils et pour les autres, même le vendredi et aux fêtes.", statut: "rajih" },
+      { auteur: "Ibn al-Jallāb ; le commentateur (Bahrām), par al-Ḥaṭṭāb", avis: "Pas de réprobation ; le commentateur : « وَهُوَ الْمَذْهَبُ عِنْدَ ابْنِ شَاسٍ وَابْنِ الْحَاجِبِ وَغَيْرِهِمَا ».", statut: "non_precise" },
+      { auteur: "Mukhtaṣar al-Waqār (par al-Ḥaṭṭāb)", avis: "« وَلَا يَؤُمُّ الْأَشَلُّ وَلَا الْأَقْطَعُ وَلَا الْأَعْرَجُ الَّذِي لَا يَثْبُتُ قَائِمًا ».", statut: "qawl" }
+    ],
+    muatamad: "Pas de réprobation, dans aucun cas : al-Dardīr (« وَالْمُعْتَمَدُ عَدَمُ الْكَرَاهَةِ مُطْلَقًا ») ; al-Kharashī : « وَالْمَذْهَبُ لَا يُكْرَهُ الِاقْتِدَاءُ بِالْأَقْطَعِ وَلَا بِالْأَشَلِّ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Māzarī (par al-Mawwāq) : c'est un membre qui n'empêche aucune obligation de la prière ; il le compare à la cécité. Mālik : « إنَّمَا الْعُيُوبُ فِي الْأَدْيَانِ لَا فِي الْأَبْدَانِ ».",
+      "Al-Mawwāq, sur le choix de Khalīl : « اُنْظُرْ اخْتِصَارَ خَلِيلٍ عَلَى قَوْلِ ابْنُ وَهْبٍ ».",
+      "Al-Burzulī (par al-Ḥaṭṭāb) : le vieillard courbé presque jusqu'à l'inclinaison relève de ce désaccord ; son shaykh a permis sa direction dans un cas réel, et priait lui-même derrière lui."
+    ],
+    divergences: [
+      "Divergence — Khalīl suit Ibn Wahb (réprouvée) ; l'avis retenu (al-Dardīr ; al-Dasūqī ; al-Kharashī) : pas de réprobation.",
+      "Point à comparer — al-Kharashī : la réprobation ne vaut que s'il y a quelqu'un d'autre pour diriger (« وَمَحَلُّ ذَلِكَ مَعَ وُجُودِ غَيْرِهِ ») ; al-Dardīr et al-ʿAdawī : elle vaut même s'ils dirigent leurs pareils."
+    ],
+    exemple: "Dans une petite mosquée, l'imam a perdu une main dans un accident. Selon l'avis retenu, rien n'empêche qu'il dirige la prière, même des fidèles valides.",
+    erreurs_frequentes: [
+      "Croire que l'amputé ne peut pas diriger la prière.",
+      "Croire que la prière derrière lui est à refaire.",
+      "Confondre ce cas avec l'incapacité d'un pilier (fiche sal-01-12-21)."
+    ],
+    termes: [
+      { ar: "أَقْطَع", translit: "aqtaʿ", def: "Amputé : celui à qui il manque une main ou un pied." },
+      { ar: "أَشَلّ", translit: "achall", def: "Celui qui a un membre paralysé ; la paralysie est le dessèchement de la main (al-Dasūqī)." }
+    ],
+    quiz: [
+      { q: "Selon l'avis retenu, l'imāmat de l'amputé d'une main est-elle réprouvée ?", choix: ["Non, elle ne l'est pas", "Oui, toujours", "Oui, sauf pour ses pareils", "Elle est nulle"], bonne: 0, explication: "« وَالْمُعْتَمَدُ عَدَمُ الْكَرَاهَةِ مُطْلَقًا »." },
+      { q: "Quel avis Khalīl suit-il ici ?", choix: ["Celui d'Ibn Nāfiʿ", "Celui d'al-Māzarī", "Celui d'Ibn Wahb", "Celui d'Ibn al-Jallāb"], bonne: 2, explication: "Al-Dasūqī : « قَدْ مَشَى عَلَى قَوْلِ ابْنِ وَهْبٍ »." },
+      { q: "Selon Ibn Wahb, quand la réprobation tombe-t-elle, d'après al-Dardīr ?", choix: ["Le vendredi", "S'il pose le membre au sol", "En voyage", "S'il est imam attitré"], bonne: 1, explication: "« حَيْثُ لَا يَضَعَانِ الْعُضْوَ عَلَى الْأَرْضِ »." },
+      { q: "Mise en situation : l'imam de la mosquée a une jambe paralysée. Faut-il refaire la prière faite derrière lui ?", choix: ["Oui, toujours", "Oui, dans le temps", "Seulement le vendredi", "Non"], bonne: 3, explication: "Selon le mashhūr, cela n'empêche pas la validité (par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "103–104" },
+    alertes: [
+      "Le texte de Khalīl suit un avis que les témoins tardifs ne retiennent pas ; la règle pratique donne l'avis retenu (non bloquant).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 329–330 (Shamela 21604, pages 328–329) ; témoins : al-Kharashī et al-ʿAdawī (91/381) ; al-Mawwāq (21611/598–599)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-02b",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 2,
+    titre: "Le bédouin qui dirige des sédentaires, même s'il lit mieux",
+    titre_ar: "وَأَعْرَابِيٌّ لِغَيْرِهِ وَإِنْ أَقْرَأَ",
+    objectif: "Savoir si un bédouin peut diriger des gens des villes.",
+    matn: "وَأَعْرَابِيٌّ لِغَيْرِهِ وَإِنْ أَقْرَأَ",
+    regle_pratique: "Il est réprouvé qu'un bédouin dirige la prière de gens des villes, même en voyage, et même s'il connaît plus de Coran ou le lit mieux ; s'il les dirige, leur prière est valide.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "La prière derrière lui est valide : « إنْ أَمَّ أَجْزَأَهُمْ » (Ibn Abī Zayd, par al-Mawwāq)."
+    },
+    explication: "Est réprouvé « وَأَعْرَابِيٌّ لِغَيْرِهِ » (Mukhtaṣar seul) : al-Dardīr : « مِنْ الْحَضَرِيِّينَ وَلَوْ بِسَفَرٍ », « وَإِنْ » il est « أَقْرَأَ », « أَيْ أَكْثَرَ قُرْآنًا أَوْ أَحْكَمَ قِرَاءَةً ».\n\nAl-Dasūqī, d'après ʿIyāḍ : le aʿrābī est le bédouin, qu'il parle arabe ou non ; la réprobation vaut même s'ils sont dans la demeure du bédouin. La raison : « مَا عِنْدَهُ مِنْ الْجَفَاءِ وَالْغِلْظَةِ وَالْإِمَامُ شَافِعٌ وَالشَّافِعُ ذُو لِينٍ وَرَحْمَةٍ ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "« لَا يَؤُمُّ الْأَعْرَابِيُّ فِي حَضَرٍ وَلَا سَفَرٍ، وَإِنْ كَانَ أَقْرَأَهُمْ ».", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "La raison : « لِجَهْلِهِ بِالسُّنَنِ ».", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (par al-Mawwāq)", avis: "La raison : « لِنَقْصِ فَرْضِ الْجُمُعَةِ وَفَضْلِ الْجَمَاعَةِ ».", statut: "qawl" },
+      { auteur: "Ibn Abī Zayd (« الشَّيْخُ », par al-Mawwāq)", avis: "« إنْ أَمَّ أَجْزَأَهُمْ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : réprouvé (al-Dardīr ; al-Dasūqī ; al-Kharashī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : la raison est la crainte qu'on dise qu'il n'y a parmi eux personne d'apte à diriger, ou son abandon du vendredi et du groupe, « لَا لِجَهْلِهِ بِالسُّنَّةِ كَمَا قِيلَ وَإِلَّا مُنِعَتْ إمَامَتُهُ ».",
+      "Al-Dasūqī : le maître de maison passe en principe le premier, mais à condition de n'avoir aucun défaut qui interdit ou rend réprouvée l'imāmat (fiche sal-01-13-47d)."
+    ],
+    divergences: [
+      "Point à comparer — la raison de la réprobation : son ignorance des sunan (Ibn Ḥabīb, par al-Mawwāq) ; sa rudesse (al-Dasūqī) ; la crainte du reproche, ou son abandon du vendredi et du groupe (al-Kharashī, qui rejette l'ignorance)."
+    ],
+    exemple: "Des voyageurs venus de la ville font halte chez des nomades. Le nomade qui les reçoit connaît beaucoup de Coran ; il est pourtant réprouvé qu'il dirige leur prière. S'il l'a fait, leur prière est valide.",
+    erreurs_frequentes: [
+      "Croire que le meilleur lecteur dirige toujours, même s'il est bédouin.",
+      "Croire que la prière derrière un bédouin est nulle.",
+      "Croire que la règle ne vaut pas en voyage."
+    ],
+    termes: [
+      { ar: "أَعْرَابِيّ", translit: "aʿrâbiyy", def: "Bédouin : habitant du désert, qu'il parle arabe ou non (ʿIyāḍ, par al-Dasūqī)." }
+    ],
+    quiz: [
+      { q: "Un bédouin qui lit mieux le Coran dirige des gens des villes. Qu'en dit Khalīl ?", choix: ["C'est recommandé", "C'est obligatoire", "C'est réprouvé", "C'est nul"], bonne: 2, explication: "« وَأَعْرَابِيٌّ لِغَيْرِهِ وَإِنْ أَقْرَأَ »." },
+      { q: "Que vaut leur prière s'il les a dirigés ?", choix: ["Elle est valide", "Elle est nulle", "Elle est à refaire dans le temps", "Elle est valide en voyage seulement"], bonne: 0, explication: "« إنْ أَمَّ أَجْزَأَهُمْ »." },
+      { q: "Quelle raison donne al-Dasūqī ?", choix: ["Son ignorance de la lecture", "Il ne prie pas à l'heure", "Il n'a pas d'ablutions", "Sa rudesse, alors que l'imam intercède et doit être doux"], bonne: 3, explication: "« مَا عِنْدَهُ مِنْ الْجَفَاءِ وَالْغِلْظَةِ »." },
+      { q: "Mise en situation : des citadins en voyage prient chez un nomade qui les accueille. Qui doit, de préférence, diriger ?", choix: ["Le nomade, chez lui", "Un des citadins", "Le nomade, s'il lit mieux", "Le plus jeune"], bonne: 1, explication: "Al-Dasūqī : même dans la demeure du bédouin, sa direction est réprouvée." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "330" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 330 (Shamela 21604, page 329) ; témoins : al-Kharashī et al-ʿAdawī (91/381) ; al-Mawwāq (21611/599)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-03",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 3,
+    titre: "Celui qui a une incontinence ou des plaies qui coulent, pour un homme sain",
+    titre_ar: "وَذُو سَلَسٍ وَقُرُوحٍ لِصَحِيحٍ",
+    objectif: "Savoir si celui qui souffre d'incontinence ou de plaies qui coulent peut diriger la prière.",
+    matn: "وَذُو سَلَسٍ وَقُرُوحٍ لِصَحِيحٍ",
+    regle_pratique: "Il est réprouvé que celui qui souffre d'incontinence ou de plaies qui coulent, ou de toute impureté excusée pour lui, dirige des gens qui n'en souffrent pas ; s'il les dirige, leur prière est valide.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "La prière derrière lui est valide : Ibn Saḥnūn (par Sanad, dans al-Ḥaṭṭāb) : « وَتُكْرَهُ فَإِنْ صَلَّى أَجْزَأَتْهُمْ »."
+    },
+    explication: "« وَ » est réprouvé « ذُو سَلَسٍ وَقُرُوحٍ » : al-Dardīr : « سَائِلَةٍ », « لِصَحِيحٍ » ; « وَكَذَا سَائِرُ الْمَعْفُوَّاتِ فَمَنْ تَلَبَّسَ بِشَيْءٍ مِنْهَا كُرِهَ لَهُ أَنْ يَؤُمَّ غَيْرَهُ مِمَّنْ هُوَ سَالِمٌ ».\n\nAl-Kharashī : cela repose sur l'avis que l'excuse accordée à celui qui en souffre ne s'étend pas aux autres.",
+    aqwal: [
+      { auteur: "al-Ḥaṭṭāb ; al-Dasūqī", avis: "Réprouvé : al-Ḥaṭṭāb : « وَالْمَشْهُورُ أَنَّ إمَامَةَ صَاحِبِ السَّلَسِ مَكْرُوهَةٌ » ; al-Dasūqī : « هَذَا هُوَ الْمَشْهُورُ ».", statut: "mashhur" },
+      { auteur: "Ibn Saḥnūn (par Sanad, dans al-Ḥaṭṭāb)", avis: "« وَتُكْرَهُ فَإِنْ صَلَّى أَجْزَأَتْهُمْ ».", statut: "non_precise" },
+      { auteur: "Ibn ʿAṭāʾ Allāh (par al-Ḥaṭṭāb)", avis: "Trois avis sur celui dont l'incontinence est chronique : il dirige ; il ne dirige pas ; il ne dirige que s'il est pieux, comme ʿUmar b. al-Khaṭṭāb.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par al-Mawwāq)", avis: "« تَرْكُ إمَامَتِهِ أَحْسَنُ إلَّا لِذِي صَلَاحٍ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : réprouvé (al-Dardīr ; al-Dasūqī : « هَذَا هُوَ الْمَشْهُورُ », bien que fondé sur un avis faible).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Bashīr (par al-Mawwāq) : deux avis : l'excuse est-elle propre à la personne, ou l'écoulement est-il tenu pour inexistant ? De là le désaccord sur sa direction ; ʿUmar dirigeait la prière en ressentant un écoulement sans quitter sa prière (Ibn Yūnus).",
+      "Al-Dasūqī, d'après Ṭafā : Khalīl limite la réprobation au cas où il dirige un homme sain, à la suite d'Ibn al-Ḥājib ; dans at-Tawḍīḥ, il avait pourtant noté qu'Ibn Bashīr et Ibn Shās ne posent pas cette limite.",
+      "Al-Dasūqī : la prière d'un autre avec le vêtement de celui qui est excusé n'est pas permise selon al-Dhakhīra ; al-Burzulī rapporte deux avis."
+    ],
+    divergences: [
+      "Divergence — al-ʿAdawī : l'avis selon lequel l'excuse ne s'étend pas aux autres est le plus faible, et Khalīl suivrait donc un avis faible, la direction étant permise ; mais Ṭafā (« مُحَشِّي تت ») le conteste : « فَالْمَشْهُورُ الْكَرَاهَةُ ».",
+      "Point à comparer — al-Dasūqī : la réprobation est mashhūr, « وَإِنْ كَانَ مَبْنِيًّا عَلَى ضَعِيفٍ », car le mashhūr est que l'excuse s'étend aux autres."
+    ],
+    exemple: "Un fidèle âgé souffre d'une incontinence légère et permanente, excusée pour sa propre prière. Il évite de diriger des fidèles qui n'en souffrent pas ; s'il l'a fait, leur prière est valide.",
+    erreurs_frequentes: [
+      "Croire que la prière derrière lui est nulle.",
+      "Croire que la réprobation ne concerne que l'incontinence, et pas les autres impuretés excusées.",
+      "Croire qu'il ne peut pas diriger ceux qui souffrent du même mal."
+    ],
+    termes: [
+      { ar: "سَلَس", translit: "salas", def: "Incontinence : écoulement d'urine, de madhy ou d'autre chose qu'on ne peut retenir." },
+      { ar: "قُرُوح", translit: "qouroûḥ", def: "Plaies ; ici, celles qui coulent (al-Dardīr)." },
+      { ar: "مُسْتَنْكِح", translit: "moustankih", def: "Chronique : ce qui revient sans cesse et domine la personne (au moins une fois par jour)." }
+    ],
+    quiz: [
+      { q: "Est-il réprouvé que celui qui a une incontinence dirige des gens sains ?", choix: ["Non, c'est permis", "C'est interdit", "C'est obligatoire", "Oui, c'est réprouvé"], bonne: 3, explication: "« وَالْمَشْهُورُ أَنَّ إمَامَةَ صَاحِبِ السَّلَسِ مَكْرُوهَةٌ »." },
+      { q: "Que vaut la prière de ceux qui l'ont suivi ?", choix: ["Elle est nulle", "Elle est valide", "Elle est à refaire dans le temps", "Elle est valide s'ils sont malades aussi"], bonne: 1, explication: "« فَإِنْ صَلَّى أَجْزَأَتْهُمْ »." },
+      { q: "Selon al-Dardīr, la règle s'étend-elle à d'autres cas ?", choix: ["Non, seulement l'incontinence", "Seulement aux plaies", "Oui, à toutes les impuretés excusées", "Seulement le vendredi"], bonne: 2, explication: "« وَكَذَا سَائِرُ الْمَعْفُوَّاتِ »." },
+      { q: "Mise en situation : un homme a une plaie qui coule, excusée pour sa prière. Il est le seul à connaître le Coran dans un groupe de malades atteints du même mal. Peut-il les diriger sans réprobation ?", choix: ["Oui : la réprobation vise la direction d'hommes sains", "Non, jamais", "Seulement s'il refait ses ablutions", "Seulement en voyage"], bonne: 0, explication: "« لِصَحِيحٍ » : la réprobation vise la direction d'hommes sains." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "104" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 330 (Shamela 21604, page 329) ; témoins : al-Kharashī et al-ʿAdawī (91/381) ; al-Mawwāq (21611/599)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-04",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 4,
+    titre: "L'imāmat de celui que les fidèles n'aiment pas",
+    titre_ar: "وَإِمَامَةُ مَنْ يُكْرَهُ",
+    objectif: "Savoir quand un homme doit renoncer à diriger des fidèles qui ne l'aiment pas.",
+    matn: "وَإِمَامَةُ مَنْ يُكْرَهُ",
+    regle_pratique: "Il est réprouvé de diriger des fidèles dont une petite partie, sans être les gens de mérite, ne vous aime pas ; si tous, la plupart, ou les gens de mérite parmi eux ne vous aiment pas, il est interdit de les diriger.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Si tous, la plupart ou les gens de mérite le rejettent, il doit s'écarter : al-Dardīr : « فَيَحْرُمُ » ; Ibn Rushd (par al-Ḥaṭṭāb) : « وَجَبَ عَلَيْهِ أَنْ يَتَأَخَّرَ »."
+    },
+    explication: "« وَإِمَامَةُ مَنْ يُكْرَهُ » : al-Dardīr : « أَيْ كَرَاهَةُ أَقَلِّ الْقَوْمِ غَيْرِ ذَوِي الْفَضْلِ مِنْهُمْ وَأَمَّا إذَا كَرِهَهُ كُلُّ الْقَوْمِ أَوْ جُلُّهُمْ أَوْ ذَوُو الْفَضْلِ مِنْهُمْ وَإِنْ قَلُّوا فَيَحْرُمُ », et il présente cela comme la position vérifiée.\n\nAl-Dasūqī : on ne l'aime pas parce qu'il se livre à des choses indignes qui éloignent de lui, ou parce qu'il néglige les sunan, comme le witr et les deux fêtes.",
+    aqwal: [
+      { auteur: "Mālik (samāʿ d'Ashhab, par al-Ḥaṭṭāb)", avis: "Demander la permission avant de diriger : « لَا أَرَى بِذَلِكَ بَأْسًا » ; s'il craint que certains ne l'aiment pas, qu'il la demande.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb ; al-Mawwāq)", avis: "Si tout le groupe, la plupart ou les gens de mérite ne l'aiment pas, « وَجَبَ عَلَيْهِ أَنْ يَتَأَخَّرَ » ; si c'est un petit nombre, « فَيُسْتَحَبُّ لَهُ أَنْ يَتَأَخَّرَ ».", statut: "non_precise" },
+      { auteur: "al-Madkhal (par al-Ḥaṭṭāb)", avis: "Mieux vaut qu'il laisse la direction, à condition que ce rejet ait un motif religieux, et non une raison de ce monde ou d'amour-propre.", statut: "non_precise" },
+      { auteur: "Abū ʿImrān (par al-Burzulī, dans al-Ḥaṭṭāb)", avis: "Si le groupe rejette son imam pour une affaire de ce monde, « فَلَا عِبْرَةَ بِذَلِكَ وَلَا يُوجِبُ عَزْلًا ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : réprouvé s'il s'agit d'une petite partie qui n'est pas des gens de mérite, interdit sinon (al-Dardīr, qui le présente comme la position vérifiée ; al-ʿAdawī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Rushd (par al-Ḥaṭṭāb) : l'imam établi d'une mosquée, que des gens de passage risquent de ne pas aimer, n'a pas à leur demander la permission, car les gens du lieu ont priorité.",
+      "Al-Burzulī (par al-Ḥaṭṭāb) : un rejet dû aux jugements rendus selon le droit (cas du juge) ne compte pas ; il montre au contraire la parfaite droiture de l'imam.",
+      "Al-ʿAdawī : en cas de doute sur ce rejet, il demande la permission aux gens du quartier, non aux gens de passage."
+    ],
+    divergences: [
+      "Divergence — al-Kharashī déclare réprouvé de diriger ceux dont tous, la plupart ou les gens de mérite ne l'aiment pas ; al-ʿAdawī : « هَذَا غَيْرُ مُنَاسِبٍ » : c'est interdit dans ces cas, et réprouvé seulement pour un petit nombre sans mérite (comme al-Dardīr)."
+    ],
+    exemple: "Dans une mosquée de quartier, la plupart des fidèles reprochent à un homme de négliger les sunan et ne veulent pas de lui comme imam. Il lui est interdit de s'avancer pour les diriger. Si seuls deux ou trois fidèles sans autorité le rejettent, il vaut mieux qu'il s'abstienne.",
+    erreurs_frequentes: [
+      "Croire que le rejet d'un seul fidèle interdit de diriger.",
+      "Croire qu'on peut diriger malgré le rejet de la plupart des fidèles.",
+      "Tenir compte d'un rejet fondé sur une affaire de ce monde."
+    ],
+    termes: [
+      { ar: "إِمَامَة", translit: "imâma", def: "Le fait de diriger la prière en commun." }
+    ],
+    quiz: [
+      { q: "Une petite partie des fidèles, sans être les gens de mérite, n'aime pas l'imam. Quel est le jugement ?", choix: ["Interdit", "Réprouvé", "Obligatoire", "Nul"], bonne: 1, explication: "« أَيْ كَرَاهَةُ أَقَلِّ الْقَوْمِ غَيْرِ ذَوِي الْفَضْلِ »." },
+      { q: "Et si ce sont les gens de mérite, même peu nombreux ?", choix: ["Permis", "Réprouvé seulement", "Recommandé", "Interdit"], bonne: 3, explication: "« أَوْ ذَوُو الْفَضْلِ مِنْهُمْ وَإِنْ قَلُّوا فَيَحْرُمُ »." },
+      { q: "Un rejet pour une affaire de ce monde compte-t-il, selon Abū ʿImrān ?", choix: ["Non", "Oui", "Oui, s'ils sont nombreux", "Oui, s'il est juge"], bonne: 0, explication: "« فَلَا عِبْرَةَ بِذَلِكَ وَلَا يُوجِبُ عَزْلًا »." },
+      { q: "Mise en situation : Nordine sait que la plupart des fidèles présents ne veulent pas de lui comme imam, parce qu'il néglige les sunan. Que doit-il faire, selon Ibn Rushd ?", choix: ["Diriger quand même", "Demander la permission à un seul", "S'écarter : c'est obligatoire", "Diriger seulement le ẓuhr"], bonne: 2, explication: "« وَجَبَ عَلَيْهِ أَنْ يَتَأَخَّرَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "104–105" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 330 (Shamela 21604, page 329) ; témoins : al-Kharashī et al-ʿAdawī (91/381–382) ; al-Mawwāq (21611/599–600)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-04b",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 4,
+    titre: "L'eunuque et le maʾbūn comme imams attitrés",
+    titre_ar: "وَتَرَتُّبُ خَصِيٍّ وَمَأْبُونٍ",
+    objectif: "Savoir qui ne doit pas être pris comme imam attitré.",
+    matn: "وَتَرَتُّبُ خَصِيٍّ وَمَأْبُونٍ",
+    regle_pratique: "Il est réprouvé de prendre comme imam attitré, pour les prières obligatoires et les sunan, un eunuque ou un maʾbūn ; il n'y a pas de réprobation à ce qu'ils dirigent occasionnellement, ni pour les tarāwīḥ.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le passage ne parle pas de répétition : la réprobation porte sur le fait d'en faire l'imam attitré."
+    },
+    explication: "Al-Dardīr : après ceux dont l'imāmat est réprouvée dans tous les cas, Khalīl donne ceux dont elle l'est seulement s'ils sont imams attitrés : « (وَ) كُرِهَ (تَرَتُّبُ خَصِيٍّ وَمَأْبُونٍ) فِي الْفَرَائِضِ وَالسُّنَنِ بِحَضَرٍ لَا فِي تَرَاوِيحَ أَوْ سَفَرٍ أَوْ غَيْرِ رَاتِبٍ ».\n\nLe maʾbūn, selon al-Dardīr : celui qui parle avec des manières de femme, ou qui est atteint d'un penchant honteux sans y avoir cédé, ou qui s'en est repenti mais dont on parle encore ; ainsi ce cas ne contredit pas la nullité derrière le pervers (fiche sal-01-12-18).",
+    aqwal: [
+      { auteur: "Mālik (par al-Māzarī, dans al-Mawwāq)", avis: "Pour l'eunuque : « فَكَرِهَ مَالِكٌ إمَامَتَهُ فِي الْفَرَائِضِ إمَامَةً رَاتِبَةً ».", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq ; al-Kharashī)", avis: "« نَقَلَ ابْنُ بَشِيرٍ كَرَاهَةَ إمَامَةِ الْمَأْبُونِ لَا أَعْرِفُهُ وَهُوَ أَرْذَلُ الْفَاسِقِينَ ».", statut: "qawl" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "« قِيلَ تَجُوزُ إمَامَةُ الْمَأْبُونِ رَاتِبًا إذَا كَانَ صَالِحَ الْحَالِ فِي نَفْسِهِ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : réprouvé comme imam attitré (al-Dardīr ; al-Kharashī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : Ibn ʿArafa a compris le maʾbūn comme celui qui commet l'acte, d'où son objection ; ce n'est pas le sens visé ici. Le sens le plus clair, appuyé par la langue, est celui qui est soupçonné (« أَبَنَهُ بِشَيْءٍ يَأْبِنُهُ اتَّهَمَهُ بِهِ », d'après al-Ṣiḥāḥ).",
+      "Al-Dasūqī : la contradiction avec la nullité derrière le pervers n'apparaîtrait que si l'on comprenait le maʾbūn comme celui qui commet l'acte sans s'être repenti."
+    ],
+    divergences: [
+      "Divergence — le voyage : pas de réprobation en voyage selon al-Dardīr, et selon Ibn al-Ḥājib (par al-Kharashī) ; selon al-Kharashī, la réprobation vaut en ville et en voyage, ce qui ressort de la Mudawwana.",
+      "Point à comparer — le sens de maʾbūn : al-Dardīr en donne trois ; Ibn ʿArafa l'entend comme celui qui commet l'acte et objecte ; al-Kharashī retient le sens de « soupçonné »."
+    ],
+    exemple: "Les responsables d'une mosquée cherchent un imam attitré pour les cinq prières. Ils évitent d'y nommer un homme dont tout le monde parle à cause d'un ancien vice dont il s'est repenti ; il peut en revanche diriger occasionnellement, ou les tarāwīḥ.",
+    erreurs_frequentes: [
+      "Croire que la prière derrière eux est nulle.",
+      "Croire qu'ils ne peuvent jamais diriger.",
+      "Confondre le maʾbūn au sens d'al-Dardīr avec le pervers qui persiste dans le péché."
+    ],
+    termes: [
+      { ar: "خَصِيّ", translit: "khasiyy", def: "Eunuque ; ici, selon al-Dasūqī, l'homme dont le membre est coupé." },
+      { ar: "مَأْبُون", translit: "ma'boûn", def: "Selon al-Dardīr : celui qui parle avec des manières de femme, ou qui est soupçonné d'un vice honteux sans l'avoir commis, ou qui s'en est repenti mais dont on parle encore." },
+      { ar: "رَاتِب", translit: "râtib", def: "Imam attitré d'une mosquée." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce qui est réprouvé pour l'eunuque, selon Khalīl ?", choix: ["Qu'il soit imam attitré", "Qu'il prie en groupe", "Qu'il dirige une seule fois", "Qu'il fasse l'appel"], bonne: 0, explication: "« وَتَرَتُّبُ خَصِيٍّ وَمَأْبُونٍ »." },
+      { q: "Pour quelles prières, selon al-Dardīr ?", choix: ["Pour les tarāwīḥ seulement", "Pour les obligatoires et les sunan, en ville", "Pour toutes les prières, même en voyage", "Pour le vendredi seulement"], bonne: 1, explication: "« فِي الْفَرَائِضِ وَالسُّنَنِ بِحَضَرٍ لَا فِي تَرَاوِيحَ أَوْ سَفَرٍ »." },
+      { q: "Qui juge le maʾbūn « le plus vil des pervers » ?", choix: ["al-Dardīr", "Ibn Shās", "Ibn ʿArafa", "Mālik"], bonne: 2, explication: "« وَهُوَ أَرْذَلُ الْفَاسِقِينَ »." },
+      { q: "Mise en situation : un eunuque, bon lecteur, dirige un soir les tarāwīḥ à la mosquée. Est-ce réprouvé, selon al-Dardīr ?", choix: ["Oui, toujours", "Oui, la prière est nulle", "Oui, s'il n'est pas attitré", "Non"], bonne: 3, explication: "« لَا فِي تَرَاوِيحَ أَوْ سَفَرٍ أَوْ غَيْرِ رَاتِبٍ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "330" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 330 (Shamela 21604, page 329) ; témoins : al-Kharashī et al-ʿAdawī (91/382) ; al-Mawwāq (21611/600)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-168 */
+  /* FIN-UNITE-169 */
 ]);

@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.14 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.15 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -36,7 +36,11 @@
            Shamela 569/631–649) et 9 segments absents du « ص », d'après le Mukhtaṣar seul (11355/51) et al-Dardīr (t. 1, p. 319–329,
            Shamela 21604/318–328) ; s'arrête avant « وَأَعَادَ بِوَقْتٍ فِي كَحَرُورِيٍّ » (début de sal-01-13 dans data/plan.js) ;
            07 et 15 complétés ; 22 et 26 vocalisés d'après al-Dardīr et le commentaire d'al-Ḥaṭṭāb (unité 164, n° 1187).
-   v1.14 : titre de sal-01-12-08 sans « seuls », car al-Dardīr juge faible le « أَفْذَاذًا » de Khalīl (unité 165). */
+   v1.14 : titre de sal-01-12-08 sans « seuls », car al-Dardīr juge faible le « أَفْذَاذًا » de Khalīl (unité 165).
+   v1.15 : faṣl sal-01-13 (« مَنْ تُكْرَهُ إمَامَتُهُ », suite de la prière en groupe), 83 segments : 58 lemmes du « ص » de Mawāhib
+           (t. 2, p. 103–134, Shamela 569/653–684 ; le « ص » de 569/669 est une citation) et 25 segments absents du « ص », d'après
+           le Mukhtaṣar seul (11355/51–53) et al-Dardīr (t. 1, p. 329–349, Shamela 21604/328–348) ; segments complétés quand le « ص »
+           n'en donne qu'une partie ; 24, 25 et 54 : variantes signalées (unité 169, n° 1191). */
 App.data.completerPlan({
   kutub: [
     {
@@ -463,6 +467,96 @@ App.data.completerPlan({
                 { id: "sal-01-12-25b", titre: "Nullité derrière un esclave au vendredi, ou un enfant dans une prière obligatoire", titre_ar: "أَوْ عَبْدٍ فِي جُمُعَةٍ أَوْ صَبِيٍّ فِي فَرْضٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 328–329 */
                 { id: "sal-01-12-26", titre: "Derrière un enfant, hors de l'obligatoire, la prière est valide", titre_ar: "وَبِغَيْرِهِ تَصِحُّ وَإِنْ لَمْ تَجُزْ" }, /* t. 2, p. 99 ; « ص » : « تَجْزِ », lu « تَجُزْ » avec al-Dardīr, al-Kharashī et le commentaire d'al-Ḥaṭṭāb (n° 1187) */
                 { id: "sal-01-12-27", titre: "Derrière celui qui fait des fautes de lecture, ou ne distingue pas ḍād et ẓāʾ", titre_ar: "وَهَلْ بِلَاحِنٍ مُطْلَقًا أَوْ فِي الْفَاتِحَةِ وَبِغَيْرِ مُمَيِّزٍ بَيْنَ ضَادٍ وَظَاءٍ خِلَافٌ" } /* t. 2, p. 99 */
+              ]
+            },
+            /* sal-01-13 — déjà présent dans data/plan.js (titre, masāʾil vides) : ses masāʾil sont ajoutées ici */
+            {
+              id: "sal-01-13",
+              titre: "Ceux dont l'imāmat est déconseillé ; suite de la prière en groupe",
+              masail: [
+                { id: "sal-01-13-01", titre: "Refaire dans le temps la prière faite derrière un innovateur, comme un ḥarūrī", titre_ar: "وَأَعَادَ بِوَقْتٍ فِي كَحَرُورِيٍّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 329 ; al-Ḥaṭṭāb passe au faṣl suivant sans le commenter */
+                { id: "sal-01-13-02", titre: "L'amputé et le paralysé d'un membre comme imams", titre_ar: "وَكُرِهَ أَقْطَعُ وَأَشَلُّ" }, /* t. 2, p. 103 ; « ص » : « فَصْلٌ وَكُرِهَ أَقْطَعُ وَأَشَلُّ » */
+                { id: "sal-01-13-02b", titre: "Le bédouin qui dirige des sédentaires, même s'il lit mieux", titre_ar: "وَأَعْرَابِيٌّ لِغَيْرِهِ وَإِنْ أَقْرَأَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 330 (« وَأَعْرَابِيٍّ ») ; al-Mawwāq : « بِغَيْرِهِ » */
+                { id: "sal-01-13-03", titre: "Celui qui a une incontinence ou des plaies qui coulent, pour un homme sain", titre_ar: "وَذُو سَلَسٍ وَقُرُوحٍ لِصَحِيحٍ" }, /* t. 2, p. 104 ; « ص » : « وَذُو سَلَسٍ », la fin d'après al-Dardīr (t. 1, p. 330) */
+                { id: "sal-01-13-04", titre: "L'imāmat de celui que les fidèles n'aiment pas", titre_ar: "وَإِمَامَةُ مَنْ يُكْرَهُ" }, /* t. 2, p. 104 */
+                { id: "sal-01-13-04b", titre: "L'eunuque et le maʾbūn comme imams attitrés", titre_ar: "وَتَرَتُّبُ خَصِيٍّ وَمَأْبُونٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 330 */
+                { id: "sal-01-13-05", titre: "L'incirconcis comme imam attitré", titre_ar: "وَأَغْلَفُ" }, /* t. 2, p. 105 ; al-Dardīr : « أَغْلَفَ », rattaché à « تَرَتُّبُ » */
+                { id: "sal-01-13-05b", titre: "L'enfant né hors mariage comme imam attitré", titre_ar: "وَوَلَدِ زِنَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 330 */
+                { id: "sal-01-13-06", titre: "Celui dont on ne connaît pas l'état", titre_ar: "وَمَجْهُولُ حَالٍ" }, /* t. 2, p. 105 ; al-Dardīr : « وَمَجْهُولِ حَالٍ » */
+                { id: "sal-01-13-07", titre: "L'esclave comme imam attitré dans l'obligatoire", titre_ar: "وَعَبْدٌ بِفَرْضٍ" }, /* t. 2, p. 105 */
+                { id: "sal-01-13-08", titre: "Prier en groupe entre les colonnes", titre_ar: "وَصَلَاةٌ بَيْنَ الْأَسَاطِينِ" }, /* t. 2, p. 106 */
+                { id: "sal-01-13-09", titre: "Prier devant l'imam sans nécessité", titre_ar: "أَوْ أَمَامَ الْإِمَامِ بِلَا ضَرُورَةٍ" }, /* t. 2, p. 106 */
+                { id: "sal-01-13-10", titre: "Suivre, du bas d'un bateau, l'imam qui est en haut", titre_ar: "وَاقْتِدَاءُ مَنْ بِأَسْفَلِ السَّفِينَةِ بِمَنْ أَعْلَاهَا" }, /* t. 2, p. 106 ; al-Dardīr : « بِمَنْ بِأَعْلَاهَا » */
+                { id: "sal-01-13-11", titre: "Suivre, du mont Abū Qubays, l'imam de la Mosquée sacrée", titre_ar: "كَأَبِي قُبَيْسٍ" }, /* t. 2, p. 107 */
+                { id: "sal-01-13-12", titre: "Un homme qui prie entre des femmes, et l'inverse", titre_ar: "وَصَلَاةُ رَجُلٍ بَيْنَ نِسَاءٍ وَبِالْعَكْسِ" }, /* t. 2, p. 107 */
+                { id: "sal-01-13-13", titre: "Diriger la prière à la mosquée sans ridāʾ", titre_ar: "وَإِمَامَةٌ بِمَسْجِدٍ بِلَا رِدَاءٍ" }, /* t. 2, p. 107 */
+                { id: "sal-01-13-14", titre: "L'imam qui prie une surérogatoire à son miḥrāb", titre_ar: "وَتَنَفُّلُهُ بِمِحْرَابِهِ" }, /* t. 2, p. 107 */
+                { id: "sal-01-13-15", titre: "Refaire un groupe après l'imam attitré, même s'il le permet", titre_ar: "وَإِعَادَةُ جَمَاعَةٍ بَعْدَ الرَّاتِبِ وَإِنْ أَذِنَ" }, /* t. 2, p. 109 */
+                { id: "sal-01-13-15b", titre: "L'imam attitré peut réunir son groupe si un autre l'a fait avant lui", titre_ar: "وَلَهُ الْجَمْعُ إنْ جَمَعَ غَيْرُهُ قَبْلَهُ إنْ لَمْ يُؤَخِّرْ كَثِيرًا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 332 */
+                { id: "sal-01-13-16", titre: "Ils sortent de la mosquée, sauf des trois mosquées, où ils prient seuls", titre_ar: "وَخَرَجُوا إلَّا بِالْمَسَاجِدِ الثَّلَاثَةِ فَيُصَلُّونَ بِهَا أَفْذَاذًا إنْ دَخَلُوهَا" }, /* t. 2, p. 113 ; « ص » : « وَخَرَجُوا إلَّا بِالْمَسَاجِدِ الثَّلَاثِ », la fin d'après al-Dardīr (t. 1, p. 332) */
+                { id: "sal-01-13-16b", titre: "Tuer une puce dans la mosquée", titre_ar: "وَقَتْلُ كَبُرْغُوثٍ بِمَسْجِدٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 332 */
+                { id: "sal-01-13-16c", titre: "Jeter le pou hors de la mosquée : permis dans la Mudawwana, mais objecté", titre_ar: "وَفِيهَا يَجُوزُ طَرْحُهَا خَارِجَهُ وَاسْتُشْكِلَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 333 */
+                { id: "sal-01-13-17", titre: "Suivre un imam aveugle", titre_ar: "وَجَازَ اقْتِدَاءٌ بِأَعْمَى" }, /* t. 2, p. 113 */
+                { id: "sal-01-13-18", titre: "Suivre un imam d'une autre école sur les questions de détail", titre_ar: "وَمُخَالِفٌ فِي الْفُرُوعِ" }, /* t. 2, p. 114 ; al-Dardīr : « مُخَالِفٍ » */
+                { id: "sal-01-13-19", titre: "Suivre un imam qui prononce mal certaines lettres", titre_ar: "وَأَلْكَنُ" }, /* t. 2, p. 114 ; al-Dardīr : « أَلْكَنَ » */
+                { id: "sal-01-13-19b", titre: "Suivre celui qui a subi une peine légale, l'impuissant ou le lépreux", titre_ar: "وَمَحْدُودٍ وَعِنِّينٍ وَمُجَذَّمٍ إلَّا أَنْ يَشْتَدَّ فَلْيُنَحَّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 333 */
+                { id: "sal-01-13-19c", titre: "Un enfant qui suit un enfant", titre_ar: "وَصَبِيٍّ بِمِثْلِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 333 */
+                { id: "sal-01-13-20", titre: "Ceux qui sont à droite ou à gauche de l'imam ne rejoignent pas le rang de derrière", titre_ar: "وَعَدَمُ إلْصَاقِ مَنْ عَلَى يَمِينِ الْإِمَامِ أَوْ يَسَارِهِ بِمَنْ حَذْوُهُ" }, /* t. 2, p. 114 ; al-Dardīr : « حَذْوَهُ » */
+                { id: "sal-01-13-21", titre: "Prier seul derrière un rang", titre_ar: "وَصَلَاةُ مُنْفَرِدٍ خَلْفَ صَفٍّ" }, /* t. 2, p. 114 */
+                { id: "sal-01-13-21b", titre: "Ne tirer personne du rang", titre_ar: "وَلَا يَجْذِبُ أَحَدًا وَهُوَ خَطَأٌ مِنْهُمَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 334 */
+                { id: "sal-01-13-22", titre: "Se hâter vers la prière, sans courir", titre_ar: "وَإِسْرَاعٌ لَهَا بِلَا خَبَبٍ" }, /* t. 2, p. 114 */
+                { id: "sal-01-13-22b", titre: "Tuer un scorpion ou une souris dans la mosquée", titre_ar: "وَقَتْلُ عَقْرَبٍ أَوْ فَأْرٍ بِمَسْجِدٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 334 */
+                { id: "sal-01-13-23", titre: "Amener à la mosquée un enfant qui ne joue pas, ou cesse quand on le lui dit", titre_ar: "وَإِحْضَارُ صَبِيٍّ بِهِ لَا يَعْبَثُ وَيَكُفُّ إذَا نُهِيَ" }, /* t. 2, p. 115 ; al-Dardīr : « وَيُكَفُّ » */
+                { id: "sal-01-13-24", titre: "Cracher dans la mosquée couverte de gravier, ou sous sa natte", titre_ar: "وَبَصْقٌ بِهِ إنْ حُصِبَ أَوْ تَحْتَ حَصِيرِهِ" }, /* t. 2, p. 115 ; « ص » : « إنْ حَصَبٌ », lu « حُصِبَ » avec al-Dardīr (« أَيْ فُرِشَ بِالْحَصْبَاءِ ») et le commentaire d'al-Ḥaṭṭāb (n° 1191) */
+                { id: "sal-01-13-25", titre: "Puis devant lui, puis à sa droite", titre_ar: "ثُمَّ قُدَّامَهُ ثُمَّ يَمِينَهُ" }, /* t. 2, p. 116 ; al-Dardīr et le Mukhtaṣar seul : « ثُمَّ قَدَمِهِ ثُمَّ يَمِينَهُ ثُمَّ أَمَامَهُ » (n° 1191) */
+                { id: "sal-01-13-26", titre: "La femme âgée qui sort pour la fête et la demande de pluie, la jeune femme pour la mosquée", titre_ar: "وَخُرُوجُ مُتَجَالَّةٍ لِعِيدٍ وَاسْتِسْقَاءٍ وَشَابَّةٍ لِمَسْجِدٍ" }, /* t. 2, p. 116 */
+                { id: "sal-01-13-26b", titre: "Le juge n'oblige pas le mari à la laisser sortir", titre_ar: "وَلَا يُقْضَى عَلَى زَوْجِهَا بِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 336 */
+                { id: "sal-01-13-26c", titre: "Les gens de plusieurs bateaux qui suivent un même imam", titre_ar: "وَاقْتِدَاءُ ذَوِي سُفُنٍ بِإِمَامٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 336 */
+                { id: "sal-01-13-26d", titre: "Une petite rivière ou un chemin entre le suiveur et l'imam", titre_ar: "وَفَصْلُ مَأْمُومٍ بِنَهْرٍ صَغِيرٍ أَوْ طَرِيقٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 336 */
+                { id: "sal-01-13-27", titre: "Le suiveur plus haut que l'imam, même sur une terrasse", titre_ar: "وَعُلُوُّ مَأْمُومٍ وَلَوْ بِسَطْحٍ" }, /* t. 2, p. 117 */
+                { id: "sal-01-13-28", titre: "Mais pas l'imam plus haut que le suiveur", titre_ar: "لَا عَكْسُهُ" }, /* t. 2, p. 118 */
+                { id: "sal-01-13-29", titre: "Nullité quand l'imam ou le suiveur se met plus haut par orgueil", titre_ar: "وَبَطَلَتْ بِقَصْدِ إمَامٍ وَمَأْمُومٍ بِهِ الْكِبْرَ" }, /* t. 2, p. 118 */
+                { id: "sal-01-13-30", titre: "Sauf une faible hauteur, comme un empan", titre_ar: "إلَّا بِكَشِبْرٍ" }, /* t. 2, p. 120 ; le « ص » de 569/669 (« أَوْ إلَى فَقْدِ الْعِلَّةِ ») est une citation, non un lemme */
+                { id: "sal-01-13-31", titre: "L'imam en hauteur avec un groupe semblable aux autres : hésitation", titre_ar: "وَهَلْ يَجُوزُ إنْ كَانَ مَعَ الْإِمَامِ طَائِفَةٌ كَغَيْرِهِمْ تَرَدُّدٌ" }, /* t. 2, p. 120 */
+                { id: "sal-01-13-32", titre: "Celui qui fait entendre les takbīr, et suivre l'imam grâce à lui", titre_ar: "وَمُسْمِعٌ وَاقْتِدَاءٌ بِهِ" }, /* t. 2, p. 121 ; al-Dardīr : « مُسَمِّعٌ » */
+                { id: "sal-01-13-32b", titre: "Suivre l'imam en le voyant, même depuis une maison", titre_ar: "أَوْ بِرُؤْيَةٍ وَإِنْ بِدَارٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 337 */
+                { id: "sal-01-13-33", titre: "Condition pour suivre l'imam : en avoir l'intention ; l'imam, lui, n'en a pas besoin", titre_ar: "وَشَرْطُ الِاقْتِدَاءِ نِيَّتُهُ بِخِلَافِ الْإِمَامِ" }, /* t. 2, p. 122 ; « ص » : « وَشَرْطُ الِاقْتِدَاءِ نِيَّتُهُ », la fin d'après al-Dardīr (t. 1, p. 338) */
+                { id: "sal-01-13-34", titre: "Même pour la prière funéraire", titre_ar: "وَلَوْ بِجِنَازَةٍ" }, /* t. 2, p. 123 */
+                { id: "sal-01-13-35", titre: "Sauf le vendredi et la jonction des prières", titre_ar: "إلَّا جُمُعَةً وَجَمْعًا" }, /* t. 2, p. 123 */
+                { id: "sal-01-13-36", titre: "Et la prière de la peur", titre_ar: "وَخَوْفًا" }, /* t. 2, p. 124 */
+                { id: "sal-01-13-37", titre: "Et celui qui remplace l'imam", titre_ar: "وَمُسْتَخْلَفًا" }, /* t. 2, p. 124 ; al-Dardīr : « وَمُسْتَخْلِفًا » */
+                { id: "sal-01-13-38", titre: "Comme le mérite du groupe ; al-Lakhmī a choisi l'avis contraire à la majorité", titre_ar: "كَفَضْلِ الْجَمَاعَةِ وَاخْتَارَ فِي الْأَخِيرِ خِلَافَ الْأَكْثَرِ" }, /* t. 2, p. 124 */
+                { id: "sal-01-13-39", titre: "Condition : la même prière que l'imam, même pour une prière à l'heure et une prière rattrapée", titre_ar: "وَمُسَاوَاةٌ فِي الصَّلَاةِ وَإِنْ بِأَدَاءٍ وَقَضَاءٍ" }, /* t. 2, p. 125 ; « ص » : « وَمُسَاوَاةٌ فِي الصَّلَاةِ », la fin d'après al-Dardīr (t. 1, p. 339) */
+                { id: "sal-01-13-40", titre: "Ou deux ẓuhr de deux jours différents", titre_ar: "أَوْ بِظُهْرَيْنِ مِنْ يَوْمَيْنِ" }, /* t. 2, p. 125 */
+                { id: "sal-01-13-41", titre: "Sauf une surérogatoire derrière une obligatoire", titre_ar: "إلَّا نَفْلًا خَلْفَ فَرْضٍ" }, /* t. 2, p. 126 */
+                { id: "sal-01-13-41b", titre: "Celui qui prie seul ne passe pas dans un groupe", titre_ar: "وَلَا يَنْتَقِلُ مُنْفَرِدٌ لِجَمَاعَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 339 */
+                { id: "sal-01-13-42", titre: "Ni l'inverse", titre_ar: "كَالْعَكْسِ" }, /* t. 2, p. 126 */
+                { id: "sal-01-13-42b", titre: "Le malade qui suit un malade puis guérit : deux avis", titre_ar: "وَفِي مَرِيضٍ اقْتَدَى بِمِثْلِهِ فَصَحَّ قَوْلَانِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 340 */
+                { id: "sal-01-13-43", titre: "Condition : suivre l'imam dans le takbīr d'entrée et la salutation", titre_ar: "وَمُتَابَعَةٌ فِي إحْرَامٍ وَسَلَامٍ" }, /* t. 2, p. 126 */
+                { id: "sal-01-13-43b", titre: "Les faire en même temps que lui annule la prière, même en cas de doute", titre_ar: "فَالْمُسَاوَاةُ وَإِنْ بِشَكٍّ فِي الْمَأْمُومِيَّةِ مُبْطِلَةٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 340 */
+                { id: "sal-01-13-44", titre: "Sauf si l'on enchaîne aussitôt après lui, comme pour les autres gestes", titre_ar: "لَا الْمُسَاوَقَةُ كَغَيْرِهِمَا" }, /* t. 2, p. 127 ; « ص » : « لَا الْمُسَاوَقَةُ », la fin d'après al-Dardīr (t. 1, p. 341) ; al-Dardīr et le Mukhtaṣar seul : « إلَّا » */
+                { id: "sal-01-13-45", titre: "Mais devancer l'imam est interdit ; le faire en même temps, réprouvé", titre_ar: "لَكِنَّ سَبْقَهُ مَمْنُوعٌ وَإِلَّا كُرِهَ" }, /* t. 2, p. 127 ; « ص » : « لَكِنَّ سَبْقَهُ مَمْنُوعٌ », la fin d'après al-Dardīr (t. 1, p. 341) */
+                { id: "sal-01-13-46", titre: "Celui qui se relève avant l'imam y retourne, s'il pense le rattraper", titre_ar: "وَأَمْرُ الرَّافِعِ بِعَوْدِهِ إنْ عَلِمَ إدْرَاكَهُ قَبْلَ رَفْعِهِ لَا إنْ خَفَضَ" }, /* t. 2, p. 128 ; al-Dardīr : « وَأُمِرَ » */
+                { id: "sal-01-13-47", titre: "Il est recommandé de faire passer le sulṭān en premier", titre_ar: "وَنَدْبُ تَقْدِيمِ سُلْطَانٍ" }, /* t. 2, p. 129 ; al-Dardīr : « وَنُدِبَ تَقْدِيمُ » */
+                { id: "sal-01-13-47b", titre: "Puis le maître de maison ; le locataire avant le propriétaire", titre_ar: "ثُمَّ رَبِّ مَنْزِلٍ وَالْمُسْتَأْجِرِ عَلَى الْمَالِكِ وَإِنْ عَبْدًا كَامْرَأَةٍ وَاسْتَخْلَفَتْ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 342–343 */
+                { id: "sal-01-13-47c", titre: "Puis le plus savant en fiqh, en hadith, en lecture, puis d'autres qualités", titre_ar: "ثُمَّ زَائِدِ فِقْهٍ ثُمَّ حَدِيثٍ ثُمَّ قِرَاءَةٍ ثُمَّ عِبَادَةٍ ثُمَّ بِسِنِّ إسْلَامٍ ثُمَّ بِنَسَبٍ ثُمَّ بِخَلْقٍ ثُمَّ بِخُلُقٍ ثُمَّ بِلِبَاسٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 343 ; le Mukhtaṣar seul n'a qu'un « بخلق » */
+                { id: "sal-01-13-47d", titre: "À condition de n'avoir aucun défaut qui interdit ou rend réprouvée l'imāmat", titre_ar: "إنْ عَدِمَ نَقْصَ مَنْعٍ أَوْ كُرِهَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 343 */
+                { id: "sal-01-13-47e", titre: "Celui qui a un tel défaut délègue sa place", titre_ar: "وَاسْتِنَابَةُ النَّاقِصِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 344 */
+                { id: "sal-01-13-48", titre: "Un homme seul se tient à droite de l'imam", titre_ar: "كَوُقُوفِ ذَكَرٍ عَنْ يَمِينِهِ" }, /* t. 2, p. 129 */
+                { id: "sal-01-13-48b", titre: "Deux hommes ou plus derrière lui ; l'enfant qui comprend la valeur des actes pieux, comme l'adulte", titre_ar: "وَاثْنَيْنِ خَلْفَهُ وَصَبِيٌّ عَقَلَ الْقُرْبَةَ كَالْبَالِغِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 344 */
+                { id: "sal-01-13-49", titre: "Les femmes derrière tout le monde", titre_ar: "وَنِسَاءٌ خَلْفَ الْجَمِيعِ" }, /* t. 2, p. 129 */
+                { id: "sal-01-13-50", titre: "Le propriétaire de la monture a droit à la place de devant", titre_ar: "وَرَبُّ الدَّابَّةِ أَوْلَى بِمُقَدَّمِهَا" }, /* t. 2, p. 129 */
+                { id: "sal-01-13-50b", titre: "Le plus scrupuleux, l'homme droit, le libre, le père et l'oncle passent avant les autres", titre_ar: "وَالْأَوْرَعُ وَالْعَدْلُ وَالْحُرُّ وَالْأَبُ وَالْعَمُّ عَلَى غَيْرِهِمْ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 344–345 (« وَعَلَى غَيْرِهِمْ ») */
+                { id: "sal-01-13-50c", titre: "Des égaux qui se disputent la place, sans orgueil : tirage au sort", titre_ar: "وَإِنْ تَشَاحَّ مُتَسَاوُونَ لَا لِكِبْرٍ اقْتَرَعُوا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 345 */
+                { id: "sal-01-13-51", titre: "Le retardataire fait le takbīr pour l'inclinaison ou la prosternation, sans attendre, pas pour la position assise", titre_ar: "وَكَبَّرَ الْمَسْبُوقُ لِرُكُوعٍ أَوْ سُجُودٍ بِلَا تَأْخِيرٍ لَا لِجُلُوسٍ" }, /* t. 2, p. 130 ; « ص » : « … بِلَا تَأْخِيرٍ », la fin d'après al-Dardīr (t. 1, p. 345) */
+                { id: "sal-01-13-52", titre: "Il se relève avec un takbīr s'il s'est assis dans sa deuxième rakʿa", titre_ar: "وَقَامَ بِتَكْبِيرٍ إنْ جَلَسَ فِي ثَانِيَتِهِ إلَّا مُدْرِكَ التَّشَهُّدِ" }, /* t. 2, p. 130 */
+                { id: "sal-01-13-53", titre: "Il rattrape les paroles et construit sur les gestes", titre_ar: "وَقَضَى الْقَوْلَ وَبَنَى الْفِعْلَ" }, /* t. 2, p. 131 */
+                { id: "sal-01-13-54", titre: "Celui qui craint de manquer la rakʿa s'incline avant le rang et avance", titre_ar: "وَرَكَعَ مَنْ خَشِيَ فَوَاتَ رَكْعَةٍ دُونَ الصَّفِّ إنْ ظَنَّ إدْرَاكَهُ قَبْلَ الرَّفْعِ يَدِبُّ كَالصَّفَّيْنِ لِآخِرِ فُرْجَةٍ قَائِمًا أَوْ رَاكِعًا لَا سَاجِدًا أَوْ جَالِسًا" }, /* t. 2, p. 131 ; « ص » : « لِآخَرِ », lu « لِآخِرِ » avec al-Dardīr (n° 1191) */
+                { id: "sal-01-13-55", titre: "Le doute d'avoir rattrapé l'inclinaison : il ne compte pas la rakʿa", titre_ar: "وَإِنْ شَكَّ فِي الْإِدْرَاكِ أَلْغَاهَا" }, /* t. 2, p. 132 */
+                { id: "sal-01-13-56", titre: "Le takbīr fait pour l'inclinaison avec l'intention d'entrer, des deux, ou d'aucune : il suffit", titre_ar: "وَإِنْ كَبَّرَ لِرُكُوعٍ وَنَوَى بِهَا الْعَقْدَ أَوْ نَوَاهُمَا أَوْ لَمْ يَنْوِهِمَا أَجْزَأَ" }, /* t. 2, p. 132 ; al-Dardīr et le Mukhtaṣar seul : « أَجْزَأَهُ » */
+                { id: "sal-01-13-57", titre: "Sans l'intention d'entrer, par oubli : seul le suiveur continue", titre_ar: "وَإِنْ لَمْ يَنْوِهِ نَاسِيًا تَمَادَى الْمَأْمُومُ فَقَطْ" }, /* t. 2, p. 133 ; al-Dardīr et le Mukhtaṣar seul : « نَاسِيًا لَهُ » */
+                { id: "sal-01-13-58", titre: "Le takbīr fait pour la prosternation : hésitation", titre_ar: "وَفِي تَكْبِيرِهِ لِلسُّجُودِ تَرَدُّدٌ" }, /* t. 2, p. 134 ; al-Dardīr et le Mukhtaṣar seul : « وَفِي تَكْبِيرِ السُّجُودِ » */
+                { id: "sal-01-13-59", titre: "Sans aucun takbīr, il recommence", titre_ar: "وَإِنْ لَمْ يُكَبِّرْ اسْتَأْنَفَ" } /* t. 2, p. 134 */
               ]
             }
           ]
