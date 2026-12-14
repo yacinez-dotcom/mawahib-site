@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.80
+/* Données — Glossaire, partie 3 — v1.81
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -137,7 +137,9 @@
    v1.79 : 1 terme de l’unité 165 (sal-01-12-06 à -10) ; « رَاتِب », « مُعِيد », « مَغْرِب », « الْوِتْر », « عَقْدُ الرَّكْعَة », « سُجُودُ السَّهْوِ »,
            « بَعْدِيّ », « مُؤْتَمّ », « مُتَنَفِّل », « مُفْتَرِض », « تَفْوِيض », « رُكُوع », « فَذّ », « فَضْلُ الْجَمَاعَةِ », déjà définis, restent dans les fiches seulement.
    v1.80 : 2 termes de l’unité 166 (sal-01-12-11 à -15b) ; « إِقَامَة », « رَاتِب », « رَحْبَة », « قَطْع », « نَافِلَة », « سَلَام », « رَفْض »,
-           « مُنَافٍ », « عَقْدُ الرَّكْعَة », « فَضْلُ الْجَمَاعَةِ », « تَفْوِيض », déjà définis, restent dans les fiches seulement. */
+           « مُنَافٍ », « عَقْدُ الرَّكْعَة », « فَضْلُ الْجَمَاعَةِ », « تَفْوِيض », déjà définis, restent dans les fiches seulement.
+   v1.81 : 3 termes de l’unité 167 (sal-01-12-16 à -22) ; « إِمَامَة », « مُؤْتَمّ », « خُنْثَى مُشْكِل », « عَدَالَة », « مَسْبُوق », « مَأْمُوم »,
+           « جُنُب », « اسْتِخْلَاف », « رُكْن », « رُكْنٌ قَوْلِيّ », « رُكْنٌ فِعْلِيّ », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -677,6 +679,9 @@ App.data.ajouterTermes([
   { ar: "الْمَسَاجِدُ الثَّلَاثَةُ", translit: "al-masâjidou th-thalâtha", def: "Les trois mosquées de mérite : la mosquée sacrée de La Mecque, la mosquée du Prophète à Médine et la mosquée de Jérusalem." },
   { ar: "دَاخِل", translit: "dâkhil", def: "Celui qui arrive et entre dans la prière derrière l'imam déjà commencée." },
   { ar: "انْصِرَافٌ عَنْ شَفْعٍ", translit: "insirâfoun ʿan chafʿ", def: "Finir une prière sur deux rakʿa : s'asseoir, faire le tashahhud et saluer après la deuxième." },
-  { ar: "طَعْنٌ فِي الْإِمَامِ", translit: "taʿnoun fî l-imâm", def: "Mettre l'imam en cause : laisser croire, en restant assis ou en priant à part pendant sa prière, qu'on le désapprouve." }
+  { ar: "طَعْنٌ فِي الْإِمَامِ", translit: "taʿnoun fî l-imâm", def: "Mettre l'imam en cause : laisser croire, en restant assis ou en priant à part pendant sa prière, qu'on le désapprouve." },
+  { ar: "مَعْتُوه", translit: "maʿtoûh", def: "Celui qui a perdu la raison ; c'est le sens retenu par Ibn Rushd (par al-Dasūqī)." },
+  { ar: "فَاسِقٌ بِجَارِحَةٍ", translit: "fâsiqoun bi-jâriḥa", def: "Pervers par ses actes : celui qui commet de grands péchés avec ses membres (vin, fornication…), par opposition au pervers dans sa croyance." },
+  { ar: "مُحْدِث", translit: "mouḥdith", def: "Celui qui n'est pas en état de pureté rituelle : ses ablutions ne sont pas, ou plus, valables." }
 /* FIN-GLOSSAIRE */
 ]);
