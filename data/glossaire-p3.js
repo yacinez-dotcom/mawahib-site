@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.86
+/* Données — Glossaire, partie 3 — v1.87
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -149,7 +149,9 @@
    v1.85 : 3 termes de l’unité 171 (sal-01-13-12 à -16c) ; « مَحْرَم », « رِدَاء », « عِمَامَة », « مِحْرَاب », « رَاتِب », « أَفْذَاذ »,
            « بُرْغُوث », « قَمْلَة », « كَرَاهَةُ التَّنْزِيهِ », « الْمَسَاجِدُ الثَّلَاثَةُ », déjà définis, restent dans les fiches seulement.
    v1.86 : 4 termes de l’unité 172 (sal-01-13-17 à -21b) ; « رَاتِب », « مُعِيد », « مُتَنَفِّل », « أَلْكَن », « حَدّ », « عِنِّين », « صَبِيّ »,
-           « فُرْجَة », déjà définis, restent dans les fiches seulement. */
+           « فُرْجَة », déjà définis, restent dans les fiches seulement.
+   v1.87 : 6 termes de l’unité 173 (sal-01-13-22 à -26c) ; « عَقْرَب », « تَعْفِيش », « صَبِيّ », « حَصْبَاء », « حَصِير », « نُخَامَة », « قِبْلَة »,
+           « مُتَجَالَّة », « شَابَّة », « اسْتِسْقَاء », « فِتْنَة », « سَفِينَة », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -714,6 +716,12 @@ App.data.ajouterTermes([
   { ar: "فُرُوع", translit: "fouroûʿ", def: "Questions de détail de la Loi, établies par des preuves probables, sur lesquelles les écoles divergent (al-Dardīr : « الظَّنِّيَّةِ »)." },
   { ar: "أَلْثَغ", translit: "althagh", def: "Celui qui change une lettre en une autre, par exemple le sīn en thāʾ ou le rāʾ en ghayn (al-Kharashī)." },
   { ar: "جُذَام", translit: "joudhâm", def: "Lèpre : maladie qui ronge la chair (al-Kharashī)." },
-  { ar: "صَفّ", translit: "ṣaff", def: "Rang de prière." }
+  { ar: "صَفّ", translit: "ṣaff", def: "Rang de prière." },
+  { ar: "خَبَب", translit: "khabab", def: "Pas de course, trot (al-Dardīr : « أَيْ هَرْوَلَةٍ »)." },
+  { ar: "سَكِينَة", translit: "sakîna", def: "Calme, sérénité dans la démarche." },
+  { ar: "فَأْر", translit: "fa'r", def: "Souris, rat." },
+  { ar: "مُبَلَّط", translit: "moubalaṭ", def: "Dallé, carrelé (sol d'une mosquée)." },
+  { ar: "مَخْط", translit: "makhṭ", def: "Fait de se moucher." },
+  { ar: "مُسَمِّع", translit: "mousammiʿ", def: "Celui qui répète à voix haute les takbīr de l'imam pour les fidèles éloignés." }
 /* FIN-GLOSSAIRE */
 ]);
