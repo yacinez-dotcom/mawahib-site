@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 33 — v33.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 33 — v33.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-13 (ceux dont l'imāmat est réprouvée ; suite de la prière en groupe).
@@ -8,6 +8,9 @@
    v33.1 : unité 171 — sal-01-13-12, -13, -14, -15, -15b, -16, -16b, -16c (Mawāhib, t. 2, p. 107–113 ; al-Dardīr / al-Dasūqī,
            t. 1, p. 331–333) (2026-12-15) ; 15b, 16b, 16c d'après al-Dardīr (n° 1164) ;
            témoins : al-Kharashī et al-ʿAdawī (91/383–385), al-Mawwāq (21611/602–606).
+   v33.2 : unité 172 — sal-01-13-17, -18, -19, -19b, -19c, -20, -21, -21b (Mawāhib, t. 2, p. 113–114 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 333–334) (2026-12-15) ; 19b, 19c, 21b d'après al-Dardīr (n° 1164) ;
+           témoins : al-Kharashī et al-ʿAdawī (91/385–387), al-Mawwāq (21611/606–608).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 170 */
@@ -847,6 +850,427 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 333 (Shamela 21604, page 332) ; témoins : al-Kharashī (91/385) ; al-Mawwāq (21611/605–606)."
     ],
     verification: "verifie"
+  },
+  /* Unité 172 */
+  {
+    id: "sal-01-13-17",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 17,
+    titre: "Suivre un imam aveugle",
+    titre_ar: "وَجَازَ اقْتِدَاءٌ بِأَعْمَى",
+    objectif: "Savoir si l'on peut prier derrière un imam aveugle, et le prendre comme imam attitré.",
+    matn: "وَجَازَ اقْتِدَاءٌ بِأَعْمَى",
+    regle_pratique: "On peut suivre un imam aveugle, et même le prendre comme imam attitré ; mais à mérite égal, l'imam voyant est préférable.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le passage ne parle pas de répétition : la prière derrière lui est valide."
+    },
+    explication: "« وَجَازَ » — al-Dardīr : « بِمَرْجُوحِيَّةٍ » — « اقْتِدَاءٌ بِأَعْمَى », car « إذْ إمَامَةُ الْبَصِيرِ الْمُسَاوِي فِي الْفَضْلِ لِلْأَعْمَى أَفْضَلُ ». Al-Dasūqī : parce que le voyant « أَشَدُّ تَحَفُّظًا مِنْ النَّجَاسَاتِ ».\n\nIbn Rushd (par al-Ḥaṭṭāb) explique pourquoi Mālik n'y voit pas de mal : « أَنَّ حَاسَّةَ الْبَصَرِ لَا تَعَلُّقَ لَهَا بِشَيْءٍ مِنْ فَرَائِضِ الصَّلَاةِ وَلَا سُنَّتِهَا وَلَا فَضَائِلِهَا ». Ceux qui le réprouvent comme imam attitré craignent « أَنَّهُ قَدْ يَتَوَضَّأُ بِمَاءٍ غَيْرِ طَاهِرٍ أَوْ يُصَلِّي بِثَوْبٍ نَجِسٍ ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "« لَا بَأْسَ بِاِتِّخَاذِ الْأَعْمَى إمَامًا رَاتِبًا ».", statut: "non_precise" },
+      { auteur: "Ibn Rushd (samāʿ d'Ibn al-Qāsim, par al-Ḥaṭṭāb)", avis: "Les sens n'ont pas de lien avec la prière, « حَاشَا السَّمْعَ وَالْبَصَرَ » ; le sourd « لَا يَنْبَغِي أَنْ يُتَّخَذَ إمَامًا رَاتِبًا », car il peut oublier, on lui dit « subḥāna Llāh » et il n'entend pas.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (par Ibn Rushd, cité par al-Ḥaṭṭāb)", avis: "Il est réprouvé de prendre l'aveugle comme imam attitré (« وَإِنَّمَا كُرِهَ أَنْ يُتَّخَذَ الْأَعْمَى إمَامًا رَاتِبًا مَنْ كَرِهَهُ »).", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (par al-Dasūqī)", avis: "« وَقِيلَ إنَّ إمَامَةَ الْأَعْمَى الْمُسَاوِي الْفَضْلَ لِلْبَصِيرِ أَفْضَلُ لِأَنَّهُ أَخْشَعُ ».", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (par al-Dasūqī)", avis: "« وَقِيلَ إنَّهُمَا سِيَّانِ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : permis, mais à mérite égal l'imam voyant vaut mieux (al-Dardīr ; al-Dasūqī : « وَهَذَا هُوَ الْمُعْتَمَدُ »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Farḥūn (al-Alghāz, par al-Ḥaṭṭāb) : l'aveugle devenu sourd peut diriger la prière, mais ne peut pas suivre un imam, « لِأَنَّهُ لَا يَهْتَدِي إلَى أَفْعَالِ الْإِمَامِ », sauf si quelqu'un l'avertit ; il précise : « هَذَا عَلَى قَوَاعِدِ … الْمَذْهَبِ، وَلَمْ أَنْقُلْهُ ».",
+      "Ibn Rushd (par al-Ḥaṭṭāb) : le manque d'un membre, lui, touche la prière ; d'où la divergence sur l'imāmat du manchot et du paralysé (« الْأَقْطَعِ وَالْأَشَلِّ »).",
+      "Al-Kharashī : c'est permis « مِنْ غَيْرِ كَرَاهَةٍ », car le Prophète a confié à Ibn Umm Maktūm, à Médine, la direction de la prière pendant ses expéditions, plus de dix fois."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr (« بِمَرْجُوحِيَّةٍ ») et al-Kharashī (« لِأَنَّ إمَامَةَ الْبَصِيرِ أَفْضَلُ عَلَى الرَّاجِحِ ») : permis, le voyant étant préférable ; al-ʿAdawī cite, comme al-Dasūqī, les deux autres avis (l'aveugle meilleur ; les deux égaux).",
+      "Point à comparer — l'aveugle comme imam attitré : un avis rapporté par Ibn Rushd (par al-Ḥaṭṭāb) le réprouve ; Mālik (Mudawwana, par al-Mawwāq) : « لَا بَأْسَ »."
+    ],
+    exemple: "Dans une petite mosquée, l'homme le plus savant du quartier est aveugle. Les fidèles peuvent le prendre comme imam attitré ; s'il y avait un voyant de même mérite, le voyant serait préférable.",
+    erreurs_frequentes: [
+      "Croire que la prière derrière un aveugle est nulle ou à refaire.",
+      "Croire qu'un aveugle ne peut pas être imam attitré.",
+      "Croire que l'aveugle est toujours préférable parce qu'il est plus recueilli."
+    ],
+    termes: [
+      { ar: "رَاتِب", translit: "râtib", def: "Imam attitré d'une mosquée." }
+    ],
+    quiz: [
+      { q: "Peut-on suivre un imam aveugle ?", choix: ["Oui, c'est permis", "Non, la prière est nulle", "Seulement en voyage", "Seulement pour les surérogatoires"], bonne: 0, explication: "« وَجَازَ اقْتِدَاءٌ بِأَعْمَى »." },
+      { q: "À mérite égal, quel imam est préférable selon l'avis retenu ?", choix: ["L'aveugle, plus recueilli", "Les deux sont égaux", "Le voyant", "Le plus âgé"], bonne: 2, explication: "Al-Dasūqī : « أَشَدُّ تَحَفُّظًا مِنْ النَّجَاسَاتِ وَهَذَا هُوَ الْمُعْتَمَدُ »." },
+      { q: "Pourquoi Mālik ne voit-il pas de mal à prendre un aveugle comme imam attitré, selon Ibn Rushd ?", choix: ["Les aveugles savent mieux le Coran", "La cécité est rare", "Les fidèles le demandent souvent", "La vue ne touche aucune obligation, sunna ou vertu de la prière"], bonne: 3, explication: "« أَنَّ حَاسَّةَ الْبَصَرِ لَا تَعَلُّقَ لَهَا بِشَيْءٍ مِنْ فَرَائِضِ الصَّلَاةِ »." },
+      { q: "Mise en situation : un aveugle est aussi devenu sourd. Peut-il prier derrière un imam, selon Ibn Farḥūn (par al-Ḥaṭṭāb) ?", choix: ["Oui, sans condition", "Non, sauf si quelqu'un l'avertit des gestes de l'imam", "Oui, s'il est au premier rang", "Non, même avec quelqu'un pour l'avertir"], bonne: 1, explication: "« إلَّا أَنْ يَكُونَ مَعَهُ مِنْ يُنَبِّهُهُ عَلَى ذَلِكَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "113–114" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 333 (Shamela 21604, page 332) ; témoins : al-Kharashī et al-ʿAdawī (91/385–386) ; al-Mawwāq (21611/606)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-18",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 18,
+    titre: "Suivre un imam d'une autre école sur les questions de détail",
+    titre_ar: "وَمُخَالِفٌ فِي الْفُرُوعِ",
+    objectif: "Savoir si un malikite peut prier derrière un imam d'une autre école, et selon quelle école on juge la validité.",
+    matn: "وَمُخَالِفٌ فِي الْفُرُوعِ",
+    regle_pratique: "On peut prier derrière un imam d'une autre école (shāfiʿite, ḥanafite…) sur les questions de détail, même s'il fait une chose qui, chez nous, annulerait la prière ; mais les conditions propres au fait de suivre un imam se jugent selon l'école du suiveur.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Al-Dasūqī, d'après son maître al-ʿAdawī : si l'imam ḥanafite omet le redressement après l'inclinaison, ou sort de la prière par un acte étranger, la prière du suiveur malikite est nulle."
+    },
+    explication: "Est permis de suivre un imam qui diverge dans les questions de détail « الظَّنِّيَّةِ كَشَافِعِيٍّ وَحَنَفِيٍّ » (al-Dardīr), « وَلَوْ أَتَى بِمُنَافٍ لِصِحَّةِ الصَّلَاةِ كَمَسْحِ بَعْضِ الرَّأْسِ أَوْ مَسِّ ذَكَرٍ ».\n\nLa règle : « لِأَنَّ مَا كَانَ شَرْطًا فِي صِحَّةِ الصَّلَاةِ فَالتَّعْوِيلُ فِيهِ عَلَى مَذْهَبِ الْإِمَامِ وَمَا كَانَ شَرْطًا فِي صِحَّةِ الِاقْتِدَاءِ فَالْعِبْرَةُ بِمَذْهَبِ الْمَأْمُومِ ». D'où : « فَلَا تَصِحُّ خَلْفَ مُعِيدٍ وَلَا مُتَنَفِّلٍ وَلَا مُفْتَرِضٍ بِغَيْرِ صَلَاةِ الْمَأْمُومِ ».\n\nAl-Dasūqī : la « condition » est ce qui est hors de la prière ; pour un pilier, « فَالْعِبْرَةُ فِيهِ بِمَذْهَبِ الْمَأْمُومِ ».",
+    aqwal: [
+      { auteur: "La Mudawwana, livre de l'oubli (par al-Ḥaṭṭāb, avec le commentaire d'Ibn Nājī)", avis: "Celui qui prie derrière un imam qui fait la prosternation de l'oubli pour un manque après le salut : « فَلَا يُخَالِفْهُ » ; Ibn Nājī : l'original ajoute « لِأَنَّ الْخِلَافَ أَشَدُّ ».", statut: "non_precise" },
+      { auteur: "Ibn Nājī (par al-Ḥaṭṭāb)", avis: "« وَيَقُومُ عِنْدِي مِنْ قَوْلِهَا إنَّ صَلَاةَ الْمَالِكِيِّ خَلْفَ الشَّافِعِيِّ جَائِزَةٌ، وَلَوْ رَآهُ يَفْعَلُ خِلَافَ مَذْهَبِهِ ».", statut: "non_precise" },
+      { auteur: "Le maître d'Ibn Nājī, d'après ʿIzz al-Dīn ibn ʿAbd al-Salām (par al-Ḥaṭṭāb)", avis: "Permis seulement « مِنْ حَيْثُ لَا يَرَاهُ، وَأَمَّا مَعَ الرُّؤْيَةِ فَلَا ».", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (ʿUtbiyya, par al-Ḥaṭṭāb d'après al-Dhakhīra)", avis: "« لَوْ عَلِمْت أَنَّ أَحَدًا يَتْرُكُ الْقِرَاءَةَ فِي الْأَخِيرَتَيْنِ لَمْ أُصَلِّ خَلْفَهُ ».", statut: "non_precise" },
+      { auteur: "Ashhab (chez Ibn Saḥnūn, par al-Ḥaṭṭāb)", avis: "Derrière qui ne voit pas d'ablution après le toucher du sexe, « لَا شَيْءَ عَلَيْهِ بِخِلَافِ الْقُبْلَةِ يُعِيدُ أَبَدًا ».", statut: "non_precise" },
+      { auteur: "Saḥnūn (par al-Ḥaṭṭāb)", avis: "« يُعِيدُ فِيهِمَا فِي الْوَقْتِ ».", statut: "non_precise" },
+      { auteur: "L'auteur d'al-Ṭirāz (Sanad, par al-Ḥaṭṭāb et al-Kharashī)", avis: "« مَتَى تَحَقَّقَ فِعْلُهُ لِلشَّرَائِطِ جَازَ الِاقْتِدَاءُ بِهِ، وَإِنْ كَانَ لَا يَعْتَقِدُ وُجُوبَهَا، وَإِلَّا لَمْ تَجُزْ ».", statut: "non_precise" },
+      { auteur: "Al-Māzirī (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Il rapporte l'unanimité sur la validité de la prière derrière celui qui diverge dans les questions de détail (« وَنَقَلَ الْمَازِرِيُّ الْإِجْمَاعَ عَلَى صِحَّةِ الِاقْتِدَاءِ بِالْمُخَالِفِ فِي الْفُرُوعِ الظَّنِّيَّةِ », al-Mawwāq) ; elle n'est refusée « فِيمَا عُلِمَ خَطَؤُهُ كَنَقْضِ قَضَاءِ الْقَاضِي » (al-Ḥaṭṭāb).", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis, même si l'imam fait ce qui annulerait la prière selon le suiveur ; les conditions de validité de la prière se jugent selon l'école de l'imam, celles du fait de le suivre (et, selon al-Dasūqī, les piliers) selon l'école du suiveur (al-Dardīr ; al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb renvoie à al-Qarāfī (76e « farq »), qui permet de prier derrière celui qui diverge, même si on le voit faire autrement que sa propre école (« أَجَازَ الصَّلَاةَ خَلْفَ الْمُخَالِفِ، وَإِنْ رَآهُ يَفْعَلُ مَا يُخَالِفُ »).",
+      "Sanad (par al-Ḥaṭṭāb) : le shāfiʿite qui essuie toute sa tête peut être suivi, même s'il tient cela pour une sunna ; non celui qui dirige la prière obligatoire avec l'intention d'une surérogatoire, ou qui essuie ses pieds.",
+      "Al-Dasūqī : le malikite peut donc prier le ẓuhr derrière un shāfiʿite après l'entrée du temps du ʿaṣr, la prière étant la même et le suiveur la tenant pour accomplie à temps (« كَمَا فِي كَبِيرِ خش », al-Kharashī).",
+      "ʿIyāḍ (par al-Mawwāq) : Abū l-Maʿālī al-Juwaynī, shāfiʿite, fit passer devant lui ʿAbd al-Ḥaqq al-Ṣiqillī, qui dirigea la prière."
+    ],
+    divergences: [
+      "Concordance — Ibn al-Qāsim (« لَمْ أُصَلِّ خَلْفَهُ ») : al-Dasūqī le cite « وَفِي ح عَنْ ابْنِ الْقَاسِمِ » (al-Ḥaṭṭāb) « نَقَلَهُ مِنْ الذَّخِيرَةِ », comme al-Ḥaṭṭāb (« رَجُلًا » chez al-Dasūqī, « أَحَدًا » chez al-Ḥaṭṭāb).",
+      "Divergence — ce qui se juge selon l'école de l'imam. Al-Dardīr : la validité de la prière selon l'imam, le fait de le suivre selon le suiveur ; al-Dasūqī y ajoute les piliers, jugés selon le suiveur. Sanad (par al-Ḥaṭṭāb) : l'imam doit accomplir effectivement les conditions (« مَتَى تَحَقَّقَ فِعْلُهُ لِلشَّرَائِطِ »). Ibn Nājī et al-Qarāfī (par al-Ḥaṭṭāb) : permis même si on le voit faire contre son école. Al-Kharashī : la règle d'al-ʿAwfī (celle d'al-Dardīr) ne doit pas être tenue pour contraire à l'école ; al-ʿAdawī : « بَلْ هُوَ الْمَذْهَبُ أَيْ: الرَّاجِحُ »."
+    ],
+    exemple: "En voyage, Yanis prie derrière un imam shāfiʿite qui n'essuie qu'une partie de sa tête aux ablutions. Sa prière est valide : la validité de la prière de l'imam se juge selon l'école de l'imam.",
+    erreurs_frequentes: [
+      "Croire qu'un malikite ne peut prier que derrière un malikite.",
+      "Croire que tout se juge selon l'école de l'imam, même les conditions du fait de le suivre (faire l'obligatoire derrière un imam qui fait une surérogatoire).",
+      "Croire que voir l'imam faire autrement que notre école annule toujours la prière."
+    ],
+    termes: [
+      { ar: "فُرُوع", translit: "fouroûʿ", def: "Questions de détail de la Loi, établies par des preuves probables, sur lesquelles les écoles divergent (al-Dardīr : « الظَّنِّيَّةِ »)." },
+      { ar: "مُعِيد", translit: "mouʿîd", def: "Celui qui refait une prière déjà faite (ici, pour le mérite du groupe)." },
+      { ar: "مُتَنَفِّل", translit: "moutanaffil", def: "Celui qui fait une prière surérogatoire." }
+    ],
+    quiz: [
+      { q: "Prier derrière un imam shāfiʿite ou ḥanafite : quel jugement ?", choix: ["C'est interdit", "C'est réprouvé", "La prière est à refaire", "C'est permis"], bonne: 3, explication: "Al-Dardīr : les questions de détail « الظَّنِّيَّةِ كَشَافِعِيٍّ وَحَنَفِيٍّ »." },
+      { q: "Selon quelle école juge-t-on les conditions de validité de la prière de l'imam ?", choix: ["Celle du suiveur", "Celle de l'imam", "Celle de la majorité des fidèles", "Celle du pays"], bonne: 1, explication: "« فَالتَّعْوِيلُ فِيهِ عَلَى مَذْهَبِ الْإِمَامِ »." },
+      { q: "Et une condition du fait de suivre l'imam (même prière, pas d'obligatoire derrière une surérogatoire) ?", choix: ["Selon l'école du suiveur", "Selon l'école de l'imam", "Selon l'avis le plus facile", "Elle ne compte pas"], bonne: 0, explication: "« وَمَا كَانَ شَرْطًا فِي صِحَّةِ الِاقْتِدَاءِ فَالْعِبْرَةُ بِمَذْهَبِ الْمَأْمُومِ »." },
+      { q: "Mise en situation : un malikite prie derrière un ḥanafite qui ne se redresse pas après l'inclinaison. Que dit al-Dasūqī, d'après al-ʿAdawī ?", choix: ["La prière est valide", "Elle est réprouvée mais valide", "La prière du malikite est nulle", "Il suffit d'une prosternation de l'oubli"], bonne: 2, explication: "« وَإِنْ تَرَكَ الْإِمَامُ الْحَنَفِيُّ الرَّفْعَ مِنْ الرُّكُوعِ … كَانَتْ صَلَاةُ مَأْمُومِهِ الْمَالِكِيِّ بَاطِلَةً »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "114" },
+    alertes: [
+      "Al-Ḥaṭṭāb ouvre par « قَالَ فِي بَابِ السَّهْوِ مِنْ كِتَابِ الصَّلَاةِ الثَّانِي » sans nommer l'ouvrage ; la suite (« زَادَ فِي الْأُمِّ ») montre qu'il s'agit de la Mudawwana commentée par Ibn Nājī. Alerte non bloquante.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 333 (Shamela 21604, page 332) ; témoins : al-Kharashī et al-ʿAdawī (91/385–386) ; al-Mawwāq (21611/607)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-19",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 19,
+    titre: "Suivre un imam qui prononce mal certaines lettres",
+    titre_ar: "وَأَلْكَنُ",
+    objectif: "Savoir si l'on peut prier derrière un imam qui ne prononce pas bien certaines lettres.",
+    matn: "وَأَلْكَنُ",
+    regle_pratique: "On peut suivre un imam qui, par un défaut naturel, ne prononce pas correctement certaines lettres ; la prière derrière lui n'est pas à refaire, mais selon Ibn Rushd c'est réprouvé s'il y a un autre imam convenable.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Ibn Rushd (par al-Dasūqī) : « لَا يُعِيدُ مَأْمُومُهُ اتِّفَاقًا »."
+    },
+    explication: "Est permis à celui qui prononce bien de suivre un imam « أَلْكَنَ » (al-Dardīr) : « وَهُوَ مَنْ لَا يَسْتَطِيعُ إخْرَاجَ بَعْضِ الْحُرُوفِ مِنْ مَخَارِجِهَا لِعُجْمَةٍ أَوْ غَيْرِهَا », qu'il ne prononce pas la lettre du tout ou la prononce changée, « كَأَنْ يَجْعَلَ اللَّامَ ثَاءً مُثَلَّثَةً أَوْ تَاءً مُثَنَّاةً أَوْ يَجْعَلَ الرَّاءَ لَامًا ».\n\nAl-Dasūqī : il s'agit de celui qui en est incapable par nature (« لِعَجْزِهِ طَبْعًا عَنْ التَّعَلُّمِ ») ; la divergence sur celui qui ne distingue pas le ḍād du ẓāʾ concerne celui qui peut apprendre. Al-Kharashī : même si le défaut touche la Fātiḥa, « وَهُوَ الصَّحِيحُ ».",
+    aqwal: [
+      { auteur: "Mālik (al-Majmūʿa, par al-Lakhmī, cité dans at-Tawḍīḥ ; par al-Dasūqī d'après Bannānī)", avis: "« إجَازَةَ ذَلِكَ ابْتِدَاءً » ; Ibn ʿArafa a mis la permission en tête, « وَهَذَا يَدُلُّ عَلَى رُجْحَانِهِ ».", statut: "rajih" },
+      { auteur: "Al-Jallāb (par al-Dasūqī)", avis: "« وَحَكَى فِي الْجَلَّابِ أَيْضًا الْجَوَازَ ».", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī (par al-Dasūqī)", avis: "« الْجَوَازَ فِي قَلِيلِ اللُّكْنَةِ وَالْكَرَاهَةَ فِي بَيِّنِهَا ».", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq et al-Dasūqī)", avis: "Pas de répétition, sans divergence, « وَإِنْ كَانَ الِائْتِمَامُ بِهِمْ مَكْرُوهًا إلَّا أَنْ لَا يُوجَدَ مَنْ لَا يَرْضَى سِوَاهُمْ » (al-Mawwāq) ; « وَتُكْرَهُ إمَامَتُهُ مَعَ وُجُودِ مَرْضِيٍّ غَيْرِهِ » (al-Dasūqī).", statut: "non_precise" },
+      { auteur: "Abū Muḥammad (par al-Mawwāq)", avis: "Celui qui prononce le rāʾ comme un ghayn léger : « إمَامَتَهُ صَحِيحَةٌ؛ لِأَنَّهُ لَيْسَ فِي ذَلِكَ إحَالَةٌ مَعْنًى ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis (al-Dardīr) ; al-Dasūqī, d'après Bannānī : Ibn ʿArafa met la permission en tête, ce qui indique qu'elle est l'avis le plus fort.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : « ظَاهِرُ كَلَامِ الْمُصَنِّفِ أَنَّ إمَامَتَهُ جَائِزَةٌ مِنْ غَيْرِ كَرَاهَةٍ », alors qu'Ibn Rushd la dit réprouvée (passage antérieur de Mawāhib, non relu dans cette unité).",
+      "Al-Kharashī : le mot couvre plusieurs défauts : celui qui répète le tāʾ (« التَّمْتَامَ »), celui qui change le lām (« وَالْأَرَتَّ »), celui qui change une lettre en une autre (« وَالْأَلْثَغَ »), celui dont la parole ressemble à celle d'un non-Arabe, celui qui parle du nez, etc.",
+      "Ibn Rushd (par al-Mawwāq) : « الْأَلْكَنُ الَّذِي لَا تَتَبَيَّنُ قِرَاءَتُهُ » ; le non-Arabe est celui qui « لَا يُفَرِّقُ بَيْنَ الضَّادِ وَالظَّاءِ وَالسِّينِ وَالصَّادِ »."
+    ],
+    divergences: [
+      "Divergence — réprouvé ou non. Al-Ḥaṭṭāb : la lettre de Khalīl permet sans réprobation, Ibn Rushd réprouve. Al-Dasūqī, d'après Bannānī : Ibn Rushd « وَتُكْرَهُ إمَامَتُهُ مَعَ وُجُودِ مَرْضِيٍّ غَيْرِهِ », « لَكِنَّ ابْنَ عَرَفَةَ قَدْ صَدَّرَ بِالْجَوَازِ وَهَذَا يَدُلُّ عَلَى رُجْحَانِهِ » ; Ibn al-ʿArabī distingue le défaut léger (permis) et le défaut net (réprouvé)."
+    ],
+    exemple: "Dans une communauté, un fidèle pieux et savant prononce le rāʾ comme un lām à cause de son accent d'origine, qu'il ne parvient pas à corriger. Il peut diriger la prière ; s'il y a un autre imam convenable, Ibn Rushd juge préférable que ce soit celui-ci.",
+    erreurs_frequentes: [
+      "Croire que la prière derrière lui est à refaire.",
+      "Confondre celui qui ne peut pas apprendre avec celui qui néglige d'apprendre.",
+      "Croire que la permission tombe si le défaut touche la Fātiḥa (al-Kharashī : elle vaut, « وَهُوَ الصَّحِيحُ »)."
+    ],
+    termes: [
+      { ar: "أَلْكَن", translit: "alkan", def: "Celui dont la lecture reste indistincte, par un défaut naturel de la parole (d'après Ibn Rushd)." },
+      { ar: "أَلْثَغ", translit: "althagh", def: "Celui qui change une lettre en une autre, par exemple le sīn en thāʾ ou le rāʾ en ghayn (al-Kharashī)." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce qu'un « alkan » selon al-Dardīr ?", choix: ["Un imam qui récite trop vite", "Celui qui ne peut pas prononcer certaines lettres depuis leur point d'articulation", "Un imam qui ne connaît pas l'arabe", "Celui qui bégaie seulement au début"], bonne: 1, explication: "« وَهُوَ مَنْ لَا يَسْتَطِيعُ إخْرَاجَ بَعْضِ الْحُرُوفِ مِنْ مَخَارِجِهَا »." },
+      { q: "Celui qui l'a suivi doit-il refaire sa prière ?", choix: ["Oui, toujours", "Oui, dans le temps", "Seulement s'il est malikite", "Non, sans divergence selon Ibn Rushd"], bonne: 3, explication: "« لَا يُعِيدُ مَأْمُومُهُ اتِّفَاقًا »." },
+      { q: "Selon al-Dasūqī (d'après Bannānī), pourquoi la permission l'emporte-t-elle ?", choix: ["Khalīl est le dernier auteur", "C'est l'avis d'Ibn Rushd", "Ibn ʿArafa la met en tête", "C'est plus facile"], bonne: 2, explication: "« لَكِنَّ ابْنَ عَرَفَةَ قَدْ صَدَّرَ بِالْجَوَازِ وَهَذَا يَدُلُّ عَلَى رُجْحَانِهِ »." },
+      { q: "Mise en situation : Malik pourrait apprendre à distinguer le ḍād du ẓāʾ, mais ne fait pas l'effort. Est-il visé par cette permission, selon al-Dasūqī ?", choix: ["Non : elle vise celui qui en est incapable par nature", "Oui, comme tout alkan", "Oui, s'il est le plus savant", "Oui, en voyage seulement"], bonne: 0, explication: "« لِعَجْزِهِ طَبْعًا عَنْ التَّعَلُّمِ » ; la divergence vise « فِيمَنْ يَقْدِرُ عَلَى التَّعَلُّمِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "114" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 333 (Shamela 21604, page 332) ; témoins : al-Kharashī et al-ʿAdawī (91/386) ; al-Mawwāq (21611/607)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-19b",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 19,
+    titre: "Suivre celui qui a subi une peine légale, l'impuissant ou le lépreux",
+    titre_ar: "وَمَحْدُودٍ وَعِنِّينٍ وَمُجَذَّمٍ إلَّا أَنْ يَشْتَدَّ فَلْيُنَحَّ",
+    objectif: "Savoir si l'on peut suivre un imam qui a subi une peine légale, un impuissant ou un lépreux.",
+    matn: "وَمَحْدُودٍ وَعِنِّينٍ وَمُجَذَّمٍ إلَّا أَنْ يَشْتَدَّ فَلْيُنَحَّ",
+    regle_pratique: "On peut suivre un imam qui a subi une peine légale, un impuissant ou un lépreux ; mais si la lèpre s'aggrave au point de gêner les autres, il doit être écarté de l'imāmat, et même de la prière en groupe.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Al-Dardīr : le lépreux qui gêne est écarté « وُجُوبًا » ; al-Dasūqī : « فَإِنْ أَبَى أُجْبِرَ عَلَى التَّنْحِيَةِ »."
+    },
+    explication: "Est permis de suivre un imam « مَحْدُودٍ » « بِالْفِعْلِ فِي نَحْوَ شُرْبٍ » (al-Dardīr), un impuissant (« وَهُوَ مَنْ لَا يَنْتَشِرُ ذَكَرُهُ أَوْ مَنْ لَهُ ذَكَرٌ صَغِيرٌ لَا يَتَأَتَّى بِهِ جِمَاعٌ ») et un « مُجَذَّمٍ » (« أَيْ قَامَ بِهِ دَاءُ الْجُذَامِ »), « إلَّا أَنْ يَشْتَدَّ » sa lèpre « بِأَنْ يُؤْذِيَ غَيْرَهُ » : alors « فَلْيُنَحَّ » « وُجُوبًا عَنْ الْإِمَامَةِ وَكَذَا عَنْ الْجَمَاعَةِ ». Al-Dasūqī : il gêne « بِرَائِحَتِهِ ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (riwāya, par al-Mawwāq)", avis: "« لَا بَأْسَ أَنْ يَؤُمَّ مَحْدُودٌ صَلَحَتْ حَالُهُ ».", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (riwāya, par al-Mawwāq)", avis: "« لَا يَؤُمُّ قَاتِلُ عَمْدٍ، وَإِنْ تَابَ ».", statut: "non_precise" },
+      { auteur: "ʿĪsā et Ibn al-Mājishūn (par al-Mawwāq)", avis: "« لَا بَأْسَ بِإِمَامَةِ الْعِنِّينِ ».", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq et al-Kharashī)", avis: "« إمَامَةُ الْمَجْذُومِ جَائِزَةٌ بِلَا خِلَافٍ », sauf si sa lèpre est grave et que ses voisins en souffrent : « فَيَنْبَغِي أَنْ يَتَأَخَّرَ عَنْ الْإِمَامَةِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis ; le lépreux qui gêne est écarté obligatoirement de l'imāmat et du groupe (al-Dardīr ; al-Dasūqī). Pour celui qui a subi une peine, al-Dasūqī : il suffit que sa conduite soit devenue bonne, la peine réparant la faute selon l'avis juste.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : exiger le repentir suppose que les peines servent seulement à dissuader ; « وَالصَّحِيحُ أَنَّهَا جَوَابِرُ », d'où il suffit que sa conduite soit devenue bonne. Celui qui a mérité une peine sans la subir : on peut le suivre si la peine est tombée (pardon de la victime, brigand qui se rend de lui-même) et que sa conduite est bonne ; sinon, non.",
+      "Al-Kharashī : l'impuissance n'est pas, comme la castration, un état visible proche de la féminité ; il ajoute « وَيَنْبَغِي أَنَّ الْبَرَصَ مِثْلُ الْجُذَامِ ».",
+      "Al-Lakhmī (par al-Mawwāq) : le meurtre n'a pas de lien avec la prière ; il valide la prière derrière le meurtrier."
+    ],
+    divergences: [
+      "Divergence — le lépreux qui gêne. Al-Dardīr : écarté « وُجُوبًا ». Ibn Rushd (par al-Mawwāq et al-Kharashī) : « فَيَنْبَغِي أَنْ يَتَأَخَّرَ » ; al-Kharashī : cela « يُفِيدُ عَدَمَ وُجُوبِ تَنَحِّيهِ », contrairement au commentaire « هـ », qui le fait contraindre.",
+      "Divergence — celui qui a subi une peine. Al-Kharashī : permis « إذَا تَابَ وَحَسُنَتْ تَوْبَتُهُ ». Al-Dasūqī : il suffit que sa conduite soit bonne (« وَالصَّحِيحُ أَنَّهَا جَوَابِرُ »). Al-ʿAdawī : « إذْ الرَّاجِحُ أَنَّ الْحُدُودَ جَوَابِرُ », permis qu'il se soit repenti ou non. Ibn Ḥabīb (par al-Mawwāq) exclut le meurtrier volontaire, même repenti."
+    ],
+    exemple: "Un homme a été puni pour avoir bu de l'alcool ; depuis, sa conduite est droite. Il peut diriger la prière. Un fidèle atteint d'une lèpre avancée, dont l'odeur incommode les autres, doit en revanche quitter l'imāmat et la prière en groupe.",
+    erreurs_frequentes: [
+      "Croire que celui qui a subi une peine ne peut plus jamais diriger la prière.",
+      "Croire que l'impuissance empêche d'être imam.",
+      "Croire que le lépreux qui incommode les fidèles peut rester imam."
+    ],
+    termes: [
+      { ar: "حَدّ", translit: "hadd", def: "Peine légale fixée par la Loi." },
+      { ar: "عِنِّين", translit: "ʿinnîn", def: "Impuissant : homme incapable de rapport conjugal." },
+      { ar: "جُذَام", translit: "joudhâm", def: "Lèpre : maladie qui ronge la chair (al-Kharashī)." }
+    ],
+    quiz: [
+      { q: "Peut-on suivre un imam qui a subi une peine légale pour avoir bu ?", choix: ["Non, jamais", "Seulement en voyage", "Oui", "Seulement après dix ans"], bonne: 2, explication: "Al-Dardīr : « مَحْدُودٍ » « بِالْفِعْلِ فِي نَحْوَ شُرْبٍ »." },
+      { q: "Un imam atteint de lèpre : quel jugement en principe ?", choix: ["Il est permis de le suivre", "C'est interdit", "La prière est nulle", "Il faut toujours l'écarter"], bonne: 0, explication: "Ibn Rushd : « إمَامَةُ الْمَجْذُومِ جَائِزَةٌ بِلَا خِلَافٍ »." },
+      { q: "Quand doit-il être écarté, selon al-Dardīr ?", choix: ["Toujours", "Quand sa lèpre s'aggrave au point de gêner les autres", "Quand il est âgé", "Jamais"], bonne: 1, explication: "« إلَّا أَنْ يَشْتَدَّ » … « بِأَنْ يُؤْذِيَ غَيْرَهُ »." },
+      { q: "Mise en situation : le lépreux dont l'odeur incommode les fidèles refuse de s'écarter. Que dit al-Dasūqī ?", choix: ["On le laisse diriger", "Chacun prie seul", "On quitte la mosquée", "On l'y contraint"], bonne: 3, explication: "« فَإِنْ أَبَى أُجْبِرَ عَلَى التَّنْحِيَةِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "333" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Le matn porte « وَمُجَذَّمٍ » (al-Dardīr, al-Kharashī) ; al-Mawwāq a « وَمَجْذُومٍ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 333 (Shamela 21604, page 332) ; témoins : al-Kharashī et al-ʿAdawī (91/386–387) ; al-Mawwāq (21611/607)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-19c",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 19,
+    titre: "Un enfant qui suit un enfant",
+    titre_ar: "وَصَبِيٍّ بِمِثْلِهِ",
+    objectif: "Savoir si un enfant peut diriger la prière d'autres enfants.",
+    matn: "وَصَبِيٍّ بِمِثْلِهِ",
+    regle_pratique: "Un enfant peut diriger la prière d'autres enfants ; un adulte, lui, ne suit pas un enfant.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Al-Dardīr : un pubère ne suit pas l'enfant (« لَا بَالِغٍ بِهِ كَمَا تَقَدَّمَ »)."
+    },
+    explication: "Est permis « اقْتِدَاءُ » d'un « صَبِيٍّ بِمِثْلِهِ » (al-Dardīr), « لَا بَالِغٍ بِهِ كَمَا تَقَدَّمَ ». Al-Dasūqī : « أَيْ لَا اقْتِدَاءُ بَالِغٍ بِهِ أَيْ بِالصَّبِيِّ ». Al-Kharashī : « وَيَجُوزُ لِلصَّبِيِّ أَنْ يَؤُمَّ أَمْثَالَهُ مِنْ الصِّبْيَانِ ».",
+    aqwal: [
+      { auteur: "Samāʿ d'Ibn al-Qāsim (par al-Mawwāq)", avis: "« سَمِعَ ابْنُ الْقَاسِمِ خِفَّةَ إمَامَةِ الصَّبِيِّ بِمِثْلِهِ فِي الْمُكَاتَبِ » : à l'école coranique.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis entre enfants ; non pour un adulte derrière un enfant (al-Dardīr ; al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dardīr renvoie, pour l'adulte, à ce qui a été dit plus haut (« كَمَا تَقَدَّمَ »)."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī, al-Kharashī et le samāʿ d'Ibn al-Qāsim (par al-Mawwāq) : un enfant peut diriger d'autres enfants."
+    ],
+    exemple: "À l'école coranique, en l'absence du maître, les élèves prient le ẓuhr derrière l'un d'eux, un enfant de onze ans. C'est permis. Un adulte de passage ne se joint pas à eux derrière l'enfant.",
+    erreurs_frequentes: [
+      "Croire que la prière d'enfants derrière un enfant ne vaut rien.",
+      "Croire qu'un adulte peut se joindre au groupe derrière l'enfant.",
+      "Croire qu'il faut un adulte pour diriger un groupe d'enfants."
+    ],
+    termes: [
+      { ar: "صَبِيّ", translit: "sabiyy", def: "Enfant qui n'a pas atteint la puberté ; ici, garçon ou fille (al-Dardīr : « ذَكَرٌ أَوْ أُنْثَى »)." }
+    ],
+    quiz: [
+      { q: "Un enfant peut-il diriger la prière d'autres enfants ?", choix: ["Non", "Oui", "Seulement pour les surérogatoires", "Seulement s'il a quinze ans"], bonne: 1, explication: "« وَيَجُوزُ لِلصَّبِيِّ أَنْ يَؤُمَّ أَمْثَالَهُ مِنْ الصِّبْيَانِ » (al-Kharashī)." },
+      { q: "Un adulte peut-il suivre cet enfant, selon al-Dardīr ?", choix: ["Oui", "Oui, s'il est seul", "Non", "Oui, en voyage"], bonne: 2, explication: "« لَا بَالِغٍ بِهِ »." },
+      { q: "Selon le samāʿ d'Ibn al-Qāsim (par al-Mawwāq), où l'imāmat d'un enfant pour ses pareils est-elle jugée légère ?", choix: ["À l'école coranique", "À la mosquée du vendredi", "Pendant le pèlerinage", "Au marché"], bonne: 0, explication: "« خِفَّةَ إمَامَةِ الصَّبِيِّ بِمِثْلِهِ فِي الْمُكَاتَبِ »." },
+      { q: "Mise en situation : dans une colonie, des enfants prient le ʿaṣr derrière l'un d'eux ; un moniteur adulte veut se mettre dans leur rang. Que dit al-Dardīr ?", choix: ["Il le peut", "Il le peut s'il est seul adulte", "Les enfants doivent refaire leur prière", "Il ne suit pas l'enfant"], bonne: 3, explication: "« لَا بَالِغٍ بِهِ » ; al-Dasūqī : « أَيْ لَا اقْتِدَاءُ بَالِغٍ بِهِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "333" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 333 (Shamela 21604, page 332) ; témoins : al-Kharashī (91/387) ; al-Mawwāq (21611/607)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-20",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 20,
+    titre: "Ceux qui sont à droite ou à gauche de l'imam ne rejoignent pas le rang de derrière",
+    titre_ar: "وَعَدَمُ إلْصَاقِ مَنْ عَلَى يَمِينِ الْإِمَامِ أَوْ يَسَارِهِ بِمَنْ حَذْوُهُ",
+    objectif: "Savoir si ceux qui se placent à côté de l'imam doivent se coller au rang de derrière.",
+    matn: "وَعَدَمُ إلْصَاقِ مَنْ عَلَى يَمِينِ الْإِمَامِ أَوْ يَسَارِهِ بِمَنْ حَذْوُهُ",
+    regle_pratique: "Si un groupe est derrière l'imam, ceux qui viennent se placer à sa droite ou à sa gauche peuvent ne pas se coller au rang de derrière ; c'est permis, mais moins bien, car cela coupe les rangs.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Al-Ḥaṭṭāb, d'après al-Ubbī : « وَلَا يَكُونُ ذَلِكَ مَانِعًا مِنْ تَحْصِيلِ فَضِيلَةِ الصَّفِّ »."
+    },
+    explication: "Est permis le « عَدَمُ إلْصَاقِ مَنْ عَلَى يَمِينِ الْإِمَامِ أَوْ » de celui qui est à sa gauche (« يَسَارِهِ بِمَنْ حَذْوَهُ »), c'est-à-dire « أَيْ خَلْفَهُ » (al-Dardīr). Ce permis n'est pas l'égalité : « إذْ الْأَفْضَلُ تَرْكُهُ لِمَا فِيهِ مِنْ تَقْطِيعِ الصُّفُوفِ ».\n\nAl-Dasūqī : un groupe est derrière l'imam, un autre vient à sa droite ou à sa gauche sans se coller à celui de derrière, « فَلَا بَأْسَ بِذَلِكَ » ; de même, ceux de droite et ceux de gauche peuvent ne pas se rejoindre ; « وَالْمُرَادُ بِالْجَوَازِ فِي هَذَا كُلِّهِ خِلَافُ الْأَوْلَى ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "Celui qui entre quand les rangs sont formés se place « حَيْثُ شَاءَ خَلْفَ الْإِمَامِ، أَوْ عَنْ يَسَارِهِ، أَوْ عَنْ يَمِينِهِ » ; un groupe peut se tenir à gauche de l'imam « وَلَا تَلْصَقُ بِالطَّائِفَةِ الَّتِي عَنْ يَمِينِهِ ».", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "« وَهُوَ كَصَفٍّ بُنِيَ عَلَيْهِ ».", statut: "non_precise" },
+      { auteur: "Al-Tūnisī (par Ibn ʿArafa, cité par al-Mawwāq)", avis: "Il l'a critiqué « بِأَنَّهُ تَقْطِيعٌ ».", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par Ibn ʿArafa, cité par al-Mawwāq)", avis: "Il l'entend du cas déjà fait, « وَيُكْرَهُ ابْتِدَاءً ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis, mais moins bien (al-Dardīr : « إذْ الْأَفْضَلُ تَرْكُهُ » ; al-Dasūqī : « خِلَافُ الْأَوْلَى »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : cela n'empêche pas d'obtenir le mérite du rang ; il le rapporte d'al-Ubbī, sur Muslim, « أَظُنُّهُ فِي الْكَلَامِ عَلَى الْمَقْصُورَةِ ».",
+      "Mālik (Mudawwana, par al-Mawwāq) s'étonne de celui qui marche jusqu'à se placer à la hauteur de l'imam (« وَتَعَجَّبَ مَالِكٌ فِيمَنْ قَامَ يَمْشِي حَتَّى يَقِفَ حَذْوَ الْإِمَامِ ») ; « وَكَرِهَ مَالِكٌ أَنْ تُقْطَعَ الصُّفُوفُ وَنَهَى عَنْهُ » (Ibn ʿArafa).",
+      "Al-Kharashī : « يَسَارٌ » se dit avec fatḥa ou kasra sur le yāʾ, la kasra étant la plus correcte."
+    ],
+    divergences: [
+      "Divergence — le degré. Al-Dardīr et al-Dasūqī : permis au sens de « moins bien » (« خِلَافُ الْأَوْلَى لَا الْمُسْتَوِي الطَّرَفَيْنِ »). Al-Kharashī : « وَمَعْنَى الْجَوَازِ هُنَا الْمُضِيُّ إذَا وَقَعَ لَا أَنَّهُ يَجُوزُ ابْتِدَاءً مِنْ غَيْرِ كَرَاهَةٍ », comme Ibn Rushd (par Ibn ʿArafa et al-Mawwāq : « وَيُكْرَهُ ابْتِدَاءً »)."
+    ],
+    exemple: "Le premier rang derrière l'imam est complet ; trois retardataires se placent à la droite de l'imam, à quelque distance du rang. C'est permis, mais il aurait mieux valu ne pas couper les rangs.",
+    erreurs_frequentes: [
+      "Croire que leur prière est nulle.",
+      "Croire qu'ils perdent le mérite du rang (al-Ḥaṭṭāb, d'après al-Ubbī : non).",
+      "Croire que c'est aussi bien que de compléter les rangs."
+    ],
+    termes: [
+      { ar: "صَفّ", translit: "ṣaff", def: "Rang de prière." }
+    ],
+    quiz: [
+      { q: "Un groupe se place à la droite de l'imam sans se coller au rang de derrière : quel jugement selon al-Dardīr ?", choix: ["C'est permis, mais moins bien", "C'est interdit", "C'est recommandé", "La prière est nulle"], bonne: 0, explication: "« وَالْمُرَادُ بِالْجَوَازِ غَيْرُ مُسْتَوَى الطَّرَفَيْنِ … إذْ الْأَفْضَلُ تَرْكُهُ »." },
+      { q: "Pourquoi vaut-il mieux l'éviter ?", choix: ["L'imam ne les voit pas", "C'est réservé aux femmes", "La qibla change", "Cela coupe les rangs"], bonne: 3, explication: "« لِمَا فِيهِ مِنْ تَقْطِيعِ الصُّفُوفِ »." },
+      { q: "Perdent-ils le mérite du rang, selon al-Ḥaṭṭāb (d'après al-Ubbī) ?", choix: ["Oui", "Non", "Seulement le vendredi", "Seulement s'ils sont deux"], bonne: 1, explication: "« وَلَا يَكُونُ ذَلِكَ مَانِعًا مِنْ تَحْصِيلِ فَضِيلَةِ الصَّفِّ »." },
+      { q: "Mise en situation : Nabil entre à la mosquée alors que les rangs sont formés. Que dit Mālik (Mudawwana, par al-Mawwāq) ?", choix: ["Il doit marcher jusqu'à la hauteur de l'imam", "Il attend la fin de la prière", "Il se place où il veut : derrière l'imam, à sa gauche ou à sa droite", "Il prie seul dehors"], bonne: 2, explication: "« قَامَ حَيْثُ شَاءَ خَلْفَ الْإِمَامِ، أَوْ عَنْ يَسَارِهِ، أَوْ عَنْ يَمِينِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "114" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « حَذْوُهُ » ; al-Dardīr, al-Kharashī et al-Mawwāq ont « حَذْوَهُ » (plan, unité 169).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 333–334 (Shamela 21604, pages 332–333) ; témoins : al-Kharashī (91/387) ; al-Mawwāq (21611/607–608)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-21",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 21,
+    titre: "Prier seul derrière un rang",
+    titre_ar: "وَصَلَاةُ مُنْفَرِدٍ خَلْفَ صَفٍّ",
+    objectif: "Savoir si l'on peut prier seul derrière un rang quand on ne trouve pas de place.",
+    matn: "وَصَلَاةُ مُنْفَرِدٍ خَلْفَ صَفٍّ",
+    regle_pratique: "Celui qui ne trouve pas de place dans le rang peut prier seul derrière lui ; s'il pouvait y entrer, c'est réprouvé. Dans les deux cas, il obtient le mérite de la prière en groupe.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "La prière est valide (Mālik : « أَجْزَأَهُ ») ; al-Dasūqī : le mérite du groupe est obtenu dans tous les cas, celui du rang seulement s'il n'y avait pas de place."
+    },
+    explication: "Est permise la « صَلَاةُ مُنْفَرِدٍ خَلْفَ صَفٍّ » « إنْ تَعَسَّرَ عَلَيْهِ الدُّخُولُ فِيهِ وَإِلَّا كُرِهَ وَيَحْصُلُ لَهُ فَضْلُ الْجَمَاعَةِ مُطْلَقًا » (al-Dardīr). Al-Ḥaṭṭāb : Khalīl « يُرِيدُ مَعَ كَرَاهَةِ ذَلِكَ مِنْ غَيْرِ ضَرُورَةٍ », comme le montre la règle de celui qui s'incline avant d'atteindre le rang.\n\nAl-Dasūqī : « وَأَمَّا فَضِيلَةُ الصَّفِّ فَلَا تَحْصُلُ لَهُ إلَّا إذَا صَلَّى خَلْفَهُ لِعَدَمِ فُرْجَةٍ فِيهِ ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "« مَنْ صَلَّى خَلْفَ الصُّفُوفِ وَحْدَهُ أَجْزَأَهُ، وَلَا بَأْسَ أَنْ يُصَلِّيَ كَذَلِكَ ».", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "« مَنْ صَلَّى وَحْدَهُ وَتَرَكَ فُرْجَةً بِالصَّفِّ أَسَاءَ ».", statut: "non_precise" },
+      { auteur: "Mālik (riwāya de Wahb, par al-Mawwāq)", avis: "Celui qui a laissé une place libre : « وَيُعِيدُ أَبَدًا ».", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (par al-Mawwāq, à la suite d'Ibn Rushd)", avis: "« وَالْمَشْهُورُ أَنَّهُ أَسَاءَ وَلَا إعَادَةَ عَلَيْهِ ».", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : permis s'il lui est difficile d'entrer dans le rang, sinon réprouvé ; il obtient le mérite du groupe dans tous les cas (al-Dardīr ; al-Dasūqī).",
+    tarjih_hattab: "Khalīl vise le cas de nécessité : sans nécessité, c'est réprouvé (« يُرِيدُ مَعَ كَرَاهَةِ ذَلِكَ مِنْ غَيْرِ ضَرُورَةٍ »).",
+    tanbihat: [
+      "Al-Kharashī : la suite de Khalīl (« وَلَا يَجْذِبُ ») montre qu'il s'agit de celui qui n'a pas trouvé de place ; dans ce cas, il obtient aussi le mérite du rang, « لِأَنَّهُ كَانَ نَاوِيًا الدُّخُولَ فِيهِ »."
+    ],
+    divergences: [
+      "Divergence — celui qui laisse une place libre dans le rang. Mālik (riwāya de Wahb, par al-Mawwāq) : « وَيُعِيدُ أَبَدًا » ; le mashhūr (par al-Mawwāq) : « أَسَاءَ وَلَا إعَادَةَ عَلَيْهِ » ; al-Dardīr : « وَإِلَّا كُرِهَ »."
+    ],
+    exemple: "À la prière du vendredi, la mosquée est pleine ; Rachid arrive et ne trouve aucune place dans le dernier rang. Il prie seul derrière ce rang : c'est permis, et il a le mérite de la prière en groupe. S'il y avait eu une place, ce serait réprouvé.",
+    erreurs_frequentes: [
+      "Croire que la prière seul derrière le rang est nulle.",
+      "Croire qu'on peut rester derrière alors qu'il y a une place libre dans le rang.",
+      "Croire qu'on perd le mérite de la prière en groupe."
+    ],
+    termes: [
+      { ar: "صَفّ", translit: "ṣaff", def: "Rang de prière." },
+      { ar: "فُرْجَة", translit: "fourja", def: "Vide dans un rang de prière." }
+    ],
+    quiz: [
+      { q: "Prier seul derrière un rang, faute de place : quel jugement ?", choix: ["C'est interdit", "La prière est nulle", "C'est réprouvé", "C'est permis"], bonne: 3, explication: "« إنْ تَعَسَّرَ عَلَيْهِ الدُّخُولُ فِيهِ »." },
+      { q: "Et s'il y avait une place libre dans le rang ?", choix: ["C'est réprouvé", "C'est permis sans réserve", "Il doit rester derrière", "C'est recommandé"], bonne: 0, explication: "« وَإِلَّا كُرِهَ »." },
+      { q: "Obtient-il le mérite de la prière en groupe ?", choix: ["Non, jamais", "Seulement s'il prie à côté de l'imam", "Oui, dans les deux cas", "Seulement le vendredi"], bonne: 2, explication: "« وَيَحْصُلُ لَهُ فَضْلُ الْجَمَاعَةِ مُطْلَقًا »." },
+      { q: "Mise en situation : Hakim a laissé une place libre dans le rang et prié seul derrière. Doit-il refaire sa prière selon le mashhūr ?", choix: ["Oui, toujours", "Non, mais il a mal fait", "Oui, dans le temps", "Non, et il a bien fait"], bonne: 1, explication: "« وَالْمَشْهُورُ أَنَّهُ أَسَاءَ وَلَا إعَادَةَ عَلَيْهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "114" },
+    alertes: [
+      "La phrase « وَالْمَشْهُورُ أَنَّهُ أَسَاءَ وَلَا إعَادَةَ عَلَيْهِ » suit, chez al-Mawwāq, la riwāya de Wahb, sans nom d'auteur ; elle peut prolonger la citation d'Ibn Rushd. Alerte non bloquante.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 334 (Shamela 21604, page 333) ; témoins : al-Kharashī (91/387) ; al-Mawwāq (21611/608)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-21b",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 21,
+    titre: "Ne tirer personne du rang",
+    titre_ar: "وَلَا يَجْذِبُ أَحَدًا وَهُوَ خَطَأٌ مِنْهُمَا",
+    objectif: "Savoir si celui qui prie seul derrière le rang peut en tirer quelqu'un pour prier avec lui.",
+    matn: "وَلَا يَجْذِبُ أَحَدًا وَهُوَ خَطَأٌ مِنْهُمَا",
+    regle_pratique: "Celui qui prie seul derrière le rang ne tire personne du rang pour le mettre avec lui, et celui qu'on tire n'obéit pas ; l'un et l'autre ont tort (c'est réprouvé).",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le passage ne parle pas de nullité."
+    },
+    explication: "« وَلَا يَجْذِبُ » « الْمُنْفَرِدُ خَلْفَ الصَّفِّ » « أَحَدًا » « مِنْ الصَّفِّ وَلَا يُطِيعُهُ الْمَجْذُوبُ » (al-Dardīr). « وَهُوَ » — « أَيْ كُلٌّ مِنْ الْجَذْبِ وَالْإِطَاعَةِ » — « خَطَأٌ مِنْهُمَا », c'est-à-dire « أَيْ مَكْرُوهٌ ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "« وَلَا يَجْذِبَ إلَيْهِ أَحَدًا فَإِنْ جَذَبَهُ أَحَدٌ لِيُقِيمَهُ مَعَهُ فَلَا يَتَّبِعُهُ وَهَذَا خَطَأٌ مِنْ الَّذِي يَفْعَلُهُ وَمِنْ الَّذِي جَبَذَهُ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : réprouvé pour l'un et pour l'autre (al-Dardīr : « أَيْ مَكْرُوهٌ »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : cette défense montre qu'il n'a pas trouvé de place dans le rang (« دَلِيلٌ عَلَى أَنَّهُ لَمْ يَجِدْ مَوْضِعًا فِي الصَّفِّ »).",
+      "Langue : « جَبَذَ » et « جَذَبَ » sont deux formes du même verbe, et non l'une l'inversion de l'autre (al-Kharashī, d'après al-Qāmūs ; al-Dasūqī, d'après Bannānī)."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī et la Mudawwana (par al-Mawwāq) : l'un ne tire pas, l'autre n'obéit pas ; « خَطَأٌ مِنْهُمَا » (al-Dardīr : réprouvé)."
+    ],
+    exemple: "Derrière un rang complet, Walid prie seul. Il ne tire pas par le bras un fidèle du rang pour qu'il prie à côté de lui ; et si quelqu'un le faisait à un autre, celui-ci ne le suivrait pas.",
+    erreurs_frequentes: [
+      "Croire qu'il faut tirer quelqu'un du rang pour ne pas prier seul.",
+      "Croire que celui qu'on tire doit obéir.",
+      "Croire que la prière de l'un ou de l'autre est nulle."
+    ],
+    termes: [
+      { ar: "صَفّ", translit: "ṣaff", def: "Rang de prière." }
+    ],
+    quiz: [
+      { q: "Celui qui prie seul derrière le rang peut-il en tirer quelqu'un ?", choix: ["Oui, c'est recommandé", "Oui, s'il demande d'abord", "Non", "Oui, le vendredi"], bonne: 2, explication: "« وَلَا يَجْذِبُ » « الْمُنْفَرِدُ خَلْفَ الصَّفِّ » « أَحَدًا »." },
+      { q: "Et celui qu'on tire, que fait-il ?", choix: ["Il suit celui qui le tire", "Il ne lui obéit pas", "Il quitte la prière", "Il recommence sa prière"], bonne: 1, explication: "« وَلَا يُطِيعُهُ الْمَجْذُوبُ »." },
+      { q: "Quel est le jugement de cet acte pour les deux, selon al-Dardīr ?", choix: ["Permis", "Recommandé", "Interdit, et la prière est nulle", "Réprouvé"], bonne: 3, explication: "« خَطَأٌ مِنْهُمَا » : « أَيْ مَكْرُوهٌ »." },
+      { q: "Mise en situation : pendant la prière, quelqu'un tire Sofiane par la manche pour qu'il recule prier avec lui. Que fait Sofiane ?", choix: ["Il reste à sa place", "Il recule", "Il arrête sa prière", "Il fait reculer aussi son voisin"], bonne: 0, explication: "Mālik : « فَلَا يَتَّبِعُهُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "334" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 334 (Shamela 21604, page 333) ; témoins : al-Kharashī (91/387) ; al-Mawwāq (21611/608)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-171 */
+  /* FIN-UNITE-172 */
 ]);
