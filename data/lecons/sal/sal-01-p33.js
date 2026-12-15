@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 33 — v33.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 33 — v33.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-13 (ceux dont l'imāmat est réprouvée ; suite de la prière en groupe).
    v33.0 : unité 170 — sal-01-13-05, -05b, -06, -07, -08, -09, -10, -11 (Mawāhib, t. 2, p. 105–107 ; al-Dardīr / al-Dasūqī,
            t. 1, p. 330–331) (2026-12-14) ; nouvelle partie : sal-01-p32.js est figé à ≈ 142 Ko ; 05b d'après al-Dardīr (n° 1164) ;
            témoins : al-Kharashī et al-ʿAdawī (91/382–383), al-Mawwāq (21611/600–602).
+   v33.1 : unité 171 — sal-01-13-12, -13, -14, -15, -15b, -16, -16b, -16c (Mawāhib, t. 2, p. 107–113 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 331–333) (2026-12-15) ; 15b, 16b, 16c d'après al-Dardīr (n° 1164) ;
+           témoins : al-Kharashī et al-ʿAdawī (91/383–385), al-Mawwāq (21611/602–606).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 170 */
@@ -411,6 +414,439 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 331 (Shamela 21604, page 330) ; témoins : al-Kharashī (91/383) ; al-Mawwāq (21611/602)."
     ],
     verification: "verifie"
+  },
+  /* Unité 171 */
+  {
+    id: "sal-01-13-12",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 12,
+    titre: "Un homme qui prie entre des femmes, et l'inverse",
+    titre_ar: "وَصَلَاةُ رَجُلٍ بَيْنَ نِسَاءٍ وَبِالْعَكْسِ",
+    objectif: "Savoir où l'homme et la femme ne doivent pas se placer dans la prière en groupe.",
+    matn: "وَصَلَاةُ رَجُلٍ بَيْنَ نِسَاءٍ وَبِالْعَكْسِ",
+    regle_pratique: "Il est réprouvé qu'un homme prie entre des femmes, et plus encore derrière elles, et qu'une femme prie entre des hommes ; la prière de chacun reste valide.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "La prière reste valide : Mālik : « وَلَا تَفْسُدُ صَلَاةُ أَحَدٍ مِنْهُمْ » (par al-Ḥaṭṭāb)."
+    },
+    explication: "Khalīl range parmi les choses réprouvées « وَصَلَاةُ رَجُلٍ بَيْنَ نِسَاءٍ وَبِالْعَكْسِ ». Al-Dardīr : prier derrière elles l'est plus encore (« وَأَوْلَى خَلْفَهُنَّ ») ; l'inverse est la femme qui prie entre des hommes, « لَا خَلْفَهُمْ ».\n\nAl-Dasūqī : « بَيْنَ نِسَاءٍ » veut dire entre les rangs des femmes, ou à leur hauteur, « بِأَنْ تَكُونَ امْرَأَةٌ عَنْ يَمِينِهِ وَأُخْرَى عَنْ يَسَارِهِ » ; de même pour la femme entre les rangs des hommes.",
+    aqwal: [
+      { auteur: "Mālik (ʿUtbiyya, riwāya de Mūsā d'après Ibn al-Qāsim ; par al-Ḥaṭṭāb, d'après al-Nawādir)", avis: "« وَإِنْ صَلَّى رَجُلٌ خَلْفَ النِّسَاءِ أَوْ امْرَأَةٌ أَمَامَ الرِّجَالِ كَرِهْتُهُ وَلَا تَفْسُدُ صَلَاةُ أَحَدٍ مِنْهُمْ ».", statut: "non_precise" },
+      { auteur: "Al-Shabībī (par al-Ḥaṭṭāb)", avis: "Parmi les choses réprouvées de la prière : l'homme derrière les rangs des femmes, la femme devant les rangs des hommes, « وَصَلَاةُ كُلِّ وَاحِدٍ مِنْهُمْ بِجَنْبِ الْآخَرِ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "La femme qui prie dans un rang d'hommes, un homme à sa droite et un autre à sa gauche : « لَا تَفْسُدُ صَلَاتُهُمْ ».", statut: "non_precise" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Des hommes qui, faute de place à cause du nombre des femmes, ont prié derrière elles : « إنَّهُ لَا تَفْسُدُ صَلَاتُهُمْ » ; Ibn Rushd : « وَهَذَا كُلُّهُ صَحِيحٌ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : réprouvé, et plus encore derrière les femmes (al-Dardīr : « وَأَوْلَى خَلْفَهُنَّ » ; al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : la règle vaut aussi pour la femme qui est une proche parente interdite au mariage (« الْمَرْأَةَ الْمُحْرِمَ ») de l'homme avec qui elle prie.",
+      "Al-Kharashī : la prière n'est nulle ni pour les hommes ni pour la femme, « خِلَافًا لِأَبِي حَنِيفَةَ » ; les deux cas de Khalīl ne se recouvrent pas : un homme seul parmi des femmes, une femme seule parmi des hommes."
+    ],
+    divergences: [
+      "Concordance — réprouvé : Mālik (par al-Ḥaṭṭāb : « كَرِهْتُهُ »), al-Dardīr et al-Kharashī ; la prière reste valide (Mālik : « وَلَا تَفْسُدُ صَلَاةُ أَحَدٍ مِنْهُمْ » ; al-Kharashī : « وَلَا تُفْسِدُ عَلَى الرِّجَالِ صَلَاتَهُمْ »).",
+      "Point à comparer — la place derrière les femmes. Al-Dardīr la juge pire que la place entre elles (« وَأَوْلَى خَلْفَهُنَّ »). Mālik (par al-Mawwāq), pour des hommes qui n'avaient pas de place, dit seulement que leur prière n'est pas nulle (« إنَّهُ لَا تَفْسُدُ صَلَاتُهُمْ »)."
+    ],
+    exemple: "Un jour d'affluence à la mosquée, un homme arrive en retard et trouve une place libre au milieu du rang des femmes. Il est réprouvé qu'il s'y mette ; s'il l'a fait, sa prière est valide.",
+    erreurs_frequentes: [
+      "Croire que la prière de l'homme ou de la femme est nulle.",
+      "Croire que se placer derrière les femmes est permis tant qu'on n'est pas entre elles.",
+      "Croire que la règle ne vaut pas pour une proche parente."
+    ],
+    termes: [
+      { ar: "مَحْرَم", translit: "maḥram", def: "Proche parente qu'on ne peut jamais épouser, par la parenté, l'alliance ou le lait." }
+    ],
+    quiz: [
+      { q: "Un homme qui prie au milieu d'un rang de femmes : quel jugement ?", choix: ["C'est permis", "C'est réprouvé", "C'est interdit, et la prière est nulle", "C'est recommandé en cas de foule"], bonne: 1, explication: "Mālik : « كَرِهْتُهُ وَلَا تَفْسُدُ صَلَاةُ أَحَدٍ مِنْهُمْ »." },
+      { q: "Selon al-Dardīr, que dire de l'homme qui prie derrière les femmes ?", choix: ["Ce n'est pas réprouvé", "Sa prière est nulle", "C'est obligatoire quand il n'y a plus de place", "C'est réprouvé, et plus encore qu'entre elles"], bonne: 3, explication: "« وَأَوْلَى خَلْفَهُنَّ »." },
+      { q: "Une femme qui prie derrière les rangs des hommes : est-ce le cas « inverse » visé par Khalīl ?", choix: ["Non : l'inverse, c'est la femme entre des hommes, pas derrière eux", "Oui, c'est réprouvé", "Oui, et sa prière est nulle", "Seulement le vendredi"], bonne: 0, explication: "Al-Dardīr : « صَلَاةُ امْرَأَةٍ بَيْنَ رِجَالٍ لَا خَلْفَهُمْ »." },
+      { q: "Mise en situation : à la prière de la fête, Youssef se retrouve dans un rang avec une femme à sa droite et une autre à sa gauche. Sa prière est-elle valide ?", choix: ["Non, elle est nulle", "Seulement s'il la refait dans le temps", "Oui, mais c'est réprouvé", "Oui, et sans aucune réprobation"], bonne: 2, explication: "Al-Dasūqī : « بِأَنْ تَكُونَ امْرَأَةٌ عَنْ يَمِينِهِ وَأُخْرَى عَنْ يَسَارِهِ » ; Mālik : « وَلَا تَفْسُدُ صَلَاةُ أَحَدٍ مِنْهُمْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "107" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 331 (Shamela 21604, page 330) ; témoins : al-Kharashī et al-ʿAdawī (91/383) ; al-Mawwāq (21611/602–603)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-13",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 13,
+    titre: "Diriger la prière à la mosquée sans ridāʾ",
+    titre_ar: "وَإِمَامَةٌ بِمَسْجِدٍ بِلَا رِدَاءٍ",
+    objectif: "Savoir quelle tenue est demandée à l'imam qui dirige la prière à la mosquée.",
+    matn: "وَإِمَامَةٌ بِمَسْجِدٍ بِلَا رِدَاءٍ",
+    regle_pratique: "Il est réprouvé que l'imam dirige la prière à la mosquée sans ridāʾ (étoffe posée sur les épaules), même si son vêtement couvre déjà ses épaules ; ailleurs (en voyage, chez soi), l'imam est comme celui qui prie seul : ce n'est réprouvé que si ses épaules sont nues (al-Dasūqī).",
+    qualification: {
+      hukm: "makruh",
+      nature: "adab",
+      effet_si_omis: "Le passage ne parle ni de nullité ni de répétition."
+    },
+    explication: "Est réprouvée la « إمَامَةٌ بِمَسْجِدٍ بِلَا رِدَاءٍ » ; al-Dardīr : un ridāʾ « يُلْقِيهِ عَلَى كَتِفَيْهِ ». Al-Dasūqī : « أَيْ وَلَوْ كَانَتْ أَكْتَافُهُ مَسْتُورَةً بِثَوْبٍ لَابِسٍ لَهُ ».\n\nPour les autres, al-Dasūqī : « وَكُرِهَ لِغَيْرِ الْإِمَامِ تَرْكُ الرِّدَاءِ إذَا كَانَ لَيْسَ عَلَى أَكْتَافِهِ شَيْءٌ » ; sinon ce n'est pas réprouvé, « بَلْ هُوَ خِلَافُ الْأَوْلَى ». L'imam hors de la mosquée (voyage, maison) est comme eux.\n\nAl-Ḥaṭṭāb ne cite ici qu'un passage sur le turban (« قَالَ فِي أَوَّل رَسْمٍ مِنْ كِتَابِ الْجَامِعِ ») : dans les mosquées et les groupes, « فَيُكْرَهُ تَرْكُ الِالْتِحَافِ بِالْعَمَائِمِ فِيهَا ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "« أَكْرَهُ لِأَئِمَّةِ الْمَسَاجِدِ الصَّلَاةُ بِغَيْرِ رِدَاءٍ إلَّا إمَامًا فِي السَّفَرِ وَفِي دَارِهِ، أَوْ بِمَوْضِعٍ اجْتَمَعُوا فِيهِ » ; en voyage ou chez lui : « وَأَحَبُّ إلَيَّ أَنْ يَجْعَلَ عَلَى عَاتِقِهِ عِمَامَةً ».", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (premier rasm du Kitāb al-Jāmiʿ, par al-Ḥaṭṭāb)", avis: "Dans les mosquées et les groupes, il est réprouvé de ne pas s'envelopper du turban ; « وَيُقَالُ إنَّ ذَلِكَ مِنْ بَقَايَا عَمَلِ قَوْمِ لُوطٍ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : réprouvé pour l'imam à la mosquée, même les épaules couvertes (al-Dardīr ; al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī (sur al-Kharashī) : pour le suiveur et celui qui prie seul, ce n'est pas réprouvé, « بَلْ خِلَافُ الْأَوْلَى », de même que pour les imams hors de la mosquée.",
+      "Al-Kharashī renvoie à ce qu'il a dit plus haut de la longueur du ridāʾ (« وَقَدْ تَقَدَّمَ طُولُهُ وَأَقْسَامُهُ ») ; al-Mawwāq renvoie au passage « وَالرِّدَاءِ »."
+    ],
+    divergences: [
+      "Point à comparer — celui qui n'est pas imam. Al-Dasūqī : réprouvé si ses épaules sont nues (« إذَا كَانَ لَيْسَ عَلَى أَكْتَافِهِ شَيْءٌ »), sinon moins bien seulement. Al-ʿAdawī (sur al-Kharashī) : « وَأَمَّا الْمَأْمُومُ وَالْفَذُّ فَلَا يُكْرَهُ بَلْ خِلَافُ الْأَوْلَى », sans cette distinction.",
+      "Point à comparer — al-Ḥaṭṭāb ne cite sur ce segment qu'un passage sur le turban (« تَرْكُ الِالْتِحَافِ بِالْعَمَائِمِ ») ; la règle du ridāʾ vient de la Mudawwana (par al-Mawwāq), d'al-Dardīr et d'al-Dasūqī."
+    ],
+    exemple: "L'imam d'une mosquée dirige la prière du ʿaṣr vêtu d'une longue chemise qui couvre ses épaules, sans rien par-dessus. C'est réprouvé : il lui est demandé de poser une étoffe sur ses épaules. En voyage, avec des compagnons, ce ne serait pas réprouvé.",
+    erreurs_frequentes: [
+      "Croire qu'il suffit que les épaules soient couvertes par le vêtement.",
+      "Croire que la règle vaut de la même façon pour celui qui prie seul.",
+      "Croire que la prière dirigée sans ridāʾ est nulle."
+    ],
+    termes: [
+      { ar: "رِدَاء", translit: "ridâ'", def: "Manteau : pièce d'étoffe posée sur les épaules, par-dessus les autres vêtements." },
+      { ar: "عِمَامَة", translit: "ʿimâma", def: "Turban." }
+    ],
+    quiz: [
+      { q: "L'imam d'une mosquée dirige la prière sans ridāʾ : quel jugement ?", choix: ["C'est réprouvé", "C'est interdit", "C'est permis sans réserve", "La prière est nulle"], bonne: 0, explication: "Khalīl le range parmi les choses réprouvées : « وَإِمَامَةٌ بِمَسْجِدٍ بِلَا رِدَاءٍ »." },
+      { q: "Et si ses épaules sont déjà couvertes par son vêtement ?", choix: ["La réprobation tombe", "C'est quand même réprouvé", "C'est alors interdit", "Il doit refaire la prière"], bonne: 1, explication: "Al-Dasūqī : « أَيْ وَلَوْ كَانَتْ أَكْتَافُهُ مَسْتُورَةً بِثَوْبٍ لَابِسٍ لَهُ »." },
+      { q: "Celui qui prie seul, les épaules couvertes, sans ridāʾ : que dit al-Dasūqī ?", choix: ["C'est réprouvé", "C'est interdit", "Sa prière est nulle", "Ce n'est pas réprouvé, seulement moins bien"], bonne: 3, explication: "« وَإِلَّا فَلَا كَرَاهَةَ بَلْ هُوَ خِلَافُ الْأَوْلَى »." },
+      { q: "Mise en situation : en voyage, Karim dirige ses compagnons sur une aire de repos, sans ridāʾ. Que préfère Mālik (Mudawwana, par al-Mawwāq) ?", choix: ["Qu'il ne dirige pas la prière", "Qu'ils prient chacun seul", "Qu'il pose un turban sur son épaule", "Qu'il refasse la prière"], bonne: 2, explication: "« وَأَحَبُّ إلَيَّ أَنْ يَجْعَلَ عَلَى عَاتِقِهِ عِمَامَةً إذَا كَانَ مُسَافِرًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "107" },
+    alertes: [
+      "Le passage cité par al-Ḥaṭṭāb (auteur non nommé : « قَالَ فِي أَوَّل رَسْمٍ مِنْ كِتَابِ الْجَامِعِ ») porte sur le turban, non sur le ridāʾ ; la règle de la fiche vient d'al-Dardīr, d'al-Dasūqī et de la Mudawwana (par al-Mawwāq). Alerte non bloquante.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 331 (Shamela 21604, page 330) ; témoins : al-Kharashī et al-ʿAdawī (91/383) ; al-Mawwāq (21611/603)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-14",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 14,
+    titre: "L'imam qui prie une surérogatoire à son miḥrāb",
+    titre_ar: "وَتَنَفُّلُهُ بِمِحْرَابِهِ",
+    objectif: "Savoir ce que fait l'imam à sa place une fois la prière en groupe terminée.",
+    matn: "وَتَنَفُّلُهُ بِمِحْرَابِهِ",
+    regle_pratique: "L'imam ne prie pas de surérogatoire à l'endroit où il a dirigé la prière, et n'y reste pas assis dans la posture de la prière : il se déplace, ou change de posture, par exemple en se tournant vers les fidèles.",
+    qualification: {
+      hukm: "makruh",
+      nature: "adab",
+      effet_si_omis: "Le passage ne parle pas de nullité ; on sort de la réprobation en changeant de posture (al-Dardīr : « وَيَخْرُجُ مِنْ الْكَرَاهَةِ بِتَغْيِيرِ هَيْئَتِهِ »)."
+    },
+    explication: "Khalīl : « وَتَنَفُّلُهُ بِمِحْرَابِهِ » ; al-Dardīr : il s'agit de l'imam (« أَيْ الْإِمَامِ »). Al-Ḥaṭṭāb : Khalīl vise aussi le fait d'y rester assis sans prier, comme dit la Risāla : « وَإِذَا سَلَّمَ الْإِمَامُ فَلَا يَثْبُتُ بَعْدَ سَلَامِهِ ». Ibn ʿArafa (par Zarrūq) : « وَيَكْفِي فِي ذَلِكَ تَحْوِيلُ الْهَيْئَةِ ».\n\nAl-Dardīr : est réprouvé de même « جُلُوسُهُ بِهِ عَلَى هَيْئَتِهِ فِي الصَّلَاةِ », à cause du hadith : « كَانَ إذَا صَلَّى - عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ - صَلَاةً أَقْبَلَ عَلَى النَّاسِ بِوَجْهِهِ ». Al-Dasūqī : pour ne pas faire croire qu'il est encore en prière, « فَرُبَّمَا يَقْتَدِي بِهِ ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq, et par al-Dasūqī d'après Bannānī)", avis: "« لَا يَتَنَفَّلُ الْإِمَامُ فِي مَوْضِعِهِ وَلْيَقُمْ عَنْهُ بِخِلَافِ الْفَذِّ وَالْمَأْمُومِ فَلَهُمَا ذَلِكَ ».", statut: "non_precise" },
+      { auteur: "Al-Shabībī (par al-Ḥaṭṭāb)", avis: "La règle vaut que la prière soit suivie ou non d'une surérogatoire, « عَلَى الْمَشْهُورِ خِلَافًا لِبَعْضِهِمْ ».", statut: "mashhur" },
+      { auteur: "Ibn Abī Jamra (par al-Thaʿālibī, cité par al-Ḥaṭṭāb)", avis: "L'imam peut rester assis à sa place s'il tourne son visage vers le groupe, « وَإِنَّ هَذَا هُوَ السُّنَّةُ » ; al-Thaʿālibī : « هُوَ الصَّوَابُ الَّذِي لَا مَحِيدَ عَنْهُ ».", statut: "non_precise" },
+      { auteur: "Al-Madkhal (par al-Ḥaṭṭāb)", avis: "Quitter sa place veut dire changer de posture pour se tourner vers les gens (« وَمَعْنَاهُ أَنَّهُ يُغَيِّرُ هَيْئَتَهُ ») ; rester assis dans la posture de la prière, « وَذَلِكَ بِدْعَةٌ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : réprouvé pour l'imam, de même que rester assis dans la posture de la prière ; il en sort en changeant de posture (al-Dardīr).",
+    tarjih_hattab: "Khalīl vise aussi le fait de rester assis à sa place sans prier (« يُرِيدُ وَجُلُوسُهُ فِيهِ بِلَا صَلَاةٍ »).",
+    tanbihat: [
+      "Al-Madkhal (par al-Ḥaṭṭāb), pour le suiveur : « وَالْمُسْتَحَبُّ فِي حَقِّ الْمَأْمُومِ أَنْ لَا يَتَنَفَّلَ فِي مَوْضِعِهِ الَّذِي صَلَّى فِيهِ الْفَرِيضَةَ » ; s'il ne le fait pas, « فَلَا حَرَجَ ». Al-Ḥaṭṭāb ajoute, par analogie et avec réserve (« فَانْظُرْهُ »), qu'il changerait de place toutes les deux rakʿa.",
+      "Al-Madkhal : chez soi ou en voyage, « فَلَا بَأْسَ بِجُلُوسِهِ فِيهِ وَتَغْيِيرُ الْهَيْئَةِ أَوْلَى ». La Mudawwana (par al-Mawwāq) excepte de même l'imam en voyage ou chez lui : « فَإِنْ شَاءَ تَنَحَّى، أَوْ أَقَامَ ».",
+      "Farʿ (al-Ḥaṭṭāb, d'après Ibn al-Fakhkhār) : le suiveur peut rester assis ou partir, « وَيُكْرَهُ أَنْ يَقُومَ بَعْدَ سَلَامِ الْإِمَامِ لِلنَّافِلَةِ ».",
+      "Les raisons. Al-Kharashī : la crainte de tromper celui qui entre (« خَوْفَ الْإِلْبَاسِ عَلَى الدَّاخِلِ »), celle de l'ostentation, ou parce que l'imam n'a droit à cette place qu'au moment de diriger. Ibn Bashīr (par al-Mawwāq) donne la dernière, et une autre : que celui qui n'entend pas le salut le voie et sache la prière finie.",
+      "Al-Dasūqī : mieux vaut rapporter le pronom à l'imam, « كَمَا فِي شب » (ash-Shabrakhītī) : sa place de prière, « كَانَ بِمَسْجِدٍ أَوْ غَيْرِهِ فِي حَضَرٍ أَوْ سَفَرٍ » ; al-Dardīr l'entend du miḥrāb de la mosquée."
+    ],
+    divergences: [
+      "Divergence — le suiveur qui prie une surérogatoire à la place de sa prière obligatoire. Al-Dasūqī : « وَكَذَا يُكْرَهُ لِلْمَأْمُومِ تَنَفُّلُهُ بِمَوْضِعِ فَرِيضَتِهِ كَذَا فِي ح » (al-Ḥaṭṭāb) « نَقْلًا عَنْ الْمَدْخَلِ », puis, d'après Bannānī (« بْن ») : « لَكِنَّهُ خِلَافُ قَوْلِ الْمُدَوَّنَةِ », qui le permet (« بِخِلَافِ الْفَذِّ وَالْمَأْمُومِ فَلَهُمَا ذَلِكَ »). Al-Ḥaṭṭāb, d'après al-Madkhal : il est seulement recommandé au suiveur de changer de place (« وَالْمُسْتَحَبُّ فِي حَقِّ الْمَأْمُومِ »), et sinon « فَلَا حَرَجَ ».",
+      "Point à comparer — la place de l'imam pendant la prière obligatoire. Al-Dasūqī : « الْمَشْهُورُ أَنَّ الْإِمَامَ يَقِفُ فِي الْمِحْرَابِ حَالَ صَلَاتِهِ الْفَرِيضَةَ كَيْفَ اتَّفَقَ » ; selon un autre avis, il se tient dehors « وَيَسْجُدُ فِيهِ اُنْظُرْ ح » (al-Ḥaṭṭāb). Al-Ḥaṭṭāb ne cite un « mashhūr » sur les miḥrāb qu'à l'intérieur de la citation d'al-Zarkashī (« وَالْمَشْهُورُ الْجَوَازُ بِلَا كَرَاهَةٍ »)."
+    ],
+    exemple: "Après la prière du ẓuhr, l'imam du quartier veut prier ses deux rakʿa surérogatoires. Il quitte sa place, ou se tourne d'abord vers les fidèles ; il ne reste pas assis face à la qibla comme s'il priait encore, pour que le retardataire qui entre ne le suive pas par erreur.",
+    erreurs_frequentes: [
+      "Croire que l'imam doit se lever et sortir aussitôt après le salut.",
+      "Croire que rester à sa place, tourné vers les fidèles, est réprouvé.",
+      "Croire que le suiveur est soumis à la même réprobation que l'imam."
+    ],
+    termes: [
+      { ar: "مِحْرَاب", translit: "mihrâb", def: "Niche de la mosquée où se place l'imam, face à la qibla." },
+      { ar: "تَغْيِيرُ الْهَيْئَةِ", translit: "taghyîrou l-hay'a", def: "Changer de posture après la prière, par exemple en se tournant vers les fidèles ; al-Jazūlī (par al-Mawwāq) explique ainsi le « départ » de l'imam." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce que Khalīl réprouve ici pour l'imam ?", choix: ["Diriger la prière dans le miḥrāb", "Se tourner vers les fidèles après le salut", "Réciter les invocations après la prière", "Prier une surérogatoire à sa place, au miḥrāb"], bonne: 3, explication: "« وَتَنَفُّلُهُ بِمِحْرَابِهِ » ; al-Dardīr : « أَيْ الْإِمَامِ »." },
+      { q: "Comment l'imam sort-il de la réprobation s'il reste à sa place ?", choix: ["En changeant de posture, par exemple en se tournant vers les fidèles", "En récitant le Coran", "En se mettant debout sur place", "Il n'en sort pas : il doit quitter la mosquée"], bonne: 0, explication: "Al-Dardīr : « وَيَخْرُجُ مِنْ الْكَرَاهَةِ بِتَغْيِيرِ هَيْئَتِهِ »." },
+      { q: "Pourquoi, selon al-Dasūqī, est-il réprouvé que l'imam reste assis dans la posture de la prière ?", choix: ["Parce que la place est impure", "Parce qu'il prendrait la place d'un autre", "Pour ne pas faire croire qu'il prie encore, et qu'on le suive", "Parce que c'est un usage shāfiʿite"], bonne: 2, explication: "« لِئَلَّا يُوهِمَ الْغَيْرَ أَنَّهُ فِي صَلَاةٍ فَرُبَّمَا يَقْتَدِي بِهِ »." },
+      { q: "Mise en situation : Bilal a prié derrière l'imam et veut prier une surérogatoire juste après, à sa place. Que dit la Mudawwana (par al-Mawwāq) ?", choix: ["C'est interdit", "Il le peut : la règle vise l'imam", "Sa surérogatoire est nulle", "Il doit d'abord quitter la mosquée"], bonne: 1, explication: "« بِخِلَافِ الْفَذِّ وَالْمَأْمُومِ فَلَهُمَا ذَلِكَ » ; al-Madkhal (par al-Ḥaṭṭāb) lui recommande toutefois de changer de place." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "107–109" },
+    alertes: [
+      "La phrase « وَالْمَشْهُورُ الْجَوَازُ بِلَا كَرَاهَةٍ » sur les miḥrāb est à l'intérieur de la citation d'al-Zarkashī (shāfiʿite), close par « انْتَهَى » : elle n'est pas notée comme mashhūr de l'école malikite. Alerte non bloquante.",
+      "Le farʿ d'Ibn al-Fakhkhār est rapporté par al-Ḥaṭṭāb d'après une note manuscrite (« وَرَأَيْت بِخَطِّ بَعْضِ طَلَبَةِ الْعِلْمِ »). Alerte non bloquante.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 331–332 (Shamela 21604, pages 330–331) ; témoins : al-Kharashī et al-ʿAdawī (91/383–384) ; al-Mawwāq (21611/603–604)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-15",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 15,
+    titre: "Refaire un groupe après l'imam attitré, même s'il le permet",
+    titre_ar: "وَإِعَادَةُ جَمَاعَةٍ بَعْدَ الرَّاتِبِ وَإِنْ أَذِنَ",
+    objectif: "Savoir si un second groupe peut prier dans une mosquée après la prière de son imam attitré.",
+    matn: "وَإِعَادَةُ جَمَاعَةٍ بَعْدَ الرَّاتِبِ وَإِنْ أَذِنَ",
+    regle_pratique: "Dans une mosquée qui a un imam attitré, il est réprouvé qu'un groupe y prie en groupe après lui (ou avant lui), même s'il le permet ; prier en groupe en même temps que lui est interdit. Celui qui prie seul n'est pas visé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le passage ne déclare pas la prière nulle ; al-Dasūqī : la réprobation « لَا يُنَافِي حُصُولَ فَضْلِ الْجَمَاعَةِ » pour ceux qui ont prié en groupe avant ou après l'imam."
+    },
+    explication: "Est réprouvée la reprise d'une prière en groupe après celle de l'imam attitré de la mosquée (al-Dardīr), « وَكَذَا قَبْلَهُ وَحَرُمَ مَعَهُ » ; s'il ne dirige qu'une partie des prières, la règle vaut pour celles qu'il dirige. Et cela même avec sa permission : « وَإِنْ أَذِنَ ».\n\nAl-Dasūqī : même dans la cour de la mosquée (« لِأَنَّ صَحْنَهُ مِثْلُهُ ») ; Khalīl parle de « reprise » par rapport à la prière de l'imam, faite avant (« سَمَّى صَلَاةَ الْجَمَاعَةِ بَعْدَ الرَّوَاتِبِ إعَادَةً بِالنَّظَرِ لِفِعْلِ الْإِمَامِ السَّابِقِ »).\n\nLa raison. Al-Kharashī : « لِأَنَّ لِلشَّرْعِ غَرَضًا فِي تَكْثِيرِ الْجَمَاعَاتِ » : sachant qu'il n'y aura pas de second groupe, les gens se préparent pour le premier. Ibn Yūnus (par al-Mawwāq) : éviter la rancune entre les imams (« مِنْ الشَّحْنَاءِ »), et que les gens d'innovation ne prennent leur propre imam.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "« لَا يَجْمَعُ الصَّلَاةَ فِي مَسْجِدٍ مَرَّتَيْنِ إلَّا أَنْ يَكُونَ مَسْجِدًا لَيْسَ لَهُ إمَامٌ رَاتِبٌ ».", statut: "non_precise" },
+      { auteur: "Khalīl, la Risāla et al-Jallāb (par al-Dasūqī)", avis: "Réprouvé : « جَزَمَ بِالْكَرَاهَةِ تَبَعًا لِلرِّسَالَةِ وَالْجَلَّابِ ».", statut: "non_precise" },
+      { auteur: "Ibn Bashīr, al-Lakhmī et d'autres (par al-Dasūqī ; Ibn Bashīr aussi par al-Mawwāq)", avis: "Interdit (« بِالْمَنْعِ »), « وَهُوَ ظَاهِرُ قَوْلِ الْمُدَوَّنَةِ » ; Ibn Bashīr : « وَنُصُوصُ الْمَذْهَبِ أَنَّهُ لَا يَجُوزُ مُطْلَقًا ».", statut: "non_precise" },
+      { auteur: "Plusieurs savants, selon Abū l-Ḥasan (par al-Dasūqī)", avis: "Permis : « وَنَسَبَ أَبُو الْحَسَنِ الْجَوَازَ لِجَمَاعَةٍ مِنْ أَهْلِ الْعِلْمِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : réprouvé, même avec la permission de l'imam attitré, et de même avant lui ; interdit en même temps que lui (al-Dardīr). Al-Dasūqī rapporte aussi l'avis de l'interdiction.",
+    tarjih_hattab: "Pour les quatre imams de la Mosquée sacrée qui prient l'un après l'autre, al-Ḥaṭṭāb approuve ceux qui l'interdisent (« وَمَا قَالَهُ هَؤُلَاءِ الْأَئِمَّةُ ظَاهِرٌ لَا شَكَّ فِيهِ ») : c'est contraire au but de la prière en groupe ; au maghrib, prié par plusieurs en même temps, « فَلَا يَشُكُّ عَاقِلٌ فِي حُرْمَتِهِ » ; la permission du souverain n'y change rien (« إذْنَ الْإِمَامِ فِي الْمَكْرُوهِ أَوْ الْحَرَامِ لَا يُبِيحُهُ »).",
+    tanbihat: [
+      "Farʿ (al-Ḥaṭṭāb) : les quatre imams de la Mosquée sacrée. Ibn Farḥūn rapporte des fatwas du VIIe siècle qui le permettent, leurs places étant « كَمَسَاجِدَ مُتَعَدِّدَةٍ » et le souverain l'ayant ordonné. Ibn al-Ḥubāb (en 550), Abū Ibrāhīm al-Ghassānī et Jamāl al-Dīn Ibn Ẓahīra l'ont condamné ; Ibn ʿArafa, voyant le maghrib prié par les imams en même temps : « إنَّ ذَلِكَ لَا يَجُوزُ بِإِجْمَاعِ الْمُسْلِمِينَ ».",
+      "Al-Ḥaṭṭāb rapporte que son père jugea illicite, en 932, deux imams avec deux groupes dans une même prière, au même moment, dans une même mosquée ; puis l'imam shāfiʿite dut attendre le salut du ḥanafite au maghrib, « فَخَفَّتْ الْبِدْعَةُ ».",
+      "Ibn Nājī (par al-Ḥaṭṭāb) jugeait clair (« وَاضِحٌ ») le groupement des imams aux quatre côtés de la Mosquée sacrée ; al-Ḥaṭṭāb s'en étonne, car Mālik, dans la Mudawwana, fait prier seuls dans la Mosquée sacrée ceux qui arrivent après le groupe (fiche sal-01-13-16).",
+      "Furūʿ (al-Ḥaṭṭāb) : deux groupes avec deux imams dans une même mosquée : « أَسَاءُوا وَصَحَّتْ صَلَاتُهُمْ » (at-Tawḍīḥ) ; dans un bateau, ceux qui étaient descendus ne refont pas un groupe (samāʿ d'Ashhab ; Ibn Rushd : ce serait diviser le groupe) ; deux imams proches, en même temps, de sorte qu'on ne sait plus lequel suivre (al-Burzulī) : « فَهَذَا لَا يَجُوزُ ».",
+      "Al-Kharashī : celui qui prie seul peut le faire avant ou après l'imam, « مَا لَمْ يُعْلَمْ تَعَمُّدُهُ مُخَالَفَةَ الْإِمَامِ » (al-Lakhmī) ; dans un lieu sans imam attitré, on peut faire plusieurs groupes.",
+      "Ibn Nājī (par al-Dasūqī, d'après Bannānī) : la divergence porte sur le cas où l'imam a prié à son heure habituelle ; s'il a avancé l'heure, ceux qui arrivent « يُعِيدُونَ فِيهِ جَمَاعَةً »."
+    ],
+    divergences: [
+      "Divergence — le degré du jugement. Al-Dardīr suit Khalīl : réprouvé. Al-Dasūqī : « وَعَبَّرَ ابْنُ بَشِيرٍ وَاللَّخْمِيُّ وَغَيْرُهُمَا بِالْمَنْعِ وَهُوَ ظَاهِرُ قَوْلِ الْمُدَوَّنَةِ » ; Abū l-Ḥasan attribue la permission à des savants.",
+      "Divergence — les imams de plusieurs écoles dans une même mosquée, l'un après l'autre. Al-Dasūqī rapporte trois fatwas (réprobation, permission, interdiction), puis : « وَالْقَوْلُ بِالْكَرَاهَةِ اعْتَمَدَهُ عبق » (ʿAbd al-Bāqī az-Zurqānī) « وَاقْتَصَرَ عَلَيْهِ شَارِحُنَا » (al-Dardīr) ; quand l'un prie en même temps que l'autre, « فَهَذَا لَا نِزَاعَ فِي حُرْمَتِهِ ». Al-Ḥaṭṭāb approuve ceux qui l'interdisent même l'un après l'autre (« وَمَا قَالَهُ هَؤُلَاءِ الْأَئِمَّةُ ظَاهِرٌ لَا شَكَّ فِيهِ »).",
+      "Divergence — le mérite du groupe pour ceux qui prient avant ou après l'imam. Al-Dasūqī, d'après son maître al-ʿAdawī : il est obtenu, « خِلَافًا لِمَا فِي عبق » (ʿAbd al-Bāqī az-Zurqānī)."
+    ],
+    exemple: "À la mosquée du quartier, l'imam attitré a dirigé le ʿishāʾ. Cinq amis arrivent après. Il leur est réprouvé de former un nouveau groupe dans la mosquée, même si l'imam leur dit de le faire ; ils sortent prier en groupe ailleurs (fiche sal-01-13-16).",
+    erreurs_frequentes: [
+      "Croire que la permission de l'imam attitré lève la réprobation.",
+      "Croire que la réprobation vise aussi celui qui prie seul.",
+      "Croire qu'elle vaut pour une salle de prière sans imam attitré."
+    ],
+    termes: [
+      { ar: "رَاتِب", translit: "râtib", def: "Imam attitré d'une mosquée." },
+      { ar: "صَحْن", translit: "ṣaḥn", def: "Cour de la mosquée ; pour la seconde prière en groupe, elle compte comme la mosquée (al-Dasūqī)." }
+    ],
+    quiz: [
+      { q: "Un second groupe dans une mosquée, après la prière de son imam attitré : quel jugement, selon Khalīl ?", choix: ["C'est permis", "C'est recommandé", "C'est réprouvé", "C'est obligatoire"], bonne: 2, explication: "« وَإِعَادَةُ جَمَاعَةٍ بَعْدَ الرَّاتِبِ » est rangée parmi les choses réprouvées." },
+      { q: "Et si l'imam attitré le permet ?", choix: ["La réprobation tombe", "Cela devient recommandé", "Cela devient obligatoire", "C'est toujours réprouvé"], bonne: 3, explication: "« وَإِنْ أَذِنَ »." },
+      { q: "Former un groupe en même temps que celui de l'imam attitré : quel jugement, selon al-Dardīr ?", choix: ["C'est réprouvé", "C'est interdit", "C'est permis", "C'est recommandé"], bonne: 1, explication: "« وَكَذَا قَبْلَهُ وَحَرُمَ مَعَهُ »." },
+      { q: "Mise en situation : Ali arrive seul après la prière de l'imam attitré et prie seul dans la mosquée. Est-ce réprouvé ?", choix: ["Non, sauf s'il voulait se démarquer de l'imam exprès", "Oui, toujours", "Oui, il doit sortir", "Sa prière est nulle"], bonne: 0, explication: "Al-Kharashī : « مَا لَمْ يُعْلَمْ تَعَمُّدُهُ مُخَالَفَةَ الْإِمَامِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "109–113" },
+    alertes: [
+      "Le long farʿ d'al-Ḥaṭṭāb sur les quatre imams de la Mosquée sacrée (p. 109–112) est résumé : seuls les avis, leurs auteurs et ses conclusions sont repris. Alerte non bloquante.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 332 (Shamela 21604, page 331) ; témoins : al-Kharashī et al-ʿAdawī (91/384) ; al-Mawwāq (21611/604–605)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-15b",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 15,
+    titre: "L'imam attitré peut réunir son groupe si un autre l'a fait avant lui",
+    titre_ar: "وَلَهُ الْجَمْعُ إنْ جَمَعَ غَيْرُهُ قَبْلَهُ إنْ لَمْ يُؤَخِّرْ كَثِيرًا",
+    objectif: "Savoir quand l'imam attitré peut refaire la prière en groupe après un groupe formé sans lui.",
+    matn: "وَلَهُ الْجَمْعُ إنْ جَمَعَ غَيْرُهُ قَبْلَهُ إنْ لَمْ يُؤَخِّرْ كَثِيرًا",
+    regle_pratique: "Si un groupe a prié dans la mosquée avant l'imam attitré, sans sa permission, l'imam peut, en arrivant, prier à nouveau en groupe, à condition de ne pas avoir beaucoup tardé ; s'il avait donné la permission, ou s'il a tardé au point de gêner les fidèles, cela lui est réprouvé.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le passage ne parle pas de nullité ; dans le cas contraire (permission donnée, ou grand retard), c'est réprouvé pour l'imam (al-Dardīr)."
+    },
+    explication: "L'imam attitré a le droit de réunir le groupe « إنْ جَمَعَ غَيْرُهُ قَبْلَهُ بِغَيْرِ إذْنِهِ », s'il n'a pas tardé « عَنْ عَادَتِهِ » beaucoup (al-Dardīr). Sinon : « فَإِنْ أَذِنَ لِأَحَدٍ أَنْ يُصَلِّيَ مَكَانَهُ أَوْ أَخَّرَ عَنْ عَادَتِهِ تَأْخِيرًا كَثِيرًا يَضُرُّ بِالْمُصَلِّينَ فَجَمَعُوا كُرِهَ لَهُ الْجَمْعُ حِينَئِذٍ ».\n\nAl-Kharashī : c'est une précision apportée à la règle précédente (« وَهَذَا فِي الْحَقِيقَةِ اسْتِدْرَاكٌ ») ; celui qui a dirigé avant lui peut être « مِنْ مُؤَذِّنٍ وَنَحْوِهِ » ; si l'imam a permis, son droit n'est plus à respecter (« لِسُقُوطِ مُرَاعَاةِ حَقِّهِ »).",
+    aqwal: [
+      { auteur: "Mudawwana (par al-Mawwāq)", avis: "« إذَا جَمَعَ قَوْمٌ فِي مَسْجِدٍ وَلَمْ يَحْضُرْ الْإِمَامُ فَلَهُ إذَا جَاءَ أَنْ يَجْمَعَ ».", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par Abū l-Ḥasan, cité par al-Dasūqī)", avis: "Même si celui qui a dirigé remplace d'habitude l'imam absent, s'il a prié à l'heure habituelle de l'imam ou peu après, « كَانَ لِلْإِمَامِ أَنْ يُعِيدَ الصَّلَاةَ لِأَنَّ هَذِهِ مُسَابَقَةٌ وَتَعَدٍّ مِنْهُ ».", statut: "non_precise" },
+      { auteur: "Al-Istidhkār (par al-Mawwāq)", avis: "« إذَا خِيفَ فَوْتُ وَقْتِ الصَّلَاةِ الْمُخْتَارِ لَمْ يُنْتَظَرْ الْإِمَامُ، وَإِنْ كَانَ فَاضِلًا جِدًّا ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : l'imam attitré peut refaire la prière en groupe s'il n'a pas donné la permission et n'a pas beaucoup tardé ; sinon, c'est réprouvé pour lui (al-Dardīr ; al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : c'est vrai même si celui qui a dirigé a l'habitude de remplacer l'imam quand il est absent (« مِنْ عَادَتِهِ النِّيَابَةُ عِنْدَ غَيْبَتِهِ »).",
+      "Al-Dasūqī : la permission dont parle la fiche précédente (« هَذَا إذَا لَمْ يَأْذَنْ الرَّاتِبُ ») vaut pour un groupe avant lui comme après lui."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī et la Mudawwana (par al-Mawwāq) : l'imam qui arrive peut prier en groupe ; al-Dardīr et al-Kharashī ajoutent les deux limites, la permission donnée et le grand retard (al-Kharashī : « إلَّا أَنْ يُؤَخِّرَ كَثِيرًا بِحَيْثُ يَضُرُّ بِهِمْ انْتِظَارُهُ »)."
+    ],
+    exemple: "L'imam attitré a quelques minutes de retard au ẓuhr ; le muezzin, sans lui demander, dirige les présents. L'imam arrive peu après : il peut diriger un nouveau groupe. S'il avait dit au muezzin de prier à sa place, ou s'il était arrivé très en retard, cela lui serait réprouvé.",
+    erreurs_frequentes: [
+      "Croire que l'imam attitré ne peut jamais refaire un groupe.",
+      "Croire qu'il le peut même après avoir donné la permission.",
+      "Croire que les fidèles doivent attendre l'imam même s'il tarde beaucoup."
+    ],
+    termes: [
+      { ar: "رَاتِب", translit: "râtib", def: "Imam attitré d'une mosquée." }
+    ],
+    quiz: [
+      { q: "Un groupe a prié avant l'imam attitré, sans sa permission. L'imam arrive peu après : que peut-il faire ?", choix: ["Il doit prier seul", "Il peut diriger un nouveau groupe", "Il doit sortir de la mosquée", "Il doit faire refaire la prière au premier groupe"], bonne: 1, explication: "« وَلَهُ الْجَمْعُ إنْ جَمَعَ غَيْرُهُ قَبْلَهُ » (al-Kharashī)." },
+      { q: "Dans quel cas cela lui est-il réprouvé ?", choix: ["S'il arrive peu après", "Si le groupe était petit", "S'il avait permis à un autre de prier à sa place", "Si c'est la prière du ẓuhr"], bonne: 2, explication: "Al-Dardīr : « فَإِنْ أَذِنَ لِأَحَدٍ أَنْ يُصَلِّيَ مَكَانَهُ »." },
+      { q: "Et s'il a beaucoup tardé sur son heure habituelle ?", choix: ["C'est réprouvé pour lui", "C'est recommandé", "C'est obligatoire", "Le premier groupe doit refaire sa prière"], bonne: 0, explication: "« تَأْخِيرًا كَثِيرًا يَضُرُّ بِالْمُصَلِّينَ » : « كُرِهَ لَهُ الْجَمْعُ حِينَئِذٍ »." },
+      { q: "Mise en situation : le suppléant habituel de l'imam dirige le groupe à l'heure habituelle de l'imam, qui est en route ; l'imam arrive juste après. Que dit al-Lakhmī (par Abū l-Ḥasan, cité par al-Dasūqī) ?", choix: ["Le suppléant a bien fait : l'imam prie seul", "Le groupe doit refaire derrière l'imam", "L'imam doit sortir de la mosquée", "L'imam peut refaire la prière en groupe : le suppléant l'a devancé"], bonne: 3, explication: "« لِأَنَّ هَذِهِ مُسَابَقَةٌ وَتَعَدٍّ مِنْهُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "332" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 332 (Shamela 21604, page 331) ; témoins : al-Kharashī et al-ʿAdawī (91/384) ; al-Mawwāq (21611/605)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-16",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 16,
+    titre: "Ils sortent de la mosquée, sauf des trois mosquées, où ils prient seuls",
+    titre_ar: "وَخَرَجُوا إلَّا بِالْمَسَاجِدِ الثَّلَاثَةِ فَيُصَلُّونَ بِهَا أَفْذَاذًا إنْ دَخَلُوهَا",
+    objectif: "Savoir que faire quand on trouve que l'imam attitré a déjà prié.",
+    matn: "وَخَرَجُوا إلَّا بِالْمَسَاجِدِ الثَّلَاثَةِ فَيُصَلُّونَ بِهَا أَفْذَاذًا إنْ دَخَلُوهَا",
+    regle_pratique: "Ceux qui trouvent que l'imam attitré a déjà prié sortent de la mosquée pour prier en groupe ailleurs ; mais dans la Mosquée sacrée, la mosquée du Prophète et celle de Jérusalem, s'ils y sont entrés, ils y prient chacun seul, car y prier seul vaut mieux que prier en groupe ailleurs.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Al-Dardīr : sortir est recommandé (« نَدْبًا ») ; le passage ne parle pas de nullité."
+    },
+    explication: "Quand ils trouvent que l'imam attitré a prié, ils sortent (al-Dardīr) « نَدْبًا لِيَجْمَعُوا خَارِجَهُ أَوْ مَعَ رَاتِبٍ آخَرَ وَلَا يُصَلُّونَ فِيهِ أَفْذَاذًا لِفَوَاتِ فَضْلِ الْجَمَاعَةِ ».\n\nSauf « بِالْمَسَاجِدِ الثَّلَاثَةِ » : là, « فَيُصَلُّونَ بِهَا أَفْذَاذًا », « لِفَضْلِ فَذِّهَا عَلَى جَمَاعَةِ غَيْرِهَا ». Al-Ḥaṭṭāb : « وَالْعِلَّةُ فِي ذَلِكَ لِفَضْلِهَا ».\n\nCela vaut « إنْ دَخَلُوهَا » : s'ils savaient avant d'entrer que l'imam avait prié, « فَإِنَّهُمْ يُجْمَعُونَ خَارِجَهَا وَلَا يَدْخُلُونَهَا لِيُصَلُّوا أَفْذَاذًا ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Ḥaṭṭāb)", avis: "S'ils sont un groupe, « فَلَا بَأْسَ أَنْ يَخْرُجُوا مِنْ الْمَسْجِدِ فَيَجْمَعُوا إلَّا أَنْ يَكُونَ الْمَسْجِدَ الْحَرَامَ أَوْ مَسْجِدَ النَّبِيِّ » … « أَوْ مَسْجِدَ بَيْتِ الْمَقْدِسِ فَلْيُصَلُّوا فِيهِ أَفْذَاذًا ».", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (Mudawwana, par al-Mawwāq)", avis: "Il ajoute la mosquée de Jérusalem : « فَلَا يَخْرُجُوا مِنْهُ وَلْيُصَلُّوا فِيهِ أَفْذَاذًا وَهُوَ أَعْظَمُ لِأَجْرِهِمْ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : sortir est recommandé pour prier en groupe ailleurs ; dans les trois mosquées, s'ils y sont entrés, ils prient seuls (al-Dardīr) ; s'ils ne peuvent pas former un groupe ailleurs, ils y entrent et prient seuls (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : s'ils savaient avant d'entrer, mais ne peuvent pas prier en groupe ailleurs, « دَخَلُوهَا وَصَلَّوْا بِهَا أَفْذَاذًا ».",
+      "Al-Dasūqī : la recommandation de sortir porte sur le groupe hors de la mosquée ; elle ne contredit pas que la prière en groupe soit une sunna, « وَلَوْ فِيهِ ».",
+      "Tanbīh (al-Ḥaṭṭāb, d'après al-Targhīb wa-l-tarhīb, qui cite Ibn Khuzayma) : le surcroît de récompense de la prière dans la mosquée du Prophète est « خَاصٌّ بِالرِّجَالِ » ; pour la femme, prier chez elle vaut mieux. Al-Ḥaṭṭāb ajoute : « هَذَا كَلَامُهُ فَتَأَمَّلْهُ ».",
+      "Ibn ʿArafa (par al-Mawwāq) : selon l'école, celui qui a déjà prié en groupe ne refait la prière en groupe que dans l'une des trois mosquées (« بِأَحَدِ الْمَسَاجِدِ الثَّلَاثَةِ لَا غَيْرِهَا »)."
+    ],
+    divergences: [
+      "Point à comparer — « إنْ دَخَلُوهَا ». Al-Dasūqī : on a objecté qu'il fallait l'omettre, l'exception suffisant ; réponse : Khalīl écarte l'idée qu'ils devraient y entrer pour y prier seuls. Un auteur cité par al-Kharashī (« وَبَحَثَ بَعْضُهُمْ ») : si la prière y vaut mieux, elle y est préférable seul, « دَخَلُوهَا أَمْ لَا » ; al-ʿAdawī répond qu'une fois entrés, la mosquée a sur eux un droit plus fort.",
+      "Point à comparer — la mosquée de Jérusalem. Al-Ḥaṭṭāb cite la Mudawwana comme parole de Mālik pour les trois mosquées ; al-Mawwāq attribue la mention de Jérusalem à Ibn al-Qāsim (« قَالَ ابْنُ الْقَاسِمِ: أَوْ مَسْجِدَ بَيْتِ الْمَقْدِسِ »)."
+    ],
+    exemple: "Un groupe de pèlerins arrive à la mosquée du Prophète, à Médine, après la fin de la prière en groupe. Ils y prient chacun seul. Dans la mosquée de leur ville, ils seraient plutôt sortis prier en groupe ailleurs.",
+    erreurs_frequentes: [
+      "Croire qu'on prie seul dans toute mosquée où l'imam a déjà prié.",
+      "Croire qu'on forme un nouveau groupe dans les trois mosquées.",
+      "Croire qu'on doit entrer dans l'une des trois mosquées pour y prier seul, même si l'on peut prier en groupe ailleurs."
+    ],
+    termes: [
+      { ar: "أَفْذَاذ", translit: "afdhâdh", def: "Ceux qui prient chacun seul, sans imam." },
+      { ar: "الْمَسَاجِدُ الثَّلَاثَةُ", translit: "al-masâjidou th-thalâtha", def: "Les trois mosquées de mérite : la mosquée sacrée de La Mecque, la mosquée du Prophète à Médine et la mosquée de Jérusalem." }
+    ],
+    quiz: [
+      { q: "Des fidèles trouvent que l'imam attitré de leur mosquée a déjà prié : que leur est-il recommandé ?", choix: ["Sortir pour prier en groupe ailleurs", "Former un nouveau groupe dans la mosquée", "Prier chacun seul dans la mosquée", "Attendre la prière suivante"], bonne: 0, explication: "Al-Dardīr : « نَدْبًا لِيَجْمَعُوا خَارِجَهُ أَوْ مَعَ رَاتِبٍ آخَرَ »." },
+      { q: "Pourquoi ne prient-ils pas seuls dans cette mosquée ?", choix: ["La mosquée est fermée après la prière", "Il est interdit d'y prier seul", "L'imam le défend", "Ils perdraient le mérite de la prière en groupe"], bonne: 3, explication: "« لِفَوَاتِ فَضْلِ الْجَمَاعَةِ »." },
+      { q: "Dans la Mosquée sacrée, s'ils y sont entrés, que font-ils ?", choix: ["Ils sortent prier en groupe", "Ils forment un nouveau groupe", "Ils y prient chacun seul", "Ils attendent l'imam suivant"], bonne: 2, explication: "« فَيُصَلُّونَ بِهَا أَفْذَاذًا » ; « لِفَضْلِ فَذِّهَا عَلَى جَمَاعَةِ غَيْرِهَا »." },
+      { q: "Mise en situation : à Jérusalem, des voyageurs apprennent avant d'entrer dans la mosquée que la prière en groupe y est finie ; ils peuvent prier en groupe ailleurs. Que font-ils, selon al-Dardīr ?", choix: ["Ils entrent et prient seuls", "Ils prient en groupe hors de la mosquée", "Ils entrent et forment un groupe", "Ils prient seuls dehors"], bonne: 1, explication: "« فَإِنَّهُمْ يُجْمَعُونَ خَارِجَهَا وَلَا يَدْخُلُونَهَا لِيُصَلُّوا أَفْذَاذًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "112–113" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « وَخَرَجُوا إلَّا بِالْمَسَاجِدِ الثَّلَاثِ » et s'arrête là ; « الثَّلَاثَةِ » et la fin du segment d'après al-Dardīr et al-Kharashī (plan, unité 169).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 332 (Shamela 21604, page 331) ; témoins : al-Kharashī et al-ʿAdawī (91/384–385) ; al-Mawwāq (21611/605)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-16b",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 16,
+    titre: "Tuer une puce dans la mosquée",
+    titre_ar: "وَقَتْلُ كَبُرْغُوثٍ بِمَسْجِدٍ",
+    objectif: "Savoir ce qu'il en est de tuer une puce, un pou ou un insecte semblable dans la mosquée.",
+    matn: "وَقَتْلُ كَبُرْغُوثٍ بِمَسْجِدٍ",
+    regle_pratique: "Il est réprouvé de tuer dans la mosquée une puce, un pou, une punaise ou une mouche, même en prière ; pour le pou, la réprobation est plus forte, et jeter dans la mosquée la dépouille du pou est interdit.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Al-Dasūqī : tuer des poux en prière est une simple réprobation (« مَكْرُوهٌ كَرَاهَةَ تَنْزِيهٍ »), mais cela annule la prière « إنْ كَثُرَ بِأَنْ زَادَ عَلَى الثَّلَاثِ »."
+    },
+    explication: "Est réprouvé le « قَتْلُ كَبُرْغُوثٍ » (al-Dardīr) « أَوْ قَمْلَةٍ أَوْ بَقٍّ أَوْ ذُبَابٍ » dans la mosquée : « لِأَنَّهُ مَحَلُّ رَحْمَةٍ … وَلِلْقَوْلِ بِحُرْمَةِ ذَلِكَ لِنَجَاسَةِ مَا ذُكِرَ ». Al-Dasūqī : « أَيْ وَلَوْ فِي صَلَاةٍ ».\n\nAl-Dasūqī résume : pour le pou, le tuer dans la mosquée est réprouvé, et « وَرَمْيُ قِشْرِهَا فِيهِ حَرَامٌ لِنَجَاسَتِهِ ». Pour la puce et ce qui lui ressemble, on peut la jeter vivante dans la mosquée ou dehors ; la tuer dans la mosquée est réprouvé, et y jeter sa dépouille aussi, « لِأَنَّهُ مِنْ التَّعْفِيشِ بِالطَّاهِرِ ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq et al-Dasūqī)", avis: "« أَكْرَهُ قَتْلَ الْبُرْغُوثِ وَالْقَمْلَةِ فِي صَلَاةٍ » ; et dans la mosquée, même hors de la prière : « وَإِنْ أَصَابَ قَمْلَةً فَلَا يُلْقِيهَا فِي الْمَسْجِدِ وَلَا يَقْتُلُهَا فِيهِ ».", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq et al-Dasūqī)", avis: "« وَقَتْلُ الْبُرْغُوثِ أَخَفُّ عِنْدَهُ ».", statut: "non_precise" },
+      { auteur: "Ibn Nāfiʿ (par al-Mawwāq)", avis: "Celui qui trouve un pou : « وَلْيَصُرَّهَا فِي ثَوْبِهِ ».", statut: "non_precise" },
+      { auteur: "Ibn Nājī (par al-Kharashī)", avis: "« وَتَتَفَاوَتُ الْكَرَاهَةُ فَفِي الْقَمْلَةِ أَشَدُّ؛ لِأَنَّ الْمَشْهُورَ أَنَّ لَهَا نَفْسًا سَائِلَةً ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : réprouvé dans la mosquée, même en prière (al-Dardīr ; al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : la règle vaut pour un petit nombre ; sinon c'est interdit, « لِأَنَّهُ يَقْذُرُ الْمَسْجِدَ وَتَقْذِيرُهُ حَرَامٌ ».",
+      "Al-Dasūqī : salir la mosquée d'un déchet sec et pur est réprouvé ; d'un déchet sec impur, interdit, « كَتَقْذِيرِهِ بِالْمَائِعِ مُطْلَقًا وَإِنْ كَانَ طَاهِرًا ».",
+      "Al-Lakhmī (par al-Mawwāq) : « وَيَقْتُلُ بِهِ الْعَقْرَبَ وَالْفَأْرَةَ ».",
+      "Al-Kharashī : cela ne contredit pas l'interdiction de rester dans la mosquée avec une impureté, car on allège ici par nécessité, ou parce que ce séjour serait seulement réprouvé ; il ajoute « وَكَلَامُ الْحَطَّابِ فِيمَا يَأْتِي يَقْتَضِي تَرْجِيحَهُ » (passage d'al-Ḥaṭṭāb non lu dans cette unité)."
+    ],
+    divergences: [
+      "Divergence — tuer un pou en prière. Al-Dasūqī : « وَقَوْلُ خش مَا عَدَا الْقَمْلَةَ يُوهِمُ حُرْمَةَ قَتْلِهَا فِي الصَّلَاةِ وَفِيهِ نَظَرٌ » (al-Kharashī), car la Mudawwana met la puce et le pou ensemble ; d'après Bannānī (« بْن ») : « فَعُلِمَ مِنْهُ أَنَّ قَتْلَ الْقَمْلِ فِي الصَّلَاةِ مَكْرُوهٌ كَرَاهَةَ تَنْزِيهٍ ». Al-Kharashī : « مَا عَدَا الْقَمْلَةَ »."
+    ],
+    exemple: "Pendant la prière à la mosquée, Hamza sent une puce sur son bras. Il ne la tue pas sur place ; il peut la chasser. Si c'était un pou, il le serrerait dans un pan de son vêtement pour s'en occuper dehors (fiche sal-01-13-16c).",
+    erreurs_frequentes: [
+      "Croire que tuer une puce annule la prière.",
+      "Croire que tuer un pou en prière est interdit (al-Dasūqī : simple réprobation, sauf au-delà de trois).",
+      "Jeter dans la mosquée la dépouille du pou qu'on a tué."
+    ],
+    termes: [
+      { ar: "بُرْغُوث", translit: "bourghoûth", def: "Puce." },
+      { ar: "قَمْلَة", translit: "qamla", def: "Pou." },
+      { ar: "كَرَاهَةُ التَّنْزِيهِ", translit: "karâhatou t-tanzîh", def: "« Déconseillé » au sens propre : l'acte est blâmable sans être interdit, par opposition au « déconseillé » qui vaut interdiction." },
+      { ar: "تَعْفِيش", translit: "taʿfîch", def: "Fait de salir la mosquée d'un déchet sec : réprouvé si le déchet est pur, interdit s'il est impur (al-Dasūqī)." }
+    ],
+    quiz: [
+      { q: "Tuer une puce dans la mosquée : quel jugement ?", choix: ["C'est permis", "C'est interdit", "C'est recommandé", "C'est réprouvé"], bonne: 3, explication: "« وَقَتْلُ كَبُرْغُوثٍ بِمَسْجِدٍ » est rangé parmi les choses réprouvées." },
+      { q: "Pourquoi, selon al-Dardīr ?", choix: ["Parce que la puce est sacrée", "Parce que la mosquée est un lieu de miséricorde, et par égard pour l'avis qui l'interdit", "Parce que cela annule la prière", "Parce que la puce est pure"], bonne: 1, explication: "« لِأَنَّهُ مَحَلُّ رَحْمَةٍ … وَلِلْقَوْلِ بِحُرْمَةِ ذَلِكَ »." },
+      { q: "Jeter dans la mosquée la dépouille d'un pou qu'on y a tué : quel jugement, selon al-Dasūqī ?", choix: ["C'est interdit, car elle est impure", "C'est seulement réprouvé", "C'est permis", "C'est recommandé"], bonne: 0, explication: "« وَرَمْيُ قِشْرِهَا فِيهِ حَرَامٌ لِنَجَاسَتِهِ »." },
+      { q: "Mise en situation : en prière, Omar tue quatre poux l'un après l'autre. Que dit al-Dasūqī ?", choix: ["C'est sans conséquence", "C'est seulement réprouvé", "Sa prière est annulée", "Il fait une prosternation de l'oubli"], bonne: 2, explication: "« قَتْلُ الْقَمْلِ فِي الصَّلَاةِ مُبْطِلٌ لَهَا إنْ كَثُرَ بِأَنْ زَادَ عَلَى الثَّلَاثِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "332–333" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Chez al-Kharashī, la phrase « وَتَتَفَاوَتُ الْكَرَاهَةُ فَفِي الْقَمْلَةِ أَشَدُّ » suit le nom « ابْنُ نَاجِي » ; rattachée à Ibn Nājī, sans certitude sur la fin de sa citation. Alerte non bloquante.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 332–333 (Shamela 21604, pages 331–332) ; témoins : al-Kharashī (91/385) ; al-Mawwāq (21611/605)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-16c",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 16,
+    titre: "Jeter le pou hors de la mosquée : permis dans la Mudawwana, mais objecté",
+    titre_ar: "وَفِيهَا يَجُوزُ طَرْحُهَا خَارِجَهُ وَاسْتُشْكِلَ",
+    objectif: "Savoir si l'on peut jeter un pou vivant hors de la mosquée, et ce qu'on fait dans la mosquée.",
+    matn: "وَفِيهَا يَجُوزُ طَرْحُهَا خَارِجَهُ وَاسْتُشْكِلَ",
+    regle_pratique: "Selon la Mudawwana, on peut jeter un pou vivant hors de la mosquée, mais c'est objecté (on le fait souffrir) et certains l'interdisent ; dans la mosquée, on ne le jette pas : on le serre dans un pan de son vêtement.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Al-Dardīr : le jeter vivant dans la mosquée est réprouvé ; l'y jeter après l'avoir tué est interdit (« وَطَرْحُهَا فِيهِ بَعْدَ قَتْلِهَا الْمَكْرُوهِ حَرَامٌ »)."
+    },
+    explication: "« وَفِيهَا » — dans la Mudawwana — « يَجُوزُ طَرْحُهَا » : il s'agit du pou, compris dans le « comme » (ka-) de « كَبُرْغُوثٍ » (« أَيْ الْقَمْلَةِ الدَّاخِلَةِ تَحْتَ الْكَافِ »), jeté hors de la mosquée vivant (« حَيَّةً », al-Dardīr). « وَاسْتُشْكِلَ » : « لِأَنَّهُ مِنْ التَّعْذِيبِ وَلِأَنَّهَا قَدْ تَصِيرُ عَقْرَبًا ».\n\nDans la mosquée : « وَمَفْهُومُ خَارِجِهِ كَرَاهَةُ طَرْحِهَا فِيهِ حَيَّةً » ; la Mudawwana dit : « وَلَا يُلْقِهَا فِيهِ وَلْيَصُرَّهَا », c'est-à-dire dans un pan de son vêtement, « ثُمَّ يَقْتُلُهَا خَارِجَهُ ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "« لَا بَأْسَ أَنْ يَطْرَحَ الْقَمْلَةَ إنْ كَانَ خَارِجَ الْمَسْجِدِ ».", statut: "non_precise" },
+      { auteur: "Abū l-Ḥasan (par al-Kharashī)", avis: "Interdit, « لِأَنَّهَا تَصِيرُ عَقْرَبًا قَلَّ مَنْ تَلْدَغُهُ إلَّا مَاتَ ».", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "« طَرْحُ الْبُرْغُوثِ حَيًّا فِي الْمَسْجِدِ جَائِزٌ؛ لِأَنَّهُ لَا يَتَعَذَّبُ وَيَعِيشُ فِي التُّرَابِ بِخِلَافِ الْقَمْلَةِ فَلَا تُطْرَحُ » ; la permission de certaines versions supposerait qu'elle reste en vie, ou qu'elle ne devient pas impure en mourant.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (par al-Dardīr)", avis: "« وَقِيلَ يَحْرُمُ طَرْحُهَا حَيَّةً بِمَسْجِدٍ وَغَيْرِهِ ».", statut: "qawl" }
+    ],
+    muatamad: "Non tranché : al-Dardīr rapporte la permission de la Mudawwana, l'objection, puis l'avis de l'interdiction (« وَقِيلَ ») ; al-Dasūqī donne les deux avis sans choisir (« قِيلَ بِجَوَازِهِ وَقِيلَ بِحُرْمَتِهِ »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī résume : jeter le pou vivant hors de la mosquée est permis ou interdit, selon deux avis ; dans la mosquée, réprouvé ou interdit ; l'y tuer, réprouvé ; y jeter sa dépouille, interdit. La puce, la punaise et la mouche peuvent être jetées vivantes dans la mosquée comme dehors.",
+      "Al-Kharashī : le jeter dans la mosquée « فَلَا يَجُوزُ؛ لِأَنَّهَا تَتَعَلَّقُ بِالنَّاسِ فَتُؤْذِيهِمْ », d'après « ق » ; selon le commentaire « هـ », c'est réprouvé, à cause de la Mudawwana."
+    ],
+    divergences: [
+      "Divergence — jeter le pou vivant hors de la mosquée. Mālik (Mudawwana, par al-Mawwāq) : « لَا بَأْسَ ». Abū l-Ḥasan (par al-Kharashī) : interdit. Al-Dardīr : « وَاسْتُشْكِلَ », puis « وَقِيلَ يَحْرُمُ ». Al-Dasūqī : « قِيلَ بِجَوَازِهِ وَقِيلَ بِحُرْمَتِهِ ».",
+      "Point à comparer — le jeter vivant dans la mosquée : réprouvé (al-Dardīr, d'après le sens de « خَارِجَهُ » ; le commentaire « هـ » cité par al-Kharashī) ou interdit (al-Kharashī d'après « ق » ; l'avis « وَقِيلَ » d'al-Dardīr)."
+    ],
+    exemple: "Assis dans la mosquée, Ilyas trouve un pou dans ses vêtements. Il ne le jette pas par terre : il le serre dans un pan de son vêtement et s'en occupe une fois dehors.",
+    erreurs_frequentes: [
+      "Jeter le pou vivant sur le sol de la mosquée.",
+      "Croire que la permission de la Mudawwana est reçue sans réserve.",
+      "Confondre le pou et la puce : la puce peut être jetée vivante même dans la mosquée."
+    ],
+    termes: [
+      { ar: "قَمْلَة", translit: "qamla", def: "Pou." },
+      { ar: "بُرْغُوث", translit: "bourghoûth", def: "Puce." }
+    ],
+    quiz: [
+      { q: "Que permet la Mudawwana, selon Khalīl ?", choix: ["Tuer le pou dans la mosquée", "Jeter le pou vivant hors de la mosquée", "Jeter le pou vivant dans la mosquée", "Garder le pou sur soi pendant la prière"], bonne: 1, explication: "« وَفِيهَا يَجُوزُ طَرْحُهَا خَارِجَهُ »." },
+      { q: "Pourquoi cette permission est-elle objectée ?", choix: ["On le fait souffrir, et il pourrait devenir scorpion", "Le pou est pur", "C'est une perte de temps", "La Mudawwana se contredit"], bonne: 0, explication: "Al-Dardīr : « لِأَنَّهُ مِنْ التَّعْذِيبِ وَلِأَنَّهَا قَدْ تَصِيرُ عَقْرَبًا »." },
+      { q: "Et la puce : peut-on la jeter vivante dans la mosquée ?", choix: ["Non, c'est interdit", "Non, c'est réprouvé", "Seulement hors de la prière", "Oui : elle ne souffre pas et vit dans la terre"], bonne: 3, explication: "Ibn Bashīr : « لِأَنَّهُ لَا يَتَعَذَّبُ وَيَعِيشُ فِي التُّرَابِ »." },
+      { q: "Mise en situation : dans la mosquée, Sami trouve un pou sur lui. Que dit la Mudawwana (par al-Dardīr) ?", choix: ["Qu'il le tue sur place", "Qu'il le jette par terre", "Qu'il ne l'y jette pas et le serre dans un pan de son vêtement", "Qu'il quitte la prière"], bonne: 2, explication: "« وَلَا يُلْقِهَا فِيهِ وَلْيَصُرَّهَا »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "333" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Muʿtamad non tranché : le `hukm` « mubah » suit la lettre de la Mudawwana reprise par Khalīl ; l'objection et l'avis de l'interdiction sont exposés. Alerte non bloquante.",
+      "Sigles « ق » et « هـ » d'al-Kharashī non développés (hors de la liste d'al-Dasūqī).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 333 (Shamela 21604, page 332) ; témoins : al-Kharashī (91/385) ; al-Mawwāq (21611/605–606)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-170 */
+  /* FIN-UNITE-171 */
 ]);

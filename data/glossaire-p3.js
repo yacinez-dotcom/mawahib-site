@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.84
+/* Données — Glossaire, partie 3 — v1.85
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -145,7 +145,9 @@
    v1.83 : 5 termes de l’unité 169 (sal-01-13-01 à -04b) ; « بِدْعَة », « الْوَقْتُ الِاخْتِيَارِيُّ », « أَقْطَع », « سَلَس », « مُسْتَنْكِح »,
            « إِمَامَة », « خَصِيّ », « رَاتِب », déjà définis, restent dans les fiches seulement.
    v1.84 : 4 termes de l’unité 170 (sal-01-13-05 à -11) ; « رَاتِب », « عَدْل », « إِمَامَة », « سَفِينَة », déjà définis,
-           restent dans les fiches seulement. */
+           restent dans les fiches seulement.
+   v1.85 : 3 termes de l’unité 171 (sal-01-13-12 à -16c) ; « مَحْرَم », « رِدَاء », « عِمَامَة », « مِحْرَاب », « رَاتِب », « أَفْذَاذ »,
+           « بُرْغُوث », « قَمْلَة », « كَرَاهَةُ التَّنْزِيهِ », « الْمَسَاجِدُ الثَّلَاثَةُ », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -703,6 +705,9 @@ App.data.ajouterTermes([
   { ar: "أَغْلَف", translit: "aghlaf", def: "Incirconcis : celui qui n'a pas été circoncis (Ibn Rushd, par al-Ḥaṭṭāb)." },
   { ar: "مَجْهُولُ الْحَالِ", translit: "majhoûlou l-ḥâl", def: "Celui dont on ne sait s'il est droit ou pervers (al-Dardīr)." },
   { ar: "أَسَاطِين", translit: "asâṭîn", def: "Colonnes d'une mosquée (al-Dardīr : « أَيْ الْأَعْمِدَةِ »)." },
-  { ar: "أَبُو قُبَيْس", translit: "aboû qoubays", def: "Montagne à l'est de la Mosquée sacrée de La Mecque (al-Dardīr)." }
+  { ar: "أَبُو قُبَيْس", translit: "aboû qoubays", def: "Montagne à l'est de la Mosquée sacrée de La Mecque (al-Dardīr)." },
+  { ar: "تَغْيِيرُ الْهَيْئَةِ", translit: "taghyîrou l-hay'a", def: "Changer de posture après la prière, par exemple en se tournant vers les fidèles ; al-Jazūlī (par al-Mawwāq) explique ainsi le « départ » de l'imam." },
+  { ar: "صَحْن", translit: "ṣaḥn", def: "Cour de la mosquée ; pour la seconde prière en groupe, elle compte comme la mosquée (al-Dasūqī)." },
+  { ar: "تَعْفِيش", translit: "taʿfîch", def: "Fait de salir la mosquée d'un déchet sec : réprouvé si le déchet est pur, interdit s'il est impur (al-Dasūqī)." }
 /* FIN-GLOSSAIRE */
 ]);
