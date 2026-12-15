@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 34 — v34.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 34 — v34.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-13 (ce qui est permis dans la prière en groupe et à la mosquée).
    v34.0 : unité 173 — sal-01-13-22, -22b, -23, -24, -25, -26, -26b, -26c (Mawāhib, t. 2, p. 114–117 ; al-Dardīr / al-Dasūqī,
            t. 1, p. 334–336) (2026-12-15) ; nouvelle partie : sal-01-p33.js est figé à ≈ 166 Ko ; 22b, 26b, 26c d'après al-Dardīr (n° 1164) ;
            témoins : al-Kharashī et al-ʿAdawī (91/387–390), al-Mawwāq (21611/608–611).
+   v34.1 : unité 174 — sal-01-13-26d, -27, -28, -29, -30, -31, -32, -32b (Mawāhib, t. 2, p. 117–122 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 336–338) (2026-12-15) ; 26d, 32b d'après al-Dardīr (n° 1164) ; n° 1192 ;
+           témoins : al-Kharashī et al-ʿAdawī (91/390–391), al-Mawwāq (21611/611–615).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 173 */
@@ -438,6 +441,418 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 336 (Shamela 21604, page 335) ; témoins : al-Kharashī (91/390) ; al-Mawwāq (21611/611)."
     ],
     verification: "verifie"
+  },
+  /* Unité 174 */
+  {
+    id: "sal-01-13-26d",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 26,
+    titre: "Une petite rivière ou un chemin entre le suiveur et l'imam",
+    titre_ar: "وَفَصْلُ مَأْمُومٍ بِنَهْرٍ صَغِيرٍ أَوْ طَرِيقٍ",
+    objectif: "Savoir si l'on peut suivre un imam dont on est séparé par une rivière ou un chemin.",
+    matn: "وَفَصْلُ مَأْمُومٍ بِنَهْرٍ صَغِيرٍ أَوْ طَرِيقٍ",
+    regle_pratique: "Le suiveur peut être séparé de l'imam par une petite rivière ou un chemin, tant qu'il peut entendre l'imam ou ceux qui le suivent, ou voir les gestes de l'un d'eux ; une grande rivière qui empêche cela n'est pas permise.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Al-Dasūqī : la séparation par une grande rivière, qui empêche d'entendre et de voir, « فَلَا يَجُوزُ »."
+    },
+    explication: "Est permise la séparation du suiveur « عَنْ إمَامِهِ » par une petite rivière — « لَا يَمْنَعُ مِنْ سَمَاعِ الْإِمَامِ أَوْ مَأْمُومِهِ أَوْ رُؤْيَةِ فِعْلِ أَحَدِهِمَا » — ou par un chemin (al-Dardīr).\n\nAl-Dasūqī : la grande rivière est celle qui empêche d'entendre et de voir ; « فَلَا يَجُوزُ ». Al-Lakhmī (par al-Dasūqī) : « يَجُوزُ لِأَهْلِ الْأَسْوَاقِ أَنْ يُصَلُّوا جَمَاعَةً وَإِنْ فَرَّقَتْ الطَّرِيقُ بَيْنَهُمْ وَبَيْنَ إمَامِهِمْ ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "« لَا بَأْسَ بِالنَّهْرِ الصَّغِيرِ أَوْ الطَّرِيقِ تَكُونُ بَيْنَ … الْإِمَامِ وَالْمَأْمُومِ ».", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Dasūqī)", avis: "Les gens du marché peuvent prier en groupe même si le chemin les sépare de leur imam.", statut: "non_precise" },
+      { auteur: "Abū Ḥanīfa (par al-Kharashī)", avis: "« وَمَنَعَ أَبُو حَنِيفَةَ كُلَّ فَاصِلٍ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis si l'on peut entendre ou voir (al-Dardīr) ; non pour une grande rivière (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī (sur al-Kharashī) : la séparation par une grande rivière n'est donc pas permise, « كَمَا صَرَّحَ بِهِ بَعْضُ الشُّرَّاحِ »."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī, al-Kharashī et la Mudawwana (par al-Mawwāq) : permis pour une petite rivière ou un chemin, la petite rivière étant celle qui laisse entendre ou voir."
+    ],
+    exemple: "Au marché, des commerçants prient en groupe derrière un imam installé de l'autre côté d'une ruelle. C'est permis, puisqu'ils l'entendent et le voient.",
+    erreurs_frequentes: [
+      "Croire que toute séparation entre l'imam et le suiveur annule la prière.",
+      "Croire qu'une grande rivière qui empêche d'entendre et de voir est aussi permise.",
+      "Croire que la règle ne vaut qu'à l'intérieur d'une mosquée."
+    ],
+    termes: [
+      { ar: "نَهْر", translit: "nahr", def: "Rivière, cours d'eau." }
+    ],
+    quiz: [
+      { q: "Un chemin sépare le suiveur de l'imam : peut-il le suivre ?", choix: ["Non", "Oui", "Seulement le vendredi", "Seulement s'il est seul"], bonne: 1, explication: "« وَفَصْلُ مَأْمُومٍ بِنَهْرٍ صَغِيرٍ أَوْ طَرِيقٍ » est rangé parmi les choses permises." },
+      { q: "Qu'est-ce qu'une « petite » rivière, selon al-Dardīr ?", choix: ["Moins d'un mètre de large", "Une rivière sans pont", "Une rivière à sec", "Celle qui n'empêche pas d'entendre ou de voir l'imam ou ses suiveurs"], bonne: 3, explication: "« لَا يَمْنَعُ مِنْ سَمَاعِ الْإِمَامِ أَوْ مَأْمُومِهِ أَوْ رُؤْيَةِ فِعْلِ أَحَدِهِمَا »." },
+      { q: "Et une grande rivière qui empêche d'entendre et de voir ?", choix: ["Ce n'est pas permis", "C'est permis", "C'est seulement réprouvé", "C'est permis en voyage"], bonne: 0, explication: "Al-Dasūqī : « فَلَا يَجُوزُ »." },
+      { q: "Mise en situation : des commerçants veulent prier derrière un imam installé de l'autre côté de la rue du marché. Que dit al-Lakhmī (par al-Dasūqī) ?", choix: ["Qu'ils traversent tous", "Qu'ils prient chacun seul", "Qu'ils le peuvent", "Qu'ils attendent la fin du marché"], bonne: 2, explication: "« يَجُوزُ لِأَهْلِ الْأَسْوَاقِ أَنْ يُصَلُّوا جَمَاعَةً وَإِنْ فَرَّقَتْ الطَّرِيقُ بَيْنَهُمْ وَبَيْنَ إمَامِهِمْ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "336" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 336 (Shamela 21604, page 335) ; témoins : al-Kharashī et al-ʿAdawī (91/390) ; al-Mawwāq (21611/611–612)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-27",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 27,
+    titre: "Le suiveur plus haut que l'imam, même sur une terrasse",
+    titre_ar: "وَعُلُوُّ مَأْمُومٍ وَلَوْ بِسَطْحٍ",
+    objectif: "Savoir si le suiveur peut prier plus haut que l'imam.",
+    matn: "وَعُلُوُّ مَأْمُومٍ وَلَوْ بِسَطْحٍ",
+    regle_pratique: "Le suiveur peut prier plus haut que l'imam, même sur la terrasse de la mosquée, sauf pour la prière du vendredi, pourvu qu'il puisse suivre les gestes de l'imam sans difficulté.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Al-Dardīr : cela vaut « فِي غَيْرِ الْجُمُعَةِ » ; al-Dasūqī : le vendredi n'est pas valide sur la terrasse de la mosquée."
+    },
+    explication: "Est permis au suiveur d'être plus haut « عَلَى إمَامِهِ » « وَلَوْ بِسَطْحٍ » « فِي غَيْرِ الْجُمُعَةِ » (al-Dardīr). Al-Dasūqī : « أَيْ مَعَ كَوْنِهِ يَضْبِطُ أَحْوَالَ الْإِمَامِ مِنْ غَيْرِ تَعَذُّرٍ », ce qui le distingue du mont Abū Qubays (fiche sal-01-13-11).\n\nAl-Ḥaṭṭāb : « وَهَذَا قَوْلُ مَالِكٍ الْأَوَّلُ وَاخْتِيَارُ ابْنِ الْقَاسِمِ » ; « وَرَجَعَ مَالِكٌ إلَى كَرَاهَةِ ذَلِكَ » ; par « لَوْ », Khalīl vise cet avis de retour.",
+    aqwal: [
+      { auteur: "Mālik, premier avis, retenu par Ibn al-Qāsim (Mudawwana, par al-Mawwāq, al-Ḥaṭṭāb et al-Dasūqī)", avis: "« لَا بَأْسَ فِي غَيْرِ الْجُمُعَةِ أَنْ يُصَلِّيَ الرَّجُلُ بِصَلَاةِ الْإِمَامِ عَلَى ظَهْرِ الْمَسْجِدِ » (al-Mawwāq) ; Ibn al-Qāsim : « وَبِأَوَّلِ قَوْلَيْهِ أَقُولُ » (al-Dasūqī).", statut: "non_precise" },
+      { auteur: "Mālik, avis de retour (Mudawwana, par al-Mawwāq)", avis: "Réprouvé : « ثُمَّ كَرِهَهُ وَأَخَذَ ابْنُ الْقَاسِمِ بِقَوْلِهِ الْأَوَّلِ ».", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd al-Salām, suivi par Khalīl (at-Tawḍīḥ) et Ibn Nājī (par al-Ḥaṭṭāb)", avis: "Ibn al-Qāsim ne l'a pas réprouvé « لِحُصُولِ السَّمَاعِ لِلْمَأْمُومِ هُنَاكَ غَالِبًا » ; « وَيَنْبَغِي أَنْ يَكُونَ خِلَافًا فِي حَالٍ ».", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "La réprobation vient de l'éloignement, de la séparation des rangs ou de ce qu'on ne voit pas bien l'imam ; « وَعَلَى هَذَا يَكُونُ الْجَوَازُ إذَا قَرُبَ أَعْلَى الْمَسْجِدِ مِنْ أَسْفَلِهِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis, même sur une terrasse, sauf le vendredi (al-Dardīr ; al-Dasūqī : Khalīl écarte par « لَوْ » l'avis de retour de Mālik).",
+    tarjih_hattab: "La raison retenue est l'éloignement (« وَالظَّاهِرُ التَّعْلِيلُ بِالْبُعْدِ ») : Ibn al-Qāsim l'a permis parce qu'on peut encore suivre l'imam en l'entendant sans effort, et l'a réprouvé pour Abū Qubays à cause de la grande distance.",
+    tanbihat: [
+      "Ibn Farḥūn (par al-Ḥaṭṭāb) : selon la raison retenue — l'éloignement, ne pas voir les gestes, ou la séparation des rangs —, ce n'est pas réprouvé si la terrasse est proche, ou si l'on voit l'imam ou les suiveurs, ou c'est réprouvé dans tous les cas (« وَعَلَى الثَّالِثِ يُكْرَهُ مُطْلَقًا »).",
+      "Al-Ḥaṭṭāb : la permission a déjà été vue pour le bateau, dans la Mudawwana (fiche sal-01-13-10)."
+    ],
+    divergences: [
+      "Point à comparer — ce que vise « لَوْ ». Al-Ḥaṭṭāb et al-Dasūqī (d'après Bannānī) : l'avis de retour de Mālik, qui réprouve. Al-Kharashī : la lettre de Khalīl laisse entendre que l'avis visé est l'interdiction, alors que « وَمَا نَقَلَهُ الشَّارِحُ لَيْسَ فِيهِ إلَّا الْكَرَاهَةُ » ; « تت » (sigle non défini dans la liste d'al-Dasūqī) rapporte l'interdiction d'après l'auteur d'al-Ishrāf."
+    ],
+    exemple: "À la prière du ʿaṣr, la salle est pleine ; Hicham monte prier sur la terrasse de la mosquée, d'où il entend bien l'imam. C'est permis. Le vendredi, il ne le ferait pas.",
+    erreurs_frequentes: [
+      "Croire qu'il est réprouvé de prier plus haut que l'imam.",
+      "Prier le vendredi sur la terrasse de la mosquée.",
+      "Prier en hauteur sans pouvoir suivre les gestes de l'imam."
+    ],
+    termes: [
+      { ar: "سَطْح", translit: "saṭḥ", def: "Terrasse, toit plat (ici, celui de la mosquée)." }
+    ],
+    quiz: [
+      { q: "Le suiveur peut-il prier sur la terrasse de la mosquée, plus haut que l'imam ?", choix: ["Oui, sauf le vendredi", "Non, jamais", "Seulement le vendredi", "Seulement s'il est seul"], bonne: 0, explication: "« وَلَوْ بِسَطْحٍ » « فِي غَيْرِ الْجُمُعَةِ »." },
+      { q: "Quel était le premier avis de Mālik, retenu par Ibn al-Qāsim ?", choix: ["L'interdiction", "La nullité", "La permission", "La répétition dans le temps"], bonne: 2, explication: "« وَهَذَا قَوْلُ مَالِكٍ الْأَوَّلُ وَاخْتِيَارُ ابْنِ الْقَاسِمِ »." },
+      { q: "Quelle condition pose al-Dasūqī ?", choix: ["Être au moins trois", "Pouvoir suivre les gestes de l'imam sans difficulté", "Avoir la permission de l'imam", "Prier sans chaussures"], bonne: 1, explication: "« أَيْ مَعَ كَوْنِهِ يَضْبِطُ أَحْوَالَ الْإِمَامِ مِنْ غَيْرِ تَعَذُّرٍ »." },
+      { q: "Mise en situation : un vendredi, la mosquée est pleine et Hicham veut prier sur la terrasse. Que dit al-Dardīr ?", choix: ["C'est permis", "C'est recommandé", "Il faut un imam sur la terrasse", "Non : la permission vaut en dehors du vendredi"], bonne: 3, explication: "« فِي غَيْرِ الْجُمُعَةِ » ; al-Dasūqī : « لِأَنَّ الْجُمُعَةَ لَا تَصِحُّ بِسَطْحِ الْمَسْجِدِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "117–118" },
+    alertes: [
+      "Mawāhib cite la Mudawwana ainsi : « ثُمَّ كَرِهَهُ ابْنُ الْقَاسِمِ وَبِأَوَّلِ قَوْلِهِ أَقُولُ » ; al-Mawwāq (« ثُمَّ كَرِهَهُ وَأَخَذَ ابْنُ الْقَاسِمِ بِقَوْلِهِ الْأَوَّلِ ») et al-Dasūqī d'après Bannānī (« ثُمَّ كَرِهَ ذَلِكَ وَبِأَوَّلِ قَوْلَيْهِ أَقُولُ ») montrent que c'est Mālik qui a réprouvé, comme al-Ḥaṭṭāb le dit lui-même juste avant ; la fiche suit cette lecture (n° 1192). Alerte non bloquante.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 336 (Shamela 21604, page 335) ; témoins : al-Kharashī (91/390) ; al-Mawwāq (21611/612)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-28",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 28,
+    titre: "Mais pas l'imam plus haut que le suiveur",
+    titre_ar: "لَا عَكْسُهُ",
+    objectif: "Savoir si l'imam peut prier plus haut que ceux qui le suivent.",
+    matn: "لَا عَكْسُهُ",
+    regle_pratique: "Il est réprouvé que l'imam se place plus haut que ceux qui le suivent, même sans intention d'orgueil ; avec cette intention, c'est interdit et la prière est nulle (fiche suivante).",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Al-Dasūqī : la divergence vaut « مَا لَمْ يَقْصِدْ الْكِبْرَ بِتَقَدُّمِهِ وَإِلَّا حَرُمَ اتِّفَاقًا »."
+    },
+    explication: "« لَا عَكْسُهُ » : « وَهُوَ عُلُوُّ الْإِمَامِ عَلَى الْمَأْمُومِ فَلَا يَجُوزُ أَيْ يُكْرَهُ عَلَى الْمُعْتَمَدِ » (al-Dardīr) ; al-Dasūqī : « أَيْ وَقِيلَ بِالْمَنْعِ ».\n\nIbn Bashīr (par al-Ḥaṭṭāb) : le Prophète a interdit que l'imam prie « عَلَى أَنْشَزَ مِمَّا عَلَيْهِ أَصْحَابُهُ » (« أَنْشَزَ » : plus élevé). Ibn Farḥūn (par al-Ḥaṭṭāb) : « لِأَنَّ الْإِمَامَةَ تَقْتَضِي التَّرَفُّعَ فَإِذَا انْضَافَ إلَى ذَلِكَ عُلُوُّهُ عَلَيْهِمْ فِي الْمَكَانِ دَلَّ عَلَى قَصْدِهِ الْكِبْرَ ».",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "L'imam sur la terrasse et les gens en bas : « فَلَا يُعْجِبُنِي ».", statut: "non_precise" },
+      { auteur: "Mālik et Ibn al-Qāsim (Mudawwana, par al-Ḥaṭṭāb d'après Sanad)", avis: "Mālik a réprouvé que l'imam prie plus haut, « مِثْلُ الدُّكَّانِ يَكُونُ فِي الْمِحْرَابِ » ; Ibn al-Qāsim : « عَلَيْهِمْ الْإِعَادَةُ وَإِنْ خَرَجَ الْوَقْتُ؛ لِأَنَّ هَؤُلَاءِ يَعْبَثُونَ », sauf une estrade peu haute.", statut: "non_precise" },
+      { auteur: "Sanad (al-Ṭirāz, par al-Ḥaṭṭāb)", avis: "« لَا يُعْجِبُنِي » ne suppose pas la nullité : « وَمُقْتَضَى كَلَامِ أَهْلِ الْمَذْهَبِ صِحَّةُ صَلَاتِهِمْ » ; al-Dhakhīra, d'après lui : « وَالْمَذْهَبُ صِحَّةُ الصَّلَاةِ ».", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (par al-Dasūqī)", avis: "Interdit : « أَيْ وَقِيلَ بِالْمَنْعِ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : réprouvé (al-Dardīr : « أَيْ يُكْرَهُ عَلَى الْمُعْتَمَدِ » ; al-ʿAdawī).",
+    tarjih_hattab: "Sans intention d'orgueil, il n'y a que réprobation (« إذَا لَمْ يَقْصِدْ الْكِبْرَ فَلَيْسَ فِي ذَلِكَ إلَّا لِكَرَاهَةٍ »), d'après la Mudawwana et al-Ṭirāz ; « لَا عَكْسُهُ » dit seulement que ce n'est pas permis, ce qui comprend le réprouvé.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb : cela arrive souvent à la Mosquée sacrée quand les crues y entrent : l'imam prie alors sur sa terrasse ; la nécessité lève la réprobation (fiche sal-01-13-30).",
+      "Al-Ṭirāz (par al-Ḥaṭṭāb) : ʿAmmār b. Yāsir, à al-Madāʾin, monta sur une estrade pour diriger ; Ḥudhayfa le fit descendre en rappelant le hadith « إذَا أَمَّ الرَّجُلُ الْقَوْمَ فَلَا يَقُمْ فِي مَكَان أَرْفَعَ مِنْ مَقَامِهِمْ » (Abū Dāwūd).",
+      "Al-Ṭirāz (par al-Ḥaṭṭāb) : si l'imam est sur une petite élévation de terrain et les autres en contrebas, Ibn al-Qāsim : « لَا بَأْسَ بِهِ » ; c'est un même sol, surtout si les rangs se suivent.",
+      "Ibn Ḥabīb (par al-Ṭirāz, cité par al-Ḥaṭṭāb) : dans un bateau, l'imam en haut, « إنَّ الْأَسْفَلِينَ يُعِيدُونَ فِي الْوَقْتِ وَلَا يُعِيدُ الْإِمَامُ »."
+    ],
+    divergences: [
+      "Divergence — réprouvé ou interdit. Al-Dardīr : « أَيْ يُكْرَهُ عَلَى الْمُعْتَمَدِ » ; al-Dasūqī : « وَقِيلَ بِالْمَنْعِ ». Al-Kharashī écrit « وَإِنْ حَرُمَ عَلَيْهِ » ; al-ʿAdawī : « ضَعِيفٌ إذَا الْمُعْتَمَدُ الْكَرَاهَةُ ». Al-Ḥaṭṭāb : réprobation seulement, sans intention d'orgueil.",
+      "Point à comparer — la répétition. Ibn al-Qāsim (Mudawwana) : « عَلَيْهِمْ الْإِعَادَةُ وَإِنْ خَرَجَ الْوَقْتُ » ; Sanad : « وَمُقْتَضَى كَلَامِ أَهْلِ الْمَذْهَبِ صِحَّةُ صَلَاتِهِمْ » ; Ibn Rushd (par al-Ḥaṭṭāb), pour une grande hauteur sans orgueil : « فَلِلْمُتَأَخِّرِينَ قَوْلَانِ »."
+    ],
+    exemple: "Dans une salle de prière, l'imam se met sur une estrade haute d'un mètre, alors que les fidèles prient au sol. C'est réprouvé, même sans intention d'orgueil ; une marche basse, comme un empan, ne pose pas de problème (fiche sal-01-13-30).",
+    erreurs_frequentes: [
+      "Croire que l'imam peut toujours prier en hauteur.",
+      "Croire que la prière est nulle même sans orgueil (avis non retenu).",
+      "Confondre avec le suiveur, qui peut prier plus haut que l'imam."
+    ],
+    termes: [
+      { ar: "دُكَّان", translit: "doukkân", def: "Estrade, banquette surélevée." }
+    ],
+    quiz: [
+      { q: "L'imam qui prie plus haut que ses suiveurs, sans orgueil : quel jugement selon l'avis retenu ?", choix: ["C'est permis", "C'est interdit et la prière est nulle", "C'est réprouvé", "C'est recommandé"], bonne: 2, explication: "« أَيْ يُكْرَهُ عَلَى الْمُعْتَمَدِ »." },
+      { q: "Pourquoi, selon Ibn Farḥūn (par al-Ḥaṭṭāb) ?", choix: ["L'imāmat élève déjà l'imam ; la hauteur montrerait l'orgueil", "Les suiveurs ne l'entendent pas", "C'est dangereux", "La qibla change"], bonne: 0, explication: "« لِأَنَّ الْإِمَامَةَ تَقْتَضِي التَّرَفُّعَ »." },
+      { q: "Quel autre avis rapporte al-Dasūqī ?", choix: ["La recommandation", "La permission sans réserve", "L'obligation", "L'interdiction"], bonne: 3, explication: "« أَيْ وَقِيلَ بِالْمَنْعِ »." },
+      { q: "Mise en situation : une crue envahit le sol de la mosquée ; l'imam prie sur la terrasse et les fidèles plus bas. Que dit al-Ḥaṭṭāb ?", choix: ["La prière est nulle", "La nécessité lève la réprobation", "Ils doivent prier seuls", "Ils doivent attendre la fin de la crue"], bonne: 1, explication: "« تَنْتَفِي الْكَرَاهَةُ بِالضَّرُورَةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "118–120" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 336 (Shamela 21604, page 335) ; témoins : al-Kharashī et al-ʿAdawī (91/390) ; al-Mawwāq (21611/612–613)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-29",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 29,
+    titre: "Nullité quand l'imam ou le suiveur se met plus haut par orgueil",
+    titre_ar: "وَبَطَلَتْ بِقَصْدِ إمَامٍ وَمَأْمُومٍ بِهِ الْكِبْرَ",
+    objectif: "Savoir ce que devient la prière de celui qui se met plus haut par orgueil.",
+    matn: "وَبَطَلَتْ بِقَصْدِ إمَامٍ وَمَأْمُومٍ بِهِ الْكِبْرَ",
+    regle_pratique: "Si l'imam ou le suiveur se place plus haut par orgueil, sa prière est nulle, même pour une faible hauteur ; si c'est l'imam, celle de ceux qui le suivent l'est aussi.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Ibn Rushd (par al-Ḥaṭṭāb) : « وَأَنَّهُ مَتَى حَصَلَ بَطَلَتْ الصَّلَاةُ »."
+    },
+    explication: "La prière est nulle « بِقَصْدِ إمَامٍ وَمَأْمُومٍ بِهِ » — « أَيْ بِالْعُلُوِّ » — « الْكِبْرَ » (al-Dardīr). Al-Dasūqī : « ظَاهِرُهُ سَوَاءٌ كَانَ الْعُلُوُّ كَثِيرًا أَوْ يَسِيرًا ».\n\nIbn Rushd (par al-Ḥaṭṭāb) : « وَلَا خِلَافَ فِي الْمَذْهَبِ أَنَّ الْقَصْدَ إلَى ذَلِكَ مُحَرَّمٌ، وَأَنَّهُ مَتَى حَصَلَ بَطَلَتْ الصَّلَاةُ » ; de même pour les suiveurs qui montent par orgueil. Al-Ḥaṭṭāb conclut : « فَعُلِمَ مِنْ ذَلِكَ بُطْلَانُ صَلَاةِ مَنْ قَصَدَ الْكِبْرَ إمَامًا كَانَ أَوْ مَأْمُومًا، وَأَنَّهُ إنْ كَانَ إمَامًا بَطَلَتْ عَلَيْهِ وَعَلَيْهِمْ ».",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Interdit et annulant, sans divergence dans l'école (« وَلَا خِلَافَ فِي الْمَذْهَبِ ») ; de même pour le suiveur.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr et Ibn Shās (par al-Ḥaṭṭāb ; Ibn Bashīr aussi par al-Mawwāq)", avis: "« وَقَدْ صَرَّحَ ابْنُ بَشِيرٍ وَابْنُ شَاسٍ بِالْبُطْلَانِ » ; al-Mawwāq, pour le suiveur : « صَلَاتُهُ أَيْضًا بَاطِلَةٌ ».", statut: "non_precise" },
+      { auteur: "Abū ʿImrān (par at-Tawḍīḥ, cité par al-Ḥaṭṭāb)", avis: "Sur la répétition par l'imam : « مَا هُوَ بِالْقَوِيِّ ».", statut: "non_precise" },
+      { auteur: "Ibn Zarb (par at-Tawḍīḥ, cité par al-Ḥaṭṭāb)", avis: "« لَا إعَادَةَ عَلَيْهِ » ; al-Ḥaṭṭāb : « وَمَا قَالَهُ ابْنُ زَرْبٍ غَيْرُ ظَاهِرٍ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : nulle pour celui qui a cette intention, quelle que soit la hauteur (al-Dardīr ; al-Dasūqī). Pour l'orgueil sans élévation, voir les divergences.",
+    tarjih_hattab: "Nullité pour qui veut l'orgueil, imam ou suiveur, et, si c'est l'imam, pour lui et pour eux ; l'avis d'Ibn Zarb (pas de répétition pour l'imam) « غَيْرُ ظَاهِرٍ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb : le texte de Khalīl varie selon les copies : « كَقَصْدِ » (le kāf de comparaison ferait annuler l'élévation de l'imam même sans orgueil), « لِقَصْدِ » ou « بِقَصْدِ » (la nullité vient de l'intention) ; Ibn Ghāzī juge la leçon au bāʾ « أَمْثَلُ ».",
+      "Ibn Rushd (par al-Ḥaṭṭāb) : le hadith viserait ce qu'ont fait plus tard les Omeyyades, qui se plaçaient plus haut que ceux qui les suivaient, par orgueil.",
+      "Sans orgueil (al-Ḥaṭṭāb) : le suiveur plus haut n'annule pas, d'un commun accord selon Ibn Ghāzī ; pour l'imam, deux avis, la validité étant « الَّذِي يَأْتِي عَلَى أَصْلِ الْمَذْهَبِ » selon al-Ṭirāz.",
+      "Ibn Farḥūn (par al-Ḥaṭṭāb) : le « jeu » dont parle la Mudawwana (« لِأَنَّهُمْ يَعْبَثُونَ ») désigne ce qu'on fait par orgueil : « أَيْ يَقْصِدُونَ الْكِبْرَ وَالْجَبَرُوتَ عَلَى الْمَأْمُومِينَ »."
+    ],
+    divergences: [
+      "Point à comparer — la leçon de Khalīl. Al-Ḥaṭṭāb : trois leçons (kāf, lām, bāʾ), Ibn Ghāzī préférant le bāʾ ; al-Kharashī : « وَأَحْسَنُ النُّسَخِ نُسْخَةُ لِقَصْدِ بِاللَّامِ » ; la leçon au kāf ferait annuler la prière de l'imam même sans orgueil, « وَهُوَ قَوْلٌ، لَكِنَّهُ ضَعِيفٌ ».",
+      "Point à comparer — l'orgueil sans élévation (s'avancer pour diriger, devant d'autres, prier sur un tapis). Al-Dasūqī, d'après son maître al-ʿAdawī : la prière n'est pas nulle, « وَلَكِنَّ الْمَسْأَلَةَ لَا نَصَّ فِيهَا وَاسْتَظْهَرَ بَعْضُهُمْ الْبُطْلَانَ » ; al-ʿAdawī (sur al-Kharashī) : la raison tirée de la perversité de l'orgueilleux « يَقْتَضِي الْبُطْلَانَ وَاعْتَمَدَهُ بَعْضُ الشُّيُوخِ »."
+    ],
+    exemple: "Un homme dirige la prière depuis une estrade pour montrer sa supériorité sur ceux qui le suivent. Sa prière est nulle, et celle de ceux qui le suivent aussi.",
+    erreurs_frequentes: [
+      "Croire qu'une faible hauteur évite la nullité quand il y a orgueil.",
+      "Croire que seule la prière de l'imam est nulle.",
+      "Croire que le suiveur qui monte par orgueil garde une prière valide."
+    ],
+    termes: [
+      { ar: "كِبْر", translit: "kibr", def: "Orgueil : se croire supérieur aux autres." }
+    ],
+    quiz: [
+      { q: "L'imam se met plus haut par orgueil : que devient la prière ?", choix: ["Valide mais réprouvée", "Valide s'il est peu haut", "Valide pour les suiveurs seulement", "Nulle, pour lui et pour ceux qui le suivent"], bonne: 3, explication: "« وَأَنَّهُ إنْ كَانَ إمَامًا بَطَلَتْ عَلَيْهِ وَعَلَيْهِمْ »." },
+      { q: "Et le suiveur qui se met plus haut par orgueil ?", choix: ["Sa prière est valide", "Sa prière est nulle", "Il refait dans le temps", "Il fait une prosternation de l'oubli"], bonne: 1, explication: "Ibn Bashīr (par al-Mawwāq) : « صَلَاتُهُ أَيْضًا بَاطِلَةٌ »." },
+      { q: "La hauteur doit-elle être grande pour que la prière soit nulle, selon al-Dasūqī ?", choix: ["Oui, plus d'une coudée", "Oui, plus d'un empan", "Non : grande ou petite", "Seulement sur une terrasse"], bonne: 2, explication: "« ظَاهِرُهُ سَوَاءٌ كَانَ الْعُلُوُّ كَثِيرًا أَوْ يَسِيرًا »." },
+      { q: "Mise en situation : selon Ibn Zarb, l'imam qui s'est mis en hauteur par orgueil ne refait pas sa prière. Qu'en dit al-Ḥaṭṭāb ?", choix: ["Que ce n'est pas l'avis à suivre", "Qu'il a raison", "Que l'imam refait seulement dans le temps", "Qu'il faut demander au juge"], bonne: 0, explication: "« وَمَا قَالَهُ ابْنُ زَرْبٍ غَيْرُ ظَاهِرٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "118–120" },
+    alertes: [
+      "Dans Mawāhib (569/669), le « ص » suivi de « أَوْ إلَى فَقْدِ الْعِلَّةِ، وَهُوَ التَّكَبُّرُ » est une suite de la citation d'Ibn Shās, mise en forme comme un lemme ; ce n'est pas un segment de Khalīl (plan, unité 169).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 336–337 (Shamela 21604, pages 335–336) ; témoins : al-Kharashī et al-ʿAdawī (91/390–391) ; al-Mawwāq (21611/613)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-30",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 30,
+    titre: "Sauf une faible hauteur, comme un empan",
+    titre_ar: "إلَّا بِكَشِبْرٍ",
+    objectif: "Savoir dans quels cas l'imam peut être plus haut que ses suiveurs.",
+    matn: "إلَّا بِكَشِبْرٍ",
+    regle_pratique: "L'imam peut être un peu plus haut que ses suiveurs — environ un empan ou un avant-bras — s'il n'a pas d'intention d'orgueil ; de même s'il le fait pour enseigner, par nécessité (lieu étroit), ou s'il avait commencé seul et qu'on l'a suivi ensuite.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le passage ne parle pas de nullité dans ces cas ; avec une intention d'orgueil, la prière est nulle même pour une faible hauteur (al-Ḥaṭṭāb ; voir les divergences)."
+    },
+    explication: "Al-Dardīr excepte de « لَا عَكْسُهُ » : « إلَّا بِكَشِبْرٍ » « أَوْ قَصْدِ تَعْلِيمٍ أَوْ ضَرُورَةٍ كَضِيقِ مَكَان أَوْ لَمْ يَدْخُلْ عَلَى ذَلِكَ », c'est-à-dire qu'il priait seul en hauteur et qu'on l'a suivi d'en bas sans que ce soit prévu. Al-Dasūqī : « أَيْ إلَّا أَنْ يَكُونَ عُلُوُّ الْإِمَامِ عَلَى الْمَأْمُومِ يَسِيرًا بِأَنْ كَانَ ذَلِكَ الْعُلُوُّ قَدْرَ شِبْرٍ أَوْ ذِرَاعٍ ».\n\nAl-Ḥaṭṭāb : « وَنَحْوُ الشِّبْرِ عَظْمُ الذِّرَاعِ » ; cela est permis sans intention d'orgueil, « فَهُوَ مُسْتَثْنًى مِنْ قَوْلِهِ لَا عَكْسُهُ ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (Mudawwana, par al-Mawwāq et al-Ḥaṭṭāb)", avis: "Sauf « دُكَّانًا يَسِيرَ الِارْتِفَاعِ، مِثْلُ مَا كَانَ عِنْدَنَا بِمِصْرَ فَتُجْزِيهِمْ الصَّلَاةُ » (al-Mawwāq) ; Abū Muḥammad : « مِثْلُ الشِّبْرِ وَعَظْمِ الذِّرَاعِ ».", statut: "non_precise" },
+      { auteur: "Ibn Shās (par Ibn Farḥūn, cité par al-Ḥaṭṭāb)", avis: "Valide « إنْ كَانَ الِارْتِفَاعُ يَسِيرًا كَالشِّبْرِ وَعَظْمِ الذِّرَاعِ وَنَحْوِهِ » ; pour une grande hauteur, trois avis des tardifs.", statut: "non_precise" },
+      { auteur: "Ibn ʿAzm (commentaire de la Risāla, par al-Ḥaṭṭāb)", avis: "« وَإِنْ ضَاقَ الْمَوْضِعُ وَدَعَتْ الضَّرُورَةُ إلَى صَلَاةِ الْإِمَامِ فِي مُرْتَفِعٍ وَلَا يَسَعُ زِيَادَةً عَلَيْهِ جَازَ ».", statut: "non_precise" },
+      { auteur: "Faḍl, et Saḥnūn (par al-Mawwāq)", avis: "Si le lieu est étroit, « فَلَا بَأْسَ أَنْ يُصَلِّيَ بِصَلَاتِهِ نَاسٌ … أَسْفَلَ مِنْهُ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis pour une faible hauteur (empan, avant-bras), ou pour enseigner, par nécessité, ou si l'imam n'avait pas prévu d'être suivi (al-Dardīr ; al-Dasūqī).",
+    tarjih_hattab: "L'exception porte sur « لَا عَكْسُهُ », non sur l'intention d'orgueil, qui annule même pour une faible hauteur : « لَا كَمَا يَتَبَادَرُ أَنَّهُ مُسْتَثْنًى مِنْ مَسْأَلَةِ قَصْدِ الْكِبْرِ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb : la réprobation tombe par la nécessité, quand l'imam a commencé seul, ou quand il veut enseigner (« كَمَا نَصَّ عَلَيْهِ عِيَاضٌ ») ; al-Ṭirāz : « قَدْ يَجُوزُ ذَلِكَ عِنْدَ الْعُذْرِ فِي الْأَسْوَاقِ وَنَحْوِهَا ».",
+      "Ibn Farḥūn (par al-Ḥaṭṭāb) : celui qui a commencé seul en hauteur, puis qu'un autre suit : « لَمْ يُكْرَهْ؛ لِأَنَّ الْإِمَامَ لَمْ يَقْصِدْ إلَى الْعَبَثِ وَالتَّكَبُّرِ ».",
+      "Mālik (al-Majmūʿa, par Sanad, cité par al-Ḥaṭṭāb), pour l'imam dans un bateau avec des gens au-dessus et d'autres en dessous : « إنْ لَمْ يَجِدُوا بُدًّا فَذَلِكَ جَائِزٌ ».",
+      "Al-Kharashī : l'avant-bras va « مِنْ طَيِّ الْمِرْفَقِ إلَى مَبْدَأِ الْكَفِّ », d'une taille moyenne ; al-ʿAdawī donne pour exemple d'enseignement la prière du Prophète sur le minbar."
+    ],
+    divergences: [
+      "Divergence — ce dont l'exception est tirée. Al-Ḥaṭṭāb, al-Dardīr et al-Kharashī : de « لَا عَكْسُهُ » ; al-Ṭikhkhīkhī : de l'intention d'orgueil. Al-Dasūqī, d'après Bannānī : al-Misnāwī rapporte d'al-Māzirī « عَدَمُ بُطْلَانِهَا بِقَصْدِ الْكِبْرِ بِالْعُلُوِّ الْيَسِيرِ », approuvé par son maître al-ʿAdawī ; alors la lecture d'al-Ṭikhkhīkhī se défend (« كَمَا قَالَ الطَّخِّيخِيُّ »)."
+    ],
+    exemple: "Dans une petite mosquée, l'emplacement de l'imam est surélevé d'une marche, à peu près un empan. C'est permis. Un enseignant qui dirige la prière sur une estrade pour montrer les gestes à ses élèves est aussi dans un cas permis.",
+    erreurs_frequentes: [
+      "Croire que la moindre hauteur de l'imam est réprouvée.",
+      "Croire qu'une faible hauteur excuse l'intention d'orgueil.",
+      "Croire que la nécessité (lieu étroit) ne compte pas."
+    ],
+    termes: [
+      { ar: "شِبْر", translit: "chibr", def: "Empan : distance entre le pouce et le petit doigt, main ouverte." },
+      { ar: "ذِرَاع", translit: "dhirâʿ", def: "Coudée ; selon al-Kamāl ibn Abī Sharīf, ici deux empans." }
+    ],
+    quiz: [
+      { q: "Quelle hauteur de l'imam est permise sans orgueil ?", choix: ["Un étage", "Environ un empan ou un avant-bras", "Une coudée et demie", "Aucune"], bonne: 1, explication: "« قَدْرَ شِبْرٍ أَوْ ذِرَاعٍ » ; « وَنَحْوُ الشِّبْرِ عَظْمُ الذِّرَاعِ »." },
+      { q: "Dans quel autre cas l'imam peut-il être plus haut, selon al-Dardīr ?", choix: ["Pour enseigner la prière", "Pour être mieux vu", "Le vendredi", "S'il est le plus âgé"], bonne: 0, explication: "« أَوْ قَصْدِ تَعْلِيمٍ »." },
+      { q: "Selon al-Ḥaṭṭāb, l'exception « comme un empan » excuse-t-elle l'intention d'orgueil ?", choix: ["Oui, toujours", "Oui, si les suiveurs sont nombreux", "Oui, hors de la mosquée", "Non : elle porte sur l'élévation sans orgueil"], bonne: 3, explication: "« فَهُوَ مُسْتَثْنًى مِنْ قَوْلِهِ لَا عَكْسُهُ »." },
+      { q: "Mise en situation : Youcef prie seul sur un balcon ; des gens arrivent et le suivent d'en bas. Que dit Ibn Farḥūn (par al-Ḥaṭṭāb) ?", choix: ["Ils doivent refaire leur prière", "C'est interdit", "Ce n'est pas réprouvé : il n'a pas voulu l'orgueil", "Youcef doit descendre"], bonne: 2, explication: "« لَمْ يُكْرَهْ؛ لِأَنَّ الْإِمَامَ لَمْ يَقْصِدْ إلَى الْعَبَثِ وَالتَّكَبُّرِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "120" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 337 (Shamela 21604, page 336) ; témoins : al-Kharashī et al-ʿAdawī (91/391) ; al-Mawwāq (21611/613–614)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-31",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 31,
+    titre: "L'imam en hauteur avec un groupe semblable aux autres : hésitation",
+    titre_ar: "وَهَلْ يَجُوزُ إنْ كَانَ مَعَ الْإِمَامِ طَائِفَةٌ كَغَيْرِهِمْ تَرَدُّدٌ",
+    objectif: "Savoir si l'imam peut prier en hauteur quand un groupe de fidèles ordinaires est avec lui.",
+    matn: "وَهَلْ يَجُوزُ إنْ كَانَ مَعَ الْإِمَامِ طَائِفَةٌ كَغَيْرِهِمْ تَرَدُّدٌ",
+    regle_pratique: "Si l'imam en hauteur a avec lui un groupe de gens ordinaires, comme ceux d'en bas, il n'y a pas d'interdiction selon l'avis retenu par al-Dasūqī ; s'il est seul, ou avec des notables, la règle de la fiche sal-01-13-28 s'applique. Les savants tardifs ont hésité sur ce point.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Ibn Bashīr (par al-Mawwāq) : si ceux qui montent avec l'imam le font par orgueil, « بَطَلَتْ صَلَاتُهُمْ »."
+    },
+    explication: "« وَهَلْ يَجُوزُ » l'élévation de l'imam « إنْ كَانَ مَعَ الْإِمَامِ » en haut « طَائِفَةٌ كَغَيْرِهِمْ » — « أَيْ مُمَاثَلَةٍ لِغَيْرِهِمْ مِنْ الَّذِينَ اقْتَدَوْا بِهِ فِي الْمَكَانِ السَّافِلِ فِي الشَّرَفِ وَالْمِقْدَارِ » —, ou non ? Il y a « تَرَدُّدٌ » « لِلْمُتَأَخِّرِينَ » (al-Dardīr).\n\nAl-Ḥaṭṭāb : selon al-Ṭirāz, « وَظَاهِرُ الْمَذْهَبِ أَنْ لَا فَرْقَ فِي ذَلِكَ » ; selon d'autres, dont Ibn al-Jallāb, s'il y a un groupe avec l'imam, « فَلَا بَأْسَ بِهِ ». Khalīl ajoute « كَغَيْرِهِمْ » d'après at-Tawḍīḥ : non des notables, « فَإِنَّ ذَلِكَ مِمَّا يَزِيدُهُ فَخْرًا وَعَظَمَةً ».",
+    aqwal: [
+      { auteur: "Sanad (al-Ṭirāz, par al-Ḥaṭṭāb)", avis: "Pas de différence : « وَظَاهِرُ الْمَذْهَبِ أَنْ لَا فَرْقَ فِي ذَلِكَ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Jallāb et certains compagnons (par al-Ṭirāz, cité par al-Ḥaṭṭāb)", avis: "« فَأَمَّا إنْ كَانَ مَعَ الْإِمَامِ طَائِفَةٌ فَلَا بَأْسَ بِهِ ».", statut: "non_precise" },
+      { auteur: "Certains juristes, par Ibn Yūnus (par al-Mawwāq)", avis: "« إذَا كَانَ مَعَ الْإِمَامِ قَوْمٌ فَلَا شَيْءَ عَلَيْهِمْ، وَصَلَاةُ الْجَمِيعِ تَامَّةٌ ».", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "S'ils montent avec l'imam par orgueil, « بَطَلَتْ صَلَاتُهُمْ » ; sinon, « فَفِي إعَادَةِ الصَّلَاةِ قَوْلَانِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé par al-Dasūqī, d'après son maître al-ʿAdawī : pas d'interdiction si des gens ordinaires sont avec l'imam (« فَلَا مَنْعَ وَهُوَ الْمُعْتَمَدُ ») ; la question ne se pose pas si l'endroit élevé est prévu pour l'imam et les suiveurs.",
+    tarjih_hattab: "Khalīl aurait pu omettre cette hésitation et s'en tenir à ce qu'al-Ṭirāz donne comme « ظَاهِرُ الْمَذْهَبِ » : pas de différence.",
+    tanbihat: [
+      "Al-Dasūqī : si l'endroit élevé est prévu pour l'imam et les suiveurs, et que certains, par paresse, prient en bas, « فَلَا كَرَاهَةَ وَلَا مَنْعَ اتِّفَاقًا ».",
+      "Al-Ḥaṭṭāb propose une rédaction plus complète : réprouver l'élévation de l'imam, sauf comme un empan, par nécessité ou pour enseigner ; la permettre au suiveur ; et la nullité pour l'orgueil, dans tous les cas."
+    ],
+    divergences: [
+      "Divergence — al-Ḥaṭṭāb retient, après al-Ṭirāz, « وَظَاهِرُ الْمَذْهَبِ أَنْ لَا فَرْقَ » ; al-Dasūqī, d'après son maître al-ʿAdawī : s'il y a avec l'imam des gens ordinaires, « فَلَا مَنْعَ وَهُوَ الْمُعْتَمَدُ »."
+    ],
+    exemple: "Dans une mosquée à mezzanine, l'imam prie en haut avec une dizaine de fidèles ordinaires, et d'autres prient en bas. Selon l'avis retenu par al-Dasūqī, ce n'est pas interdit. S'il était seul en haut, ou entouré de notables, la règle de la fiche sal-01-13-28 s'appliquerait.",
+    erreurs_frequentes: [
+      "Croire que la présence de notables avec l'imam suffit.",
+      "Croire que l'hésitation est tranchée par Khalīl.",
+      "Croire que la prière devient réprouvée quand certains, par paresse, prient en bas d'une mezzanine prévue pour tous."
+    ],
+    termes: [
+      { ar: "تَرَدُّد", translit: "taraddoud", def: "Hésitation, perplexité. Chez Khalīl : hésitation des savants tardifs, sur la transmission des anciens ou faute de texte des anciens." }
+    ],
+    quiz: [
+      { q: "Que signale « تَرَدُّدٌ » ici, selon al-Dardīr ?", choix: ["Une hésitation des savants tardifs", "Une erreur de copie", "Un avis de Mālik", "Une interdiction"], bonne: 0, explication: "« تَرَدُّدٌ » « لِلْمُتَأَخِّرِينَ »." },
+      { q: "Quel est l'avis retenu par al-Dasūqī (d'après al-ʿAdawī) si l'imam a avec lui des gens ordinaires ?", choix: ["C'est interdit", "La prière est nulle", "C'est réprouvé", "Il n'y a pas d'interdiction"], bonne: 3, explication: "« فَلَا مَنْعَ وَهُوَ الْمُعْتَمَدُ »." },
+      { q: "Pourquoi Khalīl précise-t-il « comme les autres » ?", choix: ["Pour exclure les femmes", "Pour exclure les notables, qui ajouteraient à la gloire de l'imam", "Pour exclure les enfants", "Pour exclure les voyageurs"], bonne: 1, explication: "« فَإِنَّ ذَلِكَ مِمَّا يَزِيدُهُ فَخْرًا وَعَظَمَةً »." },
+      { q: "Mise en situation : la mezzanine est prévue pour l'imam et tous les fidèles, mais certains prient en bas par paresse. Que dit al-Dasūqī ?", choix: ["C'est interdit", "La prière de ceux d'en bas est nulle", "Ni réprobation ni interdiction, d'un commun accord", "L'imam doit descendre"], bonne: 2, explication: "« فَلَا كَرَاهَةَ وَلَا مَنْعَ اتِّفَاقًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "120–121" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 337 (Shamela 21604, page 336) ; témoins : al-Kharashī (91/391) ; al-Mawwāq (21611/614–615)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-32",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 32,
+    titre: "Celui qui fait entendre les takbīr, et suivre l'imam grâce à lui",
+    titre_ar: "وَمُسْمِعٌ وَاقْتِدَاءٌ بِهِ",
+    objectif: "Savoir si l'on peut suivre l'imam grâce à un fidèle qui répète les takbīr à voix haute.",
+    matn: "وَمُسْمِعٌ وَاقْتِدَاءٌ بِهِ",
+    regle_pratique: "On peut désigner quelqu'un qui répète à voix haute les takbīr pour faire connaître les gestes de l'imam, et suivre l'imam grâce à lui ; mais il vaut mieux que l'imam élève lui-même la voix.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Al-Ḥaṭṭāb : si ce répétiteur n'est pas en prière ou n'a pas ses ablutions, « فَإِنَّ الظَّاهِرَ عَدَمُ صِحَّةِ صَلَاةِ الْمُقْتَدِي بِهِ »."
+    },
+    explication: "Est permis un « مُسَمِّعٌ » : « أَيْ اتِّخَاذُهُ وَنَصْبُهُ لِيُسَمِّعَ الْمَأْمُومِينَ بِرَفْعِ صَوْتِهِ بِالتَّكْبِيرِ فَيَعْلَمُونَ فِعْلَ الْإِمَامِ » (al-Dardīr) ; et le suivi « أَيْ الِاقْتِدَاءُ بِالْإِمَامِ بِسَبَبِ سَمَاعِهِ », « وَالْأَفْضَلُ أَنْ يَرْفَعَ الْإِمَامُ صَوْتَهُ وَيَسْتَغْنِيَ عَنْ الْمُسَمِّعِ ».\n\nAl-Burzulī (par al-Ḥaṭṭāb) : « فَمَا عَلَيْهِ السَّلَفُ وَالْخَلَفُ مِنْ جَوَازِ هَذَا الْفِعْلِ حُجَّةٌ بَالِغَةٌ عَلَى مَنْ خَالَفَهُمْ ». Il pose la question : ce répétiteur représente-t-il l'imam, et doit-il en avoir les conditions, ou n'est-il qu'un signe (« عِلْمٌ ») de sa prière ?",
+    aqwal: [
+      { auteur: "Al-Burzulī (par al-Ḥaṭṭāb)", avis: "Il est un signe : « وَهَذَا هُوَ الظَّاهِرُ عِنْدِي؛ لِأَنَّهُ عِلْمٌ عَلَى مَعْرِفَةِ أَفْعَالِ الْإِمَامِ خَاصَّةً لَا أَنَّهُ نَائِبٌ عَنْهُ ».", statut: "non_precise" },
+      { auteur: "Al-Shabībī (par al-Burzulī, cité par al-Ḥaṭṭāb)", avis: "Il doit avoir les conditions de l'imam : « وَبِالْأَوَّلِ كَانَ يُفْتِي شَيْخُنَا أَبُو مُحَمَّدٍ الشَّبِيبِيُّ ».", statut: "non_precise" },
+      { auteur: "Ibn Qaddāḥ (par al-Burzulī, cité par al-Ḥaṭṭāb)", avis: "« لَا يَجُوزُ أَنْ يُسْمِعَ الصَّغِيرُ » ; mais celui qui l'a suivi a une prière valide.", statut: "non_precise" },
+      { auteur: "Avis mashhūr (par al-Burzulī, cité par al-Ḥaṭṭāb)", avis: "La prière de celui qui suit est valide dans tous les cas : « وَالْمَشْهُورُ صِحَّتُهَا مُطْلَقًا ».", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : permis, l'imam qui élève la voix valant mieux (al-Dardīr). Pour le répétiteur qui n'a pas les conditions de l'imam, voir les divergences.",
+    tarjih_hattab: "Il approuve al-Burzulī (le répétiteur est un signe), « إلَّا فِيمَنْ يُسْمِعُ، وَهُوَ عَلَى غَيْرِ وُضُوءٍ أَوْ، وَهُوَ فِي غَيْرِ صَلَاةٍ » : suivre celui-là ne vaut pas, car il sort des quatre degrés du suivi.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb : « مَرَاتِبُ الِاقْتِدَاءِ أَرْبَعَةٌ » : voir les gestes de l'imam ou des suiveurs, entendre l'imam ou les suiveurs. Al-ʿAdawī les classe : voir l'imam, l'entendre, voir les suiveurs, les entendre.",
+      "Al-Madkhal (par al-Ḥaṭṭāb) : si la prière du répétiteur est nulle, la nullité gagne celle de ceux qui ont suivi par lui.",
+      "Al-Burzulī (par al-Ḥaṭṭāb) : celui qui fait le salut après l'imam et avant le répétiteur a une prière valide ; s'il a entendu le salut de l'imam, c'est ce qu'il fallait faire.",
+      "Al-Dasūqī : c'est permis même si le répétiteur ne vise par ses takbīr qu'à faire entendre, « خِلَافًا لِلشَّافِعِيَّةِ »."
+    ],
+    divergences: [
+      "Divergence — le répétiteur sans les conditions de l'imam. Al-Dasūqī : la lettre de Khalīl vaut « وَلَوْ كَانَ صَبِيًّا أَوْ امْرَأَةً أَوْ مُحْدَثًا أَوْ كَافِرًا », selon l'avis qu'il est un signe, et non selon l'avis qu'il représente l'imam ; il ajoute, d'après son maître al-ʿAdawī, « وَاخْتَارَ الْأَوَّلَ الْمَازِرِيُّ وَاللَّقَانِيُّ ». Al-ʿAdawī (sur al-Kharashī) : al-Burzulī et al-Laqānī retiennent la validité, « وَاسْتَظْهَرَ الْحَطَّابُ الصِّحَّةَ إلَّا فِيمَنْ لَيْسَ مُصَلِّيًا أَوْ غَيْرَ مُتَوَضِّئٍ »."
+    ],
+    exemple: "À la prière de la fête, la foule est immense ; un fidèle, près de l'imam, répète les takbīr à voix haute pour ceux du fond, qui suivent ainsi l'imam. C'est permis. Il vaut mieux que l'imam élève lui-même la voix quand c'est possible.",
+    erreurs_frequentes: [
+      "Croire qu'on suit le répétiteur et non l'imam.",
+      "Croire que ce rôle est réprouvé ou une innovation.",
+      "Prendre comme répétiteur quelqu'un qui ne prie pas (al-Ḥaṭṭāb : la prière de ceux qui le suivent ne vaut pas)."
+    ],
+    termes: [
+      { ar: "مُسَمِّع", translit: "mousammiʿ", def: "Celui qui répète à voix haute les takbīr de l'imam pour les fidèles éloignés." }
+    ],
+    quiz: [
+      { q: "Peut-on suivre l'imam grâce à un fidèle qui répète les takbīr à voix haute ?", choix: ["Non, c'est une innovation", "Seulement le vendredi", "Seulement si l'imam est malade", "Oui"], bonne: 3, explication: "« وَمُسْمِعٌ وَاقْتِدَاءٌ بِهِ » est rangé parmi les choses permises." },
+      { q: "Qu'est-ce qui vaut mieux, selon al-Dardīr ?", choix: ["Avoir plusieurs répétiteurs", "Que chacun prie seul", "Que l'imam élève lui-même la voix", "Que le répétiteur soit au premier rang"], bonne: 2, explication: "« وَالْأَفْضَلُ أَنْ يَرْفَعَ الْإِمَامُ صَوْتَهُ »." },
+      { q: "Selon al-Burzulī, le répétiteur représente-t-il l'imam ?", choix: ["Non : c'est un signe qui fait connaître ses gestes", "Oui, comme un véritable imam", "Oui, s'il a la permission", "Seulement le vendredi"], bonne: 0, explication: "« لِأَنَّهُ عِلْمٌ عَلَى مَعْرِفَةِ أَفْعَالِ الْإِمَامِ خَاصَّةً لَا أَنَّهُ نَائِبٌ عَنْهُ »." },
+      { q: "Mise en situation : le répétiteur dit les takbīr sans prier lui-même. Que dit al-Ḥaṭṭāb de la prière de ceux qui le suivent ?", choix: ["Elle est valide", "Elle ne vaut pas, selon ce qui lui paraît juste", "Elle est seulement réprouvée", "Elle est recommandée"], bonne: 1, explication: "« فَإِنَّ الظَّاهِرَ عَدَمُ صِحَّةِ صَلَاةِ الْمُقْتَدِي بِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "121–122" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « وَمُسْمِعٌ » ; al-Dardīr et al-Kharashī ont « مُسَمِّعٌ » (plan, unité 169).",
+      "Al-Dasūqī : « وَاخْتَارَ الْأَوَّلَ الْمَازِرِيُّ وَاللَّقَانِيُّ » : « الْأَوَّلَ » peut renvoyer au premier avis qu'il cite (le signe) ou au premier terme des vers qu'il rapporte (« وَكِيلٌ ») ; al-ʿAdawī (sur al-Kharashī) attribue à al-Laqānī la validité. Lecture incertaine, alerte non bloquante.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 337 (Shamela 21604, page 336) ; témoins : al-Kharashī et al-ʿAdawī (91/391) ; al-Mawwāq (21611/615)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-32b",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 32,
+    titre: "Suivre l'imam en le voyant, même depuis une maison",
+    titre_ar: "أَوْ بِرُؤْيَةٍ وَإِنْ بِدَارٍ",
+    objectif: "Savoir si l'on peut suivre l'imam en le voyant, depuis un autre lieu que le sien.",
+    matn: "أَوْ بِرُؤْيَةٍ وَإِنْ بِدَارٍ",
+    regle_pratique: "On peut suivre l'imam en le voyant, ou en voyant ceux qui le suivent, même depuis une maison, l'imam étant à la mosquée ou ailleurs, avec ou sans obstacle entre eux ; si l'on ne peut à la fois le voir et l'entendre, c'est réprouvé, mais la prière vaut.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Al-Lakhmī (par al-Dasūqī) : même dans les cas réprouvés, « فَإِنْ تَرَكَ جَمِيعَ ذَلِكَ مَضَتْ وَأَجْزَأَتْهُمْ صَلَاتُهُمْ »."
+    },
+    explication: "Est permis le suivi « بِرُؤْيَةٍ » « لِلْإِمَامِ أَوْ لِمَأْمُومِهِ » (al-Dardīr), même si le suiveur est « بِدَارٍ » « وَالْإِمَامُ بِمَسْجِدٍ » ou ailleurs. Al-Dasūqī : cela vaut pour entendre comme pour voir, que l'imam soit à la mosquée ou ailleurs, « كَانَ بَيْنَهُمَا حَائِلٌ أَمْ لَا ».\n\nAl-Dasūqī : Khalīl réunit ainsi les quatre degrés du suivi : voir l'imam, voir un suiveur, entendre le répétiteur, entendre l'imam.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Dasūqī, d'après Bannānī)", avis: "Permis pour les gens d'une maison proche de la mosquée « إذَا كَانَ إمَامُ الْمَسْجِدِ فِي قِبْلَتِهِمْ يَسْمَعُونَهُ وَيَرَوْنَهُ » ; réprouvé s'ils le voient de loin sans l'entendre, ou l'entendent sans le voir à cause d'un obstacle.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis (al-Dardīr) ; al-Dasūqī, d'après Bannānī : la permission comprend ici le réprouvé (« أَنَّ الْمُرَادَ بِالْجَوَازِ هُنَا مُطْلَقُ الْإِذْنِ الشَّامِلِ لِلْكَرَاهَةِ »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : cela vaut « فِي غَيْرِ الْجُمُعَةِ ».",
+      "Al-Dasūqī : énigme : celui dont la prière vaut seul et comme imam, mais non comme suiveur, « وَهُوَ الْأَعْمَى الْأَصَمُّ » (fiche sal-01-13-17).",
+      "Al-Dasūqī, d'après Bannānī : Abū l-Ḥasan a rapporté et approuvé la parole d'al-Lakhmī."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī et al-Kharashī : permis depuis une maison, l'imam étant à la mosquée ou ailleurs ; al-Kharashī ajoute « فِي غَيْرِ الْجُمُعَةِ »."
+    ],
+    exemple: "Une femme âgée habite juste en face de la mosquée ; de sa fenêtre, elle voit et entend l'imam. Elle peut prier chez elle en le suivant, sauf le vendredi. Si elle le voyait sans l'entendre, ce serait réprouvé, mais sa prière vaudrait.",
+    erreurs_frequentes: [
+      "Croire qu'il faut être dans la mosquée pour suivre l'imam.",
+      "Croire qu'un mur entre eux empêche toujours de suivre.",
+      "Croire que c'est permis pour la prière du vendredi (al-Kharashī : non)."
+    ],
+    termes: [],
+    quiz: [
+      { q: "Peut-on suivre l'imam depuis une maison voisine de la mosquée ?", choix: ["Non", "Seulement le vendredi", "Oui, si on le voit ou l'entend", "Seulement avec sa permission"], bonne: 2, explication: "« أَوْ بِرُؤْيَةٍ وَإِنْ بِدَارٍ »." },
+      { q: "Suffit-il de voir l'un des suiveurs, selon al-Dardīr ?", choix: ["Non, il faut voir l'imam", "Oui", "Seulement pour la prière du soir", "Seulement s'ils sont dix"], bonne: 1, explication: "« لِلْإِمَامِ أَوْ لِمَأْمُومِهِ »." },
+      { q: "Que dit al-Lakhmī (par al-Dasūqī) de ceux qui voient l'imam de loin sans l'entendre ?", choix: ["C'est obligatoire", "C'est recommandé", "La prière est nulle", "C'est réprouvé, mais la prière vaut"], bonne: 3, explication: "Réprouvé, puis : « فَإِنْ تَرَكَ جَمِيعَ ذَلِكَ مَضَتْ وَأَجْزَأَتْهُمْ صَلَاتُهُمْ »." },
+      { q: "Mise en situation : Aïcha, chez elle en face de la mosquée, voit et entend l'imam par sa fenêtre un jour ordinaire. Que dit al-Lakhmī (par al-Dasūqī) ?", choix: ["C'est permis", "C'est interdit", "Elle doit aller à la mosquée", "Elle doit prier seule"], bonne: 0, explication: "« إذَا كَانَ إمَامُ الْمَسْجِدِ فِي قِبْلَتِهِمْ يَسْمَعُونَهُ وَيَرَوْنَهُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "337" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 337–338 (Shamela 21604, pages 336–337) ; témoins : al-Kharashī (91/391)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-173 */
+  /* FIN-UNITE-174 */
 ]);
