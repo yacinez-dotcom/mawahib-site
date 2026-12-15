@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 34 — v34.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 34 — v34.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-13 (ce qui est permis dans la prière en groupe et à la mosquée).
@@ -8,6 +8,8 @@
    v34.1 : unité 174 — sal-01-13-26d, -27, -28, -29, -30, -31, -32, -32b (Mawāhib, t. 2, p. 117–122 ; al-Dardīr / al-Dasūqī,
            t. 1, p. 336–338) (2026-12-15) ; 26d, 32b d'après al-Dardīr (n° 1164) ; n° 1192 ;
            témoins : al-Kharashī et al-ʿAdawī (91/390–391), al-Mawwāq (21611/611–615).
+   v34.2 : unité 175 — sal-01-13-33 à -40 (Mawāhib, t. 2, p. 122–126 ; al-Dardīr / al-Dasūqī, t. 1, p. 337–339)
+           (2026-12-15) ; n° 1193 ; témoins : al-Kharashī et al-ʿAdawī (91/391–393), al-Mawwāq (21611/617–622).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 173 */
@@ -853,6 +855,438 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 337–338 (Shamela 21604, pages 336–337) ; témoins : al-Kharashī (91/391)."
     ],
     verification: "verifie"
+  },
+  /* Unité 175 */
+  {
+    id: "sal-01-13-33",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 33,
+    titre: "Condition pour suivre l'imam : en avoir l'intention ; l'imam, lui, n'en a pas besoin",
+    titre_ar: "وَشَرْطُ الِاقْتِدَاءِ نِيَّتُهُ بِخِلَافِ الْإِمَامِ",
+    objectif: "Savoir que suivre l'imam demande l'intention de le suivre dès le début de la prière, alors que l'imam n'a pas besoin d'avoir l'intention de diriger.",
+    matn: "وَشَرْطُ الِاقْتِدَاءِ نِيَّتُهُ بِخِلَافِ الْإِمَامِ",
+    regle_pratique: "Pour que sa prière derrière l'imam soit valide, le suiveur doit avoir l'intention de le suivre dès le début de la prière ; celui qui a commencé seul ne peut plus, en cours de prière, se mettre à suivre un imam. L'imam, lui, n'a pas besoin d'avoir l'intention de diriger, sauf dans les cas des fiches suivantes.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Al-Dardīr : celui qui a commencé seul puis a eu l'intention de suivre un autre, sa prière « بَطَلَتْ لِعَدَمِ نِيَّةِ الِاقْتِدَاءِ أَوَّلَ الصَّلَاةِ »."
+    },
+    explication: "La condition de validité du suivi est « نِيَّتُهُ », c'est-à-dire « نِيَّةُ اقْتِدَائِهِ بِالْإِمَامِ أَوَّلَ صَلَاتِهِ » (al-Dardīr) ; « فَمَحَطُّ الشَّرْطِيَّةِ قَوْلُنَا أَوَّلَ صَلَاتِهِ ». Pour l'imam au contraire, « فَلَيْسَتْ نِيَّةُ الْإِمَامَةِ شَرْطًا فِي إمَامَتِهِ وَلَا فِي الِاقْتِدَاءِ بِهِ ».\n\nAl-Ḥaṭṭāb : Khalīl la compte ici parmi les conditions et ailleurs parmi les obligations de la prière ; dans les deux cas, la prière ne vaut pas sans elle (« سَوَاءٌ جُعِلَتْ فَرْضًا أَوْ شَرْطًا »). Il se demande comment on pourrait être suiveur sans intention, et conclut : « فَيَرْجِعُ كَلَامُهُمْ إلَى أَنْ يُشْتَرَطَ فِي صِحَّةِ الْمَأْمُومِ أَنْ يَنْوِيَ الِاقْتِدَاءَ بِالْإِمَامِ مِنْ أَوَّلِهَا ».",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "« وَشَرْطُ صِحَّةِ صَلَاةِ الْمَأْمُومِ مُطْلَقًا نِيَّةُ اتِّبَاعِهِ إمَامَهُ ».", statut: "non_precise" },
+      { auteur: "Avis mashhūr (par al-Qabbāb, cité par al-Ḥaṭṭāb)", avis: "Celui qui a commencé seul puis suit un imam : « الْمَشْهُورُ أَنَّ ذَلِكَ لَا يَنْبَغِي وَتَبْطُلُ صَلَاتُهُ إنْ فَعَلَ ».", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb, d'après Ibn al-Qāsim et les compagnons de Mālik (par al-Qabbāb, cité par al-Ḥaṭṭāb)", avis: "La prière vaut (« وَقِيلَ تَصِحُّ ») : l'imam en voyage qui, par ignorance, s'est mis à suivre un autre groupe, « أَجْزَأَتْهُ صَلَاتُهُ » ; ceux qui le suivaient refont toujours.", statut: "qawl" },
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "Pour l'imam : « لَا بَأْسَ أَنْ يَأْتَمَّ بِمَنْ لَمْ يَنْوِ هُوَ أَنْ يَؤُمَّك ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : intention de suivre exigée dès le début de la prière ; l'intention de diriger n'est pas exigée de l'imam (al-Dardīr ; al-Dasūqī).",
+    tarjih_hattab: "La condition porte sur l'intention de suivre dès le début : qui en a l'intention en cours de prière a une prière nulle ; c'est pourquoi Ibn al-Ḥājib en tire « فَلَا يَنْتَقِلُ مُنْفَرِدٌ لِجَمَاعَةٍ » (fiche sal-01-13-41b).",
+    tanbihat: [
+      "Ibn ʿAbd al-Salām, d'après les maîtres de ses maîtres (par al-Qabbāb, cité par al-Ḥaṭṭāb) : une intention implicite suffit (« يَكْفِي فِي ذَلِكَ مَا يَدُلُّ الْتِزَامًا ») : si on lui demandait ce qu'il attend, il répondrait « أَنْتَظِرُ الْإِمَامَ ».",
+      "Ibn al-Lubbī (par al-Mawwāq) : à quelqu'un qui disait n'avoir jamais eu cette intention, un maître répondit qu'il attendait le takbīr de son imam pour faire le sien : « تِلْكَ هِيَ نِيَّةُ الِاقْتِدَاءِ ».",
+      "Al-Dasūqī : l'imam qui avait l'intention de diriger puis l'abandonne pour prier seul a une prière nulle, « لِتَلَاعُبِهِ ».",
+      "Al-ʿAdawī (sur al-Kharashī) : l'intention de suivre n'a pas à être présente à l'esprit : « لِأَنَّ الْحُكْمِيَّةَ تَكْفِي »."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb et al-Dardīr : la condition porte sur le début de la prière (« فَمَحَطُّ الشَّرْطِيَّةِ قَوْلُنَا أَوَّلَ صَلَاتِهِ ») ; comme al-Ḥaṭṭāb, al-Dardīr et al-Kharashī notent qu'Ibn al-Ḥājib en tire la fiche 41b, et ajoutent que Khalīl aurait dû faire de même, « كَمَا فَعَلَ ابْنُ الْحَاجِبِ ».",
+      "Point à comparer — al-Qabbāb (par al-Ḥaṭṭāb) : le récit d'Ibn Ḥabīb d'après Ibn al-Qāsim « خِلَافُ مَا قَالَهُ عَبْدُ الْوَهَّابِ », de même dans l'audition de ʿĪsā ; l'avis répandu reste la nullité.",
+      "Complément — al-Kharashī : celui qui prie pour lui-même sans intention de suivre est seul, et sa prière vaut « إنْ قَرَأَ وَإِلَّا بَطَلَتْ مِنْ تَرْكِ الْقِرَاءَةِ »."
+    ],
+    exemple: "Karim commence seul le ʿaṣr dans un coin de la mosquée. Après une rakʿa, un groupe se forme derrière un imam ; il veut se joindre à eux sans recommencer. Ce n'est pas valide : l'intention de suivre devait être là dès son takbīr d'entrée.",
+    erreurs_frequentes: [
+      "Croire qu'on peut se mettre à suivre un imam au milieu d'une prière commencée seul.",
+      "Croire que l'imam doit toujours avoir l'intention de diriger.",
+      "Croire que l'intention doit être prononcée ou pensée en mots : attendre l'imam pour faire le takbīr suffit."
+    ],
+    termes: [
+      { ar: "اِقْتِدَاء", translit: "iqtidâ'", def: "Suivre un imām dans la prière." },
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." },
+      { ar: "مَأْمُوم", translit: "ma'moûm", def: "Celui qui prie derrière un imam." },
+      { ar: "إِمَامَة", translit: "imâma", def: "Le fait de diriger la prière en commun." },
+      { ar: "نِيَّةٌ حُكْمِيَّةٌ", translit: "niyyatoun houkmiyya", def: "Intention « de règle » : celle à laquelle on ne pense plus, mais que la Loi tient pour toujours présente." }
+    ],
+    quiz: [
+      { q: "Quand le suiveur doit-il avoir l'intention de suivre l'imam ?", choix: ["Avant la deuxième rakʿa", "Dès le début de la prière", "Avant la salutation finale", "Quand il le veut"], bonne: 1, explication: "« نِيَّةُ اقْتِدَائِهِ بِالْإِمَامِ أَوَّلَ صَلَاتِهِ »." },
+      { q: "L'imam doit-il avoir l'intention de diriger pour que la prière de ses suiveurs vaille ?", choix: ["Oui, toujours", "Oui, s'ils sont plus de trois", "Seulement à la mosquée", "Non, sauf dans quelques cas"], bonne: 3, explication: "« فَلَيْسَتْ نِيَّةُ الْإِمَامَةِ شَرْطًا فِي إمَامَتِهِ وَلَا فِي الِاقْتِدَاءِ بِهِ »." },
+      { q: "Que suffit-il pour avoir l'intention de suivre, selon Ibn al-Lubbī (par al-Mawwāq) ?", choix: ["Attendre le takbīr de l'imam pour faire le sien", "Prononcer une formule", "Se placer au premier rang", "Saluer l'imam avant la prière"], bonne: 0, explication: "« تِلْكَ هِيَ نِيَّةُ الِاقْتِدَاءِ »." },
+      { q: "Mise en situation : Karim a commencé seul ; après une rakʿa, il veut suivre un imam qui vient de commencer. Selon l'avis répandu ?", choix: ["Sa prière vaut", "Il fait une prosternation de l'oubli", "Sa prière est nulle", "Il doit suivre en silence"], bonne: 2, explication: "« الْمَشْهُورُ أَنَّ ذَلِكَ لَا يَنْبَغِي وَتَبْطُلُ صَلَاتُهُ إنْ فَعَلَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "122–123" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « وَشَرْطُ الِاقْتِدَاءِ نِيَّتُهُ » ; la fin du segment (« بِخِلَافِ الْإِمَامِ ») suit al-Dardīr et al-Mawwāq (plan).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 337–338 (Shamela 21604, pages 336–337) ; témoins : al-Kharashī et al-ʿAdawī (91/391) ; al-Mawwāq (21611/617–618)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-34",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 34,
+    titre: "Même pour la prière funéraire",
+    titre_ar: "وَلَوْ بِجِنَازَةٍ",
+    objectif: "Savoir si l'imam de la prière funéraire doit avoir l'intention de diriger.",
+    matn: "وَلَوْ بِجِنَازَةٍ",
+    regle_pratique: "Même pour la prière funéraire, l'imam n'a pas besoin d'avoir l'intention de diriger : la prière vaut sans cette intention.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Pas d'effet : selon al-Dardīr, le groupe n'est pas une condition de validité de cette prière ; voir les divergences pour l'avis contraire."
+    },
+    explication: "Par « لَوْ », Khalīl répond à celui qui exige l'intention de diriger dans la prière funéraire (al-Dasūqī : « وَرَدَّ بِلَوْ عَلَى مَنْ قَالَ لَا بُدَّ مِنْ نِيَّةِ الْإِمَامَةِ فِي صَلَاةِ الْجِنَازَةِ »). La raison, selon al-Dardīr : « إذْ لَيْسَتْ الْجَمَاعَةُ فِيهَا شَرْطُ صِحَّةٍ بَلْ كَمَالٍ عَلَى التَّحْقِيقِ ».\n\nAl-Ḥaṭṭāb rapporte d'at-Tawḍīḥ qu'Ibn Bashīr exigeait cette intention, parce qu'il tenait le groupe pour une condition ; « وَفِيهِ نَظَرٌ », car la Mudawwana dit que, s'il n'y a que des femmes, « صَلَّيْنَ أَفْذَاذًا ».",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par at-Tawḍīḥ, cité par al-Ḥaṭṭāb)", avis: "L'intention de diriger est obligatoire pour l'imam, « بِنَاءً عَلَى اشْتِرَاطِ الْجَمَاعَةِ فِيهَا ».", statut: "non_precise" },
+      { auteur: "Al-Lakhmī et l'auteur d'al-Maʿūna (par al-Ḥaṭṭāb)", avis: "« الْجَمَاعَةُ فِيهَا سُنَّةٌ وَلَيْسَتْ بِشَرْطٍ » ; de même Ibn Shās : « لَا تُشْتَرَطُ الْجَمَاعَةُ فِي الْجِنَازَةِ » (al-Mawwāq).", statut: "non_precise" },
+      { auteur: "Ibn Rushd (al-Muqaddimāt, par al-Ḥaṭṭāb)", avis: "Il pose le groupe comme condition : « فَإِنْ فُعِلَتْ بِغَيْرِ إمَامٍ أُعِيدَتْ ».", statut: "non_precise" },
+      { auteur: "Al-Qarāfī, par Ibn Rāshid (Ibn Farḥūn, cité par al-Ḥaṭṭāb)", avis: "Il ajoutait la jonction et la prière funéraire aux trois premiers cas : l'imam a l'intention de diriger « فِي ثَلَاثِ جِيمَاتٍ وَخَاءَيْنِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : pas d'intention de diriger exigée, le groupe n'étant qu'une perfection « عَلَى التَّحْقِيقِ » (al-Dardīr ; al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn ʿArafa (par al-Ḥaṭṭāb et al-Mawwāq) : « وَإِلْحَاقُ الْجِنَازَةِ بِالْجُمُعَةِ فِي وُجُوبِ الْجَمَاعَةِ يُلْحِقُهَا بِهَا فِي نِيَّةِ الْإِمَامَةِ ».",
+      "Ibn Farḥūn (par al-Ḥaṭṭāb) répond à at-Tawḍīḥ : le cas des femmes seules « فَرْضٌ نَادِرٌ » ; et s'ils veulent prier en groupe, « فَلَا بُدَّ لِلْإِمَامِ مِنْ نِيَّةِ الْإِمَامَةِ »."
+    ],
+    divergences: [
+      "Point à comparer — le statut du groupe dans la prière funéraire. Al-Dasūqī : « أَنَّ التَّحْقِيقَ أَنَّ الْجَمَاعَةَ فِيهَا مَنْدُوبَةٌ وَقِيلَ سُنَّةٌ » ; Ibn Rushd : obligatoire, la prière faite seul étant refaite « مَا لَمْ تُدْفَنْ » ; sur cet avis, l'intention de diriger serait exigée, « وَهُوَ الْمَرْدُودُ بِالْمُبَالَغَةِ فِي كَلَامِ الْمُصَنِّفِ ». Al-Ḥaṭṭāb rapporte « سُنَّةٌ » d'al-Lakhmī et d'al-Maʿūna ; al-Kharashī : « بَلْ شَرْطُ كَمَالٍ »."
+    ],
+    exemple: "À la mosquée, un fidèle s'avance pour diriger la prière sur un défunt sans penser à l'intention de diriger. La prière de tous vaut.",
+    erreurs_frequentes: [
+      "Croire que la prière funéraire est nulle si l'imam n'a pas l'intention de diriger.",
+      "Confondre la prière funéraire avec la prière du vendredi, où cette intention est exigée.",
+      "Croire que la prière funéraire n'est valide qu'en groupe."
+    ],
+    termes: [
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." },
+      { ar: "شَرْطُ كَمَالٍ", translit: "chartou kamâl", def: "Condition de perfection : son absence ôte un mérite sans rendre l'acte nul (al-Dasūqī, à propos du shafʿ)." }
+    ],
+    quiz: [
+      { q: "Dans la prière funéraire, l'imam doit-il avoir l'intention de diriger ?", choix: ["Non", "Oui", "Seulement pour un enfant", "Seulement s'il y a des femmes"], bonne: 0, explication: "« وَلَوْ بِجِنَازَةٍ » : comme pour les autres prières, l'intention de diriger n'est pas exigée." },
+      { q: "Pourquoi, selon al-Dardīr ?", choix: ["Parce qu'elle n'a pas d'inclinaison", "Parce qu'elle est courte", "Parce que le groupe n'y est pas une condition de validité", "Parce qu'elle se fait dehors"], bonne: 2, explication: "« إذْ لَيْسَتْ الْجَمَاعَةُ فِيهَا شَرْطُ صِحَّةٍ بَلْ كَمَالٍ »." },
+      { q: "Quel cas de la Mudawwana montre que le groupe n'y est pas une condition ?", choix: ["Le défunt enterré de nuit", "La prière sur un absent", "La prière à la mosquée", "Des femmes seules prient chacune seule"], bonne: 3, explication: "« لَوْ لَمْ يَكُنْ إلَّا نِسَاءٌ صَلَّيْنَ أَفْذَاذًا »." },
+      { q: "Mise en situation : un imam dirige une prière funéraire sans y penser comme imam. Qu'en dit Khalīl ?", choix: ["Il faut refaire la prière", "La prière vaut", "Seul l'imam refait", "Il faut une prosternation de l'oubli"], bonne: 1, explication: "« بِخِلَافِ الْإِمَامِ » « وَلَوْ بِجِنَازَةٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "123" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 338 (Shamela 21604, page 337) ; témoins : al-Kharashī (91/391) ; al-Mawwāq (21611/618)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-35",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 35,
+    titre: "Sauf le vendredi et la jonction des prières",
+    titre_ar: "إلَّا جُمُعَةً وَجَمْعًا",
+    objectif: "Savoir dans quelles prières l'imam doit avoir l'intention de diriger : le vendredi et la jonction de la nuit de pluie.",
+    matn: "إلَّا جُمُعَةً وَجَمْعًا",
+    regle_pratique: "L'imam doit avoir l'intention de diriger pour la prière du vendredi et pour la jonction du maghrib et du ʿishāʾ la nuit de pluie, car ces prières ne se font qu'en groupe ; sans elle, la prière est nulle pour lui et pour ceux qui le suivent.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Al-Dardīr : pour le vendredi, « فَلَوْ لَمْ يَنْوِهَا بَطَلَتْ عَلَيْهِ وَعَلَيْهِمْ لِانْفِرَادِهِ » ; pour la jonction, l'oubli de cette intention dans les deux prières les annule toutes deux."
+    },
+    explication: "Al-Ḥaṭṭāb : « يَعْنِي أَنَّ الْإِمَامَ يَلْزَمُهُ أَنْ يَنْوِيَ الْإِمَامَةَ إذَا صَلَّى الْجُمُعَةَ وَإِذَا جَمَعَ بَيْنَ الصَّلَاتَيْنِ », « وَهَذَا فِي الْجَمْعِ بَيْنَ الْمَغْرِبِ وَالْعِشَاءِ لَيْلَةَ الْمَطَرِ لَا فِي كُلِّ جَمْعٍ ». Al-Dardīr : pour le vendredi, « لِأَنَّ الْجَمَاعَةَ شَرْطُ صِحَّةٍ فِيهَا » ; pour la jonction, « لَيْلَةَ الْمَطَرِ فَقَطْ ».\n\nAl-Qabbāb (par al-Ḥaṭṭāb) : la jonction de ʿArafa, celle du voyageur pressé ou du malade ne demandent pas cette intention, « لِأَنَّ هَذِهِ الصَّلَوَاتِ تَصِحُّ فِيهَا الصَّلَاةُ بِدُونِ جَمَاعَةٍ ».",
+    aqwal: [
+      { auteur: "ʿAbd al-Wahhāb (al-Talqīn, par al-Mawwāq)", avis: "« لَا يَلْزَمُ الْإِمَامَ أَنْ يَنْوِيَ الْإِمَامَةَ إلَّا فِي الْجُمُعَةِ وَصَلَاةِ الْخَوْفِ » ; al-Māzirī ajoute la succession de l'imam.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (Qawāʿid, par al-Ḥaṭṭāb)", avis: "Elle n'est exigée de l'imam que là où la prière n'est valide qu'en groupe : vendredi, prière de la peur, prière avancée pour la jonction (« فَيَلْزَمُهُ نِيَّةُ الْإِمَامَةِ وَالْجَمْعِ »), et le remplaçant.", statut: "non_precise" },
+      { auteur: "Avis mashhūr selon al-Dardīr", avis: "Pour la jonction, l'intention de diriger est exigée dans les deux prières (« فِي الصَّلَاتَيْنِ عَلَى الْمَشْهُورِ ») ; al-Kharashī : « وَالْمَشْهُورُ الثَّانِي ».", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (al-Dardīr ; at-Tawḍīḥ, par al-Kharashī)", avis: "Dans la seconde seulement, « لِظُهُورِ أَثَرِ الْجَمْعِ فِيهَا ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : intention de diriger exigée pour le vendredi et pour la jonction de la nuit de pluie (al-Dardīr) ; pour la jonction, l'intention de joindre se fait à la première prière, « عَلَى الْأَصَحِّ ».",
+    tarjih_hattab: "La jonction visée est seulement celle de la nuit de pluie, comme le dit al-Qabbāb, qu'il approuve (« وَهُوَ كَلَامٌ ظَاهِرٌ »), et comme Ibn ʿArafa et Ibn Ghāzī ; ʿIyāḍ l'avait déjà mentionnée avant Ibn ʿAṭāʾ Allāh.",
+    tanbihat: [
+      "At-Tawḍīḥ (par al-Ḥaṭṭāb) : « وَلَمْ أَرَ مَنْ أَضَافَ الْجَمْعَ إلَّا الْمُتَأَخِّرِينَ » ; al-Ḥaṭṭāb n'a pas trouvé la jonction chez Ibn al-Ḥājib, contrairement à ce que laisse entendre at-Tawḍīḥ.",
+      "Ibn ʿAṭāʾ Allāh (par al-Ḥaṭṭāb) laissait ouverte la question : l'intention de diriger dans la première prière, dans la seconde ou dans les deux.",
+      "Al-Dardīr : l'intention de joindre est obligatoire sans être une condition : « وَلَا تَبْطُلُ بِتَرْكِهَا » ; si l'on omet l'intention de diriger dans la seconde seulement, seule la seconde est nulle.",
+      "Al-Dasūqī, d'après son maître al-ʿAdawī : l'intention implicite suffit ; on peut l'entendre ainsi : « الْمُرَادَ بِنِيَّةِ الْإِمَامَةِ فِيهَا عَدَمُ نِيَّةِ الِانْفِرَادِ »."
+    ],
+    divergences: [
+      "Point à comparer — « عَلَى الْمَشْهُورِ » d'al-Dardīr. Al-Dasūqī : « فَإِنَّ التَّوْضِيحَ وح لَمْ يَذْكُرَا ذَلِكَ », ils rapportent seulement l'hésitation d'Ibn ʿAṭāʾ Allāh ; ce serait une préférence de l'auteur désigné par le sigle ʿAj, non défini dans la liste d'al-Dasūqī. Al-Kharashī dit aussi « وَالْمَشْهُورُ الثَّانِي ».",
+      "Divergence — omettre l'intention de diriger dans les deux prières. Al-Dardīr : « فَإِنَّهُ يُبْطِلُهُمَا » ; Bannānī (par al-Dasūqī) : seule la seconde est nulle ; al-Dasūqī, d'après son maître al-ʿAdawī : « الْفِقْهُ مَا ذَكَرَهُ الشَّارِحُ وَإِنْ كَانَ مُشْكِلًا »."
+    ],
+    exemple: "Une nuit de forte pluie, l'imam de la mosquée joint le maghrib et le ʿishāʾ avec les fidèles. Il doit avoir l'intention de diriger les deux prières. Le vendredi, il doit aussi l'avoir, sans quoi la prière de tous est nulle.",
+    erreurs_frequentes: [
+      "Croire que toute jonction (voyage, ʿArafa, maladie) demande l'intention de diriger.",
+      "Croire que l'intention de diriger n'est jamais exigée de l'imam.",
+      "Croire qu'omettre l'intention de joindre annule la prière."
+    ],
+    termes: [
+      { ar: "صَلَاةُ الْجُمُعَةِ", translit: "salâtou l-joumouʿa", def: "La prière du vendredi, faite en assemblée à la place du ẓuhr." },
+      { ar: "جَمْع", translit: "jamʿ", def: "Jonction de deux prières en un seul temps (à ʿArafa, la nuit de pluie, en voyage)." },
+      { ar: "لَيْلَةُ الْمَطَرِ", translit: "laylatou l-matar", def: "Nuit de pluie : nuit où l'on joint le maghrib et le ʿishāʾ en groupe." },
+      { ar: "نِيَّةٌ حُكْمِيَّةٌ", translit: "niyyatoun houkmiyya", def: "Intention « de règle » : celle à laquelle on ne pense plus, mais que la Loi tient pour toujours présente." }
+    ],
+    quiz: [
+      { q: "Pour quelle prière l'imam doit-il avoir l'intention de diriger ?", choix: ["Le ẓuhr ordinaire", "La prière funéraire", "Les prières surérogatoires", "La prière du vendredi"], bonne: 3, explication: "« إلَّا جُمُعَةً » : la prière du vendredi n'est valide qu'en groupe." },
+      { q: "Quelle jonction est visée, selon al-Ḥaṭṭāb ?", choix: ["Toutes les jonctions", "Celle du maghrib et du ʿishāʾ la nuit de pluie", "Celle de ʿArafa", "Celle du voyageur pressé"], bonne: 1, explication: "« وَهَذَا فِي الْجَمْعِ بَيْنَ الْمَغْرِبِ وَالْعِشَاءِ لَيْلَةَ الْمَطَرِ لَا فِي كُلِّ جَمْعٍ »." },
+      { q: "Pourquoi ces prières, selon al-Dardīr ?", choix: ["Le groupe y est une condition de validité", "Elles sont plus longues", "Elles se font la nuit", "Elles ont un sermon"], bonne: 0, explication: "« لِأَنَّ الْجَمَاعَةَ شَرْطُ صِحَّةٍ فِيهَا »." },
+      { q: "Mise en situation : un vendredi, l'imam dirige la prière en pensant prier pour lui seul. Que dit al-Dardīr ?", choix: ["Seuls les suiveurs refont", "La prière vaut", "Nulle pour lui et pour eux", "Il refait seulement dans le temps"], bonne: 2, explication: "« فَلَوْ لَمْ يَنْوِهَا بَطَلَتْ عَلَيْهِ وَعَلَيْهِمْ لِانْفِرَادِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "123–124" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 338 (Shamela 21604, page 337) ; témoins : al-Kharashī et al-ʿAdawī (91/391–392) ; al-Mawwāq (21611/618)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-36",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 36,
+    titre: "Et la prière de la peur",
+    titre_ar: "وَخَوْفًا",
+    objectif: "Savoir que l'imam de la prière de la peur, faite en deux groupes, doit avoir l'intention de diriger.",
+    matn: "وَخَوْفًا",
+    regle_pratique: "Quand la prière de la peur se fait en deux groupes, l'imam doit avoir l'intention de diriger, car cette forme de prière n'est valide qu'en groupe.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Al-Dardīr et al-Kharashī : sans cette intention, la prière est nulle pour l'imam et les deux groupes ; al-Dasūqī, d'après al-ʿAdawī : pour le premier groupe seulement (voir les divergences)."
+    },
+    explication: "Al-Ḥaṭṭāb : « يَعْنِي أَنَّ صَلَاةَ الْخَوْفِ إذَا صَلَّيْت بِطَائِفَتَيْنِ فَلَا بُدَّ لِلْإِمَامِ أَنْ يَنْوِيَ الْإِمَامَةَ », car sous cette forme elle n'est valide qu'en groupe (ʿAbd al-Wahhāb, par at-Tawḍīḥ). Al-Dardīr : la peur où la prière est faite « عَلَى الصِّفَةِ الْآتِيَةِ مِنْ قَسْمِهِمْ طَائِفَتَيْنِ », « إذْ لَا يَصِحُّ ذَلِكَ إلَّا بِجَمَاعَةٍ ».",
+    aqwal: [
+      { auteur: "ʿAbd al-Wahhāb (par at-Tawḍīḥ, cité par al-Ḥaṭṭāb ; al-Talqīn, par al-Mawwāq)", avis: "L'imam doit avoir l'intention de diriger, la prière sous cette forme ne valant qu'en groupe.", statut: "non_precise" },
+      { auteur: "Khalīl (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "Il conteste la règle générale « tout cas où le groupe est exigé demande l'intention de diriger » : « وَكَذَلِكَ صَلَاةُ الْخَوْفِ لَوْ صَلَّى كُلٌّ لِنَفْسِهِ صَحَّتْ الصَّلَاةُ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : intention de diriger exigée pour la prière de la peur faite en deux groupes (al-Dardīr). Sur l'étendue de la nullité, voir les divergences.",
+    tarjih_hattab: "L'objection de Khalīl ne tient pas pour la prière de la peur : « لِأَنَّ الْكَلَامَ فِي صَلَاتِهَا عَلَى الْهَيْئَةِ الْمَذْكُورَةِ », et le groupe y est sans aucun doute une condition.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb : de même, la succession de l'imam (fiche suivante) demande un groupe : « فَلَوْ لَمْ يَكُنْ خَلْفَ الْإِمَامِ إلَّا وَاحِدٌ لَمْ يَصِحَّ لَهُ أَنْ يَسْتَخْلِفَ »."
+    ],
+    divergences: [
+      "Divergence — qui perd sa prière. Al-Dardīr : « فَإِنْ لَمْ يَنْوِهَا بَطَلَتْ عَلَيْهِ وَعَلَى الطَّائِفَتَيْنِ » ; de même al-Kharashī. Al-Dasūqī, d'après son maître al-ʿAdawī (ḥāshiya sur « عبق ») : « الصَّوَابُ أَنَّهَا إنَّمَا تَبْطُلُ صَلَاةُ الطَّائِفَةِ الْأُولَى فَقَطْ », parce qu'elle a quitté l'imam hors du moment prévu ; la prière du second groupe et celle de l'imam valent."
+    ],
+    exemple: "Des soldats en danger prient en deux groupes : le premier fait une rakʿa avec l'imam puis s'en va monter la garde, le second vient ensuite. L'imam doit avoir l'intention de les diriger.",
+    erreurs_frequentes: [
+      "Croire que la prière de la peur se dirige sans intention de diriger, comme une prière ordinaire.",
+      "Croire que la règle vaut même quand chacun prie pour soi.",
+      "Oublier que les deux groupes dépendent de l'imam."
+    ],
+    termes: [
+      { ar: "صَلَاةُ الْخَوْف", translit: "salâtou l-khawf", def: "Prière de la peur : prière en groupe en situation de danger, l'imam partageant les fidèles en deux groupes." },
+      { ar: "طَائِفَة", translit: "tâ'ifa", def: "Groupe de fidèles ; dans la prière de la peur, chacune des deux parties qui prient avec l'imam." }
+    ],
+    quiz: [
+      { q: "Dans la prière de la peur faite en deux groupes, l'imam doit-il avoir l'intention de diriger ?", choix: ["Non", "Oui", "Seulement pour le second groupe", "Seulement en voyage"], bonne: 1, explication: "« فَلَا بُدَّ لِلْإِمَامِ أَنْ يَنْوِيَ الْإِمَامَةَ »." },
+      { q: "Pourquoi, selon al-Dardīr ?", choix: ["Elle n'est valide sous cette forme qu'en groupe", "Elle est plus courte", "Elle se fait en armes", "Elle se fait hors de la mosquée"], bonne: 0, explication: "« إذْ لَا يَصِحُّ ذَلِكَ إلَّا بِجَمَاعَةٍ »." },
+      { q: "Que répond al-Ḥaṭṭāb à Khalīl, qui dit que chacun pourrait prier pour soi ?", choix: ["Que Khalīl a raison", "Que la prière de la peur est facultative", "Qu'il faut refaire la prière", "Qu'on parle de la prière faite sous cette forme, où le groupe est une condition"], bonne: 3, explication: "« لِأَنَّ الْكَلَامَ فِي صَلَاتِهَا عَلَى الْهَيْئَةِ الْمَذْكُورَةِ »." },
+      { q: "Mise en situation : l'imam a dirigé la prière de la peur sans l'intention de diriger. Selon al-ʿAdawī (par al-Dasūqī), quelle prière est nulle ?", choix: ["Celle de tous", "Celle de l'imam seul", "Celle du premier groupe seulement", "Aucune"], bonne: 2, explication: "« الصَّوَابُ أَنَّهَا إنَّمَا تَبْطُلُ صَلَاةُ الطَّائِفَةِ الْأُولَى فَقَطْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "124" },
+    alertes: [
+      "Al-Dardīr a « خَوْفًا » sans « وَ » ; le matn suit le « ص » de Mawāhib et al-Kharashī (plan).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 338 (Shamela 21604, page 337) ; témoins : al-Kharashī (91/392) ; al-Mawwāq (21611/619)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-37",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 37,
+    titre: "Et celui qui remplace l'imam",
+    titre_ar: "وَمُسْتَخْلَفًا",
+    objectif: "Savoir que le fidèle qui remplace l'imam doit avoir l'intention de diriger, et ce qui arrive s'il ne l'a pas.",
+    matn: "وَمُسْتَخْلَفًا",
+    regle_pratique: "Le fidèle désigné pour achever la prière à la place de l'imam doit avoir l'intention de diriger, pour passer de suiveur à imam ; s'il ne l'a pas, il prie seul, et ceux qui le suivent quand même ont une prière nulle.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Al-Dardīr : sa prière vaut, « غَايَتُهُ أَنَّهُ مُنْفَرِدٌ », sauf s'il se tient pour remplaçant tout en restant suiveur ; quant au groupe, « فَإِنْ اقْتَدَوْا بِهِ بَطَلَتْ فِي الْحَالَيْنِ وَإِلَّا فَلَا »."
+    },
+    explication: "Al-Ḥaṭṭāb : celui qui priait comme suiveur et que l'imam empêché a désigné pour achever la prière « فَإِنَّهُ يَلْزَمُهُ أَنْ يَنْوِيَ الْإِمَامَةَ لِيُمَيِّزَ نِيَّةَ الْمَأْمُومِيَّةِ وَالْإِمَامِيَّةِ » (ʿAbd al-Wahhāb, par at-Tawḍīḥ ; de même ʿIyāḍ). Al-Dardīr : « لِأَنَّهُ كَانَ مَأْمُومًا ».\n\nAl-Dardīr : s'il a l'intention d'être le remplaçant de l'imam tout en restant suiveur, sa prière est nulle « لِتَلَاعُبِهِ » ; al-Dasūqī : « وَنِيَّةُ الْأَمْرَيْنِ الْمُتَنَافِيَيْنِ تَلَاعُبٌ ».",
+    aqwal: [
+      { auteur: "ʿAbd al-Wahhāb (par at-Tawḍīḥ, cité par al-Ḥaṭṭāb) et al-Māzirī (par al-Mawwāq)", avis: "L'intention de diriger est exigée du remplaçant.", statut: "non_precise" },
+      { auteur: "Al-Qabbāb (commentaire des Qawāʿid de ʿIyāḍ, par al-Ḥaṭṭāb)", avis: "Seulement selon Ibn ʿAbd al-Ḥakam, pour qui les suiveurs ne peuvent pas achever seuls ; selon Ibn al-Qāsim dans la Mudawwana, « فَلَيْسَتْ نِيَّةُ الْإِمَامَةِ فِي الِاسْتِخْلَافِ بِلَازِمَةٍ ».", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "« فِيهِ نَظَرٌ؛ لِأَنَّهُ كَمُؤْتَمٍّ بِهِ ابْتِدَاءً لِصِحَّةِ صَلَاتِهِمْ أَفْذَاذًا ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : intention de diriger exigée du remplaçant ; sans elle, il prie seul et ceux qui le suivent ont une prière nulle (al-Dardīr ; al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb (fiche précédente) : la succession demande un groupe ; avec un seul suiveur, l'imam ne peut pas désigner de remplaçant.",
+      "Al-Dasūqī : au lieu de « لِيُمَيِّزَ بَيْنَ النِّيَّتَيْنِ », « لَعَلَّ الْأَوْلَى بَيْنَ الْحَالَتَيْنِ ».",
+      "Audition de Mūsā (par al-Mawwāq) : l'imam sorti sans désigner son compagnon, qui achève avec les femmes : « صَلَاةُ النِّسَاءِ تُجْزِئُ إذَا نَوَى أَنْ يَكُونَ إمَامَهُنَّ » ; Ibn Rushd y voit un avis contraire à la Mudawwana."
+    ],
+    divergences: [
+      "Point à comparer — le remplaçant sans intention de diriger. Al-Dardīr et al-Kharashī : sa prière vaut, il est seul, sauf intention contradictoire ; « عج » (sigle non défini dans la liste d'al-Dasūqī), par al-ʿAdawī : « إنَّهُ إذَا لَمْ يَنْوِ الْإِمَامَةَ بَطَلَتْ صَلَاتُهُ لِتَلَاعُبِهِ », mais non celle des autres ; al-Barmūnī (par al-ʿAdawī) : nulle pour eux, valide pour lui ; puis « وَالْقِيَاسُ بُطْلَانُهَا عَلَيْهِ وَعَلَيْهِمْ » (fin du passage ; attribution incertaine entre al-Barmūnī et al-ʿAdawī).",
+      "Point à comparer — l'exigence elle-même : al-Qabbāb et Ibn ʿArafa (par al-Ḥaṭṭāb) la discutent, les suiveurs pouvant achever seuls selon la Mudawwana ; al-Ḥaṭṭāb les rapporte sans trancher."
+    ],
+    exemple: "En pleine prière, l'imam perd ses ablutions et fait signe à Samir, derrière lui, de le remplacer. Samir avance et doit avoir l'intention de diriger. S'il continuait en se pensant toujours suiveur, ceux qui le suivent perdraient leur prière.",
+    erreurs_frequentes: [
+      "Croire que le remplaçant peut garder son intention de suiveur.",
+      "Croire que les fidèles qui suivent un remplaçant sans intention de diriger gardent une prière valide.",
+      "Croire que l'imam peut désigner un remplaçant quand il n'a qu'un seul suiveur."
+    ],
+    termes: [
+      { ar: "مُسْتَخْلَف", translit: "moustakhlaf", def: "Celui que l'imam empêché désigne pour achever la prière à sa place." },
+      { ar: "اِسْتِخْلَاف", translit: "istikhlâf", def: "Fait, pour l'imam qui doit quitter la prière, de désigner un fidèle pour la poursuivre à sa place." },
+      { ar: "مُتَلَاعِب", translit: "moutalâʿib", def: "Qui joue avec l'acte d'adoration : il vise exprès ce qu'il sait faux ; son intention ne vaut pas." }
+    ],
+    quiz: [
+      { q: "Pourquoi le remplaçant doit-il avoir l'intention de diriger, selon al-Ḥaṭṭāb ?", choix: ["Pour réciter à voix haute", "Pour être plus près de la qibla", "Pour refaire la rakʿa", "Pour distinguer son état de suiveur de celui d'imam"], bonne: 3, explication: "« لِيُمَيِّزَ نِيَّةَ الْمَأْمُومِيَّةِ وَالْإِمَامِيَّةِ »." },
+      { q: "Le remplaçant n'a pas eu l'intention de diriger : que devient sa propre prière, selon al-Dardīr ?", choix: ["Nulle", "À refaire dans le temps", "Elle vaut, mais il prie seul", "Elle vaut comme celle d'un imam"], bonne: 2, explication: "« فَصَلَاتُهُ صَحِيحَةٌ غَايَتُهُ أَنَّهُ مُنْفَرِدٌ »." },
+      { q: "Et s'il se tient pour remplaçant tout en restant suiveur ?", choix: ["Sa prière est valide", "Sa prière est nulle : il joue avec la prière", "Il fait une prosternation de l'oubli", "Il doit sortir de la mosquée"], bonne: 1, explication: "« فَنُبْطِلُ صَلَاتَهُ لِتَلَاعُبِهِ »." },
+      { q: "Mise en situation : Samir remplace l'imam sans l'intention de diriger, et les fidèles le suivent. Que dit al-Dardīr de leur prière ?", choix: ["Elle est nulle", "Elle vaut", "Elle est réprouvée", "Elle vaut s'ils sont plus de deux"], bonne: 0, explication: "« فَإِنْ اقْتَدَوْا بِهِ بَطَلَتْ فِي الْحَالَيْنِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "124" },
+    alertes: [
+      "Al-Dardīr lit « وَمُسْتَخْلِفًا » (celui qui désigne) ; le « ص » de Mawāhib et al-Kharashī ont « وَمُسْتَخْلَفًا », et tous l'expliquent du remplaçant (plan).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 338 (Shamela 21604, page 337) ; témoins : al-Kharashī et al-ʿAdawī (91/392) ; al-Mawwāq (21611/619–620)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-38",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 38,
+    titre: "Comme le mérite du groupe ; al-Lakhmī a choisi l'avis contraire à la majorité",
+    titre_ar: "كَفَضْلِ الْجَمَاعَةِ وَاخْتَارَ فِي الْأَخِيرِ خِلَافَ الْأَكْثَرِ",
+    objectif: "Savoir si l'imam qui n'a pas eu l'intention de diriger obtient le mérite de la prière en groupe.",
+    matn: "كَفَضْلِ الْجَمَاعَةِ وَاخْتَارَ فِي الْأَخِيرِ خِلَافَ الْأَكْثَرِ",
+    regle_pratique: "Selon la majorité, l'imam n'obtient le mérite de la prière en groupe que s'il a l'intention de diriger, même en cours de prière ; al-Lakhmī a choisi qu'il l'obtient quand même, et c'est l'avis retenu selon al-ʿAdawī. Ceux qui le suivent l'obtiennent dans tous les cas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Selon la majorité, la prière de l'imam vaut, mais sans le mérite du groupe ; al-Dasūqī, d'après Bannānī : il peut alors la refaire en groupe pour l'obtenir."
+    },
+    explication: "Al-Dardīr : l'intention de diriger est une condition du mérite du groupe, non de la validité : « فَإِنَّهُ لَا يَحْصُلُ عِنْدَ الْأَكْثَرِ إلَّا بِنِيَّةِ الْإِمَامَةِ وَلَوْ فِي الْأَثْنَاءِ » ; « فَلَوْ صَلَّى مُنْفَرِدًا ثُمَّ جَاءَ مَنْ ائْتَمَّ بِهِ وَلَمْ يَشْعُرْ بِذَلِكَ لَحَصَلَ الْفَضْلُ لِمَأْمُومِهِ لَا لَهُ ». Al-Lakhmī a choisi, de lui-même, que le mérite du groupe « يَحْصُلُ لِلْإِمَامِ أَيْضًا ».\n\nAl-Ḥaṭṭāb : al-Lakhmī ne le dit pas en toutes lettres, mais ses mots le montrent, puisqu'il dit que cet imam « لَا يُعِيدُ فِي جَمَاعَةٍ أُخْرَى » ; il rapporte de Mālik que celui qui priait seul et qu'un autre a suivi a fait « صَلَاةُ جَمَاعَةٍ ».",
+    aqwal: [
+      { auteur: "La majorité ; al-Māzirī (par al-Mawwāq)", avis: "« إنْ نَوَى الْإِمَامُ الْإِمَامَةَ حَصَلَ لَهُ فَضْلُ الْجَمَاعَةِ وَإِلَّا لَمْ يَحْصُلْ لَهُ ».", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (choix personnel)", avis: "Le mérite du groupe revient aussi à l'imam sans intention de diriger, et il ne refait pas la prière en groupe.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Il objecte à la majorité que cet imam devrait alors pouvoir refaire sa prière en groupe : « فَيَلْزَمُهُ صِحَّةُ إعَادَةِ مُؤْتَمٍّ بِهِ لَمْ يَنْوِهَا فِي جَمَاعَةٍ » ; de même Ibn ʿAbd al-Salām.", statut: "non_precise" },
+      { auteur: "Ibn ʿAlāq (par al-Mawwāq)", avis: "« لَا أَظُنُّ أَنْ يَقُولَ أَحَدٌ: إنَّ لَهُ أَنْ يُعِيدَ فِي جَمَاعَةٍ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé par al-Dasūqī, d'après son maître al-ʿAdawī : « وَمَا اخْتَارَهُ اللَّخْمِيُّ هُوَ الْمُعْتَمَدُ » ; al-ʿAdawī (sur al-Kharashī) : « وَالْأَرْجَحُ مَا اخْتَارَهُ اللَّخْمِيُّ ».",
+    tarjih_hattab: "Selon la majorité, l'intention de diriger n'a pas à être présente dès le début : l'imam qui, en cours de prière, a l'intention de diriger celui qui vient de le rejoindre « فَالظَّاهِرُ أَنَّهُ يَحْصُلُ لَهُ فَضْلُ الْجَمَاعَةِ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb : cela n'entre pas dans « on ne passe pas de seul à un groupe », qui vise celui qui veut, en cours de prière, se mettre à suivre un imam (fiche sal-01-13-41b).",
+      "Al-Ḥaṭṭāb : l'imam attitré qui prie seul n'obtient le mérite du groupe que s'il a l'intention de diriger.",
+      "Al-Ḥaṭṭāb : dans l'audition de Mūsā, la prière des femmes vaut si l'imam a eu l'intention de les diriger ; Ibn Zarqūn en tire l'obligation de cette intention pour diriger des femmes, et Ibn Rushd y voit un avis contraire à la Mudawwana.",
+      "Al-Dasūqī, d'après Bannānī : Khalīl aurait dû employer la forme nominale (« بِالِاسْمِ »), « لِأَنَّهُ اخْتَارَ قَوْلَ الْأَقَلِّ » : le verbe annonce d'ordinaire un avis propre d'al-Lakhmī (Module 0)."
+    ],
+    divergences: [
+      "Divergence — l'avis retenu. Al-Dasūqī et al-ʿAdawī retiennent le choix d'al-Lakhmī ; al-Mawwāq, après Ibn ʿAlāq et la règle de l'intention dans les œuvres, conclut : « فَهَذَا يُرَشِّحُ مُخْتَارَ الْأَكْثَرِ ». Al-Ḥaṭṭāb expose les deux sans trancher.",
+      "Complément — al-Dasūqī, d'après Bannānī : selon la majorité, l'imam peut refaire en groupe, d'où l'énigme de l'imam qui donne le mérite du groupe à d'autres et peut encore refaire en groupe."
+    ],
+    exemple: "Bilal prie seul ; un homme arrive et se place derrière lui sans qu'il s'en aperçoive. L'homme obtient le mérite du groupe. Bilal l'obtient aussi selon l'avis d'al-Lakhmī, retenu par al-ʿAdawī ; selon la majorité, non.",
+    erreurs_frequentes: [
+      "Croire que la prière de l'imam sans intention de diriger est nulle.",
+      "Croire que le suiveur perd le mérite du groupe si l'imam ne sait pas qu'il le suit.",
+      "Croire que l'intention de diriger doit être présente dès le début pour avoir le mérite, selon la majorité."
+    ],
+    termes: [
+      { ar: "فَضْلُ الْجَمَاعَةِ", translit: "fadlou l-jamâʿa", def: "Le mérite de la prière faite en groupe, pour lequel on peut refaire en groupe une prière déjà faite seul." },
+      { ar: "اِخْتِيَار", translit: "ikhtiyâr", def: "Choix. Chez Khalīl, la racine de ce mot renvoie aux choix d'al-Lakhmī." }
+    ],
+    quiz: [
+      { q: "Selon la majorité, l'imam obtient-il le mérite du groupe sans intention de diriger ?", choix: ["Oui", "Seulement le vendredi", "Seulement s'il est l'imam attitré", "Non"], bonne: 3, explication: "« فَإِنَّهُ لَا يَحْصُلُ عِنْدَ الْأَكْثَرِ إلَّا بِنِيَّةِ الْإِمَامَةِ »." },
+      { q: "Qu'a choisi al-Lakhmī ?", choix: ["Que l'imam obtient aussi le mérite du groupe", "Que la prière de l'imam est nulle", "Que l'imam doit refaire en groupe", "Que le suiveur perd le mérite"], bonne: 0, explication: "« وَأَنَّ فَضْلَ الْجَمَاعَةِ يَحْصُلُ لِلْإِمَامِ أَيْضًا »." },
+      { q: "Quel avis al-ʿAdawī retient-il (par al-Dasūqī) ?", choix: ["Celui de la majorité", "Aucun", "Celui d'al-Lakhmī", "Celui d'Ibn ʿArafa"], bonne: 2, explication: "« وَمَا اخْتَارَهُ اللَّخْمِيُّ هُوَ الْمُعْتَمَدُ »." },
+      { q: "Mise en situation : un homme suit Bilal sans que celui-ci le sache. L'homme obtient-il le mérite du groupe, selon al-Dardīr ?", choix: ["Non, l'imam ne l'a pas voulu", "Oui", "Seulement s'il refait", "Seulement à la mosquée"], bonne: 1, explication: "« لَحَصَلَ الْفَضْلُ لِمَأْمُومِهِ لَا لَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "124–125" },
+    alertes: [
+      "Chez al-Dardīr (21604/338), la phrase s'arrête sur « وَرَجَّحَ », collé au lemme suivant, sans complément ; non utilisée (n° 1193). Alerte non bloquante.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 338–339 (Shamela 21604, pages 337–338) ; témoins : al-Kharashī et al-ʿAdawī (91/392) ; al-Mawwāq (21611/620–621)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-39",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 39,
+    titre: "Condition : la même prière que l'imam, même pour une prière à l'heure et une prière rattrapée",
+    titre_ar: "وَمُسَاوَاةٌ فِي الصَّلَاةِ وَإِنْ بِأَدَاءٍ وَقَضَاءٍ",
+    objectif: "Savoir que le suiveur doit faire la même prière que l'imam, et que l'un ne peut pas la faire à l'heure pendant que l'autre la rattrape.",
+    matn: "وَمُسَاوَاةٌ فِي الصَّلَاةِ وَإِنْ بِأَدَاءٍ وَقَضَاءٍ",
+    regle_pratique: "Le suiveur doit faire la même prière que l'imam : pas de ẓuhr derrière un ʿaṣr ni l'inverse, ni un ẓuhr rattrapé derrière un ẓuhr fait à l'heure ; sinon sa prière est nulle (exception : la surérogatoire derrière l'obligatoire, fiche sal-01-13-41).",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Al-Dardīr : « فَإِنْ لَمْ تَحْصُلْ الْمُسَاوَاةُ بَطَلَتْ » ; al-Kharashī : « وَيُعِيدُ الْمَأْمُومُ »."
+    },
+    explication: "Deuxième condition du suivi : l'identité « مِنْ الْإِمَامِ وَمَأْمُومِهِ فِي عَيْنِ الصَّلَاةِ » ; « فَلَا تَصِحُّ ظُهْرًا خَلْفَ عَصْرٍ وَلَا عَكْسُهُ » (al-Dardīr), même si la différence porte sur le fait de prier à l'heure ou en rattrapage, « كَظُهْرٍ قَضَاءٍ خَلْفَ ظُهْرٍ أَدَاءً ». Al-Kharashī : identité « فِي عَيْنِهَا وَفِي زَمَنِهَا وَفِي صِفَتِهَا أَدَاءً أَوْ قَضَاءً ».\n\nAl-Ḥaṭṭāb : « تَصَوُّرُهُ وَاضِحٌ ».",
+    aqwal: [
+      { auteur: "Mālik, deux avis (par Ibn Rushd, cité par al-Ḥaṭṭāb)", avis: "Celui qui entre en croyant le groupe au ẓuhr et le trouve au ʿaṣr : ou il interrompt par une salutation et refait les deux prières, ou il complète deux rakʿa ; le second : « وَهُوَ الَّذِي يَأْتِي عَلَى مَا فِي الْمُدَوَّنَةِ ».", statut: "non_precise" },
+      { auteur: "Saḥnūn (an-Nawādir, par al-Ḥaṭṭāb)", avis: "Deux hommes, l'un sûr d'avoir oublié le ẓuhr de la veille, l'autre dans le doute : si le premier suit le second, « أَعَادَ الْمَأْمُومُ خَاصَّةً » ; si le premier dirige, la prière vaut pour les deux.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : même prière, et même statut (à l'heure ou rattrapée), sinon nulle (al-Dardīr ; al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dardīr : le mālikite qui prie le ẓuhr derrière un shāfiʿite après l'entrée du temps du ʿaṣr a une prière valide, chacun jugeant seulement selon son école ; al-Dasūqī : « وَهُوَ الصَّوَابُ كَمَا قَالَ شَيْخُنَا ».",
+      "Al-Kharashī : pas de prière obligatoire derrière une surérogatoire ; le vœu de quatre rakʿa derrière une obligatoire n'est pas valide selon sa lettre ; al-Māzirī rapporte une hésitation sur le vœu de deux rakʿa derrière un surérogatoire.",
+      "Al-ʿAdawī (sur al-Kharashī), sur celui qui trouve le groupe au ʿaṣr : « وَيَظْهَرُ مِنْ ذَلِكَ تَرْجِيحُ الْقَوْلِ الْأَوَّلِ الَّذِي هُوَ الْقَوْلُ بِالْقَطْعِ »."
+    ],
+    divergences: [
+      "Point à comparer — le mālikite derrière le shāfiʿite. Al-Dardīr, d'après le grand commentaire d'al-Kharashī (« خش ») selon al-Dasūqī : prière valide ; « وَمَا فِي عبق مِنْ عَدَمِ الصِّحَّةِ لَا يُعَوَّلُ عَلَيْهِ » (al-Dasūqī, d'après son maître al-ʿAdawī). Al-ʿAdawī (sur al-Kharashī) rapporte les deux : nullité selon la lettre, puis « وَالظَّاهِرُ أَنَّ الْعِبْرَةَ بِاعْتِقَادِ الْمَأْمُومِ ».",
+      "Point à comparer — à quoi se rattache « وَإِنْ ». Al-Dasūqī : à ce qu'on entend en creux (« فَإِنْ لَمْ تَحْصُلْ الْمُسَاوَاةُ … بَطَلَتْ »), comme al-Dardīr à la suite de « عبق », et comme al-Kharashī ; Bahrām le rattache à la lettre, ce qu'Ibn ʿĀshir juge « الْأَظْهَرُ » ; voir la fiche suivante pour l'objection d'al-Ḥaṭṭāb."
+    ],
+    exemple: "Nadia n'a pas fait le ẓuhr d'hier et le rattrape ; elle arrive à la mosquée pendant le ẓuhr du jour. Elle ne peut pas le rattraper derrière cet imam : l'une prie à l'heure, l'autre en rattrapage.",
+    erreurs_frequentes: [
+      "Faire le ẓuhr derrière un imam qui prie le ʿaṣr.",
+      "Rattraper une prière manquée derrière la même prière faite à l'heure.",
+      "Croire que cette condition vaut aussi pour la surérogatoire derrière l'obligatoire."
+    ],
+    termes: [
+      { ar: "أَدَاء", translit: "adâ'", def: "Accomplissement : faire la prière dans son temps (choisi ou de nécessité)." },
+      { ar: "قَضَاء", translit: "qadâ'", def: "Rattrapage : faire la prière après la sortie de son temps." },
+      { ar: "ظُهْر", translit: "zouhr", def: "Prière de midi, de quatre rakʿa ; elle remplace la prière du vendredi pour qui ne peut pas l'accomplir." }
+    ],
+    quiz: [
+      { q: "Peut-on prier le ẓuhr derrière un imam qui prie le ʿaṣr ?", choix: ["Non", "Oui", "Oui, en voyage", "Oui, si l'on est en retard"], bonne: 0, explication: "« فَلَا تَصِحُّ ظُهْرًا خَلْفَ عَصْرٍ وَلَا عَكْسُهُ »." },
+      { q: "Et un ẓuhr rattrapé derrière un ẓuhr fait à l'heure ?", choix: ["C'est permis", "C'est recommandé", "C'est nul aussi", "C'est seulement réprouvé"], bonne: 2, explication: "« كَظُهْرٍ قَضَاءٍ خَلْفَ ظُهْرٍ أَدَاءً »." },
+      { q: "Selon al-Kharashī, en quoi faut-il que les deux prières soient identiques ?", choix: ["Dans la longueur de la récitation", "Dans la prière elle-même, son jour et son statut", "Dans le nombre de fidèles", "Dans le lieu"], bonne: 1, explication: "« فِي عَيْنِهَا وَفِي زَمَنِهَا وَفِي صِفَتِهَا أَدَاءً أَوْ قَضَاءً »." },
+      { q: "Mise en situation : un mālikite prie le ẓuhr derrière un shāfiʿite après l'entrée du temps du ʿaṣr. Que dit al-Dardīr ?", choix: ["La prière est nulle", "Il doit refaire dans le temps", "Il doit prier seul", "La prière est valide"], bonne: 3, explication: "« فَصَحِيحَةٌ لِأَنَّهَا فِي الْوَاقِعِ إمَّا أَدَاءٌ وَإِمَّا قَضَاءٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "125" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « وَمُسَاوَاةٌ فِي الصَّلَاةِ » ; la suite suit al-Dardīr et al-Mawwāq (plan). Al-Kharashī : « أَوْ قَضَاءٍ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 339 (Shamela 21604, page 338) ; témoins : al-Kharashī et al-ʿAdawī (91/392–393) ; al-Mawwāq (21611/621)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-40",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 40,
+    titre: "Ou deux ẓuhr de deux jours différents",
+    titre_ar: "أَوْ بِظُهْرَيْنِ مِنْ يَوْمَيْنِ",
+    objectif: "Savoir si deux personnes qui rattrapent chacune un ẓuhr de jours différents peuvent prier ensemble.",
+    matn: "أَوْ بِظُهْرَيْنِ مِنْ يَوْمَيْنِ",
+    regle_pratique: "Celui qui rattrape le ẓuhr d'un jour ne peut pas suivre un imam qui rattrape le ẓuhr d'un autre jour ; s'ils ont manqué le ẓuhr du même jour, ils peuvent le rattraper ensemble.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Ashhab (par al-Ḥaṭṭāb) : « فَإِنْ فَعَلَا لَمْ تُجْزِ إلَّا الْإِمَامَ وَحْدَهُ » ; al-Kharashī : « وَيُعِيدُ الْمَأْمُومُ »."
+    },
+    explication: "Al-Dardīr : la différence peut tenir aussi à deux ẓuhr « مِنْ يَوْمَيْنِ » différents, « كَظُهْرِ يَوْمِ السَّبْتِ الْمَاضِي خَلْفَ ظُهْرِ الْأَحَدِ » ; « فَاسْتُفِيدَ مِنْ كَلَامِهِ أَنَّهُ لَا بُدَّ مِنْ الِاتِّحَادِ فِي عَيْنِ الصَّلَاةِ وَصِفَتِهَا وَزَمَنِهَا ».\n\nIbn al-Qāsim (al-ʿUtbiyya, par al-Ḥaṭṭāb) : ceux qui ont oublié le ẓuhr d'un même jour peuvent le faire en groupe (« وَأَنَا أَسْتَحْسِنُهُ وَآخُذُ بِهِ »), le Prophète ayant dirigé ses compagnons le jour de la vallée ; mais « وَلَوْ كَانَتْ ظُهْرُهُمْ مِنْ أَيَّامٍ مُتَفَرِّقَةٍ لَمْ يَجُزْ لَهُمْ أَنْ يَجْمَعُوا ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (al-ʿUtbiyya, par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Interdit si les ẓuhr sont de jours différents ; al-Ḥaṭṭāb : l'interdiction « هُوَ الرَّاجِحُ الصَّحِيحُ ».", statut: "rajih" },
+      { auteur: "Ashhab (par an-Nawādir et al-Ṭirāz, cités par al-Ḥaṭṭāb)", avis: "« فَإِنْ فَعَلَا لَمْ تُجْزِ إلَّا الْإِمَامَ وَحْدَهُ » ; Sanad : « وَقَوْلُ أَشْهَبَ أَقْيَسُ ».", statut: "non_precise" },
+      { auteur: "ʿĪsā (al-ʿUtbiyya, par al-Ḥaṭṭāb)", avis: "« وَالْإِعَادَةُ فِي هَذَا عَلَى الْإِمَامِ » ; selon an-Nawādir et al-Ṭirāz, il nie toute répétition, pour l'imam et les autres.", statut: "non_precise" },
+      { auteur: "Ibn Rushd, selon l'avis de Saḥnūn (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Pour qui ne tient pas compte du jour précis, comme Saḥnūn, « يَجُوزُ لَهُمْ أَنْ يُصَلُّوا جَمَاعَةً وَإِنْ كَانَتْ ظُهْرُهُمْ مِنْ أَيَّامٍ مُتَفَرِّقَةٍ ».", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "De deux jours, l'un ne suit pas l'autre ; « وَيُخْتَلَفُ إنْ فَعَلَا هَلْ يُجْزِئُ الْمَأْمُومَ أَمْ لَا؟ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : interdit, la prière du suiveur étant nulle (al-Dasūqī : « وَالْمُعْتَمَدُ هُوَ مَا فِي صَغِيرِهِ », la lecture de Bahrām dans son petit commentaire ; al-Kharashī).",
+    tarjih_hattab: "Khalīl veut dire que l'identité est exigée aussi pour deux ẓuhr de jours différents ; l'interdiction « هُوَ الرَّاجِحُ الصَّحِيحُ », retenue par Ibn Yūnus et Ibn ʿArafa ; Bahrām a tort d'attribuer à ʿĪsā la permission et d'y voir l'avis juste.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb : Ibn al-Qāsim interdit de le faire au départ sans dire ce qu'il en est une fois fait ; Ashhab le précise, et Sanad le juge conforme à Ibn al-Qāsim.",
+      "Ibn Rushd (par al-Ḥaṭṭāb) : l'interdiction vise des jours connus ; elle suit l'avis selon lequel celui qui ignore de quel jour est la prière oubliée en fait deux.",
+      "Al-Kharashī : « وَلَا مَفْهُومَ لِظُهْرَيْنِ » : il en va de même pour deux autres prières de jours différents."
+    ],
+    divergences: [
+      "Concordance — al-Dasūqī : « وَلَكِنْ اعْتَرَضَ ح عَلَى بَهْرَامَ مِنْ جِهَةِ الْفِقْهِ بِأَنَّ الرَّاجِحَ الْمَنْعُ فِي صُورَةِ ظُهْرَيْنِ مِنْ يَوْمَيْنِ » ; « وَعَلَيْهِ اقْتَصَرَ ابْنُ عَرَفَةَ ». Al-Kharashī : « وَالصَّوَابُ مَا فِي الصَّغِيرِ ».",
+      "Point à comparer — la lecture de Bahrām dans ses commentaires moyen et grand (validité une fois fait), qu'Ibn ʿĀshir (par al-Dasūqī) juge la plus apparente d'après at-Tawḍīḥ ; al-Dasūqī la rejette pour le fond, après al-Ḥaṭṭāb."
+    ],
+    exemple: "Omar doit rattraper le ẓuhr de samedi, et son ami Ali celui de dimanche. Ils ne peuvent pas les prier ensemble, l'un derrière l'autre. S'ils avaient tous deux manqué le ẓuhr de samedi, ils pourraient le rattraper en groupe.",
+    erreurs_frequentes: [
+      "Croire que deux prières rattrapées du même nom suffisent, quel que soit le jour.",
+      "Croire qu'on ne peut jamais rattraper une prière en groupe.",
+      "Croire que l'imam doit refaire sa prière dans ce cas (selon Ashhab, seule la sienne vaut)."
+    ],
+    termes: [
+      { ar: "فَائِتَة", translit: "fâ'ita", def: "Prière manquée, rattrapée après son temps." }
+    ],
+    quiz: [
+      { q: "Peut-on rattraper le ẓuhr de samedi derrière un imam qui rattrape celui de dimanche ?", choix: ["Oui", "Non", "Seulement en voyage", "Oui, si l'on est en groupe"], bonne: 1, explication: "« وَلَوْ كَانَتْ ظُهْرُهُمْ مِنْ أَيَّامٍ مُتَفَرِّقَةٍ لَمْ يَجُزْ لَهُمْ أَنْ يَجْمَعُوا »." },
+      { q: "Ceux qui ont oublié le ẓuhr du même jour peuvent-ils le rattraper en groupe, selon Ibn al-Qāsim ?", choix: ["Non, jamais", "Seulement à la mosquée", "Oui", "Seulement le lendemain"], bonne: 2, explication: "« وَأَنَا أَسْتَحْسِنُهُ وَآخُذُ بِهِ »." },
+      { q: "Si on le fait quand même, que dit Ashhab ?", choix: ["Seule la prière de l'imam vaut", "Les deux prières valent", "Les deux prières sont nulles", "Seule celle du suiveur vaut"], bonne: 0, explication: "« فَإِنْ فَعَلَا لَمْ تُجْزِ إلَّا الْإِمَامَ وَحْدَهُ »." },
+      { q: "Mise en situation : Omar rattrape le ẓuhr de samedi et Ali celui de dimanche ; un ami dit que Bahrām le permet. Que dit al-Ḥaṭṭāb ?", choix: ["Que Bahrām a raison", "Qu'il faut demander à un juge", "Que c'est seulement réprouvé", "Que l'interdiction est l'avis le plus fort"], bonne: 3, explication: "« أَنَّ الْقَوْلَ بِالْمَنْعِ مِنْ الِاقْتِدَاءِ فِي الصُّورَةِ الْمَذْكُورَةِ هُوَ الرَّاجِحُ الصَّحِيحُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "125–126" },
+    alertes: [
+      "Al-Ḥaṭṭāb note que les deux copies d'al-Bayān qu'il a vues ne nient la répétition que pour l'imam, alors qu'an-Nawādir et al-Ṭirāz la nient pour tous ; il juge en outre le rattachement par Ibn Rushd à l'avis de Saḥnūn « مُشْكِلٌ ». Non bloquant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 339 (Shamela 21604, page 338) ; témoins : al-Kharashī (91/393) ; al-Mawwāq (21611/621–622)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-174 */
+  /* FIN-UNITE-175 */
 ]);
