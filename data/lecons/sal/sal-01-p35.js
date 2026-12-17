@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 35 — v35.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 35 — v35.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : suite du faṣl sal-01-13 (conditions du suivi de l'imam).
+   Cette partie : suite du faṣl sal-01-13 (conditions du suivi de l'imam ; qui est le plus digne de diriger ; places derrière l'imam).
    v35.0 : unité 176 — sal-01-13-41, -41b, -42, -42b, -43, -43b, -44, -45 (Mawāhib, t. 2, p. 126–128 ; al-Dardīr / al-Dasūqī,
            t. 1, p. 339–341) (2026-12-17) ; nouvelle partie : sal-01-p34.js est figé à ≈ 180 Ko ; 41b, 42b, 43b d'après al-Dardīr (n° 1164) ;
            n° 1194 ; témoins : al-Kharashī et al-ʿAdawī (91/393–396), al-Mawwāq (21611/622–626).
+   v35.1 : unité 177 — sal-01-13-46, -47, -47b, -47c, -47d, -47e, -48, -48b (Mawāhib, t. 2, p. 128–129 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 341–344) (2026-12-17) ; 47b à 47e et 48b d'après al-Dardīr (n° 1164) ; n° 1196 à 1201 ;
+           témoins : al-Kharashī et al-ʿAdawī (91/396–399), al-Mawwāq (21611/625–628).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 176 */
@@ -423,6 +426,454 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 341 (Shamela 21604, page 340) ; témoins : al-Kharashī et al-ʿAdawī (91/395–396) ; al-Mawwāq (21611/624–625)."
     ],
     verification: "verifie"
+  },
+  /* Unité 177 */
+  {
+    id: "sal-01-13-46",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 46,
+    titre: "Celui qui se relève avant l'imam y retourne, s'il pense le rattraper",
+    titre_ar: "وَأَمْرُ الرَّافِعِ بِعَوْدِهِ إنْ عَلِمَ إدْرَاكَهُ قَبْلَ رَفْعِهِ لَا إنْ خَفَضَ",
+    objectif: "Savoir quand le suiveur qui a relevé la tête, ou s'est penché, avant l'imam doit revenir à la position de l'imam.",
+    matn: "وَأَمْرُ الرَّافِعِ بِعَوْدِهِ إنْ عَلِمَ إدْرَاكَهُ قَبْلَ رَفْعِهِ لَا إنْ خَفَضَ",
+    regle_pratique: "Si tu relèves la tête de l'inclinaison ou de la prosternation avant l'imam, retourne-y et relève-toi après lui, à condition de savoir ou de penser que tu le rejoindras avant qu'il ne se relève ; selon l'avis retenu par al-Dardīr, il en va de même si tu t'es penché avant lui.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Si le suiveur avait déjà fait avec l'imam la part obligatoire du geste et ne revient pas : « فَإِنْ لَمْ يَعُدْ فَلَا شَيْءَ عَلَيْهِ » (al-Dasūqī). S'il ne l'avait pas faite : « وَإِلَّا أَعَادَ وُجُوبًا اتِّفَاقًا » ; le laisser exprès annule la prière, par oubli il est « فَكَمَنْ زُوحِمَ » (al-Dardīr)."
+    },
+    explication: "Al-Dardīr : le suiveur qui relève la tête de l'inclinaison ou de la prosternation avant son imam revient à ce qu'il a quitté, puis se relève après l'imam, s'il sait qu'il le rejoindra avant que l'imam ne se relève ; « وَإِلَّا لَمْ يَرْجِعْ ». Al-Dasūqī : « إنْ عَلِمَ أَيْ أَوْ ظَنَّ » ; s'il sait ou pense qu'il ne le rejoindra pas, ou s'il doute, il ne revient pas. Est visé celui qui relève la tête « عَمْدًا أَوْ جَهْلًا أَوْ سَهْوًا أَوْ ظَنًّا أَنَّ إمَامَهُ رَفَعَ » ; il revient, « وَلَا يَقِفُ يَنْتَظِرُهُ » (al-Dasūqī).\n\nKhalīl excepte celui qui s'est penché avant l'imam (« لَا إنْ خَفَضَ ») : il reste incliné ou prosterné jusqu'à ce que l'imam le rejoigne, car se pencher n'est pas visé pour lui-même, mais pour l'inclinaison ou la prosternation. Al-Dardīr ajoute pourtant : « وَالْمُعْتَمَدُ أَنَّهُ يُؤْمَرُ بِالرُّجُوعِ لَهُ كَالرَّافِعِ » ; selon al-Dasūqī, Khalīl aurait donc mieux dit « كَأَنْ خَفَضَ ».\n\nAl-Ḥaṭṭāb rapporte d'Ibn Ghāzī que, lorsque le suiveur sait qu'il rejoindra l'imam dans ce qu'il a quitté, « اسْتَوَى فِي ذَلِكَ الرَّافِعُ وَالْخَافِضُ فِي الْأَمْرِ بِالْعَوْدِ », contrairement à ce que donne l'expression de Khalīl, et il l'approuve (voir sa préférence).\n\nTout cela suppose que le suiveur a déjà fait avec l'imam la part obligatoire du geste (al-Dardīr).",
+    aqwal: [
+      { auteur: "Khalīl (matn) ; al-Kharashī", avis: "Celui qui s'est penché avant l'imam ne revient pas : « لَا إنْ خَفَضَ » ; al-Kharashī : cette distinction « هُوَ الْمَشْهُورُ كَمَا قَالَهُ ابْنُ عُمَرَ وَنَقَلَهُ الطِّخِّيخِيُّ ».", statut: "mashhur" },
+      { auteur: "Ibn Ghāzī (par al-Ḥaṭṭāb) ; al-Dardīr", avis: "Celui qui s'est penché revient comme celui qui s'est relevé, s'il sait qu'il rejoindra l'imam : « وَالْمُعْتَمَدُ أَنَّهُ يُؤْمَرُ بِالرُّجُوعِ لَهُ كَالرَّافِعِ » (al-Dardīr).", statut: "non_precise" },
+      { auteur: "Mālik (par al-Dardīr, d'après at-Tawḍīḥ)", avis: "Le retour est une sunna.", statut: "non_precise" },
+      { auteur: "Al-Bājī (par al-Dardīr et par al-Mawwāq)", avis: "Le retour est obligatoire ; al-Mawwāq rapporte d'al-Bājī : « لَزِمَهُ أَنْ يَرْجِعَ إلَى مُتَابَعَتِهِ ».", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par Ibn Rushd, cité par al-Ḥaṭṭāb)", avis: "Celui qui devance l'imam en se relevant revient incliné ou prosterné pour se relever avec lui, sauf si l'imam le rejoint avant : « فَيَثْبُتُ مَعَهُ بِحَالِهِ » ; les shaykhs d'Ibn Rushd y voient l'école de Mālik.", statut: "non_precise" },
+      { auteur: "Réponse rapportée dans le samāʿ d'Ashhab (par al-Ḥaṭṭāb)", avis: "Celui qui devance l'imam dans la prosternation, puis l'imam se prosterne : « بَلْ يَثْبُتُ كَمَا هُوَ عَلَى سُجُودِهِ إذَا أَدْرَكَهُ الْإِمَامُ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : le suiveur revient s'il sait ou pense rejoindre l'imam (al-Dardīr, al-Dasūqī) ; celui qui s'est penché revient comme celui qui s'est relevé : « وَالْمُعْتَمَدُ أَنَّهُ يُؤْمَرُ بِالرُّجُوعِ لَهُ كَالرَّافِعِ » (al-Dardīr). Non tranché : sunna (Mālik) ou obligation (al-Bājī) ; Khalīl les cite dans at-Tawḍīḥ « وَلَمْ يُرَجَّحْ وَاحِدٌ مِنْهُمَا » (al-Dardīr).",
+    tarjih_hattab: "Il approuve Ibn Ghāzī : « وَمَا قَالَهُ مِنْ مُسَاوَاةِ الْخَافِضِ لِلرَّافِعِ فِيمَا إذَا عَلِمَ إدْرَاكَ إمَامِهِ صَحِيحٌ لَا شَكَّ فِيهِ ».",
+    tanbihat: [
+      "Ibn Ghāzī (par al-Ḥaṭṭāb) : les voies divergent seulement quand le suiveur ne sait pas s'il rejoindra l'imam : « وَإِنَّمَا اخْتَلَفَتْ طَرِيقَةُ الْبَاجِيِّ وَابْنِ رُشْدٍ وَاللَّخْمِيِّ فِيمَا إذَا لَمْ يَعْلَمْ إدْرَاكَهُ ».",
+      "Ibn Rushd (par al-Ḥaṭṭāb) : celui qui devance l'imam dans l'inclinaison revient tant que l'imam ne s'est pas incliné ; si l'imam s'incline alors qu'il est incliné, il reste ainsi : « ثَبَتَ عَلَى رُكُوعِهِ ».",
+      "Al-Dasūqī : si le suiveur relève la tête après avoir fait avec l'imam la part obligatoire, la prière est valide, qu'il se soit penché avant ou après l'imam, exprès, par ignorance ou par oubli : « فَهَذِهِ اثْنَتَا عَشْرَةَ صُورَةً » ; s'il relève avant de l'avoir faite, exprès ou par ignorance, « فَالصَّلَاةُ بَاطِلَةٌ فِي ثَمَانِيَةٍ » ; par oubli, il doit revenir.",
+      "Al-Dardīr : celui qui relève la tête exprès avant d'avoir fait sa part obligatoire voit sa prière nulle : « فَتَبْطُلُ بِمُجَرَّدِ الرَّفْعِ ».",
+      "Ibn Rushd (par al-Dasūqī) : « لَا صَلَاةَ لِمَنْ رَفَعَ رَأْسَهُ قَبْلَ إمَامِهِ سَهْوًا فِي صَلَاتِهِ كُلِّهَا قَبْلَ أَخْذِهِ فَرْضَهُ فِي الْجَمِيعِ » ; son maître al-ʿAdawī (« شَيْخُنَا ») comprend qu'il ne compte pas ces rakʿa et reprend à partir de son takbīr d'entrée.",
+      "Al-Ḥaṭṭāb (fāʾida) cite le hadith « أَمَا يَخْشَى الَّذِي يَرْفَعُ رَأْسَهُ قَبْلَ الْإِمَامِ أَنْ يُحَوِّلَ اللَّهُ رَأْسَهُ رَأْسَ حِمَارٍ » ; al-Damīrī rapporte qu'on y voit soit un changement réel de forme, soit une image de la sottise de celui qui ignore son devoir de suivre l'imam."
+    ],
+    divergences: [
+      "Concordance — celui qui s'est penché avant l'imam. Khalīl : « لَا إنْ خَفَضَ ». Al-Ḥaṭṭāb, avec Ibn Ghāzī : « اسْتَوَى فِي ذَلِكَ الرَّافِعُ وَالْخَافِضُ فِي الْأَمْرِ بِالْعَوْدِ ». Al-Dardīr : « وَالْمُعْتَمَدُ أَنَّهُ يُؤْمَرُ بِالرُّجُوعِ لَهُ كَالرَّافِعِ ». Al-Kharashī : la distinction de Khalīl « هُوَ الْمَشْهُورُ », mais l'avis d'Ibn Ghāzī et d'al-Mawwāq « وَهُوَ الْمُعَوَّلُ عَلَيْهِ كَمَا يُفِيدُهُ كَلَامُ ح » (ح : al-Ḥaṭṭāb) ; al-ʿAdawī : « وَأَنَّ مُقَابِلَهُ هُوَ الْمُعْتَمَدُ ».",
+      "Point à comparer — jugement du retour. Al-Dardīr : sunna (Mālik) ou obligation (al-Bājī), « وَلَمْ يُرَجَّحْ وَاحِدٌ مِنْهُمَا ». Al-Dasūqī : « لَكِنَّ الْمَوَّاقَ اقْتَصَرَ عَلَى الثَّانِي فَيُفِيدُ تَرْجِيحَهُ ». Al-Kharashī : « فَإِنَّهُ يُسَنُّ فِي حَقِّهِ وَقِيلَ: يَجِبُ عَلَيْهِ ».",
+      "Complément — Ibn ʿĀshir (par al-Dasūqī) discute la raison donnée (se pencher n'est pas visé pour lui-même) ; en résumé, ce geste est visé « تَبَعًا لِغَيْرِهِ » (al-Dasūqī)."
+    ],
+    exemple: "Youssef s'est incliné avec l'imam et y est resté le temps requis, puis, croyant que l'imam s'est relevé, il se redresse. Voyant l'imam encore incliné et sachant qu'il aura le temps de le rejoindre, il se penche de nouveau et se relève après lui.",
+    erreurs_frequentes: [
+      "Rester debout à attendre l'imam au lieu de revenir à l'inclinaison.",
+      "Revenir alors qu'on sait qu'on ne rejoindra plus l'imam.",
+      "Croire que celui qui s'est penché avant l'imam ne revient jamais, alors que l'avis retenu le traite comme celui qui s'est relevé.",
+      "Croire que tout est sans conséquence quand on n'avait pas encore fait avec l'imam la part obligatoire du geste."
+    ],
+    termes: [
+      { ar: "رَافِع", translit: "râfiʿ", def: "Ici, le suiveur qui relève la tête de l'inclinaison ou de la prosternation avant l'imam." },
+      { ar: "خَافِض", translit: "khâfiḍ", def: "Ici, le suiveur qui se penche pour l'inclinaison ou la prosternation avant l'imam." },
+      { ar: "مَأْمُوم", translit: "ma'moûm", def: "Celui qui prie derrière un imam." },
+      { ar: "رُكُوع", translit: "roukoûʿ", def: "Inclinaison du buste dans la prière." },
+      { ar: "سُجُود", translit: "soujoûd", def: "Prosternation : poser le front au sol." }
+    ],
+    quiz: [
+      { q: "Le suiveur qui relève la tête de l'inclinaison avant l'imam, et sait qu'il le rejoindra : que fait-il ?", choix: ["Il reste debout et attend l'imam", "Il recommence sa prière", "Il fait une prosternation de l'oubli", "Il revient à l'inclinaison et se relève après l'imam"], bonne: 3, explication: "« وَأَمْرُ الرَّافِعِ بِعَوْدِهِ إنْ عَلِمَ إدْرَاكَهُ قَبْلَ رَفْعِهِ »." },
+      { q: "Et s'il sait ou pense qu'il ne le rejoindra pas, ou s'il doute ?", choix: ["Il revient quand même", "Il ne revient pas", "Il quitte le groupe", "Il recommence la rakʿa seul"], bonne: 1, explication: "Al-Dasūqī : dans ces cas, « لَمْ يَرْجِعْ »." },
+      { q: "Selon l'avis retenu par al-Dardīr, celui qui s'est penché avant l'imam…", choix: ["reste toujours en place, sans exception", "doit recommencer la prière", "revient comme celui qui s'est relevé", "doit se prosterner deux fois"], bonne: 2, explication: "« وَالْمُعْتَمَدُ أَنَّهُ يُؤْمَرُ بِالرُّجُوعِ لَهُ كَالرَّافِعِ »." },
+      { q: "Mise en situation : Bilal se relève exprès de l'inclinaison avant l'imam, sans avoir fait avec lui la part obligatoire du geste. Selon al-Dardīr ?", choix: ["Sa prière vaut et il n'a rien à faire", "Il fait une prosternation de l'oubli", "Il refait seulement l'inclinaison après la salutation", "Sa prière est nulle par le seul fait de se relever"], bonne: 3, explication: "« فَتَبْطُلُ بِمُجَرَّدِ الرَّفْعِ بِخِلَافِ مَنْ أَخَذَ فَرْضَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "128" },
+    alertes: [
+      "`hukm` noté « sunna » d'après l'avis de Mālik rapporté par al-Dardīr ; l'avis de l'obligation (al-Bājī) n'est pas écarté (voir `muatamad` et les divergences).",
+      "Al-Dardīr : « لَا لِأَنَّ الْخَفْضَ لَيْسَ مَقْصُودًا لِذَاتِهِ » ; le lemme d'al-Dasūqī n'a pas « لَا » : la raison est rapportée sans ce mot (n° 1199).",
+      "Ibn Rushd (par al-Ḥaṭṭāb) : « يَسْبِقُ الْإِمَامَ بِلَا رُكُوعٍ » ; al-Mawwāq, même citation : « يَسْبِقُ الْإِمَامَ بِالرُّكُوعِ » ; lu ainsi dans les remarques, non cité (n° 1200).",
+      "Al-Mawwāq porte « بِعَوْدَةٍ » dans le matn ; le plan suit Mawāhib, al-Dardīr et al-Kharashī : « بِعَوْدِهِ » (n° 1201).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 341–342 (Shamela 21604, pages 340–341) ; témoins : al-Kharashī et al-ʿAdawī (91/396) ; al-Mawwāq (21611/625–626)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-47",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 47,
+    titre: "Il est recommandé de faire passer le sulṭān en premier",
+    titre_ar: "وَنَدْبُ تَقْدِيمِ سُلْطَانٍ",
+    objectif: "Savoir qui a la priorité pour diriger la prière quand plusieurs hommes aptes sont réunis, en commençant par le sulṭān.",
+    matn: "وَنَدْبُ تَقْدِيمِ سُلْطَانٍ",
+    regle_pratique: "Quand plusieurs hommes aptes à diriger la prière sont réunis, il est recommandé de faire passer en premier le sulṭān ou son représentant, même si un autre est plus savant ou plus méritant.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet sur la prière."
+    },
+    explication: "Après les règles du suivi, Khalīl indique qui a le plus de droit à diriger la prière quand se trouvent réunis plusieurs hommes, « كُلٌّ مِنْهُمْ صَالِحٌ لَهَا » (al-Dardīr). Vient d'abord le sulṭān, « أَوْ نَائِبِهِ وَلَوْ كَانَ غَيْرُهُ أَفْقَهَ وَأَفْضَلَ مِنْهُ » (al-Dardīr).\n\nAl-Dasūqī distingue deux plans : ce que l'on accorde à quelqu'un en cas de dispute, que vise « وَإِنْ تَشَاحَّ مُتَسَاوُونَ لَا لِكِبْرٍ اقْتَرَعُوا » (on en comprend qu'entre non-égaux le meilleur l'emporte) ; et ce qu'il est recommandé au groupe de faire sans dispute : c'est le sens de « وَنُدِبَ تَقْدِيمُ سُلْطَانٍ ».\n\nPour al-Ḥaṭṭāb, ce segment « تَصَوُّرُهُ ظَاهِرٌ » ; il ajoute une remarque sur celui qu'on fait passer pour sa belle voix (voir les remarques).",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "« مُسْتَحِقُّ الْإِمَامَةِ السُّلْطَانُ، أَوْ الْخَلِيفَةُ ».", statut: "non_precise" },
+      { auteur: "Al-Laqānī (par al-Dasūqī)", avis: "Le sulṭān est quiconque a une autorité, le souverain ou son représentant : « وَيَدْخُلُ فِي ذَلِكَ الْقَاضِي وَالْبَاشَا وَنَحْوُهُمَا », comme l'indique « شب » (al-Shabrakhītī).", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "« وَأَهْلُ كُلِّ مَسْجِدٍ أَوْلَى بِإِمَامَتِهِ إلَّا أَنْ يَحْضُرَهُمْ الْوَالِي ».", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "L'émir et le maître de maison ont plus de droit à diriger la prière même si un autre les dépasse en science et en mérite, « هَذَا إنْ كَانَ لَهُمَا وَلِلْأَبِ وَلِلْعَمِّ الْحَالَةُ الْحَسَنَةُ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé de faire passer le sulṭān ou son représentant, même devant un plus savant et plus méritant (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Qarāfī (Jāmiʿ adh-Dhakhīra, par al-Ḥaṭṭāb) : « يُكْرَهُ تَقْدِيمُ الرَّجُلِ لِحُسْنِ صَوْتِهِ ».",
+      "Ibn Rushd (par Ibn ʿArafa, cité par al-Ḥaṭṭāb) : « وَتَقْدِيمُ الْحَسَنِ الصَّوْتِ عَلَى كَثِيرِ الْفِقْهِ مَحْذُورٌ وَعَلَى مُسَاوِيهِ غَيْرُ مَكْرُوهٍ », car c'est un avantage particulier, d'après le hadith adressé à Abū Mūsā : « لَقَدْ أُوتِيتَ مِزْمَارًا مِنْ مَزَامِيرِ آلِ دَاوُد ».",
+      "Al-Ḥaṭṭāb situe ce propos dans al-Bayān d'Ibn Rushd (samāʿ d'Ibn al-Qāsim) ; ailleurs, Ibn Rushd dit : « حُسْنُ الصَّوْتِ بِالْقُرْآنِ مَوْهِبَةٌ مِنْ اللَّهِ تَعَالَى », parce qu'elle porte au recueillement.",
+      "Al-Dasūqī : si le cadi et le pacha sont réunis, « قُدِّمَ الْقَاضِي لِأَنَّهُ الَّذِي يَتَوَلَّى أَمْرَ الْعِبَادَةِ » ; al-ʿAdawī rapporte la même préférence de son maître (« شَيْخُنَا الصَّغِيرُ »)."
+    ],
+    divergences: [
+      "Point à comparer — la belle voix. Al-Ḥaṭṭāb rapporte al-Qarāfī : « يُكْرَهُ تَقْدِيمُ الرَّجُلِ لِحُسْنِ صَوْتِهِ », et Ibn Rushd : « وَعَلَى مُسَاوِيهِ غَيْرُ مَكْرُوهٍ ». Al-Mawwāq rapporte ʿIyāḍ : « مِنْ صِفَاتِ الْإِمَامِ الْمُسْتَحَبَّةِ حُسْنُ الصَّوْتِ ». Al-Dardīr et al-Dasūqī n'en parlent pas dans ces pages.",
+      "Point à comparer — le sulṭān et le plus savant. Al-Dardīr : « وَلَوْ كَانَ غَيْرُهُ أَفْقَهَ وَأَفْضَلَ مِنْهُ ». Al-ʿAdawī : Ibn Ḥabīb suit une autre voie (fiche sal-01-13-47e), « فَهُمَا طَرِيقَتَانِ »."
+    ],
+    exemple: "Dans la salle de prière d'un bâtiment officiel, le gouverneur de la région, apte à diriger la prière, est présent avec un homme très savant. Il est recommandé de faire passer le gouverneur, même si l'autre est plus savant.",
+    erreurs_frequentes: [
+      "Croire que le plus savant passe toujours avant le sulṭān.",
+      "Croire que cette priorité est une obligation dont l'oubli annule la prière.",
+      "Croire qu'on peut faire passer, sans réserve, un homme pour sa seule belle voix devant un plus savant en fiqh."
+    ],
+    termes: [
+      { ar: "سُلْطَان", translit: "soulṭân", def: "Détenteur de l'autorité publique, le souverain ou son représentant ; pour al-Laqānī, quiconque a une autorité, comme le cadi." },
+      { ar: "إِمَامَة", translit: "imâma", def: "Le fait de diriger la prière en commun." }
+    ],
+    quiz: [
+      { q: "Parmi des hommes tous aptes à diriger la prière, qui est recommandé en premier ?", choix: ["Le plus âgé", "Le plus beau", "Le sulṭān ou son représentant", "Celui qui a la plus belle voix"], bonne: 2, explication: "« وَنُدِبَ تَقْدِيمُ سُلْطَانٍ » « أَوْ نَائِبِهِ » (al-Dardīr)." },
+      { q: "Le sulṭān passe-t-il avant un homme plus savant que lui ?", choix: ["Oui, même s'il est plus savant et plus méritant", "Non, le plus savant passe toujours", "Seulement si le savant le permet", "Seulement pour la prière du vendredi"], bonne: 0, explication: "« وَلَوْ كَانَ غَيْرُهُ أَفْقَهَ وَأَفْضَلَ مِنْهُ »." },
+      { q: "Selon al-Qarāfī, faire passer un homme pour sa belle voix est…", choix: ["obligatoire", "recommandé", "interdit", "réprouvé"], bonne: 3, explication: "« يُكْرَهُ تَقْدِيمُ الرَّجُلِ لِحُسْنِ صَوْتِهِ »." },
+      { q: "Mise en situation : un cadi et un pacha sont réunis avec d'autres pour prier. Qui passe en premier, selon al-Dasūqī ?", choix: ["Le pacha", "On tire au sort", "Le cadi", "Le plus âgé des deux"], bonne: 2, explication: "« قُدِّمَ الْقَاضِي لِأَنَّهُ الَّذِي يَتَوَلَّى أَمْرَ الْعِبَادَةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "129" },
+    alertes: [
+      "Al-Ḥaṭṭāb : « وَقَالَ ابْنُ عَرَفَةَ وَابْنُ رُشْدٍ » ; d'après la suite (« وَمَا ذَكَرَهُ عَنْ ابْنِ رُشْدٍ ») et al-Mawwāq, qui donne la phrase à Ibn Rushd, c'est Ibn ʿArafa qui rapporte Ibn Rushd (n° 1196).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 342 (Shamela 21604, page 341) ; témoins : al-Kharashī et al-ʿAdawī (91/396–397) ; al-Mawwāq (21611/626–628)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-47b",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 47,
+    titre: "Puis le maître de maison ; le locataire avant le propriétaire",
+    titre_ar: "ثُمَّ رَبِّ مَنْزِلٍ وَالْمُسْتَأْجِرِ عَلَى الْمَالِكِ وَإِنْ عَبْدًا كَامْرَأَةٍ وَاسْتَخْلَفَتْ",
+    objectif: "Savoir que, sans sulṭān, le maître de la maison où l'on prie a la priorité, que le locataire passe avant le propriétaire, et ce que fait une femme maîtresse de maison.",
+    matn: "ثُمَّ رَبِّ مَنْزِلٍ وَالْمُسْتَأْجِرِ عَلَى الْمَالِكِ وَإِنْ عَبْدًا كَامْرَأَةٍ وَاسْتَخْلَفَتْ",
+    regle_pratique: "Sans sulṭān, il est recommandé de faire passer le maître de la maison où l'on est réuni, même si un autre est plus savant ; le locataire passe avant le propriétaire ; cela vaut même pour un esclave, sauf si son maître est présent ; une femme maîtresse de maison ne dirige pas elle-même : elle désigne un homme apte.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet sur la prière."
+    },
+    explication: "Sans sulṭān ni représentant, il est recommandé de faire passer le maître de maison, « وَإِنْ كَانَ غَيْرُهُ أَفْقَهَ وَأَفْضَلَ مِنْهُ لِأَنَّهُ أَحَقُّ بِدَارِهِ مِنْ غَيْرِهِ » (al-Dardīr). Al-Dasūqī : il connaît aussi mieux la qibla de sa maison, « وَعَوْرَتِهَا وَمَا تَلِيقُ الصَّلَاةُ فِيهِ » ; la maison visée est « الْمَنْزِلُ الْمُجْتَمَعُ فِيهِ », et l'imam attitré d'une mosquée a le même statut que le maître de maison.\n\nLe locataire passe avant le propriétaire ; al-Dardīr ajoute : « أَوْ الْمُسْتَعِيرِ فِيمَا يَظْهَرُ ». Al-Dasūqī : il possède l'usage du lieu et connaît la pureté de l'endroit, et « وَالنَّدْبُ لَا يُنَافِي الْقَضَاءَ لَهُ عِنْدَ التَّنَازُعِ ».\n\n« وَإِنْ عَبْدًا » : même si le propriétaire ou le titulaire de l'usage est un esclave, « مَا لَمْ يَكُنْ سَيِّدُهُ حَاضِرًا وَإِلَّا قُدِّمَ عَلَيْهِ لِأَنَّهُ الْمَالِكُ حَقِيقَةً » (al-Dardīr).\n\nDe même une femme a ce droit dans sa maison, et elle désigne « نَدْبًا مَنْ يَصْلُحُ لَهَا وَالْأَوْلَى اسْتِخْلَافُهَا الْأَفْضَلَ » ; il en va de même pour un homme musulman inapte à diriger la prière (al-Dardīr).",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "« وَأَوْلَى بِالْإِمَامَةِ صَاحِبُ الدَّارِ إذَا صَلَّوْا فِي مَنْزِلِهِ إلَّا أَنْ يَأْذَنَ لِأَحَدِهِمْ ».", statut: "non_precise" },
+      { auteur: "Ashhab (riwāya, par al-Mawwāq)", avis: "« يَؤُمُّهُمْ صَاحِبُ الْمَنْزِلِ، وَإِنْ كَانَ عَبْدًا ».", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (« قَالَ غَيْرُهُ », par al-Mawwāq)", avis: "« وَإِنْ كَانَتْ امْرَأَةً فَلَهَا أَنْ تُوَلِّيَ رَجُلًا يَؤُمُّهُمْ ».", statut: "non_precise" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "« مَالِكُ مَنْفَعَةِ الدَّارِ كَمَالِكِ رَقَبَتِهَا ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : sans sulṭān, il est recommandé de faire passer le maître de maison, même devant un plus savant ; le locataire passe avant le propriétaire ; l'esclave a ce droit sauf si son maître est présent ; la femme désigne un homme apte (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : la femme entre déjà dans « وَاسْتِنَابَةُ النَّاقِصِ » (fiche sal-01-13-47e) ; Ibn ʿĀshir juge donc sa mention ici « تَشْوِيشٌ وَحَشْوٌ ».",
+      "Al-Dasūqī : on a dit aussi que cette désignation est obligatoire, mais « وَالْحَقُّ أَنَّ الْخِلْفَ لَفْظِيٌّ » : elle ne doit pas diriger elle-même la prière, et il lui est recommandé de ne pas laisser le groupe sans imam.",
+      "Al-Kharashī : il ressort de leurs propos que le maître de maison mécréant, ou atteint d'un autre empêchement, « لَا حَقَّ لَهُ فِيهَا مُبَاشَرَةً وَلَا اسْتِنَابَةً » ; al-ʿAdawī juge plus juste l'avis de certains commentateurs, qui traitent l'homme inapte (sauf le mécréant) comme la femme."
+    ],
+    divergences: [
+      "Divergence — l'emprunteur. Al-Dardīr : « أَوْ الْمُسْتَعِيرِ فِيمَا يَظْهَرُ ». Al-Dasūqī : « فَالْمُعَارُ وَالْمُعَمَّرُ بِالْفَتْحِ يُقَدَّمَانِ عَلَى رَبِّ الْمَنْزِلِ خِلَافًا لِمَا فِي عبق » (عبق : ʿAbd al-Bāqī al-Zurqānī). Al-ʿAdawī rapporte l'avis contraire (« فَإِنَّ الظَّاهِرَ تَقْدِيمُ رَبِّهِ عَلَى الْمُسْتَعِيرِ ») et celui de son maître : « الظَّاهِرُ تَقْدِيمُ الْمُسْتَعِيرِ لِوُجُودِ الْعِلَّةِ ».",
+      "Point à comparer — le maître de maison et le plus savant. Al-Dardīr : priorité au maître de maison « وَإِنْ كَانَ غَيْرُهُ أَفْقَهَ وَأَفْضَلَ مِنْهُ ». Al-Dasūqī : « هَذِهِ طَرِيقَةٌ », Ibn Ḥabīb en suit une autre (fiche sal-01-13-47e).",
+      "Point à comparer — locataire et propriétaire. Khalīl et al-Dardīr : le locataire passe avant. Ibn Shās (par al-Mawwāq) : « مَالِكُ مَنْفَعَةِ الدَّارِ كَمَالِكِ رَقَبَتِهَا »."
+    ],
+    exemple: "Des amis se retrouvent pour le ʿaṣr dans l'appartement que Karim loue ; le propriétaire, venu ce jour-là, est présent, ainsi qu'un étudiant en fiqh. Il est recommandé que Karim dirige la prière. Chez Sarah, c'est elle qui choisit un homme apte pour diriger.",
+    erreurs_frequentes: [
+      "Croire que le propriétaire passe toujours avant le locataire.",
+      "Croire qu'une femme maîtresse de maison n'a aucun droit : elle désigne celui qui dirige.",
+      "Croire que le maître de maison esclave passe avant son propre maître présent."
+    ],
+    termes: [
+      { ar: "رَبُّ الْمَنْزِلِ", translit: "rabbou l-manzil", def: "Maître de la maison où l'on est réuni pour prier : son propriétaire, ou celui qui en a l'usage." },
+      { ar: "مُسْتَأْجِر", translit: "mousta'jir", def: "Locataire : celui qui a acquis l'usage d'un bien contre un loyer." },
+      { ar: "اِسْتِخْلَاف", translit: "istikhlâf", def: "Fait, pour l'imam qui doit quitter la prière, de désigner un fidèle pour la poursuivre à sa place." },
+      { ar: "إِمَامَة", translit: "imâma", def: "Le fait de diriger la prière en commun." }
+    ],
+    quiz: [
+      { q: "Sans sulṭān, qui est recommandé en premier ?", choix: ["Le plus âgé", "Le maître de la maison où l'on est réuni", "Le plus riche", "Le premier arrivé"], bonne: 1, explication: "« ثُمَّ رَبِّ مَنْزِلٍ »." },
+      { q: "Entre le locataire et le propriétaire de la maison ?", choix: ["Le propriétaire passe en premier", "On tire au sort", "Aucun des deux n'a de priorité", "Le locataire passe en premier"], bonne: 3, explication: "« وَالْمُسْتَأْجِرِ عَلَى الْمَالِكِ » : il possède l'usage du lieu (al-Dasūqī)." },
+      { q: "Une femme, dans sa maison : que fait-elle ?", choix: ["Elle dirige elle-même les hommes", "Elle perd tout droit", "Elle désigne un homme apte pour diriger la prière", "Elle doit aller prier ailleurs"], bonne: 2, explication: "« كَامْرَأَةٍ وَاسْتَخْلَفَتْ »." },
+      { q: "Mise en situation : un esclave reçoit des invités dans la maison qu'il habite, et son maître est présent. Qui passe en premier, selon al-Dardīr ?", choix: ["L'esclave, maître de maison", "Son maître", "Le plus jeune des invités", "Le plus savant des invités, sans condition"], bonne: 1, explication: "« وَإِلَّا قُدِّمَ عَلَيْهِ لِأَنَّهُ الْمَالِكُ حَقِيقَةً »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "342–343" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 342–343 (Shamela 21604, pages 341–342) ; témoins : al-Kharashī et al-ʿAdawī (91/396–398) ; al-Mawwāq (21611/627)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-47c",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 47,
+    titre: "Puis le plus savant en fiqh, en hadith, en lecture, puis d'autres qualités",
+    titre_ar: "ثُمَّ زَائِدِ فِقْهٍ ثُمَّ حَدِيثٍ ثُمَّ قِرَاءَةٍ ثُمَّ عِبَادَةٍ ثُمَّ بِسِنِّ إسْلَامٍ ثُمَّ بِنَسَبٍ ثُمَّ بِخَلْقٍ ثُمَّ بِخُلُقٍ ثُمَّ بِلِبَاسٍ",
+    objectif: "Connaître l'ordre des qualités qui donnent la priorité pour diriger la prière, sans sulṭān ni maître de maison.",
+    matn: "ثُمَّ زَائِدِ فِقْهٍ ثُمَّ حَدِيثٍ ثُمَّ قِرَاءَةٍ ثُمَّ عِبَادَةٍ ثُمَّ بِسِنِّ إسْلَامٍ ثُمَّ بِنَسَبٍ ثُمَّ بِخَلْقٍ ثُمَّ بِخُلُقٍ ثُمَّ بِلِبَاسٍ",
+    regle_pratique: "Sans sulṭān ni maître de maison, il est recommandé de faire passer, dans cet ordre : celui qui connaît le mieux les règles de la prière, puis le plus riche en hadith, puis le meilleur lecteur du Coran, puis le plus assidu aux actes d'adoration ; à égalité, le plus ancien dans l'islam, puis celui de meilleure lignée, puis le plus beau, puis le meilleur de caractère, puis le mieux vêtu.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet sur la prière."
+    },
+    explication: "D'abord celui qui en sait plus que les autres « بِأَحْكَامِ الصَّلَاةِ », « وَلَوْ زَادَ عَلَيْهِ فِي غَيْرِهِ » (al-Dardīr). Puis celui qui en sait plus en hadith, « أَيْ وَاسِعِ رِوَايَةٍ وَحِفْظٍ » ; al-Dardīr précise que celui-ci « أَفْضَلُ مِنْ زَائِدِ فِقْهٍ », mais que le juriste passe avant lui « لِزِيَادَةِ عِلْمِهِ بِأَحْكَامِ الصَّلَاةِ ».\n\nPuis le meilleur en lecture : plus sûr dans l'articulation des lettres, ou qui sait plus de Coran, ou le sait plus solidement (al-Dardīr) ; al-Dasūqī : « فَيُقَدَّمُ الْأَحْسَنُ تَجْوِيدًا » même s'il ne sait pas tout le Coran. Puis le plus assidu aux actes d'adoration, jeûne, prière et autres.\n\nÀ égalité en tout cela, on regarde l'ancienneté dans l'islam, comptée « مِنْ حِينِ الْوِلَادَةِ أَوْ الْإِسْلَامِ » : « فَابْنُ الْعِشْرِينَ مِنْ أَوْلَادِ الْمُسْلِمِينَ يُقَدَّمُ عَلَى ابْنِ سِتِّينَ أَسْلَمَ مِنْ مُنْذُ خَمْسَ عَشْرَةَ سَنَةً » (al-Dardīr). Puis la lignée : le Qurashī avant les autres, et la lignée connue avant l'inconnue. Puis la beauté de l'apparence, puis le bon caractère, puis le vêtement « حَسَنٍ شَرْعًا وَلَوْ غَيْرَ أَبْيَضَ لَا كَحَرِيرٍ » (al-Dardīr ; voir les divergences).",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Ordre : « الْفَقِيهُ فَالْمُحَدِّثُ فَالْقَارِئُ الْمَاهِرُ فَالْعَابِدُ فَذُو السِّنِّ » ; le juriste passe avant le traditionniste, même plus méritant, « لِأَنَّ الْفَقِيهَ أَعْلَمُ بِأَحْكَامِ الصَّلَاةِ ».", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Entre un juriste, un lecteur, un dévot et un homme âgé : « كَانَ الْعَالِمُ أَوْلَاهُمْ، ثُمَّ الْقَارِئُ ثُمَّ الْأَسَنُّ ».", statut: "non_precise" },
+      { auteur: "Ibn Shaʿbān (par al-Mawwāq)", avis: "« ثُمَّ أَصْبَحُهُمْ وَجْهًا وَأَحْسَنُهُمْ خُلُقًا ».", statut: "non_precise" },
+      { auteur: "Ibn Hārūn (par al-Dasūqī) ; Khalīl dans at-Tawḍīḥ", avis: "Lire en sens inverse : le bon caractère avant la belle apparence : « وَمِنْ النَّاسِ مَنْ عَكَسَ الضَّبْطَ وَاسْتَظْهَرَهُ الْمُصَنِّفُ » (al-Dardīr) ; al-Dasūqī : ce que Khalīl a reçu de son maître est pourtant la première lecture.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : l'ordre de Khalīl tel que l'explique al-Dardīr (fiqh, hadith, lecture, adoration, ancienneté dans l'islam, lignée, apparence, caractère, vêtement) ; la beauté de l'apparence avant le caractère est la lecture d'al-Dardīr, l'inverse est rapporté d'Ibn Hārūn (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Rushd (par al-Mawwāq) : le lecteur habile passe avant le dévot « لِأَنَّ الْقِرَاءَةَ مَظِنَّةٌ لِلصَّلَاةِ » ; un plus jeune devenu musulman plus tôt passerait avant le plus âgé, « إذْ لَا فَضِيلَةَ فِي مُجَرَّدِ السِّنِّ ».",
+      "Al-Dasūqī : par la lignée, on peut entendre sa noblesse, sa connaissance, ou les deux ; al-Dardīr prend le sens le plus large, « خش » (al-Kharashī) le premier : « ثُمَّ بِشَرَفِ نَسَبٍ ».",
+      "Al-Dasūqī : la beauté de l'apparence compte, « لِأَنَّ الْعَقْلَ الْكَامِلَ وَالْخَيْرَ قَدْ يَتْبَعَانِهَا غَالِبًا » ; le bon caractère « هُوَ التَّحَلِّي بِالْفَضَائِلِ وَالتَّنَزُّهُ عَنْ الرَّذَائِلِ », et non la complaisance envers les gens.",
+      "Al-Ḥaṭṭāb, sous la fiche sal-01-13-47 : faire passer celui qui a une belle voix devant un plus savant en fiqh est « مَحْذُورٌ » (Ibn Rushd)."
+    ],
+    divergences: [
+      "Divergence — le vêtement. Al-Dardīr : un vêtement « حَسَنٍ شَرْعًا وَلَوْ غَيْرَ أَبْيَضَ لَا كَحَرِيرٍ ». Al-Dasūqī : « الْأَوْلَى عُرْفًا », car « لِأَنَّ اللِّبَاسَ الْحَسَنَ شَرْعًا هُوَ الْبَيَاضُ خَاصَّةً », d'où « فَلَا يَصِحُّ قَوْلُهُ وَلَوْ غَيْرَ أَبْيَضَ ». Al-ʿAdawī : « وَالْجَمِيلُ شَرْعًا هُوَ الْأَبْيَضُ ».",
+      "Point à comparer — le père et l'oncle. Al-Kharashī : « وَحَقُّ الْمُؤَلِّفِ أَنْ يُقَدِّمَ الْأَبَ وَالْعَمَّ عَلَى زَائِدِ الْفِقْهِ » ; Khalīl en parle plus loin (segment sal-01-13-50b)."
+    ],
+    exemple: "Trois amis veulent prier ensemble dans un lieu sans imam attitré : Ilyes connaît bien les règles de la prière, Mehdi sait plus de hadiths, Rayan récite le mieux. Il est recommandé qu'Ilyes dirige la prière.",
+    erreurs_frequentes: [
+      "Croire que le meilleur récitant passe toujours en premier.",
+      "Croire que l'âge seul donne la priorité, alors qu'on compte l'ancienneté dans l'islam.",
+      "Croire que le traditionniste passe avant le juriste parce qu'il est plus méritant."
+    ],
+    termes: [
+      { ar: "زَائِدُ فِقْهٍ", translit: "zâ'idou fiqh", def: "Celui qui en sait plus que les autres sur les règles de la prière." },
+      { ar: "سِنُّ الْإِسْلَامِ", translit: "sinnou l-islâm", def: "Ancienneté dans l'islam, comptée depuis la naissance pour l'enfant de musulmans, depuis la conversion pour le converti." },
+      { ar: "خَلْق", translit: "khalq", def: "Apparence physique ; ici, la beauté de la personne." },
+      { ar: "خُلُق", translit: "khoulouq", def: "Caractère ; ici, le bon caractère : se parer des vertus et s'écarter des vices." }
+    ],
+    quiz: [
+      { q: "Sans sulṭān ni maître de maison, qui passe en premier ?", choix: ["Celui qui connaît le mieux les règles de la prière", "Celui qui connaît le plus de hadiths", "Le meilleur récitant", "Le plus âgé"], bonne: 0, explication: "« ثُمَّ زَائِدِ فِقْهٍ » : « أَيْ عِلْمٍ بِأَحْكَامِ الصَّلَاةِ » (al-Dardīr)." },
+      { q: "Pourquoi le juriste passe-t-il avant le traditionniste, plus méritant ?", choix: ["Parce qu'il est plus âgé", "Parce qu'il connaît mieux les règles de la prière", "Parce qu'il a une plus belle voix", "Parce qu'il est de meilleure lignée"], bonne: 1, explication: "« لِزِيَادَةِ عِلْمِهِ بِأَحْكَامِ الصَّلَاةِ »." },
+      { q: "Comment compte-t-on l'ancienneté dans l'islam ?", choix: ["Depuis la naissance pour l'enfant de musulmans, depuis la conversion pour le converti", "D'après l'âge seulement", "Depuis le premier pèlerinage", "Depuis l'apprentissage du Coran"], bonne: 0, explication: "« وَيُعْتَبَرُ مِنْ حِينِ الْوِلَادَةِ أَوْ الْإِسْلَامِ »." },
+      { q: "Mise en situation : deux hommes égaux en savoir, en lecture et en adoration : Adam, 20 ans, né de parents musulmans, et Marc, 60 ans, musulman depuis 15 ans. Qui passe en premier ?", choix: ["Marc, parce qu'il est plus âgé", "On tire au sort", "Aucun des deux", "Adam"], bonne: 3, explication: "« فَابْنُ الْعِشْرِينَ مِنْ أَوْلَادِ الْمُسْلِمِينَ يُقَدَّمُ عَلَى ابْنِ سِتِّينَ أَسْلَمَ مِنْ مُنْذُ خَمْسَ عَشْرَةَ سَنَةً »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "343" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Variante du matn : al-Mawwāq porte « ثُمَّ بِسِنِّ الْإِسْلَامِ » et un seul « بِخُلُقٍ » ; le Mukhtaṣar seul n'a lui aussi qu'un mot (plan) ; le plan suit al-Dardīr et al-Kharashī (n° 1197).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 343 (Shamela 21604, page 342) ; témoins : al-Kharashī et al-ʿAdawī (91/396–398) ; al-Mawwāq (21611/627)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-47d",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 47,
+    titre: "À condition de n'avoir aucun défaut qui interdit ou rend réprouvée l'imāmat",
+    titre_ar: "إنْ عَدِمَ نَقْصَ مَنْعٍ أَوْ كُرِهَ",
+    objectif: "Savoir que la priorité ne revient qu'à celui qui n'a aucun défaut qui l'empêche de diriger la prière ou rend sa direction réprouvée.",
+    matn: "إنْ عَدِمَ نَقْصَ مَنْعٍ أَوْ كُرِهَ",
+    regle_pratique: "La priorité pour diriger la prière ne revient qu'à celui qui n'a ni défaut qui l'en empêche (comme l'incapacité d'accomplir un pilier) ni défaut qui rend sa direction réprouvée (comme l'amputation ou la paralysie d'un membre) ; le sulṭān et le maître de maison qui ont un tel défaut gardent toutefois leur droit et désignent un autre.",
+    qualification: {
+      hukm: "mandub",
+      nature: "shart",
+      effet_si_omis: "Le passage ne précise pas d'effet sur la prière ; celui qui a un tel défaut perd sa priorité, sauf le sulṭān et le maître de maison (al-Dasūqī)."
+    },
+    explication: "Le droit de priorité de ceux qu'on vient de citer vaut « إنْ خَلَا مِنْ نَقْصٍ مَانِعٍ مِنْ الْإِمَامَةِ كَالْعَجْزِ عَنْ رُكْنٍ مِنْ مَرَضٍ أَوْ زَمَانَةٍ أَوْ غَيْرِ ذَلِكَ », et s'il n'a pas de défaut qui rend sa direction réprouvée, « مِنْ قَطْعٍ وَشَلَلٍ » et les autres cas déjà vus (al-Dardīr). C'est le sens de leur formule : quand se réunissent des gens « كُلٌّ مِنْهُمْ يَصْلُحُ لِلْإِمَامَةِ », on fait passer tel ou tel.\n\nAl-Dasūqī : dans le cas contraire, si celui qui a le défaut est le sulṭān ou le maître de maison, « فَلَا يَسْقُطُ حَقُّهُمَا وَنُدِبَ لَهُمَا الِاسْتِخْلَافُ », pourvu que le défaut ne soit ni la mécréance ni la folie ; pour tout autre, « سَقَطَ حَقُّهُ ».",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "L'imam a besoin de deux qualités, la science et la piété scrupuleuse, « بَعْدَ تَحْصِيلِ الْبَرَاءَةِ عَنْ النَّقْصِ الْمَانِعِ الْإِجْزَاءَ، أَوْ النَّقْصِ الْمَانِعِ الْكَمَالَ ».", statut: "non_precise" },
+      { auteur: "Al-Kharashī", avis: "La condition se rapporte à « ثُمَّ زَائِدُ فِقْهٍ » et à la suite ; s'il y a un défaut, « بَلْ الْحَقُّ لَهُ فَيُسْتَحَبُّ لَهُ أَنْ يَسْتَنِيبَ ».", statut: "non_precise" },
+      { auteur: "Al-ʿAdawī", avis: "« وَلَعَلَّ الْأَحْسَنَ أَنْ يَكُونَ قَوْلُهُ » une condition pour tous, sulṭān et maître de maison compris, quant à diriger soi-même, et de réserver « وَاسْتِنَابَةُ النَّاقِصِ » au sulṭān et au maître de maison.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la priorité suppose l'absence de défaut qui empêche de diriger la prière ou rend cette direction réprouvée (al-Dardīr) ; le sulṭān et le maître de maison qui en ont un gardent leur droit et désignent un autre, tout autre perd le sien (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : Khalīl dit « أَوْ » et non « و », alors que la condition est l'absence des deux, parce qu'il vise l'un des deux sans le préciser, dont l'absence suppose l'absence des deux, comme dans le verset « وَلا تُطِعْ مِنْهُمْ آثِمًا أَوْ كَفُورًا ».",
+      "Al-ʿAdawī : on objecte que le défaut qui empêche de diriger la prière empêche aussi l'autorité ; il répond que certaines conditions du pouvoir suprême ne valent qu'au départ, et que leur perte ensuite « لَا يُوجِبُ الْعَزْلَ »."
+    ],
+    divergences: [
+      "Point à comparer — à qui se rapporte la condition. Al-Dardīr : à tous ceux qu'on a cités, avec le détail d'al-Dasūqī (le sulṭān et le maître de maison gardent leur droit). Al-Kharashī : à « ثُمَّ زَائِدُ فِقْهٍ » et à la suite, le droit restant à celui qui a le défaut ; al-ʿAdawī lui objecte que le juriste qui a un défaut « سَقَطَ حَقُّهُ أَصْلًا »."
+    ],
+    exemple: "Dans une mosquée de quartier dont l'imam est absent, le plus savant des fidèles, blessé à la jambe, ne peut prier qu'assis. Il perd sa priorité : le suivant dans l'ordre (hadith, lecture…) dirige la prière.",
+    erreurs_frequentes: [
+      "Croire que le plus savant garde la priorité même s'il ne peut pas accomplir un pilier.",
+      "Croire que le sulṭān ou le maître de maison qui a un défaut perd tout droit : il désigne un autre.",
+      "Confondre le défaut qui empêche de diriger la prière et celui qui la rend seulement réprouvée."
+    ],
+    termes: [
+      { ar: "نَقْصُ مَنْعٍ", translit: "naqṣou manʿ", def: "Défaut qui empêche de diriger la prière, comme l'incapacité d'accomplir un pilier." },
+      { ar: "نَقْصُ كُرْهٍ", translit: "naqṣou kourh", def: "Défaut qui rend réprouvée la direction de la prière, comme l'amputation ou la paralysie d'un membre." },
+      { ar: "إِمَامَة", translit: "imâma", def: "Le fait de diriger la prière en commun." }
+    ],
+    quiz: [
+      { q: "À qui revient la priorité selon l'ordre de Khalīl ?", choix: ["À tout homme cité, même incapable d'un pilier", "À celui qui n'a aucun défaut qui empêche ou rend réprouvée sa direction", "Seulement à celui qui sait tout le Coran", "Seulement au plus âgé"], bonne: 1, explication: "« إنْ عَدِمَ نَقْصَ مَنْعٍ أَوْ كُرْهٍ » (al-Mawwāq)." },
+      { q: "Quel exemple de défaut qui empêche de diriger la prière donne al-Dardīr ?", choix: ["L'incapacité d'accomplir un pilier", "Une voix faible", "Un vêtement qui n'est pas blanc", "Un âge avancé"], bonne: 0, explication: "« كَالْعَجْزِ عَنْ رُكْنٍ »." },
+      { q: "Le maître de maison atteint d'un tel défaut : que devient son droit ?", choix: ["Il le perd entièrement", "Il dirige quand même la prière", "Il le garde et désigne un autre", "Il doit quitter sa maison pour la prière"], bonne: 2, explication: "« فَلَا يَسْقُطُ حَقُّهُمَا وَنُدِبَ لَهُمَا الِاسْتِخْلَافُ » (al-Dasūqī)." },
+      { q: "Mise en situation : le plus savant des fidèles réunis, blessé, ne peut prier qu'assis. Selon al-Dardīr ?", choix: ["Il perd sa priorité, qui passe au suivant dans l'ordre", "Il dirige assis, les autres priant debout", "Le plus âgé passe alors avant tous", "La prière en groupe n'a pas lieu"], bonne: 0, explication: "« فَالْأَفْقَهُ إنْ قَامَ بِهِ مَانِعٌ سَقَطَ حَقُّهُ وَصَارَ كَالْعَدَمِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "343–344" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Variante du matn : al-Dardīr « أَوْ كُرِهَ » (verbe) ; al-Kharashī « إنْ عُدِمَ نَقْصُ مَنْعٍ أَوْ كُرْهٍ » et al-Mawwāq « أَوْ كُرْهٍ » (nom) ; même sens ; le plan suit al-Dardīr (n° 1198).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 343–344 (Shamela 21604, pages 342–343) ; témoins : al-Kharashī et al-ʿAdawī (91/398) ; al-Mawwāq (21611/627)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-47e",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 47,
+    titre: "Celui qui a un tel défaut délègue sa place",
+    titre_ar: "وَاسْتِنَابَةُ النَّاقِصِ",
+    objectif: "Savoir que le sulṭān ou le maître de maison qui a un défaut désigne un autre pour diriger la prière, et connaître les autres lectures de ce segment.",
+    matn: "وَاسْتِنَابَةُ النَّاقِصِ",
+    regle_pratique: "Le sulṭān ou le maître de maison qui a un défaut l'empêchant de diriger la prière, ou rendant sa direction réprouvée, garde son droit : il lui est recommandé de désigner quelqu'un d'autre ; celui qui n'a pas de droit propre perd simplement le sien.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet sur la prière."
+    },
+    explication: "Al-Dardīr : il est recommandé « اسْتِنَابَةُ النَّاقِصِ نَقْصَ مَنْعٍ أَوْ كُرْهٍ إنْ كَانَ لَهُ اسْتِحْقَاقٌ أَصْلِيٌّ فِيهَا وَهُوَ السُّلْطَانُ وَرَبُّ الْمَنْزِلِ فَقَطْ » ; les autres n'y ont pas de droit propre : le plus savant qui a un empêchement « سَقَطَ حَقُّهُ وَصَارَ كَالْعَدَمِ », et le droit passe au suivant.\n\nAl-Dasūqī signale deux autres lectures : selon al-Bisāṭī, al-Mawwāq et Bahrām, celui qui peut diriger, sans défaut, se fait remplacer si quelqu'un de plus savant est présent, d'après Ibn Ḥabīb ; selon al-Nāṣir al-Laqānī, « وَاسْتِنَابَةُ النَّاقِصِ » dépend de « عَدِمَ » du segment précédent. Dans les trois lectures, le segment ne concerne que le maître de maison et le sulṭān (« بْن » : al-Bunānī, cité par al-Dasūqī).",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq et par al-Dasūqī)", avis: "« وَأَحَبُّ إلَيَّ إنْ حَضَرَ مَنْ هُوَ أَعْلَمُ مِنْ صَاحِبِ الْمَنْزِلِ أَوْ أَعْدَلُ مِنْهُ فَلْيُوَلِّهِ ذَلِكَ » (al-Mawwāq).", statut: "non_precise" },
+      { auteur: "Al-Bisāṭī, al-Mawwāq et Bahrām (par al-Dasūqī)", avis: "Celui qui peut diriger, sans défaut, se fait remplacer si quelqu'un de plus savant et de plus digne est présent.", statut: "non_precise" },
+      { auteur: "Al-Nāṣir al-Laqānī (par al-Dasūqī)", avis: "Le segment dépend de ce dont l'absence est requise, « وَلَا يَخْتَصُّ بِنَقْصِ الْكُرْهِ ».", statut: "non_precise" },
+      { auteur: "Al-Kharashī", avis: "Le titulaire du droit dont le « manque » permet pourtant qu'il dirige se fait remplacer par un homme accompli, « بِأَنْ كَانَ أَعْلَمَ مِنْ السُّلْطَانِ أَوْ مِنْ رَبِّ الْمَنْزِلِ » ; al-ʿAdawī : « أَنَّ هَذِهِ طَرِيقَةٌ أُخْرَى ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé au sulṭān et au maître de maison qui ont un défaut de désigner un autre ; les autres n'ont pas de droit propre (al-Dardīr). Les autres lectures sont rapportées par al-Dasūqī sans être retenues.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : on objecte à la lecture d'al-Laqānī qu'elle placerait quelqu'un avant le sulṭān ; on répond « بِأَنَّ عَدَمَ اسْتِنَابَةِ النَّاقِصِ شَرْطٌ بِاعْتِبَارِ الثَّانِي وَمَا بَعْدَهُ فَقَطْ ».",
+      "Al-Kharashī rapporte Ibn al-Ḥājib : « وَلِلسُّلْطَانِ وَصَاحِبِ … الْمَنْزِلِ الِاسْتِنَابَةُ وَإِنْ كَانَ نَاقِصًا ».",
+      "Al-Dasūqī : la femme maîtresse de maison, qui a un défaut empêchant de diriger la prière, entre aussi dans ce segment : « كَالْمَرْأَةِ يَنْدُبُ لَهَا الِاسْتِنَابَةُ » (fiche sal-01-13-47b)."
+    ],
+    divergences: [
+      "Divergence — sens du segment. Al-Dardīr : le sulṭān ou le maître de maison qui a un défaut désigne un autre. Al-Dasūqī : selon al-Bisāṭī, al-Mawwāq et Bahrām, celui qui n'a pas de défaut se fait remplacer par un plus savant, « لِقَوْلِ ابْنِ حَبِيبٍ أَحَبُّ إلَيَّ إنْ حَضَرَ مَنْ هُوَ أَعْلَمُ مِنْ صَاحِبِ الْمَنْزِلِ » ; selon al-Laqānī, le segment dépend de « عَدِمَ ». Al-ʿAdawī, sur la lecture d'al-Kharashī : « أَنَّ هَذِهِ طَرِيقَةٌ أُخْرَى ».",
+      "Point à comparer — le maître de maison face au plus savant. Al-Dardīr le fait passer même devant un plus savant (fiche sal-01-13-47b) ; Ibn Ḥabīb lui recommande de céder sa place au plus savant ou au plus droit. Al-Dasūqī y voit deux voies : « طَرِيقَةٌ أُخْرَى تُخَالِفُ هَذِهِ »."
+    ],
+    exemple: "Omar reçoit des amis chez lui pour le maghrib mais, malade, il ne peut prier qu'assis. Il garde son droit de maître de maison : il lui est recommandé de désigner l'un d'eux, apte, pour diriger la prière.",
+    erreurs_frequentes: [
+      "Croire que tout homme ayant un défaut peut désigner son remplaçant : seuls le sulṭān et le maître de maison le font.",
+      "Croire que le maître de maison qui a un défaut perd tout droit.",
+      "Croire que les commentateurs s'accordent sur le sens de ce segment."
+    ],
+    termes: [
+      { ar: "اسْتِنَابَةُ النَّاقِصِ", translit: "istinâbatou n-nâqiṣ", def: "Désignation d'un remplaçant, pour diriger la prière, par le titulaire du droit qui a un défaut (le sulṭān ou le maître de maison)." },
+      { ar: "نَقْصُ مَنْعٍ", translit: "naqṣou manʿ", def: "Défaut qui empêche de diriger la prière, comme l'incapacité d'accomplir un pilier." },
+      { ar: "نَقْصُ كُرْهٍ", translit: "naqṣou kourh", def: "Défaut qui rend réprouvée la direction de la prière, comme l'amputation ou la paralysie d'un membre." }
+    ],
+    quiz: [
+      { q: "Selon al-Dardīr, qui est visé par « وَاسْتِنَابَةُ النَّاقِصِ » ?", choix: ["Tout fidèle qui a un défaut", "Seulement l'imam attitré d'une mosquée", "Le plus âgé des présents", "Le sulṭān et le maître de maison qui ont un défaut"], bonne: 3, explication: "« وَهُوَ السُّلْطَانُ وَرَبُّ الْمَنْزِلِ فَقَطْ »." },
+      { q: "Selon al-Dardīr, le plus savant qui a un empêchement : que devient son droit ?", choix: ["Il désigne qui il veut", "Il tombe et passe au suivant", "Il le garde", "Il le transmet à son fils"], bonne: 1, explication: "« سَقَطَ حَقُّهُ وَصَارَ كَالْعَدَمِ »." },
+      { q: "Que recommande Ibn Ḥabīb au maître de maison ?", choix: ["De toujours diriger lui-même", "De tirer au sort", "De céder sa place à un présent plus savant ou plus droit", "D'attendre le sulṭān"], bonne: 2, explication: "« وَأَحَبُّ إلَيَّ إنْ حَضَرَ مَنْ هُوَ أَعْلَمُ مِنْ صَاحِبِ الْمَنْزِلِ أَوْ أَعْدَلُ مِنْهُ فَلْيُوَلِّهِ ذَلِكَ »." },
+      { q: "Mise en situation : Omar reçoit des amis chez lui mais, malade, ne peut prier qu'assis. Selon al-Dardīr ?", choix: ["Il lui est recommandé de désigner l'un d'eux pour diriger", "Il perd tout droit et les invités choisissent", "Il doit diriger assis", "La prière en groupe n'a pas lieu"], bonne: 0, explication: "Il a un droit propre : « إنْ كَانَ لَهُ اسْتِحْقَاقٌ أَصْلِيٌّ فِيهَا »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "344" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 344 (Shamela 21604, page 343) ; témoins : al-Kharashī et al-ʿAdawī (91/398–399) ; al-Mawwāq (21611/627–628)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-48",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 48,
+    titre: "Un homme seul se tient à droite de l'imam",
+    titre_ar: "كَوُقُوفِ ذَكَرٍ عَنْ يَمِينِهِ",
+    objectif: "Savoir où se tient un homme seul qui prie avec l'imam, et que faire si un second arrive.",
+    matn: "كَوُقُوفِ ذَكَرٍ عَنْ يَمِينِهِ",
+    regle_pratique: "Si un seul homme prie avec l'imam, il est recommandé qu'il se tienne à sa droite, un peu en retrait ; si un deuxième arrive, celui qui est à droite recule pour se placer derrière l'imam, et l'imam n'avance pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Le passage ne précise pas d'effet sur la prière."
+    },
+    explication: "« شَبَّهَ فِي النَّدْبِ » : il est recommandé qu'un homme pubère se tienne à la droite de l'imam, « وَنُدِبَ أَيْضًا تَأَخُّرُهُ عَنْهُ قَلِيلًا » (al-Dardīr) ; al-ʿAdawī : « وَتُكْرَهُ الْمُحَاذَاةُ ». S'il se place à sa gauche, l'imam « أَدَارَهُ إلَى يَمِينِهِ مِنْ خَلْفِهِ » (al-Kharashī).\n\nSi un autre arrive, « نُدِبَ لِمَنْ عَلَى الْيَمِينِ أَنْ يَتَأَخَّرَ حَتَّى يَكُونَ خَلْفَهُ وَلَا يَتَقَدَّمُ الْإِمَامُ » (al-Dardīr). Al-Ḥaṭṭāb rapporte qu'al-Juzūlī se demandait si l'imam avance ou si l'homme recule, et répondait : « رَأَيْنَا بَعْضَ أَهْلِ الْفَضْلِ صَلَّى مَعَهُ رَجُلٌ، ثُمَّ أَتَى رَجُلٌ آخَرُ فَأَخَّرَهُ عَنْ يَمِينِهِ ».",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "« يُسْتَحَبُّ وُقُوفُ الرَّجُلِ عَنْ يَمِينِ إمَامِهِ وَاثْنَانِ خَلْفَهُ ».", statut: "non_precise" },
+      { auteur: "Al-Juzūlī (al-Kabīr, par al-Ḥaṭṭāb)", avis: "Quand un second arrive, l'imam fait reculer celui qui était à sa droite, d'après ce qu'il a vu faire par un homme de mérite.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé que l'homme seul se tienne à la droite de l'imam, un peu en retrait ; si un autre arrive, il recule et l'imam n'avance pas (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Juzūlī (par al-Ḥaṭṭāb) pose la question : « هَلْ الْإِمَامُ يَتَقَدَّمُ أَمْ الرَّجُلُ يَتَأَخَّرُ » ; il répond par la pratique d'un homme de mérite, sans citer de texte.",
+      "Al-ʿAdawī : celui qui est à droite recule « قَلِيلًا حَتَّى يَكُونَا خَلْفَهُ » ; le second peut être là dès le début ou arriver pendant la prière."
+    ],
+    divergences: [
+      "Concordance — l'arrivée d'un second. Al-Ḥaṭṭāb rapporte d'al-Juzūlī : « فَأَخَّرَهُ عَنْ يَمِينِهِ ». Al-Dardīr : « نُدِبَ لِمَنْ عَلَى الْيَمِينِ أَنْ يَتَأَخَّرَ … وَلَا يَتَقَدَّمُ الْإِمَامُ »."
+    ],
+    exemple: "Nassim prie le ʿishāʾ avec son frère pour imam : il se place à sa droite, légèrement en retrait. Leur cousin arrive : Nassim recule pour se mettre avec lui derrière l'imam, qui reste à sa place.",
+    erreurs_frequentes: [
+      "Se placer à la gauche de l'imam, ou exactement à sa hauteur.",
+      "Croire que c'est l'imam qui doit avancer quand un second arrive.",
+      "Rester côte à côte à la droite de l'imam quand un second fidèle arrive."
+    ],
+    termes: [
+      { ar: "مُحَاذَاة", translit: "mouḥâdhâ", def: "Ici, se tenir exactement à la hauteur de l'imam, au lieu d'être un peu en retrait ; réprouvé (al-ʿAdawī)." },
+      { ar: "إِمَام", translit: "imâm", def: "Celui qui dirige la prière et que les autres suivent." },
+      { ar: "مَأْمُوم", translit: "ma'moûm", def: "Celui qui prie derrière un imam." }
+    ],
+    quiz: [
+      { q: "Où se tient un homme seul qui prie avec l'imam ?", choix: ["À sa gauche", "Juste derrière lui", "À sa gauche, exactement à sa hauteur", "À sa droite, un peu en retrait"], bonne: 3, explication: "« كَوُقُوفِ ذَكَرٍ عَنْ يَمِينِهِ » ; « وَنُدِبَ أَيْضًا تَأَخُّرُهُ عَنْهُ قَلِيلًا » (al-Dardīr)." },
+      { q: "S'il se place à la gauche de l'imam ?", choix: ["L'imam le fait passer à sa droite par derrière", "Il reste à gauche", "Ils recommencent la prière", "L'imam passe à la gauche de l'homme"], bonne: 0, explication: "« أَدَارَهُ إلَى يَمِينِهِ مِنْ خَلْفِهِ » (al-Kharashī)." },
+      { q: "Un deuxième homme arrive : que se passe-t-il ?", choix: ["L'imam avance", "Le nouveau se place à gauche de l'imam", "Celui qui est à droite recule, et l'imam reste en place", "Le nouveau prie seul derrière eux"], bonne: 2, explication: "« نُدِبَ لِمَنْ عَلَى الْيَمِينِ أَنْ يَتَأَخَّرَ حَتَّى يَكُونَ خَلْفَهُ وَلَا يَتَقَدَّمُ الْإِمَامُ »." },
+      { q: "Mise en situation : Amine prie à la droite de l'imam, exactement à sa hauteur. Selon al-ʿAdawī ?", choix: ["C'est recommandé", "C'est réprouvé : il devrait être un peu en retrait", "Sa prière est nulle", "C'est obligatoire"], bonne: 1, explication: "« وَيُنْدَبُ تَأَخُّرُهُ قَلِيلًا وَتُكْرَهُ الْمُحَاذَاةُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "129" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 344 (Shamela 21604, page 343) ; témoins : al-Kharashī et al-ʿAdawī (91/399) ; al-Mawwāq (21611/628)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-13-48b",
+    kitab: "sal", bab: "01", fasl: "13", ordre: 48,
+    titre: "Deux hommes ou plus derrière lui ; l'enfant qui comprend la valeur des actes pieux, comme l'adulte",
+    titre_ar: "وَاثْنَيْنِ خَلْفَهُ وَصَبِيٌّ عَقَلَ الْقُرْبَةَ كَالْبَالِغِ",
+    objectif: "Savoir où se placent deux hommes ou plus avec l'imam, et quel enfant compte comme un adulte pour la place.",
+    matn: "وَاثْنَيْنِ خَلْفَهُ وَصَبِيٌّ عَقَلَ الْقُرْبَةَ كَالْبَالِغِ",
+    regle_pratique: "Deux hommes ou plus se tiennent derrière l'imam ; l'enfant qui comprend qu'un acte d'obéissance est récompensé se place comme un adulte (seul, à la droite de l'imam ; avec d'autres, derrière lui) ; l'enfant qui ne le comprend pas est laissé là où il veut.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Le passage ne précise pas d'effet sur la prière."
+    },
+    explication: "Il est recommandé que deux hommes ou plus se tiennent derrière l'imam (al-Dardīr) ; al-Kharashī en donne la raison, « لِأَنَّ التَّصْفِيفَ مَطْلُوبٌ », d'après le hadith « أَقِيمُوا صُفُوفَكُمْ فَإِنِّي أَرَاكُمْ مِنْ وَرَاءِ ظَهْرِي ».\n\nDans « وَصَبِيٌّ … كَالْبَالِغِ », l'enfant visé est celui qui « أَدْرَكَ أَنَّ الطَّاعَةَ يُثَابُ عَلَى فِعْلِهَا وَيُعَاقَبُ عَلَى تَرْكِهَا » : « فَيَقِفُ عَنْ يَمِينِهِ وَمَعَ غَيْرِهِ خَلْفَهُ » ; « فَإِنْ لَمْ يَعْقِلْ الْقُرْبَةَ تُرِكَ يَقِفُ حَيْثُ شَاءَ » (al-Dardīr). Al-Kharashī : comprendre la valeur de l'acte, c'est ici « بِأَنْ لَا يَذْهَبَ وَيَتْرُكَ مَنْ مَعَهُ ».",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "« الصَّغِيرُ يَثْبُتُ كَالْبَالِغِ وَإِلَّا فَلَغْوٌ ».", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Deux hommes : « وَاثْنَانِ خَلْفَهُ » ; le khunthā se tient derrière l'homme, et la femme derrière le khunthā.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : deux hommes ou plus se tiennent derrière l'imam ; l'enfant qui comprend la valeur de l'acte pieux se place comme l'adulte, les autres là où ils veulent (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī : l'enfant comprend que l'obéissance est récompensée et la désobéissance punie, « إلَّا الصَّبِيَّ » : lui-même n'est pas puni.",
+      "Al-Kharashī : l'enfant qui comprend la valeur de l'acte se tient « وَحْدَهُ عَنْ يَمِينِ الْإِمَامِ وَمَعَ رَجُلٍ خَلْفَهُ »."
+    ],
+    divergences: [
+      "Concordance — l'enfant qui ne comprend pas. Al-Dardīr : « فَإِنْ لَمْ يَعْقِلْ الْقُرْبَةَ تُرِكَ يَقِفُ حَيْثُ شَاءَ » ; Ibn Ḥabīb (par al-Mawwāq) : « وَإِلَّا فَلَغْوٌ ». Al-Ḥaṭṭāb ne commente pas ce segment."
+    ],
+    exemple: "Sofiane, 9 ans, sait que la prière est récompensée et reste jusqu'au bout. Il prie à la droite de son père, qui dirige ; quand son oncle arrive, tous deux se placent derrière le père. Son petit frère de 4 ans, qui va et vient, est laissé là où il veut.",
+    erreurs_frequentes: [
+      "Croire que deux hommes se tiennent l'un à droite, l'autre à gauche de l'imam.",
+      "Croire que tout enfant compte comme un adulte pour le rang.",
+      "Croire que l'enfant qui comprend ne peut jamais se tenir seul à la droite de l'imam."
+    ],
+    termes: [
+      { ar: "عَقَلَ الْقُرْبَةَ", translit: "ʿaqala l-qourba", def: "Comprendre la valeur de l'acte pieux : savoir que l'obéissance est récompensée et la désobéissance punie." },
+      { ar: "صَبِيّ", translit: "sabiyy", def: "Enfant qui n'a pas atteint la puberté ; ici, garçon ou fille (al-Dardīr : « ذَكَرٌ أَوْ أُنْثَى »)." },
+      { ar: "بَالِغ", translit: "bâligh", def: "Pubère : qui a atteint la puberté et est donc soumis aux obligations." },
+      { ar: "صَفّ", translit: "ṣaff", def: "Rang de prière." }
+    ],
+    quiz: [
+      { q: "Où se tiennent deux hommes qui prient avec l'imam ?", choix: ["Derrière lui", "L'un à droite, l'autre à gauche", "Tous deux à sa droite", "Tous deux à sa gauche"], bonne: 0, explication: "« وَاثْنَيْنِ خَلْفَهُ »." },
+      { q: "Quel enfant se place comme un adulte ?", choix: ["Tout enfant de plus de deux ans", "Seulement l'enfant qui sait tout le Coran", "Seulement le fils de l'imam", "Celui qui comprend que l'obéissance est récompensée"], bonne: 3, explication: "« أَدْرَكَ أَنَّ الطَّاعَةَ يُثَابُ عَلَى فِعْلِهَا وَيُعَاقَبُ عَلَى تَرْكِهَا »." },
+      { q: "Pourquoi deux hommes se mettent-ils derrière l'imam, selon al-Kharashī ?", choix: ["Pour mieux entendre la récitation", "Parce que former des rangs est demandé", "Parce que l'imam le décide", "Pour laisser la droite libre"], bonne: 1, explication: "« لِأَنَّ التَّصْفِيفَ مَطْلُوبٌ »." },
+      { q: "Mise en situation : un enfant de 4 ans, qui ne comprend pas encore la valeur de la prière, accompagne son père derrière l'imam. Selon al-Dardīr ?", choix: ["Il doit se tenir à la droite de l'imam", "Sa présence défait le rang", "On le laisse se placer où il veut", "Il doit être placé devant l'imam"], bonne: 2, explication: "« فَإِنْ لَمْ يَعْقِلْ الْقُرْبَةَ تُرِكَ يَقِفُ حَيْثُ شَاءَ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "344" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib, qui passe de « كَوُقُوفِ ذَكَرٍ عَنْ يَمِينِهِ » à « وَنِسَاءٌ خَلْفَ الْجَمِيعِ » ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 344 (Shamela 21604, page 343) ; témoins : al-Kharashī et al-ʿAdawī (91/399) ; al-Mawwāq (21611/628)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-176 */
+  /* FIN-UNITE-177 */
 ]);
