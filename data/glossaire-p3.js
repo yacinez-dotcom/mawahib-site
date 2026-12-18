@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.93
+/* Données — Glossaire, partie 3 — v1.94
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -157,7 +157,8 @@
    v1.90 : 5 termes de l’unité 176 (sal-01-13-41 à -45) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v1.91 : 14 termes de l’unité 177 (sal-01-13-46 à -48b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v1.92 : 7 termes de l’unité 178 (sal-01-13-49 à -54) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
-   v1.93 : 2 termes de l’unité 179 (sal-01-13-55 à -59) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
+   v1.93 : 2 termes de l’unité 179 (sal-01-13-55 à -59) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
+   v1.94 : 4 termes de l’unité 180 (sal-01-14-01 à -01f) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -763,6 +764,10 @@ App.data.ajouterTermes([
   { ar: "تَحْمِيد", translit: "taḥmîd", def: "Dire « rabbanâ wa laka l-ḥamd » (Notre Seigneur, à Toi la louange) en se relevant de l'inclinaison." },
   { ar: "دَبّ", translit: "dabb", def: "Ici, avancer en marchant pendant la prière pour rejoindre le rang (al-Dasūqī : marcher vite, sans trotter)." },
   { ar: "إِلْغَاء", translit: "ilghâ'", def: "Ne pas compter une rakʿa dont on doute, et la refaire après la salutation de l'imam." },
-  { ar: "الْعَقْدُ", translit: "al-ʿaqd", def: "Ici, l'entrée en prière (le takbīr d'entrée, « أَيْ الْإِحْرَامَ »)." }
+  { ar: "الْعَقْدُ", translit: "al-ʿaqd", def: "Ici, l'entrée en prière (le takbīr d'entrée, « أَيْ الْإِحْرَامَ »)." },
+  { ar: "مُسْتَخْلِف", translit: "moustakhlif", def: "Celui qui désigne un remplaçant : l'imam empêché qui fait avancer un fidèle à sa place." },
+  { ar: "عَجْز", translit: "ʿajz", def: "Incapacité ; ici, l'imam qui ne peut plus accomplir un pilier de la prière, comme l'inclinaison ou la Fātiḥa." },
+  { ar: "سَبْقُ الْحَدَثِ", translit: "sabqou l-hadath", def: "Ḥadath qui survient malgré soi pendant la prière, comme un vent qui échappe." },
+  { ar: "خَلِيفَة", translit: "khalîfa", def: "Ici, le fidèle qui remplace l'imam empêché et achève la prière à sa place (synonyme de moustakhlaf)." }
 /* FIN-GLOSSAIRE */
 ]);

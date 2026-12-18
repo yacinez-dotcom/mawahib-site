@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 36 — v36.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 36 — v36.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : fin du faṣl sal-01-13 (le retardataire et le takbīr d'entrée) et synthèse du faṣl.
+   Cette partie : fin du faṣl sal-01-13 (le retardataire et le takbīr d'entrée) et synthèse du faṣl ; début du faṣl sal-01-14
+   (le remplacement de l'imām).
    v36.0 : unité 179 — sal-01-13-55 à -59 et synthèse sal-01-13-syn (Mawāhib, t. 2, p. 132–135 ; al-Dardīr / al-Dasūqī,
            t. 1, p. 347–349) (2026-12-18) ; nouvelle partie : sal-01-p35.js est figé à ≈ 193 Ko ; n° 1207 et 1208 ;
            témoins : al-Kharashī et al-ʿAdawī (91/401–402), al-Mawwāq (21611/629–636).
+   v36.1 : unité 180 — sal-01-14-01, -01b à -01f (Mawāhib, t. 2, p. 135–137 ; al-Dardīr / al-Dasūqī, t. 1, p. 349–351)
+           (2026-12-18) ; n° 1209 et 1210 ; témoins : al-Kharashī et al-ʿAdawī (91/403–405), al-Mawwāq (21611/637–638).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 179 */
@@ -331,6 +334,337 @@ App.data.ajouterFiches([
         bonne: 1,
         explication: "Voir la fiche 57." }
     ]
+  },
+  /* Unité 180 */
+  {
+    id: "sal-01-14-01",
+    kitab: "sal", bab: "01", fasl: "14", ordre: 1,
+    titre: "L'imam empêché de poursuivre : désigner un remplaçant est recommandé",
+    titre_ar: "نُدِبَ لِإِمَامٍ خَشِيَ تَلَفَ مَالٍ أَوْ نَفْسٍ أَوْ مُنِعَ الْإِمَامَةَ لِعَجْزٍ أَوْ الصَّلَاةَ بِرُعَافٍ أَوْ سَبْقِ حَدَثٍ أَوْ ذَكَرَهُ اسْتِخْلَافٌ",
+    objectif: "Connaître les cas où l'imam qui ne peut plus continuer doit, de préférence, faire avancer un fidèle pour achever la prière.",
+    matn: "نُدِبَ لِإِمَامٍ خَشِيَ تَلَفَ مَالٍ أَوْ نَفْسٍ أَوْ مُنِعَ الْإِمَامَةَ لِعَجْزٍ أَوْ الصَّلَاةَ بِرُعَافٍ أَوْ سَبْقِ حَدَثٍ أَوْ ذَكَرَهُ اسْتِخْلَافٌ",
+    regle_pratique: "Quand l'imam ne peut plus continuer — il craint pour un bien ou pour une vie, il devient incapable d'un pilier, ou sa prière s'arrête à cause d'un saignement de nez, d'un ḥadath qui lui échappe ou dont il se souvient — il lui est recommandé de désigner un fidèle qui achève la prière à sa place.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "S'il ne désigne personne, la prière des fidèles n'est pas nulle : ils désignent eux-mêmes un remplaçant ou achèvent seuls (fiche 01d). Al-Dasūqī : « وَيُكْرَهُ لَهُ تَرْكُ الِاسْتِخْلَافِ عِنْدَ وُجُودِ سَبَبٍ مِنْ هَذِهِ »."
+    },
+    explication: "Khalīl énumère les causes qui obligent l'imam à quitter sa place ; dans tous ces cas, ce qui est recommandé, c'est le remplacement : « اسْتِخْلَافٌ » est le sujet de « نُدِبَ » (al-Dardīr), « وَإِنْ وَجَبَ عَلَيْهِ الْقَطْعُ ». Il faut un imam dont l'imāmat est établie, « لَا مَنْ تَرَكَ النِّيَّةَ أَوْ تَكْبِيرَةَ الْإِحْرَامِ ». Les causes : (1) la crainte de perdre un bien, à lui ou à autrui (al-Dasūqī : « كَانْفِلَاتِ دَابَّةٍ ») ; al-Dardīr précise qu'il interrompt la prière s'il craint, en le laissant, une perte grave, ou si le bien est important et le temps large ; sinon « تَمَادَى فِي هَذِهِ الثَّلَاثِ » ; (2) la crainte pour une vie (« أَيْ مَعْصُومَةٍ », al-Dasūqī), comme un enfant ou un aveugle qui va tomber dans un puits ; (3) l'incapacité d'un pilier, « يَعْنِي عَنْ رُكْنٍ كَالرُّكُوعِ وَالسُّجُودِ وَالْقِرَاءَةِ » (al-Ḥaṭṭāb), et non d'une sunna ; (4) le saignement de nez ; (5) le ḥadath qui lui échappe pendant la prière ou dont il se souvient après y être entré. D'où la règle : « كُلُّ صَلَاةٍ بَطَلَتْ عَلَى الْإِمَامِ بَطَلَتْ عَلَى الْمَأْمُومِ إلَّا فِي سَبْقِ الْحَدَثِ أَوْ نِسْيَانِهِ ». Al-Ḥaṭṭāb ajoute une condition : « إنَّمَا يُسْتَحَبُّ الِاسْتِخْلَافُ إذَا كَانَ خَلْفَ الْإِمَامِ » plus d'une personne ; pour l'imam qui n'a qu'un suiveur, voir les avis ci-dessous. Al-Kharashī donne la raison : l'imam « أَعْلَمُ بِمَنْ يَسْتَحِقُّ التَّقْدِيمَ », et cela évite que les fidèles se disputent la place.",
+    aqwal: [
+      { auteur: "Aṣbagh (Nawāzil Saḥnūn, cité par al-Ḥaṭṭāb)", avis: "L'imam qui n'a qu'un seul suiveur et le désigne : celui-ci ne peut pas poursuivre la prière, « وَيَقْطَعُ وَيَبْتَدِئُ », car il l'a commencée en groupe.", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb, d'après le rasm cité ; par al-Kharashī et al-Dasūqī)", avis: "Le suiveur resté seul achève sa prière seul et elle est valide (al-Ḥaṭṭāb : « إنَّهَا تَصِحُّ ») : « فَيُتِمُّ وَحْدَهُ » ; al-Dasūqī : « وَظَاهِرُ كَلَامِ الشَّيْخِ سَالِمٍ السَّنْهُورِيِّ أَنَّهُ الرَّاجِحُ ».", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (par al-Dasūqī et al-Kharashī)", avis: "L'imam peut désigner son unique suiveur, qui fait alors ce que fait un remplaçant : « وَقِيلَ لَهُ أَنْ يَسْتَخْلِفَ مَنْ خَلْفَهُ إذَا كَانَ وَاحِدًا ».", statut: "qawl" },
+      { auteur: "Al-Māzarī (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "« لَا يَسْتَخْلِفُ لِحَصْرِ قِرَاءَةِ بَعْضِ السُّورَةِ » ; Ibn ʿArafa met en doute ce qu'on en déduit pour la sourate entière, car c'est une sunna qu'il délaisse, non un pilier.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Dasūqī, d'après Bn ; par al-Mawwāq)", avis: "Pour l'impureté qui tombe sur l'imam ou dont il se souvient, il fait déclarer le remplacement : « وَقَدْ شَهَّرَ ابْنُ رُشْدٍ فِيهَا أَنَّ النَّجَاسَاتِ سَوَاءٌ تَذَكَّرَهَا أَوْ سَقَطَتْ عَلَيْهِ الِاسْتِخْلَافُ » ; al-Mawwāq : « الْمَشْهُورُ أَنَّهُ يَسْتَخْلِفُ وَيَقْطَعُ إذَا رَأَى فِي ثَوْبِهِ نَجَاسَةً ».", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : le remplacement est recommandé dans ces cas (al-Dardīr). Pour le saignement de nez qui oblige à interrompre, et pour l'impureté qui tombe sur l'imam ou dont il se souvient, al-Dasūqī : le remplacement est recommandé et la prière des suiveurs n'est pas nulle « عَلَى الْمُعْتَمَدِ ». Pour l'imam qui n'a qu'un suiveur : non tranché dans le passage (trois avis).",
+    tarjih_hattab: "Il propose d'ajouter aux exceptions de la règle « كُلُّ مَا أَبْطَلَ صَلَاةَ الْإِمَامِ أَبْطَلَ صَلَاةَ الْمَأْمُومِ » le rappel et la chute d'une impureté, la ʿawra de l'imam découverte (selon Saḥnūn), le suiveur qui se prosterne pour l'oubli de trois sunna quand l'imam ne le fait pas, et l'imam qui craint pour sa vie ou ses biens.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb (d'après al-Nawādir) : l'imam qui croit saigner du nez, se fait remplacer, puis découvre qu'il ne saigne pas : la prière des suiveurs « لَمْ تَبْطُلْ » ; lui recommence sa prière derrière le remplaçant.",
+      "Al-Ḥaṭṭāb : le suiveur qui voit une impureté sur le vêtement de l'imam la lui montre s'il est proche, sinon il lui parle ; Saḥnūn : il recommence ; Ibn Ḥabīb : il poursuit ; Ibn Nājī : l'avis d'Ibn Ḥabīb « هُوَ الْجَارِي عَلَى قَوْلِهَا ».",
+      "Al-Ḥaṭṭāb (d'après al-Burzulī) : si l'imam meurt dans le miḥrāb ou est emporté par un fauve, « قَدَّمُوا رَجُلًا يُتِمُّ بِهِمْ ».",
+      "Al-Mawwāq relève d'autres cas de remplacement : les bateaux qui se séparent pendant la prière, le rire qui échappe à l'imam (Ibn Rushd), et l'imam voyageur qui décide de s'installer en pleine prière (Ibn al-Qāsim)."
+    ],
+    divergences: [
+      "Divergence — le saignement de nez visé. Al-Dardīr rapporte l'objection selon laquelle le saignement qui oblige à interrompre rend la prière nulle pour tous ; al-Dasūqī répond, d'après Bn : « وَلَا مُسْتَنِدَ لَهُمَا فِي ذَلِكَ » et le texte vise ce saignement-là. Al-Kharashī, lui, l'entend du saignement « يُبِيحُ الْبِنَاءَ ».",
+      "Point à comparer — délaisser le remplacement. Al-Dasūqī : « وَيُكْرَهُ لَهُ تَرْكُ الِاسْتِخْلَافِ » ; al-Kharashī : « وَلَهُ تَرْكُ الِاسْتِخْلَافِ وَيَدَعُ الْقَوْمَ هَمَلًا ».",
+      "Concordance — l'impureté. Al-Mawwāq remarque que Khalīl ne cite pas ce cas (« وَانْظُرْ لَمْ يَذْكُرْ الِاسْتِخْلَافَ لِرُؤْيَةِ نَجَاسَةٍ بِثَوْبِهِ ») ; al-Ḥaṭṭāb l'ajoute sous « أَوْ سَبْقِ حَدَثٍ أَوْ ذَكَرَهُ »."
+    ],
+    exemple: "Pendant le ẓuhr, l'imam sent un vent lui échapper. Il ne poursuit pas : il fait signe à l'homme placé juste derrière lui d'avancer, puis sort. Celui-ci achève la prière avec les fidèles, et leur prière est valide.",
+    erreurs_frequentes: [
+      "Croire que la prière de tous les suiveurs est nulle dès que celle de l'imam l'est par un ḥadath qui lui échappe.",
+      "Désigner un remplaçant parce qu'on bute sur une partie de la sourate, alors que ce n'est pas un pilier.",
+      "Croire que l'imam qui a oublié le takbīr d'entrée peut désigner un remplaçant."
+    ],
+    termes: [
+      { ar: "اسْتِخْلَاف", translit: "istikhlâf", def: "Remplacement de l'imam empêché par un fidèle qui achève la prière à sa place." },
+      { ar: "مُسْتَخْلَف", translit: "moustakhlaf", def: "Celui que l'imam empêché désigne pour achever la prière à sa place." },
+      { ar: "مُسْتَخْلِف", translit: "moustakhlif", def: "Celui qui désigne un remplaçant : l'imam empêché qui fait avancer un fidèle à sa place." },
+      { ar: "عَجْز", translit: "ʿajz", def: "Incapacité ; ici, l'imam qui ne peut plus accomplir un pilier de la prière, comme l'inclinaison ou la Fātiḥa." },
+      { ar: "رُعَاف", translit: "ruʿâf", def: "Saignement de nez ; chapitre où sont réglés les cas de sang qui coule pendant la prière." },
+      { ar: "سَبْقُ الْحَدَثِ", translit: "sabqou l-hadath", def: "Ḥadath qui survient malgré soi pendant la prière, comme un vent qui échappe." },
+      { ar: "رُكْن", translit: "roukn", def: "Pilier : partie constitutive d'un acte, à l'intérieur de celui-ci, au contraire de la condition." }
+    ],
+    quiz: [
+      { q: "Quel est le statut du remplacement (istikhlāf) quand l'imam ne peut plus continuer ?", choix: ["Recommandé", "Obligatoire", "Réprouvé", "Interdit"], bonne: 0, explication: "Khalīl : « نُدِبَ لِإِمَامٍ » … « اسْتِخْلَافٌ »." },
+      { q: "Laquelle de ces causes ne justifie pas, selon al-Māzarī, un remplacement ?", choix: ["Un ḥadath qui échappe à l'imam", "Un saignement de nez", "L'incapacité de s'incliner", "Buter sur une partie de la sourate"], bonne: 3, explication: "« لَا يَسْتَخْلِفُ لِحَصْرِ قِرَاءَةِ بَعْضِ السُّورَةِ »." },
+      { q: "Selon al-Ḥaṭṭāb, quand le remplacement est-il recommandé ?", choix: ["Seulement le vendredi", "Quand il y a plus d'un suiveur derrière l'imam", "Seulement dans les prières à voix haute", "Toujours, même sans suiveur"], bonne: 1, explication: "« إنَّمَا يُسْتَحَبُّ الِاسْتِخْلَافُ إذَا كَانَ خَلْفَ الْإِمَامِ » plus d'une personne." },
+      { q: "Mise en situation : en pleine prière, l'imam voit un enfant sur le point de tomber dans un puits. Que lui est-il recommandé ?", choix: ["Désigner un fidèle pour achever la prière, puis aller secourir l'enfant", "Continuer jusqu'au salut", "Annuler la prière de tous", "Faire attendre les fidèles jusqu'à son retour"], bonne: 0, explication: "La crainte pour une vie est l'une des causes : « أَوْ نَفْسٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "135-136" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib et al-Kharashī lisent « أَوْ ذَكَرَهُ » ; al-Dardīr et al-Mawwāq lisent « أَوْ ذِكْرِهِ » ; le sens est le même (n° 1209).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 349–350 (Shamela 21604, pages 348–349) ; témoins : al-Kharashī et al-ʿAdawī (91/403–404) ; al-Mawwāq (21611/637–638)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-14-01b",
+    kitab: "sal", bab: "01", fasl: "14", ordre: 1,
+    titre: "Même si l'empêchement survient pendant l'inclinaison ou la prosternation",
+    titre_ar: "وَإِنْ بِرُكُوعٍ أَوْ سُجُودٍ",
+    objectif: "Savoir comment se fait le remplacement quand l'empêchement survient alors que l'imam est incliné ou prosterné.",
+    matn: "وَإِنْ بِرُكُوعٍ أَوْ سُجُودٍ",
+    regle_pratique: "Si l'empêchement survient pendant l'inclinaison ou la prosternation, l'imam désigne quand même un remplaçant ; il se relève sans dire « samiʿa llâhou li-man ḥamidah » ni « Allâhou akbar », et c'est le remplaçant qui se relève avec les fidèles.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Si l'imam se relève en disant le takbīr ou le tasmīʿ, les fidèles risquent de se relever avec lui ; leur prière n'est pas nulle pour autant (fiche 01c)."
+    },
+    explication: "Al-Dardīr : le remplacement est recommandé même si sa cause survient pendant l'inclinaison ou la prosternation. L'imam « وَيَرْفَعُ رَأْسَهُ بِلَا تَسْمِيعٍ مِنْ الرُّكُوعِ وَبِلَا تَكْبِيرٍ مِنْ السُّجُودِ لِئَلَّا يَقْتَدُوا بِهِ », et « وَإِنَّمَا يَرْفَعُ بِهِمْ الْخَلِيفَةُ ». Le remplaçant, lui, avance dans la même posture : « فَيَدِبُّ كَذَلِكَ لِيَرْفَعَ بِهِمْ ». Al-Dasūqī : il avance « رَاكِعًا أَوْ سَاجِدًا حَتَّى يَأْتِيَ مَحَلَّ الْإِمَامِ ثُمَّ يَرْفَعَ بِهِمْ ». Al-Kharashī : il en va de même pour la position assise, « وَمِثْلُ الرُّكُوعِ الْجُلُوسُ ».",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq, d'après Ibn ʿArafa)", avis: "« الْمُسْتَخْلَفُ رَاكِعًا، أَوْ جَالِسًا أَوْ سَاجِدًا، أَوْ قَائِمًا يَدِبُّ كَذَلِكَ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (Mudawwana, par al-Mawwāq)", avis: "Si l'imam désigne quelqu'un pendant l'inclinaison, « فَلْيَرْفَعْ بِهِمْ الْمُسْتَخْلَفُ وَتُجْزِئُهُمْ الرَّكْعَةُ ».", statut: "non_precise" },
+      { auteur: "Abū Muḥammad (par al-Mawwāq)", avis: "« يَرْفَعُ الْإِمَامُ رَأْسَهُ بِغَيْرِ تَكْبِيرٍ » ; il désigne quelqu'un qui se relève avec eux.", statut: "non_precise" },
+      { auteur: "Avis rapporté par Ibn Yūnus (par al-Mawwāq)", avis: "« وَقِيلَ: يَسْتَخْلِفُ مَنْ يَرْفَعُ بِهِمْ قَبْلَ أَنْ يَرْفَعَ هُوَ لِئَلَّا يَغْتَرُّوا بِرَفْعِهِ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : remplacement recommandé même pendant l'inclinaison ou la prosternation ; l'imam se relève sans tasmīʿ ni takbīr, et le remplaçant avance dans la même posture pour se relever avec eux (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Lakhmī (par al-Mawwāq) : le remplaçant n'avance ainsi que s'il est proche ; « وَإِنْ بَعُدَ صَلَّى بِهِمْ فِي مَوْضِعِهِ » (voir la fiche 01i)."
+    ],
+    divergences: [
+      "Point à comparer — le moment de la désignation. Abū Muḥammad : l'imam se relève sans takbīr, puis désigne ; l'avis rapporté par Ibn Yūnus : il désigne avant de se relever, pour que les fidèles ne le suivent pas. Al-Dardīr ne tranche pas ce point."
+    ],
+    exemple: "L'imam est prosterné quand il saigne du nez. Il se relève sans dire « Allâhou akbar » et fait signe à un fidèle du premier rang ; celui-ci avance, toujours prosterné, jusqu'à la place de l'imam, puis se relève en disant le takbīr, et les fidèles se relèvent avec lui.",
+    erreurs_frequentes: [
+      "Croire qu'on ne peut pas désigner de remplaçant pendant l'inclinaison ou la prosternation.",
+      "Que l'imam empêché se relève en disant le takbīr, au risque d'être suivi.",
+      "Que le remplaçant se mette debout pour avancer, alors qu'il avance dans la posture où il est."
+    ],
+    termes: [
+      { ar: "اسْتِخْلَاف", translit: "istikhlâf", def: "Remplacement de l'imam empêché par un fidèle qui achève la prière à sa place." },
+      { ar: "خَلِيفَة", translit: "khalîfa", def: "Ici, le fidèle qui remplace l'imam empêché et achève la prière à sa place (synonyme de moustakhlaf)." },
+      { ar: "رُكُوع", translit: "roukoûʿ", def: "Inclinaison du buste dans la prière." },
+      { ar: "سُجُود", translit: "soujoûd", def: "Prosternation : poser le front au sol." }
+    ],
+    quiz: [
+      { q: "L'empêchement survient pendant la prosternation. L'imam peut-il encore désigner un remplaçant ?", choix: ["Non, il doit finir la prosternation", "Non, la prière est nulle", "Oui, c'est recommandé", "Seulement debout"], bonne: 2, explication: "« وَإِنْ بِرُكُوعٍ أَوْ سُجُودٍ »." },
+      { q: "Comment l'imam empêché se relève-t-il de l'inclinaison ?", choix: ["En le disant à voix haute", "Sans dire « samiʿa llâhou li-man ḥamidah »", "En disant le takbīr", "Il ne se relève pas"], bonne: 1, explication: "« وَيَرْفَعُ رَأْسَهُ بِلَا تَسْمِيعٍ مِنْ الرُّكُوعِ »." },
+      { q: "Pourquoi se relève-t-il ainsi ?", choix: ["Pour que les fidèles ne le suivent pas", "Pour hâter sa sortie", "Parce que sa prière est encore valide", "Pour annoncer la fin de la prière"], bonne: 0, explication: "« لِئَلَّا يَقْتَدُوا بِهِ »." },
+      { q: "Mise en situation : Bilal est désigné alors que tous sont inclinés, et il est au premier rang. Que fait-il ?", choix: ["Il se redresse, marche, puis s'incline à nouveau", "Il avance incliné jusqu'à la place de l'imam, puis se relève avec eux", "Il reste à sa place et attend le retour de l'imam", "Il recommence la rakʿa au début"], bonne: 1, explication: "« فَيَدِبُّ كَذَلِكَ لِيَرْفَعَ بِهِمْ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "350-351" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Qualification : « mandub », par rattachement au « نُدِبَ » du segment 01 ; ce segment n'a pas de terme propre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 350–351 (Shamela 21604, pages 349–350) ; témoins : al-Kharashī et al-ʿAdawī (91/404) ; al-Mawwāq (21611/638)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-14-01c",
+    kitab: "sal", bab: "01", fasl: "14", ordre: 1,
+    titre: "Se relever avec l'imam avant le remplaçant n'annule pas la prière",
+    titre_ar: "وَلَا تَبْطُلُ إنْ رَفَعُوا بِرَفْعِهِ قَبْلَهُ",
+    objectif: "Savoir ce que valent l'inclinaison et la prosternation des fidèles qui se sont relevés avec l'imam empêché.",
+    matn: "وَلَا تَبْطُلُ إنْ رَفَعُوا بِرَفْعِهِ قَبْلَهُ",
+    regle_pratique: "Si les fidèles se relèvent avec l'imam empêché avant que le remplaçant ne soit désigné ou ne se relève, leur prière n'est pas nulle ; mais ils doivent redescendre avec le remplaçant et se relever avec lui.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Al-Dardīr : s'ils ne reviennent pas, « لَمْ تَبْطُلْ إنْ أَخَذُوا فَرْضَهُمْ مَعَ الْأَوَّلِ قَبْلَ الْعُذْرِ » ; al-Dasūqī : sinon, nullité s'ils l'ont omis exprès, et la rakʿa seule est perdue s'ils l'ont omis pour une excuse."
+    },
+    explication: "Al-Dardīr : leur prière n'est pas nulle s'ils se sont relevés avec le premier imam « أَيْ قَبْلَ الِاسْتِخْلَافِ أَوْ الْمُسْتَخْلَفِ بِالْفَتْحِ ». Ensuite « لَا بُدَّ مِنْ الْعَوْدِ مَعَ الْخَلِيفَةِ », même s'ils avaient déjà accompli le minimum requis avec le premier. Le remplaçant, lui, doit refaire l'inclinaison : « وَأَمَّا الْخَلِيفَةُ فَلَا بُدَّ مِنْ رُكُوعِهِ بَعْدَ الِاسْتِخْلَافِ », car il prend la place de l'imam, dont l'inclinaison ne compte plus. Al-Dasūqī : il en va de même s'ils sont descendus avec lui, « وَكَذَا إنْ خَفَضُوا بِخَفْضِهِ قَبْلَهُ ».",
+    aqwal: [
+      { auteur: "Avis déduit par Ibn Bashīr (par al-Dasūqī, d'après Bn)", avis: "Nullité ; c'est l'avis opposé à celui de Khalīl, qui est « عَلَى الْأَصَحِّ », et il est « مُخَرَّجٌ لِابْنِ بَشِيرٍ عَلَى أَنَّ الْحَرَكَةَ لِلرُّكْنِ مَقْصُودَةٌ ».", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Dasūqī et al-Kharashī)", avis: "S'ils ne reviennent pas avec le remplaçant après avoir accompli le minimum requis avec le premier imam, leur prière n'est pas nulle.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par al-Lakhmī, cité par al-Dasūqī et al-Kharashī)", avis: "Dans ce même cas, nullité.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Ḥaqq (par al-Mawwāq)", avis: "« لَوْ رَفَعُوا بِرَفْعِهِ لَصَحَّتْ صَلَاتُهُمْ », comme celui qui se relève avant l'imam en suivant un suiveur qu'il prenait pour l'imam.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : pas de nullité « عَلَى الْأَصَحِّ » s'ils se sont relevés par ignorance ou par erreur, et retour avec le remplaçant (al-Dardīr, al-Dasūqī). S'ils savaient que l'imam était empêché et l'ont suivi exprès : al-Dasūqī corrige al-Dardīr et retient la nullité « بِلَا خِلَافٍ » ; aucune formule de muʿtamad dans le passage.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : s'ils n'avaient pas accompli le minimum requis avec le premier imam avant l'empêchement, « فَالْبُطْلَانُ قَوْلًا وَاحِدًا إنْ كَانَ تَرْكُهُمْ الْعَوْدَ عَمْدًا » ; pour une excuse, si le rattrapage n'est plus possible, « بَطَلَتْ تِلْكَ الرَّكْعَةُ ».",
+      "Al-Kharashī : le pronom de « بِرَفْعِهِ » renvoie à l'imam qui désigne ; celui de « قَبْلَهُ » peut renvoyer au remplacement ou au remplaçant."
+    ],
+    divergences: [
+      "Divergence — les fidèles qui savaient. Al-Dardīr : « وَظَاهِرُهُ وَلَوْ عَلِمُوا بِحَدَثِهِ » ; al-Kharashī de même, car ils l'ont su après qu'il a cessé d'être imam. Al-Dasūqī : « وَهُوَ غَيْرُ صَحِيحٍ بَلْ إذَا عَلِمُوا بِحَدَثِهِ وَرَفَعُوا مَعَهُ عَمْدًا بَطَلَتْ صَلَاتُهُمْ »."
+    ],
+    exemple: "L'imam, incliné, sent un vent lui échapper et se relève ; par réflexe, Karim se relève avec lui. Sa prière n'est pas nulle : quand le remplaçant désigné se relève de l'inclinaison, Karim redescend avec lui et se relève avec lui.",
+    erreurs_frequentes: [
+      "Croire que la prière est nulle parce qu'on s'est relevé avec l'imam empêché sans le savoir.",
+      "Ne pas redescendre avec le remplaçant.",
+      "Croire que le remplaçant peut compter l'inclinaison faite avec le premier imam."
+    ],
+    termes: [
+      { ar: "خَلِيفَة", translit: "khalîfa", def: "Ici, le fidèle qui remplace l'imam empêché et achève la prière à sa place (synonyme de moustakhlaf)." },
+      { ar: "مُسْتَخْلَف", translit: "moustakhlaf", def: "Celui que l'imam empêché désigne pour achever la prière à sa place." },
+      { ar: "رُكُوع", translit: "roukoûʿ", def: "Inclinaison du buste dans la prière." }
+    ],
+    quiz: [
+      { q: "Les fidèles se relèvent par erreur avec l'imam empêché. Leur prière est-elle nulle ?", choix: ["Oui", "Oui, s'ils sont plus de trois", "Seulement le vendredi", "Non"], bonne: 3, explication: "« وَلَا تَبْطُلُ إنْ رَفَعُوا بِرَفْعِهِ قَبْلَهُ »." },
+      { q: "Que doivent-ils faire ensuite ?", choix: ["Redescendre avec le remplaçant et se relever avec lui", "Rien", "Recommencer la prière", "Faire une prosternation d'oubli"], bonne: 0, explication: "« ثُمَّ لَا بُدَّ مِنْ الْعَوْدِ مَعَ الْخَلِيفَةِ »." },
+      { q: "Le remplaçant avait déjà fait l'inclinaison avec le premier imam. Doit-il la refaire ?", choix: ["Non", "Oui", "Seulement s'il était en retard", "Seulement dans les prières à voix haute"], bonne: 1, explication: "« وَأَمَّا الْخَلِيفَةُ فَلَا بُدَّ مِنْ رُكُوعِهِ بَعْدَ الِاسْتِخْلَافِ »." },
+      { q: "Mise en situation : Nadir sait que l'imam a perdu ses ablutions, et pourtant il se relève exprès avec lui. Selon al-Dasūqī ?", choix: ["Sa prière est valide", "Il fait une prosternation d'oubli", "Sa prière est nulle", "Il refait seulement cette rakʿa"], bonne: 2, explication: "« بَلْ إذَا عَلِمُوا بِحَدَثِهِ وَرَفَعُوا مَعَهُ عَمْدًا بَطَلَتْ صَلَاتُهُمْ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "351" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Qualification : « wajib » pour le retour avec le remplaçant, d'après « لَا بُدَّ » ; la validité elle-même n'a pas de terme de qualification.",
+      "Texte : al-Mawwāq lit « وَلَمْ تَبْطُلْ » (n° 1210).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 351 (Shamela 21604, page 350) ; témoins : al-Kharashī et al-ʿAdawī (91/404) ; al-Mawwāq (21611/638)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-14-01d",
+    kitab: "sal", bab: "01", fasl: "14", ordre: 1,
+    titre: "Les fidèles désignent un remplaçant si l'imam ne le fait pas, même s'il leur a fait signe d'attendre",
+    titre_ar: "وَلَهُمْ إنْ لَمْ يَسْتَخْلِفْ وَلَوْ أَشَارَ لَهُمْ بِالِانْتِظَارِ",
+    objectif: "Savoir ce que font les fidèles quand l'imam sort sans désigner personne.",
+    matn: "وَلَهُمْ إنْ لَمْ يَسْتَخْلِفْ وَلَوْ أَشَارَ لَهُمْ بِالِانْتِظَارِ",
+    regle_pratique: "Si l'imam sort sans désigner de remplaçant, il est recommandé aux fidèles d'en faire avancer un, même s'il leur a fait signe d'attendre son retour ; ils peuvent aussi achever chacun seul, mais ils ne l'attendent pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "S'ils l'attendent et qu'il revient achever la prière avec eux, leur prière est nulle (al-Dasūqī ; voir le segment 04b)."
+    },
+    explication: "Al-Dardīr : il est recommandé aux fidèles de désigner un remplaçant si l'imam ne l'a pas fait, « وَلَوْ أَشَارَ لَهُمْ بِالِانْتِظَارِ », « خِلَافًا لِقَوْلِ ابْنِ نَافِعٍ ». Al-Dasūqī : l'alternative n'est pas d'attendre l'imam, mais de prier seuls : « أَيْ وَلَهُمْ أَنْ يُصَلُّوا أَفْذَاذًا ». Il pose une condition : qu'ils n'aient rien fait seuls après l'empêchement de l'imam ; sinon, s'ils désignent ensuite un remplaçant, leur prière est nulle.",
+    aqwal: [
+      { auteur: "Mālik et ses compagnons (par Abū ʿUmar, cité par al-Mawwāq)", avis: "Ils font avancer quelqu'un qui achève avec eux ; « فَإِنْ أَتَمُّوا أَفْذَاذًا أَجْزَأَتْهُمْ صَلَاتُهُمْ فَإِنْ انْتَظَرُوهُ فَسَدَتْ » ; al-Dasūqī : c'est « الْقَوْلِ الْمَشْهُورِ الَّذِي مَشَى عَلَيْهِ الْمُصَنِّفُ ».", statut: "mashhur" },
+      { auteur: "Ibn Nāfiʿ (par al-Dardīr, al-Kharashī et al-Mawwāq)", avis: "Si l'imam leur fait signe d'attendre, « كَانَ حَقًّا عَلَيْهِمْ أَنْ لَا يَقُومُوا حَتَّى يَرْجِعَ فَيُتِمَّ بِهِمْ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : il est recommandé aux fidèles de désigner un remplaçant, même si l'imam leur a fait signe d'attendre ; ils peuvent aussi achever seuls ; l'attendre rend la prière nulle (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : « وَمَحَلُّ اسْتِخْلَافِهِمْ إنْ لَمْ يَفْعَلُوا لِأَنْفُسِهِمْ فِعْلًا بَعْدَ حُصُولِ مَانِعِ الْأَوَّلِ » ; sinon, nullité, et il renvoie sur ce point à al-Ḥaṭṭāb.",
+      "Al-Ḥaṭṭāb, sous « وَأَتَمُّوا وُحْدَانًا » (t. 2, p. 136–137), rapporte d'al-Rāʿī une question : chaque fidèle a prié seul une partie de la prière, puis ils ont désigné un remplaçant. Al-Rāʿī répond par une règle de grammaire : « هَذَا اتِّبَاعٌ بَعْدَ الْقَطْعِ، وَهُوَ مُمْتَنِعٌ عِنْدَ النَّحْوِيِّينَ », donc nullité ; il ajoute qu'ils n'en ont pas trouvé de texte : « فَلَمْ نُلْفِهِ ».",
+      "Al-Kharashī : il n'y a pas de contradiction avec la nullité en cas de retour de l'imam, car le texte dit seulement qu'il est recommandé aux fidèles de désigner quelqu'un, « فَلَا يَلْزَمُ مِنْهُ جَوَازُ الِانْتِظَارِ »."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī et al-Mawwāq rejettent l'avis d'Ibn Nāfiʿ ; al-Kharashī : « عَلَى ظَاهِرِ الْمَذْهَبِ »."
+    ],
+    exemple: "Au ʿaṣr, l'imam se souvient qu'il n'a pas fait ses ablutions ; il sort en faisant signe d'attendre. Les fidèles ne l'attendent pas : l'un d'eux, du premier rang, avance et achève la prière avec eux.",
+    erreurs_frequentes: [
+      "Attendre le retour de l'imam parce qu'il a fait signe d'attendre.",
+      "Commencer à prier seul, puis désigner un remplaçant.",
+      "Croire que la prière des fidèles est perdue quand l'imam sort sans désigner personne."
+    ],
+    termes: [
+      { ar: "اسْتِخْلَاف", translit: "istikhlâf", def: "Remplacement de l'imam empêché par un fidèle qui achève la prière à sa place." },
+      { ar: "إِشَارَة", translit: "ichâra", def: "Signe de la main ou de la tête, qui tient lieu de parole." },
+      { ar: "أَفْذَاذ", translit: "afdhâdh", def: "Ceux qui prient chacun seul, sans imam." }
+    ],
+    quiz: [
+      { q: "L'imam sort sans désigner de remplaçant. Que leur est-il recommandé ?", choix: ["L'attendre", "Recommencer la prière plus tard", "Quitter la prière", "Faire avancer l'un d'eux"], bonne: 3, explication: "Al-Kharashī : « وَنُدِبَ لَهُمْ أَيْضًا الِاسْتِخْلَافُ »." },
+      { q: "L'imam leur a fait signe d'attendre. Cela change-t-il la règle ?", choix: ["Oui, ils doivent l'attendre", "Oui, ils doivent sortir", "Non, ils désignent quand même un remplaçant", "Oui, ils prient chacun deux rakʿa"], bonne: 2, explication: "« وَلَوْ أَشَارَ لَهُمْ بِالِانْتِظَارِ »." },
+      { q: "Peuvent-ils aussi achever la prière chacun seul ?", choix: ["Non, jamais", "Seulement s'ils sont deux", "Seulement le vendredi", "Oui"], bonne: 3, explication: "« أَيْ وَلَهُمْ أَنْ يُصَلُّوا أَفْذَاذًا »." },
+      { q: "Mise en situation : après le départ de l'imam, chaque fidèle fait seul une partie de la rakʿa, puis ils font avancer un remplaçant. Selon al-Dasūqī ?", choix: ["Leur prière est valide", "Ils font une prosternation d'oubli", "Leur prière est nulle", "Seul le remplaçant doit recommencer"], bonne: 2, explication: "Condition : « إنْ لَمْ يَفْعَلُوا لِأَنْفُسِهِمْ فِعْلًا بَعْدَ حُصُولِ مَانِعِ الْأَوَّلِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "351" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas, mais en traite un cas sous le segment 02 (n° 1164).",
+      "Qualification : « mandub » d'après al-Dardīr et al-Kharashī (« وَنُدِبَ لَهُمْ أَيْضًا الِاسْتِخْلَافُ ») ; Khalīl rattache ce segment au « نُدِبَ » de 01.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 351 (Shamela 21604, page 350) ; Mawāhib, t. 2, p. 136–137 (Shamela 569/686–687) ; témoins : al-Kharashī et al-ʿAdawī (91/404–405) ; al-Mawwāq (21611/638)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-14-01e",
+    kitab: "sal", bab: "01", fasl: "14", ordre: 1,
+    titre: "Désigner le plus proche",
+    titre_ar: "وَاسْتِخْلَافُ الْأَقْرَبِ",
+    objectif: "Savoir quel fidèle l'imam empêché doit de préférence désigner.",
+    matn: "وَاسْتِخْلَافُ الْأَقْرَبِ",
+    regle_pratique: "Il est recommandé à l'imam empêché de désigner un fidèle du rang qui est juste derrière lui.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "S'il en désigne un autre, la prière reste valide ; al-Dasūqī : « خَالَفَ الْأَوْلَى »."
+    },
+    explication: "Al-Dardīr : il est recommandé de désigner le plus proche « مِنْ الصَّفِّ الَّذِي يَلِيهِ », pour deux raisons : « لِيَتَأَتَّى لَهُمْ اقْتِدَاءٌ بِهِ وَلِأَنَّهُ أَدْرَى بِأَفْعَالِهِ ». Al-Dasūqī précise la première : il s'agit de les suivre plus facilement, « أَيْ بِسُهُولَةٍ », car on peut aussi suivre un remplaçant plus éloigné. Al-Kharashī : « لِأَنَّهُ أَدْرَى بِأَحْوَالِ الْإِمَامِ وَلِيَسْهُلَ لَهُمْ الِاقْتِدَاءُ بِهِ ».",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "« الرِّوَايَةُ يَسْتَخْلِفُ مِنْ الصَّفِّ الْمُوَالِيهِ ».", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Cela est « اسْتِحْبَابًا ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : désigner un fidèle du rang qui suit l'imam est recommandé ; en désigner un autre est contraire au mieux, « خَالَفَ الْأَوْلَى » (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : al-Dardīr aurait été plus clair en écrivant « لِيَسْهُلَ لَهُمْ الِاقْتِدَاءُ بِهِ »."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī et al-Mawwāq (al-Lakhmī) s'accordent sur la recommandation."
+    ],
+    exemple: "L'imam saigne du nez pendant le maghrib. Plutôt que de faire signe à un homme du troisième rang, il fait signe à celui qui est juste derrière lui, au premier rang.",
+    erreurs_frequentes: [
+      "Croire que la prière est nulle si l'imam désigne un fidèle d'un rang éloigné.",
+      "Désigner un fidèle éloigné alors qu'un fidèle du premier rang peut le remplacer."
+    ],
+    termes: [
+      { ar: "اسْتِخْلَاف", translit: "istikhlâf", def: "Remplacement de l'imam empêché par un fidèle qui achève la prière à sa place." },
+      { ar: "خِلَافُ الْأَوْلَى", translit: "khilâfou l-awlâ", def: "« Contraire au mieux » : acte permis, qu'il vaut mieux éviter." }
+    ],
+    quiz: [
+      { q: "Qui l'imam empêché désigne-t-il de préférence ?", choix: ["Un fidèle du rang qui est juste derrière lui", "Le plus âgé des fidèles", "Le dernier arrivé", "N'importe qui, sans préférence"], bonne: 0, explication: "« مِنْ الصَّفِّ الَّذِي يَلِيهِ »." },
+      { q: "Pour quelle raison, entre autres ?", choix: ["Il récite mieux", "Il connaît mieux les gestes de l'imam", "Il est plus âgé", "Il est arrivé le premier"], bonne: 1, explication: "« وَلِأَنَّهُ أَدْرَى بِأَفْعَالِهِ »." },
+      { q: "L'imam désigne un fidèle du troisième rang. La prière est-elle valide ?", choix: ["Non", "Seulement s'il recommence la rakʿa", "Seulement si les fidèles l'acceptent", "Oui, mais c'est contraire au mieux"], bonne: 3, explication: "Al-Dasūqī : « فَإِنْ اسْتَخْلَفَ غَيْرَهُ خَالَفَ الْأَوْلَى »." },
+      { q: "Mise en situation : l'imam doit sortir ; derrière lui se trouvent Sofiane, au premier rang, et Malik, au dernier rang. Lequel est-il recommandé de désigner ?", choix: ["Sofiane", "Malik", "Celui qui récite le mieux, où qu'il soit", "Aucun des deux : ils prient seuls"], bonne: 0, explication: "« وَاسْتِخْلَافُ الْأَقْرَبِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "351" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Qualification : « mandub » d'après al-Dardīr et al-Kharashī (« وَنُدِبَ اسْتِخْلَافُ الْأَقْرَبِ ») ; nature « adab » : le choix touche la manière de faire, non la validité.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 351 (Shamela 21604, page 350) ; témoins : al-Kharashī et al-ʿAdawī (91/405) ; al-Mawwāq (21611/638)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-14-01f",
+    kitab: "sal", bab: "01", fasl: "14", ordre: 1,
+    titre: "Ne pas parler en cas de ḥadath ou de cas semblable",
+    titre_ar: "وَتَرْكُ كَلَامٍ فِي كَحَدَثٍ",
+    objectif: "Savoir si l'imam empêché désigne son remplaçant par la parole ou par un signe.",
+    matn: "وَتَرْكُ كَلَامٍ فِي كَحَدَثٍ",
+    regle_pratique: "L'imam qui doit sortir parce que sa prière est annulée (ḥadath, saignement de nez qui oblige à interrompre) désigne son remplaçant d'un signe, sans parler ; si sa prière n'est pas annulée (saignement qui permet de reprendre, incapacité), il est obligé de ne pas parler.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Ibn al-Qāsim (par al-Mawwāq) : s'il parle pour désigner quelqu'un, la prière des fidèles n'en souffre pas, mais lui ne peut pas reprendre la sienne s'il saignait du nez."
+    },
+    explication: "Al-Dardīr : il est recommandé de ne pas parler en cas de ḥadath « سَبَقَهُ أَوْ ذَكَرَهُ ». Al-Dasūqī explique : il s'agit du remplacement pour une cause qui annule la prière de l'imam, « كَحَدَثٍ سَبَقَهُ أَوْ ذَكَرَهُ أَوْ رُعَافٍ قَطَعَ », « فَيُشِيرُ لِمَنْ يُقَدِّمُهُ وَلَا يَتَكَلَّمُ لِأَجْلِ أَنْ يَسْتَتِرَ فِي خُرُوجِهِ ». Si la cause n'annule pas sa prière, « كَرُعَافٍ بِنَاءً أَوْ عَجْزٍ فَتَرْكُ الْكَلَامِ فِي هَذِهِ الْحَالَةِ وَاجِبٌ », car il est encore en prière.",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "« مِنْ سُنَّةِ الصَّلَاةِ أَنْ لَا يَتَكَلَّمَ الْإِمَامُ » quand survient ce qui l'empêche de continuer, et il désigne par un signe, « إلَّا أَنْ يَخَافَ أَنْ لَا يَفْقَهُوا فَلْيَتَكَلَّمْ ».", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "« وَيَصِحُّ الِاسْتِخْلَافُ؛ لِأَنَّهُ بِالطَّارِئِ خَرَجَ عَنْ أَنْ يَكُونَ إمَامًا ».", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "S'il dit « Untel, avance », « لَمْ يَضُرَّهُمْ ذَلِكَ وَلَكِنَّهُ لَا يَبْنِي إنْ كَانَ رَاعِفًا » ; Ibn Rushd : « قَوْلُ ابْنِ الْقَاسِمِ هُوَ الصَّوَابُ ».", statut: "rajih" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq, d'après Ibn Rushd)", avis: "Avis opposé : la prière des fidèles est nulle quand l'imam qui saigne du nez parle ; Ibn Rushd l'écarte : « فَلَا تَبْطُلُ صَلَاةُ الْقَوْمِ بِفِعْلِهِ مَا يَجُوزُ لَهُ » … « خِلَافًا لِابْنِ حَبِيبٍ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : ne pas parler est recommandé quand la cause annule la prière de l'imam, et obligatoire quand elle ne l'annule pas (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : la particule « كَ » fait entrer le saignement de nez qui ne permet pas de reprendre ; pour celui qui le permet, « فَتَرْكُ الْكَلَامِ وَاجِبٌ ».",
+      "Al-Dasūqī : la raison est que l'imam puisse sortir discrètement, « لِأَجْلِ أَنْ يَسْتَتِرَ فِي خُرُوجِهِ »."
+    ],
+    divergences: [
+      "Point à comparer — le cas de l'incapacité. Al-Dasūqī y range l'obligation de se taire (« أَوْ عَجْزٍ ») ; al-Kharashī ne cite que le saignement de nez qui permet de reprendre.",
+      "Point à comparer — le terme. Al-Bājī (par al-Mawwāq) : « مِنْ سُنَّةِ الصَّلَاةِ » ; al-Dardīr : « نُدِبَ »."
+    ],
+    exemple: "Pendant l'ʿishāʾ, l'imam se souvient qu'il est en état de ḥadath. Sans un mot, il touche l'épaule du fidèle derrière lui et lui fait signe d'avancer, puis il sort.",
+    erreurs_frequentes: [
+      "Désigner le remplaçant à voix haute alors qu'un signe suffit.",
+      "Parler quand on saigne du nez et qu'on compte reprendre sa prière : la reprise n'est plus possible.",
+      "Croire que la prière des fidèles est nulle parce que l'imam a parlé pour désigner quelqu'un."
+    ],
+    termes: [
+      { ar: "إِشَارَة", translit: "ichâra", def: "Signe de la main ou de la tête, qui tient lieu de parole." },
+      { ar: "حَدَث", translit: "hadath", def: "Ce qui annule les ablutions (vent, urine…) ; ici, tout annulatif des ablutions." },
+      { ar: "رُعَاف", translit: "ruʿâf", def: "Saignement de nez ; chapitre où sont réglés les cas de sang qui coule pendant la prière." },
+      { ar: "بِنَاء", translit: "binâ'", def: "Fait de reprendre la prière là où on l'a laissée, sans la recommencer." }
+    ],
+    quiz: [
+      { q: "Comment l'imam qui a perdu ses ablutions désigne-t-il son remplaçant, de préférence ?", choix: ["À voix haute", "Par un signe, sans parler", "En récitant un verset", "Il ne désigne personne"], bonne: 1, explication: "Al-Dasūqī : « فَيُشِيرُ لِمَنْ يُقَدِّمُهُ وَلَا يَتَكَلَّمُ »." },
+      { q: "Pourquoi ne parle-t-il pas ?", choix: ["Parce que sa prière est encore valide", "Parce que la parole annule celle des fidèles", "Pour sortir discrètement", "Pour ne pas réveiller les dormeurs"], bonne: 2, explication: "« لِأَجْلِ أَنْ يَسْتَتِرَ فِي خُرُوجِهِ »." },
+      { q: "Et s'il saigne du nez d'une façon qui lui permet de reprendre sa prière ?", choix: ["Il peut parler librement", "Il doit parler", "Il recommence sa prière", "Ne pas parler devient obligatoire"], bonne: 3, explication: "« فَتَرْكُ الْكَلَامِ فِي هَذِهِ الْحَالَةِ وَاجِبٌ »." },
+      { q: "Mise en situation : l'imam, qui saigne du nez, dit « Ahmed, avance ! ». Selon Ibn al-Qāsim ?", choix: ["Tout le monde recommence", "Rien ne change pour personne", "La prière des fidèles est valide, mais lui ne peut plus reprendre la sienne", "Seul Ahmed doit recommencer"], bonne: 2, explication: "« لَمْ يَضُرَّهُمْ ذَلِكَ وَلَكِنَّهُ لَا يَبْنِي إنْ كَانَ رَاعِفًا »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "351" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Qualification : « mandub » d'après al-Dardīr et al-Kharashī (« وَنُدِبَ لَهُ أَنْ لَا يَتَكَلَّمَ ») ; « wajib » dans le cas précisé par al-Dasūqī.",
+      "Statut : « rajih » pour l'avis d'Ibn al-Qāsim, d'après Ibn Rushd (« هُوَ الصَّوَابُ ») ; ce n'est pas un tashhīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 351 (Shamela 21604, page 350) ; témoins : al-Kharashī et al-ʿAdawī (91/405) ; al-Mawwāq (21611/638)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-179 */
+  /* FIN-UNITE-180 */
 ]);
