@@ -72,7 +72,7 @@ Total : 1 208 ; prochain n° = 1209. Non résolus : 49, dont 7 alertes en attent
 
 ## Suite
 - Le squelette s'arrête à la fin du faṣl sal-01-13. Prochaine étape : `SQUELETTE` du faṣl suivant du Kitāb al-Ṣalāt, qui commence dans Mawāhib au t. 2, p. 135 (Shamela 569/685) : « فَصْلٌ نُدِبَ لِإِمَامٍ خَشِيَ تَلَفَ مَالٍ أَوْ نَفْسٍ … اسْتِخْلَافٌ » (la désignation d'un remplaçant par l'imam).
-- Le squelette ira dans `plan-p2.js` (≈ taille à vérifier avant ; découpage en `plan-p3.js` si nécessaire, avec accord pour toucher au socle si besoin).
+- Le squelette ira dans `plan-p2.js` (≈ 121 Ko aujourd'hui, sous la limite de 200 Ko).
 - Le jalon de la fin du Kitāb al-Ṣalāt (rappel de l'étape 2, chargement par kitāb) n'est pas encore atteint.
 
 ## ÉTAT DU PROJET — 2026-12-18 (fin de l'unité 179)
