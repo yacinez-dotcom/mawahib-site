@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.91
+/* Données — Glossaire, partie 3 — v1.92
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -155,7 +155,8 @@
    v1.88 : 4 termes de l’unité 174 (sal-01-13-26d à -32b) ; « شِبْر », « ذِرَاع », « تَرَدُّد », « مُسَمِّع », déjà définis, restent dans les fiches seulement.
    v1.89 : 3 termes de l’unité 175 (sal-01-13-33 à -40) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v1.90 : 5 termes de l’unité 176 (sal-01-13-41 à -45) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
-   v1.91 : 14 termes de l’unité 177 (sal-01-13-46 à -48b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
+   v1.91 : 14 termes de l’unité 177 (sal-01-13-46 à -48b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
+   v1.92 : 7 termes de l’unité 178 (sal-01-13-49 à -54) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -752,6 +753,13 @@ App.data.ajouterTermes([
   { ar: "نَقْصُ كُرْهٍ", translit: "naqṣou kourh", def: "Défaut qui rend réprouvée la direction de la prière, comme l'amputation ou la paralysie d'un membre." },
   { ar: "اسْتِنَابَةُ النَّاقِصِ", translit: "istinâbatou n-nâqiṣ", def: "Désignation d'un remplaçant, pour diriger la prière, par le titulaire du droit qui a un défaut (le sulṭān ou le maître de maison)." },
   { ar: "مُحَاذَاة", translit: "mouḥâdhâ", def: "Ici, se tenir exactement à la hauteur de l'imam, au lieu d'être un peu en retrait ; réprouvé (al-ʿAdawī)." },
-  { ar: "عَقَلَ الْقُرْبَةَ", translit: "ʿaqala l-qourba", def: "Comprendre la valeur de l'acte pieux : savoir que l'obéissance est récompensée et la désobéissance punie." }
+  { ar: "عَقَلَ الْقُرْبَةَ", translit: "ʿaqala l-qourba", def: "Comprendre la valeur de l'acte pieux : savoir que l'obéissance est récompensée et la désobéissance punie." },
+  { ar: "أَوْرَع", translit: "awraʿ", def: "Le plus scrupuleux : celui qui laisse certaines choses permises par crainte de tomber dans le douteux (al-Dardīr)." },
+  { ar: "وَرِع", translit: "wariʿ", def: "Scrupuleux : celui qui laisse le douteux par crainte de tomber dans l'interdit (al-Dardīr)." },
+  { ar: "تَشَاحّ", translit: "tachâḥḥ", def: "Dispute : se disputer le droit de passer en premier." },
+  { ar: "اقْتِرَاع", translit: "iqtirâʿ", def: "Tirage au sort entre ayants droit égaux." },
+  { ar: "بَانٍ", translit: "bânin", def: "Celui qui complète sa prière à la suite de ce qu'il a fait : ce qu'il a rattrapé avec l'imam compte comme le début de sa prière (al-Dardīr)." },
+  { ar: "تَحْمِيد", translit: "taḥmîd", def: "Dire « rabbanâ wa laka l-ḥamd » (Notre Seigneur, à Toi la louange) en se relevant de l'inclinaison." },
+  { ar: "دَبّ", translit: "dabb", def: "Ici, avancer en marchant pendant la prière pour rejoindre le rang (al-Dasūqī : marcher vite, sans trotter)." }
 /* FIN-GLOSSAIRE */
 ]);
