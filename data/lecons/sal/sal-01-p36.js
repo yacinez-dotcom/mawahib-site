@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 36 — v36.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 36 — v36.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : fin du faṣl sal-01-13 (le retardataire et le takbīr d'entrée) et synthèse du faṣl ; début du faṣl sal-01-14
@@ -10,6 +10,9 @@
            (2026-12-18) ; n° 1209 et 1210 ; témoins : al-Kharashī et al-ʿAdawī (91/403–405), al-Mawwāq (21611/637–638).
    v36.2 : unité 181 — sal-01-14-01g à -01k, -02 et -02b (Mawāhib, t. 2, p. 135–136 ; al-Dardīr / al-Dasūqī, t. 1, p. 351–353)
            (2026-12-18) ; n° 1211 ; témoins : al-Kharashī et al-ʿAdawī (91/405–406), al-Mawwāq (21611/638–639).
+   v36.3 : unité 182 — sal-01-14-02c, -02d, -03, -04, -04b, -04c (Mawāhib, t. 2, p. 137–138 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 353–355) (2026-12-18) ; n° 1212 et 1213 ; témoins : al-Kharashī et al-ʿAdawī (91/406–408),
+           al-Mawwāq (21611/639–641) ; partie figée à ≈ 183 Ko : la suite ira dans sal-01-p37.js.
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 179 */
@@ -1036,6 +1039,325 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 352 (Shamela 21604, page 351) ; témoins : al-Kharashī et al-ʿAdawī (91/406) ; al-Mawwāq (21611/639)."
     ],
     verification: "verifie"
+  },
+  /* Unité 182 */
+  {
+    id: "sal-01-14-02c",
+    kitab: "sal", bab: "01", fasl: "14", ordre: 2,
+    titre: "Le remplaçant reprend la lecture là où l'imam s'est arrêté",
+    titre_ar: "وَقَرَأَ مِنْ انْتِهَاءِ الْأَوَّلِ",
+    objectif: "Savoir d'où le remplaçant reprend la récitation quand il sait où l'imam s'est arrêté.",
+    matn: "وَقَرَأَ مِنْ انْتِهَاءِ الْأَوَّلِ",
+    regle_pratique: "Le remplaçant qui sait où l'imam s'est arrêté dans la récitation (parce que la prière est à voix haute, que l'imam le lui a dit, ou qu'il l'entendait) reprend la lecture à cet endroit ; il ne relit pas la Fātiḥa si l'imam l'avait terminée.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas l'effet d'une omission."
+    },
+    explication: "Al-Dardīr : le remplaçant lit à partir de l'endroit où l'imam a arrêté sa lecture, « نَدْبًا فِيمَا يَظْهَرُ ». Al-Dasūqī : cela suppose qu'il le sache, « كَمَا إذَا كَانَتْ جَهْرِيَّةً أَوْ أَخْبَرَهُ الْإِمَامُ بِأَنَّهُ قَدْ انْتَهَى فِي قِرَاءَتِهِ إلَى كَذَا أَوْ كَانَ قَرِيبًا مِنْهُ فَسَمِعَ قِرَاءَتَهُ ». Al-Kharashī : il complète la prière du premier, « فَيَقْرَأُ مِنْ حَيْثُ انْتَهَى الْأَوَّلُ فِي الْجَهْرِ ». Al-Dardīr ajoute que Khalīl aurait été plus clair en écrivant : il lit à partir de l'arrêt du premier « إنْ عَلِمَ وَإِلَّا ابْتَدَأَ كَانَ أَخْصَرَ وَأَوْضَحَ وَأَشْمَلَ ».",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "« يُتِمُّ الْمُسْتَخْلَفُ قِرَاءَةَ الْأَوَّلِ إنْ سَمِعَهُ عِنْدَ الْجُمْهُورِ ».", statut: "non_precise" },
+      { auteur: "Un commentateur (par al-Kharashī)", avis: "La recommandation : « أَيْ: نَدْبًا قَالَهُ بَعْضُهُمْ عَلَى سَبِيلِ الْبَحْثِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé avec réserve : al-Dardīr qualifie la reprise de recommandée « فِيمَا يَظْهَرُ », c'est-à-dire à titre de déduction ; al-Kharashī rapporte la même qualification comme une proposition d'un commentateur.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : il ne faut pas comprendre qu'il pourrait relire la Fātiḥa déjà récitée par l'imam ; « وَهُوَ مَمْنُوعٌ؛ لِأَنَّ تَكْرِيرَ الرُّكْنِ الْقَوْلِيِّ لَا يَجُوزُ », même si la prière n'en est pas annulée."
+    ],
+    divergences: [
+      "Point à comparer — le statut. Al-Dardīr : « نَدْبًا فِيمَا يَظْهَرُ » ; al-Kharashī : le « نَدْبًا » vient d'un commentateur, « عَلَى سَبِيلِ الْبَحْثِ »."
+    ],
+    exemple: "Au maghrib, l'imam s'arrête au milieu de la sourate après la Fātiḥa et désigne Anas. Anas, qui l'entendait, reprend la sourate là où l'imam s'est arrêté, sans relire la Fātiḥa.",
+    erreurs_frequentes: [
+      "Relire la Fātiḥa que l'imam avait déjà terminée.",
+      "Recommencer toute la récitation alors qu'on sait où l'imam en était."
+    ],
+    termes: [
+      { ar: "مُسْتَخْلَف", translit: "moustakhlaf", def: "Celui que l'imam empêché désigne pour achever la prière à sa place." },
+      { ar: "صَلَاةٌ جَهْرِيَّةٌ", translit: "ṣalâtoun jahriyya", def: "Prière où l'imam récite à voix haute." },
+      { ar: "الْفَاتِحَة", translit: "al-fâtiḥa", def: "La sourate d'ouverture du Coran, récitée à chaque prière." }
+    ],
+    quiz: [
+      { q: "Le remplaçant sait où l'imam s'est arrêté dans sa récitation. D'où reprend-il ?", choix: ["Au début de la Fātiḥa", "À l'endroit où l'imam s'est arrêté", "Au début de la sourate", "Il ne récite plus rien"], bonne: 1, explication: "« وَقَرَأَ مِنْ انْتِهَاءِ الْأَوَّلِ »." },
+      { q: "Comment peut-il le savoir ?", choix: ["La prière est à voix haute, l'imam le lui a dit, ou il l'entendait", "Il le devine", "Il demande aux fidèles à voix haute", "Il compte les versets à l'avance"], bonne: 0, explication: "« كَمَا إذَا كَانَتْ جَهْرِيَّةً أَوْ أَخْبَرَهُ الْإِمَامُ »." },
+      { q: "L'imam avait terminé la Fātiḥa. Le remplaçant la relit-il ?", choix: ["Oui, c'est recommandé", "Oui, c'est obligatoire", "Oui, mais à voix basse", "Non, répéter un pilier dit n'est pas permis"], bonne: 3, explication: "« لِأَنَّ تَكْرِيرَ الرُّكْنِ الْقَوْلِيِّ لَا يَجُوزُ »." },
+      { q: "Mise en situation : au ʿishāʾ, Yahya, désigné, a entendu l'imam s'arrêter au verset 5 de la sourate. Que fait-il ?", choix: ["Il recommence la Fātiḥa", "Il reprend la sourate au verset 6", "Il passe directement à l'inclinaison sans rien lire", "Il lit une autre sourate depuis le début"], bonne: 1, explication: "« فَيَقْرَأُ مِنْ حَيْثُ انْتَهَى الْأَوَّلُ فِي الْجَهْرِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "353" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Qualification : « mandub », d'après « نَدْبًا فِيمَا يَظْهَرُ » (al-Dardīr) : qualification déduite, non tranchée.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 353 (Shamela 21604, page 352) ; témoins : al-Kharashī et al-ʿAdawī (91/406–407) ; al-Mawwāq (21611/639)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-14-02d",
+    kitab: "sal", bab: "01", fasl: "14", ordre: 2,
+    titre: "Prière à voix basse : il reprend la lecture au début s'il ignore où l'imam en était",
+    titre_ar: "وَابْتَدَأَ بِسِرِّيَّةٍ إنْ لَمْ يَعْلَمْ",
+    objectif: "Savoir ce que fait le remplaçant qui ignore où l'imam en était dans sa récitation.",
+    matn: "وَابْتَدَأَ بِسِرِّيَّةٍ إنْ لَمْ يَعْلَمْ",
+    regle_pratique: "Si le remplaçant ignore où l'imam en était dans sa récitation — ce qui arrive surtout dans une prière à voix basse — il doit reprendre la lecture au début de la Fātiḥa.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas l'effet d'une omission."
+    },
+    explication: "Al-Dardīr : il recommence la lecture « وُجُوبًا », dans une prière à voix basse « أَوْ جَهْرِيَّةٍ », s'il ne sait pas où l'imam s'est arrêté. Al-Dasūqī explique pourquoi Khalīl ne nomme que la prière à voix basse : « لِأَنَّ الْجَهْرِيَّةَ شَأْنُهَا الْعِلْمُ بِحَقِيقَةِ الْحَالِ فِيهَا ». Al-Kharashī : il recommence même si l'imam est resté debout le temps de lire la Fātiḥa, « لِإِمْكَانِ أَنْ يَكُونَ قَدْ نَسِيَهَا أَوْ أَبْطَأَ فِي قِرَاءَتِهَا وَلَمْ يُتِمَّهَا ».",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Dans une prière à voix basse, « بَدَأَ الْمُسْتَخْلَفُ بِأُمِّ الْقُرْآنِ », de peur que le premier l'ait oubliée ou ne l'ait pas achevée, « إلَّا أَنْ يَكُونَ سَمِعَهُ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : s'il ne sait pas où l'imam en était, il recommence obligatoirement la lecture (al-Dardīr, « وُجُوبًا » ; al-Kharashī, « أَيْ: وُجُوبًا »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : même dans une prière à voix basse, s'il sait où l'imam s'est arrêté (l'imam le lui a dit, ou il l'entendait), il reprend à cet endroit, « كَمَا يُفْعَلُ فِي الصَّلَاةِ الْجَهْرِيَّةِ »."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī et al-Mawwāq (Ibn Yūnus) s'accordent ; al-Dardīr étend la règle à la prière à voix haute si le remplaçant ignore où l'imam en était."
+    ],
+    exemple: "Au ẓuhr, l'imam perd ses ablutions alors qu'il est debout depuis un moment dans la première rakʿa. Khalid, désigné, ne sait pas où il en était : il commence la Fātiḥa depuis son début.",
+    erreurs_frequentes: [
+      "Supposer que l'imam a fini la Fātiḥa parce qu'il est resté debout assez longtemps.",
+      "Passer à la sourate ou à l'inclinaison sans avoir récité la Fātiḥa."
+    ],
+    termes: [
+      { ar: "صَلَاةٌ سِرِّيَّةٌ", translit: "ṣalâtoun sirriyya", def: "Prière où la récitation se fait à voix basse." },
+      { ar: "الْفَاتِحَة", translit: "al-fâtiḥa", def: "La sourate d'ouverture du Coran, récitée à chaque prière." },
+      { ar: "مُسْتَخْلَف", translit: "moustakhlaf", def: "Celui que l'imam empêché désigne pour achever la prière à sa place." }
+    ],
+    quiz: [
+      { q: "Au ẓuhr, le remplaçant ignore où l'imam en était. Que fait-il ?", choix: ["Il recommence la lecture au début de la Fātiḥa", "Il passe à l'inclinaison", "Il lit seulement une sourate", "Il demande aux fidèles"], bonne: 0, explication: "« وَابْتَدَأَ بِسِرِّيَّةٍ إنْ لَمْ يَعْلَمْ »." },
+      { q: "Ce recommencement est-il facultatif ?", choix: ["Oui, simplement recommandé", "Oui, permis", "Il est réprouvé", "Non, il est obligatoire"], bonne: 3, explication: "Al-Dardīr : « وُجُوبًا »." },
+      { q: "L'imam est resté debout le temps de lire la Fātiḥa. Le remplaçant peut-il la considérer comme lue ?", choix: ["Oui", "Non, l'imam a pu l'oublier ou ne pas la finir", "Oui, s'il est un savant", "Oui, dans la dernière rakʿa"], bonne: 1, explication: "« لِإِمْكَانِ أَنْ يَكُونَ قَدْ نَسِيَهَا أَوْ أَبْطَأَ فِي قِرَاءَتِهَا »." },
+      { q: "Mise en situation : au fajr (prière à voix haute), Ismaël, désigné, était trop loin pour entendre où l'imam en était. Que fait-il, selon al-Dardīr ?", choix: ["Il reprend au hasard", "Il passe directement à l'inclinaison", "Il recommence la lecture au début", "Il récite seulement la fin de la sourate"], bonne: 2, explication: "Al-Dardīr : à voix basse « أَوْ جَهْرِيَّةٍ » (ou à voix haute), s'il ne sait pas." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "353" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 353 (Shamela 21604, page 352) ; témoins : al-Kharashī et al-ʿAdawī (91/406–407) ; al-Mawwāq (21611/639–640)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-14-03",
+    kitab: "sal", bab: "01", fasl: "14", ordre: 3,
+    titre: "Condition : que le remplaçant ait rejoint la rakʿa avant l'inclinaison",
+    titre_ar: "وَصِحَّتُهُ بِإِدْرَاكِ مَا قَبْلَ الرُّكُوعِ",
+    objectif: "Savoir quel fidèle peut valablement remplacer l'imam dans une rakʿa donnée.",
+    matn: "وَصِحَّتُهُ بِإِدْرَاكِ مَا قَبْلَ الرُّكُوعِ",
+    regle_pratique: "Seul peut remplacer l'imam un fidèle qui était avec lui, dans la rakʿa en cours, avant qu'il ne se redresse de l'inclinaison ; celui qui l'a rejoint après (en prosternation, par exemple) ne peut pas le remplacer dans cette rakʿa, et ceux qui le suivraient auraient une prière nulle.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Al-Ḥaṭṭāb : s'il remplace quand même et qu'on le suit, « فَإِنْ اقْتَدَوْا بِهِ بَطَلَتْ صَلَاتُهُمْ عَلَى الْأَصَحِّ الَّذِي مَشَى عَلَيْهِ الْمُصَنِّفُ »."
+    },
+    explication: "Al-Ḥaṭṭāb : « أَيْ شَرْطُ صِحَّةِ الِاسْتِخْلَافِ إدْرَاكُ الْمُسْتَخْلَفِ مَا قَبْلَ الرُّكُوعِ أَيْ مَا قَبْلَ تَمَامِ الرُّكُوعِ », dans la rakʿa où il est désigné. Ainsi, celui qui a manqué l'inclinaison de la première rakʿa mais rejoint sa prosternation, puis s'est levé avec l'imam pour la deuxième, peut le remplacer dans la deuxième. Mais si l'imam perd ses ablutions après l'inclinaison et avant la prosternation, et désigne quelqu'un qui n'a pas eu cette inclinaison, « لَمْ يَصِحَّ اسْتِخْلَافُهُ » ; il doit alors faire avancer un autre. Al-Dardīr : il suffit d'avoir eu une partie de la rakʿa avant l'achèvement de l'inclinaison, « وَلَوْ الْإِحْرَامِ ». La raison : celui qui arrive après l'inclinaison fait la prosternation par simple accord avec l'imam, sans qu'elle compte pour lui ; s'il dirigeait, « لَزِمَ ائْتِمَامُ الْمُفْتَرِضِ بِشِبْهِ الْمُتَنَفِّلِ ».",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "La nullité de la prière de ceux qui le suivent : « وَصَرَّحَ ابْنُ بَشِيرٍ بِأَنَّ الْمَشْهُورَ الْبُطْلَانُ ».", statut: "mashhur" },
+      { auteur: "L'auteur d'al-Lubāb (par al-Ḥaṭṭāb)", avis: "« بِأَنَّ الْأَصَحَّ الْبُطْلَانُ ».", statut: "non_precise" },
+      { auteur: "Ibn Shās et d'autres (par al-Dasūqī)", avis: "Leur prière n'est pas nulle, car suivre l'imam dans cette prosternation était obligatoire pour le remplaçant : « وَقِيلَ لَا تَبْطُلُ صَلَاتُهُمْ ».", statut: "qawl" },
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "S'il est désigné « عَلَى السُّجُودِ وَقَدْ فَاتَهُ الرُّكُوعُ فَلْيَمْتَنِعْ وَلْيُقَدِّمْ غَيْرَهُ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : condition d'avoir rejoint la rakʿa avant l'achèvement de l'inclinaison ; sinon, nullité pour ceux qui le suivent (al-Dasūqī : « وَهُوَ الْمَشْهُورُ ») ; sa propre prière est valide s'il fait ce qu'aurait fait l'imam (al-Dardīr).",
+    tarjih_hattab: "La prière du remplaçant lui-même : « وَالظَّاهِرُ أَنَّهَا صَحِيحَةٌ، وَلَمْ أَقِفْ عَلَيْهَا مَنْصُوصَةً », s'il poursuit sur la prière de l'imam ; s'il omet la prosternation, elle ne lui suffit pas.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb (d'après al-Nawādir, Ibn al-Mawwāz) : au vendredi, celui qui entre pendant l'inclinaison de la deuxième rakʿa et est désigné avant de s'incliner « فَلْيَرْكَعْ الدَّاخِلُ وَالْقَوْمُ رُكُوعٌ، ثُمَّ يَرْفَعُ بِهِمْ », et la jumuʿa est valide pour tous.",
+      "Al-Ḥaṭṭāb (d'après al-Nawādir) : si l'imam, relevé de la deuxième rakʿa, désigne celui qui vient d'entrer, celui-ci doit faire avancer un fidèle qui a eu la rakʿa ; « فَإِنْ لَمْ يَفْعَلْ وَأَتَمَّهَا بِهِمْ فَسَدَتْ عَلَيْهِ وَعَلَيْهِمْ ».",
+      "Al-Dardīr et al-Dasūqī : il en va de même de celui qui était là avant l'inclinaison mais, distrait ou assoupi, ne s'est pas incliné avant que l'imam se redresse."
+    ],
+    divergences: [
+      "Concordance — sa propre prière. Al-Ḥaṭṭāb : valide « وَالظَّاهِرُ », sans texte trouvé ; al-Dardīr : « وَأَمَّا صَلَاتُهُ هُوَ فَصَحِيحَةٌ إنْ بَنَى عَلَى فِعْلِ الْأَصْلِ » ; al-Kharashī : « فَتَبْطُلُ عَلَيْهِمْ دُونَهُ ».",
+      "Point à comparer — al-Nawādir (cas du vendredi, cité par al-Ḥaṭṭāb) dit la prière gâtée « عَلَيْهِ وَعَلَيْهِمْ »."
+    ],
+    exemple: "L'imam perd ses ablutions entre l'inclinaison et la prosternation de la deuxième rakʿa et fait signe à Malik, arrivé juste après que l'imam s'est redressé. Malik ne peut pas le remplacer : il fait avancer Samir, qui était là depuis le début de la rakʿa.",
+    erreurs_frequentes: [
+      "Accepter de remplacer l'imam alors qu'on a manqué l'inclinaison de la rakʿa en cours.",
+      "Croire qu'il faut avoir assisté à toute la prière depuis le début pour remplacer l'imam.",
+      "Suivre un remplaçant qu'on sait arrivé après l'inclinaison."
+    ],
+    termes: [
+      { ar: "اسْتِخْلَاف", translit: "istikhlâf", def: "Remplacement de l'imam empêché par un fidèle qui achève la prière à sa place." },
+      { ar: "عَقْدُ الرُّكُوعِ", translit: "ʿaqdou r-roukoûʿ", def: "L'achèvement de l'inclinaison, c'est-à-dire le moment où l'on s'en redresse complètement (al-Dasūqī)." },
+      { ar: "مُتَنَفِّل", translit: "moutanaffil", def: "Celui qui fait une prière surérogatoire." },
+      { ar: "مُفْتَرِض", translit: "mouftarid", def: "Celui qui fait une prière obligatoire." }
+    ],
+    quiz: [
+      { q: "Quelle condition le remplaçant doit-il remplir ?", choix: ["Avoir assisté à toute la prière", "Avoir rejoint la rakʿa en cours avant que l'imam se redresse de l'inclinaison", "Être le plus âgé", "Être au premier rang"], bonne: 1, explication: "« أَيْ شَرْطُ صِحَّةِ الِاسْتِخْلَافِ إدْرَاكُ الْمُسْتَخْلَفِ مَا قَبْلَ الرُّكُوعِ »." },
+      { q: "Un fidèle a manqué l'inclinaison de la 1re rakʿa mais a eu sa prosternation, puis s'est levé pour la 2e. Peut-il remplacer l'imam dans la 2e ?", choix: ["Non", "Seulement au vendredi", "Seulement s'il est seul", "Oui"], bonne: 3, explication: "Al-Ḥaṭṭāb : « صَحَّ اسْتِخْلَافُهُ »." },
+      { q: "S'il remplace sans remplir la condition et qu'on le suit, que vaut la prière des suiveurs ?", choix: ["Elle est nulle", "Elle est valide", "Elle est seulement réprouvée", "Elle vaut une surérogatoire"], bonne: 0, explication: "« فَإِنْ اقْتَدَوْا بِهِ بَطَلَتْ صَلَاتُهُمْ عَلَى الْأَصَحِّ »." },
+      { q: "Mise en situation : l'imam perd ses ablutions pendant la prosternation et désigne Fouad, entré pendant cette prosternation. Que doit faire Fouad ?", choix: ["Diriger la prière", "Quitter la mosquée", "Faire avancer un autre fidèle", "Recommencer la prière de tous"], bonne: 2, explication: "« فَإِنْ اسْتَخْلَفَهُ فَلْيُقَدِّمْ غَيْرَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "137" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib porte « وَصَحَّتْ » ; le plan retient « وَصِحَّتُهُ » avec al-Dardīr, al-Kharashī et le commentaire d'al-Ḥaṭṭāb (n° 1209).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 353 (Shamela 21604, page 352) ; témoins : al-Kharashī et al-ʿAdawī (91/407–408) ; al-Mawwāq (21611/640–641)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-14-04",
+    kitab: "sal", bab: "01", fasl: "14", ordre: 4,
+    titre: "Sinon : valide s'il prie pour lui-même, ou s'il reprend à la 1re ou à la 3e rakʿa",
+    titre_ar: "وَإِلَّا فَإِنْ صَلَّى لِنَفْسِهِ أَوْ بَنَى بِالْأُولَى أَوْ الثَّالِثَةِ صَحَّتْ وَإِلَّا فَلَا",
+    objectif: "Savoir ce que vaut la prière de celui qui a été désigné à tort, alors qu'il était entré en prière après l'empêchement de l'imam.",
+    matn: "وَإِلَّا فَإِنْ صَلَّى لِنَفْسِهِ أَوْ بَنَى بِالْأُولَى أَوْ الثَّالِثَةِ صَحَّتْ وَإِلَّا فَلَا",
+    regle_pratique: "Celui qui est entré en prière après l'empêchement de l'imam et a été désigné à tort : sa propre prière est valide s'il prie pour lui-même, ou s'il poursuit la prière de l'imam à partir de la 1re rakʿa ou de la 3e d'une prière de quatre ; s'il reprend à un autre endroit, elle est nulle, car il s'assoit là où il ne le doit pas.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Al-Dardīr : sinon, « فَلَا تَصِحُّ صَلَاتُهُ لِاخْتِلَالِ نِظَامِهَا »."
+    },
+    explication: "Tous les commentateurs relèvent que le texte de Khalīl est ici en désordre. Al-Ḥaṭṭāb : « هَذَا مُفَرَّعٌ عَلَى قَوْلِهِ: وَإِنْ جَاءَ بَعْدَ الْعُذْرِ فَكَأَجْنَبِيٍّ », comme chez Ibn al-Ḥājib. Al-Dardīr : « فَحَقُّهُ أَنْ يُقَدِّمَهُ هُنَا وَكَأَنَّ نَاسِخَ الْمُبَيَّضَةِ أَخَّرَهُ سَهْوًا ». Le « وَإِلَّا » du début renvoie à la fiche 03 : s'il n'a pas rejoint la rakʿa avant l'inclinaison, le remplacement n'est pas valide. Le reste concerne celui qui est entré en prière après l'empêchement de l'imam. Sa propre prière est valide s'il prie seul pour lui-même ; ou s'il poursuit la prière de l'imam en croyant le remplacement valide, à partir de la 1re rakʿa, ou de la 3e d'une prière de quatre en se limitant à la Fātiḥa, « لِأَنَّهُ لَا مُخَالَفَةَ بَيْنَهُ وَبَيْنَ الْمُنْفَرِدِ لِجُلُوسِهِ فِي مَحَلِّ الْجُلُوسِ وَقِيَامُهُ فِي مَحَلِّ الْقِيَامِ ». S'il reprend à la 2e, à la 4e, ou à la 3e du maghrib, il s'assoit hors de sa place : « أَيْ لِجُلُوسِهِ فِي غَيْرِ مَحَلِّ الْجُلُوسِ » (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Saḥnūn (par al-Kharashī et al-Mawwāq)", avis: "« إنْ اسْتَخْلَفَ عَلَى وِتْرٍ بَطَلَتْ وَعَلَى شَفْعٍ صَحَّتْ » ; al-Māzarī : « وَشَفْعُ الْمَغْرِبِ كَوِتْرِ غَيْرِهَا ».", statut: "non_precise" },
+      { auteur: "Avis rapporté par Ibn al-Ḥājib (par al-Mawwāq)", avis: "« وَقِيلَ: إنْ بَنَى فِي الثَّالِثَةِ بَطَلَتْ ».", statut: "qawl" },
+      { auteur: "Ibn ʿAbdūs (par al-Mawwāq, d'après Ibn ʿArafa)", avis: "L'avis de Saḥnūn repose sur celui d'Ibn al-Qāsim sur l'omission volontaire de la sourate ; « وَأَمَّا عَلَى قَوْلِ عَلِيٍّ فَيُعِيدُ ».", statut: "non_precise" },
+      { auteur: "At-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "S'il prie pour lui-même, « فَلَا إشْكَالَ فِي الصِّحَّةِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : valide s'il prie pour lui-même ou poursuit à partir de la 1re rakʿa, ou de la 3e d'une prière de quatre ; nulle sinon (al-Dardīr). Al-Dasūqī : celui qui est entré en sachant l'imam empêché a une prière « بَاطِلَةٌ مُطْلَقًا مِنْ غَيْرِ تَفْصِيلٍ لِتَلَاعُبِهِ ».",
+    tarjih_hattab: "Contre at-Tawḍīḥ, même s'il prie pour lui-même : « الَّذِي يَظْهَرُ أَنَّهُ يَدْخُلُ الْخِلَافُ فِي صَلَاتِهِ », car il a commencé derrière quelqu'un qu'il croyait en prière ; il cite à l'appui al-Nawādir (livre d'Ibn Saḥnūn) : ceux qui ont commencé avant leur imam ont une prière gâtée, « وَكَذَلِكَ إنْ صَلَّوْا فُرَادَى حَتَّى يُجَدِّدُوا إحْرَامًا ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb (tanbīh) se demande si « poursuivre la prière de l'imam » veut dire s'appuyer sur la Fātiḥa déjà lue par l'imam, ou s'il faut lire la Fātiḥa : « فَتَأَمَّلْهُ ». Al-Dasūqī (d'après al-ʿAdawī) : il poursuit sur ce que l'imam a fait, « وَلَيْسَ الْمُرَادُ أَنَّهُ يُطَالَبُ بِقِرَاءَةِ الْفَاتِحَةِ ».",
+      "Al-Dasūqī : pour une prière de deux rakʿa, le shaykh Aḥmad juge la poursuite à la 1re non valide, « لِأَنَّهُ لَا جُلَّ لَهَا » ; « وَقِيلَ بِالصِّحَّةِ »."
+    ],
+    divergences: [
+      "Concordance — l'ordre du texte. Al-Ḥaṭṭāb (avec Ibn al-Ḥājib), al-Dardīr, al-Kharashī (« أَجْمَعَ مَنْ يُعْتَدُّ بِهِ مِنْ شُرَّاحِهِ ») et al-Mawwāq (« هَذَا الْمَوْضِعُ فِيهِ نَقْصٌ وَتَقْدِيمٌ وَتَأْخِيرٌ ») rattachent cette phrase au segment 04c.",
+      "Divergence — la raison donnée pour la 3e rakʿa. Al-Dardīr : cela repose sur le fait que l'omission volontaire des sunna n'annule pas la prière ; al-Dasūqī : « فَهُوَ تَعْلِيلٌ فَاسِدٌ », car il doit rattraper les deux premières avec Fātiḥa et sourate.",
+      "Divergence — sa prière s'il prie pour lui-même : at-Tawḍīḥ, sans difficulté ; al-Ḥaṭṭāb, la divergence s'y applique."
+    ],
+    exemple: "Au ʿaṣr, l'imam perd ses ablutions au début de la troisième rakʿa ; Hicham entre à ce moment et l'imam le désigne par erreur. Hicham poursuit la prière de l'imam en lisant la Fātiḥa seule : sa prière à lui est valide, car il s'assoit et se lève aux bonnes places ; mais ceux qui l'ont suivi doivent refaire la leur.",
+    erreurs_frequentes: [
+      "Croire que la phrase de Khalīl parle encore de celui qui a manqué l'inclinaison.",
+      "Poursuivre à la 2e rakʿa et croire sa prière valide.",
+      "Croire que, la prière du remplaçant étant valide, celle de ses suiveurs l'est aussi."
+    ],
+    termes: [
+      { ar: "مُبَيَّضَة", translit: "moubayyada", def: "La copie au propre d'un livre ; les commentateurs attribuent au copiste du Mukhtaṣar certains déplacements du texte." },
+      { ar: "بِنَاء", translit: "binâ'", def: "Fait de reprendre la prière là où on l'a laissée, sans la recommencer." },
+      { ar: "شَفْع", translit: "chafʿ", def: "Doubler : faire un deuxième lavage du membre ; une convenance des ablutions." },
+      { ar: "وِتْر", translit: "witr", def: "Nombre impair." }
+    ],
+    quiz: [
+      { q: "À quoi se rattache « فَإِنْ صَلَّى لِنَفْسِهِ » selon les commentateurs ?", choix: ["Au cas du fou désigné", "Au cas de l'imam qui revient", "Au vendredi", "Au cas de celui qui est entré après l'empêchement de l'imam"], bonne: 3, explication: "Al-Ḥaṭṭāb : « هَذَا مُفَرَّعٌ عَلَى قَوْلِهِ: وَإِنْ جَاءَ بَعْدَ الْعُذْرِ فَكَأَجْنَبِيٍّ »." },
+      { q: "Il poursuit la prière de l'imam à la 3e rakʿa d'une prière de quatre. Sa prière est-elle valide ?", choix: ["Oui", "Non", "Seulement au vendredi", "Seulement s'il lit la sourate"], bonne: 0, explication: "« بَنَى بِالْأُولَى أَوْ الثَّالِثَةِ صَحَّتْ »." },
+      { q: "Pourquoi est-elle nulle s'il poursuit à la 2e rakʿa ?", choix: ["Il a trop lu", "Il a parlé", "Il s'assoit là où il ne doit pas", "Il a avancé trop loin"], bonne: 2, explication: "« أَيْ لِجُلُوسِهِ فِي غَيْرِ مَحَلِّ الْجُلُوسِ »." },
+      { q: "Mise en situation : au maghrib, l'imam perd ses ablutions au début de la 3e rakʿa et désigne Ziad, entré à l'instant ; Ziad poursuit la prière de l'imam. Que vaut sa propre prière ?", choix: ["Elle est nulle : la 3e du maghrib n'est pas comme la 3e d'une prière de quatre", "Elle est valide", "Elle est valide s'il lit la sourate", "Elle est seulement réprouvée"], bonne: 0, explication: "Al-Māzarī : « وَشَفْعُ الْمَغْرِبِ كَوِتْرِ غَيْرِهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "137-138" },
+    alertes: [
+      "Ordre du texte : les commentateurs (al-Ḥaṭṭāb, al-Dardīr, al-Kharashī, al-Mawwāq) lisent cette phrase comme déplacée par le copiste ; la fiche suit leur lecture et renvoie à 04c.",
+      "Qualification : « haram », nature « mubtil » pour la poursuite à un endroit qui décale les assises ; le passage ne donne pas de terme de qualification.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 353–355 (Shamela 21604, pages 352–354) ; témoins : al-Kharashī et al-ʿAdawī (91/407–408) ; al-Mawwāq (21611/640–641)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-14-04b",
+    kitab: "sal", bab: "01", fasl: "14", ordre: 4,
+    titre: "L'imam qui revient achever la prière avec eux : nullité",
+    titre_ar: "كَعَوْدِ الْإِمَامِ لِإِتْمَامِهَا",
+    objectif: "Savoir si l'imam sorti pour un ḥadath peut revenir diriger la fin de la prière.",
+    matn: "كَعَوْدِ الْإِمَامِ لِإِتْمَامِهَا",
+    regle_pratique: "L'imam dont la prière a été annulée (par un ḥadath, par exemple) et qui revient, après s'être purifié, pour achever la prière avec les fidèles : ceux qui le suivent ont une prière nulle, qu'il ait désigné un remplaçant ou non.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Al-Dardīr : « فَتَبْطُلُ عَلَيْهِمْ إنْ اقْتَدَوْا بِهِ اسْتَخْلَفَ أَمْ لَا »."
+    },
+    explication: "Khalīl compare ce cas au précédent quant à la nullité. Al-Dardīr : l'imam revient « بَعْدَ زَوَالِ عُذْرِهِ الْمُبْطِلِ لِصَلَاتِهِ » pour achever la prière avec eux : leur prière est nulle s'ils le suivent, qu'il ait désigné quelqu'un ou non, et qu'ils aient fait seuls un acte avant son retour ou non. Ibn Rushd (par al-Dasūqī et al-Mawwāq) en donne la raison : sa prière étant annulée, il la commencerait par le milieu, et eux auraient commencé avant lui : « وَعَلَيْهِمْ لِأَنَّهُمْ أَحْرَمُوا قَبْلَهُ ».",
+    aqwal: [
+      { auteur: "Yaḥyā b. ʿUmar (par al-Dasūqī et al-Mawwāq)", avis: "Nullité dans tous les cas : « لَا يَجُوزُ هَذَا لِأَحَدٍ بَعْدَ النَّبِيِّ » ; al-Dasūqī : « مَا ذَكَرَهُ الْمُصَنِّفُ مِنْ الْبُطْلَانِ هُوَ الْمَشْهُورُ وَهُوَ قَوْلُ يَحْيَى بْنِ عُمَر ».", statut: "mashhur" },
+      { auteur: "Ibn al-Qāsim (par al-Dasūqī, d'après Ibn ʿArafa ; par al-Mawwāq, d'après al-Lakhmī)", avis: "Validité : « لَا يَنْبَغِي ذَلِكَ فَإِنْ فَعَلَ فَإِذَا أُتِمَّتْ الصَّلَاةُ أَشَارَ إلَيْهِمْ حَتَّى يَقْضِيَ لِنَفْسِهِ » ; Ibn ʿArafa rapporte qu'il s'appuie sur Abū Bakr, qui recula à l'arrivée du Prophète ﷺ.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Dasūqī et al-Mawwāq)", avis: "« رَاعَى ابْنُ الْقَاسِمِ قَوْلَ الْعِرَاقِيِّينَ بِالْبِنَاءِ فِي الْحَدَثِ », mais la règle de l'école donne la nullité.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : nullité, avis mashhūr (al-Dasūqī). Divergence sur le saignement de nez qui permet de reprendre : al-Dardīr (suivant ʿAj) l'excepte s'ils n'ont rien fait seuls et qu'il n'a désigné personne ; al-Dasūqī, d'après Bn, juge cette exception « غَيْرُ صَحِيحٍ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : Ibn al-Qāsim admet la validité seulement s'ils n'ont rien fait seuls avant le retour de l'imam ; Yaḥyā b. ʿUmar, que suit Khalīl, déclare la nullité dans tous les cas.",
+      "Voir la fiche 01d : les fidèles n'attendent pas l'imam, même s'il leur a fait signe."
+    ],
+    divergences: [
+      "Divergence — le saignement de nez qui permet de reprendre. Al-Dardīr : pas de nullité s'ils l'ont suivi sans rien faire seuls et sans remplaçant désigné ; al-Dasūqī : Ibn ʿArafa montre que la divergence vaut pour tous les saignements, et l'exception est « غَيْرُ صَحِيحٍ ».",
+      "Divergence — al-Kharashī limite la nullité au cas où l'imam a désigné un remplaçant, ou à celui où ils ont agi seuls ; « وَأَمَّا لَوْ لَمْ يَسْتَخْلِفْ وَلَمْ يَعْمَلُوا عَمَلًا بَعْدَهُ فَلَا تَبْطُلُ »."
+    ],
+    exemple: "L'imam sort pour refaire ses ablutions et désigne Karim. Il revient, fait reculer Karim et termine la prière à sa place. Selon l'avis mashhūr, la prière de ceux qui l'ont suivi est nulle : ils devront la refaire.",
+    erreurs_frequentes: [
+      "Attendre le retour de l'imam pour qu'il achève la prière.",
+      "Croire que l'imam peut reprendre sa place après avoir refait ses ablutions."
+    ],
+    termes: [
+      { ar: "حَدَث", translit: "hadath", def: "Ce qui annule les ablutions (vent, urine…) ; ici, tout annulatif des ablutions." },
+      { ar: "رُعَاف", translit: "ruʿâf", def: "Saignement de nez ; chapitre où sont réglés les cas de sang qui coule pendant la prière." },
+      { ar: "بِنَاء", translit: "binâ'", def: "Fait de reprendre la prière là où on l'a laissée, sans la recommencer." },
+      { ar: "مُسْتَخْلَف", translit: "moustakhlaf", def: "Celui que l'imam empêché désigne pour achever la prière à sa place." }
+    ],
+    quiz: [
+      { q: "L'imam sorti pour un ḥadath revient, purifié, achever la prière avec eux. Que vaut la prière de ceux qui le suivent ?", choix: ["Elle est valide", "Elle est réprouvée mais valide", "Elle est nulle", "Elle est valide s'il avait désigné quelqu'un"], bonne: 2, explication: "« كَعَوْدِ الْإِمَامِ لِإِتْمَامِهَا » : tashbīh dans la nullité." },
+      { q: "Qui est l'auteur de l'avis suivi par Khalīl ?", choix: ["Ibn al-Qāsim", "Ibn Ḥabīb", "Ashhab", "Yaḥyā b. ʿUmar"], bonne: 3, explication: "« وَهُوَ قَوْلُ يَحْيَى بْنِ عُمَر »." },
+      { q: "Pourquoi la prière des fidèles est-elle nulle, selon Ibn Rushd ?", choix: ["Ils ont parlé", "Ils ont commencé la prière avant lui", "Ils ont attendu trop longtemps", "L'imam a lu trop vite"], bonne: 1, explication: "« وَعَلَيْهِمْ لِأَنَّهُمْ أَحْرَمُوا قَبْلَهُ »." },
+      { q: "Mise en situation : l'imam revient après ses ablutions et dit aux fidèles : « Restez, je termine avec vous ». Ils le suivent. Selon Ibn al-Qāsim ?", choix: ["La prière est nulle", "La prière est obligatoire à refaire seul", "Ce n'est pas à faire, mais la prière est valide", "C'est recommandé"], bonne: 2, explication: "« لَا يَنْبَغِي ذَلِكَ فَإِنْ فَعَلَ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "355" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Texte : al-Dardīr porte « فَعَلُوا فِعْلًا قَبْلَ عَوْدِهِ لَهُمْ أَمْ لَا إنْ كَانَ رُعَافٌ بِنَاءً » ; al-Dasūqī cite « لَا إنْ كَانَ » : un « لَا » paraît tombé ; lu « لَا إنْ كَانَ » (n° 1212).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 355 (Shamela 21604, page 354) ; témoins : al-Kharashī et al-ʿAdawī (91/408) ; al-Mawwāq (21611/641)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-14-04c",
+    kitab: "sal", bab: "01", fasl: "14", ordre: 4,
+    titre: "Celui qui entre en prière après l'empêchement de l'imam est comme un étranger",
+    titre_ar: "وَإِنْ جَاءَ بَعْدَ الْعُذْرِ فَكَأَجْنَبِيٍّ",
+    objectif: "Savoir si celui qui entre en prière après l'empêchement de l'imam peut le remplacer.",
+    matn: "وَإِنْ جَاءَ بَعْدَ الْعُذْرِ فَكَأَجْنَبِيٍّ",
+    regle_pratique: "Celui qui entre en prière après que l'imam a été empêché n'a rien partagé de la prière de l'imam : il ne peut pas le remplacer, et la prière de ceux qui le suivent est nulle.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Al-Dardīr : « وَتَبْطُلُ صَلَاةُ مَنْ ائْتَمَّ بِهِ مِنْهُمْ » ; sa propre prière : voir la fiche 04."
+    },
+    explication: "Le sujet est le remplaçant, non l'imam : al-Dardīr : « وَإِنْ جَاءَ الْمُسْتَخْلَفُ بِالْفَتْحِ وَأَحْرَمَ بَعْدَ حُصُولِ الْعُذْرِ فَكَأَجْنَبِيٍّ », « لِأَنَّهُ لَمْ يُدْرِكْ مَعَ الْإِمَامِ جُزْءًا أَلْبَتَّةَ فَلَمْ يَصِحَّ اسْتِخْلَافُهُ اتِّفَاقًا ». Al-Dasūqī : la comparaison est de trop, « الْكَافُ زَائِدٌ لِأَنَّهُ أَجْنَبِيٌّ حَقِيقَةً ». Al-Ḥaṭṭāb, sous le segment 04 : « فَإِنَّهُ كَالْأَجْنَبِيِّ فَلَا يَصِحُّ اسْتِخْلَافُهُ، قَالَ فِي التَّوْضِيحِ اتِّفَاقًا ». La prière de ceux qui le suivent est nulle « بِمَنْزِلَةِ قَوْمٍ أَحْرَمُوا قَبْلَ إمَامِهِمْ » (Ibn al-Qāsim dans la Mudawwana, par al-Ḥaṭṭāb).",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (Mudawwana, par at-Tawḍīḥ, cité par al-Ḥaṭṭāb)", avis: "La prière de ceux qui le suivent est nulle, « بِمَنْزِلَةِ قَوْمٍ أَحْرَمُوا قَبْلَ إمَامِهِمْ ».", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Il ne peut être désigné « لِأَنَّهُ لَمْ يَنْسَحِبْ عَلَيْهِ حُكْمُ الْإِمَامِ ».", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "« شَرْطُ الْمُسْتَخْلَفِ إحْرَامُهُ قَبْلَ السَّبَبِ » ; s'il entre après, « بَطَلَتْ عَلَى تَابِعِهِ وَصَحَّتْ لَهُ إنْ لَمْ يَقْبَلْ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il ne peut pas remplacer l'imam, « اتِّفَاقًا », et la prière de ceux qui le suivent est nulle (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : s'il est entré en sachant l'imam empêché, sa propre prière est nulle dans tous les cas (voir la fiche 04).",
+      "Al-Kharashī : la prière des suiveurs est nulle « لِأَنَّهُمْ مُحْرِمُونَ قَبْلَهُ »."
+    ],
+    divergences: [
+      "Concordance — at-Tawḍīḥ (par al-Ḥaṭṭāb) et al-Dardīr : « اتِّفَاقًا » ; al-Kharashī et al-Mawwāq (Ibn Bashīr, Ibn ʿArafa, al-Māzarī) s'accordent."
+    ],
+    exemple: "Pendant le ẓuhr, l'imam perd ses ablutions et sort ; Adam arrive à ce moment, commence sa prière, et un fidèle lui fait signe d'avancer. Adam ne peut pas diriger : il n'a rien partagé de la prière de l'imam. Les fidèles font avancer quelqu'un qui priait déjà avec l'imam.",
+    erreurs_frequentes: [
+      "Lire « il est comme un étranger » comme portant sur l'imam qui revient.",
+      "Faire avancer un nouvel arrivé pour remplacer l'imam."
+    ],
+    termes: [
+      { ar: "مُسْتَخْلَف", translit: "moustakhlaf", def: "Celui que l'imam empêché désigne pour achever la prière à sa place." },
+      { ar: "اسْتِخْلَاف", translit: "istikhlâf", def: "Remplacement de l'imam empêché par un fidèle qui achève la prière à sa place." },
+      { ar: "اِقْتِدَاء", translit: "iqtidâ'", def: "Suivre un imām dans la prière." }
+    ],
+    quiz: [
+      { q: "Qui désigne « il » dans « وَإِنْ جَاءَ بَعْدَ الْعُذْرِ فَكَأَجْنَبِيٍّ » ?", choix: ["L'imam qui revient", "Le fidèle entré en prière après l'empêchement de l'imam", "Un fou", "Le muezzin"], bonne: 1, explication: "Al-Dardīr : « وَإِنْ جَاءَ الْمُسْتَخْلَفُ بِالْفَتْحِ وَأَحْرَمَ بَعْدَ حُصُولِ الْعُذْرِ »." },
+      { q: "Peut-il remplacer l'imam ?", choix: ["Oui", "Oui, s'il est savant", "Oui, au vendredi", "Non, par accord des savants"], bonne: 3, explication: "« فَلَمْ يَصِحَّ اسْتِخْلَافُهُ اتِّفَاقًا »." },
+      { q: "Pourquoi ?", choix: ["Il est arrivé en retard à la mosquée", "Il n'est pas au premier rang", "Il n'a partagé aucune partie de la prière de l'imam", "Il n'a pas fait l'iqāma"], bonne: 2, explication: "« لِأَنَّهُ لَمْ يُدْرِكْ مَعَ الْإِمَامِ جُزْءًا أَلْبَتَّةَ »." },
+      { q: "Mise en situation : les fidèles suivent quand même Adam, entré après le départ de l'imam. Que vaut leur prière ?", choix: ["Elle est nulle", "Elle est valide", "Elle est valide s'ils ne savaient pas", "Elle est seulement réprouvée"], bonne: 0, explication: "« وَتَبْطُلُ صَلَاةُ مَنْ ائْتَمَّ بِهِ مِنْهُمْ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "353-355" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb l'explique sous le segment 04 (t. 2, p. 137–138) (n° 1164).",
+      "Titre : le plan v1.16 portait « L'imam revenu après la fin de son empêchement… », contraire à la lecture des commentateurs (le sujet est le fidèle entré après l'empêchement) ; titre corrigé dans le plan v1.17 (n° 1213).",
+      "Texte : le Mukhtaṣar seul insère ici une glose de l'éditeur (n° 1210).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 353–355 (Shamela 21604, pages 352–354) ; témoins : al-Kharashī et al-ʿAdawī (91/408) ; al-Mawwāq (21611/640–641)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-181 */
+  /* FIN-UNITE-182 */
 ]);

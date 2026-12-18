@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.16 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.17 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -44,7 +44,9 @@
    v1.16 : faṣl sal-01-14 (« فَصْلٌ نُدِبَ لِإِمَامٍ … اسْتِخْلَافٌ », remplacement de l'imām), 23 segments : 5 lemmes du « ص » de Mawāhib
            (t. 2, p. 135–138, Shamela 569/685–688), dont le premier long (l'empêchement et ses causes), et 18 segments absents du « ص »,
            d'après le Mukhtaṣar seul (11355/54–55) et al-Dardīr (t. 1, p. 349–358, Shamela 21604/348–357) ; 02 complété ; 01, 02 et 03 :
-           variantes du « ص » (unité 180, n° 1209) ; 01c, 01i, 04, 04c, 04d et 04f : variantes des témoins (n° 1210). */
+           variantes du « ص » (unité 180, n° 1209) ; 01c, 01i, 04, 04c, 04d et 04f : variantes des témoins (n° 1210).
+   v1.17 : titre de sal-01-14-04c corrigé : le sujet est le fidèle entré en prière après l'empêchement de l'imam, non l'imam
+           (al-Dardīr, al-Kharashī, al-Ḥaṭṭāb) (unité 182, n° 1213). */
 App.data.completerPlan({
   kutub: [
     {
@@ -586,7 +588,7 @@ App.data.completerPlan({
                 { id: "sal-01-14-03", titre: "Condition : que le remplaçant ait rejoint la rakʿa avant l'inclinaison", titre_ar: "وَصِحَّتُهُ بِإِدْرَاكِ مَا قَبْلَ الرُّكُوعِ" }, /* t. 2, p. 137 ; « ص » : « وَصَحَّتْ », lu « وَصِحَّتُهُ » avec al-Dardīr, al-Kharashī et le commentaire d'al-Ḥaṭṭāb (« أَيْ شَرْطُ صِحَّةِ الِاسْتِخْلَافِ ») (n° 1209) */
                 { id: "sal-01-14-04", titre: "Sinon : valide s'il prie pour lui-même, ou s'il reprend à la 1re ou à la 3e rakʿa", titre_ar: "وَإِلَّا فَإِنْ صَلَّى لِنَفْسِهِ أَوْ بَنَى بِالْأُولَى أَوْ الثَّالِثَةِ صَحَّتْ وَإِلَّا فَلَا" }, /* t. 2, p. 137 ; al-Kharashī : « بِالْأَوْلَى » (n° 1210) */
                 { id: "sal-01-14-04b", titre: "L'imam qui revient achever la prière avec eux : nullité", titre_ar: "كَعَوْدِ الْإِمَامِ لِإِتْمَامِهَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 355 */
-                { id: "sal-01-14-04c", titre: "L'imam revenu après la fin de son empêchement est comme un étranger", titre_ar: "وَإِنْ جَاءَ بَعْدَ الْعُذْرِ فَكَأَجْنَبِيٍّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 355 ; le Mukhtaṣar seul insère une glose (n° 1210) */
+                { id: "sal-01-14-04c", titre: "Celui qui entre en prière après l'empêchement de l'imam est comme un étranger", titre_ar: "وَإِنْ جَاءَ بَعْدَ الْعُذْرِ فَكَأَجْنَبِيٍّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 355 ; le Mukhtaṣar seul insère une glose (n° 1210) */
                 { id: "sal-01-14-04d", titre: "Le suiveur retardataire attend assis le salām du remplaçant ; de même si le remplaçant est seul retardataire", titre_ar: "وَجَلَسَ لِسَلَامِهِ الْمَسْبُوقُ كَأَنْ سُبِقَ هُوَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 355–356 (« الْمَسْبُوقِ ») ; « الْمَسْبُوقُ » d'après al-Kharashī (n° 1210) */
                 { id: "sal-01-14-04e", titre: "Sauf le résident désigné par un imam voyageur : le voyageur salue, les autres complètent", titre_ar: "لَا الْمُقِيمِ يَسْتَخْلِفُهُ مُسَافِرٌ لِتَعَذُّرِ مُسَافِرٍ أَوْ جَهْلِهِ فَيُسَلِّمُ الْمُسَافِرُ وَيَقُومُ غَيْرُهُ لِلْقَضَاءِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 356 */
                 { id: "sal-01-14-04f", titre: "Le remplaçant qui ignore ce que l'imam a prié : signes, sinon tasbīḥ", titre_ar: "وَإِنْ جَهِلَ مَا صَلَّى أَشَارَ فَأَشَارُوا وَإِلَّا سَبَّحَ بِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 357 ; al-Kharashī et al-Mawwāq : « سُبِّحَ » (n° 1210) */
