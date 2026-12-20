@@ -1,5 +1,5 @@
-/* Bloc B6 — Progression — v1.2 — dépendances : variables de css/socle.css (B0 v1.0) — événements émis/écoutés : aucun (feuille de style) */
-/* v1.2 (2026-12-20) : bouton « Réinitialiser ce faṣl… » et sa confirmation (.b6-groupe-actions, .b6-bouton--petit). */
+/* Bloc B6 — Progression — v1.3 — dépendances : variables de css/socle.css (B0 v1.0) — événements émis/écoutés : aucun (feuille de style) */
+/* v1.3 (2026-12-20) : titre de livre avec bouton corbeille discret et sa confirmation (.b6-livre…, .b6-corbeille) ; styles du bouton par faṣl (v1.2) retirés. */
 
 /* --- Liens dans l'en-tête --- */
 .b6-outils {
@@ -214,12 +214,50 @@
 }
 .b6-effacement .b6-muet { margin: 0 0 var(--espace-3); font-size: .95rem; }
 
-/* --- Réinitialisation d'un faṣl (v1.2) --- */
-.b6-groupe-actions { margin: var(--espace-2) 0 var(--espace-4); }
-.b6-groupe-actions .b6-message { margin: 0 0 var(--espace-2); }
-.b6-bouton--petit { padding: var(--espace-1) var(--espace-3); font-size: .85rem; font-weight: 500; }
-.b6-h3:focus { outline: none; }
-.b6-h3:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 2px; }
+/* --- Livres et réinitialisation d'un livre (v1.3) --- */
+.b6-livre { margin-top: var(--espace-6); }
+.b6-livre:first-of-type { margin-top: var(--espace-3); }
+.b6-livre-entete {
+  display: flex;
+  align-items: center;
+  gap: var(--espace-2);
+  padding-bottom: var(--espace-1);
+  border-bottom: 2px solid var(--c-bordure);
+}
+.b6-livre-titre {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--espace-2);
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.b6-livre-titre:focus { outline: none; }
+.b6-livre-titre:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 2px; }
+.b6-corbeille {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--rayon-petit);
+  background: transparent;
+  color: var(--c-texte-doux);
+  cursor: pointer;
+  opacity: .7;
+  transition: color var(--duree), border-color var(--duree), opacity var(--duree);
+}
+.b6-corbeille:hover:not(:disabled),
+.b6-corbeille[aria-expanded="true"] { color: var(--c-erreur-texte); border-color: var(--c-bordure); opacity: 1; }
+.b6-corbeille:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 2px; opacity: 1; }
+.b6-corbeille:disabled { cursor: default; opacity: .3; }
+.b6-livre-confirmation { margin: var(--espace-2) 0 var(--espace-3); }
+.b6-livre-confirmation .b6-message { margin: 0 0 var(--espace-2); }
 
 @media (max-width: 600px) {
   .b6-lien-outil { gap: var(--espace-1); padding: var(--espace-1) var(--espace-2); }
