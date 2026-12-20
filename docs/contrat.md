@@ -1,4 +1,4 @@
-# Contrat entre blocs — v1.18
+# Contrat entre blocs — v1.19
 
 Ce document fait foi pour toute interaction entre blocs. Il est mis à jour à chaque livraison qui ajoute ou modifie un événement, une API du socle ou un format de données.
 
@@ -74,6 +74,7 @@ Identifiants de bloc pour `App.emplacement` et `App.vue` : `b1` à `b8`.
 | `route:change` | B1 | B0 (affiche l'accueil si `nom === "accueil"`), autres blocs | `{ nom, params, hash }` — voir §4 bis | actif (B1 v1.0) |
 | `fiche:affichee` | B3 | B5 (quiz), B6 (fiches lues), B4 (infobulles) | `{ id, type: "masala" \| "synthese", emplacementQuiz }` — voir §4 ter | actif (B3 v1.0) |
 | `quiz:termine` | B5 | B6 (scores) | `{ id, type: "masala" \| "synthese", score, total }` — voir §4 quinquies | actif (B5 v1.0) |
+| `progression:maj` | B6 | B2 (fiches réussies en vert) | `{ quizReussis: [id, …] }` — voir §4 sexies | actif (B6 v1.2, contrat v1.19) |
 | `theme:appliquer` | B8 | B0 | `{ theme: "clair" \| "sombre" \| "auto" }` | actif (B8 v1.0) |
 | `arabe:echelle` | B8 | B0 | `{ echelle: nombre entre 0.8 et 1.8 }` | actif (B8 v1.0) |
 
@@ -131,7 +132,8 @@ B1 émet `route:change` une première fois à réception de `app:pret`, puis à 
 - Une fiche est « consultée » dès qu'elle a été affichée (`fiche:affichee`). Un quiz est enregistré à chaque `quiz:termine` (dernier score, meilleur score en proportion, nombre de tentatives).
 - B6 possède la vue `progression` (résumé, reprise, détail par faṣl, effacement en deux temps) et un emplacement dans `outils` (lien « Progression » + compteur fiches consultées / publiées ; icône seule sur petit écran). Depuis B6 v1.1, le même emplacement contient avant ce lien un bouton « Reprendre » vers la dernière fiche consultée (date `derniere` de la clé de stockage), masqué si aucune fiche n'a été consultée ou si cette fiche est affichée ; aucun événement ni format nouveau.
 - Synchronisation entre onglets par l'événement `storage` du navigateur.
-- Aucun nouvel événement.
+- **Réinitialisation d'un faṣl** (B6 v1.2) : dans le détail par faṣl, un bouton « Réinitialiser ce faṣl… » (affiché seulement si le faṣl a des données) demande une confirmation en deux temps (« Oui, réinitialiser ce faṣl » / « Annuler »). Il supprime de la clé de stockage les entrées `fiches` et `quiz` de toutes les fiches du faṣl, synthèse comprise. Le format de la clé est inchangé.
+- **Événement `progression:maj { quizReussis }`** (B6 v1.2, contrat v1.19) : `quizReussis` est la liste (gelée) des identifiants des fiches publiées dont le **meilleur** score est un sans-faute (`score === total`). Une fiche y reste après une tentative moins bonne ; elle en sort après la réinitialisation de son faṣl ou l'effacement de la progression. B6 émet l'événement à réception de `app:pret` (jamais pendant `init()`), puis après chaque `quiz:termine`, chaque effacement ou réinitialisation, et après une modification dans un autre onglet (événement `storage`). Chaque émission donne la liste complète : l'écouteur remplace la précédente.
 
 ## 4 septies. Recherche (B7)
 
@@ -181,7 +183,7 @@ App.data.completerPlan({
 ```
 Fusion par identifiant : un kitāb, un bāb ou un faṣl déjà présent (même `id`, au même endroit) est **complété** — ses enfants sont fusionnés de la même façon, ses autres champs (titre…) restent ceux du premier fichier ; un nœud nouveau est ajouté **à la fin** de la liste de son parent. Erreurs signalées, nœud ignoré : masʾala déjà présente ; identifiant déjà employé ailleurs dans le plan ; suite chargée avant `data/plan.js`. Le plan reste un seul objet gelé : `App.data.plan()` et les blocs B2 à B8 sont inchangés.
 
-Affichage par B2 : une masʾala n'est cliquable que si une fiche du même `id` existe (sinon « à venir ») ; une fiche `verification: "a_revoir"` porte la mention « à revoir » ; la synthèse d'un faṣl n'a pas besoin d'entrée dans le plan : B2 l'affiche en fin de faṣl dès qu'une fiche `<id du faṣl>-syn` de `type: "synthese"` existe.
+Affichage par B2 : une masʾala n'est cliquable que si une fiche du même `id` existe (sinon « à venir ») ; une fiche `verification: "a_revoir"` porte la mention « à revoir » ; la synthèse d'un faṣl n'a pas besoin d'entrée dans le plan : B2 l'affiche en fin de faṣl dès qu'une fiche `<id du faṣl>-syn` de `type: "synthese"` existe. Depuis B2 v1.2 (contrat v1.19), B2 écoute `progression:maj` : une fiche de `quizReussis` (masʾala ou synthèse) est affichée en vert (classe `b2-lien--reussi`, variable `--c-succes`) avec une coche « ✓ » et un texte pour les lecteurs d'écran ; elle redevient normale quand elle quitte la liste.
 
 ### Fiche — `data/lecons/<kitab>/<kitab>-<bab>.js` (ou `<kitab>-<bab>-p<n>.js`, voir le manifeste)
 Schéma : gabarit de la section 5 des instructions du projet, sans champ ajouté ni retiré. Précisions appliquées par le contrôle du socle :

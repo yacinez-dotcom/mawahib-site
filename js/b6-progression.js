@@ -1,4 +1,4 @@
-/* Bloc B6 — Progression — v1.1 — dépendances : B0 Socle v1.0, B1 Routeur v1.0 (route « progression »), B3 Fiche v1.0 (fiche:affichee), B5 Quiz v1.0 (quiz:termine) — événements émis : vue:activer (vue « progression ») — événements écoutés : route:change, fiche:affichee, quiz:termine (et l'événement « storage » du navigateur) */
+/* Bloc B6 — Progression — v1.2 — dépendances : B0 Socle v1.0, B1 Routeur v1.0 (route « progression »), B3 Fiche v1.0 (fiche:affichee), B5 Quiz v1.0 (quiz:termine) — événements émis : vue:activer (vue « progression »), progression:maj — événements écoutés : app:pret, route:change, fiche:affichee, quiz:termine (et l'événement « storage » du navigateur) */
 
 /*
  * Suivi personnel, enregistré uniquement dans le navigateur (localStorage, clé « mawahib.progression.v1 ») :
@@ -11,6 +11,12 @@
  * v1.1 (2026-12-06, demande de l'utilisateur) : bouton « Reprendre » dans la même zone, juste avant « Progression » :
  *   il mène à la dernière fiche consultée (date « derniere » du stockage). Masqué tant qu'aucune fiche n'a été
  *   consultée, et pendant l'affichage de cette fiche elle-même. Icône seule sur petit écran.
+ * v1.2 (2026-12-20, demande de l'utilisateur) :
+ *   - événement « progression:maj { quizReussis } » (contrat v1.19) : liste des fiches dont le meilleur score
+ *     est un sans-faute ; émis à « app:pret », puis après chaque quiz terminé, effacement, réinitialisation
+ *     d'un faṣl ou modification dans un autre onglet. B2 s'en sert pour afficher ces fiches en vert ;
+ *   - bouton « Réinitialiser ce faṣl… » dans le détail par faṣl, avec confirmation en deux temps :
+ *     efface les fiches consultées et les scores de quiz des fiches du faṣl (synthèse comprise).
  */
 
 (function () {
@@ -24,6 +30,8 @@
   var leconAffichee = null;
   var routeActive = false;
   var confirmation = false;
+  var confirmationFasl = null;   /* clé « kitab-bab-fasl » du faṣl dont la réinitialisation attend confirmation (v1.2) */
+  var pret = false;               /* app:pret reçu : les émissions vers les autres blocs sont permises (v1.2) */
 
   /* ----------------------------------------------------------------------
      Utilitaires
@@ -133,6 +141,32 @@
     }
   }
 
+  /* Réinitialisation d'un faṣl (v1.2) : fiches consultées et scores de quiz de ses fiches */
+  function reinitialiserFasl(fiches) {
+    (fiches || []).forEach(function (f) {
+      delete etat.fiches[f.id];
+      delete etat.quiz[f.id];
+    });
+    enregistrer();
+  }
+
+  /* ----------------------------------------------------------------------
+     Annonce aux autres blocs (v1.2)
+     ---------------------------------------------------------------------- */
+
+  /* Fiches publiées dont le meilleur score est un sans-faute */
+  function quizReussis() {
+    return Object.keys(etat.quiz).filter(function (id) {
+      var m = etat.quiz[id].meilleur;
+      return m.total > 0 && m.score === m.total && App.data.fiche(id);
+    });
+  }
+
+  function signaler() {
+    if (!pret) return;
+    App.bus.emit('progression:maj', Object.freeze({ quizReussis: Object.freeze(quizReussis()) }));
+  }
+
   /* ----------------------------------------------------------------------
      Enregistrement des événements
      ---------------------------------------------------------------------- */
@@ -160,6 +194,7 @@
     }
     enregistrer();
     majLien();
+    signaler();
   }
 
   /* ----------------------------------------------------------------------
@@ -304,12 +339,13 @@
     var groupes = [], index = {};
     App.data.fiches().forEach(function (f) {
       var cle = f.kitab + '-' + f.bab + '-' + f.fasl;
-      if (!index[cle]) { index[cle] = { titre: titreFasl(f), fiches: [] }; groupes.push(index[cle]); }
+      if (!index[cle]) { index[cle] = { cle: cle, titre: titreFasl(f), fiches: [] }; groupes.push(index[cle]); }
       index[cle].fiches.push(f);
     });
 
     var detail = el('section', { class: 'b6-section' }, [el('h2', { class: 'b6-h2', text: 'Détail par faṣl' })]);
     groupes.forEach(function (g) {
+      var aDesDonnees = g.fiches.some(function (f) { return etat.fiches[f.id] || etat.quiz[f.id]; });
       var masailG = g.fiches.filter(function (f) { return f.type !== 'synthese'; });
       var luesG = masailG.filter(function (f) { return etat.fiches[f.id]; }).length;
       var tbody = el('tbody');
@@ -331,7 +367,7 @@
         ]));
       });
       detail.appendChild(el('div', { class: 'b6-groupe' }, [
-        el('h3', { class: 'b6-h3' }, [
+        el('h3', { class: 'b6-h3', 'data-fasl-titre': g.cle, tabindex: '-1' }, [
           el('span', { text: g.titre }),
           masailG.length ? el('span', { class: 'b6-groupe-compte', text: luesG + '/' + masailG.length }) : null
         ]),
@@ -344,7 +380,8 @@
             ])]),
             tbody
           ])
-        ])
+        ]),
+        actionsFasl(g, aDesDonnees)
       ]));
     });
     vueEl.appendChild(detail);
@@ -354,17 +391,47 @@
     if (!confirmation) {
       zone.appendChild(el('p', { class: 'b6-muet', text: 'Supprime les fiches consultées et les scores enregistrés dans ce navigateur.' }));
       var bouton = el('button', { class: 'b6-bouton b6-bouton--secondaire', type: 'button', text: 'Effacer ma progression…' });
-      bouton.addEventListener('click', function () { confirmation = true; rendre(); focaliser('.b6-bouton--danger'); });
+      bouton.addEventListener('click', function () { confirmation = true; confirmationFasl = null; rendre(); focaliser('.b6-effacement .b6-bouton--danger'); });
       zone.appendChild(bouton);
     } else {
       zone.appendChild(el('p', { class: 'b6-message b6-message--alerte', text: 'Confirmez-vous l\'effacement ? Cette action est définitive.' }));
       var oui = el('button', { class: 'b6-bouton b6-bouton--danger', type: 'button', text: 'Oui, tout effacer' });
       var non = el('button', { class: 'b6-bouton b6-bouton--secondaire', type: 'button', text: 'Annuler' });
-      oui.addEventListener('click', function () { effacer(); confirmation = false; majLien(); rendre(); focaliser('#b6-titre'); });
-      non.addEventListener('click', function () { confirmation = false; rendre(); focaliser('.b6-bouton--secondaire'); });
+      oui.addEventListener('click', function () { effacer(); confirmation = false; majLien(); signaler(); rendre(); focaliser('#b6-titre'); });
+      non.addEventListener('click', function () { confirmation = false; rendre(); focaliser('.b6-effacement .b6-bouton--secondaire'); });
       zone.appendChild(el('div', { class: 'b6-boutons' }, [oui, non]));
     }
     vueEl.appendChild(zone);
+  }
+
+  /* Bouton de réinitialisation d'un faṣl, avec confirmation en deux temps (v1.2) */
+  function actionsFasl(g, aDesDonnees) {
+    if (!aDesDonnees) return null;
+    var zone = el('div', { class: 'b6-groupe-actions', 'data-fasl': g.cle });
+    if (confirmationFasl !== g.cle) {
+      var bouton = el('button', { class: 'b6-bouton b6-bouton--secondaire b6-bouton--petit', type: 'button', text: 'Réinitialiser ce faṣl…',
+        'aria-label': 'Réinitialiser la progression du faṣl : ' + g.titre });
+      bouton.addEventListener('click', function () {
+        confirmationFasl = g.cle; confirmation = false; rendre();
+        focaliser('[data-fasl="' + g.cle + '"] .b6-bouton--danger');
+      });
+      zone.appendChild(bouton);
+    } else {
+      zone.appendChild(el('p', { class: 'b6-message b6-message--alerte', text:
+        'Réinitialiser ce faṣl ? Ses fiches redeviennent « non consultées » et tous ses scores de quiz sont effacés. Cette action est définitive.' }));
+      var oui = el('button', { class: 'b6-bouton b6-bouton--danger', type: 'button', text: 'Oui, réinitialiser ce faṣl' });
+      var non = el('button', { class: 'b6-bouton b6-bouton--secondaire', type: 'button', text: 'Annuler' });
+      oui.addEventListener('click', function () {
+        reinitialiserFasl(g.fiches); confirmationFasl = null; majLien(); signaler(); rendre();
+        focaliser('[data-fasl-titre="' + g.cle + '"]');
+      });
+      non.addEventListener('click', function () {
+        confirmationFasl = null; rendre();
+        focaliser('[data-fasl="' + g.cle + '"] .b6-bouton--secondaire');
+      });
+      zone.appendChild(el('div', { class: 'b6-boutons' }, [oui, non]));
+    }
+    return zone;
   }
 
   function focaliser(sel) {
@@ -427,6 +494,7 @@
       emplacement.appendChild(lienEl);
       majLien();
 
+      App.bus.on('app:pret', function () { pret = true; signaler(); });
       App.bus.on('fiche:affichee', function (d) { if (d) noterLecture(d.id); });
       App.bus.on('quiz:termine', noterQuiz);
 
@@ -437,6 +505,7 @@
         if (routeActive) lienEl.setAttribute('aria-current', 'page'); else lienEl.removeAttribute('aria-current');
         if (routeActive) {
           confirmation = false;
+          confirmationFasl = null;
           rendre();
           App.bus.emit('vue:activer', { vue: 'progression' });
           focaliser('#b6-titre');
@@ -448,6 +517,7 @@
         if (ev.key !== CLE && ev.key !== null) return;
         charger();
         majLien();
+        signaler();
         if (routeActive) rendre();
       });
     }

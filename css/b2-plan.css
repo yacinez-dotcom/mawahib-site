@@ -1,4 +1,5 @@
-/* Bloc B2 — Plan — v1.0 — dépendances : variables de css/socle.css (B0 v1.0) — événements émis/écoutés : aucun (feuille de style) */
+/* Bloc B2 — Plan — v1.1 — dépendances : variables de css/socle.css (B0 v1.0) — événements émis/écoutés : aucun (feuille de style) */
+/* v1.1 (2026-12-20) : fiche réussie sans faute en vert, avec coche (.b2-lien--reussi, .b2-reussi, .b2-cache). */
 
 .b2-plan {
   padding: var(--espace-4) var(--espace-3) var(--espace-6);
@@ -136,3 +137,23 @@ a.b2-lien--actif:hover { background: var(--c-accent-doux); }
 }
 .b2-mention--revoir { background: var(--c-alerte-fond); color: var(--c-alerte-texte); }
 .b2-mention--avenir { background: transparent; color: var(--c-texte-doux); border: 1px dashed var(--c-bordure); }
+
+/* --- Fiche réussie sans faute (v1.1) --- */
+.b2-lien--reussi,
+.b2-lien--reussi .b2-num,
+.b2-lien--reussi .b2-titre-ar { color: var(--c-succes); }
+.b2-lien--reussi { border-left-color: var(--c-succes); }
+.b2-lien--reussi.b2-lien--actif { border-left-color: var(--c-succes); }
+.b2-reussi {
+  flex: none;
+  margin-left: auto;
+  color: var(--c-succes);
+  font-weight: 700;
+}
+.b2-cache {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

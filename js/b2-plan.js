@@ -1,4 +1,4 @@
-/* Bloc B2 — Plan — v1.1 — dépendances : B0 Socle v1.0, B1 Routeur v1.0 (adresses #/lecon/<id>) — événements émis : aucun — événements écoutés : route:change */
+/* Bloc B2 — Plan — v1.2 — dépendances : B0 Socle v1.0, B1 Routeur v1.0 (adresses #/lecon/<id>), B6 Progression v1.2 (progression:maj) — événements émis : aucun — événements écoutés : route:change, progression:maj */
 
 /*
  * Affiche, dans la colonne latérale, l'arborescence lue dans App.data.plan() :
@@ -9,6 +9,9 @@
  * - v1.1 (2026-12-06, demande de l'utilisateur) : tous les nœuds sont repliés au départ (les kutub compris) ;
  *   un kitāb qui n'a qu'un seul bāb affiche ses fuṣūl directement, sans le niveau intermédiaire du bāb
  *   (un kitāb à plusieurs abwāb les garde, pour ne pas mélanger leurs fuṣūl).
+ * - v1.2 (2026-12-20, demande de l'utilisateur) : une fiche dont le quiz a été réussi sans faute (meilleur score,
+ *   annoncé par B6 avec « progression:maj ») apparaît en vert, avec une coche « ✓ » (pour ne pas dépendre de la
+ *   seule couleur). Elle redevient normale si B6 ne la compte plus (réinitialisation du faṣl, effacement).
  * Le plan n'est jamais complété à partir des fiches : seul data/plan.js fait foi.
  */
 
@@ -17,6 +20,7 @@
 
   var racine = null;
   var lienActif = null;
+  var reussies = [];   /* identifiants des fiches réussies sans faute, dernière liste reçue de B6 (v1.2) */
 
   function el(tag, attrs, enfants) {
     var n = document.createElement(tag);
@@ -201,12 +205,39 @@
     if (typeof cible.scrollIntoView === 'function') cible.scrollIntoView({ block: 'nearest' });
   }
 
+  /* ----------------------------------------------------------------------
+     Fiches réussies sans faute (v1.2)
+     ---------------------------------------------------------------------- */
+
+  function marqueReussite() {
+    return el('span', { class: 'b2-reussi', title: 'Quiz réussi sans faute' }, [
+      el('span', { 'aria-hidden': 'true', text: '✓' }),
+      el('span', { class: 'b2-cache', text: 'quiz réussi sans faute' })
+    ]);
+  }
+
+  function appliquerReussites() {
+    var ensemble = {};
+    reussies.forEach(function (id) { ensemble[id] = true; });
+    Array.prototype.forEach.call(racine.querySelectorAll('a.b2-lien[data-id]'), function (n) {
+      var ok = ensemble[n.getAttribute('data-id')] === true;
+      var marque = n.querySelector('.b2-reussi');
+      n.classList.toggle('b2-lien--reussi', ok);
+      if (ok && !marque) n.appendChild(marqueReussite());
+      else if (!ok && marque) n.removeChild(marque);
+    });
+  }
+
   App.blocks.Plan = {
     init: function () {
       racine = App.emplacement('b2', 'lateral');
       construire();
       App.bus.on('route:change', function (r) {
         marquer(r && r.nom === 'lecon' && r.params ? r.params.id : null);
+      });
+      App.bus.on('progression:maj', function (d) {
+        reussies = d && Array.isArray(d.quizReussis) ? d.quizReussis.filter(function (id) { return typeof id === 'string'; }) : [];
+        appliquerReussites();
       });
     }
   };
