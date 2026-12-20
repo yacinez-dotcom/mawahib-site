@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.97
+/* Données — Glossaire, partie 3 — v1.98
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -161,7 +161,8 @@
    v1.94 : 4 termes de l’unité 180 (sal-01-14-01 à -01f) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v1.95 : 3 termes de l’unité 181 (sal-01-14-01g à -02b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v1.96 : 2 termes de l’unité 182 (sal-01-14-02c à -04c) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
-   v1.97 : 1 terme de l’unité 183 (sal-01-14-04d à -05) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
+   v1.97 : 1 terme de l’unité 183 (sal-01-14-04d à -05) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
+   v1.98 : 15 termes de l’unité 185 (sal-01-15-01 à -06) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -777,6 +778,22 @@ App.data.ajouterTermes([
   { ar: "وُحْدَانًا", translit: "wouhdânan", def: "Chacun seul : achever la prière sans imam, chaque fidèle pour lui-même." },
   { ar: "عَقْدُ الرُّكُوعِ", translit: "ʿaqdou r-roukoûʿ", def: "L'achèvement de l'inclinaison, c'est-à-dire le moment où l'on s'en redresse complètement (al-Dasūqī)." },
   { ar: "مُبَيَّضَة", translit: "moubayyada", def: "La copie au propre d'un livre ; les commentateurs attribuent au copiste du Mukhtaṣar certains déplacements du texte." },
-  { ar: "تَمَحُّضُ الزِّيَادَةِ", translit: "tamaḥḥoudou z-ziyâda", def: "Le cas où l'erreur dans la prière n'entraîne qu'un ajout, sans aucun manque ; la prosternation d'oubli se fait alors après le salut." }
+  { ar: "تَمَحُّضُ الزِّيَادَةِ", translit: "tamaḥḥoudou z-ziyâda", def: "Le cas où l'erreur dans la prière n'entraîne qu'un ajout, sans aucun manque ; la prosternation d'oubli se fait alors après le salut." },
+  /* Unité 185 */
+  { ar: "اللَّاهِي", translit: "al-lâhî", def: "Celui qui voyage seulement pour se divertir, comme pour la chasse de plaisir ; le raccourcissement lui est réprouvé." },
+  { ar: "بَرِيد", translit: "barîd", def: "Mesure de distance : quatre parasanges (farsakh), soit douze milles ; le voyage du raccourcissement fait quatre barīd (pluriel : بُرُد, bouroud)." },
+  { ar: "فَرْسَخ", translit: "farsakh", def: "Parasange : mesure de distance de trois milles." },
+  { ar: "مَرْحَلَة", translit: "marhala", def: "Étape : une journée de marche ; la distance du raccourcissement fait deux étapes." },
+  { ar: "مِجْذَاف", translit: "mijdhâf", def: "Rame ; au pluriel مَجَاذِيف (majâdhîf)." },
+  { ar: "مَرْسَى", translit: "marsâ", def: "Mouillage, port d'où part le bateau ; on n'y raccourcit pas encore." },
+  { ar: "وَجْهًا وَاحِدًا", translit: "wajhan wâhidan", def: "« D'une seule direction » : formule de l'école pour dire que la distance se compte vers le lieu visé, sans le retour." },
+  { ar: "سُعَاة", translit: "souʿât", def: "Les collecteurs de la zakāt du bétail (Abū ʿImrān) ; on a dit aussi : les pauvres." },
+  { ar: "الدَّائِر", translit: "ad-dâ'ir", def: "Celui qui fait une tournée de villages au lieu d'aller vers un seul lieu." },
+  { ar: "هَائِم", translit: "hâ'im", def: "Celui qui erre sans but précis ; il ne raccourcit pas, même s'il dépasse la distance." },
+  { ar: "أَرْبَعَةُ أَيَّامٍ صِحَاحٍ", translit: "arbaʿatou ayyâmin sihâh", def: "Quatre jours pleins : le séjour dont l'intention oblige le voyageur à compléter ses prières." },
+  { ar: "إِتْمَام", translit: "itmâm", def: "Prier en entier les prières de quatre rakʿa, sans les raccourcir." },
+  { ar: "بَلَدِيّ", translit: "baladiyy", def: "Ici, celui qui prie en entier dans sa ville, qu'il soit citadin ou bédouin (al-Dasūqī, d'après Bn)." },
+  { ar: "الْبَسَاتِينُ الْمَسْكُونَةُ", translit: "al-basâtînou l-maskoûna", def: "Les jardins habités, même une partie de l'année, rattachés à la ville ; on ne raccourcit qu'après les avoir dépassés." },
+  { ar: "اِرْتِفَاق", translit: "irtifâq", def: "Le fait de profiter des commodités d'un lieu (feu, cuisine, pain) ; il rattache des jardins ou un village voisin à la ville." }
 /* FIN-GLOSSAIRE */
 ]);
