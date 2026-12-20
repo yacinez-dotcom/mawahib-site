@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 37 — v37.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 37 — v37.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : fin du faṣl sal-01-14 (le remplacement de l'imām) et synthèse du faṣl ; début du faṣl sal-01-15 (la prière du voyageur).
@@ -7,7 +7,9 @@
            témoins : al-Kharashī et al-ʿAdawī (91/408–410), al-Mawwāq (21611/641–643).
    v37.1 : unité 185 — sal-01-15-01 à -06, début du faṣl sal-01-15, la prière du voyageur (Mawāhib, t. 2, p. 139–144 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 358–360) (2026-12-20) ; n° 1217, 1218 ; témoins : al-Kharashī et al-ʿAdawī (91/410–412),
-           al-Mawwāq (21611/643–649). */
+           al-Mawwāq (21611/643–649).
+   v37.2 : unité 186 — sal-01-15-07 à -12 (Mawāhib, t. 2, p. 144–145 ; al-Dardīr / al-Dasūqī, t. 1, p. 360–361) (2026-12-20) ;
+           n° 1219 ; témoins : al-Kharashī et al-ʿAdawī (91/412–413), al-Mawwāq (21611/649–652). */
 App.data.ajouterFiches([
   /* Unité 183 */
   {
@@ -627,5 +629,316 @@ App.data.ajouterFiches([
     ],
     verification: "verifie"
   }
-  /* FIN-UNITE-185 */
+  /* FIN-UNITE-185 */,
+  /* Unité 186 */
+  {
+    id: "sal-01-15-07",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 7,
+    titre: "Autre interprétation : dépasser trois milles depuis un bourg de jumuʿa",
+    titre_ar: "وَتُؤُوِّلَتْ أَيْضًا عَلَى مُجَاوَزَةِ ثَلَاثَةِ أَمْيَالٍ بِقَرْيَةِ الْجُمُعَةِ",
+    objectif: "Connaître la seconde interprétation de la Mudawwana sur le début du raccourcissement, et savoir qu'elle n'est pas retenue.",
+    matn: "وَتُؤُوِّلَتْ أَيْضًا عَلَى مُجَاوَزَةِ ثَلَاثَةِ أَمْيَالٍ بِقَرْيَةِ الْجُمُعَةِ",
+    regle_pratique: "Selon une seconde interprétation de la Mudawwana, celui qui part d'un bourg où se tient la jumuʿa ne raccourcit qu'après s'en être éloigné de trois milles ; mais l'avis mashhūr, retenu pour la pratique, se contente de dépasser les jardins habités, que le bourg soit de jumuʿa ou non.",
+    qualification: {
+      hukm: "sunna",
+      nature: "shart",
+      effet_si_omis: "Le passage ne précise pas l'effet d'un raccourcissement commencé trop tôt selon l'une ou l'autre interprétation."
+    },
+    explication: "Al-Ḥaṭṭāb : « هَذَا قَوْلٌ ثَانٍ مُقَابِلٌ لِلْأَوَّلِ، وَتُؤُوِّلَتْ الْمُدَوَّنَةُ عَلَى كُلٍّ مِنْهُمَا », comme l'indique « أَيْضًا » ; « لَكِنَّ الْأَوَّلَ هُوَ الْمَشْهُورُ ». Les trois milles se comptent « مِنْ سُورِ الْقَرْيَةِ », comme chez Ibn Bashīr. Al-Dardīr : c'est lire la phrase de la Mudawwana, « بِحَمْلِ قَوْلِهَا حَتَّى يَبْرُزَ عَنْ قَرْيَتِهِ عَلَى مُجَاوَزَةِ الثَّلَاثَةِ فِي قَرْيَتِهَا ». Al-Dasūqī en donne la source : un rapport de Muṭarrif et d'Ibn al-Mājishūn d'après Mālik, « إنْ كَانَتْ قَرْيَةَ جُمُعَةٍ فَلَا يَقْصُرُ الْمُسَافِرُ مِنْهَا حَتَّى يُجَاوِزَ بُيُوتَهَا بِثَلَاثَةِ أَمْيَالٍ », à compter du rempart ou, sans rempart, de la dernière construction. Al-Kharashī donne la raison de cette lecture : « لِأَنَّ حَقِيقَةَ السَّفَرِ فِي هَذَا الْبَابِ وَبَابِ الْجُمُعَةِ سَوَاءٌ ».",
+    aqwal: [
+      { auteur: "Avis mashhūr (par al-Ḥaṭṭāb et al-Kharashī)", avis: "Il suffit de dépasser les jardins habités, bourg de jumuʿa ou non : « لَكِنَّ الْأَوَّلَ هُوَ الْمَشْهُورُ ».", statut: "mashhur" },
+      { auteur: "Muṭarrif et Ibn al-Mājishūn, d'après Mālik (par al-Dasūqī et al-Kharashī) ; avec Ibn Kināna, par Ibn Ḥabīb (par al-Mawwāq)", avis: "Bourg de jumuʿa : « فَلَا يَقْصُرُ الْخَارِجُ عَنْهَا حَتَّى يُجَاوِزَ ثَلَاثَةَ أَمْيَالٍ ».", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Dasūqī, al-Kharashī et al-ʿAdawī)", avis: "Ce rapport explique la Mudawwana ; al-ʿAdawī : « وَهَذَا التَّأْوِيلُ لِابْنِ رُشْدٍ ».", statut: "non_precise" },
+      { auteur: "Al-Bājī et d'autres (par al-Dasūqī et al-Kharashī)", avis: "Ce rapport est un avis distinct de la Mudawwana, qui s'en tient aux jardins.", statut: "non_precise" },
+      { auteur: "Abū ʿUmar (par al-Mawwāq)", avis: "Ne pas raccourcir avant d'avoir dépassé les maisons est l'avis de Mālik et de nombreux savants, rapporté aussi par Ibn al-Qāsim : « وَهُوَ الصَّحِيحُ مِنْ مَذْهَبِهِ ».", statut: "rajih" },
+      { auteur: "Al-Qāḍī ʿAbd al-Wahhāb (par Sanad, cité par al-Ḥaṭṭāb)", avis: "Trois milles dans tous les cas, bourg de jumuʿa ou non.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : c'est le dépassement des jardins habités qui compte (al-Dasūqī : « ثُمَّ اعْلَمْ أَنَّهُ عَلَى الْقَوْلِ الْأَوَّلِ وَهُوَ الْمُعْتَمَدُ » ; « وَالْمُعَوَّلُ عَلَيْهِ أَنَّ هَذِهِ الرِّوَايَةَ مُخَالِفَةٌ لِظَاهِرِ الْمُدَوَّنَةِ »).",
+    tarjih_hattab: "Si l'on suit l'avis des trois milles, ils comptent dans la distance du raccourcissement, comme le pense al-Burzulī : « وَالصَّوَابُ مَا اخْتَارَهُ الْبُرْزُلِيُّ وَغَيْرُهُ، وَهُوَ الَّذِي يَظْهَرُ مِنْ كَلَامِهِمْ » (contre Ibn Nājī).",
+    tanbihat: [
+      "Al-Ḥaṭṭāb (tanbīh 1, d'après Ibn Nājī) : selon le mashhūr, celui qui dépasse les maisons raccourcit, alors que celui qui est à trois milles doit venir à la jumuʿa ; un compagnon d'Ibn Nājī l'explique par l'ajout de ces milles au reste du voyage. Al-Ḥaṭṭāb objecte : « يُشْكِلُ عَلَى هَذَا الْجَوَابِ أَنَّهُ إذَا أَدْرَكَ الْمُسَافِرُ النِّدَاءَ قِبَلَهُ فَإِنَّهُ يَلْزَمُهُ الرُّجُوعُ ».",
+      "Al-Ḥaṭṭāb (tanbīh 2, d'après Ibn Nājī) : selon l'avis des trois milles, comptent-ils dans la distance ? Abū Mahdī : « لَا أَدْرِي » ; al-Burzulī et d'autres : oui ; Ibn Nājī : « وَالصَّوَابُ عِنْدِي عَكْسُهُ ».",
+      "Al-Ḥaṭṭāb (tanbīh 3) : la restriction au bourg de jumuʿa vient d'Ibn Bashīr ; Ibn ʿArafa dit de l'avis général « لَا أَعْرِفُهُ إلَّا لِإِطْلَاقِ الْجَلَّابِ », et al-Ḥaṭṭāb précise que Sanad l'attribue à al-Maʿūna, « كَالْمُسْتَغْرِبِ لَهُ »."
+    ],
+    divergences: [
+      "Point à comparer — compter les trois milles dans la distance : al-Burzulī, et al-Ḥaṭṭāb avec lui (« وَصَوَّبَهُ بَعْضُهُمْ », dit al-Dasūqī) ; Ibn Nājī : non.",
+      "Point à comparer — le bourg de jumuʿa : celui où elle se tient même à certaines époques (ʿAbq, par al-Dasūqī ; al-ʿAdawī) ; Bn (par al-Dasūqī), d'après Ibn Rushd : celui où elle se tient « بِالْفِعْلِ دَائِمًا ».",
+      "Point à comparer — la portée de la divergence : ʿAbq et al-Kharashī la limitent au cas où les trois milles dépassent les jardins ; Bn (par al-Dasūqī) : « بِأَنَّ الْحَقَّ أَنَّ الْخِلَافَ مُطْلَقٌ »."
+    ],
+    exemple: "Amine habite un bourg où se tient la jumuʿa ; les jardins habités s'arrêtent à un mille du rempart. Selon l'avis retenu, il raccourcit dès qu'il les a dépassés ; selon la seconde interprétation, il attendrait d'être à trois milles du rempart.",
+    erreurs_frequentes: [
+      "Croire que l'avis des trois milles est celui de la pratique : l'avis retenu est celui des jardins habités.",
+      "Appliquer les trois milles à un village sans jumuʿa : Khalīl, suivant Ibn Bashīr, les limite au bourg de jumuʿa."
+    ],
+    termes: [
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." },
+      { ar: "قَرْيَةُ الْجُمُعَةِ", translit: "qaryatou l-joumouʿa", def: "Bourg où se tient la prière du vendredi ; pour la seconde interprétation, on ne raccourcit qu'à trois milles de lui." },
+      { ar: "سُور", translit: "soûr", def: "Rempart d'une ville ; on compte à partir de lui la distance de sortie." }
+    ],
+    quiz: [
+      { q: "Selon la seconde interprétation, d'où se comptent les trois milles ?", choix: ["Du rempart du bourg", "De la mosquée", "De la maison du voyageur", "Des champs"], bonne: 0, explication: "« مُعْتَبَرَةٌ مِنْ سُورِ الْقَرْيَةِ »." },
+      { q: "Quel avis est retenu pour savoir quand commence le raccourcissement en quittant un bourg de jumuʿa ?", choix: ["Dépasser trois milles", "Dépasser une journée de marche", "Dépasser les jardins habités", "Dépasser la dernière mosquée"], bonne: 2, explication: "« لَكِنَّ الْأَوَّلَ هُوَ الْمَشْهُورُ » ; al-Dasūqī : « وَهُوَ الْمُعْتَمَدُ »." },
+      { q: "Mise en situation : Amine, selon l'avis des trois milles, se demande s'ils comptent dans les quatre barīd. Quel est l'avis d'al-Ḥaṭṭāb ?", choix: ["Ils ne comptent pas", "Il ne sait pas", "Ils comptent double", "Ils comptent, comme le pense al-Burzulī"], bonne: 3, explication: "« وَالصَّوَابُ مَا اخْتَارَهُ الْبُرْزُلِيُّ وَغَيْرُهُ »." },
+      { q: "Mise en situation : Omar part d'un petit village sans jumuʿa. Les trois milles le concernent-ils, d'après le texte de Khalīl ?", choix: ["Oui, toujours", "Non, Khalīl les limite au bourg de jumuʿa", "Oui, s'il a un rempart", "Seulement le vendredi"], bonne: 1, explication: "« تَقْيِيدُ الْمُصَنِّفِ هَذَا الْقَوْلَ بِقَرْيَةِ الْجُمُعَةِ قَيْدُ ابْنِ بَشِيرٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "144" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib lit « بِقَرْيَةٍ الْجُمُعَةُ » ; le matn suit al-Dardīr et le Mukhtaṣar seul, « بِقَرْيَةِ الْجُمُعَةِ » (n° 1215).",
+      "Attribution : al-Dasūqī donne d'abord à Ibn Rushd l'avis que ce rapport explique la Mudawwana, puis écrit « وَلَيْسَتْ تَفْسِيرًا لَهَا كَمَا قَالَ ابْنُ رُشْدٍ » ; la fiche suit al-Kharashī et al-ʿAdawī (n° 1219).",
+      "Qualification : « sunna » (le raccourcissement), nature « shart » (le début du voyage) ; le passage ne donne pas de terme de qualification.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 360 (Shamela 21604, page 359) ; témoins : al-Kharashī et al-ʿAdawī (91/412) ; al-Mawwāq (21611/649–650)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-08",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 8,
+    titre: "Le nomade : quand il a dépassé son campement",
+    titre_ar: "وَالْعَمُودِيُّ حِلَّتَهُ",
+    objectif: "Savoir à partir de quand le nomade qui vit sous la tente raccourcit.",
+    matn: "وَالْعَمُودِيُّ حِلَّتَهُ",
+    regle_pratique: "Le nomade qui vit sous la tente raccourcit après avoir dépassé toutes les tentes de son campement, même dispersées, si un même nom de tribu ou de lieu les réunit ; sinon, il lui suffit de dépasser les tentes de son propre groupe.",
+    qualification: {
+      hukm: "sunna",
+      nature: "shart",
+      effet_si_omis: "Le passage ne précise pas l'effet d'un raccourcissement commencé trop tôt."
+    },
+    explication: "Al-Ḥaṭṭāb cite un texte, sans en nommer l'auteur, et le dit proche de celui d'Ibn Farḥūn : « وَالْبَدْوِيُّ لَا يَقْصُرُ حَتَّى يُفَارِقَ جَمِيعَ بُيُوتِ الْحَيِّ وَيَبْرُزَ عَنْهَا وَلَوْ كَانَتْ الْبُيُوتُ مُتَفَرِّقَةً » ; si le nom de la tribu et du lieu les réunit, l'espace entre les tentes est comme les places vides d'une ville : « وَيَكُونُ ذَلِكَ فِي حُكْمِ الْفَضَاءِ، وَالرِّحَابُ تَكُونُ بَيْنَ بُنْيَانِ الْبَلَدِ » ; sinon, « جَازَ أَيْ جَازَ الْقَصْرُ، أَيْ إذَا فَارَقَ بُيُوتَ حِلَّتِهِ ». Al-Dardīr : « أَيْ بُيُوتَ حِلَّتِهِ وَلَوْ تَفَرَّقَتْ حَيْثُ جَمَعَهُمْ اسْمُ الْحَيِّ وَالدَّارِ أَوْ الدَّارُ فَقَطْ ». Al-Dasūqī : le nomade est « سَاكِنُ الْبَادِيَةِ سُمِّيَ بِذَلِكَ لِأَنَّهُ يَجْعَلُ بَيْتَهُ عَلَى عُمُدٍ » ; « حِلَّتَهُ بِكَسْرِ الْحَاءِ أَيْ مَحَلَّتُهُ وَهِيَ مَنْزِلُ قَوْمِهِ » ; « الْمُرَادُ بِالْحَيِّ الْقَبِيلَةُ وَالْمُرَادُ بِالدَّارِ الْمَنْزِلُ الَّذِي يَنْزِلُونَ فِيهِ ». Si seul le nom de la tribu les réunit, chaque lieu compte à part, sauf s'ils s'entraident.",
+    aqwal: [
+      { auteur: "Texte cité par al-Ḥaṭṭāb sans nom d'auteur (proche d'Ibn Farḥūn)", avis: "Le nomade dépasse toutes les tentes, même dispersées, si le nom de la tribu et du lieu les réunit ; sinon, les tentes de son campement.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "« فَإِذَا فَارَقَ الْحُلَلَ الَّتِي سَافَرَ عَنْهَا قَصَرَ بِلَا خِلَافٍ فِي الْمَذْهَبِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il dépasse les tentes de son campement, même dispersées, quand le nom de la tribu et du lieu, ou du lieu seul, les réunit (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : si le nom du lieu les réunit sans celui de la tribu, c'est comme s'ils étaient réunis par les deux, « كَمَا هُوَ الظَّاهِرُ » ; si seul le nom de la tribu les réunit, chaque lieu compte à part, sauf s'ils s'entraident.",
+      "Al-ʿAdawī : le nom « عَمُودِيّ » vient de ce qu'il dresse sa demeure sur des piquets ; pour « حِلَّة », al-Mawwāq cite al-Ṣiḥāḥ : « وَالْمَحَلَّةُ مَنْزِلُ الْقَوْمِ »."
+    ],
+    divergences: [
+      "Point à comparer — le sens de « الْحَيّ ». Al-Dasūqī : la tribu ; al-ʿAdawī (d'après le commentateur de Tt) : « كَوْنُهُمْ مُجْتَمَعِينَ فِي مَوْضِعٍ وَاحِدٍ وَلَوْ مِنْ قَبَائِلَ شَتَّى », « فَعَلَى هَذَا اسْمُ الْحَيِّ وَالدَّارِ شَيْءٌ وَاحِدٌ »."
+    ],
+    exemple: "La famille de Hassan vit sous la tente, dans un campement de sa tribu dont les tentes sont dispersées sur un même lieu. Partant pour un long voyage, il ne raccourcit qu'après avoir dépassé toutes les tentes du campement.",
+    erreurs_frequentes: [
+      "Raccourcir dès qu'on quitte sa propre tente alors que le campement réuni continue.",
+      "Croire que des tentes dispersées ne forment pas un même campement : l'espace entre elles compte comme les places vides d'une ville."
+    ],
+    termes: [
+      { ar: "عَمُودِيّ", translit: "ʿamoûdiyy", def: "Nomade qui vit sous la tente, nommé ainsi parce qu'il dresse sa demeure sur des piquets (عُمُد)." },
+      { ar: "حِلَّة", translit: "hilla", def: "Campement : le lieu où un groupe de nomades a planté ses tentes (pluriel : حُلَل, houlal)." },
+      { ar: "اسْمُ الْحَيِّ وَالدَّارِ", translit: "ismou l-hayyi wa d-dâr", def: "Le nom de la tribu et du lieu de campement : ce qui fait d'un ensemble de tentes un seul campement." }
+    ],
+    quiz: [
+      { q: "Qui est le « عَمُودِيّ » ?", choix: ["Le nomade qui vit sous la tente", "Le citadin", "Le marin", "Le berger qui erre sans but"], bonne: 0, explication: "« سَاكِنُ الْبَادِيَةِ سُمِّيَ بِذَلِكَ لِأَنَّهُ يَجْعَلُ بَيْتَهُ عَلَى عُمُدٍ »." },
+      { q: "Mise en situation : le campement de Hassan est fait de tentes dispersées que réunissent le nom de sa tribu et le lieu. Quand raccourcit-il ?", choix: ["Dès qu'il quitte sa tente", "Après trois milles", "Jamais", "Après avoir dépassé toutes les tentes du campement"], bonne: 3, explication: "« لَا يَقْصُرُ حَتَّى يُفَارِقَ جَمِيعَ بُيُوتِ الْحَيِّ »." },
+      { q: "Si aucun nom de tribu ni de lieu ne réunit les tentes, que doit-il dépasser ?", choix: ["Toutes les tentes de la région", "Trois milles", "Les tentes de son propre campement", "Rien"], bonne: 2, explication: "« أَيْ إذَا فَارَقَ بُيُوتَ حِلَّتِهِ »." },
+      { q: "Pourquoi des tentes dispersées comptent-elles comme un tout ?", choix: ["Parce qu'elles sont nombreuses", "Parce que l'espace entre elles est comme les places vides d'une ville", "Parce que la tribu le décide", "Parce qu'elles ont un rempart"], bonne: 1, explication: "« وَيَكُونُ ذَلِكَ فِي حُكْمِ الْفَضَاءِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "144" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib lit « حِلَّتُهُ » ; le matn suit al-Dardīr et al-Kharashī, « حِلَّتَهُ » (n° 1215).",
+      "Attribution : al-Ḥaṭṭāb cite le texte sur le nomade jusqu'à « انْتَهَى » sans en nommer l'auteur ; le nom d'Ibn Farḥūn est collé au lemme suivant (« فَرْحُونٍص »).",
+      "Qualification : « sunna » (le raccourcissement), nature « shart » (le début du voyage) ; le passage ne donne pas de terme de qualification.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 360 (Shamela 21604, page 359) ; témoins : al-Kharashī et al-ʿAdawī (91/412) ; al-Mawwāq (21611/650)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-09",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 9,
+    titre: "Les autres : quand ils se sont séparés de leur lieu",
+    titre_ar: "وَانْفَصَلَ غَيْرُهُمَا",
+    objectif: "Savoir quand raccourcit celui qui n'est ni citadin ni nomade.",
+    matn: "وَانْفَصَلَ غَيْرُهُمَا",
+    regle_pratique: "Celui qui n'est ni citadin ni nomade (habitant des montagnes, de huttes, d'une maison isolée, ou d'un village sans maisons ni jardins rattachés) raccourcit dès qu'il a quitté son lieu, en dépassant pour un village ses maisons et les constructions en ruine qui le bordent.",
+    qualification: {
+      hukm: "sunna",
+      nature: "shart",
+      effet_si_omis: "Le passage ne précise pas l'effet d'un raccourcissement commencé trop tôt."
+    },
+    explication: "Al-Ḥaṭṭāb, d'après at-Tawḍīḥ : « كَالسَّاكِنِينَ فِي الْجِبَالِ وَالْأَخْصَاصِ نَحْوِ رَابِغٍ بِطَرِيقِ مَكَّةَ وَشِبْهِهِ، وَكَذَلِكَ الدُّورُ الْمُنْفَرِدَةُ ». Al-Dardīr : « كَسَاكِنِ الْجِبَالِ وَقَرْيَةٍ لَا بَسَاتِينَ بِهَا مُتَّصِلَةً ». Al-Dasūqī : l'habitant d'un tel village raccourcit après en avoir dépassé les maisons « وَالْأَبْنِيَةَ الْخَرَابَ الَّتِي فِي طَرَفِهَا » ; « وَكَذَلِكَ سَاكِنُ الْبَسَاتِينِ يَقْصُرُ بِمُجَرَّدِ انْفِصَالِهِ عَنْ مَسْكَنِهِ ». Al-Kharashī : l'habitant d'un village sans maisons ni jardins rattachés, « فَإِنَّهُ لَا يَقْصُرُ حَتَّى يَنْفَصِلَ عَنْ قَرْيَتِهِ ».",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Village sans jumuʿa ni constructions rattachées : « قَصَرَ إذَا جَاوَزَ بُيُوتَ الْقَرْيَةِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il raccourcit dès qu'il s'est séparé de son lieu (al-Dardīr ; al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb (farʿ, d'après al-Ṭirāz) : ceux qui habitent en travers d'une vallée dont les flancs leur servent de rempart : « اُعْتُبِرَ الْبُرُوزُ عَنْ عَرْضِهِ وَلَا يَلْزَمُ الْبُرُوزُ عَنْ طُولِهِ » ; si la vallée est large et qu'ils n'en occupent qu'une partie, on regarde les maisons, non la vallée. Al-Ḥaṭṭāb en tire l'explication de Dhū Ṭuwā : « لِأَنَّهَا مَعَ مَكَّةَ كَالْبَلَدِ الْوَاحِدِ ».",
+      "Al-Ḥaṭṭāb (farʿ, d'après al-Ṭirāz) : une ville traversée par un fleuve, comme Bagdad : celui qui part d'une rive « لَمْ يَقْصُرْ حَتَّى يُجَاوِزَ الْجَانِبَ الْآخَرَ », car le fleuve fait partie de la ville."
+    ],
+    divergences: [],
+    exemple: "Youssef habite une ferme isolée dans la montagne. Partant pour un long voyage, il raccourcit dès qu'il a quitté sa maison.",
+    erreurs_frequentes: [
+      "Attendre, pour une maison isolée, d'avoir dépassé le village le plus proche.",
+      "Oublier, pour un village, les constructions en ruine qui le bordent."
+    ],
+    termes: [
+      { ar: "أَخْصَاص", translit: "akhsâs", def: "Huttes (pluriel de خُصّ, khouss), faites de branchages ou de roseaux." },
+      { ar: "الدُّورُ الْمُنْفَرِدَةُ", translit: "ad-doûrou l-mounfarida", def: "Les maisons isolées ; leur habitant raccourcit dès qu'il les a quittées." }
+    ],
+    quiz: [
+      { q: "Qui sont « غَيْرُهُمَا » dans le texte de Khalīl ?", choix: ["Les femmes et les enfants", "Les marins", "Ceux qui ne sont ni citadins ni nomades, comme l'habitant des montagnes", "Les commerçants"], bonne: 2, explication: "« كَالسَّاكِنِينَ فِي الْجِبَالِ وَالْأَخْصَاصِ »." },
+      { q: "Mise en situation : Youssef vit dans une maison isolée. Quand raccourcit-il ?", choix: ["Dès qu'il a quitté sa maison", "Après trois milles", "Après avoir dépassé le village voisin", "Après une journée de marche"], bonne: 0, explication: "« وَكَذَلِكَ الدُّورُ الْمُنْفَرِدَةُ »." },
+      { q: "Mise en situation : Nabil vit dans une vallée dont les flancs servent de rempart à son village. Que doit-il dépasser ?", choix: ["Toute la longueur de la vallée", "La largeur de la vallée", "Rien", "Trois milles"], bonne: 1, explication: "« اُعْتُبِرَ الْبُرُوزُ عَنْ عَرْضِهِ وَلَا يَلْزَمُ الْبُرُوزُ عَنْ طُولِهِ »." },
+      { q: "Une ville est traversée par un fleuve, comme Bagdad. Celui qui part d'une rive…", choix: ["raccourcit dès la rive", "raccourcit au milieu du fleuve", "ne raccourcit pas du tout", "ne raccourcit qu'après avoir dépassé l'autre rive"], bonne: 3, explication: "« لَمْ يَقْصُرْ حَتَّى يُجَاوِزَ الْجَانِبَ الْآخَرَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "144-145" },
+    alertes: [
+      "Qualification : « sunna » (le raccourcissement), nature « shart » (le début du voyage) ; le passage ne donne pas de terme de qualification.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 360 (Shamela 21604, page 359) ; témoins : al-Kharashī et al-ʿAdawī (91/412) ; al-Mawwāq (21611/650–651)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-10",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 10,
+    titre: "Ce qui se raccourcit : les prières de quatre rakʿa faites à leur heure",
+    titre_ar: "قَصْرُ رُبَاعِيَّةٍ وَقْتِيَّةٍ",
+    objectif: "Savoir quelles prières on raccourcit, comment, et à quelle condition de temps.",
+    matn: "قَصْرُ رُبَاعِيَّةٍ وَقْتِيَّةٍ",
+    regle_pratique: "Seules les prières de quatre rakʿa (ẓuhr, ʿaṣr, ʿishāʾ) se raccourcissent, à deux rakʿa avec la Fātiḥa et une sourate dans chacune ; le ṣubḥ et le maghrib ne se raccourcissent pas ; celui qui part alors que le temps d'une prière dure encore, même le temps de nécessité, la raccourcit.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas l'effet d'une prière de quatre rakʿa faite en entier par le voyageur."
+    },
+    explication: "Al-Ḥaṭṭāb : « فَيُصَلِّي الظُّهْرَ وَالْعَصْرَ وَالْعِشَاءَ رَكْعَتَيْنِ رَكْعَتَيْنِ يَقْرَأُ فِي كُلِّ رَكْعَةٍ الْفَاتِحَةَ وَسُورَةً », comme le disent at-Tawḍīḥ, al-Bisāṭī et Ibn al-Furāt. Al-Dardīr : « قَصْرُ رُبَاعِيَّةٍ » est le sujet de « سُنَّ », « لَا صُبْحٍ وَمَغْرِبٍ » ; « (وَقْتِيَّةٍ) أَيْ سَافَرَ فِي وَقْتِهَا وَلَوْ الضَّرُورِيِّ ». Ainsi, « فَيَقْصُرُ الظُّهْرَيْنِ مَنْ عَدَّى الْبَسَاتِينَ قَبْلَ الْغُرُوبِ بِثَلَاثِ رَكَعَاتٍ فَأَكْثَرَ وَلَوْ أَخَّرَهُمَا عَمْدًا » ; « وَلِرَكْعَتَيْنِ أَوْ رَكْعَةٍ صَلَّى الْعَصْرَ فَقَطْ سَفَرِيَّةً ». Al-Kharashī ajoute : « وَتَرَتَّبَتْ الظُّهْرُ حَضَرِيَّةً » ; les prières de trois et de deux rakʿa « فَإِنَّهُمَا لَا يُقْصَرَانِ اتِّفَاقًا ».",
+    aqwal: [
+      { auteur: "At-Tawḍīḥ, al-Bisāṭī et Ibn al-Furāt (par al-Ḥaṭṭāb)", avis: "Une sourate après la Fātiḥa dans chacune des deux rakʿa de la prière raccourcie.", statut: "non_precise" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "« مَحَلُّ الْقَصْرِ كُلُّ صَلَاةٍ رُبَاعِيَّةٍ مُؤَدَّاةٍ فِي السَّفَرِ، أَوْ مُقْتَضِيَةٍ لِفَوَاتِهَا فِيهِ ».", statut: "non_precise" },
+      { auteur: "Accord rapporté par al-Kharashī", avis: "Les prières de trois et de deux rakʿa ne se raccourcissent pas : « لَا يُقْصَرَانِ اتِّفَاقًا ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on raccourcit le ẓuhr, le ʿaṣr et la ʿishāʾ, à condition de voyager dans leur temps, même le temps de nécessité (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb (farʿ) : « وَيَجْهَرُ فِي الرَّكْعَتَيْنِ مَعًا فِي الْعِشَاءِ », comme le dit al-Maʿūna.",
+      "Al-Ḥaṭṭāb : Ibn ʿAskar (al-ʿUmda) et al-Irshād placent la sourate dans toutes les rakʿa sauf les deux dernières d'une prière de quatre et la troisième du maghrib ; la prière raccourcie n'a donc que des rakʿa avec sourate.",
+      "Al-Kharashī : « وَلَوْ عَبَّرَ بِحَاضِرَةٍ لَكَانَ أَوْلَى », car la prière manquée a aussi un temps ; al-Dasūqī et al-ʿAdawī répondent : « إلَّا أَنْ يُقَالَ الْوَقْتُ إذَا أُطْلِقَ إنَّمَا يَنْصَرِفُ لِوَقْتِ الْأَدَاءِ »."
+    ],
+    divergences: [],
+    exemple: "Ali dépasse les jardins de sa ville alors qu'il reste, avant le coucher du soleil, le temps de trois rakʿa ou plus, et il n'a prié ni le ẓuhr ni le ʿaṣr : il les prie tous deux en voyageur, à deux rakʿa. S'il ne restait que le temps d'une ou deux rakʿa, il prierait le ʿaṣr à deux rakʿa et le ẓuhr à quatre.",
+    erreurs_frequentes: [
+      "Raccourcir le maghrib ou le ṣubḥ.",
+      "Ne lire que la Fātiḥa dans les deux rakʿa de la prière raccourcie.",
+      "Croire qu'on ne raccourcit pas une prière retardée exprès jusqu'au temps de nécessité."
+    ],
+    termes: [
+      { ar: "رُبَاعِيَّة", translit: "roubâʿiyya", def: "Prière de quatre rakʿa : ẓuhr, ʿaṣr et ʿishāʾ ; ce sont les seules qu'on raccourcit." },
+      { ar: "وَقْتِيَّة", translit: "waqtiyya", def: "Prière dont le temps dure encore, par opposition à la prière manquée ; al-Kharashī aurait préféré le mot حَاضِرَة." },
+      { ar: "الْوَقْتُ الضَّرُورِيُّ", translit: "al-waqtou d-darouriyy", def: "Le temps de nécessité : la partie du temps d'une prière qui suit le temps choisi ; on n'y retarde la prière que pour une excuse." },
+      { ar: "الظُّهْرَانِ", translit: "az-zouhrâni", def: "« Les deux ẓuhr » : le ẓuhr et le ʿaṣr, nommés ensemble par extension (taghlîb)." },
+      { ar: "سَفَرِيَّة", translit: "safariyya", def: "Prière de voyage, raccourcie à deux rakʿas." },
+      { ar: "حَضَرِيَّة", translit: "hadariyya", def: "Prière de chez soi, faite complète." }
+    ],
+    quiz: [
+      { q: "Quelles prières se raccourcissent ?", choix: ["Toutes les prières", "Le ẓuhr, le ʿaṣr et la ʿishāʾ", "Le maghrib et la ʿishāʾ", "Le ṣubḥ seulement"], bonne: 1, explication: "« قَصْرُ رُبَاعِيَّةٍ » … « لَا صُبْحٍ وَمَغْرِبٍ »." },
+      { q: "Que lit-on dans chacune des deux rakʿa d'une prière raccourcie ?", choix: ["Rien", "La Fātiḥa seulement", "La Fātiḥa et une sourate", "Une sourate seulement"], bonne: 2, explication: "« يَقْرَأُ فِي كُلِّ رَكْعَةٍ الْفَاتِحَةَ وَسُورَةً »." },
+      { q: "Mise en situation : Ali dépasse les jardins de sa ville alors qu'il ne reste, avant le coucher du soleil, que le temps de deux rakʿa ; il n'a prié ni le ẓuhr ni le ʿaṣr. Que fait-il ?", choix: ["Il raccourcit les deux", "Il prie les deux en entier", "Il ne les prie pas", "Il prie le ʿaṣr à deux rakʿa et le ẓuhr à quatre"], bonne: 3, explication: "« وَلِرَكْعَتَيْنِ أَوْ رَكْعَةٍ صَلَّى الْعَصْرَ فَقَطْ سَفَرِيَّةً » ; al-Kharashī : « وَتَرَتَّبَتْ الظُّهْرُ حَضَرِيَّةً »." },
+      { q: "Mise en situation : Samy a retardé exprès le ẓuhr et le ʿaṣr ; il part quand il reste, avant le coucher du soleil, le temps de trois rakʿa. Que fait-il ?", choix: ["Il raccourcit les deux", "Il les prie en entier", "Il raccourcit seulement le ʿaṣr", "Il les reporte au lendemain"], bonne: 0, explication: "« بِثَلَاثِ رَكَعَاتٍ فَأَكْثَرَ وَلَوْ أَخَّرَهُمَا عَمْدًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "145" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib ne cite que « قَصْرُ رُبَاعِيَّةٍ » ; « وَقْتِيَّةٍ » est complété d'après al-Dardīr, al-Kharashī et le Mukhtaṣar seul ; al-Ḥaṭṭāb ne commente pas ce mot.",
+      "Qualification : « sunna » (« قَصْرُ رُبَاعِيَّةٍ » est le sujet de « سُنَّ ») ; nature « autre » : le segment dit quelles prières se raccourcissent.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 360–361 (Shamela 21604, pages 359–360) ; témoins : al-Kharashī et al-ʿAdawī (91/412–413) ; al-Mawwāq (21611/651)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-11",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 11,
+    titre: "Ou la prière de quatre rakʿa manquée en voyage",
+    titre_ar: "أَوْ فَائِتَةٍ فِيهِ",
+    objectif: "Savoir comment rattraper une prière manquée en voyage, ou manquée chez soi.",
+    matn: "أَوْ فَائِتَةٍ فِيهِ",
+    regle_pratique: "Une prière de quatre rakʿa manquée pendant le voyage se rattrape à deux rakʿa, même une fois rentré chez soi ; une prière manquée chez soi se rattrape à quatre rakʿa, même en voyage.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Al-Ḥaṭṭāb (al-Lakhmī) : celui qui rattrape à quatre rakʿa une prière manquée en voyage, « يُجْزِئُهُ؛ لِأَنَّهَا صَلَاةٌ مَنْسِيَّةٌ » ; al-ʿAdawī : « وَلَوْ صَلَّاهَا تَامَّةً أَجْزَأَ وَلَا إعَادَةَ »."
+    },
+    explication: "Al-Ḥaṭṭāb : « أَيْ فِي السَّفَرِ، وَسَوَاءٌ قَضَاهَا فِي السَّفَرِ أَوْ فِي الْحَضَرِ قَالَهُ فِي الْمُدَوَّنَةِ ». Al-Dardīr : « وَلَوْ أَدَّاهَا فِي الْحَضَرِ وَلَا فَائِتَةَ فِي الْحَضَرِ فَحَضَرِيَّةٌ وَلَوْ أَدَّاهَا بِسَفَرٍ ». Al-Mawwāq cite la Mudawwana : celui qui se souvient chez lui d'une prière de voyage dont le temps est passé, « صَلَّاهَا رَكْعَتَيْنِ كَمَا كَانَ وَجَبَتْ عَلَيْهِ » ; et pour une prière de chez soi rappelée en voyage, « صَلَّى أَرْبَعًا كَمَا كَانَتْ وَجَبَتْ عَلَيْهِ ». Al-Kharashī : « أَيْ، أَوْ رُبَاعِيَّةٌ فَائِتَةٌ فِيهِ ».",
+    aqwal: [
+      { auteur: "Mālik (al-Mudawwana, par al-Ḥaṭṭāb et al-Mawwāq)", avis: "La prière manquée en voyage se rattrape à deux rakʿa, qu'on la rattrape en voyage ou chez soi.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (cité par Abū Ibrāhīm, d'après Ibn Nājī)", avis: "On regarde le moment où l'on s'en souvient : « وَقِيلَ يُنْظَرُ إلَى وَقْتِ الذِّكْرِ » ; Ibn Nājī : « لَا أَعْرِفُهُ ».", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Rattrapée à quatre rakʿa, elle est valable : « يُجْزِئُهُ؛ لِأَنَّهَا صَلَاةٌ مَنْسِيَّةٌ », son temps étant sorti.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la prière manquée en voyage se rattrape à deux rakʿa, même chez soi, et celle manquée chez soi à quatre, même en voyage (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite Ibn Nājī, qui ne connaît pas l'avis selon lequel on regarde le moment où l'on se souvient de la prière."
+    ],
+    divergences: [],
+    exemple: "Pendant un voyage, Bilal oublie la ʿishāʾ et ne s'en souvient qu'une fois rentré chez lui : il la rattrape à deux rakʿa. À l'inverse, un ẓuhr dont le temps est sorti chez lui, avant son départ, se rattrape à quatre rakʿa, même en voyage.",
+    erreurs_frequentes: [
+      "Rattraper à quatre rakʿa, une fois rentré, une prière manquée en voyage, en croyant que c'est obligatoire.",
+      "Rattraper à deux rakʿa, en voyage, une prière manquée chez soi."
+    ],
+    termes: [
+      { ar: "فَائِتَة", translit: "fâ'ita", def: "Prière manquée, rattrapée après son temps." },
+      { ar: "قَضَاء", translit: "qadâ'", def: "Rattrapage : faire la prière après la sortie de son temps." }
+    ],
+    quiz: [
+      { q: "Une prière de quatre rakʿa manquée en voyage, rattrapée à la maison, se prie…", choix: ["à quatre rakʿa", "à trois rakʿa", "comme on veut", "à deux rakʿa"], bonne: 3, explication: "« وَسَوَاءٌ قَضَاهَا فِي السَّفَرِ أَوْ فِي الْحَضَرِ »." },
+      { q: "Mise en situation : Karim a manqué le ẓuhr chez lui ; il le rattrape pendant un voyage. Combien de rakʿa ?", choix: ["Quatre", "Deux", "Trois", "Une"], bonne: 0, explication: "« وَلَا فَائِتَةَ فِي الْحَضَرِ فَحَضَرِيَّةٌ وَلَوْ أَدَّاهَا بِسَفَرٍ »." },
+      { q: "Que dit al-Lakhmī de celui qui rattrape à quatre rakʿa une prière manquée en voyage ?", choix: ["Elle est nulle", "Il la refait à deux", "Elle est valable", "Il fait la prosternation d'oubli"], bonne: 2, explication: "« يُجْزِئُهُ؛ لِأَنَّهَا صَلَاةٌ مَنْسِيَّةٌ »." },
+      { q: "Ibn Nājī connaît-il l'avis selon lequel on regarde le moment où l'on se souvient de la prière ?", choix: ["Oui, c'est le mashhūr", "Non, il dit ne pas le connaître", "Oui, c'est l'avis de Mālik", "Oui, c'est l'avis retenu"], bonne: 1, explication: "« وَقِيلَ يُنْظَرُ إلَى وَقْتِ الذِّكْرِ لَا أَعْرِفُهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "145" },
+    alertes: [
+      "Texte : al-Dardīr et al-Kharashī lisent « فَائِتَةً » ; le matn garde la leçon du « ص », « فَائِتَةٍ » (n° 1215).",
+      "Texte : dans Mawāhib, la fin de la phrase d'al-Lakhmī est collée au lemme suivant (« وَقْتُهَاص ») ; la citation s'arrête avant.",
+      "Qualification : « sunna » (le raccourcissement de la prière manquée en voyage) ; nature « autre ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 360 (Shamela 21604, page 359) ; témoins : al-Kharashī et al-ʿAdawī (91/412–413) ; al-Mawwāq (21611/651)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-12",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 12,
+    titre: "Même le marin qui voyage avec sa famille",
+    titre_ar: "وَإِنْ نُوتِيًّا بِأَهْلِهِ",
+    objectif: "Savoir que le marin qui vit sur son bateau avec sa famille raccourcit comme tout voyageur.",
+    matn: "وَإِنْ نُوتِيًّا بِأَهْلِهِ",
+    regle_pratique: "Le marin qui voyage sur son bateau avec sa famille et ses biens raccourcit comme tout voyageur, s'il remplit les conditions du raccourcissement.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet particulier."
+    },
+    explication: "Al-Ḥaṭṭāb : « هَذَا مَذْهَبُ مَالِكٍ وَالشَّافِعِيِّ وَجَمَاعَةٍ » ; Aḥmad b. Ḥanbal est d'avis contraire, « وَاحْتَجَّ بِأَنَّهُ مُقِيمٌ فِي مَسْكَنِهِ وَمَالِهِ ». La majorité des juristes s'appuie sur le ḥadīth « إنَّ اللَّهَ وَضَعَ عَنْ الْمُسَافِرِ الصَّوْمَ وَشَطْرَ الصَّلَاةِ », et sur celui d'Ibn ʿAbbās dans Muslim : « فُرِضَتْ الصَّلَاةُ عَلَى لِسَانِ نَبِيِّكُمْ فِي الْحَضَرِ أَرْبَعًا، وَفِي السَّفَرِ رَكْعَتَيْنِ ». Ibn Wahb rapporte que Sālim b. ʿAbd Allāh b. ʿUmar, interrogé sur celui qui part en bateau avec sa famille, ses biens et ses volailles, répondit : « إذَا خَرَجَ فَلْيَقْصُرْ الصَّلَاةَ ». Al-Ṭirāz : « وَكَوْنُ أَهْلِهِ مَعَهُ وَمَتَاعِهِ لَا يَمْنَعُهُ مِنْ التَّرَخُّصِ بِالسَّفَرِ كَالْجَمَّالِ ». Al-Dardīr : le marin, « أَيْ خَادِمَ سَفِينَةٍ ». Al-Kharashī : Khalīl le nomme parce qu'on pourrait croire qu'il ne raccourcit pas, « لِأَنَّ الْمَرْكَبَ صَارَتْ لَهُ كَالدَّارِ ».",
+    aqwal: [
+      { auteur: "Mālik, al-Shāfiʿī et un groupe (par al-Ḥaṭṭāb) ; al-Mudawwana (par al-Mawwāq)", avis: "Le marin raccourcit, « وَإِنْ » … « كَانَ مَعَهُمْ الْأَهْلُ وَالْوَلَدُ ».", statut: "non_precise" },
+      { auteur: "Aḥmad b. Ḥanbal (par al-Ḥaṭṭāb, al-Dasūqī et al-Kharashī)", avis: "Il ne raccourcit pas, car il réside dans sa demeure et ses biens.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : le marin raccourcit, même avec sa famille (al-Dardīr ; al-Dasūqī : « خِلَافًا لِلْإِمَامِ أَحْمَدَ بْنِ حَنْبَلٍ »).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : « وَأَحْرَى غَيْرُ النُّوتِيِّ إذَا سَافَرَ بِأَهْلِهِ », et le marin sans sa famille ; « فَالْمُصَنِّفُ نَصَّ عَلَى الْمُتَوَهِّمِ ».",
+      "Al-Ḥaṭṭāb (d'après Ibn Nājī) : son shaykh en a tiré que les Bédouins, « أَنَّ الْعَرَبَ إذَا سَافَرُوا بِأَهْلِهِمْ وَأَوْلَادِهِمْ السَّفَرَ الطَّوِيلَ الْمَعْزُومِ أَنَّهُمْ يَقْصُرُونَ », et il l'a donné en avis plusieurs fois."
+    ],
+    divergences: [],
+    exemple: "Ridha, marin, vit sur son bateau avec sa femme et ses enfants. Quand il part pour une traversée qui atteint la distance, il raccourcit, même si sa famille et ses biens sont avec lui.",
+    erreurs_frequentes: [
+      "Croire que le marin ne raccourcit pas parce que son bateau est sa maison.",
+      "Croire que voyager avec sa famille empêche de raccourcir."
+    ],
+    termes: [
+      { ar: "نُوتِيّ", translit: "noûtiyy", def: "Marin : celui qui sert sur un bateau (pluriel : نَوَاتِيَّة, nawâtiyya)." },
+      { ar: "جَمَّال", translit: "jammâl", def: "Chamelier, conducteur de chameaux ; il voyage avec ses bêtes et raccourcit comme tout voyageur." }
+    ],
+    quiz: [
+      { q: "Le marin qui voyage sur son bateau avec sa famille raccourcit-il ?", choix: ["Non, car son bateau est sa maison", "Seulement sans sa famille", "Oui, comme tout voyageur", "Seulement par mer calme"], bonne: 2, explication: "« هَذَا مَذْهَبُ مَالِكٍ وَالشَّافِعِيِّ وَجَمَاعَةٍ »." },
+      { q: "Quel savant, cité par al-Ḥaṭṭāb, est d'avis que ce marin ne raccourcit pas ?", choix: ["Mālik", "Aḥmad b. Ḥanbal", "Al-Shāfiʿī", "Ibn al-Qāsim"], bonne: 1, explication: "« وَقَالَ ابْنُ حَنْبَلٍ لَا يَقْصُرُ »." },
+      { q: "Pourquoi Khalīl mentionne-t-il le marin avec sa famille ?", choix: ["Parce que c'est le seul qui raccourcit", "Parce qu'il est dispensé de prière", "Parce qu'il fait la jumuʿa à bord", "Parce qu'on pourrait croire qu'il ne raccourcit pas, son bateau étant comme sa maison"], bonne: 3, explication: "« فَالْمُصَنِّفُ نَصَّ عَلَى الْمُتَوَهِّمِ » ; « لِأَنَّ الْمَرْكَبَ صَارَتْ لَهُ كَالدَّارِ »." },
+      { q: "Mise en situation : des Bédouins partent avec leurs familles et leurs enfants pour un long voyage décidé. Que dit le shaykh d'Ibn Nājī ?", choix: ["Ils raccourcissent", "Ils complètent", "Seuls les hommes raccourcissent", "Ils raccourcissent au retour seulement"], bonne: 0, explication: "« أَنَّهُمْ يَقْصُرُونَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "145" },
+    alertes: [
+      "Texte : dans Mawāhib, la fin de la phrase d'Ibn Nājī est collée au lemme suivant (« بَيِّنَةٍص ») ; elle n'est pas citée.",
+      "Qualification : « sunna » (le raccourcissement) ; nature « autre ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 361 (Shamela 21604, page 360) ; témoins : al-Kharashī et al-ʿAdawī (91/413) ; al-Mawwāq (21611/651–652)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-186 */
 ]);

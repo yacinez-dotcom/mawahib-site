@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.98
+/* Données — Glossaire, partie 3 — v1.99
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -162,7 +162,8 @@
    v1.95 : 3 termes de l’unité 181 (sal-01-14-01g à -02b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v1.96 : 2 termes de l’unité 182 (sal-01-14-02c à -04c) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v1.97 : 1 terme de l’unité 183 (sal-01-14-04d à -05) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
-   v1.98 : 15 termes de l’unité 185 (sal-01-15-01 à -06) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
+   v1.98 : 15 termes de l’unité 185 (sal-01-15-01 à -06) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
+   v1.99 : 11 termes de l’unité 186 (sal-01-15-07 à -12) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -794,6 +795,18 @@ App.data.ajouterTermes([
   { ar: "إِتْمَام", translit: "itmâm", def: "Prier en entier les prières de quatre rakʿa, sans les raccourcir." },
   { ar: "بَلَدِيّ", translit: "baladiyy", def: "Ici, celui qui prie en entier dans sa ville, qu'il soit citadin ou bédouin (al-Dasūqī, d'après Bn)." },
   { ar: "الْبَسَاتِينُ الْمَسْكُونَةُ", translit: "al-basâtînou l-maskoûna", def: "Les jardins habités, même une partie de l'année, rattachés à la ville ; on ne raccourcit qu'après les avoir dépassés." },
-  { ar: "اِرْتِفَاق", translit: "irtifâq", def: "Le fait de profiter des commodités d'un lieu (feu, cuisine, pain) ; il rattache des jardins ou un village voisin à la ville." }
+  { ar: "اِرْتِفَاق", translit: "irtifâq", def: "Le fait de profiter des commodités d'un lieu (feu, cuisine, pain) ; il rattache des jardins ou un village voisin à la ville." },
+  /* Unité 186 */
+  { ar: "قَرْيَةُ الْجُمُعَةِ", translit: "qaryatou l-joumouʿa", def: "Bourg où se tient la prière du vendredi ; pour la seconde interprétation, on ne raccourcit qu'à trois milles de lui." },
+  { ar: "سُور", translit: "soûr", def: "Rempart d'une ville ; on compte à partir de lui la distance de sortie." },
+  { ar: "عَمُودِيّ", translit: "ʿamoûdiyy", def: "Nomade qui vit sous la tente, nommé ainsi parce qu'il dresse sa demeure sur des piquets (عُمُد)." },
+  { ar: "حِلَّة", translit: "hilla", def: "Campement : le lieu où un groupe de nomades a planté ses tentes (pluriel : حُلَل, houlal)." },
+  { ar: "اسْمُ الْحَيِّ وَالدَّارِ", translit: "ismou l-hayyi wa d-dâr", def: "Le nom de la tribu et du lieu de campement : ce qui fait d'un ensemble de tentes un seul campement." },
+  { ar: "أَخْصَاص", translit: "akhsâs", def: "Huttes (pluriel de خُصّ, khouss), faites de branchages ou de roseaux." },
+  { ar: "الدُّورُ الْمُنْفَرِدَةُ", translit: "ad-doûrou l-mounfarida", def: "Les maisons isolées ; leur habitant raccourcit dès qu'il les a quittées." },
+  { ar: "رُبَاعِيَّة", translit: "roubâʿiyya", def: "Prière de quatre rakʿa : ẓuhr, ʿaṣr et ʿishāʾ ; ce sont les seules qu'on raccourcit." },
+  { ar: "وَقْتِيَّة", translit: "waqtiyya", def: "Prière dont le temps dure encore, par opposition à la prière manquée ; al-Kharashī aurait préféré le mot حَاضِرَة." },
+  { ar: "نُوتِيّ", translit: "noûtiyy", def: "Marin : celui qui sert sur un bateau (pluriel : نَوَاتِيَّة, nawâtiyya)." },
+  { ar: "جَمَّال", translit: "jammâl", def: "Chamelier, conducteur de chameaux ; il voyage avec ses bêtes et raccourcit comme tout voyageur." }
 /* FIN-GLOSSAIRE */
 ]);
