@@ -1,11 +1,14 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 41 — v41.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 41 — v41.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-16 (la prière du vendredi).
    v41.0 : unité 201 — sal-01-16-13 à -18, assister au sermon, se tourner vers l'imam, prêcher debout, qui est tenu à la prière du
            vendredi (Mawāhib, t. 2, p. 165–169 ; al-Dardīr / al-Dasūqī, t. 1, p. 379–380) (2026-12-24) ; nouvelle partie : sal-01-p40.js
            est figé à ≈ 154 Ko ; n° 1263 à 1266 ; témoins : al-Kharashī et al-ʿAdawī (91/432–434), al-Mawwāq (21611/681–684),
-           ʿUlaysh (21614/422–424). */
+           ʿUlaysh (21614/422–424).
+   v41.1 : unité 202 — sal-01-16-18b à -22b, fin des cas d'obligation, premiers actes recommandés (Mawāhib, t. 2, p. 169–171 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 381–382) (2026-12-24) ; n° 1267 à 1269 ; témoins : al-Kharashī et al-ʿAdawī (91/434–436),
+           al-Mawwāq (21611/684–687), ʿUlaysh (21614/425–426), al-Muntaqā (6684/183). */
 App.data.ajouterFiches([
   /* Unité 201 — sal-01-16-13 à -18 : l'assistance au sermon ; qui est tenu à la prière du vendredi */
   {
@@ -365,6 +368,388 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 380–381 (Shamela 21604, pages 379–380) ; témoins : al-Kharashī et al-ʿAdawī (91/434) ; al-Mawwāq (21611/684) ; ʿUlaysh (21614/424)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-201 */
+  /* Unité 202 — sal-01-16-18b à -22b : fin des cas d'obligation ; les actes recommandés avant la prière du vendredi */
+  {
+    id: "sal-01-16-18b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 18,
+    titre: "Celui qui a prié le ẓuhr en voyage, puis arrive chez lui",
+    titre_ar: "أَوْ صَلَّى الظُّهْرَ ثُمَّ قَدِمَ",
+    objectif: "Savoir si le ẓuhr déjà prié en route dispense de la prière du vendredi à l'arrivée.",
+    matn: "أَوْ صَلَّى الظُّهْرَ ثُمَّ قَدِمَ",
+    regle_pratique: "Si vous avez prié le ẓuhr en voyage un vendredi, puis arrivez chez vous avant que la prière du vendredi soit faite, vous devez la faire avec les gens ; de même si vous arrivez là où vous comptez séjourner au moins quatre jours.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il ne la fait pas avec eux, il ne semble pas devoir refaire le ẓuhr, car il l'a prié avec une excuse, le voyage (al-Dasūqī, d'après al-ʿAdawī)."
+    },
+    explication: "Le voyageur n'est pas tenu à la prière du vendredi et prie le ẓuhr. Mais une fois arrivé, il n'est plus voyageur. S'il trouve que les gens n'ont pas encore prié, il doit se joindre à eux. Mālik le dit : s'il peut la faire avec l'imam, il la fait, « صَلَّى وَقَدْ انْتَقَضَتْ » : son ẓuhr précédent est défait et ne compte plus. Peu importe qu'il l'ait prié seul, en groupe, ou réuni avec le ʿaṣr. S'il avait aussi prié le ʿaṣr, il lui est recommandé de le refaire, comme celui qui a prié par oubli le ʿaṣr avant le ẓuhr (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "S'il arrive dans son lieu d'habitation et peut faire la prière du vendredi avec l'imam, il la fait.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Il pourrait même la diriger : si l'imam perd ses ablutions et le fait avancer, « لَأَجْزَأَتْهُمْ », la prière leur suffit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَتَجِبُ عَلَيْهِ مَعَهُمْ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī en donne la raison : il apparaît qu'il s'était trop pressé de prier le ẓuhr."
+    ],
+    divergences: [],
+    exemple: "Un vendredi, Idrīs prie le ẓuhr en deux rakʿa sur une aire de repos. Il arrive chez lui à treize heures ; la prière du vendredi commence un quart d'heure plus tard à la mosquée. Il doit y aller.",
+    erreurs_frequentes: [
+      "Se croire quitte parce que le ẓuhr a été prié en route.",
+      "Refuser de prier derrière cet homme, ou de le laisser diriger, au motif qu'il a déjà prié."
+    ],
+    termes: [
+      { ar: "صَلَاةُ الْجُمُعَةِ", translit: "salâtou l-joumouʿa", def: "La prière du vendredi, faite en assemblée à la place du ẓuhr." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Idrīs a prié le ẓuhr sur la route, puis arrive chez lui avant la prière du vendredi. Que fait-il ?", choix: ["Il va la faire avec les gens", "Rien, il a déjà prié", "Il refait le ẓuhr en quatre rakʿa", "Il attend le ʿaṣr"], bonne: 0, explication: "« فَوَجَدَهُمْ لَمْ يُصَلُّوا فَتَجِبُ عَلَيْهِ مَعَهُمْ »." },
+      { q: "Il avait aussi prié le ʿaṣr. Que lui recommande-t-on après la prière du vendredi ?", choix: ["De refaire le ẓuhr et le ʿaṣr", "De refaire le ʿaṣr", "De jeûner le lendemain", "De ne plus prier jusqu'au maghrib"], bonne: 1, explication: "« فَالظَّاهِرُ إعَادَتُهُ اسْتِحْبَابًا لَا وُجُوبًا »." },
+      { q: "Que devient le ẓuhr prié en route, selon Mālik ?", choix: ["Il compte double", "Il remplace la prière du vendredi", "Il vaut comme prière du maghrib", "Il ne compte plus"], bonne: 3, explication: "« صَلَّى وَقَدْ انْتَقَضَتْ »." },
+      { q: "L'imam perd ses ablutions et fait avancer cet homme. Que dit Ibn al-Qāsim ?", choix: ["Elle est nulle", "Elle vaut pour lui seul", "La prière leur suffit", "Il faut refaire le sermon"], bonne: 2, explication: "« وَلَوْ أَحْدَثَ الْإِمَامُ فَقَدَّمَهُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "381" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 381 (Shamela 21604, page 380) ; témoins : al-Kharashī et al-ʿAdawī (91/434) ; al-Mawwāq (21611/684) ; ʿUlaysh (21614/425)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-18c",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 18,
+    titre: "L'enfant devenu pubère, et celui dont l'excuse a cessé",
+    titre_ar: "أَوْ بَلَغَ أَوْ زَالَ عُذْرُهُ",
+    objectif: "Savoir ce que doit faire celui dont la situation change le vendredi même.",
+    matn: "أَوْ بَلَغَ أَوْ زَالَ عُذْرُهُ",
+    regle_pratique: "Celui qui devient pubère, ou dont l'excuse prend fin, avant que la prière du vendredi soit faite doit s'y rendre s'il peut en rattraper une rakʿa, même s'il a déjà prié le ẓuhr.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'enfant devenu pubère n'a pas pu la rattraper, « أَعَادَ الظُّهْرَ » : il refait le ẓuhr (al-Dardīr)."
+    },
+    explication: "Khalīl cite deux cas voisins de celui du voyageur (fiche 18b). L'enfant d'abord : sa prière d'avant la puberté était surérogatoire, et « نَفْلٌ لَا يُغْنِي عَنْ الْفَرْضِ », une surérogatoire ne remplace pas une obligation. Il doit donc la prière du vendredi ; s'il la manque, il refait le ẓuhr. Même s'il l'avait déjà faite avant de devenir pubère, il la refait dans une autre mosquée s'il en trouve une (al-Dasūqī). Ensuite, celui qu'une excuse dispensait : le prisonnier libéré, le malade guéri. La suite a montré qu'il faisait partie de ceux qui y sont tenus, « الْعَاقِبَةَ أَظْهَرَتْ أَنَّهُ مِنْ أَهْلِهَا ».",
+    aqwal: [
+      { auteur: "At-Tawḍīḥ (par al-Kharashī)", avis: "Pour l'enfant devenu pubère, il ne devrait pas y avoir de divergence.", statut: "non_precise" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "Le malade guéri après avoir prié le ẓuhr : « فَعَلَيْهِ الْجُمُعَةُ إنْ أَدْرَكَهَا ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : obligatoire dans les deux cas (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī fixe la limite : il faut pouvoir rattraper une rakʿa avec l'imam."
+    ],
+    divergences: [],
+    exemple: "Un homme fiévreux prie le ẓuhr chez lui dès l'entrée de l'heure. Sa fièvre tombe peu après, et la mosquée voisine n'a pas encore commencé la prière. Il doit y aller, bien qu'il ait déjà prié.",
+    erreurs_frequentes: [
+      "Croire que le ẓuhr prié avec une excuse dispense, quoi qu'il arrive ensuite.",
+      "Croire que la prière faite avant la puberté compte comme l'obligation du jour."
+    ],
+    termes: [
+      { ar: "بُلُوغ", translit: "bouloûgh", def: "Puberté : l'âge où l'on devient responsable des obligations." },
+      { ar: "مَعْذُور", translit: "maʿdhoûr", def: "Celui qui a une excuse valable." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un malade prie le ẓuhr chez lui, puis guérit avant la prière du vendredi. Que fait-il ?", choix: ["Rien, il a déjà prié", "Il va faire la prière du vendredi", "Il refait le ẓuhr", "Il fait une aumône"], bonne: 1, explication: "« فَإِنَّهَا تَجِبُ عَلَيْهِ »." },
+      { q: "Un garçon devient pubère après avoir prié le ẓuhr, et la prière du vendredi est finie partout. Que fait-il ?", choix: ["Rien", "Il prie deux rakʿa", "Il refait le ẓuhr", "Il attend le vendredi suivant"], bonne: 2, explication: "« فَإِنْ لَمْ يُمْكِنْهُ الْجُمُعَةُ أَعَادَ الظُّهْرَ »." },
+      { q: "Pourquoi sa première prière ne suffit-elle pas ?", choix: ["Elle était surérogatoire", "Elle était trop courte", "Il l'a faite seul", "Il l'a faite à la maison"], bonne: 0, explication: "« لِأَنَّ فِعْلَهُ الْأَوَّلَ وَلَوْ جُمُعَةً نَفْلٌ »." },
+      { q: "Combien faut-il pouvoir rattraper pour y être tenu, selon al-Kharashī ?", choix: ["Les deux sermons", "Le salut final", "Les deux rakʿa", "Une rakʿa"], bonne: 3, explication: "« بِحَيْثُ يُدْرِكُ مَعَ الْإِمَامِ رَكْعَةً »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "381" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Al-Dasūqī et al-Kharashī citent aussi l'esclave affranchi parmi ceux dont l'excuse a cessé.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 381 (Shamela 21604, page 380) ; témoins : al-Kharashī et al-ʿAdawī (91/434–435) ; al-Mawwāq (21611/684–685) ; ʿUlaysh (21614/425)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-19",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 19,
+    titre: "Un simple séjour n'y oblige qu'à la suite des habitants",
+    titre_ar: "لَا بِالْإِقَامَةِ إلَّا تَبَعًا",
+    objectif: "Savoir si celui qui séjourne quelque temps dans une ville doit la prière du vendredi.",
+    matn: "لَا بِالْإِقَامَةِ إلَّا تَبَعًا",
+    regle_pratique: "Celui qui séjourne au moins quatre jours dans un lieu où l'on prie le vendredi doit y assister avec les habitants ; mais il ne compte pas parmi les douze nécessaires, et le voyageur de passage n'y est pas tenu.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si le nombre n'est atteint qu'en le comptant, « وَلَا تُقَامُ الْجُمُعَةُ » : on ne la tient pas (al-Kharashī)."
+    },
+    explication: "Al-Ḥaṭṭāb cite al-Bājī pour distinguer deux mots. Séjourner, c'est décider de rester assez longtemps pour prier sans raccourcir ; habiter à demeure, « نِيَّةُ التَّأْبِيدِ », c'est vouloir rester pour toujours. Seul le second oblige par lui-même à la prière du vendredi. Celui qui séjourne y est tenu « à la suite » des habitants : puisqu'ils la font, il la fait avec eux. La différence se voit au compte des douze : il n'en fait pas partie. Il peut pourtant la diriger (fiche 09). Quant au voyageur qui ne séjourne pas, il n'y est pas tenu ; s'il y assiste, elle vaut pour lui, selon l'avis répandu.",
+    aqwal: [
+      { auteur: "Avis répandu, par Ibn Farḥūn (cité par al-Ḥaṭṭāb)", avis: "Le voyageur qui assiste à la prière du vendredi : « صَحَّتْ عَلَى الْمَشْهُورِ ».", statut: "mashhur" },
+      { auteur: "Certains maîtres, par Ibn Rāshid (cité par al-Ḥaṭṭāb)", avis: "Le voyageur fait bien d'y assister si cela ne lui nuit pas et ne le détourne pas de ses affaires.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Des gardes postés six mois ou plus dans un lieu y sont tenus si ses habitants la font ; si le nombre n'est atteint qu'avec eux, personne n'y est tenu.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : obligatoire à la suite des habitants seulement, « فَلَا يُعَدُّ مِنْ الِاثْنَيْ عَشَرَ وَإِنْ صَحَّتْ إمَامَتُهُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dardīr : l'habitant d'un village voisin, à environ un farsakh, suit la même règle : il doit venir, sans compter parmi les douze."
+    ],
+    divergences: [],
+    exemple: "Une étudiante et son frère passent trois semaines à l'étranger, dans une ville où l'on prie le vendredi. Le frère doit y assister. Dans un hameau voisin, onze habitants espèrent le compter comme douzième : ils ne le peuvent pas.",
+    erreurs_frequentes: [
+      "Se croire dispensé pendant un long séjour parce qu'on n'est « pas d'ici ».",
+      "Compter un hôte de passage pour atteindre le nombre de douze."
+    ],
+    termes: [
+      { ar: "إِقَامَةٌ تَقْطَعُ السَّفَرَ", translit: "iqâma taqtaʿou s-safar", def: "Séjour qui met fin au statut de voyageur : quatre jours au moins, décidés d'avance." },
+      { ar: "اِسْتِيطَان", translit: "istîtân", def: "Le fait d'habiter un lieu avec l'intention d'y demeurer pour de bon." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un homme passe trois semaines dans une ville où l'on prie le vendredi. Doit-il y assister ?", choix: ["Non, il n'habite pas là", "Oui, un vendredi sur deux", "Oui, à la suite des habitants", "Non, sauf s'il est invité"], bonne: 2, explication: "« إلَّا تَبَعًا لِأَهْلِ الْبَلَدِ » : il suit les habitants." },
+      { q: "Onze habitants et cet homme : peut-on tenir la prière du vendredi ?", choix: ["Non, il ne compte pas parmi les douze", "Oui, ils sont douze", "Oui, si l'imam accepte", "Oui, avec un sermon plus long"], bonne: 0, explication: "« إذَا كَانَ لَا يَتِمُّ الْعَدَدُ إلَّا بِهِ فَلَا يُعْتَبَرُ »." },
+      { q: "Un voyageur de passage assiste à la prière du vendredi. Que vaut-elle pour lui, selon l'avis répandu ?", choix: ["Elle est nulle", "Elle est valable", "Elle compte comme surérogatoire", "Il doit refaire le ẓuhr"], bonne: 1, explication: "« فَإِنْ حَضَرَهَا صَحَّتْ عَلَى الْمَشْهُورِ »." },
+      { q: "Qu'est-ce qui distingue « habiter à demeure » de « séjourner » ?", choix: ["Le fait de payer un loyer", "Le nombre de pièces du logement", "Le fait d'être marié sur place", "L'intention de rester pour toujours"], bonne: 3, explication: "« وَالِاسْتِيطَانُ نِيَّةُ التَّأْبِيدِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "169" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 381 (Shamela 21604, page 380) ; témoins : al-Kharashī (91/435) ; al-Mawwāq (21611/685) ; ʿUlaysh (21614/425)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-20",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 20,
+    titre: "Recommandé : soigner sa personne et porter de beaux vêtements",
+    titre_ar: "وَنُدِبَ تَحْسِينُ هَيْئَةٍ وَجَمِيلُ ثِيَابٍ",
+    objectif: "Savoir comment se préparer avant d'aller à la prière du vendredi.",
+    matn: "وَنُدِبَ تَحْسِينُ هَيْئَةٍ وَجَمِيلُ ثِيَابٍ",
+    regle_pratique: "Avant la prière du vendredi, il est recommandé à l'homme de se couper les ongles et la moustache s'ils sont longs, de s'épiler les aisselles et le pubis, de se nettoyer les dents et de mettre de beaux vêtements, blancs de préférence.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Khalīl ouvre la liste des actes recommandés le vendredi. Al-Ḥaṭṭāb cite Zarrūq pour le détail : la moustache, les ongles, les aisselles, le pubis, le frottement des dents et les beaux vêtements. Al-Dardīr précise « إنْ احْتَاجَ لِذَلِكَ » : on ne coupe que ce qui en a besoin. Ces soins sont bons tous les jours ; ce jour-là, la recommandation est plus forte (al-Dasūqī). Et les beaux vêtements ? Le vendredi, c'est le blanc, « وَلَوْ عَتِيقًا », même s'il est ancien. Pour la fête, c'est le neuf, même noir. La raison : le vendredi, on s'habille pour la prière ; à la fête, on s'habille pour le jour.",
+    aqwal: [
+      { auteur: "Zarrūq et Sanad (par al-Ḥaṭṭāb)", avis: "« وَتُسْتَحَبُّ الزِّينَةُ » : la bonne tenue et ces soins sont recommandés.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (par al-Mawwāq)", avis: "Les soins naturels du corps font partie des actes recommandés du vendredi.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : recommandé (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dardīr : se nettoyer les dents peut devenir obligatoire, pour celui qui a mangé de l'ail par exemple, si l'odeur ne part qu'ainsi.",
+      "Al-Dasūqī : si la fête tombe un vendredi, on porte le vêtement neuf en début de journée, le blanc pour la prière du vendredi, puis de nouveau le neuf."
+    ],
+    divergences: [
+      "Point à comparer — la couleur. Al-Kharashī : le blanc est le meilleur des beaux vêtements ; al-ʿAdawī répond que, ce jour-là, le beau vêtement au sens de la Loi est le blanc et lui seul."
+    ],
+    exemple: "Le vendredi matin, Bilāl se coupe les ongles, se brosse les dents et sort une chemise blanche, propre et déjà ancienne. Il a suivi la recommandation, sans avoir rien acheté.",
+    erreurs_frequentes: [
+      "Croire qu'il faut un vêtement neuf chaque vendredi.",
+      "Venir à la mosquée avec une odeur d'ail."
+    ],
+    termes: [
+      { ar: "اِسْتِحْدَاد", translit: "istihdâd", def: "Le fait de s'enlever les poils du pubis." },
+      { ar: "سِوَاك", translit: "siwâk", def: "Frottement des dents avec un bâtonnet, ou autre chose, pour les nettoyer." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Bilāl a une chemise blanche ancienne et une chemise noire neuve. Laquelle est recommandée pour la prière du vendredi ?", choix: ["La blanche", "La noire", "La plus chère", "Peu importe"], bonne: 0, explication: "« وَهُوَ هُنَا الْأَبْيَضُ وَلَوْ عَتِيقًا »." },
+      { q: "Et pour la fête, quel vêtement est recommandé ?", choix: ["Le blanc, même ancien", "Le plus simple", "Celui du vendredi", "Le neuf, même noir"], bonne: 3, explication: "« بِخِلَافِ الْعِيدِ فَيُنْدَبُ الْجَدِيدُ وَلَوْ أَسْوَدَ »." },
+      { q: "Ses ongles sont déjà courts. Que fait-il ?", choix: ["Il les coupe quand même", "Il les coupe à la mosquée", "Rien, ce soin n'est recommandé qu'en cas de besoin", "Il fait une aumône à la place"], bonne: 2, explication: "« إنْ احْتَاجَ لِذَلِكَ »." },
+      { q: "Quand se nettoyer les dents peut-il devenir obligatoire ?", choix: ["S'il fait chaud", "Si une odeur d'ail ne part qu'ainsi", "Si l'on est imam", "S'il est tard"], bonne: 1, explication: "« وَقَدْ يَجِبُ إنْ أَكَلَ كَثُومٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "169" },
+    alertes: [
+      "Ces actes sont recommandés à celui qui veut assister à la prière, et non aux femmes, selon al-Dardīr et al-Dasūqī : voir la fiche 20b.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 381 (Shamela 21604, page 380) ; témoins : al-Kharashī et al-ʿAdawī (91/435) ; al-Mawwāq (21611/685) ; ʿUlaysh (21614/425)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-20b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 20,
+    titre: "Recommandé : se parfumer",
+    titre_ar: "وَطِيبٌ",
+    objectif: "Savoir à qui le parfum est recommandé le vendredi, et à qui il ne l'est pas.",
+    matn: "وَطِيبٌ",
+    regle_pratique: "Il est recommandé à l'homme de se parfumer avant d'aller à la prière du vendredi, avec le parfum qu'il veut ; la femme qui s'y rend ne se parfume pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Tout parfum convient, même celui dont la couleur se voit. Pourquoi ce jour-là ? Al-Dasūqī : pour les anges qui se tiennent aux portes des mosquées et inscrivent les arrivants, « الْأَوَّلَ فَالْأَوَّلَ », le premier, puis le suivant. Al-Dardīr limite ce point et les deux précédents, les soins et les beaux vêtements, à d'autres que les femmes, « لِغَيْرِ نِسَاءٍ فِي الثَّلَاثَةِ ». Pour elles, al-Dasūqī parle d'interdiction ; ʿUlaysh précise qu'il s'agit de celles qui se rendent à la prière du vendredi, par crainte du trouble dans un lieu d'adoration.",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "« وَيُسْتَحَبُّ الزِّينَةُ لِلْجُمُعَةِ وَالتَّطَيُّبُ » : la bonne tenue et le parfum sont recommandés.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : recommandé aux hommes (al-Dardīr) ; interdit aux femmes qui s'y rendent (al-Dasūqī, ʿUlaysh).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "ʿUlaysh ajoute que les anges n'ont d'autre part de ce monde que la bonne odeur."
+    ],
+    divergences: [
+      "Point à comparer — le musc. Al-Dasūqī le range parmi les parfums dits féminins, et l'eau de rose parmi les masculins ; ʿUlaysh fait l'inverse. Cela ne change pas la règle : tout parfum convient."
+    ],
+    exemple: "Avant de partir, Bilāl se met quelques gouttes de musc. Sa femme, qui l'accompagne à la mosquée, s'en abstient.",
+    erreurs_frequentes: [
+      "Croire que certains parfums sont exclus pour l'homme ce jour-là.",
+      "Croire que la recommandation vaut aussi pour la femme qui va à la mosquée."
+    ],
+    termes: [
+      { ar: "تَطَيُّب", translit: "tatayyoub", def: "Le fait de se parfumer." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un couple va à la prière du vendredi. À qui le parfum est-il recommandé ?", choix: ["À la femme seulement", "À l'un comme à l'autre", "À personne", "À l'homme seulement"], bonne: 3, explication: "« لِغَيْرِ نِسَاءٍ فِي الثَّلَاثَةِ »." },
+      { q: "Quel parfum l'homme peut-il mettre ?", choix: ["Le musc seulement", "Celui qu'il veut", "L'eau de rose seulement", "Un parfum sans couleur seulement"], bonne: 1, explication: "« بِأَيِّ رَائِحَةٍ طَيِّبَةٍ » (al-Kharashī)." },
+      { q: "Quelle raison al-Dasūqī donne-t-il ?", choix: ["La présence des anges aux portes des mosquées", "La chaleur de la salle", "L'exemple des rois", "Le plaisir de l'imam"], bonne: 0, explication: "« لِأَجْلِ الْمَلَائِكَةِ الَّذِينَ يَقِفُونَ عَلَى أَبْوَابِ الْمَسَاجِدِ »." },
+      { q: "Qu'écrivent ces anges ?", choix: ["Le contenu du sermon", "Les absents", "Les arrivants, dans leur ordre", "Le nom de l'imam"], bonne: 2, explication: "« يَكْتُبُونَ الْأَوَّلَ فَالْأَوَّلَ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "381" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Précisé : le classement des parfums, inversé d'un auteur à l'autre (« مُؤَنَّثًا كَالْمِسْكِ » chez al-Dasūqī ; ʿUlaysh, 21614/425, donne le musc en exemple de l'autre sorte) (n° 1267).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 381 (Shamela 21604, page 380) ; témoins : al-Kharashī et al-ʿAdawī (91/435) ; al-Mawwāq (21611/685) ; ʿUlaysh (21614/425)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-21",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 21,
+    titre: "Recommandé : y aller à pied",
+    titre_ar: "وَمَشْيٌ",
+    objectif: "Savoir comment se rendre à la prière du vendredi.",
+    matn: "وَمَشْيٌ",
+    regle_pratique: "Il est recommandé d'aller à la prière du vendredi à pied, sauf si l'eau, la boue ou la distance vous en empêchent ; pour le retour, vous faites comme vous voulez.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Al-Ḥaṭṭāb cite al-Bājī : y aller à pied est meilleur, « إلَّا أَنْ يَمْنَعَهُ مِنْ ذَلِكَ مَاءٌ أَوْ طِينٌ », sauf si l'eau, la boue ou un lieu éloigné en empêche. La preuve est un hadith : le Prophète ﷺ dit que Dieu préserve du Feu les pieds couverts de poussière « فِي سَبِيلِ اللَّهِ », sur le chemin de Dieu. Al-Dasūqī comprend « le chemin de Dieu » de toute obéissance. Il ajoute la raison : c'est une marque d'humilité, car un serviteur se rend auprès de son Seigneur. Et pourquoi pas au retour ? « لِأَنَّ الْعِبَادَةَ قَدْ انْقَضَتْ », l'acte d'adoration est terminé.",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Ḥaṭṭāb)", avis: "Aller à pied est meilleur, sauf empêchement.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (par al-Mawwāq)", avis: "Ne pas prendre de monture pour s'y rendre fait partie des actes recommandés.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : recommandé, « فِي ذَهَابِهِ فَقَطْ », à l'aller seulement (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : la poussière du hadith désigne la marche elle-même ; celui qui habite tout près n'en est pas privé, même si ses pieds restent propres."
+    ],
+    divergences: [],
+    exemple: "Omar habite à quinze minutes de marche de la mosquée. Le vendredi, il laisse sa voiture au garage et y va à pied. Au retour, un ami le raccompagne en voiture : rien ne s'y oppose. Un jour de forte pluie, il y va en voiture sans rien perdre de la règle.",
+    erreurs_frequentes: [
+      "Arriver en retard au sermon pour avoir tenu à marcher depuis trop loin.",
+      "Croire que le retour à pied est recommandé au même titre."
+    ],
+    termes: [
+      { ar: "مَنْدُوب", translit: "mandoûb", def: "Recommandé : récompensé si on le fait, sans péché si on le laisse." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Omar habite à quinze minutes de marche ; il fait beau. Comment est-il recommandé d'aller à la prière du vendredi ?", choix: ["En voiture, pour gagner du temps", "À pied", "À vélo", "En courant"], bonne: 1, explication: "« وَالْمَشْيُ إلَى الْجُمُعَةِ أَفْضَلُ »." },
+      { q: "Et au retour ?", choix: ["À pied aussi", "Par un autre chemin, à pied", "Sans parler à personne", "Comme il veut"], bonne: 3, explication: "« وَأَمَّا فِي رُجُوعِهِ فَلَا يُنْدَبُ الْمَشْيُ »." },
+      { q: "Quelle raison al-Dasūqī donne-t-il ?", choix: ["La santé", "L'économie", "L'humilité devant Dieu", "Le manque de place pour les montures"], bonne: 2, explication: "« لِمَا فِيهِ مِنْ التَّوَاضُعِ لِلَّهِ »." },
+      { q: "Quel empêchement al-Bājī cite-t-il ?", choix: ["L'eau ou la boue", "Le travail", "La fatigue du sermon", "Le froid de la mosquée"], bonne: 0, explication: "« مَاءٌ أَوْ طِينٌ أَوْ بُعْدُ مَكَان »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "169" },
+    alertes: [
+      "Corrigé : Mawāhib nomme le rapporteur du hadith « عُبَادَةُ بْنُ رِفَاعَةَ » ; al-Muntaqā, qu'il cite, a « عباية بن رفاعة » (Shamela 6684, page 183) (n° 1268).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 381 (Shamela 21604, page 380) ; témoins : al-Kharashī et al-ʿAdawī (91/435) ; al-Mawwāq (21611/685) ; ʿUlaysh (21614/426)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-22",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 22,
+    titre: "Recommandé : y aller tôt, à l'heure chaude",
+    titre_ar: "وَتَهْجِيرٌ",
+    objectif: "Savoir à quel moment partir pour la prière du vendredi.",
+    matn: "وَتَهْجِيرٌ",
+    regle_pratique: "Il est recommandé d'arriver à la mosquée dans l'heure qui précède le milieu du jour, avant l'entrée du temps de la prière ; y aller dès le matin est déconseillé dans l'école.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Un hadith compare celui qui vient à la première heure à l'homme qui offre une chamelle, puis une vache, un bélier, une poule et enfin un œuf, jusqu'à ce que l'imam sorte. Que sont ces cinq heures ? Pour Mālik, « فِي سَاعَةٍ وَاحِدَةٍ » : ce sont cinq parties d'une même heure, et non cinq heures du matin. Laquelle ? On compte les heures à partir du lever du soleil : la sixième est celle que suit le déclin. Al-Ḥaṭṭāb retient cette sixième heure, juste avant le déclin, car l'imam sort dès le début de la septième. Venir au lever du soleil est déconseillé : les Compagnons ne le faisaient pas, et Mālik craint que l'on aime être connu pour cela.",
+    aqwal: [
+      { auteur: "Al-Bājī, Ibn ʿAbd al-Barr, al-ʿAbdī et Sanad, d'après al-Qarāfī (par al-Ḥaṭṭāb)", avis: "Le hadith divise la sixième heure ; ar-Rajrājī : « وَهُوَ مَشْهُورُ مَذْهَبِ مَالِكٍ ».", statut: "mashhur" },
+      { auteur: "Al-Lakhmī, Ibn Bashīr, Ibn Yūnus et d'autres (par al-Ḥaṭṭāb) ; choisi par Ibn al-ʿArabī", avis: "Il divise la septième heure, après le déclin.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb, comme ash-Shāfiʿī (par al-Ḥaṭṭāb)", avis: "Il s'agit des vraies heures du jour ; le meilleur est de venir dès le début de la journée.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : la sixième heure, « وَهِيَ الَّتِي يَلِيهَا الزَّوَالُ », et il est déconseillé de venir plus tôt (al-Dardīr).",
+    tarjih_hattab: "La sixième heure : « وَالْأَوَّلُ أَصَحُّ لِمَا تَقَدَّمَ ». Il s'appuie sur une réponse de Mālik dans al-ʿUtbiyya, qui dit que l'on vient avant le déclin.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Rushd : la durée exacte n'est pas fixée ; on s'en tient à l'usage des premières générations. C'est le sens du mot de Mālik : « يُهَجِّرُ بِقَدَرٍ », avec mesure.",
+      "Al-Ḥaṭṭāb reproche à Ibn ʿArafa et à al-Bisāṭī d'avoir négligé ces textes et de n'avoir cité que l'avis de la septième heure."
+    ],
+    divergences: [
+      "Point à comparer — ce que Mālik a dit. Al-Qarāfī : il n'a pas précisé laquelle des deux heures. Al-Ḥaṭṭāb : il l'a dit dans al-ʿUtbiyya, avant le déclin.",
+      "Point à comparer — pourquoi il est déconseillé de venir dès le matin. Al-Dardīr : « خَشْيَةَ الرِّيَاءِ », par crainte de l'ostentation. Al-Dasūqī ajoute que ni le Prophète ﷺ ni ses successeurs ne l'ont fait."
+    ],
+    exemple: "Le temps du ẓuhr entre à treize heures. Salmān arrive à la mosquée vers midi et quart, prie et attend le sermon. Il ne vient pas s'y installer dès huit heures du matin.",
+    erreurs_frequentes: [
+      "Arriver pendant le sermon par habitude.",
+      "Croire que, dans l'école malikite, le mieux est de venir dès le lever du soleil."
+    ],
+    termes: [
+      { ar: "تَهْجِير", translit: "tahjîr", def: "Aller à la prière à l'heure chaude, peu avant le milieu du jour." },
+      { ar: "تَبْكِير", translit: "tabkîr", def: "Y aller dès le matin." },
+      { ar: "زَوَال", translit: "zawâl", def: "Déclin du soleil : le moment où il quitte le milieu du ciel ; il marque l'entrée du ẓuhr." }
+    ],
+    quiz: [
+      { q: "Mise en situation : le temps du ẓuhr entre à treize heures. Quand est-il recommandé à Salmān d'arriver ?", choix: ["Au lever du soleil", "À la fin du sermon", "Dans l'heure qui précède", "Une heure après"], bonne: 2, explication: "« وَالْمُرَادُ الذَّهَابُ فِي السَّاعَةِ السَّادِسَةِ »." },
+      { q: "Que sont les « cinq heures » du hadith, pour Mālik ?", choix: ["Cinq parties d'une même heure", "Cinq heures du matin", "Les cinq prières", "Cinq vendredis"], bonne: 0, explication: "« أَرَى هَذِهِ السَّاعَاتِ فِي سَاعَةٍ وَاحِدَةٍ »." },
+      { q: "Qui préfère que l'on vienne dès le début du jour ?", choix: ["Al-Bājī", "Al-Ḥaṭṭāb", "Sanad", "Ibn Ḥabīb"], bonne: 3, explication: "« وَذَهَبَ ابْنُ حَبِيبٍ وَالشَّافِعِيُّ »." },
+      { q: "Que craint Mālik chez celui qui vient dès le matin ?", choix: ["Qu'il s'endorme", "Qu'il aime être connu pour cela", "Qu'il manque son travail", "Qu'il prenne la place de l'imam"], bonne: 1, explication: "« وَأَنْ يُحِبَّ أَنْ يُعْرَفَ بِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "169-171" },
+    alertes: [
+      "Les heures du texte se comptent du lever au coucher du soleil, en douze parts ; l'exemple les traduit en heures d'horloge, de façon approchée.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 381 (Shamela 21604, page 380) ; témoins : al-Kharashī et al-ʿAdawī (91/435–436) ; al-Mawwāq (21611/685–686) ; ʿUlaysh (21614/426)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-22b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 22,
+    titre: "Recommandé : faire quitter le marché à tous à son heure",
+    titre_ar: "وَإِقَامَةُ أَهْلِ السُّوقِ مُطْلَقًا بِوَقْتِهَا",
+    objectif: "Savoir qui doit quitter le marché à l'heure de la prière du vendredi, et pourquoi.",
+    matn: "وَإِقَامَةُ أَهْلِ السُّوقِ مُطْلَقًا بِوَقْتِهَا",
+    regle_pratique: "Au second appel du vendredi, il est recommandé à l'autorité de faire évacuer le marché par tous, même par ceux qui ne sont pas tenus à la prière ; celui qui y est tenu a, lui, l'obligation de quitter son commerce pour s'y rendre.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "La recommandation s'adresse à l'autorité ; pour le marchand tenu à la prière, partir est obligatoire (al-Dasūqī)."
+    },
+    explication: "Ce qui est recommandé ici, c'est l'acte de l'imam, au sens de l'autorité : envoyer quelqu'un, ou aller lui-même, vider le marché. L'heure est celle du second appel, « الْأَذَانُ الثَّانِي », lancé devant l'imam assis en chaire. Khalīl dit « مُطْلَقًا », tous sans distinction. Pourquoi faire partir aussi ceux qui ne doivent pas cette prière ? S'ils restaient seuls à vendre, ils garderaient tout le gain, et les autres prieraient l'esprit occupé par leur perte. On les fait donc sortir « لِأَجْلِ صَلَاحِ الْعَامَّةِ », pour le bien de tous.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "L'imam charge quelqu'un d'interdire la vente à l'heure de l'appel et de faire sortir des marchés ceux qui sont tenus à la prière et ceux qui ne le sont pas.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "On l'interdit même à ceux qui n'y sont pas tenus, car leur monopole nuirait aux autres marchands.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : recommandé à l'autorité, au moment du second appel (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "ʿUlaysh fait durer cette mesure depuis que l'imam s'assoit en chaire jusqu'au salut de la prière.",
+      "Les ventes conclues à cette heure ont leur propre règle, vue plus loin dans ce faṣl (fiches 46 à 49)."
+    ],
+    divergences: [
+      "Point à comparer — la préposition. Al-Dardīr : « بِوَقْتِهَا », à son heure. Al-Kharashī : « لِوَقْتِهَا », à cause de son heure, ou à son heure ; la règle est la même."
+    ],
+    exemple: "Dans une bourgade, le responsable du marché passe entre les étals au second appel et demande à tous de fermer jusqu'à la fin de la prière, y compris au marchand qui n'est pas musulman. À la fin, chacun reprend sa place.",
+    erreurs_frequentes: [
+      "Croire que, puisque l'acte de l'autorité est seulement recommandé, le marchand peut rester vendre.",
+      "Croire que cette mesure punit ceux qui ne prient pas : elle évite une concurrence inégale."
+    ],
+    termes: [
+      { ar: "النِّدَاءُ", translit: "an-nidâ'", def: "L'appel à la prière ; ici, le second appel du vendredi." }
+    ],
+    quiz: [
+      { q: "Mise en situation : au second appel, un marchand tenu à la prière du vendredi veut continuer à vendre, car « ce n'est que recommandé ». Que lui répond-on ?", choix: ["Pour lui, partir est obligatoire", "Il a raison", "Il peut rester s'il vend de la nourriture", "Il peut rester s'il ferme plus tôt le soir"], bonne: 0, explication: "« فَمَنْ تَلْزَمُهُ يَجِبُ عَلَيْهِ الْقِيَامُ »." },
+      { q: "À qui s'adresse la recommandation ?", choix: ["Aux clients", "Aux muezzins", "À l'autorité", "Aux voyageurs"], bonne: 2, explication: "« النَّدْبُ مُنْصَبٌّ عَلَى إقَامَةِ الْإِمَامِ »." },
+      { q: "Pourquoi faire partir aussi ceux qui ne sont pas tenus à la prière ?", choix: ["Pour les punir", "Pour qu'ils ne gardent pas seuls le gain", "Pour nettoyer le marché", "Pour remplir la mosquée"], bonne: 1, explication: "« لِاخْتِصَاصِ مَنْ تَلْزَمُهُ بِالْأَرْبَاحِ » : il faut comprendre « ceux qui n'y sont pas tenus »." },
+      { q: "À quel moment vide-t-on le marché ?", choix: ["Au lever du soleil", "Après la prière", "La veille au soir", "Au second appel"], bonne: 3, explication: "« فِي وَقْتِهَا وَهُوَ الْأَذَانِ الثَّانِي »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "382" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Corrigé : al-Dasūqī porte « لِاخْتِصَاصِ مَنْ تَلْزَمُهُ بِالْأَرْبَاحِ », où le sens demande « ceux qui n'y sont pas tenus » ; ainsi Ibn Yūnus, chez al-Mawwāq (21611/687) : « إنَّمَا مُنِعَ مِنْهُ مَنْ لَا تَلْزَمُهُ الْجُمُعَةُ لِاسْتِبْدَادِهِمْ فِي الْبَيْعِ » (n° 1269).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 382 (Shamela 21604, page 381) ; témoins : al-Kharashī (91/435–436) ; al-Mawwāq (21611/686–687) ; ʿUlaysh (21614/426)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-202 */
 ]);
