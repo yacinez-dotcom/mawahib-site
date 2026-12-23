@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 40 — v40.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 40 — v40.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : fin du faṣl sal-01-15 (la prière du voyageur) ; début du faṣl sal-01-16 (la prière du vendredi).
@@ -7,7 +7,10 @@
            témoins : al-Kharashī et al-ʿAdawī (91/426), al-Mawwāq (21611/670).
    v40.1 : unité 198 — sal-01-16-01 à -04b, le temps, le lieu, la mosquée (Mawāhib, t. 2, p. 158–160 ; al-Dardīr / al-Dasūqī, t. 1,
            p. 372–375) (2026-12-23) ; n° 1250 à 1252 ;
-           témoins : al-Kharashī et al-ʿAdawī (91/426–429), al-Mawwāq (21611/670–674). */
+           témoins : al-Kharashī et al-ʿAdawī (91/426–429), al-Mawwāq (21611/670–674).
+   v40.2 : unité 199 — sal-01-16-05 à -08b, le toit, l'intention de durée, les cinq prières, les abords, le groupe requis (Mawāhib,
+           t. 2, p. 160–164 ; al-Dardīr / al-Dasūqī, t. 1, p. 375–377) (2026-12-24) ; n° 1253 à 1258 ; témoins : al-Kharashī et
+           al-ʿAdawī (91/429–431), al-Mawwāq (21611/673–677), ʿUlaysh (21614/417–418, 447), al-Zurqānī et al-Bunānī (14297/604–605, 636). */
 App.data.ajouterFiches([
   /* Unité 196 — fin du faṣl sal-01-15 et synthèse */
   {
@@ -551,6 +554,426 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 373–375 (Shamela 21604, pages 372–374) ; témoins : al-Kharashī et al-ʿAdawī (91/428–429) ; al-Mawwāq (21611/673–674)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-198 */
+  /* Unité 199 — sal-01-16-05 à -08b : le toit, l'intention de durée, les cinq prières, les abords, le groupe requis */
+  {
+    id: "sal-01-16-05",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 5,
+    titre: "Faut-il que la mosquée soit couverte ? Hésitation",
+    titre_ar: "وَفِي اشْتِرَاطِ سَقْفِهِ",
+    objectif: "Savoir si la prière du vendredi reste valable dans une mosquée sans toit.",
+    matn: "وَفِي اشْتِرَاطِ سَقْفِهِ",
+    regle_pratique: "La prière du vendredi est valable dans une mosquée dont le toit est tombé ou qui n'en a pas : selon l'avis retenu, le toit n'est pas une condition.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Selon l'avis retenu, l'absence de toit ne nuit pas à la prière ; selon al-Bājī, si le toit s'est écroulé, « فَإِنْ انْهَدَمَ سَقْفُهُ صَلَّوْا ظُهْرًا » : on prie le ẓuhr (par al-Mawwāq)."
+    },
+    explication: "Khalīl signale ici une hésitation des savants tardifs ; son mot « تَرَدُّدٌ », placé plus loin, vaut pour trois questions (fiches 05, 05b et 06). La première : le toit est-il exigé ? Il s'agit du toit de la partie qu'on couvre d'habitude, la salle de prière, non de la cour. Al-Ḥaṭṭāb répond : « الظَّاهِرُ عَدَمُ اشْتِرَاطِ سَقْفِهِ ». Sa preuve : au temps du Prophète ﷺ, d'Abū Bakr et de ʿUmar, la Mosquée sacrée était « فَضَاءً حَوْلَ الْكَعْبَةِ », un espace ouvert autour de la Kaʿba. On y priait le vendredi, et l'on ne rapporte d'aucun Compagnon qu'il l'ait critiqué.",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "La mosquée doit garder la forme des mosquées ; si son toit s'écroule, on y prie le ẓuhr.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "« هَذَا بَعِيدٌ » : une mosquée écroulée garde son nom et son statut. En revanche, un terrain vide où rien n'est encore bâti n'est pas une mosquée.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī (par al-Mawwāq)", avis: "Il cite le toit parmi les conditions, puis dit n'en connaître aucun fondement dans la Loi : « وَمَا عَلِمْت لِهَذَا وَجْهًا فِي الشَّرِيعَةِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : le toit n'est pas une condition, « وَعَدَمِ اشْتِرَاطِهِ وَهُوَ الْمُعْتَمَدُ » (al-Dardīr).",
+    tarjih_hattab: "Le toit n'est pas exigé : « الظَّاهِرُ عَدَمُ اشْتِرَاطِ سَقْفِهِ ». Al-Dasūqī précise qu'il l'entend dès le début et par la suite, « ابْتِدَاءً وَدَوَامًا ».",
+    tanbihat: [
+      "Pour ceux qui exigent le toit, al-Ḥaṭṭāb demande ce qu'il en est si on le remplace par des toiles. Il cite al-Ubbī : les toiles tiennent lieu de toit, « لَنَابَتْ السُّتُورُ عَنْ السَّقْفِ ».",
+      "Al-Ubbī raconte qu'à Tunis, quand le toit de la grande mosquée céda, le juge Abū Isḥāq ibn ʿAbd ar-Rafīʿ fit tendre des nattes et prêcha dessous. Un homme pieux, Abū ʿAlī al-Qarawī, le lui reprocha ; Ibn ʿArafa donnait raison au juge."
+    ],
+    divergences: [
+      "Point à comparer — ce sur quoi porte l'hésitation. Al-Dasūqī, d'après les citations d'al-Mawwāq : seulement sur la mosquée qui perd son toit, « إنَّمَا هُوَ فِي الدَّوَامِ ». Le shaykh Sālim et d'autres : aussi sur la mosquée bâtie sans toit. Al-Ḥaṭṭāb : le toit n'est exigé dans aucun des deux cas ; al-ʿAdawī : « وَالْمُعْتَمَدُ كَلَامُ الْحَطَّابِ »."
+    ],
+    exemple: "Une tempête arrache le toit de la mosquée d'un village. Le vendredi suivant, les travaux n'ont pas commencé et le temps est sec. L'imam fait le sermon et la prière dans la salle à ciel ouvert : c'est valable.",
+    erreurs_frequentes: [
+      "Croire qu'une mosquée en travaux, sans toit, oblige à prier le ẓuhr.",
+      "Confondre la mosquée sans toit avec un terrain vide : le bâtiment, lui, reste exigé (fiche 03)."
+    ],
+    termes: [
+      { ar: "تَرَدُّد", translit: "taraddoud", def: "Hésitation des savants tardifs, faute de texte clair des anciens ou parce qu'on le rapporte de plusieurs façons." },
+      { ar: "صَحْن", translit: "sahn", def: "La cour de la mosquée." }
+    ],
+    quiz: [
+      { q: "Mise en situation : le toit de la mosquée est tombé. Le vendredi suivant, que fait-on, selon l'avis retenu ?", choix: ["On prie le ẓuhr en groupe", "On y prie le vendredi", "On prie le vendredi dans un champ", "On attend la réparation"], bonne: 1, explication: "« فَتَصِحُّ فِيمَا هُدِمَ سَقْفُهُ » (al-Dasūqī)." },
+      { q: "Quelle preuve al-Ḥaṭṭāb donne-t-il ?", choix: ["La prière de la fête se fait dehors", "Le toit coûte cher", "Le sermon s'entend mieux dehors", "La Mosquée sacrée était à ciel ouvert au temps du Prophète ﷺ"], bonne: 3, explication: "« كَانَ فَضَاءً حَوْلَ الْكَعْبَةِ فِي زَمَنِهِ »." },
+      { q: "Qui fait prier le ẓuhr si le toit s'est écroulé ?", choix: ["Al-Bājī", "Ibn Rushd", "Al-Ḥaṭṭāb", "Ibn ʿArafa"], bonne: 0, explication: "« فَإِنْ انْهَدَمَ سَقْفُهُ صَلَّوْا ظُهْرًا »." },
+      { q: "À Tunis, le juge fit prier sous des nattes tendues. Qu'en disait Ibn ʿArafa ?", choix: ["Que la prière était à refaire", "Qu'il fallait changer de mosquée", "Que le juge avait raison", "Qu'il fallait un toit en pierre"], bonne: 2, explication: "« الصَّوَابُ مَا قَالَهُ الْقَاضِي أَبُو إِسْحَاقَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "160-161" },
+    alertes: [
+      "Corrigé : al-Dardīr et al-ʿAdawī portent « لَا صِحَّتِهِ » ; il faut lire le mot qui désigne la cour, comme chez al-Zurqānī : « صحنه إذ هو غير مشترط » (Shamela 14297, page 604) (n° 1253).",
+      "Précisé : Mawāhib nomme le maître d'Ibn Rushd « ابْنُ زَرْقُونٍ » ; les citations d'al-Muqaddimāt chez ʿUlaysh (21614/447) et al-Bunānī (14297/636) portent « شَيْخُنَا الْفَقِيهُ ابْنُ رِزْقٍ » ; nom laissé hors de la fiche (n° 1254).",
+      "Corrigé : al-Dasūqī porte « وَهُوَ مَا لِلْبَاجِيِّ أَوَّلًا وَهُوَ مَا لِابْنِ رُشْدٍ », lu « أَوْ لَا، وَهُوَ قَوْلُ ابْنِ رُشْدٍ » (ou non) d'après ʿUlaysh (21614/417) (n° 1255).",
+      "Qualification : « mubah » et « autre », car l'avis retenu écarte la condition ; le texte ne donne pas de terme de qualification.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 375 (Shamela 21604, page 374) ; témoins : al-Kharashī et al-ʿAdawī (91/429) ; al-Mawwāq (21611/673 et 675)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-05b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 5,
+    titre: "Faut-il vouloir y tenir la jumuʿa pour toujours ? Hésitation",
+    titre_ar: "وَقَصْدِ تَأْبِيدِهَا بِهِ",
+    objectif: "Savoir si l'on peut déplacer la prière du vendredi dans une autre mosquée pour un temps.",
+    matn: "وَقَصْدِ تَأْبِيدِهَا بِهِ",
+    regle_pratique: "Si la mosquée habituelle est inutilisable, on peut tenir la prière du vendredi dans une autre mosquée sans avoir l'intention de l'y garder pour toujours : selon l'avis le plus fort, cette intention n'est pas une condition.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Selon l'avis le plus fort, l'absence de cette intention ne nuit pas ; selon al-Bājī, « لَمْ تَصِحَّ لَهُمْ جُمُعَةٌ فِي غَيْرِهِ » (par al-Kharashī)."
+    },
+    explication: "Deuxième question de l'hésitation. Une communauté quitte sa mosquée pour une autre : doit-elle décider que la prière du vendredi y restera pour de bon ? Al-Bājī l'exige : un empêchement d'un jour ne suffit pas, il faut transférer le statut « عَلَى التَّأْبِيدِ », pour toujours. Ibn Rushd juge cela lointain. Il donne un fait : à Cordoue, on a prié le vendredi dans la mosquée d'Abū ʿUthmān sans ce transfert, alors que les savants y étaient nombreux, « مِنْ غَيْرِ نَكِيرٍ », sans que personne le critique. Al-Dardīr limite la question au transfert. Quand la prière du vendredi s'établit pour la première fois, la seule condition est de ne pas vouloir l'inverse : on a l'intention qu'elle dure, ou l'on n'a rien décidé.",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Kharashī et al-Mawwāq)", avis: "L'intention de durée est une condition ; il faut « أَنْ يُنْقَلَ إلَيْهِ هَذَا الْحُكْمُ عَلَى التَّأْبِيدِ ».", statut: "qawl" },
+      { auteur: "Ibn Rushd, al-Muqaddimāt (par al-Kharashī)", avis: "Même si l'imam déplace la prière un seul vendredi et sans excuse, « لَكَانَتْ الصَّلَاةُ مُجْزِئَةً ». Al-Kharashī ajoute qu'il a suivi al-Bājī dans un autre de ses livres.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : l'intention de durée n'est pas exigée, « وَعَدَمِهِ وَهُوَ الْأَرْجَحُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī : limiter la question au transfert d'une mosquée à l'autre est l'explication retenue, « هَذَا الْحَلُّ هُوَ الْمُعْتَمَدُ »."
+    ],
+    divergences: [
+      "Point à comparer — le champ de la question. Al-Kharashī l'explique d'abord pour toute mosquée, que la prière y commence ou y soit transférée, puis rapporte la distinction ; al-Dardīr et al-ʿAdawī retiennent la distinction."
+    ],
+    exemple: "Une fuite d'eau inonde la grande mosquée d'une ville pour trois semaines. On tient la prière du vendredi dans une autre mosquée du quartier, avec l'idée de revenir après les travaux. C'est valable.",
+    erreurs_frequentes: [
+      "Croire qu'un transfert provisoire annule la prière du vendredi.",
+      "Établir une première prière du vendredi dans une mosquée en ayant décidé d'avance qu'elle ne durera pas."
+    ],
+    termes: [
+      { ar: "قَصْدُ التَّأْبِيدِ", translit: "qasdou t-ta'bîd", def: "L'intention que la prière du vendredi reste pour toujours dans telle mosquée." }
+    ],
+    quiz: [
+      { q: "Mise en situation : la mosquée est inondée pour trois semaines ; on prie le vendredi dans une autre, avec l'idée de revenir. Est-ce valable, selon l'avis le plus fort ?", choix: ["Non, on prie le ẓuhr", "Oui, un seul vendredi", "Non, sauf si l'on ferme la première pour de bon", "Oui"], bonne: 3, explication: "« وَعَدَمِهِ وَهُوَ الْأَرْجَحُ »." },
+      { q: "Quel fait Ibn Rushd invoque-t-il ?", choix: ["Une lettre de Mālik", "Une prière du vendredi tenue à Cordoue devant de nombreux savants", "Un hadith sur Médine", "Une décision du juge de Tunis"], bonne: 1, explication: "« وَقَدْ أُقِيمَتْ الْجُمُعَةُ بِقُرْطُبَةَ فِي مَسْجِدِ أَبِي عُثْمَانَ »." },
+      { q: "Quand la prière du vendredi s'établit pour la première fois, que demande al-Dardīr ?", choix: ["De le jurer", "D'attendre un an", "De ne pas vouloir qu'elle cesse", "D'en informer les villages voisins"], bonne: 2, explication: "« فَالشَّرْطُ أَنْ لَا يَقْصِدُوا عَدَمَهُ »." },
+      { q: "Qui fait de l'intention de durée une condition ?", choix: ["Al-Bājī", "Al-Dardīr", "ʿUlaysh", "Ibn Rushd dans al-Muqaddimāt"], bonne: 0, explication: "« فَذَهَبَ الْبَاجِيُّ إلَى أَنَّ ذَلِكَ شَرْطٌ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "375" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Kharashī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Qualification : « mubah » et « autre », car l'avis retenu écarte la condition.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 375 (Shamela 21604, page 374) ; témoins : al-Kharashī et al-ʿAdawī (91/429) ; al-Mawwāq (21611/675) ; ʿUlaysh (21614/417)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-06",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 6,
+    titre: "Faut-il y faire les cinq prières ? Hésitation",
+    titre_ar: "وَإِقَامَةِ الْخَمْسِ تَرَدُّدٌ",
+    objectif: "Savoir si la prière du vendredi vaut dans une mosquée qui ne sert que ce jour-là.",
+    matn: "وَإِقَامَةِ الْخَمْسِ تَرَدُّدٌ",
+    regle_pratique: "La prière du vendredi est valable dans une mosquée où l'on ne fait pas les cinq prières quotidiennes, même si elle n'ouvre que le vendredi : selon l'avis retenu, y faire les cinq prières n'est pas une condition.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Selon l'avis retenu, « فَتَصِحُّ » ; selon Ibn Bashīr, elle ne vaut pas dans une mosquée où les cinq prières sont abandonnées sans excuse."
+    },
+    explication: "Troisième question de l'hésitation. Ibn Bashīr dit avoir entendu que les rangs doivent s'y former sans cesse, sauf empêchement inévitable. Les autres auteurs n'en parlent pas. Khalīl a pris leur silence pour un refus, car « لَوْ كَانَ شَرْطًا لَنَبَّهُوا عَلَيْهِ » : si c'était une condition, ils l'auraient signalée. Al-Ḥaṭṭāb nuance : Ibn Bashīr n'est pas tout à fait seul. Sanad cite d'al-Mukhtaṣar une phrase qui décrit un village ayant « سُوقٌ وَمَسْجِدٌ تُجْمَعُ فِيهِ الصَّلَوَاتُ », un marché et une mosquée où l'on fait les prières en groupe, ce qui suggère la condition.",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Kharashī)", avis: "« لَا بُدَّ مِنْ أَنْ يَكُونَ الصَّفُّ دَائِمًا فِيهِ », sauf empêchement inévitable.", statut: "qawl" },
+      { auteur: "Les autres auteurs, par leur silence (al-Ḥaṭṭāb, al-Dasūqī)", avis: "Ce n'est pas une condition.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : les cinq prières n'y sont pas exigées, « فَتَصِحُّ وَهُوَ الْمُعْتَمَدُ » (al-Dardīr) ; al-ʿAdawī dit faible l'avis contraire.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb invite à revoir l'attribution de cette condition au seul Ibn Bashīr, puisque Sanad rapporte d'al-Mukhtaṣar « مَا يَقْتَضِي اشْتِرَاطَ ذَلِكَ » ; il ne tranche pas.",
+      "Al-Dasūqī, d'après Muṣṭafā ar-Rammāṣī : si les cinq prières ont cessé pour une excuse, tous admettent la prière du vendredi, Ibn Bashīr compris."
+    ],
+    divergences: [
+      "Point à comparer — Ibn Bashīr est-il seul ? Al-Kharashī rapporte d'Ibn Ghāzī qu'il ne connaît cela d'aucun autre, et le conteste par la citation de Sanad, comme al-Ḥaṭṭāb."
+    ],
+    exemple: "Dans un bourg, la grande mosquée n'ouvre que le vendredi ; les autres jours, les habitants prient dans de petites salles plus proches de chez eux. La prière du vendredi y est valable, si les autres conditions sont réunies.",
+    erreurs_frequentes: [
+      "Croire qu'une mosquée qui n'ouvre que le vendredi ne convient pas.",
+      "Oublier que les autres conditions demeurent : le bâtiment, le groupe, l'imam, le sermon."
+    ],
+    termes: [
+      { ar: "جَامِع", translit: "jâmiʿ", def: "Mosquée où se fait la prière du vendredi." }
+    ],
+    quiz: [
+      { q: "Mise en situation : une mosquée n'ouvre que le vendredi. Que vaut la prière du vendredi qu'on y fait, selon l'avis retenu ?", choix: ["Elle est nulle", "Elle vaut un vendredi sur deux", "Elle est valable", "Elle vaut pour l'imam seul"], bonne: 2, explication: "« وَعَدَمُ اشْتِرَاطِهِ فَتَصِحُّ وَهُوَ الْمُعْتَمَدُ »." },
+      { q: "Qui rapporte qu'il faut y former les rangs sans cesse ?", choix: ["Al-Dardīr", "Ibn Rushd", "Al-Mawwāq", "Ibn Bashīr"], bonne: 3, explication: "« وَهُوَ قَوْلُ ابْنِ بَشِيرٍ »." },
+      { q: "Pourquoi le silence des autres auteurs vaut-il un refus ?", choix: ["Parce qu'ils ignoraient la question", "Parce qu'ils auraient signalé une vraie condition", "Parce qu'ils suivaient Ibn Bashīr", "Parce qu'ils l'ont dit à voix haute"], bonne: 1, explication: "« إذْ لَوْ كَانَ شَرْطًا لَنَبَّهُوا عَلَيْهِ »." },
+      { q: "Que remarque al-Ḥaṭṭāb ?", choix: ["Que Sanad rapporte un texte qui va dans le sens d'Ibn Bashīr", "Que Khalīl a oublié la question", "Que les cinq prières sont interdites le vendredi", "Que tous les savants exigent cette condition"], bonne: 0, explication: "« وَقَدْ نَقَلَ سَنَدٌ عَنْ الْمُخْتَصَرِ مَا يَقْتَضِي اشْتِرَاطَ ذَلِكَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "161" },
+    alertes: [
+      "Al-Ḥaṭṭāb et al-Kharashī citent « الْمُخْتَصَرِ » sans nommer son auteur ; ce n'est pas le livre de Khalīl, plus récent que Sanad ; auteur laissé indéterminé.",
+      "Qualification : « mubah » et « autre », car l'avis retenu écarte la condition.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 375 (Shamela 21604, page 374) ; témoins : al-Kharashī et al-ʿAdawī (91/429–430) ; al-Mawwāq (21611/675)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-06b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 6,
+    titre: "Prier sur le parvis et dans les rues attenantes : valable si la mosquée est pleine ou si les rangs se touchent",
+    titre_ar: "وَصَحَّتْ بِرَحَبَتِهِ وَطُرُقٍ مُتَّصِلَةٍ إنْ ضَاقَ أَوْ اتَّصَلَتْ الصُّفُوفُ",
+    objectif: "Savoir où l'on peut prier le vendredi quand on n'est pas dans la salle de prière.",
+    matn: "وَصَحَّتْ بِرَحَبَتِهِ وَطُرُقٍ مُتَّصِلَةٍ إنْ ضَاقَ أَوْ اتَّصَلَتْ الصُّفُوفُ",
+    regle_pratique: "Quand la mosquée est pleine, ou que les rangs se suivent jusqu'à l'extérieur, le fidèle peut prier le vendredi sur le parvis et dans les rues qui touchent la mosquée ; l'imam, lui, doit faire le sermon et la prière à l'intérieur.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Pour l'imam, prier ou prêcher dehors rend la prière du vendredi non valable, même si la mosquée est pleine (al-Dasūqī)."
+    },
+    explication: "Le parvis est ce qu'on a ajouté « خَارِجَ مُحِيطِهِ لِتَوْسِعَتِهِ », hors de l'enceinte, pour agrandir. Les rues sont celles qui touchent la mosquée, « مِنْ غَيْرِ حَائِلٍ مِنْ بُيُوتٍ أَوْ حَوَانِيتَ », sans maisons ni boutiques entre les deux. Al-Dardīr y joint les maisons, les boutiques et les écoles attenantes dont l'accès est libre. Deux cas suffisent, l'un ou l'autre : la mosquée est pleine, ou bien les rangs se touchent. Dans le second, al-Dardīr donne la raison : une fois l'imam assis en chaire, on n'enjambe plus les gens pour gagner une place à l'intérieur. La distance n'est pas limitée, « وَلَوْ قَدْرَ مِيلَيْنِ » (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Mālik, la Mudawwana (par al-Mawwāq)", avis: "On prie le vendredi sur les abords de la mosquée et des maisons ou boutiques d'accès libre ; si elle est pleine, même quand une rue coupe les rangs.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Ḥaqq (par al-Dasūqī)", avis: "Dans une rue souillée par les bêtes, il faut que l'impureté elle-même ne soit plus là ; sinon, celui qui avait de quoi la couvrir refait sa prière.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : valable sur le parvis et dans les rues attenantes (al-Dardīr) ; ce qui se passe quand aucun des deux cas n'est réuni est vu à la fiche 07.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : la condition « pleine ou rangs qui se touchent » vaut pour tout ce qui est hors de la mosquée, pas seulement pour les rues et le parvis.",
+      "Al-Dasūqī : peu importe que la rue soit au niveau de la mosquée ou plus bas, avec des marches.",
+      "Al-Mawwāq, d'après la Mudawwana : celui qui prie dans la rue parce que la mosquée est pleine, là où il y a des crottins et de l'urine de bêtes, sa prière lui suffit."
+    ],
+    divergences: [
+      "Point à comparer — des boutiques séparent la mosquée de la rue. Le shaykh Sālim : cela gêne. Al-ʿAdawī, cité par al-Dasūqī : cela ne gêne pas si l'on prie sur les banquettes mêmes des boutiques, « عَلَى مَسَاطِبِ تِلْكَ الْحَوَانِيتِ ».",
+      "Point à comparer — le sens du parvis : al-Dardīr et al-Kharashī y voient l'espace ajouté hors de l'enceinte ; al-Zurqānī (14297/605) signale aussi la cour et les abords de la porte."
+    ],
+    exemple: "Un vendredi de grande affluence, la salle est comble. Karim arrive et les rangs débordent sur le trottoir devant la porte. Il s'y range et suit l'imam : sa prière est valable.",
+    erreurs_frequentes: [
+      "Rester dehors par commodité alors qu'il reste de la place à l'intérieur (voir la fiche 07).",
+      "Croire que l'imam peut faire le sermon sur le parvis quand la salle est pleine.",
+      "Enjamber les gens après que l'imam s'est assis en chaire."
+    ],
+    termes: [
+      { ar: "رَحَبَة", translit: "rahaba", def: "Parvis : l'espace ajouté hors de l'enceinte de la mosquée pour l'agrandir." },
+      { ar: "مَحْجُور", translit: "mahjoûr", def: "Dont l'accès est réservé : on n'y entre pas sans permission." }
+    ],
+    quiz: [
+      { q: "Mise en situation : la salle est comble et les rangs débordent sur le trottoir. Que vaut la prière de ceux qui sont dehors ?", choix: ["Elle est nulle", "Elle est valable", "Elle compte comme un ẓuhr", "Elle vaut s'ils voient l'imam"], bonne: 1, explication: "« وَصَحَّتْ لِمَأْمُومٍ لَا لِإِمَامٍ » : l'explication d'al-Dardīr vise le fidèle, non l'imam." },
+      { q: "La salle est pleine. L'imam peut-il prêcher et prier sur le parvis ?", choix: ["Oui, comme les fidèles", "Oui, s'il a un micro", "Non, il doit être dans la mosquée", "Seulement en été"], bonne: 2, explication: "« فَلَا بُدَّ فِي صِحَّتِهَا مِنْ كَوْنِ صَلَاةِ الْإِمَامِ وَالْخُطْبَةِ بِالْمَسْجِدِ »." },
+      { q: "Qu'est-ce qu'une rue « attenante », selon al-Dardīr ?", choix: ["Une rue sans maisons ni boutiques entre elle et la mosquée", "Une rue du même quartier", "Une rue fermée aux voitures", "Une rue d'où l'on entend l'appel"], bonne: 0, explication: "« مِنْ غَيْرِ حَائِلٍ مِنْ بُيُوتٍ أَوْ حَوَانِيتَ »." },
+      { q: "Jusqu'où les rangs peuvent-ils s'étendre dans la rue ?", choix: ["Quarante coudées", "Jusqu'au premier carrefour", "Dix rangs", "Sans limite, même sur deux milles"], bonne: 3, explication: "« وَلَا حَدَّ لَهَا وَلَوْ قَدْرَ مِيلَيْنِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "375-376" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb n'en commente que la fin (fiche 07).",
+      "Texte : variantes des témoins notées au plan (n° 1249).",
+      "La phrase d'Ibn ʿArafa citée par al-Dasūqī et par al-Mawwāq demande que la mosquée soit pleine et que les rangs se touchent ; al-Mawwāq donne sa suite, qui admet la prière quand l'un des deux manque.",
+      "Qualification : « mubah » et « autre » : le segment dit où la prière du fidèle est valable.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 375–376 (Shamela 21604, pages 374–375) ; témoins : al-Kharashī et al-ʿAdawī (91/430) ; al-Mawwāq (21611/675–676) ; ʿUlaysh (21614/417–418)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-07",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 7,
+    titre: "Pas si ni l'un ni l'autre n'est réuni",
+    titre_ar: "لَا انْتَفَيَا",
+    objectif: "Savoir ce que vaut la prière du vendredi faite dehors alors qu'il restait de la place dedans.",
+    matn: "لَا انْتَفَيَا",
+    regle_pratique: "N'allez pas prier le vendredi dehors quand la mosquée a encore de la place et que les rangs n'arrivent pas jusqu'à vous : selon l'avis retenu, la prière est valable mais c'est une faute, et selon Khalīl et al-Ḥaṭṭāb elle n'est même pas valable.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Prier dehors sans l'un des deux motifs : valable mais fautif selon l'avis retenu (al-Dardīr) ; non valable selon Khalīl."
+    },
+    explication: "Le texte de Khalīl est net : si la mosquée n'est pas pleine et que les rangs ne se touchent pas, la prière faite dehors ne vaut pas. Al-Ḥaṭṭāb l'approuve en une ligne : « هَذَا هُوَ الظَّاهِرُ », comme on le comprend de Sanad, contre l'avis qu'al-Mawwāq a jugé plus fort. Al-Dardīr retient cet autre avis : valable dans tous les cas, « لَكِنَّهُ عِنْدَ انْتِفَائِهِمَا قَدْ أَسَاءَ », mais celui qui prie ainsi a mal agi. Al-Dasūqī en donne la source : c'est l'avis de Mālik dans la Mudawwana et l'audition d'Ibn al-Qāsim, d'après Ibn Rushd. Celui-ci compare avec l'homme qui prie au deuxième rang alors qu'il y a de la place au premier.",
+    aqwal: [
+      { auteur: "Khalīl ; al-Ḥaṭṭāb, d'après Sanad", avis: "Non valable.", statut: "qawl" },
+      { auteur: "Mālik, la Mudawwana et l'audition d'Ibn al-Qāsim, selon Ibn Rushd (par al-Mawwāq)", avis: "« أَنَّهُ قَدْ أَسَاءَ وَصَلَاتُهُ جَائِزَةٌ » : il a mal agi, sa prière est valable.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé, contre le texte de Khalīl : « وَالْمُعْتَمَدُ الصِّحَّةُ مُطْلَقًا » (al-Dardīr). Al-ʿAdawī dit faible l'avis de la nullité.",
+    tarjih_hattab: "Non valable, comme Khalīl : « هَذَا هُوَ الظَّاهِرُ كَمَا يُفْهَمَ مِنْ كَلَامِ صَاحِبِ الطِّرَازِ خِلَافًا لِمَا رَجَّحَهُ الْمَوَّاقُ ».",
+    tanbihat: [
+      "Al-Mawwāq cite Mālik : hors du cas où la mosquée est pleine, « وَلَا أُحِبُّ ذَلِكَ », je n'aime pas cela."
+    ],
+    divergences: [
+      "Divergence — la validité. Al-Ḥaṭṭāb : « هَذَا هُوَ الظَّاهِرُ », la prière ne vaut pas. Al-Dardīr : « وَالْمُعْتَمَدُ الصِّحَّةُ مُطْلَقًا », elle vaut toujours.",
+      "Point à comparer — la gravité de la faute. Al-Dardīr : « وَالظَّاهِرُ الْحُرْمَةُ », l'interdiction. Al-ʿAdawī, par al-Dasūqī : « بِالْكَرَاهَةِ الشَّدِيدَةِ لَا بِالْحُرْمَةِ », fortement déconseillé, sans être interdit."
+    ],
+    exemple: "Il reste cinq rangs libres à l'intérieur. Samir préfère rester seul sur le trottoir d'en face pour partir plus vite. Il a mal agi ; sa prière est valable selon l'avis retenu, mais d'autres, dont al-Ḥaṭṭāb, la disent nulle. Il devait entrer.",
+    erreurs_frequentes: [
+      "Rester dehors pour sortir plus vite, alors qu'il y a de la place.",
+      "Déduire de « valable » que c'est permis sans reproche."
+    ],
+    termes: [
+      { ar: "رَحَبَة", translit: "rahaba", def: "Parvis : l'espace ajouté hors de l'enceinte de la mosquée pour l'agrandir." }
+    ],
+    quiz: [
+      { q: "Mise en situation : il reste des rangs libres dedans, mais Samir prie seul sur le trottoir. Que vaut sa prière, selon l'avis retenu ?", choix: ["Nulle, il prie le ẓuhr", "Valable et sans reproche", "Valable, mais il a mal agi", "À refaire le vendredi suivant"], bonne: 2, explication: "« وَالْمُعْتَمَدُ الصِّحَّةُ مُطْلَقًا لَكِنَّهُ عِنْدَ انْتِفَائِهِمَا قَدْ أَسَاءَ »." },
+      { q: "Que pense al-Ḥaṭṭāb de cette prière ?", choix: ["Qu'elle est valable sans réserve", "Qu'elle n'est pas valable", "Qu'elle est meilleure dehors", "Il ne se prononce pas"], bonne: 1, explication: "« هَذَا هُوَ الظَّاهِرُ », en approuvant Khalīl." },
+      { q: "D'où vient l'avis retenu ?", choix: ["D'une coutume du Caire", "D'un avis de Sanad", "D'une phrase d'Ibn Bashīr", "De la Mudawwana et de l'audition d'Ibn al-Qāsim"], bonne: 3, explication: "« لِأَنَّ هَذَا مَذْهَبُ مَالِكٍ فِي الْمُدَوَّنَةِ وَسَمَاعُ ابْنِ الْقَاسِمِ »." },
+      { q: "À quel cas Ibn Rushd compare-t-il celui qui prie dehors sans besoin ?", choix: ["Celui qui prie au deuxième rang quand le premier a de la place", "Celui qui prie assis sans excuse", "Celui qui arrive après le sermon", "Celui qui prie avant l'heure"], bonne: 0, explication: "« مَنْ صَلَّى فِي الصَّفِّ الثَّانِي وَهُوَ يَجِدُ سَعَةً فِي الصَّفِّ الْأَوَّلِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "161" },
+    alertes: [
+      "Le muʿtamad s'écarte ici du texte de Khalīl et d'al-Ḥaṭṭāb ; la règle pratique donne les deux et suit le muʿtamad.",
+      "Qualification : « makruh », d'après al-ʿAdawī (fortement déconseillé) et la parole de Mālik ; al-Dardīr penche pour l'interdiction (voir les divergences).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 376 (Shamela 21604, page 375) ; témoins : al-Kharashī et al-ʿAdawī (91/430) ; al-Mawwāq (21611/675–676) ; ʿUlaysh (21614/418)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-07b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 7,
+    titre: "Pas non plus dans la réserve des lampes, sur le toit, dans une maison ou une boutique",
+    titre_ar: "كَبَيْتِ الْقَنَادِيلِ وَسَطْحِهِ وَدَارٍ وَحَانُوتٍ",
+    objectif: "Reconnaître les lieux où la prière du vendredi ne vaut pas, même tout près de la mosquée.",
+    matn: "كَبَيْتِ الْقَنَادِيلِ وَسَطْحِهِ وَدَارٍ وَحَانُوتٍ",
+    regle_pratique: "La prière du vendredi n'est pas valable dans une pièce de la mosquée à l'accès réservé, sur son toit, ni dans une maison ou une boutique voisine où l'on n'entre qu'avec permission, même si la mosquée est pleine.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "La prière du vendredi n'est pas valable ; pour le toit, Ibn al-Qāsim : « وَيُعِيدُ أَبَدًا », on la refait même après son temps (par al-Dasūqī)."
+    },
+    explication: "Khalīl cite quatre lieux. La réserve où l'on gardait les lampes : « لِأَنَّهُ مَحْجُورٌ », son accès est réservé. Al-Dasūqī y joint la réserve des nattes et des tapis et le local de l'eau. Le toit, « وَلَوْ ضَاقَ », même si la mosquée est pleine. La maison et la boutique attenantes, si leur accès est réservé, même quand le propriétaire donne la permission. Si l'on y entre librement, elles suivent la règle des rues attenantes (fiche 06b). Pourquoi la rue et pas le toit ? Al-Dasūqī : la rue touche le sol de la mosquée.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, la Mudawwana (par al-Dasūqī)", avis: "Jamais valable sur le toit ; Ibn Shās : « وَهُوَ الْمَشْهُورُ ».", statut: "mashhur" },
+      { auteur: "Mālik, Ashhab, Muṭarrif, Ibn al-Mājishūn et Aṣbagh (par al-Dasūqī)", avis: "Valable sur le toit dans tous les cas ; c'est seulement déconseillé au départ.", statut: "qawl" },
+      { auteur: "Ibn al-Mājishūn, autre avis (par al-Dasūqī)", avis: "Valable sur le toit pour le muezzin seulement.", statut: "qawl" },
+      { auteur: "Ḥamdīs (par al-Dasūqī)", avis: "Permis sur le toit si la mosquée est pleine.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : non valable dans ces quatre lieux (al-Dardīr) ; pour la maison et la boutique, seulement si leur accès est réservé.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : la plate-forme de ceux qui répètent la voix de l'imam convient, si son accès n'est pas réservé.",
+      "Al-Dasūqī : Sanad objecte, pour la réserve des lampes, qu'elle fait partie de la mosquée, et que les épouses du Prophète ﷺ priaient le vendredi dans leurs chambres, plus fermées encore. Al-Dasūqī répond que ce peut être une règle propre aux Mères des croyants."
+    ],
+    divergences: [
+      "Point à comparer — la réserve des lampes : Sanad discute la règle (al-Dasūqī, al-ʿAdawī) ; Khalīl, al-Dardīr et al-Jallāb la maintiennent."
+    ],
+    exemple: "La mosquée est comble. Le voisin ouvre son salon, qui donne sur la salle, et invite dix fidèles à y suivre l'imam. Leur prière du vendredi n'y est pas valable : le salon reste un lieu privé. Ils se rangent dans la rue, à la suite des rangs.",
+    erreurs_frequentes: [
+      "Suivre la prière du vendredi depuis son appartement voisin de la mosquée.",
+      "Croire que la permission du propriétaire suffit.",
+      "Monter sur le toit parce que la salle est pleine."
+    ],
+    termes: [
+      { ar: "بَيْتُ الْقَنَادِيلِ", translit: "baytou l-qanâdîl", def: "La réserve où l'on garde les lampes de la mosquée ; pièce à l'accès réservé." },
+      { ar: "مَحْجُور", translit: "mahjoûr", def: "Dont l'accès est réservé : on n'y entre pas sans permission." }
+    ],
+    quiz: [
+      { q: "Mise en situation : la mosquée est pleine et un voisin invite des fidèles à suivre l'imam depuis son salon. Est-ce valable ?", choix: ["Oui, avec sa permission", "Oui, si la porte reste ouverte", "Oui, si l'on entend l'imam", "Non, même avec sa permission"], bonne: 3, explication: "« أَيْ وَلَوْ أَذِنَ أَهْلُهُمَا بِالدُّخُولِ لِلصَّلَاةِ فِيهِمَا »." },
+      { q: "Que dit l'avis répandu de la prière du vendredi sur le toit ?", choix: ["Elle est valable si la mosquée est pleine", "Elle est valable pour le muezzin", "Elle n'est pas valable, même si la mosquée est pleine", "Elle est la meilleure"], bonne: 2, explication: "« ابْنُ شَاسٍ وَهُوَ الْمَشْهُورُ »." },
+      { q: "Pourquoi la rue convient-elle et pas le toit ?", choix: ["Parce que la rue est plus large", "Parce que la rue touche le sol de la mosquée", "Parce que le toit est au soleil", "Parce que la rue est plus calme"], bonne: 1, explication: "« أَنَّ الطُّرُقَ مُتَّصِلَةٌ بِأَرْضِهِ »." },
+      { q: "Pourquoi la réserve des lampes ne convient-elle pas ?", choix: ["Parce que son accès est réservé", "Parce qu'elle est sombre", "Parce qu'elle est trop petite", "Parce qu'elle sent l'huile"], bonne: 0, explication: "« لِأَنَّهُ مَحْجُورٌ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "376" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Qualification : « wajib » et « shart », par rattachement à la condition de la mosquée (fiche 03).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 376 (Shamela 21604, page 375) ; témoins : al-Kharashī et al-ʿAdawī (91/430) ; al-Mawwāq (21611/676)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-08",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 8,
+    titre: "Condition : un groupe capable de faire vivre un village, sans nombre fixé, la première fois",
+    titre_ar: "وَبِجَمَاعَةٍ تَتَقَرَّى بِهِمْ قَرْيَةٌ بِلَا حَدٍّ أَوَّلًا",
+    objectif: "Savoir quelle communauté doit exister dans un lieu pour qu'on y tienne la prière du vendredi.",
+    matn: "وَبِجَمَاعَةٍ تَتَقَرَّى بِهِمْ قَرْيَةٌ بِلَا حَدٍّ أَوَّلًا",
+    regle_pratique: "La prière du vendredi n'est due et valable que dans un lieu où vit un groupe assez fort pour y demeurer toute l'année en sécurité, sans dépendre d'autrui ; aucun nombre n'est fixé, et il suffit que ce groupe vive sur place, sans être tout entier présent à la prière.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Sans ce groupe dans le lieu, la prière du vendredi n'est ni obligatoire ni valable (al-Dasūqī)."
+    },
+    explication: "« Faire vivre un village », c'est pouvoir y rester « آمِنِينَ مُسْتَغْنِينَ عَنْ غَيْرِهِمْ », en sécurité et sans avoir besoin des autres pour se défendre. Le nombre dépend du pays : là où l'on vit en paix, un petit groupe suffit ; là où l'on craint les troubles, il en faut plus (Ibn ʿAbd as-Salām, Ibn Farḥūn). Trois ou quatre personnes ne suffisent pas (al-Bājī). Reste un mot de Khalīl : « أَوَّلًا », la première fois. Il a compris que ce groupe doit assister au premier vendredi tenu dans le lieu, puis que douze hommes suffisent. Al-Ḥaṭṭāb lit autrement la source, Ibn ʿAbd as-Salām : le groupe doit exister dans le village, le premier vendredi comme les suivants, mais jamais assister en entier. Les maîtres ont suivi al-Ḥaṭṭāb.",
+    aqwal: [
+      { auteur: "Al-Abharī, Ibn al-Qaṣṣār, ʿAbd al-Wahhāb et al-Bājī (par al-Ubbī, cité par al-Ḥaṭṭāb)", avis: "Pas de nombre fixé ; al-Māzarī et Ibn Rushd : « وَهُوَ الْمَشْهُورُ ».", statut: "mashhur" },
+      { auteur: "Muṭarrif et Ibn al-Mājishūn, al-Wāḍiḥa (par Ibn Nājī, cité par al-Ḥaṭṭāb)", avis: "« الثَّلَاثُونَ وَمَا قَارَبَهَا », trente ou presque ; c'était la fatwa en Ifrīqiya.", statut: "qawl" },
+      { auteur: "Al-Lumaʿ (par al-Bisāṭī, cité par al-Ḥaṭṭāb)", avis: "Dix ; un autre livre dit douze, et al-Mukhtaṣar laisse entendre cinquante.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : pas de nombre fixé (al-Dardīr). Pour le premier vendredi, l'avis retenu est celui d'al-Ḥaṭṭāb, non la lettre de Khalīl : la présence du groupe dans le village suffit, « وَقَدْ ارْتَضَى الْأَشْيَاخُ مَا قَالَهُ ح » (al-Dasūqī ; ح désigne Muḥammad al-Ḥaṭṭāb).",
+    tarjih_hattab: "Le groupe est une condition d'obligation et de validité chaque vendredi, par sa présence dans le village : « فَلَا يُشْتَرَطُ حُضُورُهُمْ بَلْ تَصِحُّ بِاثْنَيْ عَشَرَ مِنْهُمْ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après al-Ubbī : le marché n'est pas exigé ; Mālik l'a cité parce qu'il annonce une population nombreuse.",
+      "Al-Ḥaṭṭāb, d'après al-Ubbī et Sanad : les maisons doivent se toucher ou être proches. Al-Ubbī trouve plus juste d'admettre des maisons séparées si leurs habitants s'entraident et se défendent ensemble.",
+      "Al-Ḥaṭṭāb : si une partie du groupe quitte le village pour de bon et que le reste ne suffit plus, la prière du vendredi n'est plus due ; s'ils sont partis tout près avec l'intention de revenir, elle reste due."
+    ],
+    divergences: [
+      "Divergence — le premier vendredi. Khalīl, suivi mot à mot par al-Dardīr : le groupe entier doit y assister, « لَمْ تَصِحَّ » s'il n'en vient que douze. Al-Ḥaṭṭāb : douze suffisent toujours, si le groupe vit sur place. Al-Dardīr lui-même appelle la lecture d'al-Ḥaṭṭāb « التَّحْرِيرُ », la mise au point, et al-ʿAdawī écrit : « وَهُوَ الْمُعْتَمَدُ ».",
+      "Point à comparer — al-Mawwāq rapporte sa propre fatwa : trente hommes au village, sinon l'on prie le ẓuhr ; mais si douze ont prié le vendredi, cela leur suffit."
+    ],
+    exemple: "Un hameau compte trois familles, qui dépendent du bourg voisin pour vivre et se défendre. On n'y établit pas la prière du vendredi. Le bourg, lui, vit par lui-même : elle y est due, même si beaucoup d'habitants sont absents un vendredi.",
+    erreurs_frequentes: [
+      "Chercher un nombre exact d'habitants : l'avis répandu n'en fixe pas.",
+      "Croire que tout le groupe doit être présent à la mosquée.",
+      "Confondre ce groupe avec les douze hommes présents (fiche 08b)."
+    ],
+    termes: [
+      { ar: "التَّقَرِّي", translit: "at-taqarrî", def: "Pour un groupe : pouvoir former un village, y demeurer en sécurité sans dépendre d'autrui." },
+      { ar: "الثَّوَاءُ", translit: "ath-thawâ'", def: "Le fait de demeurer, de séjourner dans un lieu." }
+    ],
+    quiz: [
+      { q: "Mise en situation : quatre personnes vivent dans un lieu isolé. Établissent-elles la prière du vendredi ?", choix: ["Oui, si l'un d'eux sait prêcher", "Non, elles ne peuvent former un village", "Oui, avec un cinquième", "Oui, une fois par mois"], bonne: 1, explication: "« وَمُنِعَ ذَلِكَ فِي الثَّلَاثَةِ وَالْأَرْبَعَةِ » (al-Bājī)." },
+      { q: "Quel nombre d'habitants l'avis répandu fixe-t-il ?", choix: ["Aucun", "Trente", "Quarante", "Cinquante"], bonne: 0, explication: "« لَا حَدَّ لِمَنْ يُقَامُ بِهِمْ »." },
+      { q: "Pourquoi le nombre varie-t-il selon les pays ?", choix: ["Parce que les mosquées y sont plus grandes", "Parce que le climat change", "Parce que les marchés sont différents", "Parce que la sécurité n'y est pas la même"], bonne: 3, explication: "« فِي كَثْرَةِ الْأَمْنِ وَالْخَوْفِ »." },
+      { q: "Selon l'avis retenu, que doit faire ce groupe ?", choix: ["Être présent en entier chaque vendredi", "Être présent en entier le premier vendredi", "Vivre dans le lieu, sans être présent en entier", "Se réunir la veille"], bonne: 2, explication: "« شَرْطُ وُجُوبٍ وَصِحَّةٍ وَإِنْ لَمْ يَحْضُرُوا الْجُمُعَةَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "161-164" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib et al-Kharashī portent « أَوْ لَا بِلَا حَدٍّ » ; leçon d'al-Dardīr et du Mukhtaṣar seul retenue (n° 1248).",
+      "Corrigé : Mawāhib imprime « وَنَصْبُ لِأَسْوَاقِ عِيَاضٍ » ; al-Mawwāq (21611/676) a « مِمَّنْ يُمْكِنُهُمْ الثَّوَاءُ وَنَصْبُ », puis le mot « marchés » (tenir des marchés), et une nouvelle phrase dite par ʿIyāḍ (n° 1256).",
+      "Précisé : al-Bisāṭī, chez al-Ḥaṭṭāb : « فَفِي الْوَاضِحَةِ لَا دُونَهَا », le nombre est tombé ; al-Mawwāq (21611/677) et Ibn Nājī donnent trente et ce qui s'en approche (n° 1257).",
+      "Précisé : al-Kharashī cite al-Ḥaṭṭāb avec « فِي كُلِّ مَسْجِدٍ » ; Mawāhib a « فِي كُلِّ جُمُعَةٍ », qui convient au sens (n° 1258).",
+      "Le titre garde la lettre de Khalīl (« la première fois ») ; la règle pratique suit l'avis retenu.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 376–377 (Shamela 21604, pages 375–376) ; témoins : al-Kharashī et al-ʿAdawī (91/430–431) ; al-Mawwāq (21611/676–677)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-08b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 8,
+    titre: "Ensuite, douze hommes présents jusqu'au salut suffisent",
+    titre_ar: "وَإِلَّا فَتَجُوزُ بِاثْنَيْ عَشَرَ بَاقِينَ لِسَلَامِهَا",
+    objectif: "Savoir combien d'hommes doivent être présents à la prière du vendredi, et jusqu'à quand.",
+    matn: "وَإِلَّا فَتَجُوزُ بِاثْنَيْ عَشَرَ بَاقِينَ لِسَلَامِهَا",
+    regle_pratique: "Pour que la prière du vendredi soit valable, il faut au moins douze hommes habitant le lieu à demeure, en plus de l'imam, présents au sermon et dont la prière reste valable jusqu'au salut.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Si la prière d'un seul des douze s'annule, même après le salut de l'imam, « بَطَلَتْ عَلَى الْجَمِيعِ », elle est nulle pour tous (al-Dardīr)."
+    },
+    explication: "Le groupe de la fiche 08 vit dans le lieu ; les douze, eux, sont présents. Le nombre vient du hadith de la caravane : ce jour-là, « لَمْ يَبْقَ مَعَهُ » que douze hommes avec le Prophète ﷺ. Al-Dardīr précise qui compte : « رَجُلًا أَحْرَارًا مُتَوَطِّنِينَ غَيْرَ الْإِمَامِ », des hommes libres, établis dans le lieu, sans compter l'imam. Celui qui habite à environ un farsakh doit venir, mais il ne compte pas parmi les douze (al-Dasūqī). Ils doivent rester jusqu'au salut. Khalīl réserve ce nombre aux vendredis qui suivent le premier ; selon l'avis retenu, il vaut dès le premier (fiche 08).",
+    aqwal: [
+      { auteur: "Les malikites, par le hadith de la caravane (al-Bājī, cité par al-Ḥaṭṭāb)", avis: "La prière du vendredi vaut avec douze hommes et l'imam.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Ubbī, cité par al-Ḥaṭṭāb)", avis: "Si les autres sont aux labours ou à la moisson, « إذَا بَقِيَ مِنْهُمْ فِي الْقَرْيَةِ اثْنَا عَشَرَ رَجُلًا جَمَعُوا ».", statut: "non_precise" },
+      { auteur: "Plusieurs maîtres d'Ibn Nājī (cité par al-Ḥaṭṭāb)", avis: "Le groupe entier est exigé chaque vendredi ; Ibn ʿArafa l'a dit aussi, puis est revenu au premier avis à la fin de sa vie.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : douze hommes, en plus de l'imam, présents jusqu'au salut, « وَلَوْ فِي أَوَّلِ جُمُعَةٍ », même le premier vendredi (al-Dardīr).",
+    tarjih_hattab: "Douze suffisent chaque vendredi, le premier compris, si le groupe de la fiche 08 vit dans le lieu.",
+    tanbihat: [
+      "Al-Dasūqī : si l'un des douze saigne du nez et sort se laver pour reprendre sa prière où il l'a laissée, il compte toujours parmi eux.",
+      "Al-Dasūqī : un retardataire entre à la seconde rakʿa, puis l'un des douze perd ses ablutions. Le retardataire ne le remplace pas, car il n'a pas assisté au sermon.",
+      "Al-Ḥaṭṭāb, d'après Ibn Nājī : deux avis sur ceux qui ne sont pas tenus à cette prière, comme le voyageur : comptent-ils pour compléter le groupe ? Al-Dardīr ne compte que des hommes établis dans le lieu."
+    ],
+    divergences: [
+      "Divergence — à partir de quand douze suffisent. Khalīl : après le premier vendredi. Al-Ḥaṭṭāb, suivi par al-Dardīr dans sa mise au point : dès le premier.",
+      "Point à comparer — al-Kharashī rapporte une troisième lecture du texte : le groupe entier est exigé au début de la prière, puis douze suffisent si les autres partent."
+    ],
+    exemple: "Un vendredi de moisson, il ne reste au village que l'imam et douze hommes du lieu ; les autres sont aux champs, tout près. Ils tiennent la prière du vendredi. Si l'un des douze quitte la prière avant le salut, elle est nulle pour tous.",
+    erreurs_frequentes: [
+      "Compter l'imam parmi les douze.",
+      "Compter un voyageur ou un habitant d'un autre village pour arriver à douze.",
+      "Croire que les douze peuvent partir après le sermon."
+    ],
+    termes: [
+      { ar: "اِسْتِيطَان", translit: "istîtân", def: "Le fait d'habiter un lieu avec l'intention d'y demeurer pour de bon." }
+    ],
+    quiz: [
+      { q: "Mise en situation : l'imam et onze hommes du village sont présents. Peuvent-ils prier le vendredi ?", choix: ["Oui, l'imam est le douzième", "Oui, si un voyageur se joint à eux", "Oui, si le sermon est court", "Non, il faut douze hommes en plus de l'imam"], bonne: 3, explication: "« غَيْرَ الْإِمَامِ »." },
+      { q: "L'un des douze annule sa prière juste après le salut de l'imam, avant le sien. Que se passe-t-il ?", choix: ["La prière est nulle pour tous", "Elle n'est nulle que pour lui", "Elle vaut pour l'imam seul", "Rien ne change"], bonne: 0, explication: "« وَلَوْ بَعْدَ سَلَامِ الْإِمَامِ بَطَلَتْ عَلَى الْجَمِيعِ »." },
+      { q: "Sur quoi s'appuie le nombre de douze ?", choix: ["Sur le nombre des mois", "Sur une coutume de Médine", "Sur le hadith de la caravane", "Sur une décision de ʿUmar"], bonne: 2, explication: "« لِمَا جَاءَ فِي حَدِيثِ الْعِيرِ »." },
+      { q: "Un homme habite à environ un farsakh du village et vient prier. Compte-t-il parmi les douze ?", choix: ["Oui, puisqu'il doit venir", "Non, bien qu'il doive venir", "Oui, s'il vient chaque semaine", "Oui, s'il arrive avant l'imam"], bonne: 1, explication: "« وَإِنْ وَجَبَتْ عَلَيْهِ لَكِنْ لَا تَنْعَقِدُ بِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "161-164" },
+    alertes: [
+      "Texte : même lemme que la fiche 08, autre règle ; vocalisation d'al-Dardīr.",
+      "Al-Ḥaṭṭāb rapporte par Ibn Nājī une phrase attribuée à Ibn ʿAbd as-Salām qui exige le nombre chaque vendredi, à l'inverse de la phrase qu'il a citée plus haut ; il ne la discute pas. Fiche rédigée d'après sa propre conclusion. Alerte non bloquante.",
+      "La présence des douze au sermon vient d'al-Dasūqī : « وَحُضُورُ الِاثْنَيْ عَشَرَ لَهَا شَرْطٌ فِي صِحَّتِهَا ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 376–377 (Shamela 21604, pages 375–376) ; témoins : al-Kharashī et al-ʿAdawī (91/430–431) ; al-Mawwāq (21611/676–677)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-199 */
 ]);
