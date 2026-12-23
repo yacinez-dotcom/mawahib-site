@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.03
+/* Données — Glossaire, partie 3 — v2.04
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -167,7 +167,8 @@
    v2.00 : 9 termes de l’unité 187 (sal-01-15-13 à -16b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v2.01 : 8 termes de l’unité 188 (sal-01-15-17 à -19b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v2.02 : 6 termes de l’unité 189 (sal-01-15-20 à -22) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
-   v2.03 : 3 termes de l’unité 192 (sal-01-15-29 à -33) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
+   v2.03 : 3 termes de l’unité 192 (sal-01-15-29 à -33) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
+   v2.04 : 5 termes de l’unité 193 (sal-01-15-34 à -34g) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -841,6 +842,12 @@ App.data.ajouterTermes([
   /* Unité 192 */
   { ar: "سَفْر", translit: "safr", def: "Des voyageurs : nom collectif, à ne pas confondre avec سَفَر, le voyage." },
   { ar: "أَوْبَة", translit: "awba", def: "Le retour du voyageur chez lui, son affaire réglée." },
-  { ar: "طُرُوق", translit: "touroûq", def: "Arriver chez les siens de nuit, à l'improviste." }
+  { ar: "طُرُوق", translit: "touroûq", def: "Arriver chez les siens de nuit, à l'improviste." },
+  /* Unité 193 */
+  { ar: "جِدُّ السَّيْرِ", translit: "jiddou s-sayr", def: "Le fait de se presser en voyage ; selon la Mudawwana, pour ne pas manquer quelque chose." },
+  { ar: "مَنْهَل", translit: "manhal", def: "L'étape : l'endroit où le voyageur s'arrête, même sans point d'eau ; à l'origine, un point d'eau où boivent les chameaux." },
+  { ar: "جَمْعُ تَقْدِيمٍ", translit: "jamʿou taqdîm", def: "Réunion avancée : prier la seconde prière à l'heure de la première." },
+  { ar: "جَمْعُ تَأْخِيرٍ", translit: "jamʿou ta'khîr", def: "Réunion retardée : prier la première prière à l'heure de la seconde." },
+  { ar: "الْجَمْعُ الصُّورِيُّ", translit: "al-jamʿou s-soûriyy", def: "Réunion apparente : prier la première à la fin de son temps et la seconde au début du sien ; chacune reste dans son temps." }
 /* FIN-GLOSSAIRE */
 ]);

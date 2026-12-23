@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 39 — v39.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 39 — v39.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-15 (la prière du voyageur).
    v39.0 : unité 192 — sal-01-15-29 à -33 (Mawāhib, t. 2, p. 152–153 ; al-Dardīr / al-Dasūqī, t. 1, p. 366–368) (2026-12-23) ;
            nouvelle partie : sal-01-p38.js est figé à ≈ 161 Ko ; n° 1234, 1235 ;
-           témoins : al-Kharashī et al-ʿAdawī (91/419–421), al-Mawwāq (21611/662–663). */
+           témoins : al-Kharashī et al-ʿAdawī (91/419–421), al-Mawwāq (21611/662–663).
+   v39.1 : unité 193 — sal-01-15-34 à -34g, début de la réunion de deux prières (Mawāhib, t. 2, p. 153–154 ; al-Dardīr / al-Dasūqī, t. 1,
+           p. 368–369) (2026-12-23) ; fiche 33 complétée (al-Dasūqī, 21604/367) ; n° 1236 à 1239 ;
+           témoins : al-Kharashī et al-ʿAdawī (91/421–423), al-Mawwāq (21611/663–665). */
 App.data.ajouterFiches([
   /* Unité 192 */
   {
@@ -322,7 +325,8 @@ App.data.ajouterFiches([
       "Al-Dasūqī : celui qui part va saluer ses proches ; à son retour, il est recommandé que ce soit eux qui viennent le saluer."
     ],
     divergences: [
-      "Concordance — le statut de l'arrivée de nuit : Ibn Rushd (par al-Ḥaṭṭāb), al-Dardīr et al-Kharashī la disent déconseillée ; al-Dardīr et al-Kharashī la limitent à l'homme marié dont l'arrivée n'est pas connue."
+      "Concordance — le statut de l'arrivée de nuit : Ibn Rushd (par al-Ḥaṭṭāb), al-Dardīr et al-Kharashī la disent déconseillée ; al-Dardīr et al-Kharashī la limitent à l'homme marié dont l'arrivée n'est pas connue.",
+      "Point à comparer — la durée de l'absence. Al-Dasūqī : arriver de nuit est déconseillé que l'absence ait été courte ou longue, « وَهُوَ كَذَلِكَ عَلَى الْمُعْتَمَدِ » ; ʿAbq (ʿAbd al-Bāqī az-Zurqānī) : seulement après une longue absence."
     ],
     exemple: "L'avion de Yassine atterrit à deux heures du matin. Il a prévenu son épouse la veille : il peut rentrer. Sans l'avoir prévenue, mieux vaudrait attendre le matin.",
     erreurs_frequentes: [
@@ -345,6 +349,361 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 367–368 (Shamela 21604, pages 366–367) ; témoins : al-Kharashī et al-ʿAdawī (91/421) ; al-Mawwāq (21611/663)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-192 */
+  /* Unité 193 */
+  {
+    id: "sal-01-15-34",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 34,
+    titre: "Permis : réunir ẓuhr et ʿaṣr en voyage terrestre, même court, même sans hâte, sans réprobation",
+    titre_ar: "وَرُخِّصَ لَهُ جَمْعُ الظُّهْرَيْنِ بِبَرٍّ وَإِنْ قَصُرَ وَلَمْ يَجِدَّ بِلَا كُرْهٍ",
+    objectif: "Savoir quel voyageur peut réunir le ẓuhr et le ʿaṣr.",
+    matn: "وَرُخِّصَ لَهُ جَمْعُ الظُّهْرَيْنِ بِبَرٍّ وَإِنْ قَصُرَ وَلَمْ يَجِدَّ بِلَا كُرْهٍ",
+    regle_pratique: "Le voyageur par voie de terre peut réunir le ẓuhr et le ʿaṣr, même si son voyage est trop court pour raccourcir et même s'il n'est pas pressé ; c'est permis sans être déconseillé, mais mieux vaut prier chacune à son heure.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Ne pas réunir est préférable (al-Dardīr : la permission est « بِمَعْنَى خِلَافِ الْأَوْلَى »)."
+    },
+    explication: "Al-Dardīr : cette dispense vaut pour l'homme et la femme, « لِمَشَقَّةِ فِعْلِ كُلٍّ مِنْهُمَا فِي وَقْتِهِ وَمَشَقَّةِ السَّفَرِ ». Elle vaut sur terre, « لَا فِي بَحْرٍ », car on ne l'étend pas au-delà du cas pour lequel elle est rapportée. Al-Dasūqī et al-Kharashī : le voyage ne doit être ni un voyage de désobéissance ni un voyage de divertissement ; si un tel voyageur a réuni ses prières, il n'a rien à refaire. Al-Ḥaṭṭāb s'arrête sur celui qui voyage à pied : le cavalier peut réunir sans aucun doute ; pour le marcheur, on a hésité, et il retient que oui.",
+    aqwal: [
+      { auteur: "Avis répandu, rapporté par Ibn ʿArafa et Ibn al-Ḥājib (par al-Mawwāq) et par Ibn Rushd (par al-Dasūqī)", avis: "La réunion est permise, « الْمَشْهُورُ جَوَازُ جَمْعِ الْمُشْتَرَكَتَيْنِ لِلْمُسَافِرِ », et « لَا يُكْرَهُ الْجَمْعُ عَلَى الْمَشْهُورِ ».", statut: "mashhur" },
+      { auteur: "Mālik (samāʿ Ibn al-Qāsim, par al-Mawwāq)", avis: "« إنِّي لَأَكْرَهُ الْجَمْعَ بَيْنَ الصَّلَاتَيْنِ فِي السَّفَرِ » ; il est plus souple pour les femmes. Ibn Rushd : il vise celui qui n'est pas pressé.", statut: "qawl" },
+      { auteur: "ʿAbd al-Wahhāb (par al-Mawwāq)", avis: "« يَجُوزُ الْجَمْعُ فِي طَوِيلِ السَّفَرِ وَقَصِيرِهِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis sur terre, voyage long ou court, pressé ou non (al-Dardīr : « وَالْمَشْهُورُ الْأَوَّلُ ») ; à pied comme sur une monture, « وَهُوَ الْمُعْتَمَدُ » (al-Dasūqī).",
+    tarjih_hattab: "Le marcheur peut réunir ses prières comme le cavalier : « وَالْأَوَّلُ أَظْهَرُ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite Ibn ʿĀt, par Zarrūq : le marcheur aussi peut être pressé, « لِأَنَّ جَدَّ السَّيْرِ يُوجَدُ مِنْهُ ».",
+      "Al-Dardīr annonce six causes qui permettent de réunir deux prières : le voyage, la pluie, la boue avec l'obscurité, la maladie, ʿArafa et Muzdalifa ; les deux dernières relèvent du ḥajj."
+    ],
+    divergences: [
+      "Concordance — le marcheur : al-Ḥaṭṭāb (« أَظْهَرُ ») et al-Dasūqī (« الْمُعْتَمَدُ ») suivent Ibn ʿĀt ; al-Mawwāq ne cite qu'Ibn ʿAllāq, qui réserve la dispense à celui qui est sur une monture.",
+      "Point à comparer — la mer. Al-Dardīr, al-Kharashī et al-Mawwāq : pas de réunion en mer. Un commentateur cité par al-ʿAdawī se demande si celui qui n'exige pas d'être pressé sur terre ne devrait pas la permettre aussi en mer."
+    ],
+    exemple: "Julien fait en voiture un trajet de soixante kilomètres, trop court pour raccourcir. Il peut réunir le ẓuhr et le ʿaṣr, chacun en quatre rakʿa. S'il peut s'arrêter facilement pour chacun, c'est mieux.",
+    erreurs_frequentes: [
+      "Croire que réunir et raccourcir vont toujours ensemble : on peut réunir dans un voyage trop court pour raccourcir.",
+      "Croire que réunir est recommandé en voyage : c'est seulement permis."
+    ],
+    termes: [
+      { ar: "جَمْع", translit: "jamʿ", def: "Jonction de deux prières en un seul temps (à ʿArafa, la nuit de pluie, en voyage)." },
+      { ar: "رُخْصَة", translit: "roukhsa", def: "Dispense accordée par la Loi en raison d'une difficulté." },
+      { ar: "الظُّهْرَانِ", translit: "az-zouhrâni", def: "« Les deux ẓuhr » : le ẓuhr et le ʿaṣr, nommés ensemble par extension (taghlîb)." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Julien fait par la route un voyage trop court pour raccourcir. Peut-il réunir le ẓuhr et le ʿaṣr ?", choix: ["Non, il faut quatre barīd", "Oui, mais en deux rakʿa chacun", "Oui, en quatre rakʿa chacun", "Seulement s'il est malade"], bonne: 2, explication: "« وَإِنْ قَصُرَ » : la longueur du voyage n'est pas exigée pour réunir." },
+      { q: "Que vaut-il mieux faire, selon al-Dardīr ?", choix: ["Réunir toujours", "Prier chacune à son heure", "Réunir seulement la nuit", "Retarder les deux au lendemain"], bonne: 1, explication: "La permission est « بِمَعْنَى خِلَافِ الْأَوْلَى »." },
+      { q: "Où cette dispense ne vaut-elle pas, selon al-Dardīr ?", choix: ["En montagne", "Dans le désert", "En ville étrangère", "En mer"], bonne: 3, explication: "« أَيْ فِيهِ لَا فِي بَحْرٍ »." },
+      { q: "Et celui qui voyage à pied, selon al-Ḥaṭṭāb et al-Dasūqī ?", choix: ["Il peut réunir aussi", "Il ne peut jamais réunir", "Il doit d'abord raccourcir", "Il réunit seulement en groupe"], bonne: 0, explication: "« وَالْأَوَّلُ أَظْهَرُ » ; « وَهُوَ الْمُعْتَمَدُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "153-154" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib ne cite que « وَرُخِّصَ لَهُ جَمْعُ الظُّهْرَيْنِ » ; la suite est complétée d'après al-Dardīr ; al-Kharashī : « قَصَرَ وَلَمْ يَجِدْ » (n° 1216).",
+      "Texte : dans Mawāhib (569/704), « تَرَدَّدَ بَعْضُهُمْ فِي جَمْعِ الرَّاجِلِ وَرَاءَهُ بِخِلَافِ الرَّاكِبِ » : « وَرَاءَهُ » est sans doute une faute pour un verbe (« et l'a jugé différent du cavalier ») ; le sens ne change pas (n° 1236).",
+      "Qualification : « mubah » d'après al-Dardīr (« جَوَازًا ») ; nature « autre ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 368 (Shamela 21604, page 367) ; témoins : al-Kharashī et al-ʿAdawī (91/421–422) ; al-Mawwāq (21611/663–664)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-34b",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 34,
+    titre: "Selon la Mudawwana : à condition de se hâter pour une affaire",
+    titre_ar: "وَفِيهَا شَرْطُ الْجِدِّ لِإِدْرَاكِ أَمْرٍ",
+    objectif: "Connaître la condition posée par la Mudawwana, et savoir qu'elle n'est pas l'avis répandu.",
+    matn: "وَفِيهَا شَرْطُ الْجِدِّ لِإِدْرَاكِ أَمْرٍ",
+    regle_pratique: "Selon la Mudawwana, le voyageur ne réunit ses prières que s'il se presse pour ne pas manquer quelque chose, comme rattraper son groupe ; mais l'avis répandu n'exige pas cette hâte.",
+    qualification: {
+      hukm: "mubah",
+      nature: "shart",
+      effet_si_omis: "Selon cet avis seulement, celui qui a réuni sans être pressé refait la seconde prière dans le temps (al-Kharashī)."
+    },
+    explication: "Al-Dardīr : cette hâte n'est pas « لِمُجَرَّدِ قَطْعِ الْمَسَافَةِ », le simple désir d'avancer. Al-Dasūqī cite la Mudawwana : le voyageur ne réunit que « إلَّا إذَا جَدَّ بِهِ السَّيْرُ وَيَخَافُ فَوَاتَ أَمْرٍ » ; il s'agit par exemple d'un groupe à rejoindre, d'un bien, ou de ce qu'on craint de manquer. Peu importe que l'affaire soit grave ou non, « سَوَاءٌ كَانَ ذَلِكَ الْأَمْرُ مُهِمًّا أَمْ لَا ». Al-Dardīr conclut : « وَالْمَشْهُورُ الْأَوَّلُ », l'avis de la fiche 34.",
+    aqwal: [
+      { auteur: "Mālik (la Mudawwana, par al-Mawwāq)", avis: "« لَا يَجْمَعُ الْمُسَافِرُ حَتَّى يَجِدَّ بِهِ السَّيْرُ وَيَخَافَ فَوَاتَ أَمْرٍ ».", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Réunir est permis « وَإِنْ لَمْ يَجِدَّ بِهِ السَّيْرُ » ; Abū ʿUmar en trouve la preuve dans l'expédition de Tabūk : le Prophète a réuni ses prières alors qu'il campait.", statut: "non_precise" }
+    ],
+    muatamad: "Cette condition n'est pas retenue : l'avis répandu est la permission sans condition de hâte (al-Dardīr, al-Dasūqī, d'après Ibn Rushd).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī relève une question sur la femme : selon une explication qu'appuie al-Mawwāq, elle réunit même sans être pressée, y compris d'après la Mudawwana."
+    ],
+    divergences: [
+      "Point à comparer — l'affaire doit-elle être importante ? Al-Kharashī dit « أَمْرٍ مُهِمٍّ » ; al-Dasūqī et l'annotateur cité par al-ʿAdawī : la Mudawwana ne le précise pas."
+    ],
+    exemple: "Assia roule sans être pressée et réunit le ẓuhr et le ʿaṣr. Selon l'avis répandu, c'est permis. Selon la Mudawwana, elle aurait dû attendre l'heure du ʿaṣr ; si elle court après un train, les deux avis le lui permettent.",
+    erreurs_frequentes: [
+      "Présenter la condition de la hâte comme la règle suivie de l'école.",
+      "Appeler « hâte » la simple envie d'arriver plus tôt."
+    ],
+    termes: [
+      { ar: "جِدُّ السَّيْرِ", translit: "jiddou s-sayr", def: "Le fait de se presser en voyage ; selon la Mudawwana, pour ne pas manquer quelque chose." },
+      { ar: "جَمْع", translit: "jamʿ", def: "Jonction de deux prières en un seul temps (à ʿArafa, la nuit de pluie, en voyage)." }
+    ],
+    quiz: [
+      { q: "Quelle condition la Mudawwana pose-t-elle pour réunir ?", choix: ["Être en groupe", "Se presser pour ne pas manquer quelque chose", "Voyager plus de quatre jours", "Être imam"], bonne: 1, explication: "« حَتَّى يَجِدَّ بِهِ السَّيْرُ وَيَخَافَ فَوَاتَ أَمْرٍ »." },
+      { q: "Cette condition est-elle l'avis répandu ?", choix: ["Non, l'avis répandu n'exige pas la hâte", "Oui", "Oui, pour les femmes seulement", "Oui, en mer seulement"], bonne: 0, explication: "Al-Dardīr : « وَالْمَشْهُورُ الْأَوَّلُ »." },
+      { q: "Mise en situation : Assia veut seulement arriver plus vite, sans rien risquer de manquer. Est-ce la hâte dont parle la Mudawwana ?", choix: ["Oui", "Oui, si elle roule de nuit", "Non", "Seulement si elle est seule"], bonne: 2, explication: "« لَا لِمُجَرَّدِ قَطْعِ الْمَسَافَةِ »." },
+      { q: "Selon cet avis, que fait celui qui a réuni sans être pressé ?", choix: ["Il refait les deux à jamais", "Il se prosterne pour l'oubli", "Il jeûne", "Il refait la seconde dans le temps"], bonne: 3, explication: "Al-Kharashī : « فَإِنَّهُ يُعِيدُ الثَّانِيَةَ فِي الْوَقْتِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "368" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Texte : al-Dardīr porte « الْجَدِّ » ; lu « الْجِدِّ » avec al-Kharashī et al-ʿAdawī (n° 1216). Chez al-Mawwāq (21611/664), le matn porte « وَفِيهَا تَرْكُ الْجِدِّ » au lieu de « شَرْطُ » (n° 1237).",
+      "Qualification : « mubah » pour la réunion, nature « shart » pour la hâte, selon cet avis seulement.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 368 (Shamela 21604, page 367) ; témoins : al-Kharashī et al-ʿAdawī (91/422) ; al-Mawwāq (21611/664)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-34c",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 34,
+    titre: "Le soleil décline à l'étape et il compte s'arrêter après le coucher : il avance la seconde",
+    titre_ar: "بِمَنْهَلٍ زَالَتْ بِهِ وَنَوَى النُّزُولَ بَعْدَ الْغُرُوبِ",
+    objectif: "Savoir quand avancer le ʿaṣr à l'heure du ẓuhr.",
+    matn: "بِمَنْهَلٍ زَالَتْ بِهِ وَنَوَى النُّزُولَ بَعْدَ الْغُرُوبِ",
+    regle_pratique: "Le voyageur encore à l'étape quand le soleil décline, et qui ne compte s'arrêter qu'après le coucher du soleil, peut prier avant de partir le ẓuhr puis le ʿaṣr, au début du temps du ẓuhr.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet : réunir est une permission."
+    },
+    explication: "Al-Dardīr : l'étape est l'endroit où le voyageur s'arrête, « وَإِنْ لَمْ يَكُنْ بِهِ مَاءٌ ». S'il a l'intention, en partant, de ne s'arrêter qu'après le coucher, « فَيَجْمَعُهُمَا جَمْعَ تَقْدِيمٍ » : il prie le ẓuhr au début de son temps et y joint le ʿaṣr avant de partir. Pourquoi est-ce possible ? Le début du temps du ẓuhr est pour lui un temps de nécessité du ʿaṣr, « اُغْتُفِرَ إيقَاعُهَا فِيهِ لِمَشَقَّةِ النُّزُولِ » : on lui épargne la peine de s'arrêter en route. Al-Dasūqī : on fait l'appel pour chacune des deux.",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "« إنْ زَالَتْ بِمَنْهَلِهِ وَنَوَى النُّزُولَ بَعْدَ الْغُرُوبِ جَمَعَ بِهِ ».", statut: "non_precise" },
+      { auteur: "Mālik, par Abū l-Faraj (cité par Abū ʿUmar, par al-Mawwāq)", avis: "Il réunit « مَتَى أَحَبَّ », à l'heure de la première, de la seconde ou entre les deux.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : ẓuhr et ʿaṣr réunis au début du temps du ẓuhr, avant de partir (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī : il n'a pas à attendre, après le déclin, le temps qu'il faut pour prier le ẓuhr ; il peut réunir aussitôt.",
+      "Celui qui réunit ainsi puis ne part pas : voir la fiche 36."
+    ],
+    divergences: [],
+    exemple: "Halim déjeune sur une aire de repos quand le soleil décline. Il repart pour une longue route sans arrêt jusqu'à la nuit. Avant de démarrer, il prie le ẓuhr, puis aussitôt le ʿaṣr.",
+    erreurs_frequentes: [
+      "Avancer le ʿaṣr avant le déclin du soleil : le temps du ẓuhr doit être entré.",
+      "Prier le ʿaṣr avant le ẓuhr."
+    ],
+    termes: [
+      { ar: "مَنْهَل", translit: "manhal", def: "L'étape : l'endroit où le voyageur s'arrête, même sans point d'eau ; à l'origine, un point d'eau où boivent les chameaux." },
+      { ar: "جَمْعُ تَقْدِيمٍ", translit: "jamʿou taqdîm", def: "Réunion avancée : prier la seconde prière à l'heure de la première." },
+      { ar: "زَوَال", translit: "zawâl", def: "Déclin du soleil : le moment où il quitte le milieu du ciel vers l'ouest ; il marque l'entrée du ẓuhr." }
+    ],
+    quiz: [
+      { q: "Mise en situation : à midi passé, Halim quitte une aire de repos et ne s'arrêtera qu'à la nuit. Que peut-il faire ?", choix: ["Prier ẓuhr et ʿaṣr avant de partir", "Prier les deux après le coucher", "Prier le ʿaṣr seulement", "Laisser les deux pour le lendemain"], bonne: 0, explication: "« فَيَجْمَعُهُمَا جَمْعَ تَقْدِيمٍ »." },
+      { q: "Pourquoi peut-il prier le ʿaṣr si tôt ?", choix: ["Parce que le ʿaṣr n'a pas de temps", "Parce qu'il raccourcit", "Parce que c'est pour lui un temps de nécessité du ʿaṣr", "Parce qu'il est seul"], bonne: 2, explication: "« لِأَنَّهُ وَقْتٌ ضَرُورِيٌّ لَهَا »." },
+      { q: "Qu'appelle-t-on ici « l'étape » ?", choix: ["Seulement un point d'eau", "L'endroit où le voyageur s'arrête, avec ou sans eau", "La mosquée du village", "La ville d'arrivée"], bonne: 1, explication: "« وَإِنْ لَمْ يَكُنْ بِهِ مَاءٌ »." },
+      { q: "Combien d'appels fait-on dans ce cas, selon al-Dasūqī ?", choix: ["Aucun", "Un seul pour les deux", "Trois", "Un pour chaque prière"], bonne: 3, explication: "« أَيْ وَيُؤَذِّنُ لِكُلٍّ مِنْهُمَا »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "368" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Qualification : « mubah », comme la réunion elle-même (fiche 34) ; nature « autre ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 368 (Shamela 21604, page 367) ; témoins : al-Kharashī et al-ʿAdawī (91/421–422) ; al-Mawwāq (21611/664)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-34d",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 34,
+    titre: "S'il compte s'arrêter avant le jaunissement, il retarde le ʿaṣr ; après, il a le choix",
+    titre_ar: "وَقَبْلَ الِاصْفِرَارِ أَخَّرَ الْعَصْرَ وَبَعْدَهُ خُيِّرَ فِيهَا",
+    objectif: "Savoir que faire du ʿaṣr quand on part après le déclin et qu'on s'arrêtera avant le coucher.",
+    matn: "وَقَبْلَ الِاصْفِرَارِ أَخَّرَ الْعَصْرَ وَبَعْدَهُ خُيِّرَ فِيهَا",
+    regle_pratique: "Le voyageur à l'étape quand le soleil décline prie le ẓuhr avant de partir ; s'il compte s'arrêter avant que le soleil jaunisse, il doit attendre l'arrêt pour prier le ʿaṣr ; s'il compte s'arrêter entre le jaunissement et le coucher, il choisit : l'avancer avec le ẓuhr, ou, de préférence, le prier à l'arrêt.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il a avancé le ʿaṣr alors qu'il devait l'attendre, il est valable (al-Dardīr : « أَجْزَأَتْ ») ; le refaire dans le temps est recommandé (al-Dasūqī)."
+    },
+    explication: "Premier cas, arrêt avant le jaunissement. Al-Dardīr : il retarde le ʿaṣr « وُجُوبًا فِيمَا يَظْهَرُ لِيُوقِعَهَا فِي وَقْتِهَا الِاخْتِيَارِيِّ » : il pourra le prier dans son temps choisi, il n'y a donc pas de raison de l'avancer. Second cas, arrêt « بَعْدَ دُخُولِ الِاصْفِرَارِ وَقَبْلَ الْغُرُوبِ » : de toute façon, le ʿaṣr tombe hors de son temps choisi. Il l'avance ou le retarde, et retarder vaut mieux, « لِأَنَّهُ ضَرُورِيُّهَا الْأَصْلِيُّ » : c'est le temps de nécessité ordinaire du ʿaṣr.",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Second cas : il prie les deux au départ ; « هَذَا هُوَ الْمَشْهُورُ مِنْ الْمَذْهَبِ ».", statut: "mashhur" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Second cas : il peut retarder la seconde, « وَهُوَ أَوْلَى » ; c'est l'avis que suit Khalīl (al-ʿAdawī).", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : ʿaṣr retardé si l'arrêt précède le jaunissement ; choix, avec préférence pour le retard, si l'arrêt vient après (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī, sur l'appel : un pour chaque prière si le ʿaṣr est prié dans son temps choisi ou avancé avec le ẓuhr ; pas d'appel pour le ʿaṣr retardé après le jaunissement.",
+      "Al-Dasūqī précise la portée de l'obligation : « وُجُوبًا » n'en fait pas une condition de validité, « أَيْ غَيْرَ شَرْطِيٍّ »."
+    ],
+    divergences: [
+      "Point à comparer — l'arrêt après le jaunissement. Ibn Bashīr : prier les deux au départ, avis qu'il dit répandu ; al-Lakhmī, Khalīl et al-Dardīr : le choix. Ibn ʿArafa (par al-Mawwāq) ne connaît ce choix que chez « الشَّيْخَيْنِ », les deux maîtres."
+    ],
+    exemple: "Halim repart à quatorze heures. S'il prévoit une pause à seize heures, bien avant que le soleil jaunisse, il prie le ẓuhr et garde le ʿaṣr pour la pause. S'il ne s'arrête qu'au moment où le soleil jaunit, il peut prier le ʿaṣr avant de partir ou à l'arrêt ; le mieux est à l'arrêt.",
+    erreurs_frequentes: [
+      "Avancer le ʿaṣr par commodité alors qu'on s'arrêtera à temps pour le prier.",
+      "Croire que le ʿaṣr ainsi avancé est nul."
+    ],
+    termes: [
+      { ar: "اِصْفِرَار", translit: "isfirâr", def: "Jaunissement du soleil, en fin d'après-midi." },
+      { ar: "الْوَقْتُ الِاخْتِيَارِيُّ", translit: "al-waqtou l-ikhtiyâriyy", def: "Le temps choisi d'une prière (synonyme du temps « mukhtār »), avant le temps de nécessité." },
+      { ar: "الْوَقْتُ الضَّرُورِيُّ", translit: "al-waqtou d-darouriyy", def: "Le temps de nécessité : la partie du temps d'une prière qui suit le temps choisi ; on n'y retarde la prière que pour une excuse." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Halim part après le déclin et s'arrêtera bien avant le jaunissement du soleil. Que fait-il du ʿaṣr ?", choix: ["Il l'avance avec le ẓuhr", "Il le garde pour l'arrêt", "Il choisit librement", "Il le prie après le coucher"], bonne: 1, explication: "« وَقَبْلَ الِاصْفِرَارِ أَخَّرَ الْعَصْرَ »." },
+      { q: "S'il l'a quand même avancé, que vaut son ʿaṣr ?", choix: ["Il est nul", "Il compte comme surérogatoire", "Il se refait à jamais", "Il est valable ; le refaire dans le temps est recommandé"], bonne: 3, explication: "« فَإِنْ قَدَّمَهَا مَعَ الظُّهْرِ أَجْزَأَتْ » ; « وَنُدِبَ إعَادَتُهَا بِوَقْتٍ »." },
+      { q: "Mise en situation : Halim ne s'arrêtera qu'après le jaunissement, avant le coucher. Que dit al-Dardīr ?", choix: ["Il choisit ; retarder le ʿaṣr vaut mieux", "Il doit l'avancer", "Il doit le retarder", "Il le prie en roulant"], bonne: 0, explication: "« وَإِنْ شَاءَ أَخَّرَهَا إلَيْهِ وَهُوَ الْأَوْلَى »." },
+      { q: "Qui dit répandu, dans ce second cas, l'avis de prier les deux au départ ?", choix: ["Al-Lakhmī", "Khalīl", "Ibn Bashīr", "Al-Dardīr"], bonne: 2, explication: "« هَذَا هُوَ الْمَشْهُورُ مِنْ الْمَذْهَبِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "368" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Qualification : « wajib » vise le premier cas (al-Dardīr : « وُجُوبًا فِيمَا يَظْهَرُ ») ; dans le second, c'est un choix ; nature « autre ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 368 (Shamela 21604, page 367) ; témoins : al-Kharashī et al-ʿAdawī (91/421–422) ; al-Mawwāq (21611/664)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-34e",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 34,
+    titre: "Le soleil décline en route : il retarde les deux s'il compte s'arrêter au jaunissement ou avant ; sinon, chacune à son heure",
+    titre_ar: "وَإِنْ زَالَتْ رَاكِبًا أَخَّرَهُمَا إنْ نَوَى الِاصْفِرَارَ أَوْ قَبْلَهُ وَإِلَّا فَفِي وَقْتَيْهِمَا",
+    objectif: "Savoir comment prier quand le soleil décline alors qu'on est déjà en route.",
+    matn: "وَإِنْ زَالَتْ رَاكِبًا أَخَّرَهُمَا إنْ نَوَى الِاصْفِرَارَ أَوْ قَبْلَهُ وَإِلَّا فَفِي وَقْتَيْهِمَا",
+    regle_pratique: "Le voyageur déjà en route quand le soleil décline peut retarder le ẓuhr et le ʿaṣr jusqu'à son arrêt, s'il compte s'arrêter avant le jaunissement du soleil ou pendant ; s'il ne compte s'arrêter qu'après le coucher, il s'arrête pour prier le ẓuhr à la fin de son temps choisi, puis le ʿaṣr au début du sien.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Avancer les deux n'est pas permis ici ; si c'est fait, la prière semble valable et l'on refait la seconde dans le temps (al-Dasūqī)."
+    },
+    explication: "Al-Dardīr : « رَاكِبًا » veut dire « سَائِرًا », en chemin, à pied ou non. Arrêt prévu avant le jaunissement ou pendant : il réunit les deux à l'arrêt, « جَمْعَ تَأْخِيرٍ ». Arrêt prévu après le coucher : il ne peut retarder les deux jusque-là. Il prie « الظُّهْرُ آخِرُ الْقَامَةِ الْأُولَى وَالْعَصْرُ أَوَّلُ الثَّانِيَةِ » : le ẓuhr quand l'ombre atteint presque la taille d'un homme, le ʿaṣr juste après. Cette réunion n'est qu'apparente, « جَمْعًا صُورِيًّا » ; al-Dasūqī : la vraie réunion fait sortir l'une des prières de son temps, alors qu'ici chacune est dans le sien.",
+    aqwal: [
+      { auteur: "Ibn Maslama (par al-Kharashī et al-ʿAdawī)", avis: "S'il compte s'arrêter pendant le jaunissement, il retarde les deux : le voyage l'excuse. Khalīl suit cet avis.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par Abū l-Ḥasan, cité par al-ʿAdawī)", avis: "Dans ce cas, chacune en son temps : « أَنَّهُ يَجْمَعُهُمَا جَمْعًا صُورِيًّا » ; at-Tawḍīḥ y voit l'avis le plus conforme à l'analogie.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Dasūqī)", avis: "Retarder les deux est permis, non obligé ; on peut aussi prier chacune à son heure.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : les deux retardées si l'arrêt vient au jaunissement ou avant ; chacune en son temps sinon (al-Dardīr). Al-Dasūqī précise, d'après al-ʿAdawī, que ce retard est permis, et que seul est exclu le fait d'avancer les deux.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī rapporte que certains disent ce retard obligatoire. Son maître al-ʿAdawī concilie : ils veulent dire qu'on n'avance pas les deux, « فَالْخُلْفُ لَفْظِيٌّ » : la divergence n'est que de mots.",
+      "Al-Dasūqī : pour qui s'arrête avant le jaunissement, le ʿaṣr, lui, ne doit pas être retardé au-delà de l'arrêt, puisqu'on est dans son temps choisi."
+    ],
+    divergences: [
+      "Point à comparer — l'arrêt prévu pendant le jaunissement : Ibn Maslama, Khalīl et al-Dardīr retardent les deux ; Ibn Rushd et at-Tawḍīḥ préfèrent chacune en son temps."
+    ],
+    exemple: "Parti le matin, Tomas est sur la route quand le soleil décline. S'il prévoit un arrêt à seize heures, il y priera le ẓuhr puis le ʿaṣr. S'il roule jusqu'à la nuit, il s'arrête une fois, à la jonction des deux temps : ẓuhr à la fin du sien, ʿaṣr dès le début du sien.",
+    erreurs_frequentes: [
+      "Laisser passer les deux prières jusqu'après le coucher du soleil.",
+      "Avancer le ʿaṣr à l'heure du ẓuhr alors qu'on était déjà en route au déclin."
+    ],
+    termes: [
+      { ar: "جَمْعُ تَأْخِيرٍ", translit: "jamʿou ta'khîr", def: "Réunion retardée : prier la première prière à l'heure de la seconde." },
+      { ar: "الْجَمْعُ الصُّورِيُّ", translit: "al-jamʿou s-soûriyy", def: "Réunion apparente : prier la première à la fin de son temps et la seconde au début du sien ; chacune reste dans son temps." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Tomas roule quand le soleil décline et s'arrêtera avant le jaunissement. Que peut-il faire ?", choix: ["Avancer le ʿaṣr", "Laisser le ẓuhr", "Prier les deux après le coucher", "Prier les deux à l'arrêt"], bonne: 3, explication: "« أَخَّرَهُمَا إنْ نَوَى الِاصْفِرَارَ أَوْ قَبْلَهُ »." },
+      { q: "Mise en situation : Tomas ne compte faire étape qu'après le coucher. Comment prie-t-il ?", choix: ["Les deux après le coucher", "Les deux au déclin", "Le ẓuhr à la fin de son temps, le ʿaṣr au début du sien", "Le ẓuhr seulement"], bonne: 2, explication: "« الظُّهْرُ آخِرُ الْقَامَةِ الْأُولَى وَالْعَصْرُ أَوَّلُ الثَّانِيَةِ »." },
+      { q: "Pourquoi parle-t-on alors de réunion « apparente » ?", choix: ["Parce que chaque prière reste dans son temps", "Parce qu'on prie en silence", "Parce qu'elle est nulle", "Parce qu'on ne fait qu'une seule prière"], bonne: 0, explication: "« أَيْ فِي الصُّورَةِ لَا أَنَّهُ حَقِيقِيٌّ »." },
+      { q: "Que vise « رَاكِبًا » dans le texte, selon al-Dardīr ?", choix: ["Le cavalier seulement", "Celui qui est en chemin, à pied ou non", "Le marin", "L'imam"], bonne: 1, explication: "« أَيْ سَائِرًا »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "368-369" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Texte : chez al-Mawwāq (21611/664), « جَائِزٌ تَأْخِيرُهُ جُمُعَةً قَالَ ابْنُ مَسْلَمَةَ » est fautif (il s'agit de la réunion, non du vendredi) ; l'avis d'Ibn Maslama est pris chez al-Kharashī et al-ʿAdawī (n° 1238).",
+      "Qualification : « mubah » d'après al-Dasūqī et al-ʿAdawī (« جَائِزٌ ») ; nature « autre ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 368–369 (Shamela 21604, pages 367–368) ; témoins : al-Kharashī et al-ʿAdawī (91/421–422) ; al-Mawwāq (21611/664–665)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-34f",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 34,
+    titre: "Comme celui qui ne sait pas quand il s'arrêtera, et le malade du ventre",
+    titre_ar: "كَمَنْ لَا يَضْبِطُ نُزُولَهُ وَكَالْمَبْطُونِ",
+    objectif: "Savoir comment prient le voyageur aux arrêts imprévisibles et le malade que chaque prière épuise.",
+    matn: "كَمَنْ لَا يَضْبِطُ نُزُولَهُ وَكَالْمَبْطُونِ",
+    regle_pratique: "Le voyageur en route au déclin du soleil, qui ne sait pas quand il s'arrêtera, et le malade pour qui faire les ablutions ou se lever à chaque prière est pénible, prient le ẓuhr à la fin de son temps choisi, puis le ʿaṣr au début du sien, sans perdre le mérite de prier à l'heure.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "« Comme » renvoie au dernier cas de la fiche 34e, la réunion apparente. Celui qui ne connaît pas l'heure de son arrêt s'arrête, selon al-Dasūqī, « تَارَةً يَنْزِلُ بَعْدَ الْغُرُوبِ وَتَارَةً فِي الِاصْفِرَارِ وَتَارَةً قَبْلَهُ ». Al-Dardīr : cela vaut s'il était en route au déclin ; s'il était à l'étape, « صَلَّى الظُّهْرَ قَبْلَ رَحِيلِهِ وَأَخَّرَ الْعَصْرَ ». Le malade du ventre n'est qu'un exemple ; al-Dasūqī : « مِنْ كُلِّ مَنْ تَلْحَقُهُ مَشَقَّةٌ بِالْوُضُوءِ أَوْ بِالْقِيَامِ لِكُلِّ صَلَاةٍ », si cette peine lui est épargnée en priant les deux à la suite.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq et al-Kharashī)", avis: "Le malade à qui cela convient mieux réunit le ẓuhr et le ʿaṣr « فِي وَسَطِ الظُّهْرِ », le maghrib et le ʿishāʾ à la disparition de la lueur du couchant.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb, préféré par Ibn Yūnus (par al-Mawwāq)", avis: "« يَجْمَعُ آخِرَ وَقْتِ الظُّهْرِ وَأَوَّلَ وَقْتِ الْعَصْرِ » ; Ibn Yūnus : « هَذَا أَحَبُّ إلَيَّ ».", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (al-Kharashī)", avis: "Le malade avance le ʿaṣr au début du temps du ẓuhr.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : réunion apparente dans les deux cas (al-Dardīr) ; al-ʿAdawī retient de comprendre ainsi « le milieu du temps » de la Mudawwana : « وَهُوَ الْحَمْلُ عَلَى الْجَمْعِ الصُّورِيِّ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : celui qui ne sait pas quand il s'arrêtera garde le mérite du début du temps, s'il était en route ; pas s'il était à l'étape et a retardé le ẓuhr.",
+      "Al-Kharashī : il s'agit du malade qui ne sait pas quand son mal le prendra ; s'il le sait, il avance ou retarde selon le cas. Pour qui craint de perdre conscience, voir la fiche 35b."
+    ],
+    divergences: [
+      "Point à comparer — « le milieu du temps du ẓuhr » dans la Mudawwana : la fin du temps, pour plusieurs auteurs et al-ʿAdawī ; le quart de la hauteur d'un homme en ombre, pour d'autres (al-Kharashī)."
+    ],
+    exemple: "Mireille est malade et refaire ses ablutions à chaque prière l'épuise. Elle attend la fin du temps du ẓuhr, fait ses ablutions une fois, prie le ẓuhr, puis le ʿaṣr dès que son temps entre.",
+    erreurs_frequentes: [
+      "Croire que cette facilité ne concerne que les maux de ventre.",
+      "Croire que le malade doit prier les deux à l'heure du ẓuhr."
+    ],
+    termes: [
+      { ar: "الْجَمْعُ الصُّورِيُّ", translit: "al-jamʿou s-soûriyy", def: "Réunion apparente : prier la première à la fin de son temps et la seconde au début du sien ; chacune reste dans son temps." },
+      { ar: "مَبْطُون", translit: "mabtoûn", def: "Malade du ventre : celui dont le ventre coule ou est si enflé qu'il ne peut prendre l'eau." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Luc est en route au déclin et ignore s'il s'arrêtera avant ou après le coucher. Comment prie-t-il ?", choix: ["Les deux au déclin", "Les deux à la nuit", "Le ẓuhr à la fin de son temps, le ʿaṣr au début du sien", "Il ne prie que le ʿaṣr"], bonne: 2, explication: "« كَمَنْ لَا يَضْبِطُ نُزُولَهُ » : réunion apparente." },
+      { q: "Qui est concerné, en plus du malade du ventre ?", choix: ["Personne", "Les enfants", "Tout voyageur", "Quiconque peine à faire ses ablutions ou à se lever pour chaque prière"], bonne: 3, explication: "« كُلِّ مَنْ تَلْحَقُهُ مَشَقَّةٌ بِالْوُضُوءِ أَوْ بِالْقِيَامِ لِكُلِّ صَلَاةٍ »." },
+      { q: "Quel avis Ibn Yūnus préfère-t-il pour le malade ?", choix: ["Prier les deux au déclin", "Prier chacune dans son temps, l'une à la fin, l'autre au début", "Laisser le ẓuhr", "Prier les deux la nuit"], bonne: 1, explication: "« هَذَا أَحَبُّ إلَيَّ فَيُصَلِّي كُلَّ صَلَاةٍ فِي وَقْتِهَا »." },
+      { q: "Mise en situation : Luc ignore quand il s'arrêtera, mais il est encore à l'étape au déclin. Que fait-il ?", choix: ["Il prie le ẓuhr avant de partir et retarde le ʿaṣr", "Il part sans prier", "Il prie seulement le ʿaṣr", "Il avance le ʿaṣr obligatoirement"], bonne: 0, explication: "« صَلَّى الظُّهْرَ قَبْلَ رَحِيلِهِ وَأَخَّرَ الْعَصْرَ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "369" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Qualification : « mubah » : une facilité ; nature « autre » ; le passage ne donne pas de terme de qualification.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 369 (Shamela 21604, page 368) ; témoins : al-Kharashī et al-ʿAdawī (91/422–423) ; al-Mawwāq (21611/665)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-34g",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 34,
+    titre: "Le bien-portant peut aussi le faire",
+    titre_ar: "وَلِلصَّحِيحِ فِعْلُهُ",
+    objectif: "Savoir que chacun, même sans voyage ni maladie, peut prier le ẓuhr à la fin de son temps et le ʿaṣr au début du sien.",
+    matn: "وَلِلصَّحِيحِ فِعْلُهُ",
+    regle_pratique: "Celui qui est chez lui et en bonne santé peut aussi prier le ẓuhr à la fin de son temps choisi et le ʿaṣr aussitôt que le sien commence ; c'est permis, mais il perd le mérite de prier le ẓuhr au début de son temps.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Al-Dardīr : « أَيْ الْجَمْعِ الصُّورِيِّ مَعَ فَوَاتِ فَضِيلَةِ أَوَّلِ الْوَقْتِ دُونَ الْمَعْذُورِ » : le bien-portant perd le mérite du début du temps, contrairement à celui qui a une excuse. Al-Kharashī en donne la raison : il n'a sorti aucune des deux prières de son temps, « بَلْ أَوْقَعَ كُلًّا مِنْهُمَا فِي وَقْتِهَا ».",
+    aqwal: [
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Le voyageur peut réunir ainsi par simple choix, « وَلِلْحَاضِرِ مِنْ غَيْرِ سَفَرٍ » : le résident aussi.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "« قَوْلُ أَشْهَبَ حَسَنٌ » : retarder par choix le ẓuhr à la fin de son temps est permis sans divergence.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis au bien-portant, sans le mérite du début du temps (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī s'interroge sur la différence avec le voyageur, qui garde ce mérite alors que réunir est pour lui aussi moins bien."
+    ],
+    divergences: [],
+    exemple: "Sabine travaille au bureau, en bonne santé. Sa pause tombe à la jonction des deux temps : elle prie le ẓuhr juste avant la fin du sien, puis le ʿaṣr dès qu'il commence. C'est permis, même si prier le ẓuhr plus tôt aurait été meilleur.",
+    erreurs_frequentes: [
+      "En déduire qu'on peut, sans excuse, prier le ʿaṣr à l'heure du ẓuhr : chaque prière doit rester dans son temps.",
+      "En faire une habitude recommandée : on y perd le mérite du début du temps."
+    ],
+    termes: [
+      { ar: "الْجَمْعُ الصُّورِيُّ", translit: "al-jamʿou s-soûriyy", def: "Réunion apparente : prier la première à la fin de son temps et la seconde au début du sien ; chacune reste dans son temps." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Sabine, chez elle et en bonne santé, prie le ẓuhr à la fin de son temps et le ʿaṣr dès le début du sien. Est-ce permis ?", choix: ["Non, il faut être en voyage", "Oui", "Non, il faut être malade", "Seulement le vendredi"], bonne: 1, explication: "« وَلِلصَّحِيحِ فِعْلُهُ »." },
+      { q: "Que perd-elle en faisant ainsi ?", choix: ["Le mérite du début du temps", "La validité de son ẓuhr", "Le droit de prier en groupe", "Rien"], bonne: 0, explication: "« مَعَ فَوَاتِ فَضِيلَةِ أَوَّلِ الْوَقْتِ »." },
+      { q: "Mise en situation : Sabine voudrait, sans excuse, prier le ʿaṣr juste après le ẓuhr, au début du temps du ẓuhr. Cette règle le permet-elle ?", choix: ["Oui, toujours", "Oui, si elle est pressée", "Oui, avec un seul appel", "Non : chaque prière doit rester dans son temps"], bonne: 3, explication: "« بَلْ أَوْقَعَ كُلًّا مِنْهُمَا فِي وَقْتِهَا »." },
+      { q: "Qui juge « bon » l'avis d'Ashhab ?", choix: ["Ibn Bashīr", "Saḥnūn", "Al-Lakhmī", "Ibn Maslama"], bonne: 2, explication: "« قَوْلُ أَشْهَبَ حَسَنٌ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "369" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Qualification : « mubah » d'après al-Kharashī (« وَإِنَّمَا جَازَ لَهُ ذَلِكَ ») ; nature « autre ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 369 (Shamela 21604, page 368) ; témoins : al-Kharashī et al-ʿAdawī (91/423) ; al-Mawwāq (21611/665)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-193 */
 ]);
