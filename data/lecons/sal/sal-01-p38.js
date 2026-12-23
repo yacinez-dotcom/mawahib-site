@@ -1,10 +1,12 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 38 — v38.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 38 — v38.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-15 (la prière du voyageur).
    v38.0 : unité 188 — sal-01-15-17 à -19b (Mawāhib, t. 2, p. 147–149 ; al-Dardīr / al-Dasūqī, t. 1, p. 362–363) (2026-12-23) ;
            nouvelle partie : sal-01-p37.js est figé à ≈ 187 Ko ; n° 1221 à 1225 ;
-           témoins : al-Kharashī et al-ʿAdawī (91/414–415), al-Mawwāq (21611/654–656). */
+           témoins : al-Kharashī et al-ʿAdawī (91/414–415), al-Mawwāq (21611/654–656).
+   v38.1 : unité 189 — sal-01-15-20 à -22 (Mawāhib, t. 2, p. 149–151 ; al-Dardīr / al-Dasūqī, t. 1, p. 363–364) (2026-12-23) ;
+           n° 1226 à 1228 ; témoins : al-Kharashī et al-ʿAdawī (91/416–417), al-Mawwāq (21611/656–659). */
 App.data.ajouterFiches([
   /* Unité 188 */
   {
@@ -318,6 +320,315 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 362–363 (Shamela 21604, pages 361–362) ; témoins : al-Kharashī et al-ʿAdawī (91/415) ; al-Mawwāq (21611/656)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-188 */
+  /* Unité 189 */
+  {
+    id: "sal-01-15-20",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 20,
+    titre: "L'intention d'y entrer, quand la distance n'est pas atteinte",
+    titre_ar: "وَنِيَّةُ دُخُولِهِ وَلَيْسَ بَيْنَهُ وَبَيْنَهُ الْمَسَافَةُ",
+    objectif: "Savoir calculer la distance quand on prévoit, dès le départ, de passer chez soi en chemin.",
+    matn: "وَنِيَّةُ دُخُولِهِ وَلَيْسَ بَيْنَهُ وَبَيْنَهُ الْمَسَافَةُ",
+    regle_pratique: "Celui qui part en voyage en voulant entrer, en chemin, dans sa ville de résidence ou dans celle de son épouse ne raccourcit jusque-là que si ce premier trajet atteint quatre barīd ; en repartant, il compte de nouveau la distance qui lui reste. Si cette intention ne lui vient qu'en route, il continue de raccourcir jusqu'à ce qu'il y entre.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Al-Dardīr donne un exemple : un homme séjourne à La Mecque et part pour Médine ; sa résidence, ou son épouse, est à al-Jiʿrāna, tout près. S'il veut y entrer dès son départ, « فَإِنَّهُ يُتِمُّ فِيمَا بَيْنَ مَكَّةَ وَالْجِعْرَانَةِ لِأَنَّهُ أَقَلُّ مِنْ الْمَسَافَةِ », même sans vouloir y rester quatre jours. En repartant, « اعْتَبَرَ بَاقِيَ سَفَرِهِ فَإِنْ كَانَ أَرْبَعَةَ بُرُدٍ قَصَرَ وَإِلَّا أَتَمَّ أَيْضًا ». Al-Kharashī compte quatre cas : on raccourcit avant et après si chaque partie atteint la distance ; ni avant ni après si aucune ne l'atteint ; sinon, seulement dans la partie qui l'atteint. Al-Ḥaṭṭāb critique le mot de Khalīl, « met fin » : cette intention n'interrompt pas un raccourcissement commencé, elle l'empêche ; « وَحَقُّ الْعِبَارَةِ أَنْ يُقَالَ وَمَنَعَهُ نِيَّةُ دُخُولِهِ ».",
+    aqwal: [
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "Si le village où est sa famille est à quatre barīd et qu'il veut y entrer, il raccourcit, « وَإِلَّا أَتَمَّ ثُمَّ يَنْظُرُ: فَإِنْ كَانَ فِي بَقِيَّةِ سَفَرِهِ أَرْبَعَةُ بُرُدٍ قَصَرَ ».", statut: "non_precise" },
+      { auteur: "Saḥnūn (par at-Tawḍīḥ, cité par al-Dasūqī)", avis: "Si l'intention d'entrer lui vient en cours de route, il raccourcit : « الْقَصْرَ لِسَحْنُونٍ وَالْإِتْمَامَ لِغَيْرِهِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on compte la distance entre la ville de départ et le lieu où l'on veut entrer (al-Dardīr) ; si l'intention naît en route, « فَإِنَّهُ يَسْتَمِرُّ عَلَى الْقَصْرِ », même s'il reste moins que la distance, « عَلَى الْمُعْتَمَدِ » (al-Dardīr).",
+    tarjih_hattab: "Khalīl aurait dû dire que cette intention « empêche » le raccourcissement ; sinon, tout voyageur qui approche de chez lui devrait prier en entier, « وَلَيْسَ كَذَلِكَ ».",
+    tanbihat: [
+      "Al-Dasūqī reprend la critique d'al-Ḥaṭṭāb sans le nommer : « فَفِي التَّعْبِيرِ بِالْقَطْعِ تَسَمُّحٌ ».",
+      "Al-Mawwāq (d'après Ibn al-Mawwāz) : celui qui renonce en route à entrer chez lui compte la distance qui reste à partir de là ; si elle atteint quatre barīd, il raccourcit « إذَا ظَعَنَ مِنْ مَكَانِهِ ذَلِكَ لَا قَبْلَ الظَّعْنِ مِنْهُ »."
+    ],
+    divergences: [
+      "Divergence — d'où compter la distance ? Al-Kharashī : du lieu où naît l'intention, « فَإِنَّهُ يُتِمُّ مِنْ مَحَلِّ نِيَّتِّهِ إلَى ذَلِكَ الْمَحَلِّ ». Al-Dardīr : de la ville de départ. Al-ʿAdawī retient cette seconde lecture : « وَالرَّاجِحُ الثَّانِي كَمَا أَفَادَهُ مُحَشِّي تت »."
+    ],
+    exemple: "Samir travaille loin de chez lui et part pour un voyage de cent milles ; il veut d'abord passer embrasser son épouse, qui habite à dix milles sur sa route. Il prie en entier jusque chez elle et chez elle, puis raccourcit en repartant, car il lui reste quatre-vingt-dix milles.",
+    erreurs_frequentes: [
+      "Ne regarder que la longueur totale du voyage, alors qu'on a prévu de passer chez soi en chemin.",
+      "Croire que le voyageur qui rentre chez lui cesse de raccourcir dès qu'il lui reste moins de quatre barīd."
+    ],
+    termes: [
+      { ar: "وَطَن", translit: "watan", def: "Résidence définitive : le lieu qu'on habite avec l'intention de ne pas le quitter." },
+      { ar: "بَرِيد", translit: "barîd", def: "Mesure de distance : quatre parasanges (farsakh), soit douze milles ; le voyage du raccourcissement fait quatre barīd (pluriel : بُرُد, bouroud)." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Samir part pour cent milles et prévoit dès le départ d'entrer chez son épouse, à dix milles sur sa route. Comment prie-t-il pendant ces dix milles ?", choix: ["Il raccourcit, car le voyage fait cent milles", "Il raccourcit seulement le ẓuhr", "En entier", "Il attend d'être arrivé"], bonne: 2, explication: "« فَإِنَّهُ يُتِمُّ فِيمَا بَيْنَ مَكَّةَ وَالْجِعْرَانَةِ لِأَنَّهُ أَقَلُّ مِنْ الْمَسَافَةِ » : même cas." },
+      { q: "En repartant de chez son épouse, que fait Samir, à qui il reste quatre-vingt-dix milles ?", choix: ["Il raccourcit", "Il prie en entier", "Il raccourcit après quarante-huit milles", "Il refait ses prières"], bonne: 0, explication: "« اعْتَبَرَ بَاقِيَ سَفَرِهِ فَإِنْ كَانَ أَرْبَعَةَ بُرُدٍ قَصَرَ »." },
+      { q: "Mise en situation : en plein voyage, Yasmina décide seulement maintenant de passer chez elle, à cinq milles. Que retient al-Dardīr ?", choix: ["Elle prie en entier dès cette décision", "Elle refait ses prières du jour", "Elle a le choix", "Elle continue de raccourcir jusqu'à ce qu'elle y entre"], bonne: 3, explication: "« فَإِنَّهُ يَسْتَمِرُّ عَلَى الْقَصْرِ »." },
+      { q: "Quel mot al-Ḥaṭṭāb aurait-il préféré chez Khalīl ?", choix: ["« Recommande »", "« Empêche »", "« Annule »", "« Permet »"], bonne: 1, explication: "« وَحَقُّ الْعِبَارَةِ أَنْ يُقَالَ وَمَنَعَهُ نِيَّةُ دُخُولِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "149" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib ne cite que « وَنِيَّةُ دُخُولِهِ » ; la suite est complétée d'après al-Dardīr ; al-Kharashī : « وَنِيَّةُ دُخُولٍ » (n° 1216).",
+      "Texte : dans Mawāhib (569/699), l'énoncé des quatre cas (« يَقْصُرُ قَبْلَهُ وَبَعْدَهُ إنْ كَانَ قَبْلَهُ مَسَافَةُ الْقَصْرِ وَبَعْدَهُ دُونَهَا ») se contredit, sans doute par une lacune ; la fiche suit les quatre cas d'al-Kharashī et d'al-Dasūqī (n° 1226).",
+      "Qualification : « sunna » (le raccourcissement), nature « autre » : ce qui empêche le raccourcissement ; le passage ne donne pas de terme de qualification.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 363–364 (Shamela 21604, pages 362–363) ; témoins : al-Kharashī et al-ʿAdawī (91/416) ; al-Mawwāq (21611/656)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-21",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 21,
+    titre: "L'intention de rester quatre jours pleins",
+    titre_ar: "وَنِيَّةُ إقَامَةِ أَرْبَعَةِ أَيَّامٍ صِحَاحٍ",
+    objectif: "Savoir compter les quatre jours dont l'intention oblige à prier en entier.",
+    matn: "وَنِيَّةُ إقَامَةِ أَرْبَعَةِ أَيَّامٍ صِحَاحٍ",
+    regle_pratique: "Le voyageur qui s'arrête dans un lieu avec l'intention d'y rester quatre jours pleins, couvrant vingt prières, y prie en entier ; on ne compte ni le jour d'arrivée, sauf si l'on arrive avant l'aube, ni le jour de départ, sauf si l'on part après l'heure de la prière de la nuit.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Deux conditions vont ensemble (al-Dardīr : « فَلَا بُدَّ مِنْ الْأَمْرَيْنِ ») : quatre jours pleins, et vingt prières dues pendant le séjour. Al-Dardīr donne deux exemples où l'on raccourcit encore. Arriver avant l'aube du samedi et repartir le mardi après le coucher du soleil, avant la prière de la nuit : quatre jours, mais dix-neuf prières. Arriver avant le ʿaṣr sans avoir prié le ẓuhr et repartir après le ṣubḥ du cinquième jour : vingt prières, mais « لَيْسَ مَعَهُ إلَّا ثَلَاثَةُ أَيَّامٍ صِحَاحٍ ». Al-Ḥaṭṭāb : le jour d'arrivée ne compte pas « إلَّا أَنْ يَكُونَ دُخُولُهُ قَبْلَ الْفَجْرِ » ; pour qui arrive avant l'aube, il faut vouloir être encore là pour la prière de la nuit du quatrième jour, « لِيَكْمُلَ لَهُ بِذَلِكَ عِشْرُونَ صَلَاةً », sans devoir attendre l'aube suivante.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par Zarrūq, cité par al-Ḥaṭṭāb ; par al-Mawwāq et al-Kharashī)", avis: "Quatre jours pleins, sans le jour d'arrivée ni celui du départ : « فَيُلْغِي الدَّاخِلَ وَالْخَارِجَ ».", statut: "non_precise" },
+      { auteur: "Saḥnūn et ʿAbd al-Malik b. al-Mājishūn (par al-Ḥaṭṭāb)", avis: "Vingt prières suffisent : « عِشْرِينَ صَلَاةً فَيُلَفِّقُ يَوْمَ دُخُولِهِ لِيَوْمِ خُرُوجِهِ ».", statut: "qawl" },
+      { auteur: "Ibn Nāfiʿ (par al-Kharashī)", avis: "On complète le jour d'arrivée par une partie équivalente du jour de départ : « فِي تَلْفِيقِ يَوْمِ الدُّخُولِ وَالِاعْتِدَادِ بِهِ إلَى مِثْلِهِ ».", statut: "qawl" },
+      { auteur: "Mālik (la Mudawwana, par al-Mawwāq)", avis: "Celui qui décide de rester, sur terre ou en mer, « أَرْبَعَةِ أَيَّامٍ بِلَيَالِيِهِنَّ أَتَمَّ الصَّلَاةَ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il faut l'intention de quatre jours pleins et de vingt prières (al-Dardīr) ; al-Dasūqī précise que le raccourcissement ne cesse qu'une fois arrivé sur place si le lieu est encore à la distance.",
+    tarjih_hattab: "Partir après le coucher du soleil, mais avant la prière de la nuit, ne fait pas un quatrième jour : « فَالظَّاهِرُ أَنَّهُ لَا يَعْتَدُّ بِهِ أَيْضًا » ; il s'appuie sur plusieurs auteurs pour qui il faut quatre jours « بِلَيَالِيِهَا ».",
+    tanbihat: [
+      "Farʿ (al-Ḥaṭṭāb) : celui qui, après avoir décidé de rester quatre jours, décide de repartir. Saḥnūn : « لَا يَقْصُرُ حَتَّى يَظْعَنَ » ; Ibn Ḥabīb : il raccourcit dès sa décision, « دَفْعًا لِلنِّيَّةِ بِالنِّيَّةِ ». Ibn Nājī suit le premier avis ; al-Dasūqī aussi, « عَلَى أَقْوَى الطَّرِيقَتَيْنِ ».",
+      "Farʿ (al-Ḥaṭṭāb, d'après Ibn Nājī et al-Muqaddimāt) : celui qui voulait séjourner dans un lieu et y renonce avant d'y arriver raccourcit.",
+      "Al-Mawwāq cite la Risāla : « أَرْبَعَةِ أَيَّامٍ، أَوْ مَا يُصَلِّي فِيهِ عِشْرِينَ صَلَاةً أَتَمَّ »."
+    ],
+    divergences: [
+      "Concordance — les vingt prières : al-Ḥaṭṭāb, al-Dardīr et al-Kharashī les exigent en plus des quatre jours ; al-ʿAdawī : « هَذَا مُعْتَمَدُ عج ».",
+      "Point à comparer — al-Kharashī rapporte d'un auteur désigné par le sigle « ق » l'avis contraire : arriver avant l'aube et partir après le coucher du soleil du quatrième jour suffit, « وَلَا يُعْتَبَرُ عِشْرُونَ صَلَاةً عَلَى الْمَذْهَبِ »."
+    ],
+    exemple: "Mehdi arrive à son hôtel lundi à midi et repart samedi matin. Le lundi et le samedi ne comptent pas ; il reste mardi, mercredi, jeudi et vendredi : quatre jours pleins. Il prie en entier dès son arrivée. S'il repartait vendredi matin, il n'aurait que trois jours pleins et raccourcirait.",
+    erreurs_frequentes: [
+      "Compter le jour d'arrivée, alors qu'on est arrivé dans la journée.",
+      "Attendre le cinquième jour pour prier en entier : c'est l'intention, dès l'installation, qui compte."
+    ],
+    termes: [
+      { ar: "أَرْبَعَةُ أَيَّامٍ صِحَاحٍ", translit: "arbaʿatou ayyâmin sihâh", def: "Quatre jours pleins : le séjour dont l'intention oblige le voyageur à compléter ses prières." },
+      { ar: "تَلْفِيق", translit: "talfîq", def: "Addition de plusieurs petites parties pour juger de leur total." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Mehdi arrive lundi à midi et prévoit de repartir samedi matin. Comment prie-t-il dans cette ville ?", choix: ["Il raccourcit jusqu'à vendredi", "Il raccourcit tout le séjour", "Il raccourcit le premier jour seulement", "En entier, dès l'arrivée"], bonne: 3, explication: "Mardi, mercredi, jeudi et vendredi font quatre jours pleins : « وَنِيَّةُ إقَامَةِ أَرْبَعَةِ أَيَّامٍ صِحَاحٍ »." },
+      { q: "Quand le jour d'arrivée compte-t-il ?", choix: ["Toujours", "Seulement si l'on arrive avant l'aube", "Si l'on arrive avant midi", "Si l'on a jeûné ce jour-là"], bonne: 1, explication: "« إلَّا أَنْ يَكُونَ دُخُولُهُ قَبْلَ الْفَجْرِ »." },
+      { q: "Mise en situation : Leïla arrive avant l'aube du samedi et prévoit de partir le mardi juste après le coucher du soleil. Que dit al-Dardīr ?", choix: ["Elle raccourcit : il manque une prière pour faire vingt", "Elle prie en entier : elle a quatre jours", "Elle prie en entier le mardi seulement", "Elle refait ses prières"], bonne: 0, explication: "« لَمْ يَنْقَطِعْ حُكْمُ سَفَرِهِ » : elle n'a que dix-neuf prières." },
+      { q: "Qui se contente de vingt prières, sans exiger quatre jours pleins ?", choix: ["Ibn al-Qāsim", "Al-Dardīr", "Saḥnūn", "Al-Ḥaṭṭāb"], bonne: 2, explication: "« وَاعْتَبَرَ سَحْنُونٌ الْعِشْرِينَ فَقَطْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "149-150" },
+    alertes: [
+      "Corrigé : dans Mawāhib (569/699–700), l'exemple d'at-Tawḍīḥ porte « الْيَوْمِ الرَّابِعِ » ; al-Kharashī, qui cite le même passage, a « الْيَوْمِ الْخَامِسِ », comme al-Dardīr, et le compte de vingt prières l'impose (n° 1227).",
+      "Qualification : « sunna » (le raccourcissement), nature « autre » : ce qui met fin au raccourcissement ; le passage ne donne pas de terme de qualification.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 364 (Shamela 21604, page 363) ; témoins : al-Kharashī et al-ʿAdawī (91/416) ; al-Mawwāq (21611/657)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-21b",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 21,
+    titre: "Même au milieu du voyage",
+    titre_ar: "وَلَوْ بِخِلَالِهِ",
+    objectif: "Savoir que l'intention de rester quatre jours compte à tout moment du voyage.",
+    matn: "وَلَوْ بِخِلَالِهِ",
+    regle_pratique: "L'intention de rester quatre jours pleins dans un lieu oblige à y prier en entier, même si elle ne vient qu'au milieu du voyage, sans avoir été prévue au départ.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Al-Dardīr : la règle vaut si l'intention existe au début du voyage, « وَلَوْ حَدَثَتْ » en cours de route. Al-Dasūqī : elle compte même si elle naît « فِي أَثْنَائِهِ مِنْ غَيْرِ أَنْ تَكُونَ مُقَارِنَةً لِأَوَّلِهِ وَلَا لِآخِرِهِ ». Al-Kharashī : Khalīl écarte l'idée que seule compterait l'intention prise hors du voyage.",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib (par al-Mawwāq)", avis: "L'intention de rester quatre jours met fin au raccourcissement, « وَإِنْ كَانَتْ فِي خِلَالِهِ عَلَى الْأَصَحِّ ».", statut: "rajih" },
+      { auteur: "Ibn Yūnus (par al-Dasūqī)", avis: "Cette intention ne met fin au voyage que si elle porte sur son début ou sa fin ; celui qui coupe sa route par des séjours raccourcit à chaque trajet, « وَكُلَّمَا سَافَرَ قَصَرَ وَلَوْ دُونَ الْمَسَافَةِ ».", statut: "qawl" },
+      { auteur: "Saḥnūn (par al-Mawwāq)", avis: "Celui qui prévoit une étape puis un séjour de quatre jours : « إنَّهُ يَقْصُرُ فِي مَسِيرِهِ وَيُتِمُّ فِي مُقَامِهِ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : l'intention née en cours de voyage compte comme celle du départ (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La question de celui qui prévoit, dès le départ, un séjour de quatre jours entre deux étapes trop courtes est traitée dans la fiche 05."
+    ],
+    divergences: [
+      "Point à comparer — sur quoi porte « وَلَوْ بِخِلَالِهِ » ? Al-Dardīr, al-Dasūqī et al-Kharashī : sur l'intention, née en cours de route. Une autre lecture, que développe al-ʿAdawī, la fait porter sur le séjour lui-même, placé au milieu du voyage ; Khalīl viserait alors Saḥnūn et Ibn al-Mājishūn, mais la fiche 05 a déjà réglé ce cas."
+    ],
+    exemple: "Anis traverse le pays en raccourcissant ses prières. À mi-chemin, une ville lui plaît et il décide d'y rester cinq jours pleins : il y prie en entier à partir de cette décision, bien qu'il n'ait rien prévu au départ.",
+    erreurs_frequentes: [
+      "Croire que seul compte ce qu'on avait prévu en quittant sa ville."
+    ],
+    termes: [
+      { ar: "أَرْبَعَةُ أَيَّامٍ صِحَاحٍ", translit: "arbaʿatou ayyâmin sihâh", def: "Quatre jours pleins : le séjour dont l'intention oblige le voyageur à compléter ses prières." },
+      { ar: "خِلَالُ السَّفَرِ", translit: "khilâlou s-safar", def: "Le cours du voyage : ce qui se passe entre son début et sa fin." }
+    ],
+    quiz: [
+      { q: "Mise en situation : en plein voyage, Anis décide de rester cinq jours pleins dans une ville, ce qu'il n'avait pas prévu. Comment y prie-t-il ?", choix: ["Il raccourcit, car ce n'était pas prévu", "En entier", "Il raccourcit quatre jours, puis complète", "Il a le choix"], bonne: 1, explication: "« وَلَوْ حَدَثَتْ » : l'intention née en route compte." },
+      { q: "Quel avis Khalīl écarte-t-il par ces mots, selon al-Dasūqī ?", choix: ["Celui de Mālik", "Celui d'al-Lakhmī", "Celui d'Ibn Ḥabīb", "Celui qu'Ibn Yūnus préfère"], bonne: 3, explication: "« وَرَدَّ بِهَذِهِ الْمُبَالَغَةِ عَلَى مَا رَجَّحَهُ ابْنُ يُونُسَ »." },
+      { q: "Comment Ibn al-Ḥājib qualifie-t-il l'avis suivi par Khalīl ?", choix: ["Isolé", "Rapporté sans auteur", "Le plus juste", "Abandonné"], bonne: 2, explication: "« وَإِنْ كَانَتْ فِي خِلَالِهِ عَلَى الْأَصَحِّ »." },
+      { q: "Mise en situation : en route, Sonia décide de s'arrêter deux jours chez une amie. Que devient son droit de raccourcir ?", choix: ["Il demeure : deux jours ne font pas quatre jours pleins", "Il cesse dès la décision", "Il cesse le second jour", "Il cesse jusqu'à la fin du voyage"], bonne: 0, explication: "Seule l'intention de rester « أَرْبَعَةِ أَيَّامٍ » pleins met fin au raccourcissement." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "364" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Qualification : « sunna » (le raccourcissement), nature « autre » ; le passage ne donne pas de terme de qualification.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 364 (Shamela 21604, page 363) ; témoins : al-Kharashī et al-ʿAdawī (91/416) ; al-Mawwāq (21611/656–657)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-21c",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 21,
+    titre: "Sauf l'armée en territoire ennemi",
+    titre_ar: "إلَّا الْعَسْكَرَ بِدَارِ الْحَرْبِ",
+    objectif: "Savoir pourquoi l'armée exposée à l'ennemi raccourcit quelle que soit la durée de son séjour.",
+    matn: "إلَّا الْعَسْكَرَ بِدَارِ الْحَرْبِ",
+    regle_pratique: "L'armée qui se trouve là où elle craint l'ennemi continue de raccourcir, même si elle a l'intention de rester quatre jours ou plus ; en lieu sûr, elle suit la règle commune et prie en entier.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Al-Dardīr : l'armée qui veut rester « أَرْبَعَةِ أَيَّامٍ فَأَكْثَرَ » en territoire ennemi, « فَلَا يَنْقَطِعُ حُكْمُ سَفَرِهِ ». Al-Dasūqī : il s'agit du lieu « الَّذِي يَخَافُ فِيهِ الْعَدُوَّ سَوَاءٌ كَانَتْ دَارَ كُفْرٍ أَوْ إسْلَامٍ » ; là où l'on ne craint pas l'ennemi, l'armée prie en entier. Al-Kharashī dit de même : « وَلَوْ فِي دَارِ الْإِسْلَامِ حَيْثُ لَا أَمْنَ ».",
+    aqwal: [
+      { auteur: "Mālik (la Mudawwana, par al-Mawwāq)", avis: "Tant que l'armée est en territoire ennemi, elle raccourcit, « وَإِنْ طَالَ مُقَامُهُ فِي مَوْضِعٍ وَاحِدٍ ».", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Elle raccourcit même décidée à rester quatre jours, car elle n'est pas maîtresse de son séjour : « إذْ لَا يَمْلِكُ ذَلِكَ مِلْكَ الثِّقَةِ ».", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-ʿAdawī)", avis: "Il réserve l'exception à la grande armée : « إلَّا أَنْ يَكُونَ الْعَسْكَرُ الْعَظِيمُ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : l'armée exposée à l'ennemi raccourcit malgré l'intention de rester (al-Dardīr) ; en lieu sûr, elle prie en entier (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le captif n'est pas l'armée : il prie en entier tant qu'il reste sur place (al-Dasūqī : « يُتِمُّ مَا دَامَ مُقِيمًا بِهَا » ; Mālik dans la Mudawwana, par al-Mawwāq). Voir la fiche 17.",
+      "Al-Dasūqī (d'après Ibn Farḥūn) : le captif qui s'enfuit vers l'armée raccourcit dès qu'il a quitté la maison où il était tenu ; s'il s'enfuit ailleurs, seulement après avoir dépassé les constructions ou les jardins."
+    ],
+    divergences: [],
+    exemple: "Une troupe campe trois semaines dans une zone où elle peut être attaquée à tout moment : ses soldats raccourcissent. De retour dans une caserne sûre, loin de chez eux, où ils doivent rester dix jours, ils prient en entier.",
+    erreurs_frequentes: [
+      "Étendre cette exception à tout soldat, même en garnison dans un lieu sûr.",
+      "Appliquer au captif la règle de l'armée."
+    ],
+    termes: [
+      { ar: "عَسْكَر", translit: "ʿaskar", def: "Armée en campagne." },
+      { ar: "دَارُ الْحَرْبِ", translit: "dârou l-harb", def: "Territoire ennemi ; ici, d'après al-Dasūqī, tout lieu où l'armée craint l'ennemi, quel que soit le pays." }
+    ],
+    quiz: [
+      { q: "Mise en situation : une troupe campe trois semaines dans une zone où elle craint une attaque. Comment prient ses soldats ?", choix: ["En entier", "En entier après quatre jours", "Ils raccourcissent", "Ils retardent toutes les prières"], bonne: 2, explication: "« فَلَا يَنْقَطِعُ حُكْمُ سَفَرِهِ »." },
+      { q: "Que désigne ici « دَارُ الْحَرْبِ » selon al-Dasūqī ?", choix: ["Seulement un pays non musulman", "Le lieu où l'on craint l'ennemi, quel que soit le pays", "Toute caserne", "Tout pays étranger"], bonne: 1, explication: "« سَوَاءٌ كَانَتْ دَارَ كُفْرٍ أَوْ إسْلَامٍ »." },
+      { q: "Pourquoi, selon Ibn Ḥabīb, l'intention de rester ne compte-t-elle pas pour cette armée ?", choix: ["Parce qu'elle n'est pas maîtresse de son séjour", "Parce que ses prières sont surérogatoires", "Parce qu'elle a déjà prié en entier", "Parce qu'elle voyage à cheval"], bonne: 0, explication: "« إذْ لَا يَمْلِكُ ذَلِكَ مِلْكَ الثِّقَةِ »." },
+      { q: "Et le captif retenu en territoire ennemi ?", choix: ["Il raccourcit comme l'armée", "Il ne prie pas", "Il raccourcit après quatre jours", "Il prie en entier tant qu'il y reste"], bonne: 3, explication: "« يُتِمُّ مَا دَامَ مُقِيمًا بِهَا »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "364" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Texte : chez al-Mawwāq (21611/657), « وَإِذَا كَانَ بِدَارِ الْحَرْبِ أَتَمَّ » contredit la phrase de Mālik qui précède ; il faut sans doute comprendre « hors du territoire ennemi » ; ce passage n'est pas exploité (n° 1228).",
+      "Qualification : « sunna » (le raccourcissement), nature « autre » : exception à la règle de la fiche 21 ; le passage ne donne pas de terme de qualification.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 364 (Shamela 21604, page 363) ; témoins : al-Kharashī et al-ʿAdawī (91/416) ; al-Mawwāq (21611/657–658)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-21d",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 21,
+    titre: "Ou le fait de savoir, par l'usage, qu'on restera ce temps",
+    titre_ar: "أَوْ الْعِلْمُ بِهَا عَادَةً",
+    objectif: "Savoir que la certitude de rester quatre jours vaut l'intention d'y rester.",
+    matn: "أَوْ الْعِلْمُ بِهَا عَادَةً",
+    regle_pratique: "Celui qui sait, par l'usage, qu'il restera quatre jours dans un lieu y prie en entier, même s'il n'en a pas formé l'intention ; s'il en doute seulement, il continue de raccourcir.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Al-Dardīr : savoir, par l'usage, qu'on restera quatre jours dans un lieu oblige à prier en entier ; « وَاحْتَرَزَ بِهِ عَنْ الشَّكِّ فِيهَا فَيَسْتَمِرُّ عَلَى قَصْرِهِ ». Al-Dasūqī donne l'exemple des pèlerins : on sait que celui qui entre à La Mecque « يُقِيمُ فِيهَا أَكْثَرَ مِنْ أَرْبَعَةِ أَيَّامٍ فَيُتِمُّ », qu'il en ait eu ou non l'intention. Al-ʿAdawī explique pourquoi le doute ne suffit pas : « لِأَنَّ مَنْ خُوطِبَ بِالْقَصْرِ لَا يَنْتَقِلُ لِلْإِتْمَامِ بِأَمْرٍ مَشْكُوكٍ فِيهِ ».",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib (par al-Mawwāq)", avis: "Le savoir tiré de l'usage vaut l'intention de rester ou le passage par sa résidence : « وَالْعِلْمُ بِهَا بِالْعَادَةِ مِثْلُهُمَا ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la certitude tirée de l'usage vaut l'intention ; le doute n'y suffit pas (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī cite aussi la halte habituelle des pèlerins : « إذَا نَزَلَ الْعَقَبَةَ أَوْ دَخَلَ مَكَّةَ أَنْ يُقِيمَ أَرْبَعَةَ أَيَّامٍ »."
+    ],
+    divergences: [
+      "Complément — autre lecture proposée par al-Kharashī (par al-ʿAdawī) : le savoir porterait aussi sur ce qui précède, comme le passage par sa résidence ; savoir qu'on y entrera vaudrait y entrer, si la distance qui en sépare est trop courte."
+    ],
+    exemple: "Khadija part avec un groupe dont le programme prévoit toujours une semaine sur place. Elle ne s'est pas posé la question de la durée, mais elle la connaît : elle prie en entier dès son arrivée.",
+    erreurs_frequentes: [
+      "Dire « je n'ai rien décidé » pour raccourcir, alors qu'on sait très bien combien de temps on restera.",
+      "Prier en entier au moindre doute sur la durée du séjour, en cours de voyage."
+    ],
+    termes: [
+      { ar: "الْعِلْمُ عَادَةً", translit: "al-ʿilmou ʿâdatan", def: "Le savoir tiré de l'usage : ce qu'on tient pour certain parce que les choses se passent ainsi d'habitude." },
+      { ar: "شَكّ", translit: "chakk", def: "Doute : les deux possibilités se valent." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Khadija voyage avec un groupe qui reste toujours une semaine sur place ; elle n'a rien décidé elle-même. Comment y prie-t-elle ?", choix: ["En entier", "Elle raccourcit, faute d'intention", "Elle raccourcit quatre jours", "Elle suit l'avis du groupe"], bonne: 0, explication: "Al-Dasūqī : « أَيْ وَإِنْ لَمْ يَنْوِهَا »." },
+      { q: "Quel exemple al-Dasūqī donne-t-il ?", choix: ["Le marin au port", "Le berger au pâturage", "Le pèlerin qui entre à La Mecque", "Le marchand au marché"], bonne: 2, explication: "« كَمَا يُعْلَمُ مِنْ عَادَةِ الْحَاجِّ »." },
+      { q: "Pourquoi le doute ne suffit-il pas, selon al-ʿAdawī ?", choix: ["Parce que le doute annule la prière", "Parce qu'on ne doute jamais en voyage", "Parce que l'usage est toujours clair", "Parce qu'on ne quitte pas le raccourcissement pour une chose incertaine"], bonne: 3, explication: "« لَا يَنْتَقِلُ لِلْإِتْمَامِ بِأَمْرٍ مَشْكُوكٍ فِيهِ »." },
+      { q: "Mise en situation : en route, Nabil s'arrête pour réparer sa voiture et ne sait pas si cela prendra deux ou cinq jours. Que dit al-Dardīr de ce doute ?", choix: ["Il prie en entier", "Il continue de raccourcir", "Il refait ses prières", "Il prie en entier le jour seulement"], bonne: 1, explication: "« وَاحْتَرَزَ بِهِ عَنْ الشَّكِّ فِيهَا فَيَسْتَمِرُّ عَلَى قَصْرِهِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "364" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Texte : le Mukhtaṣar seul porte une graphie fautive ; le matn suit al-Dardīr et al-Kharashī (n° 1216).",
+      "Pour le doute au terme du voyage, et non en route, voir la fiche 22.",
+      "Qualification : « sunna » (le raccourcissement), nature « autre » ; le passage ne donne pas de terme de qualification.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 364 (Shamela 21604, page 363) ; témoins : al-Kharashī et al-ʿAdawī (91/416) ; al-Mawwāq (21611/657)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-22",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 22,
+    titre: "Pas le séjour sans intention, même si le départ tarde",
+    titre_ar: "لَا الْإِقَامَةُ وَإِنْ تَأَخَّرَ سَفَرُهُ",
+    objectif: "Savoir comment prie celui dont le séjour se prolonge sans qu'il l'ait voulu.",
+    matn: "لَا الْإِقَامَةُ وَإِنْ تَأَخَّرَ سَفَرُهُ",
+    regle_pratique: "Celui qui s'arrête en route pour une affaire qu'il pense régler avant quatre jours continue de raccourcir, même si son départ est sans cesse retardé ; mais arrivé au terme de son voyage, s'il ne sait pas combien de temps il restera, il prie en entier, selon l'avis que retient al-Dasūqī.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Al-Dardīr : le séjour sans l'intention de rester ne met pas fin au raccourcissement, « كَإِقَامَتِهِ لِحَاجَةٍ يَظُنُّ قَضَاءَهَا قَبْلَ الْأَرْبَعَةِ » ; al-Dasūqī : « وَلَوْ مَكَثَ مُدَّةً طَوِيلَةً ». Al-Kharashī : même s'il reste des mois « لِحَاجَةٍ يَرْجُو قَضَاءَهَا فِي كُلِّ يَوْمٍ ». Au terme du voyage, la question est discutée. Al-Lakhmī rapporte de Mālik que le marchand arrivé à destination, « شَاكًّا فِي قَدْرِ مُقَامِهِ », prie en entier, « لِأَنَّ رُجُوعَهُ ابْتِدَاءُ سَفَرٍ », sauf s'il sait qu'il repartira avant quatre jours. Ibn al-Ḥājib le fait raccourcir.",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "Celui qui compte partir chaque jour et en est empêché : « فَإِنَّ هَذَا يَقْصُرُ أَبَدًا مَا لَمْ يُجْمِعْ مُكْثًا ». Ibn Ḥabīb y joint celui qui attend une affaire, une guérison ou le vent.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Lakhmī, d'après al-Mabsūṭ ; suivi par Ibn ʿArafa)", avis: "Au terme du voyage, dans le doute, il prie en entier, sauf si son affaire est chez quelqu'un dont il sait « أَنَّهُ سَيَفْرُغُ فِي يَوْمَيْنِ أَوْ ثَلَاثَةٍ فَيَقْصُرَ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib, suivi par Khalīl et Ibn Nājī (par al-Ḥaṭṭāb)", avis: "Sans intention de rester quatre jours, il raccourcit hors de sa résidence, « وَلَوْ مُنْتَهَى سَفَرِهِ » ; Ibn Nājī : « وَبِهِ أَقُولُ ».", statut: "qawl" },
+      { auteur: "Sanad, dans aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "Celui qui croit son affaire réglée avant quatre jours raccourcit tout le séjour, « وَإِنْ زَادَتْ عَلَى أَرْبَعَةِ أَيَّامٍ ».", statut: "non_precise" },
+      { auteur: "Ibn Sirāj (par al-Dasūqī)", avis: "« إنْ كَانَ الْبَلَدُ فِي أَثْنَاءِ السَّفَرِ قَصَرَ مُدَّةَ إقَامَتِهِ وَإِنْ كَانَ فِي مُنْتَهَاهُ أَتَمَّ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour le séjour en cours de route : on raccourcit (al-Dardīr, al-Dasūqī). Au terme du voyage, al-Dasūqī retient qu'on ne raccourcit que si l'on sait, ou si l'on pense, repartir avant quatre jours ; ce que dit Khalīl d'après Ibn al-Ḥājib « لَا يُسَلَّمُ ».",
+    tarjih_hattab: "Il propose d'accorder les deux avis : ceux qui font raccourcir visent celui « الْغَالِبُ عَلَى ظَنِّهِ إنْجَازَ حَاجَتِهِ » avant quatre jours ; al-Lakhmī vise « الشَّاكِّ وَالْمُتَوَهِّمِ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb rapporte qu'Ibn ʿArafa et Ibn Nājī ont relevé l'écart entre Ibn al-Ḥājib et ce que rapporte al-Lakhmī ; Ibn Nājī a vu son maître donner la fatwa selon Ibn al-Ḥājib « غَيْرَ مَا مَرَّةٍ »."
+    ],
+    divergences: [
+      "Divergence — le doute au terme du voyage. Khalīl (d'après Ibn al-Ḥājib) et Ibn Nājī : on raccourcit. Ibn ʿArafa, al-Lakhmī, Ibn Sirāj et al-Dasūqī : on prie en entier. Al-Dasūqī s'appuie sur la conciliation d'al-Ḥaṭṭāb : « قَالَ ح أَوْ يَظُنَّ وَلَوْ تَخَلَّفَ بَعْدَ ذَلِكَ لَا مَعَ الِاحْتِمَالِ ».",
+      "Point à comparer — le texte de Khalīl : « même si son départ tarde » (al-Ḥaṭṭāb, al-Dardīr, al-Kharashī) ou « même à la fin de son voyage », « وَإِنْ بِآخِرِ سَفَرِهِ » (al-Mawwāq ; une copie citée par al-Dasūqī, « وَفِيهَا نَظَرٌ »)."
+    ],
+    exemple: "En route vers le sud, Tarek tombe en panne ; le garagiste lui promet chaque jour la voiture pour le lendemain. Dix jours passent : il raccourcit toujours. En revanche, arrivé à destination pour vendre sa marchandise sans savoir s'il lui faudra trois jours ou trois semaines, il prie en entier, selon al-Dasūqī.",
+    erreurs_frequentes: [
+      "Croire qu'au bout de quatre jours sur place on doit toujours prier en entier : c'est l'intention ou la certitude de rester qui compte.",
+      "Confondre l'arrêt en route et l'arrivée à destination, où le doute n'a pas le même effet."
+    ],
+    termes: [
+      { ar: "الْإِقَامَةُ الْمُجَرَّدَةُ", translit: "al-iqâmatou l-moujarrada", def: "Le séjour nu : rester sur place sans avoir l'intention d'y demeurer." },
+      { ar: "مُنْتَهَى السَّفَرِ", translit: "mountahâ s-safar", def: "Le terme du voyage : le lieu de destination, d'où le retour est un nouveau voyage." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Tarek, en panne au milieu de son trajet, attend sa voiture « pour demain » depuis dix jours. Comment prie-t-il ?", choix: ["En entier depuis le cinquième jour", "En entier depuis le premier jour", "Il refait les prières des dix jours", "Il raccourcit toujours"], bonne: 3, explication: "« لِحَاجَةٍ يَرْجُو قَضَاءَهَا فِي كُلِّ يَوْمٍ » : il raccourcit." },
+      { q: "Mise en situation : un marchand arrivé à destination ignore s'il lui faudra trois jours ou trois semaines. Que retient al-Dasūqī ?", choix: ["Il prie en entier", "Il raccourcit trois jours", "Il raccourcit toujours", "Il a le choix"], bonne: 0, explication: "« وَإِنْ كَانَ فِي مُنْتَهَاهُ أَتَمَّ »." },
+      { q: "Pourquoi al-Lakhmī distingue-t-il le terme du voyage ?", choix: ["Parce qu'on y est plus fatigué", "Parce que le retour est le début d'un autre voyage", "Parce qu'on y a toujours une épouse", "Parce qu'on y prie en groupe"], bonne: 1, explication: "« لِأَنَّ رُجُوعَهُ ابْتِدَاءُ سَفَرٍ »." },
+      { q: "Comment al-Ḥaṭṭāb accorde-t-il les deux avis ?", choix: ["L'un vise l'été, l'autre l'hiver", "L'un vise la mer, l'autre la terre", "L'un vise celui qui pense repartir avant quatre jours, l'autre celui qui doute", "L'un vise l'imam, l'autre celui qui le suit"], bonne: 2, explication: "« وَكَلَامُ اللَّخْمِيِّ فِي الشَّاكِّ وَالْمُتَوَهِّمِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "150-151" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib ne cite que « وَإِنْ تَأَخَّرَ سَفَرُهُ » ; le début est complété d'après al-Dardīr et al-Kharashī.",
+      "Qualification : « sunna » (le raccourcissement), nature « autre » ; le passage ne donne pas de terme de qualification.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 364 (Shamela 21604, page 363) ; témoins : al-Kharashī et al-ʿAdawī (91/417) ; al-Mawwāq (21611/658–659)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-189 */
 ]);

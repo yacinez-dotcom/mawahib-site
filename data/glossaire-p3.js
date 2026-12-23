@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.01
+/* Données — Glossaire, partie 3 — v2.02
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -165,7 +165,8 @@
    v1.98 : 15 termes de l’unité 185 (sal-01-15-01 à -06) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v1.99 : 11 termes de l’unité 186 (sal-01-15-07 à -12) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v2.00 : 9 termes de l’unité 187 (sal-01-15-13 à -16b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
-   v2.01 : 8 termes de l’unité 188 (sal-01-15-17 à -19b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
+   v2.01 : 8 termes de l’unité 188 (sal-01-15-17 à -19b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
+   v2.02 : 6 termes de l’unité 189 (sal-01-15-20 à -22) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -828,6 +829,13 @@ App.data.ajouterTermes([
   { ar: "وَطَن", translit: "watan", def: "Résidence définitive : le lieu qu'on habite avec l'intention de ne pas le quitter." },
   { ar: "سُرِّيَّة", translit: "sourriyya", def: "Concubine : servante avec laquelle son maître vit en couple, dans l'ancien droit." },
   { ar: "نَاشِز", translit: "nâchiz", def: "Épouse en rupture avec son mari, qui se soustrait à la vie commune." },
-  { ar: "دُخُولُ الْمُرُورِ", translit: "doukhoûlou l-mouroûr", def: "L'entrée faite en passant : on entre dans une ville située sur sa route, par opposition à l'entrée du retour." }
+  { ar: "دُخُولُ الْمُرُورِ", translit: "doukhoûlou l-mouroûr", def: "L'entrée faite en passant : on entre dans une ville située sur sa route, par opposition à l'entrée du retour." },
+  /* Unité 189 */
+  { ar: "خِلَالُ السَّفَرِ", translit: "khilâlou s-safar", def: "Le cours du voyage : ce qui se passe entre son début et sa fin." },
+  { ar: "عَسْكَر", translit: "ʿaskar", def: "Armée en campagne." },
+  { ar: "دَارُ الْحَرْبِ", translit: "dârou l-harb", def: "Territoire ennemi ; ici, d'après al-Dasūqī, tout lieu où l'armée craint l'ennemi, quel que soit le pays." },
+  { ar: "الْعِلْمُ عَادَةً", translit: "al-ʿilmou ʿâdatan", def: "Le savoir tiré de l'usage : ce qu'on tient pour certain parce que les choses se passent ainsi d'habitude." },
+  { ar: "الْإِقَامَةُ الْمُجَرَّدَةُ", translit: "al-iqâmatou l-moujarrada", def: "Le séjour nu : rester sur place sans avoir l'intention d'y demeurer." },
+  { ar: "مُنْتَهَى السَّفَرِ", translit: "mountahâ s-safar", def: "Le terme du voyage : le lieu de destination, d'où le retour est un nouveau voyage." }
 /* FIN-GLOSSAIRE */
 ]);
