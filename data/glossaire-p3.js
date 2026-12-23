@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.07
+/* Données — Glossaire, partie 3 — v2.08
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -171,7 +171,8 @@
    v2.04 : 5 termes de l’unité 193 (sal-01-15-34 à -34g) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v2.05 : 3 termes de l’unité 194 (sal-01-15-35 à -38) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v2.06 : 2 termes de l’unité 195 (sal-01-15-39 à -41c) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
-   v2.07 : 1 terme de l’unité 196 (sal-01-15-41d à -42) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
+   v2.07 : 1 terme de l’unité 196 (sal-01-15-41d à -42) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
+   v2.08 : 2 termes de l’unité 198 (sal-01-16-01 à -04b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -860,6 +861,9 @@ App.data.ajouterTermes([
   { ar: "وِلَاء", translit: "wilâ'", def: "À la suite, l'un juste après l'autre, sans séparation." },
   { ar: "مُعْتَكِف", translit: "mouʿtakif", def: "Celui qui fait la retraite pieuse (iʿtikâf) à la mosquée." },
   /* Unité 196 */
-  { ar: "نِيَّةُ الْجَمْعِ", translit: "niyyatou l-jamʿ", def: "L'intention de réunir deux prières ; selon l'avis le plus fort, elle se forme au début de la première." }
+  { ar: "نِيَّةُ الْجَمْعِ", translit: "niyyatou l-jamʿ", def: "L'intention de réunir deux prières ; selon l'avis le plus fort, elle se forme au début de la première." },
+  /* Unité 198 */
+  { ar: "اِسْتِيطَان", translit: "istîtân", def: "Le fait d'habiter un lieu avec l'intention d'y demeurer pour de bon." },
+  { ar: "الْجَامِعُ الْعَتِيقُ", translit: "al-jâmiʿou l-ʿatîq", def: "La mosquée ancienne : celle où la prière du vendredi s'est tenue en premier dans la ville, même si elle n'a pas été bâtie la première." }
 /* FIN-GLOSSAIRE */
 ]);
