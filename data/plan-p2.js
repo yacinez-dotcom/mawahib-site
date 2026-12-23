@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 2 — v1.18 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 2 — v1.19 — appelée par data/manifeste.js juste après data/plan.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    v1.0 : faṣl sal-01-06 (« فَصْلٌ فَرَائِضُ الصَّلَاةِ » : obligations, sunan, actes recommandés et réprouvés), 106 segments :
@@ -50,7 +50,11 @@
    v1.18 : faṣl sal-01-15 (« فَصْلٌ سُنَّ لِمُسَافِرٍ غَيْرِ عَاصٍ بِهِ وَلَاهٍ … », la prière du voyageur), 73 segments : 42 lemmes du « ص »
            de Mawāhib (t. 2, p. 139–158, Shamela 569/689–708) et 31 segments absents du « ص », d'après le Mukhtaṣar seul
            (11355/56–57) et al-Dardīr (t. 1, p. 358–372, Shamela 21604/357–371) ; 11 lemmes complétés ; variantes du « ص »
-           (n° 1215) et des témoins (n° 1216) (unité 184). */
+           (n° 1215) et des témoins (n° 1216) (unité 184).
+   v1.19 : faṣl sal-01-16 (« فَصْلٌ شَرْطُ الْجُمُعَةِ », la prière du vendredi), 96 segments : 54 lemmes du « ص » de Mawāhib (t. 2, p. 158–185,
+           Shamela 569/708–735), dont deux (08 et 16) découpés en deux, et 40 segments absents du « ص », d'après al-Dardīr
+           (t. 1, p. 372–391, Shamela 21604/371–390), contrôlés sur al-Kharashī (91/426–447) et le Mukhtaṣar seul (11355/58–64)
+           (unité 197, n° 1248, 1249). */
 App.data.completerPlan({
   kutub: [
     {
@@ -677,6 +681,109 @@ App.data.completerPlan({
                 { id: "sal-01-15-41d", titre: "Ni si la cause survient après la première prière", titre_ar: "وَلَا إنْ حَدَثَ السَّبَبُ بَعْدَ الْأُولَى" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 372 */
                 { id: "sal-01-15-41e", titre: "Ni la femme et le faible chez eux", titre_ar: "وَلَا الْمَرْأَةُ وَالضَّعِيفُ بِبَيْتِهِمَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 372 */
                 { id: "sal-01-15-42", titre: "Ni celui qui prie seul à la mosquée, ni un groupe qui n'a pas de gêne", titre_ar: "وَلَا مُنْفَرِدٌ بِمَسْجِدٍ كَجَمَاعَةٍ لَا حَرَجَ عَلَيْهِمْ" } /* t. 2, p. 158 ; « ص » : « وَلَا مُنْفَرِدٌ بِمَسْجِدٍ », complété d'après al-Dardīr (t. 1, p. 372) ; le Mukhtaṣar seul : « مفرد » (n° 1216) */
+              ]
+            },
+            /* sal-01-16 — déjà présent dans data/plan.js (titre, masāʾil vides) : ses masāʾil sont ajoutées ici */
+            {
+              id: "sal-01-16",
+              titre: "La prière du vendredi",
+              masail: [
+                { id: "sal-01-16-01", titre: "Condition de validité : toute la prière et le sermon dans le temps du ẓuhr, jusqu'au coucher", titre_ar: "شَرْطُ الْجُمُعَةِ وُقُوعُ كُلِّهَا بِالْخُطْبَةِ وَقْتَ الظُّهْرِ لِلْغُرُوبِ" }, /* t. 2, p. 158 */
+                { id: "sal-01-16-02", titre: "Faut-il garder le temps d'une rakʿa du ʿaṣr ? Deux versions", titre_ar: "وَهَلْ إنْ أَدْرَكَ رَكْعَةً مِنْ الْعَصْرِ وَصُحِّحَ أَوْ لَا رُوِيَتْ عَلَيْهِمَا" }, /* t. 2, p. 159 ; « ص » : jusqu'à « أَوْ لَا » ; complété d'après al-Dardīr (t. 1, p. 373) ; al-Kharashī : « وَصَحَّحَ » (n° 1249) */
+                { id: "sal-01-16-02b", titre: "Condition : un lieu habité à demeure, en dur ou en huttes, non en tentes", titre_ar: "بِاسْتِيطَانِ بَلَدٍ أَوْ أَخْصَاصٍ لَا خِيَمٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 373 */
+                { id: "sal-01-16-03", titre: "Condition : une mosquée construite", titre_ar: "وَبِجَامِعٍ مَبْنِيٍّ" }, /* t. 2, p. 159 */
+                { id: "sal-01-16-03b", titre: "Une seule mosquée par ville ; s'il y en a plusieurs, la jumuʿa est à la plus ancienne", titre_ar: "مُتَّحِدٍ وَالْجُمُعَةُ لِلْعَتِيقِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 374 */
+                { id: "sal-01-16-04", titre: "La plus ancienne l'emporte, même si la prière y est faite plus tard", titre_ar: "وَإِنْ تَأَخَّرَ أَدَاءً" }, /* t. 2, p. 160 */
+                { id: "sal-01-16-04b", titre: "Pas dans une mosquée de construction légère", titre_ar: "لَا ذِي بِنَاءٍ خَفَّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 375 ; al-Dardīr : « لِأَذَى بِنَاءٍ خَفَّ », faute ; leçon d'al-Kharashī (n° 1249) */
+                { id: "sal-01-16-05", titre: "Faut-il que la mosquée soit couverte ? Hésitation", titre_ar: "وَفِي اشْتِرَاطِ سَقْفِهِ" }, /* t. 2, p. 160 ; le « تَرَدُّدٌ » de Khalīl porte sur 05, 05b et 06 */
+                { id: "sal-01-16-05b", titre: "Faut-il vouloir y tenir la jumuʿa pour toujours ? Hésitation", titre_ar: "وَقَصْدِ تَأْبِيدِهَا بِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 375 */
+                { id: "sal-01-16-06", titre: "Faut-il y faire les cinq prières ? Hésitation", titre_ar: "وَإِقَامَةِ الْخَمْسِ تَرَدُّدٌ" }, /* t. 2, p. 161 */
+                { id: "sal-01-16-06b", titre: "Prier sur le parvis et dans les rues attenantes : valable si la mosquée est pleine ou si les rangs se touchent", titre_ar: "وَصَحَّتْ بِرَحَبَتِهِ وَطُرُقٍ مُتَّصِلَةٍ إنْ ضَاقَ أَوْ اتَّصَلَتْ الصُّفُوفُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 375–376 ; al-Dardīr : « اتَّصَلْت », faute ; al-Kharashī : « بِرَحْبَتِهِ وَطُرُقٍ بِهِ مُتَّصِلَةٍ » (n° 1249) */
+                { id: "sal-01-16-07", titre: "Pas si ni l'un ni l'autre n'est réuni", titre_ar: "لَا انْتَفَيَا" }, /* t. 2, p. 161 */
+                { id: "sal-01-16-07b", titre: "Pas non plus dans la réserve des lampes, sur le toit, dans une maison ou une boutique", titre_ar: "كَبَيْتِ الْقَنَادِيلِ وَسَطْحِهِ وَدَارٍ وَحَانُوتٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 376 */
+                { id: "sal-01-16-08", titre: "Condition : un groupe capable de faire vivre un village, sans nombre fixé, la première fois", titre_ar: "وَبِجَمَاعَةٍ تَتَقَرَّى بِهِمْ قَرْيَةٌ بِلَا حَدٍّ أَوَّلًا" }, /* t. 2, p. 161 ; « ص » et al-Kharashī : « أَوْ لَا بِلَا حَدٍّ » ; leçon d'al-Dardīr (t. 1, p. 376) et du Mukhtaṣar seul (« بلا حد أولا ») (n° 1248) */
+                { id: "sal-01-16-08b", titre: "Ensuite, douze hommes présents jusqu'au salut suffisent", titre_ar: "وَإِلَّا فَتَجُوزُ بِاثْنَيْ عَشَرَ بَاقِينَ لِسَلَامِهَا" }, /* t. 2, p. 161 ; même lemme que 08, autre règle */
+                { id: "sal-01-16-09", titre: "Condition : un imam résident", titre_ar: "بِإِمَامٍ مُقِيمٍ" }, /* t. 2, p. 164 ; « ص » : « وَبِإِمَامٍ » ; al-Dardīr et al-Kharashī : « بِإِمَامٍ » (n° 1248) */
+                { id: "sal-01-16-10", titre: "Sauf le calife de passage dans un village de jumuʿa ; elle ne lui est pas obligatoire", titre_ar: "إلَّا الْخَلِيفَةَ يَمُرُّ بِقَرْيَةِ جُمُعَةٍ وَلَا تَجِبُ عَلَيْهِ" }, /* t. 2, p. 164 ; « ص » : « بِقَرْيَةٍ جُمُعَةً », corrigé et complété d'après al-Dardīr (t. 1, p. 377) (n° 1248) */
+                { id: "sal-01-16-10b", titre: "Dans un village sans jumuʿa, elle est nulle pour lui et pour eux", titre_ar: "وَبِغَيْرِهَا تَفْسُدُ عَلَيْهِ وَعَلَيْهِمْ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 378 */
+                { id: "sal-01-16-10c", titre: "Condition : l'imam est celui qui fait le sermon, sauf excuse", titre_ar: "وَبِكَوْنِهِ الْخَاطِبَ إلَّا لِعُذْرٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 378 */
+                { id: "sal-01-16-11", titre: "Attendre l'imam si son empêchement doit vite cesser : obligatoire, selon l'avis le plus juste", titre_ar: "وَوَجَبَ انْتِظَارُهُ لِعُذْرٍ قَرُبَ عَلَى الْأَصَحِّ" }, /* t. 2, p. 165 */
+                { id: "sal-01-16-11b", titre: "Condition : deux sermons avant la prière", titre_ar: "وَبِخُطْبَتَيْنِ قَبْلَ الصَّلَاةِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 378 */
+                { id: "sal-01-16-12", titre: "Un discours que les Arabes appellent sermon", titre_ar: "مِمَّا تُسَمِّيهِ الْعَرَبُ خُطْبَةً" }, /* t. 2, p. 165 */
+                { id: "sal-01-16-13", titre: "Le groupe assiste aux deux sermons", titre_ar: "تَحْضُرُهُمَا الْجَمَاعَةُ" }, /* t. 2, p. 165 */
+                { id: "sal-01-16-14", titre: "Se tourner vers le prédicateur, sauf au premier rang", titre_ar: "وَاسْتَقْبَلَهُ غَيْرُ الصَّفِّ الْأَوَّلِ" }, /* t. 2, p. 166 */
+                { id: "sal-01-16-15", titre: "Doit-il prêcher debout ? Hésitation", titre_ar: "وَفِي وُجُوبِ قِيَامِهِ لَهُمَا تَرَدُّدٌ" }, /* t. 2, p. 166 ; le « ص » place devant « وَلَزِمَتْ الْمُكَلَّفَ », début du segment suivant ; retiré ici d'après al-Dardīr (n° 1248) */
+                { id: "sal-01-16-16", titre: "Obligatoire pour l'homme libre et responsable, sans excuse", titre_ar: "وَلَزِمَتْ الْمُكَلَّفَ الْحُرَّ الذَّكَرَ بِلَا عُذْرٍ" }, /* t. 2, p. 166 */
+                { id: "sal-01-16-16b", titre: "Et qui habite là à demeure, même dans un village éloigné", titre_ar: "الْمُتَوَطِّنَ وَإِنْ بِقَرْيَةٍ نَائِيَةٍ" }, /* t. 2, p. 166 ; même lemme que 16, autre règle ; al-Dardīr : « الْمُتَوَطِّنُ » (n° 1249) */
+                { id: "sal-01-16-17", titre: "Jusqu'à environ un farsakh du minaret", titre_ar: "بِكَفَرْسَخٍ مِنْ الْمَنَارِ" }, /* t. 2, p. 168 */
+                { id: "sal-01-16-18", titre: "Le voyageur que l'appel atteint avant cette distance", titre_ar: "كَأَنْ أَدْرَكَ الْمُسَافِرُ النِّدَاءَ قَبْلَهُ" }, /* t. 2, p. 168 ; « ص » : « كَانَ أَدْرَكَ » ; lu « كَأَنْ » avec al-Dardīr et al-Kharashī (n° 1248) ; al-Dardīr : « الْمُسَافِرَ النِّدَاءُ » (n° 1249) */
+                { id: "sal-01-16-18b", titre: "Celui qui a prié le ẓuhr en voyage, puis arrive chez lui", titre_ar: "أَوْ صَلَّى الظُّهْرَ ثُمَّ قَدِمَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 381 */
+                { id: "sal-01-16-18c", titre: "L'enfant devenu pubère, et celui dont l'excuse a cessé", titre_ar: "أَوْ بَلَغَ أَوْ زَالَ عُذْرُهُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 381 */
+                { id: "sal-01-16-19", titre: "Un simple séjour n'y oblige qu'à la suite des habitants", titre_ar: "لَا بِالْإِقَامَةِ إلَّا تَبَعًا" }, /* t. 2, p. 169 */
+                { id: "sal-01-16-20", titre: "Recommandé : soigner sa personne et porter de beaux vêtements", titre_ar: "وَنُدِبَ تَحْسِينُ هَيْئَةٍ وَجَمِيلُ ثِيَابٍ" }, /* t. 2, p. 169 */
+                { id: "sal-01-16-20b", titre: "Recommandé : se parfumer", titre_ar: "وَطِيبٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 381 */
+                { id: "sal-01-16-21", titre: "Recommandé : y aller à pied", titre_ar: "وَمَشْيٌ" }, /* t. 2, p. 169 */
+                { id: "sal-01-16-22", titre: "Recommandé : y aller tôt, à l'heure chaude", titre_ar: "وَتَهْجِيرٌ" }, /* t. 2, p. 169 */
+                { id: "sal-01-16-22b", titre: "Recommandé : faire quitter le marché à tous à son heure", titre_ar: "وَإِقَامَةُ أَهْلِ السُّوقِ مُطْلَقًا بِوَقْتِهَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 382 ; al-Kharashī : « لِوَقْتِهَا » (n° 1249) */
+                { id: "sal-01-16-23", titre: "Recommandé : le prédicateur salue en sortant vers les gens, non en montant sur la chaire", titre_ar: "وَسَلَامُ خَطِيبٍ لِخُرُوجِهِ لَا صُعُودِهِ" }, /* t. 2, p. 171 */
+                { id: "sal-01-16-24", titre: "Recommandé : s'asseoir avant le premier sermon et entre les deux", titre_ar: "وَجُلُوسُهُ أَوَّلًا وَبَيْنَهُمَا" }, /* t. 2, p. 171 ; « ص » : « وَجُلُوسِهِ » ; al-Dardīr et al-Kharashī : « وَجُلُوسُهُ » (n° 1248) */
+                { id: "sal-01-16-24b", titre: "Recommandé : deux sermons courts, le second plus court", titre_ar: "وَتَقْصِيرُهُمَا وَالثَّانِيَةُ أَقْصَرُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 382 */
+                { id: "sal-01-16-25", titre: "Recommandé : hausser la voix", titre_ar: "وَرَفْعُ صَوْتِهِ" }, /* t. 2, p. 172 */
+                { id: "sal-01-16-26", titre: "Recommandé : si l'imam est empêché, se faire remplacer par quelqu'un qui a assisté au sermon", titre_ar: "وَاسْتِخْلَافُهُ لِعُذْرٍ حَاضِرَهَا" }, /* t. 2, p. 172 */
+                { id: "sal-01-16-26b", titre: "Recommandé : réciter du Coran dans les deux sermons", titre_ar: "وَقِرَاءَةٌ فِيهِمَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 382 */
+                { id: "sal-01-16-27", titre: "Recommandé : finir le second par une demande de pardon", titre_ar: "وَخَتْمُ الثَّانِيَةِ بِيَغْفِرُ اللَّهُ لَنَا وَلَكُمْ وَأَجْزَأَ اُذْكُرُوا اللَّهَ يَذْكُرْكُمْ" }, /* t. 2, p. 172 ; al-Dardīr : « وَخَتَمَ الثَّانِيَةَ » (n° 1249) */
+                { id: "sal-01-16-28", titre: "Recommandé : s'appuyer sur un arc ou un bâton", titre_ar: "وَتَوَكُّؤٌ عَلَى كَقَوْسٍ" }, /* t. 2, p. 172 */
+                { id: "sal-01-16-28b", titre: "Recommandé : les sourates à réciter dans la prière", titre_ar: "وَقِرَاءَةُ الْجُمُعَةِ وَإِنْ لِمَسْبُوقٍ وَهَلْ أَتَاكَ وَأَجَازَ بِالثَّانِيَةِ بِسَبِّحْ أَوْ الْمُنَافِقُونَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 383 ; al-Kharashī : « وَجَازَ بِالثَّانِيَةِ سَبِّحْ » (n° 1249) */
+                { id: "sal-01-16-28c", titre: "Recommandé : la présence de l'enfant et de l'esclave, avec l'accord du maître pour certains", titre_ar: "وَحُضُورُ مُكَاتَبٍ وَصَبِيٍّ وَعَبْدٍ وَمُدَبَّرٍ أَذِنَ سَيِّدُهُمَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 383 */
+                { id: "sal-01-16-29", titre: "Celui qui espère la fin de son excuse retarde le ẓuhr ; sinon il peut le prier tôt", titre_ar: "وَأَخَّرَ الظُّهْرَ رَاجٍ زَوَالَ عُذْرِهِ وَإِلَّا فَلَهُ التَّعْجِيلُ" }, /* t. 2, p. 172 ; « ص » : jusqu'à « عُذْرِهِ » ; complété d'après al-Dardīr (t. 1, p. 383) */
+                { id: "sal-01-16-29b", titre: "Celui qui n'a pas d'excuse et prie le ẓuhr alors qu'il pouvait encore avoir une rakʿa : non valable", titre_ar: "وَغَيْرُ الْمَعْذُورِ إنْ صَلَّى الظُّهْرَ مُدْرِكًا لِرَكْعَةٍ لَمْ يُجْزِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 383–384 ; al-Kharashī : « لَمْ تَجْزِهِ » (n° 1249) */
+                { id: "sal-01-16-30", titre: "Prier le ẓuhr en groupe ce jour-là : seulement avec une excuse", titre_ar: "وَلَا يَجْمَعُ الظُّهْرَ إلَّا لِعُذْرٍ" }, /* t. 2, p. 173 ; al-Dardīr, al-Kharashī et le Mukhtaṣar seul : « إلَّا ذُو عُذْرٍ » (n° 1248) */
+                { id: "sal-01-16-30b", titre: "Demander l'autorisation du gouvernant ; s'il refuse et qu'on est en sécurité, elle reste obligatoire", titre_ar: "وَاسْتُؤْذِنَ إمَامٌ وَوَجَبَتْ إنْ مَنَعَ وَأَمِنُوا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 384 */
+                { id: "sal-01-16-31", titre: "Sinon, elle n'est pas valable", titre_ar: "وَإِلَّا لَمْ تُجْزِ" }, /* t. 2, p. 174 */
+                { id: "sal-01-16-32", titre: "Sunna : le lavage complet, juste avant de partir, même pour qui la jumuʿa n'est pas obligatoire", titre_ar: "وَسُنَّ غُسْلٌ مُتَّصِلٌ بِالرَّوَاحِ وَلَوْ لَمْ تَلْزَمْهُ" }, /* t. 2, p. 174 ; « ص » : jusqu'à « بِالرَّوَاحِ » ; complété d'après al-Dardīr (t. 1, p. 385) */
+                { id: "sal-01-16-32b", titre: "Le refaire si l'on a déjeuné ou dormi exprès, non pour un repas léger", titre_ar: "وَأَعَادَ إنْ تَغَذَّى أَوْ نَامَ اخْتِيَارًا لَا لِأَكْلٍ خَفَّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 385 */
+                { id: "sal-01-16-33", titre: "Permis : enjamber les rangs avant que le prédicateur s'assoie", titre_ar: "وَجَازَ تَخَطٍّ قَبْلَ جُلُوسِ الْخَطِيبِ" }, /* t. 2, p. 175 */
+                { id: "sal-01-16-34", titre: "Permis : s'asseoir genoux relevés et serrés pendant le sermon", titre_ar: "وَاحْتِبَاءٌ فِيهَا" }, /* t. 2, p. 176 */
+                { id: "sal-01-16-34b", titre: "Permis : parler entre le sermon et la prière", titre_ar: "وَكَلَامٌ بَعْدَهَا لِلصَّلَاةِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 385 */
+                { id: "sal-01-16-34c", titre: "Permis : sortir sans demander, par exemple si l'on a perdu ses ablutions", titre_ar: "وَخُرُوجُ كَمُحْدِثٍ بِلَا إذْنٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 385 */
+                { id: "sal-01-16-34d", titre: "Permis : un peu de dhikr à voix basse", titre_ar: "وَإِقْبَالٌ عَلَى ذِكْرٍ قَلَّ سِرًّا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 385 */
+                { id: "sal-01-16-35", titre: "Comme dire « âmîn » ou demander protection quand le sermon y invite", titre_ar: "كَتَأْمِينٍ وَتَعَوُّذٍ عِنْدَ السَّبَبِ" }, /* t. 2, p. 176 ; al-Dardīr et le Mukhtaṣar seul : « عِنْدَ ذِكْرِ السَّبَبِ » (n° 1248) */
+                { id: "sal-01-16-35b", titre: "Comme la louange à voix basse de celui qui éternue", titre_ar: "كَحَمْدِ عَاطِسٍ سِرًّا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 386 */
+                { id: "sal-01-16-36", titre: "Permis au prédicateur d'interdire et d'ordonner, et permis de lui répondre", titre_ar: "وَنَهْيُ خَطِيبٍ وَأَمْرُهُ وَإِجَابَتُهُ" }, /* t. 2, p. 177 ; al-Dardīr, al-Kharashī et le Mukhtaṣar seul : « أَوْ أَمْرُهُ » (n° 1248) */
+                { id: "sal-01-16-36b", titre: "Déconseillé : faire les sermons sans être en état de pureté", titre_ar: "وَكُرِهَ تَرْكُ طُهْرٍ فِيهِمَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 386 */
+                { id: "sal-01-16-37", titre: "Déconseillé : cesser le travail ce jour-là", titre_ar: "وَالْعَمَلُ يَوْمَهَا" }, /* t. 2, p. 177 ; « وَكُرِهَ تَرْكُ » (36b) porte aussi sur ce mot : « تَرْكُ الْعَمَلِ » (al-Dardīr : « الْعَمَلِ », au génitif) (n° 1248) */
+                { id: "sal-01-16-37b", titre: "Déconseillé : que ceux qui n'y sont pas tenus vendent au marché à l'heure de la jumuʿa", titre_ar: "وَبَيْعُ كَعَبْدٍ بِسُوقٍ وَقْتَهَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 386 */
+                { id: "sal-01-16-37c", titre: "Déconseillé : une surérogatoire de l'imam avant la jumuʿa", titre_ar: "وَتَنَفُّلُ إمَامٍ قَبْلَهَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 386 */
+                { id: "sal-01-16-38", titre: "Ou de celui qui est assis au moment de l'appel", titre_ar: "أَوْ جَالِسٍ عِنْدَ الْأَذَانِ" }, /* t. 2, p. 177 */
+                { id: "sal-01-16-38b", titre: "Déconseillé : la venue d'une jeune femme", titre_ar: "وَحُضُورُ شَابَّةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 386 */
+                { id: "sal-01-16-39", titre: "Partir en voyage : déconseillé après l'aube, permis avant, interdit dès le déclin du soleil", titre_ar: "وَسَفَرٌ بَعْدَ الْفَجْرِ وَجَازَ قَبْلَهُ وَحَرُمَ بِالزَّوَالِ" }, /* t. 2, p. 178 ; al-Dardīr : « وَحُرِّمَ » (n° 1249) */
+                { id: "sal-01-16-40", titre: "Interdit aussi : parler pendant les deux sermons", titre_ar: "كَكَلَامٍ فِي خُطْبَتَيْهِ" }, /* t. 2, p. 178 ; « ص » : « خُطْبَتِهِ » ; al-Dardīr, al-Kharashī et le Mukhtaṣar seul : « خُطْبَتَيْهِ » (n° 1248) */
+                { id: "sal-01-16-41", titre: "Quand il est debout, et entre les deux", titre_ar: "بِقِيَامِهِ وَبَيْنَهُمَا" }, /* t. 2, p. 178 ; « ص » : « بِقِيَامِهِ » ; complété d'après al-Dardīr (t. 1, p. 387) */
+                { id: "sal-01-16-42", titre: "Même pour celui qui n'entend pas", titre_ar: "وَلَوْ لِغَيْرِ سَامِعٍ" }, /* t. 2, p. 178 */
+                { id: "sal-01-16-42b", titre: "Sauf si le prédicateur dit des propos déplacés, selon l'avis choisi", titre_ar: "إلَّا أَنْ يَلْغُوَ عَلَى الْمُخْتَارِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 388 */
+                { id: "sal-01-16-42c", titre: "Interdit aussi : saluer et rendre le salut", titre_ar: "وَكَسَلَامٍ وَرَدِّهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 388 ; al-Dardīr : « وَرَدُّهُ » (n° 1249) */
+                { id: "sal-01-16-42d", titre: "Interdit aussi : reprendre celui qui parle, ou lui jeter des cailloux", titre_ar: "وَنَهْيِ لَاغٍ وَحَصْبِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 388 ; al-Kharashī : « وَنَهْيُ لَاغٍ وَحَصْبُهُ » (n° 1249) */
+                { id: "sal-01-16-43", titre: "Ou lui faire signe", titre_ar: "أَوْ إشَارَةٍ لَهُ" }, /* t. 2, p. 179 ; « ص » : « إشَارَةٌ » ; al-Dardīr : « إشَارَةٍ » (n° 1248) ; al-Kharashī : « أَوْ أَشَارَ لَهُ » (n° 1249) */
+                { id: "sal-01-16-44", titre: "Interdit : commencer une prière une fois l'imam sorti, même en arrivant", titre_ar: "وَابْتِدَاءُ صَلَاةٍ بِخُرُوجِهِ وَإِنْ لِدَاخِلٍ" }, /* t. 2, p. 179 ; al-Dardīr : « صَلَاةِ » (n° 1249) */
+                { id: "sal-01-16-45", titre: "Celui qui l'avait commencée ne l'interrompt pas", titre_ar: "وَلَا يَقْطَعُ إنْ دَخَلَ" }, /* t. 2, p. 180 */
+                { id: "sal-01-16-46", titre: "Annulées : la vente, la location et les transactions du même genre", titre_ar: "وَفُسِخَ بَيْعٌ وَإِجَارَةٌ وَتَوْلِيَةٌ وَشَرِكَةٌ وَإِقَالَةٌ وَشُفْعَةٌ" }, /* t. 2, p. 180 ; « ص » : « وَفَسْخُ بَيْعٍ » ; lu « وَفُسِخَ بَيْعٌ » avec al-Dardīr et al-Kharashī (n° 1248), et complété d'après eux (t. 1, p. 388) ; al-Dardīr : « وَإِجَارَةٍ » (n° 1249) */
+                { id: "sal-01-16-47", titre: "Au second appel", titre_ar: "بِأَذَانٍ ثَانٍ" }, /* t. 2, p. 181 */
+                { id: "sal-01-16-47b", titre: "Si le bien n'est plus récupérable : sa valeur au jour de la prise de possession", titre_ar: "فَإِنْ فَاتَ فَالْقِيمَةُ حِينَ الْقَبْضِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 389 ; le Mukhtaṣar seul : « مات », faute (n° 1249) */
+                { id: "sal-01-16-48", titre: "Comme pour la vente viciée", titre_ar: "كَالْبَيْعِ الْفَاسِدِ" }, /* t. 2, p. 182 */
+                { id: "sal-01-16-49", titre: "Ne sont pas annulés : le mariage, le don et l'aumône", titre_ar: "لَا نِكَاحٌ وَهِبَةٌ وَصَدَقَةٌ" }, /* t. 2, p. 182 ; « ص » : « لَا نِكَاحٍ وَهِبَةٍ وَصَدَقَةٍ » ; al-Dardīr et al-Kharashī au nominatif (n° 1248) */
+                { id: "sal-01-16-49b", titre: "Excuses pour manquer la jumuʿa et la prière en groupe : forte boue et forte pluie", titre_ar: "وَعُذْرُ تَرْكِهَا وَالْجَمَاعَةِ شِدَّةُ وَحَلٍ وَمَطَرٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 389 ; al-Kharashī : « وَحْلٍ وَمَطَرٌ » (n° 1249) */
+                { id: "sal-01-16-49c", titre: "Excuse : la lèpre", titre_ar: "وَجُذَامٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 389 */
+                { id: "sal-01-16-49d", titre: "Excuse : être malade, ou soigner un malade", titre_ar: "وَمَرَضٌ وَتَمْرِيضٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 389 */
+                { id: "sal-01-16-50", titre: "Excuse : un proche, ou un ami semblable, sur le point de mourir", titre_ar: "وَإِشْرَافُ قَرِيبٍ وَنَحْوِهِ" }, /* t. 2, p. 183 ; al-Dardīr : « وَنَحْوَهُ » (n° 1249) */
+                { id: "sal-01-16-50b", titre: "Excuse : craindre pour ses biens, ou craindre la prison ou les coups", titre_ar: "وَخَوْفٌ عَلَى مَالٍ أَوْ حَبْسٌ أَوْ ضَرْبٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 390 */
+                { id: "sal-01-16-50c", titre: "Excuse, selon l'avis le plus fort : le débiteur sans ressources qui craint la prison", titre_ar: "وَالْأَظْهَرُ وَالْأَصَحُّ أَوْ حَبْسُ مُعْسِرٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 390 */
+                { id: "sal-01-16-51", titre: "Excuse : ne pas avoir de quoi se couvrir", titre_ar: "وَعُرْيٌ" }, /* t. 2, p. 183 */
+                { id: "sal-01-16-51b", titre: "Excuse : espérer échapper à une peine de talion", titre_ar: "وَرَجَاءُ عَفْوِ قَوَدٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 390 ; al-Dardīr : « رَجَا », faute (n° 1249) */
+                { id: "sal-01-16-52", titre: "Excuse : avoir mangé de l'ail ou un aliment semblable", titre_ar: "وَأَكْلُ كَثُومٍ" }, /* t. 2, p. 183 ; al-Dardīr : « أَكْلٌ » (n° 1249) */
+                { id: "sal-01-16-53", titre: "Excuse pour la seule prière en groupe : un vent violent, la nuit", titre_ar: "كَرِيحٍ عَاصِفَةٍ بِلَيْلٍ" }, /* t. 2, p. 184 */
+                { id: "sal-01-16-53b", titre: "N'est pas une excuse : être nouvellement marié", titre_ar: "لَا عِرْسٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 391 */
+                { id: "sal-01-16-54", titre: "Ni la cécité", titre_ar: "أَوْ عَمًى" }, /* t. 2, p. 185 */
+                { id: "sal-01-16-54b", titre: "Ni avoir assisté à la prière de la fête, même avec la permission de l'imam", titre_ar: "أَوْ شُهُودِ عِيدٍ وَإِنْ أَذِنَ الْإِمَامُ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 391 */
               ]
             }
           ]
