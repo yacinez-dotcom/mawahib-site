@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 39 — v39.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 39 — v39.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-15 (la prière du voyageur).
@@ -10,7 +10,10 @@
            témoins : al-Kharashī et al-ʿAdawī (91/421–423), al-Mawwāq (21611/663–665).
    v39.2 : unité 194 — sal-01-15-35 à -38, réunir le maghrib et le ʿishāʾ (Mawāhib, t. 2, p. 154–157 ; al-Dardīr / al-Dasūqī, t. 1,
            p. 369–371) (2026-12-23) ; n° 1240 à 1243 ;
-           témoins : al-Kharashī et al-ʿAdawī (91/423–425), al-Mawwāq (21611/663, 665–669). */
+           témoins : al-Kharashī et al-ʿAdawī (91/423–425), al-Mawwāq (21611/663, 665–669).
+   v39.3 : unité 195 — sal-01-15-39 à -41c, la réunion à la mosquée, suite (Mawāhib, t. 2, p. 157–158 ; al-Dardīr / al-Dasūqī, t. 1,
+           p. 370–372) (2026-12-23) ; n° 1244, 1245 ;
+           témoins : al-Kharashī et al-ʿAdawī (91/424–426), al-Mawwāq (21611/669–670). */
 App.data.ajouterFiches([
   /* Unité 192 */
   {
@@ -1068,6 +1071,358 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 370–371 (Shamela 21604, pages 369–370) ; témoins : al-Kharashī et al-ʿAdawī (91/424–425) ; al-Mawwāq (21611/668–669)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-194 */
+  /* Unité 195 */
+  {
+    id: "sal-01-15-39",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 39,
+    titre: "Puis on prie les deux à la suite",
+    titre_ar: "ثُمَّ صَلَّيَا وَلَاءً",
+    objectif: "Savoir qu'on enchaîne les deux prières réunies sans les séparer.",
+    matn: "ثُمَّ صَلَّيَا وَلَاءً",
+    regle_pratique: "Quand on réunit deux prières, on prie la seconde juste après la première, sans autre interruption que l'appel et l'iqāma ; cela vaut pour la réunion à la mosquée comme pour celle du voyage.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Al-Dasūqī, d'après al-ʿAdawī : séparer les deux par une surérogatoire ou des paroles est déconseillé, non interdit ; la réunion reste possible (fiche 40)."
+    },
+    explication: "Khalīl le dit pour la nuit de pluie. Al-Ḥaṭṭāb élargit : « لَيْسَ هَذَا خَاصًّا بِجَمْعِ الْمَطَرِ بَلْ هُوَ شَرْطٌ لِلْجَمْعِ مِنْ حَيْثُ هُوَ », d'après al-Jawāhir, al-Qarāfī et d'autres : c'est une condition de toute réunion. Il cite ensuite Ibn Jamāʿa, qui distingue. Si l'on réunit à l'heure de la première, comme à la mosquée, enchaîner est une condition. Si l'on réunit à l'heure de la seconde, ce n'en est pas une : selon Ibn al-Munīr, enchaîner sert seulement à éviter ce qui est déconseillé, ou un péché.",
+    aqwal: [
+      { auteur: "Al-Jawāhir, al-Qarāfī et d'autres (par al-Ḥaṭṭāb)", avis: "Enchaîner est une condition de toute réunion de deux prières.", statut: "non_precise" },
+      { auteur: "Ibn al-Munīr (par Ibn Jamāʿa, cité par al-Ḥaṭṭāb)", avis: "Quand on réunit à l'heure de la seconde : « لَا أَثَرَ لِلْمُوَالَاةِ إلَّا فِي الْخَلَاصِ مِنْ عُهْدَةِ الْكَرَاهَةِ أَوْ التَّأْثِيمِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on prie les deux « بِلَا فَصْلٍ » (al-Dardīr). Al-Dasūqī précise qu'une séparation par une surérogatoire ou des paroles est seulement déconseillée.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī dit lui aussi que cette condition vaut pour toute réunion, « وَلَيْسَ خَاصًّا بِالْجَمْعِ لَيْلَةَ الْمَطَرِ »."
+    ],
+    divergences: [
+      "Point à comparer — la force de la règle : al-Ḥaṭṭāb rapporte qu'enchaîner est une condition ; al-Dasūqī et al-ʿAdawī tiennent une petite séparation pour déconseillée, sans qu'elle empêche la réunion.",
+      "Point à comparer — séparer par autre chose qu'une prière : al-Kharashī penche pour dire que cela empêche la réunion ; al-ʿAdawī : « لَا حُرْمَةَ وَلَا يُمْنَعُ الْجَمْعُ »."
+    ],
+    exemple: "Un soir de forte pluie, l'imam salue à la fin du maghrib. Il ne donne pas de cours et ne laisse pas de pause : on fait l'appel et l'iqāma du ʿishāʾ, puis il le dirige aussitôt.",
+    erreurs_frequentes: [
+      "Placer un cours ou une longue discussion entre les deux prières.",
+      "Croire que la règle ne concerne que la nuit de pluie."
+    ],
+    termes: [
+      { ar: "وِلَاء", translit: "wilâ'", def: "À la suite, l'un juste après l'autre, sans séparation." },
+      { ar: "جَمْع", translit: "jamʿ", def: "Jonction de deux prières en un seul temps (à ʿArafa, la nuit de pluie, en voyage)." }
+    ],
+    quiz: [
+      { q: "Mise en situation : après le maghrib d'une nuit de pluie, l'imam veut donner un cours avant le ʿishāʾ réuni. Que lui dit la règle ?", choix: ["C'est recommandé", "C'est obligatoire", "Il doit enchaîner les deux prières", "Il doit refaire le maghrib"], bonne: 2, explication: "« بِلَا فَصْلٍ »." },
+      { q: "À quelles réunions cette règle s'applique-t-elle, selon al-Ḥaṭṭāb ?", choix: ["À toute réunion de deux prières", "À la nuit de pluie seulement", "Au voyage seulement", "À la maladie seulement"], bonne: 0, explication: "« بَلْ هُوَ شَرْطٌ لِلْجَمْعِ مِنْ حَيْثُ هُوَ »." },
+      { q: "Dans quel cas, selon Ibn Jamāʿa, enchaîner est-il une condition ?", choix: ["Quand on prie seul", "Quand on réunit à l'heure de la seconde", "Quand on prie en été", "Quand on réunit à l'heure de la première"], bonne: 3, explication: "« وَالْمُوَالَاةُ شَرْطٌ إنْ جَمَعَهُمَا فِي وَقْتِ الْأُولَى »." },
+      { q: "Que vaut une courte séparation, selon al-Dasūqī d'après al-ʿAdawī ?", choix: ["Elle est interdite", "Elle est déconseillée", "Elle est recommandée", "Elle annule la première prière"], bonne: 1, explication: "« أَنَّ الْمُرَادَ بِالْمَنْعِ الْكَرَاهَةُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "157" },
+    alertes: [
+      "Texte : Mawāhib et al-Dardīr portent « صَلَّيَا وَلَاءً » ; al-Kharashī et le Mukhtaṣar seul : « صُلِّيَا وِلَاءً » (« qu'elles soient priées à la suite »), lecture expliquée par al-Kharashī et suivie pour le sens (n° 1215).",
+      "Qualification : « wajib » et « shart » d'après al-Ḥaṭṭāb (« شَرْطٌ لِلْجَمْعِ ») ; al-Dasūqī tient la petite séparation pour seulement déconseillée.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 370–371 (Shamela 21604, pages 369–370) ; témoins : al-Kharashī et al-ʿAdawī (91/424–425) ; al-Mawwāq (21611/669)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-39b",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 39,
+    titre: "Sauf le temps d'un appel à voix basse dans la mosquée, et de l'iqāma",
+    titre_ar: "إلَّا قَدْرَ أَذَانٍ مُنْخَفِضٍ بِمَسْجِدٍ وَإِقَامَةٍ",
+    objectif: "Savoir comment faire l'appel du ʿishāʾ quand on le réunit au maghrib à la mosquée.",
+    matn: "إلَّا قَدْرَ أَذَانٍ مُنْخَفِضٍ بِمَسْجِدٍ وَإِقَامَةٍ",
+    regle_pratique: "Entre le maghrib et le ʿishāʾ réunis à la mosquée, on fait un appel à voix basse, à l'intérieur et non depuis le minaret, puis l'iqāma ; on refera l'appel habituel du ʿishāʾ quand son heure viendra.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet : cet appel à voix basse n'est que recommandé (al-Dasūqī : « مُسْتَحَبٌّ »)."
+    },
+    explication: "Pourquoi à voix basse et à l'intérieur ? Al-Dardīr : « لَا عَلَى الْمَنَارِ لِئَلَّا يَلْبَسَ عَلَى النَّاسِ ». Entendu au loin, il ferait croire que l'heure du ʿishāʾ est entrée. Al-ʿAdawī et al-Dasūqī en déduisent qu'il semble même interdit de le faire depuis le minaret. Il ne remplace pas l'appel habituel : al-Dasūqī juge muʿtamad de refaire l'appel à l'heure du ʿishāʾ, « لِأَجْلِ السُّنَّةِ ».",
+    aqwal: [
+      { auteur: "Mālik (la Mudawwana, par al-Mawwāq)", avis: "L'appel du ʿishāʾ se fait « دَاخِلَ الْمَسْجِدِ فِي مُقَدَّمِهِ », à l'avant de la mosquée.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Dasūqī, al-ʿAdawī et al-Mawwāq)", avis: "Il se fait dans la cour ; « أَذَانًا لَيْسَ بِالْعَالِي ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : appel à voix basse, dans la mosquée, devant le miḥrāb, « وَهُوَ الْمُعْتَمَدُ » (al-Dasūqī, d'après la Mudawwana et al-Laqānī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dardīr et al-Dasūqī : cet appel fait dans la mosquée ne supprime pas l'appel habituel du ʿishāʾ, qui reste une sunna à son heure."
+    ],
+    divergences: [
+      "Point à comparer — le lieu : devant le miḥrāb (la Mudawwana) ou dans la cour (Ibn Ḥabīb, suivi par al-Kharashī)."
+    ],
+    exemple: "Après le maghrib d'une nuit de pluie, le muezzin se place près du miḥrāb et dit l'appel sans micro extérieur, juste pour les présents. Il fait l'iqāma et le ʿishāʾ commence. Plus tard, à l'heure du ʿishāʾ, il fait l'appel habituel.",
+    erreurs_frequentes: [
+      "Diffuser cet appel à l'extérieur : les gens du quartier croiraient que l'heure du ʿishāʾ est entrée.",
+      "Supprimer l'appel habituel à l'heure du ʿishāʾ."
+    ],
+    termes: [
+      { ar: "أَذَان", translit: "adhân", def: "Appel à la prière : l'annonce de l'entrée du temps de la prière, par des formules prescrites." },
+      { ar: "إِقَامَة", translit: "iqâma", def: "Second appel, dit juste avant de commencer la prière obligatoire." },
+      { ar: "مِحْرَاب", translit: "mihrâb", def: "Niche de la mosquée où se place l'imam, face à la qibla." }
+    ],
+    quiz: [
+      { q: "Comment fait-on l'appel entre les deux prières ?", choix: ["À voix basse, dans la mosquée", "À voix haute, du minaret", "Dans la rue", "On ne fait pas l'iqāma"], bonne: 0, explication: "« أَذَانٍ مُنْخَفِضٍ بِمَسْجِدٍ وَإِقَامَةٍ »." },
+      { q: "Mise en situation : le muezzin veut faire cet appel par le haut-parleur extérieur. Quel est le problème ?", choix: ["L'appel serait trop long", "Il faudrait refaire le maghrib", "La pluie couvre la voix", "Les gens croiraient que l'heure du ʿishāʾ est entrée"], bonne: 3, explication: "« لِئَلَّا يَلْبَسَ عَلَى النَّاسِ »." },
+      { q: "Où al-Dasūqī le place-t-il, selon l'avis retenu ?", choix: ["Dans la cour", "Devant le miḥrāb", "Sur le toit", "À la porte"], bonne: 1, explication: "« عِنْدَ مِحْرَابِهِ… وَهُوَ الْمُعْتَمَدُ »." },
+      { q: "Refait-on l'appel quand l'heure du ʿishāʾ arrive ?", choix: ["Non, le premier suffit", "Non, c'est interdit", "Oui, c'est l'avis retenu", "Oui, mais à voix basse"], bonne: 2, explication: "« وَإِنْ كَانَ الْمُعْتَمَدُ إعَادَتَهُ لِأَجْلِ السُّنَّةِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "370-371" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Texte : al-Dasūqī (21604/370) porte « بَلْ يُؤَذِّنُ إمَامُ مِحْرَابِهِ » (« l'imam de son miḥrāb ») ; lu « devant son miḥrāb », comme l'explication d'al-Dardīr (« بَلْ عِنْدَ مِحْرَابِهِ ») (n° 1244).",
+      "Qualification : « mandub » d'après al-Dasūqī et al-ʿAdawī (« مُسْتَحَبٌّ ») ; al-Dardīr dit « لِلسُّنَّةِ », qu'al-Dasūqī comprend au sens large.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 370–371 (Shamela 21604, pages 369–370) ; témoins : al-Kharashī et al-ʿAdawī (91/424) ; al-Mawwāq (21611/669)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-40",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 40,
+    titre: "Pas de surérogatoire entre elles, sans que cela empêche la réunion, ni après",
+    titre_ar: "وَلَا يَتَنَفَّلُ بَيْنَهُمَا وَلَمْ يَمْنَعْهُ وَلَا بَعْدَهُمَا",
+    objectif: "Savoir s'il y a place pour des prières surérogatoires quand on réunit deux prières.",
+    matn: "وَلَا يَتَنَفَّلُ بَيْنَهُمَا وَلَمْ يَمْنَعْهُ وَلَا بَعْدَهُمَا",
+    regle_pratique: "On ne fait pas de prière surérogatoire entre les deux prières réunies, ni après elles à la mosquée le soir où l'on réunit le maghrib et le ʿishāʾ ; c'est déconseillé, mais celui qui en a fait une entre les deux peut encore réunir.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "La surérogatoire faite entre les deux n'empêche pas de réunir, sauf si elle dure au point qu'on doute que le crépuscule ait disparu (al-Dasūqī)."
+    },
+    explication: "Entre les deux : la règle vaut pour toute réunion, avancée ou retardée (al-Dardīr, al-Dasūqī). Al-Dardīr emploie le mot « interdit », puis l'explique : « بِمَعْنَى يُكْرَهُ فِيمَا يَظْهَرُ إذْ لَا وَجْهَ لِلْحُرْمَةِ ». Après les deux : on évite de prier à la mosquée, car le but est de rentrer avant la nuit noire, « أَنْ يَنْصَرِفُوا فِي الضَّوْءِ وَالتَّنَفُّلُ يُفِيتُ ذَلِكَ ». « Sans que cela empêche » : al-Ḥaṭṭāb l'explique, d'après Sanad, par comparaison avec l'iqāma, qui sépare elle aussi les deux prières sans annuler la réunion.",
+    aqwal: [
+      { auteur: "Mālik (par al-Ḥaṭṭāb, d'après adh-Dhakhīra) ; Ibn ʿArafa (par al-Mawwāq)", avis: "« وَلَا يَتَنَفَّلُ بَيْنَ الْمَغْرِبِ وَالْعِشَاءِ لَيْلَةَ الْجَمْعِ » ; Ibn ʿArafa : « الْمَشْهُورُ مَنْعُ التَّنَفُّلِ بَيْنَ جَمْعِهِمَا ».", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb (par Sanad, cité par al-Ḥaṭṭāb)", avis: "On peut faire une surérogatoire au moment de l'appel du ʿishāʾ, « لِزِيَادَةِ الْقُرْبَةِ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : pas de surérogatoire entre les deux ni après à la mosquée, au sens de « déconseillé » (al-Dardīr, al-Dasūqī, d'après al-ʿAdawī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb pose une question sans y répondre : celui qui a avancé le ʿaṣr avec le ẓuhr peut-il encore prier des surérogatoires ensuite ? « هَلْ تُبَاحُ لَهُ النَّافِلَةُ… », ou est-ce déconseillé ?.",
+      "Pour ceux qui restent à la mosquée jusqu'à la disparition du crépuscule, voir la fiche 38."
+    ],
+    divergences: [
+      "Point à comparer — le degré : al-Kharashī parle d'interdiction pour la séparation ; al-Dardīr et al-ʿAdawī : seulement déconseillé."
+    ],
+    exemple: "Après le maghrib réuni au ʿishāʾ, Bilal se lève pour ses deux rakʿa habituelles alors qu'on fait déjà l'appel du ʿishāʾ. Il aurait mieux fait de s'en abstenir, mais il peut suivre le ʿishāʾ avec le groupe. Il priera ses surérogatoires du soir chez lui.",
+    erreurs_frequentes: [
+      "Faire les surérogatoires du maghrib avant le ʿishāʾ réuni.",
+      "Croire qu'une surérogatoire faite entre les deux annule la réunion."
+    ],
+    termes: [
+      { ar: "نَافِلَة", translit: "nâfila", def: "Œuvre surérogatoire ; chez Ibn Rushd et al-Māzirī, troisième rang du recommandé." },
+      { ar: "لَيْلَةُ الْمَطَرِ", translit: "laylatou l-matar", def: "Nuit de pluie : nuit où l'on joint le maghrib et le ʿishāʾ en groupe." }
+    ],
+    quiz: [
+      { q: "Quel est le degré de cette règle, selon al-Dardīr ?", choix: ["C'est interdit", "C'est déconseillé", "C'est recommandé", "C'est indifférent"], bonne: 1, explication: "« بِمَعْنَى يُكْرَهُ »." },
+      { q: "Mise en situation : Bilal a prié deux rakʿa surérogatoires entre les deux prières réunies. Que fait-il ?", choix: ["Il refait le maghrib", "Il attend la nuit pour le ʿishāʾ", "Il peut prier le ʿishāʾ avec le groupe", "Il se prosterne pour l'oubli"], bonne: 2, explication: "« وَلَمْ يَمْنَعْهُ »." },
+      { q: "Pourquoi éviter aussi les surérogatoires à la mosquée après les deux prières ?", choix: ["Pour rentrer tant qu'il reste de la lumière", "Pour laisser la place", "Parce que le ʿishāʾ les remplace", "Parce que la mosquée ferme"], bonne: 0, explication: "« لِأَنَّ الْقَصْدَ مِنْ الْجَمْعِ أَنْ يَنْصَرِفُوا فِي الضَّوْءِ »." },
+      { q: "Quand une surérogatoire entre les deux empêche-t-elle de réunir, selon al-Dasūqī ?", choix: ["Toujours", "Si elle a quatre rakʿa", "Si l'imam la voit", "Si elle fait douter que le crépuscule ait disparu"], bonne: 3, explication: "« مَا لَمْ يُؤَدِّ التَّنَفُّلُ إلَى الشَّكِّ فِي دُخُولِ الشَّفَقِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "156-157" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib s'arrête à « وَلَمْ يَمْنَعْهُ » ; « وَلَا بَعْدَهُمَا » est complété d'après al-Dardīr ; al-Dardīr et al-Kharashī : « وَلَا تَنَفُّلَ » (n° 1215).",
+      "Texte : al-Mawwāq (21611/669) porte « وَلَا تَنَقُّلَ », faute pour « تَنَفُّلَ » (n° 1245).",
+      "Qualification : « makruh » d'après al-Dardīr (« بِمَعْنَى يُكْرَهُ ») ; vise le fait de prier une surérogatoire à ce moment.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 371 (Shamela 21604, page 370) ; témoins : al-Kharashī et al-ʿAdawī (91/425) ; al-Mawwāq (21611/669)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-40b",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 40,
+    titre: "Permis : celui qui a prié seul le maghrib et les trouve à la ʿishāʾ",
+    titre_ar: "وَجَازَ لِمُنْفَرِدٍ بِالْمَغْرِبِ يَجِدُهُمْ بِالْعِشَاءِ",
+    objectif: "Savoir que faire quand on arrive à la mosquée pendant le ʿishāʾ réuni.",
+    matn: "وَجَازَ لِمُنْفَرِدٍ بِالْمَغْرِبِ يَجِدُهُمْ بِالْعِشَاءِ",
+    regle_pratique: "Celui qui a déjà prié le maghrib, seul ou avec d'autres, et trouve le groupe en train de prier le ʿishāʾ réuni, peut le prier avec eux s'il attrape au moins une rakʿa ; celui qui n'a pas encore prié le maghrib n'entre pas avec eux et priera le ʿishāʾ à son heure.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Al-Dardīr : « seul » veut dire ici « عَنْ جَمَاعَةِ الْجَمْعِ », c'est-à-dire sans ce groupe, même s'il a prié le maghrib avec un autre groupe. Il entre « لِإِدْرَاكِ فَضْلِ الْجَمَاعَةِ ». N'aurait-il pas dû former l'intention de réunir dès le maghrib ? Al-Kharashī répond que l'intention de l'imam suffit pour lui. Celui qui n'a pas prié le maghrib, lui, ne peut pas entrer dans le ʿishāʾ, « لِأَنَّ التَّرْتِيبَ وَاجِبٌ » : on respecte l'ordre des prières. Il ne prie pas non plus le maghrib dans la mosquée pendant que l'imam dirige une prière.",
+    aqwal: [
+      { auteur: "Mālik et Ibn al-Qāsim (la Mudawwana, par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Celui qui a prié le maghrib chez lui et les trouve au ʿishāʾ : rien ne l'empêche de le prier avec eux, « فَلَا بَأْسَ أَنْ يُصَلِّيَهَا مَعَهُمْ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, autre version (par Ibn Rushd, cité par al-Ḥaṭṭāb)", avis: "S'il l'a prié avec eux, il le refait, « أَعَادَ فِي الْوَقْتِ وَغَيْرِهِ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : il entre avec eux, même pour une seule rakʿa (al-Dardīr) ; al-Dasūqī : c'est même recommandé, pour le mérite du groupe.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : Khalīl dit « permis » alors que c'est recommandé, afin de pouvoir énumérer ensuite les cas exclus (fiches 41c et suivantes)."
+    ],
+    divergences: [
+      "Point à comparer — l'intention : Ibn Bashīr, Ibn Shās et d'autres fondent cette permission sur l'avis que l'intention de réunir peut se former à la seconde prière (al-Dasūqī) ; al-Kharashī la fonde sur l'intention de l'imam."
+    ],
+    exemple: "Pluie battante. Marc a prié le maghrib chez lui, puis passe à la mosquée : le groupe commence le ʿishāʾ réuni. Il le prie avec eux. Son voisin, qui n'a pas encore prié le maghrib, n'entre pas dans ce ʿishāʾ.",
+    erreurs_frequentes: [
+      "Entrer dans le ʿishāʾ du groupe sans avoir prié le maghrib.",
+      "Prier son maghrib seul dans un coin de la mosquée pendant que l'imam dirige."
+    ],
+    termes: [
+      { ar: "مُنْفَرِد", translit: "mounfarid", def: "Celui qui prie seul ; même sens que fadhdh." },
+      { ar: "فَضْلُ الْجَمَاعَةِ", translit: "fadlou l-jamâʿa", def: "Le mérite de la prière faite en groupe, pour lequel on peut refaire en groupe une prière déjà faite seul." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Marc a prié le maghrib chez lui et trouve le groupe au début du ʿishāʾ réuni. Que fait-il ?", choix: ["Il peut le prier avec eux", "Il refait d'abord le maghrib", "Il attend dehors", "Il prie le ʿishāʾ seul à côté"], bonne: 0, explication: "« وَجَازَ لِمُنْفَرِدٍ بِالْمَغْرِبِ يَجِدُهُمْ بِالْعِشَاءِ »." },
+      { q: "Combien faut-il attraper de la prière du groupe ?", choix: ["Toute la prière", "Au moins une rakʿa", "Le salut final", "Au moins trois rakʿa"], bonne: 1, explication: "« وَلَوْ بِإِدْرَاكِ رَكْعَةٍ »." },
+      { q: "Mise en situation : son voisin n'a pas encore prié le maghrib. Peut-il entrer dans ce ʿishāʾ ?", choix: ["Oui, sans condition", "Oui, en comptant le maghrib", "Oui, s'il est malade", "Non, l'ordre des prières est obligatoire"], bonne: 3, explication: "« لِأَنَّ التَّرْتِيبَ وَاجِبٌ »." },
+      { q: "Que veut dire « seul » dans le texte, selon al-Dardīr ?", choix: ["Sans imam", "Sans famille", "Sans ce groupe, même s'il a prié avec un autre", "En voyage"], bonne: 2, explication: "« وَإِنْ صَلَّاهَا مَعَ غَيْرِهِمْ جَمَاعَةً »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "371" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; `ref` sur al-Dardīr (n° 1164) ; al-Ḥaṭṭāb cite toutefois le cas, d'après Ibn Rushd, sous le lemme « وَأَخَّرَ قَلِيلًا » (569/707).",
+      "Texte : al-Dardīr porte « يَجِدْهُمْ » ; lu « يَجِدُهُمْ » avec al-Kharashī (n° 1216).",
+      "Qualification : « mandub » d'après al-Dasūqī (« مَعَ أَنَّ الْجَمْعَ مَنْدُوبٌ ») et al-Kharashī ; le matn dit « permis ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 371 (Shamela 21604, page 370) ; témoins : al-Kharashī et al-ʿAdawī (91/425) ; al-Mawwāq (21611/669)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-41",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 41,
+    titre: "Permis aussi à celui qui fait la retraite à la mosquée",
+    titre_ar: "وَلِمُعْتَكِفٍ فِي الْمَسْجِدِ",
+    objectif: "Savoir si celui qui reste à la mosquée réunit avec le groupe, et ce que fait l'imam en retraite.",
+    matn: "وَلِمُعْتَكِفٍ فِي الْمَسْجِدِ",
+    regle_pratique: "Celui qui fait la retraite pieuse à la mosquée, ou qui y passe la nuit, réunit avec le groupe, bien qu'il n'ait pas à sortir sous la pluie ; mais si c'est l'imam qui est en retraite, il doit laisser un autre diriger et prier derrière lui.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet pour le fidèle en retraite."
+    },
+    explication: "Celui qui ne sort pas n'a pas de gêne à éviter. Il réunit pourtant, « تَبَعًا لِلْجَمَاعَةِ » (al-Ḥaṭṭāb) : il suit le groupe, pour ne pas perdre le mérite de la prière commune. De là vient le cas de l'imam. S'il dirigeait, le groupe le suivrait alors que lui-même ne réunit qu'en suivant le groupe. Al-Dasūqī : « وَالتَّابِعُ لَا يَكُونُ مَتْبُوعًا ». Il se met donc parmi les fidèles. Al-Dasūqī ajoute la limite posée par ʿAbd al-Ḥaqq : si personne d'autre n'est apte à diriger, il dirige lui-même.",
+    aqwal: [
+      { auteur: "Yaḥyā ibn ʿUmar ; ʿAbd al-Ḥaqq (par Ibn ʿArafa, cité par al-Ḥaṭṭāb)", avis: "Le premier : celui qui est en retraite réunit. Le second : s'il est leur imam, il réunit « مَأْمُومًا », derrière un autre.", statut: "non_precise" },
+      { auteur: "At-Tahdhīb, dans son sens apparent (par al-Ḥaṭṭāb, d'après at-Tawḍīḥ)", avis: "L'imam en retraite est tenu de se faire remplacer.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb et al-Dasūqī)", avis: "Ce remplacement est recommandé. Ibn ʿArafa répond : « لَا أَعْرِفُهُ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : il réunit avec le groupe ; l'imam en retraite, « وَجَبَ عَلَيْهِ أَنْ يُنِيبَ » (al-Dardīr), s'il se trouve quelqu'un d'apte (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn ʿArafa : le voisin de la mosquée, même tout proche, et l'étranger qui y passe la nuit réunissent eux aussi. Al-Dasūqī ajoute le serviteur qui y demeure."
+    ],
+    divergences: [
+      "Point à comparer — le remplacement de l'imam : obligatoire ou recommandé. Al-Misnāwī (par al-Dasūqī) concilie : ce qui est obligatoire, c'est qu'il ne dirige pas ; désigner lui-même un remplaçant n'est que recommandé."
+    ],
+    exemple: "Pendant sa retraite à la mosquée, Yanis voit le groupe réunir le maghrib et le ʿishāʾ à cause de l'orage : il prie avec eux. L'imam est lui aussi en retraite : il fait avancer un autre fidèle et prie derrière lui.",
+    erreurs_frequentes: [
+      "Croire que celui qui dort à la mosquée doit attendre seul l'heure du ʿishāʾ.",
+      "Laisser diriger l'imam en retraite alors qu'un autre peut le faire."
+    ],
+    termes: [
+      { ar: "مُعْتَكِف", translit: "mouʿtakif", def: "Celui qui fait la retraite pieuse (iʿtikâf) à la mosquée." },
+      { ar: "الِاعْتِكَاف", translit: "al-iʿtikâf", def: "Retraite pieuse : séjour à la mosquée consacré à l'adoration." }
+    ],
+    quiz: [
+      { q: "Pourquoi celui qui est en retraite réunit-il, alors qu'il ne sort pas ?", choix: ["Parce qu'il est malade", "Parce qu'il voyage", "Parce que la pluie l'atteint", "Parce qu'il suit le groupe"], bonne: 3, explication: "« أَيْ تَبَعًا لِلْجَمَاعَةِ »." },
+      { q: "Mise en situation : l'imam est en retraite un soir d'orage, et un autre fidèle peut diriger. Que fait l'imam ?", choix: ["Il fait diriger un autre et prie derrière lui", "Il dirige comme d'habitude", "Il prie seul", "Il annule la réunion"], bonne: 0, explication: "« وَيَتَأَخَّرَ مَأْمُومًا »." },
+      { q: "Et si personne d'autre n'est apte à diriger ?", choix: ["Le groupe prie sans imam", "On ne réunit pas", "L'imam en retraite dirige lui-même", "On attend le lendemain"], bonne: 2, explication: "« وَإِلَّا صَلَّى بِهِمْ هُوَ »." },
+      { q: "Que répond Ibn ʿArafa à ceux qui disent ce remplacement seulement recommandé ?", choix: ["Il les approuve", "Il ne connaît pas cet avis", "Il hésite", "Il le dit unanime"], bonne: 1, explication: "« لَا أَعْرِفُهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "157-158" },
+    alertes: [
+      "Texte : Mawāhib porte « فِي الْمَسْجِدِ » ; al-Dardīr et le Mukhtaṣar seul : « بِمَسْجِدٍ » ; al-Kharashī : « بِالْمَسْجِدِ » ; même sens (n° 1215).",
+      "Qualification : « mandub » d'après al-Dasūqī (« الْإِذْنُ الصَّادِقُ بِالنَّدْبِ وَهُوَ الْمُرَادُ ») ; le retrait de l'imam est, lui, une obligation.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 371 (Shamela 21604, page 370) ; témoins : al-Kharashī et al-ʿAdawī (91/425) ; al-Mawwāq (21611/669)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-41b",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 41,
+    titre: "De même si la pluie cesse après le début",
+    titre_ar: "كَأَنْ انْقَطَعَ الْمَطَرُ بَعْدَ الشُّرُوعِ",
+    objectif: "Savoir si l'on peut encore réunir quand la pluie s'arrête.",
+    matn: "كَأَنْ انْقَطَعَ الْمَطَرُ بَعْدَ الشُّرُوعِ",
+    regle_pratique: "Si la pluie s'arrête après que le groupe a commencé le maghrib avec l'intention de réunir, il peut continuer et prier le ʿishāʾ aussitôt ; si elle s'est arrêtée avant, on ne réunit pas pour elle.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Aucune reprise pour ceux qui ont réuni, même s'il apparaît ensuite que la pluie ne revient pas (al-Dasūqī)."
+    },
+    explication: "Al-Dardīr : il suffit d'avoir commencé, « وَلَوْ فِي الْأُولَى », et, dans son sens apparent, même sans avoir accompli une rakʿa. Al-Dasūqī en donne la raison : « لِأَنَّهُ لَا يُؤْمَنُ عَوْدَتُهُ », la pluie peut revenir. Si elle cesse avant le début, on ne réunit pas pour elle ; s'il y a de la boue et de l'obscurité, on réunit pour cette autre raison (fiche 37). Al-ʿAdawī ajoute un cas : si le ʿishāʾ est déjà commencé, il faut le finir, « وَلَا يَجُوزُ الْقَطْعُ ».",
+    aqwal: [
+      { auteur: "« الشَّيْخُ » (« le shaykh », par Ibn ʿArafa, cité par al-Mawwāq)", avis: "La pluie a cessé après le maghrib prié avec l'intention de réunir : « يَجْمَعُونَ لِعَدَمِ أَمْنِهِ ».", statut: "non_precise" },
+      { auteur: "Al-Māzarī (par Ibn ʿArafa, cité par al-Mawwāq)", avis: "« إنْ أَمِنَ فَلَا » : si l'on est sûr qu'elle ne reviendra pas, on ne réunit pas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : on peut réunir si la pluie s'arrête après le début, même pendant la première prière (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — si l'on est sûr que la pluie ne reviendra pas : al-Māzarī exclut la réunion ; al-ʿAdawī préfère la formule qui la permet même alors, « وَظَاهِرُهُ وَلَوْ أُمِنَ عَوْدُهُ »."
+    ],
+    exemple: "Il pleut à verse quand le groupe commence le maghrib. À la deuxième rakʿa, l'averse s'arrête. L'imam peut finir le maghrib et enchaîner avec le ʿishāʾ, comme prévu.",
+    erreurs_frequentes: [
+      "Refaire le ʿishāʾ parce que la pluie n'est pas revenue.",
+      "Réunir alors que la pluie s'était arrêtée avant le maghrib, sans boue ni obscurité."
+    ],
+    termes: [
+      { ar: "لَيْلَةُ الْمَطَرِ", translit: "laylatou l-matar", def: "Nuit de pluie : nuit où l'on joint le maghrib et le ʿishāʾ en groupe." },
+      { ar: "جَمْع", translit: "jamʿ", def: "Jonction de deux prières en un seul temps (à ʿArafa, la nuit de pluie, en voyage)." }
+    ],
+    quiz: [
+      { q: "Mise en situation : la pluie cesse à la deuxième rakʿa du maghrib. Le groupe peut-il encore réunir ?", choix: ["Non", "Seulement si l'imam est en retraite", "Oui", "Oui, mais il refera le ʿishāʾ"], bonne: 2, explication: "« كَأَنْ انْقَطَعَ الْمَطَرُ بَعْدَ الشُّرُوعِ »." },
+      { q: "Pourquoi le permet-on ?", choix: ["Parce que le ʿishāʾ est court", "Parce que la pluie peut revenir", "Parce que l'appel est déjà fait", "Parce que la nuit est noire"], bonne: 1, explication: "« لِأَنَّهُ لَا يُؤْمَنُ عَوْدَتُهُ »." },
+      { q: "Et si la pluie cesse avant le début du maghrib, sans boue ni obscurité ?", choix: ["On réunit quand même", "On choisit", "On réunit ẓuhr et ʿaṣr", "On ne réunit pas"], bonne: 3, explication: "« لَا قَبْلَ الشُّرُوعِ فَلَا يَجُوزُ »." },
+      { q: "Que dit al-ʿAdawī si le ʿishāʾ est déjà commencé quand la pluie cesse ?", choix: ["Il faut le finir", "Il faut l'interrompre", "On le finit comme surérogatoire", "On choisit"], bonne: 0, explication: "« فَيَجِبُ التَّمَادِي وَلَا يَجُوزُ الْقَطْعُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "371" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Attribution : al-Mawwāq, citant Ibn ʿArafa, écrit seulement « الشَّيْخُ » ; le passage ne donne pas le nom de ce maître.",
+      "Qualification : « mubah » d'après al-Dardīr (« فَيَجُوزُ الْجَمْعُ ») et al-ʿAdawī (« جَوَازًا مُسْتَوِي الطَّرَفَيْنِ ») ; nature « autre ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 371 (Shamela 21604, page 370) ; témoins : al-Kharashī et al-ʿAdawī (91/425) ; al-Mawwāq (21611/669)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-41c",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 41,
+    titre: "Pas s'ils ont fini : il retarde la ʿishāʾ au crépuscule, sauf dans les trois mosquées",
+    titre_ar: "لَا إنْ فَرَغُوا فَيُؤَخِّرُ لِلشَّفَقِ إلَّا بِالْمَسَاجِدِ الثَّلَاثَةِ",
+    objectif: "Savoir que faire quand on arrive après la fin du ʿishāʾ réuni.",
+    matn: "لَا إنْ فَرَغُوا فَيُؤَخِّرُ لِلشَّفَقِ إلَّا بِالْمَسَاجِدِ الثَّلَاثَةِ",
+    regle_pratique: "Celui qui a prié le maghrib et arrive à la mosquée quand le groupe a fini le ʿishāʾ réuni ne le prie pas en avance : il attend la disparition du crépuscule ; dans les trois mosquées de La Mecque, Médine et Jérusalem, s'il y est entré, il peut le prier aussitôt, même seul.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne le précise pas pour celui qui prie seul ; un second groupe qui aurait réuni dans la même mosquée n'a rien à refaire (al-Dasūqī, d'après al-ʿAdawī)."
+    },
+    explication: "Al-Dardīr : il retarde le ʿishāʾ « وُجُوبًا », car on ne réunit pour la pluie qu'en groupe, « إذْ مِنْ شَرْطِ الْجَمْعِ الْجَمَاعَةُ ». Les trouver au dernier tashahhud revient au même que de les trouver ayant fini. S'il est entré avec eux en croyant que c'était le premier tashahhud, il achève deux rakʿa surérogatoires. Il ne peut pas non plus former un second groupe : ce serait refaire un groupe après celui de l'imam attitré. L'exception des trois mosquées tient à leur mérite, « لِعِظَمِ فَضْلِهَا عَلَى جَمَاعَةٍ غَيْرِهَا » : y prier seul vaut mieux qu'en groupe ailleurs. Celui qui n'y a pas encore prié le maghrib y réunit les deux, seul aussi.",
+    aqwal: [
+      { auteur: "Mālik (la Mudawwana, par al-Mawwāq)", avis: "Celui qui a prié le maghrib chez lui et trouve qu'ils ont déjà réuni : « لَمْ يُصَلِّ الْعِشَاءَ حَتَّى يَغِيبَ الشَّفَقُ ».", statut: "non_precise" },
+      { auteur: "Al-Mukhtaṣar (par al-Mawwāq)", avis: "Exception pour la mosquée de La Mecque ou celle de Médine, « لِمَا يُرْجَى فِيهِمَا مِنْ الْفَضْلِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : attendre la disparition du crépuscule est obligatoire, sauf dans les trois mosquées (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī, d'après al-ʿAdawī : l'exception vaut pour celui qui est déjà entré dans l'une des trois mosquées. Celui qui apprend dehors que l'imam a réuni n'a pas à y entrer pour cela ; il garde le ʿishāʾ pour son heure."
+    ],
+    divergences: [
+      "Point à comparer — les mosquées exceptées : al-Mukhtaṣar, cité par al-Mawwāq, ne nomme que La Mecque et Médine ; Khalīl, al-Dardīr et al-Kharashī ajoutent Jérusalem."
+    ],
+    exemple: "Léa a prié le maghrib chez elle et arrive à la mosquée de son quartier un soir d'orage : le groupe vient de finir le ʿishāʾ. Elle le priera quand le crépuscule aura disparu. Si elle était arrivée ainsi à la mosquée du Prophète, à Médine, elle aurait pu le prier aussitôt.",
+    erreurs_frequentes: [
+      "Prier seul le ʿishāʾ en avance parce que le groupe vient de le faire.",
+      "Former un second groupe pour réunir à son tour."
+    ],
+    termes: [
+      { ar: "الْمَسَاجِدُ الثَّلَاثَةُ", translit: "al-masâjidou th-thalâtha", def: "Les trois mosquées de mérite : la mosquée sacrée de La Mecque, la mosquée du Prophète à Médine et la mosquée de Jérusalem." },
+      { ar: "شَفَق", translit: "chafaq", def: "Crépuscule : la lueur rouge qui reste à l'horizon après le coucher du soleil." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Léa a prié le maghrib et arrive quand le groupe a fini le ʿishāʾ réuni. Que fait-elle ?", choix: ["Elle le prie seule aussitôt", "Elle attend la disparition du crépuscule", "Elle refait le maghrib", "Elle forme un second groupe"], bonne: 1, explication: "« فَيُؤَخِّرُ لِلشَّفَقِ »." },
+      { q: "Pourquoi ne peut-elle pas réunir seule ?", choix: ["Parce qu'elle a déjà prié le maghrib", "Parce que la pluie a cessé", "Parce que l'appel est passé", "Parce que cette réunion a pour condition le groupe"], bonne: 3, explication: "« إذْ مِنْ شَرْطِ الْجَمْعِ الْجَمَاعَةُ »." },
+      { q: "Où peut-on, dans ce cas, prier le ʿishāʾ aussitôt, même seul ?", choix: ["Dans les trois mosquées", "Dans toute grande mosquée", "Chez soi", "Dans une salle de prière"], bonne: 0, explication: "« إلَّا بِالْمَسَاجِدِ الثَّلَاثَةِ »." },
+      { q: "Quelqu'un entre avec le groupe au dernier tashahhud en croyant que c'est le premier. Que fait-il ?", choix: ["Il compte cette prière comme son ʿishāʾ", "Il refait le maghrib", "Il achève deux rakʿa surérogatoires", "Il recommence avec un autre groupe"], bonne: 2, explication: "« فَإِذَا هُوَ الْأَخِيرُ وَجَبَ أَنْ يَشْفَعَ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "371-372" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Texte : al-Kharashī porte « فَيُؤَخَّرُ » ; al-Dardīr « فَيُؤَخِّرُ » ; même règle.",
+      "Qualification : « wajib » d'après al-Dardīr (« وُجُوبًا ») ; nature « autre ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 371–372 (Shamela 21604, pages 370–371) ; témoins : al-Kharashī et al-ʿAdawī (91/425–426) ; al-Mawwāq (21611/669–670)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-195 */
 ]);
