@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.13
+/* Données — Glossaire, partie 3 — v2.14
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -177,7 +177,8 @@
    v2.10 : 6 termes de l’unité 200 (sal-01-16-09 à -12) ; « فَرْسَخ », « اِسْتِخْلَاف », « رُعَاف », « خُطْبَة », déjà définis, restent dans les fiches seulement.
    v2.11 : 3 termes de l’unité 201 (sal-01-16-13 à -18) ; « خُطْبَة », « تَرَدُّد », « مُكَلَّف », « فِسْق », « اِسْتِيطَان », « فَرْسَخ », « مَنَار », déjà définis, restent dans les fiches seulement.
    v2.12 : 5 termes de l’unité 202 (sal-01-16-18b à -22b) ; « صَلَاةُ الْجُمُعَةِ », « بُلُوغ », « إِقَامَةٌ تَقْطَعُ السَّفَرَ », « اِسْتِيطَان », « سِوَاك », « مَنْدُوب », « زَوَال », « النِّدَاءُ », déjà définis, restent dans les fiches seulement.
-   v2.13 : 3 termes de l’unité 203 (sal-01-16-23 à -28) ; « سُنَّة », « جَهْر », « اِسْتِخْلَاف », « قِصَارُ الْمُفَصَّلِ », « اِسْتِغْفَار », déjà définis, restent dans les fiches seulement. */
+   v2.13 : 3 termes de l’unité 203 (sal-01-16-23 à -28) ; « سُنَّة », « جَهْر », « اِسْتِخْلَاف », « قِصَارُ الْمُفَصَّلِ », « اِسْتِغْفَار », déjà définis, restent dans les fiches seulement.
+   v2.14 : 3 termes de l’unité 204 (sal-01-16-28b à -31) ; « مَسْبُوق », « صَبِيّ », « مَعْذُور », « بَدَل », « أَفْذَاذ », « ذَرِيعَة », « إِجْزَاء », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -897,6 +898,10 @@ App.data.ajouterTermes([
   /* Unité 203 */
   { ar: "مِنْبَر", translit: "minbar", def: "Chaire : le lieu élevé d'où l'imam fait le sermon." },
   { ar: "تَقْصِيرُ الْخُطْبَةِ", translit: "taqsîrou l-khoutba", def: "Faire un sermon court." },
-  { ar: "تَوَكُّؤ", translit: "tawakkou'", def: "Le fait de s'appuyer sur un bâton ou un objet semblable." }
+  { ar: "تَوَكُّؤ", translit: "tawakkou'", def: "Le fait de s'appuyer sur un bâton ou un objet semblable." },
+  /* Unité 204 */
+  { ar: "مُكَاتَب", translit: "moukâtab", def: "Esclave qui avait convenu avec son maître de racheter sa liberté par versements." },
+  { ar: "مُدَبَّر", translit: "moudabbar", def: "Esclave que son maître avait déclaré libre à sa mort." },
+  { ar: "إِذْنُ الْإِمَامِ", translit: "idhnou l-imâm", def: "L'autorisation du gouvernant ; ici, pour établir la prière du vendredi." }
 /* FIN-GLOSSAIRE */
 ]);

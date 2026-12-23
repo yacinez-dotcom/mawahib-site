@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 41 — v41.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 41 — v41.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-16 (la prière du vendredi).
@@ -11,7 +11,10 @@
            al-Mawwāq (21611/684–687), ʿUlaysh (21614/425–426), al-Muntaqā (6684/183).
    v41.2 : unité 203 — sal-01-16-23 à -28, les actes recommandés de celui qui fait le sermon (Mawāhib, t. 2, p. 171–172 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 382–383) (2026-12-24) ; n° 1270 à 1272 ; témoins : al-Kharashī et al-ʿAdawī (91/436–437),
-           al-Mawwāq (21611/683, 687–689), ʿUlaysh (21614/426–428), Ibn ʿArafa (16968/321). */
+           al-Mawwāq (21611/683, 687–689), ʿUlaysh (21614/426–428), Ibn ʿArafa (16968/321).
+   v41.3 : unité 204 — sal-01-16-28b à -31, les sourates, qui assiste, le ẓuhr ce jour-là, l'autorisation du gouvernant (Mawāhib,
+           t. 2, p. 172–174 ; al-Dardīr / al-Dasūqī, t. 1, p. 383–384) (2026-12-24) ; n° 1273 à 1276 ; témoins : al-Kharashī et
+           al-ʿAdawī (91/437–439), al-Mawwāq (21611/689–692), ʿUlaysh (21614/428–431), at-Tawḍīḥ (14442/547). */
 App.data.ajouterFiches([
   /* Unité 201 — sal-01-16-13 à -18 : l'assistance au sermon ; qui est tenu à la prière du vendredi */
   {
@@ -1138,6 +1141,356 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 382–383 (Shamela 21604, pages 381–382) ; témoins : al-Kharashī (91/437) ; al-Mawwāq (21611/688–689) ; ʿUlaysh (21614/428)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-203 */
+  /* Unité 204 — sal-01-16-28b à -31 : les sourates, qui assiste, prier le ẓuhr ce jour-là, l'autorisation du gouvernant */
+  {
+    id: "sal-01-16-28b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 28,
+    titre: "Recommandé : les sourates à réciter dans la prière",
+    titre_ar: "وَقِرَاءَةُ الْجُمُعَةِ وَإِنْ لِمَسْبُوقٍ وَهَلْ أَتَاكَ وَأَجَازَ بِالثَّانِيَةِ بِسَبِّحْ أَوْ الْمُنَافِقُونَ",
+    objectif: "Connaître les sourates recommandées dans les deux rakʿa du vendredi, et ce que fait le retardataire.",
+    matn: "وَقِرَاءَةُ الْجُمُعَةِ وَإِنْ لِمَسْبُوقٍ وَهَلْ أَتَاكَ وَأَجَازَ بِالثَّانِيَةِ بِسَبِّحْ أَوْ الْمُنَافِقُونَ",
+    regle_pratique: "Dans la prière du vendredi, il est recommandé de réciter la sourate al-Joumouʿa à la première rakʿa, puis à la seconde al-Ghâchiya, ou al-Aʿlâ, ou al-Mounâfiqoûn ; celui qui a manqué la première rakʿa récite al-Joumouʿa dans celle qu'il rattrape seul.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Sans al-Joumouʿa, la prière n'est pas annulée, mais l'on a mal fait et laissé un acte recommandé (Mālik, par al-Mawwāq)."
+    },
+    explication: "La première rakʿa a sa sourate : al-Joumouʿa. Mālik dit qu'on ne la laisse en aucun cas. Le retardataire qui n'a eu que la seconde rakʿa se lève après le salut de l'imam et en fait une autre : il y récite al-Joumouʿa, à voix haute. Il le fait même si l'imam ne l'avait pas récitée (al-Dasūqī). Pour la seconde rakʿa, le choix est ouvert entre trois sourates, « مُخَيَّرٌ فِي الْقِرَاءَةِ فِي الرَّكْعَةِ الثَّانِيَةِ بَيْنَ الثَّلَاثَةِ » ; chacune suffit à obtenir la récompense, mais al-Ghâchiya est la plus recommandée.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, la Mudawwana (par al-Mawwāq)", avis: "Il préfère al-Joumouʿa, puis al-Ghâchiya.", statut: "non_precise" },
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "Pas de divergence : la seconde rakʿa n'est pas réservée à al-Ghâchiya.", statut: "non_precise" },
+      { auteur: "Mālik, interrogé sur la seconde rakʿa (par al-Mawwāq)", avis: "Autrefois, on récitait al-Aʿlâ ; de son temps, la sourate qui suit al-Joumouʿa.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Joumouʿa, puis l'une des trois, « لَكِنَّ هَلْ أَتَاكَ أَقْوَى فِي النَّدْبِ » (al-Dasūqī, d'après Muṣṭafā ar-Rammāṣī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī, d'après Sanad : l'imam qui a oublié al-Joumouʿa à la première rakʿa ne la récite pas à la seconde, sauf s'il a récité d'abord une sourate placée avant elle dans le Coran ; remonter l'ordre des sourates est déconseillé."
+    ],
+    divergences: [
+      "Point à comparer — la seconde rakʿa. Pour at-Tawḍīḥ, suivi par Muṣṭafā ar-Rammāṣī, les trois sourates sont un choix offert. Pour d'autres, ce sont deux avis : al-Ghâchiya seule d'après la Mudawwana, le choix d'après al-Kāfī (al-Dasūqī)."
+    ],
+    exemple: "Zayd arrive quand l'imam est déjà à la seconde rakʿa. Au salut de l'imam, il se lève, récite à voix haute la Fâtiha puis al-Joumouʿa, et termine sa prière en deux rakʿa.",
+    erreurs_frequentes: [
+      "Croire la prière nulle si l'imam récite d'autres sourates.",
+      "Pour le retardataire, réciter à voix basse la rakʿa qu'il rattrape."
+    ],
+    termes: [
+      { ar: "مَسْبُوق", translit: "masboûq", def: "Celui qui a rejoint l'imam en retard, après une rakʿa ou plus." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Zayd a manqué la première rakʿa du vendredi. Que récite-t-il dans celle qu'il rattrape ?", choix: ["Al-Joumouʿa", "Al-Ikhlâs seulement", "Rien", "Al-Baqara"], bonne: 0, explication: "« فَيُنْدَبُ لَهُ قِرَاءَتُهَا فِي رَكْعَةِ الْقَضَاءِ »." },
+      { q: "Comment récite-t-il ?", choix: ["À voix basse", "En silence", "À voix haute", "Comme il veut"], bonne: 2, explication: "« وَيَجْهَرُ بِالْقِرَاءَةِ » (al-Mawwāq)." },
+      { q: "À la seconde rakʿa, quelle sourate est la plus recommandée ?", choix: ["Yâ-Sîn", "Al-Ghâchiya", "Al-Kahf", "Al-Falaq"], bonne: 1, explication: "« أَقْوَى فِي النَّدْبِ »." },
+      { q: "L'imam a récité une autre sourate qu'al-Joumouʿa à la première rakʿa. Que vaut la prière ?", choix: ["Elle est nulle", "Elle compte comme un ẓuhr", "Il faut la refaire à temps", "Elle est valable"], bonne: 3, explication: "« لَمْ تَفْسُدْ صَلَاتُهُ وَقَدْ أَسَاءَ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "383" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Texte : al-Kharashī (91/435) porte « وَجَازَ بِالثَّانِيَةِ » (n° 1249).",
+      "Corrigé : al-ʿAdawī (91/437) attribue à la Mudawwana « الِاقْتِصَارَ عَلَى سَبِّحْ » ; al-Mawwāq, qui la cite (21611/689), al-Dasūqī et ʿUlaysh (21614/428) ont al-Ghâchiya (n° 1273).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 383 (Shamela 21604, page 382) ; témoins : al-Kharashī et al-ʿAdawī (91/437) ; al-Mawwāq (21611/689) ; ʿUlaysh (21614/428)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-28c",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 28,
+    titre: "Recommandé : la présence de l'enfant et de l'esclave, avec l'accord du maître pour certains",
+    titre_ar: "وَحُضُورُ مُكَاتَبٍ وَصَبِيٍّ وَعَبْدٍ وَمُدَبَّرٍ أَذِنَ سَيِّدُهُمَا",
+    objectif: "Savoir s'il est bon d'emmener un enfant à la prière du vendredi, et ce que fait celui qui y vient sans y être tenu.",
+    matn: "وَحُضُورُ مُكَاتَبٍ وَصَبِيٍّ وَعَبْدٍ وَمُدَبَّرٍ أَذِنَ سَيِّدُهُمَا",
+    regle_pratique: "Il est recommandé que l'enfant assiste à la prière du vendredi, pour qu'il en prenne l'habitude, bien qu'il n'y soit pas tenu ; de même le voyageur, si cela ne lui nuit pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Aucun d'eux n'est tenu d'y assister ; ils prient le ẓuhr."
+    },
+    explication: "Khalīl cite l'enfant et trois sortes d'esclaves, situations d'une époque où l'esclavage existait. L'enfant : on l'emmène « لِأَجْلِ أَنْ يَعْتَادَ ذَلِكَ », pour qu'il s'y habitue ; la recommandation ne dépend pas de l'accord de son tuteur. L'esclave qui rachetait sa liberté par versements pouvait venir sans l'accord de son maître ; les autres venaient avec cet accord, que le maître faisait bien de donner. Al-Dasūqī ajoute le voyageur que cela ne gêne pas. Une fois à la mosquée, le voyageur et la femme ne sont pas obligés de prier avec l'imam ; mais s'ils le font, cela leur suffit pour le ẓuhr.",
+    aqwal: [
+      { auteur: "Mālik, la Mudawwana (par al-Mawwāq)", avis: "Le voyageur, l'esclave, la femme et l'enfant n'y sont pas tenus ; celui d'entre eux qui y assiste ne laisse pas la prière, et se lave avant de venir.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : recommandé (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : celui qu'une excuse dispensait et qui vient quand même est, lui, tenu de prier avec l'imam, car sa présence montre que l'excuse a cessé."
+    ],
+    divergences: [
+      "Point à comparer — l'esclave qui rachète sa liberté, une fois présent. ʿAbd al-Bāqī az-Zurqānī : la prière lui devient obligatoire. Muṣṭafā ar-Rammāṣī et al-Bunānī, d'après al-Dasūqī : non, rien ne le distingue du voyageur."
+    ],
+    exemple: "Un père emmène son fils de neuf ans à la prière du vendredi. L'enfant n'y est pas obligé, mais il apprend à écouter le sermon et à suivre l'imam. Le père a fait un acte recommandé.",
+    erreurs_frequentes: [
+      "Laisser l'enfant à la maison au motif que cette prière ne le concerne pas.",
+      "Compter l'enfant parmi les douze hommes nécessaires (fiche 08b)."
+    ],
+    termes: [
+      { ar: "صَبِيّ", translit: "sabiyy", def: "Enfant qui n'a pas atteint la puberté." },
+      { ar: "مُكَاتَب", translit: "moukâtab", def: "Esclave qui avait convenu avec son maître de racheter sa liberté par versements." },
+      { ar: "مُدَبَّر", translit: "moudabbar", def: "Esclave que son maître avait déclaré libre à sa mort." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un père hésite à emmener son fils de neuf ans à la prière du vendredi. Que dit la règle ?", choix: ["C'est obligatoire", "C'est recommandé, pour qu'il s'y habitue", "C'est interdit avant la puberté", "C'est déconseillé"], bonne: 1, explication: "« لِأَجْلِ أَنْ يَعْتَادَ ذَلِكَ » : c'est une recommandation." },
+      { q: "Une femme assiste à la prière du vendredi et la fait avec l'imam. Doit-elle encore le ẓuhr ?", choix: ["Oui", "Oui, deux rakʿa", "Seulement si elle est en voyage", "Non"], bonne: 3, explication: "« أَجْزَأَتْهُمْ عَنْ الظُّهْرِ »." },
+      { q: "À quelle condition la présence est-elle recommandée au voyageur ?", choix: ["S'il connaît l'imam", "S'il reste quatre jours", "Si elle ne lui nuit pas et ne le retarde pas", "S'il est à pied"], bonne: 2, explication: "« إذَا كَانَ لَا مَضَرَّةَ عَلَيْهِ فِي الْحُضُورِ »." },
+      { q: "Un malade dispensé vient quand même à la mosquée. Que doit-il faire ?", choix: ["Prier avec l'imam", "Repartir", "Prier le ẓuhr dans un coin", "Écouter le sermon seulement"], bonne: 0, explication: "« فَإِنَّهَا تَلْزَمُهُ لِزَوَالِ عُذْرِهِ بِحُضُورِهِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "383" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Les cas des esclaves sont exposés comme des données du texte ; la règle pratique ne garde que ce qui s'applique aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 383 (Shamela 21604, page 382) ; témoins : al-Kharashī et al-ʿAdawī (91/437–438) ; al-Mawwāq (21611/689) ; ʿUlaysh (21614/428–429)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-29",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 29,
+    titre: "Celui qui espère la fin de son excuse retarde le ẓuhr ; sinon il peut le prier tôt",
+    titre_ar: "وَأَخَّرَ الظُّهْرَ رَاجٍ زَوَالَ عُذْرِهِ وَإِلَّا فَلَهُ التَّعْجِيلُ",
+    objectif: "Savoir quand prier le ẓuhr le vendredi si l'on a une excuse.",
+    matn: "وَأَخَّرَ الظُّهْرَ رَاجٍ زَوَالَ عُذْرِهِ وَإِلَّا فَلَهُ التَّعْجِيلُ",
+    regle_pratique: "Si vous avez une excuse le vendredi et espérez qu'elle cesse à temps, il est recommandé d'attendre avant de prier le ẓuhr ; sinon, mieux vaut le prier tôt, dès que l'imam a fini la prière du vendredi.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "S'il prie le ẓuhr sans attendre et que l'excuse cesse à temps pour une rakʿa, il doit faire la prière du vendredi (al-Dasūqī)."
+    },
+    explication: "Le malade qui se sent mieux, le prisonnier qui attend sa libération : ils ont peut-être encore une chance de faire la prière du vendredi. On leur recommande donc de patienter. Celui qui n'a pas cet espoir, ou qui en doute, prie le ẓuhr au début de son temps : « بَلْ هُوَ الْأَفْضَلُ », c'est même le meilleur (al-Dardīr). Al-Ḥaṭṭāb s'arrête sur la forme : Khalīl emploie un verbe qui sonne comme un ordre, « et il retarde » ; un nom aurait mieux montré que c'est seulement recommandé.",
+    aqwal: [
+      { auteur: "At-Tawḍīḥ et d'autres (par al-Ḥaṭṭāb)", avis: "Le retard est recommandé.", statut: "non_precise" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "Celui qui espère la fin de son excuse retarde jusqu'à ce que la prière du vendredi soit passée.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : retard recommandé si l'on espère ; sinon, prier tôt est préférable (al-Dardīr).",
+    tarjih_hattab: "Il précise que le retard est « مُسْتَحَبٌّ كَمَا هُوَ الْمَنْصُوصُ », recommandé, et non obligatoire.",
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — « tôt », c'est-à-dire quand ? Al-Dasūqī : au début du temps, « لَكِنْ بَعْدَ فَرَاغِ الْإِمَامِ مِنْ صَلَاةِ الْجُمُعَةِ », mais après la fin de la prière de l'imam. Ibn ʿArafa, par al-Mawwāq : celui qui n'y est pas tenu, hors voyageur, peut prier le ẓuhr avant qu'on la tienne."
+    ],
+    exemple: "Nadir est cloué au lit par une migraine qui passe d'habitude en une heure. Il attend avant de prier le ẓuhr, au cas où il pourrait aller à la mosquée. Son voisin, la jambe dans le plâtre pour un mois, prie le ẓuhr dès que la prière du vendredi est finie.",
+    erreurs_frequentes: [
+      "Prier le ẓuhr très tôt alors que l'on sent son excuse prendre fin.",
+      "Repousser le ẓuhr en fin d'après-midi sans aucun espoir d'aller à la mosquée."
+    ],
+    termes: [
+      { ar: "مَعْذُور", translit: "maʿdhoûr", def: "Celui qui a une excuse valable." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Nadir a une migraine qui devrait passer avant la prière du vendredi. Que lui recommande-t-on pour le ẓuhr ?", choix: ["De le prier aussitôt", "De le laisser", "D'attendre", "De le prier avec le ʿaṣr"], bonne: 2, explication: "« وَأَخَّرَ الظُّهْرَ نَدْبًا مَعْذُورٌ رَاجٍ زَوَالَ عُذْرِهِ »." },
+      { q: "Son voisin, la jambe dans le plâtre, n'a aucun espoir d'y aller. Que fait-il de préférence ?", choix: ["Il attend le ʿaṣr", "Il prie le ẓuhr deux fois", "Il attend la nuit", "Il prie le ẓuhr tôt"], bonne: 3, explication: "« فَلَهُ التَّعْجِيلُ لِلظُّهْرِ بَلْ هُوَ الْأَفْضَلُ »." },
+      { q: "À partir de quel moment, selon al-Dasūqī ?", choix: ["Quand l'imam a fini la prière du vendredi", "Dès l'aube", "Pendant le sermon", "Au coucher du soleil"], bonne: 0, explication: "« بَعْدَ فَرَاغِ الْإِمَامِ »." },
+      { q: "Que dit al-Ḥaṭṭāb de la formule de Khalīl ?", choix: ["Elle est fausse", "Un nom aurait mieux montré que c'est recommandé", "Elle oublie le malade", "Elle vise les voyageurs seulement"], bonne: 1, explication: "« لَوْ قَالَ: وَتَأْخِيرُ رَاجٍ زَوَالَ عُذْرِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "172-173" },
+    alertes: [
+      "Texte : le « ص » s'arrête à « عُذْرِهِ » ; la suite est complétée d'après al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 383 (Shamela 21604, page 382) ; témoins : al-Kharashī et al-ʿAdawī (91/438) ; al-Mawwāq (21611/689) ; ʿUlaysh (21614/429)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-29b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 29,
+    titre: "Celui qui n'a pas d'excuse et prie le ẓuhr alors qu'il pouvait encore avoir une rakʿa : non valable",
+    titre_ar: "وَغَيْرُ الْمَعْذُورِ إنْ صَلَّى الظُّهْرَ مُدْرِكًا لِرَكْعَةٍ لَمْ يُجْزِهِ",
+    objectif: "Savoir ce que vaut le ẓuhr prié chez soi pendant la prière du vendredi.",
+    matn: "وَغَيْرُ الْمَعْذُورِ إنْ صَلَّى الظُّهْرَ مُدْرِكًا لِرَكْعَةٍ لَمْ يُجْزِهِ",
+    regle_pratique: "Si vous êtes tenu à la prière du vendredi et priez le ẓuhr à un moment où vous pouviez encore en rattraper une rakʿa, ce ẓuhr ne compte pas : allez à la mosquée, et si c'est trop tard, refaites le ẓuhr.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le ẓuhr prié trop tôt « لَمْ يُجْزِهِ », ne lui suffit pas ; s'il a manqué la prière du vendredi, il le refait, quel que soit le temps écoulé (al-Dardīr)."
+    },
+    explication: "Ce jour-là, l'obligation est la prière du vendredi ; le ẓuhr ne fait que la remplacer quand on ne peut plus l'avoir. Celui qui prie le ẓuhr alors qu'il pouvait encore la rejoindre n'a donc pas fait ce qu'il devait. Peu importe qu'il ait décidé de ne pas y aller, ou qu'il ait oublié quel jour on était : « عَمْدًا أَوْ سَهْوًا » (al-Dasūqī). La mesure est simple : au moment où il commence son ẓuhr, s'il partait, aurait-il une rakʿa ? Si oui, le ẓuhr ne vaut pas ; si non, il vaut. La règle s'étend à celui qui n'est tenu qu'à la suite des habitants, mais non au malade ou à celui qui n'y est pas tenu du tout.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, Ashhab et ʿAbd al-Malik (par al-Dasūqī)", avis: "Non valable, car la prière du vendredi est l'obligation de ce jour.", statut: "rajih" },
+      { auteur: "Ibn Nāfiʿ, d'après at-Tawḍīḥ (par al-Dasūqī)", avis: "Valable : comment refaire quatre rakʿa quand on en a prié quatre ?", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : non valable, « عَلَى الْأَصَحِّ » (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Mawwāq, d'après Ibn ʿArafa : c'est l'avis répandu. Pour celui qui n'aurait plus eu le temps, le ẓuhr est valable, et Ibn Rushd dit que tous en conviennent."
+    ],
+    divergences: [
+      "Point à comparer — la source du désaccord. Al-Māzarī, par al-Dasūqī : tout dépend de savoir si la prière du vendredi est l'obligation propre de ce jour ou le remplacement du ẓuhr."
+    ],
+    exemple: "Adam, en bonne santé, prie le ẓuhr chez lui à treize heures dix. La mosquée, à cinq minutes, commence la prière à treize heures trente. Son ẓuhr ne compte pas : il doit y aller. S'il n'y va pas, il devra refaire le ẓuhr une fois la prière du vendredi finie.",
+    erreurs_frequentes: [
+      "Prier le ẓuhr chez soi pour éviter d'aller à la mosquée.",
+      "Se croire quitte parce que l'on avait oublié que c'était vendredi."
+    ],
+    termes: [
+      { ar: "بَدَل", translit: "badal", def: "Remplacement : acte qui tient lieu d'un autre quand on ne peut faire celui-ci." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Adam prie le ẓuhr chez lui vingt minutes avant la prière du vendredi, qu'il pouvait rejoindre. Que vaut ce ẓuhr ?", choix: ["Il compte", "Il compte s'il avait oublié le jour", "Il compte s'il l'a prié en groupe", "Il ne compte pas"], bonne: 3, explication: "« إنْ صَلَّى الظُّهْرَ فَذًّا أَوْ فِي جَمَاعَةٍ »." },
+      { q: "Il n'est pas allé à la mosquée et la prière du vendredi est finie. Que doit-il ?", choix: ["Refaire le ẓuhr", "Rien", "Jeûner", "Faire la prière du vendredi seul"], bonne: 0, explication: "« وَيُعِيدُهُ إنْ لَمْ تُمْكِنْهُ الْجُمُعَةُ أَبَدًا »." },
+      { q: "Pourquoi son ẓuhr ne suffit-il pas ?", choix: ["Il l'a prié trop vite", "Il l'a prié sans appel", "L'obligation de ce jour est la prière du vendredi", "Il était en vêtements de travail"], bonne: 2, explication: "« أَنَّ الْجُمُعَةَ فَرْضُ يَوْمِهَا »." },
+      { q: "Un autre commence le ẓuhr quand il n'aurait plus eu le temps d'une seule rakʿa. Que vaut-il ?", choix: ["Il est nul", "Il est valable", "Il est à refaire à la mosquée", "Il compte comme surérogatoire"], bonne: 1, explication: "« أَجْزَأَتْهُ ظُهْرُهُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "383-384" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Texte : al-Kharashī porte « لَمْ تَجْزِهِ » (n° 1249).",
+      "Qualification : « wajib », car la règle découle de l'obligation de la prière du vendredi.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 383–384 (Shamela 21604, pages 382–383) ; témoins : al-Kharashī et al-ʿAdawī (91/438) ; al-Mawwāq (21611/689) ; ʿUlaysh (21614/429–430)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-30",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 30,
+    titre: "Prier le ẓuhr en groupe ce jour-là : seulement avec une excuse",
+    titre_ar: "وَلَا يَجْمَعُ الظُّهْرَ إلَّا لِعُذْرٍ",
+    objectif: "Savoir si ceux qui n'ont pas fait la prière du vendredi peuvent prier le ẓuhr ensemble.",
+    matn: "وَلَا يَجْمَعُ الظُّهْرَ إلَّا لِعُذْرٍ",
+    regle_pratique: "Ceux qui ont manqué la prière du vendredi prient le ẓuhr chacun seul, car le prier en groupe est déconseillé ; seuls les malades, les prisonniers et les voyageurs le prient en groupe, de préférence après la prière du vendredi et discrètement.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "S'ils l'ont prié en groupe malgré tout, « لَمْ يُعِيدُوا عَلَى الْأَظْهَرِ » : ils ne le refont pas (al-Dasūqī)."
+    },
+    explication: "Al-Ḥaṭṭāb rapporte d'Ibn Rushd quatre groupes de gens qui prient le ẓuhr ce jour-là. Un : ceux qui ne sont pas tenus à la prière du vendredi, malades, voyageurs, prisonniers ; ils prient en groupe, hormis une transmission isolée. Deux : ceux qu'une excuse a retenus alors qu'ils pouvaient venir, par exemple la crainte de devoir prêter serment à un gouvernant injuste ; on en discute. Trois : ceux qui l'ont manquée ; l'avis répandu est qu'ils prient seuls. Quatre : ceux qui n'y sont pas allés sans excuse ; ils prient seuls. Pourquoi ? Pour que l'on tienne à la prière du vendredi, et pour ne pas donner un prétexte aux gens de l'innovation qui s'en détournent. Comme l'interdit ne touche pas la prière elle-même, elle reste valable.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Ceux qui l'ont manquée ne prient pas en groupe : « هُوَ الْمَشْهُورُ فِي الْمَذْهَبِ ».", statut: "mashhur" },
+      { auteur: "Mālik, autre transmission ; Ibn Nāfiʿ et Ashhab (par al-Ḥaṭṭāb)", avis: "Ils prient en groupe.", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim, approuvé par Mālik (par al-Ḥaṭṭāb)", avis: "La crainte d'un gouvernant injuste ne suffit pas pour prier en groupe.", statut: "non_precise" },
+      { auteur: "Ibn Wahb (par al-Ḥaṭṭāb)", avis: "Elle suffit : ils sont comme des voyageurs.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : déconseillé, sauf pour une excuse fréquente qui empêche de venir, « كَمَرَضٍ وَسِجْنٍ وَسَفَرٍ » (al-Dardīr). Al-Dasūqī y joint, d'après Ibn ʿArafa, la pluie qui empêche de sortir.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb raconte, d'après Ibn Nājī, que le cas se posa à Alexandrie entre Ibn al-Qāsim et Ibn Wahb. Le second pria en groupe, le premier se retira. Interrogé, Mālik donna raison à Ibn al-Qāsim.",
+      "Al-Dardīr et al-Dasūqī : ceux qui ont le droit de prier en groupe attendent la fin de la prière du vendredi, ne lancent pas d'appel, et ne prient pas dans une mosquée qui a son imam."
+    ],
+    divergences: [
+      "Point à comparer — ceux qui se sont absentés sans excuse et ont prié en groupe. Al-Ḥaṭṭāb rapporte deux transmissions d'Ibn al-Qāsim, refaire ou non ; Ibn Rushd et Aṣbagh préfèrent qu'ils ne refassent pas."
+    ],
+    exemple: "Quatre collègues arrivent à la mosquée quand la prière du vendredi est finie. Ils prient le ẓuhr chacun de son côté. Dans l'hôpital voisin, trois patients d'une même chambre le prient ensemble, sans appel, une fois la prière du vendredi terminée en ville.",
+    erreurs_frequentes: [
+      "Former un groupe pour le ẓuhr dans la mosquée juste après la prière du vendredi.",
+      "Refaire un ẓuhr parce qu'on l'a prié en groupe ce jour-là."
+    ],
+    termes: [
+      { ar: "أَفْذَاذ", translit: "afdhâdh", def: "Ceux qui prient chacun seul, sans imam." },
+      { ar: "ذَرِيعَة", translit: "dharîʿa", def: "Ce qui peut servir de moyen ou de prétexte à un mal." }
+    ],
+    quiz: [
+      { q: "Mise en situation : quatre collègues ont manqué la prière du vendredi de peu. Comment prient-ils le ẓuhr ?", choix: ["Chacun seul", "En groupe, à voix haute", "En groupe, derrière l'imam de la mosquée", "Ils prient deux rakʿa"], bonne: 0, explication: "« يُصَلُّونَ أَفْذَاذًا »." },
+      { q: "Qui peut le prier en groupe sans réserve ?", choix: ["Ceux qui ont oublié le jour", "Ceux qui travaillaient", "Tout le monde", "Les malades, les prisonniers et les voyageurs"], bonne: 3, explication: "« وَهُمْ الْمَرْضَى وَالْمُسَافِرُونَ وَأَهْلُ السُّجُونِ »." },
+      { q: "Des retardataires l'ont prié en groupe. Que leur dit-on ?", choix: ["Ils refont le ẓuhr", "C'est mal fait, mais ils ne refont pas", "Ils font la prière du vendredi", "Leur imam seul refait"], bonne: 1, explication: "« فَبِئْسَ مَا صَنَعُوا وَلَا إعَادَةَ عَلَيْهِمْ »." },
+      { q: "Quelle raison donne-t-on à cette réserve ?", choix: ["Le bruit dans la mosquée", "Le manque d'imams", "Que l'on tienne à la prière du vendredi", "La longueur du ẓuhr"], bonne: 2, explication: "« لِلْمُحَافَظَةِ عَلَى الْجُمُعَةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "173-174" },
+    alertes: [
+      "Texte : le « ص » porte « إلَّا لِعُذْرٍ » ; al-Dardīr, al-Kharashī et le Mukhtaṣar seul : « إلَّا ذُو عُذْرٍ » (n° 1248) ; même sens.",
+      "Al-Ḥaṭṭāb rapporte d'Ibn Nājī d'autres faits (Kairouan, Cordoue). Le nom d'un souverain y paraît altéré : « عُبَيْدِ اللَّهِ الشَّعْبِيِّ » ; passage non utilisé (n° 1274, non résolu, non bloquant).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 384 (Shamela 21604, page 383) ; témoins : al-Kharashī et al-ʿAdawī (91/438) ; al-Mawwāq (21611/689–690) ; ʿUlaysh (21614/430)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-30b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 30,
+    titre: "Demander l'autorisation du gouvernant ; s'il refuse et qu'on est en sécurité, elle reste obligatoire",
+    titre_ar: "وَاسْتُؤْذِنَ إمَامٌ وَوَجَبَتْ إنْ مَنَعَ وَأَمِنُوا",
+    objectif: "Savoir si la prière du vendredi dépend de l'autorisation du pouvoir.",
+    matn: "وَاسْتُؤْذِنَ إمَامٌ وَوَجَبَتْ إنْ مَنَعَ وَأَمِنُوا",
+    regle_pratique: "Quand un lieu réunit les conditions et veut établir la prière du vendredi pour la première fois, il est recommandé d'en demander l'autorisation au gouvernant ; ce n'est pas une condition, et s'il ne répond pas, ou refuse sans qu'il y ait de danger, elle reste obligatoire.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Demander est recommandé ; tenir la prière est obligatoire si le gouvernant accepte, se tait, ou refuse sans danger pour les gens (al-Dardīr, al-Dasūqī)."
+    },
+    explication: "Deux règles se suivent. D'abord la demande : elle est recommandée, « فِي ابْتِدَاءِ إقَامَتِهَا », seulement quand on commence. Al-Ḥaṭṭāb note que Khalīl aurait mieux fait d'employer un nom, « la demande », car son verbe sonne comme une obligation. Ensuite la réponse. S'il accepte ou s'il ne dit rien, la prière est obligatoire. S'il refuse, elle l'est encore, tant que les gens sont en sécurité, « وَأَمِنُوا عَلَى أَنْفُسِهِمْ مِنْهُ ». Mālik en donne le principe : Dieu a sur sa terre des obligations qu'aucun gouvernant ne fait tomber, et la prière du vendredi en est une.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "« لِلَّهِ فُرُوضٌ فِي أَرْضِهِ » : si le gouverneur meurt, les gens choisissent eux-mêmes qui prêche et dirige.", statut: "non_precise" },
+      { auteur: "Avis le plus juste (al-Kharashī) ; répandu, selon al-Lubāb (par al-Mawwāq)", avis: "L'autorisation n'est pas une condition.", statut: "mashhur" },
+      { auteur: "Yaḥyā ibn ʿUmar (par al-Mawwāq)", avis: "Il faut une ville, un groupe et un imam dont on craint l'autorité ; il dit que Mālik et ses élèves s'accordent là-dessus.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : demande recommandée ; prière obligatoire malgré le refus si l'on est en sécurité (al-Dardīr). Al-Dasūqī rapporte une distinction selon la raison du refus : voir la fiche 31.",
+    tarjih_hattab: "Il précise que la demande est recommandée : « لِأَنَّهُ مُسْتَحَبٌّ ».",
+    tanbihat: [
+      "At-Tawḍīḥ (Shamela 14442, page 547) : pour ceux qui en font une condition, une autorisation donnée une fois suffit ; on ne la redemande pas chaque vendredi."
+    ],
+    divergences: [
+      "Point à comparer — la portée de l'accord. Yaḥyā ibn ʿUmar parle d'un accord de Mālik et de ses élèves sur l'autorité du gouvernant ; al-Kharashī et al-Lubāb donnent l'avis contraire comme le plus juste ou le plus répandu."
+    ],
+    exemple: "Un bourg s'est agrandi et réunit désormais toutes les conditions. Ses habitants écrivent à l'autorité pour l'informer qu'ils veulent établir la prière du vendredi. La lettre reste sans réponse. La prière leur est obligatoire.",
+    erreurs_frequentes: [
+      "Croire que le silence de l'autorité dispense de la prière du vendredi.",
+      "Croire qu'il faut une autorisation chaque semaine."
+    ],
+    termes: [
+      { ar: "إِذْنُ الْإِمَامِ", translit: "idhnou l-imâm", def: "L'autorisation du gouvernant ; ici, pour établir la prière du vendredi." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un bourg réunit les conditions et demande l'autorisation ; l'autorité ne répond pas. Que font les habitants ?", choix: ["Ils prient le ẓuhr en attendant", "Ils tiennent la prière du vendredi", "Ils attendent un an", "Ils changent de bourg"], bonne: 1, explication: "« مَا إذَا أَهْمَلَ وَلَمْ يُجِبْ بِإِجَازَةٍ وَلَا بِمَنْعٍ »." },
+      { q: "Quel est le statut de la demande ?", choix: ["Obligatoire", "Interdite", "Recommandée", "Condition de validité"], bonne: 2, explication: "« وَاسْتُؤْذِنَ إمَامٌ أَيْ سُلْطَانٌ نَدْبًا »." },
+      { q: "Quand demande-t-on l'autorisation ?", choix: ["La première fois seulement", "Chaque vendredi", "Chaque année", "À chaque changement d'imam"], bonne: 0, explication: "« فِي ابْتِدَاءِ إقَامَتِهَا »." },
+      { q: "Que dit Mālik des obligations de Dieu sur sa terre ?", choix: ["Elles dépendent du gouvernant", "Elles changent avec le lieu", "Elles ne concernent que les villes", "Aucun gouvernant ne les fait tomber"], bonne: 3, explication: "« لِلَّهِ فُرُوضٌ فِي أَرْضِهِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "384" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; `ref` sur al-Dardīr. Al-Ḥaṭṭāb en corrige toutefois la formule sous le segment 29 (t. 2, p. 172–173).",
+      "Qualification : « mandub » vise la demande ; la prière elle-même reste obligatoire.",
+      "La fiche expose la règle du texte ; elle ne tranche pas un cas personnel ni une situation légale présente.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 384 (Shamela 21604, page 383) ; témoins : al-Kharashī et al-ʿAdawī (91/438) ; al-Mawwāq (21611/691–692) ; ʿUlaysh (21614/430)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-31",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 31,
+    titre: "Sinon, elle n'est pas valable",
+    titre_ar: "وَإِلَّا لَمْ تُجْزِ",
+    objectif: "Savoir ce que vaut la prière du vendredi tenue malgré un refus dangereux.",
+    matn: "وَإِلَّا لَمْ تُجْزِ",
+    regle_pratique: "Si le gouvernant interdit d'établir la prière du vendredi et que les gens ne sont pas en sécurité, ils ne la tiennent pas et prient le ẓuhr ; s'ils la tiennent quand même, elle n'est pas valable selon Khalīl et al-Dardīr, mais d'autres la disent valable quand le refus était injuste.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Selon al-Dardīr, ceux qui l'ont tenue malgré tout « وَيُعِيدُونَهَا », la refont ; ʿUlaysh précise : en ẓuhr."
+    },
+    explication: "Al-Ḥaṭṭāb dit que la plupart des copies de Khalīl portent « elle ne suffit pas ». At-Tawḍīḥ en donne la raison : s'opposer au gouvernant n'est pas permis, et ce qui n'est pas permis ne peut acquitter d'une obligation. Sanad ajoute : établir cette prière est matière à appréciation, et désobéir ouvre la porte aux troubles, « سَبَبُ الْفِتْنَةِ وَالْهَرَجِ ». Al-Ḥaṭṭāb voit une faille : ce raisonnement vaudrait aussi quand les gens sont en sécurité ; or, dans ce cas, la prière est obligatoire (fiche 30b). Ibn Ghāzī fait la même objection et conclut que la prière est valable, même s'il n'était pas permis de la tenir. Il lit le mot de Khalīl autrement : « elle n'est pas permise ».",
+    aqwal: [
+      { auteur: "Mālik, al-Majmūʿa (at-Tawḍīḥ, par al-Ḥaṭṭāb) ; Sanad", avis: "Non valable.", statut: "non_precise" },
+      { auteur: "Ibn Ghāzī (par al-Dasūqī)", avis: "Non permise, mais valable une fois faite.", statut: "qawl" },
+      { auteur: "Abū Zayd al-Fāsī et al-Misnāwī (par al-Dasūqī)", avis: "Si le gouvernant refuse parce qu'il estime que les conditions manquent, on lui obéit, et la prière tenue malgré lui est nulle. S'il refuse par injustice, elle est obligatoire si l'on est en sécurité ; sinon elle n'est pas permise, mais vaut si on l'a faite.", statut: "rajih" }
+    ],
+    muatamad: "Non tranché. Al-Dardīr explique le texte par la nullité et ajoute « وَاسْتَظْهَرَ بَعْضُهُمْ الْإِجْزَاءَ ». Al-Dasūqī conclut à deux voies, « فَالْمَسْأَلَةُ ذَاتُ طَرِيقَتَيْنِ », et note qu'al-Bunānī a préféré celle qui distingue selon la raison du refus.",
+    tarjih_hattab: "Il rapporte la nullité, mais remarque que sa raison s'appliquerait aussi quand les gens sont en sécurité, « فَتَأَمَّلْهُ » : il invite à y réfléchir.",
+    tanbihat: [
+      "Al-Dasūqī résume at-Tawḍīḥ et al-Mawwāq : seule compte la sécurité des gens, que le refus soit injuste ou réfléchi."
+    ],
+    divergences: [
+      "Divergence — la validité. At-Tawḍīḥ, Sanad et al-Dardīr : non valable. Ibn Ghāzī, et al-ʿAdawī qui dit de cet avis « وَهُوَ الظَّاهِرُ » : valable, bien que non permise.",
+      "Point à comparer — la lecture du mot de Khalīl. Al-Ḥaṭṭāb et al-Kharashī : « elle ne suffit pas ». Al-Dasūqī, après Ibn Ghāzī : « elle n'est pas permise » ; les deux lectures ne diffèrent que par les voyelles."
+    ],
+    exemple: "Un gouverneur interdit aux habitants d'un village d'établir la prière du vendredi et menace d'emprisonner ceux qui le feraient. Ils ne s'exposent pas : ils prient le ẓuhr.",
+    erreurs_frequentes: [
+      "Mettre des gens en danger pour établir cette prière malgré une menace réelle.",
+      "Présenter comme unanime un point sur lequel les commentateurs se partagent."
+    ],
+    termes: [
+      { ar: "إِجْزَاء", translit: "ijzâ'", def: "Le fait qu'un acte suffise à s'acquitter de l'obligation." }
+    ],
+    quiz: [
+      { q: "Mise en situation : le gouverneur interdit la prière du vendredi et menace les habitants. Que font-ils ?", choix: ["Ils tiennent la prière quand même", "Ils la tiennent la nuit", "Ils prient le ẓuhr", "Ils ne prient pas"], bonne: 2, explication: "« لِأَنَّ مُخَالَفَةَ الْإِمَامِ لَا تَحِلُّ »." },
+      { q: "Ils l'ont tenue malgré la menace. Que dit al-Dardīr en expliquant Khalīl ?", choix: ["Elle n'est pas valable", "Elle est valable", "Elle est meilleure", "Elle vaut pour l'imam seul"], bonne: 0, explication: "« أَيْ لَمْ تَصِحَّ وَيُعِيدُونَهَا »." },
+      { q: "Quelle faille al-Ḥaṭṭāb voit-il dans la raison donnée ?", choix: ["Elle oublie les voyageurs", "Elle vaudrait aussi quand on est en sécurité", "Elle vient d'une autre école", "Elle contredit le sermon"], bonne: 1, explication: "« فِيمَا إذَا أَمِنُوا فَتَأَمَّلْهُ »." },
+      { q: "Que propose Ibn Ghāzī ?", choix: ["Permise et valable", "Obligatoire dans tous les cas", "Nulle dans tous les cas", "Non permise, mais valable une fois faite"], bonne: 3, explication: "« فَلَوْ وَقَعَ وَخَالَفُوا وَأَقَامُوهَا صَحَّتْ لَهُمْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "174" },
+    alertes: [
+      "Muʿtamad non tranché : alerte non bloquante, car la conduite à tenir est la même dans les deux cas (ne pas la tenir et prier le ẓuhr).",
+      "Précisé : Mawāhib porte « وَهَذَا التَّوْجِيهُ الَّذِي ذَكَرَهُ جَازَ فِيمَا إذَا أَمِنُوا » ; il faut sans doute lire « s'applique » (un point de différence) ; le sens est confirmé par la même objection chez al-Dasūqī et al-Kharashī (91/439) : « مَعَ أَنَّهَا مَوْجُودَةٌ فِيمَا إذَا أَمِنُوا » (n° 1275).",
+      "Corrigé : al-Dardīr porte « وَضَبَطَهُ الْمُصَنِّفُ », comme si Khalīl avait vocalisé le mot lui-même ; d'après ʿUlaysh (21614/431), c'est Ibn Ghāzī qui l'a vocalisé ainsi (n° 1276).",
+      "Qualification : « haram », d'après « لَا تَحِلُّ ».",
+      "La fiche expose la règle du texte ; elle ne tranche pas un cas personnel ni une situation légale présente.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 384 (Shamela 21604, page 383) ; témoins : al-Kharashī et al-ʿAdawī (91/438–439) ; al-Mawwāq (21611/691–692) ; ʿUlaysh (21614/430–431)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-204 */
 ]);
