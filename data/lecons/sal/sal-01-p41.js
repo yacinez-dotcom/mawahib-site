@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 41 — v41.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 41 — v41.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-16 (la prière du vendredi).
@@ -8,7 +8,10 @@
            ʿUlaysh (21614/422–424).
    v41.1 : unité 202 — sal-01-16-18b à -22b, fin des cas d'obligation, premiers actes recommandés (Mawāhib, t. 2, p. 169–171 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 381–382) (2026-12-24) ; n° 1267 à 1269 ; témoins : al-Kharashī et al-ʿAdawī (91/434–436),
-           al-Mawwāq (21611/684–687), ʿUlaysh (21614/425–426), al-Muntaqā (6684/183). */
+           al-Mawwāq (21611/684–687), ʿUlaysh (21614/425–426), al-Muntaqā (6684/183).
+   v41.2 : unité 203 — sal-01-16-23 à -28, les actes recommandés de celui qui fait le sermon (Mawāhib, t. 2, p. 171–172 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 382–383) (2026-12-24) ; n° 1270 à 1272 ; témoins : al-Kharashī et al-ʿAdawī (91/436–437),
+           al-Mawwāq (21611/683, 687–689), ʿUlaysh (21614/426–428), Ibn ʿArafa (16968/321). */
 App.data.ajouterFiches([
   /* Unité 201 — sal-01-16-13 à -18 : l'assistance au sermon ; qui est tenu à la prière du vendredi */
   {
@@ -750,6 +753,391 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 382 (Shamela 21604, page 381) ; témoins : al-Kharashī (91/435–436) ; al-Mawwāq (21611/686–687) ; ʿUlaysh (21614/426)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-202 */
+  /* Unité 203 — sal-01-16-23 à -28 : les actes recommandés de celui qui fait le sermon */
+  {
+    id: "sal-01-16-23",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 23,
+    titre: "Recommandé : le prédicateur salue en sortant vers les gens, non en montant sur la chaire",
+    titre_ar: "وَسَلَامُ خَطِيبٍ لِخُرُوجِهِ لَا صُعُودِهِ",
+    objectif: "Savoir à quel moment l'imam salue l'assemblée le vendredi.",
+    matn: "وَسَلَامُ خَطِيبٍ لِخُرُوجِهِ لَا صُعُودِهِ",
+    regle_pratique: "L'imam salue les fidèles quand il paraît devant eux pour aller prêcher, et ceux-ci lui répondent ; il ne salue pas une fois monté en chaire, car c'est déconseillé dans l'école.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Le salut retardé jusqu'à la chaire est déconseillé (al-Dardīr)."
+    },
+    explication: "Saluer est en soi une sunna, et répondre une obligation que l'un des présents remplit pour les autres. Ce qui est recommandé ici, c'est le moment : « عِنْدَ خُرُوجِهِ عَلَى النَّاسِ », quand l'imam sort de sa pièce ou de sa maison vers l'assemblée (al-Dardīr). Une fois en haut de la chaire, il ne salue plus. Al-Ḥaṭṭāb cite al-Lubāb, qui range ce salut parmi les actes déconseillés. Al-Kharashī donne la raison : aucun hadith authentique ne le rapporte.",
+    aqwal: [
+      { auteur: "Mālik, la Mudawwana (par al-Mawwāq)", avis: "« لَا يُسَلِّمُ الْإِمَامُ عَلَى النَّاسِ إذَا رَقِيَ » : il ne salue pas les gens en montant en chaire.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Pas de divergence : il salue quand il sort vers les gens.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-ʿAdawī)", avis: "S'il vient d'entrer, il salue quand il s'assoit pour le sermon, et on lui répond ; s'il était déjà dans la mosquée, non.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : le salut à la sortie est recommandé ; en haut de la chaire, « بَلْ يُكْرَهُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Abū l-Ḥasan aṣ-Ṣaghīr : l'imam et le muezzin qui lui tend le bâton saluent en entrant. Il en tire qu'un muezzin accompagne l'imam pour lui donner ce bâton."
+    ],
+    divergences: [
+      "Point à comparer — répondre au salut fait en chaire. Al-Dardīr, avec al-Barmūnī : « وَلَا يَجِبُ رَدُّهُ », ce n'est pas obligatoire, car ce salut n'est pas prévu par la Loi. Al-Badr al-Qarāfī, d'après al-Dasūqī : il faut répondre."
+    ],
+    exemple: "L'imam ouvre la porte de son bureau, entre dans la salle et dit « as-salâmou ʿalaykoum ». Les premiers rangs répondent. Il monte ensuite en chaire et s'assoit en silence pendant l'appel.",
+    erreurs_frequentes: [
+      "Attendre d'être en haut de la chaire pour saluer.",
+      "Croire que l'imam doit entrer sans saluer personne."
+    ],
+    termes: [
+      { ar: "مِنْبَر", translit: "minbar", def: "Chaire : le lieu élevé d'où l'imam fait le sermon." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un imam entre dans la salle pour aller prêcher. Quand salue-t-il ?", choix: ["Une fois assis en chaire", "En paraissant devant les fidèles", "Entre les deux sermons", "À la fin de la prière seulement"], bonne: 1, explication: "« عِنْدَ خُرُوجِهِ عَلَى النَّاسِ »." },
+      { q: "Que dit al-Dardīr du salut fait en haut de la chaire ?", choix: ["Il est déconseillé", "Il est recommandé", "Il est obligatoire", "Il annule le sermon"], bonne: 0, explication: "« فَلَا يُنْدَبُ بَلْ يُكْرَهُ »." },
+      { q: "Pourquoi, selon al-Kharashī ?", choix: ["L'imam est trop loin", "Il allonge le sermon", "Aucun hadith authentique ne le rapporte", "Les fidèles sont assis"], bonne: 2, explication: "« لِعَدَمِ خَبَرِ صَحِيحٍ بِهِ »." },
+      { q: "Qui accompagne l'imam à son entrée, d'après al-Ḥaṭṭāb ?", choix: ["Le juge de la ville", "Un enfant", "Deux témoins", "Un muezzin qui lui tend le bâton"], bonne: 3, explication: "« يَكُونُ مَعَ الْخَطِيبِ مُؤَذِّنٌ يُنَاوِلُهُ الْعَصَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "171" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 382 (Shamela 21604, page 381) ; témoins : al-Kharashī et al-ʿAdawī (91/436) ; al-Mawwāq (21611/687) ; ʿUlaysh (21614/426–427)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-24",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 24,
+    titre: "Recommandé : s'asseoir avant le premier sermon et entre les deux",
+    titre_ar: "وَجُلُوسُهُ أَوَّلًا وَبَيْنَهُمَا",
+    objectif: "Savoir quand l'imam s'assoit en chaire, et combien de temps.",
+    matn: "وَجُلُوسُهُ أَوَّلًا وَبَيْنَهُمَا",
+    regle_pratique: "L'imam s'assoit en chaire jusqu'à la fin de l'appel, puis de nouveau un court moment entre les deux sermons ; Khalīl dit ces deux pauses recommandées, mais l'avis retenu en fait des sunna.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Al-Ḥaṭṭāb corrige Khalīl. Pour la pause entre les sermons, il n'a trouvé personne qui la dise seulement recommandée, encore moins que ce soit l'avis répandu. Pour la première, un tel avis existe, mais personne ne l'a déclaré répandu. Il conclut : « كُلًّا مِنْ الْجَلْسَتَيْنِ سُنَّةٌ عَلَى الْمَعْرُوفِ ». Al-Dardīr parle d'inadvertance de l'auteur : « وَهَذَا مِنْ السَّهْوِ ». À quoi servent ces pauses ? La première, à attendre la fin de l'appel ; la seconde, à séparer les deux sermons et à se reposer. Combien de temps dure la seconde ? Comme la position assise entre deux prosternations, ou le temps de réciter la sourate al-Ikhlāṣ.",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "Tous s'accordent à dire que la pause entre les deux sermons est une sunna.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī (par al-Mawwāq)", avis: "La pause entre les deux sermons est obligatoire.", statut: "qawl" },
+      { auteur: "Avis rapporté par Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "La première pause est obligatoire ; Ibn ʿArafa conteste l'existence de cet avis.", statut: "qawl" },
+      { auteur: "Avis rapporté par Ibn ʿAbd al-Barr (par al-Ḥaṭṭāb)", avis: "La première pause est recommandée.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé, contre la lettre de Khalīl : la première est une sunna « عَلَى الْمَشْهُورِ », la seconde une sunna « اتِّفَاقًا » (al-Dardīr).",
+    tarjih_hattab: "Les deux pauses sont des sunna.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après al-Lakhmī : aux sermons des deux fêtes, de la demande de pluie et de ʿArafa, où il n'y a pas d'appel, Mālik a dit dans la Mudawwana que l'imam s'assoit d'abord, et ailleurs qu'il ne s'assoit pas. Al-Lakhmī préfère le premier avis, plus digne et plus propice à préparer ses paroles.",
+      "Al-Ḥaṭṭāb, d'après al-Bājī : la pause sépare deux choses semblables, comme la position assise entre deux prosternations."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb et al-Dardīr corrigent tous deux Khalīl dans le même sens."
+    ],
+    exemple: "L'imam monte en chaire et s'assoit pendant que le muezzin appelle. Il se lève, fait le premier sermon, se rassoit quelques secondes, puis se relève pour le second.",
+    erreurs_frequentes: [
+      "Enchaîner les deux sermons sans s'asseoir.",
+      "Prolonger la pause au point de couper le sermon."
+    ],
+    termes: [
+      { ar: "سُنَّة", translit: "sounna", def: "Rang le plus haut du recommandé." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un imam enchaîne ses deux sermons sans pause. Que lui dit l'avis retenu ?", choix: ["Il a bien fait", "Il a laissé un simple acte recommandé", "Il a laissé une sunna", "Il doit faire un troisième sermon"], bonne: 2, explication: "« وَالثَّانِي سُنَّةٌ اتِّفَاقًا »." },
+      { q: "Que fait l'imam pendant l'appel ?", choix: ["Il prie deux rakʿa", "Il reste assis en chaire", "Il commence le sermon", "Il attend dehors"], bonne: 1, explication: "« إثْرَ صُعُودِهِ إلَى أَنْ يَفْرُغَ الْأَذَانُ »." },
+      { q: "Combien dure la pause entre les deux sermons ?", choix: ["Dix minutes", "Le temps d'un repas", "Aussi longtemps que le premier sermon", "Comme entre deux prosternations"], bonne: 3, explication: "« مِقْدَارُ الْجَلْسَةِ بَيْنَ السَّجْدَتَيْنِ »." },
+      { q: "Que reproche al-Ḥaṭṭāb à la formule de Khalīl ?", choix: ["De dire recommandé ce qui est une sunna", "D'oublier l'appel", "De compter trois sermons", "D'interdire la pause"], bonne: 0, explication: "« فَلَمْ أَرَ مَنْ حَكَى فِيهِ قَوْلًا بِالِاسْتِحْبَابِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "171-172" },
+    alertes: [
+      "Le titre garde la lettre de Khalīl (« recommandé ») ; la règle pratique et la qualification suivent l'avis retenu (sunna).",
+      "Texte : le « ص » porte « وَجُلُوسِهِ » ; leçon d'al-Dardīr et d'al-Kharashī retenue (n° 1248).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 382 (Shamela 21604, page 381) ; témoins : al-Kharashī et al-ʿAdawī (91/436) ; al-Mawwāq (21611/687–688) ; ʿUlaysh (21614/427)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-24b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 24,
+    titre: "Recommandé : deux sermons courts, le second plus court",
+    titre_ar: "وَتَقْصِيرُهُمَا وَالثَّانِيَةُ أَقْصَرُ",
+    objectif: "Savoir quelle longueur donner aux deux sermons.",
+    matn: "وَتَقْصِيرُهُمَا وَالثَّانِيَةُ أَقْصَرُ",
+    regle_pratique: "Il est recommandé à l'imam de faire deux sermons courts, et le second plus court que le premier, sans les réduire au point qu'ils ne soient plus de vrais sermons.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Khalīl donne ici deux recommandations distinctes, dit al-Dasūqī : faire court, et faire le second plus court encore. Al-Kharashī pose la limite : le sermon ne doit pas sortir de ce que les Arabes appellent un sermon (fiche 12). La prière aussi doit rester légère : c'est recommandé à tout imam, et tous s'accordent là-dessus, « مُجْمَعٌ عَلَى نَدْبِهِ ».",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "« وَيُقَصِّرُ الْخُطْبَتَيْنِ، وَالثَّانِيَةُ أَقْصَرُهُمَا » : il raccourcit les deux sermons, et le second est le plus court.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : recommandé (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Un imam prépare huit minutes de sermon : cinq pour le premier, trois pour le second. Son collègue, qui parle quarante minutes, laisse la recommandation, mais son sermon est valable.",
+    erreurs_frequentes: [
+      "Mesurer la qualité d'un sermon à sa longueur.",
+      "Réduire le second à une simple formule : il doit rester un vrai discours."
+    ],
+    termes: [
+      { ar: "تَقْصِيرُ الْخُطْبَةِ", translit: "taqsîrou l-khoutba", def: "Faire un sermon court." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un imam dispose de huit minutes. Comment les répartit-il de préférence ?", choix: ["Un second sermon plus long", "Un premier sermon plus long que le second", "Deux sermons égaux", "Un seul sermon de huit minutes"], bonne: 1, explication: "« وَالثَّانِيَةُ أَقْصَرُ مِنْ الْأُولَى » : l'ordre donné par al-Dardīr." },
+      { q: "Jusqu'où peut-il raccourcir ?", choix: ["Jusqu'à une seule formule", "Jusqu'à se taire", "Jusqu'à supprimer le second", "Tant que cela reste un vrai sermon"], bonne: 3, explication: "« بِحَيْثُ لَا يُخْرِجُهُمَا عَمَّا تُسَمِّيهِ الْعَرَبُ خُطْبَةً »." },
+      { q: "Que recommande-t-on aussi à tout imam ?", choix: ["D'alléger la prière", "D'allonger la prière", "De réciter à voix basse", "De changer de mosquée"], bonne: 0, explication: "« أَنَّ التَّخْفِيفَ لِكُلِّ إمَامٍ مُجْمَعٌ عَلَى نَدْبِهِ »." },
+      { q: "Combien de recommandations ce passage contient-il, selon al-Dasūqī ?", choix: ["Une", "Quatre", "Deux", "Aucune"], bonne: 2, explication: "« فَهُوَ مَنْدُوبٌ ثَانٍ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "382" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 382 (Shamela 21604, page 381) ; témoins : al-Kharashī (91/436) ; al-Mawwāq (21611/683) ; ʿUlaysh (21614/427)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-25",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 25,
+    titre: "Recommandé : hausser la voix",
+    titre_ar: "وَرَفْعُ صَوْتِهِ",
+    objectif: "Distinguer ce qui est exigé et ce qui est recommandé dans la voix de l'imam qui prêche.",
+    matn: "وَرَفْعُ صَوْتِهِ",
+    regle_pratique: "L'imam doit prêcher à voix haute, sinon le sermon ne compte pas ; il lui est en plus recommandé de hausser la voix pour que l'assemblée entende.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Hausser la voix est recommandé ; mais un sermon dit à voix basse est « كَعَدَمِهَا », comme s'il n'avait pas eu lieu (Ibn ʿArafa, par al-Ḥaṭṭāb)."
+    },
+    explication: "Deux degrés à ne pas confondre. Parler à voix haute est une condition : « وَأَمَّا أَصْلُ الْجَهْرِ فَشَرْطٌ فِيهِمَا » (al-Dardīr). Hausser la voix au-delà est recommandé, « لِلْإِسْمَاعِ », pour être entendu. C'est aussi pourquoi la chaire est recommandée : on entend mieux celui qui parle de haut (al-Dasūqī). Al-Ḥaṭṭāb traite surtout du premier degré. Ibn Hārūn admettait un sermon dit si bas que personne n'entend. Ibn ʿArafa répond qu'il ne connaît pas cet avis. Al-Ḥaṭṭāb lui donne raison.",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "« وَظَاهِرُ الْمَذْهَبِ إسْرَارُهَا كَعَدَمِهَا » : d'après l'école, prêcher à voix basse, c'est ne pas prêcher.", statut: "rajih" },
+      { auteur: "Ibn Hārūn (par al-Ḥaṭṭāb)", avis: "Le sermon que personne n'a entendu suffit, et l'on garde le silence.", statut: "qawl" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "On demande à l'imam de hausser la voix ; d'où la chaire, bien qu'il soit permis de prêcher au sol.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la voix haute est une condition, la hausser est recommandé (al-Dardīr).",
+    tarjih_hattab: "« وَالظَّاهِرُ مَا قَالَهُ » Ibn ʿArafa : un sermon à voix basse ne compte pas.",
+    tanbihat: [
+      "Al-Mawwāq cite un hadith de Muslim : quand le Prophète ﷺ prêchait, sa voix s'élevait.",
+      "Al-Mawwāq, d'après ʿIyāḍ : les gestes et le ton de celui qui exhorte doivent aller avec ce qu'il dit."
+    ],
+    divergences: [],
+    exemple: "Le micro tombe en panne. L'imam, qui parlait doucement, hausse la voix pour que le fond de la salle entende. S'il s'était mis à murmurer pour lui seul, son sermon n'aurait pas compté.",
+    erreurs_frequentes: [
+      "Lire le sermon à mi-voix, pour soi.",
+      "Croire que hausser la voix est une condition : c'est la voix haute qui l'est."
+    ],
+    termes: [
+      { ar: "جَهْر", translit: "jahr", def: "Le fait de parler ou de réciter à voix haute." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un imam murmure tout son sermon et personne n'entend. Que vaut-il, selon al-Ḥaṭṭāb ?", choix: ["Rien, comme s'il n'avait pas prêché", "Il est valable", "Il vaut pour le premier rang", "Il vaut un seul sermon sur deux"], bonne: 0, explication: "« وَالظَّاهِرُ مَا قَالَهُ » Ibn ʿArafa : prêcher à voix basse, c'est ne pas prêcher." },
+      { q: "Qu'est-ce qui est recommandé, et non exigé ?", choix: ["Parler à voix haute", "Parler en arabe", "Faire deux sermons", "Hausser la voix au-delà de la voix haute"], bonne: 3, explication: "« وَرَفْعُ صَوْتِهِ بِهِمَا لِلْإِسْمَاعِ » : al-Dardīr l'oppose à la voix haute, qui est une condition." },
+      { q: "Pourquoi la chaire est-elle recommandée ?", choix: ["Elle est plus belle", "Elle est plus près de la qibla", "On y est mieux entendu", "Elle évite de s'asseoir"], bonne: 2, explication: "« لِأَنَّهُ أَبْلَغُ فِي الْإِسْمَاعِ »." },
+      { q: "Qui admettait un sermon que personne n'entend ?", choix: ["Ibn ʿArafa", "Ibn Hārūn", "Al-Dardīr", "Ibn Shās"], bonne: 1, explication: "« فَلَوْ أَسَرَّ حَتَّى لَمْ يَسْمَعْهُ أَحَدٌ أَجْزَأَتْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "172" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 382 (Shamela 21604, page 381) ; témoins : al-Kharashī (91/436) ; al-Mawwāq (21611/688) ; ʿUlaysh (21614/427)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-26",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 26,
+    titre: "Recommandé : si l'imam est empêché, se faire remplacer par quelqu'un qui a assisté au sermon",
+    titre_ar: "وَاسْتِخْلَافُهُ لِعُذْرٍ حَاضِرَهَا",
+    objectif: "Savoir qui choisir pour remplacer l'imam empêché le vendredi.",
+    matn: "وَاسْتِخْلَافُهُ لِعُذْرٍ حَاضِرَهَا",
+    regle_pratique: "Si l'imam est empêché pendant ou après le sermon, il est recommandé que son remplaçant soit un homme qui a assisté au sermon ; s'il n'y a pas assisté, la prière est tout de même valable.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Avec un remplaçant qui n'a pas assisté au sermon, « أَجْزَأَتْهُمْ » : la prière leur suffit (la Mudawwana, par al-Ḥaṭṭāb)."
+    },
+    explication: "Al-Ḥaṭṭāb renvoie à la Mudawwana. L'imam qui perd ses ablutions pendant le sermon ne le finit pas : il désigne quelqu'un qui y a assisté, et celui-ci termine. De même après le sermon, ou une fois la prière commencée. S'il part sans désigner personne, les fidèles ne prient pas chacun pour soi, « لَمْ يُصَلُّوا أَفْذَاذًا » : ils choisissent un remplaçant. La recommandation porte donc sur le choix de l'homme, dit al-Dardīr, et non sur le remplacement lui-même. Le remplaçant reprend le sermon là où il s'est arrêté, s'il le sait ; sinon, il recommence (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Mālik, la Mudawwana (par al-Ḥaṭṭāb)", avis: "Il préfère un homme qui a assisté au sermon ; à défaut, la prière est valable. Si un homme s'avance de lui-même, elle l'est aussi.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, par audition (par al-Ḥaṭṭāb)", avis: "On ne peut choisir ni un voyageur ni un esclave comme remplaçant le vendredi et à la fête.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "On le peut.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : choisir quelqu'un qui a assisté au sermon est « مَحَطُّ النَّدْبِ », l'objet de la recommandation (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : avoir assisté à une partie du sermon suffit pour être préféré.",
+      "Pour l'attente de l'imam dont l'empêchement est court, voir la fiche 11."
+    ],
+    divergences: [
+      "Point à comparer — le remplacement lui-même. Al-Dardīr : « وَإِلَّا فَأَصْلُ الِاسْتِخْلَافِ وَاجِبٌ », il est obligatoire. Al-Dasūqī, d'après al-Bunānī : pour l'imam, désigner est seulement recommandé ; s'il ne le fait pas, c'est obligatoire pour les fidèles."
+    ],
+    exemple: "Au milieu du second sermon, l'imam est pris d'un malaise et quitte la mosquée. Il désigne Ḥamza, assis au premier rang depuis le début, plutôt que son ami savant qui vient d'arriver. Ḥamza termine le sermon et dirige la prière.",
+    erreurs_frequentes: [
+      "Prier chacun pour soi parce que l'imam est parti sans rien dire.",
+      "Croire la prière nulle parce que le remplaçant est arrivé après le sermon."
+    ],
+    termes: [
+      { ar: "اِسْتِخْلَاف", translit: "istikhlâf", def: "Désigner quelqu'un pour poursuivre à la place de l'imam empêché." }
+    ],
+    quiz: [
+      { q: "Mise en situation : l'imam malade doit partir après le sermon. Qui désigne-t-il de préférence ?", choix: ["Un homme arrivé à l'instant", "Un voyageur de passage", "Personne, chacun prie seul", "Un homme qui a assisté au sermon"], bonne: 3, explication: "« يَسْتَخْلِفُ مَنْ شَهِدَهَا »." },
+      { q: "Il est parti sans désigner personne. Que font les fidèles ?", choix: ["Ils choisissent un remplaçant", "Ils prient chacun pour soi", "Ils rentrent chez eux", "Ils attendent le ʿaṣr"], bonne: 0, explication: "« وَيَسْتَخْلِفُونَ مَنْ يُتِمُّ بِهِمْ »." },
+      { q: "Le remplaçant n'avait pas assisté au sermon. Que vaut la prière ?", choix: ["Elle est nulle", "Elle vaut pour lui seul", "Elle est valable", "Il faut refaire le sermon"], bonne: 2, explication: "« مَنْ لَمْ يَشْهَدْهَا فَصَلَّى بِهِمْ أَجْزَأَتْهُمْ »." },
+      { q: "Où le remplaçant reprend-il le sermon interrompu ?", choix: ["Toujours au début", "Là où l'imam s'est arrêté, s'il le sait", "Au second sermon seulement", "Il ne le reprend pas"], bonne: 1, explication: "« مِنْ انْتِهَاءِ الْأَوَّلِ إنْ عُلِمَ وَإِلَّا ابْتَدَأَهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "172" },
+    alertes: [
+      "Dans la citation de la Mudawwana par al-Ḥaṭṭāb, les mots « وَإِنْ صَلَّوْا الْجُمُعَةَ وَإِنْ تَقَدَّمَ بِهِمْ رَجُلٌ » laissent une phrase inachevée : quelques mots semblent tombés ; al-Mawwāq (21611/680) ne les cite pas ; non utilisés (n° 1271, non résolu, non bloquant).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 382 (Shamela 21604, page 381) ; témoins : al-Kharashī et al-ʿAdawī (91/436–437) ; al-Mawwāq (21611/680 et 688) ; ʿUlaysh (21614/427)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-26b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 26,
+    titre: "Recommandé : réciter du Coran dans les deux sermons",
+    titre_ar: "وَقِرَاءَةٌ فِيهِمَا",
+    objectif: "Savoir dans quel sermon réciter du Coran, et quoi réciter.",
+    matn: "وَقِرَاءَةٌ فِيهِمَا",
+    regle_pratique: "Il est recommandé à l'imam de réciter un passage du Coran pendant le sermon, dans le premier plutôt que dans le second ; s'il ne le fait pas, le sermon reste valable.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Ashhab : « أَسَاءَ وَلَا شَيْءَ عَلَيْهِ », il a mal fait, mais rien ne lui incombe (par al-Mawwāq)."
+    },
+    explication: "Khalīl écrit « dans les deux ». Al-Dasūqī l'explique : dans l'ensemble des deux, car la récitation n'est recommandée que dans le premier ; ʿUlaysh le dit aussi. Que réciter ? Le Prophète ﷺ récitait dans son sermon les versets 70 et 71 de la sourate al-Aḥzāb, qui appellent à craindre Dieu et à parler avec droiture. Ibn Yūnus conseille une sourate entière parmi les courtes de la fin du Coran, « مِنْ قِصَارِ الْمُفَصَّلِ ».",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq et al-Dasūqī)", avis: "Réciter dans le premier sermon une sourate entière parmi les courtes.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Celui qui ne récite rien a mal fait, sans devoir quoi que ce soit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : recommandé (al-Dardīr), dans le premier sermon (al-Dasūqī, ʿUlaysh).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn al-ʿArabī, lui, exige la récitation : voir la fiche 12, où al-Ḥaṭṭāb le cite."
+    ],
+    divergences: [
+      "Point à comparer — le hadith. Al-Dardīr : le Prophète ﷺ récitait ces versets « فِيهِمَا », dans les deux sermons. Al-Dasūqī relève que les autres auteurs écrivent : dans le premier."
+    ],
+    exemple: "Un imam prêche sur la parole droite. Au milieu du premier sermon, il récite les versets 70 et 71 de la sourate al-Aḥzāb, puis les explique. Il n'en récite pas dans le second.",
+    erreurs_frequentes: [
+      "Croire le sermon nul s'il ne contient pas de Coran.",
+      "Remplacer tout le sermon par une longue récitation sans exhortation."
+    ],
+    termes: [
+      { ar: "قِصَارُ الْمُفَصَّلِ", translit: "qisârou l-moufassal", def: "Les sourates courtes de la dernière partie du Coran." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un imam veut réciter du Coran dans un seul des deux sermons. Lequel choisit-il ?", choix: ["Le second", "Peu importe", "Aucun, il récite après la prière", "Le premier"], bonne: 3, explication: "« لِأَنَّ الْقِرَاءَةَ إنَّمَا تُنْدَبُ فِي الْأُولَى »." },
+      { q: "Il a oublié de réciter. Que dit Ashhab ?", choix: ["Il refait le sermon", "Il a mal fait, mais rien ne lui incombe", "Il refait la prière", "Il se prosterne pour l'oubli"], bonne: 1, explication: "« فَإِنْ لَمْ يَفْعَلْ أَسَاءَ وَلَا شَيْءَ عَلَيْهِ »." },
+      { q: "Que conseille Ibn Yūnus de réciter ?", choix: ["Une sourate courte entière", "La plus longue sourate", "Un seul mot", "La Fâtiha trois fois"], bonne: 0, explication: "« سُورَةٍ تَامَّةٍ فِي الْأُولَى مِنْ قِصَارِ الْمُفَصَّلِ »." },
+      { q: "Quels versets le Prophète ﷺ récitait-il, d'après ces auteurs ?", choix: ["Al-Baqara, 1 et 2", "Al-Falaq en entier", "Al-Aḥzāb, 70 et 71", "Al-Kahf, 10"], bonne: 2, explication: "« لَا يَدَعُ أَنْ يَقْرَأَ فِي خُطْبَتِهِ » : les versets sont ceux d'al-Aḥzāb." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "382" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr. Al-Ḥaṭṭāb parle de la récitation sous un autre segment (fiche 12).",
+      "Le titre garde la lettre de Khalīl (« dans les deux sermons ») ; la règle pratique suit l'explication d'al-Dasūqī.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 382 (Shamela 21604, page 381) ; témoins : al-Kharashī (91/437) ; al-Mawwāq (21611/688) ; ʿUlaysh (21614/427)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-27",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 27,
+    titre: "Recommandé : finir le second par une demande de pardon",
+    titre_ar: "وَخَتْمُ الثَّانِيَةِ بِيَغْفِرُ اللَّهُ لَنَا وَلَكُمْ وَأَجْزَأَ اُذْكُرُوا اللَّهَ يَذْكُرْكُمْ",
+    objectif: "Connaître les formules par lesquelles l'imam termine le second sermon.",
+    matn: "وَخَتْمُ الثَّانِيَةِ بِيَغْفِرُ اللَّهُ لَنَا وَلَكُمْ وَأَجْزَأَ اُذْكُرُوا اللَّهَ يَذْكُرْكُمْ",
+    regle_pratique: "Il est recommandé à l'imam de terminer le second sermon par « Que Dieu nous pardonne, à nous et à vous » ; « Souvenez-vous de Dieu, Il se souviendra de vous » convient aussi, mais la première formule est meilleure.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Le mot de Khalīl, « et il suffit de dire… », pourrait faire croire que la seconde formule est à éviter. Al-Dasūqī corrige : « كُلٌّ مِنْهُمَا حَسَنٌ لَكِنَّ الْأَوَّلَ أَحْسَنُ », les deux sont bonnes, la première est meilleure. C'est ce que dit Mālik. Al-Ḥaṭṭāb cite Ibn ʿArafa, qui recommande de commencer le sermon par la louange à Dieu et de le finir par une demande de pardon, dans une formule voisine : « بِأَسْتَغْفِرُ اللَّهَ لِي وَلَكُمْ ».",
+    aqwal: [
+      { auteur: "Mālik, la Mudawwana (par al-Mawwāq)", avis: "L'usage de l'imam est de dire « Que Dieu nous pardonne, à nous et à vous » ; l'autre formule est bonne, « وَالْأَوَّلُ أَصْوَبُ », la première est plus juste.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Commencer par la louange et finir par la demande de pardon est recommandé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : les deux formules sont recommandées, la première davantage (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : finir par le verset 90 de la sourate an-Naḥl n'est pas demandé, d'après le texte de Khalīl. ʿUmar ibn ʿAbd al-ʿAzīz fut le premier à le faire, pour remplacer les insultes contre ʿAlī par lesquelles les Omeyyades finissaient leurs sermons ; l'usage de Médine était différent."
+    ],
+    divergences: [
+      "Point à comparer — le mot « il suffit ». Al-Dardīr : cela suffit pour obtenir la récompense du recommandé. Al-Dasūqī et al-Kharashī : le mot est mal choisi, car il laisse croire que la formule est à éviter."
+    ],
+    exemple: "À la fin du second sermon, l'imam dit : « Que Dieu nous pardonne, à nous et à vous », puis descend de la chaire pour la prière.",
+    erreurs_frequentes: [
+      "Croire que la formule est une condition du sermon.",
+      "Croire que la seconde formule est blâmable."
+    ],
+    termes: [
+      { ar: "اِسْتِغْفَار", translit: "istighfâr", def: "Demander pardon à Dieu." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un imam veut finir son second sermon de la meilleure façon. Que dit-il ?", choix: ["« Souvenez-vous de Dieu »", "« Que Dieu nous pardonne, à nous et à vous »", "« La prière est prête »", "« Au revoir »"], bonne: 1, explication: "« وَالْأَوَّلُ أَصْوَبُ » (Mālik)." },
+      { q: "Que vaut l'autre formule, selon al-Dasūqī ?", choix: ["Elle est déconseillée", "Elle annule le sermon", "Elle est bonne, mais moins", "Elle est obligatoire"], bonne: 2, explication: "« كُلٌّ مِنْهُمَا حَسَنٌ لَكِنَّ الْأَوَّلَ أَحْسَنُ »." },
+      { q: "Qui finit le premier son sermon par le verset « Dieu ordonne la justice » ?", choix: ["Mālik", "Le Prophète ﷺ", "Khalīl", "ʿUmar ibn ʿAbd al-ʿAzīz"], bonne: 3, explication: "« بَدَلًا عَمَّا كَانَ يَخْتِمُ بِهِ بَنُو أُمَيَّةَ »." },
+      { q: "Par quoi commencer le sermon, selon Ibn ʿArafa ?", choix: ["Par la louange à Dieu", "Par une demande de pardon", "Par un poème", "Par les nouvelles du jour"], bonne: 0, explication: "« وَيُسْتَحَبُّ بَدْؤُهَا بِالْحَمْدِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "172" },
+    alertes: [
+      "Texte : al-Dardīr porte « وَخَتَمَ الثَّانِيَةَ » ; leçon de Mawāhib et d'al-Kharashī gardée (n° 1249).",
+      "Corrigé : al-Dasūqī porte « دُونَ الْأَوَّلِ فِي الْفَصْلِ » ; al-Kharashī (91/437) a « دُونَ الْأَوَّلِ فِي الْفَضْلِ », en mérite (n° 1270).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 382 (Shamela 21604, page 381) ; témoins : al-Kharashī (91/437) ; al-Mawwāq (21611/688) ; ʿUlaysh (21614/427–428)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-28",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 28,
+    titre: "Recommandé : s'appuyer sur un arc ou un bâton",
+    titre_ar: "وَتَوَكُّؤٌ عَلَى كَقَوْسٍ",
+    objectif: "Savoir pourquoi l'imam tient un bâton pendant le sermon.",
+    matn: "وَتَوَكُّؤٌ عَلَى كَقَوْسٍ",
+    regle_pratique: "Il est recommandé à l'imam de s'appuyer, pendant le sermon, sur un bâton tenu dans la main droite ; un arc ou une épée peuvent en tenir lieu, mais le bâton est préférable.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Khalīl cite l'arc ; al-Kharashī aurait préféré qu'il cite le bâton, car c'est le mot de la Mudawwana. Al-Dardīr confirme que le bâton vaut mieux que l'arc et l'épée. À quoi sert-il ? « خَوْفَ الْعَبَثِ » : à occuper la main, pour que l'imam ne joue pas avec sa barbe ou autre chose. On prend un bâton distinct de la rampe de la chaire : on ne peut pas lâcher un bâton sans qu'il tombe, alors qu'on lâche une rampe (al-Kharashī). Al-Ḥaṭṭāb ajoute que l'imam se tient de préférence sur une chaire, près du mihrab.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, deux transmissions (Ibn ʿArafa, par al-Ḥaṭṭāb)", avis: "S'appuyer sur un bâton de la main droite est recommandé, selon la transmission répandue ; l'autre, qui ne le recommande pas, est isolée.", statut: "mashhur" },
+      { auteur: "Ibn Wahb et Ibn Ziyād (par al-Ḥaṭṭāb)", avis: "Deux transmissions sur l'arc : il remplace le bâton dans tous les cas, ou en voyage seulement.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "« وَالْقَوْسُ كَالْعَصَا » : l'arc vaut le bâton.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : recommandé ; le bâton est préférable à l'arc et à l'épée, « وَهِيَ أَوْلَى مِنْهُمَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn ʿArafa : celui qui prêche sans chaire se place à droite ou à gauche du mihrab. Ibn Rushd préfère la droite s'il tient un bâton, la gauche sinon.",
+      "Al-Ḥaṭṭāb rapporte, d'une audition d'Ibn al-Qāsim, que Mālik blâmait l'appel lancé juste devant l'imam le vendredi : « لِأَنَّهُ بِدْعَةٌ », une nouveauté introduite par Hishām ibn ʿAbd al-Malik.",
+      "Al-Kharashī : s'appuyer ainsi est un usage ancien, que le Prophète ﷺ et ses successeurs ont suivi."
+    ],
+    divergences: [
+      "Point à comparer — l'arc. Al-Dardīr et al-Kharashī : le bâton d'abord. Ibn Ḥabīb : l'un vaut l'autre.",
+      "Point à comparer — l'appel lancé devant l'imam. Al-Ḥaṭṭāb rapporte ici que Mālik le blâmait. At-Tawḍīḥ (Shamela 14442, page 565) cite aussi des auteurs pour qui c'est l'appel d'origine du vendredi. Al-Dasūqī (fiche 22b) le décrit comme l'usage de son temps."
+    ],
+    exemple: "Un imam a l'habitude de frotter sa barbe en parlant. Il prend un bâton dans la main droite pendant le sermon : sa main est occupée, et l'attention des fidèles reste sur ses paroles.",
+    erreurs_frequentes: [
+      "Voir dans le bâton une condition du sermon.",
+      "Croire que s'appuyer sur la rampe de la chaire revient au même."
+    ],
+    termes: [
+      { ar: "تَوَكُّؤ", translit: "tawakkou'", def: "Le fait de s'appuyer sur un bâton ou un objet semblable." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un imam dispose d'un bâton et d'une épée d'ornement. Que prend-il de préférence ?", choix: ["L'épée", "Rien, c'est déconseillé", "Le bâton", "L'épée et le bâton ensemble"], bonne: 2, explication: "« وَهِيَ أَوْلَى مِنْهُمَا » : il s'agit du bâton." },
+      { q: "À quoi sert le bâton ?", choix: ["À empêcher la main de jouer", "À désigner les retardataires", "À frapper le sol", "À marquer la qibla"], bonne: 0, explication: "« شَغْلًا عَنْ مَسِّ اللِّحْيَةِ » (al-Mawwāq)." },
+      { q: "Pourquoi ne pas se contenter de la rampe de la chaire ?", choix: ["Elle est trop froide", "On peut la lâcher sans qu'elle tombe", "Elle appartient à la mosquée", "Elle est à gauche"], bonne: 1, explication: "« بِخِلَافِ عُودِ الْمِنْبَرِ »." },
+      { q: "Dans quelle main le tient-on ?", choix: ["La gauche", "L'une puis l'autre", "Celle que l'on veut", "La droite"], bonne: 3, explication: "« عَلَى عَصًا بِيَمِينِهِ خَوْفَ الْعَبَثِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "172" },
+    alertes: [
+      "Corrigé : Mawāhib porte « أَوْ بِالسَّيْفِ فَقَطْ » dans la citation d'Ibn ʿArafa ; al-Mukhtaṣar al-fiqhī (Shamela 16968, page 321) a « أو بالسفر فقط », en voyage seulement (n° 1272).",
+      "La remarque d'al-Ḥaṭṭāb sur l'appel est placée sous ce segment dans l'édition ; elle est rapportée sans être tranchée, car les pages lues d'al-Dardīr et d'al-Dasūqī n'en discutent pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 382–383 (Shamela 21604, pages 381–382) ; témoins : al-Kharashī (91/437) ; al-Mawwāq (21611/688–689) ; ʿUlaysh (21614/428)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-203 */
 ]);
