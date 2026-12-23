@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 37 — v37.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 37 — v37.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : fin du faṣl sal-01-14 (le remplacement de l'imām) et synthèse du faṣl ; début du faṣl sal-01-15 (la prière du voyageur).
@@ -9,7 +9,9 @@
            al-Dardīr / al-Dasūqī, t. 1, p. 358–360) (2026-12-20) ; n° 1217, 1218 ; témoins : al-Kharashī et al-ʿAdawī (91/410–412),
            al-Mawwāq (21611/643–649).
    v37.2 : unité 186 — sal-01-15-07 à -12 (Mawāhib, t. 2, p. 144–145 ; al-Dardīr / al-Dasūqī, t. 1, p. 360–361) (2026-12-20) ;
-           n° 1219 ; témoins : al-Kharashī et al-ʿAdawī (91/412–413), al-Mawwāq (21611/649–652). */
+           n° 1219 ; témoins : al-Kharashī et al-ʿAdawī (91/412–413), al-Mawwāq (21611/649–652).
+   v37.3 : unité 187 — sal-01-15-13 à -16b (Mawāhib, t. 2, p. 145–147 ; al-Dardīr / al-Dasūqī, t. 1, p. 361–362) (2026-12-23) ;
+           n° 1220 ; témoins : al-Kharashī et al-ʿAdawī (91/413–414), al-Mawwāq (21611/652–654). */
 App.data.ajouterFiches([
   /* Unité 183 */
   {
@@ -940,5 +942,323 @@ App.data.ajouterFiches([
     ],
     verification: "verifie"
   }
-  /* FIN-UNITE-186 */
+  /* FIN-UNITE-186 */,
+  /* Unité 187 */
+  {
+    id: "sal-01-15-13",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 13,
+    titre: "Au retour : jusqu'au lieu où il a commencé à raccourcir",
+    titre_ar: "إلَى مَحِلِّ الْبَدْءِ",
+    objectif: "Savoir jusqu'où le voyageur raccourcit en arrivant à destination et en rentrant chez lui.",
+    matn: "إلَى مَحِلِّ الْبَدْءِ",
+    regle_pratique: "Le voyageur raccourcit jusqu'au lieu qui correspond à celui où l'on commence à raccourcir (les jardins habités d'une ville, le campement, etc.) ; pour le retour chez soi, la Mudawwana le fait raccourcir jusqu'à entrer dans sa ville ou en être tout proche (moins d'un mille), et al-Dasūqī retient cette règle, alors qu'al-Dardīr applique aussi au retour la limite du départ.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas l'effet d'une erreur sur la fin du raccourcissement."
+    },
+    explication: "Al-Ḥaṭṭāb : la même formule est chez Ibn al-Ḥājib, et at-Tawḍīḥ dit « إنَّهُ مُخَالِفٌ لِظَاهِرِ الرِّسَالَةِ وَالْمُدَوَّنَةِ ». Il cite Ibn ʿArafa : selon la Mudawwana, au retour, il raccourcit « وَلَوْ عَلَى مِيلٍ مِنْهَا حَتَّى يَدْخُلَهَا أَوْ قَرُبَهَا ». Il comprend Khalīl ainsi : « وَالظَّاهِرُ أَنَّ الْمُرَادَ بِقَوْلِهِمْ إلَى مَحِلِّ الْبَدْءِ أَنَّ الْمُسَافِرَ يَقْصُرُ فَإِذَا وَصَلَ إلَى الْبَلَدِ الَّتِي هِيَ مُنْتَهَى سَفَرِهِ أَتَمَّ فِي الْمَوْضِعِ الَّذِي لَوْ سَافَرَ مِنْهَا كَانَ مَحِلًّا لِابْتِدَاءِ الْقَصْرِ ». Al-Dardīr : « أَيْ جِنْسِهِ فَيَصْدُقُ بِعَوْدِهِ لِمَا قَصَرَ مِنْهُ وَبِدُخُولِهِ لِبَلَدٍ أُخْرَى ». Al-Dasūqī et al-Kharashī préfèrent lire Khalīl sur l'arrivée à destination seulement, et suivre la Mudawwana pour le retour ; al-Dasūqī dit de la lecture d'al-Dardīr qu'elle suit, pour le retour, un avis faible, « وَهُوَ قَوْلُ ابْنِ بَشِيرٍ وَابْنِ الْحَاجِبِ لَا عَلَى كَلَامِ الْمُدَوَّنَةِ ».",
+    aqwal: [
+      { auteur: "Al-Mudawwana (par Ibn ʿArafa, cité par al-Ḥaṭṭāb)", avis: "Au retour, il raccourcit jusqu'à entrer dans sa ville ou en être proche, même à un mille d'elle.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (samāʿ, par Ibn ʿArafa)", avis: "De même pour celui qui s'arrête à un mille jusqu'à la nuit, à cause de la foule qui entre de jour : « مَنْ أَقَامَ عَلَى مِيلٍ حَتَّى اللَّيْلِ لِكَثْرَةِ دُخُولِهَا نَهَارًا ».", statut: "qawl" },
+      { auteur: "Ashhab (samāʿ rapporté par al-Shaykh, par Ibn ʿArafa)", avis: "« مَنْ قَرُبَ بِمِيلٍ وَنَحْوِهِ أَتَمَّ » ; Ibn ʿArafa : « وَلَمْ أَجِدْ فِي الْعُتْبِيَّةِ ».", statut: "qawl" },
+      { auteur: "Al-Qāḍī et le rapport des deux frères (par Ibn ʿArafa)", avis: "Le raccourcissement finit là où il a commencé : « مَبْدَؤُهُ مُنْتَهَاهُ » ; al-Mawwāq : Ibn Bashīr et Ibn Rushd (al-Muqaddimāt) s'en tiennent à cet avis.", statut: "qawl" },
+      { auteur: "Al-Majmūʿa (par al-Shaykh et al-Bājī, cités par Ibn ʿArafa)", avis: "« حَتَّى يَدْخُلَ أَهْلَهُ » ; autre rapport : « حَتَّى يَدْخُلَ مَنْزِلَهُ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour l'arrivée à destination : il complète une fois atteint le lieu où, en partant de cette ville, on commencerait à raccourcir (al-Dardīr, al-Dasūqī, al-Kharashī). Pour le retour chez soi, al-Dardīr applique la même limite ; al-Dasūqī et al-Kharashī retiennent la Mudawwana (entrer dans sa ville ou en approcher à moins d'un mille) : voir les divergences.",
+    tarjih_hattab: "Khalīl vise l'arrivée à destination : « أَتَمَّ فِي الْمَوْضِعِ الَّذِي لَوْ سَافَرَ مِنْهَا كَانَ مَحِلًّا لِابْتِدَاءِ الْقَصْرِ », ce qu'il tire aussi d'Ibn Bashīr.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb (farʿ, d'après al-Nawādir, al-Majmūʿa) : ʿAbd al-Malik et Saḥnūn disent de l'habitant des huttes parti au ḥajj, qui trouve à son retour que sa famille a déménagé : « فَلْيُتِمَّ مِنْ مَوْضِعٍ تَرَكَهُمْ بِهِ إلَى مَوْضِعٍ سَارُوا إلَيْهِ إلَّا أَنْ يَكُونَ بَيْنَهُمَا أَرْبَعَةُ بُرُدٍ ».",
+      "Al-Dasūqī et al-ʿAdawī, sur « حَتَّى يَدْخُلَ الْبُيُوتَ أَوْ قُرْبَهَا » : « وَالْمُرَادُ بِالْقُرْبِ أَقَلُّ مِنْ مِيلٍ ». Trois réponses sont données au fait que l'entrée suppose déjà la proximité : les deux mots disent la même chose ; « entrer » vise celui qui continue sa route, « approcher » celui qui fait halte dehors ; ou ce sont deux avis.",
+      "Al-Dasūqī : si ce sont deux avis, celui qui s'arrête à moins d'un mille, doit encore le ʿaṣr et n'entre qu'après le coucher du soleil, « فَعَلَى الْأَوَّلِ يُصَلِّي الْعَصْرَ سَفَرِيَّةً وَعَلَى الثَّانِي حَضَرِيَّةً ». Al-ʿAdawī (d'après ʿAbq) : entrer dans les jardins habités rattachés à la ville vaut comme entrer dans la ville."
+    ],
+    divergences: [
+      "Point à comparer — la fin du raccourcissement au retour. Al-Dardīr : le lieu où l'on a commencé à raccourcir ; al-Dasūqī et al-Kharashī : selon la Mudawwana, jusqu'à entrer dans sa ville ou en approcher (al-Kharashī : lire Khalīl sur l'arrivée seulement « لِئَلَّا يَكُونَ مَاشِيًا عَلَى الْقَوْلِ الضَّعِيفِ »).",
+      "Point à comparer — la lecture de Khalīl. Al-Ḥaṭṭāb, al-Dasūqī (« وَأَجَابَ بَعْضُهُمْ ») et al-Kharashī : Khalīl parle de l'arrivée à destination ; al-Dardīr : de l'arrivée et du retour."
+    ],
+    exemple: "Rachid rentre d'un long voyage. Selon la Mudawwana, retenue par al-Dasūqī, il prie encore en voyageur jusqu'à entrer dans sa ville ou en être à moins d'un mille ; selon al-Dardīr, il prie en entier dès qu'il a repassé les jardins habités de sa ville.",
+    erreurs_frequentes: [
+      "Continuer à raccourcir une fois arrivé dans la ville où l'on va s'installer.",
+      "Croire que la formule de Khalīl règle sans discussion le retour chez soi : les commentateurs divergent."
+    ],
+    termes: [
+      { ar: "مَحَلُّ الْبَدْءِ", translit: "mahallou l-bad'", def: "Le lieu où l'on commence à raccourcir en quittant une ville ; Khalīl en fait aussi la limite où l'on cesse de raccourcir." },
+      { ar: "أَهْلُ الْخُصُوصِ", translit: "ahlou l-khousoûs", def: "Les habitants des huttes (pluriel de خُصّ) ; leur demeure se déplace avec eux." }
+    ],
+    quiz: [
+      { q: "Selon la formule de Khalīl, jusqu'où le voyageur raccourcit-il ?", choix: ["Jusqu'à la fin de la journée", "Jusqu'à sa maison exactement", "Jusqu'au lieu qui correspond à celui où l'on commence à raccourcir", "Jusqu'à trois milles de la ville"], bonne: 2, explication: "« إلَى مَحِلِّ الْبَدْءِ » : al-Dardīr, « أَيْ جِنْسِهِ »." },
+      { q: "Selon la Mudawwana, jusqu'où raccourcit celui qui rentre chez lui ?", choix: ["Jusqu'à entrer dans sa ville ou en être tout proche", "Jusqu'à trois milles de sa ville", "Jusqu'au dernier relais", "Jusqu'à mi-chemin"], bonne: 0, explication: "« حَتَّى يَدْخُلَهَا أَوْ قَرُبَهَا »." },
+      { q: "Mise en situation : Malik, de retour, fait halte à moins d'un mille de sa ville ; le soleil se couche avant qu'il n'entre, et il doit encore le ʿaṣr. Si « أَوْ قُرْبَهَا » est un second avis, comment le prie-t-il selon ce second avis ?", choix: ["En voyageur, à deux rakʿa", "Il ne le prie pas", "En deux fois", "Comme chez lui, à quatre rakʿa"], bonne: 3, explication: "« وَعَلَى الثَّانِي حَضَرِيَّةً »." },
+      { q: "Mise en situation : Sami, qui vit dans une hutte, rentre du ḥajj et trouve que sa famille a déménagé à deux barīd. Que fait-il entre les deux lieux, d'après ʿAbd al-Malik et Saḥnūn ?", choix: ["Il raccourcit", "Il complète", "Il raccourcit la moitié du chemin", "Il refait ses prières"], bonne: 1, explication: "« فَلْيُتِمَّ مِنْ مَوْضِعٍ تَرَكَهُمْ بِهِ إلَى مَوْضِعٍ سَارُوا إلَيْهِ إلَّا أَنْ يَكُونَ بَيْنَهُمَا أَرْبَعَةُ بُرُدٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "145" },
+    alertes: [
+      "Texte : al-Dardīr et al-Kharashī lisent « مَحَلِّ » ; le matn garde la leçon du « ص », « مَحِلِّ » (n° 1215).",
+      "Qualification : « sunna » (le raccourcissement), nature « autre » : le segment dit où le raccourcissement prend fin.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 361 (Shamela 21604, page 360) ; témoins : al-Kharashī et al-ʿAdawī (91/413) ; al-Mawwāq (21611/652)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-13b",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 13,
+    titre: "Pas en dessous de la distance",
+    titre_ar: "لَا أَقَلَّ",
+    objectif: "Savoir qu'il est interdit de raccourcir pour moins de quatre barīd, et ce que vaut la prière raccourcie dans ce cas.",
+    matn: "لَا أَقَلَّ",
+    regle_pratique: "Il est interdit de raccourcir pour un voyage de moins de quatre barīd ; si on l'a fait, la prière est nulle pour trente-cinq milles ou moins, valable sans reprise de quarante à quarante-huit milles, et valable aussi sans reprise entre les deux, selon l'avis retenu.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Al-Dardīr : « وَتَبْطُلُ فِي خَمْسَةٍ وَثَلَاثِينَ مِيلًا وَصَحَّتْ فِي أَرْبَعِينَ إلَى ثَمَانِيَةٍ وَأَرْبَعِينَ وَلَا إعَادَةَ قَطْعًا وَإِنْ حَرُمَ وَتَصِحُّ فِيمَا بَيْنَهُمَا عَلَى الْمُعْتَمَدِ وَلَا إعَادَةَ »."
+    },
+    explication: "Al-Dardīr : « لَا أَقَلَّ » signifie « مِنْ أَرْبَعَةِ بُرُدٍ فَلَا يَقْصُرُ أَيْ يَحْرُمُ » ; Khalīl le dit, bien que ce soit déjà compris, « لِيُرَتِّبَ عَلَيْهِ قَوْلَهُ (إلَّا كَمَكِّيٍّ) ». Al-Dasūqī : « أَيْ وَلَيْسَ الْمُرَادُ مَا يُعْطِيهِ ظَاهِرُهُ مِنْ أَنَّهُ لَا يُسَنُّ الْقَصْرُ » ; « اعْلَمْ أَنَّ الْقَصْرَ فِيمَا دُونَ أَرْبَعَةِ بُرُدٍ مَمْنُوعٌ اتِّفَاقًا وَالنِّزَاعُ إنَّمَا هُوَ فِيمَا بَعْدَ الْوُقُوعِ ». Al-Kharashī : « أَيْ لَا يُبَاحُ الْقَصْرُ فِي مَسَافَةٍ أَقَلَّ مِنْ أَرْبَعَةِ بُرُدٍ », et il cite le détail d'Ibn Rushd sur la reprise.",
+    aqwal: [
+      { auteur: "Avis retenu (al-Dardīr ; al-ʿAdawī)", avis: "Entre trente-six et quarante milles, la prière raccourcie est valable sans reprise ; al-ʿAdawī : « وَالرَّاجِحُ عَدَمُ الْإِعَادَةِ كَمَا هُوَ مُفَادُ الْحَطَّابِ وتت ».", statut: "rajih" },
+      { auteur: "Avis rapporté sans attribution (al-Dardīr)", avis: "Dans cet intervalle, « وَقِيلَ يُعِيدُ فِي الْوَقْتِ ».", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Kharashī)", avis: "« لَا إعَادَةَ عَلَى مَنْ قَصَرَ فِيمَا بَيْنَ ثَمَانِيَةٍ وَأَرْبَعِينَ إلَى أَرْبَعِينَ » ; entre quarante et trente-six milles, deux avis ; en dessous de trente-six, reprise à jamais.", statut: "non_precise" },
+      { auteur: "Al-Shaykh Sālim (par al-ʿAdawī)", avis: "« الْمَذْهَبُ أَنَّ الْأَرْبَعَةَ بُرُدٍ تَحْدِيدٌ فَلَا يَجُوزُ الْإِقْدَامُ عَلَى الْقَصْرِ فِيمَا دُونَهَا ».", statut: "non_precise" },
+      { auteur: "Avis rapportés sans attribution (par al-ʿAdawī)", avis: "Contre le mashhūr des quatre barīd : « فَقِيلَ اثْنَانِ وَأَرْبَعُونَ مِيلًا وَقِيلَ أَرْبَعُونَ مِيلًا وَقِيلَ خَمْسَةٌ وَأَرْبَعُونَ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : raccourcir pour moins de quatre barīd est interdit ; la prière est nulle pour trente-cinq milles ou moins, valable sans reprise au-delà (al-Dardīr : « وَتَصِحُّ فِيمَا بَيْنَهُمَا عَلَى الْمُعْتَمَدِ وَلَا إعَادَةَ »).",
+    tarjih_hattab: "Sous « أَرْبَعَةَ بُرُدٍ » (fiche 02) : à trente-six milles, pas de reprise, « فَيَكُونُ هُوَ الرَّاجِحُ » ; al-ʿAdawī s'appuie sur lui.",
+    tanbihat: [
+      "Al-Dasūqī : pour le jeûne, la divergence sur la reprise ne s'applique pas : « بَلْ مَتَى كَانَتْ الْمَسَافَةُ أَقَلَّ مِنْ أَرْبَعَةِ بُرُدٍ وَأَفْطَرَ لَزِمَتْهُ الْكَفَّارَةُ مَا لَمْ يَكُنْ مُتَأَوِّلًا ».",
+      "Voir la fiche 02 pour les avis rapportés par al-Ḥaṭṭāb (la Mudawwana, Samāʿ Ashhab, Yaḥyā b. ʿUmar, Ibn Rushd, Ibn al-Qāsim)."
+    ],
+    divergences: [
+      "Point à comparer — la prière raccourcie à trente-six milles : nulle, à refaire à jamais (Yaḥyā b. ʿUmar ; at-Tawḍīḥ, fiche 02) ; valable sans reprise (al-Dardīr, avis retenu ; al-Ḥaṭṭāb)."
+    ],
+    exemple: "Karim a raccourci ses prières pour un trajet de trente milles : ces prières sont nulles et il les refait. Pour un trajet de quarante-deux milles, il a eu tort de raccourcir, mais ses prières sont valables et il n'a rien à refaire.",
+    erreurs_frequentes: [
+      "Croire que raccourcir pour moins de quatre barīd est seulement « non recommandé » : c'est interdit.",
+      "Croire que toute prière raccourcie en deçà de la distance est nulle : seulement pour trente-cinq milles ou moins."
+    ],
+    termes: [
+      { ar: "الإِعَادَةُ أَبَدًا", translit: "al-iʿâdatou abadan", def: "Refaire la prière même après la fin de son temps." }
+    ],
+    quiz: [
+      { q: "Raccourcir pour un trajet de moins de quatre barīd est…", choix: ["interdit", "recommandé", "permis", "sunna"], bonne: 0, explication: "« فَلَا يَقْصُرُ أَيْ يَحْرُمُ »." },
+      { q: "Mise en situation : Hamza a raccourci pour un trajet de trente milles. Que dit al-Dardīr ?", choix: ["Sa prière est valable", "Il fait la prosternation d'oubli", "Sa prière est nulle", "Il refait seulement dans le temps"], bonne: 2, explication: "« وَتَبْطُلُ فِي خَمْسَةٍ وَثَلَاثِينَ مِيلًا »." },
+      { q: "Mise en situation : Hamza a raccourci pour quarante-quatre milles. Que dit al-Dardīr ?", choix: ["Sa prière est nulle", "Elle est valable, il a mal agi, et il n'a rien à refaire", "Il refait dans le temps", "Il refait à jamais"], bonne: 1, explication: "« وَصَحَّتْ فِي أَرْبَعِينَ إلَى ثَمَانِيَةٍ وَأَرْبَعِينَ وَلَا إعَادَةَ قَطْعًا وَإِنْ حَرُمَ »." },
+      { q: "Et pour trente-huit milles, selon l'avis retenu par al-Dardīr ?", choix: ["Prière nulle", "Reprise à jamais", "Reprise obligatoire dans le temps", "Prière valable, sans reprise"], bonne: 3, explication: "« وَتَصِحُّ فِيمَا بَيْنَهُمَا عَلَى الْمُعْتَمَدِ وَلَا إعَادَةَ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "361" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb en traite toutefois sous « أَرْبَعَةَ بُرُدٍ » (fiche 02 ; t. 2, p. 140–141) (n° 1164).",
+      "Qualification : « haram » d'après al-Dardīr (« أَيْ يَحْرُمُ ») ; nature « autre ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 361 (Shamela 21604, page 360) ; témoins : al-Kharashī et al-ʿAdawī (91/413) ; al-Mawwāq (21611/652)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-14",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 14,
+    titre: "Sauf le Mecquois et ses semblables, à l'aller vers ʿArafa et au retour",
+    titre_ar: "إلَّا كَمَكِّيٍّ فِي خُرُوجِهِ لِعَرَفَةَ وَرُجُوعِهِ",
+    objectif: "Savoir que le pèlerin habitant La Mecque ou les lieux du ḥajj raccourcit pendant les rites, malgré la courte distance.",
+    matn: "إلَّا كَمَكِّيٍّ فِي خُرُوجِهِ لِعَرَفَةَ وَرُجُوعِهِ",
+    regle_pratique: "Le pèlerin habitant La Mecque (et de même l'habitant de Minā, de Muzdalifa ou d'al-Muḥaṣṣab) raccourcit, par sunna, en allant à ʿArafa et en revenant, bien que la distance soit courte ; mais chacun prie en entier dans son propre lieu.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Al-Ḥaṭṭāb : « يَعْنِي أَنَّ الْمَكِّيَّ وَمَنْ كَانَ فِي حُكْمِهِ مِنْ الْمُقِيمِينَ فِي مَكَّةَ يَقْصُرُونَ فِي خُرُوجِهِمْ لِعَرَفَةَ وَرُجُوعِهِمْ لِلسُّنَّةِ، وَإِنْ لَمْ يَكُنْ فِي ذَلِكَ مَسَافَةُ الْقَصْرِ ». Arrivé à Minā, il raccourcit « بِلَا خِلَافٍ فِي الْمَذْهَبِ », de même à ʿArafa, à Muzdalifa et au retour à Minā, « إلَّا أَهْلَ كُلِّ مَحِلٍّ فَإِنَّهُمْ لَا يَقْصُرُونَ فِي مَحِلِّهِمْ ». Al-Dardīr : « إلَّا كَمَكِّيٍّ » englobe l'habitant de Minā, de Muzdalifa et d'al-Muḥaṣṣab, « فَإِنَّهُ يُسَنُّ لَهُ الْقَصْرُ » à l'aller et au retour ; il précise le retour : « حَيْثُ بَقِيَ عَلَيْهِ عَمَلٌ مِنْ النُّسُكِ بِغَيْرِهَا وَإِلَّا أَتَمَّ حَالَ رُجُوعِهِ ». Ibn Rushd (par al-Mawwāq) : « قَصْرُ الْمَكِّيِّ لِلسُّنَّةِ وَلَا يَتَعَدَّى بِالسُّنَّةِ مَحَلَّهَا إذَا لَمْ تُوَافِقْ الْأُصُولَ ».",
+    aqwal: [
+      { auteur: "Mālik et Sanad (par al-Ḥaṭṭāb)", avis: "Si l'heure de la prière arrive avant Minā : Mālik s'est abstenu (« أَنَّ مَالِكًا وَقَفَ فِي ذَلِكَ ») ; Sanad : « وَالْأَحْسَنُ أَنْ يَقْصُرَ ».", statut: "qawl" },
+      { auteur: "Mālik et Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "Au départ de Minā le quatrième jour, pour al-Muḥaṣṣab ou en route : deux avis ; « رَجَعَ مَالِكٌ إلَى الْقَصْرِ وَإِلَيْهِ رَجَعَ اخْتِيَارُ ابْنِ الْقَاسِمِ ».", statut: "non_precise" },
+      { auteur: "Al-Burzulī (par al-Ḥaṭṭāb)", avis: "L'avis de Mālik n'a varié que pour le retour à La Mecque, après le ḥajj, de celui qui veut y rester ou en est habitant.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "« وَيَقْصُرُ كُلُّ حَاجٍّ حَتَّى الْمَكِّيِّ إلَّا الْمَنْوِيَّ وَالْعُرْفِيَّ بِمَحَلِّهِمَا ».", statut: "non_precise" },
+      { auteur: "Al-Zarqānī, et al-Bājī par Ibn ʿArafa (par al-Dasūqī)", avis: "L'habitant de ʿArafa ne raccourcit pas en la quittant pour les rites.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : sunna de raccourcir pour le Mecquois, l'habitant de Minā, de Muzdalifa et d'al-Muḥaṣṣab à l'aller vers ʿArafa et au retour ; l'habitant de ʿArafa fait de même (al-Dardīr : « وَالْمُعْتَمَدُ أَنَّهُ كَالْمَكِّيِّ ») ; chacun complète dans son lieu.",
+    tarjih_hattab: "Le sens apparent de « وَرُجُوعِهِ » est que Khalīl suit l'avis auquel Mālik est revenu : « وَظَاهِرُ قَوْلِ الْمُصَنِّفِ وَرُجُوعِهِ أَنَّهُ مَشَى عَلَيْهِ أَعْنِي الْقَوْلَ الْمَرْجُوعَ إلَيْهِ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb : « هَذَا كُلُّهُ فِي حَقِّ مَنْ لَمْ يَثْبُتْ لَهُ حُكْمُ السَّفَرِ ». Celui qui arrive moins de quatre jours avant le départ au ḥajj, sans vouloir rester quatre jours après, est voyageur partout. L'habitant de La Mecque qui veut partir après le ḥajj : s'il ne veut pas y rester du tout, il est voyageur ; s'il veut y rester un ou deux jours, Sanad rapporte de Nāfiʿ, d'après Mālik, « أَنَّهُ يُتِمُّ ». Celui qui veut rester quatre jours ou plus après le ḥajj : divergence ; al-Lakhmī le tient pour voyageur jusqu'à son retour.",
+      "Al-Ḥaṭṭāb renvoie à sa Ḥāshiya sur les Manāsik et au chapitre du ḥajj pour la suite.",
+      "Al-Dasūqī : pour ces pèlerins, « أَيْ وَلَا يُشْتَرَطُ مُجَاوَزَةُ الْبَسَاتِينِ ».",
+      "Al-Mawwāq (d'après al-Bājī) : les actes du ḥajj demandent plus d'un jour et d'une nuit, en passant d'un lieu à l'autre."
+    ],
+    divergences: [
+      "Point à comparer — le retour sans rite restant hors de chez soi. Al-Dardīr et al-Kharashī : il complète (ainsi l'habitant de Minā qui rentre après le ṭawāf al-ifāḍa) ; Bn (par al-Dasūqī) : « فَفِيهِ نَظَرٌ بَلْ يَقْصُرُ فِي رُجُوعِهِ لِبَلَدِهِ مُطْلَقًا », selon l'avis auquel Mālik est revenu, comme chez al-Ḥaṭṭāb.",
+      "Point à comparer — l'habitant de ʿArafa : il raccourcit (al-Dardīr ; at-Tawḍīḥ ; ʿIyāḍ d'après Mālik ; al-Kharashī) ; il ne raccourcit pas (al-Zarqānī ; al-Bājī)."
+    ],
+    exemple: "Abdallah habite La Mecque et fait le ḥajj : il raccourcit à Minā, à ʿArafa et à Muzdalifa, à l'aller comme au retour, bien que ces lieux soient proches. Son ami habitant de Minā prie en entier tant qu'il est à Minā.",
+    erreurs_frequentes: [
+      "Croire que le Mecquois prie en entier pendant le ḥajj parce que la distance est courte.",
+      "Raccourcir dans son propre lieu : l'habitant de Minā complète à Minā, celui de Muzdalifa à Muzdalifa."
+    ],
+    termes: [
+      { ar: "مَكِّيّ", translit: "makkiyy", def: "Habitant de La Mecque." },
+      { ar: "نُسُك", translit: "nousouk", def: "Les rites du pèlerinage." }
+    ],
+    quiz: [
+      { q: "Pourquoi le Mecquois raccourcit-il en allant à ʿArafa, alors que la distance est courte ?", choix: ["Parce que la distance réelle dépasse quatre barīd", "Parce qu'il est malade", "Par sunna, propre au pèlerinage", "Parce qu'il voyage en groupe"], bonne: 2, explication: "« يَقْصُرُونَ فِي خُرُوجِهِمْ لِعَرَفَةَ وَرُجُوعِهِمْ لِلسُّنَّةِ »." },
+      { q: "Mise en situation : Bilal habite Minā ; pendant le ḥajj, il est à Minā. Raccourcit-il ?", choix: ["Oui", "Non, il complète dans son lieu", "Seulement le ʿaṣr", "Oui, s'il vient de ʿArafa"], bonne: 1, explication: "« إلَّا أَهْلَ كُلِّ مَحِلٍّ فَإِنَّهُمْ لَا يَقْصُرُونَ فِي مَحِلِّهِمْ »." },
+      { q: "L'habitant de ʿArafa raccourcit-il quand il la quitte pour les rites, selon l'avis retenu par al-Dardīr ?", choix: ["Non, jamais", "Seulement à Muzdalifa", "Seulement à La Mecque", "Oui, comme le Mecquois"], bonne: 3, explication: "« وَالْمُعْتَمَدُ أَنَّهُ كَالْمَكِّيِّ »." },
+      { q: "Mise en situation : Abdallah, Mecquois, sort pour le ḥajj ; l'heure d'une prière arrive avant qu'il n'atteigne Minā. Que dit Sanad ?", choix: ["Le mieux est qu'il raccourcisse", "Il doit compléter", "Il attend d'être à Minā", "Il refait la prière"], bonne: 0, explication: "« وَالْأَحْسَنُ أَنْ يَقْصُرَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "145-146" },
+    alertes: [
+      "Qualification : « sunna » d'après al-Dardīr (« فَإِنَّهُ يُسَنُّ لَهُ الْقَصْرُ ») ; nature « autre » : exception à la règle de la distance.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 361 (Shamela 21604, page 360) ; témoins : al-Kharashī et al-ʿAdawī (91/413) ; al-Mawwāq (21611/652–653)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-15",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 15,
+    titre: "Pas celui qui revient vers un lieu situé en deçà de la distance, même pour un objet oublié",
+    titre_ar: "وَلَا رَاجِعٌ لِدُونِهَا وَلَوْ لِشَيْءٍ نَسِيَهُ",
+    objectif: "Savoir que celui qui rebrousse chemin avant d'avoir parcouru la distance ne raccourcit pas pendant ce retour.",
+    matn: "وَلَا رَاجِعٌ لِدُونِهَا وَلَوْ لِشَيْءٍ نَسِيَهُ",
+    regle_pratique: "Celui qui, parti en voyage, revient vers son lieu de départ avant d'avoir parcouru la distance ne raccourcit pas pendant ce retour, même s'il revient seulement chercher un objet oublié pour repartir ; les prières raccourcies avant de revenir restent valables.",
+    qualification: {
+      hukm: "sunna",
+      nature: "shart",
+      effet_si_omis: "Al-Dardīr : « وَصَلَاتُهُ قَبْلَ الرُّجُوعِ صَحِيحَةٌ »."
+    },
+    explication: "Al-Dardīr : il ne raccourcit pas, « بَعْدَ انْفِصَالِهِ عَنْ مَحَلِّهِ سَوَاءٌ كَانَ وَطَنًا أَوْ مَحَلَّ إقَامَةٍ », s'il revient d'un point situé en deçà de la distance, « لِأَنَّ الرُّجُوعَ يُعْتَبَرُ سَفَرًا بِنَفْسِهِ » ; « وَلَوْ » s'applique à celui qui revient pour un objet oublié et repart. Al-Dasūqī : s'il revient après avoir parcouru la distance, il raccourcit pendant son retour. Al-Ḥaṭṭāb : l'avis contraire au mashhūr est d'Ibn al-Mājishūn, « قَالَ يَقْصُرُ مَنْ رَجَعَ إلَى شَيْءٍ نَسِيَهُ » ; d'après Ibn ʿAbd al-Salām, la divergence vaut tant qu'il n'est pas entré dans sa ville, « فَإِنْ دَخَلَهُ فَلَا شَكَّ أَنَّهُ يُتِمُّ عَلَى الْقَوْلَيْنِ ».",
+    aqwal: [
+      { auteur: "Avis mashhūr (texte de Khalīl, par al-Ḥaṭṭāb) ; Mālik dans la Mudawwana (par al-Mawwāq)", avis: "Il complète pendant le retour : « فَلْيُتِمَّ فِي رُجُوعِهِ حَتَّى يَبْرُزَ ثَانِيَةً » ; Ibn Yūnus : « وَهَذَا أَبْيَنُ ».", statut: "mashhur" },
+      { auteur: "Ibn al-Mājishūn (par al-Ḥaṭṭāb, al-Dasūqī et al-Kharashī)", avis: "Il raccourcit, « لِأَنَّهُ لَمْ يَرْفُضْ سَفَرَهُ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : pas de raccourcissement pendant ce retour, que le lieu soit son lieu de résidence permanente ou un lieu de séjour (al-Dardīr) ; les prières raccourcies avant restent valables.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb (d'après Ibn ʿAbd al-Salām) : s'il retourne chercher un objet oublié dans une autre ville que celle où il résidait, « قَصَرَ فِي رُجُوعِهِ عَلَى الْمَشْهُورِ أَيْضًا » ; al-Dasūqī le rapporte aussi d'après Ṭfā.",
+      "Al-Ḥaṭṭāb : si le lieu quitté n'était pas sa résidence permanente mais un lieu de séjour, « فَالْخِلَافُ جَارٍ فِي إتْمَامِهِ وَقَصْرِهِ، وَلَوْ دَخَلَهُ كَمَا صَرَّحَ بِهِ اللَّخْمِيُّ »."
+    ],
+    divergences: [
+      "Point à comparer — le lieu de séjour (non de résidence permanente). Al-Ḥaṭṭāb et al-Kharashī, d'après al-Lakhmī : divergence, comme pour « إلَّا مُتَوَطِّنٌ كَمَكَّةَ » ; al-Dardīr : il ne raccourcit pas, « سَوَاءٌ كَانَ وَطَنًا أَوْ مَحَلَّ إقَامَةٍ » ; al-ʿAdawī : « فَالْأَحْسَنُ أَنْ يُعَمَّ »."
+    ],
+    exemple: "Nassim part pour un long voyage ; à dix milles de chez lui, il s'aperçoit qu'il a oublié son passeport et revient le chercher. Il ne raccourcit pas pendant ce retour ; il raccourcira de nouveau une fois ressorti de sa ville.",
+    erreurs_frequentes: [
+      "Continuer à raccourcir en revenant chercher un objet oublié, sous prétexte qu'on va repartir.",
+      "Croire qu'il faut refaire les prières raccourcies avant de décider de revenir."
+    ],
+    termes: [
+      { ar: "رَاجِع", translit: "râjiʿ", def: "Celui qui revient sur ses pas vers son lieu de départ ; s'il revient d'en deçà de la distance, il ne raccourcit pas." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Nassim revient chercher un objet oublié alors qu'il n'est qu'à dix milles de chez lui. Raccourcit-il pendant ce retour ?", choix: ["Oui, puisqu'il va repartir", "Non", "Oui, s'il ne dort pas chez lui", "Seulement le ʿaṣr"], bonne: 1, explication: "« وَلَا رَاجِعٌ لِدُونِهَا وَلَوْ لِشَيْءٍ نَسِيَهُ »." },
+      { q: "Qui est d'avis que celui qui revient chercher un objet oublié raccourcit ?", choix: ["Mālik", "Ibn al-Qāsim", "Ibn Yūnus", "Ibn al-Mājishūn"], bonne: 3, explication: "« مُقَابِلَ الْمَشْهُورِ لِابْنِ الْمَاجِشُونِ »." },
+      { q: "Que deviennent les prières qu'il a raccourcies avant de décider de revenir ?", choix: ["Elles restent valables", "Il les refait", "Il les refait dans le temps", "Elles sont nulles"], bonne: 0, explication: "« وَصَلَاتُهُ قَبْلَ الرُّجُوعِ صَحِيحَةٌ »." },
+      { q: "Mise en situation : Leïla a déjà parcouru cinq barīd quand elle rebrousse chemin vers chez elle. Raccourcit-elle pendant son retour ?", choix: ["Non", "Seulement la moitié du chemin", "Oui : le retour est un voyage à part, et il atteint la distance", "Seulement si elle a oublié quelque chose"], bonne: 2, explication: "Al-Dasūqī : « أَنَّهُ إذَا رَجَعَ بَعْدَهَا قَصَرَ فِي رُجُوعِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "146" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib ne cite que « وَلَوْ لِشَيْءٍ نَسِيَهُ » ; le début est complété d'après al-Dardīr ; al-Kharashī et le Mukhtaṣar seul lisent « رَاجِعٍ », et al-Kharashī admet les deux lectures (« ثُمَّ إنَّهُ يَصِحُّ رَفْعُ قَوْلِهِ وَلَا رَاجِعٍ ») (n° 1216).",
+      "Qualification : « sunna » (le raccourcissement), nature « shart » ; le passage ne donne pas de terme de qualification.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 361–362 (Shamela 21604, pages 360–361) ; témoins : al-Kharashī et al-ʿAdawī (91/413–414) ; al-Mawwāq (21611/653)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-16",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 16,
+    titre: "Pas celui qui délaisse sans excuse le chemin court pour le long",
+    titre_ar: "وَلَا عَادِلٌ عَنْ قَصِيرٍ بِلَا عُذْرٍ",
+    objectif: "Savoir que prendre un long chemin sans raison, pour pouvoir raccourcir, ne donne pas droit au raccourcissement.",
+    matn: "وَلَا عَادِلٌ عَنْ قَصِيرٍ بِلَا عُذْرٍ",
+    regle_pratique: "Celui qui, sans excuse, prend un long chemin au lieu d'un chemin court qui n'atteint pas la distance, seulement pour pouvoir raccourcir, ne raccourcit pas ; s'il a une raison (la peur, une facilité, un besoin, même un but permis), il raccourcit.",
+    qualification: {
+      hukm: "sunna",
+      nature: "shart",
+      effet_si_omis: "Al-Dasūqī (d'après Bn) : s'il a raccourci, « أَنَّهُ إذَا قَصَرَ لَا يُعِيدُ وَهُوَ الظَّاهِرُ » ; al-ʿAdawī relève que le rapport d'al-Mawwāq conduit à la nullité de sa prière."
+    },
+    explication: "Al-Ḥaṭṭāb : « أَيْ عَنْ طَرِيقٍ قَصِيرٍ لَا يَبْلُغُ مَسَافَةَ الْقَصْرِ ». Al-Dardīr : il ne raccourcit pas s'il quitte le chemin court pour le long « بَلْ لِمُجَرَّدِ قَصْدِ الْقَصْرِ أَوْ لَا قَصْدَ لَهُ فَإِنْ عَدَلَ لِعُذْرٍ أَوْ لِأَمْرٍ وَلَوْ مُبَاحًا فِيمَا يَظْهَرُ قَصَرَ ». Al-Kharashī : « أَمَّا إنْ كَانَ عُذْرٌ لِخَوْفٍ وَنَحْوِهِ فَإِنَّهُ يَقْصُرُ ». La règle repose, selon at-Tawḍīḥ (par Bn, cité par al-Dasūqī), sur celle du voyage de divertissement : « هَذَا مَبْنِيٌّ عَلَى أَنَّ اللَّاهِيَ بِصَيْدٍ وَشَبَهِهِ لَا يَقْصُرُ ».",
+    aqwal: [
+      { auteur: "Ibn ʿArafa et al-Māzarī (par al-Mawwāq)", avis: "S'il quitte le chemin court « لِأَمْنٍ، أَوْ يُسْرٍ، أَوْ حَاجَةٍ », il raccourcit.", statut: "non_precise" },
+      { auteur: "At-Tawḍīḥ (par Bn, cité par al-Dasūqī)", avis: "Selon l'avis qui laisse raccourcir celui qui voyage pour se divertir, « فَلَا شَكَّ فِي قَصْرِ هَذَا ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : pas de raccourcissement pour celui qui prend le long chemin sans excuse ; avec une excuse, ou pour un but même seulement permis, il raccourcit (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb pose la question des deux chemins qui atteignent chacun la distance, le voyageur prenant sans excuse le plus long : raccourcit-il pour la partie en plus ? Le raisonnement des savants, qui rattachent la règle au voyage de divertissement, conduit à ne pas raccourcir ; al-Kharashī reprend la question : « يَقْتَضِي عَدَمَ قَصْرِهِ أَيْ فِي زَائِدِ الطَّوِيلِ ».",
+      "Al-Kharashī : « وَصَرَّحُوا بِأَنَّ الْمَكْسَ عُذْرٌ وَيَنْبَغِي أَنْ يُقَيَّدَ بِمَا لَهُ بَالٌ » ; al-ʿAdawī : un montant notable « بِحَسَبِ الْأَمْتِعَةِ »."
+    ],
+    divergences: [
+      "Point à comparer — la prière de celui qui a raccourci quand même. Bn (par al-Dasūqī) : pas de reprise, « لِأَنَّ الْعُدُولَ عَنْ الْقَصِيرِ لِلطَّوِيلِ غَيْرُ مُحَرَّمٍ » ; al-ʿAdawī : le rapport d'al-Mawwāq conduit à la nullité, « إلَّا أَنْ يُقَالَ إنَّهُ مَشْهُورٌ مَبْنِيٌّ عَلَى ضَعِيفٍ »."
+    ],
+    exemple: "Pour aller dans une ville à trente milles, Hakim prend exprès une route de cinquante milles, seulement pour raccourcir : il ne raccourcit pas. S'il la prend parce que la route courte est dangereuse, il raccourcit.",
+    erreurs_frequentes: [
+      "Croire qu'il suffit d'allonger son trajet pour avoir droit au raccourcissement.",
+      "Croire qu'on ne raccourcit jamais sur un détour : avec une excuse, ou pour un but permis, on raccourcit."
+    ],
+    termes: [
+      { ar: "عُذْر", translit: "ʿoudhr", def: "Excuse : circonstance qui justifie une dispense." },
+      { ar: "عَادِل", translit: "ʿâdil", def: "Ici, celui qui délaisse un chemin pour un autre." },
+      { ar: "مَكْس", translit: "maks", def: "Péage injuste prélevé sur les voyageurs ou leurs marchandises ; s'il est notable, c'est une excuse pour changer de chemin." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Hakim prend une route de cinquante milles au lieu de trente, seulement pour raccourcir. Raccourcit-il ?", choix: ["Oui", "Seulement au retour", "Oui, s'il voyage de nuit", "Non"], bonne: 3, explication: "« بَلْ لِمُجَرَّدِ قَصْدِ الْقَصْرِ » : il ne raccourcit pas." },
+      { q: "Mise en situation : Hakim prend la route longue parce que la courte est dangereuse. Raccourcit-il ?", choix: ["Oui", "Non", "Seulement la moitié du chemin", "Il a le choix"], bonne: 0, explication: "« أَمَّا إنْ كَانَ عُذْرٌ لِخَوْفٍ وَنَحْوِهِ فَإِنَّهُ يَقْصُرُ »." },
+      { q: "Sur quoi at-Tawḍīḥ fonde-t-il cette règle ?", choix: ["Sur la distance par mer", "Sur le cas du marin", "Sur la règle de celui qui voyage pour se divertir", "Sur le cas du pèlerin"], bonne: 2, explication: "« هَذَا مَبْنِيٌّ عَلَى أَنَّ اللَّاهِيَ بِصَيْدٍ وَشَبَهِهِ لَا يَقْصُرُ »." },
+      { q: "Un péage injuste sur la route courte est-il une excuse, selon al-Kharashī ?", choix: ["Non, jamais", "Oui, s'il est d'un montant notable", "Seulement pour les marchands", "Seulement en mer"], bonne: 1, explication: "« وَصَرَّحُوا بِأَنَّ الْمَكْسَ عُذْرٌ وَيَنْبَغِي أَنْ يُقَيَّدَ بِمَا لَهُ بَالٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "146-147" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib lit « وَلَا عَادِلَ » ; le matn suit al-Dardīr, « عَادِلٌ » ; al-Kharashī et le Mukhtaṣar seul : « عَادِلٍ » (n° 1215).",
+      "Texte : dans Mawāhib, la fin du commentaire est collée au lemme suivant (« التَّقْصِيرِص ») ; la citation est prise chez al-Kharashī.",
+      "Texte : chez al-Mawwāq (21611/653–654), la phrase d'Ashhab (« إنْ لَمْ يَقْصِدْ إلَّا التَّرَخُّصَ ») semble amputée avant « تَخَرَّجَ قَصْرُهُ » ; elle n'est pas exploitée (n° 1220).",
+      "Qualification : « sunna » (le raccourcissement), nature « shart » ; le passage ne donne pas de terme de qualification pour le détour.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 362 (Shamela 21604, page 361) ; témoins : al-Kharashī et al-ʿAdawī (91/414) ; al-Mawwāq (21611/653–654)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-16b",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 16,
+    titre: "Ni l'errant, ni celui qui cherche des pâturages, sauf s'il sait couvrir la distance avant",
+    titre_ar: "وَلَا هَائِمٌ وَطَالِبُ رَعْيٍ إلَّا أَنْ يَعْلَمَ قَطْعَ الْمَسَافَةِ قَبْلَهُ",
+    objectif: "Savoir quand celui qui erre sans but ou suit les pâturages raccourcit.",
+    matn: "وَلَا هَائِمٌ وَطَالِبُ رَعْيٍ إلَّا أَنْ يَعْلَمَ قَطْعَ الْمَسَافَةِ قَبْلَهُ",
+    regle_pratique: "Celui qui erre sans destination, ou qui suit les pâturages, ne raccourcit pas, sauf s'il sait dès le départ qu'il parcourra la distance avant le lieu où il compte s'arrêter.",
+    qualification: {
+      hukm: "sunna",
+      nature: "shart",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Al-Dardīr : l'errant est « الْمُتَجَرِّدُ السَّائِحُ فِي الْأَرْضِ أَيُّ بَلَدٍ طَابَتْ لَهُ أَقَامَ فِيهَا مَا شَاءَ » ; celui qui cherche des pâturages « يَرْتَعُ حَيْثُ وَجَدَ الْكَلَأَ ». L'exception vise le cas où chacun sait qu'il couvrira la distance « قَبْلَ الْمَحَلِّ الْمَقْصُودِ لِلْهَائِمِ وَلِلرَّاعِي أَيْ وَقَدْ عَزَمَ عَلَيْهِ عِنْدَ الْخُرُوجِ ». Al-Dasūqī en donne un exemple : « كَمَا إذَا خَرَجَ سَائِحًا فِي الْأَرْضِ حَتَّى يَصِلَ لِبَيْتِ الْمَقْدِسِ مَثَلًا ». Al-Kharashī : l'errant est celui qui ne se fixe pas de distance, « كَالْفُقَرَاءِ الْمُتَجَرِّدِينَ ».",
+    aqwal: [
+      { auteur: "Mālik (al-Majmūʿa, par al-Kharashī)", avis: "« فِي الرُّعَاةِ يَتَّبِعُونَ الْكَلَأَ بِمَوَاشِيهِمْ أَنَّهُمْ يُتِمُّونَ ».", statut: "non_precise" },
+      { auteur: "Ibn Nāfiʿ (par Ibn ʿArafa, cité par al-Mawwāq)", avis: "« وَكَذَلِكَ الرُّعَاةُ يَتْبَعُونَ الْكَلَأَ ».", statut: "non_precise" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "« الْهَائِمُ لَا يَقْصُرُ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (par al-Mawwāq)", avis: "« وَلَا يَقْصُرُ طَالِبُ الْآبِقِ إلَّا أَنْ يَعْلَمَ قَطْعَ الْمَسَافَةِ دُونَهُ فَكَذَلِكَ الْهَائِمُ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : l'errant et celui qui suit les pâturages ne raccourcissent pas, sauf s'ils savent dès le départ couvrir la distance avant leur lieu d'arrêt (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī : l'exception vise par exemple l'ascète qui sait « بِأَنَّهُ مِنْ مَبْدَإِ سَفَرِهِ إلَى الْمَوْضِعِ الْفُلَانِيِّ لَا يَتَيَسَّرُ فِيهِ طِيبُ الْعَيْشِ ». Al-Dasūqī : « الْمُتَجَرِّدُ » veut dire « أَيْ عَنْ التَّعَلُّقِ بِالدُّنْيَا ».",
+      "Voir la fiche 05 (« قُصِدَتْ دَفْعَةً ») : la distance doit être voulue dès le départ."
+    ],
+    divergences: [],
+    exemple: "Un ascète part sans but et s'installe dans la première ville où il se sent bien : il ne raccourcit pas. S'il sait dès le départ qu'il ne s'arrêtera pas avant une ville située à plus de quatre barīd, il raccourcit.",
+    erreurs_frequentes: [
+      "Raccourcir en errant sans but, parce qu'on a déjà beaucoup marché.",
+      "Croire que le berger ne raccourcit jamais : il raccourcit s'il sait dès le départ qu'il couvrira la distance."
+    ],
+    termes: [
+      { ar: "هَائِم", translit: "hâ'im", def: "Celui qui erre sans but précis ; il ne raccourcit pas, même s'il dépasse la distance." },
+      { ar: "طَالِبُ رَعْيٍ", translit: "tâlibou raʿy", def: "Celui qui suit les pâturages avec ses bêtes, là où il trouve de l'herbe." },
+      { ar: "كَلَأ", translit: "kala'", def: "Herbe, pâturage." }
+    ],
+    quiz: [
+      { q: "Qui est le « هَائِم » selon al-Dardīr ?", choix: ["Celui qui erre sans but et s'installe où il se plaît", "Le marchand", "Le marin", "Le pèlerin"], bonne: 0, explication: "« الْمُتَجَرِّدُ السَّائِحُ فِي الْأَرْضِ أَيُّ بَلَدٍ طَابَتْ لَهُ أَقَامَ فِيهَا مَا شَاءَ »." },
+      { q: "Mise en situation : Brahim suit ses bêtes de pâturage en pâturage, sans destination fixée. Raccourcit-il ?", choix: ["Oui", "Oui, après quatre barīd", "Seulement au retour", "Non"], bonne: 3, explication: "« وَلَا هَائِمٌ وَطَالِبُ رَعْيٍ »." },
+      { q: "Mise en situation : Youssef part en errance, mais il sait dès le départ qu'il ne s'arrêtera pas avant une ville située à plus de quatre barīd. Que fait-il ?", choix: ["Il complète", "Il raccourcit", "Il raccourcit après cette ville", "Il refait ses prières"], bonne: 1, explication: "« إلَّا أَنْ يَعْلَمَ قَطْعَ الْمَسَافَةِ قَبْلَهُ »." },
+      { q: "D'après Mālik dans al-Majmūʿa (cité par al-Kharashī), les bergers qui suivent les pâturages…", choix: ["raccourcissent", "raccourcissent seulement le ʿaṣr", "complètent", "ont le choix"], bonne: 2, explication: "« أَنَّهُمْ يُتِمُّونَ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "362" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Texte : al-Kharashī et le Mukhtaṣar seul lisent « وَلَا هَائِمٍ وَطَالِبِ رَعْيٍ إلَّا أَنْ يُعْلَمَ قَطْعُ » ; le matn suit al-Dardīr (n° 1216).",
+      "Qualification : « sunna » (le raccourcissement), nature « shart » ; le passage ne donne pas de terme de qualification.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 362 (Shamela 21604, page 361) ; témoins : al-Kharashī et al-ʿAdawī (91/414) ; al-Mawwāq (21611/654)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-187 */
 ]);

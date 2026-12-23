@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v1.99
+/* Données — Glossaire, partie 3 — v2.00
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -163,7 +163,8 @@
    v1.96 : 2 termes de l’unité 182 (sal-01-14-02c à -04c) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v1.97 : 1 terme de l’unité 183 (sal-01-14-04d à -05) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v1.98 : 15 termes de l’unité 185 (sal-01-15-01 à -06) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
-   v1.99 : 11 termes de l’unité 186 (sal-01-15-07 à -12) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
+   v1.99 : 11 termes de l’unité 186 (sal-01-15-07 à -12) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
+   v2.00 : 9 termes de l’unité 187 (sal-01-15-13 à -16b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -807,6 +808,16 @@ App.data.ajouterTermes([
   { ar: "رُبَاعِيَّة", translit: "roubâʿiyya", def: "Prière de quatre rakʿa : ẓuhr, ʿaṣr et ʿishāʾ ; ce sont les seules qu'on raccourcit." },
   { ar: "وَقْتِيَّة", translit: "waqtiyya", def: "Prière dont le temps dure encore, par opposition à la prière manquée ; al-Kharashī aurait préféré le mot حَاضِرَة." },
   { ar: "نُوتِيّ", translit: "noûtiyy", def: "Marin : celui qui sert sur un bateau (pluriel : نَوَاتِيَّة, nawâtiyya)." },
-  { ar: "جَمَّال", translit: "jammâl", def: "Chamelier, conducteur de chameaux ; il voyage avec ses bêtes et raccourcit comme tout voyageur." }
+  { ar: "جَمَّال", translit: "jammâl", def: "Chamelier, conducteur de chameaux ; il voyage avec ses bêtes et raccourcit comme tout voyageur." },
+  /* Unité 187 */
+  { ar: "مَحَلُّ الْبَدْءِ", translit: "mahallou l-bad'", def: "Le lieu où l'on commence à raccourcir en quittant une ville ; Khalīl en fait aussi la limite où l'on cesse de raccourcir." },
+  { ar: "أَهْلُ الْخُصُوصِ", translit: "ahlou l-khousoûs", def: "Les habitants des huttes (pluriel de خُصّ) ; leur demeure se déplace avec eux." },
+  { ar: "مَكِّيّ", translit: "makkiyy", def: "Habitant de La Mecque." },
+  { ar: "نُسُك", translit: "nousouk", def: "Les rites du pèlerinage." },
+  { ar: "رَاجِع", translit: "râjiʿ", def: "Celui qui revient sur ses pas vers son lieu de départ ; s'il revient d'en deçà de la distance, il ne raccourcit pas." },
+  { ar: "عَادِل", translit: "ʿâdil", def: "Ici, celui qui délaisse un chemin pour un autre." },
+  { ar: "مَكْس", translit: "maks", def: "Péage injuste prélevé sur les voyageurs ou leurs marchandises ; s'il est notable, c'est une excuse pour changer de chemin." },
+  { ar: "طَالِبُ رَعْيٍ", translit: "tâlibou raʿy", def: "Celui qui suit les pâturages avec ses bêtes, là où il trouve de l'herbe." },
+  { ar: "كَلَأ", translit: "kala'", def: "Herbe, pâturage." }
 /* FIN-GLOSSAIRE */
 ]);
