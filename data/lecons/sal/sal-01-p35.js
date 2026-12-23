@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 35 — v35.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 35 — v35.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-13 (conditions du suivi de l'imam ; qui est le plus digne de diriger ; places derrière l'imam ; le retardataire).
@@ -11,6 +11,8 @@
    v35.2 : unité 178 — sal-01-13-49, -50, -50b, -50c, -51, -52, -53, -54 (Mawāhib, t. 2, p. 129–132 ; al-Dardīr / al-Dasūqī,
            t. 1, p. 344–347) (2026-12-18) ; 50b et 50c d'après al-Dardīr (n° 1164) ; n° 1202 à 1206 ;
            témoins : al-Kharashī et al-ʿAdawī (91/399–401), al-Mawwāq (21611/627–631) ; partie figée (≈ 193 Ko).
+   v35.3 : unité 196 (audit de fin de faṣl) — fiches 43, 44 et 54 : n° 1194 et 1205 résolus, d'après Ibn ʿArafa (16968/263) et Mawāhib
+           (569/578, 632, 656, 670, 677, 681) (2026-12-23).
    Bāb découpé en parties de moins de 200 Ko ; historique des versions : l'en-tête de chaque partie. */
 App.data.ajouterFiches([
   /* Unité 176 */
@@ -240,7 +242,7 @@ App.data.ajouterFiches([
       "Al-Dasūqī : faire le takbīr après l'imam, c'est-à-dire après qu'il a fini, « وَهَذَا بَيَانٌ لِلْأَكْمَلِ »."
     ],
     divergences: [
-      "Point à comparer — le cas où l'imam commence avant et où le suiveur finit avant lui. Al-Dardīr : nul ; al-Dasūqī : « فَالْبُطْلَانُ فِيهَا عَلَى الْمُعْتَمَدِ خِلَافًا لِاسْتِظْهَارِ ابْنِ عَرَفَةَ الصِّحَّةَ فِيهَا تَبَعًا لِلْبَيَانِ ». Al-Ḥaṭṭāb rapporte d'Ibn ʿArafa, pour un cas voisin, « وَالْأَظْهَرُ بُطْلَانُهَا », et l'approuve (voir la fiche sal-01-13-44 et le n° 1194)."
+      "Point à comparer — le cas où l'imam commence avant et où le suiveur finit avant lui. Al-Dardīr : nul ; al-Dasūqī : « فَالْبُطْلَانُ فِيهَا عَلَى الْمُعْتَمَدِ خِلَافًا لِاسْتِظْهَارِ ابْنِ عَرَفَةَ الصِّحَّةَ فِيهَا تَبَعًا لِلْبَيَانِ ». Mais le texte d'Ibn ʿArafa dit le contraire pour ce cas : « وَالْأَظْهَرُ بُطْلَانُهَا » ; al-Ḥaṭṭāb le cite et l'approuve (voir la fiche sal-01-13-44 ; n° 1194, résolu)."
     ],
     exemple: "L'imam dit « Allâhou akbar ». Ali attend qu'il ait fini pour dire le sien : sa prière vaut. Son voisin, pressé, commence le sien en même temps que l'imam : sa prière est nulle, même s'il finit après lui.",
     erreurs_frequentes: [
@@ -340,14 +342,14 @@ App.data.ajouterFiches([
       { auteur: "La Risāla (par al-Mawwāq)", avis: "Pour les autres gestes : « وَمَا سِوَى ذَلِكَ فَوَاسِعٌ أَنْ يَفْعَلَهُ مَعَهُ، وَبَعْدَهُ أَحْسَنُ ».", statut: "non_precise" }
     ],
     muatamad: "Confirmé : enchaîner aussitôt n'annule pas ; attendre que l'imam se taise vaut mieux (al-Dardīr ; al-Dasūqī).",
-    tarjih_hattab: "Avec Ibn ʿArafa, il juge nulle la prière dans le cas qu'il discute (« وَالظَّاهِرُ مَا قَالَهُ ابْنُ عَرَفَةَ »), contre al-Bisāṭī ; al-Jallāb : « إنْ كَبَّرَ الْمَأْمُومُ فِي أَضْعَافِ تَكْبِيرَةِ الْإِمَامِ لَمْ يُجِزْهُ ».",
+    tarjih_hattab: "Avec Ibn ʿArafa, il juge nulle la prière du suiveur qui commence après l'imam et finit avant lui (« وَالظَّاهِرُ مَا قَالَهُ ابْنُ عَرَفَةَ »), contre al-Bisāṭī ; al-Jallāb : « إنْ كَبَّرَ الْمَأْمُومُ فِي أَضْعَافِ تَكْبِيرَةِ الْإِمَامِ لَمْ يُجِزْهُ ».",
     tanbihat: [
       "« Le commentateur » (par al-Ḥaṭṭāb) : « الْمُسَاوَقَةُ أَنْ تَكُونَ أَفْعَالُ الْمَأْمُومِ تَابِعَةً لِأَفْعَالِ الْإِمَامِ », qu'on appelle aussi « بِالْمُلَاحَقَةِ ».",
       "Al-Dasūqī : la devance qui n'annule pas les autres gestes, bien qu'interdite, est celle où l'on commence le geste avant l'imam et y reste jusqu'à le faire avec lui ; devancer d'un geste entier, comme s'incliner et se relever avant lui, annule, « إلَّا أَنْ يَكُونَ ذَلِكَ سَهْوًا فَيَرْجِعَ لَهُ ».",
       "Ibn ʿArafa (par al-Mawwāq) : « مُتَابَعَةُ الْإِمَامِ فِي غَيْرِ الْإِحْرَامِ وَالسَّلَامِ أَحْسَنُ »."
     ],
     divergences: [
-      "Point à comparer — le passage d'Ibn ʿArafa. Al-Ḥaṭṭāb le cite (« وَالْأَظْهَرُ بُطْلَانُهَا؛ لِأَنَّ الْمُعْتَبَرَ كُلُّ التَّكْبِيرِ لَا بَعْضُهُ ») et l'approuve ; al-Dasūqī (sous 43) attribue à Ibn ʿArafa, pour le suiveur qui commence après l'imam et finit avant lui, une préférence pour la validité, qu'il rejette. Le cas visé par Ibn ʿArafa n'est pas certain (n° 1194).",
+      "Point à comparer — le passage d'Ibn ʿArafa. Al-Ḥaṭṭāb le cite (« وَالْأَظْهَرُ بُطْلَانُهَا؛ لِأَنَّ الْمُعْتَبَرَ كُلُّ التَّكْبِيرِ لَا بَعْضُهُ ») et l'approuve ; le texte d'Ibn ʿArafa (16968/263) précise le cas : la prière « مَنْ سَبَقَهُ إمَامُهُ بِحَرْفٍ، وَتَأَخَّرَ عَنْهُ فِي التَّمَامِ », c'est-à-dire du suiveur qui commence après l'imam et finit avant lui. Al-Dasūqī (sous 43) attribue à Ibn ʿArafa, pour ce même cas, une préférence pour la validité : son texte dit la nullité (n° 1194, résolu).",
       "Point à comparer — la lecture du texte : le « ص » de Mawāhib et al-Kharashī ont « لَا الْمُسَاوَقَةُ », al-Dardīr « إلَّا الْمُسَاوَقَةُ » ; même sens."
     ],
     exemple: "Dès que l'imam a fini de dire « as-salâmou ʿalaykoum », Hamza dit le sien sans laisser de temps : sa prière vaut. Il aurait mieux fait d'attendre un instant que l'imam se taise.",
@@ -369,7 +371,7 @@ App.data.ajouterFiches([
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "127" },
     alertes: [
       "Le « ص » de Mawāhib ne porte que « لَا الْمُسَاوَقَةُ » ; « كَغَيْرِهِمَا » suit al-Dardīr, al-Kharashī et al-Mawwāq (plan).",
-      "Dans Mawāhib (569/677), le passage qui suit la citation d'Ibn ʿArafa (« قَوْلُهُ: وَتَأَخَّرَ عَنْهُ … كَافٍ انْتَهَى ») est une citation dont l'auteur n'est pas nommé ; la fiche ne l'attribue pas (n° 1194). Non bloquant.",
+      "Dans Mawāhib (569/677), le passage qui suit la citation d'Ibn ʿArafa (« قَوْلُهُ: وَتَأَخَّرَ عَنْهُ … كَافٍ انْتَهَى ») est l'explication d'al-Ḥaṭṭāb lui-même, suivie d'une phrase d'al-Bisāṭī, que clôt « انْتَهَى » ; la citation d'Ibn ʿArafa y est abrégée, et complétée ici d'après son texte (16968/263) (n° 1194, résolu).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 340–341 (Shamela 21604, pages 339–340) ; témoins : al-Kharashī et al-ʿAdawī (91/395) ; al-Mawwāq (21611/624)."
     ],
     verification: "verifie"
@@ -1326,7 +1328,7 @@ App.data.ajouterFiches([
     alertes: [
       "« لِآخِرِ فُرْجَةٍ » : le « ص » de Mawāhib porte « لِآخَرِ », lu avec al-Dardīr (n° 1191, plan).",
       "Al-Dardīr porte « مَنْ خَشَى » et « فَوَاتُ رَكْعَةٍ » ; Mawāhib, al-Kharashī et al-Mawwāq : « خَشِيَ فَوَاتَ », que suit le plan (n° 1204).",
-      "Ibn ʿAzm (Mawāhib : « ابْنُ عَزْمٍ ») ; al-Dasūqī, rapportant al-Ḥaṭṭāb : « ابْنُ حَزْمٍ » ; nom incertain, laissé tel que l'écrit Mawāhib (n° 1205).",
+      "Ibn ʿAzm (Mawāhib : « ابْنُ عَزْمٍ ») ; al-Dasūqī, rapportant al-Ḥaṭṭāb : « ابْنُ حَزْمٍ » ; « ابْنُ عَزْمٍ » est le bon : Mawāhib cite plusieurs fois son commentaire de la Risāla (« قَالَ ابْنُ عَزْمٍ فِي شَرْحِ الرِّسَالَةِ », 569/578 et 632) (n° 1205, résolu).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 346–347 (Shamela 21604, pages 345–346) ; témoins : al-Kharashī et al-ʿAdawī (91/400–401) ; al-Mawwāq (21611/630–631)."
     ],
     verification: "verifie"
