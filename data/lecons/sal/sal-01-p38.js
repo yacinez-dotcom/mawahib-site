@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 38 — v38.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 38 — v38.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-15 (la prière du voyageur).
@@ -6,7 +6,9 @@
            nouvelle partie : sal-01-p37.js est figé à ≈ 187 Ko ; n° 1221 à 1225 ;
            témoins : al-Kharashī et al-ʿAdawī (91/414–415), al-Mawwāq (21611/654–656).
    v38.1 : unité 189 — sal-01-15-20 à -22 (Mawāhib, t. 2, p. 149–151 ; al-Dardīr / al-Dasūqī, t. 1, p. 363–364) (2026-12-23) ;
-           n° 1226 à 1228 ; témoins : al-Kharashī et al-ʿAdawī (91/416–417), al-Mawwāq (21611/656–659). */
+           n° 1226 à 1228 ; témoins : al-Kharashī et al-ʿAdawī (91/416–417), al-Mawwāq (21611/656–659).
+   v38.2 : unité 190 — sal-01-15-22b à -25 (Mawāhib, t. 2, p. 151 ; al-Dardīr / al-Dasūqī, t. 1, p. 364–365) (2026-12-23) ;
+           n° 1229, 1230 ; témoins : al-Kharashī et al-ʿAdawī (91/417–418), al-Mawwāq (21611/659–661). */
 App.data.ajouterFiches([
   /* Unité 188 */
   {
@@ -629,6 +631,315 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 364 (Shamela 21604, page 363) ; témoins : al-Kharashī et al-ʿAdawī (91/417) ; al-Mawwāq (21611/658–659)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-189 */
+  /* Unité 190 */
+  {
+    id: "sal-01-15-22b",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 22,
+    titre: "Intention de rester prise pendant la prière : il en fait deux rakʿa surérogatoires ; elle ne vaut ni complète ni raccourcie",
+    titre_ar: "وَإِنْ نَوَاهَا بِصَلَاةٍ شَفَعَ وَلَمْ تُجْزِ حَضَرِيَّةٌ وَلَا سَفَرِيَّةٌ",
+    objectif: "Savoir quoi faire quand on décide de rester quatre jours alors qu'on est en train de prier.",
+    matn: "وَإِنْ نَوَاهَا بِصَلَاةٍ شَفَعَ وَلَمْ تُجْزِ حَضَرِيَّةٌ وَلَا سَفَرِيَّةٌ",
+    regle_pratique: "Le voyageur qui, pendant une prière commencée raccourcie, prend l'intention de rester quatre jours pleins ne peut plus compter cette prière comme obligatoire : s'il a accompli une rakʿa, il est recommandé d'en ajouter une et de finir en prière surérogatoire ; sinon, il l'interrompt. Dans les deux cas, il recommence sa prière en entier.",
+    qualification: {
+      hukm: "mandub",
+      nature: "mubtil",
+      effet_si_omis: "La prière commencée ne vaut ni comme prière complète, même menée à quatre rakʿa, ni comme prière raccourcie (al-Dardīr)."
+    },
+    explication: "Al-Dardīr : il complète à deux rakʿa « نَدْبًا إنْ عَقَدَ رَكْعَةً وَجَعَلَهَا نَافِلَةً » ; al-Dasūqī : « أَيْ وَإِلَّا قَطَعَهَا », puis « ثُمَّ يَبْتَدِئُ صَلَاتَهُ حَضَرِيَّةً ». Pourquoi ne vaut-elle pas ? Pas comme prière complète, « لِعَدَمِ دُخُولِهِ عَلَيْهَا » : il ne l'avait pas commencée ainsi ; ni comme prière raccourcie, « لِتَغَيُّرِ نِيَّتِهِ فِي أَثْنَائِهَا ». Al-Kharashī donne la même raison : « لِاخْتِلَافِ النِّيَّةِ ».",
+    aqwal: [
+      { auteur: "Mālik (la Mudawwana, par al-Mawwāq)", avis: "S'il prend cette intention après une rakʿa, « شَفَعَهَا وَسَلَّمَ وَكَانَتْ لَهُ نَافِلَةً وَابْتَدَأَ صَلَاةَ مُقِيمٍ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "S'il est imam, il fait avancer un autre à sa place, sort, et commence la prière avec eux : « قَدَّمَ غَيْرَهُ وَخَرَجَ وَأَنْشَأَ هُوَ الصَّلَاةَ مَعَهُمْ ».", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "Celui qui a commencé son ʿaṣr après le coucher du soleil n'est pas concerné : « لَمْ تَضُرَّهُ نِيَّةُ الْإِقَامَةِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la prière ne vaut plus comme obligatoire ; on la finit à deux rakʿa si l'on en a accompli une, sinon on l'interrompt, puis on prie en entier (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī et al-Kharashī : il en va de même du voyageur en bateau que le vent fait entrer, pendant sa prière, dans un lieu qui met fin au voyage, comme sa résidence ou la ville de son épouse.",
+      "Al-ʿAdawī explique le cas de la prière dont le temps est sorti : elle se rattrape telle qu'elle a été manquée ; « فَلَا يَضُرُّ وَيَتَمَادَى عَلَى صَلَاةٍ سَفَرِيَّةٍ »."
+    ],
+    divergences: [
+      "Point à comparer — faut-il avoir accompli une rakʿa pour finir en surérogatoire ? Al-Dardīr et al-Dasūqī : oui. Al-Kharashī envisage aussi « سَوَاءٌ عَقَدَ رَكْعَةً أَمْ لَا », choix d'un auteur désigné par le sigle « ق » ; al-ʿAdawī le dit faible : « وَالرَّاجِحُ أَنَّهُ لَا بُدَّ أَنْ يَعْقِدَ رَكْعَةً كَمَا فِي الْمُدَوَّنَةِ »."
+    ],
+    exemple: "Omar commence son ẓuhr raccourci dans une ville étape ; à la deuxième rakʿa, il se décide à y rester une semaine. Il finit ses deux rakʿa, qui comptent comme surérogatoires, salue, puis prie son ẓuhr en quatre rakʿa.",
+    erreurs_frequentes: [
+      "Passer de deux à quatre rakʿa dans la même prière et la croire valable.",
+      "Se contenter de la prière raccourcie parce qu'on l'avait commencée comme voyageur."
+    ],
+    termes: [
+      { ar: "حَضَرِيَّة", translit: "hadariyya", def: "Prière de chez soi, faite complète." },
+      { ar: "سَفَرِيَّة", translit: "safariyya", def: "Prière de voyage, raccourcie à deux rakʿas." },
+      { ar: "عَقْدُ الرَّكْعَة", translit: "ʿaqdou r-rakʿa", def: "Fait de « lier » la rakʿa : relever la tête de l'inclinaison selon Ibn al-Qāsim, simple inclinaison selon Ashhab ; il empêche de rattraper la rakʿa d'avant." }
+    ],
+    quiz: [
+      { q: "Mise en situation : à la deuxième rakʿa de son ẓuhr raccourci, Omar décide de rester une semaine sur place. Que fait-il ?", choix: ["Il finit deux rakʿa surérogatoires, puis prie son ẓuhr en entier", "Il ajoute deux rakʿa et c'est fini", "Il salue : son ẓuhr raccourci est valable", "Il fait la prosternation d'oubli"], bonne: 0, explication: "« شَفَعَهَا وَسَلَّمَ وَكَانَتْ لَهُ نَافِلَةً وَابْتَدَأَ صَلَاةَ مُقِيمٍ »." },
+      { q: "Et s'il prend cette décision avant d'avoir accompli une rakʿa ?", choix: ["Il continue à quatre", "Il continue à deux", "Il attend la fin du temps", "Il interrompt sa prière et la recommence en entier"], bonne: 3, explication: "Al-Dasūqī : « أَيْ وَإِلَّا قَطَعَهَا »." },
+      { q: "Pourquoi sa prière ne vaut-elle pas comme prière complète, même menée à quatre rakʿa ?", choix: ["Parce qu'il est fatigué", "Parce qu'il ne l'avait pas commencée comme telle", "Parce que le temps est sorti", "Parce qu'il prie seul"], bonne: 1, explication: "« لِعَدَمِ دُخُولِهِ عَلَيْهَا »." },
+      { q: "Mise en situation : l'imam d'un groupe prend cette intention en pleine prière. Que dit Ibn al-Qāsim ?", choix: ["Tous interrompent leur prière", "Il termine à quatre rakʿa avec eux", "Il fait avancer un autre, sort, puis commence la prière avec eux", "Il salue et part"], bonne: 2, explication: "« قَدَّمَ غَيْرَهُ وَخَرَجَ وَأَنْشَأَ هُوَ الصَّلَاةَ مَعَهُمْ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "364-365" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Texte : al-Kharashī lit « بِصَلَاةِ شَفْعٍ لَمْ تَجُزْ حَضَرِيَّةً وَلَا سَفَرِيَّةً » ; le matn suit al-Dardīr (n° 1216).",
+      "Qualification : « mandub » porte sur le fait de finir à deux rakʿa (al-Dardīr : « نَدْبًا ») ; nature « mubtil » : l'intention fait perdre à la prière sa valeur d'obligation.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 364–365 (Shamela 21604, pages 363–364) ; témoins : al-Kharashī et al-ʿAdawī (91/417) ; al-Mawwāq (21611/659)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-22c",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 22,
+    titre: "Intention prise après la prière : il la refait dans le temps",
+    titre_ar: "وَبَعْدَهَا أَعَادَ فِي الْوَقْتِ",
+    objectif: "Savoir que faire de la prière raccourcie quand on décide, juste après, de rester.",
+    matn: "وَبَعْدَهَا أَعَادَ فِي الْوَقْتِ",
+    regle_pratique: "Le voyageur qui, sa prière raccourcie terminée, prend l'intention de rester quatre jours pleins a une prière valable ; il lui est seulement recommandé de la refaire en entier si son temps choisi n'est pas sorti.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû : la reprise n'est pas obligatoire (Mālik, par al-Mawwāq)."
+    },
+    explication: "Al-Dardīr : s'il prend cette intention « أَيْ بَعْدَ تَمَامِهَا », il refait la prière « حَضَرِيَّةً نَدْبًا », dans le temps choisi. Al-Dasūqī et al-Kharashī signalent une difficulté : la prière était en règle avant la nouvelle intention, pourquoi la refaire ? Réponse : on ne se décide d'ordinaire qu'après avoir hésité ; il hésitait donc peut-être déjà en priant, « فَاحْتِيطَ لَهُ بِالْإِعَادَةِ ».",
+    aqwal: [
+      { auteur: "Mālik (la Mudawwana, par al-Mawwāq)", avis: "« لَمْ أَرَ الْإِعَادَةَ عَلَيْهِ وَاجِبَةً » ; il préfère qu'il la refasse.", statut: "non_precise" },
+      { auteur: "At-Tafrīʿ (par al-Mawwāq)", avis: "Aucune reprise obligatoire, « فِي وَقْتٍ وَلَا بَعْدَهُ » ; un avis rapporté la recommande dans le temps.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : reprise recommandée, en entier, dans le temps choisi (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī précise le raisonnement d'al-Kharashī : cette hésitation n'est pas le début de l'intention, « بَلْ مُقَدِّمَةً لَهَا »."
+    ],
+    divergences: [],
+    exemple: "Hind prie son ẓuhr raccourci à l'hôtel. Dix minutes plus tard, elle décide de prolonger d'une semaine. Sa prière est valable ; comme le temps choisi du ẓuhr dure encore, il est recommandé qu'elle la refasse en quatre rakʿa.",
+    erreurs_frequentes: [
+      "Croire que la prière déjà faite devient nulle.",
+      "Refaire aussi les prières raccourcies des jours précédents."
+    ],
+    termes: [
+      { ar: "الإِعَادَةُ فِي الوَقْتِ", translit: "al-iʿâdatou fî l-waqt", def: "Refaire la prière seulement tant que son temps n'est pas sorti." },
+      { ar: "الْوَقْتُ الْمُخْتَارُ", translit: "al-waqtou l-moukhtâr", def: "Le temps « choisi » d'une prière, par opposition au temps de nécessité (al-waqt ad-darourî) qui le suit." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Hind a prié son ẓuhr raccourci, puis décide aussitôt de rester une semaine. Que vaut sa prière ?", choix: ["Elle est nulle", "Elle est valable ; la refaire en entier dans le temps est recommandé", "Elle devient surérogatoire", "Elle doit être complétée de deux rakʿa"], bonne: 1, explication: "« أَعَادَ » … « حَضَرِيَّةً نَدْبًا »." },
+      { q: "Quelle raison donne-t-on à cette reprise ?", choix: ["La prudence : il hésitait peut-être déjà en priant", "Une faute dans la récitation", "L'absence de groupe", "La sortie du temps"], bonne: 0, explication: "« فَاحْتِيطَ لَهُ بِالْإِعَادَةِ »." },
+      { q: "Que dit Mālik dans la Mudawwana ?", choix: ["La reprise est obligatoire", "La reprise est interdite", "La reprise n'est pas obligatoire, mais il la préfère", "On refait toutes les prières du voyage"], bonne: 2, explication: "« لَمْ أَرَ الْإِعَادَةَ عَلَيْهِ وَاجِبَةً »." },
+      { q: "Mise en situation : Hind ne prend sa décision que le lendemain. Refait-elle le ẓuhr de la veille ?", choix: ["Oui, en entier", "Oui, raccourci", "Oui, avec prosternation d'oubli", "Non, son temps est sorti"], bonne: 3, explication: "La reprise ne se fait que « فِي الْوَقْتِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "365" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Texte : al-Kharashī lit « أَعَادَ فِي وَقْتٍ » ; le matn suit al-Dardīr.",
+      "Qualification : « mandub » d'après al-Dardīr (« نَدْبًا ») et al-Kharashī (« اسْتِحْبَابًا ») ; nature « autre ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 365 (Shamela 21604, page 364) ; témoins : al-Kharashī et al-ʿAdawī (91/417) ; al-Mawwāq (21611/659)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-22d",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 22,
+    titre: "Le résident qui suit un voyageur : chacun selon sa règle",
+    titre_ar: "وَإِنْ اقْتَدَى مُقِيمٌ بِهِ فَكُلٌّ عَلَى سُنَّتِهِ",
+    objectif: "Savoir comment prie le résident dont l'imam est un voyageur.",
+    matn: "وَإِنْ اقْتَدَى مُقِيمٌ بِهِ فَكُلٌّ عَلَى سُنَّتِهِ",
+    regle_pratique: "Le résident qui prie derrière un voyageur garde sa règle : l'imam salue après deux rakʿa, puis le résident se lève et achève seul ses quatre rakʿa ; prier ainsi est déconseillé, mais valable.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "La prière des deux est valable, chacun selon sa règle."
+    },
+    explication: "Al-Dardīr : chacun des deux suit « سُنَّتِهِ », c'est-à-dire « عَلَى طَرِيقَتِهِ ». C'est déconseillé « لِمُخَالَفَتِهِ نِيَّةَ إمَامِهِ » : le résident n'a pas la même intention que son imam. Al-Kharashī : le résident « لَا يَنْتَقِلُ عَنْ فَرْضِهِ » ; quand le voyageur a salué, « أَتَمَّ الْمُقِيمُ مَا بَقِيَ عَلَيْهِ مِنْ صَلَاتِهِ فَذًّا ». Il précise que la question ne se pose ni pour le maghrib ni pour le ṣubḥ, qu'on ne raccourcit pas.",
+    aqwal: [
+      { auteur: "Mālik (la Mudawwana, par al-Mawwāq)", avis: "« فَلْيُتِمَّ الْمُقِيمُ بَقِيَّةَ صَلَاتِهِ بَعْدَ سَلَامِ الْإِمَامِ الْمُسَافِرِ ».", statut: "non_precise" },
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "Le mieux est que voyageurs et résidents aient chacun leur imam ; s'il n'y en a qu'un pour tous, « فَالْأَفْضَلُ أَنْ يَتَقَدَّمَهُمْ مُسَافِرٌ », car la prière de ceux qui le suivent ne change pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la prière est valable, chacun suit sa règle, et le fait est déconseillé (al-Dardīr). Quant à l'exception en faveur d'un voyageur âgé ou de grand mérite, al-Dasūqī dit que les deux avis ont été préférés : « فَكُلٌّ مِنْ الْقَوْلَيْنِ قَدْ رَجَحَ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Mawwāq remarque, sur le mot « déconseillé », qu'il suppose que « نَقِيضَ الْمُسْتَحَبِّ مَكْرُوهٌ » : le contraire du recommandé serait déconseillé."
+    ],
+    divergences: [
+      "Point à comparer — le voyageur âgé ou de grand mérite comme imam. Al-Dasūqī rapporte qu'il n'y a alors rien de déconseillé, d'après l'audition d'Ibn al-Qāsim et d'Ashhab, avis qu'al-Ḥaṭṭāb semble retenir (« وَنَقَلَهُ ح عَلَى وَجْهٍ يَقْتَضِي اعْتِمَادَهُ ») ; Ṭfā (Muṣṭafā ar-Rammāṣī) : « أَنَّ الْمُعْتَمَدَ إطْلَاقُ الْكَرَاهَةِ »."
+    ],
+    exemple: "Dans une salle de prière, Idriss, voyageur, dirige le ʿishāʾ en deux rakʿa. Après son salut, Paul, qui habite la ville, se lève et fait seul les deux rakʿa qui lui restent.",
+    erreurs_frequentes: [
+      "Saluer avec l'imam voyageur et se croire quitte, alors qu'on est résident.",
+      "Désigner un autre imam pour finir ensemble les deux dernières rakʿa."
+    ],
+    termes: [
+      { ar: "اِقْتِدَاء", translit: "iqtidâ'", def: "Suivre un imām dans la prière." },
+      { ar: "فَذّ", translit: "fadhdh", def: "Celui qui prie seul, sans groupe." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Paul, résident, prie le ʿishāʾ derrière un voyageur qui salue après deux rakʿa. Que fait-il ?", choix: ["Il salue avec lui", "Il recommence sa prière", "Il se lève et achève seul ses quatre rakʿa", "Il fait la prosternation d'oubli"], bonne: 2, explication: "« أَتَمَّ الْمُقِيمُ مَا بَقِيَ عَلَيْهِ مِنْ صَلَاتِهِ فَذًّا »." },
+      { q: "Pourquoi est-ce déconseillé, selon al-Dardīr ?", choix: ["Parce que le voyageur est impur", "Parce que le résident n'a pas la même intention que son imam", "Parce que le voyageur récite trop peu", "Parce que la prière est nulle"], bonne: 1, explication: "« لِمُخَالَفَتِهِ نِيَّةَ إمَامِهِ »." },
+      { q: "Pour quelles prières la question ne se pose-t-elle pas, selon al-Kharashī ?", choix: ["Le ẓuhr et le ʿaṣr", "Le ʿaṣr et le ʿishāʾ", "Toutes les prières de nuit", "Le maghrib et le ṣubḥ"], bonne: 3, explication: "« فِي غَيْرِ الْمَغْرِبِ وَالصُّبْحُ » : ces deux prières ne se raccourcissent pas." },
+      { q: "Mise en situation : un groupe mêle voyageurs et résidents et n'aura qu'un imam. Qui vaut-il mieux faire avancer, selon al-Bājī ?", choix: ["Un voyageur", "Un résident", "Le plus jeune", "Deux imams à la suite"], bonne: 0, explication: "« فَالْأَفْضَلُ أَنْ يَتَقَدَّمَهُمْ مُسَافِرٌ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "365" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas (n° 1164).",
+      "Texte : chez al-Dasūqī (21604/364), l'exception est suivie de « وَإِلَّا فَلَا كَرَاهَةَ », qui la contredit telle quelle ; le sens est éclairé par la suite de la phrase, qui oppose cette exception à l'avis de Ṭfā (n° 1229).",
+      "Qualification : « makruh » d'après al-Dardīr et al-Kharashī (« وَكُرِهَ », mot du segment suivant) ; nature « autre ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 365 (Shamela 21604, page 364) ; témoins : al-Kharashī et al-ʿAdawī (91/417) ; al-Mawwāq (21611/659)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-23",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 23,
+    titre: "L'inverse (voyageur derrière un résident) est réprouvé, plus fortement ; il le suit et ne refait pas",
+    titre_ar: "وَكُرِهَ كَعَكْسِهِ وَتَأَكَّدَ وَتَبِعَهُ وَلَمْ يُعِدْ",
+    objectif: "Savoir comment prie le voyageur dont l'imam est un résident.",
+    matn: "وَكُرِهَ كَعَكْسِهِ وَتَأَكَّدَ وَتَبِعَهُ وَلَمْ يُعِدْ",
+    regle_pratique: "Il est déconseillé au voyageur de prier derrière un résident ; s'il le fait et accomplit au moins une rakʿa avec lui, il prie en entier à sa suite, puis, selon l'avis retenu, refait sa prière si le temps n'en est pas sorti. S'il n'a pas eu une rakʿa avec lui, il raccourcit, à moins d'avoir eu l'intention de prier en entier.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "La prière complète faite derrière le résident est valable ; reprise dans le temps selon al-Dardīr (« وَالْمُعْتَمَدُ الْإِعَادَةُ بِوَقْتٍ »), aucune reprise selon Khalīl."
+    },
+    explication: "Al-Dardīr : c'est plus déconseillé que l'inverse, « لِمُخَالَفَةِ الْمُسَافِرِ سُنَّتَهُ بِلُزُومِهِ الْإِتْمَامَ » : le voyageur perd la sunna du raccourcissement. Il suit l'imam en priant quatre rakʿa, même s'il voulait raccourcir, « إنْ أَدْرَكَ مَعَهُ رَكْعَةً ». Al-Ḥaṭṭāb cite al-Muntaqā : celui qui n'a rejoint l'imam qu'après la dernière inclinaison « لَمْ يُتِمَّ صَلَاتَهُ، وَكَانَ عَلَيْهِ قَصْرُهَا ». Il rapporte aussi de Mālik que des voyageurs ne devraient pas faire avancer un résident, sauf « لِسِنِّهِ أَوْ لِفَضْلِهِ أَوْ لِأَنَّهُ صَاحِبُ الْمَنْزِلِ ».",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Déconseillé, car « فَضِيلَةَ السُّنَّةِ فِي الْقَصْرِ أَكْثَرُ مِنْ فَضِيلَةِ الْجَمَاعَةِ » ; exception pour l'homme âgé, de mérite, ou le maître de maison, dont c'est le droit de diriger chez lui.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Dasūqī et al-Mawwāq)", avis: "La prière en groupe l'emporte sur le raccourcissement ; « فَلَا كَرَاهَةَ ».", statut: "qawl" },
+      { auteur: "La Mudawwana (par Abū l-Ḥasan, cité par al-Dasūqī)", avis: "Il refait dans le temps ; Abū l-Ḥasan : « وَهُوَ الرَّاجِحُ لِأَنَّ الصَّلَاةَ فِي الْجَمَاعَةِ فَضِيلَةٌ وَالْقَصْرَ سُنَّةٌ ».", statut: "rajih" },
+      { auteur: "Ibn Rushd (par Abū l-Ḥasan, cité par al-Dasūqī) ; al-Bājī (par al-Mawwāq)", avis: "Il ne refait pas : c'est l'avis que suit Khalīl.", statut: "qawl" },
+      { auteur: "Ibn Sirāj (par al-Mawwāq)", avis: "Pour les voyageurs de son temps, mieux vaut chercher les mosquées sur leur route et y prier « مَعَ الْجَمَاعَةِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, contre le texte de Khalīl sur un point : c'est déconseillé et il suit l'imam, mais il refait sa prière dans le temps (al-Dardīr : « وَالْمُعْتَمَدُ الْإِعَادَةُ بِوَقْتٍ » ; al-ʿAdawī : c'est l'avis de la Mudawwana).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb (d'après Ibn Rushd) : pour Mālik et tous ses compagnons, le raccourcissement est une sunna « الَّتِي الْأَخْذُ بِهَا فَضِيلَةٌ وَتَرْكُهَا إلَى غَيْرِهِ خَطِيئَةٌ ».",
+      "Al-Mawwāq (d'après Ibn Ḥabīb) : le voyageur qui n'a pas eu de rakʿa avec l'imam continue sur la même entrée en prière, en deux rakʿa."
+    ],
+    divergences: [
+      "Divergence — refaire ou non ? Khalīl : « وَلَمْ يُعِدْ », sans remarque d'al-Ḥaṭṭāb. Al-Dardīr : reprise dans le temps ; al-ʿAdawī : « هَذَا خِلَافُ مَذْهَبِ الْمُدَوَّنَةِ ».",
+      "Point à comparer — l'exception de l'âge, du mérite et du maître de maison. Al-Kharashī la retient ; ʿAj (al-Ujhūrī) la tire d'al-Ḥaṭṭāb ; l'annotateur cité par al-ʿAdawī répond : « وَالْحَطَّابُ لَمْ يَذْكُرْ ذَلِكَ تَقْيِيدًا ».",
+      "Point à comparer — le voyageur qui voulait raccourcir et a eu une rakʿa avec l'imam. Al-Dardīr et al-Dasūqī : il prie en entier ; ʿAj (par al-ʿAdawī) : sa prière est nulle, ce que l'annotateur dit contraire aux textes, « خِلَافُ النَّقْلِ »."
+    ],
+    exemple: "En voyage, Sofiane s'arrête dans une mosquée de quartier et prie le ʿaṣr derrière l'imam, un résident. Il prie quatre rakʿa avec lui. Selon l'avis retenu, il refait ensuite son ʿaṣr tant que le temps dure.",
+    erreurs_frequentes: [
+      "Saluer après deux rakʿa derrière un imam résident, sous prétexte qu'on est voyageur.",
+      "Croire que la prière complète faite derrière le résident est nulle."
+    ],
+    termes: [
+      { ar: "اِقْتِدَاء", translit: "iqtidâ'", def: "Suivre un imām dans la prière." },
+      { ar: "الإِعَادَةُ فِي الوَقْتِ", translit: "al-iʿâdatou fî l-waqt", def: "Refaire la prière seulement tant que son temps n'est pas sorti." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Sofiane, voyageur, rejoint un imam résident dès la première rakʿa du ʿaṣr. Combien de rakʿa prie-t-il ?", choix: ["Deux, puis il salue", "Deux, puis il attend assis", "Trois", "Quatre, avec l'imam"], bonne: 3, explication: "« اتَّبَعَهُ وَأَتَمَّ مَعَهُ »." },
+      { q: "Mise en situation : Sofiane, qui veut raccourcir, ne rejoint l'imam résident que dans l'assise finale. Que fait-il après le salut ?", choix: ["Il prie quatre rakʿa", "Il prie trois rakʿa", "Il prie deux rakʿa", "Il ne prie plus rien"], bonne: 2, explication: "« لَمْ يُتِمَّ صَلَاتَهُ، وَكَانَ عَلَيْهِ قَصْرُهَا »." },
+      { q: "Selon l'avis que retient al-Dardīr, que fait ensuite celui qui a prié en entier derrière le résident ?", choix: ["Il refait sa prière si le temps dure encore", "Rien", "Il la refait à jamais", "Il fait la prosternation d'oubli"], bonne: 0, explication: "« وَالْمُعْتَمَدُ الْإِعَادَةُ بِوَقْتٍ »." },
+      { q: "Pourquoi est-ce plus déconseillé que l'inverse ?", choix: ["Parce que le résident récite plus longtemps", "Parce que le voyageur perd la sunna du raccourcissement", "Parce que l'imam doit être voyageur", "Parce que la mosquée est réservée aux résidents"], bonne: 1, explication: "« لِمُخَالَفَةِ الْمُسَافِرِ سُنَّتَهُ بِلُزُومِهِ الْإِتْمَامَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "151" },
+    alertes: [
+      "Texte : dans Mawāhib (569/701), « وَقَالَهُ فِي الْمُدَوَّنَةِ فِي سَمَاعِ أَصْبَغَ » mêle deux ouvrages (l'audition d'Aṣbagh n'est pas une partie de la Mudawwana) ; ce renvoi n'est pas exploité (n° 1230).",
+      "Le mot « وَكُرِهَ » porte aussi sur le cas de la fiche 22d (le résident derrière un voyageur).",
+      "Qualification : « makruh » d'après le matn et al-Dardīr ; nature « autre ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 365 (Shamela 21604, page 364) ; témoins : al-Kharashī et al-ʿAdawī (91/417–418) ; al-Mawwāq (21611/659–660)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-24",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 24,
+    titre: "Le voyageur qui a voulu prier complet et l'a fait : il refait dans le temps",
+    titre_ar: "وَإِنْ أَتَمَّ مُسَافِرٌ نَوَى إتْمَامًا أَعَادَ بِوَقْتٍ",
+    objectif: "Savoir ce que vaut la prière du voyageur qui a choisi de prier en entier.",
+    matn: "وَإِنْ أَتَمَّ مُسَافِرٌ نَوَى إتْمَامًا أَعَادَ بِوَقْتٍ",
+    regle_pratique: "Le voyageur qui a l'intention de prier en entier et le fait, exprès, par ignorance ou parce qu'il croit suivre un avis, a une prière valable ; il lui est recommandé de la refaire raccourcie si le temps n'en est pas sorti, ou en entier s'il est arrivé chez lui entre-temps.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Sans reprise, la prière reste valable (Ibn Rushd, par al-Mawwāq : « أَنَّ صَلَاتَهُ صَحِيحَةٌ »)."
+    },
+    explication: "Al-Dardīr : le segment vise celui qui a cette intention « عَمْدًا أَوْ جَهْلًا أَوْ تَأْوِيلًا » ; il refait sa prière en voyageur s'il n'est pas rentré, en résident s'il l'est, « وَلَا سُجُودَ عَلَيْهِ ». Pas de prosternation d'oubli, car en priant quatre rakʿa il a fait ce que son intention lui imposait. Al-Ḥaṭṭāb : « فَإِنْ حَضَرَ فِي الْوَقْتِ أَعَادَهَا أَرْبَعًا », comme celui qui a prié en voyage avec un vêtement impur puis arrive chez lui avant la fin du temps.",
+    aqwal: [
+      { auteur: "Ibn Rushd, d'après l'école (par al-Mawwāq)", avis: "Prière valable ; « وَيُسْتَحَبُّ أَنْ يُعِيدَهَا فِي الْوَقْتِ سَفَرِيَّةً، فَإِنْ حَضَرَ فِيهِ أَعَادَهَا أَرْبَعًا ».", statut: "non_precise" },
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "« مَنْ صَلَّى فِي السَّفَرِ أَرْبَعًا أَعَادَ فِي الْوَقْتِ رَكْعَتَيْنِ ».", statut: "non_precise" },
+      { auteur: "Sanad (par al-Kharashī)", avis: "Celui qui ne sait plus s'il a voulu raccourcir ou non : « فَلْيُتِمَّ ثُمَّ يُعِيدُ فِي الْوَقْتِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : reprise dans le temps, sans prosternation d'oubli (al-Dardīr).",
+    tarjih_hattab: "Les mots « أَعَادَ بِوَقْتٍ » ne sont que dans certaines copies de Khalīl, mais il les faut : « وَبِهِ يَصِحُّ الْكَلَامُ ».",
+    tanbihat: [
+      "Al-Kharashī : ce segment vise l'intention prise avant la prière ; les fiches 22b et 22c, celle qui naît pendant ou après.",
+      "La durée de ce temps est discutée : voir la fiche 26b."
+    ],
+    divergences: [
+      "Concordance — les mots « أَعَادَ بِوَقْتٍ » : al-Dardīr les dit absents de la plupart des copies, « فَيَجِبُ تَقْدِيرُهُ » ; al-Ḥaṭṭāb les juge nécessaires au sens."
+    ],
+    exemple: "Pendant un voyage, Lucas prie son ẓuhr en quatre rakʿa, pensant que c'est plus méritoire. Sa prière est valable ; il est recommandé qu'il la refasse en deux rakʿa si le temps dure encore.",
+    erreurs_frequentes: [
+      "Croire que prier en entier en voyage vaut mieux que raccourcir.",
+      "Croire que cette prière est nulle, ou qu'il faut la réparer par une prosternation d'oubli."
+    ],
+    termes: [
+      { ar: "إِتْمَام", translit: "itmâm", def: "Prier en entier les prières de quatre rakʿa, sans les raccourcir." },
+      { ar: "مُتَأَوِّل", translit: "mouta'awwil", def: "Celui qui agit selon une interprétation erronée de la règle, en croyant bien faire." },
+      { ar: "الإِعَادَةُ فِي الوَقْتِ", translit: "al-iʿâdatou fî l-waqt", def: "Refaire la prière seulement tant que son temps n'est pas sorti." }
+    ],
+    quiz: [
+      { q: "Mise en situation : en voyage, Lucas prie exprès son ẓuhr en quatre rakʿa. Que lui recommande-t-on ?", choix: ["De le refaire en deux rakʿa si le temps dure encore", "De le refaire à jamais", "De faire la prosternation d'oubli", "De jeûner un jour"], bonne: 0, explication: "« وَيُسْتَحَبُّ أَنْ يُعِيدَهَا فِي الْوَقْتِ سَفَرِيَّةً »." },
+      { q: "Mise en situation : Lucas arrive chez lui avant la fin du temps. Comment refait-il cette prière ?", choix: ["En deux rakʿa", "En quatre rakʿa", "En trois rakʿa", "Il ne la refait plus"], bonne: 1, explication: "« فَإِنْ حَضَرَ فِي الْوَقْتِ أَعَادَهَا أَرْبَعًا »." },
+      { q: "Pourquoi n'y a-t-il pas de prosternation d'oubli ?", choix: ["Parce que le voyageur n'en fait jamais", "Parce que la prière est nulle", "Parce que le temps est court", "Parce qu'il a fait ce que son intention lui imposait"], bonne: 3, explication: "Al-Dardīr : « لِأَنَّهُ فَعَلَ مَا يَلْزَمُهُ فِعْلُهُ حَيْثُ نَوَى الْإِتْمَامَ »." },
+      { q: "Que fait, selon Sanad, celui qui ne sait plus s'il a voulu raccourcir ou prier en entier ?", choix: ["Il salue après deux rakʿa", "Il interrompt sa prière", "Il prie en entier, puis refait dans le temps", "Il prie trois rakʿa"], bonne: 2, explication: "« فَلْيُتِمَّ ثُمَّ يُعِيدُ فِي الْوَقْتِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "151" },
+    alertes: [
+      "Texte : « أَعَادَ بِوَقْتٍ » manque chez al-Kharashī, al-Mawwāq et dans la plupart des copies selon al-Dardīr ; le matn suit Mawāhib, al-Dardīr et le Mukhtaṣar seul.",
+      "Qualification : « mandub » d'après Ibn Rushd, par al-Mawwāq (« وَيُسْتَحَبُّ ») ; nature « autre ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 365 (Shamela 21604, page 364) ; témoins : al-Kharashī et al-ʿAdawī (91/418) ; al-Mawwāq (21611/660–661)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-15-25",
+    kitab: "sal", bab: "01", fasl: "15", ordre: 25,
+    titre: "Par oubli : prosternation d'oubli",
+    titre_ar: "وَإِنْ سَهْوًا سَجَدَ",
+    objectif: "Connaître l'avis de la prosternation d'oubli pour le voyageur distrait, et savoir qu'il n'est pas l'avis retenu.",
+    matn: "وَإِنْ سَهْوًا سَجَدَ",
+    regle_pratique: "Le voyageur qui, oubliant qu'il voyage ou qu'on raccourcit, a eu l'intention de prier en entier et l'a fait, se prosterne pour l'oubli selon un premier avis ; mais l'avis retenu est qu'il refait sa prière dans le temps, sans cette prosternation (fiche 26).",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas l'effet de l'omission de cette prosternation."
+    },
+    explication: "Al-Ḥaṭṭāb, d'après at-Tawḍīḥ : « أَيْ سَهَا عَنْ كَوْنِهِ مُسَافِرًا أَوْ سَهَا عَنْ التَّقْصِيرِ سَجَدَ بَعْدَ السَّلَامِ ». Al-Dardīr : il se prosterne « مُرَاعَاةً لِحُصُولِ السَّهْوِ فِي نِيَّتِهِ », même s'il a ensuite prié quatre rakʿa sciemment, et ceux qui le suivent se prosternent avec lui. Al-Kharashī : après le salut, car prier en entier est ici une sorte d'ajout, « مِنْ مَعْنَى الزِّيَادَةِ ». Mais al-Dardīr conclut sur cet avis : « وَهُوَ ضَعِيفٌ ».",
+    aqwal: [
+      { auteur: "Premier avis d'Ibn al-Qāsim (par al-Mawwāq)", avis: "La prosternation suffit ; il en est revenu : « رَجَعَ ابْنُ الْقَاسِمِ فِي نَاسِي سَفَرِهِ عَنْ الِاكْتِفَاءِ بِسُجُودِ السَّهْوِ ».", statut: "qawl" },
+      { auteur: "Saḥnūn (par al-Mawwāq et al-Dasūqī)", avis: "Il rejette cet avis : si l'oubli appelait la prosternation, le faire exprès obligerait à refaire à jamais.", statut: "non_precise" }
+    ],
+    muatamad: "Cet avis n'est pas retenu : al-Dardīr le dit faible. L'avis retenu est la reprise dans le temps, sans prosternation (al-ʿAdawī : « وَهُوَ الرَّاجِحُ ») ; voir la fiche 26.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī défend l'explication qui réunit les deux oublis, celui du voyage et celui du raccourcissement : at-Tawḍīḥ et al-Mawwāq, d'après Mālik, la portent ; Ibn ʿĀshir n'admettait que l'oubli du voyage, ce qui est « غَيْرُ ظَاهِرٍ »."
+    ],
+    divergences: [
+      "Divergence — Khalīl donne d'abord cet avis, puis le corrige au segment suivant (« وَالْأَصَحُّ إعَادَتُهُ »). Al-Ḥaṭṭāb l'explique sans le critiquer ; al-Dardīr : « وَهُوَ ضَعِيفٌ »."
+    ],
+    exemple: "Au troisième jour de son voyage, Marc, distrait, prie son ʿaṣr en quatre rakʿa comme chez lui. Selon le premier avis, il se prosterne pour l'oubli après le salut ; selon l'avis retenu, il refait son ʿaṣr en deux rakʿa si le temps dure encore.",
+    erreurs_frequentes: [
+      "S'en tenir à la prosternation d'oubli, alors que l'avis retenu est de refaire la prière dans le temps.",
+      "Faire les deux : l'avis qui demande la reprise n'y ajoute pas de prosternation."
+    ],
+    termes: [
+      { ar: "سُجُودُ السَّهْوِ", translit: "soujoûdou s-sahw", def: "Prosternation d'oubli : deux prosternations faites pour réparer un oubli dans la prière." },
+      { ar: "سَهْو", translit: "sahw", def: "Oubli, inadvertance." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Marc, distrait, a prié quatre rakʿa en voyage. Que retient-on, d'après al-Dardīr et al-ʿAdawī ?", choix: ["Il se prosterne et refait la prière", "Il se prosterne seulement", "Il ne fait rien", "Il refait sa prière dans le temps, sans prosternation"], bonne: 3, explication: "L'avis de la prosternation est « ضَعِيفٌ » ; la reprise dans le temps est l'avis retenu." },
+      { q: "De quel oubli s'agit-il, selon al-Ḥaṭṭāb ?", choix: ["Oublier qu'on voyage, ou qu'on raccourcit", "Oublier une rakʿa", "Oublier la fātiḥa", "Oublier l'heure"], bonne: 0, explication: "« سَهَا عَنْ كَوْنِهِ مُسَافِرًا أَوْ سَهَا عَنْ التَّقْصِيرِ »." },
+      { q: "Selon le premier avis, quand se prosterne-t-on ?", choix: ["Avant le salut", "Au début de la prière", "Après le salut", "Le lendemain"], bonne: 2, explication: "« سَجَدَ بَعْدَ السَّلَامِ »." },
+      { q: "Qui est revenu sur cet avis ?", choix: ["Al-Kharashī", "Ibn al-Qāsim", "Khalīl", "Ibn ʿĀshir"], bonne: 1, explication: "« رَجَعَ ابْنُ الْقَاسِمِ فِي نَاسِي سَفَرِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "151" },
+    alertes: [
+      "Qualification : « sunna » vise la prosternation d'oubli, dont le statut est traité au faṣl de l'oubli ; le passage ne le donne pas ici ; nature « autre ». L'avis n'est pas l'avis retenu.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 365 (Shamela 21604, page 364) ; témoins : al-Kharashī et al-ʿAdawī (91/418) ; al-Mawwāq (21611/660–661)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-190 */
 ]);
