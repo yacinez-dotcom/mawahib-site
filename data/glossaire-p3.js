@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.02
+/* Données — Glossaire, partie 3 — v2.03
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -166,7 +166,8 @@
    v1.99 : 11 termes de l’unité 186 (sal-01-15-07 à -12) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v2.00 : 9 termes de l’unité 187 (sal-01-15-13 à -16b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v2.01 : 8 termes de l’unité 188 (sal-01-15-17 à -19b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
-   v2.02 : 6 termes de l’unité 189 (sal-01-15-20 à -22) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
+   v2.02 : 6 termes de l’unité 189 (sal-01-15-20 à -22) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
+   v2.03 : 3 termes de l’unité 192 (sal-01-15-29 à -33) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -836,6 +837,10 @@ App.data.ajouterTermes([
   { ar: "دَارُ الْحَرْبِ", translit: "dârou l-harb", def: "Territoire ennemi ; ici, d'après al-Dasūqī, tout lieu où l'armée craint l'ennemi, quel que soit le pays." },
   { ar: "الْعِلْمُ عَادَةً", translit: "al-ʿilmou ʿâdatan", def: "Le savoir tiré de l'usage : ce qu'on tient pour certain parce que les choses se passent ainsi d'habitude." },
   { ar: "الْإِقَامَةُ الْمُجَرَّدَةُ", translit: "al-iqâmatou l-moujarrada", def: "Le séjour nu : rester sur place sans avoir l'intention d'y demeurer." },
-  { ar: "مُنْتَهَى السَّفَرِ", translit: "mountahâ s-safar", def: "Le terme du voyage : le lieu de destination, d'où le retour est un nouveau voyage." }
+  { ar: "مُنْتَهَى السَّفَرِ", translit: "mountahâ s-safar", def: "Le terme du voyage : le lieu de destination, d'où le retour est un nouveau voyage." },
+  /* Unité 192 */
+  { ar: "سَفْر", translit: "safr", def: "Des voyageurs : nom collectif, à ne pas confondre avec سَفَر, le voyage." },
+  { ar: "أَوْبَة", translit: "awba", def: "Le retour du voyageur chez lui, son affaire réglée." },
+  { ar: "طُرُوق", translit: "touroûq", def: "Arriver chez les siens de nuit, à l'improviste." }
 /* FIN-GLOSSAIRE */
 ]);
