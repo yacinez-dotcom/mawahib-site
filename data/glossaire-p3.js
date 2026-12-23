@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.09
+/* Données — Glossaire, partie 3 — v2.10
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -173,7 +173,8 @@
    v2.06 : 2 termes de l’unité 195 (sal-01-15-39 à -41c) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v2.07 : 1 terme de l’unité 196 (sal-01-15-41d à -42) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v2.08 : 2 termes de l’unité 198 (sal-01-16-01 à -04b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
-   v2.09 : 6 termes de l’unité 199 (sal-01-16-05 à -08b) ; « تَرَدُّد », « صَحْن », « جَامِع » et « اِسْتِيطَان », déjà définis, restent dans les fiches seulement. */
+   v2.09 : 6 termes de l’unité 199 (sal-01-16-05 à -08b) ; « تَرَدُّد », « صَحْن », « جَامِع » et « اِسْتِيطَان », déjà définis, restent dans les fiches seulement.
+   v2.10 : 6 termes de l’unité 200 (sal-01-16-09 à -12) ; « فَرْسَخ », « اِسْتِخْلَاف », « رُعَاف », « خُطْبَة », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -872,6 +873,13 @@ App.data.ajouterTermes([
   { ar: "مَحْجُور", translit: "mahjoûr", def: "Dont l'accès est réservé : on n'y entre pas sans permission." },
   { ar: "بَيْتُ الْقَنَادِيلِ", translit: "baytou l-qanâdîl", def: "La réserve où l'on garde les lampes de la mosquée ; pièce à l'accès réservé." },
   { ar: "التَّقَرِّي", translit: "at-taqarrî", def: "Pour un groupe : pouvoir former un village, y demeurer en sécurité sans dépendre d'autrui." },
-  { ar: "الثَّوَاءُ", translit: "ath-thawâ'", def: "Le fait de demeurer, de séjourner dans un lieu." }
+  { ar: "الثَّوَاءُ", translit: "ath-thawâ'", def: "Le fait de demeurer, de séjourner dans un lieu." },
+  /* Unité 200 */
+  { ar: "إِقَامَةٌ تَقْطَعُ السَّفَرَ", translit: "iqâma taqtaʿou s-safar", def: "Séjour qui met fin au statut de voyageur : quatre jours au moins, décidés d'avance." },
+  { ar: "الْخَلِيفَةُ الْحَاكِمُ", translit: "al-khalîfatou l-hâkim", def: "Le calife, chef des musulmans ; ici aussi celui qui le représente pour le pouvoir et la prière." },
+  { ar: "قَرْيَةُ جُمُعَةٍ", translit: "qaryatou joumouʿa", def: "Localité où les conditions de la prière du vendredi sont réunies." },
+  { ar: "الْخَاطِبُ", translit: "al-khâtib", def: "Celui qui fait le sermon." },
+  { ar: "وَعْظ", translit: "waʿz", def: "Exhortation : rappeler le bien et mettre en garde contre le mal." },
+  { ar: "سَجْع", translit: "sajʿ", def: "Prose rythmée et rimée, d'usage dans les sermons." }
 /* FIN-GLOSSAIRE */
 ]);

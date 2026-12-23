@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 40 — v40.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 40 — v40.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : fin du faṣl sal-01-15 (la prière du voyageur) ; début du faṣl sal-01-16 (la prière du vendredi).
@@ -10,7 +10,10 @@
            témoins : al-Kharashī et al-ʿAdawī (91/426–429), al-Mawwāq (21611/670–674).
    v40.2 : unité 199 — sal-01-16-05 à -08b, le toit, l'intention de durée, les cinq prières, les abords, le groupe requis (Mawāhib,
            t. 2, p. 160–164 ; al-Dardīr / al-Dasūqī, t. 1, p. 375–377) (2026-12-24) ; n° 1253 à 1258 ; témoins : al-Kharashī et
-           al-ʿAdawī (91/429–431), al-Mawwāq (21611/673–677), ʿUlaysh (21614/417–418, 447), al-Zurqānī et al-Bunānī (14297/604–605, 636). */
+           al-ʿAdawī (91/429–431), al-Mawwāq (21611/673–677), ʿUlaysh (21614/417–418, 447), al-Zurqānī et al-Bunānī (14297/604–605, 636).
+   v40.3 : unité 200 — sal-01-16-09 à -12, l'imam, le calife de passage, l'empêchement, les deux sermons (Mawāhib, t. 2, p. 164–165 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 377–379) (2026-12-24) ; n° 1259 à 1262 ; témoins : al-Kharashī et al-ʿAdawī (91/431–432),
+           al-Mawwāq (21611/678–680), ʿUlaysh (21614/420–422), al-Zurqānī (14297/608). */
 App.data.ajouterFiches([
   /* Unité 196 — fin du faṣl sal-01-15 et synthèse */
   {
@@ -974,6 +977,363 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 376–377 (Shamela 21604, pages 375–376) ; témoins : al-Kharashī et al-ʿAdawī (91/430–431) ; al-Mawwāq (21611/676–677)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-199 */
+  /* Unité 200 — sal-01-16-09 à -12 : l'imam, le calife de passage, l'empêchement, les deux sermons */
+  {
+    id: "sal-01-16-09",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 9,
+    titre: "Condition : un imam résident",
+    titre_ar: "بِإِمَامٍ مُقِيمٍ",
+    objectif: "Savoir qui peut diriger la prière du vendredi, et si un imam venu d'ailleurs convient.",
+    matn: "بِإِمَامٍ مُقِيمٍ",
+    regle_pratique: "L'imam du vendredi ne doit pas être un voyageur ; il n'a pas besoin d'habiter le lieu à demeure : celui qui y séjourne au moins quatre jours pour une autre raison que le sermon, ou qui habite à environ un farsakh, peut diriger la prière.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Dirigée par un simple voyageur, la prière du vendredi n'est pas valable, sauf le cas du calife (fiche 10)."
+    },
+    explication: "Que veut dire « résident » ? Al-Ḥaṭṭāb pose la question : celui qui habite le lieu pour de bon, ou celui qui y séjourne assez pour ne plus être un voyageur ? Il retient le second sens : les savants opposent toujours l'imam résident au voyageur, « الْإِقَامَةُ الْمُقَابِلَةُ لِلسَّفَرِ ». Al-Dardīr le dit aussi : un séjour « إقَامَةً تَقْطَعُ حُكْمَ السَّفَرِ ». L'homme qui a décidé de rester quatre jours convient donc, même s'il repart aussitôt après la prière. De même celui qui habite hors du village, à environ un farsakh, car il est tenu d'y venir. S'il habite plus loin, il compte comme voyageur. Un point ferme la porte aux arrangements : si l'on décide de séjourner dans le seul but de faire le sermon, l'on ne peut diriger la prière (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "« لَا يَؤُمُّ الْمُسَافِرُ فِي الْجُمُعَةِ ابْتِدَاءً » : le voyageur ne dirige pas cette prière, ni dès le début ni comme remplaçant.", statut: "non_precise" },
+      { auteur: "Ashhab et Saḥnūn (par al-Mawwāq)", avis: "Le voyageur peut la diriger dans les deux cas.", statut: "qawl" },
+      { auteur: "Aṭ-Ṭarābulusī, suivi par Nāṣir ad-Dīn al-Laqānī dans une fatwa (par al-Ḥaṭṭāb)", avis: "L'imam doit habiter le lieu à demeure. Al-Dasūqī : « فَهُوَ ضَعِيفٌ ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : un séjour qui met fin au voyage suffit, « وَهُوَ الْمُعْتَمَدُ » (al-Dasūqī).",
+    tarjih_hattab: "Un imam qui n'est pas voyageur suffit : « وَهُوَ الظَّاهِرُ مِنْ إطْلَاقِ أَهْلِ الْمَذْهَبِ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb rapporte un cas débattu : personne au village ne sait prêcher, et un homme vient de l'extérieur, à moins de trois milles. Abū Ibrāhīm le refusait ; Yūsuf ibn ʿUmar dit que la fatwa de son temps l'admettait, « بِجَوَازِ ذَلِكَ ».",
+      "Al-Dasūqī : cet homme séjournant ou voisin ne peut pas être simple fidèle derrière l'un des douze habitants quand ils ne sont que douze ; c'est lui qui doit diriger.",
+      "Al-ʿAdawī : on demande à l'imam moins qu'aux douze, car il représente le calife, dont on n'exige même pas qu'il réside."
+    ],
+    divergences: [
+      "Point à comparer — faut-il que le village n'ait personne pour prêcher ? Al-Jazūlī et Yūsuf ibn ʿUmar posent cette limite, d'après al-Dasūqī ; lui-même, d'après al-Bunānī, l'écarte en s'appuyant sur al-Ḥaṭṭāb : c'est permis dans tous les cas."
+    ],
+    exemple: "Un professeur passe dix jours chez son frère, dans un village. Il est venu pour la famille, non pour prêcher. L'imam habituel étant malade, on lui confie le sermon et la prière du vendredi : c'est valable, même s'il repart le soir même.",
+    erreurs_frequentes: [
+      "Confier la prière du vendredi à un voyageur qui ne reste qu'un ou deux jours.",
+      "Croire que seul un habitant du lieu peut la diriger.",
+      "Décider de rester quatre jours dans le seul but de prêcher."
+    ],
+    termes: [
+      { ar: "إِقَامَةٌ تَقْطَعُ السَّفَرَ", translit: "iqâma taqtaʿou s-safar", def: "Séjour qui met fin au statut de voyageur : quatre jours au moins, décidés d'avance." },
+      { ar: "فَرْسَخ", translit: "farsakh", def: "Mesure de distance de trois milles." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un homme séjourne dix jours chez son frère, qui habite le village. Peut-il diriger la prière du vendredi ?", choix: ["Oui, il n'est plus voyageur", "Non, il n'habite pas le village", "Non, sauf s'il est le plus âgé", "Oui, mais sans faire le sermon"], bonne: 0, explication: "« مُسَافِرٌ نَوَى إقَامَةَ أَرْبَعَةِ أَيَّامٍ »." },
+      { q: "Et s'il a décidé de séjourner uniquement pour faire le sermon ?", choix: ["Il le peut, comme les autres", "Il le peut si on le paie", "Il ne peut pas diriger la prière", "Il le peut une seule fois"], bonne: 2, explication: "« وَأَمَّا لَوْ نَوَى الْإِقَامَةَ لِأَجْلِهَا فَلَا تَصِحُّ إمَامَتُهُ »." },
+      { q: "Que veut dire « résident » ici, selon al-Ḥaṭṭāb ?", choix: ["Né dans le village", "Propriétaire d'une maison", "Employé par la mosquée", "Qui n'est pas voyageur"], bonne: 3, explication: "« الْإِقَامَةُ الْمُقَابِلَةُ لِلسَّفَرِ »." },
+      { q: "Comment al-Dasūqī juge-t-il l'avis qui exige un imam habitant le lieu à demeure ?", choix: ["Il le dit répandu", "Il le dit faible", "Il le dit unanime", "Il ne le mentionne pas"], bonne: 1, explication: "« فَهُوَ ضَعِيفٌ كَمَا قَالَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "164" },
+    alertes: [
+      "Texte : le « ص » porte « وَبِإِمَامٍ » ; leçon d'al-Dardīr et d'al-Kharashī retenue (n° 1248).",
+      "Précisé : le savant qui soutient cet avis est « ابْنِ غَلَّابٍ » chez al-Dasūqī et ʿUlaysh (21614/420), « ابْنُ عَلَاقٍ » chez al-Kharashī et al-Mawwāq (21611/679), de même chez al-Zurqānī (14297/608) ; il n'est pas nommé dans la fiche (n° 1259).",
+      "Précisé : la fin de la phrase d'al-Jazūlī est altérée, et al-Ḥaṭṭāb le note lui-même : « اُنْظُرْ مَا مَعْنَى آخِرِ كَلَامِهِ » ; le sens est donné par al-Dasūqī, qui lui prête la limite rapportée ci-dessus (n° 1260).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 377 (Shamela 21604, page 376) ; témoins : al-Kharashī et al-ʿAdawī (91/431) ; al-Mawwāq (21611/678–679) ; ʿUlaysh (21614/420)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-10",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 10,
+    titre: "Sauf le calife de passage dans un village de jumuʿa ; elle ne lui est pas obligatoire",
+    titre_ar: "إلَّا الْخَلِيفَةَ يَمُرُّ بِقَرْيَةِ جُمُعَةٍ وَلَا تَجِبُ عَلَيْهِ",
+    objectif: "Connaître la seule exception à la règle de l'imam résident.",
+    matn: "إلَّا الْخَلِيفَةَ يَمُرُّ بِقَرْيَةِ جُمُعَةٍ وَلَا تَجِبُ عَلَيْهِ",
+    regle_pratique: "Le chef de l'État, ou celui qui le représente à la fois pour gouverner et pour diriger la prière, peut conduire la prière du vendredi dans une localité de son territoire même s'il est en voyage, à condition d'arriver avant qu'on l'ait faite.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le calife en voyage n'est pas tenu à la prière du vendredi ; la diriger lui est seulement recommandé, « بَلْ يُنْدَبُ » (al-Dardīr)."
+    },
+    explication: "Un voyageur ne dirige pas la prière du vendredi (fiche 09). Khalīl excepte le calife, quand il passe dans une localité où elle est établie. La raison est dans la Mudawwana : « لِأَنَّهُ إمَامُهُمْ », il est leur imam, et il ne convient pas qu'il la prie derrière son propre gouverneur. Al-Ḥaṭṭāb relève que la formule de Khalīl semble réserver ce droit au calife. Or le texte de la Mudawwana qu'il cite parle de tout émir : « كُلَّ أَمِيرٍ إذَا مَرَّ بِقَرْيَةٍ مِمَّا فِي عَمَلِهِ » peut l'y tenir. Al-Dardīr l'étend au représentant du calife « فِي الْحُكْمِ وَالصَّلَاةِ », pour le pouvoir et la prière. Le juge n'en fait pas partie : il ne le représente que pour juger.",
+    aqwal: [
+      { auteur: "Mālik, la Mudawwana (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "L'émir en voyage qui passe dans une localité de son territoire où l'on prie le vendredi dirige cette prière.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (al-Dasūqī)", avis: "S'il arrive après la première rakʿa, la prière commencée derrière un autre reste valable.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : le calife ou son représentant, de passage dans une localité de son territoire, avant leur prière (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : s'il arrive après leur prière, alors qu'il reste du temps, il ne la refait pas ; il prie le ẓuhr.",
+      "Al-Dasūqī : s'il arrive pendant leur prière, même après une rakʿa, elle s'annule ; lui, ou un autre avec sa permission, recommence le sermon et la prière."
+    ],
+    divergences: [
+      "Point à comparer — à qui s'étend l'exception. Al-Ḥaṭṭāb : le texte de la Mudawwana vise tout émir dans son territoire. Al-ʿAdawī : il ne s'agit pas du seul souverain suprême, « بَلْ كُلَّ حَاكِمٍ », mais de tout gouvernant qui a aussi la charge de la prière."
+    ],
+    exemple: "Un gouverneur, chargé aussi de diriger la prière, visite pour une journée une ville de sa province. Il arrive avant le sermon : il peut prêcher et diriger la prière du vendredi. Un juge en visite dans les mêmes conditions ne le peut pas.",
+    erreurs_frequentes: [
+      "Étendre l'exception à tout visiteur de marque.",
+      "Refaire la prière du vendredi parce qu'un gouvernant arrive après elle."
+    ],
+    termes: [
+      { ar: "الْخَلِيفَةُ الْحَاكِمُ", translit: "al-khalîfatou l-hâkim", def: "Le calife, chef des musulmans ; ici aussi celui qui le représente pour le pouvoir et la prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un gouverneur qui a aussi la charge de la prière passe pour un jour dans une ville de sa province, avant le sermon. Peut-il diriger la prière du vendredi ?", choix: ["Non, il est voyageur", "Oui, s'il reste quatre jours", "Oui, bien qu'il soit en voyage", "Non, sauf si l'imam est absent"], bonne: 2, explication: "« أَوْ نَائِبَهُ فِي الْحُكْمِ وَالصَّلَاةِ »." },
+      { q: "Pourquoi le juge de passage n'a-t-il pas ce droit ?", choix: ["Il ne représente le calife que pour juger", "Il est trop occupé", "Il n'a pas le droit de voyager", "Il doit prier chez lui"], bonne: 0, explication: "« فَإِنَّهُ نَائِبُهُ فِي الْحُكْمِ فَقَطْ »." },
+      { q: "La prière du vendredi est-elle obligatoire pour le calife en voyage ?", choix: ["Oui, comme pour tous", "Oui, s'il entend l'appel", "Oui, dans son territoire", "Non"], bonne: 3, explication: "« لَا تَجِبُ عَلَيْهِ » : il est voyageur." },
+      { q: "Il arrive quand la prière est finie. Que fait-il ?", choix: ["Il refait la prière du vendredi", "Il prie le ẓuhr", "Il fait un sermon seul", "Il attend le vendredi suivant"], bonne: 1, explication: "« بَلْ يُصَلِّي ذَلِكَ الْخَلِيفَةُ الظُّهْرَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "164-165" },
+    alertes: [
+      "Texte : le « ص » porte « بِقَرْيَةٍ جُمُعَةً » et s'arrête là ; corrigé et complété d'après al-Dardīr (n° 1248).",
+      "La règle pratique dit « chef de l'État » pour le calife : simple équivalent en français, le texte ne parle que du calife, de l'émir et de leur représentant.",
+      "Qualification : « mandub », d'après « بَلْ يُنْدَبُ » (al-Dardīr) ; nature « autre », car le segment énonce une exception.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 377–378 (Shamela 21604, pages 376–377) ; témoins : al-Kharashī et al-ʿAdawī (91/431) ; al-Mawwāq (21611/679) ; ʿUlaysh (21614/420)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-10b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 10,
+    titre: "Dans un village sans jumuʿa, elle est nulle pour lui et pour eux",
+    titre_ar: "وَبِغَيْرِهَا تَفْسُدُ عَلَيْهِ وَعَلَيْهِمْ",
+    objectif: "Savoir que même le calife ne peut créer une prière du vendredi là où ses conditions manquent.",
+    matn: "وَبِغَيْرِهَا تَفْسُدُ عَلَيْهِ وَعَلَيْهِمْ",
+    regle_pratique: "Là où les conditions de la prière du vendredi ne sont pas réunies, personne ne peut l'établir, pas même le chef de l'État : si on la fait quand même, elle est nulle pour lui comme pour ceux qui l'ont suivi.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "La prière est nulle pour tous, « وَلَوْ أَتَمُّوا بَعْدَهُ », même s'ils ont complété après lui (al-Dasūqī)."
+    },
+    explication: "Un village « où l'on prie le vendredi » est un village qui réunit les conditions. Si elles manquent, par exemple si ses habitants sont trop peu nombreux pour former un village, le passage du calife n'y change rien. Al-Ḥaṭṭāb cite la Mudawwana sous le segment précédent : si l'émir la tient dans un village où ses habitants ne la font pas « لِصِغَرِهَا », car il est trop petit, « فَلَا تُجْزِئُهُمْ », elle ne leur suffit pas. Al-Mawwāq ajoute, de Mālik, qu'elle ne suffit pas non plus à l'émir. Pourquoi, alors qu'il est voyageur et pouvait prier deux rakʿa ? Ibn Yūnus : parce qu'il a récité à voix haute volontairement.",
+    aqwal: [
+      { auteur: "Mālik, la Mudawwana (par al-Mawwāq)", avis: "Si l'imam en voyage la tient par ignorance dans un village trop petit : « لَمْ تَجْزِهِمْ وَلَمْ تَجْزِهِ ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : nulle pour lui et pour eux (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī précise le cas : « لَا تَتَقَرَّى بِهِمْ قَرْيَةٌ غَالِبًا », les habitants ne peuvent, d'ordinaire, faire vivre un village (fiche 08)."
+    ],
+    divergences: [],
+    exemple: "Un gouverneur s'arrête un vendredi dans un hameau de trois maisons et y dirige une prière du vendredi. Elle est nulle pour lui et pour les habitants : chacun doit encore le ẓuhr.",
+    erreurs_frequentes: [
+      "Croire que la présence d'un gouvernant remplace les conditions du lieu.",
+      "Croire que la prière reste valable au moins pour lui, parce qu'il est en voyage."
+    ],
+    termes: [
+      { ar: "قَرْيَةُ جُمُعَةٍ", translit: "qaryatou joumouʿa", def: "Localité où les conditions de la prière du vendredi sont réunies." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un gouverneur tient la prière du vendredi dans un hameau de trois maisons. Pour qui est-elle valable ?", choix: ["Pour lui seul", "Pour les habitants seuls", "Pour ceux qui complètent ensuite", "Pour personne"], bonne: 3, explication: "« تَفْسُدُ عَلَيْهِ وَعَلَيْهِمْ »." },
+      { q: "Pourquoi ne tient-on pas cette prière dans ce hameau, selon la Mudawwana ?", choix: ["Parce qu'il est loin de La Mecque", "Parce qu'il est trop petit", "Parce qu'il n'a pas de marché", "Parce qu'il est pauvre"], bonne: 1, explication: "« لِصِغَرِهَا »." },
+      { q: "Pourquoi sa prière ne vaut-elle pas au moins comme prière de voyageur, selon Ibn Yūnus ?", choix: ["Parce qu'il a prêché debout", "Parce qu'il est parti trop tôt", "Parce qu'il a récité à voix haute volontairement", "Parce qu'il est arrivé en retard"], bonne: 2, explication: "« لِأَنَّهُ جَهَرَ فِيهَا عَامِدًا »." },
+      { q: "Les habitants ont complété la prière après son salut. Que vaut-elle ?", choix: ["Elle reste nulle", "Elle devient valable", "Elle vaut pour les anciens", "Elle vaut si le sermon était long"], bonne: 0, explication: "« أَيْ إذَا جَمَّعُوا مَعَهُ وَلَوْ أَتَمُّوا بَعْدَهُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "378" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; `ref` sur al-Dardīr. Al-Ḥaṭṭāb cite toutefois le passage de la Mudawwana sous le segment précédent (t. 2, p. 165).",
+      "Le « ẓuhr » de l'exemple découle de la nullité ; le passage ne le dit pas en toutes lettres.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 378 (Shamela 21604, page 377) ; témoins : al-Kharashī (91/431) ; al-Mawwāq (21611/679) ; ʿUlaysh (21614/421)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-10c",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 10,
+    titre: "Condition : l'imam est celui qui fait le sermon, sauf excuse",
+    titre_ar: "وَبِكَوْنِهِ الْخَاطِبَ إلَّا لِعُذْرٍ",
+    objectif: "Savoir si un homme peut prêcher et un autre diriger la prière.",
+    matn: "وَبِكَوْنِهِ الْخَاطِبَ إلَّا لِعُذْرٍ",
+    regle_pratique: "Le vendredi, celui qui fait le sermon doit aussi diriger la prière ; un autre ne prend sa place que si un empêchement le frappe une fois le sermon commencé, et l'on ne refait pas alors le sermon.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Si l'un prêche et l'autre dirige sans excuse, « بَطَلَتْ الصَّلَاةُ » (ʿUlaysh)."
+    },
+    explication: "Le sermon et la prière forment un tout : Ibn Rushd dit que l'on ne peut les partager « عَلَى إمَامَيْنِ », entre deux imams. Al-Dardīr donne des exemples d'excuse : la perte de la raison, ou un saignement de nez quand l'eau est loin. Un autre dirige alors la prière, « وَلَا يُعِيدُ الْخُطْبَةَ », sans refaire le sermon. L'excuse compte dès que le sermon a commencé, pas seulement après sa fin (al-Dasūqī). Et si l'imam est trop faible pour prêcher ? Il ne fait pas prêcher un autre pour diriger ensuite : celui qui prêche dirige, et l'imam prie derrière lui (Ibn al-Qāsim).",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "L'imam trop faible pour prêcher laisse aussi la prière : « فَلَا يُصَلِّي بِهِمْ هُوَ وَيَخْطُبُ غَيْرُهُ ».", statut: "non_precise" },
+      { auteur: "Mālik, la Mudawwana (par al-Mawwāq)", avis: "S'il perd ses ablutions pendant le sermon, il désigne quelqu'un pour le finir et diriger ; il n'aime pas que ce soit un homme qui n'a pas assisté au sermon.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Si l'on a pris un homme qui n'y a pas assisté : « فَإِنْ فَعَلَ فَأَرْجُو », j'espère que cela leur suffit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : condition de validité, sauf excuse survenue après le début du sermon (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Mawwāq, de Mālik : si un homme s'avance de lui-même, sans être désigné ni par l'imam ni par les fidèles, la prière leur suffit."
+    ],
+    divergences: [
+      "Point à comparer — la construction de la phrase de Khalīl : al-Dardīr en fait une seconde qualité de l'imam ; al-Dasūqī y voit une condition de plus dans la liste. La règle est la même."
+    ],
+    exemple: "L'imam vient de finir le sermon quand il s'évanouit. On l'emmène. Un fidèle qui a assisté au sermon s'avance et dirige les deux rakʿa, sans rien répéter. La prière est valable.",
+    erreurs_frequentes: [
+      "Partager les rôles par commodité : l'un prêche bien, l'autre récite bien.",
+      "Refaire tout le sermon quand l'imam est remplacé après l'avoir fini."
+    ],
+    termes: [
+      { ar: "الْخَاطِبُ", translit: "al-khâtib", def: "Celui qui fait le sermon." },
+      { ar: "اِسْتِخْلَاف", translit: "istikhlâf", def: "Désigner quelqu'un pour poursuivre à la place de l'imam empêché." }
+    ],
+    quiz: [
+      { q: "Mise en situation : une mosquée fait prêcher un orateur, puis un bon récitateur dirige la prière, sans excuse. Que vaut cette prière du vendredi ?", choix: ["Elle est valable", "Elle est valable si les deux sont résidents", "Elle est meilleure ainsi", "Elle n'est pas valable"], bonne: 3, explication: "« فَإِنْ خَطَبَ شَخْصٌ وَصَلَّى شَخْصٌ آخَرُ بَطَلَتْ الصَّلَاةُ » (ʿUlaysh)." },
+      { q: "L'imam s'évanouit après le sermon. Que fait son remplaçant ?", choix: ["Il refait les deux sermons", "Il fait prier le ẓuhr", "Il dirige la prière sans refaire le sermon", "Il refait le second sermon"], bonne: 2, explication: "« فَيُصَلِّي بِهِمْ غَيْرُهُ وَلَا يُعِيدُ الْخُطْبَةَ »." },
+      { q: "L'imam est trop faible pour prêcher. Que fait-il, selon Ibn al-Qāsim ?", choix: ["Il laisse un autre prêcher et diriger, et prie derrière lui", "Il laisse un autre prêcher, puis dirige", "Il annule la prière du vendredi", "Il prêche par écrit"], bonne: 0, explication: "« فَلَا يُصَلِّي بِهِمْ هُوَ وَيَخْطُبُ غَيْرُهُ »." },
+      { q: "Quel remplaçant Mālik n'aime-t-il pas ?", choix: ["Celui qui est jeune", "Celui qui n'a pas assisté au sermon", "Celui qui était au dernier rang", "Celui qui n'est pas de la famille de l'imam"], bonne: 1, explication: "« وَأَكْرَهُ أَنْ يَسْتَخْلِفَ مَنْ لَمْ يَشْهَدْ الْخُطْبَةَ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "378" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 378 (Shamela 21604, page 377) ; témoins : al-Kharashī et al-ʿAdawī (91/431–432) ; al-Mawwāq (21611/679–680) ; ʿUlaysh (21614/421)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-11",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 11,
+    titre: "Attendre l'imam si son empêchement doit vite cesser : obligatoire, selon l'avis le plus juste",
+    titre_ar: "وَوَجَبَ انْتِظَارُهُ لِعُذْرٍ قَرُبَ عَلَى الْأَصَحِّ",
+    objectif: "Savoir quand attendre l'imam qui sort pendant ou après le sermon, et quand le remplacer.",
+    matn: "وَوَجَبَ انْتِظَارُهُ لِعُذْرٍ قَرُبَ عَلَى الْأَصَحِّ",
+    regle_pratique: "Si l'imam doit s'absenter un court moment une fois le sermon commencé, par exemple pour refaire ses ablutions tout près, les fidèles doivent l'attendre ; si l'absence s'annonce longue, un autre dirige la prière.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne dit pas ce que vaut la prière si l'on n'a pas attendu un imam dont le retour était proche."
+    },
+    explication: "Al-Dardīr donne deux exemples d'empêchement court : des ablutions perdues après le sermon, ou un léger saignement de nez, « وَالْمَاءُ قَرِيبٌ », quand l'eau est proche. L'usage fixe ce qui est court ; al-Bisāṭī l'estime au temps des deux premières rakʿa d'une prière de quatre. Le texte de la Mudawwana semble pourtant dire que l'imam se fait remplacer sans qu'on l'attende. Pourquoi Khalīl préfère-t-il l'attente ? Al-Ḥaṭṭāb l'explique : Sanad rapporte la même règle d'Ibn al-Jallāb et de Mālik, et y voit une explication de la Mudawwana, « جَعَلَهُ تَفْسِيرًا » : celle-ci ne parlerait que de l'absence longue.",
+    aqwal: [
+      { auteur: "Ibn Kināna et Ibn Abī Ḥāzim (par al-Ḥaṭṭāb) ; Saḥnūn, d'après Ibn Yūnus (par al-Dasūqī)", avis: "L'attente est obligatoire si l'empêchement est court.", statut: "rajih" },
+      { auteur: "Mālik, d'après Ibn ʿArafa ; texte apparent de la Mudawwana (par al-Ḥaṭṭāb)", avis: "On le remplace, sans devoir attendre.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr explique l'obligation d'attendre comme la règle du texte et ne cite l'autre avis que par « وَقِيلَ ». Il ne la qualifie pas lui-même de muʿtamad.",
+    tarjih_hattab: "Il justifie le choix de Khalīl par l'explication de Sanad : « فَلِذَلِكَ - وَاَللَّهُ أَعْلَمُ - صَحَّحَهُ الْمُصَنِّفُ ».",
+    tanbihat: [
+      "Al-Dasūqī, d'après al-ʿAdawī : si l'empêchement survient avant le sermon, la règle change. On attend jusqu'à ce qu'il reste, avant le ʿaṣr, juste le temps du sermon et de la prière ; puis on prie le vendredi sans lui.",
+      "Al-Dasūqī : si personne d'autre ne peut la diriger, on attend jusqu'à ce qu'il reste juste le temps du ẓuhr ; chacun le prie alors seul.",
+      "Al-Mawwāq, de Saḥnūn : l'imam qui se souvient pendant le sermon qu'il doit un ghousl descend se laver ; on l'attend si c'est proche, et il reprend où il s'était arrêté."
+    ],
+    divergences: [
+      "Point à comparer — le remplacement. Al-Dasūqī, exposant l'avis qui n'oblige pas à attendre : il est recommandé à l'imam de désigner quelqu'un, et obligatoire aux fidèles s'il ne le fait pas. Al-Kharashī, d'après al-Bisāṭī, pour l'absence longue : « يَجِبُ الِاسْتِخْلَافُ », le remplacement est obligatoire."
+    ],
+    exemple: "À la fin du sermon, l'imam sent qu'il a perdu ses ablutions. Les robinets sont dans la cour. Les fidèles restent assis et l'attendent quelques minutes. S'il avait dû partir à l'hôpital, l'un d'eux aurait dirigé la prière.",
+    erreurs_frequentes: [
+      "Remplacer l'imam aussitôt, alors qu'il revient dans deux minutes.",
+      "Attendre sans fin un imam dont l'absence sera longue.",
+      "Appliquer cette règle à l'imam en retard, qui n'a pas commencé le sermon."
+    ],
+    termes: [
+      { ar: "رُعَاف", translit: "rouʿâf", def: "Saignement de nez." },
+      { ar: "اِسْتِخْلَاف", translit: "istikhlâf", def: "Désigner quelqu'un pour poursuivre à la place de l'imam empêché." }
+    ],
+    quiz: [
+      { q: "Mise en situation : après le sermon, l'imam sort refaire ses ablutions à dix mètres. Que font les fidèles ?", choix: ["Ils l'attendent, c'est obligatoire", "Ils choisissent aussitôt un autre imam", "Ils prient le ẓuhr", "Chacun prie seul"], bonne: 0, explication: "« كَحَدَثٍ حَصَلَ بَعْدَ الْخُطْبَةِ »." },
+      { q: "Combien dure un empêchement « court », selon al-Bisāṭī ?", choix: ["Une heure", "Jusqu'au ʿaṣr", "Le temps d'un appel à la prière", "Le temps de deux rakʿa avec leur récitation"], bonne: 3, explication: "« الْقُرْبُ بِقَدْرِ أُولَتَيْ الرُّبَاعِيَّةِ »." },
+      { q: "Que semble dire le texte de la Mudawwana ?", choix: ["Que l'on attend toujours l'imam", "Que l'on remplace l'imam sans devoir l'attendre", "Que la prière du vendredi est annulée", "Que l'on refait le sermon"], bonne: 1, explication: "« وَعَزَا الِاسْتِخْلَافَ لِمَالِكٍ وَهُوَ ظَاهِرُ كَلَامِ الْمُدَوَّنَةِ »." },
+      { q: "L'imam est retenu avant d'avoir commencé le sermon, et un autre peut prêcher. Jusqu'à quand attend-on ?", choix: ["On ne l'attend pas du tout", "Jusqu'au coucher du soleil", "Jusqu'à ce qu'il reste juste le temps du sermon et de la prière avant le ʿaṣr", "Jusqu'au vendredi suivant"], bonne: 2, explication: "« مَا يَسَعُ الْخُطْبَةَ وَالْجُمُعَةَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "165" },
+    alertes: [
+      "Al-Ḥaṭṭāb nomme un auteur qui affirme aussi cette règle : « ابْنُ الْكَرُوفِ » ; al-Kharashī (91/432) porte « ابْنُ الْكَدُوفِ ». Nom non tranché, laissé hors de la fiche (n° 1261, non résolu, non bloquant).",
+      "Qualification : « wajib » d'après « وَوَجَبَ » ; nature « autre », car le texte n'en fait pas une condition.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 378 (Shamela 21604, page 377) ; témoins : al-Kharashī et al-ʿAdawī (91/432) ; al-Mawwāq (21611/680) ; ʿUlaysh (21614/421)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-11b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 11,
+    titre: "Condition : deux sermons avant la prière",
+    titre_ar: "وَبِخُطْبَتَيْنِ قَبْلَ الصَّلَاةِ",
+    objectif: "Connaître le nombre de sermons, leur place et le lieu où on les fait.",
+    matn: "وَبِخُطْبَتَيْنِ قَبْلَ الصَّلَاةِ",
+    regle_pratique: "La prière du vendredi n'est valable qu'après deux sermons, faits dans la mosquée, en arabe et à voix haute, et suivis de la prière sans longue interruption.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Sans les deux sermons, ou avec un seul, « لَمْ تَصِحَّ » (al-Kharashī). Si l'on a prêché après la prière, on refait la prière seule, tant que peu de temps a passé (al-Dardīr)."
+    },
+    explication: "C'est la cinquième condition de validité. Al-Dardīr en précise les exigences : que la prière suive aussitôt le sermon, « وَصْلَ الصَّلَاةِ بِهَا », qu'il ait lieu dans la mosquée, en arabe et à voix haute. Une courte interruption est tolérée. Le parvis et les rues attenantes, permis au fidèle qui prie, ne conviennent pas au sermon (al-Dasūqī). L'arabe est exigé même si l'assistance ne le comprend pas ; si personne parmi eux ne peut faire le sermon en arabe, la prière du vendredi ne leur est pas due. De même la voix haute, même devant des sourds. Si l'on s'est trompé d'ordre et que l'on a prié d'abord, le sermon fait ensuite reste bon : on refait seulement la prière. Mais si un long moment a passé, on recommence aussi le sermon.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Kharashī)", avis: "Les deux sermons sont une condition de validité, « عَلَى الْمَشْهُورِ ».", statut: "mashhur" },
+      { auteur: "Ibn al-Mājishūn (par al-Kharashī)", avis: "Les deux sermons sont une sunna.", statut: "qawl" },
+      { auteur: "Mālik, la Mudawwana (par al-Mawwāq)", avis: "L'imam qui, par ignorance, a prié avant le sermon : « أَعَادَ الصَّلَاةَ وَحْدَهَا ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : deux sermons avant la prière, condition de validité (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī, d'après al-Kharashī : intervertir le premier et le second sermon ne nuit pas.",
+      "Al-ʿAdawī : prêcher à voix basse revient à ne pas prêcher ; on recommence à voix haute.",
+      "Al-Mawwāq signale que tous s'accordent à dire que s'asseoir entre les deux sermons est une sunna."
+    ],
+    divergences: [
+      "Point à comparer — le sermon en arabe. Al-Dardīr le compte parmi les conditions. Al-Kharashī le tire du mot « sermon » employé par Khalīl et conclut : « وَهَذَا هُوَ الَّذِي يَنْبَغِي », c'est ce qui convient."
+    ],
+    exemple: "Un imam remplaçant, troublé, commence par la prière puis fait les deux sermons. On le lui signale aussitôt. Il ne refait pas les sermons : il se lève et dirige à nouveau les deux rakʿa.",
+    erreurs_frequentes: [
+      "Se contenter d'un seul sermon.",
+      "Laisser passer un long moment entre le sermon et la prière.",
+      "Faire le sermon sur le parvis parce que la salle est pleine."
+    ],
+    termes: [
+      { ar: "خُطْبَة", translit: "khoutba", def: "Sermon ; celui du vendredi se fait en deux parties, avant la prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : l'imam a prié d'abord, puis a fait les deux sermons ; il s'en aperçoit aussitôt. Que fait-il ?", choix: ["Il refait la prière seule", "Il refait les sermons et la prière", "Il ne refait rien", "Il fait prier le ẓuhr"], bonne: 0, explication: "« فَلَوْ خَطَبَ بَعْدَهَا أَعَادَ الصَّلَاةَ فَقَطْ إنْ قَرُبَ »." },
+      { q: "L'imam n'a fait qu'un sermon. Que vaut la prière, selon l'avis répandu ?", choix: ["Elle est valable", "Elle n'est pas valable", "Elle est valable mais moins bonne", "Elle est valable s'il était long"], bonne: 1, explication: "« فَلَوْ تَرَكَهُمَا، أَوْ إحْدَاهُمَا لَمْ تَصِحَّ »." },
+      { q: "Où les deux sermons doivent-ils se faire ?", choix: ["Sur le parvis", "Dans la rue attenante", "N'importe où dans le village", "Dans la mosquée"], bonne: 3, explication: "« فَلَا يَكْفِي إيقَاعُهُمَا فِي رِحَابِهِ »." },
+      { q: "L'imam a fait le second sermon avant le premier. Que dit al-Dasūqī ?", choix: ["Il faut tout refaire", "Il faut refaire le second", "Cela ne nuit pas", "La prière du vendredi est annulée"], bonne: 2, explication: "« لَا يَضُرُّ تَقْدِيمُ الْخُطْبَةِ الثَّانِيَةِ عَلَى الْأُولَى »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "378" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Corrigé : al-Dasūqī porte « سَقَطَتْ الْجَمَاعَةُ عَنْهُمْ » à propos d'une assemblée de muets ; il s'agit de la prière du vendredi, comme chez ʿUlaysh (21614/422) : « فَلَا تَجِبُ عَلَيْهِمْ الْجُمُعَةُ » (n° 1262).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 378–379 (Shamela 21604, pages 377–378) ; témoins : al-Kharashī et al-ʿAdawī (91/432) ; al-Mawwāq (21611/680) ; ʿUlaysh (21614/421–422)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-12",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 12,
+    titre: "Un discours que les Arabes appellent sermon",
+    titre_ar: "مِمَّا تُسَمِّيهِ الْعَرَبُ خُطْبَةً",
+    objectif: "Savoir ce que le sermon doit contenir au minimum, et ce qu'il est recommandé d'y ajouter.",
+    matn: "مِمَّا تُسَمِّيهِ الْعَرَبُ خُطْبَةً",
+    regle_pratique: "Le sermon doit être un vrai discours, qui exhorte les fidèles ; dire seulement « Louange à Dieu » ou « Dieu est grand » ne suffit pas ; il est recommandé d'y louer Dieu, d'y prier sur le Prophète ﷺ et d'y réciter un passage du Coran.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Si l'imam n'a dit qu'une formule comme « Louange à Dieu », « أَعَادُوا الْخُطْبَةَ » : on refait le sermon et la prière (Mālik, par al-Mawwāq)."
+    },
+    explication: "Khalīl donne une mesure simple : ce que les Arabes appelleraient un sermon. Al-Dardīr l'explique : un discours rythmé qui contient une exhortation, « يَشْتَمِلُ عَلَى وَعْظٍ ». Le rythme n'est pas une condition ; en vers ou en prose libre, le sermon vaut (al-Dasūqī). Le reste est recommandé : louer Dieu, prier sur le Prophète ﷺ, appeler à la piété, demander le pardon, réciter du Coran. Al-Ḥaṭṭāb cite d'abord Ibn al-ʿArabī, plus exigeant, puis Sanad, pour qui la prière sur le Prophète ﷺ et la récitation sont recommandées. Il rapporte aussi un conseil d'Ibn al-ʿArabī : celui qui prêche pour Dieu ne reste pas sans voix ; seul est bloqué celui qui cherche à plaire.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Kharashī et al-Mawwāq)", avis: "Un discours que les Arabes tiennent pour un sermon suffit ; Ibn Bazīza : « وَهُوَ الْمَشْهُورُ ».", statut: "mashhur" },
+      { auteur: "Ibn al-ʿArabī (par al-Ḥaṭṭāb)", avis: "Au minimum : louange à Dieu, prière sur le Prophète ﷺ, mise en garde, bonne nouvelle, et un peu de Coran ; sans Coran, on refait le sermon.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : un discours d'exhortation suffit ; louange, prière sur le Prophète ﷺ et Coran sont recommandés (al-Dardīr). Al-Dasūqī : l'avis d'Ibn al-ʿArabī est « مُقَابِلٌ لِلْمَشْهُورِ », opposé à l'avis répandu.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb rapporte d'Ibn ʿArafa : mentionner les Compagnons dans le sermon est une nouveauté, mais « جَائِزٌ حَسَنٌ », permise et bonne, car elle honore ceux que la Loi honore.",
+      "Al-Ḥaṭṭāb rapporte d'Ibn ʿArafa : l'invocation pour les souverains était, à l'origine, à éviter ; depuis qu'elle s'est répandue et que l'omettre peut exposer l'imam à un danger, la faire est préférable, voire obligatoire. Sanad : elle n'est pas recommandée.",
+      "Al-Ḥaṭṭāb, d'après Ibn al-ʿArabī : le récit selon lequel ʿUthmān serait resté sans voix en chaire est un grand mensonge."
+    ],
+    divergences: [
+      "Point à comparer — le contenu minimal. Al-Ḥaṭṭāb cite l'avis exigeant d'Ibn al-ʿArabī sans dire qu'il s'écarte de l'avis répandu ; al-Dasūqī et al-ʿAdawī le disent.",
+      "Point à comparer — le sermon en prose libre. Al-Dasūqī, d'après son maître al-ʿAdawī : valable ; il est recommandé de le refaire si l'on n'a pas encore prié. Al-ʿAdawī (sur al-Kharashī) dit seulement que, d'après Mālik, on le refait avant la prière et qu'il suffit après.",
+      "Point à comparer — l'invocation pour le souverain. Ibn ʿArafa, par al-Ḥaṭṭāb : préférable ou obligatoire depuis que l'usage s'est établi. Al-Dasūqī, d'après al-ʿAdawī : « فَهُوَ بِدْعَةٌ », une nouveauté, sauf si l'imam craint pour lui-même ; elle devient alors obligatoire."
+    ],
+    exemple: "Pressé, un imam monte en chaire, dit « Louange à Dieu, Dieu est grand », s'assoit, recommence, puis dirige la prière. Ce n'est pas un sermon : il doit refaire les deux sermons et la prière. Quelques phrases d'exhortation auraient suffi.",
+    erreurs_frequentes: [
+      "Croire qu'une formule de louange tient lieu de sermon.",
+      "Croire que le sermon est nul s'il ne contient pas de Coran : c'est recommandé, selon l'avis répandu.",
+      "Croire qu'il doit être long."
+    ],
+    termes: [
+      { ar: "وَعْظ", translit: "waʿz", def: "Exhortation : rappeler le bien et mettre en garde contre le mal." },
+      { ar: "سَجْع", translit: "sajʿ", def: "Prose rythmée et rimée, d'usage dans les sermons." }
+    ],
+    quiz: [
+      { q: "Mise en situation : l'imam dit seulement « Louange à Dieu » en guise de sermon, puis dirige la prière. Que faut-il faire ?", choix: ["Refaire le sermon seul", "Refaire le sermon et la prière", "Rien, cela suffit", "Refaire la prière seule"], bonne: 1, explication: "« أَعَادُوا الْخُطْبَةَ », et la prière avec : réponse de Mālik." },
+      { q: "Que doit contenir le sermon au minimum, selon l'avis répandu ?", choix: ["Une sourate entière", "Une invocation pour le souverain", "Des vers", "Une exhortation, dans un vrai discours"], bonne: 3, explication: "« كَلَامًا مَسْجَعًا يَشْتَمِلُ عَلَى وَعْظٍ »." },
+      { q: "Réciter du Coran pendant le sermon : quel statut, selon l'avis répandu ?", choix: ["Recommandé", "Obligatoire", "Déconseillé", "Interdit"], bonne: 0, explication: "« وَالْقُرْآنِ مُسْتَحَبٌّ »." },
+      { q: "Que dit Ibn ʿArafa de la mention des Compagnons dans le sermon ?", choix: ["Elle est interdite", "Elle est une condition du sermon", "Elle est permise et bonne", "Elle est réservée aux fêtes"], bonne: 2, explication: "« فَهَذَا عِنْدِي جَائِزٌ حَسَنٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "165" },
+    alertes: [
+      "Al-Ḥaṭṭāb cite aussi, sur l'invocation pour les souverains, un livre shaféite (« الرَّوْضِ ») qui l'admet sans excès dans l'éloge ; avis d'une autre école, laissé hors de la fiche.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 378–379 (Shamela 21604, pages 377–378) ; témoins : al-Kharashī et al-ʿAdawī (91/432) ; al-Mawwāq (21611/680) ; ʿUlaysh (21614/422)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-200 */
 ]);
