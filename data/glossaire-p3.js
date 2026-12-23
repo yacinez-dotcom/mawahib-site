@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.00
+/* Données — Glossaire, partie 3 — v2.01
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -164,7 +164,8 @@
    v1.97 : 1 terme de l’unité 183 (sal-01-14-04d à -05) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v1.98 : 15 termes de l’unité 185 (sal-01-15-01 à -06) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v1.99 : 11 termes de l’unité 186 (sal-01-15-07 à -12) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
-   v2.00 : 9 termes de l’unité 187 (sal-01-15-13 à -16b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
+   v2.00 : 9 termes de l’unité 187 (sal-01-15-13 à -16b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
+   v2.01 : 8 termes de l’unité 188 (sal-01-15-17 à -19b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -818,6 +819,15 @@ App.data.ajouterTermes([
   { ar: "عَادِل", translit: "ʿâdil", def: "Ici, celui qui délaisse un chemin pour un autre." },
   { ar: "مَكْس", translit: "maks", def: "Péage injuste prélevé sur les voyageurs ou leurs marchandises ; s'il est notable, c'est une excuse pour changer de chemin." },
   { ar: "طَالِبُ رَعْيٍ", translit: "tâlibou raʿy", def: "Celui qui suit les pâturages avec ses bêtes, là où il trouve de l'herbe." },
-  { ar: "كَلَأ", translit: "kala'", def: "Herbe, pâturage." }
+  { ar: "كَلَأ", translit: "kala'", def: "Herbe, pâturage." },
+  /* Unité 188 */
+  { ar: "غَاصِب", translit: "ghâsib", def: "Usurpateur : celui qui s'empare de force d'un bien ou d'une personne." },
+  { ar: "جُمُوحُ الدَّابَّةِ", translit: "joumoûhou d-dâbba", def: "Le fait que la monture s'emballe et échappe à son cavalier." },
+  { ar: "مُتَوَطِّن", translit: "moutawattin", def: "Résident ; ici, d'après al-Ḥaṭṭāb, celui qui a longtemps séjourné dans une ville sans en faire sa résidence définitive." },
+  { ar: "رَفْضُ السُّكْنَى", translit: "rafdou s-souknâ", def: "Le renoncement à habiter une ville ; il est sans effet si l'on y a une épouse." },
+  { ar: "وَطَن", translit: "watan", def: "Résidence définitive : le lieu qu'on habite avec l'intention de ne pas le quitter." },
+  { ar: "سُرِّيَّة", translit: "sourriyya", def: "Concubine : servante avec laquelle son maître vit en couple, dans l'ancien droit." },
+  { ar: "نَاشِز", translit: "nâchiz", def: "Épouse en rupture avec son mari, qui se soustrait à la vie commune." },
+  { ar: "دُخُولُ الْمُرُورِ", translit: "doukhoûlou l-mouroûr", def: "L'entrée faite en passant : on entre dans une ville située sur sa route, par opposition à l'entrée du retour." }
 /* FIN-GLOSSAIRE */
 ]);
