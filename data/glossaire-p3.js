@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.10
+/* Données — Glossaire, partie 3 — v2.11
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -174,7 +174,8 @@
    v2.07 : 1 terme de l’unité 196 (sal-01-15-41d à -42) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v2.08 : 2 termes de l’unité 198 (sal-01-16-01 à -04b) ; les autres termes des fiches, déjà définis, restent dans les fiches seulement.
    v2.09 : 6 termes de l’unité 199 (sal-01-16-05 à -08b) ; « تَرَدُّد », « صَحْن », « جَامِع » et « اِسْتِيطَان », déjà définis, restent dans les fiches seulement.
-   v2.10 : 6 termes de l’unité 200 (sal-01-16-09 à -12) ; « فَرْسَخ », « اِسْتِخْلَاف », « رُعَاف », « خُطْبَة », déjà définis, restent dans les fiches seulement. */
+   v2.10 : 6 termes de l’unité 200 (sal-01-16-09 à -12) ; « فَرْسَخ », « اِسْتِخْلَاف », « رُعَاف », « خُطْبَة », déjà définis, restent dans les fiches seulement.
+   v2.11 : 3 termes de l’unité 201 (sal-01-16-13 à -18) ; « خُطْبَة », « تَرَدُّد », « مُكَلَّف », « فِسْق », « اِسْتِيطَان », « فَرْسَخ », « مَنَار », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -880,6 +881,10 @@ App.data.ajouterTermes([
   { ar: "قَرْيَةُ جُمُعَةٍ", translit: "qaryatou joumouʿa", def: "Localité où les conditions de la prière du vendredi sont réunies." },
   { ar: "الْخَاطِبُ", translit: "al-khâtib", def: "Celui qui fait le sermon." },
   { ar: "وَعْظ", translit: "waʿz", def: "Exhortation : rappeler le bien et mettre en garde contre le mal." },
-  { ar: "سَجْع", translit: "sajʿ", def: "Prose rythmée et rimée, d'usage dans les sermons." }
+  { ar: "سَجْع", translit: "sajʿ", def: "Prose rythmée et rimée, d'usage dans les sermons." },
+  /* Unité 201 */
+  { ar: "فَرْضُ الْعَيْنِ", translit: "fardou l-ʿayn", def: "Obligation qui pèse sur chaque personne, et dont nul ne s'acquitte pour les autres." },
+  { ar: "اِسْتِقْبَالُ الْخَطِيبِ", translit: "istiqbâlou l-khatîb", def: "Se tourner vers celui qui fait le sermon." },
+  { ar: "النِّدَاءُ", translit: "an-nidâ'", def: "L'appel à la prière ; ici, le second appel du vendredi." }
 /* FIN-GLOSSAIRE */
 ]);
