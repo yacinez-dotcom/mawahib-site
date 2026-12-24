@@ -1,11 +1,13 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 46 — v46.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 46 — v46.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-19 (la prière de l'éclipse).
    v46.0 : unité 226 — sal-01-19-07 à -14, récitation, longueur, temps, retardataire, fin de l'éclipse (Mawāhib, t. 2, p. 201–204 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 403–404) (2026-12-24) ; nouvelle partie : sal-01-p45.js est figé à ≈ 162 Ko ; n° 1338 à 1340 ;
            témoins : al-Kharashī et al-ʿAdawī (91/461–462), al-Mawwāq (21611/735–739), ʿUlaysh (21614/459–461),
-           at-Tawḍīḥ (14442/589–590), al-Dhakhīra (1717/808–811). */
+           at-Tawḍīḥ (14442/589–590), al-Dhakhīra (1717/808–811).
+   v46.1 : unité 227 — sal-01-19-15, l'ordre entre les prières (Mawāhib, t. 2, p. 204 ; al-Dardīr / al-Dasūqī, t. 1, p. 404–405), et synthèse
+           sal-01-19-syn, fin du faṣl de la prière de l'éclipse ; audit de fin de faṣl (2026-12-24) ; n° 1341. */
 App.data.ajouterFiches([
   /* Unité 226 — sal-01-19-07 à -14 : la prière de l'éclipse (récitation, longueur, temps, retardataire, fin de l'éclipse) */
   {
@@ -412,6 +414,78 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 404 (Shamela 21604, page 403) ; témoins : al-Kharashī et al-ʿAdawī (91/462) ; al-Mawwāq (21611/739) ; ʿUlaysh (21614/461) ; at-Tawḍīḥ (14442/589) ; al-Dhakhīra (1717/810)"
     ],
     verification: "verifie"
+  },
+  /* Unité 227 — sal-01-19-15 : l'ordre entre l'éclipse et les autres prières ; synthèse du faṣl */
+  {
+    id: "sal-01-19-15",
+    kitab: "sal", bab: "01", fasl: "19", ordre: 15,
+    titre: "Plusieurs prières à la fois : l'obligation que l'on risque de manquer, l'éclipse, la fête ; la demande de pluie un autre jour",
+    titre_ar: "وَقُدِّمَ فَرْضٌ خِيفَ فَوَاتُهُ ثُمَّ كُسُوفٌ ثُمَّ عِيدٌ وَأُخِّرَ الِاسْتِسْقَاءُ لِيَوْمٍ آخَرَ",
+    objectif: "Savoir par quoi commencer quand plusieurs prières tombent en même temps que l'éclipse.",
+    matn: "وَقُدِّمَ فَرْضٌ خِيفَ فَوَاتُهُ ثُمَّ كُسُوفٌ ثُمَّ عِيدٌ وَأُخِّرَ الِاسْتِسْقَاءُ لِيَوْمٍ آخَرَ",
+    regle_pratique: "Si une obligation risque d'être manquée, comme sauver une personne en danger, faites-la d'abord ; ensuite vient la prière de l'éclipse, puis celle de la fête ; la prière pour demander la pluie est remise à un autre jour que la fête.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Passer l'obligation en premier est obligatoire ; le reste de l'ordre est recommandé (al-Dasūqī, al-Kharashī)."
+    },
+    explication: "Une idée guide cet ordre : commencer par ce que l'on risque de perdre. D'abord l'obligation urgente. Al-Dardīr donne trois exemples : un ennemi qui attaque par surprise, un aveugle à sauver, un défunt dont le corps risque de s'altérer. Pour ce dernier, il s'agit de la جِنَازَة (jinâza), la prière sur le défunt. Vient ensuite l'éclipse. La prière de la fête est pourtant plus forte qu'elle. Mais la lumière peut revenir à tout moment, alors que l'heure de la fête dure jusqu'à midi. Enfin, l'اِسْتِسْقَاء (istisqâ'), la prière pour la pluie, attend. La fête est un jour où l'on se fait beau ; pour demander la pluie, on sort en vêtements de travail (ʿUlaysh).",
+    aqwal: [
+      { auteur: "ʿAbd al-Ḥaqq (par al-Mawwāq)", avis: "Éclipse, fête, vendredi et demande de pluie le même jour : on commence par l'éclipse, puis la fête, puis le vendredi ; la pluie, un autre jour.", statut: "non_precise" },
+      { auteur: "Al-Qarāfī (par al-Ḥaṭṭāb)", avis: "Éclipse et vendredi : le vendredi d'abord si l'on craint de le manquer, sinon l'éclipse. La prière sur le défunt passe avant les deux, sauf si le temps presse. Al-Ḥaṭṭāb : pour le vendredi, cela suppose que l'on puisse prier après midi, contre l'avis répandu.", statut: "non_precise" },
+      { auteur: "Al-Māzirī (par al-Mawwāq)", avis: "Éclipse et fête ne tombent pas le même jour d'ordinaire ; imaginer ce cas n'a de sens que pour comprendre la règle.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وُجُوبًا » pour l'obligation, puis l'éclipse avant la fête, « وَإِنْ كَانَ أَوْكَدَ لِخَوْفِ انْجِلَائِهَا » (al-Dardīr) ; la pluie est retardée « نَدْبًا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Une prière obligatoire peut-elle être en cause ? Non, pour le soleil, selon l'avis répandu : cette prière s'arrête à midi, et aucune prière obligatoire n'a son temps dans la matinée. Al-Bisāṭī pense à celui qui a dormi et se réveille alors. Pour la lune, le cas est possible (al-Ḥaṭṭāb).",
+      "Si l'on a un besoin pressant d'eau, on prie pour la pluie le jour de la fête, après elle (al-Dardīr, al-Dasūqī).",
+      "Éclipse et prière pour la pluie, sans fête : on fait les deux le même jour, l'éclipse d'abord (al-Kharashī, al-Dasūqī, ʿUlaysh).",
+      "Al-Ḥaṭṭāb explique, avec al-Dhakhīra, que la fête et l'éclipse du soleil ne se rencontrent pas d'habitude : le soleil s'éclipse le vingt-neuvième jour du mois lunaire, et la fête tombe le premier ou le dixième. Ibn al-ʿArabī n'admet pas cet argument : Dieu crée l'éclipse quand Il veut."
+    ],
+    divergences: [
+      "Quelle obligation Khalīl vise-t-il ? At-Tawḍīḥ, al-Dardīr et ʿUlaysh nomment la prière sur le défunt. Al-Kharashī pense d'abord à une obligation qui pèse sur chacun, comme repousser l'ennemi, puis admet aussi le défunt."
+    ],
+    exemple: "Une éclipse commence à dix heures. Idriss se prépare à prier quand un voisin tombe dans la rivière. Il court le secourir : c'est l'obligation urgente. L'homme est sauvé, l'ombre est toujours là. Idriss prie alors pour l'éclipse. La prière pour la pluie, prévue ce matin-là, vient juste après : ce n'est pas un jour de fête.",
+    erreurs_frequentes: [
+      "Finir la prière de l'éclipse alors que quelqu'un est en danger.",
+      "Commencer par la prière de la fête parce qu'elle est plus forte : on risque de perdre l'autre."
+    ],
+    termes: [
+      { ar: "كُسُوفُ الشَّمْسِ", translit: "kousoûfou ch-chams", def: "Éclipse de soleil ; sa prière est une sunna, placée par Khalīl après celle des fêtes (al-Ḥaṭṭāb)." },
+      { ar: "صَلَاةُ الْعِيدِ", translit: "salâtou l-ʿîd", def: "La prière de chacune des deux fêtes de l'année (rupture du jeûne et sacrifice)." },
+      { ar: "اِسْتِسْقَاء", translit: "istisqâ'", def: "Prière pour demander la pluie." },
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." }
+    ],
+    quiz: [
+      { q: "Entre l'éclipse et la fête, par quoi commence-t-on ?", choix: ["Par l'éclipse", "Par la fête", "Par celle que l'on préfère", "Par aucune : on les remet au lendemain"], bonne: 0, explication: "« ثُمَّ كُسُوفٌ ثُمَّ عِيدٌ »." },
+      { q: "Pourquoi ?", choix: ["Elle est plus forte que la fête", "Elle est plus courte", "Elle est obligatoire", "L'éclipse peut finir à tout moment"], bonne: 3, explication: "« أَنَّ الْكُسُوفَ يُخْشَى ذَهَابُ سَبَبِهِ بِخِلَافِ الْعِيدَيْنِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Idriss va prier pour l'éclipse quand un homme se noie. Que fait-il ?", choix: ["Il prie, puis va voir", "Il va d'abord le sauver", "Il prie plus vite", "Il demande l'avis de l'imam"], bonne: 1, explication: "« وَجَبَ تَقْدِيمُ إنْقَاذِهِ عَلَى الصَّلَاةِ الْمَذْكُورَةِ » (al-Dasūqī)." },
+      { q: "Une prière pour la pluie était prévue le jour de la fête, sans urgence. Que fait-on ?", choix: ["On la fait avant la fête", "On l'annule pour l'année", "On la remet à un autre jour", "On la fait à la place de la fête"], bonne: 2, explication: "« وَأُخِّرَ الِاسْتِسْقَاءُ لِيَوْمٍ آخَرَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "204" },
+    alertes: [
+      "Qualification : « wajib » vaut pour l'obligation que l'on fait passer d'abord ; le reste de l'ordre est recommandé.",
+      "Texte : ʿUlaysh (21614/462) porte « كَقِتَالِ عَدُوٍّ فَجَاءُوا لِإِنْقَاذِ أَعْمَى » ; lu « فَجَأَ وَإِنْقَاذِ », deux exemples distincts, comme chez al-Dardīr : « كَفَجْءِ عَدُوٍّ وَإِنْقَاذِ أَعْمَى » (n° 1341).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 404–405 (Shamela 21604, pages 403–404) ; témoins : al-Kharashī et al-ʿAdawī (91/463) ; al-Mawwāq (21611/739) ; ʿUlaysh (21614/462) ; at-Tawḍīḥ (14442/591) ; al-Dhakhīra (1717/812)"
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-19-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "19",
+    titre: "La prière de l'éclipse",
+    quiz: [
+      { q: "Quel est le statut de la prière de l'éclipse du soleil ?", choix: ["Une obligation", "Une sunna réservée aux hommes", "Une chose déconseillée", "Une sunna pour chacun"], bonne: 3, explication: "Voir la fiche 01." },
+      { q: "En quoi cette prière diffère-t-elle d'une prière de deux rakʿa ordinaires ?", choix: ["On s'y prosterne quatre fois dans chaque rakʿa", "On s'y incline deux fois dans chaque rakʿa", "On ne s'y incline pas", "On y salue deux fois"], bonne: 1, explication: "Voir la fiche 03b." },
+      { q: "Mise en situation : la lune s'éclipse vers minuit. Que vaut-il mieux faire ?", choix: ["Prier chez soi, seul, par deux rakʿa ordinaires", "Se réunir à la mosquée derrière un imam", "Attendre midi", "Prier une seule rakʿa très longue"], bonne: 0, explication: "Voir les fiches 04 et 05." },
+      { q: "Jusqu'à quand peut-on prier pour l'éclipse du soleil, selon l'avis retenu ?", choix: ["Jusqu'au coucher du soleil", "Jusqu'à la nuit", "Jusqu'à midi, quand le soleil décline", "Jusqu'au vendredi suivant"], bonne: 2, explication: "Voir la fiche 11." },
+      { q: "Mise en situation : vous rejoignez l'imam à la seconde inclinaison de la première rakʿa. Que refaites-vous ?", choix: ["Une rakʿa entière", "Rien", "Une inclinaison", "Toute la prière"], bonne: 1, explication: "Voir la fiche 12." },
+      { q: "La prière est finie et le soleil est encore éclipsé. Que fait-on ?", choix: ["On invoque Dieu, sans refaire la prière", "On refait la même prière", "On jeûne le reste du jour", "On attend sans rien faire"], bonne: 0, explication: "Voir la fiche 13." },
+      { q: "Le soleil se découvre en entier avant la fin de la première rakʿa. Que fait-on ?", choix: ["On interrompt la prière", "On allonge la seconde rakʿa", "On recommence au début", "On termine comme une prière surérogatoire ordinaire"], bonne: 3, explication: "Voir la fiche 14." },
+      { q: "Que fait l'imam après la prière ?", choix: ["Il fait deux sermons", "Il fait l'appel à la prière", "Il exhorte les gens", "Il refait une rakʿa"], bonne: 2, explication: "Voir la fiche 08." }
+    ]
   }
-  /* FIN-UNITE-226 */
+  /* FIN-UNITE-227 */
 ]);
