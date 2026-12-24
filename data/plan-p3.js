@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.2 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.3 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -12,7 +12,11 @@
    v1.2 : faṣl sal-01-19 (« فَصْلٌ سُنَّ وَإِنْ لِعَمُودِيٍّ … », la prière de l'éclipse), 17 segments : 15 lemmes du « ص » de Mawāhib (t. 2,
           p. 199–204, Shamela 569/749–754) et 2 segments absents du « ص », d'après al-Dardīr (t. 1, p. 401–405, Shamela 21604/400–404),
           contrôlés sur al-Kharashī (91/460–463), al-Mawwāq (21611/731–739), ʿUlaysh (21614/457–462) et le Mukhtaṣar seul
-          (11355/69) (unité 224, n° 1331, 1332). */
+          (11355/69) (unité 224, n° 1331, 1332).
+   v1.3 : faṣl sal-01-20 (« فَصْلٌ سُنَّ الِاسْتِسْقَاءُ … », la prière pour la pluie), 18 segments : 11 lemmes du « ص » de Mawāhib (t. 2,
+          p. 205–207, Shamela 569/755–757), rangés dans l'ordre du matn, et 7 segments absents du « ص », d'après al-Dardīr (t. 1,
+          p. 405–407, Shamela 21604/404–406), contrôlés sur al-Kharashī (91/463–466), al-Mawwāq (21611/740–745), ʿUlaysh
+          (21614/463–466) et le Mukhtaṣar seul (11355/70) (unité 228, n° 1342, 1343). */
 App.data.completerPlan({
   kutub: [
     {
@@ -132,6 +136,31 @@ App.data.completerPlan({
                 { id: "sal-01-19-13", titre: "On ne la répète pas", titre_ar: "وَلَا تُكَرَّرُ" }, /* t. 2, p. 204 */
                 { id: "sal-01-19-14", titre: "Si l'éclipse finit pendant la prière : la termine-t-on comme une surérogatoire ? Deux avis", titre_ar: "وَإِنْ انْجَلَتْ فِي أَثْنَائِهَا فَفِي إتْمَامِهَا كَالنَّوَافِلِ قَوْلَانِ" }, /* t. 2, p. 204 */
                 { id: "sal-01-19-15", titre: "Plusieurs prières à la fois : l'obligation que l'on risque de manquer, l'éclipse, la fête ; la demande de pluie un autre jour", titre_ar: "وَقُدِّمَ فَرْضٌ خِيفَ فَوَاتُهُ ثُمَّ كُسُوفٌ ثُمَّ عِيدٌ وَأُخِّرَ الِاسْتِسْقَاءُ لِيَوْمٍ آخَرَ" } /* t. 2, p. 204 */
+              ]
+            },
+            /* sal-01-20 — déjà présent dans data/plan.js (titre, masāʾil vides) : ses masāʾil sont ajoutées ici */
+            {
+              id: "sal-01-20",
+              titre: "La prière pour la pluie",
+              masail: [
+                { id: "sal-01-20-01", titre: "Une sunna quand l'eau manque pour les cultures ou pour boire, même en bateau : deux rakʿa, à voix haute", titre_ar: "سُنَّ الِاسْتِسْقَاءُ لِزَرْعٍ أَوْ شُرْبٍ بِنَهْرٍ أَوْ غَيْرِهِ وَإِنْ بِسَفِينَةٍ رَكْعَتَانِ جَهْرًا" }, /* t. 2, p. 205–206 */
+                { id: "sal-01-20-02", titre: "On la refait si la pluie tarde", titre_ar: "وَكَرَّرَ إنْ تَأَخَّرَ" }, /* t. 2, p. 206 ; placé après 03 dans Mawāhib (n° 1342) ; al-Mawwāq et ʿUlaysh : « وَكُرِّرَ » (n° 1343) */
+                { id: "sal-01-20-03", titre: "On sort le matin, à pied", titre_ar: "وَخَرَجُوا ضُحًى مُشَاةً" }, /* t. 2, p. 206 */
+                { id: "sal-01-20-04", titre: "En vêtements de travail, avec humilité", titre_ar: "بِبِذْلَةٍ وَتَخَشُّعٍ" }, /* t. 2, p. 206 ; « ص » : « بِبِذْلَةٍ » seulement ; complété d'après al-Dardīr (t. 1, p. 405) */
+                { id: "sal-01-20-04b", titre: "Qui sort : les hommes, les femmes âgées, les enfants", titre_ar: "مَشَايِخُ وَمُتَجَالَّةٌ وَصِبْيَةٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 405, qui porte « وَصَبِيَّةٌ » ; « وَصِبْيَةٌ » avec al-Kharashī, al-Mawwāq et ʿUlaysh (n° 1343) */
+                { id: "sal-01-20-04c", titre: "Mais non les enfants trop petits pour comprendre, ni les bêtes, ni la femme qui a ses règles", titre_ar: "لَا مَنْ لَا يَعْقِلُ مِنْهُمْ وَبَهِيمَةٌ وَحَائِضٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 405–406 */
+                { id: "sal-01-20-05", titre: "On n'empêche pas les non-musulmans protégés de sortir ; ils se tiennent à part, mais pas un autre jour", titre_ar: "وَلَا يُمْنَعُ ذِمِّيٌّ وَانْفَرَدَ لَا بِيَوْمٍ" }, /* t. 2, p. 206 */
+                { id: "sal-01-20-06", titre: "Puis l'imam fait un sermon, comme à la fête", titre_ar: "ثُمَّ خَطَبَ كَالْعِيدِ" }, /* t. 2, p. 206–207 */
+                { id: "sal-01-20-07", titre: "Il remplace le takbīr par la demande de pardon et insiste dans l'invocation, à la fin du second sermon, tourné vers la qibla", titre_ar: "وَبَدَّلَ التَّكْبِيرَ بِالِاسْتِغْفَارِ وَبَالَغَ فِي الدُّعَاءِ آخِرَ الثَّانِيَةِ مُسْتَقْبِلًا" }, /* t. 2, p. 207 ; placé après 09 dans Mawāhib (n° 1342) ; « مُسْتَقْبِلًا » absent du « ص » ; complété d'après al-Dardīr (t. 1, p. 406) */
+                { id: "sal-01-20-08", titre: "Puis il retourne son vêtement : le côté droit à gauche", titre_ar: "ثُمَّ حَوَّلَ رِدَاءَهُ يَمِينَهُ يَسَارَهُ" }, /* t. 2, p. 207 ; « ص » : « ثُمَّ حَوَّلَ رِدَاءَهُ » seulement ; complété d'après al-Dardīr (t. 1, p. 406) */
+                { id: "sal-01-20-09", titre: "Sans mettre le bas en haut", titre_ar: "بِلَا تَنْكِيسٍ" }, /* t. 2, p. 207 */
+                { id: "sal-01-20-09b", titre: "Les hommes font de même, eux seuls, en restant assis", titre_ar: "وَكَذَا الرِّجَالُ فَقَطْ قُعُودًا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 406 */
+                { id: "sal-01-20-09c", titre: "Recommandé : faire le sermon à même le sol", titre_ar: "وَنُدِبَ خُطْبَةٌ بِالْأَرْضِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 406 */
+                { id: "sal-01-20-09d", titre: "Recommandé : jeûner trois jours avant", titre_ar: "وَصِيَامُ ثَلَاثَةِ أَيَّامٍ قَبْلَهُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 406 ; al-Kharashī : « ثَلَاثَةٍ قَبْلَهُ » (n° 1343) */
+                { id: "sal-01-20-10", titre: "Recommandé : donner l'aumône", titre_ar: "وَصَدَقَةٌ" }, /* t. 2, p. 207 */
+                { id: "sal-01-20-10b", titre: "L'imam ne commande ni ce jeûne ni cette aumône, mais le repentir et la réparation des torts", titre_ar: "وَلَا يَأْمُرُ بِهِمَا الْإِمَامُ بَلْ بِتَوْبَةٍ وَرَدِّ تَبِعَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 406–407 */
+                { id: "sal-01-20-11", titre: "Permis : prier des surérogatoires avant et après elle", titre_ar: "وَجَازَ تَنَفُّلٌ قَبْلَهَا وَبَعْدَهَا" }, /* t. 2, p. 207 */
+                { id: "sal-01-20-11b", titre: "Al-Lakhmī a préféré que ceux qui ont de l'eau prient chez eux pour ceux qui en manquent ; Khalīl juge cela discutable", titre_ar: "وَاخْتَارَ إقَامَةَ غَيْرِ الْمُحْتَاجِ بِمَحَلِّهِ لِمُحْتَاجٍ قَالَ وَفِيهِ نَظَرٌ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 407 ; al-Kharashī s'arrête à « لِمُحْتَاجٍ », sans « بِمَحَلِّهِ » ; al-Mawwāq : « وَقَالَ فِيهِ نَظَرٌ » (n° 1343) */
               ]
             }
           ]
