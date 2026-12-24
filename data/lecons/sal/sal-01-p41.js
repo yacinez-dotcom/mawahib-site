@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 41 — v41.3
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 41 — v41.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-16 (la prière du vendredi).
@@ -14,7 +14,8 @@
            al-Mawwāq (21611/683, 687–689), ʿUlaysh (21614/426–428), Ibn ʿArafa (16968/321).
    v41.3 : unité 204 — sal-01-16-28b à -31, les sourates, qui assiste, le ẓuhr ce jour-là, l'autorisation du gouvernant (Mawāhib,
            t. 2, p. 172–174 ; al-Dardīr / al-Dasūqī, t. 1, p. 383–384) (2026-12-24) ; n° 1273 à 1276 ; témoins : al-Kharashī et
-           al-ʿAdawī (91/437–439), al-Mawwāq (21611/689–692), ʿUlaysh (21614/428–431), at-Tawḍīḥ (14442/547). */
+           al-ʿAdawī (91/437–439), al-Mawwāq (21611/689–692), ʿUlaysh (21614/428–431), at-Tawḍīḥ (14442/547).
+   v41.4 : audit de fin de faṣl (unité 210) — n° 1274 résolu, alerte de sal-01-16-30 mise à jour (2026-12-24). */
 App.data.ajouterFiches([
   /* Unité 201 — sal-01-16-13 à -18 : l'assistance au sermon ; qui est tenu à la prière du vendredi */
   {
@@ -1384,7 +1385,7 @@ App.data.ajouterFiches([
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "173-174" },
     alertes: [
       "Texte : le « ص » porte « إلَّا لِعُذْرٍ » ; al-Dardīr, al-Kharashī et le Mukhtaṣar seul : « إلَّا ذُو عُذْرٍ » (n° 1248) ; même sens.",
-      "Al-Ḥaṭṭāb rapporte d'Ibn Nājī d'autres faits (Kairouan, Cordoue). Le nom d'un souverain y paraît altéré : « عُبَيْدِ اللَّهِ الشَّعْبِيِّ » ; passage non utilisé (n° 1274, non résolu, non bloquant).",
+      "Al-Ḥaṭṭāb rapporte d'Ibn Nājī d'autres faits (Kairouan, Cordoue). Le nom d'un souverain y est altéré, « عُبَيْدِ اللَّهِ الشَّعْبِيِّ » : il s'agit de ʿUbayd Allāh ash-Shīʿī, d'après la notice de Jabala ibn Ḥammūd (tarajm.com/people/14045) ; passage non utilisé (n° 1274, résolu).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 384 (Shamela 21604, page 383) ; témoins : al-Kharashī et al-ʿAdawī (91/438) ; al-Mawwāq (21611/689–690) ; ʿUlaysh (21614/430)."
     ],
     verification: "verifie"

@@ -1,11 +1,14 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 43 — v43.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 43 — v43.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-16 (la prière du vendredi).
    v43.0 : unité 209 — sal-01-16-49b à -51b, les excuses pour manquer la prière du vendredi et la prière en groupe (Mawāhib, t. 2,
            p. 183 ; al-Dardīr / al-Dasūqī, t. 1, p. 389–390) (2026-12-24) ; nouvelle partie : sal-01-p42.js est figé à ≈ 155 Ko ;
            n° 1289 à 1292 ; témoins : al-Kharashī et al-ʿAdawī (91/444–446), al-Mawwāq (21611/703–705), ʿUlaysh (21614/439–441),
-           Ibn ʿArafa (16968/381). */
+           Ibn ʿArafa (16968/381).
+   v43.1 : unité 210 — sal-01-16-52 à -54b et synthèse sal-01-16-syn, fin du faṣl de la prière du vendredi (Mawāhib, t. 2,
+           p. 183–185 ; al-Dardīr / al-Dasūqī, t. 1, p. 390–391) (2026-12-24) ; n° 1293 à 1295 ; audit de fin de faṣl : 49c complétée ;
+           témoins : al-Kharashī et al-ʿAdawī (91/446–447), al-Mawwāq (21611/704–708), ʿUlaysh (21614/441–442). */
 App.data.ajouterFiches([
   /* Unité 209 — sal-01-16-49b à -51b : les excuses pour manquer la prière du vendredi et la prière en groupe */
   {
@@ -78,7 +81,8 @@ App.data.ajouterFiches([
     muatamad: "Confirmé : excuse si la maladie est avancée, « فَالْجُذَامُ غَيْرُ الشَّدِيدِ لَا يَكُونُ عُذْرًا » (al-Dasūqī).",
     tarjih_hattab: null,
     tanbihat: [
-      "Saḥnūn, par al-Mawwāq : ces malades prient le ẓuhr en groupe là où ils sont, sans appel. Ibn Yūnus trouve son avis plus clair, à cause du tort causé aux gens."
+      "Saḥnūn, par al-Mawwāq : ces malades prient le ẓuhr en groupe là où ils sont, sans appel. Ibn Yūnus trouve son avis plus clair, à cause du tort causé aux gens.",
+      "Al-Ḥaṭṭāb, d'après al-Māzarī : si la mosquée est pleine et que ces malades prient à part, sur l'esplanade, là où leur mal ne gêne personne, la prière du vendredi leur est obligatoire."
     ],
     divergences: [
       "Point à comparer — faut-il que la maladie soit avancée ? ʿAbd al-Bāqī : non, il suffit qu'elle soit établie. Muṣṭafā ar-Rammāṣī et al-Bunānī : oui (al-ʿAdawī, al-Dasūqī)."
@@ -100,7 +104,7 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "389" },
     alertes: [
-      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr. Al-Ḥaṭṭāb en parle toutefois sous le segment 52 (t. 2, p. 184).",
       "La fiche expose la règle du texte ; elle ne donne pas d'avis médical.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 389 (Shamela 21604, page 388) ; témoins : al-Kharashī et al-ʿAdawī (91/444–445) ; al-Mawwāq (21611/704) ; ʿUlaysh (21614/439)."
     ],
@@ -398,6 +402,265 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 390 (Shamela 21604, page 389) ; témoins : al-Kharashī et al-ʿAdawī (91/446) ; al-Mawwāq (21611/705) ; ʿUlaysh (21614/441)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-209 */
+  /* Unité 210 — sal-01-16-52 à -54b : fin des excuses ; ce qui n'est pas une excuse ; synthèse du faṣl */
+  {
+    id: "sal-01-16-52",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 52,
+    titre: "Excuse : avoir mangé de l'ail ou un aliment semblable",
+    titre_ar: "وَأَكْلُ كَثُومٍ",
+    objectif: "Savoir ce que fait celui qui sent l'ail ou l'oignon à l'heure de la prière.",
+    matn: "وَأَكْلُ كَثُومٍ",
+    regle_pratique: "Si vous sentez l'ail ou l'oignon cru et ne pouvez pas en ôter l'odeur, n'allez pas à la mosquée : c'est une excuse ; mais le vendredi, si vous y êtes tenu, il vous est interdit d'en manger avant la prière sans avoir de quoi ôter l'odeur.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Celui qui a de quoi ôter l'odeur n'est pas excusé : il l'ôte et il vient (al-Dasūqī)."
+    },
+    explication: "Le Prophète ﷺ a dit à celui qui a mangé de cette plante de ne pas s'approcher de la mosquée. La raison est la gêne : « فَلَا يَقْرَبَنَّ مَسْجِدَنَا يُؤْذِينَا بِرِيحِ الثُّومِ ». La règle vaut donc pour l'oignon, le poireau et tout ce qui sent mauvais, s'ils sont crus ; bien cuits, ils ne gênent plus (al-Bājī, par al-Mawwāq). Al-Ḥaṭṭāb l'étend, d'après d'autres savants, à celui dont le métier laisse une odeur forte et à celui qui a une plaie malodorante. Mais il prévient : Khalīl parle de celui qui en a déjà mangé. En manger exprès le vendredi, sans pouvoir ôter l'odeur à temps, n'est pas permis.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Celui qui a mangé de l'ail, de l'oignon ou du poireau crus doit employer ce qui en ôte l'odeur.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (al-Ubbī, par al-Ḥaṭṭāb)", avis: "Il ne lui paraît pas exclu que manger ces plantes soit déconseillé.", statut: "non_precise" },
+      { auteur: "Ibn Wahb (par al-Mawwāq)", avis: "Celui qui en a mangé le vendredi n'assiste à la prière ni dans la mosquée ni sur son parvis.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : excuse ; et « وَحُرِّمَ أَكْلُهُ يَوْمَ الْجُمُعَةِ عَلَى مَنْ تَلْزَمُهُ » (al-Dardīr).",
+    tarjih_hattab: "Il comprend, d'après al-Ubbī, que l'on n'a pas le droit d'en manger si l'on sait que l'odeur ne sera pas partie quand le soleil décline.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après at-Tamhīd : la même raison permet d'écarter de la mosquée celui qui blesse ses voisins par ses paroles ou ses gestes, jusqu'à ce qu'il se corrige ; un savant l'a jugé ainsi, estimant ce tort pire que l'odeur de l'ail."
+    ],
+    divergences: [
+      "Point à comparer — l'excuse elle-même. Al-Māzarī remarque que Mālik lui interdit la mosquée et son parvis, sans dire que la prière du vendredi tombe (par al-Ḥaṭṭāb). Ibn Shaʿbān : il la prie sur l'esplanade devant la mosquée (par al-Mawwāq).",
+      "Point à comparer — en manger un autre jour, hors de la mosquée. Al-Dasūqī : déconseillé si l'on ne compte pas aller à la mosquée ; sinon, l'avis retenu est l'interdiction. ʿUlaysh dit déconseillé, sans cette distinction. Tous deux s'appuient sur al-ʿAdawī, et tiennent pour interdit ce qui gêne quelqu'un."
+    ],
+    exemple: "Un vendredi à onze heures, Tarik mange par habitude une salade à l'oignon cru, puis se rappelle le jour. Il se brosse les dents et mâche du thym jusqu'à ce que l'odeur parte, et va prier. Le vendredi suivant, il garde l'oignon pour le soir.",
+    erreurs_frequentes: [
+      "Manger de l'ail cru le vendredi pour se dispenser de la prière.",
+      "Venir à la mosquée malgré une odeur forte, en pensant que seule la présence compte."
+    ],
+    termes: [
+      { ar: "ثُوم", translit: "thoûm", def: "Ail." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Tarik a mangé de l'oignon cru le vendredi matin et peut encore en ôter l'odeur. Que fait-il ?", choix: ["Il reste chez lui, il est excusé", "Il va prier sans rien faire", "Il prie dehors, loin de tous", "Il ôte l'odeur et va prier"], bonne: 3, explication: "« مَا لَمْ يَكُنْ مَعَهُ مَا يُزِيلُ بِهِ رَائِحَتَهُ »." },
+      { q: "Pourquoi celui qui sent l'ail ne vient-il pas ?", choix: ["Il gêne les autres", "Sa prière serait nulle", "L'ail est impur", "Il n'a plus ses ablutions"], bonne: 0, explication: "« يُؤْذِينَا بِرِيحِ الثُّومِ »." },
+      { q: "Et si l'ail est bien cuit ?", choix: ["Il ne peut pas venir", "Il vient après le sermon", "Il doit se laver d'abord", "Il peut venir"], bonne: 3, explication: "« بَعْدَ الْإِنْضَاجِ بِالنَّارِ فَلَا يُمْنَعُ »." },
+      { q: "Celui qui est tenu à la prière du vendredi, et n'a rien pour ôter l'odeur, peut-il manger de l'ail cru juste avant ?", choix: ["Oui, librement", "Oui, puisqu'il sera excusé", "Non, c'est interdit", "Oui, s'il prie au dernier rang"], bonne: 2, explication: "« وَحُرِّمَ أَكْلُهُ يَوْمَ الْجُمُعَةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "183-184" },
+    alertes: [
+      "Texte : al-Dardīr porte « أَكْلٌ » (n° 1249).",
+      "Qualification : « mubah » vise l'absence de celui qui en a mangé ; en manger le vendredi avant la prière est interdit.",
+      "Corrigé : Mawāhib (569/734), citant al-Lakhmī, porte « حُضُورُ الْجَمَاعَةِ وَاجِبًا » ; la même citation, plus haut (569/725), porte « حُضُورُ الْجُمُعَةِ » : c'est la prière du vendredi qui est obligatoire (n° 1293).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 390 (Shamela 21604, page 389) ; témoins : al-Kharashī et al-ʿAdawī (91/446) ; al-Mawwāq (21611/706–707) ; ʿUlaysh (21614/441)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-53",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 53,
+    titre: "Excuse pour la seule prière en groupe : un vent violent, la nuit",
+    titre_ar: "كَرِيحٍ عَاصِفَةٍ بِلَيْلٍ",
+    objectif: "Savoir quand le vent, le froid ou la chaleur dispensent d'aller à la mosquée.",
+    matn: "كَرِيحٍ عَاصِفَةٍ بِلَيْلٍ",
+    regle_pratique: "La nuit, un vent violent vous permet de prier chez vous au lieu de rejoindre le groupe ; de jour, il ne suffit pas, et ni le froid ni la chaleur ordinaires ne sont des excuses.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Cette excuse ne concerne pas la prière du vendredi, pour une raison simple : « إذْ لَا تَكُونُ لَيْلًا », elle n'a jamais lieu la nuit (al-Kharashī). C'est la peine de marcher dans le noir et le vent qui compte. Une nuit de froid et de vent, Ibn ʿUmar fit dire après l'appel : priez là où vous êtes ; il rappela que le Prophète ﷺ le faisait annoncer les nuits froides et pluvieuses. Al-Ḥaṭṭāb, d'après Sanad, précise pour la chaleur : les Compagnons priaient le vendredi sous le soleil du Hedjaz, et les gens vaquent à leurs affaires par tous les temps. Seule une chaleur ou un froid extrêmes, qui assèchent l'eau des outres, excusent ceux qui vivent hors des villes.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "La chaleur et le soleil ne sont pas une excuse, ni le froid, sauf un vent brûlant exceptionnel, pour qui est hors de la ville.", statut: "non_precise" },
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "Ibn ʿUmar a étendu au vent ce qui était dit de la pluie, car la peine est la même.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : excuse la nuit, « لِشِدَّةِ الْمَشَقَّةِ بِخِلَافِهَا نَهَارًا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī, d'après al-ʿAdawī : une foule très dense, qui fait du mal, est aussi une excuse ; une foule ordinaire, non."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb et al-Dasūqī réservent l'excuse de la chaleur et du froid aux cas extrêmes, hors des villes."
+    ],
+    exemple: "Un soir de tempête, les branches tombent dans la rue. Nour et son père prient le ʿichâ' en groupe à la maison. Le lendemain à midi, il vente encore, mais on y voit clair : le père va prier le ẓuhr à la mosquée.",
+    erreurs_frequentes: [
+      "Invoquer le vent pour manquer la prière du vendredi.",
+      "Se dispenser de la mosquée pour une chaleur ou un froid de saison."
+    ],
+    termes: [
+      { ar: "رِيحٌ عَاصِفَةٌ", translit: "rîhoun ʿâsifa", def: "Vent violent." }
+    ],
+    quiz: [
+      { q: "Mise en situation : une tempête souffle à l'heure du ʿichâ'. Le père de Nour peut-il prier chez lui ?", choix: ["Oui", "Non", "Oui, mais seul", "Oui, s'il refait la prière le lendemain"], bonne: 0, explication: "« كَرِيحٍ عَاصِفَةٍ بِلَيْلٍ »." },
+      { q: "Le même vent souffle à midi. Est-ce une excuse ?", choix: ["Oui", "Oui, le vendredi seulement", "Non", "Oui, pour les hommes"], bonne: 2, explication: "« بِخِلَافِهَا نَهَارًا »." },
+      { q: "Pourquoi cette excuse ne concerne-t-elle pas la prière du vendredi ?", choix: ["Elle se fait à l'intérieur", "Elle est plus courte", "Elle n'a pas d'appel", "Elle n'a jamais lieu la nuit"], bonne: 3, explication: "« إذْ لَا تَكُونُ لَيْلًا »." },
+      { q: "Une chaleur d'été habituelle dispense-t-elle de la prière du vendredi ?", choix: ["Non", "Oui", "Oui, dans les villes", "Oui, au-delà de midi"], bonne: 0, explication: "« أَمَّا الْحَرُّ وَالشَّمْسُ فَلَيْسَ بِعُذْرٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "184-185" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 390–391 (Shamela 21604, pages 389–390) ; témoins : al-Kharashī et al-ʿAdawī (91/446) ; al-Mawwāq (21611/707–708) ; ʿUlaysh (21614/441–442)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-53b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 53,
+    titre: "N'est pas une excuse : être nouvellement marié",
+    titre_ar: "لَا عِرْسٍ",
+    objectif: "Savoir si les jours qui suivent le mariage dispensent de la mosquée.",
+    matn: "لَا عِرْسٍ",
+    regle_pratique: "Le jeune marié va à la prière du vendredi comme les autres : rester auprès de son épouse n'est pas une excuse.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Certains disent : l'épouse a droit à la présence de son mari les premiers jours, sept si elle n'avait jamais été mariée, trois sinon ; il peut donc manquer la mosquée. Khalīl l'écarte exprès. Elle n'a pas sur lui un droit tel que « يُبِيحُ لَهُ ذَلِكَ التَّخَلُّفَ », qu'il lui permette de s'absenter (al-Dardīr). Aller prier ne lui coûte rien, et ne fait aucun tort à son épouse (al-Kharashī).",
+    aqwal: [
+      { auteur: "Mālik, transmis par Ibn al-Qāsim ; approuvé par Ibn Rushd (par al-Mawwāq)", avis: "Le marié ne manque ni la prière du vendredi ni la prière en groupe ; c'est l'avis répandu (ʿUlaysh).", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (al-Dasūqī)", avis: "Il peut s'absenter, car son épouse a droit à sept ou trois jours.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : ce n'est pas une excuse, « إذْ لَا حَقَّ لَهَا فِي إقَامَةِ زَوْجِهَا عِنْدَهَا » au point de le dispenser (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Mawwāq : Mālik n'aime pas que le marié délaisse toutes les prières en groupe, mais on lui passe d'en manquer quelques-unes pour tenir compagnie à son épouse ; jamais celle du vendredi, qui est obligatoire."
+    ],
+    divergences: [
+      "Point à comparer — la prière en groupe des autres jours. Al-Dardīr : pas d'excuse, comme pour le vendredi. Mālik, par al-Mawwāq : une certaine souplesse."
+    ],
+    exemple: "Marié le jeudi, Younes prend le lendemain un petit déjeuner tardif avec sa femme, puis fait son lavage et part pour la prière du vendredi. Il rentre aussitôt après.",
+    erreurs_frequentes: [
+      "Croire que la semaine de noces dispense de la prière du vendredi.",
+      "Reprocher à son mari d'aller prier, comme s'il négligeait son épouse."
+    ],
+    termes: [
+      { ar: "عِرْس", translit: "ʿirs", def: "Épouse ; ici, la nouvelle épouse." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Younes s'est marié la veille. Va-t-il à la prière du vendredi ?", choix: ["Non, pendant sept jours", "Non, pendant trois jours", "Non, si son épouse le souhaite", "Oui"], bonne: 3, explication: "« لَا يَتَخَلَّفُ الْعَرُوسُ عَنْ الْجُمُعَةِ »." },
+      { q: "Sur quoi s'appuyait l'avis contraire ?", choix: ["La fatigue des noces", "Le nombre des invités", "Le droit de l'épouse à sept ou trois jours", "Un verset"], bonne: 2, explication: "« سَبْعًا إنْ كَانَتْ بِكْرًا أَوْ ثَلَاثًا إنْ كَانَتْ ثَيِّبًا »." },
+      { q: "Que dit al-Kharashī de sa venue ?", choix: ["Elle est interdite", "Elle n'est pas pénible et ne nuit pas à l'épouse", "Elle est réservée au dernier jour", "Elle demande l'accord de l'épouse"], bonne: 1, explication: "« إذْ لَا مَشَقَّةَ فِي حُضُورِهِ وَلَا مَضَرَّةَ عَلَيْهَا »." },
+      { q: "Pour quelles prières Mālik montre-t-il quelque souplesse ?", choix: ["Celle du vendredi", "Toutes", "Aucune", "Certaines prières en groupe, hors celle du vendredi"], bonne: 3, explication: "« وَخُفِّفَ لَهُ تَرْكُ بَعْضِهَا »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "391" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Qualification : « wajib » vise la venue à la prière du vendredi.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 391 (Shamela 21604, page 390) ; témoins : al-Kharashī et al-ʿAdawī (91/446) ; al-Mawwāq (21611/708) ; ʿUlaysh (21614/442)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-54",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 54,
+    titre: "Ni la cécité",
+    titre_ar: "أَوْ عَمًى",
+    objectif: "Savoir quand un aveugle est tenu à la prière du vendredi.",
+    matn: "أَوْ عَمًى",
+    regle_pratique: "L'aveugle qui sait aller seul à la mosquée, ou que quelqu'un peut y conduire, même contre un salaire raisonnable, est tenu à la prière du vendredi ; s'il n'a personne et ne trouve pas son chemin, il en est dispensé selon l'avis retenu.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "La cécité, à elle seule, n'est pas une excuse. Ce qui compte est de pouvoir arriver. Al-Dardīr pose l'exception : « إلَّا أَنْ لَا يَجِدَ قَائِدًا » et qu'il ne se repère pas seul. Celui qui peut payer un accompagnateur au prix courant, sans se ruiner, le fait. Al-Ḥaṭṭāb est plus strict : il suit Sanad, pour qui l'aveugle y est tenu même sans guide. Ce jour-là, dit Sanad, les rues sont pleines de gens qui le mèneront ; il peut venir tôt et rester assis après la prière. Et le Prophète ﷺ dit à un aveugle sans guide, qui entendait l'appel : « réponds-y ».",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (Sanad, par al-Ḥaṭṭāb)", avis: "L'aveugle n'y est tenu que s'il a quelqu'un pour le conduire.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Celui qui n'a pas de guide et ne peut arriver seul peut s'absenter.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "La prière du vendredi ne tombe pas, même sans guide.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : pas une excuse, sauf pour celui qui n'a pas de guide « وَلَمْ يَهْتَدِ لِلطَّرِيقِ بِنَفْسِهِ » (al-Dardīr).",
+    tarjih_hattab: "Il lit Khalīl au sens strict : la cécité n'excuse pas, même sans guide, « وَهُوَ كَذَلِكَ عَلَى مَا قَالَهُ سَنَدٌ ».",
+    tanbihat: [
+      "Al-ʿAdawī : compte comme ayant un guide celui qui sait que, s'il sort dans la rue, on le mènera à la mosquée."
+    ],
+    divergences: [
+      "Divergence — l'aveugle sans guide, qui ne se repère pas. Al-Ḥaṭṭāb, avec Sanad : il y est tenu. Al-Dardīr, al-Kharashī et ʿUlaysh, comme Ibn Ḥabīb et al-Lakhmī : il en est dispensé."
+    ],
+    exemple: "Mounir est aveugle et connaît par cœur le trajet jusqu'à sa mosquée : il va à la prière du vendredi. En déménageant, il se retrouve dans un quartier inconnu, sans personne pour l'aider. En attendant d'apprendre le chemin ou de trouver un accompagnateur, il prie le ẓuhr chez lui.",
+    erreurs_frequentes: [
+      "Penser qu'un aveugle n'est jamais tenu à la prière du vendredi.",
+      "Laisser un voisin aveugle sans lui proposer de l'accompagner."
+    ],
+    termes: [
+      { ar: "أَعْمَى", translit: "aʿmâ", def: "Aveugle." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Mounir, aveugle, va chaque jour seul à sa mosquée. Est-il tenu à la prière du vendredi ?", choix: ["Non", "Oui", "Non, sauf s'il a un guide", "Oui, une fois sur deux"], bonne: 1, explication: "« مِمَّنْ يَهْتَدِي لِلْجَامِعِ بِلَا قَائِدٍ »." },
+      { q: "Il n'a ni guide ni moyen de trouver le chemin. Que dit al-Dardīr ?", choix: ["Il y est tenu", "Il paie une compensation", "Il est dispensé", "Il prie devant sa porte"], bonne: 2, explication: "« إلَّا أَنْ لَا يَجِدَ قَائِدًا »." },
+      { q: "Et al-Ḥaṭṭāb, dans ce même cas ?", choix: ["Il est dispensé", "Il y est tenu, comme le dit Sanad", "Il choisit", "Il n'en parle pas"], bonne: 1, explication: "« وَالظَّاهِرُ عِنْدِي أَنَّهَا لَا تَسْقُطُ عَنْهُ » (Sanad)." },
+      { q: "Un accompagnateur propose son aide pour un prix raisonnable. Que doit faire l'aveugle ?", choix: ["L'engager et venir", "Refuser, car rien ne l'y oblige", "Attendre une aide gratuite", "Prier chez lui"], bonne: 0, explication: "« قَائِدًا بِأُجْرَةٍ وَجَبَتْ عَلَيْهِ الْجُمُعَةُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "185" },
+    alertes: [
+      "Corrigé : al-Dasūqī porte, pour l'aveugle sans guide, « وَإِلَّا فَلَا يُبَاحُ لَهُ التَّخَلُّفُ », le contraire d'al-Dardīr, qu'il commente ; al-Kharashī (91/446) et ʿUlaysh (21614/442) : « وَإِلَّا فَيُبَاحُ » (n° 1294).",
+      "Mawāhib (569/735) : l'aveugle reste assis après la prière « حَتَّى تَنْقَضِيَ الصَّلَاةُ », ce qui n'a pas de sens ; un mot semble altéré ; non utilisé (n° 1295, non résolu, non bloquant).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 391 (Shamela 21604, page 390) ; témoins : al-Kharashī et al-ʿAdawī (91/446) ; al-Mawwāq (21611/704, 708) ; ʿUlaysh (21614/442)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-54b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 54,
+    titre: "Ni avoir assisté à la prière de la fête, même avec la permission de l'imam",
+    titre_ar: "أَوْ شُهُودِ عِيدٍ وَإِنْ أَذِنَ الْإِمَامُ",
+    objectif: "Savoir ce que l'on doit quand l'Aïd tombe un vendredi.",
+    matn: "أَوْ شُهُودِ عِيدٍ وَإِنْ أَذِنَ الْإِمَامُ",
+    regle_pratique: "Quand l'Aïd tombe un vendredi, celui qui a fait la prière de l'Aïd doit encore faire celle du vendredi s'il y est tenu, même si le gouvernant l'en dispense.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La permission du gouvernant ne sert à rien à ceux qui s'absentent, « لَا يَنْفَعُهُمْ » (al-Dasūqī)."
+    },
+    explication: "Deux prières se rencontrent le même jour. L'une ne remplace pas l'autre. Le gouvernant peut-il en dispenser les gens ? Non : « إذْ لَا حَقَّ لِلْإِمَامِ فِي ذَلِكَ » (al-Dardīr) ; cette obligation est un droit d'Allah seul, dit ʿUlaysh. La règle vaut pour celui qui habite la localité comme pour celui qui vient des environs, à un farsakh à peu près. Khalīl répond ici à des savants de l'école qui faisaient une exception pour ces derniers : venus dès le matin pour l'Aïd, ils auraient à faire deux fois le trajet un jour de fête.",
+    aqwal: [
+      { auteur: "Avis répandu (Ibn Bashīr, par al-Mawwāq ; al-Kharashī)", avis: "L'imam ne donne pas cette permission, et elle ne sert à rien s'il la donne.", statut: "mashhur" },
+      { auteur: "Muṭarrif, Ibn Wahb et Ibn al-Mājishūn (par al-Dasūqī)", avis: "Sa permission est une excuse pour les habitants des villages voisins, non pour ceux de la localité.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : ce n'est pas une excuse, « وَإِنْ أَذِنَ لَهُ الْإِمَامُ فِي التَّخَلُّفِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : de même, un autre jour de la semaine, avoir fait la prière de l'Aïd ne dispense pas du ẓuhr en groupe."
+    ],
+    divergences: [
+      "Point à comparer — les habitants des villages voisins. ʿUlaysh et al-ʿAdawī donnent la raison de l'avis contraire : la peine de revenir, un jour où l'on est pris par la fête."
+    ],
+    exemple: "Cette année, l'Aïd est un vendredi. Salima et son mari vont à la prière de l'Aïd le matin. À midi, le mari quitte la table familiale pour la prière du vendredi, puis revient à la fête.",
+    erreurs_frequentes: [
+      "Croire que la prière de l'Aïd remplace celle du vendredi dans l'école malikite.",
+      "S'appuyer sur l'annonce d'un responsable qui en dispense tout le monde."
+    ],
+    termes: [
+      { ar: "صَلَاةُ الْعِيدِ", translit: "salâtou l-ʿîd", def: "La prière de chacune des deux fêtes de l'année (rupture du jeûne et sacrifice)." }
+    ],
+    quiz: [
+      { q: "Mise en situation : l'Aïd tombe un vendredi. Le mari de Salima a fait la prière de l'Aïd le matin. Que doit-il encore ?", choix: ["Rien", "La prière du vendredi", "Le ẓuhr chez lui, au choix", "Deux rakʿa de plus"], bonne: 1, explication: "« فَلَا يُبَاحُ لِمَنْ شَهِدَ الْعِيدَ »." },
+      { q: "Le gouvernant annonce que l'on peut s'en dispenser. Que vaut cette permission, selon l'avis répandu ?", choix: ["Elle vaut pour tous", "Elle vaut pour les malades seuls", "Elle vaut jusqu'au soir", "Rien"], bonne: 3, explication: "« وَلَا يُنْتَفَعُ بِإِذْنِهِ إنْ أَذِنَ »." },
+      { q: "Pour qui certains savants de l'école admettaient-ils cette permission ?", choix: ["Les habitants des villages voisins", "Les habitants de la localité", "Les commerçants", "Les imams"], bonne: 0, explication: "« لِأَهْلِ الْقُرَى الَّتِي حَوْلَ قَرْيَةِ الْجُمُعَةِ »." },
+      { q: "Pourquoi le gouvernant ne peut-il pas en dispenser ?", choix: ["Il n'a pas assisté à la prière", "Cette obligation ne lui appartient pas", "Il est trop occupé", "Il ne connaît pas les gens"], bonne: 1, explication: "« إذْ لَيْسَ حَقًّا لَهُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "391" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 391 (Shamela 21604, page 390) ; témoins : al-Kharashī et al-ʿAdawī (91/446–447) ; al-Mawwāq (21611/708) ; ʿUlaysh (21614/442)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "16",
+    titre: "La prière du vendredi",
+    quiz: [
+      { q: "Combien d'hommes habitant le lieu faut-il au moins, en plus de l'imam ?", choix: ["Douze", "Trois", "Quarante", "Aucun nombre n'est exigé à la prière"], bonne: 0, explication: "Voir la fiche 08b." },
+      { q: "Que faut-il avant la prière du vendredi pour qu'elle soit valable ?", choix: ["Un seul sermon", "Un long silence", "Deux sermons", "Quatre rakʿa"], bonne: 2, explication: "Voir la fiche 11b." },
+      { q: "Mise en situation : une femme a fait la prière du vendredi avec l'imam. Doit-elle encore le ẓuhr ?", choix: ["Oui", "Non", "Oui, si elle est en voyage", "Oui, deux rakʿa"], bonne: 1, explication: "Voir la fiche 16." },
+      { q: "À quel moment se fait le lavage du vendredi pour compter comme sunna ?", choix: ["De jour, juste avant de partir", "La veille au soir", "Avant l'aube", "Après la prière"], bonne: 0, explication: "Voir la fiche 32." },
+      { q: "Mise en situation : votre voisin parle pendant le sermon. Que faites-vous ?", choix: ["Vous lui dites de se taire", "Vous lui faites signe", "Vous vous taisez", "Vous lui lancez un caillou"], bonne: 2, explication: "Voir les fiches 42d et 43." },
+      { q: "On entre alors que l'imam est déjà en chaire. Que fait-on ?", choix: ["On prie deux rakʿa", "On enjambe les rangs jusqu'à une place vide", "On salue à la ronde", "On s'assoit sans prier et sans enjamber personne"], bonne: 3, explication: "Voir les fiches 33, 42c et 44." },
+      { q: "Quand cesse-t-on de vendre et d'acheter ?", choix: ["Au lever du soleil", "À la fin du sermon", "Au second appel, l'imam étant en chaire", "Au premier appel, où que l'on habite"], bonne: 2, explication: "Voir les fiches 46 et 47." },
+      { q: "Laquelle de ces situations est une excuse pour manquer la prière du vendredi ?", choix: ["Un mariage célébré la veille", "Un parent proche qui se meurt", "Une petite pluie", "La prière de l'Aïd faite le matin"], bonne: 1, explication: "Voir les fiches 49b, 50, 53b et 54b." },
+    ]
+  }
+  /* FIN-UNITE-210 */
 ]);
