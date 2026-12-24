@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.43
+/* Données — Glossaire, partie 3 — v2.44
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -207,7 +207,8 @@
    v2.40 : 2 termes de l’unité 241 (sal-01-21-40b à -45) ; « عَصْر » et « خِرْقَة » (déjà définis, autre emploi), « إِفْضَاء », « مُعِين », « غَاسِل » et les termes déjà définis restent dans les fiches seulement.
    v2.41 : 3 termes de l’unité 242 (sal-01-21-46 à -51) ; « تَنْشِيف » (déjà défini, autre emploi), « تَكْفِين » et les termes déjà définis restent dans les fiches seulement.
    v2.42 : 8 termes de l’unité 243 (sal-01-21-51b à -56) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.43 : 4 termes de l’unité 244 (sal-01-21-57 à -61) ; « إِسْرَار » (déjà défini, autre emploi) et les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.43 : 4 termes de l’unité 244 (sal-01-21-57 à -61) ; « إِسْرَار » (déjà défini, autre emploi) et les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.44 : 8 termes de l’unité 245 (sal-01-21-61b à -67) ; « تَدَارُك » et « عَقْر » (déjà définis, autre emploi) et les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1061,6 +1062,15 @@ App.data.ajouterTermes([
   { ar: "نَعْش", translit: "naʿch", def: "Brancard sur lequel on porte le défunt." },
   { ar: "قُبَّة", translit: "qoubba", def: "Dôme ; ici, armature couverte d'un tissu, posée sur le brancard d'une défunte." },
   { ar: "رَفْعُ الْيَدَيْنِ", translit: "rafʿou l-yadayn", def: "Le fait de lever les deux mains en disant le takbīr." },
-  { ar: "الرَّوْضَة", translit: "ar-rawda", def: "Partie de la mosquée de Médine située entre la tombe du Prophète ﷺ et sa chaire." }
+  { ar: "الرَّوْضَة", translit: "ar-rawda", def: "Partie de la mosquée de Médine située entre la tombe du Prophète ﷺ et sa chaire." },
+  /* Unité 245 */
+  { ar: "تَسْطِيح", translit: "tastîh", def: "Donner à la tombe un dessus plat, un peu plus haut que le sol." },
+  { ar: "حَثْو", translit: "hathw", def: "Le fait de verser de la terre avec les mains ; ici, dans la tombe." },
+  { ar: "نِيَاحَة", translit: "niyâha", def: "Lamentations à voix haute sur un mort." },
+  { ar: "تَعْزِيَة", translit: "taʿziya", def: "Condoléances : encourager la personne en deuil à la patience, prier pour elle et pour le défunt." },
+  { ar: "لَحْد", translit: "lahd", def: "Niche creusée au fond de la tombe, du côté de la qibla, où l'on couche le défunt." },
+  { ar: "الشَّقّ", translit: "ach-chaqq", def: "Fosse étroite creusée au milieu du fond de la tombe, puis couverte, où l'on couche le défunt." },
+  { ar: "بِالْحَضْرَةِ", translit: "bi-l-hadra", def: "« Sur le moment » ; ici, avant que la terre soit égalisée sur le défunt." },
+  { ar: "قَرْمُود", translit: "qarmoûd", def: "Tuile : pièce de terre façonnée, dont les juristes comparent la forme à une tête de cheval vue de face." }
 /* FIN-GLOSSAIRE */
 ]);

@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 49 — v49.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 49 — v49.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-21 (les funérailles).
@@ -11,7 +11,10 @@
            al-Mawwāq (21611/770–773), ʿUlaysh (21614/485–486), at-Tawḍīḥ (14442/636–638, 640–642).
    v49.2 : unité 244 — sal-01-21-57 à -61, la place de chacun dans le convoi, la prière sur le défunt (Mawāhib, t. 2, p. 227–228 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 418) (2026-12-24) ; n° 1418 à 1422 ; témoins : al-Kharashī et al-ʿAdawī (91/482–483),
-           al-Mawwāq (21611/773–775), ʿUlaysh (21614/486–488), at-Tawḍīḥ (14442/642–643, 654–657). */
+           al-Mawwāq (21611/773–775), ʿUlaysh (21614/486–488), at-Tawḍīḥ (14442/642–643, 654–657).
+   v49.3 : unité 245 — sal-01-21-61b à -67, la tombe, le repas, les condoléances, la mise en terre (Mawāhib, t. 2, p. 228–234 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 418–419) (2026-12-24) ; n° 1423 à 1430 ; témoins : al-Kharashī et al-ʿAdawī (91/483–485),
+           al-Mawwāq (21611/775–780), ʿUlaysh (21614/488–491), at-Tawḍīḥ (14442/627–628, 666–668). */
 App.data.ajouterFiches([
   /* Unité 242 — sal-01-21-46 à -51 : les funérailles (après le lavage ; le linceul) */
   {
@@ -1258,6 +1261,452 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 418 (Shamela 21604, page 417) ; témoins : al-Kharashī et al-ʿAdawī (91/482–483) ; al-Mawwāq (21611/774–775) ; ʿUlaysh (21614/487–488) ; at-Tawḍīḥ (14442/657)."
     ],
     verification: "verifie"
+  },
+  /* Unité 245 — sal-01-21-61b à -67 : la tombe, le repas, les condoléances, la mise en terre */
+  {
+    id: "sal-01-21-61b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 61,
+    titre: "Élever la tombe d'un empan, en dos arrondi ; une autre lecture la veut plate",
+    titre_ar: "وَرَفْعُ قَبْرٍ كَشِبْرٍ مُسَنَّمًا وَتُؤُوِّلَتْ أَيْضًا عَلَى كَرَاهَتِهِ فَيُسَطَّحُ",
+    objectif: "Savoir quelle forme donner à une tombe.",
+    matn: "وَرَفْعُ قَبْرٍ كَشِبْرٍ مُسَنَّمًا وَتُؤُوِّلَتْ أَيْضًا عَلَى كَرَاهَتِهِ فَيُسَطَّحُ",
+    regle_pratique: "Il est recommandé d'élever la tombe d'environ un empan, avec de la terre, en lui donnant une forme arrondie, comme la bosse d'un chameau.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer ; faire la tombe plate suit une autre lecture, jugée faible."
+    },
+    explication: "Une fois la tombe refermée, on arrondit la terre par-dessus. Cela s'appelle تَسْنِيم (tasnîm), d'un mot qui désigne la bosse du chameau. La hauteur est d'un empan environ. Al-Kharashī en donne la raison : on voit ainsi qu'il y a là une tombe. Mālik n'aimait pas que l'on élève les tombes, mais al-Kharashī précise qu'il parlait des constructions, et non de la terre. Khalīl signale ensuite une autre lecture de la Mudawwana. Al-Lakhmī y a compris que la forme arrondie est déconseillée. On ferait alors une tombe au dessus plat : c'est le تَسْطِيح (tastîh). ʿIyāḍ juge cette lecture faible : elle s'appuie sur des récits cités dans le livre, et non sur les réponses qui y sont données. Même plate, la tombe ne se confond pas avec le sol.",
+    aqwal: [
+      { auteur: "Al-Māzarī (par al-Mawwāq)", avis: "Arrondir la tombe est ce qui est demandé chez nous.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (par al-Kharashī)", avis: "L'avis connu de l'école admet la forme arrondie ; c'est même une sunna.", statut: "rajih" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Je préfère que la tombe soit arrondie ; si on l'élève, il n'y a pas de mal.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "La Mudawwana déconseille d'arrondir la tombe.", statut: "qawl" },
+      { auteur: "Al-Jallāb (par at-Tawḍīḥ)", avis: "On la fait plate, à peine relevée, juste assez pour la reconnaître.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « كَسَنَامِ الْبَعِيرِ هَذَا هُوَ الْمَذْهَبُ » (al-Dardīr) ; la seconde lecture est « ضَعِيفٌ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour les tombes du Prophète ﷺ, d'Abū Bakr et de ʿUmar, deux récits existent : arrondies ou plates. Le premier est le plus sûr (al-Dasūqī).",
+      "On n'enduit la tombe ni de plâtre ni de boue (at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Arrondie (avis retenu) ou plate (al-Lakhmī, al-Jallāb).",
+      "Si on la fait plate, de combien la relever ? D'un empan aussi, ou de très peu (al-Dasūqī, al-ʿAdawī)."
+    ],
+    exemple: "La terre est remise en place. Il en reste un petit tas. Hamid le rassemble au milieu avec sa pelle et l'arrondit. Il pose la main ouverte à côté pour mesurer : un empan. Il s'arrête là.",
+    erreurs_frequentes: [
+      "Croire que plus la tombe est haute, plus le défunt est honoré.",
+      "Égaliser la terre avec le sol, au point que l'on ne voie plus la tombe."
+    ],
+    termes: [
+      { ar: "تَسْنِيم", translit: "tasnîm", def: "Bomber la tombe en dos d'âne pour la marquer, comme celles des musulmans." },
+      { ar: "تَسْطِيح", translit: "tastîh", def: "Donner à la tombe un dessus plat, un peu plus haut que le sol." },
+      { ar: "قَبْر", translit: "qabr", def: "Tombe." }
+    ],
+    quiz: [
+      { q: "De combien élève-t-on la tombe ?", choix: ["D'une coudée et demie", "De la taille d'un homme", "D'un empan environ", "De rien du tout"], bonne: 2, explication: "« وَرَفْعُ قَبْرٍ كَشِبْرٍ »." },
+      { q: "Quelle forme lui donne-t-on, selon l'avis retenu ?", choix: ["Arrondie, comme une bosse de chameau", "Carrée, avec quatre murs", "Creuse au milieu", "Plate, au ras du sol"], bonne: 0, explication: "« كَسَنَامِ الْبَعِيرِ هَذَا هُوَ الْمَذْهَبُ » (al-Dardīr)." },
+      { q: "Pourquoi cette forme, selon al-Kharashī ?", choix: ["Pour que l'eau s'y garde", "Pour montrer le rang du défunt", "Pour pouvoir s'y asseoir", "Pour que l'on reconnaisse la tombe"], bonne: 3, explication: "« لِيُعْرَفَ بِهِ » (al-Kharashī)." },
+      { q: "Mise en situation : une famille veut élever un muret autour de la tombe, en disant que Khalīl recommande de l'élever. Que lui répond-on ?", choix: ["Qu'elle a raison, plus c'est haut, mieux c'est", "Que l'on élève avec la terre, non avec une construction", "Qu'il faut d'abord payer une aumône", "Que seul un mur en pierre est recommandé"], bonne: 1, explication: "« مَحْمُولَةٌ عَلَى رَفْعِهِ بِالْبِنَاءِ، لَا رَفْعِ تُرَابِهِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "228" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "Texte : at-Tawḍīḥ (14442/667), citant al-Jallāb, porte « يسطح ولا يسند » ; on attend « ولا يسنم », « sans l'arrondir » : lecture proposée d'après le sens (n° 1423).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 418 (Shamela 21604, page 417) ; témoins : al-Kharashī et al-ʿAdawī (91/483) ; al-Mawwāq (21611/775) ; ʿUlaysh (21614/488) ; at-Tawḍīḥ (14442/667)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-62",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 62,
+    titre: "Ceux qui sont près de la tombe y jettent trois poignées de terre",
+    titre_ar: "وَحَثْوُ قَرِيبٍ فِيهِ ثَلَاثًا",
+    objectif: "Savoir quoi faire quand on se tient au bord de la tombe.",
+    matn: "وَحَثْوُ قَرِيبٍ فِيهِ ثَلَاثًا",
+    regle_pratique: "Il est recommandé à celui qui se tient au bord de la tombe d'y jeter trois poignées de terre, avec les deux mains réunies.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer. Mālik disait ne pas connaître cette pratique (al-Kharashī)."
+    },
+    explication: "Le geste s'appelle حَثْو (hathw). On prend de la terre à deux mains et on la verse dans la tombe, trois fois. Chaque poignée s'accompagne d'une partie du même verset (20, 55). La première : « C'est d'elle que Nous vous avons créés. » La deuxième : « C'est en elle que Nous vous ferons retourner. » La troisième : « Et c'est d'elle que Nous vous ferons sortir une autre fois. » Ibn Ḥabīb rapporte que le Prophète ﷺ l'a fait pour la tombe d'Ibn Maẓʿūn. Mālik, lui, disait ne pas connaître ce geste. Al-Kharashī s'étonne donc que Khalīl suive un autre avis que le sien. Il donne une réponse : Mālik a dit qu'il ne l'avait pas entendu, et non que c'était mal.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "C'est recommandé à celui qui est au bord de la tombe ; le Prophète ﷺ l'a fait.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Kharashī)", avis: "Je ne connais pas ces poignées, ni trois, ni moins, ni plus, et je n'ai entendu personne les ordonner.", statut: "qawl" },
+      { auteur: "Saḥnūn (par at-Tawḍīḥ)", avis: "Il rapporte que ce n'est pas recommandé.", statut: "qawl" },
+      { auteur: "An-Nawādir (par al-Ḥaṭṭāb)", avis: "Ceux qui se chargent de l'enterrement se chargent aussi de remettre la terre.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَحَثْوُ قَرِيبٍ مِنْ الْقَبْرِ فِيهِ أَيْ فِي الْقَبْرِ ثَلَاثًا بِيَدَيْهِ مَعًا » (al-Dardīr), parmi les actes recommandés.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb remarque que l'auteur d'al-ʿUmda ne cite, lui aussi, que cet avis.",
+      "On verse de l'eau sur la tombe pour raffermir la terre ; il est rapporté que cela fut fait pour celle du Prophète ﷺ (an-Nawādir, par al-Ḥaṭṭāb).",
+      "Une fois l'eau versée, toucher la tombe de la main est déconseillé (Ziyād ibn Jubayr, cité par Ibn Abī Shayba, dans al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Recommandé (Ibn Ḥabīb, suivi par Khalīl, al-Dardīr et ʿUlaysh), inconnu de Mālik, non recommandé dans ce que rapporte Saḥnūn."
+    ],
+    exemple: "Nadir est au premier rang, au bord de la fosse. Il se penche, prend de la terre à deux mains et la laisse tomber doucement. Trois fois, avec le verset. Son cousin, dix pas plus loin, ne bouscule personne pour s'approcher : la règle vise ceux qui sont près.",
+    erreurs_frequentes: [
+      "Pousser les autres pour atteindre le bord de la tombe.",
+      "Reprocher à quelqu'un de ne pas avoir jeté ses trois poignées."
+    ],
+    termes: [
+      { ar: "حَثْو", translit: "hathw", def: "Le fait de verser de la terre avec les mains ; ici, dans la tombe." },
+      { ar: "قَبْر", translit: "qabr", def: "Tombe." },
+      { ar: "مَنْدُوب", translit: "mandoûb", def: "Recommandé. Chez Khalīl : synonyme de mustaḥabb." }
+    ],
+    quiz: [
+      { q: "Combien de poignées de terre jette-t-on ?", choix: ["Une", "Sept", "Quatre, comme les takbīr", "Trois"], bonne: 3, explication: "« وَحَثْوُ قَرِيبٍ فِيهِ ثَلَاثًا »." },
+      { q: "À qui cela est-il recommandé ?", choix: ["À tous ceux du cimetière, à tour de rôle", "À celui qui est au bord de la tombe", "À l'imam seulement", "Aux héritiers seulement"], bonne: 1, explication: "« بِأَنْ كَانَ عَلَى شَفِيرِهِ » (al-Kharashī)." },
+      { q: "Mise en situation : un ami de Nadir ne jette pas de terre et dit que Mālik ne connaissait pas ce geste. A-t-il raison sur ce point ?", choix: ["Oui, Mālik a dit ne pas le connaître", "Non, Mālik l'a rendu obligatoire", "Non, Mālik en demandait sept", "Oui, Mālik l'a interdit"], bonne: 0, explication: "« لَا أَعْرِفُ حَثَيَاتِ التُّرَابِ عَلَيْهَا ثَلَاثًا » (Mālik, par al-Kharashī)." },
+      { q: "Comment prend-on la terre ?", choix: ["De la main gauche seule", "Avec un tissu", "Avec les deux mains ensemble", "Du bout des doigts"], bonne: 2, explication: "« بِيَدَيْهِ مَعًا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "228" },
+    alertes: [
+      "La traduction du verset est de nous.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 418–419 (Shamela 21604, pages 417–418) ; témoins : al-Kharashī et al-ʿAdawī (91/483) ; al-Mawwāq (21611/775–776) ; ʿUlaysh (21614/488) ; at-Tawḍīḥ (14442/667)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-63",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 63,
+    titre: "Préparer un repas pour la famille du défunt",
+    titre_ar: "وَتَهْيِئَةُ طَعَامٍ لِأَهْلِهِ",
+    objectif: "Savoir comment aider par un repas une famille en deuil.",
+    matn: "وَتَهْيِئَةُ طَعَامٍ لِأَهْلِهِ",
+    regle_pratique: "Il est recommandé de préparer un repas et de le porter à la famille du défunt, sauf si elle s'est réunie pour des lamentations.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer. Envoyer un repas à des gens réunis pour des lamentations est interdit (al-Dasūqī)."
+    },
+    explication: "Quand un proche meurt, on n'a plus la tête à cuisiner. Les autres s'en chargent. À la mort de Jaʿfar, le Prophète ﷺ demanda que l'on prépare un repas pour sa famille, car un événement l'accablait. Abū Dāwūd rapporte ce hadith. Aṭ-Ṭirāz y voit un geste de bonté et d'affection envers les proches et les voisins. Une limite : si la famille s'est réunie pour la نِيَاحَة (niyâha), les lamentations à voix haute, on n'envoie rien, car ce serait l'aider dans une faute. L'inverse n'est pas demandé. Que la famille cuisine elle-même et réunisse les gens autour d'un repas est une بِدْعَة (bidʿa) déconseillée. Aṭ-Ṭirāz le dit simplement : ce n'est pas un moment de fête.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Envoyer un repas à la famille est un acte bon et recommandé, si elle ne s'est pas réunie pour des lamentations.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "Il est permis de porter un repas à la famille, pour sa journée et sa nuit.", statut: "non_precise" },
+      { auteur: "Plusieurs savants (par aṭ-Ṭirāz, dans al-Ḥaṭṭāb)", avis: "Que la famille prépare un repas et y réunisse les gens est déconseillé ; ils y voient une innovation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ تَهْيِئَةُ طَعَامٍ لِأَهْلِهِ أَيْ الْمَيِّتِ » (al-Dardīr) ; « مَا لَمْ يَجْتَمِعُوا لِنِيَاحَةٍ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Égorger des bêtes près de la tombe vient de l'époque d'avant l'islam : « لَا عَقْرَ فِي الْإِسْلَامِ » (Abū Dāwūd, cité par al-Ḥaṭṭāb).",
+      "Égorger chez soi et nourrir les pauvres, comme aumône pour le défunt, ne pose pas de problème, si l'on ne cherche pas à se faire voir et si l'on ne réunit pas les gens pour cela (al-Ḥaṭṭāb).",
+      "Porter des moutons et du pain devant le convoi, sous le nom de « dîner de la tombe », est une innovation. Donnée en secret à la maison, cette aumône aurait été une bonne action (al-Madkhal, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Porter le repas : recommandé (Ibn Rushd, Khalīl), ou simplement permis dans les termes d'aṭ-Ṭirāz.",
+      "Le repas donné par la famille : déconseillé (al-Dasūqī, al-ʿAdawī) ; interdit s'il y a un enfant mineur parmi les héritiers (ʿUlaysh)."
+    ],
+    exemple: "Mme Belkacem a perdu son mari ce matin. Sa voisine sonne vers midi avec une marmite et du pain. « Ne vous occupez de rien, je repasse prendre le plat demain. » Elle ne s'installe pas. Elle ne demande pas non plus que l'on prépare le café.",
+    erreurs_frequentes: [
+      "Attendre de la famille en deuil qu'elle nourrisse les visiteurs.",
+      "Égorger une bête au cimetière en pensant honorer le défunt."
+    ],
+    termes: [
+      { ar: "نِيَاحَة", translit: "niyâha", def: "Lamentations à voix haute sur un mort." },
+      { ar: "بِدْعَة", translit: "bidʿa", def: "Innovation : pratique introduite dans la religion sans fondement dans la sunna." },
+      { ar: "رِيَاء", translit: "riyâ'", def: "Ostentation : faire un acte d'adoration pour être vu ou admiré des gens." }
+    ],
+    quiz: [
+      { q: "Qui prépare le repas ?", choix: ["Les autres, pour la famille du défunt", "La famille, pour les visiteurs", "L'imam, pour ceux qui ont prié", "Personne, on jeûne ce jour-là"], bonne: 0, explication: "« وَتَهْيِئَةُ طَعَامٍ لِأَهْلِهِ »." },
+      { q: "Dans quel cas n'envoie-t-on pas de repas ?", choix: ["Si le défunt était jeune", "S'il fait nuit", "Si la famille s'est réunie pour des lamentations", "Si la famille est aisée"], bonne: 2, explication: "« وَإِلَّا حُرِّمَ إرْسَالُ الطَّعَامِ لَهُمْ » (al-Dasūqī)." },
+      { q: "Mise en situation : une famille en deuil veut offrir un grand repas à tout le quartier, le soir de l'enterrement. Qu'en disent les textes ?", choix: ["C'est recommandé", "C'est une innovation déconseillée", "C'est obligatoire", "C'est demandé s'il y a de la viande"], bonne: 1, explication: "« فَبِدْعَةٌ مَكْرُوهَةٌ » (al-Dasūqī)." },
+      { q: "Pour quelle famille le Prophète ﷺ demanda-t-il de préparer un repas ?", choix: ["Celle de Bilāl", "Celle d'Ibn Maẓʿūn", "Celle de Zaynab", "Celle de Jaʿfar"], bonne: 3, explication: "« اصْنَعُوا لِآلِ جَعْفَرٍ طَعَامًا » (Abū Dāwūd, cité par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "228-229" },
+    alertes: [
+      "Le terme « عَقْر » a déjà une autre définition dans le glossaire (chasse) ; ici, al-Ḥaṭṭāb l'explique par le fait d'égorger près de la tombe.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 419 (Shamela 21604, page 418) ; témoins : al-Kharashī et al-ʿAdawī (91/483) ; al-Mawwāq (21611/776) ; ʿUlaysh (21614/488) ; at-Tawḍīḥ (14442/668)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-64",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 64,
+    titre: "Présenter ses condoléances",
+    titre_ar: "وَتَعْزِيَةٌ",
+    objectif: "Savoir quand et comment présenter ses condoléances.",
+    matn: "وَتَعْزِيَةٌ",
+    regle_pratique: "Il est recommandé de présenter ses condoléances à la famille : l'encourager à patienter, prier pour elle et pour le défunt, avec les mots que l'on veut.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer. Après trois jours, on ne les présente plus, sauf si la personne était absente (al-Dardīr)."
+    },
+    explication: "La تَعْزِيَة (taʿziya) n'est pas une formule. C'est une aide. Ibn Rushd y distingue trois choses : alléger la peine et encourager à la patience, demander à Allah de donner en échange une grande récompense, prier pour le mort. On peut dire : « عَظَّمَ اللَّهُ أَجْرَكَ وَأَحْسَنَ عَزَاءَكَ وَغَفَرَ لِمَيِّتِكَ » (« Qu'Allah augmente ta récompense, qu'Il te console bien et qu'Il pardonne à ton défunt »). Mais aucune formule n'est imposée ; Ibn Ḥabīb dit que chacun parle selon ce qui lui vient. Le mieux est de le faire après l'enterrement, chez la personne. Avant, c'est permis aussi, si l'enterrement n'en est pas retardé. Au cimetière, c'est admis, mais moins délicat.",
+    aqwal: [
+      { auteur: "Al-Irshād et ash-Shāmil (par al-Ḥaṭṭāb)", avis: "Les condoléances sont recommandées.", statut: "non_precise" },
+      { auteur: "Ibn Shās, al-Jawāhir (par al-Ḥaṭṭāb)", avis: "Elles sont une sunna.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Les présenter près de la tombe est admis, mais la délicatesse veut que ce soit à la maison.", statut: "non_precise" },
+      { auteur: "Mālik, avis retenu par Zarrūq (par al-Ḥaṭṭāb)", avis: "On ne présente pas de condoléances à un musulman pour son père non musulman.", statut: "rajih" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "On lui en présente : on le soutient, on prie pour lui, mais sans demander pardon pour le mort.", statut: "qawl" },
+      { auteur: "Mālik et Saḥnūn (par al-Ḥaṭṭāb)", avis: "On peut en présenter à un voisin non musulman qui a perdu un parent, au nom du voisinage.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ تَعْزِيَةٌ لِأَهْلِهِ » et « وَأَمَدُهَا ثَلَاثَةُ أَيَّامٍ » (al-Dardīr).",
+    tarjih_hattab: "Un voisin non musulman peut recevoir des condoléances pour un parent musulman aussi : s'il en reçoit pour un parent non musulman, c'est à plus forte raison le cas ici.",
+    tanbihat: [
+      "On peut s'asseoir pour recevoir les condoléances : le Prophète ﷺ s'assit à la mosquée, la tristesse visible sur son visage, à la mort de Zayd, de Jaʿfar et de ʿAbd Allāh ibn Rawāḥa (Sanad, par al-Ḥaṭṭāb).",
+      "On en présente aux grands et aux enfants qui comprennent ce qu'on leur dit. On s'adresse d'abord au plus éprouvé (Sanad, par al-Ḥaṭṭāb).",
+      "On en présente aussi pour la perte d'un ami ou d'une épouse (al-Madkhal, par al-Ḥaṭṭāb).",
+      "Un homme n'en présente pas à une femme si l'on craint une tentation (al-Dardīr). Saḥnūn l'admet pour une femme âgée, مُتَجَالَّة (moutajâlla), tout en préférant s'en abstenir (par al-Ḥaṭṭāb).",
+      "Au moment du malheur, il est bon de dire : « إنَّا لِلَّهِ وَإِنَّا إلَيْهِ رَاجِعُونَ ». Al-Bājī précise que ce n'est pas obligatoire ; ce qui l'est, c'est d'accepter le décret d'Allah (par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Recommandées (Khalīl, al-Irshād) ou sunna (Ibn Shās, at-Tawḍīḥ).",
+      "Pour un parent non musulman : non (Mālik ; al-Dasūqī et ʿUlaysh partent de cet avis) ; oui (Ibn Rushd). Sanad trouve la chose légère si le parent était d'une grande aide.",
+      "Pour le décès d'une femme : Mālik limite à la mère ; d'autres disent que tout est permis (an-Nawādir, par al-Ḥaṭṭāb)."
+    ],
+    exemple: "Karim ne sait pas quoi dire à son collègue. Il passe chez lui le lendemain de l'enterrement et s'assoit un moment. « Qu'Allah te donne la patience et qu'Il fasse miséricorde à ta mère. » C'est tout. Il a fait ce qui est demandé.",
+    erreurs_frequentes: [
+      "Ne pas y aller parce que l'on ne connaît pas la formule.",
+      "Retarder l'enterrement pour recevoir les condoléances.",
+      "Revenir sur le deuil des semaines plus tard, alors que l'on était présent."
+    ],
+    termes: [
+      { ar: "تَعْزِيَة", translit: "taʿziya", def: "Condoléances : encourager la personne en deuil à la patience, prier pour elle et pour le défunt." },
+      { ar: "اسْتِرْجَاع", translit: "istirjâʿ", def: "Dire « innâ li-Llâhi wa innâ ilayhi râjiʿoûn » (nous sommes à Allah et c'est à Lui que nous retournons) à l'annonce d'un malheur." },
+      { ar: "مُتَجَالَّة", translit: "moutajâlla", def: "Femme âgée, qui n'attire plus les regards." }
+    ],
+    quiz: [
+      { q: "Quelle formule est imposée ?", choix: ["Un verset précis", "Aucune", "La Fātiḥa", "Une phrase que seul l'imam peut dire"], bonne: 1, explication: "« وَلَيْسَ فِي أَلْفَاظِ التَّعْزِيَةِ حَدٌّ مُعَيَّنٌ » (al-Dasūqī)." },
+      { q: "Pendant combien de temps présente-t-on ses condoléances à une personne présente ?", choix: ["Quarante jours", "Un an", "Une heure", "Trois jours"], bonne: 3, explication: "« وَأَمَدُهَا ثَلَاثَةُ أَيَّامٍ » (al-Dardīr)." },
+      { q: "Où vaut-il mieux le faire ?", choix: ["Devant la tombe ouverte", "À la mosquée, avant la prière", "Chez la personne en deuil, après l'enterrement", "Au marché"], bonne: 2, explication: "« وَالْأَفْضَلُ كَوْنُهَا بَعْدَ الدَّفْنِ وَفِي بَيْتِ الْمُصَابِ » (al-Dardīr)." },
+      { q: "Mise en situation : Karim rentre d'un long voyage et apprend qu'un ami a perdu son père il y a deux semaines ; cet ami était lui-même parti et vient de rentrer. Peut-il lui présenter ses condoléances ?", choix: ["Oui, l'absence fait exception", "Non, le délai est passé pour tous", "Non, sauf s'il est de la famille", "Oui, mais seulement par écrit"], bonne: 0, explication: "« وَلَا تَعْزِيَةَ بَعْدَهَا إلَّا أَنْ يَكُونَ غَائِبًا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "229-233" },
+    alertes: [
+      "« عَلَى الْأَصَحِّ », chez Zarrūq et ash-Shāmil, est rendu ici par le statut rājiḥ.",
+      "Texte : dans le hadith des condoléances, Mawāhib (569/779) porte « وَلَكِ أَجَلٌ مُسَمًّى » ; lu « وَلِكُلِّ أَجَلٍ مُسَمًّى », d'après al-Mawwāq (21611/777) (n° 1424).",
+      "Texte : Mawāhib (569/780) prête à an-Nawawī, d'après al-Fākihānī, l'interdiction des condoléances après l'enterrement ; aṭ-Ṭirāz, cité juste avant, donne la même phrase sous le nom d'ath-Thawrī. Il s'agit sans doute de lui ; l'attribution n'est pas reprise (n° 1425).",
+      "Texte : al-Kharashī (91/483) attribue les « trois choses » à Ibn al-Qāsim ; al-Ḥaṭṭāb et al-Mawwāq, à Ibn Rushd, qui commente un texte transmis par Ibn al-Qāsim (n° 1426).",
+      "Texte : al-Dardīr (21604/418) porte « وَإِلَّا مَخْشِيَّةَ الْفِتْنَةِ » ; lu « إلَّا », d'après al-Dasūqī et ʿUlaysh (n° 1427).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 419 (Shamela 21604, page 418) ; témoins : al-Kharashī et al-ʿAdawī (91/483–484) ; al-Mawwāq (21611/776–777) ; ʿUlaysh (21614/489) ; at-Tawḍīḥ (14442/627–628, 668)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-64b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 64,
+    titre: "Ne pas creuser trop profond, et ménager une niche sur le côté",
+    titre_ar: "وَعَدَمُ عُمْقِهِ وَاللَّحْدُ",
+    objectif: "Savoir comment creuser une tombe.",
+    matn: "وَعَدَمُ عُمْقِهِ وَاللَّحْدُ",
+    regle_pratique: "Il est recommandé de ne pas creuser trop profond et de ménager une niche sur le côté de la qibla ; si la terre risque de s'effondrer, on creuse plutôt une fosse étroite au milieu.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer : Mālik admet les deux façons de creuser et préfère la niche (par al-Mawwāq)."
+    },
+    explication: "Deux façons de creuser. La première est le لَحْد (lahd). Au fond de la tombe, on creuse une niche sur le côté, vers la qibla, à la taille du corps. La seconde est الشَّقّ (ach-chaqq). On creuse au milieu du fond une fosse plus étroite, puis on la couvre. On préfère la niche, à cause du hadith : « اللَّحْدُ لَنَا وَالشَّقُّ لِغَيْرِنَا » (« La niche est pour nous, la fosse est pour les autres »). Mais il faut une terre ferme. Si elle s'effondre, la fosse vaut mieux. Quant à la profondeur, on reste modéré. ʿOumar ibn ʿAbd al-ʿAzîz demanda que l'on ne creuse pas trop pour lui : le meilleur de la terre est en haut. Al-Dasūqī explique : c'est là que l'on invoque Allah et qu'on Lui obéit.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Il est recommandé de ne pas trop creuser ; une longueur d'avant-bras suffit.", statut: "non_precise" },
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "Ibn Ḥabīb parlait peut-être de la niche ; la tombe elle-même est plus profonde.", statut: "non_precise" },
+      { auteur: "Mālik, al-Mabsūṭ (par at-Tawḍīḥ)", avis: "Rien de fixé ne m'est parvenu ; je préfère une profondeur moyenne, ni très grande, ni près de la surface.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Niche ou fosse, tout est admis ; je préfère la niche.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَهُوَ أَفْضَلُ مِنْ الشَّقِّ فِي أَرْضٍ صُلْبَةٍ لَا يُخَافُ تَهَايُلُهَا وَإِلَّا فَالشَّقُّ أَفْضَلُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La tombe doit au moins retenir l'odeur et protéger le corps (al-ʿAdawī) ; Khalīl y revient à la fiche 98c.",
+      "Ceux qui parlent d'une ou deux hauteurs d'homme pensent à un lieu où rôdent des bêtes, ou à un risque que la tombe soit ouverte (Ibn ʿĀt, par al-Mawwāq)."
+    ],
+    divergences: [
+      "En terre meuble, la fosse centrale est « meilleure » (al-Dardīr) ou s'impose (ʿUlaysh).",
+      "La longueur d'avant-bras vaut pour toute la tombe (lecture simple d'Ibn Ḥabīb) ou pour la niche seule (al-Bājī)."
+    ],
+    exemple: "Au village, la terre est argileuse et tient bien : les fossoyeurs creusent une niche du côté de la qibla. Près de la plage, le sable coule dès qu'on y touche. Là, ils font une fosse au milieu et la recouvrent.",
+    erreurs_frequentes: [
+      "Vouloir une niche à tout prix dans un sol qui s'écroule, au risque de blesser quelqu'un.",
+      "Croire que plus on creuse profond, mieux c'est."
+    ],
+    termes: [
+      { ar: "لَحْد", translit: "lahd", def: "Niche creusée au fond de la tombe, du côté de la qibla, où l'on couche le défunt." },
+      { ar: "الشَّقّ", translit: "ach-chaqq", def: "Fosse étroite creusée au milieu du fond de la tombe, puis couverte, où l'on couche le défunt." },
+      { ar: "قِبْلَة", translit: "qibla", def: "Direction de la prière (vers la Kaʿba)." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce que le laḥd ?", choix: ["Un mur autour de la tombe", "Un coffre en bois", "Un tissu sur le défunt", "Une niche au fond de la tombe, vers la qibla"], bonne: 3, explication: "« أَنْ يُحْفَرَ فِي أَسْفَلِ الْقَبْرِ جِهَةَ الْقِبْلَةِ » (al-Dasūqī)." },
+      { q: "Mise en situation : on creuse dans du sable qui s'écroule. Que choisit-on ?", choix: ["La fosse au milieu", "La niche quand même", "Une tombe sans terre", "Un enterrement en surface"], bonne: 0, explication: "« وَإِلَّا فَالشَّقُّ أَفْضَلُ » (al-Dardīr)." },
+      { q: "Quelle profondeur Mālik préfère-t-il, dans al-Mabsūṭ ?", choix: ["Deux hauteurs d'homme", "Presque rien", "Une profondeur moyenne", "La plus grande possible"], bonne: 2, explication: "« لا عميقة جداً، ولا قريبة من أعلى الأرض » (Mālik, par at-Tawḍīḥ)." },
+      { q: "Pourquoi ne pas creuser trop, selon ʿUmar ibn ʿAbd al-ʿAzīz ?", choix: ["L'eau remonterait", "Le meilleur de la terre est en haut", "Le travail coûterait trop cher", "On ne retrouverait plus la tombe"], bonne: 1, explication: "« فَإِنَّ خَيْرَ الْأَرْضِ أَعْلَاهَا » (par al-ʿAdawī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "233" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Le glossaire définit déjà « شَقّ » dans un autre sens (une fente) ; le terme est donc donné ici avec l'article.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 419 (Shamela 21604, page 418) ; témoins : al-Kharashī et al-ʿAdawī (91/484) ; al-Mawwāq (21611/777–778) ; ʿUlaysh (21614/489) ; at-Tawḍīḥ (14442/666)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-65",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 65,
+    titre: "Coucher le défunt sur le côté droit, tourné vers la qibla",
+    titre_ar: "وَضَجْعٌ فِيهِ عَلَى أَيْمَنَ مُقْبِلًا",
+    objectif: "Savoir comment coucher le défunt dans sa tombe.",
+    matn: "وَضَجْعٌ فِيهِ عَلَى أَيْمَنَ مُقْبِلًا",
+    regle_pratique: "Il est recommandé de coucher le défunt dans la tombe sur le côté droit, le visage tourné vers la qibla.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "On corrige tant que la terre n'est pas égalisée ; ensuite, on ne rouvre pas la tombe (fiche 66)."
+    },
+    explication: "On pose le défunt sur son côté droit, face à la قِبْلَة (qibla). Al-Kharashī cite la raison : c'est la position la plus noble. On le cale avec de la terre, à la tête, aux pieds, devant et derrière, pour qu'il ne se retourne pas. On étend sa main droite le long du corps et l'on défait les nœuds du linceul. Tout se fait avec douceur. Si le côté droit est impossible, on le met sur le dos, le visage vers la qibla. Si cela aussi est impossible, on fait comme on peut. Celui qui le dépose dit : « بِاسْمِ اللَّهِ وَعَلَى سُنَّةِ رَسُولِ اللَّهِ اللَّهُمَّ تَقَبَّلْهُ بِأَحْسَنِ قَبُولٍ » (« Au nom d'Allah, et selon la voie du Messager d'Allah. Ô Allah, accueille-le de la meilleure façon »). D'autres mots conviennent aussi.",
+    aqwal: [
+      { auteur: "As-Sulaymāniyya (par al-Kharashī)", avis: "On le met sur le côté droit vers la qibla ; à défaut sur le dos, le visage vers elle ; à défaut comme on peut.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "On pose le brancard au bord de la tombe, du côté des pieds, et l'on fait glisser le défunt la tête la première.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Je préfère le faire entrer par le côté de la qibla.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Par le côté de la qibla ou par la tête, les deux sont admis.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ ضَجْعٌ لِلْمَيِّتِ فِيهِ عَلَى شِقٍّ أَيْمَنَ مُقْبِلًا لِلْقِبْلَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Il n'y a pas de nombre fixé pour ceux qui descendent dans la tombe : l'école s'en tient à ce qui est facile (Sanad, par al-Ḥaṭṭāb).",
+      "Pour une défunte, le mari est le premier à la descendre, puis ses plus proches parents, puis des gens de bien (Ibn ʿArafa et Ibn al-Qāsim, par al-Mawwāq).",
+      "Déposer un matelas sous le défunt ou un coussin sous sa tête est déconseillé (al-Dardīr)."
+    ],
+    divergences: [
+      "Par où le faire entrer : par la tête, depuis le côté des pieds de la tombe (aṭ-Ṭirāz), ou par le côté de la qibla (Ibn Ḥabīb).",
+      "Les mains : la droite sur le corps (al-Dardīr, al-Kharashī) ; la droite devant lui et la gauche sur le corps (ʿUlaysh)."
+    ],
+    exemple: "Deux frères descendent dans la tombe. Ils reçoivent leur père et le tournent sur le côté droit. L'aîné glisse un peu de terre derrière le dos, l'autre défait le nœud du linceul près de la tête. Le visage est vers la qibla. Ils disent les mots tout bas, puis remontent.",
+    erreurs_frequentes: [
+      "Laisser le défunt sur le dos alors que rien n'empêche de le tourner.",
+      "Oublier de le caler, si bien qu'il bascule."
+    ],
+    termes: [
+      { ar: "قِبْلَة", translit: "qibla", def: "Direction de la prière (vers la Kaʿba)." },
+      { ar: "لَحْد", translit: "lahd", def: "Niche creusée au fond de la tombe, du côté de la qibla, où l'on couche le défunt." },
+      { ar: "نَعْش", translit: "naʿch", def: "Brancard sur lequel on porte le défunt." }
+    ],
+    quiz: [
+      { q: "Sur quel côté couche-t-on le défunt ?", choix: ["Le côté droit", "Le côté gauche", "Le ventre", "Celui que l'on veut"], bonne: 0, explication: "« وَضَجْعٌ فِيهِ عَلَى أَيْمَنَ مُقْبِلًا »." },
+      { q: "Si le côté droit est impossible, que fait-on d'abord ?", choix: ["On l'assoit", "On change de cimetière", "On le tourne à l'opposé de la qibla", "On le met sur le dos, le visage vers la qibla"], bonne: 3, explication: "« فَعَلَى ظَهْرِهِ مُسْتَقْبِلَ الْقِبْلَةِ بِوَجْهِهِ » (al-Kharashī)." },
+      { q: "Mise en situation : trois hommes sont descendus et l'un dit qu'il faut absolument être un nombre impair, ou exactement cinq. Que répond l'école ?", choix: ["Il faut toujours être cinq", "Aucun nombre n'est fixé", "Il faut être deux, pas plus", "Seul l'imam peut descendre"], bonne: 1, explication: "« ظَاهِرُ الْمَذْهَبِ أَنَّهُ لَا حَدَّ فِي ذَلِكَ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi mettre de la terre derrière et devant lui ?", choix: ["Pour cacher le linceul", "Pour remplacer l'eau", "Pour qu'il ne se retourne pas", "Pour marquer la place"], bonne: 2, explication: "« لِئَلَّا يَنْقَلِبَ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "233" },
+    alertes: [
+      "Al-Dardīr lit « مُقْبِلًا », « tourné » ; ʿUlaysh vocalise « مُقَبَّلًا », « que l'on a tourné ». Le sens ne change pas.",
+      "Al-Ḥaṭṭāb juge ce segment clair, « تَصَوُّرُهُ وَاضِحٌ », et n'explique que la façon de descendre le corps : le reste vient d'al-Dardīr et des témoins.",
+      "Al-Dasūqī place la tête à l'ouest et les pieds à l'est : cela vaut là où la qibla est au sud. Ailleurs, on retient le visage vers la qibla, sur le côté droit.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 419 (Shamela 21604, page 418) ; témoins : al-Kharashī et al-ʿAdawī (91/484) ; al-Mawwāq (21611/778–779) ; ʿUlaysh (21614/489–490) ; at-Tawḍīḥ (14442/666–667)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-66",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 66,
+    titre: "Une erreur se corrige tant que la terre n'est pas égalisée ; pour un défunt non lavé ou enterré au mauvais endroit, tant que le corps n'est pas altéré",
+    titre_ar: "وَتُدُورِكَ إنْ خُولِفَ بِالْحَضْرَةِ كَتَنْكِيسِ رِجْلَيْهِ وَكَتَرْكِ الْغُسْلِ وَدَفْنِ مَنْ أَسْلَمَ بِمَقْبَرَةِ الْكُفَّارِ إنْ لَمْ يُخَفْ التَّغَيُّرُ",
+    objectif: "Savoir jusqu'à quand on peut corriger une erreur d'enterrement.",
+    matn: "وَتُدُورِكَ إنْ خُولِفَ بِالْحَضْرَةِ كَتَنْكِيسِ رِجْلَيْهِ وَكَتَرْكِ الْغُسْلِ وَدَفْنِ مَنْ أَسْلَمَ بِمَقْبَرَةِ الْكُفَّارِ إنْ لَمْ يُخَفْ التَّغَيُّرُ",
+    regle_pratique: "Si le défunt a été mal placé, on le remet en place tant que la terre n'est pas égalisée sur lui ; s'il a été enterré sans lavage, sans prière ou dans un cimetière non musulman, on le ressort tant que l'on ne craint pas que son corps soit altéré.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Passé ce délai, on laisse la tombe fermée. Si le lavage ou la prière a manqué, on prie sur la tombe (al-Dasūqī, ʿUlaysh)."
+    },
+    explication: "Il y a deux sortes d'erreurs, et deux délais. Première sorte : la position. Le défunt est à l'envers, sur le dos ou tourné ailleurs que vers la qibla. On corrige sur le moment, بِالْحَضْرَةِ (bi-l-hadra), c'est-à-dire avant que la terre soit égalisée. Ensuite, on laisse. Ibn Rushd explique que la position est demandée, mais non obligatoire. Seconde sorte, plus grave : pas de lavage, pas de prière, ou un musulman enterré parmi des non-musulmans. Là, on rouvre, même si la terre est remise, tant que l'on ne craint pas que le corps soit altéré. On a interrogé Ibn al-Qāsim sur une chrétienne devenue musulmane au moment de mourir et enterrée avec les chrétiens. Il répondit : allez la sortir, lavez-la et priez sur elle, sauf si son corps a changé.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Couché sur le côté gauche : on le tourne si l'on n'a mis qu'un peu de terre ; une fois l'enterrement fini, on ne rouvre pas.", statut: "non_precise" },
+      { auteur: "Saḥnūn, ʿĪsā, et Ibn al-Qāsim rapporté par lui (par al-Dasūqī)", avis: "Enterré sans lavage : on le ressort tant que l'on ne craint pas que le corps soit altéré.", statut: "rajih" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Manquer le lavage, la prière ou les deux, c'est le même cas.", statut: "non_precise" },
+      { auteur: "Ibn Wahb (par al-Dasūqī et ʿUlaysh)", avis: "Pour le lavage et la prière, il est trop tard dès que l'enterrement est fini.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : la condition « tant que le corps n'est pas altéré » vaut pour le lavage oublié comme pour le cimetière, « عَلَى مَا هُوَ الْحَقُّ وَالنَّقْلُ » (al-Dardīr) ; « وَهُوَ الصَّوَابُ » (al-Dasūqī, d'après al-Bannānī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb ne rattache cette condition qu'au musulman enterré parmi des non-musulmans. Pour tout le reste, lavage compris, il tient la correction pour impossible une fois l'enterrement fini.",
+    tanbihat: [
+      "Pour celui que l'on a enterré sans prière, l'avis le plus répandu est que l'on prie sur sa tombe (al-Ḥaṭṭāb).",
+      "Al-Ujhūrī refusait la prière sur la tombe d'un défunt non lavé. Al-Dasūqī retient l'avis contraire : le lavage et la prière vont ensemble parce qu'ils sont demandés aux mêmes personnes, et non parce que l'un dépendrait de l'autre."
+    ],
+    divergences: [
+      "Lavage oublié : on peut rouvrir jusqu'au risque d'altération (al-Dardīr, al-Dasūqī, al-ʿAdawī, ʿUlaysh), ou seulement avant la fin de l'enterrement (al-Ḥaṭṭāb, al-Kharashī, d'après Ibn Wahb). Al-Dasūqī juge ce second avis faible.",
+      "Corriger est recommandé (al-Dardīr, al-Kharashī) ; pour le lavage et la prière oubliés, ʿUlaysh dit que c'est obligatoire."
+    ],
+    exemple: "On a remis deux pelletées quand un oncle s'écrie : « Il est tourné du mauvais côté ! » On s'arrête, on écarte la terre et on le retourne. Une heure plus tard, la tombe fermée, on n'y aurait plus touché. Mais si l'on avait oublié de le laver, il aurait encore fallu rouvrir.",
+    erreurs_frequentes: [
+      "Rouvrir une tombe fermée seulement parce que le visage n'était pas vers la qibla.",
+      "Croire que tout est perdu si l'on découvre, juste après l'enterrement, que le lavage a été oublié."
+    ],
+    termes: [
+      { ar: "تَدَارُك", translit: "tadârouk", def: "Rattrapage : ici, corriger une erreur faite dans l'enterrement, quand il est encore temps." },
+      { ar: "بِالْحَضْرَةِ", translit: "bi-l-hadra", def: "« Sur le moment » ; ici, avant que la terre soit égalisée sur le défunt." },
+      { ar: "قِبْلَة", translit: "qibla", def: "Direction de la prière (vers la Kaʿba)." }
+    ],
+    quiz: [
+      { q: "Jusqu'à quand remet-on en place un défunt mal couché ?", choix: ["Jusqu'au lendemain", "Jusqu'à ce que la terre soit égalisée", "Pendant trois jours", "Sans limite"], bonne: 1, explication: "« وَهِيَ عَدَمُ تَسْوِيَةِ التُّرَابِ » (al-Dardīr)." },
+      { q: "Mise en situation : une heure après l'enterrement, la famille découvre que le défunt n'a pas été lavé. Que fait-on, selon l'avis retenu ?", choix: ["Rien, la terre est remise", "On verse de l'eau sur la tombe", "On le ressort, si l'on ne craint pas que le corps soit altéré", "On attend un an"], bonne: 2, explication: "« يُخْرَجَ مِنْ الْقَبْرِ وَيُغَسَّلَ وَيُصَلَّى عَلَيْهِ مَا لَمْ يُخْشَ تَغَيُّرُهُ » (al-Dasūqī)." },
+      { q: "Pourquoi n'ouvre-t-on pas une tombe fermée pour une simple erreur de position ?", choix: ["La position est demandée, mais non obligatoire", "La position n'a aucune importance", "La terre purifie l'erreur", "Il faudrait un juge"], bonne: 0, explication: "« لِأَنَّ وَضْعَهُ لِلْقِبْلَةِ مَطْلُوبٌ غَيْرُ وَاجِبٍ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "Le corps risque d'être altéré et la prière n'a pas été faite. Que fait-on ?", choix: ["On rouvre quand même", "On ne fait plus rien", "On prie sans intention", "On prie sur la tombe"], bonne: 3, explication: "« فَلَا يُخْرَجُ وَيُصَلَّى عَلَى قَبْرِهِ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "233-234" },
+    alertes: [
+      "Al-Ḥaṭṭāb et l'avis retenu ensuite dans l'école ne donnent pas le même délai pour le lavage oublié : la règle pratique suit al-Dardīr et al-Dasūqī.",
+      "Texte : ʿUlaysh (21614/490) explique « بِالْحَضْرَةِ » par « بِأَنْ يُسَوَّى التُّرَابُ عَلَيْهِ » ; il manque une négation, d'après al-Dardīr et al-Kharashī : « بِأَنْ لَمْ يُسَوَّ عَلَيْهِ التُّرَابُ » (n° 1428).",
+      "Texte : al-ʿAdawī (91/484) prête à al-Ujhūrī « أَنْ يُصَلَّى عَلَيْهِ » ; il manque une négation, d'après la suite du passage et al-Dasūqī : « فَلَا يُصَلَّى عَلَى الْقَبْرِ » (n° 1429).",
+      "Le glossaire définit déjà « تَدَارُك » pour un pilier oublié dans la prière ; la définition donnée ici est propre à l'enterrement.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 419 (Shamela 21604, page 418) ; témoins : al-Kharashī et al-ʿAdawī (91/484–485) ; al-Mawwāq (21611/779–780) ; ʿUlaysh (21614/490–491) ; at-Tawḍīḥ (14442/668)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-67",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 67,
+    titre: "Fermer la niche : briques crues, sinon planches, tuiles, briques cuites ou roseaux",
+    titre_ar: "وَسَدُّهُ بِلَبِنٍ ثُمَّ لَوْحٍ ثُمَّ قَرْمُودٍ ثُمَّ آجُرٍّ ثُمَّ قَصَبٍ",
+    objectif: "Savoir avec quoi fermer la niche où repose le défunt.",
+    matn: "وَسَدُّهُ بِلَبِنٍ ثُمَّ لَوْحٍ ثُمَّ قَرْمُودٍ ثُمَّ آجُرٍّ ثُمَّ قَصَبٍ",
+    regle_pratique: "Il est recommandé de fermer la niche avec des briques crues ; si l'on n'en a pas, avec des planches, puis des tuiles, des briques cuites, des pierres, et enfin des roseaux.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer. Si l'on n'a rien de tout cela, on ferme avec de la terre (fiche 68)."
+    },
+    explication: "Le défunt est dans sa niche, لَحْد (lahd). Avant de remettre la terre, on ferme l'ouverture. Le premier choix est la brique crue, لَبِن (labin). Al-Kharashī rappelle que l'on fit ainsi pour le Prophète ﷺ, Abou Bakr et ʿOumar. Al-ʿAdawī ajoute qu'elle ferme mieux. Les autres matériaux viennent dans l'ordre, chacun à défaut du précédent : la planche, la tuile de terre قَرْمُود (qarmoûd), la brique cuite آجُرّ (âjourr), la pierre, le roseau. On bouche aussi les vides entre les briques. Le Prophète ﷺ le demanda pour son fils Ibrâhîm. Il dit que cela n'apportait rien au mort, mais apaisait le regard des vivants, et qu'Allah aime que l'on fasse bien ce que l'on fait.",
+    aqwal: [
+      { auteur: "Ibn Rushd, d'après Ibn Ḥabīb (par al-Mawwāq)", avis: "Le mieux est la brique crue, puis les planches, les tuiles, les briques cuites, les pierres, les roseaux, puis la terre.", statut: "non_precise" },
+      { auteur: "An-Nawādir (par al-Ḥaṭṭāb)", avis: "Il est recommandé de boucher les vides entre les briques.", statut: "non_precise" },
+      { auteur: "Al-ʿUtbiyya (par al-Ḥaṭṭāb)", avis: "Il n'est pas déconseillé de bâtir la fermeture de la niche en briques crues.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ سَدُّهُ أَيْ اللَّحْدِ بِلَبِنٍ وَهُوَ الطُّوبُ النِّيءُ ثُمَّ لَوْحٍ إنْ لَمْ يُوجَدْ لَبِنٌ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La fosse centrale se ferme de la même façon que la niche (ʿUlaysh).",
+      "La brique crue est faite de terre, avec ou sans paille (al-Mawwāq)."
+    ],
+    divergences: [
+      "La place de la pierre : après la brique cuite et avant le roseau (al-Dardīr, al-Mawwāq, ʿUlaysh) ; le texte de Khalīl, chez al-Kharashī, ne la cite pas."
+    ],
+    exemple: "Les fossoyeurs ont empilé des briques de terre séchée. Ils ferment la niche rang par rang. Il reste un jour entre deux briques. Samir y pousse une poignée d'argile avec le pouce. « Personne ne le verra », dit un cousin. « Peut-être, mais autant le faire bien. »",
+    erreurs_frequentes: [
+      "Verser la terre directement sur le défunt alors que l'on a de quoi fermer la niche.",
+      "Croire que cet ordre est obligatoire et retarder l'enterrement pour trouver des briques."
+    ],
+    termes: [
+      { ar: "لَبِن", translit: "labin", def: "Brique crue, séchée au soleil (non cuite)." },
+      { ar: "قَرْمُود", translit: "qarmoûd", def: "Tuile : pièce de terre façonnée, dont les juristes comparent la forme à une tête de cheval vue de face." },
+      { ar: "آجُرّ", translit: "âjourr", def: "Brique cuite." },
+      { ar: "لَحْد", translit: "lahd", def: "Niche creusée au fond de la tombe, du côté de la qibla, où l'on couche le défunt." }
+    ],
+    quiz: [
+      { q: "Quel est le premier choix pour fermer la niche ?", choix: ["La planche", "Le roseau", "La brique crue", "La brique cuite"], bonne: 2, explication: "« وَسَدُّهُ بِلَبِنٍ »." },
+      { q: "Mise en situation : il n'y a pas de briques crues, mais on dispose de planches et de roseaux. Que prend-on ?", choix: ["Les roseaux", "Les planches", "Ni l'un ni l'autre", "Un mélange obligatoire des deux"], bonne: 1, explication: "« ثُمَّ لَوْحٍ إنْ لَمْ يُوجَدْ لَبِنٌ » (al-Dardīr)." },
+      { q: "Que fait-on des vides entre les briques ?", choix: ["On les laisse pour l'air", "On y met des pièces", "On y verse de l'eau", "On les bouche"], bonne: 3, explication: "« وَيُسْتَحَبُّ سَدُّ الْخَلَلِ الَّذِي بَيْنَ اللَّبِنِ » (an-Nawādir, par al-Ḥaṭṭāb)." },
+      { q: "À quoi sert ce soin, d'après le hadith cité par an-Nawādir ?", choix: ["À apaiser le regard des vivants", "À alléger les péchés du mort", "À éloigner les anges", "À rendre la prière valable"], bonne: 0, explication: "« وَلَكِنَّهُ أَقَرُّ لِعَيْنِ الْحَيِّ » (an-Nawādir, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "234" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « وَسَدُّهُ بِلَبِنٍ » ; la suite vient d'al-Dardīr. Khalīl ne cite pas la pierre dans ce segment : c'est al-Dardīr et ʿUlaysh qui l'ajoutent, et al-Mawwāq l'a dans son texte.",
+      "Texte : Mawāhib (569/784) cite Ibn Ḥabīb sans la brique cuite ni la pierre ; al-Mawwāq (21611/780) et at-Tawḍīḥ (14442/667) donnent la liste entière, suivie ici (n° 1430).",
+      "Lecture : « قَرْمُود » se lit avec fatḥa d'après al-Dardīr et ʿUlaysh ; al-ʿAdawī dit que la forme connue est avec ḍamma.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 419 (Shamela 21604, page 418) ; témoins : al-Kharashī et al-ʿAdawī (91/485) ; al-Mawwāq (21611/780) ; ʿUlaysh (21614/491) ; at-Tawḍīḥ (14442/667)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-244 */
+  /* FIN-UNITE-245 */
 ]);
