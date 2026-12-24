@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.40
+/* Données — Glossaire, partie 3 — v2.41
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -204,7 +204,8 @@
    v2.37 : 3 termes de l’unité 238 (sal-01-21-24 à -27) ; « سَمَّعَ » (verbe) et les termes déjà définis restent dans les fiches seulement.
    v2.38 : 5 termes de l’unité 239 (sal-01-21-28 à -34) ; « نَفَقَة », « إِحْدَاد », « فَقِير » et « خَوْف » (sens propres à ces fiches) et les termes déjà définis restent dans les fiches seulement.
    v2.39 : 3 termes de l’unité 240 (sal-01-21-35 à -40) ; « إِيتَار » (déjà défini), « مَفْصِل », « مُرْتَفِع » et les termes déjà définis restent dans les fiches seulement.
-   v2.40 : 2 termes de l’unité 241 (sal-01-21-40b à -45) ; « عَصْر » et « خِرْقَة » (déjà définis, autre emploi), « إِفْضَاء », « مُعِين », « غَاسِل » et les termes déjà définis restent dans les fiches seulement. */
+   v2.40 : 2 termes de l’unité 241 (sal-01-21-40b à -45) ; « عَصْر » et « خِرْقَة » (déjà définis, autre emploi), « إِفْضَاء », « مُعِين », « غَاسِل » et les termes déjà définis restent dans les fiches seulement.
+   v2.41 : 3 termes de l’unité 242 (sal-01-21-46 à -51) ; « تَنْشِيف » (déjà défini, autre emploi), « تَكْفِين » et les termes déjà définis restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1040,6 +1041,10 @@ App.data.ajouterTermes([
   { ar: "تَجْرِيد", translit: "tajrîd", def: "Le fait d'ôter ses vêtements au défunt pour le laver." },
   /* Unité 241 */
   { ar: "كَافُور", translit: "kâfoûr", def: "Camphre : parfum blanc et frais, mis dans l'eau du dernier lavage du défunt." },
-  { ar: "تَوْضِئَة", translit: "tawdi'a", def: "Faire les ablutions à quelqu'un d'autre, ici au défunt." }
+  { ar: "تَوْضِئَة", translit: "tawdi'a", def: "Faire les ablutions à quelqu'un d'autre, ici au défunt." },
+  /* Unité 242 */
+  { ar: "تَجْمِير", translit: "tajmîr", def: "Le fait de parfumer une étoffe à la fumée d'encens." },
+  { ar: "بَخُور", translit: "bakhoûr", def: "Encens : ce que l'on brûle pour parfumer." },
+  { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." }
 /* FIN-GLOSSAIRE */
 ]);
