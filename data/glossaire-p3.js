@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.51
+/* Données — Glossaire, partie 3 — v2.52
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -215,7 +215,8 @@
    v2.48 : 3 termes de l’unité 249 (sal-01-21-84 à -84h) ; « عَيْب » (déjà défini, autre emploi) et les autres termes, déjà définis, restent dans les fiches seulement.
    v2.49 : 8 termes de l’unité 250 (sal-01-21-85 à -90).
    v2.50 : 4 termes de l’unité 251 (sal-01-21-91 à -92f) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.51 : 6 termes de l’unité 252 (sal-01-21-92g à -96c) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.51 : 6 termes de l’unité 252 (sal-01-21-92g à -96c) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.52 : 7 termes de l’unité 253 (sal-01-21-97 à -98g) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1115,6 +1116,14 @@ App.data.ajouterTermes([
   { ar: "وَصِيّ", translit: "wasiyy", def: "Personne désignée par un mourant ; ici, pour diriger la prière sur lui." },
   { ar: "شَفَاعَة", translit: "chafâʿa", def: "Intercession : demander à Allah du bien pour quelqu'un d'autre." },
   { ar: "وَلِيُّ الْمَيِّتِ", translit: "waliyyou l-mayyit", def: "Le proche parent du défunt à qui revient, en premier, ce qui le concerne après sa mort." },
-  { ar: "دُفْعَةً وَاحِدَةً", translit: "doufʿatan wâhida", def: "En une seule fois, toutes en même temps." }
+  { ar: "دُفْعَةً وَاحِدَةً", translit: "doufʿatan wâhida", def: "En une seule fois, toutes en même temps." },
+  /* Unité 253 */
+  { ar: "حَبْس", translit: "habs", def: "Bien réservé pour toujours à un usage : on ne peut ni le vendre ni l'employer à autre chose." },
+  { ar: "نَبْش", translit: "nabch", def: "Ouvrir une tombe en creusant." },
+  { ar: "عَجْبُ الذَّنَبِ", translit: "ʿajbou dh-dhanab", def: "Le petit os du bas de la colonne vertébrale. Sa présence seule n'empêche pas d'enterrer quelqu'un d'autre dans la tombe." },
+  { ar: "بَيِّنَة", translit: "bayyina", def: "Preuve, le plus souvent la parole de témoins dignes de confiance." },
+  { ar: "بَقْر", translit: "baqr", def: "Ouvrir le ventre d'un mort pour en sortir quelque chose." },
+  { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." },
+  { ar: "وَطْءُ شُبْهَةٍ", translit: "wat'ou choubha", def: "Rapport avec une femme que l'on croyait, par erreur, permise." }
 /* FIN-GLOSSAIRE */
 ]);
