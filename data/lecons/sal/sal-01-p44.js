@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 44 — v44.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 44 — v44.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : fin du faṣl sal-01-17 (la prière de la peur) et début du faṣl sal-01-18 (la prière des deux fêtes).
@@ -11,7 +11,10 @@
            (91/452–454), al-Mawwāq (21611/716–719), ʿUlaysh (21614/447–450), at-Tawḍīḥ (14442/579).
    v44.2 : unité 218 — sal-01-18-07 à -12b, la prière des deux fêtes : takbīr oubliés, retardataire (Mawāhib, t. 2, p. 192–193 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 397–398) (2026-12-24) ; n° 1310 et 1311 ; témoins : al-Kharashī et al-ʿAdawī (91/454–455),
-           al-Mawwāq (21611/719–721), ʿUlaysh (21614/450–451), at-Tawḍīḥ (14442/579–582). */
+           al-Mawwāq (21611/719–721), ʿUlaysh (21614/450–451), at-Tawḍīḥ (14442/579–582).
+   v44.3 : unité 219 — sal-01-18-13 à -20, la prière des deux fêtes : ce qui est recommandé la nuit et le jour de la fête (Mawāhib, t. 2,
+           p. 193–195 ; al-Dardīr / al-Dasūqī, t. 1, p. 398–399) (2026-12-24) ; n° 1312 à 1315 ; témoins : al-Kharashī et al-ʿAdawī
+           (91/455–456), al-Mawwāq (21611/721–723), ʿUlaysh (21614/452–453), at-Tawḍīḥ (14442/585). */
 App.data.ajouterFiches([
   /* Unité 215 — sal-01-17-12 à -13 et synthèse : la fin du danger, l'oubli de l'imam, une rakʿa par groupe */
   {
@@ -1079,6 +1082,399 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 398 (Shamela 21604, page 397) ; témoins : al-Kharashī et al-ʿAdawī (91/455) ; al-Mawwāq (21611/721) ; ʿUlaysh (21614/451) ; at-Tawḍīḥ (14442/581–582)."
     ],
     verification: "verifie"
+  },
+  /* Unité 219 — sal-01-18-13 à -20 : la prière des deux fêtes (ce qui est recommandé la nuit et le jour de la fête) */
+  {
+    id: "sal-01-18-13",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 13,
+    titre: "Recommandé : passer la nuit de la fête en adoration",
+    titre_ar: "وَنُدِبَ إحْيَاءُ لَيْلَتِهِ",
+    objectif: "Savoir ce qu'il est recommandé de faire la nuit qui précède la fête.",
+    matn: "وَنُدِبَ إحْيَاءُ لَيْلَتِهِ",
+    regle_pratique: "La nuit qui précède chacune des deux fêtes, il est recommandé de veiller en adoration : prier, invoquer Dieu, lire le Coran, demander pardon.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "On appelle cela إِحْيَاءُ اللَّيْلِ (ihyâ'ou l-layl), « faire vivre la nuit ». Un hadith en promet la récompense : le cœur de celui qui le fait « ne mourra pas le jour où les cœurs mourront ». Al-Ḥaṭṭāb examine longuement ce hadith. Il cite Ibn al-Furāt : ses deux versions sont faibles, « وَكِلَاهُمَا ضَعِيفٌ », mais on est moins exigeant quand il s'agit d'encourager à une bonne action. Que veut dire un cœur qui ne meurt pas ? Un cœur tranquille au moment de la mort et au jour de la Résurrection (al-Dasūqī). Faut-il veiller toute la nuit ? C'est le mieux, dit al-Dardīr, mais le dernier tiers suffit. D'autres demandent plus, ou moins.",
+    aqwal: [
+      { auteur: "Al-Dardīr", avis: "Le dernier tiers de la nuit suffit ; toute la nuit est mieux.", statut: "non_precise" },
+      { auteur: "Ibn al-Furāt (par al-Ḥaṭṭāb ; al-Kharashī)", avis: "Il faut la plus grande partie de la nuit : c'est l'avis qu'il juge le plus clair.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (al-Ḥaṭṭāb, al-Dasūqī)", avis: "Une heure suffit.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (al-Dasūqī)", avis: "Prier le ʿichâ' et le subh en groupe suffit.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ إحْيَاءُ لَيْلَتِهِ بِالْعِبَادَةِ » (al-Dardīr). Sur la durée, le maître d'al-Dasūqī juge les deux derniers avis les plus forts : une heure, ou les deux prières en groupe.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī : lire le Coran en fait partie, et c'est même le plus grand de ces actes.",
+      "Cela vaut aussi pour celui qui n'ira pas à la prière de la fête (al-Dasūqī, d'après le père de ʿAbd al-Bāqī)."
+    ],
+    divergences: [
+      "Concordance sur la recommandation. Sur la durée, al-Ḥaṭṭāb cite Ibn al-Furāt (la plus grande partie de la nuit) ; al-Dardīr se contente du dernier tiers."
+    ],
+    exemple: "La veille de la fête, Salma se lève un peu avant l'aube. Elle prie quelques rakʿa, lit le Coran et demande pardon. Son frère, fatigué, prie le ʿichâ' et le subh à la mosquée avec les autres.",
+    erreurs_frequentes: [
+      "Croire qu'il faut ne pas dormir du tout, sinon rien ne compte.",
+      "Présenter le hadith comme authentique : al-Ḥaṭṭāb rapporte qu'il est faible."
+    ],
+    termes: [
+      { ar: "إِحْيَاءُ اللَّيْلِ", translit: "ihyâ'ou l-layl", def: "Veiller la nuit, en tout ou en partie, en adoration : prière, Coran, invocation, demande de pardon." },
+      { ar: "ذِكْر", translit: "dhikr", def: "Invocation, évocation d'Allah (formules de glorification, de louange…)." }
+    ],
+    quiz: [
+      { q: "Que recommande-t-on la nuit qui précède la fête ?", choix: ["Jeûner", "Veiller en adoration", "Veiller en famille", "Se coucher tôt"], bonne: 1, explication: "« إحْيَاءُ لَيْلَتِهِ بِالْعِبَادَةِ » (al-Dardīr)." },
+      { q: "Que rapporte al-Ḥaṭṭāb du hadith sur cette veillée ?", choix: ["Il est inventé", "Il est authentique sans discussion", "Il ne parle que du Ramadan", "Il est faible, mais on l'accepte pour encourager au bien"], bonne: 3, explication: "« أَحَادِيثَ الْفَضَائِلِ يُتَسَامَحُ فِيهَا »." },
+      { q: "Mise en situation : Salma ne peut veiller que le dernier tiers de la nuit. Que lui dit al-Dardīr ?", choix: ["Cela suffit ; toute la nuit serait mieux", "Cela ne compte pas", "Il faut au moins la moitié", "Elle doit rattraper le reste le lendemain"], bonne: 0, explication: "« وَيَحْصُلُ بِالثُّلُثِ الْأَخِيرِ مِنْ اللَّيْلِ وَالْأَوْلَى كُلُّ اللَّيْلَةِ »." },
+      { q: "Que veut dire « son cœur ne mourra pas » ?", choix: ["Il vivra plus longtemps", "Il ne sera jamais malade", "Il restera tranquille à la mort et à la Résurrection", "Il n'oubliera jamais rien"], bonne: 2, explication: "« قَلْبُهُ عِنْدَ النَّزْعِ مُطْمَئِنًّا » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "193" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 398 (Shamela 21604, page 397) ; témoins : al-Kharashī et al-ʿAdawī (91/455–456) ; al-Mawwāq (21611/721) ; ʿUlaysh (21614/452)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-14",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 14,
+    titre: "Recommandé : le lavage",
+    titre_ar: "وَغُسْلٌ",
+    objectif: "Savoir quel est le statut du lavage pour la fête et quand le faire.",
+    matn: "وَغُسْلٌ",
+    regle_pratique: "Pour chacune des deux fêtes, il est recommandé de se laver tout le corps, à partir du dernier sixième de la nuit.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet sur la prière."
+    },
+    explication: "Il s'agit du غُسْل (ghousl), fait comme celui qui suit les rapports (ʿUlaysh). Il se fait pour le jour de fête, non pour la prière (ʿUlaysh, al-Dasūqī). Son temps commence au dernier sixième de la nuit. Avant, il ne compte pas : « كَانَ كَالْعَدَمِ » (al-Dasūqī). Est-il seulement recommandé, ou est-ce une sunna ? Al-Ḥaṭṭāb retient la recommandation, qu'il dit la plus répandue. Il ajoute que d'autres maîtres ont préféré y voir une sunna.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Ḥaṭṭāb, at-Tawḍīḥ, al-Kharashī)", avis: "Recommandé.", statut: "mashhur" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Le lavage est recommandé à chaque fête.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī et l'auteur du Ṭirāz, Sanad (par al-Ḥaṭṭāb)", avis: "Sunna : c'est l'avis qu'ils préfèrent.", statut: "qawl" },
+      { auteur: "Al-Fākihānī (par al-Ḥaṭṭāb)", avis: "L'avis répandu est que c'est une sunna.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : recommandé, à partir du dernier sixième de la nuit (al-Dardīr) ; al-Dasūqī rappelle que c'est l'avis répandu.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Lakhmī : celui qui dégage une odeur et veut assister à la prière de la fête doit se laver pour l'enlever ; là, c'est une obligation."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Kharashī et ʿUlaysh retiennent la recommandation."
+    ],
+    exemple: "Le matin du sacrifice, Omar revient de l'étable. Il sent fort. Se laver est recommandé à tous ce jour-là ; pour lui, s'il veut rejoindre les autres à la prière, cela devient obligatoire.",
+    erreurs_frequentes: [
+      "Se laver la veille au soir en pensant que cela suffit.",
+      "Croire que la prière de la fête n'est pas valable sans ce lavage."
+    ],
+    termes: [
+      { ar: "غُسْل", translit: "ghousl", def: "Lavage majeur : purification de tout le corps, distincte des ablutions." },
+      { ar: "مُسْتَحَبّ", translit: "moustahabb", def: "Acte simplement recommandé ; chez Khalīl, deuxième rang du recommandé (selon al-Ḥaṭṭāb)." }
+    ],
+    quiz: [
+      { q: "Quel est le statut de ce lavage, selon l'avis que retient al-Ḥaṭṭāb ?", choix: ["Recommandé", "Obligatoire", "Condition de la prière", "Déconseillé"], bonne: 0, explication: "« أَنَّ الْغُسْلَ لِلْعِيدَيْنِ مُسْتَحَبٌّ وَهُوَ الْمَشْهُورُ »." },
+      { q: "À partir de quand peut-on le faire, selon al-Dardīr ?", choix: ["Le coucher du soleil de la veille", "Le milieu de la nuit", "Le dernier sixième de la nuit", "Le lever du soleil seulement"], bonne: 2, explication: "« وَمَبْدَأُ وَقْتِهِ السُّدُسُ الْأَخِيرِ مِنْ اللَّيْلِ »." },
+      { q: "Mise en situation : Omar dégage une forte odeur et veut assister à la prière de la fête. Que dit al-Lakhmī ?", choix: ["Il lui suffit de se parfumer", "Il doit se laver pour l'enlever", "Se laver reste un simple conseil", "Il doit rester chez lui"], bonne: 1, explication: "« وَجَبَ عَلَيْهِ الِاغْتِسَالُ لِإِزَالَةِ ذَلِكَ »." },
+      { q: "Quel statut al-Lakhmī et Sanad donnent-ils à ce lavage ?", choix: ["Une obligation pour tous", "Une chose sans mérite", "Une innovation", "Une sunna"], bonne: 3, explication: "« وَرَجَّحَ اللَّخْمِيُّ وَصَاحِبُ الطِّرَازِ أَنَّهُ سُنَّةٌ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "193" },
+    alertes: [
+      "Mālik admet le lavage « avant l'aube » sans fixer d'heure ; Sanad se demande s'il est permis toute la nuit (569/744). Al-Dardīr fixe le dernier sixième.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 398 (Shamela 21604, page 397) ; témoins : al-Kharashī et al-ʿAdawī (91/456) ; al-Mawwāq (21611/721–722) ; ʿUlaysh (21614/452) ; at-Tawḍīḥ (14442/585)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-15",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 15,
+    titre: "De préférence après la prière du ṣubḥ",
+    titre_ar: "وَبَعْدَ الصُّبْحِ",
+    objectif: "Savoir quel est le meilleur moment pour ce lavage.",
+    matn: "وَبَعْدَ الصُّبْحِ",
+    regle_pratique: "Il vaut mieux se laver après la prière du subh ; si vous vous êtes lavé avant, vous avez le mérite du lavage, mais pas celui du moment.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Se laver avant le subh fait perdre cette recommandation, non celle du lavage : « وَحَصَّلَ فَضِيلَةَ الْغُسْلِ » (al-Kharashī)."
+    },
+    explication: "Il y a ici deux recommandations, pas une : se laver, et le faire après la prière du subh. « فَهُوَ مُسْتَحَبٌّ ثَانٍ », dit al-Dardīr. Faut-il partir aussitôt après s'être lavé, comme pour le vendredi ? Non. Al-Ḥaṭṭāb pose la question et cite Ibn Rushd : ce n'est pas exigé, puisque ce lavage est seulement recommandé. Il se fait pour le jour de fête, et non pour la prière (ʿUlaysh).",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Le meilleur moment est après la prière du subh.", statut: "non_precise" },
+      { auteur: "Mālik (al-Mukhtaṣar, par al-Ḥaṭṭāb)", avis: "Se laver avant l'aube est permis largement : « فَذَلِكَ وَاسِعٌ ».", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Il n'est pas exigé de partir aussitôt après.", statut: "non_precise" },
+      { auteur: "Transmis par Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "S'il rentre chez lui après la prière du subh, son lavage ne suffit plus, comme pour le vendredi.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ بَعْدَ صَلَاةِ الصُّبْحِ », une recommandation à part (al-Dardīr).",
+    tarjih_hattab: "Rentrer chez soi ou attendre après le lavage ne l'annule pas : c'est ce qui découle de l'avis répandu, « أَنَّهُ لَا يَبْطُلُ كَمَا قَالَ ابْنُ رُشْدٍ ».",
+    tanbihat: [
+      "Al-Dasūqī et ʿUlaysh retiennent aussi que l'on n'est pas obligé de partir aussitôt."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Adam prie le subh à la mosquée, rentre chez lui, se lave, prend son temps avec ses enfants, puis part pour la prière. Son lavage reste valable. Sa sœur s'est lavée juste avant l'aube : elle a bien fait le lavage recommandé, mais pas au meilleur moment.",
+    erreurs_frequentes: [
+      "Refaire le lavage parce que l'on n'est pas parti tout de suite.",
+      "Croire qu'un lavage fait juste avant l'aube ne compte pas du tout."
+    ],
+    termes: [
+      { ar: "غُسْل", translit: "ghousl", def: "Lavage majeur : purification de tout le corps, distincte des ablutions." },
+      { ar: "غُسْلُ الْجُمُعَةِ", translit: "ghouslou l-joumouʿa", def: "Le grand lavage fait le vendredi pour la prière du vendredi." }
+    ],
+    quiz: [
+      { q: "Quel est le meilleur moment pour ce lavage ?", choix: ["Juste avant de dormir", "Après la prière de la fête", "Après la prière du subh", "Au milieu de la nuit"], bonne: 2, explication: "« أَنْ يَكُونَ بَعْدَ صَلَاةِ الصُّبْحِ » (al-Ḥaṭṭāb)." },
+      { q: "Que perd-on en se lavant un peu avant l'aube ?", choix: ["Le mérite du meilleur moment seulement", "Tout le mérite du lavage", "Le droit d'assister à la prière", "Rien du tout"], bonne: 0, explication: "« فَقَدْ فَاتَهُ هَذَا الِاسْتِحْبَابُ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Adam se lave après le subh, puis reste une heure chez lui avant de partir. Que dit al-Ḥaṭṭāb ?", choix: ["Il doit le refaire", "Il doit faire des ablutions sèches", "Il ne peut plus aller prier", "Son lavage n'est pas annulé"], bonne: 3, explication: "« أَنَّهُ لَا يَبْطُلُ »." },
+      { q: "Pourquoi n'exige-t-on pas de partir aussitôt après ?", choix: ["La prière de la fête n'a pas d'heure", "Ce lavage est seulement recommandé", "On ne se lave pas ce jour-là", "L'imam attend tout le monde"], bonne: 1, explication: "« لِأَنَّهُ مُسْتَحَبٌّ غَيْرُ مَسْنُونٍ » (Ibn Rushd)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "193-194" },
+    alertes: [
+      "Texte : al-Dasūqī et al-Mawwāq portent « اتِّصَالَهُ بِالْغَدِ وَلِأَنَّهُ » (« au lendemain, et parce que ») ; lu « بِالْغُدُوِّ لِأَنَّهُ » (« au départ, parce que ») avec Mawāhib (n° 1312).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 398 (Shamela 21604, page 397) ; témoins : al-Kharashī (91/456) ; al-Mawwāq (21611/722) ; ʿUlaysh (21614/452) ; at-Tawḍīḥ (14442/585)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-16",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 16,
+    titre: "Recommandé : se parfumer et s'embellir, même si l'on ne va pas à la prière",
+    titre_ar: "وَتَطَيُّبٌ وَتَزَيُّنٌ وَإِنْ لِغَيْرِ مُصَلٍّ",
+    objectif: "Savoir comment se présenter le jour de la fête, que l'on aille prier ou non.",
+    matn: "وَتَطَيُّبٌ وَتَزَيُّنٌ وَإِنْ لِغَيْرِ مُصَلٍّ",
+    regle_pratique: "Le jour de la fête, il est recommandé aux hommes de se parfumer et de mettre leurs plus beaux vêtements, même s'ils ne vont pas à la prière ; les femmes qui sortent pour s'y rendre ne se parfument pas et ne se parent pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Y renoncer par austérité, en croyant que c'est mieux, est une بِدْعَة (bidʿa) : « فَذَلِكَ بِدْعَةٌ مِنْ صَاحِبِهَا » (Yūsuf ibn ʿUmar, par al-Ḥaṭṭāb)."
+    },
+    explication: "C'est un jour de joie. On le montre par le parfum et les habits, neufs si possible (al-Dardīr). Al-Kharashī ajoute que l'on soigne aussi sa personne, par exemple en se coupant la moustache. Cela ne dépend pas de la prière. À quoi se rapporte « même s'il ne prie pas », dans la phrase de Khalīl ? Pour certains commentateurs, au parfum et aux habits seulement. Pour al-Ḥaṭṭāb, au lavage aussi. Son argument est simple : à quoi bon se parfumer, si le corps n'est pas propre ? Une réserve concerne les femmes : quand elles sortent, elles portent des vêtements ordinaires, par crainte de la tentation (aṭ-Ṭirāz). Il en va de même pour la femme âgée.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Se parer et se parfumer est recommandé à chaque fête.", statut: "non_precise" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "Se parer est recommandé aux hommes, à celui qui reste comme à celui qui sort.", statut: "non_precise" },
+      { auteur: "Al-Jazūlī (par al-Ḥaṭṭāb)", avis: "À un endroit, il dit que le lavage est pour la prière ; à un autre, qu'il est pour le jour.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَإِنْ لِغَيْرِ مُصَلٍّ » vaut pour tout ce qui précède, le lavage et la veillée compris (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: "« Même s'il ne prie pas » vaut aussi pour le lavage : « هَذَا هُوَ الظَّاهِرُ عِنْدِي ».",
+    tanbihat: [
+      "Yūsuf ibn ʿUmar, par al-Ḥaṭṭāb : celui qui en a les moyens ne devrait pas y renoncer par détachement.",
+      "Al-Dasūqī : Dieu a fait de ce jour un jour de joie et de parure pour les musulmans ; on n'y blâme ni les jeux des enfants ni le tambourin."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr rejoint al-Ḥaṭṭāb sur le lavage, et étend même la règle à la veillée."
+    ],
+    exemple: "Ilyes est malade et ne peut pas aller à la prière. Il se lave, se parfume et met sa plus belle tenue pour recevoir la famille. Sa mère, qui part prier avec les autres, sort sans parfum, en tenue simple.",
+    erreurs_frequentes: [
+      "Garder de vieux habits ce jour-là en pensant être plus pieux.",
+      "Croire que la tenue de fête ne concerne que ceux qui vont prier."
+    ],
+    termes: [
+      { ar: "تَطَيُّب", translit: "tatayyoub", def: "Le fait de se parfumer." },
+      { ar: "بِدْعَة", translit: "bidʿa", def: "Innovation : pratique introduite dans la religion sans fondement dans la sunna." }
+    ],
+    quiz: [
+      { q: "Ces recommandations valent-elles pour celui qui ne va pas à la prière ?", choix: ["Non, jamais", "Seulement s'il est imam", "Seulement pour le parfum", "Oui, pour lui aussi"], bonne: 3, explication: "« وَإِنْ لِغَيْرِ مُصَلٍّ »." },
+      { q: "Quel argument al-Ḥaṭṭāb donne-t-il pour y joindre le lavage ?", choix: ["Le lavage est une condition de la prière", "Le parfum ne sert guère si le corps n'est pas propre", "Le parfum remplace l'eau", "On se lave chaque matin"], bonne: 1, explication: "« إذَا لَمْ يَكُنْ الْبَدَنُ نَظِيفًا »." },
+      { q: "Une femme sort pour la prière de la fête. Que porte-t-elle, d'après aṭ-Ṭirāz ?", choix: ["Ses plus beaux habits", "Des vêtements neufs et un parfum léger", "Des vêtements ordinaires, sans parfum", "Une tenue blanche obligatoirement"], bonne: 2, explication: "« فَيَخْرُجْنَ فِي ثِيَابِ الْبِذْلَةِ »." },
+      { q: "Mise en situation : un homme aisé garde exprès de vieux habits le jour de la fête, car il croit que c'est plus méritoire. Qu'en dit Yūsuf ibn ʿUmar ?", choix: ["C'est une innovation de sa part", "C'est le plus haut degré de piété", "C'est ce que faisait Mālik", "Cela annule sa prière"], bonne: 0, explication: "« فَذَلِكَ بِدْعَةٌ مِنْ صَاحِبِهَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "194" },
+    alertes: [
+      "Texte : ʿUlaysh (21614/452) porte « وَالتَّطْبِيبِ » (soigner) ; lu « وَالتَّطَيُّبِ » (se parfumer) avec al-Dasūqī (n° 1313).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 398 (Shamela 21604, page 397) ; témoins : al-Kharashī et al-ʿAdawī (91/456) ; al-Mawwāq (21611/722–723) ; ʿUlaysh (21614/452–453) ; at-Tawḍīḥ (14442/585)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-17",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 17,
+    titre: "Recommandé : s'y rendre à pied",
+    titre_ar: "وَمَشْيٌ فِي ذَهَابِهِ",
+    objectif: "Savoir comment aller à la prière de la fête et en revenir.",
+    matn: "وَمَشْيٌ فِي ذَهَابِهِ",
+    regle_pratique: "Il est recommandé d'aller à pied à la prière de la fête, sauf si marcher vous est pénible ; au retour, cela n'est plus demandé, mais il est recommandé de prendre un autre chemin.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "S'y rendre sur une monture n'est pas déconseillé : « غَيْرُ مَكْرُوهٍ » (Sanad, par al-Ḥaṭṭāb)."
+    },
+    explication: "Celui qui va prier est un serviteur qui se rend auprès de son Maître. Marcher est une marque d'humilité (al-Lakhmī, al-Dasūqī). Au retour, l'adoration est finie : chacun rentre comme il veut. On prie d'ordinaire en plein air, au الْمُصَلَّى (al-mousallâ), et c'est là que l'on se rend. Pourquoi changer de route pour revenir ? Pour que les deux chemins témoignent en sa faveur, ou pour donner l'aumône aux pauvres de l'un et de l'autre (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Marcher pour aller aux deux fêtes est recommandé.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Tous s'accordent à recommander la marche ; aller sur une monture n'est pas déconseillé, car cela tient à la parure, et c'en est le jour.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَمَشْيٌ فِي ذَهَابِهِ لِلْمُصَلَّى لَا فِي رُجُوعِهِ », et retour par un autre chemin (al-Dardīr) ; sauf si marcher est pénible (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : l'imam et ceux qui prient derrière lui sont à égalité pour le changement de chemin."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb, sous ce lemme, ne parle pas du retour ; al-Dardīr, al-Kharashī, ʿUlaysh et at-Tawḍīḥ ajoutent qu'il est recommandé de prendre un autre chemin."
+    ],
+    exemple: "Rachid habite à un quart d'heure du terrain où l'on prie. Il y va à pied par la grande rue et rentre par le parc. Son père a mal au genou : il s'y rend en voiture, sans rien perdre, puisque la marche lui serait pénible.",
+    erreurs_frequentes: [
+      "Croire que venir en voiture est déconseillé.",
+      "S'imposer la marche malgré la douleur."
+    ],
+    termes: [
+      { ar: "الْمُصَلَّى", translit: "al-mousallâ", def: "Lieu en plein air où l'on se réunit pour la prière de la fête." }
+    ],
+    quiz: [
+      { q: "Quand la marche est-elle recommandée ?", choix: ["Au retour", "À l'aller comme au retour", "À l'aller", "Jamais"], bonne: 2, explication: "« لِلْمُصَلَّى لَا فِي رُجُوعِهِ » (al-Dardīr)." },
+      { q: "Pourquoi rentrer par un autre chemin ?", choix: ["Pour arriver plus vite", "Pour éviter l'imam", "Pour refaire la prière ailleurs", "Pour que les deux chemins témoignent en sa faveur"], bonne: 3, explication: "« يَشْهَدَ لَهُ كُلٌّ مِنْ الطَّرِيقَيْنِ » (al-Dasūqī)." },
+      { q: "Mise en situation : le père de Rachid a très mal au genou. Lui est-il recommandé d'aller prier à pied ?", choix: ["Non, car cela lui est pénible", "Oui, quoi qu'il arrive", "Oui, sinon sa prière est nulle", "Oui, s'il habite à moins d'une heure"], bonne: 0, explication: "« مَا لَمْ يَشُقَّ عَلَيْهِ الْمَشْيُ » (al-Dasūqī)." },
+      { q: "Que dit Sanad de celui qui s'y rend sur une monture ?", choix: ["C'est interdit", "Ce n'est pas déconseillé", "C'est déconseillé", "C'est obligatoire pour l'imam"], bonne: 1, explication: "« أَنَّ الرُّكُوبَ فِي الْعِيدِ غَيْرُ مَكْرُوهٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "194" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 398 (Shamela 21604, page 397) ; témoins : al-Kharashī (91/456) ; al-Mawwāq (21611/723) ; ʿUlaysh (21614/453) ; at-Tawḍīḥ (14442/585)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-18",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 18,
+    titre: "Le jour de la rupture du jeûne : manger avant de partir",
+    titre_ar: "وَفِطْرٌ قَبْلَهُ فِي الْفِطْرِ",
+    objectif: "Savoir quoi faire avant de partir, le jour de la rupture du jeûne.",
+    matn: "وَفِطْرٌ قَبْلَهُ فِي الْفِطْرِ",
+    regle_pratique: "Le jour de la fête qui suit le Ramadan, il est recommandé de manger avant de partir prier, de préférence des dattes, en nombre impair.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Le mois de jeûne vient de finir. On le montre en mangeant avant même la prière : on s'empresse d'obéir à Celui qui a imposé le jeûne la veille et l'a levé ce jour-là (ʿUlaysh). Al-Ḥaṭṭāb cite un hadith que rapporte at-Tirmidhī : le Prophète ﷺ ne sortait pas ce jour-là avant d'avoir mangé des dattes. Al-Baghawī ajoute : en nombre impair, وِتْر (witr). On prend des dattes fraîches si l'on en trouve, sinon des dattes sèches, sinon quelques gorgées d'eau (al-Dasūqī). Une autre raison est donnée : on mange au moment où l'on remet l'aumône de fin du jeûne, qui se donne avant la prière.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "Il est recommandé de manger avant de partir, le jour de la rupture du jeûne.", statut: "non_precise" },
+      { auteur: "Al-Bājī (par al-Ḥaṭṭāb)", avis: "Il est recommandé que ce soit avec des dattes.", statut: "non_precise" },
+      { auteur: "Mukhtaṣar al-Waqār (par al-Ḥaṭṭāb)", avis: "Manger quelque chose de sucré si possible, après la prière du subh.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : manger avant de partir, « عَلَى تَمْرٍ وِتْرًا » (al-Dardīr) ; al-Dasūqī y voit deux recommandations distinctes, les dattes et le nombre impair.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : des dattes en nombre impair, « إنْ أَمْكَنَ », si c'est possible."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Après le subh, Lina pose un bol de dattes sur la table. Chacun en prend trois ou cinq, puis la famille part pour la prière.",
+    erreurs_frequentes: [
+      "Attendre d'avoir prié pour manger, comme le jour du sacrifice.",
+      "Se croire en faute si l'on n'a pas de dattes : un peu d'eau convient."
+    ],
+    termes: [
+      { ar: "وِتْر", translit: "witr", def: "Nombre impair." },
+      { ar: "الْمُصَلَّى", translit: "al-mousallâ", def: "Lieu en plein air où l'on se réunit pour la prière de la fête." }
+    ],
+    quiz: [
+      { q: "Le jour de la rupture du jeûne, quand est-il recommandé de manger ?", choix: ["Avant de partir prier", "Au retour de la prière", "Pendant le sermon", "Seulement à midi"], bonne: 0, explication: "« وَفِطْرٌ قَبْلَهُ فِي الْفِطْرِ »." },
+      { q: "Que mangeait le Prophète ﷺ avant de sortir ce jour-là ?", choix: ["Du pain", "Des dattes", "De la viande", "Rien"], bonne: 1, explication: "« حَتَّى يَأْكُلَ تَمَرَاتٍ »." },
+      { q: "Mise en situation : Lina n'a trouvé ni dattes fraîches ni dattes sèches. Que lui conseille-t-on ?", choix: ["Partir à jeun", "Retarder la prière", "Jeûner ce jour-là", "Boire quelques gorgées d'eau"], bonne: 3, explication: "« حَسَا حَسَوَاتٍ مِنْ مَاءٍ » (al-Dasūqī)." },
+      { q: "Combien de dattes vaut-il mieux prendre ?", choix: ["Un nombre pair", "Exactement deux", "Un nombre impair", "Dix au moins"], bonne: 2, explication: "« وَيَأْكُلهُنَّ وِتْرًا » (al-Baghawī, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "194" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 398–399 (Shamela 21604, pages 397–398) ; témoins : al-Kharashī et al-ʿAdawī (91/456) ; al-Mawwāq (21611/723) ; ʿUlaysh (21614/453) ; at-Tawḍīḥ (14442/585)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-19",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 19,
+    titre: "Le jour du sacrifice : attendre pour manger",
+    titre_ar: "وَتَأْخِيرُهُ فِي النَّحْرِ",
+    objectif: "Savoir quand manger le jour du sacrifice.",
+    matn: "وَتَأْخِيرُهُ فِي النَّحْرِ",
+    regle_pratique: "Le jour de la fête du sacrifice, il est recommandé d'attendre le retour de la prière pour manger, même si vous ne sacrifiez pas de bête.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "C'est l'inverse de l'autre fête. On attend, pour que la première chose mangée vienne de sa bête sacrifiée, أُضْحِيَّة (oudhiyya). Le Prophète ﷺ attendait d'être rentré et mangeait alors du foie de la sienne (hadith d'ad-Dāraquṭnī, par al-ʿAdawī). Et celui qui n'a pas de bête ? La raison donnée ne le concerne pas. On l'invite pourtant à faire de même, pour que cette pratique du Prophète ﷺ ne se perde pas (al-Dasūqī).",
+    aqwal: [
+      { auteur: "At-Talqīn (par al-Mawwāq) et al-Jawāhir (par al-Ḥaṭṭāb)", avis: "Attendre est recommandé.", statut: "non_precise" },
+      { auteur: "Al-Mudawwana et Ibn Abī Zayd (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "Leurs mots ne vont pas jusqu'à recommander d'attendre : « وَلَيْسَ ذَلِكَ عَلَى النَّاسِ فِي الْأَضْحَى ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : attendre est recommandé, « وَإِنْ لَمْ يُضَحِّ فِيمَا يَظْهَرُ », même pour qui ne sacrifie pas, selon ce qui paraît clair (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb reprend la remarque d'at-Tawḍīḥ : la phrase de la Mudawwana dit seulement que manger avant de partir n'est pas demandé ce jour-là ; elle ne dit pas qu'il faut attendre."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb signale la réserve d'at-Tawḍīḥ, sans contredire Khalīl ; al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh retiennent la recommandation."
+    ],
+    exemple: "Le matin du sacrifice, Farid part prier sans avoir mangé. À son retour, il sacrifie, et son premier repas est un morceau de foie grillé. Son voisin, qui n'a pas de bête cette année, attend lui aussi son retour pour déjeuner.",
+    erreurs_frequentes: [
+      "Croire que l'on jeûne ce jour-là : on attend seulement le retour de la prière.",
+      "Manger avant de partir comme pour la fête de la rupture du jeûne."
+    ],
+    termes: [
+      { ar: "أُضْحِيَّة", translit: "oudhiyya", def: "Bête sacrifiée le jour de la fête du sacrifice." },
+      { ar: "الْمُصَلَّى", translit: "al-mousallâ", def: "Lieu en plein air où l'on se réunit pour la prière de la fête." }
+    ],
+    quiz: [
+      { q: "Le jour du sacrifice, jusqu'à quand attend-on pour manger ?", choix: ["Jusqu'au coucher du soleil", "Jusqu'au retour de la prière", "Jusqu'à la prière de midi", "On n'attend pas"], bonne: 1, explication: "« تَأْخِيرُ الْفِطْرِ إلَى الرُّجُوعِ مِنْ الْمُصَلَّى » (at-Talqīn)." },
+      { q: "Pour quelle raison ?", choix: ["Pour rattraper un jour de jeûne", "Pour être plus léger en priant", "Pour que le premier aliment vienne de sa bête", "Pour économiser la nourriture"], bonne: 2, explication: "« لِيَكُونَ أَوَّلُ طَعَامِهِ مِنْ لَحْمِ قُرْبَتِهِ » (al-Kharashī)." },
+      { q: "Mise en situation : le voisin de Farid ne sacrifie pas cette année. Que lui est-il recommandé ?", choix: ["D'attendre quand même", "De manger avant de partir", "De jeûner toute la journée", "De ne pas aller prier"], bonne: 0, explication: "« وَإِنْ لَمْ يُضَحِّ » (al-Dardīr)." },
+      { q: "Que remarque at-Tawḍīḥ sur la Mudawwana ?", choix: ["Elle rend l'attente obligatoire", "Elle interdit d'attendre", "Elle ne parle pas de cette fête", "Ses mots ne vont pas jusqu'à recommander d'attendre"], bonne: 3, explication: "« لَا يَقْتَضِي اسْتِحْبَابَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "194" },
+    alertes: [
+      "Texte : ʿUlaysh (21614/453) porte « وَالْحَقُّ مَنْ لَا يُضَحَّى عَنْهُ يُضَحِّي », sans sens clair ; al-Dasūqī donne l'idée : celui qui ne sacrifie pas est assimilé à celui qui sacrifie, « أَلْحَقُوا » (n° 1315).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 399 (Shamela 21604, page 398) ; témoins : al-Kharashī et al-ʿAdawī (91/456) ; al-Mawwāq (21611/723) ; ʿUlaysh (21614/453) ; at-Tawḍīḥ (14442/585)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-20",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 20,
+    titre: "Recommandé : sortir après le lever du soleil",
+    titre_ar: "وَخُرُوجٌ بَعْدَ الشَّمْسِ",
+    objectif: "Savoir à quelle heure partir pour la prière de la fête.",
+    matn: "وَخُرُوجٌ بَعْدَ الشَّمْسِ",
+    regle_pratique: "Si vous habitez près du lieu de prière, il est recommandé de partir après le lever du soleil ; si vous habitez loin, partez plus tôt, de façon à arriver avant l'imam.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Deux cas. Celui qui habite près attend que le soleil soit levé. Celui qui habite loin calcule son trajet : il doit être là avant l'imam (al-Lakhmī). L'imam, lui, vient en dernier. Il part de façon à arriver au moment où la prière devient permise, quand le soleil est un peu monté. Les fidèles l'attendent ; lui n'attend personne et prie en arrivant (al-ʿAdawī). Attention à ce qui est recommandé ici : c'est l'heure du départ. Le fait même de s'y rendre est une sunna, dit al-Dardīr, puisqu'il mène à une sunna.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "L'imam part de façon à arriver quand la prière devient permise.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb, al-Mawwāq)", avis: "Celui qui habite loin part de façon à arriver avant l'imam.", statut: "non_precise" },
+      { auteur: "Transmis par Abū ʿUmar (par al-Mawwāq)", avis: "Partir juste après la prière du subh est recommandé.", statut: "qawl" },
+      { auteur: "Transmis par ʿAlī (par al-Mawwāq)", avis: "Il n'y a pas de mal à partir avant le lever du soleil.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَخُرُوجٌ بَعْدَ الشَّمْسِ إنْ قَرُبَتْ دَارُهُ », sinon on part assez tôt pour ne pas manquer la prière ; l'imam part après les fidèles (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ash-Shabībī, par al-Ḥaṭṭāb : l'imam attend que le soleil soit monté ; il peut venir un peu plus tôt si cela arrange les gens. S'il habite loin, il part de façon à arriver à l'heure de la prière."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh donnent la même règle. Al-ʿAdawī dit que le départ lui-même est recommandé, là où al-Dardīr et ʿUlaysh y voient une sunna."
+    ],
+    exemple: "Walid habite en face du terrain : il part une fois le soleil levé. Sa cousine habite à une heure de route : elle part avant le lever du soleil, pour être en place avant l'imam.",
+    erreurs_frequentes: [
+      "Faire attendre l'imam parce que l'on habite loin.",
+      "Pour l'imam, arriver le premier et attendre que la foule se forme."
+    ],
+    termes: [
+      { ar: "الْمُصَلَّى", translit: "al-mousallâ", def: "Lieu en plein air où l'on se réunit pour la prière de la fête." },
+      { ar: "صَلَاةُ الْعِيدِ", translit: "salâtou l-ʿîd", def: "La prière de chacune des deux fêtes de l'année (rupture du jeûne et sacrifice)." }
+    ],
+    quiz: [
+      { q: "Vous habitez près du lieu de prière. Quand partez-vous de préférence ?", choix: ["Au milieu de la nuit", "Juste avant midi", "Après le lever du soleil", "Avant la prière du subh"], bonne: 2, explication: "« وَخُرُوجٌ بَعْدَ الشَّمْسِ »." },
+      { q: "Qui arrive en dernier ?", choix: ["L'imam", "Les enfants", "Ceux qui habitent loin", "Ceux qui habitent près"], bonne: 0, explication: "« تَأْخِيرُ خُرُوجِ الْإِمَامِ عَنْ الْمَأْمُومِينَ » (al-Dardīr)." },
+      { q: "Mise en situation : la cousine de Walid habite à une heure de route. Que fait-elle ?", choix: ["Elle attend le lever du soleil pour partir", "Elle prie chez elle", "Elle arrive pendant le sermon", "Elle part plus tôt, pour arriver avant l'imam"], bonne: 3, explication: "« وُصُولُهُ قَبْلَ وُصُولِ الْإِمَامِ » (al-Ḥaṭṭāb)." },
+      { q: "Selon al-Dardīr, quel est le statut du départ lui-même, quelle que soit l'heure ?", choix: ["Une obligation", "Une sunna", "Une simple permission", "Une chose déconseillée"], bonne: 1, explication: "« وَأَمَّا أَصْلُ الْخُرُوجِ فَسُنَّةٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "194-195" },
+    alertes: [
+      "Texte : al-Kharashī (91/456) porte « ثُمَّ قَالَ الْمُؤَلِّفُ … وَلَكَانَ أَحْسَنَ » ; le sens demande « لَوْ قَالَ … لَكَانَ أَحْسَنَ » : l'heure du départ est une recommandation à part (n° 1314).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 399 (Shamela 21604, page 398) ; témoins : al-Kharashī et al-ʿAdawī (91/456) ; al-Mawwāq (21611/723) ; ʿUlaysh (21614/453) ; at-Tawḍīḥ (14442/585)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-218 */
+  /* FIN-UNITE-219 */
 ]);

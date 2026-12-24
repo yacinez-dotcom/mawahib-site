@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.26
+/* Données — Glossaire, partie 3 — v2.27
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -190,7 +190,8 @@
    v2.23 : 4 termes de l’unité 214 (sal-01-17-08b à -11) ; « الْوَقْتُ الْمُخْتَارُ », « الْوَقْتُ الضَّرُورِيُّ », « قِيَاس », « مُسَايَفَة », « إِيمَاء », « فَذّ », « بِنَاء », « قِبْلَة », déjà définis, restent dans les fiches seulement.
    v2.24 : 2 termes de l’unité 215 (sal-01-17-12 à -13) ; « الإِعَادَةُ فِي الوَقْتِ », « سُجُودُ السَّهْوِ », « قَبْلِيّ », « بَعْدِيّ », « مَسْبُوق », « سَهْو », « الأَرْجَح », « صُحِّحَ », déjà définis, restent dans les fiches seulement.
    v2.25 : 4 termes de l’unité 217 (sal-01-18-01 à -06b) ; « صَلَاةُ الْعِيدِ », « فَرْسَخ », « زَوَال », « نَافِلَة », « تَكْبِير », « تَكْبِيرَةُ الْإِحْرَامِ », « سُنَّةٌ مُؤَكَّدَة », « وِلَاء », « مُؤْتَمّ », déjà définis, restent dans les fiches seulement.
-   v2.26 : 1 terme de l’unité 218 (sal-01-18-07 à -12b), « تَكْبِيرَةُ الْقِيَامِ » ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.26 : 1 terme de l’unité 218 (sal-01-18-07 à -12b), « تَكْبِيرَةُ الْقِيَامِ » ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.27 : 3 termes de l’unité 219 (sal-01-18-13 à -20) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -972,6 +973,10 @@ App.data.ajouterTermes([
   { ar: "الصَّلَاةُ جَامِعَةٌ", translit: "as-salâtou jâmiʿa", def: "« La prière vous appelle à vous réunir » : annonce faite sans appel à la prière, connue pour l'éclipse." },
   { ar: "تَحَرٍّ", translit: "taharrin", def: "Estimation : chercher le plus probable quand on ne peut pas être sûr." },
   /* Unité 218 */
-  { ar: "تَكْبِيرَةُ الْقِيَامِ", translit: "takbîratou l-qiyâm", def: "Le takbīr du lever : celui que l'on dit en se levant pour une nouvelle rakʿa." }
+  { ar: "تَكْبِيرَةُ الْقِيَامِ", translit: "takbîratou l-qiyâm", def: "Le takbīr du lever : celui que l'on dit en se levant pour une nouvelle rakʿa." },
+  /* Unité 219 */
+  { ar: "إِحْيَاءُ اللَّيْلِ", translit: "ihyâ'ou l-layl", def: "Veiller la nuit, en tout ou en partie, en adoration : prière, Coran, invocation, demande de pardon." },
+  { ar: "الْمُصَلَّى", translit: "al-mousallâ", def: "Lieu en plein air où l'on se réunit pour la prière de la fête." },
+  { ar: "أُضْحِيَّة", translit: "oudhiyya", def: "Bête sacrifiée le jour de la fête du sacrifice." }
 /* FIN-GLOSSAIRE */
 ]);
