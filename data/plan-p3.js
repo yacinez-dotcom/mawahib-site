@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.6 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.7 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -26,7 +26,13 @@
    v1.6 : faṣl sal-01-21, seconde partie, 87 segments : 49 lemmes du « ص » (t. 2, p. 227–254, Shamela 569/777–804), réunis en 45 numéros
           (55 à 99 ; un lemme découpé en deux : 77, 77b), et 41 segments absents du « ص », d'après al-Dardīr (t. 1, p. 418–430,
           Shamela 21604/417–429), contrôlés sur al-Kharashī (91/481–501), al-Mawwāq (21611/772–808), ʿUlaysh (21614/486–524) et le
-          Mukhtaṣar seul (11355/72–74) (unité 233, n° 1362 à 1364). Le faṣl compte 165 segments. */
+          Mukhtaṣar seul (11355/72–74) (unité 233, n° 1362 à 1364). Le faṣl compte 165 segments.
+   v1.7 : nouveau kitāb, « كِتَابُ الزَّكَاةِ » (zak), un bāb et huit fuṣūl (Mawāhib, t. 2, p. 255–377, Shamela 569/805–927 : 248 lemmes du
+          « ص »). Khalīl n'ouvre que deux fuṣūl (07 et 08) ; ce qui précède, d'un seul tenant (188 lemmes), est réparti en six fuṣūl selon les
+          titres de l'édition d'al-Dardīr (Shamela 21604), parce que le socle limite le numéro à deux chiffres.
+          Faṣl zak-01-01 (le bétail), 69 segments : 53 lemmes du « ص » (p. 255–277), 1 découpé en deux (50, 50b) et 15 segments absents du
+          « ص », d'après al-Dardīr (t. 1, p. 430–447, Shamela 21604/429–446), contrôlés sur al-Kharashī (91/501–521), al-Mawwāq
+          (21611/808–843), ʿUlaysh (21614/525–549) et le Mukhtaṣar seul (11355/75–76) (unité 255, n° 1504 à 1512). */
 App.data.completerPlan({
   kutub: [
     {
@@ -347,6 +353,146 @@ App.data.completerPlan({
                 { id: "sal-01-21-98k", titre: "Un musulman ne lave ni n'enterre son père non musulman, sauf s'il risque d'être abandonné", titre_ar: "وَلَا يُغَسِّلُ مُسْلِمٌ أَبًا كَافِرًا وَلَا يُدْخِلُهُ قَبْرَهُ إلَّا أَنْ يَضِيعَ فَلْيُوَارِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 430 */
                 { id: "sal-01-21-99", titre: "Prier sur un voisin ou un homme de bien vaut mieux qu'une prière surérogatoire, si d'autres s'en chargent déjà", titre_ar: "وَالصَّلَاةُ أَحَبُّ مِنْ النَّفْلِ إذَا قَامَ بِهَا الْغَيْرُ إنْ كَانَ كَجَارٍ أَوْ صَالِحًا" } /* t. 2, p. 254 */
               ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "zak",
+      titre: "Le livre de la zakât",
+      titre_ar: "كِتَابُ الزَّكَاةِ",
+      abwab: [
+        {
+          id: "zak-01",
+          titre: "La zakât : les biens concernés, ceux qui la reçoivent, la zakât al-fitr",
+          titre_ar: "بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ",
+          fusul: [
+            /* zak-01-01 — t. 2, p. 255–277 (Shamela 569/805–827) — 53 lemmes du « ص », 1 découpé (50, 50b), 15 segments absents du « ص » ; al-Dardīr, t. 1, p. 430–447 (21604/429–446) */
+            {
+              id: "zak-01-01",
+              titre: "La zakât du bétail",
+              titre_ar: "زَكَاةُ النَّعَمِ",
+              masail: [
+                { id: "zak-01-01-01", titre: "La zakât est due sur les chameaux, les bovins, les moutons et les chèvres, à partir d'un certain nombre", titre_ar: "تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ" }, /* t. 2, p. 255 ; « ص » : sans « نِصَابِ » */
+                { id: "zak-01-01-02", titre: "Il faut en être pleinement propriétaire depuis une année entière", titre_ar: "بِمِلْكٍ وَحَوْلٍ كَمُلَا" }, /* t. 2, p. 256 */
+                { id: "zak-01-01-02b", titre: "Même si on leur donne leur nourriture, si elles travaillent ou si ce sont des petits", titre_ar: "وَإِنْ مَعْلُوفَةً وَعَامِلَةً وَنِتَاجًا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 432 */
+                { id: "zak-01-01-03", titre: "Mais non sur une bête née d'un croisement avec une bête sauvage", titre_ar: "لَا مِنْهَا وَمِنْ الْوَحْشِ" }, /* t. 2, p. 256 */
+                { id: "zak-01-01-04", titre: "Des bêtes acquises en cours d'année s'ajoutent au troupeau, s'il atteignait déjà le minimum", titre_ar: "وَضُمَّتْ الْفَائِدَةُ لَهُ وَإِنْ قَبْلَ حَوْلِهِ بِيَوْمٍ لَا لِأَقَلَّ" }, /* t. 2, p. 257 ; « ص » : « لَا أَقَلَّ » */
+                { id: "zak-01-01-05", titre: "Les chameaux : un mouton pour cinq têtes", titre_ar: "الْإِبِلُ فِي كُلِّ خَمْسٍ ضَائِنَةٌ" }, /* t. 2, p. 257 */
+                { id: "zak-01-01-06", titre: "Une chèvre, si le pays élève surtout des chèvres", titre_ar: "إنْ لَمْ يَكُنْ جُلُّ غَنَمِ الْبَلَدِ الْمَعْزَ وَإِنْ خَالَفَتْهُ" }, /* t. 2, p. 258 ; « ص » : jusqu'à « الْمَعْزَ » */
+                { id: "zak-01-01-07", titre: "Donner un chameau à la place du mouton convient", titre_ar: "وَالْأَصَحُّ إجْزَاءُ بَعِيرٍ" }, /* t. 2, p. 258 */
+                { id: "zak-01-01-07b", titre: "À partir de vingt-cinq chameaux : une chamelle d'un an", titre_ar: "إلَى خَمْسٍ وَعِشْرِينَ فَبِنْتُ مَخَاضٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 433 */
+                { id: "zak-01-01-08", titre: "À défaut d'une chamelle d'un an sans défaut : un chameau de deux ans", titre_ar: "فَإِنْ لَمْ تَكُنْ لَهُ سَلِيمَةً فَابْنُ لَبُونٍ" }, /* t. 2, p. 258 */
+                { id: "zak-01-01-09", titre: "À partir de trente-six : une chamelle de deux ans", titre_ar: "وَفِي سِتٍّ وَثَلَاثِينَ بِنْتُ لَبُونٍ" }, /* t. 2, p. 259 */
+                { id: "zak-01-01-09b", titre: "De quarante-six à cent vingt chameaux : ce que l'on donne à chaque palier", titre_ar: "وَسِتٍّ وَأَرْبَعِينَ حِقَّةٌ وَإِحْدَى وَسِتِّينَ جَذَعَةٌ وَسِتٍّ وَسَبْعِينَ بِنْتَا لَبُونٍ وَإِحْدَى وَتِسْعِينَ حِقَّتَانِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 434 */
+                { id: "zak-01-01-10", titre: "De cent vingt et un à cent vingt-neuf : le collecteur choisit entre deux solutions", titre_ar: "وَمِائَةٍ وَإِحْدَى وَعِشْرِينَ إلَى تِسْعٍ وَعِشْرِينَ حِقَّتَانِ أَوْ ثَلَاثُ بَنَاتِ لَبُونٍ الْخِيَارُ لِلسَّاعِي" }, /* t. 2, p. 259 ; « ص » : « إلَى تِسْعٍ » et « وَالْخِيَارُ » */
+                { id: "zak-01-01-11", titre: "Si le troupeau n'offre que l'une des deux, c'est elle que l'on prend", titre_ar: "وَتَعَيَّنَ أَحَدُهُمَا مُنْفَرِدًا" }, /* t. 2, p. 260 */
+                { id: "zak-01-01-12", titre: "Au-delà, le calcul change à chaque dizaine", titre_ar: "ثُمَّ فِي كُلِّ عَشْرٍ يَتَغَيَّرُ الْوَاجِبُ فِي كُلِّ أَرْبَعِينَ بِنْتُ لَبُونٍ وَفِي كُلِّ خَمْسِينَ حِقَّةٌ" }, /* t. 2, p. 260 ; « ص » : jusqu'à « الْوَاجِبُ » */
+                { id: "zak-01-01-12b", titre: "L'âge des chamelles : un, deux, trois et quatre ans révolus", titre_ar: "وَبِنْتُ الْمَخَاضِ الْمُوَفِّيَةُ سَنَةً ثُمَّ كَذَلِكَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 434 */
+                { id: "zak-01-01-13", titre: "Les bovins : un veau de deux ans pour trente têtes", titre_ar: "الْبَقَرُ فِي كُلِّ ثَلَاثِينَ تَبِيعٌ ذُو سَنَتَيْنِ" }, /* t. 2, p. 260 ; « ص » : jusqu'à « تَبِيعٌ » */
+                { id: "zak-01-01-14", titre: "Une vache de trois ans pour quarante têtes", titre_ar: "وَفِي أَرْبَعِينَ مُسِنَّةٌ ذَاتُ ثَلَاثٍ" }, /* t. 2, p. 261 ; « ص » : jusqu'à « مُسِنَّةٌ » */
+                { id: "zak-01-01-15", titre: "Cent vingt bovins : le collecteur choisit entre trois vaches et quatre veaux", titre_ar: "وَمِائَةٍ وَعِشْرِينَ كَمِائَتَيْ الْإِبِلِ" }, /* t. 2, p. 261 */
+                { id: "zak-01-01-16", titre: "Les moutons et les chèvres : une bête pour quarante têtes", titre_ar: "الْغَنَمُ فِي أَرْبَعِينَ شَاةٌ" }, /* t. 2, p. 262 ; ʿUlaysh et le Mukhtaṣar seul : « شَاةً » (n° 1504) */
+                { id: "zak-01-01-17", titre: "Cette bête, mâle ou femelle, a un an", titre_ar: "جَذَعٌ أَوْ جَذَعَةٌ ذُو سَنَةٍ" }, /* t. 2, p. 262 ; « ص » : jusqu'à « جَذَعَةٌ » */
+                { id: "zak-01-01-18", titre: "Une chèvre convient aussi", titre_ar: "وَلَوْ مَعْزًا" }, /* t. 2, p. 262 */
+                { id: "zak-01-01-18b", titre: "Deux bêtes à partir de cent vingt et une, trois à partir de deux cent une, puis une par centaine", titre_ar: "وَفِي مِائَةٍ وَإِحْدَى وَعِشْرِينَ شَاتَانِ وَفِي مِائَتَيْنِ وَشَاةٍ ثَلَاثٌ وَفِي أَرْبَعِمِائَةٍ أَرْبَعٌ ثُمَّ لِكُلِّ مِائَةٍ شَاةٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 435 ; « puis une par centaine » : à partir de quatre cents */
+                { id: "zak-01-01-18c", titre: "On donne des bêtes de qualité moyenne, ni les meilleures ni les moins bonnes", titre_ar: "وَلَزِمَ الْوَسَطُ وَلَوْ انْفَرَدَ الْخِيَارُ أَوْ الشِّرَارُ إلَّا أَنْ يَرَى السَّاعِي أَخْذَ الْمَعِيبَةِ لَا الصَّغِيرَةِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 435 */
+                { id: "zak-01-01-19", titre: "On additionne les chameaux à une et à deux bosses", titre_ar: "وَضُمَّ بُخْتٌ لِعِرَابٍ" }, /* t. 2, p. 263 */
+                { id: "zak-01-01-20", titre: "On additionne les buffles et les vaches", titre_ar: "وَجَامُوسٌ لِبَقَرٍ" }, /* t. 2, p. 263 */
+                { id: "zak-01-01-20b", titre: "On additionne les moutons et les chèvres", titre_ar: "وَضَأْنٌ لِمَعْزٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 436 */
+                { id: "zak-01-01-20c", titre: "Une seule bête due pour deux espèces : on la prend dans la plus nombreuse", titre_ar: "وَخُيِّرَ السَّاعِي إنْ وَجَبَتْ وَاحِدَةٌ وَتَسَاوَيَا وَإِلَّا فَمِنْ الْأَكْثَرِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 436 ; à nombre égal, le collecteur choisit */
+                { id: "zak-01-01-21", titre: "Deux bêtes dues : une de chaque espèce, à certaines conditions", titre_ar: "وَثِنْتَانِ مِنْ كُلٍّ إنْ تَسَاوَيَا أَوْ الْأَقَلُّ نِصَابٌ غَيْرُ وَقَصٍ وَإِلَّا فَالْأَكْثَرُ" }, /* t. 2, p. 263 ; « ص » : « أَوْ الْأَقَلُّ نِصَابٌ غَيْرُ وَقَصٍ » seulement */
+                { id: "zak-01-01-22", titre: "Trois bêtes dues pour deux espèces", titre_ar: "وَثَلَاثٌ وَتَسَاوَيَا فَمِنْهُمَا وَخُيِّرَ فِي الثَّالِثَةِ وَإِلَّا فَكَذَلِكَ" }, /* t. 2, p. 263 ; « ص » : « وَإِلَّا فَكَذَلِكَ » seulement */
+                { id: "zak-01-01-22b", titre: "À partir de quatre bêtes dues, on regarde chaque centaine à part", titre_ar: "وَاعْتُبِرَ فِي الرَّابِعَةِ فَأَكْثَرَ كُلُّ مِائَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 436 */
+                { id: "zak-01-01-23", titre: "Quarante buffles et vingt vaches : un veau de chaque espèce", titre_ar: "وَفِي أَرْبَعِينَ جَامُوسًا وَعِشْرِينَ بَقَرَةً مِنْهُمَا" }, /* t. 2, p. 264 */
+                { id: "zak-01-01-24", titre: "Celui qui échange son troupeau pour échapper à la zakât la doit quand même", titre_ar: "وَمَنْ هَرَبَ بِإِبْدَالِ مَاشِيَةٍ أُخِذَ بِزَكَاتِهَا وَلَوْ قَبْلَ الْحَوْلِ عَلَى الْأَرْجَحِ" }, /* t. 2, p. 264 ; « ص » : jusqu'à « مَاشِيَةٍ » */
+                { id: "zak-01-01-25", titre: "Des bêtes vendues puis rendues : l'année continue de courir", titre_ar: "وَبَنَى فِي رَاجِعَةٍ بِعَيْبٍ أَوْ فَلَسٍ" }, /* t. 2, p. 264 ; rendues pour un défaut, ou parce que l'acheteur est insolvable */
+                { id: "zak-01-01-26", titre: "Des bêtes de commerce échangées contre de l'argent ou des bêtes semblables : l'année continue", titre_ar: "كَمُبَدِّلِ مَاشِيَةِ تِجَارَةٍ وَإِنْ دُونَ نِصَابٍ بِعَيْنٍ أَوْ نَوْعِهَا" }, /* t. 2, p. 264 ; « ص » : jusqu'à « تِجَارَةً » */
+                { id: "zak-01-01-27", titre: "Même si on les reçoit en réparation de bêtes perdues par la faute d'un autre", titre_ar: "وَلَوْ لِاسْتِهْلَاكٍ" }, /* t. 2, p. 265 */
+                { id: "zak-01-01-28", titre: "De même pour un troupeau que l'on garde pour soi, s'il atteint le minimum", titre_ar: "كَنِصَابِ قِنْيَةٍ" }, /* t. 2, p. 265 ; « ص » : « قُنْيَةٍ » */
+                { id: "zak-01-01-29", titre: "Mais non si on l'échange contre une autre espèce : l'année repart de zéro", titre_ar: "لَا بِمُخَالِفِهَا" }, /* t. 2, p. 265 ; « ص » : « لَا مُخَالِفِهَا » */
+                { id: "zak-01-01-29b", titre: "Ni pour une vente annulée d'un commun accord, ni pour des bêtes achetées avec de l'argent", titre_ar: "أَوْ رَاجِعَةٍ بِإِقَالَةٍ أَوْ عَيْنًا بِمَاشِيَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 439 */
+                { id: "zak-01-01-30", titre: "Des troupeaux mis en commun comptent comme ceux d'un seul propriétaire", titre_ar: "وَخُلَطَاءُ الْمَاشِيَةِ كَمَالِكٍ فِيمَا وَجَبَ مِنْ قَدْرٍ وَسِنٍّ وَصِنْفٍ" }, /* t. 2, p. 266 ; « ص » : « وَخَلْطُ الْمَاشِيَةِ كَمَالِكٍ » (n° 1505) */
+                { id: "zak-01-01-31", titre: "Première condition : le vouloir tous, sans chercher à échapper à la zakât", titre_ar: "إنْ نُوِيَتْ" }, /* t. 2, p. 266 ; « ص » : « إنَّ » (n° 1506) */
+                { id: "zak-01-01-32", titre: "Chacun est libre et musulman", titre_ar: "وَكُلٌّ حُرٌّ مُسْلِمٌ" }, /* t. 2, p. 266 ; « ص » : « وَكُلُّ حُرٍّ » (n° 1507) */
+                { id: "zak-01-01-33", titre: "Chacun possède assez de bêtes pour devoir la zakât", titre_ar: "مَلَكَ نِصَابًا" }, /* t. 2, p. 267 ; « ص » : « مَلَكَا » */
+                { id: "zak-01-01-34", titre: "Chacun les possède depuis une année", titre_ar: "بِحَوْلٍ" }, /* t. 2, p. 267 */
+                { id: "zak-01-01-35", titre: "Ils partagent la plupart des cinq choses qui suivent", titre_ar: "وَاجْتَمَعَا بِمِلْكٍ أَوْ مَنْفَعَةٍ فِي الْأَكْثَرِ" }, /* t. 2, p. 267 ; « ص » : « بِمِلْكٍ أَوْ مَنْفَعَةٍ » seulement */
+                { id: "zak-01-01-36", titre: "Ces cinq choses : l'eau, le lieu de repos, l'abri de nuit, le berger et le mâle reproducteur", titre_ar: "مِنْ مَاءٍ وَمَرَاحٍ وَمَبِيتٍ وَرَاعٍ بِإِذْنِهِمَا وَفَحْلٍ" }, /* t. 2, p. 267 ; « ص » : « وَمُرَاحٍ » seulement (n° 1508) */
+                { id: "zak-01-01-37", titre: "Ce partage sert à s'entraider", titre_ar: "بِرِفْقٍ" }, /* t. 2, p. 267 */
+                { id: "zak-01-01-37b", titre: "Celui à qui l'on a pris la bête se fait rembourser la part de l'autre", titre_ar: "وَرَاجَعَ الْمَأْخُوذُ مِنْهُ شَرِيكَهُ بِنِسْبَةِ عَدَدَيْهِمَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 440 */
+                { id: "zak-01-01-38", titre: "On compte toutes les bêtes, même celles en surplus d'un seul des deux", titre_ar: "وَلَوْ انْفَرَدَ وَقَصٌ لِأَحَدِهِمَا" }, /* t. 2, p. 268 */
+                { id: "zak-01-01-39", titre: "Le remboursement se fait en valeur", titre_ar: "فِي الْقِيمَةِ" }, /* t. 2, p. 268 */
+                { id: "zak-01-01-39b", titre: "De même si le collecteur s'est appuyé sur un autre avis pour prendre la bête", titre_ar: "كَتَأَوُّلِ السَّاعِي الْأَخْذَ مِنْ نِصَابٍ لَهُمَا أَوْ لِأَحَدِهِمَا وَزَادَ لِلْخُلْطَةِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 441 */
+                { id: "zak-01-01-39c", titre: "Mais on ne se rembourse pas une bête prise par abus", titre_ar: "لَا غَصْبًا أَوْ لَمْ يَكْمُلْ لَهُمَا نِصَابٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 442 */
+                { id: "zak-01-01-40", titre: "Partager son troupeau entre deux associés : tous comptent comme un seul groupe", titre_ar: "وَذُو ثَمَانِينَ خَالَطَ بِنِصْفَيْهَا ذَوَيْ ثَمَانِينَ أَوْ بِنِصْفٍ فَقَطْ ذَا أَرْبَعِينَ كَالْخَلِيطِ الْوَاحِدِ" }, /* t. 2, p. 269 ; « ص » : « كَالْخَلِيطِ الْوَاحِدِ » seulement */
+                { id: "zak-01-01-41", titre: "Dans ce cas, ce que chacun doit", titre_ar: "عَلَيْهِ شَاةٌ وَعَلَى غَيْرِهِ نِصْفٌ بِالْقِيمَةِ" }, /* t. 2, p. 269 ; « ص » : « بِالْقِيمَةِ » seulement ; al-Dardīr : pour le second cas, les deux tiers et un tiers */
+                { id: "zak-01-01-42", titre: "Le collecteur part chaque année quand les Pléiades se lèvent à l'aube, même en temps de sécheresse", titre_ar: "وَخَرَجَ السَّاعِي وَلَوْ بِجَدْبٍ طُلُوعَ الثُّرَيَّا بِالْفَجْرِ" }, /* t. 2, p. 269 ; ʿUlaysh : « بِجَذْبِ » (n° 1509) */
+                { id: "zak-01-01-42b", titre: "Là où il y a un collecteur, la zakât n'est due qu'à son arrivée", titre_ar: "وَهُوَ شَرْطُ وُجُوبٍ إنْ كَانَ وَبَلَغَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 443 */
+                { id: "zak-01-01-43", titre: "Le propriétaire meurt avant l'arrivée du collecteur : l'année repart pour l'héritier", titre_ar: "وَقَبْلَهُ يَسْتَقْبِلُ الْوَارِثُ" }, /* t. 2, p. 271 */
+                { id: "zak-01-01-44", titre: "S'il a demandé par testament de payer cette zakât, elle ne passe pas avant le reste", titre_ar: "وَلَا تُبَدَّأُ إنْ أَوْصَى بِهَا" }, /* t. 2, p. 271 ; « ص » : « وَلَا تَبْدَأُ » ; ʿUlaysh : « بِهِمَا » (n° 1510) */
+                { id: "zak-01-01-45", titre: "Payer avant l'arrivée du collecteur ne compte pas", titre_ar: "وَلَا تُجْزِئُ" }, /* t. 2, p. 272 */
+                { id: "zak-01-01-46", titre: "Le collecteur repasse, et le troupeau a atteint le minimum entre-temps : l'année part de son premier passage", titre_ar: "كَمُرُورِهِ بِهَا نَاقِصَةً ثُمَّ رَجَعَ وَقَدْ كَمُلَتْ" }, /* t. 2, p. 272 ; « ص » : « كَمَرِّهِ » */
+                { id: "zak-01-01-47", titre: "Si le collecteur n'a pas pu venir, la zakât que l'on a donnée soi-même compte", titre_ar: "فَإِنْ تَخَلَّفَ وَأُخْرِجَتْ أَجْزَأَ عَلَى الْمُخْتَارِ" }, /* t. 2, p. 273 */
+                { id: "zak-01-01-48", titre: "Il revient après des années : il compte toutes ces années sur le troupeau qu'il trouve", titre_ar: "وَإِلَّا عَمِلَ عَلَى الزَّيْدِ وَالنَّقْصِ لِلْمَاضِي بِتَبْدِئَةِ الْعَامِ الْأَوَّلِ إلَّا أَنْ يُنْقِصَ الْأَخْذُ النِّصَابَ أَوْ الصِّفَةَ فَيُعْتَبَرُ" }, /* t. 2, p. 273 ; « ص » : « فِي الْمَاضِي » */
+                { id: "zak-01-01-49", titre: "Un troupeau trop petit au départ : on compte à partir de l'année où il a atteint le minimum", titre_ar: "كَتَخَلُّفِهِ عَنْ أَقَلَّ فَكَمُلَ وَصُدِّقَ" }, /* t. 2, p. 275 */
+                { id: "zak-01-01-50", titre: "Celui qui a fui la zakât n'est pas cru s'il dit que son troupeau a diminué", titre_ar: "لَا إنْ نَقَصَتْ هَارِبًا" }, /* t. 2, p. 275 ; « ص » : ce lemme et le suivant n'en font qu'un */
+                { id: "zak-01-01-50b", titre: "Si son troupeau a augmenté, il paie pour chaque année ce qu'il avait", titre_ar: "وَإِنْ زَادَتْ لَهُ فَلِكُلٍّ مَا فِيهِ بِتَبْدِئَةِ الْأَوَّلِ" }, /* t. 2, p. 275 ; tiré du même lemme ; « ص » : « فَلِكُلِّ » (n° 1511) */
+                { id: "zak-01-01-51", titre: "Est-il cru sur la date de cette augmentation ? Deux avis", titre_ar: "وَهَلْ يُصَدَّقُ قَوْلَانِ" }, /* t. 2, p. 276 ; al-Dardīr : il est cru, avis le plus fort */
+                { id: "zak-01-01-52", titre: "Le nombre annoncé et le nombre trouvé diffèrent : on retient le nombre trouvé", titre_ar: "وَإِنْ سَأَلَ فَنَقَصَتْ أَوْ زَادَتْ فَالْمَوْجُودُ إنْ لَمْ يُصَدِّقْ أَوْ صَدَّقَ وَنَقَصَتْ" }, /* t. 2, p. 276 ; « ص » : « أَوْ صُدِّقَ وَنَقَصَتْ » seulement */
+                { id: "zak-01-01-53", titre: "Le collecteur avait cru le propriétaire, et il en trouve davantage : les savants hésitent", titre_ar: "وَفِي الزَّيْدِ تَرَدُّدٌ" }, /* t. 2, p. 277 ; al-Dardīr : on retient ce que l'on trouve */
+                { id: "zak-01-01-53b", titre: "Les révoltés paient les années passées, sauf s'ils disent l'avoir déjà fait", titre_ar: "وَأُخِذَ الْخَوَارِجُ بِالْمَاضِي إنْ لَمْ يَزْعُمُوا الْأَدَاءَ إلَّا أَنْ يَخْرُجُوا لِمَنْعِهَا" } /* absent du « ص » ; al-Dardīr, t. 1, p. 447 ; al-Dardīr : ils ne sont pas crus s'ils se sont révoltés pour ne pas la payer */
+              ]
+            },
+            /* zak-01-02 — t. 2, p. 278–290 (Shamela 569/828–840) — 30 lemmes du « ص » ; al-Dardīr, t. 1, p. 447–455 (21604/446–454) ; premier segment : « وَفِي خَمْسَةِ أَوْسُقٍ فَأَكْثَرَ » ; masāʾil à relever */
+            {
+              id: "zak-01-02",
+              titre: "La zakât des récoltes : céréales, dattes, raisins, huiles",
+              titre_ar: "زَكَاةُ الْحَرْثِ",
+              masail: []
+            },
+            /* zak-01-03 — t. 2, p. 290–310 (569/840–860) — 37 lemmes ; al-Dardīr, t. 1, p. 455–466 (21604/454–465) ; premier segment : « وَفِي مِائَتَيْ دِرْهَمٍ شَرْعِيٍّ », absent du « ص » ; masāʾil à relever */
+            {
+              id: "zak-01-03",
+              titre: "La zakât de l'or, de l'argent et de ce qu'ils rapportent",
+              titre_ar: "زَكَاةُ النَّقْدِ",
+              masail: []
+            },
+            /* zak-01-04 — t. 2, p. 310–318 (569/860–868) — 16 lemmes ; al-Dardīr, t. 1, p. 466–472 (21604/465–471) ; premier segment : « وَإِنَّمَا يُزَكَّى دَيْنٌ » ; masāʾil à relever */
+            {
+              id: "zak-01-04",
+              titre: "La zakât de l'argent prêté",
+              titre_ar: "زَكَاةُ الدَّيْنِ",
+              masail: []
+            },
+            /* zak-01-05 — t. 2, p. 318–334 (569/868–884) — 33 lemmes ; al-Dardīr, t. 1, p. 472–486 (21604/471–485) ; premier segment : « وَإِنَّمَا يُزَكَّى عَرْضٌ لَا زَكَاةَ فِي عَيْنِهِ » ; masāʾil à relever */
+            {
+              id: "zak-01-05",
+              titre: "La zakât des marchandises, de l'argent confié et des biens légués ; l'effet des dettes",
+              titre_ar: "زَكَاةُ الْعُرُوضِ",
+              masail: []
+            },
+            /* zak-01-06 — t. 2, p. 334–342 (569/884–892) — 19 lemmes ; al-Dardīr, t. 1, p. 486–492 (21604/485–491) ; premier segment : « وَإِنَّمَا يُزَكَّى مَعْدِنُ عَيْنٍ » ; masāʾil à relever */
+            {
+              id: "zak-01-06",
+              titre: "La zakât des mines et les trésors enfouis",
+              titre_ar: "زَكَاةُ الْمَعْدِنِ",
+              masail: []
+            },
+            /* zak-01-07 — t. 2, p. 342–364 (569/892–914) — 41 lemmes ; al-Dardīr, t. 1, p. 492–504 (21604/491–503) ; masāʾil à relever */
+            {
+              id: "zak-01-07",
+              titre: "À qui l'on donne la zakât, et comment on la donne",
+              titre_ar: "فَصْلٌ وَمَصْرِفُهَا فَقِيرٌ وَمِسْكِينٌ",
+              masail: []
+            },
+            /* zak-01-08 — t. 2, p. 364–377 (569/914–927) — 19 lemmes ; al-Dardīr, t. 1, p. 504–509 (21604/503–508) ; masāʾil à relever */
+            {
+              id: "zak-01-08",
+              titre: "La zakât de la fin du ramadan (zakât al-fitr)",
+              titre_ar: "فَصْلٌ يَجِبُ بِالسُّنَّةِ صَاعٌ أَوْ جُزْؤُهُ",
+              masail: []
             }
           ]
         }
