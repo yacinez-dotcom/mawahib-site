@@ -1,10 +1,14 @@
-/* Données — Plan du cours, suite 3 — v1.0 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.1 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
    v1.0 : faṣl sal-01-17 (« فَصْلٌ رُخِّصَ لِقِتَالٍ جَائِزٍ », la prière de la peur), 27 segments : 13 lemmes du « ص » de Mawāhib (t. 2, p. 185–189,
           Shamela 569/735–739) et 14 segments absents du « ص », d'après al-Dardīr (t. 1, p. 391–396, Shamela 21604/390–395), contrôlés
-          sur al-Kharashī (91/447–451), al-Mawwāq (21611/709–715) et le Mukhtaṣar seul (11355/65–66) (unité 211, n° 1296, 1297). */
+          sur al-Kharashī (91/447–451), al-Mawwāq (21611/709–715) et le Mukhtaṣar seul (11355/65–66) (unité 211, n° 1296, 1297).
+   v1.1 : faṣl sal-01-18 (« فَصْلٌ سُنَّ لِعِيدٍ رَكْعَتَانِ », la prière des deux fêtes), 46 segments : 30 lemmes du « ص » de Mawāhib (t. 2,
+          p. 189–199, Shamela 569/739–749) et 16 segments absents du « ص », d'après al-Dardīr (t. 1, p. 396–401, Shamela 21604/395–400),
+          contrôlés sur al-Kharashī (91/452–459), al-Mawwāq (21611/716–730), ʿUlaysh (21614/447–457) et le Mukhtaṣar seul
+          (11355/67–68) (unité 216, n° 1305, 1306). */
 App.data.completerPlan({
   kutub: [
     {
@@ -47,6 +51,59 @@ App.data.completerPlan({
                 { id: "sal-01-17-12d", titre: "Oubli de l'imam avec le premier groupe : ce groupe se prosterne après avoir complété sa prière", titre_ar: "وَإِنْ سَهَا مَعَ الْأُولَى سَجَدَتْ بَعْدَ إكْمَالِهَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 394 */
                 { id: "sal-01-17-12e", titre: "Le second groupe : prosternation d'avant le salut avec l'imam, celle d'après une fois sa prière complétée", titre_ar: "وَإِلَّا سَجَدَتْ الْقَبْلِيَّ مَعَهُ وَالْبَعْدِيَّ بَعْدَ الْقَضَاءِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 395 */
                 { id: "sal-01-17-13", titre: "Une rakʿa par groupe dans une prière de trois ou quatre : quelles prières sont nulles ?", titre_ar: "وَإِنْ صَلَّى فِي ثُلَاثِيَّةٍ أَوْ رُبَاعِيَّةٍ بِكُلٍّ رَكْعَةً بَطَلَتْ الْأُولَى وَالثَّالِثَةُ فِي الرُّبَاعِيَّةِ كَغَيْرِهِمَا عَلَى الْأَرْجَحِ وَصُحِّحَ خِلَافُهُ" } /* t. 2, p. 188–189 ; « ص » : jusqu'à « الْأَرْجَحِ » ; complété d'après al-Dardīr (t. 1, p. 395) ; al-Kharashī, al-Mawwāq et le Mukhtaṣar seul : « بِكُلِّ رَكْعَةٍ » ; al-Dardīr : « وَالثَّالِثَةِ » (n° 1297) */
+              ]
+            },
+            /* sal-01-18 — déjà présent dans data/plan.js (titre, masāʾil vides) : ses masāʾil sont ajoutées ici */
+            {
+              id: "sal-01-18",
+              titre: "La prière des deux fêtes",
+              masail: [
+                { id: "sal-01-18-01", titre: "Deux rakʿa, sunna pour chacune des deux fêtes", titre_ar: "سُنَّ لِعِيدٍ رَكْعَتَانِ" }, /* t. 2, p. 189 */
+                { id: "sal-01-18-02", titre: "Qui est concerné : celui qui est tenu à la prière du vendredi", titre_ar: "لِمَأْمُورِ الْجُمُعَةِ" }, /* t. 2, p. 189–190 */
+                { id: "sal-01-18-02b", titre: "Son temps : du moment où les surérogatoires redeviennent permises jusqu'au déclin du soleil", titre_ar: "مِنْ حِلِّ النَّافِلَةِ لِلزَّوَالِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 396 */
+                { id: "sal-01-18-03", titre: "On n'appelle pas les gens en disant « aṣ-ṣalāt jāmiʿa »", titre_ar: "وَلَا يُنَادَى الصَّلَاةُ جَامِعَةٌ" }, /* t. 2, p. 191 ; « ص », al-Mawwāq, ʿUlaysh et le Mukhtaṣar seul : « يُنَادِي » ; al-Dardīr et al-Kharashī : « يُنَادَى » (n° 1305) */
+                { id: "sal-01-18-04", titre: "Première rakʿa : sept takbīr, en comptant celui d'entrée", titre_ar: "وَافْتَتَحَ بِسَبْعِ تَكْبِيرَاتٍ بِالْإِحْرَامِ" }, /* t. 2, p. 191 */
+                { id: "sal-01-18-05", titre: "Seconde rakʿa : cinq takbīr, sans compter celui du lever", titre_ar: "ثُمَّ بِخَمْسٍ غَيْرِ الْقِيَامِ" }, /* t. 2, p. 192 ; al-Kharashī et le Mukhtaṣar seul : « غَيْرَ » (n° 1306) */
+                { id: "sal-01-18-06", titre: "Les takbīr se suivent ; l'imam laisse seulement aux fidèles le temps de dire le leur, sans rien réciter", titre_ar: "مُوَالًى إلَّا بِتَكْبِيرِ الْمُؤْتَمِّ بِلَا قَوْلٍ" }, /* t. 2, p. 192 ; « ص » et al-Kharashī : « مُوَالٍ » (n° 1305) ; « ص » jusqu'à « الْمُؤْتَمِّ » ; complété d'après al-Dardīr (t. 1, p. 397) */
+                { id: "sal-01-18-06b", titre: "Celui qui n'entend pas l'imam estime le moment de chaque takbīr", titre_ar: "وَتَحَرَّاهُ مُؤْتَمٌّ لَمْ يَسْتَمِعْ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 397 ; al-Kharashī et al-Mawwāq : « لَمْ يَسْمَعْ » (n° 1306) */
+                { id: "sal-01-18-07", titre: "Takbīr oubliés : on les dit tant que l'on ne s'est pas incliné, avec une prosternation après le salut", titre_ar: "وَكَبَّرَ نَاسِيهِ إنْ لَمْ يَرْكَعْ وَسَجَدَ بَعْدَهُ" }, /* t. 2, p. 192 */
+                { id: "sal-01-18-08", titre: "Si l'on s'est incliné, on continue ; prosternation avant le salut, sauf pour celui qui suit un imam", titre_ar: "وَإِلَّا تَمَادَى وَسَجَدَ غَيْرُ الْمُؤْتَمِّ قَبْلَهُ" }, /* t. 2, p. 192 */
+                { id: "sal-01-18-09", titre: "Celui qui arrive pendant la récitation dit les takbīr", titre_ar: "وَمُدْرِكُ الْقِرَاءَةِ يُكَبِّرُ" }, /* t. 2, p. 192 */
+                { id: "sal-01-18-10", titre: "Celui qui rejoint la seconde rakʿa en dit cinq", titre_ar: "فَمُدْرِكُ الثَّانِيَةِ يُكَبِّرُ خَمْسًا" }, /* t. 2, p. 192 */
+                { id: "sal-01-18-11", titre: "Puis sept, avec celui du lever, dans la rakʿa qu'il rattrape", titre_ar: "ثُمَّ سَبْعًا بِالْقِيَامِ" }, /* t. 2, p. 193 */
+                { id: "sal-01-18-12", titre: "Celui qui a manqué les deux rakʿa rattrape la première avec six takbīr", titre_ar: "وَإِنْ فَاتَتْ قَضَى الْأُولَى بِسِتٍّ" }, /* t. 2, p. 193 */
+                { id: "sal-01-18-12b", titre: "Dit-il en plus le takbīr du lever ? Deux interprétations", titre_ar: "وَهَلْ بِغَيْرِ الْقِيَامِ تَأْوِيلَانِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 398 */
+                { id: "sal-01-18-13", titre: "Recommandé : passer la nuit de la fête en adoration", titre_ar: "وَنُدِبَ إحْيَاءُ لَيْلَتِهِ" }, /* t. 2, p. 193 */
+                { id: "sal-01-18-14", titre: "Recommandé : le lavage", titre_ar: "وَغُسْلٌ" }, /* t. 2, p. 193 */
+                { id: "sal-01-18-15", titre: "De préférence après la prière du ṣubḥ", titre_ar: "وَبَعْدَ الصُّبْحِ" }, /* t. 2, p. 193 ; al-Kharashī : « وَغُسْلٌ بَعْدَ الصُّبْحِ » ; al-Dardīr en fait une recommandation à part (n° 1306) */
+                { id: "sal-01-18-16", titre: "Recommandé : se parfumer et s'embellir, même si l'on ne va pas à la prière", titre_ar: "وَتَطَيُّبٌ وَتَزَيُّنٌ وَإِنْ لِغَيْرِ مُصَلٍّ" }, /* t. 2, p. 194 */
+                { id: "sal-01-18-17", titre: "Recommandé : s'y rendre à pied", titre_ar: "وَمَشْيٌ فِي ذَهَابِهِ" }, /* t. 2, p. 194 */
+                { id: "sal-01-18-18", titre: "Le jour de la rupture du jeûne : manger avant de partir", titre_ar: "وَفِطْرٌ قَبْلَهُ فِي الْفِطْرِ" }, /* t. 2, p. 194 */
+                { id: "sal-01-18-19", titre: "Le jour du sacrifice : attendre pour manger", titre_ar: "وَتَأْخِيرُهُ فِي النَّحْرِ" }, /* t. 2, p. 194 */
+                { id: "sal-01-18-20", titre: "Recommandé : sortir après le lever du soleil", titre_ar: "وَخُرُوجٌ بَعْدَ الشَّمْسِ" }, /* t. 2, p. 194 */
+                { id: "sal-01-18-21", titre: "Recommandé : dire le takbīr en chemin, une fois le soleil levé", titre_ar: "وَتَكْبِيرٌ فِيهِ حِينَئِذٍ" }, /* t. 2, p. 195 ; le Mukhtaṣar seul : « فقه », faute (n° 1306) */
+                { id: "sal-01-18-21b", titre: "Mais pas avant ; l'avis contraire a été jugé correct", titre_ar: "لَا قَبْلَهُ وَصُحِّحَ خِلَافُهُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 399 ; al-Kharashī et le Mukhtaṣar seul : « وَصَحَّحَ خِلَافَهُ » (n° 1306) */
+                { id: "sal-01-18-22", titre: "Le dire à voix haute", titre_ar: "وَجَهْرٌ بِهِ" }, /* t. 2, p. 195 ; al-Kharashī et le Mukhtaṣar seul : « وَجَهَرَ » (n° 1306) */
+                { id: "sal-01-18-22b", titre: "Jusqu'à l'arrivée de l'imam, ou jusqu'au début de la prière ? Deux interprétations", titre_ar: "وَهَلْ لِمَجِيءِ الْإِمَامِ أَوْ لِقِيَامِهِ لِلصَّلَاةِ تَأْوِيلَانِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 399 ; le Mukhtaṣar seul : « بالصلاة » (n° 1306) */
+                { id: "sal-01-18-22c", titre: "L'imam sacrifie sa bête sur le lieu de la prière", titre_ar: "وَنَحْرُهُ أُضْحِيَّتَهُ بِالْمُصَلَّى" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 399 */
+                { id: "sal-01-18-23", titre: "Prier en plein air, sauf à La Mecque", titre_ar: "وَإِيقَاعُهَا بِهِ إلَّا بِمَكَّةَ" }, /* t. 2, p. 195 ; « ص » jusqu'à « بِهِ » ; complété d'après al-Dardīr (t. 1, p. 399) */
+                { id: "sal-01-18-23b", titre: "Lever les mains au premier takbīr seulement", titre_ar: "وَرَفْعُ يَدَيْهِ فِي أُولَاهُ فَقَطْ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 400 */
+                { id: "sal-01-18-23c", titre: "Réciter des sourates comme al-Aʿlā et ash-Shams", titre_ar: "وَقِرَاءَتُهَا بِكَسَبِّحْ وَالشَّمْسِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 400 */
+                { id: "sal-01-18-23d", titre: "Deux sermons, comme le vendredi", titre_ar: "وَخُطْبَتَانِ كَالْجُمُعَةِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 400 */
+                { id: "sal-01-18-24", titre: "Les écouter", titre_ar: "وَسَمَاعُهُمَا" }, /* t. 2, p. 196 */
+                { id: "sal-01-18-24b", titre: "Se tourner vers celui qui les prononce", titre_ar: "وَاسْتِقْبَالُهُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 400 */
+                { id: "sal-01-18-24c", titre: "Les faire après la prière", titre_ar: "وَبَعْدِيَّتُهُمَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 400 ; al-Dardīr et ʿUlaysh : « وَبَعْدِيَّتِهِمَا » ; al-Kharashī et al-Mawwāq au nominatif (n° 1306) */
+                { id: "sal-01-18-25", titre: "S'ils ont été faits avant, on les refait", titre_ar: "وَأُعِيدَتَا إنْ قُدِّمَتَا" }, /* t. 2, p. 197 */
+                { id: "sal-01-18-25b", titre: "Les ouvrir et les parsemer de takbīr, sans nombre fixé", titre_ar: "وَاسْتِفْتَاحٌ بِتَكْبِيرٍ وَتَخَلُّلُهُمَا بِهِ بِلَا حَدٍّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 400 */
+                { id: "sal-01-18-26", titre: "La prière est recommandée à celui qui n'y est pas tenu, ou qui l'a manquée", titre_ar: "وَإِقَامَةُ مَنْ لَمْ يُؤْمَرْ بِهَا أَوْ فَاتَتْهُ" }, /* t. 2, p. 197 */
+                { id: "sal-01-18-27", titre: "Dire le takbīr après quinze prières obligatoires", titre_ar: "وَتَكْبِيرُهُ إثْرَ خَمْسَ عَشْرَةَ فَرِيضَةً" }, /* t. 2, p. 198 ; « ص » : « فَرِيضَةٍ » ; « فَرِيضَةً » avec al-Dardīr et les autres témoins (n° 1305) */
+                { id: "sal-01-18-27b", titre: "Après la prosternation d'oubli s'il y en a une ; à partir du ẓuhr du jour du sacrifice", titre_ar: "وَسُجُودِهَا الْبَعْدِيِّ مِنْ ظُهْرِ يَوْمِ النَّحْرِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 401 ; al-Kharashī et le Mukhtaṣar seul : « وَسُجُودُهَا الْبَعْدِيَّ » (n° 1306) */
+                { id: "sal-01-18-27c", titre: "Pas après une surérogatoire, ni après une prière rattrapée ces jours-là", titre_ar: "لَا نَافِلَةٍ وَمَقْضِيَّةٍ فِيهَا مُطْلَقًا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 401 ; al-Kharashī : « لَا نَافِلَةً وَمَقْضِيَّةً » (n° 1306) */
+                { id: "sal-01-18-28", titre: "Celui qui l'a oublié le dit s'il s'en souvient peu après", titre_ar: "وَكَبَّرَ نَاسِيهِ إنْ قَرُبَ" }, /* t. 2, p. 198 */
+                { id: "sal-01-18-28b", titre: "Le fidèle le dit même si l'imam l'a laissé", titre_ar: "وَالْمُؤْتَمُّ إنْ تَرَكَهُ إمَامُهُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 401 ; al-Mawwāq : « وَمُؤْتَمٌّ » (n° 1306) */
+                { id: "sal-01-18-28c", titre: "Sa formule : « Allāhu akbar », trois fois", titre_ar: "وَلَفْظُهُ وَهُوَ اللَّهُ أَكْبَرُ ثَلَاثًا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 401 */
+                { id: "sal-01-18-29", titre: "La formule plus longue est bonne aussi", titre_ar: "وَإِنْ قَالَ بَعْدَ تَكْبِيرَتَيْنِ لَا إلَهَ إلَّا اللَّهُ ثُمَّ تَكْبِيرَتَيْنِ وَلِلَّهِ الْحَمْدُ فَحَسَنٌ" }, /* t. 2, p. 198 ; « ص » : « ثُمَّ تَكْبِيرَتَيْنِ » seulement ; complété d'après al-Dardīr (t. 1, p. 401) */
+                { id: "sal-01-18-30", titre: "Déconseillé : prier des surérogatoires en plein air avant ou après elle, mais non à la mosquée", titre_ar: "وَكُرِهَ تَنَفُّلٌ بِمُصَلًّى قَبْلَهَا وَبَعْدَهَا لَا بِمَسْجِدٍ فِيهِمَا" } /* t. 2, p. 198–199 ; « ص » : « أَوْ بَعْدَهَا » (n° 1305) ; al-Dardīr : « بِمُصَلَّى » ; al-Mawwāq : « إلَّا بِمَسْجِدٍ » (n° 1306) */
               ]
             }
           ]
