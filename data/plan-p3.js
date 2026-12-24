@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.7 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.8 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -32,7 +32,8 @@
           titres de l'édition d'al-Dardīr (Shamela 21604), parce que le socle limite le numéro à deux chiffres.
           Faṣl zak-01-01 (le bétail), 69 segments : 53 lemmes du « ص » (p. 255–277), 1 découpé en deux (50, 50b) et 15 segments absents du
           « ص », d'après al-Dardīr (t. 1, p. 430–447, Shamela 21604/429–446), contrôlés sur al-Kharashī (91/501–521), al-Mawwāq
-          (21611/808–843), ʿUlaysh (21614/525–549) et le Mukhtaṣar seul (11355/75–76) (unité 255, n° 1504 à 1512). */
+          (21611/808–843), ʿUlaysh (21614/525–549) et le Mukhtaṣar seul (11355/75–76) (unité 255, n° 1504 à 1512).
+   v1.8 : titre de zak-01-01-07 précisé : le chameau donné « compte », sans être permis au départ (unité 256). */
 App.data.completerPlan({
   kutub: [
     {
@@ -381,7 +382,7 @@ App.data.completerPlan({
                 { id: "zak-01-01-04", titre: "Des bêtes acquises en cours d'année s'ajoutent au troupeau, s'il atteignait déjà le minimum", titre_ar: "وَضُمَّتْ الْفَائِدَةُ لَهُ وَإِنْ قَبْلَ حَوْلِهِ بِيَوْمٍ لَا لِأَقَلَّ" }, /* t. 2, p. 257 ; « ص » : « لَا أَقَلَّ » */
                 { id: "zak-01-01-05", titre: "Les chameaux : un mouton pour cinq têtes", titre_ar: "الْإِبِلُ فِي كُلِّ خَمْسٍ ضَائِنَةٌ" }, /* t. 2, p. 257 */
                 { id: "zak-01-01-06", titre: "Une chèvre, si le pays élève surtout des chèvres", titre_ar: "إنْ لَمْ يَكُنْ جُلُّ غَنَمِ الْبَلَدِ الْمَعْزَ وَإِنْ خَالَفَتْهُ" }, /* t. 2, p. 258 ; « ص » : jusqu'à « الْمَعْزَ » */
-                { id: "zak-01-01-07", titre: "Donner un chameau à la place du mouton convient", titre_ar: "وَالْأَصَحُّ إجْزَاءُ بَعِيرٍ" }, /* t. 2, p. 258 */
+                { id: "zak-01-01-07", titre: "Un chameau donné à la place du mouton compte, s'il vaut au moins autant", titre_ar: "وَالْأَصَحُّ إجْزَاءُ بَعِيرٍ" }, /* t. 2, p. 258 */
                 { id: "zak-01-01-07b", titre: "À partir de vingt-cinq chameaux : une chamelle d'un an", titre_ar: "إلَى خَمْسٍ وَعِشْرِينَ فَبِنْتُ مَخَاضٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 433 */
                 { id: "zak-01-01-08", titre: "À défaut d'une chamelle d'un an sans défaut : un chameau de deux ans", titre_ar: "فَإِنْ لَمْ تَكُنْ لَهُ سَلِيمَةً فَابْنُ لَبُونٍ" }, /* t. 2, p. 258 */
                 { id: "zak-01-01-09", titre: "À partir de trente-six : une chamelle de deux ans", titre_ar: "وَفِي سِتٍّ وَثَلَاثِينَ بِنْتُ لَبُونٍ" }, /* t. 2, p. 259 */

@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.53
+/* Données — Glossaire, partie 3 — v2.54
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -217,7 +217,8 @@
    v2.50 : 4 termes de l’unité 251 (sal-01-21-91 à -92f) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.51 : 6 termes de l’unité 252 (sal-01-21-92g à -96c) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.52 : 7 termes de l’unité 253 (sal-01-21-97 à -98g) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.53 : 3 termes de l’unité 254 (sal-01-21-98h à -99) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.53 : 3 termes de l’unité 254 (sal-01-21-98h à -99) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.54 : 16 termes de l’unité 256 (zak-01-01-01 à -07) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1129,6 +1130,23 @@ App.data.ajouterTermes([
   /* Unité 254 */
   { ar: "تَجْهِيز", translit: "tajhîz", def: "Tout ce que l'on fait pour préparer un défunt : le laver, l'envelopper et l'enterrer." },
   { ar: "مُوَارَاة", translit: "mouwârât", def: "Mettre un corps en terre pour le cacher, sans les rites funéraires de l'islam." },
-  { ar: "شُهُودُ الْجِنَازَةِ", translit: "chouhoûdou l-jinâza", def: "Assister à des funérailles : prier sur le défunt et suivre le convoi." }
+  { ar: "شُهُودُ الْجِنَازَةِ", translit: "chouhoûdou l-jinâza", def: "Assister à des funérailles : prier sur le défunt et suivre le convoi." },
+  /* Unité 256 */
+  { ar: "زَكَاة", translit: "zakâ", def: "Part obligatoire de certains biens, que l'on remet à ceux que la Loi désigne. En arabe, le mot évoque la croissance et la pureté." },
+  { ar: "النَّعَم", translit: "an-naʿam", def: "Le bétail : chameaux, bovins, moutons et chèvres." },
+  { ar: "مِلْك", translit: "milk", def: "Propriété : le droit de disposer librement d'un bien." },
+  { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." },
+  { ar: "مُودَع", translit: "moûdaʿ", def: "Celui à qui l'on a confié un bien à garder." },
+  { ar: "سَائِمَة", translit: "sâ'ima", def: "Bête qui se nourrit elle-même au pâturage." },
+  { ar: "مَعْلُوفَة", translit: "maʿloûfa", def: "Bête à qui l'on donne sa nourriture." },
+  { ar: "عَامِلَة", translit: "ʿâmila", def: "Bête qui travaille : labour, transport, eau." },
+  { ar: "نِتَاج", translit: "nitâj", def: "Les petits du troupeau." },
+  { ar: "وَحْش", translit: "wahch", def: "Les animaux sauvages, comme la gazelle ou le bœuf sauvage." },
+  { ar: "فَائِدَةُ الْمَاشِيَةِ", translit: "fâ'idatou l-mâchiya", def: "Bêtes nouvellement acquises : achat, héritage, cadeau, bêtes reçues en paiement." },
+  { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." },
+  { ar: "ضَائِنَة", translit: "dâ'ina", def: "Un mouton ou une brebis, par opposition à la chèvre." },
+  { ar: "وَقَص", translit: "waqas", def: "Les bêtes en plus, entre deux paliers, pour lesquelles on ne donne rien." },
+  { ar: "مَعْز", translit: "maʿz", def: "Les chèvres." },
+  { ar: "بَعِير", translit: "baʿîr", def: "Chameau, mâle ou femelle." }
 /* FIN-GLOSSAIRE */
 ]);
