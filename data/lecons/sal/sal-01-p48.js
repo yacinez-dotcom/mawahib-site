@@ -1,11 +1,14 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 48 — v48.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 48 — v48.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-21 (les funérailles).
    v48.0 : unité 238 — sal-01-21-24 à -27, le salut, le retardataire, le linceul et les dettes (Mawāhib, t. 2, p. 217–218 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 413–414) (2026-12-24) ; nouvelle partie : sal-01-p47.js est figé à ≈ 177 Ko ;
            n° 1384 à 1389 ; témoins : al-Kharashī et al-ʿAdawī (91/472–474), al-Mawwāq (21611/758–760),
-           ʿUlaysh (21614/476–478), at-Tawḍīḥ (14442/637, 654–655). */
+           ʿUlaysh (21614/476–478), at-Tawḍīḥ (14442/637, 654–655).
+   v48.1 : unité 239 — sal-01-21-28 à -34, qui paie ; auprès du mourant (Mawāhib, t. 2, p. 218–221 ; al-Dardīr / al-Dasūqī, t. 1,
+           p. 413–414) (2026-12-24) ; n° 1390 à 1396 ; témoins : al-Kharashī et al-ʿAdawī (91/474–476), al-Mawwāq (21611/760–764),
+           ʿUlaysh (21614/478–481), at-Tawḍīḥ (14442/620–622, 638–639). */
 App.data.ajouterFiches([
   /* Unité 238 — sal-01-21-24 à -27 : les funérailles (le salut, le retardataire, le linceul et les dettes) */
   {
@@ -419,6 +422,427 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 413 (Shamela 21604, page 412) ; témoins : al-Kharashī et al-ʿAdawī (91/474) ; al-Mawwāq (21611/760) ; ʿUlaysh (21614/478)."
     ],
     verification: "verifie"
+  },
+  /* Unité 239 — sal-01-21-28 à -34 : les funérailles (qui paie ; auprès du mourant) */
+  {
+    id: "sal-01-21-28",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 28,
+    titre: "De même si une bête a dévoré le corps",
+    titre_ar: "كَأَكْلِ السَّبُعِ الْمَيِّتَ",
+    objectif: "Savoir à qui revient le linceul si le corps a disparu.",
+    matn: "كَأَكْلِ السَّبُعِ الْمَيِّتَ",
+    regle_pratique: "Si une bête sauvage a emporté le corps et qu'il ne reste que le linceul, celui-ci revient aux héritiers, une fois les dettes du défunt payées.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "S'il reste une dette, l'étoffe sert d'abord à la payer (al-Dardīr)."
+    },
+    explication: "Le cas est triste, et il était connu autrefois, dans les régions isolées. Une bête, سَبُع (saboûʿ), a ouvert la tombe. Le corps n'est plus là, l'étoffe est restée. À qui est-elle ? Khalīl répond : comme dans la fiche 27. Al-Kharashī fait remarquer que c'est l'image inversée. Là, on avait un linceul de trop, et le défunt était dans l'autre. Ici, il y a un linceul, et plus de défunt. Mais la conclusion est la même. L'étoffe ne sert plus à couvrir quelqu'un : elle rejoint l'héritage, après les dettes.",
+    aqwal: [
+      { auteur: "Abū al-ʿAlāʾ al-Baṣrī (par al-Mawwāq, at-Tawḍīḥ)", avis: "Si la tombe a été ouverte, que la bête a mangé le corps et que le linceul est resté, il est aux héritiers.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَإِنَّ الْكَفَنَ يُوَرَّثُ إنْ فُقِدَ الدَّيْنُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Si l'on craint que la tombe soit ouverte, on la fait garder aux frais du Trésor public : Ibn Ghāzī le rapporte d'al-Māzirī, qui semble le tenir d'al-Qābisī (al-Ḥaṭṭāb).",
+      "Ibn ʿArafa n'a parlé ni de l'un ni de l'autre de ces deux cas (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Kharashī, al-Mawwāq, ʿUlaysh et at-Tawḍīḥ donnent la même règle."
+    ],
+    exemple: "Dans un vieux récit, un berger est enterré à la hâte loin de tout. Quand ses fils reviennent, la tombe est ouverte et vide ; seul le tissu est resté. Il leur revient. Comme leur père devait encore un peu d'argent, ils commencent par régler cette dette.",
+    erreurs_frequentes: [
+      "Croire que l'étoffe n'appartient plus à personne.",
+      "Oublier les dettes du défunt avant de partager."
+    ],
+    termes: [
+      { ar: "سَبُع", translit: "saboûʿ", def: "Bête féroce (lion, loup…)." },
+      { ar: "كَفَن", translit: "kafan", def: "Linceul : les étoffes dans lesquelles on enveloppe le défunt." },
+      { ar: "وَارِث", translit: "wârith", def: "Héritier : celui à qui revient une part des biens du défunt." }
+    ],
+    quiz: [
+      { q: "Le corps a disparu et le linceul est resté. Le défunt n'avait pas de dette. À qui revient l'étoffe ?", choix: ["Au gardien", "Aux héritiers", "À la mosquée", "À personne"], bonne: 1, explication: "« كَأَكْلِ السَّبُعِ الْمَيِّتَ », comme le linceul retrouvé." },
+      { q: "Mise en situation : les fils du berger veulent partager l'étoffe, mais leur père devait de l'argent. Que font-ils d'abord ?", choix: ["Ils partagent tout de suite", "Ils enterrent l'étoffe", "Ils la donnent au plus jeune", "Ils règlent la dette"], bonne: 3, explication: "« إنْ فُقِدَ الدَّيْنُ » (al-Dardīr)." },
+      { q: "Que dit al-Kharashī de ce cas, par rapport au linceul volé puis retrouvé ?", choix: ["C'est l'image inversée, avec la même règle", "C'est tout l'opposé", "Cela n'a aucun lien", "C'est un cas interdit"], bonne: 0, explication: "« تَشْبِيهٌ فِي الْحُكْمِ مَعَ قَلْبِ الصُّورَةِ » (al-Kharashī)." },
+      { q: "On craint que des bêtes ouvrent la tombe. Qui paie pour la faire garder, d'après ce qu'al-Ḥaṭṭāb rapporte ?", choix: ["Le voisin", "L'imam", "Le Trésor public", "Le fossoyeur"], bonne: 2, explication: "« كَانَتْ حِرَاسَتُهُ مِنْ بَيْتِ الْمَالِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "218" },
+    alertes: [
+      "Qualification : le passage ne donne pas de statut ; « mubah » signifie ici que l'étoffe redevient un bien ordinaire.",
+      "Al-Dardīr compte les frais de garde parmi les dépenses prises sur les biens du défunt (fiche 26b) ; al-Ḥaṭṭāb rapporte ici le Trésor public, quand on craint que la tombe soit ouverte.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 413 (Shamela 21604, page 412) ; témoins : al-Kharashī (91/474) ; al-Mawwāq (21611/760) ; ʿUlaysh (21614/478–479) ; at-Tawḍīḥ (14442/638)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-29",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 29,
+    titre: "Les frais sont dus par celui qui l'entretenait, parent ou maître, mais non par le mari",
+    titre_ar: "وَهُوَ عَلَى الْمُنْفِقِ بِقَرَابَةٍ أَوْ رِقٍّ لَا زَوْجِيَّةٍ",
+    objectif: "Savoir qui paie quand le défunt n'a rien laissé.",
+    matn: "وَهُوَ عَلَى الْمُنْفِقِ بِقَرَابَةٍ أَوْ رِقٍّ لَا زَوْجِيَّةٍ",
+    regle_pratique: "Si le défunt n'a rien laissé, son linceul et son enterrement sont payés par le parent qui devait subvenir à ses besoins : le père pour son enfant, l'enfant pour ses parents ; le mari n'y est pas obligé pour sa femme.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il n'y a personne pour payer, on se tourne vers le Trésor public, puis vers les musulmans (fiche 29b)."
+    },
+    explication: "On paie d'abord avec ce que le défunt possédait. Il n'avait rien ? On cherche qui lui devait la نَفَقَة (nafaqa), l'entretien. Un père paie pour son petit enfant, et pour son enfant adulte qu'une infirmité empêche de travailler. Un enfant paie pour son père et sa mère. Le droit ancien disait aussi : le maître payait pour celui qui était son esclave. Et le mari ? Il entretenait sa femme de son vivant. Mais le mariage prend fin avec la mort : l'avis retenu est qu'il n'est pas obligé. Rien ne l'empêche de le faire de bon cœur. D'autres avis, dont un de Mālik, l'y obligent.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, Ibn al-Mājishūn (par at-Tawḍīḥ)", avis: "Les frais suivent l'entretien : le parent qui le devait les paie.", statut: "non_precise" },
+      { auteur: "Al-Māzirī (par at-Tawḍīḥ)", avis: "Les frais ne suivent pas l'entretien.", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq, al-Kharashī)", avis: "Le mari ne doit rien, que sa femme soit riche ou pauvre.", statut: "non_precise" },
+      { auteur: "Mālik, dans al-Wāḍiḥa (par at-Tawḍīḥ)", avis: "Le mari paie, même si elle était riche.", statut: "qawl" },
+      { auteur: "Mālik, dans al-ʿUtbiyya, d'après Ibn Shās ; Saḥnūn, d'après ar-Risāla (par at-Tawḍīḥ)", avis: "Le mari paie si elle était pauvre.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « مِنْ أَنَّ الزَّوْجَ لَا يَلْزَمُهُ كَفَنُ الزَّوْجَةِ وَلَوْ فَقِيرَةً هُوَ الْمُعْتَمَدُ » (al-Dasūqī) ; de même ʿUlaysh.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le défunt a un père et un fils : c'est le fils qui paie (al-Jazūlī, par al-Ḥaṭṭāb).",
+      "Ce qui compte est de devoir l'entretien, non de l'avoir versé (al-Kharashī, al-ʿAdawī).",
+      "Droit ancien : un maître et son esclave mouraient ensemble, et il n'y avait qu'un linceul. On en enveloppait l'esclave, car le maître pouvait être pris en charge par le Trésor public (al-Jazūlī, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Le mari : aucune obligation (Ibn al-Qāsim, Khalīl, al-Dardīr) ; toujours (Mālik, al-Wāḍiḥa) ; si elle était pauvre (Mālik, al-ʿUtbiyya).",
+      "Aṣbagh n'obligeait pas les parents non plus ; Ibn Ḥabīb juge plus juste de les obliger (at-Tawḍīḥ)."
+    ],
+    exemple: "Leïla meurt sans rien laisser. Son fils Bilal travaille : c'est à lui de payer le linceul et l'enterrement. Son mari propose de tout prendre en charge. Il n'y est pas obligé, selon l'avis retenu, mais c'est un beau geste, et Bilal accepte.",
+    erreurs_frequentes: [
+      "Faire payer la famille alors que le défunt a laissé de quoi payer.",
+      "Reprocher au mari d'avoir manqué à une obligation, alors que l'avis retenu ne l'y oblige pas."
+    ],
+    termes: [
+      { ar: "نَفَقَة", translit: "nafaqa", def: "Entretien : la nourriture, le logement et les vêtements que l'on doit à certains proches." },
+      { ar: "كَفَن", translit: "kafan", def: "Linceul : les étoffes dans lesquelles on enveloppe le défunt." }
+    ],
+    quiz: [
+      { q: "Un jeune enfant meurt sans rien posséder. Qui paie son enterrement ?", choix: ["Son maître d'école", "Son petit frère", "L'imam", "Son père"], bonne: 3, explication: "« عَلَى الْأَبِ أَنْ يُكَفِّنَ وَلَدَهُ الصَّغِيرَ » (al-Lakhmī, par al-Mawwāq)." },
+      { q: "Mise en situation : Leïla ne laisse rien. Son mari et son fils, qui a un bon métier, sont là. Qui est obligé de payer, selon l'avis retenu ?", choix: ["Son fils", "Son mari", "Personne", "Les deux à moitié"], bonne: 0, explication: "« بِقَرَابَةٍ … لَا زَوْجِيَّةٍ »." },
+      { q: "Pourquoi le mari n'est-il pas obligé, selon al-Dardīr ?", choix: ["Il est trop triste", "Il n'a jamais entretenu sa femme", "Le mariage prend fin avec la mort", "Il hérite de tout"], bonne: 2, explication: "« لِانْقِطَاعِ الْعِصْمَةِ بِالْمَوْتِ » (al-Dardīr)." },
+      { q: "Le défunt a laissé assez d'argent. Son père doit-il payer ?", choix: ["Oui, toujours", "Non, on prend sur les biens du défunt", "Oui, la moitié", "Non, c'est à l'imam"], bonne: 1, explication: "« هَذَا كُلُّهُ إنْ لَمْ يَكُنْ لِلْمَيِّتِ مَالٌ » (al-Lakhmī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "218" },
+    alertes: [
+      "La fiche réunit deux lemmes du « ص » ; « لَا زَوْجِيَّةٍ » est complété d'après al-Dardīr.",
+      "Texte : al-Mawwāq (21611/761) porte « يُقْضَى عَلَى الزَّوْجِ بِكَفَنِهَا إنْ كَانَتْ مُوسِرَةً » ; lu « وَإِنْ كَانَتْ مُوسِرَةً », même si elle était riche, d'après at-Tawḍīḥ (n° 1390).",
+      "Règles du droit classique, exposées telles que le texte les donne ; pour un cas réel, on consulte une personne compétente.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 413–414 (Shamela 21604, pages 412–413) ; témoins : al-Kharashī et al-ʿAdawī (91/474–475) ; al-Mawwāq (21611/760–761) ; ʿUlaysh (21614/479) ; at-Tawḍīḥ (14442/638)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-29b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 29,
+    titre: "Le pauvre : le Trésor public paie, sinon les musulmans",
+    titre_ar: "وَالْفَقِيرُ مِنْ بَيْتِ الْمَالِ وَإِلَّا فَعَلَى الْمُسْلِمِينَ",
+    objectif: "Savoir qui paie l'enterrement d'une personne pauvre et seule.",
+    matn: "وَالْفَقِيرُ مِنْ بَيْتِ الْمَالِ وَإِلَّا فَعَلَى الْمُسْلِمِينَ",
+    regle_pratique: "Si le défunt n'a rien laissé et que personne ne lui devait l'entretien, le Trésor public paie son enterrement ; à défaut, c'est une obligation collective pour les musulmans de l'endroit.",
+    qualification: {
+      hukm: "fard",
+      nature: "autre",
+      effet_si_omis: "Si personne ne s'en charge, tous ceux qui pouvaient le faire ont manqué à leur devoir ; si quelques-uns s'en chargent, les autres en sont quittes (fiche 01)."
+    },
+    explication: "Quelqu'un meurt sans argent et sans famille. Personne ne peut dire : « ce n'est pas mon affaire. » Le premier à payer est le بَيْتُ الْمَالِ (baytou l-mâl), le Trésor public. Il n'existe pas, ou l'on ne peut rien en obtenir ? Alors le devoir revient aux musulmans. C'est une obligation collective : dès que quelques-uns paient, les autres en sont déchargés. ʿUlaysh précise qui : ceux de l'endroit où la personne est morte. Al-Kharashī ajoute que l'on regarde d'abord s'il existe un fonds prévu pour cela.",
+    aqwal: [
+      { auteur: "Ibn Shās (par al-Kharashī)", avis: "On paie avec le Trésor public ; s'il n'y en a pas, tous les musulmans en ont la charge.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "De même, si le défunt n'a ni parent ni enfant, ou s'ils sont pauvres.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَإِلَّا فَعَلَى الْمُسْلِمِينَ فَرْضُ كِفَايَةٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "« Pauvre » veut dire ici : sans argent, et sans personne qui lui devait l'entretien (al-ʿAdawī).",
+      "Si l'on n'a pas assez de tissu pour tout couvrir, on commence par l'intimité, jusqu'aux genoux, puis on remonte vers la poitrine (al-Lakhmī, par al-ʿAdawī)."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī, al-Mawwāq, ʿUlaysh et at-Tawḍīḥ donnent la même règle."
+    ],
+    exemple: "Un vieil homme meurt dans un foyer. On ne lui connaît aucune famille. L'imam en parle le vendredi. En une heure, les fidèles réunissent de quoi l'enterrer dignement, et vingt personnes suivent son convoi.",
+    erreurs_frequentes: [
+      "Laisser traîner l'enterrement parce que « ce n'est à personne de payer ».",
+      "Croire que chacun doit payer, même quand la somme est déjà réunie."
+    ],
+    termes: [
+      { ar: "بَيْتُ الْمَالِ", translit: "baytou l-mâl", def: "Le trésor public de la communauté musulmane." },
+      { ar: "فَرْضُ الْكِفَايَةِ", translit: "fardou l-kifâya", def: "Obligation collective : quand une partie des musulmans l'accomplit, les autres en sont déchargés." },
+      { ar: "فَقِير", translit: "faqîr", def: "Pauvre : ici, celui qui n'a rien laissé et à qui personne ne devait l'entretien." }
+    ],
+    quiz: [
+      { q: "Un défunt n'a ni argent ni famille. Qui paie d'abord ?", choix: ["Le fossoyeur", "Son ancien patron", "Le Trésor public", "Personne"], bonne: 2, explication: "« وَالْفَقِيرُ مِنْ بَيْتِ الْمَالِ »." },
+      { q: "Et s'il n'y a pas de Trésor public ?", choix: ["On n'enterre pas", "Les musulmans, ensemble", "Seulement l'imam", "On attend un héritier"], bonne: 1, explication: "« وَإِلَّا فَعَلَى الْمُسْلِمِينَ »." },
+      { q: "Mise en situation : à la mosquée, la somme pour enterrer le vieil homme est déjà réunie. Êtes-vous encore obligé de donner ?", choix: ["Oui, chacun doit la somme entière", "Oui, sinon l'enterrement est nul", "Non, car il était pauvre", "Non, d'autres s'en sont chargés"], bonne: 3, explication: "C'est une obligation collective : « فَرْضُ كِفَايَةٍ » (al-Dardīr)." },
+      { q: "Selon ʿUlaysh, quels musulmans sont concernés ?", choix: ["Ceux de son pays ou de sa ville", "Ceux du monde entier", "Seulement ses amis", "Seulement les riches"], bonne: 0, explication: "« الَّذِينَ فِي بَلَدِهِ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "218" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 414 (Shamela 21604, page 413) ; témoins : al-Kharashī et al-ʿAdawī (91/474–475) ; al-Mawwāq (21611/761) ; ʿUlaysh (21614/479) ; at-Tawḍīḥ (14442/639)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-30",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 30,
+    titre: "Recommandé au mourant : avoir bonne opinion de Dieu",
+    titre_ar: "وَنُدِبَ تَحْسِينُ ظَنِّهِ بِاَللَّهِ تَعَالَى",
+    objectif: "Savoir quel état d'esprit garder à l'approche de la mort.",
+    matn: "وَنُدِبَ تَحْسِينُ ظَنِّهِ بِاَللَّهِ تَعَالَى",
+    regle_pratique: "Quand on sent la mort approcher, il est recommandé d'avoir bonne opinion d'Allah : espérer Sa miséricorde et Son pardon plus que l'on ne craint Sa punition.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Les proches aident le malade en lui rappelant la miséricorde d'Allah (ʿUlaysh)."
+    },
+    explication: "Toute la vie, le croyant avance avec deux sentiments : la crainte, qui pousse à bien agir, et l'espoir, رَجَاء (rajâ'). Quand la fin approche, dit ʿIyāḍ, l'espoir doit l'emporter. Pourquoi ? La crainte servait à faire agir. Or le temps d'agir est passé. Il reste à se confier à Celui que l'on va rencontrer. Al-Ḥaṭṭāb cite la parole d'Allah : « Je suis auprès de l'opinion que Mon serviteur a de Moi. » Et celle du Prophète ﷺ, trois jours avant sa mort : « Que nul d'entre vous ne meure sans avoir bonne opinion d'Allah. » Al-Ḥaṭṭāb ajoute : n'attendons pas ce jour-là, car nul ne sait quel souffle sera le dernier.",
+    aqwal: [
+      { auteur: "ʿIyāḍ (par al-Mawwāq, al-Kharashī)", avis: "Tant que l'on peut agir, mieux vaut que la crainte domine ; quand la fin est proche, que ce soit l'espoir.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿArabī, dans al-Futūḥāt (par al-Ḥaṭṭāb)", avis: "Aie toujours bonne opinion de ton Seigneur ; laisse ceux qui disent de craindre d'abord et d'espérer à la fin.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (par al-Dasūqī, ʿUlaysh)", avis: "En bonne santé, crainte et espoir s'équilibrent, comme les deux ailes d'un oiseau.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بِأَنْ يَرْجُوَ رَحْمَتَهُ وَسَعَةَ عَفْوِهِ زِيَادَةً عَلَى حَالَةِ الصِّحَّةِ » (al-Dardīr). Pour celui qui est en bonne santé, al-Dasūqī et ʿUlaysh retiennent que la crainte domine.",
+    tarjih_hattab: "Pour lui, on doit garder bonne opinion d'Allah en tout temps, et plus encore dans la maladie et à la mort.",
+    tanbihat: [
+      "La crainte ne doit jamais mener au désespoir : elle devient alors blâmable (al-ʿAdawī).",
+      "Ceux qui entourent le malade lui parlent de la miséricorde d'Allah : Il l'a faite de cent parts, en a envoyé une seule sur terre, et garde les autres pour l'au-delà (ʿUlaysh)."
+    ],
+    divergences: [
+      "Pour le mourant, tous sont d'accord. Pour celui qui est en bonne santé, trois avis : la crainte domine, l'espoir domine, ou les deux s'équilibrent."
+    ],
+    exemple: "Le grand-père de Sami est très malade. Il pense à ses erreurs et s'inquiète. Sami ne lui fait pas la leçon. Il lui prend la main et lui parle des cent parts de miséricorde. Son grand-père sourit et répète : « Allah pardonne. »",
+    erreurs_frequentes: [
+      "Rappeler ses fautes à quelqu'un qui va mourir.",
+      "Confondre l'espoir avec l'insouciance quand on a encore toute la vie pour agir."
+    ],
+    termes: [
+      { ar: "رَجَاء", translit: "rajâ'", def: "Espoir : compter sur la miséricorde et le pardon d'Allah." },
+      { ar: "خَوْف", translit: "khawf", def: "Crainte : ici, celle de la punition d'Allah, qui pousse à bien agir." },
+      { ar: "مُحْتَضَر", translit: "mouhtadar", def: "Mourant : celui chez qui les signes de la mort sont apparus." }
+    ],
+    quiz: [
+      { q: "Quel sentiment doit dominer à l'approche de la mort ?", choix: ["La peur", "La colère", "L'indifférence", "L'espoir en la miséricorde d'Allah"], bonne: 3, explication: "« اُسْتُحِبَّ غَلَبَةُ الرَّجَاءِ » (ʿIyāḍ, par al-Mawwāq)." },
+      { q: "Pourquoi la crainte dominait-elle avant ?", choix: ["Elle rend triste", "Elle pousse à agir", "Elle éloigne la mort", "Elle remplace la prière"], bonne: 1, explication: "« لِيَحْمِلَهُ عَلَى كَثِيرِ الْعَمَلِ » (al-Dardīr)." },
+      { q: "Mise en situation : le grand-père de Sami, mourant, s'angoisse pour ses fautes. Que fait Sami ?", choix: ["Il lui parle de la miséricorde d'Allah", "Il lui fait la liste de ses fautes", "Il change de pièce", "Il lui dit qu'il est trop tard"], bonne: 0, explication: "« أَنْ يَذْكُرَ لَهُ مَا يُقَوِّي رَجَاءَهُ » (ʿUlaysh)." },
+      { q: "Faut-il attendre la fin de sa vie pour avoir bonne opinion d'Allah, selon al-Ḥaṭṭāb ?", choix: ["Oui, c'est interdit avant", "Oui, à partir de soixante ans", "Non, il la faut toujours", "Non, sauf en voyage"], bonne: 2, explication: "« أَنْ يَكُونَ دَائِمًا حَسَنَ الظَّنِّ بِاَللَّهِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "218-219" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 414 (Shamela 21604, page 413) ; témoins : al-Kharashī et al-ʿAdawī (91/475) ; al-Mawwāq (21611/761–762) ; ʿUlaysh (21614/479)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-31",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 31,
+    titre: "Le tourner vers la qibla quand son regard se fige, sur le côté droit, sinon sur le dos",
+    titre_ar: "وَتَقْبِيلُهُ عِنْدَ إحْدَادِهِ عَلَى أَيْمَنَ ثُمَّ ظَهْرٍ",
+    objectif: "Savoir comment installer une personne qui est en train de mourir.",
+    matn: "وَتَقْبِيلُهُ عِنْدَ إحْدَادِهِ عَلَى أَيْمَنَ ثُمَّ ظَهْرٍ",
+    regle_pratique: "Quand le regard du mourant se fige vers le haut, il est recommandé de le tourner vers la qibla, couché sur le côté droit ; si ce n'est pas possible, sur le dos, les pieds vers la qibla.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Si on ne peut pas le déplacer, on le laisse comme il est ; aucune obligation n'est manquée."
+    },
+    explication: "Le malade respire encore, mais ses yeux se fixent vers le haut : Khalīl appelle cela إِحْدَاد (ihdâd). C'est le moment de le tourner doucement vers la قِبْلَة (qibla). Pas avant : cela l'effraierait. On le met sur le côté droit, comme celui qui prie couché, et comme il sera dans sa tombe. Sinon, sur le dos, les pieds vers la qibla. Et le côté gauche ? Khalīl n'en parle pas. Pour les uns, il vient après le droit ; pour d'autres, après le dos. Mālik a dit aussi que ce geste n'était pas une pratique ancienne. Ibn Ḥabīb l'explique : il ne voulait pas que l'on en fasse une règle établie.",
+    aqwal: [
+      { auteur: "Mālik, dans al-Wāḍiḥa (par al-Mawwāq)", avis: "Je n'aime pas que l'on y renonce, si on peut le faire.", statut: "non_precise" },
+      { auteur: "Mālik, d'après Ibn al-Qāsim (par at-Tawḍīḥ)", avis: "C'est déconseillé : ce n'est pas une pratique ancienne.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq, at-Tawḍīḥ)", avis: "On ne le tourne que lorsque son regard se fige.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Côté droit, sinon sur le dos, les pieds vers la qibla : c'est l'avis de la plupart.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ لِحَاضِرِهِ … عِنْدَ إحْدَادِهِ أَيْ شُخُوصِ بَصَرِهِ لِلسَّمَاءِ عَلَى شِقٍّ أَيْمَنَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb s'étonne : pour la prière du malade, Khalīl met le côté gauche avant le dos ; ici, il ne le cite pas. Al-Kharashī y voit un bon présage : on ne nomme que la droite.",
+      "Pour le lavage, c'est autre chose : on le couche d'abord sur le côté gauche, afin de laver le droit en premier (al-Jawāhir, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Recommandé (Khalīl ; « le plus juste » d'après Ibn al-Ḥājib) ou déconseillé (une version de Mālik).",
+      "Le côté gauche : après le droit (ʿUlaysh), ou après le dos (al-Dasūqī, d'après Ibn al-Qāsim)."
+    ],
+    exemple: "À l'hôpital, le regard de la mère d'Anissa se fige. L'infirmière explique que les appareils empêchent de la tourner sur le côté. On oriente seulement le lit, les pieds vers la qibla. C'est suffisant.",
+    erreurs_frequentes: [
+      "Déplacer un malade encore conscient et l'effrayer.",
+      "Forcer un mouvement qui le ferait souffrir."
+    ],
+    termes: [
+      { ar: "إِحْدَاد", translit: "ihdâd", def: "Fixité du regard : ici, le moment où les yeux du mourant se figent vers le haut." },
+      { ar: "قِبْلَة", translit: "qibla", def: "Direction de la prière (vers la Kaʿba)." },
+      { ar: "مُحْتَضَر", translit: "mouhtadar", def: "Mourant : celui chez qui les signes de la mort sont apparus." }
+    ],
+    quiz: [
+      { q: "Quand tourne-t-on le mourant vers la qibla ?", choix: ["Quand son regard se fige", "Dès qu'il tombe malade", "Trois jours avant", "Seulement après l'enterrement"], bonne: 0, explication: "« عِنْدَ إحْدَادِهِ »." },
+      { q: "Sur quel côté le couche-t-on d'abord ?", choix: ["Le gauche", "Le ventre", "Le droit", "Peu importe"], bonne: 2, explication: "« عَلَى أَيْمَنَ ثُمَّ ظَهْرٍ »." },
+      { q: "Mise en situation : on ne peut pas mettre la mère d'Anissa sur le côté. Que fait-on ?", choix: ["On débranche les appareils", "Sur le dos, les pieds vers la qibla", "On renonce à toute prière plus tard", "On la met debout"], bonne: 1, explication: "« فَعَلَى ظَهْرٍ وَرِجْلَاهُ لِلْقِبْلَةِ » (al-Dardīr)." },
+      { q: "Pourquoi ne pas le faire trop tôt ?", choix: ["Pour ne pas fatiguer l'imam", "Parce que la qibla change", "Parce que c'est réservé aux hommes", "Pour ne pas l'effrayer"], bonne: 3, explication: "« أَيْ لَا قَبْلَهُ لِئَلَّا يُفْزِعَهُ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "219" },
+    alertes: [
+      "Texte : al-Dardīr (21604/413) porte « تَقْلِيبُهُ » ; lu « تَقْبِيلُهُ », le tourner vers la qibla, d'après Mawāhib, al-Kharashī et ʿUlaysh (n° 1391).",
+      "Texte : al-Mawwāq (21611/762) porte « عِنْدَ إحْدَادٍ نَظِيرِهِ » ; lu « إحْدَادِ نَظَرِهِ », d'après at-Tawḍīḥ (n° 1392).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 414 (Shamela 21604, page 413) ; témoins : al-Kharashī et al-ʿAdawī (91/475) ; al-Mawwāq (21611/762) ; ʿUlaysh (21614/480) ; at-Tawḍīḥ (14442/620–621)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-32",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 32,
+    titre: "Éloigner de lui la femme qui a ses règles et celui qui est en état de grande impureté",
+    titre_ar: "وَتَجَنُّبُ حَائِضٍ وَجُنُبٍ لَهُ",
+    objectif: "Savoir qui et quoi garder près d'une personne qui meurt.",
+    matn: "وَتَجَنُّبُ حَائِضٍ وَجُنُبٍ لَهُ",
+    regle_pratique: "Il est recommandé que la femme qui a ses règles ou ses lochies, et la personne en état de grande impureté, ne restent pas dans la pièce du mourant, et que l'endroit soit propre et sente bon.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Leur présence n'est pas une faute grave : Mālik ne voyait pas de mal à ce qu'ils lui ferment les yeux (al-Ḥaṭṭāb)."
+    },
+    explication: "Pourquoi cette recommandation ? À cause des anges, qui viennent près du mourant à ce moment-là. Al-Māzirī rappelle qu'ils n'entrent pas là où se trouve une personne en état de grande impureté, جُنُب (jounoub), ou une femme qui a ses règles, حَائِض (hâ'id). Cela ne dit rien de la valeur de ces personnes : c'est une affaire de pureté rituelle. Le jounoub peut d'ailleurs simplement se laver et revenir. On éloigne aussi le chien, la statue et ce qui sert au divertissement. On apporte un parfum. On garde près de lui les plus doux et les plus pieux des siens. Et l'on invoque beaucoup, car les anges disent « âmîn ».",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb, al-Mawwāq)", avis: "Il est préférable que la femme qui a ses règles et la personne non musulmane ne soient pas présentes, et que rien d'impur ne soit près de lui.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "On récite le Coran près de lui, on met du parfum, et l'on éloigne la femme qui a ses règles et le jounoub.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Ḥaṭṭāb, al-Mawwāq)", avis: "Pas de mal à ce que la femme qui a ses règles et le jounoub lui ferment les yeux.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ تَجَنُّبُ حَائِضٍ وَنُفَسَاءَ وَجُنُبٍ لَهُ لِأَجْلِ الْمَلَائِكَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "« Éloigner » veut dire : ne pas être dans la même pièce que lui (al-Dasūqī, al-ʿAdawī).",
+      "On écarte aussi un enfant qui s'agite et n'écoute pas (al-Madkhal, par al-Ḥaṭṭāb).",
+      "Qui pleure à haute voix va plus loin, pour que le mourant ne l'entende pas (al-Madkhal). On n'éloigne pas celui qui pleure sans bruit (al-ʿAdawī).",
+      "Khalīl, dans at-Tawḍīḥ, ne retient pas l'idée de réciter le Coran à ce moment-là : Mālik ne connaissait pas cette pratique chez les anciens."
+    ],
+    divergences: [
+      "Réciter le Coran près du mourant : recommandé (Ibn Ḥabīb, al-Lakhmī) ; déconseillé (Mālik, d'après Ashhab), avis que Khalīl préfère dans at-Tawḍīḥ."
+    ],
+    exemple: "Warda veille son père mourant. Elle a ses règles. Elle l'embrasse, puis s'assied dans la pièce voisine, porte ouverte, et invoque pour lui. Son frère reste au chevet. Un peu d'eau de rose parfume la chambre.",
+    erreurs_frequentes: [
+      "Traiter une femme qui a ses règles comme si elle était fautive.",
+      "Laisser crier et s'agiter autour du mourant."
+    ],
+    termes: [
+      { ar: "حَائِض", translit: "hâ'id", def: "Femme en période de règles." },
+      { ar: "جُنُب", translit: "jounoub", def: "Personne en état de janâba, qui doit faire le ghousl." },
+      { ar: "نُفَسَاء", translit: "noufasâ'", def: "Femme en période de lochies, après l'accouchement." }
+    ],
+    quiz: [
+      { q: "Pourquoi cette recommandation ?", choix: ["À cause de la contagion", "À cause des anges présents", "À cause du bruit", "À cause de l'héritage"], bonne: 1, explication: "« لِأَجْلِ الْمَلَائِكَةِ » (al-Dardīr)." },
+      { q: "Que veut dire « éloigner » ici ?", choix: ["Ne pas être dans la même pièce", "Quitter la ville", "Ne plus lui parler de la semaine", "Rester à deux mètres"], bonne: 0, explication: "« أَنْ لَا يَكُونُوا فِي الْبَيْتِ الَّذِي هُوَ فِيهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : le père de Warda vient de mourir, et elle est seule avec lui, avec ses règles. Peut-elle lui fermer les yeux ?", choix: ["Non, c'est interdit", "Non, elle attend la nuit", "Oui, mais elle refait ses ablutions avant", "Oui, sans aucun mal"], bonne: 3, explication: "« لَا بَأْسَ أَنْ تُغْمِضَهُ الْحَائِضُ وَالْجُنُبُ » (Mālik, par al-Ḥaṭṭāb)." },
+      { q: "Que fait-on beaucoup, au chevet du mourant ?", choix: ["On parle d'argent", "On mange", "On invoque pour lui", "On se dispute sur le linceul"], bonne: 2, explication: "« وَكَثْرَةُ الدُّعَاءِ لَهُ وَلِلْحَاضِرِينَ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "219" },
+    alertes: [
+      "Texte : al-Dasūqī (21604/413) porte « لِدَفْعِ الْتِفَاتَاتٍ » ; lu « الْفَتَّانَاتِ », les tentateurs, d'après la même page plus loin et ʿUlaysh (n° 1393).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 414 (Shamela 21604, page 413) ; témoins : al-Kharashī et al-ʿAdawī (91/475–476) ; al-Mawwāq (21611/762) ; ʿUlaysh (21614/480) ; at-Tawḍīḥ (14442/620–622)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-33",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 33,
+    titre: "Dire près de lui l'attestation de foi",
+    titre_ar: "وَتَلْقِينُهُ الشَّهَادَةَ",
+    objectif: "Savoir aider un mourant à finir sur l'attestation de foi.",
+    matn: "وَتَلْقِينُهُ الشَّهَادَةَ",
+    regle_pratique: "Il est recommandé de dire doucement près du mourant : « Il n'y a de dieu qu'Allah, et Mouḥammad est le messager d'Allah », sans lui ordonner de le répéter ; s'il le dit, on se tait, sauf s'il parle ensuite d'autre chose.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "S'il ne répond pas, on ne s'inquiète pas et l'on n'insiste pas (al-Ḥaṭṭāb)."
+    },
+    explication: "Ce geste s'appelle تَلْقِين (talqîn) : dire une parole pour que l'autre la reprenne. Le but est que l'attestation de foi, شَهَادَة (chahâda), soit sa dernière parole. Comment faire ? Une seule personne parle, d'une voix calme. Elle ne dit pas « Répète ! », elle dit la phrase, tout simplement. Un silence, puis elle recommence. S'il la dit, c'est fini : on ne le fatigue plus. S'il ajoute « j'ai soif », on la redit plus tard. Et s'il ne répond pas ? Il voit peut-être ce que nous ne voyons pas. Al-Qarāfī rassure : celui qui perd la parole ou la conscience meurt avec la foi qu'il avait.",
+    aqwal: [
+      { auteur: "Ibn al-Fākihānī (par al-Ḥaṭṭāb)", avis: "Ce qui est voulu, ce sont les deux attestations ensemble.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "On le lui redit, une fois après l'autre.", statut: "non_precise" },
+      { auteur: "Al-Madkhal (par al-Ḥaṭṭāb)", avis: "Si l'on est plusieurs, chacun à son tour, jamais tous ensemble : cela le gênerait.", statut: "non_precise" },
+      { auteur: "Al-Qarāfī (par al-Ḥaṭṭāb)", avis: "Celui qui ne peut plus parler ni penser meurt croyant, s'il l'était.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَيُقَالُ بِحَضْرَتِهِ أَشْهَدُ أَنْ لَا إلَهَ إلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ وَلَا يُقَالُ لَهُ قُلْ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pourquoi ne pas dire « Répète » ? Il pourrait dire « non » à tout autre chose, et l'on se tromperait sur lui (al-Dasūqī).",
+      "Il vaut mieux que ce ne soit pas un héritier ; sinon, le plus proche (Zarrūq, par al-Ḥaṭṭāb), ou un fils (ʿUlaysh).",
+      "Après l'enterrement : al-Ḥaṭṭāb rapporte que plusieurs savants aiment que l'on rappelle encore l'attestation au défunt, à voix basse, une fois les gens partis ; al-Madkhal appelle innovation de le faire en criant devant tout le monde. ʿIzz ad-Dīn n'en était pas partisan."
+    ],
+    divergences: [
+      "Pour un enfant aussi ? Oui (ar-Risāla ; « rājiḥ » selon al-Dasūqī, « muʿtamad » selon al-ʿAdawī) ; non, dit an-Nawawī, suivi par al-Kharashī."
+    ],
+    exemple: "Au chevet de sa grand-mère, Ilyas dit tout bas : « Lâ ilâha illa Llâh, Mouḥammadoun rasoûlou Llâh. » Un moment plus tard, elle remue les lèvres et le dit. Ilyas se tait. Sa tante veut recommencer ; il lui fait signe que c'est bien ainsi.",
+    erreurs_frequentes: [
+      "Répéter sans arrêt, à plusieurs, autour du mourant.",
+      "Croire qu'il a perdu la foi parce qu'il n'a pas répondu."
+    ],
+    termes: [
+      { ar: "تَلْقِين", translit: "talqîn", def: "Dire l'attestation de foi près du mourant pour qu'il la reprenne." },
+      { ar: "شَهَادَة", translit: "chahâda", def: "Attestation de foi : il n'y a de dieu qu'Allah, et Mouḥammad est Son messager." },
+      { ar: "مُحْتَضَر", translit: "mouhtadar", def: "Mourant : celui chez qui les signes de la mort sont apparus." }
+    ],
+    quiz: [
+      { q: "Comment dit-on l'attestation près du mourant ?", choix: ["On la dit doucement, sans rien lui ordonner", "On lui crie : « Répète ! »", "On l'écrit sur un papier", "On la chante à plusieurs"], bonne: 0, explication: "« وَلَا يُقَالُ لَهُ قُلْ » (al-Dardīr)." },
+      { q: "Mise en situation : la grand-mère d'Ilyas vient de dire l'attestation. Que fait-il ?", choix: ["Il la fait répéter dix fois", "Il appelle toute la famille pour l'entendre", "Il lui pose des questions", "Il se tait"], bonne: 3, explication: "« لِأَنَّ الْمَقْصُودَ أَنْ يَكُونَ آخِرَ كَلَامِهِ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
+      { q: "Et si, ensuite, elle demande de l'eau ?", choix: ["On ne lui donne rien", "C'est trop tard", "On redira l'attestation, doucement", "On lui reproche d'avoir parlé"], bonne: 2, explication: "« وَإِذَا قَالَهَا مَرَّةً ثُمَّ تَكَلَّمَ أُعِيدَ تَلْقِينُهُ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
+      { q: "Un croyant perd conscience et meurt sans avoir rien dit. Que dit al-Qarāfī ?", choix: ["On ne prie pas sur lui", "Il est mort croyant", "Il a perdu la foi", "On ne peut rien en dire"], bonne: 1, explication: "« مَاتَ مُؤْمِنًا » (al-Qarāfī, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "219-220" },
+    alertes: [
+      "Texte : al-Kharashī (91/476) porte « وَيَنْبَغِي أَنْ لَا يُلَقِّنَهُ غَيْرُ وَارِثِهِ », sens renversé ; lu sans « لَا », d'après Zarrūq chez al-Ḥaṭṭāb (n° 1394).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 414 (Shamela 21604, page 413) ; témoins : al-Kharashī et al-ʿAdawī (91/476) ; al-Mawwāq (21611/762–763) ; ʿUlaysh (21614/480) ; at-Tawḍīḥ (14442/621)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-34",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 34,
+    titre: "Lui fermer les yeux",
+    titre_ar: "وَتَغْمِيضُهُ",
+    objectif: "Savoir quand et comment fermer les yeux d'un défunt.",
+    matn: "وَتَغْمِيضُهُ",
+    regle_pratique: "Dès que l'on est sûr que la personne est morte, et pas avant, il est recommandé de lui fermer doucement les yeux.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le faire avant la mort est déconseillé : cela pourrait l'effrayer (al-Dasūqī)."
+    },
+    explication: "C'est le premier geste après la mort. Le Prophète ﷺ entra chez Aboû Salama, dont le regard était resté fixe, et il lui ferma les yeux. On le fait pour lui garder un beau visage. Mais il faut être certain qu'il est mort. Al-Ḥaṭṭāb rapporte quatre signes : le souffle s'est arrêté, le regard s'est figé, les lèvres se sont écartées et ne se rejoignent plus, les pieds sont retombés. On peut dire en même temps : « Au nom d'Allah, et selon la religion du messager d'Allah. Ô Allah, facilite-lui son affaire, adoucis-lui sa mort, rends-le heureux de Te rencontrer, et fais que ce vers quoi il part soit meilleur que ce qu'il a quitté. »",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb, al-Mawwāq)", avis: "On lui ferme les yeux quand il est mort, et l'on invoque pour lui.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (par Ibn Yūnus, cité par al-Mawwāq)", avis: "Fermer les yeux est une sunna.", statut: "qawl" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "La femme qui a ses règles et le jounoub peuvent le faire.", statut: "non_precise" },
+      { auteur: "Yūsuf ibn ʿUmar (par al-Ḥaṭṭāb)", avis: "On ne le fait qu'une fois les quatre signes réunis.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « إذَا قَضَى أَيْ تَحَقَّقَ خُرُوجُ رُوحِهِ شَرْطٌ فِي الْأَمْرَيْنِ قَبْلَهُ » (al-Dardīr).",
+    tarjih_hattab: "Bahrām tirait des mots de l'invocation que l'on ferme les yeux avant la mort ; al-Ḥaṭṭāb le contredit : c'est après, et « adoucis-lui sa mort » parle de ce qui vient ensuite.",
+    tanbihat: [
+      "Celui qui s'en charge est le plus doux de ses proches (al-ʿAdawī).",
+      "Les yeux restent ouverts : al-Ḥaṭṭāb rapporte de Sufyān ath-Thawrī que deux personnes tirent légèrement, l'une par le bras, l'autre par les gros orteils, et que les yeux se ferment."
+    ],
+    divergences: [
+      "Recommandé (Khalīl, al-Dardīr) ou sunna (avis cité par Ibn Yūnus).",
+      "Avant ou après la mort ? Après (al-Ḥaṭṭāb, al-Dardīr, at-Tawḍīḥ) ; Bahrām avait compris autrement un passage d'Ibn Abī Zayd."
+    ],
+    exemple: "Le médecin confirme le décès. Hugo, converti depuis peu, s'approche de son ami et lui ferme les yeux du bout des doigts. Il ne connaît pas l'invocation en arabe. Il dit en français : « Ô Allah, facilite-lui ce qui l'attend. »",
+    erreurs_frequentes: [
+      "Fermer les yeux d'une personne qui respire encore.",
+      "Laisser les yeux ouverts en pensant que cela n'a pas d'importance."
+    ],
+    termes: [
+      { ar: "تَغْمِيض", translit: "taghmîd", def: "Le fait de fermer les yeux du défunt." },
+      { ar: "إِحْدَاد", translit: "ihdâd", def: "Fixité du regard : ici, le moment où les yeux du mourant se figent vers le haut." }
+    ],
+    quiz: [
+      { q: "Quand ferme-t-on les yeux ?", choix: ["Dès que la personne s'endort", "Une heure avant", "Quand la mort est certaine", "Après l'enterrement"], bonne: 2, explication: "« إذَا قَضَى » (Khalīl) ; « تَحَقَّقَ خُرُوجُ رُوحِهِ » (al-Dardīr)." },
+      { q: "Pourquoi ce geste ?", choix: ["Pour lui garder un beau visage", "Pour qu'il ne voie rien", "Pour cacher ses larmes", "Pour éloigner les visiteurs"], bonne: 0, explication: "« لِمَا فِي فَتْحِ عَيْنَيْهِ مِنْ قُبْحِ الْمَنْظَرِ » (al-Dardīr)." },
+      { q: "Lequel de ces signes de la mort al-Ḥaṭṭāb rapporte-t-il ?", choix: ["Des mains froides", "L'arrêt du souffle", "Un visage pâle", "Un sommeil profond"], bonne: 1, explication: "« إذَا انْقَطَعَ نَفَسُهُ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : l'ami de Hugo respire encore, très faiblement, les yeux ouverts. Un voisin veut les lui fermer. Que lui dites-vous ?", choix: ["Oui, c'est plus paisible", "Oui, si l'on fait vite", "Non, c'est toujours interdit", "Pas encore : il est vivant"], bonne: 3, explication: "« فَيُكْرَهُ فِعْلُ شَيْءٍ مِنْهُمَا قَبْلَ خُرُوجِ رُوحِهِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "220-221" },
+    alertes: [
+      "Texte : at-Tawḍīḥ (14442/622) porte « وعلى وفاة رسول الله » ; lu « وَعَلَى مِلَّةِ رَسُولِ اللَّهِ », la religion, d'après al-Ḥaṭṭāb (n° 1395).",
+      "Texte : Mawāhib (569/771) porte « وَانْحَدَرَ بَصَرُهُ » ; compris « إحْدَادُ بَصَرِهِ », le regard figé, d'après al-Kharashī (n° 1396).",
+      "Les quatre signes viennent du texte ; aujourd'hui, c'est un médecin qui constate le décès.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 414 (Shamela 21604, page 413) ; témoins : al-Kharashī et al-ʿAdawī (91/476) ; al-Mawwāq (21611/763–764) ; ʿUlaysh (21614/481) ; at-Tawḍīḥ (14442/621–622)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-238 */
+  /* FIN-UNITE-239 */
 ]);
