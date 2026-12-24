@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 51 — v51.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 51 — v51.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-21 (les funérailles).
@@ -9,7 +9,11 @@
    v51.1 : unité 251 — sal-01-21-91 à -92f, fin du martyr, corps incomplet, morts mêlés, enfant né sans crier (Mawāhib, t. 2,
            p. 249–250 ; al-Dardīr / al-Dasūqī, t. 1, p. 426–427) (2026-12-24) ; n° 1469 à 1476 ;
            témoins : al-Kharashī et al-ʿAdawī (91/494–496), al-Mawwāq (21611/797–799), ʿUlaysh (21614/508–514),
-           at-Tawḍīḥ (14442/645–651). */
+           at-Tawḍīḥ (14442/645–651).
+   v51.2 : unité 252 — sal-01-21-92g à -96c, prière sur une tombe ou un absent, qui dirige la prière (Mawāhib, t. 2,
+           p. 250–252 ; al-Dardīr / al-Dasūqī, t. 1, p. 427–428) (2026-12-24) ; n° 1477 à 1483 ;
+           témoins : al-Kharashī et al-ʿAdawī (91/496–498), al-Mawwāq (21611/797, 799–802), ʿUlaysh (21614/514–518),
+           at-Tawḍīḥ (14442/652, 662–663) ; fiche -92 : le terme « وَلِيّ » (défini ailleurs pour l'enfant) devient « وَلِيُّ الْمَيِّتِ ». */
 App.data.ajouterFiches([
   /* Unité 250 — sal-01-21-85 à -90 : fin des actes déconseillés, la tombe, début du martyr */
   {
@@ -585,7 +589,7 @@ App.data.ajouterFiches([
     termes: [
       { ar: "كَفَن", translit: "kafan", def: "Linceul : les étoffes dans lesquelles on enveloppe le défunt." },
       { ar: "شَهِيد", translit: "chahîd", def: "Martyr : mort au combat contre l'ennemi, ou personne à qui le même mérite est promis (noyé, victime d'une épidémie…)." },
-      { ar: "وَلِيّ", translit: "waliyy", def: "Tuteur : le père, ou celui qui a la charge de l'enfant ; c'est lui qui ordonne la prière." }
+      { ar: "وَلِيُّ الْمَيِّتِ", translit: "waliyyou l-mayyit", def: "Le proche parent du défunt à qui revient, en premier, ce qui le concerne après sa mort." }
     ],
     quiz: [
       { q: "Dans quoi enterre-t-on le martyr mort au combat ?", choix: ["Dans un linceul de soie", "Dans cinq étoffes neuves", "Dans un drapeau", "Dans les vêtements qu'il portait"], bonne: 3, explication: "« وَدُفِنَ بِثِيَابِهِ إنْ سَتَرَتْهُ »." },
@@ -875,6 +879,426 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 427 (Shamela 21604, page 426) ; témoins : al-Kharashī et al-ʿAdawī (91/496) ; al-Mawwāq (21611/799) ; ʿUlaysh (21614/513–514) ; at-Tawḍīḥ (14442/650–651)."
     ],
     verification: "verifie"
+  },
+  /* Unité 252 — sal-01-21-92g à -96c : prière sur une tombe ou un absent, qui dirige la prière */
+  {
+    id: "sal-01-21-92g",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 92,
+    titre: "On lave son sang, on l'enveloppe d'un tissu et on l'enterre",
+    titre_ar: "وَغُسِلَ دَمُهُ وَلُفَّ بِخِرْقَةٍ وَوُورِيَ",
+    objectif: "Savoir quels gestes accomplir pour un enfant né sans vie.",
+    matn: "وَغُسِلَ دَمُهُ وَلُفَّ بِخِرْقَةٍ وَوُورِيَ",
+    regle_pratique: "Pour un enfant né sans avoir crié, on nettoie le sang, on l'enveloppe d'un tissu et on l'enterre.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "L'envelopper et l'enterrer sont obligatoires ; nettoyer le sang est recommandé, d'après al-ʿAdawī et al-Kharashī."
+    },
+    explication: "Les fiches 84c et 92f ont dit ce que l'on ne fait pas : ni lavage rituel, ni prière. Voici ce que l'on fait, en trois gestes. On nettoie le sang avec de l'eau. ʿAlī ibn Ziyād le rapporte de Mālik, qui précise : ce n'est pas le lavage d'un défunt. Il n'y a donc ni nombre, ni ordre à suivre. Puis on enveloppe le corps dans un simple tissu, خِرْقَة (khirqa). Enfin, on l'enterre. Ces deux derniers gestes sont un devoir. Pour le sang, les commentateurs hésitent. Al-Ujhūrī penche pour l'obligation. Al-ʿAdawī, que cite al-Dasūqī, le dit recommandé, et Ibn Ḥabīb va dans ce sens.",
+    aqwal: [
+      { auteur: "Mālik, rapporté par ʿAlī (dans ʿUlaysh)", avis: "On lave le sang de l'enfant, mais non comme on lave un défunt.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par ʿUlaysh)", avis: "Il n'y a pas de mal à laver le sang et à l'envelopper d'un tissu.", statut: "non_precise" },
+      { auteur: "Al-Ujhūrī (par ʿUlaysh)", avis: "Nettoyer le sang serait plutôt obligatoire.", statut: "qawl" },
+      { auteur: "Al-ʿAdawī", avis: "Nettoyer le sang est recommandé, à ce qu'il semble.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : l'envelopper et l'enterrer, « وُجُوبًا فِيهِمَا » (al-Dardīr) ; nettoyer le sang, « الظَّاهِرُ أَنَّهُ مُسْتَحَبٌّ » (al-ʿAdawī, par al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On demanda à Mālik si l'on peut réutiliser l'endroit où un tel enfant est enterré. Il n'aimait pas cela, même si la règle des tombes ne s'y applique pas (par ʿUlaysh)."
+    ],
+    divergences: [
+      "Nettoyer le sang : recommandé (al-Kharashī, al-ʿAdawī), ou obligatoire (al-Ujhūrī)."
+    ],
+    exemple: "À la maternité, l'enfant de Lina n'a pas crié. Une infirmière essuie son visage avec un linge humide. Sa grand-mère a apporté un tissu blanc, doux, qu'elle gardait depuis longtemps. Le lendemain, son père et son oncle l'enterrent. Personne ne leur demande de faire plus, ni moins.",
+    erreurs_frequentes: [
+      "Faire pour lui le lavage complet d'un défunt, avec ses règles.",
+      "Laisser à d'autres le soin du corps en pensant que l'islam ne prévoit rien."
+    ],
+    termes: [
+      { ar: "سِقْط", translit: "siqt", def: "Enfant né sans avoir crié, avant terme ou à terme." },
+      { ar: "خِرْقَة", translit: "khirqa", def: "Linge, chiffon (ici, pour se protéger d'un écoulement)." },
+      { ar: "غَسْلُ الْمَيِّتِ", translit: "ghaslou l-mayyit", def: "Lavage mortuaire : lavage rituel du corps du défunt, fait par un autre que lui." }
+    ],
+    quiz: [
+      { q: "Dans quoi enveloppe-t-on un enfant né sans vie ?", choix: ["Dans cinq étoffes", "Dans un simple tissu", "Dans un vêtement de son père", "Dans rien"], bonne: 1, explication: "« وَلُفَّ بِخِرْقَةٍ وَوُورِيَ »." },
+      { q: "Quels gestes sont obligatoires ?", choix: ["Prier et réciter", "Le parfumer et le nommer", "Le laver trois fois", "L'envelopper et l'enterrer"], bonne: 3, explication: "« وُجُوبًا فِيهِمَا » (al-Dardīr)." },
+      { q: "Nettoyer le sang, est-ce le lavage d'un défunt ?", choix: ["Non, c'est un simple nettoyage", "Oui, avec trois lavages", "Oui, mais sans parfum", "Oui, si l'enfant est né à terme"], bonne: 0, explication: "« يُغْسَلُ الدَّمُ عَنْ السِّقْطِ لَا كَغُسْلِ الْمَيِّتِ » (ʿAlī, par ʿUlaysh)." },
+      { q: "Mise en situation : Lina se demande s'il faut autre chose, après le nettoyage et le tissu. Que lui répond-on ?", choix: ["Qu'il faut une prière", "Qu'il faut un linceul de cinq pièces", "Qu'il reste à l'enterrer", "Qu'il faut attendre trois jours"], bonne: 2, explication: "« وَوُورِيَ » : on l'enterre." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "250" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Texte : al-Dardīr (21604/426) porte « وَلُفَّ بِخِرْقَةٍ وُورِيَ » ; il manque « وَ », d'après al-Kharashī et ʿUlaysh : « وَوُورِيَ » (n° 1477).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 427 (Shamela 21604, page 426) ; témoins : al-Kharashī et al-ʿAdawī (91/496) ; al-Mawwāq (21611/799) ; ʿUlaysh (21614/514–515, 518)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-93",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 93,
+    titre: "On ne prie pas sur une tombe, sauf si le défunt a été enterré sans prière, ni sur un absent",
+    titre_ar: "وَلَا يُصَلَّى عَلَى قَبْرٍ إلَّا أَنْ يُدْفَنَ بِغَيْرِهَا وَلَا غَائِبٍ",
+    objectif: "Savoir si l'on peut prier sur une tombe ou sur un défunt absent.",
+    matn: "وَلَا يُصَلَّى عَلَى قَبْرٍ إلَّا أَنْ يُدْفَنَ بِغَيْرِهَا وَلَا غَائِبٍ",
+    regle_pratique: "Il est déconseillé de prier la prière des morts sur la tombe d'un défunt qui l'a déjà reçue, ou sur un défunt absent ; mais si on l'a enterré sans prière, on doit prier pour lui.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Enterré sans prière : on le sort pour prier si le corps ne risque pas d'être altéré ; sinon, on prie sur la tombe, tant que l'on pense qu'il en reste quelque chose (al-Dardīr)."
+    },
+    explication: "Trois cas. Le défunt a déjà eu sa prière : on ne la refait pas sur sa tombe. Mālik connaissait le hadith qui en parle, mais il disait que l'usage de Médine ne le suivait pas. Le défunt a été enterré sans prière : elle reste due. Al-Dardīr demande de le sortir si c'est encore possible sans dommage ; sinon, on prie devant la tombe. Le défunt est loin, ou son corps a disparu en mer : pas de prière de l'absent, صَلَاةُ الْغَائِبِ (salâtou l-ghâ'ib). Et le Négus, pour qui le Prophète ﷺ pria depuis Médine ? L'école y voit un cas propre au Prophète ﷺ. Ibn al-ʿArabī répondait qu'il faudrait une preuve. Rien n'empêche, dans tous les cas, d'invoquer pour le défunt.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par ʿUlaysh)", avis: "Celui qui arrive après la prière ne prie plus, ni sur le défunt, ni sur sa tombe.", statut: "mashhur" },
+      { auteur: "Ibn al-Qaṣṣār, d'après Mālik (par at-Tawḍīḥ)", avis: "On peut prier sur la tombe si peu de temps a passé ; au plus, un mois.", statut: "shadh" },
+      { auteur: "Ibn al-Qāsim et Ibn Wahb (par al-Ḥaṭṭāb)", avis: "Enterré sans prière et trop tard pour le sortir : on prie sur sa tombe.", statut: "non_precise" },
+      { auteur: "Saḥnūn et Ashhab (par al-Ḥaṭṭāb)", avis: "Dans ce cas, on ne prie pas sur sa tombe.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par at-Tawḍīḥ)", avis: "On prie sur celui qui s'est noyé ou qu'une bête a dévoré.", statut: "qawl" },
+      { auteur: "Ibn ʿAbd al-Barr (par ʿUlaysh)", avis: "Prier sur une tombe ou sur un absent est permis : rien ne l'interdit.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « أَيْ يُكْرَهُ عَلَى الْأَوْجُهِ » ; enterré sans prière, « فَيُصَلَّى عَلَى الْقَبْرِ وُجُوبًا وَلَا يُخْرَجُ إنْ خِيفَ عَلَيْهِ التَّغَيُّرُ وَإِلَّا أُخْرِجَ عَلَى الْمُعْتَمَدِ » (al-Dardīr) ; l'absent, « أَيْ يُكْرَهُ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb rappelle l'autre lecture de Mālik, dans al-Mabsūṭ : pour celui qui fut enterré sans prière, on invoque, puis l'on repart.",
+      "Ne pas confondre avec la fiche 23b : là, une prière a été faite, avec un défaut découvert après l'enterrement."
+    ],
+    divergences: [
+      "Prier sur un absent : déconseillé (al-Dardīr, al-Dasūqī, ʿIyāḍ) ; interdit (ash-Shabrakhītī, par al-ʿAdawī) ; permis (Ibn ʿAbd al-Barr) ; Ibn Ḥabīb le fait pour le noyé.",
+      "Prier sur la tombe de celui qui a eu sa prière : déconseillé (al-Dardīr, al-Bannānī) ; interdit (al-Kharashī)."
+    ],
+    exemple: "Le grand-père d'Amine est mort au pays. On a prié sur lui là-bas, puis on l'a enterré. Amine voudrait organiser une prière à la mosquée de son quartier. L'imam, malikite, lui propose autre chose : réunir la famille et faire ensemble des invocations.",
+    erreurs_frequentes: [
+      "Croire que l'on ne peut plus rien pour un proche mort au loin : l'invocation reste ouverte.",
+      "Traiter d'ignorants ceux qui font la prière de l'absent : même dans l'école, de grands savants la permettent."
+    ],
+    termes: [
+      { ar: "صَلَاةُ الْغَائِبِ", translit: "salâtou l-ghâ'ib", def: "Prière des morts faite pour un défunt dont le corps n'est pas là." },
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." },
+      { ar: "قَبْر", translit: "qabr", def: "Tombe." }
+    ],
+    quiz: [
+      { q: "Un défunt a reçu la prière des morts. La refait-on sur sa tombe ?", choix: ["Non, c'est déconseillé", "Oui, chaque vendredi", "Oui, c'est obligatoire", "Oui, pendant un an"], bonne: 0, explication: "« وَلَا يُصَلَّى عَلَى قَبْرٍ إلَّا أَنْ يُدْفَنَ بِغَيْرِهَا »." },
+      { q: "Un défunt a été enterré sans aucune prière. Que fait-on ?", choix: ["Il est trop tard", "On jeûne à sa place", "On doit prier pour lui", "On prie seulement la nuit"], bonne: 2, explication: "« فَيُصَلَّى عَلَى الْقَبْرِ وُجُوبًا » (al-Dardīr), s'il est trop tard pour le sortir." },
+      { q: "Comment l'école explique-t-elle la prière du Prophète ﷺ sur le Négus ?", choix: ["Comme une erreur de récit", "Comme un cas propre au Prophète ﷺ", "Comme une règle pour tous", "Comme une prière du vendredi"], bonne: 1, explication: "« فَذَاكَ مِنْ خُصُوصِيَّاتِهِ » (al-Dasūqī) ; Ibn al-ʿArabī le discute." },
+      { q: "Mise en situation : Amine apprend la mort de son grand-père, déjà enterré au pays. Que lui propose l'imam malikite ?", choix: ["De faire la prière de l'absent chaque soir", "De ne rien faire", "D'attendre un an", "De faire des invocations pour lui"], bonne: 3, explication: "« وَلَا يُصَلَّى عَلَى غَائِبٍ » : « أَيْ يُكْرَهُ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "250-251" },
+    alertes: [
+      "Les invocations proposées dans l'exemple sont de nous ; ces passages ne parlent que de la prière des morts.",
+      "Texte : Mawāhib (569/801) cite la Risāla avec « وَرُوِيَ: فَإِنَّهُ » ; lu « وَوُورِيَ », « et qu'on l'a recouvert », d'après al-Mawwāq (21611/799) (n° 1478).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 427 (Shamela 21604, page 426) ; témoins : al-Kharashī et al-ʿAdawī (91/496–497) ; al-Mawwāq (21611/797, 799) ; ʿUlaysh (21614/515–516) ; at-Tawḍīḥ (14442/652)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-93b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 93,
+    titre: "On ne répète pas cette prière",
+    titre_ar: "وَلَا تُكَرَّرُ",
+    objectif: "Savoir dans quel cas on refait la prière des morts, avant l'enterrement.",
+    matn: "وَلَا تُكَرَّرُ",
+    regle_pratique: "On ne refait pas la prière des morts quand elle a été faite en groupe avec un imam ; si elle a été faite par une personne seule, ou par plusieurs sans imam, il est recommandé de la refaire en groupe.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Refaire la prière hors de ce cas est déconseillé (al-Dasūqī, ʿUlaysh)."
+    },
+    explication: "Khalīl a déjà donné cette règle à la fiche 84. Pourquoi la répéter ? Al-Dardīr le dit simplement : c'est un doublon. D'autres ont cherché une différence. Al-Ḥaṭṭāb cite leur explication et la juge forcée. ʿUlaysh en profite pour tout ranger en quatre cas. La première prière avait un imam : on ne la refait pas, ni en groupe, ni seul. C'est deux cas. La première n'avait pas d'imam : la refaire sans imam est déconseillé ; la refaire en groupe, avec un imam, est recommandé. Trois fois non, une fois oui. L'idée est toujours la même : on cherche une bonne prière en groupe, et non plusieurs prières.",
+    aqwal: [
+      { auteur: "Avis le plus répandu (par ʿUlaysh)", avis: "Après une prière avec imam, on ne refait rien ; après une prière sans imam, on la refait en groupe.", statut: "mashhur" },
+      { auteur: "Ibn ʿAbd al-Barr et, dans le même sens, Ibn al-ʿArabī (par ʿUlaysh)", avis: "Refaire la prière est permis : c'est une bonne action, et rien ne l'interdit.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « أَيْ يُكْرَهُ ذَلِكَ إذَا كَانَ صُلِّيَ عَلَيْهِ أَوَّلًا جَمَاعَةً وَإِلَّا نُدِبَ إعَادَتُهَا جَمَاعَةً » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui arrive quand la prière est finie peut accompagner le défunt et invoquer pour lui ; il ne la refait pas (d'après al-Mudawwana, par ʿUlaysh, pour la prière)."
+    ],
+    divergences: [
+      "Refaire une prière déjà faite avec un imam : déconseillé (avis le plus répandu), ou permis (Ibn ʿAbd al-Barr, Ibn al-ʿArabī)."
+    ],
+    exemple: "Trois cousins arrivent de loin, dix minutes après la prière. L'un propose d'en faire une autre, à trois. Leur tante les arrête doucement : l'imam a prié avec toute la mosquée. Ils portent le brancard, suivent le convoi et invoquent pour leur oncle près de la tombe.",
+    erreurs_frequentes: [
+      "Refaire la prière à chaque arrivée d'un nouveau groupe.",
+      "Se contenter de la prière d'une seule personne quand un groupe peut encore se former."
+    ],
+    termes: [
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." },
+      { ar: "تَكْرَار", translit: "takrâr", def: "Répétition ; ici, refaire la prière des morts pour un même défunt." },
+      { ar: "أَفْذَاذ", translit: "afdhâdh", def: "Ceux qui prient chacun seul, sans imam." }
+    ],
+    quiz: [
+      { q: "Une prière a été faite avec un imam. La refait-on ?", choix: ["Oui, pour les retardataires", "Oui, avec un autre imam", "Non, c'est déconseillé", "Oui, une fois par famille"], bonne: 2, explication: "« فَإِنْ كَانَتْ الْأُولَى بِإِمَامٍ كُرِهَتْ الْإِعَادَةُ مُطْلَقًا » (ʿUlaysh)." },
+      { q: "Dans combien des quatre cas de ʿUlaysh refaire la prière est-il recommandé ?", choix: ["Aucun", "Un seul", "Deux", "Les quatre"], bonne: 1, explication: "« تُكْرَهُ الْإِعَادَةُ فِي ثَلَاثٍ وَتُنْدَبُ فِي وَاحِدَةٍ » (ʿUlaysh)." },
+      { q: "Mise en situation : un homme a prié seul sur un voisin ; dix personnes arrivent avant l'enterrement. Que font-elles ?", choix: ["Elles prient chacune de leur côté", "Elles ne prient pas", "Elles attendent le lendemain", "Elles prient en groupe, avec un imam"], bonne: 3, explication: "« وَإِلَّا نُدِبَ إعَادَتُهَا جَمَاعَةً » (al-Dasūqī)." },
+      { q: "Pourquoi Khalīl répète-t-il cette règle, d'après al-Dardīr ?", choix: ["C'est un simple doublon", "Pour la rendre obligatoire", "Pour parler des femmes", "Pour corriger Mālik"], bonne: 0, explication: "« وَهَذَا مُكَرَّرٌ مَعَ قَوْلِهِ وَتَكْرَارُهَا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "251" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 427 (Shamela 21604, page 426) ; témoins : Mawāhib, t. 2, p. 240 (569/790) ; al-Kharashī et al-ʿAdawī (91/497) ; ʿUlaysh (21614/516)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-94",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 94,
+    titre: "Qui dirige la prière : d'abord celui que le défunt a désigné en espérant du bien de lui",
+    titre_ar: "وَالْأَوْلَى بِالصَّلَاةِ وَصِيٌّ رُجِيَ خَيْرُهُ",
+    objectif: "Savoir qui passe en premier pour diriger la prière des morts.",
+    matn: "وَالْأَوْلَى بِالصَّلَاةِ وَصِيٌّ رُجِيَ خَيْرُهُ",
+    regle_pratique: "Pour diriger la prière, celui que le défunt a désigné passe avant tous les autres, s'il l'a choisi pour sa piété et non pour blesser sa famille.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "C'est un droit que l'on peut faire valoir (al-ʿAdawī). Le passage ne dit pas que la prière serait nulle si un autre la dirigeait."
+    },
+    explication: "On peut dire de son vivant : « Je souhaite que ce soit lui qui prie sur moi. » Ce وَصِيّ (wasiyy) passe avant la famille, et même avant le chef des musulmans. C'est un droit du défunt, dit al-Lakhmī : il sait mieux que personne qui il voudrait voir intercéder pour lui. Une condition, pourtant. Le choix doit venir de l'espoir d'un bien. S'il ne vise qu'à humilier un proche avec qui l'on était fâché, on ne le suit pas, et c'est ce proche qui dirige. Sauf si lui-même n'inspire pas confiance : on craindrait qu'il prie du bout des lèvres. Alors l'homme désigné garde sa place. Al-Dasūqī le résume : l'imam est le pilier de la prière.",
+    aqwal: [
+      { auteur: "Mālik, al-ʿUtbiyya (par al-Lakhmī, dans al-Ḥaṭṭāb)", avis: "Celui qui est désigné passe d'abord, sauf si l'on sait que le défunt l'a fait par hostilité envers son proche.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par al-Mawwāq)", avis: "L'homme désigné passe avant le calife, et le calife avant le proche parent.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Si le proche parent est connu pour sa piété, je le ferais passer avant l'homme désigné, même sans hostilité, pour ne pas lui faire honte.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَالْأَوْلَى أَيْ الْأَحَقُّ بِالصَّلَاةِ عَلَى الْمَيِّتِ إمَامٌ وَصِيٌّ أَوْصَاهُ بِالصَّلَاةِ عَلَيْهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Les gens ont toujours choisi, pour leurs morts, des hommes de bien, parmi les Compagnons et ceux qui les ont suivis (at-Tawḍīḥ).",
+      "Le mot ne désigne pas ici celui à qui l'on confie ses biens ou ses enfants, mais celui que l'on a désigné pour la prière (al-Ḥaṭṭāb, al-ʿAdawī)."
+    ],
+    divergences: [
+      "Un proche parent pieux : il passe après l'homme désigné (Khalīl, Mālik), ou avant lui (al-Lakhmī)."
+    ],
+    exemple: "Avant de mourir, Hadj Brahim a dit : « Que mon ami Saïd prie sur moi. » Son fils aîné, qui aurait pu diriger, s'efface aussitôt. « C'est lui qu'il voulait », dit-il. Saïd s'avance, ému, et la famille se range derrière lui.",
+    erreurs_frequentes: [
+      "Ignorer le souhait du défunt parce qu'il n'est pas écrit.",
+      "Désigner quelqu'un dans le seul but de vexer un frère."
+    ],
+    termes: [
+      { ar: "وَصِيّ", translit: "wasiyy", def: "Personne désignée par un mourant ; ici, pour diriger la prière sur lui." },
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." },
+      { ar: "شَفَاعَة", translit: "chafâʿa", def: "Intercession : demander à Allah du bien pour quelqu'un d'autre." },
+      { ar: "وَلِيُّ الْمَيِّتِ", translit: "waliyyou l-mayyit", def: "Le proche parent du défunt à qui revient, en premier, ce qui le concerne après sa mort." }
+    ],
+    quiz: [
+      { q: "Qui passe en premier pour diriger la prière ?", choix: ["Le plus riche", "Le voisin", "Le plus jeune fils", "Celui que le défunt a désigné"], bonne: 3, explication: "« وَالْأَوْلَى بِالصَّلَاةِ وَصِيٌّ رُجِيَ خَيْرُهُ »." },
+      { q: "Quelle raison donne al-Lakhmī ?", choix: ["C'est un droit du défunt", "C'est plus rapide", "C'est moins cher", "La famille est triste"], bonne: 0, explication: "« لِأَنَّ ذَلِكَ مِنْ حَقِّ الْمَيِّتِ » (al-Lakhmī, par al-Ḥaṭṭāb)." },
+      { q: "Quand ne suit-on pas ce choix ?", choix: ["S'il date de plus d'un an", "S'il désigne un ami", "S'il ne vise qu'à blesser un proche", "S'il a été dit devant deux témoins"], bonne: 2, explication: "« فَلَا تَجُوزُ وَصِيَّتُهُ بِذَلِكَ » (Mālik, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Hadj Brahim avait demandé son ami Saïd. Son fils est présent. Qui dirige ?", choix: ["Le fils, dans tous les cas", "Saïd", "Personne", "Les deux, l'un après l'autre"], bonne: 1, explication: "« كَانَ الْمُوصَى إلَيْهِ أَوْلَى » (al-Lakhmī, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "251" },
+    alertes: [
+      "Le champ « hukm » n'a pas de case pour un droit de priorité. « wajib » suit al-ʿAdawī : ce droit s'impose, il n'est pas seulement recommandé.",
+      "Texte : Mawāhib (569/801) porte « وَإِنَّمَا أَرَادَ أَنْ يَقْبِضَهُ » ; lu « أَنْ يُغِيظَهُ », « le vexer », lecture proposée d'après al-Dasūqī et ʿUlaysh, qui parlent de « إغَاظَة » (n° 1479).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 427–428 (Shamela 21604, pages 426–427) ; témoins : al-Kharashī et al-ʿAdawī (91/497) ; al-Mawwāq (21611/800–801) ; ʿUlaysh (21614/516) ; at-Tawḍīḥ (14442/662)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-95",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 95,
+    titre: "Puis le calife, mais non son délégué, sauf s'il est aussi chargé du sermon du vendredi",
+    titre_ar: "ثُمَّ الْخَلِيفَةُ لَا فَرْعُهُ إلَّا مَعَ الْخُطْبَةِ",
+    objectif: "Connaître la place de l'autorité publique et de l'imam du vendredi dans cette prière.",
+    matn: "ثُمَّ الْخَلِيفَةُ لَا فَرْعُهُ إلَّا مَعَ الْخُطْبَةِ",
+    regle_pratique: "Dans le droit classique, si le défunt n'a désigné personne, le calife passe avant la famille ; son délégué, seulement s'il est à la fois chargé d'un pouvoir et du sermon du vendredi.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne dit pas que la prière serait nulle si un autre la dirigeait."
+    },
+    explication: "Khalīl décrit une société gouvernée par un calife, le chef des musulmans. Il passe avant la famille. At-Tawḍīḥ s'appuie sur un hadith : on ne dirige pas la prière à la place d'un homme là où il a autorité. Et ses délégués, un gouverneur, un juge, un chef de police ? Ils n'ont ce droit que s'ils réunissent deux charges : un pouvoir et le sermon, خُطْبَة (khoutba), avec sa prière. Une seule des deux ne suffit pas. La règle garde un intérêt pour aujourd'hui. Celui qui fait le sermon sans exercer de pouvoir public n'a pas, d'après Ibn al-Qāsim et Mālik, de priorité sur la famille. C'est elle qui choisit, et elle peut bien sûr lui confier la prière.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, d'après Mālik, al-Mudawwana (par Ibn Rushd, dans al-Ḥaṭṭāb)", avis: "Le délégué passe avant la famille s'il a un pouvoir et, en plus, le sermon et la prière.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par Ibn Ḥabīb, dans al-Ḥaṭṭāb)", avis: "Celui qui a le sermon et la prière passe avant la famille, même sans pouvoir ; Ibn Rushd ne trouve pas ce texte chez lui.", statut: "qawl" },
+      { auteur: "Ibn Wahb (sens apparent, par Ibn Rushd, dans al-Ḥaṭṭāb)", avis: "Le juge passe avant la famille, même s'il n'est pas chargé de la prière.", statut: "qawl" },
+      { auteur: "Muṭarrif et Ibn al-Mājishūn (par al-Ḥaṭṭāb)", avis: "Aucun d'eux n'a ce droit, sauf le chef à qui l'on doit obéissance.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « ثُمَّ إنْ لَمْ يَكُنْ وَصِيٌّ فَالْأَوْلَى الْخَلِيفَةُ لَا فَرْعُهُ أَيْ نَائِبُهُ فِي الْحُكْمِ », « إلَّا أَنْ يُوَلِّيَهُ حُكْمًا مَعَ الْخُطْبَةِ لِلْجُمُعَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn ʿAbd al-Salām distingue selon le lieu : là où ce délégué dirige la prière, il passe devant ; ailleurs, au cimetière par exemple, la famille garde son droit (par at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb, d'après Ibn Rushd, compte quatre avis sur les délégués : ceux de la liste ci-dessus."
+    ],
+    exemple: "La famille Benali arrive à la mosquée avec le défunt. L'imam du vendredi demande : « Votre père a-t-il désigné quelqu'un ? » Non. « Alors c'est à vous de choisir. » Le fils aîné préfère lui confier la prière, et l'imam accepte.",
+    erreurs_frequentes: [
+      "Croire que l'imam de la mosquée dirige de droit, même contre l'avis de la famille.",
+      "Se disputer la place d'imam devant le défunt."
+    ],
+    termes: [
+      { ar: "الْخَلِيفَةُ الْحَاكِمُ", translit: "al-khalîfatou l-hâkim", def: "Le calife, chef des musulmans ; ici aussi celui qui le représente pour le pouvoir et la prière." },
+      { ar: "خُطْبَة", translit: "khoutba", def: "Sermon ; celui du vendredi précède la prière du vendredi, et pendant ce temps la surérogatoire est interdite." },
+      { ar: "وَلِيُّ الْمَيِّتِ", translit: "waliyyou l-mayyit", def: "Le proche parent du défunt à qui revient, en premier, ce qui le concerne après sa mort." }
+    ],
+    quiz: [
+      { q: "Dans le texte, qui passe après la personne désignée ?", choix: ["Le calife", "Le voisin", "Le médecin", "Le plus jeune parent"], bonne: 0, explication: "« ثُمَّ الْخَلِيفَةُ »." },
+      { q: "Quand le délégué du calife a-t-il ce droit ?", choix: ["Toujours", "S'il a un pouvoir et le sermon", "S'il est de la famille du calife", "S'il est le plus âgé"], bonne: 1, explication: "« لَا فَرْعُهُ إلَّا مَعَ الْخُطْبَةِ »." },
+      { q: "Un homme chargé de la prière et du sermon, sans pouvoir public, passe-t-il avant la famille ?", choix: ["Oui, d'après tous", "Oui, le vendredi seulement", "Oui, s'il est âgé", "Non, d'après Mālik et Ibn al-Qāsim"], bonne: 3, explication: "« دُونَ الْحُكْمِ فَلَا حَقَّ لَهُ فِي الصَّلَاةِ عَلَى الْجَنَائِزِ » (Ibn Rushd, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le défunt n'a désigné personne ; l'imam du quartier attend. Que fait la famille ?", choix: ["Elle doit lui céder la place", "Elle doit repartir", "Elle choisit, et peut lui confier la prière", "Elle prie sans imam"], bonne: 2, explication: "« ثُمَّ أَقْرَبُ الْعَصَبَةِ » : le droit revient à la famille (fiche 96)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "251-252" },
+    alertes: [
+      "Le champ « hukm » n'a pas de case pour un droit de priorité ; « wajib » suit la fiche 94.",
+      "Le lien avec l'imam de mosquée d'aujourd'hui est de nous : il applique le cas de celui qui a le sermon sans le pouvoir.",
+      "Texte : Mawāhib (569/801) porte « إذَا كَانَ وَلِيُّهُ سُلْطَانَ الْحُكْمِ » ; lu « إلَيْهِ سُلْطَانُ الْحُكْمِ », « s'il a en main le pouvoir de juger », lecture proposée d'après le sens (n° 1480).",
+      "Texte : Mawāhib (569/802) porte, dans le désordre, « وَالصَّلَاةُ عَلَيْهِمَا جَمِيعًا بِمَنْزِلَتِهِ فِي أَنَّهُ أَحَقُّ فَوَكِيلُهُ مِنْ الْأَوْلِيَاءِ » ; lu d'après al-Mawwāq (21611/801) : « فَوَكِيلُهُ عَلَيْهِمَا جَمِيعًا بِمَنْزِلَتِهِ » (n° 1481).",
+      "Texte : Mawāhib (569/802) porte « سِوَى الْأَمِيرِ الْمُؤْمِنِ » ; at-Tawḍīḥ (14442/662), « سوى الأمير », suivi ici (n° 1482).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 427–428 (Shamela 21604, pages 426–427) ; témoins : al-Kharashī et al-ʿAdawī (91/497) ; al-Mawwāq (21611/800–802) ; ʿUlaysh (21614/516) ; at-Tawḍīḥ (14442/662–663)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-96",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 96,
+    titre: "Puis le plus proche parent par les hommes",
+    titre_ar: "ثُمَّ أَقْرَبُ الْعَصَبَةِ",
+    objectif: "Connaître l'ordre des proches parents pour diriger la prière.",
+    matn: "ثُمَّ أَقْرَبُ الْعَصَبَةِ",
+    regle_pratique: "Dans la famille, le droit de diriger la prière revient au plus proche parent par les hommes : le fils, puis le petit-fils, le père, le frère, le neveu, le grand-père, l'oncle paternel et le cousin.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui a ce droit peut le céder. Le passage ne dit pas que la prière serait nulle si un autre la dirigeait."
+    },
+    explication: "Sans personne désignée, la prière revient à la famille. Khalīl parle de la عَصَبَة (ʿasaba), les parents par les hommes. L'ordre est celui que l'on suit pour le mariage : d'abord le fils et ses descendants, ensuite le père, puis le frère et ses fils, le grand-père, l'oncle paternel et ses fils. Le mari n'entre pas dans cette liste, remarque al-Dasūqī. Avoir le droit n'oblige pas à l'exercer. Al-Ḥaṭṭāb rapporte un conseil d'al-Lakhmī : il est bon que le fils laisse passer son père, son frère ou son grand-père, comme on le fait dans les autres prières. Celui qui a la priorité peut même la donner à quelqu'un d'extérieur à la famille, d'après Ibn Ḥabīb.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Fils, petit-fils, père, frère, neveu, grand-père, oncle, cousin, comme pour le mariage.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par Ibn Hārūn, dans al-Ḥaṭṭāb)", avis: "Il est recommandé que le fils laisse passer son père, son frère et son grand-père.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Celui qui a la priorité peut la donner à qui il veut, même à un étranger à la famille.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd al-Ḥakam (par al-Mawwāq)", avis: "Il ne le peut pas : le parent suivant garde son mot à dire.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « ثُمَّ أَقْرَبُ الْعَصَبَةِ فَيُقَدَّمُ ابْنٌ فَابْنُهُ فَأَبٌ فَأَخٌ فَابْنُهُ فَجَدٌّ فَعَمٌّ فَابْنُهُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un cas du passé : le fils est esclave. As-Sulaymāniyya le fait passer après les hommes libres ; Ibn Muḥriz répond qu'il a plus de droit qu'eux à prier sur son propre père (par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Céder sa place à un étranger alors qu'un autre parent s'y oppose : permis (Ibn Ḥabīb), ou non (Ibn ʿAbd al-Ḥakam). Pour Ibn al-Mājishūn, al-Mawwāq et at-Tawḍīḥ rapportent des avis opposés."
+    ],
+    exemple: "Le défunt laisse un fils de vingt ans, un frère, et son vieux père. Le droit revient au fils. Il s'approche de son grand-père et lui prend la main : « C'est à toi. » Le vieil homme s'avance devant son enfant, et tous prient derrière lui.",
+    erreurs_frequentes: [
+      "Croire que le mari dirige de droit la prière sur sa femme.",
+      "Penser que celui qui a la priorité est obligé de diriger lui-même."
+    ],
+    termes: [
+      { ar: "عَصَبَة", translit: "ʿasaba", def: "Les parents par les hommes : fils, père, frères, oncles paternels et leurs fils." },
+      { ar: "وَلِيُّ الْمَيِّتِ", translit: "waliyyou l-mayyit", def: "Le proche parent du défunt à qui revient, en premier, ce qui le concerne après sa mort." }
+    ],
+    quiz: [
+      { q: "Qui passe en premier dans la famille ?", choix: ["Le mari", "Le fils", "L'oncle maternel", "Le gendre"], bonne: 1, explication: "« فَيُقَدَّمُ ابْنٌ فَابْنُهُ فَأَبٌ » (al-Dardīr)." },
+      { q: "Le mari a-t-il ce droit pour sa femme, en tant que mari ?", choix: ["Oui, avant le fils", "Oui, après le fils", "Non", "Oui, s'ils ont des enfants"], bonne: 2, explication: "« وَلَا مَدْخَلَ لِلزَّوْجِ » (al-Dasūqī)." },
+      { q: "Que conseille al-Lakhmī au fils ?", choix: ["De laisser passer son père ou son grand-père", "De refuser toute aide", "De prier après les autres", "De tirer au sort"], bonne: 0, explication: "« أَنْ يُقَدِّمَ ابْنُ الْمَيِّتِ أَبَاهُ وَأَخَاهُ وَجَدَّهُ » (par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le fils du défunt se sent incapable de diriger. D'après Ibn Ḥabīb, que peut-il faire ?", choix: ["Rien, il doit diriger", "Reporter la prière", "Prier seul", "Donner sa place à qui il veut"], bonne: 3, explication: "« لَهُ أَنْ يَحْمِلَهُ لِمَنْ يَشَاءُ » (par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "252" },
+    alertes: [
+      "Le champ « hukm » n'a pas de case pour un droit de priorité ; « wajib » suit la fiche 94.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 428 (Shamela 21604, page 427) ; témoins : al-Kharashī et al-ʿAdawī (91/497–498) ; al-Mawwāq (21611/802) ; ʿUlaysh (21614/517) ; at-Tawḍīḥ (14442/663)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-96b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 96,
+    titre: "S'il y en a plusieurs, le plus méritant, même s'il est le parent d'une défunte",
+    titre_ar: "وَأَفْضَلُ وَلِيٍّ وَلَوْ وَلِيَّ امْرَأَةٍ",
+    objectif: "Savoir départager plusieurs parents de même rang.",
+    matn: "وَأَفْضَلُ وَلِيٍّ وَلَوْ وَلِيَّ امْرَأَةٍ",
+    regle_pratique: "Entre parents de même rang, ou quand on prie sur plusieurs défunts à la fois, c'est le parent le plus méritant qui dirige, même s'il est le parent d'une défunte et l'autre celui d'un défunt.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "À mérite égal, on regarde le caractère, puis l'on tire au sort (Ibn Rushd, par al-Mawwāq)."
+    },
+    explication: "Trois frères ont le même droit. Ou bien un homme et une femme sont morts le même jour, et chacun a un parent prêt à diriger. Qui passe ? Le plus méritant : celui qui connaît le mieux le fiqh ou le hadith, et les autres qualités que l'on demande à un imam. On ne regarde pas si le défunt est un homme ou une femme. C'est la réponse de Mālik à Ibn al-Qāsim. Ibn al-Mājishūn préférait le parent de l'homme. Il s'appuyait sur Ḥusayn, qui fit avancer ʿAbd Allāh ibn ʿUmar pour prier sur sa sœur Umm Kulthūm et sur Zayd, le fils de celle-ci. Ibn Rushd n'est pas convaincu : Ḥusayn a pu le faire par respect pour son âge et son mérite.",
+    aqwal: [
+      { auteur: "Mālik, rapporté par Ibn al-Qāsim (par al-Mawwāq)", avis: "On ne regarde ni le parent de l'homme, ni celui de la femme, mais le mérite et l'âge.", statut: "non_precise" },
+      { auteur: "Ibn al-Mājishūn (par al-Mawwāq)", avis: "Le parent de l'homme a plus de droit que celui de la femme.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "À égalité de savoir, de mérite et d'âge, on prend celui qui a le meilleur caractère ; puis l'on tire au sort.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « قُدِّمَ أَفْضَلُ وَلِيٍّ بِزِيَادَةِ فِقْهٍ أَوْ حَدِيثٍ أَوْ غَيْرِهِمَا وَلَوْ كَانَ الْأَفْضَلُ وَلِيَّ امْرَأَةٍ » (al-Dardīr). L'avis d'Ibn al-Mājishūn est « ضَعِيفٌ » (al-ʿAdawī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Entre un père et un fils, ou un oncle et son neveu, venus chacun pour un défunt, il est recommandé de laisser passer le père ou l'oncle, même s'il est moins savant (al-Kharashī, al-ʿAdawī)."
+    ],
+    divergences: [
+      "Un homme et une femme sur qui l'on prie ensemble : le parent le plus méritant (Mālik), ou le parent de l'homme (Ibn al-Mājishūn)."
+    ],
+    exemple: "Un accident a emporté un homme et sa voisine. On prie sur eux en même temps. Le frère de la voisine enseigne le Coran ; celui de l'homme reconnaît qu'il récite mal. « Avancez, dit-il. Vous êtes mieux placé que moi. » Et il se range au premier rang.",
+    erreurs_frequentes: [
+      "Choisir d'office le parent du défunt homme.",
+      "Se quereller au lieu de laisser passer le plus savant, ou de tirer au sort."
+    ],
+    termes: [
+      { ar: "عَصَبَة", translit: "ʿasaba", def: "Les parents par les hommes : fils, père, frères, oncles paternels et leurs fils." },
+      { ar: "وَلِيُّ الْمَيِّتِ", translit: "waliyyou l-mayyit", def: "Le proche parent du défunt à qui revient, en premier, ce qui le concerne après sa mort." }
+    ],
+    quiz: [
+      { q: "Trois frères du défunt ont le même rang. Qui dirige ?", choix: ["Le plus riche", "Le premier arrivé", "Le plus méritant", "Le plus grand"], bonne: 2, explication: "« قُدِّمَ أَفْضَلُ وَلِيٍّ » (al-Dardīr)." },
+      { q: "Et s'ils sont égaux en tout ?", choix: ["On tire au sort", "Personne ne dirige", "Les trois dirigent ensemble", "On fait trois prières"], bonne: 0, explication: "« أُقْرِعَ بَيْنَهُمْ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "Mise en situation : on prie sur un homme et une femme ; le frère de la femme est plus savant. Qui passe ?", choix: ["Le frère de l'homme", "Celui qui paie les frais", "Aucun des deux", "Le frère de la femme"], bonne: 3, explication: "« وَلَوْ وَلِيَّ امْرَأَةٍ »." },
+      { q: "Quelle qualité Ibn Rushd regarde-t-il à égalité de savoir, de mérite et d'âge ?", choix: ["La belle voix", "Le bon caractère", "La force", "La richesse"], bonne: 1, explication: "« فَأَحْسَنُهُمْ خُلُقًا » (Ibn Rushd, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "252" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Le champ « hukm » n'a pas de case pour un droit de priorité ; « wajib » suit la fiche 94.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 428 (Shamela 21604, page 427) ; témoins : al-Kharashī et al-ʿAdawī (91/497–498) ; al-Mawwāq (21611/802) ; ʿUlaysh (21614/517)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-96c",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 96,
+    titre: "En l'absence d'hommes, les femmes prient toutes en même temps, chacune pour soi",
+    titre_ar: "وَصَلَّى النِّسَاءُ دُفْعَةً وَصُحِّحَ تَرَتُّبُهُنَّ",
+    objectif: "Savoir comment prient les femmes quand aucun homme n'est là.",
+    matn: "وَصَلَّى النِّسَاءُ دُفْعَةً وَصُحِّحَ تَرَتُّبُهُنَّ",
+    regle_pratique: "S'il n'y a que des femmes auprès du défunt, elles prient toutes en même temps, chacune pour soi, sans que l'une d'elles dirige.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Une fois qu'elles ont fini, il est déconseillé à une retardataire de prier à son tour (al-Dardīr)."
+    },
+    explication: "Un voyage, un lieu isolé : un homme meurt, et seules des femmes l'entourent. La prière n'attend pas. Elles prient. Mais comment ? D'après la Mudawwana, chacune prie pour elle-même, أَفْذَاذ (afdhâdh), sans imam. Elles commencent ensemble ; peu importe que l'une dise ses takbīr ou son salut avant une autre. Khalīl signale un autre avis, préféré par Ibn al-Ḥājib : l'une après l'autre. Al-Dardīr le dit faible, pour une raison que l'on connaît : ce serait répéter la prière. At-Tawḍīḥ ajoute que cela retarderait l'enterrement, alors qu'il faut le hâter. Ashhab, lui, voulait qu'une femme les dirige. S'il arrive ensuite des hommes avant l'enterrement, il est recommandé de refaire la prière en groupe.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, al-Mudawwana (par al-Mawwāq)", avis: "Elles prient chacune pour soi, et aucune ne dirige les autres.", statut: "non_precise" },
+      { auteur: "Ibn Lubāba (par al-Mawwāq)", avis: "Chacune pour soi, en une seule fois ; sinon, on répéterait la prière.", statut: "non_precise" },
+      { auteur: "Al-Qābisī, d'après un récit ancien, et Ibn al-Ḥājib (par al-Mawwāq)", avis: "L'une après l'autre.", statut: "qawl" },
+      { auteur: "Ashhab (par al-Lakhmī, dans at-Tawḍīḥ)", avis: "Elles prient en groupe, derrière l'une d'elles.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَصَلَّى النِّسَاءُ عَلَى الْجِنَازَةِ عِنْدَ عَدَمِ الرِّجَالِ دُفْعَةً أَفْذَاذًا » ; l'autre avis, « وَضُعِّفَ بِأَنَّهُ تَكْرَارٌ لِلصَّلَاةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Quand des hommes arrivent après elles, refaire la prière en groupe est recommandé (al-ʿAdawī).",
+      "L'autre avis n'interdit pas de prier ensemble : il permet les deux manières (al-Dasūqī)."
+    ],
+    divergences: [
+      "Toutes en même temps (Ibn Lubāba, Khalīl dans at-Tawḍīḥ, al-Dardīr), ou l'une après l'autre (al-Qābisī, Ibn al-Ḥājib).",
+      "Chacune pour soi (Ibn al-Qāsim), ou derrière l'une d'elles (Ashhab)."
+    ],
+    exemple: "En montagne, loin de tout, un vieil homme s'éteint chez ses filles. Il faut l'enterrer avant la nuit, et aucun homme ne peut venir. Les trois sœurs se tiennent côte à côte. Chacune dit ses quatre takbīr et prie pour son père, à son rythme.",
+    erreurs_frequentes: [
+      "Croire que, sans homme, le défunt n'a pas droit à la prière.",
+      "Attendre des heures l'arrivée d'un homme, au risque que le corps s'altère."
+    ],
+    termes: [
+      { ar: "أَفْذَاذ", translit: "afdhâdh", def: "Ceux qui prient chacun seul, sans imam." },
+      { ar: "دُفْعَةً وَاحِدَةً", translit: "doufʿatan wâhida", def: "En une seule fois, toutes en même temps." },
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." }
+    ],
+    quiz: [
+      { q: "Seules des femmes sont présentes. Que font-elles ?", choix: ["Elles l'enterrent sans prière", "Elles attendent un homme", "Elles prient une semaine plus tard", "Elles prient sur le défunt"], bonne: 3, explication: "« وَصَلَّى النِّسَاءُ دُفْعَةً »." },
+      { q: "Comment prient-elles, selon al-Dardīr ?", choix: ["L'une après l'autre", "En même temps, chacune pour soi", "Derrière la plus âgée", "En silence, sans takbīr"], bonne: 1, explication: "« دُفْعَةً أَفْذَاذًا » (al-Dardīr)." },
+      { q: "Mise en situation : une des sœurs dit ses takbīr plus vite que les autres. Est-ce un problème ?", choix: ["Non", "Oui, elle recommence", "Oui, toutes recommencent", "Oui, elle doit saluer en premier"], bonne: 0, explication: "« وَلَا يُنْظَرُ لِسَبْقِ بَعْضِهِنَّ بَعْضًا بِالتَّكْبِيرِ أَوْ السَّلَامِ » (al-Dardīr)." },
+      { q: "Pourquoi l'avis « l'une après l'autre » est-il jugé faible ?", choix: ["Il est trop récent", "Il fatigue les femmes", "Il revient à répéter la prière", "Il demande un imam"], bonne: 2, explication: "« وَضُعِّفَ بِأَنَّهُ تَكْرَارٌ لِلصَّلَاةِ وَهُوَ مَكْرُوهٌ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "252" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Texte : al-Mawwāq (21611/802) nomme le rapporteur suivi par al-Qābisī « الْعَسَّالِ » ; ʿUlaysh (21614/517), « الْغَسَّالِ ». Rien ici ne permet de choisir : il n'est pas nommé dans la fiche (n° 1483).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 428 (Shamela 21604, page 427) ; témoins : al-Kharashī et al-ʿAdawī (91/498) ; al-Mawwāq (21611/802) ; ʿUlaysh (21614/517) ; at-Tawḍīḥ (14442/663)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-251 */
+  /* FIN-UNITE-252 */
 ]);

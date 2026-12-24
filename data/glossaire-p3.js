@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.50
+/* Données — Glossaire, partie 3 — v2.51
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -214,7 +214,8 @@
    v2.47 : 2 termes de l’unité 248 (sal-01-21-80 à -83) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.48 : 3 termes de l’unité 249 (sal-01-21-84 à -84h) ; « عَيْب » (déjà défini, autre emploi) et les autres termes, déjà définis, restent dans les fiches seulement.
    v2.49 : 8 termes de l’unité 250 (sal-01-21-85 à -90).
-   v2.50 : 4 termes de l’unité 251 (sal-01-21-91 à -92f) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.50 : 4 termes de l’unité 251 (sal-01-21-91 à -92f) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.51 : 6 termes de l’unité 252 (sal-01-21-92g à -96c) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1107,6 +1108,13 @@ App.data.ajouterTermes([
   { ar: "مَغْمُور", translit: "maghmoûr", def: "Blessé que l'agonie tient déjà : il ne mange pas, ne boit pas et ne parle pas jusqu'à sa mort." },
   { ar: "دِرْع", translit: "dirʿ", def: "Cotte de mailles ; par extension, ce que l'on porte pour se protéger au combat." },
   { ar: "الْجُلّ", translit: "al-joull", def: "La plus grande part ; ici, les deux tiers du corps." },
-  { ar: "اِسْتِهْلَال", translit: "istihlâl", def: "Le cri du nouveau-né à la naissance, premier signe certain de vie." }
+  { ar: "اِسْتِهْلَال", translit: "istihlâl", def: "Le cri du nouveau-né à la naissance, premier signe certain de vie." },
+  /* Unité 252 */
+  { ar: "صَلَاةُ الْغَائِبِ", translit: "salâtou l-ghâ'ib", def: "Prière des morts faite pour un défunt dont le corps n'est pas là." },
+  { ar: "تَكْرَار", translit: "takrâr", def: "Répétition ; ici, refaire la prière des morts pour un même défunt." },
+  { ar: "وَصِيّ", translit: "wasiyy", def: "Personne désignée par un mourant ; ici, pour diriger la prière sur lui." },
+  { ar: "شَفَاعَة", translit: "chafâʿa", def: "Intercession : demander à Allah du bien pour quelqu'un d'autre." },
+  { ar: "وَلِيُّ الْمَيِّتِ", translit: "waliyyou l-mayyit", def: "Le proche parent du défunt à qui revient, en premier, ce qui le concerne après sa mort." },
+  { ar: "دُفْعَةً وَاحِدَةً", translit: "doufʿatan wâhida", def: "En une seule fois, toutes en même temps." }
 /* FIN-GLOSSAIRE */
 ]);
