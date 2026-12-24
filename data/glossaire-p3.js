@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.18
+/* Données — Glossaire, partie 3 — v2.19
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -182,7 +182,8 @@
    v2.15 : 3 termes de l’unité 205 (sal-01-16-32 à -35) ; « غُسْلُ الْجُمُعَةِ », « فُرْجَة », « اِحْتِبَاء », « إِقَامَة », « مُحْدِث », « رُعَاف », « ذِكْر », « خِلَافُ الْأَوْلَى », « تَأْمِين », « تَعَوُّذ », déjà définis, restent dans les fiches seulement.
    v2.16 : 4 termes de l’unité 206 (sal-01-16-35b à -38b) ; « تَشْمِيتُ الْعَاطِسِ », « جَنَابَة », « تَحِيَّةُ الْمَسْجِدِ », « شَابَّة », « مُتَجَالَّة », déjà définis, restent dans les fiches seulement.
    v2.17 : 2 termes de l’unité 207 (sal-01-16-39 à -43) ; « زَوَال », « حَصْبَاء », « لَاغٍ », « خُطْبَة », « رَحْبَة », « ذَرِيعَة », « لَغْو », « إِشَارَة », déjà définis, restent dans les fiches seulement.
-   v2.18 : 10 termes de l’unité 208 (sal-01-16-44 à -49) ; « نَافِلَة », « أَذَان », « قِيمَة », « هِبَة », déjà définis, restent dans les fiches seulement. */
+   v2.18 : 10 termes de l’unité 208 (sal-01-16-44 à -49) ; « نَافِلَة », « أَذَان », « قِيمَة », « هِبَة », déjà définis, restent dans les fiches seulement.
+   v2.19 : 6 termes de l’unité 209 (sal-01-16-49b à -51b) ; « عُذْر », « جُذَام », « بَرَص », « عَوْرَة », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -929,6 +930,13 @@ App.data.ajouterTermes([
   { ar: "فَوَات", translit: "fawât", def: "Le fait qu'un bien ne puisse plus être rendu tel quel : il a augmenté, diminué, ou son cours a changé." },
   { ar: "بَيْعٌ فَاسِدٌ", translit: "bayʿoun fâsid", def: "Vente viciée : on l'annule tant que le bien peut être rendu ; sinon, l'acheteur en doit la valeur." },
   { ar: "نِكَاح", translit: "nikâh", def: "Mariage ; ici, le contrat de mariage." },
-  { ar: "صَدَقَة", translit: "sadaqa", def: "Aumône : don fait pour la récompense de l'au-delà." }
+  { ar: "صَدَقَة", translit: "sadaqa", def: "Aumône : don fait pour la récompense de l'au-delà." },
+  /* Unité 209 */
+  { ar: "وَحَل", translit: "wahal", def: "Boue ; ici, celle qui oblige à retirer ses chaussures." },
+  { ar: "تَمْرِيض", translit: "tamrîd", def: "Soigner un malade, veiller sur lui." },
+  { ar: "إِشْرَاف", translit: "ichrâf", def: "Ici : être sur le point de mourir." },
+  { ar: "خَوْف", translit: "khawf", def: "Crainte ; ici, celle d'un dommage réel pour soi, ses biens, son honneur ou sa religion." },
+  { ar: "مُعْسِر", translit: "mouʿsir", def: "Débiteur qui n'a pas de quoi payer sa dette." },
+  { ar: "قَوَد", translit: "qawad", def: "Talion : peine qui rend au coupable le mal qu'il a fait ; la victime ou ses proches peuvent y renoncer." }
 /* FIN-GLOSSAIRE */
 ]);
