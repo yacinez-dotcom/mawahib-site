@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 44 — v44.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 44 — v44.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : fin du faṣl sal-01-17 (la prière de la peur) et début du faṣl sal-01-18 (la prière des deux fêtes).
@@ -8,7 +8,10 @@
            al-Dhakhīra (1717/819–824).
    v44.1 : unité 217 — sal-01-18-01 à -06b, la prière des deux fêtes : statut, personnes concernées, heure, takbīr (Mawāhib, t. 2,
            p. 189–192 ; al-Dardīr / al-Dasūqī, t. 1, p. 396–397) (2026-12-24) ; n° 1307 à 1309 ; témoins : al-Kharashī et al-ʿAdawī
-           (91/452–454), al-Mawwāq (21611/716–719), ʿUlaysh (21614/447–450), at-Tawḍīḥ (14442/579). */
+           (91/452–454), al-Mawwāq (21611/716–719), ʿUlaysh (21614/447–450), at-Tawḍīḥ (14442/579).
+   v44.2 : unité 218 — sal-01-18-07 à -12b, la prière des deux fêtes : takbīr oubliés, retardataire (Mawāhib, t. 2, p. 192–193 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 397–398) (2026-12-24) ; n° 1310 et 1311 ; témoins : al-Kharashī et al-ʿAdawī (91/454–455),
+           al-Mawwāq (21611/719–721), ʿUlaysh (21614/450–451), at-Tawḍīḥ (14442/579–582). */
 App.data.ajouterFiches([
   /* Unité 215 — sal-01-17-12 à -13 et synthèse : la fin du danger, l'oubli de l'imam, une rakʿa par groupe */
   {
@@ -714,6 +717,368 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 397 (Shamela 21604, page 396) ; témoins : al-Kharashī et al-ʿAdawī (91/454) ; al-Mawwāq (21611/719) ; ʿUlaysh (21614/449–450)."
     ],
     verification: "verifie"
+  },
+  /* Unité 218 — sal-01-18-07 à -12b : la prière des deux fêtes (takbīr oubliés, retardataire) */
+  {
+    id: "sal-01-18-07",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 7,
+    titre: "Takbīr oubliés : on les dit tant que l'on ne s'est pas incliné, avec une prosternation après le salut",
+    titre_ar: "وَكَبَّرَ نَاسِيهِ إنْ لَمْ يَرْكَعْ وَسَجَدَ بَعْدَهُ",
+    objectif: "Savoir réparer l'oubli des takbīr de la fête quand on s'en souvient à temps.",
+    matn: "وَكَبَّرَ نَاسِيهِ إنْ لَمْ يَرْكَعْ وَسَجَدَ بَعْدَهُ",
+    regle_pratique: "Si vous avez oublié tout ou partie des takbīr de la fête et que vous vous en souvenez avant de vous incliner, dites-les, reprenez la récitation, puis faites deux prosternations après le salut ; celui qui suit un imam n'a pas à se prosterner.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Dire ces takbīr oubliés est une sunna ; ne pas refaire la récitation ensuite n'annule pas la prière : « لَمْ تَبْطُلْ صَلَاتُهُ » (al-Dasūqī, d'après al-ʿAdawī)."
+    },
+    explication: "Ces takbīr se disent debout, avant la récitation. On les a oubliés, et l'on a déjà récité ? Tant que l'on ne s'est pas incliné, leur place n'est pas perdue : « لِأَنَّ مَحَلَّهُ الْقِيَامُ وَلَمْ يَفُتْ » (al-Kharashī). On les dit donc, puis on récite de nouveau. Une récitation a été faite en trop : c'est un ajout, et on le répare par سُجُودُ السَّهْوِ (soujoûdou s-sahw) après le salut. Khalīl ne parle pas de la récitation à refaire. Al-Ḥaṭṭāb l'explique : la prosternation qu'il mentionne la suppose. Et il admire sa concision. Celui qui suit un imam n'a pas de récitation à refaire : il n'a donc pas à se prosterner ici.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "L'imam qui oublie ces takbīr dans la première rakʿa, récite, puis s'en souvient avant l'inclinaison, revient en arrière : il les dit, récite et se prosterne après le salut.", statut: "non_precise" },
+      { auteur: "Avis répandu (at-Tawḍīḥ)", avis: "Il se prosterne après le salut.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution par al-Māzarī et al-Lakhmī (at-Tawḍīḥ)", avis: "Il ne se prosterne pas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : il les dit s'il s'en souvient pendant la récitation (al-Dardīr) ou juste après (ʿUlaysh), refait la récitation et se prosterne après le salut (al-Dardīr) ; refaire la récitation est recommandé (al-Dasūqī, d'après al-ʿAdawī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī : celui qui a laissé ces takbīr exprès doit lui aussi les dire puis réciter de nouveau ; mais la prosternation ne lui est pas demandée, puisqu'il n'a pas oublié.",
+      "Quelle récitation est de trop ? La première, dit al-Dasūqī : elle n'était pas à sa place. La seconde, elle, est demandée.",
+      "ʿUlaysh : s'il ne refait pas la récitation, il ne se prosterne pas, et sa prière est valable."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Kharashī, al-Mawwāq et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Bilal dirige la prière de la fête. Après le takbīr d'entrée, il récite aussitôt la Fâtiḥa. Avant de s'incliner, il s'aperçoit de son oubli. Il dit les six takbīr, reprend la Fâtiḥa et la sourate, puis se prosterne deux fois après le salut.",
+    erreurs_frequentes: [
+      "S'incliner en se disant qu'il est trop tard, alors que l'on est encore debout.",
+      "Se prosterner avant le salut : ici, on répare un ajout, donc après."
+    ],
+    termes: [
+      { ar: "سُجُودُ السَّهْوِ", translit: "soujoûdou s-sahw", def: "Prosternation d'oubli : deux prosternations faites pour réparer un oubli dans la prière." },
+      { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." },
+      { ar: "مُؤْتَمّ", translit: "mou'tamm", def: "Celui qui suit un imam dans la prière (même sens que ma'moûm)." }
+    ],
+    quiz: [
+      { q: "Jusqu'à quand peut-on dire les takbīr oubliés ?", choix: ["Tant que l'on ne s'est pas incliné", "Jusqu'à la fin de la Fâtiḥa", "Jusqu'au salut", "Jusqu'à la seconde rakʿa"], bonne: 0, explication: "« إنْ لَمْ يَرْكَعْ »." },
+      { q: "Une fois ces takbīr dits, que fait-on de la récitation ?", choix: ["On la termine à voix basse", "On la laisse telle quelle", "On la refait", "On ne refait que la sourate"], bonne: 2, explication: "« فَإِنَّهُ يُعِيدُ الْقِرَاءَةَ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Bilal dirige la prière. Il a récité, puis s'est souvenu des takbīr avant de s'incliner. Il les a dits et a récité de nouveau. Quand se prosterne-t-il ?", choix: ["Avant le salut", "Après le salut", "Jamais", "Tout de suite"], bonne: 1, explication: "« وَيَسْجُدُ بَعْدَ السَّلَامِ » (al-Ḥaṭṭāb)." },
+      { q: "Pourquoi celui qui suit un imam n'a-t-il pas à se prosterner ici ?", choix: ["Il est trop loin", "Il ne peut pas oublier", "Il doit refaire sa prière", "On ne lui demande pas de réciter"], bonne: 3, explication: "« وَالْمُؤْتَمُّ لَا تُطْلَبُ مِنْهُ الْقِرَاءَةُ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "192" },
+    alertes: [
+      "Texte : Mawāhib (569/742) porte « إحْدَى الْمَسْأَلَتَيْنِ لِلسَّائِلِ الَّتِي » ; lecture proposée : « إحْدَى الْمَسَائِلِ الَّتِي », l'un des cas où la simple inclinaison suffit pour qu'il soit trop tard (n° 1310).",
+      "Celui qui n'a oublié qu'une partie des takbīr reprend-il depuis le début ? Al-Ujhūrī pose la question sans y répondre (al-ʿAdawī, 91/454).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 397 (Shamela 21604, page 396) ; témoins : al-Kharashī et al-ʿAdawī (91/454–455) ; al-Mawwāq (21611/719) ; ʿUlaysh (21614/450) ; at-Tawḍīḥ (14442/579–580)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-08",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 8,
+    titre: "Si l'on s'est incliné, on continue ; prosternation avant le salut, sauf pour celui qui suit un imam",
+    titre_ar: "وَإِلَّا تَمَادَى وَسَجَدَ غَيْرُ الْمُؤْتَمِّ قَبْلَهُ",
+    objectif: "Savoir quoi faire quand on se souvient trop tard des takbīr oubliés.",
+    matn: "وَإِلَّا تَمَادَى وَسَجَدَ غَيْرُ الْمُؤْتَمِّ قَبْلَهُ",
+    regle_pratique: "Si vous vous êtes déjà incliné, ne revenez pas en arrière : continuez la prière, puis, si vous êtes imam ou si vous priez seul, faites deux prosternations avant le salut ; si vous suivez un imam, vous n'avez rien à faire.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Revenir de l'inclinaison pour dire ces takbīr annule la prière : c'est l'avis jugé le plus clair (al-Dardīr, al-ʿAdawī) ; ʿUlaysh l'affirme de celui qui revient exprès."
+    },
+    explication: "Dès que l'on s'incline, رُكُوع (roukoûʿ), l'occasion est passée. Il n'est pas nécessaire de s'être relevé. L'inclinaison est un pilier ; ces takbīr sont une sunna. On ne quitte pas un pilier pour une sunna : « لِرُجُوعِهِ مِنْ فَرْضٍ مُجْمَعٍ عَلَيْهِ لِسُنَّةٍ » (ʿUlaysh). Il manque alors quelque chose à la prière. On répare un manque avant le salut. Cela vaut pour l'imam et pour celui qui prie seul, فَذّ (fadhdh). Celui qui suit un imam ne se prosterne pas : l'imam porte cet oubli à sa place.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "L'imam qui ne s'en souvient qu'une fois incliné continue, ne dit pas les takbīr manqués et se prosterne avant le salut.", statut: "non_precise" },
+      { auteur: "An-Nawādir (par al-Ḥaṭṭāb)", avis: "Celui qui oublie une partie de ces takbīr se prosterne avant le salut ; il ne rattrape pas dans une rakʿa les takbīr d'une autre.", statut: "non_precise" },
+      { auteur: "Mālik (al-Lakhmī, par at-Tawḍīḥ)", avis: "Celui qui suit un imam ne se prosterne pas, car l'imam porte cela pour lui.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « تَمَادَى لِفَوَاتِ التَّدَارُكِ », et l'imam comme celui qui prie seul se prosternent avant le salut (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un seul de ces takbīr oublié suffit pour se prosterner, car chacun est une sunna appuyée (ʿUlaysh, al-ʿAdawī). C'est une différence avec les takbīr ordinaires de la prière.",
+      "Al-ʿAdawī : celui qui suit un imam ne se prosterne pas, même s'il a laissé ces takbīr exprès.",
+      "Al-Ḥaṭṭāb : Khalīl aurait pu se passer de préciser « غَيْرُ الْمُؤْتَمِّ », puisque le chapitre de l'oubli le dit déjà."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Samir fait seul la prière de la fête. Incliné dans la seconde rakʿa, il se rend compte qu'il n'a pas dit les cinq takbīr. Il ne se redresse pas pour les dire. Il termine sa prière et se prosterne deux fois avant le salut.",
+    erreurs_frequentes: [
+      "Se redresser de l'inclinaison pour dire les takbīr oubliés.",
+      "Ajouter dans la seconde rakʿa les takbīr manqués dans la première."
+    ],
+    termes: [
+      { ar: "رُكُوع", translit: "roukoûʿ", def: "Inclinaison du buste dans la prière." },
+      { ar: "فَذّ", translit: "fadhdh", def: "Celui qui prie seul, sans groupe." },
+      { ar: "سُنَّةٌ مُؤَكَّدَة", translit: "sounna mou'akkada", def: "Sunna confirmée ; Khalīl distingue la sunna confirmée de celle qui ne l'est pas." },
+      { ar: "سُجُودُ السَّهْوِ", translit: "soujoûdou s-sahw", def: "Prosternation d'oubli : deux prosternations faites pour réparer un oubli dans la prière." }
+    ],
+    quiz: [
+      { q: "À partir de quel moment est-il trop tard pour dire les takbīr oubliés ?", choix: ["À la fin de la Fâtiḥa", "Dès que l'on s'incline", "Dès que l'on se prosterne", "Au début de la sourate"], bonne: 1, explication: "« رَكَعَ أَيْ انْحَنَى » (al-Dardīr)." },
+      { q: "Pourquoi ne revient-on pas de l'inclinaison pour les dire ?", choix: ["Ces takbīr sont déconseillés", "On perdrait trop de temps", "L'imam l'interdit", "On ne quitte pas une obligation pour une sunna"], bonne: 3, explication: "« لِرُجُوعِهِ مِنْ فَرْضٍ مُجْمَعٍ عَلَيْهِ لِسُنَّةٍ » (ʿUlaysh)." },
+      { q: "Mise en situation : Samir prie seul. Incliné, il se souvient qu'il a oublié les takbīr de la seconde rakʿa. Quand se prosterne-t-il ?", choix: ["Avant le salut", "Après le salut", "Il ne se prosterne pas", "Tout de suite"], bonne: 0, explication: "« وَسَجَدَ غَيْرُ الْمُؤْتَمِّ قَبْلَهُ »." },
+      { q: "Un fidèle qui suit l'imam oublie ces takbīr et s'incline avec lui. Que doit-il faire ?", choix: ["Se prosterner avant le salut", "Se prosterner après le salut", "Rien : l'imam porte cet oubli", "Refaire la rakʿa"], bonne: 2, explication: "« لِأَنَّ الْإِمَامَ يَحْمِلُهُ عَنْهُ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "192" },
+    alertes: [
+      "Qualification : « wajib » vise le fait de continuer sans revenir (« وُجُوبًا شَرْطًا », ʿUlaysh), non la prosternation, dont ces passages ne précisent pas le statut.",
+      "Texte : ʿUlaysh (21614/450) porte « وَإِنْ لَمْ يَرْكَعْ بِأَنْ رَكَعَ » ; le « لَمْ » est de trop : la suite et al-Dardīr donnent « بِأَنْ رَكَعَ » (n° 1311).",
+      "At-Tawḍīḥ (14442/580) rapporte deux avis pour celui qui s'en souvient encore incliné ; Khalīl retient ici qu'il est trop tard.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 397 (Shamela 21604, page 396) ; témoins : al-Kharashī et al-ʿAdawī (91/454–455) ; al-Mawwāq (21611/719) ; ʿUlaysh (21614/450)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-09",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 9,
+    titre: "Celui qui arrive pendant la récitation dit les takbīr",
+    titre_ar: "وَمُدْرِكُ الْقِرَاءَةِ يُكَبِّرُ",
+    objectif: "Savoir que faire quand on rejoint l'imam après ses takbīr.",
+    matn: "وَمُدْرِكُ الْقِرَاءَةِ يُكَبِّرُ",
+    regle_pratique: "Si vous arrivez alors que l'imam récite déjà, entrez en prière et dites quand même tous les takbīr de cette rakʿa ; s'il est encore en train de les dire, suivez-le, puis complétez une fois qu'il a fini.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Le retardataire se dit : l'imam a fini ses takbīr, c'est trop tard. Non. Il les dit pendant que l'imam récite. S'il arrive au milieu des takbīr, il dit avec l'imam ceux qui restent. Il attend ensuite que l'imam ait fini, et complète. Il ne glisse pas les siens entre ceux de l'imam. On pourrait objecter que rattraper une chose manquée ne se fait pas tant que l'imam prie. Al-Kharashī répond que c'est peu de chose : « لِخِفَّةِ الْأَمْرِ ». Dans la première rakʿa, cela fait sept takbīr, en comptant celui d'entrée. Si l'imam est déjà incliné, on dit seulement le takbīr d'entrée et on s'incline (Ibn al-Qāsim).",
+    aqwal: [
+      { auteur: "Avis répandu (al-Ḥaṭṭāb, al-Kharashī, at-Tawḍīḥ)", avis: "Il dit les takbīr.", statut: "mashhur" },
+      { auteur: "Ibn Wahb (Ibn al-Ḥājib, par al-Ḥaṭṭāb)", avis: "Il ne dit que le takbīr d'entrée.", statut: "qawl" },
+      { auteur: "Ibn al-Mājishūn (aṭ-Ṭirāz, par al-Ḥaṭṭāb)", avis: "Même avis ; Ibn ʿArafa l'attribue aux deux, ainsi qu'à Ibn ʿAbd al-Ḥakam et Aṣbagh.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "L'avis d'Ibn Wahb est plus clair, car on doit alors écouter la récitation de l'imam.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَمُدْرِكُ الْقِرَاءَةِ مَعَ الْإِمَامِ يُكَبِّرُ » (al-Dardīr) ; il les dit en entier pendant que l'imam récite (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : la divergence est la même dans les deux cas, que l'on ait manqué tous les takbīr ou une partie. Ibn al-Fākihānī, dans son commentaire de la Risāla, ne cite que l'avis contraire."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh retiennent qu'il dit les takbīr."
+    ],
+    exemple: "Nora arrive à la prière de la fête. L'imam récite la Fâtiḥa de la première rakʿa. Elle dit le takbīr d'entrée, puis les six autres à la suite, et écoute la fin de la récitation.",
+    erreurs_frequentes: [
+      "Se taire parce que l'imam a déjà commencé à réciter.",
+      "Glisser les takbīr manqués entre ceux que l'imam est en train de dire."
+    ],
+    termes: [
+      { ar: "مَسْبُوق", translit: "masboûq", def: "Celui qui a rejoint l'imam en retard, après une ou plusieurs rakʿa." },
+      { ar: "تَكْبِيرَةُ الْإِحْرَامِ", translit: "takbîratou l-ihrâm", def: "La takbīr qui fait entrer en prière." }
+    ],
+    quiz: [
+      { q: "Vous arrivez pendant la récitation de l'imam. Que faites-vous des takbīr de la fête ?", choix: ["Vous les laissez", "Vous les dites après le salut", "Vous attendez l'inclinaison", "Vous les dites"], bonne: 3, explication: "« وَمُدْرِكُ الْقِرَاءَةِ يُكَبِّرُ »." },
+      { q: "L'imam en est à son quatrième takbīr quand vous arrivez. Quand dites-vous ceux que vous avez manqués ?", choix: ["Entre les siens", "Quand il a fini les siens", "Après le salut", "Avant même le takbīr d'entrée"], bonne: 1, explication: "« وَلَا يُكَبِّرُ مَا فَاتَهُ فِي خِلَالِ تَكْبِيرِ الْإِمَامِ » (al-Dardīr)." },
+      { q: "Mise en situation : Nora rejoint l'imam pendant la récitation de la première rakʿa. Combien de takbīr dit-elle, celui d'entrée compris ?", choix: ["Un seul", "Cinq", "Sept", "Huit"], bonne: 2, explication: "« يُكَبِّرُ سَبْعًا بِالْإِحْرَامِ » (al-Kharashī)." },
+      { q: "Et si l'imam est déjà incliné ?", choix: ["On dit le takbīr d'entrée et on s'incline", "On dit les sept, puis on s'incline", "On attend la rakʿa suivante", "On les dit une fois incliné"], bonne: 0, explication: "« وَكَبَّرَ وَاحِدَةً وَرَكَعَ وَلَا شَيْءَ عَلَيْهِ » (Ibn al-Qāsim, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "192" },
+    alertes: [
+      "Qualification : « sunna » suit ʿUlaysh (« اسْتِنَانًا »).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 397 (Shamela 21604, page 396) ; témoins : al-Kharashī et al-ʿAdawī (91/455) ; al-Mawwāq (21611/719–720) ; ʿUlaysh (21614/450) ; at-Tawḍīḥ (14442/580–581)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-10",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 10,
+    titre: "Celui qui rejoint la seconde rakʿa en dit cinq",
+    titre_ar: "فَمُدْرِكُ الثَّانِيَةِ يُكَبِّرُ خَمْسًا",
+    objectif: "Savoir combien de takbīr dire quand on rejoint l'imam dans la seconde rakʿa.",
+    matn: "فَمُدْرِكُ الثَّانِيَةِ يُكَبِّرُ خَمْسًا",
+    regle_pratique: "Si vous rejoignez l'imam pendant la récitation de la seconde rakʿa, dites le takbīr d'entrée, puis cinq takbīr.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Le retardataire entre en prière au moment où l'imam fait sa seconde rakʿa. Pour lui, est-ce la première ou la dernière ? Tout dépend de cette question, dit al-Lakhmī. Si ce qu'il prie avec l'imam est la fin de sa prière, il dit cinq takbīr, comme on le fait dans la seconde rakʿa. Il en dira sept dans celle qu'il rattrape. Si c'est le début, c'est l'inverse : sept maintenant, cinq ensuite. Khalīl retient le premier avis. Ces cinq takbīr s'ajoutent au takbīr d'entrée : « غَيْرَ الْإِحْرَامِ » (al-Dardīr). Quant au takbīr du lever, il tombe pour lui (al-Kharashī).",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (Ibn ʿArafa, par al-Ḥaṭṭāb ; at-Tawḍīḥ)", avis: "Cinq dans la seconde rakʿa, sept dans celle qu'il rattrape.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (al-Jawāhir, par al-Ḥaṭṭāb)", avis: "Cinq sans compter celui d'entrée, puis six dans la rakʿa rattrapée : le septième est celui d'entrée, déjà dit.", statut: "qawl" },
+      { auteur: "Ibn Wahb (par al-Ḥaṭṭāb)", avis: "Il n'en dit qu'un.", statut: "qawl" },
+      { auteur: "Avis rapporté par al-Lakhmī", avis: "S'il s'agit du début de sa prière : sept, puis cinq dans la rakʿa rattrapée.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « يُكَبِّرُ خَمْسًا غَيْرَ الْإِحْرَامِ » (al-Dardīr), car ce qu'il prie avec l'imam est la fin de sa prière (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb relève d'abord que, d'après l'apparence des textes, le takbīr d'entrée ferait partie des cinq. Il conclut à l'inverse : ce takbīr n'est pas compté, « وَهَذَا هُوَ الظَّاهِرُ ». Sinon il n'en resterait que quatre, ce que personne n'a dit.",
+    tanbihat: [
+      "On ne sait pas si l'imam est dans la première ou la seconde rakʿa ? Al-Ḥaṭṭāb n'a trouvé aucun texte : « لَمْ أَرَ فِيهِ نَصًّا ». Al-Ujhūrī propose, par اِحْتِيَاط (ihtiyât), précaution, d'en dire sept avec celui d'entrée. S'il apparaît que c'était la seconde, on rattrape la première avec six, sans compter celui du lever.",
+      "Al-Laqānī, dans le même cas : il interroge d'un geste ceux qui prient. S'ils lui font comprendre, il agit d'après cela ; sinon, il fait comme al-Ujhūrī (al-Dasūqī, ʿUlaysh)."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb arrive à la même règle qu'al-Dardīr : cinq, en plus du takbīr d'entrée."
+    ],
+    exemple: "Malik arrive quand l'imam récite. D'un geste, il demande où l'on en est ; un fidèle lui montre deux doigts : c'est la seconde rakʿa. Malik dit le takbīr d'entrée, puis cinq autres, et suit l'imam.",
+    erreurs_frequentes: [
+      "Compter le takbīr d'entrée parmi les cinq.",
+      "Dire les sept de la première rakʿa parce que l'on vient d'arriver."
+    ],
+    termes: [
+      { ar: "مَسْبُوق", translit: "masboûq", def: "Celui qui a rejoint l'imam en retard, après une ou plusieurs rakʿa." },
+      { ar: "اِحْتِيَاط", translit: "ihtiyât", def: "Précaution : agir de façon à être quitte quelle que soit la réalité." },
+      { ar: "تَكْبِيرَةُ الْإِحْرَامِ", translit: "takbîratou l-ihrâm", def: "La takbīr qui fait entrer en prière." }
+    ],
+    quiz: [
+      { q: "Vous rejoignez l'imam pendant la récitation de la seconde rakʿa. Combien de takbīr dites-vous après celui d'entrée ?", choix: ["Sept", "Six", "Cinq", "Quatre"], bonne: 2, explication: "« يُكَبِّرُ خَمْسًا غَيْرَ الْإِحْرَامِ » (al-Dardīr)." },
+      { q: "Sur quoi repose ce nombre ?", choix: ["Ce que l'on prie avec l'imam est la fin de notre prière", "Ce que l'on prie avec l'imam est le début de notre prière", "L'imam porte les autres takbīr", "On est en retard, donc on en dit moins"], bonne: 0, explication: "« بِنَاءً عَلَى أَنَّ مَا أَدْرَكَ آخِرُ صَلَاتِهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : Malik arrive pendant la récitation, sans savoir dans quelle rakʿa est l'imam, et personne ne peut le renseigner. Que lui propose al-Ujhūrī ?", choix: ["Ne rien dire", "Dire seulement celui d'entrée", "Quitter la prière et la recommencer", "Dire sept takbīr, celui d'entrée compris"], bonne: 3, explication: "« يُكَبِّرُ سَبْعًا بِالْإِحْرَامِ احْتِيَاطًا »." },
+      { q: "Pourquoi al-Ḥaṭṭāb refuse-t-il de compter le takbīr d'entrée parmi les cinq ?", choix: ["Le takbīr d'entrée se dit à voix basse", "Il n'en resterait que quatre, ce que personne n'a dit", "Khalīl l'a écrit clairement", "L'imam n'en dit que quatre"], bonne: 1, explication: "« أَرْبَعَ تَكْبِيرَاتٍ فَقَطْ وَلَمْ يَقُلْ بِهِ أَحَدٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "192-193" },
+    alertes: [
+      "Texte : « يُكَبِّرُ سِتًّا », rapporté d'Ibn Ḥabīb pour la seconde rakʿa, compte le takbīr d'entrée ; al-Jawāhir le dit clairement : « خَمْسًا غَيْرَ الْإِحْرَامِ » (569/743).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 397–398 (Shamela 21604, pages 396–397) ; témoins : al-Kharashī et al-ʿAdawī (91/455) ; al-Mawwāq (21611/720) ; ʿUlaysh (21614/450–451) ; at-Tawḍīḥ (14442/581)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-11",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 11,
+    titre: "Puis sept, avec celui du lever, dans la rakʿa qu'il rattrape",
+    titre_ar: "ثُمَّ سَبْعًا بِالْقِيَامِ",
+    objectif: "Savoir rattraper la première rakʿa quand on n'a prié que la seconde avec l'imam.",
+    matn: "ثُمَّ سَبْعًا بِالْقِيَامِ",
+    regle_pratique: "Après le salut de l'imam, levez-vous pour la rakʿa manquée et dites-y sept takbīr : celui du lever, puis six.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Le retardataire a prié la seconde rakʿa avec l'imam. Il lui reste la première. Il la fait comme elle se fait : avec sept takbīr. Mais il a déjà dit le takbīr d'entrée en arrivant. Le premier des sept est donc تَكْبِيرَةُ الْقِيَامِ (takbîratou l-qiyâm), le takbīr du lever. Ce point a étonné les commentateurs. Dans les autres prières, celui qui n'a prié qu'une rakʿa avec l'imam se lève sans takbīr. Al-Ḥaṭṭāb le note : « هَذَا خِلَافُ أَصْلِهِ فِي صَلَاةِ الْفَرِيضَةِ ». Al-Dardīr répond que cette règle suit un autre avis, pour lequel le retardataire se lève toujours avec un takbīr. Une règle retenue peut reposer sur un avis moins fort, ajoute al-Dasūqī.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (at-Tawḍīḥ, al-Dardīr)", avis: "Sept takbīr dans la rakʿa rattrapée, celui du lever compris.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, par ʿĪsā (al-Mawwāq)", avis: "Six seulement : il se lève sans takbīr, comme dans les autres prières.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb ; at-Tawḍīḥ)", avis: "Six ; le septième est le takbīr d'entrée, déjà dit.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « سَبْعًا بِالْقِيَامِ » (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : l'avis selon lequel le retardataire se lève toujours avec un takbīr n'est pas entièrement faible. Zarrūq rapporte que son maître al-Qawrī le donnait en fatwa aux gens, pour qu'ils ne s'embrouillent pas.",
+      "Al-ʿAdawī donne une autre réponse : avec ce takbīr du lever, le retardataire atteint le nombre de takbīr d'une prière de quatre rakʿa ; celui qu'il a dit pour s'asseoir ne compte pas, car il suivait l'imam."
+    ],
+    divergences: [
+      "At-Tawḍīḥ juge plus clair l'avis d'Ibn Ḥabīb, six sans celui du lever : « وَهُوَ الْأَظْهَرُ » (14442/581). Dans le Mukhtaṣar, Khalīl a retenu l'autre, que suivent al-Dardīr et al-Dasūqī."
+    ],
+    exemple: "Malik a rejoint l'imam dans la seconde rakʿa. Après le salut, il se lève en disant « Allâhou akbar », puis le dit encore six fois. Il récite la Fâtiḥa et une sourate, et termine sa prière.",
+    erreurs_frequentes: [
+      "Dire sept takbīr en plus de celui du lever.",
+      "Rattraper avec cinq takbīr, comme si la rakʿa manquée était la seconde."
+    ],
+    termes: [
+      { ar: "تَكْبِيرَةُ الْقِيَامِ", translit: "takbîratou l-qiyâm", def: "Le takbīr du lever : celui que l'on dit en se levant pour une nouvelle rakʿa." },
+      { ar: "مَسْبُوق", translit: "masboûq", def: "Celui qui a rejoint l'imam en retard, après une ou plusieurs rakʿa." }
+    ],
+    quiz: [
+      { q: "Combien de takbīr dit-on dans cette rakʿa rattrapée, celui du lever compris ?", choix: ["Cinq", "Six", "Huit", "Sept"], bonne: 3, explication: "« سَبْعًا بِالْقِيَامِ »." },
+      { q: "Pourquoi cette règle a-t-elle étonné les commentateurs ?", choix: ["On ne rattrape jamais une rakʿa", "Le salut de l'imam met fin à la prière de tous", "Dans les autres prières, on se lèverait alors sans takbīr", "Les takbīr sont réservés à l'imam"], bonne: 2, explication: "« هَذَا خِلَافُ أَصْلِهِ فِي صَلَاةِ الْفَرِيضَةِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Malik n'a prié que la seconde rakʿa. L'imam a salué. Malik se lève en disant un takbīr. Combien lui en reste-t-il à dire avant de réciter ?", choix: ["Six", "Sept", "Quatre", "Aucun"], bonne: 0, explication: "Sept en comptant celui du lever, qu'il vient de dire." },
+      { q: "Pourquoi al-Qawrī demandait-il aux gens de se lever toujours avec un takbīr ?", choix: ["Pour que l'imam les entende", "Pour qu'ils ne s'embrouillent pas", "Pour allonger la prière", "Pour remplacer le takbīr d'entrée"], bonne: 1, explication: "« لِئَلَّا يَخْلِطُوا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "193" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 397–398 (Shamela 21604, pages 396–397) ; témoins : al-Kharashī et al-ʿAdawī (91/455) ; al-Mawwāq (21611/720–721) ; ʿUlaysh (21614/451) ; at-Tawḍīḥ (14442/581)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-12",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 12,
+    titre: "Celui qui a manqué les deux rakʿa rattrape la première avec six takbīr",
+    titre_ar: "وَإِنْ فَاتَتْ قَضَى الْأُولَى بِسِتٍّ",
+    objectif: "Savoir que faire quand on rejoint l'imam après la dernière inclinaison.",
+    matn: "وَإِنْ فَاتَتْ قَضَى الْأُولَى بِسِتٍّ",
+    regle_pratique: "Si vous arrivez après que l'imam s'est relevé de l'inclinaison de la seconde rakʿa, entrez en prière avec un takbīr et suivez-le jusqu'au salut ; levez-vous ensuite, faites la première rakʿa avec six takbīr, puis la seconde avec cinq.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Le retardataire n'a prié aucune rakʿa avec l'imam. Il ne renonce pas. Il dit le takbīr d'entrée, s'assoit avec lui, et attend le salut. Il fait alors ses deux rakʿa. Dans la première, il dit six takbīr de la fête, et non sept : celui d'entrée est déjà dit. Dans la seconde, il en dit cinq, sans compter celui du lever. Al-Ḥaṭṭāb tire de la phrase de Khalīl un second enseignement : « لَا يَقْطَعُهَا », il n'interrompt pas la prière commencée pour la reprendre au début.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par ʿUlaysh)", avis: "Il rattrape la première rakʿa avec six takbīr.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Sept dans la première, cinq dans la seconde.", statut: "non_precise" },
+      { auteur: "Ibn Wahb (par al-Dasūqī, al-Kharashī)", avis: "Celui qui a manqué la seconde rakʿa n'entre pas en prière avec l'imam.", statut: "qawl" },
+      { auteur: "Deux avis rapportés par aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "Est-il recommandé ou non d'interrompre cette prière et de la recommencer par un nouveau takbīr d'entrée ?", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « قَضَى الْأُولَى بِسِتٍّ », pour celui qui a rattrapé moins d'une rakʿa (al-Dardīr) ; après le salut de l'imam (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Six ou sept, dans la première ? Les deux se trouvent chez Ibn al-Qāsim. La différence tient au takbīr du lever : le compte-t-on en plus ? C'est l'objet de la fiche suivante."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh donnent les six takbīr."
+    ],
+    exemple: "Hugo arrive quand tout le monde est assis pour le dernier tashahhud. Il dit le takbīr d'entrée debout et s'assoit. Après le salut, il se lève, dit les six takbīr, récite, et poursuit. Dans la seconde rakʿa, il en dit cinq.",
+    erreurs_frequentes: [
+      "Repartir chez soi parce que l'imam est déjà assis.",
+      "Interrompre sa prière au salut de l'imam pour la reprendre du début."
+    ],
+    termes: [
+      { ar: "قَضَاء", translit: "qadâ'", def: "Rattrapage : faire la prière après la sortie de son temps." },
+      { ar: "مَسْبُوق", translit: "masboûq", def: "Celui qui a rejoint l'imam en retard, après une ou plusieurs rakʿa." },
+      { ar: "تَشَهُّد", translit: "tachahhoud", def: "Formule de témoignage récitée en position assise, notamment à la fin de la prière, juste avant le salut." }
+    ],
+    quiz: [
+      { q: "Vous arrivez alors que l'imam est assis pour le dernier tashahhud. Que faites-vous ?", choix: ["Vous entrez en prière et vous vous asseyez avec lui", "Vous attendez le salut pour commencer", "Vous repartez", "Vous faites aussitôt vos deux rakʿa"], bonne: 0, explication: "« يُكَبِّرُ ثُمَّ يَجْلِسُ » (al-Ḥaṭṭāb)." },
+      { q: "Combien de takbīr de la fête dit-on ensuite dans la première rakʿa ?", choix: ["Cinq", "Un seul", "Aucun", "Six"], bonne: 3, explication: "« قَضَى الْأُولَى بِسِتٍّ »." },
+      { q: "Mise en situation : Hugo s'est assis avec l'imam. Après le salut, il veut tout interrompre et refaire le takbīr d'entrée. Que comprend al-Ḥaṭṭāb de la phrase de Khalīl ?", choix: ["Qu'il doit l'interrompre", "Qu'il ne l'interrompt pas", "Qu'il doit refaire sa prière chez lui", "Que sa prière est déjà nulle"], bonne: 1, explication: "« وَفُهِمَ مِنْهُ أَنَّهُ لَا يَقْطَعُهَا »." },
+      { q: "Et combien en dit-on dans la seconde rakʿa, sans compter celui du lever ?", choix: ["Six", "Sept", "Cinq", "Quatre"], bonne: 2, explication: "« وَهِيَ خَمْسٌ بِغَيْرِ الْقِيَامِ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "193" },
+    alertes: [
+      "قَضَاء a ici un sens particulier : faire, après le salut de l'imam, ce que l'on a manqué avec lui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 398 (Shamela 21604, page 397) ; témoins : al-Kharashī et al-ʿAdawī (91/455) ; al-Mawwāq (21611/720–721) ; ʿUlaysh (21614/451) ; at-Tawḍīḥ (14442/581–582)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-12b",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 12,
+    titre: "Dit-il en plus le takbīr du lever ? Deux interprétations",
+    titre_ar: "وَهَلْ بِغَيْرِ الْقِيَامِ تَأْوِيلَانِ",
+    objectif: "Savoir si ces six takbīr s'ajoutent à celui du lever.",
+    matn: "وَهَلْ بِغَيْرِ الْقِيَامِ تَأْوِيلَانِ",
+    regle_pratique: "Quand vous vous levez pour rattraper les deux rakʿa, dites un takbīr en vous levant, puis les six de la fête : c'est la lecture jugée la plus claire ; selon une autre lecture, on se lève sans takbīr et on dit seulement les six.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "D'après le texte d'origine de la Mudawwana, cité par ʿUlaysh, ce retardataire se lève et fait « مَا بَقِيَ عَلَيْهِ مِنْ التَّكْبِيرِ », les takbīr qui lui restent. On compte donc six takbīr de la fête : tous sont d'accord sur ce point (al-Dasūqī). Mais en dit-on un de plus pour se lever ? تَأْوِيلَانِ (ta'wîlâni), deux lectures. Première lecture : oui. On se lève avec un takbīr, comme quiconque n'a rattrapé que le dernier tashahhud. Cela fait sept. Seconde lecture : non. Le takbīr dit en arrivant complète déjà les sept. Al-Dardīr l'explique : les takbīr de la fête suivent aussitôt le lever, et tiennent lieu de celui-ci.",
+    aqwal: [
+      { auteur: "Ibn Rushd, Sanad et Ibn Rāshid (par al-Dasūqī, al-Kharashī)", avis: "Il dit le takbīr du lever, puis les six.", statut: "rajih" },
+      { auteur: "ʿAbd al-Ḥaqq (par al-Dasūqī, al-Kharashī) ; ʿUlaysh y ajoute al-Lakhmī", avis: "Il se lève sans takbīr et dit les six seulement.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : deux lectures ; la première est la plus claire, « هُوَ الْأَظْهَرُ » (al-Dasūqī, d'après al-ʿAdawī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dardīr critique la formule de Khalīl : à la lettre, elle laisse croire que l'on se demande si le takbīr du lever compte parmi les six. Or la vraie question est : le dit-on, ou non ?",
+      "Al-Ḥaṭṭāb rapporte, sous le lemme précédent, la lecture de l'auteur du Ṭirāz (Sanad) : « سِتًّا غَيْرَ تَكْبِيرَةِ الْقِيَامِ », six sans compter celui du lever."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh exposent les deux mêmes lectures ; al-Dasūqī seul en départage."
+    ],
+    exemple: "Hugo s'est assis avec l'imam pour le dernier tashahhud. Après le salut, il se lève en disant « Allâhou akbar », puis dit les six takbīr de la fête. Son frère, qui suit l'autre lecture, se lève en silence et dit les six.",
+    erreurs_frequentes: [
+      "Croire que les deux lectures discutent des six takbīr eux-mêmes : tous les admettent.",
+      "Reprocher à quelqu'un de suivre l'autre lecture."
+    ],
+    termes: [
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." },
+      { ar: "تَكْبِيرَةُ الْقِيَامِ", translit: "takbîratou l-qiyâm", def: "Le takbīr du lever : celui que l'on dit en se levant pour une nouvelle rakʿa." }
+    ],
+    quiz: [
+      { q: "Sur quoi portent les deux lectures ?", choix: ["Sur le nombre de rakʿa", "Sur le takbīr du lever", "Sur le takbīr d'entrée", "Sur les takbīr de la seconde rakʿa"], bonne: 1, explication: "« هَلْ يُكَبِّرُ لِلْقِيَامِ زِيَادَةً عَلَى ذَلِكَ » (al-Dasūqī)." },
+      { q: "Laquelle al-Dasūqī rapporte-t-il comme la plus claire ?", choix: ["Celle où l'on se lève en silence", "Aucune : il les laisse à égalité", "Celle où l'on ne dit que cinq takbīr", "Celle où l'on dit aussi le takbīr du lever"], bonne: 3, explication: "« وَالْأَوَّلُ مِنْهُمَا هُوَ الْأَظْهَرُ »." },
+      { q: "Mise en situation : Hugo suit la première lecture. Combien de takbīr dit-il en tout entre le salut de l'imam et sa récitation ?", choix: ["Cinq", "Six", "Sept", "Huit"], bonne: 2, explication: "« فَيَكُونُ التَّكْبِيرُ سَبْعًا »." },
+      { q: "Selon ʿAbd al-Ḥaqq, pourquoi six suffisent-ils ?", choix: ["Le takbīr dit en arrivant est déjà compté", "L'imam en a dit un pour lui", "La prière est plus courte pour un retardataire", "Le septième se dit après la récitation"], bonne: 0, explication: "« وَيَعْتَدُّ بِالتَّكْبِيرَةِ الَّتِي كَبَّرَهَا قَبْلَ جُلُوسِهِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "398" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Al-Dasūqī écrit qu'al-Kharashī a pris la formule de Khalīl à la lettre ; le commentaire d'al-Kharashī lu ici (91/455) pose pourtant la question comme al-Dardīr.",
+      "Statut : « rajih » traduit « الْأَظْهَرُ », préférence d'al-ʿAdawī rapportée par al-Dasūqī.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 398 (Shamela 21604, page 397) ; témoins : al-Kharashī et al-ʿAdawī (91/455) ; al-Mawwāq (21611/721) ; ʿUlaysh (21614/451) ; at-Tawḍīḥ (14442/581–582)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-217 */
+  /* FIN-UNITE-218 */
 ]);
