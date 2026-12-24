@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 50 — v50.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 50 — v50.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-21 (les funérailles).
@@ -13,7 +13,11 @@
    v50.2 : unité 248 — sal-01-21-80 à -83, début des actes déconseillés : la toilette, la récitation, le convoi, la mosquée
            (Mawāhib, t. 2, p. 238–239 ; al-Dardīr / al-Dasūqī, t. 1, p. 422–423) (2026-12-24) ; n° 1446 à 1454 ;
            témoins : al-Kharashī et al-ʿAdawī (91/490–491), al-Mawwāq (21611/786–789), ʿUlaysh (21614/496–500),
-           at-Tawḍīḥ (14442/630, 642–643, 668–669). */
+           at-Tawḍīḥ (14442/630, 642–643, 668–669).
+   v50.3 : unité 249 — sal-01-21-84 à -84h, suite des actes déconseillés : répéter la prière, l'enfant né sans vie, les réserves
+           sur la prière, le linceul de soie (Mawāhib, t. 2, p. 239–240 ; al-Dardīr / al-Dasūqī, t. 1, p. 423–424) (2026-12-24) ;
+           n° 1455 à 1462 ; témoins : al-Kharashī et al-ʿAdawī (91/491–492), al-Mawwāq (21611/789–791),
+           ʿUlaysh (21614/500–503), at-Tawḍīḥ (14442/639, 647–650, 666). */
 App.data.ajouterFiches([
   /* Unité 246 — sal-01-21-68 à -73 : la terre plutôt que le cercueil, puis les actes permis */
   {
@@ -1306,6 +1310,431 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 423 (Shamela 21604, page 422) ; témoins : al-Kharashī et al-ʿAdawī (91/491) ; al-Mawwāq (21611/788–789) ; ʿUlaysh (21614/499–500) ; at-Tawḍīḥ (14442/668–669)."
     ],
     verification: "verifie"
+  },
+  /* Unité 249 — sal-01-21-84 à -84h : suite des actes déconseillés */
+  {
+    id: "sal-01-21-84",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 84,
+    titre: "Déconseillé : refaire la prière sur lui, si elle a été faite en groupe",
+    titre_ar: "وَتَكْرَارُهَا",
+    objectif: "Savoir quoi faire quand on arrive après la prière sur le défunt.",
+    matn: "وَتَكْرَارُهَا",
+    regle_pratique: "Quand un groupe a déjà prié sur le défunt avec un imam, il est déconseillé de refaire la prière ; si une seule personne a prié, il est recommandé de la refaire en groupe.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Celui qui arrive trop tard ne prie pas sur le défunt ; rien dans le passage ne l'empêche d'invoquer pour lui."
+    },
+    explication: "La prière sur le défunt est une فَرْضُ الْكِفَايَةِ (fardou l-kifâya) : quand des gens l'ont faite, les autres en sont déchargés. La refaire reviendrait à une prière surérogatoire, et l'on n'en fait pas de ce genre sur un mort. Mālik le dit dans la Mudawwana : celui qui arrive après la fin ne prie plus, ni devant le corps, ni sur la tombe. Le cas change si une seule personne a prié. Tous disent alors qu'il faut prier de nouveau, en groupe. Ibn Rushd y voit une obligation, al-Lakhmī une recommandation. Al-Dardīr retient la recommandation.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Ḥaṭṭāb)", avis: "Celui qui arrive quand la prière est finie ne prie plus sur le défunt, ni sur la tombe.", statut: "mashhur" },
+      { auteur: "Ibn Rushd (par Ibn Nājī, dans al-Ḥaṭṭāb)", avis: "Si une seule personne a prié, il est obligatoire de refaire la prière, tant que c'est possible.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par Ibn Nājī, dans al-Ḥaṭṭāb)", avis: "Dans ce cas, c'est recommandé.", statut: "non_precise" },
+      { auteur: "Ibn Wahb (par al-Mawwāq)", avis: "Celui qui a manqué la prière peut prier sur la tombe.", statut: "qawl" },
+      { auteur: "Ibn ʿAbd al-Barr (par al-Mawwāq)", avis: "Prier sur un défunt pour qui l'on a déjà prié est permis : rien ne l'interdit.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : la répétition est déconseillée « إنْ وَقَعَتْ أَوَّلًا جَمَاعَةً بِإِمَامٍ وَإِلَّا نُدِبَ إعَادَتُهَا » (al-Dardīr).",
+    tarjih_hattab: "D'après ash-Shāmil, l'avis répandu serait de déconseiller la répétition même quand une seule personne a prié. Al-Ḥaṭṭāb répond : « وَلَيْسَ كَذَلِكَ », il n'en est pas ainsi.",
+    tanbihat: [
+      "Khalīl redit plus loin que l'on ne répète pas cette prière (fiche 93b). On a voulu y voir deux cas : ceux qui n'ont pas prié, puis ceux qui ont déjà prié. Al-Ḥaṭṭāb trouve l'explication forcée."
+    ],
+    divergences: [
+      "Répéter la prière : déconseillé (avis mashhūr) ; permis (rapporté de Mālik par Ibn al-Qaṣṣār, et avis vers lequel penche Ibn al-ʿArabī, par at-Tawḍīḥ).",
+      "Une seule personne a prié : refaire est obligatoire (Ibn Rushd) ou recommandé (al-Lakhmī, al-Dardīr)."
+    ],
+    exemple: "Bouchra court, mais la prière vient de finir. On soulève déjà le brancard. Elle voudrait que l'on recommence pour elle et ses deux frères. Son père lui dit doucement : « La prière est faite. Invoque pour lui, maintenant et plus tard. » Elle suit le convoi en priant tout bas.",
+    erreurs_frequentes: [
+      "Organiser une seconde prière pour les retardataires.",
+      "Croire que l'on ne peut plus rien pour le défunt parce que l'on a manqué la prière."
+    ],
+    termes: [
+      { ar: "فَرْضُ الْكِفَايَةِ", translit: "fardou l-kifâya", def: "Obligation collective : quand une partie des musulmans l'accomplit, les autres en sont déchargés." },
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." },
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." }
+    ],
+    quiz: [
+      { q: "Un groupe a déjà prié avec un imam. Refaire la prière est :", choix: ["Déconseillé", "Obligatoire", "Recommandé", "Une sunna"], bonne: 0, explication: "« وَتَكْرَارُهَا » : parmi les actes déconseillés." },
+      { q: "Et si une seule personne avait prié ?", choix: ["On n'y touche plus", "On attend trois jours", "On la refait en groupe", "On la refait seul"], bonne: 2, explication: "« وَإِلَّا نُدِبَ إعَادَتُهَا » (al-Dardīr)." },
+      { q: "Mise en situation : Bouchra arrive juste après la prière. Que dit Mālik ?", choix: ["Elle prie seule sur la tombe", "Elle ne prie plus sur le défunt", "Elle fait recommencer l'imam", "Elle prie deux fois le lendemain"], bonne: 1, explication: "« فَلَا يُصَلِّي عَلَيْهَا بَعْدَ ذَلِكَ وَلَا عَلَى الْقَبْرِ » (Mālik, al-Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi ne la répète-t-on pas ?", choix: ["Le défunt n'entend qu'une fois", "L'imam serait fatigué", "La tombe doit être creusée", "C'est une obligation collective, déjà remplie"], bonne: 3, explication: "« فَإِذَا قَامَ بِهَا الْبَعْضُ سَقَطَ عَنْ الْبَاقِينَ » (al-ʿAdawī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "239-240" },
+    alertes: [
+      "Texte : Mawāhib (569/790) porte « وَلَا تُكَرَّرُ تَكْرَارًا مَعَ مَا ذَكَرَهُ هُنَا » ; lu « تَكْرَارٌ » : cette phrase de Khalīl « est une répétition » de celle-ci (n° 1455).",
+      "Texte : al-Kharashī (91/491) attribue à Ibn Rushd l'avis qui recommande de refaire la prière en groupe ; al-ʿAdawī corrige : c'est celui d'al-Lakhmī, comme chez al-Ḥaṭṭāb (n° 1456).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 423 (Shamela 21604, page 422) ; témoins : al-Kharashī et al-ʿAdawī (91/491) ; al-Mawwāq (21611/789–790) ; ʿUlaysh (21614/500) ; at-Tawḍīḥ (14442/647)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-84b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 84,
+    titre: "Déconseillé : être lavé par quelqu'un en état de grande impureté",
+    titre_ar: "وَتَغْسِيلُ جُنُبٍ",
+    objectif: "Savoir dans quel état doit être celui qui lave un défunt.",
+    matn: "وَتَغْسِيلُ جُنُبٍ",
+    regle_pratique: "Il est déconseillé de laver un défunt quand on est soi-même en état de grande impureté ; on fait d'abord son grand lavage.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer. Si l'attente risque d'altérer le corps et qu'il n'y a personne d'autre, on lave le défunt d'abord (al-ʿAdawī)."
+    },
+    explication: "Celui qui est جُنُب (jounoub) doit se laver tout le corps avant de prier. Peut-il laver un mort dans cet état ? C'est déconseillé. La raison tient en une phrase d'Ibn Rushd : il a le moyen de se purifier. Rien ne l'empêche de faire son غُسْل (ghousl) puis de venir. ʿUlaysh ajoute que les anges n'aiment pas cet état. Mālik, dans la version d'Ibn al-Qāsim, disait seulement : « Je n'aime pas cela. » C'est donc un conseil fort, non une interdiction. En cas d'urgence, al-ʿAdawī donne la priorité au défunt.",
+    aqwal: [
+      { auteur: "Mālik, version d'Ibn al-Qāsim (par al-Mawwāq)", avis: "Je n'aime pas que celui qui est en état de grande impureté lave un défunt.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Le plus clair est que c'est déconseillé, car il peut se purifier.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَتَغْسِيلُ جُنُبٍ » est compté parmi les actes déconseillés ; celui qui lave est « مِنْ إضَافَةِ الْمَصْدَرِ لِفَاعِلِهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Il ne s'agit pas de laver un défunt qui était en état de grande impureté : la règle vise celui qui lave (al-Dardīr, al-Kharashī)."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī, al-Mawwāq et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "On appelle Rachid à l'aube : son voisin est mort et l'on a besoin de lui pour la toilette. Il n'a pas encore fait son grand lavage. « J'arrive dans dix minutes », dit-il. Il se lave, puis il vient.",
+    erreurs_frequentes: [
+      "Venir laver un défunt sans avoir fait son grand lavage, alors que l'on en a le temps.",
+      "Laisser un corps s'altérer en attendant, alors que personne d'autre ne peut le laver."
+    ],
+    termes: [
+      { ar: "جُنُب", translit: "jounoub", def: "Personne en état de janâba, qui doit faire le ghousl." },
+      { ar: "غُسْل", translit: "ghousl", def: "Lavage majeur : purification de tout le corps, distincte des ablutions." },
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." }
+    ],
+    quiz: [
+      { q: "Que fait d'abord celui qui est en état de grande impureté ?", choix: ["La toilette du défunt", "Son grand lavage", "La prière sur le défunt", "Rien de particulier"], bonne: 1, explication: "« وَتَغْسِيلُ جُنُبٍ » : déconseillé." },
+      { q: "Quelle raison donne Ibn Rushd ?", choix: ["Il peut se purifier", "Il est fatigué", "Le défunt le sent", "L'eau manquerait"], bonne: 0, explication: "« لِأَنَّهُ يَمْلِكُ طُهْرَهُ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "Mise en situation : le corps risque de s'altérer et seul Rachid peut laver, mais il n'a pas fait son ghousl. Que fait-il ?", choix: ["Il part chercher un laveur", "Il fait enterrer sans lavage", "Il attend le lendemain", "Il lave le défunt d'abord"], bonne: 3, explication: "« فَإِنْ خُشِيَ بِتَشَاغُلِهِمَا بِغُسْلِهِمَا غَسَّلَهُ قَبْلُ » (al-ʿAdawī)." },
+      { q: "Mālik dit de cette situation :", choix: ["« C'est interdit à tous »", "« C'est une sunna »", "« Je n'aime pas cela »", "« Le lavage est nul »"], bonne: 2, explication: "« وَلَا أُحِبُّ لِلْجُنُبِ أَنْ يُغَسِّلَهُ » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "239" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 423 (Shamela 21604, page 422) ; témoins : al-Kharashī et al-ʿAdawī (91/491–492) ; al-Mawwāq (21611/790) ; ʿUlaysh (21614/500)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-84c",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 84,
+    titre: "L'enfant mort-né : déconseillé de le laver, le parfumer, le nommer, prier sur lui ou l'enterrer dans une maison",
+    titre_ar: "كَسِقْطٍ وَتَحْنِيطُهُ وَتَسْمِيَتُهُ وَصَلَاةٌ عَلَيْهِ وَدَفْنُهُ بِدَارٍ",
+    objectif: "Connaître ce que l'école prévoit pour un enfant né sans vie.",
+    matn: "كَسِقْطٍ وَتَحْنِيطُهُ وَتَسْمِيَتُهُ وَصَلَاةٌ عَلَيْهِ وَدَفْنُهُ بِدَارٍ",
+    regle_pratique: "Pour un enfant né sans avoir crié, il est déconseillé de faire le lavage rituel, de le parfumer, de lui donner un nom, de prier sur lui et de l'enterrer dans une maison ; on l'enveloppe d'un tissu et on l'enterre.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "L'envelopper et l'enterrer sont obligatoires ; laver le sang est recommandé, et le cimetière est préférable à une maison (al-Dasūqī, ʿUlaysh)."
+    },
+    explication: "Le mot سِقْط (siqt) désigne l'enfant qui n'a pas crié à la naissance, même s'il est né à terme. L'école suit ici une règle simple : les rites des morts sont liés à une vie dont on a eu le signe, et ce signe est le cri. Mālik le dit dans la Mudawwana : sans ce cri, on ne fait ni lavage rituel, ni prière, ni nom. Cela ne veut pas dire que l'on ne fait rien. On lave le sang, on enveloppe le petit corps dans un tissu, on l'enterre. On choisit de préférence le cimetière. Dans une maison, on craint que la tombe soit ouverte un jour, quand le lieu changera de propriétaire. On peut aussi l'enterrer avec sa mère.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "On ne prie pas sur le nouveau-né, on ne le lave pas, on ne le parfume pas et on ne le nomme pas, tant qu'il n'a pas crié.", statut: "non_precise" },
+      { auteur: "Ibn Shihāb (par al-Mawwāq)", avis: "La sunna est de ne pas prier sur l'enfant né sans vie ; on peut l'enterrer avec sa mère.", statut: "non_precise" },
+      { auteur: "Al-Qābisī (par al-Mawwāq)", avis: "L'enterrer dans une maison est déconseillé : la tombe pourrait être ouverte quand la maison change de mains.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَكُرِهَ تَحْنِيطُهُ وَتَسْمِيَتُهُ وَصَلَاةٌ عَلَيْهِ وَدَفْنُهُ بِدَارٍ » (al-Dardīr) ; « وَوَجَبَ لَفُّهُ بِخِرْقَةٍ وَمُوَارَاتُهُ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Si l'enfant a crié, il est traité comme tout défunt : on le lave, on le nomme et l'on prie sur lui (Mālik, par al-Mawwāq).",
+      "Laver le sang n'est pas le lavage rituel (al-ʿAdawī)."
+    ],
+    divergences: [
+      "Les autres signes de vie, comme un éternuement ou un mouvement : deux avis (at-Tawḍīḥ). Al-Dasūqī ne les compte pas ; la fiche 92f y revient."
+    ],
+    exemple: "L'enfant de Salma et Idir est né sans crier, au huitième mois. La grand-mère nettoie le petit corps et l'enveloppe d'un linge blanc. Le père et l'oncle le portent dans les bras jusqu'au cimetière et l'enterrent. Un voisin apporte un repas. On laisse les parents pleurer.",
+    erreurs_frequentes: [
+      "Croire que, puisqu'il n'y a pas de prière, l'enfant n'a pas à être enterré avec respect.",
+      "Dire aux parents que leur peine n'a pas lieu d'être."
+    ],
+    termes: [
+      { ar: "سِقْط", translit: "siqt", def: "Enfant né sans avoir crié, avant terme ou à terme." },
+      { ar: "مَقْبَرَة", translit: "maqbara", def: "Cimetière." },
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce qui est obligatoire pour un enfant né sans vie ?", choix: ["L'envelopper et l'enterrer", "Lui donner un nom", "Prier sur lui", "Le parfumer"], bonne: 0, explication: "« وَوَجَبَ لَفُّهُ بِخِرْقَةٍ وَمُوَارَاتُهُ » (al-Dasūqī)." },
+      { q: "Quel signe change tout, selon Mālik ?", choix: ["Le poids de l'enfant", "Le nombre de mois", "La couleur des yeux", "Le cri à la naissance"], bonne: 3, explication: "« حَتَّى يَسْتَهِلَّ صَارِخًا » (Mālik, par al-Mawwāq)." },
+      { q: "Mise en situation : une famille se demande s'il faut enterrer l'enfant au jardin ou au cimetière. Que préfère-t-on ?", choix: ["Le jardin de la maison", "Le cimetière", "Aucun des deux", "Le jardin, si la maison est grande"], bonne: 1, explication: "« وَيُنْدَبُ كَوْنُهَا بِالْمَقْبَرَةِ » (ʿUlaysh)." },
+      { q: "Pourquoi éviter la maison ?", choix: ["La maison deviendrait impure", "Les voisins s'en plaindraient", "La tombe pourrait être ouverte un jour", "La terre y est trop dure"], bonne: 2, explication: "« لَا يُؤْمَنُ عَلَيْهِ أَنْ يُنْبَشَ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "239" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Texte : al-Mawwāq (21611/790) porte « قَالَ شِهَابٌ » ; lu « ابْنُ شِهَابٍ », lecture proposée d'après le sens (n° 1457).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 423–424 (Shamela 21604, pages 422–423) ; témoins : al-Kharashī et al-ʿAdawī (91/492) ; al-Mawwāq (21611/790) ; ʿUlaysh (21614/500–501) ; at-Tawḍīḥ (14442/650)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-84d",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 84,
+    titre: "Sa tombe n'est pas un défaut de la maison vendue ; celle d'un autre défunt, si",
+    titre_ar: "وَلَيْسَ عَيْبًا بِخِلَافِ الْكَبِيرِ",
+    objectif: "Savoir quels droits a l'acheteur qui découvre une tombe dans sa maison.",
+    matn: "وَلَيْسَ عَيْبًا بِخِلَافِ الْكَبِيرِ",
+    regle_pratique: "L'acheteur qui découvre dans la maison la tombe d'un enfant né sans vie ne peut pas annuler la vente pour cela ; si c'est la tombe d'un autre défunt, il peut rendre la maison.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Si le vendeur n'a pas signalé la tombe d'un défunt, l'acheteur choisit : rendre la maison, ou la garder au prix convenu (ʿUlaysh)."
+    },
+    explication: "On quitte ici la prière pour la vente. Un عَيْب (ʿayb) est un défaut caché qui permet à l'acheteur de revenir sur son achat. La tombe d'un défunt en est un. Mālik l'explique : cet endroit ne peut être ni vendu ni utilisé ; il est comme immobilisé pour toujours. Mais ce n'est qu'un petit bout de terrain, objecte ʿAbd al-Ḥaqq. Ibn Bashīr lui répond : c'est un défaut que l'on ne peut pas supprimer, donc un grand défaut. Pour l'enfant né sans vie, Mālik ne voit pas là un défaut, car sa tombe n'a pas le même statut. Il n'aimait pourtant pas que l'on se serve de cet endroit.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "L'acheteur qui trouve une tombe rend la maison ; pour un enfant né sans vie, je n'y vois pas de défaut.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Comme on ne peut pas l'enlever, ce défaut compte comme un grand défaut.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Ḥaqq (par al-Mawwāq)", avis: "C'est un petit défaut : l'acheteur récupère seulement une part du prix.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بِخِلَافِ دَفْنِ الْكَبِيرِ وَهُوَ مَنْ اسْتَهَلَّ فَعَيْبٌ يُوجِبُ الرَّدَّ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "« Grand », dans le texte, veut dire ici : celui qui a crié à la naissance, même s'il est mort bébé (al-Dardīr).",
+      "Enterrer un défunt dans sa maison est permis, mais le cimetière vaut mieux (al-Dasūqī, ʿUlaysh).",
+      "Un homme qui bâtissait trouva des ossements humains sur son terrain : un maître d'Ibn ʿArafa lui répondit que l'endroit devait rester libre, au sol comme au-dessus (par al-Mawwāq)."
+    ],
+    divergences: [
+      "La tombe d'un défunt : la vente peut être annulée (Mālik, Ibn Bashīr, retenu) ; une part du prix est rendue (ʿAbd al-Ḥaqq).",
+      "Se servir de l'endroit où repose un enfant né sans vie : Mālik ne l'aimait pas ; Saḥnūn juge que l'analogie le permettrait (par al-Mawwāq)."
+    ],
+    exemple: "En creusant pour planter un citronnier, Mourad tombe sur une dalle. Le vendeur avoue : son père est enterré là. Mourad arrête tout. Il a le droit de rendre la maison. S'il la garde, il laisse l'endroit en paix et plante son arbre ailleurs.",
+    erreurs_frequentes: [
+      "Déplacer soi-même la tombe pour récupérer le terrain.",
+      "Vendre une maison sans dire qu'une personne y est enterrée."
+    ],
+    termes: [
+      { ar: "عَيْب", translit: "ʿayb", def: "Défaut ; dans une vente, défaut caché qui permet à l'acheteur de rendre ce qu'il a acheté." },
+      { ar: "سِقْط", translit: "siqt", def: "Enfant né sans avoir crié, avant terme ou à terme." },
+      { ar: "قَبْر", translit: "qabr", def: "Tombe." }
+    ],
+    quiz: [
+      { q: "L'acheteur découvre la tombe d'un homme dans la maison. Que peut-il faire ?", choix: ["Déplacer la tombe", "Rien du tout", "Bâtir par-dessus", "Rendre la maison"], bonne: 3, explication: "« فَعَيْبٌ يُوجِبُ الرَّدَّ » (al-Dardīr)." },
+      { q: "Et s'il s'agit d'un enfant né sans vie ?", choix: ["Il rend la maison", "Ce n'est pas un défaut de la vente", "Il demande le double du prix", "Il cesse de payer"], bonne: 1, explication: "« لَا أَرَى السِّقْطَ عَيْبًا » (Mālik, par al-Mawwāq)." },
+      { q: "Mise en situation : Mourad garde sa maison malgré la tombe trouvée au jardin. Que fait-il de cet endroit ?", choix: ["Il le laisse libre", "Il y plante un arbre", "Il y construit une remise", "Il le vend à part"], bonne: 0, explication: "« لَا يَجُوزُ بَيْعُهُ وَلَا الِانْتِفَاعُ بِهِ » (Mālik, par al-Mawwāq)." },
+      { q: "Pourquoi Ibn Bashīr y voit-il un grand défaut ?", choix: ["Il fait peur", "Il prend toute la place", "On ne peut pas le supprimer", "Il coûte cher à entretenir"], bonne: 2, explication: "« وَلَا يُمْكِنُ إزَالَتُهُ » (Ibn Bashīr, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "239" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Le champ « hukm » n'a pas de valeur pour un effet de la vente ; « moubâh » veut seulement dire qu'aucun acte n'est exigé de l'acheteur.",
+      "Texte : al-Kharashī (91/492) porte « صَارَ ضَرُورَةً كَثِيرَةً » ; lu « صَارَ ضَرَرُهُ كَثِيرًا », « son dommage devient grand », d'après at-Tawḍīḥ (14442/666) (n° 1458).",
+      "Texte : l'avis qui permettrait de se servir de l'endroit est de Saḥnūn chez al-Mawwāq, d'Ibn Saḥnūn chez ʿUlaysh (21614/501) (n° 1459).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 424 (Shamela 21604, page 423) ; témoins : al-Kharashī (91/492) ; al-Mawwāq (21611/790) ; ʿUlaysh (21614/501) ; at-Tawḍīḥ (14442/666)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-84e",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 84,
+    titre: "Mais une femme qui a ses règles peut laver un défunt",
+    titre_ar: "لَا حَائِضٍ",
+    objectif: "Savoir si une femme peut laver une défunte pendant ses règles.",
+    matn: "لَا حَائِضٍ",
+    regle_pratique: "Une femme qui a ses règles peut laver un défunt : ce n'est pas déconseillé.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Une fois ses règles finies, elle fait d'abord son grand lavage ; tant qu'elle ne l'a pas fait, laver un défunt lui est déconseillé (al-Dardīr)."
+    },
+    explication: "On pourrait croire que la règle précédente s'applique aussi à la femme qui a ses règles, حَائِض (hâ'id). Non. La différence est simple. Celui qui est en état de grande impureté peut se laver quand il veut. Elle, non : tant que le sang coule, son lavage n'y changerait rien. On ne lui reproche pas ce qui ne dépend pas d'elle. Mais dès que le sang s'arrête, elle peut se purifier. Elle se trouve alors dans le même cas que lui, et elle commence par son غُسْل (ghousl).",
+    aqwal: [
+      { auteur: "Mālik, version d'Ibn al-Qāsim (par al-Mawwāq)", avis: "Il n'y a pas de mal à ce qu'une femme qui a ses règles lave un défunt.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لَا يُكْرَهُ تَغْسِيلُ حَائِضٍ لِلْمَيِّتِ لِعَدَمِ قُدْرَتِهَا عَلَى رَفْعِ حَدَثِهَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Khalīl recommandait plus haut de l'éloigner du mourant (fiche 32). Al-ʿAdawī explique que cela vise le moment de l'agonie, et non la toilette."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī, al-Mawwāq et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Hanane est la seule de la famille à savoir laver une défunte. Sa tante vient de mourir et Hanane a ses règles. Elle hésite, puis demande. On lui répond : « Rien ne t'en empêche. » Elle retrousse ses manches.",
+    erreurs_frequentes: [
+      "Écarter une femme de la toilette d'une proche parce qu'elle a ses règles.",
+      "Croire que rien ne change une fois les règles finies, avant le grand lavage."
+    ],
+    termes: [
+      { ar: "حَائِض", translit: "hâ'id", def: "Femme en période de règles." },
+      { ar: "جُنُب", translit: "jounoub", def: "Personne en état de janâba, qui doit faire le ghousl." },
+      { ar: "غُسْل", translit: "ghousl", def: "Lavage majeur : purification de tout le corps, distincte des ablutions." }
+    ],
+    quiz: [
+      { q: "Une femme qui a ses règles peut-elle laver une défunte ?", choix: ["Non, jamais", "Oui, sans que ce soit déconseillé", "Oui, mais seulement sa mère", "Non, sauf la nuit"], bonne: 1, explication: "« لَا بَأْسَ لِلْحَائِضِ أَنْ تُغَسِّلَ الْمَيِّتَ » (Mālik, par al-Mawwāq)." },
+      { q: "Pourquoi son cas diffère-t-il de la grande impureté ?", choix: ["Elle est plus douce", "Elle porte des gants", "Elle ne peut pas se purifier à ce moment-là", "Le défunt est une femme"], bonne: 2, explication: "« لِعَدَمِ قُدْرَتِهَا عَلَى رَفْعِ حَدَثِهَا » (al-Dardīr)." },
+      { q: "Et quand ses règles sont finies, avant son grand lavage ?", choix: ["Rien ne change", "Elle ne lavera plus jamais", "Elle prie d'abord sur la défunte", "Elle est dans le cas de la grande impureté"], bonne: 3, explication: "« لَوْ انْقَطَعَ عَنْهَا صَارَتْ كَالْجُنُبِ » (al-Dardīr)." },
+      { q: "Mise en situation : Hanane a ses règles et sa tante vient de mourir. Que fait-elle ?", choix: ["Elle peut laver sa tante", "Elle attend la fin de ses règles", "Elle laisse la tante sans lavage", "Elle fait l'ablution sèche à sa tante"], bonne: 0, explication: "« لَا حَائِضٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "239" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 424 (Shamela 21604, page 423) ; témoins : al-Kharashī et al-ʿAdawī (91/492) ; al-Mawwāq (21611/790) ; ʿUlaysh (21614/501)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-84f",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 84,
+    titre: "Déconseillé aux gens de mérite : prier sur un innovateur ou sur qui affichait de grands péchés",
+    titre_ar: "وَصَلَاةُ فَاضِلٍ عَلَى بِدْعِيٍّ أَوْ مُظْهِرِ كَبِيرَةٍ",
+    objectif: "Savoir si l'on prie sur un musulman connu pour ses fautes.",
+    matn: "وَصَلَاةُ فَاضِلٍ عَلَى بِدْعِيٍّ أَوْ مُظْهِرِ كَبِيرَةٍ",
+    regle_pratique: "On prie sur tout musulman, quelles que soient ses fautes ; mais il est déconseillé aux personnes de mérite de prier sur celui qui prônait une innovation ou commettait de grands péchés au grand jour, si d'autres s'en chargent.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Si l'on craint que personne ne prie sur lui, les personnes de mérite prient aussi : ce n'est plus déconseillé (al-Dardīr)."
+    },
+    explication: "La règle de base est large. Mālik dit que l'on prie sur chaque musulman : aucune faute ne le fait sortir de l'islam. La réserve ne vise que le فَاضِل (fâdil), la personne connue pour sa science, sa piété ou son rang. Son absence se remarque. Elle sert de leçon aux vivants, et n'est pas une condamnation du mort. Deux cas sont visés. Le بِدْعِيّ (bidʿiyy) d'abord, qui professe une croyance déviante sans quitter l'islam ; al-Kharashī donne l'exemple des Kharijites. Ensuite, celui qui commettait de grands péchés sans se cacher. Les autres gens, eux, prient normalement.",
+    aqwal: [
+      { auteur: "Mālik, al-Mustakhraja (par ʿUlaysh)", avis: "On prie sur tout musulman ; rien de ce qu'il a commis ne le fait sortir de l'islam.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Il est déconseillé à l'imam et aux personnes de mérite de prier sur les rebelles et les innovateurs.", statut: "non_precise" },
+      { auteur: "Abū Isḥāq (par al-Mawwāq)", avis: "C'est pour dissuader les autres ; les gens, eux, prient sur eux.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par at-Tawḍīḥ)", avis: "On prie sur tout croyant, même chargé de grands péchés, sans faire d'exception pour les personnes de mérite.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « رَدْعًا لِمَنْ هُوَ مِثْلُهُ » et « إنْ لَمْ يَخَفْ عَلَيْهِمْ الضَّيْعَةَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui s'est donné la mort est lavé et enterré comme les autres musulmans, et l'on prie sur lui (Mālik, al-Mudawwana, par al-Mawwāq).",
+      "Al-Māzarī précise : dire à tous de ne pas prier sur ces personnes irait contre la position des imams (par at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Une version de Mālik dit de ne pas prier sur certains innovateurs. On l'explique de deux façons : il les tenait pour non-musulmans, ou il voulait seulement dissuader. At-Tawḍīḥ juge la seconde plus claire."
+    ],
+    exemple: "Dans le quartier, tout le monde savait que l'homme s'enivrait en public. Il est mort cette nuit. Le vieux savant ne vient pas à la prière, et l'on comprend pourquoi. Mais quarante voisins sont là, et l'un d'eux dirige la prière. S'il n'y avait eu personne, le savant serait venu le premier.",
+    erreurs_frequentes: [
+      "Refuser que l'on prie sur un musulman à cause de ses péchés.",
+      "Se croire soi-même « personne de mérite » pour s'abstenir et juger le défunt."
+    ],
+    termes: [
+      { ar: "فَاضِل", translit: "fâdil", def: "Homme de mérite, connu pour sa science ou sa piété ; il s'abstient de prier sur certains morts pour détourner les autres de leurs fautes." },
+      { ar: "بِدْعِيّ", translit: "bidʿiyy", def: "Celui qui professe une innovation dans la croyance, sans sortir de l'islam." },
+      { ar: "كَبِيرَة", translit: "kabîra", def: "Grand péché, comme l'adultère ou l'ivresse." }
+    ],
+    quiz: [
+      { q: "Sur qui prie-t-on ?", choix: ["Sur les gens pieux seulement", "Sur sa famille seulement", "Sur tout musulman", "Sur ceux qui allaient à la mosquée"], bonne: 2, explication: "« يُصَلَّى عَلَى كُلِّ مُسْلِمٍ » (Mālik, par ʿUlaysh)." },
+      { q: "À qui s'adresse la réserve de Khalīl ?", choix: ["Aux personnes de mérite", "À tous les fidèles", "À la famille du mort", "Aux enfants"], bonne: 0, explication: "« وَصَلَاةُ فَاضِلٍ عَلَى بِدْعِيٍّ أَوْ مُظْهِرِ كَبِيرَةٍ »." },
+      { q: "Mise en situation : un buveur connu est mort, et personne ne veut prier sur lui. Que fait le savant du quartier ?", choix: ["Il s'abstient quand même", "Il prie sur lui", "Il demande de l'enterrer sans prière", "Il attend un an"], bonne: 1, explication: "« إنْ لَمْ يَخَفْ عَلَيْهِمْ الضَّيْعَةَ » (al-Dardīr)." },
+      { q: "Quel est le but de cette abstention ?", choix: ["Punir la famille", "Condamner le mort", "Gagner du temps", "Dissuader les vivants"], bonne: 3, explication: "« رَدْعًا لِمَنْ هُوَ مِثْلُهُ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "239" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "La fiche ne permet à personne de classer un défunt précis parmi ces cas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 424 (Shamela 21604, page 423) ; témoins : al-Kharashī et al-ʿAdawī (91/492) ; al-Mawwāq (21611/790–791) ; ʿUlaysh (21614/501–502) ; at-Tawḍīḥ (14442/648–649)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-84g",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 84,
+    titre: "Déconseillé à l'imam : prier sur un condamné à mort ; s'il est mort avant la peine, on hésite",
+    titre_ar: "وَالْإِمَامُ عَلَى مَنْ حَدُّهُ الْقَتْلُ بِحَدٍّ أَوْ قَوَدٍ وَلَوْ تَوَلَّاهُ النَّاسُ دُونَهُ وَإِنْ مَاتَ قَبْلَهُ فَتَرَدُّدٌ",
+    objectif: "Comprendre une règle du droit classique sur la prière pour un condamné.",
+    matn: "وَالْإِمَامُ عَلَى مَنْ حَدُّهُ الْقَتْلُ بِحَدٍّ أَوْ قَوَدٍ وَلَوْ تَوَلَّاهُ النَّاسُ دُونَهُ وَإِنْ مَاتَ قَبْلَهُ فَتَرَدُّدٌ",
+    regle_pratique: "Dans le droit classique, il était déconseillé au gouvernant et aux personnes de mérite de prier sur un condamné à la peine de mort ; les autres musulmans priaient sur lui.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "La prière sur lui reste due : seule la participation du gouvernant et des personnes de mérite est en cause (Mālik, par al-Mawwāq)."
+    },
+    explication: "Cette fiche décrit le droit d'une époque où un gouvernant faisait appliquer les peines. L'imam, ici, est ce gouvernant ou son représentant, et non l'imam de la mosquée. Le condamné pouvait l'être par une peine fixée, حَدّ (hadd), ou par talion, قَوَد (qawad). Dans les deux cas, il restait musulman, et l'on priait sur lui. Seul celui qui représentait la peine s'abstenait. Pourquoi ? Pour dissuader, disent les uns. Parce qu'il ne peut à la fois punir et intercéder, disent d'autres ; Ibn Rushd n'est pas convaincu par cette seconde raison. Et si le condamné mourait avant la peine ? Khalīl note un تَرَدُّد (taraddoud), une hésitation : aucun texte des anciens ne tranche.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "L'imam ne prie pas sur celui qu'il a fait exécuter ; les autres prient sur lui.", statut: "mashhur" },
+      { auteur: "Ibn Nāfiʿ et Ibn ʿAbd al-Ḥakam (par at-Tawḍīḥ)", avis: "L'imam peut prier sur lui.", statut: "shadh" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Mort avant la peine : l'imam et les personnes de mérite s'abstiennent, pour dissuader les vivants.", statut: "rajih" },
+      { auteur: "Abū ʿImrān (par at-Tawḍīḥ)", avis: "Mort avant la peine : l'imam prie sur lui.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « زَجْرًا لِأَمْثَالِهِمْ » ; pour celui qui meurt avant la peine, s'abstenir est « وَهُوَ الرَّاجِحُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Si la peine n'était pas la mort et que le condamné en mourait, l'imam priait sur lui (Ibn al-Qāsim, par al-Mawwāq).",
+      "La règle valait aussi si d'autres que l'imam avaient tué le condamné (Khalīl, d'après Ibn al-Qāsim)."
+    ],
+    divergences: [
+      "L'imam seul (sens littéral de Khalīl et de la Mudawwana), ou les personnes de mérite aussi (al-Dardīr, al-Kharashī). ʿUlaysh expose les deux lectures.",
+      "Le Prophète ﷺ a-t-il prié sur une femme à qui il avait fait appliquer la peine ? At-Tawḍīḥ y voit l'origine du désaccord."
+    ],
+    exemple: "Dans un récit d'autrefois, un homme est exécuté pour meurtre. Le gouverneur se retire. La mère du condamné pleure : personne ne priera-t-il sur son fils ? Le cadi la rassure : les gens de la ville prient sur lui, et on l'enterre avec les musulmans.",
+    erreurs_frequentes: [
+      "Croire que l'on ne priait pas du tout sur un condamné.",
+      "Confondre l'imam de ce texte, le gouvernant, avec celui qui dirige la prière à la mosquée.",
+      "Y chercher une règle à appliquer soi-même aujourd'hui."
+    ],
+    termes: [
+      { ar: "حَدّ", translit: "hadd", def: "Peine légale fixée par la Loi." },
+      { ar: "قَوَد", translit: "qawad", def: "Talion : peine qui rend au coupable le mal qu'il a fait ; la victime ou ses proches peuvent y renoncer." },
+      { ar: "تَرَدُّد", translit: "taraddoud", def: "Hésitation, perplexité. Chez Khalīl : hésitation des savants tardifs, sur la transmission des anciens ou faute de texte des anciens." }
+    ],
+    quiz: [
+      { q: "Qui priait sur le condamné ?", choix: ["Les autres musulmans", "Personne", "Seulement ses juges", "Seulement les femmes"], bonne: 0, explication: "« وَيُصَلِّي عَلَيْهِ النَّاسُ غَيْرَ الْإِمَامِ » (Mālik, par al-Mawwāq)." },
+      { q: "Qui est « l'imam » dans ce texte ?", choix: ["L'imam de la mosquée", "Le gouvernant ou son représentant", "Le père du défunt", "Le plus âgé"], bonne: 1, explication: "« أَيْ الْخَلِيفَةِ أَوْ نَائِبِهِ » (ʿUlaysh)." },
+      { q: "Que veut dire « taraddud » chez Khalīl, à propos de celui qui meurt avant la peine ?", choix: ["Tous sont d'accord", "La règle est abrogée", "L'avis est de Mālik", "Les savants tardifs hésitent"], bonne: 3, explication: "« تَرَدُّدٌ لِلْمُتَأَخِّرِينَ فِي الْحُكْمِ لِعَدَمِ نَصِّ الْمُتَقَدِّمِينَ » (ʿUlaysh)." },
+      { q: "Mise en situation : dans le récit, la mère demande si son fils sera enterré sans prière. Que lui répond le cadi ?", choix: ["Que c'est interdit", "Qu'elle doit prier seule", "Que les gens prient sur lui", "Qu'il faut l'accord du gouverneur"], bonne: 2, explication: "« وَيُصَلِّي عَلَيْهِ النَّاسُ » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "239" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Texte : al-Mawwāq (21611/791) vocalise « مُحَارَبٌ » ; lu « مُحَارِبٌ », d'après ʿUlaysh (n° 1460).",
+      "Texte : ʿUlaysh (21614/502), citant Ibn Rushd, porte « لَا يُعَدُّ فِي انْتِقَامِهِ » ; lu « لَا بُعْدَ », « il n'est pas invraisemblable », d'après at-Tawḍīḥ (14442/650) (n° 1461).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 424 (Shamela 21604, page 423) ; témoins : al-Kharashī et al-ʿAdawī (91/492) ; al-Mawwāq (21611/791) ; ʿUlaysh (21614/502–503) ; at-Tawḍīḥ (14442/649–650)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-84h",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 84,
+    titre: "Déconseillé si l'on a autre chose : un linceul de soie, impur, vert ou teint au carthame",
+    titre_ar: "وَتَكْفِينٌ بِحَرِيرٍ أَوْ نَجِسٍ وَكَأَخْضَرَ وَمُعَصْفَرٍ أَمْكَنَ غَيْرُهُ",
+    objectif: "Savoir quelles étoffes éviter pour le linceul.",
+    matn: "وَتَكْفِينٌ بِحَرِيرٍ أَوْ نَجِسٍ وَكَأَخْضَرَ وَمُعَصْفَرٍ أَمْكَنَ غَيْرُهُ",
+    regle_pratique: "Quand on a autre chose, il est déconseillé d'envelopper le défunt dans de la soie, dans un tissu impur, ou dans une étoffe de couleur, verte ou teinte au carthame par exemple.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Si l'on n'a rien d'autre, ce n'est plus déconseillé. Entre une étoffe de soie et une étoffe impure, on prend la soie (al-ʿAdawī, ʿUlaysh)."
+    },
+    explication: "Le linceul est de préférence blanc (fiche 47). Le safran et le wars sont permis, car ce sont des parfums (fiche 72). Tout le reste est à éviter, si l'on peut. La soie, حَرِير (harîr), d'abord, pour un homme comme pour une femme. Une femme en porte pourtant de son vivant. Mais al-Kharashī explique que, pour un linceul, on y verrait surtout de l'orgueil. Ensuite, le tissu impur : on le lave ou on en prend un autre. Enfin les couleurs : le vert, le bleu, le noir, et ce qui est teint au carthame, مُعَصْفَر (mouʿaṣfar), parce que c'est une parure et non un parfum.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Il n'aimait pas, pour les hommes et les femmes, la soie pure ni le khazz, dont la chaîne est de soie.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī, Ibn Shās et Abū l-Ḥasan (par ʿUlaysh)", avis: "Ils comprennent que la soie est interdite.", statut: "qawl" },
+      { auteur: "Mālik, version d'Ibn Wahb (par at-Tawḍīḥ)", avis: "La soie est permise.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par at-Tawḍīḥ)", avis: "La soie est permise pour les femmes seulement.", statut: "qawl" },
+      { auteur: "Al-Kāfī (par ʿUlaysh)", avis: "On n'emploie un tissu impur que si l'on n'en a pas d'autre et que l'on ne peut pas le purifier.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « مِنْ كُلِّ مَا لَيْسَ بِأَبْيَضَ مَا عَدَا الْمُزَعْفَرَ وَالْمُوَرَّسَ » et « أَمْكَنَ غَيْرُهُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Une simple bande de soie sur l'étoffe ne pose pas de problème (Ibn Ḥabīb, par al-Mawwāq).",
+      "Une seule pièce de soie parmi les étoffes suffit pour que la règle s'applique (al-ʿAdawī)."
+    ],
+    divergences: [
+      "La soie : déconseillée (la Mudawwana, selon beaucoup), interdite (al-Lakhmī, Ibn Shās), permise (version d'Ibn Wahb), ou permise aux femmes (Ibn Ḥabīb).",
+      "Le carthame : déconseillé (la Mudawwana), permis (al-Majmūʿa), ou permis aux femmes (Ibn Ḥabīb, par at-Tawḍīḥ).",
+      "Le tissu impur : déconseillé (al-Dardīr) ; Bahrām lit chez al-Jallāb une interdiction (par ʿUlaysh)."
+    ],
+    exemple: "La belle-famille apporte un drap de soie brodé : « Elle le mérite bien. » La sœur de la défunte remercie et montre le coton blanc déjà plié. « C'est ce qu'elle aurait voulu. » Le drap de soie retourne dans l'armoire.",
+    erreurs_frequentes: [
+      "Croire que la soie honore la défunte parce qu'elle en portait de son vivant.",
+      "Repousser l'enterrement faute de tissu blanc, alors qu'une étoffe de couleur est disponible."
+    ],
+    termes: [
+      { ar: "حَرِير", translit: "harîr", def: "Soie." },
+      { ar: "مُعَصْفَر", translit: "mouʿaṣfar", def: "Teint au carthame (couleur rouge-orangé)." },
+      { ar: "كَفَن", translit: "kafan", def: "Linceul : les étoffes dans lesquelles on enveloppe le défunt." }
+    ],
+    quiz: [
+      { q: "Un linceul de soie, quand on a autre chose, est :", choix: ["Recommandé pour une femme", "Déconseillé, même pour une femme", "Obligatoire pour un homme riche", "Sans aucune réserve"], bonne: 1, explication: "« كَرِهَ مَالِكٌ فِي أَكْفَانِ الرِّجَالِ وَالنِّسَاءِ الْخَزَّ » et la soie pure (par al-Mawwāq)." },
+      { q: "Pourquoi le carthame est-il écarté, et non le safran ?", choix: ["Il est plus cher", "Il tache la terre", "Il vient de loin", "C'est une parure, non un parfum"], bonne: 3, explication: "« بِخِلَافِ الْمُعَصْفَرِ فَمِنْ نَاحِيَةِ الزِّينَةِ » (al-Kharashī)." },
+      { q: "Mise en situation : on n'a trouvé qu'un drap vert, propre. Que fait-on ?", choix: ["On enterre sans linceul", "On attend une semaine", "On l'emploie, faute de mieux", "On le teint en noir"], bonne: 2, explication: "« أَمْكَنَ غَيْرُهُ » : la règle suppose que l'on a autre chose (Khalīl)." },
+      { q: "On n'a qu'une étoffe de soie et une étoffe impure. Laquelle prend-on ?", choix: ["La soie", "L'impure", "Aucune des deux", "Les deux ensemble"], bonne: 0, explication: "« يُقَدَّمُ الْحَرِيرُ عَلَى النَّجِسِ عِنْدَ اجْتِمَاعِهِمَا » (al-Ujhūrī, par ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "239" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Texte : al-Mawwāq (21611/791), citant al-Kāfī, porte « إلَّا أَنْ يُوجَدَ غَيْرُهُ » ; il manque une négation, d'après ʿUlaysh : « إلَّا أَنْ لَا يُوجَدَ غَيْرُهُ » (n° 1462).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 424 (Shamela 21604, page 423) ; témoins : al-Kharashī et al-ʿAdawī (91/492) ; al-Mawwāq (21611/791) ; ʿUlaysh (21614/503) ; at-Tawḍīḥ (14442/639)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-248 */
+  /* FIN-UNITE-249 */
 ]);
