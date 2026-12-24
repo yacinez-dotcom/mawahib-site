@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.45
+/* Données — Glossaire, partie 3 — v2.46
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -209,7 +209,8 @@
    v2.42 : 8 termes de l’unité 243 (sal-01-21-51b à -56) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.43 : 4 termes de l’unité 244 (sal-01-21-57 à -61) ; « إِسْرَار » (déjà défini, autre emploi) et les autres termes, déjà définis, restent dans les fiches seulement.
    v2.44 : 8 termes de l’unité 245 (sal-01-21-61b à -67) ; « تَدَارُك » et « عَقْر » (déjà définis, autre emploi) et les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.45 : 5 termes de l’unité 246 (sal-01-21-68 à -73) ; « دَلْك » (déjà défini, autre emploi) et les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.45 : 5 termes de l’unité 246 (sal-01-21-68 à -73) ; « دَلْك » (déjà défini, autre emploi) et les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.46 : 2 termes de l’unité 247 (sal-01-21-74 à -79) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1078,6 +1079,9 @@ App.data.ajouterTermes([
   { ar: "سَنُّ التُّرَابِ", translit: "sannou t-tourâb", def: "Le fait de verser de la terre ; ici, pour fermer la niche où repose le défunt." },
   { ar: "رَضِيعَة", translit: "radîʿa", def: "Petite fille à l'âge de l'allaitement." },
   { ar: "زَعْفَرَان", translit: "zaʿfarân", def: "Safran : épice jaune, qui sert aussi à teindre et à parfumer les étoffes." },
-  { ar: "وَرْس", translit: "wars", def: "Plante jaune du Yémen, employée comme teinture et comme parfum." }
+  { ar: "وَرْس", translit: "wars", def: "Plante jaune du Yémen, employée comme teinture et comme parfum." },
+  /* Unité 247 */
+  { ar: "نَقْلُ الْمَيِّتِ", translit: "naqlou l-mayyit", def: "Transport du défunt d'un lieu à un autre pour l'y enterrer." },
+  { ar: "زِيَارَةُ الْقُبُورِ", translit: "ziyâratou l-qouboûr", def: "Visite des tombes, pour saluer les défunts, prier pour eux et penser à la mort." }
 /* FIN-GLOSSAIRE */
 ]);

@@ -1,11 +1,15 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 50 — v50.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 50 — v50.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-21 (les funérailles).
    v50.0 : unité 246 — sal-01-21-68 à -73, la terre plutôt que le cercueil, puis les actes permis (Mawāhib, t. 2, p. 234–235 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 419–421) (2026-12-24) ; nouvelle partie : sal-01-p49.js est figé à ≈ 182 Ko ;
            n° 1431 à 1438 ; témoins : al-Kharashī et al-ʿAdawī (91/485–487), al-Mawwāq (21611/765, 780–782),
-           ʿUlaysh (21614/491–493), at-Tawḍīḥ (14442/624–625, 634, 639–641, 644, 667). */
+           ʿUlaysh (21614/491–493), at-Tawḍīḥ (14442/624–625, 634, 639–641, 644, 667).
+   v50.1 : unité 247 — sal-01-21-74 à -79, suite des actes permis : devancer le convoi, transporter, pleurer, plusieurs défunts, visiter
+           les tombes (Mawāhib, t. 2, p. 235–238 ; al-Dardīr / al-Dasūqī, t. 1, p. 421–423) (2026-12-24) ; n° 1439 à 1445 ;
+           témoins : al-Kharashī et al-ʿAdawī (91/487–490), al-Mawwāq (21611/773, 775, 782–786), ʿUlaysh (21614/493–496),
+           at-Tawḍīḥ (14442/642–643, 659–661, 667–668). */
 App.data.ajouterFiches([
   /* Unité 246 — sal-01-21-68 à -73 : la terre plutôt que le cercueil, puis les actes permis */
   {
@@ -433,6 +437,441 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 421 (Shamela 21604, page 420) ; témoins : al-Kharashī et al-ʿAdawī (91/486–487) ; al-Mawwāq (21611/781–782) ; ʿUlaysh (21614/493) ; at-Tawḍīḥ (14442/644)."
     ],
     verification: "verifie"
+  },
+  /* Unité 247 — sal-01-21-74 à -79 : suite des actes permis, la visite des tombes */
+  {
+    id: "sal-01-21-74",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 74,
+    titre: "Permis : arriver avant le convoi, et s'asseoir avant que l'on pose le défunt",
+    titre_ar: "وَسَبْقُهَا وَجُلُوسٌ قَبْلَ وَضْعِهَا",
+    objectif: "Savoir si l'on peut devancer le convoi et s'asseoir en l'attendant.",
+    matn: "وَسَبْقُهَا وَجُلُوسٌ قَبْلَ وَضْعِهَا",
+    regle_pratique: "On peut arriver au cimetière avant le convoi, et s'y asseoir avant que le défunt soit posé à terre.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "C'est une permission. Devancer le convoi au lieu de la prière est permis aussi, mais il vaut mieux l'éviter (al-Dardīr)."
+    },
+    explication: "Deux petites permissions. La première : partir devant et attendre au bord de la tombe. Al-Kharashī en donne la raison : cela allège la peine de ceux qui accompagnent. Mais on accompagne le défunt jusqu'à la prière ; là, il vaut mieux ne pas le devancer. La seconde : s'asseoir sans attendre que les porteurs posent le جِنَازَة (jinâza). Saḥnūn rappelle que les compagnons du Prophète ﷺ s'asseyaient ainsi. Que l'on soit venu à pied ou sur une monture n'y change rien. Rester debout est permis aussi.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Il n'y a pas de mal à devancer le convoi et à l'attendre, ni à s'asseoir près de la tombe avant que le défunt soit posé.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par at-Tawḍīḥ)", avis: "Les compagnons s'asseyaient avant que le défunt soit descendu des épaules.", statut: "non_precise" },
+      { auteur: "Ibn Abī Zayd (par al-ʿAdawī)", avis: "Seul celui qui est à pied s'assoit ; celui qui est sur une monture n'en descend pas avant.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَجَازَ لِمُشَيِّعٍ سَبْقُهَا لِمَوْضِعِ دَفْنِهَا لَا لِمَوْضِعِ الصَّلَاةِ فَخِلَافُ الْأَوْلَى » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Si l'on est appelé à plusieurs enterrements dans des cimetières éloignés, on va à celui du plus méritant (Ibn al-Qaṣṣār, par al-Ḥaṭṭāb).",
+      "On n'est pas tenu de se lever au passage d'un convoi (at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Se lever au passage d'un convoi : la pratique a été abrogée (al-Bayān) ; pour Ibn Ḥabīb, seule l'obligation l'a été, et celui qui se lève est récompensé (at-Tawḍīḥ).",
+      "S'asseoir avant que le défunt soit posé : permis à tous (al-Dardīr, al-Kharashī), ou seulement à ceux qui vont à pied (Ibn Abī Zayd)."
+    ],
+    exemple: "M. Kaci marche avec une canne. Après la prière, son neveu l'emmène en voiture au cimetière, avant tout le monde. Il s'assoit sur le muret. Quand le convoi arrive, il reste assis, le temps que l'on pose le défunt. Il n'a rien fait de mal.",
+    erreurs_frequentes: [
+      "Reprocher à une personne fatiguée de s'être assise avant les autres.",
+      "Partir devant dès la maison et manquer d'accompagner le défunt jusqu'à la prière, sans raison."
+    ],
+    termes: [
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." },
+      { ar: "خِلَافُ الْأَوْلَى", translit: "khilâfou l-awlâ", def: "« Contraire au mieux » : acte permis, qu'il vaut mieux éviter." },
+      { ar: "تَشْيِيع", translit: "tachyîʿ", def: "Le fait d'accompagner un défunt jusqu'à la prière et à la tombe." }
+    ],
+    quiz: [
+      { q: "Peut-on arriver au cimetière avant le convoi ?", choix: ["Oui, c'est permis", "Non, c'est interdit", "Oui, mais seulement l'imam", "Non, sauf la nuit"], bonne: 0, explication: "« وَسَبْقُهَا وَجُلُوسٌ قَبْلَ وَضْعِهَا »." },
+      { q: "Où vaut-il mieux ne pas devancer le défunt ?", choix: ["À la tombe", "Chez lui", "À la porte du cimetière", "Au lieu de la prière"], bonne: 3, explication: "« لَا لِمَوْضِعِ الصَّلَاةِ فَخِلَافُ الْأَوْلَى » (al-Dardīr)." },
+      { q: "Mise en situation : M. Kaci s'assoit alors que les porteurs tiennent encore le brancard. Doit-il se relever ?", choix: ["Oui, tout de suite", "Non, s'asseoir est permis", "Oui, sinon la prière est à refaire", "Non, mais il doit jeûner"], bonne: 1, explication: "« وَلَا بَأْسَ بِالْجُلُوسِ عِنْدَ الْقَبْرِ قَبْلَ أَنْ تُوضَعَ عَنْ أَعْنَاقِ الرِّجَالِ » (Mālik, par al-Mawwāq)." },
+      { q: "Et rester debout jusqu'à ce qu'il soit posé ?", choix: ["C'est interdit", "C'est obligatoire", "C'est permis aussi", "C'est réservé à la famille"], bonne: 2, explication: "« وَجَازَ الْبَقَاءُ عَلَى الْقِيَامِ حَتَّى تُوضَعَ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "235" },
+    alertes: [
+      "Al-Ḥaṭṭāb juge ce segment clair, « تَصَوُّرُهُ وَاضِحٌ », et n'ajoute qu'un cas voisin : le reste vient d'al-Dardīr et des témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 421 (Shamela 21604, page 420) ; témoins : al-Kharashī et al-ʿAdawī (91/487) ; al-Mawwāq (21611/773, 782) ; ʿUlaysh (21614/493) ; at-Tawḍīḥ (14442/643)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-75",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 75,
+    titre: "Permis : transporter le défunt ailleurs",
+    titre_ar: "وَنَقْلٌ وَإِنْ مِنْ بَدْوٍ",
+    objectif: "Savoir à quelles conditions on peut transporter un défunt ailleurs.",
+    matn: "وَنَقْلٌ وَإِنْ مِنْ بَدْوٍ",
+    regle_pratique: "On peut transporter un défunt pour l'enterrer ailleurs, si son corps ne risque pas de se rompre, si on le traite avec respect et s'il y a une raison valable.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "S'il manque une seule de ces trois conditions, le transport est interdit (al-Dasūqī)."
+    },
+    explication: "Le نَقْلُ الْمَيِّتِ (naqlou l-mayyit) est permis, de la campagne à la ville comme de la ville à la campagne. Al-Dardīr pose trois conditions. Le corps doit supporter le trajet. Rien ne doit porter atteinte à sa dignité. Enfin, il faut une bonne raison : l'enterrer parmi les siens, permettre à la famille de lui rendre visite, l'éloigner d'un lieu que la mer menace, ou espérer la bénédiction d'un lieu. Al-Dasūqī explique ce qui protège sa dignité : un trajet court, un temps doux, un corps bien sec et des porteurs délicats. Deux compagnons, Saʿîd ibn Zayd et Saʿd ibn Abî Waqqâṣ, moururent à al-ʿAqîq et furent portés à Médine.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Il n'y a pas de mal à porter le défunt de la campagne à la ville, ou d'un lieu à un autre.", statut: "non_precise" },
+      { auteur: "Version transmise par ʿAlī (par al-Mawwāq)", avis: "Pas de mal à le porter vers la ville, si elle est proche.", statut: "non_precise" },
+      { auteur: "Al-Māzarī (par at-Tawḍīḥ)", avis: "L'école, à ce qu'il paraît, permet de transporter le défunt.", statut: "non_precise" },
+      { auteur: "Al-Kharashī", avis: "Quand c'est pour être parmi ses proches, c'est même recommandé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بِشَرْطِ أَنْ لَا يَنْفَجِرَ حَالَ نَقْلِهِ وَأَنْ لَا تُنْتَهَكَ حُرْمَتُهُ وَأَنْ يَكُونَ لِمَصْلَحَةٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le transport est permis avant l'enterrement, et après aussi, aux mêmes conditions (al-Dardīr, ʿUlaysh).",
+      "Mourir loin de chez soi n'est pas un malheur pour le croyant : al-Ḥaṭṭāb cite, d'après an-Nawādir, un récit où le ciel et la terre le pleurent, à défaut de ses proches."
+    ],
+    divergences: [
+      "La distance : al-Kharashī parle d'un lieu proche ; al-Dardīr n'en fait pas une condition, mais al-Dasūqī compte un trajet court parmi ce qui protège la dignité du défunt."
+    ],
+    exemple: "Le grand-père est mort au hameau, à vingt kilomètres du bourg où reposent sa femme et ses frères. Il fait frais. Ses petits-fils l'installent avec soin à l'arrière du fourgon et roulent doucement. Il sera enterré près des siens.",
+    erreurs_frequentes: [
+      "Croire que l'on doit toujours enterrer là où la personne est morte.",
+      "Transporter le défunt à tout prix, alors que son corps ne le supporterait pas."
+    ],
+    termes: [
+      { ar: "نَقْلُ الْمَيِّتِ", translit: "naqlou l-mayyit", def: "Transport du défunt d'un lieu à un autre pour l'y enterrer." },
+      { ar: "مُبَاح", translit: "moubâh", def: "Acte neutre : le faire ou s'en abstenir revient au même." }
+    ],
+    quiz: [
+      { q: "Combien de conditions al-Dardīr pose-t-il ?", choix: ["Une", "Trois", "Cinq", "Aucune"], bonne: 1, explication: "« بِشَرْطِ أَنْ لَا يَنْفَجِرَ حَالَ نَقْلِهِ وَأَنْ لَا تُنْتَهَكَ حُرْمَتُهُ وَأَنْ يَكُونَ لِمَصْلَحَةٍ » (al-Dardīr)." },
+      { q: "Laquelle de ces raisons est valable ?", choix: ["L'enterrer parmi les siens", "Montrer la richesse de la famille", "Suivre la mode du moment", "Éviter de creuser"], bonne: 0, explication: "« أَوْ لِيُدْفَنَ بَيْنَ أَهْلِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : une famille veut transporter un défunt dont le corps ne tiendrait pas pendant le trajet. Que dit-on ?", choix: ["C'est recommandé", "C'est permis si la famille est d'accord", "C'est permis la nuit", "C'est interdit"], bonne: 3, explication: "« فَإِنْ تَخَلَّفَ شَرْطٌ مِنْ هَذِهِ الشُّرُوطِ الثَّلَاثَةِ كَانَ النَّقْلُ حَرَامًا » (al-Dasūqī)." },
+      { q: "Vers quelle ville furent portés Saʿīd ibn Zayd et Saʿd ibn Abī Waqqāṣ ?", choix: ["La Mecque", "Damas", "Médine", "Kairouan"], bonne: 2, explication: "« فَحُمِلَا لِلْمَدِينَةِ » (Ibn Ḥabīb, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "235" },
+    alertes: [
+      "Le « ص » porte « وَنُقِلَ » ; al-Dardīr, al-Kharashī et ʿUlaysh lisent « وَنَقْلٌ ».",
+      "Al-Dardīr remarque que Khalīl aurait dû dire « même de la ville à la campagne » : c'est ce sens que l'on aurait pu croire interdit.",
+      "Texte : dans le récit d'an-Nawādir, Mawāhib (569/785) vocalise « بِوَاكِيهِ » ; lu « بَوَاكِيهِ », « ceux qui le pleurent » (n° 1439).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 421 (Shamela 21604, page 420) ; témoins : al-Kharashī et al-ʿAdawī (91/487) ; al-Mawwāq (21611/782) ; ʿUlaysh (21614/493–494) ; at-Tawḍīḥ (14442/642)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-76",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 76,
+    titre: "Permis : pleurer, sans élever la voix ni dire de mal",
+    titre_ar: "وَبُكًى عِنْدَ مَوْتِهِ وَبَعْدَهُ بِلَا رَفْعِ صَوْتٍ وَقَوْلٍ قَبِيحٍ",
+    objectif: "Savoir ce qui est permis et ce qui ne l'est pas quand on pleure un mort.",
+    matn: "وَبُكًى عِنْدَ مَوْتِهِ وَبَعْدَهُ بِلَا رَفْعِ صَوْتٍ وَقَوْلٍ قَبِيحٍ",
+    regle_pratique: "On peut pleurer un mort, au moment de sa mort et après, sans crier et sans dire de paroles interdites.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Pleurer en criant ou avec des paroles interdites est interdit (al-Dardīr)."
+    },
+    explication: "Les larmes sont permises. ʿOumar gronda un jour des femmes qui pleuraient un mort. Le Prophète ﷺ lui dit de les laisser : l'œil verse des larmes, le cœur est touché, la peine est récente. Ce qui est interdit, c'est la نِيَاحَة (niyâha), les cris et les lamentations. Ce sont aussi les paroles qui protestent contre le décret d'Allah ou qui vantent des injustices, comme : « Ô toi qui pillais les biens ! » Se frapper les joues, déchirer ses vêtements, se raser la tête de chagrin, tout cela est interdit aussi. Le mot de Khalīl, بُكَاء (boukâ'), se lit de deux façons ; al-Dardīr retient la forme brève, qui désigne les larmes silencieuses.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Pleurer avant et après la mort est permis, sans élever la voix, sans mauvaise parole et sans que les femmes se réunissent pour cela.", statut: "non_precise" },
+      { auteur: "Al-Fākihānī (par al-Ḥaṭṭāb)", avis: "Les pleurs sont permis sans lamentations ; se frapper les joues et déchirer ses vêtements est interdit.", statut: "non_precise" },
+      { auteur: "At-Tādalī (par al-ʿAdawī)", avis: "Élever la voix est permis au moment de la mort, mais pas après.", statut: "qawl" },
+      { auteur: "Al-Laqānī (par al-ʿAdawī)", avis: "La mauvaise parole est interdite ; élever la voix est déconseillé.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بِلَا رَفْعِ صَوْتٍ » et « وَحُرِّمَ مَعَهُمَا أَوْ مَعَ أَحَدِهِمَا » (al-Dardīr).",
+    tarjih_hattab: "As-Suhaylī pensait que se frapper la joue n'est que déconseillé. Al-Ḥaṭṭāb le conteste, à cause du hadith : « Il n'est pas des nôtres, celui qui se frappe les joues et déchire ses vêtements. »",
+    tanbihat: [
+      "Al-Dardīr précise que cette permission veut dire « contraire au mieux ».",
+      "Se réunir pour pleurer est déconseillé, même en silence (al-Mawwāq, al-Dasūqī).",
+      "« Il n'est pas des nôtres » veut dire : il ne suit pas notre voie. Cela ne fait pas sortir de l'islam (al-ʿAdawī)."
+    ],
+    divergences: [
+      "Élever la voix : interdit (al-Dardīr, al-Dasūqī, ʿUlaysh), déconseillé (al-Laqānī), ou permis au seul moment de la mort (at-Tādalī)."
+    ],
+    exemple: "Au chevet de sa mère, Mehdi pleure sans pouvoir s'arrêter. Il a honte. Son oncle pose la main sur son épaule : « Pleure. Ce n'est pas un manque de foi. » Personne ne crie. On entend seulement quelqu'un répéter : « Nous sommes à Allah. »",
+    erreurs_frequentes: [
+      "Croire que pleurer est un péché ou un manque de foi.",
+      "Gronder une personne en deuil parce qu'elle a des larmes.",
+      "Se frapper le visage ou déchirer ses vêtements pour montrer sa peine."
+    ],
+    termes: [
+      { ar: "بُكَاء", translit: "boukâ'", def: "Pleurs. Al-Dardīr distingue la forme longue du mot, les pleurs avec un son, et la forme brève, les larmes sans son." },
+      { ar: "نِيَاحَة", translit: "niyâha", def: "Lamentations à voix haute sur un mort." },
+      { ar: "اسْتِرْجَاع", translit: "istirjâʿ", def: "Dire « innâ li-Llâhi wa innâ ilayhi râjiʿoûn » (nous sommes à Allah et c'est à Lui que nous retournons) à l'annonce d'un malheur." }
+    ],
+    quiz: [
+      { q: "Pleurer un mort en silence est :", choix: ["Permis", "Interdit", "Un manque de foi", "Une cause de punition"], bonne: 0, explication: "« الْبُكَاءُ قَبْلَ الْمَوْتِ وَبَعْدَهُ مُبَاحٌ » (Ibn Ḥabīb, par al-Mawwāq)." },
+      { q: "Que dit le Prophète ﷺ à ʿUmar, qui grondait des femmes en larmes ?", choix: ["De les faire sortir", "De les faire jeûner", "De les laisser", "De pleurer avec elles"], bonne: 2, explication: "« دَعْهُنَّ يَا ابْنَ الْخَطَّابِ » (par al-Mawwāq)." },
+      { q: "Mise en situation : un proche se frappe les joues en criant. Que disent les textes ?", choix: ["C'est permis au cimetière", "C'est interdit", "C'est recommandé le premier jour", "C'est un signe d'amour à encourager"], bonne: 1, explication: "« لَيْسَ مِنَّا مَنْ ضَرَبَ الْخُدُودَ وَشَقَّ الْجُيُوبَ » (cité par al-Ḥaṭṭāb)." },
+      { q: "Se réunir exprès pour pleurer est, d'après al-Dasūqī :", choix: ["Obligatoire", "Recommandé", "Sans aucune gêne", "Déconseillé"], bonne: 3, explication: "« إنْ لَمْ يَجْتَمِعُوا لَهُ وَإِلَّا كُرِهَ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "235" },
+    alertes: [
+      "Le « ص » ne porte que « بِلَا رَفْعِ صَوْتٍ » ; le reste vient d'al-Dardīr.",
+      "Texte : pour « se frapper les joues », al-Kharashī (91/487) et al-Mawwāq (21611/783) portent « ذَلَقَ » ; al-ʿAdawī ne trouve ce sens dans aucun dictionnaire et propose « دَلَقَ ». Le sens est donné par les textes eux-mêmes ; le mot n'est pas repris (n° 1440).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 421–422 (Shamela 21604, pages 420–421) ; témoins : al-Kharashī et al-ʿAdawī (91/487) ; al-Mawwāq (21611/782–783) ; ʿUlaysh (21614/494) ; at-Tawḍīḥ (14442/668)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-77",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 77,
+    titre: "Permis en cas de nécessité : plusieurs défunts dans une tombe",
+    titre_ar: "وَجَمْعُ أَمْوَاتٍ بِقَبْرٍ لِضَرُورَةٍ",
+    objectif: "Savoir quand on peut enterrer plusieurs défunts dans une même tombe.",
+    matn: "وَجَمْعُ أَمْوَاتٍ بِقَبْرٍ لِضَرُورَةٍ",
+    regle_pratique: "On peut enterrer plusieurs défunts dans une même tombe en cas de nécessité seulement, comme le manque de place ou de fossoyeur.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Sans nécessité, les enterrer ensemble est déconseillé, et rouvrir une tombe pour y mettre un autre défunt n'est pas permis (al-Dardīr)."
+    },
+    explication: "La règle est une tombe pour chacun. La ضَرُورَة (daroûra), la nécessité, permet d'y déroger : le terrain est trop petit, les morts sont trop nombreux, personne ne peut creuser. Peu importe alors qu'ils soient hommes ou femmes, parents ou non. Al-Kharashī rappelle qu'à Ouhoud le Prophète ﷺ fit réunir les martyrs par deux dans une même tombe. Sans nécessité, on distingue deux cas. Les enterrer ensemble au même moment est déconseillé. Rouvrir plus tard une tombe occupée n'est pas permis, même pour un proche parent. On ne rassemble pas non plus les os de l'ancien défunt pour faire de la place.",
+    aqwal: [
+      { auteur: "Aṣbagh et ʿĪsā (par Ibn Nājī, dans al-Ḥaṭṭāb)", avis: "Ce n'est permis qu'en cas de nécessité.", statut: "non_precise" },
+      { auteur: "Al-Jazūlī (par al-Ḥaṭṭāb)", avis: "Sans nécessité, l'avis répandu est que ce n'est pas permis ; un autre avis le permet.", statut: "mashhur" },
+      { auteur: "Al-Fākihānī (par al-Ḥaṭṭāb)", avis: "Sans nécessité, c'est déconseillé.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Kharashī)", avis: "On met un peu de terre entre les défunts.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Les linceuls suffisent à les séparer.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَا يَجُوزُ فَتْحُ قَبْرٍ لِدَفْنِ آخَرَ فِيهِ إلَّا لِضَرُورَةٍ » et « وَكُرِهَ جَمْعُهُمْ فِي آنٍ وَاحِدٍ لِغَيْرِ ضَرُورَةٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "En cas de nécessité, deux défunts peuvent aussi partager un linceul (an-Nawādir, par al-Ḥaṭṭāb).",
+      "Un nouveau-né peut être enterré avec sa mère, qu'il ait crié ou non à la naissance (Ibn Ḥabīb, par al-Ḥaṭṭāb).",
+      "Mettre de la terre entre eux est recommandé, et non obligatoire (al-ʿAdawī)."
+    ],
+    divergences: [
+      "Sans nécessité : déconseillé (al-Fākihānī, al-Dardīr, al-Kharashī, ʿUlaysh) ou non permis (al-Jazūlī).",
+      "Entre les défunts : un peu de terre (Ibn al-Qāsim) ou les linceuls seuls (Ashhab)."
+    ],
+    exemple: "Après le glissement de terrain, le village compte trente morts et un seul carré de terre praticable. On creuse dix tombes, trois défunts dans chacune, avec un peu de terre entre eux. L'année suivante, une famille demande à rouvrir la tombe du père pour y placer la mère, alors qu'il reste de la place à côté. On lui creuse une autre tombe.",
+    erreurs_frequentes: [
+      "Rouvrir une tombe par simple souhait de réunir une famille.",
+      "Croire que des défunts qui ne sont pas parents ne peuvent jamais partager une tombe."
+    ],
+    termes: [
+      { ar: "ضَرُورَة", translit: "daroûra", def: "Nécessité : situation où la Loi permet ce qui est d'ordinaire interdit, dans la mesure du besoin." },
+      { ar: "قَبْر", translit: "qabr", def: "Tombe." },
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." }
+    ],
+    quiz: [
+      { q: "Dans quel cas peut-on réunir plusieurs défunts dans une tombe ?", choix: ["Quand la famille est nombreuse", "Quand ils sont du même âge", "En cas de nécessité", "Toujours, sans condition"], bonne: 2, explication: "« وَجَمْعُ أَمْوَاتٍ بِقَبْرٍ لِضَرُورَةٍ »." },
+      { q: "Quel est un exemple de nécessité ?", choix: ["L'envie d'être ensemble", "Le manque de place", "Le prix d'une pierre", "Le mauvais temps annoncé"], bonne: 1, explication: "« كَضِيقِ مَكَانٍ أَوْ تَعَذُّرِ حَافِرٍ » (al-Dardīr)." },
+      { q: "Mise en situation : le cimetière a de la place, mais des enfants veulent rouvrir la tombe de leur père pour y mettre leur mère. Que leur dit-on ?", choix: ["C'est recommandé pour des époux", "C'est permis après un an", "C'est obligatoire", "Ce n'est pas permis sans nécessité"], bonne: 3, explication: "« فَلَا يَجُوزُ فَتْحُ قَبْرٍ لِدَفْنِ آخَرَ فِيهِ إلَّا لِضَرُورَةٍ » (al-Dardīr)." },
+      { q: "Que met-on entre eux, selon Ibn al-Qāsim ?", choix: ["Un peu de terre", "Une planche", "Un tapis", "Rien, c'est interdit"], bonne: 0, explication: "« مِنْ جَعْلِ شَيْءٍ مِنْ التُّرَابِ بَيْنَهُمْ » (Ibn al-Qāsim, par al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "235-236" },
+    alertes: [
+      "Texte : al-ʿAdawī (91/488), sur le linceul commun, cite « وَأَمَّا لِغَيْرِهَا فَمَكْرُوهٌ وَإِنْ كَانُوا أَجَانِبَ » ; on attend « وَإِنْ كَانُوا مَحَارِمَ », « même s'ils sont proches parents », d'après la phrase d'al-Kharashī sur la même page (n° 1441).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 422 (Shamela 21604, page 421) ; témoins : al-Kharashī et al-ʿAdawī (91/487–488) ; al-Mawwāq (21611/783–784) ; ʿUlaysh (21614/494) ; at-Tawḍīḥ (14442/667)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-77b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 77,
+    titre: "Le plus méritant est placé du côté de la qibla",
+    titre_ar: "وَوَلِيَ الْقِبْلَةَ الْأَفْضَلُ",
+    objectif: "Savoir dans quel ordre placer des défunts qui partagent une tombe.",
+    matn: "وَوَلِيَ الْقِبْلَةَ الْأَفْضَلُ",
+    regle_pratique: "Quand plusieurs défunts partagent une tombe, il est recommandé de placer le plus méritant du côté de la qibla : l'homme, puis l'enfant, puis la femme.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer : c'est une recommandation."
+    },
+    explication: "À Ouhoud, le Prophète ﷺ demandait, pour chaque paire de martyrs : « Lequel connaissait le plus de Coran ? » On lui en montrait un, et il le plaçait le premier dans la niche. C'est la base de la règle. La première place, celle qui touche à la قِبْلَة (qibla), revient au plus méritant. Entre des défunts différents, l'ordre est fixé : un homme, puis un garçon, puis une femme. Entre deux hommes, on regarde la science et la piété. Al-Dardīr cite aussi l'homme libre avant l'esclave, selon le droit de l'époque. Le même ordre vaut quand on creuse des tombes voisines au même endroit.",
+    aqwal: [
+      { auteur: "Al-Mudawwana (par al-Ḥaṭṭāb)", avis: "Si un homme et une femme sont enterrés ensemble, l'homme est du côté de la qibla.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "L'homme vers la qibla, puis le garçon, puis la femme.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Le même ordre se déduit pour des tombes séparées au même endroit.", statut: "non_precise" },
+      { auteur: "As-Saṭṭī (par Ibn ʿArafa, dans al-Ḥaṭṭāb)", avis: "Interrogé sur le choix entre deux époux morts ensemble, il répondit que la chose était large.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : le plus méritant est placé « نَدْبًا » vers la qibla, « وَقُدِّمَ الذَّكَرُ عَلَى الْأُنْثَى وَالْكَبِيرُ عَلَى الصَّغِيرِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le plus méritant est aussi enterré le premier (al-Kharashī).",
+      "Al-Ḥaṭṭāb complète la citation d'Ibn ʿArafa avec le texte entier de la Mudawwana. À la question de la terre entre un homme et une femme, la réponse fut : « Je n'ai rien entendu de Mālik à ce sujet. »"
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī, al-Mawwāq et ʿUlaysh donnent le même ordre."
+    ],
+    exemple: "L'épidémie a emporté le même soir un vieil homme, son petit-fils et une voisine. Il n'y a qu'une tombe. On couche d'abord le grand-père, tout contre le côté de la qibla. Puis l'enfant. Puis la voisine. Un peu de terre les sépare.",
+    erreurs_frequentes: [
+      "Placer les défunts dans l'ordre des décès.",
+      "Refaire une tombe parce que l'ordre n'a pas été suivi."
+    ],
+    termes: [
+      { ar: "قِبْلَة", translit: "qibla", def: "Direction de la prière (vers la Kaʿba)." },
+      { ar: "لَحْد", translit: "lahd", def: "Niche creusée au fond de la tombe, du côté de la qibla, où l'on couche le défunt." },
+      { ar: "مَنْدُوب", translit: "mandoûb", def: "Recommandé. Chez Khalīl : synonyme de mustaḥabb." }
+    ],
+    quiz: [
+      { q: "De quel côté place-t-on le plus méritant ?", choix: ["Au fond, sous les autres", "Du côté de l'entrée", "Là où il reste de la place", "Du côté de la qibla"], bonne: 3, explication: "« وَوَلِيَ الْقِبْلَةَ الْأَفْضَلُ »." },
+      { q: "Que demandait le Prophète ﷺ à Uḥud ?", choix: ["Lequel connaissait le plus de Coran", "Lequel était le plus âgé", "Lequel était le plus riche", "Lequel était mort le premier"], bonne: 0, explication: "« أَيُّهُمْ كَانَ أَكْثَرَ أَخْذًا لِلْقُرْآنِ » (par al-Mawwāq)." },
+      { q: "Mise en situation : un homme, un garçon et une femme doivent partager une tombe. Quel est l'ordre, en partant de la qibla ?", choix: ["La femme, l'homme, le garçon", "Le garçon, la femme, l'homme", "L'homme, le garçon, la femme", "L'ordre des décès"], bonne: 2, explication: "« فَالرَّجُلُ لِلْقِبْلَةِ ثُمَّ الصَّبِيُّ ثُمَّ الْمَرْأَةُ » (Ibn al-Qāsim, par al-Mawwāq)." },
+      { q: "Pour des tombes séparées, au même endroit ?", choix: ["Aucun ordre n'est cité", "Le même ordre s'applique", "L'ordre s'inverse", "On tire au sort chaque fois"], bonne: 1, explication: "« يُؤْخَذُ مِنْهُ التَّرْتِيبُ فِي تَعَدُّدِ قُبُورِهِمْ بِمَكَانٍ وَاحِدٍ » (Ibn ʿArafa, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "236" },
+    alertes: [
+      "Le segment se lit « وَوَلِيَ الْقِبْلَةَ » ; al-Dardīr et ʿUlaysh vocalisent « وُلِّيَ », « on met du côté de ». La règle ne change pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 422 (Shamela 21604, page 421) ; témoins : al-Kharashī et al-ʿAdawī (91/488) ; al-Mawwāq (21611/783–784) ; ʿUlaysh (21614/494)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-78",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 78,
+    titre: "Une seule prière pour plusieurs défunts : dans quel ordre les placer",
+    titre_ar: "أَوْ بِصَلَاةٍ يَلِي الْإِمَامَ رَجُلٌ فَطِفْلٌ فَعَبْدٌ فَخَصِيٌّ فَخُنْثَى كَذَلِكَ",
+    objectif: "Savoir prier en une fois sur plusieurs défunts.",
+    matn: "أَوْ بِصَلَاةٍ يَلِي الْإِمَامَ رَجُلٌ فَطِفْلٌ فَعَبْدٌ فَخَصِيٌّ فَخُنْثَى كَذَلِكَ",
+    regle_pratique: "On peut prier une seule fois sur plusieurs défunts, et c'est même mieux ; il est recommandé de placer les hommes au plus près de l'imam, puis les garçons, puis les femmes et les filles.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "La prière est valable si l'ordre n'a pas été respecté (Ibn Rushd, par al-Mawwāq, fiche 61)."
+    },
+    explication: "Plusieurs défunts attendent. Faut-il une prière pour chacun ? On a le choix, mais une seule prière pour tous est préférable. ʿUlaysh dit pourquoi : on espère que la bénédiction des uns profite aux autres. On les place l'un derrière l'autre, entre l'imam et la qibla. Au plus près de l'imam, les hommes. Puis les garçons. Les femmes viennent en dernier, puis les filles. Khalīl cite entre les deux des cas propres aux textes anciens : l'esclave, l'eunuque, خَصِيّ (khasiyy), et la personne dont le sexe n'est pas établi, خُنْثَى (khounthâ). Entre défunts d'une même catégorie, on place d'abord le plus savant, puis le plus pieux, puis le plus âgé. À égalité, on tire au sort, sauf si les familles s'entendent.",
+    aqwal: [
+      { auteur: "Mālik et Ibn al-Qāsim, al-Mudawwana (par al-Mawwāq)", avis: "Quand plusieurs défunts sont là, il ne convient pas que l'imam prie sur certains et fasse attendre les autres.", statut: "non_precise" },
+      { auteur: "Al-Jawāhir (par Ibn Nājī, dans al-Ḥaṭṭāb)", avis: "On a le choix entre une prière pour chacun et une seule pour tous.", statut: "non_precise" },
+      { auteur: "Ibn Rushd, al-Muqaddimāt (par al-Mawwāq)", avis: "Dans une même catégorie : le plus savant, puis le plus vertueux, puis le plus âgé.", statut: "non_precise" },
+      { auteur: "Deux avis cités par Ibn Rushd (dans al-Ḥaṭṭāb)", avis: "Entre un savant et un homme pieux, l'un ou l'autre passe d'abord.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Māzarī, dans at-Tawḍīḥ)", avis: "L'esclave adulte passe avant le garçon libre, car il peut être imam.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بَلْ الْجَمْعُ أَفْضَلُ مِنْ إفْرَادِ كُلِّ جِنَازَةٍ بِصَلَاةٍ » et « يَلِي نَدْبًا الْإِمَامَ رَجُلٌ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La catégorie passe avant le mérite : un homme est placé avant un garçon, même si celui-ci était plus savant (al-ʿAdawī).",
+      "Si l'imam n'a eu l'intention que pour l'un des défunts, on refait la prière pour l'autre, enterré ou non (al-ʿUtbiyya, par at-Tawḍīḥ, 14442/661)."
+    ],
+    divergences: [
+      "Le nombre de rangs change selon les auteurs : douze (al-Bayān), seize (al-Māzarī), vingt (Ibn Muḥriz, al-Dardīr).",
+      "Prier une fois pour tous : préférable (al-Dardīr, al-Kharashī, ʿUlaysh), ou au choix (al-Jawāhir)."
+    ],
+    exemple: "Trois brancards sont posés devant l'imam : un homme, une femme et un petit garçon. Il demande que l'on rapproche l'homme de lui, l'enfant juste derrière, la femme ensuite, vers le mur de la qibla. Puis il commence une seule prière, avec l'intention pour les trois.",
+    erreurs_frequentes: [
+      "Faire attendre une famille pour lui réserver une prière à part, sans raison.",
+      "Oublier de formuler l'intention pour tous les défunts."
+    ],
+    termes: [
+      { ar: "خَصِيّ", translit: "khasiyy", def: "Eunuque ; ici, selon al-Dasūqī, l'homme dont le membre est coupé." },
+      { ar: "خُنْثَى", translit: "khounthâ", def: "Hermaphrodite, dont le sexe n'est pas établi." },
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." }
+    ],
+    quiz: [
+      { q: "Pour plusieurs défunts, que vaut-il mieux faire ?", choix: ["Une seule prière pour tous", "Une prière pour chacun", "Prier pour le plus âgé seulement", "Prier un jour pour chacun"], bonne: 0, explication: "« بَلْ الْجَمْعُ أَفْضَلُ » (al-Dardīr)." },
+      { q: "Qui place-t-on au plus près de l'imam ?", choix: ["Les enfants", "Les femmes", "Ceux de sa famille", "Les hommes"], bonne: 3, explication: "« يَلِي الْإِمَامَ رَجُلٌ فَطِفْلٌ »." },
+      { q: "Mise en situation : deux hommes sont à égalité en tout, et leurs familles n'arrivent pas à s'entendre sur l'ordre. Que fait-on ?", choix: ["On prie sans aucun ordre", "On tire au sort", "On renonce à la prière commune", "Le plus riche passe d'abord"], bonne: 1, explication: "« فَإِنْ وَقَعَ التَّسَاوِي فَالْقُرْعَةُ بِاتِّفَاقٍ » (Ibn Nājī, par al-Ḥaṭṭāb)." },
+      { q: "Entre deux hommes, qui passe d'abord, selon Ibn Rushd ?", choix: ["Le plus grand", "Celui qui est mort le premier", "Le plus savant", "Le plus jeune"], bonne: 2, explication: "« قُدِّمَ إلَى الْإِمَامِ أَعْلَمُهُمْ ثُمَّ أَفْضَلُهُمْ ثُمَّ أَسَنُّهُمْ » (Ibn Rushd, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "236" },
+    alertes: [
+      "Le « ص » porte « وَبِصَلَاةٍ » et s'arrête à « فَطِفْلٌ » ; le reste vient d'al-Dardīr.",
+      "L'esclavage, l'eunuque et leurs rangs appartiennent au droit classique ; la règle pratique n'en garde que ce qui sert aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 422 (Shamela 21604, page 421) ; témoins : al-Kharashī et al-ʿAdawī (91/488) ; al-Mawwāq (21611/775, 784–785) ; ʿUlaysh (21614/494–495) ; at-Tawḍīḥ (14442/659–661)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-78b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 78,
+    titre: "Des défunts de même catégorie peuvent aussi être mis en ligne",
+    titre_ar: "وَفِي الصِّنْفِ أَيْضًا الصَّفُّ",
+    objectif: "Connaître la seconde façon de disposer plusieurs défunts.",
+    matn: "وَفِي الصِّنْفِ أَيْضًا الصَّفُّ",
+    regle_pratique: "On peut aussi placer les défunts côte à côte, sur une seule ligne devant l'imam ; il se tient alors devant le plus méritant.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "C'est une permission : l'une ou l'autre disposition convient."
+    },
+    explication: "À la fiche 78, les défunts étaient l'un derrière l'autre, vers la qibla. Ici, on les met en ligne, tête contre pieds, de la droite à la gauche de l'imam : c'est le صَفّ (ṣaff). L'imam se place devant le plus méritant. À sa droite, on met le suivant, les pieds près de la tête du premier. À sa gauche, le troisième, la tête du côté des pieds du premier. Et ainsi de suite, un à droite, un à gauche. Khalīl parle de défunts d'une même catégorie, des hommes par exemple. Mais al-Dardīr et al-Dasūqī étendent la permission à des catégories différentes. Mālik préférait d'abord la première disposition ; il finit par tenir les deux pour égales.",
+    aqwal: [
+      { auteur: "Mālik (par Ibn Rushd, dans al-Mawwāq)", avis: "Au début, il jugeait mieux de les placer l'un devant l'autre ; ensuite, il admit une seule ligne sans préférer l'une ou l'autre.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par at-Tawḍīḥ)", avis: "La ligne est réservée à des défunts d'une même catégorie.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-ʿAdawī)", avis: "On alterne : un à droite, un à gauche, et la ligne ne se limite pas à une seule catégorie.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : « وَجَازَ فِي الصِّنْفِ الْوَاحِدِ » et « بَلْ الْمُتَعَدِّدُ كَذَلِكَ » (al-Dardīr) ; al-Dasūqī : « وَهَذَا الْحَمْلُ هُوَ الصَّوَابُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Si les défunts sont très nombreux, on fait plusieurs lignes, de préférence en nombre impair ; l'imam se tient au milieu de celle du milieu (Ibn Rushd, par al-Mawwāq et at-Tawḍīḥ).",
+      "« Très nombreux » : vingt et plus, d'après Ibn Ḥabīb (at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Après le deuxième, on alterne droite et gauche (Ibn Rushd, Ibn ʿAbd al-Salām), ou l'on met tous les autres à gauche (at-Tawḍīḥ). Al-ʿAdawī juge la première façon plus forte ; al-Dardīr admet les deux.",
+      "Une seule catégorie (al-Lakhmī, Ibn al-Ḥājib) ou toutes (Ibn Rushd, al-Dardīr, al-Dasūqī, ʿUlaysh)."
+    ],
+    exemple: "La cour de la mosquée est large, mais peu profonde. Quatre hommes sont morts dans l'accident. On pose les brancards en ligne, bout à bout. L'imam se place devant le vieux professeur de Coran. Les trois autres sont répartis à sa droite et à sa gauche.",
+    erreurs_frequentes: [
+      "Croire qu'il n'existe qu'une seule disposition valable.",
+      "Faire déplacer les brancards alors que la ligne convient déjà."
+    ],
+    termes: [
+      { ar: "صَفّ", translit: "ṣaff", def: "Rang de prière." },
+      { ar: "قِبْلَة", translit: "qibla", def: "Direction de la prière (vers la Kaʿba)." },
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." }
+    ],
+    quiz: [
+      { q: "Comment sont placés les défunts dans cette seconde disposition ?", choix: ["En cercle", "En ligne, de la droite à la gauche de l'imam", "L'un sur l'autre", "Derrière l'imam"], bonne: 1, explication: "« وَفِي الصِّنْفِ أَيْضًا الصَّفُّ » ; « مُمْتَدًّا مِنْ الْيَمِينِ إلَى الشِّمَالِ » (ʿUlaysh)." },
+      { q: "Devant qui l'imam se tient-il ?", choix: ["Devant le plus jeune", "Devant le premier arrivé", "Devant le plus méritant", "Au bout de la ligne"], bonne: 2, explication: "« وَيَقِفُ الْإِمَامُ عِنْدَ أَفْضَلِهِمْ » (al-Dardīr)." },
+      { q: "Mise en situation : quatre brancards sont déjà alignés côte à côte. Un fidèle veut les remettre l'un derrière l'autre. Est-ce nécessaire ?", choix: ["Non, les deux façons conviennent", "Oui, la ligne annule la prière", "Oui, sauf la nuit", "Non, mais il faut deux imams"], bonne: 0, explication: "« وَلَمْ يُفَضِّلْ إحْدَى الصُّورَتَيْنِ عَلَى الْأُخْرَى » (Mālik, par al-Mawwāq)." },
+      { q: "Où place-t-on le deuxième en mérite ?", choix: ["À l'arrière", "À la gauche de l'imam, toujours", "Loin des autres", "À la droite de l'imam"], bonne: 3, explication: "« وَالْمَفْضُولُ عَلَى يَمِينِهِ رِجْلَاهُ عِنْدَ رَأْسِ الْفَاضِلِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "236" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "Texte : al-Kharashī (91/488) porte « رَجُلًا الْمَفْضُولُ عِنْدَ رَأْسِ الْفَاضِلِ » ; lu « رِجْلَا الْمَفْضُولِ », « les pieds », d'après al-Dardīr (n° 1442).",
+      "Texte : al-Mawwāq (21611/784) porte « قَامَ فِيهَا بَيْنَ رَجُلَيْنِ الَّذِي عَلَى يَمِينِهِ » ; lu « بَيْنَ رِجْلَيْ », d'après at-Tawḍīḥ (14442/660) (n° 1443).",
+      "Texte : al-Mawwāq (21611/785) porte « وَفِي الصَّفِّ أَيْضًا الصَّفُّ » ; lu « الصِّنْفِ », d'après tous les autres (n° 1444).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 422 (Shamela 21604, page 421) ; témoins : al-Kharashī et al-ʿAdawī (91/488–489) ; al-Mawwāq (21611/784–785) ; ʿUlaysh (21614/495) ; at-Tawḍīḥ (14442/659–660)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-79",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 79,
+    titre: "Visiter les tombes, sans limite fixée",
+    titre_ar: "وَزِيَارَةُ الْقُبُورِ بِلَا حَدٍّ",
+    objectif: "Savoir quand et comment visiter les tombes.",
+    matn: "وَزِيَارَةُ الْقُبُورِ بِلَا حَدٍّ",
+    regle_pratique: "Il est recommandé aux hommes de visiter les tombes, sans jour, durée ni formule imposés, pour réfléchir à la mort et prier pour les défunts.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer : aucun jour ni aucune fréquence n'est fixé."
+    },
+    explication: "Khalīl range la زِيَارَةُ الْقُبُورِ (ziyâratou l-qouboûr) parmi les actes permis. Al-Dardīr corrige : elle est recommandée. Le Prophète ﷺ a dit : « Je vous avais interdit de visiter les tombes ; visitez-les. » Quand ? Quand on veut. Mālik précise que l'on ne réserve pas de jour ; si beaucoup y vont le vendredi, c'est pour le mérite de ce jour et parce que l'on est libre. En entrant, on salue : « السَّلَامُ عَلَيْكُمْ دَارَ قَوْمٍ مُؤْمِنِينَ » (« Que la paix soit sur vous, demeure de croyants »). On prie pour les défunts, on pense à sa propre fin. Il convient de ne pas manger ni boire sur les tombes. Pour les femmes, les avis se partagent.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Il n'y a pas de mal à visiter les tombes, à s'asseoir près d'elles et à les saluer en passant.", statut: "non_precise" },
+      { auteur: "Mālik (par Zarrūq, dans al-Dasūqī)", avis: "La visite n'est pas réservée à un jour précis.", statut: "non_precise" },
+      { auteur: "Al-Madkhal (par al-Ḥaṭṭāb)", avis: "Pour les femmes, trois avis : interdit ; permis avec pudeur et retenue ; permis à la femme âgée et non à la jeune. L'auteur l'interdit pour son époque.", statut: "non_precise" },
+      { auteur: "Ath-Thaʿālibī (par al-Ḥaṭṭāb)", avis: "Tous l'admettent pour les hommes. Pour les femmes : permis aux plus âgées, interdit aux jeunes dont on craint la tentation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَجَازَ زِيَارَةُ الْقُبُورِ بَلْ هِيَ مَنْدُوبَةٌ بِلَا حَدٍّ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Madkhal décrit la visite : on salue, on s'assoit face au défunt, on loue Allah, on prie sur le Prophète ﷺ, puis on invoque pour le mort (par al-Ḥaṭṭāb).",
+      "Al-Qurṭubī conseille de venir le cœur présent, et non pour se promener entre les tombes (par al-Ḥaṭṭāb et ʿUlaysh).",
+      "Prendre quelque chose des aumônes destinées aux gens des cimetières est blâmé avec force (al-Dardīr)."
+    ],
+    divergences: [
+      "Pour les hommes : recommandé (al-Dardīr, al-Kharashī, ʿUlaysh) ; une version rapportée par Ibn ʿAbdūs dit « pas de mal, mais ce n'est pas la pratique ».",
+      "Le jour : aucun en particulier (Mālik) ; al-Qurṭubī cite le vendredi, sa veille au soir et le samedi matin comme moments recommandés.",
+      "Se rendre à la tombe au septième jour : toléré par les savants de Kairouan, refusé par ceux d'al-Andalus (ʿIyāḍ, par al-Mawwāq)."
+    ],
+    exemple: "Omar n'est pas allé sur la tombe de son père depuis deux ans. Il croyait qu'il fallait y aller un vendredi, et il travaille ce jour-là. Un mardi, en rentrant, il s'arrête. Il salue, reste cinq minutes, demande pardon pour son père, et repart en pensant à sa propre vie.",
+    erreurs_frequentes: [
+      "Croire que la visite ne compte que le vendredi ou un jour de fête.",
+      "Faire du cimetière un lieu de repas ou de promenade."
+    ],
+    termes: [
+      { ar: "زِيَارَةُ الْقُبُورِ", translit: "ziyâratou l-qouboûr", def: "Visite des tombes, pour saluer les défunts, prier pour eux et penser à la mort." },
+      { ar: "قَبْر", translit: "qabr", def: "Tombe." },
+      { ar: "دُعَاء", translit: "douʿâ'", def: "Invocation : demande adressée à Allah." }
+    ],
+    quiz: [
+      { q: "Quel jour faut-il visiter les tombes ?", choix: ["Le vendredi seulement", "Le jour de la fête", "Aucun jour n'est imposé", "Le quarantième jour"], bonne: 2, explication: "« بِلَا حَدٍّ بِيَوْمٍ أَوْ وَقْتٍ » (al-Dardīr)." },
+      { q: "Pour les hommes, cette visite est, selon al-Dardīr :", choix: ["Recommandée", "Interdite", "Obligatoire", "Déconseillée"], bonne: 0, explication: "« بَلْ هِيَ مَنْدُوبَةٌ » (al-Dardīr)." },
+      { q: "Mise en situation : Omar passe devant le cimetière un mardi. Que peut-il faire de mieux ?", choix: ["Attendre le vendredi", "Y installer son repas", "Ne rien faire, il est trop tard", "Entrer, saluer et prier pour les défunts"], bonne: 3, explication: "« وَالِاشْتِغَالُ بِالدُّعَاءِ وَالتَّضَرُّعِ » (al-Dardīr)." },
+      { q: "Que dit-on en entrant ?", choix: ["Un appel à la prière", "Un salut adressé aux défunts", "Le nom de chaque défunt", "Rien, il faut se taire"], bonne: 1, explication: "« السَّلَامُ عَلَيْكُمْ دَارَ قَوْمٍ مُؤْمِنِينَ » (Abū Dāwūd, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "236-238" },
+    alertes: [
+      "Khalīl dit « permis » ; la fiche retient « recommandé », d'après al-Dardīr, al-Kharashī et ʿUlaysh, qui le limite aux hommes.",
+      "Al-Ḥaṭṭāb cite, d'après ath-Thaʿālibī, plusieurs récits sur la récompense de la visite, la récitation offerte aux morts et les jours où les âmes voient les visiteurs. Le passage ne dit rien de leur authenticité : ils ne sont pas repris.",
+      "Texte : al-Dardīr (21604/421) porte « حَالَ الزِّيَادَةِ » ; lu « الزِّيَارَةِ », « pendant la visite », d'après ʿUlaysh (n° 1445).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 422–423 (Shamela 21604, page 421) ; témoins : al-Kharashī et al-ʿAdawī (91/489–490) ; al-Mawwāq (21611/785–786) ; ʿUlaysh (21614/495–496)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-246 */
+  /* FIN-UNITE-247 */
 ]);
