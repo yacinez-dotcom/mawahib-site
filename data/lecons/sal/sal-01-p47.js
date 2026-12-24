@@ -1,11 +1,14 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 47 — v47.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 47 — v47.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-21 (les funérailles).
    v47.0 : unité 234 — sal-01-21-01 à -06, le lavage et la prière : statut ; comment laver ; le conjoint lave en premier (Mawāhib, t. 2,
            p. 207–211 ; al-Dardīr / al-Dasūqī, t. 1, p. 407–409) (2026-12-24) ; nouvelle partie : sal-01-p46.js est figé à ≈ 162 Ko ;
            n° 1365 à 1368 ; témoins : al-Kharashī et al-ʿAdawī (91/467–469), al-Mawwāq (21611/746–750), ʿUlaysh (21614/467–469),
-           at-Tawḍīḥ (14442/623, 626, 628). */
+           at-Tawḍīḥ (14442/623, 626, 628).
+   v47.1 : unité 235 — sal-01-21-06b à -11, qui lave : fin des règles du conjoint, la famille, l'étranger, la proche parente (Mawāhib, t. 2,
+           p. 211–212 ; al-Dardīr / al-Dasūqī, t. 1, p. 408–410) (2026-12-24) ; n° 1369 à 1372 ; témoins : al-Kharashī et al-ʿAdawī
+           (91/468–470), al-Mawwāq (21611/750–752), ʿUlaysh (21614/470–471), at-Tawḍīḥ (14442/626, 631–633). */
 App.data.ajouterFiches([
   /* Unité 234 — sal-01-21-01 à -06 : les funérailles (lavage et prière : statut ; comment laver ; le conjoint lave en premier) */
   {
@@ -422,6 +425,408 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 408 (Shamela 21604, page 407) ; témoins : al-Kharashī (91/469) ; al-Mawwāq (21611/750) ; ʿUlaysh (21614/469)."
     ],
     verification: "verifie"
+  },
+  /* Unité 235 — sal-01-21-06b à -11 : les funérailles (fin des règles du conjoint ; la famille, l'étranger, la proche parente) */
+  {
+    id: "sal-01-21-06b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 6,
+    titre: "Même si la veuve a accouché après la mort de son mari",
+    titre_ar: "أَوْ وَضَعَتْ بَعْدَ مَوْتِهِ",
+    objectif: "Savoir si la veuve qui vient d'accoucher garde sa priorité.",
+    matn: "أَوْ وَضَعَتْ بَعْدَ مَوْتِهِ",
+    regle_pratique: "Une veuve enceinte qui accouche juste après la mort de son mari passe toujours en premier pour le laver, même si son délai de veuvage est terminé.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Le délai de veuvage, عِدَّة (ʿidda), d'une femme enceinte finit avec l'accouchement. Si elle accouche peu après la mort de son mari, avant qu'on l'ait lavé, son délai est donc terminé, et elle pourrait déjà se remarier. Est-elle encore « l'épouse » pour ce lavage ? Oui. Al-Dardīr donne la raison : ce droit lui vient du mariage, comme l'héritage. Une fois acquis, il ne dépend plus du délai. La Mudawwana ajoute un argument : un mari lave bien sa femme, alors qu'il n'a, lui, aucun délai à observer.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, dans la Mudawwana (par al-Mawwāq)", avis: "Elle peut le laver, même si son délai est terminé : on ne tient pas compte du délai.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par at-Tawḍīḥ)", avis: "Elle peut le laver après l'accouchement, son délai fini.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِأَنَّهُ حُكْمٌ ثَبَتَ بِالزَّوْجِيَّةِ فَلَا يَتَقَيَّدُ بِالْعِدَّةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Elle garde ce droit même si elle se remarie aussitôt (al-Kharashī) ; mais il vaut alors mieux qu'elle s'en abstienne : c'est la fiche 07."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī, al-Kharashī, al-Mawwāq et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Le mari d'Aïcha meurt à l'aube. Dans la matinée, elle met au monde leur fils. On lui dit : « Ton délai est fini, tu n'es plus sa femme, laisse ses frères le laver. » C'est une erreur : si elle en a la force et le veut, elle passe avant eux.",
+    erreurs_frequentes: [
+      "Croire que la fin du délai de veuvage met fin à tous les droits de l'épouse.",
+      "Presser une femme qui vient d'accoucher de laver son mari : c'est un droit, non une obligation."
+    ],
+    termes: [
+      { ar: "عِدَّة", translit: "ʿidda", def: "Délai de viduité : période que la femme divorcée ou veuve attend avant de pouvoir se remarier." }
+    ],
+    quiz: [
+      { q: "Une veuve accouche peu après la mort de son mari, avant qu'on l'ait lavé. Peut-elle le laver ?", choix: ["Non, son délai est fini", "Oui, et elle passe en premier", "Oui, mais après les frères", "Non, sauf si l'enfant est un garçon"], bonne: 1, explication: "« أَوْ وَضَعَتْ بَعْدَ مَوْتِهِ »." },
+      { q: "À quoi al-Dardīr compare-t-il ce droit ?", choix: ["À la dot", "Au jeûne", "À la garde des enfants", "À l'héritage"], bonne: 3, explication: "« كَالْمِيرَاثِ » (al-Dardīr)." },
+      { q: "Mise en situation : on dit à Aïcha que son accouchement lui a fait perdre sa priorité. Que répondez-vous ?", choix: ["C'est faux : ce droit ne dépend pas du délai", "C'est vrai : elle est libre de se remarier", "C'est vrai, sauf avec l'accord du juge", "C'est faux, mais seulement le premier jour"], bonne: 0, explication: "« وَلَا يُلْتَفَتُ إلَى الْعِدَّةِ » (Mudawwana, par al-Mawwāq)." },
+      { q: "Quand finit le délai de veuvage d'une femme enceinte, dans ce passage ?", choix: ["Après un an", "À l'enterrement", "À l'accouchement", "Après trois jours"], bonne: 2, explication: "« وَإِنْ حَلَّتْ لِلْغَيْرِ بِالْوَضْعِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "211" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr, al-Dasūqī et les témoins.",
+      "Qualification : « mandub » suit celle de la fiche 03.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 408–409 (Shamela 21604, pages 407–408) ; témoins : al-Kharashī et al-ʿAdawī (91/469) ; al-Mawwāq (21611/750–751) ; ʿUlaysh (21614/470) ; at-Tawḍīḥ (14442/633)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-07",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 7,
+    titre: "Mieux vaut s'en abstenir s'il a épousé la sœur de la défunte, ou si la veuve s'est remariée",
+    titre_ar: "وَالْأَحَبُّ نَفْيُهُ إنْ تَزَوَّجَ أُخْتَهَا أَوْ تَزَوَّجَتْ غَيْرَهُ",
+    objectif: "Savoir dans quels cas le conjoint fait mieux de ne pas laver.",
+    matn: "وَالْأَحَبُّ نَفْيُهُ إنْ تَزَوَّجَ أُخْتَهَا أَوْ تَزَوَّجَتْ غَيْرَهُ",
+    regle_pratique: "Le veuf qui a déjà épousé la sœur de sa femme défunte, et la veuve déjà remariée, font mieux de ne pas laver leur ancien conjoint : c'est permis, mais déconseillé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Laver dans ces deux cas est déconseillé, non interdit (al-Dasūqī)."
+    },
+    explication: "Deux situations rares, où un nouveau mariage a lieu avant même le lavage. Premier cas : l'épouse meurt et le mari épouse aussitôt sa sœur. Du vivant des deux, il n'aurait pas pu être marié à l'une et à l'autre. Laver la première alors qu'il est l'époux de la seconde ressemblerait à cette réunion interdite. Second cas : le mari meurt, sa veuve accouche, son délai finit, et elle se remarie aussitôt. Elle appartient désormais à un autre foyer. Dans les deux cas, mieux vaut laisser quelqu'un d'autre laver.",
+    aqwal: [
+      { auteur: "Ashhab (par at-Tawḍīḥ)", avis: "Sœur de la défunte : je préfère qu'il ne la lave pas.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par at-Tawḍīḥ)", avis: "Sœur de la défunte : il l'a d'abord permis, puis déconseillé.", statut: "non_precise" },
+      { auteur: "Ibn al-Mājishūn (par al-Mawwāq)", avis: "Dans les deux cas, il peut laver, et elle aussi.", statut: "qawl" },
+      { auteur: "Ibn Yūnus, avis personnel (par al-Mawwāq, al-Dasūqī)", avis: "Veuve remariée : je préfère qu'elle ne le lave pas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَالْأَحَبُّ نَفْيُ تَغْسِيلِهِ » (al-Dardīr) ; al-Dasūqī : le laver est déconseillé, « مَكْرُوهٌ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La même règle vaut pour toute femme qu'il n'aurait pas pu épouser en même temps que la première (al-Kharashī).",
+      "Le mot de Khalīl, « وَالْأَحَبُّ », n'annonce pas ici qu'il choisit entre des avis : dans le second cas, c'est Ibn Yūnus qui parle de lui-même (al-Dasūqī)."
+    ],
+    divergences: [
+      "Concordance sur la règle. Pour la veuve remariée, Ibn al-Mājishūn et Ibn Ḥabīb la laissent laver (al-Dasūqī)."
+    ],
+    exemple: "Un vieux récit de village : la femme de Brahim meurt un matin, et la famille le marie le jour même à sa sœur, pour garder les enfants. Le soir, on prépare le lavage. L'imam conseille à Brahim de laisser la mère de la défunte s'en charger.",
+    erreurs_frequentes: [
+      "Dire que c'est interdit : c'est déconseillé.",
+      "Appliquer cette règle au conjoint qui n'a pas encore refait sa vie."
+    ],
+    termes: [
+      { ar: "عِدَّة", translit: "ʿidda", def: "Délai de viduité : période que la femme divorcée ou veuve attend avant de pouvoir se remarier." },
+      { ar: "نِكَاح", translit: "nikâh", def: "Mariage ; ici, le contrat de mariage." }
+    ],
+    quiz: [
+      { q: "Le veuf a déjà épousé la sœur de la défunte. Peut-il laver cette dernière ?", choix: ["C'est permis, mais mieux vaut s'en abstenir", "C'est obligatoire", "C'est interdit", "C'est recommandé"], bonne: 0, explication: "« وَالْأَحَبُّ نَفْيُهُ إنْ تَزَوَّجَ أُخْتَهَا »." },
+      { q: "Pourquoi, selon al-Kharashī ?", choix: ["Le lavage prendrait trop de temps", "La sœur doit laver elle-même", "Cela ressemble à réunir deux sœurs dans un même mariage", "La défunte l'avait demandé"], bonne: 2, explication: "« جَمْعًا بَيْنَ مُحَرَّمَتَيْ الْجَمْعِ » (al-Kharashī)." },
+      { q: "Qui est à l'origine de la règle sur la veuve remariée ?", choix: ["Al-Ḥaṭṭāb", "Ibn Yūnus", "Ibn Shaʿbān", "Al-Dardīr"], bonne: 1, explication: "« لِابْنِ يُونُسَ مِنْ عِنْدِهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : un veuf qui ne s'est pas remarié veut laver sa femme. Cette règle le concerne-t-elle ?", choix: ["Oui, il doit s'abstenir", "Oui, s'il pense se remarier un jour", "Oui, si elle avait une sœur", "Non, il passe en premier"], bonne: 3, explication: "« إنْ تَزَوَّجَ » : la règle suppose un nouveau mariage." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "211" },
+    alertes: [
+      "Texte : al-Dasūqī (21604/408) cite Ibn Yūnus ainsi : « أَحَبُّ إلَيَّ مِنْ أَنْ لَا تُغَسِّلَهُ », ce qui inverse le sens ; lu sans « مِنْ », d'après al-Mawwāq et ʿUlaysh (n° 1369).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 409 (Shamela 21604, page 408) ; témoins : al-Kharashī et al-ʿAdawī (91/469) ; al-Mawwāq (21611/751) ; ʿUlaysh (21614/470) ; at-Tawḍīḥ (14442/633)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-07b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 7,
+    titre: "Mais non la femme répudiée que l'on peut reprendre, ni l'épouse juive ou chrétienne, sauf en présence d'un musulman",
+    titre_ar: "لَا رَجْعِيَّةٌ وَكِتَابِيَّةٌ إلَّا بِحَضْرَةِ مُسْلِمٍ",
+    objectif: "Savoir quel lien conjugal ne donne pas le droit de laver.",
+    matn: "لَا رَجْعِيَّةٌ وَكِتَابِيَّةٌ إلَّا بِحَضْرَةِ مُسْلِمٍ",
+    regle_pratique: "Un mari et la femme qu'il a répudiée de façon réversible ne se lavent pas l'un l'autre, même si le délai n'est pas fini ; une épouse juive ou chrétienne peut laver son mari musulman, en présence d'un musulman qui connaît le lavage.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Après une répudiation, même réversible, chacun des deux est écarté du lavage (Mudawwana)."
+    },
+    explication: "Deux cas différents. D'abord la رَجْعِيَّة (rajʿiyya). Son mari l'a répudiée, mais il peut encore la reprendre tant que son délai dure. On pourrait croire que le lien tient toujours. Pour le lavage, il est déjà défait : l'intimité leur est devenue interdite. Donc, si l'un meurt avant la reprise, l'autre ne le lave pas. Ensuite la كِتَابِيَّة (kitâbiyya), l'épouse juive ou chrétienne. Elle est l'épouse, et elle passe avant la famille. Une seule condition : qu'un musulman qui connaît les règles du lavage soit là pour la guider. On n'exige pas d'elle d'intention, car ce lavage n'en demande à personne.",
+    aqwal: [
+      { auteur: "Mudawwana (par al-Mawwāq)", avis: "L'homme et la femme répudiée une fois ne se lavent pas l'un l'autre, même pendant le délai.", statut: "mashhur" },
+      { auteur: "Ibn Nāfiʿ (par at-Tawḍīḥ)", avis: "Après une répudiation réversible, c'est permis.", statut: "qawl" },
+      { auteur: "Saḥnūn (par at-Tawḍīḥ)", avis: "Le musulman ne lave pas son épouse chrétienne ; elle ne le lave qu'en présence de musulmans.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la femme répudiée, « فَلَا يُغَسِّلُهَا إنْ مَاتَتْ وَلَا تُغَسِّلُهُ إنْ مَاتَ » ; l'épouse des gens du Livre, « فَيُقْضَى لَهَا بِالْغُسْلِ » en présence d'un musulman (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Dans l'autre sens, le mari musulman ne lave pas son épouse juive ou chrétienne (al-Kharashī).",
+      "Un simple serment de ne pas s'approcher de sa femme ne défait pas le mariage : les époux peuvent alors se laver l'un l'autre (al-Dasūqī)."
+    ],
+    divergences: [
+      "Pourquoi l'épouse des gens du Livre peut-elle laver, si ce lavage est un acte d'adoration ? Pour al-Kharashī, la règle suppose qu'il s'agit de propreté. Al-Dasūqī et ʿUlaysh répondent qu'elle convient aux deux explications, car aucune intention n'est exigée."
+    ],
+    exemple: "Marie, chrétienne, est mariée à Nabil, musulman. Il meurt. Elle veut le laver. L'imam accepte et envoie quelqu'un pour lui indiquer les gestes. Dans une autre famille, Sami avait répudié sa femme le mois précédent. Il meurt : elle ne le lave pas, ses frères s'en chargent.",
+    erreurs_frequentes: [
+      "Croire qu'une répudiation réversible ne change rien.",
+      "Écarter une épouse juive ou chrétienne parce qu'elle n'est pas musulmane."
+    ],
+    termes: [
+      { ar: "رَجْعِيَّة", translit: "rajʿiyya", def: "Femme répudiée de façon réversible : le mari peut encore la reprendre pendant son délai." },
+      { ar: "كِتَابِيَّة", translit: "kitâbiyya", def: "Femme juive ou chrétienne (des « gens du Livre »)." },
+      { ar: "طَلَاق", translit: "talâq", def: "Divorce prononcé par le mari." }
+    ],
+    quiz: [
+      { q: "Un homme a répudié sa femme, mais pouvait encore la reprendre. Il meurt. Peut-elle le laver ?", choix: ["Oui, elle est encore sa femme", "Oui, si elle le veut", "Non", "Oui, avec l'accord du juge"], bonne: 2, explication: "« لَا رَجْعِيَّةٌ »." },
+      { q: "À quelle condition une épouse chrétienne lave-t-elle son mari musulman ?", choix: ["En présence d'un musulman qui connaît le lavage", "En présence de quatre témoins", "Sans aucune condition", "Après avoir jeûné"], bonne: 0, explication: "« إلَّا بِحَضْرَةِ مُسْلِمٍ »." },
+      { q: "Mise en situation : Marie, chrétienne, veut laver son mari Nabil. Les frères du défunt s'y opposent, mais un musulman est là pour la guider. À qui donne-t-on raison ?", choix: ["Aux frères", "À l'imam, qui lave seul", "À personne : on fait l'ablution sèche", "À Marie"], bonne: 3, explication: "« فَيُقْضَى لَهَا بِالْغُسْلِ » (al-Dardīr)." },
+      { q: "Pourquoi n'exige-t-on pas d'elle une intention ?", choix: ["Elle la fait plus tard", "Ce lavage n'en demande à personne", "Son mari l'avait faite avant", "L'imam la fait à sa place"], bonne: 1, explication: "« لِأَنَّهُ بِلَا نِيَّةٍ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "211" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr, al-Dasūqī et les témoins.",
+      "Qualification : « haram » vaut pour la femme répudiée, d'après « الْمَنْعُ » d'at-Tawḍīḥ et la raison donnée par al-Dardīr ; pour l'épouse des gens du Livre, c'est permis sous condition.",
+      "Texte : al-Mawwāq (21611/751) porte, de Saḥnūn, « لَيْسَ لِلْمُسْلِمِ غُسْلُ زَوْجَتِهِ إلَّا بِحَضْرَةِ الْمُسْلِمِينَ » ; des mots manquent, comme le montre at-Tawḍīḥ (14442/631) : son épouse chrétienne, et c'est elle qui le lave en présence de musulmans (n° 1370).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 409 (Shamela 21604, page 408) ; témoins : al-Kharashī et al-ʿAdawī (91/469) ; al-Mawwāq (21611/751) ; ʿUlaysh (21614/470) ; at-Tawḍīḥ (14442/631–633)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-08",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 8,
+    titre: "Le maître et l'esclave qui lui était permise peuvent se laver l'un l'autre",
+    titre_ar: "وَإِبَاحَةُ الْوَطْءِ لِلْمَوْتِ بِرِقٍّ تُبِيحُ الْغُسْلَ مِنْ الْجَانِبَيْنِ",
+    objectif: "Connaître la règle classique entre un maître et l'esclave qui lui était permise.",
+    matn: "وَإِبَاحَةُ الْوَطْءِ لِلْمَوْتِ بِرِقٍّ تُبِيحُ الْغُسْلَ مِنْ الْجَانِبَيْنِ",
+    regle_pratique: "Dans le droit classique, un maître et une femme esclave qui lui était permise jusqu'à la mort pouvaient se laver l'un l'autre ; elle ne passait pas avant la famille du maître : il lui fallait son accord.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Sans l'accord de la famille, elle ne lavait pas son maître (al-Ḥaṭṭāb, al-Dardīr)."
+    },
+    explication: "Comme la fiche 05, celle-ci décrit un droit ancien, qui n'a plus d'application aujourd'hui. Elle sert à lire Khalīl. Dans ce droit, l'intimité pouvait être permise par deux voies : le mariage, ou la possession, رِقّ (riqq). La règle suit cette logique. Si l'intimité était permise jusqu'au moment de la mort, le lavage l'était aussi, dans les deux sens. Peu importait qu'elle ait eu lieu ou non. Si elle était interdite, par exemple parce que la femme était mariée à un autre ou rachetait sa liberté, le lavage ne l'était pas non plus. Une différence avec l'épouse : l'épouse a un droit contre la famille ; l'esclave n'en avait pas.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, dans la Mudawwana (par al-Mawwāq)", avis: "La servante mère d'un enfant du maître est comme l'épouse : chacun lave l'autre.", statut: "non_precise" },
+      { auteur: "Al-ʿUtbiyya (par al-Mawwāq)", avis: "Il en va de même de toute esclave qui lui est permise.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par al-Mawwāq)", avis: "Mais non celle qui rachète sa liberté, qui est en partie libre ou qui a un autre maître.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Tous sont d'accord : elle ne passe pas avant la famille et ne lave qu'avec son accord.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لَكِنْ لَا يُقْضَى لَهَا عَلَى عَصَبَةِ السَّيِّدِ اتِّفَاقًا فَلَا بُدَّ مِنْ إذْنِهِمْ لَهَا » (al-Dardīr).",
+    tarjih_hattab: "Si le défunt n'avait pas de famille, ou si elle ne pouvait pas laver, elle passait en premier, pourvu qu'elle sache le faire : « وَهُوَ الظَّاهِرُ ».",
+    tanbihat: [
+      "Sanad répond à une objection : à la mort du maître, elle appartenait déjà aux héritiers. Mais ce lavage était un droit du défunt, né au moment même de sa mort (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Si le maître avait juré de s'éloigner d'elle, ou prononcé une formule qui la lui interdisait : al-Bisāṭī et al-Kharashī maintiennent le lavage dans le second cas ; al-Ḥaṭṭāb l'écarte dans les deux, et al-Dasūqī lui donne raison."
+    ],
+    exemple: "Un lecteur trouve cette règle dans un vieux recueil d'avis juridiques : une servante, mère des enfants du défunt, demande à le laver. Le juge répond qu'elle le peut si les fils sont d'accord. Le lecteur comprend pourquoi le juge a posé cette condition.",
+    erreurs_frequentes: [
+      "Chercher une application actuelle à cette règle.",
+      "Croire qu'elle avait les mêmes droits que l'épouse face à la famille."
+    ],
+    termes: [
+      { ar: "رِقّ", translit: "riqq", def: "Esclavage : l'état de l'esclave ; droit classique." },
+      { ar: "أُمُّ وَلَدٍ", translit: "oummou walad", def: "Servante qui a eu un enfant de son maître." }
+    ],
+    quiz: [
+      { q: "Dans ce droit ancien, la femme esclave passait-elle avant la famille du maître ?", choix: ["Non, il lui fallait son accord", "Oui, comme une épouse", "Oui, si elle était âgée", "Oui, si elle payait"], bonne: 0, explication: "« فَلَا بُدَّ مِنْ إذْنِهِمْ لَهَا » (al-Dardīr)." },
+      { q: "De quoi dépendait le droit de se laver l'un l'autre ?", choix: ["De la durée passée dans la maison", "De l'âge du maître", "D'un acte écrit", "De ce que l'intimité était permise jusqu'à la mort"], bonne: 3, explication: "« وَاسْتَمَرَّتْ الْإِبَاحَةُ لِلْمَوْتِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : un texte ancien parle d'une esclave mariée à un autre homme. Pouvait-elle laver son maître ?", choix: ["Oui, elle était de la maison", "Oui, si son mari acceptait", "Non, l'intimité ne leur était pas permise", "Oui, la nuit seulement"], bonne: 2, explication: "« وَالْأَمَةِ الْمُتَزَوِّجَةِ » (al-Dasūqī), citée parmi celles qui sont écartées." },
+      { q: "Le maître n'avait aucune famille. Que juge al-Ḥaṭṭāb ?", choix: ["On attendait le juge", "Elle passait en premier, si elle savait laver", "Un voisin passait avant elle", "On ne le lavait pas"], bonne: 1, explication: "« وَهُوَ الظَّاهِرُ إذَا كَانَتْ تُحْسِنُهُ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "211" },
+    alertes: [
+      "Droit classique de l'esclavage : la fiche décrit une règle du passé ; qu'elle n'ait plus d'application aujourd'hui est une remarque ajoutée, hors des textes commentés.",
+      "Texte : at-Tawḍīḥ (14442/632) porte « إباحة الضبط إلى حين الموت » ; lu « الوطء », d'après Khalīl et tous les commentaires (n° 1371).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 409 (Shamela 21604, page 408) ; témoins : al-Kharashī et al-ʿAdawī (91/469–470) ; al-Mawwāq (21611/751–752) ; ʿUlaysh (21614/470) ; at-Tawḍīḥ (14442/632)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-09",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 9,
+    titre: "Puis le parent le plus proche",
+    titre_ar: "ثُمَّ أَقْرَبُ أَوْلِيَائِهِ",
+    objectif: "Savoir dans quel ordre la famille lave un homme.",
+    matn: "ثُمَّ أَقْرَبُ أَوْلِيَائِهِ",
+    regle_pratique: "Si un homme n'a pas d'épouse, ou si elle y renonce ou est absente, c'est son plus proche parent par les hommes qui le lave : d'abord le fils, puis le petit-fils, le père, le frère, le neveu, le grand-père, l'oncle paternel et le cousin.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "En cas de conflit, on donne raison au plus proche (al-Dardīr, al-Kharashī)."
+    },
+    explication: "Les أَوْلِيَاء (awliyâ'), les proches qui ont autorité, sont classés. L'ordre est celui du mariage, quand il faut un tuteur ; il sert aussi pour diriger la prière sur le défunt (fiche 96). Le fils passe donc avant le père. Le frère et son fils passent avant le grand-père. À degré égal, celui qui a le même père et la même mère passe avant celui qui n'a que le même père. Et si deux frères ont exactement le même rang ? On tire au sort, dit al-Kharashī. Rien n'empêche bien sûr qu'ils s'entendent et s'entraident. Les proches non musulmans n'entrent pas dans cet ordre.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Les proches ont la priorité pour laver, comme pour la prière.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَيُقَدَّمُ ابْنٌ فَابْنُهُ فَأَبٌ فَأَخٌ فَابْنُهُ فَجَدٌّ فَعَمٌّ فَابْنُهُ », le frère de père et de mère avant le frère de père (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "C'est le même ordre que pour le mariage et pour la prière sur le défunt (al-Ḥaṭṭāb).",
+      "Pour une femme, ce sont ses proches parentes qui la lavent : fiche 14c."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Un homme veuf meurt. Il laisse un fils de vingt-cinq ans, son père et deux frères. Le père voudrait laver. L'ordre donne la place au fils. Celui-ci accepte et demande à son grand-père de l'aider à verser l'eau.",
+    erreurs_frequentes: [
+      "Faire passer le père avant le fils.",
+      "Laisser des proches se disputer devant le défunt : l'ordre est là pour l'éviter."
+    ],
+    termes: [
+      { ar: "أَوْلِيَاء", translit: "awliyâ'", def: "Ici : les proches parents par les hommes, dans l'ordre où ils ont autorité ; singulier وَلِيّ." },
+      { ar: "عَصَبَة", translit: "ʿasaba", def: "Les parents par les hommes : fils, père, frères, oncles paternels et leurs fils." }
+    ],
+    quiz: [
+      { q: "Un homme sans épouse laisse un fils, un père et un frère. Qui passe en premier pour le laver ?", choix: ["Le père", "Le frère", "Le fils", "Le plus âgé"], bonne: 2, explication: "« فَيُقَدَّمُ ابْنٌ » (al-Dardīr)." },
+      { q: "Entre le frère du défunt et son grand-père, qui passe en premier ?", choix: ["Le grand-père", "Le frère", "Ils sont à égalité", "Aucun des deux"], bonne: 1, explication: "« أَنَّ الْأَخَ وَابْنَهُ يُقَدَّمَانِ عَلَى الْجَدِّ » (al-Dasūqī)." },
+      { q: "Mise en situation : deux frères de même rang veulent chacun laver. Que propose al-Kharashī pour les départager ?", choix: ["L'âge", "La fortune", "La force", "Le tirage au sort"], bonne: 3, explication: "« وَيُقْرَعُ بَيْنَ الْمُتَسَاوِيَيْنِ » (al-Kharashī)." },
+      { q: "À quel autre domaine cet ordre ressemble-t-il ?", choix: ["À la tutelle pour le mariage", "Aux parts d'héritage", "À l'ordre des prières", "À l'aumône légale"], bonne: 0, explication: "« عَلَى تَرْتِيبِ وِلَايَةِ النِّكَاحِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "211-212" },
+    alertes: [
+      "Qualification : les textes lus parlent de priorité, « قُدِّمَ », sans nommer de statut ; « mandub » suit celle de la fiche 03.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 410 (Shamela 21604, page 409) ; témoins : al-Kharashī (91/470) ; al-Mawwāq (21611/752) ; ʿUlaysh (21614/471) ; at-Tawḍīḥ (14442/633)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-09b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 9,
+    titre: "Puis un homme étranger à la famille",
+    titre_ar: "ثُمَّ أَجْنَبِيٌّ",
+    objectif: "Savoir qui lave un homme sans famille.",
+    matn: "ثُمَّ أَجْنَبِيٌّ",
+    regle_pratique: "Si aucun parent ne peut laver un homme, c'est un autre musulman, sans lien avec lui, qui le lave ; il passe avant les femmes de la famille.",
+    qualification: {
+      hukm: "fard",
+      nature: "autre",
+      effet_si_omis: "Le lavage reste une obligation collective : si la famille fait défaut, elle pèse sur les autres musulmans (fiche 01)."
+    },
+    explication: "Pas d'épouse, pas de fils, pas de frère. Ou bien ils sont loin, ou ils préfèrent laisser la place. On appelle alors un أَجْنَبِيّ (ajnabiyy). Ici, le mot veut dire : un homme sans parenté avec le défunt. Un voisin, un ami, un fidèle de la mosquée. Une règle simple explique l'ordre : les hommes lavent les hommes, les femmes lavent les femmes. C'est pourquoi cet étranger passe avant la mère ou la sœur du défunt. L'épouse seule fait exception.",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "La règle est que les hommes lavent leurs semblables, et les femmes leurs semblables.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « ثُمَّ إنْ لَمْ يَكُنْ أَقْرَبُ وَلَا قَرِيبٌ أَوْ غَابَ أَوْ أَسْقَطَ حَقَّهُ غَسَّلَهُ أَجْنَبِيٌّ ذَكَرٌ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "« Le plus proche » veut dire ici toute la famille : l'étranger ne vient qu'après le dernier des parents, même éloigné (al-Kharashī)."
+    ],
+    divergences: [
+      "Un non-musulman peut-il laver un musulman ? Al-Kharashī l'admet en présence d'un musulman. Al-Dasūqī l'exclut dès qu'un musulman est là ; la question ne se pose que si le défunt n'a auprès de lui que des femmes étrangères (fiche 10)."
+    ],
+    exemple: "Lors d'un voyage, Farid meurt loin des siens. Sa sœur l'accompagnait, avec trois amis. Les amis le lavent, et non sa sœur. Elle prie avec eux et prépare le linceul.",
+    erreurs_frequentes: [
+      "Faire laver un homme par sa sœur alors que des hommes sont présents.",
+      "Refuser de laver un défunt parce qu'on ne le connaissait pas."
+    ],
+    termes: [
+      { ar: "أَجْنَبِيّ", translit: "ajnabiyy", def: "Étranger : ici, homme sans lien de parenté avec le défunt." },
+      { ar: "فَرْضُ الْكِفَايَةِ", translit: "fardou l-kifâya", def: "Obligation collective : quand une partie des musulmans l'accomplit, les autres en sont déchargés." }
+    ],
+    quiz: [
+      { q: "Que veut dire « أَجْنَبِيٌّ » dans cette phrase ?", choix: ["Un homme d'un autre pays", "Un non-musulman", "Un imam", "Un homme sans parenté avec le défunt"], bonne: 3, explication: "« ثُمَّ أَجْنَبِيٌّ », après « أَقْرَبُ أَوْلِيَائِهِ »." },
+      { q: "Mise en situation : Farid meurt en voyage, avec sa sœur et trois amis musulmans. Qui le lave ?", choix: ["Ses amis", "Sa sœur", "Personne, on attend le retour", "Sa sœur et ses amis ensemble"], bonne: 0, explication: "« أَنْ يُغَسِّلَ الرِّجَالُ أَمْثَالَهُمْ » (Ibn Bashīr, par al-Mawwāq)." },
+      { q: "Un cousin éloigné du défunt est présent. Un voisin passe-t-il avant lui ?", choix: ["Oui, s'il est plus âgé", "Non, toute la famille passe avant le voisin", "Oui, s'il habite plus près", "Oui, toujours"], bonne: 1, explication: "« لِأَنَّ الْأَجْنَبِيَّ بَعْدَ جَمِيعِ الْأَوْلِيَاءِ » (al-Kharashī)." },
+      { q: "Quelle femme passe pourtant avant tous les hommes ?", choix: ["La mère", "La sœur", "L'épouse", "La tante"], bonne: 2, explication: "Voir la fiche 03 : « وَقُدِّمَ الزَّوْجَانِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "212" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib, mais al-Ḥaṭṭāb y renvoie dans son commentaire de la fiche 10.",
+      "Qualification : « fard » est celle du lavage lui-même (fiche 01).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 410 (Shamela 21604, page 409) ; témoins : al-Kharashī (91/470) ; al-Mawwāq (21611/752) ; ʿUlaysh (21614/471)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-10",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 10,
+    titre: "Puis une proche parente, avec qui le mariage est interdit",
+    titre_ar: "ثُمَّ امْرَأَةٌ مَحْرَمٌ",
+    objectif: "Savoir qui lave un homme quand aucun homme n'est là.",
+    matn: "ثُمَّ امْرَأَةٌ مَحْرَمٌ",
+    regle_pratique: "S'il n'y a aucun homme musulman, un homme est lavé par une femme de sa proche famille, de celles qu'il n'aurait jamais pu épouser : mère, sœur, fille, tante, ou parente par le lait ou par alliance.",
+    qualification: {
+      hukm: "fard",
+      nature: "autre",
+      effet_si_omis: "Si aucune de ces femmes n'est là, on passe à l'ablution sèche (fiche 12)."
+    },
+    explication: "La Mudawwana décrit la scène : un homme meurt en voyage, et il n'a que des femmes avec lui. Y a-t-il parmi elles une مَحْرَم (maḥram), une parente qu'il ne pouvait pas épouser ? Si oui, elle le lave. Il y a trois sortes de liens, et l'on suit cet ordre : le sang (mère, sœur, fille, tante), puis le lait (la nourrice, la sœur de lait), puis l'alliance, صِهْر (sihr), comme la mère de son épouse ou la femme de son fils. Pour ce dernier lien, un seul auteur, Sanad, n'est pas d'accord.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "S'il n'a que des femmes avec lui, sa mère, sa sœur, sa tante ou une autre proche parente le lave et le couvre.", statut: "mashhur" },
+      { auteur: "Ibn ʿArafa (par al-Dasūqī, ʿUlaysh)", avis: "Le lien par alliance compte aussi.", statut: "rajih" },
+      { auteur: "Sanad (par al-Dasūqī, ʿUlaysh)", avis: "La parente par alliance ne le lave pas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « امْرَأَةٌ مَحْرَمٌ بِنَسَبٍ أَوْ رَضَاعٍ كَصِهْرٍ كَزَوْجَةِ ابْنِهِ عَلَى الْمُعْتَمَدِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un homme non musulman est là, avec des femmes musulmanes sans lien avec le défunt. Trois avis : elles lui apprennent les gestes et il lave (Mālik) ; aucun non-musulman ne s'en charge (Ashhab) ; il lave, puis l'on ajoute l'ablution sèche par précaution (Saḥnūn) (al-Ḥaṭṭāb, al-Dasūqī)."
+    ],
+    divergences: [
+      "Un homme juif ou chrétien passe-t-il avant la proche parente ? Le texte de Khalīl le laisse croire, dit al-Ḥaṭṭāb. Al-Dasūqī limite ce désaccord au cas où le défunt n'a près de lui que des femmes étrangères."
+    ],
+    exemple: "Un homme meurt dans une ferme isolée par la neige. Seules sa fille et la femme de son fils sont là. Elles ne peuvent appeler personne. Sa fille le lave, car le lien du sang passe en premier ; l'autre verse l'eau.",
+    erreurs_frequentes: [
+      "Passer à l'ablution sèche alors que sa fille ou sa sœur peut le laver.",
+      "Faire laver un homme par une cousine : il aurait pu l'épouser, elle n'est pas de ces proches parentes."
+    ],
+    termes: [
+      { ar: "مَحْرَم", translit: "maḥram", def: "Proche parente qu'on ne peut jamais épouser, par la parenté, l'alliance ou le lait." },
+      { ar: "صِهْر", translit: "sihr", def: "L'alliance par le mariage, qui crée une parenté interdite (mari de la mère, mère de l'épouse…)." },
+      { ar: "رَضَاع", translit: "radâʿ", def: "L'allaitement, qui crée une parenté interdite au mariage." }
+    ],
+    quiz: [
+      { q: "Quand une proche parente lave-t-elle un homme ?", choix: ["Toujours avant les hommes", "Quand aucun homme ne peut le faire", "Quand il est mort jeune", "Seulement au ramadan"], bonne: 1, explication: "« ثُمَّ امْرَأَةٌ مَحْرَمٌ », après l'étranger." },
+      { q: "Laquelle de ces femmes est une « maḥram » ?", choix: ["Sa voisine", "Sa cousine", "Sa sœur de lait", "La sœur de son ami"], bonne: 2, explication: "« بِنَسَبٍ أَوْ رَضَاعٍ » (al-Dardīr)." },
+      { q: "La mère du défunt, sa sœur de lait et la femme de son fils sont là. Qui passe en premier ?", choix: ["La mère", "La sœur de lait", "La femme de son fils", "La plus jeune"], bonne: 0, explication: "« وَمَحْرَمُ النَّسَبِ تَقَدَّمَ عَلَى مَحْرَمِ الرَّضَاعِ » (al-Dasūqī)." },
+      { q: "Mise en situation : un homme meurt loin de tout ; seule la femme de son fils est là. Peut-elle le laver, selon l'avis retenu ?", choix: ["Non, seulement l'ablution sèche", "Non, il faut attendre un homme", "Oui, si elle est veuve", "Oui"], bonne: 3, explication: "« كَزَوْجَةِ ابْنِهِ عَلَى الْمُعْتَمَدِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "212" },
+    alertes: [
+      "Qualification : « fard » est celle du lavage lui-même (fiche 01).",
+      "Exemple de la cousine (erreurs, quiz) : il découle de la définition de la maḥram, non d'un passage lu.",
+      "Texte : Mawāhib (569/762) porte, de Mālik, « يُعَلِّمُهُ النِّسَاءَ وَيُغَسِّلْنَهُ » ; lu « يُعَلِّمُهُ النِّسَاءُ … وَيُغَسِّلُهُ », elles lui apprennent et il lave, d'après al-Kharashī (91/468), al-Dasūqī et at-Tawḍīḥ (n° 1372).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 410 (Shamela 21604, page 409) ; témoins : al-Kharashī (91/468, 470) ; al-Mawwāq (21611/752) ; ʿUlaysh (21614/471) ; at-Tawḍīḥ (14442/626)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-11",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 11,
+    titre: "Le couvre-t-elle en entier, ou seulement son intimité ? Deux interprétations",
+    titre_ar: "وَهَلْ تَسْتُرُهُ أَوْ عَوْرَتَهُ تَأْوِيلَانِ",
+    objectif: "Savoir ce que la proche parente couvre en lavant un homme.",
+    matn: "وَهَلْ تَسْتُرُهُ أَوْ عَوْرَتَهُ تَأْوِيلَانِ",
+    regle_pratique: "Quand une proche parente lave un homme, elle le couvre au moins du nombril aux genoux ; un autre avis demande qu'elle couvre tout son corps d'un tissu.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si elle ne trouve rien pour le couvrir, elle baisse le regard et le lave quand même (al-Dasūqī, ʿUlaysh)."
+    },
+    explication: "La Mudawwana dit : elles le lavent « et le couvrent ». Mais couvrir quoi ? Les commentateurs ont lu ce mot de deux façons, d'où le mot de Khalīl : تَأْوِيلَانِ (ta'wîlâni), deux interprétations. Première lecture, celle d'al-Lakhmī : tout le corps. Elle étend un tissu sur lui, passe l'eau dessous et frotte à travers le tissu. Seconde lecture : seulement son عَوْرَة (ʿawra), ce que l'on doit cacher. Pour une proche parente, c'est du nombril aux genoux, comme entre deux hommes. De son vivant, elle pouvait voir le reste. C'est la lecture jugée la plus forte.",
+    aqwal: [
+      { auteur: "ʿĪsā (par al-Ḥaṭṭāb) ; at-Tūnisī (par al-Kharashī)", avis: "Elle couvre seulement du nombril aux genoux.", statut: "rajih" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq, al-Kharashī)", avis: "Elle le couvre en entier ; elle peut frotter en faisant glisser le tissu sur le corps.", statut: "qawl" }
+    ],
+    muatamad: "Al-Dardīr rapporte les deux lectures sans choisir. Al-Dasūqī confirme la seconde : « وَهُوَ الرَّاجِحُ », couvrir seulement du nombril aux genoux.",
+    tarjih_hattab: "Il rapporte, d'at-Tanbīhāt, que la seconde lecture est « الْأَصَحُّ », la plus juste, et note que la Risāla et d'autres ne donnent qu'elle.",
+    tanbihat: [
+      "Si l'on suit la première lecture, elle ne touche le corps qu'à travers un tissu (al-Dasūqī).",
+      "Entre époux aussi, on couvre la nudité pendant le lavage, selon l'avis répandu (at-Tawḍīḥ) : voir la fiche 17."
+    ],
+    divergences: [
+      "Les deux lectures : tout le corps (al-Lakhmī) ; du nombril aux genoux (ʿĪsā, at-Tūnisī ; jugée la plus forte par al-Dasūqī et ʿUlaysh)."
+    ],
+    exemple: "Personne d'autre n'est là : Zineb lave son père. Elle étend une grande serviette du nombril aux genoux et la garde en place jusqu'à la fin. Elle lave le reste du corps à découvert. Sa tante lui conseille de tout couvrir : c'est une autre lecture, que l'on peut suivre aussi.",
+    erreurs_frequentes: [
+      "Laisser le défunt découvert parce que l'on est de la famille.",
+      "Renoncer à le laver faute de tissu : on baisse le regard et on le lave."
+    ],
+    termes: [
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." },
+      { ar: "عَوْرَة", translit: "ʿawra", def: "Parties du corps qu'on doit couvrir ; les découvrir devant autrui est interdit." },
+      { ar: "مَحْرَم", translit: "maḥram", def: "Proche parente qu'on ne peut jamais épouser, par la parenté, l'alliance ou le lait." }
+    ],
+    quiz: [
+      { q: "Selon la lecture jugée la plus forte, que couvre la proche parente ?", choix: ["Du nombril aux genoux", "Le visage seulement", "Rien du tout", "Les pieds et les mains"], bonne: 0, explication: "« مَا بَيْنَ السُّرَّةِ وَالرُّكْبَةِ » (al-Dasūqī)." },
+      { q: "Que veut dire « تَأْوِيلَانِ » chez Khalīl ?", choix: ["Deux obligations", "Deux lavages", "Deux témoins", "Deux lectures d'un passage de la Mudawwana"], bonne: 3, explication: "« فَهْمَانِ لِشَارِحِيهَا » (ʿUlaysh)." },
+      { q: "Mise en situation : Zineb lave son père et ne trouve aucun tissu. Que fait-elle ?", choix: ["Elle renonce au lavage", "Elle baisse le regard et le lave", "Elle attend le lendemain", "Elle l'enterre sans rien faire"], bonne: 1, explication: "« غَضَّتْ بَصَرَهَا وَلَا تَتْرُكُ غُسْلَهُ » (al-Dasūqī)." },
+      { q: "Pourquoi peut-elle voir le reste du corps ?", choix: ["Parce qu'il est mort", "Parce qu'elle est plus âgée", "Elle le pouvait déjà de son vivant", "Parce que l'eau le cache"], bonne: 2, explication: "« جَوَازُ رُؤْيَتِهَا لِمَا عَدَاهَا فِي الْحَيَاةِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "212" },
+    alertes: [
+      "Qualification : « wajib » vaut pour le fait de couvrir ; « وُجُوبًا » chez al-Dardīr porte sur la première lecture.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 410 (Shamela 21604, page 409) ; témoins : al-Kharashī (91/470) ; al-Mawwāq (21611/752) ; ʿUlaysh (21614/471) ; at-Tawḍīḥ (14442/632)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-234 */
+  /* FIN-UNITE-235 */
 ]);

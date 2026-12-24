@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.33
+/* Données — Glossaire, partie 3 — v2.34
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -197,7 +197,8 @@
    v2.30 : 1 terme de l’unité 225 (sal-01-19-01 à -06), « اِنْجِلَاء ».
    v2.31 : 4 termes de l’unité 229 (sal-01-20-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.32 : 4 termes de l’unité 230 (sal-01-20-07 à -10b) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.33 : 6 termes de l’unité 234 (sal-01-21-01 à -06) ; « بِنَاء » (glossaire.js, autre sens) et les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.33 : 6 termes de l’unité 234 (sal-01-21-01 à -06) ; « بِنَاء » (glossaire.js, autre sens) et les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.34 : 3 termes de l’unité 235 (sal-01-21-06b à -11) ; « أَجْنَبِيّ » (déjà défini, autre sens) et les autres termes restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1007,6 +1008,10 @@ App.data.ajouterTermes([
   { ar: "عَصَبَة", translit: "ʿasaba", def: "Les parents par les hommes : fils, père, frères, oncles paternels et leurs fils." },
   { ar: "نِكَاحٌ فَاسِدٌ", translit: "nikâhoun fâsid", def: "Mariage vicié : il a un défaut dès le départ ; on l'annule, sauf dans les cas où la vie commune le confirme." },
   { ar: "رَقِيق", translit: "raqîq", def: "Esclave, homme ou femme ; droit classique." },
-  { ar: "عَيْب", translit: "ʿayb", def: "Défaut ; dans le mariage : maladie ou trouble qui donne à l'autre époux le choix d'annuler." }
+  { ar: "عَيْب", translit: "ʿayb", def: "Défaut ; dans le mariage : maladie ou trouble qui donne à l'autre époux le choix d'annuler." },
+  /* Unité 235 */
+  { ar: "رَجْعِيَّة", translit: "rajʿiyya", def: "Femme répudiée de façon réversible : le mari peut encore la reprendre pendant son délai." },
+  { ar: "أَوْلِيَاء", translit: "awliyâ'", def: "Ici : les proches parents par les hommes, dans l'ordre où ils ont autorité ; singulier وَلِيّ." },
+  { ar: "رِقّ", translit: "riqq", def: "Esclavage : l'état de l'esclave ; droit classique." }
 /* FIN-GLOSSAIRE */
 ]);
