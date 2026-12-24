@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.41
+/* Données — Glossaire, partie 3 — v2.42
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -205,7 +205,8 @@
    v2.38 : 5 termes de l’unité 239 (sal-01-21-28 à -34) ; « نَفَقَة », « إِحْدَاد », « فَقِير » et « خَوْف » (sens propres à ces fiches) et les termes déjà définis restent dans les fiches seulement.
    v2.39 : 3 termes de l’unité 240 (sal-01-21-35 à -40) ; « إِيتَار » (déjà défini), « مَفْصِل », « مُرْتَفِع » et les termes déjà définis restent dans les fiches seulement.
    v2.40 : 2 termes de l’unité 241 (sal-01-21-40b à -45) ; « عَصْر » et « خِرْقَة » (déjà définis, autre emploi), « إِفْضَاء », « مُعِين », « غَاسِل » et les termes déjà définis restent dans les fiches seulement.
-   v2.41 : 3 termes de l’unité 242 (sal-01-21-46 à -51) ; « تَنْشِيف » (déjà défini, autre emploi), « تَكْفِين » et les termes déjà définis restent dans les fiches seulement. */
+   v2.41 : 3 termes de l’unité 242 (sal-01-21-46 à -51) ; « تَنْشِيف » (déjà défini, autre emploi), « تَكْفِين » et les termes déjà définis restent dans les fiches seulement.
+   v2.42 : 8 termes de l’unité 243 (sal-01-21-51b à -56) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1045,6 +1046,15 @@ App.data.ajouterTermes([
   /* Unité 242 */
   { ar: "تَجْمِير", translit: "tajmîr", def: "Le fait de parfumer une étoffe à la fumée d'encens." },
   { ar: "بَخُور", translit: "bakhoûr", def: "Encens : ce que l'on brûle pour parfumer." },
-  { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." }
+  { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." },
+  /* Unité 243 */
+  { ar: "حَنُوط", translit: "hanoût", def: "Parfum que l'on met sur le corps du défunt et entre les étoffes du linceul." },
+  { ar: "لِفَافَة", translit: "lifâfa", def: "Enveloppe : grande étoffe du linceul dans laquelle on roule le défunt." },
+  { ar: "قَمِيص", translit: "qamîs", def: "Chemise longue ; ici, l'une des étoffes du linceul." },
+  { ar: "عَذَبَة", translit: "ʿadhaba", def: "Pan du turban : le bout que l'on laisse pendre." },
+  { ar: "أُزْرَة", translit: "ouzra", def: "Pagne du linceul : il va des hanches au milieu des jambes, sous la chemise." },
+  { ar: "مَرَاقّ", translit: "marâqq", def: "Endroits du corps où la peau est fine, comme les aisselles et le haut des cuisses." },
+  { ar: "مُعْتَدَّة", translit: "mouʿtadda", def: "Femme en délai de viduité ; ici, la veuve, qui ne se parfume pas pendant ce délai." },
+  { ar: "تَشْيِيع", translit: "tachyîʿ", def: "Le fait d'accompagner un défunt jusqu'à la prière et à la tombe." }
 /* FIN-GLOSSAIRE */
 ]);
