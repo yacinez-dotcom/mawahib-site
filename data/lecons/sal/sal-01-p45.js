@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 45 — v45.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 45 — v45.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-18 (la prière des deux fêtes).
@@ -9,7 +9,10 @@
    v45.1 : unité 221 — sal-01-18-23d à -26, les deux sermons ; celui qui n'est pas tenu à cette prière ou l'a manquée (Mawāhib, t. 2,
            p. 196–198 ; al-Dardīr / al-Dasūqī, t. 1, p. 400–401) (2026-12-24) ; n° 1322 à 1326 ; témoins : al-Kharashī et al-ʿAdawī
            (91/458), al-Mawwāq (21611/725–728), ʿUlaysh (21614/455–456), at-Tawḍīḥ (14442/583–584) ; définition d'al-Mashʿar al-ḥarām
-           ramenée à ce que portent les textes lus (fiche 21b). */
+           ramenée à ce que portent les textes lus (fiche 21b).
+   v45.2 : unité 222 — sal-01-18-27 à -30, le takbīr après les prières, les surérogatoires autour de la prière de la fête (Mawāhib,
+           t. 2, p. 198–199 ; al-Dardīr / al-Dasūqī, t. 1, p. 401) (2026-12-24) ; n° 1327 à 1330 ; témoins : al-Kharashī et al-ʿAdawī
+           (91/458–459), al-Mawwāq (21611/729–730), ʿUlaysh (21614/456–457), at-Tawḍīḥ (14442/584, 587). */
 App.data.ajouterFiches([
   /* Unité 220 — sal-01-18-21 à -23c : la prière des deux fêtes (takbīr en chemin, lieu, manière de prier) */
   {
@@ -763,6 +766,406 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 400–401 (Shamela 21604, pages 399–400) ; témoins : al-Kharashī et al-ʿAdawī (91/458) ; al-Mawwāq (21611/727–728) ; ʿUlaysh (21614/455–456)."
     ],
     verification: "verifie"
+  },
+  /* Unité 222 — sal-01-18-27 à -30 : la prière des deux fêtes (le takbīr après les prières ; les surérogatoires autour de la prière) */
+  {
+    id: "sal-01-18-27",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 27,
+    titre: "Dire le takbīr après quinze prières obligatoires",
+    titre_ar: "وَتَكْبِيرُهُ إثْرَ خَمْسَ عَشْرَةَ فَرِيضَةً",
+    objectif: "Savoir après quelles prières dire le takbīr à la fête du sacrifice.",
+    matn: "وَتَكْبِيرُهُ إثْرَ خَمْسَ عَشْرَةَ فَرِيضَةً",
+    regle_pratique: "À la fête du sacrifice, il est recommandé à tous, hommes et femmes, de dire le takbīr juste après chaque prière obligatoire, quinze fois de suite : de la prière de midi du jour de la fête à celle de l'aube du quatrième jour.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Celui qui l'oublie et s'en souvient trop tard n'a rien à faire (fiche 28)."
+    },
+    explication: "Ce takbīr ne se dit pas en chemin, comme celui de la fiche 21, mais après la prière. Il concerne la fête du sacrifice et les jours qui la suivent, أَيَّامُ التَّشْرِيقِ (ayyâmou t-tachrîq). On compte quinze prières. Qui le dit ? Tout musulman qui prie, en groupe ou seul, chez lui ou en voyage (Mālik). On le dit assez haut pour être entendu de son voisin ; la femme le dit pour elle-même. Al-Ḥaṭṭāb remarque que Khalīl n'a pas précisé ce volume, et cite al-Madkhal : chacun le dit pour soi, sans se régler sur la voix d'un autre.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Kharashī)", avis: "Quinze prières, jusqu'à l'aube du quatrième jour.", statut: "mashhur" },
+      { auteur: "Ibn Bashīr (par al-Dasūqī, ʿUlaysh)", avis: "Seize, jusqu'à la prière de midi du quatrième jour.", statut: "qawl" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Hommes, femmes, enfants, voyageurs, gens de la campagne : tous le disent, en groupe ou seuls.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « إثْرَ خَمْسَ عَشْرَةَ فَرِيضَةً », « هَذَا هُوَ الْمُعْتَمَدُ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Madkhal, par al-Ḥaṭṭāb : des muezzins qui crient ce takbīr d'une seule voix pendant que les gens les écoutent en silence, c'est une innovation. Cela gêne aussi ceux qui prient ou lisent."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh retiennent quinze prières, comme Khalīl ; al-Ḥaṭṭāb ne discute pas ce nombre."
+    ],
+    exemple: "Le jour du sacrifice, Aïcha fait chez elle la prière de midi. Après le salut, elle dit tout bas « Allâhou akbar » trois fois. Elle continue après chaque prière obligatoire. La dernière fois, c'est après la prière de l'aube, le quatrième jour.",
+    erreurs_frequentes: [
+      "Croire que ce takbīr est réservé à ceux qui prient à la mosquée.",
+      "Le dire aussi à la fête de la rupture du jeûne : il commence le jour du sacrifice."
+    ],
+    termes: [
+      { ar: "أَيَّامُ التَّشْرِيقِ", translit: "ayyâmou t-tachrîq", def: "Les jours qui suivent le jour du sacrifice ; le dernier est le quatrième jour de la fête." },
+      { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." }
+    ],
+    quiz: [
+      { q: "Après combien de prières obligatoires dit-on ce takbīr ?", choix: ["Quinze", "Cinq", "Dix", "Vingt"], bonne: 0, explication: "« إثْرَ خَمْسَ عَشْرَةَ فَرِيضَةً »." },
+      { q: "Quelle est la dernière de ces prières, selon l'avis retenu ?", choix: ["Celle de midi, le jour de la fête", "Celle du soir, le deuxième jour", "Celle de midi, le quatrième jour", "Celle de l'aube, le quatrième jour"], bonne: 3, explication: "« وَآخِرُهَا صَلَاةُ الصُّبْحِ مِنْ الْيَوْمِ الرَّابِعِ » (al-Kharashī)." },
+      { q: "Mise en situation : Aïcha prie seule chez elle ces jours-là. Dit-elle ce takbīr ?", choix: ["Non, il faut un groupe", "Oui, en s'entendant elle-même", "Non, il est réservé aux hommes", "Oui, en criant"], bonne: 1, explication: "« وَتُسْمِعُ الْمَرْأَةُ نَفْسَهَا بِهِ خَاصَّةً » (al-Dardīr)." },
+      { q: "À la mosquée, comment chacun le dit-il, d'après al-Madkhal ?", choix: ["Tous d'une seule voix", "En laissant faire le muezzin", "Pour soi, sans suivre la voix d'un autre", "En silence, dans son cœur"], bonne: 2, explication: "« كُلُّ وَاحِدٍ يُكَبِّرُ لِنَفْسِهِ لَا يَمْشِي عَلَى صَوْتِ غَيْرِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "198" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 401 (Shamela 21604, page 400) ; témoins : al-Kharashī et al-ʿAdawī (91/458–459) ; al-Mawwāq (21611/729) ; ʿUlaysh (21614/456) ; at-Tawḍīḥ (14442/587)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-27b",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 27,
+    titre: "Après la prosternation d'oubli s'il y en a une ; à partir du ẓuhr du jour du sacrifice",
+    titre_ar: "وَسُجُودِهَا الْبَعْدِيِّ مِنْ ظُهْرِ يَوْمِ النَّحْرِ",
+    objectif: "Savoir à quel moment précis dire ce takbīr.",
+    matn: "وَسُجُودِهَا الْبَعْدِيِّ مِنْ ظُهْرِ يَوْمِ النَّحْرِ",
+    regle_pratique: "Dites ce takbīr dès le salut de la prière obligatoire, avant vos invocations habituelles ; si vous devez une prosternation d'oubli après le salut, faites-la d'abord.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "La prière est finie. Que fait-on en premier ? Si l'on doit une prosternation d'oubli بَعْدِيّ (baʿdiyy), celle qui se fait après le salut, on commence par elle. Vient ensuite le takbīr. Puis les invocations qui suivent d'ordinaire la prière, الْمُعَقِّبَاتُ (al-mouʿaqqibât), comme le tasbīḥ et le verset du Trône. Le premier de ces takbīr suit la prière de midi du jour du sacrifice.",
+    aqwal: [
+      { auteur: "Ashhab (par al-Mawwāq, at-Tawḍīḥ)", avis: "On retarde le takbīr jusqu'à la fin de la prosternation d'oubli faite après le salut.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : après la prosternation d'oubli « إنْ كَانَ وَقَبْلَ الْمُعَقِّبَاتِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : « إثْرَ » veut dire « juste après » ; le takbīr passe donc avant le tasbīḥ et le verset du Trône."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment dans les pages lues ; al-Dardīr, al-Kharashī, al-Mawwāq et ʿUlaysh donnent le même ordre."
+    ],
+    exemple: "Le jour du sacrifice, Omar a ajouté par oubli une rakʿa à la prière de midi. Après le salut, il fait ses deux prosternations d'oubli, dit le takbīr, puis son tasbīḥ.",
+    erreurs_frequentes: [
+      "Dire le takbīr entre le salut et la prosternation d'oubli.",
+      "Réciter d'abord toutes ses invocations, puis le takbīr."
+    ],
+    termes: [
+      { ar: "بَعْدِيّ", translit: "baʿdiyy", def: "« D'après » : la prosternation d'oubli faite après le salut." },
+      { ar: "الْمُعَقِّبَاتُ", translit: "al-mouʿaqqibât", def: "Formules d'invocation dites à la suite de la prière ; al-Dardīr les compte parmi les courtes pauses pardonnées." },
+      { ar: "تَسْبِيح", translit: "tasbîḥ", def: "Glorification : dire « soubḥâna… », déclarer Allah pur de toute imperfection." }
+    ],
+    quiz: [
+      { q: "Dans quel ordre vient ce takbīr par rapport au tasbīḥ ?", choix: ["Après", "Avant", "En même temps", "Il le remplace"], bonne: 1, explication: "« يُكَبِّرُ قَبْلَ التَّسْبِيحِ » (al-Kharashī)." },
+      { q: "Après quelle prière dit-on le premier de ces takbīr ?", choix: ["La prière de midi du jour du sacrifice", "La prière de l'aube de ce jour", "La prière de la fête", "La prière du soir de la veille"], bonne: 0, explication: "« مِنْ ظُهْرِ يَوْمِ النَّحْرِ »." },
+      { q: "Mise en situation : Omar doit une prosternation d'oubli après le salut. Que fait-il en premier ?", choix: ["Le takbīr", "Le tasbīḥ", "La prosternation d'oubli", "Le verset du Trône"], bonne: 2, explication: "« وَيُؤَخِّرُ عَنْ سُجُودِ السَّهْوِ الْبَعْدِيِّ » (Ashhab)." },
+      { q: "Et s'il ne doit aucune prosternation ?", choix: ["Il se prosterne quand même", "Il attend la prière suivante", "Il ne dit pas le takbīr", "Il dit le takbīr juste après le salut"], bonne: 3, explication: "« أَيْ عَقِبَ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "401" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 401 (Shamela 21604, page 400) ; témoins : al-Kharashī et al-ʿAdawī (91/458–459) ; al-Mawwāq (21611/729) ; ʿUlaysh (21614/456) ; at-Tawḍīḥ (14442/587)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-27c",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 27,
+    titre: "Pas après une surérogatoire, ni après une prière rattrapée ces jours-là",
+    titre_ar: "لَا نَافِلَةٍ وَمَقْضِيَّةٍ فِيهَا مُطْلَقًا",
+    objectif: "Savoir après quelles prières ne pas dire ce takbīr.",
+    matn: "لَا نَافِلَةٍ وَمَقْضِيَّةٍ فِيهَا مُطْلَقًا",
+    regle_pratique: "Ne dites pas ce takbīr après une prière surérogatoire, ni après une prière que vous rattrapez, même si vous l'aviez manquée pendant ces jours : c'est déconseillé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le dire après ces prières est déconseillé : « فَيُكْرَهُ » (al-Dardīr)."
+    },
+    explication: "Ce takbīr accompagne la prière obligatoire faite à son heure, الْحَاضِرَة (al-hâdira). Il ne suit pas la نَافِلَة (nâfila), surérogatoire, même celle qui accompagne une prière obligatoire (al-Kharashī). Il ne suit pas non plus la فَائِتَة (fâ'ita), la prière manquée que l'on rattrape. Khalīl ajoute « مُطْلَقًا », dans tous les cas : peu importe qu'on l'ait manquée pendant ces jours ou avant. Abū ʿImrān en donne la raison : l'heure de ce takbīr est passée avec celle de la prière.",
+    aqwal: [
+      { auteur: "ʿAbd al-Malik (par al-Mawwāq) ; al-Māzarī : c'est l'avis répandu", avis: "Pas de takbīr après une surérogatoire.", statut: "mashhur" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Il le dit après une surérogatoire.", statut: "qawl" },
+      { auteur: "Saḥnūn et Abū ʿImrān (par at-Tawḍīḥ)", avis: "Pas de takbīr après une prière de ces jours que l'on rattrape pendant ces jours.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (al-Mawwāq, at-Tawḍīḥ)", avis: "Il le dit, si ces jours ne sont pas finis.", statut: "qawl" },
+      { auteur: "ʿAbd al-Ḥamīd (par at-Tawḍīḥ)", avis: "Il le dit après une prière plus ancienne rattrapée pendant ces jours.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « لَا إثْرَ نَافِلَةٍ وَمَقْضِيَّةٍ فِيهَا مُطْلَقًا » (al-Dardīr) ; c'est déconseillé.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "At-Tawḍīḥ : une fois ces jours passés, tous s'accordent à dire que celui qui rattrape une de leurs prières ne dit pas ce takbīr."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment dans les pages lues ; al-Dardīr, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Le deuxième jour, Sofiane a dormi et manqué la prière de l'aube. Il la rattrape à dix heures, sans takbīr. À midi, il fait la prière à son heure et dit le takbīr. Il ne le redit pas après les deux rakʿa surérogatoires qui suivent.",
+    erreurs_frequentes: [
+      "Dire le takbīr après toutes les prières de ces jours, sans distinction.",
+      "Le dire après une prière rattrapée parce qu'elle date de ces mêmes jours."
+    ],
+    termes: [
+      { ar: "نَافِلَة", translit: "nâfila", def: "Œuvre surérogatoire ; chez Ibn Rushd et al-Māzirī, troisième rang du recommandé." },
+      { ar: "فَائِتَة", translit: "fâ'ita", def: "Prière manquée, rattrapée après son temps." },
+      { ar: "الْحَاضِرَة", translit: "al-hâdira", def: "La prière du moment, dont le temps est en cours (par opposition à la prière manquée)." }
+    ],
+    quiz: [
+      { q: "Après une prière surérogatoire, dit-on ce takbīr ?", choix: ["Oui, c'est recommandé", "Oui, à voix basse", "Non, c'est déconseillé", "Oui, mais une seule fois"], bonne: 2, explication: "« لَا نَافِلَةٍ »." },
+      { q: "Que veut dire ici « dans tous les cas » ?", choix: ["Que l'on soit homme ou femme", "Que la prière ait été manquée ces jours-là ou avant", "Que l'on prie seul ou en groupe", "Que l'on soit chez soi ou en voyage"], bonne: 1, explication: "« أَيْ كَانَتْ مِنْ أَيَّامِ الْعِيدِ أَوْ غَيْرِهَا » (al-Dardīr)." },
+      { q: "Pourquoi, selon Abū ʿImrān ?", choix: ["Une prière rattrapée ne compte pas", "On doit la refaire à midi", "Le takbīr remplace la prière", "L'heure de ce takbīr est passée"], bonne: 3, explication: "« لِأَنَّ وَقْتَ التَّكْبِيرِ لَهَا قَدْ فَاتَ »." },
+      { q: "Mise en situation : le deuxième jour, Sofiane rattrape la prière de l'aube à dix heures. Que fait-il après le salut ?", choix: ["Il ne dit pas ce takbīr", "Il le dit trois fois", "Il le dit une fois", "Il refait la prière avec le takbīr"], bonne: 0, explication: "« وَمَقْضِيَّةٍ فِيهَا »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "401" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Texte : at-Tawḍīḥ (14442/587) porte « أياما التشريق ولم يكبر لها اتفاقاً » ; lu « أيام التشريق لم يكبر لها » (n° 1327).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 401 (Shamela 21604, page 400) ; témoins : al-Kharashī et al-ʿAdawī (91/458–459) ; al-Mawwāq (21611/729) ; ʿUlaysh (21614/456) ; at-Tawḍīḥ (14442/587)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-28",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 28,
+    titre: "Celui qui l'a oublié le dit s'il s'en souvient peu après",
+    titre_ar: "وَكَبَّرَ نَاسِيهِ إنْ قَرُبَ",
+    objectif: "Savoir que faire si l'on a oublié ce takbīr.",
+    matn: "وَكَبَّرَ نَاسِيهِ إنْ قَرُبَ",
+    regle_pratique: "Si vous avez oublié ce takbīr et que vous vous en souvenez peu après, dites-le où que vous soyez ; si un long moment est passé, vous n'avez rien à faire.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "« وَإِنْ بَعُدَ فَلَا شَيْءَ عَلَيْهِ » (Mudawwana, par al-Ḥaṭṭāb)."
+    },
+    explication: "On s'est levé sans dire le takbīr. Peut-on encore le dire ? Oui, si c'est récent. Il n'est pas nécessaire de retourner à l'endroit où l'on a prié : ce serait un ajout. Combien de temps est « récent » ? Al-Ḥaṭṭāb rapporte plusieurs mesures. Pour l'une, il suffit d'être encore assis à sa place. Pour Sanad, c'est le délai qui permet de reprendre une prière quittée trop tôt, بِنَاء (binâ'). Ce délai se juge selon l'usage, ou tant que l'on n'est pas sorti de la mosquée (al-Dasūqī). La règle vaut aussi pour celui qui l'a laissé exprès (al-Dardīr).",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Ḥaṭṭāb) ; Ibn Nājī : c'est l'avis répandu", avis: "Il le dit si c'est récent ; sinon, rien.", statut: "mashhur" },
+      { auteur: "Mālik (al-Mukhtaṣar, par al-Ḥaṭṭāb)", avis: "Il le dit tant qu'il est assis à sa place ; une fois levé, rien.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "S'il est encore près de l'endroit où il a prié, il s'assoit face à la qibla et le dit.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « إنْ قَرُبَ كَالْمُتَقَدِّمِ فِي الْبِنَاءِ » (al-Dardīr), sans avoir à revenir à sa place (al-Dasūqī).",
+    tarjih_hattab: "Pour mesurer ce délai, al-Ḥaṭṭāb juge clair l'avis de Sanad, l'auteur du Ṭirāz : ce qui permet de reprendre la prière permet de dire ce takbīr. « الظَّاهِرُ مَا قَالَهُ صَاحِبُ الطِّرَازِ ».",
+    tanbihat: [
+      "On rapporte que Saḥnūn, à qui cela arriva, dit une partie de ces takbīr debout et l'autre assis (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr et al-Dasūqī retiennent la même mesure qu'al-Ḥaṭṭāb."
+    ],
+    exemple: "Karim salue et se met à parler avec son voisin. En remettant ses chaussures, encore dans la mosquée, il se souvient du takbīr. Il le dit sur place. Son frère n'y pense que le soir : il n'a rien à faire.",
+    erreurs_frequentes: [
+      "Retourner à sa place exprès pour le dire.",
+      "Vouloir le rattraper le lendemain."
+    ],
+    termes: [
+      { ar: "بِنَاء", translit: "binâ'", def: "Fait de reprendre la prière là où on l'a laissée, sans la recommencer." },
+      { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." }
+    ],
+    quiz: [
+      { q: "Vous avez oublié ce takbīr et vous vous en souvenez le soir. Que faites-vous ?", choix: ["Vous le dites six fois", "Vous refaites la prière", "Vous vous prosternez", "Rien"], bonne: 3, explication: "« وَإِنْ بَعُدَ فَلَا شَيْءَ عَلَيْهِ »." },
+      { q: "Faut-il revenir à l'endroit où l'on a prié ?", choix: ["Oui, toujours", "Oui, si l'on était imam", "Non", "Oui, sauf pour les femmes"], bonne: 2, explication: "« وَلَا يُشْتَرَطُ رُجُوعُهُ لِمَوْضِعِهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : Karim se souvient du takbīr en remettant ses chaussures, encore dans la mosquée, juste après la prière. Que fait-il ?", choix: ["Il le dit là où il est", "Il attend la prière suivante", "Il n'a rien à faire", "Il recommence la prière"], bonne: 0, explication: "« إنْ قَرُبَ »." },
+      { q: "Quelle mesure al-Ḥaṭṭāb retient-il pour « récent » ?", choix: ["Une heure exactement", "Le délai qui permet de reprendre une prière quittée trop tôt", "Jusqu'à la prière suivante", "Jusqu'au coucher du soleil"], bonne: 1, explication: "« وَمَا لَا يَمْنَعُ الْبِنَاءَ لَمْ يَمْنَعْهُ » (Sanad)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "198" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 401 (Shamela 21604, page 400) ; témoins : al-Kharashī et al-ʿAdawī (91/458–459) ; al-Mawwāq (21611/729–730) ; ʿUlaysh (21614/456) ; at-Tawḍīḥ (14442/587)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-28b",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 28,
+    titre: "Le fidèle le dit même si l'imam l'a laissé",
+    titre_ar: "وَالْمُؤْتَمُّ إنْ تَرَكَهُ إمَامُهُ",
+    objectif: "Savoir que faire si l'imam oublie ce takbīr.",
+    matn: "وَالْمُؤْتَمُّ إنْ تَرَكَهُ إمَامُهُ",
+    regle_pratique: "Si l'imam ne dit pas ce takbīr, dites-le quand même ; il est recommandé de le lui rappeler, au besoin en lui parlant.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Le salut a mis fin à la prière. On ne suit donc plus l'imam : chacun dit son takbīr, même si lui l'a laissé, par oubli ou exprès (al-Kharashī). On le lui rappelle. Pendant la prière, on ne lui parlerait pas. Ici, on peut : « لِأَنَّهُمْ خَرَجُوا مِنْ الصَّلَاةِ ». Et le retardataire, مَسْبُوق (masboûq) ? Il attend d'avoir fini ce qui lui manque. Il le dit après son propre salut.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "Si l'imam oublie ce takbīr alors que les gens sont encore assis, qu'ils le disent.", statut: "non_precise" },
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "Celui qui a manqué une partie de la prière ne dit pas ce takbīr avant de l'avoir finie.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : le fidèle le dit si l'imam l'a laissé, et il est recommandé de le prévenir « وَلَوْ بِالْكَلَامِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : on prévient l'imam en lui parlant, et non en disant « soubhâna Llâh » comme pendant la prière."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment dans les pages lues ; al-Dardīr, al-Kharashī, al-Mawwāq et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "L'imam salue et commence son tasbīḥ sans dire le takbīr. Moussa lui dit doucement : « Le takbīr ! » En attendant, il dit le sien. Hichem, arrivé en retard, se lève, finit sa prière, salue, puis dit le takbīr.",
+    erreurs_frequentes: [
+      "Se taire parce que l'imam n'a rien dit.",
+      "Pour le retardataire, dire le takbīr avec les autres avant de se lever."
+    ],
+    termes: [
+      { ar: "مُؤْتَمّ", translit: "mou'tamm", def: "Celui qui suit un imam dans la prière (même sens que ma'moûm)." },
+      { ar: "مَسْبُوق", translit: "masboûq", def: "Celui qui a rejoint l'imam en retard, après une ou plusieurs rakʿa." }
+    ],
+    quiz: [
+      { q: "L'imam a oublié ce takbīr. Que fait celui qui priait derrière lui ?", choix: ["Il le dit", "Il se tait", "Il se prosterne", "Il refait la prière"], bonne: 0, explication: "« وَكَبَّرَ الْمُؤْتَمُّ إنْ تَرَكَهُ إمَامُهُ » (al-Dardīr)." },
+      { q: "Comment prévient-on l'imam ?", choix: ["En se levant", "En lui parlant", "En frappant des mains", "On ne le prévient jamais"], bonne: 1, explication: "« يُنَبِّهُونَهُ بِالْكَلَامِ لَا بِالتَّسْبِيحِ » (al-Kharashī)." },
+      { q: "Pourquoi peut-on lui parler ?", choix: ["C'est un jour de fête", "Le takbīr est obligatoire", "L'imam l'a permis", "La prière est finie"], bonne: 3, explication: "« لِأَنَّهُمْ خَرَجُوا مِنْ الصَّلَاةِ »." },
+      { q: "Mise en situation : Hichem a manqué une rakʿa. L'imam salue et tous disent le takbīr. Que fait Hichem ?", choix: ["Il dit le takbīr avec eux, puis finit", "Il ne le dit pas du tout", "Il finit sa prière, puis dit le takbīr", "Il le dit pendant la rakʿa qu'il rattrape"], bonne: 2, explication: "« فَلَا يُكَبِّرُ حَتَّى يَقْضِيَ » (Mudawwana)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "401" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 401 (Shamela 21604, page 400) ; témoins : al-Kharashī (91/459) ; al-Mawwāq (21611/730) ; ʿUlaysh (21614/456) ; at-Tawḍīḥ (14442/587)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-28c",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 28,
+    titre: "Sa formule : « Allāhu akbar », trois fois",
+    titre_ar: "وَلَفْظُهُ وَهُوَ اللَّهُ أَكْبَرُ ثَلَاثًا",
+    objectif: "Savoir quels mots dire après ces prières.",
+    matn: "وَلَفْظُهُ وَهُوَ اللَّهُ أَكْبَرُ ثَلَاثًا",
+    regle_pratique: "Dites « Allâhou akbar » trois fois de suite, sans rien ajouter : c'est la formule recommandée.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Ajouter quelque chose est contraire à ce qui vaut mieux : « كَانَ خِلَافَ الْأَوْلَى » (al-Dasūqī)."
+    },
+    explication: "Deux choses sont recommandées ici : dire le takbīr, et le dire avec ces mots. Celui qui se contente des trois a fait les deux. Celui qui allonge a fait la première et laissé la seconde (al-Dasūqī). Les trois se suivent, sans rien entre eux. Une seule série suffit : c'est ce qu'ont compris la plupart des commentateurs. As-Sanhūrī demandait de la répéter ; on lui a objecté que personne d'autre ne l'avait dit.",
+    aqwal: [
+      { auteur: "Avis répandu (ʿIyāḍ, par al-Mawwāq)", avis: "Trois takbīr.", statut: "mashhur" },
+      { auteur: "Ibn al-Qāsim (Mudawwana, par al-Mawwāq)", avis: "Mālik n'a pas fixé de limite ; mais j'ai appris qu'il disait « Allâhou akbar » trois fois.", statut: "non_precise" },
+      { auteur: "As-Sanhūrī (par al-Kharashī)", avis: "Il faut dire cette série de trois plus d'une fois.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « اللَّهُ أَكْبَرُ ثَلَاثًا مُتَوَالِيَاتٍ مِنْ غَيْرِ زِيَادَةٍ », comme dans la Mudawwana (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "ʿUlaysh est plus sévère : pour lui, ajouter quelque chose est une innovation. Il admet pourtant la formule plus longue de la fiche suivante."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment dans les pages lues ; al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh donnent la même formule."
+    ],
+    exemple: "Après la prière du soir, Ramzi dit « Allâhou akbar, Allâhou akbar, Allâhou akbar », puis passe à ses invocations. Cela suffit.",
+    erreurs_frequentes: [
+      "Se croire obligé de réciter une longue formule.",
+      "S'arrêter entre deux takbīr pour dire autre chose."
+    ],
+    termes: [
+      { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." }
+    ],
+    quiz: [
+      { q: "Combien de fois dit-on « Allâhou akbar » ?", choix: ["Une", "Trois", "Sept", "Trente-trois"], bonne: 1, explication: "« اللَّهُ أَكْبَرُ ثَلَاثًا »." },
+      { q: "Où se trouve cette formule, d'après al-Dardīr ?", choix: ["Dans le seul Mukhtaṣar de Khalīl", "Dans un poème", "Dans le Coran", "Dans la Mudawwana"], bonne: 3, explication: "« كَمَا فِي الْمُدَوَّنَةِ »." },
+      { q: "Mise en situation : Ramzi a dit ses trois takbīr. Son voisin lui demande de recommencer la série. Est-ce nécessaire ?", choix: ["Oui, trois séries", "Oui, autant que l'imam", "Non, une seule série suffit", "Oui, s'il a prié seul"], bonne: 2, explication: "« وَإِنْ لَمْ يُعِدْ هَذِهِ الثَّلَاثَةَ مَرَّةً أُخْرَى » (al-Kharashī)." },
+      { q: "Selon al-Dasūqī, que perd celui qui ajoute d'autres mots ?", choix: ["Le mérite de la formule rapportée", "Tout le mérite du takbīr", "Sa prière", "Rien"], bonne: 0, explication: "« فَقَدْ أَتَى بِمَنْدُوبٍ وَتَرَكَ مَنْدُوبًا »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "401" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 401 (Shamela 21604, page 400) ; témoins : al-Kharashī et al-ʿAdawī (91/459) ; al-Mawwāq (21611/730) ; ʿUlaysh (21614/456–457) ; at-Tawḍīḥ (14442/587)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-29",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 29,
+    titre: "La formule plus longue est bonne aussi",
+    titre_ar: "وَإِنْ قَالَ بَعْدَ تَكْبِيرَتَيْنِ لَا إلَهَ إلَّا اللَّهُ ثُمَّ تَكْبِيرَتَيْنِ وَلِلَّهِ الْحَمْدُ فَحَسَنٌ",
+    objectif: "Connaître la formule plus longue de ce takbīr.",
+    matn: "وَإِنْ قَالَ بَعْدَ تَكْبِيرَتَيْنِ لَا إلَهَ إلَّا اللَّهُ ثُمَّ تَكْبِيرَتَيْنِ وَلِلَّهِ الْحَمْدُ فَحَسَنٌ",
+    regle_pratique: "Vous pouvez aussi dire : « Allâhou akbar, Allâhou akbar, lâ ilâha illa-llâh, wa-llâhou akbar, Allâhou akbar, wa li-llâhi l-hamd » ; c'est une bonne formule, mais les trois takbīr simples valent mieux.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Khalīl la dit « bonne », حَسَن (hasan). On dit deux takbīr, puis le تَهْلِيل (tahlîl), « il n'y a de divinité que Dieu », puis deux takbīr encore, et enfin la louange. Al-Ḥaṭṭāb fait une remarque de détail : après « lâ ilâha illa-llâh », on relie par « et », وَ (wa) : « wa-llâhou akbar ». La phrase de Khalīl ne le laisse pas voir. Cette formule vient du Mukhtaṣar d'Ibn ʿAbd al-Ḥakam ; celle des trois takbīr, de la Mudawwana.",
+    aqwal: [
+      { auteur: "Mudawwana (par al-Dasūqī)", avis: "Les trois takbīr : c'est la meilleure formule.", statut: "rajih" },
+      { auteur: "Mukhtaṣar d'Ibn ʿAbd al-Ḥakam (par al-Dasūqī, al-Kharashī)", avis: "La formule plus longue.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (al-Dasūqī, ʿUlaysh)", avis: "La formule longue est la meilleure, l'autre est bonne.", statut: "qawl" },
+      { auteur: "Ar-Risāla (par al-Mawwāq)", avis: "Si l'on joint au takbīr le tahlīl et la louange, c'est bien.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَحَسَنٌ وَالْأَوَّلُ أَحْسَنُ » (al-Dardīr) ; al-Dasūqī : « وَالرَّاجِحُ مَا مَشَى عَلَيْهِ الْمُصَنِّفُ », les trois takbīr.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī comprend autrement le mot de Khalīl : « bonne » voudrait dire ici « meilleure », et Khalīl signalerait ainsi deux avis."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb ne compare pas les deux formules ; al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh placent les trois takbīr en premier."
+    ],
+    exemple: "Tarek a appris la formule longue chez ses parents. Il la dit après ses prières. Sa femme dit les trois takbīr. Tous deux font bien ; elle suit la formule que l'école préfère.",
+    erreurs_frequentes: [
+      "Reprendre celui qui dit la formule longue comme s'il se trompait.",
+      "Croire que la formule courte est incomplète."
+    ],
+    termes: [
+      { ar: "تَهْلِيل", translit: "tahlîl", def: "Dire « lâ ilâha illâ Llâh »." },
+      { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." }
+    ],
+    quiz: [
+      { q: "Entre les deux formules, laquelle est la meilleure, selon al-Dardīr ?", choix: ["La formule longue", "Elles sont strictement égales", "Les trois takbīr", "Aucune des deux"], bonne: 2, explication: "« وَالْأَوَّلُ أَحْسَنُ اتِّبَاعًا لِلْوَارِدِ »." },
+      { q: "Que dit-on au milieu de la formule longue ?", choix: ["« Lâ ilâha illa-llâh »", "« Âmîn »", "« As-salâmou ʿalaykoum »", "« Bismi-llâh »"], bonne: 0, explication: "« بَعْدَ تَكْبِيرَتَيْنِ لَا إلَهَ إلَّا اللَّهُ »." },
+      { q: "Quel détail al-Ḥaṭṭāb ajoute-t-il ?", choix: ["On la dit debout", "On la dit une seule fois par jour", "On remplace la louange", "On relie le takbīr suivant par « et »"], bonne: 3, explication: "« مَعْطُوفَةٌ عَلَى التَّهْلِيلَةِ بِالْوَاوِ »." },
+      { q: "Mise en situation : Tarek dit la formule longue après la prière. Son voisin affirme que c'est une faute. Que dit Khalīl ?", choix: ["Que c'est une faute", "Que cette formule est bonne", "Qu'il doit refaire la prière", "Qu'elle est réservée à l'imam"], bonne: 1, explication: "« فَحَسَنٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "198" },
+    alertes: [
+      "Le « ص » ne porte que « ثُمَّ تَكْبِيرَتَيْنِ » ; le reste est complété d'après al-Dardīr.",
+      "Texte : Mawāhib (569/748) porte « التَّكْبِيرَةُ الثَّانِيَةُ مَعْطُوفَةٌ » ; il s'agit de la troisième, qui suit le tahlīl, « التَّكْبِيرَةُ الثَّالِثَةُ » (al-Kharashī) (n° 1328).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 401 (Shamela 21604, page 400) ; témoins : al-Kharashī et al-ʿAdawī (91/459) ; al-Mawwāq (21611/730) ; ʿUlaysh (21614/457) ; at-Tawḍīḥ (14442/587)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-30",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 30,
+    titre: "Déconseillé : prier des surérogatoires en plein air avant ou après elle, mais non à la mosquée",
+    titre_ar: "وَكُرِهَ تَنَفُّلٌ بِمُصَلًّى قَبْلَهَا وَبَعْدَهَا لَا بِمَسْجِدٍ فِيهِمَا",
+    objectif: "Savoir si l'on peut faire d'autres prières autour de la prière de la fête.",
+    matn: "وَكُرِهَ تَنَفُّلٌ بِمُصَلًّى قَبْلَهَا وَبَعْدَهَا لَا بِمَسْجِدٍ فِيهِمَا",
+    regle_pratique: "Quand la prière de la fête se fait en plein air, il est déconseillé d'y faire des prières surérogatoires avant ou après elle ; si elle se fait à la mosquée, ce n'est pas déconseillé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "C'est déconseillé en plein air ; le passage ne dit pas que la prière surérogatoire serait nulle."
+    },
+    explication: "On arrive tôt sur le terrain et l'on voudrait faire deux rakʿa, تَنَفُّل (tanaffoul). Mieux vaut s'abstenir. Avant : sortir pour cette prière est comparé à l'apparition de l'aube, après laquelle on ne fait pas d'autre surérogatoire que celle de l'aube. Après : on ferme la porte à des gens qui refaisaient la prière de la fête, car ils jugeaient nulle toute prière derrière un imam capable de pécher (al-Dasūqī). À la mosquée, on peut prier avant et après. L'imam, lui, commence en arrivant par la prière de la fête (Sanad).",
+    aqwal: [
+      { auteur: "Mudawwana, avis d'Ibn al-Qāsim (par at-Tawḍīḥ, al-Kharashī)", avis: "À la mosquée, on peut prier avant et après.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par at-Tawḍīḥ)", avis: "La mosquée est comme le plein air : on n'y prie ni avant ni après.", statut: "qawl" },
+      { auteur: "Ashhab et Ibn Wahb (par at-Tawḍīḥ)", avis: "À la mosquée : après, mais pas avant.", statut: "qawl" },
+      { auteur: "Ibn Wahb (par at-Tawḍīḥ)", avis: "En plein air, permis après la prière.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَكُرِهَ تَنَفُّلٌ بِمُصَلَّى قَبْلَهَا وَبَعْدَهَا », mais non à la mosquée (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "À la maison, ce jour-là : la grande majorité permet les surérogatoires. Ibn Ḥabīb préférait s'en tenir à la prière de la fête jusqu'à midi ; Sanad juge cet avis rejeté (al-Ḥaṭṭāb).",
+      "Se dire « taqabbala llâhou minnâ wa minkoum » (que Dieu accepte de nous et de vous) : Mālik ne connaissait pas cet usage et ne l'a pas blâmé ; Ibn Ḥabīb l'a permis ; d'autres l'ont déconseillé (ash-Shāmil, par al-Ḥaṭṭāb).",
+      "On ne blâme pas, ces jours-là, les jeux d'armes des jeunes gens ni les enfants qui jouent du tambourin (Sanad, par al-Ḥaṭṭāb).",
+      "Al-Ḥaṭṭāb n'a trouvé aucun texte sur ce point : à la mosquée, peut-on encore commencer une surérogatoire quand l'imam est déjà sorti vers les gens ?"
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Samira arrive tôt sur le terrain. Elle s'assoit et dit le takbīr en attendant l'imam, sans prier. L'année où il pleut, la prière a lieu à la mosquée : elle y fait deux rakʿa avant de s'asseoir.",
+    erreurs_frequentes: [
+      "Faire deux rakʿa sur le terrain en croyant saluer une mosquée : ce lieu n'en est pas une.",
+      "Croire que toute surérogatoire est déconseillée ce jour-là, même chez soi."
+    ],
+    termes: [
+      { ar: "تَنَفُّل", translit: "tanaffoul", def: "Faire une prière surérogatoire." },
+      { ar: "الْمُصَلَّى", translit: "al-mousallâ", def: "Lieu en plein air où l'on se réunit pour la prière de la fête." },
+      { ar: "نَافِلَة", translit: "nâfila", def: "Œuvre surérogatoire ; chez Ibn Rushd et al-Māzirī, troisième rang du recommandé." }
+    ],
+    quiz: [
+      { q: "En plein air, que vaut une prière surérogatoire juste avant la prière de la fête ?", choix: ["Elle est recommandée", "Elle est obligatoire", "Elle est sans aucune gêne", "Elle est déconseillée"], bonne: 3, explication: "« يُكْرَهُ التَّنَفُّلُ فِي مُصَلًّى الْعِيدِ » (al-Ḥaṭṭāb)." },
+      { q: "Et si la prière de la fête a lieu à la mosquée ?", choix: ["C'est déconseillé avant seulement", "C'est interdit", "Ce n'est pas déconseillé, ni avant ni après", "C'est réservé à l'imam"], bonne: 2, explication: "« لَا قَبْلَ الصَّلَاةِ وَلَا بَعْدَهَا » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : on dit à Samira « taqabbala llâhou minnâ wa minkoum ». Qu'en pensait Mālik ?", choix: ["Il l'a rendu obligatoire", "Il ne le connaissait pas et ne l'a pas blâmé", "Il l'a interdit", "Il le disait chaque année"], bonne: 1, explication: "« لَمْ يَعْرِفْ مَالِكٌ … وَلَمْ يُنْكِرْهُ » (ash-Shāmil)." },
+      { q: "À quoi compare-t-on la sortie vers le terrain ?", choix: ["À l'apparition de l'aube", "Au coucher du soleil", "Au début du sermon", "À l'appel à la prière"], bonne: 0, explication: "« مُنَزَّلٌ مَنْزِلَةَ طُلُوعِ الْفَجْرِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "198-199" },
+    alertes: [
+      "Texte : ʿUlaysh (21614/457) donne pour l'avant la raison de l'après, et inversement ; l'ordre suivi est celui d'al-Dasūqī et d'al-Kharashī (n° 1329).",
+      "Texte : Mawāhib (569/749) porte « إلَّا أَنْ يَقُومَ قَبْلَ الْوَقْتِ » ; lu « يَقْدَمَ » (arriver), d'après « إذَا قَدِمَ » qui précède (n° 1330).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 401 (Shamela 21604, page 400) ; témoins : al-Kharashī et al-ʿAdawī (91/459) ; ʿUlaysh (21614/457) ; at-Tawḍīḥ (14442/584)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-221 */
+  /* FIN-UNITE-222 */
 ]);

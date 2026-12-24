@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.28
+/* Données — Glossaire, partie 3 — v2.29
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -192,7 +192,8 @@
    v2.25 : 4 termes de l’unité 217 (sal-01-18-01 à -06b) ; « صَلَاةُ الْعِيدِ », « فَرْسَخ », « زَوَال », « نَافِلَة », « تَكْبِير », « تَكْبِيرَةُ الْإِحْرَامِ », « سُنَّةٌ مُؤَكَّدَة », « وِلَاء », « مُؤْتَمّ », déjà définis, restent dans les fiches seulement.
    v2.26 : 1 terme de l’unité 218 (sal-01-18-07 à -12b), « تَكْبِيرَةُ الْقِيَامِ » ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.27 : 3 termes de l’unité 219 (sal-01-18-13 à -20) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.28 : 2 termes de l’unité 221 (sal-01-18-23d à -26) ; définition de « الْمَشْعَرُ الْحَرَامُ » ramenée à ce que portent les textes lus. */
+   v2.28 : 2 termes de l’unité 221 (sal-01-18-23d à -26) ; définition de « الْمَشْعَرُ الْحَرَامُ » ramenée à ce que portent les textes lus.
+   v2.29 : 1 terme de l’unité 222 (sal-01-18-27 à -30), « أَيَّامُ التَّشْرِيقِ ». */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -981,6 +982,8 @@ App.data.ajouterTermes([
   { ar: "أُضْحِيَّة", translit: "oudhiyya", def: "Bête sacrifiée le jour de la fête du sacrifice." },
   /* Unité 221 */
   { ar: "اِسْتِمَاع", translit: "istimâʿ", def: "Fait de tendre l'oreille pour écouter, que l'on entende ou non." },
-  { ar: "بَعْدِيَّة", translit: "baʿdiyya", def: "Fait de venir après : ici, le sermon de la fête vient après la prière." }
+  { ar: "بَعْدِيَّة", translit: "baʿdiyya", def: "Fait de venir après : ici, le sermon de la fête vient après la prière." },
+  /* Unité 222 */
+  { ar: "أَيَّامُ التَّشْرِيقِ", translit: "ayyâmou t-tachrîq", def: "Les jours qui suivent le jour du sacrifice ; le dernier est le quatrième jour de la fête." }
 /* FIN-GLOSSAIRE */
 ]);
