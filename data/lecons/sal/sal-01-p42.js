@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 42 — v42.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 42 — v42.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-16 (la prière du vendredi).
@@ -7,7 +7,10 @@
            n° 1277 à 1279 ; témoins : al-Kharashī et al-ʿAdawī (91/439–440), al-Mawwāq (21611/692–695), ʿUlaysh (21614/432–434).
    v42.1 : unité 206 — sal-01-16-35b à -38b, éternuer, l'échange avec le prédicateur, les actes déconseillés ce jour-là (Mawāhib,
            t. 2, p. 177–178 ; al-Dardīr / al-Dasūqī, t. 1, p. 386–387) (2026-12-24) ; n° 1280 à 1283 ; témoins : al-Kharashī et
-           al-ʿAdawī (91/440–442), al-Mawwāq (21611/696–698), ʿUlaysh (21614/434–435). */
+           al-ʿAdawī (91/440–442), al-Mawwāq (21611/696–698), ʿUlaysh (21614/434–435).
+   v42.2 : unité 207 — sal-01-16-39 à -43, le voyage ce jour-là, se taire pendant le sermon (Mawāhib, t. 2, p. 178–179 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 387–388) (2026-12-24) ; n° 1284 ; témoins : al-Kharashī et al-ʿAdawī (91/442–443),
+           al-Mawwāq (21611/698–700), ʿUlaysh (21614/435–437). */
 App.data.ajouterFiches([
   /* Unité 205 — sal-01-16-32 à -35 : le lavage du vendredi ; ce qui est permis autour du sermon et pendant qu'il est dit */
   {
@@ -780,6 +783,390 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 383 et 386–387 (Shamela 21604, pages 382, 385–386) ; témoins : al-Kharashī et al-ʿAdawī (91/442) ; al-Mawwāq (21611/698) ; ʿUlaysh (21614/435)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-206 */
+  /* Unité 207 — sal-01-16-39 à -43 : le voyage ce jour-là ; se taire pendant le sermon */
+  {
+    id: "sal-01-16-39",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 39,
+    titre: "Partir en voyage : déconseillé après l'aube, permis avant, interdit dès le déclin du soleil",
+    titre_ar: "وَسَفَرٌ بَعْدَ الْفَجْرِ وَجَازَ قَبْلَهُ وَحَرُمَ بِالزَّوَالِ",
+    objectif: "Savoir à quelle heure on peut prendre la route le vendredi.",
+    matn: "وَسَفَرٌ بَعْدَ الْفَجْرِ وَجَازَ قَبْلَهُ وَحَرُمَ بِالزَّوَالِ",
+    regle_pratique: "Si vous êtes tenu à la prière du vendredi, partez en voyage avant l'aube ou après la prière : partir après l'aube est déconseillé, et partir une fois que le soleil a commencé à décliner est interdit, sauf si vous êtes sûr de faire cette prière en route ou si attendre vous met en danger.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Avant l'aube : permis ; après l'aube : déconseillé ; à partir du déclin du soleil : interdit (al-Dardīr)."
+    },
+    explication: "Le voyageur n'est pas tenu à la prière du vendredi. Peut-on alors partir ce jour-là et s'en trouver dispensé ? Tant que l'aube n'est pas levée, la journée n'a pas commencé : on part librement. Après l'aube, on n'y est pas encore tenu, mais on se prive d'un grand bien sans nécessité. Au déclin du soleil, l'obligation est là : « لِتَعَلُّقِ الْخِطَابِ بِهِ » (al-Kharashī), et l'on ne peut plus s'y soustraire. Deux cas font exception : on sait que l'on fera cette prière dans une localité sur la route ; ou bien les compagnons s'en vont, et voyager seul ferait craindre pour sa vie ou ses biens.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Dasūqī, al-Kharashī)", avis: "Partir après l'aube est déconseillé.", statut: "mashhur" },
+      { auteur: "Mālik, transmis par ʿAlī ibn Ziyād et Ibn Wahb (par al-Dasūqī)", avis: "Partir après l'aube est permis, car on n'est pas encore tenu à cette prière.", statut: "qawl" },
+      { auteur: "Avis rapporté par al-Lakhmī (al-ʿAdawī)", avis: "Partir au déclin du soleil est seulement déconseillé.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : déconseillé, permis, puis interdit selon l'heure, « إلَّا أَنْ يَعْلَمَ إدْرَاكَهَا بِبَلَدٍ فِي طَرِيقِهِ » (al-Dardīr).",
+    tarjih_hattab: "Pour le jour de l'Aïd, Ibn Rushd interdit le voyage après le lever du soleil. Al-Ḥaṭṭāb n'en est pas convaincu : « وَفِيهِ نَظَرٌ » ; il renvoie au chapitre de l'Aïd.",
+    tanbihat: [
+      "Al-ʿAdawī : le jour de l'Aïd, l'avis retenu est que partir après le lever du soleil n'est pas interdit, seulement déconseillé (al-Dasūqī)."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb ne commente que le cas de l'Aïd ; sur le vendredi, al-Dardīr et al-Kharashī donnent les trois mêmes temps que Khalīl."
+    ],
+    exemple: "Mehdi veut rejoindre sa famille à quatre heures de route. S'il part le vendredi avant l'aube, il n'y a rien à dire. S'il est encore là à l'heure du ẓuhr, il fait d'abord la prière du vendredi, puis il prend la route.",
+    erreurs_frequentes: [
+      "Prendre la route juste avant le sermon pour être « voyageur » et dispensé.",
+      "Croire que tout départ est interdit le vendredi."
+    ],
+    termes: [
+      { ar: "زَوَال", translit: "zawâl", def: "Déclin du soleil : le moment où il quitte le milieu du ciel vers l'ouest ; il marque l'entrée du ẓuhr." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Mehdi, tenu à la prière du vendredi, veut partir en voyage alors que le soleil a déjà décliné. Quel jugement ?", choix: ["C'est permis", "C'est interdit", "C'est recommandé", "C'est contraire au mieux, sans plus"], bonne: 1, explication: "« وَحَرَامٌ بِالزَّوَالِ »." },
+      { q: "Et s'il part le vendredi avant l'aube ?", choix: ["C'est interdit", "C'est déconseillé", "C'est permis", "Il doit une compensation"], bonne: 2, explication: "« وَجَازَ قَبْلَهُ »." },
+      { q: "Dans quel cas peut-il partir même après le déclin du soleil ?", choix: ["S'il voyage pour le commerce", "S'il est sûr de faire cette prière en route", "S'il part en voiture", "S'il a déjà prié le ẓuhr chez lui"], bonne: 1, explication: "« يَعْلَمَ إدْرَاكَهَا بِبَلَدٍ فِي طَرِيقِهِ »." },
+      { q: "Partir après l'aube, selon l'avis répandu ?", choix: ["Interdit", "Obligatoire", "Recommandé", "Déconseillé"], bonne: 3, explication: "« وَكُرِهَ السَّفَرُ يَوْمَ الْجُمُعَةِ لِمَنْ تَلْزَمُهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "178" },
+    alertes: [
+      "Texte : al-Dardīr porte « وَحُرِّمَ » (n° 1249).",
+      "Qualification : « haram » vise le départ après le déclin du soleil ; les deux autres temps sont donnés dans la règle.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 387 (Shamela 21604, page 386) ; témoins : al-Kharashī et al-ʿAdawī (91/442) ; al-Mawwāq (21611/698) ; ʿUlaysh (21614/435–436)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-40",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 40,
+    titre: "Interdit aussi : parler pendant les deux sermons",
+    titre_ar: "كَكَلَامٍ فِي خُطْبَتَيْهِ",
+    objectif: "Savoir que le silence est obligatoire pendant les sermons du vendredi, et ce qu'il comprend.",
+    matn: "كَكَلَامٍ فِي خُطْبَتَيْهِ",
+    regle_pratique: "Pendant les deux sermons du vendredi, taisez-vous et écoutez : parler est interdit, et faire du bruit, manger ou boire aussi.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas que la prière soit à refaire ; celui qui parle a commis un acte interdit."
+    },
+    explication: "Khalīl rapproche deux interdits : partir après le déclin du soleil, et parler pendant le sermon. La raison est simple : se taire est obligatoire, « لِوُجُوبِ الْإِنْصَاتِ » (al-Kharashī). Le sermon du vendredi est lié à la prière ; Ibn Rushd dit que tous s'accordent sur l'obligation de l'écouter. Ce qui détourne comme la parole en suit la règle. Al-Māzarī cite un objet de métal ou un vêtement neuf qui crisse, et le hadith : « مَنْ حَرَّكَ الْحَصْبَاءَ فَقَدْ لَغَا », celui qui remue le gravier a parlé à tort. Le prédicateur et celui à qui il s'adresse font exception (fiche 36).",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Trois sortes de sermons : celui du vendredi, que tous disent obligatoire à écouter ; ceux du pèlerinage, que personne ne dit obligatoires à écouter ; ceux des deux Aïds et de la demande de pluie, où l'on diverge.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Ḥaṭṭāb)", avis: "On se tait aux sermons de l'Aïd et de la demande de pluie comme à celui du vendredi.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : parler est interdit, « لِوُجُوبِ الْإِنْصَاتِ لَهُمَا » (al-Dasūqī) ; « وَمِثْلُ الْكَلَامِ أَكْلٌ وَشُرْبٌ » et tout bruit (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Mālik : quand l'imam lit une lettre ou un avis qui n'a trait ni au vendredi ni à la prière, les gens n'ont pas l'obligation de se taire."
+    ],
+    divergences: [
+      "Point à comparer — les sermons de l'Aïd. Ibn Rushd : ils sont liés à une prière, on s'y tait donc comme le vendredi. Aṭ-Ṭaḥāwī : ils servent à enseigner, se taire n'y est pas obligatoire (par al-Ḥaṭṭāb)."
+    ],
+    exemple: "Pendant le sermon, le téléphone de Sami vibre. Il ne répond pas et n'écrit pas de message. Il l'éteint sans bruit et continue d'écouter. Son voisin attend la fin pour ouvrir son sachet de bonbons.",
+    erreurs_frequentes: [
+      "Chuchoter en pensant que seule la voix haute est interdite.",
+      "Manipuler des objets bruyants pendant le sermon."
+    ],
+    termes: [
+      { ar: "حَصْبَاء", translit: "hasbâ'", def: "Gravier, petits cailloux." },
+      { ar: "لَاغٍ", translit: "lâghin", def: "Celui qui parle à tort pendant le sermon." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Sami veut chuchoter une remarque à son ami pendant le sermon. Que doit-il faire ?", choix: ["Se taire", "Chuchoter une seule phrase", "Écrire un message", "Parler seulement si l'imam est loin"], bonne: 0, explication: "« أَنَّ الْكَلَامَ وَالْإِمَامُ يَخْطُبُ مُحَرَّمٌ »." },
+      { q: "Manger ou boire pendant le sermon : quel jugement, selon al-Dardīr ?", choix: ["C'est permis", "C'est interdit comme la parole", "C'est recommandé s'il fait chaud", "C'est indifférent"], bonne: 1, explication: "« وَمِثْلُ الْكَلَامِ أَكْلٌ وَشُرْبٌ »." },
+      { q: "Pour quels sermons personne ne dit-il obligatoire de se taire ?", choix: ["Ceux du vendredi", "Ceux de l'Aïd", "Ceux du pèlerinage", "Ceux de la demande de pluie"], bonne: 2, explication: "« وَهِيَ خُطَبُ الْحَجِّ وَهُنَّ ثَلَاثٌ »." },
+      { q: "Que dit le hadith de celui qui remue le gravier ?", choix: ["Il a bien fait", "Il doit sortir", "Il refait ses ablutions", "Il a parlé à tort"], bonne: 3, explication: "« فَقَدْ لَغَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "178" },
+    alertes: [
+      "Texte : le « ص » porte « خُطْبَتِهِ », son sermon ; al-Dardīr, al-Kharashī et le Mukhtaṣar seul : « خُطْبَتَيْهِ », ses deux sermons (n° 1248).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 387–388 (Shamela 21604, pages 386–387) ; témoins : al-Kharashī et al-ʿAdawī (91/442–443) ; al-Mawwāq (21611/698–700) ; ʿUlaysh (21614/436)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-41",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 41,
+    titre: "Quand il est debout, et entre les deux",
+    titre_ar: "بِقِيَامِهِ وَبَيْنَهُمَا",
+    objectif: "Savoir à quel moment précis le silence devient obligatoire, et quand il cesse.",
+    matn: "بِقِيَامِهِ وَبَيْنَهُمَا",
+    regle_pratique: "Le silence est obligatoire dès que l'imam commence son sermon, et il le reste quand l'imam s'assoit entre les deux sermons ; avant cela, pendant l'appel et tant que l'imam est assis sans parler, vous pouvez encore parler.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Deux moments à retenir. Le début : ce n'est ni l'entrée de l'imam, ni son assise en chaire, mais le moment où il commence à prêcher. Ibn al-Qāsim a vu Mālik converser avec ses élèves alors que l'imam était en chaire, jusqu'à la fin de l'appel ; puis tous se tournaient vers l'imam. L'entre-deux : la courte pause où l'imam s'assoit ne rouvre pas la parole, « الْكَلَامَ يَحْرُمُ بَيْنَ الْخُطْبَتَيْنِ » (al-Kharashī). Al-Ḥaṭṭāb trouve les mots « quand il est debout » superflus, et même trompeurs : ils laissent croire que l'on pourrait parler si l'imam prêchait assis.",
+    aqwal: [
+      { auteur: "At-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "Dans l'école, c'est la parole de l'imam qui rend la parole interdite, et non ce qui précède.", statut: "non_precise" },
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "C'est quand l'imam se lève pour prêcher qu'il faut cesser de parler et se tourner vers lui, pas avant.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Se taire est obligatoire pendant les deux sermons et entre les deux.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : interdit pendant qu'il prêche et entre les deux sermons, « لَا قَبْلَهُمَا وَلَوْ حَالَ جُلُوسِهِ » (al-Dardīr).",
+    tarjih_hattab: "Un salut de l'imam une fois monté en chaire ne suffit pas à interdire la parole ; et les mots « quand il est debout » pouvaient être omis.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite al-Muwaṭṭaʾ, d'après at-Tawḍīḥ : la sortie de l'imam met fin à la prière surérogatoire, et sa parole met fin à la parole."
+    ],
+    divergences: [
+      "Point à comparer — la fin du sermon, quand l'imam prie pour les Compagnons et pour le gouvernant. Al-Dardīr : le sermon est fini, on peut parler. Al-Bunānī et al-ʿAdawī, par al-Dasūqī : ces paroles s'y rattachent, on se tait encore."
+    ],
+    exemple: "L'imam est assis en chaire et l'appel retentit : Anis peut encore dire un mot à son fils. Dès que l'imam se lève et commence, il se tait. Quand l'imam s'assoit entre les deux sermons, il ne reprend pas sa conversation.",
+    erreurs_frequentes: [
+      "Profiter de la pause entre les deux sermons pour parler.",
+      "Croire que parler est interdit dès l'entrée de l'imam."
+    ],
+    termes: [
+      { ar: "خُطْبَة", translit: "khoutba", def: "Sermon ; le vendredi, il y en a deux avant la prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : l'imam s'assoit un instant entre les deux sermons. Anis peut-il parler ?", choix: ["Oui", "Oui, à voix basse", "Non", "Oui, s'il est loin de l'imam"], bonne: 2, explication: "« يَجِبُ الصَّمْتُ لِلْخُطْبَتَيْنِ », et entre les deux." },
+      { q: "À partir de quand doit-on se taire ?", choix: ["Quand l'imam commence à prêcher", "Quand il entre dans la mosquée", "Au premier appel", "Quand il s'assoit en chaire"], bonne: 0, explication: "« وَكَلَامُهُ يَقْطَعُ الْكَلَامَ »." },
+      { q: "Que faisait Mālik pendant l'appel, l'imam étant en chaire ?", choix: ["Il priait deux rakʿa", "Il sortait", "Il lançait l'appel", "Il conversait avec ses élèves"], bonne: 3, explication: "« وَرَأَيْت مَالِكًا يَتَحَدَّثُ مَعَ أَصْحَابِهِ »." },
+      { q: "Que reproche al-Ḥaṭṭāb aux mots « quand il est debout » ?", choix: ["Ils laissent croire que l'on peut parler si l'imam prêche assis", "Ils interdisent de s'asseoir", "Ils manquent dans toutes les copies", "Ils visent les fidèles"], bonne: 0, explication: "« أَنَّ الْإِنْصَاتَ إنَّمَا يَجِبُ إذَا خَطَبَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "178" },
+    alertes: [
+      "Texte : le « ص » s'arrête à « بِقِيَامِهِ » ; la suite est complétée d'après al-Dardīr.",
+      "Corrigé : al-Dasūqī porte « لِأَنَّهُ بَدَلٌ مِنْ خُطْبَتَيْهِ » ; le sens demande « et non comme substitut », car il veut écarter cette analyse, comme al-ʿAdawī (91/442) (n° 1284).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 387 (Shamela 21604, page 386) ; témoins : al-Kharashī et al-ʿAdawī (91/442) ; al-Mawwāq (21611/698–699) ; ʿUlaysh (21614/436)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-42",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 42,
+    titre: "Même pour celui qui n'entend pas",
+    titre_ar: "وَلَوْ لِغَيْرِ سَامِعٍ",
+    objectif: "Savoir si l'on doit se taire quand on n'entend pas l'imam, et jusqu'où cette règle s'étend.",
+    matn: "وَلَوْ لِغَيْرِ سَامِعٍ",
+    regle_pratique: "Dans la mosquée ou dans sa cour, taisez-vous pendant le sermon même si vous n'entendez pas l'imam ; si vous êtes dans une rue qui touche la mosquée, taisez-vous aussi, selon l'avis que plusieurs commentateurs jugent le plus fort.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Celui qui est trop loin, ou qui entend mal, pourrait se croire dispensé. Mālik compare avec la prière : celui qui n'entend pas l'imam s'y tait autant que celui qui l'entend. Al-Dasūqī donne une raison pratique : « سَدًّا لِلذَّرِيعَةِ » ; si les uns parlaient, les autres, qui entendent, finiraient par parler aussi. Reste la question du lieu. Trois avis : le silence s'impose seulement dans la mosquée ; dans la mosquée et sa cour ; et aussi dans les rues qui la touchent.",
+    aqwal: [
+      { auteur: "Mālik, la Mudawwana (par al-Mawwāq)", avis: "Celui qui n'entend pas doit se taire autant que celui qui entend.", statut: "non_precise" },
+      { auteur: "Mālik, transmis par Ibn al-Mawwāz (par al-Ḥaṭṭāb)", avis: "La règle vaut dans la mosquée et au-dehors.", statut: "non_precise" },
+      { auteur: "Muṭarrif et Ibn al-Mājishūn (par al-Ḥaṭṭāb)", avis: "On n'est tenu de se taire qu'une fois entré dans la mosquée.", statut: "qawl" },
+      { auteur: "Ibn Nāfiʿ (Ibn Zarqūn, par al-Dasūqī)", avis: "Celui qui n'entend pas peut parler, même dans la mosquée.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour la mosquée et sa cour, « إنْ كَانَ بِالْمَسْجِدِ أَوْ رَحَبَتِهِ » (al-Dardīr). Pour les rues voisines, non tranché : al-Dardīr en dispense ; al-Dasūqī, avec al-Bunānī, juge plus fort que l'on s'y taise aussi.",
+    tarjih_hattab: "Il retient l'obligation même hors de la mosquée : « رُجْحَانُ الْقَوْلِ بِوُجُوبِ الْإِنْصَاتِ خَارِجَ الْمَسْجِدِ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Rushd : il est recommandé à celui qui vient de cesser de parler en chemin, s'il sait que l'imam prêche et peut l'entendre d'où il est."
+    ],
+    divergences: [
+      "Divergence — hors de la mosquée et de sa cour. Al-Ḥaṭṭāb, al-Bunānī et al-Dasūqī : on se tait. Al-Dardīr, al-Kharashī et al-ʿAdawī dans sa note sur al-Kharashī : ce n'est pas obligatoire, même si l'on entend."
+    ],
+    exemple: "La mosquée est pleine ; Hicham s'installe dans la cour, où le haut-parleur est en panne. Il n'entend rien, mais il se tait comme ceux de l'intérieur.",
+    erreurs_frequentes: [
+      "Bavarder au fond de la mosquée parce que l'on n'entend pas.",
+      "Croire que la règle ne concerne que les premiers rangs."
+    ],
+    termes: [
+      { ar: "رَحْبَة", translit: "rahba", def: "Cour attenante à la mosquée, qui en suit le statut." },
+      { ar: "ذَرِيعَة", translit: "dharîʿa", def: "Ce qui peut mener à un mal ; on le ferme par avance." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Hicham est dans la cour de la mosquée et n'entend pas l'imam. Peut-il parler ?", choix: ["Oui", "Oui, s'il est seul", "Non", "Oui, après le premier sermon"], bonne: 2, explication: "« وَاجِبٌ عَلَى غَيْرِ السَّامِعِ »." },
+      { q: "À quoi Mālik compare-t-il ce cas ?", choix: ["Au jeûne", "Au voyage", "À l'appel", "À la prière derrière l'imam"], bonne: 3, explication: "« مِثْلُ الصَّلَاةِ يَجِبُ عَلَى مَنْ لَمْ يَسْمَعْ »." },
+      { q: "Quelle raison al-Dasūqī donne-t-il ?", choix: ["Que l'imam se vexe", "Éviter que ceux qui entendent parlent à leur tour", "Que la prière soit plus courte", "Que l'on garde sa place"], bonne: 1, explication: "« حَتَّى يَتَكَلَّمَ مَنْ يَسْمَعُ الْإِمَامَ »." },
+      { q: "Que retient al-Ḥaṭṭāb pour celui qui est hors de la mosquée ?", choix: ["Il peut parler", "Il doit rentrer chez lui", "Il doit se taire aussi", "Il doit prier seul"], bonne: 2, explication: "« خَارِجَ الْمَسْجِدِ فَيُحْمَلُ إطْلَاقُ الْمُصَنِّفِ عَلَيْهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "178-179" },
+    alertes: [
+      "Muʿtamad non tranché pour les rues qui touchent la mosquée : alerte non bloquante, car la règle donne la conduite la plus sûre et signale qu'elle est discutée.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 387–388 (Shamela 21604, pages 386–387) ; témoins : al-Kharashī et al-ʿAdawī (91/442–443) ; al-Mawwāq (21611/698–699) ; ʿUlaysh (21614/436)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-42b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 42,
+    titre: "Sauf si le prédicateur dit des propos déplacés, selon l'avis choisi",
+    titre_ar: "إلَّا أَنْ يَلْغُوَ عَلَى الْمُخْتَارِ",
+    objectif: "Savoir dans quel cas le silence n'est plus obligatoire pendant le sermon.",
+    matn: "إلَّا أَنْ يَلْغُوَ عَلَى الْمُخْتَارِ",
+    regle_pratique: "Si le prédicateur sort du sermon, par exemple pour insulter quelqu'un à tort ou lire un texte sans rapport, vous n'êtes plus obligé de vous taire pendant ce passage.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "L'obligation de se taire tombe pour ces paroles ; elle demeure pour le sermon lui-même."
+    },
+    explication: "On se tait pour écouter un sermon. Quand l'imam quitte ce cadre, « الْخَارِجِ مِنْ نِظَامِ الْخُطْبَةِ », il n'y a plus rien à écouter à ce titre. Al-Dardīr donne quatre exemples : insulter celui qu'il n'est pas permis d'insulter, louer celui qu'il n'est pas permis de louer, lire un écrit étranger au sermon, parler de ce qui ne regarde pas les gens. Que ces paroles soient interdites ou simplement hors sujet, la règle est la même (al-Dasūqī). « Selon l'avis choisi » renvoie au choix d'al-Lakhmī entre deux avis de l'école.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb, choisi par al-Lakhmī (par al-Mawwāq)", avis: "Les gens n'ont plus à se taire ni à se tourner vers lui ; Ibn al-Musayyab a agi ainsi.", statut: "rajih" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Il ne convient pas de parler, même si l'imam en vient à insulter ou à louer à tort.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : parler n'est alors pas interdit, « فَلَا يَحْرُمُ عَلَى الْمُخْتَارِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : on peut aussi, à ce moment, faire une prière surérogatoire, d'après Ibn al-ʿArabī rapporté par al-Burzulī."
+    ],
+    divergences: [
+      "Point à comparer — ce que dit Mālik. Al-Mawwāq rapporte de lui qu'il ne convient pas de parler ; ʿUlaysh lui attribue les deux avis."
+    ],
+    exemple: "Au milieu du sermon, un prédicateur se met à insulter un commerçant du quartier. Un fidèle dit à son voisin : « Ce n'est pas juste. » Il n'a pas commis de faute. Quand l'imam revient à son sermon, il se tait de nouveau.",
+    erreurs_frequentes: [
+      "Se mettre à parler parce que le sermon est long ou ennuyeux.",
+      "Continuer à parler quand l'imam a repris son sermon."
+    ],
+    termes: [
+      { ar: "لَغْو", translit: "laghw", def: "Ici : parole vaine ou déplacée, étrangère au sermon." }
+    ],
+    quiz: [
+      { q: "Mise en situation : le prédicateur se met à insulter quelqu'un à tort. Le silence est-il encore obligatoire pendant ce passage ?", choix: ["Non", "Oui", "Oui, sauf pour les anciens", "Oui, jusqu'à la fin de la prière"], bonne: 0, explication: "« فَإِنْ لَغَا فَلَيْسَ بِوَاجِبٍ »." },
+      { q: "Qui a « choisi » cet avis ?", choix: ["Al-Ḥaṭṭāb", "Al-Lakhmī", "Ibn Rushd", "Sanad"], bonne: 1, explication: "« وَهَذَا هُوَ الصَّوَابُ » (al-Lakhmī)." },
+      { q: "Le sermon est ennuyeux, mais il reste un sermon. Peut-on parler ?", choix: ["Non", "Oui", "Oui, au dernier rang", "Oui, s'il dépasse dix minutes"], bonne: 0, explication: "« أَنَّ الْإِنْصَاتَ وَاجِبٌ إنْ لَمْ يَخْرُجْ »." },
+      { q: "Lequel de ces cas al-Dardīr cite-t-il ?", choix: ["L'imam parle lentement", "L'imam cite le Coran", "L'imam lit un écrit sans rapport avec le sermon", "L'imam prie pour les malades"], bonne: 2, explication: "« يَقْرَأُ كِتَابًا غَيْرَ مُتَعَلِّقٍ بِالْخُطْبَةِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "388" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 388 (Shamela 21604, page 387) ; témoins : al-Kharashī et al-ʿAdawī (91/443) ; al-Mawwāq (21611/699) ; ʿUlaysh (21614/436)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-42c",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 42,
+    titre: "Interdit aussi : saluer et rendre le salut",
+    titre_ar: "وَكَسَلَامٍ وَرَدِّهِ",
+    objectif: "Savoir quoi faire quand on arrive pendant le sermon, ou quand quelqu'un nous salue.",
+    matn: "وَكَسَلَامٍ وَرَدِّهِ",
+    regle_pratique: "Pendant le sermon, ne saluez personne en arrivant et ne répondez pas à un salut, même d'un signe.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Saluer est une bonne action, et répondre un devoir en temps ordinaire. Mais ici, l'obligation de se taire passe avant : celui qui entre s'assoit sans saluer, et celui qu'on salue ne répond pas. Ibn ʿArafa réunit les gestes à éviter : « لَا يُسَلِّمُ وَلَا يَرُدُّ وَلَا يَشْرَبُ وَلَا يُشَمِّتُ », ni saluer, ni répondre, ni boire, ni répondre à celui qui éternue. La règle vaut partout où le silence est obligatoire (fiche 42).",
+    aqwal: [
+      { auteur: "Mālik (Ibn ʿAbd al-Barr, par al-Mawwāq)", avis: "Il interdit de rendre le salut pendant que l'imam prêche.", statut: "non_precise" },
+      { auteur: "Mālik, rapporté par Ibn Hārūn (par al-Dasūqī)", avis: "Répondre d'un signe est permis ; at-Tawḍīḥ rejette cette attribution.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : interdit de saluer et de répondre, « وَلَوْ بِالْإِشَارَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — répondre d'un signe. Muṣṭafā ar-Rammāṣī défend Ibn Hārūn : Abū l-Ḥasan rapporterait la même chose d'al-Lakhmī. Al-Bunānī répond qu'il ne l'a trouvé dans aucune des deux copies qu'il a consultées (al-Dasūqī)."
+    ],
+    exemple: "Nabil arrive pendant le sermon et dit « as-salâmou ʿalaykoum » en s'asseyant. Ses voisins ne répondent pas. Après la prière, l'un d'eux le salue et lui explique la règle avec gentillesse.",
+    erreurs_frequentes: [
+      "Saluer à la ronde en entrant pendant le sermon.",
+      "Se vexer de ne pas recevoir de réponse à ce moment-là."
+    ],
+    termes: [
+      { ar: "رَدُّ السَّلَامِ", translit: "raddou s-salâm", def: "Rendre le salut à celui qui a salué." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Nabil arrive et salue pendant le sermon. Que font ses voisins ?", choix: ["Ils répondent à voix haute", "Ils répondent à voix basse", "Ils se lèvent", "Ils ne répondent pas"], bonne: 3, explication: "« مَنَعَ مَالِكٌ رَدَّ السَّلَامِ »." },
+      { q: "Peut-on répondre d'un signe, selon al-Dardīr ?", choix: ["Oui", "Non", "Oui, si l'on est loin", "Oui, à un ami"], bonne: 1, explication: "« وَلَوْ بِالْإِشَارَةِ »." },
+      { q: "Qu'aurait dû faire Nabil en arrivant ?", choix: ["Saluer d'un signe", "Saluer l'imam seul", "Attendre dehors", "S'asseoir en silence"], bonne: 3, explication: "« فَيَحْرُمُ مِمَّنْ يَجِبُ عَلَيْهِ الْإِنْصَاتُ »." },
+      { q: "Quel autre geste Ibn ʿArafa cite-t-il ?", choix: ["Boire", "S'asseoir", "Écouter", "Se tourner vers l'imam"], bonne: 0, explication: "« وَلَا يَشْرَبُ مَاءً »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "388" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Texte : al-Dardīr porte « وَرَدُّهُ » (n° 1249).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 388 (Shamela 21604, page 387) ; témoins : al-Kharashī et al-ʿAdawī (91/443) ; al-Mawwāq (21611/699–700) ; ʿUlaysh (21614/437)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-42d",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 42,
+    titre: "Interdit aussi : reprendre celui qui parle, ou lui jeter des cailloux",
+    titre_ar: "وَنَهْيِ لَاغٍ وَحَصْبِهِ",
+    objectif: "Savoir comment réagir quand un voisin parle pendant le sermon.",
+    matn: "وَنَهْيِ لَاغٍ وَحَصْبِهِ",
+    regle_pratique: "Si quelqu'un parle pendant le sermon, ne lui dites pas de se taire et ne lui lancez rien : ce serait parler à tort vous aussi ; c'est au prédicateur de le reprendre.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Celui qui dit « tais-toi » a lui-même parlé à tort (hadith cité par ʿUlaysh)."
+    },
+    explication: "On croit bien faire en rappelant la règle. Pourtant, dire « tais-toi » est déjà une parole. ʿUlaysh cite le hadith rapporté par al-Bukhārī et Muslim : si tu dis à ton compagnon « écoute en silence » pendant que l'imam prêche, « فَقَدْ لَغَوْتَ », tu as parlé à tort. Lancer du gravier sur le bavard, pour le faire taire, est interdit de même. Seul le prédicateur peut intervenir (fiche 36).",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "On ne dit pas « tais-toi » à celui qui parle.", statut: "non_precise" },
+      { auteur: "ʿĪsā ibn Dīnār (par al-Mawwāq)", avis: "Lancer du gravier à celui qui parle pendant le sermon n'est pas la pratique suivie.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : interdit à tout autre que le prédicateur, « يَحْرُمُ مِنْ غَيْرِ الْخَطِيبِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Deux adolescents discutent pendant le sermon. Leur voisin ne leur dit rien. L'imam s'interrompt et leur demande d'écouter. Après la prière, le voisin leur explique calmement la règle.",
+    erreurs_frequentes: [
+      "Lancer un « chut » à ses voisins pendant le sermon.",
+      "Se croire obligé de corriger les autres sur-le-champ."
+    ],
+    termes: [
+      { ar: "حَصْبٌ", translit: "hasb", def: "Lancer du gravier sur quelqu'un." }
+    ],
+    quiz: [
+      { q: "Mise en situation : deux adolescents discutent à côté de vous pendant le sermon. Que faites-vous ?", choix: ["Vous leur dites de se taire", "Vous leur lancez un caillou", "Vous interpellez l'imam", "Vous vous taisez"], bonne: 3, explication: "« لَا يَقُولُ لِمَنْ لَغَا أَنْصِتْ »." },
+      { q: "Qui peut les reprendre ?", choix: ["Le prédicateur", "Le plus âgé du rang", "Celui qui a lancé l'appel", "N'importe qui à voix basse"], bonne: 0, explication: "« فَإِنَّهُ الَّذِي يَأْمُرُ مَنْ لَغَا بِالتَّرْكِ »." },
+      { q: "Que dit le hadith de celui qui dit « tais-toi » pendant le sermon ?", choix: ["Il sera récompensé", "Il a parlé à tort lui aussi", "Il doit sortir", "Il a sauvé la prière"], bonne: 1, explication: "« أَنْصِتْ فَقَدْ لَغَوْتَ »." },
+      { q: "Lancer du gravier sur celui qui parle, sans rien dire : quel jugement ?", choix: ["C'est interdit", "C'est permis", "C'est recommandé", "C'est permis au premier rang"], bonne: 0, explication: "« رَمْيِ اللَّاغِي بِالْحَصْبَاءِ زَجْرًا لَهُ فَيَحْرُمُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "388" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Texte : al-Kharashī porte « وَنَهْيُ لَاغٍ وَحَصْبُهُ » (n° 1249).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 388 (Shamela 21604, page 387) ; témoins : al-Kharashī et al-ʿAdawī (91/443) ; al-Mawwāq (21611/700) ; ʿUlaysh (21614/437)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-43",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 43,
+    titre: "Ou lui faire signe",
+    titre_ar: "أَوْ إشَارَةٍ لَهُ",
+    objectif: "Savoir si l'on peut faire taire quelqu'un d'un geste pendant le sermon.",
+    matn: "أَوْ إشَارَةٍ لَهُ",
+    regle_pratique: "Ne faites pas non plus signe à celui qui parle pendant le sermon pour qu'il se taise, et ne lui écrivez pas : c'est interdit selon l'avis de Khalīl et d'al-Dardīr, même si d'autres l'ont permis.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Le geste ne fait pas de bruit : pourquoi l'interdire ? Al-Bājī répond qu'il a la valeur d'une parole : « لِأَنَّ الْإِشَارَةَ بِمَنْزِلَةِ قَوْلِهِ اُصْمُتْ », faire signe revient à dire « tais-toi », et c'est cela qui est interdit. Al-Ḥaṭṭāb ne cache pas l'autre avis : al-Mabsūṭ permet le signe, et Sanad le trouve plus clair. Son argument : le sermon a tout au plus le respect dû à la prière ; il ne peut être plus strict qu'elle.",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Selon la logique de l'école, on ne lui fait pas signe.", statut: "non_precise" },
+      { auteur: "Al-Mabsūṭ, préféré par Sanad (par al-Ḥaṭṭāb)", avis: "Lui faire signe est permis.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : le signe est interdit, « وَأَوْلَى الْكِتَابَةُ لَهُ », et plus encore lui écrire (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb rapporte la préférence de Sanad pour l'avis d'al-Mabsūṭ, « وَمَا فِي الْمَبْسُوطِ أَبْيَنُ », sans se prononcer lui-même."
+    ],
+    divergences: [
+      "Divergence — faire signe au bavard. Khalīl, al-Bājī et al-Dardīr : interdit. Al-Mabsūṭ et Sanad, par al-Ḥaṭṭāb : permis."
+    ],
+    exemple: "Un homme répond au téléphone à voix basse pendant le sermon. Lotfi pose déjà le doigt sur ses lèvres pour lui faire signe, puis se ravise : il garde les yeux sur l'imam et lui en parlera après la prière.",
+    erreurs_frequentes: [
+      "Croire que le geste échappe à la règle parce qu'il est silencieux.",
+      "Montrer un message écrit à son voisin pour le faire taire."
+    ],
+    termes: [
+      { ar: "إِشَارَة", translit: "ichâra", def: "Signe de la main ou de la tête, qui tient lieu de parole." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Lotfi veut poser le doigt sur ses lèvres pour faire taire un voisin pendant le sermon. Que dit al-Dardīr ?", choix: ["C'est recommandé", "C'est obligatoire", "C'est interdit", "C'est permis deux fois"], bonne: 2, explication: "« أَيْ لِلَّاغِي أَنْ يَسْكُتَ تَحْرُمُ »." },
+      { q: "Pourquoi, selon al-Bājī ?", choix: ["Le signe fait du bruit", "Le signe gêne l'imam", "Le signe est réservé aux muets", "Le signe vaut une parole"], bonne: 3, explication: "« بِمَنْزِلَةِ قَوْلِهِ اُصْمُتْ وَذَلِكَ لَغْوٌ »." },
+      { q: "Qui préfère l'avis qui permet le signe ?", choix: ["Al-Dardīr", "Sanad", "Khalīl", "Al-Bājī"], bonne: 1, explication: "« عَنْ الْمَبْسُوطِ جَوَازُهَا »." },
+      { q: "Et lui montrer un message écrit ?", choix: ["C'est permis", "C'est la bonne solution", "C'est interdit à plus forte raison", "C'est permis si l'on est loin"], bonne: 2, explication: "« وَأَوْلَى الْكِتَابَةُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "179" },
+    alertes: [
+      "Texte : le « ص » porte « إشَارَةٌ » (n° 1248) ; al-Kharashī : « أَوْ أَشَارَ لَهُ » (n° 1249) ; même sens.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 388 (Shamela 21604, page 387) ; témoins : al-Kharashī et al-ʿAdawī (91/443) ; al-Mawwāq (21611/700) ; ʿUlaysh (21614/437)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-207 */
 ]);

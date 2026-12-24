@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.16
+/* Données — Glossaire, partie 3 — v2.17
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -180,7 +180,8 @@
    v2.13 : 3 termes de l’unité 203 (sal-01-16-23 à -28) ; « سُنَّة », « جَهْر », « اِسْتِخْلَاف », « قِصَارُ الْمُفَصَّلِ », « اِسْتِغْفَار », déjà définis, restent dans les fiches seulement.
    v2.14 : 3 termes de l’unité 204 (sal-01-16-28b à -31) ; « مَسْبُوق », « صَبِيّ », « مَعْذُور », « بَدَل », « أَفْذَاذ », « ذَرِيعَة », « إِجْزَاء », déjà définis, restent dans les fiches seulement.
    v2.15 : 3 termes de l’unité 205 (sal-01-16-32 à -35) ; « غُسْلُ الْجُمُعَةِ », « فُرْجَة », « اِحْتِبَاء », « إِقَامَة », « مُحْدِث », « رُعَاف », « ذِكْر », « خِلَافُ الْأَوْلَى », « تَأْمِين », « تَعَوُّذ », déjà définis, restent dans les fiches seulement.
-   v2.16 : 4 termes de l’unité 206 (sal-01-16-35b à -38b) ; « تَشْمِيتُ الْعَاطِسِ », « جَنَابَة », « تَحِيَّةُ الْمَسْجِدِ », « شَابَّة », « مُتَجَالَّة », déjà définis, restent dans les fiches seulement. */
+   v2.16 : 4 termes de l’unité 206 (sal-01-16-35b à -38b) ; « تَشْمِيتُ الْعَاطِسِ », « جَنَابَة », « تَحِيَّةُ الْمَسْجِدِ », « شَابَّة », « مُتَجَالَّة », déjà définis, restent dans les fiches seulement.
+   v2.17 : 2 termes de l’unité 207 (sal-01-16-39 à -43) ; « زَوَال », « حَصْبَاء », « لَاغٍ », « خُطْبَة », « رَحْبَة », « ذَرِيعَة », « لَغْو », « إِشَارَة », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -913,6 +914,9 @@ App.data.ajouterTermes([
   { ar: "لَاغٍ", translit: "lâghin", def: "Celui qui parle à tort pendant le sermon." },
   { ar: "أَهْلُ الْكِتَابِ", translit: "ahlou l-kitâb", def: "« Les gens du Livre » : les juifs et les chrétiens." },
   { ar: "سُوق", translit: "soûq", def: "Marché : lieu public où l'on vend et achète." },
-  { ar: "تَنَفُّل", translit: "tanaffoul", def: "Faire une prière surérogatoire." }
+  { ar: "تَنَفُّل", translit: "tanaffoul", def: "Faire une prière surérogatoire." },
+  /* Unité 207 */
+  { ar: "رَدُّ السَّلَامِ", translit: "raddou s-salâm", def: "Rendre le salut à celui qui a salué." },
+  { ar: "حَصْبٌ", translit: "hasb", def: "Lancer du gravier sur quelqu'un." }
 /* FIN-GLOSSAIRE */
 ]);
