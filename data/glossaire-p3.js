@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.49
+/* Données — Glossaire, partie 3 — v2.50
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -213,7 +213,8 @@
    v2.46 : 2 termes de l’unité 247 (sal-01-21-74 à -79) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.47 : 2 termes de l’unité 248 (sal-01-21-80 à -83) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.48 : 3 termes de l’unité 249 (sal-01-21-84 à -84h) ; « عَيْب » (déjà défini, autre emploi) et les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.49 : 8 termes de l’unité 250 (sal-01-21-85 à -90). */
+   v2.49 : 8 termes de l’unité 250 (sal-01-21-85 à -90).
+   v2.50 : 4 termes de l’unité 251 (sal-01-21-91 à -92f) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1101,6 +1102,11 @@ App.data.ajouterTermes([
   { ar: "تَطْيِين", translit: "tatyîn", def: "Enduire une tombe de boue ou de terre." },
   { ar: "نَقْش", translit: "naqch", def: "Gravure, inscription." },
   { ar: "شَهِيد", translit: "chahîd", def: "Martyr : mort au combat contre l'ennemi, ou personne à qui le même mérite est promis (noyé, victime d'une épidémie…)." },
-  { ar: "مُعْتَرَك", translit: "mouʿtarak", def: "Champ de bataille." }
+  { ar: "مُعْتَرَك", translit: "mouʿtarak", def: "Champ de bataille." },
+  /* Unité 251 */
+  { ar: "مَغْمُور", translit: "maghmoûr", def: "Blessé que l'agonie tient déjà : il ne mange pas, ne boit pas et ne parle pas jusqu'à sa mort." },
+  { ar: "دِرْع", translit: "dirʿ", def: "Cotte de mailles ; par extension, ce que l'on porte pour se protéger au combat." },
+  { ar: "الْجُلّ", translit: "al-joull", def: "La plus grande part ; ici, les deux tiers du corps." },
+  { ar: "اِسْتِهْلَال", translit: "istihlâl", def: "Le cri du nouveau-né à la naissance, premier signe certain de vie." }
 /* FIN-GLOSSAIRE */
 ]);

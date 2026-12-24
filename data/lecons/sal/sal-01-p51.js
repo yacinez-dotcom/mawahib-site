@@ -1,11 +1,15 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 51 — v51.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 51 — v51.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-21 (les funérailles).
    v51.0 : unité 250 — sal-01-21-85 à -90, fin des actes déconseillés, la tombe, début du martyr (Mawāhib, t. 2, p. 240–249 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 424–426) (2026-12-24) ; nouvelle partie : sal-01-p50.js est figé à ≈ 191 Ko ;
            n° 1463 à 1468 ; témoins : al-Kharashī et al-ʿAdawī (91/492–494), al-Mawwāq (21611/782, 787, 791–795),
-           ʿUlaysh (21614/504–508), at-Tawḍīḥ (14442/642–645, 664). */
+           ʿUlaysh (21614/504–508), at-Tawḍīḥ (14442/642–645, 664).
+   v51.1 : unité 251 — sal-01-21-91 à -92f, fin du martyr, corps incomplet, morts mêlés, enfant né sans crier (Mawāhib, t. 2,
+           p. 249–250 ; al-Dardīr / al-Dasūqī, t. 1, p. 426–427) (2026-12-24) ; n° 1469 à 1476 ;
+           témoins : al-Kharashī et al-ʿAdawī (91/494–496), al-Mawwāq (21611/797–799), ʿUlaysh (21614/508–514),
+           at-Tawḍīḥ (14442/645–651). */
 App.data.ajouterFiches([
   /* Unité 250 — sal-01-21-85 à -90 : fin des actes déconseillés, la tombe, début du martyr */
   {
@@ -435,6 +439,442 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 425–426 (Shamela 21604, pages 424–425) ; témoins : al-Kharashī et al-ʿAdawī (91/494) ; al-Mawwāq (21611/795) ; ʿUlaysh (21614/507–508) ; at-Tawḍīḥ (14442/645)."
     ],
     verification: "verifie"
+  },
+  /* Unité 251 — sal-01-21-91 à -92f : fin du martyr, corps incomplet, morts mêlés, enfant né sans crier */
+  {
+    id: "sal-01-21-91",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 91,
+    titre: "Même s'il était en état de grande impureté",
+    titre_ar: "وَإِنْ أَجْنَبَ عَلَى الْأَحْسَنِ",
+    objectif: "Savoir si la grande impureté change la règle du martyr mort au combat.",
+    matn: "وَإِنْ أَجْنَبَ عَلَى الْأَحْسَنِ",
+    regle_pratique: "Dans le droit classique, on ne lave pas le martyr mort au combat, même s'il était en état de grande impureté ; on enlève seulement les saletés autres que son sang.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Son sang reste sur lui. Une autre impureté, comme du crottin, est lavée (Sanad, par al-Ḥaṭṭāb)."
+    },
+    explication: "La fiche 90 l'a dit : celui qui meurt au combat n'est pas lavé. Et s'il devait faire le ghousl, à cause d'une جَنَابَة (janâba) ? La réponse est la même. Ibn Rushd l'explique : ce ghousl est un acte demandé aux vivants, quand ils vont prier. La mort y met fin. ʿUlaysh rappelle l'histoire de Ḥanẓala, tué à Ouhoud en état de janâba : on ne l'a pas lavé, et le récit dit que les anges l'ont fait. Al-Dardīr étend la règle à la femme qui a ses règles. Al-Ḥaṭṭāb, lui, ne parle que des autres saletés. On les enlève, car seul le sang a une place à part : il témoigne pour le mort.",
+    aqwal: [
+      { auteur: "Ashhab, Aṣbagh et Ibn al-Mājishūn (par al-Mawwāq)", avis: "On ne le lave pas et l'on ne prie pas sur lui, même en état de grande impureté.", statut: "mashhur" },
+      { auteur: "Saḥnūn (par at-Tawḍīḥ)", avis: "S'il était en état de grande impureté, on le lave et l'on prie sur lui.", statut: "qawl" },
+      { auteur: "Sanad, aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "Une impureté autre que son sang est lavée : c'est l'avis le plus clair.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (par Sanad, dans al-Ḥaṭṭāb)", avis: "On ne lave pas non plus cette autre impureté.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَإِنْ كَانَ أَجْنَبَ أَيْ جُنُبًا أَوْ حَائِضًا » (al-Dardīr) ; « وَرَجَّحَ ابْنُ رُشْدٍ تَرْكَ غُسْلِ الْجُنُبِ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On retire au mort une peau de porc ou de bête morte qu'il aurait sur lui : là-dessus, tous sont d'accord (Sanad, par al-Ḥaṭṭāb).",
+      "Ibn Nājī dit de cet avis qu'il est le bon, et que l'on répond ainsi à ceux qui interrogent (par ʿUlaysh)."
+    ],
+    divergences: [
+      "Le martyr en état de grande impureté : on ne le lave pas (Ashhab, Aṣbagh, Ibn al-Mājishūn), ou on le lave (Saḥnūn).",
+      "Les mots de Khalīl, « عَلَى الْأَحْسَنِ » : pour al-Bannānī, il aurait dû écrire « عَلَى الْأَظْهَرِ », puisque c'est Ibn Rushd qui a choisi (par al-Dasūqī)."
+    ],
+    exemple: "En lisant la vie des Compagnons, Ilyes découvre Ḥanẓala, que l'on surnommait « le lavé ». Il demande à son professeur si l'on aurait dû le laver. « Non, répond-il. Le ghousl prépare un vivant à la prière. Pour lui, ce temps était passé. »",
+    erreurs_frequentes: [
+      "Appliquer cette règle à une personne morte de maladie ou d'accident : elle est lavée, même si on la dit martyre.",
+      "Croire qu'un défunt ordinaire en état de janâba n'a pas à être lavé."
+    ],
+    termes: [
+      { ar: "جَنَابَة", translit: "janâba", def: "État de celui qui doit faire le ghousl après un rapport ou la sortie du sperme." },
+      { ar: "شَهِيد", translit: "chahîd", def: "Martyr : mort au combat contre l'ennemi, ou personne à qui le même mérite est promis (noyé, victime d'une épidémie…)." },
+      { ar: "غُسْل", translit: "ghousl", def: "Lavage majeur : purification de tout le corps, distincte des ablutions." }
+    ],
+    quiz: [
+      { q: "Le martyr mort au combat en état de grande impureté est-il lavé ?", choix: ["Oui, toujours", "Non", "Oui, deux fois", "Seulement s'il est jeune"], bonne: 1, explication: "« وَإِنْ أَجْنَبَ عَلَى الْأَحْسَنِ »." },
+      { q: "Quelle raison donne Ibn Rushd ?", choix: ["L'eau manque sur le champ de bataille", "Le temps presse", "Ce ghousl est demandé aux vivants", "Les vêtements gênent"], bonne: 2, explication: "« عِبَادَةٌ مُتَوَجِّهَةٌ عَلَى الْأَحْيَاءِ » (Ibn Rushd, par ʿUlaysh)." },
+      { q: "Que fait-on d'une saleté autre que son sang ?", choix: ["On l'enlève", "On la laisse", "On la recouvre de terre", "On attend la pluie"], bonne: 0, explication: "« لِأَنَّ الْأَصْلَ فِي النَّجَاسَةِ الْإِبْعَادُ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : un homme meurt chez lui, d'un arrêt du cœur, en état de janâba. Le lave-t-on ?", choix: ["Non, comme Ḥanẓala", "Non, il est impur", "Seulement les mains", "Oui, comme tout défunt"], bonne: 3, explication: "« شَهِيدُ مُعْتَرَكٍ فَقَطْ » : la règle ne vise que le mort au combat." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "249" },
+    alertes: [
+      "Cette fiche expose une règle du droit classique ; elle ne dit pas qui est martyr aujourd'hui.",
+      "Texte : al-Mawwāq (21611/797) porte « وَرَشَّحَ ابْنُ رُشْدٍ » ; lu « وَرَجَّحَ », « a préféré », d'après al-Dasūqī (n° 1469).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 426 (Shamela 21604, page 425) ; témoins : al-Kharashī et al-ʿAdawī (91/494–495) ; al-Mawwāq (21611/797) ; ʿUlaysh (21614/508) ; at-Tawḍīḥ (14442/646)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-91b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 91,
+    titre: "Mais on lave celui que l'on a relevé vivant, sauf s'il était inconscient",
+    titre_ar: "لَا إنْ رُفِعَ حَيًّا وَإِنْ أُنْفِذَتْ مَقَاتِلُهُ إلَّا الْمَغْمُورَ",
+    objectif: "Savoir ce que devient la règle quand le blessé ne meurt pas sur place.",
+    matn: "لَا إنْ رُفِعَ حَيًّا وَإِنْ أُنْفِذَتْ مَقَاتِلُهُ إلَّا الْمَغْمُورَ",
+    regle_pratique: "Dans le droit classique, le combattant relevé vivant qui meurt ensuite est lavé et l'on prie sur lui, sauf s'il était resté inconscient jusqu'à sa mort ; pour le blessé à mort, les commentateurs ne sont pas d'accord.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas ce qu'il faut faire si on l'a enterré sans le laver."
+    },
+    explication: "La règle du martyr suppose une mort au combat même. Un blessé que l'on ramène, qui mange, boit ou parle, a retrouvé une vie. S'il meurt après, on le traite comme tout musulman : on le lave et l'on prie sur lui. L'exception est le مَغْمُور (maghmoûr), celui que la mort tient déjà. Il ne mange pas, ne boit pas, ne parle pas jusqu'à la fin. Il est compté comme mort sur place. Reste un cas difficile : la blessure est mortelle, mais l'homme est encore conscient. Khalīl dit qu'on le lave. Al-Dardīr affirme le contraire. Al-Dasūqī lui répond en rappelant ʿUmar : blessé à mort, il fut lavé, et l'on pria sur lui devant les Compagnons.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par at-Tawḍīḥ)", avis: "Relevé vivant puis mort, il est lavé et l'on prie sur lui, sauf s'il ne lui restait que l'agonie, sans manger ni boire.", statut: "mashhur" },
+      { auteur: "Saḥnūn (par at-Tawḍīḥ)", avis: "S'il était blessé à mort, il est comme celui qui meurt au combat.", statut: "qawl" },
+      { auteur: "Ashhab (par al-Māzarī, dans at-Tawḍīḥ)", avis: "Seul celui qui meurt sur le coup, au combat, n'est pas lavé.", statut: "qawl" },
+      { auteur: "Mālik (par al-Māzarī, dans at-Tawḍīḥ)", avis: "S'il a vécu assez pour manger et boire, il est lavé et l'on prie sur lui.", statut: "non_precise" }
+    ],
+    muatamad: "Discuté pour le blessé à mort encore conscient. Al-Dardīr : « الْمُعْتَمَدُ أَنَّ مَنْفُوذَ الْمَقَاتِلِ لَا يُغَسَّلُ ». Al-Dasūqī, d'après al-Bannānī, retient l'avis de Khalīl : « وَالْمُعَوَّلُ عَلَيْهِ الْأَوَّلُ وَقَوْلُ سَحْنُونٍ ضَعِيفٌ ». Pour les autres cas, la règle est confirmée.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "ʿUlaysh rapporte une réponse à l'argument tiré de ʿUmar : son meurtrier n'était pas un ennemi en guerre ; ʿUmar devait donc être lavé de toute façon.",
+      "Al-ʿAdawī précise : ne pas manger ni boire ne suffit pas ; il faut que ce soit à cause de l'agonie."
+    ],
+    divergences: [
+      "Blessé à mort, relevé conscient : lavé (Khalīl, al-Kharashī, al-Dasūqī, ʿUlaysh) ; non lavé (Saḥnūn, al-Dardīr, al-ʿAdawī)."
+    ],
+    exemple: "Dans un récit ancien, un combattant est ramené au camp. Il demande de l'eau, parle à son frère, puis meurt à l'aube. « Fallait-il le laver ? » demande Hiba. Oui, répond son père : il a bu et parlé. Le compagnon tombé sans reprendre conscience, lui, ne l'aurait pas été.",
+    erreurs_frequentes: [
+      "Croire que toute mort due à une blessure de guerre dispense du lavage.",
+      "Présenter l'avis d'al-Dardīr ou celui d'al-Dasūqī comme le seul de l'école."
+    ],
+    termes: [
+      { ar: "مَغْمُور", translit: "maghmoûr", def: "Blessé que l'agonie tient déjà : il ne mange pas, ne boit pas et ne parle pas jusqu'à sa mort." },
+      { ar: "شَهِيد", translit: "chahîd", def: "Martyr : mort au combat contre l'ennemi, ou personne à qui le même mérite est promis (noyé, victime d'une épidémie…)." },
+      { ar: "مُعْتَرَك", translit: "mouʿtarak", def: "Champ de bataille." }
+    ],
+    quiz: [
+      { q: "Un blessé ramené vivant mange, parle, puis meurt. Que fait-on ?", choix: ["On l'enterre dans ses vêtements", "On prie sans le laver", "On le lave et l'on prie sur lui", "On attend trois jours"], bonne: 2, explication: "« يُغَسَّلُ وَيُصَلَّى عَلَيْهِ » (al-Kharashī)." },
+      { q: "Qui est le « maghmūr » ?", choix: ["Celui qui agonise sans manger, boire ni parler", "Celui qui a perdu ses armes", "Celui qui dort pendant le combat", "Celui qui a bu de l'eau"], bonne: 0, explication: "« مَنْ لَمْ يَأْكُلْ وَلَمْ يَشْرَبْ وَلَمْ يَتَكَلَّمْ إلَى أَنْ مَاتَ » (al-Dardīr)." },
+      { q: "Quel exemple oppose-t-on à Saḥnūn ?", choix: ["Ḥanẓala, tué à Uḥud", "Ḥamza, tué à Uḥud", "ʿUthmān ibn Maẓʿūn", "ʿUmar, qui fut lavé"], bonne: 3, explication: "« قَدْ غُسِّلَ وَصُلِّيَ عَلَيْهِ بِمَحْضَرِ الصَّحَابَةِ » (al-Bājī, par al-Mawwāq)." },
+      { q: "Mise en situation : Hiba lit chez al-Dardīr que le blessé à mort n'est pas lavé, et le contraire chez al-Dasūqī. Que retient-elle ?", choix: ["Que l'un des deux livres est faux", "Que les commentateurs sont en désaccord", "Que la question n'a pas de réponse", "Que l'on ne lave personne"], bonne: 1, explication: "« فَانْظُرْ قَوْلَ الشَّارِحِ » : al-Dasūqī discute al-Dardīr." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "249" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Le texte du Mukhtaṣar seul porte « إن رفع حيا », sans « لا » ; la négation est dans al-Dardīr, al-Kharashī, al-Mawwāq et ʿUlaysh.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 426 (Shamela 21604, page 425) ; témoins : al-Kharashī et al-ʿAdawī (91/495) ; al-Mawwāq (21611/797) ; ʿUlaysh (21614/508–509) ; at-Tawḍīḥ (14442/645–646)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-92",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 92,
+    titre: "On l'enterre dans ses vêtements, s'ils le couvrent",
+    titre_ar: "وَدُفِنَ بِثِيَابِهِ إنْ سَتَرَتْهُ",
+    objectif: "Savoir dans quoi l'on enterre le martyr mort au combat.",
+    matn: "وَدُفِنَ بِثِيَابِهِ إنْ سَتَرَتْهُ",
+    regle_pratique: "Dans le droit classique, le martyr mort au combat est enterré dans les vêtements qu'il portait, s'ils le couvrent en entier ; on ne les remplace pas par un linceul.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si ses vêtements ne le couvrent pas, on complète ; c'est l'objet de la fiche 92b."
+    },
+    explication: "Pas de lavage, pas de linceul neuf. Le mort au combat garde ses habits, avec son sang. Même s'ils ont de la valeur, sa famille ne peut pas les lui retirer pour en mettre d'autres. Peut-on en ajouter, quand il est déjà bien couvert ? Mālik n'avait jamais entendu parler d'un tel ajout. Ashhab et Aṣbagh n'y voyaient pas de mal. Al-Ḥaṭṭāb cite Sanad, pour qui l'avis de Mālik mérite d'être suivi. Il faut encore que ces habits soient permis : al-Dardīr le précise. Et si l'ennemi a dépouillé le mort ? On lui doit un linceul, كَفَن (kafan), comme à tout autre.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Ḥaṭṭāb)", avis: "Je ne sache pas que l'on ajoute quelque chose à ce qu'il porte.", statut: "non_precise" },
+      { auteur: "Ashhab et Aṣbagh (par al-Ḥaṭṭāb)", avis: "Il n'y a pas de mal à ajouter.", statut: "qawl" },
+      { auteur: "Sanad, aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "La famille ne peut pas retirer ses vêtements ; et l'avis de Mālik sur l'ajout mérite d'être suivi.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Celui que l'ennemi a dépouillé doit recevoir un linceul ; et ajouter à des vêtements suffisants ne pose pas de problème.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَدُفِنَ وُجُوبًا بِثِيَابِهِ أَيْ فِيهَا الْمُبَاحَةِ » et « وَيُمْنَعُ أَنْ يُزَادَ عَلَيْهَا حِينَئِذٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour le reste, sa tombe est creusée comme les autres (Ibn al-Qāsim, par al-Mawwāq).",
+      "Le jour d'Ouhoud, le Prophète ﷺ enveloppa des martyrs à deux dans une même étoffe (Ibn Rushd, par al-Mawwāq)."
+    ],
+    divergences: [
+      "Ajouter un vêtement alors qu'il est couvert : non (Mālik, al-Dardīr), ou sans problème (Ashhab, Aṣbagh, Ibn Rushd)."
+    ],
+    exemple: "Au musée, une vitrine présente la bataille d'Ouhoud. Rayan s'étonne : « Ils n'avaient pas de linceul ? » Leurs vêtements en tenaient lieu, lui dit sa tante. Et quand il n'y avait pas assez de tissu, on en enveloppait deux ensemble.",
+    erreurs_frequentes: [
+      "Étendre cette règle aux défunts ordinaires : ils ont un linceul.",
+      "Croire que l'on enterre nu celui qui a été dépouillé."
+    ],
+    termes: [
+      { ar: "كَفَن", translit: "kafan", def: "Linceul : les étoffes dans lesquelles on enveloppe le défunt." },
+      { ar: "شَهِيد", translit: "chahîd", def: "Martyr : mort au combat contre l'ennemi, ou personne à qui le même mérite est promis (noyé, victime d'une épidémie…)." },
+      { ar: "وَلِيّ", translit: "waliyy", def: "Tuteur : le père, ou celui qui a la charge de l'enfant ; c'est lui qui ordonne la prière." }
+    ],
+    quiz: [
+      { q: "Dans quoi enterre-t-on le martyr mort au combat ?", choix: ["Dans un linceul de soie", "Dans cinq étoffes neuves", "Dans un drapeau", "Dans les vêtements qu'il portait"], bonne: 3, explication: "« وَدُفِنَ بِثِيَابِهِ إنْ سَتَرَتْهُ »." },
+      { q: "Sa famille peut-elle remplacer ses vêtements ?", choix: ["Oui, s'ils ont de la valeur", "Non", "Oui, si le fils le demande", "Oui, après trois jours"], bonne: 1, explication: "« وَلَيْسَ لِلْوَلِيِّ أَنْ يَنْزِعَ ثِيَابَهُ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Que disait Mālik d'un vêtement ajouté ?", choix: ["Que c'était obligatoire", "Que c'était meilleur", "Qu'il ne connaissait pas cette pratique", "Que seul le blanc convenait"], bonne: 2, explication: "« مَا عَلِمْت أَنَّهُ يُزَادُ فِي كَفَنِ الشَّهِيدِ » (Mālik, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : dans un récit, l'ennemi a pris les habits du mort. Que devait-on faire ?", choix: ["L'envelopper d'un linceul", "L'enterrer ainsi", "Reprendre les habits d'abord", "Le laver, puis l'enterrer nu"], bonne: 0, explication: "« لَا رُخْصَةَ فِي تَرْكِ تَكْفِينَهُ بَلْ ذَلِكَ لَازِمٌ » (Ibn Rushd, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "249-250" },
+    alertes: [
+      "Cette fiche expose une règle du droit classique ; elle ne dit pas qui est martyr aujourd'hui.",
+      "Texte : ʿUlaysh (21614/509) porte « وَقَالَ أَشْهَبُ وَأَصْبَغُ بِذَلِكَ » ; il manque « لَا بَأْسَ », d'après Mawāhib (569/800) (n° 1470).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 426 (Shamela 21604, page 425) ; témoins : al-Kharashī et al-ʿAdawī (91/495) ; al-Mawwāq (21611/797) ; ʿUlaysh (21614/509)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-92b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 92,
+    titre: "Sinon on complète ; on laisse chaussures, coiffe, ceinture et bague de peu de prix, mais non l'armure ni les armes",
+    titre_ar: "وَإِلَّا زِيدَ بِخُفٍّ وَقَلَنْسُوَةٍ وَمِنْطَقَةٍ قَلَّ ثَمَنُهَا وَخَاتَمٍ قَلَّ فَصُّهُ لَا دِرْعٍ وَسِلَاحٍ",
+    objectif: "Savoir ce que l'on ajoute, ce que l'on laisse et ce que l'on retire.",
+    matn: "وَإِلَّا زِيدَ بِخُفٍّ وَقَلَنْسُوَةٍ وَمِنْطَقَةٍ قَلَّ ثَمَنُهَا وَخَاتَمٍ قَلَّ فَصُّهُ لَا دِرْعٍ وَسِلَاحٍ",
+    regle_pratique: "Dans le droit classique, si ses vêtements ne couvrent pas le martyr mort au combat, on complète ; on lui laisse chaussures, coiffe, ceinture et bague de peu de prix, mais on retire l'armure et les armes.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Compléter ce qui manque est obligatoire ; lui laisser chaussures et coiffe est recommandé (al-ʿAdawī, ʿUlaysh)."
+    },
+    explication: "Trois gestes. On ajoute : le corps entier doit être couvert ; si les habits n'y suffisent pas, on met ce qui manque. On laisse : la chaussure montante, خُفّ (khouff) ; la coiffe, قَلَنْسُوَة (qalansouwa) ; la ceinture, مِنْطَقَة (mintaqa), et une bague d'argent, si elles valent peu. Une ceinture de prix, une bague à pierre précieuse sont retirées. On retire aussi tout ce qui sert à la guerre : la cotte de mailles, دِرْع (dirʿ), l'épée, la lance. Ibn al-Qāsim et Muṭarrif en donnent la liste. L'idée est simple : le mort part avec ses habits, non avec son équipement ni ses richesses.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, al-Mudawwana (par al-Mawwāq)", avis: "On ne lui retire ni vêtement, ni fourrure, ni chaussure, ni coiffe ; on lui retire la cotte de mailles, l'épée et toutes les armes.", statut: "non_precise" },
+      { auteur: "Muṭarrif (par al-Mawwāq)", avis: "On ne lui retire pas sa bague, sauf si la pierre est précieuse, ni sa ceinture, sauf si elle a de la valeur.", statut: "non_precise" },
+      { auteur: "Al-Māzarī (par al-Mawwāq)", avis: "Si ses vêtements ne le couvrent pas tout entier, on couvre le reste.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَإِلَّا تَسْتُرْهُ زِيدَ عَلَيْهَا مَا سَتَرَهُ » et « لَا بِآلَةِ حَرْبٍ مِنْ دِرْعٍ وَسِلَاحٍ كَسَيْفٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Une bague d'or est retirée : elle n'est pas permise à l'homme (al-ʿAdawī).",
+      "Le casque compte parmi les armes : on le retire (al-ʿAdawī)."
+    ],
+    divergences: [
+      "La ceinture : laissée si elle vaut peu (Muṭarrif, Khalīl) ; retirée avec les armes (al-Jawāhir, par ʿUlaysh).",
+      "« De peu de prix » : par rapport au prix de l'objet, ou aux moyens de son propriétaire ; al-Kharashī penche pour le premier sens."
+    ],
+    exemple: "Un élève prépare un exposé sur les tombes d'autrefois. Il note deux colonnes. À gauche, ce qui reste : l'habit, les bottes, le bonnet, une bague simple. À droite, ce que l'on retire : l'épée, la cotte de mailles, le casque, une bague de rubis.",
+    erreurs_frequentes: [
+      "Croire que l'on enterrait les combattants avec leurs armes.",
+      "Laisser au défunt un bijou de prix en pensant l'honorer."
+    ],
+    termes: [
+      { ar: "خُفّ", translit: "khouff", def: "Chaussure de cuir montante, qui couvre le pied." },
+      { ar: "قَلَنْسُوَة", translit: "qalansouwa", def: "Calotte, bonnet porté sur la tête ou sous le turban." },
+      { ar: "مِنْطَقَة", translit: "mintaqa", def: "Ceinture que l'on serre à la taille." },
+      { ar: "دِرْع", translit: "dirʿ", def: "Cotte de mailles ; par extension, ce que l'on porte pour se protéger au combat." }
+    ],
+    quiz: [
+      { q: "Que retire-t-on au mort ?", choix: ["Les chaussures", "Le bonnet", "L'armure et les armes", "La chemise"], bonne: 2, explication: "« لَا دِرْعٍ وَسِلَاحٍ »." },
+      { q: "Et une bague dont la pierre est précieuse ?", choix: ["On la laisse", "On la casse", "On la met dans sa main", "On la retire"], bonne: 3, explication: "« إلَّا أَنْ يَكُونَ نَفِيسَ الْفَصِّ » (Muṭarrif, par al-Mawwāq)." },
+      { q: "Ses vêtements ne couvrent que le haut du corps. Que fait-on ?", choix: ["Rien", "On couvre le reste", "On met de l'herbe seulement", "On les retire tous"], bonne: 1, explication: "« سُتِرَ بَقِيَّةُ جَسَدِهِ » (al-Māzarī, par al-Mawwāq)." },
+      { q: "Mise en situation : dans son exposé, l'élève hésite pour les bottes. Où les range-t-il ?", choix: ["Parmi ce que l'on laisse", "Parmi ce que l'on retire", "Parmi les armes", "Parmi les bijoux"], bonne: 0, explication: "« وَلَا فَرْوٍ وَلَا خُفٍّ وَلَا قَلَنْسُوَةٍ » (Ibn al-Qāsim, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "250" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Texte : ʿUlaysh (21614/510) porte « تَبْقَى بِهِ السِّلَاحُ » ; lu « يُتَّقَى بِهِ », « dont on se protège », d'après al-Kharashī (91/495) (n° 1471).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 426 (Shamela 21604, page 425) ; témoins : al-Kharashī et al-ʿAdawī (91/495) ; al-Mawwāq (21611/797) ; ʿUlaysh (21614/510)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-92c",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 92,
+    titre: "On ne lave pas un corps dont il manque la plus grande part",
+    titre_ar: "وَلَا دُونَ الْجُلِّ",
+    objectif: "Savoir ce que l'on fait quand on ne retrouve qu'une partie d'un corps.",
+    matn: "وَلَا دُونَ الْجُلِّ",
+    regle_pratique: "Si l'on retrouve moins des deux tiers d'un corps, il est déconseillé de faire le lavage rituel et la prière ; à partir des deux tiers, on lave et l'on prie.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "C'est déconseillé, non interdit (al-Dardīr, al-Dasūqī)."
+    },
+    explication: "Une catastrophe, un accident : on ne retrouve parfois qu'une partie du corps. L'école pose une limite. S'il en reste la plus grande part, الْجُلّ (al-joull), c'est comme si le défunt était là tout entier. Al-Dardīr la fixe à deux tiers, sans compter la tête. S'il en reste moins, on ne lave pas et l'on ne prie pas. La raison est donnée par Ibn Rushd : chez Mālik, on ne prie pas sur un absent. Ce n'est pas un oubli du défunt. D'autres savants de l'école pensaient d'ailleurs autrement. Ibn Abī Salama priait sur ce que l'on retrouve, en pensant au défunt entier, et Ibn Yūnus dit : c'est mon avis. ʿĪsā ibn Dīnār rapporte qu'Abū ʿUbayda, en Syrie, pria sur une tête et des mains.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "On ne prie pas sur une main, un pied ou une tête ; s'il reste la plus grande part du corps, on prie, après l'avoir lavée.", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb (par at-Tawḍīḥ)", avis: "On peut laver un seul membre et prier sur lui.", statut: "shadh" },
+      { auteur: "Ibn al-Mājishūn (par at-Tawḍīḥ)", avis: "On prie sur la tête, si on la retrouve.", statut: "qawl" },
+      { auteur: "Ibn Abī Salama, suivi par Ibn Yūnus (par al-Mawwāq)", avis: "On prie sur ce que l'on a retrouvé, avec l'intention de prier pour le défunt.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « دُونَ ثُلُثَيْ الْجَسَدِ » : « أَيْ يُكْرَهُ » (al-Dardīr). Al-Dasūqī, d'après al-Bannānī, discute un point : la manière de compter la tête.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Que cette plus grande part soit d'un seul tenant ou en morceaux ne change rien (Sanad, par ʿUlaysh)."
+    ],
+    divergences: [
+      "La limite : deux tiers (al-Dardīr, al-Kharashī d'après Ibn al-Qāsim), ou la moitié : un avis donné pour répandu admet la prière sur la moitié (par ʿUlaysh).",
+      "Laver et prier sur une partie seulement : non (Mālik), oui (Ibn Ḥabīb, Ibn Abī Salama, Ibn Yūnus)."
+    ],
+    exemple: "Après un naufrage, on ne rend à une famille qu'une petite partie du corps de leur frère. L'imam leur explique la règle avec douceur, et leur dit que des savants de l'école priaient malgré tout. On enterre ce que l'on a, et chacun prie pour lui de son côté.",
+    erreurs_frequentes: [
+      "Penser que, sans lavage ni prière, on peut négliger ces restes.",
+      "Oublier que des savants de l'école admettaient la prière sur une partie du corps."
+    ],
+    termes: [
+      { ar: "الْجُلّ", translit: "al-joull", def: "La plus grande part ; ici, les deux tiers du corps." },
+      { ar: "غَسْلُ الْمَيِّتِ", translit: "ghaslou l-mayyit", def: "Lavage mortuaire : lavage rituel du corps du défunt, fait par un autre que lui." },
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." }
+    ],
+    quiz: [
+      { q: "À partir de quelle part du corps lave-t-on et prie-t-on, selon al-Dardīr ?", choix: ["Un quart", "Une main", "Un tiers", "Les deux tiers"], bonne: 3, explication: "« دُونَ ثُلُثَيْ الْجَسَدِ » : en dessous, non (al-Dardīr)." },
+      { q: "Quelle raison donne-t-on ?", choix: ["On ne prie pas sur un absent", "L'eau manquerait", "Le corps est impur", "La tombe serait trop petite"], bonne: 0, explication: "« أَنَّهُ لَا يُصَلَّى عَلَى غَائِبٍ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "Que disait Ibn Abī Salama ?", choix: ["On ne prie jamais", "On attend un an", "On prie sur ce que l'on retrouve", "On prie seulement sur la tête"], bonne: 2, explication: "« يُصَلَّى عَلَى مَا وُجِدَ مِنْهُ » (Ibn Abī Salama, par al-Mawwāq)." },
+      { q: "Mise en situation : après un accident, on retrouve presque tout le corps, sauf un bras. Que fait-on ?", choix: ["On ne fait rien", "On lave et l'on prie", "On prie sans laver", "On cherche d'abord le bras"], bonne: 1, explication: "« فَإِنْ بَقِيَ أَكْثَرُ الْبَدَنِ صُلِّيَ عَلَيْهِ » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "250" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "L'enterrement des restes, dans l'exemple, n'est pas traité dans ces passages.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 426 (Shamela 21604, page 425) ; témoins : al-Kharashī et al-ʿAdawī (91/495) ; al-Mawwāq (21611/797) ; ʿUlaysh (21614/510–511) ; at-Tawḍīḥ (14442/651)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-92d",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 92,
+    titre: "Ni celui qui est tenu pour non-musulman, même enfant, sauf s'il s'est converti",
+    titre_ar: "وَلَا مَحْكُومٌ بِكُفْرِهِ وَإِنْ صَغِيرًا ارْتَدَّ أَوْ نَوَى بِهِ سَابِيهِ الْإِسْلَامَ إلَّا أَنْ يُسْلِمَ كَأَنْ أَسْلَمَ وَنَفَرَ مِنْ أَبَوَيْهِ",
+    objectif: "Comprendre à qui l'école réserve le lavage rituel et la prière des morts.",
+    matn: "وَلَا مَحْكُومٌ بِكُفْرِهِ وَإِنْ صَغِيرًا ارْتَدَّ أَوْ نَوَى بِهِ سَابِيهِ الْإِسْلَامَ إلَّا أَنْ يُسْلِمَ كَأَنْ أَسْلَمَ وَنَفَرَ مِنْ أَبَوَيْهِ",
+    regle_pratique: "Le lavage rituel et la prière des morts sont réservés aux musulmans ; l'enfant d'une autre famille qui a lui-même choisi l'islam, en le comprenant, est traité comme un musulman.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Les faire pour une personne d'une autre religion est interdit (al-Dardīr) : ce sont des actes de culte propres à l'islam."
+    },
+    explication: "Laver un mort et prier sur lui sont des actes de culte. L'école les réserve donc aux musulmans. La question difficile est celle des enfants. Pour les enfants de musulmans, aucun doute : al-Māzarī dit que tous s'accordent à prier sur eux. L'enfant d'une famille juive ou chrétienne suit la religion de sa famille. Khalīl vise ici un cas du passé, celui de l'enfant captif : l'intention de son maître ne suffit pas à faire de lui un musulman. Il faut que l'enfant réponde lui-même, en comprenant ce qu'il dit. S'il l'a fait, sa parole compte, même s'il est resté chez ses parents. ʿAlī et Ibn ʿAbbās étaient eux-mêmes entrés en islam avant la puberté. Al-Dardīr applique la même logique à l'enfant qui a quitté l'islam.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "On ne prie pas sur l'enfant captif mort jeune, même si son maître le voulait musulman, sauf s'il a répondu à l'islam en le comprenant.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, al-Mudawwana (par al-Lakhmī, dans al-Mawwāq)", avis: "On ne prie pas sur l'enfant de musulman qui a quitté l'islam avant la puberté.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par at-Tawḍīḥ)", avis: "On prie sur lui.", statut: "qawl" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "L'islam accepté par un enfant avant la puberté : deux avis.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَلَا يُغَسَّلُ مَحْكُومٌ بِكُفْرِهِ أَيْ يَحْرُمُ » (al-Dardīr) ; l'enfant devenu musulman chez ses parents est lavé « لِأَنَّ إسْلَامَهُ مُعْتَبَرٌ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Si le père devient musulman, le petit enfant qui ne comprend pas encore la religion l'est aussi ; si c'est la mère, non, d'après l'avis le plus répandu (Ibn Bashīr, par al-Mawwāq).",
+      "On ne déclare pas à la légère qu'un musulman ne l'est plus : Ibn ʿAbd al-Barr cite un hadith d'où il tire qu'il ne faut pas exclure de l'islam les gens des courants déviants (par al-Mawwāq)."
+    ],
+    divergences: [
+      "L'enfant qui a quitté l'islam avant la puberté : pas de prière (Ibn al-Qāsim), ou prière (Saḥnūn).",
+      "L'enfant captif d'une famille mazdéenne : al-Dasūqī rapporte cinq avis sur le moment où il est tenu pour musulman."
+    ],
+    exemple: "Le voisin de Farid, un vieil homme chrétien, vient de mourir. Farid présente ses condoléances, apporte un plat, propose son aide pour les chaises. Il ne propose ni lavage rituel ni prière des morts : la famille suit les rites de sa religion.",
+    erreurs_frequentes: [
+      "Croire qu'un enfant de musulmans mort jeune n'a pas droit à la prière.",
+      "Déclarer non musulman un défunt parce qu'on désapprouvait sa conduite."
+    ],
+    termes: [
+      { ar: "مُمَيِّز", translit: "moumayyiz", def: "Enfant doué de discernement, qui comprend ce qu'on lui dit et sait répondre." },
+      { ar: "كِتَابِيّ", translit: "kitâbiyy", def: "Homme des Écritures : juif ou chrétien." },
+      { ar: "غَسْلُ الْمَيِّتِ", translit: "ghaslou l-mayyit", def: "Lavage mortuaire : lavage rituel du corps du défunt, fait par un autre que lui." }
+    ],
+    quiz: [
+      { q: "À qui l'école réserve-t-elle le lavage rituel et la prière des morts ?", choix: ["Aux musulmans", "Aux hommes", "Aux adultes", "Aux habitants de la ville"], bonne: 0, explication: "« وَلَا مَحْكُومٌ بِكُفْرِهِ »." },
+      { q: "Un enfant d'une autre famille a choisi l'islam en le comprenant. Sa parole compte-t-elle ?", choix: ["Non, il est trop jeune", "Seulement après la puberté", "Seulement s'il quitte sa famille", "Oui"], bonne: 3, explication: "« لِأَنَّ إسْلَامَهُ مُعْتَبَرٌ » (al-Dasūqī)." },
+      { q: "Mise en situation : un couple de musulmans perd un enfant de deux ans. Prie-t-on sur lui ?", choix: ["Non, il ne priait pas encore", "Oui, tous sont d'accord", "Seulement si le père le demande", "Seulement s'il parlait"], bonne: 1, explication: "« وَلَا خِلَافَ فِي الصَّلَاةِ عَلَى أَوْلَادِ الْمُسْلِمِينَ » (al-Māzarī, par al-Mawwāq)." },
+      { q: "Dans les textes, l'intention du maître suffisait-elle à rendre musulman un enfant captif ?", choix: ["Oui, toujours", "Oui, après un an", "Non, l'enfant devait répondre lui-même", "Oui, s'il changeait son nom"], bonne: 2, explication: "« إلَّا أَنْ يُجِيبَ إلَى الْإِسْلَامِ بِأَمْرٍ يُعْرَفُ » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "250" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Le passage parle de captifs et d'esclaves : la fiche l'expose comme un cas du passé. Elle n'aborde pas les règles sur celui qui quitte l'islam, traitées ailleurs par les juristes.",
+      "L'exemple du voisin est de nous ; les condoléances ne sont pas traitées dans ces passages.",
+      "Texte : al-Mawwāq (21611/798) porte « نَوَى بِهِ شَائِبَةَ الْإِسْلَامِ » ; lu « سَابِيهِ الْإِسْلَامَ », d'après le matn (n° 1472).",
+      "Texte : al-ʿAdawī (91/496) porte « إنْ مَاتَ قَبْلَ النُّطْقِ يُغَسَّلُ وَأَمَّا عَلَى الثَّانِي فَلَا يُغَسَّلُ » ; les deux réponses semblent inversées, d'après al-Dardīr et Khalīl (n° 1473).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 426–427 (Shamela 21604, pages 425–426) ; témoins : al-Kharashī et al-ʿAdawī (91/495–496) ; al-Mawwāq (21611/797–798) ; ʿUlaysh (21614/511–513) ; at-Tawḍīḥ (14442/647–648)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-92e",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 92,
+    titre: "Des morts musulmans et non musulmans mêlés : on les lave tous, et l'intention désigne les musulmans dans la prière",
+    titre_ar: "وَإِنْ اخْتَلَطُوا غُسِّلُوا وَكُفِّنُوا وَمُيِّزَ الْمُسْلِمُ بِالنِّيَّةِ فِي الصَّلَاةِ",
+    objectif: "Savoir quoi faire quand on ne peut plus distinguer les morts musulmans des autres.",
+    matn: "وَإِنْ اخْتَلَطُوا غُسِّلُوا وَكُفِّنُوا وَمُيِّزَ الْمُسْلِمُ بِالنِّيَّةِ فِي الصَّلَاةِ",
+    regle_pratique: "Si des morts musulmans et non musulmans sont mêlés sans que l'on puisse les reconnaître, on les lave et on les enveloppe tous d'un linceul, puis on prie avec l'intention de prier sur les musulmans.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Les laver tous est obligatoire, car on ne peut pas laver les musulmans autrement (ʿUlaysh)."
+    },
+    explication: "Une épidémie, un naufrage, une maison qui s'écroule. Parmi les morts, il y a des musulmans et d'autres, et rien ne permet de les distinguer. On ne laisse aucun musulman sans ses droits. On lave donc tout le monde, et chacun reçoit un linceul. Un principe l'explique : ce qui est nécessaire pour accomplir un devoir devient un devoir. Puis vient la prière. On ne prie pas pour « tous », mais pour les musulmans qui sont là, et c'est l'intention, نِيَّة (niyya), qui fait la différence. Tous sont enterrés au cimetière musulman. Les frais sont pris sur les biens des musulmans du groupe ; s'ils n'ont rien, le Trésor public paie.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Des musulmans et un non-musulman que l'on ne reconnaît pas meurent sous une maison : on les lave tous, et l'on prie avec l'intention de prier sur les musulmans.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Dans ce cas, personne ne dit le contraire ; on ne discute que le cas inverse, un seul musulman parmi les autres.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par al-Mawwāq)", avis: "Même dans ce cas inverse, on les lave et l'on prie, avec l'intention de prier sur le musulman.", statut: "qawl" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Dans ce cas inverse, on ne prie pas sur eux.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « غُسِّلُوا جَمِيعًا وَكُفِّنُوا وَمُيِّزَ الْمُسْلِمُ بِالنِّيَّةِ فِي الصَّلَاةِ وَدُفِنُوا فِي مَقَابِرِ الْمُسْلِمِينَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un corps inconnu, trouvé dans un lieu désert ou dans une rue, sans que l'on sache s'il est musulman : on ne le lave pas et l'on ne prie pas sur lui, mais on l'enterre (Ibn al-Qāsim, par al-Mawwāq).",
+      "La circoncision ne prouve rien : des juifs et des chrétiens la pratiquent aussi (Ibn Rushd, Ibn Ḥabīb, par al-Mawwāq)."
+    ],
+    divergences: [
+      "Un seul musulman parmi des non-musulmans : on les lave et l'on prie (Saḥnūn, Khalīl), ou on ne prie pas (Ashhab)."
+    ],
+    exemple: "Un immeuble s'effondre. Cinq corps ne peuvent pas être identifiés ; on sait que trois étaient musulmans. Avec l'accord des familles, on les lave tous avec le même soin. L'imam se place devant eux et prie pour les trois qu'il ne connaît pas par leur nom.",
+    erreurs_frequentes: [
+      "Renoncer à la prière parce que l'on ne sait pas qui est qui.",
+      "Trier les corps sur la seule circoncision."
+    ],
+    termes: [
+      { ar: "كَفَن", translit: "kafan", def: "Linceul : les étoffes dans lesquelles on enveloppe le défunt." },
+      { ar: "غَسْلُ الْمَيِّتِ", translit: "ghaslou l-mayyit", def: "Lavage mortuaire : lavage rituel du corps du défunt, fait par un autre que lui." },
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." }
+    ],
+    quiz: [
+      { q: "Des morts sont mêlés et l'on ne peut pas les distinguer. Qui lave-t-on ?", choix: ["Personne", "Tous", "Les plus âgés", "Les hommes seulement"], bonne: 1, explication: "« وَإِنْ اخْتَلَطُوا غُسِّلُوا وَكُفِّنُوا »." },
+      { q: "Comment désigne-t-on les musulmans dans la prière ?", choix: ["Par l'intention", "Par leur nom", "Par un signe sur le linceul", "En les plaçant à droite"], bonne: 0, explication: "« وَمُيِّزَ الْمُسْلِمُ بِالنِّيَّةِ فِي الصَّلَاةِ »." },
+      { q: "Pourquoi laver aussi les autres ?", choix: ["Pour remercier les familles", "Pour gagner du temps", "Sans cela, on ne peut pas laver les musulmans", "Parce que l'eau est là"], bonne: 2, explication: "« وَمَا لَا يَتِمُّ الْوَاجِبُ إلَّا بِهِ فَهُوَ وَاجِبٌ » (al-Dasūqī)." },
+      { q: "Mise en situation : cinq corps non identifiés, dont trois musulmans. Que fait l'imam ?", choix: ["Il attend de tous les connaître", "Il ne prie sur aucun", "Il fait cinq prières différentes", "Il prie, avec l'intention de prier sur les trois"], bonne: 3, explication: "« وَتَكُونُ نِيَّتُهُمْ فِي الصَّلَاةِ عَلَى الْمُسْلِمِينَ مِنْهُمْ » (Ibn al-Qāsim, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "250" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "L'accord des familles, dans l'exemple, est de nous.",
+      "Texte : ʿUlaysh (21614/513) porte « وَإِنْ اخْتَلَطَ مُسْلِمٌ غَيْرُ شَهِيدٍ غُسِلَ الْجَمِيعُ » ; il manque « بِشَهِيدٍ », « avec un martyr », d'après al-Dasūqī (n° 1474).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 427 (Shamela 21604, page 426) ; témoins : al-Kharashī et al-ʿAdawī (91/496) ; al-Mawwāq (21611/798–799) ; ʿUlaysh (21614/513)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-92f",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 92,
+    titre: "On ne lave pas l'enfant né sans crier, sauf si l'on est sûr qu'il a vécu",
+    titre_ar: "وَلَا سِقْطٌ لَمْ يَسْتَهِلَّ وَلَوْ تَحَرَّكَ أَوْ عَطَسَ أَوْ بَالَ أَوْ رَضَعَ إلَّا أَنْ تَتَحَقَّقَ الْحَيَاةُ",
+    objectif: "Reconnaître les signes de vie qui changent les rites pour un nouveau-né.",
+    matn: "وَلَا سِقْطٌ لَمْ يَسْتَهِلَّ وَلَوْ تَحَرَّكَ أَوْ عَطَسَ أَوْ بَالَ أَوْ رَضَعَ إلَّا أَنْ تَتَحَقَّقَ الْحَيَاةُ",
+    regle_pratique: "L'enfant né sans avoir crié ne reçoit ni lavage rituel ni prière, même s'il a un peu bougé, éternué ou tété ; mais si l'on est sûr qu'il a vécu, on le lave et l'on prie sur lui.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Si la vie est certaine, le lavage devient obligatoire (al-Dardīr)."
+    },
+    explication: "La fiche 84c a donné la règle. Celle-ci en précise les signes. Le signe le plus clair est le cri, اِسْتِهْلَال (istihlâl). Un petit mouvement ne suffit pas : l'enfant bougeait déjà dans le ventre de sa mère. Un éternuement peut venir de l'air, un peu d'urine d'un relâchement du corps. Une courte tétée ne suffit pas non plus, d'après Mālik. Mais al-Dardīr ajoute l'essentiel : si la vie est certaine, on fait tout ce que l'on fait pour un défunt. Un cri, une longue tétée, une vie qui dure en sont la preuve. Al-Māzarī allait plus loin : un mort ne tète pas, disait-il. Khalīl lui-même jugeait difficile à comprendre l'avis qui refusait la prière à un enfant resté vingt jours en vie.",
+    aqwal: [
+      { auteur: "Mālik (par al-Lakhmī, dans al-Mawwāq)", avis: "Bouger, téter ou éternuer ne donne pas à l'enfant le statut d'un vivant.", statut: "non_precise" },
+      { auteur: "Ibn Wahb et d'autres, approuvés par al-Māzarī (par al-Mawwāq)", avis: "Téter vaut le cri.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Même s'il respire un jour entier et ouvre les yeux, il faut avoir entendu sa voix, même faible.", statut: "qawl" },
+      { auteur: "Yaḥyā ibn ʿUmar (par ʿUlaysh)", avis: "S'il a respiré vingt jours ou plus sans crier, on ne le lave pas et l'on ne prie pas sur lui.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "On prie sur le nouveau-né si l'on sait qu'il a vécu ; dans le doute, non.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « إلَّا أَنْ تَتَحَقَّقَ الْحَيَاةُ بِعَلَامَةٍ مِنْ عَلَامَاتِهَا مِنْ صِيَاحٍ أَوْ طُولِ مُدَّةٍ فَيَجِبُ غُسْلُهُ » (al-Dardīr) ; « وَأَمَّا كَثْرَةُ الرَّضَاعِ فَمُعْتَبَرَةٌ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Une tétée est « longue » quand les gens qui s'y connaissent disent que seul un enfant bien vivant peut téter ainsi (al-Dasūqī).",
+      "Quand Mālik dit qu'il n'est pas compté comme vivant, il parle des rites ; il ne dit pas que l'enfant était mort (al-Mawwāq, par al-Dasūqī)."
+    ],
+    divergences: [
+      "Téter un peu, bouger nettement, éternuer : ces signes ne comptent pas (Mālik, Khalīl), ou suffisent (Ibn Wahb ; al-Lakhmī penche pour lui au sujet de la tétée).",
+      "Rester longtemps en vie sans crier : cela suffit (al-Dardīr), ou non (Ibn Ḥabīb, Yaḥyā ibn ʿUmar)."
+    ],
+    exemple: "La fille de Nour est née trop tôt. Elle n'a pas crié, mais elle a respiré et serré le doigt de son père pendant trois jours. Les médecins sont formels : elle a vécu. On la lave, on lui donne un nom, et la famille se réunit pour prier sur elle.",
+    erreurs_frequentes: [
+      "Refuser la prière à un nourrisson qui a vécu plusieurs jours, parce que l'on ne l'a pas entendu crier.",
+      "Prendre un léger mouvement à la naissance pour une preuve de vie, dans les rites."
+    ],
+    termes: [
+      { ar: "سِقْط", translit: "siqt", def: "Enfant né sans avoir crié, avant terme ou à terme." },
+      { ar: "اِسْتِهْلَال", translit: "istihlâl", def: "Le cri du nouveau-né à la naissance, premier signe certain de vie." },
+      { ar: "غَسْلُ الْمَيِّتِ", translit: "ghaslou l-mayyit", def: "Lavage mortuaire : lavage rituel du corps du défunt, fait par un autre que lui." }
+    ],
+    quiz: [
+      { q: "Quel est le signe de vie le plus clair ?", choix: ["Un léger mouvement", "Un éternuement", "Le cri", "La couleur de la peau"], bonne: 2, explication: "« سِقْطٌ لَمْ يَسْتَهِلَّ » : celui qui n'a pas crié." },
+      { q: "Pourquoi un petit mouvement ne suffit-il pas ?", choix: ["L'enfant bougeait déjà dans le ventre", "Il est trop difficile à voir", "Seule la mère le voit", "Il faut deux témoins"], bonne: 0, explication: "« وَحَرَكَتُهُ كَحَرَكَتِهِ فِي الْبَطْنِ » (Ismāʿīl, par al-Mawwāq)." },
+      { q: "Mise en situation : un bébé a vécu trois jours sans crier. D'après al-Dardīr, que fait-on ?", choix: ["On l'enterre sans prière", "On le lave et l'on prie sur lui", "On le lave sans prier", "On attend l'avis d'un juge"], bonne: 1, explication: "« أَوْ طُولِ مُدَّةٍ فَيَجِبُ غُسْلُهُ » (al-Dardīr)." },
+      { q: "Que disait al-Māzarī de la tétée ?", choix: ["Qu'elle ne prouve rien", "Qu'elle compte après sept jours", "Qu'elle dépend de la mère", "Qu'un mort ne tète pas"], bonne: 3, explication: "« مُحَالٌ بِالْعَادَةِ أَنْ يَرْضَعَ الْمَيِّتُ » (al-Māzarī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "250" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "L'avis des médecins, dans l'exemple, est de nous : les textes parlent des « gens qui s'y connaissent » au sujet de la tétée.",
+      "Texte : at-Tawḍīḥ (14442/651) porte « يحيى بن عمران » ; lu « يَحْيَى بْنِ عُمَرَ », d'après ʿUlaysh (21614/514) (n° 1475).",
+      "Texte : ʿUlaysh (21614/514) porte « حَتَّى لَمْ يُسْمَعْ لَهُ صَوْتٌ » ; lu « حَتَّى يُسْمَعَ », d'après al-Mawwāq (21611/799) et at-Tawḍīḥ (n° 1476).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 427 (Shamela 21604, page 426) ; témoins : al-Kharashī et al-ʿAdawī (91/496) ; al-Mawwāq (21611/799) ; ʿUlaysh (21614/513–514) ; at-Tawḍīḥ (14442/650–651)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-250 */
+  /* FIN-UNITE-251 */
 ]);
