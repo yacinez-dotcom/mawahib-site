@@ -1,6 +1,6 @@
 # Rapport de vérification — unité 253 (2026-12-24) : le respect de la tombe, l'ouvrir, sa profondeur, les cas d'extrême nécessité
 
-**Unité :** fiches sal-01-21-97, -98, -98b, -98c, -98d, -98e, -98f, -98g (8 fiches), à la suite dans `sal-01-p51.js`.
+**Unité :** fiches sal-01-21-97, -98, -98b, -98c, -98d, -98e, -98f, -98g (8 fiches), dans une nouvelle partie, `sal-01-p52.js`.
 **Source :** Mawāhib al-Jalīl, t. 2, p. 252–254 (Shamela 569, pages 802–804), pour les fiches 97 et 98. Les six autres segments (98b à 98g) sont absents du « ص » : ils reposent sur al-Dardīr et les témoins.
 **Croisement :** al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 428–429 (Shamela 21604, pages 427–428).
 **Témoins :**
@@ -10,11 +10,12 @@
 - at-Tawḍīḥ (14442/653, 664–668).
 
 **Fichiers :**
-- `data/lecons/sal/sal-01-p51.js` v51.3 (≈ 201 Ko, désormais figé) ;
+- `data/lecons/sal/sal-01-p52.js` v52.0 (nouveau, ≈ 55 Ko) : à la suite de la partie 51, le fichier aurait dépassé 200 Ko ;
+- `data/manifeste.js` v1.89 (ajout de `sal-01-p52.js`) ;
 - `data/glossaire-p3.js` v2.52 (7 termes : « حَبْس », « نَبْش », « عَجْبُ الذَّنَبِ », « بَيِّنَة », « بَقْر », « نِصَاب », « وَطْءُ شُبْهَةٍ ») ;
-- inchangés : plan-p3.js v1.6, manifeste.js v1.88, le code.
+- inchangés : plan-p3.js v1.6, sal-01-p51.js v51.2 (figé), le code.
 
-**Livraison :** commit sur `main` (GitHub) et copie dans `livrables\unite253\` sur le PC. Rapport non enregistré dans le Projet, qui est plein.
+**Livraison :** deux commits sur `main` (GitHub ; le second déplace l'unité dans la partie 52) et copie dans `livrables\unite253\` sur le PC. Rapport non enregistré dans le Projet, qui est plein.
 
 ## Audit
 Pas d'audit : 8 alertes en attente (seuil : plus de 8). Les onze anomalies nouvelles sont corrigées ou précisées.
@@ -59,8 +60,8 @@ Pas d'audit : 8 alertes en attente (seuil : plus de 8). Les onze anomalies nouve
 Total : 1 494 ; prochain n° = 1495. Non résolus : 52, dont 8 alertes en attente : 1132, 1146, 1182, 1184, 1193, 1261, 1271, 1295.
 
 ## Contrôles techniques
-- `node --check` : sal-01-p51.js, glossaire-p3.js : OK.
-- `verif.js` (glossaire et partie 51) : 1 934 termes, erreurs 0, doublons 0.
+- `node --check` : sal-01-p52.js, manifeste.js, glossaire-p3.js : OK.
+- `verif.js` (glossaire et parties 51 et 52) : 1 934 termes, erreurs 0, doublons 0.
 - `quizstat.js` (tout le cours) : A 1 741 | B 1 741 | C 1 741 | D 1 741.
   - Unité 253 (32 questions) : 8 par position ; première réponse : B (la dernière de l'unité 252 était C) ; aucune position répétée de suite ; dernière réponse : B.
   - Chaque fiche a une mise en situation.
@@ -70,7 +71,7 @@ Total : 1 494 ; prochain n° = 1495. Non résolus : 52, dont 8 alertes en attent
 8 fiches `verifie`.
 
 ## Suite
-Prochaine unité : 254 = sal-01-21-98h, -98i, -98j, -98k, -99 (5 fiches : mort en mer, pleurs, parents non musulmans, mérite de la prière des morts), puis la synthèse du faṣl. Sources : Mawāhib t. 2, à partir de la p. 254 (Shamela 569/804) ; al-Dardīr / al-Dasūqī t. 1, p. 429–430 (Shamela 21604/428–429) ; al-Kharashī 91/500–501 ; al-Mawwāq à partir de 21611/805 ; ʿUlaysh à partir de 21614/522 ; at-Tawḍīḥ 14442/668. Dans une nouvelle partie, `sal-01-p52.js`, à ajouter au manifeste.
+Prochaine unité : 254 = sal-01-21-98h, -98i, -98j, -98k, -99 (5 fiches : mort en mer, pleurs, parents non musulmans, mérite de la prière des morts), puis la synthèse du faṣl. Sources : Mawāhib t. 2, à partir de la p. 254 (Shamela 569/804) ; al-Dardīr / al-Dasūqī t. 1, p. 429–430 (Shamela 21604/428–429) ; al-Kharashī 91/500–501 ; al-Mawwāq à partir de 21611/805 ; ʿUlaysh à partir de 21614/522 ; at-Tawḍīḥ 14442/668. À la suite dans `sal-01-p52.js`.
 À voir en 98k : al-Kharashī (91/500) écrit « لِجِهَةٍ مَخْصُوصَةٍ » là où al-Dardīr nie toute direction particulière.
 En attente de l'accord de l'utilisateur : étape 2 du site (chargement par kitāb), option (b) proposée le 2026-12-24.
 
@@ -78,9 +79,9 @@ En attente de l'accord de l'utilisateur : étape 2 du site (chargement par kitā
 ```
 Site : B0 v1.5 ✓ | B1 ✓ | B2 v1.2 ✓ | B3 ✓ | B4 ✓ | B5 ✓ | B6 v1.3 ✓ | B7 v1.1 ✓ | B8 ✓ ; contrat v1.20
 Cours : Module 0 ✓ | tah-01 : 11 fuṣūl ✓ | sal-01-01 à -20 ✓ | sal-01-21 : 01 à 98g ✓ (160 fiches sur 165)
-Données : plan-p3.js v1.6 | manifeste.js v1.88 | glossaire-p3.js v2.52 | sal-01-p51.js v51.3 (figé)
+Données : plan-p3.js v1.6 | manifeste.js v1.89 | glossaire-p3.js v2.52 | sal-01-p52.js v52.0 (≈ 55 Ko)
 Quiz : A 1 741 | B 1 741 | C 1 741 | D 1 741 ; dernière réponse : B
 Anomalies : 1 494 ; prochain n° = 1495 ; alertes en attente : 8 (1132, 1146, 1182, 1184, 1193, 1261, 1271, 1295)
-Prochaine unité : 254 = sal-01-21-98h à -99 (5 fiches) et la synthèse du faṣl ; nouvelle partie sal-01-p52.js
+Prochaine unité : 254 = sal-01-21-98h à -99 (5 fiches) et la synthèse du faṣl, dans sal-01-p52.js
 Textes attendus : aucun (lecture sur Shamela)
 ```
