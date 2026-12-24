@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 43 — v43.3
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 43 — v43.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : fin du faṣl sal-01-16 (la prière du vendredi) et début du faṣl sal-01-17 (la prière de la peur).
@@ -14,7 +14,10 @@
            al-Mawwāq (21611/709–710), ʿUlaysh (21614/442–443), al-Dhakhīra (1717/818–824).
    v43.3 : unité 213 — sal-01-17-05 à -08, la prière de la peur : le déroulement avec les deux groupes, prier avec deux imams ou seul
            (Mawāhib, t. 2, p. 186–187 ; al-Dardīr / al-Dasūqī, t. 1, p. 392–393) (2026-12-24) ; n° 1300 à 1302 ; témoins : al-Kharashī et
-           al-ʿAdawī (91/448–449), al-Mawwāq (21611/709–712), ʿUlaysh (21614/443–444), al-Dhakhīra (1717/819–820). */
+           al-ʿAdawī (91/448–449), al-Mawwāq (21611/709–712), ʿUlaysh (21614/443–444), al-Dhakhīra (1717/819–820).
+   v43.4 : unité 214 — sal-01-17-08b à -11, la prière au plus fort du combat (Mawāhib, t. 2, p. 187–188 ; al-Dardīr / al-Dasūqī, t. 1,
+           p. 393–394) (2026-12-24) ; témoins : al-Kharashī et al-ʿAdawī (91/449–450), al-Mawwāq (21611/712–713), ʿUlaysh
+           (21614/444–446), al-Dhakhīra (1717/822–824). */
 App.data.ajouterFiches([
   /* Unité 209 — sal-01-16-49b à -51b : les excuses pour manquer la prière du vendredi et la prière en groupe */
   {
@@ -1351,6 +1354,347 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 393 (Shamela 21604, page 392) ; témoins : al-Kharashī et al-ʿAdawī (91/449) ; al-Mawwāq (21611/709) ; ʿUlaysh (21614/444) ; al-Dhakhīra (1717/819)."
     ],
     verification: "verifie"
+  },
+  /* Unité 214 — sal-01-17-08b à -11 : la prière au plus fort du combat */
+  {
+    id: "sal-01-17-08b",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 8,
+    titre: "Si personne ne peut quitter le combat : retarder jusqu'à la fin du temps de choix",
+    titre_ar: "وَإِنْ لَمْ يُمْكِنْ أَخَّرُوا لِآخِرِ الِاخْتِيَارِيِّ",
+    objectif: "Savoir à quel moment prier quand personne ne peut quitter le combat.",
+    matn: "وَإِنْ لَمْ يُمْكِنْ أَخَّرُوا لِآخِرِ الِاخْتِيَارِيِّ",
+    regle_pratique: "Si tous sont nécessaires pour faire face et que l'on espère voir le danger passer, il est recommandé de retarder la prière jusqu'à la fin de son temps de choix, sans le laisser passer.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "On entre ici dans la seconde forme de la prière de la peur : former deux groupes est impossible, car il faut tout le monde pour tenir (al-Dasūqī). On attend, au cas où le danger passerait. Jusqu'à quand ? Les textes anciens disent seulement : jusqu'à la fin du temps. Khalīl a précisé de lui-même « الِاخْتِيَارِيِّ » : la fin du الْوَقْتُ الْمُخْتَارُ (al-waqtou l-moukhtâr), le temps de choix. Al-Dardīr l'approuve par قِيَاس (qiyâs), une analogie : celui qui espère trouver de l'eau attend lui aussi la fin de ce temps avant de faire l'ablution sèche. Tout dépend donc de l'espoir. Sans espoir, on prie dès le début du temps ; dans le doute, au milieu.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "En plein combat, ils retardent jusqu'à la fin du temps, puis prient.", statut: "non_precise" },
+      { auteur: "Ibn Hārūn (par al-Dardīr)", avis: "Il s'agirait de la fin du temps de nécessité.", statut: "qawl" },
+      { auteur: "Ibn Nājī (par al-Dasūqī)", avis: "Il pourrait y avoir deux avis, comme pour celui qui saigne du nez avant de prier.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la fin du temps de choix ; « وَمَا قَالَهُ الْمُصَنِّفُ أَظْهَرُ » (al-Dardīr).",
+    tarjih_hattab: "Il trouve dans al-Dhakhīra un appui à la précision de Khalīl : « مُسَاعَدَةُ مَا رَجَّحَهُ الشَّيْخُ خَلِيلٌ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après al-Dhakhīra : que la prière de la peur existe montre le prix du temps de choix. Il passe avant le recueillement et la qibla ; sinon, la Loi aurait permis d'attendre la fin du danger."
+    ],
+    divergences: [
+      "Point à comparer — recommandé ou obligatoire ? Al-Dardīr et al-Kharashī : attendre est recommandé. Al-ʿAdawī remarque que la comparaison avec le saignement de nez ferait plutôt penser à une obligation."
+    ],
+    exemple: "À l'heure du ẓuhr, des assaillants pressent le village et chaque homme est à son poste. On sait que des renforts approchent. Ils attendent. Peu avant la fin du temps de choix, rien n'a changé : chacun prie alors comme il peut, là où il est.",
+    erreurs_frequentes: [
+      "Laisser passer le temps de la prière en attendant la fin du danger.",
+      "Attendre la fin du temps alors que l'on n'a aucun espoir de voir le danger cesser."
+    ],
+    termes: [
+      { ar: "الْوَقْتُ الْمُخْتَارُ", translit: "al-waqtou l-moukhtâr", def: "Le temps « choisi » d'une prière, par opposition au temps de nécessité (al-waqt ad-darourî) qui le suit." },
+      { ar: "الْوَقْتُ الضَّرُورِيُّ", translit: "al-waqtou d-darouriyy", def: "Le temps de nécessité : la partie du temps d'une prière qui suit le temps choisi ; on n'y retarde la prière que pour une excuse." },
+      { ar: "قِيَاس", translit: "qiyâs", def: "Analogie : étendre à un cas la règle d'un cas semblable, pour une cause commune." }
+    ],
+    quiz: [
+      { q: "Jusqu'à quand retarde-t-on la prière si l'on espère la fin du danger ?", choix: ["La fin du temps de choix", "Le lendemain", "Le coucher du soleil, toujours", "Aucune limite"], bonne: 0, explication: "« أَخَّرُوا الصَّلَاةَ نَدْبًا »." },
+      { q: "Que proposait Ibn Hārūn ?", choix: ["Prier tout de suite", "Ne pas prier", "Attendre jusqu'à la fin du temps de nécessité", "Prier deux fois"], bonne: 2, explication: "« وَاسْتَظْهَرَ ابْنُ هَارُونَ الضَّرُورِيَّ »." },
+      { q: "Mise en situation : tous les hommes sont nécessaires et rien ne laisse espérer que le danger cessera à temps. Quand prient-ils ?", choix: ["À la fin du temps", "Au début du temps", "Après la sortie du temps", "Quand l'ennemi sera parti"], bonne: 1, explication: "« صَلَّوْا صَلَاةَ مُسَايَفَةٍ فِي أَوَّلِ الْوَقْتِ »." },
+      { q: "À quel autre cas al-Dardīr compare-t-il celui-ci ?", choix: ["Le malade qui prie assis", "Le voyageur qui raccourcit", "Celui qui a oublié une prière", "Celui qui espère trouver de l'eau"], bonne: 3, explication: "« قِيَاسًا عَلَى رَاجِي الْمَاءِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "393" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; la remarque d'al-Ḥaṭṭāb se trouve sous le lemme 12 (569/738).",
+      "Texte : al-Kharashī et le Mukhtaṣar seul portent « أَخَّرَ وَالْآخَرُ الِاخْتِيَارِيُّ » ; lu « أَخَّرُوا لِآخِرِ الِاخْتِيَارِيِّ » avec al-Dardīr, al-Mawwāq et ʿUlaysh (n° 1297).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 393 (Shamela 21604, page 392) ; témoins : al-Kharashī et al-ʿAdawī (91/449) ; al-Mawwāq (21611/712–713) ; ʿUlaysh (21614/444–445)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-08c",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 8,
+    titre: "Puis prier par gestes",
+    titre_ar: "وَصَلَّوْا إيمَاءً",
+    objectif: "Savoir comment prier au plus fort du danger, quand l'heure va passer.",
+    matn: "وَصَلَّوْا إيمَاءً",
+    regle_pratique: "Quand le temps va finir et que le danger dure, chacun prie seul, à pied ou sur sa monture, en remplaçant l'inclinaison et la prosternation par des gestes s'il ne peut pas les faire.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "C'est la prière de la مُسَايَفَة (mousâyafa), de la mêlée. On ne la laisse pas : on la fait « إيمَاءً », par gestes. Pour distinguer les deux mouvements, on se penche davantage pour la prosternation : « وَيَكُونُ السُّجُودُ أَخْفَضَ مِنْ الرُّكُوعِ » (al-Dardīr). Mais les gestes ne sont permis qu'à celui qui ne peut pas faire mieux : « فَإِنْ أَمْكَنَهُمْ الرُّكُوعُ وَالسُّجُودُ فَلَا بُدَّ مِنْهُ » (al-Dasūqī). On prie chacun pour soi, car suivre un imam serait ici trop difficile. C'est la différence avec ceux qui prient sur leur monture en deux groupes (fiche 02c).",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "Ils prient sur leurs chevaux, par gestes, qu'ils avancent ou reculent.", statut: "non_precise" },
+      { auteur: "Mālik (al-Dhakhīra)", avis: "Ceux qui poursuivent un ennemi en fuite prient aussi par gestes, car ils ne sont pas sûrs d'être en sécurité.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd al-Ḥakam (par al-Kharashī)", avis: "Ceux qui poursuivent prient au sol, une prière normale.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : par gestes et « أَفْذَاذًا », chacun seul, si l'on ne peut ni s'incliner ni se prosterner (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī : si l'on ne peut pas se relayer derrière un même imam, mais que chaque groupe peut prier avec le sien, il lui paraît que l'on prie ainsi."
+    ],
+    divergences: [
+      "Point à comparer — ceux qui poursuivent l'ennemi : al-Kharashī suit la règle donnée par Mālik, contre Ibn ʿAbd al-Ḥakam."
+    ],
+    exemple: "Le temps du ʿasr va finir et l'attaque continue. Derrière son mur, Hamid ne peut ni se baisser ni quitter des yeux l'ouverture. Il dit le takbīr, récite, incline la tête pour l'inclinaison, un peu plus bas pour la prosternation, et finit seul sa prière.",
+    erreurs_frequentes: [
+      "Croire que le danger dispense de prier.",
+      "Prier par gestes alors que l'on peut s'incliner et se prosterner."
+    ],
+    termes: [
+      { ar: "مُسَايَفَة", translit: "mousâyafa", def: "Combat à l'épée, au corps à corps, quand les rangs sont mêlés." },
+      { ar: "إِيمَاء", translit: "îmâ'", def: "Geste qui figure un acte qu'on ne peut accomplir (s'incliner vers le sol pour le tayammoum ou la prosternation)." },
+      { ar: "فَذّ", translit: "fadhdh", def: "Celui qui prie seul, sans groupe." }
+    ],
+    quiz: [
+      { q: "Au plus fort du danger, avec qui prie-t-on ?", choix: ["Derrière un imam", "Chacun seul", "Par rangs de deux", "Avec le second groupe"], bonne: 1, explication: "« صَلَّوْا إيمَاءً أَفْذَاذًا »." },
+      { q: "Comment distingue-t-on la prosternation de l'inclinaison dans une prière par gestes ?", choix: ["On ferme les yeux", "On lève la main", "On la fait plus longue", "On se penche davantage"], bonne: 3, explication: "« وَيَكُونُ السُّجُودُ أَخْفَضَ مِنْ الرُّكُوعِ »." },
+      { q: "Mise en situation : Hamid, à l'abri derrière son mur, peut s'incliner et se prosterner sans danger. Peut-il prier par gestes ?", choix: ["Non", "Oui, tant que dure l'attaque", "Oui, s'il est fatigué", "Oui, s'il est seul"], bonne: 0, explication: "« فَإِنْ أَمْكَنَهُمْ الرُّكُوعُ وَالسُّجُودُ فَلَا بُدَّ مِنْهُ »." },
+      { q: "Pourquoi ne prie-t-on pas derrière un imam dans ce cas ?", choix: ["Il n'y a plus d'imam", "C'est interdit en voyage", "Le suivre serait trop difficile", "La prière serait trop longue"], bonne: 2, explication: "« لِأَنَّ مَشَقَّةَ الِاقْتِدَاءِ هُنَا أَشَدُّ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "393" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas à cet endroit.",
+      "Qualification : « wajib » vise la prière elle-même, due avant la fin de son temps ; les gestes sont une permission.",
+      "Voir aussi sal-01-05-14b : prier l'obligatoire sur sa monture dans la mêlée.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 393 (Shamela 21604, page 392) ; témoins : al-Kharashī et al-ʿAdawī (91/449–450) ; al-Mawwāq (21611/712–713) ; ʿUlaysh (21614/445) ; al-Dhakhīra (1717/822–824)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-09",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 9,
+    titre: "De même si un ennemi les surprend pendant la prière",
+    titre_ar: "كَأَنْ دَهَمَهُمْ عَدُوٌّ بِهَا",
+    objectif: "Savoir que faire si le danger survient alors que l'on est déjà en prière.",
+    matn: "كَأَنْ دَهَمَهُمْ عَدُوٌّ بِهَا",
+    regle_pratique: "Si l'ennemi surgit pendant la prière et que tous doivent réagir, chacun continue sa prière comme il peut, sans la recommencer ; si une partie suffit à faire face, elle interrompt la sienne et les autres restent avec l'imam.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "On a commencé en paix, et l'ennemi attaque. Deux cas se présentent. Dans le premier, tous sont nécessaires : chacun termine seul, à pied ou sur sa monture, par gestes au besoin. Le début aura été fait normalement, et la fin par gestes ; ce qui est fait reste compté. Dans le second, une partie suffit. Al-Ḥaṭṭāb y insiste : « لَوْ أَمْكَنَهُمْ الْقَسْمُ فَإِنَّهُمْ يَقْتَسِمُونَ ». Un groupe interrompt sa prière et va faire face. L'imam continue avec les autres, puis on se relaie comme dans la prière de la peur. Mais s'il a déjà entamé la seconde moitié, on ne se relaie plus : il finit avec ceux qui sont restés, et les autres prient ensuite de leur côté, seuls ou avec un autre imam.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Dasūqī)", avis: "Quand tous sont nécessaires, ils continuent sur ce qu'ils ont déjà fait.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (al-Dasūqī)", avis: "Ils interrompent la prière et ne comptent pas ce qui est fait.", statut: "qawl" },
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "Un groupe interrompt et fait face ; l'imam se relaie avec les deux groupes, s'il n'a pas entamé la seconde moitié.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : ils terminent, « فَيُتِمُّونَ إيمَاءً إنْ لَمْ يُمْكِنْهُمْ رُكُوعٌ وَسُجُودٌ » (al-Dardīr).",
+    tarjih_hattab: "Il limite les mots de Khalīl au cas où l'on ne peut rien faire d'autre : « وَهُوَ كَذَلِكَ إذَا لَمْ يُمْكِنُهُمْ إلَّا ذَلِكَ ».",
+    tanbihat: [
+      "Al-Dasūqī : si l'imam a entamé la seconde moitié, interrompre est un devoir collectif ; il suffit qu'un groupe s'en charge."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dasūqī et ʿUlaysh distinguent les deux mêmes cas."
+    ],
+    exemple: "Au ẓuhr, vingt hommes prient quand l'alerte est donnée, pendant la première rakʿa. Dix suffisent à tenir l'entrée : ils interrompent leur prière et y courent. L'imam fait deux rakʿa avec les autres, puis attend debout les dix premiers, pendant que les autres finissent et prennent leur place.",
+    erreurs_frequentes: [
+      "Interrompre tous la prière alors que quelques-uns suffisent.",
+      "Recommencer depuis le début ce qui a déjà été fait."
+    ],
+    termes: [
+      { ar: "بِنَاء", translit: "binâ'", def: "Fait de reprendre la prière là où on l'a laissée, sans la recommencer." }
+    ],
+    quiz: [
+      { q: "L'ennemi surgit et tous sont nécessaires. Que devient la prière commencée ?", choix: ["Elle est annulée", "Elle devient surérogatoire", "Elle est remise au lendemain", "Chacun la continue comme il peut"], bonne: 3, explication: "« يُكْمِلُونَ أَفْذَاذًا عَلَى حَسَبِ مَا يَسْتَطِيعُونَ »." },
+      { q: "Mise en situation : l'alerte est donnée à la première rakʿa du ẓuhr, et dix hommes sur vingt suffisent pour faire face. Que font-ils ?", choix: ["Les vingt continuent", "Dix interrompent leur prière et vont faire face", "Les vingt interrompent", "L'imam seul y va"], bonne: 1, explication: "« أَنْ تَقْطَعَ طَائِفَةٌ وَتَكُونَ وِجَاهَ الْعَدُوِّ »." },
+      { q: "L'imam était déjà dans la seconde moitié. Avec qui finit-il ?", choix: ["Avec les deux groupes", "Avec personne", "Avec ceux qui sont restés", "Avec ceux qui reviennent"], bonne: 2, explication: "« وَيُتِمُّ بِالْأُولَى وَتُصَلِّي الثَّانِيَةُ لِنَفْسِهَا »." },
+      { q: "À quelle condition al-Ḥaṭṭāb limite-t-il la prière par gestes ici ?", choix: ["Que l'on ne puisse pas faire autrement", "Que l'on soit à cheval", "Que l'on soit en voyage", "Que l'imam l'ordonne"], bonne: 0, explication: "« إذَا لَمْ يُمْكِنُهُمْ إلَّا ذَلِكَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "187" },
+    alertes: [
+      "Texte : al-Dardīr porte « دَهِمَهُمْ » ; ʿUlaysh précise « بِفَتْحِ الدَّالِ وَالْهَاءِ », comme Mawāhib (n° 1297).",
+      "Qualification : « wajib » vise l'achèvement de la prière commencée, ou l'interruption par un groupe quand elle est nécessaire.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 393–394 (Shamela 21604, pages 392–393) ; témoins : al-Kharashī et al-ʿAdawī (91/450) ; al-Mawwāq (21611/713) ; ʿUlaysh (21614/445)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-09b",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 9,
+    titre: "Permis par nécessité : marcher, éperonner sa monture, frapper de la lance",
+    titre_ar: "وَحَلَّ لِلضَّرُورَةِ مَشْيٌ وَرَكْضٌ وَطَعْنٌ",
+    objectif: "Savoir quels mouvements n'annulent pas la prière au plus fort du danger.",
+    matn: "وَحَلَّ لِلضَّرُورَةِ مَشْيٌ وَرَكْضٌ وَطَعْنٌ",
+    regle_pratique: "Au plus fort du danger, celui qui prie peut marcher, courir, pousser sa monture et se défendre sans que sa prière soit annulée, dans la mesure où il en a besoin.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Hors de cette nécessité, ces actes sont interdits pendant la prière : « مَا هُوَ حَرَامٌ فِي غَيْرِهَا » (al-Kharashī)."
+    },
+    explication: "En temps normal, marcher beaucoup ou se battre est incompatible avec la prière. Ici, c'est permis « لِلضَّرُورَةِ », à cause de la ضَرُورَة (daroûra), la nécessité. Khalīl cite trois actes : la marche, à laquelle al-Dardīr ajoute la course ; le رَكْض (rakd), pousser sa monture ; le coup de lance, auquel al-Kharashī ajoute le tir de flèches. Cette permission ne vaut que dans la mêlée, quand on n'a pas pu former deux groupes (al-Dasūqī). Elle s'arrête à ce dont on a besoin.",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "On n'exige de lui ni l'inclinaison, ni la prosternation, ni la station debout, ni de rester sur place, ni de renoncer à ce dont il a besoin pour combattre.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Ils prient selon leurs forces, sans renoncer aux paroles ni aux actes nécessaires.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis par nécessité, y compris la course, « مَشْيٌ وَجَرْيٌ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dhakhīra : pour ash-Shāfiʿī, tant de mouvements annuleraient la prière. Al-Qarāfī lui oppose le verset qui permet de prier à pied ou monté quand on a peur et la parole d'Ibn ʿUmar dans le Muwaṭṭaʾ."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh limitent cette permission à la prière faite dans la mêlée."
+    ],
+    exemple: "Un gardien isolé est poursuivi, et le temps du maghrib va finir. Il court vers l'abri tout en priant : il récite, et baisse la tête pour l'inclinaison puis la prosternation. Une fois à l'abri, il s'arrête et finit normalement.",
+    erreurs_frequentes: [
+      "Croire que courir annule la prière, même dans ce cas.",
+      "Continuer à marcher ou à courir quand le danger est passé."
+    ],
+    termes: [
+      { ar: "ضَرُورَة", translit: "daroûra", def: "Nécessité : situation où la Loi permet ce qui est d'ordinaire interdit, dans la mesure du besoin." },
+      { ar: "رَكْض", translit: "rakd", def: "Pousser sa monture, l'éperonner pour la faire aller vite." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce qui rend ces mouvements permis pendant la prière ?", choix: ["Le voyage", "La nuit", "La nécessité", "L'accord de l'imam"], bonne: 2, explication: "« وَحَلَّ لِلضَّرُورَةِ »." },
+      { q: "Mise en situation : un gardien poursuivi court vers l'abri en priant par gestes. Sa prière est-elle annulée ?", choix: ["Non", "Oui, à cause de la course", "Oui, s'il change de direction", "Oui, sauf s'il est à cheval"], bonne: 0, explication: "« مَشْيٌ وَجَرْيٌ »." },
+      { q: "Dans quelle forme de la prière de la peur cette permission s'applique-t-elle ?", choix: ["Quand on prie en deux groupes", "Dans les deux formes", "Au ṣubḥ seulement", "Dans la mêlée, quand on n'a pas pu se répartir"], bonne: 3, explication: "« فِي صَلَاةِ الْمُسَايَفَةِ »." },
+      { q: "Ces actes sont-ils permis pendant une prière ordinaire ?", choix: ["Oui", "Non", "Oui, dans les surérogatoires", "Oui, si l'on est seul"], bonne: 1, explication: "« مَا هُوَ حَرَامٌ فِي غَيْرِهَا »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "394" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 394 (Shamela 21604, page 393) ; témoins : al-Kharashī (91/450) ; al-Mawwāq (21611/712–713) ; ʿUlaysh (21614/445) ; al-Dhakhīra (1717/822–823)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-10",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 10,
+    titre: "Permis aussi : ne pas se tourner vers la qibla",
+    titre_ar: "وَعَدَمُ تَوَجُّهٍ",
+    objectif: "Savoir si la prière reste valable quand le danger empêche de garder la qibla.",
+    matn: "وَعَدَمُ تَوَجُّهٍ",
+    regle_pratique: "Au plus fort du danger, celui qui ne peut pas se tourner vers la qibla prie dans la direction où il se trouve ; s'il peut s'y tourner, il le fait.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "La prière est valable sans se tourner vers la qibla, si on ne le pouvait pas."
+    },
+    explication: "Se tourner vers la قِبْلَة (qibla) est d'ordinaire une condition de la prière. Dans la mêlée, l'ennemi décide de la direction : on avance, on recule. La Mudawwana le dit : ils prient « مُقْبِلِينَ وَمُدْبِرِينَ ». Al-Ḥaṭṭāb est très bref ici. Il rappelle que Khalīl en a déjà parlé au chapitre de la qibla, et qu'il aurait pu ne pas le répéter. Ce chapitre donnait aussi la limite : celui qui peut s'y tourner doit le faire (fiche sal-01-05-15).",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "On n'exige pas de lui qu'il se tourne vers la qibla s'il ne le peut pas.", statut: "non_precise" },
+      { auteur: "Ibn ʿUmar (Muwaṭṭaʾ, par al-Dhakhīra)", avis: "Si la peur est plus forte, ils prient à pied ou montés, tournés ou non vers la qibla.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis par nécessité, « وَعَدَمُ تَوَجُّهٍ لِلْقِبْلَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : « يُمْكِنُ أَنْ يُسْتَغْنَى عَنْ هَذَا الْكَلَامِ », Khalīl aurait pu se passer de cette mention, déjà faite plus haut."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb renvoie au chapitre de la qibla ; al-Dardīr répète ici la même règle."
+    ],
+    exemple: "Un guetteur doit garder les yeux sur un passage situé à l'opposé de la qibla, et personne ne peut le remplacer. Il prie en regardant le passage. Quand un compagnon peut enfin surveiller à sa place, il prie les prières suivantes vers la qibla.",
+    erreurs_frequentes: [
+      "Retarder la prière hors de son temps parce que l'on ne peut pas se tourner vers la qibla.",
+      "Négliger la qibla alors que l'on peut s'y tourner sans danger."
+    ],
+    termes: [
+      { ar: "قِبْلَة", translit: "qibla", def: "Direction de la prière (vers la Kaʿba)." }
+    ],
+    quiz: [
+      { q: "Dans la mêlée, on ne peut pas se tourner vers la qibla. Que fait-on ?", choix: ["On prie dans la direction où l'on est", "On ne prie pas", "On attend le lendemain", "On prie, puis on refait la prière"], bonne: 0, explication: "« وَعَدَمُ تَوَجُّهٍ »." },
+      { q: "Que dit la Mudawwana de ceux qui prient sur leurs chevaux en plein combat ?", choix: ["Ils descendent d'abord", "Ils cherchent la qibla avant tout", "Ils prient en silence complet", "Ils prient qu'ils avancent ou reculent"], bonne: 3, explication: "« وَيُومِئُونَ مُقْبِلِينَ وَمُدْبِرِينَ »." },
+      { q: "Mise en situation : pendant l'alerte, un guetteur peut surveiller son passage tout en étant tourné vers la qibla. Que fait-il ?", choix: ["Il choisit la direction qu'il veut", "Il se tourne vers la qibla", "Il lui tourne le dos", "Il ne prie pas"], bonne: 1, explication: "La permission vaut pour celui qui ne le peut pas : « إنْ لَمْ يُمْكِنْهُ الِاسْتِقْبَالُ »." },
+      { q: "Pourquoi al-Ḥaṭṭāb trouve-t-il que cette mention n'était pas indispensable ?", choix: ["Elle est fausse", "Elle ne concerne que les voyageurs", "Khalīl en a déjà parlé au chapitre de la qibla", "Elle contredit la Mudawwana"], bonne: 2, explication: "« قَدْ تَقَدَّمَ فِي فَصْلِ الِاسْتِقْبَالِ التَّنْبِيهُ عَلَيْهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "188" },
+    alertes: [
+      "Voir aussi sal-01-05-01a et sal-01-05-15 : la qibla dans la mêlée.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 394 (Shamela 21604, page 393) ; témoins : al-Kharashī (91/450) ; al-Mawwāq (21611/712–713) ; ʿUlaysh (21614/445) ; al-Dhakhīra (1717/822–823)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-10b",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 10,
+    titre: "Permis aussi : parler, si l'on en a besoin",
+    titre_ar: "وَكَلَامٌ",
+    objectif: "Savoir quand on peut parler en priant dans la mêlée.",
+    matn: "وَكَلَامٌ",
+    regle_pratique: "Au plus fort du danger, on peut parler en priant pour prévenir un compagnon ou lui donner un ordre utile, même beaucoup ; toute parole inutile reste interdite.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "La parole nécessaire n'interrompt pas la prière : « لَمْ يَقْطَعْ الْكَلَامُ صَلَاتَهُمْ » (la Mudawwana, par al-Mawwāq)."
+    },
+    explication: "D'ordinaire, parler exprès annule la prière. Dans la mêlée, se taire peut coûter une vie. Al-Dardīr donne la mesure : « وَكَلَامٌ احْتَاجَ لَهُ », une parole dont on a besoin. Il cite l'avertissement, تَحْذِير (tahdhîr), l'encouragement, l'ordre et la défense. La quantité ne compte pas : « وَلَوْ كَانَ كَثِيرًا إنْ احْتَاجَ لَهُ » (al-Dasūqī). C'est le besoin qui compte.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "S'ils ont besoin de parler, cela n'interrompt pas leur prière.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis si l'on en a besoin, « مِنْ تَحْذِيرٍ وَإِغْرَاءٍ وَأَمْرٍ وَنَهْيٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī : les vers que l'on scande et les cris de fierté ne sont admis que s'ils affaiblissent l'ennemi ; sinon, on n'en a pas besoin."
+    ],
+    divergences: [
+      "Point à comparer — hors du combat, parler pour sauver quelqu'un est obligatoire, mais annule la prière (fiche sal-01-09-42). Dans la mêlée, la parole nécessaire ne l'annule pas."
+    ],
+    exemple: "Pendant l'attaque, Idris prie à son poste. Il voit un homme se glisser derrière son voisin. Il crie : « Derrière toi ! », puis reprend sa récitation où il l'avait laissée. Sa prière continue.",
+    erreurs_frequentes: [
+      "Se taire devant un danger par peur d'annuler sa prière.",
+      "Bavarder parce que « tout est permis » dans la prière de la peur."
+    ],
+    termes: [
+      { ar: "تَحْذِير", translit: "tahdhîr", def: "Avertissement : prévenir quelqu'un d'un danger." }
+    ],
+    quiz: [
+      { q: "Quelle parole est permise à celui qui prie dans la mêlée ?", choix: ["Toute parole", "Celle dont il a besoin", "Aucune", "Un seul mot"], bonne: 1, explication: "« وَكَلَامٌ احْتَاجَ لَهُ »." },
+      { q: "Mise en situation : Idris prie à son poste et voit un homme surprendre son voisin. Il crie pour le prévenir. Sa prière ?", choix: ["Elle continue", "Elle est annulée", "Elle est à refaire dans le temps", "Elle devient surérogatoire"], bonne: 0, explication: "« لَمْ يَقْطَعْ الْكَلَامُ صَلَاتَهُمْ »." },
+      { q: "Et s'il doit parler beaucoup ?", choix: ["Sa prière est annulée au troisième mot", "Il doit la refaire", "C'est permis s'il en a besoin", "C'est permis au chef seulement"], bonne: 2, explication: "« وَلَوْ كَانَ كَثِيرًا إنْ احْتَاجَ لَهُ »." },
+      { q: "Quand les cris de fierté sont-ils admis, d'après al-ʿAdawī ?", choix: ["Toujours", "Jamais", "Après la prière seulement", "S'ils affaiblissent l'ennemi"], bonne: 3, explication: "« إنْ تَرَتَّبَ عَلَى ذَلِكَ تَوْهِينُ الْعَدُوِّ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "394" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 394 (Shamela 21604, page 393) ; témoins : al-Kharashī et al-ʿAdawī (91/450) ; al-Mawwāq (21611/713) ; ʿUlaysh (21614/445)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-11",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 11,
+    titre: "Permis aussi : garder un objet souillé",
+    titre_ar: "وَإِمْسَاكُ مُلَطَّخٍ",
+    objectif: "Savoir si l'on peut prier en gardant sur soi un objet taché de sang ou d'une autre impureté.",
+    matn: "وَإِمْسَاكُ مُلَطَّخٍ",
+    regle_pratique: "Au plus fort du danger, on peut prier en gardant à la main un objet souillé, de sang ou d'une autre impureté, si l'on en a besoin ; sinon, on le pose, selon l'avis retenu.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "On ne porte pas d'impureté sur soi pendant la prière. Mais on ne peut pas demander à celui qui se défend de lâcher ce qui le protège parce qu'il est مُلَطَّخ (moulattakh), souillé. Khalīl le permet sans poser de limite. Certains l'ont compris ainsi : que l'on en ait besoin ou non, car la situation est exceptionnelle. L'avis retenu demande un vrai besoin : « إلَّا إذَا كَانَ مُحْتَاجًا لَهُ » (al-Dasūqī, d'après al-ʿAdawī). Il en va du sang comme des autres impuretés, d'une arme comme de tout autre objet.",
+    aqwal: [
+      { auteur: "Al-ʿUmda (par al-Ḥaṭṭāb)", avis: "C'est permis, sauf s'ils peuvent s'en passer et ne craignent pas que l'ennemi le prenne.", statut: "non_precise" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "Nul n'est tenu de jeter son arme tachée de sang, sauf s'il peut s'en passer et ne craint rien pour elle.", statut: "non_precise" },
+      { auteur: "Al-Kharashī", avis: "D'après la lettre du texte de Khalīl, c'est permis, que l'on en ait besoin ou non.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : permis « إنْ اُحْتِيجَ لَهُ » (al-Dardīr) ; al-Dasūqī et ʿUlaysh disent que c'est l'avis retenu.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb ne donne qu'une citation, celle d'al-ʿUmda, qui limite la permission à ceux qui ne peuvent pas se passer de l'objet ou craignent de le perdre."
+    ],
+    divergences: [
+      "Point à comparer — al-ʿAdawī relève qu'al-Kharashī s'écarte ici d'Ibn Shās, et que d'autres commentateurs suivent Ibn Shās."
+    ],
+    exemple: "Blessé au bras, Nabil tient un bouclier taché de sang quand l'heure de la prière va passer. L'attaque continue : il prie en le gardant. Le lendemain, dans une pièce sûre, il le pose à côté de lui avant de prier.",
+    erreurs_frequentes: [
+      "Se dessaisir de ce qui protège parce qu'il est taché.",
+      "Garder sur soi un objet souillé dont on n'a pas besoin."
+    ],
+    termes: [
+      { ar: "مُلَطَّخ", translit: "moulattakh", def: "Souillé, taché ; ici, de sang ou d'une autre impureté." }
+    ],
+    quiz: [
+      { q: "Quand peut-on prier avec un objet souillé, selon l'avis retenu ?", choix: ["Toujours", "Jamais", "Si l'on en a besoin", "Si la tache est sèche"], bonne: 2, explication: "« إلَّا إذَا كَانَ مُحْتَاجًا لَهُ »." },
+      { q: "Mise en situation : Nabil prie au plus fort de l'attaque avec un bouclier taché de sang. Doit-il le lâcher ?", choix: ["Oui, tout de suite", "Non, il en a besoin", "Oui, pendant la prosternation", "Non, sauf si c'est du sang humain"], bonne: 1, explication: "« وَإِمْسَاكُ مُلَطَّخٍ »." },
+      { q: "La règle vaut-elle seulement pour le sang ?", choix: ["Oui", "Oui, et pour la boue", "Oui, si l'objet est une arme", "Non, pour toute impureté"], bonne: 3, explication: "« بِدَمٍ كَبِغَيْرِهِ »." },
+      { q: "Qui l'autorise même sans besoin ?", choix: ["Al-Kharashī", "Al-ʿAdawī", "Ibn Shās", "ʿUlaysh"], bonne: 0, explication: "« كَانَ فِي غَنِيَّةٍ عَنْهُ أَمْ لَا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "188" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 394 (Shamela 21604, page 393) ; témoins : al-Kharashī et al-ʿAdawī (91/450) ; al-Mawwāq (21611/713) ; ʿUlaysh (21614/445–446)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-213 */
+  /* FIN-UNITE-214 */
 ]);
