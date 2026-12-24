@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 47 — v47.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 47 — v47.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-21 (les funérailles).
@@ -8,7 +8,10 @@
            at-Tawḍīḥ (14442/623, 626, 628).
    v47.1 : unité 235 — sal-01-21-06b à -11, qui lave : fin des règles du conjoint, la famille, l'étranger, la proche parente (Mawāhib, t. 2,
            p. 211–212 ; al-Dardīr / al-Dasūqī, t. 1, p. 408–410) (2026-12-24) ; n° 1369 à 1372 ; témoins : al-Kharashī et al-ʿAdawī
-           (91/468–470), al-Mawwāq (21611/750–752), ʿUlaysh (21614/470–471), at-Tawḍīḥ (14442/626, 631–633). */
+           (91/468–470), al-Mawwāq (21611/750–752), ʿUlaysh (21614/470–471), at-Tawḍīḥ (14442/626, 631–633).
+   v47.2 : unité 236 — sal-01-21-12 à -16b, ablution sèche du défunt, blessés, qui lave une femme (Mawāhib, t. 2, p. 212 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 410–411) (2026-12-24) ; n° 1373 à 1378 ; témoins : al-Kharashī et al-ʿAdawī (91/470–471),
+           al-Mawwāq (21611/752–754), ʿUlaysh (21614/471–472), at-Tawḍīḥ (14442/630, 633–634). */
 App.data.ajouterFiches([
   /* Unité 234 — sal-01-21-01 à -06 : les funérailles (lavage et prière : statut ; comment laver ; le conjoint lave en premier) */
   {
@@ -827,6 +830,405 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 410 (Shamela 21604, page 409) ; témoins : al-Kharashī (91/470) ; al-Mawwāq (21611/752) ; ʿUlaysh (21614/471) ; at-Tawḍīḥ (14442/632)."
     ],
     verification: "verifie"
+  },
+  /* Unité 236 — sal-01-21-12 à -16b : les funérailles (ablution sèche du défunt, blessés, qui lave une femme) */
+  {
+    id: "sal-01-21-12",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 12,
+    titre: "S'il n'y a que des femmes étrangères : on lui fait l'ablution sèche jusqu'aux coudes",
+    titre_ar: "ثُمَّ يُمِّمَ لِمِرْفَقَيْهِ",
+    objectif: "Savoir que faire si un homme n'a près de lui que des femmes étrangères à sa famille.",
+    matn: "ثُمَّ يُمِّمَ لِمِرْفَقَيْهِ",
+    regle_pratique: "Si un homme meurt sans qu'il y ait ni homme, ni épouse, ni proche parente pour le laver, une femme présente lui fait l'ablution sèche : elle passe la terre sur son visage et sur ses mains jusqu'aux coudes.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Cette ablution sèche remplace le lavage ; aucune intention n'est exigée (al-ʿAdawī)."
+    },
+    explication: "On a cherché dans l'ordre : l'épouse, la famille, un autre homme, une proche parente. Personne. Il ne reste que des femmes qui auraient pu l'épouser. Elles ne le lavent pas, par pudeur. Mais le défunt ne reste pas sans rien : l'une d'elles lui fait le تَيَمُّم (tayammoum), l'ablution sèche. Le visage, puis les bras jusqu'au مِرْفَق (mirfaq), le coude. Pourquoi peut-elle toucher son visage, alors qu'elle ne l'aurait pas fait de son vivant ? À cause de la nécessité, et parce que la mort éloigne le désir. Puis on prie sur lui. Et si un homme arrive ? Avant le début de la prière, il lave le défunt. Après, il ne le lave plus.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "S'il n'y a pas de proche parente parmi elles, elles passent la terre sur son visage et ses bras jusqu'aux coudes.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (par al-Kharashī, al-Dardīr)", avis: "Jusqu'aux poignets seulement.", statut: "qawl" },
+      { auteur: "Saḥnūn (par al-Ḥaṭṭāb)", avis: "Si elles ont prié sur lui et qu'un homme arrive ensuite, il ne le lave pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « يُمِّمَ لِمِرْفَقَيْهِ لَا لِكُوعَيْهِ فَقَطْ كَمَا قِيلَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "C'est à cette occasion que l'on se demande si un non-musulman présent pourrait le laver : voir la fiche 10."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Dans un refuge de montagne, un randonneur meurt. Il n'y a là que quatre femmes qui ne le connaissaient pas. La route est coupée pour plusieurs jours. L'une d'elles lui passe la terre sur le visage et les bras. Elles allaient prier quand deux hommes arrivent : ils le lavent.",
+    erreurs_frequentes: [
+      "Laisser le défunt sans lavage ni ablution sèche.",
+      "Refaire le lavage alors que la prière est déjà commencée ou finie."
+    ],
+    termes: [
+      { ar: "تَيَمُّم", translit: "tayammoum", def: "Ablution sèche, faite avec la terre pure quand l'eau manque ou ne peut être utilisée." },
+      { ar: "مِرْفَق", translit: "mirfaq", def: "Coude : extrémité de l'os de l'avant-bras, à l'articulation avec le bras." }
+    ],
+    quiz: [
+      { q: "Un homme meurt entouré seulement de femmes sans lien avec lui. Que font-elles ?", choix: ["Le lavage complet", "Rien du tout", "Elles l'enterrent sans prière", "L'ablution sèche"], bonne: 3, explication: "« ثُمَّ يُمِّمَ لِمِرْفَقَيْهِ »." },
+      { q: "Jusqu'où passe-t-on la terre sur ses bras ?", choix: ["Jusqu'aux poignets", "Jusqu'aux coudes", "Jusqu'aux épaules", "Sur les doigts seulement"], bonne: 1, explication: "« لَا لِكُوعَيْهِ فَقَطْ » (al-Dardīr)." },
+      { q: "Mise en situation : l'ablution sèche est faite, la prière n'a pas commencé, et un homme arrive. Que fait-il ?", choix: ["Il lave le défunt", "Il dirige la prière sans le laver", "Il refait l'ablution sèche", "Il attend le lendemain"], bonne: 0, explication: "« فَإِنْ كَانَ مَجِيئُهُ قَبْلَ الدُّخُولِ فِي الصَّلَاةِ غَسَّلَهُ » (al-Dasūqī)." },
+      { q: "L'homme arrive alors que la prière est finie. Lave-t-il le défunt ?", choix: ["Oui, toujours", "Oui, puis on refait la prière", "Non", "Oui, s'il est de la famille"], bonne: 2, explication: "« إنْ صَلَّيْنَ عَلَيْهِ ثُمَّ قَدِمَ رَجُلٌ لَمْ يُغَسِّلْهُ » (Saḥnūn, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "212" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 410 (Shamela 21604, page 409) ; témoins : al-Kharashī et al-ʿAdawī (91/470–471) ; al-Mawwāq (21611/752) ; ʿUlaysh (21614/471)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-13",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 13,
+    titre: "De même s'il n'y a pas d'eau",
+    titre_ar: "كَعَدَمِ الْمَاءِ",
+    objectif: "Savoir que faire quand il n'y a pas d'eau pour laver le défunt.",
+    matn: "كَعَدَمِ الْمَاءِ",
+    regle_pratique: "Quand il n'y a pas assez d'eau pour laver un défunt, on lui fait l'ablution sèche, sur le visage et les bras jusqu'aux coudes ; si l'eau arrive avant la prière, on le lave.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'eau n'arrive qu'une fois la prière commencée, on ne le lave plus (al-Dasūqī)."
+    },
+    explication: "Un vivant qui n'a pas d'eau fait le تَيَمُّم (tayammoum), l'ablution sèche. Un défunt aussi : on la fait pour lui. Al-Kharashī y voit un appui pour une idée. La terre ne nettoie pas. Si l'on y a recours, c'est que le lavage n'est pas seulement une question de propreté, mais un acte d'adoration. Le moment décisif est le début de la prière. L'eau arrive avant : on lave. Elle arrive après : l'ablution sèche suffit. Et pour une femme ? Al-Ḥaṭṭāb précise : si des femmes ou de proches parents sont là, on va jusqu'aux coudes, comme pour un homme. Sinon, jusqu'aux poignets.",
+    aqwal: [
+      { auteur: "Aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "La femme aussi reçoit l'ablution sèche faute d'eau : jusqu'aux coudes si des femmes ou des proches parents sont là, sinon jusqu'aux poignets.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَيُيَمَّمُ لِمِرْفَقَيْهِ فَإِنْ وُجِدَ الْمَاءُ قَبْلَ الدُّخُولِ فِي الصَّلَاةِ غُسِّلَ وَإِلَّا فَلَا » (al-Dardīr).",
+    tarjih_hattab: "Il approuve la distinction d'aṭ-Ṭirāz pour la femme : « وَهُوَ ظَاهِرٌ ».",
+    tanbihat: [
+      "Il faut assez d'eau pour laver tout le corps ; une petite quantité ne change rien (ʿUlaysh : « الْكَافِي لِغُسْلِ الْمَيِّتِ »)."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Une caravane traverse le désert. Un voyageur meurt, et il ne reste que l'eau à boire. Ses compagnons lui font l'ablution sèche et se mettent en rang pour prier. À ce moment, un camion-citerne arrive. Ils s'arrêtent avant le premier takbīr et le lavent.",
+    erreurs_frequentes: [
+      "Prier sur le défunt sans l'avoir ni lavé ni purifié par la terre.",
+      "Recommencer après la prière parce que l'eau est enfin arrivée."
+    ],
+    termes: [
+      { ar: "تَيَمُّم", translit: "tayammoum", def: "Ablution sèche, faite avec la terre pure quand l'eau manque ou ne peut être utilisée." },
+      { ar: "تَعَبُّد", translit: "taʿabboud", def: "Pur culte : acte prescrit dont on ne saisit pas la cause, accompli par obéissance." }
+    ],
+    quiz: [
+      { q: "Il n'y a pas d'eau pour laver un défunt. Que fait-on ?", choix: ["L'ablution sèche", "On l'enterre sans rien", "On attend une semaine", "On le lave au lait"], bonne: 0, explication: "« كَعَدَمِ الْمَاءِ »." },
+      { q: "Mise en situation : l'eau arrive juste avant le début de la prière. Que fait-on ?", choix: ["On prie d'abord, on lave ensuite", "On refait l'ablution sèche", "On lave le défunt", "On garde l'eau pour boire"], bonne: 2, explication: "« غُسِّلَ » (al-Dardīr)." },
+      { q: "Que montre cette règle, selon al-Kharashī ?", choix: ["Que le corps du mort est impur", "Que l'eau est plus sainte que la terre", "Que la prière peut se faire sans lui", "Que ce lavage est un acte d'adoration"], bonne: 3, explication: "« بِأَنَّ الْغُسْلَ لِلتَّعَبُّدِ لَا لِلنَّظَافَةِ » (al-Kharashī)." },
+      { q: "Une femme meurt, il n'y a pas d'eau, mais sa sœur est là. Jusqu'où va l'ablution sèche ?", choix: ["Jusqu'aux poignets", "Jusqu'aux coudes", "Jusqu'aux épaules", "Sur le visage seulement"], bonne: 1, explication: "« فَإِنْ كَانَ مَعَهَا نِسَاءٌ أَوْ مَحَارِمُ يُمِّمَتْ إلَى الْمِرْفَقَيْنِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "212" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 410 (Shamela 21604, page 409) ; témoins : al-Kharashī et al-ʿAdawī (91/470) ; al-Mawwāq (21611/752) ; ʿUlaysh (21614/471)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-14",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 14,
+    titre: "De même si l'eau risque de détacher les chairs ou la peau",
+    titre_ar: "وَتَقْطِيعِ الْجَسَدِ وَتَزْلِيعِهِ",
+    objectif: "Savoir que faire quand l'eau abîmerait le corps.",
+    matn: "وَتَقْطِيعِ الْجَسَدِ وَتَزْلِيعِهِ",
+    regle_pratique: "Si l'on craint que l'eau ne détache les chairs ou la peau du défunt, on ne le lave pas : on lui fait l'ablution sèche, jusqu'aux coudes.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le laver est alors interdit (al-Dardīr, ʿUlaysh)."
+    },
+    explication: "Le corps d'un musulman se respecte aussi après la mort. Parfois, après une brûlure grave ou une longue attente, l'eau ferait plus de mal que de bien. Khalīl cite deux risques : que des chairs se séparent, et le تَزْلِيع (tazlîʿ), que la peau se détache. Dans ces cas, on renonce à l'eau, et le تَيَمُّم (tayammoum), l'ablution sèche, la remplace. Une simple idée en l'air ne suffit pas : il faut au moins un doute sérieux, et l'on s'en remet à ceux qui s'y connaissent (al-ʿAdawī). Et si le corps était déjà en morceaux ? C'est une autre question. Si on l'a tout entier, ou presque, on le lave, dit al-Ḥaṭṭāb.",
+    aqwal: [
+      { auteur: "Al-Ḥaṭṭāb, al-Dardīr, al-Kharashī", avis: "Il s'agit de la crainte que l'eau abîme le corps.", statut: "non_precise" },
+      { auteur: "Tatāʾī, approuvé par ar-Rammāṣī (par al-Dasūqī)", avis: "Il s'agit d'un corps déjà abîmé, et gravement ; sinon, Khalīl se répéterait dans la phrase suivante.", statut: "qawl" },
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Blessé ou varioleux dont on craint pour la peau : on verse l'eau doucement, autant que l'on peut, et l'on ne fait pas l'ablution sèche.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَيَحْرُمُ تَغْسِيلُهُ وَيُيَمَّمُ فِي الْحَالَتَيْنِ لِمِرْفَقَيْهِ » (al-Dardīr).",
+    tarjih_hattab: "Il comprend « crainte » et non « corps déjà coupé » ; ce dernier, s'il est réuni en tout ou en grande partie, est lavé et l'on prie sur lui.",
+    tanbihat: [
+      "Avant d'en venir à la terre, on essaie de verser l'eau sans frotter : c'est la fiche 14b."
+    ],
+    divergences: [
+      "Que veut dire Khalīl ? La crainte d'abîmer (al-Ḥaṭṭāb, al-Dardīr, al-Kharashī) ; un corps déjà gravement abîmé (Tatāʾī, ar-Rammāṣī).",
+      "Ibn ʿArafa note qu'Ibn Bashīr, pour qui l'on fait l'ablution sèche au corps en morceaux, s'écarte de ce que Mālik a dit (al-Mawwāq)."
+    ],
+    exemple: "Un homme meurt dans un incendie. Les personnes de l'institut médico-légal expliquent que sa peau ne supportera pas l'eau. La famille est peinée de ne pas pouvoir le laver. L'imam lui montre comment faire l'ablution sèche, qui en tient lieu, puis l'on prie sur lui.",
+    erreurs_frequentes: [
+      "S'obstiner à laver au risque d'abîmer le corps.",
+      "Renoncer à l'eau par simple appréhension, sans demander à ceux qui savent."
+    ],
+    termes: [
+      { ar: "تَزْلِيع", translit: "tazlîʿ", def: "Le fait que la peau se détache du corps." },
+      { ar: "تَيَمُّم", translit: "tayammoum", def: "Ablution sèche, faite avec la terre pure quand l'eau manque ou ne peut être utilisée." }
+    ],
+    quiz: [
+      { q: "L'eau risque de détacher la peau du défunt. Que fait-on ?", choix: ["Le lavage habituel", "Le lavage à l'eau très chaude", "L'ablution sèche", "Rien, et l'on ne prie pas"], bonne: 2, explication: "« وَتَقْطِيعِ الْجَسَدِ وَتَزْلِيعِهِ »." },
+      { q: "Mise en situation : une famille craint d'abîmer le corps, mais n'est sûre de rien. Que lui conseille-t-on ?", choix: ["De ne rien faire", "De tirer au sort", "De laver quand même", "De demander à ceux qui s'y connaissent"], bonne: 3, explication: "« وَيُرْجَعُ فِي خَوْفِ ذَلِكَ لِأَهْلِ الْمَعْرِفَةِ » (al-ʿAdawī)." },
+      { q: "Laver un corps que l'eau abîmerait est-il permis ?", choix: ["Non, c'est interdit", "Oui, c'est mieux", "Oui, si la famille le veut", "Oui, une seule fois"], bonne: 0, explication: "« فَيَحْرُمُ تَغْسِيلُهُ » (al-Dardīr)." },
+      { q: "Un corps a été retrouvé en morceaux, mais presque entier. Que dit al-Ḥaṭṭāb ?", choix: ["On l'enterre sans rien faire", "On le lave et l'on prie sur lui", "On prie sans le laver", "On ne lave que la tête"], bonne: 1, explication: "« إذَا اجْتَمَعَ كُلُّهُ أَوْ جُلُّهُ غُسِّلَ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "212" },
+    alertes: [
+      "Statut : al-Dardīr suit la première lecture sans la dire « rājiḥ » ; ar-Rammāṣī défend l'autre.",
+      "Le corps dont il manque la plus grande partie est traité dans la fiche 92c.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 410 (Shamela 21604, page 409) ; témoins : al-Kharashī et al-ʿAdawī (91/470) ; al-Mawwāq (21611/752–753) ; ʿUlaysh (21614/471)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-14b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 14,
+    titre: "Le blessé ou le varioleux : on verse seulement l'eau, si la peau ne risque rien",
+    titre_ar: "وَصُبَّ عَلَى مَجْرُوحٍ أَمْكَنَ مَاءٌ كَمَجْدُورٍ إنْ لَمْ يُخَفْ تَزَلُّعُهُ",
+    objectif: "Savoir laver un défunt blessé ou malade de la peau.",
+    matn: "وَصُبَّ عَلَى مَجْرُوحٍ أَمْكَنَ مَاءٌ كَمَجْدُورٍ إنْ لَمْ يُخَفْ تَزَلُّعُهُ",
+    regle_pratique: "Pour un défunt couvert de blessures ou de boutons, on verse l'eau sur lui sans frotter, si cela n'abîme pas sa peau ; si même cela l'abîmerait, on fait l'ablution sèche.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Frotter n'est alors plus demandé (ʿUlaysh)."
+    },
+    explication: "Entre le lavage complet et la terre, il y a une étape. Al-Kharashī donne trois degrés. Un : on peut laver normalement, et l'on lave. Deux : on ne peut pas frotter, mais on peut verser ; on verse l'eau, doucement. Trois : même l'eau versée abîmerait la peau ; on fait l'ablution sèche. Khalīl prend l'exemple du مَجْدُور (majdoûr), le malade de la variole, dont la peau se couvre de boutons remplis de liquide. Al-Kharashī ajoute les plaies, la rougeole, et celui qui a été écrasé sous un mur. Mālik résume : on verse l'eau avec douceur, « autant que l'on peut ».",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Sur le blessé ou le varioleux, on verse l'eau doucement, selon ses moyens.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, d'après Mālik (par al-Mawwāq, at-Tawḍīḥ)", avis: "Le varioleux, celui qui est couvert de plaies ou dont la peau se détache au toucher : on verse l'eau avec douceur.", statut: "non_precise" },
+      { auteur: "Mālik, dans al-Majmūʿa (par al-Mawwāq)", avis: "Celui qui a été écrasé sous un éboulement est lavé, tant que son état n'est pas trop grave.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَيُصَبُّ الْمَاءُ عَلَيْهِ إنْ لَمْ يُخَفْ تَزَلُّعُهُ » ; sinon, « يُمِّمَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Khalīl dit deux fois la même condition, « si c'est possible » et « si l'on ne craint pas pour la peau » ; la première suffisait (al-Dardīr, al-ʿAdawī)."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī et ʿUlaysh donnent les mêmes degrés. La Mudawwana, citée par al-Mawwāq, ne parle que de l'eau versée et écarte l'ablution sèche (fiche 14)."
+    ],
+    exemple: "Moussa est mort après un accident, couvert d'éraflures profondes. Son frère n'ose pas le frotter. On prend un pichet et l'on fait couler l'eau lentement, de la tête aux pieds, sans éponge. La peau tient : c'est suffisant.",
+    erreurs_frequentes: [
+      "Passer directement à l'ablution sèche alors que l'on pourrait verser l'eau.",
+      "Frotter les plaies."
+    ],
+    termes: [
+      { ar: "مَجْدُور", translit: "majdoûr", def: "Atteint de variole." },
+      { ar: "جُرْح", translit: "jourh", def: "Blessure, plaie ; avec ḍamma, l'endroit blessé (c'est lui qu'on essuie)." }
+    ],
+    quiz: [
+      { q: "Un défunt est couvert de plaies ; l'eau versée ne l'abîme pas, mais frotter l'abîmerait. Que fait-on ?", choix: ["On frotte doucement", "On fait l'ablution sèche", "On ne fait rien", "On verse l'eau sans frotter"], bonne: 3, explication: "« وَيَسْقُطُ الدَّلْكُ » (ʿUlaysh)." },
+      { q: "Que fait-on si même l'eau versée abîmerait sa peau ?", choix: ["L'ablution sèche", "On verse quand même", "On enduit le corps d'huile", "On l'enterre sans prière"], bonne: 0, explication: "« فَإِنْ لَمْ يُمْكِنْ بِأَنْ خِيفَ مَا ذُكِرَ يُمِّمَ » (al-Dardīr)." },
+      { q: "Que veut dire « مَجْدُور » ?", choix: ["Mort noyé", "Mort de vieillesse", "Malade de la variole", "Tué au combat"], bonne: 2, explication: "« أَيْ مَيِّتٍ بِالْجُدَرِيِّ » (ʿUlaysh)." },
+      { q: "Mise en situation : on lave Moussa, dont la peau est très éraflée mais supporte l'eau. Son frère propose l'ablution sèche. Que répondez-vous ?", choix: ["Oui, c'est plus simple", "Non, versons l'eau : elle est possible", "Oui, dès qu'il y a une plaie", "Non, frottons comme d'habitude"], bonne: 1, explication: "« إنْ أَمْكَنَ » : l'eau d'abord, si elle est possible (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "212" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "Texte : at-Tawḍīḥ (14442/634) porte « والمجرور » ; lu « والمجدور », le varioleux, d'après al-Mawwāq (n° 1373).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 410 (Shamela 21604, page 409) ; témoins : al-Kharashī et al-ʿAdawī (91/470–471) ; al-Mawwāq (21611/752–753) ; ʿUlaysh (21614/471–472) ; at-Tawḍīḥ (14442/634)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-14c",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 14,
+    titre: "Une femme est lavée par sa plus proche parente, puis par une étrangère",
+    titre_ar: "وَالْمَرْأَةَ أَقْرَبُ امْرَأَةٍ ثُمَّ أَجْنَبِيَّةٌ",
+    objectif: "Savoir qui lave une femme.",
+    matn: "وَالْمَرْأَةَ أَقْرَبُ امْرَأَةٍ ثُمَّ أَجْنَبِيَّةٌ",
+    regle_pratique: "Si son mari ne la lave pas, une femme est lavée par sa plus proche parente : sa fille d'abord, puis la fille de son fils, sa mère, sa sœur, la fille de son frère, sa grand-mère, sa tante paternelle, sa cousine ; à défaut, par une autre femme.",
+    qualification: {
+      hukm: "fard",
+      nature: "autre",
+      effet_si_omis: "Si aucune femme n'est là, un proche parent s'en charge (fiche 16)."
+    },
+    explication: "C'est l'ordre des hommes, transposé. Al-Lakhmī le dit : la fille tient la place du fils, la fille du fils celle du petit-fils. Vient ensuite la mère, avant les sœurs. La sœur de même père et de même mère passe avant la sœur de père. Le mari, lui, garde la première place s'il veut laver lui-même (fiche 03). Si aucune parente ne peut le faire, on s'adresse à une أَجْنَبِيَّة (ajnabiyya), une femme sans parenté avec elle : une voisine, une amie, une femme habituée à ce lavage. Quelle que soit celle qui lave, la pudeur reste due : du nombril aux genoux, le corps est couvert, et l'on ne touche ces parties qu'avec un tissu sur la main.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "La première est sa fille, puis la fille de son fils, au rang des hommes.", statut: "non_precise" },
+      { auteur: "Al-Māzirī (par al-Mawwāq, at-Tawḍīḥ)", avis: "Il ressort de l'école qu'une femme en lave une autre en la couvrant du nombril aux genoux.", statut: "non_precise" },
+      { auteur: "Saḥnūn, d'après ce qu'il dit du bain public (par at-Tawḍīḥ)", avis: "On couvrirait tout son corps.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بِنْتٌ فَبِنْتُ ابْنٍ فَأُمٌّ فَأُخْتٌ فَبِنْتُ أَخٍ فَجَدَّةٌ … وَتُقَدَّمُ الشَّقِيقَةُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Une femme juive ou chrétienne peut laver une musulmane en présence d'un musulman (al-Kharashī) ; al-Dasūqī précise : s'il est étranger à la défunte, il lui indique les gestes, il n'assiste pas au lavage.",
+      "Khalīl dit dans at-Tawḍīḥ que la fille du fils passe avant la fille de la fille."
+    ],
+    divergences: [
+      "La femme étrangère peut-elle toucher les parties intimes ? Az-Zurqānī le permet sans tissu ; al-Dasūqī juge cela faux : si le regard est interdit, le toucher l'est davantage."
+    ],
+    exemple: "Khadija meurt, veuve. Elle laisse deux filles, sa mère et une sœur. Ce sont ses filles qui passent en premier. L'aînée lave, la cadette verse l'eau, et leur grand-mère les guide.",
+    erreurs_frequentes: [
+      "Croire que la mère passe avant la fille.",
+      "Découvrir entièrement la défunte parce qu'il n'y a que des femmes."
+    ],
+    termes: [
+      { ar: "أَجْنَبِيَّة", translit: "ajnabiyya", def: "Femme étrangère : sans lien de parenté avec la personne dont on parle." },
+      { ar: "عَوْرَة", translit: "ʿawra", def: "Parties du corps qu'on doit couvrir ; les découvrir devant autrui est interdit." }
+    ],
+    quiz: [
+      { q: "Une veuve laisse une fille, une mère et une sœur. Qui passe en premier pour la laver ?", choix: ["Sa mère", "Sa sœur", "Sa fille", "La plus âgée"], bonne: 2, explication: "« بِنْتٌ فَبِنْتُ ابْنٍ فَأُمٌّ » (al-Dardīr)." },
+      { q: "Aucune parente n'est là, mais une voisine peut laver. Un frère de la défunte est présent aussi. Qui lave ?", choix: ["Le frère", "La voisine", "Personne", "Ils tirent au sort"], bonne: 1, explication: "« ثُمَّ أَجْنَبِيَّةٌ », puis seulement le proche parent." },
+      { q: "Que couvre-t-on, quand une femme en lave une autre ?", choix: ["Rien, elles sont entre femmes", "Le visage", "Les cheveux seulement", "Du nombril aux genoux"], bonne: 3, explication: "« مِنْ السُّرَّةِ إلَى الرُّكْبَةِ » (al-Māzirī, par al-Mawwāq)." },
+      { q: "Mise en situation : le mari de la défunte est là et veut la laver lui-même. Sa fille aussi. Qui passe en premier ?", choix: ["Le mari", "La fille", "La belle-mère", "L'imam"], bonne: 0, explication: "Le mari passe avant la famille (fiche 03) ; la parente vient s'il n'y en a pas, « إنْ لَمْ يَكُنْ لَهَا زَوْجٌ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "212" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr, al-Dasūqī et les témoins.",
+      "Qualification : « fard » est celle du lavage lui-même (fiche 01).",
+      "Texte : al-Dardīr (21604/409) porte « فَعَمَّةُ عَمٍّ » ; lu « فَعَمَّةٌ فَبِنْتُ عَمٍّ », la tante puis la cousine, d'après al-Kharashī et ʿUlaysh (n° 1374).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 410 (Shamela 21604, page 409) ; témoins : al-Kharashī (91/471) ; al-Mawwāq (21611/753–754) ; ʿUlaysh (21614/472) ; at-Tawḍīḥ (14442/630, 633–634)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-15",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 15,
+    titre: "On enroule ses cheveux, sans les tresser",
+    titre_ar: "وَلُفَّ شَعْرُهَا وَلَا يُضَفَّرُ",
+    objectif: "Savoir que faire des cheveux d'une défunte.",
+    matn: "وَلُفَّ شَعْرُهَا وَلَا يُضَفَّرُ",
+    regle_pratique: "On peut enrouler les cheveux de la défunte autour de sa tête ; les tresser n'est pas obligatoire, mais c'est recommandé, en trois tresses que l'on place derrière elle.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Ne pas les tresser n'a pas de conséquence : ce n'est pas une obligation."
+    },
+    explication: "Khalīl écrit : on enroule ses cheveux, sans les tresser. Pris à la lettre, il semble écarter la tresse, ضَفْر (dafr). Il reprend une réponse d'Ibn al-Qāsim : « La tresse, je ne la connais pas. » Que voulait-il dire ? Ibn Rushd l'explique : il ne la connaît pas comme une obligation ; mais c'est une belle chose. La preuve est un hadith. Une fille du Prophète ﷺ mourut. Oumm ʿAṭiyya, qui l'a lavée avec d'autres femmes, raconte : nous avons fait trois tresses, l'une devant et deux sur les côtés, et nous les avons posées derrière elle. L'avis retenu est donc que tresser est recommandé. Si l'on ne tresse pas, on enroule les cheveux sur la tête, comme un turban.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb, al-Kharashī)", avis: "Que l'on fasse comme l'on veut pour les cheveux ; « la tresse, je ne la connais pas ».", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Il veut dire : comme une obligation. Tresser est bien.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par ʿUlaysh, at-Tawḍīḥ)", avis: "Pas de mal à les tresser.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé contre la lettre du texte de Khalīl : « الْمُعْتَمَدُ أَنَّهُ يُنْدَبُ ضَفْرُهُ » (al-Dardīr).",
+    tarjih_hattab: "Il explique le mot d'Ibn al-Qāsim par celui d'Ibn Rushd, « حَسَنٌ مِنْ الْفِعْلِ », et ajoute que c'est aussi l'avis d'Ibn Ḥabīb.",
+    tanbihat: [
+      "Certains accordent Khalīl avec l'avis retenu : il voudrait dire « on ne les tresse pas obligatoirement » (al-Dasūqī, al-ʿAdawī).",
+      "On rapporte : on fait pour le défunt ce que l'on fait pour les mariés, sauf qu'on ne le rase pas et qu'on ne l'épile pas (al-Kharashī, al-Mawwāq)."
+    ],
+    divergences: [
+      "Khalīl : ne pas tresser. Al-Dardīr, al-Dasūqī et al-ʿAdawī : tresser est recommandé."
+    ],
+    exemple: "On vient de laver Salima, qui avait de longs cheveux. Sa cousine les démêle doucement, fait une tresse avec ceux de devant et une de chaque côté, puis les pose dans son dos. Une voisine croyait que c'était interdit : on lui raconte ce que fit Oumm ʿAṭiyya.",
+    erreurs_frequentes: [
+      "Dire que tresser les cheveux d'une défunte est interdit.",
+      "Couper les cheveux pour simplifier le lavage : voir la fiche 80."
+    ],
+    termes: [
+      { ar: "ضَفْر", translit: "dafr", def: "Tressage des cheveux, tresse." },
+      { ar: "شَعْر", translit: "chaʿr", def: "Poil, crin, cheveu : le mot le plus général, pour l'humain comme pour les animaux." }
+    ],
+    quiz: [
+      { q: "Tresser les cheveux d'une défunte est-il recommandé, selon l'avis retenu ?", choix: ["Non, c'est interdit", "Oui", "Non, c'est obligatoire", "Oui, mais seulement si elle est jeune"], bonne: 1, explication: "« الْمُعْتَمَدُ أَنَّهُ يُنْدَبُ ضَفْرُهُ » (al-Dardīr)." },
+      { q: "Combien de tresses Oumm ʿAṭiyya raconte-t-elle avoir faites ?", choix: ["Trois", "Une", "Deux", "Sept"], bonne: 0, explication: "« ثَلَاثَ ضَفَائِرَ » (par al-Kharashī)." },
+      { q: "Que voulait dire Ibn al-Qāsim par « je ne connais pas la tresse » ?", choix: ["Qu'elle est interdite", "Qu'il ne savait pas tresser", "Que ce n'est pas une obligation", "Que les cheveux doivent être coupés"], bonne: 2, explication: "« لَا يُعْرَفُ مِنْ الْأَمْرِ الْوَاجِبِ » (Ibn Rushd, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : les femmes qui lavent Salima ne savent pas tresser. Que peuvent-elles faire ?", choix: ["Les couper", "Arrêter le lavage", "Les brûler", "Enrouler ses cheveux sur sa tête"], bonne: 3, explication: "« أُدِيرَ عَلَى رَأْسِهَا كَالْعِمَامَةِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "212" },
+    alertes: [
+      "Le « ص » porte « وَلَا يُضَفَّرُ » seulement ; « وَلُفَّ شَعْرُهَا » est complété d'après al-Dardīr.",
+      "Qualification : « mandub » suit l'avis retenu, et non la lettre du matn.",
+      "Texte : al-Mawwāq (21611/753) porte « نَاصِيَتَهَا وَقَرْنَاهَا » ; lu « وَقَرْنَيْهَا », les deux côtés de la tête, d'après al-Kharashī et ʿUlaysh (n° 1375).",
+      "Texte : al-Mawwāq (21611/753) porte « مَا يُصْنَعُ بِالْمَيِّتِ يُصْنَعُ بِالْعَرُوسِ », sens renversé ; lu « يُصْنَعُ بِالْمَيِّتِ مَا يُصْنَعُ بِالْعَرُوسِ » d'après al-Kharashī (n° 1376).",
+      "Texte : at-Tawḍīḥ (14442/630) porte « الظفر » et « بظفره », l'ongle ; lu « الضفر » et « بضفره », la tresse, d'après la suite de la phrase et les autres textes (n° 1377).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 410–411 (Shamela 21604, pages 409–410) ; témoins : al-Kharashī et al-ʿAdawī (91/471) ; al-Mawwāq (21611/753) ; ʿUlaysh (21614/472) ; at-Tawḍīḥ (14442/630)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-16",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 16,
+    titre: "Puis par un proche parent, à travers un tissu",
+    titre_ar: "ثُمَّ مَحْرَمٌ فَوْقَ ثَوْبٍ",
+    objectif: "Savoir comment un proche parent lave une femme quand aucune femme n'est là.",
+    matn: "ثُمَّ مَحْرَمٌ فَوْقَ ثَوْبٍ",
+    regle_pratique: "S'il n'y a aucune femme pour laver une défunte, un homme de sa proche famille, qu'elle n'aurait jamais pu épouser, la lave sans la voir ni la toucher à nu : un tissu les sépare et il porte un tissu épais sur les mains.",
+    qualification: {
+      hukm: "fard",
+      nature: "autre",
+      effet_si_omis: "S'il n'y a pas non plus de proche parent, on fait l'ablution sèche (fiche 16b)."
+    },
+    explication: "Une femme meurt loin des siens, et il n'y a que des hommes. Y a-t-il parmi eux un مَحْرَم (maḥram), son père, son fils, son frère, un frère de lait, son gendre ? Il la lave. Mais bien plus discrètement qu'une femme ne laverait un homme de sa famille (fiche 11). Khalīl dit « par-dessus un tissu ». Al-Dardīr décrit : on suspend une étoffe entre elle et lui, du plafond vers le bas, pour qu'il ne la voie pas. Il enroule un linge épais autour de ses mains et passe l'eau dessous. ʿUlaysh accepte aussi une étoffe étendue sur elle. Les commentateurs notent que le mot juste serait « derrière un tissu ».",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "S'il y a parmi les hommes un proche parent, il la lave par-dessus un tissu.", statut: "non_precise" },
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "Il ne touche pas son corps de sa main.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَيَلُفُّ عَلَى يَدَيْهِ خِرْقَةً غَلِيظَةً لِئَلَّا يُبَاشِرَ جَسَدَهَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le lien peut être de sang, de lait ou d'alliance (al-Dardīr, al-Dasūqī)."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Sur un chantier isolé, la mère de Rayan meurt pendant sa visite. Il n'y a là que des hommes. Rayan suspend un drap au-dessus de la table, met des gants épais et lave sa mère en passant les mains sous le drap, sans regarder.",
+    erreurs_frequentes: [
+      "Appeler des hommes étrangers à la famille pour aider à la laver.",
+      "Croire qu'un fils peut laver sa mère à découvert, comme un homme laverait un homme."
+    ],
+    termes: [
+      { ar: "مَحْرَم", translit: "maḥram", def: "Proche parente qu'on ne peut jamais épouser, par la parenté, l'alliance ou le lait." },
+      { ar: "حَائِل", translit: "hâ'il", def: "Écran, ce qui s'interpose entre deux choses." },
+      { ar: "رَضَاع", translit: "radâʿ", def: "L'allaitement, qui crée une parenté interdite au mariage." }
+    ],
+    quiz: [
+      { q: "Quand un homme de la proche famille lave-t-il une défunte ?", choix: ["Quand aucune femme ne peut le faire", "Dès qu'il est présent", "Quand elle est âgée", "Jamais"], bonne: 0, explication: "« ثُمَّ مَحْرَمٌ », après la femme étrangère." },
+      { q: "Que porte-t-il sur les mains ?", choix: ["Rien", "Du henné", "Un anneau", "Un tissu épais"], bonne: 3, explication: "« خِرْقَةً غَلِيظَةً » (al-Dardīr)." },
+      { q: "Mise en situation : une femme meurt, et son frère est là ainsi qu'une voisine. Qui la lave ?", choix: ["Le frère", "La voisine", "Les deux ensemble", "Aucun des deux"], bonne: 1, explication: "La femme étrangère passe avant le proche parent : « ثُمَّ أَجْنَبِيَّةٌ … ثُمَّ مَحْرَمٌ »." },
+      { q: "À quoi sert l'étoffe suspendue ?", choix: ["À garder l'eau chaude", "À arrêter le vent", "À l'empêcher de voir la défunte", "À sécher le corps"], bonne: 2, explication: "« يَمْنَعُ النَّظَرَ إلَيْهَا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "212" },
+    alertes: [
+      "Qualification : « fard » est celle du lavage lui-même (fiche 01).",
+      "« فَوْقَ ثَوْبٍ » : al-Dasūqī et al-ʿAdawī lisent « derrière un tissu », car ses mains passent dessous.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 411 (Shamela 21604, page 410) ; témoins : al-Kharashī et al-ʿAdawī (91/471) ; al-Mawwāq (21611/753) ; ʿUlaysh (21614/472)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-16b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 16,
+    titre: "Puis, faute de mieux, on lui fait l'ablution sèche jusqu'aux poignets",
+    titre_ar: "ثُمَّ يُمِّمَتْ لِكُوعَيْهَا",
+    objectif: "Savoir que faire si une femme n'a près d'elle que des hommes étrangers à sa famille.",
+    matn: "ثُمَّ يُمِّمَتْ لِكُوعَيْهَا",
+    regle_pratique: "Si une femme meurt sans qu'il y ait ni femme ni proche parent, un homme présent lui fait l'ablution sèche : le visage et les mains, jusqu'aux poignets seulement.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Cette ablution sèche remplace le lavage ; on prie ensuite sur elle (fiche 01b)."
+    },
+    explication: "C'est la situation de la fiche 12, dans l'autre sens. Pas de femme, pas de mari, pas de père ni de frère. Un seul des hommes présents passe la terre sur son visage et sur ses mains. Il s'arrête au كُوع (kouʿ), l'os du poignet. Pourquoi pas jusqu'aux coudes, comme pour un homme ? Al-Kharashī répond que l'attrait est plus fort dans ce sens que dans l'autre : on limite donc davantage le contact. Et comment peut-il lui toucher le visage, alors que c'était interdit de son vivant ? Par nécessité, et parce que la mort affaiblit le désir, dit al-Dardīr.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "S'il n'y a pas de proche parent, on passe la terre sur son visage et sur ses mains jusqu'aux poignets.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « يَمَّمَهَا وَاحِدٌ مِنْهُمْ لِكُوعَيْهَا فَقَطْ وَجَازَ مَسُّهَا لِلضَّرُورَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui doit faire l'ablution sèche pour prier sur elle attend que celle de la défunte soit finie : c'est alors que commence le temps de cette prière (al-ʿAdawī, d'après az-Zurqānī)."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī et ʿUlaysh donnent la même règle. Al-Kharashī s'interroge sur le contact des mains ; al-ʿAdawī rapporte la réponse d'az-Zurqānī, la même que celle d'al-Dardīr."
+    ],
+    exemple: "Un groupe d'ouvriers trouve une voyageuse morte de froid près d'un col fermé par la neige. Aucune femme ne peut les rejoindre avant longtemps. Le plus âgé lui passe la terre sur le visage et les mains, jusqu'aux poignets. Puis ils prient sur elle.",
+    erreurs_frequentes: [
+      "Laver une femme à laquelle on n'est pas apparenté, même avec un tissu.",
+      "Aller jusqu'aux coudes, comme pour un homme."
+    ],
+    termes: [
+      { ar: "تَيَمُّم", translit: "tayammoum", def: "Ablution sèche, faite avec la terre pure quand l'eau manque ou ne peut être utilisée." },
+      { ar: "كُوع", translit: "kouʿ", def: "Tête de l'os de l'avant-bras du côté du pouce, au poignet." }
+    ],
+    quiz: [
+      { q: "Une femme meurt entourée d'hommes sans lien avec elle. Que fait-on ?", choix: ["Le lavage complet", "L'ablution sèche, faite par l'un d'eux", "Rien, et l'on ne prie pas", "Le lavage par le plus âgé"], bonne: 1, explication: "« ثُمَّ يُمِّمَتْ لِكُوعَيْهَا »." },
+      { q: "Jusqu'où va cette ablution sèche ?", choix: ["Jusqu'aux coudes", "Jusqu'aux épaules", "Sur le visage seulement", "Jusqu'aux poignets"], bonne: 3, explication: "« لِكُوعَيْهَا فَقَطْ » (al-Dardīr)." },
+      { q: "Et pour un homme qui n'a près de lui que des femmes étrangères ?", choix: ["Jusqu'aux poignets", "Jusqu'aux genoux", "Jusqu'aux coudes", "On le lave entièrement"], bonne: 2, explication: "« وَإِنَّمَا يُمِّمَ الرَّجُلُ لِمَرْفِقَيْهِ وَالْمَرْأَةُ لِكُوعَيْهَا » (al-Kharashī)." },
+      { q: "Mise en situation : parmi les hommes présents se trouve le frère de la défunte. Fait-on l'ablution sèche ?", choix: ["Non, son frère la lave derrière un tissu", "Oui, car il n'y a pas de femme", "Oui, mais jusqu'aux coudes", "Non, on l'enterre sans rien"], bonne: 0, explication: "Le proche parent passe avant : voir la fiche 16." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "212" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 411 (Shamela 21604, page 410) ; témoins : al-Kharashī et al-ʿAdawī (91/471) ; al-Mawwāq (21611/753) ; ʿUlaysh (21614/472)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-235 */
+  /* FIN-UNITE-236 */
 ]);
