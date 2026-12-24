@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 44 — v44.3
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 44 — v44.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : fin du faṣl sal-01-17 (la prière de la peur) et début du faṣl sal-01-18 (la prière des deux fêtes).
@@ -14,7 +14,8 @@
            al-Mawwāq (21611/719–721), ʿUlaysh (21614/450–451), at-Tawḍīḥ (14442/579–582).
    v44.3 : unité 219 — sal-01-18-13 à -20, la prière des deux fêtes : ce qui est recommandé la nuit et le jour de la fête (Mawāhib, t. 2,
            p. 193–195 ; al-Dardīr / al-Dasūqī, t. 1, p. 398–399) (2026-12-24) ; n° 1312 à 1315 ; témoins : al-Kharashī et al-ʿAdawī
-           (91/455–456), al-Mawwāq (21611/721–723), ʿUlaysh (21614/452–453), at-Tawḍīḥ (14442/585). */
+           (91/455–456), al-Mawwāq (21611/721–723), ʿUlaysh (21614/452–453), at-Tawḍīḥ (14442/585).
+   v44.4 : unité 221 — fiche sal-01-18-02 : mention de Mouzdalifa retirée (explication et définition), absente des textes lus. */
 App.data.ajouterFiches([
   /* Unité 215 — sal-01-17-12 à -13 et synthèse : la fin du danger, l'oubli de l'imam, une rakʿa par groupe */
   {
@@ -390,7 +391,7 @@ App.data.ajouterFiches([
       nature: "autre",
       effet_si_omis: "Le passage ne précise pas d'effet."
     },
-    explication: "La règle suit celle du vendredi. Est concerné l'homme qui habite la localité, ou à un فَرْسَخ (farsakh) au plus, trois milles, et qui n'a pas d'excuse. Pour les autres, al-Ḥaṭṭāb résume : « يُسْتَحَبُّ لَهُمْ إقَامَتُهَا », il leur est recommandé de la faire. Le pèlerin est à part. Le jour du sacrifice, il a fait halte à الْمَشْعَرُ الْحَرَامُ (al-machʿarou l-harâm), à Mouzdalifa : cette halte lui en tient lieu. Les habitants de Minā qui ne font pas le pèlerinage ne la font pas en groupe non plus, pour que les pèlerins ne soient pas tentés de les suivre. Chacun peut la faire seul (al-Dasūqī). Tout cela vaut pour la fête du sacrifice, non pour l'autre.",
+    explication: "La règle suit celle du vendredi. Est concerné l'homme qui habite la localité, ou à un فَرْسَخ (farsakh) au plus, trois milles, et qui n'a pas d'excuse. Pour les autres, al-Ḥaṭṭāb résume : « يُسْتَحَبُّ لَهُمْ إقَامَتُهَا », il leur est recommandé de la faire. Le pèlerin est à part. Le jour du sacrifice, il a fait halte à الْمَشْعَرُ الْحَرَامُ (al-machʿarou l-harâm) : cette halte lui en tient lieu. Les habitants de Minā qui ne font pas le pèlerinage ne la font pas en groupe non plus, pour que les pèlerins ne soient pas tentés de les suivre. Chacun peut la faire seul (al-Dasūqī). Tout cela vaut pour la fête du sacrifice, non pour l'autre.",
     aqwal: [
       { auteur: "Mālik (par al-Ḥaṭṭāb)", avis: "Les gens de La Mecque font la prière de la fête, non ceux de Minā.", statut: "non_precise" },
       { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Les habitants de Minā qui ne font pas le pèlerinage ne la font pas en groupe ; seul, il n'y voit pas de mal.", statut: "non_precise" }
@@ -411,7 +412,7 @@ App.data.ajouterFiches([
     ],
     termes: [
       { ar: "فَرْسَخ", translit: "farsakh", def: "Parasange : mesure de distance de trois milles." },
-      { ar: "الْمَشْعَرُ الْحَرَامُ", translit: "al-machʿarou l-harâm", def: "Lieu de Mouzdalifa où le pèlerin fait halte le matin du jour du sacrifice." }
+      { ar: "الْمَشْعَرُ الْحَرَامُ", translit: "al-machʿarou l-harâm", def: "Lieu où le pèlerin fait halte le jour du sacrifice." }
     ],
     quiz: [
       { q: "Pour qui la prière de la fête est-elle une sunna ?", choix: ["Pour tous, sans exception", "Pour celui qui est tenu à la prière du vendredi", "Pour l'imam seulement", "Pour le voyageur"], bonne: 1, explication: "« لِمَأْمُورِ الْجُمُعَةِ »." },

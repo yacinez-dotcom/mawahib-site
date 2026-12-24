@@ -1,11 +1,15 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 45 — v45.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 45 — v45.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-18 (la prière des deux fêtes).
    v45.0 : unité 220 — sal-01-18-21 à -23c, le takbīr en chemin, le lieu, la manière de prier (Mawāhib, t. 2, p. 195–196 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 399–400) (2026-12-24) ; nouvelle partie : sal-01-p44.js est figé à ≈ 158 Ko ; n° 1316 à 1321 ;
            témoins : al-Kharashī et al-ʿAdawī (91/456–458), al-Mawwāq (21611/724–725), ʿUlaysh (21614/453–455),
-           at-Tawḍīḥ (14442/579, 583–587). */
+           at-Tawḍīḥ (14442/579, 583–587).
+   v45.1 : unité 221 — sal-01-18-23d à -26, les deux sermons ; celui qui n'est pas tenu à cette prière ou l'a manquée (Mawāhib, t. 2,
+           p. 196–198 ; al-Dardīr / al-Dasūqī, t. 1, p. 400–401) (2026-12-24) ; n° 1322 à 1326 ; témoins : al-Kharashī et al-ʿAdawī
+           (91/458), al-Mawwāq (21611/725–728), ʿUlaysh (21614/455–456), at-Tawḍīḥ (14442/583–584) ; définition d'al-Mashʿar al-ḥarām
+           ramenée à ce que portent les textes lus (fiche 21b). */
 App.data.ajouterFiches([
   /* Unité 220 — sal-01-18-21 à -23c : la prière des deux fêtes (takbīr en chemin, lieu, manière de prier) */
   {
@@ -95,7 +99,7 @@ App.data.ajouterFiches([
     termes: [
       { ar: "إِسْفَار", translit: "isfâr", def: "Clarté de l'aube, quand le jour commence à paraître." },
       { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." },
-      { ar: "الْمَشْعَرُ الْحَرَامُ", translit: "al-machʿarou l-harâm", def: "Lieu de Mouzdalifa où le pèlerin fait halte le matin du jour du sacrifice." }
+      { ar: "الْمَشْعَرُ الْحَرَامُ", translit: "al-machʿarou l-harâm", def: "Lieu où le pèlerin fait halte le jour du sacrifice." }
     ],
     quiz: [
       { q: "D'après le sens apparent de la Mudawwana, dit-on ce takbīr avant le lever du soleil ?", choix: ["Non", "Oui, dès le milieu de la nuit", "Oui, dès le subh", "Oui, mais à voix basse"], bonne: 0, explication: "« هَذَا هُوَ ظَاهِرُ الْمُدَوَّنَةِ » (al-Dasūqī)." },
@@ -406,6 +410,359 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 400 (Shamela 21604, page 399) ; témoins : al-Kharashī (91/458) ; al-Mawwāq (21611/725) ; ʿUlaysh (21614/455) ; at-Tawḍīḥ (14442/583)."
     ],
     verification: "verifie"
+  },
+  /* Unité 221 — sal-01-18-23d à -26 : la prière des deux fêtes (les deux sermons ; celui qui n'y est pas tenu ou l'a manquée) */
+  {
+    id: "sal-01-18-23d",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 23,
+    titre: "Deux sermons, comme le vendredi",
+    titre_ar: "وَخُطْبَتَانِ كَالْجُمُعَةِ",
+    objectif: "Savoir ce que sont les deux sermons de la fête et ce qu'ils contiennent.",
+    matn: "وَخُطْبَتَانِ كَالْجُمُعَةِ",
+    regle_pratique: "Il est recommandé que l'imam fasse deux sermons pour la prière de la fête, à voix haute, comme le vendredi, en s'asseyant avant le premier et entre les deux.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "La prière de la fête reste valable sans eux : « لِأَنَّ الْخُطْبَةَ لَيْسَتْ شَرْطًا فِي صِحَّتِهَا » (al-Ḥaṭṭāb, sous le lemme 25)."
+    },
+    explication: "Une خُطْبَة (khoutba) est un sermon. Ceux de la fête ont la forme de ceux du vendredi : l'imam s'assoit au début et entre les deux, et parle à voix haute. Dits à voix basse, ils ne comptent pas (al-ʿAdawī). Al-Kharashī ajoute qu'ils sont courts. Une grande différence demeure : le vendredi, le sermon est une condition de la prière ; ici, non. De quoi l'imam parle-t-il ? De l'aumône de fin du jeûne, à la première fête. De la bête du sacrifice, à la seconde (Ibn Ḥabīb).",
+    aqwal: [
+      { auteur: "Khalīl, al-Dardīr", avis: "Les deux sermons sont recommandés.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Dasūqī, ʿUlaysh)", avis: "Le sermon de la fête, après la prière, est une sunna.", statut: "qawl" },
+      { auteur: "Al-Mabsūṭ (par at-Tawḍīḥ)", avis: "L'imam ne s'assoit pas avant le premier : au vendredi, il s'assoit pour attendre l'appel, et ici il n'y en a pas.", statut: "qawl" },
+      { auteur: "Avis répandu (at-Tawḍīḥ)", avis: "Il s'assoit avant le premier et entre les deux.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ خُطْبَتَانِ لَهَا كَالْجُمُعَةِ » (al-Dardīr) ; al-Dasūqī rappelle qu'Ibn ʿArafa y voit une sunna.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "L'imam perd ses ablutions pendant le sermon, ou entre la prière et le sermon ? Il continue, sans se faire remplacer (Mudawwana, par al-Ḥaṭṭāb, sous le lemme 24).",
+      "Al-Dasūqī et al-ʿAdawī laissent ouverte une question : est-il recommandé que l'imam se tienne debout ? ʿUlaysh le cite parmi les points communs avec le vendredi."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment à part. Al-Dardīr parle de recommandation ; Ibn ʿArafa, de sunna."
+    ],
+    exemple: "Après la prière, l'imam Bachir s'assoit un instant, puis se lève et parle de l'aumône de fin du jeûne. Il s'assoit de nouveau, puis fait le second sermon.",
+    erreurs_frequentes: [
+      "Croire que la prière de la fête est nulle sans sermon, comme celle du vendredi.",
+      "Murmurer le sermon : il se fait à voix haute."
+    ],
+    termes: [
+      { ar: "خُطْبَة", translit: "khoutba", def: "Sermon ; celui du vendredi précède la prière du vendredi, et pendant ce temps la surérogatoire est interdite." },
+      { ar: "جَهْر", translit: "jahr", def: "Dire à voix haute ; ainsi la iqāma faite pour un groupe." }
+    ],
+    quiz: [
+      { q: "Combien de sermons l'imam fait-il à la fête ?", choix: ["Un", "Deux", "Trois", "Aucun"], bonne: 1, explication: "« خُطْبَتَانِ »." },
+      { q: "Que manque-t-il à la prière de la fête si l'imam ne fait pas de sermon ?", choix: ["Une condition : elle est nulle", "Un pilier : il faut la refaire", "Une recommandation : elle reste valable", "Rien : le sermon est déconseillé"], bonne: 2, explication: "« لَيْسَتْ شَرْطًا فِي صِحَّتِهَا » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : l'imam Bachir perd ses ablutions au milieu du sermon. Que fait-il ?", choix: ["Il continue", "Il se fait remplacer", "Il recommence la prière", "Il renvoie les gens"], bonne: 0, explication: "« فَإِنَّهُ يَتَمَادَى وَلَا يَسْتَخْلِفُ » (al-Dasūqī)." },
+      { q: "De quoi parle-t-il le jour de la rupture du jeûne, selon Ibn Ḥabīb ?", choix: ["De la bête du sacrifice", "Des règles du voyage", "De la prière de la pluie", "De l'aumône de fin du jeûne"], bonne: 3, explication: "« وَيَذْكُرُ فِي خُطْبَةِ عِيدِ الْفِطْرِ زَكَاةَ الْفِطْرِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "400" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Texte : Mawāhib (569/747) porte « وَالْمُغِيرَةِ بْنِ حَبِيبٍ وَيَذْكُرُ » ; lu « وَالْمُغِيرَةِ. ابْنُ حَبِيبٍ: وَيَذْكُرُ », deux auteurs distincts, avec al-Dasūqī et at-Tawḍīḥ (n° 1322).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 400 (Shamela 21604, page 399) ; témoins : al-Kharashī et al-ʿAdawī (91/458) ; al-Mawwāq (21611/725–726) ; ʿUlaysh (21614/455) ; at-Tawḍīḥ (14442/583)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-24",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 24,
+    titre: "Les écouter",
+    titre_ar: "وَسَمَاعُهُمَا",
+    objectif: "Savoir comment se tenir pendant les deux sermons de la fête.",
+    matn: "وَسَمَاعُهُمَا",
+    regle_pratique: "Il est recommandé de rester pour les deux sermons et de les écouter en silence, même si vous n'entendez pas l'imam.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Parler pendant ces sermons est déconseillé (al-Dasūqī, ʿUlaysh)."
+    },
+    explication: "La prière est finie, mais on ne part pas. On reste jusqu'à la fin du sermon, même si l'on n'entend rien ; les femmes aussi (Mālik, par al-Madkhal). On ne parle pas. Ce que l'on demande, c'est l'اِسْتِمَاع (istimâʿ), tendre l'oreille : entendre ne dépend pas de nous. Faut-il se taire comme le vendredi ? Les transmissions de Mālik diffèrent. Selon les unes, parler ici n'est pas aussi grave. Selon une autre, on se tait « كَمَا يُنْصِتُونَ فِي الْجُمُعَةِ », comme le vendredi. Al-Ḥaṭṭāb les accorde : on demande le silence dans les deux cas, mais pas avec la même force.",
+    aqwal: [
+      { auteur: "Mālik, transmis par Ashhab, Ibn Nāfiʿ, Ibn Wahb et ʿAlī (par al-Ḥaṭṭāb)", avis: "Parler pendant ces sermons n'est pas comme parler pendant celui du vendredi.", statut: "non_precise" },
+      { auteur: "Mālik, transmis par Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "On se tait comme le vendredi ; Ibn Rushd : « هَذَا صَحِيحٌ ».", statut: "qawl" },
+      { auteur: "At-Tawḍīḥ, chapitre du pèlerinage (par al-Ḥaṭṭāb)", avis: "Pour ces sermons, il y a divergence ; Mālik recommande le silence.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : écouter en silence est recommandé, « وَإِنْ لَمْ يَسْمَعْ » (al-Dardīr) ; parler est déconseillé (al-Dasūqī). Al-ʿAdawī rapporte qu'un commentateur donne pour retenu l'avis contraire : le même silence que le vendredi.",
+    tarjih_hattab: "Al-Ḥaṭṭāb comprend l'obligation dont parle Ibn Rushd comme une simple demande : « يُطْلَبُ الْإِنْصَاتُ لَهَا كَمَا يُطْلَبُ الْإِنْصَاتُ لِخُطْبَةِ الْجُمُعَةِ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb : cette recommandation vaut pour le silence comme pour l'écoute.",
+      "Al-Bājī, par al-Mawwāq : le sermon fait partie de la sunna de cette prière ; celui qui y a assisté, même un enfant ou une femme, n'a pas à le délaisser."
+    ],
+    divergences: [
+      "Ar-Rammāṣī juge éloignée l'explication d'al-Ḥaṭṭāb : pour lui, la transmission d'Ibn al-Qāsim parle bien d'une obligation (al-Dasūqī, ʿUlaysh)."
+    ],
+    exemple: "Au fond du terrain, Fatou n'entend pas la voix de l'imam. Elle reste assise en silence jusqu'à la fin. Son voisin voulait bavarder ; elle lui fait signe d'attendre.",
+    erreurs_frequentes: [
+      "Partir dès le salut de la prière, sans attendre le sermon.",
+      "Bavarder parce que l'on est trop loin pour entendre."
+    ],
+    termes: [
+      { ar: "اِسْتِمَاع", translit: "istimâʿ", def: "Fait de tendre l'oreille pour écouter, que l'on entende ou non." },
+      { ar: "خُطْبَة", translit: "khoutba", def: "Sermon ; celui du vendredi précède la prière du vendredi, et pendant ce temps la surérogatoire est interdite." },
+      { ar: "الْقَرِينَانِ", translit: "al-qarînân", def: "« Les deux compagnons » : Ashhab et Ibn Nāfiʿ, cités ensemble (al-Dasūqī)." }
+    ],
+    quiz: [
+      { q: "Après la prière de la fête, qu'est-il recommandé de faire ?", choix: ["Rester et écouter les sermons en silence", "Partir aussitôt", "Refaire deux rakʿa", "Discuter en attendant"], bonne: 0, explication: "« أَنَّ سَمَاعَ الْخُطْبَتَيْنِ مُسْتَحَبٌّ » (al-Ḥaṭṭāb)." },
+      { q: "Quel est le statut de la parole pendant ces sermons, selon al-Dasūqī ?", choix: ["Recommandée", "Sans aucune gêne", "Elle annule la prière", "Déconseillée"], bonne: 3, explication: "« فَإِنْ تَكَلَّمَ وَلَمْ يُنْصِتْ كُرِهَ لَهُ ذَلِكَ »." },
+      { q: "Mise en situation : Fatou est trop loin pour entendre l'imam. Que fait-elle ?", choix: ["Elle peut partir", "Elle parle à voix basse", "Elle reste et se tait quand même", "Elle récite à voix haute"], bonne: 2, explication: "« وَإِنْ كَانَ لَا يَسْمَعُهَا » (al-Madkhal, par al-Ḥaṭṭāb)." },
+      { q: "Comment al-Ḥaṭṭāb comprend-il « comme le vendredi » ?", choix: ["La fête et le vendredi ont exactement la même règle", "Le silence est demandé dans les deux cas, mais pas avec la même force", "La phrase est une erreur", "Elle ne vise que l'imam"], bonne: 1, explication: "« يُطْلَبُ الْإِنْصَاتُ لَهَا كَمَا يُطْلَبُ الْإِنْصَاتُ لِخُطْبَةِ الْجُمُعَةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "196-197" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 400 (Shamela 21604, page 399) ; témoins : al-Kharashī et al-ʿAdawī (91/458) ; al-Mawwāq (21611/726) ; ʿUlaysh (21614/455) ; at-Tawḍīḥ (14442/583)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-24b",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 24,
+    titre: "Se tourner vers celui qui les prononce",
+    titre_ar: "وَاسْتِقْبَالُهُ",
+    objectif: "Savoir où regarder pendant le sermon de la fête.",
+    matn: "وَاسْتِقْبَالُهُ",
+    regle_pratique: "Pendant les deux sermons, il est recommandé de se tourner vers l'imam lui-même, quel que soit le rang où l'on se trouve.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "On appelle cela اِسْتِقْبَالُ الْخَطِيبِ (istiqbâlou l-khatîb). On regarde l'imam, et non la seule direction où il se trouve : « وَلَا يَكْفِي اسْتِقْبَالُ جِهَتِهِ » (al-Dasūqī). Au premier rang comme au dernier, la règle est la même. Pourquoi ? La prière est déjà faite. Personne n'attend plus, face à la qibla, qu'elle commence.",
+    aqwal: [
+      { auteur: "Al-Kharashī", avis: "Tous se tournent vers l'imam, au premier rang aussi, à la différence du vendredi.", statut: "non_precise" },
+      { auteur: "Al-Dasūqī", avis: "Pour le vendredi aussi, l'avis retenu est que le premier rang se tourne vers l'imam.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « اسْتِقْبَالُهُ أَيْ الْخَطِيبِ حَالَ الْخُطْبَةِ » (al-Dardīr), en se tournant vers sa personne (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment dans les pages lues."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī, al-Kharashī, al-ʿAdawī et ʿUlaysh donnent la même règle pour la fête."
+    ],
+    exemple: "L'imam se place un peu à droite pour son sermon. Younès, au premier rang, se tourne de son côté pour lui faire face. Les gens des derniers rangs font de même.",
+    erreurs_frequentes: [
+      "Rester face à la qibla pendant le sermon sans regarder l'imam.",
+      "Croire que seuls les derniers rangs se tournent vers lui."
+    ],
+    termes: [
+      { ar: "اِسْتِقْبَالُ الْخَطِيبِ", translit: "istiqbâlou l-khatîb", def: "Se tourner vers celui qui fait le sermon." },
+      { ar: "خُطْبَة", translit: "khoutba", def: "Sermon ; celui du vendredi précède la prière du vendredi, et pendant ce temps la surérogatoire est interdite." }
+    ],
+    quiz: [
+      { q: "Vers quoi se tourne-t-on pendant le sermon de la fête ?", choix: ["Vers la sortie", "Vers son voisin", "Vers l'imam lui-même", "Vers le ciel"], bonne: 2, explication: "« أَيْ اسْتِقْبَالُ ذَاتِهِ » (al-Dasūqī)." },
+      { q: "Cela vaut-il aussi pour le premier rang ?", choix: ["Oui, comme pour les autres", "Non, il reste face à la qibla", "Non, il baisse la tête", "Seulement si l'imam le demande"], bonne: 0, explication: "« مَنْ فِي الصَّفِّ الْأَوَّلِ وَغَيْرُهُ » (al-Kharashī)." },
+      { q: "Pourquoi n'y a-t-il pas de différence entre les rangs ?", choix: ["L'imam est debout", "La prière est déjà faite, on n'attend plus rien", "Le sermon est court", "On est en plein air"], bonne: 1, explication: "« لِأَنَّهُمْ لَيْسُوا مُنْتَظِرِينَ صَلَاةً »." },
+      { q: "Mise en situation : l'imam parle un peu à droite. Younès regarde droit devant lui, car l'imam est « à peu près par là ». Est-ce suffisant ?", choix: ["Oui, la direction suffit", "Oui, s'il l'entend", "Oui, s'il est au premier rang", "Non, il se tourne vers l'imam en personne"], bonne: 3, explication: "« وَلَا يَكْفِي اسْتِقْبَالُ جِهَتِهِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "400" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 400 (Shamela 21604, page 399) ; témoins : al-Kharashī et al-ʿAdawī (91/458) ; al-Mawwāq (21611/726) ; ʿUlaysh (21614/455)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-24c",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 24,
+    titre: "Les faire après la prière",
+    titre_ar: "وَبَعْدِيَّتُهُمَا",
+    objectif: "Savoir quand se font les sermons de la fête.",
+    matn: "وَبَعْدِيَّتُهُمَا",
+    regle_pratique: "À la fête, les deux sermons se font après la prière, et non avant comme le vendredi ; selon l'avis le plus fort, c'est une sunna.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "S'ils ont été faits avant, on les refait après la prière (fiche suivante)."
+    },
+    explication: "Le vendredi, le sermon précède la prière. À la fête, c'est l'inverse : on prie, puis l'imam parle. Khalīl range cela parmi les actes recommandés. Al-Dardīr le corrige aussitôt : « وَالرَّاجِحُ سُنِّيَّةُ الْبَعْدِيَّةِ », l'avis le plus fort est que c'est une sunna. بَعْدِيَّة (baʿdiyya) veut dire « le fait de venir après ». De cet ordre découle une facilité : l'imam qui perd ses ablutions pendant le sermon n'a pas à s'arrêter, puisque la prière est déjà faite (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Al-Dardīr, ʿUlaysh", avis: "Sunna : c'est l'avis le plus fort.", statut: "rajih" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq, al-Dasūqī)", avis: "Le sermon de la fête, juste après la prière, est une sunna.", statut: "non_precise" },
+      { auteur: "Khalīl", avis: "Recommandé.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : après la prière, et c'est une sunna selon l'avis le plus fort (al-Dardīr). La formule de Khalīl, « recommandé », n'est donc pas l'avis retenu.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī : al-Mawwāq ne cite que la sunna ; c'est donc l'avis sur lequel on s'appuie."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment dans les pages lues. Khalīl parle de recommandation ; al-Dardīr, al-ʿAdawī et ʿUlaysh, de sunna."
+    ],
+    exemple: "Mina arrive à la prière de la fête et s'attend à un sermon, comme le vendredi. L'imam commence directement par la prière. Le sermon vient ensuite.",
+    erreurs_frequentes: [
+      "Attendre le sermon avant de se mettre en rang.",
+      "Croire que l'on a tout manqué en arrivant pendant le sermon : on peut encore prier ensuite (fiche 26)."
+    ],
+    termes: [
+      { ar: "بَعْدِيَّة", translit: "baʿdiyya", def: "Fait de venir après : ici, le sermon de la fête vient après la prière." },
+      { ar: "خُطْبَة", translit: "khoutba", def: "Sermon ; celui du vendredi précède la prière du vendredi, et pendant ce temps la surérogatoire est interdite." }
+    ],
+    quiz: [
+      { q: "À la fête, quand se font les sermons ?", choix: ["Avant la prière", "Après la prière", "Pendant la prière", "La veille au soir"], bonne: 1, explication: "« أَيْ كَوْنُهُمَا بَعْدَ الصَّلَاةِ » (al-Dardīr)." },
+      { q: "Et le vendredi ?", choix: ["Après la prière", "Il n'y en a pas", "Au choix de l'imam", "Avant la prière"], bonne: 3, explication: "C'est l'une des conditions de la prière du vendredi (faṣl 16)." },
+      { q: "Mise en situation : Mina entend quelqu'un dire que cet ordre est une simple recommandation. Quel est l'avis le plus fort, selon al-Dardīr ?", choix: ["C'est une condition", "C'est sans importance", "C'est une sunna", "C'est obligatoire"], bonne: 2, explication: "« وَالرَّاجِحُ سُنِّيَّةُ الْبَعْدِيَّةِ »." },
+      { q: "Pourquoi l'imam qui perd ses ablutions pendant ce sermon peut-il continuer ?", choix: ["La prière est déjà faite", "Le sermon ne compte pas", "Il refera la prière le soir", "Les ablutions ne sont pas requises pour prier"], bonne: 0, explication: "« لِأَنَّ فِعْلَهَا بَعْدَ الصَّلَاةِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "400" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Qualification : « sunna » suit l'avis le plus fort d'après al-Dardīr, non la formule de Khalīl.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 400 (Shamela 21604, page 399) ; témoins : al-Kharashī et al-ʿAdawī (91/458) ; al-Mawwāq (21611/726) ; ʿUlaysh (21614/455)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-25",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 25,
+    titre: "S'ils ont été faits avant, on les refait",
+    titre_ar: "وَأُعِيدَتَا إنْ قُدِّمَتَا",
+    objectif: "Savoir que faire si le sermon a été fait avant la prière.",
+    matn: "وَأُعِيدَتَا إنْ قُدِّمَتَا",
+    regle_pratique: "Si l'imam a fait les sermons avant la prière de la fête, il lui est recommandé de les refaire après, s'il s'en aperçoit sans tarder ; s'il ne le fait pas, la prière reste valable.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Ne pas les refaire est déconseillé, mais la prière est valable : « فَإِنْ لَمْ يَفْعَلْ أَسَاءَ وَأَجْزَأَتْهُ صَلَاتُهُ » (al-Kharashī)."
+    },
+    explication: "L'imam s'est trompé d'ordre : il a parlé, puis il a prié. Il refait ses deux sermons. Cela vaut si peu de temps a passé ; le délai est le même que pour celui qui reprend une prière interrompue par oubli (al-Kharashī). Et s'il ne le fait pas ? Al-Ḥaṭṭāb répond : la prière suffit. Le sermon n'en est pas une condition, à la différence du vendredi.",
+    aqwal: [
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Il les refait après la prière ; s'il ne le fait pas, cela suffit, mais il a mal fait.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Kharashī)", avis: "Les refaire est recommandé.", statut: "non_precise" },
+      { auteur: "ʿUlaysh", avis: "Les refaire est une sunna, selon l'avis retenu.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَأُعِيدَتَا نَدْبًا إنْ قُدِّمَتَا وَقَرُبَ ذَلِكَ » (al-Dardīr). Al-Dasūqī note que, si l'ordre est une sunna, les refaire en serait une aussi.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī retient : que le sermon vienne après la prière est une sunna ; le refaire est recommandé."
+    ],
+    divergences: [
+      "Concordance sur la règle. ʿUlaysh parle de sunna là où al-Dardīr et al-ʿAdawī parlent de recommandation."
+    ],
+    exemple: "Un jeune imam, habitué au vendredi, fait ses sermons puis prie. Un ancien le lui signale juste après le salut. Il se relève et refait les deux sermons.",
+    erreurs_frequentes: [
+      "Refaire la prière : elle est valable.",
+      "Refaire les sermons plusieurs heures plus tard."
+    ],
+    termes: [
+      { ar: "خُطْبَة", translit: "khoutba", def: "Sermon ; celui du vendredi précède la prière du vendredi, et pendant ce temps la surérogatoire est interdite." }
+    ],
+    quiz: [
+      { q: "L'imam a fait les sermons avant la prière. Que lui est-il recommandé ?", choix: ["De refaire la prière", "De jeûner un jour", "De ne rien faire", "De les refaire après la prière"], bonne: 3, explication: "« وَأُعِيدَتَا إنْ قُدِّمَتَا »." },
+      { q: "S'il ne les refait pas, que vaut la prière ?", choix: ["Elle est nulle", "Elle est valable", "Elle est à refaire avant midi", "Elle ne vaut que pour l'imam"], bonne: 1, explication: "« أَجْزَأَتْهُ صَلَاةُ الْعِيدِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le jeune imam est averti de son erreur le soir. Refait-il les sermons ?", choix: ["Non, il est trop tard", "Oui, à toute heure", "Oui, le lendemain", "Oui, avec la prière"], bonne: 0, explication: "« وَقَرُبَ ذَلِكَ » (al-Dardīr) : il faut que ce soit peu après." },
+      { q: "Quelle différence avec le vendredi al-Ḥaṭṭāb relève-t-il ?", choix: ["Ici, il n'y a pas d'imam", "Ici, le sermon est interdit", "Ici, le sermon n'est pas une condition de la prière", "Ici, il y a trois sermons"], bonne: 2, explication: "« لَيْسَتْ شَرْطًا فِي صِحَّتِهَا كَخُطْبَةِ الْجُمُعَةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "197" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 400 (Shamela 21604, page 399) ; témoins : al-Kharashī et al-ʿAdawī (91/458) ; al-Mawwāq (21611/727) ; ʿUlaysh (21614/455) ; at-Tawḍīḥ (14442/584)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-25b",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 25,
+    titre: "Les ouvrir et les parsemer de takbīr, sans nombre fixé",
+    titre_ar: "وَاسْتِفْتَاحٌ بِتَكْبِيرٍ وَتَخَلُّلُهُمَا بِهِ بِلَا حَدٍّ",
+    objectif: "Savoir par quoi l'imam ouvre ses sermons de la fête.",
+    matn: "وَاسْتِفْتَاحٌ بِتَكْبِيرٍ وَتَخَلُّلُهُمَا بِهِ بِلَا حَدٍّ",
+    regle_pratique: "L'imam ouvre chacun des deux sermons par le takbīr et en répète tout au long, sans nombre fixé ; ceux qui l'écoutent le disent avec lui, à voix basse.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Le vendredi, le sermon s'ouvre par la louange à Dieu. À la fête, il s'ouvre par « Allâhou akbar », et l'imam le redit entre ses phrases. Combien de fois ? Khalīl répond : « بِلَا حَدٍّ », sans limite. Il écarte ainsi l'avis qui compte sept takbīr au début et trois à chaque reprise. Les fidèles répondent, tout bas, au takbīr de l'imam.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Il dit le takbīr au cours du sermon, sans nombre fixé ; les gens le disent avec lui.", statut: "non_precise" },
+      { auteur: "Muṭarrif et Ibn al-Mājishūn (par al-Mawwāq)", avis: "Sept takbīr au début de chaque sermon, puis trois à chaque reprise.", statut: "qawl" },
+      { auteur: "Al-Mughīra (par at-Tawḍīḥ)", avis: "Les fidèles ne disent pas le takbīr avec lui.", statut: "qawl" },
+      { auteur: "Avis répandu (at-Tawḍīḥ)", avis: "Les fidèles le disent avec lui.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : « وَتَخَلُّلُهُمَا بِهِ بِلَا حَدٍّ », et celui qui écoute le dit à voix basse (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Wāḍiḥa dit que cette ouverture est « de la sunna ». Al-Dasūqī et ʿUlaysh pensent que ce mot y désigne la manière de faire : cela ne contredit pas la recommandation."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment à part ; il cite Ibn ʿArafa, qui rapporte les deux avis, de Mālik et d'al-Mughīra, sur le takbīr des fidèles (569/747)."
+    ],
+    exemple: "L'imam commence : « Allâhou akbar, Allâhou akbar… ». Inès le répète tout bas, puis écoute. Un peu plus loin, il le redit au milieu d'une phrase. Elle le redit aussi.",
+    erreurs_frequentes: [
+      "Compter les takbīr de l'imam pour vérifier qu'il y en a sept.",
+      "Répondre à pleine voix pendant le sermon."
+    ],
+    termes: [
+      { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." },
+      { ar: "خُطْبَة", translit: "khoutba", def: "Sermon ; celui du vendredi précède la prière du vendredi, et pendant ce temps la surérogatoire est interdite." }
+    ],
+    quiz: [
+      { q: "Par quoi s'ouvrent les sermons de la fête ?", choix: ["Par le takbīr", "Par un poème", "Par la demande de pardon", "Par l'appel à la prière"], bonne: 0, explication: "« وَاسْتِفْتَاحٌ بِتَكْبِيرٍ »." },
+      { q: "Combien de takbīr l'imam doit-il dire, selon Khalīl ?", choix: ["Sept au début", "Trois en tout", "Aucun nombre n'est fixé", "Un seul"], bonne: 2, explication: "« بِلَا حَدٍّ »." },
+      { q: "Et le vendredi, par quoi s'ouvre le sermon ?", choix: ["Par le takbīr aussi", "Par la demande de pardon", "Par le salut final", "Par la louange à Dieu"], bonne: 3, explication: "« فَإِنَّ افْتِتَاحَهَا وَتَخْلِيلَهَا بِالتَّحْمِيدِ » (al-Kharashī)." },
+      { q: "Mise en situation : pendant son sermon, l'imam dit « Allâhou akbar ». Que fait Inès, qui écoute ?", choix: ["Elle se tait complètement", "Elle le dit à voix basse", "Elle le crie", "Elle se lève"], bonne: 1, explication: "« وَنُدِبَ لِسَامِعِهِ تَكْبِيرُهُ سِرًّا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "400" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Texte : ʿUlaysh (21614/455) porte « وَثَلَاثٍ فِي التَّحْلِيلِ » ; lu « فِي التَّخْلِيلِ » (au cours du sermon) avec al-Kharashī (n° 1323).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 400 (Shamela 21604, page 399) ; témoins : al-Kharashī et al-ʿAdawī (91/458) ; al-Mawwāq (21611/727) ; ʿUlaysh (21614/455) ; at-Tawḍīḥ (14442/583)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-26",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 26,
+    titre: "La prière est recommandée à celui qui n'y est pas tenu, ou qui l'a manquée",
+    titre_ar: "وَإِقَامَةُ مَنْ لَمْ يُؤْمَرْ بِهَا أَوْ فَاتَتْهُ",
+    objectif: "Savoir si l'on peut faire la prière de la fête quand on n'y est pas tenu, ou quand on l'a manquée.",
+    matn: "وَإِقَامَةُ مَنْ لَمْ يُؤْمَرْ بِهَا أَوْ فَاتَتْهُ",
+    regle_pratique: "Si vous n'êtes pas tenu à la prière de la fête, ou si vous l'avez manquée avec l'imam, il est recommandé de la faire, seul et sans sermon ; le pèlerin, lui, ne la fait pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Ne pas la faire n'entraîne rien : « مِنْ غَيْرِ إيجَابٍ » (Mudawwana, par al-Ḥaṭṭāb)."
+    },
+    explication: "Deux situations. La première : la femme, l'enfant, le voyageur, les gens d'un petit village. On ne leur demande pas de sortir prier, mais il leur est recommandé de faire cette prière. La seconde : celui qui y était tenu et qui arrive trop tard. Dans les deux cas, une question se pose. Prie-t-on chacun seul, أَفْذَاذ (afdhâdh), ou peut-on prier en groupe ? Les avis diffèrent. Le plus fort, chez al-Dasūqī et ʿUlaysh, est : chacun seul. Le pèlerin est à part : cette prière ne lui est pas demandée du tout. Celui qui arrive pendant le sermon s'assoit d'abord et ne prie pas à ce moment-là (Sanad).",
+    aqwal: [
+      { auteur: "Mudawwana (par al-Ḥaṭṭāb)", avis: "Il est recommandé aux femmes qui ne sortent pas de prier chacune seule ; de même à celui qui a manqué la prière avec l'imam.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Celui qui l'a manquée peut la faire en groupe avec quelques membres de sa famille.", statut: "qawl" },
+      { auteur: "Saḥnūn (par al-Ḥaṭṭāb)", avis: "Pas en groupe ; s'ils veulent, chacun prie seul.", statut: "rajih" },
+      { auteur: "Ibn al-Qāsim, transmis par ʿĪsā (par al-Ḥaṭṭāb)", avis: "Les gens d'un petit village peuvent prier avec un imam, sans sermon ; s'ils en font un, c'est bien.", statut: "qawl" },
+      { auteur: "Mālik (al-Muwaṭṭaʾ, par al-Mawwāq)", avis: "Celui qui trouve les gens déjà partis n'a pas à la faire ; s'il la fait, sur place ou chez lui, il n'y a pas de mal.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la faire est recommandé (al-Dardīr, qui admet seul ou en groupe) ; al-Dasūqī précise que l'avis le plus fort est : seul, et non en groupe. Pour celui qui n'y est pas tenu, la faire en groupe est alors déconseillé.",
+    tarjih_hattab: "Pour qui l'a manquée et veut la faire en groupe à la mosquée ou sur le lieu de la prière, al-Ḥaṭṭāb juge clair qu'on l'en empêche : « الظَّاهِرُ أَنَّهُمْ يُمْنَعُونَ مِنْ ذَلِكَ ».",
+    tanbihat: [
+      "Même pour ceux qui permettent le groupe, les habitants de la ville qui l'ont manquée ne font pas de sermon : il n'y a pas de divergence là-dessus (al-Ḥaṭṭāb).",
+      "On la fait avec ses takbīr, sept puis cinq (al-Muwaṭṭaʾ, par al-Mawwāq)."
+    ],
+    divergences: [
+      "Ash-Shāmil, cité par al-Ḥaṭṭāb, juge plus correct que le groupe est permis ; al-ʿAdawī le rapporte aussi d'un commentaire. Al-Dasūqī et ʿUlaysh tiennent l'inverse pour le plus fort."
+    ],
+    exemple: "Lamia garde son nourrisson malade et ne sort pas. Vers dix heures, elle fait chez elle les deux rakʿa, seule, avec leurs takbīr. Son mari, retardé, a trouvé le terrain vide : il prie de son côté, en rentrant.",
+    erreurs_frequentes: [
+      "Croire que, l'imam ayant fini, on ne peut plus faire cette prière.",
+      "Organiser une seconde prière en groupe sur le lieu où l'imam vient de prier."
+    ],
+    termes: [
+      { ar: "أَفْذَاذ", translit: "afdhâdh", def: "Ceux qui prient chacun seul, sans imam." },
+      { ar: "صَلَاةُ الْعِيدِ", translit: "salâtou l-ʿîd", def: "La prière de chacune des deux fêtes de l'année (rupture du jeûne et sacrifice)." }
+    ],
+    quiz: [
+      { q: "Vous avez manqué la prière de la fête avec l'imam. Que vous est-il recommandé ?", choix: ["De jeûner", "De faire quatre rakʿa", "De la faire vous-même", "D'attendre l'année suivante"], bonne: 2, explication: "« فَيُسْتَحَبُّ لَهُ أَنْ يُصَلِّيَهَا مِنْ غَيْرِ إيجَابٍ » (Mudawwana)." },
+      { q: "Selon l'avis le plus fort chez al-Dasūqī, la femme qui reste chez elle la fait…", choix: ["seule", "en groupe", "avec un sermon", "le lendemain"], bonne: 0, explication: "« فَذًّا فَقَطْ » (al-Dasūqī)." },
+      { q: "Mise en situation : le mari de Lamia arrive pendant le sermon. Que fait-il d'abord, selon Sanad ?", choix: ["Il prie aussitôt derrière les rangs", "Il s'assoit, sans prier à ce moment", "Il repart", "Il demande à l'imam de recommencer"], bonne: 1, explication: "« فَإِنَّهُ يَجْلِسُ وَلَا يُصَلِّي »." },
+      { q: "Une famille de la ville a manqué la prière et la fait chez elle. Fait-elle un sermon ?", choix: ["Oui, un sermon court", "Oui, deux sermons", "Oui, si le père sait parler", "Non, sans divergence"], bonne: 3, explication: "« لَا يَخْطُبُ بِلَا خِلَافٍ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "197-198" },
+    alertes: [
+      "Texte : Mawāhib (569/747) porte « وَالْأَصَحُّ أَنَّهُ لَا يَجُوزُ لَهُمْ جَمْعُهَا », mais cite à l'appui ash-Shāmil, qui dit le contraire (« وَكَذَلِكَ جَمَاعَةً عَلَى الْأَصَحِّ »), et ajoute qu'aṭ-Ṭirāz penche aussi pour le groupe : le « لَا » semble de trop. Aucun avis d'al-Ḥaṭṭāb n'est donc tiré de cette phrase (n° 1324).",
+      "Texte : ʿUlaysh (21614/456) porte « لَا يُقِيمُهَا إلَّا جَمَاعَةً وَلَا فَذًّا » ; le sens est « لَا جَمَاعَةً وَلَا فَذًّا », troisième avis chez al-Dasūqī (n° 1325). Al-Dasūqī (21604/399) porte « لِمَنْ يُؤْمَرُ بِصَلَاةِ الْعِيدِ اسْتِنَانًا » ; le sens demande « لِمَنْ لَمْ يُؤْمَرْ » (n° 1326).",
+      "Statut : « rajih » suit al-Dasūqī et ʿUlaysh (« وَالرَّاجِحُ »).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 400–401 (Shamela 21604, pages 399–400) ; témoins : al-Kharashī et al-ʿAdawī (91/458) ; al-Mawwāq (21611/727–728) ; ʿUlaysh (21614/455–456)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-220 */
+  /* FIN-UNITE-221 */
 ]);
