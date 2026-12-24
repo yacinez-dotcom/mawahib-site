@@ -1,14 +1,17 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 43 — v43.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 43 — v43.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : suite du faṣl sal-01-16 (la prière du vendredi).
+   Cette partie : fin du faṣl sal-01-16 (la prière du vendredi) et début du faṣl sal-01-17 (la prière de la peur).
    v43.0 : unité 209 — sal-01-16-49b à -51b, les excuses pour manquer la prière du vendredi et la prière en groupe (Mawāhib, t. 2,
            p. 183 ; al-Dardīr / al-Dasūqī, t. 1, p. 389–390) (2026-12-24) ; nouvelle partie : sal-01-p42.js est figé à ≈ 155 Ko ;
            n° 1289 à 1292 ; témoins : al-Kharashī et al-ʿAdawī (91/444–446), al-Mawwāq (21611/703–705), ʿUlaysh (21614/439–441),
            Ibn ʿArafa (16968/381).
    v43.1 : unité 210 — sal-01-16-52 à -54b et synthèse sal-01-16-syn, fin du faṣl de la prière du vendredi (Mawāhib, t. 2,
            p. 183–185 ; al-Dardīr / al-Dasūqī, t. 1, p. 390–391) (2026-12-24) ; n° 1293 à 1295 ; audit de fin de faṣl : 49c complétée ;
-           témoins : al-Kharashī et al-ʿAdawī (91/446–447), al-Mawwāq (21611/704–708), ʿUlaysh (21614/441–442). */
+           témoins : al-Kharashī et al-ʿAdawī (91/446–447), al-Mawwāq (21611/704–708), ʿUlaysh (21614/441–442).
+   v43.2 : unité 212 — sal-01-17-01 à -04b, la prière de la peur : quand et comment former deux groupes (Mawāhib, t. 2, p. 185–186 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 391–392) (2026-12-24) ; n° 1298, 1299 ; témoins : al-Kharashī et al-ʿAdawī (91/447–448),
+           al-Mawwāq (21611/709–710), ʿUlaysh (21614/442–443), al-Dhakhīra (1717/818–824). */
 App.data.ajouterFiches([
   /* Unité 209 — sal-01-16-49b à -51b : les excuses pour manquer la prière du vendredi et la prière en groupe */
   {
@@ -661,6 +664,386 @@ App.data.ajouterFiches([
       { q: "Quand cesse-t-on de vendre et d'acheter ?", choix: ["Au lever du soleil", "À la fin du sermon", "Au second appel, l'imam étant en chaire", "Au premier appel, où que l'on habite"], bonne: 2, explication: "Voir les fiches 46 et 47." },
       { q: "Laquelle de ces situations est une excuse pour manquer la prière du vendredi ?", choix: ["Un mariage célébré la veille", "Un parent proche qui se meurt", "Une petite pluie", "La prière de l'Aïd faite le matin"], bonne: 1, explication: "Voir les fiches 49b, 50, 53b et 54b." },
     ]
+  },
+  /* Unité 212 — sal-01-17-01 à -04b : la prière de la peur (quand et comment former deux groupes) */
+  {
+    id: "sal-01-17-01",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 1,
+    titre: "Une facilité accordée lors d'un combat permis",
+    titre_ar: "رُخِّصَ لِقِتَالٍ جَائِزٍ",
+    objectif: "Savoir ce qu'est la prière de la peur et dans quel danger elle est prévue.",
+    matn: "رُخِّصَ لِقِتَالٍ جَائِزٍ",
+    regle_pratique: "Quand un ennemi, des voleurs ou des bêtes sauvages menacent un groupe qui a le droit de se défendre, ses membres peuvent faire la prière obligatoire à tour de rôle derrière le même imam : c'est la prière de la peur.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Prier autrement reste valable : « الصَّلَاةَ تُجْزِئُهُمْ عَلَى خِلَافِ هَذَا التَّرْتِيبِ » (Sanad, par al-Ḥaṭṭāb)."
+    },
+    explication: "صَلَاةُ الْخَوْفِ (salâtou l-khawf) n'est pas une prière de plus. C'est l'une des cinq prières, faite d'une manière particulière à cause du danger (al-Kharashī). Khalīl la dit accordée : c'est une رُخْصَة (roukhsa), une facilité. Il y met une condition : le combat doit être قِتَالٌ جَائِزٌ (qitâloun jâ'iz), un combat permis. Al-Dardīr explique ce mot : « أَيْ مَأْذُونٍ فِيهِ », autorisé par la Loi. Il peut être obligatoire, ou seulement permis, comme repousser celui qui veut prendre vos biens. S'il est interdit, comme se révolter contre un gouvernant juste, la facilité tombe. La peur des voleurs ou des bêtes sauvages compte comme un combat permis. Peu importe que l'on soit chez soi ou en voyage, sur terre ou en mer.",
+    aqwal: [
+      { auteur: "Sanad, d'après Ibn al-Mawwāz (par al-Ḥaṭṭāb)", avis: "Cette manière de prier est une facilité ; ce n'est ni une sunna ni une obligation.", statut: "non_precise" },
+      { auteur: "La Risāla, et Ibn Yūnus selon Ibn Nājī (par al-Dasūqī)", avis: "C'est une sunna.", statut: "rajih" },
+      { auteur: "Avis le plus répandu (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "Elle vaut chez soi comme en voyage.", statut: "mashhur" },
+      { auteur: "Mālik (rapporté par al-Dasūqī)", avis: "Elle ne se fait qu'en voyage.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : une sunna, « اسْتِنَانًا عَلَى الرَّاجِحِ » (al-Dardīr) ; al-ʿAdawī juge faible l'avis qui la dit simplement permise.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après al-Dhakhīra : sur un seul navire, on fait comme sur terre. S'il y en a plusieurs, chaque équipage prie avec son imam, qui le répartit en deux groupes.",
+      "Al-Ḥaṭṭāb, d'après al-Dhakhīra : ceux qui fuient le combat alors que la fuite leur est interdite n'ont pas droit à cette facilité."
+    ],
+    divergences: [
+      "Divergence — le statut. Al-Ḥaṭṭāb explique Khalīl par les mots de Sanad : « رُخْصَةٌ لَيْسَتْ سُنَّةً وَلَا فَرِيضَةً ». Al-Dardīr, al-Dasūqī, al-ʿAdawī et ʿUlaysh retiennent la sunna. Al-Dasūqī et ʿUlaysh prêtent à Ibn al-Mawwāz un troisième avis : c'est recommandé."
+    ],
+    exemple: "Des villageois gardent leurs troupeaux, car des voleurs armés rôdent autour des enclos. L'heure du ʿasr arrive. L'imam ne les fait pas prier tous ensemble : un groupe prie avec lui pendant que l'autre surveille, puis ils échangent.",
+    erreurs_frequentes: [
+      "Croire qu'il s'agit d'une prière supplémentaire, à faire quand on a peur.",
+      "Penser qu'elle est réservée aux soldats en voyage."
+    ],
+    termes: [
+      { ar: "صَلَاةُ الْخَوْف", translit: "salâtou l-khawf", def: "Prière de la peur : prière en groupe en situation de danger, l'imam partageant les fidèles en deux groupes." },
+      { ar: "رُخْصَة", translit: "roukhsa", def: "Dispense accordée par la Loi en raison d'une difficulté." },
+      { ar: "قِتَالٌ جَائِزٌ", translit: "qitâloun jâ'iz", def: "Combat que la Loi autorise, qu'il soit obligatoire ou simplement permis, comme repousser celui qui veut prendre vos biens." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce que la prière de la peur ?", choix: ["Une sixième prière quotidienne", "Une invocation contre l'ennemi", "Une prière obligatoire, faite d'une manière particulière", "Une prière surérogatoire de nuit"], bonne: 2, explication: "« وَإِنَّمَا الْمُرَادُ الصِّفَةُ » (al-Kharashī)." },
+      { q: "Mise en situation : des villageois craignent des voleurs armés au moment du ʿasr. Peuvent-ils prier de cette manière ?", choix: ["Oui", "Non, il faut une armée", "Non, il faut être en voyage", "Oui, mais la nuit seulement"], bonne: 0, explication: "« الْخَوْفُ مِنْ لُصُوصٍ أَوْ سِبَاعٍ »." },
+      { q: "Quel est son statut, selon l'avis retenu ?", choix: ["Obligatoire", "Déconseillée", "Simplement permise", "Sunna"], bonne: 3, explication: "« اسْتِنَانًا عَلَى الرَّاجِحِ »." },
+      { q: "Des hommes se révoltent contre un gouvernant juste. Ont-ils droit à cette facilité ?", choix: ["Oui, comme tout le monde", "Non, leur combat est interdit", "Oui, s'ils sont peu nombreux", "Oui, s'ils sont loin de chez eux"], bonne: 1, explication: "« وَلَا يُتَرَخَّصُ فِي الْحَرَامِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "185" },
+    alertes: [
+      "Qualification : « sunna » suit al-Dardīr ; al-Ḥaṭṭāb cite Sanad, pour qui ce n'en est pas une.",
+      "Précisé : Mawāhib (569/735), sur plusieurs navires, porte « وَإِنْ أَمِنُوا؛ صَلَّوْا بِإِمَامٍ وَاحِدٍ », peu clair. Al-Dhakhīra, que cite al-Ḥaṭṭāb, porte (1717/824) « فَإِن أمنُوا إِذا صلوا بِإِمَام وَاحِد جَازَ » : un seul imam pour tous est permis si prier ainsi ne les met pas en danger (n° 1298).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 391–392 (Shamela 21604, pages 390–391) ; témoins : al-Kharashī et al-ʿAdawī (91/447–448) ; al-Mawwāq (21611/709) ; ʿUlaysh (21614/442–443) ; al-Dhakhīra (1717/818, 824)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-01b",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 1,
+    titre: "Condition : une partie des hommes peut cesser le combat",
+    titre_ar: "أَمْكَنَ تَرْكُهُ لِبَعْضٍ",
+    objectif: "Savoir vérifier que l'on peut former deux groupes, et à quel moment prier.",
+    matn: "أَمْكَنَ تَرْكُهُ لِبَعْضٍ",
+    regle_pratique: "On ne prie à tour de rôle que si ceux qui restent de garde suffisent à tenir face au danger ; si tout le monde est nécessaire, on prie autrement, chacun comme il peut.",
+    qualification: {
+      hukm: "sunna",
+      nature: "shart",
+      effet_si_omis: "Si l'on ne peut pas se séparer, « صَلَّوْا عَلَى مَا يُمْكِنُهُمْ رِجَالًا وَرُكْبَانًا », à pied ou sur une monture (al-Kharashī)."
+    },
+    explication: "Pendant qu'un groupe prie, l'autre doit pouvoir contenir l'ennemi à lui seul : « وَالْبَعْضُ الْآخَرُ فِيهِ مُقَاوَمَةٌ لِلْعَدُوِّ » (al-Dardīr). Comme les rôles s'échangent, chacun des deux groupes doit en être capable (al-ʿAdawī). Reste la question de l'heure. Al-Dasūqī la règle selon l'espoir que l'on a de voir le danger s'éloigner. On n'espère plus : on prie au début du temps de choix. On hésite : au milieu. On a bon espoir : à la fin. Il signale aussi une autre présentation, d'après laquelle on prie au début du temps dans tous les cas.",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "On forme les deux groupes si l'on n'espère pas voir le danger passer avant la fin du temps ; sinon on attend, tant que le temps n'est pas sorti.", statut: "non_precise" },
+      { auteur: "« عج » (sigle d'un commentateur, cité par al-ʿAdawī)", avis: "On ne prie de cette manière que si l'on n'espère pas le départ de l'ennemi avant la fin du temps.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour la condition : « أَمْكَنَ تَرْكُهُ » pour une partie des hommes (al-Dardīr). Pour l'heure, al-Dasūqī rapporte deux présentations sans dire laquelle est retenue.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — l'heure. Al-Dasūqī commence par la règle des trois cas ; ʿUlaysh cite d'abord l'avis qui fait prier au début du temps dans tous les cas."
+    ],
+    exemple: "Dix hommes gardent un pont. Cinq suffisent à le tenir : les autres peuvent prier avec l'imam. La semaine suivante, ils ne sont plus que cinq, et tous sont indispensables. Ils ne forment pas deux groupes ; ils suivent la règle prévue pour ce cas (fiches 08b et 08c).",
+    erreurs_frequentes: [
+      "Envoyer prier un groupe en laissant une garde trop faible.",
+      "Abandonner la prière parce que l'on ne peut pas former deux groupes."
+    ],
+    termes: [
+      { ar: "الْوَقْتُ الْمُخْتَارُ", translit: "al-waqtou l-moukhtâr", def: "Le temps « choisi » d'une prière, par opposition au temps de nécessité (al-waqt ad-darourî) qui le suit." }
+    ],
+    quiz: [
+      { q: "À quelle condition forme-t-on deux groupes ?", choix: ["Que l'ennemi soit parti", "Que tous soient en voyage", "Que l'on soit au moins cent", "Que le groupe de garde suffise face au danger"], bonne: 3, explication: "« فِيهِ مُقَاوَمَةٌ لِلْعَدُوِّ »." },
+      { q: "Mise en situation : cinq hommes tiennent un pont, et aucun ne peut s'absenter. Que font-ils pour la prière ?", choix: ["Ils la laissent", "Ils prient chacun comme il peut", "Deux d'entre eux partent prier", "Ils prient pour les autres"], bonne: 1, explication: "« صَلَّوْا عَلَى مَا يُمْكِنُهُمْ »." },
+      { q: "On n'a aucun espoir que le danger cesse à temps. Quand prie-t-on, d'après al-Dasūqī ?", choix: ["Au début du temps de choix", "Au milieu", "À la fin", "Après la sortie du temps"], bonne: 0, explication: "« فَالْآيِسُونَ مِنْ انْكِشَافِهِ يُصَلُّونَ أَوَّلَ الْمُخْتَارِ »." },
+      { q: "Et si l'on a bon espoir qu'il cesse ?", choix: ["On prie tout de suite, chacun seul", "On prie deux fois", "On prie à la fin du temps de choix", "On ne prie plus ce jour-là"], bonne: 2, explication: "« وَالرَّاجُونَ آخِرَهُ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "391" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Qualification : « sunna » vise la prière à tour de rôle ; pouvoir se séparer en est la condition.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 391 (Shamela 21604, page 390) ; témoins : al-Kharashī et al-ʿAdawī (91/447) ; al-Mawwāq (21611/710) ; ʿUlaysh (21614/442–443)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-02",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 2,
+    titre: "L'imam peut alors répartir les hommes en groupes",
+    titre_ar: "قَسْمُهُمْ",
+    objectif: "Comprendre le principe : un seul imam, et des fidèles qui se relaient.",
+    matn: "قَسْمُهُمْ",
+    regle_pratique: "En cas de danger, l'imam sépare les fidèles : les uns commencent la prière avec lui pendant que les autres montent la garde, puis les seconds le rejoignent.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet ici ; voir la fiche 08."
+    },
+    explication: "C'est cela que la Loi accorde : « يُرَخَّصُ لِلْإِمَامِ قَسْمُهُمْ », que l'imam puisse répartir les hommes (al-Ḥaṭṭāb). En temps normal, on ne quitte pas l'imam au milieu de la prière. Ici, si. Al-Ḥaṭṭāb en donne le but avec les mots de Sanad : « أَنْ لَا يَغْفُلُوا عَنْ الصَّلَاةِ وَلَا عَنْ شَأْنِ الْعَدُوِّ », ne négliger ni la prière ni l'ennemi. Le groupe qui ne prie pas assure la حِرَاسَة (hirâsa), la garde. Sont concernés les voyageurs et ceux qui sont chez eux, même mêlés. La prière du vendredi peut aussi se faire ainsi.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "L'imam les répartit s'il veut les faire prier en groupe et qu'il y aurait danger à ce que tous soient occupés par la prière.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est la répartition qui est accordée, « نَائِبُ فَاعِلِ رُخِّصَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : si des voyageurs se trouvent avec des résidents, il vaut mieux que l'imam soit un voyageur, pour que les voyageurs gardent leur prière de deux rakʿa. S'ils ne sont que deux ou trois, un résident dirige.",
+      "Al-Dasūqī, pour la prière du vendredi : il lui paraît que chaque groupe doit compter douze hommes en plus de l'imam, et au moins douze de chaque groupe entendent le sermon."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb et al-Dardīr lisent la phrase de la même façon : c'est la répartition qui est accordée."
+    ],
+    exemple: "Un convoi s'arrête dans une zone où il a été attaqué la veille. L'imam désigne ceux qui prient d'abord et ceux qui surveillent la route. À mi-prière, les premiers achèvent seuls et prennent la garde ; les seconds viennent prier.",
+    erreurs_frequentes: [
+      "Faire prier tout le monde ensemble alors que personne ne surveille.",
+      "Croire que ceux qui montent la garde sont dispensés de la prière."
+    ],
+    termes: [
+      { ar: "حِرَاسَة", translit: "hirâsa", def: "Garde ; ici, celle qu'assure un groupe pendant que l'autre prie." },
+      { ar: "طَائِفَة", translit: "tâ'ifa", def: "Groupe de fidèles ; dans la prière de la peur, chacune des deux parties qui prient avec l'imam." }
+    ],
+    quiz: [
+      { q: "Que fait le groupe qui ne prie pas encore ?", choix: ["Il dort", "Il monte la garde", "Il fait une autre prière", "Il part"], bonne: 1, explication: "« وَالطَّائِفَةُ الْأُخْرَى تَحْرُسُ الْعَدُوَّ »." },
+      { q: "Quel est le but de cette répartition ?", choix: ["Gagner du temps", "Honorer les plus anciens", "Raccourcir la prière", "Ne négliger ni la prière ni le danger"], bonne: 3, explication: "« أَنْ لَا يَغْفُلُوا عَنْ الصَّلَاةِ وَلَا عَنْ شَأْنِ الْعَدُوِّ »." },
+      { q: "Beaucoup de voyageurs sont mêlés à des résidents. Quel imam vaut-il mieux choisir ?", choix: ["Le plus âgé", "Un résident", "Un voyageur", "Aucun, chacun prie seul"], bonne: 2, explication: "« فَيُسْتَحَبُّ أَنْ يَكُونَ الْإِمَامُ مِنْ أَهْلِ السَّفَرِ »." },
+      { q: "Mise en situation : un convoi menacé s'arrête pour prier. Que fait l'imam ?", choix: ["Il répartit les hommes : les uns prient, les autres gardent", "Il fait prier tout le monde d'un coup", "Il dispense les gardes de prier", "Il annule la prière"], bonne: 0, explication: "« يُرَخَّصُ لِلْإِمَامِ قَسْمُهُمْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "185-186" },
+    alertes: [
+      "Texte : al-Kharashī et le Mukhtaṣar seul portent « لِبَعْضِ قِسْمِهِمْ » ; lu « لِبَعْضٍ قَسْمُهُمْ » avec Mawāhib et al-Dardīr (n° 1297).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 391–392 (Shamela 21604, pages 390–391) ; témoins : al-Kharashī et al-ʿAdawī (91/447–448) ; al-Mawwāq (21611/709–710) ; ʿUlaysh (21614/443)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-02b",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 2,
+    titre: "Même s'ils font face à la qibla",
+    titre_ar: "وَإِنْ وِجَاهَ الْقِبْلَةِ",
+    objectif: "Savoir si l'on se répartit aussi quand on voit le danger devant soi en priant.",
+    matn: "وَإِنْ وِجَاهَ الْقِبْلَةِ",
+    regle_pratique: "Même si l'ennemi se trouve du côté de la qibla et que vous le voyez en priant, on forme deux groupes ; on ne prie pas tous ensemble.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "On pourrait se dire : l'ennemi est devant nous, dans la direction de la قِبْلَة (qibla) ; nous le surveillons tout en priant, inutile de nous séparer. C'est l'avis de certains : « خِلَافًا لِمَنْ قَالَ بِعَدَمِ الْقَسْمِ حِينَئِذٍ » (al-Dardīr). Khalīl l'écarte. Ashhab en donne la raison : « خَوْفَ أَنْ يَفْتِنَهُمْ الْعَدُوُّ », de peur que l'ennemi ne leur nuise. La règle est la même s'il est à droite, à gauche ou derrière (al-Kharashī).",
+    aqwal: [
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Même si l'ennemi est du côté de leur qibla et qu'ils pourraient prier tous ensemble, ils ne renoncent pas aux deux groupes.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (al-Dardīr, al-Dasūqī)", avis: "Dans ce cas, on ne se répartit pas ; on prie en un seul groupe.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : on se répartit même « مُتَوَجِّهِينَ جِهَةَ » la qibla (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī et al-ʿAdawī : à ʿUsfān, entre La Mecque et Médine, les musulmans faisaient face à la qibla."
+    ],
+    divergences: [
+      "Point à comparer — qui fait face à la qibla ? Al-Kharashī parle de l'ennemi. Al-Dardīr et al-ʿAdawī comprennent : les musulmans. La règle est la même."
+    ],
+    exemple: "Un poste de garde surveille une vallée située exactement vers la qibla. Un homme propose : « Prions tous, nous voyons tout d'ici. » L'imam refuse et forme deux groupes : pendant l'inclinaison et la prosternation, plus personne ne regarderait la vallée.",
+    erreurs_frequentes: [
+      "Penser que voir l'ennemi devant soi suffit à remplacer la garde."
+    ],
+    termes: [
+      { ar: "وِجَاه", translit: "wijâh", def: "Face à, en direction de ; on dit aussi woujâh." },
+      { ar: "قِبْلَة", translit: "qibla", def: "Direction de la prière (vers la Kaʿba)." }
+    ],
+    quiz: [
+      { q: "L'ennemi est du côté de la qibla. Que fait-on ?", choix: ["On prie tous ensemble", "On change de direction", "On forme quand même deux groupes", "On prie assis"], bonne: 2, explication: "« وَإِنْ وِجَاهَ الْقِبْلَةِ »." },
+      { q: "Quelle raison Ashhab donne-t-il ?", choix: ["La peur que l'ennemi ne leur nuise", "Le manque de place", "La fatigue", "Le bruit"], bonne: 0, explication: "« خَوْفَ أَنْ يَفْتِنَهُمْ الْعَدُوُّ »." },
+      { q: "Que disait l'avis que Khalīl écarte ?", choix: ["Chacun prie seul", "On prie en un seul groupe", "On forme trois groupes", "On retarde la prière"], bonne: 1, explication: "« وَيُصَلُّونَ جَمَاعَةً وَاحِدَةً » (al-Dasūqī)." },
+      { q: "Mise en situation : d'un poste de garde, on voit toute la vallée en regardant vers la qibla. Peut-on se passer de gardes pendant la prière ?", choix: ["Oui, puisqu'on voit tout", "Oui, si la prière est courte", "Oui, si l'imam surveille", "Non"], bonne: 3, explication: "« وَأَمْكَنَ صَلَاتُهُمْ جَمِيعًا فَلَا يَعْدِلُ عَنْ صَلَاةِ الْخَوْفِ » (Ashhab)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "391" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 391 (Shamela 21604, page 390) ; témoins : al-Kharashī et al-ʿAdawī (91/447–448) ; al-Mawwāq (21611/710) ; ʿUlaysh (21614/443)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-02c",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 2,
+    titre: "Ou s'ils prient sur leurs montures",
+    titre_ar: "أَوْ عَلَى دَوَابِّهِمْ",
+    objectif: "Savoir comment prier en groupe quand on ne peut pas descendre de sa monture.",
+    matn: "أَوْ عَلَى دَوَابِّهِمْ",
+    regle_pratique: "Si le danger oblige à rester sur sa monture, on prie dessus par gestes, toujours en deux groupes et derrière un imam ; si l'on peut descendre sans risque, on prie au sol.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Sur une monture, on ne peut ni s'incliner ni se prosterner vraiment. On remplace ces mouvements par des gestes, إِيمَاء (îmâ') : « يُصَلُّونَ بِالْإِيمَاءِ لِلضَّرُورَةِ » (al-Dardīr). L'imam fait de même. C'est une exception : d'ordinaire, celui qui prie par gestes ne dirige pas quelqu'un qui prie par gestes. Elle s'explique par la nécessité. Et elle s'arrête avec elle : « لَا يُصَلُّونَ عَلَى الدَّوَابِّ إلَّا عِنْدَ الْحَاجَةِ لَهَا » (al-Dasūqī). Ne confondez pas avec le cas où l'on ne peut pas former deux groupes : là, chacun prie seul, sans imam.",
+    aqwal: [
+      { auteur: "« عج » (sigle d'un commentateur, cité par al-ʿAdawī)", avis: "L'imam prie lui aussi par gestes ; c'est une exception, à cause de la nécessité.", statut: "non_precise" },
+      { auteur: "Ashhab (al-Dhakhīra)", avis: "Ils peuvent prier en groupe sur leurs montures, en deux groupes, s'ils y sont contraints.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on se répartit aussi quand on est « رُكْبَانًا », sur une monture (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī, al-Kharashī, al-ʿAdawī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Quatre cavaliers traversent un plateau ; une meute de loups les suit, et descendre serait dangereux. L'imam et un compagnon commencent la prière à cheval, en se penchant pour l'inclinaison et davantage pour la prosternation. Les deux autres surveillent, puis prennent leur tour.",
+    erreurs_frequentes: [
+      "Rester sur sa monture par confort, alors que l'on peut descendre sans danger.",
+      "Croire qu'à cheval on ne peut plus prier derrière un imam."
+    ],
+    termes: [
+      { ar: "دَابَّة", translit: "dâbba", def: "Monture, bête qu'on monte." },
+      { ar: "إِيمَاء", translit: "îmâ'", def: "Geste qui figure un acte qu'on ne peut accomplir (s'incliner vers le sol pour le tayammoum ou la prosternation)." }
+    ],
+    quiz: [
+      { q: "Comment prie-t-on sur sa monture ?", choix: ["Sans bouger", "Par gestes", "Debout sur la selle", "En récitant seulement"], bonne: 1, explication: "« يُصَلُّونَ بِالْإِيمَاءِ لِلضَّرُورَةِ »." },
+      { q: "Quand est-ce permis dans la prière de la peur ?", choix: ["Toujours", "En voyage seulement", "Quand on en a besoin", "Quand l'imam est âgé"], bonne: 2, explication: "« إلَّا عِنْدَ الْحَاجَةِ لَهَا »." },
+      { q: "L'imam est lui aussi sur sa monture. Que fait-il ?", choix: ["Il descend", "Il laisse chacun prier seul", "Il se tait", "Il prie par gestes, comme les autres"], bonne: 3, explication: "« وَكَذَلِكَ إمَامُهُمْ يُصَلِّي بِالْإِيمَاءِ »." },
+      { q: "Mise en situation : quatre cavaliers sont suivis par des loups. Deux peuvent faire la garde. Comment prient-ils ?", choix: ["À cheval, en deux groupes, derrière un imam", "À cheval, tous en même temps", "Au sol, quoi qu'il arrive", "Ils ne prient pas"], bonne: 0, explication: "« عَلَى الدَّوَابِّ إيمَاءً مَعَ الْقَسْمِ مُؤْتَمِّينَ لِإِمْكَانِهِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "391-392" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Qualification : « mubah » vise le fait de prier sur sa monture, permis en cas de besoin ; la répartition reste une sunna (fiche 01).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 391–392 (Shamela 21604, pages 390–391) ; témoins : al-Kharashī et al-ʿAdawī (91/447–448) ; ʿUlaysh (21614/443) ; al-Dhakhīra (1717/823)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-03",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 3,
+    titre: "Deux groupes, pas davantage",
+    titre_ar: "قِسْمَيْنِ",
+    objectif: "Savoir en combien de groupes se répartir, et combien il faut être.",
+    matn: "قِسْمَيْنِ",
+    regle_pratique: "L'imam forme deux groupes, jamais trois ou quatre ; ils peuvent être inégaux, et trois personnes suffisent : deux prient, la troisième garde.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Si l'imam forme plus de deux groupes et fait une rakʿa avec chacun, la prière de certains est nulle (voir la fiche 13)."
+    },
+    explication: "Al-Ḥaṭṭāb est net : « السُّنَّةَ قَسْمُهُمْ قِسْمَيْنِ لَا أَكْثَرَ ». Faut-il deux moitiés égales ? Al-Bisāṭī le lit dans les mots de Khalīl, mais il en voit la limite : si moins de la moitié suffit pour la garde, on n'y laisse pas plus d'hommes qu'il n'en faut. Al-Ḥaṭṭāb répond que l'on peut se répartir dès que certains peuvent laisser le combat. Al-Dasūqī le dit clairement : « فَلَا يُشْتَرَطُ تَسَاوِي الطَّائِفَتَيْنِ فِي الْعَدَدِ ». Un tout petit groupe le peut aussi. Avec trois personnes, l'une garde ; les deux autres, dont l'imam, prient.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Même trois personnes peuvent prier ainsi, contrairement à ce que dit ash-Shāfiʿī, pour qui un groupe compte au moins trois personnes.", statut: "non_precise" },
+      { auteur: "Al-Bisāṭī (par al-Ḥaṭṭāb)", avis: "Khalīl semble demander deux groupes égaux ; si la garde demande plus de la moitié des hommes, il ne faudrait pas prier de cette manière.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : deux groupes, « تَسَاوَيَا أَوْ لَا », égaux ou non (al-Dardīr).",
+    tarjih_hattab: "Contre al-Bisāṭī, il comprend que l'on peut se répartir dès que certains peuvent laisser le combat : « ظَاهِرُ كَلَامِهِمْ جَوَازُ الْقَسْمِ حَيْثُ أَمْكَنَ تَرْكُ الْقِتَالِ لِبَعْضِهِمْ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite l'argument de Sanad : le but est de ne négliger ni la prière ni l'ennemi ; un petit nombre peut l'atteindre comme un grand."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr et al-Dasūqī n'exigent pas l'égalité des deux groupes."
+    ],
+    exemple: "Trois bergers passent la nuit dehors et des chiens errants attaquent le troupeau. À l'heure du ʿichâ', l'un garde pendant que les deux autres prient ensemble. Puis il rejoint l'imam pour la suite, et celui qui a terminé prend la garde.",
+    erreurs_frequentes: [
+      "Former autant de groupes que la prière a de rakʿa.",
+      "Renoncer à prier ainsi parce que l'on n'est que trois."
+    ],
+    termes: [
+      { ar: "طَائِفَة", translit: "tâ'ifa", def: "Groupe de fidèles ; dans la prière de la peur, chacune des deux parties qui prient avec l'imam." }
+    ],
+    quiz: [
+      { q: "Combien de groupes l'imam forme-t-il ?", choix: ["Un par rakʿa", "Trois", "Autant qu'il veut", "Deux"], bonne: 3, explication: "« قِسْمَيْنِ لَا أَكْثَرَ »." },
+      { q: "Mise en situation : trois bergers doivent surveiller leur troupeau attaqué. Peuvent-ils prier de cette manière ?", choix: ["Oui : deux prient, le troisième garde", "Non, ils sont trop peu", "Oui, si un quatrième arrive", "Non, chacun prie seul"], bonne: 0, explication: "« كَثَلَاثَةٍ يُصَلِّي اثْنَانِ وَيَحْرُسُ الثَّالِثُ »." },
+      { q: "Les deux groupes doivent-ils être égaux ?", choix: ["Oui, toujours", "Oui, dans les prières de quatre rakʿa", "Non", "Oui, en voyage"], bonne: 2, explication: "« فَلَا يُشْتَرَطُ تَسَاوِي الطَّائِفَتَيْنِ فِي الْعَدَدِ »." },
+      { q: "Que répond al-Ḥaṭṭāb à al-Bisāṭī ?", choix: ["Il faut deux moitiés exactes", "On se répartit dès que certains peuvent laisser le combat", "Il faut au moins six personnes", "Il faut trois groupes"], bonne: 1, explication: "« حَيْثُ أَمْكَنَ تَرْكُ الْقِتَالِ لِبَعْضِهِمْ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "185-186" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 391–392 (Shamela 21604, pages 390–391) ; témoins : al-ʿAdawī (91/447) ; al-Mawwāq (21611/710) ; ʿUlaysh (21614/443) ; al-Dhakhīra (1717/818)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-04",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 4,
+    titre: "L'imam leur apprend comment prier ainsi",
+    titre_ar: "وَعَلَّمَهُمْ",
+    objectif: "Savoir quand l'imam doit expliquer la prière de la peur avant de la commencer.",
+    matn: "وَعَلَّمَهُمْ",
+    regle_pratique: "Avant de commencer, l'imam explique à tous comment la prière va se dérouler : il le doit s'ils l'ignorent ou s'il craint qu'ils ne s'embrouillent ; sinon, c'est recommandé.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet sur la prière."
+    },
+    explication: "Cette prière est inhabituelle : on quitte l'imam en cours de route, on finit seul, on échange les places. Sans explication, on s'embrouille : c'est le تَخْلِيط (takhlît). L'imam les instruit donc, « وُجُوبًا إنْ جَهِلُوا أَوْ خَافَ تَخْلِيطَهُمْ » (al-Dardīr) : c'est obligatoire s'ils ne savent pas ou s'il craint la confusion. Un simple doute compte déjà comme une crainte (al-Dasūqī). Et s'ils savent déjà ? Il le leur rappelle quand même, à titre recommandé : dans un moment aussi terrible, on peut oublier (al-ʿAdawī).",
+    aqwal: [
+      { auteur: "Al-Bisāṭī (par al-Ḥaṭṭāb)", avis: "Les mots de Khalīl indiquent une obligation.", statut: "non_precise" },
+      { auteur: "Al-Kāfī (par al-Mawwāq)", avis: "S'il craint que l'ennemi ne les surprenne avant la fin, l'imam leur montre comment prier, fait faire l'appel, puis forme les deux groupes.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : obligatoire en cas d'ignorance ou de crainte de confusion, « وَإِلَّا فَنَدْبًا », sinon recommandé (al-Dardīr).",
+    tarjih_hattab: "Il admet l'obligation que lit al-Bisāṭī, mais dans un cas précis : « وَهُوَ ظَاهِرٌ إذَا خَافَ التَّخْلِيطَ ».",
+    tanbihat: [],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb et al-Dardīr lient tous deux l'obligation à la crainte de la confusion ; al-Dardīr y ajoute l'ignorance."
+    ],
+    exemple: "Avant l'aube, l'imam réunit les hommes du camp : « Le premier groupe prie une rakʿa avec moi, finit seul la seconde, salue et prend la garde. Je reste debout. Le second groupe vient alors et prie avec moi ma seconde rakʿa. » Il fait répéter, puis demande l'appel.",
+    erreurs_frequentes: [
+      "Commencer sans rien dire, en comptant sur ceux qui savent.",
+      "Expliquer après l'entrée en prière."
+    ],
+    termes: [
+      { ar: "تَخْلِيط", translit: "takhlît", def: "Confusion ; ici, le fait de s'embrouiller dans le déroulement de la prière." }
+    ],
+    quiz: [
+      { q: "Les hommes n'ont jamais prié ainsi. L'imam doit-il leur expliquer ?", choix: ["Oui, c'est obligatoire", "Non, ils le suivront", "C'est déconseillé", "C'est à chacun de se renseigner"], bonne: 0, explication: "« وُجُوبًا إنْ جَهِلُوا »." },
+      { q: "Ils savent tous et il ne craint aucune confusion. Que vaut le rappel ?", choix: ["Il est interdit", "Il est obligatoire", "Il est inutile", "Il est recommandé"], bonne: 3, explication: "« وَإِلَّا فَنَدْبًا »." },
+      { q: "Mise en situation : l'imam n'est pas sûr que tous aient compris. Que fait-il ?", choix: ["Il commence sans attendre", "Il leur explique : son doute suffit", "Il prie seul", "Il désigne un autre imam"], bonne: 1, explication: "« مَا يَشْمَلُ الشَّكَّ فِي ذَلِكَ وَتَوَهُّمَهُ »." },
+      { q: "Pourquoi le rappeler même à ceux qui savent ?", choix: ["Pour gagner du temps", "Parce que la règle change", "Parce que l'on peut oublier dans un tel moment", "Pour les occuper"], bonne: 2, explication: "« لِاحْتِمَالِ نِسْيَانِهِمْ فِي تِلْكَ الْحَالَةِ الْفَظِيعَةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "186" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib et al-Kharashī portent « وَعِلْمُهُمْ » ; lu « وَعَلَّمَهُمْ » avec al-Dardīr et ʿUlaysh, qui précise les voyelles : « بِفَتَحَاتٍ مُثَقَّلًا » (n° 1296).",
+      "Qualification : « wajib » vaut en cas d'ignorance ou de crainte de confusion ; sinon, c'est recommandé.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 392 (Shamela 21604, page 391) ; témoins : al-Kharashī et al-ʿAdawī (91/448) ; al-Mawwāq (21611/710) ; ʿUlaysh (21614/443)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-04b",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 4,
+    titre: "Il prie avec l'appel et l'iqāma",
+    titre_ar: "وَصَلَّى بِأَذَانٍ وَإِقَامَةٍ",
+    objectif: "Savoir si l'appel et l'iqāma restent demandés en situation de danger.",
+    matn: "وَصَلَّى بِأَذَانٍ وَإِقَامَةٍ",
+    regle_pratique: "La prière de la peur s'ouvre comme les autres : on fait l'appel, puis l'iqāma, et l'imam commence avec le premier groupe.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Le danger ne fait pas tomber l'appel, أَذَان (adhân), ni la إِقَامَة (iqâma). Al-Dasūqī nuance l'appel. Chez soi, c'est une sunna. En voyage, si le groupe n'attend personne d'autre, il est seulement recommandé : « وَإِلَّا كَانَ مَنْدُوبًا إنْ لَمْ يَطْلُبُوا غَيْرَهُمْ ». L'ordre à suivre est simple : l'imam explique la prière, fait faire l'appel, forme les deux groupes (al-Kāfī, par al-Mawwāq), puis commence.",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Quand il y a danger, l'imam prie avec l'appel et l'iqāma.", statut: "non_precise" },
+      { auteur: "ʿAbq et « شب » (sigle d'un commentateur), cités par al-ʿAdawī", avis: "L'appel est une sunna chez soi, et aussi en voyage si l'on est nombreux ou si l'on attend d'autres personnes ; sinon il est recommandé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on prie « بِأَذَانٍ وَإِقَامَةٍ » (al-Dardīr) ; al-Dasūqī précise le statut de l'appel.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Point à comparer — un groupe nombreux en voyage, qui n'attend personne. ʿAbq et « شب » : l'appel est une sunna. Al-ʿAdawī relève que cela contredit le chapitre de l'appel, où il est seulement recommandé, semble-t-il même s'ils sont nombreux."
+    ],
+    exemple: "Un village est menacé et des hommes veillent autour. À l'heure du maghrib, l'un des hommes fait l'appel. L'imam forme les deux groupes ; on prononce l'iqāma, et il entre en prière avec le premier.",
+    erreurs_frequentes: [
+      "Supprimer l'appel et l'iqāma en pensant que le danger en dispense."
+    ],
+    termes: [
+      { ar: "أَذَان", translit: "adhân", def: "Appel à la prière : l'annonce de l'entrée du temps de la prière, par des formules prescrites." },
+      { ar: "إِقَامَة", translit: "iqâma", def: "Second appel, dit juste avant de commencer la prière obligatoire." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un groupe menacé dans son village va prier en se relayant. Fait-il l'appel et l'iqāma ?", choix: ["Aucun des deux", "L'appel seulement", "L'iqāma seulement", "Les deux"], bonne: 3, explication: "« وَصَلَّى بِأَذَانٍ وَإِقَامَةٍ »." },
+      { q: "Quel est le statut de l'appel quand on est chez soi ?", choix: ["Déconseillé", "Sunna", "Simplement permis", "Interdit"], bonne: 1, explication: "« وَكَذَا الْأَذَانُ إنْ كَانُوا بِحَضَرٍ »." },
+      { q: "Des voyageurs n'attendent personne d'autre. Que vaut l'appel pour eux, d'après al-Dasūqī ?", choix: ["Il est obligatoire", "Il est interdit", "Il est recommandé", "Il annule la prière"], bonne: 2, explication: "« كَانَ مَنْدُوبًا إنْ لَمْ يَطْلُبُوا غَيْرَهُمْ »." },
+      { q: "Que fait l'imam avant de demander l'appel, d'après al-Kāfī ?", choix: ["Il montre aux hommes comment ils vont prier", "Il prie seul deux rakʿa", "Il renvoie le second groupe", "Il prononce un sermon"], bonne: 0, explication: "« عَرَّفَهُمْ الْإِمَامُ كَيْفَ يُصَلُّونَ، ثُمَّ أَمَرَ بِالْأَذَانِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "392" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Corrigé : al-Dasūqī (21604/391) porte « وَالْإِمَامَةُ سُنَّةٌ » en expliquant « بِأَذَانٍ وَإِقَامَةٍ » ; lu « وَالْإِقَامَةُ », avec « شب » par al-ʿAdawī : « وَإِقَامَةٍ لِكُلِّ صَلَاةٍ عَلَى طَرِيقِ السُّنَّةِ » (n° 1299).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 392 (Shamela 21604, page 391) ; témoins : al-Kharashī et al-ʿAdawī (91/448) ; al-Mawwāq (21611/710) ; ʿUlaysh (21614/443)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-210 */
+  /* FIN-UNITE-212 */
 ]);

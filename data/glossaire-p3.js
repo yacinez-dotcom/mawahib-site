@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.20
+/* Données — Glossaire, partie 3 — v2.21
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -184,7 +184,8 @@
    v2.17 : 2 termes de l’unité 207 (sal-01-16-39 à -43) ; « زَوَال », « حَصْبَاء », « لَاغٍ », « خُطْبَة », « رَحْبَة », « ذَرِيعَة », « لَغْو », « إِشَارَة », déjà définis, restent dans les fiches seulement.
    v2.18 : 10 termes de l’unité 208 (sal-01-16-44 à -49) ; « نَافِلَة », « أَذَان », « قِيمَة », « هِبَة », déjà définis, restent dans les fiches seulement.
    v2.19 : 6 termes de l’unité 209 (sal-01-16-49b à -51b) ; « عُذْر », « جُذَام », « بَرَص », « عَوْرَة », déjà définis, restent dans les fiches seulement.
-   v2.20 : 3 termes de l’unité 210 (sal-01-16-52 à -54b) ; « أَعْمَى », « صَلَاةُ الْعِيدِ », déjà définis, restent dans les fiches seulement. */
+   v2.20 : 3 termes de l’unité 210 (sal-01-16-52 à -54b) ; « أَعْمَى », « صَلَاةُ الْعِيدِ », déjà définis, restent dans les fiches seulement.
+   v2.21 : 4 termes de l’unité 212 (sal-01-17-01 à -04b) ; « صَلَاةُ الْخَوْف », « رُخْصَة », « الْوَقْتُ الْمُخْتَارُ », « طَائِفَة », « قِبْلَة », « دَابَّة », « إِيمَاء », « أَذَان », « إِقَامَة », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -942,6 +943,11 @@ App.data.ajouterTermes([
   /* Unité 210 */
   { ar: "ثُوم", translit: "thoûm", def: "Ail." },
   { ar: "رِيحٌ عَاصِفَةٌ", translit: "rîhoun ʿâsifa", def: "Vent violent." },
-  { ar: "عِرْس", translit: "ʿirs", def: "Épouse ; ici, la nouvelle épouse." }
+  { ar: "عِرْس", translit: "ʿirs", def: "Épouse ; ici, la nouvelle épouse." },
+  /* Unité 212 */
+  { ar: "قِتَالٌ جَائِزٌ", translit: "qitâloun jâ'iz", def: "Combat que la Loi autorise, qu'il soit obligatoire ou simplement permis, comme repousser celui qui veut prendre vos biens." },
+  { ar: "حِرَاسَة", translit: "hirâsa", def: "Garde ; ici, celle qu'assure un groupe pendant que l'autre prie." },
+  { ar: "وِجَاه", translit: "wijâh", def: "Face à, en direction de ; on dit aussi woujâh." },
+  { ar: "تَخْلِيط", translit: "takhlît", def: "Confusion ; ici, le fait de s'embrouiller dans le déroulement de la prière." }
 /* FIN-GLOSSAIRE */
 ]);
