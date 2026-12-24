@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.4 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.5 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -17,7 +17,12 @@
           p. 205–207, Shamela 569/755–757), rangés dans l'ordre du matn, et 7 segments absents du « ص », d'après al-Dardīr (t. 1,
           p. 405–407, Shamela 21604/404–406), contrôlés sur al-Kharashī (91/463–466), al-Mawwāq (21611/740–745), ʿUlaysh
           (21614/463–466) et le Mukhtaṣar seul (11355/70) (unité 228, n° 1342, 1343).
-   v1.4 : titre de sal-01-20-11b corrigé : la réserve « وَفِيهِ نَظَرٌ » est d'al-Māzirī, non de Khalīl (unité 231, n° 1355). */
+   v1.4 : titre de sal-01-20-11b corrigé : la réserve « وَفِيهِ نَظَرٌ » est d'al-Māzirī, non de Khalīl (unité 231, n° 1355).
+   v1.5 : faṣl sal-01-21 (« فَصْلٌ فِي وُجُوبِ غُسْلِ الْمَيِّتِ … », les funérailles), première partie, 78 segments : 59 lemmes du « ص » de
+          Mawāhib (t. 2, p. 207–227, Shamela 569/757–777), réunis en 54 numéros (un lemme découpé en deux : 35, 35b), et 23 segments
+          absents du « ص », d'après al-Dardīr (t. 1, p. 408–418, Shamela 21604/407–417), contrôlés sur al-Kharashī (91/467–481),
+          al-Mawwāq (21611/746–772), ʿUlaysh (21614/467–486) et le Mukhtaṣar seul (11355/71–72) (unité 232, n° 1358 à 1361).
+          Des lemmes voisins sont réunis parce que le socle limite le numéro à deux chiffres et que le « ص » compte 108 lemmes. */
 App.data.completerPlan({
   kutub: [
     {
@@ -162,6 +167,93 @@ App.data.completerPlan({
                 { id: "sal-01-20-10b", titre: "L'imam ne commande ni ce jeûne ni cette aumône, mais le repentir et la réparation des torts", titre_ar: "وَلَا يَأْمُرُ بِهِمَا الْإِمَامُ بَلْ بِتَوْبَةٍ وَرَدِّ تَبِعَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 406–407 */
                 { id: "sal-01-20-11", titre: "Permis : prier des surérogatoires avant et après elle", titre_ar: "وَجَازَ تَنَفُّلٌ قَبْلَهَا وَبَعْدَهَا" }, /* t. 2, p. 207 */
                 { id: "sal-01-20-11b", titre: "Al-Lakhmī a préféré que ceux qui ont de l'eau prient chez eux pour ceux qui en manquent ; al-Māzirī juge cela discutable", titre_ar: "وَاخْتَارَ إقَامَةَ غَيْرِ الْمُحْتَاجِ بِمَحَلِّهِ لِمُحْتَاجٍ قَالَ وَفِيهِ نَظَرٌ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 407 ; al-Kharashī s'arrête à « لِمُحْتَاجٍ », sans « بِمَحَلِّهِ » ; al-Mawwāq : « وَقَالَ فِيهِ نَظَرٌ » (n° 1343) */
+              ]
+            },
+            /* sal-01-21 — déjà présent dans data/plan.js (titre, masāʾil vides) : ses masāʾil sont ajoutées ici.
+               Première partie : du lavage au parfum du linceul. Suite (convoi, enterrement, visite des tombes, martyr…) : unité 233. */
+            {
+              id: "sal-01-21",
+              titre: "Les funérailles",
+              titre_ar: "الْجَنَائِزُ",
+              masail: [
+                { id: "sal-01-21-01", titre: "Laver le défunt et prier sur lui : obligation ou sunna ? Deux avis ; l'enterrer et l'envelopper est obligatoire", titre_ar: "فِي وُجُوبِ غُسْلِ الْمَيِّتِ بِمُطَهِّرٍ وَلَوْ بِزَمْزَمَ وَالصَّلَاةِ عَلَيْهِ كَدَفْنِهِ وَكَفْنِهِ وَسُنِّيَّتِهِمَا خِلَافٌ" }, /* t. 2, p. 207–210 */
+                { id: "sal-01-21-01b", titre: "Le lavage et la prière vont ensemble : qui a droit à l'un a droit à l'autre", titre_ar: "وَتَلَازَمَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 408 */
+                { id: "sal-01-21-02", titre: "On lave le défunt comme pour le grand lavage, par adoration, sans intention requise", titre_ar: "وَغُسِّلَ كَالْجَنَابَةِ تَعَبُّدًا بِلَا نِيَّةٍ" }, /* t. 2, p. 210 ; réunit deux lemmes du « ص », « وَغُسْلٌ كَالْجَنَابَةِ » et « بِلَا نِيَّةٍ » ; « تَعَبُّدًا » complété d'après al-Dardīr (t. 1, p. 408) */
+                { id: "sal-01-21-03", titre: "Le conjoint passe en premier pour laver, si le mariage est valide", titre_ar: "وَقُدِّمَ الزَّوْجَانِ إنْ صَحَّ النِّكَاحُ" }, /* t. 2, p. 210 */
+                { id: "sal-01-21-04", titre: "Mariage non valide : seulement s'il n'est plus annulable ; on lui donne raison devant le juge", titre_ar: "إلَّا أَنْ يَفُوتَ فَاسِدُهُ بِالْقَضَاءِ" }, /* t. 2, p. 210 ; « بِالْقَضَاءِ », absent du « ص », se rattache à « وَقُدِّمَ » (fiche 03) selon al-Dardīr (t. 1, p. 408) */
+                { id: "sal-01-21-05", titre: "Même si le conjoint est esclave, avec l'accord de son maître", titre_ar: "وَإِنْ رَقِيقًا أَذِنَ سَيِّدُهُ" }, /* t. 2, p. 210 */
+                { id: "sal-01-21-05b", titre: "Même si le mariage n'a pas été consommé", titre_ar: "أَوْ قَبْلَ بِنَاءٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 408 */
+                { id: "sal-01-21-06", titre: "Même si l'un des deux avait un défaut qui permettait d'annuler le mariage", titre_ar: "أَوْ بِأَحَدِهِمَا عَيْبٌ" }, /* t. 2, p. 211 */
+                { id: "sal-01-21-06b", titre: "Même si la veuve a accouché après la mort de son mari", titre_ar: "أَوْ وَضَعَتْ بَعْدَ مَوْتِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 408 */
+                { id: "sal-01-21-07", titre: "Mieux vaut s'en abstenir s'il a épousé la sœur de la défunte, ou si la veuve s'est remariée", titre_ar: "وَالْأَحَبُّ نَفْيُهُ إنْ تَزَوَّجَ أُخْتَهَا أَوْ تَزَوَّجَتْ غَيْرَهُ" }, /* t. 2, p. 211 */
+                { id: "sal-01-21-07b", titre: "Mais non la femme répudiée que l'on peut reprendre, ni l'épouse juive ou chrétienne, sauf en présence d'un musulman", titre_ar: "لَا رَجْعِيَّةٌ وَكِتَابِيَّةٌ إلَّا بِحَضْرَةِ مُسْلِمٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 409 */
+                { id: "sal-01-21-08", titre: "Le maître et l'esclave qui lui était permise peuvent se laver l'un l'autre", titre_ar: "وَإِبَاحَةُ الْوَطْءِ لِلْمَوْتِ بِرِقٍّ تُبِيحُ الْغُسْلَ مِنْ الْجَانِبَيْنِ" }, /* t. 2, p. 211 ; « ص » : « لِمَوْتٍ » et « يُبِيحُ » */
+                { id: "sal-01-21-09", titre: "Puis le parent le plus proche", titre_ar: "ثُمَّ أَقْرَبُ أَوْلِيَائِهِ" }, /* t. 2, p. 211 */
+                { id: "sal-01-21-09b", titre: "Puis un homme étranger à la famille", titre_ar: "ثُمَّ أَجْنَبِيٌّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 410 */
+                { id: "sal-01-21-10", titre: "Puis une proche parente, avec qui le mariage est interdit", titre_ar: "ثُمَّ امْرَأَةٌ مَحْرَمٌ" }, /* t. 2, p. 212 */
+                { id: "sal-01-21-11", titre: "Le couvre-t-elle en entier, ou seulement son intimité ? Deux interprétations", titre_ar: "وَهَلْ تَسْتُرُهُ أَوْ عَوْرَتَهُ تَأْوِيلَانِ" }, /* t. 2, p. 212 */
+                { id: "sal-01-21-12", titre: "S'il n'y a que des femmes étrangères : on lui fait l'ablution sèche jusqu'aux coudes", titre_ar: "ثُمَّ يُمِّمَ لِمِرْفَقَيْهِ" }, /* t. 2, p. 212 */
+                { id: "sal-01-21-13", titre: "De même s'il n'y a pas d'eau", titre_ar: "كَعَدَمِ الْمَاءِ" }, /* t. 2, p. 212 */
+                { id: "sal-01-21-14", titre: "De même si l'eau risque de détacher les chairs ou la peau", titre_ar: "وَتَقْطِيعِ الْجَسَدِ وَتَزْلِيعِهِ" }, /* t. 2, p. 212 */
+                { id: "sal-01-21-14b", titre: "Le blessé ou le varioleux : on verse seulement l'eau, si la peau ne risque rien", titre_ar: "وَصُبَّ عَلَى مَجْرُوحٍ أَمْكَنَ مَاءٌ كَمَجْدُورٍ إنْ لَمْ يُخَفْ تَزَلُّعُهُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 410 */
+                { id: "sal-01-21-14c", titre: "Une femme est lavée par sa plus proche parente, puis par une étrangère", titre_ar: "وَالْمَرْأَةَ أَقْرَبُ امْرَأَةٍ ثُمَّ أَجْنَبِيَّةٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 410 */
+                { id: "sal-01-21-15", titre: "On enroule ses cheveux, sans les tresser", titre_ar: "وَلُفَّ شَعْرُهَا وَلَا يُضَفَّرُ" }, /* t. 2, p. 212 ; « ص » : « وَلَا يُضَفَّرُ » seulement ; complété d'après al-Dardīr (t. 1, p. 410), qui retient au contraire qu'il est recommandé de les tresser */
+                { id: "sal-01-21-16", titre: "Puis par un proche parent, à travers un tissu", titre_ar: "ثُمَّ مَحْرَمٌ فَوْقَ ثَوْبٍ" }, /* t. 2, p. 212 */
+                { id: "sal-01-21-16b", titre: "Puis, faute de mieux, on lui fait l'ablution sèche jusqu'aux poignets", titre_ar: "ثُمَّ يُمِّمَتْ لِكُوعَيْهَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 411 */
+                { id: "sal-01-21-17", titre: "On couvre le défunt du nombril aux genoux, même si c'est le conjoint qui lave", titre_ar: "وَسُتِرَ مِنْ سُرَّتِهِ لِرُكْبَتَيْهِ وَإِنْ زَوْجًا" }, /* t. 2, p. 212 ; réunit deux lemmes du « ص », qui porte « وَسَتْرٌ » */
+                { id: "sal-01-21-18", titre: "Premier pilier de la prière sur le défunt : l'intention", titre_ar: "وَرُكْنُهَا النِّيَّةُ" }, /* t. 2, p. 213 */
+                { id: "sal-01-21-19", titre: "Deuxième pilier : quatre takbīr", titre_ar: "وَأَرْبَعُ تَكْبِيرَاتٍ" }, /* t. 2, p. 213 */
+                { id: "sal-01-21-20", titre: "Si l'imam en ajoute un, on ne l'attend pas", titre_ar: "وَإِنْ زَادَ لَمْ يُنْتَظَرْ" }, /* t. 2, p. 213 ; « ص » : « لَمْ يَنْتَظِرْ » */
+                { id: "sal-01-21-21", titre: "Troisième pilier : l'invocation pour le défunt", titre_ar: "وَالدُّعَاءُ" }, /* t. 2, p. 213–216 */
+                { id: "sal-01-21-22", titre: "On invoque aussi après le quatrième takbīr, selon le choix d'al-Lakhmī", titre_ar: "وَدَعَا بَعْدَ الرَّابِعَةِ عَلَى الْمُخْتَارِ" }, /* t. 2, p. 216 ; « ص » : « وَدُعَاءٌ » */
+                { id: "sal-01-21-23", titre: "Des takbīr sans invocation, ou le salut après trois : on refait la prière", titre_ar: "وَإِنْ وَالَاهُ أَوْ سَلَّمَ بَعْدَ ثَلَاثٍ أَعَادَ" }, /* t. 2, p. 217 ; « ص » : à partir de « أَوْ سَلَّمَ » ; complété d'après al-Dardīr (t. 1, p. 412) */
+                { id: "sal-01-21-23b", titre: "S'il est déjà enterré, on la refait sur la tombe", titre_ar: "وَإِنْ دُفِنَ فَعَلَى الْقَبْرِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 412 ; al-Dardīr (t. 1, p. 412–413) juge faible cette partie */
+                { id: "sal-01-21-24", titre: "Quatrième pilier : un seul salut, à voix basse", titre_ar: "وَتَسْلِيمَةٌ خَفِيفَةٌ" }, /* t. 2, p. 217 */
+                { id: "sal-01-21-24b", titre: "L'imam se fait entendre de ceux qui sont près de lui", titre_ar: "وَسَمَّعَ الْإِمَامُ مَنْ يَلِيهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 413 */
+                { id: "sal-01-21-25", titre: "Le retardataire attend le takbīr suivant", titre_ar: "وَصَبَرَ الْمَسْبُوقُ لِلتَّكْبِيرِ" }, /* t. 2, p. 217 ; « ص » : « وَصَبْرُ الْمَسْبُوقِ » */
+                { id: "sal-01-21-25b", titre: "Il rattrape avec les invocations si l'on laisse le corps en place, sinon par des takbīr à la suite", titre_ar: "وَدَعَا إنْ تُرِكَتْ وَإِلَّا وَالَى" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 413 */
+                { id: "sal-01-21-26", titre: "On l'enveloppe dans ce qu'il portait pour le vendredi", titre_ar: "وَكُفِّنَ بِمَلْبُوسِهِ لِجُمُعَةٍ" }, /* t. 2, p. 218 */
+                { id: "sal-01-21-26b", titre: "Le linceul et l'enterrement se paient avant les dettes, sauf celles garanties par un gage", titre_ar: "وَقُدِّمَ كَمَئُونَةِ الدَّفْنِ عَلَى دَيْنِ غَيْرِ الْمُرْتَهِنِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 413 */
+                { id: "sal-01-21-26c", titre: "Même s'il faut un second linceul parce que le premier a été volé", titre_ar: "وَلَوْ سُرِقَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 413 */
+                { id: "sal-01-21-27", titre: "Le linceul volé, retrouvé après avoir été remplacé, revient aux héritiers s'il n'y a pas de dette", titre_ar: "ثُمَّ إنْ وُجِدَ وَعُوِّضَ وُرِثَ إنْ فُقِدَ الدَّيْنُ" }, /* t. 2, p. 218 ; « ص » : « إنْ فُقِدَ الدَّيْنُ » seulement ; complété d'après al-Dardīr (t. 1, p. 413) */
+                { id: "sal-01-21-28", titre: "De même si une bête a dévoré le corps", titre_ar: "كَأَكْلِ السَّبُعِ الْمَيِّتَ" }, /* t. 2, p. 218 */
+                { id: "sal-01-21-29", titre: "Les frais sont dus par celui qui l'entretenait, parent ou maître, mais non par le mari", titre_ar: "وَهُوَ عَلَى الْمُنْفِقِ بِقَرَابَةٍ أَوْ رِقٍّ لَا زَوْجِيَّةٍ" }, /* t. 2, p. 218 ; réunit deux lemmes du « ص » ; « لَا زَوْجِيَّةٍ » complété d'après al-Dardīr (t. 1, p. 414) */
+                { id: "sal-01-21-29b", titre: "Le pauvre : le Trésor public paie, sinon les musulmans", titre_ar: "وَالْفَقِيرُ مِنْ بَيْتِ الْمَالِ وَإِلَّا فَعَلَى الْمُسْلِمِينَ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 414 */
+                { id: "sal-01-21-30", titre: "Recommandé au mourant : avoir bonne opinion de Dieu", titre_ar: "وَنُدِبَ تَحْسِينُ ظَنِّهِ بِاَللَّهِ تَعَالَى" }, /* t. 2, p. 218–219 */
+                { id: "sal-01-21-31", titre: "Le tourner vers la qibla quand son regard se fige, sur le côté droit, sinon sur le dos", titre_ar: "وَتَقْبِيلُهُ عِنْدَ إحْدَادِهِ عَلَى أَيْمَنَ ثُمَّ ظَهْرٍ" }, /* t. 2, p. 219 */
+                { id: "sal-01-21-32", titre: "Éloigner de lui la femme qui a ses règles et celui qui est en état de grande impureté", titre_ar: "وَتَجَنُّبُ حَائِضٍ وَجُنُبٍ لَهُ" }, /* t. 2, p. 219 */
+                { id: "sal-01-21-33", titre: "Dire près de lui l'attestation de foi", titre_ar: "وَتَلْقِينُهُ الشَّهَادَةَ" }, /* t. 2, p. 219–220 */
+                { id: "sal-01-21-34", titre: "Lui fermer les yeux", titre_ar: "وَتَغْمِيضُهُ" }, /* t. 2, p. 220–221 */
+                { id: "sal-01-21-35", titre: "Une fois mort : lui maintenir la mâchoire et assouplir ses articulations avec douceur", titre_ar: "وَشَدُّ لَحْيَيْهِ إذَا قَضَى وَتَلْيِينُ مَفَاصِلِهِ بِرِفْقٍ" }, /* t. 2, p. 221 */
+                { id: "sal-01-21-35b", titre: "Le lever du sol, le couvrir d'un tissu et poser un poids sur son ventre", titre_ar: "وَرَفْعُهُ عَنْ الْأَرْضِ وَسَتْرُهُ بِثَوْبٍ وَوَضْعُ ثَقِيلٍ عَلَى بَطْنِهِ" }, /* t. 2, p. 221 ; même lemme que 35, autres gestes */
+                { id: "sal-01-21-36", titre: "Le préparer sans tarder, sauf le noyé", titre_ar: "وَإِسْرَاعُ تَجْهِيزِهِ إلَّا الْغَرِقَ" }, /* t. 2, p. 221–222 ; « ص » : « الْغَرَقَ » */
+                { id: "sal-01-21-37", titre: "Recommandé pour le lavage : du jujubier", titre_ar: "وَلِلْغُسْلِ سِدْرٌ" }, /* t. 2, p. 222–223 */
+                { id: "sal-01-21-38", titre: "Lui ôter ses vêtements", titre_ar: "وَتَجْرِيدُهُ" }, /* t. 2, p. 223 */
+                { id: "sal-01-21-39", titre: "Le poser sur un support élevé", titre_ar: "وَوَضْعُهُ عَلَى مُرْتَفِعٍ" }, /* t. 2, p. 223 */
+                { id: "sal-01-21-39b", titre: "Laver un nombre impair de fois, jusqu'à sept, comme pour le linceul", titre_ar: "وَإِيتَارُهُ كَالْكَفَنِ لِسَبْعٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 415 */
+                { id: "sal-01-21-40", titre: "Si une impureté sort ensuite, on ne refait ni le lavage ni les ablutions", titre_ar: "وَلَمْ يُعَدْ كَالْوُضُوءِ لِنَجَاسَةٍ" }, /* t. 2, p. 223 ; « ص » : « وَلَمْ يُعِدْ » */
+                { id: "sal-01-21-40b", titre: "On lave seulement l'impureté", titre_ar: "وَغُسِلَتْ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 415 */
+                { id: "sal-01-21-41", titre: "Presser son ventre avec douceur", titre_ar: "وَعَصْرُ بَطْنِهِ بِرِفْقٍ" }, /* t. 2, p. 223 */
+                { id: "sal-01-21-42", titre: "Verser l'eau en lavant ses parties intimes, la main dans un tissu", titre_ar: "وَصَبُّ الْمَاءِ فِي غَسْلِ مَخْرَجَيْهِ بِخِرْقَةٍ" }, /* t. 2, p. 223 ; « ص » : « مَخْرَجِهِ » */
+                { id: "sal-01-21-42b", titre: "On peut toucher directement en cas de nécessité", titre_ar: "وَلَهُ الْإِفْضَاءُ إنْ اُضْطُرَّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 416 */
+                { id: "sal-01-21-43", titre: "Lui faire les ablutions", titre_ar: "وَتَوْضِئَتُهُ" }, /* t. 2, p. 223 */
+                { id: "sal-01-21-43b", titre: "Nettoyer ses dents et son nez avec un tissu, et incliner sa tête doucement pour lui rincer la bouche", titre_ar: "وَتَعَهُّدُ أَسْنَانِهِ وَأَنْفِهِ بِخِرْقَةٍ وَإِمَالَةُ رَأْسِهِ بِرِفْقٍ لِمَضْمَضَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 416 */
+                { id: "sal-01-21-44", titre: "Personne d'autre que ceux qui aident", titre_ar: "وَعَدَمُ حُضُورِ غَيْرِ مُعِينٍ" }, /* t. 2, p. 223 */
+                { id: "sal-01-21-45", titre: "Du camphre au dernier lavage", titre_ar: "وَكَافُورٌ فِي الْأَخِيرَةِ" }, /* t. 2, p. 223 ; « ص » : « فِي الْآخِرَةِ » */
+                { id: "sal-01-21-46", titre: "On le sèche", titre_ar: "وَنُشِّفَ" }, /* t. 2, p. 223 ; « ص » : « وَنَشَّفَ » */
+                { id: "sal-01-21-46b", titre: "Celui qui l'a lavé se lave à son tour", titre_ar: "وَاغْتِسَالُ غَاسِلِهِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 416 */
+                { id: "sal-01-21-47", titre: "Un linceul blanc et parfumé d'encens", titre_ar: "وَبَيَاضُ الْكَفَنِ وَتَجْمِيرُهُ" }, /* t. 2, p. 224 ; réunit deux lemmes du « ص » */
+                { id: "sal-01-21-47b", titre: "L'envelopper aussitôt après le lavage", titre_ar: "وَعَدَمُ تَأَخُّرِهِ عَنْ الْغُسْلِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 416 */
+                { id: "sal-01-21-48", titre: "Plus d'une étoffe", titre_ar: "وَالزِّيَادَةُ عَلَى الْوَاحِدِ" }, /* t. 2, p. 224 */
+                { id: "sal-01-21-49", titre: "On n'impose pas ce surplus à des héritiers qui refusent, sauf testament, dans la limite du tiers", titre_ar: "وَلَا يُقْضَى بِالزَّائِدِ إنْ شَحَّ الْوَارِثُ إلَّا أَنْ يُوصِيَ فَفِي ثُلُثِهِ" }, /* t. 2, p. 224 ; réunit deux lemmes du « ص », qui porte « الْوَرَثَةُ » */
+                { id: "sal-01-21-50", titre: "L'obligation : une étoffe qui le couvre tout entier, ou seulement son intimité ? Deux avis", titre_ar: "وَهَلْ الْوَاجِبُ ثَوْبٌ يَسْتُرُهُ أَوْ سَتْرُ الْعَوْرَةِ وَالْبَاقِي سُنَّةٌ خِلَافٌ" }, /* t. 2, p. 224 */
+                { id: "sal-01-21-51", titre: "Un nombre impair d'étoffes", titre_ar: "وَوِتْرُهُ" }, /* t. 2, p. 225 */
+                { id: "sal-01-21-51b", titre: "Deux valent mieux qu'une, et trois mieux que quatre", titre_ar: "وَالِاثْنَانِ عَلَى الْوَاحِدِ وَالثَّلَاثَةُ عَلَى الْأَرْبَعَةِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 417 */
+                { id: "sal-01-21-52", titre: "Pour l'homme : une chemise, un turban avec un pan, un pagne et deux enveloppes", titre_ar: "وَتَقْمِيصُهُ وَتَعْمِيمُهُ وَعَذَبَةٌ فِيهَا وَأُزْرَةٌ وَلِفَافَتَانِ" }, /* t. 2, p. 225 ; « ص » : « وَأَزَرَةٌ » */
+                { id: "sal-01-21-53", titre: "Pour la femme : sept étoffes", titre_ar: "وَالسَّبْعُ لِلْمَرْأَةِ" }, /* t. 2, p. 225 */
+                { id: "sal-01-21-54", titre: "Du parfum dans chaque enveloppe et sur les ouvertures du corps, et du camphre", titre_ar: "وَحَنُوطٌ دَاخِلَ كُلِّ لِفَافَةٍ وَعَلَى قُطْنٍ يُلْصَقُ بِمَنَافِذِهِ وَالْكَافُورُ فِيهِ وَفِي مَسَاجِدِهِ وَحَوَاسِّهِ وَمَرَاقِّهِ" }, /* t. 2, p. 225–227 */
+                { id: "sal-01-21-54b", titre: "Même pour le pèlerin en état de sacralisation et la veuve en délai de viduité", titre_ar: "وَإِنْ مُحْرِمًا وَمُعْتَدَّةً" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 418 */
+                { id: "sal-01-21-54c", titre: "Mais ceux-ci ne parfument pas eux-mêmes un défunt", titre_ar: "وَلَا يَتَوَلَّيَاهُ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 418 */
               ]
             }
           ]
