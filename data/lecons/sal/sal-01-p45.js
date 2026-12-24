@@ -1,7 +1,7 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 45 — v45.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 45 — v45.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : suite du faṣl sal-01-18 (la prière des deux fêtes).
+   Cette partie : suite et fin du faṣl sal-01-18 (la prière des deux fêtes).
    v45.0 : unité 220 — sal-01-18-21 à -23c, le takbīr en chemin, le lieu, la manière de prier (Mawāhib, t. 2, p. 195–196 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 399–400) (2026-12-24) ; nouvelle partie : sal-01-p44.js est figé à ≈ 158 Ko ; n° 1316 à 1321 ;
            témoins : al-Kharashī et al-ʿAdawī (91/456–458), al-Mawwāq (21611/724–725), ʿUlaysh (21614/453–455),
@@ -12,7 +12,8 @@
            ramenée à ce que portent les textes lus (fiche 21b).
    v45.2 : unité 222 — sal-01-18-27 à -30, le takbīr après les prières, les surérogatoires autour de la prière de la fête (Mawāhib,
            t. 2, p. 198–199 ; al-Dardīr / al-Dasūqī, t. 1, p. 401) (2026-12-24) ; n° 1327 à 1330 ; témoins : al-Kharashī et al-ʿAdawī
-           (91/458–459), al-Mawwāq (21611/729–730), ʿUlaysh (21614/456–457), at-Tawḍīḥ (14442/584, 587). */
+           (91/458–459), al-Mawwāq (21611/729–730), ʿUlaysh (21614/456–457), at-Tawḍīḥ (14442/584, 587).
+   v45.3 : unité 223 — fiche de synthèse sal-01-18-syn, fin du faṣl de la prière des deux fêtes ; audit de fin de faṣl (2026-12-24). */
 App.data.ajouterFiches([
   /* Unité 220 — sal-01-18-21 à -23c : la prière des deux fêtes (takbīr en chemin, lieu, manière de prier) */
   {
@@ -1166,6 +1167,23 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 401 (Shamela 21604, page 400) ; témoins : al-Kharashī et al-ʿAdawī (91/459) ; ʿUlaysh (21614/457) ; at-Tawḍīḥ (14442/584)."
     ],
     verification: "verifie"
+  },
+  /* Unité 223 — synthèse du faṣl sal-01-18 */
+  {
+    id: "sal-01-18-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "18",
+    titre: "La prière des deux fêtes",
+    quiz: [
+      { q: "Quel est le statut de la prière de la fête, pour celui qui est tenu à la prière du vendredi ?", choix: ["Une obligation", "Une simple permission", "Une chose déconseillée", "Une sunna"], bonne: 3, explication: "Voir les fiches 01 et 02." },
+      { q: "Combien de fois dit-on « Allâhou akbar » avant de réciter, dans la première rakʿa ?", choix: ["Trois", "Sept, avec celui d'entrée", "Cinq", "Neuf, sans celui d'entrée"], bonne: 1, explication: "Voir la fiche 04." },
+      { q: "Mise en situation : vous rejoignez l'imam pendant sa récitation, dans la seconde rakʿa. Que dites-vous ?", choix: ["Le takbīr d'entrée, puis cinq", "Le takbīr d'entrée seulement", "Le takbīr d'entrée, puis sept", "Rien avant le salut"], bonne: 0, explication: "Voir la fiche 10." },
+      { q: "Un imam s'est déjà incliné quand il s'aperçoit qu'il a oublié ces takbīr. Que fait-il ?", choix: ["Il se redresse pour les dire", "Il recommence la prière", "Il continue et se prosterne avant le salut", "Il continue et se prosterne après le salut"], bonne: 2, explication: "Voir la fiche 08." },
+      { q: "Dans quel ordre viennent la prière et les sermons ?", choix: ["Deux sermons, puis la prière", "La prière, puis deux sermons", "Un sermon, la prière, un sermon", "La prière seule, sans sermon"], bonne: 1, explication: "Voir les fiches 23d et 24c." },
+      { q: "Où est-il recommandé de prier, hors de La Mecque et sans raison comme la pluie ?", choix: ["À la mosquée", "Chez soi", "Dans une salle fermée", "En plein air"], bonne: 3, explication: "Voir la fiche 23." },
+      { q: "Mise en situation : c'est le matin de la fête du sacrifice, avant la prière. On vous propose des dattes. Que vaut-il mieux faire ?", choix: ["En manger trois", "Jeûner toute la journée", "Attendre le retour de la prière", "En manger un nombre pair"], bonne: 2, explication: "Voir les fiches 18 et 19." },
+      { q: "Après combien de prières obligatoires dit-on le takbīr, à la fête du sacrifice ?", choix: ["Quinze", "Trois", "Cinq", "Trente"], bonne: 0, explication: "Voir la fiche 27." }
+    ]
   }
-  /* FIN-UNITE-222 */
+  /* FIN-UNITE-223 */
 ]);
