@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 42 — v42.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 42 — v42.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-16 (la prière du vendredi).
@@ -10,7 +10,10 @@
            al-ʿAdawī (91/440–442), al-Mawwāq (21611/696–698), ʿUlaysh (21614/434–435).
    v42.2 : unité 207 — sal-01-16-39 à -43, le voyage ce jour-là, se taire pendant le sermon (Mawāhib, t. 2, p. 178–179 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 387–388) (2026-12-24) ; n° 1284 ; témoins : al-Kharashī et al-ʿAdawī (91/442–443),
-           al-Mawwāq (21611/698–700), ʿUlaysh (21614/435–437). */
+           al-Mawwāq (21611/698–700), ʿUlaysh (21614/435–437).
+   v42.3 : unité 208 — sal-01-16-44 à -49, prier une fois l'imam sorti, les contrats conclus à l'heure de la prière (Mawāhib, t. 2,
+           p. 179–183 ; al-Dardīr / al-Dasūqī, t. 1, p. 388–389) (2026-12-24) ; n° 1285 à 1288 ; témoins : al-Kharashī et al-ʿAdawī
+           (91/443–444), al-Mawwāq (21611/697–703), ʿUlaysh (21614/437–439), at-Tawḍīḥ (14442/2656). */
 App.data.ajouterFiches([
   /* Unité 205 — sal-01-16-32 à -35 : le lavage du vendredi ; ce qui est permis autour du sermon et pendant qu'il est dit */
   {
@@ -1167,6 +1170,354 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 388 (Shamela 21604, page 387) ; témoins : al-Kharashī et al-ʿAdawī (91/443) ; al-Mawwāq (21611/700) ; ʿUlaysh (21614/437)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-207 */
+  /* Unité 208 — sal-01-16-44 à -49 : prier une fois l'imam sorti ; les contrats conclus à l'heure de la prière */
+  {
+    id: "sal-01-16-44",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 44,
+    titre: "Interdit : commencer une prière une fois l'imam sorti, même en arrivant",
+    titre_ar: "وَابْتِدَاءُ صَلَاةٍ بِخُرُوجِهِ وَإِنْ لِدَاخِلٍ",
+    objectif: "Savoir si l'on peut prier la salutation de la mosquée quand l'imam est déjà sorti pour le sermon.",
+    matn: "وَابْتِدَاءُ صَلَاةٍ بِخُرُوجِهِ وَإِنْ لِدَاخِلٍ",
+    regle_pratique: "Dès que l'imam sort pour faire le sermon, ne commencez plus de prière surérogatoire, même si vous venez d'entrer : asseyez-vous et écoutez.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Celui qui était déjà assis interrompt la prière qu'il a commencée, dans tous les cas ; celui qui entre l'interrompt s'il l'a commencée exprès, mais la termine s'il ne savait pas ou avait oublié (al-Dardīr)."
+    },
+    explication: "Le moment décisif est la sortie de l'imam, « مِنْ دَارِ الْخَطَابَةِ أَوْ مِنْ بَابِ الْمَسْجِدِ » : quand il apparaît, venant de sa pièce ou de la porte. D'ordinaire, celui qui entre dans une mosquée prie deux rakʿa avant de s'asseoir. Khalīl ajoute « même en arrivant » pour dire que ces deux rakʿa tombent ici. La règle vise la prière surérogatoire. Celui qui se rappelle, pendant le sermon, une prière obligatoire oubliée se lève et la fait sur place ; s'il est de ceux que l'on imite, il dit à son voisin ce qu'il prie (al-Burzulī, par al-Ḥaṭṭāb).",
+    aqwal: [
+      { auteur: "La Mudawwana (Ibn ʿArafa, par al-Ḥaṭṭāb)", avis: "La prière surérogatoire est interdite dès la sortie de l'imam, avant même qu'il soit assis en chaire.", statut: "non_precise" },
+      { auteur: "Al-Mukhtaṣar (Ibn ʿArafa, par al-Ḥaṭṭāb)", avis: "Elle est permise entre sa sortie et son assise en chaire.", statut: "qawl" },
+      { auteur: "As-Suyūrī (par al-Ḥaṭṭāb)", avis: "Celui qui entre peut prier la salutation de la mosquée, même pendant le sermon.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : interdit, « وَإِنْ لِدَاخِلٍ » (al-Dardīr).",
+    tarjih_hattab: "Il note que Khalīl aurait dû écrire « fût-ce » (لَوْ), le mot par lequel il signale un avis contraire dans l'école, puisque as-Suyūrī s'y oppose.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn ʿArafa : une fois l'imam assis en chaire, tous conviennent que celui qui était déjà assis ne prie plus."
+    ],
+    divergences: [
+      "Point à comparer — le hadith de Sulayk. Le Prophète ﷺ lui a demandé de prier deux rakʿa légères pendant le sermon ; ash-Shāfiʿī s'appuie sur lui. Ibn al-ʿArabī l'explique autrement : Sulayk était pauvre, et le Prophète ﷺ voulait qu'on le remarque pour lui donner une aumône (al-Dasūqī)."
+    ],
+    exemple: "Tahar entre alors que l'imam monte en chaire. Il voudrait prier ses deux rakʿa habituelles. Il s'assoit là où il trouve de la place et écoute. Il ne s'étonne pas de voir un voisin d'une autre école les prier.",
+    erreurs_frequentes: [
+      "Se presser de prier deux rakʿa pendant que l'imam monte en chaire.",
+      "Laisser une prière obligatoire oubliée au motif que le sermon a commencé."
+    ],
+    termes: [
+      { ar: "نَافِلَة", translit: "nâfila", def: "Prière surérogatoire, faite en plus des prières obligatoires." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Tahar entre dans la mosquée alors que l'imam monte en chaire. Que fait-il ?", choix: ["Il prie deux rakʿa", "Il prie quatre rakʿa", "Il attend dehors", "Il s'assoit sans prier"], bonne: 3, explication: "« فَإِنَّهُ يَحْرُمُ ابْتِدَاءُ الصَّلَاةِ حِينَئِذٍ »." },
+      { q: "Il se rappelle, pendant le sermon, qu'il n'a pas prié le ṣubḥ. Que fait-il ?", choix: ["Il le prie sur place", "Il attend le lendemain", "Il le laisse", "Il le remplace par une aumône"], bonne: 0, explication: "« فَلْيُصَلِّهَا بِمَوْضِعِهِ »." },
+      { q: "Un homme déjà assis se lève et commence une prière surérogatoire à la sortie de l'imam. Que doit-il faire ?", choix: ["La terminer", "L'interrompre", "L'allonger", "La refaire après"], bonne: 1, explication: "« لِجَالِسٍ وَيَقْطَعُ مُطْلَقًا »." },
+      { q: "Qui, dans l'école, permet la salutation de la mosquée pendant le sermon ?", choix: ["As-Suyūrī", "Khalīl", "Al-Dardīr", "Al-Burzulī"], bonne: 0, explication: "« يُجَوِّزُ التَّحِيَّةَ لِلدَّاخِلِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "179-180" },
+    alertes: [
+      "Texte : al-Dardīr porte « صَلَاةِ » (n° 1249).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 388 (Shamela 21604, page 387) ; témoins : al-Kharashī et al-ʿAdawī (91/443) ; al-Mawwāq (21611/697–698) ; ʿUlaysh (21614/437)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-45",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 45,
+    titre: "Celui qui l'avait commencée ne l'interrompt pas",
+    titre_ar: "وَلَا يَقْطَعُ إنْ دَخَلَ",
+    objectif: "Savoir dans quels cas on termine une prière surérogatoire quand l'imam arrive.",
+    matn: "وَلَا يَقْطَعُ إنْ دَخَلَ",
+    regle_pratique: "Si vous priiez déjà une surérogatoire quand l'imam est sorti, terminez-la ; terminez-la aussi si vous l'avez commencée en entrant, sans savoir ou en oubliant que c'était interdit.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Ces trois mots de Khalīl ont reçu deux lectures. Al-Ḥaṭṭāb : « s'il est entré », c'est-à-dire si l'homme vient d'entrer et a commencé sa prière par ignorance ou distraction, « فَإِنَّهُ يَتَمَادَى وَلَا يَقْطَعُ ». Al-Dardīr : « s'il entre », c'est-à-dire si l'imam arrive alors que l'homme priait déjà. Les deux règles sont admises par les deux auteurs ; seule la lecture change. La différence avec l'homme assis vient de ceci : personne ne lui permet de prier à ce moment, tandis que certains savants le permettent à celui qui entre.",
+    aqwal: [
+      { auteur: "Al-Bājī et Sanad (par al-Ḥaṭṭāb)", avis: "Celui qui priait avant l'arrivée de l'imam continue : tous en conviennent.", statut: "non_precise" },
+      { auteur: "Saḥnūn ; Mālik, transmis par Ibn Wahb (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "Celui qui entre et a commencé par ignorance ou distraction termine.", statut: "non_precise" },
+      { auteur: "Ibn Shaʿbān (par al-Ḥaṭṭāb)", avis: "Il interrompt sa prière si l'imam se lève pour prêcher.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : il ne l'interrompt pas, « عَقَدَ رَكْعَةً أَمْ لَا », qu'il ait accompli une rakʿa ou non (al-Dardīr).",
+    tarjih_hattab: "Il refuse de lire ce segment comme visant celui qui priait avant l'arrivée de l'imam, car le segment précédent le dit déjà : seul « commencer » est interdit, et non terminer.",
+    tanbihat: [
+      "Al-Bājī, par al-Ḥaṭṭāb : faut-il abréger ? Mālik, transmis par Ibn Shaʿbān : il ne récite plus que la Fâtiha. Ibn Ḥabīb : il n'abrège pas."
+    ],
+    divergences: [
+      "Point à comparer — le sens de « s'il est entré ». Al-Ḥaṭṭāb : le fidèle entre dans la mosquée. Al-Dardīr et ʿUlaysh : le prédicateur entre pour le sermon. Al-Kharashī donne les deux."
+    ],
+    exemple: "Yassine a commencé deux rakʿa cinq minutes avant le sermon. L'imam sort alors qu'il est dans la seconde : il la termine, sans traîner, puis écoute.",
+    erreurs_frequentes: [
+      "Couper sa prière dès que l'on voit l'imam.",
+      "Appliquer cette tolérance à celui qui était assis et se lève prier après la sortie de l'imam."
+    ],
+    termes: [
+      { ar: "غَافِل", translit: "ghâfil", def: "Distrait : celui qui n'a pas pensé à la règle ou n'a pas vu la situation." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Yassine prie une surérogatoire commencée avant la sortie de l'imam. L'imam apparaît. Que fait-il ?", choix: ["Il l'interrompt", "Il termine sa prière", "Il s'assoit et reprend après", "Il recommence plus vite"], bonne: 1, explication: "« لَا إتْمَامُهَا »." },
+      { q: "Un homme entre, ne connaît pas la règle et commence deux rakʿa pendant le sermon. On la lui apprend. Que fait-il ?", choix: ["Il les termine", "Il s'arrête net", "Il en prie quatre", "Il sort"], bonne: 0, explication: "« فَأَحْرَمَ جَاهِلًا أَوْ غَافِلًا »." },
+      { q: "Et celui qui était assis et se lève prier par ignorance ?", choix: ["Il termine", "Il abrège", "Il change de place", "Il interrompt"], bonne: 3, explication: "« فَإِنَّهُ يَقْطَعُ قَوْلًا وَاحِدًا »." },
+      { q: "Pourquoi cette différence ?", choix: ["Celui qui entre est fatigué", "Celui qui est assis gêne l'imam", "Certains savants permettent cette prière à celui qui entre", "Celui qui entre est voyageur"], bonne: 2, explication: "« أَجَازَ لَهُ التَّنَفُّلَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "180" },
+    alertes: [
+      "Qualification : « wajib » rend « il ne l'interrompt pas » ; le passage ne nomme pas le statut de cet acte.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 388 (Shamela 21604, page 387) ; témoins : al-Kharashī et al-ʿAdawī (91/443–444) ; al-Mawwāq (21611/697–698) ; ʿUlaysh (21614/437–438)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-46",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 46,
+    titre: "Annulées : la vente, la location et les transactions du même genre",
+    titre_ar: "وَفُسِخَ بَيْعٌ وَإِجَارَةٌ وَتَوْلِيَةٌ وَشَرِكَةٌ وَإِقَالَةٌ وَشُفْعَةٌ",
+    objectif: "Savoir ce que devient une vente conclue à l'heure de la prière du vendredi.",
+    matn: "وَفُسِخَ بَيْعٌ وَإِجَارَةٌ وَتَوْلِيَةٌ وَشَرِكَةٌ وَإِقَالَةٌ وَشُفْعَةٌ",
+    regle_pratique: "Une vente, une location ou une transaction du même genre conclue à l'heure de la prière du vendredi, dès que l'une des deux personnes est tenue à cette prière, est interdite et s'annule : chacun reprend ce qu'il a donné.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Le contrat est annulé ; si le bien n'est plus récupérable, voir la fiche 47b."
+    },
+    explication: "Parler d'annulation suppose l'interdiction : « ذِكْرُ الْفَسْخِ اسْتِلْزَامُ التَّحْرِيمِ » (al-Ḥaṭṭāb). Khalīl cite six opérations. La vente et la location. La cession d'un achat à quelqu'un au prix payé, en entier ou en partie. L'annulation amiable, quand le vendeur accepte de reprendre le bien. Et la préemption, quand un associé rachète la part vendue par son associé. Toutes sont une forme de vente. Une exception : celui qui a perdu ses ablutions et ne trouve de l'eau qu'à acheter peut l'acheter, car cet achat sert la prière. Entre deux personnes qui ne sont pas tenues à cette prière, la vente n'est pas annulée.",
+    aqwal: [
+      { auteur: "La Mudawwana ; avis répandu (at-Tawḍīḥ)", avis: "La vente est annulée.", statut: "mashhur" },
+      { auteur: "Mālik, al-Majmūʿa (at-Tawḍīḥ)", avis: "Elle n'est pas annulée.", statut: "qawl" },
+      { auteur: "ʿAbd al-Malik (at-Tawḍīḥ)", avis: "Elle n'est annulée que pour celui qui en a pris l'habitude.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : annulée, « وَهُوَ مَا حَصَلَ مِمَّنْ تَلْزَمُهُ وَلَوْ مَعَ مَنْ لَا تَلْزَمُهُ » (al-Dardīr).",
+    tarjih_hattab: "Pour l'eau des ablutions, on se demande si le vendeur aussi est autorisé. Al-Ḥaṭṭāb retient que oui, avec al-Burzulī et Ibn Nājī : « وَهَذَا الثَّانِي هُوَ الظَّاهِرُ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Bashīr : boire auprès du porteur d'eau après l'appel, contre paiement, est aussi une vente, même si l'on paie plus tard, sauf nécessité (at-Tawḍīḥ).",
+      "Al-Ḥaṭṭāb, d'après Ibn Rushd : ceux qui ne sont pas tenus à la prière du vendredi ne vendent pas non plus dans les marchés à cette heure ; mais s'ils l'ont fait entre eux, on n'annule pas (fiche 37b)."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb et al-Dardīr limitent tous deux l'annulation au cas où l'une des personnes est tenue à cette prière."
+    ],
+    exemple: "Pendant le sermon, Omar vend son vélo à un ami devant la mosquée. La vente est annulée : l'ami rend le vélo, Omar rend l'argent. S'ils le veulent, ils concluent une nouvelle vente après la prière.",
+    erreurs_frequentes: [
+      "Penser qu'un achat rapide sur le chemin de la mosquée, pendant le sermon, ne compte pas.",
+      "Croire que l'interdiction empêche d'acheter l'eau de ses ablutions."
+    ],
+    termes: [
+      { ar: "فَسْخ", translit: "faskh", def: "Annulation d'un contrat : chacun reprend ce qu'il a donné." },
+      { ar: "تَوْلِيَة", translit: "tawliya", def: "Céder à quelqu'un un bien que l'on a acheté, au prix payé." },
+      { ar: "شَرِكَة", translit: "charika", def: "Ici : céder à quelqu'un une partie d'un bien acheté, contre sa part du prix." },
+      { ar: "إِقَالَة", translit: "iqâla", def: "Annulation amiable : le vendeur reprend le bien et rend le prix." },
+      { ar: "شُفْعَة", translit: "choufʿa", def: "Préemption : droit d'un associé de racheter la part que son associé a vendue." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Omar, tenu à la prière du vendredi, vend son vélo pendant le sermon. Que devient la vente ?", choix: ["Elle est valable", "Elle est annulée", "Elle est valable à moitié prix", "Elle attend l'accord de l'imam"], bonne: 1, explication: "« تَلْزَمُهُمَا أَوْ أَحَدَهُمَا فُسِخَ الْبَيْعُ »." },
+      { q: "Un homme perd ses ablutions et ne trouve que de l'eau à vendre. Que peut-il faire ?", choix: ["Prier sans ablutions", "Attendre la fin de la prière", "L'acheter", "La prendre sans payer"], bonne: 2, explication: "« فَيُرَخَّصُ لَهُ فِي شِرَاءِ الْمَاءِ »." },
+      { q: "Deux voyageurs concluent une vente entre eux à cette heure. Est-elle annulée ?", choix: ["Non", "Oui", "Oui, si l'objet est cher", "Oui, s'ils sont au marché"], bonne: 0, explication: "« مَنْ لَا تَجِبُ عَلَيْهِ الْجُمُعَةُ لَمْ يُفْسَخْ بَيْعُهُ »." },
+      { q: "Pourquoi la location suit-elle la même règle ?", choix: ["Elle dure longtemps", "C'est une vente de l'usage d'un bien", "Elle se fait par écrit", "Elle est toujours interdite"], bonne: 1, explication: "« هِيَ بَيْعُ الْمَنَافِعِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "180-181" },
+    alertes: [
+      "Texte : le « ص » porte « وَفَسْخُ بَيْعٍ » et s'arrête là ; lu « وَفُسِخَ بَيْعٌ » et complété d'après al-Dardīr et al-Kharashī (n° 1248).",
+      "Précisé : Mawāhib porte « وَأَمَّا لِمَنْعٍ فَهُمْ مَمْنُوعُونَ » ; lire « quant à l'interdiction », d'après la phrase et Ibn Rushd, cité aussitôt après (n° 1285).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 388 (Shamela 21604, page 387) ; témoins : al-Kharashī et al-ʿAdawī (91/444) ; al-Mawwāq (21611/701–703) ; ʿUlaysh (21614/438) ; at-Tawḍīḥ (14442/2656)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-47",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 47,
+    titre: "Au second appel",
+    titre_ar: "بِأَذَانٍ ثَانٍ",
+    objectif: "Savoir à quel moment précis le commerce s'arrête, et quand il reprend.",
+    matn: "بِأَذَانٍ ثَانٍ",
+    regle_pratique: "L'interdiction de vendre et d'acheter commence avec les premiers mots du second appel, lancé quand l'imam est assis en chaire, et finit avec la prière ; si vous habitez loin, elle commence dès l'heure où vous devez partir pour arriver à temps.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Avant ce moment, la vente est valable, sauf pour celui qui devait déjà être en route (al-Dardīr)."
+    },
+    explication: "Il y a deux appels le vendredi. L'interdiction dépend de celui qui suit l'assise de l'imam. Il est le second dans l'ordre du jour, mais le premier institué (al-Dasūqī). Dès que le muezzin dit « Allâhou akbar », on arrête : « فَإِذَا كَبَّرَ الْمُؤَذِّنُ حَرُمَ الْبَيْعُ » (Sanad, par al-Ḥaṭṭāb). Une fois la prière terminée, le commerce reprend. L'éloignement change l'heure : celui qui doit partir plus tôt est déjà concerné, car s'attarder à vendre lui ferait manquer la prière.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "L'appel qui arrête la vente est celui que l'on lance quand l'imam s'assoit.", statut: "non_precise" },
+      { auteur: "Avis rapportés sans attribution (al-Mashaddālī, par al-Ḥaṭṭāb)", avis: "L'interdiction commence au début de l'appel ; ou : à sa fin.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : à partir du second appel, « إلَى الْفَرَاغِ مِنْ الصَّلَاةِ » (al-Dardīr).",
+    tarjih_hattab: "Entre le début et la fin de l'appel, il retient le début : « وَالظَّاهِرُ الْأَوَّلُ », comme Sanad.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Nājī : quand plusieurs muezzins se suivent, le premier compte pour celui qui, sans cela, manquerait la prière ; celui qui habite près n'est pas encore tenu de partir.",
+      "Al-Ḥaṭṭāb, d'après at-Tawḍīḥ : celui qui a retardé une autre prière jusqu'aux derniers instants de son temps, puis vend à ce moment-là. Le cadi Ismāʿīl et Abū ʿImrān : la vente est annulée. Ibn Saḥnūn : non. Ibn Muḥriz et Ibn Rushd vont dans ce second sens."
+    ],
+    divergences: [
+      "Point à comparer — plusieurs muezzins. Al-Dasūqī : le premier compte, à ce qu'il semble ; d'autres disent le dernier. Ibn Nājī distingue selon la distance (par al-Ḥaṭṭāb)."
+    ],
+    exemple: "Un libraire installé à deux pas de la mosquée ferme sa caisse aux premiers mots de l'appel, l'imam étant en chaire. Son collègue, qui a vingt-cinq minutes de route, a fermé bien avant.",
+    erreurs_frequentes: [
+      "Attendre la fin de l'appel pour conclure une dernière vente.",
+      "Croire que le premier appel suffit à interdire le commerce à ceux qui habitent près."
+    ],
+    termes: [
+      { ar: "أَذَان", translit: "adhân", def: "Appel à la prière." }
+    ],
+    quiz: [
+      { q: "Mise en situation : le muezzin vient de commencer l'appel, l'imam est assis en chaire. Un libraire voisin peut-il encore conclure une vente ?", choix: ["Oui, jusqu'à la fin de l'appel", "Oui, jusqu'au début de la prière", "Non", "Oui, si le client insiste"], bonne: 2, explication: "« وَالْمُعْتَبَرُ مِنْ الْأَذَانِ بِأَوَّلِهِ لَا بِتَمَامِهِ »." },
+      { q: "Quand l'interdiction prend-elle fin ?", choix: ["À la fin du sermon", "Au coucher du soleil", "Au ʿaṣr", "À la fin de la prière"], bonne: 3, explication: "« مُنْتَهَى الْمَنْعِ بِانْقِضَاءِ الصَّلَاةِ »." },
+      { q: "Un commerçant habite loin et doit partir avant l'appel pour arriver à temps. Quand cesse-t-il de vendre ?", choix: ["Au second appel", "Au début du sermon", "À l'heure où il doit partir", "Il n'est pas concerné"], bonne: 2, explication: "« إلَّا إذَا بَعُدَتْ دَارُهُ »." },
+      { q: "De quel appel s'agit-il ?", choix: ["Celui que l'on lance quand l'imam est assis en chaire", "Celui de l'aube", "Celui que l'on lance avant la sortie de l'imam", "L'iqâma"], bonne: 0, explication: "« الَّذِي يَكُونُ عِنْدَ قُعُودِ » l'imam (Mālik)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "181-182" },
+    alertes: [
+      "Corrigé : al-Mawwāq (21611/703) attribue à Saḥnūn l'avis « on n'annule pas » ; at-Tawḍīḥ (14442/2656), que cite al-Ḥaṭṭāb, le donne à Ibn Saḥnūn (n° 1286).",
+      "Précisé : al-Dasūqī, sur la vente faite dans la mosquée ou en chemin, porte « اتِّفَاقًا فِي الْأَوَّلِ عَلَى أَحَدٍ وَقَوْلَيْنِ فِي الثَّانِي », phrase altérée ; sens d'après al-ʿAdawī (91/444) : en chemin, deux avis (n° 1287).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 388–389 (Shamela 21604, pages 387–388) ; témoins : al-Kharashī et al-ʿAdawī (91/444) ; al-Mawwāq (21611/702–703) ; ʿUlaysh (21614/438) ; at-Tawḍīḥ (14442/2656)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-47b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 47,
+    titre: "Si le bien n'est plus récupérable : sa valeur au jour de la prise de possession",
+    titre_ar: "فَإِنْ فَاتَ فَالْقِيمَةُ حِينَ الْقَبْضِ",
+    objectif: "Savoir ce que doit l'acheteur quand le bien ne peut plus être rendu tel quel.",
+    matn: "فَإِنْ فَاتَ فَالْقِيمَةُ حِينَ الْقَبْضِ",
+    regle_pratique: "Si le bien acheté à l'heure de la prière du vendredi ne peut plus être rendu dans son état, l'acheteur le garde et doit au vendeur la valeur que ce bien avait le jour où il l'a reçu, et non le prix convenu.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "L'annulation suppose que l'on puisse rendre le bien. Ce n'est plus le cas s'il a augmenté, diminué, ou si son cours a changé : « بِزِيَادَةٍ أَوْ نَقْصٍ أَوْ تَغَيُّرِ سُوقٍ » (al-Dardīr). On laisse alors le bien à l'acheteur, mais le prix convenu disparaît avec le contrat. À sa place, on estime ce que valait le bien. À quelle date ? Celle où l'acheteur l'a pris en main, « لَا حِينَ الْعَقْدِ أَوْ الْفَوَاتِ » : ni celle de l'accord, ni celle où le bien a changé.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (Ibn Yūnus, par al-Mawwāq)", avis: "La valeur au moment de la prise de possession ; c'est l'avis répandu (al-Dasūqī).", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (al-Dasūqī)", avis: "La valeur au moment du contrat.", statut: "qawl" },
+      { auteur: "Al-Mughīra (par al-Dasūqī)", avis: "La vente passe au prix convenu.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَالْوَاجِبُ الْقِيمَةُ », à la date de la prise de possession (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Mawwāq, d'après Ibn ʿArafa, sur le gain tiré d'une telle vente : Mālik le dit licite pour celui qui l'a fait ; Ibn al-Qāsim lui demande de le donner en aumône."
+    ],
+    divergences: [
+      "Point à comparer — d'ordinaire, une vente dont l'annulation est discutée passe au prix convenu quand le bien n'est plus récupérable. Al-Dasūqī explique que celle-ci fait exception, selon l'avis répandu."
+    ],
+    exemple: "Ziad achète un tissu pour cent euros pendant le sermon, et le découpe le soir même. Il ne peut plus le rendre. Le jour où il l'a reçu, ce tissu valait quatre-vingt-dix euros : c'est ce qu'il doit, et le vendeur lui rend dix euros.",
+    erreurs_frequentes: [
+      "S'en tenir au prix convenu en pensant que la vente est devenue bonne.",
+      "Estimer la valeur au jour où l'on s'aperçoit du problème."
+    ],
+    termes: [
+      { ar: "قِيمَة", translit: "qîma", def: "Valeur d'une chose, payée en argent." },
+      { ar: "فَوَات", translit: "fawât", def: "Le fait qu'un bien ne puisse plus être rendu tel quel : il a augmenté, diminué, ou son cours a changé." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Ziad a acheté un tissu pendant le sermon et l'a déjà découpé. Que doit-il au vendeur ?", choix: ["Le prix convenu", "Rien", "Le double du prix", "La valeur du tissu le jour où il l'a reçu"], bonne: 3, explication: "« الْقِيمَةُ وَقْتَ قَبْضِهَا »." },
+      { q: "Dans quel cas le bien n'est-il plus récupérable ?", choix: ["S'il est chez l'acheteur", "S'il n'est pas encore payé", "S'il a augmenté, diminué ou si son cours a changé", "S'il a été acheté le matin"], bonne: 2, explication: "« بِزِيَادَةٍ أَوْ نَقْصٍ »." },
+      { q: "Le tissu est encore intact, et son cours n'a pas changé. Que fait-on ?", choix: ["On garde la vente", "On annule la vente et l'on rend tout", "On paie la valeur", "On partage le tissu"], bonne: 1, explication: "« وَمَحَلُّ الْفَسْخِ لِهَذِهِ الْأُمُورِ وَرَدِّهَا »." },
+      { q: "Que dit al-Mughīra ?", choix: ["Le bien est donné aux pauvres", "On paie la valeur du jour du contrat", "La vente est toujours annulée", "La vente passe au prix convenu"], bonne: 3, explication: "« فَإِنَّهُ يَمْضِي بِالثَّمَنِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "389" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Texte : le Mukhtaṣar seul porte « مَاتَ », faute (n° 1249).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 389 (Shamela 21604, page 388) ; témoins : al-Kharashī et al-ʿAdawī (91/444) ; al-Mawwāq (21611/703) ; ʿUlaysh (21614/438)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-48",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 48,
+    titre: "Comme pour la vente viciée",
+    titre_ar: "كَالْبَيْعِ الْفَاسِدِ",
+    objectif: "Comprendre à quelle règle générale se rattache la vente faite à l'heure de la prière du vendredi.",
+    matn: "كَالْبَيْعِ الْفَاسِدِ",
+    regle_pratique: "Traitez la vente conclue à l'heure de la prière du vendredi comme toute vente viciée : on la défait si le bien peut encore être rendu, sinon l'acheteur en doit la valeur.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Khalīl renvoie en deux mots à une règle du chapitre des ventes. Al-Bisāṭī, cité par al-Ḥaṭṭāb, s'amuse de la formule : la vente à l'heure de la prière est elle-même viciée, si bien que Khalīl compare « الشَّيْءِ بِنَفْسِهِ », une chose avec elle-même. On s'en sort en comprenant : « comme les autres ventes viciées ». Al-Dardīr propose une seconde lecture : « comme les ventes que tous disent viciées », car sur celle-ci on diverge.",
+    aqwal: [
+      { auteur: "Al-Bisāṭī (par al-Ḥaṭṭāb)", avis: "Il faut sous-entendre : comme toute autre vente viciée.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : même traitement que « الْبَيْعُ الْفَاسِدُ الْمُتَّفَقُ عَلَى فَسَادِهِ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : la divergence porte sur ce que devient la vente une fois faite, annulée ou maintenue ; quant à la faire en négligeant la prière, personne ne le permet."
+    ],
+    divergences: [
+      "Complément — ʿUlaysh se demande à quoi sert cette comparaison, puisque la règle était déjà complète. Al-Dardīr et al-Kharashī en défendent seulement le sens."
+    ],
+    exemple: "Samir apprend qu'il a acheté une table à l'heure de la prière. La table est intacte : il la rend et reprend son argent, comme il l'aurait fait pour n'importe quelle vente non conforme.",
+    erreurs_frequentes: [
+      "Penser que cette vente est seulement « mal vue », sans conséquence.",
+      "Croire que la divergence des savants permet de vendre à cette heure."
+    ],
+    termes: [
+      { ar: "بَيْعٌ فَاسِدٌ", translit: "bayʿoun fâsid", def: "Vente viciée : on l'annule tant que le bien peut être rendu ; sinon, l'acheteur en doit la valeur." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Samir a acheté une table à l'heure de la prière du vendredi. Elle est intacte. Que fait-il ?", choix: ["Il la garde sans rien faire", "Il la donne à la mosquée", "Il la rend et reprend son argent", "Il paie un supplément"], bonne: 2, explication: "« وَمَحَلُّ الْفَسْخِ لِهَذِهِ الْأُمُورِ »." },
+      { q: "Quelle remarque al-Bisāṭī fait-il sur la formule de Khalīl ?", choix: ["Elle compare une chose avec elle-même", "Elle est tirée d'un hadith", "Elle oublie la location", "Elle vient d'une autre école"], bonne: 0, explication: "« فِيهِ تَشْبِيهُ الشَّيْءِ بِنَفْسِهِ »." },
+      { q: "Comment faut-il la comprendre ?", choix: ["Comme un don", "Comme une vente valable", "Comme un prêt", "Comme les autres ventes viciées"], bonne: 3, explication: "« كَغَيْرِهِ مِنْ الْبَيْعِ الْفَاسِدِ »." },
+      { q: "Les savants divergent sur l'annulation. Certains permettent-ils pour autant de vendre à cette heure ?", choix: ["Oui, la plupart", "Non, aucun", "Oui, dans les petites villes", "Oui, pour les objets chers"], bonne: 1, explication: "« فَلَا يُجِيزُهُ أَحَدٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "182" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 389 (Shamela 21604, page 388) ; témoins : al-Kharashī et al-ʿAdawī (91/444) ; al-Mawwāq (21611/703) ; ʿUlaysh (21614/438)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-49",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 49,
+    titre: "Ne sont pas annulés : le mariage, le don et l'aumône",
+    titre_ar: "لَا نِكَاحٌ وَهِبَةٌ وَصَدَقَةٌ",
+    objectif: "Savoir ce que valent un mariage, un don ou une aumône conclus à l'heure de la prière du vendredi.",
+    matn: "لَا نِكَاحٌ وَهِبَةٌ وَصَدَقَةٌ",
+    regle_pratique: "Un mariage, un don ou une aumône conclus à l'heure de la prière du vendredi restent valables, mais on ne doit pas s'en occuper à ce moment-là : tout ce qui détourne de la prière est interdit.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "L'acte est maintenu, « لَا يُفْسَخُ », bien qu'il ait été interdit de le conclure à cette heure (al-Dardīr)."
+    },
+    explication: "Pourquoi annuler une vente et non un mariage ? Dans une vente, chacun reprend son bien : personne n'y perd. Annuler un mariage, un don ou une aumône ferait au contraire du tort à quelqu'un, qui n'a rien donné et perdrait tout (al-Dasūqī). Mais « non annulé » ne veut pas dire « permis ». Al-Ḥaṭṭāb y insiste, en citant ar-Risāla : est interdit à cette heure « الْبَيْعُ وَكُلُّ مَا يَشْغَلُ عَنْ السَّعْيِ », la vente et tout ce qui détourne d'aller à la prière.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (al-Mawwāq, par al-Ḥaṭṭāb)", avis: "On peut conclure un mariage pendant le sermon, et il n'est pas annulé ; le don et l'aumône sont permis à cette heure.", statut: "non_precise" },
+      { auteur: "Aṣbagh (par al-Ḥaṭṭāb)", avis: "Le mariage est annulé, car c'est une sorte de vente.", statut: "qawl" },
+      { auteur: "Ibn al-ʿArabī (par al-Ḥaṭṭāb)", avis: "Tous ces actes sont annulés : tout contrat qui détourne de la prière est interdit.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : non annulé, « وَإِنْ حُرِّمَ الْعَقْدُ » (al-Dardīr).",
+    tarjih_hattab: "Pour lui, ces actes sont interdits à cette heure mais maintenus : « وَمُقْتَضَى كَلَامِهِمْ أَنَّهَا مُحَرَّمَةٌ وَلَكِنْ لَا تُفْسَخُ ». Il propose de lire le « permis » d'Ibn al-Qāsim au sens de « maintenu ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Rushd : pour Aṣbagh, le mariage est annulé même s'il a été consommé, et l'épouse garde la dot convenue.",
+      "Al-Dasūqī : le don fait dans l'attente d'un don en retour suit la règle de la vente ; il est donc annulé."
+    ],
+    divergences: [
+      "Point à comparer — permis ou interdit au départ ? Le texte d'Ibn al-Qāsim, tel que le rapporte al-Mawwāq, semble le permettre. Al-Ḥaṭṭāb, Sanad, Ibn Juzayy et al-Dardīr l'interdisent."
+    ],
+    exemple: "Deux familles signent un mariage pendant le sermon, faute d'avoir surveillé l'heure. Le mariage est valable. Elles auraient dû attendre la fin de la prière.",
+    erreurs_frequentes: [
+      "Refaire un mariage parce qu'il a été conclu pendant le sermon.",
+      "Croire que, puisque l'acte est valable, il était permis de le conclure à cette heure."
+    ],
+    termes: [
+      { ar: "نِكَاح", translit: "nikâh", def: "Mariage ; ici, le contrat de mariage." },
+      { ar: "هِبَة", translit: "hiba", def: "Don : remettre une chose à quelqu'un sans contrepartie." },
+      { ar: "صَدَقَة", translit: "sadaqa", def: "Aumône : don fait pour la récompense de l'au-delà." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un mariage a été conclu pendant le sermon. Que vaut-il ?", choix: ["Il est annulé", "Il est à refaire devant l'imam", "Il est valable", "Il est suspendu un mois"], bonne: 2, explication: "« وَلَا يُفْسَخُ وَإِنْ حَرُمَ ابْتِدَاءً »." },
+      { q: "Était-il permis de le conclure à cette heure, selon al-Ḥaṭṭāb ?", choix: ["Non", "Oui", "Oui, si la dot est payée", "Oui, hors de la mosquée"], bonne: 0, explication: "« أَنَّهَا مُحَرَّمَةٌ وَلَكِنْ لَا تُفْسَخُ »." },
+      { q: "Pourquoi n'annule-t-on pas un don, à la différence d'une vente ?", choix: ["Le don est petit", "Le don est secret", "Le don est toujours recommandé", "Celui qui l'a reçu perdrait tout, sans rien récupérer"], bonne: 3, explication: "« بِخِلَافِ مَا لَا عِوَضَ فِيهِ »." },
+      { q: "Qui dit que le mariage est annulé, car c'est une sorte de vente ?", choix: ["Ibn al-Qāsim", "Aṣbagh", "Al-Dardīr", "Khalīl"], bonne: 1, explication: "« وَهُوَ عِنْدِي بَيْعٌ مِنْ الْبُيُوعِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "182-183" },
+    alertes: [
+      "Texte : le « ص » porte ces trois mots au génitif ; al-Dardīr et al-Kharashī au nominatif (n° 1248).",
+      "Précisé : Mawāhib, citant Ibn al-ʿArabī, porte « عَدَمَ فَسْخِ النِّكَاحِ وَعَدَمَ الْهِبَةِ وَالصَّدَقَةِ » ; comprendre : la non-annulation du don et de l'aumône, comme le montre la suite, « فَسْخُ الْجَمِيعِ » (n° 1288).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 389 (Shamela 21604, page 388) ; témoins : al-Kharashī et al-ʿAdawī (91/444) ; al-Mawwāq (21611/703) ; ʿUlaysh (21614/438–439)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-208 */
 ]);

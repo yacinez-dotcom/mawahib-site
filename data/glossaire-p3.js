@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.17
+/* Données — Glossaire, partie 3 — v2.18
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -181,7 +181,8 @@
    v2.14 : 3 termes de l’unité 204 (sal-01-16-28b à -31) ; « مَسْبُوق », « صَبِيّ », « مَعْذُور », « بَدَل », « أَفْذَاذ », « ذَرِيعَة », « إِجْزَاء », déjà définis, restent dans les fiches seulement.
    v2.15 : 3 termes de l’unité 205 (sal-01-16-32 à -35) ; « غُسْلُ الْجُمُعَةِ », « فُرْجَة », « اِحْتِبَاء », « إِقَامَة », « مُحْدِث », « رُعَاف », « ذِكْر », « خِلَافُ الْأَوْلَى », « تَأْمِين », « تَعَوُّذ », déjà définis, restent dans les fiches seulement.
    v2.16 : 4 termes de l’unité 206 (sal-01-16-35b à -38b) ; « تَشْمِيتُ الْعَاطِسِ », « جَنَابَة », « تَحِيَّةُ الْمَسْجِدِ », « شَابَّة », « مُتَجَالَّة », déjà définis, restent dans les fiches seulement.
-   v2.17 : 2 termes de l’unité 207 (sal-01-16-39 à -43) ; « زَوَال », « حَصْبَاء », « لَاغٍ », « خُطْبَة », « رَحْبَة », « ذَرِيعَة », « لَغْو », « إِشَارَة », déjà définis, restent dans les fiches seulement. */
+   v2.17 : 2 termes de l’unité 207 (sal-01-16-39 à -43) ; « زَوَال », « حَصْبَاء », « لَاغٍ », « خُطْبَة », « رَحْبَة », « ذَرِيعَة », « لَغْو », « إِشَارَة », déjà définis, restent dans les fiches seulement.
+   v2.18 : 10 termes de l’unité 208 (sal-01-16-44 à -49) ; « نَافِلَة », « أَذَان », « قِيمَة », « هِبَة », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -917,6 +918,17 @@ App.data.ajouterTermes([
   { ar: "تَنَفُّل", translit: "tanaffoul", def: "Faire une prière surérogatoire." },
   /* Unité 207 */
   { ar: "رَدُّ السَّلَامِ", translit: "raddou s-salâm", def: "Rendre le salut à celui qui a salué." },
-  { ar: "حَصْبٌ", translit: "hasb", def: "Lancer du gravier sur quelqu'un." }
+  { ar: "حَصْبٌ", translit: "hasb", def: "Lancer du gravier sur quelqu'un." },
+  /* Unité 208 */
+  { ar: "غَافِل", translit: "ghâfil", def: "Distrait : celui qui n'a pas pensé à la règle ou n'a pas vu la situation." },
+  { ar: "فَسْخ", translit: "faskh", def: "Annulation d'un contrat : chacun reprend ce qu'il a donné." },
+  { ar: "تَوْلِيَة", translit: "tawliya", def: "Céder à quelqu'un un bien que l'on a acheté, au prix payé." },
+  { ar: "شَرِكَة", translit: "charika", def: "Ici : céder à quelqu'un une partie d'un bien acheté, contre sa part du prix." },
+  { ar: "إِقَالَة", translit: "iqâla", def: "Annulation amiable : le vendeur reprend le bien et rend le prix." },
+  { ar: "شُفْعَة", translit: "choufʿa", def: "Préemption : droit d'un associé de racheter la part que son associé a vendue." },
+  { ar: "فَوَات", translit: "fawât", def: "Le fait qu'un bien ne puisse plus être rendu tel quel : il a augmenté, diminué, ou son cours a changé." },
+  { ar: "بَيْعٌ فَاسِدٌ", translit: "bayʿoun fâsid", def: "Vente viciée : on l'annule tant que le bien peut être rendu ; sinon, l'acheteur en doit la valeur." },
+  { ar: "نِكَاح", translit: "nikâh", def: "Mariage ; ici, le contrat de mariage." },
+  { ar: "صَدَقَة", translit: "sadaqa", def: "Aumône : don fait pour la récompense de l'au-delà." }
 /* FIN-GLOSSAIRE */
 ]);
