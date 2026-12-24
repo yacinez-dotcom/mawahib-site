@@ -1,7 +1,7 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 45 — v45.3
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 45 — v45.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : suite et fin du faṣl sal-01-18 (la prière des deux fêtes).
+   Cette partie : suite et fin du faṣl sal-01-18 (la prière des deux fêtes) et début du faṣl sal-01-19 (la prière de l'éclipse).
    v45.0 : unité 220 — sal-01-18-21 à -23c, le takbīr en chemin, le lieu, la manière de prier (Mawāhib, t. 2, p. 195–196 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 399–400) (2026-12-24) ; nouvelle partie : sal-01-p44.js est figé à ≈ 158 Ko ; n° 1316 à 1321 ;
            témoins : al-Kharashī et al-ʿAdawī (91/456–458), al-Mawwāq (21611/724–725), ʿUlaysh (21614/453–455),
@@ -13,7 +13,10 @@
    v45.2 : unité 222 — sal-01-18-27 à -30, le takbīr après les prières, les surérogatoires autour de la prière de la fête (Mawāhib,
            t. 2, p. 198–199 ; al-Dardīr / al-Dasūqī, t. 1, p. 401) (2026-12-24) ; n° 1327 à 1330 ; témoins : al-Kharashī et al-ʿAdawī
            (91/458–459), al-Mawwāq (21611/729–730), ʿUlaysh (21614/456–457), at-Tawḍīḥ (14442/584, 587).
-   v45.3 : unité 223 — fiche de synthèse sal-01-18-syn, fin du faṣl de la prière des deux fêtes ; audit de fin de faṣl (2026-12-24). */
+   v45.3 : unité 223 — fiche de synthèse sal-01-18-syn, fin du faṣl de la prière des deux fêtes ; audit de fin de faṣl (2026-12-24).
+   v45.4 : unité 225 — sal-01-19-01 à -06, la prière de l'éclipse : soleil et lune (Mawāhib, t. 2, p. 199–201 ; al-Dardīr / al-Dasūqī,
+           t. 1, p. 401–403) (2026-12-24) ; n° 1333 à 1337 ; témoins : al-Kharashī et al-ʿAdawī (91/459–461), al-Mawwāq (21611/731–734),
+           ʿUlaysh (21614/457–459), at-Tawḍīḥ (14442/588–592), al-Dhakhīra (1717/808–812). */
 App.data.ajouterFiches([
   /* Unité 220 — sal-01-18-21 à -23c : la prière des deux fêtes (takbīr en chemin, lieu, manière de prier) */
   {
@@ -1184,6 +1187,405 @@ App.data.ajouterFiches([
       { q: "Mise en situation : c'est le matin de la fête du sacrifice, avant la prière. On vous propose des dattes. Que vaut-il mieux faire ?", choix: ["En manger trois", "Jeûner toute la journée", "Attendre le retour de la prière", "En manger un nombre pair"], bonne: 2, explication: "Voir les fiches 18 et 19." },
       { q: "Après combien de prières obligatoires dit-on le takbīr, à la fête du sacrifice ?", choix: ["Quinze", "Trois", "Cinq", "Trente"], bonne: 0, explication: "Voir la fiche 27." }
     ]
+  },
+  /* Unité 225 — sal-01-19-01 à -06 : la prière de l'éclipse (soleil et lune) */
+  {
+    id: "sal-01-19-01",
+    kitab: "sal", bab: "01", fasl: "19", ordre: 1,
+    titre: "Une sunna, même pour les gens des tentes et le voyageur qui n'est pas pressé",
+    titre_ar: "سُنَّ وَإِنْ لِعَمُودِيٍّ وَمُسَافِرٍ لَمْ يَجِدَّ سَيْرُهُ",
+    objectif: "Savoir à qui s'adresse la prière de l'éclipse du soleil et quel est son statut.",
+    matn: "سُنَّ وَإِنْ لِعَمُودِيٍّ وَمُسَافِرٍ لَمْ يَجِدَّ سَيْرُهُ",
+    regle_pratique: "Quand le soleil s'éclipse, prier est une sunna pour toute personne tenue aux cinq prières, homme ou femme, en ville ou sous la tente, et même pour le voyageur, s'il n'est pas pressé.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Mālik : c'est une sunna que l'on ne délaisse pas, comme celle de la fête (par al-Ḥaṭṭāb) ; elle n'est pas obligatoire."
+    },
+    explication: "كُسُوفُ الشَّمْسِ (kousoûfou ch-chams) est l'éclipse du soleil. La prière de la fête suit les règles du vendredi ; celle-ci, non. Elle s'adresse à tous ceux qui prient. Al-Kharashī explique la différence : la fête est une prière de remerciement, celle-ci une prière de crainte, devant un signe de Dieu. Khalīl nomme deux personnes que l'on aurait pu croire dispensées. Le nomade d'abord, عَمُودِيّ (ʿamoûdiyy), qui vit sous la tente. Le voyageur ensuite, tant qu'il ne presse pas sa marche. Une femme peut la faire chez elle (Mudawwana).",
+    aqwal: [
+      { auteur: "Avis répandu (al-Kharashī, al-Dasūqī)", avis: "Sunna pour chacun.", statut: "mashhur" },
+      { auteur: "Mālik, par Ibn al-Qāsim (Mudawwana, par al-Mawwāq)", avis: "Les gens des villages, les nomades et les voyageurs la font aussi, sauf si le voyage presse.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī, qui l'attribue à Mālik (par al-Ḥaṭṭāb)", avis: "Elle n'est demandée qu'à ceux qui sont tenus à la prière du vendredi.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (al-Dasūqī)", avis: "Sunna collective.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « سُنَّ عَيْنًا لِلْمَأْمُورِ بِالصَّلَاةِ » (al-Dardīr). Pour l'enfant, elle est seulement recommandée (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb relève que Khalīl écrit « وَإِنْ » (« même »), et non « وَلَوْ », mot par lequel il signale un désaccord dans l'école : il n'accepte donc pas ce qu'al-Lakhmī attribue à Mālik.",
+    tanbihat: [
+      "Sanad et Ibn ʿArafa contestent la lecture d'al-Lakhmī : la phrase de Mālik parle de se réunir pour cette prière, non de la faire.",
+      "Ceux qui sont tenus au vendredi n'ont pas à négliger de se réunir pour elle ; les autres peuvent la faire en groupe ou seuls, mais ne la laissent pas (Ibn Rushd, Sanad, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Le voyageur pressé : pour al-Dardīr, il n'est dispensé que s'il court après une chose importante qu'il craint de manquer ; al-ʿAdawī et ʿUlaysh trouvent cela plus clair. Al-Dasūqī tient pour retenu que tout voyageur pressé est dispensé."
+    ],
+    exemple: "L'ombre gagne le soleil en fin de matinée. Nabil, qui voyage tranquillement en famille, s'arrête sur une aire et prie. Sa mère, restée au village, prie chez elle. Un ambulancier en route vers un blessé continue sa route.",
+    erreurs_frequentes: [
+      "Croire que cette prière ne concerne que les gens des villes ou ceux qui vont au vendredi.",
+      "La confondre avec une prière obligatoire."
+    ],
+    termes: [
+      { ar: "كُسُوفُ الشَّمْسِ", translit: "kousoûfou ch-chams", def: "Éclipse de soleil ; sa prière est une sunna, placée par Khalīl après celle des fêtes (al-Ḥaṭṭāb)." },
+      { ar: "عَمُودِيّ", translit: "ʿamoûdiyy", def: "Nomade qui vit sous la tente, nommé ainsi parce qu'il dresse sa demeure sur des piquets (عُمُد)." },
+      { ar: "سُنَّةُ عَيْنٍ", translit: "sounnatou ʿayn", def: "Sunna individuelle : elle est demandée à chacun ; que d'autres la fassent n'en dispense pas." }
+    ],
+    quiz: [
+      { q: "Quel est le statut de la prière de l'éclipse du soleil ?", choix: ["Une obligation", "Une sunna pour chacun", "Une simple permission", "Une chose déconseillée"], bonne: 1, explication: "« سُنَّ عَيْنًا » (al-Dardīr)." },
+      { q: "Qui est concerné ?", choix: ["Les hommes tenus au vendredi seulement", "Les savants seulement", "Les habitants des villes seulement", "Toute personne tenue aux cinq prières"], bonne: 3, explication: "« لِلْمَأْمُورِ بِالصَّلَاةِ » (al-Dardīr)." },
+      { q: "Mise en situation : la mère de Nabil est seule chez elle pendant l'éclipse. Que peut-elle faire ?", choix: ["Prier chez elle", "Rien, il faut un imam", "Attendre le retour de son fils", "Jeûner"], bonne: 0, explication: "« وَتُصَلِّيهَا الْمَرْأَةُ فِي بَيْتِهَا » (Mudawwana)." },
+      { q: "Quelle différence al-Kharashī fait-il avec la prière de la fête ?", choix: ["L'une est obligatoire, l'autre non", "L'une est de nuit, l'autre de jour", "L'une est faite par crainte, l'autre par reconnaissance", "L'une est pour les hommes, l'autre pour les femmes"], bonne: 2, explication: "« صَلَاةُ رَهَبٍ لِحُدُوثِ آيَةٍ مِنْ آيَاتِ اللَّهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "199-200" },
+    alertes: [
+      "Texte : variantes de voyelles sur « لَمْ يَجِدَّ سَيْرُهُ » (n° 1331, 1332).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 401–402 (Shamela 21604, pages 400–401) ; témoins : al-Kharashī et al-ʿAdawī (91/460) ; al-Mawwāq (21611/731–732) ; ʿUlaysh (21614/457–458) ; al-Dhakhīra (1717/808)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-19-02",
+    kitab: "sal", bab: "01", fasl: "19", ordre: 2,
+    titre: "À l'éclipse du soleil",
+    titre_ar: "لِكُسُوفِ الشَّمْسِ",
+    objectif: "Savoir pour quelle éclipse on prie.",
+    matn: "لِكُسُوفِ الشَّمْسِ",
+    regle_pratique: "On prie pour l'éclipse du soleil dès qu'elle se voit, qu'il soit caché en entier ou en partie ; si l'ombre est si petite que seuls les spécialistes la perçoivent, on ne prie pas.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Le soleil peut être caché tout entier ou en partie. Dans les deux cas, on prie. Que se passe-t-il alors dans le ciel ? Ibn Rushd l'explique, et al-Ḥaṭṭāb le cite : la lune passe entre nos yeux et le soleil, et nous en cache la lumière. C'est aussi un signe par lequel Dieu avertit Ses serviteurs ; l'un n'empêche pas l'autre. On prie aussi quand le soleil a déjà commencé à reparaître : il reste une part cachée, et l'on demande que la lumière revienne en entier (Sanad).",
+    aqwal: [
+      { auteur: "Al-Ḥaṭṭāb, Ibn Bashīr, Sanad", avis: "Éclipse entière ou partielle : on prie.", statut: "non_precise" },
+      { auteur: "Ibn al-Mundhir et al-Jazūlī (par al-Ḥaṭṭāb)", avis: "Seulement si le soleil est caché en entier ; al-Jazūlī ajoute : ou en grande partie.", statut: "qawl" },
+      { auteur: "Ashhab, par al-Lakhmī qui le choisit (al-Dhakhīra, par al-Ḥaṭṭāb)", avis: "On prie aussi pour les tremblements de terre et les autres signes.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « ذَهَابِ ضَوْئِهَا كُلًّا أَوْ بَعْضًا مَا لَمْ يَقِلَّ جِدًّا » (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb fixe la limite : on prie « إذَا ظَهَرَ الْكُسُوفُ لِلنَّاسِ وَلَوْ فِي بَعْضِهَا », dès que l'éclipse est visible pour les gens. Une ombre que seuls les astronomes perçoivent ne compte pas.",
+    tanbihat: [
+      "Pour un tremblement de terre ou un autre signe, il n'y a pas de prière particulière (al-Dhakhīra, par al-Ḥaṭṭāb).",
+      "Les mots : dit-on kousoûf pour le soleil et khousoûf pour la lune ? La plupart les emploient l'un pour l'autre (Sanad, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-ʿAdawī et ʿUlaysh fixent la même limite."
+    ],
+    exemple: "Le journal annonce une éclipse partielle. À dix heures, chacun voit, avec des lunettes adaptées, qu'un bon morceau du soleil manque. Hafsa prie. Une autre année, l'astronome du quartier parle d'une ombre infime que personne ne remarque : on ne prie pas.",
+    erreurs_frequentes: [
+      "Attendre que le soleil soit caché en entier pour prier.",
+      "Prier la prière de l'éclipse après un tremblement de terre."
+    ],
+    termes: [
+      { ar: "كُسُوفُ الشَّمْسِ", translit: "kousoûfou ch-chams", def: "Éclipse de soleil ; sa prière est une sunna, placée par Khalīl après celle des fêtes (al-Ḥaṭṭāb)." }
+    ],
+    quiz: [
+      { q: "La moitié du soleil est cachée. Prie-t-on ?", choix: ["Oui", "Non, il faut qu'il soit caché en entier", "Non, on attend la fin", "Seulement s'il fait nuit"], bonne: 0, explication: "« سَوَاءٌ كَانَ الْكُلُّ أَوْ الْبَعْضُ » (al-Ḥaṭṭāb)." },
+      { q: "Comment Ibn Rushd explique-t-il l'éclipse du soleil ?", choix: ["Le soleil s'éteint", "Un nuage passe", "La lune le cache à nos yeux", "La terre s'arrête"], bonne: 2, explication: "« سَتْرُ جُرْمِهِ عَنْ ضَوْءِ الشَّمْسِ »." },
+      { q: "Mise en situation : seul l'astronome du quartier a mesuré une ombre infime. Que fait Hafsa ?", choix: ["Elle prie aussitôt", "Elle ne prie pas pour cela", "Elle prie le lendemain", "Elle prie deux fois"], bonne: 1, explication: "« لَا يَظْهَرُ إلَّا بِتَكَلُّفٍ » (al-Ḥaṭṭāb)." },
+      { q: "Et après un tremblement de terre ?", choix: ["On fait la prière de l'éclipse", "On fait quatre rakʿa en groupe", "On refait la dernière prière", "Il n'y a pas de prière particulière"], bonne: 3, explication: "« وَلَا يُصَلَّى لِزِلْزَالٍ » (al-Dhakhīra)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "200" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 402 (Shamela 21604, page 401) ; témoins : al-Kharashī et al-ʿAdawī (91/459–460) ; al-Mawwāq (21611/731) ; ʿUlaysh (21614/458) ; al-Dhakhīra (1717/808, 812)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-19-03",
+    kitab: "sal", bab: "01", fasl: "19", ordre: 3,
+    titre: "Deux rakʿa, à voix basse",
+    titre_ar: "رَكْعَتَانِ سِرًّا",
+    objectif: "Savoir comment se présente la prière de l'éclipse du soleil.",
+    matn: "رَكْعَتَانِ سِرًّا",
+    regle_pratique: "La prière de l'éclipse du soleil compte deux rakʿa ; on y récite à voix basse, sans appel, sans iqāma et sans sermon.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Deux rakʿa. La récitation se fait سِرّ (sirr), à voix basse. Pourquoi ? Parce que c'est une prière de jour sans sermon, comme celles de midi et de l'après-midi. Les prières de jour récitées à voix haute, le vendredi ou la fête, ont un sermon (Sanad). L'avis contraire existe, et de grands noms l'ont suivi. Mālik lui-même, dans une transmission, fait réciter à voix haute. Al-Lakhmī l'a préféré, d'après un hadith que rapportent al-Bukhārī et Muslim. Des maîtres d'Ibn Nājī l'ont appliqué à la mosquée Zaytūna, pour que les gens ne s'ennuient pas.",
+    aqwal: [
+      { auteur: "Mudawwana (par al-Mawwāq) ; avis répandu (al-Ḥaṭṭāb)", avis: "À voix basse.", statut: "mashhur" },
+      { auteur: "Mālik, autre transmission ; al-Lakhmī (par al-Mawwāq)", avis: "À voix haute.", statut: "qawl" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Derrière l'imam, le fidèle ne récite pas.", statut: "qawl" },
+      { auteur: "Aṣbagh (par al-Ḥaṭṭāb)", avis: "Le fidèle récite ; Ibn Nājī : cela suit la règle de base de l'école.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « رَكْعَتَانِ يَقْرَأُ فِيهِمَا سِرًّا » (al-Dardīr) ; « هَذَا هُوَ الْمَشْهُورُ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Peut-on annoncer la prière en disant « aṣ-ṣalāt jāmiʿa » ? Oui : le Prophète ﷺ l'a fait annoncer ainsi pour l'éclipse ; l'auteur d'al-Ikmāl juge que c'est une bonne chose (at-Tawḍīḥ). D'autres disent que non (Ibn ʿUmar, par al-Kharashī)."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh retiennent la voix basse."
+    ],
+    exemple: "À la mosquée, l'imam entre en prière pour l'éclipse. On ne l'entend pas réciter, comme à la prière de midi. Sami, derrière lui, récite aussi tout bas.",
+    erreurs_frequentes: [
+      "Attendre l'appel à la prière : il n'y en a pas.",
+      "Croire que la prière est nulle si l'imam récite à voix haute : c'est un avis de l'école."
+    ],
+    termes: [
+      { ar: "سِرّ", translit: "sirr", def: "Récitation à voix basse : au moins remuer la langue, au plus s'entendre soi-même." },
+      { ar: "كُسُوفُ الشَّمْسِ", translit: "kousoûfou ch-chams", def: "Éclipse de soleil ; sa prière est une sunna, placée par Khalīl après celle des fêtes (al-Ḥaṭṭāb)." }
+    ],
+    quiz: [
+      { q: "Comment récite-t-on dans cette prière, selon l'avis répandu ?", choix: ["À voix haute", "À voix haute dans la première rakʿa", "À voix basse", "On ne récite pas"], bonne: 2, explication: "« لَا يَجْهَرُ بِالْقِرَاءَةِ فِيهِمَا » (Mudawwana)." },
+      { q: "Pour quelle raison ?", choix: ["C'est une prière de jour sans sermon", "C'est une prière courte", "Elle se fait seul", "On a peur de l'obscurité"], bonne: 0, explication: "« لِأَنَّهُمَا لَا خُطْبَةَ وَلَا أَذَانَ وَلَا إقَامَةَ لَهُمَا » (al-Dardīr)." },
+      { q: "Y a-t-il un appel à la prière avant elle ?", choix: ["Oui, comme pour midi", "Oui, l'iqāma seulement", "Oui, deux appels", "Non, ni appel ni iqāma"], bonne: 3, explication: "« بِغَيْرِ أَذَانٍ وَلَا إِقَامَةٍ » (at-Tawḍīḥ)." },
+      { q: "Mise en situation : Sami prie dans une mosquée où l'imam récite à voix haute pour l'éclipse. Que peut-il en penser ?", choix: ["La prière est nulle", "C'est un autre avis, rapporté de Mālik", "L'imam s'est trompé de prière", "Il doit partir"], bonne: 1, explication: "« أَنَّهُ يَجْهَرُ بِالْقِرَاءَةِ فِيهِمَا » (par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "200" },
+    alertes: [
+      "Qualification : « sunna » vise la prière de deux rakʿa ; réciter à voix basse y est une recommandation appuyée (al-Kharashī).",
+      "Texte : ʿUlaysh (21614/458) porte « نَقْلٌ نَهَارِيٌّ » ; lu « نَفْلٌ » (surérogatoire) avec le sens et le passage parallèle sur la lune, « نَفْلٌ لَيْلِيٌّ » (21614/459) (n° 1336).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 402 (Shamela 21604, page 401) ; témoins : al-Kharashī (91/460–461) ; al-Mawwāq (21611/733) ; ʿUlaysh (21614/458) ; at-Tawḍīḥ (14442/589) ; al-Dhakhīra (1717/809)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-19-03b",
+    kitab: "sal", bab: "01", fasl: "19", ordre: 3,
+    titre: "Avec une station debout et une inclinaison de plus dans chaque rakʿa",
+    titre_ar: "بِزِيَادَةِ قِيَامَيْنِ وَرُكُوعَيْنِ",
+    objectif: "Savoir faire une rakʿa de la prière de l'éclipse du soleil.",
+    matn: "بِزِيَادَةِ قِيَامَيْنِ وَرُكُوعَيْنِ",
+    regle_pratique: "Dans chaque rakʿa, on se tient debout deux fois et l'on s'incline deux fois : on récite, on s'incline, on se relève, on récite de nouveau, on s'incline encore, puis on se prosterne deux fois comme d'habitude.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Oublier la station debout ou l'inclinaison ajoutée se répare par deux prosternations avant le salut (Sanad, par al-ʿAdawī ; ʿUlaysh)."
+    },
+    explication: "C'est ce qui rend cette prière unique. Une rakʿa ordinaire a une station debout et une inclinaison. Ici, chacune des deux rakʿa en a deux. Laquelle est « en plus » ? La première. La station et l'inclinaison qui viennent en premier sont une sunna. Les secondes, juste avant la prosternation, sont celles de toute prière : elles sont obligatoires (al-Dasūqī). Cela aura une conséquence pour le retardataire, à la fiche 12.",
+    aqwal: [
+      { auteur: "Al-Dasūqī, ʿUlaysh", avis: "La première station et la première inclinaison de chaque rakʿa sont la sunna ajoutée ; les secondes sont obligatoires.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Deux rakʿa, avec deux inclinaisons et deux stations dans chacune.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بِزِيَادَةِ قِيَامٍ وَرُكُوعٍ فِي كُلِّ رَكْعَةٍ عَلَى الْقِيَامِ وَالرُّكُوعِ الْأَصْلِيَّيْنِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī : ces ajouts sont une sunna appuyée ; c'est pourquoi leur oubli demande une prosternation. L'oubli de la station ou de l'inclinaison obligatoires, lui, ne se répare pas ainsi."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment à part ; il dit la même chose sous le lemme 12 : la première inclinaison est une sunna, la seconde est le pilier."
+    ],
+    exemple: "Nour suit l'imam. Il récite, s'incline, se redresse. Elle s'apprête à se prosterner, mais il recommence à réciter. Il s'incline une seconde fois, se redresse, puis se prosterne. La seconde rakʿa se fait de même.",
+    erreurs_frequentes: [
+      "Se prosterner après la première inclinaison.",
+      "Croire qu'il y a quatre rakʿa : il y en a deux."
+    ],
+    termes: [
+      { ar: "رُكُوع", translit: "roukoûʿ", def: "Inclinaison du buste dans la prière." },
+      { ar: "سُجُودُ السَّهْوِ", translit: "soujoûdou s-sahw", def: "Prosternation d'oubli : deux prosternations faites pour réparer un oubli dans la prière." }
+    ],
+    quiz: [
+      { q: "Combien d'inclinaisons compte chaque rakʿa ?", choix: ["Une", "Trois", "Quatre", "Deux"], bonne: 3, explication: "« فِي كُلِّ رَكْعَةٍ رُكُوعَانِ وَقِيَامَانِ » (Ibn ʿArafa)." },
+      { q: "Laquelle est obligatoire ?", choix: ["La première", "La seconde", "Les deux", "Aucune"], bonne: 1, explication: "« وَأَمَّا الْقِيَامُ الثَّانِي وَالرُّكُوعُ الثَّانِي … وَهُوَ وَاجِبٌ » (al-Dasūqī)." },
+      { q: "Mise en situation : Nour prie seule et oublie la première inclinaison d'une rakʿa. Que fait-elle ?", choix: ["Elle refait la prière", "Rien", "Deux prosternations avant le salut", "Deux prosternations après le salut"], bonne: 2, explication: "« سَجَدَ قَبْلَ السَّلَامِ » (Sanad, par al-ʿAdawī)." },
+      { q: "Après la première inclinaison, que fait-on ?", choix: ["On se relève et l'on récite de nouveau", "On se prosterne", "On salue", "On s'assoit"], bonne: 0, explication: "La seconde station debout et la seconde inclinaison viennent alors." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "402" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 402 (Shamela 21604, page 401) ; témoins : al-Kharashī et al-ʿAdawī (91/460) ; al-Mawwāq (21611/733) ; ʿUlaysh (21614/458) ; at-Tawḍīḥ (14442/589)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-19-04",
+    kitab: "sal", bab: "01", fasl: "19", ordre: 4,
+    titre: "À l'éclipse de lune : des séries de deux rakʿa, comme les surérogatoires",
+    titre_ar: "وَرَكْعَتَانِ رَكْعَتَانِ لِخُسُوفِ قَمَرٍ كَالنَّوَافِلِ",
+    objectif: "Savoir comment prier pour une éclipse de lune.",
+    matn: "وَرَكْعَتَانِ رَكْعَتَانِ لِخُسُوفِ قَمَرٍ كَالنَّوَافِلِ",
+    regle_pratique: "Pour une éclipse de lune, il est recommandé de prier deux rakʿa ordinaires, puis deux autres, et ainsi de suite, jusqu'à ce que la lumière revienne, que la lune se couche ou que l'aube paraisse.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Deux rakʿa suffisent pour avoir l'essentiel de cette recommandation : « وَأَصْلُ النَّدْبِ يَحْصُلُ بِرَكْعَتَيْنِ » (al-Dardīr)."
+    },
+    explication: "خُسُوفُ الْقَمَرِ (khousoûfou l-qamar) est l'éclipse de lune. Sa prière est simple. Chaque rakʿa a une seule station debout et une seule inclinaison, comme toute surérogatoire. Khalīl écrit « deux rakʿa, deux rakʿa » pour dire que l'on continue. On prie ainsi jusqu'à l'اِنْجِلَاء (injilâ'), le retour de la lumière. Son heure est la nuit entière. Si la lune se lève déjà éclipsée, on fait d'abord la prière du coucher du soleil (Sanad). Est-ce une sunna ou une recommandation ? Al-Ḥaṭṭāb pense que Khalīl y voit une sunna. Al-Dardīr et al-Dasūqī tranchent autrement.",
+    aqwal: [
+      { auteur: "Al-Lakhmī, al-Jallāb (Ibn ʿArafa, par al-Ḥaṭṭāb) ; Ibn ʿAṭāʾ Allāh : c'est l'avis répandu", avis: "Sunna.", statut: "mashhur" },
+      { auteur: "Ibn Bashīr, at-Talqīn (Ibn ʿArafa, par al-Ḥaṭṭāb) ; al-Qalshānī : c'est l'avis répandu (par al-Dasūqī)", avis: "Mérite, فَضِيلَة : une recommandation.", statut: "mashhur" },
+      { auteur: "Ibn al-Mājishūn (par at-Tawḍīḥ)", avis: "On la fait comme celle du soleil.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : recommandée. « كُلٌّ مِنْ الْقَوْلَيْنِ قَدْ شُهِرَ وَلَكِنَّ الْمُعْتَمَدَ الْقَوْلُ بِالنَّدْبِ » (al-Dasūqī) : les deux avis ont été dits répandus, mais la recommandation est l'avis retenu.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Il n'est pas nécessaire de viser cette prière en particulier dans son intention, à la différence de celle du soleil (Sanad, par al-Dhakhīra ; al-ʿAdawī).",
+      "Après l'apparition de l'aube, peut-on encore la faire ? Deux avis : al-Dhakhīra dit non, at-Tilimsānī dit oui (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb lit chez Khalīl une sunna. Al-Dardīr lit une recommandation, al-Dasūqī la tient pour retenue, et al-Kharashī la dit correcte."
+    ],
+    exemple: "Vers une heure du matin, la lune rougit. Meryem prie deux rakʿa ordinaires dans son salon, regarde par la fenêtre, et en prie deux autres. Quand la lumière revient, elle s'arrête.",
+    erreurs_frequentes: [
+      "Faire deux inclinaisons par rakʿa, comme pour le soleil.",
+      "Se croire obligé de prier toute la nuit : deux rakʿa suffisent."
+    ],
+    termes: [
+      { ar: "خُسُوفُ الْقَمَرِ", translit: "khousoûfou l-qamar", def: "Éclipse de lune ; on discute si sa prière se fait après l'aube." },
+      { ar: "اِنْجِلَاء", translit: "injilâ'", def: "Fin de l'éclipse : le moment où la lumière du soleil ou de la lune reparaît." },
+      { ar: "فَضِيلَة", translit: "fadîla", def: "Mérite : nom d'un rang du recommandé (le deuxième chez Khalīl selon al-Ḥaṭṭāb, et chez al-Māzirī)." }
+    ],
+    quiz: [
+      { q: "Quel est le statut retenu de la prière pour l'éclipse de lune ?", choix: ["Obligatoire", "Déconseillée", "Recommandée", "Sunna, d'un avis unanime"], bonne: 2, explication: "« وَلَكِنَّ الْمُعْتَمَدَ الْقَوْلُ بِالنَّدْبِ » (al-Dasūqī)." },
+      { q: "Combien d'inclinaisons compte chaque rakʿa ?", choix: ["Deux", "Trois", "Quatre", "Une"], bonne: 3, explication: "« كَالنَّوَافِلِ » : comme les surérogatoires." },
+      { q: "Mise en situation : Meryem a prié deux rakʿa ; la lune est encore éclipsée, mais elle est fatiguée. A-t-elle eu l'essentiel ?", choix: ["Non, il en faut huit", "Oui", "Non, il faut prier jusqu'à l'aube", "Non, il faut recommencer"], bonne: 1, explication: "« يَحْصُلُ بِرَكْعَتَيْنِ وَمَا زَادَ فَمَنْدُوبٌ آخَرُ » (al-Dardīr)." },
+      { q: "La lune se lève déjà éclipsée. Par quoi commence-t-on ?", choix: ["Par la prière du coucher du soleil", "Par la prière de l'éclipse", "Par le sermon", "Par le dîner"], bonne: 0, explication: "« بَدَأَ بِالْمَغْرِبِ » (Sanad, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "200-201" },
+    alertes: [
+      "Texte : Mawāhib (569/753) porte « وَظَاهِرُ قَوْلِ مَالِكٍ افْتِقَارُهَا إلَى نِيَّةٍ تَخُصُّهَا » ; une négation manque : al-Dhakhīra (1717/811–812), qu'il cite, porte « عَدَمُ افْتِقَارِهَا », comme al-ʿAdawī (n° 1334).",
+      "Texte : al-Kharashī (91/460) porte « لَوْ خَسَفَ نَهَارًا فَلَمْ يُصَلُّوا حَتَّى غَابَ بِلَيْلٍ » ; « نَهَارًا » (de jour) est de trop, d'après Mawāhib et al-Dhakhīra (n° 1337).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 402 (Shamela 21604, page 401) ; témoins : al-Kharashī et al-ʿAdawī (91/460) ; al-Mawwāq (21611/733) ; ʿUlaysh (21614/458–459) ; at-Tawḍīḥ (14442/591–592) ; al-Dhakhīra (1717/811–812)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-19-04b",
+    kitab: "sal", bab: "01", fasl: "19", ordre: 4,
+    titre: "À voix haute",
+    titre_ar: "جَهْرًا",
+    objectif: "Savoir comment réciter pendant la prière de l'éclipse de lune.",
+    matn: "جَهْرًا",
+    regle_pratique: "Pour l'éclipse de lune, on récite à voix haute, car c'est une prière de nuit.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "La règle est simple. Une surérogatoire de nuit se récite à voix haute, جَهْر (jahr). Celle de l'éclipse de lune en est une. Al-Laqānī le fait remarquer : Khalīl venait d'écrire « comme les surérogatoires », et cela suffisait. Il a voulu le dire clairement. C'est donc l'inverse de l'éclipse du soleil, où l'on récite à voix basse.",
+    aqwal: [
+      { auteur: "Khalīl, al-Dardīr, ʿUlaysh", avis: "À voix haute, parce que c'est une surérogatoire de nuit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « جَهْرًا لِأَنَّهُ نَفْلُ لَيْلٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Sanad, par al-Ḥaṭṭāb (sous le lemme 08) : un hadith de ʿĀʾisha parle d'une récitation à voix haute dans la prière de l'éclipse ; il le comprend de l'éclipse de lune."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment à part ; al-Dardīr, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Dans sa chambre, Elias prie pendant l'éclipse de lune. Il récite de façon à être entendu, comme il le fait pour ses prières de nuit.",
+    erreurs_frequentes: [
+      "Réciter à voix basse par ressemblance avec l'éclipse du soleil.",
+      "Croire que la voix haute suppose un groupe."
+    ],
+    termes: [
+      { ar: "جَهْر", translit: "jahr", def: "Dire à voix haute ; ainsi la iqāma faite pour un groupe." },
+      { ar: "خُسُوفُ الْقَمَرِ", translit: "khousoûfou l-qamar", def: "Éclipse de lune ; on discute si sa prière se fait après l'aube." }
+    ],
+    quiz: [
+      { q: "Comment récite-t-on pour l'éclipse de lune ?", choix: ["À voix basse", "À voix haute", "En silence, dans son cœur", "Comme pour l'éclipse du soleil"], bonne: 1, explication: "« جَهْرًا »." },
+      { q: "Pour quelle raison ?", choix: ["C'est une prière en groupe", "Il y a un sermon", "C'est une surérogatoire de nuit", "La lune est loin"], bonne: 2, explication: "« لِأَنَّهُ نَفْلُ لَيْلٍ »." },
+      { q: "Mise en situation : Elias a prié pour une éclipse de soleil à voix basse, et il prie maintenant pour une éclipse de lune. Que change-t-il ?", choix: ["Il récite à voix haute", "Rien", "Il ajoute une inclinaison", "Il se rend à la mosquée"], bonne: 0, explication: "Voix basse le jour (fiche 03), voix haute la nuit." },
+      { q: "Quels mots de Khalīl suffisaient déjà à le faire comprendre, selon al-Laqānī ?", choix: ["« Deux rakʿa »", "« Sans se réunir »", "« À la mosquée »", "« Comme les surérogatoires »"], bonne: 3, explication: "« كَالنَّوَافِلِ يُغْنِي عَنْ قَوْلِهِ: جَهْرًا » (par al-ʿAdawī)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "402" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Texte : al-Mawwāq (21611/733–734), citant la Mudawwana, porte « وَيَدْعُونَ وَلَا يَجْهَرُونَ » (« sans élever la voix »), ce qui contredirait la règle ; la même citation, dans al-Dhakhīra (1717/811), porte « وَلَا يَجْتَمِعُونَ » (« sans se réunir ») (n° 1335).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 402 (Shamela 21604, page 401) ; témoins : al-Kharashī et al-ʿAdawī (91/460) ; al-Mawwāq (21611/733–734) ; ʿUlaysh (21614/459)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-19-05",
+    kitab: "sal", bab: "01", fasl: "19", ordre: 5,
+    titre: "Et sans se réunir en groupe",
+    titre_ar: "بِلَا جَمْعٍ",
+    objectif: "Savoir si l'on se réunit pour prier à l'éclipse de lune.",
+    matn: "بِلَا جَمْعٍ",
+    regle_pratique: "Pour l'éclipse de lune, chacun prie seul, chez lui ; se réunir en groupe pour cela est déconseillé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Si l'on a prié en groupe, la prière est valable : « فَإِنْ جَمَعُوا أَجْزَأَهُمْ » (Sanad, par al-Ḥaṭṭāb)."
+    },
+    explication: "On prie أَفْذَاذ (afdhâdh), chacun pour soi. L'éclipse de lune arrive la nuit. Demander aux gens de sortir leur serait pénible ; on les laisse donc prier chez eux. Al-Lakhmī en tire une autre conclusion : si la seule raison est la peine, ceux qui se sont réunis d'eux-mêmes n'ont pas à en être empêchés. L'avis répandu ne l'a pas suivi. Pour l'éclipse du soleil, c'est l'inverse : se réunir est recommandé, sans être une condition.",
+    aqwal: [
+      { auteur: "Mudawwana ; avis répandu (Ibn ʿArafa, par al-Ḥaṭṭāb)", avis: "On ne se réunit pas ; on prie chez soi.", statut: "mashhur" },
+      { auteur: "Ashhab ; al-Lakhmī lui donne raison (par al-Ḥaṭṭāb)", avis: "On peut se réunir pour elle.", statut: "qawl" },
+      { auteur: "Mālik (al-Majmūʿa, par al-Ḥaṭṭāb)", avis: "Les gens se hâtent vers la mosquée ; ils y prient chacun seul, disent le takbīr et invoquent Dieu.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بِلَا جَمْعٍ أَيْ يُكْرَهُ بَلْ يُنْدَبُ فِعْلُهَا فِي الْبُيُوتِ » (al-Dardīr). La faire à la mosquée est aussi déconseillé, même seul (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour l'éclipse du soleil, le groupe est recommandé ; Ibn Ḥabīb en faisait une condition, contre l'avis répandu (al-Ḥaṭṭāb).",
+      "Abū ʿUmar rapporte qu'Ibn ʿAbbās et ʿUthmān ont prié en groupe pour l'éclipse de lune (al-Mawwāq)."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh retiennent la prière seul."
+    ],
+    exemple: "Une éclipse de lune est annoncée pour minuit. Un ami propose à Bilel de réunir le quartier à la mosquée. Bilel préfère prier chez lui, seul. Le voisin qui a prié en groupe n'a pas à refaire sa prière.",
+    erreurs_frequentes: [
+      "Réunir les gens de nuit comme on le fait le jour pour le soleil.",
+      "Juger nulle la prière de ceux qui l'ont faite en groupe."
+    ],
+    termes: [
+      { ar: "أَفْذَاذ", translit: "afdhâdh", def: "Ceux qui prient chacun seul, sans imam." },
+      { ar: "خُسُوفُ الْقَمَرِ", translit: "khousoûfou l-qamar", def: "Éclipse de lune ; on discute si sa prière se fait après l'aube." }
+    ],
+    quiz: [
+      { q: "Où et comment prie-t-on pour l'éclipse de lune, selon l'avis répandu ?", choix: ["Chez soi, chacun seul", "À la mosquée, en groupe", "En plein air, en groupe", "À la mosquée, avec un sermon"], bonne: 0, explication: "« وَالْمَشْهُورُ كَوْنُهَا فِي الْبُيُوتِ وَلَا يُجْمَعُ » (Ibn ʿArafa)." },
+      { q: "Mise en situation : le voisin de Bilel a prié en groupe pour l'éclipse de lune. Que vaut sa prière ?", choix: ["Elle est nulle", "Elle est à refaire avant l'aube", "Elle compte pour deux", "Elle est valable"], bonne: 3, explication: "« فَإِنْ جَمَعُوا أَجْزَأَهُمْ » (Sanad)." },
+      { q: "Pour quelle raison n'a-t-on pas demandé aux gens de se réunir ?", choix: ["La lune n'est pas un signe", "Il n'y a pas d'imam la nuit", "Sortir la nuit leur serait pénible", "La mosquée est fermée"], bonne: 2, explication: "« لِئَلَّا يَشُقَّ عَلَيْهِمْ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
+      { q: "Et pour l'éclipse du soleil ?", choix: ["Se réunir est déconseillé", "Se réunir est recommandé", "Se réunir est interdit", "Se réunir est une condition, selon l'avis répandu"], bonne: 1, explication: "« بَلْ الْجَمَاعَةُ فِيهَا مُسْتَحَبَّةٌ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "201" },
+    alertes: [
+      "Qualification : « makruh » vise le fait de se réunir ; prier seul est recommandé (fiche 04).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 402 (Shamela 21604, page 401) ; témoins : al-Kharashī (91/460) ; al-Mawwāq (21611/734) ; ʿUlaysh (21614/459) ; at-Tawḍīḥ (14442/591–592) ; al-Dhakhīra (1717/811)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-19-06",
+    kitab: "sal", bab: "01", fasl: "19", ordre: 6,
+    titre: "Recommandé : prier à la mosquée pour l'éclipse du soleil",
+    titre_ar: "وَنُدِبَ بِالْمَسْجِدِ",
+    objectif: "Savoir où prier pour l'éclipse du soleil.",
+    matn: "وَنُدِبَ بِالْمَسْجِدِ",
+    regle_pratique: "Pour l'éclipse du soleil, il est recommandé de prier en groupe à la mosquée, et non en plein air ; celui qui prie seul peut le faire chez lui.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Le « il » de Khalīl revient à la prière du soleil, non à celle de la lune, dont il vient de parler. La prière de la fête se fait en plein air. Pourquoi pas celle-ci ? Parce que le temps presse. Le temps d'aller jusqu'au lieu de prière en plein air, الْمُصَلَّى (al-mousallâ), le soleil peut avoir reparu, et l'on aurait manqué la sunna. La mosquée est proche. Al-Qarāfī, dans al-Dhakhīra, ajoute que, l'heure étant courte, les gens des environs ne viennent pas : la mosquée suffit donc.",
+    aqwal: [
+      { auteur: "Khalīl, al-Dardīr", avis: "À la mosquée.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Kharashī ; al-Ḥaṭṭāb)", avis: "Au choix : à la mosquée ou en plein air.", statut: "qawl" },
+      { auteur: "ʿIyāḍ (par al-Mawwāq)", avis: "Dans les villes, la sunna est de la faire en groupe dans les grandes mosquées.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ صَلَاةُ كُسُوفِ الشَّمْسِ بِالْمَسْجِدِ لَا بِالْمُصَلَّى » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "At-Tawḍīḥ, par al-Ḥaṭṭāb : cela vaut quand on prie en groupe, ce qui est recommandé ; seul, on peut prier chez soi."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Kharashī et ʿUlaysh donnent la même règle et la même raison."
+    ],
+    exemple: "L'éclipse commence à onze heures. Le quartier dispose d'un grand pré où il prie les jours de fête, à vingt minutes de marche. L'imam préfère la mosquée, tout près. Une voisine qui garde ses enfants prie chez elle.",
+    erreurs_frequentes: [
+      "Aller en plein air comme pour la fête, au risque d'arriver trop tard.",
+      "Appliquer cette règle à l'éclipse de lune."
+    ],
+    termes: [
+      { ar: "كُسُوفُ الشَّمْسِ", translit: "kousoûfou ch-chams", def: "Éclipse de soleil ; sa prière est une sunna, placée par Khalīl après celle des fêtes (al-Ḥaṭṭāb)." },
+      { ar: "الْمُصَلَّى", translit: "al-mousallâ", def: "Lieu en plein air où l'on se réunit pour la prière de la fête." }
+    ],
+    quiz: [
+      { q: "Où est-il recommandé de prier en groupe pour l'éclipse du soleil ?", choix: ["En plein air", "Dans la rue", "À la mosquée", "Au bord de l'eau"], bonne: 2, explication: "« وَنُدِبَ بِالْمَسْجِدِ »." },
+      { q: "Pourquoi pas en plein air ?", choix: ["L'éclipse pourrait finir en chemin", "Il fait trop chaud", "Le sermon y est interdit", "On n'y voit pas la qibla"], bonne: 0, explication: "« مَخَافَةَ انْجِلَائِهَا فِي طَرِيقِ الْمُصَلَّى » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
+      { q: "À quelle éclipse cette phrase de Khalīl se rapporte-t-elle ?", choix: ["À celle de la lune", "À celle du soleil", "Aux deux", "À aucune"], bonne: 1, explication: "« هَذَا رَاجِعٌ لِكُسُوفِ الشَّمْسِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : une voisine garde ses enfants et prie seule. Doit-elle aller à la mosquée ?", choix: ["Oui, sinon sa prière est nulle", "Oui, même après l'éclipse", "Oui, avec tous ses enfants", "Non, elle peut prier chez elle"], bonne: 3, explication: "« وَأَمَّا الْفَذُّ فَلَهُ أَنْ يَفْعَلَهَا فِي بَيْتِهِ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "201" },
+    alertes: [
+      "Texte : qui laisse le choix du plein air ? Mawāhib (569/751) et al-Kharashī (91/461) nomment Ibn Ḥabīb ; at-Tawḍīḥ (14442/588), Ibn Wahb ; al-Dhakhīra (1717/809), Aṣbagh. La fiche suit les deux premiers (n° 1333).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 402–403 (Shamela 21604, pages 401–402) ; témoins : al-Kharashī (91/460–461) ; al-Mawwāq (21611/734) ; ʿUlaysh (21614/459) ; at-Tawḍīḥ (14442/588) ; al-Dhakhīra (1717/809)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-223 */
+  /* FIN-UNITE-225 */
 ]);
