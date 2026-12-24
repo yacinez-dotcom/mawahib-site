@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 43 — v43.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 43 — v43.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : fin du faṣl sal-01-16 (la prière du vendredi) et début du faṣl sal-01-17 (la prière de la peur).
@@ -11,7 +11,10 @@
            témoins : al-Kharashī et al-ʿAdawī (91/446–447), al-Mawwāq (21611/704–708), ʿUlaysh (21614/441–442).
    v43.2 : unité 212 — sal-01-17-01 à -04b, la prière de la peur : quand et comment former deux groupes (Mawāhib, t. 2, p. 185–186 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 391–392) (2026-12-24) ; n° 1298, 1299 ; témoins : al-Kharashī et al-ʿAdawī (91/447–448),
-           al-Mawwāq (21611/709–710), ʿUlaysh (21614/442–443), al-Dhakhīra (1717/818–824). */
+           al-Mawwāq (21611/709–710), ʿUlaysh (21614/442–443), al-Dhakhīra (1717/818–824).
+   v43.3 : unité 213 — sal-01-17-05 à -08, la prière de la peur : le déroulement avec les deux groupes, prier avec deux imams ou seul
+           (Mawāhib, t. 2, p. 186–187 ; al-Dardīr / al-Dasūqī, t. 1, p. 392–393) (2026-12-24) ; n° 1300 à 1302 ; témoins : al-Kharashī et
+           al-ʿAdawī (91/448–449), al-Mawwāq (21611/709–712), ʿUlaysh (21614/443–444), al-Dhakhīra (1717/819–820). */
 App.data.ajouterFiches([
   /* Unité 209 — sal-01-16-49b à -51b : les excuses pour manquer la prière du vendredi et la prière en groupe */
   {
@@ -1044,6 +1047,310 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 392 (Shamela 21604, page 391) ; témoins : al-Kharashī et al-ʿAdawī (91/448) ; al-Mawwāq (21611/710) ; ʿUlaysh (21614/443)."
     ],
     verification: "verifie"
+  },
+  /* Unité 213 — sal-01-17-05 à -08 : le déroulement avec les deux groupes ; prier avec deux imams ou seul */
+  {
+    id: "sal-01-17-05",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 5,
+    titre: "Avec le premier groupe : une rakʿa si la prière en compte deux, sinon deux",
+    titre_ar: "بِالْأُولَى فِي الثُّنَائِيَّةِ رَكْعَةً وَإِلَّا فَرَكْعَتَيْنِ",
+    objectif: "Savoir combien de rakʿa l'imam fait avec chaque groupe.",
+    matn: "بِالْأُولَى فِي الثُّنَائِيَّةِ رَكْعَةً وَإِلَّا فَرَكْعَتَيْنِ",
+    regle_pratique: "Si l'imam prie deux rakʿa, il en fait une avec chaque groupe ; s'il en prie quatre, deux avec chacun ; au maghrib, deux avec le premier groupe et une avec le second.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Pour un autre partage des rakʿa, voir la fiche 13."
+    },
+    explication: "On partage la prière en deux. Une prière ثُنَائِيَّة (thounâ'iyya) compte deux rakʿa : le ṣubḥ, une prière raccourcie en voyage, ou la prière du vendredi. Chaque groupe en a donc une. Une prière رُبَاعِيَّة (roubâʿiyya), de quatre rakʿa, se partage en deux et deux. Le maghrib est ثُلَاثِيَّة (thoulâthiyya) : il en compte trois. Le premier groupe en fait deux, le second une. C'est la prière de l'imam qui sert de mesure : « وَالْمُعْتَبَرُ فِي ذَلِكَ صَلَاةُ الْإِمَامِ » (al-Ḥaṭṭāb). Si l'imam est un voyageur qui raccourcit, il fait une rakʿa avec chaque groupe ; ensuite, les voyageurs en ajoutent une et les résidents trois. S'il est résident, il en fait deux avec chacun, et tous complètent jusqu'à quatre, même les voyageurs.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Chez soi, deux rakʿa par groupe ; en voyage, une par groupe ; au maghrib, deux avec le premier et une avec le second.", statut: "non_precise" },
+      { auteur: "Al-Jawāhir (par al-Ḥaṭṭāb)", avis: "L'imam récite à voix basse ou à voix haute comme d'habitude, selon la prière.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : une rakʿa avec le premier groupe, « وَإِلَّا تَكُنْ ثُنَائِيَّةً », sinon deux (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dhakhīra explique le maghrib : cette prière cherche la légèreté. Avec une seule rakʿa pour le premier groupe, le second devrait s'asseoir trois fois pour le tachahhoud."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr et al-Kharashī donnent le même partage."
+    ],
+    exemple: "Des résidents gardent leur village menacé. À l'heure du ʿasr, l'imam fait deux rakʿa avec le premier groupe et deux avec le second. Au maghrib, il en fait deux avec le premier et une avec le second. Au ṣubḥ, une avec chacun.",
+    erreurs_frequentes: [
+      "Faire une seule rakʿa avec le premier groupe au maghrib.",
+      "Compter d'après la situation des fidèles, et non d'après la prière de l'imam."
+    ],
+    termes: [
+      { ar: "ثُنَائِيَّة", translit: "thounâ'iyya", def: "Prière de deux rakʿas à l'origine, comme le ṣubḥ et la jumuʿa." },
+      { ar: "رُبَاعِيَّة", translit: "roubâʿiyya", def: "Prière de quatre rakʿa : ẓuhr, ʿaṣr et ʿishāʾ ; ce sont les seules qu'on raccourcit." },
+      { ar: "ثُلَاثِيَّة", translit: "thoulâthiyya", def: "Prière de trois rakʿa : le maghrib." }
+    ],
+    quiz: [
+      { q: "Combien de rakʿa l'imam fait-il avec le premier groupe au ṣubḥ ?", choix: ["Aucune", "Une", "Deux", "Trois"], bonne: 1, explication: "« فِي الثُّنَائِيَّةِ رَكْعَةً »." },
+      { q: "Et au maghrib ?", choix: ["Une avec le premier, une avec le second", "Une avec le premier, deux avec le second", "Trois avec le premier", "Deux avec le premier, une avec le second"], bonne: 3, explication: "« بِالطَّائِفَةِ الْأُولَى رَكْعَتَيْنِ وَبِالثَّانِيَةِ رَكْعَةً »." },
+      { q: "Mise en situation : vous êtes résident et l'imam est un voyageur qui raccourcit le ẓuhr. Après la rakʿa faite avec lui, combien en ajoutez-vous ?", choix: ["Trois", "Une", "Deux", "Aucune"], bonne: 0, explication: "« وَيَأْتِي الْحَاضِرُونَ بِثَلَاثٍ »." },
+      { q: "D'après quoi compte-t-on les rakʿa de chaque groupe ?", choix: ["Le nombre des fidèles", "L'heure qu'il est", "La prière de l'imam", "Le choix du second groupe"], bonne: 2, explication: "« وَالْمُعْتَبَرُ فِي ذَلِكَ صَلَاةُ الْإِمَامِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "186" },
+    alertes: [
+      "Texte : le « ص » ne cite que « فِي الثُّنَائِيَّةِ » ; complété d'après al-Dardīr et al-Mawwāq ; variantes notées au plan (n° 1297).",
+      "Qualification : « sunna » vise cette manière de prier dans son ensemble (fiche 01).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 392 (Shamela 21604, page 391) ; témoins : al-Kharashī et al-ʿAdawī (91/448) ; al-Mawwāq (21611/710) ; ʿUlaysh (21614/443) ; al-Dhakhīra (1717/819)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-06",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 6,
+    titre: "Prière de deux rakʿa : l'imam attend debout, en silence, en invoquant ou en récitant",
+    titre_ar: "ثُمَّ قَامَ سَاكِتًا أَوْ دَاعِيًا أَوْ قَارِئًا فِي الثُّنَائِيَّةِ",
+    objectif: "Savoir ce que fait l'imam pendant que les deux groupes échangent leurs places, dans une prière de deux rakʿa.",
+    matn: "ثُمَّ قَامَ سَاكِتًا أَوْ دَاعِيًا أَوْ قَارِئًا فِي الثُّنَائِيَّةِ",
+    regle_pratique: "Dans une prière de deux rakʿa, l'imam se lève après la première et attend debout le second groupe ; il peut se taire, invoquer Allah, ou réciter assez longuement pour ne pas finir avant leur arrivée.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "La première rakʿa est finie. L'imam se lève, et le premier groupe se lève avec lui. Dès qu'il est bien debout, le groupe le quitte : « فَإِذَا اسْتَقَلَّ فَارَقُوهُ » (al-Dardīr). L'imam reste alors seul, debout, à attendre. Il a trois possibilités : « هُوَ مُخَيَّرٌ فِي أَحَدِ الثَّلَاثَةِ » (al-Ḥaṭṭāb). Il se tait. Ou il invoque Allah : c'est le دُعَاء (douʿâ') ; dire « soubḥâna-llâh » ou « lâ ilâha illa-llâh » convient aussi. Ou il récite le Coran, en choisissant un passage assez long pour que le second groupe ait le temps d'entrer en prière avec lui.",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "Au ṣubḥ ou dans une prière raccourcie, il attend debout, sans divergence ; il peut aussi glorifier Allah.", statut: "non_precise" },
+      { auteur: "Al-Jawāhir (par al-Ḥaṭṭāb)", avis: "Il récite ce qu'il sait ne pas pouvoir finir avant que le second groupe ait dit le takbīr.", statut: "non_precise" },
+      { auteur: "Ibn Bazīza (par al-Dasūqī)", avis: "Même dans une prière de deux rakʿa, il y a deux avis : attendre debout ou assis.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : debout, « سَاكِتًا أَوْ دَاعِيًا أَوْ مُسَبِّحًا أَوْ قَارِئًا » (al-Dardīr) ; al-Dasūqī juge plus juste la présentation d'Ibn Bashīr, conforme à la Mudawwana.",
+    tarjih_hattab: "Il préfère lui aussi la présentation d'Ibn Bashīr : « وَالطَّرِيقَةُ الْأُولَى أَصَحُّ ».",
+    tanbihat: [
+      "Al-Bisāṭī (par al-Ḥaṭṭāb) : s'il récite en attendant, peut-il réciter la Fâtiḥa, ou la garde-t-il pour l'arrivée du second groupe ? Les avis divergent.",
+      "Saḥnūn (par al-Ḥaṭṭāb) : si l'imam perd ses ablutions avant de se lever, il désigne un remplaçant. S'il les perd une fois debout, il ne le fait pas : le premier groupe n'est plus derrière lui, et sa prière reste valable."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb et al-Dardīr donnent les trois mêmes possibilités, et y ajoutent la glorification."
+    ],
+    exemple: "Au ṣubḥ, l'imam d'un poste de garde se relève après la première rakʿa. Derrière lui, cinq hommes finissent seuls et partent relever leurs compagnons. Il récite lentement une longue sourate ; les autres arrivent, disent le takbīr, et il s'incline avec eux.",
+    erreurs_frequentes: [
+      "S'incliner sans attendre le second groupe.",
+      "Réciter une sourate trop courte, et la finir avant que le second groupe arrive."
+    ],
+    termes: [
+      { ar: "دُعَاء", translit: "douʿâ'", def: "Invocation : demande adressée à Allah." }
+    ],
+    quiz: [
+      { q: "Dans une prière de deux rakʿa, comment l'imam attend-il le second groupe ?", choix: ["Debout", "Assis", "Incliné", "Prosterné"], bonne: 0, explication: "« قَامَ بِلَا خِلَافٍ » (Ibn Bashīr)." },
+      { q: "Que peut-il faire en attendant ?", choix: ["Parler avec les gardes", "Seulement se taire", "Se taire, invoquer ou réciter", "Refaire la première rakʿa"], bonne: 2, explication: "« مُخَيَّرٌ فِي أَحَدِ الثَّلَاثَةِ »." },
+      { q: "À quel moment le premier groupe quitte-t-il l'imam ?", choix: ["Dès la prosternation", "Après le salut de l'imam", "Avant qu'il se lève", "Quand il est bien debout"], bonne: 3, explication: "« فَإِذَا اسْتَقَلَّ فَارَقُوهُ »." },
+      { q: "Mise en situation : vous dirigez le ṣubḥ et choisissez de réciter en attendant. Quel passage prenez-vous ?", choix: ["Le plus court possible", "Un passage que vous ne finirez pas avant leur arrivée", "Toujours la même sourate", "N'importe lequel, à voix très basse"], bonne: 1, explication: "« بِمَا يُعْلَمُ أَنَّهُ لَا يُتِمُّهُ حَتَّى تُكَبِّرَ الطَّائِفَةُ الثَّانِيَةُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "186-187" },
+    alertes: [
+      "Qualification : « sunna » vise cette manière de prier dans son ensemble (fiche 01) ; entre les trois possibilités, l'imam choisit librement.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 392 (Shamela 21604, page 391) ; témoins : al-Kharashī et al-ʿAdawī (91/448–449) ; al-Mawwāq (21611/710–711) ; ʿUlaysh (21614/443) ; al-Dhakhīra (1717/820)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-07",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 7,
+    titre: "Autres prières : attend-il debout ou assis ? Les transmissions divergent",
+    titre_ar: "وَفِي قِيَامِهِ بِغَيْرِهَا تَرَدُّدٌ",
+    objectif: "Savoir comment l'imam attend le second groupe au maghrib et dans les prières de quatre rakʿa.",
+    matn: "وَفِي قِيَامِهِ بِغَيْرِهَا تَرَدُّدٌ",
+    regle_pratique: "Dans une prière de trois ou quatre rakʿa, l'imam fait deux rakʿa et le tachahhoud avec le premier groupe, puis il se lève et attend le second debout, en se taisant ou en invoquant Allah, sans réciter.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Après deux rakʿa, l'imam est assis pour le تَشَهُّد (tachahhoud). Attend-il là, ou se lève-t-il ? Khalīl écrit تَرَدُّد (taraddoud) : les savants tardifs ne rapportent pas la même chose des anciens. Les uns parlent de deux avis, dont le plus répandu est de se lever. Ibn Bazīza affirme au contraire que tous le font attendre assis. L'avis retenu est de se lever. Mais il ne récite pas, à la différence des prières de deux rakʿa. Pourquoi ? À ce moment de la prière, on ne récite que la Fâtiḥa. Il la finirait peut-être avant l'arrivée du second groupe, « وَهِيَ لَا تُكَرَّرُ فِي رَكْعَةٍ » : on ne la répète pas dans une même rakʿa (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim et Muṭarrif (par al-Ḥaṭṭāb)", avis: "Il les attend debout ; c'est la position de la Mudawwana.", statut: "mashhur" },
+      { auteur: "Ibn Wahb, Ibn Kināna et Ibn ʿAbd al-Ḥakam (par al-Ḥaṭṭāb)", avis: "Il les attend assis.", statut: "shadh" },
+      { auteur: "Ibn Bazīza (par al-Ḥaṭṭāb)", avis: "Il attend assis, sans divergence, quand c'est un moment où l'on s'assoit.", statut: "qawl" },
+      { auteur: "Ibn Ḥārith (par al-Ḥaṭṭāb)", avis: "Tous s'accordent sur l'attente debout, sauf au maghrib.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : debout, « وَهُوَ الْمُعْتَمَدُ » (al-Dardīr).",
+    tarjih_hattab: "Il tranche pour la présentation d'Ibn Bashīr : « وَالطَّرِيقَةُ الْأُولَى أَصَحُّ؛ لِأَنَّهَا مُوَافِقَةٌ لِمَا فِي الْمُدَوَّنَةِ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, pour l'avis de l'attente assise : l'imam se tait ou évoque Allah. Il ne se lève pas si une ou deux personnes seulement arrivent ; il se lève quand un groupe est là."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr et al-Dasūqī retiennent l'attente debout.",
+      "Point à comparer — le mot de Khalīl. Al-Dardīr et al-Dasūqī auraient préféré qu'il écrive « deux avis » : son « taraddoud » ne vise pas, d'ordinaire, une divergence entre les anciens."
+    ],
+    exemple: "Au maghrib, l'imam finit deux rakʿa avec le premier groupe, récite le tachahhoud, puis se lève. Les hommes font seuls leur troisième rakʿa, saluent et partent. Lui invoque Allah à voix basse. Quand le second groupe a dit le takbīr, il récite la Fâtiḥa et poursuit avec lui.",
+    erreurs_frequentes: [
+      "Réciter la Fâtiḥa pendant l'attente, et la finir avant l'arrivée du second groupe.",
+      "Se lever sans avoir fait le tachahhoud."
+    ],
+    termes: [
+      { ar: "تَرَدُّد", translit: "taraddoud", def: "Hésitation, perplexité. Chez Khalīl : hésitation des savants tardifs, sur la transmission des anciens ou faute de texte des anciens." },
+      { ar: "تَشَهُّد", translit: "tachahhoud", def: "Formule de témoignage récitée en position assise, notamment à la fin de la prière, juste avant le salut." },
+      { ar: "طَرِيقَة", translit: "tarîqa", def: "« Voie » : un ou plusieurs maîtres qui présentent toute l'école selon ce qu'ils en ont transmis (définition de Khalīl dans at-Tawḍīḥ)." }
+    ],
+    quiz: [
+      { q: "Au maghrib, comment l'imam attend-il le second groupe, selon l'avis retenu ?", choix: ["Assis, en récitant", "Assis, en silence", "Debout, en récitant la Fâtiḥa", "Debout, en silence ou en invoquant"], bonne: 3, explication: "« يَنْتَظِرُهُمْ قَائِمًا »." },
+      { q: "Pourquoi ne récite-t-il pas ?", choix: ["La récitation est interdite en cas de danger", "Il ne resterait plus de Fâtiḥa à réciter pour le second groupe", "Il a déjà trop récité", "Il doit surveiller"], bonne: 1, explication: "« فَقَدْ يَفْرُغُ مِنْهَا قَبْلَ مَجِيءِ الطَّائِفَةِ الثَّانِيَةِ »." },
+      { q: "Qui tient pour l'attente assise ?", choix: ["Ibn al-Qāsim", "Muṭarrif", "Ibn Wahb", "Al-Dardīr"], bonne: 2, explication: "« وَالشَّاذُّ لِابْنِ وَهْبٍ وَابْنِ كِنَانَةَ وَابْنِ عَبْدِ الْحَكَمِ »." },
+      { q: "Mise en situation : vous dirigez le ẓuhr chez vous, en prière de la peur. Vous venez de finir la deuxième rakʿa. Que faites-vous ?", choix: ["Le tachahhoud, puis vous vous levez et attendez", "Vous saluez", "Vous vous levez sans tachahhoud", "Vous faites la troisième rakʿa avec le premier groupe"], bonne: 0, explication: "« ثُمَّ يَتَشَهَّدُ وَيَثْبُتُ قَائِمًا »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "186-187" },
+    alertes: [
+      "Qualification : « sunna » vise cette manière de prier dans son ensemble (fiche 01).",
+      "Corrigé : Mawāhib (569/737) porte « فِي غَيْرِ الثَّانِيَةِ » ; lu « فِي غَيْرِ الثُّنَائِيَّةِ » (autre que la prière de deux rakʿa), comme l'écrivent al-Dasūqī et al-Kharashī en exposant la même question (n° 1300).",
+      "Précisé : ʿUlaysh (21614/444) cite Ibn Wahb parmi les tenants des deux avis ; Mawāhib, al-Dasūqī et al-Kharashī ne le citent que pour l'attente assise (n° 1301).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 392 (Shamela 21604, page 391) ; témoins : al-Kharashī et al-ʿAdawī (91/449) ; al-Mawwāq (21611/711–712) ; ʿUlaysh (21614/443–444) ; al-Dhakhīra (1717/820)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-07b",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 7,
+    titre: "Le premier groupe termine seul sa prière et s'en va",
+    titre_ar: "وَأَتَمَّتْ الْأُولَى وَانْصَرَفَتْ",
+    objectif: "Savoir ce que fait le premier groupe après avoir quitté l'imam.",
+    matn: "وَأَتَمَّتْ الْأُولَى وَانْصَرَفَتْ",
+    regle_pratique: "Si vous êtes dans le premier groupe, une fois l'imam debout, vous finissez votre prière seul, vous saluez, puis vous allez prendre la garde.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Si l'un d'eux dirige les autres pour finir : « فَصَلَاتُهُ تَامَّةٌ وَصَلَاتُهُمْ فَاسِدَةٌ », sa prière est valable, la leur est nulle (al-Kharashī)."
+    },
+    explication: "Quitter l'imam avant la fin s'appelle la مُفَارَقَة (moufâraqa). Le premier groupe finit « أَفْذَاذًا », chacun pour soi (al-Dardīr) : une rakʿa de plus au ṣubḥ et au maghrib, deux dans une prière de quatre. Personne ne prend la place de l'imam : on ne prie pas une même prière derrière deux imams, sauf en cas de remplacement (al-Dasūqī). Chacun salue ensuite, y compris vers ses voisins de droite et de gauche. Mais il ne rend pas de salut à l'imam, qui n'a pas encore salué. Puis le groupe part relever la garde.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (at-Tirāz, par al-Kharashī)", avis: "S'ils finissent derrière l'un d'eux, la prière de celui-ci est valable et la leur ne l'est pas.", statut: "non_precise" },
+      { auteur: "Ashhab (al-Dhakhīra)", avis: "Le premier groupe part à la garde sans avoir fini, encore en prière, et revient compléter plus tard.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : ils finissent seuls « وَانْصَرَفَتْ لِلْعَدُوِّ », puis partent face à l'ennemi (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : une fois le groupe séparé de l'imam, si la prière de l'imam devient nulle, la leur ne l'est pas.",
+      "Al-Ḥaṭṭāb, d'après Ibn Bashīr : celui qui a manqué la première rakʿa du maghrib ou d'une prière de quatre la rattrape-t-il en même temps que son groupe finit, ou attend-il que l'imam ait terminé ? Il y a deux avis."
+    ],
+    divergences: [
+      "Point à comparer — le retardataire du premier groupe. Al-Dasūqī et al-ʿAdawī : l'imam n'attend pas qu'il ait fini pour commencer avec le second groupe."
+    ],
+    exemple: "Au ʿasr, Karim est dans le premier groupe. Après deux rakʿa et le tachahhoud, l'imam se lève et reste debout. Karim fait seul ses deux dernières rakʿa, salue, reprend sa lampe et va remplacer son frère à l'entrée du village.",
+    erreurs_frequentes: [
+      "Se choisir un nouvel imam pour finir ensemble.",
+      "Partir à la garde sans avoir terminé la prière."
+    ],
+    termes: [
+      { ar: "مُفَارَقَة", translit: "moufâraqa", def: "Séparation : le fait, pour le fidèle, de quitter l'imam avant la fin et de finir seul." },
+      { ar: "فَذّ", translit: "fadhdh", def: "Celui qui prie seul, sans groupe." }
+    ],
+    quiz: [
+      { q: "Comment le premier groupe finit-il sa prière ?", choix: ["Derrière l'un d'eux", "Avec le second groupe", "Chacun seul", "Il ne la finit pas"], bonne: 2, explication: "« تُتِمُّ مَا بَقِيَ عَلَيْهَا مِنْ الصَّلَاةِ أَفْذَاذًا »." },
+      { q: "Mise en situation : Karim propose à ses compagnons de les diriger pour les deux dernières rakʿa. Que se passe-t-il s'ils le suivent ?", choix: ["Leur prière est nulle, la sienne est valable", "Toutes les prières sont valables", "Toutes les prières sont nulles", "Seule la sienne est nulle"], bonne: 0, explication: "« فَصَلَاتُهُ تَامَّةٌ وَصَلَاتُهُمْ فَاسِدَةٌ »." },
+      { q: "En saluant, rendent-ils le salut à l'imam ?", choix: ["Oui, toujours", "Non, il n'a pas encore salué", "Oui, à voix basse", "Seulement au maghrib"], bonne: 1, explication: "« لِأَنَّهُ لَمْ يُسَلِّمْ عَلَيْهِ »." },
+      { q: "L'imam annule sa prière après leur séparation. Et la leur ?", choix: ["Elle est nulle", "Ils la refont le lendemain", "Elle dépend du second groupe", "Elle reste valable"], bonne: 3, explication: "« بَعْدَ مُفَارَقَتِهِمْ لَمْ تَبْطُلْ عَلَيْهِمْ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "392-393" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; la remarque d'al-Ḥaṭṭāb se trouve sous le lemme 06 (569/736).",
+      "Qualification : « sunna » vise cette manière de prier dans son ensemble (fiche 01).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 392–393 (Shamela 21604, pages 391–392) ; témoins : al-Kharashī et al-ʿAdawī (91/449) ; al-Mawwāq (21611/711–712) ; ʿUlaysh (21614/444) ; al-Dhakhīra (1717/820)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-07c",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 7,
+    titre: "L'imam finit avec le second groupe et salue ; ce groupe complète ensuite",
+    titre_ar: "ثُمَّ صَلَّى بِالثَّانِيَةِ مَا بَقِيَ وَسَلَّمَ فَأَتَمُّوا لِأَنْفُسِهِمْ",
+    objectif: "Savoir comment le second groupe prie avec l'imam et complète ce qui lui manque.",
+    matn: "ثُمَّ صَلَّى بِالثَّانِيَةِ مَا بَقِيَ وَسَلَّمَ فَأَتَمُّوا لِأَنْفُسِهِمْ",
+    regle_pratique: "Si vous êtes dans le second groupe, vous priez avec l'imam ce qui lui reste ; après son salut, vous vous levez et faites seul ce que vous avez manqué, avec la Fâtiḥa et une sourate.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Comme pour le premier groupe, si l'un d'eux dirige les autres pour finir, la prière de ceux qui le suivent est nulle (al-Dasūqī, ʿUlaysh)."
+    },
+    explication: "Le premier groupe a salué ; le second rejoint l'imam. Il prie avec lui « مَا بَقِيَ مِنْ رَكْعَةٍ أَوْ اثْنَتَيْنِ », la rakʿa ou les deux qui restent (al-Dardīr). L'imam fait alors le سَلَام (salâm), sans attendre. Ceux du second groupe se lèvent et complètent, chacun seul. Ils sont comme des retardataires : ils ont manqué le début de la prière, et c'est ce début qu'ils rattrapent. Ils récitent donc la Fâtiḥa et une sourate, à voix haute si c'est une prière de la nuit (ʿUlaysh). Le premier groupe, lui, avait fait le début avec l'imam : il ne lui manquait que la fin.",
+    aqwal: [
+      { auteur: "Mālik, dans son dernier avis (Ibn Yūnus, par al-Mawwāq)", avis: "L'imam salue, et le second groupe complète après son salut.", statut: "non_precise" },
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Au maghrib, le second groupe fait une rakʿa avec l'imam, puis rattrape deux rakʿa, avec la Fâtiḥa et une sourate dans chacune.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : ils complètent après le salut, en rattrapage, « فَيَقْرَءُونَ بِالْفَاتِحَةِ وَسُورَةٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Yūnus (par al-Mawwāq) : cette manière est plus prudente, car chaque groupe fait sa prière d'une traite, et ceux qui gardent ne sont pas en train de prier."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī, al-ʿAdawī et ʿUlaysh : le second groupe rattrape le début de la prière."
+    ],
+    exemple: "Au maghrib, Salim est de garde pendant les deux premières rakʿa. On vient le relever ; il rejoint l'imam et prie avec lui la troisième. L'imam salue. Salim se lève et fait seul deux rakʿa, à voix haute, avec la Fâtiḥa et une sourate dans chacune.",
+    erreurs_frequentes: [
+      "Saluer avec l'imam en oubliant les rakʿa manquées.",
+      "Compléter en ne récitant que la Fâtiḥa."
+    ],
+    termes: [
+      { ar: "سَلَام", translit: "salâm", def: "Salut final (« as-salâmou ʿalaykoum ») qui termine la prière." },
+      { ar: "طَائِفَة", translit: "tâ'ifa", def: "Groupe de fidèles ; dans la prière de la peur, chacune des deux parties qui prient avec l'imam." }
+    ],
+    quiz: [
+      { q: "Quand le second groupe complète-t-il sa prière ?", choix: ["Après le salut de l'imam", "Avant de rejoindre l'imam", "Pendant que l'imam est debout", "Le lendemain"], bonne: 0, explication: "« وَقَضَوْا هُمْ بَعْدَ سَلَامِهِ »." },
+      { q: "Que récite-t-il dans les rakʿa qu'il complète ?", choix: ["Rien", "La Fâtiḥa seule", "Une sourate seule", "La Fâtiḥa et une sourate"], bonne: 3, explication: "« فَيَقْرَءُونَ بِالْفَاتِحَةِ وَسُورَةٍ »." },
+      { q: "Mise en situation : Salim fait la dernière rakʿa du maghrib avec l'imam. Combien lui en reste-t-il ?", choix: ["Aucune", "Deux", "Une", "Trois"], bonne: 1, explication: "« وَيَقْضُونَ رَكْعَتَيْنِ بِأُمِّ الْقُرْآنِ وَسُورَةٍ فِي كُلِّ رَكْعَةٍ »." },
+      { q: "Quel avantage Ibn Yūnus voit-il dans cette manière de faire ?", choix: ["Elle est plus courte", "Elle évite de réciter", "Ceux qui gardent ne sont pas en train de prier", "Elle permet de former trois groupes"], bonne: 2, explication: "« فَوُقُوفُهَا غَيْرَ مُصَلِّيَةٍ أَمْكَنُ فِي التَّحَرُّزِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "393" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Qualification : « sunna » vise cette manière de prier dans son ensemble (fiche 01).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 393 (Shamela 21604, page 392) ; témoins : al-Kharashī et al-ʿAdawī (91/449) ; al-Mawwāq (21611/711–712) ; ʿUlaysh (21614/444)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-17-08",
+    kitab: "sal", bab: "01", fasl: "17", ordre: 8,
+    titre: "Prier avec deux imams, ou certains seuls : c'est valable",
+    titre_ar: "وَلَوْ صَلَّوْا بِإِمَامَيْنِ أَوْ بَعْضٌ فَذًّا جَازَ",
+    objectif: "Savoir ce que vaut la prière si l'on n'a pas suivi la manière prévue en cas de danger.",
+    matn: "وَلَوْ صَلَّوْا بِإِمَامَيْنِ أَوْ بَعْضٌ فَذًّا جَازَ",
+    regle_pratique: "Si, en cas de danger, chaque groupe a prié toute la prière avec son propre imam, ou si certains ont prié seuls, la prière est valable et ne se refait pas ; mais mieux vaut se relayer derrière un seul imam, car le reste est déconseillé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "La prière est valable : « مَضَى ذَلِكَ بَعْدَ الْوُقُوعِ » (al-Dasūqī)."
+    },
+    explication: "Khalīl écrit « جَازَ », c'est permis. Al-Dasūqī précise le sens du mot : c'est valable une fois fait, mais déconseillé au départ, car on s'écarte de la sunna. Deux cas sont visés. Dans le premier, chacun des deux groupes prie en entier avec son imam, l'un après l'autre. Dans le second, une partie prie avec l'imam et les autres seuls, chacun étant alors فَذّ (fadhdh) ; il en va de même si tous prient seuls. Le second cas vient d'Ibn al-Mawwāz. Le premier, non : c'est al-Lakhmī qui l'en a déduit, par تَخْرِيج (takhrîj). Al-Ḥaṭṭāb juge cette déduction fragile.",
+    aqwal: [
+      { auteur: "Ibn al-Mawwāz (par al-Ḥaṭṭāb)", avis: "S'ils prient tous seuls, ou certains avec un imam et d'autres seuls, leur prière compte.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Il en déduit que deux groupes peuvent prier avec deux imams.", statut: "qawl" },
+      { auteur: "Al-Māzarī (par al-Ḥaṭṭāb)", avis: "Il rejette cette déduction : établir deux imams est plus grave que laisser certains prier à part.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : valable, « وَإِنْ كُرِهَ لِمُخَالَفَةِ السُّنَّةِ », mais déconseillé (al-Dardīr).",
+    tarjih_hattab: "Il trouve la mention des deux imams problématique, « مُشْكِلٌ », car elle ne repose que sur al-Lakhmī ; l'avis d'al-Māzarī s'accorde avec ce qui ressort des propos d'Ibn Rushd.",
+    tanbihat: [
+      "Al-Bisāṭī (par al-Ḥaṭṭāb) reproche à Khalīl d'avoir laissé le cas transmis pour ne citer que le cas déduit. Al-Ḥaṭṭāb répond que « أَوْ بَعْضٌ فَذًّا » manquait peut-être dans son exemplaire."
+    ],
+    divergences: [
+      "Divergence — les deux imams. Al-Ḥaṭṭāb conteste le fondement de cette permission. Al-Dardīr, al-Dasūqī et ʿUlaysh tiennent la prière pour valable, mais déconseillée.",
+      "Point à comparer — al-Kharashī dit cela permis à l'unanimité, sans parler de déconseillé ; al-ʿAdawī relève que c'est parce qu'il ne tient pas la prière de la peur pour une sunna."
+    ],
+    exemple: "Dans un hameau menacé, personne ne connaissait la prière de la peur. Un groupe a prié le ẓuhr en entier avec un imam, puis l'autre groupe avec un second imam ; le guetteur du toit a prié seul. Le lendemain, ils apprennent la règle : ils n'ont rien à refaire, et la prochaine fois ils se relaieront derrière un seul imam.",
+    erreurs_frequentes: [
+      "Refaire une prière faite seul en cas de danger, en la croyant nulle.",
+      "Lire « permis » chez Khalīl comme si toutes les manières se valaient."
+    ],
+    termes: [
+      { ar: "فَذّ", translit: "fadhdh", def: "Celui qui prie seul, sans groupe." },
+      { ar: "تَخْرِيج", translit: "takhrîj", def: "Déduction d'un avis à partir d'un autre avis ou d'une règle de l'école, sans texte transmis sur la question." }
+    ],
+    quiz: [
+      { q: "Que veut dire « permis » ici, d'après al-Dasūqī ?", choix: ["Recommandé", "Valable après coup, mais déconseillé au départ", "Obligatoire", "Sans aucune réserve"], bonne: 1, explication: "« وَإِنْ كَانَ الدُّخُولُ عَلَى ذَلِكَ مَكْرُوهًا »." },
+      { q: "Mise en situation : dans un hameau menacé, chaque groupe a prié le ẓuhr en entier avec son imam. Faut-il refaire la prière ?", choix: ["Non", "Oui, tous", "Oui, le second groupe", "Oui, les deux imams"], bonne: 0, explication: "« أَيْ مَضَى فَلَا تُعَادُ الصَّلَاةُ » (ʿUlaysh)." },
+      { q: "D'où vient la permission de prier avec deux imams ?", choix: ["D'un verset", "D'un texte de Mālik", "D'une déduction d'al-Lakhmī", "D'un avis d'al-Māzarī"], bonne: 2, explication: "« خَرَّجَهَا اللَّخْمِيُّ مِنْ كَلَامِ ابْنِ الْمَوَّازِ »." },
+      { q: "Pourquoi al-Māzarī rejette-t-il cette déduction ?", choix: ["Le temps manquerait", "Le second groupe serait trop petit", "On ne prie jamais seul", "Deux imams, c'est plus grave que des fidèles qui prient à part"], bonne: 3, explication: "« بِأَنَّ إمَامَةَ إمَامَيْنِ أَثْقَلُ مِنْ تَأْخِيرِ بَعْضِ النَّاسِ عَنْ الصَّلَاةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "187" },
+    alertes: [
+      "Qualification : « makruh » vise le choix de prier ainsi ; la prière est valable.",
+      "Précisé : al-Dhakhīra (1717/819) attribue la déduction des deux imams à al-Bājī ; Mawāhib, al-Mawwāq et al-Dasūqī, à al-Lakhmī, que suit la fiche (n° 1302).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 393 (Shamela 21604, page 392) ; témoins : al-Kharashī et al-ʿAdawī (91/449) ; al-Mawwāq (21611/709) ; ʿUlaysh (21614/444) ; al-Dhakhīra (1717/819)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-212 */
+  /* FIN-UNITE-213 */
 ]);
