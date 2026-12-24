@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.1 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.2 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -8,7 +8,11 @@
    v1.1 : faṣl sal-01-18 (« فَصْلٌ سُنَّ لِعِيدٍ رَكْعَتَانِ », la prière des deux fêtes), 46 segments : 30 lemmes du « ص » de Mawāhib (t. 2,
           p. 189–199, Shamela 569/739–749) et 16 segments absents du « ص », d'après al-Dardīr (t. 1, p. 396–401, Shamela 21604/395–400),
           contrôlés sur al-Kharashī (91/452–459), al-Mawwāq (21611/716–730), ʿUlaysh (21614/447–457) et le Mukhtaṣar seul
-          (11355/67–68) (unité 216, n° 1305, 1306). */
+          (11355/67–68) (unité 216, n° 1305, 1306).
+   v1.2 : faṣl sal-01-19 (« فَصْلٌ سُنَّ وَإِنْ لِعَمُودِيٍّ … », la prière de l'éclipse), 17 segments : 15 lemmes du « ص » de Mawāhib (t. 2,
+          p. 199–204, Shamela 569/749–754) et 2 segments absents du « ص », d'après al-Dardīr (t. 1, p. 401–405, Shamela 21604/400–404),
+          contrôlés sur al-Kharashī (91/460–463), al-Mawwāq (21611/731–739), ʿUlaysh (21614/457–462) et le Mukhtaṣar seul
+          (11355/69) (unité 224, n° 1331, 1332). */
 App.data.completerPlan({
   kutub: [
     {
@@ -104,6 +108,30 @@ App.data.completerPlan({
                 { id: "sal-01-18-28c", titre: "Sa formule : « Allāhu akbar », trois fois", titre_ar: "وَلَفْظُهُ وَهُوَ اللَّهُ أَكْبَرُ ثَلَاثًا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 401 */
                 { id: "sal-01-18-29", titre: "La formule plus longue est bonne aussi", titre_ar: "وَإِنْ قَالَ بَعْدَ تَكْبِيرَتَيْنِ لَا إلَهَ إلَّا اللَّهُ ثُمَّ تَكْبِيرَتَيْنِ وَلِلَّهِ الْحَمْدُ فَحَسَنٌ" }, /* t. 2, p. 198 ; « ص » : « ثُمَّ تَكْبِيرَتَيْنِ » seulement ; complété d'après al-Dardīr (t. 1, p. 401) */
                 { id: "sal-01-18-30", titre: "Déconseillé : prier des surérogatoires en plein air avant ou après elle, mais non à la mosquée", titre_ar: "وَكُرِهَ تَنَفُّلٌ بِمُصَلًّى قَبْلَهَا وَبَعْدَهَا لَا بِمَسْجِدٍ فِيهِمَا" } /* t. 2, p. 198–199 ; « ص » : « أَوْ بَعْدَهَا » (n° 1305) ; al-Dardīr : « بِمُصَلَّى » ; al-Mawwāq : « إلَّا بِمَسْجِدٍ » (n° 1306) */
+              ]
+            },
+            /* sal-01-19 — déjà présent dans data/plan.js (titre, masāʾil vides) : ses masāʾil sont ajoutées ici */
+            {
+              id: "sal-01-19",
+              titre: "La prière de l'éclipse",
+              masail: [
+                { id: "sal-01-19-01", titre: "Une sunna, même pour les gens des tentes et le voyageur qui n'est pas pressé", titre_ar: "سُنَّ وَإِنْ لِعَمُودِيٍّ وَمُسَافِرٍ لَمْ يَجِدَّ سَيْرُهُ" }, /* t. 2, p. 199–200 ; « ص » : « لَمْ يُجِدَّ سَيْرَهُ » (n° 1331) ; al-Kharashī et le Mukhtaṣar seul : « لَمْ يَجِدَّ سَيْرَهُ » (n° 1332) */
+                { id: "sal-01-19-02", titre: "À l'éclipse du soleil", titre_ar: "لِكُسُوفِ الشَّمْسِ" }, /* t. 2, p. 200 */
+                { id: "sal-01-19-03", titre: "Deux rakʿa, à voix basse", titre_ar: "رَكْعَتَانِ سِرًّا" }, /* t. 2, p. 200 */
+                { id: "sal-01-19-03b", titre: "Avec une station debout et une inclinaison de plus dans chaque rakʿa", titre_ar: "بِزِيَادَةِ قِيَامَيْنِ وَرُكُوعَيْنِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 402 */
+                { id: "sal-01-19-04", titre: "À l'éclipse de lune : des séries de deux rakʿa, comme les surérogatoires", titre_ar: "وَرَكْعَتَانِ رَكْعَتَانِ لِخُسُوفِ قَمَرٍ كَالنَّوَافِلِ" }, /* t. 2, p. 200–201 ; « ص » et al-Mawwāq : « لِخُسُوفِ الْقَمَرِ » (n° 1331) */
+                { id: "sal-01-19-04b", titre: "À voix haute", titre_ar: "جَهْرًا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 402 */
+                { id: "sal-01-19-05", titre: "Et sans se réunir en groupe", titre_ar: "بِلَا جَمْعٍ" }, /* t. 2, p. 201 */
+                { id: "sal-01-19-06", titre: "Recommandé : prier à la mosquée pour l'éclipse du soleil", titre_ar: "وَنُدِبَ بِالْمَسْجِدِ" }, /* t. 2, p. 201 ; « ص » : « وَنُدِبَ فِي الْمَسْجِدِ » (n° 1331) */
+                { id: "sal-01-19-07", titre: "Recommandé : réciter al-Baqara, puis les sourates qui la suivent", titre_ar: "وَقِرَاءَةُ الْبَقَرَةِ ثُمَّ مُوَالِيَاتِهَا فِي الْقِيَامَاتِ" }, /* t. 2, p. 201–202 ; « ص » jusqu'à « مُوَالِيَاتِهَا » ; complété d'après al-Dardīr (t. 1, p. 403) ; al-Dardīr et al-Kharashī : « مُوَالَيَاتِهَا » (n° 1332) */
+                { id: "sal-01-19-08", titre: "Recommandé : une exhortation après la prière", titre_ar: "وَوَعْظٌ بَعْدَهَا" }, /* t. 2, p. 202 */
+                { id: "sal-01-19-09", titre: "L'inclinaison est presque aussi longue que la récitation", titre_ar: "وَرَكَعَ كَالْقِرَاءَةِ" }, /* t. 2, p. 202 */
+                { id: "sal-01-19-10", titre: "La prosternation est presque aussi longue que l'inclinaison", titre_ar: "وَسَجَدَ كَالرُّكُوعِ" }, /* t. 2, p. 202 */
+                { id: "sal-01-19-11", titre: "Son temps est celui de la prière de la fête", titre_ar: "وَوَقْتُهَا كَالْعِيدِ" }, /* t. 2, p. 202–203 */
+                { id: "sal-01-19-12", titre: "On rattrape la rakʿa par l'inclinaison", titre_ar: "وَتُدْرَكُ الرَّكْعَةُ بِالرُّكُوعِ" }, /* t. 2, p. 203–204 */
+                { id: "sal-01-19-13", titre: "On ne la répète pas", titre_ar: "وَلَا تُكَرَّرُ" }, /* t. 2, p. 204 */
+                { id: "sal-01-19-14", titre: "Si l'éclipse finit pendant la prière : la termine-t-on comme une surérogatoire ? Deux avis", titre_ar: "وَإِنْ انْجَلَتْ فِي أَثْنَائِهَا فَفِي إتْمَامِهَا كَالنَّوَافِلِ قَوْلَانِ" }, /* t. 2, p. 204 */
+                { id: "sal-01-19-15", titre: "Plusieurs prières à la fois : l'obligation que l'on risque de manquer, l'éclipse, la fête ; la demande de pluie un autre jour", titre_ar: "وَقُدِّمَ فَرْضٌ خِيفَ فَوَاتُهُ ثُمَّ كُسُوفٌ ثُمَّ عِيدٌ وَأُخِّرَ الِاسْتِسْقَاءُ لِيَوْمٍ آخَرَ" } /* t. 2, p. 204 */
               ]
             }
           ]
