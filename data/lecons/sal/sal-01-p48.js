@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 48 — v48.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 48 — v48.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-21 (les funérailles).
@@ -11,7 +11,10 @@
            ʿUlaysh (21614/478–481), at-Tawḍīḥ (14442/620–622, 638–639).
    v48.2 : unité 240 — sal-01-21-35 à -40, après la mort ; ce que l'on recommande pour le lavage (Mawāhib, t. 2, p. 221–223 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 414–416) (2026-12-24) ; n° 1397 à 1402 ; témoins : al-Kharashī et al-ʿAdawī (91/476–478),
-           al-Mawwāq (21611/764–767), ʿUlaysh (21614/481–482), at-Tawḍīḥ (14442/626, 629). */
+           al-Mawwāq (21611/764–767), ʿUlaysh (21614/481–482), at-Tawḍīḥ (14442/626, 629).
+   v48.3 : unité 241 — sal-01-21-40b à -45, les gestes du lavage (Mawāhib, t. 2, p. 222–223 ; al-Dardīr / al-Dasūqī, t. 1, p. 415–416)
+           (2026-12-24) ; n° 1403 à 1406 ; témoins : al-Kharashī et al-ʿAdawī (91/478–479), al-Mawwāq (21611/766–768),
+           ʿUlaysh (21614/482–483), at-Tawḍīḥ (14442/625–626). */
 App.data.ajouterFiches([
   /* Unité 238 — sal-01-21-24 à -27 : les funérailles (le salut, le retardataire, le linceul et les dettes) */
   {
@@ -1257,6 +1260,404 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 415–416 (Shamela 21604, pages 414–415) ; témoins : al-Kharashī et al-ʿAdawī (91/478) ; al-Mawwāq (21611/767) ; ʿUlaysh (21614/482) ; at-Tawḍīḥ (14442/626)."
     ],
     verification: "verifie"
+  },
+  /* Unité 241 — sal-01-21-40b à -45 : les funérailles (les gestes du lavage) */
+  {
+    id: "sal-01-21-40b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 40,
+    titre: "On lave seulement l'impureté",
+    titre_ar: "وَغُسِلَتْ",
+    objectif: "Savoir nettoyer une impureté sortie du corps après le lavage.",
+    matn: "وَغُسِلَتْ",
+    regle_pratique: "Si une impureté sort après le lavage, on nettoie seulement l'endroit souillé, sur le corps ou sur le linceul.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Nettoyer est une obligation ou une sunna, selon les deux avis connus sur l'enlèvement des impuretés (al-Dardīr)."
+    },
+    explication: "La fiche 40 disait ce que l'on ne fait pas : recommencer. Voici ce que l'on fait. On lave la trace, النَّجَاسَة (an-najâsa), là où elle est. Sur la peau, si le défunt n'est pas encore enveloppé. Sur le linceul aussi, s'il l'est déjà. Est-ce obligatoire ? L'école connaît deux avis sur les impuretés en général : pour les uns, les ôter est une obligation ; pour les autres, une sunna. Al-Dardīr renvoie à ce débat, sans le rouvrir ici.",
+    aqwal: [
+      { auteur: "Al-Māzirī (par al-Mawwāq)", avis: "Le lavage a été valable, il le reste ; on nettoie l'endroit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَغُسِلَتْ مِنْ جَسَدِهِ وَكَفَنِهِ وُجُوبًا أَوْ اسْتِنَانًا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "C'est pour éviter ce cas que l'on presse doucement le ventre du défunt pendant le lavage (fiche 41)."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī, al-Mawwāq, ʿUlaysh et at-Tawḍīḥ donnent la même règle."
+    ],
+    exemple: "Le linceul est noué. Une petite tache apparaît au bas de l'étoffe. Samia mouille un linge propre, frotte la tache, rince et essuie. En deux minutes, c'est réglé. Personne n'a eu besoin de dénouer tout le linceul.",
+    erreurs_frequentes: [
+      "Laisser la tache parce que le lavage est terminé.",
+      "Changer tout le linceul pour une petite trace que l'on peut laver."
+    ],
+    termes: [
+      { ar: "النَّجَاسَة", translit: "an-najâsa", def: "Impureté ; qualité juridique qui interdit de prier avec une chose ou dans un lieu." },
+      { ar: "كَفَن", translit: "kafan", def: "Linceul : les étoffes dans lesquelles on enveloppe le défunt." }
+    ],
+    quiz: [
+      { q: "Une trace d'impureté apparaît sur le linceul. Que fait-on ?", choix: ["On lave l'endroit", "On refait le lavage", "On jette le linceul", "On ne prie pas"], bonne: 0, explication: "« وَغُسِلَتْ مِنْ جَسَدِهِ وَكَفَنِهِ » (al-Dardīr)." },
+      { q: "Et si elle est sur la peau, avant la mise du linceul ?", choix: ["On refait les ablutions", "On attend qu'elle sèche", "On la couvre de parfum", "Même règle : on lave l'endroit"], bonne: 3, explication: "« وَإِنَّمَا يُغْسَلُ ذَلِكَ الْمَوْضِعُ » (al-Māzirī, par al-Mawwāq)." },
+      { q: "Mise en situation : Samia voit la tache alors que le convoi va partir. Combien de fois doit-elle relaver le corps ?", choix: ["Une fois", "Aucune", "Trois fois", "Sept fois"], bonne: 1, explication: "Le lavage ne se refait pas (fiche 40) ; « غُسِلَتْ » : on lave seulement l'impureté." },
+      { q: "Nettoyer cette impureté est :", choix: ["Interdit", "Déconseillé", "Une obligation ou une sunna, selon les avis", "Réservé à l'imam"], bonne: 2, explication: "« وُجُوبًا أَوْ اسْتِنَانًا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "223" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "Qualification : « wajib » est le premier des deux avis qu'al-Dardīr rappelle.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 415–416 (Shamela 21604, pages 414–415) ; témoins : al-Kharashī et al-ʿAdawī (91/478) ; al-Mawwāq (21611/767) ; ʿUlaysh (21614/482) ; at-Tawḍīḥ (14442/626)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-41",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 41,
+    titre: "Presser son ventre avec douceur",
+    titre_ar: "وَعَصْرُ بَطْنِهِ بِرِفْقٍ",
+    objectif: "Savoir vider doucement le ventre du défunt avant de le laver.",
+    matn: "وَعَصْرُ بَطْنِهِ بِرِفْقٍ",
+    regle_pratique: "Il est recommandé de presser le ventre du défunt avec douceur, pour que ce qui pourrait sortir sorte pendant le lavage, et non après la mise du linceul.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Si on ne le fait pas, le lavage est valable ; on risque seulement d'avoir à nettoyer ensuite (fiche 40b)."
+    },
+    explication: "C'est un geste de soin, et il se fait au début. On passe la main sur le ventre et on appuie, sans forcer. Pourquoi ? Al-Māzirī le dit : une fois le défunt enveloppé, on ne craint plus qu'il se salisse. Pourquoi « avec douceur » ? Pour ne pas l'abîmer à l'intérieur. Pendant ce temps, quelqu'un verse de l'eau sans s'arrêter, pour tout emporter. Et l'on fait brûler de l'encens à côté, à cause de l'odeur. Aṭ-Ṭirāz et al-Madkhal y pensent tous les deux : la dignité du défunt passe aussi par là.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "On presse son ventre, légèrement.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Mawwāq, al-Kharashī)", avis: "Pendant que l'on presse, on demande à quelqu'un de verser l'eau, sans interruption.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "S'il y a une impureté, on l'ôte ; on verse beaucoup d'eau, et l'on place de l'encens tout près.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « خَوْفَ خُرُوجِ شَيْءٍ مِنْ النَّجَاسَةِ بَعْدَ تَكْفِينِهِ بِرِفْقٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī précise le moment : avant de commencer le lavage lui-même ; ʿUlaysh dit : pendant le lavage."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Kharashī, al-Mawwāq et ʿUlaysh recommandent ce geste ; seul le moment exact est dit autrement."
+    ],
+    exemple: "Bruno, converti, aide pour la première fois à laver un ami. Le responsable lui tend un pichet : « Verse, et ne t'arrête pas. » Lui-même appuie du plat de la main, tout doucement. Un bâton d'encens brûle dans un coin.",
+    erreurs_frequentes: [
+      "Appuyer fort.",
+      "Attendre la fin du lavage pour le faire : tout serait à nettoyer de nouveau."
+    ],
+    termes: [
+      { ar: "عَصْر", translit: "ʿasr", def: "Pression : ici, le fait d'appuyer doucement sur le ventre." },
+      { ar: "كَفَن", translit: "kafan", def: "Linceul : les étoffes dans lesquelles on enveloppe le défunt." }
+    ],
+    quiz: [
+      { q: "Pourquoi presse-t-on le ventre du défunt ?", choix: ["Pour vérifier qu'il est mort", "Pour que rien ne sorte après la mise du linceul", "Pour l'habiller plus vite", "Pour le faire respirer"], bonne: 1, explication: "« خَوْفَ خُرُوجِ شَيْءٍ مِنْ النَّجَاسَةِ بَعْدَ تَكْفِينِهِ » (al-Dardīr)." },
+      { q: "Comment appuie-t-on ?", choix: ["Avec douceur", "De toutes ses forces", "Avec les pieds", "Avec un objet lourd"], bonne: 0, explication: "« وَعَصْرُ بَطْنِهِ بِرِفْقٍ »." },
+      { q: "Mise en situation : Bruno tient le pichet pendant que l'on presse le ventre. Que fait-il ?", choix: ["Il attend la fin", "Il verse une seule goutte", "Il verse l'eau sans s'arrêter", "Il sort de la pièce"], bonne: 2, explication: "« لَا يُقْطَعُ مَا دَامَ يَفْعَلُ بِهِ ذَلِكَ » (Ashhab, par al-Mawwāq)." },
+      { q: "À quoi sert l'encens à ce moment ?", choix: ["À sécher le corps", "À remplacer le savon", "À éclairer la pièce", "À couvrir l'odeur"], bonne: 3, explication: "« لِيَذْهَبَ بِالرَّائِحَةِ الْكَرِيهَةِ » (aṭ-Ṭirāz, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "223" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 416 (Shamela 21604, page 415) ; témoins : al-Kharashī (91/478) ; al-Mawwāq (21611/767) ; ʿUlaysh (21614/482) ; at-Tawḍīḥ (14442/626)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-42",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 42,
+    titre: "Verser l'eau en lavant ses parties intimes, la main dans un tissu",
+    titre_ar: "وَصَبُّ الْمَاءِ فِي غَسْلِ مَخْرَجَيْهِ بِخِرْقَةٍ",
+    objectif: "Savoir laver l'intimité du défunt sans la toucher ni la regarder.",
+    matn: "وَصَبُّ الْمَاءِ فِي غَسْلِ مَخْرَجَيْهِ بِخِرْقَةٍ",
+    regle_pratique: "Pour laver les parties intimes du défunt, on doit s'envelopper la main d'un tissu épais ; il est recommandé de verser l'eau sans s'arrêter pendant ce temps.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Ce qui est recommandé, c'est de verser en continu ; le tissu, lui, est obligatoire (al-Dardīr)."
+    },
+    explication: "On lave le défunt sous le pagne qui le couvre. Pour cette partie du corps, une règle de plus : la main ne touche pas la peau. On enroule un linge, خِرْقَة (khirqa), assez épais pour ne rien sentir au travers. On prend la main gauche ; la droite sert pour le reste du corps. L'eau coule tout le temps, pour emporter ce qu'il y a. Ensuite, on lave le linge et sa main, et l'on prend un autre linge pour la suite. Et pour le reste du corps ? On fait comme l'on veut, à la main ou avec un tissu.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Celui qui lave met un linge sur ses mains pour cette partie du corps.", statut: "non_precise" },
+      { auteur: "Ashhab (par at-Tawḍīḥ, al-Kharashī)", avis: "Le linge est assez épais pour que l'on ne sente rien au travers ; ensuite, on le lave, et l'on se lave la main.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "Le reste du corps se lave à la main ou avec un linge, au choix.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بِخِرْقَةٍ كَثِيفَةٍ يَلُفُّهَا بِيَدِهِ وُجُوبًا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Verser l'eau est obligatoire en soi ; c'est la verser sans interruption qui est recommandé (al-Dasūqī, al-ʿAdawī).",
+      "Ash-Shāfiʿī aimait que l'on prépare deux linges propres, et que l'on lave tout le corps avec (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Kharashī, al-Mawwāq et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Avant de commencer, Younes prépare trois linges. Le premier, plié en deux autour de la main gauche, pour l'intimité, sous le pagne. Il le met ensuite de côté, se lave les mains, et prend un linge neuf pour le visage.",
+    erreurs_frequentes: [
+      "Garder le même linge pour l'intimité et pour le visage.",
+      "Soulever le pagne pour mieux voir."
+    ],
+    termes: [
+      { ar: "خِرْقَة", translit: "khirqa", def: "Linge, morceau de tissu : ici, celui que l'on enroule autour de sa main." },
+      { ar: "عَوْرَة", translit: "ʿawra", def: "Parties du corps qu'on doit couvrir ; les découvrir devant autrui est interdit." }
+    ],
+    quiz: [
+      { q: "Que met-on sur sa main pour laver l'intimité du défunt ?", choix: ["Du parfum", "Rien", "Un linge épais", "De la terre"], bonne: 2, explication: "« بِخِرْقَةٍ كَثِيفَةٍ » (al-Dardīr)." },
+      { q: "Ce linge est-il seulement recommandé ?", choix: ["Oui, comme l'encens", "Non, il est obligatoire", "Oui, sauf en été", "Non, il est interdit"], bonne: 1, explication: "« يَلُفُّهَا بِيَدِهِ وُجُوبًا » (al-Dardīr)." },
+      { q: "Quelle main utilise-t-on pour cette partie ?", choix: ["La droite", "Les deux ensemble", "Peu importe", "La gauche"], bonne: 3, explication: "« فَيَغْسِلُ الْمَخْرَجَيْنِ بِيَسَارِهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : Younes a fini de laver l'intimité. Il va nettoyer la bouche du défunt. Que fait-il d'abord ?", choix: ["Il change de linge et se lave les mains", "Il retourne le même linge", "Il saute cette étape", "Il souffle sur le linge"], bonne: 0, explication: "« وَيَأْخُذُ خِرْقَةً أُخْرَى » (Ashhab, par al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "223" },
+    alertes: [
+      "Le « ص » porte « مَخْرَجِهِ » ; al-Dardīr et ʿUlaysh lisent « مَخْرَجَيْهِ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 416 (Shamela 21604, page 415) ; témoins : al-Kharashī et al-ʿAdawī (91/478) ; al-Mawwāq (21611/767) ; ʿUlaysh (21614/482) ; at-Tawḍīḥ (14442/626)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-42b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 42,
+    titre: "On peut toucher directement en cas de nécessité",
+    titre_ar: "وَلَهُ الْإِفْضَاءُ إنْ اُضْطُرَّ",
+    objectif: "Savoir ce qui est permis si l'on n'a aucun tissu.",
+    matn: "وَلَهُ الْإِفْضَاءُ إنْ اُضْطُرَّ",
+    regle_pratique: "Celui qui lave peut toucher directement l'intimité du défunt s'il y est forcé, par exemple pour ôter une impureté qui ne part pas autrement, quand il n'a rien pour couvrir sa main.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Hors de cette nécessité, toucher à main nue est interdit : le tissu est obligatoire (fiche 42)."
+    },
+    explication: "Il reste une impureté. Elle ne part qu'en frottant. Et il n'y a pas le moindre tissu. Khalīl permet alors le contact direct, الْإِفْضَاء (al-ifdâ'). C'est ce que dit la Mudawwana : « s'il en a besoin, il le fait ». Mais Ibn Ḥabīb refuse, et al-Lakhmī lui donne raison. Son argument : un malade qui ne peut pas se nettoyer seul n'a pas le droit de demander à quelqu'un de toucher son intimité. Il prie comme il est. Le mort ne doit pas être traité autrement que le vivant. En pratique, on évite la question : on prépare des linges.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq, al-Dasūqī)", avis: "S'il a besoin de toucher de la main, il le fait.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Lakhmī, cité par al-Dasūqī et ʿUlaysh)", avis: "C'est interdit.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Dasūqī, ʿUlaysh)", avis: "L'interdiction est meilleure : le mort n'a pas plus de droits en cela que le vivant.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَلَهُ الْإِفْضَاءُ إنْ اُضْطُرَّ » est repris par al-Dardīr sans réserve ; « وَلَا يُفْضِ بِيَدِهِ مَا أَمْكَنَهُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La nécessité, d'après ʿUlaysh : une impureté qui ne part qu'en frottant, et rien à mettre sur la main."
+    ],
+    divergences: [
+      "Permis en cas de nécessité (la Mudawwana, Khalīl, al-Dardīr) ou interdit (Ibn Ḥabīb, al-Lakhmī)."
+    ],
+    exemple: "Loin de tout, deux randonneurs lavent un compagnon avec l'eau d'un ruisseau. Pas de linge ? L'un d'eux découpe la manche de sa chemise. Il a trouvé un tissu : la nécessité n'existe plus, et il enroule la manche autour de sa main.",
+    erreurs_frequentes: [
+      "Invoquer la nécessité alors qu'un gant ou un morceau de tissu est à portée de main.",
+      "Croire que ce contact est permis pour gagner du temps."
+    ],
+    termes: [
+      { ar: "إِفْضَاء", translit: "ifdâ'", def: "Contact direct : toucher de la main, sans tissu entre les deux." },
+      { ar: "ضَرُورَة", translit: "daroûra", def: "Nécessité : situation où la Loi permet ce qui est d'ordinaire interdit, dans la mesure du besoin." }
+    ],
+    quiz: [
+      { q: "Quand Khalīl permet-il de toucher sans tissu ?", choix: ["Quand on est pressé", "Quand le défunt est un parent", "Toujours", "En cas de nécessité seulement"], bonne: 3, explication: "« وَلَهُ الْإِفْضَاءُ إنْ اُضْطُرَّ »." },
+      { q: "Que disait Ibn Ḥabīb ?", choix: ["Que c'est obligatoire", "Que c'est recommandé", "Que c'est interdit", "Que cela dépend de l'âge"], bonne: 2, explication: "« وَمَنَعَهُ ابْنُ حَبِيبٍ » (al-Lakhmī, par al-Dasūqī)." },
+      { q: "Mise en situation : un randonneur n'a pas de linge, mais il porte une chemise. Est-il dans la nécessité ?", choix: ["Non, il peut en découper un morceau", "Oui, sans aucun doute", "Oui, car il est en voyage", "Non, il doit renoncer au lavage"], bonne: 0, explication: "« وَلَمْ يَجِدْ شَيْئًا يَجْعَلُهُ عَلَى يَدِهِ » (ʿUlaysh) : il a trouvé quelque chose." },
+      { q: "Quel est l'argument d'al-Lakhmī ?", choix: ["Le mort ne sent rien", "Le mort est traité comme le vivant", "L'eau suffit toujours", "Le tissu est trop cher"], bonne: 1, explication: "« إذْ لَا يَكُونُ الْمَيِّتُ فِي إزَالَةِ تِلْكَ النَّجَاسَةِ أَعْلَى مِنْ الْحَيِّ » (al-Lakhmī, par al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "223" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "Aujourd'hui, des gants tiennent lieu de tissu : c'est notre remarque, non celle du texte.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 416 (Shamela 21604, page 415) ; témoins : al-Kharashī (91/478–479) ; al-Mawwāq (21611/767) ; ʿUlaysh (21614/482–483)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-43",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 43,
+    titre: "Lui faire les ablutions",
+    titre_ar: "وَتَوْضِئَتُهُ",
+    objectif: "Savoir faire les ablutions du défunt.",
+    matn: "وَتَوْضِئَتُهُ",
+    regle_pratique: "Il est recommandé de faire les ablutions du défunt avant le premier lavage, une fois les impuretés enlevées, en lavant chaque membre une fois.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Sans ces ablutions, le lavage reste valable."
+    },
+    explication: "Le grand lavage d'un vivant commence par des ablutions. Celui du défunt aussi : c'est la تَوْضِئَة (tawdi'a), faire les ablutions à quelqu'un d'autre. On commence par nettoyer les impuretés. Puis le visage, les bras, la tête, les pieds, une fois chacun, dit al-Dardīr. Ensuite vient le premier lavage. Et si l'on lave trois ou cinq fois ? Refait-on les ablutions à chaque fois ? Al-Ḥaṭṭāb rapporte deux avis, sans choisir. Al-Kharashī tranche : non, une seule fois, au début.",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Mawwāq) ; Ibn al-Ḥājib (par at-Tawḍīḥ)", avis: "Faire les ablutions du défunt avant de le laver est recommandé.", statut: "mashhur" },
+      { auteur: "Ashhab (par at-Tawḍīḥ)", avis: "On peut s'en passer sans gêne.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (par al-Kharashī)", avis: "On ne répète pas les ablutions à chaque lavage.", statut: "rajih" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "On les refait au deuxième lavage ; Saḥnūn le refusait.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Bājī, dans at-Tawḍīḥ)", avis: "On les fait au deuxième lavage, quand le corps est déjà propre.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ تَوْضِئَتُهُ قَبْلَ غُسْلِهِ وَبَعْدَ إزَالَةِ النَّجَاسَةِ مَرَّةً مَرَّةً » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Bājī : si l'on refait les ablutions à chaque lavage, on lave chaque membre une seule fois, pour ne pas dépasser trois en tout ; sinon, on peut le laver trois fois au début (al-Ḥaṭṭāb, d'après at-Tawḍīḥ).",
+      "Les refaire à chaque lavage semble déconseillé (al-ʿAdawī)."
+    ],
+    divergences: [
+      "Répéter les ablutions : non (al-Kharashī, « عَلَى الرَّاجِحِ » ; Saḥnūn) ; oui (Ashhab). Al-Ḥaṭṭāb ne tranche pas."
+    ],
+    exemple: "Omar lave son oncle avec son cousin. Ils ont nettoyé le corps. Omar lave le visage, puis le bras droit, le bras gauche, passe la main mouillée sur la tête, lave les pieds. « On recommence tout à l'heure ? » demande son cousin. « Non, une fois suffit. »",
+    erreurs_frequentes: [
+      "Faire les ablutions avant d'avoir ôté les impuretés.",
+      "Croire que le lavage est nul sans ces ablutions."
+    ],
+    termes: [
+      { ar: "تَوْضِئَة", translit: "tawdi'a", def: "Faire les ablutions à quelqu'un d'autre, ici au défunt." },
+      { ar: "وُضُوء", translit: "woudoû'", def: "Ablutions mineures : laver des membres déterminés d'une manière déterminée ; avec fatḥa (waḍoû'), l'eau des ablutions." }
+    ],
+    quiz: [
+      { q: "Quand fait-on les ablutions du défunt ?", choix: ["Avant le premier lavage", "Après la mise du linceul", "Au cimetière", "Pendant la prière"], bonne: 0, explication: "« قَبْلَ غُسْلِهِ » (al-Dardīr)." },
+      { q: "Que fait-on juste avant ces ablutions ?", choix: ["On met le linceul", "On enlève les impuretés", "On coupe les cheveux", "On prie deux rakʿas"], bonne: 1, explication: "« وَبَعْدَ إزَالَةِ النَّجَاسَةِ » (al-Dardīr)." },
+      { q: "Mise en situation : Omar prévoit cinq lavages. Combien de fois fait-il les ablutions, selon l'avis le plus fort ?", choix: ["Cinq fois", "Trois fois", "Jamais", "Une seule fois"], bonne: 3, explication: "« وَلَا يُكَرَّرُ الْوُضُوءُ عَلَى الرَّاجِحِ » (al-Kharashī)." },
+      { q: "Ces ablutions sont-elles obligatoires ?", choix: ["Oui, c'est un pilier", "Oui, pour les femmes", "Non, recommandées", "Non, elles sont interdites"], bonne: 2, explication: "« الْمَشْهُورُ اسْتِحْبَابُ أَنْ يُوَضَّأَ الْمَيِّتُ » (Ibn Bashīr, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "223" },
+    alertes: [
+      "Texte : al-Dasūqī (21604/415) porte « لِئَلَّا يَقْطَعَ التَّكْرَارَ الْمَنْهِيَّ عَنْهُ » ; lu « لِئَلَّا يَقَعَ التَّكْرَارُ », d'après al-Ḥaṭṭāb et at-Tawḍīḥ (n° 1403).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 416 (Shamela 21604, page 415) ; témoins : al-Kharashī et al-ʿAdawī (91/478–479) ; al-Mawwāq (21611/767) ; ʿUlaysh (21614/483) ; at-Tawḍīḥ (14442/625)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-43b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 43,
+    titre: "Nettoyer ses dents et son nez avec un tissu, et incliner sa tête doucement pour lui rincer la bouche",
+    titre_ar: "وَتَعَهُّدُ أَسْنَانِهِ وَأَنْفِهِ بِخِرْقَةٍ وَإِمَالَةُ رَأْسِهِ بِرِفْقٍ لِمَضْمَضَةٍ",
+    objectif: "Savoir nettoyer la bouche et le nez du défunt.",
+    matn: "وَتَعَهُّدُ أَسْنَانِهِ وَأَنْفِهِ بِخِرْقَةٍ وَإِمَالَةُ رَأْسِهِ بِرِفْقٍ لِمَضْمَضَةٍ",
+    regle_pratique: "Il est recommandé de nettoyer les dents et le nez du défunt avec un linge humide et propre, puis, en lui rinçant la bouche, de pencher doucement sa tête pour que l'eau ressorte.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Sans ces gestes, le lavage reste valable."
+    },
+    explication: "Un vivant se rince la bouche et se nettoie le nez lui-même. Le défunt, on le fait pour lui. D'abord, un linge humide autour du doigt, sur les dents et dans le nez. Pas celui qui a servi pour l'intimité : un autre. Ensuite viennent les ablutions, avec le rinçage de la bouche, مَضْمَضَة (madmada). Un mort ne peut pas recracher. On penche donc sa tête en avant, vers la poitrine, et l'eau ressort avec ce qu'elle emporte. Al-Dasūqī dit de faire pareil pour le nez. Tout cela, avec douceur.",
+    aqwal: [
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "On met un linge sur son doigt pour nettoyer ses dents et son nez.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par at-Tawḍīḥ)", avis: "On fait entrer l'eau dans son nez trois fois.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَتَعَهُّدُ أَسْنَانِهِ وَأَنْفِهِ بِخِرْقَةٍ مَبْلُولَةٍ وَإِمَالَةُ رَأْسِهِ بِرِفْقٍ لِمَضْمَضَةٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Nettoyer les dents et le nez se fait avant les ablutions, semble-t-il (al-Dasūqī, d'après son maître ; al-ʿAdawī) ; ʿUlaysh dit : pendant les ablutions.",
+      "Pourquoi pencher la tête ? Pour que l'eau sorte avec les saletés (al-Kharashī)."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī, al-Kharashī, al-Mawwāq et ʿUlaysh recommandent ces gestes."
+    ],
+    exemple: "Nadia lave sa mère. Elle passe un linge humide sur ses dents, puis à l'entrée du nez. Elle verse un peu d'eau entre ses lèvres et relève doucement sa tête vers l'avant. L'eau coule sur le côté. Elle essuie son menton.",
+    erreurs_frequentes: [
+      "Verser beaucoup d'eau dans la bouche, la tête en arrière.",
+      "Utiliser le même linge que pour l'intimité."
+    ],
+    termes: [
+      { ar: "مَضْمَضَة", translit: "madmada", def: "Rinçage de la bouche." },
+      { ar: "اِسْتِنْشَاق", translit: "istinchâq", def: "Aspiration : attirer l'eau dans le nez avec le souffle ; deuxième geste des sunna du nez." }
+    ],
+    quiz: [
+      { q: "Avec quoi nettoie-t-on les dents du défunt ?", choix: ["Du sable", "Une brosse dure", "Rien, on n'y touche pas", "Un linge humide"], bonne: 3, explication: "« بِخِرْقَةٍ مَبْلُولَةٍ » (al-Dardīr)." },
+      { q: "Pourquoi penche-t-on sa tête ?", choix: ["Pour que l'eau ressorte", "Pour qu'il voie la qibla", "Pour mouiller ses cheveux", "Pour fermer ses yeux"], bonne: 0, explication: "« لِيَخْرُجَ الْمَاءُ بِمَا فِيهِ مِنْ الْأَذَى » (al-Kharashī)." },
+      { q: "Dans quel sens la penche-t-on ?", choix: ["En arrière", "Vers la gauche seulement", "Vers la poitrine", "On ne la bouge pas"], bonne: 2, explication: "« أَيْ لِصَدْرِهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : Nadia n'a plus que le linge qui a servi pour l'intimité. Peut-elle l'utiliser pour les dents ?", choix: ["Oui, s'il est mouillé", "Non, elle en prend un autre", "Oui, si elle fait vite", "Non, elle laisse la bouche sale"], bonne: 1, explication: "« أَيْ خِرْقَةٍ أُخْرَى غَيْرِ الْخِرْقَةِ الْأُولَى » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "223" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "Texte : al-Mawwāq (21611/768) porte « وَأَمَّا رَأْسُهُ لِمَضْمَضَةٍ » ; lu « وَإِمَالَةُ رَأْسِهِ », d'après al-Dardīr et ʿUlaysh (n° 1404).",
+      "Texte : ʿUlaysh (21614/483) porte « الْمَضْمَضَةُ » dans son commentaire ; lu « لِمَضْمَضَةٍ », d'après son propre matn (n° 1405).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 416 (Shamela 21604, page 415) ; témoins : al-Kharashī et al-ʿAdawī (91/478–479) ; al-Mawwāq (21611/768) ; ʿUlaysh (21614/483) ; at-Tawḍīḥ (14442/626)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-44",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 44,
+    titre: "Personne d'autre que ceux qui aident",
+    titre_ar: "وَعَدَمُ حُضُورِ غَيْرِ مُعِينٍ",
+    objectif: "Savoir qui peut assister au lavage.",
+    matn: "وَعَدَمُ حُضُورِ غَيْرِ مُعِينٍ",
+    regle_pratique: "Il est recommandé que seuls soient présents celui qui lave et ceux qui l'aident ; la présence de quelqu'un d'autre est déconseillée.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "La présence d'une personne qui n'aide pas est déconseillée (al-Dardīr, al-Kharashī)."
+    },
+    explication: "Aider, c'est verser l'eau, ou retourner le corps. Qui ne fait ni l'un ni l'autre reste dehors. Même un proche, même un ami. ʿUlaysh se met à la place du défunt : de son vivant, il n'aurait pas aimé que l'on vienne le regarder, surtout si la maladie l'a épuisé. Sanad ajoute ce que doit être celui qui lave : une personne de confiance, pieuse, qui garde pour elle ce qu'elle voit. S'il peut se passer d'aide, c'est encore mieux.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Celui qui lave est digne de confiance, pieux, et cache les défauts qu'il voit ; s'il peut être seul, c'est bien.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Personne ne voit le défunt, sauf celui qui lave et celui qui l'assiste.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بَلْ يُكْرَهُ حُضُورُهُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī remarque que Khalīl aurait pu écrire plus clairement : « il est déconseillé que d'autres soient présents »."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Kharashī, al-Mawwāq et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Six cousins veulent entrer dans la salle de lavage, « pour dire au revoir ». Deux suffisent pour aider. Les autres attendent. Quand le défunt est enveloppé, on les appelle, et chacun peut s'approcher.",
+    erreurs_frequentes: [
+      "Filmer ou photographier le lavage.",
+      "Rester « juste pour voir »."
+    ],
+    termes: [
+      { ar: "مُعِين", translit: "mouʿîn", def: "Aide : celui qui verse l'eau ou retourne le corps." },
+      { ar: "غَاسِل", translit: "ghâsil", def: "Celui qui lave le défunt." }
+    ],
+    quiz: [
+      { q: "Qui assiste au lavage ?", choix: ["Toute la famille", "Tout le quartier", "Celui qui lave et ses aides", "Seulement l'imam"], bonne: 2, explication: "« وَعَدَمُ حُضُورِ غَيْرِ مُعِينٍ »." },
+      { q: "Mise en situation : un cousin veut entrer sans rien faire, juste pour voir. Que lui répond-on ?", choix: ["D'entrer et de s'asseoir", "De prendre une photo", "De revenir avec ses amis", "D'attendre dehors"], bonne: 3, explication: "« بَلْ يُكْرَهُ حُضُورُهُ » (al-Dardīr)." },
+      { q: "Quelle qualité Sanad demande-t-il à celui qui lave ?", choix: ["D'être riche", "De cacher les défauts qu'il voit", "De parler beaucoup", "D'être le plus jeune"], bonne: 1, explication: "« يُخْفِي مَا يَرَاهُ مِنْ عَيْبٍ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Et s'il peut laver sans aide ?", choix: ["C'est bien ainsi", "C'est interdit", "Le lavage est nul", "Il doit payer quelqu'un"], bonne: 0, explication: "« وَإِنْ اسْتَغْنَى عَنْ أَنْ يَكُونَ مَعَهُ أَحَدٌ فَحَسَنٌ » (Sanad, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "223" },
+    alertes: [
+      "Photographier ou filmer n'est pas dans le texte : l'exemple d'erreur est de nous, d'après la règle.",
+      "Texte : al-Dardīr (21604/415) porte « غَيْرِ مُعَيَّنٍ لِلْغَاسِلِ » ; lu « مُعِينٍ », celui qui aide, d'après Mawāhib et ʿUlaysh, qui donne la vocalisation (n° 1406).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 416 (Shamela 21604, page 415) ; témoins : al-Kharashī et al-ʿAdawī (91/479) ; al-Mawwāq (21611/766, 768) ; ʿUlaysh (21614/483)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-45",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 45,
+    titre: "Du camphre au dernier lavage",
+    titre_ar: "وَكَافُورٌ فِي الْأَخِيرَةِ",
+    objectif: "Savoir parfumer le dernier lavage.",
+    matn: "وَكَافُورٌ فِي الْأَخِيرَةِ",
+    regle_pratique: "Il est recommandé de mettre du camphre dans l'eau du dernier lavage ; un autre parfum convient aussi, si l'on n'a pas de camphre.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "S'il est trop cher, on s'en passe (Ashhab, par al-Ḥaṭṭāb)."
+    },
+    explication: "Le dernier lavage n'est plus fait pour nettoyer, mais pour parfumer. On prend un peu de كَافُور (kâfoûr), le camphre, un parfum blanc très frais. On le fait fondre dans un récipient d'eau, et l'on en lave le corps. Pourquoi lui ? Sa fraîcheur ralentit l'altération du corps, et il sent bon. Pour qui ? Pour ceux qui vont prier, dit al-Kharashī, et pour les anges. Pas de camphre ? Musc, ambre, autre chose : l'essentiel est de parfumer. Mais le camphre reste le meilleur choix. Peu importe que ce lavage soit le troisième ou le cinquième, pourvu que ce soit le dernier.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Ḥaṭṭāb)", avis: "On met du camphre au dernier lavage, si c'est facile.", statut: "non_precise" },
+      { auteur: "Ibn Saḥnūn (par an-Nawādir, rapporté par al-Ḥaṭṭāb)", avis: "Au dernier, troisième ou cinquième ; à défaut, un autre parfum.", statut: "non_precise" },
+      { auteur: "Ashhab (par Ibn ʿArafa, rapporté par al-Ḥaṭṭāb)", avis: "Si le camphre coûte trop cher, on y renonce.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « يَسُدُّ الْمَسَامَّ فَيَمْنَعُ سُرْعَةَ التَّغَيُّرِ وَلِطِيبِ رَائِحَتِهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Parfumer est une recommandation, choisir le camphre en est une seconde (al-Dasūqī, ʿUlaysh)."
+    ],
+    divergences: [
+      "Rince-t-on après ? Non : l'eau emporterait le parfum (ʿUlaysh ; un maître cité par al-Dasūqī). Al-Dasūqī comprend autrement al-Madkhal et penche pour procéder comme avec le jujubier."
+    ],
+    exemple: "C'est le cinquième et dernier lavage de Meriem. Sa sœur a acheté un petit sachet de camphre. Elle en fait fondre une cuillère dans une bassine, et verse cette eau de la tête aux pieds. Elle ne rince pas. L'odeur est fraîche et légère.",
+    erreurs_frequentes: [
+      "Mettre le camphre dès le premier lavage : les suivants l'emporteraient.",
+      "S'endetter pour un parfum coûteux."
+    ],
+    termes: [
+      { ar: "كَافُور", translit: "kâfoûr", def: "Camphre : parfum blanc et frais, mis dans l'eau du dernier lavage du défunt." },
+      { ar: "مِسْك", translit: "misk", def: "Musc : parfum ; selon al-Dardīr, un sang coagulé transformé en chose bonne, donc pur." }
+    ],
+    quiz: [
+      { q: "À quel lavage met-on le camphre ?", choix: ["Au premier", "Au dernier", "À tous", "Après l'enterrement"], bonne: 1, explication: "« وَكَافُورٌ فِي الْأَخِيرَةِ »." },
+      { q: "Pourquoi le camphre plutôt qu'un autre parfum ?", choix: ["Il est toujours gratuit", "Il teint le linceul", "Sa fraîcheur ralentit l'altération du corps", "Il remplace l'eau"], bonne: 2, explication: "« فَيَمْنَعُ سُرْعَةَ التَّغَيُّرِ » (al-Dardīr)." },
+      { q: "Mise en situation : la sœur de Meriem ne trouve pas de camphre, mais elle a du musc. Que fait-elle ?", choix: ["Elle retarde l'enterrement", "Elle ne fait pas ce lavage", "Elle met du savon", "Elle met le musc"], bonne: 3, explication: "« فَغَيْرُهُ مِنْ طِيبٍ إنْ وُجِدَ » (Ibn Saḥnūn, par al-Ḥaṭṭāb)." },
+      { q: "Comment utilise-t-on le camphre ?", choix: ["On le fait fondre dans l'eau", "On le brûle dans la tombe", "On le met dans la bouche", "On le coud au linceul"], bonne: 0, explication: "« فِي إنَاءٍ فِيهِ مَاءٌ وَيُذِيبَهُ فِيهِ » (al-Madkhal, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "222-223" },
+    alertes: [
+      "Le « ص » porte « فِي الْآخِرَةِ » ; al-Dardīr et ʿUlaysh lisent « فِي الْأَخِيرَةِ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 416 (Shamela 21604, page 415) ; témoins : al-Kharashī et al-ʿAdawī (91/479) ; al-Mawwāq (21611/768) ; ʿUlaysh (21614/483)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-240 */
+  /* FIN-UNITE-241 */
 ]);
