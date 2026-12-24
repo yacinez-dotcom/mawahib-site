@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 49 — v49.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 49 — v49.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-21 (les funérailles).
@@ -8,7 +8,10 @@
            at-Tawḍīḥ (14442/628–629, 634–635, 637, 639).
    v49.1 : unité 243 — sal-01-21-51b à -56, la composition du linceul, le parfum, le début du convoi (Mawāhib, t. 2, p. 225–227 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 417–418) (2026-12-24) ; n° 1410 à 1417 ; témoins : al-Kharashī et al-ʿAdawī (91/480–482),
-           al-Mawwāq (21611/770–773), ʿUlaysh (21614/485–486), at-Tawḍīḥ (14442/636–638, 640–642). */
+           al-Mawwāq (21611/770–773), ʿUlaysh (21614/485–486), at-Tawḍīḥ (14442/636–638, 640–642).
+   v49.2 : unité 244 — sal-01-21-57 à -61, la place de chacun dans le convoi, la prière sur le défunt (Mawāhib, t. 2, p. 227–228 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 418) (2026-12-24) ; n° 1418 à 1422 ; témoins : al-Kharashī et al-ʿAdawī (91/482–483),
+           al-Mawwāq (21611/773–775), ʿUlaysh (21614/486–488), at-Tawḍīḥ (14442/642–643, 654–657). */
 App.data.ajouterFiches([
   /* Unité 242 — sal-01-21-46 à -51 : les funérailles (après le lavage ; le linceul) */
   {
@@ -837,5 +840,424 @@ App.data.ajouterFiches([
     ],
     verification: "verifie"
   }
-  /* FIN-UNITE-243 */
+  /* FIN-UNITE-243 */,
+  /* Unité 244 — sal-01-21-57 à -61 : les funérailles (ordre du convoi ; prière sur le défunt) */
+  {
+    id: "sal-01-21-57",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 57,
+    titre: "Marcher devant le défunt",
+    titre_ar: "وَتَقَدُّمُهُ",
+    objectif: "Savoir où se placer dans un convoi quand on est à pied.",
+    matn: "وَتَقَدُّمُهُ",
+    regle_pratique: "Il est recommandé à celui qui accompagne le défunt à pied de marcher devant lui ; marcher derrière reste permis.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Marcher derrière n'est pas déconseillé : on a seulement laissé le meilleur (Ashhab, par al-Ḥaṭṭāb)."
+    },
+    explication: "Pourquoi devant ? Parce que l'on vient intercéder pour le mort, et celui qui intercède passe devant, explique al-ʿAdawī. Mālik disait que c'est la sunna. D'autres préféraient marcher derrière, pour méditer sur la mort. L'avis le plus répandu tranche ainsi : les piétons devant, ceux qui ont une monture derrière. Al-Ḥaṭṭāb cite une comparaison d'aṭ-Ṭirāz. C'est comme s'asseoir au deuxième rang alors que le premier est libre. C'est permis, mais le premier valait mieux.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Marcher devant est la sunna ; on peut aussi partir en avance et attendre.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Devant, c'est la sunna ; derrière, il y a de la latitude.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (par at-Tawḍīḥ)", avis: "Les piétons marchent devant, ceux qui sont montés derrière.", statut: "mashhur" },
+      { auteur: "Abū Muṣʿab (par al-Bayān, dans at-Tawḍīḥ)", avis: "Devant ou derrière, c'est égal.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَتَقَدُّمُهُ أَيْ الْمُشَيِّعِ الْمَاشِي » (al-Dardīr), parmi les actes recommandés.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Arrivé au cimetière avant les autres, on peut s'asseoir sans attendre que le brancard soit posé (Mālik, par al-Mawwāq).",
+      "On ne part pas avant la fin sans que la famille l'ait permis, sauf si cela se prolonge (al-Jallāb, par at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Dans l'école : devant (avis le plus répandu), derrière, ou sans préférence ; at-Tawḍīḥ compte jusqu'à six avis.",
+      "Ailleurs : les shāfiʿites aiment que l'on reste près du défunt, d'après al-Dasūqī."
+    ],
+    exemple: "Le convoi quitte la mosquée. Sami rattrape les porteurs, les dépasse et se place quelques mètres devant. Son ami, qui a mal au genou, reste derrière. « Tu ne fais rien de mal », lui a dit Sami. Ils se retrouvent près de la tombe.",
+    erreurs_frequentes: [
+      "Reprocher à quelqu'un de marcher derrière le défunt.",
+      "Croire que passer devant le défunt est un manque de respect."
+    ],
+    termes: [
+      { ar: "تَشْيِيع", translit: "tachyîʿ", def: "Le fait d'accompagner un défunt jusqu'à la prière et à la tombe." },
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." }
+    ],
+    quiz: [
+      { q: "Où se place de préférence celui qui est à pied ?", choix: ["Derrière le défunt", "Sous le brancard", "Devant le défunt", "À droite du dernier porteur"], bonne: 2, explication: "« الْمَشْيُ أَمَامَ الْجِنَازَةِ هِيَ السُّنَّةُ » (Mālik, par al-Mawwāq)." },
+      { q: "Quelle raison donne al-ʿAdawī ?", choix: ["Celui qui intercède passe devant", "Le chemin est plus sûr", "On voit mieux la tombe", "On évite la poussière"], bonne: 0, explication: "« وَشَأْنُ الشَّافِعِ أَنْ يَتَقَدَّمَ » (al-ʿAdawī)." },
+      { q: "Mise en situation : l'ami de Sami marche derrière, car il a mal au genou. Que lui dites-vous ?", choix: ["Que son mérite est annulé", "Qu'il doit rentrer chez lui", "Qu'il doit refaire ses ablutions", "Que c'est permis"], bonne: 3, explication: "« أَمَامَهَا السُّنَّةُ وَخَلْفَهَا وَاسِعٌ » (Ashhab, par al-Ḥaṭṭāb)." },
+      { q: "À quoi aṭ-Ṭirāz compare-t-il celui qui marche derrière ?", choix: ["À celui qui manque la prière", "À celui qui laisse le premier rang libre", "À celui qui arrive sans ablutions", "À celui qui parle pendant le sermon"], bonne: 1, explication: "« أَنْ يَجْلِسَ فِي الصَّلَاةِ فِي الصَّفِّ الْأَوَّلِ فَلَمْ يَفْعَلْ » (aṭ-Ṭirāz, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "227" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 418 (Shamela 21604, page 417) ; témoins : al-Kharashī et al-ʿAdawī (91/482) ; al-Mawwāq (21611/773) ; ʿUlaysh (21614/486) ; at-Tawḍīḥ (14442/643)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-58",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 58,
+    titre: "Celui qui est monté et la femme restent derrière",
+    titre_ar: "وَتَأَخُّرُ رَاكِبٍ وَامْرَأَةٍ",
+    objectif: "Connaître la place, dans le convoi, de celui qui est monté et des femmes.",
+    matn: "وَتَأَخُّرُ رَاكِبٍ وَامْرَأَةٍ",
+    regle_pratique: "Dans le convoi, il est recommandé que celui qui est sur une monture reste derrière le défunt, et que les femmes marchent derrière lui, après les hommes.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Celui qui est monté et passe devant garde seulement le mérite d'avoir accompagné le défunt (al-Kharashī)."
+    },
+    explication: "Voici donc l'ordre complet. Les hommes à pied, le défunt, les hommes montés, puis les femmes. Pourquoi mettre derrière celui qui est monté, رَاكِب (râkib) ? Pour ne pas gêner ceux qui marchent, dit ʿUlaysh. Et pourquoi les femmes à la fin ? Al-Ḥaṭṭāb rapporte deux raisons d'aṭ-Ṭirāz. C'est plus discret pour elles. Et c'est aussi leur place dans la prière en commun, derrière les hommes. Sur ce dernier point, at-Tawḍīḥ signale que tous sont d'accord.",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "Celui qui est monté se tient derrière le défunt, et les femmes derrière lui.", statut: "non_precise" },
+      { auteur: "Ibn Shaʿbān (par al-Ḥaṭṭāb)", avis: "Les femmes sont derrière les hommes.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "Les femmes marchent derrière le défunt : c'est plus discret pour elles.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَتَأَخُّرُ رَاكِبٍ عَنْ الْجِنَازَةِ وَتَأَخُّرُ امْرَأَةٍ عَنْ الرَّاكِبِ مِنْ الرِّجَالِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Être derrière les piétons ne suffit pas : il faut être derrière le défunt lui-même (al-Dasūqī).",
+      "Ibn Shaʿbān donne une autre raison pour celui qui est monté : il a laissé la sunna de la marche, il ne se met donc pas au niveau de ceux qui la suivent (al-Mawwāq)."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Kharashī, al-Mawwāq, ʿUlaysh et at-Tawḍīḥ donnent le même ordre."
+    ],
+    exemple: "Le grand-père de Lina ne peut plus marcher longtemps. Son fils le conduit en voiture, au pas, derrière le défunt et loin des marcheurs. Lina, sa mère et ses tantes suivent à pied, un peu plus loin.",
+    erreurs_frequentes: [
+      "Doubler le convoi en klaxonnant pour arriver le premier.",
+      "Rouler au milieu de ceux qui marchent."
+    ],
+    termes: [
+      { ar: "رَاكِب", translit: "râkib", def: "Celui qui est sur une monture ; son adhān est permis." },
+      { ar: "تَشْيِيع", translit: "tachyîʿ", def: "Le fait d'accompagner un défunt jusqu'à la prière et à la tombe." },
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." }
+    ],
+    quiz: [
+      { q: "Où se place celui qui accompagne le défunt sur une monture ?", choix: ["Derrière le défunt", "Devant les piétons", "À côté des porteurs", "Au milieu des femmes"], bonne: 0, explication: "« وَتَأَخُّرُ رَاكِبٍ عَنْ الْجِنَازَةِ » (al-Dardīr)." },
+      { q: "Pourquoi, selon ʿUlaysh ?", choix: ["Pour arriver plus tard", "Pour porter les fleurs", "Pour ne pas gêner ceux qui marchent", "Pour garder l'entrée du cimetière"], bonne: 2, explication: "« لِئَلَّا يَضُرَّ الْمُشَيِّعِينَ الْمَاشِينَ » (ʿUlaysh)." },
+      { q: "Mise en situation : le père de Lina conduit au pas un parent qui ne peut pas marcher. Quelle est sa place ?", choix: ["Devant le défunt, avec les marcheurs", "Derrière le défunt, à l'écart des marcheurs", "À la hauteur du brancard", "Nulle part : il doit rester chez lui"], bonne: 1, explication: "« لِيُخَفِّفَ عَنْ النَّاسِ » (al-ʿAdawī)." },
+      { q: "Quelle raison aṭ-Ṭirāz donne-t-il pour la place des femmes ?", choix: ["Elles marchent moins vite", "Elles portent les étoffes", "Elles prient avant les hommes", "C'est plus discret pour elles"], bonne: 3, explication: "« لِأَنَّ ذَلِكَ أَسْتَرُ لَهُنَّ » (aṭ-Ṭirāz, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "227" },
+    alertes: [
+      "Texte : Mawāhib (569/777) porte « خَلْفَ الْمُشَاةِ، أَوْ يَتَقَدَّمُهُمْ وَلَا يَصْحَبُهُمْ » ; lu ainsi, celui qui est monté pourrait aussi passer devant. La suite de la phrase et les autres livres font plutôt attendre « وَلَا يَتَقَدَّمُهُمْ », il ne les précède pas (n° 1418).",
+      "Les textes parlent d'une monture ; l'exemple l'applique à la voiture.",
+      "Cette fiche parle de la place des femmes dans le convoi, et non de la question de leur sortie, que ce passage ne traite pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 418 (Shamela 21604, page 417) ; témoins : al-Kharashī et al-ʿAdawī (91/482) ; al-Mawwāq (21611/773) ; ʿUlaysh (21614/486–487) ; at-Tawḍīḥ (14442/643)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-59",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 59,
+    titre: "Couvrir le brancard d'une défunte d'un dôme de tissu",
+    titre_ar: "وَسَتْرُهَا بِقُبَّةٍ",
+    objectif: "Savoir comment couvrir le brancard d'une défunte.",
+    matn: "وَسَتْرُهَا بِقُبَّةٍ",
+    regle_pratique: "Il est recommandé de poser sur le brancard d'une femme une armature couverte d'un tissu, en forme de dôme, pour que l'on ne devine pas la forme de son corps.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer ; on le fait quand on en a les moyens (Ibn al-Qāsim, par al-Mawwāq)."
+    },
+    explication: "Le brancard s'appelle نَعْش (naʿch). Porté sur les épaules, le corps se voit de tous. On ajoute donc au-dessus un dôme, قُبَّة (qoubba). Al-ʿAdawī rapporte une belle réponse. Vivante, elle passait parmi les gens sans qu'on la remarque. Là, tous les regards vont vers elle. On cache donc jusqu'à sa taille et sa corpulence. Mālik raconte que cela fut fait pour Zaynab, épouse du Prophète ﷺ, et que ʿOumar trouva cela bien. Le brancard d'un homme peut être couvert aussi. Mais on n'y met ni bijoux, ni argent, ni étoffes voyantes.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "On ne renonce pas à couvrir d'un dôme le brancard d'une femme, en ville ou en voyage, quand on le peut.", statut: "non_precise" },
+      { auteur: "Mālik (par at-Tawḍīḥ)", avis: "La première pour qui on le fit est Zaynab, épouse du Prophète ﷺ ; ʿUmar l'approuva.", statut: "non_precise" },
+      { auteur: "Al-Wāqidī (par at-Tawḍīḥ)", avis: "La première fut Fāṭima.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "On peut poser sur le dôme une étoffe ou un manteau, mais non des voiles de couleur : « je n'aime pas cela ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَسَتْرُهَا أَيْ الْمَرْأَةِ الْمَيِّتَةِ بِقُبَّةٍ تُجْعَلُ فَوْقَ ظَهْرِ النَّعْشِ لِأَنَّهُ أَبْلَغُ فِي السَّتْرِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pendant l'enterrement d'une femme, on tend aussi un tissu au-dessus de la tombe ; pour un homme, c'est possible (Ashhab et Ibn al-Qāsim, par al-Ḥaṭṭāb).",
+      "Poser sur le brancard des étoffes de couleur, des bijoux ou de l'argent est blâmable (al-Dasūqī). ʿUlaysh en donne la raison : cela ne convient pas à la mort et relève de l'ostentation, رِيَاء (riyâ')."
+    ],
+    divergences: [
+      "Pour un homme : « il n'y a pas de mal » (al-Ḥaṭṭāb, al-Kharashī). Al-Kharashī ajoute que c'est plus appuyé pour une femme ; al-ʿAdawī en déduit que ce serait demandé aussi pour l'homme."
+    ],
+    exemple: "Pour Mme Haddad, l'association a sorti les arceaux légers. On les fixe sur le brancard et l'on tend dessus un drap blanc. De loin, on ne voit qu'une forme arrondie. Une nièce voulait y accrocher un collier. Sa tante le lui rend doucement.",
+    erreurs_frequentes: [
+      "Décorer le brancard de bijoux ou d'étoffes brillantes.",
+      "Laisser les formes du corps visibles alors que l'on a de quoi couvrir."
+    ],
+    termes: [
+      { ar: "نَعْش", translit: "naʿch", def: "Brancard sur lequel on porte le défunt." },
+      { ar: "قُبَّة", translit: "qoubba", def: "Dôme ; ici, armature couverte d'un tissu, posée sur le brancard d'une défunte." },
+      { ar: "رِيَاء", translit: "riyâ'", def: "Ostentation : faire un acte d'adoration pour être vu ou admiré des gens." }
+    ],
+    quiz: [
+      { q: "Que pose-t-on sur le brancard d'une femme ?", choix: ["Une couronne de fleurs", "Un dôme couvert d'un tissu", "Ses bijoux", "Un livre ouvert"], bonne: 1, explication: "« وَسَتْرُهَا بِقُبَّةٍ »." },
+      { q: "Pourquoi ?", choix: ["Pour la protéger de la pluie", "Pour alléger le brancard", "Pour montrer son rang", "Pour mieux la cacher aux regards"], bonne: 3, explication: "« لِأَنَّهُ أَبْلَغُ فِي السَّتْرِ » (al-Dardīr)." },
+      { q: "Mise en situation : une nièce veut accrocher un collier au brancard. Que lui répond-on ?", choix: ["Que c'est une pratique blâmable", "Que c'est recommandé", "Que c'est permis s'il est en or", "Que seul le mari peut le faire"], bonne: 0, explication: "« فَهُوَ أَمْرٌ مُنْكَرٌ » (al-Dasūqī)." },
+      { q: "Et le brancard d'un homme ?", choix: ["Il est interdit de le couvrir", "Il doit rester vide", "On peut le couvrir aussi", "On le couvre de soie"], bonne: 2, explication: "« وَلَا بَأْسَ بِسَتْرِ النَّعْشِ لِلرَّجُلِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "227" },
+    alertes: [
+      "Le « ص » porte « وَيَسْتُرُهَا » ; al-Dardīr et al-Kharashī lisent « وَسَتْرُهَا ».",
+      "Texte : pour l'étoffe que l'on peut poser sur le linceul, al-Dasūqī et ʿUlaysh portent « بِثَوْبٍ سَاذَجٍ », une étoffe unie ; al-Mawwāq et at-Tawḍīḥ, « سَاجٍ ». La règle ne change pas (n° 1419).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 418 (Shamela 21604, page 417) ; témoins : al-Kharashī et al-ʿAdawī (91/482) ; al-Mawwāq (21611/773–774) ; ʿUlaysh (21614/487) ; at-Tawḍīḥ (14442/642)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-59b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 59,
+    titre: "Prière : lever les mains au premier takbīr seulement",
+    titre_ar: "وَرَفْعُ الْيَدَيْنِ بِأُولَى التَّكْبِيرِ",
+    objectif: "Savoir quand lever les mains dans la prière sur le défunt.",
+    matn: "وَرَفْعُ الْيَدَيْنِ بِأُولَى التَّكْبِيرِ",
+    regle_pratique: "Dans la prière sur le défunt, il est recommandé de lever les mains au premier takbīr seulement, à hauteur des épaules.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "La prière est valable si on ne les lève pas ; les lever aussi aux autres takbīr est contraire au mieux (al-Dasūqī)."
+    },
+    explication: "Cette prière compte quatre takbīr (fiche 19). On lève les mains au premier, celui qui fait entrer en prière. Pour les trois autres, on les laisse. C'est le رَفْعُ الْيَدَيْنِ (rafʿou l-yadayn), et la règle vaut pour l'imam comme pour ceux qui le suivent. Vous verrez pourtant des fidèles lever les mains quatre fois. C'est un autre avis, rapporté lui aussi de Mālik. La Risāla dit qu'il n'y a pas de mal à cela. Inutile donc de reprendre son voisin.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "On ne lève les mains qu'au premier takbīr.", statut: "mashhur" },
+      { auteur: "Mālik, version d'Ibn Wahb, choisie par Ibn Ḥabīb (par at-Tawḍīḥ)", avis: "On les lève à chaque takbīr.", statut: "qawl" },
+      { auteur: "Avis rapporté par Ibn Shaʿbān (dans at-Tawḍīḥ)", avis: "On ne les lève à aucun takbīr.", statut: "shadh" },
+      { auteur: "La Risāla (par al-Mawwāq)", avis: "Les lever à chaque takbīr ne gêne pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَأَمَّا رَفْعُهُمَا فِي غَيْرِ أُولَاهُ فَخِلَافُ الْأَوْلَى وَهَذَا هُوَ الْمَشْهُورُ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Muṭarrif, Aṣbagh et Ibn al-Mājishūn levaient les mains au premier takbīr, sans juger déconseillé de le faire à tous (at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Combien d'avis sont répandus ? Ibn Bashīr et Ibn al-Ḥājib en laissent entendre deux : au premier, ou à tous. At-Tawḍīḥ précise que le premier l'est davantage."
+    ],
+    exemple: "Premier takbīr : Fouad lève les mains, puis les baisse. Au deuxième, son voisin les lève encore, pas lui. Au troisième, même chose. Après le salut, ils se serrent la main : chacun a suivi un avis connu.",
+    erreurs_frequentes: [
+      "Croire que la prière du voisin est nulle parce qu'il lève les mains quatre fois.",
+      "Oublier de dire le takbīr en se concentrant sur le geste."
+    ],
+    termes: [
+      { ar: "رَفْعُ الْيَدَيْنِ", translit: "rafʿou l-yadayn", def: "Le fait de lever les deux mains en disant le takbīr." },
+      { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." },
+      { ar: "خِلَافُ الْأَوْلَى", translit: "khilâfou l-awlâ", def: "« Contraire au mieux » : acte permis, qu'il vaut mieux éviter." }
+    ],
+    quiz: [
+      { q: "À quel takbīr lève-t-on les mains, selon l'avis mashhūr ?", choix: ["Au dernier seulement", "Aux quatre", "À aucun", "Au premier seulement"], bonne: 3, explication: "« لَا يَرْفَعُ يَدَيْهِ، إلَّا فِي الْأُولَى » (Mālik, par al-Mawwāq)." },
+      { q: "Lever les mains aux autres takbīr est, selon al-Dasūqī :", choix: ["Interdit", "Contraire au mieux", "Obligatoire", "Une cause d'annulation"], bonne: 1, explication: "« فَخِلَافُ الْأَوْلَى » (al-Dasūqī)." },
+      { q: "Mise en situation : le voisin de Fouad lève les mains quatre fois. Que doit penser Fouad ?", choix: ["Que sa prière est nulle", "Qu'il doit l'arrêter", "Qu'il suit un autre avis connu", "Qu'il prie sans intention"], bonne: 2, explication: "« وَإِنْ رَفَعَ فِي كُلِّ تَكْبِيرَةٍ فَلَا بَأْسَ » (la Risāla, par al-Mawwāq)." },
+      { q: "Jusqu'où lève-t-on les mains, selon ʿUlaysh ?", choix: ["À hauteur des épaules", "Au-dessus de la tête", "À hauteur du nombril", "Jusqu'aux genoux"], bonne: 0, explication: "« حَذْوَ الْمَنْكِبَيْنِ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "227" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "Texte : al-Dardīr (21604/417) porte « بِأُولًى التَّكْبِيرِ » ; lu « بِأُولَى », d'après al-Dasūqī et ʿUlaysh (n° 1420).",
+      "Texte : al-ʿAdawī (91/482) annonce quatre avis, mais celui qu'il donne d'Ibn al-Qāsim, « يَرْفَعُ فِي الْأُولَى لَا فِي غَيْرِهَا », répète l'avis mashhūr ; il s'agit sans doute de l'avis « à aucun takbīr », que donne al-Dasūqī. L'attribution n'est pas reprise (n° 1421).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 418 (Shamela 21604, page 417) ; témoins : al-Kharashī et al-ʿAdawī (91/482) ; al-Mawwāq (21611/774) ; ʿUlaysh (21614/487) ; at-Tawḍīḥ (14442/654)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-60",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 60,
+    titre: "Commencer l'invocation par la louange de Dieu et la prière sur le Prophète ﷺ",
+    titre_ar: "وَابْتِدَاءٌ بِحَمْدٍ وَصَلَاةٍ عَلَى نَبِيِّهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ",
+    objectif: "Savoir commencer l'invocation dans la prière sur le défunt.",
+    matn: "وَابْتِدَاءٌ بِحَمْدٍ وَصَلَاةٍ عَلَى نَبِيِّهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ",
+    regle_pratique: "Après chaque takbīr, il est recommandé de louer Allah, puis de prier sur le Prophète ﷺ, avant d'invoquer pour le défunt.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "La prière reste valable si l'on passe directement à l'invocation pour le défunt : c'est elle qui est le pilier (fiche 21)."
+    },
+    explication: "On n'entre pas dans une demande sans politesse. On loue d'abord Allah, on prie ensuite sur le Prophète ﷺ, et seulement après on demande pour le mort. At-Tawḍīḥ cite deux appuis. Dans at-Tirmidhī, le Prophète ﷺ enseigne cet ordre à celui qui veut invoquer. Et ʿOumar disait que l'invocation reste suspendue entre ciel et terre tant que l'on n'a pas prié sur le Prophète ﷺ. « Louange » ne veut pas dire ici la Fātiḥa. La réciter dans cette prière est déconseillé, sauf si l'on veut tenir compte de l'avis d'ash-Shāfiʿī, qui la juge obligatoire.",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "On loue Allah après chaque takbīr : c'est son choix.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "On ne répète pas la louange et la prière sur le Prophète ﷺ à chaque takbīr.", statut: "qawl" },
+      { auteur: "Mālik (par Ibn ʿArafa, dans al-Mawwāq)", avis: "Deux versions : commencer ainsi est recommandé, ou ne l'est pas.", statut: "non_precise" },
+      { auteur: "Zarrūq (par al-Ḥaṭṭāb)", avis: "Ne rien réciter du Coran dans cette prière est l'avis mashhūr.", statut: "mashhur" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "On récite la Fātiḥa après le premier takbīr seulement.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : louange et prière sur le Prophète ﷺ « إثْرَ كُلِّ تَكْبِيرَةٍ » (al-Dardīr) ; « وَهَذَا هُوَ الْمُعْتَمَدُ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Qui récite la Fātiḥa pour sortir du désaccord doit garder une invocation, avant ou après elle (al-Dasūqī).",
+      "Zarrūq et al-Qarāfī admettent cette récitation par scrupule (al-Ḥaṭṭāb, al-Kharashī)."
+    ],
+    divergences: [
+      "Après chaque takbīr (al-Dardīr, al-Dasūqī, al-Kharashī, ʿUlaysh), ou après le premier seulement (aṭ-Ṭirāz, cité par al-Ḥaṭṭāb ; an-Nawādir, par Ibn Yūnus).",
+      "Abū Bakr al-Waqār répartit : la louange au premier, la prière sur le Prophète ﷺ au deuxième, l'invocation pour le mort au troisième (at-Tawḍīḥ)."
+    ],
+    exemple: "Entre deux takbīr, Asma dit tout bas : « Al-ḥamdou lillâh, Allâhoumma ṣalli ʿalâ Mouḥammad », puis : « Ô Allah, pardonne-lui et fais-lui miséricorde. » Trois phrases courtes. Quand l'imam dit le takbīr suivant, elle recommence.",
+    erreurs_frequentes: [
+      "Croire que « commencer par la louange » veut dire réciter la Fātiḥa.",
+      "Faire durer la louange et ne plus avoir le temps d'invoquer pour le défunt."
+    ],
+    termes: [
+      { ar: "دُعَاء", translit: "douʿâ'", def: "Invocation : demande adressée à Allah." },
+      { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." },
+      { ar: "الْفَاتِحَة", translit: "al-fâtiḥa", def: "La sourate d'ouverture du Coran, récitée à chaque prière." }
+    ],
+    quiz: [
+      { q: "Dans quel ordre fait-on l'invocation ?", choix: ["Demande pour le mort, louange, salut", "Fātiḥa, sourate, louange", "Louange, prière sur le Prophète ﷺ, demande pour le mort", "Prière sur le Prophète ﷺ, salut, louange"], bonne: 2, explication: "« وَابْتِدَاءٌ بِحَمْدٍ وَصَلَاةٍ عَلَى نَبِيِّهِ »." },
+      { q: "Après quels takbīr, selon l'avis retenu ?", choix: ["Après le premier seulement", "Après le dernier seulement", "Avant le premier", "Après chaque takbīr"], bonne: 3, explication: "« إثْرَ كُلِّ تَكْبِيرَةٍ » (al-Dardīr) ; « وَهَذَا هُوَ الْمُعْتَمَدُ » (al-Dasūqī)." },
+      { q: "Mise en situation : Asma récite la Fātiḥa pour tenir compte de l'avis shāfiʿite. Que doit-elle garder ?", choix: ["Une seconde sourate", "Une invocation pour le défunt", "Une prosternation", "Un cinquième takbīr"], bonne: 1, explication: "« لَا بُدَّ مِنْ الدُّعَاءِ قَبْلَهَا أَوْ بَعْدَهَا » (al-Dasūqī)." },
+      { q: "Que veut dire ici « louange » ?", choix: ["Faire l'éloge d'Allah", "Réciter la Fātiḥa", "Faire l'éloge du défunt", "Remercier l'imam"], bonne: 0, explication: "« وَهُوَ الثَّنَاءُ عَلَى اللَّهِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "227" },
+    alertes: [
+      "Le « ص » porte « بِحَمْدِ اللَّهِ » ; al-Dardīr, al-Kharashī et ʿUlaysh lisent « بِحَمْدٍ ».",
+      "Al-Ḥaṭṭāb ne cite ici que l'avis d'aṭ-Ṭirāz ; l'avis retenu ensuite dans l'école est l'autre, d'après al-Dasūqī.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 418 (Shamela 21604, page 417) ; témoins : al-Kharashī et al-ʿAdawī (91/482) ; al-Mawwāq (21611/774) ; ʿUlaysh (21614/487) ; at-Tawḍīḥ (14442/655–657)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-60b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 60,
+    titre: "Invoquer à voix basse",
+    titre_ar: "وَإِسْرَارُ دُعَاءٍ",
+    objectif: "Savoir à quelle voix invoquer pour le défunt.",
+    matn: "وَإِسْرَارُ دُعَاءٍ",
+    regle_pratique: "Dans la prière sur le défunt, il est recommandé que chacun, imam compris, invoque à voix basse, même la nuit.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer. Si le voisin entend quelques mots, ce n'est pas gênant (Ashhab, par al-Mawwāq)."
+    },
+    explication: "On dit l'invocation tout bas : c'est le إِسْرَار (isrâr). ʿUlaysh cite un verset : « Invoquez votre Seigneur humblement et en secret » (7, 55). Il rappelle aussi un hadith d'al-Boukhârî. Des gens répétaient très fort qu'il n'y a de dieu qu'Allah. Le Prophète ﷺ leur dit de se ménager, car ils n'appelaient ni un sourd ni un absent. Al-Kharashī ajoute que la voix basse touche davantage le cœur. Et la nuit ? On pourrait croire que l'on élève la voix, comme pour la récitation dans les prières de nuit. Non : c'est toujours à voix basse.",
+    aqwal: [
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Ni l'imam ni ceux qui le suivent ne disent l'invocation à voix haute ; si le voisin en entend une partie, il n'y a pas de mal.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ إسْرَارُ دُعَاءٍ وَلَوْ لَيْلًا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Il convient de s'entendre soi-même, car ash-Shāfiʿī ne compte pas ce que l'on n'entend pas (al-ʿAdawī)."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī, al-Kharashī, al-Mawwāq et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Après la prière du soir, on prie sur un voisin. Le takbīr résonne, puis le silence. Ilyès croit que l'imam a oublié quelque chose. Il comprend en voyant bouger les lèvres de son père : chacun invoque pour soi, tout bas.",
+    erreurs_frequentes: [
+      "Prendre le silence pour un temps vide et ne rien dire.",
+      "Invoquer à voix haute parce qu'il fait nuit."
+    ],
+    termes: [
+      { ar: "إِسْرَار", translit: "isrâr", def: "Le fait de dire à voix basse ; ici, l'invocation pour le défunt." },
+      { ar: "دُعَاء", translit: "douʿâ'", def: "Invocation : demande adressée à Allah." }
+    ],
+    quiz: [
+      { q: "À quelle voix dit-on l'invocation pour le défunt ?", choix: ["À voix haute", "À voix basse", "À voix haute pour l'imam seul", "En chœur"], bonne: 1, explication: "« وَإِسْرَارُ دُعَاءٍ »." },
+      { q: "On prie sur un défunt la nuit. Que change-t-on ?", choix: ["On élève la voix", "On récite une longue sourate", "Rien, on garde la voix basse", "On ajoute un takbīr"], bonne: 2, explication: "« وَلَوْ لَيْلًا » (al-Dardīr)." },
+      { q: "Mise en situation : Ilyès n'entend rien entre les takbīr. Que doit-il faire ?", choix: ["Invoquer lui aussi, tout bas", "Attendre sans rien dire", "Rappeler l'imam à l'ordre", "Sortir de la prière"], bonne: 0, explication: "« لَا يَجْهَرُ الْإِمَامُ وَلَا مَنْ خَلْفَهُ بِشَيْءٍ مِنْ الدُّعَاءِ » (Ashhab, par al-Mawwāq)." },
+      { q: "Pourquoi préférer la voix basse, selon al-Kharashī ?", choix: ["Elle va plus vite", "Elle évite de réveiller les voisins", "Elle fatigue moins l'imam", "Elle touche davantage le cœur"], bonne: 3, explication: "« لِأَنَّهُ أَوْقَعُ فِي النَّفْسِ مِنْ الْجَهْرِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "227" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "La traduction du verset est de nous.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 418 (Shamela 21604, page 417) ; témoins : al-Kharashī et al-ʿAdawī (91/482) ; al-Mawwāq (21611/774) ; ʿUlaysh (21614/487)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-60c",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 60,
+    titre: "Porter un petit enfant sur les mains, sans brancard",
+    titre_ar: "وَرَفْعُ صَغِيرٍ عَلَى أَكُفٍّ",
+    objectif: "Savoir comment porter un petit enfant qui est mort.",
+    matn: "وَرَفْعُ صَغِيرٍ عَلَى أَكُفٍّ",
+    regle_pratique: "Il est recommandé de porter un petit enfant mort sur les mains, jusqu'à la prière et à la tombe, plutôt que sur un brancard.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le mettre sur un brancard paraît déconseillé (al-ʿAdawī) ; cela n'empêche ni la prière ni l'enterrement."
+    },
+    explication: "Un petit enfant se porte dans les bras. On ne sort pas pour lui le grand brancard, نَعْش (naʿch). Al-Dardīr en donne la raison : il y aurait là une forme d'étalage. ʿUlaysh parle aussi d'ostentation, رِيَاء (riyâ'), et du risque de trop afficher son chagrin. Jusqu'à quel âge ? Al-Kharashī ne donne pas de chiffre. « Petit » désigne celui que l'on peut porter à la main sans grande difficulté.",
+    aqwal: [
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Je préfère que l'enfant soit porté sur les mains plutôt que sur une bête ou un brancard ; s'il est mis sur une bête, je n'y vois pas de mal.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ رَفْعُ صَغِيرٍ عَلَى أَكُفٍّ لَا عَلَى نَعْشٍ لِمَا فِيهِ مِنْ التَّفَاخُرِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī précise que l'étalage est un risque général : il ne dit pas que telle famille cherche à se montrer.",
+      "Al-Kharashī aurait placé cette règle plus haut, avec celles du convoi."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Kharashī, al-Mawwāq, ʿUlaysh et at-Tawḍīḥ donnent la même règle. Pour la bête, Ashhab n'y voit pas de mal ; al-Kharashī l'écarte comme le brancard."
+    ],
+    exemple: "Le tout-petit est enveloppé de blanc. Son père le tient contre lui, puis son oncle le relaie un moment. Personne n'a apporté de brancard. Ils marchent ensemble, simplement, jusqu'au cimetière.",
+    erreurs_frequentes: [
+      "Croire que l'enfant est moins honoré parce qu'il est porté sans brancard.",
+      "Chercher un âge précis : le texte regarde seulement si l'on peut le porter sans peine."
+    ],
+    termes: [
+      { ar: "نَعْش", translit: "naʿch", def: "Brancard sur lequel on porte le défunt." },
+      { ar: "رِيَاء", translit: "riyâ'", def: "Ostentation : faire un acte d'adoration pour être vu ou admiré des gens." }
+    ],
+    quiz: [
+      { q: "Comment porte-t-on un petit enfant mort ?", choix: ["Sur les mains", "Sur le grand brancard", "Dans un coffre", "Sur le dos d'une bête, toujours"], bonne: 0, explication: "« وَرَفْعُ صَغِيرٍ عَلَى أَكُفٍّ »." },
+      { q: "Pourquoi éviter le brancard, selon al-Dardīr ?", choix: ["Il est trop lourd", "Il y aurait une forme d'étalage", "Il est réservé aux savants", "Il est impur"], bonne: 1, explication: "« لِمَا فِيهِ مِنْ التَّفَاخُرِ » (al-Dardīr)." },
+      { q: "Qui est « petit » dans cette règle, selon al-Kharashī ?", choix: ["Celui qui a moins d'un an", "Celui qui ne prie pas encore", "Celui qui n'a pas de frère", "Celui que l'on porte à la main sans grande peine"], bonne: 3, explication: "« مَنْ يُمْكِنُ حَمْلُهُ عَلَى الْيَدَيْنِ مِنْ غَيْرِ مَشَقَّةٍ فَادِحَةٍ » (al-Kharashī)." },
+      { q: "Mise en situation : le cimetière est loin et la famille a dû transporter l'enfant sur une bête. Qu'en dit Ashhab ?", choix: ["Il faut revenir et recommencer", "La prière est nulle", "Il n'y voit pas de mal", "Il faut attendre le lendemain"], bonne: 2, explication: "« فَإِنْ حُمِلَ عَلَى الدَّابَّةِ لَمْ أَرَ بَأْسًا » (Ashhab, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "227" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 418 (Shamela 21604, page 417) ; témoins : al-Kharashī et al-ʿAdawī (91/482) ; al-Mawwāq (21611/774) ; ʿUlaysh (21614/487) ; at-Tawḍīḥ (14442/642)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-61",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 61,
+    titre: "L'imam se tient au milieu du corps d'un homme et aux épaules d'une femme, la tête du défunt à sa droite",
+    titre_ar: "وَوُقُوفُ إمَامٍ بِالْوَسَطِ وَمَنْكِبَيْ الْمَرْأَةِ رَأْسُ الْمَيِّتِ عَنْ يَمِينِهِ",
+    objectif: "Savoir où l'imam se place par rapport au défunt.",
+    matn: "وَوُقُوفُ إمَامٍ بِالْوَسَطِ وَمَنْكِبَيْ الْمَرْأَةِ رَأْسُ الْمَيِّتِ عَنْ يَمِينِهِ",
+    regle_pratique: "Pour la prière, il est recommandé que l'imam se tienne au milieu du corps si c'est un homme, à hauteur des épaules si c'est une femme, avec la tête du défunt à sa droite.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "La prière est valable si la tête a été placée du mauvais côté (Saḥnūn et Ibn al-Qāsim, par al-Mawwāq) ou si l'imam s'est mis ailleurs (Ibn Shaʿbān, par al-ʿAdawī)."
+    },
+    explication: "L'imam regarde d'abord s'il s'agit d'un homme ou d'une femme. Un homme : il se met au milieu du corps. Une femme : il se met aux épaules ; une épaule se dit مَنْكِب (mankib). Al-Kharashī explique : ainsi, rien ne vient troubler sa prière. Dans les deux cas, la tête est à sa droite. ʿUlaysh y voit un honneur et un bon présage. Il ne colle pas au brancard ; il laisse un empan, ou une coudée. Une seule exception pour la tête : à Médine, dans la رَوْضَة (rawda), on la met à gauche, du côté de la tombe du Prophète ﷺ, par respect.",
+    aqwal: [
+      { auteur: "Ibn Masʿūd, dans al-Mudawwana (par al-Ḥaṭṭāb)", avis: "Il se tenait au milieu du corps d'un homme et aux épaules d'une femme.", statut: "mashhur" },
+      { auteur: "Mālik, version d'Ibn Ghānim (par al-ʿAdawī)", avis: "On se tient au milieu du corps pour la femme aussi.", statut: "qawl" },
+      { auteur: "Ibn Shaʿbān (par al-ʿAdawī)", avis: "Où que l'imam se place, c'est permis.", statut: "qawl" },
+      { auteur: "Abū ʿUmar (par al-Mawwāq)", avis: "Aucun texte ne fixe de limite ; tout ce qui vient des anciens peut être suivi.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَوُقُوفُ إمَامٍ بِالْوَسَطِ لِلْمَيِّتِ الذَّكَرِ وَمَنْكِبَيْ الْمَرْأَةِ رَأْسُ الْمَيِّتِ عَنْ يَمِينِهِ نَدْبًا إلَّا فِي الرَّوْضَةِ الشَّرِيفَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui prie seul se place comme l'imam ; ceux qui suivent se rangent comme pour toute prière en commun (al-Kharashī).",
+      "Une femme qui prie sur une femme se place où elle veut (al-Kharashī).",
+      "On prie debout ; qui a prié assis sans excuse recommence (Zarrūq, par al-Ḥaṭṭāb). On ne prie pas non plus sur une monture (al-Jawāhir, par al-Ḥaṭṭāb).",
+      "Se placer devant l'imam ou devant le défunt est déconseillé ; al-Ḥaṭṭāb en conclut que la prière reste valable."
+    ],
+    divergences: [
+      "Pour une femme : aux épaules (avis le plus répandu) ou au milieu. Un hadith des deux Ṣaḥīḥ rapporte que le Prophète ﷺ se tint au milieu ; al-ʿAdawī et ʿUlaysh répondent qu'il était préservé de toute distraction.",
+      "L'écart avec le défunt : un empan ou une coudée ; al-ʿAdawī n'y voit pas de grande différence."
+    ],
+    exemple: "On dépose deux défunts l'un après l'autre. Pour M. Slimani, l'imam se place au niveau de la taille. Pour Mme Arfa, il avance de deux pas vers la tête et s'arrête aux épaules. À chaque fois, il vérifie d'un coup d'œil : la tête est à droite.",
+    erreurs_frequentes: [
+      "Refaire la prière parce que la tête était du mauvais côté.",
+      "Se coller au brancard."
+    ],
+    termes: [
+      { ar: "مَنْكِب", translit: "mankib", def: "Épaule : jonction des os du bras et de l'omoplate." },
+      { ar: "الرَّوْضَة", translit: "ar-rawda", def: "Partie de la mosquée de Médine située entre la tombe du Prophète ﷺ et sa chaire." },
+      { ar: "نَعْش", translit: "naʿch", def: "Brancard sur lequel on porte le défunt." }
+    ],
+    quiz: [
+      { q: "Où l'imam se tient-il pour prier sur un homme ?", choix: ["À la tête", "Aux pieds", "À dix pas", "Au milieu du corps"], bonne: 3, explication: "« وَوُقُوفُ إمَامٍ بِالْوَسَطِ »." },
+      { q: "Et pour une femme, selon l'avis mashhūr ?", choix: ["À hauteur des épaules", "Aux pieds", "Aux genoux", "Là où se tient sa famille"], bonne: 0, explication: "« وَعِنْدَ مَنْكِبَيْ الْمَرْأَةِ عَلَى الْمَشْهُورِ » (al-Kharashī)." },
+      { q: "Mise en situation : après le salut, on s'aperçoit que la tête du défunt était à gauche de l'imam. Que fait-on ?", choix: ["On refait la prière aussitôt", "On ajoute deux prosternations", "Rien, la prière est valable", "On attend un autre imam"], bonne: 2, explication: "« صَلَاتُهُمْ مُجْزِئَةٌ عَنْهُمْ » (Saḥnūn et Ibn al-Qāsim, par al-Mawwāq)." },
+      { q: "Dans quel lieu place-t-on la tête à gauche de l'imam ?", choix: ["Dans toute mosquée", "Dans la rawḍa, à Médine", "Au cimetière", "À La Mecque"], bonne: 1, explication: "« إلَّا فِي الرَّوْضَةِ الشَّرِيفَةِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "227-228" },
+    alertes: [
+      "La fiche réunit deux lemmes du « ص », qui porte « وَوُقُوفٌ أَمَامَ الْوَسْطِ » ; al-Dardīr, al-Kharashī et ʿUlaysh lisent « وَوُقُوفُ إمَامٍ بِالْوَسَطِ ».",
+      "Texte : l'accord sur l'écart à laisser vient d'aṭ-Ṭabarī d'après al-Ḥaṭṭāb (569/778), qui le cite par le cadi Abū al-Faḍl ; al-ʿAdawī (91/482) porte « الطَّبَرَانِيُّ » (n° 1422).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 418 (Shamela 21604, page 417) ; témoins : al-Kharashī et al-ʿAdawī (91/482–483) ; al-Mawwāq (21611/774–775) ; ʿUlaysh (21614/487–488) ; at-Tawḍīḥ (14442/657)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-244 */
 ]);

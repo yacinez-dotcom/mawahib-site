@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.42
+/* Données — Glossaire, partie 3 — v2.43
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -206,7 +206,8 @@
    v2.39 : 3 termes de l’unité 240 (sal-01-21-35 à -40) ; « إِيتَار » (déjà défini), « مَفْصِل », « مُرْتَفِع » et les termes déjà définis restent dans les fiches seulement.
    v2.40 : 2 termes de l’unité 241 (sal-01-21-40b à -45) ; « عَصْر » et « خِرْقَة » (déjà définis, autre emploi), « إِفْضَاء », « مُعِين », « غَاسِل » et les termes déjà définis restent dans les fiches seulement.
    v2.41 : 3 termes de l’unité 242 (sal-01-21-46 à -51) ; « تَنْشِيف » (déjà défini, autre emploi), « تَكْفِين » et les termes déjà définis restent dans les fiches seulement.
-   v2.42 : 8 termes de l’unité 243 (sal-01-21-51b à -56) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.42 : 8 termes de l’unité 243 (sal-01-21-51b à -56) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.43 : 4 termes de l’unité 244 (sal-01-21-57 à -61) ; « إِسْرَار » (déjà défini, autre emploi) et les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1055,6 +1056,11 @@ App.data.ajouterTermes([
   { ar: "أُزْرَة", translit: "ouzra", def: "Pagne du linceul : il va des hanches au milieu des jambes, sous la chemise." },
   { ar: "مَرَاقّ", translit: "marâqq", def: "Endroits du corps où la peau est fine, comme les aisselles et le haut des cuisses." },
   { ar: "مُعْتَدَّة", translit: "mouʿtadda", def: "Femme en délai de viduité ; ici, la veuve, qui ne se parfume pas pendant ce délai." },
-  { ar: "تَشْيِيع", translit: "tachyîʿ", def: "Le fait d'accompagner un défunt jusqu'à la prière et à la tombe." }
+  { ar: "تَشْيِيع", translit: "tachyîʿ", def: "Le fait d'accompagner un défunt jusqu'à la prière et à la tombe." },
+  /* Unité 244 */
+  { ar: "نَعْش", translit: "naʿch", def: "Brancard sur lequel on porte le défunt." },
+  { ar: "قُبَّة", translit: "qoubba", def: "Dôme ; ici, armature couverte d'un tissu, posée sur le brancard d'une défunte." },
+  { ar: "رَفْعُ الْيَدَيْنِ", translit: "rafʿou l-yadayn", def: "Le fait de lever les deux mains en disant le takbīr." },
+  { ar: "الرَّوْضَة", translit: "ar-rawda", def: "Partie de la mosquée de Médine située entre la tombe du Prophète ﷺ et sa chaire." }
 /* FIN-GLOSSAIRE */
 ]);
