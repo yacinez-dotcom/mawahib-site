@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.3 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.4 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -16,7 +16,8 @@
    v1.3 : faṣl sal-01-20 (« فَصْلٌ سُنَّ الِاسْتِسْقَاءُ … », la prière pour la pluie), 18 segments : 11 lemmes du « ص » de Mawāhib (t. 2,
           p. 205–207, Shamela 569/755–757), rangés dans l'ordre du matn, et 7 segments absents du « ص », d'après al-Dardīr (t. 1,
           p. 405–407, Shamela 21604/404–406), contrôlés sur al-Kharashī (91/463–466), al-Mawwāq (21611/740–745), ʿUlaysh
-          (21614/463–466) et le Mukhtaṣar seul (11355/70) (unité 228, n° 1342, 1343). */
+          (21614/463–466) et le Mukhtaṣar seul (11355/70) (unité 228, n° 1342, 1343).
+   v1.4 : titre de sal-01-20-11b corrigé : la réserve « وَفِيهِ نَظَرٌ » est d'al-Māzirī, non de Khalīl (unité 231, n° 1355). */
 App.data.completerPlan({
   kutub: [
     {
@@ -160,7 +161,7 @@ App.data.completerPlan({
                 { id: "sal-01-20-10", titre: "Recommandé : donner l'aumône", titre_ar: "وَصَدَقَةٌ" }, /* t. 2, p. 207 */
                 { id: "sal-01-20-10b", titre: "L'imam ne commande ni ce jeûne ni cette aumône, mais le repentir et la réparation des torts", titre_ar: "وَلَا يَأْمُرُ بِهِمَا الْإِمَامُ بَلْ بِتَوْبَةٍ وَرَدِّ تَبِعَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 406–407 */
                 { id: "sal-01-20-11", titre: "Permis : prier des surérogatoires avant et après elle", titre_ar: "وَجَازَ تَنَفُّلٌ قَبْلَهَا وَبَعْدَهَا" }, /* t. 2, p. 207 */
-                { id: "sal-01-20-11b", titre: "Al-Lakhmī a préféré que ceux qui ont de l'eau prient chez eux pour ceux qui en manquent ; Khalīl juge cela discutable", titre_ar: "وَاخْتَارَ إقَامَةَ غَيْرِ الْمُحْتَاجِ بِمَحَلِّهِ لِمُحْتَاجٍ قَالَ وَفِيهِ نَظَرٌ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 407 ; al-Kharashī s'arrête à « لِمُحْتَاجٍ », sans « بِمَحَلِّهِ » ; al-Mawwāq : « وَقَالَ فِيهِ نَظَرٌ » (n° 1343) */
+                { id: "sal-01-20-11b", titre: "Al-Lakhmī a préféré que ceux qui ont de l'eau prient chez eux pour ceux qui en manquent ; al-Māzirī juge cela discutable", titre_ar: "وَاخْتَارَ إقَامَةَ غَيْرِ الْمُحْتَاجِ بِمَحَلِّهِ لِمُحْتَاجٍ قَالَ وَفِيهِ نَظَرٌ" } /* absent du « ص » ; al-Dardīr, t. 1, p. 407 ; al-Kharashī s'arrête à « لِمُحْتَاجٍ », sans « بِمَحَلِّهِ » ; al-Mawwāq : « وَقَالَ فِيهِ نَظَرٌ » (n° 1343) */
               ]
             }
           ]

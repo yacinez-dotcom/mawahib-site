@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 46 — v46.3
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 46 — v46.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-19 (la prière de l'éclipse) ; faṣl sal-01-20 (la prière pour la pluie).
@@ -13,7 +13,10 @@
            al-Mawwāq (21611/740–743), ʿUlaysh (21614/463–464), at-Tawḍīḥ (14442/592–594).
    v46.3 : unité 230 — sal-01-20-07 à -10b, la prière pour la pluie : invocation, manteau retourné, jeûne, aumône, repentir (Mawāhib, t. 2,
            p. 207 ; al-Dardīr / al-Dasūqī, t. 1, p. 406–407) (2026-12-24) ; n° 1351 à 1354 ; témoins : al-Kharashī et al-ʿAdawī
-           (91/465–466), al-Mawwāq (21611/743–745), ʿUlaysh (21614/464–465), at-Tawḍīḥ (14442/592–594). */
+           (91/465–466), al-Mawwāq (21611/743–745), ʿUlaysh (21614/464–465), at-Tawḍīḥ (14442/592–594).
+   v46.4 : unité 231 — sal-01-20-11 et -11b, surérogatoires et prière pour ceux qui manquent d'eau (Mawāhib, t. 2, p. 205 et 207 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 407), et synthèse sal-01-20-syn, fin du faṣl de la prière pour la pluie ; audit de fin de faṣl
+           (2026-12-24) ; n° 1355 à 1357. */
 App.data.ajouterFiches([
   /* Unité 226 — sal-01-19-07 à -14 : la prière de l'éclipse (récitation, longueur, temps, retardataire, fin de l'éclipse) */
   {
@@ -1341,6 +1344,124 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 406–407 (Shamela 21604, pages 405–406) ; témoins : al-Kharashī et al-ʿAdawī (91/466) ; al-Mawwāq (21611/744–745) ; ʿUlaysh (21614/465) ; at-Tawḍīḥ (14442/594)."
     ],
     verification: "verifie"
+  },
+  /* Unité 231 — sal-01-20-11 et -11b : la prière pour la pluie (surérogatoires, prière pour les autres) ; synthèse du faṣl */
+  {
+    id: "sal-01-20-11",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 11,
+    titre: "Permis : prier des surérogatoires avant et après elle",
+    titre_ar: "وَجَازَ تَنَفُّلٌ قَبْلَهَا وَبَعْدَهَا",
+    objectif: "Savoir si l'on peut prier des surérogatoires autour de cette prière.",
+    matn: "وَجَازَ تَنَفُّلٌ قَبْلَهَا وَبَعْدَهَا",
+    regle_pratique: "On peut prier des surérogatoires avant et après la prière pour la pluie, même sur le terrain où on la fait ; c'est une différence avec la prière de la fête.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Ne pas en faire n'a pas de conséquence : c'est une permission."
+    },
+    explication: "Le jour de la fête, si l'on prie en plein air, il est déconseillé de faire une نَافِلَة (nâfila), une prière surérogatoire, avant ou après. Pour la pluie, c'est permis. D'où vient cette différence ? ʿUlaysh rapporte l'explication de Mālik. La fête est un rite propre à son jour et à son lieu : on n'y ajoute rien. La demande de pluie a un autre but. On veut quitter ses fautes, demander pardon et multiplier le bien. Prier davantage lui convient donc très bien.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Pas de mal à prier des surérogatoires avant et après, sur le lieu de prière.", statut: "mashhur" },
+      { auteur: "Ibn Wahb (par at-Tawḍīḥ)", avis: "Il n'est pas de cet avis, ni pour avant ni pour après.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par at-Tawḍīḥ)", avis: "Il suit Ibn Wahb : « وبه أقول ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَلَوْ بِمُصَلًّى بِخِلَافِ الْعِيدِ », même sur le lieu de prière en plein air, contrairement à la fête (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui a manqué la prière pour la pluie la fait s'il le veut, ou la laisse (Mālik, par al-Māzirī, chez al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Concordance sur la règle. Pour celui qui a manqué cette prière : au choix (Mālik, par al-Ḥaṭṭāb) ; recommandée (al-Dasūqī, voir la fiche 01)."
+    ],
+    exemple: "Ilyes arrive sur le terrain vingt minutes avant l'imam. Le soleil est déjà haut. Il fait deux rakʿa surérogatoires en attendant. Son ami s'en étonne : « Pas le jour de la fête ! » C'est vrai pour la fête, mais non pour la pluie.",
+    erreurs_frequentes: [
+      "Appliquer ici la règle de la fête.",
+      "Croire que ces surérogatoires font partie de la prière pour la pluie."
+    ],
+    termes: [
+      { ar: "نَافِلَة", translit: "nâfila", def: "Œuvre surérogatoire ; chez Ibn Rushd et al-Māzirī, troisième rang du recommandé." },
+      { ar: "الْمُصَلَّى", translit: "al-mousallâ", def: "Lieu en plein air où l'on se réunit pour la prière de la fête." }
+    ],
+    quiz: [
+      { q: "Peut-on prier des surérogatoires avant la prière pour la pluie ?", choix: ["Oui, c'est permis", "Non, c'est interdit", "Oui, c'est obligatoire", "Seulement si l'on est imam"], bonne: 0, explication: "« وَجَازَ تَنَفُّلٌ قَبْلَهَا وَبَعْدَهَا »." },
+      { q: "Pour quelle prière est-ce déconseillé sur le lieu de prière en plein air ?", choix: ["La prière pour la pluie", "Le witr", "Aucune", "La prière de la fête"], bonne: 3, explication: "« بِخِلَافِ الْعِيدِ فَيُكْرَهُ بِالْمُصَلَّى » (al-Dardīr)." },
+      { q: "Pourquoi prier davantage convient-il à la demande de pluie ?", choix: ["Parce que cette prière est trop courte", "Parce qu'on y cherche à multiplier le bien", "Parce que l'imam est souvent en retard", "Parce que le sermon est supprimé"], bonne: 1, explication: "« وَالْإِكْثَارُ مِنْ فِعْلِ الْخَيْرِ » (al-Kharashī)." },
+      { q: "Mise en situation : Ilyes arrive en avance sur le terrain, le soleil est haut. Peut-il faire deux rakʿa surérogatoires ?", choix: ["Non, il doit rester debout", "Oui, mais seulement chez lui", "Oui, même sur ce terrain", "Non, sauf le vendredi"], bonne: 2, explication: "« لَا بَأْسَ أَنْ يَتَنَفَّلَ قَبْلَ صَلَاةِ الِاسْتِسْقَاءِ وَبَعْدَهَا فِي الْمُصَلَّى » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "207" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 407 (Shamela 21604, page 406) ; témoins : al-Kharashī (91/466) ; al-Mawwāq (21611/745) ; ʿUlaysh (21614/466) ; at-Tawḍīḥ (14442/594)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-11b",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 11,
+    titre: "Al-Lakhmī a préféré que ceux qui ont de l'eau prient chez eux pour ceux qui en manquent ; al-Māzirī juge cela discutable",
+    titre_ar: "وَاخْتَارَ إقَامَةَ غَيْرِ الْمُحْتَاجِ بِمَحَلِّهِ لِمُحْتَاجٍ قَالَ وَفِيهِ نَظَرٌ",
+    objectif: "Savoir comment aider ceux qui manquent d'eau quand on n'en manque pas soi-même.",
+    matn: "وَاخْتَارَ إقَامَةَ غَيْرِ الْمُحْتَاجِ بِمَحَلِّهِ لِمُحْتَاجٍ قَالَ وَفِيهِ نَظَرٌ",
+    regle_pratique: "Si votre région a assez d'eau et qu'une autre en manque, invoquez Dieu pour elle : c'est recommandé ; faire chez vous, pour elle, la prière pour la pluie est déconseillé selon l'avis retenu.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Ce qui est demandé, c'est l'invocation pour eux (al-Dardīr)."
+    },
+    explication: "C'est le quatrième cas de la fiche 01. Vous vivez dans l'abondance, خِصْب (khisb). Ailleurs, on souffre de la sécheresse. Al-Lakhmī a préféré que vous fassiez, chez vous, la prière pour la pluie à leur intention. Ses raisons sont belles : le Coran demande de s'entraider dans le bien (5, 2), et l'invocation faite pour un frère absent est exaucée. Khalīl rapporte ce choix, puis la réserve d'al-Māzirī : « وَفِيهِ نَظَرٌ », c'est discutable. Pourquoi ? Les premières générations ne l'ont pas fait ; si elles l'avaient fait, on nous l'aurait transmis. Ce que prouvent les textes, c'est le دُعَاء (douʿâ'), l'invocation, et non une prière particulière.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb, al-Kharashī)", avis: "Recommandé : ceux qui ont de l'eau font la prière pour ceux qui en manquent.", statut: "qawl" },
+      { auteur: "Al-Māzirī (par al-Ḥaṭṭāb, at-Tawḍīḥ)", avis: "Discutable : aucune preuve pour la prière ; invoquer Dieu pour eux est recommandé.", statut: "qawl" },
+      { auteur: "Ash-Shāfiʿī, hors de l'école (par al-Kharashī)", avis: "Il est du même avis qu'al-Lakhmī. Ibn aṣ-Ṣabbāgh comprend : s'ils prient avec eux, non chacun chez soi.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَالْوَجْهُ الْكَرَاهَةُ وَإِنَّمَا الْمَطْلُوبُ الدُّعَاءُ لَهُ » : la prière est déconseillée, l'invocation est demandée (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb traite ce cas au début du chapitre : il cite al-Lakhmī, puis la réponse d'al-Māzirī rapportée par Ibn ʿArafa, sans donner sa préférence."
+    ],
+    divergences: [
+      "Et si l'on se rend chez ceux qui manquent d'eau ? Al-Dasūqī : on devient l'un d'eux, et la prière est alors une sunna. Al-ʿAdawī : seulement si l'on vient pour s'y installer ; sinon, la réserve d'al-Māzirī demeure."
+    ],
+    exemple: "Il pleut assez dans la région d'Amina. Elle apprend que des villages d'un autre pays n'ont pas eu de pluie depuis un an. Elle invoque Dieu pour eux après ses prières et envoie un don pour un puits. Elle n'organise pas de prière spéciale.",
+    erreurs_frequentes: [
+      "Ne rien faire, sous prétexte que la prière est déconseillée : l'invocation, elle, est recommandée.",
+      "Attribuer la réserve « وَفِيهِ نَظَرٌ » à Khalīl lui-même."
+    ],
+    termes: [
+      { ar: "خِصْب", translit: "khisb", def: "Abondance : la terre a reçu assez d'eau ; contraire de جَدْب." },
+      { ar: "جَدْب", translit: "jadb", def: "Sécheresse : la terre et les cultures manquent d'eau ; le mot ne se dit pas du besoin des animaux (at-Tawḍīḥ)." },
+      { ar: "دُعَاء", translit: "douʿâ'", def: "Invocation : demande adressée à Allah." }
+    ],
+    quiz: [
+      { q: "Qui dit « وَفِيهِ نَظَرٌ », c'est discutable ?", choix: ["Al-Lakhmī", "Ash-Shāfiʿī", "Ibn al-Qāsim", "Al-Māzirī"], bonne: 3, explication: "« أَيْ الْمَازِرِيُّ » (al-Dasūqī)." },
+      { q: "Mise en situation : Amina a assez d'eau, un village lointain en manque. Que lui est-il recommandé ?", choix: ["Invoquer Dieu pour eux", "Faire deux rakʿa pour la pluie chez elle", "Ne rien faire", "Attendre d'en manquer aussi"], bonne: 0, explication: "« أَمَّا دُعَاؤُهُ لَهُمْ فَمَنْدُوبٌ » (al-Kharashī)." },
+      { q: "Quelle est la raison donnée contre cette prière ?", choix: ["Elle fatigue les fidèles", "Elle est réservée aux voyageurs", "Les premières générations ne l'ont pas faite", "Elle demande un imam savant"], bonne: 2, explication: "« لِأَنَّهُ لَمْ يَفْعَلْهُ السَّلَفُ » (al-Dardīr)." },
+      { q: "Sur quelle idée al-Lakhmī s'appuyait-il ?", choix: ["La peur du manque", "L'entraide dans le bien", "L'accord de tous les savants", "La force de l'habitude"], bonne: 1, explication: "« مِنْ التَّعَاوُنِ عَلَى الْبِرِّ وَالتَّقْوَى » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "205" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib ; al-Ḥaṭṭāb en parle au début du chapitre (t. 2, p. 205).",
+      "Titre du plan corrigé : il disait que Khalīl juge cela discutable ; c'est al-Māzirī, « أَيْ الْمَازِرِيُّ » (al-Dasūqī), et ʿUlaysh dit de même (n° 1355).",
+      "Texte : al-Dasūqī (21604/406) porte « لِمَحَلِّ الْمُخْتَارِ » ; lu « الْمُحْتَاجِ », le lieu de celui qui manque d'eau (n° 1356).",
+      "Texte : at-Tawḍīḥ (14442/592) signale deux leçons chez Ibn al-Ḥājib, « لا لأجلهم » et « لأجلهم » ; le sens est le même, seul change celui que le pronom désigne (n° 1357).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 407 (Shamela 21604, page 406) ; témoins : al-Kharashī et al-ʿAdawī (91/466–467) ; al-Mawwāq (21611/740, 745) ; ʿUlaysh (21614/466) ; at-Tawḍīḥ (14442/592)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-syn",
+    type: "synthese",
+    kitab: "sal", bab: "01", fasl: "20",
+    titre: "La prière pour la pluie",
+    quiz: [
+      { q: "Quand la prière pour la pluie est-elle une sunna ?", choix: ["Chaque année, au printemps", "Dès que l'on veut une meilleure récolte", "Quand l'eau manque pour les cultures ou pour boire", "Quand il pleut trop"], bonne: 2, explication: "Voir la fiche 01." },
+      { q: "Mise en situation : on a prié samedi et rien n'est tombé. Que fait-on ?", choix: ["On prie de nouveau un autre jour", "On ne prie plus jusqu'à l'an prochain", "On prie trois fois le même jour", "On remplace la prière par le jeûne"], bonne: 0, explication: "Voir la fiche 02." },
+      { q: "Dans quelle tenue et à quel moment sort-on ?", choix: ["En habits de fête, le matin", "En habits simples, le soir", "En habits de fête, à midi passé", "En habits simples, le matin"], bonne: 3, explication: "Voir les fiches 03 et 04." },
+      { q: "Qui sort pour cette prière ?", choix: ["Les hommes de plus de soixante ans seulement", "Les hommes, les femmes âgées et les enfants qui comprennent", "Tout le monde, avec les bêtes et les nourrissons", "L'imam et les savants seulement"], bonne: 1, explication: "Voir les fiches 04b et 04c." },
+      { q: "Où et quand l'imam fait-il le sermon ?", choix: ["Au sol, après la prière", "En chaire, avant la prière", "En chaire, après la prière", "Au sol, avant la prière"], bonne: 0, explication: "Voir les fiches 06 et 09c." },
+      { q: "Mise en situation : le second sermon est fini. Quel est l'ordre des gestes de l'imam ?", choix: ["Manteau retourné, invocation, qibla", "Invocation, manteau retourné, qibla", "Qibla, manteau retourné, invocation", "Invocation, qibla, manteau retourné"], bonne: 2, explication: "Voir les fiches 07 et 08." },
+      { q: "Que commande l'imam avant la prière, selon l'avis suivi dans ce cours ?", choix: ["Le jeûne seulement", "Le repentir, la réparation des torts et l'aumône", "Le jeûne et l'aumône, sans le repentir", "Rien : chacun fait ce qu'il veut"], bonne: 1, explication: "Voir la fiche 10b." },
+      { q: "Votre région a assez d'eau, une autre en manque. Que faites-vous ?", choix: ["Vous faites chez vous la prière pour la pluie", "Vous jeûnez trois jours, c'est obligatoire", "Vous attendez qu'on vous le demande", "Vous invoquez Dieu pour elle"], bonne: 3, explication: "Voir la fiche 11b." }
+    ]
   }
-  /* FIN-UNITE-230 */
+  /* FIN-UNITE-231 */
 ]);
