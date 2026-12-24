@@ -1,0 +1,411 @@
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 45 — v45.0
+   Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
+   Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
+   Cette partie : suite du faṣl sal-01-18 (la prière des deux fêtes).
+   v45.0 : unité 220 — sal-01-18-21 à -23c, le takbīr en chemin, le lieu, la manière de prier (Mawāhib, t. 2, p. 195–196 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 399–400) (2026-12-24) ; nouvelle partie : sal-01-p44.js est figé à ≈ 158 Ko ; n° 1316 à 1321 ;
+           témoins : al-Kharashī et al-ʿAdawī (91/456–458), al-Mawwāq (21611/724–725), ʿUlaysh (21614/453–455),
+           at-Tawḍīḥ (14442/579, 583–587). */
+App.data.ajouterFiches([
+  /* Unité 220 — sal-01-18-21 à -23c : la prière des deux fêtes (takbīr en chemin, lieu, manière de prier) */
+  {
+    id: "sal-01-18-21",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 21,
+    titre: "Recommandé : dire le takbīr en chemin, une fois le soleil levé",
+    titre_ar: "وَتَكْبِيرٌ فِيهِ حِينَئِذٍ",
+    objectif: "Savoir quand et comment dire le takbīr en allant à la prière de la fête.",
+    matn: "وَتَكْبِيرٌ فِيهِ حِينَئِذٍ",
+    regle_pratique: "En allant à la prière de l'une ou l'autre fête, une fois le soleil levé, il est recommandé de dire « Allâhou akbar » en chemin, chacun pour soi.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "La fête se prépare en marchant. On dit le takbīr, تَكْبِير (takbîr), en route vers la prière. Il commence quand le soleil se lève. Celui qui est parti plus tôt se tait donc jusque-là : « حَتَّى تَطْلُعَ الشَّمْسُ » (al-Ḥaṭṭāb). Chacun le dit de son côté. Le dire en chœur sur la route est une innovation, بِدْعَة (bidʿa), dit al-Dardīr. Une fois assis sur le lieu de la prière, c'est différent. À Kairouan, deux groupes se répondaient, l'un après l'autre, devant deux grands maîtres, Abū ʿImrān al-Fāsī et Abū Bakr ibn ʿAbd ar-Raḥmān. On les interrogea : « إنَّهُ لَحَسَنٌ », c'est une bonne chose.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "On dit le takbīr en chemin, aux deux fêtes, si l'on part au lever du soleil, et encore sur le lieu de prière.", statut: "non_precise" },
+      { auteur: "Ashhab (ash-Shabībī, par al-Ḥaṭṭāb)", avis: "On le dit dans tous les cas, même avant le lever du soleil.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : en allant prier, après le lever du soleil, « كُلُّ وَاحِدٍ عَلَى حِدَتِهِ لَا جَمَاعَةً » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Quels mots dire ? « Allâhou akbar », trois fois (ʿUlaysh). Ibn Ḥabīb préfère une formule plus longue, avec « lâ ilâha illa-llâh » et la louange ; il n'y a pas de mal à en dire plus ou moins (al-Mawwāq).",
+      "At-Tawḍīḥ, d'après la Mudawwana : on ne le dit plus au retour."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Jamal part à pied au lever du soleil avec ses fils. Chacun dit « Allâhou akbar » à son rythme. Arrivés sur le terrain, ils s'assoient et le disent avec les autres, en attendant l'imam.",
+    erreurs_frequentes: [
+      "Organiser un chœur dans la rue, où tous suivent une seule voix.",
+      "Croire que ce takbīr ne vaut que pour la fête du sacrifice."
+    ],
+    termes: [
+      { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." },
+      { ar: "بِدْعَة", translit: "bidʿa", def: "Innovation : pratique introduite dans la religion sans fondement dans la sunna." },
+      { ar: "الْمُصَلَّى", translit: "al-mousallâ", def: "Lieu en plein air où l'on se réunit pour la prière de la fête." }
+    ],
+    quiz: [
+      { q: "À partir de quand dit-on ce takbīr, selon la règle de Khalīl ?", choix: ["Le coucher du soleil de la veille", "La fin de la prière de la fête", "Le lever du soleil", "Midi"], bonne: 2, explication: "« يَعْنِي عِنْدَ طُلُوعِ الشَّمْسِ » (al-Ḥaṭṭāb)." },
+      { q: "En chemin, comment le dit-on ?", choix: ["Chacun de son côté", "Tous ensemble, d'une seule voix", "Seulement l'imam", "En silence, dans son cœur"], bonne: 0, explication: "« لَا جَمَاعَةً فَبِدْعَةٌ » (al-Dardīr)." },
+      { q: "Qu'ont répondu les deux maîtres de Kairouan sur les deux groupes qui se répondaient ?", choix: ["C'est interdit", "C'est réservé aux enfants", "Il faut recommencer la prière", "C'est une bonne chose"], bonne: 3, explication: "« فَقَالَا إنَّهُ لَحَسَنٌ » (al-Dasūqī)." },
+      { q: "Mise en situation : Jamal habite loin et part avant le lever du soleil. Que fait-il, selon cette règle ?", choix: ["Il dit le takbīr dès sa porte", "Il se tait, puis commence au lever du soleil", "Il ne le dit pas du tout ce jour-là", "Il attend chez lui"], bonne: 1, explication: "« بَلْ يَسْكُتُ حَتَّى تَطْلُعَ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "195" },
+    alertes: [
+      "Texte : al-Dasūqī (21604/398) porte « أَنَّ التَّكْبِيرَ فِي الطَّرِيقِ بِدْعَةٌ » ; il s'agit du takbīr dit en groupe, comme le montre la suite (n° 1316).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 399 (Shamela 21604, page 398) ; témoins : al-Kharashī et al-ʿAdawī (91/456–457) ; al-Mawwāq (21611/724) ; ʿUlaysh (21614/453–454) ; at-Tawḍīḥ (14442/586)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-21b",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 21,
+    titre: "Mais pas avant ; l'avis contraire a été jugé correct",
+    titre_ar: "لَا قَبْلَهُ وَصُحِّحَ خِلَافُهُ",
+    objectif: "Savoir s'il faut attendre le lever du soleil pour ce takbīr, et quel est l'autre avis.",
+    matn: "لَا قَبْلَهُ وَصُحِّحَ خِلَافُهُ",
+    regle_pratique: "Si vous partez avant le lever du soleil, attendez qu'il soit levé pour dire le takbīr ; selon un autre avis de Mālik, que des savants ont jugé meilleur, on peut le dire dès la fin de la prière du subh.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Khalīl donne deux avis en une phrase. Le premier est celui de la Mudawwana, dans son sens apparent : pas de takbīr avant le lever du soleil. Ce takbīr dépend de la prière de la fête ; on ne le dit donc pas avant son heure (al-Dasūqī). On le compare à l'appel à la prière. Puis Khalīl ajoute : « وَصُحِّحَ خِلَافُهُ », l'avis contraire a été jugé correct. Il vient de Mālik lui aussi, dans al-Mabsūṭ. Ibn ʿAbd al-Salām le préfère, surtout pour la fête du sacrifice : on ressemble ainsi aux pèlerins qui invoquent Dieu à al-Mashʿar al-ḥarām.",
+    aqwal: [
+      { auteur: "Mudawwana, comme la comprend al-Lakhmī (Ibn ʿArafa, par al-Ḥaṭṭāb)", avis: "À partir du lever du soleil.", statut: "non_precise" },
+      { auteur: "Mālik (al-Majmūʿa, par al-Mawwāq)", avis: "Partir avant ne pose pas de problème, mais on ne dit pas le takbīr avant le lever du soleil.", statut: "non_precise" },
+      { auteur: "Mālik (al-Mabsūṭ, par al-Ḥaṭṭāb)", avis: "Dès la fin de la prière du subh ; Ibn ʿAbd al-Salām : c'est le meilleur avis.", statut: "rajih" },
+      { auteur: "Ibn Ḥabīb (Ibn ʿArafa, par al-Ḥaṭṭāb)", avis: "À partir de la clarté de l'aube.", statut: "qawl" },
+      { auteur: "Ibn Maslama (Ibn ʿArafa, par al-Ḥaṭṭāb)", avis: "À l'heure où l'on estime que l'imam part.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « لَا قَبْلَهُ », qui est le sens apparent de la Mudawwana (al-Dasūqī) ; al-Dardīr et al-Dasūqī rapportent aussi l'avis jugé correct, sans trancher entre les deux.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb explique la phrase de Khalīl : « l'avis contraire » est celui d'al-Mabsūṭ. At-Tawḍīḥ n'en précisait pas le début ; on le connaît par Ibn ʿArafa : la fin de la prière du subh."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh exposent les deux mêmes avis."
+    ],
+    exemple: "Le matin du sacrifice, Karima part juste après le subh, car elle habite loin. Elle attend le lever du soleil pour dire le takbīr. Son mari suit l'autre avis et le dit dès la sortie de la maison. Tous deux s'appuient sur une parole de Mālik.",
+    erreurs_frequentes: [
+      "Croire que l'avis contraire est rejeté : Khalīl signale lui-même qu'on l'a jugé correct.",
+      "Commencer ce takbīr avant même la prière du subh."
+    ],
+    termes: [
+      { ar: "إِسْفَار", translit: "isfâr", def: "Clarté de l'aube, quand le jour commence à paraître." },
+      { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." },
+      { ar: "الْمَشْعَرُ الْحَرَامُ", translit: "al-machʿarou l-harâm", def: "Lieu de Mouzdalifa où le pèlerin fait halte le matin du jour du sacrifice." }
+    ],
+    quiz: [
+      { q: "D'après le sens apparent de la Mudawwana, dit-on ce takbīr avant le lever du soleil ?", choix: ["Non", "Oui, dès le milieu de la nuit", "Oui, dès le subh", "Oui, mais à voix basse"], bonne: 0, explication: "« هَذَا هُوَ ظَاهِرُ الْمُدَوَّنَةِ » (al-Dasūqī)." },
+      { q: "Quand commence-t-il, selon l'avis d'al-Mabsūṭ ?", choix: ["À l'appel du subh", "Après la prière de la fête", "Après la prière du subh", "À midi"], bonne: 2, explication: "« بَعْدَ صَلَاةِ الصُّبْحِ » (al-Dasūqī)." },
+      { q: "Qui a jugé cet avis meilleur ?", choix: ["Ashhab", "Ibn ʿAbd al-Salām", "Ibn Yūnus", "Ibn Shās"], bonne: 1, explication: "« وَأَنَّ ابْنَ عَبْدِ السَّلَامِ قَالَ: هُوَ الْأَوْلَى » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le mari de Karima dit le takbīr dès la sortie de la maison, après le subh. Est-il hors de l'école ?", choix: ["Oui, personne ne l'a dit", "Oui, c'est un péché", "Oui, sauf s'il est imam", "Non, c'est aussi un avis de Mālik"], bonne: 3, explication: "« قَوْلًا لِمَالِكٍ أَنَّهُ يُكَبِّرُ قَبْلَ طُلُوعِ الشَّمْسِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "399" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; `ref` sur al-Dardīr. Al-Ḥaṭṭāb l'explique sous le lemme précédent (t. 2, p. 195 ; 569/745).",
+      "Statut : « rajih » traduit le jugement d'Ibn ʿAbd al-Salām (« هُوَ الْأَوْلَى »), non un accord de l'école.",
+      "Texte : Mawāhib porte « اللَّخْمِيُّ عَنْهُمَا » ; lu « لِلَّخْمِيِّ عَنْهَا », d'après la Mudawwana, avec al-Dasūqī et ʿUlaysh (n° 1317). ʿUlaysh nomme « ابْنِ سَلَمَةَ » ; lu Ibn Maslama avec Mawāhib et al-Dasūqī (n° 1318).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 399 (Shamela 21604, page 398) ; témoins : al-Kharashī et al-ʿAdawī (91/456–457) ; al-Mawwāq (21611/724) ; ʿUlaysh (21614/453–454) ; at-Tawḍīḥ (14442/586)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-22",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 22,
+    titre: "Le dire à voix haute",
+    titre_ar: "وَجَهْرٌ بِهِ",
+    objectif: "Savoir à quel volume dire ce takbīr.",
+    matn: "وَجَهْرٌ بِهِ",
+    regle_pratique: "Il est recommandé de dire ce takbīr à voix haute, de façon à s'entendre et à être entendu de son voisin, ou un peu plus ; la femme le dit de façon à s'entendre elle-même seulement.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Crier jusqu'à s'abîmer la voix est une innovation : « حَتَّى يَعْقِرَهُ فَإِنَّهُ بِدْعَةٌ » (al-Dardīr)."
+    },
+    explication: "جَهْر (jahr) veut dire « à voix haute ». On montre ainsi un signe visible de la religion (al-Kharashī). Mais il y a une mesure. Le Madkhal, que cite al-Ḥaṭṭāb, met en garde : hurler fait perdre la dignité et le calme qui conviennent. Il critique aussi une habitude de son temps. Les muezzins criaient le takbīr, et les gens les écoutaient sans rien dire, comme si cela ne concernait qu'eux. Or il est demandé à tous : imam, fidèle, muezzin ou autre.",
+    aqwal: [
+      { auteur: "Mudawwana (par al-Ḥaṭṭāb)", avis: "Il se fait entendre de lui-même et de celui qui est à côté de lui.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "De même, et au-dessus de cela ; il y joint « lâ ilâha illa-llâh » et la louange.", statut: "non_precise" },
+      { auteur: "Al-Madkhal (par al-Ḥaṭṭāb)", avis: "De même, ou un peu plus, sans forcer sa voix.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بِحَيْثُ يُسْمِعُ نَفْسَهُ وَمَنْ يَلِيهِ وَفَوْقَ ذَلِكَ قَلِيلًا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Madkhal, par al-Ḥaṭṭāb : marcher tous sur une seule voix est une innovation ; chacun dit le takbīr pour lui-même."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Kharashī, al-ʿAdawī et ʿUlaysh donnent la même mesure."
+    ],
+    exemple: "Sur le chemin, Hassan dit « Allâhou akbar » assez fort pour que son voisin l'entende. Un jeune homme hurle à en perdre la voix ; Hassan lui conseille de baisser. Sa fille le dit pour elle-même, sans être entendue.",
+    erreurs_frequentes: [
+      "Écouter le muezzin ou un haut-parleur sans rien dire soi-même.",
+      "Crier le plus fort possible en pensant gagner plus de mérite."
+    ],
+    termes: [
+      { ar: "جَهْر", translit: "jahr", def: "Dire à voix haute ; ainsi la iqāma faite pour un groupe." },
+      { ar: "بِدْعَة", translit: "bidʿa", def: "Innovation : pratique introduite dans la religion sans fondement dans la sunna." }
+    ],
+    quiz: [
+      { q: "Jusqu'où porte la voix, pour ce takbīr ?", choix: ["Jusqu'au bout de la rue", "Jusqu'au voisin, ou un peu plus", "Jusqu'à soi seulement, pour tous", "Aussi loin que possible"], bonne: 1, explication: "« يُسْمِعُ نَفْسَهُ وَمَنْ يَلِيهِ » (Mudawwana)." },
+      { q: "Et pour une femme ?", choix: ["Elle le dit aussi fort que l'imam", "Elle ne le dit pas", "Elle le dit plus fort en groupe", "Elle s'entend elle-même, sans plus"], bonne: 3, explication: "« فَإِنَّ الْمَرْأَةَ تُسْمِعُ نَفْسَهَا لَيْسَ إلَّا »." },
+      { q: "Mise en situation : un fidèle écoute le takbīr du muezzin et se tait, pensant que cela suffit. Que lui répond al-Madkhal ?", choix: ["Ce takbīr est demandé à tous", "Il a raison", "Seul l'imam doit répondre", "Il doit attendre le sermon"], bonne: 0, explication: "« فَإِنَّ التَّكْبِيرَ مَشْرُوعٌ فِي حَقِّهِمْ أَجْمَعِينَ »." },
+      { q: "Pourquoi ne pas hurler ?", choix: ["On fatigue l'imam", "On réveille les voisins", "On y perd le calme et la dignité", "On perd le compte"], bonne: 2, explication: "« يُخْرِجُ عَنْ حَدِّ السَّمْتِ وَالْوَقَارِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "195" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 399 (Shamela 21604, page 398) ; témoins : al-Kharashī et al-ʿAdawī (91/457) ; al-Mawwāq (21611/724) ; ʿUlaysh (21614/454) ; at-Tawḍīḥ (14442/586)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-22b",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 22,
+    titre: "Jusqu'à l'arrivée de l'imam, ou jusqu'au début de la prière ? Deux interprétations",
+    titre_ar: "وَهَلْ لِمَجِيءِ الْإِمَامِ أَوْ لِقِيَامِهِ لِلصَّلَاةِ تَأْوِيلَانِ",
+    objectif: "Savoir jusqu'à quand dire ce takbīr sur le lieu de la prière.",
+    matn: "وَهَلْ لِمَجِيءِ الْإِمَامِ أَوْ لِقِيَامِهِ لِلصَّلَاةِ تَأْوِيلَانِ",
+    regle_pratique: "Une fois sur place, on continue de dire le takbīr en attendant l'imam ; on s'arrête quand il arrive ou, selon une autre lecture, quand il prend sa place pour prier.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "La Mudawwana dit : « فَإِذَا خَرَجَ الْإِمَامُ قَطَعَ », quand l'imam sort, on s'arrête. Mais « sort » vers où ? تَأْوِيلَانِ (ta'wîlâni), deux lectures. Ibn Yūnus comprend : dès qu'il arrive sur le lieu où les gens sont réunis et qu'on le voit. Al-Lakhmī comprend : quand il se lève pour la prière. Que veut dire au juste cette seconde limite ? Al-Ujhūrī dit : quand il entre vraiment en prière. Al-ʿAdawī corrige : quand il gagne sa place, comme le mihrâb, même s'il n'a pas encore commencé. C'est ce qui s'accorde avec les textes.",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Dasūqī, al-Kharashī)", avis: "Jusqu'à l'arrivée de l'imam sur le lieu de la prière.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Dasūqī, al-Kharashī)", avis: "Jusqu'à ce qu'il se lève pour la prière.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : deux lectures, sans préférence indiquée (al-Dardīr) ; elles valent pour l'imam comme pour les autres (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Lakhmī, par al-Mawwāq : il trouve bon de continuer même après l'arrivée de l'imam, jusqu'à ce qu'il commence la prière."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment dans les pages lues. Al-Dardīr explique la seconde limite par l'entrée de l'imam en prière ; al-Dasūqī, d'après al-ʿAdawī, par son arrivée à sa place."
+    ],
+    exemple: "Sur le terrain, les fidèles disent le takbīr. L'imam apparaît au bout des rangs. Certains s'arrêtent aussitôt. D'autres continuent jusqu'à ce qu'il soit à sa place, devant le premier rang. Les deux lectures existent.",
+    erreurs_frequentes: [
+      "Continuer pendant que l'imam prie.",
+      "Reprocher à quelqu'un de s'être arrêté dès l'arrivée de l'imam."
+    ],
+    termes: [
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." },
+      { ar: "الْمُصَلَّى", translit: "al-mousallâ", def: "Lieu en plein air où l'on se réunit pour la prière de la fête." }
+    ],
+    quiz: [
+      { q: "D'où viennent ces deux lectures ?", choix: ["D'un verset du Coran", "D'un désaccord entre deux imams de Médine", "D'une erreur de copie", "D'une phrase de la Mudawwana"], bonne: 3, explication: "« فَإِذَا خَرَجَ الْإِمَامُ قَطَعَ » (Mudawwana, par al-Mawwāq)." },
+      { q: "Selon Ibn Yūnus, quand s'arrête-t-on ?", choix: ["Au salut de l'imam", "À l'arrivée de l'imam", "À la fin du sermon", "Au retour chez soi"], bonne: 1, explication: "« لِمَجِيءِ الْإِمَامِ … وَهُوَ فَهْمُ ابْنِ يُونُسَ » (al-Kharashī)." },
+      { q: "Selon al-ʿAdawī, que veut dire « quand il se lève pour la prière » ?", choix: ["Quand il a fini la Fâtiḥa", "Quand il quitte sa maison", "Quand il gagne sa place", "Quand il monte en chaire"], bonne: 2, explication: "« دُخُولُهُ فِي مَحَلِّ صَلَاتِهِ الْخَاصِّ بِهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : l'imam vient d'arriver au bord du terrain. Un fidèle continue le takbīr. Quelle lecture suit-il ?", choix: ["Celle d'al-Lakhmī", "Celle d'Ibn Yūnus", "Aucune : il se trompe", "Celle d'Ashhab"], bonne: 0, explication: "« وَبَعْدَ أَنْ يَأْتِيَ الْإِمَامُ » (al-Lakhmī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "399" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 399 (Shamela 21604, page 398) ; témoins : al-Kharashī et al-ʿAdawī (91/457) ; al-Mawwāq (21611/724–725) ; ʿUlaysh (21614/454) ; at-Tawḍīḥ (14442/586–587)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-22c",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 22,
+    titre: "L'imam sacrifie sa bête sur le lieu de la prière",
+    titre_ar: "وَنَحْرُهُ أُضْحِيَّتَهُ بِالْمُصَلَّى",
+    objectif: "Savoir où l'imam sacrifie sa bête, et ce qu'il en est des autres.",
+    matn: "وَنَحْرُهُ أُضْحِيَّتَهُ بِالْمُصَلَّى",
+    regle_pratique: "Dans une grande ville, il est recommandé à l'imam d'amener sa bête et de la sacrifier sur le lieu de la prière, après son sermon ; les autres peuvent le faire aussi, après lui.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Pourquoi l'imam sacrifie-t-il devant tout le monde ? Pour que les gens le sachent : « لِيَعْلَمَ النَّاسُ نَحْرَهُ » (al-Dardīr). Dans un village, tout le monde l'apprend de toute façon ; on ne le lui demande donc pas. La grande ville est celle où les habitants ne sauraient pas qu'il a sacrifié (al-Dasūqī). Et les autres ? La Mudawwana dit que sacrifier là après l'imam « جَازَ وَكَانَ صَوَابًا », est permis et juste ; Ibn ʿUmar le faisait.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Kharashī et al-Mawwāq)", avis: "Il recommande à l'imam de sortir sa bête et de la sacrifier sur le lieu de la prière, une fois son sermon fini.", statut: "non_precise" },
+      { auteur: "Al-ʿAdawī (par al-Dasūqī)", avis: "C'est recommandé à l'imam et aux autres, mais plus fortement à l'imam.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ لِلْإِمَامِ نَحْرُهُ أُضْحِيَّتَهُ بِالْمُصَلَّى » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour les autres, al-Dardīr dit que c'est permis, non recommandé. Al-Dasūqī le corrige d'après al-ʿAdawī : ils en ont une récompense, moins grande que celle de l'imam."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment dans les pages lues. Al-Dardīr et al-Dasūqī diffèrent sur le cas des autres fidèles."
+    ],
+    exemple: "Dans une grande ville où l'on a prévu un endroit pour cela, l'imam finit son sermon et sacrifie son mouton devant les fidèles. Murad, qui a amené le sien, le sacrifie à son tour, après lui.",
+    erreurs_frequentes: [
+      "Sacrifier sur place avant l'imam.",
+      "Croire que le sacrifice fait ailleurs n'est pas valable : il s'agit d'une recommandation."
+    ],
+    termes: [
+      { ar: "أُضْحِيَّة", translit: "oudhiyya", def: "Bête sacrifiée le jour de la fête du sacrifice." },
+      { ar: "نَحْر", translit: "nahr", def: "Saignée au haut de la poitrine (pour le chameau notamment)." },
+      { ar: "الْمُصَلَّى", translit: "al-mousallâ", def: "Lieu en plein air où l'on se réunit pour la prière de la fête." }
+    ],
+    quiz: [
+      { q: "À qui recommande-t-on d'abord de sacrifier sur le lieu de la prière ?", choix: ["Aux voyageurs", "À l'imam", "À celui qui n'a pas prié", "Au plus âgé"], bonne: 1, explication: "« وَنُدِبَ لِلْإِمَامِ »." },
+      { q: "Dans quel but ?", choix: ["Que les gens sachent qu'il a sacrifié", "Que la viande soit partagée plus vite", "Que la prière soit valable", "Que l'on finisse avant midi"], bonne: 0, explication: "« لِيَعْلَمَ النَّاسُ نَحْرَهُ »." },
+      { q: "Pourquoi ne le demande-t-on pas dans un petit village ?", choix: ["On n'y sacrifie pas", "Il n'y a pas d'imam", "La fête n'y a pas lieu", "Tout le monde le sait déjà"], bonne: 3, explication: "« لِأَنَّ النَّاسَ يَعْلَمُونَ ذَبْحَهُ » (al-Dardīr)." },
+      { q: "Mise en situation : Murad veut sacrifier sur le lieu de la prière. À quel moment peut-il le faire ?", choix: ["Avant la prière", "Pendant le sermon", "Après le sacrifice de l'imam", "Avant l'imam, s'il est pressé"], bonne: 2, explication: "« بَعْدَ ذَبْحِ الْإِمَامِ جَازَ وَكَانَ صَوَابًا » (Mudawwana)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "399" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Texte : al-Dasūqī (21604/398) porte « وَقَدْ فَعَلَهُ عُمَرُ » ; lu « ابْنُ عُمَرَ » avec al-Kharashī et al-Mawwāq (n° 1319).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 399 (Shamela 21604, page 398) ; témoins : al-Kharashī et al-ʿAdawī (91/457) ; al-Mawwāq (21611/725) ; ʿUlaysh (21614/454)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-23",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 23,
+    titre: "Prier en plein air, sauf à La Mecque",
+    titre_ar: "وَإِيقَاعُهَا بِهِ إلَّا بِمَكَّةَ",
+    objectif: "Savoir où faire la prière de la fête.",
+    matn: "وَإِيقَاعُهَا بِهِ إلَّا بِمَكَّةَ",
+    regle_pratique: "Il est recommandé de faire la prière de la fête en plein air, et non à la mosquée, sauf à La Mecque ou s'il y a une raison, comme la pluie.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "La faire à la mosquée sans raison est une innovation déconseillée : « بِدْعَةٌ أَيْ مَكْرُوهَةٌ » (al-Dasūqī)."
+    },
+    explication: "الْمُصَلَّى (al-mousallâ), c'est un espace ouvert, sans construction. Al-Ḥaṭṭāb insiste : si l'on y a construit un bâtiment, on prie à côté, dehors. Le Prophète ﷺ et ses successeurs n'ont pas fait cette prière à la mosquée. Il y faisait venir les femmes, même celles qui avaient leurs règles, pour qu'elles prennent part au bien. Et l'espace évite la bousculade aux portes. À La Mecque, on prie à la mosquée, car on y voit la Kaʿba, et la regarder est une adoration que l'on ne trouve nulle part ailleurs (al-Dardīr). Quand il pleut, qu'il y a de la boue ou que l'on craint les voleurs, la mosquée n'est plus déconseillée (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Mālik (al-Māzarī, par al-Mawwāq)", avis: "Sortir prier en plein air est la sunna, sauf pour les gens de La Mecque, qui prient à la mosquée.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "S'il pleut ou s'il y a de la boue, pas de mal à prier à la mosquée.", statut: "non_precise" },
+      { auteur: "At-Tafrīʿ (par al-Mawwāq)", avis: "Pas de mal à prier à la mosquée pour ceux qui n'ont pas de lieu en plein air.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : elle est recommandée « بِالْمُصَلَّى أَيْ الصَّحْرَاءِ », sauf à La Mecque (al-Dardīr) ; même à Médine (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Mālik : on ne fait pas cette prière en deux endroits d'une même ville ; c'est-à-dire, explique Sanad, avec un sermon dans chacun (al-Ḥaṭṭāb).",
+      "La chaire : al-Madkhal et ash-Shāmil veulent que l'imam fasse son sermon à même le sol. Ibn Bashīr accepte une chaire pour les deux fêtes, comme le fit ʿUthmān."
+    ],
+    divergences: [
+      "Concordance sur la règle. At-Tawḍīḥ discute la raison donnée pour La Mecque : le mérite du lieu et la certitude de la qibla se trouvent aussi à Médine, où l'on sort pourtant. Al-Kharashī écarte lui aussi ces deux raisons : on reste à la mosquée pour voir la Kaʿba ; al-Dardīr donne la même raison."
+    ],
+    exemple: "La commune prête un grand pré pour la prière de la fête. Les fidèles y prient en plein air. L'année suivante, il pleut à verse : ils prient à la mosquée, sans que cela soit déconseillé.",
+    erreurs_frequentes: [
+      "Croire que la mosquée est toujours préférable, comme pour les cinq prières.",
+      "Refuser d'aller à la mosquée alors qu'il pleut à verse."
+    ],
+    termes: [
+      { ar: "الْمُصَلَّى", translit: "al-mousallâ", def: "Lieu en plein air où l'on se réunit pour la prière de la fête." },
+      { ar: "بِدْعَة", translit: "bidʿa", def: "Innovation : pratique introduite dans la religion sans fondement dans la sunna." }
+    ],
+    quiz: [
+      { q: "Où est-il recommandé de faire la prière de la fête ?", choix: ["En plein air", "Dans la plus grande mosquée", "Chacun chez soi", "Dans une salle couverte"], bonne: 0, explication: "« وَالْمُرَادُ بِهِ الْفَضَاءُ وَالصَّحْرَاءُ » (al-Ḥaṭṭāb)." },
+      { q: "Quelle ville fait exception ?", choix: ["Médine", "Jérusalem", "Kairouan", "La Mecque"], bonne: 3, explication: "« إلَّا بِمَكَّةَ »." },
+      { q: "Pour quelle raison, d'après al-Dardīr ?", choix: ["Il y fait trop chaud", "On y voit la Kaʿba", "Il n'y a pas d'espace ouvert", "La mosquée y est plus grande"], bonne: 1, explication: "« لِمَا فِيهِ مِنْ مُشَاهَدَةِ الْبَيْتِ »." },
+      { q: "Mise en situation : il pleut à verse le matin de la fête. Peut-on prier à la mosquée ?", choix: ["Non, on annule la prière", "Non, on attend le lendemain", "Oui, sans que cela soit déconseillé", "Oui, mais sans sermon"], bonne: 2, explication: "« فَلَا كَرَاهَةَ فِيهِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "195-196" },
+    alertes: [
+      "Le « ص » s'arrête à « بِهِ » ; « إلَّا بِمَكَّةَ » est complété d'après al-Dardīr. Al-Ḥaṭṭāb ne parle pas de La Mecque sous ce lemme.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 399–400 (Shamela 21604, pages 398–399) ; témoins : al-Kharashī et al-ʿAdawī (91/457) ; al-Mawwāq (21611/725) ; ʿUlaysh (21614/454) ; at-Tawḍīḥ (14442/584)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-23b",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 23,
+    titre: "Lever les mains au premier takbīr seulement",
+    titre_ar: "وَرَفْعُ يَدَيْهِ فِي أُولَاهُ فَقَطْ",
+    objectif: "Savoir quand lever les mains dans la prière de la fête.",
+    matn: "وَرَفْعُ يَدَيْهِ فِي أُولَاهُ فَقَطْ",
+    regle_pratique: "Dans la prière de la fête, il est recommandé de lever les mains au takbīr d'entrée seulement ; on ne les lève pas aux autres takbīr.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Les lever aux autres takbīr est déconseillé, ou contraire à ce qui vaut mieux : « مَكْرُوهٌ أَوْ خِلَافُ الْأَوْلَى » (al-Dardīr)."
+    },
+    explication: "La prière de la fête compte beaucoup de takbīr. Lève-t-on les mains à chacun ? Non : au premier seulement, تَكْبِيرَةُ الْإِحْرَامِ (takbîratou l-ihrâm), comme dans toute prière. C'est l'avis de la Mudawwana, et le plus répandu. Khalīl écrit « فِي أُولَاهُ », « au premier d'entre eux ». Al-Dasūqī précise : le premier de tous les takbīr de cette prière, celui d'entrée, et non le premier des takbīr ajoutés.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq) ; avis répandu (at-Tawḍīḥ)", avis: "Il ne lève les mains qu'au premier takbīr.", statut: "mashhur" },
+      { auteur: "Transmis par Muṭarrif (par at-Tawḍīḥ)", avis: "Il les lève à tous les takbīr.", statut: "qawl" },
+      { auteur: "Mālik (al-Majmūʿa, par at-Tawḍīḥ)", avis: "Les lever à chaque takbīr n'est pas une sunna, mais il n'y a pas de mal à le faire.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « أُولَى التَّكْبِيرِ وَهِيَ تَكْبِيرَةُ الْإِحْرَامِ فَقَطْ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "At-Tawḍīḥ : la divergence est la même que pour la prière funéraire."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment dans les pages lues ; al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Anissa lève les mains en entrant en prière. Aux six takbīr qui suivent, elle ne les lève pas. Sa voisine les lève à chaque fois : elle suit un autre avis, transmis de Mālik lui aussi.",
+    erreurs_frequentes: [
+      "Lever les mains au premier takbīr ajouté en croyant que c'est lui « le premier ».",
+      "Penser que la prière est nulle si l'on a levé les mains à chaque takbīr."
+    ],
+    termes: [
+      { ar: "تَكْبِيرَةُ الْإِحْرَامِ", translit: "takbîratou l-ihrâm", def: "La takbīr qui fait entrer en prière." }
+    ],
+    quiz: [
+      { q: "Combien de fois lève-t-on les mains, selon l'avis répandu ?", choix: ["Sept fois", "Douze fois", "Jamais", "Une fois"], bonne: 3, explication: "« فِي أُولَاهُ فَقَطْ »." },
+      { q: "Quel est ce « premier » takbīr dont parle Khalīl ?", choix: ["Le premier takbīr dit après celui d'entrée", "Celui de l'inclinaison", "Le takbīr d'entrée en prière", "Celui de la seconde rakʿa"], bonne: 2, explication: "« فَأُولَاهُ تَكْبِيرَةُ الْإِحْرَامِ حَقِيقَةً » (al-Dasūqī)." },
+      { q: "Mise en situation : Anissa vient d'entrer en prière. L'imam dit le second takbīr. Que fait-elle de ses mains, selon l'avis répandu ?", choix: ["Elle ne les lève pas", "Elle les lève encore", "Elle en lève une seule", "Elle les lève un takbīr sur deux"], bonne: 0, explication: "« لَا يَرْفَعُ يَدَيْهِ فِي صَلَاةِ الْعِيدِ إلَّا فِي التَّكْبِيرَةِ الْأُولَى » (Mudawwana)." },
+      { q: "Qui a transmis de Mālik que l'on lève les mains à tous les takbīr ?", choix: ["Ibn Yūnus", "Muṭarrif", "Al-Lakhmī", "Ibn Ḥabīb"], bonne: 1, explication: "« وَرَوَى مُطَرِّفٌ فِي الْجَمِيعِ » (at-Tawḍīḥ)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "400" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Texte : al-Dardīr (21604/399) porte « تَكْبِيرُهُ الْإِحْرَامِ » ; lu « تَكْبِيرَةُ الْإِحْرَامِ » avec al-Dasūqī et ʿUlaysh (n° 1321).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 400 (Shamela 21604, page 399) ; témoins : al-Kharashī et al-ʿAdawī (91/457–458) ; al-Mawwāq (21611/725) ; ʿUlaysh (21614/454–455) ; at-Tawḍīḥ (14442/579)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-23c",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 23,
+    titre: "Réciter des sourates comme al-Aʿlā et ash-Shams",
+    titre_ar: "وَقِرَاءَتُهَا بِكَسَبِّحْ وَالشَّمْسِ",
+    objectif: "Savoir quelles sourates réciter dans la prière de la fête.",
+    matn: "وَقِرَاءَتُهَا بِكَسَبِّحْ وَالشَّمْسِ",
+    regle_pratique: "Après la Fâtiḥa, il est recommandé de réciter à voix haute des sourates de la longueur d'al-Aʿlā (87) dans la première rakʿa et d'ash-Shams (91) dans la seconde.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Khalīl écrit « بِكَسَبِّحْ », « avec des sourates comme Sabbiḥ ». Le petit mot « comme » compte : ces deux sourates sont des exemples. D'autres de même longueur conviennent. La récitation se fait à voix haute (Mudawwana, par Ibn ʿArafa). At-Tawḍīḥ rapporte que le Prophète ﷺ récitait aux deux fêtes al-Aʿlā et al-Ghāshiya. Il cite aussi un hadith en faveur de l'avis d'Ibn Ḥabīb, avec deux sourates plus longues.",
+    aqwal: [
+      { auteur: "Mudawwana (Ibn ʿArafa, par al-Mawwāq)", avis: "Al-Aʿlā, ash-Shams et d'autres semblables, à voix haute.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par at-Tawḍīḥ)", avis: "Qāf et Iqtarabat (al-Qamar).", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Aʿlā dans la première, ash-Shams dans la seconde (al-Dardīr), et ce qui leur ressemble (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "At-Tawḍīḥ : la formule « des sourates comme celles-ci » est la meilleure, car c'est ce que dit la Mudawwana."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment dans les pages lues. Quelle longueur, au juste ? Al-Dasūqī et ʿUlaysh parlent de وَسَطُ الْمُفَصَّلِ, les sourates moyennes de la fin du Coran ; al-Kharashī, des courtes."
+    ],
+    exemple: "L'imam du quartier récite al-Aʿlā dans la première rakʿa et al-Ghāshiya dans la seconde. Un fidèle s'étonne de ne pas entendre ash-Shams. L'imam lui répond que d'autres sourates semblables conviennent.",
+    erreurs_frequentes: [
+      "Croire que la prière exige ces deux sourates et pas d'autres.",
+      "Réciter à voix basse parce qu'il fait jour."
+    ],
+    termes: [
+      { ar: "الْفَاتِحَة", translit: "al-fâtiḥa", def: "La sourate d'ouverture du Coran, récitée à chaque prière." },
+      { ar: "جَهْر", translit: "jahr", def: "Dire à voix haute ; ainsi la iqāma faite pour un groupe." },
+      { ar: "وَسَطُ الْمُفَصَّلِ", translit: "wasaṭou l-moufaṣṣal", def: "Les sourates moyennes du moufaṣṣal : de ʿAbasa jusqu'avant aḍ-Ḍuḥā." }
+    ],
+    quiz: [
+      { q: "Quelle sourate al-Dardīr cite-t-il pour la première rakʿa ?", choix: ["Yā-Sīn", "Al-Baqara", "Al-Aʿlā", "Al-Ikhlāṣ"], bonne: 2, explication: "« بِكَسَبِّحْ فِي الْأُولَى »." },
+      { q: "L'imam récite-t-il à voix haute ou à voix basse ?", choix: ["À voix basse", "À voix haute", "À voix basse dans la seconde rakʿa", "Comme il veut, sans préférence"], bonne: 1, explication: "« قِرَاءَتُهَا جَهْرًا » (Ibn ʿArafa)." },
+      { q: "Mise en situation : l'imam a choisi al-Ghāshiya au lieu d'ash-Shams. A-t-il manqué la recommandation ?", choix: ["Oui, il doit refaire la prière", "Oui, il doit se prosterner", "Oui, sauf s'il l'a oubliée", "Non, une sourate semblable convient"], bonne: 3, explication: "« وَمَا شَابَهَهُمَا » (al-Dasūqī)." },
+      { q: "Quelles sourates Ibn Ḥabīb retient-il ?", choix: ["Qāf et al-Qamar", "Al-Falaq et an-Nās", "Al-Kahf et Maryam", "Al-Jumuʿa et al-Munāfiqūn"], bonne: 0, explication: "« بِقَافْ وَاقْتَرَبَتْ » (at-Tawḍīḥ)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "400" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr.",
+      "Texte : l'édition d'al-Dasūqī renvoie « سَبِّحْ » à al-Ḥadīd (57) ; il s'agit d'al-Aʿlā, « سَبِّحْ اسْمَ رَبِّك الْأَعْلَى » (ʿUlaysh, al-Kharashī) (n° 1320).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 400 (Shamela 21604, page 399) ; témoins : al-Kharashī (91/458) ; al-Mawwāq (21611/725) ; ʿUlaysh (21614/455) ; at-Tawḍīḥ (14442/583)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-220 */
+]);
