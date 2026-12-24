@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 47 — v47.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 47 — v47.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl sal-01-21 (les funérailles).
@@ -11,7 +11,10 @@
            (91/468–470), al-Mawwāq (21611/750–752), ʿUlaysh (21614/470–471), at-Tawḍīḥ (14442/626, 631–633).
    v47.2 : unité 236 — sal-01-21-12 à -16b, ablution sèche du défunt, blessés, qui lave une femme (Mawāhib, t. 2, p. 212 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 410–411) (2026-12-24) ; n° 1373 à 1378 ; témoins : al-Kharashī et al-ʿAdawī (91/470–471),
-           al-Mawwāq (21611/752–754), ʿUlaysh (21614/471–472), at-Tawḍīḥ (14442/630, 633–634). */
+           al-Mawwāq (21611/752–754), ʿUlaysh (21614/471–472), at-Tawḍīḥ (14442/630, 633–634).
+   v47.3 : unité 237 — sal-01-21-17 à -23b, couvrir le défunt ; la prière : intention, takbīr, invocation, erreurs (Mawāhib, t. 2,
+           p. 212–217 ; al-Dardīr / al-Dasūqī, t. 1, p. 411–413) (2026-12-24) ; n° 1379 à 1383 ; témoins : al-Kharashī et al-ʿAdawī
+           (91/471–473), al-Mawwāq (21611/753–758), ʿUlaysh (21614/472–475). */
 App.data.ajouterFiches([
   /* Unité 234 — sal-01-21-01 à -06 : les funérailles (lavage et prière : statut ; comment laver ; le conjoint lave en premier) */
   {
@@ -1229,6 +1232,434 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 411 (Shamela 21604, page 410) ; témoins : al-Kharashī et al-ʿAdawī (91/471) ; al-Mawwāq (21611/753) ; ʿUlaysh (21614/472)."
     ],
     verification: "verifie"
+  },
+  /* Unité 237 — sal-01-21-17 à -23b : les funérailles (couvrir le défunt ; la prière : intention, takbīr, invocation, erreurs) */
+  {
+    id: "sal-01-21-17",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 17,
+    titre: "On couvre le défunt du nombril aux genoux, même si c'est le conjoint qui lave",
+    titre_ar: "وَسُتِرَ مِنْ سُرَّتِهِ لِرُكْبَتَيْهِ وَإِنْ زَوْجًا",
+    objectif: "Savoir ce que l'on couvre du défunt pendant le lavage.",
+    matn: "وَسُتِرَ مِنْ سُرَّتِهِ لِرُكْبَتَيْهِ وَإِنْ زَوْجًا",
+    regle_pratique: "Pendant le lavage, on couvre le défunt du nombril aux genoux ; c'est obligatoire quand un autre que le conjoint le lave, et recommandé quand c'est le conjoint.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le découvrir sans nécessité devant un autre que son conjoint, c'est manquer à une obligation (al-Dardīr)."
+    },
+    explication: "Avant de laver, on ôte au défunt ses vêtements. Mais on ne le laisse pas nu. Un tissu reste sur lui, du nombril aux genoux : c'est le سَتْر (satr), le fait de couvrir. Ibn Ḥabīb le demandait, et aṭ-Ṭirāz en donne la raison : c'est ce qu'il devait cacher de son vivant. La mort n'enlève rien à sa pudeur. Et le conjoint ? Vivants, les époux pouvaient se voir. Khalīl demande pourtant de couvrir, « même si c'est un conjoint ». Pour lui, c'est seulement recommandé, dit Ibn Nājī. Mais si une autre personne l'aide à laver, couvrir redevient obligatoire, d'un commun accord.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "Même le conjoint couvre le défunt.", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Chaque époux peut laver l'autre nu.", statut: "qawl" },
+      { auteur: "Ibn Nājī (par al-Ḥaṭṭāb, al-Dasūqī)", avis: "Pour le conjoint, couvrir est recommandé.", statut: "non_precise" },
+      { auteur: "Ash-Shādhilī, suivi par az-Zurqānī (par al-Dasūqī, ʿUlaysh)", avis: "Pour le conjoint aussi, couvrir est obligatoire.", statut: "qawl" },
+      { auteur: "Al-Burzulī (par al-Ḥaṭṭāb)", avis: "Tous sont d'accord : couvrir l'intimité du défunt est obligatoire.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وُجُوبًا فِيمَا قَبْلَ الْمُبَالَغَةِ وَنَدْبًا فِيمَا بَعْدَهَا » (al-Dardīr) : obligatoire en général, recommandé pour le conjoint.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Saḥnūn aime que l'on pose aussi un tissu sur la poitrine. Al-Lakhmī approuve, surtout si une longue maladie a amaigri le défunt : il n'aurait pas voulu être vu ainsi.",
+      "Al-Madkhal conseille un tissu épais par-dessus le pagne, pour que rien ne se devine."
+    ],
+    divergences: [
+      "Pour le conjoint : recommandé (Ibn Nājī, al-Dardīr, al-Kharashī) ou obligatoire (ash-Shādhilī, az-Zurqānī)."
+    ],
+    exemple: "Hélène lave son mari Idris, avec l'aide de son beau-frère. Seule, le couvrir était recommandé. Mais ils sont deux : le tissu reste en place du nombril aux genoux, du début à la fin, et on lave en dessous.",
+    erreurs_frequentes: [
+      "Laisser le défunt nu parce qu'il ne voit plus rien.",
+      "Croire que le tissu est inutile quand c'est le conjoint qui lave."
+    ],
+    termes: [
+      { ar: "سَتْر", translit: "satr", def: "Le fait de couvrir, de cacher (ici sa nudité)." },
+      { ar: "عَوْرَة", translit: "ʿawra", def: "Parties du corps qu'on doit couvrir ; les découvrir devant autrui est interdit." },
+      { ar: "مِئْزَر", translit: "mi'zar", def: "Pagne noué à la taille." }
+    ],
+    quiz: [
+      { q: "Que couvre-t-on du défunt quand on le lave ?", choix: ["Rien", "Du nombril aux genoux", "Le visage seulement", "Les pieds seulement"], bonne: 1, explication: "« وَسُتِرَ مِنْ سُرَّتِهِ لِرُكْبَتَيْهِ »." },
+      { q: "Une épouse lave seule son mari. Couvrir est alors :", choix: ["Recommandé", "Interdit", "Obligatoire par consensus", "Sans intérêt"], bonne: 0, explication: "« وَنَدْبًا فِيمَا بَعْدَهَا » (al-Dardīr)." },
+      { q: "Mise en situation : un homme lave sa femme, aidé par sa belle-mère. Doit-on couvrir la défunte ?", choix: ["Non, elles sont de la famille", "Non, car il est son mari", "Oui, mais seulement le visage", "Oui, c'est obligatoire"], bonne: 3, explication: "« إلَّا أَنْ يَكُونَ مَعَهُ مُعِينٌ فَإِنَّهُ يَجِبُ سَتْرُ عَوْرَتِهِ بِاتِّفَاقٍ » (al-Ḥaṭṭāb)." },
+      { q: "Pourquoi couvrir cette partie du corps, selon aṭ-Ṭirāz ?", choix: ["Pour garder le corps au chaud", "Pour que l'eau sèche vite", "Il devait déjà la cacher de son vivant", "Parce qu'elle est plus sale"], bonne: 2, explication: "« لِأَنَّ هَذَا الَّذِي كَانَ يَجِبُ سَتْرُهُ حَالَ الْحَيَاةِ » (par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "212-213" },
+    alertes: [
+      "La fiche réunit deux lemmes du « ص » ; le « ص » porte « وَسَتْرٌ » là où al-Dardīr lit « وَسُتِرَ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 411 (Shamela 21604, page 410) ; témoins : al-Kharashī et al-ʿAdawī (91/471) ; al-Mawwāq (21611/753–754) ; ʿUlaysh (21614/472–473)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-18",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 18,
+    titre: "Premier pilier de la prière sur le défunt : l'intention",
+    titre_ar: "وَرُكْنُهَا النِّيَّةُ",
+    objectif: "Savoir avec quelle intention on prie sur un défunt.",
+    matn: "وَرُكْنُهَا النِّيَّةُ",
+    regle_pratique: "Pour prier sur un défunt, il suffit d'avoir l'intention de prier sur ce défunt-là ; on n'a pas besoin de savoir si c'est un homme ou une femme.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "Si l'on a prié sans viser un des défunts présents, on refait la prière pour lui (al-Dasūqī)."
+    },
+    explication: "La prière sur le défunt a peu de gestes : ni inclinaison, ni prosternation. Elle a des piliers. Le premier est la نِيَّة (niyya), l'intention. On se dit en soi-même : je prie sur ce défunt. C'est tout ce qu'il faut. Penser aussi que cette prière est une obligation collective est bien, mais l'oublier ne gêne pas. On croyait prier sur une femme, et c'était un homme ? La prière est bonne : on visait la personne qui est là, pas ses qualités. On ne sait rien du tout ? Al-Madkhal propose une solution simple : viser « celui sur qui l'imam prie ».",
+    aqwal: [
+      { auteur: "Al-Qabbāb (par al-Ḥaṭṭāb)", avis: "L'intention est plutôt une condition de validité ; il faut viser la prière sur ce défunt précis.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Qui a invoqué au masculin, puis découvre que c'était une femme, a fait une prière complète.", statut: "non_precise" },
+      { auteur: "At-Tūnisī (par al-Ḥaṭṭāb)", avis: "C'est valable : il a visé cette personne-là ; ignorer sa qualité ne gêne pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بِأَنْ يَقْصِدَ الصَّلَاةَ عَلَى هَذَا الْمَيِّتِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Deux défunts ; l'imam n'en vise qu'un, alors que ceux qui sont derrière lui visent les deux : on refait la prière pour celui que l'imam n'a pas visé (al-Ḥaṭṭāb, al-Mawwāq).",
+      "On croyait qu'il y avait plusieurs défunts, et il n'y en a qu'un : la prière est bonne, car le groupe comprend l'unité (al-Dasūqī, ʿUlaysh)."
+    ],
+    divergences: [
+      "Pilier (Khalīl, al-Dardīr, al-Kharashī) ou condition de validité (al-Qabbāb) : dans les deux cas, pas de prière sans elle."
+    ],
+    exemple: "Après la prière du midi, l'imam annonce une prière sur un défunt. Lina est au fond et n'a pas entendu le nom, ni si c'est un homme. Elle a l'intention de prier sur celui sur qui l'imam prie. Cela suffit.",
+    erreurs_frequentes: [
+      "Se croire obligé de connaître le nom du défunt.",
+      "Refaire la prière parce que l'on s'est trompé entre un homme et une femme."
+    ],
+    termes: [
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." },
+      { ar: "رُكْن", translit: "roukn", def: "Pilier : partie constitutive d'un acte, à l'intérieur de celui-ci, au contraire de la condition." },
+      { ar: "فَرْضُ الْكِفَايَةِ", translit: "fardou l-kifâya", def: "Obligation collective : quand une partie des musulmans l'accomplit, les autres en sont déchargés." }
+    ],
+    quiz: [
+      { q: "Quelle intention faut-il pour cette prière ?", choix: ["Prier deux rakʿas", "Prier sur ce défunt", "Prier pour tous les vivants", "Demander la pluie"], bonne: 1, explication: "« بِأَنْ يَقْصِدَ الصَّلَاةَ عَلَى هَذَا الْمَيِّتِ » (al-Dardīr)." },
+      { q: "Mise en situation : Lina a prié en pensant à une femme, et c'était un homme. Que fait-elle ?", choix: ["Elle la refait seule", "Elle la refait en groupe", "Elle fait deux prosternations", "Rien : sa prière est bonne"], bonne: 3, explication: "« فَلَا يَضُرُّ الْجَهْلُ بِصِفَتِهِ » (at-Tūnisī, par al-Ḥaṭṭāb)." },
+      { q: "On a oublié de penser que cette prière est une obligation collective. Est-elle valable ?", choix: ["Oui", "Non, on la refait", "Non, sauf pour l'imam", "Oui, si l'on jeûne ce jour-là"], bonne: 0, explication: "« وَإِنْ غَفَلَ عَنْ هَذَا الْأَخِيرِ لَمْ يَضُرَّ » (al-Qabbāb, par al-Ḥaṭṭāb)." },
+      { q: "Il y avait deux défunts ; l'imam croyait qu'il n'y en avait qu'un, et ne l'a pas désigné. Que fait-on ?", choix: ["Rien, une prière suffit toujours", "On enterre l'un sans prière", "On refait la prière pour les deux", "On prie seulement pour le plus âgé"], bonne: 2, explication: "« وَإِلَّا فَعَلَيْهِمَا مَعًا » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "213, 216" },
+    alertes: [
+      "Qualification : « fard » suit l'avis selon lequel cette prière est obligatoire (fiche 01).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 411 (Shamela 21604, page 410) ; témoins : al-Kharashī et al-ʿAdawī (91/471–472) ; al-Mawwāq (21611/754, 757–758) ; ʿUlaysh (21614/473)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-19",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 19,
+    titre: "Deuxième pilier : quatre takbīr",
+    titre_ar: "وَأَرْبَعُ تَكْبِيرَاتٍ",
+    objectif: "Savoir combien de takbīr compte la prière sur le défunt.",
+    matn: "وَأَرْبَعُ تَكْبِيرَاتٍ",
+    regle_pratique: "La prière sur le défunt compte quatre takbīr ; le premier fait entrer en prière.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "S'il en manque un et que l'on s'en aperçoit vite, on complète ; si le temps a passé, on refait la prière (fiche 23)."
+    },
+    explication: "On dit quatre fois « Allâhou akbar » : c'est le تَكْبِير (takbîr). Le premier a le même rôle que dans toute prière : il y fait entrer. Pourquoi quatre ? Des paroles et des gestes différents ont été rapportés des Compagnons : trois, cinq, et jusqu'à neuf. Al-Ḥaṭṭāb cite Sanad : quatre, c'est l'avis de la plupart des savants, c'est le hadith du Mouwaṭṭa', et c'est ce que les gens de Médine n'ont cessé de faire. Al-Kharashī ajoute que l'on s'est mis d'accord sur ce nombre au temps de ʿOumar. Chaque takbīr tient un peu la place d'une rakʿa.",
+    aqwal: [
+      { auteur: "ʿIyāḍ (par al-Ḥaṭṭāb, al-Mawwāq)", avis: "Le takbīr d'entrée, puis trois autres : tous sont obligatoires.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Quatre l'emporte sur tout ce qui a été rapporté d'autre, par la pratique constante de Médine.", statut: "non_precise" },
+      { auteur: "Ibn Nājī (par al-Dasūqī)", avis: "L'accord sur quatre s'est fait après l'époque des Compagnons ; Ibn Abī Laylā, lui, disait cinq.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « كُلُّ تَكْبِيرَةٍ بِمَنْزِلَةِ رَكْعَةٍ فِي الْجُمْلَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "L'imam oublie un takbīr : on lui dit « soubḥâna Llâh ». On ne le devance pas ; s'il s'en va sans comprendre, on complète soi-même (aṭ-Ṭirāz, par al-Ḥaṭṭāb).",
+      "Un second défunt arrive alors que la prière est commencée : on ne l'y joint pas. On finit pour le premier, puis on commence pour le second (al-Dardīr, ʿUlaysh)."
+    ],
+    divergences: [
+      "Quand l'accord sur quatre s'est-il fait ? Au temps de ʿOumar (al-Kharashī, al-Dasūqī), ou après les Compagnons (Ibn Nājī).",
+      "Si l'imam oublie et s'en va, la prière de ceux qui complètent est valable ; un avis contraire, cité par al-Dardīr, est jugé faible par al-Dasūqī."
+    ],
+    exemple: "Omar prie sur un voisin. L'imam dit trois takbīr et se tait longtemps, comme s'il allait saluer. Omar dit « soubḥâna Llâh ». L'imam comprend, dit le quatrième, puis salue. Tout est en ordre.",
+    erreurs_frequentes: [
+      "Dire que l'on peut s'arrêter à trois takbīr dans l'école.",
+      "Ajouter à une prière commencée un défunt qui vient d'arriver."
+    ],
+    termes: [
+      { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." },
+      { ar: "تَكْبِيرَةُ الْإِحْرَامِ", translit: "takbîratou l-ihrâm", def: "La takbīr qui fait entrer en prière." }
+    ],
+    quiz: [
+      { q: "Combien de takbīr compte cette prière ?", choix: ["Trois", "Cinq", "Sept", "Quatre"], bonne: 3, explication: "« وَأَرْبَعُ تَكْبِيرَاتٍ »." },
+      { q: "À quoi sert le premier ?", choix: ["À appeler les gens", "À entrer en prière", "À saluer le défunt", "À finir la prière"], bonne: 1, explication: "« الْأُولَى مِنْهُنَّ تَكْبِيرَةُ الْإِحْرَامِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : on en est au deuxième takbīr quand on amène un autre défunt. Que fait l'imam ?", choix: ["Il recommence pour les deux", "Il l'ajoute à la prière en cours", "Il finit, puis prie sur le second", "Il s'arrête et rentre chez lui"], bonne: 2, explication: "« فَلَا يُشْرِكُهَا مَعَهَا » (al-Dardīr)." },
+      { q: "L'imam a oublié un takbīr. Que font d'abord ceux qui prient derrière lui ?", choix: ["Ils disent « soubḥâna Llâh »", "Ils quittent la prière", "Ils disent le takbīr avant lui", "Ils refont tout"], bonne: 0, explication: "« سَبَّحُوا بِهِ وَلَا يُكَبِّرُونَ دُونَهُ » (aṭ-Ṭirāz, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "213" },
+    alertes: [
+      "Texte : Mawāhib (569/763) porte « وَذَكَرَ حَدِيثَ يَعْنِي النَّجَاشِيِّ » ; lu « نَعْيِ النَّجَاشِيِّ », l'annonce de la mort du Négus, d'après la phrase (n° 1379).",
+      "Qualification : « fard » suit l'avis selon lequel cette prière est obligatoire (fiche 01).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 411–412 (Shamela 21604, pages 410–411) ; témoins : al-Kharashī et al-ʿAdawī (91/472) ; al-Mawwāq (21611/754) ; ʿUlaysh (21614/473)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-20",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 20,
+    titre: "Si l'imam en ajoute un, on ne l'attend pas",
+    titre_ar: "وَإِنْ زَادَ لَمْ يُنْتَظَرْ",
+    objectif: "Savoir que faire si l'imam dit un cinquième takbīr.",
+    matn: "وَإِنْ زَادَ لَمْ يُنْتَظَرْ",
+    regle_pratique: "Si l'imam dit un cinquième takbīr, on ne le suit pas et on ne l'attend pas : on salue après le quatrième.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Ce qui est déconseillé, c'est d'attendre l'imam ; si on l'a fait, la prière semble rester valable (al-Dardīr, ʿUlaysh)."
+    },
+    explication: "Certains imams, de certaines écoles, disent cinq takbīr. D'autres se trompent. Que faire derrière eux ? Mālik répond : après le quatrième, on salue, sans attendre l'imam. Et la prière de chacun est bonne, la sienne aussi. Cela étonne, car dans les cinq prières on attend l'imam qui se relève par erreur. Al-Dardīr explique : un takbīr ressemble à une rakʿa, mais pas en tout. D'autres élèves de Mālik disaient autrement : on se tait, sans redire de takbīr, et l'on salue avec l'imam. Celui qui l'a fait n'a donc pas à s'inquiéter.",
+    aqwal: [
+      { auteur: "Mālik (par al-Lakhmī, rapporté par al-Ḥaṭṭāb)", avis: "Après le quatrième, on salue sans attendre le salut de l'imam.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Dasūqī, ʿUlaysh)", avis: "On coupe au cinquième.", statut: "non_precise" },
+      { auteur: "Ibn Wahb, Ashhab et ʿAbd al-Malik (par al-Ḥaṭṭāb)", avis: "On reste en place, sans takbīr, et l'on salue avec l'imam.", statut: "qawl" },
+      { auteur: "Cheikh Sālim (par al-Kharashī et al-ʿAdawī)", avis: "Si l'imam s'est trompé, on l'attend ; ar-Rammāṣī va dans ce sens.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « لَمْ يُنْتَظَرْ بَلْ يُسَلِّمُونَ وَصَحَّتْ لَهُمْ كَصَلَاتِهِ » (al-Dardīr).",
+    tarjih_hattab: "ʿIyāḍ range l'ajout d'un takbīr parmi les choses « interdites » ; al-Ḥaṭṭāb comprend : déconseillées, « وَالظَّاهِرُ أَنَّ مُرَادَهُ الْكَرَاهَةُ ».",
+    tanbihat: [
+      "Un retardataire peut-il compter ce cinquième takbīr parmi ceux qui lui manquent ? Non, dit Ashhab ; oui, dit Aṣbagh. Al-Bayān juge que l'avis d'Ashhab suit la logique de l'école de Mālik."
+    ],
+    divergences: [
+      "L'imam s'est trompé : on ne l'attend pas non plus (al-Dardīr, ʿUlaysh, d'après le sens apparent du texte) ; on l'attend (cheikh Sālim, ar-Rammāṣī).",
+      "L'avis d'Ibn al-Qāsim : couper (al-Dasūqī, ʿUlaysh, d'après Ibn al-Mawwāz) ; Sanad, chez al-Ḥaṭṭāb, lui attribue aussi celui d'attendre en silence."
+    ],
+    exemple: "En voyage, Samir prie sur un défunt derrière un imam qui dit cinq takbīr, selon son école. Au cinquième, Samir ne dit rien : il salue et sort de la prière. Son voisin, lui, attend en silence et salue avec l'imam. Les deux prières sont bonnes.",
+    erreurs_frequentes: [
+      "Dire le cinquième takbīr avec l'imam.",
+      "Croire que la prière de l'imam est nulle à cause de ce takbīr."
+    ],
+    termes: [
+      { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." },
+      { ar: "سَهْو", translit: "sahw", def: "Oubli, inadvertance." }
+    ],
+    quiz: [
+      { q: "L'imam dit un cinquième takbīr. Que fait-on derrière lui ?", choix: ["On le dit avec lui", "On recommence la prière", "On salue sans l'attendre", "On se prosterne"], bonne: 2, explication: "« وَإِنْ زَادَ لَمْ يُنْتَظَرْ »." },
+      { q: "La prière de cet imam est-elle valable ?", choix: ["Oui", "Non, jamais", "Non, sauf s'il la refait", "Oui, mais pas celle des autres"], bonne: 0, explication: "« وَصَحَّتْ لَهُمْ كَصَلَاتِهِ » (al-Dardīr)." },
+      { q: "Que disait Ashhab ?", choix: ["On salue avant le quatrième", "On se tait, puis on salue avec l'imam", "On ajoute un sixième takbīr", "On quitte les rangs"], bonne: 1, explication: "« فَلْيَسْكُتُوا حَتَّى يُسَلِّمَ » (Ashhab, par al-Dasūqī)." },
+      { q: "Mise en situation : le voisin de Samir a attendu l'imam, puis a salué avec lui. Doit-il refaire sa prière ?", choix: ["Oui, tout de suite", "Oui, mais sur la tombe", "Oui, s'il est voyageur", "Non, elle semble valable"], bonne: 3, explication: "« فَإِنْ اُنْتُظِرَ صَحَّتْ فِيمَا يَظْهَرُ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "213" },
+    alertes: [
+      "Qualification : « makruh » porte sur l'attente ; al-Dasūqī, d'après son maître, al-ʿAdawī et ʿUlaysh la disent plutôt déconseillée qu'interdite.",
+      "Le « ص » porte « لَمْ يَنْتَظِرْ » ; al-Dardīr et ʿUlaysh lisent « لَمْ يُنْتَظَرْ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 411 (Shamela 21604, page 410) ; témoins : al-Kharashī et al-ʿAdawī (91/472) ; al-Mawwāq (21611/754–755) ; ʿUlaysh (21614/473)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-21",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 21,
+    titre: "Troisième pilier : l'invocation pour le défunt",
+    titre_ar: "وَالدُّعَاءُ",
+    objectif: "Savoir quoi dire pour le défunt pendant cette prière.",
+    matn: "وَالدُّعَاءُ",
+    regle_pratique: "Après chaque takbīr, l'imam et ceux qui prient derrière lui invoquent Allah pour le défunt ; le minimum est : « اللَّهُمَّ اغْفِرْ لَهُ », « Ô Allah, pardonne-lui ».",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "Enchaîner les takbīr sans aucune invocation oblige à refaire la prière (fiche 23)."
+    },
+    explication: "C'est le cœur de cette prière. Al-Māzirī le dit : son but, c'est l'invocation, دُعَاء (douʿâ'), pour le défunt. Aucun texte n'est imposé. Mālik demandait seulement que l'on y mette tout son effort. Il aimait pourtant une invocation plus que les autres, celle d'Aboû Hourayra. On loue Allah, on prie sur le Prophète ﷺ, puis l'on dit : « Ô Allah, c'est Ton serviteur, fils de Ton serviteur et de Ta servante. Il attestait qu'il n'y a de dieu que Toi et que Mouḥammad est Ton serviteur et Ton messager, et Tu le connais mieux que nous. S'il faisait le bien, augmente son bien ; s'il faisait le mal, passe sur ses fautes. Ne nous prive pas de sa récompense, et ne nous éprouve pas après lui. » Pour une femme, on met les mots au féminin. Ici, on ne récite pas le Coran.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Ḥaṭṭāb)", avis: "On s'applique à invoquer pour le défunt, sans limite fixée ; celle d'Abū Hurayra est la meilleure qu'il ait entendue.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Le minimum, à chaque fois : « Ô Allah, pardonne-lui et fais-lui miséricorde ».", statut: "non_precise" },
+      { auteur: "Ismāʿīl al-Qāḍī (par ʿAbd al-Ḥaqq, rapporté par al-Ḥaṭṭāb)", avis: "Entre deux takbīr, on invoque le temps d'une Fātiḥa et d'une sourate.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (par at-Tawḍīḥ, cité par al-Ḥaṭṭāb)", avis: "Réciter la Fātiḥa n'est pas recommandé.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (par at-Tawḍīḥ, cité par al-Ḥaṭṭāb)", avis: "Réciter la Fātiḥa est recommandé.", statut: "shadh" },
+      { auteur: "Ashhab (par al-Jawāhir, cité par al-Ḥaṭṭāb)", avis: "Réciter la Fātiḥa est obligatoire après le premier takbīr.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « الدُّعَاءُ مِنْ إمَامٍ وَمَأْمُومٍ بَعْدَ كُلِّ تَكْبِيرَةٍ أَقَلُّهُ اللَّهُمَّ اغْفِرْ لَهُ » (al-Dardīr).",
+    tarjih_hattab: "Pour la Fātiḥa, il juge qu'elle est déconseillée et non interdite, comme le disait ʿIyāḍ : « وَالظَّاهِرُ الْكَرَاهَةُ ».",
+    tanbihat: [
+      "Zarrūq : on peut réciter la Fātiḥa par scrupule, pour sortir du désaccord entre savants. Al-ʿAdawī précise : on y joint alors une invocation.",
+      "Pour un enfant, on demande qu'il soit pour ses parents une avance, un trésor et une récompense (al-Dardīr).",
+      "On prie debout, sauf excuse : c'est le cinquième pilier (al-Dardīr ; Ashhab, par al-Ḥaṭṭāb).",
+      "Ibn al-ʿArabī : l'invocation est utile aussi à celui qui a péché.",
+      "Il est bon de former trois rangs (al-ʿUmda, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Faut-il invoquer pour le défunt après chaque takbīr ? Oui (ʿIyāḍ dans un passage, Ibn Rushd, al-Dardīr, al-Kharashī) ; al-Ḥaṭṭāb note que d'autres textes, comme celui d'Ibn Ḥabīb, laissent entendre que l'on peut répartir louange, prière sur le Prophète ﷺ et invocation.",
+      "Recommande-t-on une invocation précise ? Non (Ibn Bashīr, Ibn al-Ḥājib) ; oui, celle d'Abū Hurayra (Ibn ʿAbd as-Salām, al-Dardīr, al-Dasūqī)."
+    ],
+    exemple: "Karim prie pour la première fois sur un défunt. Il ne connaît pas la longue invocation. Après chaque takbīr, il répète : « Allâhoumma-ghfir lahou wa-rḥamhou ». Sa prière est complète. Chez lui, il apprendra celle d'Aboû Hourayra.",
+    erreurs_frequentes: [
+      "Rester silencieux parce que l'imam invoque déjà.",
+      "Croire que l'on ne peut pas prier sans connaître un long texte par cœur."
+    ],
+    termes: [
+      { ar: "دُعَاء", translit: "douʿâ'", def: "Invocation : demande adressée à Allah." },
+      { ar: "رُكْن", translit: "roukn", def: "Pilier : partie constitutive d'un acte, à l'intérieur de celui-ci, au contraire de la condition." }
+    ],
+    quiz: [
+      { q: "Quel est le minimum à dire après un takbīr ?", choix: ["« Ô Allah, pardonne-lui »", "La Fātiḥa et une sourate", "Le nom du défunt", "Rien du tout"], bonne: 0, explication: "« أَقَلُّهُ اللَّهُمَّ اغْفِرْ لَهُ » (al-Dardīr)." },
+      { q: "Mise en situation : derrière l'imam, Karim se demande s'il doit invoquer lui aussi. Que lui dites-vous ?", choix: ["Non, l'imam suffit toujours", "Non, on récite la Fātiḥa", "Oui, chacun invoque", "Oui, mais seulement à voix haute"], bonne: 2, explication: "« مِنْ إمَامٍ وَمَأْمُومٍ » (al-Dardīr)." },
+      { q: "Selon l'avis mashhūr, réciter la Fātiḥa dans cette prière est :", choix: ["Obligatoire", "Un pilier", "Recommandé après chaque takbīr", "Non recommandé"], bonne: 3, explication: "« فَالْمَشْهُورُ أَنَّهَا لَا تُسْتَحَبُّ قِرَاءَةُ الْفَاتِحَةِ » (al-Ḥaṭṭāb)." },
+      { q: "Quelle invocation Mālik trouvait-il la plus belle ?", choix: ["Celle d'Ibn Masʿūd", "Celle d'Abū Hurayra", "Celle de Saḥnūn", "Aucune : il l'interdisait"], bonne: 1, explication: "« هَذَا أَحْسَنُ مَا سَمِعْت مِنْ الدُّعَاءِ عَلَى الْجِنَازَةِ » (Mālik, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "213-216" },
+    alertes: [
+      "Celui qui dit « âmîn » à l'invocation de l'imam qu'il entend semble dispensé d'invoquer lui-même, d'après al-Majmūʿ, cité par al-Dasūqī.",
+      "La traduction de l'invocation est de nous ; le texte arabe se lit chez al-Ḥaṭṭāb (569/765) et al-Dardīr (21604/411).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 412 (Shamela 21604, page 411) ; témoins : al-Kharashī et al-ʿAdawī (91/472–473) ; al-Mawwāq (21611/755–757) ; ʿUlaysh (21614/473–474)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-22",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 22,
+    titre: "On invoque aussi après le quatrième takbīr, selon le choix d'al-Lakhmī",
+    titre_ar: "وَدَعَا بَعْدَ الرَّابِعَةِ عَلَى الْمُخْتَارِ",
+    objectif: "Savoir si l'on invoque encore entre le quatrième takbīr et le salut.",
+    matn: "وَدَعَا بَعْدَ الرَّابِعَةِ عَلَى الْمُخْتَارِ",
+    regle_pratique: "Après le quatrième takbīr, on invoque encore avant de saluer : c'est le choix d'al-Lakhmī, suivi par Khalīl ; la plupart des savants de l'école saluaient aussitôt.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Pour la plupart des savants de l'école, cette invocation n'est pas demandée : on peut saluer aussitôt."
+    },
+    explication: "Trois invocations, ou quatre ? On invoque après les trois premiers takbīr. Pour le quatrième, il y a débat. Saḥnūn disait : on s'arrête, et l'on invoque comme avant. Les autres élèves de Mālik disaient : non, on salue. Sanad explique les deux idées. Pour Saḥnūn, tous les takbīr se valent. Pour les autres, l'invocation remplace ici la récitation, et l'on ne récite pas après la dernière rakʿa. Al-Lakhmī a choisi Saḥnūn, et Khalīl le suit : c'est ce que veut dire le mot المُخْتَار (al-moukhtâr). Que dire ? Par exemple : « Ô Allah, pardonne à ceux qui nous ont précédés dans la foi. Celui de nous que Tu fais vivre, fais-le vivre dans la foi ; celui que Tu fais mourir, fais-le mourir dans l'islam. » (al-Dasūqī, ʿUlaysh)",
+    aqwal: [
+      { auteur: "Saḥnūn (par al-Ḥaṭṭāb, al-Mawwāq)", avis: "On s'arrête après le quatrième et l'on invoque.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "C'est plus clair ainsi.", statut: "non_precise" },
+      { auteur: "Les autres savants de l'école (Sanad, par al-Dasūqī et ʿUlaysh)", avis: "Pas d'invocation après le quatrième.", statut: "mashhur" },
+      { auteur: "Abū ʿUmar (par al-Mawwāq)", avis: "La sunna est de saluer dès le quatrième : c'est l'avis de Mālik et de la plupart des savants.", statut: "non_precise" },
+      { auteur: "Ibn Abī Zayd (par al-Dardīr)", avis: "On a le choix.", statut: "qawl" }
+    ],
+    muatamad: "Discuté : al-Dardīr rapporte que la plupart n'invoquent pas, et al-Dasūqī en tire que c'est le mashhūr. Mais il ajoute que son maître est revenu sur ce point et a retenu l'avis d'al-Lakhmī : « وَقَرَّرَ أَنَّ الْمُعْتَمَدَ كَلَامُ اللَّخْمِيِّ ». ʿUlaysh le rapporte aussi.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Yūnus aimait lui aussi une invocation à cet endroit, large, pour les vivants et les morts (al-Mawwāq)."
+    ],
+    divergences: [
+      "Al-ʿAdawī, en marge d'al-Kharashī, écrit que le mashhūr est de ne pas invoquer ; al-Dasūqī et ʿUlaysh rapportent qu'il a fini par retenir l'inverse."
+    ],
+    exemple: "Dans une mosquée, l'imam salue tout de suite après le quatrième takbīr. Dans une autre, il attend un moment. Yanis s'en étonne. Les deux usages sont connus dans l'école : le second suit al-Lakhmī et Khalīl. Quand il y a un silence, Yanis invoque pour tous les musulmans.",
+    erreurs_frequentes: [
+      "Accuser d'erreur l'imam qui salue aussitôt après le quatrième takbīr.",
+      "Croire que ce silence est un oubli de l'imam."
+    ],
+    termes: [
+      { ar: "المُخْتَار", translit: "al-moukhtâr", def: "Forme nominale : choix d'al-Lakhmī parmi des avis déjà transmis." },
+      { ar: "دُعَاء", translit: "douʿâ'", def: "Invocation : demande adressée à Allah." }
+    ],
+    quiz: [
+      { q: "Selon Khalīl, que fait-on après le quatrième takbīr ?", choix: ["On salue aussitôt", "On dit un cinquième takbīr", "On invoque, puis on salue", "On récite la Fātiḥa"], bonne: 2, explication: "« وَدَعَا بَعْدَ الرَّابِعَةِ عَلَى الْمُخْتَارِ »." },
+      { q: "De qui Khalīl suit-il ici le choix ?", choix: ["D'Ashhab", "D'al-Lakhmī", "D'Ibn Rushd", "D'al-Māzirī"], bonne: 1, explication: "« وَيُشِيرُ لِقَوْلِ اللَّخْمِيِّ » (al-Ḥaṭṭāb)." },
+      { q: "Que faisaient la plupart des savants de l'école ?", choix: ["Ils invoquaient deux fois", "Ils récitaient une sourate", "Ils se prosternaient", "Ils n'invoquaient pas à cet endroit"], bonne: 3, explication: "« الْجُمْهُورُ عَلَى عَدَمِ الدُّعَاءِ » (al-Dardīr)." },
+      { q: "Mise en situation : l'imam de Yanis se tait un moment après le quatrième takbīr. Que fait Yanis ?", choix: ["Il invoque en attendant le salut", "Il salue avant l'imam", "Il dit « soubḥâna Llâh » pour le corriger", "Il quitte la prière"], bonne: 0, explication: "C'est le moment de l'invocation : « وَدَعَا وُجُوبًا بَعْدَ الرَّابِعَةِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "216-217" },
+    alertes: [
+      "Qualification : « wajib » suit al-Dardīr et ʿUlaysh, « وُجُوبًا » ; elle ne vaut que pour l'avis d'al-Lakhmī.",
+      "Texte : Mawāhib (569/766) porte « وَقَالَ سَائِرُ أَصْحَابِنَا يَثْبُتُ بَعْدَ الرَّابِعَةِ », sens renversé ; lu « لَمْ يَثْبُتْ » d'après al-Dasūqī et ʿUlaysh, et la suite d'al-Ḥaṭṭāb (n° 1380).",
+      "Texte : al-Dardīr (21604/411) porte « وَخَبَرُ ابْنِ أَبِي زَيْدٍ » ; lu « وَخَيَّرَ ابْنُ أَبِي زَيْدٍ », il laisse le choix, d'après l'explication d'al-Dasūqī (n° 1381).",
+      "Texte : Mawāhib (569/766) lit « وَدُعَاءٌ » et l'explique par « اسْمُ فَاعِلٍ », ce qui ne convient pas à ce mot ; laissé tel quel, sans effet sur la règle (n° 1382).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 412 (Shamela 21604, page 411) ; témoins : al-Kharashī et al-ʿAdawī (91/472) ; al-Mawwāq (21611/756–758) ; ʿUlaysh (21614/474)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-23",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 23,
+    titre: "Des takbīr sans invocation, ou le salut après trois : on refait la prière",
+    titre_ar: "وَإِنْ وَالَاهُ أَوْ سَلَّمَ بَعْدَ ثَلَاثٍ أَعَادَ",
+    objectif: "Savoir réparer une prière à laquelle il manque l'invocation ou un takbīr.",
+    matn: "وَإِنْ وَالَاهُ أَوْ سَلَّمَ بَعْدَ ثَلَاثٍ أَعَادَ",
+    regle_pratique: "Si l'on a enchaîné les takbīr sans rien demander pour le défunt, ou salué après trois takbīr, on refait la prière ; mais si l'on a salué par oubli et que l'on s'en aperçoit vite, on dit seulement le takbīr qui manque.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Il manque un pilier : l'invocation dans le premier cas, un takbīr dans le second (al-Dardīr)."
+    },
+    explication: "Khalīl réunit deux erreurs. La première : وَالَى (wâlâ), enchaîner les quatre takbīr, sans même un mot d'invocation entre eux. La seconde : saluer après trois. À chaque fois, un pilier manque, donc on refait la prière. Mais pour le salut trop tôt, une question se pose : était-ce voulu ? Si oui, la prière est nulle sur-le-champ. Si c'était un oubli, on regarde le temps passé. On s'en rend compte tout de suite : on revient à la prière par l'intention, on dit le quatrième takbīr, on salue. On s'en rend compte longtemps après : on recommence tout.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Celui qui enchaîne les takbīr sans invoquer refait la prière.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par Ibn Yūnus, rapporté par al-Mawwāq)", avis: "Un takbīr oublié : si c'est récent, on repose le défunt et l'on complète ; si le temps a passé, on recommence, tant qu'il n'est pas enterré.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb, al-Dasūqī)", avis: "On revient par l'intention seule ; si l'on dit un takbīr, il compte parmi les quatre.", statut: "non_precise" },
+      { auteur: "Ibn Nājī (par al-Ḥaṭṭāb, al-Dasūqī)", avis: "Il est plus juste de revenir par un takbīr, comme dans les prières obligatoires.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « أَعَادَ الصَّلَاةَ فِيهِمَا لِفَقْدِ رُكْنِهَا » (al-Dardīr), tant que le défunt n'est pas enterré (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Une invocation, même très courte, suffit à éviter la première erreur (al-Kharashī : « وَإِنْ قَلَّ »).",
+      "On a enchaîné les takbīr et l'on s'en rend compte tout de suite : on peut aussi reprendre, mais un seul takbīr compte ; il en reste trois à dire (al-ʿAdawī, ʿUlaysh)."
+    ],
+    divergences: [
+      "Al-Dardīr signale un avis, jugé fort lui aussi, selon lequel on ne refait pas la prière dans le premier cas.",
+      "Revenir par l'intention seule (Ibn ʿAbd as-Salām, at-Tawḍīḥ, al-Dardīr et al-Kharashī d'après lui) ou par un takbīr (Ibn Nājī)."
+    ],
+    exemple: "Un imam distrait salue après le troisième takbīr. Quelqu'un le lui dit aussitôt. Il ne recommence pas tout : il se remet en prière par l'intention, dit le quatrième takbīr, invoque et salue. Si on le lui avait dit une heure plus tard, il aurait refait la prière entière.",
+    erreurs_frequentes: [
+      "Tout recommencer alors que l'on vient juste de se tromper.",
+      "Enchaîner les takbīr à toute vitesse pour finir plus tôt."
+    ],
+    termes: [
+      { ar: "وَالَى", translit: "wâlâ", def: "Enchaîner : ici, dire les takbīr à la suite, sans invocation entre eux." },
+      { ar: "سَهْو", translit: "sahw", def: "Oubli, inadvertance." }
+    ],
+    quiz: [
+      { q: "On a enchaîné quatre takbīr sans aucune invocation. Que fait-on ?", choix: ["On ajoute un cinquième takbīr", "On se prosterne deux fois", "Rien, elle est complète", "On refait la prière"], bonne: 3, explication: "« وَإِنْ وَالَاهُ … أَعَادَ »." },
+      { q: "Mise en situation : l'imam salue par oubli après trois takbīr, et on le lui dit aussitôt. Que fait-il ?", choix: ["Il dit le takbīr qui manque, puis salue", "Il recommence tout", "Il ne fait rien", "Il attend le lendemain"], bonne: 0, explication: "« رَجَعَ بِالنِّيَّةِ وَأَتَمَّ التَّكْبِيرَ » (al-Dasūqī)." },
+      { q: "On a salué exprès après trois takbīr. La prière est-elle valable ?", choix: ["Oui, si l'on était pressé", "Oui, dans tous les cas", "Non, elle est nulle aussitôt", "Non, sauf si l'on est seul"], bonne: 2, explication: "« فَإِنَّهَا تَبْطُلُ بِمُجَرَّدِ السَّلَامِ » (al-Dasūqī)." },
+      { q: "Pourquoi refaire la prière si l'on n'a rien demandé pour le défunt ?", choix: ["Le corps a bougé", "Il manque un pilier", "L'heure est passée", "Les rangs étaient mal formés"], bonne: 1, explication: "« لِفَقْدِ رُكْنِهَا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "217" },
+    alertes: [
+      "Le « ص » commence à « أَوْ سَلَّمَ » ; « وَإِنْ وَالَاهُ » est complété d'après al-Dardīr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 412 (Shamela 21604, page 411) ; témoins : al-Kharashī et al-ʿAdawī (91/473) ; al-Mawwāq (21611/758) ; ʿUlaysh (21614/474)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-23b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 23,
+    titre: "S'il est déjà enterré, on la refait sur la tombe",
+    titre_ar: "وَإِنْ دُفِنَ فَعَلَى الْقَبْرِ",
+    objectif: "Savoir que faire si l'erreur est découverte après l'enterrement.",
+    matn: "وَإِنْ دُفِنَ فَعَلَى الْقَبْرِ",
+    regle_pratique: "Si l'on découvre après l'enterrement qu'il manquait quelque chose à la prière, on ne la refait plus, selon l'avis retenu ; Khalīl, lui, écrit qu'on la refait sur la tombe.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Selon l'avis retenu, l'obligation de refaire cette prière s'arrête à l'enterrement (al-Dasūqī)."
+    },
+    explication: "Le défunt est enterré. Le soir, l'imam se rappelle : il a salué après trois takbīr. Khalīl répond : on prie sur la قَبْر (qabr), la tombe, sans ouvrir. Mais les commentateurs ne le suivent pas. Al-Mawwāq rappelle le texte d'Ibn Yūnus, qui semble bien être l'avis de l'école : une fois enterré, on le laisse, et l'on ne refait pas la prière. Al-Dasūqī conclut : c'est l'avis retenu, que l'on ait oublié l'invocation ou un takbīr. Attention à ne pas confondre. Ici, une prière a été faite, avec un manque. Si le défunt a été enterré sans aucune prière, la règle est autre : voir la fiche 93.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par Ibn Yūnus, rapporté par al-Mawwāq)", avis: "Une fois enterré, on le laisse : ni ouverture, ni nouvelle prière.", statut: "non_precise" },
+      { auteur: "Mālik, dans al-ʿUtbiyya (par ar-Rammāṣī, rapporté par ʿUlaysh)", avis: "On refait la prière tant qu'il n'est pas enterré ; ensuite, on le laisse.", statut: "non_precise" },
+      { auteur: "Avis donné par al-Ḥaṭṭāb", avis: "On prie sur la tombe.", statut: "mashhur" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Prière incomplète ou aucune prière, c'est pareil : il y a deux avis sur la prière sur la tombe.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī, suivi par Khalīl dans at-Tawḍīḥ (par al-Dasūqī)", avis: "On ne sort pas le défunt, et l'on prie sur la tombe.", statut: "qawl" }
+    ],
+    muatamad: "Contre le texte de Khalīl : « الْمُعْتَمَدَ … أَنَّهُ إذَا دُفِنَ فَلَا إعَادَةَ » (al-Dasūqī, d'après ar-Rammāṣī et son maître). Al-Dardīr aussi le dit faible, et préfère : « أَعَادَ مَا لَمْ تُدْفَنْ ».",
+    tarjih_hattab: "Il écrit que le mashhūr est de prier sur la tombe.",
+    tanbihat: [
+      "Pour Khalīl, cette phrase ne concerne que le takbīr manquant, et non l'invocation oubliée (al-Dardīr, al-ʿAdawī, ʿUlaysh)."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb dit mashhūr la prière sur la tombe. Ar-Rammāṣī répond que cela vaut quand il n'y a eu aucune prière, non pour une prière incomplète.",
+      "Al-Kharashī étend la phrase de Khalīl aux deux erreurs ; al-ʿAdawī le corrige."
+    ],
+    exemple: "Deux jours après l'enterrement de sa tante, Rachid apprend que l'imam n'avait dit que trois takbīr. Il s'inquiète. L'avis retenu est clair : on ne refait pas la prière, et l'on n'ouvre pas la tombe. Il peut toujours invoquer pour elle.",
+    erreurs_frequentes: [
+      "Vouloir ouvrir la tombe pour refaire la prière.",
+      "Confondre une prière incomplète avec une absence totale de prière."
+    ],
+    termes: [
+      { ar: "قَبْر", translit: "qabr", def: "Tombe." },
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." }
+    ],
+    quiz: [
+      { q: "Le défunt est enterré, et l'on apprend qu'il manquait un takbīr. Que dit l'avis retenu ?", choix: ["On ouvre la tombe", "On prie quarante jours", "On refait le lavage", "On ne refait pas la prière"], bonne: 3, explication: "« إذَا دُفِنَ فَلَا إعَادَةَ » (al-Dasūqī)." },
+      { q: "Et que dit le texte de Khalīl ?", choix: ["On ouvre la tombe", "On ne fait rien", "On prie sur la tombe", "On prie à la mosquée"], bonne: 2, explication: "« وَإِنْ دُفِنَ فَعَلَى الْقَبْرِ »." },
+      { q: "Mise en situation : Rachid veut faire ouvrir la tombe de sa tante pour refaire la prière. Que lui dit-on ?", choix: ["Non, on ne l'ouvre pas", "Oui, dans les trois jours", "Oui, si la famille est d'accord", "Oui, mais de nuit"], bonne: 0, explication: "« وَإِنْ دُفِنَتْ تُرِكَتْ وَلَمْ تُكْشَفْ » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "De quel cas parle cette fiche ?", choix: ["D'un défunt sur qui l'on n'a pas prié", "D'une prière faite, mais incomplète", "D'un défunt mort en mer", "D'un défunt absent"], bonne: 1, explication: "Pour une absence totale de prière, voir la fiche 93." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "217" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib ; al-Ḥaṭṭāb en parle sous « أَوْ سَلَّمَ بَعْدَ ثَلَاثٍ ».",
+      "Le titre et le matn donnent la lettre de Khalīl ; la règle pratique donne l'avis retenu.",
+      "Qualification : « wajib » est celle de l'obligation de refaire, avant l'enterrement.",
+      "Texte : ʿUlaysh (21614/475) porte « لِسَمَاعِ عِيسَى بْنِ وَهْبٍ » ; lu « عِيسَى مِنْ ابْنِ وَهْبٍ » d'après al-Dasūqī (n° 1383).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 412–413 (Shamela 21604, pages 411–412) ; témoins : al-Kharashī et al-ʿAdawī (91/473) ; al-Mawwāq (21611/758) ; ʿUlaysh (21614/474–475)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-236 */
+  /* FIN-UNITE-237 */
 ]);

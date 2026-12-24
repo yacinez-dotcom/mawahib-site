@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.35
+/* Données — Glossaire, partie 3 — v2.36
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -199,7 +199,8 @@
    v2.32 : 4 termes de l’unité 230 (sal-01-20-07 à -10b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.33 : 6 termes de l’unité 234 (sal-01-21-01 à -06) ; « بِنَاء » (glossaire.js, autre sens) et les autres termes, déjà définis, restent dans les fiches seulement.
    v2.34 : 3 termes de l’unité 235 (sal-01-21-06b à -11) ; « أَجْنَبِيّ » (déjà défini, autre sens) et les autres termes restent dans les fiches seulement.
-   v2.35 : 2 termes de l’unité 236 (sal-01-21-12 à -16b), « تَزْلِيع » et « أَجْنَبِيَّة » ; les autres, déjà définis, restent dans les fiches seulement. */
+   v2.35 : 2 termes de l’unité 236 (sal-01-21-12 à -16b), « تَزْلِيع » et « أَجْنَبِيَّة » ; les autres, déjà définis, restent dans les fiches seulement.
+   v2.36 : 1 terme de l’unité 237 (sal-01-21-17 à -23b), « قَبْر » ; « وَالَى » (verbe) et les termes déjà définis restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1016,6 +1017,8 @@ App.data.ajouterTermes([
   { ar: "رِقّ", translit: "riqq", def: "Esclavage : l'état de l'esclave ; droit classique." },
   /* Unité 236 */
   { ar: "تَزْلِيع", translit: "tazlîʿ", def: "Le fait que la peau se détache du corps." },
-  { ar: "أَجْنَبِيَّة", translit: "ajnabiyya", def: "Femme étrangère : sans lien de parenté avec la personne dont on parle." }
+  { ar: "أَجْنَبِيَّة", translit: "ajnabiyya", def: "Femme étrangère : sans lien de parenté avec la personne dont on parle." },
+  /* Unité 237 */
+  { ar: "قَبْر", translit: "qabr", def: "Tombe." }
 /* FIN-GLOSSAIRE */
 ]);
