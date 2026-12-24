@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 42 — v42.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 42 — v42.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-16 (la prière du vendredi).
    v42.0 : unité 205 — sal-01-16-32 à -35, le lavage du vendredi, ce qui est permis autour du sermon (Mawāhib, t. 2, p. 174–177 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 384–386) (2026-12-24) ; nouvelle partie : sal-01-p41.js est figé à ≈ 163 Ko ;
-           n° 1277 à 1279 ; témoins : al-Kharashī et al-ʿAdawī (91/439–440), al-Mawwāq (21611/692–695), ʿUlaysh (21614/432–434). */
+           n° 1277 à 1279 ; témoins : al-Kharashī et al-ʿAdawī (91/439–440), al-Mawwāq (21611/692–695), ʿUlaysh (21614/432–434).
+   v42.1 : unité 206 — sal-01-16-35b à -38b, éternuer, l'échange avec le prédicateur, les actes déconseillés ce jour-là (Mawāhib,
+           t. 2, p. 177–178 ; al-Dardīr / al-Dasūqī, t. 1, p. 386–387) (2026-12-24) ; n° 1280 à 1283 ; témoins : al-Kharashī et
+           al-ʿAdawī (91/440–442), al-Mawwāq (21611/696–698), ʿUlaysh (21614/434–435). */
 App.data.ajouterFiches([
   /* Unité 205 — sal-01-16-32 à -35 : le lavage du vendredi ; ce qui est permis autour du sermon et pendant qu'il est dit */
   {
@@ -396,6 +399,387 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 385–386 (Shamela 21604, pages 384–385) ; témoins : al-Kharashī et al-ʿAdawī (91/440) ; al-Mawwāq (21611/695) ; ʿUlaysh (21614/434)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-205 */
+  /* Unité 206 — sal-01-16-35b à -38b : éternuer, l'échange avec le prédicateur, les actes déconseillés ce jour-là */
+  {
+    id: "sal-01-16-35b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 35,
+    titre: "Comme la louange à voix basse de celui qui éternue",
+    titre_ar: "كَحَمْدِ عَاطِسٍ سِرًّا",
+    objectif: "Savoir quoi dire, et ne pas dire, quand on éternue pendant le sermon.",
+    matn: "كَحَمْدِ عَاطِسٍ سِرًّا",
+    regle_pratique: "Si vous éternuez pendant le sermon, louez Allah à voix basse ; ceux qui vous entourent ne vous répondent pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Le passage ne précise pas d'effet. Le dire à voix haute est déconseillé (al-Dardīr)."
+    },
+    explication: "Khalīl dit « permis », mais al-Dardīr précise que cela veut dire ici « recommandé ». Louer Allah après avoir éternué est demandé en tout temps ; la question était de savoir si le sermon l'empêche. Il ne l'empêche pas, pourvu qu'on le dise tout bas. C'est différent de la prière : là, celui qui éternue laisse la louange, même à voix basse, car il est occupé à plus important (al-ʿAdawī). Les voisins, eux, ne disent pas la formule habituelle : « وَلَا يُشَمِّتُهُ غَيْرُهُ » (al-Kharashī, d'après la Mudawwana).",
+    aqwal: [
+      { auteur: "Mālik, la Mudawwana (par al-Mawwāq)", avis: "Celui qui éternue loue Allah à voix basse.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Il le fait seulement en lui-même.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : à voix basse, et au sens de recommandé, « فِي الْجَوَازِ بِمَعْنَى النَّدْبِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Abū l-Ḥasan, par al-ʿAdawī : les voisins ne répondent pas par la parole, mais peuvent le faire d'un signe."
+    ],
+    divergences: [
+      "Point à comparer — recommandé ou sunna ? ʿAbd al-Bāqī et ash-Shabrakhītī préfèrent « recommandé » ; at-Tatāʾī ne cite que « sunna », et Muṣṭafā ar-Rammāṣī l'approuve (al-Dasūqī)."
+    ],
+    exemple: "Pendant le sermon, Walid éternue. Il dit « al-hamdou li-llâh » pour lui seul. Son voisin, qui l'a entendu éternuer, se tait et continue d'écouter.",
+    erreurs_frequentes: [
+      "Répondre à voix haute à celui qui éternue pendant le sermon.",
+      "Appliquer la même règle pendant la prière, où l'on ne dit pas cette louange."
+    ],
+    termes: [
+      { ar: "تَشْمِيتُ الْعَاطِسِ", translit: "tachmîtou l-ʿâtis", def: "Dire « yarhamouka Llâh » (que Dieu te fasse miséricorde) à celui qui éternue et loue Dieu." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Walid éternue pendant le sermon. Que fait-il ?", choix: ["Il loue Allah à voix haute", "Il loue Allah à voix basse", "Il sort refaire ses ablutions", "Il s'excuse auprès de l'imam"], bonne: 1, explication: "« حَمِدَ اللَّهَ سِرًّا فِي نَفْسِهِ »." },
+      { q: "Que fait son voisin ?", choix: ["Il répond à voix haute", "Il lui serre la main", "Il ne dit rien", "Il se lève"], bonne: 2, explication: "« وَلَا يُشَمِّتُهُ غَيْرُهُ »." },
+      { q: "Et si l'on éternue pendant la prière ?", choix: ["On laisse cette louange", "On la dit à voix haute", "On la dit deux fois", "On recommence la prière"], bonne: 0, explication: "« يُنْدَبُ لَهُ تَرْكُ الْحَمْدِ سِرًّا وَجَهْرًا »." },
+      { q: "Que veut dire « permis » dans cette fiche, selon al-Dardīr ?", choix: ["Déconseillé", "Obligatoire", "Indifférent", "Recommandé"], bonne: 3, explication: "« بِمَعْنَى النَّدْبِ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "386" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 386 (Shamela 21604, page 385) ; témoins : al-Kharashī et al-ʿAdawī (91/440–441) ; al-Mawwāq (21611/696) ; ʿUlaysh (21614/434)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-36",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 36,
+    titre: "Permis au prédicateur d'interdire et d'ordonner, et permis de lui répondre",
+    titre_ar: "وَنَهْيُ خَطِيبٍ وَأَمْرُهُ وَإِجَابَتُهُ",
+    objectif: "Savoir dans quel cas une parole échangée avec le prédicateur est permise.",
+    matn: "وَنَهْيُ خَطِيبٍ وَأَمْرُهُ وَإِجَابَتُهُ",
+    regle_pratique: "Pendant le sermon, le prédicateur peut reprendre quelqu'un ou lui donner un ordre, et celui à qui il s'adresse peut lui répondre ; les autres ne prennent pas la parole.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Ni l'un ni l'autre n'est compté comme ayant parlé à tort pendant le sermon (la Mudawwana, par al-Mawwāq)."
+    },
+    explication: "Parler pendant le sermon est interdit aux fidèles (fiche 40). Le prédicateur fait exception : il peut dire « tais-toi » ou « ne passe pas entre les gens ». Al-ʿAdawī rappelle que le Prophète ﷺ a dit à un homme qui enjambait les rangs de s'asseoir. L'homme interpellé peut expliquer son geste. Mais si le prédicateur s'arrête, hésitant, personne ne lui souffle la suite : il n'a rien demandé, « مِنْ غَيْرِ أَنْ يَطْلُبَ مِنْهُ الْكَلَامَ » (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Mālik, la Mudawwana (par al-Mawwāq)", avis: "Pas de mal à ce que l'imam parle dans son sermon pour ordonner ou interdire.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, la Mudawwana (par al-Mawwāq)", avis: "Celui que l'imam a interpellé et qui lui répond n'a pas parlé à tort.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis au prédicateur et à celui à qui il parle, « فِيمَا يَجُوزُ لَهُ التَّكَلُّمُ فِيهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite Ibn Ḥajar sur un autre cas : quelqu'un pose une question pendant le sermon. Mālik et Aḥmad disent que le prédicateur n'interrompt pas son sermon ; il répond après.",
+      "Ibn Ḥajar préfère distinguer : si la question touche à la religion et presse, il répond aussitôt, comme le Prophète ﷺ avec un étranger venu apprendre sa religion ; sinon, il attend (par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Point à comparer — la formule « lui répondre ». On peut comprendre : l'auditeur répond au prédicateur, ou : le prédicateur répond à un auditeur, comme ʿAlī le fit du haut de la chaire (al-Dasūqī). Cette seconde lecture s'écarte de ce qu'Ibn Ḥajar rapporte de Mālik."
+    ],
+    exemple: "L'imam dit à un homme qui enjambe les rangs : « Assieds-toi. » L'homme répond : « J'ai été appelé pour une urgence. » Ni l'un ni l'autre n'a commis de faute.",
+    erreurs_frequentes: [
+      "Se joindre au prédicateur pour reprendre quelqu'un à voix haute.",
+      "Souffler à l'imam ses mots quand il s'arrête."
+    ],
+    termes: [
+      { ar: "لَاغٍ", translit: "lâghin", def: "Celui qui parle à tort pendant le sermon." }
+    ],
+    quiz: [
+      { q: "Mise en situation : l'imam demande à un homme pourquoi il passe entre les rangs. Peut-il répondre ?", choix: ["Oui", "Non, il doit se taire", "Seulement par écrit", "Seulement après la prière"], bonne: 0, explication: "« مَنْ كَلَّمَهُ الْإِمَامُ فَرَدَّ عَلَيْهِ »." },
+      { q: "L'imam s'arrête au milieu de son sermon. Que font les fidèles ?", choix: ["Ils lui soufflent la suite", "Ils commencent la prière", "Ils se taisent", "Ils l'interrogent"], bonne: 2, explication: "« فَلَا يَرُدُّ عَلَيْهِ أَحَدٌ »." },
+      { q: "Un fidèle pose une question pendant le sermon. Que fait le prédicateur, selon ce qu'on rapporte de Mālik ?", choix: ["Il répond après le sermon", "Il répond aussitôt", "Il annule le sermon", "Il fait répondre un autre"], bonne: 0, explication: "« بَلْ إذَا فَرَغَ يُجِيبُهُ »." },
+      { q: "Le prédicateur dit à quelqu'un de se taire. Quel jugement ?", choix: ["Son sermon est nul", "C'est interdit", "C'est permis", "Il doit s'excuser"], bonne: 2, explication: "« لَا بَأْسَ أَنْ يَتَكَلَّمَ الْإِمَامُ فِي خُطْبَتِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "177" },
+    alertes: [
+      "Texte : le « ص » porte « وَأَمْرُهُ » ; al-Dardīr, al-Kharashī et le Mukhtaṣar seul : « أَوْ أَمْرُهُ » (n° 1248) ; même sens.",
+      "Corrigé : al-ʿAdawī (91/441) cite al-Kharashī avec « وَيَكُونُ لَاغِيًا » ; le texte commenté porte « وَلَا يَكُونُ لَاغِيًا » (n° 1280).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 386 (Shamela 21604, page 385) ; témoins : al-Kharashī et al-ʿAdawī (91/440–441) ; al-Mawwāq (21611/696) ; ʿUlaysh (21614/434)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-36b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 36,
+    titre: "Déconseillé : faire les sermons sans être en état de pureté",
+    titre_ar: "وَكُرِهَ تَرْكُ طُهْرٍ فِيهِمَا",
+    objectif: "Savoir ce que vaut un sermon fait sans ablutions.",
+    matn: "وَكُرِهَ تَرْكُ طُهْرٍ فِيهِمَا",
+    regle_pratique: "Celui qui fait les deux sermons doit de préférence avoir ses ablutions : les faire sans est déconseillé, mais les sermons restent valables.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Les sermons sont valables. Mais celui qui est en état de janâba commet un acte interdit en restant dans la mosquée (al-Dardīr)."
+    },
+    explication: "Le sermon n'est pas la prière : c'est un rappel qui la précède, et la pureté n'en est pas une condition. Elle le rend plus parfait : « إنَّمَا هِيَ شَرْطُ كَمَالٍ » (al-Dardīr). Pour les ablutions mineures, la réserve s'arrête là. Pour la janâba, il s'y ajoute une autre règle : on ne reste pas dans la mosquée dans cet état. L'imam qui s'en souvient pendant le sermon descend donc se laver ; les gens l'attendent si ce n'est pas long, et il reprend où il en était (Saḥnūn, par al-Kharashī).",
+    aqwal: [
+      { auteur: "Avis répandu (al-Dardīr, al-Kharashī)", avis: "La pureté n'est pas une condition des deux sermons.", statut: "mashhur" },
+      { auteur: "ʿAbd al-Wahhāb (par al-Mawwāq)", avis: "Prêcher sans ablutions est déconseillé, mais valable.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : déconseillé, et non annulatif, « عَلَى الْمَشْهُورِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : si l'imam en état de janâba termine quand même son sermon, puis se fait remplacer pour la prière, celle-ci vaut pour les fidèles ; al-ʿAdawī précise que lui a commis un acte interdit."
+    ],
+    divergences: [],
+    exemple: "Au début du second sermon, l'imam se rend compte qu'il n'a plus ses ablutions. Son sermon reste valable. Il ne peut diriger la prière qu'après les avoir refaites, ou se fait remplacer.",
+    erreurs_frequentes: [
+      "Croire que la prière du vendredi est à refaire parce que l'imam a prêché sans ablutions.",
+      "Confondre le sermon et la prière : sans ablutions, la prière, elle, n'est pas valable."
+    ],
+    termes: [
+      { ar: "جَنَابَة", translit: "janâba", def: "État de celui qui doit faire le lavage complet après un rapport ou la sortie du sperme." }
+    ],
+    quiz: [
+      { q: "Mise en situation : l'imam s'aperçoit, après les sermons, qu'il les a faits sans ablutions. Que valent-ils ?", choix: ["Ils sont valables", "Ils sont nuls", "Ils sont à refaire le lendemain", "Seul le premier compte"], bonne: 0, explication: "« فَلَيْسَ مِنْ شَرْطِهِمَا الطَّهَارَةُ »." },
+      { q: "Quel est le jugement de cet acte ?", choix: ["Interdit", "Déconseillé", "Recommandé", "Obligatoire"], bonne: 1, explication: "« وَكُرِهَ لِلْخَطِيبِ تَرْكُ طُهْرٍ »." },
+      { q: "Pourquoi est-ce plus grave en état de janâba ?", choix: ["Le sermon devient nul", "Les fidèles doivent partir", "Il est interdit de rester ainsi dans la mosquée", "Il faut jeûner"], bonne: 2, explication: "« وَإِنْ حَرُمَ عَلَيْهِ الْمُكْثُ فِي الْمَسْجِدِ »." },
+      { q: "Selon Saḥnūn, que fait l'imam qui se rappelle cet état pendant le sermon ?", choix: ["Il continue sans rien dire", "Il annule la prière", "Il prie le ẓuhr", "Il descend se laver"], bonne: 3, explication: "« نَزَلَ لِلْغُسْلِ وَانْتَظَرُوهُ إنْ قَرُبَ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "386" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 386 (Shamela 21604, page 385) ; témoins : al-Kharashī et al-ʿAdawī (91/441) ; al-Mawwāq (21611/696–697) ; ʿUlaysh (21614/435)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-37",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 37,
+    titre: "Déconseillé : cesser le travail ce jour-là",
+    titre_ar: "وَالْعَمَلُ يَوْمَهَا",
+    objectif: "Savoir si le vendredi est un jour où il faut s'arrêter de travailler.",
+    matn: "وَالْعَمَلُ يَوْمَهَا",
+    regle_pratique: "Ne cessez pas le travail le vendredi pour sacraliser ce jour : c'est déconseillé ; vous arrêter pour vous reposer est permis, et vous arrêter pour préparer la prière est méritoire.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Tout dépend de l'intention : déconseillé pour honorer le jour, permis pour se reposer, récompensé pour préparer la prière."
+    },
+    explication: "Le vendredi n'est pas un jour chômé par la religion. Ce qui est déconseillé, c'est de s'arrêter « تَعْظِيمًا لِلْيَوْمِ », comme d'autres communautés le font le samedi ou le dimanche. Se reposer est une affaire personnelle, donc permise, sauf si la famille devait en manquer du nécessaire : ce serait alors interdit (al-Dasūqī). Et prendre du temps pour se laver, soigner ses vêtements ou venir de loin à la mosquée est une bonne action, « فَحَسَنٌ يُثَابُ عَلَيْهِ » (Sanad, par al-Ḥaṭṭāb).",
+    aqwal: [
+      { auteur: "Avis transmis dans l'école (Ibn ʿArafa, par al-Mawwāq)", avis: "Il est déconseillé de cesser le travail le vendredi à la manière des gens du Livre.", statut: "non_precise" },
+      { auteur: "Aṣbagh (par al-Mawwāq)", avis: "S'arrêter pour se reposer : pas de mal ; en faire une pratique religieuse : rien de bon.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : déconseillé si l'on veut honorer le jour, « وَجَازَ لِلِاسْتِرَاحَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī regarde aussi le travail lui-même : celui qui détourne des devoirs du vendredi est déconseillé ; celui qui les prépare est recommandé."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, d'après Sanad, et al-Dardīr donnent les trois mêmes cas."
+    ],
+    exemple: "Rachid ferme son atelier le vendredi à onze heures pour se laver et marcher jusqu'à la mosquée : c'est méritoire. Il rouvre ensuite sans gêne. Il n'a pas à fermer toute la journée comme si le travail y était défendu.",
+    erreurs_frequentes: [
+      "Penser que travailler le vendredi est un péché.",
+      "Faire du vendredi un jour chômé par religion."
+    ],
+    termes: [
+      { ar: "أَهْلُ الْكِتَابِ", translit: "ahlou l-kitâb", def: "« Les gens du Livre » : les juifs et les chrétiens." }
+    ],
+    quiz: [
+      { q: "Mise en situation : Rachid ferme son atelier le vendredi matin pour se laver et aller à la mosquée. Quel jugement ?", choix: ["C'est déconseillé", "C'est méritoire", "C'est interdit", "C'est sans valeur"], bonne: 1, explication: "« وَنُدِبَ لِلِاشْتِغَالِ بِتَحْصِيلِ مَنْدُوبَاتِهَا »." },
+      { q: "Un autre cesse tout travail ce jour-là pour sacraliser le jour. Quel jugement ?", choix: ["C'est une sunna", "C'est obligatoire", "C'est recommandé", "C'est déconseillé"], bonne: 3, explication: "« إذَا تَرَكَهُ تَعْظِيمًا لِلْيَوْمِ »." },
+      { q: "S'arrêter de travailler le vendredi pour se reposer : quel jugement ?", choix: ["C'est permis", "C'est interdit", "C'est obligatoire", "C'est un péché"], bonne: 0, explication: "« وَأَمَّا تَرْكُ الْعَمَلِ لِلِاسْتِرَاحَةِ فَمُبَاحٌ »." },
+      { q: "Quand ce repos devient-il interdit, selon al-Dasūqī ?", choix: ["Quand il dure plus d'une heure", "Quand on le prend chez soi", "Quand la famille en manquerait du nécessaire", "Quand on le prend après la prière"], bonne: 2, explication: "« ضَيَاعُ عِيَالِهِ وَإِلَّا حَرُمَ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "177" },
+    alertes: [
+      "Texte : « تَرْكُ », cesser, est dans le segment précédent (36b) et porte aussi sur « الْعَمَلِ » (n° 1248) ; sans lui, on croirait à tort que le travail est déconseillé.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 386 (Shamela 21604, page 385) ; témoins : al-Kharashī et al-ʿAdawī (91/441) ; al-Mawwāq (21611/697) ; ʿUlaysh (21614/435)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-37b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 37,
+    titre: "Déconseillé : que ceux qui n'y sont pas tenus vendent au marché à l'heure de la jumuʿa",
+    titre_ar: "وَبَيْعُ كَعَبْدٍ بِسُوقٍ وَقْتَهَا",
+    objectif: "Savoir qui peut vendre et acheter pendant la prière du vendredi.",
+    matn: "وَبَيْعُ كَعَبْدٍ بِسُوقٍ وَقْتَهَا",
+    regle_pratique: "Du moment où le prédicateur s'assoit en chaire jusqu'à la fin de la prière, celui qui est tenu à la prière du vendredi n'a le droit ni de vendre ni d'acheter ; ceux qui n'y sont pas tenus évitent de commercer entre eux au marché, et ne commercent pas avec celui qui y est tenu.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Commercer à cette heure avec une personne tenue à la prière du vendredi est interdit aux deux, « عَلَى الْمُعْتَمَدِ » (al-Dasūqī)."
+    },
+    explication: "Le voyageur et la femme, par exemple, ne sont pas tenus à la prière du vendredi. Peuvent-ils tenir boutique à cette heure ? Au marché, non : ils seraient seuls à vendre et prendraient tout le gain, « لِئَلَّا يَسْتَبِدُّوا بِالرِّبْحِ », pendant que les autres prient (al-Dardīr). Hors du marché, ou en dehors de cette heure, ils commercent librement entre eux. L'heure commence quand le prédicateur s'assoit, au second appel, et finit avec la prière.",
+    aqwal: [
+      { auteur: "Khalīl et al-Dardīr", avis: "Déconseillé à ceux qui ne sont pas tenus, entre eux, au marché.", statut: "non_precise" },
+      { auteur: "La Mudawwana, telle que la comprennent Muṣṭafā ar-Rammāṣī et al-Bunānī (par al-Dasūqī)", avis: "Interdit au marché à cette heure, à ceux qui sont tenus comme à ceux qui ne le sont pas.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Dasūqī)", avis: "Ceux qui ne sont pas tenus peuvent vendre hors des marchés ; dans les marchés, non.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : interdit dès qu'une des deux personnes est tenue à cette prière (al-Dasūqī). Entre personnes qui n'y sont pas tenues, au marché : non tranché, déconseillé (al-Dardīr) ou interdit (al-Bunānī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī défend l'avis de Khalīl : la Mudawwana n'annule pas la vente conclue entre deux personnes non tenues ; c'est donc qu'elle n'est pas interdite."
+    ],
+    divergences: [
+      "Divergence — déconseillé ou interdit entre personnes non tenues. Certains lisent la Mudawwana ainsi : le gouvernant les empêche de vendre, sans que ce soit un péché. Al-Bunānī répond qu'elle met les deux groupes sur le même pied (al-Dasūqī)."
+    ],
+    exemple: "Une commerçante tient un étal sur la place du marché. Le vendredi, elle ferme au second appel et rouvre quand la prière est finie. Pendant ce temps, elle peut vendre un meuble à une voisine, chez elle.",
+    erreurs_frequentes: [
+      "Faire ses achats pendant le sermon auprès d'un vendeur qui n'est pas tenu à cette prière, en se croyant en règle.",
+      "Penser que le commerce est interdit toute la journée du vendredi."
+    ],
+    termes: [
+      { ar: "سُوق", translit: "soûq", def: "Marché : lieu public où l'on vend et achète." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un homme tenu à la prière du vendredi veut acheter à une commerçante pendant le sermon. Quel jugement ?", choix: ["C'est permis", "C'est recommandé", "C'est seulement contraire au mieux", "C'est interdit"], bonne: 3, explication: "« فَيَحْرُمُ عَلَيْهِ الْبَيْعُ وَالشِّرَاءُ وَقْتَهَا »." },
+      { q: "Pourquoi demande-t-on à ceux qui ne sont pas tenus de ne pas vendre au marché à cette heure ?", choix: ["Le marché est loin", "Ils prendraient seuls tout le gain", "Ils doivent dormir", "Les prix montent"], bonne: 1, explication: "« دُونَ السَّاعِينَ لَهَا »." },
+      { q: "Quand cette heure commence-t-elle ?", choix: ["À l'aube", "À midi la veille", "À la fin de la prière", "Quand le prédicateur s'assoit en chaire"], bonne: 3, explication: "« مِنْ حِينِ جُلُوسِ الْخَطِيبِ عَلَى الْمِنْبَرِ »." },
+      { q: "Deux voyageurs font affaire à cette heure, hors du marché. Quel jugement ?", choix: ["C'est interdit", "C'est permis", "C'est déconseillé", "La vente est nulle"], bonne: 1, explication: "« لَا بِغَيْرِ سُوقٍ وَلَا بِغَيْرِ وَقْتِهَا »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "386" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Muʿtamad non tranché entre personnes non tenues : alerte non bloquante, car la conduite à tenir est la même (éviter).",
+      "Précisé : al-ʿAdawī (91/441) cite la Mudawwana sans les mots « وَمَنْ لَا تَلْزَمُهُ » ; al-Dasūqī les donne, et l'objection repose sur eux (n° 1281).",
+      "Précisé : al-Dasūqī finit par « خِلَافًا لِمَنْ قَالَ بِالْكَرَاهَةِ فِي حَقِّ مَنْ تَلْزَمُهُ » ; d'après la phrase, qui parle de ceux qui ne sont pas tenus, il faut sans doute lire « لَا تَلْزَمُهُ » (n° 1282).",
+      "Le segment cite l'esclave comme exemple, donnée d'une époque où l'esclavage existait ; la règle pratique garde ce qui s'applique aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 386 (Shamela 21604, page 385) ; témoins : al-Kharashī et al-ʿAdawī (91/441) ; al-Mawwāq (21611/697) ; ʿUlaysh (21614/435)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-37c",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 37,
+    titre: "Déconseillé : une surérogatoire de l'imam avant la jumuʿa",
+    titre_ar: "وَتَنَفُّلُ إمَامٍ قَبْلَهَا",
+    objectif: "Savoir ce que fait l'imam en entrant dans la mosquée le vendredi.",
+    matn: "وَتَنَفُّلُ إمَامٍ قَبْلَهَا",
+    regle_pratique: "L'imam qui entre dans la mosquée à l'heure du sermon monte directement en chaire : il est déconseillé qu'il prie d'abord une prière surérogatoire ; s'il arrive en avance, ou si les gens ne sont pas encore là, il prie la salutation de la mosquée.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "La salutation de la mosquée est faite pour celui qui va s'asseoir. L'imam qui arrive à l'heure ne s'assoit pas parmi les gens : il commence aussitôt une obligation. C'est la raison donnée par al-Bājī : « لِأَنَّهُ يَشْرَعُ فِي فَرْضٍ ». Si le temps du sermon n'est pas venu, ou s'il attend que le groupe se forme, cette raison n'existe plus ; prier deux rakʿa lui est alors recommandé, comme à tout le monde.",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "La sunna est qu'il monte en chaire dès son entrée, sans prier ; ne prie que celui qui veut s'asseoir.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : déconseillé, « حَيْثُ دَخَلَ لِيَرْقَى الْمِنْبَرَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kharashī : s'il est venu tôt, pas de mal à ce qu'il prie et s'assoie avec les gens ; al-ʿAdawī précise que c'est même recommandé."
+    ],
+    divergences: [],
+    exemple: "L'imam entre à l'heure du sermon, la mosquée est pleine : il va droit à la chaire. La semaine suivante, il arrive vingt minutes plus tôt : il prie deux rakʿa et s'assoit parmi les fidèles.",
+    erreurs_frequentes: [
+      "Reprocher à l'imam de ne pas avoir prié en entrant.",
+      "Croire que cette règle vaut pour les fidèles qui arrivent avant lui."
+    ],
+    termes: [
+      { ar: "تَحِيَّةُ الْمَسْجِدِ", translit: "tahiyyatou l-masjid", def: "Salutation de la mosquée : deux rakʿa que l'on prie en entrant, avant de s'asseoir." }
+    ],
+    quiz: [
+      { q: "Mise en situation : l'imam entre à l'heure du sermon, devant une mosquée pleine. Que fait-il ?", choix: ["Il prie deux rakʿa", "Il s'assoit au premier rang", "Il ressort", "Il monte en chaire"], bonne: 3, explication: "« أَنْ يَرْقَى الْمِنْبَرَ إثْرَ دُخُولِهِ وَلَا يَرْكَعَ »." },
+      { q: "Il arrive bien avant l'heure. Que lui recommande-t-on ?", choix: ["De prier la salutation de la mosquée", "De monter en chaire", "De rester debout", "De commencer la prière"], bonne: 0, explication: "« نُدِبَتْ التَّحِيَّةُ »." },
+      { q: "Quelle raison al-Bājī donne-t-il ?", choix: ["Il est fatigué", "Il gênerait les rangs", "Il commence une obligation", "Il a déjà prié chez lui"], bonne: 2, explication: "« يَشْرَعُ فِي فَرْضٍ »." },
+      { q: "Qui doit prier en entrant, selon al-Bājī ?", choix: ["Celui qui va s'asseoir", "Celui qui va prêcher", "Celui qui lance l'appel", "Personne le vendredi"], bonne: 0, explication: "« وَإِنَّمَا يَرْكَعُ مَنْ يُرِيدُ الْجُلُوسَ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "386" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 386 (Shamela 21604, page 385) ; témoins : al-Kharashī et al-ʿAdawī (91/441) ; al-Mawwāq (21611/697) ; ʿUlaysh (21614/435)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-38",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 38,
+    titre: "Ou de celui qui est assis au moment de l'appel",
+    titre_ar: "أَوْ جَالِسٍ عِنْدَ الْأَذَانِ",
+    objectif: "Savoir si l'on se lève pour prier quand on entend le premier appel du vendredi.",
+    matn: "أَوْ جَالِسٍ عِنْدَ الْأَذَانِ",
+    regle_pratique: "Si vous êtes déjà assis dans la mosquée, ne vous levez pas pour prier au premier appel du vendredi comme si c'était un devoir de ce moment : c'est déconseillé, surtout si les gens vous prennent pour modèle ; celui qui entre, ou qui priait déjà, n'est pas concerné.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Cette règle complète la précédente : sont déconseillées la prière surérogatoire de l'imam avant la prière du vendredi, et celle de l'homme déjà assis au moment de l'appel. Il s'agit du premier appel, lancé avant que l'imam ne sorte. On craint que les gens ne finissent par croire cette prière obligatoire : « خَوْفَ اعْتِقَادِ الْعَامَّةِ وُجُوبَهُ » (al-Dardīr). Al-Madkhal y voit un usage que les premières générations ne connaissaient pas ; il n'interdit pas de prier à ce moment, mais d'en faire une habitude attachée à l'appel. Une fois l'imam sorti, la règle est plus stricte : commencer une prière devient interdit (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Mukhtaṣar al-Waqār (par al-Ḥaṭṭāb)", avis: "Il est déconseillé que les gens se lèvent prier après l'appel, le vendredi comme les autres jours.", statut: "non_precise" },
+      { auteur: "Les savants de l'école (ash-Shāriḥ, par al-Ḥaṭṭāb)", avis: "C'est par crainte qu'on la croie obligatoire ; celui qui la fait pour lui-même, sans en faire une sunna, ne fait rien de mal.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : déconseillé à celui que l'on prend pour modèle, au premier appel ; « وَلَا لِغَيْرِ مَنْ يُقْتَدَى بِهِ » (al-Dardīr).",
+    tarjih_hattab: "Il veut que l'on restreigne la formule de Khalīl : « وَيَنْبَغِي أَنْ يُقَيَّدَ كَلَامُ الْمُصَنِّفَ » ; ce n'est déconseillé que si l'on en fait une sunna.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb : puisqu'il s'agit du premier appel, la règle n'est pas propre au vendredi ; elle vaut aussi pour l'appel des autres prières."
+    ],
+    divergences: [
+      "Point à comparer — de quel appel s'agit-il ? Ibn Ghāzī : celui des autres prières, sinon Khalīl se contredirait plus loin. Al-Dasūqī préfère la lecture d'al-Ḥaṭṭāb et d'at-Tatāʾī, le premier appel du vendredi : l'imam n'est pas encore sorti, il n'y a donc pas de contradiction.",
+      "Complément — après la prière du vendredi, al-Dardīr déconseille aussi la prière surérogatoire dans la mosquée jusqu'à ce que les gens partent ; le mieux est de la faire chez soi."
+    ],
+    exemple: "Un professeur respecté est assis dans la mosquée depuis midi. Au premier appel, il reste assis, pour que ses élèves ne croient pas qu'il faille prier à ce moment-là. Un homme qui entre au même instant prie ses deux rakʿa de salutation.",
+    erreurs_frequentes: [
+      "Croire que deux rakʿa sont obligatoires entre les deux appels du vendredi.",
+      "Interrompre une prière déjà commencée parce que l'appel retentit."
+    ],
+    termes: [
+      { ar: "تَنَفُّل", translit: "tanaffoul", def: "Faire une prière surérogatoire." }
+    ],
+    quiz: [
+      { q: "Mise en situation : un professeur que tout le monde imite est assis dans la mosquée au premier appel. Que lui conseille-t-on ?", choix: ["De se lever prier deux rakʿa", "De rester assis", "De sortir", "De répéter l'appel debout"], bonne: 1, explication: "« تَنَفُّلُ جَالِسٍ عِنْدَ الْأَذَانِ »." },
+      { q: "Que craint-on ?", choix: ["Que l'imam soit en retard", "Que les rangs soient vides", "Que les gens croient cette prière obligatoire", "Que l'appel soit couvert"], bonne: 2, explication: "« خَشْيَةَ اعْتِقَادِ فَرْضِيَّتِهِ »." },
+      { q: "Un homme priait déjà quand l'appel a retenti. Que fait-il ?", choix: ["Il s'interrompt", "Il continue", "Il recommence", "Il s'assoit aussitôt"], bonne: 1, explication: "« فَإِنَّهُ يَسْتَمِرُّ قَائِمًا يَتَنَفَّلُ »." },
+      { q: "Où est-il préférable de faire la prière surérogatoire qui suit celle du vendredi ?", choix: ["Au premier rang", "Derrière l'imam", "Dans la cour de la mosquée", "Chez soi"], bonne: 3, explication: "« وَالْأَفْضَلُ أَنْ يَتَنَفَّلَ فِي بَيْتِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "177-178" },
+    alertes: [
+      "Corrigé : al-Dardīr porte « بِالْمَسْجِدِ بِمَنْ يُقْتَدَى بِهِ » ; al-Dasūqī, qui le cite, a « مِمَّنْ يُقْتَدَى بِهِ » (n° 1283).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 386–387 (Shamela 21604, pages 385–386) ; témoins : al-Kharashī et al-ʿAdawī (91/441–442) ; al-Mawwāq (21611/697–698) ; ʿUlaysh (21614/435)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-16-38b",
+    kitab: "sal", bab: "01", fasl: "16", ordre: 38,
+    titre: "Déconseillé : la venue d'une jeune femme",
+    titre_ar: "وَحُضُورُ شَابَّةٍ",
+    objectif: "Connaître la position du texte sur la venue des femmes à la prière du vendredi, et sa raison.",
+    matn: "وَحُضُورُ شَابَّةٍ",
+    regle_pratique: "La prière du vendredi n'est pas obligatoire pour les femmes ; selon Khalīl et ses commentateurs, il est déconseillé à une jeune femme de s'y rendre, à cause de la foule, et permis à une femme âgée. Si elle y prie, sa prière est valable et remplace le ẓuhr.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Celle qui a prié avec l'imam n'a pas à faire le ẓuhr : « أَجْزَأَتْهُمْ عَنْ الظُّهْرِ » (al-Dasūqī)."
+    },
+    explication: "Le texte donne une raison précise : « لِكَثْرَةِ الزِّحَامِ فِي الْجُمُعَةِ », la foule est grande ce jour-là, et hommes et femmes risquent de s'y bousculer. C'est pourquoi al-Dardīr ne dit pas la même chose des autres prières : la jeune femme peut y aller, car il y a moins de monde. Il distingue trois cas : la femme âgée, à qui c'est permis ; la jeune femme, à qui c'est déconseillé ; celle dont la venue ferait craindre une tentation, à qui c'est interdit, pour toutes les prières.",
+    aqwal: [
+      { auteur: "Al-Dardīr, al-Kharashī et ʿUlaysh", avis: "Déconseillé à la jeune femme lorsqu'on ne craint pas de tentation ; interdit sinon.", statut: "non_precise" },
+      { auteur: "Al-ʿAdawī (par al-Dasūqī)", avis: "La femme âgée qui attire encore les regards est comme la jeune femme.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : déconseillé (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celle qui se rend à cette prière suit les mêmes usages que les autres fidèles : le lavage du vendredi lui est recommandé à titre de sunna (fiche 32)."
+    ],
+    divergences: [],
+    exemple: "Une femme âgée va à la prière du vendredi avec ses voisines : c'est permis. Sa petite-fille prie le ẓuhr à la maison ; si elle l'avait accompagnée et avait prié avec l'imam, sa prière aurait été valable.",
+    erreurs_frequentes: [
+      "Dire que la prière du vendredi d'une femme n'est pas valable.",
+      "Étendre cette réserve à toutes les prières à la mosquée, alors qu'al-Dardīr la lie à la foule du vendredi."
+    ],
+    termes: [
+      { ar: "شَابَّة", translit: "châbba", def: "Jeune femme." },
+      { ar: "مُتَجَالَّة", translit: "moutajâlla", def: "Femme âgée, qui n'attire plus les regards." }
+    ],
+    quiz: [
+      { q: "Mise en situation : une jeune femme est allée à la prière du vendredi et l'a faite avec l'imam. Doit-elle prier le ẓuhr ?", choix: ["Non, sa prière lui suffit", "Oui, quatre rakʿa", "Oui, deux rakʿa", "Oui, avant la nuit"], bonne: 0, explication: "« إذَا دَخَلُوا مَعَ الْإِمَامِ أَجْزَأَتْهُمْ عَنْ الظُّهْرِ »." },
+      { q: "Quelle raison al-Dardīr donne-t-il à cette réserve ?", choix: ["La longueur du sermon", "La foule du vendredi", "L'heure de la prière", "La distance"], bonne: 1, explication: "« لِكَثْرَةِ الزِّحَامِ فِي الْجُمُعَةِ »." },
+      { q: "Que dit-il de la venue de la jeune femme aux autres prières ?", choix: ["Elle est obligatoire", "Elle est toujours interdite", "Elle est nulle", "Elle est permise"], bonne: 3, explication: "« بِخِلَافِ غَيْرِ الْجُمُعَةِ فَيَجُوزُ »." },
+      { q: "Et pour la femme âgée, le vendredi ?", choix: ["C'est déconseillé", "C'est interdit", "C'est permis", "C'est obligatoire"], bonne: 2, explication: "« وَجَازَ لِمُتَجَالَّةٍ »." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "386-387" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "La fiche expose la position du texte et sa raison ; elle ne tranche pas un cas personnel.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 383 et 386–387 (Shamela 21604, pages 382, 385–386) ; témoins : al-Kharashī et al-ʿAdawī (91/442) ; al-Mawwāq (21611/698) ; ʿUlaysh (21614/435)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-206 */
 ]);
