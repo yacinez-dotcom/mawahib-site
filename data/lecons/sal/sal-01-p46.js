@@ -1,13 +1,16 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 46 — v46.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 46 — v46.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : suite du faṣl sal-01-19 (la prière de l'éclipse).
+   Cette partie : suite du faṣl sal-01-19 (la prière de l'éclipse) ; faṣl sal-01-20 (la prière pour la pluie).
    v46.0 : unité 226 — sal-01-19-07 à -14, récitation, longueur, temps, retardataire, fin de l'éclipse (Mawāhib, t. 2, p. 201–204 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 403–404) (2026-12-24) ; nouvelle partie : sal-01-p45.js est figé à ≈ 162 Ko ; n° 1338 à 1340 ;
            témoins : al-Kharashī et al-ʿAdawī (91/461–462), al-Mawwāq (21611/735–739), ʿUlaysh (21614/459–461),
            at-Tawḍīḥ (14442/589–590), al-Dhakhīra (1717/808–811).
    v46.1 : unité 227 — sal-01-19-15, l'ordre entre les prières (Mawāhib, t. 2, p. 204 ; al-Dardīr / al-Dasūqī, t. 1, p. 404–405), et synthèse
-           sal-01-19-syn, fin du faṣl de la prière de l'éclipse ; audit de fin de faṣl (2026-12-24) ; n° 1341. */
+           sal-01-19-syn, fin du faṣl de la prière de l'éclipse ; audit de fin de faṣl (2026-12-24) ; n° 1341.
+   v46.2 : unité 229 — sal-01-20-01 à -06, la prière pour la pluie : quand, comment, qui sort, sermon (Mawāhib, t. 2, p. 205–207 ;
+           al-Dardīr / al-Dasūqī, t. 1, p. 405–406) (2026-12-24) ; n° 1344 à 1350 ; témoins : al-Kharashī et al-ʿAdawī (91/463–465),
+           al-Mawwāq (21611/740–743), ʿUlaysh (21614/463–464), at-Tawḍīḥ (14442/592–594). */
 App.data.ajouterFiches([
   /* Unité 226 — sal-01-19-07 à -14 : la prière de l'éclipse (récitation, longueur, temps, retardataire, fin de l'éclipse) */
   {
@@ -486,6 +489,432 @@ App.data.ajouterFiches([
       { q: "Le soleil se découvre en entier avant la fin de la première rakʿa. Que fait-on ?", choix: ["On interrompt la prière", "On allonge la seconde rakʿa", "On recommence au début", "On termine comme une prière surérogatoire ordinaire"], bonne: 3, explication: "Voir la fiche 14." },
       { q: "Que fait l'imam après la prière ?", choix: ["Il fait deux sermons", "Il fait l'appel à la prière", "Il exhorte les gens", "Il refait une rakʿa"], bonne: 2, explication: "Voir la fiche 08." }
     ]
+  },
+  /* Unité 229 — sal-01-20-01 à -06 : la prière pour la pluie (quand, comment, qui sort, sermon) */
+  {
+    id: "sal-01-20-01",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 1,
+    titre: "Une sunna quand l'eau manque pour les cultures ou pour boire, même en bateau : deux rakʿa, à voix haute",
+    titre_ar: "سُنَّ الِاسْتِسْقَاءُ لِزَرْعٍ أَوْ شُرْبٍ بِنَهْرٍ أَوْ غَيْرِهِ وَإِنْ بِسَفِينَةٍ رَكْعَتَانِ جَهْرًا",
+    objectif: "Savoir quand cette prière est demandée et comment on la fait.",
+    matn: "سُنَّ الِاسْتِسْقَاءُ لِزَرْعٍ أَوْ شُرْبٍ بِنَهْرٍ أَوْ غَيْرِهِ وَإِنْ بِسَفِينَةٍ رَكْعَتَانِ جَهْرًا",
+    regle_pratique: "Quand l'eau manque pour les cultures, ou pour faire boire les gens ou les bêtes, il est sunna de faire en groupe une prière de deux rakʿa, à voix haute, pour demander la pluie ; cela vaut aussi en voyage et en bateau.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet. Celui qui l'a manquée avec le groupe peut la faire seul : c'est alors seulement recommandé (al-Dasūqī)."
+    },
+    explication: "L'اسْتِسْقَاء (istisqâ') est une demande : on demande à Dieu l'eau qui manque. Ici, le mot désigne la prière que l'on fait pour cela. Al-Lakhmī distingue quatre situations. Un : la sécheresse, جَدْب (jadb), qui frappe les cultures. Deux : le manque d'eau à boire, pour les gens ou leurs bêtes, au désert, en bateau ou chez soi. Trois : on a eu de la pluie, mais on en voudrait davantage. Quatre : on vit dans l'abondance, خِصْب (khisb), et l'on prie pour d'autres qui manquent d'eau. La sunna ne concerne que les deux premières. Peu importe d'où vient l'eau d'habitude : fleuve, source ou pluie. En bateau, il s'agit d'une mer salée, ou d'une eau douce que l'on ne peut atteindre. La prière compte deux rakʿa, comme une prière ordinaire. On récite à voix haute, car elle est suivie d'un sermon et les gens sont réunis.",
+    aqwal: [
+      { auteur: "Mālik, transmis par Ibn ʿAbd al-Ḥakam (par al-Mawwāq)", avis: "Cette prière est une sunna.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Sunna dans les deux premiers cas, permise dans le troisième, recommandée dans le quatrième.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Dans le troisième cas, on invoque Dieu seulement : on ne sort pas prier, car cela n'a lieu qu'en cas de besoin pressant.", statut: "qawl" },
+      { auteur: "Al-Māzirī (par al-Ḥaṭṭāb)", avis: "Dans le quatrième cas, c'est l'invocation qui est demandée, non la prière.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : sunna pour chaque homme pubère, deux rakʿa, récitation à voix haute recommandée (al-Dardīr). Pour en demander davantage sans manquer d'eau : recommandé, non sunna (al-Dasūqī, ʿUlaysh).",
+    tarjih_hattab: "Il limite la sunna dont parle Khalīl aux deux premiers cas : « فَيُحْمَلُ قَوْلُ الْمُصَنِّفِ: إنَّ الِاسْتِسْقَاءَ سُنَّةٌ عَلَى الْقِسْمَيْنِ الْأَوَّلَيْنِ ».",
+    tanbihat: [
+      "Invoquer Dieu pour la pluie, sans prière particulière, est toujours demandé quand on en a besoin ; nul ne conteste que ce soit permis (Ibn Bashīr, par al-Ḥaṭṭāb).",
+      "S'il pleut trop, on invoque Dieu humblement, sans faire de prière pour cela. As-Suhaylī relève la parole du Prophète ﷺ : « اللَّهُمَّ حَوَالَيْنَا وَلَا عَلَيْنَا », autour de nous et non sur nous. Il n'a pas demandé que la pluie cesse, car elle est une miséricorde.",
+      "Il vaut mieux réciter al-Aʿlā et ash-Shams. Il n'y a ni appel à la prière ni iqāma (al-Ḥaṭṭāb).",
+      "Pour l'enfant et la femme âgée, la prière est recommandée, non sunna (al-Dardīr, al-Dasūqī)."
+    ],
+    divergences: [
+      "Troisième cas, avoir assez et vouloir davantage : permis (al-Lakhmī) ; recommandé (al-Dasūqī, ʿUlaysh). Al-Dasūqī explique : une adoration ne peut être simplement neutre ; « permis » voudrait dire « autorisé »."
+    ],
+    exemple: "Il n'a pas plu depuis des mois et le blé de la région sèche sur pied. L'imam réunit les gens et dirige deux rakʿa à voix haute. Dans la région voisine, la récolte est bonne, mais Hamza voudrait une année encore meilleure : il invoque Dieu.",
+    erreurs_frequentes: [
+      "Croire que cette prière est réservée aux agriculteurs.",
+      "Faire une prière spéciale quand il pleut trop."
+    ],
+    termes: [
+      { ar: "اسْتِسْقَاء", translit: "istisqâ'", def: "Demande de la pluie : prière faite en temps de sécheresse." },
+      { ar: "جَدْب", translit: "jadb", def: "Sécheresse : la terre et les cultures manquent d'eau ; le mot ne se dit pas du besoin des animaux (at-Tawḍīḥ)." },
+      { ar: "خِصْب", translit: "khisb", def: "Abondance : la terre a reçu assez d'eau ; contraire de جَدْب." }
+    ],
+    quiz: [
+      { q: "Combien de rakʿa compte cette prière ?", choix: ["Une", "Deux", "Quatre", "Trois"], bonne: 1, explication: "« رَكْعَتَانِ جَهْرًا »." },
+      { q: "Mise en situation : un bateau est en pleine mer salée et l'eau à boire s'épuise. Cette prière est-elle demandée ?", choix: ["Non, il faut être à terre", "Non, elle ne concerne que les cultures", "Oui, mais sans récitation", "Oui, c'est une sunna, même en bateau"], bonne: 3, explication: "« وَإِنْ بِسَفِينَةٍ »." },
+      { q: "Il pleut tant que les gens en souffrent. Que font-ils ?", choix: ["Ils invoquent Dieu, sans prière particulière", "Ils font deux rakʿa à voix haute", "Ils font la prière de l'éclipse", "Ils jeûnent trois jours"], bonne: 0, explication: "« دَعَوْا اللَّهَ وَتَضَرَّعُوا إلَيْهِ وَلَا يُقِيمُونَ لَهُ صَلَاةً » (al-Ḥaṭṭāb)." },
+      { q: "Pourquoi récite-t-on à voix haute ?", choix: ["Parce qu'elle se fait la nuit", "Parce qu'elle est obligatoire", "Parce que cette prière est accompagnée d'un sermon", "Parce qu'elle remplace le vendredi"], bonne: 2, explication: "« ذَاتُ خُطْبَةٍ كَالْعِيدِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "205-206" },
+    alertes: [
+      "Texte : al-Dardīr (21604/404) porte « عَذْبٍ لَا يُصَلِّ إلَيْهِ » ; lu « لَا يَصِلُ إلَيْهِ », une eau que l'on ne peut atteindre, d'après al-Kharashī et ʿUlaysh (n° 1344).",
+      "Texte : al-Mawwāq (21611/740) porte « بِأَنَّ الدُّعَاءَ سُنَّةٌ الصَّلَاةِ » ; lu, avec Mawāhib, « بِأَنَّهُ الدُّعَاءُ لَا سُنَّةُ الصَّلَاةِ » : l'invocation, non la prière (n° 1345).",
+      "Texte : al-ʿAdawī (91/464) compare l'enfant dans les deux prières et porte « اسْتِنَانًا وَالِاسْتِسْقَاءِ سُنَّةً » ; le sens demande « نَدْبًا » pour la pluie, comme le dit al-Kharashī dans le texte qu'il commente (n° 1346).",
+      "Le quatrième cas est traité dans la fiche 11b.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 405 (Shamela 21604, page 404) ; témoins : al-Kharashī et al-ʿAdawī (91/463–464) ; al-Mawwāq (21611/740–741) ; ʿUlaysh (21614/463) ; at-Tawḍīḥ (14442/592–593)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-02",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 2,
+    titre: "On la refait si la pluie tarde",
+    titre_ar: "وَكَرَّرَ إنْ تَأَخَّرَ",
+    objectif: "Savoir que faire si la pluie ne vient pas après la prière.",
+    matn: "وَكَرَّرَ إنْ تَأَخَّرَ",
+    regle_pratique: "Si l'eau demandée ne vient pas, ou pas assez, on refait cette prière un autre jour, autant de fois qu'il le faut.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "On a prié, et le ciel reste vide. On ne se décourage pas : on recommence. Khalīl dit « إنْ تَأَخَّرَ », si cela tarde. Al-Dardīr précise : l'eau n'est pas venue, ou elle n'a pas suffi. Combien de fois ? Il n'y a pas de limite fixée. Aṣbagh rapporte qu'en Égypte, quand le Nil tardait à monter, on pria ainsi vingt-cinq jours de suite. Ibn al-Qāsim, Ibn Wahb et des hommes de bien étaient présents, et ils n'ont rien trouvé à redire. On recommence un autre jour, non plusieurs fois dans la même journée. Quel est le statut de cette répétition ? Les commentateurs ne sont pas d'accord : سُنَّة (sounna), chose recommandée ou simple permission.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Il est permis de faire cette prière plusieurs fois.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Pas de mal à la faire plusieurs jours de suite, ni à la faire quand le Nil tarde à monter.", statut: "non_precise" },
+      { auteur: "Ar-Rammāṣī et al-Bannānī (par al-Dasūqī, ʿUlaysh)", avis: "Répéter est permis : la Mudawwana et d'autres emploient ce mot.", statut: "qawl" },
+      { auteur: "Al-ʿAdawī (par al-Dasūqī, ʿUlaysh)", avis: "Il est plus clair de comprendre que répéter est recommandé.", statut: "qawl" },
+      { auteur: "Al-Amīr (par al-Dasūqī, ʿUlaysh)", avis: "Répéter est une sunna ; « permis » veut dire ici « autorisé », et une chose garde son statut d'origine.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé que l'on répète. Sur le statut : al-Dardīr dit sunna, « اسْتِنَانًا » ; al-Dasūqī rapporte les trois avis sans trancher lui-même.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī propose de suivre la raison de la prière : répéter est une sunna quand l'eau manque, et cela reste recommandé ou permis dans les autres cas."
+    ],
+    divergences: [
+      "Statut de la répétition : sunna (al-Dardīr, al-Amīr), recommandée (al-ʿAdawī, cité par al-Dasūqī), permise (ar-Rammāṣī, al-Bannānī). Al-Ḥaṭṭāb cite seulement « لَا بَأْسَ », pas de mal, d'Ibn Ḥabīb."
+    ],
+    exemple: "La ville a prié samedi. Mercredi, il est tombé quelques gouttes, trop peu pour les champs. L'imam appelle à prier de nouveau le jeudi. Bilal pensait que l'on ne priait qu'une fois : il apprend que l'on peut recommencer.",
+    erreurs_frequentes: [
+      "Renoncer après une seule prière.",
+      "La refaire plusieurs fois dans la même journée."
+    ],
+    termes: [
+      { ar: "اسْتِسْقَاء", translit: "istisqâ'", def: "Demande de la pluie : prière faite en temps de sécheresse." },
+      { ar: "سُنَّة", translit: "sounna", def: "Rang le plus haut du recommandé, selon tous les auteurs cités par al-Ḥaṭṭāb." }
+    ],
+    quiz: [
+      { q: "La pluie n'est pas venue. Que fait-on ?", choix: ["On attend l'année suivante", "On la remplace par un jeûne obligatoire", "On la refait dans l'heure", "On refait la prière un autre jour"], bonne: 3, explication: "« فِي أَيَّامٍ لَا فِي يَوْمٍ » (al-Dardīr)." },
+      { q: "Combien de jours de suite pria-t-on ainsi en Égypte, d'après Aṣbagh ?", choix: ["Vingt-cinq", "Trois", "Sept", "Quarante"], bonne: 0, explication: "« خَمْسَةً وَعِشْرِينَ يَوْمًا مُتَوَالِيَاتٍ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : il a plu, mais trop peu pour les champs. Peut-on refaire la prière ?", choix: ["Non, car il a plu", "Non, une seule prière est permise", "Oui, car l'eau reçue ne suffit pas", "Oui, mais seulement un vendredi"], bonne: 2, explication: "« أَوْ حَصَلَ دُونَ الْكِفَايَةِ » (al-Dardīr)." },
+      { q: "Quel mot la Mudawwana emploie-t-elle pour cette répétition ?", choix: ["Obligatoire", "Permis", "Interdit", "Déconseillé"], bonne: 1, explication: "« جَائِزٌ الِاسْتِسْقَاءُ مِرَارًا » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "206" },
+    alertes: [
+      "Qualification : « sunna » suit al-Dardīr ; ce statut est discuté (voir les avis).",
+      "Ordre : Mawāhib commente ce segment après « وَخَرَجُوا ضُحًى مُشَاةً » ; la fiche suit l'ordre du texte de Khalīl (n° 1342).",
+      "Attribution : le glossateur de Tatāʾī cité par al-ʿAdawī (91/464) prête à al-Ḥaṭṭāb l'avis que répéter est une sunna. Le passage de Mawāhib lu ici (569/756) ne le dit pas : il cite Ibn Ḥabīb, « وَلَا بَأْسَ أَنْ يَسْتَسْقِيَ أَيَّامًا مُتَوَالِيَاتٍ » (n° 1347).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 405 (Shamela 21604, page 404) ; témoins : al-Kharashī et al-ʿAdawī (91/464) ; al-Mawwāq (21611/741–742) ; ʿUlaysh (21614/463) ; at-Tawḍīḥ (14442/592)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-03",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 3,
+    titre: "On sort le matin, à pied",
+    titre_ar: "وَخَرَجُوا ضُحًى مُشَاةً",
+    objectif: "Savoir quand et comment aller à cette prière.",
+    matn: "وَخَرَجُوا ضُحًى مُشَاةً",
+    regle_pratique: "On va prier en plein air, à pied, dans la matinée, une fois le soleil monté ; on ne fait cette prière ni avant ce moment ni après midi.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Y aller à une autre heure de la matinée ou autrement qu'à pied : on manque une recommandation ; le passage ne précise pas d'autre effet."
+    },
+    explication: "On se rend au الْمُصَلَّى (al-mousallâ), le lieu de prière en plein air. Quand ? À l'heure de الضُّحَى (aḍ-ḍouḥâ), la matinée, quand le soleil est monté. La Mudawwana dit : « وَإِنَّمَا تُصَلَّى ضَحْوَةً », on ne la prie que dans la matinée. Jusqu'à quand ? Al-Bājī a compris : à ce moment-là seulement. Ibn Ḥabīb dit : jusqu'au زَوَال (zawâl), quand le soleil commence à décliner. C'est la même durée que pour les fêtes. Pourquoi à pied ? Par humilité, et pour montrer que l'on est dans le besoin (ʿUlaysh). L'imam aussi vient à pied, en s'appuyant sur un bâton s'il le veut.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "On la fait depuis la matinée jusqu'au déclin du soleil.", statut: "rajih" },
+      { auteur: "Al-Bājī (par al-Ḥaṭṭāb)", avis: "La Mudawwana veut dire : dans la matinée seulement, et non après.", statut: "qawl" },
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "L'avis répandu est de dire le takbīr en chemin.", statut: "mashhur" },
+      { auteur: "Transmis par Ibn ʿAbd al-Ḥakam (par al-Ḥaṭṭāb)", avis: "L'imam ne dit pas le takbīr en marchant.", statut: "qawl" },
+      { auteur: "Ibn al-Mājishūn (par al-Ḥaṭṭāb)", avis: "En chemin, on ne dit à voix haute ni takbīr ni demande de pardon.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « لِأَنَّهُ وَقْتُهَا لِلزَّوَالِ », son temps va jusqu'au déclin du soleil (al-Dardīr). L'heure et la marche sont recommandées ; le fait de sortir est lui-même une sunna (al-Dasūqī). Sur le takbīr en chemin : non confirmé, al-Dardīr et al-Dasūqī n'en parlent pas ici.",
+    tarjih_hattab: "À La Mecque, al-Ḥaṭṭāb juge clair que l'on prie à la Mosquée sacrée, comme pour la fête : « وَالظَّاهِرُ أَنَّهُ لَا فَرْقَ ».",
+    tanbihat: [
+      "At-Tawḍīḥ, cité par al-Ḥaṭṭāb, juge clair qu'Ibn Ḥabīb explique la Mudawwana et ne la contredit pas : Ibn al-Jallāb, ʿAbd al-Wahhāb et d'autres disent comme lui.",
+      "Ibn Jubayr a vu les gens de La Mecque faire cette prière à la Mosquée sacrée, derrière la station d'Ibrāhīm, trois jours de suite (al-Ḥaṭṭāb).",
+      "Mālik ne voit pas de mal à demander la pluie après le subh ou le maghrib : il s'agit de l'invocation, non de cette prière (Ibn Rushd, par al-Mawwāq)."
+    ],
+    divergences: [
+      "Que dire en chemin ? Al-Kharashī : demander pardon à Dieu, à la place du takbīr des fêtes, selon l'avis de l'école. Ibn Bashīr : dire le takbīr. Al-Mawwāq rapporte de Mālik que l'imam ne dit pas le takbīr en marchant."
+    ],
+    exemple: "Le rendez-vous est donné à dix heures, sur un terrain à la sortie de la ville. Salma habite à un quart d'heure : elle s'y rend à pied. Son frère propose l'après-midi, après le travail ; on lui répond que ce sera trop tard.",
+    erreurs_frequentes: [
+      "Fixer cette prière l'après-midi ou le soir.",
+      "Croire que l'imam doit arriver en grande tenue et en voiture."
+    ],
+    termes: [
+      { ar: "الْمُصَلَّى", translit: "al-mousallâ", def: "Lieu en plein air où l'on se réunit pour la prière de la fête." },
+      { ar: "الضُّحَى", translit: "aḍ-ḍouḥâ", def: "La matinée, quand le soleil est monté ; la prière surérogatoire faite à ce moment (al-Kharashī)." },
+      { ar: "زَوَال", translit: "zawâl", def: "Déclin du soleil : le moment où il quitte le milieu du ciel vers l'ouest ; il marque l'entrée du ẓuhr." }
+    ],
+    quiz: [
+      { q: "Jusqu'à quand peut-on faire cette prière, selon l'avis retenu ?", choix: ["Jusqu'au déclin du soleil", "Jusqu'au coucher du soleil", "Jusqu'à l'aube suivante", "Jusqu'à la prière de l'ʿasr"], bonne: 0, explication: "« لِأَنَّهُ وَقْتُهَا لِلزَّوَالِ » (al-Dardīr)." },
+      { q: "Comment se rend-on de préférence à cette prière ?", choix: ["En courant", "Sur une monture", "À pied", "Peu importe, aucun texte n'en parle"], bonne: 2, explication: "« وَخَرَجُوا ضُحًى مُشَاةً »." },
+      { q: "Où al-Ḥaṭṭāb juge-t-il que les gens de La Mecque font cette prière ?", choix: ["Hors de la ville", "Chacun chez soi", "À Minā", "À la Mosquée sacrée"], bonne: 3, explication: "« يُصَلُّونَ الِاسْتِسْقَاءَ بِالْمَسْجِدِ الْحَرَامِ »." },
+      { q: "Mise en situation : on propose de faire cette prière à dix-sept heures. Que répondez-vous ?", choix: ["C'est le meilleur moment", "C'est trop tard : on la fait le matin", "C'est permis si l'on est nombreux", "C'est possible, mais à voix basse"], bonne: 1, explication: "« وَلَا بَعْدَ الزَّوَالِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "206" },
+    alertes: [
+      "Statut : « rājiḥ » pour Ibn Ḥabīb traduit le jugement d'at-Tawḍīḥ et la confirmation d'al-Dardīr ; le passage n'emploie pas ce mot.",
+      "La remarque d'al-Ḥaṭṭāb sur La Mecque suit, dans Mawāhib, le segment de la fiche 02 ; elle est placée ici, avec le lieu de la prière.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 405 (Shamela 21604, page 404) ; témoins : al-Kharashī et al-ʿAdawī (91/464–465) ; al-Mawwāq (21611/741–742) ; ʿUlaysh (21614/463) ; at-Tawḍīḥ (14442/592–593)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-04",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 4,
+    titre: "En vêtements de travail, avec humilité",
+    titre_ar: "بِبِذْلَةٍ وَتَخَشُّعٍ",
+    objectif: "Savoir dans quelle tenue et dans quel état d'esprit s'y rendre.",
+    matn: "بِبِذْلَةٍ وَتَخَشُّعٍ",
+    regle_pratique: "On s'y rend en vêtements de travail, sans se parer, l'air humble et craintif, comme quelqu'un qui vient demander.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "S'habiller comme pour le vendredi : on manque une recommandation ; le passage ne précise pas d'autre effet."
+    },
+    explication: "La fête et la demande de pluie s'opposent. À la fête, on se fait beau. Ici, on vient en بِذْلَة (bidhla), les vêtements de travail, ceux que l'on ne ménage pas. On ne porte pas la tenue du vendredi. On juge selon la personne : la tenue simple de l'un n'est pas celle de l'autre. L'attitude compte autant : c'est le تَخَشُّع (takhachchouʿ), montrer son humilité et sa crainte. Al-ʿAdawī ajoute un point utile : si le cœur ne la ressent pas encore, on s'efforce de l'avoir. Al-Kharashī explique pourquoi : celui qui voit les signes d'une punition vient humblement devant son maître. Al-Dardīr dit que cela rapproche de la réponse de Dieu.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "L'imam sort à pied, humble, sans montrer ni fierté ni parure, dans l'espoir de ce qui est auprès de Dieu.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Les gens sortent à pied, en vêtements de travail ; ils ne mettent pas ceux du vendredi.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « ثِيَابِ مِهْنَةٍ », et « إظْهَارِ خُشُوعٍ وَتَضَرُّعٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb explique le mot d'après aṣ-Ṣiḥāḥ : « مَا يُمْتَهَنُ مِنْ الثِّيَابِ », les vêtements que l'on use au quotidien.",
+      "« بِالنِّسْبَةِ لِلَابِسِهِ » : la simplicité se mesure à celui qui porte le vêtement (al-Dardīr)."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Kharashī, al-Mawwāq et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Rachid a deux tenues : un costume qu'il garde pour les fêtes et des habits de tous les jours. Pour la demande de pluie, il prend les seconds, propres mais simples. Il marche en silence, sans plaisanter.",
+    erreurs_frequentes: [
+      "Mettre ses plus beaux habits, comme à la fête.",
+      "Croire que « vêtements de travail » veut dire vêtements sales : les textes lus ici ne le demandent pas."
+    ],
+    termes: [
+      { ar: "بِذْلَة", translit: "bidhla", def: "Vêtement de travail, que l'on ne ménage pas, par rapport aux habitudes de celui qui le porte." },
+      { ar: "تَخَشُّع", translit: "takhachchouʿ", def: "Montrer son humilité devant Dieu ; ici, s'y efforcer si le cœur ne la ressent pas encore (al-ʿAdawī)." }
+    ],
+    quiz: [
+      { q: "Comment s'habille-t-on pour cette prière ?", choix: ["Comme pour la fête", "En blanc obligatoirement", "En vêtements de travail, simples", "En tenue de pèlerin"], bonne: 2, explication: "« بِبِذْلَةٍ »." },
+      { q: "Mise en situation : Rachid hésite entre son costume de fête et ses habits de tous les jours. Que prend-il ?", choix: ["Ses habits de tous les jours", "Son costume de fête", "N'importe lequel, au hasard", "Un costume neuf, acheté pour cela"], bonne: 0, explication: "« لَا يَلْبَسُونَ ثِيَابَ الْجُمُعَةِ » (Ibn Ḥabīb, par al-Mawwāq)." },
+      { q: "Vous ne vous sentez pas particulièrement humble ce jour-là. Que faites-vous, selon al-ʿAdawī ?", choix: ["Vous restez chez vous", "Vous priez sans y penser", "Vous priez à voix basse", "Vous vous efforcez de l'être"], bonne: 3, explication: "« فَإِنَّهُمْ يَتَكَلَّفُونَهُ »." },
+      { q: "À quoi mesure-t-on la simplicité du vêtement ?", choix: ["À son prix sur le marché", "À celui qui le porte", "À sa couleur", "À celui de l'imam"], bonne: 1, explication: "« بِالنِّسْبَةِ لِلَابِسِهِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "206" },
+    alertes: [
+      "Le « ص » porte « بِبِذْلَةٍ » seulement ; « وَتَخَشُّعٍ » est complété d'après al-Dardīr.",
+      "Vocalisation : al-Ḥaṭṭāb lit « بِذْلَة » avec un « i », « بِكَسْرِ الْمُوَحَّدَةِ » ; ʿUlaysh (21614/463) avec un « a », « بِفَتْحِ الْمُوَحَّدَةِ ». La fiche suit al-Ḥaṭṭāb (n° 1348).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 405 (Shamela 21604, page 404) ; témoins : al-Kharashī et al-ʿAdawī (91/464) ; al-Mawwāq (21611/742) ; ʿUlaysh (21614/463) ; at-Tawḍīḥ (14442/592)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-04b",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 4,
+    titre: "Qui sort : les hommes, les femmes âgées, les enfants",
+    titre_ar: "مَشَايِخُ وَمُتَجَالَّةٌ وَصِبْيَةٌ",
+    objectif: "Savoir à qui il est demandé de sortir pour cette prière.",
+    matn: "مَشَايِخُ وَمُتَجَالَّةٌ وَصِبْيَةٌ",
+    regle_pratique: "Sortent pour cette prière les hommes, les femmes âgées et les enfants assez grands pour comprendre ce qu'est la prière.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Khalīl cite trois groupes. D'abord les مَشَايِخ (machâyikh). Le mot veut dire « les anciens », mais les commentateurs le comprennent ici autrement : tous les hommes, quel que soit leur âge. Ensuite la مُتَجَالَّة (moutajâlla), la femme âgée. Enfin les enfants, mais seulement ceux qui comprennent qu'il s'agit d'un acte d'adoration. Pour les hommes, sortir est une sunna. Pour les femmes âgées et les enfants, c'est recommandé. Et la jeune femme ? On le lui déconseille, mais si elle sort, on ne l'en empêche pas. Al-Dardīr l'interdit seulement si l'on craint qu'elle n'attire les regards et ne cause du trouble.",
+    aqwal: [
+      { auteur: "Al-Jazūlī (par al-Kharashī)", avis: "Tous sont d'accord pour les hommes, les enfants qui comprennent la prière, les esclaves et les femmes âgées.", statut: "non_precise" },
+      { auteur: "Al-Māzirī (par al-Mawwāq)", avis: "Sortent les hommes, les enfants qui comprennent la prière et les femmes âgées.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-ʿAdawī)", avis: "Femme âgée : il est bien qu'elle sorte. Jeune femme : c'est déconseillé, mais on ne l'en empêche pas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « الْمُرَادُ بِهِمْ الرِّجَالُ », puis les femmes âgées et les enfants, « لِأَنَّهَا مَنْدُوبَةٌ مِنْهُمْ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le mot « anciens » désigne ailleurs chez Khalīl ceux qui ont passé soixante ans ; ce n'est pas le sens ici (al-Dasūqī).",
+      "Khalīl avait déjà parlé de la femme âgée au chapitre de la prière en groupe ; il la cite de nouveau, car c'est ici sa place propre (al-Dasūqī)."
+    ],
+    divergences: [
+      "Femme âgée : ʿUlaysh inclut celle qui peut encore plaire, « وَلَوْ بَقِيَ فِيهَا إرْبٌ لِلرِّجَالِ » ; al-ʿAdawī la limite à celle qui n'attire plus les hommes."
+    ],
+    exemple: "Dans la famille de Nadia, on se prépare. Le père, trente-cinq ans, y va. La grand-mère aussi. Le fils de neuf ans, qui prie déjà, les accompagne. Le bébé reste à la maison.",
+    erreurs_frequentes: [
+      "Comprendre que seuls les vieillards sont appelés à sortir.",
+      "Laisser à la maison un enfant qui sait déjà prier et veut venir."
+    ],
+    termes: [
+      { ar: "مَشَايِخ", translit: "machâyikh", def: "« Anciens » ; ici, tous les hommes, quel que soit leur âge (al-Dardīr, al-Dasūqī)." },
+      { ar: "مُتَجَالَّة", translit: "moutajâlla", def: "Femme âgée, qui n'attire plus les regards." },
+      { ar: "صَبِيّ", translit: "sabiyy", def: "Enfant qui n'a pas atteint la puberté ; ici, garçon ou fille (al-Dardīr : « ذَكَرٌ أَوْ أُنْثَى »)." }
+    ],
+    quiz: [
+      { q: "Que veut dire « مَشَايِخُ » dans cette phrase de Khalīl ?", choix: ["Les savants seulement", "Les hommes de plus de soixante ans", "Les chefs de famille", "Les hommes, quel que soit leur âge"], bonne: 3, explication: "« الْمُرَادُ بِهِمْ الرِّجَالُ » (al-Dardīr)." },
+      { q: "Mise en situation : un enfant de neuf ans sait prier et comprend ce qu'il fait. Peut-il venir ?", choix: ["Non, il faut être pubère", "Oui, mais il reste à l'écart", "Oui, c'est même recommandé", "Non, sauf s'il est seul"], bonne: 2, explication: "« الصِّبْيَانُ الَّذِينَ يَعْقِلُونَ الصَّلَاةَ » (al-Jazūlī, par al-Kharashī)." },
+      { q: "Pour les hommes, quel est le statut de cette sortie ?", choix: ["Une obligation", "Une sunna", "Une chose déconseillée", "Une simple permission"], bonne: 1, explication: "« عَلَى سَبِيلِ السُّنِّيَّةِ » (al-ʿAdawī)." },
+      { q: "Une grand-mère veut sortir prier. Que lui dit-on ?", choix: ["C'est recommandé pour elle", "C'est interdit pour elle", "C'est obligatoire pour elle", "C'est déconseillé pour elle"], bonne: 0, explication: "« عَلَى سَبِيلِ الِاسْتِحْبَابِ » (al-ʿAdawī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "206" },
+    alertes: [
+      "Ce segment est absent du « ص » et du commentaire de Mawāhib (t. 2, p. 206) : la fiche repose sur al-Dardīr, al-Dasūqī et les témoins.",
+      "Qualification : « mandub » vaut pour les femmes âgées et les enfants ; pour les hommes, c'est une sunna (al-ʿAdawī).",
+      "Lecture : « وَصِبْيَةٌ » avec ʿUlaysh, qui l'épelle ; l'édition d'al-Dardīr porte « وَصَبِيَّةٌ » (n° 1343).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 405 (Shamela 21604, page 404) ; témoins : al-Kharashī et al-ʿAdawī (91/464–465) ; al-Mawwāq (21611/742) ; ʿUlaysh (21614/463–464)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-04c",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 4,
+    titre: "Mais non les enfants trop petits pour comprendre, ni les bêtes, ni la femme qui a ses règles",
+    titre_ar: "لَا مَنْ لَا يَعْقِلُ مِنْهُمْ وَبَهِيمَةٌ وَحَائِضٌ",
+    objectif: "Savoir qui il n'est pas demandé d'amener à cette prière.",
+    matn: "لَا مَنْ لَا يَعْقِلُ مِنْهُمْ وَبَهِيمَةٌ وَحَائِضٌ",
+    regle_pratique: "On n'amène pas les enfants trop petits pour comprendre, ni les bêtes ; la femme qui a ses règles ou ses lochies ne sort pas non plus : c'est déconseillé, selon l'avis répandu.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Leur sortie est déconseillée, non interdite ; le passage ne dit pas que la prière en souffre."
+    },
+    explication: "L'idée paraît belle : amener aussi les bébés et les troupeaux, qui souffrent de la soif, pour toucher les cœurs. Certains l'ont recommandé, à cause d'un hadith : sans des vieillards inclinés, des nourrissons et des bêtes qui paissent, le châtiment s'abattrait. Les commentateurs répondent : il s'agit de leur existence parmi nous, non de leur présence au lieu de prière. L'avis répandu est donc de ne pas les amener, car on sort pour prier. La حَائِض (hâ'id), femme qui a ses règles, ne prie pas en cette période : elle ne sort donc pas. Il en va de même si le sang s'est arrêté mais qu'elle ne s'est pas encore lavée. Rien ne l'empêche d'invoquer Dieu là où elle est.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Dasūqī, ʿUlaysh, al-Kharashī)", avis: "Amener les tout-petits et les bêtes n'est pas prescrit : c'est déconseillé.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (par al-Dasūqī, ʿUlaysh)", avis: "Il est recommandé de les amener.", statut: "qawl" },
+      { auteur: "Mūsā ibn Nuṣayr (par al-Mawwāq)", avis: "Il a permis de faire sortir les bêtes. Des savants de Médine ont apprécié : il voulait attendrir les cœurs, sans que ce soit une obligation (Ibn Yūnus).", statut: "qawl" },
+      { auteur: "Mālik (par at-Tawḍīḥ)", avis: "La femme qui a ses règles n'y sort en aucun cas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بَلْ هُوَ مَكْرُوهٌ عَلَى الْمَشْهُورِ » pour les tout-petits et les bêtes ; pour la femme qui a ses règles ou ses lochies, « عَلَى جِهَةِ الْكَرَاهَةِ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui est en état de grande impureté sort s'il trouve de l'eau pour se laver, ou s'il est dans un cas où l'on fait l'ablution sèche ; sinon, non (al-ʿAdawī).",
+      "At-Tawḍīḥ rapporte que Mūsā ibn Nuṣayr, en Ifrīqiya, fit placer à part les enfants, puis les bêtes, puis les non-musulmans protégés."
+    ],
+    divergences: [
+      "Concordance sur la règle. Al-Lakhmī dit que l'on empêche la femme qui a ses règles de sortir ; al-ʿAdawī comprend une chose déconseillée, non interdite, car elle ne va pas dans une mosquée."
+    ],
+    exemple: "Un éleveur propose de conduire son troupeau près des fidèles, « pour que Dieu voie leur soif ». On le remercie, mais on lui explique que l'on sort pour prier. Imane, qui a ses règles, reste chez elle et invoque Dieu pour la pluie.",
+    erreurs_frequentes: [
+      "Croire que l'on doit amener les troupeaux pour être exaucé.",
+      "Dire à une femme qui a ses règles qu'elle ne peut pas invoquer Dieu."
+    ],
+    termes: [
+      { ar: "حَائِض", translit: "hâ'id", def: "Femme en période de règles." },
+      { ar: "نُفَسَاء", translit: "noufasâ'", def: "Femme en période de lochies, après l'accouchement." },
+      { ar: "بَهِيمَة", translit: "bahîma", def: "Bête de troupeau." }
+    ],
+    quiz: [
+      { q: "Amène-t-on les bêtes à cette prière, selon l'avis répandu ?", choix: ["Oui, c'est obligatoire", "Oui, c'est une sunna", "Non, c'est déconseillé", "Seulement les brebis"], bonne: 2, explication: "« فَخُرُوجُهُمْ مَكْرُوهٌ عَلَى الْمَشْهُورِ » (ʿUlaysh)." },
+      { q: "Comment comprend-on le hadith sur les vieillards, les nourrissons et les bêtes ?", choix: ["Il oblige à les amener à la prière", "Il parle de leur existence parmi nous, non de leur présence à la prière", "Il parle des seuls voyageurs", "Il a été oublié par les savants"], bonne: 1, explication: "« الْمُرَادَ لَوْلَا وُجُودُهُمْ » (ʿUlaysh)." },
+      { q: "Mise en situation : Imane a ses règles le jour de cette prière. Que fait-elle ?", choix: ["Elle reste chez elle et peut invoquer Dieu", "Elle prie à l'écart des autres", "Elle doit rattraper cette prière plus tard", "Elle dirige l'invocation"], bonne: 0, explication: "« فَيُكْرَهُ خُرُوجُهُمَا » (ʿUlaysh)." },
+      { q: "Pourquoi Mūsā ibn Nuṣayr fit-il sortir les bêtes, selon des savants de Médine ?", choix: ["Pour les vendre", "Parce que c'était obligatoire", "Pour les compter", "Pour attendrir les cœurs"], bonne: 3, explication: "« أَرَادَ اسْتِجْلَابَ رِقَّةِ الْقُلُوبِ » (Ibn Yūnus, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "206" },
+    alertes: [
+      "Ce segment est absent du « ص » et du commentaire de Mawāhib (t. 2, p. 206) : la fiche repose sur al-Dardīr, al-Dasūqī et les témoins.",
+      "L'invocation chez soi (explication, exemple, quiz) se déduit de ce qu'al-Ḥaṭṭāb rapporte d'Ibn Bashīr : l'invocation pour la pluie est demandée en toute circonstance (fiche 01).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 405–406 (Shamela 21604, pages 404–405) ; témoins : al-Kharashī et al-ʿAdawī (91/464) ; al-Mawwāq (21611/742–743) ; ʿUlaysh (21614/464) ; at-Tawḍīḥ (14442/594)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-05",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 5,
+    titre: "On n'empêche pas les non-musulmans protégés de sortir ; ils se tiennent à part, mais pas un autre jour",
+    titre_ar: "وَلَا يُمْنَعُ ذِمِّيٌّ وَانْفَرَدَ لَا بِيَوْمٍ",
+    objectif: "Connaître la règle classique sur la présence de non-musulmans à la demande de pluie.",
+    matn: "وَلَا يُمْنَعُ ذِمِّيٌّ وَانْفَرَدَ لَا بِيَوْمٍ",
+    regle_pratique: "Dans le droit classique, on n'empêchait pas les non-musulmans protégés de sortir eux aussi demander la pluie : ils se tenaient dans un endroit à part, en même temps que les musulmans et non un autre jour.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Les empêcher de sortir est déconseillé ; qu'ils sortent à un autre moment l'est aussi (al-Dardīr)."
+    },
+    explication: "Cette règle appartient à un cadre ancien. Le ذِمِّيّ (dhimmiyy) était un non-musulman qui vivait sous la protection d'un État musulman. La sécheresse le touchait comme les autres. Pouvait-il sortir, lui aussi, demander la pluie ? Oui : on ne l'y invitait pas, mais on ne l'en empêchait pas. La Mudawwana parle des « gens du Livre », أَهْلُ الْكِتَابِ (ahlou l-kitâb), les juifs et les chrétiens. Deux précisions. Le lieu : à part des musulmans. Le temps : le même. Pourquoi pas un autre jour ? Si la pluie tombait ce jour-là, des croyants fragiles pourraient en être troublés dans leur foi.",
+    aqwal: [
+      { auteur: "Mudawwana (par al-Mawwāq)", avis: "On n'empêche pas les gens du Livre de demander la pluie.", statut: "mashhur" },
+      { auteur: "Ashhab (par al-Kharashī)", avis: "Il refuse leur sortie ; al-ʿAdawī comprend qu'il la déconseille.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Kharashī, al-Mawwāq)", avis: "Ils sortent en même temps que les gens, à l'écart, ni avant ni après.", statut: "mashhur" },
+      { auteur: "Le cadi Abū Muḥammad (par al-Kharashī)", avis: "Pas de mal à ce qu'ils aient un jour à eux.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « يُكْرَهُ مَنْعُهُ مِنْ الْخُرُوجِ » ; se tenir à part est recommandé ; un autre moment est déconseillé (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pouvaient-ils sortir avec leurs croix ? Ibn Ḥabīb, cité par al-Ḥaṭṭāb d'après aṭ-Ṭirāz : on ne les en empêchait pas s'ils étaient à l'écart ; on les empêchait de les montrer dans les marchés et parmi les musulmans. Al-Māzirī dit de même.",
+      "« Un jour » veut dire ici « un moment », quel qu'il soit (al-Dasūqī)."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī, al-Mawwāq et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Un livre d'histoire raconte une sécheresse dans une ville d'autrefois. Les musulmans prièrent d'un côté du terrain ; les chrétiens de la ville invoquèrent Dieu de l'autre, le même matin. Younes comprend, grâce à cette fiche, la règle que l'on suivait.",
+    erreurs_frequentes: [
+      "Croire que l'école interdisait aux non-musulmans de demander la pluie.",
+      "Prendre ce texte, écrit pour un État et une époque donnés, pour une consigne à appliquer soi-même à ses voisins."
+    ],
+    termes: [
+      { ar: "ذِمِّيّ", translit: "dhimmiyy", def: "Non-musulman (juif ou chrétien) vivant sous la protection de l'État musulman ; au féminin ذِمِّيَّة." },
+      { ar: "أَهْلُ الْكِتَابِ", translit: "ahlou l-kitâb", def: "« Les gens du Livre » : les juifs et les chrétiens." }
+    ],
+    quiz: [
+      { q: "Selon la règle classique, empêchait-on les non-musulmans protégés de sortir demander la pluie ?", choix: ["Oui, toujours", "Non", "Oui, sauf les enfants", "Oui, sauf les voyageurs"], bonne: 1, explication: "« وَلَا يُمْنَعُ ذِمِّيٌّ »." },
+      { q: "Où se tenaient-ils ?", choix: ["Dans un endroit à part", "Au premier rang", "À côté de l'imam", "Dans la mosquée"], bonne: 0, explication: "« وَيَعْتَزِلُونَ فِي نَاحِيَةٍ » (Ibn Ḥabīb, par al-Dasūqī)." },
+      { q: "Pourquoi ne sortaient-ils pas un autre jour ?", choix: ["Parce que le terrain n'était libre qu'une fois", "Parce que l'imam devait les diriger", "Pour que la foi de croyants fragiles ne soit pas troublée si la pluie tombait ce jour-là", "Parce que leur jeûne tombait ce jour-là"], bonne: 2, explication: "« فَيُفْتَنَ بِذَلِكَ ضُعَفَاءُ الْمُسْلِمِينَ » (al-Dardīr)." },
+      { q: "Mise en situation : Younes lit que des chrétiens d'une ville ancienne sortirent le même matin que les musulmans, à l'écart. Cela suivait-il l'avis répandu ?", choix: ["Non, il fallait un autre jour", "Non, leur sortie était interdite", "Non, ils devaient se mêler aux rangs", "Oui, même moment et lieu à part"], bonne: 3, explication: "« يَخْرُجُونَ مَعَ النَّاسِ غَيْرَ مُنْفَرِدِينَ بِيَوْمٍ » (at-Tawḍīḥ)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "206" },
+    alertes: [
+      "Qualification : « makruh » vaut pour le fait de les empêcher de sortir.",
+      "Texte : Mawāhib (569/756) porte « وَالتَّطَوُّفِ بِصَلِيبِهِمْ شِرْكِهِمْ », phrase abîmée ; at-Tawḍīḥ : « من التطوف بصلبانهم », aller avec leurs croix ; al-Kharashī : « مِنْ التَّطَوُّقِ », les porter au cou, comme l'explique al-ʿAdawī. Le sens de la règle ne change pas (n° 1349).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 406 (Shamela 21604, page 405) ; témoins : al-Kharashī et al-ʿAdawī (91/464) ; al-Mawwāq (21611/743) ; ʿUlaysh (21614/464) ; at-Tawḍīḥ (14442/594)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-06",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 6,
+    titre: "Puis l'imam fait un sermon, comme à la fête",
+    titre_ar: "ثُمَّ خَطَبَ كَالْعِيدِ",
+    objectif: "Savoir ce que fait l'imam après les deux rakʿa.",
+    matn: "ثُمَّ خَطَبَ كَالْعِيدِ",
+    regle_pratique: "Après la prière, l'imam fait deux sermons, comme à la fête : il s'assied avant le premier et entre les deux, et s'appuie sur un bâton ; il y demande à Dieu de lever l'épreuve, sans invoquer pour une personne en particulier.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Si l'imam a fait le sermon avant la prière, il est recommandé de le refaire après (al-ʿAdawī)."
+    },
+    explication: "La خُطْبَة (khoutba), le sermon, vient après la prière. C'est l'avis répandu ; Mālik avait d'abord dit l'inverse. Le mot « كَالْعِيدِ », comme à la fête, résume tout. Il y a deux sermons. L'imam s'assied au début, puis entre les deux, le temps que l'on s'assied entre deux prosternations. Il s'appuie sur un bâton. Leur longueur ? Moyenne, sans limite fixée. Le contenu diffère : tout porte sur l'épreuve. L'imam demande à Dieu de l'écarter. Il n'invoque pour personne en particulier, pas même pour le chef de l'État. Deux autres différences viendront plus loin : la demande de pardon remplace le takbīr, et l'imam parle à même le sol.",
+    aqwal: [
+      { auteur: "Avis répandu (at-Tawḍīḥ)", avis: "Il y a un sermon, et il vient après la prière.", statut: "mashhur" },
+      { auteur: "Mālik, premier avis (par at-Tawḍīḥ)", avis: "Le sermon vient avant la prière.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (par at-Tawḍīḥ)", avis: "Il n'y a pas de sermon.", statut: "qawl" },
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "L'imam n'y invoque Dieu que pour lever l'épreuve, non pour une personne.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « خَطَبَ خُطْبَتَيْنِ كَالْعِيدِ يَجْلِسُ فِي أَوَّلِهِمَا وَوَسَطِهِمَا » (al-Dardīr). Le sermon est recommandé (al-Dasūqī, d'après al-ʿAdawī ; ʿUlaysh).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Après le salut, l'imam se tourne vers les gens et s'assied ; quand ils sont calmes, il se lève et commence (Mudawwana, par al-Mawwāq).",
+      "Al-ʿAdawī juge déconseillé d'invoquer pour un chef, sauf si l'imam a quelque chose à craindre de lui ; al-Dasūqī fait la même exception."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī, al-Kharashī, al-Mawwāq et ʿUlaysh placent les deux sermons après la prière."
+    ],
+    exemple: "L'imam salue, se tourne vers les gens et s'assied. Puis il se lève, un bâton à la main, et parle dix minutes. Il s'assied un instant et reprend. Un notable lui a demandé de prier pour lui dans son sermon : l'imam lui répond que ce n'est pas le jour.",
+    erreurs_frequentes: [
+      "Faire le sermon avant la prière, comme le vendredi.",
+      "Profiter du sermon pour invoquer en faveur d'une personne."
+    ],
+    termes: [
+      { ar: "خُطْبَة", translit: "khoutba", def: "Sermon ; celui du vendredi précède la prière du vendredi, et pendant ce temps la surérogatoire est interdite." },
+      { ar: "صَلَاةُ الْعِيدِ", translit: "salâtou l-ʿîd", def: "La prière de chacune des deux fêtes de l'année (rupture du jeûne et sacrifice)." }
+    ],
+    quiz: [
+      { q: "Quand vient le sermon ?", choix: ["Après la prière", "Avant la prière", "Entre les deux rakʿa", "La veille au soir"], bonne: 0, explication: "« كَوْنِهَا بَعْدَ الصَّلَاةِ » (al-Ḥaṭṭāb)." },
+      { q: "Combien de sermons l'imam fait-il ?", choix: ["Un", "Trois", "Aucun", "Deux"], bonne: 3, explication: "« وَكَوْنِهَا خُطْبَتَيْنِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : un notable demande à l'imam d'invoquer pour lui pendant ce sermon. Que fait l'imam ?", choix: ["Il le fait au premier sermon", "Il refuse : on n'invoque que pour lever l'épreuve", "Il le fait si le notable a jeûné", "Il interrompt le sermon et rentre"], bonne: 1, explication: "« وَلَا يَدْعُو لِأَحَدٍ مِنْ الْمَخْلُوقِينَ » (al-Dardīr)." },
+      { q: "L'imam a fait le sermon avant la prière. Que lui est-il recommandé ?", choix: ["De refaire la prière", "De revenir le lendemain", "De le refaire après la prière", "De se prosterner deux fois"], bonne: 2, explication: "« فَيُسْتَحَبُّ إعَادَتُهَا بَعْدَ الصَّلَاةِ » (al-ʿAdawī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "206-207" },
+    alertes: [
+      "Le sermon à même le sol est traité dans la fiche 09c, la demande de pardon dans la fiche 07.",
+      "Texte : ʿUlaysh (21614/464) porte « لِأَحَدٍ مِنْ الْمُوَحِّدِينَ », pour aucun croyant, là où al-Ḥaṭṭāb, al-Dardīr et al-Kharashī portent « الْمَخْلُوقِينَ », pour aucune créature ; la fiche suit ces derniers (n° 1350).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 406 (Shamela 21604, page 405) ; témoins : al-Kharashī et al-ʿAdawī (91/465) ; al-Mawwāq (21611/743) ; ʿUlaysh (21614/464) ; at-Tawḍīḥ (14442/593)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-227 */
+  /* FIN-UNITE-229 */
 ]);
