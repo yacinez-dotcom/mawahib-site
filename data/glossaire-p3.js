@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.31
+/* Données — Glossaire, partie 3 — v2.32
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -195,7 +195,8 @@
    v2.28 : 2 termes de l’unité 221 (sal-01-18-23d à -26) ; définition de « الْمَشْعَرُ الْحَرَامُ » ramenée à ce que portent les textes lus.
    v2.29 : 1 terme de l’unité 222 (sal-01-18-27 à -30), « أَيَّامُ التَّشْرِيقِ ».
    v2.30 : 1 terme de l’unité 225 (sal-01-19-01 à -06), « اِنْجِلَاء ».
-   v2.31 : 4 termes de l’unité 229 (sal-01-20-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.31 : 4 termes de l’unité 229 (sal-01-20-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.32 : 4 termes de l’unité 230 (sal-01-20-07 à -10b) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -993,6 +994,11 @@ App.data.ajouterTermes([
   { ar: "جَدْب", translit: "jadb", def: "Sécheresse : la terre et les cultures manquent d'eau ; le mot ne se dit pas du besoin des animaux (at-Tawḍīḥ)." },
   { ar: "خِصْب", translit: "khisb", def: "Abondance : la terre a reçu assez d'eau ; contraire de جَدْب." },
   { ar: "بِذْلَة", translit: "bidhla", def: "Vêtement de travail, que l'on ne ménage pas, par rapport aux habitudes de celui qui le porte." },
-  { ar: "مَشَايِخ", translit: "machâyikh", def: "« Anciens » ; ici, tous les hommes, quel que soit leur âge (al-Dardīr, al-Dasūqī)." }
+  { ar: "مَشَايِخ", translit: "machâyikh", def: "« Anciens » ; ici, tous les hommes, quel que soit leur âge (al-Dardīr, al-Dasūqī)." },
+  /* Unité 230 */
+  { ar: "تَحْوِيلُ الرِّدَاءِ", translit: "tahwîlou r-ridâ'", def: "Changer le manteau de côté : la droite à gauche et la gauche à droite." },
+  { ar: "تَفَاؤُل", translit: "tafâ'oul", def: "Bon présage : espérer un bien à partir d'un signe." },
+  { ar: "تَوْبَة", translit: "tawba", def: "Repentir : regretter la faute parce qu'elle est un mal, la cesser et décider de ne plus y revenir." },
+  { ar: "تَبِعَة", translit: "tabiʿa", def: "Ce que l'on doit à quelqu'un pour un tort qu'on lui a fait, comme un bien pris injustement." }
 /* FIN-GLOSSAIRE */
 ]);

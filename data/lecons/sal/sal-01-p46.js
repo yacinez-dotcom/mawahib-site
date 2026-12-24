@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 46 — v46.2
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 46 — v46.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-19 (la prière de l'éclipse) ; faṣl sal-01-20 (la prière pour la pluie).
@@ -10,7 +10,10 @@
            sal-01-19-syn, fin du faṣl de la prière de l'éclipse ; audit de fin de faṣl (2026-12-24) ; n° 1341.
    v46.2 : unité 229 — sal-01-20-01 à -06, la prière pour la pluie : quand, comment, qui sort, sermon (Mawāhib, t. 2, p. 205–207 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 405–406) (2026-12-24) ; n° 1344 à 1350 ; témoins : al-Kharashī et al-ʿAdawī (91/463–465),
-           al-Mawwāq (21611/740–743), ʿUlaysh (21614/463–464), at-Tawḍīḥ (14442/592–594). */
+           al-Mawwāq (21611/740–743), ʿUlaysh (21614/463–464), at-Tawḍīḥ (14442/592–594).
+   v46.3 : unité 230 — sal-01-20-07 à -10b, la prière pour la pluie : invocation, manteau retourné, jeûne, aumône, repentir (Mawāhib, t. 2,
+           p. 207 ; al-Dardīr / al-Dasūqī, t. 1, p. 406–407) (2026-12-24) ; n° 1351 à 1354 ; témoins : al-Kharashī et al-ʿAdawī
+           (91/465–466), al-Mawwāq (21611/743–745), ʿUlaysh (21614/464–465), at-Tawḍīḥ (14442/592–594). */
 App.data.ajouterFiches([
   /* Unité 226 — sal-01-19-07 à -14 : la prière de l'éclipse (récitation, longueur, temps, retardataire, fin de l'éclipse) */
   {
@@ -915,6 +918,429 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 406 (Shamela 21604, page 405) ; témoins : al-Kharashī et al-ʿAdawī (91/465) ; al-Mawwāq (21611/743) ; ʿUlaysh (21614/464) ; at-Tawḍīḥ (14442/593)."
     ],
     verification: "verifie"
+  },
+  /* Unité 230 — sal-01-20-07 à -10b : la prière pour la pluie (invocation, manteau retourné, jeûne, aumône, repentir) */
+  {
+    id: "sal-01-20-07",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 7,
+    titre: "Il remplace le takbīr par la demande de pardon et insiste dans l'invocation, à la fin du second sermon, tourné vers la qibla",
+    titre_ar: "وَبَدَّلَ التَّكْبِيرَ بِالِاسْتِغْفَارِ وَبَالَغَ فِي الدُّعَاءِ آخِرَ الثَّانِيَةِ مُسْتَقْبِلًا",
+    objectif: "Savoir comment l'imam et les fidèles invoquent Dieu à la fin du sermon.",
+    matn: "وَبَدَّلَ التَّكْبِيرَ بِالِاسْتِغْفَارِ وَبَالَغَ فِي الدُّعَاءِ آخِرَ الثَّانِيَةِ مُسْتَقْبِلًا",
+    regle_pratique: "Dans ce sermon, l'imam demande souvent pardon à Dieu, là où il dirait le takbīr à la fête ; les deux sermons finis, il se tourne vers la qibla et invoque Dieu longuement, et les fidèles avec lui.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "À la fête, le sermon est plein de takbīr. Ici, il est plein d'اِسْتِغْفَار (istighfâr), la demande de pardon. L'imam commence chaque sermon par elle, puis y revient sans nombre fixé (ʿUlaysh). Pourquoi ? Nûh (Noé) disait à son peuple : demandez pardon à votre Seigneur, Il vous enverra une pluie abondante (Coran, 71, 10-11). Vient ensuite le دُعَاء (douʿâ'), l'invocation. Khalīl écrit « à la fin du second sermon ». Al-Dardīr précise : une fois celui-ci terminé. L'imam se tourne alors vers la qibla, dos aux gens, et insiste. Insister, c'est prendre son temps (al-Dasūqī). Les gens invoquent aussi ; ceux qui sont près de lui disent « âmîn ».",
+    aqwal: [
+      { auteur: "Mudawwana (par al-Mawwāq)", avis: "Il n'y a de takbīr ni dans ce sermon ni, en plus, dans cette prière.", statut: "non_precise" },
+      { auteur: "Ibn al-Mājishūn (par al-Ḥaṭṭāb)", avis: "L'imam mêle à ses paroles la demande de pardon et invite les gens à la faire.", statut: "non_precise" },
+      { auteur: "Mālik, entendu par Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "« Lever les mains dans l'invocation ne me plaît pas. »", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Cette parole vise les autres moments : dans la demande de pluie, on peut lever les mains.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "On lève les mains, le dos des mains vers le ciel, et l'on invoque longtemps.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بِأَنْ يَسْتَغْفِرَ بِلَا حَدٍّ », puis l'invocation « بَعْدَ الْفَرَاغِ مِنْهَا » (al-Dardīr). Sur les mains levées : al-Dardīr et al-Dasūqī n'en parlent pas ici.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Une invocation du Prophète ﷺ : « اللَّهُمَّ اسْقِ عِبَادَكَ وَبَهِيمَتَكَ، وَانْشُرْ رَحْمَتَكَ وَأَحْيِ بَلَدَكَ الْمَيِّتَ » (al-Kharashī). Ô Dieu, donne à boire à Tes serviteurs et à Tes bêtes, répands Ta miséricorde et fais revivre Ta terre morte.",
+      "Un homme, debout près de la chaire, criait son invocation, les mains levées : on le lui reprocha. Ibn Rushd explique : c'est l'excès qui est blâmé ; le faire avec humilité est louable (al-Ḥaṭṭāb).",
+      "Une fois l'invocation finie, l'imam et les gens s'en vont, selon l'avis répandu (al-Kharashī). L'imam peut aussi leur parler encore et les inviter à l'aumône (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Voix : l'imam invoque à voix haute (al-Kharashī, al-ʿAdawī d'après aṭ-Ṭirāz) ; à voix basse et sans lever les mains (az-Zurqānī, par al-ʿAdawī).",
+      "Durée : longue (al-Dasūqī, d'après Ibn Ḥabīb) ; ni longue ni courte (al-Kharashī).",
+      "Mains : paumes vers le sol ; on rapporte aussi vers le ciel (al-Kharashī)."
+    ],
+    exemple: "Le second sermon s'achève. L'imam tourne le dos aux gens, face à la qibla, et demande la pluie pendant de longues minutes. Mariam est près de lui : elle dit « âmîn ». Sofiane est au fond et l'entend mal : il invoque Dieu lui-même.",
+    erreurs_frequentes: [
+      "Dire le takbīr à répétition, comme au sermon de la fête.",
+      "Crier son invocation."
+    ],
+    termes: [
+      { ar: "اِسْتِغْفَار", translit: "istighfâr", def: "Demander pardon à Dieu ; ici, pour la iqāma laissée exprès." },
+      { ar: "دُعَاء", translit: "douʿâ'", def: "Invocation : demande adressée à Allah." },
+      { ar: "قِبْلَة", translit: "qibla", def: "Direction de la prière (vers la Kaʿba)." }
+    ],
+    quiz: [
+      { q: "Que dit souvent l'imam dans ce sermon, à la place du takbīr de la fête ?", choix: ["L'appel à la prière", "La demande de pardon", "La liste des donateurs", "La Fâtiḥa"], bonne: 1, explication: "« وَبَدَّلَ التَّكْبِيرَ بِالِاسْتِغْفَارِ »." },
+      { q: "De quel côté l'imam est-il tourné quand il invoque Dieu ?", choix: ["Vers les gens", "Vers le soleil", "Vers les nuages", "Vers la qibla, dos aux gens"], bonne: 3, explication: "« وَظَهْرُهُ لِلنَّاسِ حَالَ دُعَائِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : Mariam est tout près de l'imam pendant qu'il invoque Dieu. Que lui est-il recommandé ?", choix: ["Dire « âmîn » à son invocation", "Réciter une sourate à voix haute", "Refaire deux rakʿa", "S'en aller en silence"], bonne: 0, explication: "« أَنْ يُؤَمِّنَ عَلَى دُعَائِهِ » (al-Kharashī)." },
+      { q: "Que veut dire « insister » dans l'invocation, selon al-Dasūqī ?", choix: ["Crier le plus fort possible", "La dire en dormant peu", "La faire durer", "La répéter chaque année"], bonne: 2, explication: "« الْإِطَالَةُ فِيهِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "207" },
+    alertes: [
+      "« مُسْتَقْبِلًا » est absent du « ص » ; complété d'après al-Dardīr.",
+      "Ordre : Mawāhib commente ce segment après « بِلَا تَنْكِيسٍ » ; la fiche suit l'ordre de Khalīl (n° 1342).",
+      "Rang : dans les faits, l'imam retourne son vêtement avant d'invoquer (fiche 08).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 406 (Shamela 21604, page 405) ; témoins : al-Kharashī et al-ʿAdawī (91/465) ; al-Mawwāq (21611/743–744) ; ʿUlaysh (21614/464–465) ; at-Tawḍīḥ (14442/593)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-08",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 8,
+    titre: "Puis il retourne son vêtement : le côté droit à gauche",
+    titre_ar: "ثُمَّ حَوَّلَ رِدَاءَهُ يَمِينَهُ يَسَارَهُ",
+    objectif: "Savoir quand et comment l'imam retourne son vêtement.",
+    matn: "ثُمَّ حَوَّلَ رِدَاءَهُ يَمِينَهُ يَسَارَهُ",
+    regle_pratique: "Le sermon fini, l'imam se tourne vers la qibla et retourne son manteau, le côté droit à gauche et le gauche à droite ; il invoque Dieu ensuite.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Ce geste s'appelle تَحْوِيلُ الرِّدَاءِ (tahwîlou r-ridâ'), changer le manteau de côté. C'est un signe d'espoir, تَفَاؤُل (tafâ'oul) : que Dieu change la sécheresse en abondance, comme on change ce manteau. Comment faire ? De la main droite, par-derrière, l'imam prend ce qui est sur son épaule gauche et le pose sur la droite. De la main gauche, il prend ce qui est sur la droite et le pose sur la gauche. La face qui touchait son dos se retrouve dehors. Quand le faire ? À lire Khalīl, après l'invocation. Mais l'avis de l'école est l'inverse. Quatre étapes se suivent : sermon, qibla, manteau, invocation.",
+    aqwal: [
+      { auteur: "Avis répandu (at-Tawḍīḥ, al-Kharashī)", avis: "On retourne le manteau après le sermon, et avant l'invocation.", statut: "mashhur" },
+      { auteur: "Transmis dans al-Majmūʿa (par at-Tawḍīḥ)", avis: "On le fait entre les deux sermons.", statut: "qawl" },
+      { auteur: "Transmis de Mālik (par at-Tawḍīḥ)", avis: "On le fait pendant le sermon.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (par al-Kharashī)", avis: "On le fait après l'invocation ; al-Kharashī juge cet avis faible.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَلَكِنَّ الْمَذْهَبَ أَنَّهُ قَبْلَهُ وَبَعْدَ الِاسْتِقْبَالِ », avant l'invocation et après s'être tourné vers la qibla (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb propose une lecture qui accorde Khalīl avec l'école : « ثُمَّ », puis, voudrait dire « après s'être tourné vers la qibla », et non « après l'invocation ».",
+    tanbihat: [
+      "Un vêtement à capuchon ne se retourne pas, selon l'avis répandu ; Ibn ʿAyshūn n'est pas de cet avis (al-Ḥaṭṭāb). Al-Dasūqī excepte celui que l'on porte comme un manteau.",
+      "Celui qui n'a qu'un seul vêtement sur lui ne le retourne pas (Abū Muḥammad Ṣāliḥ, par al-Ḥaṭṭāb).",
+      "On le fait une seule fois (al-ʿAdawī, al-Dasūqī)."
+    ],
+    divergences: [
+      "Concordance sur l'ordre : al-Dardīr, al-Kharashī et ʿUlaysh placent le geste avant l'invocation, contre l'apparence du texte de Khalīl. Al-Ḥaṭṭāb et al-Dasūqī expliquent ce texte pour l'accorder avec l'école."
+    ],
+    exemple: "L'imam porte une grande étoffe sur les épaules. Il finit son sermon et se tourne vers la qibla. Il ramène à droite le pan gauche, puis à gauche le pan droit. Alors seulement, il invoque Dieu.",
+    erreurs_frequentes: [
+      "Retourner le manteau après l'invocation.",
+      "Le retourner plusieurs fois."
+    ],
+    termes: [
+      { ar: "تَحْوِيلُ الرِّدَاءِ", translit: "tahwîlou r-ridâ'", def: "Changer le manteau de côté : la droite à gauche et la gauche à droite." },
+      { ar: "تَفَاؤُل", translit: "tafâ'oul", def: "Bon présage : espérer un bien à partir d'un signe." },
+      { ar: "رِدَاء", translit: "ridâ'", def: "Manteau : pièce d'étoffe posée sur les épaules, par-dessus les autres vêtements." }
+    ],
+    quiz: [
+      { q: "Dans quel ordre l'imam agit-il après le sermon, selon l'avis de l'école ?", choix: ["Qibla, manteau, invocation", "Invocation, manteau, qibla", "Manteau, invocation, qibla", "Invocation, qibla, manteau"], bonne: 0, explication: "« يَسْتَقْبِلُ فَيُحَوِّلُ فَيَدْعُو » (al-Dardīr)." },
+      { q: "Que signifie ce geste ?", choix: ["La colère contre la sécheresse", "La fin du jeûne", "L'espoir que Dieu change la situation", "Le deuil"], bonne: 2, explication: "« تَفَاؤُلًا بِأَنَّ اللَّهَ تَعَالَى حَوَّلَ حَالَهُمْ مِنْ الْجَدْبِ إلَى الْخِصْبِ » (al-Dardīr)." },
+      { q: "Où va ce qui était sur l'épaule gauche ?", choix: ["Sur la tête", "Sur l'épaule droite", "Par terre", "Autour de la taille"], bonne: 1, explication: "« يَجْعَلُهُ عَلَى عَاتِقِهِ الْأَيْمَنِ » (al-Dardīr)." },
+      { q: "Mise en situation : l'imam ne porte qu'un seul vêtement, sans manteau. Que fait-il ?", choix: ["Il emprunte un manteau, c'est obligatoire", "Il annule la prière", "Il retourne son vêtement devant les gens", "Il ne retourne rien et invoque Dieu"], bonne: 3, explication: "« لَا يُحَوِّلُ مَنْ لَمْ يَكُنْ مَعَهُ إلَّا ثَوْبٌ وَاحِدٌ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "207" },
+    alertes: [
+      "Le « ص » porte « ثُمَّ حَوَّلَ رِدَاءَهُ » seulement ; « يَمِينَهُ يَسَارَهُ » est complété d'après al-Dardīr.",
+      "Qualification : les textes lus décrivent le geste sans nommer son statut ; « mandub » suit le groupe de recommandations où il se trouve.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 406 (Shamela 21604, page 405) ; témoins : al-Kharashī et al-ʿAdawī (91/465–466) ; al-Mawwāq (21611/743–744) ; ʿUlaysh (21614/465) ; at-Tawḍīḥ (14442/592–593)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-09",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 9,
+    titre: "Sans mettre le bas en haut",
+    titre_ar: "بِلَا تَنْكِيسٍ",
+    objectif: "Éviter l'erreur la plus courante en retournant le manteau.",
+    matn: "بِلَا تَنْكِيسٍ",
+    regle_pratique: "En changeant le manteau de côté, on ne met pas le bas en haut : le bord du haut reste en haut, seuls la droite et la gauche s'échangent.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "Le geste de la fiche 08 échange la droite et la gauche. Khalīl ajoute une limite : sans تَنْكِيس (tankîs), sans mettre à l'envers de haut en bas. Al-Ḥaṭṭāb explique : le bord qui pend dans le bas du dos ne doit pas remonter vers la tête, ni celui du haut descendre. La Mudawwana le dit aussi. Une question a occupé les savants. Si le haut reste en haut et que la droite passe à gauche, que devient la face intérieure ? Elle se retrouve à l'extérieur. Pour ʿIyāḍ, on ne peut pas faire autrement.",
+    aqwal: [
+      { auteur: "Mudawwana (par al-Ḥaṭṭāb)", avis: "On échange la droite et la gauche ; on ne met pas le bas en haut.", statut: "mashhur" },
+      { auteur: "Ibn al-Jallāb (par at-Tawḍīḥ)", avis: "Il n'exclut pas de mettre le bas en haut ; Ibn ʿArafa comprend qu'il permet les deux manières (par al-Mawwāq).", statut: "qawl" },
+      { auteur: "ʿIyāḍ (par al-Mawwāq)", avis: "Garder le haut en haut oblige à mettre la face intérieure à l'extérieur ; les deux descriptions transmises ne se contredisent donc pas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَا يَجْعَلُ حَاشِيَتَهُ الَّتِي عَلَى عَجُزِهِ عَلَى كَتِفَيْهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Māzirī voyait un désaccord entre la Mudawwana et ce qu'Ibn ʿAbd al-Ḥakam a transmis : mettre dehors la face qui touche le dos. ʿIyāḍ répond que c'est le même geste (al-Mawwāq)."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "L'imam porte un manteau brodé sur le bord du haut. Il échange les deux pans. La broderie est toujours près de sa nuque, et la doublure est maintenant visible : le geste est bien fait.",
+    erreurs_frequentes: [
+      "Faire passer le bas du manteau sur les épaules.",
+      "Croire que le geste est mal fait parce que l'intérieur est visible."
+    ],
+    termes: [
+      { ar: "تَنْكِيس", translit: "tankîs", def: "Inversion ; ici, mettre en haut le bord du bas du manteau." },
+      { ar: "رِدَاء", translit: "ridâ'", def: "Manteau : pièce d'étoffe posée sur les épaules, par-dessus les autres vêtements." }
+    ],
+    quiz: [
+      { q: "Que veut dire « بِلَا تَنْكِيسٍ » ici ?", choix: ["Sans enlever le manteau", "Sans parler", "Sans mettre le bas en haut", "Sans se lever"], bonne: 2, explication: "« فَيَجْعَلَ الْأَسْفَلَ الْأَعْلَى » : ce que l'on évite (Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Qu'échange-t-on en faisant ce geste ?", choix: ["La droite et la gauche", "Le haut et le bas", "Son manteau avec celui du voisin", "La manche et le col"], bonne: 0, explication: "« يَمِينَهُ يَسَارَهُ »." },
+      { q: "Selon ʿIyāḍ, que devient la face intérieure du manteau ?", choix: ["Elle reste contre le dos", "Elle passe sous les pieds", "Elle est repliée en deux", "Elle passe à l'extérieur"], bonne: 3, explication: "« إلَّا بِجَعْلِ مَا عَلَى ظَهْرِهِ يَلِي السَّمَاءَ » (ʿIyāḍ, par al-Mawwāq)." },
+      { q: "Mise en situation : après le geste, le bord brodé du haut pend dans le bas du dos de l'imam. Qu'en pensez-vous ?", choix: ["Le geste est bien fait", "Il a mis le manteau à l'envers, ce que l'on évite", "Il doit refaire toute la prière", "Il doit ôter son manteau"], bonne: 1, explication: "« التَّنْكِيسُ أَنْ يَجْعَلَ الْحَاشِيَةَ الَّتِي تَلِي عَجُزَهُ عَلَى رَأْسِهِ وَبِالْعَكْسِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "207" },
+    alertes: [
+      "Qualification : les textes lus ne nomment pas de statut ; « mandub » suit celui de la fiche 08.",
+      "Statut : « mashhūr » d'après at-Tawḍīḥ (« وعدم تنكيسه هو المشهور »).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 406 (Shamela 21604, page 405) ; témoins : al-Kharashī (91/465–466) ; al-Mawwāq (21611/743) ; ʿUlaysh (21614/465) ; at-Tawḍīḥ (14442/593)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-09b",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 9,
+    titre: "Les hommes font de même, eux seuls, en restant assis",
+    titre_ar: "وَكَذَا الرِّجَالُ فَقَطْ قُعُودًا",
+    objectif: "Savoir si les fidèles retournent aussi leur vêtement.",
+    matn: "وَكَذَا الرِّجَالُ فَقَطْ قُعُودًا",
+    regle_pratique: "Les hommes retournent leur manteau comme l'imam, mais en restant assis ; les femmes ne le font pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "L'imam est debout ; les gens sont assis. Quand il retourne son manteau, les hommes font le même geste, sans se lever. Khalīl précise « فَقَطْ », eux seuls. Les femmes présentes ne retournent pas leur رِدَاء (ridâ'), leur manteau : elles risqueraient de se découvrir. Al-Kharashī dit que nul ne conteste ce point. Pour les hommes, en revanche, un avis minoritaire réserve le geste à l'imam. Comme pour l'imam, on le fait une seule fois. Ensuite, l'imam invoque Dieu debout, et les gens l'invoquent assis.",
+    aqwal: [
+      { auteur: "Mudawwana (par al-Mawwāq)", avis: "Les gens retournent leurs manteaux comme l'imam, assis ; puis il invoque Dieu debout, et eux assis.", statut: "mashhur" },
+      { auteur: "Muḥammad ibn ʿAbd al-Ḥakam (par at-Tawḍīḥ)", avis: "Seul l'imam retourne son manteau. D'après an-Nawādir, il rapportait cet avis d'al-Layth.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَكَذَا الرِّجَالُ يُحَوِّلُونَ عَلَى نَحْوِ تَحْوِيلِ الْإِمَامِ فَقَطْ دُونَ النِّسَاءِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "« لِئَلَّا يَنْكَشِفْنَ » : c'est la raison donnée pour les femmes, éviter de se découvrir (al-Dasūqī).",
+      "Ni l'imam ni les hommes ne répètent le geste (al-Dasūqī, ʿUlaysh)."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "L'imam se tourne vers la qibla et change son manteau de côté. Assis derrière lui, Adel fait de même avec le sien. Sa femme Leïla garde son vêtement comme il est et se prépare à invoquer Dieu.",
+    erreurs_frequentes: [
+      "Se lever pour retourner son manteau.",
+      "Demander aux femmes de faire ce geste."
+    ],
+    termes: [
+      { ar: "رِدَاء", translit: "ridâ'", def: "Manteau : pièce d'étoffe posée sur les épaules, par-dessus les autres vêtements." },
+      { ar: "تَحْوِيلُ الرِّدَاءِ", translit: "tahwîlou r-ridâ'", def: "Changer le manteau de côté : la droite à gauche et la gauche à droite." }
+    ],
+    quiz: [
+      { q: "Dans quelle position les hommes retournent-ils leur manteau ?", choix: ["Debout", "Prosternés", "En marchant", "Assis"], bonne: 3, explication: "« قُعُودًا »." },
+      { q: "Pourquoi les femmes ne font-elles pas ce geste ?", choix: ["Parce qu'elles prient plus tard", "Pour ne pas risquer de se découvrir", "Parce que leur invocation suffit à tous", "Parce qu'elles sont debout"], bonne: 1, explication: "« لِأَنَّ ذَلِكَ يُؤَدِّي إلَى كَشْفِهِنَّ » (al-Kharashī)." },
+      { q: "Mise en situation : Adel vient de retourner son manteau et veut recommencer pour insister. Que lui dit-on ?", choix: ["Il doit le faire trois fois", "Il doit attendre que les autres finissent", "Une seule fois suffit, on ne répète pas", "Il doit se lever cette fois"], bonne: 2, explication: "« وَلَا يُكَرِّرُ الْإِمَامُ وَلَا الرِّجَالُ التَّحْوِيلَ » (al-Dasūqī)." },
+      { q: "Selon l'avis minoritaire, qui retourne son manteau ?", choix: ["L'imam seul", "Les femmes seules", "Les enfants seuls", "Personne"], bonne: 0, explication: "« إنَّمَا يُحَوِّلُ الْإِمَامُ فَقَطْ » (at-Tawḍīḥ)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "207" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr, al-Dasūqī et les témoins.",
+      "Texte : al-Mawwāq (21611/744) s'étonne que Khalīl ne parle pas des fidèles, « وَانْظُرْ سُكُوتَهُ عَنْ غَيْرِ الْإِمَامِ » ; or la phrase se trouve chez al-Dardīr, al-Kharashī et ʿUlaysh. Elle manquait sans doute dans son exemplaire (n° 1351).",
+      "Texte : ʿUlaysh (21614/465) porte « حَالَ كَوْنِهِمَا قُعُودًا » ; lu « كَوْنِهِمْ », il s'agit des hommes (n° 1352).",
+      "Qualification : les textes lus ne nomment pas de statut ; « mandub » suit celui de la fiche 08.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 406 (Shamela 21604, page 405) ; témoins : al-Kharashī (91/465–466) ; al-Mawwāq (21611/744) ; ʿUlaysh (21614/465) ; at-Tawḍīḥ (14442/593)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-09c",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 9,
+    titre: "Recommandé : faire le sermon à même le sol",
+    titre_ar: "وَنُدِبَ خُطْبَةٌ بِالْأَرْضِ",
+    objectif: "Savoir d'où l'imam fait ce sermon.",
+    matn: "وَنُدِبَ خُطْبَةٌ بِالْأَرْضِ",
+    regle_pratique: "Il est recommandé que l'imam fasse ce sermon debout à même le sol, par humilité, et non du haut d'une chaire.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Faire ce sermon en chaire est déconseillé (al-Dardīr, ʿUlaysh)."
+    },
+    explication: "Le vendredi, l'imam monte sur le مِنْبَر (minbar), la chaire. Pour demander la pluie, il reste au sol, au niveau des gens. La raison est la même que pour les vêtements simples : « إظْهَارًا لِلتَّوَاضُعِ », montrer son humilité. Il y a là deux recommandations distinctes : faire le sermon, et le faire au sol. Khalīl dit « un sermon » ; il faut comprendre les deux.",
+    aqwal: [
+      { auteur: "Mudawwana (par al-Māzirī, chez al-Mawwāq)", avis: "On ne demande pas la pluie en chaire.", statut: "non_precise" },
+      { auteur: "Al-Majmūʿa (par al-Māzirī, chez al-Mawwāq)", avis: "C'est permis.", statut: "qawl" },
+      { auteur: "Avis répandu (at-Tawḍīḥ)", avis: "On ne sort pas de chaire pour cette prière.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ خُطْبَةٌ بِالْأَرْضِ إظْهَارًا لِلتَّوَاضُعِ وَيُكْرَهُ بِالْمِنْبَرِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī, suivi par al-Dasūqī : le sermon est recommandé en lui-même ; le faire au sol est une autre recommandation.",
+      "Ibn Jubayr a vu à La Mecque l'imam faire ce sermon en chaire, à la Mosquée sacrée (al-Ḥaṭṭāb, voir la fiche 03)."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-ʿAdawī et ʿUlaysh : recommandé au sol, déconseillé en chaire."
+    ],
+    exemple: "Des fidèles ont apporté une petite estrade sur le terrain pour que l'imam soit mieux vu. Il les remercie, la laisse de côté, prend son bâton et parle debout, sur l'herbe.",
+    erreurs_frequentes: [
+      "Transporter une chaire jusqu'au lieu de prière.",
+      "Croire que le sermon ne vaut rien s'il est fait en chaire : c'est déconseillé, sans plus."
+    ],
+    termes: [
+      { ar: "مِنْبَر", translit: "minbar", def: "Chaire : le lieu élevé d'où l'imam fait le sermon." },
+      { ar: "خُطْبَة", translit: "khoutba", def: "Sermon ; celui du vendredi précède la prière du vendredi, et pendant ce temps la surérogatoire est interdite." }
+    ],
+    quiz: [
+      { q: "D'où l'imam fait-il ce sermon, de préférence ?", choix: ["De la chaire", "Du sol", "Du toit", "D'une monture"], bonne: 1, explication: "« وَنُدِبَ خُطْبَةٌ بِالْأَرْضِ »." },
+      { q: "Quelle raison al-Dardīr donne-t-il ?", choix: ["Être mieux entendu", "Gagner du temps", "Éviter le vent", "Montrer son humilité"], bonne: 3, explication: "« إظْهَارًا لِلتَّوَاضُعِ »." },
+      { q: "Mise en situation : on propose à l'imam d'apporter la chaire de la mosquée sur le terrain. Que répond-il ?", choix: ["Il accepte : c'est obligatoire", "Il accepte, mais seulement assis", "Il refuse : c'est déconseillé pour ce sermon", "Il annule le sermon"], bonne: 2, explication: "« وَتُكْرَهُ عَلَى الْمِنْبَرِ » (ʿUlaysh)." },
+      { q: "Khalīl dit « un sermon ». Combien y en a-t-il en réalité ?", choix: ["Deux", "Un", "Trois", "Quatre"], bonne: 0, explication: "« أَيْ: خُطْبَتَانِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "207" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 406 (Shamela 21604, page 405) ; témoins : al-Kharashī et al-ʿAdawī (91/466) ; al-Mawwāq (21611/744) ; ʿUlaysh (21614/465) ; at-Tawḍīḥ (14442/593)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-09d",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 9,
+    titre: "Recommandé : jeûner trois jours avant",
+    titre_ar: "وَصِيَامُ ثَلَاثَةِ أَيَّامٍ قَبْلَهُ",
+    objectif: "Savoir se préparer à cette prière par le jeûne.",
+    matn: "وَصِيَامُ ثَلَاثَةِ أَيَّامٍ قَبْلَهُ",
+    regle_pratique: "Il est recommandé de jeûner trois jours avant cette prière ; faut-il jeûner aussi le jour où l'on sort prier ? Les commentateurs sont partagés.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Ne pas jeûner n'a pas de conséquence : ce jeûne n'est pas imposé aux gens (Mālik, par al-Mawwāq)."
+    },
+    explication: "Ce jeûne prépare le cœur. Il dure trois jours et n'est pas obligatoire. Mālik le dit : « فَمَنْ تَطَوَّعَ خَيْرًا فَهُوَ خَيْرٌ لَهُ », celui qui fait un bien de lui-même, c'est un bien pour lui. Et le jour de la prière ? Deux réponses. Al-Dardīr et al-Kharashī : on ne jeûne pas ce jour-là, pour avoir la force d'invoquer Dieu, comme les pèlerins à ʿArafa. Al-Bannānī répond : les pèlerins sont des voyageurs, que le jeûne affaiblit ; ici, les gens sont chez eux. Il retient donc l'avis d'Ibn Ḥabīb : on sort en jeûnant, et ce jour est le troisième. Al-ʿAdawī l'approuve.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Les gens n'ont pas à jeûner avant cette prière ; qui le fait de lui-même fait bien.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Dasūqī)", avis: "Jeûner trois jours, le dernier étant celui de la sortie.", statut: "qawl" },
+      { auteur: "Ibn al-Mājishūn (par al-Dasūqī)", avis: "On sort en jeûnant.", statut: "qawl" },
+      { auteur: "Al-Dardīr et al-Kharashī", avis: "On jeûne les trois jours qui précèdent, et l'on sort sans jeûner.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour les trois jours : « نُدِبَ صِيَامُ ثَلَاثَةِ أَيَّامٍ » (al-Dardīr). Pour le jour même, non tranché : al-Dardīr dit de ne pas jeûner ; al-Dasūqī rapporte qu'al-Bannānī retient le contraire et qu'al-ʿAdawī l'approuve.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "L'imam peut-il commander ce jeûne ? Voir la fiche 10b."
+    ],
+    divergences: [
+      "Le jour de la prière : sans jeûner (al-Dardīr, al-Kharashī) ; en jeûnant (Ibn Ḥabīb, Ibn al-Mājishūn, retenu par al-Bannānī, approuvé par al-ʿAdawī)."
+    ],
+    exemple: "La prière est fixée au jeudi. Khadija jeûne lundi, mardi et mercredi, et mange le jeudi matin avant de partir. Son mari suit l'autre avis : il jeûne mardi, mercredi et jeudi. Leur voisin, malade, ne jeûne pas du tout.",
+    erreurs_frequentes: [
+      "Croire que ce jeûne est obligatoire.",
+      "Reprocher à quelqu'un d'avoir mangé le matin de la prière."
+    ],
+    termes: [
+      { ar: "يَوْمُ عَرَفَة", translit: "yawmou ʿarafa", def: "Le jour où les pèlerins se tiennent à ʿArafa." },
+      { ar: "اسْتِسْقَاء", translit: "istisqâ'", def: "Demande de la pluie : prière faite en temps de sécheresse." }
+    ],
+    quiz: [
+      { q: "Combien de jours est-il recommandé de jeûner ?", choix: ["Un", "Sept", "Trois", "Dix"], bonne: 2, explication: "« وَصِيَامُ ثَلَاثَةِ أَيَّامٍ قَبْلَهُ »." },
+      { q: "Pourquoi al-Dardīr dit-il de ne pas jeûner le jour de la prière ?", choix: ["Parce que c'est un jour de fête", "Pour garder des forces pour l'invocation", "Parce que le jeûne y est interdit", "Pour pouvoir marcher vite"], bonne: 1, explication: "« لِلتَّقَوِّي عَلَى الدُّعَاءِ »." },
+      { q: "Mise en situation : un voisin malade n'a pas jeûné ces trois jours. Peut-il venir prier ?", choix: ["Oui, ce jeûne n'est pas obligatoire", "Non, il doit d'abord jeûner", "Oui, s'il paie une compensation", "Non, sauf s'il est âgé"], bonne: 0, explication: "« لَيْسَ عَلَى النَّاسِ صِيَامٌ قَبْلَ الِاسْتِسْقَاءِ » (Mālik, par al-Mawwāq)." },
+      { q: "Pour Ibn Ḥabīb, quel est le dernier des trois jours ?", choix: ["L'avant-veille de la prière", "Le lendemain de la prière", "Le vendredi, quoi qu'il arrive", "Le jour où l'on sort prier"], bonne: 3, explication: "« آخِرُهَا الْيَوْمُ الَّذِي يَبْرُزُونَ فِيهِ » (par al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "207" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr, al-Dasūqī et les témoins.",
+      "Texte : al-Dasūqī (21604/405) cite al-Dardīr avec « لِلتَّقْوَى عَلَى الدُّعَاءِ » ; lu « لِلتَّقَوِّي », pour avoir des forces, comme dans le texte d'al-Dardīr, chez al-Kharashī et ʿUlaysh (n° 1353).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 406 (Shamela 21604, page 405) ; témoins : al-Kharashī et al-ʿAdawī (91/466) ; al-Mawwāq (21611/744–745) ; ʿUlaysh (21614/465)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-10",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 10,
+    titre: "Recommandé : donner l'aumône",
+    titre_ar: "وَصَدَقَةٌ",
+    objectif: "Savoir pourquoi l'aumône accompagne la demande de pluie.",
+    matn: "وَصَدَقَةٌ",
+    regle_pratique: "Avant cette prière, il est recommandé de donner l'aumône aux pauvres.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "On demande à Dieu de nous donner. On commence par donner soi-même. C'est le sens de la صَدَقَة (sadaqa), l'aumône, à ce moment. Al-Kharashī le dit joliment : si les gens nourrissent leurs pauvres, Dieu les nourrira peut-être, car tous sont des pauvres devant Lui. Al-Dardīr donne une autre raison : l'aumône écarte l'épreuve. L'imam aussi y encourage dans son sermon, selon Ibn Ḥabīb, que cite al-Ḥaṭṭāb. Aucun montant n'est fixé dans ces textes.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "L'imam encourage à l'aumône ; dans son sermon, il commande d'obéir à Dieu et met en garde contre la désobéissance.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Les gens doivent se rapprocher de Dieu par l'aumône avant cette prière.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِأَنَّ الصَّدَقَةَ تَدْفَعُ الْبَلَاءَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "ʿUlaysh ajoute : l'aumône attire la miséricorde et la subsistance.",
+      "Affranchir un esclave, jeûner, s'humilier et invoquer Dieu font aussi partie des bonnes œuvres recommandées à cette occasion (al-Kharashī)."
+    ],
+    divergences: [
+      "Concordance sur la recommandation. L'imam peut-il la commander ? Khalīl dit non ; l'avis retenu dit oui (fiche 10b)."
+    ],
+    exemple: "La veille de la prière, l'association de la mosquée prépare des paniers de nourriture pour les familles en difficulté. Omar donne vingt euros. Yasmine, étudiante, offre un paquet de riz.",
+    erreurs_frequentes: [
+      "Attendre d'avoir une grosse somme pour donner.",
+      "Donner en pensant acheter la pluie : l'aumône accompagne la demande, Dieu décide."
+    ],
+    termes: [
+      { ar: "صَدَقَة", translit: "sadaqa", def: "Aumône : don fait pour la récompense de l'au-delà." },
+      { ar: "اسْتِسْقَاء", translit: "istisqâ'", def: "Demande de la pluie : prière faite en temps de sécheresse." }
+    ],
+    quiz: [
+      { q: "Quand cette aumône est-elle recommandée ?", choix: ["Avant la prière", "Un mois après la pluie", "Pendant les deux rakʿa", "Seulement s'il pleut"], bonne: 0, explication: "« نُدِبَ صَدَقَةٌ قَبْلَهُ » (al-Dardīr)." },
+      { q: "Quelle raison al-Dardīr donne-t-il ?", choix: ["L'aumône remplace la prière", "L'aumône paie l'imam", "L'aumône écarte l'épreuve", "L'aumône annule le jeûne"], bonne: 2, explication: "« لِأَنَّ الصَّدَقَةَ تَدْفَعُ الْبَلَاءَ »." },
+      { q: "Mise en situation : Yasmine n'a qu'un paquet de riz à offrir. Est-ce utile ?", choix: ["Non, il faut donner de l'argent", "Non, il faut nourrir dix pauvres", "Oui, mais seulement après la prière", "Oui, ces textes ne fixent aucun montant"], bonne: 3, explication: "« إذَا أَطْعَمُوا فُقَرَاءَهُمْ أَطْعَمَهُمْ اللَّهُ » (al-Kharashī)." },
+      { q: "Que fait l'imam à ce sujet dans son sermon, selon Ibn Ḥabīb ?", choix: ["Il interdit de donner", "Il encourage à donner", "Il n'en parle jamais", "Il nomme ceux qui n'ont pas donné"], bonne: 1, explication: "« وَيَحُضُّ عَلَى الصَّدَقَةِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "207" },
+    alertes: [
+      "Citation : « نُدِبَ صَدَقَةٌ قَبْلَهُ » réunit le texte de Khalīl et le commentaire d'al-Dardīr, qui l'entoure.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 406 (Shamela 21604, page 405) ; témoins : al-Kharashī (91/466) ; al-Mawwāq (21611/744–745) ; ʿUlaysh (21614/465)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-20-10b",
+    kitab: "sal", bab: "01", fasl: "20", ordre: 10,
+    titre: "L'imam ne commande ni ce jeûne ni cette aumône, mais le repentir et la réparation des torts",
+    titre_ar: "وَلَا يَأْمُرُ بِهِمَا الْإِمَامُ بَلْ بِتَوْبَةٍ وَرَدِّ تَبِعَةٍ",
+    objectif: "Savoir ce que l'imam commande avant la prière, et ce qu'est un repentir véritable.",
+    matn: "وَلَا يَأْمُرُ بِهِمَا الْإِمَامُ بَلْ بِتَوْبَةٍ وَرَدِّ تَبِعَةٍ",
+    regle_pratique: "Avant la prière, l'imam commande aux gens de se repentir et de rendre ce qu'ils ont pris injustement ; selon l'avis retenu, il commande aussi l'aumône, mais pas le jeûne : chacun jeûne s'il le veut.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Rendre à son propriétaire ce que l'on a pris est une obligation en soi (al-Dasūqī)."
+    },
+    explication: "Khalīl dit : l'imam ne commande ni le jeûne ni l'aumône. Les commentateurs corrigent. Pour l'aumône, il la commande : al-Jazūlī rapporte même l'accord de tous. Pour le jeûne, il laisse chacun choisir. Reste l'essentiel, la تَوْبَة (tawba), le repentir. C'est regretter sa faute parce qu'elle est un mal, et décider de ne plus y revenir. Si l'on retombe, le premier repentir n'est pas annulé. Il faut aussi rendre la تَبِعَة (tabiʿa), ce que l'on doit à quelqu'un pour un tort. L'objet pris existe encore ? Le garder, c'est continuer la faute : sans le rendre, on ne s'est pas repenti. Il n'existe plus ? En rendre la valeur est une obligation à part.",
+    aqwal: [
+      { auteur: "Khalīl", avis: "L'imam ne commande ni le jeûne ni l'aumône.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Dasūqī, al-Mawwāq)", avis: "L'imam commande l'aumône et trois jours de jeûne : « كَانَ أَحَبَّ إلَيَّ ».", statut: "qawl" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Le jeûne n'est pas imposé aux gens ; qui le fait de lui-même fait bien.", statut: "non_precise" },
+      { auteur: "Al-Jazūlī (par al-Kharashī, al-Dasūqī)", avis: "Tous sont d'accord : l'imam commande l'aumône.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "L'imam commande le repentir, la réparation des torts et l'aumône.", statut: "non_precise" }
+    ],
+    muatamad: "Repentir et réparation des torts : confirmé (al-Dardīr). Aumône : l'imam la commande ; al-Dardīr et al-Dasūqī sont d'accord. Jeûne : al-Dardīr dit « الْمُعْتَمَدُ أَنَّهُ يَأْمُرُ بِهِمَا » ; al-Dasūqī corrige, d'après al-Bannānī : « وَأَنَّ الْمُعْتَمَدَ فِي الصَّوْمِ عَدَمُ الْأَمْرِ بِهِ ». ʿUlaysh rapporte la même conclusion, et la fiche la suit.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "S'il commande l'aumône ou le jeûne, doit-on obéir ? Oui (al-Dardīr ; al-ʿAdawī pour l'aumône). Al-Dasūqī en doute : on doit obéir quand l'ordre vise l'intérêt général, ce qui n'est pas le cas ici.",
+      "Regretter une faute seulement parce qu'elle a nui à sa santé ou à sa réputation n'est pas un repentir (al-Dasūqī).",
+      "Il est bon que les gens se pardonnent les uns aux autres : on craint que leurs fautes ne soient la cause du manque de pluie (al-Kharashī)."
+    ],
+    divergences: [
+      "Le jeûne : l'imam le commande (al-Dardīr, Ibn Ḥabīb) ; il ne le commande pas (al-Dasūqī, al-Bannānī, al-Kharashī, comme Khalīl) ; le commander est déconseillé (al-ʿAdawī).",
+      "L'aumône : l'imam ne la commande pas (Khalīl) ; il la commande (al-Dardīr, al-Dasūqī, al-Kharashī, ʿUlaysh)."
+    ],
+    exemple: "Trois jours avant, l'imam demande à chacun de se repentir, de rendre ce qu'il doit et de donner aux pauvres. Il rappelle que l'on peut jeûner. Tarek a gardé la perceuse d'un collègue sans le lui dire : il la lui rapporte et s'excuse. Ensuite seulement, il va prier avec les autres.",
+    erreurs_frequentes: [
+      "Se croire repenti en gardant chez soi ce que l'on a pris.",
+      "Désespérer après une rechute : le repentir précédent n'est pas annulé, et l'on se repent de nouveau."
+    ],
+    termes: [
+      { ar: "تَوْبَة", translit: "tawba", def: "Repentir : regretter la faute parce qu'elle est un mal, la cesser et décider de ne plus y revenir." },
+      { ar: "تَبِعَة", translit: "tabiʿa", def: "Ce que l'on doit à quelqu'un pour un tort qu'on lui a fait, comme un bien pris injustement." },
+      { ar: "صَدَقَة", translit: "sadaqa", def: "Aumône : don fait pour la récompense de l'au-delà." }
+    ],
+    quiz: [
+      { q: "Selon l'avis retenu, que commande l'imam avant cette prière ?", choix: ["Seulement trois jours de jeûne", "Rien du tout, il se tait", "Le jeûne, sans l'aumône", "Le repentir, la réparation des torts et l'aumône"], bonne: 3, explication: "« الْمُعْتَمَدَ فِي الصَّدَقَةِ أَنَّهُ يَأْمُرُ بِهَا » (al-Dasūqī)." },
+      { q: "Qu'est-ce que le repentir, selon al-Dardīr ?", choix: ["Regretter sa faute et décider de ne plus y revenir", "Demander pardon du bout des lèvres", "Jeûner trois jours de suite", "Oublier ce que l'on a fait"], bonne: 0, explication: "« النَّدَمُ عَلَى مَا وَقَعَ مِنْ الذَّنْبِ وَنِيَّةُ عَدَمِ الْعَوْدِ إلَيْهِ »." },
+      { q: "Mise en situation : Tarek regrette d'avoir pris la perceuse d'un collègue, mais la garde chez lui. S'est-il repenti ?", choix: ["Oui, le regret suffit", "Non, il doit la rendre", "Oui, s'il donne une aumône", "Oui, s'il ne s'en sert plus"], bonne: 1, explication: "« فَصِحَّةُ التَّوْبَةِ مُتَوَقِّفَةٌ عَلَى رَدِّهِ » (al-ʿAdawī)." },
+      { q: "On s'est repenti, puis on a refait la même faute. Que devient le premier repentir ?", choix: ["Il est annulé", "Il compte double", "Il n'est pas annulé", "Il se change en dette"], bonne: 2, explication: "« فَإِنْ عَادَ لَمْ تُنْتَقَضْ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "207" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr, al-Dasūqī et les témoins. Al-Ḥaṭṭāb cite seulement Ibn Ḥabīb sur l'aumône (fiche 10).",
+      "Qualification : « mandub » vaut pour le fait que l'imam commande ces choses, « وَيُسْتَحَبُّ أَنْ يَأْمُرَ الْإِمَامُ قَبْلَهُ بِالتَّوْبَةِ » (al-Kharashī).",
+      "Attribution : al-Kharashī (91/466) prête aussi à Mālik l'avis de commander le jeûne ; al-Mawwāq rapporte de Mālik le contraire. Al-Bannānī dit qu'Ibn Ḥabīb est seul de cet avis ; at-Tawḍīḥ (14442/594) nomme aussi Ibn al-Mājishūn (n° 1354).",
+      "L'unité 228 annonçait, d'après al-Dardīr seul, que l'imam commande les deux ; al-Dasūqī conclut autrement pour le jeûne.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 406–407 (Shamela 21604, pages 405–406) ; témoins : al-Kharashī et al-ʿAdawī (91/466) ; al-Mawwāq (21611/744–745) ; ʿUlaysh (21614/465) ; at-Tawḍīḥ (14442/594)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-229 */
+  /* FIN-UNITE-230 */
 ]);
