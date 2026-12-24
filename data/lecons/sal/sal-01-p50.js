@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 50 — v50.1
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 50 — v50.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl sal-01-21 (les funérailles).
@@ -9,7 +9,11 @@
    v50.1 : unité 247 — sal-01-21-74 à -79, suite des actes permis : devancer le convoi, transporter, pleurer, plusieurs défunts, visiter
            les tombes (Mawāhib, t. 2, p. 235–238 ; al-Dardīr / al-Dasūqī, t. 1, p. 421–423) (2026-12-24) ; n° 1439 à 1445 ;
            témoins : al-Kharashī et al-ʿAdawī (91/487–490), al-Mawwāq (21611/773, 775, 782–786), ʿUlaysh (21614/493–496),
-           at-Tawḍīḥ (14442/642–643, 659–661, 667–668). */
+           at-Tawḍīḥ (14442/642–643, 659–661, 667–668).
+   v50.2 : unité 248 — sal-01-21-80 à -83, début des actes déconseillés : la toilette, la récitation, le convoi, la mosquée
+           (Mawāhib, t. 2, p. 238–239 ; al-Dardīr / al-Dasūqī, t. 1, p. 422–423) (2026-12-24) ; n° 1446 à 1454 ;
+           témoins : al-Kharashī et al-ʿAdawī (91/490–491), al-Mawwāq (21611/786–789), ʿUlaysh (21614/496–500),
+           at-Tawḍīḥ (14442/630, 642–643, 668–669). */
 App.data.ajouterFiches([
   /* Unité 246 — sal-01-21-68 à -73 : la terre plutôt que le cercueil, puis les actes permis */
   {
@@ -872,6 +876,436 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 422–423 (Shamela 21604, page 421) ; témoins : al-Kharashī et al-ʿAdawī (91/489–490) ; al-Mawwāq (21611/785–786) ; ʿUlaysh (21614/495–496)."
     ],
     verification: "verifie"
+  },
+  /* Unité 248 — sal-01-21-80 à -83 : début des actes déconseillés */
+  {
+    id: "sal-01-21-80",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 80,
+    titre: "Déconseillé : raser le défunt ou lui couper les ongles",
+    titre_ar: "وَكُرِهَ حَلْقُ شَعْرِهِ وَقَلْمُ ظُفْرِهِ وَهُوَ بِدْعَةٌ",
+    objectif: "Savoir ce que l'on ne fait pas au corps du défunt pendant la toilette.",
+    matn: "وَكُرِهَ حَلْقُ شَعْرِهِ وَقَلْمُ ظُفْرِهِ وَهُوَ بِدْعَةٌ",
+    regle_pratique: "Il est déconseillé de raser les cheveux ou les poils du défunt et de lui couper les ongles ; on se contente de le nettoyer.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Si cela a été fait, on met ces restes avec lui dans le linceul (fiche 80b)."
+    },
+    explication: "Ici commence la liste de ce qui est déconseillé. On lave le défunt, on ne le coiffe pas pour une fête. On ne lui rase ni la tête ni le corps, et on ne lui coupe pas les ongles. Mālik y voit une بِدْعَة (bidʿa), et al-Dardīr précise que les premières générations ne le faisaient pas. En revanche, on nettoie. Al-Madkhal conseille de passer un petit bois sous les ongles, puis de peigner la barbe et les cheveux avec un peigne à dents larges, doucement. Attention : ce qu'il est interdit de raser à un vivant reste interdit après la mort. Al-Dasūqī cite la barbe.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Je n'aime pas que l'on coupe les ongles du mort ou qu'on lui rase le bas-ventre ; c'est une innovation de celui qui le fait.", statut: "non_precise" },
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "On ne lui rase rien, on ne le circoncit pas, on ne lui coupe pas les ongles ; on en retire la saleté.", statut: "non_precise" },
+      { auteur: "Al-Madkhal (par al-Ḥaṭṭāb)", avis: "On nettoie sous les ongles avec un petit bois, sans les couper.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَكُرِهَ لِحَيٍّ حَلْقُ شَعْرِهِ » et « بِدْعَةٌ قَبِيحَةٌ لَمْ تُعْهَدْ فِي زَمَنِ السَّلَفِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un malade peut se faire couper les ongles s'ils le gênent, mais non pour se préparer à la mort (Saḥnūn, par at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Concordance sur le rasage et les ongles — al-Dardīr, al-Kharashī, al-Mawwāq, ʿUlaysh et at-Tawḍīḥ."
+    ],
+    exemple: "Le grand-père n'était pas allé chez le coiffeur depuis des mois. Son petit-fils propose de lui couper les cheveux avant l'enterrement. Celui qui lave prend plutôt un peigne large et démêle la barbe avec soin. « On le laisse comme Allah l'a repris. »",
+    erreurs_frequentes: [
+      "Raser ou épiler le défunt pour qu'il soit « présentable ».",
+      "Laisser la saleté sous les ongles, en croyant que tout soin est déconseillé."
+    ],
+    termes: [
+      { ar: "ظُفْر", translit: "zoufr", def: "Ongle, griffe : celui de l'humain, du chameau, de l'oie, de la poule, de l'autruche." },
+      { ar: "بِدْعَة", translit: "bidʿa", def: "Innovation : pratique introduite dans la religion sans fondement dans la sunna." },
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." }
+    ],
+    quiz: [
+      { q: "Couper les ongles du défunt est :", choix: ["Recommandé", "Obligatoire", "Déconseillé", "Une sunna"], bonne: 2, explication: "« وَكُرِهَ حَلْقُ شَعْرِهِ وَقَلْمُ ظُفْرِهِ »." },
+      { q: "Que fait-on alors pour les ongles ?", choix: ["On nettoie dessous, sans les couper", "On les peint", "On les cache sous un tissu", "On les laisse sales"], bonne: 0, explication: "« يُنَظِّفُ مَا تَحْتَ أَظْفَارِهِ بِعُودٍ » (al-Madkhal, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : un petit-fils veut couper les cheveux de son grand-père défunt. Que lui propose-t-on ?", choix: ["De le raser entièrement", "De le teindre", "De faire venir un coiffeur", "De le peigner doucement"], bonne: 3, explication: "« وَيَتَرَفَّقُ فِي ذَلِكَ » (al-Madkhal, par al-Ḥaṭṭāb)." },
+      { q: "Comment Mālik appelle-t-il cette pratique ?", choix: ["Une politesse", "Une innovation", "Une obligation", "Une coutume louable"], bonne: 1, explication: "« وَرَأَى ذَلِكَ بِدْعَةً مِمَّنْ يَفْعَلُهُ » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "238" },
+    alertes: [
+      "Le « ص » ne porte que « وَقَلْمُ ظُفْرِهِ » ; le reste vient d'al-Dardīr.",
+      "Texte : al-Kharashī (91/490) range le nettoyage des ongles, « وَنَقْيُ وَسَخِهَا », parmi les actes déconseillés ; al-Madkhal, al-Bājī et Aṣbagh (at-Tawḍīḥ) le demandent. La fiche suit ces derniers (n° 1446).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 422–423 (Shamela 21604, pages 421–422) ; témoins : al-Kharashī et al-ʿAdawī (91/490) ; al-Mawwāq (21611/786–787) ; ʿUlaysh (21614/496) ; at-Tawḍīḥ (14442/630)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-80b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 80,
+    titre: "Si on l'a fait, on met ces restes avec lui dans le linceul",
+    titre_ar: "وَضُمَّ مَعَهُ إنْ فُعِلَ",
+    objectif: "Savoir quoi faire des cheveux ou des ongles tombés du défunt.",
+    matn: "وَضُمَّ مَعَهُ إنْ فُعِلَ",
+    regle_pratique: "Si des cheveux, des poils ou des ongles du défunt ont été coupés ou sont tombés, il est recommandé de les mettre avec lui dans le linceul.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer ; pour al-Kharashī et al-Ujhūrī, les mettre avec lui est obligatoire."
+    },
+    explication: "Le peigne retient quelques cheveux. Un ongle s'est cassé. On ne jette rien : on glisse tout dans le كَفَن (kafan). Al-Madkhal le dit pour les cheveux restés sur le peigne. Ashhab l'étend à tout ce qui tombe du corps. Est-ce une obligation ? Al-Kharashī le pense, parce que c'est une partie du défunt. Al-Laqānī répond que non. Si c'était obligatoire, il serait interdit de les couper, or c'est seulement déconseillé. Al-Dardīr le suit. Al-ʿAdawī ajoute que des cheveux ne sont pas une partie du corps comme une main ou un pied.",
+    aqwal: [
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Ce qui est tombé de lui, cheveu ou autre, est mis avec lui dans ses linceuls.", statut: "non_precise" },
+      { auteur: "Al-Laqānī (par al-Kharashī)", avis: "C'est recommandé, car il n'est pas obligatoire d'enterrer ces choses.", statut: "rajih" },
+      { auteur: "Al-Ujhūrī (par ʿUlaysh)", avis: "C'est obligatoire, car c'est une partie du défunt.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَضُمَّ مَا ذَكَرَ مِنْ الشَّعْرِ وَالْقُلَامَةِ نَدْبًا عَلَى الْأَوْجَهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Si quelqu'un s'est rasé ou coupé les ongles exprès pour mourir ainsi, il convient de les mettre aussi avec lui, par analogie (al-ʿAdawī)."
+    ],
+    divergences: [
+      "Recommandé (al-Laqānī, al-Dardīr, al-ʿAdawī, al-Bannānī par ʿUlaysh) ou obligatoire (al-Ujhūrī, al-Kharashī)."
+    ],
+    exemple: "En démêlant les longs cheveux de sa tante, Warda en retient une petite mèche dans les dents du peigne. Elle ne la jette pas. Elle la pose dans le pli du linceul, et continue.",
+    erreurs_frequentes: [
+      "Garder une mèche ou un ongle en souvenir au lieu de le mettre dans le linceul.",
+      "Jeter ce qui est resté sur le peigne."
+    ],
+    termes: [
+      { ar: "كَفَن", translit: "kafan", def: "Linceul : les étoffes dans lesquelles on enveloppe le défunt." },
+      { ar: "مَنْدُوب", translit: "mandoûb", def: "Recommandé. Chez Khalīl : synonyme de mustaḥabb." },
+      { ar: "ظُفْر", translit: "zoufr", def: "Ongle, griffe : celui de l'humain, du chameau, de l'oie, de la poule, de l'autruche." }
+    ],
+    quiz: [
+      { q: "Où met-on les cheveux tombés du défunt ?", choix: ["Dans le linceul, avec lui", "Dans une boîte, à la maison", "À la mosquée", "À la poubelle"], bonne: 0, explication: "« جُعِلَ مَعَهُ فِي أَكْفَانِهِ » (Ashhab, par al-Mawwāq)." },
+      { q: "Selon al-Dardīr, c'est :", choix: ["Interdit", "Déconseillé", "Sans aucun intérêt", "Recommandé"], bonne: 3, explication: "« نَدْبًا عَلَى الْأَوْجَهِ » (al-Dardīr)." },
+      { q: "Mise en situation : Warda trouve une mèche sur le peigne après le lavage. Que fait-elle ?", choix: ["Elle la brûle", "Elle la rend à la famille", "Elle la glisse dans le linceul", "Elle recommence le lavage"], bonne: 2, explication: "« جَمَعَهُ وَأَلْقَاهُ فِي الْكَفَنِ لِيُدْفَنَ مَعَهُ » (al-Madkhal, par al-Ḥaṭṭāb)." },
+      { q: "Quelle raison al-Laqānī donne-t-il ?", choix: ["Elles sont impures", "Il n'est pas obligatoire d'enterrer ces choses", "Elles sont trop petites", "Elles appartiennent aux héritiers"], bonne: 1, explication: "« لِأَنَّ هَذِهِ الْأَجْزَاءَ لَا يَجِبُ مُوَارَاتُهَا » (al-Laqānī, par al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "238" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib, mais la citation d'al-Madkhal sous le segment précédent en parle.",
+      "Al-Kharashī cite al-Laqānī par l'abréviation « ق » ; al-ʿAdawī et ʿUlaysh le nomment.",
+      "« عَلَى الْأَوْجَهِ » (al-Dardīr) est rendu par le statut rājiḥ.",
+      "Texte : ʿUlaysh (21614/496), citant al-Madkhal, porte « وَأَلْقَاهُ فِي كَنَفِهِ » ; lu « كَفَنِهِ », d'après al-Ḥaṭṭāb (n° 1447).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 422 (Shamela 21604, page 421) ; témoins : al-Kharashī et al-ʿAdawī (91/490) ; al-Mawwāq (21611/786–787) ; ʿUlaysh (21614/496–497) ; at-Tawḍīḥ (14442/630)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-80c",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 80,
+    titre: "On ne presse pas ses plaies ; on enlève ce qui en a coulé",
+    titre_ar: "وَلَا تُنْكَأُ قُرُوحُهُ وَيُؤْخَذُ عَفْوُهَا",
+    objectif: "Savoir comment laver un défunt qui a des plaies.",
+    matn: "وَلَا تُنْكَأُ قُرُوحُهُ وَيُؤْخَذُ عَفْوُهَا",
+    regle_pratique: "Il est déconseillé de presser ou de percer les plaies du défunt ; on enlève seulement ce qui en a coulé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer. Ce qui a coulé s'enlève de toute façon, que l'on ait pressé la plaie ou non (al-ʿAdawī)."
+    },
+    explication: "Le défunt a des قُرُوح (qouroûḥ) : plaies, boutons, abcès. Celui qui lave est tenté de les vider pour que tout soit propre. Il ne le fait pas. Presser ferait sortir ce qui est dedans, et l'on veut laisser le défunt dans l'état où il est mort. Sanad rapporte l'explication de Mālik : le lavage ne concerne que l'extérieur du corps, comme pour une personne vivante. Le ventre, lui, se presse doucement, car ce qui en sort salirait le linceul. Pour les plaies, le sang ne circule plus : une fois essuyées, elles ne coulent presque plus. On enlève donc ce qui a coulé, même en petite quantité, par souci de propreté.",
+    aqwal: [
+      { auteur: "Al-Jallāb (par al-Mawwāq)", avis: "S'il a des plaies, on enlève ce qui en a coulé et on ne les presse pas.", statut: "non_precise" },
+      { auteur: "Mālik (par Sanad, dans ʿUlaysh)", avis: "On ne presse pas les plaies : le lavage ne touche que l'extérieur.", statut: "non_precise" },
+      { auteur: "Al-Bisāṭī (par ʿUlaysh)", avis: "Le texte de Khalīl, tel qu'il est tourné, laisse entendre que c'est interdit.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَيُؤْخَذُ أَيْ يُزَالُ بِالْغُسْلِ أَوْ بِغَيْرِهِ نَدْبًا » et, pour la plaie que l'on presse, « يُكْرَهُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Jallāb conseille l'eau chaude pour laver un défunt qui a des plaies (par ʿUlaysh).",
+      "Quand l'eau elle-même abîmerait la peau, voir la fiche 14b."
+    ],
+    divergences: [
+      "Presser une plaie : déconseillé (al-Dardīr, al-Kharashī, al-ʿAdawī) ; interdit d'après la tournure du texte (al-Bisāṭī).",
+      "Enlever ce qui a coulé : recommandé (al-Dardīr, ʿUlaysh) ; al-ʿAdawī le rattache à la règle générale sur l'impureté."
+    ],
+    exemple: "Après des mois au lit, M. Sayah a une plaie au talon. Le laveur verse de l'eau tiède, tamponne ce qui a coulé et s'arrête là. Son aide voudrait appuyer pour « bien nettoyer ». Il lui retient la main.",
+    erreurs_frequentes: [
+      "Appuyer sur les plaies pour les vider.",
+      "Laisser ce qui a coulé, au risque de tacher le linceul."
+    ],
+    termes: [
+      { ar: "قُرُوح", translit: "qouroûḥ", def: "Plaies ; ici, celles qui coulent (al-Dardīr)." },
+      { ar: "كَفَن", translit: "kafan", def: "Linceul : les étoffes dans lesquelles on enveloppe le défunt." },
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." }
+    ],
+    quiz: [
+      { q: "Que ne fait-on pas aux plaies du défunt ?", choix: ["On ne les lave pas", "On ne les regarde pas", "On ne les essuie pas", "On ne les presse pas"], bonne: 3, explication: "« وَلَا تُنْكَأُ قُرُوحُهُ »." },
+      { q: "Que fait-on de ce qui en a coulé ?", choix: ["On le laisse", "On l'enlève", "On le recouvre de terre", "On attend qu'il sèche"], bonne: 1, explication: "« وَيُؤْخَذُ عَفْوُهَا »." },
+      { q: "Mise en situation : l'aide de M. Sayah veut appuyer sur la plaie pour la vider. Pourquoi l'arrêter ?", choix: ["Le lavage ne concerne que l'extérieur", "La plaie est sacrée", "Il faut un médecin", "L'eau est trop froide"], bonne: 0, explication: "« لِأَنَّ الْغُسْلَ إنَّمَا تَعَلَّقَ بِالظَّاهِرِ » (Sanad, d'après Mālik, par ʿUlaysh)." },
+      { q: "Pourquoi presse-t-on le ventre, et non les plaies ?", choix: ["Le ventre est plus grand", "C'est plus rapide", "Ce qui sort du ventre salirait le linceul", "Le ventre est toujours impur"], bonne: 2, explication: "« خَشْيَةَ أَنْ يَخْرُجَ مِنْهُ شَيْءٌ فِي الْكَفَنِ » (par ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "238" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "Texte : ʿUlaysh (21614/497), citant Sanad, porte « لَا يُنْكَأُ ذَلِكَ فِي ضَوَامِرِهِ » ; ce dernier mot n'a pas de sens clair ici et n'a pas de témoin. Il n'est pas repris (n° 1448).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 422–423 (Shamela 21604, pages 421–422) ; témoins : al-Kharashī et al-ʿAdawī (91/490) ; al-Mawwāq (21611/787) ; ʿUlaysh (21614/497)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-81",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 81,
+    titre: "Déconseillé, si l'on en fait une sunna : réciter près du mourant, après sa mort ou sur sa tombe, et parfumer la maison d'encens",
+    titre_ar: "وَقِرَاءَةٌ عِنْدَ مَوْتِهِ كَتَجْمِيرِ الدَّارِ وَبَعْدَهُ وَعَلَى قَبْرِهِ",
+    objectif: "Connaître la position de l'école sur la récitation du Coran pour un mort.",
+    matn: "وَقِرَاءَةٌ عِنْدَ مَوْتِهِ كَتَجْمِيرِ الدَّارِ وَبَعْدَهُ وَعَلَى قَبْرِهِ",
+    regle_pratique: "Réciter le Coran près d'un mourant est déconseillé si on le fait comme une sunna établie ; le réciter après la mort ou sur la tombe est déconseillé selon Mālik, mais les savants tardifs n'y voient pas de mal si l'on en offre la récompense au défunt.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer. Parfumer la maison d'encens est déconseillé aussi, sauf pour chasser une mauvaise odeur (al-Dardīr)."
+    },
+    explication: "Le sujet divise l'école elle-même. Il y a trois moments. Près du mourant : Mālik dit que ce n'est pas la pratique. Ibn Ḥabīb, au contraire, recommande de réciter Yâ-Sîn. Il explique que Mālik visait l'اسْتِنَان (istinân), le fait d'en faire une sunna. Al-Dardīr retient cette explication. Après la mort et sur la tombe : c'est déconseillé, car les premières générations donnaient l'aumône et priaient pour le mort, mais ne récitaient pas. Ibn Abī Jamra ajoute une raison : devant une tombe, on doit penser au sort du défunt ; en récitant, on doit méditer le Coran. On ne peut pas bien faire les deux. Mais Ibn Rushd a répondu que l'on peut offrir la récompense de sa lecture à un mort, et qu'elle lui parvient. Les savants tardifs l'ont suivi.",
+    aqwal: [
+      { auteur: "Mālik, versions d'Ibn al-Qāsim et d'Ashhab (par al-Mawwāq)", avis: "Ni la récitation ni l'encens ne font partie de la pratique.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Réciter près du mourant est recommandé ; Mālik n'a blâmé que le fait d'en faire une sunna.", statut: "qawl" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Il n'y a pas de mal à réciter Yā-Sīn, ou autre chose, à son chevet.", statut: "non_precise" },
+      { auteur: "Khalīl (at-Tawḍīḥ, par al-Dasūqī)", avis: "La position de Mālik est que réciter sur les tombes est déconseillé.", statut: "non_precise" },
+      { auteur: "Ibn Rushd, an-Nawāzil (par al-Dasūqī)", avis: "Si l'on récite et que l'on offre la récompense au défunt, c'est permis et il la reçoit.", statut: "non_precise" },
+      { auteur: "Al-Qarāfī (par al-Ḥaṭṭāb)", avis: "Le plus probable est que les morts profitent de la bénédiction de la récitation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَكُرِهَ قِرَاءَةٌ عِنْدَ مَوْتِهِ إنْ فُعِلَتْ اسْتِنَانًا » ; après la mort et sur la tombe, « لِأَنَّهُ لَيْسَ مِنْ عَمَلِ السَّلَفِ لَكِنْ الْمُتَأَخِّرُونَ عَلَى أَنَّهُ لَا بَأْسَ بِقِرَاءَةِ الْقُرْآنِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour écarter le désaccord, al-Madkhal conseille de réciter, puis de demander à Allah d'en faire parvenir la récompense au défunt : c'est alors une invocation (par al-ʿAdawī).",
+      "L'encens est recommandé au moment de la mort et pendant le lavage. Ce qui est déconseillé, c'est de faire le tour de la maison pour chasser « l'odeur de la mort » (al-Kharashī).",
+      "La récompense parvient-elle au mort ? Al-Dasūqī compte trois avis : oui, non, ou seulement si l'on récite près de la tombe."
+    ],
+    divergences: [
+      "Près du mourant : déconseillé si l'on en fait une sunna (al-Dardīr, al-Kharashī), déconseillé dans tous les cas (al-ʿAdawī, ʿUlaysh), recommandé (Ibn Ḥabīb, al-Lakhmī).",
+      "Sur la tombe : déconseillé (Mālik, Khalīl, Ibn Abī Jamra), sans mal (les savants tardifs, par al-Dardīr)."
+    ],
+    exemple: "Dans la chambre, Malika récite Yâ-Sîn à voix basse pour son père qui s'éteint. Elle ne le fait pas parce que ce serait obligatoire, mais pour l'apaiser. Plus tard, sur la tombe, elle préfère prier pour lui. Son frère, lui, récite une sourate et demande à Allah d'en offrir la récompense à leur père. Aucun ne reproche rien à l'autre.",
+    erreurs_frequentes: [
+      "Croire que l'enterrement est incomplet si personne n'a récité le Coran.",
+      "Traiter d'égaré celui qui suit, sur ce point, l'un des avis de l'école."
+    ],
+    termes: [
+      { ar: "اسْتِنَان", translit: "istinân", def: "Faire un acte comme une sunna, avec l'idée qu'il est recommandé (al-Dardīr ; al-Mawwāq)." },
+      { ar: "مُحْتَضَر", translit: "mouhtadar", def: "Mourant : celui chez qui les signes de la mort sont apparus." },
+      { ar: "تَجْمِير", translit: "tajmîr", def: "Le fait de parfumer une étoffe à la fumée d'encens." }
+    ],
+    quiz: [
+      { q: "Dans quel cas réciter près du mourant est-il déconseillé, selon al-Dardīr ?", choix: ["Si l'on récite à voix basse", "Si l'on en fait une sunna", "Si l'on est de la famille", "Si l'on récite Yā-Sīn"], bonne: 1, explication: "« إنْ فُعِلَتْ اسْتِنَانًا » (al-Dardīr)." },
+      { q: "Pourquoi Mālik déconseille-t-il la récitation sur la tombe ?", choix: ["Le Coran ne se lit qu'à la mosquée", "Il faut rester debout", "La tombe est impure", "Ce n'était pas la pratique des premières générations"], bonne: 3, explication: "« لِأَنَّهُ لَيْسَ مِنْ عَمَلِ السَّلَفِ » (al-Dardīr)." },
+      { q: "Mise en situation : le frère de Malika récite sur la tombe et offre la récompense à leur père. Qu'en disent les savants tardifs ?", choix: ["Il n'y a pas de mal", "C'est interdit à tous", "Il doit recommencer chez lui", "C'est obligatoire chaque semaine"], bonne: 0, explication: "« لَا بَأْسَ بِقِرَاءَةِ الْقُرْآنِ وَالذِّكْرِ وَجَعْلِ ثَوَابِهِ لِلْمَيِّتِ » (al-Dardīr)." },
+      { q: "Quand peut-on parfumer la maison d'encens ?", choix: ["Pour chasser la mort", "Jamais, c'est interdit", "Pour chasser une mauvaise odeur", "Seulement le vendredi"], bonne: 2, explication: "« إلَّا أَنْ يُقْصَدَ زَوَالُ رَائِحَةٍ كَرِيهَةٍ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "238" },
+    alertes: [
+      "La fiche réunit deux lemmes du « ص », qui porte « وَبَعْدَهُ عَلَى قَبْرِهِ » ; al-Dardīr, al-Kharashī et ʿUlaysh lisent « وَبَعْدَهُ وَعَلَى قَبْرِهِ ».",
+      "Al-Mawwāq, al-ʿAdawī et ʿUlaysh citent des hadiths sur Yā-Sīn au chevet du mourant. Leur authenticité n'est pas établie dans ces passages : ils ne sont pas repris comme preuve.",
+      "Al-Ḥaṭṭāb se demande si tout le passage est d'al-Qarāfī ou seulement le début ; la fiche ne lui attribue que le début.",
+      "Texte : al-Mawwāq (21611/787) porte « كَتَحْمِيرِ الدَّارِ » ; lu « كَتَجْمِيرِ » (n° 1449).",
+      "Texte : ʿUlaysh (21614/497) porte « لَيْسَتْ الْقَارَّةُ » ; lu « الْقِرَاءَةُ », d'après al-Mawwāq (n° 1450).",
+      "Texte : ʿUlaysh (21614/498) porte « ابْنُ أَبِي حَمْزَةَ » ; lu « ابْنُ أَبِي جَمْرَةَ », d'après al-Dasūqī et al-ʿAdawī (n° 1451).",
+      "Texte : Mawāhib (569/788) porte « فَلَا يَنْبَغِي إعْمَالُهَا » ; lu « إهْمَالُهَا », « la négliger », d'après al-ʿAdawī et ʿUlaysh ; le sens s'inverse (n° 1452).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 423 (Shamela 21604, page 422) ; témoins : al-Kharashī et al-ʿAdawī (91/490–491) ; al-Mawwāq (21611/787) ; ʿUlaysh (21614/497–499)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-81b",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 81,
+    titre: "Déconseillé : crier derrière le convoi, ou lancer « demandez pardon pour lui »",
+    titre_ar: "وَصِيَاحٌ خَلْفَهَا وَقَوْلُ اسْتَغْفِرُوا لَهَا",
+    objectif: "Savoir comment se tenir, en paroles, pendant le convoi.",
+    matn: "وَصِيَاحٌ خَلْفَهَا وَقَوْلُ اسْتَغْفِرُوا لَهَا",
+    regle_pratique: "Pendant le convoi, il est déconseillé d'élever la voix ou de lancer aux gens : « Demandez pardon pour lui ! » ; chacun prie en silence.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Crier en pleurant est interdit, et non seulement déconseillé, d'après l'avis le plus clair pour al-Dardīr (fiche 76)."
+    },
+    explication: "Un convoi se déroule dans le calme. Khalīl vise d'abord le صِيَاح (siyâh), la voix que l'on élève. ʿUlaysh précise : crier le nom du mort et faire son éloge, que l'on marche derrière, devant ou à côté. On y montre son désarroi et l'on cherche à impressionner. Il vise ensuite celui qui marche en criant : « Demandez pardon pour lui ! » L'intention semble bonne. Pourtant, les premières générations ne le faisaient pas. Saʿîd ibn Joubayr entendit un homme le dire et lui répondit sèchement : « Qu'Allah ne te pardonne pas ! » Prier pour le mort reste une belle chose. C'est l'annonce criée qui est déconseillée.",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "On ne crie pas derrière le défunt.", statut: "non_precise" },
+      { auteur: "Saʿīd ibn Jubayr (par at-Tawḍīḥ)", avis: "À celui qui criait « demandez pardon pour lui » : « Qu'Allah ne te pardonne pas ! »", statut: "non_precise" },
+      { auteur: "Ibn ʿĀshir (par al-Dasūqī)", avis: "Crier est défendu partout, et non seulement derrière le convoi.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَكُرِهَ صِيَاحٌ خَلْفَهَا » et « وَقَوْلُ اسْتَغْفِرُوا لَهَا لِمُخَالَفَةِ السَّلَفِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Crier en ajoutant des paroles interdites est interdit (al-Kharashī)."
+    ],
+    divergences: [
+      "Khalīl disait plus haut (fiche 76) que les pleurs avec cris ne sont pas permis ; ici, il dit « déconseillé ». Al-Dardīr y voit deux avis et préfère le premier. D'autres distinguent : ici, crier sans pleurer (al-ʿAdawī)."
+    ],
+    exemple: "Le convoi avance dans la rue du marché. Un homme se met devant et lance à pleine voix : « Demandez pardon pour lui ! » L'imam s'approche et lui parle à l'oreille. L'homme se tait. On n'entend plus que les pas, et chacun invoque tout bas.",
+    erreurs_frequentes: [
+      "Croire qu'il faut encourager les gens à voix haute pour que le défunt soit pardonné.",
+      "Se taire aussi dans son cœur, au lieu de prier pour lui en silence."
+    ],
+    termes: [
+      { ar: "صِيَاح", translit: "siyâh", def: "Cri, voix que l'on élève." },
+      { ar: "تَشْيِيع", translit: "tachyîʿ", def: "Le fait d'accompagner un défunt jusqu'à la prière et à la tombe." },
+      { ar: "بِدْعَة", translit: "bidʿa", def: "Innovation : pratique introduite dans la religion sans fondement dans la sunna." }
+    ],
+    quiz: [
+      { q: "Que fait-on pendant le convoi ?", choix: ["On crie le nom du mort", "On chante son éloge", "On appelle les passants", "On garde le silence et l'on invoque tout bas"], bonne: 3, explication: "« وَصِيَاحٌ خَلْفَهَا وَقَوْلُ اسْتَغْفِرُوا لَهَا »." },
+      { q: "Pourquoi l'annonce « demandez pardon pour lui » est-elle déconseillée ?", choix: ["Le pardon est impossible", "Le mot est mal choisi", "Les premières générations ne le faisaient pas", "Il faut le dire en marchant plus vite"], bonne: 2, explication: "« لِمُخَالَفَةِ السَّلَفِ » (al-Dardīr)." },
+      { q: "Mise en situation : un homme crie devant le convoi en faisant l'éloge du mort. Que montre-t-il, selon ʿUlaysh ?", choix: ["Sa science", "Son désarroi et une envie d'impressionner", "Sa patience", "Son respect de la sunna"], bonne: 1, explication: "« وَالْمُبَاهَاةِ، وَإِظْهَارِ الْجَزَعِ » (ʿUlaysh)." },
+      { q: "Qui répondit « Qu'Allah ne te pardonne pas » ?", choix: ["Saʿīd ibn Jubayr", "Ibn ʿArafa", "Khalīl", "Al-Bājī"], bonne: 0, explication: "« لَا غَفَرَ اللَّهُ لَك » (Saʿīd ibn Jubayr, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "238" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 423 (Shamela 21604, page 422) ; témoins : al-Kharashī et al-ʿAdawī (91/490–491) ; al-Mawwāq (21611/788) ; ʿUlaysh (21614/499) ; at-Tawḍīḥ (14442/642)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-81c",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 81,
+    titre: "Déconseillé : partir sans avoir prié, ou sans l'accord de la famille",
+    titre_ar: "وَانْصِرَافٌ عَنْهَا بِلَا صَلَاةٍ أَوْ بِلَا إذْنٍ إنْ لَمْ يُطَوِّلُوا",
+    objectif: "Savoir quand on peut quitter un convoi.",
+    matn: "وَانْصِرَافٌ عَنْهَا بِلَا صَلَاةٍ أَوْ بِلَا إذْنٍ إنْ لَمْ يُطَوِّلُوا",
+    regle_pratique: "Il est déconseillé de quitter le convoi avant la prière sur le défunt ; après la prière, il est déconseillé de partir avant l'enterrement sans l'accord de la famille, sauf si l'attente se prolonge.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer. Celui qui part avant l'enterrement perd le mérite d'y avoir assisté (al-Kharashī)."
+    },
+    explication: "On distingue deux moments. Avant la prière, partir est déconseillé, quoi qu'il arrive : même si c'est long, même pour une affaire, même si la famille l'accepte. Al-Kharashī explique : les gens pourraient penser que vous refusez de prier sur ce mort, et soupçonner quelque chose à son sujet. Après la prière, c'est plus souple. La famille a un droit : elle compte sur votre présence et vos invocations. On lui demande donc la permission, إِذْن (idhn). Si elle l'accorde, on part. Si l'attente dure trop, on part aussi, même sans l'avoir demandée.",
+    aqwal: [
+      { auteur: "Mālik, version d'Ibn al-Qāsim (par al-Mawwāq)", avis: "Il n'aimait pas que celui qui accompagne un défunt parte avant d'avoir prié sur lui.", statut: "non_precise" },
+      { auteur: "Mālik, version d'Ashhab (par al-Mawwāq)", avis: "Il n'y voyait pas de mal.", statut: "qawl" },
+      { auteur: "Al-Jallāb (par al-Mawwāq)", avis: "Après la prière, on ne part qu'une fois le défunt enterré, sauf permission de la famille ou longue attente.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Arrivé à la tombe, on peut partir avant l'enterrement s'il reste des gens pour s'en charger.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « أَنَّ الِانْصِرَافَ قَبْلَ الصَّلَاةِ مَكْرُوهٌ مُطْلَقًا » (al-Dasūqī) ; après la prière, « بِلَا إذْنٍ مِنْ أَهْلِهَا إنْ لَمْ يُطَوِّلُوا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-ʿAdawī admet que l'on parte avant la prière si rester causait un tort plus grave que les soupçons.",
+      "Ibn Rushd explique la souplesse après la prière : l'enterrement est un acte d'adoration séparé, qui a sa propre récompense (par al-Mawwāq)."
+    ],
+    divergences: [
+      "Avant la prière : déconseillé (version d'Ibn al-Qāsim, retenue) ou sans mal (version d'Ashhab).",
+      "Après la prière : permission demandée (al-Jallāb, Khalīl), ou départ libre une fois à la tombe (Ibn al-Qāsim et Ashhab, par al-Mawwāq)."
+    ],
+    exemple: "Lotfi doit prendre son poste à quatorze heures. Il prie sur le défunt, puis va voir le fils : « Je dois partir, pardonne-moi. » Le fils le remercie d'être venu. Lotfi s'en va sans gêne. S'il était parti juste avant la prière, on se serait demandé pourquoi.",
+    erreurs_frequentes: [
+      "Suivre le convoi, puis s'éclipser au moment de la prière.",
+      "Partir après la prière sans un mot à la famille, alors que l'enterrement va commencer."
+    ],
+    termes: [
+      { ar: "إِذْن", translit: "idhn", def: "Permission." },
+      { ar: "تَشْيِيع", translit: "tachyîʿ", def: "Le fait d'accompagner un défunt jusqu'à la prière et à la tombe." },
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." }
+    ],
+    quiz: [
+      { q: "Partir avant la prière sur le défunt est :", choix: ["Permis si la famille l'accepte", "Recommandé si l'on est pressé", "Déconseillé dans tous les cas", "Permis si l'attente est longue"], bonne: 2, explication: "« مَكْرُوهٌ مُطْلَقًا » (al-Dasūqī)." },
+      { q: "Pourquoi ?", choix: ["Cela annule la prière des autres", "Cela peut faire soupçonner le défunt", "Cela coûte une aumône", "Cela retarde la tombe"], bonne: 1, explication: "« لِأَنَّهُ مُؤَدٍّ لِلطَّعْنِ فِي الْمَيِّتِ » (al-Kharashī)." },
+      { q: "Mise en situation : Lotfi a prié et doit aller travailler avant l'enterrement. Que fait-il ?", choix: ["Il part en cachette", "Il refait la prière", "Il attend le lendemain", "Il demande la permission à la famille"], bonne: 3, explication: "« بِلَا إذْنٍ مِنْ أَهْلِهَا » : c'est ce départ-là qui est déconseillé (al-Dardīr)." },
+      { q: "Et si l'attente devient très longue après la prière ?", choix: ["On peut partir sans permission", "On doit rester quand même", "On doit prier encore", "On doit creuser soi-même"], bonne: 0, explication: "« وَإِنْ طَوَّلُوا فَلَا كَرَاهَةَ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "238" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins.",
+      "Texte : al-Mawwāq (21611/788) porte « أَوْ بِلَا أَذَانٍ » ; lu « إذْنٍ », « permission », d'après tous les autres (n° 1453).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 423 (Shamela 21604, page 422) ; témoins : al-Kharashī et al-ʿAdawī (91/491) ; al-Mawwāq (21611/788) ; ʿUlaysh (21614/499) ; at-Tawḍīḥ (14442/643)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-82",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 82,
+    titre: "Déconseillé : porter le défunt sans avoir ses ablutions",
+    titre_ar: "وَحَمْلُهَا بِلَا وُضُوءٍ",
+    objectif: "Savoir s'il faut être en état d'ablutions pour porter un défunt.",
+    matn: "وَحَمْلُهَا بِلَا وُضُوءٍ",
+    regle_pratique: "Il est déconseillé de porter le défunt sans avoir ses ablutions, sauf si l'on sait que l'on trouvera de l'eau au lieu de la prière.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le passage ne prévoit rien à réparer : on fait ses ablutions avant la prière."
+    },
+    explication: "Pourquoi demander le وُضُوء (woudoû') à un porteur ? À cause de la suite. Celui qui porte sans ablutions arrive au lieu de la prière et ne peut pas prier. Il s'en va donc, et partir sans prier est déconseillé (fiche 81c). S'il sait qu'il y a de l'eau sur place, la raison disparaît, et la règle avec elle. Mālik fut interrogé sur un homme qui voulait porter un défunt pour la récompense, sans prier. Il répondit que ce n'était pas la pratique. Al-Ḥaṭṭāb relie les deux questions : Ibn al-Qāsim déconseille de partir sans prier, donc aussi de porter sans ablutions ; Ashhab admet l'un et l'autre.",
+    aqwal: [
+      { auteur: "Mālik, version d'Ibn al-Qāsim (par al-Mawwāq)", avis: "Porter sans prier ensuite n'est pas la pratique.", statut: "non_precise" },
+      { auteur: "Mālik, version d'Ashhab (par al-Ḥaṭṭāb)", avis: "Il n'y a pas de mal à porter le défunt sans ablutions.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Celui qui sait qu'il trouvera de l'eau sur place peut porter sans ablutions.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِتَأَدِّيهِ إلَى عَدَمِ الصَّلَاةِ عَلَيْهَا إلَّا أَنْ يُعْلَمَ أَنْ بِمَوْضِعِ الصَّلَاةِ مَا يُتَوَضَّأُ بِهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La même règle vaut pour celui qui marche avec le convoi sans porter (al-ʿAdawī, ʿUlaysh).",
+      "ʿUlaysh ajoute une condition : que l'on attende celui qui fait ses ablutions avant de prier."
+    ],
+    divergences: [
+      "Déconseillé (version d'Ibn al-Qāsim) ou sans mal (version d'Ashhab). Al-Māzarī y voit deux avis de l'école ; Ibn Rushd ne cite pas le second (Ibn ʿArafa, par al-Ḥaṭṭāb)."
+    ],
+    exemple: "On manque de bras à la sortie de l'hôpital. Ayoub n'a pas ses ablutions. Il sait que la mosquée a une salle d'eau. Il prend un coin du brancard, puis file se laver pendant que l'on installe le défunt. Il prie avec les autres.",
+    erreurs_frequentes: [
+      "Refuser d'aider à porter, alors qu'il y a de l'eau à la mosquée.",
+      "Porter le défunt jusqu'à la prière, puis partir faute d'ablutions."
+    ],
+    termes: [
+      { ar: "وُضُوء", translit: "woudoû'", def: "Ablutions mineures : laver des membres déterminés d'une manière déterminée ; avec fatḥa (waḍoû'), l'eau des ablutions." },
+      { ar: "نَعْش", translit: "naʿch", def: "Brancard sur lequel on porte le défunt." },
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." }
+    ],
+    quiz: [
+      { q: "Pourquoi est-il déconseillé de porter sans ablutions ?", choix: ["Le brancard devient impur", "On risque de partir sans prier", "Le défunt en souffre", "L'imam doit recommencer"], bonne: 1, explication: "« لِتَأَدِّيهِ إلَى عَدَمِ الصَّلَاةِ عَلَيْهَا » (al-Dardīr)." },
+      { q: "Dans quel cas la règle ne s'applique-t-elle plus ?", choix: ["S'il fait nuit", "Si l'on est de la famille", "S'il y a de l'eau au lieu de la prière", "Si l'on porte à quatre"], bonne: 2, explication: "« لَمْ يُكْرَهْ حَمْلُهَا عَلَى غَيْرِ وُضُوءٍ » (Ibn Rushd, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Ayoub n'a pas ses ablutions, mais la mosquée a une salle d'eau. Peut-il aider à porter ?", choix: ["Oui, puis il fait ses ablutions", "Non, jamais", "Oui, et il prie sans ablutions", "Non, sauf avec des gants"], bonne: 0, explication: "« مَا يُتَوَضَّأُ بِهِ » au lieu de la prière (al-Dardīr)." },
+      { q: "Que dit la version d'Ashhab ?", choix: ["C'est interdit", "C'est obligatoire", "Il faut un ghousl", "Il n'y a pas de mal"], bonne: 3, explication: "« لَا بَأْسَ أَنْ يَحْمِلَهُ عَلَى غَيْرِ وُضُوءٍ » (par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "238-239" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 423 (Shamela 21604, page 422) ; témoins : al-Kharashī et al-ʿAdawī (91/491) ; al-Mawwāq (21611/788) ; ʿUlaysh (21614/499) ; at-Tawḍīḥ (14442/642)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-21-83",
+    kitab: "sal", bab: "01", fasl: "21", ordre: 83,
+    titre: "Déconseillé : faire entrer le défunt à la mosquée, ou y prier sur lui",
+    titre_ar: "وَإِدْخَالُهُ بِمَسْجِدٍ وَالصَّلَاةُ عَلَيْهِ فِيهِ",
+    objectif: "Connaître la position de l'école sur la prière mortuaire à la mosquée.",
+    matn: "وَإِدْخَالُهُ بِمَسْجِدٍ وَالصَّلَاةُ عَلَيْهِ فِيهِ",
+    regle_pratique: "Il est déconseillé de faire entrer un défunt dans la mosquée, et d'y prier sur lui même s'il est resté dehors ; si la place manque dehors, ceux qui sont dans la mosquée peuvent suivre l'imam.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "La prière est valable et récompensée ; seul le fait de la faire à la mosquée est déconseillé (al-Dasūqī)."
+    },
+    explication: "Deux choses sont déconseillées. La première : faire entrer le corps. On craint qu'il en sorte quelque chose qui salisse la mosquée. La seconde : prier sur lui à l'intérieur, même si le corps est dehors, car ce serait un premier pas vers le faire entrer. Le Prophète ﷺ a pourtant prié sur Souhayl ibn Baydâ' à la mosquée. Al-ʿAdawī répond que la pratique ne l'a pas suivi. Ibn al-ʿArabī ajoute que Mālik fermait la porte aux abus. L'avis contraire existe dans l'école même : des disciples médinois l'ont rapporté de Mālik, et al-Lakhmī le trouve meilleur. ʿOumar pria sur Abou Bakr à la mosquée, et Souhayb sur ʿOumar, devant les compagnons, sans que personne proteste. C'est aussi l'avis de la plupart des savants des autres écoles.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Je n'aime pas que l'on dépose le défunt dans la mosquée. S'il est tout près et que la place manque dehors, ceux qui sont à l'intérieur peuvent suivre l'imam.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Que le défunt soit dans la mosquée ou dehors, y prier sur lui est déconseillé.", statut: "non_precise" },
+      { auteur: "Mālik, version des Médinois, préférée par al-Lakhmī (par ʿUlaysh)", avis: "Prier sur le défunt à la mosquée est permis.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par at-Tawḍīḥ)", avis: "Si le défunt est dehors, les rangs peuvent se prolonger dans la mosquée.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَكُرِهَ الصَّلَاةُ عَلَيْهِ فِيهِ أَيْ فِي الْمَسْجِدِ وَالْمَيِّتُ خَارِجَهُ لِئَلَّا يَكُونَ وَسِيلَةً لِإِدْخَالِهِ فِيهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb constate que les gens ont toujours continué à prier sur les défunts dans la Mosquée sacrée de La Mecque.",
+      "Enterrer dans une mosquée est déconseillé aussi : on craint que la tombe devienne un lieu d'adoration (Ibn al-Ḥājj, par al-Burzulī, dans al-Ḥaṭṭāb).",
+      "Un lieu construit pour les défunts n'est pas concerné : on peut les y faire entrer (al-Burzulī, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Prier sur un défunt à la mosquée : déconseillé (al-Mudawwana, retenu), permis (version des Médinois, al-Lakhmī), non permis. Al-Lakhmī cite les trois (par ʿUlaysh).",
+      "La raison : la crainte de salir la mosquée, le statut du corps du défunt, ou la pratique (at-Tawḍīḥ, al-Dasūqī)."
+    ],
+    exemple: "Devant la mosquée, une esplanade couverte sert aux funérailles. On y pose le défunt et l'imam se place devant lui. La cour est vite pleine. Les derniers arrivés prient depuis l'intérieur, en suivant sa voix. Dans une autre ville, Hassan voit que l'on prie sur les morts dans la salle : il prie avec eux, sans faire de scandale.",
+    erreurs_frequentes: [
+      "Croire que la prière faite à la mosquée est nulle.",
+      "Refuser de prier sur un défunt parce que la prière a lieu à l'intérieur."
+    ],
+    termes: [
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." },
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." },
+      { ar: "كَرَاهَة", translit: "karâha", def: "Fait d'être déconseillé ; elle a des degrés selon la force de la demande." }
+    ],
+    quiz: [
+      { q: "Faire entrer le défunt dans la mosquée est, dans l'avis retenu :", choix: ["Obligatoire", "Recommandé", "Déconseillé", "Une condition de la prière"], bonne: 2, explication: "« أَكْرَهُ أَنْ تُوضَعَ الْجِنَازَةُ فِي الْمَسْجِدِ » (Mālik, par al-Mawwāq)." },
+      { q: "Si l'on a prié sur lui à la mosquée, cette prière est :", choix: ["Valable et récompensée", "Nulle", "À refaire dehors", "Valable, mais c'est un péché"], bonne: 0, explication: "« وَأُثِيبَ عَلَى الصَّلَاةِ » (al-Dasūqī)." },
+      { q: "Mise en situation : le défunt est dehors et l'esplanade est pleine. Que font ceux qui sont dans la mosquée ?", choix: ["Ils attendent une seconde prière", "Ils suivent l'imam de l'intérieur", "Ils rentrent chez eux", "Ils font entrer le défunt"], bonne: 1, explication: "« إذَا ضَاقَ خَارِجَ الْمَسْجِدِ » (Mālik, par al-Mawwāq)." },
+      { q: "Qui préfère l'avis qui permet cette prière à la mosquée ?", choix: ["Ibn Rushd", "Al-Dardīr", "Khalīl", "Al-Lakhmī"], bonne: 3, explication: "« اللَّخْمِيُّ، وَهَذَا أَحْسَنُ » (par ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "239" },
+    alertes: [
+      "La fiche réunit deux lemmes du « ص ».",
+      "ʿUlaysh limite « déconseillé » à l'avis que le corps du défunt est pur ; s'il était impur, le faire entrer serait interdit. Al-Dardīr dit « déconseillé » dans les deux cas.",
+      "Texte : Mawāhib (569/789) porte « سَهْلِ بْنِ بَيْضَاءَ », et ʿUlaysh « سَهْلٍ » ; lu « سُهَيْل », d'après at-Tawḍīḥ (14442/668) et al-ʿAdawī, qui précise la forme (n° 1454).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 423 (Shamela 21604, page 422) ; témoins : al-Kharashī et al-ʿAdawī (91/491) ; al-Mawwāq (21611/788–789) ; ʿUlaysh (21614/499–500) ; at-Tawḍīḥ (14442/668–669)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-247 */
+  /* FIN-UNITE-248 */
 ]);
