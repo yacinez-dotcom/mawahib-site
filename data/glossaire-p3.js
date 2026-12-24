@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.24
+/* Données — Glossaire, partie 3 — v2.25
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -188,7 +188,8 @@
    v2.21 : 4 termes de l’unité 212 (sal-01-17-01 à -04b) ; « صَلَاةُ الْخَوْف », « رُخْصَة », « الْوَقْتُ الْمُخْتَارُ », « طَائِفَة », « قِبْلَة », « دَابَّة », « إِيمَاء », « أَذَان », « إِقَامَة », déjà définis, restent dans les fiches seulement.
    v2.22 : 3 termes de l’unité 213 (sal-01-17-05 à -08) ; « ثُنَائِيَّة », « رُبَاعِيَّة », « تَرَدُّد », « تَشَهُّد », « طَرِيقَة », « فَذّ », « سَلَام », « طَائِفَة », « تَخْرِيج », déjà définis, restent dans les fiches seulement.
    v2.23 : 4 termes de l’unité 214 (sal-01-17-08b à -11) ; « الْوَقْتُ الْمُخْتَارُ », « الْوَقْتُ الضَّرُورِيُّ », « قِيَاس », « مُسَايَفَة », « إِيمَاء », « فَذّ », « بِنَاء », « قِبْلَة », déjà définis, restent dans les fiches seulement.
-   v2.24 : 2 termes de l’unité 215 (sal-01-17-12 à -13) ; « الإِعَادَةُ فِي الوَقْتِ », « سُجُودُ السَّهْوِ », « قَبْلِيّ », « بَعْدِيّ », « مَسْبُوق », « سَهْو », « الأَرْجَح », « صُحِّحَ », déjà définis, restent dans les fiches seulement. */
+   v2.24 : 2 termes de l’unité 215 (sal-01-17-12 à -13) ; « الإِعَادَةُ فِي الوَقْتِ », « سُجُودُ السَّهْوِ », « قَبْلِيّ », « بَعْدِيّ », « مَسْبُوق », « سَهْو », « الأَرْجَح », « صُحِّحَ », déjà définis, restent dans les fiches seulement.
+   v2.25 : 4 termes de l’unité 217 (sal-01-18-01 à -06b) ; « صَلَاةُ الْعِيدِ », « فَرْسَخ », « زَوَال », « نَافِلَة », « تَكْبِير », « تَكْبِيرَةُ الْإِحْرَامِ », « سُنَّةٌ مُؤَكَّدَة », « وِلَاء », « مُؤْتَمّ », déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -963,6 +964,11 @@ App.data.ajouterTermes([
   { ar: "مُلَطَّخ", translit: "moulattakh", def: "Souillé, taché ; ici, de sang ou d'une autre impureté." },
   /* Unité 215 */
   { ar: "صَلَاةُ أَمْنٍ", translit: "salâtou amn", def: "Prière en sécurité : la prière faite normalement, par opposition à la prière de la peur." },
-  { ar: "سَوَاد", translit: "sawâd", def: "Masse sombre vue de loin ; ici, une troupe de gens que l'on prend pour l'ennemi." }
+  { ar: "سَوَاد", translit: "sawâd", def: "Masse sombre vue de loin ; ici, une troupe de gens que l'on prend pour l'ennemi." },
+  /* Unité 217 */
+  { ar: "سُنَّةُ عَيْنٍ", translit: "sounnatou ʿayn", def: "Sunna individuelle : elle est demandée à chacun ; que d'autres la fassent n'en dispense pas." },
+  { ar: "الْمَشْعَرُ الْحَرَامُ", translit: "al-machʿarou l-harâm", def: "Lieu de Mouzdalifa où le pèlerin fait halte le matin du jour du sacrifice." },
+  { ar: "الصَّلَاةُ جَامِعَةٌ", translit: "as-salâtou jâmiʿa", def: "« La prière vous appelle à vous réunir » : annonce faite sans appel à la prière, connue pour l'éclipse." },
+  { ar: "تَحَرٍّ", translit: "taharrin", def: "Estimation : chercher le plus probable quand on ne peut pas être sûr." }
 /* FIN-GLOSSAIRE */
 ]);

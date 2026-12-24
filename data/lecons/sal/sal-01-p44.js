@@ -1,11 +1,14 @@
-/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 44 — v44.0
+/* Données — Kitāb al-Ṣalāt, bāb 01 (sal-01) : « بَابُ الْوَقْتِ الْمُخْتَارِ » — partie 44 — v44.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : fin du faṣl sal-01-17 (la prière de la peur).
+   Cette partie : fin du faṣl sal-01-17 (la prière de la peur) et début du faṣl sal-01-18 (la prière des deux fêtes).
    v44.0 : unité 215 — sal-01-17-12 à -13 et synthèse sal-01-17-syn, fin du faṣl de la prière de la peur (Mawāhib, t. 2, p. 188–189 ;
            al-Dardīr / al-Dasūqī, t. 1, p. 394–396) (2026-12-24) ; nouvelle partie : sal-01-p43.js est figé à ≈ 179 Ko ; n° 1303, 1304 ;
            témoins : al-Kharashī et al-ʿAdawī (91/450–451), al-Mawwāq (21611/713–715), ʿUlaysh (21614/446–447),
-           al-Dhakhīra (1717/819–824). */
+           al-Dhakhīra (1717/819–824).
+   v44.1 : unité 217 — sal-01-18-01 à -06b, la prière des deux fêtes : statut, personnes concernées, heure, takbīr (Mawāhib, t. 2,
+           p. 189–192 ; al-Dardīr / al-Dasūqī, t. 1, p. 396–397) (2026-12-24) ; n° 1307 à 1309 ; témoins : al-Kharashī et al-ʿAdawī
+           (91/452–454), al-Mawwāq (21611/716–719), ʿUlaysh (21614/447–450), at-Tawḍīḥ (14442/579). */
 App.data.ajouterFiches([
   /* Unité 215 — sal-01-17-12 à -13 et synthèse : la fin du danger, l'oubli de l'imam, une rakʿa par groupe */
   {
@@ -316,6 +319,401 @@ App.data.ajouterFiches([
       { q: "Le danger cesse une fois la prière finie. Que fait-on ?", choix: ["On la refait aussitôt", "Rien", "On la refait si l'on a prié par gestes", "On la refait en groupe"], bonne: 1, explication: "Voir la fiche 12b." },
       { q: "Mise en situation : vous rejoignez l'imam avec le second groupe. Il se prosterne après son salut pour un oubli. Que faites-vous ?", choix: ["Vous vous prosternez avec lui", "Vous ne vous prosternez jamais", "Vous complétez votre prière, puis vous vous prosternez", "Vous refaites la prière"], bonne: 2, explication: "Voir la fiche 12e." }
     ]
+  },
+  /* Unité 217 — sal-01-18-01 à -06b : la prière des deux fêtes (statut, personnes concernées, heure, takbīr) */
+  {
+    id: "sal-01-18-01",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 1,
+    titre: "Deux rakʿa, sunna pour chacune des deux fêtes",
+    titre_ar: "سُنَّ لِعِيدٍ رَكْعَتَانِ",
+    objectif: "Savoir ce qu'est la prière de la fête et quel est son statut.",
+    matn: "سُنَّ لِعِيدٍ رَكْعَتَانِ",
+    regle_pratique: "Le jour de la rupture du jeûne et le jour du sacrifice, on fait une prière de deux rakʿa en groupe : c'est une sunna pour chaque personne concernée.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Al-Ḥaṭṭāb n'a trouvé personne qui dise que celui qui la laisse sans excuse commet un péché : « وَلَمْ أَرَ مَنْ قَالَهُ »."
+    },
+    explication: "Le mot عِيد (ʿîd), fête, vient d'un verbe qui veut dire « revenir » : la fête revient chaque année, ou, dit ʿIyāḍ, elle revient avec la joie. Il y en a deux, et aucune ne l'emporte sur l'autre (al-Dardīr). Le Prophète ﷺ fit cette prière pour la première fois à la fête de la rupture du jeûne, en l'an 2 de l'Hégire (al-Dasūqī). Khalīl la dit sunna. C'est une سُنَّةُ عَيْنٍ (sounnatou ʿayn) : elle est demandée à chacun, et non au groupe dans son ensemble. D'autres savants l'ont jugée obligatoire, pour chacun ou collectivement.",
+    aqwal: [
+      { auteur: "Avis répandu (Ibn Rushd, par al-Ḥaṭṭāb ; al-Dasūqī)", avis: "Sunna pour chacun.", statut: "mashhur" },
+      { auteur: "Ibn Rizq, maître d'Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Obligation collective : il suffit que certains la fassent.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (Ibn Ḥārith, par al-Dasūqī)", avis: "Obligation pour chacun.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (al-Dasūqī, al-Kharashī)", avis: "Sunna collective.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « سُنَّ عَيْنًا », sunna pour chacun (al-Dardīr) ; al-Dasūqī : « هَذَا هُوَ الْمَشْهُورُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn ʿAbd al-Salām disait que des savants d'al-Andalus y voyaient une obligation collective. Ibn ʿArafa répondit qu'il ne connaissait pas cet avis dans l'école. Al-Ḥaṭṭāb donne raison au premier : Ibn Rushd le rapporte de son maître Ibn Rizq."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī et al-Kharashī tiennent la sunna pour chacun pour l'avis répandu."
+    ],
+    exemple: "Au matin de la fête qui suit le Ramadan, Yanis rejoint les gens de son quartier sur le terrain où l'on prie. Il fait deux rakʿa derrière l'imam. Il fera de même le jour du sacrifice.",
+    erreurs_frequentes: [
+      "Croire que la prière de la fête est une sixième prière obligatoire.",
+      "Penser que l'une des deux fêtes compte plus que l'autre pour cette prière."
+    ],
+    termes: [
+      { ar: "صَلَاةُ الْعِيدِ", translit: "salâtou l-ʿîd", def: "La prière de chacune des deux fêtes de l'année (rupture du jeûne et sacrifice)." },
+      { ar: "سُنَّةُ عَيْنٍ", translit: "sounnatou ʿayn", def: "Sunna individuelle : elle est demandée à chacun ; que d'autres la fassent n'en dispense pas." }
+    ],
+    quiz: [
+      { q: "Quel est le statut de la prière de la fête, selon l'avis répandu ?", choix: ["Sunna pour chacun", "Obligatoire pour chacun", "Simplement permise", "Déconseillée"], bonne: 0, explication: "« سُنَّ عَيْنًا »." },
+      { q: "Combien de rakʿa compte-t-elle ?", choix: ["Quatre", "Une", "Deux", "Trois"], bonne: 2, explication: "« رَكْعَتَانِ »." },
+      { q: "Laquelle des deux fêtes l'emporte sur l'autre pour cette prière ?", choix: ["La rupture du jeûne", "Aucune", "Le sacrifice", "Celle qui tombe un vendredi"], bonne: 1, explication: "« وَلَيْسَ أَحَدُهُمَا أَوْكَدَ مِنْ الْآخَرِ »." },
+      { q: "Mise en situation : Yanis se dit que ses voisins feront la prière de la fête, et qu'il peut donc s'en passer. Que lui répond l'avis répandu ?", choix: ["Il a raison", "Il a raison s'ils sont plus de douze", "Il a raison pour la fête du sacrifice", "Cette sunna est demandée à chacun, donc à lui aussi"], bonne: 3, explication: "« أَنَّهُمَا سُنَّتَانِ عَلَى الْأَعْيَانِ » (Ibn Rushd)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "189" },
+    alertes: [
+      "La phrase d'al-Ḥaṭṭāb sur celui qui laisse cette prière se trouve sous le lemme 02 (569/740–741).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 396 (Shamela 21604, page 395) ; témoins : al-Kharashī et al-ʿAdawī (91/452) ; al-Mawwāq (21611/716) ; ʿUlaysh (21614/447–448)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-02",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 2,
+    titre: "Qui est concerné : celui qui est tenu à la prière du vendredi",
+    titre_ar: "لِمَأْمُورِ الْجُمُعَةِ",
+    objectif: "Savoir à qui cette sunna s'adresse, et ce qu'il en est des autres.",
+    matn: "لِمَأْمُورِ الْجُمُعَةِ",
+    regle_pratique: "Si vous êtes tenu à la prière du vendredi, la prière de la fête est une sunna pour vous ; les femmes, les enfants et les voyageurs n'y sont pas tenus, mais elle leur est recommandée ; le pèlerin, à Minā, ne la fait pas.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "La règle suit celle du vendredi. Est concerné l'homme qui habite la localité, ou à un فَرْسَخ (farsakh) au plus, trois milles, et qui n'a pas d'excuse. Pour les autres, al-Ḥaṭṭāb résume : « يُسْتَحَبُّ لَهُمْ إقَامَتُهَا », il leur est recommandé de la faire. Le pèlerin est à part. Le jour du sacrifice, il a fait halte à الْمَشْعَرُ الْحَرَامُ (al-machʿarou l-harâm), à Mouzdalifa : cette halte lui en tient lieu. Les habitants de Minā qui ne font pas le pèlerinage ne la font pas en groupe non plus, pour que les pèlerins ne soient pas tentés de les suivre. Chacun peut la faire seul (al-Dasūqī). Tout cela vaut pour la fête du sacrifice, non pour l'autre.",
+    aqwal: [
+      { auteur: "Mālik (par al-Ḥaṭṭāb)", avis: "Les gens de La Mecque font la prière de la fête, non ceux de Minā.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Les habitants de Minā qui ne font pas le pèlerinage ne la font pas en groupe ; seul, il n'y voit pas de mal.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِمَنْ يُؤْمَرُ بِالْجُمُعَةِ وُجُوبًا » ; aux autres, elle est recommandée, sauf au pèlerin (al-Dardīr).",
+    tarjih_hattab: "Partir en voyage le matin de la fête, avant la prière : Ibn Rushd l'interdit une fois le soleil levé ; Ibn Nājī en reste à la réponse transmise par Ibn al-Qāsim : « لَا يُعْجِبُنِي », cela ne me plaît pas. Al-Ḥaṭṭāb choisit le second : « وَهَذَا هُوَ الظَّاهِرُ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après an-Nawādir : des gens qui délaissent la prière du vendredi alors qu'ils y sont tenus font quand même celle de la fête, en groupe et avec un sermon.",
+      "Al-Ḥaṭṭāb : un voyageur ne dirige pas la prière de la fête, d'après la position d'Ibn al-Qāsim, puisqu'elle ne lui est pas demandée comme sunna."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb et al-Dardīr écartent tous deux le pèlerin, sans même lui recommander cette prière."
+    ],
+    exemple: "Nadia et ses enfants accompagnent son mari à la prière de la fête. Pour lui, c'est une sunna ; pour eux, une œuvre recommandée. Leur cousin accomplit le pèlerinage cette année : ce matin-là, à Minā, il ne fait pas la prière de la fête.",
+    erreurs_frequentes: [
+      "Croire que les femmes n'ont pas à faire cette prière : elle leur est recommandée.",
+      "Penser que le pèlerin doit la faire à Minā."
+    ],
+    termes: [
+      { ar: "فَرْسَخ", translit: "farsakh", def: "Parasange : mesure de distance de trois milles." },
+      { ar: "الْمَشْعَرُ الْحَرَامُ", translit: "al-machʿarou l-harâm", def: "Lieu de Mouzdalifa où le pèlerin fait halte le matin du jour du sacrifice." }
+    ],
+    quiz: [
+      { q: "Pour qui la prière de la fête est-elle une sunna ?", choix: ["Pour tous, sans exception", "Pour celui qui est tenu à la prière du vendredi", "Pour l'imam seulement", "Pour le voyageur"], bonne: 1, explication: "« لِمَأْمُورِ الْجُمُعَةِ »." },
+      { q: "Et pour une femme ?", choix: ["Interdite", "Obligatoire", "Sunna", "Recommandée"], bonne: 3, explication: "« بَلْ تَنْدُبُ لَهُمْ »." },
+      { q: "Mise en situation : vous êtes pèlerin à Minā, le jour du sacrifice. Faites-vous la prière de la fête ?", choix: ["Non", "Oui, en groupe", "Oui, seul", "Oui, si vous n'êtes pas fatigué"], bonne: 0, explication: "« لَا سُنَّةً وَلَا اسْتِحْبَابًا »." },
+      { q: "Pourquoi le pèlerin ne la fait-il pas ?", choix: ["Il est en voyage", "Il n'a pas d'imam", "Sa halte à al-Mashʿar al-ḥarām en tient lieu", "Il doit jeûner"], bonne: 2, explication: "« وُقُوفُهُمْ بِالْمَشْعَرِ الْحَرَامِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "189-191" },
+    alertes: [
+      "Al-Dardīr et al-Ḥaṭṭāb citent aussi l'esclave parmi ceux à qui cette prière est seulement recommandée.",
+      "Précisé : Mawāhib (569/740), citant Ashhab, porte « أَنْ يُطَوِّلَ الْعِيدَ فِي جَمَاعَةٍ » ; le sens demande « أَنْ يُصَلُّوا », faire la prière en groupe, comme l'indique la suite (« وَلَوْ صَلَّاهَا مُصَلٍّ لِنَفْسِهِ ») et comme l'expliquent al-Dasūqī et ʿUlaysh (n° 1308).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 396 (Shamela 21604, page 395) ; témoins : al-Kharashī et al-ʿAdawī (91/452–453) ; al-Mawwāq (21611/716–717) ; ʿUlaysh (21614/448)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-02b",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 2,
+    titre: "Son temps : du moment où les surérogatoires redeviennent permises jusqu'au déclin du soleil",
+    titre_ar: "مِنْ حِلِّ النَّافِلَةِ لِلزَّوَالِ",
+    objectif: "Savoir entre quelles heures se fait la prière de la fête.",
+    matn: "مِنْ حِلِّ النَّافِلَةِ لِلزَّوَالِ",
+    regle_pratique: "On fait la prière de la fête le matin, une fois le soleil un peu monté dans le ciel, et avant qu'il décline à midi ; après, on ne la fait plus, même le lendemain.",
+    qualification: {
+      hukm: "sunna",
+      nature: "shart",
+      effet_si_omis: "Une fois le soleil décliné, on ne la rattrape pas : « فَلَا تُقْضَى بَعْدَهُ » (al-Kharashī)."
+    },
+    explication: "Le début est le moment où les prières surérogatoires redeviennent permises : le soleil s'est levé, puis il a monté de la hauteur d'une lance, « قَيْدَ رُمْحٍ » (al-Kharashī). La fin est le زَوَال (zawâl), quand il quitte le milieu du ciel. Il suffit d'avoir fait une rakʿa avant (al-Dardīr). Et si l'on prie juste après le lever, sans attendre ? Al-ʿAdawī comprend que la prière est valable, mais déconseillée, comme toute surérogatoire à ce moment. Il ne faut pas trop tarder non plus. Le jour du sacrifice, l'imam sort même plus tôt et fait plus court, car les gens ont leurs bêtes à sacrifier.",
+    aqwal: [
+      { auteur: "Mālik (al-Lakhmī, par al-Mawwāq)", avis: "Si l'on apprend après le déclin du soleil que c'était la fête, on ne prie ni ce jour-là ni un autre.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Il suit le hadith d'après lequel on rompt le jeûne et on sort prier le lendemain.", statut: "qawl" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Il est recommandé de la faire quand le soleil est levé et bien blanc, sans la retarder.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : jusqu'au déclin du soleil, « وَلَوْ بِإِدْرَاكِ رَكْعَةٍ مِنْهَا قَبْلَهُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī : pour ash-Shāfiʿī, le temps commence dès le lever du soleil. Selon la lecture d'al-ʿAdawī, les deux écoles tiennent alors la prière pour valable ; elles divergent seulement sur le fait qu'elle soit déconseillée."
+    ],
+    divergences: [
+      "Point à comparer — prier juste après le lever du soleil. Al-Dasūqī et ʿUlaysh rapportent d'al-ʿAdawī que c'est valable, mais déconseillé. ʿUlaysh cite aussi une autre lecture : le temps n'est pas encore entré."
+    ],
+    exemple: "La nouvelle de la fin du Ramadan n'arrive au village qu'à onze heures. Le soleil n'a pas encore décliné : on rompt le jeûne, on se rassemble et l'on prie. Si elle était arrivée à quinze heures, on aurait rompu le jeûne, mais il n'y aurait plus eu de prière de la fête, selon Mālik.",
+    erreurs_frequentes: [
+      "Faire la prière de la fête l'après-midi.",
+      "La faire dès que le soleil pointe à l'horizon."
+    ],
+    termes: [
+      { ar: "زَوَال", translit: "zawâl", def: "Déclin du soleil : le moment où il quitte le milieu du ciel vers l'ouest ; il marque l'entrée du ẓuhr." },
+      { ar: "نَافِلَة", translit: "nâfila", def: "Œuvre surérogatoire ; chez Ibn Rushd et al-Māzirī, troisième rang du recommandé." }
+    ],
+    quiz: [
+      { q: "Quand commence le temps de la prière de la fête ?", choix: ["À l'aube", "Dès l'appel du ṣubḥ", "À midi", "Quand le soleil a monté de la hauteur d'une lance"], bonne: 3, explication: "« وَهُوَ بِارْتِفَاعِ الشَّمْسِ قَيْدَ رُمْحٍ »." },
+      { q: "Quand finit-il ?", choix: ["Au déclin du soleil", "Au coucher du soleil", "Au milieu de la nuit", "À l'heure du ʿasr"], bonne: 0, explication: "« مِنْ حِلِّ النَّافِلَةِ لِلزَّوَالِ »." },
+      { q: "Mise en situation : on apprend à quinze heures que c'était le jour de la fête. Quand prie-t-on, selon Mālik ?", choix: ["Aussitôt", "Le lendemain matin", "Plus du tout", "Après le maghrib"], bonne: 2, explication: "« لَمْ يُصَلِّ فِي بَقِيَّةِ الْيَوْمِ وَلَا فِي غَيْرِهِ »." },
+      { q: "Pourquoi l'imam sort-il plus tôt le jour du sacrifice ?", choix: ["Il fait plus chaud", "Les gens ont leurs bêtes à sacrifier", "La prière est plus longue", "Il y a plus de monde"], bonne: 1, explication: "« لِشُغْلِ النَّاسِ فِي ذَبَائِحِهِمْ » (Mālik)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "396" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas à cet endroit.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 396 (Shamela 21604, page 395) ; témoins : al-Kharashī et al-ʿAdawī (91/453) ; al-Mawwāq (21611/717–718) ; ʿUlaysh (21614/448)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-03",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 3,
+    titre: "On n'appelle pas les gens en disant « aṣ-ṣalāt jāmiʿa »",
+    titre_ar: "وَلَا يُنَادَى الصَّلَاةُ جَامِعَةٌ",
+    objectif: "Savoir si l'on fait une annonce avant la prière de la fête.",
+    matn: "وَلَا يُنَادَى الصَّلَاةُ جَامِعَةٌ",
+    regle_pratique: "La prière de la fête n'a ni appel ni iqāma, et l'on ne l'annonce pas non plus en criant « aṣ-ṣalāt jāmiʿa » : c'est déconseillé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le passage ne précise pas d'effet."
+    },
+    explication: "La formule الصَّلَاةُ جَامِعَةٌ (as-salâtou jâmiʿa) veut dire : la prière vous appelle à vous réunir. Khalīl écarte cette annonce. Al-Dardīr explique qu'elle est déconseillée, ou qu'il vaut mieux s'en passer. La raison : « لِعَدَمِ وُرُودِ ذَلِكَ فِيهَا », rien de tel n'est rapporté pour la fête (al-Dasūqī). On l'a rapporté du Prophète ﷺ pour l'éclipse. Les deux cas ne se ressemblent pas : l'éclipse est rare et surprend tout le monde, alors que la fête revient et que chacun la connaît.",
+    aqwal: [
+      { auteur: "Ibn Nājī, d'après ses maîtres (par al-Ḥaṭṭāb)", avis: "Cette annonce est une innovation, car rien n'a été rapporté à ce sujet.", statut: "non_precise" },
+      { auteur: "Yūsuf ibn ʿUmar (par al-Ḥaṭṭāb)", avis: "Il n'y a pas de mal à le dire, même si c'est une innovation.", statut: "qawl" },
+      { auteur: "Zarrūq (par al-Ḥaṭṭāb)", avis: "On l'annonce ; mais la Risāla semble dire le contraire.", statut: "qawl" },
+      { auteur: "Al-Kharashī", avis: "C'est permis, car un hadith le rapporterait pour la fête.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بَلْ هُوَ مَكْرُوهٌ أَوْ خِلَافُ الْأَوْلَى » (al-Dardīr) ; al-Dasūqī et ʿUlaysh rejettent l'avis d'al-Kharashī.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Zarrūq : cette prière n'a pas d'appel, car l'appel est réservé aux prières obligatoires.",
+      "Al-Dasūqī rapporte une lecture plus souple : annoncer la prière serait permis, et Khalīl n'écarterait que l'idée que cette formule est demandée."
+    ],
+    divergences: [
+      "Divergence — le hadith. Al-Kharashī le cite pour la fête. Al-Dasūqī et ʿUlaysh répondent qu'il ne concerne que l'éclipse."
+    ],
+    exemple: "Le matin de la fête, les gens arrivent peu à peu sur le terrain. Un jeune propose de prendre le micro pour crier « aṣ-ṣalāt jāmiʿa ». L'imam l'arrête : les rangs sont formés, il s'avance et dit le takbīr d'entrée.",
+    erreurs_frequentes: [
+      "Faire l'appel ou l'iqāma pour la prière de la fête.",
+      "Étendre à la fête l'annonce rapportée pour l'éclipse."
+    ],
+    termes: [
+      { ar: "الصَّلَاةُ جَامِعَةٌ", translit: "as-salâtou jâmiʿa", def: "« La prière vous appelle à vous réunir » : annonce faite sans appel à la prière, connue pour l'éclipse." }
+    ],
+    quiz: [
+      { q: "Quel est le statut de cette annonce pour la fête, selon l'avis retenu ?", choix: ["Sunna", "Obligatoire", "Déconseillée", "Recommandée"], bonne: 2, explication: "« بَلْ هُوَ مَكْرُوهٌ »." },
+      { q: "Pour quelle prière cette annonce est-elle rapportée ?", choix: ["Le vendredi", "L'éclipse", "Le ṣubḥ", "Les funérailles"], bonne: 1, explication: "« وَإِنَّمَا وَرَدَ فِي الْكُسُوفِ »." },
+      { q: "Mise en situation : vous organisez la prière de la fête. Que prévoyez-vous avant que l'imam commence ?", choix: ["L'appel et l'iqāma", "L'iqāma seule", "L'annonce « aṣ-ṣalāt jāmiʿa »", "Aucun appel et aucune annonce de ce genre"], bonne: 3, explication: "« وَلَا يُنَادَى الصَّلَاةُ جَامِعَةٌ »." },
+      { q: "Pourquoi la fête n'est-elle pas comparable à l'éclipse sur ce point ?", choix: ["La fête revient et chacun la connaît", "La fête a lieu la nuit", "L'éclipse dure plus longtemps", "L'éclipse n'a pas de prière"], bonne: 0, explication: "« لِتَكْرَارِ الْعِيدِ وَشُهْرَتِهِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "191" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib porte « يُنَادِي » ; lu « يُنَادَى » avec al-Dardīr et al-Kharashī ; ʿUlaysh précise « بِفَتْحِ الدَّالِ » (n° 1305).",
+      "Corrigé : Mawāhib (569/741) dit que, d'après at-Tawḍīḥ, ash-Shāmil et al-Jazūlī, « يُنَادِي الصَّلَاةُ جَامِعَةٌ » ; il manque la négation. At-Tawḍīḥ (14442/579) porte « وَمَذْهَبُنَا لَا يُنَادِي: الصَّلَاةُ جَامِعَةٌ », et al-Dasūqī leur attribue l'avis que c'est déconseillé (n° 1307).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 396–397 (Shamela 21604, pages 395–396) ; témoins : al-Kharashī et al-ʿAdawī (91/453) ; al-Mawwāq (21611/718) ; ʿUlaysh (21614/449) ; at-Tawḍīḥ (14442/579)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-04",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 4,
+    titre: "Première rakʿa : sept takbīr, en comptant celui d'entrée",
+    titre_ar: "وَافْتَتَحَ بِسَبْعِ تَكْبِيرَاتٍ بِالْإِحْرَامِ",
+    objectif: "Savoir combien de takbīr on dit au début de la première rakʿa.",
+    matn: "وَافْتَتَحَ بِسَبْعِ تَكْبِيرَاتٍ بِالْإِحْرَامِ",
+    regle_pratique: "Dans la première rakʿa, avant de réciter, on dit sept fois « Allāhu akbar » : le takbīr d'entrée, puis six autres.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "L'imam, ou celui qui prie seul, se prosterne avant le salut s'il en a oublié un (al-Dasūqī)."
+    },
+    explication: "Le premier des sept est la تَكْبِيرَةُ الْإِحْرَامِ (takbîratou l-ihrâm), qui fait entrer en prière. Les autres sont propres à la fête. Chacun est une سُنَّةٌ مُؤَكَّدَة (sounna mou'akkada), une sunna confirmée. Les dire avant la récitation est recommandé. Ce nombre est rapporté d'Abū Hurayra dans le Muwaṭṭaʾ (al-Dasūqī). Et si l'imam en dit plus ? On ne le suit pas : « وَالْخَطَأُ لَا يُتْبَعُ فِيهِ », on ne suit pas une erreur (Sanad, par al-Ḥaṭṭāb). Les chaféites en disent huit, car ils comptent sept takbīr en plus du premier : derrière eux, on s'arrête à sept.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "Sept, avec le takbīr d'entrée, tous avant la récitation.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Si l'imam en dit plus de sept, on ne le suit pas.", statut: "non_precise" },
+      { auteur: "« شب » (sigle d'un commentateur, cité par al-ʿAdawī)", avis: "Derrière un imam dont l'école en compte plus, on les dit avec lui ; al-ʿAdawī ne le suit pas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : sept avec le premier ; derrière un chaféite, « فَلَا يُكَبِّرُ مَعَهُ الثَّامِنَةَ » (al-Dardīr).",
+    tarjih_hattab: "Si l'imam en dit moins de sept, il n'a pas trouvé de texte explicite ; il tire de Mukhtaṣar al-Wāḍiḥa que « الْمَأْمُومَ يُكْمِلُ التَّكْبِيرَ », le fidèle complète.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après Ibn Ḥabīb : ceux qui suivent l'imam disent ces takbīr à voix haute, de façon à être entendus de leur voisin."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dasūqī et al-ʿAdawī : le fidèle ne suit l'imam ni dans ce qu'il ajoute, ni dans ce qu'il oublie ; il complète."
+    ],
+    exemple: "L'imam dit le takbīr d'entrée, puis cinq autres, et commence à réciter : il en manque un. Hawa, dans les rangs, dit elle-même le septième.",
+    erreurs_frequentes: [
+      "Compter sept takbīr en plus de celui d'entrée.",
+      "Suivre l'imam dans un huitième takbīr."
+    ],
+    termes: [
+      { ar: "تَكْبِيرَةُ الْإِحْرَامِ", translit: "takbîratou l-ihrâm", def: "La takbīr qui fait entrer en prière." },
+      { ar: "سُنَّةٌ مُؤَكَّدَة", translit: "sounna mou'akkada", def: "Sunna confirmée ; Khalīl distingue la sunna confirmée de celle qui ne l'est pas." }
+    ],
+    quiz: [
+      { q: "Combien de takbīr dit-on en tout avant la récitation, dans la première rakʿa ?", choix: ["Cinq", "Sept", "Huit", "Six"], bonne: 1, explication: "« بِسَبْعِ تَكْبِيرَاتٍ بِالْإِحْرَامِ »." },
+      { q: "Le takbīr d'entrée est-il compris dans ce nombre ?", choix: ["Oui", "Non", "Seulement pour l'imam", "Seulement à la fête du sacrifice"], bonne: 0, explication: "« وَالْأُولَى مِنْهُنَّ تَكْبِيرَةُ الْإِحْرَامِ »." },
+      { q: "Mise en situation : vous priez derrière un imam chaféite, qui dit un huitième takbīr. Que faites-vous ?", choix: ["Vous le dites avec lui", "Vous quittez la prière", "Vous vous prosternez", "Vous ne le dites pas"], bonne: 3, explication: "« فَلَا يُكَبِّرُ مَعَهُ الثَّامِنَةَ »." },
+      { q: "Quel est le statut de chacun de ces takbīr ?", choix: ["Obligatoire", "Simplement permis", "Sunna confirmée", "Pilier de la prière"], bonne: 2, explication: "« وَكُلُّ وَاحِدَةٍ مِنْ هَذَا التَّكْبِيرِ سُنَّةٌ مُؤَكَّدَةٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "191-192" },
+    alertes: [
+      "Qualification : « sunna » vise les six takbīr propres à la fête ; le takbīr d'entrée est obligatoire dans toute prière.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 397 (Shamela 21604, page 396) ; témoins : al-Kharashī et al-ʿAdawī (91/453–454) ; al-Mawwāq (21611/718–719) ; ʿUlaysh (21614/449)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-05",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 5,
+    titre: "Seconde rakʿa : cinq takbīr, sans compter celui du lever",
+    titre_ar: "ثُمَّ بِخَمْسٍ غَيْرِ الْقِيَامِ",
+    objectif: "Savoir combien de takbīr on dit au début de la seconde rakʿa, et que faire derrière un imam d'une autre école.",
+    matn: "ثُمَّ بِخَمْسٍ غَيْرِ الْقِيَامِ",
+    regle_pratique: "Dans la seconde rakʿa, une fois debout et avant de réciter, on dit cinq fois « Allāhu akbar », en plus de celui que l'on a dit en se levant.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "L'imam, ou celui qui prie seul, se prosterne avant le salut s'il en a oublié un (al-Dasūqī)."
+    },
+    explication: "On se relève de la première rakʿa en disant le takbīr habituel. Puis viennent les cinq de la fête. Pourquoi compter le premier takbīr dans la première rakʿa, et pas dans la seconde ? Le maître d'Ibn Nājī répondait que celui du lever se dit pendant le mouvement ; il est donc à part des autres, que l'on dit debout (al-Ḥaṭṭāb). Une question divise les savants. L'imam ḥanafite dit ses takbīr de la seconde rakʿa après la récitation. Le malikite qui prie derrière lui l'attend-il ? Al-Ḥaṭṭāb le pense. Al-Dardīr dit non, et le nomme : « فَلَا يُؤَخِّرُهُ تَبَعًا لَهُ خِلَافًا لِلْحَطَّابِ ».",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "Cinq, sans compter celui du lever, avant la récitation ; il en va de même pour les deux fêtes.", statut: "non_precise" },
+      { auteur: "« عج » (sigle d'un commentateur, cité par al-ʿAdawī)", avis: "D'après la généralité de leurs propos, on dit ces takbīr avant la récitation, quel que soit l'imam.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : cinq « غَيْرِ تَكْبِيرَةِ الْقِيَامِ » ; derrière un ḥanafite, on ne les retarde pas (al-Dardīr). Ici, l'avis retenu ne suit pas al-Ḥaṭṭāb.",
+    tarjih_hattab: "Derrière un ḥanafite, « فَالظَّاهِرُ أَنَّ الْمَأْمُومَ يُؤَخِّرُ التَّكْبِيرَ تَبَعًا لِلْإِمَامِ », comme on suit l'imam qui retarde le qounoût.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb laisse une question ouverte : si l'imam les retarde et en dit aussi moins, le suit-on dans ce nombre ?"
+    ],
+    divergences: [
+      "Divergence — l'imam ḥanafite. Al-Ḥaṭṭāb et al-Kharashī : le fidèle retarde ses takbīr avec lui. Al-Dardīr, al-Dasūqī et ʿUlaysh : il les dit avant la récitation. Al-ʿAdawī explique la différence avec le qounoût : ne pas suivre l'imam obligerait alors à s'écarter de lui dans un pilier, l'inclinaison ; ici, non."
+    ],
+    exemple: "En voyage d'affaires, Sofiane fait la prière de la fête derrière un imam ḥanafite. À la seconde rakʿa, l'imam récite aussitôt. Selon l'avis retenu, Sofiane dit ses cinq takbīr dès qu'il est debout, puis écoute la récitation.",
+    erreurs_frequentes: [
+      "Compter le takbīr du lever parmi les cinq.",
+      "Dire ces takbīr après la Fâtiḥa."
+    ],
+    termes: [
+      { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." }
+    ],
+    quiz: [
+      { q: "Combien de takbīr de la fête dit-on dans la seconde rakʿa ?", choix: ["Cinq, en plus de celui du lever", "Cinq, avec celui du lever", "Sept", "Trois"], bonne: 0, explication: "« ثُمَّ بِخَمْسٍ غَيْرِ الْقِيَامِ »." },
+      { q: "À quel moment les dit-on ?", choix: ["Après la récitation", "Pendant l'inclinaison", "Après le salut", "Avant la récitation"], bonne: 3, explication: "« وَذَلِكَ كُلُّهُ قَبْلَ الْقِرَاءَةِ »." },
+      { q: "Derrière un imam ḥanafite qui les retarde, que fait le malikite selon al-Ḥaṭṭāb ?", choix: ["Il ne les dit pas", "Il quitte le groupe", "Il les retarde avec lui", "Il les dit après le salut"], bonne: 2, explication: "« يُؤَخِّرُ التَّكْبِيرَ تَبَعًا لِلْإِمَامِ »." },
+      { q: "Mise en situation : Sofiane est dans ce cas et suit l'avis retenu par al-Dardīr. Que fait-il ?", choix: ["Il attend la fin de la récitation", "Il dit ses cinq takbīr avant la récitation", "Il en dit trois", "Il se prosterne pour oubli"], bonne: 1, explication: "« فَلَا يُؤَخِّرُهُ تَبَعًا لَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "191-192" },
+    alertes: [
+      "Texte : al-Kharashī et le Mukhtaṣar seul portent « غَيْرَ » ; lu « غَيْرِ » avec Mawāhib et al-Dardīr (n° 1306).",
+      "Corrigé : Mawāhib (569/741) dit que les ḥanafites placent ces takbīr « بَعْدَ الرُّكُوعِ » (après l'inclinaison) ; al-Dasūqī précise : « بَعْدَ الْقِرَاءَةِ وَقَبْلَ الرُّكُوعِ » (après la récitation, avant l'inclinaison), et al-Kharashī parle aussi de la récitation (n° 1309).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 397 (Shamela 21604, page 396) ; témoins : al-Kharashī et al-ʿAdawī (91/453–454) ; al-Mawwāq (21611/718–719) ; ʿUlaysh (21614/449)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-06",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 6,
+    titre: "Les takbīr se suivent ; l'imam laisse seulement aux fidèles le temps de dire le leur, sans rien réciter",
+    titre_ar: "مُوَالًى إلَّا بِتَكْبِيرِ الْمُؤْتَمِّ بِلَا قَوْلٍ",
+    objectif: "Savoir à quel rythme se disent les takbīr de la fête.",
+    matn: "مُوَالًى إلَّا بِتَكْبِيرِ الْمُؤْتَمِّ بِلَا قَوْلٍ",
+    regle_pratique: "L'imam enchaîne les takbīr en laissant après chacun un court silence, le temps que les fidèles disent le leur, sans rien réciter entre deux takbīr.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Dire quelque chose entre deux takbīr est déconseillé, ou il vaut mieux s'en abstenir (al-Dardīr)."
+    },
+    explication: "Les takbīr se disent à la suite, وِلَاء (wilâ'). Une seule chose les sépare : l'imam se tait « بِقَدْرِ تَكْبِيرِ الْمُؤْتَمِّ », le temps que ceux qui le suivent disent le takbīr. Ibn Ḥabīb parle d'un petit instant. Pourquoi cette pause ? S'il enchaînait sans attendre, les gens s'embrouilleraient. Pendant ce silence, l'imam n'ajoute ni « al-ḥamdou li-llâh », ni « lâ ilâha illa-llâh », ni invocation. Celui qui prie seul n'attend personne : il les enchaîne sans pause.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "L'imam s'arrête un petit instant après chaque takbīr ; entre deux, il n'y a pas d'invocation.", statut: "non_precise" },
+      { auteur: "Ibn Farḥūn (par al-Ḥaṭṭāb)", avis: "Celui qui prie seul les enchaîne, car l'imam n'attend que pour ceux qui sont derrière lui.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : à la suite, « لَا يَفْصِلُ بَيْنَ آحَادِهِ », sauf ce temps de silence (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb, d'après l'un des maîtres cités dans Tahdhīb aṭ-Ṭālib : cette attente ne vaut pas pour les takbīr dits après les prières les jours qui suivent la fête du sacrifice ; là, chacun les dit pour soi."
+    ],
+    divergences: [
+      "Concordance — al-Ḥaṭṭāb, al-Dardīr, al-Kharashī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "L'imam dit « Allāhu akbar », se tait deux secondes, le temps que les rangs répondent, puis dit le suivant. Le même matin, Idriss, malade, prie chez lui : il dit ses takbīr l'un après l'autre, sans pause.",
+    erreurs_frequentes: [
+      "Enchaîner si vite que les fidèles ne peuvent pas suivre.",
+      "Ajouter une formule entre les takbīr en croyant qu'elle est demandée."
+    ],
+    termes: [
+      { ar: "وِلَاء", translit: "wilâ'", def: "À la suite, l'un juste après l'autre, sans séparation." },
+      { ar: "مُؤْتَمّ", translit: "mou'tamm", def: "Celui qui suit un imam dans la prière (même sens que ma'moûm)." }
+    ],
+    quiz: [
+      { q: "Que dit l'imam entre deux takbīr ?", choix: ["« Al-ḥamdou li-llâh »", "Une invocation", "« Lâ ilâha illa-llâh »", "Rien"], bonne: 3, explication: "« بِلَا قَوْلٍ »." },
+      { q: "Pourquoi se tait-il un instant après chacun ?", choix: ["Pour reprendre son souffle", "Pour réfléchir", "Pour laisser les fidèles dire le leur", "Pour compter"], bonne: 2, explication: "« بِقَدْرِ تَكْبِيرِ الْمُؤْتَمِّ »." },
+      { q: "Mise en situation : Idriss fait la prière de la fête seul chez lui. Marque-t-il une pause entre les takbīr ?", choix: ["Oui, la même que l'imam", "Non, il les enchaîne", "Oui, plus longue", "Il n'en dit qu'un"], bonne: 1, explication: "« مَنْ صَلَّى وَحْدَهُ فَإِنَّهُ يُتَابِعُ التَّكْبِيرَ »." },
+      { q: "Que se passerait-il si l'imam les enchaînait sans pause ?", choix: ["Les fidèles s'embrouilleraient", "Sa prière serait nulle", "Il faudrait recommencer", "Rien ne changerait"], bonne: 0, explication: "« خَشْيَةَ التَّخْلِيطِ عَلَى مَنْ خَلْفَهُ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "191-192" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib et al-Kharashī portent « مُوَالٍ » ; lu « مُوَالًى » avec al-Dardīr et ʿUlaysh (n° 1305) ; le « ص » s'arrête à « الْمُؤْتَمِّ », complété d'après al-Dardīr.",
+      "Qualification : « mandub » suit al-ʿAdawī (« نَدْبًا فِيمَا يَظْهَرُ »).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 397 (Shamela 21604, page 396) ; témoins : al-Kharashī et al-ʿAdawī (91/453–454) ; al-Mawwāq (21611/719) ; ʿUlaysh (21614/449)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "sal-01-18-06b",
+    kitab: "sal", bab: "01", fasl: "18", ordre: 6,
+    titre: "Celui qui n'entend pas l'imam estime le moment de chaque takbīr",
+    titre_ar: "وَتَحَرَّاهُ مُؤْتَمٌّ لَمْ يَسْتَمِعْ",
+    objectif: "Savoir que faire quand on n'entend pas les takbīr de l'imam.",
+    matn: "وَتَحَرَّاهُ مُؤْتَمٌّ لَمْ يَسْتَمِعْ",
+    regle_pratique: "Si vous n'entendez ni l'imam ni les autres fidèles, vous estimez le moment où l'imam dit chaque takbīr et vous dites le vôtre ; mais pour le takbīr d'entrée, il faut être sûr que l'imam est déjà entré en prière.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Dire les takbīr sans rien estimer fait manquer une recommandation, non la sunna : « فَاتَهُ مَنْدُوبٌ وَأَتَى بِالسُّنَّةِ » (al-Dasūqī)."
+    },
+    explication: "La foule est grande, ou l'on entend mal. On ne renonce pas pour autant à ces takbīr. On fait une estimation, تَحَرٍّ (taharrin) : on se représente que l'imam vient de dire le sien, puis qu'il a laissé la pause, et l'on suit ce rythme (al-Kharashī). Attention : cela ne vaut pas pour le premier takbīr. « بَلْ لَا بُدَّ فِيهَا مِنْ الْيَقِينِ », il faut une certitude (al-Dasūqī). Al-Kharashī compare avec le « âmîn » que l'on dit après la Fâtiḥa de l'imam : celui qui n'entend pas ne cherche pas à en deviner le moment, car on répond alors à ce que fait un autre. Le takbīr, lui, est demandé à chacun.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Celui qui n'entend pas le takbīr de son imam en estime le moment.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : pour celui qui n'entend le takbīr « مِنْ إمَامٍ وَلَا مَأْمُومٍ » (al-Dardīr) ; al-Dasūqī : c'est une recommandation.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "ʿUlaysh : on peut ne pas entendre parce que l'on est loin, ou parce que l'on est sourd ; la règle est la même."
+    ],
+    divergences: [
+      "Concordance — al-Dardīr, al-Dasūqī, al-Kharashī, al-ʿAdawī et ʿUlaysh donnent la même règle."
+    ],
+    exemple: "Au dernier rang, le haut-parleur tombe en panne après le takbīr d'entrée. Safia n'entend plus rien. Elle dit ses six takbīr en laissant entre eux un petit temps, comme le ferait l'imam, puis attend la suite.",
+    erreurs_frequentes: [
+      "Ne rien dire parce que l'on n'entend pas l'imam.",
+      "Entrer en prière en devinant le premier takbīr de l'imam."
+    ],
+    termes: [
+      { ar: "تَحَرٍّ", translit: "taharrin", def: "Estimation : chercher le plus probable quand on ne peut pas être sûr." },
+      { ar: "تَكْبِيرَةُ الْإِحْرَامِ", translit: "takbîratou l-ihrâm", def: "La takbīr qui fait entrer en prière." }
+    ],
+    quiz: [
+      { q: "Vous n'entendez pas les takbīr de l'imam. Que faites-vous ?", choix: ["Vous n'en dites aucun", "Vous les dites tous après le salut", "Vous estimez leur moment et dites les vôtres", "Vous recommencez la prière"], bonne: 2, explication: "« تَحَرَّاهُ » (Ibn Ḥabīb)." },
+      { q: "Cette estimation suffit-elle pour le takbīr d'entrée ?", choix: ["Oui", "Non, il faut une certitude", "Oui, si l'on est loin", "Oui, si l'on est nombreux"], bonne: 1, explication: "« بَلْ لَا بُدَّ فِيهَا مِنْ الْيَقِينِ »." },
+      { q: "Et si l'on entend son voisin, mais pas l'imam ?", choix: ["On le suit, sans avoir à deviner", "On estime quand même", "On se tait", "On change de rang"], bonne: 0, explication: "« إنْ سَمِعَهُ مِنْهُ أَوْ مِنْ الْمَأْمُومِ »." },
+      { q: "Mise en situation : le haut-parleur tombe en panne après le takbīr d'entrée. Safia n'entend plus rien. Combien de takbīr dit-elle encore dans la première rakʿa ?", choix: ["Aucun", "Cinq", "Sept", "Six"], bonne: 3, explication: "Sept avec celui d'entrée, qu'elle a déjà dit (fiche 04)." }
+    ],
+    ref: { ouvrage: "al-Sharḥ al-kabīr (al-Dardīr)", tome: 1, pages: "397" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; fiche d'après al-Dardīr et al-Dasūqī, `ref` sur al-Dardīr ; al-Ḥaṭṭāb ne le commente pas dans les pages lues.",
+      "Texte : al-Dardīr porte « لَمْ يَسْتَمِعْ » (n'écoute pas) ; al-Kharashī et al-Mawwāq, « لَمْ يَسْمَعْ » (n'entend pas), et c'est ce sens qu'al-Dardīr explique (n° 1306).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 397 (Shamela 21604, page 396) ; témoins : al-Kharashī et al-ʿAdawī (91/454) ; al-Mawwāq (21611/719) ; ʿUlaysh (21614/449–450)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-215 */
+  /* FIN-UNITE-217 */
 ]);
