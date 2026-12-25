@@ -49,7 +49,7 @@ Pas d'audit : 8 alertes en attente (seuil : plus de 8).
 Total : 1 702 ; prochain n° = 1703. Non résolus : 52, dont 8 alertes en attente : 1132, 1146, 1182, 1184, 1193, 1261, 1271, 1295.
 
 ## Contrôles techniques
-- `node --check` : zak-01-p7.js, plan-p3.js, glossaire-p3.js : OK. `verif.js` : 2 051 termes, erreurs 0, doublons 0. Les 30 titres de la partie 7 sont identiques au plan.
+- `node --check` : zak-01-p7.js, plan-p3.js, glossaire-p3.js : OK. `verif.js` : 2 051 termes, erreurs 0, doublons 0. Les 22 titres de la partie 7 sont identiques au plan.
 - `quizstat.js` (tout le cours) : A 1 967 | B 1 967 | C 1 967 | D 1 967. Unité 287 : 28 questions, 7 par position ; première réponse : A (la dernière de l'unité 286 était D) ; dernière : D ; aucune position répétée. Les 28 réponses désignées ont été relues.
 - Contrôle du site : 1 905 fiches chargées, erreurs 0, anomalies 0 ; rendu des 30 fiches du faṣl zak-01-05 : termes coupés 0, quiz en échec 0, erreurs JS 0. Fiche 13 relue à l'écran. Les autres pages n'ont pas été rendues de nouveau.
 
