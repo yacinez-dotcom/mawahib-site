@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.13 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.14 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -46,7 +46,11 @@
    v1.13 : faṣl zak-01-04 (la zakât de l'argent prêté), 21 segments : 14 lemmes du « ص » de Mawāhib (t. 2, p. 310–317, Shamela
           569/860–867) et 3 segments sans « ص », d'après al-Dardīr (t. 1, p. 466–472, Shamela 21604/465–471), contrôlés sur
           al-Kharashī (91/543–549), al-Mawwāq (21611/886–898), ʿUlaysh (21614/575–580) et le Mukhtaṣar seul (11355/81–82)
-          (unité 279, n° 1636 à 1643). */
+          (unité 279, n° 1636 à 1643).
+   v1.14 : faṣl zak-01-05 (marchandises, argent confié, biens légués, effet des dettes), 58 segments : 34 lemmes du « ص » de Mawāhib
+          (t. 2, p. 318–334, Shamela 569/868–884), en 33 numéros, et 24 segments sans « ص », d'après al-Dardīr (t. 1, p. 472–486,
+          Shamela 21604/471–485), contrôlés sur al-Kharashī (91/549–561), al-Mawwāq (21611/898–919), ʿUlaysh (21614/580–599) et le
+          Mukhtaṣar seul (11355/83–84) (unité 283, n° 1653 à 1669). */
 App.data.completerPlan({
   kutub: [
     {
@@ -595,12 +599,71 @@ App.data.completerPlan({
                 { id: "zak-01-04-14c", titre: "Et sur les cinq premiers aussi, si le prêt en rapporte encore cinq", titre_ar: "وَالْأُولَى إنْ اقْتَضَى خَمْسَةً" } /* t. 2, p. 317 ; fin du même lemme ; « ص » et ʿUlaysh : « وَالْأَوْلَى » (n° 1642) */
               ]
             },
-            /* zak-01-05 — t. 2, p. 318–334 (569/868–884) — 33 lemmes ; al-Dardīr, t. 1, p. 472–486 (21604/471–485) ; premier segment : « وَإِنَّمَا يُزَكَّى عَرْضٌ لَا زَكَاةَ فِي عَيْنِهِ » ; masāʾil à relever */
+            /* zak-01-05 — t. 2, p. 318–334 (Shamela 569/868–884) — 34 lemmes du « ص », en 33 numéros (06 en réunit deux ; 33 découpé), 24 segments sans « ص » ; al-Dardīr, t. 1, p. 472–486 (21604/471–485) */
             {
               id: "zak-01-05",
               titre: "La zakât des marchandises, de l'argent confié et des biens légués ; l'effet des dettes",
               titre_ar: "زَكَاةُ الْعُرُوضِ",
-              masail: []
+              masail: [
+                { id: "zak-01-05-01", titre: "La marchandise : la zakât porte sur son prix, si l'objet n'y est pas lui-même soumis", titre_ar: "وَإِنَّمَا يُزَكَّى عَرْضٌ لَا زَكَاةَ فِي عَيْنِهِ" }, /* t. 2, p. 318 ; « ص » : « لَا زَكَاةَ فِي عَيْنِهِ » seulement */
+                { id: "zak-01-05-01b", titre: "Si on l'a achetée ou échangée, et non reçue en cadeau ou en héritage", titre_ar: "مُلِكَ بِمُعَاوَضَةٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 472 */
+                { id: "zak-01-05-01c", titre: "Avec l'intention de la revendre, même si l'on compte aussi la louer en attendant", titre_ar: "بِنِيَّةِ تَجْرٍ أَوْ مَعَ نِيَّةِ غَلَّةٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 472 */
+                { id: "zak-01-05-02", titre: "Ou s'en servir en attendant", titre_ar: "أَوْ قِنْيَةٍ عَلَى الْمُخْتَارِ وَالْمُرَجَّحِ" }, /* t. 2, p. 318 ; « ص » : « وَالْأَرْجَحِ » (n° 1653) */
+                { id: "zak-01-05-02b", titre: "Mais non sans intention, ou si l'on voulait seulement s'en servir ou la louer", titre_ar: "لَا بِلَا نِيَّةٍ أَوْ نِيَّةِ قِنْيَةٍ أَوْ غَلَّةٍ أَوْ هُمَا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 472–473 */
+                { id: "zak-01-05-03", titre: "Si on l'a payée en argent, ou avec un autre objet lui-même acheté", titre_ar: "وَكَانَ كَأَصْلِهِ أَوْ عَيْنًا" }, /* t. 2, p. 319 */
+                { id: "zak-01-05-04", titre: "Même si l'argent de départ était au-dessous du minimum", titre_ar: "وَإِنْ قَلَّ" }, /* t. 2, p. 320 */
+                { id: "zak-01-05-05", titre: "Et si on la vend contre de l'or ou de l'argent", titre_ar: "وَبِيعَ بِعَيْنٍ" }, /* t. 2, p. 320 ; « ص » : « وَبَيْعٌ » (n° 1654) */
+                { id: "zak-01-05-05b", titre: "Même si quelqu'un l'a détruite et en a remboursé la valeur", titre_ar: "وَإِنْ لِاسْتِهْلَاكٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 474 */
+                { id: "zak-01-05-06", titre: "Le marchand qui attend un bon prix : la marchandise suit la règle de l'argent prêté", titre_ar: "فَكَالدَّيْنِ إنْ رَصَدَ بِهِ السُّوقَ" }, /* t. 2, p. 321 ; deux lemmes du « ص » ; al-Dardīr : « السُّوقُ » (n° 1655) */
+                { id: "zak-01-05-07", titre: "Le marchand qui vend au fil des jours : chaque année, il donne sur son or et son argent", titre_ar: "وَإِلَّا زَكَّى عَيْنَهُ" }, /* t. 2, p. 322 */
+                { id: "zak-01-05-07b", titre: "Et sur les sommes d'argent qu'on lui doit, déjà exigibles, s'il espère être payé", titre_ar: "وَدَيْنَهُ النَّقْدَ الْحَالَّ الْمَرْجُوَّ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 474 ; voyelles : n° 1656 */
+                { id: "zak-01-05-08", titre: "Les autres dettes de ses clients, il en estime la valeur, même une denrée payée d'avance", titre_ar: "وَإِلَّا قَوَّمَهُ وَلَوْ طَعَامَ سَلَمٍ" }, /* t. 2, p. 322 ; « ص » : « وَلَوْ طَعَامَ سَلَمٍ » seulement */
+                { id: "zak-01-05-09", titre: "De même pour ses marchandises, même si elles ne se vendent plus", titre_ar: "كَسِلَعِهِ وَلَوْ بَارَتْ" }, /* t. 2, p. 322 ; « ص » : « كَسِلْعَةٍ » (n° 1657) */
+                { id: "zak-01-05-09b", titre: "Mais non la dette qu'il n'espère plus recouvrer", titre_ar: "لَا إنْ لَمْ يَرْجُهُ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 475 */
+                { id: "zak-01-05-10", titre: "Ni l'argent qu'il a prêté ; selon une autre lecture, il l'estime aussi", titre_ar: "أَوْ كَانَ قَرْضًا وَتُؤُوِّلَتْ أَيْضًا بِتَقْوِيمِ الْقَرْضِ" }, /* t. 2, p. 323 ; « ص » : « أَوْ كَانَ قَرْضًا » seulement ; al-Dardīr : la seconde lecture est faible */
+                { id: "zak-01-05-10b", titre: "Sa date : celle de son argent de départ, ou une date au milieu ? Deux lectures", titre_ar: "وَهَلْ حَوْلُهُ لِلْأَصْلِ أَوْ وَسَطٍ مِنْهُ وَمِنْ الْإِدَارَةِ تَأْوِيلَانِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 475 */
+                { id: "zak-01-05-10c", titre: "Vendre plus cher que l'estimation ne change rien, sauf pour un bijou dont on avait mal estimé le poids", titre_ar: "ثُمَّ زِيَادَتُهُ مُلْغَاةٌ بِخِلَافِ حُلِيِّ التَّحَرِّي" }, /* sans « ص » ; al-Dardīr, t. 1, p. 475 */
+                { id: "zak-01-05-10d", titre: "Le blé, la marchandise reprise à un acheteur en faillite et l'esclave qui n'a pu racheter sa liberté (droit ancien) restent des marchandises", titre_ar: "وَالْقَمْحُ وَالْمُرْتَجَعُ مِنْ مُفْلِسٍ وَالْمُكَاتَبُ يَعْجِزُ كَغَيْرِهِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 475–476 ; al-Mawwāq altéré (n° 1658) */
+                { id: "zak-01-05-10e", titre: "L'intention suffit pour garder une marchandise pour soi, mais non pour changer un bien personnel en marchandise", titre_ar: "وَانْتَقَلَ الْمُدَارُ لِلِاحْتِكَارِ وَهُمَا لِلْقِنْيَةِ بِالنِّيَّةِ لَا الْعَكْسُ وَلَوْ كَانَ أَوَّلًا لِلتِّجَارَةِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 476 ; al-Mawwāq altéré (n° 1658) */
+                { id: "zak-01-05-10f", titre: "Celui qui pratique les deux commerces à la fois", titre_ar: "وَإِنْ اجْتَمَعَ إدَارَةٌ وَاحْتِكَارٌ وَتَسَاوَيَا أَوْ احْتَكَرَ الْأَكْثَرَ فَكُلٌّ عَلَى حُكْمِهِ وَإِلَّا فَالْجَمِيعُ لِلْإِدَارَةِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 476–477 */
+                { id: "zak-01-05-11", titre: "On n'estime pas les récipients et les outils du commerce", titre_ar: "وَلَا تُقَوَّمُ الْأَوَانِي" }, /* t. 2, p. 324 */
+                { id: "zak-01-05-12", titre: "Le marchand qui devient musulman : quand commence son année ? Deux avis", titre_ar: "وَفِي تَقْوِيمِ الْكَافِرِ لِحَوْلٍ مِنْ إسْلَامِهِ أَوْ اسْتِقْبَالِهِ بِالثَّمَنِ قَوْلَانِ" }, /* t. 2, p. 325 ; « ص » : « وَفِي تَقْوِيمِ الْكَافِرِ » seulement */
+                { id: "zak-01-05-13", titre: "L'argent confié à un commerçant contre une part du gain : son propriétaire donne la zakât chaque année, sur ses autres biens", titre_ar: "وَالْقِرَاضُ الْحَاضِرُ يُزَكِّيهِ رَبُّهُ إنْ أَدَارَا أَوْ الْعَامِلُ مِنْ غَيْرِهِ" }, /* t. 2, p. 325 ; « ص » : « إنْ أَدَارَ » (n° 1659), sans « مِنْ غَيْرِهِ » */
+                { id: "zak-01-05-14", titre: "Si cet argent est au loin, il attend, puis donne d'abord pour l'année du retour", titre_ar: "وَصَبَرَ إنْ غَابَ فَيُزَكِّي لِسَنَةِ الْفَصْلِ مَا فِيهَا" }, /* t. 2, p. 325 ; « ص » : « وَصَبَرَ إنْ غَابَ » seulement ; al-Mawwāq et le Mukhtaṣar : « الْفَضْلِ » (n° 1660) */
+                { id: "zak-01-05-15", titre: "Pour les années d'avant : ce qui dépassait ne compte pas ; ce qui était moindre compte tel quel", titre_ar: "وَسَقَطَ مَا زَادَ قَبْلَهَا وَإِنْ نَقَصَ فَلِكُلٍّ مَا فِيهَا" }, /* t. 2, p. 325 ; « ص » : début seulement */
+                { id: "zak-01-05-15b", titre: "Si la somme a monté puis baissé, l'année la plus basse sert aussi pour celles d'avant", titre_ar: "وَأَزْيَدَ وَأَنْقَصَ قُضِيَ بِالنَّقْصِ عَلَى مَا قَبْلَهُ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 479 */
+                { id: "zak-01-05-16", titre: "Si ce commerçant attend un bon prix, l'argent confié suit la règle de l'argent prêté", titre_ar: "وَإِنْ احْتَكَرَا أَوْ الْعَامِلُ فَكَالدَّيْنِ" }, /* t. 2, p. 326 ; « ص » : « وَإِنْ احْتَكَرَا » seulement */
+                { id: "zak-01-05-17", titre: "S'il achète un troupeau, la zakât du troupeau est donnée tout de suite, et comptée au propriétaire", titre_ar: "وَعُجِّلَتْ زَكَاةُ مَاشِيَةِ الْقِرَاضِ مُطْلَقًا وَحُسِبَتْ عَلَى رَبِّهِ" }, /* t. 2, p. 326 ; « ص » : fin seulement */
+                { id: "zak-01-05-18", titre: "Et la zakât al-fitr des esclaves de ce commerce ? (droit ancien) Deux lectures", titre_ar: "وَهَلْ عَبِيدُهُ كَذَلِكَ أَوْ تُلْغَى كَالنَّفَقَةِ تَأْوِيلَانِ" }, /* t. 2, p. 326 ; al-Dardīr : phrase inexacte, elle est due par le propriétaire */
+                { id: "zak-01-05-19", titre: "Le commerçant donne la zakât sur sa part de gain, même petite", titre_ar: "وَزُكِّيَ رِبْحُ الْعَامِلِ وَإِنْ قَلَّ" }, /* t. 2, p. 327 */
+                { id: "zak-01-05-20", titre: "S'il a gardé cet argent une année", titre_ar: "إنْ أَقَامَ بِيَدِهِ حَوْلًا" }, /* t. 2, p. 327 */
+                { id: "zak-01-05-21", titre: "Si tous deux sont libres, musulmans et sans dettes", titre_ar: "وَكَانَا حُرَّيْنِ مُسْلِمَيْنِ بِلَا دَيْنٍ" }, /* t. 2, p. 327 ; « ص » : « بِلَا دَيْنٍ » seulement */
+                { id: "zak-01-05-22", titre: "Et si la part du propriétaire, gain compris, atteint le minimum", titre_ar: "وَحِصَّةُ رَبِّهِ بِرِبْحِهِ نِصَابٌ" }, /* t. 2, p. 327 */
+                { id: "zak-01-05-22b", titre: "Ce commerçant est-il un associé ou un salarié ? Les savants divergent", titre_ar: "وَفِي كَوْنِهِ شَرِيكًا أَوْ أَجِيرًا خِلَافٌ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 480 */
+                { id: "zak-01-05-23", titre: "Avoir des dettes ne dispense pas de la zakât des récoltes, des mines et des troupeaux", titre_ar: "وَلَا تَسْقُطُ زَكَاةُ حَرْثٍ وَمَعْدِنٍ وَمَاشِيَةٍ بِدَيْنٍ" }, /* t. 2, p. 328 */
+                { id: "zak-01-05-24", titre: "Ni le fait d'être porté disparu ou prisonnier", titre_ar: "أَوْ فَقْدٍ أَوْ أَسْرٍ" }, /* t. 2, p. 328 */
+                { id: "zak-01-05-24b", titre: "Même si la dette égale ce que l'on possède ; une exception pour la zakât al-fitr d'un esclave (droit ancien)", titre_ar: "وَإِنْ سَاوَى مَا بِيَدِهِ إلَّا زَكَاةَ فِطْرٍ عَنْ عَبْدٍ عَلَيْهِ مِثْلُهُ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 481 */
+                { id: "zak-01-05-24c", titre: "Mais les dettes dispensent pour l'or et l'argent, même une dette à payer plus tard, ou une zakât en retard", titre_ar: "بِخِلَافِ الْعَيْنِ وَلَوْ دَيْنَ زَكَاةٍ أَوْ مُؤَجَّلًا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 481 */
+                { id: "zak-01-05-25", titre: "Ou la dot que l'on doit encore à son épouse", titre_ar: "أَوْ كَمَهْرٍ" }, /* t. 2, p. 329 */
+                { id: "zak-01-05-25b", titre: "Ou l'entretien de son épouse que l'on n'a pas versé", titre_ar: "أَوْ نَفَقَةِ زَوْجَةٍ مُطْلَقًا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 482 */
+                { id: "zak-01-05-25c", titre: "Ou celui d'un enfant, si un juge l'a ordonné", titre_ar: "أَوْ وَلَدٍ إنْ حُكِمَ بِهَا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 482 : « حَكَمَ » (n° 1661) */
+                { id: "zak-01-05-26", titre: "Sans décision d'un juge : faut-il que l'enfant ait eu de l'argent à lui ? Deux lectures", titre_ar: "وَهَلْ إنْ تَقَدَّمَ يُسْرٌ تَأْوِيلَانِ" }, /* t. 2, p. 329 ; « ص » : « إنْ لَمْ يَتَقَدَّمْ » (n° 1662) */
+                { id: "zak-01-05-26b", titre: "Ou celui d'un parent, si un juge l'a ordonné et que le parent a dû emprunter", titre_ar: "أَوْ وَالِدٍ بِحُكْمٍ إنْ تَسَلَّفَ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 482 */
+                { id: "zak-01-05-27", titre: "Mais non une expiation, ni un sacrifice dû pour le pèlerinage", titre_ar: "لَا بِدَيْنِ كَفَّارَةٍ أَوْ هَدْيٍ" }, /* t. 2, p. 329 */
+                { id: "zak-01-05-28", titre: "La dette ne dispense plus si d'autres biens la couvrent : une récolte, même déjà soumise à la zakât, ou le produit d'une mine", titre_ar: "إلَّا أَنْ يَكُونَ عِنْدَهُ مُعَشَّرٌ زُكِّيَ أَوْ مَعْدِنٌ" }, /* t. 2, p. 329 ; « ص » : sans « أَوْ مَعْدِنٌ » */
+                { id: "zak-01-05-29", titre: "Ou la valeur de certains droits sur un esclave (droit ancien)", titre_ar: "أَوْ قِيمَةُ كِتَابَةٍ أَوْ رَقَبَةُ مُدَبَّرٍ أَوْ خِدْمَةُ مُعْتَقٍ لِأَجَلٍ أَوْ مُخْدَمٍ أَوْ رَقَبَتِهِ لِمَنْ مَرْجِعُهَا لَهُ" }, /* t. 2, p. 330 ; « ص » : début seulement ; voyelles de « مُخْدَمٍ » : n° 1663 */
+                { id: "zak-01-05-29b", titre: "Ou une somme que l'on nous doit, si l'on espère être payé", titre_ar: "أَوْ عَدَدُ دَيْنٍ حَلَّ أَوْ قِيمَةُ مَرْجُوٍّ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 484 */
+                { id: "zak-01-05-29c", titre: "Ou un objet que l'on possède depuis une année et que l'on vendrait en cas de faillite", titre_ar: "أَوْ عَرْضٌ حَلَّ حَوْلُهُ إنْ بِيعَ وَقُوِّمَ وَقْتَ الْوُجُوبِ عَلَى مُفْلِسٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 484 */
+                { id: "zak-01-05-29d", titre: "Mais non un esclave en fuite (droit ancien), ni une dette que l'on n'espère plus", titre_ar: "لَا آبِقٌ وَإِنْ رُجِيَ أَوْ دَيْنٌ لَمْ يُرْجَ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 484 */
+                { id: "zak-01-05-29e", titre: "On vient de lui effacer sa dette, ou de lui offrir de quoi la couvrir : rien n'est dû avant une année", titre_ar: "وَإِنْ وُهِبَ الدَّيْنُ أَوْ مَا يُجْعَلُ فِيهِ وَلَمْ يَحِلَّ حَوْلُهُ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 484 */
+                { id: "zak-01-05-30", titre: "Un salarié payé d'avance pour trois ans : rien n'est dû à la fin de la première année", titre_ar: "أَوْ مَرَّ لِكَمُؤَجِّرِ نَفْسِهِ بِسِتِّينَ دِينَارًا ثَلَاثَ سِنِينَ حَوْلٌ فَلَا زَكَاةَ" }, /* t. 2, p. 331 ; « ص » : « أَوْ لِكَمُؤَجِّرٍ » (n° 1664) */
+                { id: "zak-01-05-30b", titre: "Cent dinars de dette et deux fois cent dinars, à des dates différentes : on paie sur les premiers", titre_ar: "أَوْ مَدِينِ مِائَةٍ لَهُ مِائَةٌ مُحَرَّمِيَّةٌ وَمِائَةٌ رَجَبِيَّةٌ يُزَكِّي الْأُولَى" }, /* sans « ص » ; al-Dardīr, t. 1, p. 485 ; toutes les éditions : « مَحْرَمِيَّةٌ » (n° 1665) */
+                { id: "zak-01-05-31", titre: "L'argent légué à une fondation pour être prêté est soumis à la zakât", titre_ar: "وَزُكِّيَتْ عَيْنٌ وُقِفَتْ لِلسَّلَفِ" }, /* t. 2, p. 331 */
+                { id: "zak-01-05-32", titre: "De même pour les cultures et les bêtes d'une fondation, ou les petits de ces bêtes", titre_ar: "كَنَبَاتٍ وَحَيَوَانٍ أَوْ نَسْلِهِ" }, /* t. 2, p. 332 */
+                { id: "zak-01-05-33", titre: "Au profit de mosquées ou de gens non nommés, ou même de personnes nommées, si le fondateur s'en occupe", titre_ar: "عَلَى مَسَاجِدَ أَوْ غَيْرِ مُعَيَّنِينَ كَعَلَيْهِمْ إنْ تَوَلَّى الْمَالِكُ تَفْرِقَتَهُ" }, /* t. 2, p. 332 */
+                { id: "zak-01-05-33b", titre: "Sinon, seulement si la part de chacun atteint le minimum, selon Khalīl", titre_ar: "وَإِلَّا إنْ حَصَلَ لِكُلٍّ نِصَابٌ" }, /* t. 2, p. 332 ; fin du même lemme ; al-Dardīr : faible, on compte le tout */
+                { id: "zak-01-05-33c", titre: "« Les enfants d'untel » : personnes nommées ou non ? Deux avis", titre_ar: "وَفِي إلْحَاقِ وَلَدِ فُلَانٍ بِالْمُعَيَّنِينَ أَوْ غَيْرِهِمْ قَوْلَانِ" } /* sans « ص » ; al-Dardīr, t. 1, p. 486 */
+              ]
             },
             /* zak-01-06 — t. 2, p. 334–342 (569/884–892) — 19 lemmes ; al-Dardīr, t. 1, p. 486–492 (21604/485–491) ; premier segment : « وَإِنَّمَا يُزَكَّى مَعْدِنُ عَيْنٍ » ; masāʾil à relever */
             {
