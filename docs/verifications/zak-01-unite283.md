@@ -32,8 +32,8 @@ Chaque `titre_ar` a été cherché, sans voyelles ni espaces, dans les textes :
 | ʿUlaysh (matn seul) | 55 | 06, 21 (n° 1666) ; 13 (n° 1659) |
 | Mukhtaṣar seul | 53 | 10, 10d, 33c (n° 1667) ; 13 (n° 1659) ; 14 (n° 1660) |
 | al-Kharashī (« ص ») | 45 | matn abrégé ou coupé par le commentaire ; 09 (n° 1657) ; 23, mots dans un autre ordre |
-| al-Mawwāq | 43 | 19 à 22b dans une parenthèse coupée par la page ; 30b (« وَمَدِينُ ») ; 09, 10d, 10e, 13, 14, 25b, 25c, 26, 29, 33 altérés ou différents |
-| « ص » de Mawāhib | 18 | le « ص » ne cite souvent qu'une partie du segment ; 24 segments sans « ص » |
+| al-Mawwāq | 43 | 20 à 22b dans une parenthèse coupée par la page ; 30b (« وَمَدِينُ ») ; 09, 10d, 10e, 13, 14, 25b, 25c, 26, 29, 33 altérés ou différents |
+| « ص » de Mawāhib | 17 | le « ص » ne cite souvent qu'une partie du segment ; 24 segments sans « ص » |
 
 Chaque titre est présent en entier dans un texte au moins. Chaque titre français a été rédigé d'après le commentaire d'al-Dardīr. Ce contrôle ne porte pas sur les voyelles ; elles ont été comparées à la lecture.
 
