@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 7 — v1.0
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 7 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-05 (les marchandises, l'argent confié, les biens légués, l'effet des dettes).
    v1.0 : unité 285 — zak-01-05-05b à -09b, l'objet détruit, les deux marchands, les dettes des clients, le stock (Mawāhib, t. 2,
           p. 321–323 ; al-Dardīr / al-Dasūqī, t. 1, p. 473–475) (2026-12-26) ; n° 1680 à 1686 ; témoins : al-Kharashī et al-ʿAdawī
-          (91/550–551), al-Mawwāq (21611/901–905), ʿUlaysh (21614/582–583). */
+          (91/550–551), al-Mawwāq (21611/901–905), ʿUlaysh (21614/582–583).
+   v1.1 : unité 286 — zak-01-05-10 à -12, le prêt, la date annuelle, le changement d'intention, les outils (Mawāhib, t. 2,
+          p. 323–325 ; al-Dardīr / al-Dasūqī, t. 1, p. 475–477) (2026-12-26) ; n° 1687 à 1692 ; témoins : al-Kharashī et al-ʿAdawī
+          (91/551–553), al-Mawwāq (21611/905–907), ʿUlaysh (21614/583–586). */
 App.data.ajouterFiches([
   /* Unité 285 — zak-01-05-05b à -09b : l'objet détruit, les deux marchands, les dettes des clients, le stock */
   {
@@ -358,6 +361,403 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr, t. 1, p. 475 (Shamela 21604, page 474) ; témoins : al-Kharashī et al-ʿAdawī (91/551) ; al-Mawwāq (21611/904–905) ; ʿUlaysh (21614/583)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-285 */
+  /* Unité 286 — zak-01-05-10 à -12 : le prêt, la date annuelle, l'écart après l'estimation, le changement d'intention, les outils */
+  {
+    id: "zak-01-05-10",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 10,
+    titre: "Ni l'argent qu'il a prêté ; selon une autre lecture, il l'estime aussi",
+    titre_ar: "أَوْ كَانَ قَرْضًا وَتُؤُوِّلَتْ أَيْضًا بِتَقْوِيمِ الْقَرْضِ",
+    objectif: "Savoir si le boutiquier compte l'argent qu'il a prêté.",
+    matn: "أَوْ كَانَ قَرْضًا وَتُؤُوِّلَتْ أَيْضًا بِتَقْوِيمِ الْقَرْضِ",
+    regle_pratique: "Tu tiens boutique et tu as prêté de l'argent à quelqu'un. Tu ne comptes pas ce prêt à ta date annuelle, même si l'emprunteur a de quoi payer. Quand il te rend l'argent, tu donnes la zakât dessus pour une seule année.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Si tu as tardé exprès à reprendre ton argent pour fuir la zakât, tu la dois pour chaque année."
+    },
+    explication: "Un client te doit dix dinars, un ami t'en doit dix autres. Tu comptes les premiers (fiche 07b), mais pas les seconds. Pourquoi ? Les dix du client viennent d'une vente : ils travaillent encore pour ta boutique. Les dix de l'ami sont un قَرْض (qard), un prêt. Il te rendra dix, et rien de plus. Cet argent a quitté le commerce et ne peut plus grandir. Il suit donc la règle commune du prêt : une année, une fois remboursé. Khalīl cite aussi une autre lecture de la Mudawwana. Elle parle de « ce qu'on lui doit », sans distinguer. Certains en ont conclu que le marchand estime même ses prêts. Al-Dardīr juge cette lecture faible.",
+    aqwal: [
+      { auteur: "Première lecture : al-Bājī", avis: "Le marchand n'estime que les dettes nées du commerce, et non le prêt.", statut: "mashhur" },
+      { auteur: "Seconde lecture : ʿIyāḍ et Ibn Rushd", avis: "Il estime aussi le prêt, car la Mudawwana parle des dettes en général.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَا يُقَوِّمُهُ لِعَدَمِ النَّمَاءِ فِيهِ فَهُوَ خَارِجٌ عَنْ حُكْمِ التِّجَارَةِ » (al-Dardīr) ; il dit de l'autre lecture : « وَهُوَ ضَعِيفٌ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le marchand qui tarde à reprendre son prêt pour fuir la zakât la donne pour chaque année, sans divergence (ʿAbd al-Ḥaqq, par at-Tawḍīḥ et al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Al-Bājī dit que personne ne conteste la première lecture. Pourtant, Ibn Rushd trouve que le sens apparent de la Mudawwana est l'autre ; al-Dasūqī et ʿUlaysh le reconnaissent aussi."
+    ],
+    exemple: "Karim tient une quincaillerie. Il a prêté dix dinars à son frère. Pendant trois ans, à sa date, il compte sa caisse, son stock et les achats à crédit de ses clients, mais pas ces dix dinars. Son frère les rend. Karim donne la zakât dessus pour une seule année, avec le reste de ses biens.",
+    erreurs_frequentes: [
+      "Traiter le prêt à un ami comme l'achat à crédit d'un client.",
+      "Oublier la zakât de l'année où l'argent revient.",
+      "Laisser traîner un prêt pour échapper à la zakât."
+    ],
+    termes: [
+      { ar: "قَرْض", translit: "qard", def: "Prêt : remettre une chose à quelqu'un, à charge d'en rendre l'équivalent." },
+      { ar: "مُدِير", translit: "moudîr", def: "Commerçant qui vend et rachète sans cesse, sans attendre que les prix montent." }
+    ],
+    quiz: [
+      { q: "Pourquoi le boutiquier ne compte-t-il pas un prêt fait à un ami ?", choix: ["L'ami pourrait refuser", "Cet argent n'est plus dans le commerce", "La somme est trop petite", "Un prêt n'est pas de l'argent"], bonne: 1, explication: "« لِأَنَّهُ لَيْسَ مِنْ مَالِ الْإِدَارَةِ » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "L'ami rend l'argent après quatre ans. Combien d'années de zakât ?", choix: ["Quatre", "Trois", "Aucune", "Une"], bonne: 3, explication: "« فَإِنْ قَبَضَهُ زَكَّاهُ لِعَامٍ وَاحِدٍ » (al-Dardīr)." },
+      { q: "Que dit al-Dardīr de la lecture qui fait estimer le prêt ?", choix: ["Elle est faible", "Elle est la meilleure", "Elle fait l'unanimité", "Elle ne concerne que les bijoux"], bonne: 0, explication: "« وَهُوَ ضَعِيفٌ » (al-Dardīr)." },
+      { q: "Mise en situation : tu tiens boutique. Ton cousin veut te rendre ton prêt depuis trois ans. Tu lui dis d'attendre, pour ne pas donner la zakât. Que dois-tu quand tu reprends l'argent ?", choix: ["Rien", "La zakât d'une année", "La zakât de chaque année passée", "La moitié de la somme"], bonne: 2, explication: "« فَإِنَّهُ يُزَكِّيهِ لِكُلِّ … سَنَةٍ اتِّفَاقًا » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "323-324" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « أَوْ كَانَ قَرْضًا ».",
+      "« Mashhūr » pour la première lecture vient d'al-Kharashī : « وَكَذَلِكَ عَلَى الْمَشْهُورِ إذَا كَانَ قَرْضًا ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 475 (Shamela 21604, page 474) ; témoins : al-Kharashī et al-ʿAdawī (91/551) ; al-Mawwāq (21611/905) ; ʿUlaysh (21614/583–584)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-10b",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 10,
+    titre: "Sa date : celle de son argent de départ, ou une date au milieu ? Deux lectures",
+    titre_ar: "وَهَلْ حَوْلُهُ لِلْأَصْلِ أَوْ وَسَطٍ مِنْهُ وَمِنْ الْإِدَارَةِ تَأْوِيلَانِ",
+    objectif: "Savoir à quelle date le boutiquier fait son compte annuel.",
+    matn: "وَهَلْ حَوْلُهُ لِلْأَصْلِ أَوْ وَسَطٍ مِنْهُ وَمِنْ الْإِدَارَةِ تَأْوِيلَانِ",
+    regle_pratique: "Tu ouvres une boutique avec de l'argent que tu avais déjà depuis quelques mois. Ta date annuelle est celle de cet argent, et non celle de l'ouverture : le jour où tu l'as reçu, ou celui où tu as donné la zakât dessus.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Prends l'exemple d'al-Dardīr. Un homme reçoit une somme qui atteint le minimum en mouharram. En rajab, il ouvre boutique avec elle. Quand fera-t-il son compte ? Première lecture de la Mudawwana : en mouharram, car l'argent a commencé son année ce mois-là. Changer de métier ne remet pas l'année à zéro. Seconde lecture : en rabiʿ ath-thânî, à mi-chemin. Al-Lakhmī l'explique par un partage. Compter dès mouharram serait dur pour le marchand, dont l'argent est devenu étoffes. Attendre rajab serait dur pour les pauvres. On coupe donc en deux. Al-Dardīr préfère la première lecture : elle est plus proche de la règle générale et plus prudente.",
+    aqwal: [
+      { auteur: "Mālik ; lecture d'al-Bājī, préférée par Ibn Yūnus", avis: "L'année du marchand est celle de son argent de départ.", statut: "rajih" },
+      { auteur: "Lecture d'al-Lakhmī", avis: "On prend une date au milieu, entre celle de l'argent et celle de l'ouverture.", statut: "qawl" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Une nouvelle année commence le jour où l'on ouvre boutique.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَالْأَوَّلُ أَوْفَقُ بِظَاهِرِ الشَّرْعِ وَأَسْلَمُ لِلدِّينِ وَالْعِرْضِ فَيَنْبَغِي الِاعْتِمَادُ عَلَيْهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "L'argent que le marchand a en caisse, s'il atteint le minimum : pour plusieurs commentateurs, il suit toujours la date de départ, et la divergence ne vise que le stock. Ar-Rammāṣī répond qu'elle vise tout ce que compte le marchand (al-Dasūqī).",
+      "Al-Māzarī trouve que la seconde lecture est le sens apparent des transmissions (al-Dasūqī, ʿUlaysh)."
+    ],
+    exemple: "Sofiane reçoit trente dinars en mouharram. Six mois plus tard, en rajab, il achète un fonds d'épicerie. Il garde mouharram comme date. Au mouharram suivant, il compte sa caisse, son stock et les dettes de ses clients. Il n'attend pas rajab.",
+    erreurs_frequentes: [
+      "Faire partir l'année du jour où l'on ouvre boutique, alors que l'on avait l'argent avant.",
+      "Changer de date d'une année à l'autre."
+    ],
+    termes: [
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." },
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." }
+    ],
+    quiz: [
+      { q: "Tu reçois ton argent en safar et tu ouvres boutique en chaʿban. Quelle est ta date, selon l'avis retenu ?", choix: ["Safar", "Chaʿban", "Le premier mouharram", "Ramadan"], bonne: 0, explication: "« أَيْ ابْتِدَاءُ حَوْلِهِ مِنْ يَوْمِ مَلَكَ الْأَصْلَ أَوْ زَكَّاهُ » (al-Dardīr)." },
+      { q: "Que propose la seconde lecture ?", choix: ["La date de l'ouverture", "La date de la première vente", "Une date à mi-chemin", "N'importe quelle date"], bonne: 2, explication: "« وَعَلَى الثَّانِي يَكُونُ حَوْلُهُ ابْتِدَاءَ رَبِيعٍ الثَّانِي » (al-Dardīr), entre mouharram et rajab." },
+      { q: "Et si tu ouvres boutique le mois même où tu reçois l'argent ?", choix: ["Il n'y a pas de date", "Il faut attendre deux ans", "Les savants divergent", "Tout le monde est d'accord : c'est ce mois"], bonne: 3, explication: "« فَحَوْلُهُ الَّذِي يُقَوِّمُ فِيهِ وَيُزَكِّي الشَّهْرَ الَّذِي مَلَكَ فِيهِ الْأَصْلَ اتِّفَاقًا » (al-Dasūqī)." },
+      { q: "Mise en situation : tu donnes la zakât sur ton épargne chaque ramadan. En mouharram, tu emploies cette épargne à ouvrir une librairie. Quand fais-tu ton premier compte ?", choix: ["En mouharram suivant", "En ramadan suivant", "Dès l'ouverture", "Deux ans plus tard"], bonne: 1, explication: "« هُوَ رَأْسُ الْحَوْلِ مِنْ يَوْمِ زَكَّى الْمَالَ قَبْلَ أَنْ يُدِيرَهُ » (al-Bājī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "323-324" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb à cet endroit ; la fiche suit al-Dardīr. Les pages indiquées sont celles des segments voisins.",
+      "Texte : ʿUlaysh (21614/584) porte « إنْ مَلَكَ نِصَابًا أَوْ زَكَاةً » ; lire « أَوْ زَكَّاهُ », « ou en a donné la zakât », comme al-Dardīr (n° 1692).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 475 (Shamela 21604, page 474) ; témoins : al-Kharashī (91/551–552) ; al-Mawwāq (21611/905–906) ; ʿUlaysh (21614/584)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-10c",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 10,
+    titre: "Vendre plus cher que l'estimation ne change rien, sauf pour un bijou dont on avait mal estimé le poids",
+    titre_ar: "ثُمَّ زِيَادَتُهُ مُلْغَاةٌ بِخِلَافِ حُلِيِّ التَّحَرِّي",
+    objectif: "Savoir s'il faut corriger la zakât quand la vente rapporte plus que prévu.",
+    matn: "ثُمَّ زِيَادَتُهُ مُلْغَاةٌ بِخِلَافِ حُلِيِّ التَّحَرِّي",
+    regle_pratique: "Tu as estimé ton stock et donné la zakât. Puis tu le vends plus cher : tu ne dois rien de plus. Mais si tu découvres que tu t'étais vraiment trompé, tu donnes sur la différence. C'est le cas d'un bijou serti dont tu avais mal deviné le poids.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Sur la différence due à une erreur certaine, la zakât reste à donner."
+    },
+    explication: "Tu avais estimé tes étoffes à quarante dinars, et tu as donné un dinar. Un mois après, un client les prend toutes pour cinquante. T'étais-tu trompé ? On n'en sait rien. Les prix ont pu monter, ou ce client en avait très envie. L'estimation était bonne le jour où tu l'as faite, et l'affaire est close. Le bijou serti est différent. Tu ne pouvais pas retirer les pierres ; tu as donc évalué le poids de l'or, sept dinars. Plus tard, on retire les pierres : il y en a neuf. L'or n'a pas grandi entre-temps. Tu t'étais trompé, et cela se voit. Tu donnes sur les deux dinars oubliés.",
+    aqwal: [
+      { auteur: "Abū ʿImrān (par al-Mawwāq)", avis: "Le surplus de prix est un gain nouveau, venu après un compte terminé. Le bijou ressemble à l'homme qui croyait avoir cent et qui découvre qu'il a deux cents.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَا زَكَاةَ فِي هَذِهِ الزِّيَادَةِ » et « فَلِذَا لَوْ تَحَقَّقَ الْخَطَأُ لَمْ تُلْغَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Meriem estime sa vaisselle à soixante dinars et donne un dinar et demi. Trois mois après, la mode change, et elle vend le tout soixante-dix. Elle ne donne rien sur les dix de plus. L'an prochain, à sa date, elle comptera l'argent qui lui reste, comme d'habitude.",
+    erreurs_frequentes: [
+      "Refaire le calcul de l'année passée après chaque bonne vente.",
+      "Garder pour soi une erreur que l'on a clairement découverte."
+    ],
+    termes: [
+      { ar: "تَحَرٍّ", translit: "taharrin", def: "Estimation : chercher le plus probable quand on ne peut pas être sûr." },
+      { ar: "تَرْصِيع", translit: "tarsîʿ", def: "Sertissage : fixer des pierres sur un bijou." }
+    ],
+    quiz: [
+      { q: "Tu avais estimé un lot à dix dinars. Tu le vends treize. Que dois-tu sur les trois de plus ?", choix: ["La zakât aussitôt", "La moitié", "Un dinar", "Rien"], bonne: 3, explication: "« لِاحْتِمَالِ ارْتِفَاعِ سُوقٍ أَوْ رَغْبَةِ مُشْتَرٍ » (al-Dardīr)." },
+      { q: "Pourquoi le bijou serti suit-il une autre règle ?", choix: ["L'erreur y est certaine", "Il coûte plus cher", "Il est porté", "Il est rare"], bonne: 0, explication: "« فَإِنَّ الزِّيَادَةَ تُزَكَّى لِظُهُورِ الْخَطَأِ قَطْعًا » (al-Kharashī)." },
+      { q: "À quoi Abū ʿImrān compare-t-il ce bijou mal évalué ?", choix: ["À un cadeau", "À une récolte", "À celui qui se trompe en comptant son argent", "À un prêt"], bonne: 2, explication: "« لِأَنَّهُ كَمَنْ ظَنَّ أَنَّ مَالَهُ مِائَةً فَإِذَا هُوَ مِائَتَانِ » (Abū ʿImrān, par al-Mawwāq)." },
+      { q: "Mise en situation : en faisant ton compte, tu avais oublié une étagère entière, qui valait douze dinars. Tu t'en aperçois le lendemain. Que fais-tu ?", choix: ["Rien, le compte est clos", "Tu donnes la zakât sur ces douze dinars", "Tu attends l'an prochain", "Tu doubles ta zakât"], bonne: 1, explication: "L'erreur est certaine : « فَإِنْ تَحَقَّقَ خَطَؤُهُ فِي تَقْوِيمِهَا فَلَا تُلْغَى وَتَجِبُ زَكَاتُهَا » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "323-324" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb à cet endroit ; la fiche suit al-Dardīr. Les pages indiquées sont celles des segments voisins.",
+      "L'étagère oubliée est un exemple de notre part, tiré de la règle sur l'erreur certaine.",
+      "Pour le bijou serti dont on évalue le poids, voir zak-01-03-23.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 475 (Shamela 21604, page 474) ; témoins : al-Kharashī et al-ʿAdawī (91/552) ; al-Mawwāq (21611/906) ; ʿUlaysh (21614/584)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-10d",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 10,
+    titre: "Le blé, la marchandise reprise à un acheteur en faillite et l'esclave qui n'a pu racheter sa liberté (droit ancien) restent des marchandises",
+    titre_ar: "وَالْقَمْحُ وَالْمُرْتَجَعُ مِنْ مُفْلِسٍ وَالْمُكَاتَبُ يَعْجِزُ كَغَيْرِهِ",
+    objectif: "Savoir ce que devient une marchandise vendue, puis revenue chez le marchand.",
+    matn: "وَالْقَمْحُ وَالْمُرْتَجَعُ مِنْ مُفْلِسٍ وَالْمُكَاتَبُ يَعْجِزُ كَغَيْرِهِ",
+    regle_pratique: "Tu vends une marchandise à crédit, l'acheteur fait faillite et tu la reprends : elle est de nouveau dans ton stock, sans que tu aies à le décider. Le blé que tu as à vendre se compte aussi dans le stock, sauf l'année où tu donnes la zakât sur le grain lui-même.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Khalīl réunit trois choses dont on pourrait douter. La première est le blé. Il doit parfois le dixième, comme récolte. Cette année-là, on ne l'estime pas. Mais s'il est trop peu pour devoir le dixième, ou s'il date d'une récolte déjà payée, il compte comme le reste du stock. La deuxième est l'objet repris à un acheteur en faillite, فَلَس (falas). La vente est défaite, et l'objet redevient ce qu'il était. Une marchandise le reste tant que l'on n'a pas voulu la garder pour soi. La troisième relève du droit ancien : l'esclave acheté pour être revendu, qui n'avait pu payer sa liberté. Même raison : il n'était pas devenu un nouveau bien.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Dasūqī, ʿUlaysh)", avis: "Reprendre l'objet défait la vente ; il redevient une marchandise sans nouvelle intention.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution", avis: "C'est comme une nouvelle vente ; si l'on n'a rien décidé, l'objet est pris pour un bien personnel.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَا يَحْتَاجُ وَاحِدٌ مِنْ هَذِهِ الثَّلَاثَةِ إلَى تَجْدِيدِ نِيَّةِ تِجَارَةٍ ثَانِيًا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Certaines copies portent « l'annulation » au lieu de « le blé » : il s'agit alors de l'objet dont la vente a été annulée, par exemple pour un défaut. La règle est la même (al-Dardīr, ʿUlaysh).",
+      "Attention à une autre façon de reprendre l'objet : l'acheteur et toi décidez ensemble de revenir sur la vente, إِقَالَة (iqâla), ou il te l'offre. L'objet est alors un bien personnel, tant que tu ne veux pas le revendre (al-Dardīr)."
+    ],
+    exemple: "Hamid vend à crédit dix lampes à un hôtelier. Quatre mois après, l'hôtelier fait faillite, et Hamid reprend ses lampes. À sa date, il les compte dans son stock avec les autres. Le même jour, il compte aussi quelques sacs de blé achetés pour être revendus.",
+    erreurs_frequentes: [
+      "Croire qu'un objet repris à un client est un bien personnel.",
+      "Donner la même année le dixième d'une récolte et un quarantième de sa valeur."
+    ],
+    termes: [
+      { ar: "فَلَس", translit: "falas", def: "La faillite : l'acheteur ne peut pas payer ce qu'il doit." },
+      { ar: "إِقَالَة", translit: "iqâla", def: "Annulation amiable : le vendeur reprend le bien et rend le prix." },
+      { ar: "مُكَاتَب", translit: "moukâtab", def: "Esclave qui avait convenu avec son maître de racheter sa liberté par versements." }
+    ],
+    quiz: [
+      { q: "Un client en faillite te rend ta marchandise. Que devient-elle ?", choix: ["Un bien personnel", "Un cadeau", "Une marchandise, comme avant", "Une dette"], bonne: 2, explication: "« وَتَرْجِعُ لِمَا كَانَتْ عَلَيْهِ قَبْلَ الْبَيْعِ مِنْ إدَارَةٍ، أَوْ احْتِكَارٍ » (al-Kharashī)." },
+      { q: "Le client n'est pas en faillite, mais regrette son achat. Vous annulez la vente d'un commun accord. Que devient l'objet ?", choix: ["Une marchandise, d'office", "Une aumône", "La propriété des deux", "Un bien personnel, sauf si tu veux le revendre"], bonne: 3, explication: "« بِخِلَافِ رُجُوعِهَا إلَيْهِ بِإِقَالَةٍ » (al-Dardīr)." },
+      { q: "Quand n'estime-t-on pas son blé ?", choix: ["Quand il est vieux", "L'année où l'on donne la zakât sur le grain", "Quand il est cher", "Jamais, on l'estime toujours"], bonne: 1, explication: "« فَيُزَكِّي عَيْنُهُ وَلَا يُقَوَّمُ » (al-Dardīr)." },
+      { q: "Mise en situation : tu as récolté du blé et donné le dixième l'an dernier. Il t'en reste, à vendre dans ta boutique. Ta date arrive, plus d'un an après avoir donné le dixième. Que fais-tu ?", choix: ["Tu l'estimes avec le stock", "Tu donnes encore le dixième", "Tu l'oublies", "Tu attends de l'avoir vendu"], bonne: 0, explication: "« أَوْ كَانَ فِي غَيْرِ الْعَامِ الَّذِي زُكِّيَتْ عَيْنُهُ فِيهِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "323-324" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb à cet endroit ; la fiche suit al-Dardīr. Les pages indiquées sont celles des segments voisins.",
+      "L'esclavage n'existe plus en droit : ce troisième cas n'est cité que pour comprendre le texte.",
+      "Le texte d'al-Mawwāq est altéré ici (n° 1658).",
+      "Texte : al-Dasūqī (21604/475) porte « إلَّا بِنِيَّةِ الْقِيمَةِ », « la valeur » ; lire « إلَّا بِنِيَّةِ الْقِنْيَةِ », « l'usage personnel », comme al-Kharashī (n° 1687).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 475–476 (Shamela 21604, pages 474–475) ; témoins : al-Kharashī et al-ʿAdawī (91/552) ; al-Mawwāq (21611/906) ; ʿUlaysh (21614/584–585)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-10e",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 10,
+    titre: "L'intention suffit pour garder une marchandise pour soi, mais non pour changer un bien personnel en marchandise",
+    titre_ar: "وَانْتَقَلَ الْمُدَارُ لِلِاحْتِكَارِ وَهُمَا لِلْقِنْيَةِ بِالنِّيَّةِ لَا الْعَكْسُ وَلَوْ كَانَ أَوَّلًا لِلتِّجَارَةِ",
+    objectif: "Savoir ce qui se passe quand on change d'avis sur un objet.",
+    matn: "وَانْتَقَلَ الْمُدَارُ لِلِاحْتِكَارِ وَهُمَا لِلْقِنْيَةِ بِالنِّيَّةِ لَا الْعَكْسُ وَلَوْ كَانَ أَوَّلًا لِلتِّجَارَةِ",
+    regle_pratique: "Tu décides de garder pour toi une marchandise de ta boutique : ta décision suffit, elle sort du commerce. L'inverse n'est pas vrai. Vouloir revendre un objet qui te servait n'en fait pas une marchandise : tu ne dois rien avant de l'avoir vendu, puis tu attends un an.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Un changement décidé pour fuir la zakât ne la supprime pas, quand on passe de la boutique à l'attente d'un bon prix (al-Dasūqī)."
+    },
+    explication: "Imagine une pente. En bas, l'objet qui sert : c'est l'état normal des choses. Au milieu, l'objet que l'on garde en attendant un bon prix. En haut, l'objet que l'on vend au fil des jours. L'intention est une cause légère : elle peut faire descendre, mais elle ne fait pas remonter. Tu retires une lampe de ta boutique pour la garder jusqu'à la hausse : elle descend d'un cran. Tu la poses dans ton salon : elle descend tout en bas. Mais tu ne peux pas la faire remonter par une simple décision, même si elle venait de la boutique.",
+    aqwal: [
+      { auteur: "Mālik et Ibn al-Qāsim", avis: "L'objet que l'on a gardé pour soi ne redevient pas une marchandise par l'intention, même s'il l'avait été.", statut: "mashhur" },
+      { auteur: "Ashhab", avis: "S'il avait été acheté pour le commerce, l'intention suffit à l'y ramener.", statut: "qawl" },
+      { auteur: "Transmission d'Ibn al-Jallāb (par al-Dasūqī)", avis: "Même garder une marchandise pour soi ne suffit pas à la sortir du commerce : on donne la zakât.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « لِأَنَّ النِّيَّةَ سَبَبٌ ضَعِيفٌ تَنْقُلُ إلَى الْأَصْلِ وَلَا تَنْقُلُ عَنْهُ وَالْأَصْلُ فِي الْعُرُوضِ الْقِنْيَةُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Passer de l'attente d'un bon prix à la vente au fil des jours : l'intention ne suffit pas, c'est l'avis le plus fort (al-Dasūqī, al-ʿAdawī). Ash-Shāmil dit le contraire.",
+      "Un marchand décide, un mois avant sa date, d'attendre la hausse. Ibn al-Qāsim l'accepte. On ne le soupçonne pas de fuir la zakât sur une simple impression ; il faut qu'il l'avoue (al-Dasūqī)."
+    ],
+    exemple: "Anis vend des tapis. Il en choisit un pour son salon : à sa date, il ne le compte pas. Deux ans plus tard, il déménage et veut le vendre. Le tapis ne revient pas dans le stock pour autant. Il le vend vingt-cinq dinars. Cette somme commence alors son année.",
+    erreurs_frequentes: [
+      "Compter dans son stock un objet de la maison que l'on songe à vendre.",
+      "Déclarer que l'on garde tout pour soi la veille de sa date, puis reprendre le commerce le lendemain."
+    ],
+    termes: [
+      { ar: "قِنْيَة", translit: "qinya", def: "Ce que l'on garde pour son usage, sans vouloir le revendre." }
+    ],
+    quiz: [
+      { q: "Tu décides de vendre l'armoire de ta chambre. Devient-elle une marchandise ?", choix: ["Oui, aussitôt", "Non", "Oui, après un mois", "Oui, si elle est chère"], bonne: 1, explication: "« وَالْمُقْتَنَى لَا يَنْتَقِلُ لِوَاحِدٍ مِنْهُمَا بِالنِّيَّةِ » (al-Dardīr)." },
+      { q: "Tu prends une étoffe de ta boutique pour t'en faire un habit. Que faut-il pour qu'elle sorte du commerce ?", choix: ["Un an d'attente", "L'accord d'un juge", "Ta seule décision", "La payer deux fois"], bonne: 2, explication: "« ثُمَّ نَوَى بِهِ الْقِنْيَةَ فَإِنَّ ذَلِكَ يَنْتَقِلُ إلَيْهَا عَلَى الْمَشْهُورِ » (al-Dasūqī)." },
+      { q: "Pourquoi l'intention agit-elle dans un sens et non dans l'autre ?", choix: ["Un objet est d'abord fait pour servir", "La vente est interdite", "L'objet perd sa valeur", "Le marchand est seul juge"], bonne: 0, explication: "« وَالْأَصْلُ فِي الْعُرُوضِ الْقِنْيَةُ » (al-Dardīr) : l'intention ramène à cet état, et n'en fait pas sortir." },
+      { q: "Mise en situation : tu avais gardé pour toi un vase de ta boutique. Tu changes d'avis et le remets en vente ; il est encore là à ta date. Que fais-tu, selon l'avis retenu ?", choix: ["Tu l'estimes avec le stock", "Tu donnes la zakât de deux ans", "Tu le donnes aux pauvres", "Tu ne le comptes pas"], bonne: 3, explication: "« فَلَا يَنْتَقِلُ عَنْهَا إلَى التِّجَارَةِ ثَانِيًا بِالنِّيَّةِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "323-324" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb à cet endroit ; la fiche suit al-Dardīr. Les pages indiquées sont celles des segments voisins.",
+      "La pente est une image de notre part.",
+      "Garder tout pour soi afin de fuir la zakât : al-Dasūqī, d'après al-ʿAdawī, se demande si l'exception vaut aussi dans ce cas, sans trancher.",
+      "Texte : al-Mawwāq (21611/906) porte « لَوْ نَوَى حَرَكَتَهُ », « son mouvement » ; lire « حُكْرَتَهُ », « le garder pour la hausse », comme le cite al-Dasūqī (n° 1689).",
+      "Texte : ʿUlaysh (21614/585) porte « لِلْإِرَادَةِ », « la volonté » ; lire « لِلْإِدَارَةِ », « la vente au fil des jours » (n° 1688).",
+      "Texte : à la même page, « بِالْمُحْتَكَرِ صِحَّتُهَا فِيهَا » : il manque une négation, comme le montre al-Dardīr : « لِعَدَمِ صِحَّتِهَا » (n° 1690).",
+      "Texte : ʿUlaysh (21614/586) porte « إنْ كَانَ أَوَّلًا لِلتَّاجِرِ », « au marchand » ; lire « لِلتِّجَارَةِ », « pour le commerce » (n° 1691).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 476 (Shamela 21604, page 475) ; témoins : al-Kharashī et al-ʿAdawī (91/552) ; al-Mawwāq (21611/906) ; ʿUlaysh (21614/585–586)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-10f",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 10,
+    titre: "Celui qui pratique les deux commerces à la fois",
+    titre_ar: "وَإِنْ اجْتَمَعَ إدَارَةٌ وَاحْتِكَارٌ وَتَسَاوَيَا أَوْ احْتَكَرَ الْأَكْثَرَ فَكُلٌّ عَلَى حُكْمِهِ وَإِلَّا فَالْجَمِيعُ لِلْإِدَارَةِ",
+    objectif: "Savoir compter quand on tient boutique et que l'on garde aussi des biens en attendant la hausse.",
+    matn: "وَإِنْ اجْتَمَعَ إدَارَةٌ وَاحْتِكَارٌ وَتَسَاوَيَا أَوْ احْتَكَرَ الْأَكْثَرَ فَكُلٌّ عَلَى حُكْمِهِ وَإِلَّا فَالْجَمِيعُ لِلْإِدَارَةِ",
+    regle_pratique: "Tu tiens boutique, et tu gardes d'autres marchandises en attendant un bon prix. Compare leurs valeurs. Si ta boutique vaut plus, tu estimes tout chaque année. Si elle vaut autant ou moins, chaque part garde sa règle : la boutique chaque année, le reste à la vente.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Un même homme peut faire les deux métiers : une épicerie au rez-de-chaussée, et un terrain acheté pour le revendre dans cinq ans. Quelle règle suivre ? Selon l'avis répandu, on compare. Le terrain vaut autant que l'épicerie, ou davantage : chacun suit sa voie. L'épicerie est comptée chaque année ; le terrain attend la vente. L'épicerie vaut plus que le terrain : elle l'entraîne avec elle. On estime les deux chaque année. Al-ʿAdawī propose une raison : on aurait eu égard à l'intérêt des pauvres. Et si c'est le terrain qui vaut le plus, il n'entraîne pas l'épicerie. Le grand entraîne donc le petit dans un seul sens.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim et ʿĪsā ibn Dīnār", avis: "Si la boutique est la plus grande part, tout suit sa règle ; sinon, chaque part suit la sienne.", statut: "mashhur" },
+      { auteur: "Ibn al-Mājishūn", avis: "La petite part suit toujours la grande.", statut: "qawl" },
+      { auteur: "Ibn al-Mājishūn (autre avis) et Muṭarrif", avis: "Chaque part suit toujours sa propre règle.", statut: "qawl" },
+      { auteur: "Ibn Lubāba, d'après la Mudawwana", avis: "Tout suit toujours la règle de la boutique.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « (وَإِلَّا) إنْ أَدَارَ الْأَكْثَرَ (فَالْجَمِيعُ لِلْإِدَارَةِ) وَيَبْطُلُ حُكْمُ الِاحْتِكَارِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Pour deux parts égales, al-Dasūqī dit que tous sont d'accord : chacune garde sa règle. Il cite pourtant Ibn Lubāba, qui fait tout suivre à la boutique, même dans ce cas.",
+      "Ibn Rushd trouve plus logique que chaque part garde toujours sa règle (al-Mawwāq)."
+    ],
+    exemple: "L'épicerie de Yanis vaut soixante dinars, et il garde vingt dinars d'huile en attendant la hausse. L'épicerie l'emporte : il compte quatre-vingts et donne deux dinars. Sa sœur a une épicerie de soixante et un terrain à revendre qui en vaut cent. Elle donne un dinar et demi sur l'épicerie ; pour le terrain, elle attend la vente.",
+    erreurs_frequentes: [
+      "Estimer un grand terrain chaque année parce que l'on a aussi une petite boutique.",
+      "Laisser de côté un petit lot gardé pour la hausse, alors que la boutique vaut bien plus."
+    ],
+    termes: [
+      { ar: "إِدَارَة", translit: "idâra", def: "Ici, commerce de celui qui vend et rachète sans cesse, au prix du jour." },
+      { ar: "اِحْتِكَار", translit: "ihtikâr", def: "Ici, commerce de celui qui garde sa marchandise en attendant que son prix monte." }
+    ],
+    quiz: [
+      { q: "Ta boutique vaut quatre-vingts dinars, et tu gardes pour dix dinars de cuivre jusqu'à la hausse. Que comptes-tu chaque année ?", choix: ["Quatre-vingt-dix", "Quatre-vingts", "Dix", "Rien"], bonne: 0, explication: "« فَإِنَّهُ يُزَكِّي جَمِيعَ عُرُوضِهِ عَلَى حُكْمِ الْإِدَارَةِ » (al-Kharashī)." },
+      { q: "Les deux parts ont la même valeur. Que fait-on ?", choix: ["Tout suit la boutique", "Chaque part suit sa règle", "Tout attend la vente", "On ne donne rien"], bonne: 1, explication: "« فَكُلٌّ عَلَى حُكْمِهِ » (Khalīl)." },
+      { q: "Quelle raison al-ʿAdawī propose-t-il pour faire tout suivre à la boutique ?", choix: ["Le calcul est plus court", "Le marchand le préfère", "Les prix montent", "L'intérêt des pauvres"], bonne: 3, explication: "« وَلَعَلَّهُ لِمُرَاعَاةِ جَانِبِ الْفُقَرَاءِ » (al-ʿAdawī)." },
+      { q: "Mise en situation : ta mercerie vaut quarante dinars. Tu possèdes aussi une maison achetée pour la revendre à la hausse, qui en vaut deux cents. Tu n'as rien d'autre. Que donnes-tu à ta date ?", choix: ["Six dinars", "Rien", "Un dinar", "Cinq dinars"], bonne: 2, explication: "La mercerie seule : un quarantième de quarante. La maison attend la vente : « وَالْمُحْتَكَرَ بَعْدَ بَيْعِهِ عَلَى مَا تَقَدَّمَ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "323-324" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb à cet endroit ; la fiche suit al-Dardīr. Les pages indiquées sont celles des segments voisins.",
+      "La comparaison porte sur la valeur (ʿUlaysh : « أَيْ: الْعَرْضَانِ قِيمَةُ »).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 476–477 (Shamela 21604, pages 475–476) ; témoins : al-Kharashī et al-ʿAdawī (91/552–553) ; al-Mawwāq (21611/906) ; ʿUlaysh (21614/586)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-11",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 11,
+    titre: "On n'estime pas les récipients et les outils du commerce",
+    titre_ar: "وَلَا تُقَوَّمُ الْأَوَانِي",
+    objectif: "Savoir ce que le boutiquier laisse en dehors de son compte.",
+    matn: "وَلَا تُقَوَّمُ الْأَوَانِي",
+    regle_pratique: "À ta date, tu ne comptes pas ce qui te sert à travailler : récipients, outils, bêtes de transport. Tu ne comptes que ce que tu vends.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Aucune zakât sur ces objets ; mais un troupeau qui atteint le minimum doit la sienne, même s'il sert au transport."
+    },
+    explication: "Un parfumeur a des flacons à vendre et des jarres pour ranger ses huiles. Les flacons partent avec les clients ; les jarres restent. Le métier à tisser, la balance, la bête qui porte les ballots restent eux aussi. Ils aident à vendre, mais on ne les vend pas. On les traite donc comme un bien personnel. Les savants tardifs en ont discuté : ces objets participent au commerce, mais leur matière ne s'en va pas. L'école a retenu ce second point. Deux exceptions. Un récipient en or ou en argent se compte à son poids. Et un troupeau assez nombreux doit sa propre zakât, comme tout bétail.",
+    aqwal: [
+      { auteur: "Al-Lakhmī", avis: "Les bœufs de labour et les récipients du commerce sont des biens personnels.", statut: "non_precise" },
+      { auteur: "Savants tardifs (Ibn ʿArafa et Ibn Rushd, par al-Ḥaṭṭāb)", avis: "Deux avis sur l'outil du tisserand et les récipients du parfumeur : les estimer, car ils aident au commerce, ou non, car ils demeurent.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِبَقَاءِ عَيْنِهَا فَأَشْبَهَتْ الْقِنْيَةَ إلَّا أَنْ تَجِبَ الزَّكَاةُ فِي عَيْنِهَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le bateau du marchand : acheté pour être revendu, on l'estime ; acheté pour être loué, on ne l'estime pas (Ibn Rushd, par al-Ḥaṭṭāb, qui n'a pas retrouvé ce passage là où on le situe).",
+      "Le marchand a envoyé des marchandises au loin quand sa date arrive. S'il en connaît la valeur, ou peut l'évaluer, il la compte. Sinon, il attend leur retour, puis donne pour toutes les années passées (Ibn Rushd).",
+      "Si ce bien lointain lui revient sous forme de marchandises, il les estime à l'arrivée et donne pour l'année ou les années passées (al-Laqānī)."
+    ],
+    divergences: [],
+    exemple: "Zineb fabrique des savons. À sa date, elle compte ses savons, ses huiles à revendre et sa caisse. Elle laisse de côté ses chaudrons, ses moules, sa balance et l'âne qui porte les paniers. Sa voisine vend des chaudrons : elle, au contraire, les compte tous.",
+    erreurs_frequentes: [
+      "Estimer ses étagères, sa balance ou sa voiture de livraison.",
+      "Oublier qu'un même objet compte s'il est à vendre.",
+      "Croire que la marchandise partie au loin ne compte plus."
+    ],
+    termes: [
+      { ar: "إِنَاء", translit: "inâ'", def: "Récipient (pluriel : آنِيَة, أَوَانٍ)." }
+    ],
+    quiz: [
+      { q: "Lequel de ces objets un parfumeur compte-t-il à sa date ?", choix: ["Ses jarres de réserve", "Sa balance", "Son âne", "Les parfums à vendre"], bonne: 3, explication: "On laisse de côté « الْأَوَانِيَ الَّتِي يُدِيرُ فِيهَا بِضَاعَتَهُ » (al-Kharashī), et non ce que l'on vend." },
+      { q: "Pourquoi n'estime-t-on pas les outils ?", choix: ["Ils s'usent vite", "Ils restent, et ressemblent aux biens personnels", "Ils sont trop chers", "Ils appartiennent aux clients"], bonne: 1, explication: "« لِبَقَاءِ عَيْنِهَا فَأَشْبَهَتْ الْقِنْيَةَ » (al-Dardīr)." },
+      { q: "Un marchand achète un bateau pour le louer. Que fait-il à sa date ?", choix: ["Il l'estime", "Il en donne une planche", "Il ne l'estime pas", "Il le vend"], bonne: 2, explication: "« وَإِنْ اشْتَرَاهَا لِلْكِرَاءِ لَمْ يُقَوِّمْهَا » (Ibn Rushd, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : ta date arrive, et tu as envoyé des étoffes dans un autre pays. Ton associé t'écrit qu'elles valent trente dinars. Que fais-tu ?", choix: ["Tu ajoutes trente dinars à ton compte", "Tu ne les comptes jamais", "Tu comptes seulement le transport", "Tu attends trois ans"], bonne: 0, explication: "« فَإِنْ كَانَ يَعْلَمُ قَدْرَهُ أَوْ يَتَوَخَّى ذَلِكَ قَوَّمَهُ » (Ibn Rushd, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "324" },
+    alertes: [
+      "Les textes citent les récipients, l'outil du tisserand, les chameaux et les bœufs. Les étagères, la voiture et les moules sont des exemples de notre part.",
+      "Al-Ḥaṭṭāb et al-Kharashī ajoutent deux cas de l'ancien droit de l'esclavage ; la fiche ne les reprend pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 477 (Shamela 21604, page 476) ; témoins : al-Kharashī et al-ʿAdawī (91/553) ; al-Mawwāq (21611/907) ; ʿUlaysh (21614/586)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-12",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 12,
+    titre: "Le marchand qui devient musulman : quand commence son année ? Deux avis",
+    titre_ar: "وَفِي تَقْوِيمِ الْكَافِرِ لِحَوْلٍ مِنْ إسْلَامِهِ أَوْ اسْتِقْبَالِهِ بِالثَّمَنِ قَوْلَانِ",
+    objectif: "Savoir ce que doit un marchand qui entre dans l'islam avec son stock.",
+    matn: "وَفِي تَقْوِيمِ الْكَافِرِ لِحَوْلٍ مِنْ إسْلَامِهِ أَوْ اسْتِقْبَالِهِ بِالثَّمَنِ قَوْلَانِ",
+    regle_pratique: "Un boutiquier devient musulman. Il ne doit rien pour les années d'avant. Pour la suite, deux avis existent : il estime son stock un an après son entrée dans l'islam, ou il attend un an après avoir reçu le prix de ses ventes. Les textes lus ne tranchent pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "La marchandise était là avant l'islam de son propriétaire. Il ne l'a pas achetée comme musulman. Faut-il la traiter comme le stock d'un marchand ordinaire ? Premier avis : oui, à partir du jour de sa conversion. Un an plus tard, il estime son stock, ses créances et sa caisse, comme tout boutiquier. Second avis : non. Ce qu'il en tire ressemble à de l'argent nouveau, comme un cadeau. Son année commence donc quand il reçoit le prix. Khalīl cite les deux sans choisir ; pour ʿUlaysh, il n'a pas trouvé lequel était le plus fort. En revanche, tous sont d'accord pour celui qui garde sa marchandise en attendant la hausse : il attend un an après avoir reçu le prix.",
+    aqwal: [
+      { auteur: "Muḥammad ibn ʿAbd al-Ḥakam", avis: "L'année du boutiquier part du jour où il est devenu musulman ; il estime alors son stock.", statut: "qawl" },
+      { auteur: "Yaḥyā ibn ʿUmar", avis: "Il attend un an à partir de la réception du prix, comme celui qui guette la hausse.", statut: "qawl" }
+    ],
+    muatamad: "Non tranché : al-Dardīr et al-Dasūqī exposent les deux avis sans choisir. Pour celui qui attend la hausse, l'accord est confirmé : « فَيَسْتَقْبِلُ حَوْلًا بِالثَّمَنِ مِنْ قَبْضِهِ اتِّفَاقًا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb rapporte les deux avis d'après Ibn ʿArafa, qui cite Ibn Ḥārith, et n'ajoute rien."
+    ],
+    divergences: [],
+    exemple: "Paul tient une papeterie et devient musulman en rajab. Selon le premier avis, il estime son stock au rajab suivant, avec sa caisse et ce que ses clients lui doivent. Selon le second, chaque somme reçue de la vente de cet ancien stock attend un an avant d'être comptée. Paul demande à un savant quel avis suivre.",
+    erreurs_frequentes: [
+      "Réclamer à un nouveau musulman la zakât des années passées.",
+      "Présenter l'un des deux avis comme le seul."
+    ],
+    termes: [
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." },
+      { ar: "مُدِير", translit: "moudîr", def: "Commerçant qui vend et rachète sans cesse, sans attendre que les prix montent." }
+    ],
+    quiz: [
+      { q: "Un boutiquier devient musulman aujourd'hui. Que doit-il pour les dix années passées ?", choix: ["Dix ans de zakât", "Un an de zakât", "Rien", "La moitié de son stock"], bonne: 2, explication: "Aucun des deux avis ne remonte plus haut que ce jour : « لِحَوْلٍ مِنْ يَوْمِ أَسْلَمَ » (al-Ḥaṭṭāb)." },
+      { q: "Selon Ibn ʿAbd al-Ḥakam, de quand part l'année de ce boutiquier ?", choix: ["Du jour de sa conversion", "Du jour où il a ouvert", "Du premier mouharram", "De sa première vente"], bonne: 0, explication: "« حَوْلُ الْمُدِيرِ مِنْ يَوْمِ أَسْلَمَ » (Ibn ʿAbd al-Ḥakam, par al-Mawwāq)." },
+      { q: "À quoi le second avis compare-t-il le prix des ventes ?", choix: ["À une dette", "À de l'argent nouveau", "À une récolte", "À un trésor"], bonne: 1, explication: "« لِأَنَّهُ كَالْفَائِدَةِ » (al-Dasūqī)." },
+      { q: "Mise en situation : un homme devient musulman. Il possède un terrain acheté pour le revendre à la hausse. Il le vend trois ans après, cent dinars. Que doit-il le jour de la vente ?", choix: ["La zakât d'un an", "La zakât de trois ans", "Les savants divergent", "Rien ; il attend un an après avoir reçu le prix"], bonne: 3, explication: "« فَإِنَّهُ يَسْتَقْبِلُ بِثَمَنِ عُرُوضِهِ حَوْلًا مِنْ يَوْمِ قَبْضِهِ قَوْلًا وَاحِدًا » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "325" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « وَفِي تَقْوِيمِ الْكَافِرِ ».",
+      "Le premier avis suppose, comme pour tout boutiquier, qu'il ait touché un peu d'argent depuis sa conversion (al-Dardīr ; fiche 05).",
+      "La divergence porte sur le stock possédé avant la conversion, et non sur ce qu'il achète ensuite : c'est notre lecture du passage. De même, « rien pour les années d'avant » se déduit des deux avis, qui ne remontent ni l'un ni l'autre plus haut que la conversion.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 477 (Shamela 21604, page 476) ; témoins : al-Kharashī et al-ʿAdawī (91/553) ; al-Mawwāq (21611/907) ; ʿUlaysh (21614/586)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-286 */
 ]);
