@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.9 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.10 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -36,7 +36,11 @@
    v1.8 : titre de zak-01-01-07 précisé : le chameau donné « compte », sans être permis au départ (unité 256).
    v1.9 : faṣl zak-01-02 (la zakât des récoltes), 38 segments : 30 lemmes du « ص » de Mawāhib (t. 2, p. 278–290, Shamela 569/828–840),
           en 28 numéros, et 8 segments absents du « ص », d'après al-Dardīr (t. 1, p. 447–455, Shamela 21604/446–454), contrôlés sur
-          al-Kharashī (91/521–530), al-Mawwāq, ʿUlaysh (21614/549–561) et le Mukhtaṣar seul (11355/77–78) (unité 265, n° 1571 à 1582). */
+          al-Kharashī (91/521–530), al-Mawwāq, ʿUlaysh (21614/549–561) et le Mukhtaṣar seul (11355/77–78) (unité 265, n° 1571 à 1582).
+   v1.10 : faṣl zak-01-03 (la zakât de l'or, de l'argent et de ce qu'ils rapportent), 53 segments : 38 lemmes du « ص » de Mawāhib
+          (t. 2, p. 290–310, Shamela 569/840–860), en 36 numéros, et 14 segments sans « ص », d'après al-Dardīr (t. 1, p. 455–466,
+          Shamela 21604/454–465), contrôlés sur al-Kharashī (91/531–543), al-Mawwāq, ʿUlaysh (21614/561–575) et le Mukhtaṣar seul
+          (11355/79–80) (unité 271, n° 1603 à 1619). */
 App.data.completerPlan({
   kutub: [
     {
@@ -495,12 +499,66 @@ App.data.completerPlan({
                 { id: "zak-01-02-28b", titre: "Les dattes : une ou deux sortes, on prend sur chacune ; davantage, on prend de la qualité moyenne", titre_ar: "كَالتَّمْرِ نَوْعًا أَوْ نَوْعَيْنِ وَإِلَّا فَمِنْ أَوْسَطِهَا" } /* t. 2, p. 289–290 ; fin du même lemme ; « ص » : « كَالثَّمَرِ » (n° 1582) */
               ]
             },
-            /* zak-01-03 — t. 2, p. 290–310 (569/840–860) — 37 lemmes ; al-Dardīr, t. 1, p. 455–466 (21604/454–465) ; premier segment : « وَفِي مِائَتَيْ دِرْهَمٍ شَرْعِيٍّ », absent du « ص » ; masāʾil à relever */
+            /* zak-01-03 — t. 2, p. 290–310 (Shamela 569/840–860) — 38 lemmes du « ص », en 36 numéros (réunis : 05, 13 ; découpés : 29, 30), 14 segments sans « ص » ; al-Dardīr, t. 1, p. 455–466 (21604/454–465) */
             {
               id: "zak-01-03",
               titre: "La zakât de l'or, de l'argent et de ce qu'ils rapportent",
               titre_ar: "زَكَاةُ النَّقْدِ",
-              masail: []
+              masail: [
+                { id: "zak-01-03-01", titre: "La zakât est due à partir de deux cents dirhams d'argent ou de vingt dinars d'or", titre_ar: "وَفِي مِائَتَيْ دِرْهَمٍ شَرْعِيٍّ أَوْ عِشْرِينَ دِينَارًا فَأَكْثَرَ" }, /* t. 2, p. 290 ; imprimé sans « ص » ; al-Dardīr, t. 1, p. 455 */
+                { id: "zak-01-03-01b", titre: "On additionne l'or et l'argent : un dinar compte pour dix dirhams", titre_ar: "أَوْ مُجَمَّعٍ مِنْهُمَا بِالْجُزْءِ" }, /* t. 2, p. 290 ; même phrase, sans « ص » */
+                { id: "zak-01-03-01c", titre: "On donne un quarantième", titre_ar: "رُبُعُ الْعُشْرِ" }, /* t. 2, p. 290 ; même phrase, sans « ص » */
+                { id: "zak-01-03-02", titre: "Même si l'argent appartient à un enfant ou à un malade mental", titre_ar: "وَإِنْ لِطِفْلٍ أَوْ مَجْنُونٍ" }, /* t. 2, p. 292 */
+                { id: "zak-01-03-03", titre: "Même si les pièces pèsent un peu moins que leur poids", titre_ar: "أَوْ نَقَصَتْ" }, /* t. 2, p. 294 */
+                { id: "zak-01-03-04", titre: "Même si le métal est de mauvaise qualité", titre_ar: "أَوْ بِرَدَاءَةِ أَصْلٍ" }, /* t. 2, p. 294 */
+                { id: "zak-01-03-05", titre: "Même si un autre métal y est mêlé, quand les pièces circulent comme les bonnes", titre_ar: "أَوْ إضَافَةٍ وَرَاجَتْ كَكَامِلَةٍ" }, /* t. 2, p. 294 ; réunit deux lemmes du « ص » */
+                { id: "zak-01-03-06", titre: "Sinon, on ne compte que l'or ou l'argent pur", titre_ar: "وَإِلَّا حُسِبَ الْخَالِصُ" }, /* t. 2, p. 294 */
+                { id: "zak-01-03-06b", titre: "À condition d'en être pleinement propriétaire", titre_ar: "إنْ تَمَّ الْمِلْكُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 456 */
+                { id: "zak-01-03-07", titre: "Et qu'une année soit passée, sauf pour le métal tiré d'une mine", titre_ar: "وَحَوْلُ غَيْرِ الْمَعْدِنِ" }, /* t. 2, p. 295 */
+                { id: "zak-01-03-08", titre: "L'argent confié en dépôt : on paie pour chaque année passée", titre_ar: "وَتَعَدَّدَتْ بِتَعَدُّدِهِ فِي مُودَعَةٍ" }, /* t. 2, p. 295 ; « ص » : « فِي مُودَعَةٍ » seulement */
+                { id: "zak-01-03-09", titre: "De même pour l'argent confié à quelqu'un qui le fait fructifier contre un salaire", titre_ar: "وَمُتَّجَرٍ فِيهَا بِأَجْرٍ" }, /* t. 2, p. 296 ; « ص » : « وَمُتَّجِرٌ » (n° 1603) */
+                { id: "zak-01-03-10", titre: "L'argent pris de force, puis rendu : on paie pour une seule année", titre_ar: "لَا مَغْصُوبَةٍ" }, /* t. 2, p. 296 ; « ص » : « مَغْصُوبَةٌ » (n° 1604) */
+                { id: "zak-01-03-10b", titre: "De même pour l'argent enterré dont on avait oublié la place", titre_ar: "وَمَدْفُونَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 457 */
+                { id: "zak-01-03-11", titre: "De même pour l'argent perdu, puis retrouvé", titre_ar: "وَضَائِعَةٍ" }, /* t. 2, p. 297 ; « ص » : « وَضَائِعَةٌ » (n° 1604) */
+                { id: "zak-01-03-12", titre: "De même pour l'argent confié à un commerçant qui garde tout le gain, sans répondre des pertes", titre_ar: "وَمَدْفُوعَةٍ عَلَى أَنَّ الرِّبْحَ لِلْعَامِلِ بِلَا ضَمَانٍ" }, /* t. 2, p. 297 ; « ص » : « وَمَدْفُوعَةٌ » (n° 1604) ; al-Mawwāq : « بِالضَّمَانِ » (n° 1618) */
+                { id: "zak-01-03-13", titre: "L'argent hérité : rien n'est dû avant une année entière, une fois qu'on l'a reçu", titre_ar: "وَلَا زَكَاةَ فِي عَيْنٍ فَقَطْ وُرِثَتْ إنْ لَمْ يُعْلَمْ بِهَا أَوْ لَمْ تُوقَفْ إلَّا بَعْدَ حَوْلٍ بَعْدَ قَسْمِهَا أَوْ قَبْضِهَا" }, /* t. 2, p. 297–298 ; réunit deux lemmes du « ص » ; « ص » : « بَعْدَ حَوْلِهَا », « وَقَبْضِهَا » (n° 1605) ; al-Dardīr : le détail de Khalīl est faible */
+                { id: "zak-01-03-14", titre: "Rien sur l'argent qu'un défunt a demandé de distribuer", titre_ar: "وَلَا مُوصًى بِتَفْرِقَتِهَا" }, /* t. 2, p. 298 ; « ص » : « مُوصِيَ » (n° 1606) */
+                { id: "zak-01-03-15", titre: "Rien sur l'argent que possédait un esclave (droit ancien)", titre_ar: "وَلَا مَالِ رَقِيقٍ" }, /* t. 2, p. 298 ; « ص » : « مَالَ » ; al-Dardīr : « مَالٍ » (n° 1607) */
+                { id: "zak-01-03-15b", titre: "Rien sur l'argent de celui qui a des dettes et rien d'autre pour les couvrir", titre_ar: "وَمَدِينٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 459 */
+                { id: "zak-01-03-15c", titre: "On compte le poids du métal, et non la valeur que lui donnent la frappe, le travail ou la qualité", titre_ar: "وَسِكَّةٍ وَصِيَاغَةٍ وَجَوْدَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 459–460 */
+                { id: "zak-01-03-16", titre: "Rien sur les bijoux permis, même cassés", titre_ar: "وَحُلِيٍّ وَإِنْ تَكَسَّرَ" }, /* t. 2, p. 299 ; « ص » : « وَحُلِيٌّ » seulement */
+                { id: "zak-01-03-17", titre: "Tant qu'ils ne sont pas brisés au point qu'il faille les refondre", titre_ar: "إنْ لَمْ يَتَهَشَّمْ" }, /* t. 2, p. 299 */
+                { id: "zak-01-03-18", titre: "Et tant que l'on n'a pas renoncé à les réparer", titre_ar: "وَلَمْ يَنْوِ عَدَمَ إصْلَاحِهِ" }, /* t. 2, p. 299 ; al-Dardīr : il faut avoir l'intention de les réparer */
+                { id: "zak-01-03-18b", titre: "Même si le bijou permis appartient à un homme", titre_ar: "أَوْ كَانَ لِرَجُلٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 460 */
+                { id: "zak-01-03-19", titre: "Ou s'il est destiné à la location", titre_ar: "أَوْ كِرَاءٍ" }, /* t. 2, p. 300 ; « ص » : « كِرَاءٌ » (n° 1608) */
+                { id: "zak-01-03-20", titre: "Mais on paie sur les objets d'or ou d'argent interdits", titre_ar: "إلَّا مُحَرَّمًا" }, /* t. 2, p. 300 ; « ص » : « مُحَرَّمَ اللُّبْسِ » (n° 1609) */
+                { id: "zak-01-03-20b", titre: "Et sur les bijoux que l'on garde en réserve pour plus tard", titre_ar: "أَوْ مُعَدًّا لِعَاقِبَةٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 460 */
+                { id: "zak-01-03-21", titre: "Et sur ceux que l'on garde pour les donner en dot", titre_ar: "أَوْ صَدَاقٍ" }, /* t. 2, p. 300 ; « ص » : « صَدَاقًا » (n° 1608) */
+                { id: "zak-01-03-22", titre: "Et sur ceux que l'on destine à la vente", titre_ar: "أَوْ مَنْوِيًّا بِهِ التِّجَارَةُ" }, /* t. 2, p. 300 ; « ص » : « التِّجَارَةَ » (n° 1610) */
+                { id: "zak-01-03-22b", titre: "Même sertis de pierres : on paie sur le poids du métal, si les pierres se retirent sans dommage", titre_ar: "وَإِنْ رُصِّعَ بِجَوْهَرٍ وَزَكَّى الزِّنَةَ إنْ نُزِعَ بِلَا ضَرَرٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 461 ; al-Kharashī : « رَصَّعَ » (n° 1611) */
+                { id: "zak-01-03-23", titre: "Sinon, on estime ce poids", titre_ar: "وَإِلَّا تَحَرَّى" }, /* t. 2, p. 300 */
+                { id: "zak-01-03-24", titre: "Le gain d'un commerce suit l'année de son capital", titre_ar: "وَضُمَّ الرِّبْحُ لِأَصْلِهِ" }, /* t. 2, p. 301 */
+                { id: "zak-01-03-24b", titre: "De même pour ce que rapporte un bien que l'on a loué afin de le relouer", titre_ar: "كَغَلَّةِ مُكْتَرًى لِلتِّجَارَةِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 462 */
+                { id: "zak-01-03-25", titre: "Même si le capital est emprunté et que l'on n'a rien d'autre pour le rendre", titre_ar: "وَلَوْ رِبْحَ دَيْنٍ لَا عِوَضَ لَهُ عِنْدَهُ" }, /* t. 2, p. 301 */
+                { id: "zak-01-03-26", titre: "On ajoute aussi au gain l'argent dépensé après la fin de l'année, une fois la marchandise achetée", titre_ar: "وَلِمُنْفَقٍ بَعْدَ حَوْلِهِ مَعَ أَصْلِهِ وَقْتَ الشِّرَاءِ" }, /* t. 2, p. 302 ; ʿUlaysh : « وَلِمُنْفِقٍ » (n° 1612) */
+                { id: "zak-01-03-27", titre: "L'argent reçu sans contrepartie, comme un cadeau : une nouvelle année commence", titre_ar: "وَاسْتَقْبَلَ بِفَائِدَةٍ تَجَدَّدَتْ لَا عَنْ مَالٍ كَعَطِيَّةٍ" }, /* t. 2, p. 302 */
+                { id: "zak-01-03-28", titre: "De même pour le prix d'un bien que l'on gardait pour son usage", titre_ar: "أَوْ غَيْرِ مُزَكًّى كَثَمَنِ مُقْتَنًى" }, /* t. 2, p. 303 ; « ص » : « أَوْ غَيْرُ مُزَكًّى » seulement (n° 1613) */
+                { id: "zak-01-03-29", titre: "Une rentrée d'argent trop petite s'ajoute à la deuxième, ou à la troisième", titre_ar: "وَتُضَمُّ نَاقِصَةً وَإِنْ بَعْدَ تَمَامٍ لِثَانِيَةٍ أَوْ ثَالِثَةٍ" }, /* t. 2, p. 303 ; début d'un lemme découpé en deux ; « ص » : « نَاقِصَةٌ … تَمَامِ الثَّانِيَةِ » (n° 1614) */
+                { id: "zak-01-03-29b", titre: "Sauf si elle est restée suffisante toute une année : elle garde alors sa propre date", titre_ar: "إلَّا بَعْدَ حَوْلِهَا كَامِلَةً فَعَلَى حَوْلِهَا كَالْكَامِلَةِ أَوَّلًا" }, /* t. 2, p. 303 ; fin du même lemme */
+                { id: "zak-01-03-30", titre: "Deux rentrées devenues trop petites, qu'un gain complète à temps : chacune garde sa date", titre_ar: "وَإِنْ نَقَصَتَا فَرَبِحَ فِيهِمَا أَوْ فِي إحْدَاهُمَا تَمَامَ نِصَابٍ عِنْدَ حَوْلِ الْأُولَى أَوْ قَبْلَهُ فَعَلَى حَوْلَيْهِمَا وَفُضَّ رِبْحُهُمَا" }, /* t. 2, p. 304 ; début d'un lemme découpé en trois ; ʿUlaysh : « أَوْ تَمَامَ » (n° 1615) */
+                { id: "zak-01-03-30b", titre: "Le gain vient entre les deux dates : la première change de date, la seconde garde la sienne", titre_ar: "وَبَعْدَ شَهْرٍ فَمِنْهُ وَالثَّانِيَةُ عَلَى حَوْلِهَا" }, /* t. 2, p. 304 ; suite du même lemme */
+                { id: "zak-01-03-30c", titre: "Le gain vient à la seconde date, plus tard, ou un jour que l'on a oublié", titre_ar: "وَعِنْدَ حَوْلِ الثَّانِيَةِ أَوْ شَكَّ فِيهِ لِأَيِّهِمَا فَمِنْهُ كَبَعْدِهِ" }, /* t. 2, p. 304 ; fin du même lemme ; « ص » altéré ; al-Dardīr : « كَعَبْدِهِ » (n° 1616) */
+                { id: "zak-01-03-31", titre: "La première est dépensée après son année, et la seconde est trop petite : rien n'est dû sur la seconde", titre_ar: "وَإِنْ حَالَ حَوْلُهَا فَأَنْفَقَهَا ثُمَّ حَالَ حَوْلُ الثَّانِيَةِ نَاقِصَةً فَلَا زَكَاةَ" }, /* t. 2, p. 305 */
+                { id: "zak-01-03-32", titre: "Ce que rapporte une marchandise sans être vendue, comme un loyer : une nouvelle année commence", titre_ar: "وَبِالْمُتَجَدِّدِ عَنْ سِلَعِ التِّجَارَةِ بِلَا بَيْعٍ كَغَلَّةِ عَبْدٍ" }, /* t. 2, p. 306 ; « ص » : « بِلَا بَيْعٍ لَهَا », même sens */
+                { id: "zak-01-03-33", titre: "De même pour ce que verse un esclave qui rachète sa liberté (droit ancien)", titre_ar: "وَكِتَابَةٍ" }, /* t. 2, p. 309 ; « ص » : « وَكِتَابَةٌ » ; al-Kharashī : « وَكِتَابَتِهِ » (n° 1617) */
+                { id: "zak-01-03-33b", titre: "De même pour le prix des fruits, quand on a acheté les arbres pour les revendre", titre_ar: "وَثَمَرَةِ مُشْتَرًى" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 465 */
+                { id: "zak-01-03-34", titre: "Sauf les fruits déjà fécondés le jour de l'achat, selon Khalīl", titre_ar: "إلَّا الْمُؤَبَّرَةَ" }, /* t. 2, p. 309 ; al-Dardīr : le muʿtamad est le contraire */
+                { id: "zak-01-03-35", titre: "Et sauf la laine déjà bonne à tondre le jour de l'achat", titre_ar: "وَالصُّوفَ التَّامَّ" }, /* t. 2, p. 309 ; « ص » : « وَالصُّوفُ التَّامُّ » (n° 1617) */
+                { id: "zak-01-03-35b", titre: "Une terre louée et semée pour le commerce : le prix de la récolte suit l'année du capital", titre_ar: "وَإِنْ اكْتَرَى وَزَرَعَ لِلتِّجَارَةِ زَكَّى" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 465–466 */
+                { id: "zak-01-03-35c", titre: "Faut-il que la semence aussi soit destinée au commerce ? Les savants hésitent", titre_ar: "وَهَلْ يُشْتَرَطُ كَوْنُ الْبَذْرِ لَهَا تَرَدُّدٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 466 : « deux lectures » serait plus juste */
+                { id: "zak-01-03-36", titre: "Mais non si ni la location ni la culture ne visaient le commerce", titre_ar: "لَا إنْ لَمْ يَكُنْ أَحَدُهُمَا لِلتِّجَارَةِ" }, /* t. 2, p. 310 ; al-Dardīr corrige : il suffit que l'une des deux ne le vise pas */
+                { id: "zak-01-03-37", titre: "La récolte est elle-même soumise à la zakât : on la donne, puis on la donne sur le prix une année après", titre_ar: "وَإِنْ وَجَبَتْ زَكَاةٌ فِي عَيْنِهَا زَكَّى ثُمَّ زَكَّى الثَّمَنَ لِحَوْلِ التَّزْكِيَةِ" } /* t. 2, p. 310 ; « ص » : début seulement */
+              ]
             },
             /* zak-01-04 — t. 2, p. 310–318 (569/860–868) — 16 lemmes ; al-Dardīr, t. 1, p. 466–472 (21604/465–471) ; premier segment : « وَإِنَّمَا يُزَكَّى دَيْنٌ » ; masāʾil à relever */
             {
