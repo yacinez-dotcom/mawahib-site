@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 5 — v1.2
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 5 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-03 (l'or et l'argent).
@@ -10,7 +10,10 @@
           (91/536–537), al-Mawwāq (21611/871–874), ʿUlaysh (21614/568–569), Ibn ʿArafa (16968/409–410).
    v1.2 : unité 276 — zak-01-03-24 à -29b, le gain d'un commerce, puis l'argent nouveau (Mawāhib, t. 2, p. 301–304 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 461–464) (2026-12-25) ; n° 1629 à 1631 ; témoins : al-Kharashī et al-ʿAdawī
-          (91/537–540), al-Mawwāq (21611/875–878), ʿUlaysh (21614/569–571). */
+          (91/537–540), al-Mawwāq (21611/875–878), ʿUlaysh (21614/569–571).
+   v1.3 : unité 277 — zak-01-03-30 à -34, deux sommes devenues trop petites, puis ce que rapportent les marchandises (Mawāhib,
+          t. 2, p. 304–309 ; al-Dardīr / al-Dasūqī, t. 1, p. 464–465) (2026-12-25) ; n° 1632 à 1634 ; témoins : al-Kharashī et
+          al-ʿAdawī (91/540–542), al-Mawwāq (21611/880–884), ʿUlaysh (21614/571–574). */
 App.data.ajouterFiches([
   /* Unité 274 — zak-01-03-13 à -18 : l'argent hérité ou légué, les dettes, le poids et la valeur, les bijoux */
   {
@@ -1149,6 +1152,374 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 463–464 (Shamela 21604, pages 462–463) ; témoins : al-Kharashī (91/540) ; al-Mawwāq (21611/878) ; ʿUlaysh (21614/571)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-276 */
+  /* Unité 277 — zak-01-03-30 à -34 : deux sommes devenues trop petites, puis ce que rapportent les marchandises */
+  {
+    id: "zak-01-03-30",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 30,
+    titre: "Deux rentrées devenues trop petites, qu'un gain complète à temps : chacune garde sa date",
+    titre_ar: "وَإِنْ نَقَصَتَا فَرَبِحَ فِيهِمَا أَوْ فِي إحْدَاهُمَا تَمَامَ نِصَابٍ عِنْدَ حَوْلِ الْأُولَى أَوْ قَبْلَهُ فَعَلَى حَوْلَيْهِمَا وَفُضَّ رِبْحُهُمَا",
+    objectif: "Savoir quand deux sommes trop petites gardent leurs dates grâce à un gain.",
+    matn: "وَإِنْ نَقَصَتَا فَرَبِحَ فِيهِمَا أَوْ فِي إحْدَاهُمَا تَمَامَ نِصَابٍ عِنْدَ حَوْلِ الْأُولَى أَوْ قَبْلَهُ فَعَلَى حَوْلَيْهِمَا وَفُضَّ رِبْحُهُمَا",
+    regle_pratique: "Deux sommes avaient chacune leur date. Tu as dépensé, et même réunies elles sont sous le minimum. Si un gain de commerce les y ramène avant la date de la première, ou ce jour-là, chacune garde sa date.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si une année entière passe sur les deux sommes, toujours sous le minimum, leurs dates disparaissent (al-Dardīr)."
+    },
+    explication: "Voici le cas d'al-Dardīr. Tu avais deux sommes, l'une datée de mouharram, l'autre de rajab. Tu as beaucoup dépensé : il te reste cinq dinars de chacune. Dix en tout, c'est trop peu. Mais tu fais du commerce avec, et tu gagnes. Tout dépend du jour où le total atteint de nouveau vingt. Cette fiche traite du cas le plus simple : c'est fait avant mouharram, ou en mouharram même. Alors rien ne change, et chaque somme garde sa date. Comment partager le gain ? Si tu avais mélangé les deux sommes, tu le partages selon leur taille. Sinon, chacune garde le gain qu'elle a produit. Et si une seule a travaillé, le gain est pour elle.",
+    aqwal: [
+      { auteur: "Al-Mudawwana, précisée par Ibn al-Mawwāz (al-Mawwāq)", avis: "Le gain ramène les deux sommes au minimum avant la date de la première : chacune reprend sa date.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé ; pour le partage du gain : « عَلَى حَسَبِ عَدَدَيْهِمَا إنْ خَلَطَهُمَا وَإِلَّا زَكَّى كُلَّ وَاحِدَةٍ وَرِبْحَهَا قَلَّ أَوْ كَثُرَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La façon de partager le gain vaut pour tous les cas des fiches 30, 30b et 30c (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Omar a deux sommes datées de mouharram et de rajab. Il lui reste six dinars de la première et trois de la seconde. Il les mélange, commerce avec, et gagne douze dinars avant mouharram. La première est deux fois plus grande : elle reçoit huit dinars du gain, la seconde quatre. En mouharram, il donne sur quatorze ; en rajab, sur sept.",
+    erreurs_frequentes: [
+      "Partager le gain en deux moitiés, sans regarder la taille des sommes.",
+      "Regrouper les deux sommes à une seule date, alors que le gain est arrivé à temps."
+    ],
+    termes: [
+      { ar: "رِبْح", translit: "ribh", def: "Gain : ce que le prix de vente d'une marchandise dépasse de son prix d'achat." },
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." }
+    ],
+    quiz: [
+      { q: "Le gain arrive un mois avant la date de la première somme et ramène le total à vingt. Que deviennent les dates ?", choix: ["Elles passent au jour du gain", "Elles disparaissent", "Elles ne changent pas", "Seule la seconde reste"], bonne: 2, explication: "« عَلَى حَوْلَيْهِمَا الْمُتَقَدِّمَيْنِ بِأَعْيَانِهِمَا » (Ibn Rushd, dans Mawāhib)." },
+      { q: "Tu avais mélangé huit dinars et quatre dinars. Le gain est de neuf. Quelle part va aux huit ?", choix: ["Quatre et demi", "Six", "Neuf", "Trois"], bonne: 1, explication: "Huit est le double de quatre : six d'un côté, trois de l'autre. « يُفَضُّ عَلَيْهِمَا بِقَدْرِ عَدَدَيْهِمَا » (al-Ḥaṭṭāb)." },
+      { q: "Les deux sommes n'étaient pas mélangées, et seule la première a rapporté. À qui revient le gain ?", choix: ["Aux deux, par moitié", "À la seconde", "À aucune, il a sa propre année", "À la première"], bonne: 3, explication: "« زَكَّاهَا بِرِبْحِهَا وَزَكَّى الْأُخْرَى بِغَيْرِ رِبْحٍ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : il te reste cinq dinars datés de mouharram et cinq datés de rajab, non mélangés. Tu gagnes dix avec les premiers, avant mouharram. Sur combien donnes-tu en mouharram ?", choix: ["Quinze", "Vingt", "Dix", "Cinq"], bonne: 0, explication: "Cinq et leur gain, dix : quinze. En rajab, tu donneras sur les cinq autres." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "304-305" },
+    alertes: [
+      "ʿUlaysh porte « أَوْ تَمَامَ » dans son texte de Khalīl (n° 1615).",
+      "Texte : al-Dardīr (21604/463) porte « كَضَرُورَةِ الْمُحَرَّمِيَّةِ خَمْسَةً » ; lire « كَصَيْرُورَةِ », « comme quand la première devient cinq », d'après al-Kharashī (91/540) (n° 1632).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 464 (Shamela 21604, page 463) ; témoins : al-Kharashī et al-ʿAdawī (91/540) ; al-Mawwāq (21611/880) ; ʿUlaysh (21614/571–572)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-30b",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 30,
+    titre: "Le gain vient entre les deux dates : la première change de date, la seconde garde la sienne",
+    titre_ar: "وَبَعْدَ شَهْرٍ فَمِنْهُ وَالثَّانِيَةُ عَلَى حَوْلِهَا",
+    objectif: "Savoir quelle date change quand le gain arrive entre les deux.",
+    matn: "وَبَعْدَ شَهْرٍ فَمِنْهُ وَالثَّانِيَةُ عَلَى حَوْلِهَا",
+    regle_pratique: "Si le gain n'arrive qu'après la date de la première somme, mais avant celle de la seconde, tu donnes la zakât sur la première le jour du gain. Ce jour devient sa nouvelle date. La seconde garde la sienne.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Même cas que la fiche précédente : cinq dinars datés de mouharram, cinq datés de rajab. Mouharram arrive. Tu n'as que dix dinars : tu ne donnes rien. Deux mois plus tard, une bonne vente porte le total au minimum. La première somme attendait seulement d'avoir de quoi. Tu donnes donc la zakât dessus ce jour-là, sans attendre le mouharram suivant. Et l'an prochain, sa date sera ce jour. La seconde somme n'a rien manqué : sa date, rajab, n'est pas encore passée. Elle la garde. Khalīl dit « après un mois ». C'est un exemple : un jour ou cinq mois donnent le même résultat, tant que l'on est entre les deux dates (al-Ḥaṭṭāb).",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "On donne sur la première et sa part de gain le jour du gain, qui devient sa date. La seconde reste à sa date.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَيْ انْتَقَلَ إلَيْهِ حَوْلُ الْأُولَى وَصَارَ مِنْهُ (وَ) تَبْقَى (الثَّانِيَةُ عَلَى حَوْلِهَا) » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le même déplacement peut toucher ensuite la seconde somme, si le total est de nouveau trop petit le jour de sa date et qu'un gain le complète plus tard (al-Bayān, cité par al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Sofia a six dinars datés de mouharram et quatre datés de rajab, dans deux bourses. En mouharram, elle ne donne rien. Le 5 rabiʿ, elle gagne onze dinars avec la première bourse. Total : vingt et un. Ce jour-là, elle donne sur dix-sept. En rajab, elle donne sur quatre. L'an prochain, ses dates seront le 5 rabiʿ et rajab.",
+    erreurs_frequentes: [
+      "Attendre le mouharram suivant pour donner sur la première somme.",
+      "Déplacer aussi la date de la seconde."
+    ],
+    termes: [
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." }
+    ],
+    quiz: [
+      { q: "Les dates sont mouharram et rajab. Le gain arrive en rabiʿ. Quand donnes-tu sur la première somme ?", choix: ["En mouharram suivant", "En rajab", "Jamais", "En rabiʿ, le jour du gain"], bonne: 3, explication: "« زَكَّى الْأُولَى وَرِبْحَهَا حِينَئِذٍ » (Ibn al-Qāsim, par al-Mawwāq)." },
+      { q: "Et sur la seconde ?", choix: ["En rajab, comme avant", "En rabiʿ aussi", "En mouharram", "Un an après le gain"], bonne: 0, explication: "« (وَ) تَبْقَى (الثَّانِيَةُ عَلَى حَوْلِهَا) » (al-Dardīr)." },
+      { q: "Pourquoi Khalīl dit-il « après un mois » ?", choix: ["Il faut exactement un mois", "C'est un exemple d'un jour entre les deux dates", "Le gain doit dater d'un mois", "La zakât se donne en un mois"], bonne: 1, explication: "« بَلْ الْمُرَادُ أَنْ يَكُونَ بَعْدَ حَوْلِ الْأُولَى وَقَبْلَ حَوْلِ الثَّانِيَةِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu as cinq et cinq dinars, mélangés, datés de mouharram et de rajab. En safar, tu gagnes dix. Sur combien donnes-tu en safar ?", choix: ["Vingt", "Cinq", "Dix", "Quinze"], bonne: 2, explication: "La première somme et la moitié du gain : cinq et cinq. Le reste attend rajab." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "304-305" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 464 (Shamela 21604, page 463) ; témoins : al-Kharashī (91/540–541) ; al-Mawwāq (21611/880–881) ; ʿUlaysh (21614/572)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-30c",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 30,
+    titre: "Le gain vient à la seconde date, plus tard, ou un jour que l'on a oublié",
+    titre_ar: "وَعِنْدَ حَوْلِ الثَّانِيَةِ أَوْ شَكَّ فِيهِ لِأَيِّهِمَا فَمِنْهُ كَبَعْدِهِ",
+    objectif: "Savoir quand les deux sommes finissent par n'avoir qu'une seule date.",
+    matn: "وَعِنْدَ حَوْلِ الثَّانِيَةِ أَوْ شَكَّ فِيهِ لِأَيِّهِمَا فَمِنْهُ كَبَعْدِهِ",
+    regle_pratique: "Si le gain arrive le jour de la seconde date, tu donnes sur les deux sommes ce jour-là. Même chose si tu ne sais plus quand il est arrivé. S'il arrive plus tard, tu donnes sur les deux le jour du gain.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "On termine la série des fiches 30 et 30b. Mouharram est passé sans zakât, et rajab arrive. C'est justement en rajab que le gain complète le minimum. Les deux sommes sont alors prêtes le même jour : une seule date, rajab. Et si rajab passe aussi, et que le gain n'arrive qu'en ramadan ? Les deux dates se déplacent ensemble en ramadan. Reste l'oubli. Tu vois que tu as gagné, mais tu ne sais plus si c'était en mouharram, en rajab ou entre les deux. On retient la seconde date, rajab. La raison est simple : en choisissant la plus tôt, on risquerait de donner la zakât avant qu'elle soit due.",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Gain à la seconde date, ou après elle : les deux sommes n'ont plus qu'une date.", statut: "non_precise" },
+      { auteur: "Livre d'Ibn Saḥnūn (par al-Mawwāq et an-Nawādir)", avis: "On ne sait plus laquelle des deux sommes a rapporté : on donne sur les deux à la seconde date, sans partager le gain au hasard.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour l'oubli du moment : « فَيُزَكَّيَانِ مِنْ حَوْلِ الثَّانِيَةِ وَلَيْسَ الْمُرَادُ شَكَّ فِي الرِّبْحِ لِأَيِّ الْفَائِدَتَيْنِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "De quel oubli parle Khalīl ? À première lecture, dit al-Ḥaṭṭāb, on ne sait plus quelle somme a rapporté. Mais il ne trouve ce cas, dans les livres, que pour deux sommes petites dès le départ. On peut aussi comprendre : on ne sait plus à quel moment. Il pense que l'on retient alors la seconde date, sans avoir trouvé de texte qui le dise."
+    ],
+    divergences: [
+      "Al-Dardīr, al-Dasūqī et ʿUlaysh retiennent l'oubli du moment. Si l'on connaît le moment, mais non la somme qui a rapporté, ils attribuent le gain à la seconde, et les dates suivent les fiches 30 à 30c."
+    ],
+    exemple: "Jamal a cinq dinars datés de mouharram et cinq datés de rajab. Il fait ses comptes en chaʿban : il a vingt-trois dinars. Le gain date-t-il de l'hiver ou de l'été ? Il ne sait plus. Il retient rajab pour les deux sommes, et donne la zakât sur le tout. L'an prochain, il n'aura qu'une date à retenir.",
+    erreurs_frequentes: [
+      "Choisir la première date quand on a oublié.",
+      "Garder deux dates alors que le gain est arrivé après la seconde."
+    ],
+    termes: [
+      { ar: "شَكّ", translit: "chakk", def: "Doute : les deux possibilités se valent." }
+    ],
+    quiz: [
+      { q: "Le gain arrive en rajab, jour de la seconde date. Que fais-tu ?", choix: ["Tu donnes sur la seconde seulement", "Tu donnes sur les deux en rajab", "Tu attends mouharram", "Tu ne donnes rien"], bonne: 1, explication: "« انْتَقَلَتْ الْأُولَى إلَيْهِ وَزُكِّيَتَا مَعًا عِنْدَ حَوْلِ الثَّانِيَةِ » (al-Kharashī)." },
+      { q: "Pourquoi ne pas choisir la première date en cas d'oubli ?", choix: ["Elle est plus difficile à retenir", "Elle porte malheur", "Elle est réservée aux récoltes", "On risquerait de donner avant la date"], bonne: 3, explication: "« فَقَدْ يُزَكِّي الْأَوَّلَ قَبْلَ حَوْلِهِ » (par al-Mawwāq)." },
+      { q: "Le gain arrive en ramadan, deux mois après la seconde date. Quelle est la nouvelle date des deux sommes ?", choix: ["Mouharram", "Rajab", "Ramadan", "Aucune"], bonne: 2, explication: "« صَارَ حَوْلُهُمَا جَمِيعًا وَاحِدًا » (Ibn Bashīr, par al-Mawwāq)." },
+      { q: "Mise en situation : tu découvres un gain dans tes comptes, sans savoir s'il date de ta première date, de la seconde ou d'entre les deux. Que retiens-tu ?", choix: ["La seconde date, pour les deux sommes", "La première date", "Le jour où tu fais tes comptes", "Une date au milieu"], bonne: 0, explication: "« فَإِنَّهُمَا يُزَكَّيَانِ عِنْدَ حَوْلِ الثَّانِيَةِ » (al-ʿAdawī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "304-305" },
+    alertes: [
+      "Le « ص » de Mawāhib est altéré, et al-Dardīr imprime « كَعَبْدِهِ » (n° 1616).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 464 (Shamela 21604, page 463) ; témoins : al-Kharashī et al-ʿAdawī (91/541) ; al-Mawwāq (21611/880–881) ; ʿUlaysh (21614/572)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-31",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 31,
+    titre: "La première est dépensée après son année, et la seconde est trop petite : rien n'est dû sur la seconde",
+    titre_ar: "وَإِنْ حَالَ حَوْلُهَا فَأَنْفَقَهَا ثُمَّ حَالَ حَوْلُ الثَّانِيَةِ نَاقِصَةً فَلَا زَكَاةَ",
+    objectif: "Savoir ce que l'on doit sur une petite somme quand l'autre a été dépensée.",
+    matn: "وَإِنْ حَالَ حَوْلُهَا فَأَنْفَقَهَا ثُمَّ حَالَ حَوْلُ الثَّانِيَةِ نَاقِصَةً فَلَا زَكَاةَ",
+    regle_pratique: "Tu as deux sommes. Tu dépenses la première après sa date. Quand arrive la date de la seconde, il ne te reste qu'elle, et elle est sous le minimum : tu ne dois rien dessus.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû sur la seconde somme."
+    },
+    explication: "Tu avais dix dinars datés de mouharram et dix datés de rajab. Chacune des deux sommes s'appuyait sur l'autre pour faire vingt (fiche 29b). En mouharram, tu donnes sur la première, puis tu la dépenses. Rajab arrive. La seconde est seule, avec ses dix dinars. Plus rien ne la soutient. Pour Ibn al-Qāsim, il faut que les deux sommes soient restées ensemble toute l'année de la seconde. Ce n'est pas le cas : rien n'est dû. Khalīl met deux conditions dans sa phrase. La première a été dépensée après sa date. Et la seconde est trop petite. Si elle atteignait le minimum à elle seule, on donnerait dessus.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim", avis: "Rien n'est dû sur la seconde somme.", statut: "mashhur" },
+      { auteur: "Ashhab (at-Tawḍīḥ, dans Mawāhib)", avis: "La zakât est due : il suffit que les deux sommes aient été ensemble une partie de l'année.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَا زَكَاةَ) فِيهَا لِأَنَّهَا لَمْ تَجْتَمِعْ مَعَ الْأُولَى فِي كُلِّ الْحَوْلِ » (al-Dardīr).",
+    tarjih_hattab: "Il étend la phrase de Khalīl à deux cas : la première somme atteignait le minimum, ou non. Al-Dasūqī et ʿUlaysh trouvent sa lecture plus complète.",
+    tanbihat: [
+      "Exception de la Mudawwana : tu as aussi une troisième somme, reçue avec la seconde ou entre les deux. Si la seconde et celle-ci atteignent ensemble le minimum, tu donnes sur elles, à la date de la plus récente.",
+      "Si la première somme est dépensée avant sa date, tous s'accordent : rien n'est dû. Si c'est la seconde qui est perdue, tous s'accordent aussi (at-Tawḍīḥ, dans Mawāhib)."
+    ],
+    divergences: [],
+    exemple: "Lina a douze dinars datés de mouharram et neuf datés de rajab. En mouharram, elle donne la zakât sur douze. En safar, elle les dépense pour ses études. En rajab, il lui reste neuf dinars. Elle ne doit rien dessus.",
+    erreurs_frequentes: [
+      "Donner sur la seconde somme par habitude, sans regarder ce qui reste.",
+      "Dépenser la première somme avant sa date et croire que la zakât reste due dessus."
+    ],
+    termes: [
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Pourquoi la seconde somme n'est-elle plus soumise à la zakât ?", choix: ["Elle est trop récente", "Elle vient d'un cadeau", "Elle a été mélangée", "Elle est trop petite, et l'autre n'est plus là"], bonne: 3, explication: "« لِقُصُورِهَا عَنْ النِّصَابِ؛ لِأَنَّهَا إنَّمَا كَانَتْ تُزَكَّى نَظَرًا لِلْأُولَى » (al-Kharashī)." },
+      { q: "Qui dit que la zakât est due dans ce cas ?", choix: ["Ibn al-Qāsim", "Khalīl", "Ashhab", "Al-Kharashī"], bonne: 2, explication: "« وَقَالَ أَشْهَبُ بِوُجُوبِ الزَّكَاةِ » (at-Tawḍīḥ, dans Mawāhib)." },
+      { q: "La première est dépensée, mais la seconde compte vingt-cinq dinars. Que fais-tu à sa date ?", choix: ["Tu donnes la zakât sur vingt-cinq", "Rien", "Tu donnes sur la moitié", "Tu attends une troisième somme"], bonne: 0, explication: "Elle atteint le minimum à elle seule. Khalīl ne dispense que la seconde « نَاقِصَةً », trop petite." },
+      { q: "Mise en situation : tu as dix dinars de mouharram et dix de rajab. Tu dépenses les premiers en safar. En rajab, tu n'as que dix dinars. Que dois-tu ?", choix: ["Un quart de dinar", "Rien", "Un demi-dinar", "La zakât sur vingt"], bonne: 1, explication: "« لَا زَكَاةَ عَلَيْهِ لِأَنَّهُمَا لَمْ يَجْمَعْهُمَا حَوْلٌ » (Ibn al-Qāsim, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "305-306" },
+    alertes: [
+      "Texte : al-Kharashī (91/541) écarte la lecture d'al-Mawwāq « لِانْتِفَاءِ حَوْلِ الثَّانِيَةِ », car « la seconde » n'aurait pas d'année ; al-ʿAdawī propose « الْأُولَى », « la première », ce que dit aussi ʿUlaysh (21614/573) (n° 1633).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 464 (Shamela 21604, page 463) ; témoins : al-Kharashī et al-ʿAdawī (91/541) ; al-Mawwāq (21611/881–882) ; ʿUlaysh (21614/572–573)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-32",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 32,
+    titre: "Ce que rapporte une marchandise sans être vendue, comme un loyer : une nouvelle année commence",
+    titre_ar: "وَبِالْمُتَجَدِّدِ عَنْ سِلَعِ التِّجَارَةِ بِلَا بَيْعٍ كَغَلَّةِ عَبْدٍ",
+    objectif: "Savoir quand donner la zakât sur un loyer ou un autre revenu d'un bien.",
+    matn: "وَبِالْمُتَجَدِّدِ عَنْ سِلَعِ التِّجَارَةِ بِلَا بَيْعٍ كَغَلَّةِ عَبْدٍ",
+    regle_pratique: "Le loyer d'une maison que tu possèdes commence sa propre année le jour où tu le reçois. C'est vrai pour ta propre maison, et même pour une maison achetée pour être revendue.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû avant la fin de cette année."
+    },
+    explication: "Une chose peut rapporter de deux façons. On la vend plus cher qu'on ne l'a achetée : c'est un gain, qui suit l'année du capital (fiche 24). Ou bien on la garde, et elle donne quelque chose : un loyer, du lait, de la laine. C'est la غَلَّة (ghalla), le revenu. Le revenu n'est pas un gain. Il commence une année à lui, comme un cadeau. L'exemple de Khalīl est celui de son temps : un esclave acheté pour être revendu, et que l'on louait en attendant. Les commentateurs citent aussi la maison. Khalīl choisit le cas le plus discuté, un bien acheté pour le commerce. À plus forte raison, la règle vaut pour la maison achetée pour l'habiter ou pour la louer. Une seule exception, déjà vue : le bien que l'on a loué soi-même pour le relouer (fiche 24b).",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Laine, lait, beurre, loyer d'une maison achetée pour le commerce : de l'argent nouveau, une année à partir de la réception.", statut: "mashhur" },
+      { auteur: "Mālik, transmis par Ziyād (dans Mawāhib)", avis: "Ce revenu suit l'année de l'argent qui a servi à acheter le bien.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : le revenu est reçu « بِلَا بَيْعٍ) لَهَا وَإِلَّا كَانَ الزَّائِدُ عَلَى ثَمَنِهَا رِبْحًا يُزَكَّى لِحَوْلِ أَصْلِهِ » (al-Dardīr).",
+    tarjih_hattab: "Il trouverait la phrase de Khalīl plus claire s'il avait parlé de « biens » de commerce, et non de seules « marchandises ».",
+    tanbihat: [
+      "Mālik et ses disciples : que le bien ait été acheté pour le commerce, pour la location, pour soi, ou reçu en héritage, son revenu est de l'argent nouveau (an-Nawādir, cité par al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Mourad achète un appartement pour le revendre. En attendant un acheteur, il le loue. Le 1er safar, on lui verse d'avance vingt-deux dinars pour l'année entière. Il les garde. Le 1er safar suivant, il donne la zakât dessus. Quand il vendra l'appartement, le prix suivra une autre règle, celle du commerce.",
+    erreurs_frequentes: [
+      "Confondre le loyer d'un bien et le gain de sa vente.",
+      "Croire qu'un loyer n'est jamais soumis à la zakât."
+    ],
+    termes: [
+      { ar: "غَلَّة", translit: "ghalla", def: "Ce que rapporte un bien que l'on garde : loyer, fruits d'un arbre…" }
+    ],
+    quiz: [
+      { q: "Tu loues ta maison et reçois le loyer aujourd'hui. Quand commence son année ?", choix: ["Aujourd'hui", "Le jour où tu as acheté la maison", "Le premier mouharram", "Le jour où tu vendras la maison"], bonne: 0, explication: "« يُسْتَقْبَلُ بِذَلِكَ حَوْلًا مِنْ يَوْمِ حُصُولِهِ » (al-Kharashī)." },
+      { q: "Laquelle de ces sommes est un gain, et non un revenu ?", choix: ["Le loyer d'une boutique", "Le prix du lait de tes brebis", "Le loyer d'un camion", "Ce qu'une marchandise rapporte de plus à la revente"], bonne: 3, explication: "« وَالْمُتَجَدِّدُ بِالْبَيْعِ رِبْحٌ يُضَمُّ لِأَصْلِهِ » (ʿUlaysh)." },
+      { q: "Quel loyer suit pourtant l'année du capital ?", choix: ["Celui d'une maison héritée", "Celui d'un bien que l'on a loué pour le relouer", "Celui d'une maison achetée pour l'habiter", "Celui d'une maison achetée pour la louer"], bonne: 1, explication: "« وَأَمَّا السِّلَعُ الْمُكْتَرَاةُ لِلتِّجَارَةِ فَإِنَّ غَلَّتَهَا كَالرِّبْحِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu possèdes un studio que tu loues. Tu dépenses chaque loyer pour vivre. À la fin de l'année, il ne reste rien. Que dois-tu ?", choix: ["Un quarantième de tous les loyers", "Un quarantième du prix du studio", "Rien", "Un dixième des loyers"], bonne: 2, explication: "Aucun loyer n'est resté un an chez toi. Son année ne commence qu'à la réception (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "306-308" },
+    alertes: [
+      "L'exemple de Khalīl relève du droit ancien de l'esclavage ; il est exposé au passé.",
+      "Si tu reçois chaque mois un loyer que tu gardes en partie, voir les fiches 29 et 29b sur les sommes qui se suivent.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 465 (Shamela 21604, page 464) ; témoins : al-Kharashī et al-ʿAdawī (91/541–542) ; al-Mawwāq (21611/882) ; ʿUlaysh (21614/573)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-33",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 33,
+    titre: "De même pour ce que verse un esclave qui rachète sa liberté (droit ancien)",
+    titre_ar: "وَكِتَابَةٍ",
+    objectif: "Comprendre un exemple du droit ancien sur la différence entre revenu et vente.",
+    matn: "وَكِتَابَةٍ",
+    regle_pratique: "Autrefois, un esclave pouvait racheter sa liberté par des versements. Pour le maître, chaque versement reçu commençait une nouvelle année, comme un loyer.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Rien n'était dû avant la fin de cette année."
+    },
+    explication: "Cette fiche parle d'un droit qui n'a plus cours. On la garde pour comprendre le livre. Le contrat s'appelait كِتَابَة (kitâba) : l'esclave versait une somme en plusieurs fois, puis il était libre. Khalīl suppose que le maître l'avait acheté pour le revendre. Les versements étaient-ils alors un prix de vente ? Si oui, c'était un gain, et il suivait l'année du capital. L'école répond non. La preuve : si l'esclave n'arrivait pas au bout, il ne récupérait pas ce qu'il avait versé. Dans une vraie vente, on le lui aurait rendu. Ces versements étaient donc un revenu, et l'année partait de leur réception.",
+    aqwal: [
+      { auteur: "Avis le plus répandu (al-Ḥaṭṭāb) ; al-Mudawwana, selon Ibn ʿArafa", avis: "Les versements sont un revenu : une nouvelle année commence.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution par al-Lakhmī (al-Mawwāq)", avis: "Les versements sont le prix de la personne.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « لِأَنَّ الْكِتَابَةَ لَيْسَتْ بَيْعًا حَقِيقِيًّا وَإِلَّا لَرَجَعَ الْعَبْدُ بِمَا دَفَعَ إنْ عَجَزَ » (al-Dasūqī).",
+    tarjih_hattab: "Le maître pouvait aussi vendre ce contrat à quelqu'un d'autre. Ibn ʿArafa rapporte deux avis sur ce prix. Pour al-Ḥaṭṭāb, il est plus clair d'y voir un revenu, avec une nouvelle année.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Dans un registre ancien, un marchand passe ce contrat avec un esclave. Il reçoit de lui vingt dinars en une fois, au mois de rajab. Il les garde. Au mois de rajab suivant, il donne la zakât dessus : un demi-dinar. L'année de son commerce, qui finissait en mouharram, ne comptait pas pour cette somme.",
+    erreurs_frequentes: [
+      "Prendre ces versements pour un prix de vente.",
+      "Lire cette règle comme si elle décrivait une pratique d'aujourd'hui."
+    ],
+    termes: [
+      { ar: "كِتَابَة", translit: "kitâba", def: "Contrat par lequel un esclave rachetait sa liberté en plusieurs versements ; droit classique." },
+      { ar: "مُكَاتَب", translit: "moukâtab", def: "Esclave qui avait convenu avec son maître de racheter sa liberté par versements." }
+    ],
+    quiz: [
+      { q: "Comment l'école voyait-elle ces versements ?", choix: ["Comme une dette", "Comme un prix de vente", "Comme une aumône", "Comme un revenu"], bonne: 3, explication: "« لِأَنَّ الْمَأْخُوذَ مِنْ النُّجُومِ غَلَّةٌ لَا ثَمَنٌ عَنْ رَقَبَتِهِ » (al-Kharashī)." },
+      { q: "Quelle preuve donnait-on ?", choix: ["Les versements étaient petits", "Rien n'était rendu en cas d'échec", "Le contrat était écrit", "Le maître pouvait refuser"], bonne: 1, explication: "« وَإِلَّا لَأَخَذَهُ الْعَبْدُ إذَا عَجَزَ » (al-Kharashī) : un prix, lui, aurait été rendu." },
+      { q: "Le contrat était vendu à un autre. Que pensait al-Ḥaṭṭāb de ce prix ?", choix: ["Il suivait l'année du commerce", "Il n'était jamais soumis à la zakât", "C'était un revenu, avec une nouvelle année", "Il fallait le rendre"], bonne: 2, explication: "« وَالظَّاهِرُ أَنَّهُ غَلَّةٌ يُسْتَقْبَلُ بِهَا حَوْلًا » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : en lisant Khalīl, un ami veut classer ces versements avec les gains de la fiche 24. Que lui réponds-tu ?", choix: ["Ce n'est pas une vente, donc pas un gain", "Il a raison", "Il a raison si la somme est grande", "Cela dépend du mois"], bonne: 0, explication: "« أَيْ حَقِيقِيٌّ وَالْكِتَابَةُ بَيْعٌ حُكْمِيٌّ؛ لِأَنَّهَا عِتْقٌ » (al-Kharashī) : c'est d'abord une libération." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "309" },
+    alertes: [
+      "Droit classique de l'esclavage : exposé au passé, pour lire Khalīl.",
+      "Le « ص » de Mawāhib porte « وَكِتَابَةٌ », et al-Kharashī « وَكِتَابَتِهِ » (n° 1617).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 465 (Shamela 21604, page 464) ; témoins : al-Kharashī et al-ʿAdawī (91/541–542) ; al-Mawwāq (21611/883) ; ʿUlaysh (21614/573)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-33b",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 33,
+    titre: "De même pour le prix des fruits, quand on a acheté les arbres pour les revendre",
+    titre_ar: "وَثَمَرَةِ مُشْتَرًى",
+    objectif: "Savoir compter l'année pour des fruits vendus, quand les arbres sont une marchandise.",
+    matn: "وَثَمَرَةِ مُشْتَرًى",
+    regle_pratique: "Tu achètes un verger pour le revendre. Les arbres donnent des fruits, et tu les cueilles pour les vendre. Le prix des fruits commence une nouvelle année le jour où tu le reçois. Le prix des arbres, lui, suit l'année de ton capital.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû sur le prix des fruits avant la fin de cette année."
+    },
+    explication: "Les fruits sont aux arbres ce que le loyer est à la maison : un revenu. Leur prix est donc de l'argent nouveau. Tu te retrouves avec deux dates, l'une pour les arbres, l'autre pour les fruits. Que se passe-t-il si tu vends tout ensemble ? Regarde les fruits. S'ils ne sont pas encore mûrs, ils ne comptent pas à part : tout le prix suit les arbres. S'ils sont mûrs, on partage le prix entre les arbres et les fruits, selon leur valeur (al-Dasūqī). N'oublie pas la récolte elle-même. Si ce sont des dattes ou du raisin, et qu'elles atteignent cinq wasq, tu donnes d'abord le dixième ou le vingtième. Leur prix commence quand même une nouvelle année.",
+    aqwal: [
+      { auteur: "Al-Mudawwana (par al-Mawwāq) ; Ibn ʿAbd as-Salām", avis: "Le prix des fruits est de l'argent nouveau, que la récolte ait été ou non soumise à la zakât.", statut: "mashhur" },
+      { auteur: "Avis isolé, selon Ibn ʿAbd as-Salām (dans Mawāhib)", avis: "Le prix des fruits suit l'année du capital, ou le jour où l'on a donné la zakât de la récolte si elle y était soumise.", statut: "shadh" }
+    ],
+    muatamad: "Confirmé : « كَثَمَنِ غَيْرِ الْمُؤَبَّرِ » : on compte une nouvelle année ; « أَيْ عَيْنُ الثَّمَرَةِ فَإِنَّهُ يَسْتَقْبِلُ بِثَمَنِهَا حَوْلًا » (al-Dasūqī), même si la récolte a déjà payé sa zakât.",
+    tarjih_hattab: "Il montre que la suite du texte de Khalīl, sur la récolte soumise à la zakât (fiche 37), ne s'applique pas à ces fruits : la lire ainsi irait contre l'avis le plus répandu.",
+    tanbihat: [
+      "Des fruits vendus avec les arbres, mûrs mais non soumis à la zakât (une pomme, une grenade, ou moins de cinq wasq) : on discute s'ils comptent à part ou suivent les arbres. S'ils ont été cueillis, ils comptent à part, sans discussion (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Farid achète un champ de grenadiers pour le revendre. Son commerce a pour date mouharram. À l'automne, il cueille les grenades et en vend pour vingt et un dinars, le 10 rabiʿ. Il revend le champ en chawwal. En mouharram, il donne la zakât sur le prix du champ. Pour les vingt et un dinars, il attend le 10 rabiʿ suivant.",
+    erreurs_frequentes: [
+      "Tout mettre à la même date.",
+      "Oublier la zakât de la récolte elle-même, quand ce sont des dattes ou du raisin."
+    ],
+    termes: [
+      { ar: "غَلَّة", translit: "ghalla", def: "Ce que rapporte un bien que l'on garde : loyer, fruits d'un arbre…" }
+    ],
+    quiz: [
+      { q: "Tu vends des pêches de ton verger, acheté pour être revendu. Quand commence l'année de leur prix ?", choix: ["Le jour où tu as acheté le verger", "Le jour où tu reçois le prix", "Le jour où l'arbre a fleuri", "Le jour où tu revends le verger"], bonne: 1, explication: "« وَإِنْ بَاعَ الثَّمَرَةَ فَهِيَ فَائِدَةٌ يَسْتَقْبِلُ بِثَمَنِهَا حَوْلًا بَعْدَ قَبْضِهَا » (al-Mudawwana, par al-Mawwāq)." },
+      { q: "Tu vends les arbres avec leurs fruits encore verts. Que fais-tu du prix ?", choix: ["Tu le partages en deux moitiés", "Tout commence une nouvelle année", "Tout suit l'année du capital", "Rien n'est dû dessus"], bonne: 2, explication: "« وَإِنْ بَاعَهَا مَعَ الْأَصْلِ قَبْلَ طِيبِهَا زَكَّى ثَمَنَ الْجَمِيعِ لِحَوْلِ الْأَصْلِ » (ʿUlaysh)." },
+      { q: "Et si tu les vends avec leurs dattes mûres, qui dépassent cinq wasq ?", choix: ["Tu partages le prix entre les arbres et les fruits", "Tout suit les arbres", "Tout suit les fruits", "La vente est nulle"], bonne: 0, explication: "« فُضَّ الثَّمَنُ عَلَى قِيمَةِ الْأَصْلِ وَالثَّمَرَةِ » (al-Dasūqī)." },
+      { q: "Mise en situation : tes palmiers, achetés pour le commerce, donnent six wasq de dattes. Tu les cueilles et les vends. Que dois-tu ?", choix: ["Rien sur les dattes", "Seulement un quarantième du prix, aussitôt", "Deux fois le dixième", "La zakât de la récolte, puis une année à compter pour le prix"], bonne: 3, explication: "« ثُمَّ جَذَّهَا فَأَدَّى مِنْهَا الصَّدَقَةَ » (al-Mudawwana, par al-Mawwāq), et le prix est ensuite de l'argent nouveau." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "306-308" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; al-Ḥaṭṭāb l'explique longuement avec le segment 32.",
+      "Texte : al-Mawwāq (21611/883), citant la Mudawwana sur le prix des arbres, porte « فَلْيَتْرُكْ ثَمَنَهُ إذَا قَبَضَهُ لِتَمَامِ حَوْلٍ », « qu'il laisse ce prix » ; lecture proposée : « فَلْيُزَكِّ », « qu'il en donne la zakât », comme le demande la suite du passage (n° 1634).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 465 (Shamela 21604, page 464) ; témoins : al-Kharashī et al-ʿAdawī (91/541–542) ; al-Mawwāq (21611/883–884) ; ʿUlaysh (21614/573)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-34",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 34,
+    titre: "Sauf les fruits déjà fécondés le jour de l'achat, selon Khalīl",
+    titre_ar: "إلَّا الْمُؤَبَّرَةَ",
+    objectif: "Savoir ce que l'on fait des fruits déjà formés le jour où l'on achète les arbres.",
+    matn: "إلَّا الْمُؤَبَّرَةَ",
+    regle_pratique: "Même si les fruits étaient déjà fécondés le jour où tu as acheté les arbres pour les revendre, leur prix commence une nouvelle année, si tu les vends à part ou une fois mûrs. C'est l'avis retenu, contre celui de Khalīl.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû sur le prix des fruits avant la fin de cette année."
+    },
+    explication: "On féconde les palmiers à la main : on accroche une fleur mâle sur les grappes femelles, pour que les dattes tiennent. C'est le تَأْبِير (ta'bîr). Khalīl raisonne ainsi : si c'était déjà fait le jour de l'achat, tu as acheté deux marchandises, les arbres et les fruits. Le prix des fruits serait donc un gain, à l'année du capital. Mais cette idée vient d'une déduction d'un maître de ʿAbd al-Ḥaqq, et non d'un texte de l'école. Ibn Muḥriz rapporte l'inverse des savants de l'école : une nouvelle année, comme pour tous les fruits. Al-Dardīr, al-Dasūqī et ʿUlaysh le suivent. Un seul cas reste à part : les fruits étaient déjà mûrs le jour de l'achat. Certains commentateurs y voient bien une seconde marchandise.",
+    aqwal: [
+      { auteur: "Les savants de l'école, selon Ibn Muḥriz (at-Tawḍīḥ, dans Mawāhib)", avis: "Une nouvelle année pour le prix des fruits, même s'ils étaient fécondés le jour de l'achat.", statut: "qawl" },
+      { auteur: "ʿAbd al-Ḥaqq, d'après un de ses maîtres ; suivi par Khalīl et al-Kharashī", avis: "Ces fruits sont une seconde marchandise : leur prix suit l'année du capital.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé, contre la lettre de Khalīl : « لَكِنَّ الْمُعْتَمَدَ فِي الثَّمَرَةِ الْمُؤَبَّرَةِ الِاسْتِقْبَالُ إذَا بِيعَتْ مُفْرَدَةً أَوْ مَعَ الْأَصْلِ بَعْدَ طِيبِهَا كَغَيْرِهَا وَلَوْ زُكِّيَتْ عَيْنُهَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Nāfiʿ rapporte de Mālik, pour un champ de céréales acheté avec sa terre, une nouvelle année ; il précise : si le grain n'était pas encore bon à récolter le jour de l'achat (an-Nawādir, cité par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Ibn Muḥriz, tout en rapportant l'avis de l'école, trouve que la logique d'Ibn al-Qāsim mènerait plutôt à l'année du capital (at-Tawḍīḥ, dans Mawāhib)."
+    ],
+    exemple: "Au printemps, Rachid achète des palmiers pour les revendre. Les grappes ont déjà été fécondées. En automne, il cueille les dattes, quatre wasq, et les vend vingt dinars le 15 rabiʿ. Selon l'avis retenu, il attend le 15 rabiʿ suivant pour donner la zakât sur cet argent.",
+    erreurs_frequentes: [
+      "Appliquer la lettre de Khalīl sans savoir que ses commentateurs l'ont corrigée.",
+      "Confondre des fruits fécondés et des fruits mûrs."
+    ],
+    termes: [
+      { ar: "تَأْبِير", translit: "ta'bîr", def: "Fécondation des palmiers : on fixe une fleur mâle sur les grappes femelles." }
+    ],
+    quiz: [
+      { q: "Quel est l'avis retenu pour le prix de ces fruits ?", choix: ["Une nouvelle année commence", "Il suit l'année du capital", "Rien n'est jamais dû", "On donne aussitôt"], bonne: 0, explication: "« وَقِيلَ يَسْتَقْبِلُ بِهِ حَوْلًا كَثَمَنِ غَيْرِ الْمُؤَبَّرِ وَهُوَ الْمُعْتَمَدُ » (al-Dasūqī)." },
+      { q: "D'où vient l'avis repris par Khalīl ?", choix: ["De la Mudawwana", "De la déduction d'un maître de ʿAbd al-Ḥaqq", "D'une parole de Mālik", "D'Ashhab"], bonne: 1, explication: "« إنَّمَا هُوَ تَخْرِيجٌ ذَكَرَهُ عَبْدُ الْحَقِّ عَنْ بَعْضِ شُيُوخِهِ » (al-Dasūqī)." },
+      { q: "Dans quel cas certains commentateurs parlent-ils d'une seconde marchandise ?", choix: ["Des fruits à peine en fleur", "Des arbres sans fruits", "Des fruits d'une autre espèce", "Des fruits déjà mûrs le jour de l'achat"], bonne: 3, explication: "« نَعَمْ إنْ كَانَتْ حِينَ الشِّرَاءِ قَدْ طَابَتْ فَقَالَ بَعْضُ شُرَّاحِ ابْنِ الْحَاجِبِ إنَّهَا كَسِلْعَةٍ » (al-Dasūqī)." },
+      { q: "Mise en situation : tu achètes des palmiers déjà fécondés, pour les revendre. Tu vends les dattes vingt-deux dinars en ramadan. L'année de ton commerce finit en mouharram. Quand donnes-tu sur ces vingt-deux dinars ?", choix: ["En mouharram", "Tout de suite", "Au ramadan suivant", "Jamais"], bonne: 2, explication: "L'avis retenu est « الِاسْتِقْبَالُ » (al-Dardīr) : une année entière à partir de la réception." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "309" },
+    alertes: [
+      "La règle pratique suit le muʿtamad, et non la lettre du matn.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 465 (Shamela 21604, page 464) ; témoins : al-Kharashī et al-ʿAdawī (91/542) ; al-Mawwāq (21611/884) ; ʿUlaysh (21614/573–574)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-277 */
 ]);
