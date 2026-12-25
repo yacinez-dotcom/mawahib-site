@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.77
+/* Données — Glossaire, partie 3 — v2.78
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -241,7 +241,8 @@
    v2.74 : 1 terme de l’unité 278 (zak-01-03-35 à -37) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.75 : 2 termes de l’unité 280 (zak-01-04-01 à -07) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.76 : 2 termes de l’unité 281 (zak-01-04-08 à -12) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.77 : 5 termes de l’unité 284 (zak-01-05-01 à -05) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.77 : 5 termes de l’unité 284 (zak-01-05-01 à -05) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.78 : 3 termes de l’unité 285 (zak-01-05-05b à -09b) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1284,6 +1285,10 @@ App.data.ajouterTermes([
   { ar: "مُعَاوَضَة", translit: "mouʿâwada", def: "Échange où chacun donne une chose contre une autre, comme une vente." },
   { ar: "خُلْع", translit: "khoulʿ", def: "Séparation où la femme donne un bien à son mari pour qu'il la libère du mariage." },
   { ar: "عَيْن", translit: "ʿayn", def: "Ici, l'or et l'argent, par opposition aux objets et aux marchandises." },
-  { ar: "نَاضّ", translit: "nâdd", def: "Argent comptant : l'or ou l'argent que l'on touche en vendant sa marchandise." }
+  { ar: "نَاضّ", translit: "nâdd", def: "Argent comptant : l'or ou l'argent que l'on touche en vendant sa marchandise." },
+  /* Unité 285 */
+  { ar: "سَلَم", translit: "salam", def: "Achat payé d'avance : on verse le prix tout de suite, et la marchandise est livrée plus tard." },
+  { ar: "تَقْوِيم", translit: "taqwîm", def: "Estimation : dire ce qu'une chose vaut en or ou en argent, sans la vendre." },
+  { ar: "بَوَار", translit: "bawâr", def: "Le fait qu'une marchandise ne trouve plus d'acheteur." }
 /* FIN-GLOSSAIRE */
 ]);
