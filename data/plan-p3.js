@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.12 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.13 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -42,7 +42,11 @@
           Shamela 21604/454–465), contrôlés sur al-Kharashī (91/531–543), al-Mawwāq, ʿUlaysh (21614/561–575) et le Mukhtaṣar seul
           (11355/79–80) (unité 271, n° 1603 à 1619).
    v1.11 : zak-01-03-06b a bien son « ص » dans Mawāhib (569/845, « ص. ») : 39 lemmes et 13 segments sans « ص » (unité 273).
-   v1.12 : zak-01-03-35b a bien son « ص » dans Mawāhib (569/859, imprimé « ،(، وَإِنْ اكْتَرَى ») : 40 lemmes et 12 segments sans « ص » (unité 278). */
+   v1.12 : zak-01-03-35b a bien son « ص » dans Mawāhib (569/859, imprimé « ،(، وَإِنْ اكْتَرَى ») : 40 lemmes et 12 segments sans « ص » (unité 278).
+   v1.13 : faṣl zak-01-04 (la zakât de l'argent prêté), 21 segments : 14 lemmes du « ص » de Mawāhib (t. 2, p. 310–317, Shamela
+          569/860–867) et 3 segments sans « ص », d'après al-Dardīr (t. 1, p. 466–472, Shamela 21604/465–471), contrôlés sur
+          al-Kharashī (91/543–549), al-Mawwāq (21611/886–898), ʿUlaysh (21614/575–580) et le Mukhtaṣar seul (11355/81–82)
+          (unité 279, n° 1636 à 1643). */
 App.data.completerPlan({
   kutub: [
     {
@@ -562,12 +566,34 @@ App.data.completerPlan({
                 { id: "zak-01-03-37", titre: "La récolte est elle-même soumise à la zakât : on la donne, puis on la donne sur le prix une année après", titre_ar: "وَإِنْ وَجَبَتْ زَكَاةٌ فِي عَيْنِهَا زَكَّى ثُمَّ زَكَّى الثَّمَنَ لِحَوْلِ التَّزْكِيَةِ" } /* t. 2, p. 310 ; « ص » : début seulement */
               ]
             },
-            /* zak-01-04 — t. 2, p. 310–318 (569/860–868) — 16 lemmes ; al-Dardīr, t. 1, p. 466–472 (21604/465–471) ; premier segment : « وَإِنَّمَا يُزَكَّى دَيْنٌ » ; masāʾil à relever */
+            /* zak-01-04 — t. 2, p. 310–317 (Shamela 569/860–867) — 14 lemmes du « ص » (découpés : 01, 13, 14 ; 09 et 10 se partagent deux lemmes), 3 segments sans « ص » ; al-Dardīr, t. 1, p. 466–472 (21604/465–471) */
             {
               id: "zak-01-04",
               titre: "La zakât de l'argent prêté",
               titre_ar: "زَكَاةُ الدَّيْنِ",
-              masail: []
+              masail: [
+                { id: "zak-01-04-01", titre: "L'argent prêté : la zakât concerne ce que l'on avait en main avant de le prêter, ou le prix d'une marchandise vendue à crédit", titre_ar: "وَإِنَّمَا يُزَكَّى دَيْنٌ إنْ كَانَ أَصْلُهُ عَيْنًا بِيَدِهِ أَوْ عَرْضَ تِجَارَةٍ" }, /* t. 2, p. 310 ; début d'un lemme découpé en deux */
+                { id: "zak-01-04-01b", titre: "On ne paie qu'une fois remboursé, en or ou en argent", titre_ar: "وَقُبِضَ عَيْنًا" }, /* t. 2, p. 310 ; fin du même lemme */
+                { id: "zak-01-04-02", titre: "Même si l'on a offert cette somme à quelqu'un, et que c'est lui qui la reçoit", titre_ar: "وَلَوْ بِهِبَةٍ" }, /* t. 2, p. 311 */
+                { id: "zak-01-04-03", titre: "Ou si l'on règle sa propre dette en chargeant son débiteur de la payer", titre_ar: "أَوْ إحَالَةٍ" }, /* t. 2, p. 312 ; « ص » : « أَوْ بِإِحَالَةٍ », même sens */
+                { id: "zak-01-04-04", titre: "Il faut que la somme remboursée atteigne le minimum, en une ou plusieurs fois", titre_ar: "كَمُلَ بِنَفْسِهِ" }, /* t. 2, p. 312 ; al-Dardīr : « كَمَّلَ » (n° 1636) */
+                { id: "zak-01-04-05", titre: "Même si le premier versement a disparu avant le second", titre_ar: "وَلَوْ تَلِفَ الْمُتَمُّ" }, /* t. 2, p. 312 */
+                { id: "zak-01-04-06", titre: "Ou qu'elle l'atteigne avec une autre somme, possédée elle aussi depuis une année", titre_ar: "أَوْ بِفَائِدَةٍ جَمَعَهُمَا مِلْكٌ وَحَوْلٌ" }, /* t. 2, p. 313 ; « ص » : « أَوْ فَائِدَةٍ », même sens */
+                { id: "zak-01-04-07", titre: "Ou avec le métal tiré d'une mine, selon l'avis rapporté", titre_ar: "أَوْ بِمَعْدِنٍ عَلَى الْمَنْقُولِ" }, /* t. 2, p. 313 ; « ص » : « عَلَى الْمَقُولِ » seulement (n° 1637) */
+                { id: "zak-01-04-08", titre: "On paie pour une seule année, même si le prêt a duré plus longtemps", titre_ar: "لِسَنَةٍ مِنْ أَصْلِهِ" }, /* t. 2, p. 313 */
+                { id: "zak-01-04-09", titre: "Un cadeau ou une indemnité que l'on tarde à encaisser : une année entière commence quand on les reçoit", titre_ar: "وَلَوْ فَرَّ بِتَأْخِيرِهِ إنْ كَانَ عَنْ كَهِبَةٍ أَوْ أَرْشٍ" }, /* t. 2, p. 314 ; un lemme et le début du suivant ; al-Kharashī ajoute « اسْتَقْبَلَ », le mot sous-entendu */
+                { id: "zak-01-04-10", titre: "Un bien personnel vendu à crédit, dont on tarde exprès à encaisser le prix : on paierait pour chaque année, selon Khalīl", titre_ar: "لَا عَنْ مُشْتَرًى لِلْقِنْيَةِ وَبَاعَهُ لِأَجَلٍ فَلِكُلٍّ" }, /* t. 2, p. 314 ; fin du même lemme ; al-Dardīr : faible, une année entière commence à la réception */
+                { id: "zak-01-04-10b", titre: "Un loyer, ou le prix d'un bien reçu en cadeau, que l'on tarde exprès à encaisser : deux avis", titre_ar: "وَعَنْ إجَارَةٍ أَوْ عَرْضٍ مُفَادٍ قَوْلَانِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 469 : « إجَازَةِ » (n° 1638) ; le muʿtamad est une année entière après la réception */
+                { id: "zak-01-04-10c", titre: "Quand un versement complète le précédent, l'année commence ce jour-là", titre_ar: "وَحَوْلُ الْمُتَمِّ مِنْ التَّمَامِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 469 */
+                { id: "zak-01-04-11", titre: "Mais non si la somme n'a diminué qu'après avoir été soumise à la zakât : chaque versement garde sa date", titre_ar: "لَا إنْ نَقَصَ بَعْدَ الْوُجُوبِ" }, /* t. 2, p. 315 */
+                { id: "zak-01-04-12", titre: "Le minimum une fois atteint, on paie sur chaque versement suivant, même petit", titre_ar: "ثُمَّ زَكَّى الْمَقْبُوضَ وَإِنْ قَلَّ" }, /* t. 2, p. 315 */
+                { id: "zak-01-04-13", titre: "Deux petits versements, une marchandise achetée avec chacun, les deux possédées en même temps : on paie sur les deux ventes", titre_ar: "وَإِنْ اقْتَضَى دِينَارًا فَآخَرَ فَاشْتَرَى بِكُلٍّ سِلْعَةً بَاعَهَا بِعِشْرِينَ فَإِنْ بَاعَهَا مَعًا أَوْ إحْدَاهُمَا بَعْدَ شِرَاءِ الْأُخْرَى زَكَّى الْأَرْبَعِينَ" }, /* t. 2, p. 315 ; début d'un lemme découpé en deux ; « ص » : sans « مَعًا » (n° 1639) ; al-Dardīr : le muʿtamad est plus étroit */
+                { id: "zak-01-04-13b", titre: "Sinon, on paie sur la première vente et sur le dinar de l'autre versement", titre_ar: "وَإِلَّا أَحَدًا وَعِشْرِينَ" }, /* t. 2, p. 315 ; fin du même lemme ; « ص » : « إحْدَى » (n° 1639) */
+                { id: "zak-01-04-13c", titre: "Un versement dont on a oublié la date se rattache au versement précédent ; pour l'argent nouveau, c'est l'inverse", titre_ar: "وَضُمَّ لِاخْتِلَاطِ أَحْوَالِهِ آخِرٌ لِأَوَّلٍ عَكْسُ الْفَوَائِدِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 470–471 ; ʿUlaysh : sans « آخِرٌ » (n° 1640) */
+                { id: "zak-01-04-14", titre: "Un versement s'ajoute à tous les autres ; l'argent nouveau, seulement aux versements qui le suivent", titre_ar: "وَالِاقْتِضَاءُ لِمِثْلِهِ مُطْلَقًا وَالْفَائِدَةُ لِلْمُتَأَخِّرِ مِنْهُ" }, /* t. 2, p. 317 ; début d'un lemme découpé en trois */
+                { id: "zak-01-04-14b", titre: "Exemple : on reçoit cinq dinars d'un prêt, puis dix d'argent nouveau, puis dix du prêt : on paie sur les vingt derniers", titre_ar: "فَإِنْ اقْتَضَى خَمْسَةً بَعْدَ حَوْلٍ ثُمَّ اسْتَفَادَ عَشَرَةً وَأَنْفَقَهَا بَعْدَ حَوْلِهَا ثُمَّ اقْتَضَى عَشَرَةً زَكَّى الْعَشَرَتَيْنِ" }, /* t. 2, p. 317 ; suite du même lemme ; « ص » : « فَأَنْفَقَهَا فَعَلَى حَوْلِهَا », « الْعِشْرِينَ » (n° 1641) */
+                { id: "zak-01-04-14c", titre: "Et sur les cinq premiers aussi, si le prêt en rapporte encore cinq", titre_ar: "وَالْأُولَى إنْ اقْتَضَى خَمْسَةً" } /* t. 2, p. 317 ; fin du même lemme ; « ص » et ʿUlaysh : « وَالْأَوْلَى » (n° 1642) */
+              ]
             },
             /* zak-01-05 — t. 2, p. 318–334 (569/868–884) — 33 lemmes ; al-Dardīr, t. 1, p. 472–486 (21604/471–485) ; premier segment : « وَإِنَّمَا يُزَكَّى عَرْضٌ لَا زَكَاةَ فِي عَيْنِهِ » ; masāʾil à relever */
             {
