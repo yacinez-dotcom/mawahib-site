@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 5 — v1.0
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 5 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-03 (l'or et l'argent).
    v1.0 : unité 274 — zak-01-03-13 à -18, l'argent hérité ou légué, les dettes, le poids et la valeur, les bijoux (Mawāhib, t. 2,
           p. 297–300 ; al-Dardīr / al-Dasūqī, t. 1, p. 458–460) (2026-12-25) ; n° 1625 et 1626 ; témoins : al-Kharashī et al-ʿAdawī
-          (91/535–536), al-Mawwāq (21611/869–873), ʿUlaysh (21614/566–568), at-Tawḍīḥ (14442/723), Ibn ʿArafa (16968/408–409). */
+          (91/535–536), al-Mawwāq (21611/869–873), ʿUlaysh (21614/566–568), at-Tawḍīḥ (14442/723), Ibn ʿArafa (16968/408–409).
+   v1.1 : unité 275 — zak-01-03-18b à -23, les bijoux dispensés et ceux qui ne le sont pas (Mawāhib, t. 2, p. 299–301 ;
+          al-Dardīr / al-Dasūqī, t. 1, p. 460–461) (2026-12-25) ; n° 1627 et 1628 ; témoins : al-Kharashī et al-ʿAdawī
+          (91/536–537), al-Mawwāq (21611/871–874), ʿUlaysh (21614/568–569), Ibn ʿArafa (16968/409–410). */
 App.data.ajouterFiches([
   /* Unité 274 — zak-01-03-13 à -18 : l'argent hérité ou légué, les dettes, le poids et la valeur, les bijoux */
   {
@@ -379,6 +382,391 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 460 (Shamela 21604, page 459) ; témoins : al-Kharashī et al-ʿAdawī (91/536) ; al-Mawwāq (21611/873) ; ʿUlaysh (21614/568)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-274 */
+  /* Unité 275 — zak-01-03-18b à -23 : les bijoux dispensés, et ceux qui ne le sont pas */
+  {
+    id: "zak-01-03-18b",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 18,
+    titre: "Même si le bijou permis appartient à un homme",
+    titre_ar: "أَوْ كَانَ لِرَجُلٍ",
+    objectif: "Savoir quels bijoux un homme peut posséder sans devoir la zakât dessus.",
+    matn: "أَوْ كَانَ لِرَجُلٍ",
+    regle_pratique: "Un homme ne doit pas la zakât sur sa bague d'argent, ni sur les bijoux qu'il possède pour que sa femme ou sa fille les portent dès maintenant.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû sur ces bijoux."
+    },
+    explication: "La dispense des bijoux n'est pas réservée aux femmes. Un homme en profite dans deux cas. Premier cas : ce qu'il a le droit de porter lui-même. Les textes citent sa bague d'argent, le nez ou les dents en or qui remplacent les siens, l'ornement de son sabre et de son exemplaire du Coran. Second cas : les bijoux qui restent à lui, mais que portent sa femme ou sa fille. Al-Dardīr y met une condition : elles doivent être là, et en âge de se parer. Un bracelet acheté pour une fille à naître, ou encore trop petite, n'est pas dispensé. Pourquoi ? Personne ne le porte : il attend. Et s'il a donné le bijou à sa femme pour de bon ? Alors il est à elle, et l'on revient à la fiche 16.",
+    aqwal: [
+      { auteur: "Avis rapporté sans attribution par Ibn ʿAbd al-Barr (chez Ibn ʿArafa)", avis: "La zakât est due sur les bijoux d'un homme.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « اتَّخَذَهُ لِنَفْسِهِ كَخَاتَمٍ وَأَنْفٍ وَأَسْنَانٍ وَحِلْيَةِ مُصْحَفٍ وَسَيْفٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un nez en or, ou un fil d'or qui tient les dents : pas de zakât (an-Nawādir, cité par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Une femme achète un sabre orné pour son mari : an-Nāṣir al-Laqānī laisse la question ouverte. Al-ʿAdawī penche pour la zakât, car ce sont d'ordinaire les hommes qui achètent des bijoux aux femmes, et non l'inverse (al-Dasūqī)."
+    ],
+    exemple: "Idris porte une bague d'argent. Il a aussi acheté un collier d'or que sa femme met chaque vendredi, et des bracelets pour sa fille, qui a deux ans : ils sont rangés jusqu'à ce qu'elle grandisse. Rien n'est dû sur la bague ni sur le collier. Les bracelets, eux, comptent pour la zakât.",
+    erreurs_frequentes: [
+      "Croire qu'un homme doit la zakât sur tout bijou qu'il achète.",
+      "Se croire dispensé pour des bijoux achetés à un enfant encore trop petit pour les porter."
+    ],
+    termes: [
+      { ar: "حُلِيّ", translit: "houliyy", def: "Bijoux et ornements d'or ou d'argent." }
+    ],
+    quiz: [
+      { q: "Quel bijou d'homme est dispensé de zakât ?", choix: ["Un bracelet d'or qu'il porte", "Un lingot", "Sa bague d'argent", "Un collier qu'il veut vendre"], bonne: 2, explication: "« وَكَذَلِكَ خَاتَمُهُ الْفِضَّةُ » (al-Ḥaṭṭāb)." },
+      { q: "Un homme possède un collier que sa femme porte. Que doit-il ?", choix: ["Rien", "Un quarantième", "La moitié d'un quarantième", "Un dixième"], bonne: 0, explication: "« إذَا كَانَتْ مَوْجُودَةً وَاتَّخَذَهُ لِتَلْبَسَهُ الْآنَ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu achètes des bijoux d'or pour ta fille d'un an, à porter quand elle sera grande. Que dit la règle ?", choix: ["Rien n'est dû, c'est un cadeau", "Rien n'est dû, elle est ta fille", "Il est interdit de les acheter", "Ces bijoux comptent pour ta zakât"], bonne: 3, explication: "« فَإِنْ اتَّخَذَهُ لِمَنْ سَيُوجَدُ أَوْ لِمَنْ سَيَصْلُحُ لِصِغَرِهِ الْآنَ فَالزَّكَاةُ » (al-Dardīr)." },
+      { q: "Un homme a perdu son nez et en porte un en or. Que doit-il ?", choix: ["Un quarantième", "Rien", "Le remplacer par de l'argent", "La zakât une seule fois"], bonne: 1, explication: "« وَمَنْ اتَّخَذَ أَنْفًا مِنْ ذَهَبٍ أَوْ رَبَطَ بِهِ أَسْنَانَهُ فَلَا زَكَاةَ فِيهِ » (an-Nawādir, dans Mawāhib)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "299-300" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; al-Ḥaṭṭāb donne la règle dans son commentaire du segment 16.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 460 (Shamela 21604, page 459) ; témoins : al-Kharashī et al-ʿAdawī (91/536) ; al-Mawwāq (21611/872–873) ; ʿUlaysh (21614/568) ; Ibn ʿArafa (16968/409)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-19",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 19,
+    titre: "Ou s'il est destiné à la location",
+    titre_ar: "أَوْ كِرَاءٍ",
+    objectif: "Savoir si l'on doit la zakât sur des bijoux que l'on loue ou que l'on prête.",
+    matn: "أَوْ كِرَاءٍ",
+    regle_pratique: "Une femme ne doit pas la zakât sur les bijoux de femme qu'elle loue ou qu'elle prête. Pour un homme qui loue des bijoux de femme, les savants de l'école sont partagés.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû sur ces bijoux, sous la réserve des bijoux de femme loués par un homme."
+    },
+    explication: "Une femme possède une parure qu'elle loue pour les mariages. Elle en tire un gain. Est-ce du commerce ? Non, répond Khalīl. Louer n'est pas vendre : le bijou reste à elle. Al-Dasūqī dit que Khalīl a parlé de la location exprès, pour que l'on ne la confonde pas avec la vente. Le prêt gratuit suit la même règle (al-Lakhmī, dans Mawāhib). Reste un cas discuté : un homme qui loue des bracelets de femme. Lui n'a pas le droit de les porter. Pour les uns, cela ne change rien. Pour les autres, un bijou que son propriétaire ne peut pas porter n'est pas dispensé.",
+    aqwal: [
+      { auteur: "Al-Mudawwana (par Ibn ʿArafa et al-Mawwāq)", avis: "Rien sur les bijoux que des femmes ont pour les louer, comme la parure louée aux mariées.", statut: "non_precise" },
+      { auteur: "Al-Dardīr, d'après ar-Ramāṣī", avis: "Rien sur les bijoux à louer, même si leur propriétaire est un homme.", statut: "rajih" },
+      { auteur: "Al-Bājī, suivi par al-Kharashī et al-Bunānī", avis: "L'homme qui loue des bijoux de femme doit la zakât dessus.", statut: "mashhur" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Deux avis sont transmis de Mālik ; le plus clair est que la zakât est due.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé si le propriétaire a le droit de porter le bijou : rien n'est dû. Pour l'homme qui loue des bijoux de femme, non tranché : al-Dardīr le dispense « عَلَى الْأَرْجَحِ خِلَافًا لِتَشْهِيرِ الْبَاجِيِّ » ; al-Bunānī retient l'avis contraire (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le bijou destiné au prêt suit la même règle que le bijou à louer : « كَذَلِكَ مَا اُتُّخِذَ لِلْعَارِيَّةِ » (al-Lakhmī, cité par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Al-Dasūqī présente les deux camps. Son maître al-ʿAdawī approuve ar-Ramāṣī ; al-Bunānī répond qu'il n'a pour appuis qu'at-Tawḍīḥ et Ibn al-Ḥājib, et juge l'avis d'al-Bājī conforme à la Mudawwana."
+    ],
+    exemple: "Zohra possède une ceinture et un diadème d'or. Chaque été, elle les loue à des mariées. Elle ne doit pas la zakât sur ces bijoux. Son voisin Hamid loue lui aussi des parures de mariée, qui lui appartiennent. Pour lui, les savants divergent ; il pose la question à une personne de science.",
+    erreurs_frequentes: [
+      "Confondre louer et vendre : le bijou à vendre est soumis à la zakât.",
+      "Présenter le cas de l'homme comme réglé."
+    ],
+    termes: [
+      { ar: "كِرَاء", translit: "kirâ'", def: "Location : laisser l'usage d'une chose contre un prix." },
+      { ar: "إِعَارَة", translit: "iʿâra", def: "Prêt d'usage : on prête une chose pour s'en servir, puis on la rend." }
+    ],
+    quiz: [
+      { q: "Pourquoi Khalīl parle-t-il des bijoux à louer ?", choix: ["Parce que la location est interdite", "Parce qu'ils coûtent plus cher", "Parce qu'ils sont en argent", "Pour qu'on ne les confonde pas avec les bijoux à vendre"], bonne: 3, explication: "« لِئَلَّا يُتَوَهَّمَ أَنَّهُ كَالْمَنْوِيِّ بِهِ التِّجَارَةُ » (al-Dasūqī)." },
+      { q: "Une femme prête gratuitement ses bijoux à ses cousines. Que doit-elle dessus ?", choix: ["Un quarantième", "Rien", "La valeur du prêt", "Un quarantième par cousine"], bonne: 1, explication: "« كَذَلِكَ مَا اُتُّخِذَ لِلْعَارِيَّةِ » (al-Lakhmī, dans Mawāhib)." },
+      { q: "Quel cas les savants de l'école discutent-ils ?", choix: ["L'homme qui loue des bijoux de femme", "La femme qui porte ses bijoux", "L'homme qui vend des bijoux", "La femme qui vend ses bijoux"], bonne: 0, explication: "« مَا يَتَّخِذُهُ الرَّجُلُ لِلْكِرَاءِ مِنْ حُلِيِّ النِّسَاءِ » (al-Dasūqī)." },
+      { q: "Mise en situation : ta tante loue sa parure d'or pour les mariages. Elle te demande si elle doit la zakât dessus. Que dit la Mudawwana ?", choix: ["Oui, comme pour un commerce", "Oui, à chaque location", "Non", "Seulement si elle la loue cher"], bonne: 2, explication: "« لَا زَكَاةَ فِيمَا اتَّخَذْنَهُ لِيُكْرِينَهُ » (al-Mudawwana, par Ibn ʿArafa)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "300" },
+    alertes: [
+      "Le muʿtamad est discuté pour l'homme qui loue des bijoux de femme : la fiche ne tranche pas.",
+      "La fiche parle du bijou lui-même, et non de l'argent reçu pour la location : les passages lus n'en disent rien ici.",
+      "Le « ص » de Mawāhib porte « كِرَاءٌ » (n° 1608).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 460 (Shamela 21604, page 459) ; témoins : al-Kharashī et al-ʿAdawī (91/536) ; al-Mawwāq (21611/872–873) ; ʿUlaysh (21614/568) ; Ibn ʿArafa (16968/409)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-20",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 20,
+    titre: "Mais on paie sur les objets d'or ou d'argent interdits",
+    titre_ar: "إلَّا مُحَرَّمًا",
+    objectif: "Savoir que la dispense des bijoux ne couvre pas les objets interdits.",
+    matn: "إلَّا مُحَرَّمًا",
+    regle_pratique: "Les objets d'or ou d'argent dont l'usage est interdit sont soumis à la zakât : la vaisselle, pour tous ; la bague ou le bracelet d'or, pour un homme.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "La dispense est un allègement pour ce que l'on porte avec le droit de le porter. Un objet interdit n'y a pas droit. Il redevient de l'or ou de l'argent comme un autre, et l'on compte son poids. Al-Kharashī distingue plusieurs sortes d'objets. Ceux qui sont interdits à l'homme : une bague d'or, un bracelet. Ceux qui sont interdits à tous, homme ou femme : un pot à khôl, son bâtonnet, de la vaisselle, un brûle-parfum en or ou en argent. Donner la zakât ne rend pas l'objet permis : ce sont deux questions séparées. La vaisselle d'or et d'argent est étudiée dans le livre de la pureté.",
+    aqwal: [
+      { auteur: "Al-Kharashī", avis: "La zakât est due sur les objets interdits, sans désaccord.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Tous les savants s'accordent : l'or et l'argent travaillés sous une forme interdite sont soumis à la zakât, comme les pièces et le métal brut.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « كَالْأَوَانِي وَالْمَبَاخِرِ وَمُكْحُلَةٍ وَمِرْوَدٍ وَلَوْ لِامْرَأَةٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Bisāṭī préfère le texte qui dit seulement « interdit », sans « à porter ». Il couvre alors aussi ce qui ne se porte pas, comme la vaisselle (cité par al-Ḥaṭṭāb).",
+      "Les ornements d'or de la Kaʿba et des mosquées : Ibn Shaʿbān dit que l'imam en donne la zakât chaque année ; ʿAbd al-Ḥaqq pense qu'il n'y en a pas, car une mosquée n'a pas d'obligations religieuses."
+    ],
+    divergences: [
+      "Les bijoux d'un petit garçon : pour al-Dasūqī et al-ʿAdawī, ils ne sont pas interdits, donc pas de zakât. Al-Ḥaṭṭāb note que Khalīl les range parmi les objets interdits, et que le désaccord sur la zakât suit ce désaccord-là."
+    ],
+    exemple: "Nassim a hérité il y a deux ans d'une chaîne d'or d'homme, qui pèse cinq dinars, et il la porte. Il possède aussi quinze dinars d'or en pièces. Il compte la chaîne avec le reste : cela fait vingt. Il donne un demi-dinar. Et il apprend au passage que cette chaîne ne lui est pas permise.",
+    erreurs_frequentes: [
+      "Croire que tout objet d'or que l'on porte est dispensé, même pour un homme.",
+      "Penser que donner la zakât rend permis l'usage de l'objet."
+    ],
+    termes: [
+      { ar: "إِنَاء", translit: "inâ'", def: "Récipient (pluriel : آنِيَة, أَوَانٍ)." }
+    ],
+    quiz: [
+      { q: "Une femme possède un plateau d'argent pour servir à table. Est-il dispensé de zakât ?", choix: ["Non, la vaisselle d'argent est interdite à tous", "Oui, comme ses bijoux", "Oui, car c'est de l'argent et non de l'or", "Oui, si elle ne s'en sert pas"], bonne: 0, explication: "« أَوْ لِاقْتِنَاءٍ كَالْأَوَانِي لَهُمَا » (al-Kharashī) : interdit aux deux." },
+      { q: "Un homme porte une bague d'or. Que dit la règle ?", choix: ["Elle est dispensée", "Elle est dispensée s'il est marié", "Elle est dispensée si elle est légère", "Elle compte pour la zakât"], bonne: 3, explication: "« كَخَاتَمِ ذَهَبٍ وَسِوَارٍ » (al-Kharashī), exemples d'objets interdits à l'homme." },
+      { q: "Il donne la zakât dessus. La bague devient-elle permise ?", choix: ["Oui", "Non", "Oui, pour un an", "Oui, s'il donne le double"], bonne: 1, explication: "La zakât porte sur le métal ; l'interdiction de porter la bague demeure." },
+      { q: "Mise en situation : tu hérites d'un service de couverts en argent massif, qui dépasse le minimum. Tu le gardes un an. Que fais-tu ?", choix: ["Rien, ce sont des objets de maison", "Rien, tu ne t'en sers pas", "Tu donnes la zakât sur son poids", "Tu donnes la zakât sur son prix d'antiquaire"], bonne: 2, explication: "« فَإِنَّهُ تَجِبُ زَكَاتُهُ بِلَا خِلَافٍ فِي ذَلِكَ » (al-Kharashī) ; on compte le poids (fiche 15c)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "300" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « مُحَرَّمَ اللُّبْسِ » (n° 1609).",
+      "Que la zakât ne rende pas l'objet permis est une précision de notre part, de même que la chaîne et les couverts : les textes citent la bague, le bracelet, la vaisselle, le pot à khôl.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 460 (Shamela 21604, page 459) ; témoins : al-Kharashī et al-ʿAdawī (91/536) ; al-Mawwāq (21611/873) ; ʿUlaysh (21614/568)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-20b",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 20,
+    titre: "Et sur les bijoux que l'on garde en réserve pour plus tard",
+    titre_ar: "أَوْ مُعَدًّا لِعَاقِبَةٍ",
+    objectif: "Distinguer le bijou que l'on porte et le bijou gardé comme une épargne.",
+    matn: "أَوْ مُعَدًّا لِعَاقِبَةٍ",
+    regle_pratique: "Si tu gardes des bijoux non pour les porter, mais comme une réserve à vendre en cas de besoin, tu dois la zakât dessus, même si tu es une femme.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Deux femmes ont le même collier. La première le met. La seconde l'a rangé au fond d'un coffre et se dit : « Si un jour j'ai besoin d'argent, je le vendrai. » Pour la première, c'est une parure. Pour la seconde, c'est de l'argent de côté, qui a la forme d'un collier. La zakât vise la seconde. Khalīl parle de العَاقِبَة (al-ʿâqiba), la suite : ce que la vie réserve, les coups durs. L'intention peut aussi changer en route. Une femme a porté ses bijoux pendant quarante ans. Devenue âgée, elle ne les met plus et les garde pour ses vieux jours. À partir de là, la zakât est due, selon l'avis le plus répandu.",
+    aqwal: [
+      { auteur: "Avis le plus répandu (al-Kharashī, al-Dasūqī, ʿUlaysh)", avis: "La zakât est due sur les bijoux gardés en réserve, que l'on soit homme ou femme.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (al-ʿAdawī, al-Dasūqī)", avis: "La zakât n'est pas due.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq, d'après Ibn Yūnus)", avis: "Bijoux gardés dès le départ comme réserve : zakât. Bijoux portés, puis gardés en réserve avec l'âge : zakât par précaution.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَفِيهِ الزَّكَاةُ وَلَوْ لِامْرَأَةٍ أَعَدَّتْهُ بَعْدَ كِبَرِهَا لِعَاقِبَتِهَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Sur l'avis d'Ibn Ḥabīb pour la femme âgée : Ibn Yūnus rapporte le mot « par précaution », mais al-Bājī le cite sans ce mot (Ibn ʿArafa)."
+    ],
+    exemple: "Yamina a soixante-quinze ans. Elle ne porte plus ses bracelets d'or. Elle les garde dans une boîte, « pour le médecin ou pour un toit qui fuit ». Ils pèsent vingt-huit dinars. Un an après cette décision, elle donne sept dixièmes de dinar. Son autre collier, qu'elle met encore aux fêtes, ne compte pas.",
+    erreurs_frequentes: [
+      "Croire que tout bijou de femme est dispensé, quelle que soit la raison de le garder.",
+      "Oublier que l'intention peut changer avec le temps."
+    ],
+    termes: [
+      { ar: "عَاقِبَة", translit: "ʿâqiba", def: "La suite des choses ; ici, les besoins et les coups durs de l'avenir." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce qui rend ces bijoux soumis à la zakât ?", choix: ["Leur beauté", "On les garde comme réserve, et non pour les porter", "Leur ancienneté", "Le fait qu'ils soient en or"], bonne: 1, explication: "« الْمُتَّخَذَ لِلْعَاقِبَةِ أَيْ حَوَادِثِ الدَّهْرِ » (al-Kharashī)." },
+      { q: "Une femme portait ses bijoux, puis les garde comme épargne dans sa vieillesse. Que dit l'avis le plus répandu ?", choix: ["La zakât est due", "Rien n'est dû, elle les a portés", "Rien n'est dû, elle est âgée", "La moitié est due"], bonne: 0, explication: "« كَمَا لَوْ كَانَ مُتَّخَذًا لِلِبَاسِهَا فَلَمَّا كَبِرَتْ اتَّخَذَتْهُ لِعَاقِبَتِهَا » (al-Kharashī)." },
+      { q: "Mise en situation : tu achètes un gros bracelet d'or, que tu ne porteras jamais, « au cas où ». Que fais-tu au bout d'un an ?", choix: ["Rien, c'est un bijou", "Rien, tu n'as pas eu besoin de le vendre", "Tu donnes la zakât, si ton or atteint le minimum", "Tu le portes une fois pour en être dispensé"], bonne: 2, explication: "« لَكِنْ عُدَّةً لِلدَّهْرِ إنْ احْتَاجَتْ إلَى شَيْءٍ بَاعَتْهُ فَعَلَيْهَا زَكَاتُهُ » (Ibn Ḥabīb, par al-Mawwāq)." },
+      { q: "Cette règle vaut-elle aussi pour les hommes ?", choix: ["Non, seulement pour les femmes", "Non, seulement pour les veuves", "Oui, mais seulement pour l'argent", "Oui"], bonne: 3, explication: "« سَوَاءٌ كَانَ لِرَجُلٍ أَوْ امْرَأَةٍ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "300" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib, et non commenté par al-Ḥaṭṭāb : la fiche suit al-Dardīr et les témoins ; la référence est celle des segments voisins.",
+      "Les passages lus ne traitent pas du bijou que l'on porte tout en se disant qu'on pourrait le vendre un jour.",
+      "Texte : ʿUlaysh (21614/568) porte « مُعَدًّى » ; lire « مُعَدًّا », « préparé », comme dans son propre texte de Khalīl et chez al-Dardīr (n° 1627).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 460–461 (Shamela 21604, pages 459–460) ; témoins : al-Kharashī et al-ʿAdawī (91/536) ; al-Mawwāq (21611/872–873) ; ʿUlaysh (21614/568) ; Ibn ʿArafa (16968/410)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-21",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 21,
+    titre: "Et sur ceux que l'on garde pour les donner en dot",
+    titre_ar: "أَوْ صَدَاقٍ",
+    objectif: "Savoir ce que doit un homme sur les bijoux qu'il garde pour un mariage à venir.",
+    matn: "أَوْ صَدَاقٍ",
+    regle_pratique: "Un homme achète des bijoux d'or ou d'argent pour les offrir en dot à la femme qu'il épousera. Tant qu'il les garde, il doit la zakât dessus chaque année.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Ici, la « dot » est le صَدَاق (sadâq) : ce que le mari donne à sa femme pour le mariage. Un homme prépare le sien longtemps à l'avance, en bijoux. Personne ne les porte encore. Or, la dispense vient de là : du bijou porté aujourd'hui, et non de celui qui le sera un jour. Ibn Yūnus le dit bien : ce bijou n'est pas de ceux que l'homme porte, et il n'a pas encore atteint le but espéré. Al-Lakhmī étend la règle à d'autres attentes : le bijou qu'un homme réserve pour parer sa future épouse, ou sa fille quand elle sera grande. Le jour où l'épouse reçoit le bijou et le porte, la dispense commence (fiche 16).",
+    aqwal: [
+      { auteur: "Mālik et Ibn al-Qāsim (al-Lakhmī, dans Mawāhib)", avis: "La zakât est due sur ces bijoux.", statut: "mashhur" },
+      { auteur: "Ashhab (al-Lakhmī, dans Mawāhib)", avis: "La zakât n'est pas due.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Le premier avis est plus clair : l'or est soumis à la zakât par nature, et seul l'usage présent l'en dispense.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « إذَا اتَّخَذَهُ الرَّجُلُ لِأَجْلِ أَنْ يُصْدِقَهُ لِامْرَأَةٍ يَتَزَوَّجُهَا » : la zakât est due, « وَهَذَا هُوَ الْمَشْهُورُ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Une mère garde des bijoux pour une fille à naître ou encore petite. Rien n'est dû, selon ash-Shāmil (cité par al-ʿAdawī) : elle a le droit de les porter elle-même. Al-Lakhmī signale un désaccord (al-Mawwāq)."
+    ],
+    exemple: "Bilal a vingt-cinq ans et n'est pas encore marié. Il a acheté des bracelets d'or de vingt-deux dinars, pour les offrir à sa future femme. Un an passe : il donne la zakât. Deux ans après, il se marie et les lui remet. Elle les porte. Plus rien n'est dû dessus.",
+    erreurs_frequentes: [
+      "Croire que l'intention d'offrir dispense de la zakât.",
+      "Confondre avec les bijoux de l'épouse, qui sont à elle."
+    ],
+    termes: [
+      { ar: "صَدَاق", translit: "sadâq", def: "Don de mariage que le mari doit à sa femme ; on dit aussi « dot »." }
+    ],
+    quiz: [
+      { q: "Un homme garde des bijoux pour les donner en dot. Qui doit la zakât, tant qu'ils sont chez lui ?", choix: ["Sa future femme", "Personne", "Lui", "Le père de la future femme"], bonne: 2, explication: "« تَجِبُ الزَّكَاةُ فِي الْحُلِيِّ إذَا اتَّخَذَهُ الرَّجُلُ لِيُصْدِقَهُ لِامْرَأَةٍ يَتَزَوَّجُهَا » (al-Kharashī)." },
+      { q: "Qui n'est pas de cet avis ?", choix: ["Mālik", "Ashhab", "Ibn al-Qāsim", "Ibn Rushd"], bonne: 1, explication: "« فَتَجِبُ الزَّكَاةُ عِنْدَ مَالِكٍ وَابْنِ الْقَاسِمِ خِلَافًا لِأَشْهَبَ » (dans Mawāhib)." },
+      { q: "Pourquoi ce bijou n'est-il pas dispensé, selon Ibn Rushd ?", choix: ["Il est trop lourd", "Il est neuf", "Il est destiné à une femme", "Il ne sert à personne pour l'instant"], bonne: 3, explication: "« وَلَا تَسْقُطُ إلَّا لِلِانْتِفَاعِ بِهِ فِي الْحَالِ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "Mise en situation : tu te maries et remets les bijoux à ta femme, qui les porte. Que dois-tu dessus les années suivantes ?", choix: ["Rien", "Un quarantième chaque année", "Un quarantième la première année", "La moitié chacun"], bonne: 0, explication: "Ils sont à elle, et elle les porte : c'est le cas de la fiche 16." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "300" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « صَدَاقًا » (n° 1608).",
+      "Texte : al-Mawwāq (21611/872), sur la mère qui garde des bijoux pour sa fille, porte « لِأَنَّهَا مِمَّنْ لَا يَجُوزُ لَهَا اتِّخَاذُهُ », « car elle n'a pas le droit de les avoir » ; le raisonnement demande le contraire : lecture proposée, sans « لَا » (n° 1628).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 461 (Shamela 21604, page 460) ; témoins : al-Kharashī et al-ʿAdawī (91/536–537) ; al-Mawwāq (21611/872, 874) ; ʿUlaysh (21614/568) ; Ibn ʿArafa (16968/409)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-22",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 22,
+    titre: "Et sur ceux que l'on destine à la vente",
+    titre_ar: "أَوْ مَنْوِيًّا بِهِ التِّجَارَةُ",
+    objectif: "Savoir que les bijoux destinés au commerce sont soumis à la zakât, et comment les compter.",
+    matn: "أَوْ مَنْوِيًّا بِهِ التِّجَارَةُ",
+    regle_pratique: "Les bijoux que l'on a pour les vendre avec un gain sont soumis à la zakât. On compte leur poids chaque année, avec l'or et l'argent que l'on possède par ailleurs.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "C'est l'exception la plus nette. Un bijou dans la vitrine d'un marchand n'est la parure de personne. Al-Kharashī dit que tous s'accordent là-dessus, et que l'homme et la femme sont à égalité. On compte le poids, pas le prix affiché (fiche 15c). Et si l'on change d'avis ? Une femme portait un collier et décide un jour d'en faire commerce. Pour al-Ḥaṭṭāb et al-Kharashī, le collier passe du côté du commerce ; l'année commence le jour de cette décision (al-Kharashī). Al-Bunānī n'est pas d'accord : une simple intention ne suffit pas à changer un bien personnel en marchandise.",
+    aqwal: [
+      { auteur: "Al-Mudawwana (par al-Mawwāq)", avis: "L'homme qui hérite de bijoux et les garde pour le commerce, ou pour un besoin futur, donne la zakât sur leur poids chaque année.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib et d'autres (cités par al-Ḥaṭṭāb), al-Kharashī", avis: "La règle vaut aussi pour un bijou d'abord personnel, que l'on destine ensuite au commerce.", statut: "qawl" },
+      { auteur: "Al-Bunānī (par al-Dasūqī)", avis: "Le bijou d'abord personnel ne devient pas soumis à la zakât par la seule intention d'en faire commerce.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour le bijou acquis pour le commerce : « أَيْ الْبَيْعُ وَسَوَاءٌ كَانَ لِرَجُلٍ أَوْ امْرَأَةٍ فَالزَّكَاةُ » (al-Dardīr). Pour le bijou personnel que l'on destine ensuite au commerce, al-Dasūqī rapporte les deux avis sans trancher.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On hérite d'un bijou sans intention précise. Pour Ibn al-Qāsim, la zakât est due, car l'or y est soumis tant qu'on ne s'en sert pas ; pour Ashhab, non (al-Lakhmī, cité par al-Ḥaṭṭāb). Al-ʿAdawī juge le premier avis le plus fort."
+    ],
+    divergences: [
+      "Ibn Bashīr rapporte lui aussi qu'un bien personnel ne change pas par l'intention. Ibn ʿArafa dit ne pas connaître de texte qui appuie l'ajout d'Ibn al-Ḥājib sur le bijou hérité."
+    ],
+    exemple: "Leïla tient une petite bijouterie. Elle a en vitrine des bagues d'or qui pèsent ensemble quarante dinars. Elle en demande soixante. Au bout de l'année, elle donne un dinar : le quarantième du poids. L'alliance d'or qu'elle porte au doigt n'entre pas dans le compte.",
+    erreurs_frequentes: [
+      "Croire qu'une femme qui vend des bijoux est dispensée, parce que ce sont des bijoux.",
+      "Mélanger ses bijoux personnels et ceux de la boutique."
+    ],
+    termes: [
+      { ar: "تِجَارَة", translit: "tijâra", def: "Commerce : acheter pour revendre avec un gain." },
+      { ar: "قِنْيَة", translit: "qinya", def: "Ce que l'on garde pour son usage, sans vouloir le revendre." }
+    ],
+    quiz: [
+      { q: "Que disent les savants des bijoux gardés pour le commerce ?", choix: ["Ils sont en désaccord", "Tous s'accordent : la zakât est due", "Tous s'accordent : rien n'est dû", "Cela dépend si c'est un homme ou une femme"], bonne: 1, explication: "« تَجِبُ زَكَاتُهُ بِإِجْمَاعٍ سَوَاءٌ كَانَ لِرَجُلٍ أَوْ امْرَأَةٍ » (al-Kharashī)." },
+      { q: "Sur quoi calcule-t-on ?", choix: ["Le prix en vitrine", "Le prix d'achat", "Le gain espéré", "Le poids"], bonne: 3, explication: "« أَيْ يُزَكِّي وَزْنَهُ كُلَّ عَامٍ » (al-Kharashī)." },
+      { q: "Mise en situation : tu achètes des bracelets pour les revendre. Ils pèsent douze dinars. Tu as aussi dix dinars en pièces depuis un an. Au bout de l'année, sur combien donnes-tu ?", choix: ["Rien, chacun est sous le minimum", "Dix", "Vingt-deux", "Douze"], bonne: 2, explication: "On compte les deux ensemble : « أَوْ عِنْدَهُ مِنْ الذَّهَبِ وَالْفِضَّةِ مَا يُكْمِلُ النِّصَابَ » (al-Kharashī)." },
+      { q: "Sur quel point les savants divergent-ils ?", choix: ["Le bijou personnel que l'on décide ensuite de vendre", "Le bijou acheté pour être vendu", "Le bijou porté par sa propriétaire", "La bague d'argent d'un homme"], bonne: 0, explication: "« إذَا اتَّخَذَ الْحُلِيَّ لِلْقِنْيَةِ ابْتِدَاءً ثُمَّ نَوَى بِهِ التِّجَارَةَ فَلَا زَكَاةَ » (al-Bunānī, par al-Dasūqī), contre al-Kharashī." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "300" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « التِّجَارَةَ » (n° 1610).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 461 (Shamela 21604, page 460) ; témoins : al-Kharashī et al-ʿAdawī (91/537) ; al-Mawwāq (21611/874) ; ʿUlaysh (21614/568) ; Ibn ʿArafa (16968/410)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-22b",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 22,
+    titre: "Même sertis de pierres : on paie sur le poids du métal, si les pierres se retirent sans dommage",
+    titre_ar: "وَإِنْ رُصِّعَ بِجَوْهَرٍ وَزَكَّى الزِّنَةَ إنْ نُزِعَ بِلَا ضَرَرٍ",
+    objectif: "Savoir compter un bijou soumis à la zakât quand il porte des pierres.",
+    matn: "وَإِنْ رُصِّعَ بِجَوْهَرٍ وَزَكَّى الزِّنَةَ إنْ نُزِعَ بِلَا ضَرَرٍ",
+    regle_pratique: "Un bijou soumis à la zakât porte des pierres ? Si on peut les enlever sans rien abîmer et sans frais, on les enlève, on pèse le métal, et on donne la zakât sur ce poids.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'on ne peut pas enlever les pierres sans dommage, on estime le poids du métal (fiche 23)."
+    },
+    explication: "Cette règle ne concerne que les bijoux des fiches précédentes : l'objet interdit, la réserve, la dot à venir, la marchandise. Le collier que sa propriétaire porte reste dispensé, avec ou sans pierres. Prenons un collier à vendre, en or, avec des perles. Les perles ne sont ni or ni argent. Peser le tout serait injuste : on compterait les perles pour de l'or. Khalīl demande donc de séparer. Deux conditions : ne rien casser, et ne rien payer à celui qui enlève les pierres. Et les pierres elles-mêmes ? Si elles sont à vendre, elles suivent les règles des marchandises. Sinon, on ne doit rien dessus.",
+    aqwal: [
+      { auteur: "Al-Mudawwana (par al-Mawwāq)", avis: "On donne la zakât sur l'or et l'argent du bijou, non sur les pierres, sauf quand on les vend.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَيْ وَزْنَ مَا فِيهِ مِنْ عَيْنٍ (إنْ نُزِعَ) الْجَوْهَرُ أَيْ أَمْكَنَ نَزْعُهُ (بِلَا ضَرَرٍ) أَيْ فَسَادٍ أَوْ غُرْمٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Peu importe que les pierres vaillent plus ou moins que l'or (al-Kharashī)."
+    ],
+    divergences: [],
+    exemple: "Un marchand a dans son stock un pendentif d'or. La pierre est tenue par une petite vis. Il la dévisse, pèse l'or seul et trouve trente dinars. Il donne trois quarts de dinar, puis remet la pierre en place. Pour la pierre, il suit la règle des marchandises.",
+    erreurs_frequentes: [
+      "Peser le bijou avec ses pierres.",
+      "Appliquer cette règle au collier que l'on porte, qui est dispensé."
+    ],
+    termes: [
+      { ar: "تَرْصِيع", translit: "tarsîʿ", def: "Sertissage : fixer des pierres sur un bijou." },
+      { ar: "جَوْهَر", translit: "jawhar", def: "Pierre précieuse (perle, rubis, émeraude…)." }
+    ],
+    quiz: [
+      { q: "Sur quoi donne-t-on la zakât, pour un collier d'or à vendre orné de perles ?", choix: ["Le poids du collier entier", "Le poids des perles", "Le nombre de perles", "Le poids de l'or seul"], bonne: 3, explication: "« أَيْ وَزْنَ مَا فِيهِ مِنْ عَيْنٍ » (al-Dardīr)." },
+      { q: "Que veut dire « sans dommage » pour les commentateurs ?", choix: ["Sans perdre de temps", "Sans le dire au client", "Sans rien casser et sans frais", "Sans toucher l'or"], bonne: 2, explication: "« أَيْ فَسَادٍ أَوْ غُرْمٍ » (al-Dardīr) : ni dégât, ni dépense." },
+      { q: "Les pierres d'un bijou gardé en réserve, et non pour le commerce, sont-elles soumises à la zakât ?", choix: ["Non", "Oui, au quarantième", "Oui, au dixième", "Oui, si elles sont rares"], bonne: 0, explication: "« وَإِلَّا فَلَا زَكَاةَ فِيهَا أَصْلًا » (al-Dasūqī, d'après al-ʿAdawī)." },
+      { q: "Mise en situation : ta mère porte chaque semaine une bague d'or ornée d'un rubis. Doit-elle enlever la pierre pour peser l'or ?", choix: ["Oui, chaque année", "Non, cette bague est dispensée", "Oui, une seule fois", "Oui, si le rubis est gros"], bonne: 1, explication: "La règle vise seulement « الْمُحَرَّمُ وَالْمُعَدُّ لِلْعَاقِبَةِ وَالصَّدَاقِ وَالْمَنْوِيُّ بِهِ التِّجَارَةُ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "300" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; al-Ḥaṭṭāb en parle avec le segment suivant.",
+      "Al-Kharashī imprime « رَصَّعَ » (n° 1611).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 461 (Shamela 21604, page 460) ; témoins : al-Kharashī et al-ʿAdawī (91/537) ; al-Mawwāq (21611/871, 874) ; ʿUlaysh (21614/569)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-23",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 23,
+    titre: "Sinon, on estime ce poids",
+    titre_ar: "وَإِلَّا تَحَرَّى",
+    objectif: "Savoir que faire quand on ne peut pas peser le métal à part.",
+    matn: "وَإِلَّا تَحَرَّى",
+    regle_pratique: "Si l'on ne peut pas enlever les pierres, ou seulement en abîmant le bijou ou en payant, on estime avec soin le poids de l'or ou de l'argent, et on donne la zakât sur cette estimation.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "La loi ne demande pas de casser un bijou pour le peser. Quand l'or et la pierre ne se séparent pas, on estime. Faut-il recommencer chaque année ? Al-Dasūqī répond avec bon sens. Si le bijou sert et s'use, oui, car il perd un peu de métal. Sinon, l'estimation de la première année suffit pour les suivantes. Et les pierres, quand le bijou est une marchandise ? Al-Ḥaṭṭāb l'explique. Le marchand qui vend au fil des jours évalue les pierres chaque année et donne la zakât sur leur valeur. Celui qui garde sa marchandise en attendant un bon prix ne donne rien pour elles avant la vente. Ce jour-là, il cherche quelle part du prix revient aux pierres, et donne la zakât sur cette part.",
+    aqwal: [
+      { auteur: "Al-Mudawwana (par al-Kharashī)", avis: "On estime le métal et l'on donne la zakât dessus chaque année, qu'il compte plus ou moins que les pierres.", statut: "mashhur" },
+      { auteur: "Premier avis contraire, sans attribution (al-ʿAdawī)", avis: "Tout le bijou est traité comme une marchandise.", statut: "qawl" },
+      { auteur: "Second avis contraire, sans attribution (al-ʿAdawī)", avis: "La plus petite partie suit la plus grande.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بِأَنْ لَمْ يُمْكِنْ نَزْعُهُ أَوْ أَمْكَنَ بِضَرَرٍ (تَحَرَّى) مَا فِيهِ مِنْ الْعَيْنِ وَزَكَّاهُ » (al-Dardīr).",
+    tarjih_hattab: "Pour partager le prix de vente, il approuve ʿAbd al-Ḥaqq : on compare la valeur des pierres et celle du métal travaillé, et non leurs poids (« وَهُوَ ظَاهِرٌ »).",
+    tanbihat: [
+      "Tout cela suppose que le bijou soit une marchandise. Sinon, le prix des pierres n'est pas soumis à la zakât (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Des bagues d'or serties, achetées pour le commerce et gardées en attendant un bon prix, se vendent cent dinars. Sans leurs pierres, elles en vaudraient soixante ; les pierres seules, vingt. Les pierres font donc un quart du total. Un quart du prix leur revient : vingt-cinq dinars. Le marchand donne la zakât sur ces vingt-cinq. Pour l'or, il l'a déjà donnée chaque année, sur le poids estimé. (Calcul d'al-ʿAdawī.)",
+    erreurs_frequentes: [
+      "Ne rien donner, sous prétexte qu'on ne peut pas peser.",
+      "Casser le bijou pour obtenir un poids exact."
+    ],
+    termes: [
+      { ar: "تَحَرٍّ", translit: "taharrin", def: "Estimation : chercher le plus probable quand on ne peut pas être sûr." }
+    ],
+    quiz: [
+      { q: "Les pierres d'un bijou soumis à la zakât ne s'enlèvent qu'en les cassant. Que fait-on ?", choix: ["On estime le poids du métal", "On les casse", "On ne donne rien", "On pèse le tout"], bonne: 0, explication: "« فَيُتَحَرَّى زِنَةُ مَا فِيهِ مِنْ النَّقْدِ فَيُزَكِّيهِ » (al-Ḥaṭṭāb)." },
+      { q: "Le bijou reste dans un coffre et ne s'use pas. Faut-il refaire l'estimation chaque année ?", choix: ["Oui, toujours", "Non, celle de la première année suffit", "Oui, deux fois par an", "Oui, par deux personnes"], bonne: 1, explication: "« وَإِلَّا اكْتَفَى بِالتَّحَرِّي فِي أَوَّلِ عَامٍ » (al-Dasūqī)." },
+      { q: "À la vente, comment calcule-t-on la part du prix qui revient aux pierres ?", choix: ["D'après leur poids", "D'après leur nombre", "D'après leur couleur", "D'après leur valeur"], bonne: 3, explication: "« عَلَى قِيمَةِ الْحِجَارَةِ وَقِيمَةِ مَا فِيهَا مِنْ الْحِلْيَةِ لَا عَلَى وَزْنِ ذَلِكَ » (ʿAbd al-Ḥaqq, dans Mawāhib)." },
+      { q: "Mise en situation : tu gardes en réserve une broche d'or dont les pierres ne s'enlèvent pas. Un bijoutier estime l'or à vingt-quatre dinars. Que fais-tu au bout d'un an ?", choix: ["Rien, on ne peut pas la peser", "Tu donnes sur le prix de la broche", "Tu donnes la zakât sur vingt-quatre dinars", "Tu enlèves les pierres quand même"], bonne: 2, explication: "« وَإِنْ لَمْ يَكُنْ نَزْعُهُ بِلَا ضَرَرٍ » (al-Ḥaṭṭāb) : on s'en tient à l'estimation." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "300-301" },
+    alertes: [
+      "Les deux sortes de marchands sont étudiées plus loin, avec la zakât du commerce.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 461 (Shamela 21604, page 460) ; témoins : al-Kharashī et al-ʿAdawī (91/537) ; al-Mawwāq (21611/871, 874) ; ʿUlaysh (21614/569)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-275 */
 ]);

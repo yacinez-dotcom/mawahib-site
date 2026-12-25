@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.70
+/* Données — Glossaire, partie 3 — v2.71
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -234,7 +234,8 @@
    v2.67 : 1 terme de l’unité 270 (zak-01-02-25 à -28b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.68 : 5 termes de l’unité 272 (zak-01-03-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.69 : 5 termes de l’unité 273 (zak-01-03-06b à -12) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.70 : 5 termes de l’unité 274 (zak-01-03-13 à -18) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.70 : 5 termes de l’unité 274 (zak-01-03-13 à -18) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.71 : 5 termes de l’unité 275 (zak-01-03-18b à -23) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1250,6 +1251,12 @@ App.data.ajouterTermes([
   { ar: "صِيَاغَة", translit: "siyâgha", def: "Travail de l'orfèvre : la forme donnée à l'or ou à l'argent." },
   { ar: "سِكَّة", translit: "sikka", def: "Frappe : la marque qui fait d'un morceau de métal une pièce de monnaie." },
   { ar: "حُلِيّ", translit: "houliyy", def: "Bijoux et ornements d'or ou d'argent." },
-  { ar: "تِبْر", translit: "tibr", def: "Or ou argent brut, qui n'est ni frappé en pièces ni travaillé en bijou." }
+  { ar: "تِبْر", translit: "tibr", def: "Or ou argent brut, qui n'est ni frappé en pièces ni travaillé en bijou." },
+  /* Unité 275 */
+  { ar: "كِرَاء", translit: "kirâ'", def: "Location : laisser l'usage d'une chose contre un prix." },
+  { ar: "عَاقِبَة", translit: "ʿâqiba", def: "La suite des choses ; ici, les besoins et les coups durs de l'avenir." },
+  { ar: "صَدَاق", translit: "sadâq", def: "Don de mariage que le mari doit à sa femme ; on dit aussi « dot »." },
+  { ar: "تِجَارَة", translit: "tijâra", def: "Commerce : acheter pour revendre avec un gain." },
+  { ar: "تَرْصِيع", translit: "tarsîʿ", def: "Sertissage : fixer des pierres sur un bijou." }
 /* FIN-GLOSSAIRE */
 ]);
