@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 3 — v1.1
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 3 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : fin du faṣl zak-01-01 (la zakât du bétail) et sa synthèse ; début du faṣl zak-01-02 (la zakât des récoltes).
@@ -7,7 +7,10 @@
           et al-ʿAdawī (91/518–521), al-Mawwāq (21611/836–839), ʿUlaysh (21614/545–549), at-Tawḍīḥ (14442/811–816), Ibn ʿArafa (16968/471–474).
    v1.1 : unité 266 — zak-01-02-01 à -06b, le minimum, les espèces, la forme de ce que l'on donne (Mawāhib, t. 2, p. 278–281 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 447–449) (2026-12-25) ; n° 1583 à 1588 ; témoins : al-Kharashī et al-ʿAdawī (91/521–523),
-          al-Mawwāq (21611/842–846), ʿUlaysh (21614/549–551), at-Tawḍīḥ (14442/817–823, 834–835), Ibn ʿArafa (16968/476–478, 484). */
+          al-Mawwāq (21611/842–846), ʿUlaysh (21614/549–551), at-Tawḍīḥ (14442/817–823, 834–835), Ibn ʿArafa (16968/476–478, 484).
+   v1.2 : unité 267 — zak-01-02-07 à -14, un dixième ou un vingtième, ce que l'on additionne (Mawāhib, t. 2, p. 281–284 ;
+          al-Dardīr / al-Dasūqī, t. 1, p. 449–450) (2026-12-25) ; n° 1589 à 1595 ; témoins : al-Kharashī et al-ʿAdawī (91/524–525),
+          al-Mawwāq (21611/847–851), ʿUlaysh (21614/552–554), at-Tawḍīḥ (14442/824–827, 832–833), Ibn ʿArafa (16968/478–480). */
 App.data.ajouterFiches([
   /* Unité 264 — zak-01-01-48 à -53b : le retour du collecteur, celui qui fuit la zakât, les nombres qui changent, les révoltés */
   {
@@ -826,6 +829,402 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 448–449 (Shamela 21604, pages 447–448) ; témoins : al-Kharashī et al-ʿAdawī (91/523) ; al-Mawwāq (21611/846) ; ʿUlaysh (21614/551) ; at-Tawḍīḥ (14442/834) ; Ibn ʿArafa (16968/478, 484)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-266 */
+  /* Unité 267 — zak-01-02-07 à -14 : un dixième ou un vingtième, ce que l'on additionne et à quelle condition */
+  {
+    id: "zak-01-02-07",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 7,
+    titre: "Un vingtième si l'on arrose avec un appareil, un dixième sinon",
+    titre_ar: "إنْ سُقِيَ بِآلَةٍ وَإِلَّا فَالْعُشْرُ",
+    objectif: "Savoir quelle part de la récolte donner, selon la façon dont elle a été arrosée.",
+    matn: "إنْ سُقِيَ بِآلَةٍ وَإِلَّا فَالْعُشْرُ",
+    regle_pratique: "On donne un vingtième de la récolte si l'on a dû tirer l'eau avec un appareil ou à la main. On donne un dixième si l'eau est venue sans cela : pluie, source, rivière, humidité du sol.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui donne par ignorance un dixième au lieu d'un vingtième ne peut pas compter le surplus pour un autre champ. Il peut le reprendre s'il est encore entre les mains des pauvres ; sinon, non (al-Burzulī, dans Mawāhib)."
+    },
+    explication: "Deux champs donnent la même quantité de blé. L'un a bu la pluie. L'autre a demandé des mois de travail : il fallait tirer l'eau du puits. La règle tient compte de cette peine. Le premier donne un dixième, le second la moitié, soit un vingtième. Le mot آلَة (âla), « appareil », est large. Il couvre la roue à eau, le seau tiré par une bête, et même le seau tiré à la main (al-Kharashī, Ibn Abī Zamanīn). En face, il y a tout ce qui arrose sans cet effort : la pluie, les sources, un fleuve comme le Nil. Certaines plantes se passent même d'arrosage : leurs racines trouvent l'eau dans le sol. Elles donnent aussi un dixième.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Un dixième pour ce que le ciel, l'eau courante ou les racines ont abreuvé ; un vingtième pour ce que l'on arrose avec un seau, une roue ou autre chose de ce genre.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بِأَنْ سُقِيَ بِغَيْرِهَا كَالنِّيلِ وَالْمَطَرِ وَالسَّيْحِ وَالْعُيُونِ » (al-Dardīr) : là, c'est un dixième.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La règle vient d'un hadith des deux Sahîh, cité par at-Tawḍīḥ : un dixième pour ce que le ciel et les sources arrosent, un vingtième pour ce que l'on arrose en tirant l'eau.",
+      "Un champ de sorgho qui reçoit seulement un peu d'eau au moment des semailles reste au dixième (al-Dasūqī, al-ʿAdawī)."
+    ],
+    divergences: [
+      "Les petits engins à bras qui puisent l'eau du fleuve : ce sont des appareils (az-Zurqānī, al-Kharashī), ou non (ash-Shabrakhītī). Al-Dasūqī ne tranche pas."
+    ],
+    exemple: "Bilal et Rachid récoltent chacun quatre cents sâʿ d'orge. Le champ de Bilal n'a reçu que la pluie : il donne quarante sâʿ. Rachid a tiré l'eau de son puits avec une pompe : il en donne vingt.",
+    erreurs_frequentes: [
+      "Donner un quarantième, comme pour l'argent.",
+      "Inverser les deux parts : c'est l'arrosage qui demande de la peine qui allège la zakât."
+    ],
+    termes: [
+      { ar: "آلَة", translit: "âla", def: "Instrument pour tirer ou prendre l'eau : seau, corde." },
+      { ar: "سَيْح", translit: "sayh", def: "Eau qui coule d'elle-même à la surface du sol, comme celle d'une source ou d'une rivière." }
+    ],
+    quiz: [
+      { q: "Ton blé n'a reçu que la pluie. Quelle part donnes-tu ?", choix: ["Un dixième", "Un vingtième", "Un quarantième", "Un cinquième"], bonne: 0, explication: "« وَإِلَّا فَالْعُشْرُ » (Khalīl) : sans appareil, c'est un dixième." },
+      { q: "Pourquoi la part baisse-t-elle quand on tire l'eau ?", choix: ["Le grain est moins bon", "L'eau du puits est impure", "Cela demande plus de peine", "Le champ est plus petit"], bonne: 2, explication: "At-Tawḍīḥ oppose « فِيمَا سُقِيَ بِغَيْرِ مَشَقَّةٍ » et ce qui est arrosé avec peine." },
+      { q: "Mise en situation : tu arroses ton champ avec des seaux, à la main. Tu récoltes six cents sâʿ. Combien donnes-tu ?", choix: ["Soixante sâʿ", "Trente sâʿ", "Quinze sâʿ", "Cent vingt sâʿ"], bonne: 1, explication: "La main compte comme un appareil : « كَالدَّوَالِيبِ وَالْأَيْدِي » (al-Kharashī). Un vingtième de six cents : trente." },
+      { q: "Des plantes trouvent l'eau par leurs racines, sans aucun arrosage. Que donne-t-on ?", choix: ["Rien", "Un vingtième", "Une part du prix", "Un dixième"], bonne: 3, explication: "« فِيمَا سَقَتْهُ السَّمَاءُ أَوْ شَرِبَ سَيْحًا أَوْ بَعْلًا الْعُشْرُ » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "281-282" },
+    alertes: [
+      "Les textes parlent de roues, de seaux et de bêtes de somme. La pompe, dans l'exemple, est de notre part : elle sert aussi à tirer l'eau.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 449 (Shamela 21604, page 448) ; témoins : al-Kharashī et al-ʿAdawī (91/524) ; al-Mawwāq (21611/847) ; ʿUlaysh (21614/552) ; at-Tawḍīḥ (14442/832)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-08",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 8,
+    titre: "Un dixième, même si l'on a acheté l'eau courante ou payé pour l'amener",
+    titre_ar: "وَلَوْ اشْتَرَى السَّيْحَ أَوْ أَنْفَقَ عَلَيْهِ",
+    objectif: "Savoir si une dépense pour l'eau suffit à réduire la zakât.",
+    matn: "وَلَوْ اشْتَرَى السَّيْحَ أَوْ أَنْفَقَ عَلَيْهِ",
+    regle_pratique: "Si l'eau coule d'elle-même jusqu'au champ, on donne un dixième, même si on l'a achetée ou si l'on a payé pour la faire venir.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "On vient de voir que tirer l'eau réduit la part. Et si l'on ne tire rien, mais que l'on paie ? Un voisin vend l'eau qui coule sur sa terre. Ou bien on fait creuser un canal depuis la rivière. L'argent dépensé ressemble à une peine. Khalīl répond pourtant : un dixième. Al-Dardīr en donne la raison : la charge reste légère. Une fois le canal ouvert, l'eau arrive seule. Et le hadith parle de ce que les sources arrosent, sans distinguer si l'on a payé ou non. D'autres savants voyaient les choses autrement : payer coûte, donc un vingtième suffirait. Le « même si » de Khalīl leur répond.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb et Ibn Bashīr (par ʿUlaysh et al-Mawwāq)", avis: "Un dixième, même si l'on a acheté l'eau.", statut: "mashhur" },
+      { auteur: "ʿAbd al-Malik ibn al-Ḥasan (dans at-Tawḍīḥ)", avis: "Un vingtième si l'on a acheté l'eau. Un juriste cité par Ibn Yūnus trouve cela plus juste.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (dans at-Tawḍīḥ)", avis: "Pour l'eau amenée à grands frais : un vingtième la première année, un dixième ensuite.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « إلَى أَنْ جَرَى مِنْ أَرْضٍ مُبَاحَةٍ إلَى أَرْضِهِ لِقِلَّةِ الْمُؤْنَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb ne discute pas la question : il explique seulement le mot sayh, qui couvre les ruisseaux, les sources et les fleuves.",
+      "Ibn Yūnus remarque que tailler et soigner la vigne coûte plus d'efforts que l'arroser. Il aurait trouvé juste de n'y donner qu'un vingtième. C'est une réflexion de sa part, et non la règle suivie (al-Mawwāq)."
+    ],
+    divergences: [],
+    exemple: "Karim paie 300 euros par saison pour que l'eau d'un canal passe dans son champ. Elle y coule seule, sans pompe. Il récolte cinq cents sâʿ de blé : il en donne cinquante.",
+    erreurs_frequentes: [
+      "Croire que toute dépense réduit la zakât de moitié.",
+      "Retirer le prix de l'eau de la récolte avant de calculer la part."
+    ],
+    termes: [
+      { ar: "سَيْح", translit: "sayh", def: "Eau qui coule d'elle-même à la surface du sol, comme celle d'une source ou d'une rivière." }
+    ],
+    quiz: [
+      { q: "Tu achètes l'eau d'un ruisseau, qui coule seule jusqu'à ton champ. Quelle part donnes-tu ?", choix: ["Un vingtième", "Rien", "Un dixième", "Un quinzième"], bonne: 2, explication: "« فَالْمَشْهُورُ الْعُشْرُ » (at-Tawḍīḥ)." },
+      { q: "Quelle raison al-Dardīr donne-t-il ?", choix: ["La charge est légère", "L'eau achetée est meilleure", "Le vendeur paie la zakât", "Le canal appartient à tous"], bonne: 0, explication: "« لِقِلَّةِ الْمُؤْنَةِ » (al-Dardīr)." },
+      { q: "Que pensait al-Lakhmī de l'eau amenée à grands frais ?", choix: ["Rien n'est dû", "Un vingtième chaque année", "Un dixième chaque année", "Un vingtième la première année, puis un dixième"], bonne: 3, explication: "« نِصْفُ عُشْرِ أَوَّلِ عَامٍ وَعُشْرٌ فِيمَا بَعْدَهُ » (al-Lakhmī, par ʿUlaysh). Ce n'est pas l'avis suivi." },
+      { q: "Mise en situation : tu as payé un ouvrier pour creuser une rigole depuis la rivière. L'eau arrive seule, et tu récoltes trois cents sâʿ. Combien donnes-tu ?", choix: ["Quinze sâʿ", "Trente sâʿ", "Trois sâʿ", "Rien, tu as déjà payé"], bonne: 1, explication: "« أَوْ أَجْرَاهُ إلَى أَرْضِهِ بِنَفَقَةٍ » (al-Kharashī) : c'est un dixième entier." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "281" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « السَّيْحُ » ; le segment entier est pris chez al-Dardīr.",
+      "Le prix de l'exemple est de notre part.",
+      "Texte : al-Mawwāq (21611/849), citant al-Lakhmī, porte « أَصْلَ مَالِهِ الْعِشْرُونَ السَّقْيُ مِنْهُ عِلَّةٌ » ; lire « أَصْلَ مَائِهِ الْعُشْرُ؛ لِأَنَّ السَّقْيَ مِنْهُ غَلَّةٌ », « un dixième, car l'arrosage est un produit de cette eau », d'après ʿUlaysh (21614/552), dont l'édition imprime toutefois « مِائَةِ » pour « مَائِهِ » (n° 1589).",
+      "Texte : al-Mawwāq (21611/849) fait dire à Ibn al-Ḥasan « يُخْرِجُ الْعُشْرَ » ; il manque « نِصْفَ » : at-Tawḍīḥ (14442/832) et ʿUlaysh (21614/552) lui attribuent l'avis contraire à celui d'Ibn Ḥabīb (n° 1590).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 449 (Shamela 21604, page 448) ; témoins : al-Kharashī et al-ʿAdawī (91/524) ; al-Mawwāq (21611/849) ; ʿUlaysh (21614/552) ; at-Tawḍīḥ (14442/832)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-09",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 9,
+    titre: "Un champ arrosé des deux façons : chaque part suit sa règle ; si l'une l'emporte nettement, les savants divergent",
+    titre_ar: "وَإِنْ سُقِيَ بِهِمَا فَعَلَى حُكْمَيْهِمَا وَهَلْ يُغَلَّبُ الْأَكْثَرُ خِلَافٌ",
+    objectif: "Savoir calculer la part d'un champ arrosé tantôt par la pluie, tantôt avec un appareil.",
+    matn: "وَإِنْ سُقِيَ بِهِمَا فَعَلَى حُكْمَيْهِمَا وَهَلْ يُغَلَّبُ الْأَكْثَرُ خِلَافٌ",
+    regle_pratique: "Si les deux arrosages se valent à peu près, on partage la récolte en deux : un dixième sur une moitié, un vingtième sur l'autre. Si l'un des deux fait les deux tiers ou plus, deux avis de même force existent : appliquer sa règle à toute la récolte, ou garder pour chaque part sa règle.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Il pleut au printemps, puis la terre sèche et l'on sort la pompe. Quelle part donner ? Si les deux se valent, on coupe en deux. Un dixième sur une moitié et un vingtième sur l'autre : cela revient à trois quarts d'un dixième de l'ensemble. « Se valoir » s'entend largement : tant que l'un n'atteint pas les deux tiers, on fait comme s'ils étaient égaux. Au-delà, Khalīl écrit خِلَاف (khilâf) : deux avis, chacun déclaré mashhûr par un auteur. Selon le premier, le plus fort l'emporte et règle tout le champ. Selon le second, on reste au partage : deux tiers d'un côté, un tiers de l'autre. Reste à savoir ce que l'on compte : les mois, ou le nombre d'arrosages ? Là encore, les savants ne sont pas d'accord.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim ; déclaré mashhûr par Ibn Shās (dans at-Tawḍīḥ et Mawāhib)", avis: "L'arrosage le plus important l'emporte et règle toute la récolte.", statut: "mashhur" },
+      { auteur: "Avis déclaré mashhûr par l'auteur d'al-Irshād (dans Mawāhib)", avis: "Chaque part garde sa règle, même si l'un des arrosages l'emporte.", statut: "mashhur" },
+      { auteur: "Mālik, autre version (dans at-Tawḍīḥ)", avis: "On regarde seulement l'eau qui a mené la récolte à son terme, c'est-à-dire la dernière.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour le cas où les deux se valent : « فَيُؤْخَذُ لِمَا سُقِيَ بِالسَّيْحِ الْعُشْرُ وَلِمَا سُقِيَ بِآلَةٍ نِصْفُهُ » (al-Dardīr). Pour l'autre cas, al-Dardīr et al-Dasūqī laissent les deux avis sans trancher.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le commentateur Bahrām reprochait à Khalīl d'avoir parlé de deux avis de même force. Al-Ḥaṭṭāb répond que les deux ont bien été déclarés mashhûr, et qu'un passage manquait sans doute dans son exemplaire d'at-Tawḍīḥ."
+    ],
+    divergences: [
+      "Comment mesurer « le plus important » : par le nombre d'arrosages (al-Bājī ; al-Dardīr le juge plus clair) ou par la durée (al-Mawwāq le préfère, selon al-Dasūqī).",
+      "À partir de quand l'un l'emporte : aux deux tiers (Ibn Rushd, d'après Ibn al-Qāsim), ou dès que l'on s'en approche (Ibn Yūnus, d'après le même)."
+    ],
+    exemple: "Le champ de Samir a reçu autant d'eau de la pluie que de la pompe. Il récolte mille sâʿ. Sur cinq cents, il donne un dixième : cinquante. Sur les cinq cents autres, un vingtième : vingt-cinq. En tout, soixante-quinze sâʿ.",
+    erreurs_frequentes: [
+      "Choisir la part la plus faible dès que l'on a utilisé la pompe une fois.",
+      "Présenter l'un des deux avis comme le seul de l'école quand un arrosage dépasse les deux tiers."
+    ],
+    termes: [
+      { ar: "خِلَاف", translit: "khilâf", def: "Divergence. Chez Khalīl, en fin de question : des savants de même rang ont déclaré mashhūr des avis différents." },
+      { ar: "سَيْح", translit: "sayh", def: "Eau qui coule d'elle-même à la surface du sol, comme celle d'une source ou d'une rivière." },
+      { ar: "آلَة", translit: "âla", def: "Instrument pour tirer ou prendre l'eau : seau, corde." }
+    ],
+    quiz: [
+      { q: "Pluie et pompe ont arrosé ton champ à égalité. Que donnes-tu ?", choix: ["Un dixième de tout", "Un vingtième de tout", "Rien", "Un dixième d'une moitié et un vingtième de l'autre"], bonne: 3, explication: "« أَنْ يُقْسَمَ الْحَرْثُ نِصْفَيْنِ » (al-Kharashī)." },
+      { q: "Que veut dire « khilâf » chez Khalīl ?", choix: ["Un avis isolé", "Deux avis, chacun déclaré mashhûr", "Une règle abandonnée", "L'accord de tous"], bonne: 1, explication: "« قَوْلَانِ مَشْهُورَانِ » (al-Ḥaṭṭāb) : l'un par Ibn Shās, l'autre par l'auteur d'al-Irshād." },
+      { q: "Mise en situation : ton champ a reçu cinq arrosages de pluie et quatre à la pompe. Comment fais-tu ?", choix: ["Comme s'ils étaient égaux", "La pluie l'emporte", "La pompe l'emporte", "Tu choisis"], bonne: 0, explication: "Cinq sur neuf, c'est moins des deux tiers : « وَهُوَ مَا دُونَ الثُّلُثَيْنِ لَهُ حُكْمُ التَّسَاوِي » (al-Kharashī)." },
+      { q: "La pluie a fait les deux tiers de l'arrosage, et tu récoltes neuf cents sâʿ. Que donnes-tu, selon l'avis où le plus important l'emporte ?", choix: ["Quarante-cinq sâʿ", "Soixante-quinze sâʿ", "Quatre-vingt-dix sâʿ", "Trente sâʿ"], bonne: 2, explication: "Tout suit la règle de la pluie : un dixième. Selon l'autre avis, ce serait soixante et quinze, soit soixante-quinze." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "282" },
+    alertes: [
+      "Le « ص » de Mawāhib (569/832) porte « سَقَى » et « حُكْمِهِمَا » ; le matn suit les autres textes (n° 1572).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 449 (Shamela 21604, page 448) ; témoins : al-Kharashī et al-ʿAdawī (91/524) ; al-Mawwāq (21611/849–850) ; ʿUlaysh (21614/552–553) ; at-Tawḍīḥ (14442/833)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-10",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 10,
+    titre: "On additionne les légumes secs entre eux",
+    titre_ar: "وَتُضَمُّ الْقَطَانِيُّ",
+    objectif: "Savoir compter ensemble plusieurs petites récoltes de légumes secs.",
+    matn: "وَتُضَمُّ الْقَطَانِيُّ",
+    regle_pratique: "Pour savoir si l'on atteint cinq wasq, on additionne tous ses légumes secs : lentilles, pois chiches, fèves et les autres. Si le total suffit, on donne une part de chacun.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Un jardinier a un peu de lentilles, un peu de fèves, un peu de pois chiches. Aucun tas n'atteint cinq wasq. Est-il quitte ? Non : pour la zakât, les قَطَانِيّ (qatânî) forment une seule famille. On réunit les tas, au moins par le calcul. Si l'on arrive à cinq wasq, la zakât est due, et l'on donne sur chaque espèce la part qui lui revient. Les sortes de dattes s'additionnent de la même façon, et les sortes de raisins secs aussi. Mais on ne mélange pas les familles : ni les dattes avec les raisins, ni les lentilles avec le blé.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (dans Mawāhib)", avis: "On réunit tous les légumes secs pour la zakât, comme une seule espèce ; on n'y ajoute rien d'autre.", statut: "mashhur" },
+      { auteur: "Avis rapporté par le cadi Abū Muḥammad ; al-Bājī le choisit (dans at-Tawḍīḥ)", avis: "On ne les additionne pas : chaque légume sec compte à part.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَإِذَا اجْتَمَعَ مِنْ جَمِيعِهَا خَمْسَةُ أَوْسُقٍ زَكَّاهُ وَأَخْرَجَ مِنْ كُلٍّ بِحَسَبِهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On peut donner une meilleure espèce à la place d'une moins bonne, ou une espèce égale, mais pas l'inverse (al-Dardīr). On donne alors la même mesure, sans rien retirer sous prétexte qu'elle vaut plus cher (al-Dasūqī).",
+      "Ce remplacement reste à l'intérieur d'une famille : du blé ne remplace pas des lentilles (al-Dasūqī).",
+      "Dans la vente, c'est différent : les légumes secs y sont des espèces distinctes, et l'on peut échanger de main à main une mesure de l'un contre deux de l'autre (al-Kharashī)."
+    ],
+    divergences: [],
+    exemple: "Halima récolte cent vingt sâʿ de lentilles, cent vingt de pois chiches et soixante de fèves : trois cents en tout. Son potager est arrosé à la pompe. Elle donne un vingtième de chaque : six sâʿ de lentilles, six de pois chiches et trois de fèves.",
+    erreurs_frequentes: [
+      "Se croire dispensé parce qu'aucun légume sec, pris seul, n'atteint cinq wasq.",
+      "Donner toute la part avec l'espèce la moins bonne."
+    ],
+    termes: [
+      { ar: "قَطَانِيّ", translit: "qatânî", def: "Les sept légumes secs soumis à la zakât : pois chiches, fèves, doliques, lentilles, lupin, gesses et pois." },
+      { ar: "وَسْق", translit: "wasq", def: "Mesure de volume : soixante sâʿ. Cinq wasq font le minimum des récoltes." }
+    ],
+    quiz: [
+      { q: "Peut-on additionner les lentilles et les fèves pour la zakât ?", choix: ["Non, jamais", "Oui", "Seulement si on les a mélangées", "Seulement si on les vend"], bonne: 1, explication: "« وَتُجْمَعُ الْقَطَانِيُّ كُلُّهَا فِي الزَّكَاةِ كَصِنْفٍ وَاحِدٍ » (al-Mudawwana, dans Mawāhib)." },
+      { q: "Peut-on ajouter du blé à des lentilles pour atteindre cinq wasq ?", choix: ["Oui, toujours", "Oui, s'il est vieux", "Oui, à moitié", "Non, ce sont deux familles"], bonne: 3, explication: "« فَلَا يُجْزِئُ قَمْحٌ عَنْ عَدَسٍ » (al-Dasūqī) : l'un ne remplace pas l'autre, et la Mudawwana n'ajoute rien aux légumes secs." },
+      { q: "Mise en situation : tu as deux cents sâʿ de pois chiches et cent de lentilles, arrosés par la pluie. Que donnes-tu ?", choix: ["Rien, aucun n'atteint trois cents", "Trente sâʿ de pois chiches seulement", "Vingt sâʿ de pois chiches et dix de lentilles", "Dix sâʿ de lentilles seulement"], bonne: 2, explication: "« فَلْيُخْرِجْ مِنْ كُلِّ صِنْفٍ بِقَدْرِهِ » (al-Mudawwana, dans Mawāhib)." },
+      { q: "Tu veux donner tes meilleures lentilles à la place de fèves moins bonnes. Est-ce permis ?", choix: ["Oui, en donnant la même mesure", "Oui, en donnant la moitié", "Non", "Seulement avec l'accord du voisin"], bonne: 0, explication: "« بِقَدْرِ مَكِيلَةِ الْمُخْرَجِ عَنْهُ » (al-Dasūqī) : la mesure de ce que l'on remplace." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "282" },
+    alertes: [
+      "Texte : al-Kharashī (91/524) range le sésame et la graine de radis parmi les légumes secs ; al-ʿAdawī corrige : il faut lire « التُّرْمُسُ », le lupin, au lieu du sésame, et retirer la graine de radis, qui donne de l'huile (n° 1591).",
+      "Texte : Mawāhib (569/832) porte « وَلَا تَجْتَمِعُ مِنْ غَيْرِهَا » ; lecture proposée : « مَعَ غَيْرِهَا », d'après le sens (n° 1592).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 449 (Shamela 21604, page 448) ; témoins : al-Kharashī et al-ʿAdawī (91/524) ; al-Mawwāq (21611/850) ; ʿUlaysh (21614/553) ; at-Tawḍīḥ (14442/825–826) ; Ibn ʿArafa (16968/479)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-11",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 11,
+    titre: "On additionne aussi le blé, l'orge et le soult",
+    titre_ar: "كَقَمْحٍ وَشَعِيرٍ وَسُلْتٍ",
+    objectif: "Savoir quelles céréales se comptent ensemble.",
+    matn: "كَقَمْحٍ وَشَعِيرٍ وَسُلْتٍ",
+    regle_pratique: "Le blé, l'orge et le soult se comptent ensemble. Si leur total atteint cinq wasq, on donne une part de chacun.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le blé et l'orge forment une famille, et le سُلْت (soult) en fait partie. Qu'est-ce que le soult ? Un grain entre l'orge et le blé, sans enveloppe. Au Maghreb, on l'appelait « l'orge du Prophète » (al-Kharashī). Pourquoi les réunir ? Parce qu'ils servent presque au même usage : on en fait du pain. C'est le critère donné par at-Tawḍīḥ : on additionne les grains dont l'usage est le même ou s'en rapproche. La famille s'arrête là. On n'y ajoute ni les lentilles, ni le riz, ni le millet, ni le sorgho. Pour l'ʿalas, un grain proche du blé, une fiche à part expliquera pourquoi il compte seul.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Blé, orge et soult sont une seule espèce pour la zakât ; on n'y ajoute rien d'autre.", statut: "non_precise" },
+      { auteur: "Avis déduit d'une parole d'as-Suyūrī (dans at-Tawḍīḥ)", avis: "Le blé et l'orge seraient deux familles. As-Suyūrī parlait de la vente ; Ibn ʿArafa refuse d'en tirer un avis sur la zakât.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بَعْضِهَا لِبَعْضٍ لِأَنَّهَا جِنْسٌ وَاحِدٌ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Additionner veut dire compter ensemble, et non mélanger les tas. Et si chaque grain atteint seul cinq wasq, l'addition ne sert à rien (al-ʿAdawī)."
+    ],
+    divergences: [],
+    exemple: "Yanis récolte cent sâʿ de blé, cent cinquante d'orge et quatre-vingts de soult, sous la pluie. Le total fait trois cent trente. Il donne dix sâʿ de blé, quinze d'orge et huit de soult.",
+    erreurs_frequentes: [
+      "Compter le blé et l'orge séparément.",
+      "Ajouter au blé toutes les céréales, y compris le riz et le sorgho."
+    ],
+    termes: [
+      { ar: "سُلْت", translit: "soult", def: "Céréale entre l'orge et le blé, dont le grain n'a pas d'enveloppe." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Quel groupe se compte ensemble ?", choix: ["Blé, riz, millet", "Orge, lentilles, fèves", "Blé, orge, soult", "Blé, dattes, olives"], bonne: 2, explication: "« الْقَمْحُ وَالشَّعِيرُ وَالسُّلْتُ صِنْفٌ وَاحِدٌ » (Mālik, par al-Mawwāq)." },
+      { q: "Qu'est-ce que le soult ?", choix: ["Une sorte de datte", "Un grain sans enveloppe, entre l'orge et le blé", "Un légume sec", "Une graine à huile"], bonne: 1, explication: "« حَبٌّ بَيْنَ الشَّعِيرِ وَالْقَمْحِ لَا قِشْرَ لَهُ » (al-Kharashī)." },
+      { q: "Mise en situation : tu as deux cents sâʿ de blé et cent vingt d'orge. Que dois-tu ?", choix: ["Rien, aucun n'atteint trois cents", "Une part du blé seulement", "Une part de l'orge seulement", "Une part du blé et une part de l'orge"], bonne: 3, explication: "Trois cent vingt sâʿ en tout : « وَيُخْرِجُ مِنْ كُلِّ صِنْفٍ بِقَدْرِهِ » (al-Mudawwana, dans Mawāhib)." },
+      { q: "Selon at-Tawḍīḥ, qu'est-ce qui permet d'additionner deux grains ?", choix: ["Un usage identique ou proche", "La même couleur", "Le même prix", "Le même mois de récolte"], bonne: 0, explication: "« وَالْمُعْتَبَرُ اسْتِوَاءُ الْمَنْفَعَةِ وَتَقَارُبُهَا » (Ibn al-Ḥājib, dans at-Tawḍīḥ)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "282" },
+    alertes: [
+      "L'exemple du pain, pour l'usage commun, est de notre part.",
+      "Texte : Mawāhib (569/832), citant la Mudawwana, porte « فَلْيَتْرُكْ » ; lire « فَلْيُزَكِّ », « qu'il donne la zakât », comme al-Mawwāq (21611/850) et al-Kharashī (91/524) (n° 1593).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 449 (Shamela 21604, page 448) ; témoins : al-Kharashī et al-ʿAdawī (91/524) ; al-Mawwāq (21611/850) ; ʿUlaysh (21614/553) ; at-Tawḍīḥ (14442/824–825) ; Ibn ʿArafa (16968/478)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-12",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 12,
+    titre: "Même si on les a semés dans des régions différentes",
+    titre_ar: "وَإِنْ بِبُلْدَانٍ",
+    objectif: "Savoir compter ses récoltes quand on possède des champs éloignés les uns des autres.",
+    matn: "وَإِنْ بِبُلْدَانٍ",
+    regle_pratique: "Tout ce qu'un même propriétaire récolte dans une même famille de grains se compte ensemble, même si ses champs sont dans des régions différentes.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "La distance ne change rien. Un propriétaire a une vigne dans une vallée et une autre à trois jours de marche. Il réunit les deux récoltes pour savoir s'il atteint cinq wasq. Ce que l'on regarde, c'est la personne qui possède, et non l'endroit où cela pousse. Mālik le dit pour la vigne, puis étend la règle aux grains et aux troupeaux. Sur ce point, on ne connaît pas de désaccord (Ibn ʿAbd al-Salām). Une condition reste à remplir : les deux cultures doivent s'être trouvées en terre en même temps. C'est l'objet de la fiche suivante.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "On réunit les vignes dispersées dans plusieurs régions ; de même pour tous les troupeaux et les grains.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « زُرِعَتْ الْأَصْنَافُ الْمَضْمُومَةُ (بِبُلْدَانٍ) مُتَفَرِّقَةٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Sofiane possède un champ de blé en Beauce et un autre près de Toulouse, semés le même mois. Il récolte cent quatre-vingts sâʿ dans le premier et cent soixante dans le second. Aucun n'atteint trois cents, mais le total fait trois cent quarante. La zakât est due.",
+    erreurs_frequentes: [
+      "Faire le compte champ par champ.",
+      "Réunir les champs de deux propriétaires : on compte pour chaque personne."
+    ],
+    termes: [
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." },
+      { ar: "وَسْق", translit: "wasq", def: "Mesure de volume : soixante sâʿ. Cinq wasq font le minimum des récoltes." }
+    ],
+    quiz: [
+      { q: "Tes deux champs sont dans deux régions. Comment comptes-tu ?", choix: ["Chaque champ à part", "Les deux ensemble", "Le plus grand seulement", "Le plus proche seulement"], bonne: 1, explication: "« جُمِعَ بَعْضُهَا إلَى بَعْضٍ » (al-Mudawwana, par al-Mawwāq)." },
+      { q: "Y a-t-il un désaccord sur ce point ?", choix: ["Aucun, selon Ibn ʿAbd al-Salām", "Oui, Mālik le refuse", "Oui, pour la vigne", "Oui, au-delà d'un jour de marche"], bonne: 0, explication: "« لَا خِلَافَ فِيهِ، قَالَهُ ابْنُ عَبْدِ السَّلَامِ » (at-Tawḍīḥ)." },
+      { q: "Mise en situation : ton champ donne deux cents sâʿ de blé. Celui de ton frère, dans une autre région, en donne deux cents aussi. Que devez-vous ?", choix: ["Une part sur quatre cents", "Une part sur deux cents, pour l'aîné", "Rien : chacun a moins de trois cents", "Une part à moitié prix"], bonne: 2, explication: "Le minimum doit être « فِي مِلْكٍ وَاحِدٍ » (al-Dasūqī), chez un seul propriétaire (fiche 01)." },
+      { q: "À quoi d'autre Mālik étend-il la règle ?", choix: ["Aux maisons", "Aux bijoux", "Aux dettes", "Aux troupeaux"], bonne: 3, explication: "« وَكَذَا جَمِيعُ الْمَاشِيَةِ وَالْحَبِّ » (al-Mudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "282" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ce segment : il renvoie à un passage d'al-Bayān, non reproduit. La fiche suit al-Dardīr et al-Mawwāq.",
+      "« Trois jours de marche » est une image de notre part.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 449 (Shamela 21604, page 448) ; témoins : al-Kharashī (91/524) ; al-Mawwāq (21611/850) ; ʿUlaysh (21614/553) ; at-Tawḍīḥ (14442/827) ; Ibn ʿArafa (16968/479)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-13",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 13,
+    titre: "À condition d'avoir semé l'un avant de moissonner l'autre",
+    titre_ar: "إنْ زُرِعَ أَحَدُهُمَا قَبْلَ حَصَادِ الْآخَرِ",
+    objectif: "Savoir quand deux récoltes faites à des moments différents se comptent ensemble.",
+    matn: "إنْ زُرِعَ أَحَدُهُمَا قَبْلَ حَصَادِ الْآخَرِ",
+    regle_pratique: "On additionne deux récoltes si l'on a semé la seconde avant que la première soit bonne à moissonner. Il faut aussi avoir gardé assez de la première pour atteindre cinq wasq avec la seconde. Sinon, chacune compte à part.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Si la seconde a été semée après, on ne l'ajoute pas à la première : chacune est soumise à la zakât seulement si elle atteint seule cinq wasq (al-Dasūqī, ʿUlaysh)."
+    },
+    explication: "Pour l'argent, on attend un an. Pour les récoltes, la moisson joue le rôle de cette fin d'année. Deux cultures vont donc ensemble si elles ont partagé un moment de cette « année » : la seconde était déjà semée quand la première est arrivée à maturité. Semée plus tard, elle appartient à l'année d'après, dit Ibn Rushd. Il y a une seconde condition. Quand la seconde récolte est prête, il faut avoir encore chez soi de quoi compléter le minimum. Si l'on a mangé ou vendu la première entre-temps, il n'y a plus rien à additionner. Ces deux conditions valent partout, que les champs soient voisins ou dans des régions différentes.",
+    aqwal: [
+      { auteur: "Ibn Maslama (dans Mawāhib) ; Ibn al-Qāsim, selon Ibn Rushd (par al-Dasūqī)", avis: "On additionne si l'une a été semée avant la moisson de l'autre.", statut: "non_precise" },
+      { auteur: "Mālik, dans le livre d'Ibn Saḥnūn (dans Mawāhib)", avis: "On additionne si les deux se rencontrent dans une même saison de l'année.", statut: "qawl" },
+      { auteur: "Mālik, transmis par Ibn Nāfiʿ (dans at-Tawḍīḥ)", avis: "Rien n'est dû tant que chaque récolte n'atteint pas seule le minimum. Al-Lakhmī trouve cet avis meilleur.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (dans Mawāhib)", avis: "Si l'on a semé la seconde juste avant la moisson de la première, on n'additionne pas. Al-Kharashī juge cela faible.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَهُوَ وَقْتُ وُجُوبِ الزَّكَاةِ فِيهِ وَلَوْ بِقُرْبِهِ » (al-Dardīr) : même semée peu avant ce moment, la seconde s'ajoute.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pourquoi Khalīl a-t-il suivi cet avis, et non celui de la même saison, transmis de Mālik ? Parce qu'Ibn Rushd ne cite que lui et qu'al-Lakhmī le place en premier (al-Ḥaṭṭāb).",
+      "Les dattes d'un palmier ne s'ajoutent pas à celles de l'année suivante. Mais une vigne ou un olivier qui donne plusieurs fois dans la même saison : on additionne ces cueillettes (al-Jawāhir et aṭ-Ṭirāz, dans Mawāhib).",
+      "Si l'on prend à quelqu'un la zakât de son blé alors que celui-ci est encore sur pied, dans l'épi, cela compte. Mais Mālik n'aime pas qu'il le fasse de lui-même (dans Mawāhib)."
+    ],
+    divergences: [
+      "At-Tatāʾī réservait cette condition aux champs situés dans des régions différentes ; al-Dasūqī et al-ʿAdawī le refusent : elle vaut toujours."
+    ],
+    exemple: "Amina sème des lentilles en octobre et des pois chiches en mars. Les lentilles sont mûres en juin : cent quatre-vingts sâʿ, qu'elle garde au grenier. En août, elle récolte cent quarante sâʿ de pois chiches. Ils étaient en terre avant la moisson des lentilles : elle additionne. Trois cent vingt : la zakât est due.",
+    erreurs_frequentes: [
+      "Additionner tout ce que l'on récolte dans une année civile.",
+      "Oublier qu'il faut avoir encore la première récolte quand la seconde est prête."
+    ],
+    termes: [
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "À quelle condition ajoute-t-on une seconde récolte à la première ?", choix: ["L'avoir semée avant la moisson de la première", "L'avoir semée le même jour", "L'avoir récoltée le même mois", "L'avoir vendue avec elle"], bonne: 0, explication: "« بِشَرْطِ أَنْ يُزْرَعَ الثَّانِي قَبْلَ حَصَادِ الْأَوَّلِ » (al-Kharashī)." },
+      { q: "Pourquoi la moisson est-elle le repère ?", choix: ["Le prix baisse alors", "Les ouvriers partent", "Il pleut moins", "Elle joue le rôle de la fin de l'année"], bonne: 3, explication: "« لِأَنَّ الْحَصْدَ فِي الْحُبُوبِ كَالْحَوْلِ » (al-Kharashī)." },
+      { q: "Mise en situation : tu moissonnes deux cents sâʿ d'orge en juin. En juillet, tu sèmes du blé, qui donne deux cents sâʿ. Que dois-tu ?", choix: ["Une part sur quatre cents", "Rien : on ne les additionne pas", "Une part sur le blé seulement", "Une part sur l'orge seulement"], bonne: 1, explication: "Ce qui est semé après la moisson, « فَكَأَنَّهُ إنَّمَا زَرَعَهُ فِي سَنَةٍ أُخْرَى » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "La seconde a bien été semée à temps, mais tu as mangé toute la première avant que la seconde soit prête. Que fais-tu ?", choix: ["Tu additionnes quand même", "Tu rachètes la première", "Tu comptes la seconde seule", "Tu doubles la seconde"], bonne: 2, explication: "Il faut qu'il reste « مِنْ حَبِّ الْأَوَّلِ إلَى اسْتِحْقَاقِ الثَّانِي الْحَصَادَ » (ʿUlaysh) de quoi compléter." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "282, 284" },
+    alertes: [
+      "Une même terre semée deux fois de suite : Ibn ʿAbd al-Salām dit que personne n'additionne ; Ibn ʿArafa (16968/480) lui répond que le désaccord existe là aussi.",
+      "Les mois de l'exemple sont de notre part ; ce qui compte est l'ordre des semailles et des moissons.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 449–450 (Shamela 21604, pages 448–449) ; témoins : al-Kharashī et al-ʿAdawī (91/524–525) ; al-Mawwāq (21611/850–851) ; ʿUlaysh (21614/553–554) ; at-Tawḍīḥ (14442/826) ; Ibn ʿArafa (16968/479–480)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-14",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 14,
+    titre: "Trois récoltes qui se suivent : celle du milieu s'ajoute à chacune des deux autres",
+    titre_ar: "فَيُضَمُّ الْوَسَطُ لَهُمَا",
+    objectif: "Savoir compter trois récoltes qui se chevauchent deux à deux.",
+    matn: "فَيُضَمُّ الْوَسَطُ لَهُمَا",
+    regle_pratique: "Quand trois récoltes se chevauchent deux à deux, on ajoute celle du milieu à la première, puis à la troisième. Chaque fois que l'on atteint cinq wasq, la zakât est due sur les deux que l'on a réunies.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si celle du milieu n'atteint cinq wasq ni avec l'une ni avec l'autre, rien n'est dû, même si les trois ensemble dépassent cinq wasq (al-Ḥaṭṭāb, al-Dardīr)."
+    },
+    explication: "Imagine trois cultures. La deuxième a été semée avant la moisson de la première. La troisième a été semée après cette moisson, mais avant celle de la deuxième. La première et la troisième ne se sont donc jamais rencontrées ; celle du milieu a connu les deux. On fait alors deux calculs séparés : milieu et première, milieu et troisième. Prenons deux, trois et deux wasq. Deux et trois font cinq : la zakât est due. Trois et deux font cinq : elle est due aussi. On donne donc sur les trois. Prenons deux, deux et deux. Chaque calcul s'arrête à quatre : rien n'est dû. Si la troisième a été semée avant la moisson des deux autres, c'est plus simple : tout s'additionne.",
+    aqwal: [
+      { auteur: "Ibn Rushd et al-Lakhmī (dans Mawāhib)", avis: "On réunit le milieu avec chacune des deux autres, séparément.", statut: "non_precise" },
+      { auteur: "Avis déduit par Ibn Bashīr (dans Mawāhib)", avis: "On réunirait les trois, en passant par celle du milieu. Al-Ḥaṭṭāb : c'est une déduction, et l'on ne s'appuie pas dessus.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « أَيْ لِلطَّرَفَيْنِ عَلَى سَبِيلِ الْبَدَلِيَّةِ إذَا كَانَ فِيهِ مَعَ كُلٍّ مِنْهُمَا نِصَابٌ » (al-Dardīr).",
+    tarjih_hattab: "Il défend le choix de Khalīl : la Mudawwana ne dit pas le contraire, comme on l'a prétendu ; et l'avis opposé n'est qu'une déduction, « لِأَنَّهُ تَخْرِيجٌ لَيْسَ بِقَوْلٍ ».",
+    tanbihat: [
+      "Pour ajouter le milieu à la troisième, il ne faut pas avoir déjà donné la zakât des deux premières. Une fois sa part retirée, le milieu ne suffit plus à compléter la troisième (Ibn Rushd, dans Mawāhib ; al-Dasūqī).",
+      "Il faut aussi que chaque récolte soit encore là quand la suivante est prête (al-Dasūqī).",
+      "Il arrive que la première moisson soit la plus tardive. Si la troisième a été semée après la moisson de la deuxième, mais avant celle de la première, c'est la première qui joue le rôle du milieu (al-Muqaddimāt, dans Mawāhib)."
+    ],
+    divergences: [
+      "Trois, deux et deux wasq : la zakât est due sur les deux premières, et rien sur la troisième (al-Ḥaṭṭāb, al-Dardīr). Ibn ʿArafa : elle est due aussi sur la troisième. Al-Dardīr et ʿUlaysh signalent que cet avis a été jugé plus fort. Dans l'autre sens (deux, deux et trois), lui aussi laisse la première de côté."
+    ],
+    exemple: "Idris sème trois légumes secs à quelques semaines d'écart ; chacun ne rencontre que le suivant. Il récolte cent vingt sâʿ de fèves, puis cent quatre-vingts de lentilles, puis cent vingt de pois chiches, et garde tout. Fèves et lentilles : trois cents. Lentilles et pois chiches : trois cents. Il donne la zakât sur les trois.",
+    erreurs_frequentes: [
+      "Additionner les trois d'un coup, alors que la première et la troisième ne se sont pas rencontrées.",
+      "Compter deux fois la zakât de la récolte du milieu : on la donne une seule fois."
+    ],
+    termes: [
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." },
+      { ar: "وَسْق", translit: "wasq", def: "Mesure de volume : soixante sâʿ. Cinq wasq font le minimum des récoltes." }
+    ],
+    quiz: [
+      { q: "Trois récoltes se chevauchent deux à deux : deux, trois et deux wasq. Sur quoi la zakât est-elle due ?", choix: ["Sur rien", "Sur celle du milieu", "Sur les deux premières", "Sur les trois"], bonne: 3, explication: "« مِثْلُ أَنْ يَكُونَ فِيهِ ثَلَاثَةٌ وَفِي كُلٍّ مِنْهُمَا وَسْقَانِ » (al-Dardīr) : on donne sur les trois." },
+      { q: "Même cas, avec deux, deux et deux wasq. Que doit-on ?", choix: ["Une part sur six wasq", "Une part sur quatre wasq", "Rien", "Une part sur deux wasq"], bonne: 2, explication: "« وَلَوْ كَانَ كُلُّ وَاحِدٍ مِنْ الثَّلَاثَةِ وَسْقَيْنِ لَمْ تَجِبْ الزَّكَاةُ فِي الْجَمِيعِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu as semé trois cultures de légumes secs, et la troisième était en terre avant la première moisson. Tu récoltes deux wasq de chacune. Comment comptes-tu ?", choix: ["Les trois ensemble : six wasq", "Chacune à part", "Les deux premières seulement", "Les deux dernières seulement"], bonne: 0, explication: "« ضُمَّ الثَّلَاثَةُ بَعْضُهَا إلَى بَعْضٍ » (al-Ḥaṭṭāb) : elles se sont toutes rencontrées." },
+      { q: "Tu as déjà donné la zakât des deux premières quand la troisième est prête. Ajoutes-tu celle du milieu à la troisième ?", choix: ["Oui, toujours", "Non : la troisième compte seule", "Oui, mais à moitié", "Seulement si elle est plus grande"], bonne: 1, explication: "« فَلَا يُضَمُّ الْوَسَطُ لَهُ وَيُزَكَّى وَحْدَهُ إنْ كَانَ فِيهِ نِصَابٌ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "282-284" },
+    alertes: [
+      "Texte : Mawāhib (569/833) porte « وَالْوَسَطُ قَدْ زَكَّاهُ مَعَ الثَّانِي » ; le milieu est lui-même le deuxième : lecture proposée, « مَعَ الْأَوَّلِ », comme ʿUlaysh le dit du même cas (21614/554) (n° 1594).",
+      "Al-Ḥaṭṭāb donne d'abord l'exemple deux, trois et deux sans réserve, puis précise, d'après Ibn Rushd, que la troisième n'est pas soumise si l'on a déjà donné la zakât des deux premières. La fiche suit cette précision.",
+      "Texte : ʿUlaysh (21614/554) répète « وَالثَّالِثُ بَعْدَ حَصَادِ الْأَوَّلِ » ; une seule fois suffit (n° 1595).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 450 (Shamela 21604, page 449) ; témoins : al-Kharashī et al-ʿAdawī (91/525) ; al-Mawwāq (21611/850–851) ; ʿUlaysh (21614/554) ; at-Tawḍīḥ (14442/826–827) ; Ibn ʿArafa (16968/479–480)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-267 */
 ]);

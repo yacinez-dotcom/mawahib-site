@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.63
+/* Données — Glossaire, partie 3 — v2.64
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -227,7 +227,8 @@
    v2.60 : 3 termes de l’unité 262 (zak-01-01-37b à -41) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.61 : 2 termes de l’unité 263 (zak-01-01-42 à -47) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.62 : 1 terme de l’unité 264 (zak-01-01-48 à -53b) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.63 : 7 termes de l’unité 266 (zak-01-02-01 à -06b) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.63 : 7 termes de l’unité 266 (zak-01-02-01 à -06b) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.64 : 2 termes de l’unité 267 (zak-01-02-07 à -14) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1206,6 +1207,9 @@ App.data.ajouterTermes([
   { ar: "رِطْل", translit: "ratl", def: "Unité de poids ; celui de Bagdad vaut cent vingt-huit dirhams. On dit aussi « ritl »." },
   { ar: "دِرْهَمُ الْكَيْلِ", translit: "dirhamou l-kayl", def: "Le dirham qui sert à régler les mesures : cinquante grains d'orge moyens et deux cinquièmes." },
   { ar: "قَطَانِيّ", translit: "qatânî", def: "Les sept légumes secs soumis à la zakât : pois chiches, fèves, doliques, lentilles, lupin, gesses et pois." },
-  { ar: "زَبِيب", translit: "zabîb", def: "Les raisins secs." }
+  { ar: "زَبِيب", translit: "zabîb", def: "Les raisins secs." },
+  /* Unité 267 */
+  { ar: "سَيْح", translit: "sayh", def: "Eau qui coule d'elle-même à la surface du sol, comme celle d'une source ou d'une rivière." },
+  { ar: "سُلْت", translit: "soult", def: "Céréale entre l'orge et le blé, dont le grain n'a pas d'enveloppe." }
 /* FIN-GLOSSAIRE */
 ]);
