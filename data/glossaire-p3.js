@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.65
+/* Données — Glossaire, partie 3 — v2.66
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -229,7 +229,8 @@
    v2.62 : 1 terme de l’unité 264 (zak-01-01-48 à -53b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.63 : 7 termes de l’unité 266 (zak-01-02-01 à -06b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.64 : 2 termes de l’unité 267 (zak-01-02-07 à -14) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.65 : 9 termes de l’unité 268 (zak-01-02-14b à -20) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.65 : 9 termes de l’unité 268 (zak-01-02-14b à -20) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.66 : 3 termes de l’unité 269 (zak-01-02-21 à -24c) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1221,6 +1222,10 @@ App.data.ajouterTermes([
   { ar: "قُرْطُم", translit: "qourtoum", def: "Graine de carthame, dont on tire de l'huile." },
   { ar: "كَتَّان", translit: "kattân", def: "Lin." },
   { ar: "قَتّ", translit: "qatt", def: "Gerbes : bottes de tiges liées au moment de la moisson." },
-  { ar: "إِفْرَاك", translit: "ifrâk", def: "Moment où le grain est formé, bon à manger, et n'a plus besoin d'eau." }
+  { ar: "إِفْرَاك", translit: "ifrâk", def: "Moment où le grain est formé, bon à manger, et n'a plus besoin d'eau." },
+  /* Unité 269 */
+  { ar: "مُوصًى لَهُ", translit: "moûsan lahou", def: "Légataire : celui à qui une personne laisse un bien par testament." },
+  { ar: "خَرْص", translit: "khars", def: "Estimation, sur l'arbre, de ce que des dattes ou du raisin donneront une fois secs." },
+  { ar: "خَارِص", translit: "khâris", def: "Estimateur : celui qui évalue les fruits sur l'arbre." }
 /* FIN-GLOSSAIRE */
 ]);
