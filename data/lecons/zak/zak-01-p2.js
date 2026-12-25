@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 2 — v1.1
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 2 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-01 (la zakât du bétail).
@@ -7,7 +7,10 @@
           al-Mawwāq (21611/822–825), ʿUlaysh (21614/536–538), at-Tawḍīḥ (14442/788–793).
    v1.1 : unité 261 — zak-01-01-30 à -37, les troupeaux mis en commun et leurs conditions (Mawāhib, t. 2, p. 266–268 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 439–440) (2026-12-25) ; n° 1539 à 1542 ; témoins : al-Kharashī et al-ʿAdawī (91/510–511),
-          al-Mawwāq (21611/825–828), ʿUlaysh (21614/538–539), at-Tawḍīḥ (14442/795–801). */
+          al-Mawwāq (21611/825–828), ʿUlaysh (21614/538–539), at-Tawḍīḥ (14442/795–801).
+   v1.2 : unité 262 — zak-01-01-37b à -41, qui rembourse quoi entre éleveurs (Mawāhib, t. 2, p. 268–269 ;
+          al-Dardīr / al-Dasūqī, t. 1, p. 440–443) (2026-12-25) ; n° 1543 à 1552 ; n° 1539 confirmé (fiche 31) ; témoins : al-Kharashī
+          et al-ʿAdawī (91/513–515), al-Mawwāq (21611/826–831), ʿUlaysh (21614/539–542), at-Tawḍīḥ (14442/801–809), Ibn ʿArafa (16968/465–467). */
 App.data.ajouterFiches([
   /* Unité 260 — zak-01-01-24 à -29b : les troupeaux échangés, vendus ou rendus */
   {
@@ -470,7 +473,7 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "266" },
     alertes: [
-      "Texte : Mawāhib (569/816) porte, d'après al-Bājī, « لَا يُؤْخَذُ بِنَقْضِ حَالِهِمَا » ; lecture proposée d'après le sens : « بِنَقِيضِ », « à l'inverse de leur état » (n° 1539).",
+      "Texte : Mawāhib (569/816) porte, d'après al-Bājī, « لَا يُؤْخَذُ بِنَقْضِ حَالِهِمَا » ; lire « بِنَقِيضِ », « à l'inverse de leur état », comme Ibn ʿArafa (16968/465) (n° 1539).",
       "Le « ص » de Mawāhib porte « إنَّ نُوِيَتْ » (n° 1506).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 439–440 (Shamela 21604, pages 438–439) ; témoins : al-Kharashī et al-ʿAdawī (91/511) ; al-Mawwāq (21611/825–826) ; ʿUlaysh (21614/539) ; at-Tawḍīḥ (14442/795–798)."
     ],
@@ -768,6 +771,366 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 440 (Shamela 21604, page 439) ; témoins : al-Kharashī et al-ʿAdawī (91/511) ; al-Mawwāq (21611/827–828) ; ʿUlaysh (21614/539) ; at-Tawḍīḥ (14442/799)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-261 */
+  /* Unité 262 — zak-01-01-37b à -41 : qui rembourse quoi entre éleveurs */
+  {
+    id: "zak-01-01-37b",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 37,
+    titre: "Celui à qui l'on a pris la bête se fait rembourser la part de l'autre",
+    titre_ar: "وَرَاجَعَ الْمَأْخُوذُ مِنْهُ شَرِيكَهُ بِنِسْبَةِ عَدَدَيْهِمَا",
+    objectif: "Savoir partager entre éleveurs la zakât que le collecteur a prise chez un seul.",
+    matn: "وَرَاجَعَ الْمَأْخُوذُ مِنْهُ شَرِيكَهُ بِنِسْبَةِ عَدَدَيْهِمَا",
+    regle_pratique: "Si le collecteur prend chez un seul éleveur la zakât due pour les troupeaux réunis, les autres lui remboursent leur part, selon le nombre de bêtes de chacun.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Des troupeaux réunis comptent comme un seul. Le collecteur prend donc la zakât où il la trouve : parfois tout chez le même éleveur. Il faut ensuite rétablir l'équilibre. C'est le تَرَاجُع (tarâjouʿ), le remboursement. Comment calculer ? On additionne toutes les bêtes, puis on regarde quelle part du total chacun possède. Exemple d'al-Dardīr : l'un a neuf chameaux, l'autre six. Cela fait quinze chameaux, donc trois moutons à donner. Neuf sur quinze, ce sont trois cinquièmes ; six sur quinze, deux cinquièmes. Le premier supporte trois cinquièmes de la valeur des trois moutons, le second deux cinquièmes. Celui qui a tout donné réclame à l'autre sa part.",
+    aqwal: [
+      { auteur: "Avis rapporté sans attribution (al-Kharashī)", avis: "Quand chacun des deux a des bêtes en surplus, comme neuf et six chameaux, tous sont d'accord sur ce partage.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَيَرْجِعُ الْمَأْخُوذُ مِنْهُ عَلَى الْآخَرِ بِمَا عَلَيْهِ » (al-Dardīr) ; « بِنِسْبَةِ عَدَدِ كُلٍّ مِنْهُمَا لِمَجْمُوعِ الْعَدَدَيْنِ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Khalīl dit « son associé » ; il veut dire celui qui a réuni son troupeau au sien, et non le copropriétaire des mêmes bêtes (al-Dasūqī, al-ʿAdawī).",
+      "La règle vaut aussi quand le collecteur a pris chez les deux, mais trop chez l'un : il réclame ce qui dépasse sa part (al-Dardīr, ʿUlaysh).",
+      "Ce calcul par le nombre suppose des bêtes de même espèce (al-ʿAdawī)."
+    ],
+    divergences: [],
+    exemple: "Yanis a dix chameaux, Karim quinze. Pour vingt-cinq chameaux, le collecteur prend une chamelle d'un an, chez Karim. Elle vaut 1 000 euros. Yanis possède deux cinquièmes du troupeau : il verse 400 euros à Karim. Karim supporte les 600 euros qui restent.",
+    erreurs_frequentes: [
+      "Laisser toute la charge à celui chez qui le collecteur s'est servi.",
+      "Partager à parts égales, sans regarder le nombre de bêtes."
+    ],
+    termes: [
+      { ar: "تَرَاجُع", translit: "tarâjouʿ", def: "Le remboursement entre éleveurs, quand le collecteur a pris chez l'un la part de l'autre." },
+      { ar: "خَلِيط", translit: "khalît", def: "Celui qui réunit son troupeau à celui d'un autre." },
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." }
+    ],
+    quiz: [
+      { q: "Selon quoi partage-t-on la charge ?", choix: ["À parts égales", "Selon la richesse de chacun", "Selon le nombre de bêtes de chacun", "Selon le choix du collecteur"], bonne: 2, explication: "« بِنِسْبَةِ عَدَدِ كُلٍّ مِنْهُمَا لِمَجْمُوعِ الْعَدَدَيْنِ » (al-Dasūqī)." },
+      { q: "L'un a neuf chameaux, l'autre six. Quelle part supporte le premier ?", choix: ["Trois cinquièmes", "La moitié", "Deux cinquièmes", "La totalité"], bonne: 0, explication: "« عَلَى صَاحِبِ التِّسْعَةِ ثَلَاثَةُ أَخْمَاسِهَا » (al-Dardīr)." },
+      { q: "Mise en situation : le collecteur a pris chez toi toute la zakât du troupeau commun. Que peux-tu faire ?", choix: ["Rien, c'est ta perte", "Reprendre la bête au collecteur", "Ne rien donner l'année suivante", "Réclamer sa part à l'autre éleveur"], bonne: 3, explication: "« فَإِنَّ الْمَأْخُوذَ مِنْهُ يَرْجِعُ عَلَى صَاحِبِهِ » (al-Kharashī)." },
+      { q: "Que désigne ici le mot « associé » ?", choix: ["Le copropriétaire des mêmes bêtes", "Celui qui a réuni son troupeau au tien", "Le berger commun", "Le collecteur"], bonne: 1, explication: "« وَأَنَّ الْمُرَادَ بِشَرِيكِهِ خَلِيطُهُ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "268" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib : la fiche suit al-Dardīr et al-Dasūqī ; la page indiquée est celle du segment suivant.",
+      "Texte : al-Dardīr (21604/439) porte « بِأَنْ تَفِيضَ قِيمَةُ الْمَأْخُوذِ » ; lecture proposée : « تُفَضَّ », « est répartie » ; Ibn ʿArafa (16968/466) emploie ce verbe pour ce partage (n° 1543).",
+      "Texte : al-Dardīr (21604/439) vocalise « رَاجَعَ الْمَأْخُوذَ مِنْهُ » ; lire « الْمَأْخُوذُ », sujet du verbe, comme al-Kharashī (n° 1544).",
+      "Les nombres de l'exemple sont ceux de ʿUlaysh ; les prix sont de notre part.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 440–441 (Shamela 21604, pages 439–440) ; témoins : al-Kharashī et al-ʿAdawī (91/513) ; ʿUlaysh (21614/539–540) ; at-Tawḍīḥ (14442/801)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-38",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 38,
+    titre: "On compte toutes les bêtes, même celles en surplus d'un seul des deux",
+    titre_ar: "وَلَوْ انْفَرَدَ وَقَصٌ لِأَحَدِهِمَا",
+    objectif: "Savoir que les bêtes en surplus entrent dans le partage.",
+    matn: "وَلَوْ انْفَرَدَ وَقَصٌ لِأَحَدِهِمَا",
+    regle_pratique: "Pour partager la charge, on compte toutes les bêtes de chacun, même celles qui dépassent un palier et n'augmentent pas la zakât.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le وَقَص (waqas), ce sont les bêtes situées entre deux paliers. On doit un mouton pour cinq chameaux, et toujours un seul pour neuf : les quatre de plus ne changent rien. Mais comptent-elles dans le partage ? L'un a neuf chameaux, l'autre cinq. Ensemble, quatorze : deux moutons. Mālik a d'abord dit : un mouton chacun, sans regarder les quatre bêtes en plus. Puis il a changé d'avis : elles comptent. On partage donc les deux moutons en quatorze parts, une par chameau. Le premier en supporte neuf, le second cinq. Chaque part vaut un septième de mouton. Le premier doit donc un mouton et deux septièmes ; le second, cinq septièmes. C'est cet avis que Khalīl retient.",
+    aqwal: [
+      { auteur: "Mālik, second avis (al-Mudawwana, par al-Dasūqī)", avis: "On partage les deux moutons selon le nombre total de bêtes, surplus compris.", statut: "mashhur" },
+      { auteur: "Mālik, premier avis (al-Mudawwana, par al-Dasūqī)", avis: "Un mouton pour chacun ; Mālik a abandonné cet avis.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « عَلَى صَاحِبِ التِّسْعَةِ تِسْعَةُ أَسْبَاعٍ وَعَلَى صَاحِبِ الْخَمْسَةِ خَمْسَةُ أَسْبَاعٍ » (al-Dardīr) ; « وَالْأَخِيرُ مِنْهُمَا هُوَ الْمَشْهُورُ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb s'arrête surtout sur le mot. On dit waqas ou waqs. Pour certains, il ne sert que pour les bovins. Il rappelle qu'on trouve deux avis chez Mālik : la zakât porte-t-elle aussi sur ces bêtes ? (Sanad)",
+      "Si le collecteur prend un mouton chez chacun, celui qui a cinq chameaux a trop donné : il réclame deux septièmes de la valeur de son mouton (al-Kharashī)."
+    ],
+    divergences: [
+      "Quand chacun a un surplus, l'accord est-il complet ? Oui, d'après at-Tawḍīḥ. Seulement si les deux surplus réunis font un palier de plus, comme neuf et six, répond al-Bunānī (par al-Dasūqī) ; avec huit et six, on retrouve les deux avis."
+    ],
+    exemple: "Saïd a neuf chameaux, Nabil cinq. Le collecteur prend deux moutons chez Saïd. Chacun vaut 140 euros : 280 euros en tout, soit 20 euros par chameau. Nabil rembourse 100 euros à Saïd, pour ses cinq chameaux.",
+    erreurs_frequentes: [
+      "Dire « un mouton chacun » parce que cinq et neuf chameaux doivent chacun un mouton.",
+      "Croire que ces bêtes en plus augmentent la zakât : elles changent seulement le partage."
+    ],
+    termes: [
+      { ar: "وَقَص", translit: "waqas", def: "Les bêtes en plus, entre deux paliers, pour lesquelles on ne donne rien." },
+      { ar: "تَرَاجُع", translit: "tarâjouʿ", def: "Le remboursement entre éleveurs, quand le collecteur a pris chez l'un la part de l'autre." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce que le waqas ?", choix: ["Une bête malade", "Le premier palier", "La part du collecteur", "Les bêtes entre deux paliers"], bonne: 3, explication: "« هُوَ مَا بَيْنَ الْفَرِيضَتَيْنِ » (al-Ḥaṭṭāb)." },
+      { q: "Neuf chameaux et cinq chameaux réunis : deux moutons. Que doit celui qui en a cinq ?", choix: ["Un mouton entier", "Cinq septièmes de mouton", "La moitié d'un mouton", "Rien"], bonne: 1, explication: "« وَعَلَى صَاحِبِ الْخَمْسَةِ خَمْسَةُ أَسْبَاعٍ » (al-Dardīr)." },
+      { q: "Mise en situation : tu as neuf chameaux, ton voisin cinq. Il te dit : « un mouton chacun, c'est juste ». Que réponds-tu ?", choix: ["Non, ma part est plus grande que la sienne", "Oui, chacun a passé un seul palier", "Non, il doit donner les deux moutons", "Oui, si nous sommes parents"], bonne: 0, explication: "Un mouton et deux septièmes pour toi : « وَذَلِكَ شَاةٌ كَامِلَةٌ وَسُبْعَانِ » (al-Dasūqī)." },
+      { q: "Quel est l'avis de Mālik retenu par Khalīl ?", choix: ["Le premier : un mouton chacun", "Aucun des deux", "Le second : toutes les bêtes comptent", "Celui que choisit le collecteur"], bonne: 2, explication: "« عَلَى الْمَشْهُورِ مِنْ أَنَّ الْأَوْقَاصَ مُزَكَّاةٌ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "268" },
+    alertes: [
+      "Texte : al-Dasūqī (21604/440) porte « شَاةً وَسَبْعِينَ », « un mouton et soixante-dix » ; lire « وَسُبُعَيْنِ », « et deux septièmes », comme il le calcule lui-même plus bas (n° 1545).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 441 (Shamela 21604, page 440) ; témoins : al-Kharashī et al-ʿAdawī (91/513) ; al-Mawwāq (21611/828) ; ʿUlaysh (21614/540) ; at-Tawḍīḥ (14442/801–802) ; Ibn ʿArafa (16968/466)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-39",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 39,
+    titre: "Le remboursement se fait en valeur",
+    titre_ar: "فِي الْقِيمَةِ",
+    objectif: "Savoir sous quelle forme, et à quel prix, on rembourse l'autre éleveur.",
+    matn: "فِي الْقِيمَةِ",
+    regle_pratique: "On rembourse de l'argent, et non une bête. Le prix est celui de la bête le jour où le collecteur l'a prise.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Deux cas se présentent. Premier cas : l'autre te doit une partie de bête, comme cinq septièmes de mouton. On ne coupe pas un mouton : il paie en argent. Ibn al-Qāsim et Ashhab sont d'accord. Second cas : il te doit une bête entière. L'un a quinze chameaux, l'autre cinq ; ils doivent quatre moutons, pris tous les quatre chez le premier. Le second lui en doit un. Ibn al-Qāsim dit : il en paie la valeur, comme celui qui a fait perdre le bien d'un autre. Ashhab dit : il rend un mouton semblable, comme celui qui a emprunté. Khalīl suit Ibn al-Qāsim. Al-Ḥaṭṭāb le souligne : on paie la valeur même quand on doit une bête entière. Reste le prix. On prend celui du jour où le collecteur est passé, et non celui du jour où l'on rembourse.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (al-Mudawwana, dans Mawāhib)", avis: "On rembourse la valeur, même pour une bête entière (avis mashhûr, dit al-Kharashī), au prix du jour où elle a été prise.", statut: "mashhur" },
+      { auteur: "Ashhab (rapporté par al-Dasūqī)", avis: "Pour une bête entière, on rend une bête semblable ; pour une partie, on compte la valeur au jour du remboursement.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَالرُّجُوعُ يَكُونُ (فِي الْقِيمَةِ) يَوْمَ الْأَخْذِ » (al-Dardīr) ; « سَوَاءٌ كَانَ الرُّجُوعُ بِجُزْءٍ أَوْ بِشَاةٍ كَامِلَةٍ خِلَافًا لِأَشْهَبَ فِيهِمَا » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn al-Ḥājib rapporte un avis rare : payer avec une partie de bête. Ibn ʿArafa ne le connaît pas. Ashhab a seulement dit qu'il ne blâmerait pas celui qui l'admet (dans Mawāhib).",
+      "Pour le jour du prix, ash-Shāmil ne cite que le premier avis, celui du jour de la prise (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "En juin, le collecteur prend chez Rachid un mouton que devait Walid. Le mouton vaut alors 150 euros. Walid rembourse en septembre ; les prix sont montés à 200 euros. Il doit 150 euros.",
+    erreurs_frequentes: [
+      "Imposer à l'autre une bête en remboursement.",
+      "Prendre le prix du jour où l'on rembourse."
+    ],
+    termes: [
+      { ar: "قِيمَة", translit: "qîma", def: "Valeur d'une chose, payée en argent." },
+      { ar: "تَرَاجُع", translit: "tarâjouʿ", def: "Le remboursement entre éleveurs, quand le collecteur a pris chez l'un la part de l'autre." },
+      { ar: "اِسْتِهْلَاك", translit: "istihlâk", def: "La perte d'un bien causée par quelqu'un, qui en doit la valeur." }
+    ],
+    quiz: [
+      { q: "Comment rembourse-t-on une partie de bête ?", choix: ["Avec de la viande", "En argent", "Avec un agneau", "Par du travail"], bonne: 1, explication: "« وَأَمَّا إذَا كَانَ الْوَاجِبُ جُزْءًا فَتَتَعَيَّنُ الْقِيمَةُ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le mouton valait 150 euros quand le collecteur l'a pris ; il en vaut 200 aujourd'hui. Combien dois-tu ?", choix: ["200 euros", "175 euros", "Le prix que l'autre demande", "150 euros"], bonne: 3, explication: "« يَقُولُ تُعْتَبَرُ الْقِيمَةُ يَوْمَ الْأَخْذِ » (Ibn al-Qāsim, par al-Dasūqī)." },
+      { q: "Tu dois une bête entière. Que dit Ashhab ?", choix: ["Tu ne dois rien", "Tu dois le double", "Tu rends une bête semblable", "Tu travailles pour l'autre"], bonne: 2, explication: "« وَقَالَ أَشْهَبُ يَرْجِعُ بِمِثْلِهَا » (al-Dasūqī)." },
+      { q: "Quel avis Khalīl suit-il ?", choix: ["Celui d'Ibn al-Qāsim : la valeur", "Celui d'Ashhab : une bête semblable", "Les deux, au choix de l'éleveur", "Aucun : il ne se prononce pas"], bonne: 0, explication: "« كَمَا هُوَ ظَاهِرُ قَوْلِ ابْنِ الْقَاسِمِ فِي الْمُدَوَّنَةِ خِلَافًا لِأَشْهَبَ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "268-269" },
+    alertes: [
+      "Texte : Mawāhib (569/818) porte « بِجُزْءٍ وَحِقَّةٍ », « une partie et une chamelle » ; lire « بِجُزْءٍ مِنْ حِقَّةٍ », « une partie de chamelle », d'après Ibn ʿArafa (16968/466) (n° 1546).",
+      "Texte : Mawāhib (569/819) porte « وَتَخْرِيجِ الشَّيْخِ عَلَى أَهْلِ الْمَذْهَبِ » ; lire « عَلَى أَصْلِ أَشْهَبَ », « sur le principe d'Ashhab », d'après Ibn ʿArafa (16968/466) : l'avis du jour du remboursement est tiré d'Ashhab, et non de toute l'école (n° 1547).",
+      "Le jour du prix, chez Ashhab : al-Dasūqī et at-Tawḍīḥ lui attribuent l'avis ; Ibn ʿArafa dit qu'on l'a seulement déduit de ses paroles.",
+      "Le commentaire de ʿUlaysh porte « بِالْقِيمَةِ » ; le sens est le même.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 441 (Shamela 21604, page 440) ; témoins : al-Kharashī et al-ʿAdawī (91/513) ; al-Mawwāq (21611/828–829) ; ʿUlaysh (21614/540) ; at-Tawḍīḥ (14442/802) ; Ibn ʿArafa (16968/466)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-39b",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 39,
+    titre: "De même si le collecteur s'est appuyé sur un autre avis pour prendre la bête",
+    titre_ar: "كَتَأَوُّلِ السَّاعِي الْأَخْذَ مِنْ نِصَابٍ لَهُمَا أَوْ لِأَحَدِهِمَا وَزَادَ لِلْخُلْطَةِ",
+    objectif: "Savoir partager une bête que l'école malikite ne demandait pas, mais que le collecteur a prise d'après un autre avis.",
+    matn: "كَتَأَوُّلِ السَّاعِي الْأَخْذَ مِنْ نِصَابٍ لَهُمَا أَوْ لِأَحَدِهِمَا وَزَادَ لِلْخُلْطَةِ",
+    regle_pratique: "Si le collecteur prend plus que ne le demande l'école malikite, parce qu'il suit l'avis d'un autre savant, les éleveurs partagent quand même la charge selon le nombre de leurs bêtes.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Chacun doit posséder le minimum à lui seul (fiche 33). Mais d'autres savants ne l'exigent pas. Un collecteur peut suivre leur avis : c'est le تَأَوُّل (ta'awwoul). Khalīl donne deux cas. Un : aucun des deux n'a le minimum, mais leur total l'atteint. Vingt moutons chacun, soit quarante : il en prend un. Ils se le partagent par moitié. Deux : un seul a le minimum, et le collecteur ajoute les bêtes de l'autre. Cent moutons et vingt-cinq : pour cent, il fallait une bête ; pour cent vingt-cinq, il en prend deux. Le premier supporte les quatre cinquièmes des deux bêtes, le second un cinquième. Pourquoi accepter ce que l'école ne demandait pas ? Parce que le collecteur ressemble ici à un juge qui tranche une question discutée : on n'annule pas sa décision (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Muḥammad et Saḥnoûn (par al-Kharashī et at-Tawḍīḥ)", avis: "Cent et vingt-cinq moutons : on partage les deux bêtes, quatre cinquièmes et un cinquième. Al-ʿAdawī pense que cet avis doit être le plus fort.", statut: "rajih" },
+      { auteur: "Ibn ʿAbd al-Ḥakam (par al-Kharashī et at-Tawḍīḥ)", avis: "Celui qui a cent moutons supporte seul la première bête ; on ne partage que la seconde.", statut: "qawl" },
+      { auteur: "Rabīʿa (cité par al-ʿAdawī)", avis: "Les deux bêtes étaient vraiment dues. C'est un avis extérieur à l'école.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَعَلَى صَاحِبِ الْمِائَةِ أَرْبَعَةُ أَخْمَاسِهِمَا وَعَلَى الْآخَرِ خُمُسُهُمَا » (al-Dardīr) ; « فَفِي الْمِثَالِ الْأَوَّلِ يَرْجِعُ الْمَأْخُوذُ مِنْهُ عَلَى صَاحِبِهِ بِنِصْفِ قِيمَتِهَا » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Quatre éleveurs ont dix moutons chacun. Le collecteur en prend un, qui vaut quatre dirhams : chacun des trois autres rembourse un dirham (Ibn Rushd, par al-Mawwāq).",
+      "S'il en prend deux au lieu d'un, l'un des deux est pris par abus : on ne partage que l'autre. S'ils n'ont pas la même valeur, on partage la moitié de chacun (Ibn al-Qāsim et Ibn Rushd, par al-Mawwāq)."
+    ],
+    divergences: [],
+    exemple: "Ali a cent moutons, Idris vingt-cinq. Le collecteur suit l'avis qui additionne tout : il prend deux moutons de 100 euros chez Ali. Ali supporte 160 euros, Idris lui verse 40 euros.",
+    erreurs_frequentes: [
+      "Refuser de rembourser parce que, dans l'école malikite, on ne devait rien.",
+      "Croire que le passage du collecteur change la règle : l'éleveur ne doit toujours pas de lui-même ce que l'école ne demande pas."
+    ],
+    termes: [
+      { ar: "تَأَوُّل", translit: "ta'awwoul", def: "Agir en s'appuyant sur l'avis d'un savant, même si l'école en suit un autre." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." },
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." }
+    ],
+    quiz: [
+      { q: "Pourquoi accepte-t-on la décision du collecteur ?", choix: ["Il est plus riche", "Il est toujours infaillible", "L'éleveur a eu tort", "Elle ressemble à celle d'un juge"], bonne: 3, explication: "« أَشْبَهَ حُكْمَ الْحَاكِمِ فِي مَسَائِلِ الْخِلَافِ » (al-Dasūqī)." },
+      { q: "Mise en situation : ton frère et toi avez vingt moutons chacun. Le collecteur, qui suit un autre avis, en prend un chez toi. Que te doit ton frère ?", choix: ["La moitié de sa valeur", "Toute sa valeur", "Rien, vous ne deviez rien", "Un quart de sa valeur"], bonne: 0, explication: "« بِنِصْفِ قِيمَتِهَا » (al-Dasūqī)." },
+      { q: "Cent moutons et vingt-cinq : le collecteur en prend deux. Quelle part pour celui qui en a vingt-cinq ?", choix: ["La moitié", "Un cinquième", "Un quart", "Rien"], bonne: 1, explication: "« وَعَلَى الْآخَرِ خُمُسُهُمَا » (al-Dardīr)." },
+      { q: "Dans ce cas, que demandait l'école malikite au départ ?", choix: ["Deux bêtes, une par éleveur", "Rien à personne", "Une bête, de celui qui en a cent", "Une bête et quart, à partager"], bonne: 2, explication: "« أَنَّ الْمَذْهَبَ لُزُومُ شَاةٍ وَاحِدَةٍ لِصَاحِبِ الْمِائَةِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "268-269" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib : la fiche suit al-Dardīr et al-Dasūqī ; les pages indiquées sont celles du segment précédent.",
+      "Texte : al-Dasūqī (21604/441) porte « فَلَا يَنْقُصُ », « il ne diminue pas » ; lire « يُنْقَضُ », « on ne l'annule pas », comme al-Kharashī (91/513) : « لَمْ يُنْقَضْ » (n° 1548).",
+      "Les prix de l'exemple sont de notre part.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 441–442 (Shamela 21604, pages 440–441) ; témoins : al-Kharashī et al-ʿAdawī (91/513) ; al-Mawwāq (21611/826, 829) ; ʿUlaysh (21614/541) ; at-Tawḍīḥ (14442/802–803)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-39c",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 39,
+    titre: "Mais on ne se rembourse pas une bête prise par abus",
+    titre_ar: "لَا غَصْبًا أَوْ لَمْ يَكْمُلْ لَهُمَا نِصَابٌ",
+    objectif: "Savoir quand celui chez qui l'on a pris une bête ne peut rien réclamer.",
+    matn: "لَا غَصْبًا أَوْ لَمْ يَكْمُلْ لَهُمَا نِصَابٌ",
+    regle_pratique: "Si le collecteur prend une bête par abus, ou alors que toutes les bêtes réunies n'atteignent pas le minimum, celui chez qui il l'a prise supporte seul la perte : il ne réclame rien à l'autre éleveur.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "La bête est perdue pour celui chez qui on l'a prise (al-Dardīr)."
+    },
+    explication: "Voici la limite de la fiche précédente. Le collecteur ne suit plus l'avis d'un savant : il prend sans droit. Khalīl cite deux cas. Un : il agit par غَصْب (ghasb), volontairement. Deux : le total n'atteint même pas le minimum, comme quinze moutons chacun, soit trente. Il ne s'appuie sur rien : c'est de la pure ignorance. Al-Dardīr rapproche les deux cas : le second est aussi une prise sans droit, mais sans intention. Le résultat est le même. La bête n'a pas été prise au titre de la zakât commune. L'autre éleveur n'y est pour rien : il ne rembourse pas.",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Si le collecteur a voulu prendre par abus, la perte est pour celui dont il a pris la bête. De même si le total n'atteint pas le minimum.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَهِيَ مُصِيبَةٌ مِمَّنْ أُخِذَ مِنْهُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "L'ignorant est traité comme celui qui prend par abus (al-Kharashī).",
+      "Soixante-dix moutons et trente : cent en tout, donc une seule bête. En prendre une de plus est une pure injustice, car la réunion n'y change rien (al-ʿAdawī).",
+      "Dans ce cas, la bête réellement due reste due : si elle a été prise chez celui qui ne la devait pas, il la réclame à l'autre (Ibn ʿArafa)."
+    ],
+    divergences: [],
+    exemple: "Farid et Tarek ont chacun quinze moutons. Un collecteur mal informé en prend un chez Farid. Tarek ne lui doit rien : à eux deux, ils n'ont que trente moutons, et aucune zakât n'était due.",
+    erreurs_frequentes: [
+      "Croire que l'on partage toutes les pertes parce que les troupeaux sont réunis.",
+      "Confondre un collecteur qui suit un autre avis et un collecteur qui prend sans aucun appui."
+    ],
+    termes: [
+      { ar: "غَصْب", translit: "ghasb", def: "Usurpation : prendre le bien d'autrui sans droit, par la force ou sans son accord." },
+      { ar: "تَأَوُّل", translit: "ta'awwoul", def: "Agir en s'appuyant sur l'avis d'un savant, même si l'école en suit un autre." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Le collecteur a pris une bête par abus. Qui supporte la perte ?", choix: ["Celui chez qui il l'a prise", "Les deux éleveurs, à moitié", "L'autre éleveur, en entier", "Le berger commun"], bonne: 0, explication: "« وَهِيَ مُصِيبَةٌ مِمَّنْ أُخِذَ مِنْهُ » (al-Dardīr)." },
+      { q: "Mise en situation : ton voisin et toi avez quinze moutons chacun. Le collecteur en prend un chez lui. Que lui dois-tu ?", choix: ["La moitié", "Un tiers", "Rien", "Un mouton semblable"], bonne: 2, explication: "« فَإِنَّ مَنْ أُخِذَ مِنْ غَنَمِهِ لَا يَرْجِعُ عَلَى صَاحِبِهِ بِشَيْءٍ » (al-Kharashī)." },
+      { q: "En quoi les deux cas diffèrent-ils ?", choix: ["Par le prix de la bête", "Par le moment de l'année", "Par l'espèce des bêtes", "Par l'intention du collecteur"], bonne: 3, explication: "« الْأَوَّلَ الْغَصْبُ فِيهِ مَقْصُودٌ وَهَذَا لَيْسَ بِمَقْصُودٍ » (al-Dardīr)." },
+      { q: "Le collecteur prend une bête par ignorance. Comment le considère-t-on ?", choix: ["Comme un juge", "Comme celui qui prend par abus", "Comme un emprunteur", "Comme un éleveur associé"], bonne: 1, explication: "« وَالْجَاهِلُ حُكْمُهُ حُكْمُ الْغَاصِبِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "268-269" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib : la fiche suit al-Dardīr et al-Dasūqī ; les pages indiquées sont celles du segment 39.",
+      "La qualification « harâm » vise l'acte du collecteur, que les textes nomment « غَصْب » ; pour l'éleveur, la règle est l'absence de remboursement.",
+      "Texte : al-Dardīr (21604/441) porte « فَلَا تُرَاجِعُ » ; lire « فَلَا تَرَاجُعَ », « pas de remboursement », comme at-Tawḍīḥ (14442/802) : « لا تَرَاجُعَ فِيهِ » (n° 1549).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 442 (Shamela 21604, page 441) ; témoins : al-Kharashī et al-ʿAdawī (91/513–514) ; al-Mawwāq (21611/829) ; ʿUlaysh (21614/541) ; at-Tawḍīḥ (14442/802–803) ; Ibn ʿArafa (16968/467)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-40",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 40,
+    titre: "Partager son troupeau entre deux associés : tous comptent comme un seul groupe",
+    titre_ar: "وَذُو ثَمَانِينَ خَالَطَ بِنِصْفَيْهَا ذَوَيْ ثَمَانِينَ أَوْ بِنِصْفٍ فَقَطْ ذَا أَرْبَعِينَ كَالْخَلِيطِ الْوَاحِدِ",
+    objectif: "Savoir calculer la zakât de celui qui réunit son troupeau par moitiés, ou à moitié seulement.",
+    matn: "وَذُو ثَمَانِينَ خَالَطَ بِنِصْفَيْهَا ذَوَيْ ثَمَانِينَ أَوْ بِنِصْفٍ فَقَطْ ذَا أَرْبَعِينَ كَالْخَلِيطِ الْوَاحِدِ",
+    regle_pratique: "Si un éleveur réunit une moitié de son troupeau avec un voisin et l'autre moitié avec un second, ou s'il n'en réunit qu'une moitié, on compte ensemble toutes ses bêtes et celles des autres, comme un seul troupeau.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Khalīl prend deux cas. Un : tu as quatre-vingts moutons. Tu en réunis quarante avec Brahim, qui en a quarante, et quarante avec Zaki, qui en a quarante aussi. Brahim et Zaki n'ont rien réuni entre eux. Pourtant, on les compte ensemble, car tu les relies : l'associé de ton associé est ton associé. C'est le خَلِيطُ الْخَلِيطِ (khalîtou l-khalît). Total : cent soixante moutons, donc deux bêtes. Deux : tu réunis quarante moutons avec Brahim, et tu gardes les quarante autres chez toi, dans la même ville ou ailleurs. On les compte aussi. Total : cent vingt moutons, donc une bête. La phrase « comme un seul associé » répond aux deux cas, précise al-Ḥaṭṭāb. La fiche suivante donne la part de chacun.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim et Ashhab (d'après Ibn Shās et Ibn Rāshid, dans at-Tawḍīḥ)", avis: "Premier cas : tous comptent comme un seul groupe. Ibn Bazīza juge cet avis le plus juste.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (at-Tawḍīḥ)", avis: "Les deux voisins restent étrangers l'un à l'autre : l'associé de l'associé n'est pas un associé.", statut: "qawl" },
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Second cas : on ajoute les bêtes gardées à part à celles du troupeau commun, et le collecteur prend une seule bête.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : « بِنَاءً عَلَى أَنَّ خَلِيطَ الْخَلِيطِ خَلِيطٌ وَهُوَ الْمَشْهُورُ فَعَلَى الثَّلَاثَةِ شَاتَانِ فِي الْأُولَى وَعَلَى الِاثْنَيْنِ شَاةٌ فِي الثَّانِيَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Avec ces nombres, les deux avis donnent le même résultat dans le premier cas. La différence apparaît ainsi : tu as quinze chameaux ; tu en réunis cinq avec un voisin qui en a cinq, et dix avec un autre qui en a cinq. Ensemble, vingt-cinq : une chamelle d'un an. Si l'on sépare les groupes : cinq moutons (al-Kharashī, al-Dasūqī).",
+      "Al-Bisāṭī objecte que, dans le second cas, il n'y a pas d'associé de l'associé. On lui répond que ce sont les quarante bêtes gardées à part qui tiennent cette place (al-Dasūqī) ; al-ʿAdawī trouve l'objection juste."
+    ],
+    divergences: [
+      "Faut-il couper son troupeau en deux moitiés égales ? Non : cinquante et trente conviennent aussi (ʿUlaysh). Oui, ou du moins chaque part doit atteindre le minimum : trente bêtes réunies ne comptent pas (al-ʿAdawī, at-Tawḍīḥ)."
+    ],
+    exemple: "Younes a quatre-vingts brebis : quarante au village, dans le troupeau commun avec son cousin, qui en a quarante ; quarante à la montagne, avec son oncle, qui en a quarante. Le collecteur compte cent soixante brebis et prend deux bêtes pour les trois hommes.",
+    erreurs_frequentes: [
+      "Oublier les bêtes gardées à part, parce qu'elles sont dans un autre lieu.",
+      "Calculer la zakât de chaque groupe comme s'il était seul."
+    ],
+    termes: [
+      { ar: "خَلِيطُ الْخَلِيطِ", translit: "khalîtou l-khalît", def: "L'associé de l'associé : deux éleveurs reliés par un troisième, qui a réuni une partie de ses bêtes avec chacun." },
+      { ar: "خَلِيط", translit: "khalît", def: "Celui qui réunit son troupeau à celui d'un autre." },
+      { ar: "خُلْطَة", translit: "khoulta", def: "Le fait de réunir des troupeaux dont chacun garde ses propres bêtes." }
+    ],
+    quiz: [
+      { q: "Quatre-vingts moutons, réunis par moitiés avec deux voisins qui en ont quarante chacun. Combien de bêtes en tout pour la zakât ?", choix: ["Une", "Quatre", "Deux", "Trois"], bonne: 2, explication: "160 moutons : « فَعَلَى الثَّلَاثَةِ شَاتَانِ فِي الْأُولَى » (al-Dardīr)." },
+      { q: "Mise en situation : tu as réuni quarante moutons avec un voisin, qui en a quarante ; tu en gardes quarante dans une autre ville. Que doit le groupe ?", choix: ["Deux bêtes", "Une bête", "Trois bêtes", "Rien"], bonne: 1, explication: "120 moutons : « وَعَلَى الِاثْنَيْنِ شَاةٌ فِي الثَّانِيَةِ » (al-Dardīr)." },
+      { q: "Quel est l'avis mashhûr sur l'associé de l'associé ?", choix: ["Il est un associé", "Il est un étranger", "Il paie pour tous", "Il ne paie jamais"], bonne: 0, explication: "« أَنَّ خَلِيطَ الْخَلِيطِ خَلِيطٌ وَهُوَ الْمَشْهُورُ » (al-Dardīr)." },
+      { q: "À quoi répond la phrase « comme un seul associé », selon al-Ḥaṭṭāb ?", choix: ["Au premier cas seulement", "Au second cas seulement", "À la question du berger", "Aux deux cas"], bonne: 3, explication: "« هَذَا جَوَابٌ عَنْ الْمَسْأَلَتَيْنِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "269" },
+    alertes: [
+      "Le « ص » de Mawāhib porte seulement « كَالْخَلِيطِ الْوَاحِدِ » ; le reste du matn est celui d'al-Dardīr.",
+      "Texte : al-Dardīr (21604/441) vocalise « ذَوِي ثَمَانِينَ », un pluriel ; lire « ذَوَيْ », un duel : al-Kharashī et ʿUlaysh disent « avec fatḥa sur le wâw » (n° 1550).",
+      "Texte : al-Dasūqī (21604/441) porte « كَالْخَيْطِ الْوَاحِدِ », « comme un seul fil » ; lire « كَالْخَلِيطِ », comme tous les autres (n° 1551).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 442 (Shamela 21604, page 441) ; témoins : al-Kharashī et al-ʿAdawī (91/514–515) ; al-Mawwāq (21611/829–830) ; ʿUlaysh (21614/541–542) ; at-Tawḍīḥ (14442/805–809)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-41",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 41,
+    titre: "Dans ce cas, ce que chacun doit",
+    titre_ar: "عَلَيْهِ شَاةٌ وَعَلَى غَيْرِهِ نِصْفٌ بِالْقِيمَةِ",
+    objectif: "Savoir ce que chacun supporte dans les deux cas de la fiche 40.",
+    matn: "عَلَيْهِ شَاةٌ وَعَلَى غَيْرِهِ نِصْفٌ بِالْقِيمَةِ",
+    regle_pratique: "Quand on a réuni quatre-vingts bêtes par moitiés avec deux voisins, qui en ont quarante chacun, on supporte une bête, et chacun des voisins la moitié d'une. Quand on n'en a réuni que la moitié, avec un seul voisin, qui en a quarante, on supporte les deux tiers de la bête due, et lui un tiers.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "La règle ne change pas : chacun paie selon sa part du total. Premier cas : cent soixante moutons, deux bêtes. Tu en possèdes la moitié : tu supportes une bête. Chaque voisin en possède un quart : il supporte une demi-bête. Second cas : cent vingt moutons, une bête. Tu en possèdes les deux tiers, ton voisin un tiers : chacun paie dans cette proportion. Attention à la lecture : « il doit une bête, et l'autre une demie » ne vaut que pour le premier cas. Al-Ḥaṭṭāb le dit nettement, car l'école donne une autre réponse au second. Que vient faire « en valeur » à la fin ? Al-Ḥaṭṭāb voit deux sens. Soit les éleveurs se remboursent en argent, mais Khalīl l'a déjà dit (fiche 39). Soit le collecteur, quand on lui doit une partie de bête, en prend le prix.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq ; dans Mawāhib)", avis: "Second cas : une bête, deux tiers pour celui qui a quatre-vingts moutons, un tiers pour l'autre.", statut: "mashhur" },
+      { auteur: "ʿAbd al-Malik et Saḥnoûn (d'après Ibn Shās, par al-Mawwāq)", avis: "Second cas : une bête entière pour celui qui en a quatre-vingts, une demi-bête pour l'autre.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « عَلَيْهِ ثُلُثَاهَا وَعَلَى صَاحِبِ الْأَرْبَعِينَ ثُلُثُهَا » (al-Dardīr, pour le second cas) ; « عَلَى صَاحِبِ الثَّمَانِينَ شَاةٌ وَعَلَى كُلٍّ مِنْ غَيْرِهِ نِصْفٌ » (al-Dasūqī, pour le premier).",
+    tarjih_hattab: "La phrase « il doit une bête… » n'explique que le premier cas : « وَلَا يُمْكِنُ جَعْلُهُ بَيَانًا لَهُمَا ».",
+    tanbihat: [
+      "Al-Mawwāq regrette la formule de Khalīl : lue pour les deux cas, elle donne un avis qui n'est pas mashhûr. La fatwa doit suivre al-Mudawwana.",
+      "Quand on doit au collecteur une partie de bête, il en prend le prix, selon l'avis mashhûr ; selon un avis rare, on donne une bête dont il possède une partie (Ibn al-Ḥājib et Ibn Farḥūn, dans Mawāhib)."
+    ],
+    divergences: [
+      "« En valeur » : cela concerne-t-il le collecteur, comme le disent al-Kharashī et at-Tawḍīḥ ? Al-Dasūqī préfère y voir le remboursement entre éleveurs, même si Khalīl se répète : si chacun payait directement sa part au collecteur, il n'y aurait plus rien à rembourser.",
+      "Second cas : la part de l'autre éleveur est rapportée de plusieurs façons d'après Saḥnoûn et ʿAbd al-Malik (al-Mawwāq, at-Tawḍīḥ)."
+    ],
+    exemple: "Mourad a quatre-vingts moutons. Il en a réuni quarante avec Salim, qui en a quarante, et garde les autres chez lui. Le collecteur prend chez Mourad un mouton de 180 euros. Salim lui verse 60 euros, un tiers ; Mourad supporte 120 euros.",
+    erreurs_frequentes: [
+      "Appliquer « une bête et une demie » au second cas.",
+      "Ne compter, pour la part de chacun, que les bêtes mises en commun."
+    ],
+    termes: [
+      { ar: "خَلِيطُ الْخَلِيطِ", translit: "khalîtou l-khalît", def: "L'associé de l'associé : deux éleveurs reliés par un troisième, qui a réuni une partie de ses bêtes avec chacun." },
+      { ar: "قِيمَة", translit: "qîma", def: "Valeur d'une chose, payée en argent." },
+      { ar: "تَرَاجُع", translit: "tarâjouʿ", def: "Le remboursement entre éleveurs, quand le collecteur a pris chez l'un la part de l'autre." }
+    ],
+    quiz: [
+      { q: "Premier cas : quatre-vingts moutons réunis par moitiés avec deux voisins qui en ont quarante. Que supporte chaque voisin ?", choix: ["Une bête", "Une demi-bête", "Un tiers de bête", "Rien"], bonne: 1, explication: "« وَعَلَى كُلِّ وَاحِدٍ مِنْ خَلِيطَيْهِ نِصْفُ شَاةٍ بِالْقِيمَةِ » (al-Kharashī)." },
+      { q: "Mise en situation : tu as quarante moutons, réunis à quarante d'un ami ; il en garde quarante autres chez lui. Une bête est prise. Quelle est ta part ?", choix: ["La moitié", "Les deux tiers", "Un tiers", "Un quart"], bonne: 2, explication: "« وَعَلَى صَاحِبِ الْأَرْبَعِينَ ثُلُثُهَا » (al-Dardīr)." },
+      { q: "Selon al-Ḥaṭṭāb, à quel cas s'applique « il doit une bête, et l'autre une demie » ?", choix: ["Au premier seulement", "Au second seulement", "Aux deux", "À aucun des deux"], bonne: 0, explication: "« زِيَادَةُ بَيَانٍ فِي الْأُولَى وَلَا يُمْكِنُ جَعْلُهُ بَيَانًا لَهُمَا » (al-Ḥaṭṭāb)." },
+      { q: "On doit au collecteur une partie de bête. Que prend-il, selon l'avis mashhûr ?", choix: ["Une bête entière, sans rien rendre", "Une bête plus jeune", "Rien cette année", "Le prix de cette partie"], bonne: 3, explication: "« وَإِذَا وَجَبَ جُزْءٌ تَعَيَّنَ أَخْذُ الْقِيمَةِ لَا جُزْءٍ عَلَى الْمَشْهُورِ » (Ibn al-Ḥājib, dans Mawāhib)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "269" },
+    alertes: [
+      "Le « ص » de Mawāhib porte seulement « بِالْقِيمَةِ » ; le reste du matn est celui d'al-Dardīr. Khalīl ne donne pas la réponse du second cas : elle vient de ses commentateurs.",
+      "Texte : ʿUlaysh (21614/542), dans un exemple, porte « بِذِي خَمْسَةٍ وَبِعَشَرَةٍ مِنْهَا صَاحِبُ عَشَرَةٍ » : des mots manquent. D'après ses calculs, il parle d'un homme qui a quinze chameaux et en réunit cinq avec un voisin qui en a cinq, dix avec un autre qui en a dix ; lecture proposée (n° 1552).",
+      "Les prix de l'exemple sont de notre part.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 442–443 (Shamela 21604, pages 441–442) ; témoins : al-Kharashī et al-ʿAdawī (91/514–515) ; al-Mawwāq (21611/829–831) ; ʿUlaysh (21614/541–542) ; at-Tawḍīḥ (14442/806–809)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-262 */
 ]);
