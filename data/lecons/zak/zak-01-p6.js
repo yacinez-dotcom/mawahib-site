@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 6 — v1.0
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 6 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl zak-01-04 (la zakât de l'argent prêté).
    v1.0 : unité 280 — zak-01-04-01 à -07, les conditions de la zakât de l'argent prêté (Mawāhib, t. 2, p. 310–313 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 466–468) (2026-12-25) ; n° 1644 à 1646 ; témoins : al-Kharashī et al-ʿAdawī (91/543–545),
-          al-Mawwāq (21611/886–891), ʿUlaysh (21614/575–576). */
+          al-Mawwāq (21611/886–891), ʿUlaysh (21614/575–576).
+   v1.1 : unité 281 — zak-01-04-08 à -12, le nombre d'années, l'argent que l'on tarde à encaisser, les remboursements successifs
+          (Mawāhib, t. 2, p. 313–315 ; al-Dardīr / al-Dasūqī, t. 1, p. 468–469) (2026-12-25) ; n° 1647 et 1648 ; témoins :
+          al-Kharashī et al-ʿAdawī (91/545–547), al-Mawwāq (21611/886–887, 891–894), ʿUlaysh (21614/576–578). */
 App.data.ajouterFiches([
   /* Unité 280 — zak-01-04-01 à -07 : l'argent prêté, les conditions de sa zakât */
   {
@@ -374,6 +377,333 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 468 (Shamela 21604, page 467) ; témoins : al-Kharashī et al-ʿAdawī (91/545) ; al-Mawwāq (21611/890–891) ; ʿUlaysh (21614/576)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-280 */
+  /* Unité 281 — zak-01-04-08 à -12 : pour combien d'années, l'argent que l'on tarde à encaisser, les remboursements successifs */
+  {
+    id: "zak-01-04-08",
+    kitab: "zak", bab: "01", fasl: "04", ordre: 8,
+    titre: "On paie pour une seule année, même si le prêt a duré plus longtemps",
+    titre_ar: "لِسَنَةٍ مِنْ أَصْلِهِ",
+    objectif: "Savoir pour combien d'années on donne la zakât d'un prêt remboursé.",
+    matn: "لِسَنَةٍ مِنْ أَصْلِهِ",
+    regle_pratique: "Quand on te rend l'argent que tu avais prêté, tu donnes la zakât une seule fois, même si le prêt a duré dix ans. Il suffit qu'une année soit passée depuis que tu avais cet argent, ou depuis ta dernière zakât dessus.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'on te rembourse avant la fin de cette année, rien n'est encore dû (al-Mudawwana, dans Mawāhib)."
+    },
+    explication: "Pendant le prêt, l'argent ne te servait pas. On ne te réclame donc pas toutes les années passées, mais une seule. De quel jour part-elle ? Pas du jour du remboursement, ni du jour du prêt. Elle part du jour où cet argent est devenu tien, ou de ta dernière zakât. Al-Ḥaṭṭāb donne ce cas : tu gardes une somme huit mois, puis tu la prêtes, et on te la rend quatre mois après. Huit et quatre font douze : tu donnes la zakât aussitôt. Reste le cas de celui qui triche : il laisse traîner la dette exprès, pour échapper à la zakât. Ibn al-Qāsim le traite durement : il donne pour chaque année. D'autres s'en tiennent à une seule.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, transmis par Aṣbagh (Ibn ʿArafa, dans Mawāhib)", avis: "Celui qui retarde exprès le remboursement donne pour chaque année passée.", statut: "qawl" },
+      { auteur: "Autre avis, rattaché à la Mudawwana (al-Dasūqī, ʿUlaysh)", avis: "Même alors, il ne donne que pour une seule année.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour le cas ordinaire : « (لِسَنَةٍ) فَقَطْ وَلَوْ أَقَامَ عِنْدَ الْمَدِينِ سِنِينَ » (al-Dardīr). Pour celui qui retarde exprès, al-Dardīr suit Ibn al-Qāsim : chaque année. Mais al-ʿAdawī comprend qu'Ibn ʿArafa préfère l'autre avis.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Une petite somme rendue avant la fin de l'année ne s'ajoute pas à celles que l'on rendra après (al-Mudawwana, dans Mawāhib)."
+    ],
+    divergences: [
+      "Retard volontaire : al-Ḥaṭṭāb comprend que Khalīl retient une seule année ; al-Dardīr, chaque année."
+    ],
+    exemple: "En 1440, Samir prête quarante dinars à son associé, juste après en avoir donné la zakât. L'associé fait de mauvaises affaires et ne rembourse qu'en 1447. Samir donne un dinar, et c'est tout. L'année suivante, si l'argent est encore chez lui, il donne de nouveau, comme pour toute somme.",
+    erreurs_frequentes: [
+      "Multiplier la zakât par le nombre d'années du prêt.",
+      "Attendre encore une année après le remboursement."
+    ],
+    termes: [
+      { ar: "قَرْض", translit: "qard", def: "Prêt : remettre une chose à quelqu'un, à charge d'en rendre l'équivalent." },
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." }
+    ],
+    quiz: [
+      { q: "On te rend un prêt après six ans. Combien de fois donnes-tu la zakât ce jour-là ?", choix: ["Six fois", "Trois fois", "Une fois", "Aucune"], bonne: 2, explication: "« أَنَّ الدَّيْنَ يُزَكَّى زَكَاةً وَاحِدَةً إذَا قَبَضَهُ صَاحِبُهُ » (al-Kharashī)." },
+      { q: "Tu as gardé l'argent huit mois, puis tu l'as prêté cinq mois. On te le rend. Que fais-tu ?", choix: ["Tu donnes la zakât aussitôt", "Tu attends sept mois", "Tu attends une année", "Tu ne dois rien"], bonne: 0, explication: "Huit et cinq font treize mois. L'année se compte « مِنْ حِينِ زَكَّى أَصْلَهُ، أَوْ مَلَكَ أَصْلَهُ » (al-Kharashī)." },
+      { q: "Pourquoi Ibn al-Qāsim est-il plus sévère avec celui qui laisse traîner exprès ?", choix: ["Il est plus riche", "Le débiteur est pauvre", "Le prêt est illégal", "Il a voulu échapper à la zakât"], bonne: 3, explication: "Il vise celui qui retarde « فِرَارًا مِنْ الزَّكَاةِ » (al-Dardīr) : il obtient le contraire de ce qu'il cherchait (al-ʿAdawī)." },
+      { q: "Mise en situation : un ami te rend vingt-quatre dinars prêtés il y a quatre ans. Il avait des difficultés, tu n'as rien retardé. Combien donnes-tu ?", choix: ["Deux dinars et quatre dixièmes", "Six dixièmes de dinar", "Vingt-quatre dixièmes par an", "Rien"], bonne: 1, explication: "Un quarantième de vingt-quatre, une seule fois : six dixièmes." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "313-314" },
+    alertes: [
+      "« L'argent ne te servait pas » est une explication de notre part.",
+      "Si la zakât d'une année était déjà due avant le prêt et n'a pas été donnée, elle reste due en plus (al-ʿAdawī).",
+      "Texte : al-ʿAdawī (91/545) porte « لِمَاضِي الْأَعْوَامِ لَهُ بِنَقِيضِ مَقْصُودِهِ » ; un mot manque, sans doute « مُعَامَلَةً » : « pour le traiter à l'inverse de ce qu'il cherchait » (n° 1647).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 468 (Shamela 21604, page 467) ; témoins : al-Kharashī et al-ʿAdawī (91/545) ; al-Mawwāq (21611/887, 891) ; ʿUlaysh (21614/576)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-04-09",
+    kitab: "zak", bab: "01", fasl: "04", ordre: 9,
+    titre: "Un cadeau ou une indemnité que l'on tarde à encaisser : une année entière commence quand on les reçoit",
+    titre_ar: "وَلَوْ فَرَّ بِتَأْخِيرِهِ إنْ كَانَ عَنْ كَهِبَةٍ أَوْ أَرْشٍ",
+    objectif: "Savoir ce que l'on doit sur un cadeau ou une indemnité reçus en retard.",
+    matn: "وَلَوْ فَرَّ بِتَأْخِيرِهِ إنْ كَانَ عَنْ كَهِبَةٍ أَوْ أَرْشٍ",
+    regle_pratique: "On t'a promis un cadeau en argent, un héritage t'attend, une indemnité t'est due. Tant que tu ne l'as pas reçu, tu ne dois rien. L'année commence le jour de la réception, même si tu as tardé exprès à le prendre.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû avant une année entière après la réception."
+    },
+    explication: "La fiche 08 parlait de l'argent qui revient chez toi. Ici, l'argent n'y est jamais venu. Le donateur l'a encore, ou celui qui t'a blessé. Il n'a pas de passé chez toi. Khalīl ajoute un cas extrême : tu pourrais le prendre aujourd'hui, mais tu le laisses là-bas, justement pour retarder la zakât. Même alors, la réponse ne change pas. Ce n'est pas encore ton argent en main, et l'année ne commence qu'à la réception. Tu trouves la phrase de Khalīl difficile ? Al-Ḥaṭṭāb aussi. Il dit que Khalīl a voulu résumer une page d'Ibn Rushd et n'y a pas réussi. Dans certaines copies, on a même ajouté le mot qui manque : « l'année commence ».",
+    aqwal: [
+      { auteur: "Ibn Rushd (dans Mawāhib et chez al-Mawwāq)", avis: "Héritage, cadeau, indemnité, dot, somme versée pour un divorce : rien avant une année après la réception, que la somme soit due tout de suite ou plus tard, même si on la laisse exprès.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَا زَكَاةَ فِيهِ إلَّا بَعْدَ حَوْلٍ مِنْ قَبْضِهِ وَلَوْ أَخَّرَهُ فِرَارًا » (al-Dardīr).",
+    tarjih_hattab: "Il aurait préféré que Khalīl écrive clairement : « non si la dette vient d'un cadeau ou d'une indemnité : on compte alors une nouvelle année ».",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Après un accident, l'assurance du responsable doit trente dinars à Rim. Le dossier traîne deux ans. Elle reçoit la somme le 7 rajab. Elle ne donne rien pour les deux années d'attente, ni ce jour-là. Le 7 rajab suivant, elle donne la zakât sur ce qui lui reste, si le minimum est atteint.",
+    erreurs_frequentes: [
+      "Traiter un héritage en attente comme un prêt que l'on aurait fait.",
+      "Donner la zakât dès la réception d'une indemnité, en la croyant obligatoire."
+    ],
+    termes: [
+      { ar: "أَرْش", translit: "arch", def: "Indemnité due à quelqu'un pour une blessure." },
+      { ar: "عَطِيَّة", translit: "ʿatiyya", def: "Ce que l'on reçoit en cadeau." }
+    ],
+    quiz: [
+      { q: "Un héritage t'attend depuis trois ans. Tu le reçois. Que dois-tu ce jour-là ?", choix: ["Trois zakâts", "Une zakât", "La moitié d'une zakât", "Rien encore"], bonne: 3, explication: "« فَهَذَا لَا زَكَاةَ فِيهِ إلَّا بَعْدَ حَوْلٍ مِنْ قَبْضِهِ » (al-Kharashī)." },
+      { q: "Quelle est la différence avec l'argent que tu avais prêté ?", choix: ["Le prêt est plus grand", "Un héritage n'est jamais soumis à la zakât", "L'argent prêté était passé par ta main", "Il n'y en a pas"], bonne: 2, explication: "Khalīl exige que la somme ait été « عَيْنًا بِيَدِهِ » (al-Dardīr), en or ou en argent dans ta main." },
+      { q: "Tu laisses exprès le cadeau chez celui qui te l'offre, pour retarder la zakât. Que dit la règle ?", choix: ["Tu donnes pour chaque année", "Rien ne change : l'année commence à la réception", "Tu perds le cadeau", "Tu donnes le double"], bonne: 1, explication: "« وَإِنْ تَرَكَ قَبْضَهُ فِرَارًا مِنْ الزَّكَاةِ لَمْ نُوجِبْ عَلَيْهِ ذَلِكَ الزَّكَاةَ فِيهِ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "Mise en situation : ton mari te devait encore vingt-cinq dinars de dot depuis le mariage, il y a cinq ans. Il te les verse aujourd'hui. Que fais-tu ?", choix: ["Tu comptes une année à partir d'aujourd'hui", "Tu donnes la zakât pour cinq ans", "Tu donnes la zakât pour un an, aussitôt", "Tu ne la donneras jamais"], bonne: 0, explication: "La dot figure dans la liste d'Ibn Rushd : « أَوْ مَهْرِ امْرَأَةٍ » (dans Mawāhib)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "314" },
+    alertes: [
+      "La phrase de Khalīl est incomplète dans la plupart des copies ; al-Kharashī donne le mot sous-entendu, « اسْتَقْبَلَ ».",
+      "Le Mukhtaṣar seul porte « ولو قر » (n° 1643).",
+      "L'assurance est un exemple de notre part ; les textes parlent de celui qui a blessé et de sa famille.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 468 (Shamela 21604, page 467) ; témoins : al-Kharashī (91/545) ; al-Mawwāq (21611/886, 891–892) ; ʿUlaysh (21614/576–577)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-04-10",
+    kitab: "zak", bab: "01", fasl: "04", ordre: 10,
+    titre: "Un bien personnel vendu à crédit, dont on tarde exprès à encaisser le prix : on paierait pour chaque année, selon Khalīl",
+    titre_ar: "لَا عَنْ مُشْتَرًى لِلْقِنْيَةِ وَبَاعَهُ لِأَجَلٍ فَلِكُلٍّ",
+    objectif: "Savoir quoi faire du prix d'un bien personnel vendu à crédit.",
+    matn: "لَا عَنْ مُشْتَرًى لِلْقِنْيَةِ وَبَاعَهُ لِأَجَلٍ فَلِكُلٍّ",
+    regle_pratique: "Tu vends à crédit un bien que tu avais acheté pour toi. L'année commence le jour où tu reçois le prix, même si tu as tardé à le réclamer. C'est l'avis retenu, contre celui de Khalīl.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû avant une année entière après la réception du prix."
+    },
+    explication: "Khalīl suit ici Ibn Rushd : si l'on vend à crédit sa maison ou son chameau, et que l'on tarde exprès à se faire payer, on donnerait la zakât pour chaque année depuis la vente. Mais ce n'est pas l'avis retenu. La Mudawwana rapporte de Mālik une règle sans exception : une année entière à partir de la réception, que la vente soit au comptant ou à crédit, et même si l'on a repoussé le paiement. Al-Mawwāq raconte une scène à ce sujet. Un savant enseigna l'avis d'Ibn Rushd en public. Les gens protestèrent : personne n'avait jamais fait cela. L'affaire remonta au juriste le plus réputé, qui dit : « Ibn Rushd se trompe sur cette question. »",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq et al-ʿAdawī)", avis: "Une année entière à partir de la réception, sans rien pour les années passées.", statut: "mashhur" },
+      { auteur: "Ibn Rushd, suivi par Khalīl", avis: "Bien acheté avec de l'argent, vendu à crédit : zakât pour une année depuis la vente ; pour chaque année, si l'on a tardé exprès.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé, contre la lettre de Khalīl : « وَهُوَ ضَعِيفٌ وَالْمُعْتَمَدُ أَنَّهُ يَسْتَقْبِلُ بِهِ حَوْلًا مِنْ قَبْضِهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Quelqu'un achète un objet dont il n'a pas besoin, dans le seul but d'échapper à la zakât de son argent. Selon Ibn Rushd, tous s'accordent à dire qu'elle ne lui est plus réclamée (cité par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Ibn Rushd affirme que son avis ne fait l'objet d'aucun désaccord. Al-Lakhmī dit que l'avis le plus répandu est le contraire (Ibn ʿArafa, chez al-Mawwāq et dans Mawāhib)."
+    ],
+    exemple: "Hocine vend son tracteur personnel quarante dinars, payables dans un an. À l'échéance, il ne presse pas l'acheteur et reçoit le prix deux ans plus tard, le 1er safar. Selon l'avis retenu, il ne donne rien ce jour-là. Il attend le 1er safar suivant.",
+    erreurs_frequentes: [
+      "Suivre ici la lettre de Khalīl sans savoir que ses commentateurs la jugent faible.",
+      "Confondre avec une marchandise vendue à crédit, qui suit la fiche 01."
+    ],
+    termes: [
+      { ar: "قِنْيَة", translit: "qinya", def: "Ce que l'on garde pour son usage, sans vouloir le revendre." },
+      { ar: "فِرَار", translit: "firâr", def: "Fuite ; ici, retarder exprès un paiement pour échapper à la zakât." }
+    ],
+    quiz: [
+      { q: "Quel est l'avis retenu pour le prix d'un bien personnel vendu à crédit ?", choix: ["Une zakât par année depuis la vente", "Une année entière à partir de la réception", "Une zakât aussitôt", "Aucune zakât, jamais"], bonne: 1, explication: "« فَيَسْتَقْبِلُ بِهِ حَوْلًا بَعْدَ قَبْضِهِ وَلَا زَكَاةَ فِيهِ فِيمَا مَضَى » (al-Mudawwana, par al-ʿAdawī)." },
+      { q: "De qui vient l'avis repris par Khalīl ?", choix: ["Ibn Rushd", "Mālik", "Ashhab", "Al-Lakhmī"], bonne: 0, explication: "« ثُمَّ مَا مَشَى عَلَيْهِ الْمُؤَلِّفُ طَرِيقَةٌ لِابْنِ رُشْدٍ وَالْمُعْتَمَدُ خِلَافُهَا » (al-Kharashī)." },
+      { q: "Pourquoi un bien personnel ne suit-il pas la règle d'une marchandise ?", choix: ["Il est toujours moins cher", "Il est vendu une seule fois", "Il est plus ancien", "On ne l'avait pas acheté pour le revendre"], bonne: 3, explication: "Ce prix est de l'argent nouveau, « عَنْ مَالٍ غَيْرِ مُزَكًّى » (al-Dasūqī) : voir la fiche 28 du faṣl précédent." },
+      { q: "Mise en situation : tu vends ta voiture à crédit et l'on te paie dix-huit mois après, vingt-trois dinars. Que fais-tu ?", choix: ["Tu donnes la zakât le jour même", "Tu donnes pour deux années", "Tu attends un an après le paiement", "Tu donnes un dixième"], bonne: 2, explication: "« مِنْ يَوْمِ الْقَبْضِ سَوَاءٌ بَاعَهُ بِنَقْدٍ، أَوْ مُؤَجَّلٍ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "314-315" },
+    alertes: [
+      "La règle pratique suit le muʿtamad, et non la lettre du matn ; le titre suit la lettre de Khalīl.",
+      "La phrase d'Ibn Rushd sur l'objet acheté pour échapper à la zakât est rapportée telle quelle. Elle dit ce qui est réclamé ; ce n'est pas un conseil.",
+      "La voiture et le tracteur sont des exemples de notre part.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 468–469 (Shamela 21604, pages 467–468) ; témoins : al-Kharashī et al-ʿAdawī (91/546) ; al-Mawwāq (21611/886–887, 892) ; ʿUlaysh (21614/577)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-04-10b",
+    kitab: "zak", bab: "01", fasl: "04", ordre: 10,
+    titre: "Un loyer, ou le prix d'un bien reçu en cadeau, que l'on tarde exprès à encaisser : deux avis",
+    titre_ar: "وَعَنْ إجَارَةٍ أَوْ عَرْضٍ مُفَادٍ قَوْلَانِ",
+    objectif: "Savoir ce que l'on doit sur un loyer ou un salaire encaissés tard.",
+    matn: "وَعَنْ إجَارَةٍ أَوْ عَرْضٍ مُفَادٍ قَوْلَانِ",
+    regle_pratique: "On te doit un loyer ou un salaire, ou le prix d'un bien que l'on t'avait offert et que tu as revendu. L'année commence le jour où tu reçois l'argent. L'avis retenu dit la même chose si tu as tardé exprès à le réclamer.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû avant une année entière après la réception."
+    },
+    explication: "Deux situations se ressemblent. Tu as loué ta remorque, le locataire s'en est servi, et il te doit encore le loyer. Ou bien ta tante t'a offert une horloge, tu l'as vendue, et l'acheteur ne t'a pas encore payé. Si le retard ne vient pas de toi, tous sont d'accord : l'année commence à la réception. Et si tu as laissé traîner exprès ? Khalīl s'arrête et dit : « deux avis ». Selon le premier, on ne change rien. Selon le second, on donne pour toutes les années passées. Khalīl n'a pas su lequel préférer (ʿUlaysh). Ses commentateurs l'ont fait : ils retiennent le premier.",
+    aqwal: [
+      { auteur: "Premier avis, retenu par les savants tardifs (ʿUlaysh)", avis: "Une année entière à partir de la réception, même en cas de retard volontaire.", statut: "qawl" },
+      { auteur: "Second avis, sans attribution", avis: "En cas de retard volontaire, on donne pour toutes les années passées.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « (قَوْلَانِ) الْمُعْتَمَدُ مِنْهُمَا الْأَوَّلُ وَأَمَّا إذَا لَمْ يَفِرَّ بِتَأْخِيرِهِ اسْتَقْبَلَ اتِّفَاقًا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Il faut que le travail soit fait, ou que le bien ait servi : avant cela, on ne te doit encore rien (al-Ḥaṭṭāb). Celui qui est payé d'avance pour plusieurs années suit une autre règle, étudiée plus loin."
+    ],
+    divergences: [
+      "Pour le bien offert puis vendu à crédit, al-Mughīra et Ibn al-Mājishūn comptent l'année à partir de la vente ; l'avis le plus répandu, à partir de la réception (al-Ḥaṭṭāb)."
+    ],
+    exemple: "Une cliente doit vingt et un dinars à Nora, couturière, pour des robes livrées il y a quatorze mois. Nora n'a pas osé insister. Elle est payée le 9 chawwal. Elle ne doit rien ce jour-là, ni pour les quatorze mois. Si la somme est encore là le 9 chawwal suivant, elle donne la zakât.",
+    erreurs_frequentes: [
+      "Compter les mois où l'on attendait d'être payé.",
+      "Confondre avec un prêt : ici, l'argent n'est jamais passé par ta main."
+    ],
+    termes: [
+      { ar: "إِجَارَة", translit: "ijâra", def: "Louage de services : contrat par lequel on engage quelqu'un pour un travail contre un salaire." },
+      { ar: "كِرَاء", translit: "kirâ'", def: "Location : laisser l'usage d'une chose contre un prix." }
+    ],
+    quiz: [
+      { q: "On te paie avec un an de retard un travail déjà fait. Quand commence l'année de zakât ?", choix: ["Le jour où tu es payé", "Le jour où tu as fini le travail", "Le jour où tu as commencé le travail", "Le premier mouharram"], bonne: 0, explication: "« وَإِلَّا اسْتَقْبَلَ حَوْلًا بَعْدَ قَبْضِهِ اتِّفَاقًا » (al-ʿAdawī)." },
+      { q: "Sur quel cas portent les « deux avis » de Khalīl ?", choix: ["Un petit salaire", "Un salaire payé en objets", "Un travail mal fait", "Un paiement que l'on a retardé exprès"], bonne: 3, explication: "« مَحَلُّ الْقَوْلَيْنِ حَيْثُ أَخَّرَ قَبْضَهُ فِرَارًا » (al-ʿAdawī)." },
+      { q: "Lequel des deux avis est retenu ?", choix: ["La zakât pour chaque année", "Une seule année, aussitôt", "Une année entière à partir de la réception", "Aucun des deux"], bonne: 2, explication: "« أَنَّهُ يَسْتَقْبِلُ بِهِ حَوْلًا مِنْ يَوْمِ قَبْضِهِ وَلَوْ أَخَّرَ قَبْضَهُ فِرَارًا » (al-ʿAdawī)." },
+      { q: "Mise en situation : on t'a offert un tableau, et tu l'as vendu à crédit. L'acheteur paie deux ans après, vingt-six dinars. Que dois-tu le jour du paiement ?", choix: ["Deux zakâts", "Rien", "Une zakât", "Un dixième du prix"], bonne: 1, explication: "Une année entière commence ce jour-là, comme pour un cadeau en argent." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "314-315" },
+    alertes: [
+      "Al-Dardīr imprime « عَنْ إجَازَةِ » (n° 1638).",
+      "Segment sans « ص » dans Mawāhib ; al-Ḥaṭṭāb l'explique avec le segment 10. Al-Dardīr cite ici la location d'un esclave, droit ancien ; al-Kharashī et ʿUlaysh citent aussi un objet ou une bête.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 469 (Shamela 21604, page 468) ; témoins : al-Kharashī et al-ʿAdawī (91/546) ; al-Mawwāq (21611/887, 892) ; ʿUlaysh (21614/577)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-04-10c",
+    kitab: "zak", bab: "01", fasl: "04", ordre: 10,
+    titre: "Quand un versement complète le précédent, l'année commence ce jour-là",
+    titre_ar: "وَحَوْلُ الْمُتَمِّ مِنْ التَّمَامِ",
+    objectif: "Savoir quelle date retenir quand un prêt est rendu en deux fois.",
+    matn: "وَحَوْلُ الْمُتَمِّ مِنْ التَّمَامِ",
+    regle_pratique: "On te rend un premier versement trop petit, puis un second qui permet d'atteindre le minimum. Tu donnes la zakât sur les deux le jour du second. Ce jour devient leur date pour les années suivantes.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "La fiche 04 disait quand donner la première fois. Celle-ci parle de l'année d'après. Tu as reçu dix dinars en mouharram, dix en rajab. En rajab, le minimum est atteint, et tu donnes sur vingt. L'an prochain, faut-il donner en mouharram ou en rajab ? En rajab, pour les deux. Le premier versement, seul, n'avait rien déclenché : sa vraie date est celle du jour où il a été complété. Peu importe s'il a été dépensé entre-temps (fiche 05). Ashhab préférait garder deux dates, une par versement. L'avis le plus répandu est plus simple à suivre.",
+    aqwal: [
+      { auteur: "Avis le plus répandu (al-Kharashī, ʿUlaysh)", avis: "Les deux versements ont pour date le jour du second.", statut: "mashhur" },
+      { auteur: "Ashhab (al-Kharashī, al-Dasūqī)", avis: "Chaque versement garde la date où on l'a reçu.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَالْحَوْلُ فِي الْمُسْتَقْبَلِ مِنْ وَقْتِ قَبْضِ الثَّانِيَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Un cousin rend à Malek un prêt vieux de trois ans : treize dinars en safar, douze en ramadan. En ramadan, Malek donne la zakât sur vingt-cinq. L'année suivante, il ne pense plus à safar : sa date est en ramadan pour toute la somme.",
+    erreurs_frequentes: [
+      "Garder pour date le jour du premier versement.",
+      "Donner deux fois par an sur le même prêt déjà réuni."
+    ],
+    termes: [
+      { ar: "اِقْتِضَاء", translit: "iqtidâ'", def: "Encaissement : se faire rembourser ce que quelqu'un doit, en une ou plusieurs fois." }
+    ],
+    quiz: [
+      { q: "Tu reçois onze dinars en rabiʿ et onze en chaʿban. Quelle est leur date pour l'an prochain ?", choix: ["Rabiʿ", "Mouharram", "Une date pour chacun", "Chaʿban"], bonne: 3, explication: "« فَحَوْلُ الْعِشْرِينَ مِنْ رَبِيعٍ عَلَى الْمَشْهُورِ » (al-Kharashī) : dans son exemple, rabiʿ est le mois du second versement." },
+      { q: "Qui préférait garder deux dates ?", choix: ["Khalīl", "Ashhab", "Al-Dardīr", "Al-Kharashī"], bonne: 1, explication: "« خِلَافًا لِأَشْهَبَ فِي بَقَاءِ الْمُحَرَّمِيَّةِ عَلَى حَوْلِهَا » (al-Kharashī)." },
+      { q: "Pourquoi la date du premier versement est-elle abandonnée ?", choix: ["Il était trop petit pour rendre la zakât due", "Il était trop ancien", "Il était en argent", "Le débiteur l'a demandé"], bonne: 0, explication: "Il attendait d'être complété : c'est « الْمُتَمُّ », celui que l'autre complète (al-Dardīr)." },
+      { q: "Mise en situation : on te rend neuf dinars en mars et quinze en août, d'un vieux prêt. Que fais-tu en août ?", choix: ["Tu donnes sur quinze", "Tu attends mars", "Tu donnes sur vingt-quatre", "Tu ne donnes rien"], bonne: 2, explication: "« زَكَّاهُمَا جَمِيعًا وَكَانَ حَوْلُ الْجَمِيعِ مِنْ يَوْمِ اقْتَضَى الثَّانِيَةَ » (al-Lakhmī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "315" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib, et non commenté à part par al-Ḥaṭṭāb : la fiche suit al-Dardīr et les témoins ; la référence est celle du segment voisin.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 469 (Shamela 21604, page 468) ; témoins : al-Kharashī (91/546) ; al-Mawwāq (21611/892–893) ; ʿUlaysh (21614/577–578)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-04-11",
+    kitab: "zak", bab: "01", fasl: "04", ordre: 11,
+    titre: "Mais non si la somme n'a diminué qu'après avoir été soumise à la zakât : chaque versement garde sa date",
+    titre_ar: "لَا إنْ نَقَصَ بَعْدَ الْوُجُوبِ",
+    objectif: "Savoir quand un versement garde sa propre date.",
+    matn: "لَا إنْ نَقَصَ بَعْدَ الْوُجُوبِ",
+    regle_pratique: "Un premier versement a suffi pour que la zakât soit due. Ensuite, il diminue. Il garde quand même sa date, et le versement suivant a la sienne. Tu donnes sur chacun à sa date, tant que les deux réunis atteignent le minimum.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si les deux réunis passent sous le minimum, rien n'est dû, sauf si un nouveau versement du même prêt les complète (al-Dasūqī)."
+    },
+    explication: "Compare avec la fiche précédente. Là, le premier versement était trop petit : il n'avait aucune date à garder. Ici, on t'a rendu vingt dinars en mouharram. C'est assez : tu as donné la zakât, et la date est fixée. Puis tu en donnes un demi-dinar, tu en dépenses quelques-uns, et il t'en reste douze. En rajab, on t'en rend dix autres. En mouharram suivant, tu as douze dinars datés de mouharram. Seuls, ils sont trop peu, mais avec les dix de rajab, cela fait vingt-deux. Tu donnes donc sur douze. En rajab, tu donnes sur dix. C'est la même logique que pour les cadeaux successifs (fiche 29b du faṣl précédent).",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (Ibn Bashīr, par al-Mawwāq)", avis: "Chaque versement garde sa date.", statut: "mashhur" },
+      { auteur: "Avis isolé, sans attribution (Ibn Bashīr, par al-Mawwāq)", avis: "Le premier, une fois diminué, rejoint la date du suivant.", statut: "shadh" }
+    ],
+    muatamad: "Confirmé : « فَلَا يَكُونُ حَوْلُهُ مِنْ التَّمَامِ بَلْ يُزَكَّى كُلٌّ عَلَى حَوْلِهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Sur un vieux prêt, on rend à Ghita trente dinars en safar : elle donne la zakât. Elle achète un ordinateur, et il lui en reste quatorze. En joumada, on lui rend huit dinars, et elle donne aussi dessus. L'année suivante : zakât sur quatorze en safar, sur huit en joumada.",
+    erreurs_frequentes: [
+      "Tout regrouper à la date du dernier versement.",
+      "Croire que rien n'est dû parce que le premier versement est descendu sous le minimum."
+    ],
+    termes: [
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "On te rend vingt-cinq dinars en mouharram, et tu en donnes la zakât. Il t'en reste onze. On t'en rend douze en rajab. Quelle date garde le premier versement ?", choix: ["Rajab", "Mouharram", "Aucune", "Une date entre les deux"], bonne: 1, explication: "« فَإِنَّ الْأُولَى تَبْقَى عَلَى حَوْلِهَا وَلَا تَنْتَقِلُ » (al-Kharashī)." },
+      { q: "Qu'est-ce qui fait la différence avec la fiche 10c ?", choix: ["Le mois du versement", "Le nom du débiteur", "Le premier versement avait déjà rendu la zakât due", "Le métal"], bonne: 2, explication: "« بَعْدَ الْوُجُوبِ أَيْ وُجُوبِ الزَّكَاةِ فِيهِ بِتَمَامِ النِّصَابِ » (al-Dardīr)." },
+      { q: "Il reste six dinars du premier versement et neuf du second. Le prêt est entièrement remboursé. Que dois-tu ?", choix: ["Rien", "La zakât sur six, puis sur neuf", "La zakât sur quinze", "Un dinar"], bonne: 0, explication: "Quinze dinars sont sous le minimum. On donne « مَا دَامَ النِّصَابُ فِيهِمَا » (al-Dardīr)." },
+      { q: "Mise en situation : il te reste treize dinars datés de safar et dix datés de chaʿban, d'un même prêt. Safar arrive. Que fais-tu ?", choix: ["Rien, treize est trop petit", "Tu donnes sur vingt-trois", "Tu attends chaʿban pour tout", "Tu donnes sur treize"], bonne: 3, explication: "Les deux réunis font vingt-trois. « زَكَّاهُ نَظَرًا لِتَمَامِهِ بِالرَّجَبِيِّ » (ʿUlaysh), pour un cas semblable." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "315" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 469 (Shamela 21604, page 468) ; témoins : al-Kharashī et al-ʿAdawī (91/546) ; al-Mawwāq (21611/893–894) ; ʿUlaysh (21614/578)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-04-12",
+    kitab: "zak", bab: "01", fasl: "04", ordre: 12,
+    titre: "Le minimum une fois atteint, on paie sur chaque versement suivant, même petit",
+    titre_ar: "ثُمَّ زَكَّى الْمَقْبُوضَ وَإِنْ قَلَّ",
+    objectif: "Savoir que faire des petits versements qui suivent.",
+    matn: "ثُمَّ زَكَّى الْمَقْبُوضَ وَإِنْ قَلَّ",
+    regle_pratique: "Une fois que le total remboursé a atteint le minimum, tu donnes la zakât sur chaque versement suivant, le jour où tu le reçois, même s'il est d'un seul dinar.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Au début, on attendait, car on ne savait pas si le prêt reviendrait. Maintenant, vingt dinars sont revenus : le minimum est atteint. Chaque nouveau versement n'est que la suite de la même somme. Il n'a donc pas à atteindre vingt dinars à lui seul. On te rend trois dinars ? Tu donnes sur trois. Puis un seul ? Tu donnes sur un. Chacun prend pour date le jour où il arrive. Peu importe que les vingt premiers soient encore là ou que tu les aies dépensés. Un seul cas est discuté : ils ont été perdus, sans négligence de ta part, avant même que tu aies pu en donner la zakât.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim et Ashhab (dans Mawāhib)", avis: "On donne sur chaque versement suivant, même petit, que les premiers soient encore là, dépensés ou perdus.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (ar-Rajrājī, dans Mawāhib)", avis: "Si les premiers ont été perdus sans négligence, un versement suivant ne compte que s'il atteint le minimum à lui seul.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (dans Mawāhib)", avis: "Perdus avant que l'on ait pu donner la zakât : rien sur eux, ni sur la suite, sauf si elle atteint le minimum. Perdus après l'avoir donnée, ou après avoir trop attendu : on donne sur la suite.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour le cas ordinaire : « (وَإِنْ قَلَّ) وَلَوْ دُونَ دِرْهَمٍ حَالَ قَبْضِهِ وَيَبْقَى كُلُّ اقْتِضَاءٍ عَلَى حَوْلِهِ » (al-Dardīr). Pour les premiers dinars perdus avant que l'on ait pu en donner la zakât, al-ʿAdawī juge plus fort l'avis qui ne demande rien sur les petits versements suivants.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Premiers dinars perdus sans négligence : al-Dardīr et al-Kharashī écrivent « qu'ils soient restés ou perdus » sans distinguer ; al-ʿAdawī excepte la perte survenue avant que l'on ait pu payer."
+    ],
+    exemple: "Un ami rend à Tarek un prêt de trente dinars, vieux de deux ans. En mouharram, vingt-deux dinars : Tarek donne sur vingt-deux. En rabiʿ, cinq : il donne un huitième de dinar. En chaʿban, les trois derniers : il donne encore un quarantième de trois. Il ne se demande plus si le versement est petit.",
+    erreurs_frequentes: [
+      "Attendre que les versements suivants atteignent de nouveau vingt dinars.",
+      "Oublier de donner sur les tout petits derniers versements."
+    ],
+    termes: [
+      { ar: "اِقْتِضَاء", translit: "iqtidâ'", def: "Encaissement : se faire rembourser ce que quelqu'un doit, en une ou plusieurs fois." }
+    ],
+    quiz: [
+      { q: "On t'a déjà rendu vingt dinars d'un prêt, et tu en as donné la zakât. On t'en rend deux de plus. Que fais-tu ?", choix: ["Rien, deux est trop petit", "Tu attends d'en avoir vingt", "Tu donnes un quarantième des deux", "Tu donnes un quarantième de vingt-deux"], bonne: 2, explication: "« ثُمَّ يُزَكِّي قَلِيلَ مَا يَقْتَضِي وَكَثِيرَهُ » (al-Mudawwana, par al-Mawwāq)." },
+      { q: "Quelle est la date de ce petit versement, pour l'année suivante ?", choix: ["Celle du premier versement", "Le premier mouharram", "Il n'en a pas", "Le jour où tu l'as reçu"], bonne: 3, explication: "« وَيَكُونُ حَوْلُهُ يَوْمَ قَبْضِهِ وَلَوْ كَانَ دِينَارًا وَاحِدًا » (Ibn Bashīr, par al-Mawwāq)." },
+      { q: "Tu avais déjà dépensé les vingt premiers. Est-ce que cela change la règle ?", choix: ["Oui, on repart de zéro", "Non", "Oui, on donne la moitié", "Oui, le versement devient un cadeau"], bonne: 1, explication: "« وَسَوَاءٌ بَقِيَ أَوْ أَنْفَقَهُ » (al-Kharashī)." },
+      { q: "Mise en situation : on te rend vingt-quatre dinars, puis quatre, puis un. Sur combien auras-tu donné la zakât en tout ?", choix: ["Vingt-neuf", "Vingt-quatre", "Vingt-huit", "Vingt"], bonne: 0, explication: "Vingt-quatre, puis quatre, puis un : chaque versement compte, « وَإِنْ قَلَّ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "315" },
+    alertes: [
+      "Texte : Mawāhib (569/865) porte « وَيَكُونُ حَوْلُ مَا اقْتَضَاهُ بَعْدَ النِّصَابِ مِمَّنْ قَبَضَهُ », « de celui qui l'a reçu » ; lecture proposée : « مِنْ يَوْمِ قَبْضِهِ », « du jour où il l'a reçu », d'après Ibn Bashīr et ʿUlaysh (n° 1648).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 469 (Shamela 21604, page 468) ; témoins : al-Kharashī et al-ʿAdawī (91/546–547) ; al-Mawwāq (21611/894) ; ʿUlaysh (21614/578)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-281 */
 ]);
