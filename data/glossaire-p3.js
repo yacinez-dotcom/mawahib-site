@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.68
+/* Données — Glossaire, partie 3 — v2.69
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -232,7 +232,8 @@
    v2.65 : 9 termes de l’unité 268 (zak-01-02-14b à -20) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.66 : 3 termes de l’unité 269 (zak-01-02-21 à -24c) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.67 : 1 terme de l’unité 270 (zak-01-02-25 à -28b) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.68 : 5 termes de l’unité 272 (zak-01-03-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.68 : 5 termes de l’unité 272 (zak-01-03-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.69 : 5 termes de l’unité 273 (zak-01-03-06b à -12) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1236,6 +1237,12 @@ App.data.ajouterTermes([
   { ar: "رُبُعُ الْعُشْرِ", translit: "roubouʿou l-ʿouchr", def: "Le quart du dixième, c'est-à-dire un quarantième : la part à donner sur l'or et l'argent." },
   { ar: "فُلُوس", translit: "foulous", def: "Petites pièces de cuivre, distinctes des dinars d'or et des dirhams d'argent." },
   { ar: "وَلِيُّ الْيَتِيمِ", translit: "waliyyou l-yatîm", def: "Tuteur de l'orphelin : celui qui a la charge de l'enfant et de ses biens." },
-  { ar: "مَغْشُوش", translit: "maghchoûch", def: "Mélangé : or ou argent auquel on a ajouté un autre métal, comme le cuivre." }
+  { ar: "مَغْشُوش", translit: "maghchoûch", def: "Mélangé : or ou argent auquel on a ajouté un autre métal, comme le cuivre." },
+  /* Unité 273 */
+  { ar: "مُدِير", translit: "moudîr", def: "Commerçant qui vend et rachète sans cesse, sans attendre que les prix montent." },
+  { ar: "مُحْتَكِر", translit: "mouhtakir", def: "Ici, commerçant qui garde sa marchandise en attendant que son prix monte." },
+  { ar: "مَدْفُونَة", translit: "madfoûna", def: "Enterrée ; ici, la somme d'or ou d'argent que l'on a cachée sous terre." },
+  { ar: "لُقَطَة", translit: "louqata", def: "Bien perdu que quelqu'un a ramassé." },
+  { ar: "ضَمَان", translit: "damân", def: "Garantie : le fait de devoir rembourser un bien s'il est perdu ou abîmé." }
 /* FIN-GLOSSAIRE */
 ]);

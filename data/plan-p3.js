@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.10 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.11 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -40,7 +40,8 @@
    v1.10 : faṣl zak-01-03 (la zakât de l'or, de l'argent et de ce qu'ils rapportent), 53 segments : 38 lemmes du « ص » de Mawāhib
           (t. 2, p. 290–310, Shamela 569/840–860), en 36 numéros, et 14 segments sans « ص », d'après al-Dardīr (t. 1, p. 455–466,
           Shamela 21604/454–465), contrôlés sur al-Kharashī (91/531–543), al-Mawwāq, ʿUlaysh (21614/561–575) et le Mukhtaṣar seul
-          (11355/79–80) (unité 271, n° 1603 à 1619). */
+          (11355/79–80) (unité 271, n° 1603 à 1619).
+   v1.11 : zak-01-03-06b a bien son « ص » dans Mawāhib (569/845, « ص. ») : 39 lemmes et 13 segments sans « ص » (unité 273). */
 App.data.completerPlan({
   kutub: [
     {
@@ -499,7 +500,7 @@ App.data.completerPlan({
                 { id: "zak-01-02-28b", titre: "Les dattes : une ou deux sortes, on prend sur chacune ; davantage, on prend de la qualité moyenne", titre_ar: "كَالتَّمْرِ نَوْعًا أَوْ نَوْعَيْنِ وَإِلَّا فَمِنْ أَوْسَطِهَا" } /* t. 2, p. 289–290 ; fin du même lemme ; « ص » : « كَالثَّمَرِ » (n° 1582) */
               ]
             },
-            /* zak-01-03 — t. 2, p. 290–310 (Shamela 569/840–860) — 38 lemmes du « ص », en 36 numéros (réunis : 05, 13 ; découpés : 29, 30), 14 segments sans « ص » ; al-Dardīr, t. 1, p. 455–466 (21604/454–465) */
+            /* zak-01-03 — t. 2, p. 290–310 (Shamela 569/840–860) — 39 lemmes du « ص » (réunis : 05, 13 ; découpés : 29, 30), 13 segments sans « ص » ; al-Dardīr, t. 1, p. 455–466 (21604/454–465) */
             {
               id: "zak-01-03",
               titre: "La zakât de l'or, de l'argent et de ce qu'ils rapportent",
@@ -513,7 +514,7 @@ App.data.completerPlan({
                 { id: "zak-01-03-04", titre: "Même si le métal est de mauvaise qualité", titre_ar: "أَوْ بِرَدَاءَةِ أَصْلٍ" }, /* t. 2, p. 294 */
                 { id: "zak-01-03-05", titre: "Même si un autre métal y est mêlé, quand les pièces circulent comme les bonnes", titre_ar: "أَوْ إضَافَةٍ وَرَاجَتْ كَكَامِلَةٍ" }, /* t. 2, p. 294 ; réunit deux lemmes du « ص » */
                 { id: "zak-01-03-06", titre: "Sinon, on ne compte que l'or ou l'argent pur", titre_ar: "وَإِلَّا حُسِبَ الْخَالِصُ" }, /* t. 2, p. 294 */
-                { id: "zak-01-03-06b", titre: "À condition d'en être pleinement propriétaire", titre_ar: "إنْ تَمَّ الْمِلْكُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 456 */
+                { id: "zak-01-03-06b", titre: "À condition d'en être pleinement propriétaire", titre_ar: "إنْ تَمَّ الْمِلْكُ" }, /* t. 2, p. 295 ; signe imprimé « ص. », avec un point */
                 { id: "zak-01-03-07", titre: "Et qu'une année soit passée, sauf pour le métal tiré d'une mine", titre_ar: "وَحَوْلُ غَيْرِ الْمَعْدِنِ" }, /* t. 2, p. 295 */
                 { id: "zak-01-03-08", titre: "L'argent confié en dépôt : on paie pour chaque année passée", titre_ar: "وَتَعَدَّدَتْ بِتَعَدُّدِهِ فِي مُودَعَةٍ" }, /* t. 2, p. 295 ; « ص » : « فِي مُودَعَةٍ » seulement */
                 { id: "zak-01-03-09", titre: "De même pour l'argent confié à quelqu'un qui le fait fructifier contre un salaire", titre_ar: "وَمُتَّجَرٍ فِيهَا بِأَجْرٍ" }, /* t. 2, p. 296 ; « ص » : « وَمُتَّجِرٌ » (n° 1603) */

@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 4 — v1.2
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 4 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite et fin du faṣl zak-01-02 (la zakât des récoltes) et sa synthèse ; début du faṣl zak-01-03 (l'or et l'argent).
@@ -10,7 +10,10 @@
           al-ʿAdawī (91/530–531), al-Mawwāq (21611/859–861), ʿUlaysh (21614/559–561), at-Tawḍīḥ (14442/830–834), Ibn ʿArafa (16968/481–484).
    v1.2 : unité 272 — zak-01-03-01 à -06, le minimum, la part à donner, l'argent d'un enfant, les pièces légères ou mêlées (Mawāhib, t. 2,
           p. 290–295 ; al-Dardīr / al-Dasūqī, t. 1, p. 455–456) (2026-12-25) ; n° 1620 à 1622 ; témoins : al-Kharashī et al-ʿAdawī (91/531–533),
-          al-Mawwāq (21611/861–865), ʿUlaysh (21614/561–563), at-Tawḍīḥ (14442/723), Ibn ʿArafa (16968/405–408). */
+          al-Mawwāq (21611/861–865), ʿUlaysh (21614/561–563), at-Tawḍīḥ (14442/723), Ibn ʿArafa (16968/405–408).
+   v1.3 : unité 273 — zak-01-03-06b à -12, la propriété, l'année, l'argent en dépôt, volé, enterré, perdu ou confié (Mawāhib, t. 2,
+          p. 295–297 ; al-Dardīr / al-Dasūqī, t. 1, p. 456–458) (2026-12-25) ; n° 1623 et 1624 ; témoins : al-Kharashī et al-ʿAdawī
+          (91/533–534), al-Mawwāq (21611/866–869), ʿUlaysh (21614/563–565). */
 App.data.ajouterFiches([
   /* Unité 269 — zak-01-02-21 à -24c : la récolte vendue ou léguée, l'estimation des fruits sur l'arbre */
   {
@@ -1063,6 +1066,387 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 456 (Shamela 21604, page 455) ; témoins : al-Kharashī et al-ʿAdawī (91/532) ; al-Mawwāq (21611/865) ; ʿUlaysh (21614/563) ; Ibn ʿArafa (16968/408)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-272 */
+  /* Unité 273 — zak-01-03-06b à -12 : être propriétaire, attendre une année ; l'argent que l'on n'a pas chez soi */
+  {
+    id: "zak-01-03-06b",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 6,
+    titre: "À condition d'en être pleinement propriétaire",
+    titre_ar: "إنْ تَمَّ الْمِلْكُ",
+    objectif: "Savoir quel argent compte comme le sien pour la zakât.",
+    matn: "إنْ تَمَّ الْمِلْكُ",
+    regle_pratique: "On ne doit la zakât que sur l'or et l'argent dont on est vraiment propriétaire. Celui qui garde l'argent d'un autre, ou qui a trouvé un bien perdu, ne la doit pas dessus.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Sans propriété pleine et entière, la zakât n'est pas due sur ce bien (al-Dardīr)."
+    },
+    explication: "Avoir de l'or dans son coffre ne suffit pas. À qui est-il ? Khalīl demande que la مِلْك (milk), la propriété, soit complète. Al-Dardīr y voit deux choses. D'abord, être propriétaire. Celui qui garde un dépôt ne l'est pas, ni celui qui a ramassé une bourse, ni celui qui a volé. Ensuite, l'être pleinement : personne d'autre ne doit avoir de droit sur ce bien. Un homme endetté possède son argent, mais ses créanciers peuvent le lui réclamer. Autrefois, l'esclave pouvait avoir de l'argent, mais son maître pouvait le reprendre. Chez eux, la propriété est incomplète, et des fiches à part en parleront.",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib et Khalīl (dans Mawāhib)", avis: "La propriété est une condition de la zakât.", statut: "non_precise" },
+      { auteur: "Al-Qarāfī (dans Mawāhib)", avis: "Elle en est plutôt la cause : c'est elle qui apporte la richesse. L'année, elle, est une condition.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَهُوَ مُرَكَّبٌ مِنْ أَمْرَيْنِ الْمِلْكِ وَتَمَامِهِ » (al-Dardīr).",
+    tarjih_hattab: "Entre « condition » et « cause », il penche pour al-Qarāfī : « وَالظَّاهِرُ أَنَّهُ سَبَبٌ ». La règle pratique ne change pas.",
+    tanbihat: [
+      "L'or et l'argent qui ornent la Kaʿba et les mosquées : pas de zakât, pour ʿAbd al-Ḥaqq, qui juge cela plus juste ; pour Ibn Shaʿbān, l'imam la donne (al-Dasūqī, ʿUlaysh)."
+    ],
+    divergences: [],
+    exemple: "Sabrina est trésorière d'un groupe de voisins. Elle garde chez elle, dans une boîte, les bijoux et les pièces d'or qu'on lui a confiés. Il y en a beaucoup. Elle ne doit rien dessus : ils ne sont pas à elle. Chaque propriétaire s'occupe de sa part.",
+    erreurs_frequentes: [
+      "Donner la zakât sur l'argent d'un autre parce qu'on l'a sous la main.",
+      "Se croire dispensé pour un argent que l'on possède, parce qu'il est chez quelqu'un d'autre."
+    ],
+    termes: [
+      { ar: "مِلْك", translit: "milk", def: "Propriété : le droit de disposer librement d'un bien." },
+      { ar: "مُودَع", translit: "moûdaʿ", def: "Celui à qui l'on a confié un bien à garder." }
+    ],
+    quiz: [
+      { q: "Un ami t'a confié de l'or à garder. Dois-tu la zakât dessus ?", choix: ["Oui, il est chez toi", "Oui, la moitié", "Non, il n'est pas à toi", "Oui, si tu es pauvre"], bonne: 2, explication: "« فَلَا زَكَاةَ عَلَى حَائِزٍ نِصَابًا غَيْرِ مَالِكٍ لَهُ » (ʿUlaysh)." },
+      { q: "Que veut dire une propriété « complète » ?", choix: ["Personne d'autre n'a de droit sur le bien", "On a un titre écrit", "On possède plusieurs biens", "On a payé en une fois"], bonne: 0, explication: "Le débiteur en est l'exemple contraire : ses créanciers ont un droit sur son bien, « فَلَهُمْ فِيهِ حَقٌّ » (al-Dasūqī)." },
+      { q: "Mise en situation : tu trouves une bourse pleine d'or et tu la gardes pour la rendre. Une année passe. Que dois-tu ?", choix: ["Un quarantième", "Un cinquième", "La moitié de la bourse", "Rien"], bonne: 3, explication: "« فَلَا زَكَاةَ عَلَى غَاصِبٍ وَمُلْتَقِطٍ لِعَدَمِ الْمِلْكِ » (al-Dardīr). Pour le propriétaire, voir la fiche 11." },
+      { q: "Pour al-Qarāfī, qu'est-ce que la propriété, dans la zakât ?", choix: ["Une simple habitude", "Sa cause", "Un détail sans effet", "Un empêchement"], bonne: 1, explication: "« أَنَّهُ سَبَبٌ كَمَا قَالَهُ الْقَرَافِيُّ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "295" },
+    alertes: [
+      "Le voleur d'argent n'est pas propriétaire ; il doit pourtant la zakât dans un cas, expliqué à la fiche 10.",
+      "Le segment porte le signe « ص. », avec un point, dans Mawāhib (569/845) ; le plan, qui le disait absent, est corrigé (v1.11).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 456 (Shamela 21604, page 455) ; témoins : al-Kharashī et al-ʿAdawī (91/533) ; al-Mawwāq (21611/866) ; ʿUlaysh (21614/563)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-07",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 7,
+    titre: "Et qu'une année soit passée, sauf pour le métal tiré d'une mine",
+    titre_ar: "وَحَوْلُ غَيْرِ الْمَعْدِنِ",
+    objectif: "Savoir quand donner la zakât de l'or et de l'argent.",
+    matn: "وَحَوْلُ غَيْرِ الْمَعْدِنِ",
+    regle_pratique: "La zakât de l'or et de l'argent est due quand on les a possédés pendant une année lunaire entière. Une seule exception : l'or et l'argent que l'on tire d'une mine, sur lesquels on donne tout de suite.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Avant la fin de l'année, rien n'est dû (Ibn Rushd, par al-Mawwāq)."
+    },
+    explication: "Pourquoi attendre un an ? Al-Qarāfī l'explique : il faut laisser au propriétaire le temps de faire fructifier son bien. L'année complète le bienfait de la richesse. Quand elle s'achève, et que le minimum est là, on donne. Le métal sorti de la mine fait exception. Il ressemble à une récolte : on creuse, on extrait, et le gain est là d'un coup. Il n'y a donc rien à attendre, comme pour le blé que l'on moissonne (al-Kharashī). Il en va de même pour certains trésors anciens que l'on déterre à grands frais. La suite du livre parlera des mines et des trésors.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "La fin de l'année est une condition de la zakât ; pour l'or et l'argent, c'est le passage d'un an.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Wahhāb, at-Talqīn (par al-Mawwāq)", avis: "L'année s'applique à tout or et à tout argent, sauf à celui de la mine.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَالزَّكَاةُ بِالْوُجُودِ فِي الرِّكَازِ وَبِإِخْرَاجِهِ أَوْ تَصْفِيَتِهِ فِي الْمَعْدِنِ » (al-Dardīr) : pour eux, pas d'année à attendre.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Khalīl ne nomme pas le trésor enfoui à côté de la mine. C'est qu'il est rarement soumis à la zakât : le plus souvent, on y prend un cinquième, ce qui est autre chose (al-Ḥaṭṭāb, al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Le 5 ramadan, Omar reçoit trente dinars d'or anciens. Il les garde. Le 5 ramadan suivant, l'année lunaire est finie : il donne trois quarts de dinar. S'il les avait vendus et dépensés au mois de rajab, il n'aurait rien dû.",
+    erreurs_frequentes: [
+      "Compter une année solaire, qui a environ onze jours de plus.",
+      "Attendre un an pour l'or que l'on extrait d'une mine."
+    ],
+    termes: [
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." },
+      { ar: "مَعْدِن", translit: "maʿdin", def: "Gisement, mine ; par extension, le minéral resté dans son gisement." }
+    ],
+    quiz: [
+      { q: "Tu possèdes de l'or au-dessus du minimum. Quand donnes-tu ?", choix: ["Après une année lunaire", "Le jour même", "Tous les six mois", "Quand son prix monte"], bonne: 0, explication: "« وَهُوَ فِي الْعَيْنِ مُضِيُّ عَامٍ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "À quoi al-Kharashī compare-t-il le métal sorti de la mine ?", choix: ["À un cadeau", "À un troupeau", "À une moisson", "À un héritage"], bonne: 2, explication: "« وَأَنَّ خُرُوجَهَا مِنْ الْأَرْضِ كَحَصَادِ الزَّرْعِ » (al-Kharashī)." },
+      { q: "Mise en situation : tu as acheté de l'or il y a huit mois lunaires et tu le revends pour payer ton toit. Dois-tu la zakât sur cet or ?", choix: ["Oui, les huit douzièmes", "Non, l'année n'est pas finie", "Oui, en entier", "Oui, sur le prix du toit"], bonne: 1, explication: "« وَشَرْطُ وُجُوبِ الزَّكَاةِ تَمَامُ الْحَوْلِ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "À quoi sert cette attente, selon al-Qarāfī ?", choix: ["À laisser le collecteur arriver", "À peser le métal", "À trouver des pauvres", "À pouvoir faire fructifier son bien"], bonne: 3, explication: "« مُكَمِّلٌ لِنِعْمَةِ الْمِلْكِ بِالتَّمَكُّنِ مِنْ التَّنْمِيَةِ » (al-Qarāfī, dans Mawāhib)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "295" },
+    alertes: [
+      "Dans l'exemple, l'or est vendu et l'argent dépensé avant la fin de l'année. Si l'on avait gardé le prix de vente, le compte serait différent (fiches 24 et suivantes).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 456–457 (Shamela 21604, pages 455–456) ; témoins : al-Kharashī et al-ʿAdawī (91/533) ; al-Mawwāq (21611/866) ; ʿUlaysh (21614/563)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-08",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 8,
+    titre: "L'argent confié en dépôt : on paie pour chaque année passée",
+    titre_ar: "وَتَعَدَّدَتْ بِتَعَدُّدِهِ فِي مُودَعَةٍ",
+    objectif: "Savoir compter la zakât d'un argent laissé plusieurs années en dépôt.",
+    matn: "وَتَعَدَّدَتْ بِتَعَدُّدِهِ فِي مُودَعَةٍ",
+    regle_pratique: "L'or ou l'argent que l'on a confié à quelqu'un reste à soi. Quand on le reprend après plusieurs années, on donne la zakât pour chacune de ces années.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Tu as laissé ton or chez un ami pendant trois ans. Il n'a pas bougé, il n'a rien rapporté. Pourtant, il était à toi, et tu pouvais le reprendre quand tu voulais. Trois années ont passé : tu donnes trois fois. On commence par la plus ancienne. Attention au calcul : ce que tu donnes pour la première année n'est plus à toi pour la deuxième. Avec quarante dinars, tu donnes un dinar pour la première année ; il en reste trente-neuf pour la deuxième. Et si, à force de donner, on descend au-dessous du minimum, on s'arrête. Faut-il attendre d'avoir repris son dépôt ? C'est ce que dit al-Dardīr. Ibn ʿĀshir trouve plus juste de donner chaque année, avec ce que l'on a sous la main.",
+    aqwal: [
+      { auteur: "Avis suivi par Khalīl (al-Dasūqī, al-Kharashī)", avis: "On donne pour chaque année passée.", statut: "mashhur" },
+      { auteur: "Avis transmis de Mālik (par al-Dasūqī et ʿUlaysh)", avis: "On donne pour une seule année, car cet argent n'a pas pu fructifier.", statut: "qawl" },
+      { auteur: "Avis transmis de Mālik par Ibn Nāfiʿ (par al-Dasūqī et ʿUlaysh)", avis: "On ne donne rien pour le passé ; une nouvelle année commence.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَإِنَّهُ يُزَكِّيهَا لِكُلِّ عَامٍ مَضَى بَعْدَ قَبْضِهَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "L'argent mis de côté pour une dépense reste soumis à la zakât. On envoie de l'argent dans une autre ville pour acheter du blé à manger ; l'année s'achève avant l'achat : la zakât est due (Mālik, transmis par Ashhab, dans Mawāhib).",
+      "Le gardien a emprunté le dépôt, ou l'a prêté à un autre. À partir de ce jour, le propriétaire ne donne que pour une seule année : son dépôt est devenu un prêt (an-Nawādir, dans Mawāhib)."
+    ],
+    divergences: [
+      "Faut-il retirer chaque fois ce que l'on a donné ? Oui (al-Dasūqī, ʿUlaysh). Un commentateur cité par al-ʿAdawī répond : seulement si l'on n'a pas d'autres biens qui valent cette zakât.",
+      "Ce qu'a transmis Ibn Nāfiʿ : « une nouvelle année » (al-Dasūqī, ʿUlaysh), ou « une seule année » (Ibn Rushd, dans Mawāhib et chez al-Mawwāq)."
+    ],
+    exemple: "Djamila a confié quarante dinars d'or à sa tante et les reprend deux ans plus tard. Pour la première année, elle donne un dinar. Il en reste trente-neuf. Pour la seconde, elle donne un quarantième de trente-neuf, un peu moins d'un dinar.",
+    erreurs_frequentes: [
+      "Croire que l'or déposé ailleurs échappe à la zakât.",
+      "Ne donner que pour la dernière année."
+    ],
+    termes: [
+      { ar: "مُودَع", translit: "moûdaʿ", def: "Celui à qui l'on a confié un bien à garder." },
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." }
+    ],
+    quiz: [
+      { q: "Tu reprends un or laissé en dépôt pendant quatre ans. Pour combien d'années donnes-tu ?", choix: ["Une seule", "Quatre", "Aucune", "Deux"], bonne: 1, explication: "« الْمَشْهُورُ أَنَّ الزَّكَاةَ تَتَعَدَّدُ فِي الْعَيْنِ الْمُودَعَةِ بِتَعَدُّدِ الْأَعْوَامِ » (al-Kharashī)." },
+      { q: "Par quelle année commence-t-on ?", choix: ["Par la dernière", "Par celle que l'on veut", "Par celle du milieu", "Par la première"], bonne: 3, explication: "« مُبْتَدِئًا بِالْعَامِ الْأَوَّلِ فَمَا بَعْدَهُ » (al-Dasūqī)." },
+      { q: "Mise en situation : tu as déposé vingt dinars, tout juste le minimum, et tu les reprends deux ans après. Tu n'as rien d'autre. Que donnes-tu ?", choix: ["Un dinar", "Rien", "Un demi-dinar, pour la première année seulement", "Un dinar et demi"], bonne: 2, explication: "Après le premier demi-dinar, il en reste dix-neuf et demi, moins que le minimum : « فَإِنْ نَقَصَ الْأَخْذُ النِّصَابَ اُعْتُبِرَ » (ʿUlaysh)." },
+      { q: "Tu as mis des pièces d'argent de côté pour tes provisions. L'année s'achève, tu n'as rien acheté. Que dit Ashhab, d'après Mālik ?", choix: ["La zakât est due", "Rien n'est dû, c'est pour manger", "On attend l'achat", "On donne la moitié"], bonne: 0, explication: "« مَا أَرَى الزَّكَاةَ إلَّا عَلَيْهِ » (Mālik, dans Mawāhib)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "295-296" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « فِي مُودَعَةٍ ».",
+      "Les textes parlent d'un dépôt d'or ou d'argent gardé tel quel par une personne. Ils ne parlent pas des comptes en banque.",
+      "Texte : Mawāhib (569/845), citant Ibn Rushd, porte « هَذَا اعْتِرَافٌ », « c'est un aveu » ; lire « إغْرَاقٌ », « c'est excessif », comme al-Mawwāq (21611/867) (n° 1623).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 457 (Shamela 21604, page 456) ; témoins : al-Kharashī et al-ʿAdawī (91/533–534) ; al-Mawwāq (21611/866–867) ; ʿUlaysh (21614/564)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-09",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 9,
+    titre: "De même pour l'argent confié à quelqu'un qui le fait fructifier contre un salaire",
+    titre_ar: "وَمُتَّجَرٍ فِيهَا بِأَجْرٍ",
+    objectif: "Savoir qui doit la zakât d'un argent confié à quelqu'un pour en faire commerce.",
+    matn: "وَمُتَّجَرٍ فِيهَا بِأَجْرٍ",
+    regle_pratique: "Si tu paies quelqu'un pour faire commerce avec ton argent, et que tout le gain te revient, c'est comme si tu faisais ce commerce toi-même : tu dois la zakât chaque année.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "On peut confier son argent à un commerçant de trois façons, dit at-Tawḍīḥ. Partager le gain avec lui : ce sera l'objet d'un autre chapitre. Lui laisser tout le gain : voir la fiche 12. Ou bien lui donner un salaire et garder tout le gain : c'est le cas ici. Cet homme n'est que ton bras. Quand il achète, c'est toi qui achètes. Ton argent travaille, et tu donnes la zakât chaque année, sans attendre qu'il te revienne. Deux choses comptent. Sais-tu ce qu'il a entre les mains ? Si tu l'ignores, tu attends de le savoir, puis tu donnes pour les années passées. Et quel commerçant es-tu ? La règle vise celui qui vend et rachète sans cesse, le مُدِير (moudîr). Celui qui garde sa marchandise en attendant la hausse, le مُحْتَكِر (mouhtakir), donne une seule fois, quand l'argent lui revient.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Le marchand qui vend sans cesse estime cette marchandise au mois de sa zakât et donne dessus avec le reste. S'il n'en connaît pas la valeur, il attend, puis donne pour les années passées.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَيُزَكِّيهَا وَهِيَ عِنْدَ التَّاجِرِ حَيْثُ عَلِمَ قَدْرَهَا وَكَانَ مُدِيرًا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Khalīl parle d'un commerçant payé. S'il travaille gratuitement, c'est la même règle, à plus forte raison (al-Dardīr, al-Kharashī).",
+      "Al-Lakhmī ne connaît pas de désaccord : on donne avant même que l'argent ne revienne (dans Mawāhib)."
+    ],
+    divergences: [],
+    exemple: "Un marchand d'épices d'autrefois achète et vend toute l'année. Il remet cent dinars à un voyageur, contre un salaire de deux dirhams par jour, pour acheter et vendre à sa place. Quand vient le mois de sa zakât, il évalue la marchandise que le voyageur a en main, l'ajoute à la sienne, et donne un quarantième du tout.",
+    erreurs_frequentes: [
+      "Attendre le retour de l'argent quand on en connaît déjà la valeur.",
+      "Faire payer la zakât à l'employé."
+    ],
+    termes: [
+      { ar: "مُدِير", translit: "moudîr", def: "Commerçant qui vend et rachète sans cesse, sans attendre que les prix montent." },
+      { ar: "مُحْتَكِر", translit: "mouhtakir", def: "Ici, commerçant qui garde sa marchandise en attendant que son prix monte." }
+    ],
+    quiz: [
+      { q: "Tu paies un homme pour faire commerce avec ton argent. À qui est la zakât ?", choix: ["À lui", "À personne", "À vous deux", "À toi"], bonne: 3, explication: "« لِأَنَّ تَحْرِيكَهُ لَهَا كَتَحْرِيكِ رَبِّهَا فَهُوَ وَكِيلٌ » (al-Kharashī)." },
+      { q: "Il est parti au loin et tu ignores ce qu'il possède. Que fais-tu ?", choix: ["Tu donnes au hasard", "Tu attends de savoir, puis tu donnes pour les années passées", "Tu ne dois plus rien", "Tu donnes la moitié"], bonne: 1, explication: "« أُخِّرَتْ زَكَاتُهُ إلَى وَقْتِ عِلْمِهِ بِقَدْرِهِ وَيُزَكِّيهِ لِمَا مَضَى » (al-Dasūqī)." },
+      { q: "Qu'est-ce qu'un « moudîr » ?", choix: ["Un marchand qui vend et rachète sans cesse", "Un marchand qui attend la hausse", "Un prêteur", "Un gardien de dépôt"], bonne: 0, explication: "L'autre, qui attend la hausse, s'appelle « mouhtakir ». La règle change de l'un à l'autre." },
+      { q: "Mise en situation : tu gardes d'habitude ta marchandise jusqu'à la hausse. Tu as confié de l'argent à un employé pendant trois ans. Il te le rend. Pour combien d'années donnes-tu ?", choix: ["Trois", "Aucune", "Une seule", "Deux"], bonne: 2, explication: "« وَإِنْ كَانَ رَبُّ الْمَالِ مُحْتَكِرًا فَإِنَّهُ يُزَكِّي لِعَامٍ وَاحِدٍ بَعْدَ قَبْضِهَا » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "296" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « وَمُتَّجِرٌ » (n° 1603).",
+      "Texte : ʿUlaysh (21614/564) porte « أَخَّرَهَا لَعَلَّهُ » ; lecture proposée : « لِعِلْمِهِ », « jusqu'à ce qu'il sache », comme al-Dardīr le dit au même endroit, « صَبَرَ لِعِلْمِهِ » (n° 1624).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 457 (Shamela 21604, page 456) ; témoins : al-Kharashī et al-ʿAdawī (91/533–534) ; al-Mawwāq (21611/867) ; ʿUlaysh (21614/564)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-10",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 10,
+    titre: "L'argent pris de force, puis rendu : on paie pour une seule année",
+    titre_ar: "لَا مَغْصُوبَةٍ",
+    objectif: "Savoir ce que l'on doit sur un argent volé que l'on finit par retrouver.",
+    matn: "لَا مَغْصُوبَةٍ",
+    regle_pratique: "Si l'on t'a pris ton or ou ton argent de force et qu'on te le rend des années après, tu donnes la zakât pour une seule année.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Quelle différence avec le dépôt ? Le dépôt, tu pouvais le reprendre et en faire commerce. L'argent volé, non : tu ne pouvais rien en faire. Il était encore à toi, mais hors de ta portée. On ne te demande donc pas de donner pour toutes ces années. Une seule suffit, à donner dès que tu le récupères. Et le غَاصِب (ghâsib), celui qui l'a pris ? Il en répond. S'il possède d'autres biens de même valeur, il doit la zakât dessus chaque année, de sa poche, et ne peut pas te la réclamer. Cette règle ne vaut que pour l'or et l'argent. Un troupeau volé a continué à faire des petits : quand il revient, on donne pour chaque année, sauf si le collecteur était déjà passé.",
+    aqwal: [
+      { auteur: "Avis suivi par Khalīl (al-Ḥaṭṭāb, al-Kharashī)", avis: "Une seule année, au moment où on le récupère.", statut: "mashhur" },
+      { auteur: "Ibn Shaʿbān (par al-Dasūqī)", avis: "On donne pour chaque année passée.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (al-Dasūqī, d'après Bahrām)", avis: "Rien pour le passé ; une nouvelle année commence.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَإِنَّمَا يُزَكِّيهَا لِعَامٍ وَاحِدٍ بَعْدَ قَبْضِهَا وَلَوْ رَدَّ الْغَاصِبُ رِبْحَهَا مَعَهَا » (al-Dardīr).",
+    tarjih_hattab: "At-Tawḍīḥ dit que le voleur ne doit pas de zakât. Al-Ḥaṭṭāb comprend : quand il n'a pas de quoi rembourser. S'il a de quoi, il la doit.",
+    tanbihat: [],
+    divergences: [
+      "Le troupeau volé, puis rendu : chaque année, avis mashhûr (al-Kharashī, al-Dasūqī) ; une seule année, avis qu'Ibn ʿArafa rattache à la Mudawwana."
+    ],
+    exemple: "Des bandits ont pris quarante dinars d'or au grand-père de Salim. Six ans plus tard, on les lui rend. Il donne un dinar, pour une année. Les cinq autres années, il ne doit rien.",
+    erreurs_frequentes: [
+      "Donner six fois pour un argent dont on n'a pas pu se servir.",
+      "Appliquer la même règle à un troupeau."
+    ],
+    termes: [
+      { ar: "غَاصِب", translit: "ghâsib", def: "Usurpateur : celui qui s'empare de force d'un bien ou d'une personne." }
+    ],
+    quiz: [
+      { q: "On te rend ton or, pris de force il y a cinq ans. Pour combien d'années donnes-tu ?", choix: ["Une seule", "Cinq", "Aucune", "Deux"], bonne: 0, explication: "« فَالْمَشْهُورُ أَنَّهُ يُزَكِّيهَا لِعَامٍ وَاحِدٍ سَاعَةَ يَقْبِضُهَا » (al-Kharashī)." },
+      { q: "Pourquoi pas pour toutes les années ?", choix: ["L'or a perdu de sa valeur", "Le voleur a payé pour toi", "Tu étais trop jeune", "Tu ne pouvais pas le faire fructifier"], bonne: 3, explication: "« لِأَنَّهُ لَا يَقْدِرُ عَلَى تَحْرِيكِهَا لِنَفْسِهِ » (al-Dasūqī)." },
+      { q: "Le voleur a d'autres biens de même valeur. Que doit-il ?", choix: ["Rien, l'or n'est pas à lui", "Une seule année", "La zakât chaque année, de sa poche", "La moitié"], bonne: 2, explication: "« وَيُزَكِّيهَا الْغَاصِبُ إنْ كَانَ عِنْدَهُ مَا يَجْعَلُهُ فِيهَا لِضَمَانِهِ لَهَا » (al-Kharashī)." },
+      { q: "Mise en situation : on a volé cinquante moutons à ta famille. Ils reviennent après trois ans, et aucun collecteur n'est passé chez le voleur. Que dit l'avis mashhûr ?", choix: ["On donne pour une année", "On donne pour chacune des trois années", "On ne donne rien", "Le voleur donne à votre place"], bonne: 1, explication: "« فَالْمَشْهُورُ أَنَّهُ يُزَكِّيهَا لِكُلِّ عَامٍ مَضَى إلَّا أَنْ تَكُونَ السُّعَاةُ قَدْ زَكَّتْهَا » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "296-297" },
+    alertes: [
+      "Al-Ḥaṭṭāb ajoute une longue discussion sur les palmiers volés et rendus avec leurs fruits ; la fiche ne la reprend pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 457 (Shamela 21604, page 456) ; témoins : al-Kharashī et al-ʿAdawī (91/534) ; al-Mawwāq (21611/867) ; ʿUlaysh (21614/564)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-10b",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 10,
+    titre: "De même pour l'argent enterré dont on avait oublié la place",
+    titre_ar: "وَمَدْفُونَةٍ",
+    objectif: "Savoir ce que l'on doit sur un or que l'on avait caché, puis perdu de vue.",
+    matn: "وَمَدْفُونَةٍ",
+    regle_pratique: "Tu as enterré ton or, puis oublié où. Tu le retrouves des années après : tu donnes la zakât pour une seule année. Mais si tu savais où il était, tu donnes pour chaque année.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Avant les coffres, on cachait son or sous la terre. On pouvait mourir, déménager, oublier. L'or oublié ressemble à l'or volé : il est à toi, mais tu ne peux rien en faire. Une seule année suffit donc. Tout tient à l'oubli. Celui qui sait où est son or et le laisse dormir l'a voulu ainsi. Il pouvait le déterrer demain : il donne pour chaque année, et là-dessus tous sont d'accord (al-Dasūqī, ʿUlaysh). L'endroit compte-t-il ? Ibn al-Mawwāz le pensait : dans sa maison, on finit par chercher et trouver ; dans le désert, non. Khalīl ne fait pas cette différence.",
+    aqwal: [
+      { auteur: "Mālik, dans une autre transmission (par Ibn Rushd, chez al-Mawwāq)", avis: "L'or enterré suit la règle de l'or perdu : une seule année. Pour Ibn Rushd, c'est l'avis le plus juste.", statut: "rajih" },
+      { auteur: "Mālik, transmis par Ibn al-Qāsim (par al-Mawwāq)", avis: "L'or enterré : chaque année passée. L'or tombé et retrouvé : une seule année.", statut: "qawl" },
+      { auteur: "Ibn al-Mawwāz (par al-Dasūqī)", avis: "Enterré dans le désert : une année. Dans une maison : chaque année.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Dasūqī)", avis: "L'inverse d'Ibn al-Mawwāz.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بِصَحْرَاءَ أَوْ عُمْرَانٍ ضَلَّ صَاحِبُهَا عَنْهَا ثُمَّ وَجَدَهَا بَعْدَ أَعْوَامٍ فَتُزَكَّى لِعَامٍ وَاحِدٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "L'or enterré dans sa maison, puis oublié : une seule année (al-Dardīr, al-Kharashī) ; chaque année, et sans désaccord, d'après Ibn Yūnus. Al-Dasūqī pense que ce « sans désaccord » ne vaut que pour l'école d'Ibn al-Mawwāz."
+    ],
+    exemple: "En refaisant le sol de sa cave, Hocine retrouve une cruche de vingt-quatre dinars d'or. Il l'avait cachée douze ans plus tôt, et n'arrivait plus à se rappeler l'endroit. Il donne un quarantième, une seule fois : six dixièmes de dinar.",
+    erreurs_frequentes: [
+      "Se croire dispensé pour un or que l'on a caché exprès.",
+      "Donner pour douze années un or dont on ignorait la place."
+    ],
+    termes: [
+      { ar: "مَدْفُونَة", translit: "madfoûna", def: "Enterrée ; ici, la somme d'or ou d'argent que l'on a cachée sous terre." }
+    ],
+    quiz: [
+      { q: "Tu as enterré ton or et tu sais très bien où. Tu le reprends après cinq ans. Que donnes-tu ?", choix: ["Une seule année", "Rien", "Chacune des cinq années", "Deux années"], bonne: 2, explication: "« وَأَمَّا لَوْ كَانَ عَالِمًا بِمَحَلِّهَا وَتَرَكَهَا مَدْفُونَةً اخْتِيَارًا فَإِنَّهَا تُزَكَّى لِسَائِرِ الْأَعْوَامِ اتِّفَاقًا » (al-Dasūqī)." },
+      { q: "Et si tu avais oublié la place ?", choix: ["Chaque année", "Une seule année", "Rien du tout", "La moitié des années"], bonne: 1, explication: "« يُزَكِّيهَا لِعَامٍ وَاحِدٍ لَا لِكُلِّ عَامٍ مَضَى » (al-Kharashī)." },
+      { q: "Qui distinguait la maison et le désert ?", choix: ["Khalīl", "Al-Dardīr", "Al-Kharashī", "Ibn al-Mawwāz"], bonne: 3, explication: "« وَقَالَ ابْنُ الْمَوَّازِ: إنْ دُفِنَتْ بِصَحْرَاءَ فَتُزَكَّى لِعَامٍ » (ʿUlaysh)." },
+      { q: "Mise en situation : ton père retrouve dans son jardin quarante dinars qu'il cherchait depuis huit ans. Que donne-t-il ?", choix: ["Un dinar", "Huit dinars", "Rien", "Quatre dinars"], bonne: 0, explication: "Une seule année : un quarantième de quarante dinars." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "296-297" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib, et non commenté par al-Ḥaṭṭāb : la fiche suit al-Dardīr et les témoins ; la référence est celle des segments voisins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 457–458 (Shamela 21604, pages 456–457) ; témoins : al-Kharashī et al-ʿAdawī (91/534) ; al-Mawwāq (21611/868–869) ; ʿUlaysh (21614/564–565)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-11",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 11,
+    titre: "De même pour l'argent perdu, puis retrouvé",
+    titre_ar: "وَضَائِعَةٍ",
+    objectif: "Savoir ce que doivent le propriétaire d'un argent perdu et celui qui l'a trouvé.",
+    matn: "وَضَائِعَةٍ",
+    regle_pratique: "Tu retrouves après des années l'or ou l'argent que tu avais perdu : tu donnes la zakât pour une seule année. Celui qui l'avait ramassé ne doit rien, sauf s'il avait décidé de le garder pour lui.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Une bourse tombe sur la route. Son propriétaire ne peut plus rien en faire, comme pour l'or volé ou oublié : une seule année est due, quand il la retrouve. Peu importe que quelqu'un l'ait ramassée ou qu'elle soit restée dans l'herbe. Et celui qui l'a trouvée ? Tant qu'il la garde pour la rendre, ou pour la donner en aumône, elle n'est pas à lui : il ne doit rien. Tout change le jour où il se dit : « je la garde pour moi ». Une année passe à partir de cette décision, et la zakât est due par lui, s'il possède par ailleurs de quoi rembourser cette somme. Le propriétaire, lui, ne la doit plus pour cette période.",
+    aqwal: [
+      { auteur: "Avis suivi par Khalīl (al-Kharashī)", avis: "Une seule année, que la bourse ait été ramassée ou non.", statut: "mashhur" },
+      { auteur: "Mālik, al-Mughīra et Saḥnūn (par al-ʿAdawī)", avis: "On donne pour toutes les années passées.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-ʿAdawī)", avis: "Si l'on avait perdu tout espoir de la retrouver, une nouvelle année commence.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « سَقَطَتْ مِنْ رَبِّهَا ثُمَّ وَجَدَهَا بَعْدَ أَعْوَامٍ فَتُزَكَّى لِعَامٍ وَاحِدٍ وَلَوْ اُلْتُقِطَتْ » (al-Dardīr).",
+    tarjih_hattab: "Al-Bisāṭī disait que la règle ne vise que la bourse ramassée par quelqu'un. Al-Ḥaṭṭāb répond que ce n'est pas exact : Khalīl a choisi un mot large, « perdue », pour couvrir les deux cas.",
+    tanbihat: [],
+    divergences: [
+      "À partir de quand le trouveur doit-il la zakât : dès qu'il décide de garder la somme, avis retenu ici ; ou seulement quand il commence à s'en servir (Ibn al-Qāsim, par Ibn ʿArafa, dans Mawāhib)."
+    ],
+    exemple: "Malika perd en voyage une bourse de quarante dinars d'or. Un berger la ramasse et la garde dans l'espoir de retrouver sa propriétaire. Quatre ans plus tard, il la lui rend. Malika donne un dinar, pour une année. Le berger ne doit rien.",
+    erreurs_frequentes: [
+      "Croire que la zakât d'un bien trouvé revient toujours à celui qui le ramasse.",
+      "Donner pour toutes les années où l'argent était perdu."
+    ],
+    termes: [
+      { ar: "لُقَطَة", translit: "louqata", def: "Bien perdu que quelqu'un a ramassé." }
+    ],
+    quiz: [
+      { q: "Tu retrouves une somme perdue depuis trois ans. Pour combien d'années donnes-tu ?", choix: ["Trois", "Une seule", "Aucune", "Deux"], bonne: 1, explication: "« فَإِنَّهُ يُزَكِّيهَا لِعَامٍ وَاحِدٍ لَا لِمَاضِي الْأَعْوَامِ وَهُوَ الْمَشْهُورُ » (al-Kharashī)." },
+      { q: "Est-ce que cela change si personne ne l'avait ramassée ?", choix: ["Non", "Oui, rien n'est dû", "Oui, on donne pour trois ans", "Oui, on donne la moitié"], bonne: 0, explication: "« وَسَوَاءٌ اُلْتُقِطَتْ أَمْ لَا » (al-Kharashī)." },
+      { q: "Mise en situation : tu as ramassé une bourse d'or et tu la gardes pour la rendre. Un an passe. Que dois-tu ?", choix: ["Un quarantième", "Un cinquième", "Rien", "La moitié"], bonne: 2, explication: "« وَلَا شَيْءَ عَلَى الْمُلْتَقِطِ إلَّا أَنْ يَنْوِيَ حَبْسَهَا لِنَفْسِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Et si tu décides de la garder pour toi ?", choix: ["Tu ne dois toujours rien", "Tu donnes le jour même", "Tu donnes pour le passé", "Tu donnes après un an, si tu as de quoi la rembourser"], bonne: 3, explication: "« وَيَمُرَّ عَلَيْهَا عَامٌ مِنْ يَوْمِ نِيَّتِهِ فَتَجِبَ عَلَى مُلْتَقِطِهَا إنْ مَلَكَ وَافِيًا بِهَا » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "297" },
+    alertes: [
+      "A-t-on le droit de garder pour soi un bien trouvé ? Cette fiche n'en parle pas : la question a son propre chapitre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 457–458 (Shamela 21604, pages 456–457) ; témoins : al-Kharashī et al-ʿAdawī (91/534) ; al-Mawwāq (21611/868–869) ; ʿUlaysh (21614/565)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-12",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 12,
+    titre: "De même pour l'argent confié à un commerçant qui garde tout le gain, sans répondre des pertes",
+    titre_ar: "وَمَدْفُوعَةٍ عَلَى أَنَّ الرِّبْحَ لِلْعَامِلِ بِلَا ضَمَانٍ",
+    objectif: "Savoir ce que l'on doit sur un argent que l'on a laissé à un autre pour qu'il en tire profit.",
+    matn: "وَمَدْفُوعَةٍ عَلَى أَنَّ الرِّبْحَ لِلْعَامِلِ بِلَا ضَمَانٍ",
+    regle_pratique: "Tu laisses une somme à quelqu'un en lui disant : « fais-en commerce, le gain est pour toi, et tu ne me dois rien en cas de perte. » Quand il te la rend, tu donnes la zakât pour une seule année. Lui ne doit rien sur cette somme.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "C'est un geste généreux : tu prêtes la force de ton argent sans rien en attendre. Tu en restes propriétaire, mais tu as renoncé à t'en servir pour toi. Voilà pourquoi une seule année suffit, comme pour l'argent perdu (Ibn Rushd). Et le commerçant ? La somme n'est pas à lui, et il n'aura pas à la rembourser si elle disparaît : il ne doit rien dessus. Son gain, en revanche, est bien à lui. S'il atteint le minimum, une année commence pour ce gain. Tout change si tu lui as dit : « tu me rembourseras en cas de perte. » C'est alors un simple prêt. Tu donnes toujours pour une seule année, mais lui doit la zakât chaque année, s'il a d'autres biens de même valeur.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, transmis par ʿĪsā (dans Mawāhib et chez al-Mawwāq)", avis: "Une seule année, au retour de l'argent ; mais le marchand qui vend sans cesse donne chaque année avec le reste, s'il sait que la somme est intacte.", statut: "mashhur" },
+      { auteur: "Ibn Shaʿbān (dans at-Tawḍīḥ, cité par Mawāhib)", avis: "On donne pour toutes les années passées ; le commerçant ne doit rien.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَيُزَكِّيهَا لِعَامٍ وَاحِدٍ بَعْدَ قَبْضِهَا إنْ لَمْ يَكُنْ مُدِيرًا وَإِلَّا فَلِكُلِّ عَامٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Ibn Rushd dit ne pas connaître de désaccord sur ce cas ; at-Tawḍīḥ en rapporte un, celui d'Ibn Shaʿbān.",
+      "Le propriétaire qui vend et rachète sans cesse : chaque année, d'après la transmission d'Ibn al-Qāsim ; al-Dasūqī et ʿUlaysh remarquent qu'un prêt ordinaire ne se compte pourtant que pour une année, et laissent la question ouverte."
+    ],
+    exemple: "Pour aider son neveu, Rachida lui remet quarante dinars d'or : qu'il en fasse commerce, le gain sera pour lui, et tant pis si l'argent est perdu. Trois ans plus tard, il lui rend les quarante dinars. Elle donne un dinar, pour une année. Lui a gagné vingt-cinq dinars : une année après les avoir gagnés, il donnera la zakât dessus.",
+    erreurs_frequentes: [
+      "Faire payer la zakât de la somme au commerçant qui n'en répond pas.",
+      "Oublier que son gain, lui, est soumis à la zakât après une année."
+    ],
+    termes: [
+      { ar: "ضَمَان", translit: "damân", def: "Garantie : le fait de devoir rembourser un bien s'il est perdu ou abîmé." },
+      { ar: "مُدِير", translit: "moudîr", def: "Commerçant qui vend et rachète sans cesse, sans attendre que les prix montent." }
+    ],
+    quiz: [
+      { q: "Tu as laissé une somme à un ami, tout le gain pour lui, sans garantie. Il te la rend après quatre ans. Pour combien d'années donnes-tu ?", choix: ["Quatre", "Aucune", "Une seule", "Deux"], bonne: 2, explication: "« حَتَّى يَقْبِضَهَا فَيُزَكِّيَهَا زَكَاةً وَاحِدَةً لِسَنَةٍ » (Ibn al-Qāsim, dans Mawāhib)." },
+      { q: "Pourquoi l'ami ne doit-il rien sur cette somme ?", choix: ["Il est pauvre", "Il a déjà payé un salaire", "Il est encore jeune", "Elle n'est pas à lui, et il n'en répond pas"], bonne: 3, explication: "« لِأَنَّهَا لَيْسَتْ لَهُ وَلَا هِيَ فِي ضَمَانِهِ » (Ibn Rushd, dans Mawāhib)." },
+      { q: "Et le gain qu'il a fait ?", choix: ["Une année commence pour ce gain", "Rien n'est jamais dû", "Il en donne un dixième aussitôt", "C'est à toi de payer"], bonne: 0, explication: "« فَإِنْ رَبِحَ فِيهَا عِشْرِينَ دِينَارًا اسْتَقْبَلَ بِهَا حَوْلًا » (Ibn Ḥabīb, dans Mawāhib)." },
+      { q: "Mise en situation : tu lui avais dit : « si tu perds l'argent, tu me le rembourses. » Qu'est-ce que c'est ?", choix: ["Un cadeau", "Un prêt", "Un dépôt", "Un salaire"], bonne: 1, explication: "« فَإِنَّهَا حِينَئِذٍ تَصِيرُ سَلَفًا فِي ذِمَّتِهِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "296-297" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « وَمَدْفُوعَةٌ » (n° 1604) ; al-Mawwāq, « بِالضَّمَانِ », qui renverse le sens (n° 1618) ; al-Kharashī, « الرَّابِحَ » (n° 1619).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 458 (Shamela 21604, page 457) ; témoins : al-Kharashī et al-ʿAdawī (91/534) ; al-Mawwāq (21611/869) ; ʿUlaysh (21614/565)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-273 */
 ]);
