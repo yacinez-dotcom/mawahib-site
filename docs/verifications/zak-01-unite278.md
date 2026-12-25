@@ -8,12 +8,14 @@
 **Fichiers :**
 - `data/lecons/zak/zak-01-p5.js` v1.4 ;
 - `data/glossaire-p3.js` v2.74 (1 terme : بَذْر) ;
-- inchangés : le code, le plan, le manifeste.
+- `data/plan-p3.js` v1.12 (deux commentaires, voir l'audit) ;
+- inchangés : le code, le manifeste.
 
 **Livraison :** commit sur `main` (GitHub) et copie dans `livrables\unite278\` sur le PC. Rapport non enregistré dans le Projet, qui est plein.
 
 ## Audit de fin de faṣl
 - **Plan et fiches** : 53 segments, 53 fiches, toutes `verifie`, dans le même ordre ; titres, titres arabes et matn identiques au plan (0 écart). Aucun renvoi vers une fiche absente. Termes identiques au glossaire (0 écart).
+- **Correction du plan** : 35b y était noté « absent du ص » ; il s'y trouve (569/859), avec une parenthèse mal imprimée. Le faṣl a donc 40 lemmes et 12 segments sans « ص ». Aucune fiche n'est touchée.
 - **Anomalies du faṣl** : n° 1603 à 1635, toutes signalées dans les fiches.
 - **Alertes en attente** : les 8 restent ouvertes ; aucune ne vient de ce faṣl.
 - **Statuts du faṣl** : `wajib` 45, `mubah` 7, `fard` 1.
@@ -59,7 +61,7 @@ En attente de l'accord de l'utilisateur : étape 2 du site (chargement par kitā
 ```
 Site : B0 v1.5 ✓ | B1 ✓ | B2 v1.2 ✓ | B3 ✓ | B4 ✓ | B5 ✓ | B6 v1.3 ✓ | B7 v1.1 ✓ | B8 ✓ ; contrat v1.20
 Cours : Module 0 ✓ | tah-01 : 11 fuṣūl ✓ | sal-01 : 21 fuṣūl ✓ | zak-01-01 ✓ | zak-01-02 ✓ | zak-01-03 ✓ (53 fiches et synthèse) | zak-01-04 : squelette à faire
-Données : plan-p3.js v1.11 | manifeste.js v1.94 | glossaire-p3.js v2.74 | zak-01-p1 à -p4 figés | zak-01-p5.js v1.4
+Données : plan-p3.js v1.12 | manifeste.js v1.94 | glossaire-p3.js v2.74 | zak-01-p1 à -p4 figés | zak-01-p5.js v1.4
 Quiz : A 1 914 | B 1 914 | C 1 914 | D 1 914 ; dernière réponse : A
 Anomalies : 1 635 ; prochain n° = 1636 ; alertes en attente : 8 (1132, 1146, 1182, 1184, 1193, 1261, 1271, 1295)
 Prochaine unité : 279 = squelette de zak-01-04 (l'argent prêté), Mawāhib t. 2, p. 310–318

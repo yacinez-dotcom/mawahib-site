@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.11 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.12 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -41,7 +41,8 @@
           (t. 2, p. 290–310, Shamela 569/840–860), en 36 numéros, et 14 segments sans « ص », d'après al-Dardīr (t. 1, p. 455–466,
           Shamela 21604/454–465), contrôlés sur al-Kharashī (91/531–543), al-Mawwāq, ʿUlaysh (21614/561–575) et le Mukhtaṣar seul
           (11355/79–80) (unité 271, n° 1603 à 1619).
-   v1.11 : zak-01-03-06b a bien son « ص » dans Mawāhib (569/845, « ص. ») : 39 lemmes et 13 segments sans « ص » (unité 273). */
+   v1.11 : zak-01-03-06b a bien son « ص » dans Mawāhib (569/845, « ص. ») : 39 lemmes et 13 segments sans « ص » (unité 273).
+   v1.12 : zak-01-03-35b a bien son « ص » dans Mawāhib (569/859, imprimé « ،(، وَإِنْ اكْتَرَى ») : 40 lemmes et 12 segments sans « ص » (unité 278). */
 App.data.completerPlan({
   kutub: [
     {
@@ -500,7 +501,7 @@ App.data.completerPlan({
                 { id: "zak-01-02-28b", titre: "Les dattes : une ou deux sortes, on prend sur chacune ; davantage, on prend de la qualité moyenne", titre_ar: "كَالتَّمْرِ نَوْعًا أَوْ نَوْعَيْنِ وَإِلَّا فَمِنْ أَوْسَطِهَا" } /* t. 2, p. 289–290 ; fin du même lemme ; « ص » : « كَالثَّمَرِ » (n° 1582) */
               ]
             },
-            /* zak-01-03 — t. 2, p. 290–310 (Shamela 569/840–860) — 39 lemmes du « ص » (réunis : 05, 13 ; découpés : 29, 30), 13 segments sans « ص » ; al-Dardīr, t. 1, p. 455–466 (21604/454–465) */
+            /* zak-01-03 — t. 2, p. 290–310 (Shamela 569/840–860) — 40 lemmes du « ص » (réunis : 05, 13 ; découpés : 29, 30), 12 segments sans « ص » ; al-Dardīr, t. 1, p. 455–466 (21604/454–465) */
             {
               id: "zak-01-03",
               titre: "La zakât de l'or, de l'argent et de ce qu'ils rapportent",
@@ -555,7 +556,7 @@ App.data.completerPlan({
                 { id: "zak-01-03-33b", titre: "De même pour le prix des fruits, quand on a acheté les arbres pour les revendre", titre_ar: "وَثَمَرَةِ مُشْتَرًى" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 465 */
                 { id: "zak-01-03-34", titre: "Sauf les fruits déjà fécondés le jour de l'achat, selon Khalīl", titre_ar: "إلَّا الْمُؤَبَّرَةَ" }, /* t. 2, p. 309 ; al-Dardīr : le muʿtamad est le contraire */
                 { id: "zak-01-03-35", titre: "Et sauf la laine déjà bonne à tondre le jour de l'achat", titre_ar: "وَالصُّوفَ التَّامَّ" }, /* t. 2, p. 309 ; « ص » : « وَالصُّوفُ التَّامُّ » (n° 1617) */
-                { id: "zak-01-03-35b", titre: "Une terre louée et semée pour le commerce : le prix de la récolte suit l'année du capital", titre_ar: "وَإِنْ اكْتَرَى وَزَرَعَ لِلتِّجَارَةِ زَكَّى" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 465–466 */
+                { id: "zak-01-03-35b", titre: "Une terre louée et semée pour le commerce : le prix de la récolte suit l'année du capital", titre_ar: "وَإِنْ اكْتَرَى وَزَرَعَ لِلتِّجَارَةِ زَكَّى" }, /* t. 2, p. 309 ; « ص » mal imprimé : « ،(، وَإِنْ اكْتَرَى » */
                 { id: "zak-01-03-35c", titre: "Faut-il que la semence aussi soit destinée au commerce ? Les savants hésitent", titre_ar: "وَهَلْ يُشْتَرَطُ كَوْنُ الْبَذْرِ لَهَا تَرَدُّدٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 466 : « deux lectures » serait plus juste */
                 { id: "zak-01-03-36", titre: "Mais non si ni la location ni la culture ne visaient le commerce", titre_ar: "لَا إنْ لَمْ يَكُنْ أَحَدُهُمَا لِلتِّجَارَةِ" }, /* t. 2, p. 310 ; al-Dardīr corrige : il suffit que l'une des deux ne le vise pas */
                 { id: "zak-01-03-37", titre: "La récolte est elle-même soumise à la zakât : on la donne, puis on la donne sur le prix une année après", titre_ar: "وَإِنْ وَجَبَتْ زَكَاةٌ فِي عَيْنِهَا زَكَّى ثُمَّ زَكَّى الثَّمَنَ لِحَوْلِ التَّزْكِيَةِ" } /* t. 2, p. 310 ; « ص » : début seulement */
