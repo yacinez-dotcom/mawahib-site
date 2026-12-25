@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.67
+/* Données — Glossaire, partie 3 — v2.68
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -231,7 +231,8 @@
    v2.64 : 2 termes de l’unité 267 (zak-01-02-07 à -14) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.65 : 9 termes de l’unité 268 (zak-01-02-14b à -20) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.66 : 3 termes de l’unité 269 (zak-01-02-21 à -24c) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.67 : 1 terme de l’unité 270 (zak-01-02-25 à -28b) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.67 : 1 terme de l’unité 270 (zak-01-02-25 à -28b) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.68 : 5 termes de l’unité 272 (zak-01-03-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1229,6 +1230,12 @@ App.data.ajouterTermes([
   { ar: "خَرْص", translit: "khars", def: "Estimation, sur l'arbre, de ce que des dattes ou du raisin donneront une fois secs." },
   { ar: "خَارِص", translit: "khâris", def: "Estimateur : celui qui évalue les fruits sur l'arbre." },
   /* Unité 270 */
-  { ar: "جَائِحَة", translit: "djâ'iha", def: "Désastre qui détruit les fruits ou les cultures : grêle, sauterelles, sécheresse, vent brûlant." }
+  { ar: "جَائِحَة", translit: "djâ'iha", def: "Désastre qui détruit les fruits ou les cultures : grêle, sauterelles, sécheresse, vent brûlant." },
+  /* Unité 272 */
+  { ar: "دِينَار", translit: "dînâr", def: "Pièce d'or ; pour la zakât, un poids fixe : soixante-douze grains d'orge moyens." },
+  { ar: "رُبُعُ الْعُشْرِ", translit: "roubouʿou l-ʿouchr", def: "Le quart du dixième, c'est-à-dire un quarantième : la part à donner sur l'or et l'argent." },
+  { ar: "فُلُوس", translit: "foulous", def: "Petites pièces de cuivre, distinctes des dinars d'or et des dirhams d'argent." },
+  { ar: "وَلِيُّ الْيَتِيمِ", translit: "waliyyou l-yatîm", def: "Tuteur de l'orphelin : celui qui a la charge de l'enfant et de ses biens." },
+  { ar: "مَغْشُوش", translit: "maghchoûch", def: "Mélangé : or ou argent auquel on a ajouté un autre métal, comme le cuivre." }
 /* FIN-GLOSSAIRE */
 ]);

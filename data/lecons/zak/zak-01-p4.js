@@ -1,13 +1,16 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 4 — v1.1
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 4 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : suite et fin du faṣl zak-01-02 (la zakât des récoltes) et sa synthèse.
+   Cette partie : suite et fin du faṣl zak-01-02 (la zakât des récoltes) et sa synthèse ; début du faṣl zak-01-03 (l'or et l'argent).
    v1.0 : unité 269 — zak-01-02-21 à -24c, la récolte vendue ou léguée, l'estimation des fruits sur l'arbre (Mawāhib, t. 2, p. 287–289 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 451–454) (2026-12-25) ; n° 1598 à 1600 ; témoins : al-Kharashī et al-ʿAdawī (91/527–529),
           al-Mawwāq (21611/847, 856–860), ʿUlaysh (21614/556–559), at-Tawḍīḥ (14442/822–823, 828–830, 835), Ibn ʿArafa (16968/480–481).
    v1.1 : unité 270 — zak-01-02-25 à -28b et zak-01-02-syn, estimations divergentes, désastre, surplus, qualité de ce que l'on donne
           (Mawāhib, t. 2, p. 289–290 ; al-Dardīr / al-Dasūqī, t. 1, p. 454–455) (2026-12-25) ; n° 1601 et 1602 ; témoins : al-Kharashī et
-          al-ʿAdawī (91/530–531), al-Mawwāq (21611/859–861), ʿUlaysh (21614/559–561), at-Tawḍīḥ (14442/830–834), Ibn ʿArafa (16968/481–484). */
+          al-ʿAdawī (91/530–531), al-Mawwāq (21611/859–861), ʿUlaysh (21614/559–561), at-Tawḍīḥ (14442/830–834), Ibn ʿArafa (16968/481–484).
+   v1.2 : unité 272 — zak-01-03-01 à -06, le minimum, la part à donner, l'argent d'un enfant, les pièces légères ou mêlées (Mawāhib, t. 2,
+          p. 290–295 ; al-Dardīr / al-Dasūqī, t. 1, p. 455–456) (2026-12-25) ; n° 1620 à 1622 ; témoins : al-Kharashī et al-ʿAdawī (91/531–533),
+          al-Mawwāq (21611/861–865), ʿUlaysh (21614/561–563), at-Tawḍīḥ (14442/723), Ibn ʿArafa (16968/405–408). */
 App.data.ajouterFiches([
   /* Unité 269 — zak-01-02-21 à -24c : la récolte vendue ou léguée, l'estimation des fruits sur l'arbre */
   {
@@ -685,6 +688,381 @@ App.data.ajouterFiches([
       { q: "Quelles récoltes estime-t-on sur l'arbre ?", choix: ["Les olives et les noix", "Le blé et l'orge", "Les dattes et le raisin", "Toutes les récoltes"], bonne: 2, explication: "Voir les fiches 23 et 23b." },
       { q: "Mise en situation : tes olives donnent de l'huile. Que donnes-tu pour la zakât ?", choix: ["Une part de l'huile", "Une part des olives", "Leur prix", "Une part de blé"], bonne: 0, explication: "Voir la fiche 06 ; pour les olives sans huile, voir la fiche 06b." }
     ]
-  }
+  },
   /* FIN-UNITE-270 */
+  /* Unité 272 — zak-01-03-01 à -06 : l'or et l'argent, le minimum, la part à donner, l'argent d'un enfant, les pièces légères ou mêlées */
+  {
+    id: "zak-01-03-01",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 1,
+    titre: "La zakât est due à partir de deux cents dirhams d'argent ou de vingt dinars d'or",
+    titre_ar: "وَفِي مِائَتَيْ دِرْهَمٍ شَرْعِيٍّ أَوْ عِشْرِينَ دِينَارًا فَأَكْثَرَ",
+    objectif: "Connaître la quantité d'or ou d'argent à partir de laquelle la zakât est due.",
+    matn: "وَفِي مِائَتَيْ دِرْهَمٍ شَرْعِيٍّ أَوْ عِشْرِينَ دِينَارًا فَأَكْثَرَ",
+    regle_pratique: "La zakât est obligatoire quand on possède au moins le poids de deux cents dirhams d'argent, ou de vingt dinars d'or. Au-delà, elle porte sur tout, même sur un petit surplus.",
+    qualification: {
+      hukm: "fard",
+      nature: "shart",
+      effet_si_omis: "Au-dessous de ce poids, rien n'est dû : tous sont d'accord pour l'or (Ibn Abī Zayd, par al-Mawwāq)."
+    },
+    explication: "Après le bétail et les récoltes, voici la troisième richesse soumise à la zakât : l'or et l'argent, que l'on appelle نَقْد (naqd). Elle a aussi son minimum. Autrefois, l'argent se comptait en dirhams et l'or en dinars. Mais une pièce n'a pas le même poids partout. On se règle donc sur un poids fixe : cinquante grains d'orge et deux cinquièmes pour le dirham, soixante-douze pour le dinar. Avec une autre pièce, on calcule : combien en faut-il pour atteindre le même poids ? Une seule des deux richesses suffit. Et « plus » ? Comme pour les récoltes, il n'y a pas de palier. Vingt et un dinars : on donne sur vingt et un. Le bétail, lui, avait des paliers, parce qu'il coûte cher à entretenir (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Al-Mudawwana (dans Mawāhib)", avis: "Tout ce qui dépasse le minimum, peu ou beaucoup, est soumis à la zakât.", statut: "non_precise" },
+      { auteur: "Abū Ḥanīfa (par al-Dasūqī)", avis: "Rien sur le surplus tant qu'il n'atteint pas quatre dinars, ou quarante dirhams.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَا وَقَصَ فِي الْعَيْنِ كَالْحَرْثِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La méthode d'Ibn ʿArafa pour une pièce quelconque : on multiplie le nombre de pièces du minimum par le nombre de grains de la pièce légale, puis on divise par le nombre de grains de la pièce que l'on a. À Tunis, en 760 de l'hégire, le dirham pesait vingt-quatre grains : il en fallait quatre cent vingt."
+    ],
+    divergences: [],
+    exemple: "Dans un livre d'histoire, Lina lit qu'un marchand possédait trente pièces d'or de quarante-huit grains chacune. Atteignait-il le minimum ? Vingt dinars de soixante-douze grains font mille quatre cent quarante grains. Trente pièces de quarante-huit grains en font autant. Oui, tout juste.",
+    erreurs_frequentes: [
+      "Compter les pièces sans regarder leur poids.",
+      "Croire qu'il faut posséder à la fois l'or et l'argent."
+    ],
+    termes: [
+      { ar: "نَقْد", translit: "naqd", def: "Or et argent (métaux monnayés) ; « les deux naqd » : l'or et l'argent." },
+      { ar: "دِينَار", translit: "dînâr", def: "Pièce d'or ; pour la zakât, un poids fixe : soixante-douze grains d'orge moyens." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Quel est le minimum pour l'or ?", choix: ["Cinq dinars", "Dix dinars", "Vingt dinars", "Deux cents dinars"], bonne: 2, explication: "« لَا زَكَاةَ مِنْ الذَّهَبِ فِي أَقَلَّ مِنْ عِشْرِينَ دِينَارًا » (Ibn Abī Zayd, par al-Mawwāq)." },
+      { q: "Quelqu'un possède deux cent trente dirhams. Sur quoi donne-t-il ?", choix: ["Sur deux cent trente", "Sur deux cents", "Sur trente", "Sur rien"], bonne: 0, explication: "« وَمَا زَادَ عَلَى ذَلِكَ قَلَّ أَوْ كَثُرَ أُخْرِجَ مِنْهُ رُبْعُ عُشْرِهِ » (al-Mudawwana, dans Mawāhib)." },
+      { q: "Pourquoi les savants parlent-ils de grains d'orge ?", choix: ["Pour payer en orge", "Parce que l'orge est chère", "Pour fixer la taille des pièces", "Pour fixer un poids qui ne change pas"], bonne: 3, explication: "Les pièces changent, le poids non : « وَزْنُهُ اثْنَانِ وَسَبْعُونَ حَبَّةً » (Ibn ʿArafa), pour le dinar." },
+      { q: "Mise en situation : une vieille pièce d'argent pèse la moitié du dirham légal. Combien en faut-il pour atteindre le minimum ?", choix: ["Cent", "Quatre cents", "Deux cents", "Six cents"], bonne: 1, explication: "C'est le poids qui compte : deux fois plus légères, il en faut deux fois plus." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "290-292" },
+    alertes: [
+      "Les textes lus donnent ce minimum en pièces et en grains d'orge. Aucun ne le convertit en grammes : la fiche ne donne pas d'équivalence.",
+      "Ils parlent d'or, d'argent et de pièces de cuivre. Ils ne disent rien des billets ni des comptes en banque.",
+      "La phrase de Khalīl est imprimée dans Mawāhib sans le signe « ص ». L'exemple est un calcul de notre part.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 455 (Shamela 21604, page 454) ; témoins : al-Kharashī et al-ʿAdawī (91/531–532) ; al-Mawwāq (21611/861–862) ; ʿUlaysh (21614/561) ; Ibn ʿArafa (16968/405–406)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-01b",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 1,
+    titre: "On additionne l'or et l'argent : un dinar compte pour dix dirhams",
+    titre_ar: "أَوْ مُجَمَّعٍ مِنْهُمَا بِالْجُزْءِ",
+    objectif: "Savoir réunir son or et son argent pour voir si l'on atteint le minimum.",
+    matn: "أَوْ مُجَمَّعٍ مِنْهُمَا بِالْجُزْءِ",
+    regle_pratique: "Celui qui a un peu d'or et un peu d'argent les additionne. Chaque dinar compte toujours pour dix dirhams, quel que soit son prix réel. Si le total fait deux cents dirhams, il donne sur l'un et sur l'autre.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Dix dinars, c'est la moitié du minimum en or. Cent dirhams, la moitié du minimum en argent. Deux moitiés font un tout : la zakât est due. C'est ce que veut dire بِالْجُزْءِ, « par parts ». On aurait pu faire autrement, et demander : combien valent ces dinars au marché ? Mālik refuse. Une belle pièce peut valoir plus de dix dirhams ; elle n'en compte pas moins pour dix. Prenons cent dirhams et neuf dinars. Neuf dinars comptent pour quatre-vingt-dix. Total : cent quatre-vingt-dix. Il en manque dix, et rien n'est dû, même si ces neuf dinars se vendent cent dirhams.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "On réunit l'or et l'argent, un dinar pour dix dirhams, et l'on donne un quarantième de chacun.", statut: "non_precise" },
+      { auteur: "Ibn Lubāba ; Ibn ʿAbd al-Barr l'approuve (par Ibn ʿArafa)", avis: "On ne les additionne pas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « لِأَنَّ كُلَّ دِينَارٍ يُقَابِلُ عَشَرَةَ دَرَاهِمَ » et « لَا بِالْجُودَةِ وَالرَّدَاءَةِ وَالْقِيمَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Dans d'autres chapitres, le dinar vaut douze dirhams : pour le prix du sang, la dot minimale et le vol. Il en vaut dix pour la zakât et pour l'impôt des non-musulmans (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Un homme possède cent cinquante dirhams et cinq dinars. Les cinq dinars comptent pour cinquante. Total : deux cents. Il donne un quarantième des dirhams, soit trois dirhams et trois quarts, et un quarantième des dinars, soit un huitième de dinar.",
+    erreurs_frequentes: [
+      "Convertir l'or en argent au prix du jour pour savoir si l'on atteint le minimum.",
+      "Se croire dispensé parce qu'aucun des deux n'atteint son propre minimum."
+    ],
+    termes: [
+      { ar: "دِينَار", translit: "dînâr", def: "Pièce d'or ; pour la zakât, un poids fixe : soixante-douze grains d'orge moyens." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Pour la zakât, combien de dirhams compte un dinar ?", choix: ["Douze", "Vingt", "Cela dépend du marché", "Dix"], bonne: 3, explication: "« لِأَنَّ كُلَّ دِينَارٍ يُقَابِلُ عَشَرَةَ دَرَاهِمَ » (al-Dardīr)." },
+      { q: "Mise en situation : quelqu'un a cent vingt dirhams et sept dinars. Que doit-il ?", choix: ["Une part sur deux cents", "Rien, le total fait cent quatre-vingt-dix", "Une part sur les dinars", "Une part sur les dirhams"], bonne: 1, explication: "Sept dinars comptent pour soixante-dix : cent vingt et soixante-dix font cent quatre-vingt-dix." },
+      { q: "Ses dinars sont très beaux et valent douze dirhams au marché. Est-ce que cela change le compte ?", choix: ["Oui, on compte douze", "Oui, on compte onze", "Non, on compte dix", "Oui, s'il les vend"], bonne: 2, explication: "« قِيمَتُهَا مِائَةُ دِرْهَمٍ فَلَا زَكَاةَ عَلَيْهِ » (al-Mudawwana, par al-Mawwāq), au sujet de cent dirhams et neuf dinars." },
+      { q: "Le total atteint le minimum. Sur quoi donne-t-on ?", choix: ["Sur l'or et sur l'argent", "Sur l'or seulement", "Sur l'argent seulement", "Sur le plus abondant"], bonne: 0, explication: "« وَيُخْرِجُ رُبْعَ عُشْرِ كُلِّ صِنْفٍ مِنْهَا » (al-Mudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "290, 292" },
+    alertes: [
+      "Texte : ʿUlaysh (21614/561) porte « تِسْعَةَ عَشَرَ دِينَارًا أَوْ عَشَرَةَ دَرَاهِمَ », « dix-neuf dinars ou dix dirhams » ; lecture proposée : « وَعَشَرَةَ », « et dix », car c'est la somme qui fait le minimum (n° 1620).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 455 (Shamela 21604, page 454) ; témoins : al-Kharashī et al-ʿAdawī (91/531) ; al-Mawwāq (21611/862) ; ʿUlaysh (21614/561) ; Ibn ʿArafa (16968/408)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-01c",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 1,
+    titre: "On donne un quarantième",
+    titre_ar: "رُبُعُ الْعُشْرِ",
+    objectif: "Savoir calculer la part à donner sur l'or et l'argent.",
+    matn: "رُبُعُ الْعُشْرِ",
+    regle_pratique: "On donne un quarantième de tout l'or et de tout l'argent que l'on possède, dès que l'on atteint le minimum : cinq dirhams sur deux cents, un demi-dinar sur vingt.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Khalīl dit « le quart du dixième ». Un dixième de deux cents, c'est vingt ; le quart de vingt, c'est cinq. Autrement dit : un quarantième, ou deux et demi pour cent. La part est plus faible que pour les récoltes. Elle porte sur tout, sans palier. Et si le surplus est si petit qu'on ne peut pas le couper en quarante ? Ibn Nājī conseille d'acheter avec lui quelque chose qui se partage, comme du grain, et d'en donner un quarantième. Un mot sur les pièces de cuivre, les فُلُوس (foulous). Mālik est clair : même si elles valent deux cents dirhams, elles ne sont pas soumises à la zakât. Mais celui qui en fait commerce les compte comme une marchandise (ʿUlaysh).",
+    aqwal: [
+      { auteur: "Al-Mudawwana (dans Mawāhib)", avis: "Pas de zakât sur des pièces de cuivre valant deux cents dirhams.", statut: "non_precise" },
+      { auteur: "Le cadi ʿAbd al-Wahhāb, at-Talqīn (dans Mawāhib)", avis: "On donne sur le surplus « autant que possible ». La plupart y voient une simple explication ; Ibn ʿArafa, un autre avis, qu'il refuse.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour les pièces de cuivre : « أَنَّهُ لَا زَكَاةَ فِي الْفُلُوسِ النُّحَاسِ وَهُوَ الْمَذْهَبُ » (al-Dardīr) ; pour la part : « وَهُوَ خَمْسَةُ دَرَاهِمَ وَنِصْفُ دِينَارٍ » (ʿUlaysh).",
+    tarjih_hattab: "Sur le surplus trop petit pour être partagé, il trouve claire l'explication d'Ibn Nājī : on donne tout ce qu'il est possible de donner, au besoin en achetant de quoi partager. Cela accorde les deux phrases.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Un homme possède trois cent soixante dirhams d'argent depuis un an. Un dixième fait trente-six, et le quart de trente-six fait neuf. Il donne neuf dirhams.",
+    erreurs_frequentes: [
+      "Donner un dixième, comme pour une récolte arrosée par la pluie.",
+      "Ne donner que sur ce qui dépasse le minimum."
+    ],
+    termes: [
+      { ar: "رُبُعُ الْعُشْرِ", translit: "roubouʿou l-ʿouchr", def: "Le quart du dixième, c'est-à-dire un quarantième : la part à donner sur l'or et l'argent." },
+      { ar: "فُلُوس", translit: "foulous", def: "Petites pièces de cuivre, distinctes des dinars d'or et des dirhams d'argent." }
+    ],
+    quiz: [
+      { q: "Quelle part donne-t-on sur l'or et l'argent ?", choix: ["Un dixième", "Un quarantième", "Un vingtième", "Un cinquième"], bonne: 1, explication: "« أَيْ وَالْوَاجِبُ رُبْعُ الْعُشْرِ فِي مِائَتَيْ دِرْهَمٍ » (al-Kharashī)." },
+      { q: "Mise en situation : quelqu'un possède quarante dinars d'or depuis un an. Que donne-t-il ?", choix: ["Quatre dinars", "Deux dinars", "Un demi-dinar", "Un dinar"], bonne: 3, explication: "Un quarantième de quarante : un dinar." },
+      { q: "Quelqu'un garde chez lui des pièces de cuivre valant trois cents dirhams. Que doit-il, d'après la Mudawwana ?", choix: ["Rien", "Un quarantième", "Un dixième", "La moitié d'un quarantième"], bonne: 0, explication: "« إذَا كَانَ عِنْدَهُ فُلُوسٌ فِيهَا مِائَتَا دِرْهَمٍ فَلَا زَكَاةَ عَلَيْهِ » (dans Mawāhib)." },
+      { q: "Et s'il fait commerce de ces pièces de cuivre ?", choix: ["Rien non plus", "Il donne un dixième", "Il les compte comme une marchandise", "Il doit les fondre"], bonne: 2, explication: "« زُكِّيَتْ زَكَاةَ عَرْضِ التِّجَارَةِ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "290-292" },
+    alertes: [
+      "Les textes jugent les pièces de cuivre de leur temps, quand l'or et l'argent servaient de monnaie. Ils ne parlent pas des billets ni des comptes d'aujourd'hui : on ne peut pas tirer de cette fiche une règle pour eux. Il faut interroger un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 455 (Shamela 21604, page 454) ; témoins : al-Kharashī et al-ʿAdawī (91/531–533) ; al-Mawwāq (21611/861–863) ; ʿUlaysh (21614/561)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-02",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 2,
+    titre: "Même si l'argent appartient à un enfant ou à un malade mental",
+    titre_ar: "وَإِنْ لِطِفْلٍ أَوْ مَجْنُونٍ",
+    objectif: "Savoir si l'argent d'un enfant est soumis à la zakât, et qui la donne.",
+    matn: "وَإِنْ لِطِفْلٍ أَوْ مَجْنُونٍ",
+    regle_pratique: "L'or et l'argent d'un enfant, ou d'une personne qui n'a pas sa raison, sont soumis à la zakât comme ceux de n'importe qui. C'est le tuteur qui la donne, en la prenant sur leurs biens.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si le tuteur ne l'a pas donnée, l'enfant devenu majeur la donne pour les années passées, une fois ses biens reçus (an-Nawādir, dans Mawāhib)."
+    },
+    explication: "Un enfant ne prie pas par obligation, il ne jeûne pas par obligation. Pourquoi son argent serait-il soumis à la zakât ? Parce que la zakât dépend de la richesse, et non de l'âge. Posséder le minimum pendant un an suffit à la rendre due. L'enfant, lui, n'est chargé de rien : l'ordre s'adresse à son tuteur. At-Tawḍīḥ rappelle une parole de ʿUmar : faites fructifier les biens des orphelins, pour que la zakât ne les ronge pas. Le tuteur n'y est pas obligé, mais c'est une bonne chose. Il fait bien de donner la zakât devant témoins et de dire pour qui il la donne. S'il ne l'a pas fait, on le croit, pourvu qu'il soit digne de confiance.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "La zakât est due sur les biens des enfants et des orphelins : argent, récoltes, bétail, marchandises. Ibn al-Qāsim y ajoute ceux qui n'ont pas leur raison.", statut: "non_precise" },
+      { auteur: "Avis déduit par al-Lakhmī (dans at-Tawḍīḥ et Mawāhib)", avis: "On pourrait discuter pour l'argent que personne ne fait fructifier. Ibn Bashīr et d'autres refusent cette déduction.", statut: "qawl" },
+      { auteur: "Abū Ḥanīfa (dans Mawāhib)", avis: "Pas de zakât sur l'argent de l'enfant.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَالْعِبْرَةُ بِمَذْهَبِ الْوَصِيِّ فِي الْوُجُوبِ وَعَدَمِهِ لَا بِمَذْهَبِ أَبِيهِ وَلَا بِمَذْهَبِ الطِّفْلِ » (al-Dardīr) : la zakât est due si le tuteur suit une école qui la rend obligatoire.",
+    tarjih_hattab: "Yūsuf ibn ʿUmar rapporte de Mālik que les petits n'ont pas de zakât sur leur argent. Al-Ḥaṭṭāb répond que l'on ne connaît pas cette parole de Mālik, et que tous les autres textes la démentent.",
+    tanbihat: [
+      "Le tuteur suit une école qui n'impose pas cette zakât, et ne la donne pas. L'enfant grandit et choisit une école qui l'impose : il la donne pour les années passées. S'il choisit une école qui ne l'impose pas, il ne doit rien (al-Dasūqī).",
+      "Un adulte qui dépense sans mesure et que l'on a placé sous tutelle doit aussi la zakât, de l'avis de tous (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Younes a neuf ans. À la mort de son père, il a reçu trente dinars d'or, que son oncle garde pour lui. Une année passe après la réception. L'oncle prend trois quarts de dinar sur cet or, un quarantième, et les donne aux pauvres devant sa femme et son frère, en disant : « C'est la zakât de Younes. »",
+    erreurs_frequentes: [
+      "Attendre la majorité de l'enfant en croyant que rien n'est dû avant.",
+      "Croire que le tuteur doit la payer de sa poche."
+    ],
+    termes: [
+      { ar: "وَلِيُّ الْيَتِيمِ", translit: "waliyyou l-yatîm", def: "Tuteur de l'orphelin : celui qui a la charge de l'enfant et de ses biens." }
+    ],
+    quiz: [
+      { q: "Pourquoi l'argent d'un enfant est-il soumis à la zakât ?", choix: ["L'enfant doit s'exercer", "Son père la devait déjà", "Il est toujours riche", "Elle dépend de la richesse, et non de l'âge"], bonne: 3, explication: "« أَنَّ الشَّارِعَ جَعَلَ مِلْكَ النِّصَابِ سَبَبًا فِي الزَّكَاةِ » (ʿUlaysh)." },
+      { q: "À qui s'adresse l'ordre de la donner ?", choix: ["À l'enfant", "Au maître d'école", "Au tuteur", "Aux voisins"], bonne: 2, explication: "« الْمُخَاطَبُ بِزَكَاةِ مَالِ الصَّبِيِّ وَالْمَجْنُونِ وَلِيُّهُمَا » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu deviens majeur et tu apprends que ton tuteur n'a jamais donné la zakât de ton or. Que fais-tu ?", choix: ["Rien, tu étais enfant", "Tu la donnes pour les années passées", "Tu commences une nouvelle année", "Tu donnes la moitié"], bonne: 1, explication: "« فَلْيُزَكِّ الْيَتِيمُ إذَا قَبَضَهُ لِمَاضِي السِّنِينَ » (an-Nawādir, dans Mawāhib)." },
+      { q: "Le tuteur dit avoir donné la zakât, mais sans témoins. Le croit-on ?", choix: ["Oui, s'il est digne de confiance", "Non, jamais", "Oui, s'il est riche", "Non, il doit la redonner"], bonne: 0, explication: "« فَإِنْ لَمْ يُشْهِدْ وَكَانَ مَأْمُونًا صُدِّقَ » (Ibn Ḥabīb, dans Mawāhib)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "292-294" },
+    alertes: [
+      "Al-Ḥaṭṭāb consacre une longue page au tuteur d'un pays où le juge suit l'école hanafite : craint-on que ce juge l'oblige à rembourser ? La fiche n'en garde que la règle générale.",
+      "Le tuteur qui avait emprunté l'argent de l'enfant : l'enfant ne donne que pour une seule année (an-Nawādir, dans Mawāhib).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 455 (Shamela 21604, page 454) ; témoins : al-Kharashī et al-ʿAdawī (91/532) ; al-Mawwāq (21611/863–864) ; ʿUlaysh (21614/561–562) ; at-Tawḍīḥ (14442/723)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-03",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 3,
+    titre: "Même si les pièces pèsent un peu moins que leur poids",
+    titre_ar: "أَوْ نَقَصَتْ",
+    objectif: "Savoir compter des pièces usées, un peu plus légères que leur poids normal.",
+    matn: "أَوْ نَقَصَتْ",
+    regle_pratique: "Des pièces d'or ou d'argent un peu trop légères comptent comme des pièces entières, à condition que tout le monde les accepte au même prix que les bonnes. Si l'écart est important, il faut atteindre le poids du minimum.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Des pièces nettement trop légères et refusées au prix des bonnes : rien n'est dû tant que leur poids réel n'atteint pas le minimum (al-Dardīr)."
+    },
+    explication: "À force de passer de main en main, une pièce s'use. Vingt dinars usés ne pèsent plus tout à fait vingt dinars. La zakât est-elle due ? Oui, dit Khalīl, si elles « circulent comme les pièces entières ». On regarde ce que l'on peut acheter avec. Une marchandise à vingt dinars neufs se vend-elle aussi pour vingt dinars usés ? Alors l'usure ne compte pas. Khalīl ne fixe pas de limite. Les commentateurs en posent une : l'écart doit être petit, un ou deux grains par pièce. C'est la position de Mālik, d'Ibn al-Qāsim et de Saḥnūn. Al-Ḥaṭṭāb note d'ailleurs que cela va de soi : une pièce qui a perdu beaucoup de son poids ne passe plus pour une bonne.",
+    aqwal: [
+      { auteur: "Mālik, Ibn al-Qāsim et Saḥnūn (par al-Dasūqī)", avis: "La zakât est due si l'écart est petit et que les pièces circulent comme les bonnes.", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb ; aussi dans le livre d'Ibn al-Mawwāz (par al-Mawwāq)", avis: "Elle est due dès que les pièces circulent comme les bonnes, que l'écart soit petit ou grand. Al-Lakhmī choisit cet avis, et Ibn al-Ḥājib le suit.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour un écart léger : « وَهُوَ الصَّوَابُ إذْ هُوَ قَوْلُ مَالِكٍ وَابْنِ الْقَاسِمِ وَسَحْنُونٍ » (al-Dasūqī).",
+    tarjih_hattab: "Il lit Khalīl de la même façon : un écart important et une circulation normale ne vont pas ensemble.",
+    tanbihat: [
+      "Moins de vingt pièces, mais plus lourdes, si bien que le poids y est : la zakât est due (al-Ḥaṭṭāb, al-Dasūqī).",
+      "Si toutes les pièces d'un pays deviennent plus légères, il n'y a plus de pièces entières pour comparer. On revient alors au poids (al-Mawwāq)."
+    ],
+    divergences: [
+      "Ce qu'est un petit écart : un ou deux grains, même si toutes les balances le montrent (ʿAbd al-Wahhāb, avis déclaré mashhûr dans ash-Shāmil) ; seulement si les balances ne sont pas d'accord entre elles (al-Abharī, Ibn al-Qaṣṣār)."
+    ],
+    exemple: "Un marchand d'autrefois a vingt dinars un peu usés : il manque un grain à chacun. Au marché, on les prend comme des neufs. Au bout d'un an, il donne un demi-dinar. Son voisin a vingt dinars rognés, qui ont perdu la moitié de leur poids et que l'on refuse. Il ne doit rien : il lui en faudrait quarante.",
+    erreurs_frequentes: [
+      "Se dispenser de la zakât pour quelques grains manquants.",
+      "Compter des pièces très abîmées comme si elles étaient entières."
+    ],
+    termes: [
+      { ar: "دِينَار", translit: "dînâr", def: "Pièce d'or ; pour la zakât, un poids fixe : soixante-douze grains d'orge moyens." }
+    ],
+    quiz: [
+      { q: "Que veut dire « elles circulent comme les pièces entières » ?", choix: ["Elles sont neuves", "Elles viennent du même pays", "On achète avec elles la même chose", "Elles brillent autant"], bonne: 2, explication: "« بِأَنْ يُشْتَرَى بِهَا مَا يُشْتَرَى بِالْكَامِلَةِ » (ʿUlaysh)." },
+      { q: "Quel écart de poids accepte-t-on, selon l'avis suivi ?", choix: ["Un petit écart", "N'importe quel écart", "La moitié", "Aucun"], bonne: 0, explication: "« نَقْصًا لَا يَحُطُّهَا عَنْ الرَّوَاجِ » (al-Dardīr), comme un grain ou deux." },
+      { q: "Quelqu'un a quinze pièces d'or lourdes, qui pèsent ensemble vingt dinars. Que doit-il ?", choix: ["Rien, il n'a pas vingt pièces", "Un demi-dinar", "Un dinar", "Quinze quarantièmes de dinar"], bonne: 1, explication: "Le poids y est : « وَالْوَزْنُ كَامِلٌ فَتَجِبُ الزَّكَاةُ فِيهَا » (al-Ḥaṭṭāb). Un quarantième de vingt fait un demi." },
+      { q: "Mise en situation : dans un récit ancien, un homme a deux cents dirhams dont on a rogné la moitié du poids. Les marchands n'en veulent plus. Doit-il la zakât ?", choix: ["Oui, il a deux cents pièces", "Oui, sur la moitié", "Oui, s'il est riche", "Non, le poids n'y est pas"], bonne: 3, explication: "« وَأَمَّا نَاقِصَةُ الْوَزْنِ فَلَا زَكَاةَ فِيهَا قَطْعًا » (al-Dardīr), quand elles ne circulent pas comme les bonnes." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "294" },
+    alertes: [
+      "Al-Ḥaṭṭāb (569/844) ouvre ce segment par « فَلَا خِلَافَ فِي سُقُوطِ الزَّكَاةِ », « on s'accorde à dire que rien n'est dû », juste après « elles circulent comme les pièces entières ». La suite de sa phrase, Khalīl et tous les témoins disent l'inverse ; lecture proposée : « فِي وُجُوبِ الزَّكَاةِ », « que la zakât est due » (n° 1621).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 455–456 (Shamela 21604, pages 454–455) ; témoins : al-Kharashī et al-ʿAdawī (91/532) ; al-Mawwāq (21611/864–865) ; ʿUlaysh (21614/562–563) ; Ibn ʿArafa (16968/406)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-04",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 4,
+    titre: "Même si le métal est de mauvaise qualité",
+    titre_ar: "أَوْ بِرَدَاءَةِ أَصْلٍ",
+    objectif: "Savoir compter un or ou un argent naturellement médiocre.",
+    matn: "أَوْ بِرَدَاءَةِ أَصْلٍ",
+    regle_pratique: "Un or ou un argent de mauvaise qualité, tel que la mine l'a donné et sans rien d'ajouté, compte pour tout son poids. La zakât est due, même s'il se vend moins cher qu'un bel or.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Toutes les mines ne donnent pas le même or. L'un est d'un beau jaune, l'autre est terne. On n'y a rien mêlé : c'est de l'or, simplement moins beau. Il compte donc pour ce qu'il pèse. Ibn ʿAbd al-Barr compare avec les dattes : une datte médiocre compte dans la récolte comme une belle. Khalīl semble demander en plus que ces pièces circulent comme les bonnes. Al-Dardīr l'écarte pour ce cas : la zakât est due dans tous les cas. La condition vise les pièces trop légères (fiche précédente) et les pièces mélangées (fiche suivante).",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (dans Mawāhib)", avis: "L'or ou l'argent dont seule la mine est mauvaise compte comme de l'or ou de l'argent pur.", statut: "non_precise" },
+      { auteur: "Al-Bājī (dans Mawāhib)", avis: "Si ce métal perd du poids quand on l'affine, il n'a pas trouvé de texte. Son avis : une petite perte ne compte pas, si le métal circule comme le pur ; sinon, on ne compte que le pur.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَأَمَّا رَدِيئَةُ الْمَعْدِنِ الْكَامِلَةِ وَزْنًا فَالزَّكَاةُ فِيهَا قَطْعًا وَإِنْ لَمْ تَرُجْ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Le métal qui perd du poids quand on l'affine : al-Ḥaṭṭāb et al-Kharashī suivent al-Bājī et lui appliquent la condition de circulation ; al-Dardīr et al-Dasūqī répondent qu'un métal naturel, sans ajout, ne peut rien perdre de cette façon.",
+      "Un métal si mauvais qu'on ne le tient plus pour de l'or ou de l'argent : pas de zakât (ʿUlaysh)."
+    ],
+    exemple: "Un orfèvre d'autrefois garde deux cents dirhams d'un argent terne, sorti tel quel d'une mine pauvre. Il se vend un peu moins cher que l'argent fin. Un an passe : il donne cinq dirhams de cet argent.",
+    erreurs_frequentes: [
+      "Compter la valeur de vente au lieu du poids.",
+      "Confondre un métal naturellement médiocre et un métal que l'on a mélangé."
+    ],
+    termes: [
+      { ar: "مَعْدِن", translit: "maʿdin", def: "Gisement, mine ; par extension, le minéral resté dans son gisement." }
+    ],
+    quiz: [
+      { q: "Ton argent vient d'une mine médiocre, sans aucun ajout. Que comptes-tu ?", choix: ["Rien", "Tout son poids", "La moitié", "Son prix de vente"], bonne: 1, explication: "« فَالزَّكَاةُ فِيهَا قَطْعًا وَإِنْ لَمْ تَرُجْ » (al-Dardīr)." },
+      { q: "À quoi Ibn ʿAbd al-Barr compare-t-il cet or ?", choix: ["À du cuivre", "À des bijoux", "À des dattes médiocres", "À une dette"], bonne: 2, explication: "« كَمَا أَنَّ رَدِيءَ التَّمْرِ وَرَفِيعَهُ سَوَاءٌ » (Ibn ʿAbd al-Barr, par al-Mawwāq)." },
+      { q: "Pourquoi al-Dardīr refuse-t-il d'en compter seulement « la part pure » ?", choix: ["C'est trop long", "Le feu l'abîme", "Le prix baisserait", "Il n'y a rien de mêlé à retirer"], bonne: 3, explication: "« إذْ لَيْسَ فِيهَا دَخِيلٌ حَتَّى تَخْلُصَ مِنْهُ » (al-Dardīr)." },
+      { q: "Mise en situation : un homme a vingt dinars d'un or terne, qui pèsent bien leur poids. On les échange contre dix-huit dinars d'un bel or. Que doit-il ?", choix: ["Un demi-dinar de cet or", "Rien, il n'a que dix-huit dinars", "Dix-huit quarantièmes", "Un dinar"], bonne: 0, explication: "On regarde le poids : vingt dinars, dont un quarantième fait un demi." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "294" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 456 (Shamela 21604, page 455) ; témoins : al-Kharashī et al-ʿAdawī (91/532) ; al-Mawwāq (21611/865) ; ʿUlaysh (21614/562–563) ; Ibn ʿArafa (16968/408)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-05",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 5,
+    titre: "Même si un autre métal y est mêlé, quand les pièces circulent comme les bonnes",
+    titre_ar: "أَوْ إضَافَةٍ وَرَاجَتْ كَكَامِلَةٍ",
+    objectif: "Savoir compter des pièces où l'on a ajouté du cuivre.",
+    matn: "أَوْ إضَافَةٍ وَرَاجَتْ كَكَامِلَةٍ",
+    regle_pratique: "Des pièces d'or ou d'argent mêlées d'un peu de cuivre comptent pour tout leur poids, si on les accepte partout au même prix que des pièces pures.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "L'argent pur est trop mou pour faire une bonne pièce. En le frappant, on y ajoute souvent un peu de cuivre. Parfois aussi, on en ajoute pour tromper. La pièce est alors مَغْشُوش (maghchoûch), mélangée. Faut-il retirer le cuivre du compte ? On pose la même question que pour les pièces légères : au marché, passe-t-elle comme une pure ? Si oui, on n'entre pas dans ce détail, et la pièce compte en entier. Al-Bājī dit la même chose de ce que l'on ajoute par nécessité, pour pouvoir la frapper. Ibn Rushd est plus strict : pour lui, on ne compte jamais que le métal pur.",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "Ce qu'on ajoute par nécessité pour frapper la pièce compte comme du pur ; au-delà, on ne compte que le pur. Le cadi ʿAbd al-Wahhāb donne une mesure : un soixantième, environ.", statut: "qawl" },
+      { auteur: "Ibn al-Fakhkhār (par Ibn ʿArafa)", avis: "Si l'ajout est plus petit que le métal pur, toute la pièce compte comme pure.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Le plus juste est de ne compter que le métal pur.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَمِنْ الْمُضَافَةِ فِي التَّعَامُلِ (كَكَامِلَةٍ) فَتَجِبُ الزَّكَاةُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "« Circuler comme » veut dire : ce que l'on achète avec vingt pièces pures, on l'achète aussi avec vingt pièces mélangées. S'il en faut vingt et une, elles ne circulent pas comme les pures (al-Dasūqī, al-ʿAdawī)."
+    ],
+    divergences: [],
+    exemple: "Dans une ville d'autrefois, l'atelier du sultan met un peu de cuivre dans tous ses dirhams. Personne ne fait la différence. Un habitant en possède deux cents depuis un an. Il donne cinq dirhams, sans chercher combien de cuivre ils contiennent.",
+    erreurs_frequentes: [
+      "Faire affiner ses pièces alors que tout le monde les prend comme des pures.",
+      "Compter comme pures des pièces que les marchands prennent à prix réduit."
+    ],
+    termes: [
+      { ar: "مَغْشُوش", translit: "maghchoûch", def: "Mélangé : or ou argent auquel on a ajouté un autre métal, comme le cuivre." }
+    ],
+    quiz: [
+      { q: "Des dirhams contiennent un peu de cuivre, mais on les accepte comme des purs. Que comptes-tu ?", choix: ["Rien", "Seulement l'argent", "Tout leur poids", "La moitié"], bonne: 2, explication: "« وَرَاجَتْ كَكَامِلَةٍ » (Khalīl) : ils circulent comme les bons." },
+      { q: "Comment savoir si une pièce « circule comme une pure » ?", choix: ["En la pesant", "En voyant si elle achète la même chose", "En la goûtant", "En lisant sa date"], bonne: 1, explication: "« بِأَنْ يُشْتَرَى بِالْمُضَافَةِ مَا يُشْتَرَى بِالْخَالِصَةِ » (ʿUlaysh)." },
+      { q: "Que pense Ibn Rushd ?", choix: ["On ne compte que le métal pur", "On compte tout, toujours", "On compte le cuivre seulement", "On ne donne rien"], bonne: 0, explication: "« أَنَّهُ لَا يُرَاعَى إلَّا الْخَالِصُ » (Ibn Rushd, par al-Mawwāq). Khalīl suit l'autre avis." },
+      { q: "Mise en situation : pour un sac de blé, un marchand demande dix dirhams purs, ou onze dirhams mélangés. Ces derniers circulent-ils comme les purs ?", choix: ["Oui, il les accepte", "Oui, à un dirham près", "Oui, si l'on insiste", "Non, il en faut davantage"], bonne: 3, explication: "« وَلَيْسَ الْمُرَادُ أَنَّ كُلًّا يُشْتَرَى بِهِ السِّلْعَةُ وَإِنْ اخْتَلَفَ الصَّرْفُ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "294" },
+    alertes: [
+      "« L'argent pur est trop mou » est une explication de notre part ; al-Bājī parle seulement d'une « nécessité de la frappe ». « Un soixantième » : le texte dit « un dâniq pour dix », et nous comptons le dâniq pour un sixième de dirham.",
+      "Texte : al-Mawwāq (21611/865), citant Ibn Rushd, porte « مَشُوبَيْنِ بِنَجَاسَةٍ », « mêlés d'une impureté » ; lecture proposée : « بِنُحَاسٍ », « de cuivre », comme al-Lakhmī le dit aussitôt après (n° 1622).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 456 (Shamela 21604, page 455) ; témoins : al-Kharashī et al-ʿAdawī (91/532) ; al-Mawwāq (21611/865) ; ʿUlaysh (21614/562) ; Ibn ʿArafa (16968/408)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-06",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 6,
+    titre: "Sinon, on ne compte que l'or ou l'argent pur",
+    titre_ar: "وَإِلَّا حُسِبَ الْخَالِصُ",
+    objectif: "Savoir calculer sur des pièces mélangées que l'on n'accepte pas comme des pures.",
+    matn: "وَإِلَّا حُسِبَ الْخَالِصُ",
+    regle_pratique: "Si des pièces mélangées valent moins que des pures au marché, on calcule combien elles contiennent d'or ou d'argent. La zakât est due seulement si ce métal pur atteint le minimum.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si le métal pur n'atteint pas le minimum, rien n'est dû (al-Dardīr)."
+    },
+    explication: "C'est l'autre moitié de la règle précédente. Les marchands ne s'y trompent pas : ces pièces contiennent trop de cuivre, et ils les prennent à prix réduit. On fait alors comme si on les avait fondues et purifiées. Combien resterait-il d'argent ? C'est ce poids-là que l'on compare au minimum. Pas besoin de les fondre pour de bon, il suffit de calculer. Et le cuivre qu'elles contiennent ? Il est traité comme un objet quelconque : rien n'est dû si on le garde, mais il entre dans le compte si on en fait commerce (ʿUlaysh). Cette règle ne vaut que pour les pièces mélangées. Pour les pièces trop légères, il n'y a rien à purifier : on attend d'avoir le poids (fiche 03).",
+    aqwal: [
+      { auteur: "Al-Lakhmī (dans Mawāhib)", avis: "On regarde le poids de l'argent, et la valeur du cuivre qui s'y trouve.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « عَلَى تَقْدِيرِ التَّصْفِيَةِ فِي الْمُضَافَةِ فَإِنْ بَلَغَ نِصَابًا زُكِّيَ وَإِلَّا فَلَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Comment compter le cuivre quand on fait commerce ? Le commerçant qui vend et achète sans cesse l'estime chaque année ; celui qui attend une hausse donne la zakât quand il vend (al-Ḥaṭṭāb). Ces deux façons seront expliquées avec les marchandises."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb et al-Kharashī appliquent aussi ce calcul au métal médiocre qui perd du poids quand on l'affine ; al-Dardīr le réserve aux pièces mélangées (voir la fiche 04)."
+    ],
+    exemple: "Un homme d'autrefois possède trois cents dirhams, dont un tiers du poids est du cuivre. On les accepte mal. Il calcule l'argent pur : deux cents. Le minimum est atteint, et il donne cinq dirhams d'argent pur. Avec deux cent quarante de ces pièces, il aurait eu cent soixante d'argent, et n'aurait rien dû.",
+    erreurs_frequentes: [
+      "Compter le poids total de pièces que les marchands refusent au prix des pures.",
+      "Croire que l'on ne doit rien dès que l'or ou l'argent est mélangé."
+    ],
+    termes: [
+      { ar: "مَغْشُوش", translit: "maghchoûch", def: "Mélangé : or ou argent auquel on a ajouté un autre métal, comme le cuivre." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Des pièces mélangées sont prises à prix réduit. Que compare-t-on au minimum ?", choix: ["Le métal pur qu'elles contiennent", "Leur nombre", "Leur poids total", "Le poids du cuivre"], bonne: 0, explication: "« وَإِلَّا حُسِبَ الْخَالِصُ » (Khalīl)." },
+      { q: "Mise en situation : tu as deux cent cinquante dirhams anciens, à moitié en cuivre, que personne ne prend au prix des purs. Que dois-tu ?", choix: ["Une part sur deux cent cinquante", "Une part sur cent vingt-cinq", "Une part sur deux cents", "Rien"], bonne: 3, explication: "L'argent pur fait cent vingt-cinq dirhams, moins de deux cents : rien n'est dû." },
+      { q: "Faut-il fondre les pièces pour connaître leur part d'argent ?", choix: ["Oui, toujours", "Oui, devant un juge", "Non, un calcul suffit", "Oui, chaque année"], bonne: 2, explication: "« عَلَى فَرْضِ تَصْفِيَتِهَا » (ʿUlaysh) : on fait comme si elles étaient purifiées." },
+      { q: "Et le cuivre de ces pièces, si l'on ne fait que les garder ?", choix: ["Il compte comme de l'argent", "Il n'est pas soumis à la zakât", "On en donne un dixième", "On le donne aux pauvres"], bonne: 1, explication: "« وَحُكْمُ النُّحَاسِ الَّذِي فِيهَا حُكْمُ الْعَرْضِ » (ʿUlaysh) : comme un objet que l'on garde pour soi." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "294-295" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 456 (Shamela 21604, page 455) ; témoins : al-Kharashī et al-ʿAdawī (91/532) ; al-Mawwāq (21611/865) ; ʿUlaysh (21614/563) ; Ibn ʿArafa (16968/408)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-272 */
 ]);
