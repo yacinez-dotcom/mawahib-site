@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 2 — v1.3
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 2 — v1.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-01 (la zakât du bétail).
@@ -13,7 +13,8 @@
           et al-ʿAdawī (91/513–515), al-Mawwāq (21611/826–831), ʿUlaysh (21614/539–542), at-Tawḍīḥ (14442/801–809), Ibn ʿArafa (16968/465–467).
    v1.3 : unité 263 — zak-01-01-42 à -47, le collecteur, son départ et son passage (Mawāhib, t. 2, p. 269–273 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 443–444) (2026-12-25) ; n° 1553 à 1562 ; témoins : al-Kharashī et al-ʿAdawī (91/515–518),
-          al-Mawwāq (21611/831–834), ʿUlaysh (21614/542–545), at-Tawḍīḥ (14442/810–814), Ibn ʿArafa (16968/470–475). */
+          al-Mawwāq (21611/831–834), ʿUlaysh (21614/542–545), at-Tawḍīḥ (14442/810–814), Ibn ʿArafa (16968/470–475).
+   v1.4 : unité 264 (audit de fin de faṣl) — n° 1509 et 1510 signalés dans les fiches 42 et 44 (2026-12-25). */
 App.data.ajouterFiches([
   /* Unité 260 — zak-01-01-24 à -29b : les troupeaux échangés, vendus ou rendus */
   {
@@ -1187,6 +1188,7 @@ App.data.ajouterFiches([
     alertes: [
       "Al-Kharashī hésite sur le moment du départ : obligatoire ou recommandé ; al-Dasūqī et ʿUlaysh tranchent pour le second.",
       "Texte : Mawāhib (569/821) porte « أَنَّهُ عَيْنُ مَالِهِ », à propos du serment ; lecture proposée d'après le sens : « غَيَّبَ مَالَهُ », « il a caché ses biens » (n° 1553).",
+      "Le matn imprimé par ʿUlaysh (21614/542) porte « بِجَذْبِ » ; lire « بِجَدْبٍ », « par sécheresse » ; al-Dardīr précise que la lettre est un dâl sans point (n° 1509).",
       "Texte : ʿUlaysh (21614/543) porte « بَشَمْسَ » ; lire « بَشَنْسَ », un mois du calendrier copte, comme Mawāhib et al-Dardīr (n° 1554).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 443 (Shamela 21604, page 442) ; témoins : al-Kharashī et al-ʿAdawī (91/515–516) ; al-Mawwāq (21611/831) ; ʿUlaysh (21614/542–543) ; Ibn ʿArafa (16968/475)."
     ],
@@ -1336,7 +1338,7 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "271-272" },
     alertes: [
-      "Le « ص » de Mawāhib porte « وَلَا تَبْدَأُ », l'édition d'al-Dardīr « وَلَا تُبْدَأُ » ; le texte retenu, « وَلَا تُبَدَّأُ », suit la vocalisation donnée en toutes lettres par ʿUlaysh.",
+      "Le « ص » de Mawāhib porte « وَلَا تَبْدَأُ », l'édition d'al-Dardīr « وَلَا تُبْدَأُ » ; le texte retenu, « وَلَا تُبَدَّأُ », suit la vocalisation donnée en toutes lettres par ʿUlaysh. Le matn imprimé par ʿUlaysh (21614/544) porte aussi « إنْ أَوْصَى بِهِمَا » ; lire « بِهَا », comme son commentaire (n° 1510).",
       "Texte : Mawāhib (569/822) porte « كَأَنْ يَعْتَقِدَ أَنَّهَا لَا تَلْزَمُهُ » ; lecture proposée : « كَانَ يَعْتَقِدُ », « il pensait ne pas la devoir » : c'est la réserve qu'al-Dasūqī donne d'après al-Ḥaṭṭāb (n° 1558).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 444 (Shamela 21604, page 443) ; témoins : al-Kharashī et al-ʿAdawī (91/517) ; al-Mawwāq (21611/833–834) ; ʿUlaysh (21614/543–544) ; at-Tawḍīḥ (14442/810)."
     ],
