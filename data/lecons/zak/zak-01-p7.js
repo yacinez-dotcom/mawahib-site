@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 7 — v1.1
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 7 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-05 (les marchandises, l'argent confié, les biens légués, l'effet des dettes).
@@ -7,7 +7,10 @@
           (91/550–551), al-Mawwāq (21611/901–905), ʿUlaysh (21614/582–583).
    v1.1 : unité 286 — zak-01-05-10 à -12, le prêt, la date annuelle, le changement d'intention, les outils (Mawāhib, t. 2,
           p. 323–325 ; al-Dardīr / al-Dasūqī, t. 1, p. 475–477) (2026-12-26) ; n° 1687 à 1692 ; témoins : al-Kharashī et al-ʿAdawī
-          (91/551–553), al-Mawwāq (21611/905–907), ʿUlaysh (21614/583–586). */
+          (91/551–553), al-Mawwāq (21611/905–907), ʿUlaysh (21614/583–586).
+   v1.2 : unité 287 — zak-01-05-13 à -18, l'argent confié à un commerçant (Mawāhib, t. 2, p. 325–327 ; al-Dardīr / al-Dasūqī,
+          t. 1, p. 477–479) (2026-12-26) ; n° 1693 à 1702 ; témoins : al-Kharashī et al-ʿAdawī (91/553–555), al-Mawwāq
+          (21611/907–910), ʿUlaysh (21614/586–590). */
 App.data.ajouterFiches([
   /* Unité 285 — zak-01-05-05b à -09b : l'objet détruit, les deux marchands, les dettes des clients, le stock */
   {
@@ -758,6 +761,361 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 477 (Shamela 21604, page 476) ; témoins : al-Kharashī et al-ʿAdawī (91/553) ; al-Mawwāq (21611/907) ; ʿUlaysh (21614/586)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-286 */
+  /* Unité 287 — zak-01-05-13 à -18 : l'argent confié à un commerçant, ce que donne le propriétaire */
+  {
+    id: "zak-01-05-13",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 13,
+    titre: "L'argent confié à un commerçant contre une part du gain : selon Khalīl, son propriétaire donne la zakât chaque année, sur ses autres biens",
+    titre_ar: "وَالْقِرَاضُ الْحَاضِرُ يُزَكِّيهِ رَبُّهُ إنْ أَدَارَا أَوْ الْعَامِلُ مِنْ غَيْرِهِ",
+    objectif: "Savoir qui donne la zakât sur l'argent confié à un commerçant, et quand.",
+    matn: "وَالْقِرَاضُ الْحَاضِرُ يُزَكِّيهِ رَبُّهُ إنْ أَدَارَا أَوْ الْعَامِلُ مِنْ غَيْرِهِ",
+    regle_pratique: "Tu confies ton argent à un commerçant qui vend au fil des jours, et vous partagez le gain. Tu dois la zakât sur ta mise et sur ta part du gain. Selon l'avis retenu, tu la donnes quand vous faites vos comptes et que vous vous séparez, pour chaque année passée.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Ce contrat s'appelle قِرَاض (qirâd). L'un apporte l'argent, l'autre son travail, et ils se partagent le gain. Al-Ḥaṭṭāb explique le mot : le propriétaire « coupe » un morceau de son bien et le remet à l'autre. Mais ce morceau lui appartient toujours. C'est donc lui qui en doit la zakât. Quand ? Khalīl dit : chaque année, comme pour une boutique, et en payant avec ses autres biens, pour ne pas entamer la mise. Al-Dasūqī signale pourtant que ce n'est pas l'avis retenu. Tant que les comptes ne sont pas faits, on ne sait pas ce que l'on touchera. On attend donc la séparation. Ce jour-là, on donne pour toutes les années, une par une, comme l'expliquent les fiches 14 à 15b.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim et Saḥnūn ; Ibn Rushd ne cite que cet avis", avis: "On ne donne rien avant la séparation ; on donne alors pour toutes les années passées.", statut: "rajih" },
+      { auteur: "Ibn Yūnus ; Ibn Ḥabīb, selon al-Lakhmī ; suivi par Khalīl", avis: "Le propriétaire donne chaque année, avant la séparation.", statut: "qawl" },
+      { auteur: "Avis rapporté par Ibn Bashīr et Ibn Shās", avis: "On donne après la séparation, pour une seule année.", statut: "qawl" }
+    ],
+    muatamad: "Différent de Khalīl : « وَالثَّانِي وَهُوَ الْمُعْتَمَدُ أَنَّهُ لَا يُزَكَّى إلَّا بَعْدَ الْمُفَاصَلَةِ وَيُزَكَّى حِينَئِذٍ لِلسِّنِينَ الْمَاضِيَةِ كُلِّهَا » (al-Dasūqī). Al-Dardīr explique l'avis de Khalīl sans l'écarter.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "D'après la lettre de Khalīl, le propriétaire donnerait sur tout l'argent. D'après Ibn Yūnus, seulement sur sa mise et sa part du gain (al-Ḥaṭṭāb) ; al-Dardīr l'explique ainsi.",
+      "Ibn Yūnus prévient : celui qui repousse la zakât en attendant les comptes, et dont l'argent se perd, la doit pour chaque année (al-Ḥaṭṭāb). Cela suit son propre avis, où l'on paie chaque année."
+    ],
+    divergences: [
+      "Payer avec ses autres biens, n'est-ce pas ajouter à la mise, ce qui est défendu ? Ibn Yūnus répond que l'ajout défendu est celui que le commerçant reçoit et fait fructifier. Ici, il ne reçoit rien (al-Dasūqī).",
+      "At-Tawḍīḥ dit que l'avis de Khalīl est le sens apparent de l'école ; ar-Rammāṣī s'en étonne, puisque Ibn Rushd ne le cite même pas (al-Dasūqī)."
+    ],
+    exemple: "Idris confie cent dinars à Samir, qui tient une boutique dans la même ville. Ils partageront le gain par moitié. Deux ans plus tard, ils font leurs comptes et se séparent. La mise et la part d'Idris valaient cent dix dinars la première année, cent vingt la seconde. Il donne alors la zakât pour ces deux années.",
+    erreurs_frequentes: [
+      "Croire que le commerçant doit la zakât sur l'argent qu'on lui a confié.",
+      "Oublier les années passées, une fois les comptes faits.",
+      "Retirer la zakât de l'argent confié sans l'accord du commerçant."
+    ],
+    termes: [
+      { ar: "قِرَاض", translit: "qirâd", def: "Contrat où l'un confie son argent à un commerçant, et où ils se partagent le gain." },
+      { ar: "مُفَاصَلَة", translit: "moufâsala", def: "Séparation des deux associés, une fois les comptes faits." }
+    ],
+    quiz: [
+      { q: "Tu confies cent dinars à un commerçant. Qui doit la zakât sur cette mise ?", choix: ["Toi", "Le commerçant", "Ses clients", "Personne"], bonne: 0, explication: "« يُزَكِّيهِ رَبُّهُ » (Khalīl) : le propriétaire de l'argent." },
+      { q: "Selon l'avis retenu, quand la donnes-tu ?", choix: ["Le jour où tu confies l'argent", "Chaque mois", "Quand vous faites vos comptes et vous séparez", "Jamais"], bonne: 2, explication: "« أَنَّهُ لَا يُزَكَّى إلَّا بَعْدَ الْمُفَاصَلَةِ » (al-Dasūqī)." },
+      { q: "Khalīl fait payer le propriétaire « avec autre chose ». Pourquoi ?", choix: ["Pour payer davantage", "Pour ne pas entamer l'argent confié", "Parce que le commerçant est pauvre", "Parce que l'or est interdit"], bonne: 1, explication: "« لِئَلَّا يَنْقُصَ الْقِرَاضُ » (al-Dardīr)." },
+      { q: "Mise en situation : tu avais confié ton argent à une boutiquière. Vous vous séparez après trois ans. Pour combien d'années donnes-tu, selon l'avis retenu ?", choix: ["Aucune", "Une", "Deux", "Trois"], bonne: 3, explication: "« لِلسِّنِينَ الْمَاضِيَةِ كُلِّهَا » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "325" },
+    alertes: [
+      "La règle pratique suit le muʿtamad donné par al-Dasūqī, et non la lettre de Khalīl.",
+      "Le « ص » de Mawāhib, al-Mawwāq, ʿUlaysh et le Mukhtaṣar seul portent « إنْ أَدَارَ », le propriétaire seul ; al-Dardīr et al-Kharashī, « إنْ أَدَارَا », tous les deux (n° 1659). Al-Ḥaṭṭāb et ʿUlaysh l'expliquent eux aussi par « tous les deux ».",
+      "Texte : ʿUlaysh (21614/587) porte « كَالْغَالِبِ », « comme le plus souvent » ; lire « كَالْغَائِبِ », « comme l'argent au loin » (n° 1697). Plus loin, « قَوْلِ ابْنِ الْقَاسِمِ سَحْنُونٌ » : il manque « avec », comme chez al-Dasūqī (n° 1698).",
+      "Texte : al-Mawwāq (21611/908) porte « لَا يُزَكِّي الْعَالَمُ حِصَّتَهُ », « le savant » ; lire « الْعَامِلُ », « le commerçant » (n° 1696).",
+      "Les textes ne parlent ni des banques, ni des fonds, ni des actions d'aujourd'hui : on ne peut pas tirer de cette fiche une règle pour eux.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 477–478 (Shamela 21604, pages 476–477) ; témoins : al-Kharashī et al-ʿAdawī (91/553) ; al-Mawwāq (21611/907–908) ; ʿUlaysh (21614/586–587)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-14",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 14,
+    titre: "Si cet argent est au loin, il attend, puis donne d'abord pour l'année du retour",
+    titre_ar: "وَصَبَرَ إنْ غَابَ فَيُزَكِّي لِسَنَةِ الْفَصْلِ مَا فِيهَا",
+    objectif: "Savoir quoi faire quand l'argent confié est parti au loin, sans nouvelles.",
+    matn: "وَصَبَرَ إنْ غَابَ فَيُزَكِّي لِسَنَةِ الْفَصْلِ مَا فِيهَا",
+    regle_pratique: "Ton argent est au loin avec le commerçant, et tu ne sais pas ce qu'il devient. Tu attends, même des années. Quand il revient, ou que tu en as des nouvelles sûres, tu donnes d'abord la zakât sur ce qu'il y a cette année-là, puis pour les années d'avant.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'argent s'est perdu avant de revenir, aucune zakât n'est due dessus."
+    },
+    explication: "Un commerçant part en voyage avec ton argent. Est-il encore là ? A-t-il doublé, ou coulé avec le bateau ? Tu l'ignores. On ne te demande pas de payer sur une supposition. Le commerçant ne paie pas non plus à ta place. Tu as peut-être des dettes qui te dispensent, ou tu es peut-être mort sans qu'il le sache. Il ne peut le faire que si tu le lui as demandé, ou si l'autorité l'y oblige. Cela te sera alors compté. Au retour, on règle tout. Khalīl parle de « l'année de la séparation », mais les commentateurs précisent : c'est l'année où l'argent est revenu, même si votre contrat continue. On commence par elle, car c'est la seule que tu vois de tes yeux.",
+    aqwal: [
+      { auteur: "Mālik (Ibn al-Qāsim, al-Wāḍiḥa et al-Lakhmī, par Ibn ʿArafa)", avis: "Si le commerçant est loin, le propriétaire ne donne rien avant de savoir ou de voir l'argent revenir. Si tout est perdu, rien n'est dû.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Le commerçant peut payer si le propriétaire l'en charge, ou si on l'y oblige ; on le retire de la mise.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « (وَصَبَرَ) رَبُّهُ بِزَكَاتِهِ وَلَوْ سِنِينَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Kāfī interdit au commerçant de donner la zakât en l'absence du propriétaire, à cause d'une dette ou d'un décès possibles (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Par quelle année commencer ? Al-Dardīr commence par celle du retour. Ar-Rammāṣī répond qu'Ibn Rushd et d'autres commencent par la première. Pour al-Dasūqī, le résultat est le même ; ʿUlaysh montre un cas où il change : quand la somme a augmenté chaque année.",
+      "Et si le propriétaire paie sans attendre ? Al-Dasūqī pense que cela compte. S'il a donné trop peu, il complète. S'il a donné trop, il peut reprendre le surplus au pauvre, si celui-ci l'a encore ; al-ʿAdawī rapporte l'avis contraire."
+    ],
+    exemple: "Khalid confie son argent à un marchand qui part outre-mer. Pendant trois ans, aucune lettre. Khalid ne donne rien sur cet argent. Le marchand revient : la mise de Khalid et sa part du gain font quatre-vingts dinars. Khalid donne deux dinars pour cette année. Puis il regarde les deux années précédentes.",
+    erreurs_frequentes: [
+      "Payer chaque année sur une somme que l'on imagine.",
+      "Croire que l'on ne doit rien pour les années d'absence.",
+      "Pour le commerçant : donner la zakât du propriétaire sans son accord."
+    ],
+    termes: [
+      { ar: "قِرَاض", translit: "qirâd", def: "Contrat où l'un confie son argent à un commerçant, et où ils se partagent le gain." }
+    ],
+    quiz: [
+      { q: "Tu n'as aucune nouvelle de ton argent confié. Que fais-tu à ta date ?", choix: ["Tu donnes sur la mise", "Tu attends", "Tu donnes le double", "Tu reprends ta parole"], bonne: 1, explication: "« فَإِنَّ رَبَّهُ يَصْبِرُ إلَى أَنْ يَرْجِعَ إلَيْهِ مَالُهُ، أَوْ يَعْلَمَ أَمْرَهُ » (al-Kharashī)." },
+      { q: "Que signifie ici « l'année de la séparation » ?", choix: ["L'année du contrat", "L'année du départ", "L'année d'un divorce", "L'année où l'argent revient"], bonne: 3, explication: "« أَيْ عَنْ سَنَةِ الْحُضُورِ وَلَوْ لَمْ يَحْصُلْ مُفَاصَلَةٌ » (al-Dardīr)." },
+      { q: "Pourquoi le commerçant ne paie-t-il pas à ta place ?", choix: ["Tu as peut-être des dettes, ou tu es peut-être mort", "Il est trop pauvre", "Il n'est pas musulman", "Il gagne trop peu"], bonne: 0, explication: "« لِاحْتِمَالِ دَيْنِ رَبِّهِ، أَوْ مَوْتِهِ » (al-Kharashī)." },
+      { q: "Mise en situation : après quatre ans sans nouvelles, tu apprends que le bateau a coulé avec tout ton argent confié. Que dois-tu dessus ?", choix: ["Quatre ans de zakât", "Un an de zakât", "Rien", "La moitié de la mise"], bonne: 2, explication: "« فَإِنْ تَلِفَ فَلَا زَكَاةَ » (Ibn ʿArafa, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "325" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « وَصَبَرَ إنْ غَابَ ».",
+      "Al-Mawwāq et le Mukhtaṣar seul portent « الْفَضْلِ », « le surplus », au lieu de « الْفَصْلِ », « la séparation » (n° 1660).",
+      "« La seule que tu vois de tes yeux » est une explication de notre part.",
+      "Le commerçant vend ici au fil des jours ; s'il attend la hausse, voir la fiche 16.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 478 (Shamela 21604, page 477) ; témoins : al-Kharashī et al-ʿAdawī (91/553–554) ; al-Mawwāq (21611/908–909) ; ʿUlaysh (21614/587–588)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-15",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 15,
+    titre: "Pour les années d'avant : ce qui dépassait ne compte pas ; ce qui était moindre compte tel quel",
+    titre_ar: "وَسَقَطَ مَا زَادَ قَبْلَهَا وَإِنْ نَقَصَ فَلِكُلٍّ مَا فِيهَا",
+    objectif: "Calculer la zakât des années où l'argent confié était au loin.",
+    matn: "وَسَقَطَ مَا زَادَ قَبْلَهَا وَإِنْ نَقَصَ فَلِكُلٍّ مَا فِيهَا",
+    regle_pratique: "Ton argent revient après plusieurs années. S'il y avait plus les années d'avant, tu ne comptes pas ce surplus : tu prends la somme d'aujourd'hui, moins la zakât que tu viens de donner. S'il y avait moins, tu prends pour chaque année ce qu'il y avait.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si la zakât d'une année fait descendre la somme sous le minimum, on ne doit plus rien pour les autres."
+    },
+    explication: "Deux cas simples. Premier cas : la somme a fondu. Elle valait soixante dinars au loin, il en revient quarante. Les vingt autres, tu ne les as jamais touchés, et tu n'en as pas profité. On ne te fait rien payer dessus. Tu donnes donc sur quarante, puis, pour l'année d'avant, sur ce qui reste une fois la première zakât retirée. Second cas : la somme a grandi. Elle valait vingt-cinq, puis trente, et il revient quarante. Chaque année compte pour ce qu'elle était. On ne te fait pas payer, pour le passé, sur un gain qui n'existait pas encore. Dans les deux cas, on retient ce qui te charge le moins.",
+    aqwal: [
+      { auteur: "Saḥnūn (par al-Mawwāq)", avis: "Cent, puis deux cents, puis trois cents : on donne sur ce qu'il y avait chaque année. S'il ne revient que cent, on donne sur cent pour chaque année. On retire toujours ce que la zakât a pris.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « (وَسَقَطَ مَا زَادَ قَبْلَهَا) لِأَنَّهُ لَمْ يَصِلْ لَهُ وَلَمْ يَنْتَفِعْ بِهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On tient compte de ce que la zakât retire à la somme, dans tous ces cas, comme le disent al-Lakhmī et Ibn Yūnus (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "La somme a grandi chaque année : al-Dasūqī prend le total de chaque année sans rien retirer. Saḥnūn retire la zakât déjà donnée, et ʿUlaysh fait de même s'il suit l'ordre d'Ibn Rushd, en commençant par la première année."
+    ],
+    exemple: "Trois ans d'absence. L'argent de Nora valait cinquante dinars, puis quarante-cinq ; il en revient quarante. Pour cette année, elle donne un dinar. Pour l'année d'avant, elle compte trente-neuf dinars, et pour la première, un peu plus de trente-huit. En tout, un peu moins de trois dinars.",
+    erreurs_frequentes: [
+      "Payer sur un gain qui a disparu avant de revenir.",
+      "Compter toutes les années sur la somme d'aujourd'hui, quand elle a grandi."
+    ],
+    termes: [
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Il y avait soixante dinars au loin l'an dernier ; il en revient quarante. Que fais-tu des vingt disparus ?", choix: ["Tu donnes la zakât dessus", "Tu les réclames", "Tu en donnes la moitié", "Tu ne les comptes pas"], bonne: 3, explication: "« لِأَنَّ الزَّائِدَ لَمْ يَصِلْ إلَى يَدِهِ فَلَمْ يَنْتَفِعْ بِهِ » (al-Kharashī)." },
+      { q: "Trente dinars la première année, quarante la deuxième, cinquante au retour. Sur combien donnes-tu pour la première ?", choix: ["Cinquante", "Trente", "Quarante", "Rien"], bonne: 1, explication: "« وَيُزَكِّي فِي السَّنَةِ الْأُولَى ثَلَاثِينَ » (al-Kharashī)." },
+      { q: "Pourquoi l'année d'avant se calcule-t-elle sur un peu moins, quand la somme a fondu ?", choix: ["L'or a perdu son poids", "On offre une remise", "La zakât déjà donnée a réduit la somme", "Le commerçant prend sa part"], bonne: 2, explication: "« وَيُعْتَبَرُ نَقْصُ الزَّكَاةِ فِي ذَلِكَ كُلِّهِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : vingt et un dinars sont restés cinq ans au loin, sans changer. Ils reviennent, et tu n'as rien d'autre. Pour combien d'années donnes-tu ?", choix: ["Deux", "Cinq", "Trois", "Une"], bonne: 0, explication: "Après deux zakâts, il reste un peu moins de vingt dinars : le minimum n'est plus atteint. « وَسَقَطَتْ زَكَاةُ ثَلَاثِ سِنِينَ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "325" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que le début, « وَسَقَطَ مَا زَادَ قَبْلَهَا », suivi de « إلَى آخِرِهِ ».",
+      "Calcul de l'exemple : 40 × 1/40 = 1 ; 39 × 1/40 = 0,975 ; 38,025 × 1/40 ≈ 0,951 ; total ≈ 2,93.",
+      "Vingt et un dinars : 21 − 0,525 = 20,475 ; 20,475 − 0,512 ≈ 19,96, moins de vingt.",
+      "Texte : ʿUlaysh (21614/588) porte « زَكَاةً لِسَنَتَيْنِ » ; lire « زَكَّاهُ لِسَنَتَيْنِ », « il en donne la zakât pour deux ans » (n° 1700).",
+      "Texte : al-ʿAdawī (91/554), dans l'exemple d'al-Kharashī, porte « عَنْ مِائَتَيْنِ إلَّا سِتَّةَ دَنَانِيرَ » ; il manque « et cinquante », comme chez al-Dasūqī (n° 1699).",
+      "Texte : al-Mawwāq (21611/909) porte « لَا مَا حَطَّتْ الزَّكَاةُ » ; lire « إلَّا مَا », « sauf ce que la zakât a pris », comme plus haut sur la page (n° 1702).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 478–479 (Shamela 21604, pages 477–478) ; témoins : al-Kharashī et al-ʿAdawī (91/554) ; al-Mawwāq (21611/908–909) ; ʿUlaysh (21614/587–588)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-15b",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 15,
+    titre: "Si la somme a monté puis baissé, l'année la plus basse sert aussi pour celles d'avant",
+    titre_ar: "وَأَزْيَدَ وَأَنْقَصَ قُضِيَ بِالنَّقْصِ عَلَى مَا قَبْلَهُ",
+    objectif: "Calculer quand la somme au loin a baissé, puis remonté avant de revenir.",
+    matn: "وَأَزْيَدَ وَأَنْقَصَ قُضِيَ بِالنَّقْصِ عَلَى مَا قَبْلَهُ",
+    regle_pratique: "La somme au loin a été forte, puis a baissé, puis est remontée avant de te revenir. Pour l'année du retour, tu comptes ce qui revient. Pour l'année la plus basse, tu comptes ce qu'il y avait, et tu prends la même somme pour les années d'avant.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Al-Kharashī donne des nombres faciles. Première année : cinquante dinars. Deuxième : trente. Troisième, celle du retour : quarante. Commence par la fin. Pour la troisième, tu comptes quarante. Pour la deuxième, trente. Et pour la première ? Il y avait bien cinquante. Mais vingt ont disparu l'année suivante, sans jamais arriver dans ta main. On ne compte donc que trente. L'année basse agit comme une porte étroite : rien de plus grand, venu d'avant, ne passe à travers. Elle n'agit que vers le passé. Si l'année basse est la première, elle ne change rien aux années suivantes.",
+    aqwal: [],
+    muatamad: "Confirmé : « فَيُزَكِّي سَنَةَ الْفَصْلِ عَنْ أَرْبَعِمِائَةِ وَعَنْ اللَّتَيْنِ قَبْلَهَا مِائَتَيْنِ مِائَتَيْنِ » (al-Dardīr), pour cinq cents, puis deux cents, puis quatre cents.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-ʿAdawī étend la règle à un cas voisin, d'après al-Ujhūrī : trente, puis vingt-cinq, puis quarante au retour. L'année du retour dépasse toutes les autres ; on compte pourtant vingt-cinq pour les deux premières."
+    ],
+    exemple: "L'argent d'Ilyes valait soixante dinars la première année, vingt-quatre la deuxième, et il en revient quarante-huit la troisième. Il compte quarante-huit pour la troisième, vingt-quatre pour la deuxième, et vingt-quatre pour la première, au lieu de soixante. Il donne un dinar et cinquième, puis deux fois six dixièmes de dinar : deux dinars et deux cinquièmes.",
+    erreurs_frequentes: [
+      "Prendre la moyenne des trois années.",
+      "Étendre l'année basse aux années qui la suivent."
+    ],
+    termes: [
+      { ar: "قِرَاض", translit: "qirâd", def: "Contrat où l'un confie son argent à un commerçant, et où ils se partagent le gain." }
+    ],
+    quiz: [
+      { q: "Cinquante la première année, trente la deuxième, quarante au retour. Sur combien donnes-tu pour la première ?", choix: ["Cinquante", "Quarante", "Trente", "Rien"], bonne: 2, explication: "« وَعَنْ الْأُولَى ثَلَاثِينَ أَيْضًا » (al-Kharashī)." },
+      { q: "Et pour l'année du retour ?", choix: ["Quarante", "Trente", "Cinquante", "Cent vingt"], bonne: 0, explication: "« فَإِنَّهُ يُزَكِّي لِسَنَةَ الِانْفِصَالِ أَرْبَعِينَ » (al-Kharashī)." },
+      { q: "Pourquoi l'année basse compte-t-elle aussi pour les années d'avant ?", choix: ["Pour simplifier le calcul", "Pour punir le commerçant", "Parce que l'or avait baissé", "Parce que le surplus n'est jamais arrivé au propriétaire"], bonne: 3, explication: "« لِأَنَّ الزَّائِدَ لَمْ يَصِلْ لِرَبِّ الْمَالِ وَلَا انْتَفَعَ بِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : ton argent au loin valait vingt-quatre dinars la première année, soixante la deuxième, et il en revient quarante-huit. Sur combien donnes-tu pour la première année ?", choix: ["Soixante", "Vingt-quatre", "Quarante-huit", "Trente-six"], bonne: 1, explication: "L'année basse est ici la première : on compte ce qu'il y avait. Même cas chez al-Dasūqī : « وَيُزَكِّي عَنْ مِائَتَيْنِ لِلْعَامِ الْأَوَّلِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "325" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb ; la fiche suit al-Dardīr. La page indiquée est celle des segments voisins.",
+      "Aucun avis nommé dans les textes lus : al-Dardīr et les témoins donnent la règle et les exemples.",
+      "La « porte étroite » est une image de notre part.",
+      "Calcul de l'exemple : 48/40 = 1,2 ; 24/40 = 0,6 ; 1,2 + 0,6 + 0,6 = 2,4. La zakât déjà donnée ne change rien ici : il reste toujours plus de vingt-quatre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 479 (Shamela 21604, page 478) ; témoins : al-Kharashī et al-ʿAdawī (91/554) ; al-Mawwāq (21611/908–909) ; ʿUlaysh (21614/589)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-16",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 16,
+    titre: "Si ce commerçant attend un bon prix, l'argent confié suit la règle de l'argent prêté",
+    titre_ar: "وَإِنْ احْتَكَرَا أَوْ الْعَامِلُ فَكَالدَّيْنِ",
+    objectif: "Savoir ce que l'on doit quand le commerçant garde la marchandise en attendant la hausse.",
+    matn: "وَإِنْ احْتَكَرَا أَوْ الْعَامِلُ فَكَالدَّيْنِ",
+    regle_pratique: "Le commerçant à qui tu as confié ton argent attend un bon prix pour vendre. Tu ne donnes rien avant d'avoir repris ton argent. Tu donnes alors la zakât pour une seule année, même s'il l'a gardé longtemps.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Tu connais déjà cette règle : c'est celle de la marchandise que l'on garde pour la hausse (fiche 06). Elle s'applique ici à travers les mains d'un autre. L'argent est chez lui, sous forme d'objets qui attendent leur prix. Même s'il les vend, tu n'as encore rien repris. Tu attends donc la séparation, puis tu donnes une fois. Une nuance quand tu fais toi-même du commerce avec d'autres biens. On compare alors, comme en fiche 10f. Si tu tiens une boutique qui vaut plus que l'argent confié, elle l'entraîne : tu l'estimes chaque année avec elle, si tu sais ce qu'il devient. Si l'argent confié vaut autant ou davantage, il garde sa règle.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Si tous deux attendent la hausse, ou si le commerçant seul l'attend et tient la plus grande part, le propriétaire donne au retour, pour un an.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par adh-Dhakhīra et al-Ḥaṭṭāb)", avis: "Si le propriétaire tient boutique et que le commerçant attend la hausse, le propriétaire estime l'argent confié et sa part du gain.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَنَّهُ إنَّمَا يُزَكِّيهِ بَعْدَ قَبْضِهِ لِسَنَةٍ وَاحِدَةٍ وَلَوْ أَقَامَ أَعْوَامًا » (al-Dardīr).",
+    tarjih_hattab: "Il relève que la parole d'Ibn al-Qāsim contredit la phrase de Khalīl, prise sans condition. Il la ramène à la comparaison des deux parts : « فَهُوَ جَارٍ عَلَى مَا تَقَدَّمَ مِنْ اجْتِمَاعِ الْإِدَارَةِ وَالْحُكْرَةِ ».",
+    tanbihat: [
+      "L'année se termine alors que l'argent est encore en pièces, avant que le commerçant l'ait employé : le propriétaire donne la zakât dessus. S'il en a déjà employé une partie, le propriétaire attend d'avoir repris son argent (Saḥnūn, par adh-Dhakhīra)."
+    ],
+    divergences: [],
+    exemple: "Lamia confie cinquante dinars à un marchand de bois. Il achète des planches et attend quatre ans que les prix montent. Il vend, ils se séparent, et Lamia reprend soixante dinars, sa part du gain comprise. Elle donne un dinar et demi, une seule fois.",
+    erreurs_frequentes: [
+      "Donner chaque année sur des planches qui attendent leur prix.",
+      "Confondre avec le commerçant qui vend au fil des jours : là, on donne pour chaque année (fiche 13)."
+    ],
+    termes: [
+      { ar: "اِحْتِكَار", translit: "ihtikâr", def: "Ici, commerce de celui qui garde sa marchandise en attendant que son prix monte." },
+      { ar: "قِرَاض", translit: "qirâd", def: "Contrat où l'un confie son argent à un commerçant, et où ils se partagent le gain." }
+    ],
+    quiz: [
+      { q: "Le commerçant attend la hausse pendant cinq ans. Combien d'années de zakât donnes-tu au retour ?", choix: ["Cinq", "Quatre", "Aucune", "Une"], bonne: 3, explication: "« فَإِنَّ رَبَّهُ لَا يُزَكِّيهِ إلَّا لِسَنَةٍ وَاحِدَةٍ بَعْدَ قَبْضِهِ لَهُ » (al-Kharashī)." },
+      { q: "Il a vendu, et l'argent est dans sa caisse. Tu ne l'as pas encore repris. Que dois-tu ?", choix: ["La zakât tout de suite", "La moitié", "Rien encore", "Une année par vente"], bonne: 2, explication: "« أَنَّهُ لَا يُزَكِّيهِ قَبْلَ رُجُوعِهِ لِرَبِّهِ بِالِانْفِصَالِ وَلَوْ نَضَّ بِيَدِ الْعَامِلِ » (al-Dardīr)." },
+      { q: "Tu tiens une boutique qui vaut plus que l'argent confié. Que se passe-t-il ?", choix: ["L'argent confié suit la règle de la boutique", "La boutique attend la hausse", "Rien ne change", "Tu ne dois plus rien"], bonne: 0, explication: "« وَإِلَّا كَانَ تَابِعًا لِلْأَكْثَرِ الَّذِي بِيَدِ رَبِّهِ » (al-Dardīr)." },
+      { q: "Mise en situation : tu as remis trente dinars à un commerçant. L'année passe, et il n'a encore rien acheté : les pièces sont toujours là. Que fais-tu ?", choix: ["Tu attends la séparation", "Tu donnes la zakât sur ces trente dinars", "Tu donnes pour deux ans", "C'est à lui de payer"], bonne: 1, explication: "« وَهُوَ عَيْنٌ قَبْلَ أَنْ يَسْتَغِلَّهُ قَالَ سَحْنُونٌ: وَيُزَكِّيهِ رَبُّهُ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "326" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « وَإِنْ احْتَكَرَا ».",
+      "Texte : al-Mawwāq (21611/909) porte « فِيمَا يَبْدَأُ الْعَامِلُ », « ce que commence le commerçant » ; lire « فِيمَا بِيَدِ الْعَامِلِ », « ce qu'il a en main » (n° 1701).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 479 (Shamela 21604, page 478) ; témoins : al-Kharashī et al-ʿAdawī (91/554–555) ; al-Mawwāq (21611/909) ; ʿUlaysh (21614/589–590)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-17",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 17,
+    titre: "S'il achète un troupeau, la zakât du troupeau est donnée tout de suite, et comptée au propriétaire",
+    titre_ar: "وَعُجِّلَتْ زَكَاةُ مَاشِيَةِ الْقِرَاضِ مُطْلَقًا وَحُسِبَتْ عَلَى رَبِّهِ",
+    objectif: "Savoir ce qui se passe quand l'argent confié devient un troupeau.",
+    matn: "وَعُجِّلَتْ زَكَاةُ مَاشِيَةِ الْقِرَاضِ مُطْلَقًا وَحُسِبَتْ عَلَى رَبِّهِ",
+    regle_pratique: "Le commerçant achète un troupeau avec ton argent, et ce troupeau atteint le minimum. On en donne la zakât chaque année, sans attendre vos comptes. Elle est à ta charge : on la retire de ta mise, et non de son gain.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Pour l'argent, on attendait la séparation. Pour le bétail, non : la zakât porte sur les bêtes elles-mêmes, et elles sont là, bien visibles. Même règle pour un champ. Mais qui supporte la bête donnée ? Al-Kharashī prend un exemple. Tu confies quarante dinars, et le commerçant achète quarante moutons. On en prend un, qui vaut un dinar. Il vend les autres soixante. Si l'on traite le mouton comme une perte, le gain est de vingt. Mais ce n'est pas une perte : c'est ta zakât. Ta mise descend donc à trente-neuf, et le gain à partager monte à vingt et un. Le commerçant n'a pas payé à ta place.",
+    aqwal: [
+      { auteur: "Avis répandu ; al-Mudawwana", avis: "La zakât du troupeau est à la charge du propriétaire, sur sa mise.", statut: "mashhur" },
+      { auteur: "Ashhab", avis: "On la traite comme une perte : le gain la comble, et tous deux la supportent.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « (وَحُسِبَتْ عَلَى رَبِّهِ) مِنْ رَأْسِ مَالِهِ فَلَا تُجْبَرُ بِالرِّبْحِ كَالْخَسَارَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb renvoie à une difficulté soulevée par ar-Rajrājī. Mettre la zakât à la charge du propriétaire revient à ajouter à l'argent confié ; la prendre sur cet argent revient à le réduire. Or les deux sont défendus. Ibn Yūnus répond pour le premier cas : le commerçant ne reçoit rien (fiche 13)."
+    ],
+    divergences: [
+      "D'où vient la bête ? Si le propriétaire est loin, elle est prise dans le troupeau. S'il est présent, deux lectures. Ibn Ḥabīb la prend dans le troupeau, et dit que tous les élèves de Mālik le rapportent ainsi. Ibn Yūnus la fait payer au propriétaire avec ses autres biens : c'est, pour lui, le sens apparent de la Mudawwana."
+    ],
+    exemple: "Hocine confie cent dinars à un éleveur, qui achète cinquante brebis. Un an après, le collecteur passe et prend une brebis, qui vaut deux dinars. Hocine est en voyage. La mise n'est plus que de quatre-vingt-dix-huit dinars. Au moment des comptes, l'éleveur touche sa part du gain sans rien perdre.",
+    erreurs_frequentes: [
+      "Attendre la fin du contrat pour donner la zakât du troupeau.",
+      "Faire supporter la bête au commerçant, comme une perte."
+    ],
+    termes: [
+      { ar: "مَاشِيَةُ التِّجَارَةِ", translit: "mâchiyatou t-tijâra", def: "Le bétail acheté pour être revendu." },
+      { ar: "قِرَاض", translit: "qirâd", def: "Contrat où l'un confie son argent à un commerçant, et où ils se partagent le gain." }
+    ],
+    quiz: [
+      { q: "Pourquoi n'attend-on pas la séparation pour le troupeau ?", choix: ["La zakât porte sur les bêtes elles-mêmes", "Les bêtes coûtent cher", "Le commerçant le demande", "Les bêtes sont malades"], bonne: 0, explication: "« لِتَعَلُّقِ الزَّكَاةِ بِعَيْنِهَا » (al-Kharashī)." },
+      { q: "Qui supporte la bête donnée ?", choix: ["Le commerçant", "Tous les deux", "Le collecteur", "Le propriétaire de l'argent"], bonne: 3, explication: "« فَزَكَاتُهَا عَلَى رَبِّ الْمَالِ فِي رَأْسِ مَالِهِ وَلَا شَيْءَ عَلَى الْعَامِلِ » (al-Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Le propriétaire est en voyage. Où prend-on la bête ?", choix: ["Chez un voisin", "Dans le troupeau confié", "On attend son retour", "Dans les biens du commerçant"], bonne: 1, explication: "« فَإِنْ غَابَ رَبُّ الْمَالِ أُخِذَتْ مِنْ غَنَمِ الْقِرَاضِ » (Ibn ʿArafa, par al-Mawwāq)." },
+      { q: "Mise en situation : tu confies soixante dinars. Le commerçant achète des moutons. On en prend un pour la zakât, d'une valeur de deux dinars. Il vend le reste quatre-vingt-huit. Quel gain partagez-vous ?", choix: ["Vingt-huit", "Vingt-six", "Trente", "Quatre-vingt-huit"], bonne: 2, explication: "Ta mise descend à cinquante-huit ; quatre-vingt-huit moins cinquante-huit font trente. Même calcul chez al-Kharashī, avec d'autres nombres." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "326-327" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « وَحُسِبَتْ عَلَى رَبِّهِ ».",
+      "Les deux lectures sur la bête (le troupeau, ou les autres biens du propriétaire) ne sont tranchées ni par al-Dardīr ni par al-Dasūqī.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 479 (Shamela 21604, page 478) ; témoins : al-Kharashī et al-ʿAdawī (91/555) ; al-Mawwāq (21611/909) ; ʿUlaysh (21614/590)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-18",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 18,
+    titre: "Et la zakât al-fitr des esclaves de ce commerce ? (droit ancien) Deux lectures",
+    titre_ar: "وَهَلْ عَبِيدُهُ كَذَلِكَ أَوْ تُلْغَى كَالنَّفَقَةِ تَأْوِيلَانِ",
+    objectif: "Comprendre une phrase de Khalīl que les commentateurs ont corrigée.",
+    matn: "وَهَلْ عَبِيدُهُ كَذَلِكَ أَوْ تُلْغَى كَالنَّفَقَةِ تَأْوِيلَانِ",
+    regle_pratique: "Cette règle appartient au droit ancien et ne s'applique plus. Si le commerçant achetait des esclaves avec l'argent confié, leur zakât de la fin du jeûne était due par le propriétaire de l'argent, sur ses propres biens.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Cette fiche sert surtout à lire Khalīl avec prudence. Il demande qui supporte cette dépense, et répond : deux lectures de la Mudawwana. Soit le propriétaire seul, comme pour le troupeau. Soit tous les deux, comme pour la nourriture. Al-Ḥaṭṭāb est allé vérifier dans la Mudawwana. Elle dit clairement que c'est le propriétaire seul, et que la nourriture vient de l'argent confié. Il n'y a rien à interpréter. Les deux lectures existent bien, mais elles portent sur une autre question : le troupeau, quand son propriétaire est présent (fiche 17). Khalīl les a placées au mauvais endroit. Al-Kharashī, al-Dardīr et ʿUlaysh le disent aussi.",
+    aqwal: [
+      { auteur: "Al-Mudawwana", avis: "Cette zakât est due par le propriétaire de l'argent seul ; la nourriture vient de l'argent confié.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb", avis: "On la traite comme la nourriture ; la mise ne change pas.", statut: "qawl" }
+    ],
+    muatamad: "Différent de Khalīl : « وَهُوَ غَيْرُ صَحِيحٍ » et « فَهَذَا صَرِيحٌ لَا يَقْبَلُ التَّأْوِيلَ وَلَمْ يَتَأَوَّلْهُ أَحَدٌ » (al-Dardīr) : elle est due par le propriétaire de l'argent.",
+    tarjih_hattab: "Il rejette les deux lectures sur ce point : « فَهَذَا صَرِيحٌ لَا يَقْبَلُ التَّأْوِيلَ، وَإِنَّمَا التَّأْوِيلَانِ فِي زَكَاةِ مَاشِيَةِ الْقِرَاضِ ».",
+    tanbihat: [
+      "L'avis d'Ibn Ḥabīb s'accorde-t-il avec la Mudawwana ? La plupart des savants l'ont cru ; Ibn Yūnus pense que non (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Une seule nuance chez al-ʿAdawī : si le propriétaire était absent, le commerçant avançait cette zakât et la comptait sur la mise."
+    ],
+    exemple: "L'esclavage a disparu, et cette règle n'a plus d'usage. Un exemple d'aujourd'hui aide seulement à saisir l'idée. Tu confies ton argent à un commerçant. Ses frais de transport viennent de l'argent confié, car ils servent au commerce. Mais une obligation qui t'incombe à toi, propriétaire, tu la paies sur tes biens.",
+    erreurs_frequentes: [
+      "Citer la phrase de Khalīl sans la correction des commentateurs.",
+      "Croire que cette règle s'applique aujourd'hui aux employés d'un commerce."
+    ],
+    termes: [
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." },
+      { ar: "رَقِيق", translit: "raqîq", def: "Esclave, homme ou femme ; droit classique." }
+    ],
+    quiz: [
+      { q: "Selon la Mudawwana, qui devait cette zakât ?", choix: ["Le commerçant", "Le propriétaire de l'argent", "Les deux", "Personne"], bonne: 1, explication: "« وَزَكَاةُ الْفِطْرِ عَنْ عَبِيدِ الْقِرَاضِ عَلَى رَبِّ الْمَالِ خَاصَّةً » (par al-Ḥaṭṭāb)." },
+      { q: "Que reproche al-Ḥaṭṭāb à la phrase de Khalīl ?", choix: ["Elle place les deux lectures au mauvais endroit", "Elle est trop longue", "Elle oublie Mālik", "Elle parle de bijoux"], bonne: 0, explication: "« وَإِنَّمَا التَّأْوِيلَانِ فِي زَكَاةِ مَاشِيَةِ الْقِرَاضِ » (al-Ḥaṭṭāb)." },
+      { q: "D'où venait la nourriture de ces esclaves ?", choix: ["Des biens du propriétaire", "De la zakât", "De l'argent confié", "Du commerçant"], bonne: 2, explication: "« وَأَمَّا نَفَقَتُهُمْ فَمِنْ مَالِ الْقِرَاضِ » (al-Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : un ami te lit cette phrase de Khalīl et en conclut que l'école hésite sur ce point. Que lui réponds-tu ?", choix: ["Il a raison", "L'école hésite sur tout", "Il faut choisir au hasard", "La Mudawwana est claire : c'est le propriétaire de l'argent"], bonne: 3, explication: "« فَهَذَا صَرِيحٌ لَا يَقْبَلُ التَّأْوِيلَ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "326-327" },
+    alertes: [
+      "Droit ancien : la fiche n'explique le texte que pour permettre de le lire.",
+      "Les frais de transport de l'exemple sont une comparaison de notre part, d'après ce que la Mudawwana dit de la nourriture.",
+      "La règle pratique suit al-Dardīr, et non la phrase de Khalīl.",
+      "Texte : Mawāhib (569/876) porte une fois « عَلَى رَبِّ الدَّيْنِ خَاصَّةً », « le créancier » ; lire « رَبِّ الْمَالِ », comme à la ligne suivante (n° 1693).",
+      "Texte : al-Dardīr (21604/478) porte « لَوْ أَبِقَ النَّقْلُ », sans suite ; lire « لَوَافَقَ النَّقْلَ », « ce serait conforme à ce qui est transmis », d'après ʿUlaysh, dont les voyelles sont fautives elles aussi (n° 1694).",
+      "Texte : al-Mawwāq (21611/909) porte « فَمَنْ مَاتَ الْقِرَاضُ » ; lire « فَمِنْ مَالِ الْقِرَاضِ », « de l'argent confié » (n° 1695).",
+      "Croisement : al-Sharḥ al-kabīr, t. 1, p. 479 (Shamela 21604, page 478) ; témoins : al-Kharashī et al-ʿAdawī (91/555) ; al-Mawwāq (21611/909–910) ; ʿUlaysh (21614/590)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-287 */
 ]);

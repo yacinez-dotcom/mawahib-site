@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.14 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.15 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -50,7 +50,8 @@
    v1.14 : faṣl zak-01-05 (marchandises, argent confié, biens légués, effet des dettes), 58 segments : 34 lemmes du « ص » de Mawāhib
           (t. 2, p. 318–334, Shamela 569/868–884), en 33 numéros, et 24 segments sans « ص », d'après al-Dardīr (t. 1, p. 472–486,
           Shamela 21604/471–485), contrôlés sur al-Kharashī (91/549–561), al-Mawwāq (21611/898–919), ʿUlaysh (21614/580–599) et le
-          Mukhtaṣar seul (11355/83–84) (unité 283, n° 1653 à 1669). */
+          Mukhtaṣar seul (11355/83–84) (unité 283, n° 1653 à 1669).
+   v1.15 : titre de zak-01-05-13 précisé, « selon Khalīl » : l'avis retenu est différent (unité 287). */
 App.data.completerPlan({
   kutub: [
     {
@@ -628,7 +629,7 @@ App.data.completerPlan({
                 { id: "zak-01-05-10f", titre: "Celui qui pratique les deux commerces à la fois", titre_ar: "وَإِنْ اجْتَمَعَ إدَارَةٌ وَاحْتِكَارٌ وَتَسَاوَيَا أَوْ احْتَكَرَ الْأَكْثَرَ فَكُلٌّ عَلَى حُكْمِهِ وَإِلَّا فَالْجَمِيعُ لِلْإِدَارَةِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 476–477 */
                 { id: "zak-01-05-11", titre: "On n'estime pas les récipients et les outils du commerce", titre_ar: "وَلَا تُقَوَّمُ الْأَوَانِي" }, /* t. 2, p. 324 */
                 { id: "zak-01-05-12", titre: "Le marchand qui devient musulman : quand commence son année ? Deux avis", titre_ar: "وَفِي تَقْوِيمِ الْكَافِرِ لِحَوْلٍ مِنْ إسْلَامِهِ أَوْ اسْتِقْبَالِهِ بِالثَّمَنِ قَوْلَانِ" }, /* t. 2, p. 325 ; « ص » : « وَفِي تَقْوِيمِ الْكَافِرِ » seulement */
-                { id: "zak-01-05-13", titre: "L'argent confié à un commerçant contre une part du gain : son propriétaire donne la zakât chaque année, sur ses autres biens", titre_ar: "وَالْقِرَاضُ الْحَاضِرُ يُزَكِّيهِ رَبُّهُ إنْ أَدَارَا أَوْ الْعَامِلُ مِنْ غَيْرِهِ" }, /* t. 2, p. 325 ; « ص » : « إنْ أَدَارَ » (n° 1659), sans « مِنْ غَيْرِهِ » */
+                { id: "zak-01-05-13", titre: "L'argent confié à un commerçant contre une part du gain : selon Khalīl, son propriétaire donne la zakât chaque année, sur ses autres biens", titre_ar: "وَالْقِرَاضُ الْحَاضِرُ يُزَكِّيهِ رَبُّهُ إنْ أَدَارَا أَوْ الْعَامِلُ مِنْ غَيْرِهِ" }, /* t. 2, p. 325 ; « ص » : « إنْ أَدَارَ » (n° 1659), sans « مِنْ غَيْرِهِ » */
                 { id: "zak-01-05-14", titre: "Si cet argent est au loin, il attend, puis donne d'abord pour l'année du retour", titre_ar: "وَصَبَرَ إنْ غَابَ فَيُزَكِّي لِسَنَةِ الْفَصْلِ مَا فِيهَا" }, /* t. 2, p. 325 ; « ص » : « وَصَبَرَ إنْ غَابَ » seulement ; al-Mawwāq et le Mukhtaṣar : « الْفَضْلِ » (n° 1660) */
                 { id: "zak-01-05-15", titre: "Pour les années d'avant : ce qui dépassait ne compte pas ; ce qui était moindre compte tel quel", titre_ar: "وَسَقَطَ مَا زَادَ قَبْلَهَا وَإِنْ نَقَصَ فَلِكُلٍّ مَا فِيهَا" }, /* t. 2, p. 325 ; « ص » : début seulement */
                 { id: "zak-01-05-15b", titre: "Si la somme a monté puis baissé, l'année la plus basse sert aussi pour celles d'avant", titre_ar: "وَأَزْيَدَ وَأَنْقَصَ قُضِيَ بِالنَّقْصِ عَلَى مَا قَبْلَهُ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 479 */
