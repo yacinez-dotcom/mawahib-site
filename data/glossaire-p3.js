@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.55
+/* Données — Glossaire, partie 3 — v2.56
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -219,7 +219,8 @@
    v2.52 : 7 termes de l’unité 253 (sal-01-21-97 à -98g) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.53 : 3 termes de l’unité 254 (sal-01-21-98h à -99) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.54 : 16 termes de l’unité 256 (zak-01-01-01 à -07) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.55 : 8 termes de l’unité 257 (zak-01-01-07b à -12b) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.55 : 8 termes de l’unité 257 (zak-01-01-07b à -12b) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.56 : 8 termes de l’unité 258 (zak-01-01-13 à -18c) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1157,6 +1158,15 @@ App.data.ajouterTermes([
   { ar: "حِقّ", translit: "hiqq", def: "Chameau mâle qui a trois ans révolus." },
   { ar: "حِقَّة", translit: "hiqqa", def: "Chamelle qui a trois ans révolus et entre dans sa quatrième année." },
   { ar: "جَذَعَةُ الْإِبِلِ", translit: "jadhaʿatou l-ibil", def: "Chamelle qui a quatre ans révolus et entre dans sa cinquième année." },
-  { ar: "كَرَائِمُ الْأَمْوَالِ", translit: "karâ'imou l-amwâl", def: "Les bêtes de grand prix, que l'on ne prend pas au propriétaire sans son accord." }
+  { ar: "كَرَائِمُ الْأَمْوَالِ", translit: "karâ'imou l-amwâl", def: "Les bêtes de grand prix, que l'on ne prend pas au propriétaire sans son accord." },
+  /* Unité 258 */
+  { ar: "تَبِيع", translit: "tabîʿ", def: "Veau mâle de deux ans révolus, dû pour trente bovins." },
+  { ar: "مُسِنَّة", translit: "mousinna", def: "Vache de trois ans révolus, due pour quarante bovins." },
+  { ar: "شَاة", translit: "châ", def: "Une bête du petit bétail : mouton ou chèvre, mâle ou femelle." },
+  { ar: "جَذَعُ الْغَنَمِ", translit: "jadhaʿou l-ghanam", def: "Mouton ou chèvre d'un an révolu : l'âge le plus bas accepté." },
+  { ar: "ثَنِيُّ الْغَنَمِ", translit: "thaniyyou l-ghanam", def: "Mouton ou chèvre plus âgé que le jadhaʿ, dont les dents de lait de devant sont tombées." },
+  { ar: "تَيْس", translit: "tays", def: "Bouc ; selon les savants, le mâle trop jeune pour la reproduction, ou le mâle reproducteur." },
+  { ar: "سَخْلَة", translit: "sakhla", def: "Le petit de la brebis ou de la chèvre, trop jeune pour être donné." },
+  { ar: "ذَاتُ الْعَوَارِ", translit: "dhâtou l-ʿawâr", def: "La bête qui a un défaut." }
 /* FIN-GLOSSAIRE */
 ]);

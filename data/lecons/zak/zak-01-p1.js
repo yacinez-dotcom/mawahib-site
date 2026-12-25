@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 1 — v1.1
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 1 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : début du faṣl zak-01-01 (la zakât du bétail).
@@ -7,7 +7,10 @@
           al-Mawwāq (21611/808–813), ʿUlaysh (21614/525–528), at-Tawḍīḥ (14442/769–770).
    v1.1 : unité 257 — zak-01-01-07b à -12b, les chameaux à partir de vingt-cinq (Mawāhib, t. 2, p. 258–260 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 433–434) (2026-12-25) ; n° 1520 à 1525 ; témoins : al-Kharashī et al-ʿAdawī (91/504–505),
-          al-Mawwāq (21611/812–815), ʿUlaysh (21614/528–532), at-Tawḍīḥ (14442/770–774). */
+          al-Mawwāq (21611/812–815), ʿUlaysh (21614/528–532), at-Tawḍīḥ (14442/770–774).
+   v1.2 : unité 258 — zak-01-01-13 à -18c, les bovins, les moutons et les chèvres (Mawāhib, t. 2, p. 260–263 ;
+          al-Dardīr / al-Dasūqī, t. 1, p. 435) (2026-12-25) ; n° 1526 à 1531 ; témoins : al-Kharashī et al-ʿAdawī (91/505–506),
+          al-Mawwāq (21611/816–820), ʿUlaysh (21614/532–534), at-Tawḍīḥ (14442/777–781). */
 App.data.ajouterFiches([
   /* Unité 256 — zak-01-01-01 à -07 : les conditions, le début des chameaux */
   {
@@ -835,6 +838,412 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 434 (Shamela 21604, page 433) ; témoins : al-Kharashī et al-ʿAdawī (91/505) ; al-Mawwāq (21611/815) ; ʿUlaysh (21614/531–532) ; at-Tawḍīḥ (14442/771)."
     ],
     verification: "verifie"
+  },
+  /* Unité 258 — zak-01-01-13 à -18c : les bovins, les moutons et les chèvres */
+  {
+    id: "zak-01-01-13",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 13,
+    titre: "Les bovins : un veau de deux ans pour trente têtes",
+    titre_ar: "الْبَقَرُ فِي كُلِّ ثَلَاثِينَ تَبِيعٌ ذُو سَنَتَيْنِ",
+    objectif: "Savoir à partir de combien de bovins la zakât est due, et ce que l'on donne.",
+    matn: "الْبَقَرُ فِي كُلِّ ثَلَاثِينَ تَبِيعٌ ذُو سَنَتَيْنِ",
+    regle_pratique: "À partir de trente bovins, on donne un veau mâle de deux ans révolus. Une femelle du même âge est encore mieux, mais personne ne peut l'exiger.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Au-dessous de trente bovins, on ne doit rien (al-Mudawwana, par al-Mawwāq)."
+    },
+    explication: "Pour les chameaux, le compte commençait à cinq. Pour les bovins, il commence à trente. De trente à trente-neuf têtes, on donne un تَبِيع (tabîʿ), un jeune mâle de deux ans. Son nom veut dire « celui qui suit » : il suit encore sa mère. Et si tu préfères donner une femelle ? Tu donnes mieux que ce que tu dois, car elle aura du lait et des petits. Le collecteur doit donc l'accepter. Mais lui ne peut pas te la réclamer, même si elle est là, dans ton étable. Al-Ḥaṭṭāb s'arrête longuement sur ce point, car Khalīl n'en parle pas dans son texte.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, d'après Mālik (par Ibn ʿArafa, dans Mawāhib)", avis: "Le collecteur ne peut pas forcer le propriétaire à donner la femelle, même si elle est dans le troupeau.", statut: "mashhur" },
+      { auteur: "Ashhab, d'après Mālik, et Ibn Ḥabīb (par Ibn ʿArafa, dans Mawāhib)", avis: "Si la femelle est dans le troupeau, le collecteur peut l'exiger.", statut: "shadh" }
+    ],
+    muatamad: "Confirmé : « تَبِيعٌ) ذَكَرٌ وَالْأُنْثَى أَفْضَلُ (ذُو سَنَتَيْنِ) أَيْ وَدَخَلَ فِي الثَّالِثَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le shaykh Zarrūq écrit qu'être un mâle est une « condition ». Al-Ḥaṭṭāb précise : cela veut dire que l'on ne peut pas exiger une femelle, et non qu'il est interdit de la donner.",
+      "Si le troupeau n'a que le mâle, tous sont d'accord : on ne peut pas exiger une femelle (at-Tawḍīḥ, dans Mawāhib)."
+    ],
+    divergences: [
+      "L'âge du veau : deux ans révolus (al-Dardīr), ou un an (at-Tawḍīḥ, sans nom d'auteur). Le lexicographe al-Azharī, cité par al-Ḥaṭṭāb, appelle aussi « tabîʿ » la bête d'un an."
+    ],
+    exemple: "Karim élève trente-deux vaches et veaux. Il a un jeune taureau de deux ans, et une génisse du même âge qu'il garde pour le lait. Le collecteur voudrait la génisse. Karim peut refuser et donner le jeune taureau : sa zakât est complète.",
+    erreurs_frequentes: [
+      "Appliquer aux bovins le compte des chameaux, une bête pour cinq.",
+      "Croire qu'une femelle est refusée, alors qu'elle vaut mieux."
+    ],
+    termes: [
+      { ar: "تَبِيع", translit: "tabîʿ", def: "Veau mâle de deux ans révolus, dû pour trente bovins." },
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "À partir de combien de bovins doit-on la zakât ?", choix: ["Cinq", "Trente", "Quarante", "Vingt-cinq"], bonne: 1, explication: "« لَيْسَ فِيمَا دُونَ ثَلَاثِينَ مِنْ الْبَقَرِ صَدَقَةٌ » (hadith, dans al-Mudawwana, par al-Mawwāq)." },
+      { q: "Que donne-t-on pour trente-cinq bovins ?", choix: ["Une vache de trois ans", "Un veau et un mouton", "Sept moutons", "Un veau de deux ans"], bonne: 3, explication: "« إلَى تِسْعٍ وَثَلَاثِينَ » (al-Kharashī)." },
+      { q: "Mise en situation : tu as une génisse et un jeune taureau de deux ans. Le collecteur réclame la génisse. Que réponds-tu ?", choix: ["Tu peux donner le jeune taureau", "Tu dois donner la génisse", "Tu dois donner les deux", "Tu ne donnes plus rien"], bonne: 0, explication: "« وَلَا يُجْبَرُ الْمَالِكُ عَلَى دَفْعِ الْأُنْثَى، وَلَوْ مَوْجُودَةً عَلَى الْمَشْهُورِ » (ash-Shāmil, dans Mawāhib)." },
+      { q: "Tu offres toi-même la génisse. Le collecteur peut-il la refuser ?", choix: ["Oui, il faut un mâle", "Oui, s'il a déjà des génisses", "Non, c'est mieux que ce qui est dû", "Non, sauf si elle est grasse"], bonne: 2, explication: "« وَلَيْسَ لِلسَّاعِي أَنْ يَمْتَنِعَ مِنْهَا » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "260-261" },
+    alertes: [
+      "Al-ʿAdawī (91/505) signale que les copies du Mukhtaṣar diffèrent ; il préfère « الْبَقَرُ فِي ثَلَاثِينَ », sans « كُلِّ » : trente est ici le plus petit nombre, non une règle pour chaque trentaine.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 435 (Shamela 21604, page 434) ; témoins : al-Kharashī et al-ʿAdawī (91/505) ; al-Mawwāq (21611/816–817) ; ʿUlaysh (21614/532) ; at-Tawḍīḥ (14442/777–778)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-14",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 14,
+    titre: "Une vache de trois ans pour quarante têtes",
+    titre_ar: "وَفِي أَرْبَعِينَ مُسِنَّةٌ ذَاتُ ثَلَاثٍ",
+    objectif: "Calculer la zakât des bovins à partir de quarante têtes.",
+    matn: "وَفِي أَرْبَعِينَ مُسِنَّةٌ ذَاتُ ثَلَاثٍ",
+    regle_pratique: "De 40 à 59 bovins, on donne une vache de trois ans révolus. À partir de 60, on compte par dizaines : un veau de deux ans par trentaine, une vache de trois ans par quarantaine.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "De quarante et un à cinquante-neuf, les dix-neuf bêtes en plus ne comptent pas (al-Ḥaṭṭāb)."
+    },
+    explication: "À quarante têtes, on donne une مُسِنَّة (mousinna), une vache de trois ans. Cela ne change plus jusqu'à cinquante-neuf. À partir de soixante, on partage le troupeau en groupes de trente et de quarante. Soixante : deux fois 30, donc deux veaux. Soixante-dix : 30 + 40, un veau et une vache. Quatre-vingts : deux fois 40, deux vaches. Quatre-vingt-dix : trois veaux. Cent : 30 + 30 + 40, deux veaux et une vache. Cent dix : 30 + 40 + 40, un veau et deux vaches. Al-Ḥaṭṭāb donne, d'après Ibn ʿArafa, une méthode pour les nombres qui ne tombent pas juste. On divise par trente : le résultat est un nombre de veaux. S'il reste une dizaine, on remplace un veau par une vache ; s'il en reste deux, on en remplace deux.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb et Ibn al-Mawwāz (par at-Tawḍīḥ)", avis: "La mousinna a trois ans révolus.", statut: "mashhur" },
+      { auteur: "Ibn Shaʿbān (par al-Mawwāq)", avis: "Elle a deux ans révolus ; al-Lakhmī juge cet avis juste.", statut: "qawl" },
+      { auteur: "At-Talqīn (par al-Mawwāq)", avis: "Elle a quatre ans.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « مُسِنَّةٌ) أُنْثَى (ذَاتُ ثَلَاثٍ) مِنْ السِّنِينَ أَيْ أَوْفَتْهَا وَدَخَلَتْ فِي الرَّابِعَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb fait la même réserve que pour les chameaux : la méthode donne toujours un résultat valable, mais pour les grands nombres il peut en exister un autre."
+    ],
+    divergences: [
+      "L'âge de la vache : trois ans révolus (al-Dardīr), deux (Ibn Shaʿbān, al-Lakhmī), ou quatre (at-Talqīn)."
+    ],
+    exemple: "Une ferme compte soixante-dix-huit bovins. On retient soixante-dix : 30 + 40. Le fermier donne un veau de deux ans et une vache de trois ans. Les huit autres bêtes ne changent rien.",
+    erreurs_frequentes: [
+      "Donner deux veaux dès cinquante bovins : il faut attendre soixante.",
+      "Donner un veau de deux ans pour quarante bovins."
+    ],
+    termes: [
+      { ar: "مُسِنَّة", translit: "mousinna", def: "Vache de trois ans révolus, due pour quarante bovins." },
+      { ar: "تَبِيع", translit: "tabîʿ", def: "Veau mâle de deux ans révolus, dû pour trente bovins." },
+      { ar: "وَقَص", translit: "waqas", def: "Les bêtes en plus, entre deux paliers, pour lesquelles on ne donne rien." }
+    ],
+    quiz: [
+      { q: "Que donne-t-on pour cinquante bovins ?", choix: ["Une vache de trois ans", "Deux veaux de deux ans", "Un veau et une vache", "Deux vaches de trois ans"], bonne: 0, explication: "« مُسِنَّةٌ ذَاتُ ثَلَاثِ سِنِينَ إلَى تِسْعٍ وَخَمْسِينَ » (al-Kharashī)." },
+      { q: "Mise en situation : tu as cent quatre bovins. Que donnes-tu ?", choix: ["Trois vaches", "Trois veaux", "Deux veaux et une vache", "Un veau et deux vaches"], bonne: 2, explication: "On retient 100 = 30 + 30 + 40 : « فَفِيهَا تَبِيعَانِ وَمُسِنَّةٌ » (al-Dasūqī)." },
+      { q: "À partir de combien de bovins donne-t-on deux veaux ?", choix: ["Quarante et un", "Cinquante", "Quatre-vingts", "Soixante"], bonne: 3, explication: "« إلَى سِتِّينَ فَتَبِيعَانِ » (al-Ḥaṭṭāb)." },
+      { q: "Que compte-t-on pour chaque quarantaine ?", choix: ["Un veau de deux ans", "Une vache de trois ans", "Deux veaux de deux ans", "Une vache d'un an"], bonne: 1, explication: "« وَفِي كُلِّ أَرْبَعِينَ مُسِنَّةٌ » (at-Tawḍīḥ, texte commenté)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "261" },
+    alertes: [
+      "Le statut « mashhūr » de l'âge de trois ans vient d'at-Tawḍīḥ, qui le déduit : « وَمُقْتَضَى كَلَامِهِ أَنَّهُ الْمَشْهُورُ ».",
+      "Texte : Mawāhib (569/811) porte « وَإِنْ كَانَ ثَلَاثِينَ فَمُسِنَّتَانِ » ; après « un tiers », il faut lire « ثُلُثَيْنِ », deux tiers. ʿUlaysh dit : « وَإِنْ بَقِيَ اثْنَانِ » (n° 1526).",
+      "Texte : al-Dasūqī (21604/434) porte « فَإِذَا بَلَغَتْ سَنَتَيْنِ فَفِيهَا تَبِيعَانِ » ; lire « سِتِّينَ », soixante, d'après al-Kharashī (n° 1527).",
+      "Les nombres de la fiche ont été recalculés par programme.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 435 (Shamela 21604, page 434) ; témoins : al-Kharashī et al-ʿAdawī (91/505) ; al-Mawwāq (21611/817–818) ; ʿUlaysh (21614/532) ; at-Tawḍīḥ (14442/777–778)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-15",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 15,
+    titre: "Cent vingt bovins : le collecteur choisit entre trois vaches et quatre veaux",
+    titre_ar: "وَمِائَةٍ وَعِشْرِينَ كَمِائَتَيْ الْإِبِلِ",
+    objectif: "Savoir ce que l'on donne quand deux partages tombent juste.",
+    matn: "وَمِائَةٍ وَعِشْرِينَ كَمِائَتَيْ الْإِبِلِ",
+    regle_pratique: "Pour 120 bovins, on donne trois vaches de trois ans ou quatre veaux de deux ans. Le collecteur choisit, si le troupeau a les deux ou n'a aucun des deux ; s'il n'a que l'un, on donne celui-là.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si le troupeau n'a aucune des deux solutions, le propriétaire doit se procurer ce que le collecteur a choisi (al-Mudawwana, dans Mawāhib, pour deux cents chameaux)."
+    },
+    explication: "Cent vingt, c'est trois fois 40 : trois vaches. C'est aussi quatre fois 30 : quatre veaux. Les deux comptes sont justes. Khalīl dit seulement : « comme deux cents chameaux ». Al-Ḥaṭṭāb remarque que Khalīl n'avait pas parlé de ces deux cents chameaux ; il explique donc la règle ici. Pour deux cents chameaux, on hésite de même entre quatre chamelles de trois ans et cinq de deux ans. Le collecteur choisit. Mais si l'éleveur n'a que l'une des deux solutions, on ne l'envoie pas chercher l'autre. C'est la même règle qu'aux fiches 10 et 11.",
+    aqwal: [
+      { auteur: "Al-Mudawwana (dans Mawāhib)", avis: "Deux cents chameaux : le collecteur choisit, que les deux âges soient dans le troupeau ou non ; s'il n'y en a qu'un, il ne prend que celui-là.", statut: "mashhur" },
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "Cent vingt bovins : la même règle.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « يُخَيَّرُ السَّاعِي فِي أَخْذِ ثَلَاثِ مُسِنَّاتٍ أَوْ أَرْبَعَةِ أَتْبِعَةٍ » (al-Dardīr) ; « وَتَعَيَّنَ أَحَدُهُمَا إذَا وُجِدَ مُنْفَرِدًا » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour quatre cents chameaux, le collecteur a trois solutions : huit chamelles de trois ans, dix de deux ans, ou quatre de trois ans et cinq de deux ans (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Qui choisit ? Al-ʿAdawī compte quatre avis : le collecteur ; le propriétaire ; le collecteur si les bêtes sont là, sinon le propriétaire ; et l'avis le plus répandu, celui de la règle.",
+      "Quand une seule solution existe, at-Tawḍīḥ, cité par al-Ḥaṭṭāb, dit que le propriétaire choisit ; al-Mudawwana et al-Dasūqī disent que cette solution s'impose."
+    ],
+    exemple: "Un troupeau compte cent vingt-trois bovins. On y trouve des dizaines de jeunes veaux de deux ans, mais une seule vache de trois ans. Le collecteur aurait aimé trois vaches. Il prend quatre veaux, car c'est la seule solution présente.",
+    erreurs_frequentes: [
+      "Donner à la fois trois vaches et quatre veaux.",
+      "Croire que le choix du collecteur lui permet d'exiger des bêtes absentes, quand l'autre solution est là."
+    ],
+    termes: [
+      { ar: "تَبِيع", translit: "tabîʿ", def: "Veau mâle de deux ans révolus, dû pour trente bovins." },
+      { ar: "مُسِنَّة", translit: "mousinna", def: "Vache de trois ans révolus, due pour quarante bovins." },
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." }
+    ],
+    quiz: [
+      { q: "Pour cent vingt bovins, quelles sont les deux solutions ?", choix: ["Deux vaches ou cinq veaux", "Quatre vaches ou trois veaux", "Six veaux ou une vache", "Trois vaches ou quatre veaux"], bonne: 3, explication: "« ثَلَاثِ مُسِنَّاتٍ أَوْ أَرْبَعَةِ أَتْبِعَةٍ » (al-Dardīr)." },
+      { q: "Mise en situation : tu as cent vingt bovins, avec quatre veaux de deux ans et aucune vache de trois ans. Que se passe-t-il ?", choix: ["Le collecteur prend les quatre veaux", "Il exige trois vaches", "Il prend deux veaux et de l'argent", "Tu choisis de ne rien donner"], bonne: 0, explication: "« فَإِنْ كَانَ فِيهَا أَحَدُ السِّنِينَ لَمْ يَكُنْ لَهُ غَيْرُهُ » (Ibn al-Mawwāz, par al-Mawwāq)." },
+      { q: "Les deux solutions sont dans le troupeau. Qui choisit ?", choix: ["Le propriétaire", "Le collecteur", "Les pauvres", "Un juge"], bonne: 1, explication: "« يُخَيَّرُ السَّاعِي »." },
+      { q: "Pourquoi cent vingt pose-t-il question ?", choix: ["C'est le plus grand nombre possible", "Les bêtes y sont trop âgées", "Il se partage par trente et par quarante", "Le hadith l'interdit"], bonne: 2, explication: "« فَهَاهُنَا يَتَّفِقُ الْعَدَدُ » (Ibn Bashīr, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "261-262" },
+    alertes: [
+      "Texte : al-Mawwāq (21611/818) porte « كَإِنَاءٍ فِي الْبَقَرِ أَوْ لَمْ يَكُونَا » ; lire, d'après le sens, « كَانَا فِي الْبَقَرِ » : « qu'ils soient dans le troupeau ou non » (n° 1528).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 435 (Shamela 21604, page 434) ; témoins : al-Kharashī et al-ʿAdawī (91/505–506) ; al-Mawwāq (21611/818) ; ʿUlaysh (21614/532) ; at-Tawḍīḥ (14442/777)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-16",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 16,
+    titre: "Les moutons et les chèvres : une bête pour quarante têtes",
+    titre_ar: "الْغَنَمُ فِي أَرْبَعِينَ شَاةٌ",
+    objectif: "Savoir à partir de combien de moutons et de chèvres la zakât est due.",
+    matn: "الْغَنَمُ فِي أَرْبَعِينَ شَاةٌ",
+    regle_pratique: "À partir de quarante moutons ou chèvres, on donne une seule bête, et cela jusqu'à cent vingt.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Au-dessous de quarante, on ne doit rien (al-Kharashī)."
+    },
+    explication: "Quarante bêtes : on en donne une. Quatre-vingts bêtes : combien ? Une encore, et non deux. C'est là que l'on se trompe. Certaines copies du livre de Khalīl portent « dans chaque quarantaine ». Al-Ḥaṭṭāb corrige : il faut enlever le mot « chaque ». Quarante n'est pas une tranche qui se répète : c'est le nombre où la zakât commence. Le mot arabe شَاة (châ) désigne une bête du petit bétail, mâle ou femelle, mouton ou chèvre.",
+    aqwal: [
+      { auteur: "Hadith rapporté par Ibn Wahb (par al-Mawwāq)", avis: "Rien jusqu'à quarante ; à quarante, une bête, jusqu'à cent vingt.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « الْغَنَمُ فِي أَرْبَعِينَ) مِنْهَا (شَاةٌ », « إلَى مِائَةٍ وَعِشْرِينَ » (al-Dardīr).",
+    tarjih_hattab: "Le mot « chaque » n'a pas sa place dans le texte : « وَالصَّوَابُ إسْقَاطُ لَفْظَةِ كُلِّ ».",
+    tanbihat: [
+      "Dans شَاةٌ, la marque finale indique une seule bête, et non une femelle (al-Dasūqī, al-Kharashī). C'est pourquoi Khalīl ajoute ensuite « mâle ou femelle »."
+    ],
+    divergences: [],
+    exemple: "Fatou possède trente-neuf brebis : elle ne doit rien. Sa sœur en possède quarante depuis un an : elle en donne une. Leur oncle en possède cent dix depuis un an : il en donne une seule, lui aussi.",
+    erreurs_frequentes: [
+      "Donner deux bêtes pour quatre-vingts moutons, comme obligation.",
+      "Compter une bête pour cinq, comme pour les chameaux."
+    ],
+    termes: [
+      { ar: "شَاة", translit: "châ", def: "Une bête du petit bétail : mouton ou chèvre, mâle ou femelle." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." },
+      { ar: "مَعْز", translit: "maʿz", def: "Les chèvres." }
+    ],
+    quiz: [
+      { q: "Combien donne-t-on pour quatre-vingts moutons ?", choix: ["Deux bêtes", "Une seule bête", "Aucune bête", "Quatre bêtes"], bonne: 1, explication: "« فِي الثَّمَانِينَ شَاتَيْنِ وَلَيْسَ كَذَلِكَ » (al-Kharashī)." },
+      { q: "Mise en situation : ton troupeau compte trente-huit chèvres depuis deux ans. Que dois-tu ?", choix: ["Rien", "Une chèvre", "La moitié d'une chèvre", "Une chèvre pour les deux années"], bonne: 0, explication: "« وَلَا زَكَاةَ فِي أَقَلَّ مِنْ ذَلِكَ » (al-Kharashī)." },
+      { q: "Quel mot al-Ḥaṭṭāb veut-il enlever de certaines copies ?", choix: ["« Quarante »", "« Mouton »", "« Chaque »", "« Mâle »"], bonne: 2, explication: "« وَالصَّوَابُ إسْقَاطُ لَفْظَةِ كُلِّ » (al-Ḥaṭṭāb)." },
+      { q: "Que désigne le mot « châ » ?", choix: ["Une brebis seulement", "Une chèvre seulement", "Un agneau de moins d'un an", "Un mouton ou une chèvre, mâle ou femelle"], bonne: 3, explication: "« التَّاءُ فِيهَا لِلْوَحْدَةِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "262" },
+    alertes: [
+      "ʿUlaysh (21614/533) explique « (فِي) كُلِّ (أَرْبَعِينَ) شَاةً », avec « chaque » : c'est ce qu'al-Ḥaṭṭāb et al-Kharashī écartent, car on donnerait alors deux bêtes pour quatre-vingts.",
+      "ʿUlaysh, al-Kharashī et le Mukhtaṣar seul portent « شَاةً » ; le texte retenu, « شَاةٌ », est celui de Mawāhib et d'al-Dardīr (n° 1504).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 435 (Shamela 21604, page 434) ; témoins : al-Kharashī et al-ʿAdawī (91/506) ; al-Mawwāq (21611/818) ; ʿUlaysh (21614/533) ; at-Tawḍīḥ (14442/778)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-17",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 17,
+    titre: "Cette bête, mâle ou femelle, a un an",
+    titre_ar: "جَذَعٌ أَوْ جَذَعَةٌ ذُو سَنَةٍ",
+    objectif: "Choisir une bête qui a l'âge demandé.",
+    matn: "جَذَعٌ أَوْ جَذَعَةٌ ذُو سَنَةٍ",
+    regle_pratique: "La bête que l'on donne, mouton ou chèvre, doit avoir un an révolu au moins. Elle peut être mâle ou femelle.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Le collecteur ne prend pas une bête plus jeune (al-Mudawwana, par al-Mawwāq)."
+    },
+    explication: "Khalīl nomme ici le جَذَع (jadhaʿ) : la bête d'un an. C'est le plus petit âge accepté. Pourquoi ne parle-t-il pas du ثَنِيّ (thanî), plus âgé, que l'on peut donner aussi ? Al-Dasūqī répond : sans doute parce que Khalīl indique seulement le minimum. Attention, le même mot n'a pas partout le même sens. Pour les chameaux, la jadhaʿa avait quatre ans. Pour les moutons et les chèvres, un an.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "On ne prend que le jadhaʿ ou le thanî, sauf si le propriétaire veut donner mieux. On ne prend rien de plus jeune que le jadhaʿ.", statut: "non_precise" },
+      { auteur: "At-Tawḍīḥ", avis: "L'âge le plus bas est le jadhaʿ, mouton ou chèvre, mâle ou femelle.", statut: "mashhur" },
+      { auteur: "Ibn al-Qaṣṣār (par at-Tawḍīḥ)", avis: "Le mâle de cet âge ne suffit pas : il faut une femelle.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « جَذَعٌ أَوْ جَذَعَةٌ ذُو سَنَةٍ » (al-Dardīr), « أَيْ تَامَّةٍ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Entre une bête d'un an et une bête plus âgée, qui choisit ? Le collecteur (Ashhab), ou le propriétaire (Ibn Nāfiʿ), d'après Ibn ʿArafa, cité par al-Mawwāq et al-Dasūqī."
+    ],
+    divergences: [
+      "L'âge du jadhaʿ (at-Tawḍīḥ) : un an (Ashhab, Ibn Nāfiʿ), dix mois (Ibn Wahb), huit mois (sans nom d'auteur), ou six mois (Ibn Ziyād). Khalīl et al-Dardīr retiennent un an."
+    ],
+    exemple: "Younes a soixante brebis. En janvier, il veut donner un bel agneau né en avril. L'agneau n'a que neuf mois. Younes choisit plutôt un mâle né deux hivers plus tôt : il a plus d'un an, il convient.",
+    erreurs_frequentes: [
+      "Donner un agneau de quelques mois.",
+      "Croire qu'il faut forcément une femelle."
+    ],
+    termes: [
+      { ar: "جَذَعُ الْغَنَمِ", translit: "jadhaʿou l-ghanam", def: "Mouton ou chèvre d'un an révolu : l'âge le plus bas accepté." },
+      { ar: "ثَنِيُّ الْغَنَمِ", translit: "thaniyyou l-ghanam", def: "Mouton ou chèvre plus âgé que le jadhaʿ, dont les dents de lait de devant sont tombées." },
+      { ar: "شَاة", translit: "châ", def: "Une bête du petit bétail : mouton ou chèvre, mâle ou femelle." }
+    ],
+    quiz: [
+      { q: "Quel est l'âge minimum de la bête donnée ?", choix: ["Un an révolu", "Six mois", "Deux ans révolus", "Quatre ans"], bonne: 0, explication: "« ذُو سَنَةٍ » : « أَيْ تَامَّةٍ » (al-Dasūqī)." },
+      { q: "Peut-on donner un mâle d'un an ?", choix: ["Non, jamais", "Oui, mais il en faut deux", "Seulement s'il n'y a aucune femelle", "Oui, comme une femelle"], bonne: 3, explication: "« أَيْ ذَكَرٌ أَوْ أُنْثَى » (al-Dasūqī)." },
+      { q: "Mise en situation : tu n'as que des agneaux de sept mois et des brebis de trois ans. Que donnes-tu ?", choix: ["Un agneau de sept mois", "Une bête qui a l'âge, comme une brebis", "Deux agneaux de sept mois", "Rien cette année"], bonne: 1, explication: "« وَلَا يَأْخُذْ أَقَلَّ مِنْ الْجَذَعِ » (al-Mudawwana, par al-Mawwāq)." },
+      { q: "La jadhaʿa des chameaux et celle des moutons ont-elles le même âge ?", choix: ["Oui : un an", "Oui : quatre ans", "Non : quatre ans et un an", "Non : un an et deux ans"], bonne: 2, explication: "Chameaux : fiche 12b ; moutons et chèvres : « ذُو سَنَةٍ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "262" },
+    alertes: [
+      "At-Tawḍīḥ (14442/779) relève une difficulté : si le jadhaʿ a un an révolu, il est déjà dans sa deuxième année, comme le thanî. Il propose deux réponses, sans trancher.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 435 (Shamela 21604, page 434) ; témoins : al-Kharashī et al-ʿAdawī (91/506) ; al-Mawwāq (21611/818–819) ; ʿUlaysh (21614/533) ; at-Tawḍīḥ (14442/778–779)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-18",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 18,
+    titre: "Une chèvre convient aussi",
+    titre_ar: "وَلَوْ مَعْزًا",
+    objectif: "Savoir si l'on peut donner une chèvre.",
+    matn: "وَلَوْ مَعْزًا",
+    regle_pratique: "Pour un troupeau de chèvres, on donne une bête d'un an du troupeau, mâle ou femelle : on n'est pas obligé de donner un mouton.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "« Même si c'est une chèvre », dit Khalīl. Il répond à un avis qui exigeait un mouton, même de celui qui n'élève que des chèvres. Al-Dardīr le rejette. Al-Ḥaṭṭāb pose alors une question. Khalīl semble accepter le jeune mâle d'un an. Or al-Mudawwana dit aussi que le collecteur ne prend pas de تَيْس (tays), de bouc. Un mâle d'un an n'est-il pas déjà un bouc ? Tout dépend de ce que l'on appelle « tays ». Pour certains, c'est un mâle encore trop jeune pour la reproduction : il vaut moins que ce qui est dû. Pour d'autres, c'est le mâle reproducteur : il vaut plus, et on ne le prend pas sans l'accord du propriétaire. Al-Ḥaṭṭāb propose une solution : à un an révolu, le mâle a passé l'âge du tays ; il convient donc.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (dans Mawāhib)", avis: "Le jadhaʿ du mouton et celui de la chèvre se valent pour la zakât.", statut: "mashhur" },
+      { auteur: "Mālik, al-Mudawwana (par Ibn Yūnus, dans Mawāhib)", avis: "Le mouton plus âgé, le thanî, se prend mâle ou femelle ; chez les chèvres, on ne prend que la femelle de cet âge.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Dasūqī)", avis: "La chèvre d'un an ne suffit pas, ni pour des moutons ni pour des chèvres.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَلَوْ) كَانَ (مَعْزًا) خِلَافًا لِمَنْ قَالَ يَتَعَيَّنُ الضَّأْنُ حَتَّى عَنْ الْمَعْزِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La plupart des savants de l'école expliquent « tays » par le mâle préparé pour la reproduction (al-Ḥaṭṭāb, après at-Tawḍīḥ).",
+      "Al-Ḥaṭṭāb ne présente sa solution que comme possible : il note lui-même qu'elle s'accorde mal avec une des paroles rapportées par Ibn Yūnus."
+    ],
+    divergences: [
+      "Le jeune bouc trop petit pour la reproduction : le collecteur ne peut pas l'accepter (Ibn Rushd, dans Mawāhib) ; al-ʿAdawī objecte qu'al-Mudawwana le permet s'il y voit un avantage."
+    ],
+    exemple: "Rachid garde quarante-cinq chèvres dans la montagne. Il n'a aucun mouton. Il donne une chèvre d'un an passé, et n'a pas à descendre au marché acheter une brebis.",
+    erreurs_frequentes: [
+      "Obliger un éleveur de chèvres à donner un mouton.",
+      "Prendre le bouc reproducteur sans l'accord de l'éleveur."
+    ],
+    termes: [
+      { ar: "مَعْز", translit: "maʿz", def: "Les chèvres." },
+      { ar: "جَذَعُ الْغَنَمِ", translit: "jadhaʿou l-ghanam", def: "Mouton ou chèvre d'un an révolu : l'âge le plus bas accepté." },
+      { ar: "تَيْس", translit: "tays", def: "Bouc ; selon les savants, le mâle trop jeune pour la reproduction, ou le mâle reproducteur." }
+    ],
+    quiz: [
+      { q: "Tu n'élèves que des chèvres. Dois-tu donner un mouton ?", choix: ["Oui, toujours", "Non, une chèvre convient", "Oui, à partir de cent bêtes", "Non, tu ne dois rien"], bonne: 1, explication: "« وَلَوْ مَعْزًا »." },
+      { q: "Mise en situation : ton seul bouc reproducteur fait vivre le troupeau. Le collecteur le veut. Peut-il le prendre ?", choix: ["Oui, c'est son choix", "Oui, s'il te paie", "Pas sans ton accord", "Oui, s'il a plus d'un an"], bonne: 2, explication: "« فَلَا يَأْخُذُهُ إلَّا بِرِضَا رَبِّ الْمَاشِيَةِ » (dans Mawāhib)." },
+      { q: "Pourquoi le mot « tays » pose-t-il problème ?", choix: ["On lui donne plusieurs sens", "Il désigne un mouton", "Il n'est pas arabe", "Il ne figure dans aucun texte"], bonne: 0, explication: "« قِيلَ هُوَ الذَّكَرُ مِنْ الْمَعْزِ دُونَ سِنِّ الْفَحْلِ », ou « هُوَ الْفَحْلُ الَّذِي يُطْرِقُ » (dans Mawāhib)." },
+      { q: "Le jadhaʿ de la chèvre et celui du mouton sont-ils traités de la même façon ?", choix: ["Non, il faut deux chèvres", "Non, la chèvre doit avoir trois ans", "Oui, mais seulement pour les femelles", "Oui, ils se valent"], bonne: 3, explication: "« وَالْجَذَعُ مِنْ الضَّأْنِ وَالْمَعْزِ فِي أَخْذِ الصَّدَقَةِ سَوَاءٌ » (al-Mudawwana)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "262-263" },
+    alertes: [
+      "La règle vise un troupeau de chèvres : al-Dasūqī (21604/434) et ʿUlaysh (21614/533) limitent ainsi ce segment. Pour un troupeau mêlé, voir les fiches à partir de 19.",
+      "L'avis d'Ibn al-Qaṣṣār est rapporté de deux façons : la femelle seule, chez les moutons et les chèvres (at-Tawḍīḥ) ; ou chez les chèvres seulement (al-Dasūqī).",
+      "Texte : al-Mawwāq (21611/818) porte « وَالتَّيْسُ دُونَ الْعَمَلِ » ; Mawāhib (569/812) a « دُونَ الْفَحْلِ », retenu (n° 1529).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 435 (Shamela 21604, page 434) ; témoins : al-Kharashī et al-ʿAdawī (91/506) ; al-Mawwāq (21611/818) ; ʿUlaysh (21614/533) ; at-Tawḍīḥ (14442/778)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-18b",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 18,
+    titre: "Deux bêtes à partir de cent vingt et une, trois à partir de deux cent une, puis une par centaine",
+    titre_ar: "وَفِي مِائَةٍ وَإِحْدَى وَعِشْرِينَ شَاتَانِ وَفِي مِائَتَيْنِ وَشَاةٍ ثَلَاثٌ وَفِي أَرْبَعِمِائَةٍ أَرْبَعٌ ثُمَّ لِكُلِّ مِائَةٍ شَاةٌ",
+    objectif: "Connaître les paliers des moutons et des chèvres.",
+    matn: "وَفِي مِائَةٍ وَإِحْدَى وَعِشْرِينَ شَاتَانِ وَفِي مِائَتَيْنِ وَشَاةٍ ثَلَاثٌ وَفِي أَرْبَعِمِائَةٍ أَرْبَعٌ ثُمَّ لِكُلِّ مِائَةٍ شَاةٌ",
+    regle_pratique: "De 121 à 200 bêtes : deux. De 201 à 399 : trois. À 400 : quatre. Ensuite, une de plus à chaque centaine entière.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Entre deux paliers, les bêtes en plus ne changent rien."
+    },
+    explication: "On a vu qu'une seule bête suffit de quarante à cent vingt. À cent vingt et une, on passe à deux. À deux cent une, on passe à trois. Puis vient un long palier : jusqu'à trois cent quatre-vingt-dix-neuf, on en donne toujours trois. À quatre cents, quatre. À partir de là, le calcul devient simple : autant de bêtes que de centaines entières. Cinq cents : cinq. Cinq cent quatre-vingts : cinq encore.",
+    aqwal: [
+      { auteur: "Hadith (par al-Mawwāq)", avis: "Deux bêtes de cent vingt et une à deux cents ; trois à partir de deux cent une ; au-delà de trois cents, une par centaine.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « ثَلَاثٌ) إلَى ثَلَاثِمِائَةٍ وَتِسْعَةٍ وَتِسْعِينَ (وَفِي أَرْبَعِمِائَةٍ أَرْبَعٌ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "« Puis une par centaine » s'entend après quatre cents : « أَيْ بَعْدَ الْأَرْبَعمِائَةِ شَاةٍ » (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Idriss possède trois cent soixante moutons depuis un an. Ce nombre est entre 201 et 399 : il donne trois bêtes. L'année suivante, il en a quatre cent dix : il en donne quatre.",
+    erreurs_frequentes: [
+      "Donner quatre bêtes dès trois cent une.",
+      "Ajouter une bête pour une centaine commencée."
+    ],
+    termes: [
+      { ar: "شَاة", translit: "châ", def: "Une bête du petit bétail : mouton ou chèvre, mâle ou femelle." },
+      { ar: "وَقَص", translit: "waqas", def: "Les bêtes en plus, entre deux paliers, pour lesquelles on ne donne rien." },
+      { ar: "جَذَعُ الْغَنَمِ", translit: "jadhaʿou l-ghanam", def: "Mouton ou chèvre d'un an révolu : l'âge le plus bas accepté." }
+    ],
+    quiz: [
+      { q: "Combien donne-t-on pour trois cent cinquante moutons ?", choix: ["Quatre bêtes", "Deux bêtes", "Trois bêtes", "Trois bêtes et demie"], bonne: 2, explication: "« إلَى ثَلَاثِمِائَةٍ وَتِسْعَةٍ وَتِسْعِينَ » (al-Dardīr)." },
+      { q: "À partir de quel nombre donne-t-on deux bêtes ?", choix: ["Quatre-vingts", "Cent vingt et un", "Cent", "Deux cents"], bonne: 1, explication: "« وَفِي مِائَةٍ وَإِحْدَى وَعِشْرِينَ شَاتَانِ »." },
+      { q: "Mise en situation : tu as sept cent quarante moutons. Combien en donnes-tu ?", choix: ["Huit", "Six", "Dix-huit", "Sept"], bonne: 3, explication: "« ثُمَّ لِكُلِّ مِائَةٍ شَاةٌ » : sept centaines entières." },
+      { q: "Tu passes de deux cents à deux cent une bêtes. Que se passe-t-il ?", choix: ["Tu donnes trois bêtes au lieu de deux", "Rien ne change", "Tu donnes quatre bêtes", "Tu donnes une bête de moins"], bonne: 0, explication: "« وَفِي مِائَتَيْنِ وَشَاةٍ ثَلَاثٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "262" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 435 (Shamela 21604, page 434) ; témoins : al-Kharashī et al-ʿAdawī (91/506) ; al-Mawwāq (21611/819) ; ʿUlaysh (21614/533) ; at-Tawḍīḥ (14442/778)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-18c",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 18,
+    titre: "On donne des bêtes de qualité moyenne, ni les meilleures ni les moins bonnes",
+    titre_ar: "وَلَزِمَ الْوَسَطُ وَلَوْ انْفَرَدَ الْخِيَارُ أَوْ الشِّرَارُ إلَّا أَنْ يَرَى السَّاعِي أَخْذَ الْمَعِيبَةِ لَا الصَّغِيرَةِ",
+    objectif: "Choisir une bête de qualité moyenne.",
+    matn: "وَلَزِمَ الْوَسَطُ وَلَوْ انْفَرَدَ الْخِيَارُ أَوْ الشِّرَارُ إلَّا أَنْ يَرَى السَّاعِي أَخْذَ الْمَعِيبَةِ لَا الصَّغِيرَةِ",
+    regle_pratique: "On donne une bête de qualité moyenne : ni parmi les meilleures, ni parmi les moins bonnes. On peut offrir mieux si l'on veut.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si tout le troupeau est excellent, ou tout entier mauvais, le propriétaire doit quand même apporter une bête moyenne (al-Dasūqī)."
+    },
+    explication: "La zakât ne doit ni ruiner l'éleveur, ni léser le pauvre. On ne prend donc pas les meilleures bêtes : celle qui va mettre bas, celle qui donne du lait, le mâle reproducteur, la bête que l'on engraisse. On ne prend pas non plus les mauvaises : la malade, celle qui a un défaut, le petit. Et si le troupeau n'a que des bêtes magnifiques ? On ne force pas l'éleveur : il donne une bête moyenne, prise ailleurs. Et s'il n'a que des bêtes malades ? Même réponse. Une exception : le collecteur peut prendre une bête qui a un défaut, s'il y voit un avantage pour les pauvres. Par exemple, une boiteuse bien grasse, dont ils mangeront la viande. Mais il ne prend jamais une bête trop jeune.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Le collecteur peut prendre la bête à défaut, le bouc ou la vieille bête, si c'est mieux ; des petits, il ne prend rien.", statut: "non_precise" },
+      { auteur: "At-Tawḍīḥ, d'après al-Mudawwana", avis: "Si toutes les bêtes sont excellentes, ou toutes mauvaises, l'éleveur apporte une bête qui convient.", statut: "mashhur" },
+      { auteur: "Ibn al-Qāsim (par al-ʿAdawī)", avis: "Pour la bête à défaut, l'accord du propriétaire n'est pas nécessaire.", statut: "qawl" },
+      { auteur: "Ibn al-Mawwāz (par al-ʿAdawī)", avis: "Il faut l'accord des deux.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَلَزِمَ الْوَسَطُ) فِي الْإِبِلِ وَالْبَقَرِ وَالْغَنَمِ » (al-Dardīr). Pour la bête à défaut, al-Dasūqī exige l'accord du propriétaire : « وَلَكِنْ بِرِضَا رَبِّهَا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La règle vaut pour les trois espèces : chameaux, bovins, moutons et chèvres (al-Dardīr).",
+      "At-Tawḍīḥ rappelle les hadiths : on ne prend pas aux gens leurs meilleures bêtes, ni pour la zakât une bête trop vieille ou qui a un défaut."
+    ],
+    divergences: [
+      "Tout le troupeau est excellent, ou mauvais (at-Tawḍīḥ) : l'éleveur apporte une bête qui convient (avis le plus répandu, al-Mudawwana) ; on prend dans le troupeau ; on y prend sauf s'il est excellent ; on y prend sauf si ce sont des petits.",
+      "Bête à défaut, prise dans l'intérêt des pauvres : avec l'accord du propriétaire (Ibn al-Mawwāz, al-Dasūqī), ou sans (Ibn al-Qāsim)."
+    ],
+    exemple: "Aïcha a cinquante brebis. Trois sont superbes et pleines, deux sont malades. Elle donne une brebis ordinaire, en bonne santé. Sa voisine, dont toutes les bêtes ont la gale, en achète une saine au marché.",
+    erreurs_frequentes: [
+      "Se débarrasser de sa bête malade en la donnant.",
+      "Exiger d'un éleveur sa plus belle bête."
+    ],
+    termes: [
+      { ar: "كَرَائِمُ الْأَمْوَالِ", translit: "karâ'imou l-amwâl", def: "Les bêtes de grand prix, que l'on ne prend pas au propriétaire sans son accord." },
+      { ar: "سَخْلَة", translit: "sakhla", def: "Le petit de la brebis ou de la chèvre, trop jeune pour être donné." },
+      { ar: "ذَاتُ الْعَوَارِ", translit: "dhâtou l-ʿawâr", def: "La bête qui a un défaut." },
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." }
+    ],
+    quiz: [
+      { q: "Quelle bête donne-t-on ?", choix: ["La plus belle", "La plus faible", "La plus jeune", "Une bête de qualité moyenne"], bonne: 3, explication: "« وَلَزِمَ الْوَسَطُ »." },
+      { q: "Mise en situation : toutes tes brebis sont malades. Que fais-tu ?", choix: ["Tu te procures une bête moyenne et saine", "Tu donnes la moins malade, d'office", "Tu ne donnes rien", "Tu donnes deux malades"], bonne: 0, explication: "« فَإِنَّ السَّاعِيَ لَا يَأْخُذُ مِنْهَا شَيْئًا وَيَلْزَمُ رَبَّهَا الْوَسَطُ » (al-Dasūqī)." },
+      { q: "Quand le collecteur peut-il prendre une bête qui a un défaut ?", choix: ["Quand il est pressé", "Quand l'éleveur est riche", "Si c'est mieux pour les pauvres", "Jamais, dans aucun cas"], bonne: 2, explication: "« أَحَظَّ لِلْفُقَرَاءِ فَلَهُ ذَلِكَ » (al-Dasūqī)." },
+      { q: "Et une bête trop jeune ?", choix: ["Il la prend si elle est grasse", "Il ne la prend pas", "Il en prend deux", "Il la prend si l'éleveur insiste"], bonne: 1, explication: "« لَا الصَّغِيرَةِ » : « فَلَيْسَ لَهُ أَخْذُهَا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "262" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Texte : al-Dardīr (21604/434) porte « الَّتِي تَبْلُغُ سِنَّ الْإِجْزَاءِ » ; il manque la négation. Corrigé d'après ʿUlaysh (21614/534) : « الَّتِي لَمْ تَبْلُغْ السِّنَّ الْوَاجِبَ » (n° 1530).",
+      "Texte : al-Dasūqī (21604/434) porte « لِبُلُوغِهَا مِنْ الْإِجْزَاءِ » ; lire « سِنَّ الْإِجْزَاءِ », d'après al-Kharashī (91/506) (n° 1531).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 435 (Shamela 21604, page 434) ; témoins : al-Kharashī et al-ʿAdawī (91/506) ; al-Mawwāq (21611/819–820) ; ʿUlaysh (21614/533–534) ; at-Tawḍīḥ (14442/779–781)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-257 */
+  /* FIN-UNITE-258 */
 ]);
