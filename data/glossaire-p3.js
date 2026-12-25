@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.69
+/* Données — Glossaire, partie 3 — v2.70
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -233,7 +233,8 @@
    v2.66 : 3 termes de l’unité 269 (zak-01-02-21 à -24c) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.67 : 1 terme de l’unité 270 (zak-01-02-25 à -28b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.68 : 5 termes de l’unité 272 (zak-01-03-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.69 : 5 termes de l’unité 273 (zak-01-03-06b à -12) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.69 : 5 termes de l’unité 273 (zak-01-03-06b à -12) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.70 : 5 termes de l’unité 274 (zak-01-03-13 à -18) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1243,6 +1244,12 @@ App.data.ajouterTermes([
   { ar: "مُحْتَكِر", translit: "mouhtakir", def: "Ici, commerçant qui garde sa marchandise en attendant que son prix monte." },
   { ar: "مَدْفُونَة", translit: "madfoûna", def: "Enterrée ; ici, la somme d'or ou d'argent que l'on a cachée sous terre." },
   { ar: "لُقَطَة", translit: "louqata", def: "Bien perdu que quelqu'un a ramassé." },
-  { ar: "ضَمَان", translit: "damân", def: "Garantie : le fait de devoir rembourser un bien s'il est perdu ou abîmé." }
+  { ar: "ضَمَان", translit: "damân", def: "Garantie : le fait de devoir rembourser un bien s'il est perdu ou abîmé." },
+  /* Unité 274 */
+  { ar: "مَدِين", translit: "madîn", def: "Endetté : celui qui doit une somme ou un bien à quelqu'un." },
+  { ar: "صِيَاغَة", translit: "siyâgha", def: "Travail de l'orfèvre : la forme donnée à l'or ou à l'argent." },
+  { ar: "سِكَّة", translit: "sikka", def: "Frappe : la marque qui fait d'un morceau de métal une pièce de monnaie." },
+  { ar: "حُلِيّ", translit: "houliyy", def: "Bijoux et ornements d'or ou d'argent." },
+  { ar: "تِبْر", translit: "tibr", def: "Or ou argent brut, qui n'est ni frappé en pièces ni travaillé en bijou." }
 /* FIN-GLOSSAIRE */
 ]);
