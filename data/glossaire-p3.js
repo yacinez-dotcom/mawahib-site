@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.62
+/* Données — Glossaire, partie 3 — v2.63
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -226,7 +226,8 @@
    v2.59 : 3 termes de l’unité 261 (zak-01-01-30 à -37) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.60 : 3 termes de l’unité 262 (zak-01-01-37b à -41) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.61 : 2 termes de l’unité 263 (zak-01-01-42 à -47) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.62 : 1 terme de l’unité 264 (zak-01-01-48 à -53b) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.62 : 1 terme de l’unité 264 (zak-01-01-48 à -53b) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.63 : 7 termes de l’unité 266 (zak-01-02-01 à -06b) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1197,6 +1198,14 @@ App.data.ajouterTermes([
   { ar: "الثُّرَيَّا", translit: "ath-thourayyâ", def: "Les Pléiades : un groupe d'étoiles serrées. Leur lever à l'aube annonce la saison chaude." },
   { ar: "ثُلُث", translit: "thoulouth", def: "Le tiers des biens du défunt : la part sur laquelle on exécute son testament." },
   /* Unité 264 */
-  { ar: "هَارِب", translit: "hârib", def: "Celui qui fuit le collecteur avec son troupeau, pour ne pas payer la zakât." }
+  { ar: "هَارِب", translit: "hârib", def: "Celui qui fuit le collecteur avec son troupeau, pour ne pas payer la zakât." },
+  /* Unité 266 */
+  { ar: "وَسْق", translit: "wasq", def: "Mesure de volume : soixante sâʿ. Cinq wasq font le minimum des récoltes." },
+  { ar: "مُدّ", translit: "moudd", def: "Mesure de volume : ce que contiennent deux mains réunies, de taille moyenne, ni fermées ni étalées." },
+  { ar: "خَرَاج", translit: "kharâj", def: "Somme due chaque année au trésor pour certaines terres, comme un loyer." },
+  { ar: "رِطْل", translit: "ratl", def: "Unité de poids ; celui de Bagdad vaut cent vingt-huit dirhams. On dit aussi « ritl »." },
+  { ar: "دِرْهَمُ الْكَيْلِ", translit: "dirhamou l-kayl", def: "Le dirham qui sert à régler les mesures : cinquante grains d'orge moyens et deux cinquièmes." },
+  { ar: "قَطَانِيّ", translit: "qatânî", def: "Les sept légumes secs soumis à la zakât : pois chiches, fèves, doliques, lentilles, lupin, gesses et pois." },
+  { ar: "زَبِيب", translit: "zabîb", def: "Les raisins secs." }
 /* FIN-GLOSSAIRE */
 ]);
