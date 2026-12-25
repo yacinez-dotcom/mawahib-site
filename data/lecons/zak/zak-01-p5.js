@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 5 — v1.1
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 5 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-03 (l'or et l'argent).
@@ -7,7 +7,10 @@
           (91/535–536), al-Mawwāq (21611/869–873), ʿUlaysh (21614/566–568), at-Tawḍīḥ (14442/723), Ibn ʿArafa (16968/408–409).
    v1.1 : unité 275 — zak-01-03-18b à -23, les bijoux dispensés et ceux qui ne le sont pas (Mawāhib, t. 2, p. 299–301 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 460–461) (2026-12-25) ; n° 1627 et 1628 ; témoins : al-Kharashī et al-ʿAdawī
-          (91/536–537), al-Mawwāq (21611/871–874), ʿUlaysh (21614/568–569), Ibn ʿArafa (16968/409–410). */
+          (91/536–537), al-Mawwāq (21611/871–874), ʿUlaysh (21614/568–569), Ibn ʿArafa (16968/409–410).
+   v1.2 : unité 276 — zak-01-03-24 à -29b, le gain d'un commerce, puis l'argent nouveau (Mawāhib, t. 2, p. 301–304 ;
+          al-Dardīr / al-Dasūqī, t. 1, p. 461–464) (2026-12-25) ; n° 1629 à 1631 ; témoins : al-Kharashī et al-ʿAdawī
+          (91/537–540), al-Mawwāq (21611/875–878), ʿUlaysh (21614/569–571). */
 App.data.ajouterFiches([
   /* Unité 274 — zak-01-03-13 à -18 : l'argent hérité ou légué, les dettes, le poids et la valeur, les bijoux */
   {
@@ -767,6 +770,385 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 461 (Shamela 21604, page 460) ; témoins : al-Kharashī et al-ʿAdawī (91/537) ; al-Mawwāq (21611/871, 874) ; ʿUlaysh (21614/569)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-275 */
+  /* Unité 276 — zak-01-03-24 à -29b : le gain d'un commerce, puis l'argent nouveau */
+  {
+    id: "zak-01-03-24",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 24,
+    titre: "Le gain d'un commerce suit l'année de son capital",
+    titre_ar: "وَضُمَّ الرِّبْحُ لِأَصْلِهِ",
+    objectif: "Savoir quand donner la zakât sur ce que l'on gagne en vendant.",
+    matn: "وَضُمَّ الرِّبْحُ لِأَصْلِهِ",
+    regle_pratique: "Ce que tu gagnes en vendant suit l'année de l'argent que tu avais au départ. Quand cette année se termine, tu donnes la zakât sur le tout, même si le gain date d'hier.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Faut-il attendre un an pour chaque gain ? Non : un commerçant n'en finirait pas. Khalīl rattache le رِبْح (ribh), le gain, à son capital. La Mudawwana compare avec un troupeau : les petits suivent l'année de leurs mères. Al-Dardīr donne un cas étonnant. Un homme possède un seul dinar le premier mouharram. Il fait du commerce, et ce dinar devient vingt. Son année finit le premier mouharram suivant. Un dinar tout seul n'était pourtant pas soumis à la zakât. Et si l'on n'atteint le minimum qu'après la fin de l'année ? On donne la zakât le jour où on l'atteint, et ce jour devient la nouvelle date (al-Dasūqī). Attention au mot « gain » : il s'agit de ce que l'on a acheté pour le revendre. La vente d'un objet personnel suit une autre règle (fiche 28).",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, al-Mudawwana", avis: "Le gain suit l'année de son capital, que celui-ci atteigne le minimum ou non.", statut: "mashhur" },
+      { auteur: "Ibn ʿAbd al-Ḥakam (par al-Dasūqī et ʿUlaysh)", avis: "Une nouvelle année commence pour le gain, comme pour un cadeau.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « أَيْ لِحَوْلِ أَصْلِهِ وَلَوْ أَقَلَّ مِنْ نِصَابٍ وَلَا يَسْتَقْبِلُ بِهِ مِنْ حِينِ ظُهُورِهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "L'année est finie, la zakât n'a pas encore été donnée, et l'on achète une marchandise que l'on revend avec un gain. Si l'argent de départ atteignait le minimum, on donne sur lui seul ; le gain attend l'année suivante. S'il ne l'atteignait pas, on donne sur le tout le jour de la vente (al-Ḥaṭṭāb, d'après la transmission d'Ibn al-Qāsim)."
+    ],
+    divergences: [],
+    exemple: "Au début de rajab, Salim a dix dinars. Il achète et revend des tissus toute l'année. Une semaine avant la fin, il n'a encore que quinze dinars. Puis une belle vente le porte à vingt-quatre. Au rajab suivant, il donne la zakât sur vingt-quatre dinars : six dixièmes de dinar.",
+    erreurs_frequentes: [
+      "Compter une année à part pour chaque vente.",
+      "Ne donner que sur l'argent de départ, en oubliant le gain."
+    ],
+    termes: [
+      { ar: "رِبْح", translit: "ribh", def: "Gain : ce que le prix de vente d'une marchandise dépasse de son prix d'achat." },
+      { ar: "تِجَارَة", translit: "tijâra", def: "Commerce : acheter pour revendre avec un gain." }
+    ],
+    quiz: [
+      { q: "Tu commerces depuis onze mois. Tu fais un gain aujourd'hui. Quand donnes-tu la zakât dessus ?", choix: ["Dans un an", "Dans un mois, avec ton capital", "Jamais", "Aujourd'hui"], bonne: 1, explication: "« لِأَنَّ رِبْحَ الْمَالِ مِنْهُ وَحَوْلَهُ حَوْلُ أَصْلِهِ » (al-Mudawwana, par al-Mawwāq)." },
+      { q: "Le capital de départ n'atteignait pas le minimum. Le gain suit-il quand même son année ?", choix: ["Non, jamais", "Non, il faut une nouvelle année", "Seulement si le gain est en or", "Oui"], bonne: 3, explication: "« كَانَ الْأَصْلُ نِصَابًا أَمْ لَا » (al-Mudawwana, par al-Mawwāq)." },
+      { q: "À quoi la Mudawwana compare-t-elle le gain ?", choix: ["Aux petits d'un troupeau", "À une récolte", "À un trésor", "À une dette"], bonne: 0, explication: "« كَوِلَادَةِ الْمَاشِيَةِ » (al-Mawwāq)." },
+      { q: "Mise en situation : ton année s'est finie avec quinze dinars. Un mois plus tard, une vente te porte à vingt-deux. Que fais-tu ?", choix: ["Tu attends onze mois", "Tu ne donnes que sur sept", "Tu donnes la zakât sur vingt-deux tout de suite", "Tu donnes sur quinze"], bonne: 2, explication: "« فَإِنْ تَمَّ النِّصَابُ بِالرِّبْحِ بَعْدَ الْحَوْلِ زُكِّيَ حِينَئِذٍ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "301-302" },
+    alertes: [
+      "La fiche parle de l'argent en main après la vente. La marchandise encore en stock est étudiée plus loin.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 461 (Shamela 21604, page 460) ; témoins : al-Kharashī et al-ʿAdawī (91/537–538) ; al-Mawwāq (21611/875) ; ʿUlaysh (21614/569)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-24b",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 24,
+    titre: "De même pour ce que rapporte un bien que l'on a loué afin de le relouer",
+    titre_ar: "كَغَلَّةِ مُكْتَرًى لِلتِّجَارَةِ",
+    objectif: "Savoir compter l'année pour l'argent gagné en relouant un bien.",
+    matn: "كَغَلَّةِ مُكْتَرًى لِلتِّجَارَةِ",
+    regle_pratique: "Tu loues un bien exprès pour le relouer à d'autres. Ce que cela te rapporte suit l'année de l'argent que tu as payé, comme un gain de commerce.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Un homme prend une maison en location, non pour y vivre, mais pour la relouer plus cher. Qu'a-t-il acheté ? L'usage de la maison. Que vend-il ? Ce même usage. Il a donc acheté pour revendre : c'est un commerce, et son loyer est un gain. Mais Khalīl pèse ses mots, et deux cas voisins sont différents. Premier cas : on a acheté la maison elle-même, pour en faire commerce, et on la loue en attendant de la vendre. Second cas : on louait la maison pour y habiter, puis un imprévu fait qu'on la reloue. Dans ces deux cas, le loyer est de l'argent nouveau : on compte une année à partir du jour où on le reçoit.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (al-Kharashī, al-Dasūqī)", avis: "Ce loyer est un gain ; il suit l'année de l'argent payé.", statut: "mashhur" },
+      { auteur: "Ashhab (al-Kharashī, al-Dasūqī)", avis: "Ce loyer est de l'argent nouveau : une année à partir de sa réception.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَتُضَمُّ لِلْأَصْلِ فَيَكُونُ حَوْلُهَا حَوْلَ الْأَصْلِ وَلَوْ كَانَ أَقَلَّ مِنْ نِصَابٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Ibn Bashīr dit qu'il n'y a pas de désaccord sur ce point (al-Mawwāq) ; al-Kharashī et al-Dasūqī rapportent pourtant celui d'Ashhab."
+    ],
+    exemple: "Fouad donne sa zakât chaque année en ramadan. En dhou al-qaʿda, il paie vingt dinars pour louer un grand local, qu'il reloue aussitôt à des artisans. Un mois après, il a reçu vingt-six dinars. Au ramadan suivant, il donne la zakât dessus, sans attendre une année depuis le loyer.",
+    erreurs_frequentes: [
+      "Étendre la règle au loyer d'une maison dont on est propriétaire.",
+      "L'étendre au logement que l'on habitait et que l'on reloue par hasard."
+    ],
+    termes: [
+      { ar: "غَلَّة", translit: "ghalla", def: "Ce que rapporte un bien que l'on garde : loyer, fruits d'un arbre…" },
+      { ar: "كِرَاء", translit: "kirâ'", def: "Location : laisser l'usage d'une chose contre un prix." }
+    ],
+    quiz: [
+      { q: "Pourquoi ce loyer est-il considéré comme un gain de commerce ?", choix: ["Parce qu'il est élevé", "Parce que toute location est un commerce", "Parce que la maison lui appartient", "Parce qu'il a acheté l'usage du bien pour le revendre"], bonne: 3, explication: "« لِأَنَّهُ إنَّمَا اشْتَرَى مَنَافِعَ الدَّارِ بِقَصْدِ الرِّبْحِ وَالتِّجَارَةِ » (al-Dasūqī)." },
+      { q: "Tu as acheté une maison pour la revendre, et tu la loues en attendant. Quand commence l'année du loyer ?", choix: ["Le jour où tu le reçois", "Le jour de l'achat", "Le jour de la revente", "Le premier mouharram"], bonne: 0, explication: "« فَإِنَّهُ يَسْتَقْبِلُ بِهَا حَوْلًا بَعْدَ قَبْضِهَا » (al-Dardīr)." },
+      { q: "Qui compte une nouvelle année pour le loyer d'un bien reloué ?", choix: ["Ibn al-Qāsim", "Khalīl", "Ashhab", "Al-Dardīr"], bonne: 2, explication: "« خِلَافًا لِأَشْهَبَ الْقَائِلِ أَنَّ غَلَّةَ الْمُكْتَرِي لِلتِّجَارَةِ فَائِدَةٌ » (al-Dasūqī)." },
+      { q: "Mise en situation : tu loues un appartement pour y vivre. Tu pars six mois et tu le reloues. Quelle règle suit cet argent ?", choix: ["Celle du gain de commerce", "Une année à partir de sa réception", "Aucune zakât, jamais", "La zakât tout de suite"], bonne: 1, explication: "« أَوْ مُكْتَرًى لِلْقِنْيَةِ فَأَكْرَاهُ لِأَمْرٍ حَدَثَ » (al-Dardīr) : c'est de l'argent nouveau." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "301-302" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib, et non commenté par al-Ḥaṭṭāb : la fiche suit al-Dardīr et les témoins ; la référence est celle des segments voisins.",
+      "La fiche parle seulement de la zakât. Si un contrat de location interdit de relouer, c'est une autre question.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 461–462 (Shamela 21604, pages 460–461) ; témoins : al-Kharashī et al-ʿAdawī (91/538) ; al-Mawwāq (21611/875) ; ʿUlaysh (21614/569)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-25",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 25,
+    titre: "Même si le capital est emprunté et que l'on n'a rien d'autre pour le rendre",
+    titre_ar: "وَلَوْ رِبْحَ دَيْنٍ لَا عِوَضَ لَهُ عِنْدَهُ",
+    objectif: "Savoir ce que l'on doit sur un gain fait avec de l'argent emprunté.",
+    matn: "وَلَوْ رِبْحَ دَيْنٍ لَا عِوَضَ لَهُ عِنْدَهُ",
+    regle_pratique: "Tu commerces avec de l'argent emprunté, et tu n'as rien d'autre pour le rendre. Un an après l'emprunt, mets de côté ce que tu dois. Si ton gain, à lui seul, atteint le minimum, tu donnes la zakât sur ce gain.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si le gain seul n'atteint pas le minimum, rien n'est dû, même si gain et emprunt réunis l'atteignent (al-Dasūqī)."
+    },
+    explication: "Peut-on devoir la zakât sur un gain, quand le capital n'est même pas à soi ? Oui. Tu empruntes vingt dinars, tu les fais travailler un an, et tu en retires cinquante. Vingt retournent au prêteur. Les trente autres sont bien à toi, et ils dépassent le minimum. Leur année n'a pas commencé le jour du gain, mais le jour de l'emprunt, car depuis ce jour tu répondais de cet argent. Tu achètes à crédit au lieu d'emprunter ? L'année part alors du jour de l'achat. Si tu as par ailleurs de quoi rembourser, c'est encore plus simple : tu donnes sur les cinquante (al-Dardīr).",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, et l'avis auquel Mālik est revenu (par al-Mawwāq)", avis: "On donne la zakât sur le gain, un an après l'emprunt ou l'achat à crédit.", statut: "mashhur" },
+      { auteur: "Mālik, transmis par Ibn Wahb (al-Bājī, par al-Mawwāq)", avis: "Ce gain est de l'argent nouveau : une nouvelle année commence.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَإِنَّهُ يُزَكِّي لِثَلَاثِينَ مِنْ يَوْمِ السَّلَفِ أَوْ الشِّرَاءِ وَأَوْلَى إنْ كَانَ عِنْدَهُ عِوَضٌ وَيُزَكِّي الْخَمْسِينَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Rushd distingue les départs : emprunt d'argent, le jour de l'emprunt ; emprunt d'une marchandise, le jour où l'on commence à en faire commerce ; achat à crédit pour le commerce, le jour de l'achat.",
+      "La marchandise achetée n'a pas besoin de rester un an chez toi. C'est l'année de l'emprunt qui compte (al-Ḥaṭṭāb, contre ce que laisse entendre at-Tawḍīḥ).",
+      "On te confie de l'argent à faire travailler, sans que tu en répondes : pour ton gain, tous sont d'accord, une nouvelle année commence."
+    ],
+    divergences: [
+      "Al-Dasūqī et ʿUlaysh attribuent à Ashhab l'avis de la nouvelle année. Mais al-Bājī rapporte d'Ashhab, d'après Mālik, que l'on donne la zakât sur le gain dès la vente, après une année (al-Mawwāq)."
+    ],
+    exemple: "Le 10 chaʿban, Rayan emprunte cent dinars à son oncle, sans intérêt. Il n'a rien d'autre. Il achète des outils, les revend, recommence. Le 10 chaʿban suivant, il a cent trente dinars. Il en met cent de côté pour son oncle, et donne la zakât sur trente : trois quarts de dinar.",
+    erreurs_frequentes: [
+      "Se croire dispensé parce que le capital est emprunté.",
+      "Compter l'argent emprunté avec le gain pour atteindre le minimum, quand on n'a rien d'autre."
+    ],
+    termes: [
+      { ar: "قَرْض", translit: "qard", def: "Prêt : remettre une chose à quelqu'un, à charge d'en rendre l'équivalent." },
+      { ar: "دَيْن", translit: "dayn", def: "Dette : ce que l'on doit à quelqu'un." }
+    ],
+    quiz: [
+      { q: "Tu empruntes cinquante dinars, ton seul argent. Un an après, tu en as soixante-quinze. Sur quoi donnes-tu ?", choix: ["Sur vingt-cinq", "Sur soixante-quinze", "Sur cinquante", "Sur rien"], bonne: 0, explication: "« قَضَى الْمِائَةَ وَزَكَّى مَا بَقِيَ إنْ كَانَ مَا بَقِيَ تَجِبُ فِيهِ الزَّكَاةُ » (Mālik, dans Mawāhib) : on rend, puis on donne sur le reste." },
+      { q: "De quel jour part l'année, pour de l'argent emprunté ?", choix: ["Du jour de la vente", "Du jour où tu rembourses", "Du jour de l'emprunt", "Du jour où tu fais tes comptes"], bonne: 2, explication: "« مَحْسُوبٌ مِنْ يَوْمِ تَسَلَّفَ الدَّنَانِيرَ » (Ibn Rushd, dans Mawāhib)." },
+      { q: "Tu as emprunté vingt dinars et gagné douze. Tu n'as rien d'autre. Que dois-tu ?", choix: ["La zakât sur trente-deux", "Rien", "La zakât sur douze", "La zakât sur vingt"], bonne: 1, explication: "« أَنَّ الرِّبْحَ هُنَا لَا بُدَّ أَنْ يَكُونَ نِصَابًا فَأَكْثَرَ » (al-Ḥaṭṭāb) : douze ne suffit pas." },
+      { q: "Mise en situation : tu empruntes vingt dinars pour commercer. Tu possèdes aussi des marchandises qui couvrent la dette. Un an après, tu as cinquante dinars. Sur quoi donnes-tu ?", choix: ["Sur vingt", "Sur trente", "Sur rien", "Sur cinquante"], bonne: 3, explication: "« وَيُزَكِّي الْخَمْسِينَ » (al-Dardīr) : tu as de quoi rembourser." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "301-302" },
+    alertes: [
+      "La fiche parle de la zakât, non de la façon d'emprunter. « Sans intérêt », dans l'exemple, est une précision de notre part.",
+      "Texte : al-Mawwāq (21611/876) glisse « وَتَجَرَ فِيهَا مِنْ يَوْمِ تَسَلَّفَ الدَّنَانِيرَ » au milieu d'un achat à crédit, où il n'est pas question d'emprunt ; ces mots semblent venir de la phrase d'Ibn Rushd, juste avant (n° 1629).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 462 (Shamela 21604, page 461) ; témoins : al-Kharashī et al-ʿAdawī (91/538) ; al-Mawwāq (21611/875–876) ; ʿUlaysh (21614/569)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-26",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 26,
+    titre: "On ajoute aussi au gain l'argent dépensé après la fin de l'année, une fois la marchandise achetée",
+    titre_ar: "وَلِمُنْفَقٍ بَعْدَ حَوْلِهِ مَعَ أَصْلِهِ وَقْتَ الشِّرَاءِ",
+    objectif: "Comprendre un cas où l'argent déjà dépensé compte encore.",
+    matn: "وَلِمُنْفَقٍ بَعْدَ حَوْلِهِ مَعَ أَصْلِهِ وَقْتَ الشِّرَاءِ",
+    regle_pratique: "Ton argent est sous le minimum, et son année est passée. Tu en utilises une partie pour acheter une marchandise, puis tu dépenses le reste. À la vente, tu ajoutes ce reste au prix reçu. Si le total atteint le minimum, tu donnes la zakât.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si la dépense a eu lieu avant l'achat, ou avant la fin de l'année, on ne l'ajoute pas (al-Dasūqī)."
+    },
+    explication: "Voici le cas, avec les nombres d'al-Dardīr. Tu as dix dinars depuis un an. Avec cinq, tu achètes une marchandise. Ensuite, tu dépenses les cinq autres. Puis tu vends la marchandise quinze dinars. Tu n'as que quinze dinars en main, moins que le minimum. Pourtant, tu donnes la zakât sur vingt. Pourquoi ? Pour Ibn al-Qāsim, le gain ne naît pas le jour de la vente. Il était déjà là, caché dans la marchandise, dès l'achat. La vente l'a seulement montré. Or, ce jour-là, tu avais encore les cinq autres : quinze et cinq, cela fait vingt. Si tu avais dépensé les cinq avant l'achat, les deux sommes ne se seraient jamais trouvées ensemble.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, al-Mudawwana", avis: "On ajoute ce qui a été dépensé après l'achat, et cela seul.", statut: "mashhur" },
+      { auteur: "Al-Mughīra (al-Kharashī, al-ʿAdawī)", avis: "Le gain est censé exister dès la fin de l'année : on ajoute aussi ce qui a été dépensé entre cette date et l'achat.", statut: "qawl" },
+      { auteur: "Ashhab (al-Kharashī, al-ʿAdawī)", avis: "Le gain n'existe que le jour où on le reçoit : on n'ajoute pas ce qui a été dépensé avant.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَوْ أَنْفَقَ الْخَمْسَةَ قَبْلَ شِرَاءِ السِّلْعَةِ فَلَا زَكَاةَ إلَّا إذَا بَاعَهَا بِنِصَابٍ » (al-Dardīr).",
+    tarjih_hattab: "Sur la grammaire de Khalīl : il propose de comprendre que le gain est « compté comme présent au moment de l'achat », plutôt que de lire « au moment de » comme « après ».",
+    tanbihat: [
+      "Si l'argent a été dépensé avant la fin de l'année, tous s'accordent à ne pas l'ajouter (Ibn ʿArafa, cité par al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Nabil a dix dinars depuis plus d'un an. Lundi, il achète un tapis à cinq dinars pour le revendre. Mardi, il dépense les cinq autres pour sa famille. Six mois plus tard, il vend le tapis quinze dinars. Il donne la zakât sur vingt : un demi-dinar.",
+    erreurs_frequentes: [
+      "Ajouter des dépenses faites avant l'achat de la marchandise.",
+      "Appliquer la règle quand l'année n'était pas encore finie au moment de la dépense."
+    ],
+    termes: [
+      { ar: "رِبْح", translit: "ribh", def: "Gain : ce que le prix de vente d'une marchandise dépasse de son prix d'achat." }
+    ],
+    quiz: [
+      { q: "Pour Ibn al-Qāsim, à partir de quand le gain existe-t-il ?", choix: ["Dès le jour de la vente", "Dès le jour de l'achat", "Dès que l'on reçoit l'argent", "À la fin de l'année"], bonne: 1, explication: "« أَنَّ الرِّبْحَ كَانَ مِلْكًا لَهُ مِنْ يَوْمِ الشِّرَاءِ وَإِنَّمَا الْبَيْعُ كَشَفَهُ » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "Dix dinars, année passée. Tu en dépenses cinq, puis tu achètes une marchandise avec les cinq autres. Tu la vends quinze. Que dois-tu ?", choix: ["Rien", "La zakât sur quinze", "La zakât sur vingt", "La zakât sur dix"], bonne: 0, explication: "« فَلَا زَكَاةَ عَلَيْهِ حَتَّى يَبِيعَهَا بِعِشْرِينَ » (al-Kharashī) : la dépense a précédé l'achat." },
+      { q: "La marchandise est vendue deux ans après l'achat. Est-ce que cela change la règle ?", choix: ["Oui, on n'ajoute plus rien", "Oui, on donne deux fois", "Oui, on donne la moitié", "Non"], bonne: 3, explication: "« بِأَيَّامٍ أَوْ سَنَةٍ أَوْ سَنَتَيْنِ بِخَمْسَةَ عَشَرَ فَإِنَّهُ يُزَكِّي عَنْ عِشْرِينَ » (al-Mudawwana, par al-Mawwāq)." },
+      { q: "Mise en situation : tu as douze dinars depuis un an. Tu achètes une marchandise à six, puis tu dépenses les six autres. Tu vends la marchandise seize. Sur combien donnes-tu ?", choix: ["Rien", "Seize", "Vingt-deux", "Douze"], bonne: 2, explication: "Seize reçus et six dépensés après l'achat : vingt-deux, au-dessus du minimum." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "302" },
+    alertes: [
+      "ʿUlaysh, dans son texte de Khalīl, et al-Mawwāq portent « وَلِمُنْفِقٍ » (n° 1612).",
+      "Texte : al-Mawwāq (21611/877), citant la Mudawwana, porte « وَلَوْ أَنْفَقَ الْخَمْسَةَ عَشَرَ », « s'il avait dépensé les quinze » ; lire « الْخَمْسَةَ », « les cinq », comme al-Kharashī (91/539) (n° 1630).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 462 (Shamela 21604, page 461) ; témoins : al-Kharashī et al-ʿAdawī (91/538–539) ; al-Mawwāq (21611/876–877) ; ʿUlaysh (21614/570)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-27",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 27,
+    titre: "L'argent reçu sans contrepartie, comme un cadeau : une nouvelle année commence",
+    titre_ar: "وَاسْتَقْبَلَ بِفَائِدَةٍ تَجَدَّدَتْ لَا عَنْ مَالٍ كَعَطِيَّةٍ",
+    objectif: "Savoir quand commence l'année pour un cadeau, un héritage ou un salaire.",
+    matn: "وَاسْتَقْبَلَ بِفَائِدَةٍ تَجَدَّدَتْ لَا عَنْ مَالٍ كَعَطِيَّةٍ",
+    regle_pratique: "L'argent que tu reçois sans l'avoir gagné par la vente d'une marchandise, comme un cadeau, un héritage ou un salaire, commence sa propre année le jour où tu le reçois.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû avant la fin de cette année."
+    },
+    explication: "On a vu le gain de commerce, qui suit son capital. Voici l'autre famille : l'argent nouveau. Les juristes l'appellent فَائِدَة (fâ'ida), au pluriel فَوَائِد (fawâ'id). Il ne vient d'aucun capital : rien ne lui donne une année déjà commencée. On part donc de zéro. Khalīl cite le cadeau. Les commentateurs allongent la liste : l'héritage, l'aumône reçue, la dot que reçoit l'épouse, l'indemnité pour une blessure, la part d'une fondation. Al-ʿAdawī ajoute ce que l'on gagne par son travail : la paie d'un copiste, d'un artisan, d'un imam. La Mudawwana disait déjà la même chose du salaire d'un ouvrier. Que faire quand plusieurs sommes arrivent l'une après l'autre ? C'est la fiche 29.",
+    aqwal: [
+      { auteur: "Al-Mudawwana (par al-Mawwāq)", avis: "Le salaire d'un ouvrier est de l'argent nouveau : une année à partir de sa réception.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « (وَاسْتَقْبَلَ) حَوْلًا (بِفَائِدَةٍ) وَهِيَ (الَّتِي تَجَدَّدَتْ لَا عَنْ مَالٍ) » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On met mille dirhams de côté pour les donner à quelqu'un, et des années passent avant qu'il accepte. Pour lui, l'année commence quand il accepte. Pour le donateur, Saḥnūn dit qu'il ne doit rien pour ces années ; Ibn al-Qāsim dit qu'il doit la zakât (Ibn Rushd, cité par al-Ḥaṭṭāb).",
+      "S'il refuse, l'argent revient au donateur, qui donne la zakât des années passées (Saḥnūn)."
+    ],
+    divergences: [],
+    exemple: "Pour son mariage, Hiba reçoit de son père vingt-cinq dinars d'or, le 3 safar. C'est son premier argent. Elle ne donne rien ce jour-là. Si elle les a toujours le 3 safar suivant, elle donne la zakât : un quarantième, soit un peu plus d'un demi-dinar.",
+    erreurs_frequentes: [
+      "Donner la zakât sur un cadeau le jour où on le reçoit, en la croyant obligatoire.",
+      "Rattacher son salaire à l'année de son commerce."
+    ],
+    termes: [
+      { ar: "عَطِيَّة", translit: "ʿatiyya", def: "Ce que l'on reçoit en cadeau." }
+    ],
+    quiz: [
+      { q: "Tu reçois un cadeau de trente dinars. Quand donnes-tu la zakât ?", choix: ["Le jour même", "Jamais", "À la fin de l'année de ton commerce", "Un an après l'avoir reçu, si tu l'as toujours"], bonne: 3, explication: "« وَحُكْمُهَا الِاسْتِقْبَالُ بِهَا مِنْ يَوْمِ حُصُولِهَا » (al-Dasūqī)." },
+      { q: "Que dit la Mudawwana du salaire d'un ouvrier ?", choix: ["C'est un gain de commerce", "C'est de l'argent nouveau", "Il n'est jamais soumis à la zakât", "On en donne le dixième"], bonne: 1, explication: "« وَإِجَارَةُ الْأَجِيرِ فَائِدَةٌ وَيَسْتَقْبِلُ بِهَا حَوْلًا بَعْدَ الْقَبْضِ » (al-Mawwāq)." },
+      { q: "Laquelle de ces sommes n'est pas de l'argent nouveau ?", choix: ["Un héritage", "Une indemnité pour blessure", "Le gain d'une marchandise revendue", "La dot reçue par l'épouse"], bonne: 2, explication: "« أَخْرَجَ بِهِ الرِّبْحَ وَالْغَلَّةَ » (al-Dardīr) : le gain suit son capital (fiche 24)." },
+      { q: "Mise en situation : tu es imam, et l'on te verse une somme au début de l'été. Que fais-tu ?", choix: ["Tu comptes une année à partir de ce jour", "Tu donnes un quarantième aussitôt", "Tu ne dois jamais rien dessus", "Tu donnes un cinquième"], bonne: 0, explication: "« كَأُجْرَةِ كِتَابَةٍ أَوْ صَنْعَةٍ أَوْ إمَامَةٍ » (al-ʿAdawī), cités parmi l'argent nouveau." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "302-303" },
+    alertes: [
+      "Le mot « fâ'ida » a un autre sens dans le glossaire : « remarque utile ». Ici, il désigne l'argent nouveau.",
+      "Les textes parlent du salaire en général ; ils ne décrivent pas un salaire versé chaque mois sur un compte. Pour des sommes qui se suivent, voir les fiches 29 et 29b.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 461–463 (Shamela 21604, pages 460–461) ; témoins : al-Kharashī et al-ʿAdawī (91/539) ; al-Mawwāq (21611/877–878) ; ʿUlaysh (21614/570)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-28",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 28,
+    titre: "De même pour le prix d'un bien que l'on gardait pour son usage",
+    titre_ar: "أَوْ غَيْرِ مُزَكًّى كَثَمَنِ مُقْتَنًى",
+    objectif: "Savoir ce que l'on doit quand on vend sa maison, sa voiture ou ses affaires.",
+    matn: "أَوْ غَيْرِ مُزَكًّى كَثَمَنِ مُقْتَنًى",
+    regle_pratique: "Tu vends un bien que tu gardais pour ton usage, comme ta maison ou tes meubles. Le prix est de l'argent nouveau : son année commence le jour où tu le reçois.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû avant la fin de cette année."
+    },
+    explication: "Ta maison n'était pas soumise à la zakât : tu y habitais. Le jour où tu la vends, elle se change en argent. Cet argent a-t-il une histoire ? Non. La maison n'avait pas d'« année » à lui transmettre. On repart donc de zéro, comme pour un cadeau. C'est la grande différence avec la marchandise du commerçant, dont le prix suit l'année du capital (fiche 24). Peu importe ce que l'on vend : un terrain, un animal, des vêtements, des outils. Peu importe aussi le bénéfice. Une maison achetée dix et vendue vingt ne donne pas un « gain » au sens de la zakât, car on ne l'avait pas achetée pour la revendre.",
+    aqwal: [
+      { auteur: "Al-Mudawwana (par al-Mawwāq)", avis: "Celui qui hérite d'un objet et se promet d'en faire commerce n'en fait pas une marchandise par cette intention. Il ne doit rien jusqu'à la vente, puis compte une année à partir de la réception du prix.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَيَسْتَقْبِلُ بِهِ حَوْلًا مِنْ يَوْمِ قَبْضِهِ وَلَوْ أَخَّرَ قَبْضَهُ فِرَارًا عَلَى الرَّاجِحِ » (al-Dardīr) : même si l'on a retardé le paiement pour fuir la zakât.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Si le vendeur a accordé un délai de paiement, Khalīl semble dire autre chose plus loin, d'après Ibn Rushd ; al-Kharashī note que cela s'écarte du sens apparent de la Mudawwana. On y reviendra avec ce passage."
+    ],
+    exemple: "Karim vend la maison où il a vécu quinze ans, et la clé change de main le 20 joumada. Il reçoit le prix ce jour-là. En cinq mois, il en dépense une partie pour une maison plus petite. Un an après, le 20 joumada, il regarde ce qu'il reste. Si ce reste atteint le minimum, il donne la zakât dessus.",
+    erreurs_frequentes: [
+      "Donner la zakât sur le prix de sa maison le jour de la vente, en la croyant obligatoire.",
+      "Croire qu'un bénéfice sur un bien personnel suit la règle du commerce."
+    ],
+    termes: [
+      { ar: "قِنْيَة", translit: "qinya", def: "Ce que l'on garde pour son usage, sans vouloir le revendre." }
+    ],
+    quiz: [
+      { q: "Pourquoi le prix de ta maison n'a-t-il pas une année déjà commencée ?", choix: ["Parce qu'il est trop élevé", "Parce que la vente est récente", "Parce que la maison n'était pas soumise à la zakât", "Parce qu'une maison n'a pas de prix"], bonne: 2, explication: "« أَوْ تَجَدَّدَتْ عَنْ مَالٍ غَيْرِ مُزَكًّى » (al-Kharashī)." },
+      { q: "Tu as acheté un terrain pour ton usage, dix dinars. Tu le vends trente. Comment appelle-t-on les vingt de plus ?", choix: ["Un gain de commerce", "Une dette", "Une récolte", "De l'argent nouveau, comme le reste du prix"], bonne: 3, explication: "« لَا تُسَمَّى رِبْحًا اصْطِلَاحًا » (al-Dasūqī), pour une vente toute semblable." },
+      { q: "Un paysan a donné le dixième de son blé, puis vend le reste. Que doit-il sur le prix ?", choix: ["Une année à compter, puis la zakât", "Un dixième de plus", "Un quarantième aussitôt", "Rien, même après un an"], bonne: 0, explication: "« ثَمَنَ الْمُعَشَّرِ وَهِيَ فَائِدَةٌ يَسْتَقْبِلُ بِهَا » (ʿUlaysh)." },
+      { q: "Mise en situation : tu vends tes meubles en mars, mais l'acheteur ne te paie qu'en juin. Quand commence l'année ?", choix: ["En mars", "En juin", "En janvier", "Le jour où tu les avais achetés"], bonne: 1, explication: "« مِنْ يَوْمِ قَبْضِهِ » (al-Dardīr) : le jour où tu reçois le prix." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "303" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « أَوْ غَيْرُ مُزَكًّى » (n° 1613).",
+      "La voiture et les meubles sont des exemples de notre part : les textes citent la terre et les bâtiments, les animaux, les vêtements, les armes, le fer et le cuivre.",
+      "Un troupeau soumis à la zakât que l'on vend suit une autre règle (al-Kharashī).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 461, 463 (Shamela 21604, pages 460, 462) ; témoins : al-Kharashī et al-ʿAdawī (91/539) ; al-Mawwāq (21611/878) ; ʿUlaysh (21614/570)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-29",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 29,
+    titre: "Une rentrée d'argent trop petite s'ajoute à la deuxième, ou à la troisième",
+    titre_ar: "وَتُضَمُّ نَاقِصَةً وَإِنْ بَعْدَ تَمَامٍ لِثَانِيَةٍ أَوْ ثَالِثَةٍ",
+    objectif: "Savoir quelle date retenir quand on reçoit plusieurs petites sommes.",
+    matn: "وَتُضَمُّ نَاقِصَةً وَإِنْ بَعْدَ تَمَامٍ لِثَانِيَةٍ أَوْ ثَالِثَةٍ",
+    regle_pratique: "Tu reçois plusieurs sommes, et la première est sous le minimum. Tu l'ajoutes à la deuxième, puis à la troisième, jusqu'à atteindre le minimum. L'année de l'ensemble commence le jour où il est atteint.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Tant que le total reste sous le minimum, rien n'est dû."
+    },
+    explication: "Dix dinars en mouharram, dix autres en ramadan. Quelle date garder ? La seconde. En mouharram, tu n'avais pas encore le minimum : aucune année ne pouvait commencer. En ramadan, tu l'atteins. Les deux sommes n'en font plus qu'une, et l'année part de ramadan. Si les deux premières ne suffisent pas, on attend la troisième, et ainsi de suite. Al-Kharashī y voit une douceur pour le propriétaire : on retient la date la plus tardive. Une fois le minimum atteint, on s'arrête. La somme suivante, même petite, a sa propre année. Et si la première somme suffisait, mais que tu en dépenses une partie avant la fin de son année ? Elle est de nouveau trop petite : on l'ajoute à la suivante.",
+    aqwal: [
+      { auteur: "Mālik et ses disciples (an-Nawādir, dans Mawāhib)", avis: "Une somme sous le minimum s'ajoute à ce qui vient après elle, jusqu'au minimum. Ce que l'on reçoit ensuite a une nouvelle année.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَإِنْ حَصَلَ مِنْهُمَا نِصَابٌ حُسِبَ حَوْلُهُمَا مِنْ يَوْمِ الثَّانِيَةِ وَيَصِيرَانِ كَالشَّيْءِ الْوَاحِدِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La première somme peut aussi atteindre le minimum grâce à son propre gain. Si c'est avant la fin de son année, elle garde sa date. Si c'est après, et avant l'année de la deuxième, on donne la zakât ce jour-là, qui devient sa nouvelle date (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Meriem reçoit cinq dinars en mouharram, cinq en rabiʿ et dix en rajab. Elle les garde. En rajab, elle atteint vingt : son année commence là. En chaʿban, on lui offre encore quatre dinars. Au rajab suivant, elle donne la zakât sur vingt, puis, en chaʿban, sur les quatre derniers.",
+    erreurs_frequentes: [
+      "Faire partir l'année de la première petite somme.",
+      "Croire que la somme qui suit, si elle est petite, n'est pas soumise à la zakât."
+    ],
+    termes: [
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Tu reçois huit dinars en safar et quatorze en chawwal. Quand commence l'année ?", choix: ["En chawwal, pour les deux", "En safar, pour les deux", "Chaque somme a sa date", "Aucune année ne commence"], bonne: 0, explication: "« وَيَصِيرُ حَوْلُهَا مِنْ حَوْلِ الثَّانِيَةِ » (al-Kharashī)." },
+      { q: "Deux sommes de cinq dinars, puis une de dix. Que fait-on ?", choix: ["On ne compte que la dernière", "On oublie les deux premières", "On compte trois années à part", "On réunit les trois, à la date de la dernière"], bonne: 3, explication: "« وَيَصِيرُ حَوْلُ الْكُلِّ مِنْ يَوْمِ أَفَادَ الثَّالِثَةَ » (al-Kharashī)." },
+      { q: "Tu avais vingt dinars. Avant la fin de l'année, tu en dépenses douze. Que devient leur date ?", choix: ["Elle reste la même", "Le reste s'ajoute à la prochaine somme", "Tu donnes la zakât sur vingt", "Le reste n'est plus jamais compté"], bonne: 1, explication: "« وَالْكَامِلَةُ تَنْقُصُ قَبْلَ حَوْلِهَا كَنَاقِصَةٍ ابْتِدَاءً » (Ibn ʿArafa, par al-Mawwāq)." },
+      { q: "Mise en situation : tu as déjà le minimum, avec sa date en rajab. En chaʿban, tu reçois trois dinars. Que fais-tu de ces trois dinars ?", choix: ["Tu les oublies, ils sont trop peu", "Tu donnes dessus en rajab", "Tu donnes dessus en chaʿban suivant", "Tu donnes dessus aussitôt"], bonne: 2, explication: "« فَتُزَكَّى عَلَى حَوْلِهَا وَإِنْ كَانَتْ أَقَلَّ مِنْ نِصَابٍ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "303-304" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « نَاقِصَةٌ » et « تَمَامِ الثَّانِيَةِ » (n° 1614).",
+      "La règle concerne l'or et l'argent. Pour les troupeaux, ce que l'on reçoit après avoir atteint le minimum suit la date du troupeau (al-Dasūqī).",
+      "Les textes n'interdisent ni ne conseillent ici de tout donner à une seule date, plus tôt ; ils fixent seulement le moment où la zakât devient obligatoire.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 463 (Shamela 21604, page 462) ; témoins : al-Kharashī et al-ʿAdawī (91/539–540) ; al-Mawwāq (21611/878) ; ʿUlaysh (21614/570–571)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-29b",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 29,
+    titre: "Sauf si elle est restée suffisante toute une année : elle garde alors sa propre date",
+    titre_ar: "إلَّا بَعْدَ حَوْلِهَا كَامِلَةً فَعَلَى حَوْلِهَا كَالْكَامِلَةِ أَوَّلًا",
+    objectif: "Savoir quand une somme garde sa date, même si elle a diminué.",
+    matn: "إلَّا بَعْدَ حَوْلِهَا كَامِلَةً فَعَلَى حَوْلِهَا كَالْكَامِلَةِ أَوَّلًا",
+    regle_pratique: "Si une somme est restée au-dessus du minimum pendant toute une année, elle garde sa date, même si tu en dépenses ensuite une partie. Mais il faut que cette somme et les suivantes, réunies, atteignent encore le minimum.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si toutes les sommes réunies passent sous le minimum, leurs dates tombent et l'on repart de la prochaine somme (al-Mudawwana, dans Mawāhib)."
+    },
+    explication: "Reprenons la fiche précédente, avec une différence. Tu as reçu vingt dinars en mouharram, et une année entière est passée dessus. Ensuite seulement, tu en dépenses dix. En rajab, tu en reçois dix nouveaux. Faut-il tout regrouper en rajab ? Non. La première somme a déjà fait une année complète, sa date est fixée. Tu as donc deux dates. En mouharram, tu donnes sur tes dix premiers dinars ; en rajab, sur les dix autres. Chacune des deux sommes est trop petite, mais elles se soutiennent : ensemble, elles font vingt. Khalīl termine par le cas le plus simple : la somme restée suffisante depuis le début. Elle ne rejoint pas la suivante, et la suivante ne la rejoint pas.",
+    aqwal: [
+      { auteur: "Avis retenu par Khalīl (al-Dardīr, al-Dasūqī, ʿUlaysh)", avis: "Chaque somme garde sa date, tant que les deux réunies atteignent le minimum.", statut: "mashhur" },
+      { auteur: "Ibn Maslama (par al-Dasūqī et ʿUlaysh)", avis: "La première somme, une fois diminuée, rejoint la date de la seconde.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَيُزَكِّي كُلًّا عَلَى حَوْلِهَا بِالنَّظَرِ لِلْأُخْرَى مَا دَامَ فِي مَجْمُوعِهِمَا نِصَابٌ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Les deux sommes réunies tombent sous le minimum : elles perdent leurs dates et ne font plus qu'une. On attend alors une troisième somme pour repartir (al-Mudawwana, citée par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "L'auteur d'at-Tawḍīḥ, Khalīl lui-même, trouve l'avis d'Ibn Maslama plus logique : en mouharram, les dix dinars de rajab n'ont pas encore un an. On lui répond que l'école suit ici le principe d'Ashhab : il suffit que les deux sommes aient été réunies pendant une partie de l'année (al-Dasūqī)."
+    ],
+    exemple: "En mouharram, Adam a trente dinars, et il en donne la zakât. En safar, il achète une moto et il lui reste douze dinars. En rajab, il hérite de quinze dinars. Au mouharram suivant, il donne sur douze ; en rajab, sur quinze. Deux dates, deux petites zakâts.",
+    erreurs_frequentes: [
+      "Tout regrouper à la date de la deuxième somme, alors que la première a déjà passé une année complète.",
+      "Se croire dispensé parce que chacune des deux sommes est trop petite."
+    ],
+    termes: [
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." }
+    ],
+    quiz: [
+      { q: "Une somme garde sa date malgré une dépense. À quelle condition ?", choix: ["Qu'elle soit en or", "Que la dépense soit petite", "Que la dépense soit utile", "Qu'elle soit restée suffisante toute une année"], bonne: 3, explication: "« إنَّمَا عَرَضَ لَهَا بَعْدَ أَنْ حَالَ عَلَيْهَا الْحَوْلُ كَامِلَةً » (al-Ḥaṭṭāb)." },
+      { q: "Dix dinars datés de mouharram, dix datés de rajab, comme dans l'explication. Que fais-tu ?", choix: ["Rien, chacune est trop petite", "Tu donnes sur vingt en rajab", "Tu donnes sur dix en mouharram, et sur dix en rajab", "Tu donnes sur vingt en mouharram"], bonne: 2, explication: "« فَإِذَا جَاءَ الْمُحَرَّمُ زَكَّى عَشَرَتَهُ وَإِذَا جَاءَ رَجَبٌ زَكَّى الْأُخْرَى » (al-Dardīr)." },
+      { q: "Ces deux sommes réunies tombent à douze dinars, et une année passe ainsi. Que deviennent leurs dates ?", choix: ["Elles restent", "Elles disparaissent", "Seule la première reste", "On les avance d'un mois"], bonne: 1, explication: "« بَطَلَ وَقْتَاهُمَا وَرَجَعَا كَمَالٍ وَاحِدٍ وَلَا زَكَاةَ فِيهِ » (al-Mudawwana, dans Mawāhib)." },
+      { q: "Mise en situation : tu as quarante dinars, datés de mouharram, que tu gardes. En rajab, on t'en offre cinq. Que fais-tu des cinq ?", choix: ["Ils ont leur date à eux, en rajab", "Tu donnes dessus en mouharram", "Ils ne comptent pas", "Les quarante passent en rajab"], bonne: 0, explication: "« فَإِنَّهَا لَا تُضَافُ إلَى مَا بَعْدَهَا وَلَا يُضَافُ إلَيْهَا » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "303-304" },
+    alertes: [
+      "Texte : al-Dasūqī (21604/462) porte « إلَّا إذَا انْقَضَتْ الْأُولَى », « si la première a pris fin » ; lire « نَقَصَتْ », « a diminué », comme le montre la phrase de Khalīl qu'il explique (n° 1631).",
+      "La moto est un exemple de notre part.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 463–464 (Shamela 21604, pages 462–463) ; témoins : al-Kharashī (91/540) ; al-Mawwāq (21611/878) ; ʿUlaysh (21614/571)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-276 */
 ]);

@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.71
+/* Données — Glossaire, partie 3 — v2.72
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -235,7 +235,8 @@
    v2.68 : 5 termes de l’unité 272 (zak-01-03-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.69 : 5 termes de l’unité 273 (zak-01-03-06b à -12) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.70 : 5 termes de l’unité 274 (zak-01-03-13 à -18) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.71 : 5 termes de l’unité 275 (zak-01-03-18b à -23) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.71 : 5 termes de l’unité 275 (zak-01-03-18b à -23) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.72 : 3 termes de l’unité 276 (zak-01-03-24 à -29b) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1257,6 +1258,10 @@ App.data.ajouterTermes([
   { ar: "عَاقِبَة", translit: "ʿâqiba", def: "La suite des choses ; ici, les besoins et les coups durs de l'avenir." },
   { ar: "صَدَاق", translit: "sadâq", def: "Don de mariage que le mari doit à sa femme ; on dit aussi « dot »." },
   { ar: "تِجَارَة", translit: "tijâra", def: "Commerce : acheter pour revendre avec un gain." },
-  { ar: "تَرْصِيع", translit: "tarsîʿ", def: "Sertissage : fixer des pierres sur un bijou." }
+  { ar: "تَرْصِيع", translit: "tarsîʿ", def: "Sertissage : fixer des pierres sur un bijou." },
+  /* Unité 276 */
+  { ar: "رِبْح", translit: "ribh", def: "Gain : ce que le prix de vente d'une marchandise dépasse de son prix d'achat." },
+  { ar: "غَلَّة", translit: "ghalla", def: "Ce que rapporte un bien que l'on garde : loyer, fruits d'un arbre…" },
+  { ar: "عَطِيَّة", translit: "ʿatiyya", def: "Ce que l'on reçoit en cadeau." }
 /* FIN-GLOSSAIRE */
 ]);
