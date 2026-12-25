@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 3 — v1.3
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 3 — v1.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : fin du faṣl zak-01-01 (la zakât du bétail) et sa synthèse ; début du faṣl zak-01-02 (la zakât des récoltes).
@@ -13,7 +13,8 @@
           al-Mawwāq (21611/847–851), ʿUlaysh (21614/552–554), at-Tawḍīḥ (14442/824–827, 832–833), Ibn ʿArafa (16968/478–480).
    v1.3 : unité 268 — zak-01-02-14b à -20, ce que l'on n'additionne pas, ce que l'on compte, quand la zakât devient due (Mawāhib, t. 2,
           p. 282–287 ; al-Dardīr / al-Dasūqī, t. 1, p. 450–451) (2026-12-25) ; n° 1596 et 1597 ; n° 1585 (fiche 05) confirmé ; témoins :
-          al-Kharashī et al-ʿAdawī (91/525–527), al-Mawwāq (21611/851–856), ʿUlaysh (21614/554–556), at-Tawḍīḥ, Ibn ʿArafa. */
+          al-Kharashī et al-ʿAdawī (91/525–527), al-Mawwāq (21611/851–856), ʿUlaysh (21614/554–556), at-Tawḍīḥ, Ibn ʿArafa.
+   v1.4 : audit de fin de faṣl (unité 270) — alerte n° 1589 (fiche 08) confirmée par Ibn ʿArafa ; renvoi de la fiche 06 précisé. */
 App.data.ajouterFiches([
   /* Unité 264 — zak-01-01-48 à -53b : le retour du collecteur, celui qui fuit la zakât, les nombres qui changent, les révoltés */
   {
@@ -745,7 +746,7 @@ App.data.ajouterFiches([
       nature: "autre",
       effet_si_omis: "Donner des olives, ou leur prix, au lieu de l'huile ne suffit pas, si l'on peut savoir combien d'huile elles donnent (al-Dasūqī)."
     },
-    explication: "La part est ici d'un vingtième : c'est celle du champ que l'on arrose avec un appareil. Sinon, c'est un dixième (fiche suivante sur l'arrosage). Que donne-t-on ? Du blé pour le blé, des dattes sèches pour les dattes. Pour ce qui produit de l'huile, on donne de l'huile. Attention à ne pas confondre deux choses. Le minimum se mesure en olives : il faut cinq wasq d'olives, quelle que soit la quantité d'huile. Le paiement, lui, se fait en huile. Pour le sésame, le carthame et la graine de radis, on est plus souple : on peut donner des graines. Tu as vendu tes olives ? Tu dois quand même de l'huile. Tu demandes à l'acheteur combien il en a tiré, si tu as confiance en lui ; sinon, à des connaisseurs.",
+    explication: "La part est ici d'un vingtième : c'est celle du champ que l'on arrose avec un appareil. Sinon, c'est un dixième (fiche 07). Que donne-t-on ? Du blé pour le blé, des dattes sèches pour les dattes. Pour ce qui produit de l'huile, on donne de l'huile. Attention à ne pas confondre deux choses. Le minimum se mesure en olives : il faut cinq wasq d'olives, quelle que soit la quantité d'huile. Le paiement, lui, se fait en huile. Pour le sésame, le carthame et la graine de radis, on est plus souple : on peut donner des graines. Tu as vendu tes olives ? Tu dois quand même de l'huile. Tu demandes à l'acheteur combien il en a tiré, si tu as confiance en lui ; sinon, à des connaisseurs.",
     aqwal: [
       { auteur: "Ibn al-Qāsim (dans at-Tawḍīḥ et Mawāhib)", avis: "On donne de l'huile, même quand on a vendu les olives.", statut: "mashhur" },
       { auteur: "Avis rapporté par le cadi Abū Muḥammad (dans Mawāhib)", avis: "Celui qui a vendu ses olives donne une part du prix. C'est aussi ce que dit ar-Risāla ; al-Kharashī le juge faible.", statut: "qawl" },
@@ -927,7 +928,7 @@ App.data.ajouterFiches([
     alertes: [
       "Le « ص » de Mawāhib ne porte que « السَّيْحُ » ; le segment entier est pris chez al-Dardīr.",
       "Le prix de l'exemple est de notre part.",
-      "Texte : al-Mawwāq (21611/849), citant al-Lakhmī, porte « أَصْلَ مَالِهِ الْعِشْرُونَ السَّقْيُ مِنْهُ عِلَّةٌ » ; lire « أَصْلَ مَائِهِ الْعُشْرُ؛ لِأَنَّ السَّقْيَ مِنْهُ غَلَّةٌ », « un dixième, car l'arrosage est un produit de cette eau », d'après ʿUlaysh (21614/552), dont l'édition imprime toutefois « مِائَةِ » pour « مَائِهِ » (n° 1589).",
+      "Texte : al-Mawwāq (21611/849), citant al-Lakhmī, porte « أَصْلَ مَالِهِ الْعِشْرُونَ السَّقْيُ مِنْهُ عِلَّةٌ » ; lire « أَصْلَ مَائِهِ الْعُشْرُ؛ لِأَنَّ السَّقْيَ مِنْهُ غَلَّةٌ », « un dixième, car l'arrosage est un produit de cette eau », comme Ibn ʿArafa (16968/483), dont ʿUlaysh (21614/552) reprend la phrase (n° 1589).",
       "Texte : al-Mawwāq (21611/849) fait dire à Ibn al-Ḥasan « يُخْرِجُ الْعُشْرَ » ; il manque « نِصْفَ » : at-Tawḍīḥ (14442/832) et ʿUlaysh (21614/552) lui attribuent l'avis contraire à celui d'Ibn Ḥabīb (n° 1590).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 449 (Shamela 21604, page 448) ; témoins : al-Kharashī et al-ʿAdawī (91/524) ; al-Mawwāq (21611/849) ; ʿUlaysh (21614/552) ; at-Tawḍīḥ (14442/832)."
     ],

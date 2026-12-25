@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 4 — v1.0
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 4 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : suite et fin du faṣl zak-01-02 (la zakât des récoltes).
+   Cette partie : suite et fin du faṣl zak-01-02 (la zakât des récoltes) et sa synthèse.
    v1.0 : unité 269 — zak-01-02-21 à -24c, la récolte vendue ou léguée, l'estimation des fruits sur l'arbre (Mawāhib, t. 2, p. 287–289 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 451–454) (2026-12-25) ; n° 1598 à 1600 ; témoins : al-Kharashī et al-ʿAdawī (91/527–529),
-          al-Mawwāq (21611/847, 856–860), ʿUlaysh (21614/556–559), at-Tawḍīḥ (14442/822–823, 828–830, 835), Ibn ʿArafa (16968/480–481). */
+          al-Mawwāq (21611/847, 856–860), ʿUlaysh (21614/556–559), at-Tawḍīḥ (14442/822–823, 828–830, 835), Ibn ʿArafa (16968/480–481).
+   v1.1 : unité 270 — zak-01-02-25 à -28b et zak-01-02-syn, estimations divergentes, désastre, surplus, qualité de ce que l'on donne
+          (Mawāhib, t. 2, p. 289–290 ; al-Dardīr / al-Dasūqī, t. 1, p. 454–455) (2026-12-25) ; n° 1601 et 1602 ; témoins : al-Kharashī et
+          al-ʿAdawī (91/530–531), al-Mawwāq (21611/859–861), ʿUlaysh (21614/559–561), at-Tawḍīḥ (14442/830–834), Ibn ʿArafa (16968/481–484). */
 App.data.ajouterFiches([
   /* Unité 269 — zak-01-02-21 à -24c : la récolte vendue ou léguée, l'estimation des fruits sur l'arbre */
   {
@@ -384,6 +387,304 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 454 (Shamela 21604, page 453) ; témoins : al-Kharashī et al-ʿAdawī (91/529) ; al-Mawwāq (21611/859–860) ; ʿUlaysh (21614/559) ; at-Tawḍīḥ (14442/830) ; Ibn ʿArafa (16968/481)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-269 */
+  /* Unité 270 — zak-01-02-25 à -28b : estimations divergentes, désastre, surplus, qualité de ce que l'on donne ; synthèse du faṣl */
+  {
+    id: "zak-01-02-25",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 25,
+    titre: "À compétence égale, on prend une part de chaque estimation",
+    titre_ar: "وَإِلَّا فَمِنْ كُلٍّ جُزْءٌ",
+    objectif: "Savoir quel chiffre retenir quand des estimateurs aussi compétents ne sont pas d'accord.",
+    matn: "وَإِلَّا فَمِنْ كُلٍّ جُزْءٌ",
+    regle_pratique: "Si plusieurs estimateurs, tous aussi compétents, donnent des chiffres différents au même moment, on additionne leurs chiffres et l'on divise par leur nombre.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "La fiche précédente réglait le cas où l'un d'eux s'y connaît mieux. Et s'ils se valent ? On n'a pas de raison de préférer l'un à l'autre. On écoute donc chacun, à part égale. Trois estimateurs : on prend un tiers de chaque chiffre. Deux : la moitié. Quatre : le quart. L'un dit dix wasq, l'autre neuf, le troisième huit. En tout vingt-sept, et le tiers fait neuf. On donne la zakât sur neuf wasq. Al-Kharashī fait une remarque utile : si le résultat tombe sur le chiffre de l'un d'eux, c'est un hasard. On n'a pas choisi celui du milieu, on a fait un calcul.",
+    aqwal: [
+      { auteur: "Mālik, transmis par Saḥnūn (par Ibn ʿArafa)", avis: "Trois estimateurs divergent : on donne la zakât sur le tiers de la somme de leurs chiffres.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd al-Salām (dans at-Tawḍīḥ)", avis: "D'après la Mudawwana, dans un cas voisin, on suivrait celui qui dit le plus. At-Tawḍīḥ refuse : l'estimateur est comme un juge, et l'on n'écarte pas sa parole.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَإِنْ كَانُوا ثَلَاثَةً أُخِذَ مِنْ قَوْلِ كُلٍّ الثُّلُثُ وَأَرْبَعَةً الرُّبُعُ وَهَكَذَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La règle suppose qu'ils savent tous estimer. Des gens qui n'y connaissent rien ne comptent pas, même s'ils sont égaux (al-ʿAdawī)."
+    ],
+    divergences: [],
+    exemple: "Deux vignerons, aussi expérimentés l'un que l'autre, évaluent ensemble la vigne d'Ilyes : trois cent vingt sâʿ de raisins secs pour l'un, trois cent quarante pour l'autre. Il compte trois cent trente. Il donnera la zakât sur ce chiffre.",
+    erreurs_frequentes: [
+      "Prendre le chiffre le plus bas, parce qu'il arrange.",
+      "Faire ce calcul quand l'un des estimateurs s'y connaît mieux : dans ce cas, on suit le meilleur."
+    ],
+    termes: [
+      { ar: "خَارِص", translit: "khâris", def: "Estimateur : celui qui évalue les fruits sur l'arbre." }
+    ],
+    quiz: [
+      { q: "Trois estimateurs égaux disent dix, neuf et cinq wasq. Que retient-on ?", choix: ["Neuf", "Huit", "Dix", "Cinq"], bonne: 1, explication: "La somme fait vingt-quatre, et son tiers huit : « زُكِّيَ ثُلُثُ مَجْمُوعِ مَا قَالُوا » (Saḥnūn, par al-Mawwāq)." },
+      { q: "Pourquoi n'écarte-t-on aucun d'eux ?", choix: ["Ils se fâcheraient", "On les a tous payés", "Ils sont parents", "Ils se valent, et leur parole compte"], bonne: 3, explication: "« الْخَارِصَ كَالْحَاكِمِ فَلَا يُلْغَى قَوْلُهُ » (at-Tawḍīḥ)." },
+      { q: "Mise en situation : deux estimateurs de même niveau te donnent deux cent quatre-vingts et trois cent vingt sâʿ. Dois-tu la zakât ?", choix: ["Oui : la moitié de la somme fait trois cents", "Non : le premier dit moins de trois cents", "Oui, sur trois cent vingt", "Non, il faut un troisième avis"], bonne: 0, explication: "Avec deux, on prend la moitié de chaque chiffre : « أُخِذَ مِنْ قَوْلِ كُلِّ وَاحِدٍ النِّصْفُ » (at-Tawḍīḥ)." },
+      { q: "Le calcul donne justement le chiffre de l'un des trois. Que faut-il en penser ?", choix: ["On a suivi cet estimateur", "Il s'y connaît mieux", "C'est un hasard", "Le calcul est faux"], bonne: 2, explication: "« وَلَيْسَ ذَلِكَ أَخْذًا بِقَوْلِ مَنْ رَأَى تِسْعِينَ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "289" },
+    alertes: [
+      "Le « ص » de Mawāhib et ʿUlaysh impriment « كُلِّ جُزْءٍ » ; le matn suit al-Dardīr (n° 1581).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 454 (Shamela 21604, page 453) ; témoins : al-Kharashī et al-ʿAdawī (91/530) ; al-Mawwāq (21611/859–860) ; ʿUlaysh (21614/559) ; at-Tawḍīḥ (14442/830) ; Ibn ʿArafa (16968/481)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-26",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 26,
+    titre: "Un désastre frappe les fruits après l'estimation : on en tient compte",
+    titre_ar: "وَإِنْ أَصَابَتْهُ جَائِحَةٌ اُعْتُبِرَتْ",
+    objectif: "Savoir ce que devient la zakât quand la récolte est abîmée après l'estimation.",
+    matn: "وَإِنْ أَصَابَتْهُ جَائِحَةٌ اُعْتُبِرَتْ",
+    regle_pratique: "Si la grêle, le vent, un insecte ou un voleur détruit une partie des fruits après l'estimation et avant la cueillette, on ne compte que ce qui reste. S'il reste moins de cinq wasq, rien n'est dû.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "L'estimation donnait un chiffre. Puis la grêle est passée. Doit-on encore payer pour des fruits perdus ? Non. L'estimation annonçait ce que les propriétaires recevraient ; ils ne l'ont pas reçu. On regarde donc ce qui reste : cinq wasq ou plus, on donne la zakât dessus ; moins, on ne donne rien. Une telle perte s'appelle جَائِحَة (djâ'iha). ʿUlaysh cite le vent brûlant, les sauterelles, les rats, la sécheresse, la neige, la grêle. Al-Lakhmī traite le vol de la même façon. Si l'on avait déjà vendu les fruits sur l'arbre, il faut encore distinguer. La perte atteint un tiers ou plus : l'acheteur a droit à un remboursement, et le vendeur ne compte que le reste. Elle est plus petite : il a gardé tout le prix, il donne donc sur le tout.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (dans Mawāhib)", avis: "On donne sur ce qui reste, s'il atteint cinq wasq ; sinon, rien.", statut: "mashhur" },
+      { auteur: "Ibn al-Jahm (dans at-Tawḍīḥ et par Ibn ʿArafa)", avis: "On donne sur ce qui reste, même au-dessous de cinq wasq.", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Fruits vendus, puis abîmés : la zakât ne baisse que si la perte atteint un tiers.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَإِنْ بَقِيَ بَعْدَهَا مَا تَجِبُ فِيهِ الزَّكَاةُ زَكَّاهُ وَإِلَّا فَلَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On croit le propriétaire qui parle d'un désastre (al-Bājī), sauf si son mensonge est évident ; si l'on a un doute, on lui demande de jurer (Ibn ʿAbd al-Barr). Les deux avis sont rapportés par Ibn ʿArafa."
+    ],
+    divergences: [
+      "De quoi parle Khalīl ? De toute perte, que les fruits soient vendus ou non (al-Kharashī, al-Dardīr) ; ou seulement des fruits vendus après leur maturité (ʿAbd ar-Raḥmān, grand-père d'al-Ujhūrī, cité par al-Kharashī et ʿUlaysh). Al-Dasūqī et ʿUlaysh préfèrent la seconde lecture, pour que Khalīl ne se répète pas.",
+      "Fruits vendus, perte d'un tiers ou plus, mais l'acheteur ne réclame rien : la zakât baisse quand même (Ibn al-Qāsim, par al-Dasūqī et ʿUlaysh) ; les mots d'al-Ḥaṭṭāb laissent penser qu'il doit réclamer (al-ʿAdawī)."
+    ],
+    exemple: "On a estimé les dattes de Farid à quatre cents sâʿ. Une tempête en détruit cent soixante avant la cueillette. Il en reste deux cent quarante, moins de trois cents. Il ne doit rien. S'il en avait perdu cinquante, il aurait donné la zakât sur trois cent cinquante.",
+    erreurs_frequentes: [
+      "Donner la zakât sur le chiffre de l'estimation, malgré la perte.",
+      "Appliquer la règle du tiers à celui qui n'a rien vendu : pour lui, toute perte compte."
+    ],
+    termes: [
+      { ar: "جَائِحَة", translit: "djâ'iha", def: "Désastre qui détruit les fruits ou les cultures : grêle, sauterelles, sécheresse, vent brûlant." }
+    ],
+    quiz: [
+      { q: "La grêle détruit une partie de ta vigne après l'estimation. Sur quoi comptes-tu ?", choix: ["Sur ce qui reste", "Sur l'estimation", "Sur la moitié de l'estimation", "Sur la récolte de l'année passée"], bonne: 0, explication: "« فَالْمُعْتَبَرُ مَا بَقِيَ بَعْدَ الْجَائِحَةِ » (at-Tawḍīḥ)." },
+      { q: "Tes dattes ont été volées sur l'arbre après l'estimation. Que dois-tu ?", choix: ["Toute la zakât", "La moitié", "Rien pour ce qui a été volé", "Une compensation en argent"], bonne: 2, explication: "« فَإِنْ سُرِقَتْ الثِّمَارُ بَعْدَ الْخَرْصِ أَوْ أُجِيحَتْ لَمْ يَكُنْ عَلَيْهِ شَيْءٌ » (al-Lakhmī, dans Mawāhib)." },
+      { q: "Tu as vendu tes fruits mûrs sur l'arbre. Une perte d'un dixième survient. Sur quoi donnes-tu ?", choix: ["Sur rien", "Sur un dixième", "Sur ce qui reste", "Sur le tout"], bonne: 3, explication: "« وَإِنْ كَانَ دُونَ الثُّلُثِ زَكَّى الْجَمِيعَ » (ʿUlaysh) : tu as gardé le prix entier." },
+      { q: "Mise en situation : on avait estimé ton raisin à cinq cents sâʿ. Les sauterelles en mangent cent. Que fais-tu ?", choix: ["Tu ne dois plus rien", "Tu donnes sur quatre cents", "Tu donnes sur cinq cents", "Tu attends l'année suivante"], bonne: 1, explication: "Il reste plus de cinq wasq : « زَكَّى عَنْ الْبَاقِي إنْ كَانَ خَمْسَةَ أَوْسُقٍ فَأَكْثَرَ » (al-Lakhmī, dans Mawāhib)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "289" },
+    alertes: [
+      "Texte : Mawāhib (569/839) porte « فَإِنْ بَلَغَتْ الْجَائِحَةُ الثُّلُثَ حِينَ يَرْجِعُ » ; lire « حَتَّى يَرْجِعَ », « de sorte que l'acheteur se fasse rembourser », comme al-ʿAdawī (91/530) cite ce passage (n° 1601).",
+      "Texte : cette même phrase est imprimée deux fois de suite dans Mawāhib (569/839) ; la première est hors de sa place, avant que l'on parle de vente (n° 1602).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 454 (Shamela 21604, page 453) ; témoins : al-Kharashī et al-ʿAdawī (91/530) ; al-Mawwāq (21611/860) ; ʿUlaysh (21614/559–560) ; at-Tawḍīḥ (14442/830) ; Ibn ʿArafa (16968/482)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-27",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 27,
+    titre: "La récolte dépasse l'estimation : mieux vaut payer aussi sur le surplus",
+    titre_ar: "وَإِنْ زَادَتْ عَلَى تَخْرِيصِ عَارِفٍ فَالْأَحَبُّ الْإِخْرَاجُ",
+    objectif: "Savoir que faire quand la récolte ne correspond pas à l'estimation.",
+    matn: "وَإِنْ زَادَتْ عَلَى تَخْرِيصِ عَارِفٍ فَالْأَحَبُّ الْإِخْرَاجُ",
+    regle_pratique: "Si tu récoltes plus que ce que l'estimateur avait dit, donne aussi la zakât sur le surplus. Mālik dit « j'aime mieux » ; la plupart des savants y voient une obligation (fiche suivante).",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Selon la lettre du texte, celui qui ne donne rien sur le surplus n'est pas en faute ; selon la lecture la plus forte, il lui reste une zakât à donner (fiche 27b)."
+    },
+    explication: "L'estimateur avait dit quatre wasq. On cueille, on sèche, on mesure : cinq. L'homme était droit et compétent, il s'est simplement trompé. Son chiffre valait comme la décision d'un juge. Faut-il s'y tenir, ou suivre la mesure ? Mālik répond qu'il aime mieux que l'on donne la zakât, car, dit-il, les estimateurs tombent rarement juste de nos jours. Si l'estimateur n'était pas compétent, ou pas droit, la question ne se pose même pas : tous s'accordent à suivre la mesure (Ibn Bashīr). Et dans l'autre sens, si l'on récolte moins ? On garde le chiffre de l'estimation, car le propriétaire a pu consommer la différence. Il faut une preuve pour le baisser.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Quatre wasq estimés, cinq récoltés : « j'aime mieux qu'il donne la zakât ».", statut: "non_precise" },
+      { auteur: "Ibn al-Jallāb (dans Mawāhib)", avis: "Si l'on récolte moins que l'estimation, la zakât ne baisse pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « عَمَّا زَادَ لِقِلَّةِ إصَابَةِ الْخُرَّاصِ الْيَوْمَ » (al-Dardīr) ; pour le statut, recommandé ou obligatoire, voir la fiche 27b.",
+    tarjih_hattab: "Récolte plus petite que l'estimation : il retient les mots d'Ibn Jamāʿa. Devant les hommes, on paie selon l'estimation ; devant Dieu, on ne doit rien de plus que ce que l'on a vraiment récolté. Il y voit un moyen d'accorder les avis.",
+    tanbihat: [
+      "Une preuve, comme des témoins, montre que la différence ne vient pas du propriétaire : on suit alors la mesure (al-Dardīr, ʿUlaysh)."
+    ],
+    divergences: [],
+    exemple: "On avait estimé le raisin de Nora à trois cent vingt sâʿ secs. Elle en mesure trois cent quatre-vingts. Sa vigne vit de la pluie. Elle donne trente-huit sâʿ, et non trente-deux.",
+    erreurs_frequentes: [
+      "Garder le surplus en se disant que l'estimateur a parlé.",
+      "Baisser soi-même la zakât parce que l'on a récolté moins, après en avoir mangé une partie."
+    ],
+    termes: [
+      { ar: "خَرْص", translit: "khars", def: "Estimation, sur l'arbre, de ce que des dattes ou du raisin donneront une fois secs." }
+    ],
+    quiz: [
+      { q: "Tu récoltes plus que l'estimation. Que disait Mālik ?", choix: ["Que l'estimation suffit", "Qu'il faut refaire l'estimation", "Que le surplus est aux pauvres", "Qu'il aime mieux que l'on donne sur le surplus"], bonne: 3, explication: "« أَحْبَبْتُ لَهُ أَنْ يُزَكِّيَ » (al-Mudawwana, par al-Mawwāq)." },
+      { q: "L'estimateur n'y connaissait rien. Quel chiffre suit-on ?", choix: ["La mesure de la récolte", "L'estimation", "La moyenne des deux", "Celui de l'année passée"], bonne: 0, explication: "« فَيَجِبُ الْإِخْرَاجُ عَمَّا زَادَ اتِّفَاقًا » (Ibn Bashīr, par ʿUlaysh)." },
+      { q: "Pourquoi ne baisse-t-on pas la zakât quand on récolte moins, sans preuve ?", choix: ["L'estimateur serait vexé", "Le propriétaire a pu consommer la différence", "Le fruit continue de pousser", "La mesure est toujours fausse"], bonne: 1, explication: "« لِاحْتِمَالِ كَوْنِ النَّقْصِ مِنْ أَهْلِ الثَّمَرَةِ » (al-Dardīr)." },
+      { q: "Mise en situation : un estimateur compétent t'avait annoncé quatre cents sâʿ. Tu en mesures quatre cent cinquante. Que fais-tu ?", choix: ["Tu donnes sur trois cents", "Tu gardes le secret", "Tu donnes sur quatre cent cinquante", "Tu ne donnes rien"], bonne: 2, explication: "« فَإِنْ وُجِدَ أَكْثَرُ أَخْرَجَ الزَّائِدَ » (Ibn Jamāʿa, dans Mawāhib)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "289" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 454 (Shamela 21604, page 453) ; témoins : al-Kharashī et al-ʿAdawī (91/530) ; al-Mawwāq (21611/860) ; ʿUlaysh (21614/560) ; at-Tawḍīḥ (14442/831) ; Ibn ʿArafa (16968/482–483)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-27b",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 27,
+    titre: "Est-ce recommandé ou obligatoire ? Deux lectures",
+    titre_ar: "وَهَلْ عَلَى ظَاهِرِهِ أَوْ الْوُجُوبِ تَأْوِيلَانِ",
+    objectif: "Comprendre comment les savants ont lu le « j'aime mieux » de Mālik.",
+    matn: "وَهَلْ عَلَى ظَاهِرِهِ أَوْ الْوُجُوبِ تَأْوِيلَانِ",
+    regle_pratique: "Considère que donner la zakât sur le surplus est obligatoire : c'est la lecture de la plupart des savants, et la plus forte. Ibn Rushd et ʿIyāḍ y voient seulement un acte recommandé.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Selon la lecture la plus forte, la zakât du surplus reste due."
+    },
+    explication: "« J'aime mieux. » Dans la bouche de Mālik, ces mots peuvent dire deux choses. Pour les uns, ils disent ce qu'ils disent : c'est mieux, sans être obligatoire. Mālik donne d'ailleurs une raison : les estimateurs se trompent souvent. Si c'était obligatoire, cette raison ne servirait à rien. Pour les autres, bien plus nombreux, il veut dire « il faut ». L'estimation vaut comme la décision d'un juge ; or, quand un juge s'est trompé de façon évidente, on corrige sa décision. Mālik parle souvent ainsi par prudence : al-Kharashī relève dans la Mudawwana une série de passages où « j'aime mieux » veut dire « il faut ». Khalīl appelle ces deux lectures تَأْوِيلَانِ (ta'wîlâni).",
+    aqwal: [
+      { auteur: "La plupart des commentateurs ; Ibn Yūnus l'approuve (par al-Mawwāq et Ibn ʿArafa)", avis: "« J'aime mieux » veut dire ici : c'est obligatoire.", statut: "rajih" },
+      { auteur: "Ibn Rushd et ʿIyāḍ (par al-Mawwāq)", avis: "C'est recommandé.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « الْوُجُوبِ) وَهُوَ تَأْوِيلُ الْأَكْثَرِ وَالْأَرْجَحُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un autre recueil des paroles de Mālik, al-ʿUtbiyya, dit simplement « il donne sur le surplus ». On y a vu une obligation (at-Tawḍīḥ)."
+    ],
+    divergences: [],
+    exemple: "Wassim a récolté cinquante sâʿ de plus que prévu. Son frère lui dit : « Mālik a dit qu'il aimait mieux, tu n'es pas obligé. » Wassim lui répond que la plupart des savants ont compris « il faut ». Il donne aussi sur les cinquante.",
+    erreurs_frequentes: [
+      "Croire que « j'aime mieux », chez Mālik, veut toujours dire « facultatif ».",
+      "Ignorer qu'il existe une seconde lecture, et accuser de faute celui qui la suit."
+    ],
+    termes: [
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." }
+    ],
+    quiz: [
+      { q: "Quelle lecture est la plus forte ?", choix: ["C'est interdit", "C'est obligatoire", "C'est recommandé", "C'est indifférent"], bonne: 1, explication: "« وَهُوَ الْأَرْجَحُ، وَتَأْوِيلُ الْأَكْثَرِ » (ʿUlaysh)." },
+      { q: "Quel est l'argument de ceux qui disent « obligatoire » ?", choix: ["Le surplus est petit", "L'estimateur le demande", "C'est comme un juge qui s'est trompé", "Le raisin est cher"], bonne: 2, explication: "« كَالْحَاكِمِ يَحْكُمُ بِحُكْمٍ ثُمَّ يَظْهَرُ أَنَّهُ خَطَأٌ صُرَاحٌ » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "Que veut dire « ta'wîlâni » chez Khalīl ?", choix: ["Deux lectures d'un passage de la Mudawwana", "Deux avis du Prophète", "Deux erreurs de copiste", "Deux écoles différentes"], bonne: 0, explication: "Voir le Module 0. Ici, les deux lectures portent sur le mot « j'aime mieux »." },
+      { q: "Mise en situation : tu découvres un surplus et tu veux être tranquille. Que fais-tu ?", choix: ["Tu demandes une nouvelle estimation", "Tu le partages avec ton voisin", "Tu attends un an", "Tu donnes la zakât dessus"], bonne: 3, explication: "Les deux lectures s'accordent au moins sur ceci : c'est « الْأَحَبُّ الْإِخْرَاجُ », ce que Mālik préférait." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "289" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib, et non commenté par al-Ḥaṭṭāb : la fiche suit al-Dardīr et les témoins ; la référence est celle du segment voisin.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 454 (Shamela 21604, page 453) ; témoins : al-Kharashī et al-ʿAdawī (91/530) ; al-Mawwāq (21611/860) ; ʿUlaysh (21614/560) ; at-Tawḍīḥ (14442/831) ; Ibn ʿArafa (16968/483)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-28",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 28,
+    titre: "On prend la part sur le grain tel qu'il est, bon ou mauvais",
+    titre_ar: "وَأُخِذَ مِنْ الْحَبِّ كَيْفَ كَانَ",
+    objectif: "Savoir quelle qualité de grain donner.",
+    matn: "وَأُخِذَ مِنْ الْحَبِّ كَيْفَ كَانَ",
+    regle_pratique: "On donne la zakât du grain avec le grain que l'on a, bon ou mauvais. Si l'on en a plusieurs sortes ou plusieurs qualités, on donne sur chacune sa part.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Donner une sorte moins bonne à la place d'une meilleure ne suffit pas (al-Dasūqī, ʿUlaysh)."
+    },
+    explication: "Pour le bétail, on ne prenait ni la plus belle bête ni la plus maigre, mais une bête moyenne. Pour le grain, c'est plus simple : un tas se partage, une brebis non. On prend donc sur le tas lui-même. Ton blé est beau ? Tu donnes du beau. Il est médiocre ? Tu donnes du médiocre, et l'on ne t'oblige pas à en acheter du meilleur. Tu as du beau et du médiocre ? Un dixième de l'un, un dixième de l'autre. Même chose pour le blé, l'orge et le soult, que l'on a additionnés, et pour les légumes secs. Rien n'interdit de faire mieux : donner du blé pour de l'orge est accepté, si l'on donne la même mesure.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (dans Mawāhib)", avis: "Le blé en partie bon et en partie mauvais : on prend sur chaque part, et non une qualité moyenne.", statut: "non_precise" },
+      { auteur: "Ibn al-Jallāb (dans at-Tawḍīḥ)", avis: "Pour les grains et les fruits que l'on additionne, on prend une qualité moyenne.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « نَوْعًا كَانَ أَوْ نَوْعَيْنِ أَوْ أَنْوَاعًا وَيُخْرِجُ مِنْ كُلٍّ بِقَدْرِهِ لَا مِنْ الْوَسَطِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On peut remplacer une sorte par une meilleure de la même famille, à mesure égale, et non par une moins bonne (al-Muqaddimāt, dans Mawāhib).",
+      "On ne remplace pas une famille par une autre, même plus chère : du riz ne vaut pas pour des lentilles (al-Dasūqī)."
+    ],
+    divergences: [
+      "Ibn al-Ḥājib parlait d'un accord de tous ; at-Tawḍīḥ en doute, à cause de l'avis d'Ibn al-Jallāb."
+    ],
+    exemple: "Lamine a récolté, sous la pluie, trois cents sâʿ de beau blé et cent sâʿ de blé abîmé par l'humidité. Il donne trente sâʿ du premier et dix du second. Il n'a pas à donner quarante sâʿ de beau blé, et ne peut pas en donner quarante d'abîmé.",
+    erreurs_frequentes: [
+      "Donner tout avec la sorte la moins bonne.",
+      "Se croire obligé d'acheter un meilleur grain que le sien."
+    ],
+    termes: [
+      { ar: "سُلْت", translit: "soult", def: "Céréale entre l'orge et le blé, dont le grain n'a pas d'enveloppe." },
+      { ar: "قَطَانِيّ", translit: "qatânî", def: "Les sept légumes secs soumis à la zakât : pois chiches, fèves, doliques, lentilles, lupin, gesses et pois." }
+    ],
+    quiz: [
+      { q: "Tout ton blé est de qualité médiocre. Que donnes-tu ?", choix: ["Une part de ce blé", "Du blé acheté, plus beau", "Rien", "Le double, pour compenser"], bonne: 0, explication: "« وَكَذَا إنْ كَانَ رَدِيئًا أَوْ وَسَطًا » (al-Ḥaṭṭāb) : on prend sur lui." },
+      { q: "Tu as du blé et de l'orge, que l'on a additionnés. Que donnes-tu ?", choix: ["Une part d'orge seulement", "Un mélange des deux", "Le moins bon des deux", "Une part de chacun"], bonne: 3, explication: "« أُخِذَ مِنْ كُلِّ شَيْءٍ بِقَدْرِهِ وَلَمْ يُؤْخَذْ مِنْ الْوَسَطِ » (al-Lakhmī, dans Mawāhib)." },
+      { q: "Mise en situation : tu veux donner du blé à la place de l'orge que tu dois. Est-ce accepté ?", choix: ["Non, jamais", "Oui, et tu peux en donner moins", "Oui, à mesure égale", "Seulement si le pauvre le demande"], bonne: 2, explication: "« جَازَ مِنْ الْأَرْفَعِ وَلَمْ يَجُزْ مِنْ الْأَدْنَى » (al-Muqaddimāt, dans Mawāhib)." },
+      { q: "Peux-tu donner du riz à la place de lentilles ?", choix: ["Oui, le riz est plus cher", "Non, ce sont deux familles", "Oui, à mesure double", "Oui, si les lentilles sont abîmées"], bonne: 1, explication: "« كَمَا لَا يُجْزِئُ الْإِخْرَاجُ مِنْ جِنْسٍ عَنْ جِنْسٍ آخَرَ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "289-290" },
+    alertes: [
+      "« Un tas se partage, une brebis non » est une explication de notre part ; les textes comparent les dattes au bétail, et non le grain (fiche 28b).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 454 (Shamela 21604, page 453) ; témoins : al-Kharashī (91/530–531) ; al-Mawwāq (21611/860) ; ʿUlaysh (21614/560–561) ; at-Tawḍīḥ (14442/833) ; Ibn ʿArafa (16968/484)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-28b",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 28,
+    titre: "Les dattes : une ou deux sortes, on prend sur chacune ; davantage, on prend de la qualité moyenne",
+    titre_ar: "كَالتَّمْرِ نَوْعًا أَوْ نَوْعَيْنِ وَإِلَّا فَمِنْ أَوْسَطِهَا",
+    objectif: "Savoir quelles dattes donner quand on en a plusieurs sortes.",
+    matn: "كَالتَّمْرِ نَوْعًا أَوْ نَوْعَيْنِ وَإِلَّا فَمِنْ أَوْسَطِهَا",
+    regle_pratique: "Une seule sorte de dattes : on donne de cette sorte. Deux sortes : une part de chacune. Trois sortes ou plus : on donne tout en dattes de qualité moyenne.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Les dattes suivent d'abord la règle du grain. Une sorte ? On donne de celle-là, même si c'est la meilleure, ou la moins bonne. Deux sortes ? Un peu de chacune. Mais une palmeraie peut porter dix sortes de dattes, et chaque arbre donne peu. Prendre un dixième de chacune serait un casse-tête. Alors on change de règle : tout est donné en dattes moyennes. C'est la règle du bétail qui revient, dit al-Dardīr. Le propriétaire n'est pas forcé de donner ses plus belles, et il n'a pas le droit de donner les pires. Les raisins secs suivent la même règle que les dattes.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Une seule sorte, la meilleure ou la moins bonne : on prend de celle-là. Plusieurs sortes : on prend de la moyenne.", statut: "mashhur" },
+      { auteur: "ʿAbd al-Malik ; aussi transmis de Mālik par Ibn Nāfiʿ (dans at-Tawḍīḥ)", avis: "On prend toujours une qualité moyenne, comme pour le bétail.", statut: "qawl" },
+      { auteur: "Ashhab (dans at-Tawḍīḥ)", avis: "On prend toujours sur ce que l'on a, une part de chaque sorte.", statut: "qawl" },
+      { auteur: "ʿĪsā ibn Dīnār (dans at-Tawḍīḥ)", avis: "Si une sorte est nettement plus abondante, on prend de celle-là.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَمِنْ أَوْسَطِهَا) أَيْ الْأَنْوَاعِ يُؤْخَذُ الْوَاجِبُ قِيَاسًا عَلَى الْمَوَاشِي وَلِكَثْرَةِ أَنْوَاعِ التَّمْرِ » (al-Dardīr).",
+    tarjih_hattab: "Pour deux sortes, Ibn Ghāzī disait n'avoir trouvé aucun texte. Al-Ḥaṭṭāb répond que les mots d'Ibn Rushd dans al-Muqaddimāt suffisent : on prend de chacune.",
+    tanbihat: [],
+    divergences: [
+      "Plusieurs sortes de raisins secs : une qualité moyenne, comme pour les dattes (al-Dardīr, qui en fait l'avis de l'école) ; une part de chaque sorte, comme pour le grain (al-Lakhmī, dans Mawāhib)."
+    ],
+    exemple: "La palmeraie de Brahim porte cinq sortes de dattes, dont une très fine et une autre plutôt dure. Il doit quarante sâʿ en tout. Il les donne avec une sorte ni fine ni dure, celle du milieu.",
+    erreurs_frequentes: [
+      "Donner les dattes les plus dures parce qu'elles se vendent mal.",
+      "Appliquer la règle de la qualité moyenne au blé et aux lentilles."
+    ],
+    termes: [
+      { ar: "زَبِيب", translit: "zabîb", def: "Les raisins secs." }
+    ],
+    quiz: [
+      { q: "Tu as six sortes de dattes. Que donnes-tu ?", choix: ["La meilleure sorte", "La moins bonne sorte", "Une sorte de qualité moyenne", "Une part des six"], bonne: 2, explication: "« إذَا كَانَ الْحَائِطُ أَجْنَاسًا مِنْ التَّمْرِ أُخِذَ مِنْ أَوْسَطِهَا » (al-Mudawwana, par al-Mawwāq)." },
+      { q: "Tu n'as qu'une sorte, et elle est excellente. Que donnes-tu ?", choix: ["Une sorte moins bonne, achetée", "De cette sorte", "Son prix", "La moitié de ce que tu dois"], bonne: 1, explication: "« مِنْ أَعْلَى التَّمْرِ أَوْ أَدْنَاهُ أُخِذَ مِنْهُ » (al-Mudawwana, par al-Mawwāq)." },
+      { q: "Mise en situation : tes palmiers donnent deux sortes de dattes. Que fais-tu ?", choix: ["Tu donnes la plus abondante", "Tu donnes la moins chère", "Tu les mélanges", "Tu donnes une part de chacune"], bonne: 3, explication: "« أُخِذَ مِنْ كُلِّ وَاحِدٍ بِقِسْطِهِ وَلَا يُنْظَرُ إلَى الْأَكْثَرِ » (Ibn Shās, par al-Mawwāq)." },
+      { q: "Pourquoi la règle change-t-elle à partir de trois sortes ?", choix: ["Prendre de chacune serait trop pénible", "Les pauvres le préfèrent", "Les dattes se gâtent", "Le prix devient trop élevé"], bonne: 0, explication: "« فَلَوْ أُخِذَ مِنْ كُلٍّ أَدَّى لِلْمَشَقَّةِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "289-290" },
+    alertes: [
+      "Le « ص » de Mawāhib imprime « كَالثَّمَرِ », « comme les fruits » ; il s'agit des dattes (n° 1582).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 454–455 (Shamela 21604, pages 453–454) ; témoins : al-Kharashī (91/531) ; al-Mawwāq (21611/861) ; ʿUlaysh (21614/561) ; at-Tawḍīḥ (14442/833–834) ; Ibn ʿArafa (16968/484)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-syn",
+    type: "synthese",
+    kitab: "zak", bab: "01", fasl: "02",
+    titre: "La zakât des récoltes : céréales, dattes, raisins, huiles",
+    quiz: [
+      { q: "À partir de quelle quantité une récolte est-elle soumise à la zakât ?", choix: ["Un wasq", "Trois wasq", "Dix wasq", "Cinq wasq"], bonne: 3, explication: "Voir la fiche 01 : cinq wasq font trois cents sâʿ." },
+      { q: "Mise en situation : tu as récolté des tomates, des amandes et des lentilles, trois cents sâʿ de chaque. Sur quoi donnes-tu la zakât ?", choix: ["Sur les trois", "Sur les lentilles", "Sur les amandes", "Sur les tomates"], bonne: 1, explication: "Voir la fiche 05 : vingt espèces seulement y sont soumises." },
+      { q: "Un champ est arrosé à la pompe. Quelle part donne-t-on ?", choix: ["Un vingtième", "Un dixième", "Un quarantième", "Un cinquième"], bonne: 0, explication: "Voir la fiche 07 ; pour un champ arrosé des deux façons, voir la fiche 09." },
+      { q: "Que peut-on additionner pour atteindre cinq wasq ?", choix: ["Blé et riz", "Dattes et raisins secs", "Lentilles et pois chiches", "Olives et sésame"], bonne: 2, explication: "Voir les fiches 10, 11, 14c et 15." },
+      { q: "Mise en situation : tu as récolté deux cent quatre-vingts sâʿ d'orge, après en avoir donné trente aux moissonneurs comme salaire. Dois-tu la zakât ?", choix: ["Non, tu as moins de trois cents sâʿ", "Oui, sur trois cent dix", "Oui, sur trente", "Non, un salaire en dispense"], bonne: 1, explication: "Voir la fiche 17 : ce qui a payé les ouvriers compte." },
+      { q: "Tu vends ton blé déjà mûr. Qui donne la zakât ?", choix: ["L'acheteur, dans tous les cas", "Personne", "Les moissonneurs", "Toi, le vendeur"], bonne: 3, explication: "Voir les fiches 19, 21 et 22." },
+      { q: "Quelles récoltes estime-t-on sur l'arbre ?", choix: ["Les olives et les noix", "Le blé et l'orge", "Les dattes et le raisin", "Toutes les récoltes"], bonne: 2, explication: "Voir les fiches 23 et 23b." },
+      { q: "Mise en situation : tes olives donnent de l'huile. Que donnes-tu pour la zakât ?", choix: ["Une part de l'huile", "Une part des olives", "Leur prix", "Une part de blé"], bonne: 0, explication: "Voir la fiche 06 ; pour les olives sans huile, voir la fiche 06b." }
+    ]
+  }
+  /* FIN-UNITE-270 */
 ]);
