@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 3 — v1.2
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 3 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : fin du faṣl zak-01-01 (la zakât du bétail) et sa synthèse ; début du faṣl zak-01-02 (la zakât des récoltes).
@@ -10,7 +10,10 @@
           al-Mawwāq (21611/842–846), ʿUlaysh (21614/549–551), at-Tawḍīḥ (14442/817–823, 834–835), Ibn ʿArafa (16968/476–478, 484).
    v1.2 : unité 267 — zak-01-02-07 à -14, un dixième ou un vingtième, ce que l'on additionne (Mawāhib, t. 2, p. 281–284 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 449–450) (2026-12-25) ; n° 1589 à 1595 ; témoins : al-Kharashī et al-ʿAdawī (91/524–525),
-          al-Mawwāq (21611/847–851), ʿUlaysh (21614/552–554), at-Tawḍīḥ (14442/824–827, 832–833), Ibn ʿArafa (16968/478–480). */
+          al-Mawwāq (21611/847–851), ʿUlaysh (21614/552–554), at-Tawḍīḥ (14442/824–827, 832–833), Ibn ʿArafa (16968/478–480).
+   v1.3 : unité 268 — zak-01-02-14b à -20, ce que l'on n'additionne pas, ce que l'on compte, quand la zakât devient due (Mawāhib, t. 2,
+          p. 282–287 ; al-Dardīr / al-Dasūqī, t. 1, p. 450–451) (2026-12-25) ; n° 1596 et 1597 ; n° 1585 (fiche 05) confirmé ; témoins :
+          al-Kharashī et al-ʿAdawī (91/525–527), al-Mawwāq (21611/851–856), ʿUlaysh (21614/554–556), at-Tawḍīḥ, Ibn ʿArafa. */
 App.data.ajouterFiches([
   /* Unité 264 — zak-01-01-48 à -53b : le retour du collecteur, celui qui fuit la zakât, les nombres qui changent, les révoltés */
   {
@@ -674,7 +677,7 @@ App.data.ajouterFiches([
       "« فَقَطْ », « seulement », est pris chez al-Dardīr ; le « ص » de Mawāhib s'arrête à « وَتَمْرٍ ».",
       "Plusieurs noms de plantes n'ont pas de traduction sûre : « اللُّوبِيَا » (doliques), « الْجُلُبَّانُ » (gesses), « الْبَسِيلَةُ » (pois), « الذُّرَةُ » (sorgho).",
       "Texte : al-Kharashī (91/522) cite la graine de radis parmi les espèces soumises, puis parmi celles qui ne le sont pas ; al-ʿAdawī explique : la première est celle du radis rouge, la seconde celle du blanc (n° 1584).",
-      "Texte : Mawāhib (569/829), sur les fruits des montagnes, porte « مَا لَا مَالِكَ » ; lecture proposée : « مِمَّا لَا مَالِكَ لَهُ », « qui n'ont pas de propriétaire » (n° 1585).",
+      "Texte : Mawāhib (569/829), sur les fruits des montagnes, porte « مَا لَا مَالِكَ » ; lire « مِمَّا لَا مَالِكَ لَهُ », « qui n'ont pas de propriétaire », comme al-Mawwāq (21611/853) sur le même sujet (n° 1585).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 447 (Shamela 21604, page 446) ; témoins : al-Kharashī et al-ʿAdawī (91/522) ; al-Mawwāq (21611/845) ; ʿUlaysh (21614/550) ; at-Tawḍīḥ (14442/817–820) ; Ibn ʿArafa (16968/476–477)."
     ],
     verification: "verifie"
@@ -1225,6 +1228,396 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 450 (Shamela 21604, page 449) ; témoins : al-Kharashī et al-ʿAdawī (91/525) ; al-Mawwāq (21611/850–851) ; ʿUlaysh (21614/554) ; at-Tawḍīḥ (14442/826–827) ; Ibn ʿArafa (16968/479–480)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-267 */
+  /* Unité 268 — zak-01-02-14b à -20 : ce que l'on n'additionne pas, ce que l'on compte, quand la zakât devient due */
+  {
+    id: "zak-01-02-14b",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 14,
+    titre: "Mais la première ne s'ajoute pas à la troisième",
+    titre_ar: "لَا أَوَّلٌ لِثَالِثٍ",
+    objectif: "Savoir ce qui reste sans zakât quand trois récoltes se chevauchent deux à deux.",
+    matn: "لَا أَوَّلٌ لِثَالِثٍ",
+    regle_pratique: "On n'additionne pas la première et la troisième récolte si elles ne se sont jamais trouvées en terre ensemble. Si celle du milieu n'atteint cinq wasq ni avec l'une ni avec l'autre, rien n'est dû, même si le total des trois dépasse cinq wasq.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "La fiche précédente disait ce que l'on additionne ; celle-ci dit où l'on s'arrête. La troisième culture a été semée après la moisson de la première : elles n'ont pas partagé la même « année ». On pourrait vouloir les relier par celle du milieu, qui a connu les deux. Khalīl refuse : ce lien ne se transmet pas. Avec deux, deux et deux wasq, on a six wasq en tout, mais jamais plus de quatre dans un même calcul. Rien n'est dû. Avec deux, deux et trois, le milieu et la troisième font cinq : la zakât est due sur ces deux-là. La première reste seule, avec ses deux wasq. On ne donne rien pour elle.",
+    aqwal: [
+      { auteur: "Al-Lakhmī et Ibn Rushd (par al-Kharashī et Ibn ʿArafa)", avis: "Si le milieu ne suffit avec aucune des deux autres, rien n'est dû sur les trois.", statut: "non_precise" },
+      { auteur: "Avis déduit par Ibn Bashīr (dans Mawāhib)", avis: "On donnerait sur les trois, puisque celle du milieu les relie.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (par al-Dardīr)", avis: "Si la première et le milieu font cinq wasq, on donne aussi sur la troisième. Si ce sont le milieu et la troisième, on ne donne rien sur la première.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : « إذَا لَمْ يَكُنْ فِي الْوَسَطِ مَعَ كُلٍّ مِنْهُمَا عَلَى الْبَدَلِيَّةِ نِصَابٌ » (al-Dardīr) : alors, on n'ajoute pas. Pour trois, deux et deux wasq, al-Dardīr signale que l'avis d'Ibn ʿArafa a été jugé plus fort.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Tout dépend de l'ordre des semailles. Si la troisième a été semée avant la moisson de la première, elles se sont rencontrées, et l'on additionne les trois (al-Dasūqī)."
+    ],
+    divergences: [
+      "Trois, deux et deux wasq : rien sur la troisième (al-Ḥaṭṭāb, al-Dardīr), ou la zakât aussi sur elle (Ibn ʿArafa)."
+    ],
+    exemple: "Nabil récolte cent vingt sâʿ de fèves, puis cent vingt de lentilles, puis cent vingt de pois chiches. Chaque culture n'a rencontré que la suivante. Deux à deux, il n'arrive qu'à deux cent quarante. Il ne doit rien, bien que le tout fasse trois cent soixante.",
+    erreurs_frequentes: [
+      "Faire le total de l'année sans regarder quelles cultures se sont rencontrées.",
+      "Refuser d'additionner les trois quand elles ont toutes été en terre ensemble."
+    ],
+    termes: [
+      { ar: "وَسْق", translit: "wasq", def: "Mesure de volume : soixante sâʿ. Cinq wasq font le minimum des récoltes." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Pourquoi n'ajoute-t-on pas la première à la troisième ?", choix: ["Elles n'ont pas le même prix", "Elles viennent d'une même terre", "Elles ne se sont pas rencontrées en terre", "La première est toujours plus petite"], bonne: 2, explication: "La troisième a été semée « بَعْدَ حَصَادِ الْأَوَّلِ » (al-Dardīr)." },
+      { q: "Deux, deux et trois wasq, qui se chevauchent deux à deux. Sur quoi donne-t-on ?", choix: ["Sur les deux dernières", "Sur les trois", "Sur la première seulement", "Sur rien"], bonne: 0, explication: "« وَجَبَتْ فِي الثَّانِي وَالثَّالِثِ لَا فِي الْأَوَّلِ » (al-Ḥaṭṭāb)." },
+      { q: "Que fait Ibn ʿArafa du cas « trois, deux et deux » ?", choix: ["Il n'impose rien", "Il ne compte que la première", "Il ne compte que la dernière", "Il donne aussi la zakât sur la troisième"], bonne: 3, explication: "« إنْ كَمُلَ مَعَ الْأَوَّلِ زُكِّيَ الثَّالِثُ مَعَهُمَا » (Ibn ʿArafa, par al-Dardīr)." },
+      { q: "Mise en situation : trois récoltes de deux cents, cinquante et deux cents sâʿ se chevauchent deux à deux. Que dois-tu ?", choix: ["Une part sur quatre cent cinquante", "Rien", "Une part sur deux cent cinquante", "Une part sur quatre cents"], bonne: 1, explication: "Deux cents et cinquante font deux cent cinquante, des deux côtés : c'est moins de trois cents." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "282-283" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib ; al-Ḥaṭṭāb traite le cas au segment précédent. Al-Dardīr imprime « أَوَّلُ » avec un seul signe (n° 1573).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 450 (Shamela 21604, page 449) ; témoins : al-Kharashī et al-ʿAdawī (91/525) ; al-Mawwāq (21611/851–852) ; ʿUlaysh (21614/554) ; at-Tawḍīḥ (14442/826–827) ; Ibn ʿArafa (16968/480)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-14c",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 14,
+    titre: "On n'ajoute au blé ni l'ʿalas, ni le millet, ni le sorgho, ni le riz : chacun compte à part",
+    titre_ar: "لَا لِعَلَسٍ وَدُخْنٍ وَذُرَةٍ وَأُرْزٍ وَهِيَ أَجْنَاسٌ",
+    objectif: "Savoir quelles céréales ne s'additionnent avec aucune autre.",
+    matn: "لَا لِعَلَسٍ وَدُخْنٍ وَذُرَةٍ وَأُرْزٍ وَهِيَ أَجْنَاسٌ",
+    regle_pratique: "L'ʿalas, le millet, le sorgho et le riz comptent chacun à part. On ne les ajoute ni au blé, ni entre eux : chacun doit atteindre seul cinq wasq.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Blé, orge et soult forment une famille. Ces quatre grains, eux, n'ont pas de famille. Al-Kharashī en donne la raison : leurs usages sont trop éloignés. On en parle surtout à cause de l'عَلَس (ʿalas), un grain long, cultivé au Yémen, qui ressemble au blé. En Andalousie, on l'appelait ashqâliya. Il servait de fourrage aux bœufs, et de nourriture aux gens dans les temps durs. À le voir, on l'ajouterait volontiers au blé. C'était d'ailleurs l'avis de Mālik et de la plupart de ses élèves. Mais Khalīl suit ici Ibn al-Qāsim : l'ʿalas compte seul.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, Ibn Wahb et Aṣbagh (par al-Dasūqī)", avis: "On n'ajoute pas l'ʿalas au blé.", statut: "mashhur" },
+      { auteur: "Mālik et tous ses élèves sauf Ibn al-Qāsim, d'après Ibn Ḥabīb (dans at-Tawḍīḥ)", avis: "On ajoute l'ʿalas au blé. Ibn Yūnus le choisit, et at-Tawḍīḥ le trouve plus proche.", statut: "qawl" },
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Le millet, le riz et le sorgho sont des espèces séparées : on ne les additionne ni entre eux ni avec d'autres.", statut: "mashhur" },
+      { auteur: "Avis déduit par al-Bājī d'une parole d'Ibn Wahb (dans at-Tawḍīḥ)", avis: "On additionne le millet, le riz et le sorgho entre eux.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَهِيَ) فِي نَفْسِهَا (أَجْنَاسٌ) لَا يُضَمُّ بَعْضُهَا لِبَعْضٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "L'ʿalas : Khalīl suit Ibn al-Qāsim dans son Mukhtaṣar ; dans at-Tawḍīḥ, son autre livre, il trouvait l'avis de Mālik plus proche (al-Dasūqī)."
+    ],
+    exemple: "Moussa récolte deux cents sâʿ de riz et deux cents de sorgho. Il en a quatre cents en tout, mais aucun des deux n'atteint trois cents. Il ne doit rien.",
+    erreurs_frequentes: [
+      "Additionner toutes les céréales, comme si elles formaient une seule famille.",
+      "Croire que le riz n'est pas soumis à la zakât : il l'est, s'il atteint seul cinq wasq."
+    ],
+    termes: [
+      { ar: "عَلَس", translit: "ʿalas", def: "Céréale au grain long, qui ressemble au blé et que l'on garde dans son enveloppe." },
+      { ar: "دُخْن", translit: "doukhn", def: "Millet." },
+      { ar: "ذُرَة", translit: "dhoura", def: "Sorgho." },
+      { ar: "أُرْز", translit: "ourz", def: "Riz." }
+    ],
+    quiz: [
+      { q: "Peut-on ajouter du riz à du blé pour atteindre cinq wasq ?", choix: ["Non", "Oui, toujours", "Oui, si le riz est décortiqué", "Oui, si on les vend ensemble"], bonne: 0, explication: "« لَا لِعَلَسٍ وَدُخْنٍ وَذُرَةٍ وَأُرْزٍ » (Khalīl)." },
+      { q: "Qui suit Khalīl au sujet de l'ʿalas ?", choix: ["Ibn Kināna", "Ibn Yūnus", "Ibn Ḥabīb", "Ibn al-Qāsim"], bonne: 3, explication: "« هُوَ قَوْلُ ابْنِ الْقَاسِمِ وَابْنِ وَهْبٍ وَأَصْبَغَ » (al-Dasūqī)." },
+      { q: "Pourquoi ces grains comptent-ils à part ?", choix: ["Ils sont plus chers", "Leurs usages sont éloignés", "Ils poussent sans eau", "Ils viennent de loin"], bonne: 1, explication: "« لِتَبَاعُدِ مَنَافِعِهَا » (al-Kharashī)." },
+      { q: "Mise en situation : tu récoltes trois cent vingt sâʿ de sorgho et cent de millet, sous la pluie. Que donnes-tu ?", choix: ["Rien", "Quarante-deux sâʿ", "Trente-deux sâʿ de sorgho", "Dix sâʿ de millet"], bonne: 2, explication: "Le sorgho atteint seul le minimum, le millet non : « لَا يُضَمُّ بَعْضُهَا إلَى بَعْضٍ » (al-Mudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "282-284" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib, et non commenté par al-Ḥaṭṭāb : la fiche suit al-Dardīr et les témoins ; la référence est celle des segments voisins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 450 (Shamela 21604, page 449) ; témoins : al-Kharashī et al-ʿAdawī (91/525) ; al-Mawwāq (21611/852) ; ʿUlaysh (21614/554) ; at-Tawḍīḥ (14442/825) ; Ibn ʿArafa (16968/478–479)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-15",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 15,
+    titre: "Le sésame, la graine de radis et le carthame suivent la règle de l'olive ; le lin, non",
+    titre_ar: "وَالسِّمْسِمُ وَبِزْرُ الْفُجْلِ وَالْقُرْطُمُ كَالزَّيْتُونِ لَا الْكَتَّانِ",
+    objectif: "Savoir quelles graines à huile sont soumises à la zakât, et comment les compter.",
+    matn: "وَالسِّمْسِمُ وَبِزْرُ الْفُجْلِ وَالْقُرْطُمُ كَالزَّيْتُونِ لَا الْكَتَّانِ",
+    regle_pratique: "Le sésame, la graine de radis rouge et le carthame sont soumis à la zakât, comme l'olive, dès que les graines atteignent cinq wasq. Chacun compte à part. La graine de lin n'y est pas soumise.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "« Comme l'olive » : en quoi ? Al-Ḥaṭṭāb le précise. On mesure les graines, et non l'huile. Si elles atteignent cinq wasq, on donne un dixième ou un vingtième de l'huile, qu'il y en ait peu ou beaucoup. Mais « comme l'olive » ne veut pas dire « avec l'olive ». Ces récoltes ne forment pas une famille : on ne les additionne pas. Trois wasq d'olives et deux de sésame ne font pas cinq. Et le lin ? Il donne bien de l'huile. Mais ni sa graine ni son huile ne sont une nourriture, dit al-Kharashī : rien n'est dû. Le radis rouge, enfin : c'est sa graine que l'on presse. Le radis blanc ne donne pas d'huile, et sa graine n'est pas soumise à la zakât.",
+    aqwal: [
+      { auteur: "Mālik, transmis par Ibn al-Qāsim (dans Mawāhib)", avis: "La zakât est due sur la graine de radis et le carthame, et non sur le lin.", statut: "mashhur" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Il paraît plus clair que le carthame n'y est pas soumis.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (dans Mawāhib)", avis: "Pas de zakât sur le sésame au Maghreb, car on ne l'y utilise que comme remède. Al-Jazūlī : la vérité est qu'il y est soumis partout.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « كَالزَّيْتُونِ) فِي وُجُوبِ الزَّكَاةِ » et, pour le lin, « فَلَا زَكَاةَ فِيهِ وَلَا فِي زَيْتِهِ » (al-Dardīr).",
+    tarjih_hattab: "Il explique la comparaison : même minimum et même façon de donner que l'olive, sans former avec elle une seule famille.",
+    tanbihat: [
+      "Une graine de radis qui ne donne pas d'huile n'est pas soumise à la zakât. On ne la traite pas comme les olives sans huile, car elle ne se mange pas (Abū al-Ḥasan, dans Mawāhib).",
+      "Pour le sésame et le carthame, donner des graines au lieu d'huile suffit (fiche 06)."
+    ],
+    divergences: [],
+    exemple: "Oumar récolte trois cent quarante sâʿ de sésame, arrosé par la pluie, et cent sâʿ de graines de lin. Il donne un dixième de l'huile de sésame. Pour le lin, il ne donne rien.",
+    erreurs_frequentes: [
+      "Additionner olives et sésame parce que l'on en tire de l'huile.",
+      "Croire que toute plante à huile est soumise à la zakât."
+    ],
+    termes: [
+      { ar: "سِمْسِم", translit: "simsim", def: "Sésame, appelé aussi « djouldjoulân »." },
+      { ar: "قُرْطُم", translit: "qourtoum", def: "Graine de carthame, dont on tire de l'huile." },
+      { ar: "كَتَّان", translit: "kattân", def: "Lin." }
+    ],
+    quiz: [
+      { q: "La graine de lin est-elle soumise à la zakât ?", choix: ["Oui, comme l'olive", "Non, ni elle ni son huile", "Oui, son huile seulement", "Oui, si on la vend"], bonne: 1, explication: "« فَلَا زَكَاةَ فِيهِ وَلَا فِي زَيْتِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : tu as cent quatre-vingts sâʿ d'olives et cent vingt de sésame. Que dois-tu ?", choix: ["Une part de l'huile des deux", "Une part des olives seulement", "Rien : on ne les additionne pas", "Une part du sésame seulement"], bonne: 2, explication: "C'est l'exemple d'al-Lakhmī, trois wasq et deux : « لَمْ تَجِبْ فِي ذَلِكَ زَكَاةٌ » (par al-Mawwāq)." },
+      { q: "Que mesure-t-on pour savoir si le minimum est atteint ?", choix: ["Les graines", "L'huile", "La surface du champ", "Le prix de vente"], bonne: 0, explication: "« إذَا بَلَغَ كَيْلُ حَبِّ كُلِّ وَاحِدٍ خَمْسَةَ أَوْسُقٍ » (al-Ḥaṭṭāb)." },
+      { q: "Pourquoi la graine du radis blanc n'est-elle pas soumise ?", choix: ["Elle est trop petite", "Elle est amère", "Elle est rare", "Elle ne donne pas d'huile"], bonne: 3, explication: "« وَالْفُجْلُ الْأَبْيَضُ لَا زَيْتَ لِحَبِّهِ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "280, 284" },
+    alertes: [
+      "Texte : Mawāhib (569/834), citant al-Lakhmī, porte « الزَّيْتُونُ أَجْنَاسٌ » ; lire « الزُّيُوتُ », « les huiles sont des espèces différentes », d'après al-Mawwāq (21611/853), « الزُّيُوتُ أَصْنَافٌ » (n° 1596).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 450 (Shamela 21604, page 449) ; témoins : al-Kharashī et al-ʿAdawī (91/525–526) ; al-Mawwāq (21611/852–853) ; ʿUlaysh (21614/555)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-16",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 16,
+    titre: "On compte l'enveloppe du riz et de l'ʿalas",
+    titre_ar: "وَحُسِبَ قِشْرُ الْأُرْزِ وَالْعَلَسِ",
+    objectif: "Savoir s'il faut décortiquer le riz avant de le mesurer.",
+    matn: "وَحُسِبَ قِشْرُ الْأُرْزِ وَالْعَلَسِ",
+    regle_pratique: "On mesure le riz et l'ʿalas avec leur enveloppe. S'ils atteignent ainsi cinq wasq, la zakât est due, même si le grain décortiqué en fait moins.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "On a vu que l'on retire la paille et la gousse avant de mesurer (fiche 05b). Pourquoi pas l'enveloppe du riz ? Parce que l'on garde le riz dedans. Elle le protège au grenier ; elle fait partie de ce que l'on range. L'enveloppe de l'orge suit la même règle (al-Dardīr), et la petite peau des fèves, des pois chiches et des lentilles aussi (ʿUlaysh). Prenons un riz qui remplit cinq wasq avec son enveloppe, et quatre sans elle. La zakât est due. On la donne comme on veut : un dixième du riz tel quel, ou un dixième du riz décortiqué.",
+    aqwal: [
+      { auteur: "Avis rapporté sans attribution (al-Dasūqī)", avis: "On ne peut donner que du riz avec son enveloppe. Al-Dasūqī l'écarte.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَوْ كَانَ الْأَرُزُّ مَقْشُورًا أَرْبَعَةَ أَوْسُقٍ فَإِنْ كَانَ بِقِشْرِهِ خَمْسَةَ أَوْسُقٍ زُكِّيَ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On ne relève pas le minimum à cause de l'enveloppe (al-Ḥaṭṭāb). Al-Qarāfī compare avec le noyau de la datte, que l'on ne retire pas non plus ; les shafiites sont d'un autre avis (al-Mawwāq)."
+    ],
+    divergences: [
+      "Bahrām, dans deux de ses commentaires, comprenait que l'on calcule l'enveloppe pour la retirer. On le lui a reproché, et son grand commentaire dit le contraire (al-Ḥaṭṭāb)."
+    ],
+    exemple: "Mariama récolte trois cents sâʿ de riz avec son enveloppe, sous la pluie. Décortiqué, il en ferait deux cent quarante. La zakât est due. Elle donne trente sâʿ de riz avec enveloppe, ou vingt-quatre de riz décortiqué.",
+    erreurs_frequentes: [
+      "Décortiquer le riz, puis se croire au-dessous du minimum.",
+      "Compter aussi la paille ou la gousse des fèves : celles-ci, on les retire."
+    ],
+    termes: [
+      { ar: "أُرْز", translit: "ourz", def: "Riz." },
+      { ar: "عَلَس", translit: "ʿalas", def: "Céréale au grain long, qui ressemble au blé et que l'on garde dans son enveloppe." }
+    ],
+    quiz: [
+      { q: "Pourquoi compte-t-on l'enveloppe du riz ?", choix: ["Elle se mange", "Elle est lourde", "On le garde avec elle", "Elle se vend à part"], bonne: 2, explication: "« قِشْرُ الْأُرْزِ وَالْعَلَسِ) الَّذِي يُخْزَنَانِ بِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : ton riz fait trois cent dix sâʿ avec l'enveloppe et deux cent cinquante sans elle. Que fais-tu ?", choix: ["Tu ne dois rien", "Tu dois la zakât", "Tu attends l'année suivante", "Tu retires l'enveloppe et recommences"], bonne: 1, explication: "« فَإِنْ كَانَ بِقِشْرِهِ خَمْسَةَ أَوْسُقٍ زُكِّيَ » (al-Dasūqī)." },
+      { q: "Peut-on donner du riz décortiqué ?", choix: ["Non, jamais", "Oui, mais le double", "Seulement à un voyageur", "Oui, comme du riz avec son enveloppe"], bonne: 3, explication: "« بَعْدَ قَشْرِهِ، أَوْ عُشْرُهُ أَوْ نِصْفُهُ بِقِشْرِهِ » (al-Kharashī) : les deux sont acceptés." },
+      { q: "Faut-il un minimum plus élevé pour le riz, à cause de son enveloppe ?", choix: ["Non, toujours cinq wasq", "Oui, dix wasq", "Oui, six wasq", "Cela dépend du pays"], bonne: 0, explication: "« وَلَا يُزَادُ فِي النِّصَابِ لِأَجْلِهِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "284" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 450–451 (Shamela 21604, pages 449–450) ; témoins : al-Kharashī et al-ʿAdawī (91/526) ; al-Mawwāq (21611/845, 854) ; ʿUlaysh (21614/555)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-17",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 17,
+    titre: "On compte aussi ce que l'on a donné, et ce qui a servi à payer les ouvriers",
+    titre_ar: "وَمَا تَصَدَّقَ بِهِ وَاسْتَأْجَرَ قَتًّا",
+    objectif: "Savoir ce qu'il faut ajouter à la récolte rentrée avant de calculer la zakât.",
+    matn: "وَمَا تَصَدَّقَ بِهِ وَاسْتَأْجَرَ قَتًّا",
+    regle_pratique: "Avant de calculer, on ajoute à la récolte rentrée ce que l'on en a mangé, donné ou utilisé pour payer les ouvriers depuis qu'elle est mûre. On laisse de côté les toutes petites quantités.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Ce que l'on a donné en aumône ordinaire, ou sans intention précise, ne peut pas être compté ensuite comme zakât (al-Bayān, dans Mawāhib)."
+    },
+    explication: "Entre le champ et le grenier, une récolte diminue. On en offre aux voisins et l'on paie les moissonneurs avec des gerbes, قَتّ (qatt). La zakât, elle, était déjà due sur tout ce grain, puisqu'il était mûr. On le remet donc dans le compte. Peu importe la façon de payer : des gerbes, une mesure de grain, ou un tiers de la récolte. Al-Dasūqī pose trois limites. Ce que l'on a donné avant la maturité ne compte pas. Une quantité négligeable non plus. Et si l'on a donné tout le champ aux pauvres, on ne doit rien de plus. Une dernière chose : si, en donnant, on avait l'intention de payer sa zakât, c'est fait pour cette part.",
+    aqwal: [
+      { auteur: "Mālik (dans Mawāhib)", avis: "On compte tout ce que l'on a mangé, offert, donné en aumône ou en fourrage après la maturité, sauf ce qui est négligeable.", statut: "non_precise" },
+      { auteur: "Al-Layth et ash-Shāfiʿī (dans Mawāhib)", avis: "On ne compte pas ce que l'on a mangé frais.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb ; aussi transmis de Mālik (dans Mawāhib)", avis: "On le compte pour les grains, et non pour les fruits.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « عَلَى الْفُقَرَاءِ أَوْ أَهْدَاهُ أَوْ وَهَبَهُ لِأَحَدٍ بَعْدَ الْإِفْرَاكِ إنْ لَمْ يَنْوِ بِمَا تَصَدَّقَ بِهِ الزَّكَاةَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Si l'on a donné avec l'intention de la zakât sans connaître la quantité, on n'en retient que ce dont on est sûr (al-Ḥaṭṭāb).",
+      "Les glaneurs : ce que ramassent ceux qui accompagnent les moissonneurs compte, car c'est une forme de salaire. Ce que l'on abandonne dans le champ pour n'y plus revenir ne compte pas, et appartient à qui le ramasse (Abū al-Ḥasan, dans Mawāhib et al-Dasūqī).",
+      "Ce que l'on doit céder aux gens du pouvoir ne compte pas : c'est comme une perte (al-Burzulī, par al-Mawwāq)."
+    ],
+    divergences: [],
+    exemple: "Abdel rentre deux cent soixante-dix sâʿ de blé, arrosé par la pluie. Il a payé ses moissonneurs avec quarante sâʿ, pris sur ce blé. Le vrai total est de trois cent dix. Il dépasse trois cents, et donne trente et un sâʿ.",
+    erreurs_frequentes: [
+      "Ne compter que ce qui arrive au grenier.",
+      "Donner des sacs à un ami pauvre, puis décider après coup que c'était la zakât."
+    ],
+    termes: [
+      { ar: "قَتّ", translit: "qatt", def: "Gerbes : bottes de tiges liées au moment de la moisson." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Tu as payé tes moissonneurs avec une partie du blé. Que fais-tu pour la zakât ?", choix: ["Tu retires cette part du calcul", "Les moissonneurs la paient", "Tu la comptes à moitié", "Tu ajoutes cette part au calcul"], bonne: 3, explication: "« يُحْسَبُ عَلَيْهِ جَمِيعُ مَا اسْتَأْجَرَ بِهِ فِي حَصَادِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Tu as offert un panier de blé encore vert, bien avant sa maturité. Le comptes-tu ?", choix: ["Non", "Oui, en entier", "Oui, à moitié", "Oui, si c'est à un parent"], bonne: 0, explication: "« فَلَا يُحْسَبُ مَا كَانَ مِنْ ذَلِكَ قَبْلَ أَنْ يُفْرِكَ » (Mālik, dans Mawāhib)." },
+      { q: "Mise en situation : après la moisson, tu as donné vingt sâʿ à un pauvre, comme simple aumône. Un mois plus tard, tu calcules ta zakât. Que fais-tu de ces vingt sâʿ ?", choix: ["Tu les déduis de ta zakât", "Tu les oublies", "Tu les ajoutes à la récolte, sans les déduire de la zakât", "Tu les lui redemandes"], bonne: 2, explication: "« وَلَا يَجُوزُ لَهُ أَنْ يَحْسِبَهُ مِنْ زَكَاتِهِ إذَا نَوَى بِهِ صَدَقَةَ التَّطَوُّعِ » (al-Bayān, dans Mawāhib)." },
+      { q: "Tu as donné une poignée de grains à un enfant. La comptes-tu ?", choix: ["Oui, tout se compte", "Non, c'est négligeable", "Oui, au double", "Oui, si l'enfant est riche"], bonne: 1, explication: "« إلَّا الشَّيْءَ التَّافِهَ الْيَسِيرَ » (Mālik, dans Mawāhib)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "284-285" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 451 (Shamela 21604, page 450) ; témoins : al-Kharashī et al-ʿAdawī (91/526) ; al-Mawwāq (21611/854–855) ; ʿUlaysh (21614/555)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-18",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 18,
+    titre: "Mais non ce que mange la bête pendant qu'elle bat le grain",
+    titre_ar: "لَا أُكُلَ دَابَّةٍ فِي دَرْسِهَا",
+    objectif: "Savoir quelles pertes on ne compte pas.",
+    matn: "لَا أُكُلَ دَابَّةٍ فِي دَرْسِهَا",
+    regle_pratique: "On ne compte pas ce que les bêtes mangent pendant qu'elles battent le grain. On compte ce qu'on leur en donne à manger en dehors de ce travail.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû sur ce que la bête a mangé en travaillant."
+    },
+    explication: "Autrefois, on battait le blé en faisant marcher des bœufs ou des ânes sur les épis. En marchant, la bête baisse la tête et mange. Comment l'en empêcher ? On ne le peut guère. La règle en tient compte : cette perte ressemble à ce que prennent les oiseaux et les bêtes sauvages, ou à ce qu'emporte l'orage (Ibn Rushd). Personne ne la choisit, donc on ne la compte pas. Il en va autrement au repos. Là, c'est le propriétaire qui nourrit sa bête avec son grain. Il a choisi de le faire : il le compte, comme ce qu'il mange lui-même.",
+    aqwal: [
+      { auteur: "Mālik, transmis par Ibn al-Qāsim (par al-Mawwāq)", avis: "Rien pour ce que mangent les bêtes et les bœufs pendant le battage.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فِي) حَالِ (دَرْسِهَا) وَأَمَّا مَا تَأْكُلُهُ حَالَ اسْتِرَاحَتِهَا فَيُحْسَبُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On n'est pas obligé de museler la bête pendant ce travail, car cela lui fait du tort (ʿUlaysh).",
+      "La bête urine parfois sur le grain qu'elle foule. C'est pardonné : on n'a pas à laver le grain (al-Ujhūrī, par al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Les deux bœufs de Tahar battent son orge toute la journée et en mangent un peu. Il ne s'en soucie pas. Le soir, il leur verse six sâʿ de cette orge dans l'auge : ceux-là, il les note, pour les ajouter à sa récolte.",
+    erreurs_frequentes: [
+      "Estimer ce que la bête a mangé en travaillant, pour l'ajouter au compte.",
+      "Ne pas compter le grain que l'on donne soi-même aux bêtes."
+    ],
+    termes: [
+      { ar: "دِرَاس", translit: "dirâs", def: "Foulage, battage du grain sur l'aire." }
+    ],
+    quiz: [
+      { q: "Pourquoi ne compte-t-on pas ce que mange la bête qui bat le grain ?", choix: ["Elle mange très peu", "Elle appartient aux pauvres", "On ne peut guère l'éviter", "Le grain est déjà abîmé"], bonne: 2, explication: "« لِمَشَقَّةِ التَّحَرُّزِ مِنْهُ » (al-Dasūqī, al-Kharashī)." },
+      { q: "À quoi Ibn Rushd compare-t-il cette perte ?", choix: ["À un vol", "À une aumône", "À un salaire", "À ce que mangent les bêtes sauvages"], bonne: 3, explication: "« بِمَنْزِلَةِ مَا أَكَلَتْهُ الْوُحُوشُ أَوْ ذَهَبَ بِأَمْرٍ مِنْ السَّمَاءِ » (dans Mawāhib)." },
+      { q: "Mise en situation : le soir, tu donnes à ton âne dix sâʿ de la récolte que tu viens de battre. Que fais-tu ?", choix: ["Tu ne les comptes pas", "Tu les ajoutes à la récolte", "Tu les déduis de la zakât", "Tu les remplaces par du foin"], bonne: 1, explication: "« وَأَمَّا مَا تَأْكُلُهُ حَالَ اسْتِرَاحَتِهَا فَيُحْسَبُ » (al-Dardīr)." },
+      { q: "Doit-on museler la bête pendant le battage ?", choix: ["Non, cela lui fait du tort", "Oui, toujours", "Oui, si le grain est cher", "Oui, si l'on est pauvre"], bonne: 0, explication: "« وَلَا يَجِبُ تَكْمِيمُهَا؛ لِأَنَّهُ يَضُرُّهَا » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "285" },
+    alertes: [
+      "Le « ص » de Mawāhib et ʿUlaysh vocalisent « أَكْلَ » ; al-Dardīr précise « أُكُلَ », « ce qui est mangé » (n° 1574).",
+      "Texte : al-Dasūqī (21604/450) et al-ʿAdawī (91/526) portent « لِأَنَّهُ يَضْرِبُهَا », « car il la frappe » ; lire « لِأَنَّهُ يَضُرُّهَا », « car cela lui fait du tort », comme ʿUlaysh (21614/555) (n° 1597).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 451 (Shamela 21604, page 450) ; témoins : al-Kharashī et al-ʿAdawī (91/526) ; al-Mawwāq (21611/854) ; ʿUlaysh (21614/555)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-19",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 19,
+    titre: "La zakât devient due quand le grain est formé et que le fruit mûrit",
+    titre_ar: "وَالْوُجُوبُ بِإِفْرَاكِ الْحَبِّ وَطِيبِ الثَّمَرِ",
+    objectif: "Reconnaître le moment à partir duquel une récolte est soumise à la zakât.",
+    matn: "وَالْوُجُوبُ بِإِفْرَاكِ الْحَبِّ وَطِيبِ الثَّمَرِ",
+    regle_pratique: "La zakât devient due quand le grain est formé et n'a plus besoin d'eau, et quand le fruit commence à mûrir. On la donne plus tard, une fois la récolte séchée et nettoyée.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Ce que l'on mange ou donne avant ce moment ne compte pas ; ce que l'on mange ou donne après entre dans le calcul (Ibn Rushd, dans Mawāhib)."
+    },
+    explication: "Il faut distinguer deux moments. Celui où la zakât devient due : le grain est formé et n'attend plus d'eau. C'est l'إِفْرَاك (ifrâk). Pour les fruits, on regarde un signe : la datte prend sa couleur, le raisin devient doux, l'olive noircit ou presque. Puis celui où on la donne : après la moisson, quand tout est sec. Le Coran dit : « donnez-en le droit le jour de sa récolte ». Ce verset parle du second moment, répond al-Dasūqī, et ne contredit pas le premier. À quoi sert de connaître le premier ? À savoir qui doit la zakât. Si le champ est vendu, donné ou hérité, tout dépend de la date : avant la maturité, ou après.",
+    aqwal: [
+      { auteur: "Mālik (dans Mawāhib)", avis: "La zakât est due dès que les dattes se colorent, que le raisin est mûr, que l'olive noircit ou presque, et que le grain est formé et se passe d'eau.", statut: "mashhur" },
+      { auteur: "Ibn Maslama (dans Mawāhib)", avis: "Elle n'est due qu'à la moisson ou à la cueillette.", statut: "qawl" },
+      { auteur: "Al-Mughīra (dans Mawāhib)", avis: "Pour les fruits, elle n'est due qu'après leur estimation sur l'arbre.", statut: "qawl" },
+      { auteur: "Al-Ujhūrī (par al-Dasūqī)", avis: "Pour les grains, elle n'est due que lorsqu'ils sont secs. Al-Dasūqī rapporte d'al-Bunānī que c'est faible.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَالْمُعْتَمَدُ أَنَّ الْوُجُوبَ بِالْإِفْرَاكِ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb relève une difficulté : on dit que la zakât est due quand la récolte peut être vendue ; or le grain ne se vend qu'une fois sec. Il propose deux réponses : ou bien « formé » veut dire ici « sec », ou bien le grain formé suffit, car une vente faite à ce stade n'est pas annulée.",
+      "Donner la zakât entre la maturité et la cueillette est valable, selon le mashhûr ; selon Ibn Maslama, cela ne compte pas (dans Mawāhib)."
+    ],
+    divergences: [
+      "Al-Kharashī explique « formé » par « sec » ; al-ʿAdawī, dans sa note, revient au sens propre du mot et le dit muʿtamad."
+    ],
+    exemple: "Les raisins de Selma commencent à être doux le 20 août. Le 10, elle en avait cueilli un panier pour ses voisins : elle ne le compte pas. Le 30, elle en donne trois caisses à sa sœur : elle les note, car la zakât était déjà due.",
+    erreurs_frequentes: [
+      "Donner la zakât sur des grains encore humides, sans estimer ce qu'il en restera.",
+      "Croire que rien n'est dû tant que la moisson n'est pas faite."
+    ],
+    termes: [
+      { ar: "إِفْرَاك", translit: "ifrâk", def: "Moment où le grain est formé, bon à manger, et n'a plus besoin d'eau." }
+    ],
+    quiz: [
+      { q: "Quand la zakât du blé devient-elle due ?", choix: ["Le jour des semailles", "Quand on le vend", "Un an après les semailles", "Quand le grain est formé et n'a plus besoin d'eau"], bonne: 3, explication: "« وَأَفْرَكَ الزَّرْعُ وَاسْتَغْنَى عَنْ الْمَاءِ وَجَبَتْ فِيهِ الزَّكَاةُ » (Mālik, dans Mawāhib)." },
+      { q: "Et celle des dattes ?", choix: ["Quand le palmier fleurit", "Quand elles prennent leur couleur", "Quand elles sont en caisse", "Quand elles tombent"], bonne: 1, explication: "« كَزَهْوِ ثَمَرِ النَّخْلِ وَظُهُورِ حَلَاوَةِ الْكَرْمِ » (al-Dardīr)." },
+      { q: "Mise en situation : ton blé est formé depuis une semaine. Tu en coupes et tu en offres vingt sâʿ. Les comptes-tu ?", choix: ["Oui", "Non, il n'est pas moissonné", "Non, c'est un cadeau", "Oui, à moitié"], bonne: 0, explication: "La zakât était déjà due : « يَجِبُ عَلَيْهِ أَنْ يُحْصِيَ ذَلِكَ كُلَّهُ » (Mālik, dans Mawāhib)." },
+      { q: "Le verset parle du « jour de sa récolte ». Comment al-Dasūqī le comprend-il ?", choix: ["La zakât n'existe pas avant", "Il parle des fruits seulement", "Il fixe le jour où l'on donne", "Il est réservé aux pauvres"], bonne: 2, explication: "« فَالْوُجُوبُ بِالْإِفْرَاكِ وَإِنْ كَانَ الْإِخْرَاجُ بَعْدَ الْيُبْسِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "285-287" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « أَوْ طِيبِ » ; le matn suit les autres textes (n° 1575).",
+      "Verset cité : al-Anʿām, 141. Les savants divergent sur ce « droit » : la zakât, ou autre chose (Ibn ʿAbd al-Salām, dans Mawāhib).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 451 (Shamela 21604, page 450) ; témoins : al-Kharashī et al-ʿAdawī (91/526) ; al-Mawwāq (21611/855) ; ʿUlaysh (21614/555–556) ; at-Tawḍīḥ (14442/827) ; Ibn ʿArafa (16968/480)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-02-20",
+    kitab: "zak", bab: "01", fasl: "02", ordre: 20,
+    titre: "Le propriétaire meurt avant ce moment : l'héritier dont la part est trop petite ne doit rien",
+    titre_ar: "فَلَا شَيْءَ عَلَى وَارِثٍ قَبْلَهُمَا لَمْ يَصِرْ لَهُ نِصَابٌ",
+    objectif: "Savoir qui doit la zakât d'un champ quand son propriétaire vient de mourir.",
+    matn: "فَلَا شَيْءَ عَلَى وَارِثٍ قَبْلَهُمَا لَمْ يَصِرْ لَهُ نِصَابٌ",
+    regle_pratique: "Si le propriétaire meurt avant que la récolte soit mûre, chaque héritier regarde sa propre part : au-dessous de cinq wasq, il ne doit rien. S'il meurt après, la zakât est due sur l'ensemble, dès que celui-ci atteint cinq wasq.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "C'est ici que la date de la maturité sert. Avant elle, la zakât n'est pas encore due. Le champ passe aux héritiers, et la récolte mûrit chez eux. On compte donc par personne : celui dont la part atteint cinq wasq donne sa zakât, les autres non. Après elle, la zakât était déjà due du vivant du propriétaire. Sa mort n'y change rien : on la prend sur toute la récolte, puis on partage le reste. Al-Dasūqī donne un exemple. Un homme laisse un frère né de la même mère et un oncle paternel. Le champ donne six wasq. Le frère en reçoit un, l'oncle cinq. Si l'homme est mort avant la maturité, l'oncle seul doit la zakât.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Mort après la maturité : la zakât est due sur les biens du défunt, si la récolte atteint le minimum. Mort avant : elle est due par les seuls héritiers dont la part l'atteint.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Ḥaqq, d'un de ses maîtres (dans Mawāhib)", avis: "Si les dettes du défunt absorbent tout ce qu'il laisse, la récolte reste considérée comme la sienne : on donne la zakât sur l'ensemble, même s'il est mort avant la maturité.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « إنْ وَرِثَ بَعْدَ الْوُجُوبِ وَجَبَتْ الزَّكَاةُ حَصَلَ لِكُلٍّ نِصَابٌ أَمْ لَا حَيْثُ كَانَ الْمَجْمُوعُ نِصَابًا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Mort avant la maturité : l'héritier qui a une autre récolte y ajoute sa part, et donne la zakât si le tout suffit (al-Ḥaṭṭāb). Il faut que les deux puissent s'additionner : même famille, et semailles de l'une avant la moisson de l'autre (ʿUlaysh).",
+      "La même règle vaut quand la récolte change de main autrement, par exemple si on l'offre à une personne précise. Avant la maturité, c'est le nouveau propriétaire qui regarde s'il doit la zakât ; après, rien ne change (al-Ḥaṭṭāb, al-Kharashī)."
+    ],
+    divergences: [
+      "Mort après la maturité, quand la récolte entière n'atteint pas cinq wasq : l'héritier n'ajoute pas sa part à sa propre récolte (al-Dasūqī) ; az-Zurqānī et al-ʿAdawī disent qu'il l'ajoute."
+    ],
+    exemple: "Un homme meurt en mars et laisse deux fils pour seuls héritiers. Son blé, encore vert, donne en juillet cinq cents sâʿ : deux cent cinquante pour chacun. Aucun n'atteint trois cents, et aucun n'a d'autre récolte : ils ne doivent rien. S'il était mort juste avant la moisson, le blé déjà mûr, la zakât aurait été due sur les cinq cents.",
+    erreurs_frequentes: [
+      "Partager d'abord, puis se croire dispensé, alors que la récolte était mûre avant la mort.",
+      "Oublier d'ajouter à sa part ce que l'on récolte ailleurs, quand la mort a eu lieu avant la maturité."
+    ],
+    termes: [
+      { ar: "وَارِث", translit: "wârith", def: "Héritier : celui à qui revient une part des biens du défunt." },
+      { ar: "إِفْرَاك", translit: "ifrâk", def: "Moment où le grain est formé, bon à manger, et n'a plus besoin d'eau." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Le propriétaire meurt alors que le blé est encore vert. Comment compte-t-on ?", choix: ["Héritier par héritier", "Sur toute la récolte", "On ne compte rien", "Sur la part de l'aîné"], bonne: 0, explication: "« فَإِنَّمَا يُزَكَّى عَلَى مِلْكِ الْوَارِثِ » (ʿUlaysh)." },
+      { q: "Il meurt quand le blé est déjà mûr. Le champ donne quatre cents sâʿ, pour quatre héritiers. Que fait-on ?", choix: ["Rien, chacun a cent sâʿ", "L'aîné paie seul", "On donne la zakât sur quatre cents, puis on partage", "On partage, puis chacun décide"], bonne: 2, explication: "« يُزَكِّي الْجُمْلَةَ عَلَى مِلْكِ الْمَيِّتِ إنْ كَانَ نِصَابًا، وَيُقْسَمُ الْبَاقِي عَلَى الْوَرَثَةِ » (ʿUlaysh)." },
+      { q: "Mise en situation : tu hérites de deux cents sâʿ de blé, mûri après la mort de ton oncle. Tu as aussi récolté cent cinquante sâʿ de blé dans ton champ, la même saison. Que fais-tu ?", choix: ["Tu ne dois rien", "Tu additionnes : la zakât est due", "Tu donnes sur ton champ seulement", "Tu donnes sur l'héritage seulement"], bonne: 1, explication: "« إلَّا أَنْ يَكُونَ لَهُ زَرْعٌ فَيَضُمَّهُ لَهُ » (al-Dardīr) : trois cent cinquante sâʿ." },
+      { q: "Dans l'exemple d'al-Dasūqī, le frère reçoit un wasq et l'oncle cinq. Qui doit la zakât ?", choix: ["Les deux", "Le frère seul", "Aucun", "L'oncle seul"], bonne: 3, explication: "« فَلَا زَكَاةَ عَلَى الْأَخِ لِلْأُمِّ وَعَلَى الْعَمِّ الزَّكَاةُ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "287" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 451 (Shamela 21604, page 450) ; témoins : al-Kharashī et al-ʿAdawī (91/526–527) ; al-Mawwāq (21611/856) ; ʿUlaysh (21614/556) ; at-Tawḍīḥ (14442/822)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-268 */
 ]);
