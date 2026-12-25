@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.60
+/* Données — Glossaire, partie 3 — v2.61
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -224,7 +224,8 @@
    v2.57 : 4 termes de l’unité 259 (zak-01-01-19 à -23) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.58 : 5 termes de l’unité 260 (zak-01-01-24 à -29b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.59 : 3 termes de l’unité 261 (zak-01-01-30 à -37) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.60 : 3 termes de l’unité 262 (zak-01-01-37b à -41) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.60 : 3 termes de l’unité 262 (zak-01-01-37b à -41) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.61 : 2 termes de l’unité 263 (zak-01-01-42 à -47) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1190,6 +1191,9 @@ App.data.ajouterTermes([
   /* Unité 262 */
   { ar: "تَرَاجُع", translit: "tarâjouʿ", def: "Le remboursement entre éleveurs, quand le collecteur a pris chez l'un la part de l'autre." },
   { ar: "تَأَوُّل", translit: "ta'awwoul", def: "Agir en s'appuyant sur l'avis d'un savant, même si l'école en suit un autre." },
-  { ar: "خَلِيطُ الْخَلِيطِ", translit: "khalîtou l-khalît", def: "L'associé de l'associé : deux éleveurs reliés par un troisième, qui a réuni une partie de ses bêtes avec chacun." }
+  { ar: "خَلِيطُ الْخَلِيطِ", translit: "khalîtou l-khalît", def: "L'associé de l'associé : deux éleveurs reliés par un troisième, qui a réuni une partie de ses bêtes avec chacun." },
+  /* Unité 263 */
+  { ar: "الثُّرَيَّا", translit: "ath-thourayyâ", def: "Les Pléiades : un groupe d'étoiles serrées. Leur lever à l'aube annonce la saison chaude." },
+  { ar: "ثُلُث", translit: "thoulouth", def: "Le tiers des biens du défunt : la part sur laquelle on exécute son testament." }
 /* FIN-GLOSSAIRE */
 ]);

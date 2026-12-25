@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 2 — v1.2
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 2 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-01 (la zakât du bétail).
@@ -10,7 +10,10 @@
           al-Mawwāq (21611/825–828), ʿUlaysh (21614/538–539), at-Tawḍīḥ (14442/795–801).
    v1.2 : unité 262 — zak-01-01-37b à -41, qui rembourse quoi entre éleveurs (Mawāhib, t. 2, p. 268–269 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 440–443) (2026-12-25) ; n° 1543 à 1552 ; n° 1539 confirmé (fiche 31) ; témoins : al-Kharashī
-          et al-ʿAdawī (91/513–515), al-Mawwāq (21611/826–831), ʿUlaysh (21614/539–542), at-Tawḍīḥ (14442/801–809), Ibn ʿArafa (16968/465–467). */
+          et al-ʿAdawī (91/513–515), al-Mawwāq (21611/826–831), ʿUlaysh (21614/539–542), at-Tawḍīḥ (14442/801–809), Ibn ʿArafa (16968/465–467).
+   v1.3 : unité 263 — zak-01-01-42 à -47, le collecteur, son départ et son passage (Mawāhib, t. 2, p. 269–273 ;
+          al-Dardīr / al-Dasūqī, t. 1, p. 443–444) (2026-12-25) ; n° 1553 à 1562 ; témoins : al-Kharashī et al-ʿAdawī (91/515–518),
+          al-Mawwāq (21611/831–834), ʿUlaysh (21614/542–545), at-Tawḍīḥ (14442/810–814), Ibn ʿArafa (16968/470–475). */
 App.data.ajouterFiches([
   /* Unité 260 — zak-01-01-24 à -29b : les troupeaux échangés, vendus ou rendus */
   {
@@ -1131,6 +1134,364 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 442–443 (Shamela 21604, pages 441–442) ; témoins : al-Kharashī et al-ʿAdawī (91/514–515) ; al-Mawwāq (21611/829–831) ; ʿUlaysh (21614/541–542) ; at-Tawḍīḥ (14442/806–809)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-262 */
+  /* Unité 263 — zak-01-01-42 à -47 : le collecteur, son départ et son passage */
+  {
+    id: "zak-01-01-42",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 42,
+    titre: "Le collecteur part chaque année quand les Pléiades se lèvent à l'aube, même en temps de sécheresse",
+    titre_ar: "وَخَرَجَ السَّاعِي وَلَوْ بِجَدْبٍ طُلُوعَ الثُّرَيَّا بِالْفَجْرِ",
+    objectif: "Savoir quand le collecteur part recueillir la zakât du bétail.",
+    matn: "وَخَرَجَ السَّاعِي وَلَوْ بِجَدْبٍ طُلُوعَ الثُّرَيَّا بِالْفَجْرِ",
+    regle_pratique: "Là où un collecteur est nommé, il doit partir chaque année, même quand il y a sécheresse. On lui recommande de partir au début de la saison chaude, quand les troupeaux se rassemblent autour de l'eau.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Partir est obligatoire ; choisir ce moment de l'année est recommandé (al-Dasūqī)."
+    },
+    explication: "Le propriétaire n'a pas à porter ses bêtes au collecteur : c'est le collecteur qui vient. Quand ? Lorsque les Pléiades, الثُّرَيَّا (ath-thourayyâ), se lèvent à l'aube : vers la mi-mai ou le 22 mai, selon les calculs que rapporte al-Ḥaṭṭāb. L'hiver, les bêtes se contentent d'herbe et se dispersent. L'été, elles viennent aux points d'eau. Le collecteur marche moins, et l'éleveur à qui il manque une bête de l'âge voulu la trouve chez un voisin. Et si l'année est sèche ? Il part quand même, car les pauvres souffrent encore plus. Une difficulté demeure. Cette date suit le soleil, alors que l'année de la zakât suit la lune. L'année lunaire est plus courte de onze jours. En trente-trois ans environ, on perd donc une année de zakât. L'école l'accepte, pour l'intérêt de tous.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "On envoie les collecteurs avant l'été, quand les Pléiades se lèvent avec l'aube.", statut: "non_precise" },
+      { auteur: "Ashhab (al-ʿUtbiyya, dans Mawāhib)", avis: "Les collecteurs ne partent pas l'année de sécheresse.", statut: "qawl" },
+      { auteur: "Ibn ʿAbd al-Salām (dans Mawāhib)", avis: "Il faut réclamer la zakât au début de l'année lunaire, en mouharram, quelle que soit la saison. C'est aussi l'avis d'ash-Shāfiʿī.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَعَلَى الْمُعْتَمَدِ مِنْ خُرُوجِهِ عَامَ الْجَدْبِ فَيُقْبَلُ مِنْ أَرْبَابِ الْمَاشِيَةِ وَلَوْ الشِّرَارُ » (al-Dasūqī) : il part même par sécheresse, et accepte alors des bêtes médiocres.",
+    tarjih_hattab: "L'année perdue l'est vraiment. Ibn ʿArafa la compare à une année où le collecteur n'est pas venu ; al-Ḥaṭṭāb répond : « وَالظَّاهِرُ خِلَافُ مَا ذَكَرَهُ ».",
+    tanbihat: [
+      "Le propriétaire dit : « je n'ai ces bêtes que depuis un mois ». On le croit, tant que son mensonge n'apparaît pas, et sans le faire jurer (Mālik, al-Mudawwana). Muḥammad veut qu'il jure. D'autres ne font jurer que celui dont on se méfie.",
+      "Le collecteur ne se fait pas héberger par ceux chez qui il passe. Chez un homme connu pour recevoir tout le monde, c'est seulement déconseillé. Il n'emprunte pas leurs montures. Boire de l'eau est sans gravité.",
+      "Le collecteur n'est pas obligé d'invoquer Dieu pour celui qui donne ; al-Qurṭubiyya le dit recommandé.",
+      "Pour les récoltes et les fruits, il part quand ils sont mûrs (Sanad)."
+    ],
+    divergences: [
+      "Par sécheresse, prend-on des bêtes maigres ? Oui, d'après al-Ḥaṭṭāb et al-Dasūqī. Non, d'après certains maîtres, qu'approuve Ibn ʿAbd al-Salām."
+    ],
+    exemple: "Dans une région d'élevage, le collecteur part fin mai. Il s'installe près des grands puits, où les troupeaux viennent boire. En quelques jours, il voit la plupart des éleveurs, sans courir de pâturage en pâturage.",
+    erreurs_frequentes: [
+      "Croire que la sécheresse supprime la zakât du bétail.",
+      "Croire que le lever des Pléiades remplace l'année de chacun : c'est la date du départ du collecteur."
+    ],
+    termes: [
+      { ar: "الثُّرَيَّا", translit: "ath-thourayyâ", def: "Les Pléiades : un groupe d'étoiles serrées. Leur lever à l'aube annonce la saison chaude." },
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." },
+      { ar: "جَدْب", translit: "jadb", def: "Sécheresse : la terre et les cultures manquent d'eau ; le mot ne se dit pas du besoin des animaux (at-Tawḍīḥ)." }
+    ],
+    quiz: [
+      { q: "Pourquoi partir au début de la saison chaude ?", choix: ["Les bêtes sont plus grasses", "Les troupeaux se rassemblent autour de l'eau", "Les routes sont plus sûres", "Le jeûne est terminé"], bonne: 1, explication: "« لِاجْتِمَاعِ الْمَوَاشِي عَلَى الْمَاءِ إذْ ذَاكَ » (al-Dardīr)." },
+      { q: "L'année est très sèche. Que fait le collecteur ?", choix: ["Il attend l'année suivante", "Il part, mais ne prend rien", "Il demande de l'argent aux pauvres", "Il part comme les autres années"], bonne: 3, explication: "« لِأَنَّ الضِّيقَ عَلَى الْفُقَرَاءِ أَشَدُّ » (al-Dasūqī)." },
+      { q: "Mise en situation : tu vis près des points d'eau où passe le collecteur. Dois-tu lui conduire tes bêtes ?", choix: ["Non, c'est lui qui vient", "Oui, toujours", "Oui, si elles sont en bonne santé", "Non, sauf pour les moutons"], bonne: 0, explication: "« فَلَا يَلْزَمُ رَبَّ الْمَاشِيَةِ أَنْ يَسُوقَ صَدَقَتَهُ لِلسَّاعِي بَلْ هُوَ يَأْتِيهَا » (al-Dasūqī). Celui qui habite loin de l'eau, lui, doit les amener." },
+      { q: "Partir à ce moment précis de l'année, c'est…", choix: ["interdit", "un pilier de la zakât", "recommandé", "sans aucun intérêt"], bonne: 2, explication: "« وَكَوْنُ الْخُرُوجِ وَقْتَ طُلُوعِ الثُّرَيَّا فَهُوَ مَنْدُوبٌ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "269-271" },
+    alertes: [
+      "Al-Kharashī hésite sur le moment du départ : obligatoire ou recommandé ; al-Dasūqī et ʿUlaysh tranchent pour le second.",
+      "Texte : Mawāhib (569/821) porte « أَنَّهُ عَيْنُ مَالِهِ », à propos du serment ; lecture proposée d'après le sens : « غَيَّبَ مَالَهُ », « il a caché ses biens » (n° 1553).",
+      "Texte : ʿUlaysh (21614/543) porte « بَشَمْسَ » ; lire « بَشَنْسَ », un mois du calendrier copte, comme Mawāhib et al-Dardīr (n° 1554).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 443 (Shamela 21604, page 442) ; témoins : al-Kharashī et al-ʿAdawī (91/515–516) ; al-Mawwāq (21611/831) ; ʿUlaysh (21614/542–543) ; Ibn ʿArafa (16968/475)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-42b",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 42,
+    titre: "Là où il y a un collecteur, la zakât n'est due qu'à son arrivée",
+    titre_ar: "وَهُوَ شَرْطُ وُجُوبٍ إنْ كَانَ وَبَلَغَ",
+    objectif: "Savoir à partir de quand la zakât du bétail est due, avec ou sans collecteur.",
+    matn: "وَهُوَ شَرْطُ وُجُوبٍ إنْ كَانَ وَبَلَغَ",
+    regle_pratique: "S'il y a un collecteur et qu'il peut arriver jusqu'à toi, la zakât de ton bétail n'est due qu'à son arrivée, une fois l'année finie. S'il n'y en a pas, ou s'il ne peut pas t'atteindre, elle est due dès la fin de l'année.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Avant l'arrivée du collecteur, la zakât n'est pas encore due : ce qui meurt entre-temps ne compte pas (al-Dardīr)."
+    },
+    explication: "Pour l'argent, une année suffit. Pour le bétail, il faut une chose de plus : la venue du collecteur. C'est un شَرْطُ وُجُوبٍ (chartou woujoûb), une condition d'obligation, au même titre que le minimum. Conséquence : entre la fin de l'année et sa venue, tu disposes de ton troupeau. Des bêtes meurent ou se perdent sans faute de ta part ? On ne les compte pas. Tu en manges, tu en vends ? On ne les compte pas non plus, sauf si tu voulais fuir la zakât (Mālik, dans Mawāhib). Le collecteur compte ce qu'il trouve. Khalīl ajoute deux réserves : « s'il existe » et « s'il arrive », c'est-à-dire s'il peut arriver. Sinon, la règle est celle de l'argent : on paie à la fin de l'année. Tous sont d'accord là-dessus.",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "La venue des collecteurs, là où il y en a, est une condition d'obligation.", statut: "mashhur" },
+      { auteur: "Avis rapporté par Ibn Bashīr (dans at-Tawḍīḥ et al-ʿAdawī)", avis: "La zakât du bétail est due à la fin de l'année, que le collecteur soit venu ou non.", statut: "shadh" }
+    ],
+    muatamad: "Confirmé : « فَإِنْ لَمْ يَكُنْ سَاعٍ أَوْ لَمْ يَبْلُغْ وَتَعَذَّرَ وُصُولُهُ فَالْوُجُوبُ بِمُرُورِ الْحَوْلِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le collecteur est arrivé et a compté, mais n'a rien pris encore. Une bête meurt : on ne la compte pas. Mais celle que tu égorges ou vends après son arrivée est comptée (avis retenu, al-Dardīr).",
+      "Tes chameaux sont en voyage quand l'année se termine ? On attend leur retour. S'ils sont morts, tu ne dois rien (Ibn Rushd, dans Mawāhib).",
+      "Sans collecteur, on donne la zakât chez soi, s'il y a des ayants droit ; sinon, on l'envoie ailleurs, ou on vend les bêtes pour en racheter là-bas (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Bête égorgée ou vendue après l'arrivée du collecteur, sans vouloir fuir : comptée (Ibn ʿArafa, al-Dardīr), ou non (Ibn ʿAbd al-Salām, at-Tawḍīḥ)."
+    ],
+    exemple: "L'année de Slimane se termine en mars. Le collecteur arrive fin mai. En avril, une maladie tue douze de ses cinquante moutons. Il en reste trente-huit : Slimane ne doit rien. Dans un pays où aucun collecteur ne passe, il aurait dû une bête dès mars.",
+    erreurs_frequentes: [
+      "Attendre un collecteur là où il n'y en a pas.",
+      "Croire que la venue du collecteur dispense d'attendre la fin de l'année : il faut les deux."
+    ],
+    termes: [
+      { ar: "شَرْطُ وُجُوبٍ", translit: "chartou woujoûb", def: "Condition d'obligation : sans elle, l'acte n'est pas dû." },
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." },
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." }
+    ],
+    quiz: [
+      { q: "Aucun collecteur n'existe dans ton pays. Quand dois-tu la zakât de ton bétail ?", choix: ["À la fin de l'année", "Jamais", "Quand un collecteur sera nommé", "Au début de l'été"], bonne: 0, explication: "« فَالزَّكَاةُ بِمُرُورِ الْحَوْلِ اتِّفَاقًا » (al-Kharashī)." },
+      { q: "Mise en situation : ton année est finie, le collecteur arrive dans un mois. Cinq de tes moutons meurent de maladie. Que se passe-t-il ?", choix: ["Tu paies aussi pour eux", "Tu dois les remplacer", "On ne les compte pas", "Le collecteur les rembourse"], bonne: 2, explication: "« بَعْدَ الْحَوْلِ وَقَبْلَ مَجِيئِهِ فَلَا يُحْسَبُ » (al-Dardīr)." },
+      { q: "Que veut dire « condition d'obligation » ici ?", choix: ["Le collecteur doit être payé", "Avant sa venue, la zakât n'est pas due", "Le collecteur doit accepter la bête", "Le propriétaire doit le chercher"], bonne: 1, explication: "« أَنَّ مَجِيءَ السَّاعِي شَرْطٌ فِي وُجُوبِ الزَّكَاةِ كَالنِّصَابِ عَلَى الْمَشْهُورِ » (al-Kharashī)." },
+      { q: "Que signifie « et arrive », chez Khalīl ?", choix: ["Il a compté les bêtes", "Il a pris la zakât", "Il a prévenu l'imam", "Il lui est possible d'arriver"], bonne: 3, explication: "« أَيْ أَمْكَنَ بُلُوغُهُ وَوُصُولُهُ لِأَرْبَابِ الْمَوَاشِي » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "270-271" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib, mais al-Ḥaṭṭāb le commente à la fin du segment précédent.",
+      "Texte : at-Tawḍīḥ (14442/810) porte « أو في الأداب » ; lire « الأداء », « dans l'accomplissement », comme la suite du passage (n° 1555).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 443–444 (Shamela 21604, pages 442–443) ; témoins : al-Kharashī et al-ʿAdawī (91/516–517) ; al-Mawwāq (21611/832) ; ʿUlaysh (21614/543) ; at-Tawḍīḥ (14442/810) ; Ibn ʿArafa (16968/470–471, 475)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-43",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 43,
+    titre: "Le propriétaire meurt avant l'arrivée du collecteur : l'année repart pour l'héritier",
+    titre_ar: "وَقَبْلَهُ يَسْتَقْبِلُ الْوَارِثُ",
+    objectif: "Savoir ce que devient la zakât d'un troupeau quand son propriétaire meurt.",
+    matn: "وَقَبْلَهُ يَسْتَقْبِلُ الْوَارِثُ",
+    regle_pratique: "Si le propriétaire meurt avant l'arrivée du collecteur, même après la fin de l'année, l'héritier ne doit pas de zakât pour lui : il compte une nouvelle année à partir de la mort.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "L'héritier n'est pas obligé de payer pour le défunt ; on le lui recommande (at-Tawḍīḥ, dans Mawāhib)."
+    },
+    explication: "C'est une conséquence de la fiche précédente. La zakât n'est due qu'à l'arrivée du collecteur. Si le propriétaire meurt avant, il est mort avant de la devoir. C'est, dit la Mudawwana, comme s'il était mort avant la fin de son année. L'héritier reçoit le troupeau comme un bien nouveau, et son année à lui commence. Une exception : s'il possédait déjà assez de bêtes de la même espèce pour devoir la zakât, il y ajoute celles dont il hérite, et paie sur le tout à la date de son propre troupeau. Et si la mort survient après l'arrivée du collecteur, même avant qu'il ait compté ? La zakât était déjà due : on la prend.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Le défunt est comme mort avant la fin de son année, car cette fin, c'est la venue du collecteur après un an.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « إنْ لَمْ يَكُنْ عِنْدَهُ نِصَابٌ وَإِلَّا ضَمَّ مَا وَرِثَهُ لَهُ وَزَكَّى الْجَمِيعَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Si le collecteur passe chez l'héritier avant la fin de sa nouvelle année, il le laisse jusqu'à l'année suivante (Mālik, adh-Dhakhīra, dans Mawāhib).",
+      "La règle suppose qu'un collecteur passe. Là où il n'y en a pas, la zakât est due dès la fin de l'année (fiche 42b)."
+    ],
+    divergences: [],
+    exemple: "Le père de Nassim possède cent moutons. Son année finit en avril ; il meurt début mai ; le collecteur arrive fin mai. Nassim, son seul héritier, n'avait pas de bêtes. Il ne doit rien cette année. S'il garde les moutons, son année court depuis début mai.",
+    erreurs_frequentes: [
+      "Faire payer l'héritier parce que l'année du défunt était finie.",
+      "Oublier d'ajouter les bêtes héritées à celles que l'on a déjà."
+    ],
+    termes: [
+      { ar: "وَارِث", translit: "wârith", def: "Héritier : celui à qui revient une part des biens du défunt." },
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." }
+    ],
+    quiz: [
+      { q: "Le propriétaire meurt après la fin de l'année, mais avant le collecteur. Que doit l'héritier pour lui ?", choix: ["La zakât entière", "La moitié", "Rien d'obligatoire", "Le double"], bonne: 2, explication: "« لَمْ يَجِبْ عَلَى الْوَارِثِ إخْرَاجُهَا عَنْهُ لَكِنْ يُسْتَحَبُّ » (at-Tawḍīḥ, dans Mawāhib)." },
+      { q: "Le collecteur est arrivé, puis le propriétaire meurt avant le comptage. Que fait-on ?", choix: ["On prend la zakât", "On ne prend rien", "On attend un an", "On prend la moitié"], bonne: 0, explication: "« فَإِنْ مَاتَ بَعْدَ الْبُلُوغِ وَقَبْلَ الْعَدِّ وَالْأَخْذِ فَلَا يَسْتَقْبِلُ بَلْ تُؤْخَذُ الزَّكَاةُ » (al-Dardīr)." },
+      { q: "Mise en situation : tu as déjà soixante moutons et tu hérites de cinquante autres. Comment paies-tu ?", choix: ["Seulement sur les tiens", "Seulement sur ceux hérités", "Chaque troupeau à sa date", "Sur le tout, à la date des tiens"], bonne: 3, explication: "« فَإِنَّهُ يُضَمُّ لَهُ وَيُزَكِّي الْجَمِيعَ » (al-Kharashī)." },
+      { q: "Pourquoi le défunt ne devait-il pas encore la zakât ?", choix: ["Il était malade", "Le collecteur n'était pas venu", "Il avait des dettes", "Son troupeau était trop grand"], bonne: 1, explication: "« إذْ حَوْلُهَا مَجِيءُ السَّاعِي بَعْدَ مُضِيِّ عَامٍ » (al-Mudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "271" },
+    alertes: [
+      "Texte : al-Kharashī (91/517) porte « وَإِذَا فَرَغْنَا عَلَى الْمَشْهُورِ », « quand nous avons fini » ; lire « فَرَّعْنَا », « quand nous tirons les conséquences », comme at-Tawḍīḥ (14442/810) (n° 1556).",
+      "Texte : ʿUlaysh (21614/543) vocalise « يَسْتَقْبِلُ الْوَارِثَ » ; lire « الْوَارِثُ », sujet du verbe (n° 1557).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 444 (Shamela 21604, page 443) ; témoins : al-Kharashī et al-ʿAdawī (91/517) ; al-Mawwāq (21611/833) ; ʿUlaysh (21614/543) ; at-Tawḍīḥ (14442/810)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-44",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 44,
+    titre: "S'il a demandé par testament de payer cette zakât, elle ne passe pas avant le reste",
+    titre_ar: "وَلَا تُبَدَّأُ إنْ أَوْصَى بِهَا",
+    objectif: "Savoir comment exécuter le testament de celui qui a demandé de payer cette zakât.",
+    matn: "وَلَا تُبَدَّأُ إنْ أَوْصَى بِهَا",
+    regle_pratique: "Si le propriétaire meurt avant l'arrivée du collecteur en demandant par testament de payer la zakât de son troupeau, on la prend sur le tiers de ses biens, comme un don ordinaire : elle ne passe pas avant les demandes prioritaires.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Sans testament, l'héritier n'est pas obligé de payer cette zakât (al-Kharashī)."
+    },
+    explication: "Le défunt ne devait pas encore cette zakât (fiche 43). Mais il a dit : « payez-la ». Sa demande devient une simple وَصِيَّة (wasiyya), un testament. Or un testament s'exécute sur le tiers des biens, et pas au-delà. Quand ce tiers ne suffit pas à tout, il y a un ordre : la libération d'un captif, par exemple, passe avant. La zakât du troupeau prend rang avec les dons d'argent. Qui la reçoit ? Les héritiers la distribuent eux-mêmes aux pauvres et aux autres ayants droit. Le collecteur n'a pas à la prendre, car elle n'était pas due. Tout change si le propriétaire meurt après l'arrivée du collecteur : la zakât est due, et on la prélève sur tous les biens, qu'il l'ait demandé ou non.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Dasūqī)", avis: "Elle se prend sur le tiers, sans priorité ; les héritiers la donnent aux pauvres, et le collecteur ne la prend pas.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (dans Mawāhib)", avis: "S'il l'a demandé parce qu'il croyait à tort devoir cette zakât, les héritiers n'ont pas à exécuter sa demande.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بَلْ تَكُونُ فِي مَرْتَبَةِ الْوَصِيَّةِ بِالْمَالِ يُقَدَّمُ عَلَيْهَا فَكُّ الْأَسِيرِ » (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb approuve la réserve d'al-Lakhmī : « وَمَا قَالَهُ اللَّخْمِيُّ ظَاهِرٌ ». Al-Dasūqī la reprend aussi.",
+    tanbihat: [
+      "Pour la zakât de l'argent que le défunt avait négligé de payer, c'est l'inverse : s'il l'a demandé, elle se prend sur le tiers, mais avant la plupart des autres demandes (al-Mudawwana, par al-Mawwāq)."
+    ],
+    divergences: [
+      "Le défunt croyait-il devoir cette zakât ? Peu importe, d'après le sens apparent de la Mudawwana. Au contraire, cela annule sa demande (al-Lakhmī, al-Ḥaṭṭāb, al-Dasūqī).",
+      "Là où aucun collecteur ne passe : on la prélève sur tous les biens, avec ou sans testament (al-Lakhmī, dans Mawāhib) ; ou seulement s'il l'a demandé (des maîtres d'Ibn Yūnus, par al-Mawwāq)."
+    ],
+    exemple: "Lahcen a cent cinquante moutons. Le collecteur n'est pas encore venu, et il sait qu'il ne doit encore rien. Avant de mourir, il dit pourtant à ses fils : « donnez pour moi la zakât des moutons ». Les fils prennent deux moutons sur le tiers des biens et les donnent à des familles pauvres.",
+    erreurs_frequentes: [
+      "Remettre cette zakât au collecteur, comme si elle était due.",
+      "Donner à cette demande la priorité sur toutes les autres."
+    ],
+    termes: [
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." },
+      { ar: "ثُلُث", translit: "thoulouth", def: "Le tiers des biens du défunt : la part sur laquelle on exécute son testament." },
+      { ar: "وَارِث", translit: "wârith", def: "Héritier : celui à qui revient une part des biens du défunt." }
+    ],
+    quiz: [
+      { q: "Sur quoi prend-on la zakât demandée par ce testament ?", choix: ["Sur tous les biens", "Sur la part du fils aîné", "Sur la moitié du troupeau", "Sur le tiers des biens"], bonne: 3, explication: "« فَهِيَ مِنْ الثُّلُثِ غَيْرَ مُبْدَأَةٍ » (al-Mudawwana, par al-Dasūqī)." },
+      { q: "Mise en situation : le tiers ne suffit pas à la fois pour libérer un captif et pour cette zakât. Que fait-on d'abord ?", choix: ["La zakât", "Libérer le captif", "Les deux à moitié", "Aucun des deux"], bonne: 1, explication: "« وَيَبْدَأُ عَلَيْهَا فَكُّ الْأَسِيرِ » (al-Ḥaṭṭāb)." },
+      { q: "Qui distribue cette zakât ?", choix: ["Le collecteur", "Le berger", "Les héritiers", "L'imam seul"], bonne: 2, explication: "« وَلَيْسَ لِلسَّاعِي قَبْضُهَا لِأَنَّهَا لَمْ تَجِبْ عَلَى الْمَيِّتِ » (al-Dasūqī)." },
+      { q: "Le propriétaire est mort après l'arrivée du collecteur. Sur quoi prend-on la zakât ?", choix: ["Sur tous les biens, testament ou non", "Sur le tiers, comme un don", "Sur rien, elle tombe", "Sur les biens de l'héritier"], bonne: 0, explication: "« دُفِعَتْ لِلسَّاعِي مِنْ رَأْسِ الْمَالِ لِأَنَّهَا قَدْ وَجَبَتْ أَوْصَى بِهَا أَمْ لَا » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "271-272" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « وَلَا تَبْدَأُ », l'édition d'al-Dardīr « وَلَا تُبْدَأُ » ; le texte retenu, « وَلَا تُبَدَّأُ », suit la vocalisation donnée en toutes lettres par ʿUlaysh.",
+      "Texte : Mawāhib (569/822) porte « كَأَنْ يَعْتَقِدَ أَنَّهَا لَا تَلْزَمُهُ » ; lecture proposée : « كَانَ يَعْتَقِدُ », « il pensait ne pas la devoir » : c'est la réserve qu'al-Dasūqī donne d'après al-Ḥaṭṭāb (n° 1558).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 444 (Shamela 21604, page 443) ; témoins : al-Kharashī et al-ʿAdawī (91/517) ; al-Mawwāq (21611/833–834) ; ʿUlaysh (21614/543–544) ; at-Tawḍīḥ (14442/810)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-45",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 45,
+    titre: "Payer avant l'arrivée du collecteur ne compte pas",
+    titre_ar: "وَلَا تُجْزِئُ",
+    objectif: "Savoir s'il faut attendre le collecteur avant de donner la zakât du bétail.",
+    matn: "وَلَا تُجْزِئُ",
+    regle_pratique: "Là où passe un collecteur envoyé par une autorité juste, il faut l'attendre : la zakât du bétail donnée avant sa venue ne compte pas, même si l'année est finie.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Ce que l'on a donné ne compte pas comme zakât ; le collecteur peut la réclamer (Mālik, par al-Mawwāq)."
+    },
+    explication: "Tu veux bien faire : ton année est finie, tu donnes un mouton à un pauvre sans attendre. Cela ne suffit pas. Pourquoi ? Parce que la zakât n'est pas encore due. Ton mouton est un don libre, et un don libre ne remplace pas une obligation (Ibn ʿAbd al-Salām). Al-Qarāfī donne une autre raison : cette zakât doit passer par le collecteur. La donner sans lui, c'est comme remettre à un homme incapable de gérer ses biens son argent sans l'accord de son tuteur. Al-Ḥaṭṭāb précise que la règle tient même pour ceux qui disent la zakât déjà due : la venue du collecteur resterait alors une condition pour s'en acquitter. Une limite importante : tout cela suppose une autorité juste.",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib (par al-Mawwāq)", avis: "La zakât donnée après la fin de l'année, mais avant le collecteur, ne compte pas.", statut: "mashhur" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Si l'autorité est juste, personne ne donne sa zakât avant la venue du collecteur. S'il affirme l'avoir donnée, on ne le croit pas.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "On ne lui réclame rien, sauf si on le soupçonne de refuser la zakât.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَلَا تُجْزِئُ) إنْ أَخْرَجَهَا قَبْلَ مَجِيءِ السَّاعِي وَلَوْ بَعْدَ مُرُورِ الْحَوْلِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Si l'autorité est injuste : on donne soi-même sa zakât aux ayants droit, si l'on peut le faire sans être vu. Sinon, on attend ; ce que ses agents prennent suffit (al-Mudawwana, dans Mawāhib et al-Mawwāq).",
+      "Khalīl dira plus loin que l'on peut donner la zakât du bétail un mois en avance environ. Cela concerne ceux chez qui aucun collecteur ne vient (al-Dasūqī, al-Kharashī).",
+      "Donner la viande de la bête au lieu de la bête vivante : cela ne compte pas (Ibn al-Qāsim), ou cela compte (Ashhab et Ibn al-Mawwāz, dans Mawāhib)."
+    ],
+    divergences: [],
+    exemple: "Dans la région de Bachir, un collecteur passe chaque année fin mai. En mars, Bachir donne un mouton à un voisin pauvre, comme zakât. Fin mai, le collecteur compte ses quarante-cinq moutons et lui en demande un. Bachir le doit : le premier était un don.",
+    erreurs_frequentes: [
+      "Appliquer cette règle là où aucun collecteur ne passe : on y donne soi-même sa zakât, à la fin de l'année.",
+      "Croire que la fin de l'année suffit toujours pour payer."
+    ],
+    termes: [
+      { ar: "إِجْزَاء", translit: "ijzâ'", def: "Fait qu'un acte suffit et acquitte de l'obligation, même s'il n'est pas la manière demandée." },
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." },
+      { ar: "شَرْطُ أَدَاءٍ", translit: "chartou adâ'", def: "Condition d'accomplissement : exigée pour faire l'acte, sans que l'obligation en dépende." }
+    ],
+    quiz: [
+      { q: "Tu donnes ta zakât de bétail avant le collecteur attendu. Que vaut-elle ?", choix: ["Elle compte à moitié", "Elle compte, mais c'est déconseillé", "Elle ne compte pas", "Elle vaut pour deux ans"], bonne: 2, explication: "« أَيْ إذَا أَخْرَجَهَا قَبْلَ مَجِيءِ السَّاعِي » (al-Ḥaṭṭāb), sur les mots « elle ne suffit pas »." },
+      { q: "Pour quelle raison, selon Ibn ʿAbd al-Salām ?", choix: ["Le pauvre n'en voulait pas", "La bête était trop jeune", "Il fallait donner de l'argent", "C'est un don libre à la place d'une obligation"], bonne: 3, explication: "« كَالْآتِي بِالتَّطَوُّعِ عَنْ الْوَاجِبِ » (dans Mawāhib)." },
+      { q: "Mise en situation : l'autorité est injuste, mais tu peux donner ta zakât sans être vu. Que fais-tu ?", choix: ["Tu la donnes toi-même aux ayants droit", "Tu ne donnes rien", "Tu la donnes au collecteur en double", "Tu vends ton troupeau"], bonne: 0, explication: "« فَلْيَضَعْهَا مَوَاضِعَهَا إنْ خَفِيَ لَهُ ذَلِكَ » (al-Mudawwana, dans Mawāhib)." },
+      { q: "À qui s'adresse cette règle ?", choix: ["À tous les éleveurs du monde", "À ceux chez qui un collecteur doit venir", "Aux seuls propriétaires de chameaux", "À ceux qui n'ont pas de bêtes"], bonne: 1, explication: "Payer en avance est « مَحْمُولٌ عَلَى مَنْ لَا سَاعِيَ لَهُمْ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "272" },
+    alertes: [
+      "Texte : al-Kharashī (91/517) porte « بَلْ وَلَا عَلَى أَنَّهُ شَرْطُ صِحَّةٍ » ; lire « بَلْ وَعَلَى », comme Mawāhib (569/822), « بَلْ وَعَلَى مُقَابِلِهِ أَيْضًا » : la règle vaut aussi pour ceux qui y voient une condition de validité (n° 1559).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 444 (Shamela 21604, page 443) ; témoins : al-Kharashī et al-ʿAdawī (91/517) ; al-Mawwāq (21611/834) ; ʿUlaysh (21614/544) ; at-Tawḍīḥ (14442/810–811) ; Ibn ʿArafa (16968/470)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-46",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 46,
+    titre: "Le collecteur repasse, et le troupeau a atteint le minimum entre-temps : l'année part de son premier passage",
+    titre_ar: "كَمُرُورِهِ بِهَا نَاقِصَةً ثُمَّ رَجَعَ وَقَدْ كَمُلَتْ",
+    objectif: "Savoir ce qui se passe si le troupeau devient assez grand juste après le passage du collecteur.",
+    matn: "كَمُرُورِهِ بِهَا نَاقِصَةً ثُمَّ رَجَعَ وَقَدْ كَمُلَتْ",
+    regle_pratique: "Si le collecteur trouve un troupeau trop petit, puis repasse la même année et le trouve assez grand, il ne prend rien : une nouvelle année est à compter.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le collecteur passe : tu as trente-cinq brebis. C'est trop peu, il s'en va. Un mois plus tard, dix agneaux sont nés. Il repasse et en compte quarante-cinq. Peut-il prendre une bête ? Non. Son premier passage a clos ton année : il n'y avait rien à payer. Une autre commence, à partir de ce passage. D'ailleurs, il n'aurait pas dû revenir : un troupeau ne se compte qu'une fois par an. Sinon, explique Ibn Rushd, il n'y aurait plus de limite, et plus d'année bien fixée. Attention au point de départ. Si le minimum est atteint par des naissances, ou par un échange contre des bêtes de même espèce, l'année part du passage du collecteur. S'il l'est par un achat, un don ou un héritage, les commentateurs diffèrent.",
+    aqwal: [
+      { auteur: "Mālik (al-Mawwāziyya, dans at-Tawḍīḥ)", avis: "Le collecteur revient et trouve que des naissances ont complété le minimum : il ne prend rien. Al-ʿAdawī dit que cet avis est le plus fort.", statut: "rajih" },
+      { auteur: "Ibn ʿAbd al-Ḥakam (dans at-Tawḍīḥ)", avis: "« Je ne sais pas ce qui justifie l'avis de Mālik » : le propriétaire doit payer. Al-Lakhmī l'approuve.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَإِنَّ رَبَّهَا يَسْتَقْبِلُ بِهَا حَوْلًا مِنْ يَوْمِ مُرُورِهِ » (al-Dardīr) ; « أَيْ أَوَّلًا لَا مِنْ يَوْمِ رُجُوعِهِ وَلَا مِنْ يَوْمِ التَّمَامِ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le désaccord ne porte que sur les naissances et les échanges. Pour un achat, un don, une aumône ou un héritage, tous disent qu'on ne paie rien à ce moment-là (al-Ḥaṭṭāb).",
+      "Un homme a cinq chameaux ; l'un s'égare après la fin de l'année, et le collecteur n'en trouve que quatre. Il ne prend rien. Si le chameau est retrouvé ensuite, on donne la zakât à ce moment-là, sans attendre le collecteur (Ibn al-Qāsim, dans Mawāhib) ; pour Ibn Rushd, seulement si l'on espérait encore le retrouver."
+    ],
+    divergences: [
+      "Minimum atteint par un achat, un don ou un héritage : l'année part du premier passage du collecteur (al-Dardīr, ʿUlaysh), ou du jour où le minimum est atteint (al-Kharashī)."
+    ],
+    exemple: "Le 25 mai, le collecteur compte trente-huit chèvres chez Aïcha et repart. En juin, six chevreaux naissent. En juillet, il repasse par hasard. Il ne prend rien. L'année d'Aïcha a recommencé le 25 mai.",
+    erreurs_frequentes: [
+      "Croire que la zakât est due dès que le minimum est atteint, à n'importe quel moment.",
+      "Compter la nouvelle année depuis le second passage du collecteur."
+    ],
+    termes: [
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." },
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." }
+    ],
+    quiz: [
+      { q: "Le collecteur a trouvé trente moutons. Il revient et en trouve quarante-deux, grâce aux naissances. Que prend-il ?", choix: ["Rien", "Un mouton", "Un agneau", "Deux moutons"], bonne: 0, explication: "« فَلَا يَأْخُذُ مِنْهَا شَيْئًا » (al-Mawwāziyya, dans at-Tawḍīḥ)." },
+      { q: "Dans ce cas, d'où part la nouvelle année ?", choix: ["De la première naissance", "Du premier passage du collecteur", "De son second passage", "Du début de mouharram"], bonne: 1, explication: "« حَوْلًا مِنْ يَوْمِ مُرُورِهِ » (al-Dardīr)." },
+      { q: "Combien de fois le collecteur doit-il passer chez un éleveur ?", choix: ["À chaque naissance", "Deux fois par an", "Autant qu'il veut", "Une fois par an"], bonne: 3, explication: "« وَلَا يَمُرُّ عَلَيْهَا فِي الْعَامِ إلَّا مَرَّةً » (al-Kharashī)." },
+      { q: "Mise en situation : le collecteur t'a trouvé trente chèvres et n'a rien pris. Une semaine après, tu en achètes vingt. Il l'apprend et revient. Que lui dois-tu ?", choix: ["Une chèvre", "Une demi-chèvre", "Rien maintenant", "Une chèvre, si elles sont chères"], bonne: 2, explication: "« فَلَا خِلَافَ فِي أَنَّهَا لَا تَجِبُ الزَّكَاةُ حِينَئِذٍ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "272-273" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « كَمَرِّهِ » ; le texte retenu, « كَمُرُورِهِ », est celui d'al-Dardīr. Le sens est le même.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 444 (Shamela 21604, page 443) ; témoins : al-Kharashī et al-ʿAdawī (91/517) ; ʿUlaysh (21614/544) ; at-Tawḍīḥ (14442/811) ; Ibn ʿArafa (16968/470)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-47",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 47,
+    titre: "Si le collecteur n'a pas pu venir, la zakât que l'on a donnée soi-même compte",
+    titre_ar: "فَإِنْ تَخَلَّفَ وَأُخْرِجَتْ أَجْزَأَ عَلَى الْمُخْتَارِ",
+    objectif: "Savoir quoi faire quand le collecteur habituel ne vient pas cette année.",
+    matn: "فَإِنْ تَخَلَّفَ وَأُخْرِجَتْ أَجْزَأَ عَلَى الْمُخْتَارِ",
+    regle_pratique: "Si le collecteur, qui vient d'habitude, est empêché cette année, on peut donner soi-même sa zakât une fois l'année finie : elle compte, à condition de pouvoir le prouver s'il la réclame plus tard.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "On n'est pas obligé de la donner soi-même. Si l'on attend, le collecteur la prendra à son retour, pour les années passées (fiche suivante)."
+    },
+    explication: "Le collecteur vient chaque année, mais pas cette fois : des troubles le retiennent. Que faire ? La fiche 45 disait que payer avant lui ne compte pas. Elle parlait d'un collecteur qui arrive la même année. Ici, il ne viendra pas. Donner sa zakât est donc permis, et cela compte. Khalīl dit « selon l'avis choisi » : c'est le choix d'al-Lakhmī. ʿAbd al-Malik s'y oppose : il faut attendre, même des années. Attention : la zakât ne devient pas obligatoire pour autant. On peut la donner, on peut attendre. Si l'on donne, il faut une preuve, comme des témoins, car le collecteur pourra la réclamer. Et s'il s'est absenté sans excuse ? Cela compte aussi : d'après ar-Rajrājī, il ne devrait même pas y avoir de désaccord.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (dans at-Tawḍīḥ et par ʿUlaysh)", avis: "Le collecteur est empêché : la zakât que l'on donne soi-même compte. C'est l'avis que Khalīl appelle « choisi ».", statut: "rajih" },
+      { auteur: "ʿAbd al-Malik (al-Mawwāziyya, dans at-Tawḍīḥ)", avis: "Elle ne compte pas : il faut attendre le collecteur, même plusieurs années.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « أَجْزَأَ) الْإِخْرَاجُ وَإِنْ لَمْ تَجِبْ بَلْ وَجَازَ ابْتِدَاءً » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Vaut-il mieux attendre ? Mālik dit : « il l'attend », si l'autorité est juste. Al-Ḥaṭṭāb pense que cela veut dire : on a le droit de retarder.",
+      "Celui qui habite loin des points d'eau où passe le collecteur doit lui amener ses bêtes. Si elles sont trop faibles, ils peuvent convenir d'un prix (an-Nawādir, dans Mawāhib)."
+    ],
+    divergences: [
+      "Absence sans excuse : la zakât donnée soi-même compte, sans désaccord (al-Dardīr ; al-Kharashī, d'après ar-Rajrājī) ; Ibn Rāshid dit au contraire que l'avis mashhûr est qu'elle ne compte pas (al-Kharashī), ce qu'al-ʿAdawī juge faible."
+    ],
+    exemple: "Cette année, des combats coupent la route du collecteur. L'année d'Abdou se termine. Devant deux témoins, il donne un mouton à une famille pauvre. L'année suivante, le collecteur revient et réclame l'année passée. Les témoins parlent : Abdou ne doit rien pour elle.",
+    erreurs_frequentes: [
+      "Donner sa zakât sans témoin ni preuve, puis s'étonner qu'on la réclame.",
+      "Confondre un collecteur qui a du retard et un collecteur qui ne viendra pas de l'année."
+    ],
+    termes: [
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." },
+      { ar: "إِجْزَاء", translit: "ijzâ'", def: "Fait qu'un acte suffit et acquitte de l'obligation, même s'il n'est pas la manière demandée." }
+    ],
+    quiz: [
+      { q: "Le collecteur est empêché cette année. Que vaut la zakât que tu donnes toi-même ?", choix: ["Rien, il faut l'attendre", "Elle compte", "Elle compte à moitié", "Elle est interdite"], bonne: 1, explication: "« فَأَخْرَجَ رَجُلٌ زَكَاةَ مَاشِيَتِهِ أَجْزَأَتْ » (al-Kharashī)." },
+      { q: "Mise en situation : l'an dernier, le collecteur n'est pas venu et tu as donné ta zakât. Il revient et la réclame. Que faut-il ?", choix: ["Une preuve que tu l'as donnée", "Un simple serment", "La payer une seconde fois, dans tous les cas", "L'accord du pauvre"], bonne: 0, explication: "« وَإِنَّمَا يُصَدَّقُ بِبَيِّنَةٍ » (al-Dardīr)." },
+      { q: "Quand le collecteur ne vient pas, es-tu obligé de payer dès la fin de l'année ?", choix: ["Oui, le jour même", "Oui, et en double", "Non, mais tu le peux", "Non, et c'est interdit"], bonne: 2, explication: "« لَمْ تَجِبْ الزَّكَاةُ بِمُرُورِ الْحَوْلِ وَلَكِنَّهُ إنْ أَخْرَجَهَا أَجْزَأَتْ » (al-Dardīr)." },
+      { q: "Qui dit qu'il faut attendre, même des années ?", choix: ["Al-Lakhmī", "Al-Dardīr", "Ar-Rajrājī", "ʿAbd al-Malik"], bonne: 3, explication: "« وَهُوَ قَوْلُ عَبْدِ الْمَلِكِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "273" },
+    alertes: [
+      "Al-Ḥaṭṭāb écrit « وَهُوَ الظَّاهِرُ » après avoir rapproché la parole de Mālik du premier avis d'Ibn ʿArafa. On ne sait pas s'il approuve cet avis ou seulement ce rapprochement : aucune préférence ne lui est attribuée ici.",
+      "Texte : Mawāhib (569/823) porte « اخْتِيَارَ الْغَيْرِ عُذِرَ » ; lire « اخْتِيَارًا لِغَيْرِ عُذْرٍ », « par choix, sans excuse », comme al-Kharashī (91/518) : « وَأَمَّا إنْ تَخَلَّفَ لَا لِعُذْرٍ » (n° 1560).",
+      "Texte : Mawāhib (569/823) porte « لَا تُجْزِئُهُ وَاخْتَارَهُ », comme si al-Lakhmī avait choisi l'avis opposé ; lire « وَاخْتِيَارِهِ », « et d'après son propre choix », comme Ibn ʿArafa (16968/473) : le choix d'al-Lakhmī est de ne pas attendre (n° 1561).",
+      "Texte : at-Tawḍīḥ (14442/814) porte « تخلفت السعادة » ; lire « السعاة », « les collecteurs » (n° 1562).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 444 (Shamela 21604, page 443) ; témoins : al-Kharashī et al-ʿAdawī (91/517–518) ; ʿUlaysh (21614/545) ; at-Tawḍīḥ (14442/814) ; Ibn ʿArafa (16968/473)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-263 */
 ]);
