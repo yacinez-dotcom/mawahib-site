@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 1 — v1.2
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 1 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : début du faṣl zak-01-01 (la zakât du bétail).
@@ -10,7 +10,10 @@
           al-Mawwāq (21611/812–815), ʿUlaysh (21614/528–532), at-Tawḍīḥ (14442/770–774).
    v1.2 : unité 258 — zak-01-01-13 à -18c, les bovins, les moutons et les chèvres (Mawāhib, t. 2, p. 260–263 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 435) (2026-12-25) ; n° 1526 à 1531 ; témoins : al-Kharashī et al-ʿAdawī (91/505–506),
-          al-Mawwāq (21611/816–820), ʿUlaysh (21614/532–534), at-Tawḍīḥ (14442/777–781). */
+          al-Mawwāq (21611/816–820), ʿUlaysh (21614/532–534), at-Tawḍīḥ (14442/777–781).
+   v1.3 : unité 259 — zak-01-01-19 à -23, les troupeaux mêlés (Mawāhib, t. 2, p. 263–264 ;
+          al-Dardīr / al-Dasūqī, t. 1, p. 435–437) (2026-12-25) ; n° 1532 à 1535 ; témoins : al-Kharashī et al-ʿAdawī (91/506–507),
+          al-Mawwāq (21611/820–822), ʿUlaysh (21614/534–536), at-Tawḍīḥ (14442/781–785). */
 App.data.ajouterFiches([
   /* Unité 256 — zak-01-01-01 à -07 : les conditions, le début des chameaux */
   {
@@ -1244,6 +1247,392 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 435 (Shamela 21604, page 434) ; témoins : al-Kharashī et al-ʿAdawī (91/506) ; al-Mawwāq (21611/819–820) ; ʿUlaysh (21614/533–534) ; at-Tawḍīḥ (14442/779–781)."
     ],
     verification: "verifie"
+  },
+  /* Unité 259 — zak-01-01-19 à -23 : les troupeaux mêlés */
+  {
+    id: "zak-01-01-19",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 19,
+    titre: "On additionne les chameaux à une et à deux bosses",
+    titre_ar: "وَضُمَّ بُخْتٌ لِعِرَابٍ",
+    objectif: "Savoir compter un troupeau où se mêlent deux races de chameaux.",
+    matn: "وَضُمَّ بُخْتٌ لِعِرَابٍ",
+    regle_pratique: "Les chameaux à deux bosses et les chameaux à une bosse se comptent ensemble, comme un seul troupeau.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Il existe deux sortes de chameaux. Le بُخْت (boukht) est massif, plutôt court, et porte deux bosses, l'une derrière l'autre. Al-Ḥaṭṭāb cite la description du shaykh Zarrūq, qui en a vu en Égypte et dans le Hedjaz, avec les pèlerins. Le عِرَاب (ʿirâb) n'a qu'une bosse. Ce sont deux sortes, mais une seule espèce : des chameaux. Pour savoir si le nombre qui rend la zakât obligatoire est atteint, on les additionne donc.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "On additionne les deux sortes de chameaux, les buffles et les vaches, les moutons et les chèvres.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَضُمَّ) لِتَكْمِيلِ النِّصَابِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Aucune des deux sortes n'est la principale : on peut dire que l'on ajoute l'une à l'autre, ou l'inverse (al-Kharashī)."
+    ],
+    divergences: [],
+    exemple: "Bilal possède trois chameaux à une bosse et deux à deux bosses. Séparément, aucun groupe n'atteint cinq. Ensemble, ils sont cinq : il doit la zakât.",
+    erreurs_frequentes: [
+      "Compter chaque sorte à part et conclure que rien n'est dû."
+    ],
+    termes: [
+      { ar: "بُخْت", translit: "boukht", def: "Chameaux à deux bosses." },
+      { ar: "عِرَاب", translit: "ʿirâb", def: "Chameaux à une bosse." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Tu as trois chameaux à une bosse et deux à deux bosses. Dois-tu la zakât ?", choix: ["Oui, ils sont cinq en tout", "Non, chaque groupe est trop petit", "Non, le mélange annule la zakât", "Oui, mais sur les trois seulement"], bonne: 0, explication: "« وَضُمَّ بُخْتٌ لِعِرَابٍ »." },
+      { q: "Qu'est-ce que le boukht ?", choix: ["Un chameau d'un an", "Un buffle", "Un chameau à deux bosses", "Un chameau malade"], bonne: 2, explication: "« لَهَا سَنَامَانِ: أَحَدُهُمَا خَلْفَ الْآخَرِ » (Zarrūq, dans Mawāhib)." },
+      { q: "Pourquoi les additionne-t-on ?", choix: ["Ils ont le même prix", "Ils sont de la même espèce", "Ils mangent la même herbe", "Ils ont le même âge"], bonne: 1, explication: "« صِنْفَانِ مُنْدَرِجَانِ تَحْتَ نَوْعِ الْإِبِلِ » (al-Dasūqī)." },
+      { q: "Mise en situation : tu as vingt chameaux à une bosse et cinq à deux bosses. Combien en comptes-tu ?", choix: ["Vingt", "Cinq", "Trente", "Vingt-cinq"], bonne: 3, explication: "On additionne les deux sortes ; vingt-cinq chameaux : voir la fiche 07b." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "263" },
+    alertes: [
+      "La région d'où vient le chameau à deux bosses varie : l'Irak (Zarrūq, dans Mawāhib ; al-Kharashī), ou le Khorassan (al-Dardīr, al-Dasūqī). Cela ne change pas la règle.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 435–436 (Shamela 21604, pages 434–435) ; témoins : al-Kharashī et al-ʿAdawī (91/506) ; al-Mawwāq (21611/820) ; ʿUlaysh (21614/534) ; at-Tawḍīḥ (14442/781)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-20",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 20,
+    titre: "On additionne les buffles et les vaches",
+    titre_ar: "وَجَامُوسٌ لِبَقَرٍ",
+    objectif: "Savoir compter un troupeau de vaches et de buffles.",
+    matn: "وَجَامُوسٌ لِبَقَرٍ",
+    regle_pratique: "Les buffles et les vaches se comptent ensemble, comme un seul troupeau.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le buffle, جَامُوس (jâmoûs), est pour les savants une sorte de bovin. Al-Ḥaṭṭāb reprend le portrait qu'en fait Zarrūq : noir, énorme, de petits yeux, un long museau, lent, très fort, et presque toujours dans l'eau. On l'ajoute donc aux vaches pour atteindre trente. Quinze buffles et quinze vaches font trente bovins, et l'on doit un veau de deux ans.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Les buffles s'ajoutent aux vaches.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « كَخَمْسَةَ عَشَرَ مِنْ الْجَامُوسِ وَمِثْلِهَا مِنْ الْبَقَرِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī rapporte d'al-Bisāṭī une remarque sur les mots : le buffle est lui-même un bovin. Il aurait fallu dire « les buffles s'ajoutent aux vaches rousses », car on ajoute une sorte à une autre sorte, et non à l'espèce entière."
+    ],
+    divergences: [],
+    exemple: "Dans le delta, Samir élève dix-huit buffles et douze vaches. Il pensait ne rien devoir, faute d'avoir trente vaches. Mais 18 + 12 = 30 : il doit un veau.",
+    erreurs_frequentes: [
+      "Croire que le buffle n'est pas concerné par la zakât.",
+      "Ajouter des buffles à des chameaux : on n'additionne que deux sortes d'une même espèce."
+    ],
+    termes: [
+      { ar: "جَامُوس", translit: "jâmoûs", def: "Le buffle, compté avec les bovins." },
+      { ar: "تَبِيع", translit: "tabîʿ", def: "Veau mâle de deux ans révolus, dû pour trente bovins." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Quinze buffles et quinze vaches : que doit-on ?", choix: ["Rien", "Un veau de deux ans", "Deux veaux", "Une vache et un buffle"], bonne: 1, explication: "« وَيَجِبُ فِيهِ تَبِيعٌ » (al-Kharashī)." },
+      { q: "Mise en situation : tu as vingt buffles et cinq vaches. Dois-tu la zakât ?", choix: ["Oui, sur les buffles", "Oui, un veau", "Non, car les buffles sont exclus", "Non, ils ne sont que vingt-cinq"], bonne: 3, explication: "Il faut trente bovins en tout." },
+      { q: "À quelle espèce rattache-t-on le buffle ?", choix: ["Aux chameaux", "Aux moutons", "Aux bovins", "À aucune"], bonne: 2, explication: "« الْجَامُوسُ صِنْفٌ مِنْ الْبَقَرِ » (al-Dasūqī)." },
+      { q: "Peut-on additionner des vaches et des moutons ?", choix: ["Non, ce sont deux espèces", "Oui, toujours", "Oui, à partir de quarante", "Non, sauf s'ils paissent ensemble"], bonne: 0, explication: "On ajoute seulement deux sortes d'une même espèce (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "263" },
+    alertes: [
+      "La réponse sur les vaches et les moutons suit la raison donnée par al-Dasūqī et at-Tawḍīḥ : on additionne parce que les deux sortes sont de la même espèce.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 436 (Shamela 21604, page 435) ; témoins : al-Kharashī et al-ʿAdawī (91/506) ; al-Mawwāq (21611/820) ; ʿUlaysh (21614/534) ; at-Tawḍīḥ (14442/781)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-20b",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 20,
+    titre: "On additionne les moutons et les chèvres",
+    titre_ar: "وَضَأْنٌ لِمَعْزٍ",
+    objectif: "Savoir compter un troupeau de moutons et de chèvres.",
+    matn: "وَضَأْنٌ لِمَعْزٍ",
+    regle_pratique: "Les moutons et les chèvres se comptent ensemble, comme un seul troupeau.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le ضَأْن (da'n), c'est la bête à laine ; le مَعْز (maʿz), la bête à poils. En arabe, un même mot les réunit : الْغَنَم, le petit bétail. On les additionne donc pour atteindre quarante. Al-Kharashī en donne la raison : ils rendent à peu près les mêmes services, comme deux variétés d'un même fruit.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Les moutons s'ajoutent aux chèvres.", statut: "non_precise" },
+      { auteur: "Ibn Lubāba (par at-Tawḍīḥ)", avis: "On ne les réunit pas pour la zakât.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « كَعِشْرِينَ مِنْ الضَّأْنِ وَمِثْلِهَا مِنْ الْمَعْزِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Des savants de Bagdad en donnent la raison : le nom et l'espèce réunissent toutes ces bêtes (par al-Mawwāq)."
+    ],
+    divergences: [
+      "Additionner moutons et chèvres : oui (al-Mudawwana, avis retenu), non (Ibn Lubāba)."
+    ],
+    exemple: "Salma garde vingt-cinq brebis et quinze chèvres. Vingt-cinq plus quinze font quarante : elle doit une bête. La fiche suivante dit dans quel groupe la prendre.",
+    erreurs_frequentes: [
+      "Attendre d'avoir quarante moutons et quarante chèvres.",
+      "Donner une bête pour les moutons et une autre pour les chèvres, quand le total n'en demande qu'une."
+    ],
+    termes: [
+      { ar: "ضَأْن", translit: "da'n", def: "Les moutons et les brebis : les bêtes à laine." },
+      { ar: "مَعْز", translit: "maʿz", def: "Les chèvres." },
+      { ar: "شَاة", translit: "châ", def: "Une bête du petit bétail : mouton ou chèvre, mâle ou femelle." }
+    ],
+    quiz: [
+      { q: "Vingt moutons et vingt chèvres : que doit-on ?", choix: ["Rien", "Deux bêtes", "Une demi-bête de chaque", "Une bête"], bonne: 3, explication: "« فَيَجِبُ فِي الْمِثَالِ شَاةٌ » (al-Kharashī)." },
+      { q: "Mise en situation : tu as trente brebis et neuf chèvres. Dois-tu la zakât ?", choix: ["Oui, sur les brebis", "Non, il en manque une", "Oui, une chèvre", "Non, car on ne les additionne pas"], bonne: 1, explication: "30 + 9 = 39 ; il faut quarante bêtes." },
+      { q: "Quel savant refusait cette addition ?", choix: ["Ibn Lubāba", "Mālik", "Al-Dardīr", "Al-Kharashī"], bonne: 0, explication: "« أن الضأن والمعز لا يجمعان في الزكاة » (at-Tawḍīḥ)." },
+      { q: "Comment al-Kharashī explique-t-il cette règle ?", choix: ["Ils ont la même couleur", "Ils se vendent au même prix", "Ils rendent des services proches", "Ils vivent aussi longtemps"], bonne: 2, explication: "« لِتَقَارُبِ الْمَنْفَعَةِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "263" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 436 (Shamela 21604, page 435) ; témoins : al-Kharashī et al-ʿAdawī (91/506) ; al-Mawwāq (21611/820) ; ʿUlaysh (21614/534) ; at-Tawḍīḥ (14442/781)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-20c",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 20,
+    titre: "Une seule bête due pour deux espèces : on la prend dans la plus nombreuse",
+    titre_ar: "وَخُيِّرَ السَّاعِي إنْ وَجَبَتْ وَاحِدَةٌ وَتَسَاوَيَا وَإِلَّا فَمِنْ الْأَكْثَرِ",
+    objectif: "Savoir de quel groupe prendre la bête quand une seule est due.",
+    matn: "وَخُيِّرَ السَّاعِي إنْ وَجَبَتْ وَاحِدَةٌ وَتَسَاوَيَا وَإِلَّا فَمِنْ الْأَكْثَرِ",
+    regle_pratique: "Quand un troupeau mêlé ne doit qu'une bête, on la prend dans le groupe le plus nombreux. Si les deux groupes sont égaux, le collecteur choisit.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Trente moutons et vingt chèvres : cinquante bêtes, donc une seule à donner. Un mouton ou une chèvre ? Un mouton, car ils sont les plus nombreux : on juge d'après la majorité. Et vingt moutons avec vingt chèvres ? Aucun groupe ne l'emporte. Le collecteur prend où il veut, en cherchant ce qui est le plus utile. Il y a une limite, qu'al-Ḥaṭṭāb rapporte d'al-Bājī : si un seul des deux groupes contient une bête de l'âge demandé, on prend celle-là. On n'oblige pas l'éleveur à en chercher une dans l'autre.",
+    aqwal: [
+      { auteur: "At-Tawḍīḥ", avis: "Si les nombres diffèrent, on prend toujours dans le groupe le plus nombreux.", statut: "mashhur" },
+      { auteur: "Ibn Maslama (par at-Tawḍīḥ)", avis: "Si le petit groupe atteint à lui seul quarante têtes, comme dans quatre-vingts et quarante, le collecteur choisit.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par at-Tawḍīḥ)", avis: "À égalité, la logique voudrait que l'on prenne une moitié de chaque côté.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَمِنْ الْأَكْثَرِ) إذْ الْحُكْمُ لِلْغَالِبِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Quand l'écart n'est que d'une ou deux bêtes, Ibn ʿAbd as-Salām penche pour traiter les deux groupes comme égaux (par al-Dasūqī).",
+      "La même règle vaut pour les chameaux et les bovins : vingt chameaux à deux bosses et seize à une bosse font trente-six ; la chamelle due se prend parmi les vingt (al-Dardīr, al-Dasūqī)."
+    ],
+    divergences: [
+      "À égalité, le collecteur choisit : Ibn Rushd dit que tous sont d'accord (par al-Kharashī). At-Tawḍīḥ rapporte pourtant l'objection d'al-Lakhmī, et la rejette."
+    ],
+    exemple: "Nadia a vingt vaches et dix buffles. Elle doit un veau de deux ans. Les vaches sont les plus nombreuses : elle donne un veau de vache, non de buffle.",
+    erreurs_frequentes: [
+      "Prendre la bête dans le petit groupe parce qu'elle coûte moins cher.",
+      "Laisser choisir le collecteur alors qu'un groupe est nettement plus nombreux."
+    ],
+    termes: [
+      { ar: "ضَأْن", translit: "da'n", def: "Les moutons et les brebis : les bêtes à laine." },
+      { ar: "مَعْز", translit: "maʿz", def: "Les chèvres." },
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." }
+    ],
+    quiz: [
+      { q: "Trente chèvres et quinze moutons : que donne-t-on ?", choix: ["Une chèvre", "Un mouton", "Une chèvre et un mouton", "Rien"], bonne: 0, explication: "« الْحُكْمُ لِلْغَالِبِ » (al-Dardīr)." },
+      { q: "Vingt-cinq moutons et vingt-cinq chèvres : qui choisit ?", choix: ["Le propriétaire", "Les pauvres", "Personne : ce sera un mouton", "Le collecteur"], bonne: 3, explication: "« وَخُيِّرَ السَّاعِي إنْ وَجَبَتْ وَاحِدَةٌ وَتَسَاوَيَا »." },
+      { q: "Mise en situation : tu as vingt moutons, tous trop jeunes, et vingt chèvres, dont plusieurs ont l'âge. Que prend le collecteur ?", choix: ["Un mouton trop jeune", "Une chèvre qui a l'âge", "Un mouton que tu dois acheter", "Deux moutons trop jeunes"], bonne: 1, explication: "« يُؤْخَذُ مَا وُجِدَ عِنْدَهُ » (al-Bājī, dans Mawāhib)." },
+      { q: "Quatre-vingts moutons et quarante chèvres : que dit l'avis le plus répandu ?", choix: ["Une chèvre", "Un mouton et une chèvre", "Un mouton", "Le collecteur choisit"], bonne: 2, explication: "120 bêtes : une seule est due, prise dans le groupe le plus nombreux (at-Tawḍīḥ)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "263-264" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Texte : Mawāhib (569/814) porte, d'après al-Bājī, « فَإِنْ عُدِمَا فَلَيْسَ لِلسَّاعِي أَنْ يُكَلِّفَهُ ذَلِكَ السِّنَّ مِنْ أَيِّ الْجِنْسَيْنِ شَاءَ » : la négation contredit la fin du passage, qui compare ce cas aux deux cents chameaux. Al-Dasūqī et ʿUlaysh disent que le collecteur choisit aussi quand l'âge manque des deux côtés. Lire « فَلِلسَّاعِي » (n° 1532).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 436 (Shamela 21604, page 435) ; témoins : al-Kharashī et al-ʿAdawī (91/506–507) ; al-Mawwāq (21611/820) ; ʿUlaysh (21614/534) ; at-Tawḍīḥ (14442/782)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-21",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 21,
+    titre: "Deux bêtes dues : une de chaque espèce, à certaines conditions",
+    titre_ar: "وَثِنْتَانِ مِنْ كُلٍّ إنْ تَسَاوَيَا أَوْ الْأَقَلُّ نِصَابٌ غَيْرُ وَقَصٍ وَإِلَّا فَالْأَكْثَرُ",
+    objectif: "Savoir de quels groupes prendre les bêtes quand deux sont dues.",
+    matn: "وَثِنْتَانِ مِنْ كُلٍّ إنْ تَسَاوَيَا أَوْ الْأَقَلُّ نِصَابٌ غَيْرُ وَقَصٍ وَإِلَّا فَالْأَكْثَرُ",
+    regle_pratique: "Quand un troupeau mêlé doit deux bêtes, on en prend une de chaque groupe si les groupes sont égaux. Sinon, on en prend une dans le petit groupe à deux conditions : il compte au moins quarante têtes, et c'est lui qui a rendu la deuxième bête obligatoire.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il manque une des deux conditions, les deux bêtes se prennent dans le grand groupe."
+    },
+    explication: "Prenons des moutons et des chèvres. Deux bêtes sont dues à partir de cent vingt et une. Premier cas : cent vingt moutons et quarante chèvres. Seuls, les moutons ne devraient qu'une bête. Ce sont les chèvres qui ont fait passer à deux, et elles sont quarante : on prend un mouton et une chèvre. Deuxième cas : cent vingt et un moutons et quarante chèvres. Les moutons, à eux seuls, doivent déjà deux bêtes. Les chèvres n'ont rien changé : on prend deux moutons. Troisième cas : cent moutons et trente chèvres. Les chèvres ont bien fait passer à deux, mais elles ne sont pas quarante : on prend deux moutons. Khalīl appelle « waqas » les bêtes qui n'ont rien changé.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par at-Tawḍīḥ)", avis: "Une bête de chaque groupe, si le petit remplit les deux conditions ; sinon, les deux dans le grand.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par at-Tawḍīḥ)", avis: "Si les groupes ne sont pas égaux, on prend toujours les deux dans le grand.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « كَوْنُهُ نِصَابًا أَيْ لَوْ انْفَرَدَ لَوَجَبَتْ فِيهِ الزَّكَاةُ وَكَوْنُهُ غَيْرُ وَقَصٍ أَيْ أَوْجَبَ الثَّانِيَةَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La même règle s'applique aux chameaux et aux bovins (al-Mudawwana, dans Mawāhib). Pour les chameaux, al-Ḥaṭṭāb remarque que la deuxième condition est inutile : la première suffit."
+    ],
+    divergences: [
+      "Groupes inégaux : les deux conditions (Ibn al-Qāsim, avis retenu), ou toujours le grand groupe (Saḥnūn).",
+      "Quand le petit groupe compte quarante têtes mais n'a rien changé, Ibn Rushd rapporte deux avis (at-Tawḍīḥ)."
+    ],
+    exemple: "Othman a cent moutons et cinquante chèvres : cent cinquante bêtes, donc deux à donner. Les moutons seuls n'en devaient qu'une ; les chèvres sont plus de quarante. Il donne un mouton et une chèvre.",
+    erreurs_frequentes: [
+      "Donner toujours une bête de chaque groupe, sans regarder les deux conditions.",
+      "Vérifier que le petit groupe compte quarante têtes, et oublier l'autre condition."
+    ],
+    termes: [
+      { ar: "وَقَص", translit: "waqas", def: "Les bêtes en plus, entre deux paliers, pour lesquelles on ne donne rien." },
+      { ar: "ضَأْن", translit: "da'n", def: "Les moutons et les brebis : les bêtes à laine." },
+      { ar: "مَعْز", translit: "maʿz", def: "Les chèvres." }
+    ],
+    quiz: [
+      { q: "Soixante-dix moutons et soixante-dix chèvres : que donne-t-on ?", choix: ["Deux moutons", "Un mouton et une chèvre", "Deux chèvres", "Une seule bête"], bonne: 1, explication: "140 bêtes, groupes égaux : « مِنْ كُلٍّ إنْ تَسَاوَيَا »." },
+      { q: "Mise en situation : tu as cent cinquante moutons et quarante-cinq chèvres. Que donnes-tu ?", choix: ["Deux moutons", "Un mouton et une chèvre", "Deux chèvres", "Trois moutons"], bonne: 0, explication: "195 bêtes : deux dues. Les moutons seuls en devaient déjà deux ; les chèvres n'ont rien changé." },
+      { q: "Cent moutons et vingt et une chèvres : pourquoi ne prend-on pas de chèvre ?", choix: ["Elles sont trop jeunes", "Elles n'ont rien changé au nombre dû", "Le troupeau ne doit rien", "Elles sont moins de quarante"], bonne: 3, explication: "« لَمْ يُؤْخَذْ مِنْهُ، وَلَوْ كَانَ غَيْرَ وَقْصٍ » (al-Kharashī)." },
+      { q: "Que dit Saḥnūn quand les groupes sont inégaux ?", choix: ["On prend tout dans le plus petit", "On prend une bête de chaque", "On prend tout dans le plus grand", "Le propriétaire choisit"], bonne: 2, explication: "« مِنَ الأَكْثَرِ مُطْلَقاً » (at-Tawḍīḥ, texte commenté)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "263-264" },
+    alertes: [
+      "Texte : al-Dardīr (21604/435) porte « كَاثْنَيْنِ وَسِتِّينَ ضَأْنًا وَمِثْلِهَا (أَوْ) مَعْزًا لَمْ يَتَسَاوَيَا » : deux mots ont changé de place. Lire « وَمِثْلِهَا مَعْزًا (أَوْ) لَمْ يَتَسَاوَيَا », d'après le matn (n° 1533).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 436 (Shamela 21604, page 435) ; témoins : al-Kharashī et al-ʿAdawī (91/507) ; al-Mawwāq (21611/820–821) ; ʿUlaysh (21614/534–535) ; at-Tawḍīḥ (14442/783)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-22",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 22,
+    titre: "Trois bêtes dues pour deux espèces",
+    titre_ar: "وَثَلَاثٌ وَتَسَاوَيَا فَمِنْهُمَا وَخُيِّرَ فِي الثَّالِثَةِ وَإِلَّا فَكَذَلِكَ",
+    objectif: "Savoir de quels groupes prendre les bêtes quand trois sont dues.",
+    matn: "وَثَلَاثٌ وَتَسَاوَيَا فَمِنْهُمَا وَخُيِّرَ فِي الثَّالِثَةِ وَإِلَّا فَكَذَلِكَ",
+    regle_pratique: "Quand un troupeau mêlé doit trois bêtes et que les groupes sont égaux, on en prend une de chaque, et le collecteur choisit la troisième. S'ils sont inégaux, on en prend une dans le petit groupe aux deux conditions de la fiche 21, et deux dans le grand ; sinon, les trois dans le grand.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il manque une des deux conditions, les trois bêtes se prennent dans le grand groupe."
+    },
+    explication: "Cent un moutons et cent une chèvres : deux cent deux bêtes, donc trois à donner. Un mouton, une chèvre, et la troisième au choix du collecteur. Et si les groupes ne sont pas égaux ? On reprend le raisonnement de la fiche 21. Cent soixante-dix moutons et quarante chèvres font deux cent dix. Seuls, les moutons ne devaient que deux bêtes. Les chèvres ont fait passer à trois, et elles sont quarante : une chèvre, deux moutons. Mais avec deux cent un moutons et quarante chèvres, les moutons doivent déjà trois bêtes à eux seuls : trois moutons.",
+    aqwal: [
+      { auteur: "Al-Mudawwana (par al-Mawwāq)", avis: "Cent soixante-quinze de chaque : une bête de chaque groupe, et la troisième au choix du collecteur.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Dasūqī)", avis: "Groupes inégaux : une bête du petit groupe, aux deux conditions.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par al-Dasūqī)", avis: "Groupes inégaux : tout se prend dans le grand.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَإِنْ كَانَ الْأَقَلُّ نِصَابًا غَيْرَ وَقَصٍ أَخَذَ مِنْهُ شَاةً وَأَخَذَ الْبَاقِيَ مِنْ الْأَكْثَرِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb étend la règle aux chameaux : si trois chamelles sont dues et que les deux sortes sont égales, on en prend une de chaque, et le collecteur choisit la troisième."
+    ],
+    divergences: [
+      "Groupes inégaux : les deux conditions (Ibn al-Qāsim, avis retenu), ou toujours le grand groupe (Saḥnūn)."
+    ],
+    exemple: "Une famille possède cent quatre-vingts moutons et soixante chèvres : deux cent quarante bêtes, donc trois à donner. Seuls, les moutons en devaient deux. Elle donne deux moutons et une chèvre.",
+    erreurs_frequentes: [
+      "Donner trois bêtes de chaque groupe.",
+      "Prendre une chèvre alors que les moutons devaient déjà trois bêtes à eux seuls."
+    ],
+    termes: [
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." },
+      { ar: "وَقَص", translit: "waqas", def: "Les bêtes en plus, entre deux paliers, pour lesquelles on ne donne rien." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Cent dix moutons et cent dix chèvres : que donne-t-on ?", choix: ["Trois moutons", "Deux de chaque", "Une de chaque seulement", "Une de chaque, et une au choix du collecteur"], bonne: 3, explication: "220 bêtes : « فَمِنْهُمَا وَخُيِّرَ فِي الثَّالِثَةِ »." },
+      { q: "Deux cents moutons et trente chèvres : que donne-t-on ?", choix: ["Deux moutons et une chèvre", "Trois chèvres", "Trois moutons", "Deux moutons"], bonne: 2, explication: "Les chèvres sont moins de quarante : « كَمِائَتَيْنِ مِنْ الضَّأْنِ وَثَلَاثِينَ مِنْ الْمَعْزِ » (al-Dasūqī)." },
+      { q: "Mise en situation : tu as cent soixante-dix chèvres et quarante moutons. Que donnes-tu ?", choix: ["Deux chèvres et un mouton", "Trois chèvres", "Deux moutons et une chèvre", "Trois moutons"], bonne: 0, explication: "210 bêtes : les quarante moutons ont fait passer à trois. Al-Kharashī dit que l'inverse de son exemple se traite de même." },
+      { q: "À groupes égaux, qui choisit la troisième bête ?", choix: ["Le propriétaire", "Le collecteur", "Le plus pauvre", "On tire au sort"], bonne: 1, explication: "« وَخُيِّرَ) السَّاعِي (فِي) أَخْذِ (الثَّالِثَةِ) مِنْ أَيِّهِمَا شَاءَ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "263-264" },
+    alertes: [
+      "Texte : Mawāhib (569/813), sur le cas de trois bêtes, porte « بِأَنْ يَكُونَ هُوَ الْمُوجِبَ لِلشَّاةِ الثَّانِيَةِ » ; il faut « الثَّالِثَةِ », la troisième, d'après al-Dasūqī et al-Kharashī (n° 1534).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 436 (Shamela 21604, page 435) ; témoins : al-Kharashī et al-ʿAdawī (91/507) ; al-Mawwāq (21611/821) ; ʿUlaysh (21614/535) ; at-Tawḍīḥ (14442/784)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-22b",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 22,
+    titre: "À partir de quatre bêtes dues, on regarde chaque centaine à part",
+    titre_ar: "وَاعْتُبِرَ فِي الرَّابِعَةِ فَأَكْثَرَ كُلُّ مِائَةٍ",
+    objectif: "Savoir de quels groupes prendre les bêtes à partir de quatre.",
+    matn: "وَاعْتُبِرَ فِي الرَّابِعَةِ فَأَكْثَرَ كُلُّ مِائَةٍ",
+    regle_pratique: "À partir de quatre cents moutons et chèvres, on prend une bête par centaine, et l'on regarde chaque centaine à part : la bête vient du groupe le plus nombreux dans cette centaine.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "À partir de quatre cents, le calcul est régulier : une bête par centaine. On forme donc des centaines. D'abord celles qui ne contiennent qu'une sorte : chacune donne une bête de cette sorte. Puis la centaine mêlée, avec ce qui reste. On la juge comme si elle était seule : on prend dans la majorité, et si les deux sortes y sont égales, le collecteur choisit. Exemple d'al-Dasūqī : trois cent quarante moutons et soixante chèvres. Trois centaines de moutons donnent trois moutons. Il reste quarante moutons et soixante chèvres : la quatrième bête est une chèvre.",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "On juge la quatrième centaine à part, et de même les suivantes ; à égalité, le collecteur choisit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَفِي التَّسَاوِي خُيِّرَ السَّاعِي وَإِلَّا فَمِنْ الْأَكْثَرِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ici, le petit groupe n'a plus besoin d'atteindre quarante têtes à lui seul : on ne regarde que la centaine en question."
+    ],
+    divergences: [],
+    exemple: "Une ferme compte quatre cent soixante moutons et quarante chèvres : cinq cents bêtes. Quatre centaines de moutons, puis une centaine de soixante moutons et quarante chèvres. Elle donne cinq moutons.",
+    erreurs_frequentes: [
+      "Appliquer ici les deux conditions des fiches 21 et 22.",
+      "Donner une bête du petit groupe pour chaque centaine."
+    ],
+    termes: [
+      { ar: "ضَأْن", translit: "da'n", def: "Les moutons et les brebis : les bêtes à laine." },
+      { ar: "مَعْز", translit: "maʿz", def: "Les chèvres." },
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." }
+    ],
+    quiz: [
+      { q: "À partir de combien de bêtes dues regarde-t-on chaque centaine à part ?", choix: ["Une", "Deux", "Quatre", "Trois"], bonne: 2, explication: "« وَاعْتُبِرَ فِي الرَّابِعَةِ فَأَكْثَرَ كُلُّ مِائَةٍ »." },
+      { q: "Mise en situation : tu as trois cent cinquante moutons et cinquante chèvres. Que donnes-tu ?", choix: ["Trois moutons, et une bête au choix du collecteur", "Quatre moutons, sans choix", "Trois moutons et une chèvre, sans choix", "Deux moutons et deux chèvres"], bonne: 0, explication: "La dernière centaine compte cinquante moutons et cinquante chèvres : « فَفِي التَّسَاوِي خُيِّرَ السَّاعِي » (al-Dardīr)." },
+      { q: "Trois cent quarante moutons et soixante chèvres : que donne-t-on ?", choix: ["Quatre moutons", "Deux moutons et deux chèvres", "Trois chèvres et un mouton", "Trois moutons et une chèvre"], bonne: 3, explication: "« ثَلَاثٌ مِنْ الضَّأْنِ وَوَاحِدَةٌ مِنْ الْمَعْزِ » (al-Dasūqī)." },
+      { q: "Comment juge-t-on la centaine mêlée ?", choix: ["D'après tout le troupeau", "Comme si elle était seule", "D'après la première centaine", "D'après le prix des bêtes"], bonne: 1, explication: "« كَمَا لَوْ انْفَرَدَتْ » (al-Kharashī, al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "264" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Texte : al-Dardīr (21604/435) porte « وَالْمَضْمُونُ عَلَى حِدَةٍ » ; lire « وَالْمَضْمُومُ », « la centaine où l'on a réuni les deux sortes », comme al-Kharashī : « وَالْمَضْمُومَةُ » (n° 1535).",
+      "La remarque sur les quarante têtes vient de l'explication d'al-Dardīr (21604/436) à propos des buffles et des vaches, qu'il compare à la quatrième centaine.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 436–437 (Shamela 21604, pages 435–436) ; témoins : al-Kharashī et al-ʿAdawī (91/507) ; al-Mawwāq (21611/821) ; ʿUlaysh (21614/535) ; at-Tawḍīḥ (14442/784)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-23",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 23,
+    titre: "Quarante buffles et vingt vaches : un veau de chaque espèce",
+    titre_ar: "وَفِي أَرْبَعِينَ جَامُوسًا وَعِشْرِينَ بَقَرَةً مِنْهُمَا",
+    objectif: "Savoir partager un troupeau mêlé de bovins en trentaines.",
+    matn: "وَفِي أَرْبَعِينَ جَامُوسًا وَعِشْرِينَ بَقَرَةً مِنْهُمَا",
+    regle_pratique: "Pour quarante buffles et vingt vaches, on donne deux veaux : un buffle et une vache, chacun de deux ans.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Soixante bovins : deux veaux sont dus. Pourquoi pas deux jeunes buffles, puisque les vaches ne sont que vingt ? Al-Ḥaṭṭāb explique : à partir de soixante bovins, le calcul devient régulier, comme à partir de quatre cents moutons. On juge donc chaque trentaine à part. La première est faite de trente buffles : un jeune buffle. Il reste dix buffles et vingt vaches. Dans cette trentaine, les vaches sont les plus nombreuses : un veau de vache. Cela ne contredit pas la fiche 21. Là-bas, le nombre qui rend la deuxième bête obligatoire n'était pas fixe ; ici, c'est toujours trente.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Quarante buffles et vingt vaches : un veau de chaque sorte.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « مِنْهُمَا) مِنْ كُلِّ صِنْفٍ تَبِيعٌ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Bājī voit une difficulté : si Ibn al-Qāsim suivait ici le même raisonnement que pour cent vingt moutons et quarante chèvres, les deux cas devraient se résoudre de la même façon (at-Tawḍīḥ). Ibn Yūnus et al-Dardīr répondent en distinguant les deux cas."
+    ],
+    divergences: [],
+    exemple: "Hassan élève cinquante buffles et dix vaches. Première trentaine : des buffles. Il reste vingt buffles et dix vaches : les buffles l'emportent encore. Il donne deux jeunes buffles.",
+    erreurs_frequentes: [
+      "Exiger que le petit groupe compte trente têtes à lui seul.",
+      "Croire que l'on donne toujours un veau de chaque sorte, quels que soient les nombres."
+    ],
+    termes: [
+      { ar: "جَامُوس", translit: "jâmoûs", def: "Le buffle, compté avec les bovins." },
+      { ar: "تَبِيع", translit: "tabîʿ", def: "Veau mâle de deux ans révolus, dû pour trente bovins." }
+    ],
+    quiz: [
+      { q: "Quarante buffles et vingt vaches : que donne-t-on ?", choix: ["Deux jeunes buffles", "Deux veaux de vache", "Un jeune buffle et un veau de vache", "Une vache de trois ans"], bonne: 2, explication: "« وَفِي أَرْبَعِينَ جَامُوسًا وَعِشْرِينَ بَقَرَةً مِنْهُمَا »." },
+      { q: "Après la première trentaine de buffles, que reste-t-il ?", choix: ["Vingt buffles et dix vaches", "Dix buffles et dix vaches", "Vingt vaches seulement", "Dix buffles et vingt vaches"], bonne: 3, explication: "« وَيَبْقَى مِنْهَا عَشْرَةٌ تُضَمُّ إلَى عِشْرِينَ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu as quarante-cinq vaches et quinze buffles. Que donnes-tu ?", choix: ["Deux veaux de vache, sans choix", "Un veau de vache, et le collecteur choisit l'autre", "Deux jeunes buffles", "Un veau de vache et rien d'autre"], bonne: 1, explication: "Il reste quinze vaches et quinze buffles : à égalité, le collecteur choisit : « وَإِلَّا خُيِّرَ » (al-Dardīr)." },
+      { q: "À quoi al-Ḥaṭṭāb compare-t-il ce cas ?", choix: ["Aux quatre cents moutons", "Aux cinq chameaux", "Aux deux cents chameaux", "Aux quarante moutons"], bonne: 0, explication: "« كالْأَرْبعِمِائَةِ فِي الْغَنَمِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "264" },
+    alertes: [
+      "L'exemple et la mise en situation appliquent la règle à d'autres nombres que ceux du texte.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 436–437 (Shamela 21604, pages 435–436) ; témoins : al-Kharashī et al-ʿAdawī (91/507) ; al-Mawwāq (21611/821–822) ; ʿUlaysh (21614/535–536) ; at-Tawḍīḥ (14442/784–785)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-258 */
+  /* FIN-UNITE-259 */
 ]);
