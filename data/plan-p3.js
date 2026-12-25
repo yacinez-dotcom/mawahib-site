@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.8 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.9 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -33,7 +33,10 @@
           Faṣl zak-01-01 (le bétail), 69 segments : 53 lemmes du « ص » (p. 255–277), 1 découpé en deux (50, 50b) et 15 segments absents du
           « ص », d'après al-Dardīr (t. 1, p. 430–447, Shamela 21604/429–446), contrôlés sur al-Kharashī (91/501–521), al-Mawwāq
           (21611/808–843), ʿUlaysh (21614/525–549) et le Mukhtaṣar seul (11355/75–76) (unité 255, n° 1504 à 1512).
-   v1.8 : titre de zak-01-01-07 précisé : le chameau donné « compte », sans être permis au départ (unité 256). */
+   v1.8 : titre de zak-01-01-07 précisé : le chameau donné « compte », sans être permis au départ (unité 256).
+   v1.9 : faṣl zak-01-02 (la zakât des récoltes), 38 segments : 30 lemmes du « ص » de Mawāhib (t. 2, p. 278–290, Shamela 569/828–840),
+          en 28 numéros, et 8 segments absents du « ص », d'après al-Dardīr (t. 1, p. 447–455, Shamela 21604/446–454), contrôlés sur
+          al-Kharashī (91/521–530), al-Mawwāq, ʿUlaysh (21614/549–561) et le Mukhtaṣar seul (11355/77–78) (unité 265, n° 1571 à 1582). */
 App.data.completerPlan({
   kutub: [
     {
@@ -446,12 +449,51 @@ App.data.completerPlan({
                 { id: "zak-01-01-53b", titre: "Les révoltés paient les années passées, sauf s'ils disent l'avoir déjà fait", titre_ar: "وَأُخِذَ الْخَوَارِجُ بِالْمَاضِي إنْ لَمْ يَزْعُمُوا الْأَدَاءَ إلَّا أَنْ يَخْرُجُوا لِمَنْعِهَا" } /* absent du « ص » ; al-Dardīr, t. 1, p. 447 ; al-Dardīr : ils ne sont pas crus s'ils se sont révoltés pour ne pas la payer */
               ]
             },
-            /* zak-01-02 — t. 2, p. 278–290 (Shamela 569/828–840) — 30 lemmes du « ص » ; al-Dardīr, t. 1, p. 447–455 (21604/446–454) ; premier segment : « وَفِي خَمْسَةِ أَوْسُقٍ فَأَكْثَرَ » ; masāʾil à relever */
+            /* zak-01-02 — t. 2, p. 278–290 (Shamela 569/828–840) — 30 lemmes du « ص », en 28 numéros (deux fois deux lemmes réunis : 03, 04 ; deux découpés : 06, 28), 8 segments absents du « ص » ; al-Dardīr, t. 1, p. 447–455 (21604/446–454) */
             {
               id: "zak-01-02",
               titre: "La zakât des récoltes : céréales, dattes, raisins, huiles",
               titre_ar: "زَكَاةُ الْحَرْثِ",
-              masail: []
+              masail: [
+                { id: "zak-01-02-01", titre: "La zakât des récoltes est due à partir de cinq wasq", titre_ar: "وَفِي خَمْسَةِ أَوْسُقٍ فَأَكْثَرَ" }, /* t. 2, p. 278 */
+                { id: "zak-01-02-02", titre: "Même si la terre est soumise à un impôt foncier", titre_ar: "وَإِنْ بِأَرْضٍ خَرَاجِيَّةٍ" }, /* t. 2, p. 278 */
+                { id: "zak-01-02-03", titre: "Le poids de ce minimum : mille six cents ratl", titre_ar: "أَلْفٌ وَسِتُّمِائَةِ رِطْلٍ مِائَةٌ وَثَمَانِيَةٌ وَعِشْرُونَ دِرْهَمًا مَكِّيًّا" }, /* t. 2, p. 279 ; réunit deux lemmes du « ص » ; « مَكِّيًّا » : al-Dardīr */
+                { id: "zak-01-02-04", titre: "Le dirham de cette mesure se pèse en grains d'orge", titre_ar: "كُلٌّ خَمْسُونَ وَخُمُسَا حَبَّةٍ مِنْ مُطْلَقِ الشَّعِيرِ" }, /* t. 2, p. 279 ; réunit deux lemmes du « ص » ; « ص » : « وَخُمْسَا », même sens */
+                { id: "zak-01-02-05", titre: "Elle porte seulement sur certains grains, les dattes et les raisins secs", titre_ar: "مِنْ حَبٍّ وَتَمْرٍ فَقَطْ" }, /* t. 2, p. 279 ; « فَقَطْ » : al-Dardīr, qui compte vingt espèces */
+                { id: "zak-01-02-05b", titre: "On compte la récolte nettoyée, et telle qu'elle serait une fois sèche", titre_ar: "مُنَقًّى مُقَدَّرَ الْجَفَافِ وَإِنْ لَمْ يَجِفَّ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 447–448 ; ʿUlaysh : « الْجَفَافِ مَا » (n° 1571) */
+                { id: "zak-01-02-06", titre: "On donne la part en grain, ou en huile pour ce qui produit de l'huile", titre_ar: "نِصْفُ عُشْرِهِ كَزَيْتِ مَا لَهُ زَيْتٌ" }, /* t. 2, p. 280 ; début d'un lemme découpé en deux */
+                { id: "zak-01-02-06b", titre: "On donne une part du prix pour les olives sans huile, les fruits qui ne sèchent pas et les fèves vertes", titre_ar: "وَثَمَنِ غَيْرِ ذِي الزَّيْتِ وَمَا لَا يَجِفُّ وَفُولٍ أَخْضَرَ" }, /* t. 2, p. 280 ; fin du même lemme */
+                { id: "zak-01-02-07", titre: "Un vingtième si l'on arrose avec un appareil, un dixième sinon", titre_ar: "إنْ سُقِيَ بِآلَةٍ وَإِلَّا فَالْعُشْرُ" }, /* t. 2, p. 281 */
+                { id: "zak-01-02-08", titre: "Un dixième, même si l'on a acheté l'eau courante ou payé pour l'amener", titre_ar: "وَلَوْ اشْتَرَى السَّيْحَ أَوْ أَنْفَقَ عَلَيْهِ" }, /* t. 2, p. 281 ; « ص » : « السَّيْحُ » seulement */
+                { id: "zak-01-02-09", titre: "Un champ arrosé des deux façons : chaque part suit sa règle ; si l'une l'emporte nettement, les savants divergent", titre_ar: "وَإِنْ سُقِيَ بِهِمَا فَعَلَى حُكْمَيْهِمَا وَهَلْ يُغَلَّبُ الْأَكْثَرُ خِلَافٌ" }, /* t. 2, p. 282 ; « ص » : « سَقَى … حُكْمِهِمَا » (n° 1572) */
+                { id: "zak-01-02-10", titre: "On additionne les légumes secs entre eux", titre_ar: "وَتُضَمُّ الْقَطَانِيُّ" }, /* t. 2, p. 282 */
+                { id: "zak-01-02-11", titre: "On additionne aussi le blé, l'orge et le soult", titre_ar: "كَقَمْحٍ وَشَعِيرٍ وَسُلْتٍ" }, /* t. 2, p. 282 */
+                { id: "zak-01-02-12", titre: "Même si on les a semés dans des régions différentes", titre_ar: "وَإِنْ بِبُلْدَانٍ" }, /* t. 2, p. 282 */
+                { id: "zak-01-02-13", titre: "À condition d'avoir semé l'un avant de moissonner l'autre", titre_ar: "إنْ زُرِعَ أَحَدُهُمَا قَبْلَ حَصَادِ الْآخَرِ" }, /* t. 2, p. 282 */
+                { id: "zak-01-02-14", titre: "Trois récoltes qui se suivent : celle du milieu s'ajoute à chacune des deux autres", titre_ar: "فَيُضَمُّ الْوَسَطُ لَهُمَا" }, /* t. 2, p. 282–284 */
+                { id: "zak-01-02-14b", titre: "Mais la première ne s'ajoute pas à la troisième", titre_ar: "لَا أَوَّلٌ لِثَالِثٍ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 450 : « أَوَّلُ » (n° 1573) */
+                { id: "zak-01-02-14c", titre: "On n'ajoute au blé ni l'ʿalas, ni le millet, ni le sorgho, ni le riz : chacun compte à part", titre_ar: "لَا لِعَلَسٍ وَدُخْنٍ وَذُرَةٍ وَأُرْزٍ وَهِيَ أَجْنَاسٌ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 450 */
+                { id: "zak-01-02-15", titre: "Le sésame, la graine de radis et le carthame suivent la règle de l'olive ; le lin, non", titre_ar: "وَالسِّمْسِمُ وَبِزْرُ الْفُجْلِ وَالْقُرْطُمُ كَالزَّيْتُونِ لَا الْكَتَّانِ" }, /* t. 2, p. 284 */
+                { id: "zak-01-02-16", titre: "On compte l'enveloppe du riz et de l'ʿalas", titre_ar: "وَحُسِبَ قِشْرُ الْأُرْزِ وَالْعَلَسِ" }, /* t. 2, p. 284 */
+                { id: "zak-01-02-17", titre: "On compte aussi ce que l'on a donné, et ce qui a servi à payer les ouvriers", titre_ar: "وَمَا تَصَدَّقَ بِهِ وَاسْتَأْجَرَ قَتًّا" }, /* t. 2, p. 284 */
+                { id: "zak-01-02-18", titre: "Mais non ce que mange la bête pendant qu'elle bat le grain", titre_ar: "لَا أُكُلَ دَابَّةٍ فِي دَرْسِهَا" }, /* t. 2, p. 285 ; « ص » et ʿUlaysh : « أَكْلُ » (n° 1574) */
+                { id: "zak-01-02-19", titre: "La zakât devient due quand le grain est formé et que le fruit mûrit", titre_ar: "وَالْوُجُوبُ بِإِفْرَاكِ الْحَبِّ وَطِيبِ الثَّمَرِ" }, /* t. 2, p. 285 ; « ص » : « أَوْ طِيبِ » (n° 1575) */
+                { id: "zak-01-02-20", titre: "Le propriétaire meurt avant ce moment : l'héritier dont la part est trop petite ne doit rien", titre_ar: "فَلَا شَيْءَ عَلَى وَارِثٍ قَبْلَهُمَا لَمْ يَصِرْ لَهُ نِصَابٌ" }, /* t. 2, p. 287 */
+                { id: "zak-01-02-21", titre: "Une récolte vendue après ce moment : c'est le vendeur qui doit la zakât", titre_ar: "وَالزَّكَاةُ عَلَى الْبَائِعِ بَعْدَهُمَا" }, /* t. 2, p. 287 */
+                { id: "zak-01-02-22", titre: "Si le vendeur n'a plus de quoi payer, on la prend à l'acheteur", titre_ar: "إلَّا أَنْ يُعْدِمَ فَعَلَى الْمُشْتَرِي" }, /* t. 2, p. 288 ; « ص » et al-Kharashī : « يُعْدَمَ » (n° 1576) */
+                { id: "zak-01-02-22b", titre: "Une part de récolte léguée par testament : qui paie l'entretien ?", titre_ar: "وَالنَّفَقَةُ عَلَى الْمُوصَى لَهُ الْمُعَيَّنِ بِجُزْءٍ لَا الْمَسَاكِينِ أَوْ كَيْلٍ فَعَلَى الْمَيِّتِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 452 : « لَا الْمَسَاكِينُ » (n° 1577) */
+                { id: "zak-01-02-23", titre: "On n'estime sur l'arbre que les dattes et le raisin", titre_ar: "وَإِنَّمَا يُخْرَصُ التَّمْرُ وَالْعِنَبُ" }, /* t. 2, p. 288 ; « ص » et ʿUlaysh : « الثَّمَرُ » (n° 1578) */
+                { id: "zak-01-02-23b", titre: "On le fait dès que leur vente est permise, car leurs propriétaires en ont besoin", titre_ar: "إذَا حَلَّ بَيْعُهُمَا وَاخْتَلَفَتْ حَاجَةُ أَهْلِهِمَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 453 ; al-Kharashī : « وَاخْتَلَفَ » (n° 1579) */
+                { id: "zak-01-02-24", titre: "On estime palmier par palmier", titre_ar: "نَخْلَةً نَخْلَةً" }, /* t. 2, p. 288 */
+                { id: "zak-01-02-24b", titre: "On retire ce que le fruit perd en séchant, mais non ce qui tombe de l'arbre", titre_ar: "بِإِسْقَاطِ نَقْصِهَا لَا سَقَطِهَا" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 454 : « وَلَا سَقَطُهَا » (n° 1580) */
+                { id: "zak-01-02-24c", titre: "Un seul estimateur suffit ; si plusieurs ne sont pas d'accord, on suit le plus compétent", titre_ar: "وَكَفَى الْوَاحِدُ وَإِنْ اخْتَلَفُوا فَالْأَعْرَفُ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 454 : « الْخَارِصُ الْوَاحِدُ » */
+                { id: "zak-01-02-25", titre: "À compétence égale, on prend une part de chaque estimation", titre_ar: "وَإِلَّا فَمِنْ كُلٍّ جُزْءٌ" }, /* t. 2, p. 289 ; « ص » et ʿUlaysh : « كُلِّ جُزْءٍ » (n° 1581) */
+                { id: "zak-01-02-26", titre: "Un désastre frappe les fruits après l'estimation : on en tient compte", titre_ar: "وَإِنْ أَصَابَتْهُ جَائِحَةٌ اُعْتُبِرَتْ" }, /* t. 2, p. 289 */
+                { id: "zak-01-02-27", titre: "La récolte dépasse l'estimation : mieux vaut payer aussi sur le surplus", titre_ar: "وَإِنْ زَادَتْ عَلَى تَخْرِيصِ عَارِفٍ فَالْأَحَبُّ الْإِخْرَاجُ" }, /* t. 2, p. 289 */
+                { id: "zak-01-02-27b", titre: "Est-ce recommandé ou obligatoire ? Deux lectures", titre_ar: "وَهَلْ عَلَى ظَاهِرِهِ أَوْ الْوُجُوبِ تَأْوِيلَانِ" }, /* absent du « ص » ; al-Dardīr, t. 1, p. 454 : obligatoire, lecture de la plupart et la plus forte */
+                { id: "zak-01-02-28", titre: "On prend la part sur le grain tel qu'il est, bon ou mauvais", titre_ar: "وَأُخِذَ مِنْ الْحَبِّ كَيْفَ كَانَ" }, /* t. 2, p. 289–290 ; début d'un lemme découpé en deux */
+                { id: "zak-01-02-28b", titre: "Les dattes : une ou deux sortes, on prend sur chacune ; davantage, on prend de la qualité moyenne", titre_ar: "كَالتَّمْرِ نَوْعًا أَوْ نَوْعَيْنِ وَإِلَّا فَمِنْ أَوْسَطِهَا" } /* t. 2, p. 289–290 ; fin du même lemme ; « ص » : « كَالثَّمَرِ » (n° 1582) */
+              ]
             },
             /* zak-01-03 — t. 2, p. 290–310 (569/840–860) — 37 lemmes ; al-Dardīr, t. 1, p. 455–466 (21604/454–465) ; premier segment : « وَفِي مِائَتَيْ دِرْهَمٍ شَرْعِيٍّ », absent du « ص » ; masāʾil à relever */
             {
