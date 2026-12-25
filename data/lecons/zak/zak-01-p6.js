@@ -1,13 +1,16 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 6 — v1.1
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 6 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : faṣl zak-01-04 (la zakât de l'argent prêté).
+   Cette partie : faṣl zak-01-04 (la zakât de l'argent prêté) et sa synthèse.
    v1.0 : unité 280 — zak-01-04-01 à -07, les conditions de la zakât de l'argent prêté (Mawāhib, t. 2, p. 310–313 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 466–468) (2026-12-25) ; n° 1644 à 1646 ; témoins : al-Kharashī et al-ʿAdawī (91/543–545),
           al-Mawwāq (21611/886–891), ʿUlaysh (21614/575–576).
    v1.1 : unité 281 — zak-01-04-08 à -12, le nombre d'années, l'argent que l'on tarde à encaisser, les remboursements successifs
           (Mawāhib, t. 2, p. 313–315 ; al-Dardīr / al-Dasūqī, t. 1, p. 468–469) (2026-12-25) ; n° 1647 et 1648 ; témoins :
-          al-Kharashī et al-ʿAdawī (91/545–547), al-Mawwāq (21611/886–887, 891–894), ʿUlaysh (21614/576–578). */
+          al-Kharashī et al-ʿAdawī (91/545–547), al-Mawwāq (21611/886–887, 891–894), ʿUlaysh (21614/576–578).
+   v1.2 : unité 282 — zak-01-04-13 à -14c et zak-01-04-syn, versements employés au commerce, dates oubliées, versements mêlés à de
+          l'argent nouveau (Mawāhib, t. 2, p. 315–318 ; al-Dardīr / al-Dasūqī, t. 1, p. 469–472) (2026-12-25) ; n° 1649 à 1652 ;
+          témoins : al-Kharashī et al-ʿAdawī (91/547–549), al-Mawwāq (21611/894–898), ʿUlaysh (21614/578–580). */
 App.data.ajouterFiches([
   /* Unité 280 — zak-01-04-01 à -07 : l'argent prêté, les conditions de sa zakât */
   {
@@ -704,6 +707,301 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 469 (Shamela 21604, page 468) ; témoins : al-Kharashī et al-ʿAdawī (91/546–547) ; al-Mawwāq (21611/894) ; ʿUlaysh (21614/578)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-281 */
+  /* Unité 282 — zak-01-04-13 à -14c : deux versements qui servent au commerce, dates oubliées, versements mêlés à de l'argent nouveau ; synthèse du faṣl zak-01-04 */
+  {
+    id: "zak-01-04-13",
+    kitab: "zak", bab: "01", fasl: "04", ordre: 13,
+    titre: "Deux petits versements, une marchandise achetée avec chacun, les deux possédées en même temps : on paie sur les deux ventes",
+    titre_ar: "وَإِنْ اقْتَضَى دِينَارًا فَآخَرَ فَاشْتَرَى بِكُلٍّ سِلْعَةً بَاعَهَا بِعِشْرِينَ فَإِنْ بَاعَهَا مَعًا أَوْ إحْدَاهُمَا بَعْدَ شِرَاءِ الْأُخْرَى زَكَّى الْأَرْبَعِينَ",
+    objectif: "Savoir quand le gain de deux petits versements compte en entier.",
+    matn: "وَإِنْ اقْتَضَى دِينَارًا فَآخَرَ فَاشْتَرَى بِكُلٍّ سِلْعَةً بَاعَهَا بِعِشْرِينَ فَإِنْ بَاعَهَا مَعًا أَوْ إحْدَاهُمَا بَعْدَ شِرَاءِ الْأُخْرَى زَكَّى الْأَرْبَعِينَ",
+    regle_pratique: "On te rend deux dinars d'un vieux prêt. Le même jour, tu achètes une marchandise avec chacun, puis tu vends chacune vingt dinars. Tu donnes la zakât sur les quarante dinars, au moment des ventes.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si les deux achats n'ont pas eu lieu en même temps, l'avis retenu est différent : voir la fiche 13b."
+    },
+    explication: "Le cas paraît étrange : deux dinars deviennent quarante. Khalīl prend de petits nombres pour bien montrer l'idée. Tu te souviens de la fiche 26 du faṣl précédent : pour Ibn al-Qāsim, le gain est censé exister dès le jour de l'achat. La vente ne fait que le montrer. Ici, les deux marchandises ont été achetées en même temps. Ce jour-là, tu avais donc déjà, cachés dans ces marchandises, vingt et vingt. Tout est arrivé ensemble, et tout compte. Tu vends les deux d'un coup ? Tu donnes sur quarante. Tu vends l'une aujourd'hui et l'autre plus tard ? Tu donnes d'abord sur vingt et un : les vingt de la vente, et le dinar qui a payé l'autre marchandise. Puis sur dix-neuf, à la seconde vente. Cela fait quarante.",
+    aqwal: [
+      { auteur: "Ibn Yūnus et an-Nawādir ; choisi par Ibn ʿArafa, al-Ḥaṭṭāb et ar-Ramāṣī (al-Dasūqī, ʿUlaysh)", avis: "On donne sur quarante seulement si les deux marchandises ont été achetées en même temps.", statut: "qawl" },
+      { auteur: "Khalīl, comme Ibn al-Ḥājib, Ibn Shās, al-Qarāfī et al-Lakhmī", avis: "Il suffit que l'on ait possédé les deux marchandises en même temps, quel que soit l'ordre des achats.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé, plus étroit que la lettre de Khalīl : « لَكِنَّ الْمُعْتَمَدَ أَنَّهُ إنَّمَا يُزَكِّي الْأَرْبَعِينَ فِي ثَلَاثِ صُوَرٍ وَهِيَ مَا إذَا اشْتَرَى السِّلْعَتَيْنِ بِالدِّينَارَيْنِ مَعًا » (al-Dardīr).",
+    tarjih_hattab: "Il choisit l'avis d'Ibn ʿArafa : « وَهُوَ الظَّاهِرُ الَّذِي لَا شَكَّ فِيهِ لِمَنْ تَأَمَّلَ وَأَنْصَفَ ».",
+    tanbihat: [
+      "On suppose que tu n'as rien d'autre, ou trop peu pour atteindre le minimum (al-Ḥaṭṭāb).",
+      "Si la première vente et l'autre dinar n'atteignent pas le minimum, on attend la seconde vente, et l'on donne alors sur le tout (Ibn Yūnus et Ibn ʿArafa, cités par al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "On rend à Issam deux dinars, l'un en mouharram, l'autre en rajab, d'un prêt vieux de deux ans. En rajab, il achète au même marché une vieille montre et un vieux livre, un dinar chacun. Un expert reconnaît leur valeur : il les vend vingt dinars pièce. Il donne la zakât sur quarante : un dinar.",
+    erreurs_frequentes: [
+      "Croire qu'il faut attendre une année après les ventes.",
+      "Appliquer la règle quand les deux achats ont eu lieu à des dates différentes."
+    ],
+    termes: [
+      { ar: "رِبْح", translit: "ribh", def: "Gain : ce que le prix de vente d'une marchandise dépasse de son prix d'achat." },
+      { ar: "اِقْتِضَاء", translit: "iqtidâ'", def: "Encaissement : se faire rembourser ce que quelqu'un doit, en une ou plusieurs fois." }
+    ],
+    quiz: [
+      { q: "À quelle condition donne-t-on sur les quarante dinars, selon l'avis retenu ?", choix: ["Vendre les deux marchandises au même client", "Vendre au même prix", "Avoir acheté les deux marchandises en même temps", "Avoir reçu les deux dinars le même jour"], bonne: 2, explication: "« فَإِنْ اشْتَرَاهُمَا مَعًا زَكَّى أَرْبَعِينَ وَإِلَّا أَحَدًا وَعِشْرِينَ » (ʿUlaysh)." },
+      { q: "Pour Ibn al-Qāsim, quand le gain existe-t-il ?", choix: ["Le jour de la vente", "Le jour de l'achat", "Un an après la vente", "Le jour où l'on compte son argent"], bonne: 1, explication: "« لِأَنَّ الرِّبْحَ يُقَدَّرُ وُجُودُهُ يَوْمَ الشِّرَاءِ » (al-Dardīr)." },
+      { q: "Tu vends la première marchandise vingt dinars, et tu gardes la seconde. Sur combien donnes-tu ce jour-là ?", choix: ["Vingt", "Quarante", "Dix-neuf", "Vingt et un"], bonne: 3, explication: "« عِشْرُونَ ثَمَنُهَا وَالدِّينَارُ الَّذِي اشْتَرَى بِهِ الْأُخْرَى » (al-Dasūqī)." },
+      { q: "Mise en situation : avec deux dinars rendus, tu achètes le même matin deux lots de tissu. Tu les vends ensemble, quinze dinars chacun. Sur combien donnes-tu ?", choix: ["Trente", "Quinze", "Deux", "Rien, chacun est sous le minimum"], bonne: 0, explication: "Les deux achats ont eu lieu ensemble : tout compte. Quinze et quinze font trente." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "315-316" },
+    alertes: [
+      "La règle pratique suit le muʿtamad, plus étroit que la lettre du matn.",
+      "Le « ص » de Mawāhib n'a pas « مَعًا » (n° 1639).",
+      "Texte : Mawāhib (569/866) porte « أَنَّ الرِّبْحَ بِقَدْرِ حُصُولِهِ », « à la mesure de » ; lire « يُقَدَّرُ », « est censé exister », comme al-Dardīr (21604/469) et la suite de la même page (n° 1649).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 469–470 (Shamela 21604, pages 468–469) ; témoins : al-Kharashī et al-ʿAdawī (91/547) ; al-Mawwāq (21611/894–896) ; ʿUlaysh (21614/578–579)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-04-13b",
+    kitab: "zak", bab: "01", fasl: "04", ordre: 13,
+    titre: "Sinon, on paie sur la première vente et sur le dinar de l'autre versement",
+    titre_ar: "وَإِلَّا أَحَدًا وَعِشْرِينَ",
+    objectif: "Savoir sur combien donner quand les deux achats n'ont pas eu lieu ensemble.",
+    matn: "وَإِلَّا أَحَدًا وَعِشْرِينَ",
+    regle_pratique: "Même cas que la fiche 13, mais tu as acheté les deux marchandises à des dates différentes. À la première vente, tu donnes sur son prix et sur l'autre dinar : vingt et un. Le gain de la seconde vente attend une année.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Pourquoi une simple différence de date change-t-elle tout ? Suis l'argent. Avec le premier dinar, tu achètes un vase. Son gain compte dès ce jour : le vase vaut déjà vingt dinars. L'autre dinar est encore dans ta poche. Vingt et un : c'est assez, la zakât est due sur les deux. Ensuite seulement, tu utilises l'autre dinar pour acheter une lampe. Ce dinar a déjà été compté. Son gain, dix-neuf dinars, est le gain d'un argent qui a payé sa zakât. Il suit donc l'année qui vient, comme en fiche 24 du faṣl précédent. Khalīl n'applique cette règle que si le vase a été vendu avant l'achat de la lampe. L'avis retenu l'étend à tous les achats faits à des dates différentes.",
+    aqwal: [
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "Un dinar rendu devient vingt par le commerce, puis un second dinar rendu devient vingt à son tour : on donne sur vingt et un seulement.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, et étendu : « وَمَا عَدَا هَذِهِ يُزَكِّي أَحَدًا وَعِشْرِينَ » (al-Dardīr).",
+    tarjih_hattab: "Même choix qu'en fiche 13 : dans les six cas discutés, il ne retient que vingt et un.",
+    tanbihat: [
+      "On peut compter onze situations, selon l'ordre des achats et des ventes. Dans trois, tout compte, car les achats ont eu lieu ensemble ; dans les huit autres, on donne sur vingt et un (al-Ḥaṭṭāb, d'après Ibn ʿArafa)."
+    ],
+    divergences: [
+      "Si l'on vend d'abord la marchandise achetée en second, Ibn Yūnus juge l'autre avis erroné ; Ibn ʿArafa lui répond qu'il n'est pas erroné (al-Mawwāq)."
+    ],
+    exemple: "On rend un dinar à Meriem en mouharram. Elle achète un tapis. En safar, on lui rend un second dinar, et elle achète un miroir. En rabiʿ, elle vend le tapis vingt dinars : elle donne sur vingt et un. En joumada, elle vend le miroir vingt dinars. Pour les dix-neuf de gain, elle attend le mois de rabiʿ suivant.",
+    erreurs_frequentes: [
+      "Donner sur quarante dans tous les cas, en suivant la lettre de Khalīl.",
+      "Oublier l'autre dinar et ne donner que sur vingt."
+    ],
+    termes: [
+      { ar: "رِبْح", translit: "ribh", def: "Gain : ce que le prix de vente d'une marchandise dépasse de son prix d'achat." }
+    ],
+    quiz: [
+      { q: "Que compte-t-on dans les « vingt et un » ?", choix: ["Vingt et un dinars de gain", "Le prix de la première vente et l'autre dinar", "Les deux dinars et dix-neuf de gain sur chacun", "Le prix des deux ventes"], bonne: 1, explication: "« عِشْرِينَ ثَمَنَهَا وَالدِّينَارَ الَّذِي لَمْ يَشْتَرِ بِهِ » (al-Dardīr)." },
+      { q: "Que devient le gain de la seconde vente ?", choix: ["Il attend une année", "Il est dispensé pour toujours", "On donne dessus aussitôt", "On le donne en entier"], bonne: 0, explication: "« لِأَنَّهَا رِبْحُ مَالٍ زَكَا نَعَمْ حَوْلُهَا حَوْلُ أَصْلِهَا » (al-Kharashī)." },
+      { q: "À partir de quand compte-t-on l'année de ce gain ?", choix: ["De la seconde vente", "Du second achat", "Du jour où l'on a donné la zakât sur les vingt et un", "Du premier mouharram"], bonne: 2, explication: "« فَيُعْتَبَرُ حَوْلُهُ مِنْ يَوْمِ زَكَاتِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : tu achètes une première marchandise en safar, une seconde en rabiʿ, avec deux dinars rendus. Tu vends la première trente dinars en joumada. Sur combien donnes-tu ?", choix: ["Trente", "Vingt et un", "Soixante", "Trente et un"], bonne: 3, explication: "Les trente dinars de la vente, et le dinar qui a payé la seconde marchandise." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "315-316" },
+    alertes: [
+      "La règle pratique suit le muʿtamad, plus large ici que la lettre du matn.",
+      "Le « ص » de Mawāhib porte « إحْدَى وَعِشْرِينَ » (n° 1639).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 470 (Shamela 21604, page 469) ; témoins : al-Kharashī et al-ʿAdawī (91/547) ; al-Mawwāq (21611/894–897) ; ʿUlaysh (21614/579)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-04-13c",
+    kitab: "zak", bab: "01", fasl: "04", ordre: 13,
+    titre: "Un versement dont on a oublié la date se rattache au versement précédent ; pour l'argent nouveau, c'est l'inverse",
+    titre_ar: "وَضُمَّ لِاخْتِلَاطِ أَحْوَالِهِ آخِرٌ لِأَوَّلٍ عَكْسُ الْفَوَائِدِ",
+    objectif: "Savoir quelle date retenir quand on a oublié celle d'un versement.",
+    matn: "وَضُمَّ لِاخْتِلَاطِ أَحْوَالِهِ آخِرٌ لِأَوَّلٍ عَكْسُ الْفَوَائِدِ",
+    regle_pratique: "Tu as oublié la date d'un remboursement ? Tu lui donnes la date du versement connu qui le précède. Pour une somme reçue en cadeau ou gagnée autrement, tu fais l'inverse : tu lui donnes la date de la somme connue qui la suit.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "On te rend un prêt en trois fois : en mouharram, un jour oublié, puis en rajab. Le deuxième versement prend la date de mouharram. Pourquoi la plus tôt ? Parce que l'argent prêté a déjà son année derrière lui. On n'attendait que son retour. Avancer un peu la date ne fait courir aucun risque de payer trop tôt. Pour un cadeau, c'est le contraire. Son année est devant lui. Si tu choisis une date trop proche du début, tu donnes la zakât avant l'heure. On choisit donc la date suivante. Retiens l'image : le prêt regarde en arrière, le cadeau regarde en avant.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Versements trop nombreux et mêlés : on rattache le dernier à ce qui le précède. Sommes nouvelles mêlées : on rattache la première à la dernière.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَإِنَّهُ يُضَمُّ مَا جُهِلَ وَقْتُهُ لِلْمُتَقَدِّمِ عَلَيْهِ الْمَعْلُومِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Khalīl ne parle pas de celui qui a oublié la date du premier versement. Al-Dasūqī et al-ʿAdawī penchent pour le rattacher au suivant. Si l'on a tout oublié, al-ʿAdawī propose la prudence en faveur des pauvres pour un prêt, et en faveur du propriétaire pour l'argent nouveau."
+    ],
+    exemple: "Un client rembourse Driss en trois fois. Driss a noté le premier versement, en safar, et le troisième, en chawwal. Pour le deuxième, sa page est tachée. Il le compte avec celui de safar. Son frère a reçu trois cadeaux et oublié la date du deuxième : il le compte avec le troisième.",
+    erreurs_frequentes: [
+      "Choisir la même règle pour un prêt et pour un cadeau.",
+      "Changer aussi les dates que l'on connaît : seule la date oubliée se déplace."
+    ],
+    termes: [
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." }
+    ],
+    quiz: [
+      { q: "Remboursement en trois fois : rabiʿ, date oubliée, chaʿban. Quelle date prend le deuxième ?", choix: ["Rabiʿ", "Chaʿban", "Une date au milieu", "Aucune, il est dispensé"], bonne: 0, explication: "« فَيُضَمُّ الثَّانِي لِلْأَوَّلِ » (al-Dasūqī), dans un cas semblable." },
+      { q: "Trois cadeaux : safar, date oubliée, rajab. Quelle date prend le deuxième ?", choix: ["Safar", "Mouharram", "Il n'en a pas", "Rajab"], bonne: 3, explication: "« ضُمَّتْ الثَّانِيَةُ لِلثَّالِثَةِ » (al-Dasūqī)." },
+      { q: "Pourquoi ne pas choisir la date la plus tôt pour un cadeau ?", choix: ["Un cadeau est plus petit", "On donnerait la zakât avant que l'année soit finie", "Un cadeau n'a jamais de date", "Le donateur doit être consulté"], bonne: 1, explication: "« لِأَنَّهُ إذَا رَدَّ آخِرَ الْفَوَائِدِ إلَى الْأَوَّلِ أَدَّى الزَّكَاةَ قَبْلَ حَوْلِهَا » (Ibn Abī Zayd, par al-Mawwāq)." },
+      { q: "Mise en situation : un ami t'a remboursé quatre fois. Tu ne connais que la date du premier versement, en mouharram. Que fais-tu pour les trois autres ?", choix: ["Tu leur donnes la date d'aujourd'hui", "Tu ne donnes rien dessus", "Tu leur donnes la date de mouharram", "Tu attends une année de plus"], bonne: 2, explication: "« يَعْنِي إذَا نَسِيَ أَوْقَاتَ الِاقْتِضَاءَاتِ مَا عَدَا وَقْتَ الْأَوَّلِ مِنْهَا فَإِنَّهُ يَضُمُّهَا لَهُ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "317" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib ; al-Ḥaṭṭāb y fait allusion en expliquant le segment 14.",
+      "ʿUlaysh n'a pas « آخِرٌ » dans son texte de Khalīl, et al-Mawwāq imprime « آخَرُ » (n° 1640).",
+      "« Le prêt regarde en arrière » est une image de notre part, d'après la raison donnée par ʿUlaysh.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 470–471 (Shamela 21604, pages 469–470) ; témoins : al-Kharashī et al-ʿAdawī (91/547–548) ; al-Mawwāq (21611/897) ; ʿUlaysh (21614/579)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-04-14",
+    kitab: "zak", bab: "01", fasl: "04", ordre: 14,
+    titre: "Un versement s'ajoute à tous les autres ; l'argent nouveau, seulement aux versements qui le suivent",
+    titre_ar: "وَالِاقْتِضَاءُ لِمِثْلِهِ مُطْلَقًا وَالْفَائِدَةُ لِلْمُتَأَخِّرِ مِنْهُ",
+    objectif: "Savoir ce que l'on additionne quand remboursements et argent nouveau se mêlent.",
+    matn: "وَالِاقْتِضَاءُ لِمِثْلِهِ مُطْلَقًا وَالْفَائِدَةُ لِلْمُتَأَخِّرِ مِنْهُ",
+    regle_pratique: "Les versements d'un même prêt s'additionnent toujours entre eux, même déjà dépensés. L'argent nouveau, lui, s'ajoute aux versements reçus après la fin de son année, mais pas à ceux que tu avais reçus et dépensés avant.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si ce que l'on peut additionner n'atteint pas le minimum, rien n'est dû."
+    },
+    explication: "Deux sortes d'argent se croisent : les morceaux d'un prêt qui revient, et de l'argent nouveau, un cadeau par exemple. Les morceaux du prêt sont de la même famille. Ils ont tous déjà passé leur année chez toi ou chez l'emprunteur. On les additionne donc sans condition, avant ou après, dépensés ou non. L'argent nouveau est plus exigeant. Il ne se joint à un versement que si les deux ont vécu une année ensemble. Un versement dépensé avant l'arrivée du cadeau ne l'a jamais rencontré. Dépensé avant la fin de l'année du cadeau, il ne l'a pas accompagné assez longtemps. Mais s'il est encore dans ta bourse le jour où cette année se termine, on les additionne.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (al-Ḥaṭṭāb)", avis: "Un versement dépensé avant la fin de l'année de l'argent nouveau ne s'ajoute pas à lui.", statut: "non_precise" },
+      { auteur: "Ashhab (al-Ḥaṭṭāb)", avis: "Il s'y ajoute, si les deux ont été présents en même temps.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « (وَ) ضُمَّتْ (الْفَائِدَةُ لِلْمُتَأَخِّرِ مِنْهُ) أَيْ مِنْ الِاقْتِضَاءِ لَا لِلْمُتَقَدِّمِ مِنْهُ الْمُنْفَقِ قَبْلَ حُصُولِهَا أَوْ حَوْلِهَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Versement dépensé avant même l'arrivée de l'argent nouveau : tous s'accordent à ne pas les additionner. La divergence avec Ashhab ne porte que sur un versement dépensé après (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Nour reçoit huit dinars d'un prêt et les dépense. Sa tante lui offre ensuite douze dinars. Un an après, le prêt lui rapporte encore neuf dinars. Les douze et les neuf s'additionnent : vingt et un, elle donne dessus. Les huit premiers ne s'ajoutent qu'aux neuf, car ils viennent du même prêt : dix-sept, trop peu.",
+    erreurs_frequentes: [
+      "Tout additionner sans regarder ce qui a été dépensé, et quand.",
+      "Croire que l'argent dépensé ne compte jamais."
+    ],
+    termes: [
+      { ar: "اِقْتِضَاء", translit: "iqtidâ'", def: "Encaissement : se faire rembourser ce que quelqu'un doit, en une ou plusieurs fois." }
+    ],
+    quiz: [
+      { q: "Que peut-on toujours additionner ?", choix: ["Deux cadeaux", "Un cadeau et un prêt", "Un salaire et un cadeau", "Deux versements d'un même prêt"], bonne: 3, explication: "« سَوَاءٌ بَقِيَتْ الِاقْتِضَاءَاتُ السَّابِقَةُ أَوْ أُنْفِقَتْ، أَوْ ضَاعَتْ » (al-Kharashī)." },
+      { q: "Tu dépenses un versement, puis on t'offre de l'argent. Les additionne-t-on ?", choix: ["Non", "Oui", "Oui, après une année", "Oui, si les sommes sont égales"], bonne: 0, explication: "« لَا لِلْمُتَقَدِّمِ الْمُنْفَقِ قَبْلَ حُصُولِهَا » (al-Kharashī)." },
+      { q: "Le versement est encore dans ta bourse quand l'année du cadeau se termine. Que fait-on ?", choix: ["On ne compte que le cadeau", "On ne compte que le versement", "On additionne les deux", "On attend une année de plus"], bonne: 2, explication: "« أَمَّا لَوْ اسْتَمَرَّ بَاقِيًا حَتَّى حَالَ حَوْلُهَا فَإِنَّهُ يُضَمُّ إلَيْهَا » (al-Kharashī)." },
+      { q: "Mise en situation : tu as reçu un cadeau de treize dinars il y a quatorze mois, et tu l'as dépensé le mois dernier. On te rend aujourd'hui huit dinars d'un vieux prêt. Que dois-tu ?", choix: ["Rien, le cadeau est dépensé", "La zakât sur vingt et un", "La zakât sur huit", "La zakât sur treize"], bonne: 1, explication: "Le cadeau avait fini son année : « وَسَوَاءٌ كَانَتْ بَاقِيَةً أَوْ أُنْفِقَتْ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "317-318" },
+    alertes: [
+      "Texte : Mawāhib (569/867) porte « وَلَمْ تَجْتَمِعْ هِيَ فَائِدَةً », phrase sans suite ; lecture proposée : « هِيَ وَإِيَّاهُ », « et ne s'est pas trouvée avec lui » (n° 1650).",
+      "Texte : ʿUlaysh (21614/580) porte « الْمُتَّفَقِ قَبْلَ اسْتِفَادَتِهَا », « convenu » ; lire « الْمُنْفَقِ », « dépensé », comme al-Dardīr (21604/470) (n° 1651).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 471 (Shamela 21604, page 470) ; témoins : al-Kharashī (91/548) ; al-Mawwāq (21611/890, 897) ; ʿUlaysh (21614/580)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-04-14b",
+    kitab: "zak", bab: "01", fasl: "04", ordre: 14,
+    titre: "Exemple : on reçoit cinq dinars d'un prêt, puis dix d'argent nouveau, puis dix du prêt : on paie sur les vingt derniers",
+    titre_ar: "فَإِنْ اقْتَضَى خَمْسَةً بَعْدَ حَوْلٍ ثُمَّ اسْتَفَادَ عَشَرَةً وَأَنْفَقَهَا بَعْدَ حَوْلِهَا ثُمَّ اقْتَضَى عَشَرَةً زَكَّى الْعَشَرَتَيْنِ",
+    objectif: "Appliquer la règle précédente à l'exemple de Khalīl.",
+    matn: "فَإِنْ اقْتَضَى خَمْسَةً بَعْدَ حَوْلٍ ثُمَّ اسْتَفَادَ عَشَرَةً وَأَنْفَقَهَا بَعْدَ حَوْلِهَا ثُمَّ اقْتَضَى عَشَرَةً زَكَّى الْعَشَرَتَيْنِ",
+    regle_pratique: "On te rend cinq dinars d'un prêt, et tu les dépenses. Tu reçois ensuite dix dinars d'argent nouveau, et leur année passe. Puis on te rend dix dinars du prêt. Tu donnes la zakât sur ces dix et sur les dix d'argent nouveau, mais pas sur les cinq.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si les cinq premiers dinars étaient encore là à la fin de l'année de l'argent nouveau, on les compterait aussi (al-Dardīr)."
+    },
+    explication: "Khalīl met sa règle en nombres. Prends-la en deux temps. D'abord, l'argent nouveau : dix dinars, qui ont passé leur année. Il s'ajoute au versement qui arrive après, dix dinars. Dix et dix font vingt : la zakât est due. Peu importe que l'argent nouveau ait déjà été dépensé. Ensuite, les cinq premiers dinars. L'argent nouveau ne les a pas rencontrés, ils étaient déjà dépensés. Ils ne s'ajoutent donc qu'aux versements du prêt : cinq et dix font quinze. Trop peu. On les laisse de côté, pour l'instant.",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Les cinq premiers dinars s'ajoutent aux dix du prêt, mais non à l'argent nouveau venu après eux.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « دُونَ الْخَمْسَةِ الْأُولَى لِعَدَمِ كَمَالِ النِّصَابِ بِالِاقْتِضَاءَيْنِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb insiste : il faut comprendre que les cinq premiers dinars ont été dépensés. Un commentateur les avait crus encore présents ; l'exemple ne tiendrait plus."
+    ],
+    divergences: [
+      "Certains raisonnent autrement : l'argent nouveau se lie aux dix du prêt, et ceux-ci se lient aux cinq. Tout serait donc lié, et l'on donnerait sur vingt-cinq. Khalīl ne suit pas cette idée : l'associé de mon associé n'est pas mon associé (al-Dasūqī, ʿUlaysh)."
+    ],
+    exemple: "Un ancien collègue rend cinq dinars à Reda, qui les dépense. Le mois suivant, Reda touche une prime de dix dinars. Quatorze mois passent. Le collègue lui rend dix dinars de plus. Reda donne la zakât sur vingt dinars : un demi-dinar. Pour les cinq premiers, il attend de voir si le reste du prêt arrive.",
+    erreurs_frequentes: [
+      "Additionner les trois sommes et donner sur vingt-cinq.",
+      "Ne donner que sur les dix du prêt, ou ne rien donner."
+    ],
+    termes: [
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Dans l'exemple de Khalīl, sur combien donne-t-on ?", choix: ["Quinze", "Vingt-cinq", "Vingt", "Dix"], bonne: 2, explication: "« الْفَائِدَةُ وَالَّتِي اقْتَضَاهَا بَعْدَهَا » (al-Dardīr) : dix et dix." },
+      { q: "Pourquoi les cinq premiers dinars ne s'ajoutent-ils pas à l'argent nouveau ?", choix: ["Ils sont trop peu nombreux", "Ils viennent d'un prêt", "Ils sont en argent", "Ils étaient dépensés avant la fin de son année"], bonne: 3, explication: "« إذَا كَانَ أَنْفَقَهَا قَبْلَ حُصُولِ الْفَائِدَةِ أَوْ قَبْلَ حَوْلِهَا » (al-Kharashī)." },
+      { q: "Et si les cinq étaient restés dans la bourse jusque-là ?", choix: ["Rien ne changerait", "On donnerait aussi dessus", "On ne donnerait sur rien", "On attendrait un an"], bonne: 1, explication: "« وَإِلَّا لَوْ بَقِيَتْ إلَى تَمَامِ حَوْلِهَا ضُمَّتْ » (al-Kharashī)." },
+      { q: "Mise en situation : on te rend quatre dinars, dépensés aussitôt. Tu reçois ensuite un cadeau de huit dinars. Deux ans après, on te rend treize dinars du même prêt. Sur combien donnes-tu ?", choix: ["Vingt et un", "Vingt-cinq", "Dix-sept", "Treize"], bonne: 0, explication: "Huit et treize font vingt et un. Les quatre premiers ne s'ajoutent qu'aux treize : dix-sept, trop peu." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "317-318" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « فَأَنْفَقَهَا فَعَلَى حَوْلِهَا » et « الْعِشْرِينَ » (n° 1641).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 471–472 (Shamela 21604, pages 470–471) ; témoins : al-Kharashī (91/548–549) ; al-Mawwāq (21611/897–898) ; ʿUlaysh (21614/580)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-04-14c",
+    kitab: "zak", bab: "01", fasl: "04", ordre: 14,
+    titre: "Et sur les cinq premiers aussi, si le prêt en rapporte encore cinq",
+    titre_ar: "وَالْأُولَى إنْ اقْتَضَى خَمْسَةً",
+    objectif: "Savoir quand on revient sur un versement laissé de côté.",
+    matn: "وَالْأُولَى إنْ اقْتَضَى خَمْسَةً",
+    regle_pratique: "Suite de l'exemple : on te rend encore cinq dinars du prêt. Les versements du prêt font maintenant cinq, dix et cinq : vingt. Tu donnes la zakât sur ces cinq derniers, et aussi sur les cinq premiers.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Tant que les versements du prêt n'atteignent pas le minimum entre eux, rien n'est dû sur les cinq premiers."
+    },
+    explication: "Les cinq premiers dinars attendaient. Seuls, ils étaient trop peu, et l'argent nouveau ne pouvait pas les aider. Mais le prêt continue de revenir. Avec ces cinq nouveaux dinars, les versements du prêt atteignent vingt à eux seuls. La porte s'ouvre pour tous. Sur les dix du milieu, tu as déjà donné : tu n'y reviens pas. Il reste les cinq premiers et les cinq derniers. Tu donnes sur dix. En tout, tu auras donné une seule fois sur chaque dinar reçu, prêt et argent nouveau : trente. C'est la même idée qu'en fiche 05 : dépenser un versement ne l'efface pas.",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Il donne sur ces cinq dinars et sur les cinq premiers, car il a maintenant reçu vingt dinars de son prêt.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « (الْأُولَى إنْ اقْتَضَى خَمْسَةً) أُخْرَى مَعَ تَزْكِيَةِ هَذِهِ الْخَمْسَةِ الْمُقْتَضَاةِ أَيْضًا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Reprenons Reda. Il a donné sur vingt dinars : la prime et le deuxième versement. Trois mois après, le collègue lui rend les cinq derniers. Reda additionne les versements du prêt : cinq, dix, cinq. Il donne sur les dix dinars restants, un quart de dinar. Le compte est clos.",
+    erreurs_frequentes: [
+      "Donner une seconde fois sur les dix dinars déjà comptés.",
+      "Oublier les cinq premiers, parce qu'ils sont dépensés depuis longtemps."
+    ],
+    termes: [
+      { ar: "اِقْتِضَاء", translit: "iqtidâ'", def: "Encaissement : se faire rembourser ce que quelqu'un doit, en une ou plusieurs fois." }
+    ],
+    quiz: [
+      { q: "Pourquoi les cinq premiers dinars comptent-ils maintenant ?", choix: ["Ils ont été rendus", "L'argent nouveau les complète", "Une année de plus est passée", "Les versements du prêt atteignent vingt à eux seuls"], bonne: 3, explication: "« لِحُصُولِ النِّصَابِ مِنْ مَجْمُوعِ الِاقْتِضَاءَاتِ » (al-Dardīr)." },
+      { q: "Sur combien donne-t-on ce jour-là, si l'on avait déjà donné sur les vingt ?", choix: ["Cinq", "Dix", "Vingt", "Trente"], bonne: 1, explication: "« فَإِنَّهُ يُزَكِّي الْأُولَى وَالْأَخِيرَةَ فَقَطْ » (al-Dasūqī) : cinq et cinq." },
+      { q: "Au lieu de cinq, on ne te rend que trois dinars. Que fais-tu des cinq premiers ?", choix: ["Rien encore : cinq, dix et trois font dix-huit", "Tu donnes dessus", "Tu donnes la moitié", "Tu les oublies pour toujours"], bonne: 0, explication: "Il faut que les versements du prêt atteignent vingt entre eux." },
+      { q: "Mise en situation : un prêt revient en trois fois, six, neuf et sept dinars. Tu as dépensé chaque versement. Tu n'as rien reçu d'autre. Sur combien donnes-tu au troisième ?", choix: ["Sept", "Seize", "Vingt-deux", "Rien, tout est dépensé"], bonne: 2, explication: "Six, neuf et sept font vingt-deux. « الِاقْتِضَاءَاتِ تُضَمُّ لِبَعْضِهَا، وَلَوْ أَنْفَقَ الْمُتَقَدِّمَ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "317-318" },
+    alertes: [
+      "Le « ص » de Mawāhib et ʿUlaysh portent « وَالْأَوْلَى » (n° 1642) ; le Mukhtaṣar seul, « ابن اقتضى » (n° 1643).",
+      "Texte : Mawāhib (569/868) porte « زَكَّى الْخَمْسِينَ », « il donne sur cinquante » ; lire « الْخَمْسَتَيْنِ », « sur les deux cinq », comme le disent al-Dardīr et Ibn Yūnus (n° 1652).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 472 (Shamela 21604, page 471) ; témoins : al-Kharashī (91/549) ; al-Mawwāq (21611/898) ; ʿUlaysh (21614/580)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-04-syn",
+    type: "synthese",
+    kitab: "zak", bab: "01", fasl: "04",
+    titre: "La zakât de l'argent prêté",
+    quiz: [
+      { q: "Tu as prêté trente dinars. On te les rend après cinq ans. Combien d'années de zakât donnes-tu ?", choix: ["Une", "Cinq", "Quatre", "Aucune"], bonne: 0, explication: "Voir la fiche 08." },
+      { q: "Mise en situation : un ami te doit vingt-cinq dinars et n'a encore rien rendu. L'année passe. Que donnes-tu sur cette somme ?", choix: ["Un quarantième", "La moitié d'un quarantième", "Rien avant d'être remboursé", "Un dixième"], bonne: 2, explication: "Voir la fiche 01b." },
+      { q: "On te rend huit dinars, puis treize. Tu as dépensé les huit. Sur combien donnes-tu ?", choix: ["Treize", "Vingt et un", "Huit", "Rien"], bonne: 1, explication: "Voir les fiches 04 et 05." },
+      { q: "Tu effaces la dette de ton débiteur. Que dois-tu sur cette somme ?", choix: ["Un quarantième", "Un quarantième par année", "La moitié", "Rien"], bonne: 3, explication: "Voir la fiche 02 ; si tu l'offres à un tiers, tu dois la zakât." },
+      { q: "Mise en situation : tu reçois une indemnité que l'on te devait depuis deux ans. Quand donneras-tu la zakât dessus ?", choix: ["Aujourd'hui, pour deux ans", "Aujourd'hui, pour un an", "Un an après aujourd'hui, s'il t'en reste assez", "Jamais"], bonne: 2, explication: "Voir la fiche 09 ; même règle pour un bien personnel vendu à crédit (10) ou un salaire payé tard (10b)." },
+      { q: "On t'a déjà rendu vingt dinars d'un prêt. On t'en rend trois de plus. Que fais-tu ?", choix: ["Tu donnes sur les trois", "Tu attends d'en avoir vingt", "Rien, c'est trop peu", "Tu donnes sur vingt-trois à nouveau"], bonne: 0, explication: "Voir la fiche 12." },
+      { q: "Tu as oublié la date d'un remboursement. Laquelle prends-tu ?", choix: ["Celle du versement suivant", "Celle d'aujourd'hui", "Le premier mouharram", "Celle du versement connu qui précède"], bonne: 3, explication: "Voir la fiche 13c ; pour un cadeau, c'est l'inverse." },
+      { q: "Mise en situation : tu as onze dinars depuis plus d'un an, et l'on te rend dix dinars d'un vieux prêt. Que dois-tu ?", choix: ["Rien, chaque somme est trop petite", "La zakât sur vingt et un", "La zakât sur dix", "La zakât sur onze"], bonne: 1, explication: "Voir les fiches 06 et 14." }
+    ]
+  }
+  /* FIN-UNITE-282 */
 ]);
