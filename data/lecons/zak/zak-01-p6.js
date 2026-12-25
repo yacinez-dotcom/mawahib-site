@@ -1,7 +1,7 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 6 — v1.2
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 6 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : faṣl zak-01-04 (la zakât de l'argent prêté) et sa synthèse.
+   Cette partie : faṣl zak-01-04 (la zakât de l'argent prêté) et sa synthèse ; début du faṣl zak-01-05 (les marchandises).
    v1.0 : unité 280 — zak-01-04-01 à -07, les conditions de la zakât de l'argent prêté (Mawāhib, t. 2, p. 310–313 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 466–468) (2026-12-25) ; n° 1644 à 1646 ; témoins : al-Kharashī et al-ʿAdawī (91/543–545),
           al-Mawwāq (21611/886–891), ʿUlaysh (21614/575–576).
@@ -10,7 +10,10 @@
           al-Kharashī et al-ʿAdawī (91/545–547), al-Mawwāq (21611/886–887, 891–894), ʿUlaysh (21614/576–578).
    v1.2 : unité 282 — zak-01-04-13 à -14c et zak-01-04-syn, versements employés au commerce, dates oubliées, versements mêlés à de
           l'argent nouveau (Mawāhib, t. 2, p. 315–318 ; al-Dardīr / al-Dasūqī, t. 1, p. 469–472) (2026-12-25) ; n° 1649 à 1652 ;
-          témoins : al-Kharashī et al-ʿAdawī (91/547–549), al-Mawwāq (21611/894–898), ʿUlaysh (21614/578–580). */
+          témoins : al-Kharashī et al-ʿAdawī (91/547–549), al-Mawwāq (21611/894–898), ʿUlaysh (21614/578–580).
+   v1.3 : unité 284 — zak-01-05-01 à -05, quelles marchandises sont soumises à la zakât (Mawāhib, t. 2, p. 318–321 ; al-Dardīr /
+          al-Dasūqī, t. 1, p. 472–474) (2026-12-26) ; n° 1670 à 1679 ; témoins : al-Kharashī et al-ʿAdawī (91/549–550),
+          al-Mawwāq (21611/898–901), ʿUlaysh (21614/580–582). */
 App.data.ajouterFiches([
   /* Unité 280 — zak-01-04-01 à -07 : l'argent prêté, les conditions de sa zakât */
   {
@@ -1002,6 +1005,411 @@ App.data.ajouterFiches([
       { q: "Tu as oublié la date d'un remboursement. Laquelle prends-tu ?", choix: ["Celle du versement suivant", "Celle d'aujourd'hui", "Le premier mouharram", "Celle du versement connu qui précède"], bonne: 3, explication: "Voir la fiche 13c ; pour un cadeau, c'est l'inverse." },
       { q: "Mise en situation : tu as onze dinars depuis plus d'un an, et l'on te rend dix dinars d'un vieux prêt. Que dois-tu ?", choix: ["Rien, chaque somme est trop petite", "La zakât sur vingt et un", "La zakât sur dix", "La zakât sur onze"], bonne: 1, explication: "Voir les fiches 06 et 14." }
     ]
-  }
+  },
   /* FIN-UNITE-282 */
+  /* Unité 284 — zak-01-05-01 à -05 : quelles marchandises sont soumises à la zakât */
+  {
+    id: "zak-01-05-01",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 1,
+    titre: "La marchandise : la zakât porte sur son prix, si l'objet n'y est pas lui-même soumis",
+    titre_ar: "وَإِنَّمَا يُزَكَّى عَرْضٌ لَا زَكَاةَ فِي عَيْنِهِ",
+    objectif: "Savoir sur quoi porte la zakât d'un commerçant : l'objet ou son prix.",
+    matn: "وَإِنَّمَا يُزَكَّى عَرْضٌ لَا زَكَاةَ فِي عَيْنِهِ",
+    regle_pratique: "Ce que tu achètes pour le revendre est soumis à la zakât par son prix, et non par l'objet lui-même. Mais un troupeau, une récolte ou un bijou qui doit déjà sa propre zakât garde sa règle : on ne l'estime pas comme une marchandise.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Si l'objet est lui-même soumis à la zakât, on la donne sur lui, et non sur son prix."
+    },
+    explication: "Khalīl passe à la marchandise, عَرْض (ʿard) : tout ce qui n'est ni or ni argent. Une étoffe, du fer ou un terrain ne doivent rien par eux-mêmes. C'est l'argent qu'ils représentent qui compte. Pour le marchand qui vend au fil des jours, on prend la valeur de son stock. Pour celui qui attend un bon prix, on prend la somme reçue à la vente. Les fiches 01 à 05b donnent les conditions. Voici la première : l'objet ne doit pas être soumis à la zakât par lui-même. Quarante moutons, par exemple, doivent déjà un mouton. On ne va pas en plus estimer leur prix. En revanche, vingt moutons achetés pour être revendus n'atteignent pas le minimum du bétail : ils sont une marchandise comme une autre.",
+    aqwal: [
+      { auteur: "Al-Ḥaṭṭāb", avis: "Le blé et les fruits que l'on achète ne sont pas soumis à la zakât par eux-mêmes ; seuls le sont ceux que l'on tire de sa culture.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَمَّا مَا فِي عَيْنِهِ زَكَاةٌ كَنِصَابِ مَاشِيَةٍ وَحُلِيٍّ وَحَرْثٍ فَلَا يُقَوَّمُ وَلَوْ كَانَ رَبُّهُ مُدِيرًا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Tu as donné la zakât sur ton troupeau, puis tu le vends. Le prix sera soumis à la zakât un an après le jour où tu l'as donnée sur les bêtes (al-Ḥaṭṭāb).",
+      "Une récolte dont on a déjà donné la zakât n'y est plus soumise par elle-même ; elle peut donc devenir une marchandise (al-Dardīr)."
+    ],
+    divergences: [
+      "D'après la phrase d'al-Dardīr, un bijou trop léger pour atteindre le minimum serait estimé comme une marchandise. Al-Dasūqī corrige : un bijou n'est jamais estimé, on ne regarde que son poids."
+    ],
+    exemple: "Mehdi vend des tissus et des outils. Il a aussi acheté dix brebis pour les revendre. Ses tissus, ses outils et ses dix brebis sont des marchandises. Son voisin a acheté soixante brebis pour les revendre : elles atteignent le minimum du bétail, et il donne une bête, sans estimer leur prix.",
+    erreurs_frequentes: [
+      "Donner deux fois pour le même troupeau : une bête, puis un quarantième de son prix.",
+      "Croire que le blé acheté au marché doit le dixième, comme une récolte."
+    ],
+    termes: [
+      { ar: "عَرْض", translit: "ʿard", def: "Marchandise ou objet : tout bien autre que l'or et l'argent." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Sur quoi porte la zakât d'une étoffe achetée pour être revendue ?", choix: ["Sur un morceau de l'étoffe", "Sur rien", "Sur l'argent qu'elle représente", "Sur le salaire du vendeur"], bonne: 2, explication: "« أَيْ ثَمَنُ عَرْضٍ، أَوْ عِوَضُ عَرْضٍ » (al-Kharashī)." },
+      { q: "Tu achètes un sac de blé pour le revendre. Dois-tu le dixième dessus ?", choix: ["Non, ce blé ne vient pas de ta culture", "Oui, comme toute récolte", "Oui, mais seulement la moitié", "Oui, si le blé est neuf"], bonne: 0, explication: "« وَإِنَّمَا تَتَعَلَّقُ الزَّكَاةُ بِهَا إذَا خَرَجَتْ مِنْ الْحَرْثِ » (al-Ḥaṭṭāb)." },
+      { q: "Tu donnes la zakât sur ton troupeau, puis tu le vends. Quand la dois-tu sur le prix ?", choix: ["Le jour de la vente", "Jamais", "Un an après la vente", "Un an après l'avoir donnée sur les bêtes"], bonne: 3, explication: "« زَكَّى الثَّمَنَ بَعْدَ حَوْلٍ مِنْ يَوْمِ زَكَّى الرِّقَابَ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu fais commerce de bétail. Tu as cinquante moutons, achetés pour être revendus, et leur année est finie. Que fais-tu ?", choix: ["Tu estimes leur prix et donnes un quarantième", "Tu donnes la zakât du bétail, une bête", "Tu donnes les deux", "Rien, ils sont à vendre"], bonne: 1, explication: "Ils atteignent le minimum du bétail : « فَإِنَّ الزَّكَاةَ تُؤْخَذُ مِنْهُ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "318" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « لَا زَكَاةَ فِي عَيْنِهِ ».",
+      "Texte : al-Dasūqī (21604/473) porte « وَهِيَ أَنْ لَا يَكُونَ لَا زَكَاةَ فِي عَيْنِهِ », avec une négation de trop, qui renverse la condition ; la condition est bien que l'objet ne soit pas soumis à la zakât (n° 1674).",
+      "Les nombres de bêtes des exemples viennent des fiches sur le bétail (faṣl zak-01-01) : le minimum des moutons est de quarante.",
+      "Les textes citent les étoffes, les terrains, le fer et le cuivre. Ils ne disent rien des actions ni des sociétés d'aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 472 (Shamela 21604, page 471) ; témoins : al-Kharashī et al-ʿAdawī (91/549) ; al-Mawwāq (21611/898) ; ʿUlaysh (21614/580)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-01b",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 1,
+    titre: "Si on l'a achetée ou échangée, et non reçue en cadeau ou en héritage",
+    titre_ar: "مُلِكَ بِمُعَاوَضَةٍ",
+    objectif: "Savoir si un objet reçu en cadeau ou en héritage peut devenir une marchandise.",
+    matn: "مُلِكَ بِمُعَاوَضَةٍ",
+    regle_pratique: "Un objet n'est une marchandise que si tu l'as payé, en argent ou contre un autre bien. S'il te vient d'un cadeau, d'un héritage ou d'une dot, tu ne dois rien dessus. Si tu le vends, tu attends un an à partir du jour où tu reçois le prix.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Sans échange contre un bien, l'objet n'est pas une marchandise : une nouvelle année commence quand on reçoit son prix."
+    },
+    explication: "Voici la deuxième condition : une مُعَاوَضَة (mouʿâwada), un échange où chacun donne quelque chose. Tu as payé dix dinars pour un tapis : c'est un échange. Ton oncle t'en offre un : ce n'en est pas un. La différence reste, même si, en recevant le tapis, tu as aussitôt voulu le revendre. Ton intention seule ne suffit pas à en faire une marchandise. Il faut encore que l'échange porte sur un bien. La dot que reçoit une femme répond au mariage, et non à une somme d'argent. De même, ce qu'un mari reçoit de sa femme pour la libérer du mariage, خُلْع (khoulʿ). Ces objets suivent donc la règle du cadeau.",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Ce que l'on possède sans échange, par héritage, don ou aumône, n'est pas soumis à la zakât, même si l'on veut en faire commerce.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "La marchandise est ce que l'on possède en échange d'autre chose, en vue d'un gain.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « (مُلِكَ بِمُعَاوَضَةٍ) مَالِيَّةٍ لَا هِبَةٍ أَوْ إرْثٍ أَوْ خُلْعٍ أَوْ صَدَاقٍ فَيَسْتَقْبِلُ بِثَمَنِ كُلٍّ حَوْلًا مِنْ قَبْضِهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Celui qui retarde exprès l'encaissement du prix pour fuir la zakât : al-Kharashī en fait une exception ; al-ʿAdawī le reprend : même alors, l'année ne commence qu'au jour où il reçoit l'argent."
+    ],
+    exemple: "Lina hérite de trente tapis. Elle décide le jour même de les vendre dans sa boutique. Elle les vend tous en une journée et reçoit quarante dinars. Elle ne doit rien ce jour-là. Un an plus tard, si cet argent est encore chez elle, elle donne un dinar.",
+    erreurs_frequentes: [
+      "Croire qu'il suffit de vouloir revendre un cadeau pour en faire une marchandise.",
+      "Compter l'année depuis le jour de l'héritage, et non depuis celui où l'on reçoit le prix."
+    ],
+    termes: [
+      { ar: "مُعَاوَضَة", translit: "mouʿâwada", def: "Échange où chacun donne une chose contre une autre, comme une vente." },
+      { ar: "خُلْع", translit: "khoulʿ", def: "Séparation où la femme donne un bien à son mari pour qu'il la libère du mariage." },
+      { ar: "صَدَاق", translit: "sadâq", def: "Don de mariage que le mari doit à sa femme ; on dit aussi « dot »." }
+    ],
+    quiz: [
+      { q: "Lequel de ces objets peut être une marchandise au sens de la zakât ?", choix: ["Un collier reçu en dot", "Une table offerte", "Un tapis hérité", "Une étoffe achetée pour être revendue"], bonne: 3, explication: "Seule l'étoffe vient d'un échange contre un bien : « مُلِكَ بِمُعَاوَضَةٍ »." },
+      { q: "On t'offre une étoffe, et tu veux aussitôt la revendre. Cette intention suffit-elle ?", choix: ["Oui, dès le premier jour", "Non, car tu ne l'as pas payée", "Oui, après un mois", "Oui, si l'étoffe est chère"], bonne: 1, explication: "« وَلَوْ نَوَى بِهِ التِّجَارَةَ حِينَ الْمِلْكِ » (al-Kharashī)." },
+      { q: "Quand commence l'année pour le prix d'un objet hérité ?", choix: ["Le jour où l'on reçoit le prix", "Le jour du décès", "Le jour du partage", "Le jour où l'on décide de vendre"], bonne: 0, explication: "« وَيَسْتَقْبِلَ بِثَمَنِهِ حَوْلًا مِنْ يَوْمِ قَبَضَهُ » (al-Kharashī)." },
+      { q: "Mise en situation : une femme a reçu en dot des bracelets de cuivre. Elle les vend trois ans après pour vingt-cinq dinars. Que doit-elle le jour de la vente ?", choix: ["La zakât de trois ans", "La zakât d'un an", "Rien ; elle comptera un an à partir de ce jour", "La moitié du prix"], bonne: 2, explication: "La dot n'est pas un échange contre un bien : « بَلْ يَسْتَقْبِلُ بِثَمَنِهِ حَوْلًا مِنْ يَوْمِ قَبْضِهِ » (al-ʿAdawī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "318" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb à cet endroit ; la fiche suit al-Dardīr. La page indiquée est celle des segments voisins.",
+      "Texte : al-Mawwāq (21611/899), citant Ibn Rushd, porte « فَإِنْ نَوَى بِهَا التِّجَارَةَ », « s'il a voulu en faire commerce » ; lire « وَإِنْ », « même s'il », comme le disent Ibn Bashīr et al-Kharashī (n° 1676).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 472 (Shamela 21604, page 471) ; témoins : al-Kharashī et al-ʿAdawī (91/549) ; al-Mawwāq (21611/898–899) ; ʿUlaysh (21614/581)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-01c",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 1,
+    titre: "Avec l'intention de la revendre, même si l'on compte aussi la louer en attendant",
+    titre_ar: "بِنِيَّةِ تَجْرٍ أَوْ مَعَ نِيَّةِ غَلَّةٍ",
+    objectif: "Savoir quelle intention, au moment de l'achat, fait d'un objet une marchandise.",
+    matn: "بِنِيَّةِ تَجْرٍ أَوْ مَعَ نِيَّةِ غَلَّةٍ",
+    regle_pratique: "Un objet est une marchandise si, en l'achetant, tu veux le revendre avec un gain. C'est encore vrai si tu comptes le louer en attendant de trouver un bon prix.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Sans intention de revendre, l'objet est un bien personnel et ne doit rien (fiche 02b)."
+    },
+    explication: "Troisième condition : l'intention. Deux personnes achètent la même maison. L'une veut y vivre, l'autre veut la revendre plus cher. Rien ne les distingue de l'extérieur. Seule la seconde a acheté une marchandise. Un objet, en effet, est d'abord fait pour servir : c'est son état normal, tant que l'on n'a pas voulu autre chose. Et si l'acheteur a deux projets ? Il achète pour revendre, mais il louera la maison en attendant. L'intention de revendre est là, et la location ne l'efface pas. Al-Lakhmī le dit : presque tous les marchands tirent quelque profit de leur bien avant de trouver un acheteur.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Celui qui achète pour revendre et pour louer doit la zakât, et c'est même un cas des plus clairs.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : « بِأَنْ يَنْوِيَ عِنْدَ شِرَائِهِ أَنْ يُكْرِيَهُ وَإِنْ وَجَدَ رِبْحًا بَاعَهُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Salma achète une petite maison pour la revendre. Les prix sont bas cette année. Elle la loue donc à un étudiant, et garde l'œil sur le marché. Au bout de deux ans, elle la vend soixante dinars. La maison est restée une marchandise : Salma doit la zakât sur le prix de vente.",
+    erreurs_frequentes: [
+      "Croire que louer un bien suffit à le sortir du commerce.",
+      "Oublier que l'on regarde l'intention au moment de l'achat."
+    ],
+    termes: [
+      { ar: "تِجَارَة", translit: "tijâra", def: "Commerce : acheter pour revendre avec un gain." },
+      { ar: "غَلَّة", translit: "ghalla", def: "Ce que rapporte un bien que l'on garde : loyer, fruits d'un arbre…" }
+    ],
+    quiz: [
+      { q: "Qu'est-ce qui distingue une marchandise d'un bien personnel ?", choix: ["Le prix payé", "La taille de l'objet", "Le métal dont il est fait", "L'intention de le revendre"], bonne: 3, explication: "« أَنْ يَكُونَ نَوَى التِّجَارَةَ بِهَذَا الْعَرْضِ الَّذِي عَاوَضَ عَلَيْهِ » (al-Kharashī)." },
+      { q: "Tu achètes un âne pour le revendre, et tu le loues en attendant. Reste-t-il une marchandise ?", choix: ["Non, il est loué", "Oui", "Non, sauf s'il est jeune", "Seulement le premier mois"], bonne: 1, explication: "« أَوْ كَانَتْ نِيَّةُ التِّجَارَةِ مُصَاحَبَةً لِنِيَّةِ الْغَلَّةِ » (al-Dasūqī) : la zakât est due." },
+      { q: "Quand doit-on avoir l'intention de revendre ?", choix: ["Au moment de l'achat", "À la fin de l'année", "Le jour de la vente", "Peu importe"], bonne: 0, explication: "« عِنْدَ شِرَائِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : tu achètes un terrain pour le revendre. Un paysan te propose de te le louer jusqu'à la vente, et tu acceptes. Que devient ton terrain ?", choix: ["Un bien personnel", "Une récolte", "Il reste une marchandise", "Il n'est plus à toi"], bonne: 2, explication: "« إنْ نَوَى بِشِرَاءِ الْعَرْضِ التِّجَارَةَ وَالْإِجَارَةَ كَانَ ذَلِكَ أَبْيَنَ فِي وُجُوبِ الزَّكَاةِ » (al-Lakhmī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "318" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb à cet endroit ; la fiche suit al-Dardīr. La page indiquée est celle des segments voisins.",
+      "Le loyer touché en attendant n'est pas étudié ici : la fiche ne parle que du bien lui-même.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 472 (Shamela 21604, page 471) ; témoins : al-Kharashī (91/549) ; al-Mawwāq (21611/898) ; ʿUlaysh (21614/581)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-02",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 2,
+    titre: "Ou s'en servir en attendant",
+    titre_ar: "أَوْ قِنْيَةٍ عَلَى الْمُخْتَارِ وَالْمُرَجَّحِ",
+    objectif: "Savoir ce que devient un objet acheté à la fois pour s'en servir et pour le revendre.",
+    matn: "أَوْ قِنْيَةٍ عَلَى الْمُخْتَارِ وَالْمُرَجَّحِ",
+    regle_pratique: "Tu achètes un objet pour t'en servir, mais aussi pour le revendre dès que tu y gagnes. Il est une marchandise : tu dois la zakât comme pour les autres.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Ici, les deux intentions tirent en sens contraire. Se servir d'un objet, c'est la قِنْيَة (qinya) : elle écarte la zakât. Vouloir le revendre, c'est le commerce : il la rend obligatoire. Laquelle l'emporte ? Les anciens ne sont pas d'accord. Ibn al-Qāsim fait gagner l'usage : le prix est alors comme de l'argent nouveau. Ashhab, d'après Mālik, fait gagner le commerce. Al-Lakhmī et Ibn Yūnus choisissent cet avis, et Khalīl le suit. Ibn Yūnus explique pourquoi. Si un témoin affirme un droit et qu'un autre le nie, on écoute celui qui l'affirme. De même ici : par prudence, on suit l'intention qui rend la zakât obligatoire.",
+    aqwal: [
+      { auteur: "Mālik, transmis par Ashhab", avis: "On donne la zakât sur le prix.", statut: "rajih" },
+      { auteur: "Ibn al-Qāsim et Ibn al-Mawwāz", avis: "L'usage l'emporte : le prix est comme de l'argent nouveau, et une année commence quand on le reçoit.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بِأَنْ يَنْوِيَ الِانْتِفَاعَ بِهِ مِنْ رُكُوبٍ أَوْ حَمْلٍ عَلَيْهِ أَوْ وَطْءٍ وَإِنْ وَجَدَ رِبْحًا بَاعَ » (al-Dardīr) ; il suit l'avis choisi par al-Lakhmī et Ibn Yūnus.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb décrit le cas d'après Ibn ʿAbd al-Salām et at-Tawḍīḥ : on achète pour profiter de l'objet lui-même, et, si l'on y trouve un gain, on le vend.",
+      "On peut même réunir les trois projets, s'en servir, le louer et le revendre : la règle ne change pas (al-Dardīr, ʿUlaysh)."
+    ],
+    divergences: [],
+    exemple: "Adil achète un cheval. Il le montera pour ses trajets, mais il compte le vendre dès qu'on lui en offre un bon prix. Quinze mois plus tard, un voisin lui en donne trente dinars. Adil avait une intention de commerce dès l'achat : il doit la zakât sur ce prix.",
+    erreurs_frequentes: [
+      "Croire que s'en servir un peu suffit à le sortir du commerce.",
+      "Confondre avec celui qui achète pour son usage, puis change d'avis des années après."
+    ],
+    termes: [
+      { ar: "قِنْيَة", translit: "qinya", def: "Ce que l'on garde pour son usage, sans vouloir le revendre." }
+    ],
+    quiz: [
+      { q: "Tu achètes un objet pour t'en servir et pour le revendre avec un gain. Que suit-on ?", choix: ["L'usage", "Le commerce", "Ni l'un ni l'autre", "Le choix de l'acheteur"], bonne: 1, explication: "« فَتُعَلَّقُ الزَّكَاةُ بِهِ عَلَى الْمُخْتَارِ وَالْأَرْجَحِ » (al-Ḥaṭṭāb)." },
+      { q: "Quelle raison donne Ibn Yūnus ?", choix: ["Le gain est plus grand", "L'usage est interdit", "Le vendeur l'exige", "La prudence"], bonne: 3, explication: "« كَانَ الْحُكْمُ لِلَّذِي يُوجِبُ الزَّكَاةَ احْتِيَاطًا » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "Qui fait passer l'usage avant le commerce ?", choix: ["Al-Lakhmī", "Ashhab", "Ibn al-Qāsim", "Ibn Yūnus"], bonne: 2, explication: "« فَغَلَّبَ ابْنُ الْقَاسِمِ الْقِنْيَةَ، وَغَلَّبَ أَشْهَبُ التِّجَارَةَ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "Mise en situation : tu achètes une charrette pour tes livraisons, avec l'idée de la revendre dès qu'on t'en offre plus. Dix-huit mois après, tu la vends vingt-deux dinars. Que dois-tu ?", choix: ["La zakât sur vingt-deux dinars", "Rien avant un an", "Rien, elle t'a servi", "La zakât sur le gain seulement"], bonne: 0, explication: "L'intention de revendre était là dès l'achat, et les autres conditions sont réunies : on paie sur le prix." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "318-319" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « وَالْأَرْجَحِ » ; les autres textes, « وَالْمُرَجَّحِ » (n° 1653).",
+      "Texte : Mawāhib (569/869) porte « وَالْقَنِيَّةَ » ; lire « وَالْقِنْيَةَ » (n° 1670).",
+      "Texte : ʿUlaysh (21614/581) porte « وَمُقَابَلَةً لِابْنِ الْقَاسِمِ وَابْنِ الْمَوَّازِ وَابْنِ غَازِيٍّ », comme si Ibn Ghāzī soutenait l'avis contraire ; c'est lui qui explique la phrase de Khalīl, comme chez al-Dasūqī (n° 1675).",
+      "Le cheval et la charrette sont des exemples de notre part.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 472 (Shamela 21604, page 471) ; témoins : al-Kharashī (91/549) ; al-Mawwāq (21611/898–899) ; ʿUlaysh (21614/581)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-02b",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 2,
+    titre: "Mais non sans intention, ou si l'on voulait seulement s'en servir ou la louer",
+    titre_ar: "لَا بِلَا نِيَّةٍ أَوْ نِيَّةِ قِنْيَةٍ أَوْ غَلَّةٍ أَوْ هُمَا",
+    objectif: "Reconnaître les achats qui ne sont pas des marchandises.",
+    matn: "لَا بِلَا نِيَّةٍ أَوْ نِيَّةِ قِنْيَةٍ أَوْ غَلَّةٍ أَوْ هُمَا",
+    regle_pratique: "Tu ne dois rien sur ce que tu as acheté pour t'en servir, pour le louer, ou sans penser à rien de précis. Si tu le vends un jour, tu attends un an à partir de la réception du prix.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Aucune zakât sur l'objet ; une nouvelle année commence pour le prix, le jour où on le reçoit."
+    },
+    explication: "Khalīl retourne la condition et cite quatre cas sans zakât. Un : tu as acheté sans intention particulière. On revient alors à l'état normal des objets, et un objet ne doit rien. Deux : tu l'as acheté pour t'en servir. Trois : pour le louer. Quatre : pour les deux. Dans aucun de ces cas tu ne voulais le revendre. Le troisième a fait hésiter. Mālik a d'abord dit que l'on donnait la zakât sur le prix d'un bien acheté pour être loué. Puis il est revenu sur cet avis. Ibn Yūnus trouve le second plus juste : garder un bien pour en toucher le loyer, c'est encore le garder pour soi.",
+    aqwal: [
+      { auteur: "Mālik (dernier avis), suivi par Ibn al-Qāsim et Ibn Yūnus", avis: "Le bien acheté pour être loué n'est pas une marchandise ; son prix est comme de l'argent nouveau.", statut: "rajih" },
+      { auteur: "Mālik (premier avis) ; choix d'al-Lakhmī", avis: "On donne la zakât sur son prix : chercher un gain par la vente ou par le loyer, c'est la même chose.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَا زَكَاةَ » (al-Dardīr) ; pour le bien acheté afin de le louer, al-Dasūqī précise : « فَلَا زَكَاةَ عَلَى مَا رَجَعَ إلَيْهِ مَالِكٌ ».",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Pour celui qui veut à la fois s'en servir et le louer, Ibn Bashīr remarque que ceux qui imposent la zakât sur le bien loué pourraient hésiter ici (al-Mawwāq)."
+    ],
+    exemple: "Rachid possède trois maisons. Il habite la première. Il a acheté la deuxième pour la louer. Il a acheté la troisième sans savoir qu'en faire. Il ne doit rien sur les maisons elles-mêmes. S'il vend la deuxième, il attendra un an avant de donner sur ce qui lui reste du prix.",
+    erreurs_frequentes: [
+      "Donner chaque année un quarantième de la valeur de la maison que l'on loue.",
+      "Croire que tout objet cher est soumis à la zakât."
+    ],
+    termes: [
+      { ar: "قِنْيَة", translit: "qinya", def: "Ce que l'on garde pour son usage, sans vouloir le revendre." },
+      { ar: "غَلَّة", translit: "ghalla", def: "Ce que rapporte un bien que l'on garde : loyer, fruits d'un arbre…" }
+    ],
+    quiz: [
+      { q: "Tu achètes un meuble sans savoir si tu le garderas. Comment le considère-t-on ?", choix: ["Comme une marchandise", "Comme une dette", "Comme un bien personnel, sans zakât", "Comme un trésor"], bonne: 2, explication: "« لِأَنَّ الْأَصْلَ فِي الْعُرُوضِ الْقِنْيَةُ » (al-Kharashī)." },
+      { q: "Quel est le dernier avis de Mālik sur le bien acheté pour être loué ?", choix: ["On donne la zakât sur son prix", "Il n'est pas soumis à la zakât", "On donne la moitié", "Il n'a rien dit"], bonne: 1, explication: "« ثُمَّ رَجَعَ فَقَالَ لَا يُزَكِّي وَهُوَ كَالْفَائِدَةِ » (Ibn al-Mawwāz, par al-Mawwāq)." },
+      { q: "Pourquoi Ibn Yūnus rapproche-t-il la location de l'usage personnel ?", choix: ["Dans les deux cas, on garde le bien pour en profiter", "Le locataire paie la zakât", "Le loyer est toujours petit", "Une maison ne se vend pas"], bonne: 0, explication: "« فَشِرَاؤُهُ لِلْغَلَّةِ شِرَاءٌ لِلْقِنْيَةِ » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "Mise en situation : tu as acheté un four pour le louer aux fêtes du village. Cinq ans après, tu le vends trente dinars. Que fais-tu ?", choix: ["Tu donnes la zakât de cinq ans", "Tu donnes la zakât le jour de la vente", "Rien, ni maintenant ni plus tard", "Tu attends un an après avoir reçu le prix"], bonne: 3, explication: "Tu ne l'avais pas acheté pour le revendre : « حَتَّى يَبِيعَهُ وَيَسْتَقْبِلَ بِثَمَنِهِ » (Ibn Rushd, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "318-319" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb à cet endroit ; la fiche suit al-Dardīr. Les pages indiquées sont celles des segments voisins.",
+      "Le loyer que l'on touche est un autre sujet : la fiche ne parle que du bien loué et de son prix de vente.",
+      "« Rājiḥ » traduit ici le jugement d'Ibn Yūnus, « وَهَذَا أَصْوَبُ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 472–473 (Shamela 21604, pages 471–472) ; témoins : al-Kharashī (91/549–550) ; al-Mawwāq (21611/899) ; ʿUlaysh (21614/581)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-03",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 3,
+    titre: "Si on l'a payée en argent, ou avec un autre objet lui-même acheté",
+    titre_ar: "وَكَانَ كَأَصْلِهِ أَوْ عَيْنًا",
+    objectif: "Savoir si ce que l'on a donné pour obtenir la marchandise change la règle.",
+    matn: "وَكَانَ كَأَصْلِهِ أَوْ عَيْنًا",
+    regle_pratique: "Regarde avec quoi tu as payé ta marchandise. Avec de l'argent, ou avec un objet que tu avais toi-même acheté : elle est soumise à la zakât. Avec un objet reçu en cadeau, en héritage ou en dot : si tu la vends, tu attends un an à partir de la réception du prix.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Si l'objet donné en échange avait été reçu sans être payé, une nouvelle année commence quand on touche le prix."
+    },
+    explication: "Quatrième condition : l'origine. On remonte d'un cran et l'on se demande ce que tu as donné. Premier cas : de l'argent. C'est le plus simple, et peu importe d'où il vient, même d'un cadeau. L'argent, dit al-ʿAdawī, est fait pour acheter et vendre. Deuxième cas : tu as troqué un objet que tu avais acheté. C'était une marchandise ? Tout le monde est d'accord : la zakât est due. C'était un objet pour ton usage, ta mule par exemple ? Selon l'avis répandu, elle est due aussi. L'année part alors du jour où tu as reçu la marchandise, et non du jour où tu avais acheté la mule. Troisième cas : tu as troqué un objet hérité ou offert. Il n'a jamais été payé, et la marchandise suit son sort.",
+    aqwal: [
+      { auteur: "Avis répandu (at-Tawḍīḥ, Ibn ʿAbd al-Salām, Ibn Farḥūn)", avis: "La marchandise obtenue contre un objet d'usage que l'on avait acheté est soumise à la zakât.", statut: "mashhur" },
+      { auteur: "Sanad, qui l'attribue à Mālik", avis: "Elle suit le sort de l'objet d'usage : une nouvelle année commence quand on reçoit le prix.", statut: "shadh" },
+      { auteur: "Ibn Ḥārith (par Ibn ʿArafa)", avis: "Si l'objet d'usage avait été hérité, tous s'accordent : ce que l'on obtient contre lui n'est pas une marchandise.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par Ibn ʿArafa)", avis: "Les deux avis existent dans tous les cas, sans distinguer l'achat de l'héritage.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « سَوَاءٌ كَانَ عَرْضَ تِجَارَةٍ أَوْ قِنْيَةٍ » (al-Dardīr), pourvu que cet objet ait été acheté.",
+    tarjih_hattab: "Il montre que la phrase de Khalīl, prise à la lettre, demande un objet de commerce au départ, et que cela contredit l'avis répandu : « إلَّا أَنَّهُ خِلَافُ الْمَشْهُورِ مِنْ الْمَذْهَبِ ».",
+    tanbihat: [
+      "Khalīl a écrit « la marchandise est comme son origine ». Al-Bisāṭī et Ibn Ghāzī auraient dit plutôt « son origine est comme elle » ; al-Ḥaṭṭāb trouve la remarque évidente.",
+      "D'où vient la phrase de Khalīl ? Al-Ḥaṭṭāb pense qu'il a suivi ici le livre de Sanad, alors qu'il suit Ibn ʿAbd al-Salām dans at-Tawḍīḥ."
+    ],
+    divergences: [
+      "Comment lire Khalīl ? Pour al-Dardīr, al-Dasūqī et ʿUlaysh, « comme elle » veut seulement dire « acheté », pour le commerce ou pour l'usage. Al-Ḥaṭṭāb juge que cette lecture ôte tout intérêt à la phrase. La règle, elle, est la même pour tous : c'est l'avis répandu.",
+      "Al-Dasūqī écrit qu'al-Ḥaṭṭāb approuve la première lecture ; dans le passage lu, son accord porte sur la règle, et non sur cette lecture."
+    ],
+    exemple: "En safar, Samir échange sa mule, achetée pour ses trajets, contre des étoffes à revendre. Treize mois plus tard, il vend les étoffes vingt-quatre dinars. L'année est passée depuis safar : il donne six dixièmes de dinar. Son cousin a fait le même échange avec une mule héritée : il attend un an après avoir reçu le prix.",
+    erreurs_frequentes: [
+      "Compter l'année depuis l'achat de l'objet d'usage, et non depuis l'échange.",
+      "Appliquer la règle de l'objet offert à l'argent offert : une marchandise achetée avec de l'argent reçu en cadeau est bien une marchandise."
+    ],
+    termes: [
+      { ar: "عَيْن", translit: "ʿayn", def: "Ici, l'or et l'argent, par opposition aux objets et aux marchandises." },
+      { ar: "قِنْيَة", translit: "qinya", def: "Ce que l'on garde pour son usage, sans vouloir le revendre." }
+    ],
+    quiz: [
+      { q: "On t'offre vingt dinars, et tu achètes avec eux des étoffes à revendre. Sont-elles une marchandise ?", choix: ["Oui, tu les as payées en argent", "Non, l'argent était un cadeau", "Non, sauf après deux ans", "Seulement la moitié"], bonne: 0, explication: "« فَيَشْمَلُ مَا إذَا جَاءَتْهُ مِنْ هِبَةٍ أَوْ صَدَقَةٍ أَوْ نَحْوِ ذَلِكَ » (al-Dasūqī)." },
+      { q: "Tu échanges ton tapis de salon, que tu avais acheté, contre des jarres à revendre. Que dit l'avis répandu ?", choix: ["Les jarres ne sont pas une marchandise", "L'échange est interdit", "Les jarres sont une marchandise", "On donne un tapis"], bonne: 2, explication: "« فَإِنَّهُ يُزَكِّي ثَمَنَهُ كَسَائِرِ عُرُوضِ التِّجَارَةِ » (Ibn Farḥūn, par al-Ḥaṭṭāb)." },
+      { q: "Dans ce cas, de quand part l'année ?", choix: ["De l'achat du tapis", "De la vente des jarres", "Du premier mouharram", "Du jour où tu as reçu les jarres"], bonne: 3, explication: "« وَالْمُرَادُ بِأَصْلِهِ الثَّانِي عَرْضُ التِّجَارَةِ » (al-Dasūqī)." },
+      { q: "Mise en situation : tu hérites d'une armoire. Tu l'échanges contre des outils à revendre, et tu les vends vingt-cinq dinars deux ans plus tard. Que dois-tu ce jour-là ?", choix: ["La zakât de deux ans", "Rien ; tu attends un an après avoir reçu le prix", "La zakât d'un an", "La zakât sur l'armoire"], bonne: 1, explication: "L'armoire n'avait pas été payée : « فَإِنَّهُ يَسْتَقْبِلُ بِثَمَنِهِ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "319-320" },
+    alertes: [
+      "La règle pratique suit al-Dardīr, et non la lettre de Khalīl telle que la comprend al-Ḥaṭṭāb.",
+      "ʿUlaysh et le Mukhtaṣar seul portent « أَوْ كَانَ », « ou bien » ; c'est « وَكَانَ », une condition de plus (n° 1669).",
+      "L'avis contraire est dit « shādhdh » d'après Ibn ʿAbd al-Salām : « لِشُذُوذِهِ وَضَعْفِهِ ». Sanad le présente pourtant comme l'avis de Mālik.",
+      "Les deux avis remontent à Ibn al-Qāsim selon al-Dasūqī et ʿUlaysh. Al-Māzarī attribue le premier à Ibn al-Qāsim et à l'un des deux avis d'Ashhab, et le second à l'autre avis d'Ashhab (al-Ḥaṭṭāb).",
+      "Texte : Mawāhib (569/870) porte « وَاخْتَصَرَ فِي الذَّخِيرَةِ عَلَى الْقَوْلِ الثَّانِي », « il a résumé » ; lecture proposée : « وَاقْتَصَرَ », « il s'en est tenu au second avis » (n° 1671).",
+      "Texte : sur la même page, « يَجْرِي فِي الْحَوْلِ مِنْ غَيْرِ مِلْكِ عَرْضِ التِّجَارَةِ », « sans posséder » ; lecture proposée : « مِنْ حِينِ », « dès qu'il possède » (n° 1672).",
+      "Texte : al-Dardīr (21604/472) porte « وَاسْتَقْبَلَ بِثَمَنِهِ », avec un « et » de trop ; ʿUlaysh : « فَإِنَّهُ يَسْتَقْبِلُ بِثَمَنِهِ » (n° 1679).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 473 (Shamela 21604, page 472) ; témoins : al-Kharashī et al-ʿAdawī (91/550) ; al-Mawwāq (21611/898–899) ; ʿUlaysh (21614/581–582)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-04",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 4,
+    titre: "Même si l'argent de départ était au-dessous du minimum",
+    titre_ar: "وَإِنْ قَلَّ",
+    objectif: "Savoir si un petit capital de départ dispense de la zakât.",
+    matn: "وَإِنْ قَلَّ",
+    regle_pratique: "Tu peux avoir commencé ton commerce avec très peu d'argent. Si tu vends ta marchandise pour une somme qui atteint le minimum, tu dois la zakât.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si le prix de vente n'atteint pas le minimum non plus, rien n'est dû sur lui seul."
+    },
+    explication: "On pourrait croire que l'argent de départ doit déjà atteindre vingt dinars d'or. Khalīl écarte cette idée en deux mots : « même s'il est peu ». Ce qui compte, c'est la somme que tu reçois en vendant. La raison a été vue au faṣl précédent sur l'or et l'argent (zak-01-03-24) : le gain suit l'année de son capital, comme les petits d'un troupeau suivent leurs mères. Un seul dinar bien employé peut donc rendre la zakât due à la fin de l'année. Ces deux mots portent sur l'argent, et non sur la marchandise. On ne parle pas de minimum pour un objet.",
+    aqwal: [
+      { auteur: "Bahrām (par al-Ḥaṭṭāb)", avis: "« Même s'il est peu » porte sur l'argent de départ.", statut: "non_precise" },
+      { auteur: "Al-Bisāṭī (par al-Ḥaṭṭāb)", avis: "On pourrait le rapporter à toute la phrase, objet ou argent, sans que rien ne s'y oppose.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « (وَإِنْ قَلَّ) عَنْ نِصَابٍ حَيْثُ بَاعَهُ بِنِصَابٍ » (al-Dardīr).",
+    tarjih_hattab: "Il admet la remarque d'al-Bisāṭī, mais la trouve sans utilité : « وَهُوَ كَذَلِكَ إلَّا أَنَّهُ لَا فَائِدَةَ فِيهِ ».",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Hiba possède huit dinars en mouharram. Elle achète avec eux des étoffes et attend que les prix montent. Au mouharram suivant, elle vend le tout vingt-quatre dinars. Elle n'avait que huit dinars au départ. Elle donne pourtant la zakât sur vingt-quatre : six dixièmes de dinar.",
+    erreurs_frequentes: [
+      "Se croire dispensé parce que l'on a commencé avec moins de vingt dinars.",
+      "Ne donner la zakât que sur l'argent de départ."
+    ],
+    termes: [
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." },
+      { ar: "رِبْح", translit: "ribh", def: "Gain : ce que le prix de vente d'une marchandise dépasse de son prix d'achat." }
+    ],
+    quiz: [
+      { q: "Tu commences ton commerce avec cinq dinars. Peux-tu devoir la zakât un an après ?", choix: ["Non, il fallait vingt dinars au départ", "Non, jamais", "Seulement après deux ans", "Oui, si tu vends pour vingt dinars ou plus"], bonne: 3, explication: "« وَإِنْ كَانَتْ دُونَ نِصَابٍ إذَا بَاعَهُ بِنِصَابٍ مِنْ الْعَيْنِ فَأَكْثَرَ » (al-Kharashī)." },
+      { q: "Sur quelle somme donnes-tu alors ?", choix: ["Sur tout le prix de vente", "Sur le gain seulement", "Sur les cinq dinars de départ", "Sur la moitié"], bonne: 0, explication: "Le gain suit l'année de son capital : on compte le tout (zak-01-03-24)." },
+      { q: "À quoi se rapportent les mots « même s'il est peu », selon Bahrām ?", choix: ["Au nombre de clients", "À l'argent de départ", "Au prix de vente", "Au temps passé"], bonne: 1, explication: "« هَذَا رَاجِعٌ إلَى قَوْلِهِ \" أَوْ عَيْنًا \" » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu as acheté des jarres avec six dinars que tu avais déjà. Quinze mois plus tard, tu les vends dix-huit dinars. Tu n'as rien d'autre. Que dois-tu ?", choix: ["La zakât sur dix-huit", "La zakât sur douze", "Rien, le minimum n'est pas atteint", "La zakât sur six"], bonne: 2, explication: "Il faut que la vente atteigne vingt dinars : « حَيْثُ بَاعَهُ بِنِصَابٍ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "320" },
+    alertes: [
+      "Les exemples supposent que l'on n'a pas d'autre argent ; sinon, il peut s'ajouter au prix.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 473 (Shamela 21604, page 472) ; témoins : al-Kharashī et al-ʿAdawī (91/550) ; al-Mawwāq (21611/900) ; ʿUlaysh (21614/582)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-05",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 5,
+    titre: "Et si on la vend contre de l'or ou de l'argent",
+    titre_ar: "وَبِيعَ بِعَيْنٍ",
+    objectif: "Savoir quelle vente rend la zakât due sur la marchandise.",
+    matn: "وَبِيعَ بِعَيْنٍ",
+    regle_pratique: "La zakât sur ta marchandise n'est due que si tu en vends contre de l'or ou de l'argent. Si tu attends un bon prix, il faut avoir vendu pour le minimum, vingt dinars d'or ou deux cents dirhams d'argent, en une ou plusieurs fois. Si tu vends au fil des jours, une petite vente suffit. Un simple troc ne compte pas, sauf s'il sert à fuir la zakât.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Sans aucune vente contre de l'or ou de l'argent, rien n'est dû ; mais le troc fait pour fuir la zakât ne la supprime pas."
+    },
+    explication: "Dernière condition : une vente, et une vente en argent. Tant que l'étoffe dort sur l'étagère, son prix n'est qu'une idée. La vente le rend réel, dit al-Qarāfī. Les deux marchands n'ont pourtant pas la même règle. Le مُحْتَكِر (mouhtakir) attend un bon prix. Il paie sur ce qu'il a vendu, une fois le minimum atteint. Le مُدِير (moudîr) vend et rachète sans cesse. Chaque année, il estime tout son stock. Pour cela, il doit avoir touché un peu d'argent, نَاضّ (nâdd), au début, au milieu ou à la fin de l'année. S'il n'a rien touché, il n'estime rien. S'il vend enfin après la fin de l'année, il estime ce jour-là, et sa nouvelle année part de là. Celui qui ne fait que troquer ne doit rien. Mais il ne faut pas en faire une ruse.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana", avis: "Un seul dirham touché dans l'année suffit pour que le marchand qui vend au fil des jours estime son stock.", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb", avis: "Il l'estime même s'il n'a rien touché.", statut: "qawl" },
+      { auteur: "Ashhab", avis: "Il faut qu'il ait touché une somme qui atteint le minimum.", statut: "qawl" },
+      { auteur: "Saḥnūn", avis: "Pour payer, il vend de sa marchandise et donne de l'argent.", statut: "mashhur" },
+      { auteur: "Mālik, transmis par Ibn Nāfiʿ", avis: "Il peut aussi donner aux pauvres une marchandise de la même valeur.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « لَا إنْ لَمْ يُبَعْ أَوْ بِيعَ بِعَرْضٍ » (al-Dardīr) : rien n'est dû si l'on n'a pas vendu, ou si l'on a troqué.",
+    tarjih_hattab: "Il tient pour plus fort l'avis de Saḥnūn, donner de l'argent et non une marchandise : « وَلَكِنَّ الْمَقْصُودَ أَنَّ الثَّانِيَ هُوَ الرَّاجِحُ ». Il étend aussi aux deux marchands la règle sur le troc fait pour fuir la zakât.",
+    tanbihat: [
+      "Le marchand qui doit payer n'a pas à brader son stock le jour même : il vend comme on vend d'ordinaire. S'il néglige de vendre et que la marchandise périt, il doit quand même la zakât ; sans négligence, il ne la doit pas sur ce qui a péri (Ibn Rushd).",
+      "Celui qui attend un bon prix et donne la zakât avant de vendre n'est pas quitte, selon l'avis répandu (Ibn Bashīr).",
+      "Tu vends pour cent dinars, à crédit. Avant d'être payé, tu acceptes un habit à la place. Rien n'est dû avant de vendre l'habit : s'il se vend vingt dinars, tu donnes un demi-dinar (al-Mudawwana)."
+    ],
+    divergences: [
+      "Un dirham est-il le strict minimum ? Al-Dardīr et al-ʿAdawī le disent. Al-Dasūqī et ʿUlaysh jugent que ce n'est qu'un exemple : toute somme suffit, même plus petite."
+    ],
+    exemple: "Farid tient une boutique de tissus. Toute l'année, il a troqué ses étoffes contre du blé et de l'huile à revendre, sans penser à la zakât. Un seul client l'a payé, deux dirhams. Cela suffit : à la fin de l'année, il estime son stock, trouve quatre-vingts dinars, et donne deux dinars. S'il n'avait fait que des trocs, il n'aurait rien dû.",
+    erreurs_frequentes: [
+      "Échanger ses marchandises à la fin de l'année pour échapper à la zakât.",
+      "Attendre d'avoir vendu tout son stock, quand on tient boutique.",
+      "Donner des articles invendus à la place de l'argent."
+    ],
+    termes: [
+      { ar: "نَاضّ", translit: "nâdd", def: "Argent comptant : l'or ou l'argent que l'on touche en vendant sa marchandise." },
+      { ar: "مُحْتَكِر", translit: "mouhtakir", def: "Ici, commerçant qui garde sa marchandise en attendant que son prix monte." },
+      { ar: "مُدِير", translit: "moudîr", def: "Commerçant qui vend et rachète sans cesse, sans attendre que les prix montent." }
+    ],
+    quiz: [
+      { q: "Tu tiens boutique, et ton stock vaut cent dinars. Cette année, tu n'as touché que trois dirhams ; le reste, ce sont des trocs. Que fais-tu ?", choix: ["Rien, c'est trop peu", "Tu estimes ton stock et donnes la zakât", "Tu donnes la zakât sur trois dirhams", "Tu attends vingt dinars"], bonne: 1, explication: "« إذَا نَضَّ لَهُ شَيْءٌ مَا، وَلَوْ دِرْهَمٌ » (al-Ḥaṭṭāb)." },
+      { q: "Tu attends un bon prix. Tu as vendu pour douze dinars, et tu n'as rien d'autre. Que dois-tu ?", choix: ["La zakât sur douze", "La zakât sur tout le stock", "Une étoffe", "Rien, tant que tes ventes n'atteignent pas vingt"], bonne: 3, explication: "« لَكِنَّ الْمُحْتَكِرُ لَا بُدَّ أَنْ يَبِيعَ بِنِصَابٍ وَلَوْ فِي مَرَّاتٍ » (al-Dardīr)." },
+      { q: "Un marchand troque tout son stock pour ne pas donner la zakât. Que dit l'école ?", choix: ["C'est habile et permis", "Il est quitte s'il se repent", "On lui réclame la zakât", "Il donne la moitié"], bonne: 2, explication: "« فَلَا يَجُوزُ لَهُ ذَلِكَ بِاتِّفَاقِ الْمَذْهَبِ » (ar-Rajrājī, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu tiens boutique, et ton stock vaut quarante dinars à la fin de l'année. Tu as touché de l'argent, mais tout dépensé. Comment paies-tu ?", choix: ["Tu vends de quoi payer et tu donnes un dinar", "Tu donnes des étoffes invendues", "Tu ne paies rien", "Tu brades tout le jour même"], bonne: 0, explication: "« بَلْ يَبِيعُ عُرُوضَهُ وَيُخْرِجُ عَيْنًا » (Saḥnūn, par al-Ḥaṭṭāb). Un quarantième de quarante : un dinar." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "320-321" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « وَبَيْعٌ », « une vente » ; les autres textes, « وَبِيعَ », « elle a été vendue » (n° 1654).",
+      "« Mashhūr » pour l'avis de Saḥnūn vient d'adh-Dhakhīra, cité par al-Ḥaṭṭāb, et d'al-Dasūqī.",
+      "Texte : Mawāhib (569/870), citant la Mudawwana, porte « فَزَكَّى السِّنِينَ », « les années » ; al-Dasūqī (21604/473) porte « وَزَكَّى » seulement, mais « أَوْ طَرَأَ فِيهَا » au lieu de « أَوْ فِي طَرَفَيْهَا ». Chacun corrige l'autre (n° 1673).",
+      "Texte : ʿUlaysh (21614/582) porte « وَلَا إنْ لَمْ يُبَعْ بِعَرْضٍ », avec une négation de trop ; le sens est « ou si elle a été troquée », comme chez al-Dardīr (n° 1677).",
+      "Texte : al-Dardīr (21604/472) porte « وَالْمُدِيرُ لَا يَقُومُ » ; lire « لَا يُقَوِّمُ », « il n'estime pas » (n° 1678).",
+      "Les règles propres à chaque marchand sont expliquées dans les fiches suivantes (06 à 12).",
+      "Les textes parlent d'or et d'argent. Ils ne disent rien des billets ni des paiements d'aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 473–474 (Shamela 21604, pages 472–473) ; témoins : al-Kharashī et al-ʿAdawī (91/550) ; al-Mawwāq (21611/900–901) ; ʿUlaysh (21614/582)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-284 */
 ]);
