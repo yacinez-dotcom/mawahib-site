@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 1 — v1.0
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 1 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : début du faṣl zak-01-01 (la zakât du bétail).
    v1.0 : unité 256 — zak-01-01-01 à -07, les conditions, le début des chameaux (Mawāhib, t. 2, p. 255–258 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 430–433) (2026-12-24) ; n° 1513 à 1519 ; témoins : al-Kharashī et al-ʿAdawī (91/501–504),
-          al-Mawwāq (21611/808–813), ʿUlaysh (21614/525–528), at-Tawḍīḥ (14442/769–770). */
+          al-Mawwāq (21611/808–813), ʿUlaysh (21614/525–528), at-Tawḍīḥ (14442/769–770).
+   v1.1 : unité 257 — zak-01-01-07b à -12b, les chameaux à partir de vingt-cinq (Mawāhib, t. 2, p. 258–260 ;
+          al-Dardīr / al-Dasūqī, t. 1, p. 433–434) (2026-12-25) ; n° 1520 à 1525 ; témoins : al-Kharashī et al-ʿAdawī (91/504–505),
+          al-Mawwāq (21611/812–815), ʿUlaysh (21614/528–532), at-Tawḍīḥ (14442/770–774). */
 App.data.ajouterFiches([
   /* Unité 256 — zak-01-01-01 à -07 : les conditions, le début des chameaux */
   {
@@ -427,6 +430,411 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 433 (Shamela 21604, page 432) ; témoins : al-Kharashī et al-ʿAdawī (91/503–504) ; al-Mawwāq (21611/812–813) ; ʿUlaysh (21614/528)."
     ],
     verification: "verifie"
+  },
+  /* Unité 257 — zak-01-01-07b à -12b : les chameaux à partir de vingt-cinq */
+  {
+    id: "zak-01-01-07b",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 7,
+    titre: "À partir de vingt-cinq chameaux : une chamelle d'un an",
+    titre_ar: "إلَى خَمْسٍ وَعِشْرِينَ فَبِنْتُ مَخَاضٍ",
+    objectif: "Savoir ce que l'on donne de vingt-cinq à trente-cinq chameaux.",
+    matn: "إلَى خَمْسٍ وَعِشْرِينَ فَبِنْتُ مَخَاضٍ",
+    regle_pratique: "De vingt-cinq à trente-cinq chameaux, on ne donne plus de moutons : on donne une chamelle d'un an révolu, sans défaut.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Quatre moutons ne suffisent plus dès le vingt-cinquième chameau (al-Dardīr)."
+    },
+    explication: "Jusqu'à vingt-quatre chameaux, la zakât se payait en moutons. À vingt-cinq, tout change : on donne désormais un chameau. Lequel ? Une femelle d'un an révolu, que l'on appelle بِنْتُ مَخَاضٍ (bintou makhâd). Une seule suffit jusqu'à trente-cinq têtes. Elle doit être saine. Une bête qui a un défaut empêchant de la donner compte comme si elle n'existait pas. La fiche suivante dira quoi faire quand on n'en a pas.",
+    aqwal: [
+      { auteur: "At-Talqīn (par al-Mawwāq)", avis: "Après vingt-quatre chameaux, on ne doit plus de moutons ; la zakât se prend sur les chameaux eux-mêmes. À vingt-cinq, c'est une chamelle d'un an.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَإِذَا بَلَغَتْهَا » : « فَبِنْتُ مَخَاضٍ », « إنْ كَانَتْ سَلِيمَةً » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Avant un an, le petit s'appelle حُوَار (houwâr). Le collecteur ne le prend pas à la place, même avec une somme en plus ; si cela s'est fait, cela compte (al-Dasūqī).",
+      "Et si la chamelle d'un an est une bête de grand prix ? Al-Dasūqī laisse la question ouverte : on la prend, d'après la lettre de Khalīl ; ou l'on s'en tient au mâle de deux ans, car il est défendu de prendre aux gens leurs plus belles bêtes."
+    ],
+    divergences: [],
+    exemple: "L'an dernier, Brahim avait vingt-quatre chameaux : il a donné quatre moutons. Cette année, une naissance porte son troupeau à vingt-cinq. Il ne va plus au marché aux moutons : il choisit dans son troupeau une chamelle saine, qui a un an passé.",
+    erreurs_frequentes: [
+      "Continuer à compter un mouton pour cinq au-delà de vingt-quatre.",
+      "Donner une chamelle qui n'a pas encore un an."
+    ],
+    termes: [
+      { ar: "بِنْتُ مَخَاضٍ", translit: "bintou makhâd", def: "Chamelle qui a un an révolu et entre dans sa deuxième année." },
+      { ar: "حُوَار", translit: "houwâr", def: "Petit du chameau avant un an." },
+      { ar: "وَقَص", translit: "waqas", def: "Les bêtes en plus, entre deux paliers, pour lesquelles on ne donne rien." }
+    ],
+    quiz: [
+      { q: "Que donne-t-on pour vingt-cinq chameaux ?", choix: ["Cinq moutons", "Quatre moutons", "Une chamelle d'un an", "Une chamelle de trois ans"], bonne: 2, explication: "« إلَى خَمْسٍ وَعِشْرِينَ فَبِنْتُ مَخَاضٍ »." },
+      { q: "Et pour trente-quatre chameaux ?", choix: ["La même chose que pour vingt-cinq", "Deux chamelles d'un an", "Une chamelle et un mouton", "Sept moutons"], bonne: 0, explication: "« إلَى خَمْسٍ وَثَلَاثِينَ » (al-Dardīr)." },
+      { q: "Mise en situation : ta seule chamelle d'un an a un défaut qui empêche de la donner. Que vaut-elle ici ?", choix: ["Une moitié de zakât", "Une zakât entière", "Deux moutons", "Comme si tu n'en avais pas"], bonne: 3, explication: "« بِأَنْ لَمْ تَكُنْ أَصْلًا أَوْ كَانَتْ مَعِيبَةً » (al-Dardīr)." },
+      { q: "Peut-on donner un petit de six mois avec une somme d'argent ?", choix: ["Oui, c'est mieux", "Non, il n'a pas l'âge", "Oui, si l'on n'a pas de mouton", "Non, sauf s'il est mâle"], bonne: 1, explication: "« وَلَا يَأْخُذُهَا السَّاعِي عَنْ بِنْتِ الْمَخَاضِ مَعَ زِيَادَةِ ثَمَنٍ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "258" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Les textes parlent d'un collecteur envoyé pour la zakât. Ils ne disent pas ici ce que fait un éleveur quand aucun collecteur ne passe.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 433–434 (Shamela 21604, pages 432–433) ; témoins : al-Kharashī et al-ʿAdawī (91/504–505) ; al-Mawwāq (21611/812) ; ʿUlaysh (21614/528) ; at-Tawḍīḥ (14442/770, 772)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-08",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 8,
+    titre: "À défaut d'une chamelle d'un an sans défaut : un chameau de deux ans",
+    titre_ar: "فَإِنْ لَمْ تَكُنْ لَهُ سَلِيمَةً فَابْنُ لَبُونٍ",
+    objectif: "Savoir quoi donner quand on n'a pas de chamelle d'un an.",
+    matn: "فَإِنْ لَمْ تَكُنْ لَهُ سَلِيمَةً فَابْنُ لَبُونٍ",
+    regle_pratique: "Si l'on n'a pas de chamelle d'un an saine et entièrement à soi, on donne à la place un mâle de deux ans, si l'on en a un. Si l'on n'a ni l'un ni l'autre, on doit se procurer la chamelle.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Quand on a les deux, seule la chamelle d'un an est due (al-Ḥaṭṭāb)."
+    },
+    explication: "Il y a quatre cas. Tu as la chamelle d'un an : tu la donnes. Tu n'as que le mâle de deux ans, اِبْنُ لَبُونٍ (ibnou laboûn) : tu le donnes. Tu as les deux : c'est la chamelle, et le collecteur ne peut pas t'imposer le mâle. Tu n'as aucun des deux : tu dois trouver une chamelle. « Sans défaut », dit Khalīl. Al-Ḥaṭṭāb ajoute : et sans associé, car une bête que tu possèdes à moitié n'est pas à toi. Pourquoi accepter un mâle ? D'ordinaire, on demande une femelle. Le mâle de deux ans a un an de plus, et cela compense : il se défend des petits fauves, va seul à l'eau et broute les arbres. C'est le seul cas, pour les chameaux, où un mâle remplace une femelle.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, al-Mudawwana (dans Mawāhib)", avis: "Quand il n'y a ni l'un ni l'autre et que le propriétaire apporte un mâle, le collecteur le prend s'il y voit un avantage ; sinon, il réclame la chamelle.", statut: "rajih" },
+      { auteur: "Ibn al-Qāsim (par al-Lakhmī, dans Mawāhib)", avis: "Si le collecteur n'avait encore rien réclamé quand le mâle est apporté, il doit l'accepter.", statut: "qawl" },
+      { auteur: "Aṣbagh (d'après son principe, par al-Lakhmī, dans Mawāhib)", avis: "Il n'est pas obligé de l'accepter.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « ذَكَرٌ إنْ كَانَ عِنْدَهُ وَإِلَّا كُلِّفَ بِنْتَ مَخَاضٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Donner mieux est toujours possible : une femelle de deux ans à la place de celle d'un an. Le collecteur doit l'accepter (al-Mudawwana, dans Mawāhib ; avis retenu pour al-Dasūqī).",
+      "Le hadith dit « un ibn laboûn mâle ». Pourquoi ajouter « mâle » ? Pour montrer la raison de l'année en plus : elle compense le fait que ce n'est pas une femelle (adh-Dhakhīra, dans Mawāhib)."
+    ],
+    divergences: [
+      "Tu as les deux, et le collecteur et toi préférez le mâle : permis (Ibn al-Qāsim ; al-Lakhmī l'approuve), ou interdit (Ashhab)."
+    ],
+    exemple: "Zineb a vingt-sept chameaux. Elle n'a qu'une chamelle d'un an, et elle la partage avec sa sœur. Elle a aussi un jeune mâle de deux ans. Elle donne le mâle, et sa zakât est complète.",
+    erreurs_frequentes: [
+      "Donner le mâle de deux ans alors que l'on a une chamelle d'un an saine.",
+      "Donner un mâle d'un an : il ne remplace pas la femelle du même âge."
+    ],
+    termes: [
+      { ar: "بِنْتُ مَخَاضٍ", translit: "bintou makhâd", def: "Chamelle qui a un an révolu et entre dans sa deuxième année." },
+      { ar: "اِبْنُ لَبُونٍ", translit: "ibnou laboûn", def: "Chameau mâle qui a deux ans révolus et entre dans sa troisième année." },
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." }
+    ],
+    quiz: [
+      { q: "Tu as une chamelle d'un an et un mâle de deux ans. Que donnes-tu ?", choix: ["La chamelle d'un an", "Le mâle, il est plus grand", "Les deux", "Celui que tu préfères"], bonne: 0, explication: "« إذَا وُجِدَا مَعًا تَعَيَّنَتْ بِنْتُ الْمَخَاضِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu n'as ni chamelle d'un an, ni mâle de deux ans. Que dois-tu faire ?", choix: ["Donner cinq moutons", "Attendre l'année suivante", "Donner un mâle d'un an", "Te procurer une chamelle d'un an"], bonne: 3, explication: "« وَإِلَّا كُلِّفَ بِنْتَ مَخَاضٍ » (al-Dardīr)." },
+      { q: "Pourquoi le mâle de deux ans peut-il remplacer la femelle d'un an ?", choix: ["Il coûte toujours moins cher", "Son âge et sa force compensent", "Il mange moins", "Il est plus rare"], bonne: 1, explication: "« ابْنَ اللَّبُونِ يَمْتَنِعُ مِنْ صِغَارِ السِّبَاعِ وَيَرِدُ الْمَاءَ وَيَرْعَى الشَّجَرَ » (al-Dasūqī)." },
+      { q: "Tu possèdes la moitié d'une chamelle d'un an. Suffit-elle ?", choix: ["Oui, la moitié suffit", "Oui, si l'autre est d'accord", "Non, elle doit être toute à toi", "Non, sauf avec un mouton"], bonne: 2, explication: "« سَلِيمَةً مِنْ عَيْبٍ يَمْنَعُ الْإِجْزَاءَ وَمَنْ شِرْكٍ فِيهَا » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "258-259" },
+    alertes: [
+      "Al-ʿAdawī (91/504) signale que les deux premiers avis prêtés à Ibn al-Qāsim ne s'accordent pas : le premier, dans la Mudawwana, est le plus fort.",
+      "Texte : Mawāhib (569/809) cite at-Tawḍīḥ avec « فَأَجَازَهُ ابْنُ الْقَاسِمِ فِي الْمَوَّازِيَّةِ » ; at-Tawḍīḥ (14442/772) porte « في المدونة », comme Ibn ʿArafa cité à la suite. Corrigé (n° 1520).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 433 (Shamela 21604, page 432) ; témoins : al-Kharashī et al-ʿAdawī (91/504) ; al-Mawwāq (21611/813–814) ; ʿUlaysh (21614/528) ; at-Tawḍīḥ (14442/772–773)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-09",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 9,
+    titre: "À partir de trente-six : une chamelle de deux ans",
+    titre_ar: "وَفِي سِتٍّ وَثَلَاثِينَ بِنْتُ لَبُونٍ",
+    objectif: "Savoir ce que l'on donne de trente-six à quarante-cinq chameaux.",
+    matn: "وَفِي سِتٍّ وَثَلَاثِينَ بِنْتُ لَبُونٍ",
+    regle_pratique: "De trente-six à quarante-cinq chameaux, on donne une chamelle de deux ans révolus ; un mâle de trois ans ne la remplace pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'on donne un mâle à la place, l'obligation n'est pas acquittée, même si l'on n'a pas de chamelle de cet âge (al-Dasūqī)."
+    },
+    explication: "À trente-six têtes, on monte d'un an : la bête due est une بِنْتُ لَبُونٍ (bintou laboûn), une chamelle de deux ans. Peut-on la remplacer par un mâle plus âgé, comme à la fiche précédente ? Non. Al-Dasūqī explique la différence. Le mâle de deux ans sait faire des choses que la petite chamelle d'un an ne sait pas faire. Mais un mâle de trois ans ne sait rien faire de plus qu'une chamelle de deux ans. Rien ne compense donc le fait que ce soit un mâle. En revanche, donner une chamelle plus âgée est accepté : on a donné ce qui était dû, et davantage.",
+    aqwal: [
+      { auteur: "At-Talqīn (par al-Mawwāq)", avis: "À trente-six, une chamelle de deux ans.", statut: "non_precise" },
+      { auteur: "Adh-Dhakhīra (dans Mawāhib)", avis: "Une bête d'un âge supérieur, donnée de bon cœur, est acceptée ; tous sont d'accord.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَلَا يُجْزِئُ عَنْهَا حِقٌّ إلَى خَمْسٍ وَأَرْبَعِينَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un mâle de deux ans ne remplace pas non plus une chamelle de deux ans : à âge égal, le mâle n'est jamais accepté à la place de la femelle (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Khadija compte quarante chameaux. Elle n'a pas de chamelle de deux ans, mais un beau mâle de trois ans et une chamelle de trois ans. Le mâle ne convient pas. Elle peut acheter une chamelle de deux ans, ou donner celle de trois ans si elle le veut bien.",
+    erreurs_frequentes: [
+      "Étendre à toutes les tranches la règle du mâle de la fiche 08.",
+      "Donner deux chamelles d'un an à la place d'une de deux ans, en pensant bien faire."
+    ],
+    termes: [
+      { ar: "بِنْتُ لَبُونٍ", translit: "bintou laboûn", def: "Chamelle qui a deux ans révolus et entre dans sa troisième année." },
+      { ar: "حِقّ", translit: "hiqq", def: "Chameau mâle qui a trois ans révolus." },
+      { ar: "اِبْنُ لَبُونٍ", translit: "ibnou laboûn", def: "Chameau mâle qui a deux ans révolus et entre dans sa troisième année." }
+    ],
+    quiz: [
+      { q: "Combien de chameaux faut-il pour devoir une chamelle de deux ans ?", choix: ["De vingt-cinq à trente-cinq", "De trente-six à quarante-cinq", "De quarante-six à soixante", "De dix à vingt"], bonne: 1, explication: "« وَفِي سِتٍّ وَثَلَاثِينَ بِنْتُ لَبُونٍ », jusqu'à quarante-cinq (al-Dardīr)." },
+      { q: "Mise en situation : tu dois une chamelle de deux ans ; tu n'as qu'un mâle de trois ans. Le donnes-tu ?", choix: ["Oui, il est plus âgé", "Oui, avec un mouton en plus", "Non, il ne la remplace pas", "Oui, si le collecteur est pressé"], bonne: 2, explication: "« وَلَا يُجْزِئُ عَنْهَا حِقٌّ » (al-Dardīr)." },
+      { q: "Tu veux donner une chamelle de trois ans à la place. Est-ce accepté ?", choix: ["Oui, c'est mieux que ce qui est dû", "Non, il faut l'âge exact", "Oui, mais on te rend de l'argent", "Non, sauf si elle est maigre"], bonne: 0, explication: "« وَأَمَّا أَخْذُ الْحِقَّةِ عَنْ بِنْتِ اللَّبُونِ فَتُجْزِئُ » (al-Dasūqī)." },
+      { q: "Pourquoi le mâle est-il refusé ici, et accepté à la fiche 08 ?", choix: ["Ici, il est trop lourd", "Ici, il est trop cher", "Ici, le troupeau est trop petit", "Ici, rien ne compense"], bonne: 3, explication: "« فَلَيْسَ فِيهِ مَا يُعَادِلُ فَضِيلَةَ الْأُنُوثَةِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "259" },
+    alertes: [
+      "L'erreur « deux chamelles d'un an » est un exemple de notre part, sur le modèle de ce que dit adh-Dhakhīra pour la tranche suivante : deux bêtes plus jeunes ne remplacent pas celle qui est due.",
+      "Texte : Mawāhib (569/809) porte « وَوُجِدَ حِقٌّ لَمْ يُؤْخَذْ ابْنُ اللَّبُونِ عَنْ بِنْتِ الْمَخَاضِ » ; il manque une liaison. D'après al-Dasūqī : le mâle de trois ans n'est pas pris, à la différence de l'ibn laboûn pour la chamelle d'un an (n° 1521).",
+      "Texte : Mawāhib (569/809) porte ensuite « لَا يُؤْخَذُ عَنْهَا إنْ لَمْ تُوجَدْ عِنْدَهُ حِقَّةٌ » ; or la même page dit que la « حِقَّة » est acceptée. Corrigé d'après al-Dardīr : « حِقٌّ » (n° 1522).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 433–434 (Shamela 21604, pages 432–433) ; témoins : al-Kharashī et al-ʿAdawī (91/504) ; al-Mawwāq (21611/814) ; ʿUlaysh (21614/529) ; at-Tawḍīḥ (14442/770, 774)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-09b",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 9,
+    titre: "De quarante-six à cent vingt chameaux : ce que l'on donne à chaque palier",
+    titre_ar: "وَسِتٍّ وَأَرْبَعِينَ حِقَّةٌ وَإِحْدَى وَسِتِّينَ جَذَعَةٌ وَسِتٍّ وَسَبْعِينَ بِنْتَا لَبُونٍ وَإِحْدَى وَتِسْعِينَ حِقَّتَانِ",
+    objectif: "Connaître les paliers de quarante-six à cent vingt chameaux.",
+    matn: "وَسِتٍّ وَأَرْبَعِينَ حِقَّةٌ وَإِحْدَى وَسِتِّينَ جَذَعَةٌ وَسِتٍّ وَسَبْعِينَ بِنْتَا لَبُونٍ وَإِحْدَى وَتِسْعِينَ حِقَّتَانِ",
+    regle_pratique: "De 46 à 60 chameaux : une chamelle de trois ans. De 61 à 75 : une de quatre ans. De 76 à 90 : deux de deux ans. De 91 à 120 : deux de trois ans.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Donner deux chamelles de deux ans quand on en doit une de trois ans ne suffit pas (adh-Dhakhīra, dans Mawāhib)."
+    },
+    explication: "Le principe reste le même : plus le troupeau grandit, plus la bête due est âgée. De quarante-six à soixante, c'est une حِقَّة (hiqqa), de trois ans. De soixante et un à soixante-quinze, une جَذَعَة (jadhaʿa), de quatre ans. C'est l'âge le plus élevé que la zakât demande. Ensuite, on n'augmente plus l'âge, mais le nombre : deux chamelles de deux ans, puis deux de trois ans. Ces nombres viennent du Prophète ﷺ. At-Tawḍīḥ le dit sans détour : il n'y a rien à expliquer, on suit.",
+    aqwal: [
+      { auteur: "At-Talqīn (par al-Mawwāq)", avis: "Les mêmes paliers ; la chamelle de quatre ans est « le dernier âge dû dans la zakât ».", statut: "non_precise" },
+      { auteur: "Ash-Shāfiʿī (cité dans Mawāhib)", avis: "Deux chamelles de deux ans peuvent remplacer une de trois ans.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : al-Dardīr donne les mêmes bornes, « إلَى سِتِّينَ », « إلَى خَمْسٍ وَسَبْعِينَ », « إلَى تِسْعِينَ », « إلَى مِائَةٍ وَعِشْرِينَ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Peut-on donner une bête moins âgée avec de l'argent, ou une plus âgée en se faisant rendre la différence ? Non ; mais si cela s'est fait, cela compte, selon l'avis le plus répandu (al-Ḥaṭṭāb).",
+      "De même, on ne paie pas cette zakât en argent ; si on l'a fait, elle compte, selon l'avis le plus répandu (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Compenser une différence d'âge en argent (at-Tawḍīḥ) : interdit (avis le plus répandu), permis, ou déconseillé. Une fois fait, cela compte pour Ibn al-Qāsim, Ashhab et Saḥnūn."
+    ],
+    exemple: "Omar élève des chameaux avec ses frères. À cinquante têtes, ils ont donné une chamelle de trois ans. Dix ans plus tard, ils en ont quatre-vingts : ils en donnent deux, mais de deux ans seulement.",
+    erreurs_frequentes: [
+      "Croire que chaque chameau en plus change la zakât : seuls les paliers comptent.",
+      "Remplacer une chamelle de trois ans par deux de deux ans."
+    ],
+    termes: [
+      { ar: "حِقَّة", translit: "hiqqa", def: "Chamelle qui a trois ans révolus et entre dans sa quatrième année." },
+      { ar: "جَذَعَةُ الْإِبِلِ", translit: "jadhaʿatou l-ibil", def: "Chamelle qui a quatre ans révolus et entre dans sa cinquième année." },
+      { ar: "بِنْتُ لَبُونٍ", translit: "bintou laboûn", def: "Chamelle qui a deux ans révolus et entre dans sa troisième année." }
+    ],
+    quiz: [
+      { q: "Quelle est la bête la plus âgée que la zakât demande ?", choix: ["Une chamelle de dix ans", "Une chamelle de deux ans", "Une chamelle de quatre ans", "Un mâle de cinq ans"], bonne: 2, explication: "« وَهِيَ آخِرُ سِنٍّ يَجِبُ فِي الزَّكَاةِ » (at-Talqīn, par al-Mawwāq)." },
+      { q: "Mise en situation : tu possèdes cent chameaux depuis un an. Que donnes-tu ?", choix: ["Quatre chamelles de deux ans", "Deux chamelles de trois ans", "Une chamelle de quatre ans", "Vingt moutons"], bonne: 1, explication: "« وَإِحْدَى وَتِسْعِينَ حِقَّتَانِ », jusqu'à cent vingt." },
+      { q: "Que donne-t-on pour soixante-dix chameaux ?", choix: ["Deux chamelles de deux ans", "Une chamelle de trois ans", "Deux chamelles d'un an", "Une chamelle de quatre ans"], bonne: 3, explication: "« وَإِحْدَى وَسِتِّينَ جَذَعَةٌ », jusqu'à soixante-quinze." },
+      { q: "Tu dois une chamelle de trois ans. Peux-tu en donner deux de deux ans ?", choix: ["Non, cela ne suffit pas", "Oui, deux valent mieux qu'une", "Oui, si elles sont grasses", "Non, il en faudrait trois"], bonne: 0, explication: "« وَلَوْ وَجَبَتْ حِقَّةٌ فَدَفَعَ بِنْتَيْ لَبُونٍ لَمْ تَجُزْ » (adh-Dhakhīra, dans Mawāhib)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "259" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Les textes parlent d'un collecteur envoyé pour la zakât. Ils ne disent pas ici ce que fait un éleveur quand aucun collecteur ne passe.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 434 (Shamela 21604, page 433) ; témoins : al-Kharashī et al-ʿAdawī (91/504) ; al-Mawwāq (21611/814) ; ʿUlaysh (21614/529) ; at-Tawḍīḥ (14442/770, 774)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-10",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 10,
+    titre: "De cent vingt et un à cent vingt-neuf : le collecteur choisit entre deux solutions",
+    titre_ar: "وَمِائَةٍ وَإِحْدَى وَعِشْرِينَ إلَى تِسْعٍ وَعِشْرِينَ حِقَّتَانِ أَوْ ثَلَاثُ بَنَاتِ لَبُونٍ الْخِيَارُ لِلسَّاعِي",
+    objectif: "Savoir ce que l'on donne de cent vingt et un à cent vingt-neuf chameaux.",
+    matn: "وَمِائَةٍ وَإِحْدَى وَعِشْرِينَ إلَى تِسْعٍ وَعِشْرِينَ حِقَّتَانِ أَوْ ثَلَاثُ بَنَاتِ لَبُونٍ الْخِيَارُ لِلسَّاعِي",
+    regle_pratique: "De 121 à 129 chameaux, on donne soit deux chamelles de trois ans, soit trois de deux ans : c'est le collecteur qui choisit.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Ce que le collecteur a choisi suffit. Le propriétaire n'a rien à ajouter, même s'il jugeait l'autre solution meilleure (Sanad, dans Mawāhib)."
+    },
+    explication: "À cent vingt chameaux, tous sont d'accord : deux chamelles de trois ans. À cent trente aussi : une de trois ans et deux de deux ans. Entre les deux, on hésite. Le Prophète ﷺ a dit qu'au-delà de cent vingt, on compte une chamelle de deux ans par quarantaine et une de trois ans par cinquantaine. « Au-delà », est-ce une seule bête de plus, ou une dizaine de plus ? Dans cent vingt et un, il y a deux fois cinquante, mais aussi trois fois quarante. Les deux lectures se tiennent. Mālik laisse donc le collecteur choisir. Comment choisit-il ? Il prend ce qui est le plus utile aux pauvres, dit Ibn al-Qaṣṣār. Al-Ḥaṭṭāb retient cette explication.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Le collecteur choisit entre deux chamelles de trois ans et trois de deux ans.", statut: "mashhur" },
+      { auteur: "Ibn al-Qāsim (par al-Dasūqī)", avis: "Ce sont trois chamelles de deux ans, sans choix.", statut: "qawl" },
+      { auteur: "Avis rapporté sans attribution (par at-Tawḍīḥ)", avis: "Ce sont deux chamelles de trois ans.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « الْخِيَارُ لِلسَّاعِي », « إنْ وُجِدَا أَوْ فُقِدَا » (al-Dardīr).",
+    tarjih_hattab: "Le collecteur choisit ce qui est le plus utile aux pauvres (Ibn al-Qaṣṣār), et non selon l'avis juridique qu'il suit (Ibn al-Kātib) : « وَالظَّاهِرُ هُوَ الثَّانِي ».",
+    tanbihat: [
+      "Il faut une bête entière de plus que cent vingt. Posséder une part d'un chameau supplémentaire ne change rien (al-Ḥaṭṭāb).",
+      "Un commentateur de Khalīl a écrit qu'à cent trente, on donne trois chamelles de deux ans : al-Ḥaṭṭāb y voit une distraction. C'est une de trois ans et deux de deux ans."
+    ],
+    divergences: [
+      "De 121 à 129 : le choix au collecteur (Mālik), trois chamelles de deux ans (Ibn al-Qāsim), ou deux de trois ans (at-Tawḍīḥ)."
+    ],
+    exemple: "La famille Ould Ahmed possède cent vingt-cinq chameaux. Dans le troupeau, il y a des chamelles de deux ans et de trois ans. Le collecteur sait que les familles pauvres du village ont besoin de bêtes à élever : il en prend trois de deux ans.",
+    erreurs_frequentes: [
+      "Croire que c'est au propriétaire de choisir.",
+      "Ajouter une bête, par scrupule, parce que l'on aurait préféré l'autre solution."
+    ],
+    termes: [
+      { ar: "حِقَّة", translit: "hiqqa", def: "Chamelle qui a trois ans révolus et entre dans sa quatrième année." },
+      { ar: "بِنْتُ لَبُونٍ", translit: "bintou laboûn", def: "Chamelle qui a deux ans révolus et entre dans sa troisième année." },
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." }
+    ],
+    quiz: [
+      { q: "Qui choisit, de 121 à 129 chameaux ?", choix: ["Le propriétaire", "Les pauvres du village", "Le sort", "Le collecteur"], bonne: 3, explication: "« الْخِيَارُ لِلسَّاعِي »." },
+      { q: "Entre quelles solutions ?", choix: ["Deux de trois ans ou trois de deux ans", "Deux de deux ans ou une de quatre ans", "Vingt-quatre moutons ou un chameau", "Une de trois ans ou deux d'un an"], bonne: 0, explication: "« حِقَّتَانِ أَوْ ثَلَاثُ بَنَاتِ لَبُونٍ »." },
+      { q: "Mise en situation : le collecteur a pris deux chamelles de trois ans. Tu penses que trois de deux ans auraient mieux valu. Que fais-tu ?", choix: ["Tu ajoutes une chamelle", "Tu reprends les deux bêtes", "Rien, ta zakât est complète", "Tu donnes de l'argent en plus"], bonne: 2, explication: "« أَجْزَأَهُ مَا أَخَذَ السَّاعِي » (Sanad, dans Mawāhib)." },
+      { q: "Pourquoi les savants ont-ils hésité sur ce nombre ?", choix: ["Le hadith ne parle pas des chameaux", "« Au-delà » peut vouloir dire une bête ou dix", "Personne n'avait autant de bêtes", "Le prix changeait chaque année"], bonne: 1, explication: "« هل يحمل على زيادة العشرات » ou « على مطلق الزيادة » (at-Tawḍīḥ)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "259-260" },
+    alertes: [
+      "Les textes parlent d'un collecteur envoyé pour la zakât. Ils ne disent pas ici qui choisit quand aucun collecteur ne passe.",
+      "Le « ص » de Mawāhib porte « إلَى تِسْعٍ » et « وَالْخِيَارُ » ; le texte du plan suit al-Dardīr et ʿUlaysh.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 434 (Shamela 21604, page 433) ; témoins : al-Kharashī et al-ʿAdawī (91/504) ; al-Mawwāq (21611/814–815) ; ʿUlaysh (21614/529–531) ; at-Tawḍīḥ (14442/770)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-11",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 11,
+    titre: "Si le troupeau n'offre que l'une des deux, c'est elle que l'on prend",
+    titre_ar: "وَتَعَيَّنَ أَحَدُهُمَا مُنْفَرِدًا",
+    objectif: "Savoir quand le collecteur n'a plus le choix.",
+    matn: "وَتَعَيَّنَ أَحَدُهُمَا مُنْفَرِدًا",
+    regle_pratique: "Le collecteur ne choisit que si le troupeau a les deux solutions, ou aucune. S'il n'en a qu'une, il prend celle-là et ne peut pas exiger l'autre.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Une bête qui a un défaut compte comme absente. Une bête de grand prix aussi, sauf si le propriétaire accepte de la donner (Sanad, dans Mawāhib)."
+    },
+    explication: "Reprenons les cent vingt-cinq chameaux. Le collecteur peut prendre deux chamelles de trois ans ou trois de deux ans. Mais ton troupeau n'a que deux chamelles de trois ans, et aucune de deux ans. Peut-il exiger les autres ? Non, répond Mālik : il prend ce qu'il trouve. Al-Dardīr en donne la raison en un mot : c'est une facilité pour les éleveurs. Et si les deux existent, mais que l'une des solutions repose sur une bête malade ? On fait comme si elle n'existait pas : l'autre s'impose.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Si l'un des deux âges se trouve dans le troupeau, le collecteur ne peut rien prendre d'autre.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par at-Tawḍīḥ)", avis: "Le collecteur garde le choix dans tous les cas. Khalīl juge le contraire plus juste.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « إنْ وُجِدَ » : « مُنْفَرِدًا », « لِلرِّفْقِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Si le troupeau n'a aucune des deux solutions, le propriétaire se procure les bêtes. S'il en apporte une, le collecteur garde-t-il le choix ? Oui pour Aṣbagh, non pour Ibn al-Qāsim (al-Māzarī, dans Mawāhib).",
+      "La même règle vaut pour deux cents chameaux, où deux solutions sont aussi possibles (al-Ḥaṭṭāb) : voir la fiche 12."
+    ],
+    divergences: [
+      "Une seule des deux solutions dans le troupeau : elle s'impose (Mālik, Ibn ʿAbdoūs, avis retenu), ou le choix demeure (Ibn al-Mawwāz)."
+    ],
+    exemple: "Le collecteur visite un troupeau de cent vingt-deux chameaux. Il aurait voulu trois chamelles de deux ans. Il n'y en a que deux, et les chamelles de trois ans sont nombreuses. Il en prend deux de trois ans et s'en va : il n'envoie pas le propriétaire en acheter une autre.",
+    erreurs_frequentes: [
+      "Obliger un éleveur à acheter des bêtes qu'il n'a pas, alors qu'il a l'autre solution.",
+      "Prendre de force la plus belle bête du troupeau."
+    ],
+    termes: [
+      { ar: "كَرَائِمُ الْأَمْوَالِ", translit: "karâ'imou l-amwâl", def: "Les bêtes de grand prix, que l'on ne prend pas au propriétaire sans son accord." },
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." }
+    ],
+    quiz: [
+      { q: "Le troupeau n'a que l'une des deux solutions. Que fait le collecteur ?", choix: ["Il prend celle-là", "Il exige l'autre", "Il renonce à la zakât", "Il prend de l'argent"], bonne: 0, explication: "« وَتَعَيَّنَ أَحَدُهُمَا مُنْفَرِدًا »." },
+      { q: "Quelle est la raison donnée par al-Dardīr ?", choix: ["Punir le collecteur", "Gagner du temps", "Faciliter les choses à l'éleveur", "Garder les belles bêtes pour l'imam"], bonne: 2, explication: "« لِلرِّفْقِ » (al-Dardīr), « بِأَرْبَابِ الْمَوَاشِي » (al-Dasūqī)." },
+      { q: "Mise en situation : parmi les bêtes de l'une des solutions, une est malade. Que devient cette solution ?", choix: ["Elle reste possible", "Elle compte comme absente", "Elle devient obligatoire", "Elle vaut la moitié"], bonne: 1, explication: "« وَكَانَ أَحَدُهُمَا مَعِيبًا كَانَ كَالْعَدَمِ » (Sanad, dans Mawāhib)." },
+      { q: "Peut-on prendre à un éleveur ses bêtes de grand prix ?", choix: ["Oui, toujours", "Oui, si les pauvres sont nombreux", "Jamais, même s'il l'accepte", "Seulement s'il l'accepte"], bonne: 3, explication: "« إلَّا أَنْ يَشَاءَ رَبُّ الْمَالِ دَفْعَ الْكَرَائِمِ » (Sanad, dans Mawāhib)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "260" },
+    alertes: [
+      "Les textes parlent d'un collecteur envoyé pour la zakât. Ils ne disent pas ici qui choisit quand aucun collecteur ne passe.",
+      "Dans l'exemple, il manque une seule chamelle de deux ans : la solution n'est pas complète. C'est notre application de la règle.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 434 (Shamela 21604, page 433) ; témoins : al-Kharashī et al-ʿAdawī (91/504–505) ; al-Mawwāq (21611/815) ; ʿUlaysh (21614/529) ; at-Tawḍīḥ (14442/771)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-12",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 12,
+    titre: "Au-delà, le calcul change à chaque dizaine",
+    titre_ar: "ثُمَّ فِي كُلِّ عَشْرٍ يَتَغَيَّرُ الْوَاجِبُ فِي كُلِّ أَرْبَعِينَ بِنْتُ لَبُونٍ وَفِي كُلِّ خَمْسِينَ حِقَّةٌ",
+    objectif: "Calculer la zakât à partir de cent trente chameaux.",
+    matn: "ثُمَّ فِي كُلِّ عَشْرٍ يَتَغَيَّرُ الْوَاجِبُ فِي كُلِّ أَرْبَعِينَ بِنْتُ لَبُونٍ وَفِي كُلِّ خَمْسِينَ حِقَّةٌ",
+    regle_pratique: "À partir de 130 chameaux, on compte par dizaines : on partage le troupeau en groupes de quarante et de cinquante, et l'on donne une chamelle de deux ans par quarantaine et une de trois ans par cinquantaine.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Les bêtes au-dessus de la dizaine ne comptent pas : 137 chameaux se calculent comme 130."
+    },
+    explication: "Prenons 130 : c'est 40 + 40 + 50. On donne donc deux chamelles de deux ans et une de trois ans. Pour 140 : 40 + 50 + 50, soit une de deux ans et deux de trois ans. Pour 150 : trois fois 50. Pour 160 : quatre fois 40. Pour 170 : 40 + 40 + 40 + 50. Pour 180 : 40 + 40 + 50 + 50. Pour 190 : 40 + 50 + 50 + 50. À 200, deux partages tombent juste : cinq fois 40, ou quatre fois 50. Le collecteur choisit alors, comme à la fiche 10. Al-Ḥaṭṭāb rapporte d'Ibn ʿArafa une méthode pour les grands nombres. On divise par 40 : le résultat donne le nombre de bêtes. S'il reste une dizaine, on remplace une chamelle de deux ans par une de trois ans ; s'il en reste deux, on en remplace deux ; trois, on en remplace trois.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "À 130 : une chamelle de trois ans et deux de deux ans ; personne ne dit le contraire. À 200 : le collecteur choisit.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Au-delà, seules les dizaines comptent : à chaque dizaine, on remplace une chamelle de deux ans par une de trois ans ; quand toutes ont trois ans, on revient à des chamelles de deux ans, avec une de plus.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَفِي مِائَةٍ وَثَلَاثِينَ حِقَّةٌ وَبِنْتَا لَبُونٍ », et de même jusqu'à 210 (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour les grands nombres, plusieurs partages sont possibles. Pour 350 : sept chamelles de trois ans, ou trois de trois ans et cinq de deux ans (al-Ḥaṭṭāb).",
+      "À partir de quatre cents, le collecteur peut mêler les deux âges ou n'en prendre qu'un (adh-Dhakhīra, dans Mawāhib)."
+    ],
+    divergences: [
+      "À deux cents chameaux, qui choisit ? Le collecteur (avis le plus répandu), le propriétaire (ʿAbd al-Wahhāb), ou l'un ou l'autre selon ce que contient le troupeau (Mālik, al-Mawwāziyya), d'après at-Tawḍīḥ."
+    ],
+    exemple: "Une coopérative possède 214 chameaux. On retient 210. 210, c'est 40 × 4 + 50. Elle donne quatre chamelles de deux ans et une de trois ans. Les quatre bêtes en plus ne changent rien.",
+    erreurs_frequentes: [
+      "Compter bête par bête au lieu de compter par dizaines.",
+      "Laisser une dizaine de côté : à partir de 130, chaque dizaine doit entrer dans un groupe de quarante ou de cinquante."
+    ],
+    termes: [
+      { ar: "بِنْتُ لَبُونٍ", translit: "bintou laboûn", def: "Chamelle qui a deux ans révolus et entre dans sa troisième année." },
+      { ar: "حِقَّة", translit: "hiqqa", def: "Chamelle qui a trois ans révolus et entre dans sa quatrième année." },
+      { ar: "وَقَص", translit: "waqas", def: "Les bêtes en plus, entre deux paliers, pour lesquelles on ne donne rien." }
+    ],
+    quiz: [
+      { q: "Que donne-t-on pour 150 chameaux ?", choix: ["Trois chamelles de deux ans", "Trois chamelles de trois ans", "Quatre chamelles de deux ans", "Une chamelle de quatre ans"], bonne: 1, explication: "150 = 50 × 3 : « فَفِيهَا ثَلَاثُ حِقَاقٍ » (al-Dardīr)." },
+      { q: "Mise en situation : tu as 163 chameaux. Que donnes-tu ?", choix: ["Trois chamelles de trois ans", "Quatre chamelles de deux ans et trois moutons", "Cinq chamelles de deux ans", "Quatre chamelles de deux ans"], bonne: 3, explication: "On retient 160 = 40 × 4 : « وَفِي مِائَةٍ وَسِتِّينَ أَرْبَعُ بَنَاتِ لَبُونٍ » (al-Dardīr)." },
+      { q: "Pour 200 chameaux, combien de partages tombent juste ?", choix: ["Deux : cinq fois 40, quatre fois 50", "Un seul : quatre fois 50", "Aucun", "Quatre, au choix du propriétaire"], bonne: 0, explication: "« أَرْبَعِ حِقَاقٍ أَوْ خَمْسِ بَنَاتِ لَبُونٍ » (al-Dardīr)." },
+      { q: "Que compte-t-on pour une cinquantaine ?", choix: ["Une chamelle de deux ans", "Une chamelle d'un an", "Une chamelle de trois ans", "Un mâle de trois ans"], bonne: 2, explication: "« وَفِي كُلِّ خَمْسِينَ حِقَّةٌ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "260" },
+    alertes: [
+      "Texte : Mawāhib (569/810) et al-Dasūqī (21604/433) portent « وَإِنْ كَانَ أَرْبَعِينَ فَأَبْدِلْ ثِنْتَيْنِ » ; entre « un quart » et « trois quarts », il faut lire « رُبُعَيْنِ », deux quarts. ʿUlaysh dit la même chose autrement : « وَإِنْ كَانَ اثْنَيْنِ » (n° 1523).",
+      "Texte : Mawāhib (569/810) porte « لِثَلَاثِمِائَةٍ وَخَمْسِينَ » ; lecture proposée d'après le sens : « كَثَلَاثِمِائَةٍ وَخَمْسِينَ », « comme 350 » (n° 1524).",
+      "Tous les calculs de la fiche ont été refaits par programme, de 130 à 400.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 434 (Shamela 21604, page 433) ; témoins : al-Kharashī et al-ʿAdawī (91/504–505) ; al-Mawwāq (21611/815) ; ʿUlaysh (21614/529–531) ; at-Tawḍīḥ (14442/770–772)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-01-12b",
+    kitab: "zak", bab: "01", fasl: "01", ordre: 12,
+    titre: "L'âge des chamelles : un, deux, trois et quatre ans révolus",
+    titre_ar: "وَبِنْتُ الْمَخَاضِ الْمُوَفِّيَةُ سَنَةً ثُمَّ كَذَلِكَ",
+    objectif: "Reconnaître l'âge des chamelles que l'on donne.",
+    matn: "وَبِنْتُ الْمَخَاضِ الْمُوَفِّيَةُ سَنَةً ثُمَّ كَذَلِكَ",
+    regle_pratique: "L'âge se compte en années révolues : un an pour la bint makhâd, deux pour la bint laboûn, trois pour la hiqqa, quatre pour la jadhaʿa.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Une bête qui n'a pas terminé l'année demandée n'a pas l'âge : le collecteur ne la prend pas (al-Dasūqī)."
+    },
+    explication: "Les noms des chamelles racontent leur vie. Une chamelle porte son petit un an, puis l'élève un an. Quand le petit a un an, sa mère est de nouveau pleine : on l'appelle « fille de celle qui porte », بِنْتُ مَخَاضٍ. À deux ans, sa mère a eu un autre petit et a du lait : « fille de celle qui a du lait », بِنْتُ لَبُونٍ. À trois ans, elle a droit, حَقّ, à porter : elle peut recevoir le mâle, et l'on peut charger son dos. C'est la حِقَّة. À quatre ans, elle perd ses dents de lait : c'est la جَذَعَة. Chaque fois, l'année doit être finie. Une chamelle de deux ans et trois mois est une bint laboûn ; une chamelle d'un an et onze mois ne l'est pas encore.",
+    aqwal: [
+      { auteur: "At-Tanbīhāt (par at-Tawḍīḥ)", avis: "La bint makhâd a terminé sa première année ; sa mère est pleine, ou en âge de l'être.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr et d'autres (par al-Mawwāq)", avis: "Le petit s'appelle ḥuwār la première année, puis ibn makhâd la deuxième, et ibn laboûn la troisième.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَبِنْتُ اللَّبُونِ مَا أَوْفَتْ سَنَتَيْنِ », « وَالْحِقَّةُ مَا أَوْفَتْ ثَلَاثَ سِنِينَ », « وَالْجَذَعَةُ مَا أَوْفَتْ أَرْبَعَةً » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le nom dépend de l'âge, non de l'état réel de la mère : la petite garde son nom même si sa mère n'est pas pleine (al-Dardīr, at-Tawḍīḥ).",
+      "Le mot jadhaʿa change de sens selon l'animal : pour les moutons, c'est une bête d'un an (fiche 17)."
+    ],
+    divergences: [],
+    exemple: "Le vieux Salem ouvre son carnet de naissances. Une chamelle née il y a deux ans et deux mois : bint laboûn. Une autre, née il y a trois ans moins une semaine : bint laboûn encore. Dans huit jours, ce sera une hiqqa.",
+    erreurs_frequentes: [
+      "Compter l'année en cours comme une année finie.",
+      "Confondre la jadhaʿa des chameaux, quatre ans, avec celle des moutons, un an."
+    ],
+    termes: [
+      { ar: "بِنْتُ مَخَاضٍ", translit: "bintou makhâd", def: "Chamelle qui a un an révolu et entre dans sa deuxième année." },
+      { ar: "بِنْتُ لَبُونٍ", translit: "bintou laboûn", def: "Chamelle qui a deux ans révolus et entre dans sa troisième année." },
+      { ar: "حِقَّة", translit: "hiqqa", def: "Chamelle qui a trois ans révolus et entre dans sa quatrième année." },
+      { ar: "جَذَعَةُ الْإِبِلِ", translit: "jadhaʿatou l-ibil", def: "Chamelle qui a quatre ans révolus et entre dans sa cinquième année." }
+    ],
+    quiz: [
+      { q: "Quel âge a une hiqqa ?", choix: ["Trois ans commencés", "Quatre ans révolus", "Un an révolu", "Trois ans révolus"], bonne: 3, explication: "« وَالْحِقَّةُ مَا أَوْفَتْ ثَلَاثَ سِنِينَ » (al-Dardīr)." },
+      { q: "D'où vient le nom « bint laboûn » ?", choix: ["Elle donne déjà du lait", "Sa mère a de nouveau du lait", "Elle est de couleur blanche", "Elle boit encore du lait"], bonne: 1, explication: "« لِأَنَّ أُمَّهَا صَارَتْ لَبُونًا أَيْ ذَاتَ لَبَنٍ » (al-Dardīr)." },
+      { q: "Mise en situation : tu dois une bint laboûn. Ta chamelle a un an et dix mois. Convient-elle ?", choix: ["Oui, elle est presque à l'âge", "Oui, elle est même trop âgée", "Non, il lui manque deux mois", "Non, il faut un mâle"], bonne: 2, explication: "Il faut deux ans révolus : « مَا أَوْفَتْ سَنَتَيْنِ » (al-Dardīr)." },
+      { q: "Dans quel ordre d'âge croissant les range-t-on ?", choix: ["Makhâd, laboûn, hiqqa, jadhaʿa", "Laboûn, makhâd, jadhaʿa, hiqqa", "Hiqqa, jadhaʿa, makhâd, laboûn", "Jadhaʿa, hiqqa, laboûn, makhâd"], bonne: 0, explication: "Un, deux, trois et quatre ans (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "260" },
+    alertes: [
+      "Ce segment est absent du « ص » de Mawāhib : la fiche repose sur al-Dardīr et les témoins. La page indiquée est celle où il se placerait.",
+      "Texte : une note de l'édition du Mukhtaṣar seul (11355/75) donne quatre ans à la ḥiqqa et cinq à la jadhaʿa. Corrigé d'après al-Dardīr, al-Kharashī et ʿUlaysh : trois et quatre ans révolus (n° 1525).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 434 (Shamela 21604, page 433) ; témoins : al-Kharashī et al-ʿAdawī (91/505) ; al-Mawwāq (21611/815) ; ʿUlaysh (21614/531–532) ; at-Tawḍīḥ (14442/771)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-256 */
+  /* FIN-UNITE-257 */
 ]);
