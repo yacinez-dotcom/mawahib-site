@@ -1,7 +1,7 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 5 — v1.3
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 5 — v1.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : suite du faṣl zak-01-03 (l'or et l'argent).
+   Cette partie : suite et fin du faṣl zak-01-03 (l'or et l'argent) et sa synthèse.
    v1.0 : unité 274 — zak-01-03-13 à -18, l'argent hérité ou légué, les dettes, le poids et la valeur, les bijoux (Mawāhib, t. 2,
           p. 297–300 ; al-Dardīr / al-Dasūqī, t. 1, p. 458–460) (2026-12-25) ; n° 1625 et 1626 ; témoins : al-Kharashī et al-ʿAdawī
           (91/535–536), al-Mawwāq (21611/869–873), ʿUlaysh (21614/566–568), at-Tawḍīḥ (14442/723), Ibn ʿArafa (16968/408–409).
@@ -13,7 +13,10 @@
           (91/537–540), al-Mawwāq (21611/875–878), ʿUlaysh (21614/569–571).
    v1.3 : unité 277 — zak-01-03-30 à -34, deux sommes devenues trop petites, puis ce que rapportent les marchandises (Mawāhib,
           t. 2, p. 304–309 ; al-Dardīr / al-Dasūqī, t. 1, p. 464–465) (2026-12-25) ; n° 1632 à 1634 ; témoins : al-Kharashī et
-          al-ʿAdawī (91/540–542), al-Mawwāq (21611/880–884), ʿUlaysh (21614/571–574). */
+          al-ʿAdawī (91/540–542), al-Mawwāq (21611/880–884), ʿUlaysh (21614/571–574).
+   v1.4 : unité 278 — zak-01-03-35 à -37 et zak-01-03-syn, la laine, la récolte cultivée pour le commerce (Mawāhib, t. 2,
+          p. 309–310 ; al-Dardīr / al-Dasūqī, t. 1, p. 465–466) (2026-12-25) ; n° 1635 ; témoins : al-Kharashī et al-ʿAdawī
+          (91/542–543), al-Mawwāq (21611/884–885), ʿUlaysh (21614/573–575). */
 App.data.ajouterFiches([
   /* Unité 274 — zak-01-03-13 à -18 : l'argent hérité ou légué, les dettes, le poids et la valeur, les bijoux */
   {
@@ -1520,6 +1523,256 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 465 (Shamela 21604, page 464) ; témoins : al-Kharashī et al-ʿAdawī (91/542) ; al-Mawwāq (21611/884) ; ʿUlaysh (21614/573–574)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-277 */
+  /* Unité 278 — zak-01-03-35 à -37 : la laine, et la récolte cultivée pour le commerce ; synthèse du faṣl zak-01-03 */
+  {
+    id: "zak-01-03-35",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 35,
+    titre: "Et sauf la laine déjà bonne à tondre le jour de l'achat",
+    titre_ar: "وَالصُّوفَ التَّامَّ",
+    objectif: "Savoir compter l'année pour la laine de moutons achetés pour être revendus.",
+    matn: "وَالصُّوفَ التَّامَّ",
+    regle_pratique: "Tu achètes des moutons pour les revendre, et leur laine est déjà bonne à tondre. Si tu la vends, son prix suit l'année de ton capital. Si la laine a poussé après l'achat, son prix commence une nouvelle année.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "En principe, la laine est un revenu des moutons, comme le lait (fiche 32). Mais regarde le jour de l'achat. Si la toison est déjà complète, tu as payé pour elle : le vendeur a demandé plus cher à cause d'elle. Tu as donc acheté deux marchandises, les bêtes et leur laine. Revendre la laine, c'est faire du commerce, et son prix suit l'année du capital. C'est le raisonnement que Khalīl tenait aussi pour les fruits fécondés (fiche 34). Là, ses commentateurs l'ont corrigé. Ici, ils l'approuvent, car l'avis vient d'Ibn al-Qāsim lui-même. Et si la laine était encore courte le jour de l'achat ? Elle a poussé chez toi : c'est un vrai revenu, avec sa propre année.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (al-Lakhmī, dans Mawāhib)", avis: "La laine complète le jour de l'achat est une marchandise achetée : son prix suit l'année du capital.", statut: "qawl" },
+      { auteur: "Ashhab (al-Lakhmī, dans Mawāhib)", avis: "C'est un revenu : une nouvelle année commence.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بِخِلَافِ ثَمَنِ التَّامِّ فَإِنَّهُ يُزَكَّى لِحَوْلِ الثَّمَنِ الَّذِي اشْتَرَى بِهِ الْأَصْلَ عَلَى الْمُعْتَمَدِ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La laine a poussé chez toi, et tu la vends avec les moutons, sans l'avoir tondue : on discute si elle compte à part, comme pour les fruits (al-Ḥaṭṭāb, d'après al-Lakhmī)."
+    ],
+    divergences: [],
+    exemple: "L'année de Moussa finit en mouharram. En chaʿban, il achète trente moutons à revendre, avec leur toison entière. Il les tond et vend la laine vingt et un dinars. En mouharram, il donne la zakât sur cet argent, sans attendre chaʿban.",
+    erreurs_frequentes: [
+      "Appliquer la règle à une laine qui a poussé après l'achat.",
+      "Croire que la laine et les fruits fécondés suivent la même règle."
+    ],
+    termes: [
+      { ar: "صُوف", translit: "soûf", def: "Laine (du mouton)." }
+    ],
+    quiz: [
+      { q: "Pourquoi la laine déjà complète suit-elle l'année du capital ?", choix: ["Elle est plus chaude", "Elle a été achetée avec les moutons, et payée", "Elle se vend mieux", "Elle est toujours soumise à la zakât"], bonne: 1, explication: "« لِأَنَّهُ مُشْتَرًى يُزَادُ فِي الثَّمَنِ لِأَجْلِهِ » (al-Lakhmī, dans Mawāhib)." },
+      { q: "Qui y voit pourtant un simple revenu ?", choix: ["Ashhab", "Ibn al-Qāsim", "Al-Lakhmī", "Khalīl"], bonne: 0, explication: "« وَعِنْدَ أَشْهَبَ: إنَّهُ غَلَّةٌ » (al-Lakhmī, dans Mawāhib)." },
+      { q: "La laine était courte le jour de l'achat. Six mois après, tu la tonds et la vends. Quelle règle suit son prix ?", choix: ["L'année du capital", "Aucune zakât, jamais", "On donne un dixième", "Une nouvelle année commence"], bonne: 3, explication: "« وَتَمَّ عِنْدَهُ فَإِنْ جَزَّهُ وَبَاعَهُ فَهُوَ غَلَّةٌ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu élèves des moutons pour toi, sans les revendre. Tu vends leur laine. Quand commence l'année de cet argent ?", choix: ["Le jour où tu as acheté les moutons", "Le premier mouharram", "Le jour où tu le reçois", "Jamais"], bonne: 2, explication: "Ces moutons ne sont pas une marchandise : c'est un revenu, comme en fiche 32." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "309" },
+    alertes: [
+      "La fiche parle du prix de la laine, non de la zakât du troupeau lui-même (faṣl 01).",
+      "Le « ص » de Mawāhib porte « وَالصُّوفُ التَّامُّ » (n° 1617).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 465 (Shamela 21604, page 464) ; témoins : al-Kharashī et al-ʿAdawī (91/542) ; al-Mawwāq (21611/884–885) ; ʿUlaysh (21614/573–574)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-35b",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 35,
+    titre: "Une terre louée et semée pour le commerce : le prix de la récolte suit l'année du capital",
+    titre_ar: "وَإِنْ اكْتَرَى وَزَرَعَ لِلتِّجَارَةِ زَكَّى",
+    objectif: "Savoir compter l'année pour une récolte cultivée dans un but de commerce.",
+    matn: "وَإِنْ اكْتَرَى وَزَرَعَ لِلتِّجَارَةِ زَكَّى",
+    regle_pratique: "Tu loues une terre pour faire du commerce, et tu la cultives pour vendre. Si la récolte n'est pas elle-même soumise à la zakât, son prix suit l'année de l'argent que tu as engagé.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "On retrouve l'idée de la fiche 24b : louer un bien exprès pour en tirer un gain, c'est du commerce. Celui qui loue un champ ne veut pas le champ, il veut ce qui en sort. La récolte est donc son gain. Son prix suit l'année de l'argent de départ. Quelle date, au juste ? Le jour où tu as donné la zakât de cet argent, si tu l'as déjà fait ; sinon, le jour où tu l'as eu (al-Dasūqī). Et si tu as acheté la terre au lieu de la louer ? Tout change. On achète une terre pour gagner sur la terre elle-même. Ce qui y pousse n'est qu'un revenu, avec une nouvelle année (al-ʿAdawī). Cette fiche suppose une récolte trop petite, ou d'une espèce non soumise à la zakât. L'autre cas est en fiche 37.",
+    aqwal: [
+      { auteur: "Khalīl dans at-Tawḍīḥ, et Ibn ʿAbd as-Salām (dans Mawāhib)", avis: "La règle vaut pour une terre louée, et non pour une terre achetée, contrairement à ce qu'écrit Ibn al-Ḥājib.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : le prix se compte « لِحَوْلِ الْأَصْلِ الَّذِي اكْتَرَى بِهِ الْأَرْضَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Mughīra : on construit une maison et on la vend un an après. Terrain acheté et maison bâtie pour le commerce : on donne la zakât sur tout le prix. Terrain que l'on gardait pour soi : seulement sur la part du prix qui revient au bâtiment, si elle atteint le minimum (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Hakim donne sa zakât chaque année en mouharram. En safar, il loue un terrain et y plante des tomates à vendre. En chaʿban, il les vend vingt-six dinars. Les tomates ne sont pas soumises à la zakât. En mouharram, il donne sur les vingt-six dinars : un quarantième, soit un peu plus d'un demi-dinar.",
+    erreurs_frequentes: [
+      "Étendre la règle à une terre dont on est propriétaire.",
+      "Compter une nouvelle année à partir de la vente de la récolte."
+    ],
+    termes: [
+      { ar: "كِرَاء", translit: "kirâ'", def: "Location : laisser l'usage d'une chose contre un prix." },
+      { ar: "زَرْع", translit: "zarʿ", def: "Culture : plante semée (céréales et autres)." }
+    ],
+    quiz: [
+      { q: "Tu loues un champ pour le commerce et tu vends des salades. Quelle année suit leur prix ?", choix: ["Celle qui commence à la vente", "Celle qui commence à la récolte", "Aucune", "Celle de l'argent engagé"], bonne: 3, explication: "« فَثَمَنُ مَا حَصَلَ مِنْ غَلَّتِهَا مِنْ قَبِيلِ الرِّبْحِ » (al-Dasūqī)." },
+      { q: "Et si tu avais acheté le champ pour le revendre ?", choix: ["Même règle", "Aucune zakât", "Une nouvelle année commence pour le prix de la récolte", "On donne aussitôt"], bonne: 2, explication: "« فَيَسْتَقْبِلُ بِثَمَنِ ذَلِكَ حَوْلًا مِنْ يَوْمِ الْقَبْضِ » (al-Kharashī)." },
+      { q: "Pourquoi cette différence entre louer et acheter ?", choix: ["Celui qui loue vise ce que la terre produit", "Louer coûte moins cher", "Acheter est interdit", "La terre louée est plus fertile"], bonne: 0, explication: "« بِخِلَافِ مَا اكْتَرَى لِلتِّجَارَةِ فَإِنَّ الْغَرَضَ مَا نَشَأَ عَنْهُ » (al-ʿAdawī)." },
+      { q: "Mise en situation : tu loues une serre et tu y cultives des fleurs à vendre. L'année de ton argent finit en rajab. Tu vends tout en joumada, pour trente dinars. Quand donnes-tu la zakât dessus ?", choix: ["En joumada suivant", "En rajab, le mois d'après", "Tout de suite", "Jamais, ce sont des fleurs"], bonne: 1, explication: "« وَلَا يَسْتَقْبِلُ بِهِ حَوْلًا مِنْ يَوْمِ الْبَيْعِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "309-310" },
+    alertes: [
+      "Les tomates, les salades et les fleurs sont des exemples de notre part.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 465–466 (Shamela 21604, pages 464–465) ; témoins : al-Kharashī et al-ʿAdawī (91/542–543) ; al-Mawwāq (21611/885) ; ʿUlaysh (21614/574)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-35c",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 35,
+    titre: "Faut-il que la semence aussi soit destinée au commerce ? Les savants hésitent",
+    titre_ar: "وَهَلْ يُشْتَرَطُ كَوْنُ الْبَذْرِ لَهَا تَرَدُّدٌ",
+    objectif: "Connaître une question ouverte : d'où vient la semence ?",
+    matn: "وَهَلْ يُشْتَرَطُ كَوْنُ الْبَذْرِ لَهَا تَرَدُّدٌ",
+    regle_pratique: "Tu loues et cultives pour le commerce, avec une semence achetée elle aussi pour le commerce : le prix de la récolte suit l'année de ton capital. Si la semence vient de tes provisions, les savants sont partagés.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le champ est loué pour le commerce, la culture vise la vente. Mais le blé que tu as semé, tu l'as pris dans le sac de la cuisine. Tout le projet est-il encore commercial ? La Mudawwana parle d'un homme qui loue une terre et achète du grain pour le semer. Deux groupes l'ont lue autrement. Pour les premiers, ces trois choses doivent viser le commerce : la terre, la culture et le grain. Avec le blé de ta cuisine, tu comptes donc une nouvelle année. Pour Abū ʿImrān, le grain semé ne compte pas : il disparaît dans la terre. Seules comptent la location et la culture. Aucun des commentateurs lus ne tranche.",
+    aqwal: [
+      { auteur: "Ibn Yūnus, Ibn Shablūn et la plupart des savants de Kairouan", avis: "La semence doit être destinée au commerce ; sinon, une nouvelle année commence.", statut: "qawl" },
+      { auteur: "Abū ʿImrān", avis: "Ce n'est pas nécessaire : le prix suit l'année du capital.", statut: "qawl" },
+      { auteur: "Al-Bājī (Ibn ʿArafa, par al-Mawwāq)", avis: "Terre, culture et grain pour le commerce : tous y voient un gain. Les trois pour soi : tous y voient de l'argent nouveau. Dans les cas mêlés : six avis.", statut: "non_precise" }
+    ],
+    muatamad: "Non tranché dans les passages d'al-Dardīr et d'al-Dasūqī : ils donnent les deux lectures et disent seulement « وَالْأَوْلَى تَأْوِيلَانِ » (al-Dardīr) : Khalīl aurait dû parler de « deux lectures » de la Mudawwana.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "An-Nukat (par al-Mawwāq) soutient la condition : ce que l'on gardait pour soi ne devient pas une marchandise par la seule intention."
+    ],
+    exemple: "Younes loue un champ pour le commerce. Il sème des lentilles prises dans ses réserves, en récolte trois wasq et les vend vingt-deux dinars. Selon Ibn Yūnus, il compte une année à partir de la vente. Selon Abū ʿImrān, il donne la zakât à sa date habituelle. Pour choisir, il interroge une personne de science.",
+    erreurs_frequentes: [
+      "Présenter l'un des deux avis comme le seul de l'école.",
+      "Prendre le mot de Khalīl, « hésitation », pour un doute sur la règle de la fiche 35b."
+    ],
+    termes: [
+      { ar: "بَذْر", translit: "badhr", def: "Semence : les grains mis de côté pour être semés." },
+      { ar: "تَرَدُّد", translit: "taraddoud", def: "Hésitation, perplexité. Chez Khalīl : hésitation des savants tardifs, sur la transmission des anciens ou faute de texte des anciens." }
+    ],
+    quiz: [
+      { q: "Terre, culture et semence visent toutes le commerce. Que disent les savants ?", choix: ["Ils sont en désaccord", "Une nouvelle année commence", "Tous y voient un gain, à l'année du capital", "Rien n'est dû"], bonne: 2, explication: "« رِبْحٌ وَلِقِنْيَةٍ فِي الثَّلَاثَةِ فَائِدَةٌ. الْبَاجِيُّ: اتِّفَاقًا فِيهِمَا » (al-Mawwāq)." },
+      { q: "Pourquoi la semence ne compte-t-elle pas, selon Abū ʿImrān ?", choix: ["Elle est trop petite", "Elle coûte peu", "Elle est donnée", "Elle disparaît dans la terre"], bonne: 3, explication: "« لِأَنَّ بَذْرَ الزَّرْعِ مُسْتَهْلَكٌ فَلَا يُلْتَفَتُ لَهُ » (al-Dasūqī)." },
+      { q: "Quel texte les deux groupes ont-ils lu différemment ?", choix: ["Un verset du Coran", "La Mudawwana", "Le Muwaṭṭaʾ", "Mawāhib al-Jalīl"], bonne: 1, explication: "« وَالتَّأْوِيلَانِ لِلَفْظِ الْمُدَوَّنَةِ عَلَى الصَّوَابِ » (al-Dasūqī)." },
+      { q: "Mise en situation : tu cultives un champ loué pour le commerce, avec des graines de ta cuisine. Que peux-tu dire de la règle ?", choix: ["Les savants sont partagés", "Une nouvelle année, sans aucun doute", "L'année du capital, sans aucun doute", "La récolte est interdite"], bonne: 0, explication: "Deux lectures existent, et al-Dardīr ne choisit pas : « أَوْ لَا يُشْتَرَطُ (تَرَدُّدٌ) »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "309-310" },
+    alertes: [
+      "Segment absent du « ص » de Mawāhib, et non commenté par al-Ḥaṭṭāb : la fiche suit al-Dardīr et les témoins ; la référence est celle des segments voisins.",
+      "Le muʿtamad n'est pas tranché dans les textes lus.",
+      "Texte : al-Dardīr (21604/465) porte « لِقُوَّتِهِ », « pour sa force », et ʿUlaysh (21614/574) « مِنْ قَوْلِهِ », « de sa parole » ; lire « قُوتِهِ », « sa nourriture », comme al-Dasūqī et al-Kharashī (91/543) (n° 1635).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 466 (Shamela 21604, page 465) ; témoins : al-Kharashī et al-ʿAdawī (91/543) ; al-Mawwāq (21611/885) ; ʿUlaysh (21614/574)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-36",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 36,
+    titre: "Mais non si ni la location ni la culture ne visaient le commerce",
+    titre_ar: "لَا إنْ لَمْ يَكُنْ أَحَدُهُمَا لِلتِّجَارَةِ",
+    objectif: "Savoir quand le prix d'une récolte commence une nouvelle année.",
+    matn: "لَا إنْ لَمْ يَكُنْ أَحَدُهُمَا لِلتِّجَارَةِ",
+    regle_pratique: "Tu loues une terre et tu la cultives. Si l'une de ces deux choses, la location ou la culture, ne visait pas le commerce, le prix de la récolte commence une nouvelle année le jour où tu le reçois.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû avant la fin de cette année."
+    },
+    explication: "La fiche 35b demandait deux intentions : louer pour le commerce, et cultiver pour le commerce. Que se passe-t-il s'il en manque une ? Tu as loué un jardin pour nourrir ta famille, et finalement tu vends les légumes. Il manque l'intention de départ : ce n'est pas un gain de commerce. La phrase de Khalīl peut tromper. À la lire vite, il faudrait que les deux intentions manquent. Al-Ḥaṭṭāb trouve la phrase embarrassante, car elle contredirait celle d'avant. Al-Dardīr le dit clairement : la vérité est qu'une seule intention manquante suffit. Et si tu n'avais pensé à rien de précis ? C'est comme si c'était pour toi (al-Dasūqī).",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Terre louée pour sa nourriture, puis cultivée pour le commerce : le prix de la récolte est de l'argent nouveau.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, contre le sens apparent de Khalīl : « إذَا كَانَا أَوْ أَحَدُهُمَا لِلْقِنْيَةِ اسْتَقْبَلَ » (al-Dardīr).",
+    tarjih_hattab: "Il aurait préféré que Khalīl écrive « s'ils ne sont pas tous deux pour le commerce » : « لَا إنْ لَمْ يَكُونَا لِلتِّجَارَةِ لَكَانَ أَحْسَنَ ».",
+    tanbihat: [
+      "Terre et grain pour le commerce, mais culture pour soi : Ibn ʿArafa n'a pas trouvé de texte sur ce cas ; la logique de l'école y voit de l'argent nouveau (cité par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Al-ʿAdawī, le maître d'al-Dasūqī, défend la phrase de Khalīl : elle peut se comprendre « si les deux ne sont pas réunies », ce qui donne la bonne règle."
+    ],
+    exemple: "Zineb loue un potager pour les repas de sa famille. L'été est généreux. Elle vend ses courgettes au marché et reçoit vingt et un dinars, le 12 chawwal. Elle ne donne rien à la date de son commerce. Si elle les a encore le 12 chawwal suivant, elle donne la zakât dessus.",
+    erreurs_frequentes: [
+      "Croire qu'il faut que les deux intentions manquent.",
+      "Croire que vendre la récolte suffit à en faire un gain de commerce."
+    ],
+    termes: [
+      { ar: "قِنْيَة", translit: "qinya", def: "Ce que l'on garde pour son usage, sans vouloir le revendre." }
+    ],
+    quiz: [
+      { q: "Tu loues un champ pour te nourrir, puis tu décides de cultiver pour vendre. Quelle règle suit le prix ?", choix: ["L'année du capital", "Rien n'est jamais dû", "On donne un dixième du prix", "Une nouvelle année commence"], bonne: 3, explication: "« فَإِنَّ ثَمَنَهُ فَائِدَةٌ يَسْتَقْبِلُ بِهِ حَوْلًا مِنْ يَوْمِ بَاعَهُ » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "Combien d'intentions de commerce faut-il pour que le prix suive l'année du capital ?", choix: ["Les deux : location et culture", "Une seule", "Aucune", "Trois, dans tous les cas, sans discussion"], bonne: 0, explication: "« بِشَرْطِ أَنْ يَكُونَ الِاكْتِرَاءُ لِلتِّجَارَةِ وَالزِّرَاعَةُ لِلتِّجَارَةِ » (al-Ḥaṭṭāb)." },
+      { q: "Tu n'avais aucune intention précise. Que fait-on ?", choix: ["Comme pour un commerce", "On tire au sort", "Comme pour un usage personnel", "On donne la moitié"], bonne: 2, explication: "« وَلَيْسَ كَذَلِكَ بَلْ كَالْقِنْيَةِ كَمَا فِي التَّوْضِيحِ » (al-Dasūqī)." },
+      { q: "Mise en situation : tu loues un terrain pour y jouer avec tes enfants. Tu y sèmes ensuite des melons, que tu vends vingt-trois dinars. Que fais-tu ?", choix: ["Tu donnes à la date de ton commerce", "Tu comptes une année à partir de la vente payée", "Tu donnes aussitôt", "Tu ne dois jamais rien"], bonne: 1, explication: "La location ne visait pas le commerce : une nouvelle année commence." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "310" },
+    alertes: [
+      "La règle pratique suit le muʿtamad, et non le sens apparent du matn ; le titre, lui, suit la lettre de Khalīl.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 466 (Shamela 21604, page 465) ; témoins : al-Kharashī et al-ʿAdawī (91/543) ; al-Mawwāq (21611/885) ; ʿUlaysh (21614/574–575)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-37",
+    kitab: "zak", bab: "01", fasl: "03", ordre: 37,
+    titre: "La récolte est elle-même soumise à la zakât : on la donne, puis on la donne sur le prix une année après",
+    titre_ar: "وَإِنْ وَجَبَتْ زَكَاةٌ فِي عَيْنِهَا زَكَّى ثُمَّ زَكَّى الثَّمَنَ لِحَوْلِ التَّزْكِيَةِ",
+    objectif: "Savoir quand donner la zakât sur le prix d'une récolte qui a déjà payé la sienne.",
+    matn: "وَإِنْ وَجَبَتْ زَكَاةٌ فِي عَيْنِهَا زَكَّى ثُمَّ زَكَّى الثَّمَنَ لِحَوْلِ التَّزْكِيَةِ",
+    regle_pratique: "Tu as loué et cultivé pour le commerce, et ta récolte est elle-même soumise à la zakât. Tu en donnes d'abord le dixième ou le vingtième. Puis, un an après ce jour, tu donnes un quarantième sur le prix de vente.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Une même récolte peut croiser deux zakâts. D'abord celle des récoltes : tu as plus de cinq wasq de blé, tu donnes ta part le jour de la moisson. Ensuite celle de l'argent : tu vends le blé, et tu as des dinars. Faut-il donner à nouveau tout de suite, parce que ton année de commerce se termine le mois prochain ? Non. La récolte vient de payer. On remet le compteur à zéro le jour où tu as donné sa zakât, et l'on attend un an. Tu vends avant la fin de cette année ? Tu attends son terme. Tu vends après ? Tu donnes sur le prix aussitôt (al-Mudawwana). Attention : cette règle vaut pour la terre louée et cultivée pour le commerce. Pour les fruits d'arbres achetés, on compte à partir de la réception du prix (fiches 33b et 34).",
+    aqwal: [
+      { auteur: "Al-Mudawwana (dans Mawāhib et chez al-Mawwāq)", avis: "On donne la zakât de la récolte le jour de la moisson, puis celle du prix, un an après ce jour.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, pour la terre louée et cultivée pour le commerce : « أَيْ لِحَوْلٍ مِنْ يَوْمِ زَكَّى عَيْنَهَا » (al-Dardīr).",
+    tarjih_hattab: "Il limite la phrase de Khalīl à ce cas : « هَذَا خَاصٌّ بِمَسْأَلَةِ الْمُكْتَرَى لِلتِّجَارَةِ وَلَا يَرْجِعُ لِجَمِيعِ مَا تَقَدَّمَ ».",
+    tanbihat: [
+      "Le commerçant qui vend au fil des jours et qui a aussi de l'argent en caisse n'attend pas la vente : un an après la zakât de la récolte, il évalue le grain qui reste (al-Mudawwana, dans Mawāhib)."
+    ],
+    divergences: [
+      "Al-Kharashī applique aussi la règle aux fruits déjà fécondés le jour de l'achat des arbres. Al-Dardīr et ʿUlaysh, non : pour eux, on compte à partir de la réception du prix."
+    ],
+    exemple: "Nadir loue une terre et y sème du blé pour le vendre. Il moissonne quatre cents sâʿ, arrosés par la pluie. Le 10 joumada, il en donne quarante. En rajab, il vend le reste trente dinars. L'année de son commerce finit en ramadan, mais il ne donne rien ce mois-là sur ces trente dinars. Il attend le 10 joumada suivant et donne trois quarts de dinar.",
+    erreurs_frequentes: [
+      "Donner deux zakâts à quelques semaines d'écart, sur la récolte puis sur son prix.",
+      "Croire que la zakât de la récolte dispense pour toujours celle de l'argent."
+    ],
+    termes: [
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." }
+    ],
+    quiz: [
+      { q: "Ta récolte a payé sa zakât le 1er rajab. Quand donnes-tu celle de son prix ?", choix: ["Le 1er rajab suivant", "Le jour de la vente", "À la date habituelle de ton commerce", "Jamais"], bonne: 0, explication: "« (زَكَّى الثَّمَنَ لِ) تَمَامِ (حَوْلِ التَّزْكِيَةِ) » (ʿUlaysh)." },
+      { q: "Tu gardes ton grain et ne le vends que quatorze mois après. Que fais-tu ?", choix: ["Tu attends encore un an", "Tu donnes un dixième", "Tu donnes la zakât du prix aussitôt", "Tu ne dois rien"], bonne: 2, explication: "« فَإِذَا بَاعَهُ بَعْدَ الْحَوْلِ مِنْ يَوْمِ أَدَّى زَكَاتَهُ زَكَّى الثَّمَنَ مَكَانَهُ » (al-Mudawwana, par al-Mawwāq)." },
+      { q: "À quel cas al-Ḥaṭṭāb limite-t-il cette règle ?", choix: ["Aux fruits d'arbres achetés", "À la terre louée pour le commerce", "Aux loyers", "À la laine"], bonne: 1, explication: "« هَذَا خَاصٌّ بِمَسْأَلَةِ الْمُكْتَرَى لِلتِّجَارَةِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu loues un champ pour le commerce et récoltes huit cents sâʿ d'orge, sans arroser. Que fais-tu en premier ?", choix: ["Tu vends tout, puis tu donnes sur le prix", "Tu attends un an", "Tu donnes un quarantième de l'orge", "Tu donnes quatre-vingts sâʿ d'orge"], bonne: 3, explication: "« بِأَنْ يُخْرِجَ الْعُشْرَ أَوْ نِصْفَهُ » (al-Dardīr) : ici le dixième, la pluie ayant arrosé le champ." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "310" },
+    alertes: [
+      "Al-Ḥaṭṭāb explique cette règle en détail plus haut, p. 306–308, et y cite la Mudawwana.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 466 (Shamela 21604, page 465) ; témoins : al-Kharashī et al-ʿAdawī (91/543) ; al-Mawwāq (21611/885) ; ʿUlaysh (21614/575)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-03-syn",
+    type: "synthese",
+    kitab: "zak", bab: "01", fasl: "03",
+    titre: "La zakât de l'or, de l'argent et de ce qu'ils rapportent",
+    quiz: [
+      { q: "À partir de quel poids d'or la zakât est-elle due ?", choix: ["Dix dinars", "Vingt dinars", "Quarante dinars", "Deux cents dinars"], bonne: 1, explication: "Voir la fiche 01 ; pour l'argent, deux cents dirhams." },
+      { q: "Mise en situation : tu as trente dinars d'or et une dette de vingt-cinq. Tu n'as rien d'autre. Que dois-tu ?", choix: ["La zakât sur trente", "La zakât sur cinq", "La zakât sur vingt-cinq", "Rien"], bonne: 3, explication: "Voir la fiche 15b : il te resterait cinq dinars, moins que le minimum." },
+      { q: "Quelle part donne-t-on ?", choix: ["Un quarantième", "Un vingtième", "Un dixième", "Un cinquième"], bonne: 0, explication: "Voir la fiche 01c." },
+      { q: "Mise en situation : une femme porte un collier et garde trois bracelets « pour les mauvais jours ». Sur quoi doit-elle la zakât ?", choix: ["Sur tout", "Sur rien", "Sur les bracelets, avec son autre or, si le minimum est atteint", "Sur le collier seulement"], bonne: 2, explication: "Voir les fiches 16 et 20b." },
+      { q: "Tu fais un gain en vendant une marchandise. Quelle année suit-il ?", choix: ["Une nouvelle année", "Celle du client", "Aucune", "Celle de l'argent que tu avais au départ"], bonne: 3, explication: "Voir la fiche 24 ; pour un capital emprunté, voir la fiche 25." },
+      { q: "Mise en situation : tu vends la maison où tu habitais. Quand commence l'année du prix ?", choix: ["Le jour où tu avais acheté la maison", "Le jour où tu reçois le prix", "Le premier mouharram", "Le jour où tu cherches un acheteur"], bonne: 1, explication: "Voir la fiche 28 ; même règle pour un cadeau ou un salaire (fiche 27)." },
+      { q: "Tu reçois six dinars en safar et quinze en ramadan. Quand commence l'année ?", choix: ["En safar", "Chaque somme a la sienne", "En ramadan, pour les deux", "Elle ne commence pas"], bonne: 2, explication: "Voir la fiche 29." },
+      { q: "Ta maison louée te rapporte un loyer. Quelle règle suit-il ?", choix: ["Une année à partir de sa réception", "L'année de l'achat de la maison", "Un dixième à chaque versement", "Aucune zakât, jamais"], bonne: 0, explication: "Voir la fiche 32 ; pour un bien loué afin de le relouer, voir la fiche 24b." }
+    ]
+  }
+  /* FIN-UNITE-278 */
 ]);
