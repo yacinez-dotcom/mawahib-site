@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.74
+/* Données — Glossaire, partie 3 — v2.75
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -238,7 +238,8 @@
    v2.71 : 5 termes de l’unité 275 (zak-01-03-18b à -23) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.72 : 3 termes de l’unité 276 (zak-01-03-24 à -29b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.73 : 2 termes de l’unité 277 (zak-01-03-30 à -34) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.74 : 1 terme de l’unité 278 (zak-01-03-35 à -37) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.74 : 1 terme de l’unité 278 (zak-01-03-35 à -37) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.75 : 2 termes de l’unité 280 (zak-01-04-01 à -07) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1269,6 +1270,9 @@ App.data.ajouterTermes([
   { ar: "كِتَابَة", translit: "kitâba", def: "Contrat par lequel un esclave rachetait sa liberté en plusieurs versements ; droit classique." },
   { ar: "تَأْبِير", translit: "ta'bîr", def: "Fécondation des palmiers : on fixe une fleur mâle sur les grappes femelles." },
   /* Unité 278 */
-  { ar: "بَذْر", translit: "badhr", def: "Semence : les grains mis de côté pour être semés." }
+  { ar: "بَذْر", translit: "badhr", def: "Semence : les grains mis de côté pour être semés." },
+  /* Unité 280 */
+  { ar: "حَوَالَة", translit: "hawâla", def: "Transfert de dette : celui qui doit charge son propre débiteur de payer à sa place." },
+  { ar: "اِقْتِضَاء", translit: "iqtidâ'", def: "Encaissement : se faire rembourser ce que quelqu'un doit, en une ou plusieurs fois." }
 /* FIN-GLOSSAIRE */
 ]);
