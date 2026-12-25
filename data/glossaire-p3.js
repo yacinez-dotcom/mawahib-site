@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.57
+/* Données — Glossaire, partie 3 — v2.58
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -221,7 +221,8 @@
    v2.54 : 16 termes de l’unité 256 (zak-01-01-01 à -07) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.55 : 8 termes de l’unité 257 (zak-01-01-07b à -12b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.56 : 8 termes de l’unité 258 (zak-01-01-13 à -18c) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.57 : 4 termes de l’unité 259 (zak-01-01-19 à -23) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.57 : 4 termes de l’unité 259 (zak-01-01-19 à -23) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.58 : 5 termes de l’unité 260 (zak-01-01-24 à -29b) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1173,6 +1174,12 @@ App.data.ajouterTermes([
   { ar: "بُخْت", translit: "boukht", def: "Chameaux à deux bosses." },
   { ar: "عِرَاب", translit: "ʿirâb", def: "Chameaux à une bosse." },
   { ar: "جَامُوس", translit: "jâmoûs", def: "Le buffle, compté avec les bovins." },
-  { ar: "ضَأْن", translit: "da'n", def: "Les moutons et les brebis : les bêtes à laine." }
+  { ar: "ضَأْن", translit: "da'n", def: "Les moutons et les brebis : les bêtes à laine." },
+  /* Unité 260 */
+  { ar: "إِبْدَال", translit: "ibdâl", def: "Le fait d'échanger ou de vendre son troupeau contre autre chose." },
+  { ar: "فَلَس", translit: "falas", def: "La faillite : l'acheteur ne peut pas payer ce qu'il doit." },
+  { ar: "مَاشِيَةُ التِّجَارَةِ", translit: "mâchiyatou t-tijâra", def: "Le bétail acheté pour être revendu." },
+  { ar: "اِسْتِهْلَاك", translit: "istihlâk", def: "La perte d'un bien causée par quelqu'un, qui en doit la valeur." },
+  { ar: "قِنْيَة", translit: "qinya", def: "Ce que l'on garde pour son usage, sans vouloir le revendre." }
 /* FIN-GLOSSAIRE */
 ]);
