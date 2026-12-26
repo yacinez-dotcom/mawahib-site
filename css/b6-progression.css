@@ -1,4 +1,5 @@
-/* Bloc B6 — Progression — v1.3 — dépendances : variables de css/socle.css (B0 v1.0) — événements émis/écoutés : aucun (feuille de style) */
+/* Bloc B6 — Progression — v1.4 — dépendances : variables de css/socle.css (B0 v1.0) — événements émis/écoutés : aucun (feuille de style) */
+/* v1.4 (2026-12-26) : menus déroulants des livres et des fuṣūl (.b6-menu…). */
 /* v1.3 (2026-12-20) : titre de livre avec bouton corbeille discret et sa confirmation (.b6-livre…, .b6-corbeille) ; styles du bouton par faṣl (v1.2) retirés. */
 
 /* --- Liens dans l'en-tête --- */
@@ -215,27 +216,20 @@
 .b6-effacement .b6-muet { margin: 0 0 var(--espace-3); font-size: .95rem; }
 
 /* --- Livres et réinitialisation d'un livre (v1.3) --- */
-.b6-livre { margin-top: var(--espace-6); }
-.b6-livre:first-of-type { margin-top: var(--espace-3); }
+.b6-livre { margin-top: var(--espace-3); }
 .b6-livre-entete {
   display: flex;
   align-items: center;
   gap: var(--espace-2);
-  padding-bottom: var(--espace-1);
   border-bottom: 2px solid var(--c-bordure);
 }
 .b6-livre-titre {
-  display: flex;
   flex: 1;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: var(--espace-2);
+  min-width: 0;
   margin: 0;
   font-size: 1.05rem;
   font-weight: 600;
 }
-.b6-livre-titre:focus { outline: none; }
-.b6-livre-titre:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 2px; }
 .b6-corbeille {
   flex: none;
   display: inline-flex;
@@ -259,7 +253,48 @@
 .b6-livre-confirmation { margin: var(--espace-2) 0 var(--espace-3); }
 .b6-livre-confirmation .b6-message { margin: 0 0 var(--espace-2); }
 
+/* --- Menus déroulants (v1.4) --- */
+.b6-detail-aide { margin: 0; font-family: var(--police-ui); font-size: .95rem; }
+.b6-menu {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espace-3);
+  width: 100%;
+  padding: var(--espace-3) var(--espace-2);
+  border: 0;
+  border-radius: var(--rayon-petit);
+  background: transparent;
+  color: var(--c-texte);
+  font: inherit;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+}
+.b6-menu:hover { background: var(--c-surface); color: var(--c-accent); }
+.b6-menu:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 2px; }
+.b6-menu::before {
+  content: "";
+  flex: none;
+  width: .5rem;
+  height: .5rem;
+  margin-top: .4em;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform var(--duree) ease;
+}
+.b6-menu[aria-expanded="true"]::before { transform: rotate(45deg); }
+.b6-menu-nom { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.b6-menu .b6-groupe-compte { flex: none; font-family: var(--police-ui); font-weight: 600; line-height: 1.8; }
+.b6-menu-corps[hidden] { display: none; }
+.b6-livre > .b6-menu-corps { padding-left: var(--espace-4); }
+.b6-menu-corps .b6-groupe { margin: 0; border-bottom: 1px solid var(--c-bordure); }
+.b6-menu-corps .b6-h3 { margin: 0; }
+.b6-groupe > .b6-menu-corps { padding: 0 0 var(--espace-4) var(--espace-5); }
+
 @media (max-width: 600px) {
+  .b6-livre > .b6-menu-corps { padding-left: var(--espace-2); }
+  .b6-groupe > .b6-menu-corps { padding-left: var(--espace-3); }
   .b6-lien-outil { gap: var(--espace-1); padding: var(--espace-1) var(--espace-2); }
   .b6-lien-texte {
     position: absolute;

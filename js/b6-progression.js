@@ -1,4 +1,4 @@
-/* Bloc B6 — Progression — v1.3 — dépendances : B0 Socle v1.0, B1 Routeur v1.0 (route « progression »), B3 Fiche v1.0 (fiche:affichee), B5 Quiz v1.0 (quiz:termine) — événements émis : vue:activer (vue « progression »), progression:maj — événements écoutés : app:pret, route:change, fiche:affichee, quiz:termine (et l'événement « storage » du navigateur) */
+/* Bloc B6 — Progression — v1.4 — dépendances : B0 Socle v1.0, B1 Routeur v1.0 (route « progression »), B3 Fiche v1.0 (fiche:affichee), B5 Quiz v1.0 (quiz:termine) — événements émis : vue:activer (vue « progression »), progression:maj — événements écoutés : app:pret, route:change, fiche:affichee, quiz:termine (et l'événement « storage » du navigateur) */
 
 /*
  * Suivi personnel, enregistré uniquement dans le navigateur (localStorage, clé « mawahib.progression.v1 ») :
@@ -21,6 +21,11 @@
  *   avec confirmation en deux temps : il efface les fiches consultées et les scores de quiz de toutes les fiches
  *   du livre (synthèses comprises). Le bouton par faṣl de la v1.2 est retiré. Les titres de faṣl ne répètent
  *   plus le titre du livre.
+ * v1.4 (2026-12-26, demande de l'utilisateur) : menus déroulants dans le détail. Tout est replié à l'arrivée :
+ *   un clic sur le titre d'un livre montre ses fuṣūl, un clic sur un faṣl montre ses fiches. La corbeille reste
+ *   à côté du titre du livre, hors de la zone cliquable du menu. Les menus ouverts le restent pendant la visite
+ *   (retour depuis une fiche, réinitialisation) ; rien n'est ajouté au stockage. Le contenu d'un menu n'est
+ *   construit qu'à sa première ouverture. Dans un livre à un seul bāb, le titre du bāb n'est plus répété.
  */
 
 (function () {
@@ -35,6 +40,7 @@
   var routeActive = false;
   var confirmation = false;
   var confirmationLivre = null;  /* identifiant du kitāb dont la réinitialisation attend confirmation (v1.3) */
+  var ouverts = {};               /* menus déroulants ouverts, pendant la visite seulement (v1.4) */
   var pret = false;               /* app:pret reçu : les émissions vers les autres blocs sont permises (v1.2) */
 
   /* ----------------------------------------------------------------------
@@ -279,10 +285,10 @@
     var k = plan ? trouver(plan.kutub, f.kitab) : null;
     var b = k ? trouver(k.abwab, f.kitab + '-' + f.bab) : null;
     var s = b ? trouver(b.fusul, f.kitab + '-' + f.bab + '-' + f.fasl) : null;
-    return [
-      b && texte(b.titre) ? b.titre : 'Bāb ' + f.bab,
-      s && texte(s.titre) ? s.titre : 'Faṣl ' + f.fasl
-    ].join(' › ');
+    var fasl = s && texte(s.titre) ? s.titre : 'Faṣl ' + f.fasl;
+    /* Livre à un seul bāb : son titre n'est pas répété devant chaque faṣl (v1.4, même règle que B2) */
+    if (k && Array.isArray(k.abwab) && k.abwab.length === 1) return fasl;
+    return (b && texte(b.titre) ? b.titre : 'Bāb ' + f.bab) + ' › ' + fasl;
   }
 
   function carte(label, valeur, detail, ratio) {
@@ -356,48 +362,9 @@
       index[cle].fiches.push(f);
     });
 
-    var detail = el('section', { class: 'b6-section' }, [el('h2', { class: 'b6-h2', text: 'Détail par livre et par faṣl' })]);
-    livres.forEach(function (livre) {
-      detail.appendChild(enteteLivre(livre));
-      livre.groupes.forEach(function (g) {
-        var masailG = g.fiches.filter(function (f) { return f.type !== 'synthese'; });
-        var luesG = masailG.filter(function (f) { return etat.fiches[f.id]; }).length;
-        var tbody = el('tbody');
-        g.fiches.forEach(function (f) {
-          var lu = etat.fiches[f.id];
-          var q = etat.quiz[f.id];
-          var aQuiz = Array.isArray(f.quiz) && f.quiz.length;
-          tbody.appendChild(el('tr', { class: lu ? 'b6-ligne--lue' : null }, [
-            el('td', { class: 'b6-col-fiche' }, [el('a', { href: lienLecon(f.id), text: f.type === 'synthese' ? 'Synthèse du faṣl' : (texte(f.titre) || f.id) })]),
-            el('td', { class: 'b6-col-etat' }, [lu
-              ? el('span', { class: 'b6-pastille b6-pastille--ok', text: 'Consultée' })
-              : el('span', { class: 'b6-pastille', text: 'Non consultée' })]),
-            el('td', { class: 'b6-col-score' }, [!aQuiz ? el('span', { class: 'b6-muet', text: 'Pas de quiz' })
-              : q ? el('span', null, [
-                  el('strong', { text: scoreTexte(q.meilleur) }),
-                  el('span', { class: 'b6-muet', text: ' meilleur · ' + scoreTexte(q.dernier) + ' dernier · ' + pluriel(q.tentatives, 'tentative', 'tentatives') })
-                ])
-              : el('span', { class: 'b6-muet', text: 'Quiz non fait' })])
-          ]));
-        });
-        detail.appendChild(el('div', { class: 'b6-groupe' }, [
-          el('h4', { class: 'b6-h3' }, [
-            el('span', { text: g.titre }),
-            masailG.length ? el('span', { class: 'b6-groupe-compte', text: luesG + '/' + masailG.length }) : null
-          ]),
-          el('div', { class: 'b6-defilement' }, [
-            el('table', { class: 'b6-table' }, [
-              el('thead', null, [el('tr', null, [
-                el('th', { scope: 'col', text: 'Fiche' }),
-                el('th', { scope: 'col', text: 'Lecture' }),
-                el('th', { scope: 'col', text: 'Quiz' })
-              ])]),
-              tbody
-            ])
-          ])
-        ]));
-      });
-    });
+    var detail = el('section', { class: 'b6-section' }, [el('h2', { class: 'b6-h2', text: 'Détail par livre et par faṣl' }),
+      el('p', { class: 'b6-muet b6-detail-aide', text: 'Cliquez sur un livre, puis sur un chapitre, pour voir ses fiches.' })]);
+    livres.forEach(function (livre) { detail.appendChild(blocLivre(livre)); });
     vueEl.appendChild(detail);
 
     /* Effacement */
@@ -437,17 +404,81 @@
     return svg;
   }
 
-  /* Titre d'un livre avec son bouton de réinitialisation, confirmation en deux temps (v1.3) */
-  function enteteLivre(livre) {
-    var masailL = livre.fiches.filter(function (f) { return f.type !== 'synthese'; });
-    var luesL = masailL.filter(function (f) { return etat.fiches[f.id]; }).length;
+  /* ----------------------------------------------------------------------
+     Menus déroulants (v1.4)
+     ---------------------------------------------------------------------- */
+
+  function compteLecture(fiches) {
+    var masail = fiches.filter(function (f) { return f.type !== 'synthese'; });
+    if (!masail.length) return null;
+    var lues = masail.filter(function (f) { return etat.fiches[f.id]; }).length;
+    return el('span', { class: 'b6-groupe-compte', title: lues + ' fiche(s) consultée(s) sur ' + masail.length, text: lues + '/' + masail.length });
+  }
+
+  /* Bouton de menu et zone qu'il ouvre ; « remplir(corps) » est appelé à la première ouverture seulement */
+  function menu(cle, nom, compte, remplir) {
+    var corps = el('div', { class: 'b6-menu-corps', id: 'b6-corps-' + cle });
+    var bouton = el('button', { class: 'b6-menu', type: 'button', 'aria-controls': corps.id }, [
+      el('span', { class: 'b6-menu-nom', text: nom }), compte
+    ]);
+    var rempli = false;
+    function appliquer() {
+      var ouvert = ouverts[cle] === true;
+      if (ouvert && !rempli) { remplir(corps); rempli = true; }
+      corps.hidden = !ouvert;
+      bouton.setAttribute('aria-expanded', ouvert ? 'true' : 'false');
+    }
+    bouton.addEventListener('click', function () {
+      if (ouverts[cle]) delete ouverts[cle]; else ouverts[cle] = true;
+      appliquer();
+    });
+    appliquer();
+    return { bouton: bouton, corps: corps };
+  }
+
+  function ligneFiche(f) {
+    var lu = etat.fiches[f.id];
+    var q = etat.quiz[f.id];
+    var aQuiz = Array.isArray(f.quiz) && f.quiz.length;
+    return el('tr', { class: lu ? 'b6-ligne--lue' : null }, [
+      el('td', { class: 'b6-col-fiche' }, [el('a', { href: lienLecon(f.id), text: f.type === 'synthese' ? 'Synthèse du faṣl' : (texte(f.titre) || f.id) })]),
+      el('td', { class: 'b6-col-etat' }, [lu
+        ? el('span', { class: 'b6-pastille b6-pastille--ok', text: 'Consultée' })
+        : el('span', { class: 'b6-pastille', text: 'Non consultée' })]),
+      el('td', { class: 'b6-col-score' }, [!aQuiz ? el('span', { class: 'b6-muet', text: 'Pas de quiz' })
+        : q ? el('span', null, [
+            el('strong', { text: scoreTexte(q.meilleur) }),
+            el('span', { class: 'b6-muet', text: ' meilleur · ' + scoreTexte(q.dernier) + ' dernier · ' + pluriel(q.tentatives, 'tentative', 'tentatives') })
+          ])
+        : el('span', { class: 'b6-muet', text: 'Quiz non fait' })])
+    ]);
+  }
+
+  /* Faṣl : titre déroulant, puis tableau de ses fiches */
+  function blocFasl(g) {
+    var m = menu(g.cle, g.titre, compteLecture(g.fiches), function (corps) {
+      corps.appendChild(el('div', { class: 'b6-defilement' }, [
+        el('table', { class: 'b6-table' }, [
+          el('thead', null, [el('tr', null, [
+            el('th', { scope: 'col', text: 'Fiche' }),
+            el('th', { scope: 'col', text: 'Lecture' }),
+            el('th', { scope: 'col', text: 'Quiz' })
+          ])]),
+          el('tbody', null, g.fiches.map(ligneFiche))
+        ])
+      ]));
+    });
+    return el('div', { class: 'b6-groupe' }, [el('h4', { class: 'b6-h3' }, [m.bouton]), m.corps]);
+  }
+
+  /* Livre : titre déroulant et corbeille (confirmation en deux temps, v1.3), puis ses fuṣūl */
+  function blocLivre(livre) {
     var aDesDonnees = livre.fiches.some(function (f) { return etat.fiches[f.id] || etat.quiz[f.id]; });
     var sel = '[data-livre="' + livre.id + '"]';
     var bloc = el('div', { class: 'b6-livre', 'data-livre': livre.id });
-    var titre = el('h3', { class: 'b6-livre-titre', tabindex: '-1' }, [
-      el('span', { class: 'b6-livre-nom', text: livre.titre }),
-      masailL.length ? el('span', { class: 'b6-groupe-compte', text: luesL + '/' + masailL.length }) : null
-    ]);
+    var m = menu(livre.id, livre.titre, compteLecture(livre.fiches), function (corps) {
+      livre.groupes.forEach(function (g) { corps.appendChild(blocFasl(g)); });
+    });
     var corbeille = el('button', {
       class: 'b6-corbeille', type: 'button',
       'aria-label': aDesDonnees ? 'Réinitialiser la progression : ' + livre.titre : 'Rien à réinitialiser : ' + livre.titre,
@@ -459,13 +490,13 @@
       confirmationLivre = livre.id; confirmation = false; rendre();
       focaliser(sel + ' .b6-bouton--danger');
     });
-    bloc.appendChild(el('div', { class: 'b6-livre-entete' }, [titre, corbeille]));
+    bloc.appendChild(el('div', { class: 'b6-livre-entete' }, [el('h3', { class: 'b6-livre-titre' }, [m.bouton]), corbeille]));
     if (confirmationLivre === livre.id && aDesDonnees) {
       var oui = el('button', { class: 'b6-bouton b6-bouton--danger', type: 'button', text: 'Oui, réinitialiser ce livre' });
       var non = el('button', { class: 'b6-bouton b6-bouton--secondaire', type: 'button', text: 'Annuler' });
       oui.addEventListener('click', function () {
         reinitialiserFiches(livre.fiches); confirmationLivre = null; majLien(); signaler(); rendre();
-        focaliser(sel + ' .b6-livre-titre');
+        focaliser(sel + ' .b6-livre-titre .b6-menu');
       });
       non.addEventListener('click', function () {
         confirmationLivre = null; rendre();
@@ -477,6 +508,7 @@
         el('div', { class: 'b6-boutons' }, [oui, non])
       ]));
     }
+    bloc.appendChild(m.corps);
     return bloc;
   }
 
