@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 4 — v1.2
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 4 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-04 (quand on doit rattraper, et quand on doit aussi expier).
@@ -8,7 +8,9 @@
    v1.1 : unité 328 — saw-01-04-06 à -11, céder ou non à autrui, et les conditions de l'expiation (Mawāhib, t. 2,
           p. 430–434 ; al-Dardīr / al-Dasūqī, t. 1, p. 527–528) (2026-12-27) ; n° 1880 et 1881.
    v1.2 : unité 329 — saw-01-04-12 à -15b, ce qui oblige à expier (suite) et la façon d'expier (Mawāhib, t. 2,
-          p. 434–435 ; al-Dardīr / al-Dasūqī, t. 1, p. 528–530) (2026-12-27) ; n° 1882. */
+          p. 434–435 ; al-Dardīr / al-Dasūqī, t. 1, p. 528–530) (2026-12-27) ; n° 1882.
+   v1.3 : unité 330 — saw-01-04-16 à -18, quand quelqu'un a été forcé, et la synthèse saw-01-04-syn (Mawāhib, t. 2,
+          p. 436–437 ; al-Dardīr / al-Dasūqī, t. 1, p. 530–531) (2026-12-27) ; n° 1883 et 1884. Fin de la partie saw-01-04. */
 App.data.ajouterFiches([
   /* Unité 327 — saw-01-04-01 à -05 : ce que l’on rattrape */
   {
@@ -1070,6 +1072,261 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 530 (Shamela 21604, page 529) ; témoins : al-Kharashī et al-ʿAdawī (91/608) ; al-Mawwāq (21611/1023) ; ʿUlaysh (21614/662)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-329 */
+  /* Unité 330 — saw-01-04-16 à -18 et synthèse : quand quelqu’un a été forcé */
+  {
+    id: "saw-01-04-16",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 16,
+    titre: "L'homme expie pour l'épouse qu'il a forcée, et pour son esclave (droit ancien)",
+    titre_ar: "وَعَنْ أَمَةٍ وَطِئَهَا أَوْ زَوْجَةٍ أَكْرَهَهَا",
+    objectif: "Savoir qui expie quand une femme a été forcée.",
+    matn: "وَعَنْ أَمَةٍ وَطِئَهَا أَوْ زَوْجَةٍ أَكْرَهَهَا",
+    regle_pratique: "Une femme que son mari a forcée, un jour de ramadan, n'expie pas : elle rattrape seulement ce jour. C'est lui qui expie deux fois, une fois pour lui et une fois pour elle.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La femme rattrape. Le mari rattrape, et doit deux expiations."
+    },
+    explication: "Dans la fiche 10, les deux époux étaient d'accord : chacun expiait pour soi. Ici, la femme n'a rien voulu. On l'a contrainte. Elle n'a commis aucune faute. Son jeûne a pourtant été rompu : elle rattrape un jour, comme tous ceux que l'on a forcés. L'expiation, la كَفَّارَة (kaffâra), retombe entièrement sur l'homme. Qu'est-ce que forcer ? Il n'y a pas que les coups. Al-Dasūqī cite aussi la menace de tout ce qui fait souffrir, jusqu'à la menace de divorcer. Khalīl parle dans la même phrase de la femme esclave : c'est du droit ancien, qui n'a plus d'application aujourd'hui.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "S'il a forcé sa femme en plein jour de ramadan, tous deux rattrapent. Il expie pour elle et pour lui.", statut: "non_precise" },
+      { auteur: "Avis répandu (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "L'homme expie pour la femme qu'il a forcée.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : il expie pour « زَوْجَةٍ بَالِغَةٍ عَاقِلَةٍ مُسْلِمَةٍ », une épouse adulte, saine d'esprit et musulmane, qu'il a forcée (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-ʿAdawī étend la règle : celui qui a forcé une femme qui n'est pas la sienne expie aussi pour elle.",
+      "Si elle était d'accord, il n'expie pas pour elle : elle expie elle-même."
+    ],
+    exemple: "Capucine pleure au téléphone avec sa sœur. Son mari l'a forcée, un après-midi de ramadan. « Est-ce que je dois expier ? — Non. Tu n'as rien fait de mal. Tu rattraperas un jour, c'est tout. Lui, il doit réparer pour vous deux. » Puis sa sœur ajoute : « Je viens te chercher. On va en parler à quelqu'un qui peut t'aider. »",
+    erreurs_frequentes: [
+      "Croire qu'une femme forcée a commis une faute.",
+      "Penser que seuls les coups comptent comme une contrainte.",
+      "Garder pour soi ce que l'on a subi, au lieu d'en parler à une personne de confiance."
+    ],
+    termes: [
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." }
+    ],
+    quiz: [
+      { q: "Un mari force sa femme, un jour de ramadan. Que doit-elle ?", choix: ["Expier seulement", "Rattraper et expier", "Rattraper ce jour, sans expier", "Demander pardon à son mari"], bonne: 2, explication: "« فَعَلَيْهِمَا الْقَضَاءُ وَعَلَيْهِ عَنْهَا وَعَنْهُ الْكَفَّارَةُ » (la Mudawwana, par al-Mawwāq)." },
+      { q: "Combien d'expiations le mari doit-il ?", choix: ["Deux : pour lui et pour elle", "Trois", "Aucune, elle est sa femme", "Une seule"], bonne: 0, explication: "« وَعَلَيْهِ عَنْهَا وَعَنْهُ الْكَفَّارَةُ » (la Mudawwana, par al-Mawwāq) : pour elle, et pour lui." },
+      { q: "Mise en situation : Hortense a cédé parce que son mari menaçait de la frapper. Il lui dit : « Tu étais d'accord. » A-t-elle été forcée, selon al-Dasūqī ?", choix: ["Non, elle a cédé", "Oui", "Non, il ne l'a pas touchée", "Seulement s'il l'a vraiment frappée"], bonne: 1, explication: "« بِخَوْفِ شَيْءٍ مُؤْلِمٍ كَضَرْبٍ » (al-Dasūqī) : la peur d'être frappée suffit." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "436" },
+    alertes: [
+      "Sujet grave et intime : la fiche emploie des mots simples, et ne traite que du jeûne. Elle ne dit pas qu'un mari aurait le droit de forcer sa femme.",
+      "Les règles sur la femme esclave relèvent du droit ancien ; elles ne sont pas reprises.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 530 (Shamela 21604, page 529) ; témoins : al-Kharashī et al-ʿAdawī (91/608–609) ; al-Mawwāq (21611/1024) ; ʿUlaysh (21614/662)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-16b",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 16,
+    titre: "À sa place, il ne peut pas jeûner",
+    titre_ar: "نِيَابَةً فَلَا يَصُومُ وَلَا يَعْتِقُ عَنْ أَمَتِهِ",
+    objectif: "Savoir comment on expie à la place de quelqu'un.",
+    matn: "نِيَابَةً فَلَا يَصُومُ وَلَا يَعْتِقُ عَنْ أَمَتِهِ",
+    regle_pratique: "Celui qui expie à la place de sa femme, parce qu'il l'a forcée, donne de la nourriture. Il ne peut pas jeûner à sa place.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Un jeûne fait pour elle ne compterait pas."
+    },
+    explication: "Pour sa propre faute, l'homme a le choix : nourrir ou jeûner. Pour celle qu'il a forcée, il agit comme son remplaçant. Et là, une porte se ferme : personne ne jeûne à la place d'un autre. Le jeûne se fait avec son propre corps. On peut payer pour quelqu'un, mais on ne peut pas avoir faim pour lui. Il reste donc la nourriture : soixante parts, une pour chaque مِسْكِين (miskîn), chaque personne dans le besoin. Khalīl mentionne encore la libération d'un esclave, avec ses propres règles. C'est du droit ancien, que nous ne détaillons pas.",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Quand un homme expie pour lui-même, il choisit entre les trois façons. Pour son épouse, il choisit entre deux : nourrir ou affranchir.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَا يَصُومُ », il ne jeûne pas à sa place, car le jeûne ne se fait pas pour un autre (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "L'imam a expliqué à Rodrigue ce qu'il doit. Rodrigue propose : « Je suis en forme, je jeûnerai quatre mois. Deux pour moi, deux pour elle. » L'imam secoue la tête. « Deux mois pour toi, si tu veux. Pour elle, non. Tu nourriras soixante personnes. »",
+    erreurs_frequentes: [
+      "Vouloir jeûner à la place de quelqu'un.",
+      "Donner une seule fois soixante parts pour les deux expiations."
+    ],
+    termes: [
+      { ar: "مِسْكِين", translit: "miskîn", def: "Démuni : celui qui n'a rien du tout. Certains savants en font un synonyme de « pauvre »." }
+    ],
+    quiz: [
+      { q: "Un homme doit expier pour sa femme, qu'il a forcée. Peut-il jeûner deux mois à sa place ?", choix: ["Oui, si elle est d'accord", "Oui, s'il en jeûne trois", "Oui", "Non"], bonne: 3, explication: "« لِأَنَّ الصَّوْمَ لَا يَقْبَلُ النِّيَابَةَ » (al-Kharashī) : on ne jeûne pas à la place d'un autre." },
+      { q: "Et pour sa propre faute, peut-il choisir de jeûner ?", choix: ["Seulement s'il est pauvre", "Oui", "Seulement avec sa femme", "Non, jamais"], bonne: 1, explication: "« إذَا كَفَّرَ الرَّجُلُ عَنْ نَفْسِهِ خُيِّرَ » (Ibn Yūnus, par al-Mawwāq) : pour lui-même, il choisit." },
+      { q: "Mise en situation : Hector doit une expiation pour lui et une pour sa femme, qu'il a forcée. Il a choisi de nourrir dans les deux cas. Combien de parts ?", choix: ["Cent vingt", "Deux cents", "Soixante", "Trente"], bonne: 0, explication: "« وَعَلَيْهِ عَنْهَا وَعَنْهُ الْكَفَّارَةُ » (la Mudawwana, par al-Mawwāq) : deux expiations, de soixante parts chacune." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "436" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : il est commenté d'après al-Dardīr et les témoins. La page indiquée est celle des segments voisins.",
+      "Sujet grave et intime : la fiche emploie des mots simples, et ne traite que du jeûne. Elle ne dit pas qu'un mari aurait le droit de forcer sa femme.",
+      "Texte d'al-Mawwāq (21611/1024), sur la femme esclave : « فَلَيْسَ لَهُ الْإِطْعَامُ » ; il manque sans doute « إلَّا » (« il n'a que la nourriture »), d'après al-Dardīr et al-Kharashī (n° 1883).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 530 (Shamela 21604, page 529) ; témoins : al-Kharashī et al-ʿAdawī (91/608–609) ; al-Mawwāq (21611/1024) ; ʿUlaysh (21614/662)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-16c",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 16,
+    titre: "S'il n'a pas de quoi, elle expie elle-même, puis il la rembourse",
+    titre_ar: "وَإِنْ أَعْسَرَ كَفَّرَتْ وَرَجَعَتْ إنْ لَمْ تَصُمْ بِالْأَقَلِّ مِنْ الرَّقَبَةِ وَكَيْلِ الطَّعَامِ",
+    objectif: "Savoir ce qui se passe quand la femme paie elle-même l'expiation.",
+    matn: "وَإِنْ أَعْسَرَ كَفَّرَتْ وَرَجَعَتْ إنْ لَمْ تَصُمْ بِالْأَقَلِّ مِنْ الرَّقَبَةِ وَكَيْلِ الطَّعَامِ",
+    regle_pratique: "L'homme qui a forcé sa femme n'a pas de quoi expier pour elle ? Elle peut nourrir les pauvres avec son argent, et il devra la rembourser. Si elle choisit de jeûner, il n'y a rien à rembourser.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Si elle ne paie pas, personne ne peut l'exiger d'elle (ʿAbd al-Ḥaqq)."
+    },
+    explication: "Son mari doit expier pour elle, mais ses poches sont vides. Elle a envie d'en finir ? Elle peut avancer la كَفَّارَة (kaffâra), l'expiation, en nourriture. Cela devient une dette du mari envers elle. Combien lui doit-il ? Le moins élevé des montants possibles. Un exemple d'al-ʿAdawī : elle a acheté pour dix ce qui en vaut quinze ; il lui rend dix. Et si elle préfère jeûner deux mois ? Son expiation compte, mais elle ne réclame rien : un jeûne n'a pas de prix. Est-elle obligée de faire cette avance ? D'après ʿAbd al-Ḥaqq, personne ne peut l'exiger d'elle.",
+    aqwal: [
+      { auteur: "ʿAbd al-Ḥaqq (par al-Mawwāq)", avis: "Si elle a nourri les pauvres avec son argent, elle réclame à son mari le moins élevé des montants. Rien ne l'obligeait à le faire.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Si elle a expié en jeûnant, elle ne réclame rien.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour le remboursement : elle se tourne vers lui, sauf si elle a jeûné, « لِأَنَّ الصَّوْمَ لَا ثَمَنَ لَهُ », car le jeûne n'a pas de prix (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Doit-elle vraiment expier quand il n'a pas de quoi ? Al-Kharashī l'y oblige, si elle en a les moyens. Al-Dasūqī et ʿUlaysh rapportent l'objection d'ar-Rammāṣī : d'après ʿAbd al-Ḥaqq, on ne le lui demande pas. La règle pratique suit cette lecture.",
+      "Il avait de quoi payer, mais elle a payé elle-même : elle peut aussi se faire rembourser (al-Dardīr).",
+      "Comment calculer la somme ? Al-Dardīr distingue plusieurs cas ; al-Bannānī conteste ce détail. Tous retiennent le montant le moins élevé."
+    ],
+    exemple: "Le mari de Philippine est au chômage, et il doit expier pour elle. Elle décide d'avancer les soixante parts, garde le ticket de caisse, et note la somme. « Tu me la rendras quand tu auras retrouvé du travail. » Il signe un papier.",
+    erreurs_frequentes: [
+      "Croire que la femme est obligée de payer à la place de celui qui l'a forcée.",
+      "Se faire rembourser un jeûne.",
+      "Oublier que la dette reste due, même longtemps après."
+    ],
+    termes: [
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." }
+    ],
+    quiz: [
+      { q: "Le mari n'a pas de quoi expier pour la femme qu'il a forcée. Elle avance la nourriture. Que se passe-t-il ensuite ?", choix: ["Rien, c'est un cadeau", "Elle devra aussi jeûner", "Il devra la rembourser", "Il est puni d'un jour de plus"], bonne: 2, explication: "« رَجَعَتْ عَلَى الزَّوْجِ » (ʿAbd al-Ḥaqq, par al-Mawwāq) : elle se tourne vers lui." },
+      { q: "Elle a expié en jeûnant deux mois. Peut-elle lui réclamer de l'argent ?", choix: ["Oui, s'il est riche", "Oui, le prix de soixante parts", "Oui, un salaire", "Non, un jeûne n'a pas de prix"], bonne: 3, explication: "« لِأَنَّ الصَّوْمَ لَا ثَمَنَ لَهُ » (al-Dasūqī)." },
+      { q: "Mise en situation : Ambre a acheté en promotion, pour quarante euros, de la nourriture qui en vaut soixante. Combien son mari lui rend-il ?", choix: ["Soixante euros", "Rien", "Quarante euros", "Cent euros"], bonne: 2, explication: "« بِالْأَقَلِّ » (Khalīl) : le moins élevé des montants." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "436" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : il est commenté d'après al-Dardīr et les témoins. La page indiquée est celle des segments voisins.",
+      "Sujet grave et intime : la fiche emploie des mots simples, et ne traite que du jeûne. Elle ne dit pas qu'un mari aurait le droit de forcer sa femme.",
+      "La comparaison avec le prix d'un esclave, dans le texte de Khalīl, relève du droit ancien ; elle n'est pas reprise.",
+      "Texte d'al-Dasūqī, p. 531 : « لَا تُعْطِي الْأَقَلَّ » ; lire « تُعْطَى الْأَقَلَّ », « on lui donne le moins élevé », comme chez ʿUlaysh (n° 1884).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 530–531 (Shamela 21604, pages 529–530) ; témoins : al-Kharashī et al-ʿAdawī (91/609) ; al-Mawwāq (21611/1024–1025) ; ʿUlaysh (21614/662–664)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-17",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 17,
+    titre: "S'il l'a forcée à un baiser qui a eu le même effet : deux lectures",
+    titre_ar: "وَفِي تَكْفِيرِهِ عَنْهَا إنْ أَكْرَهَهَا عَلَى الْقُبْلَةِ حَتَّى أَنْزَلَا تَأْوِيلَانِ",
+    objectif: "Connaître un cas où les savants ont lu la Mudawwana de deux façons.",
+    matn: "وَفِي تَكْفِيرِهِ عَنْهَا إنْ أَكْرَهَهَا عَلَى الْقُبْلَةِ حَتَّى أَنْزَلَا تَأْوِيلَانِ",
+    regle_pratique: "Un mari force sa femme à un baiser ou à des caresses, un jour de ramadan, et un écoulement s'ensuit. Elle rattrape ce jour et n'expie pas. Lui expie pour ce qu'il a fait. Doit-il aussi expier pour elle ? Les savants ont deux lectures.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La femme rattrape. L'homme rattrape et expie pour lui-même ; pour elle, deux lectures."
+    },
+    explication: "C'est la même histoire que dans la fiche 16, sans rapport complet. Khalīl ne tranche pas. Il écrit تَأْوِيلَانِ (ta'wîlâni), deux lectures de la Mudawwana. Pour Ibn Abī Zayd, l'homme expie deux fois, comme pour un rapport : c'est lui, et lui seul, qui a manqué de respect au mois. Pour al-Qābisī, il expie seulement pour lui-même. ʿIyāḍ trouve que le texte de la Mudawwana va plutôt dans ce sens. Un point, en revanche, n'est pas discuté : elle, on l'a forcée. Dans les deux lectures, elle n'expie pas. Elle rattrape son jour.",
+    aqwal: [
+      { auteur: "Ibn Abī Zayd ; Ḥamdīs (par al-Ḥaṭṭāb)", avis: "Il expie aussi pour elle. Cet avis est jugé plus fort dans at-Tawḍīḥ, tel qu'al-Ḥaṭṭāb le cite, car la faute vient de l'homme.", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb) ; al-Qābisī (par al-Dasūqī)", avis: "Il expie pour lui seulement, et elle rattrape.", statut: "qawl" }
+    ],
+    muatamad: "Non tranché : al-Dardīr cite les deux lectures sans choisir. Ce qui est sûr : « وَلَا كَفَّارَةَ عَلَيْهَا », elle n'expie pas (al-Dardīr) ; et elle rattrape, dans tous les cas (al-Kharashī).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Le même débat existe quand l'écoulement ne concerne que la femme (al-Dardīr)."
+    ],
+    exemple: "Colombe demande à une enseignante : « Il m'a embrassée de force, et mon jeûne est perdu. Qu'est-ce que je dois ? — Un jour à rattraper, rien d'autre. — Et lui ? — Il doit expier pour lui. Pour toi aussi ? Les savants ne sont pas d'accord. »",
+    erreurs_frequentes: [
+      "Croire que « deux lectures » veut dire que la femme pourrait devoir expier.",
+      "Penser qu'un simple baiser forcé est sans conséquence."
+    ],
+    termes: [
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." }
+    ],
+    quiz: [
+      { q: "Dans ce cas, la femme forcée doit-elle expier ?", choix: ["Non, dans aucune des deux lectures", "Oui, selon al-Qābisī", "Oui, selon Ibn Abī Zayd", "Oui, dans les deux"], bonne: 0, explication: "« وَلَا كَفَّارَةَ عَلَيْهَا أَيْضًا عَلَى هَذَا الثَّانِي » (al-Dardīr) ; et dans la première lecture, c'est l'homme qui expie pour elle." },
+      { q: "Sur quoi portent les deux lectures ?", choix: ["Un baiser est-il permis la nuit ?", "La femme rattrape-t-elle ?", "L'homme a-t-il commis une faute ?", "L'homme expie-t-il aussi pour elle ?"], bonne: 3, explication: "« وَفِي تَكْفِيرِهِ عَنْهَا » (Khalīl) : l'expiation qu'il ferait pour elle." },
+      { q: "Mise en situation : Lucrèce a vécu cette situation. Elle se demande si elle doit au moins rattraper sa journée. Que lui dis-tu ?", choix: ["Non, elle ne doit rien", "Oui, ce jour est à rattraper", "Oui, et elle expie", "Non, son mari le fera pour elle"], bonne: 1, explication: "« وَعَلَيْهَا الْقَضَاءُ عَلَى كُلِّ حَالٍ اتِّفَاقًا » (al-Kharashī) : tous sont d'accord." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "437" },
+    alertes: [
+      "Sujet grave et intime : la fiche emploie des mots simples, et ne traite que du jeûne. Elle ne dit pas qu'un mari aurait le droit de forcer sa femme.",
+      "Certains commentateurs expliquent l'avis d'al-Qābisī par une raison qui met en doute la contrainte subie. La fiche ne la reprend pas ; al-ʿAdawī précise que la femme n'a pas eu le choix.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 531 (Shamela 21604, page 530) ; témoins : al-Kharashī et al-ʿAdawī (91/609–610) ; al-Mawwāq (21611/1024–1025, sans commentaire propre de ce segment) ; ʿUlaysh (21614/664)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-18",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 18,
+    titre: "Celui qui force un homme à avoir des rapports : expie-t-il pour lui ? Deux avis",
+    titre_ar: "وَفِي تَكْفِيرِ مُكْرِهِ رَجُلٍ لِيُجَامِعَ قَوْلَانِ",
+    objectif: "Savoir qui expie quand on force un homme à rompre son jeûne.",
+    matn: "وَفِي تَكْفِيرِ مُكْرِهِ رَجُلٍ لِيُجَامِعَ قَوْلَانِ",
+    regle_pratique: "Quelqu'un force un homme à rompre son jeûne, par un rapport ou en mangeant ? Celui que l'on a forcé rattrape son jour, sans expier. Et selon l'avis retenu, celui qui l'a forcé n'expie pas à sa place.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "L'homme forcé rattrape, sans expier."
+    },
+    explication: "Après la femme, l'homme. Lui aussi peut être contraint. Doit-il la كَفَّارَة (kaffâra), l'expiation ? L'avis répandu dit non : il n'a rien voulu. Et celui qui l'a forcé, doit-il expier pour lui ? Khalīl signale deux avis, et le plus solide est non. L'idée est la suivante : l'un a seulement poussé, l'autre a agi. Attention, « il n'expie pas » ne veut pas dire « il n'a rien fait de mal ». L'expiation n'est qu'une des façons de réparer. Al-Ḥaṭṭāb ajoute un cas curieux : quelqu'un te dit « mange, l'aube n'est pas levée », et il ment. Toi, tu n'expies pas : tu l'as cru. Lui non plus, car il n'a fait que parler. Mais s'il t'a mis la bouchée dans la bouche, il expie pour toi.",
+    aqwal: [
+      { auteur: "Avis répandu (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "L'homme que l'on a forcé à un rapport n'expie pas.", statut: "mashhur" },
+      { auteur: "ʿAbd al-Malik (par al-Ḥaṭṭāb)", avis: "Il expie.", statut: "qawl" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "Pour celui qui l'a forcé, il est plus juste de dire qu'il n'expie pas : il a poussé, mais c'est l'autre qui a agi.", statut: "rajih" },
+      { auteur: "Abū ʿImrān (par al-Ḥaṭṭāb)", avis: "Celui qui trompe par des paroles n'expie pas. Celui qui met lui-même la nourriture dans la bouche de l'autre expie pour lui.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَوْ لَا، وَهُوَ الرَّاجِحُ », celui qui a forcé n'expie pas pour l'autre, et c'est l'avis le plus solide (al-Dardīr). L'homme forcé n'expie pas non plus (al-Dasūqī).",
+    tarjih_hattab: "Il hésite sur la façon de lire la phrase de Khalīl : parle-t-elle de celui qui force, ou de celui que l'on force ? Il trouve la seconde lecture très artificielle.",
+    tanbihat: [
+      "Que l'homme forcé doive rattraper, personne ne le conteste."
+    ],
+    divergences: [
+      "On a forcé quelqu'un à manger ou à boire. Al-Dardīr : celui qui l'a forcé n'expie pas. Al-Kharashī conteste : on rapporte qu'il expie."
+    ],
+    exemple: "Au lycée, trois élèves coincent Amaury et lui font avaler un jus de fruits. « Alors, ton ramadan ? » Le soir, il a honte. Son père le prend dans ses bras : « Tu n'as rien fait de mal. Tu rattraperas un jour, et tu n'expies pas. » Le lendemain, il va voir le proviseur.",
+    erreurs_frequentes: [
+      "Se sentir coupable d'avoir été forcé.",
+      "Comprendre « il n'expie pas » comme « c'est sans gravité »."
+    ],
+    termes: [
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." }
+    ],
+    quiz: [
+      { q: "On force un homme à rompre son jeûne de ramadan. Que doit-il ?", choix: ["Rattraper, sans expier", "Rien du tout", "Rattraper et expier", "Expier seulement"], bonne: 0, explication: "« وَلَا خِلَافَ أَنَّ عَلَيْهِ الْقَضَاءَ » (at-Tanbīhāt, par al-Ḥaṭṭāb) ; et il n'expie pas, selon l'avis répandu." },
+      { q: "Un menteur te dit que l'aube n'est pas levée, et tu manges. Expies-tu ?", choix: ["Oui, avec lui", "Non, tu l'as cru", "Oui, il fallait vérifier", "Non, et tu ne rattrapes jamais"], bonne: 1, explication: "« وَلَا كَفَّارَةَ عَلَى الْآكِلِ » (Abū ʿImrān, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : par jeu, Côme met de force un bonbon dans la bouche de son ami qui jeûne, en lui jurant qu'il fait encore nuit. Il ment. Qui expie, d'après Abū ʿImrān ?", choix: ["Tous les deux", "Personne", "Côme, pour son ami", "L'ami"], bonne: 2, explication: "« فَهَاهُنَا يُكَفِّرُ عَنْهُ » (Abū ʿImrān, par al-Ḥaṭṭāb) : il a trompé par un geste, et pas seulement par des mots." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "437" },
+    alertes: [
+      "Sujet grave et intime : la fiche emploie des mots simples, et ne traite que du jeûne.",
+      "Les textes parlent aussi des peines ; la fiche ne les reprend pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 531 (Shamela 21604, page 530) ; témoins : al-Kharashī et al-ʿAdawī (91/610) ; al-Mawwāq (21611/1024–1025, sans commentaire propre de ce segment) ; ʿUlaysh (21614/664)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-syn",
+    type: "synthese",
+    kitab: "saw", bab: "01", fasl: "04",
+    titre: "Quand on doit rattraper, et quand on doit aussi expier",
+    quiz: [
+      { q: "Tu bois par oubli un jour de ramadan. Que dois-tu ?", choix: ["Rattraper et expier", "Rien", "Recommencer le mois", "T'abstenir jusqu'au soir, puis rattraper"], bonne: 3, explication: "Voir la fiche 01." },
+      { q: "Tu n'es pas sûr qu'il fasse encore nuit. Que fais-tu ?", choix: ["Tu manges vite", "Tu manges, puis tu expies", "Tu ne manges pas", "Tu bois seulement"], bonne: 2, explication: "Voir la fiche 03." },
+      { q: "Mise en situation : tu avais promis de jeûner jeudi, et tu tombes malade ce jour-là. Que dois-tu ?", choix: ["Rien", "Jeûner malgré la fièvre", "Rattraper", "Expier"], bonne: 0, explication: "Voir la fiche 04." },
+      { q: "Tu fais un jeûne en plus, et tu le romps exprès, sans raison. Que dois-tu ?", choix: ["Jeûner deux mois", "Expier", "Rien", "Rattraper ce jour"], bonne: 3, explication: "Voir la fiche 05." },
+      { q: "Mise en situation : ta mère s'inquiète de te voir jeûner sans arrêt, et te demande de rompre un jeûne en plus. Que peux-tu faire ?", choix: ["Rompre, même en ramadan", "Rompre, sans rattraper", "Rompre, puis expier", "Refuser, c'est une obligation"], bonne: 1, explication: "Voir la fiche 06b." },
+      { q: "Quand dois-tu expier ?", choix: ["Quand tu manges par oubli", "Quand tu romps un rattrapage", "Quand tu romps un jour de ramadan exprès, sans excuse", "Chaque fois que tu romps un jeûne"], bonne: 2, explication: "Voir les fiches 07 et 09." },
+      { q: "Tu décides pour de bon, en plein ramadan, de ne plus jeûner. Tu n'as rien mangé. Ton jeûne tient-il ?", choix: ["Oui, tant que tu ne bois pas", "Oui", "Oui, si tu regrettes vite", "Non"], bonne: 3, explication: "Voir la fiche 11." },
+      { q: "Pour expier, à combien de personnes différentes donnes-tu à manger ?", choix: ["Soixante", "Trente, deux fois", "Une seule, soixante fois", "Dix"], bonne: 0, explication: "Voir les fiches 13 et 14." },
+      { q: "Quelle est la meilleure façon d'expier ?", choix: ["Demander pardon à voix haute", "Nourrir soixante pauvres", "Rattraper deux jours", "Jeûner deux mois"], bonne: 1, explication: "Voir la fiche 15." },
+      { q: "Mise en situation : une femme a été forcée par son mari, un jour de ramadan. Qui expie ?", choix: ["Personne", "Elle", "Lui, pour lui et pour elle", "Chacun pour soi"], bonne: 2, explication: "Voir la fiche 16." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-330 */
 ]);
