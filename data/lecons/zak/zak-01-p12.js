@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 12 — v1.2
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 12 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl zak-01-08 (la zakât al-fitr).
@@ -10,7 +10,11 @@
           al-Mawwāq (21611/964–966), ʿUlaysh (21614/625–627).
    v1.2 : unité 312 — zak-01-08-08 à -13b, ce qui est recommandé, et le voyageur (Mawāhib, t. 2, p. 373–375 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 507–508) (2026-12-26) ; témoins : al-Kharashī et al-ʿAdawī (91/586),
-          al-Mawwāq (21611/967–968), ʿUlaysh (21614/627–628). */
+          al-Mawwāq (21611/967–968), ʿUlaysh (21614/627–628).
+   v1.3 : unité 313 — zak-01-08-14 à -18, répartir, avancer, rattraper, à qui donner, et la synthèse zak-01-08-syn
+          (Mawāhib, t. 2, p. 375–377 ; al-Dardīr / al-Dasūqī, t. 1, p. 508–509) (2026-12-26) ; n° 1816 à 1818 ; témoins :
+          al-Kharashī et al-ʿAdawī (91/586–587), al-Mawwāq (21611/968–971), ʿUlaysh (21614/628–629). Fin du faṣl et du
+          livre de la zakât. */
 App.data.ajouterFiches([
   /* Unité 310 — zak-01-08-01 à -05b : la mesure, qui la doit, le moment, l'aliment */
   {
@@ -1018,6 +1022,321 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 508 (Shamela 21604, page 507) ; témoins : al-Kharashī et al-ʿAdawī (91/586) ; al-Mawwāq (21611/968) ; ʿUlaysh (21614/628)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-312 */
+  /* Unité 313 — zak-01-08-14 à -18 et synthèse : répartir, avancer, rattraper, à qui donner */
+  {
+    id: "zak-01-08-14",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 14,
+    titre: "On peut partager une mesure entre plusieurs pauvres, ou en donner plusieurs à un seul",
+    titre_ar: "وَدَفْعُ صَاعٍ لِمَسَاكِينَ وَآصُعٍ لِوَاحِدٍ",
+    objectif: "Savoir comment répartir ses mesures entre les pauvres.",
+    matn: "وَدَفْعُ صَاعٍ لِمَسَاكِينَ وَآصُعٍ لِوَاحِدٍ",
+    regle_pratique: "Tu peux partager une seule mesure entre plusieurs pauvres. Tu peux aussi donner toutes les mesures de ta famille à un seul pauvre.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Tu as cinq mesures à donner, et tu connais une seule famille dans le besoin. Faut-il chercher quatre autres personnes ? Non : donne-lui tout. À l'inverse, tu vis seul, tu n'as qu'une mesure, et trois voisins manquent de tout. Partage-la. La règle est donc souple dans les deux sens. Abū Muṣʿab était plus strict : il voyait cette zakât comme une كَفَّارَة (kaffâra), une expiation, où l'on compte une part par personne. Pour lui, un pauvre ne reçoit pas plus d'une mesure. Mālik, dans une transmission de Muṭarrif, conseille aussi une mesure par pauvre, mais sans obliger. L'école retient la réponse de la Mudawwana : il n'y a pas de mal à tout donner à un seul.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, al-Mudawwana (par al-Dasūqī)", avis: "Un homme peut donner sa mesure et celles des siens à un seul pauvre.", statut: "non_precise" },
+      { auteur: "Abū Muṣʿab (par al-Dasūqī)", avis: "Donner plus d'une mesure à un même pauvre ne suffit pas.", statut: "qawl" },
+      { auteur: "Mālik, transmis par Muṭarrif (par al-Dasūqī)", avis: "Il est recommandé de donner à chaque pauvre la mesure d'une personne, sans que ce soit obligatoire.", statut: "qawl" },
+      { auteur: "Kitāb Ibn al-Mawwāz (par al-Mawwāq)", avis: "Partager sa propre mesure entre plusieurs pauvres : il n'y a pas de mal.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : les deux sont permis (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb s'arrête sur le mot آصُع (âṣouʿ), pluriel de « sâʿ » : certains l'ont pris pour une faute, à tort, dit an-Nawawī."
+    ],
+    divergences: [
+      "Al-Dardīr ajoute qu'il vaut mieux donner une mesure à chacun. Al-Dasūqī le corrige : c'est l'avis transmis par Muṭarrif, et non celui de la Mudawwana, pour qui les deux façons se valent."
+    ],
+    exemple: "Leïla donne pour cinq personnes. Elle porte les cinq mesures à une veuve de son immeuble, qui a des enfants à nourrir. Son frère vit seul : il partage son unique mesure entre deux étudiants sans ressources. Tous deux ont bien fait.",
+    erreurs_frequentes: [
+      "Garder ses mesures faute de trouver un pauvre pour chacune.",
+      "Croire qu'une mesure ne se partage pas."
+    ],
+    termes: [
+      { ar: "صَاع", translit: "sâʿ", def: "Mesure de capacité (quatre mudd), dont le Prophète se servait pour son ghousl." },
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." }
+    ],
+    quiz: [
+      { q: "Tu as cinq mesures à donner et tu connais une seule famille pauvre. Peux-tu tout lui donner ?", choix: ["Oui, si elle a cinq membres", "Non, il faut cinq familles", "Non, une mesure seulement", "Oui"], bonne: 3, explication: "« وَيَجُوزُ أَنْ يَدْفَعَهَا الرَّجُلُ عَنْهُ وَعَنْ عِيَالِهِ لَمِسْكِينٍ وَاحِدٍ » (al-Dasūqī)." },
+      { q: "Tu n'as qu'une mesure et tu connais trois pauvres. Peux-tu la partager ?", choix: ["Oui, mais il faut en ajouter deux", "Non", "Oui", "Non, sauf s'ils sont parents"], bonne: 2, explication: "« لَوْ أَعْطَى زَكَاةَ نَفْسِهِ وَحْدَهُ مَسَاكِينَ لَمْ يَكُنْ بِهِ بَأْسٌ » (Kitāb Ibn al-Mawwāz, par al-Mawwāq)." },
+      { q: "Qui refusait de donner plus d'une mesure à un même pauvre ?", choix: ["Abū Muṣʿab", "Khalīl", "Al-Dardīr", "Ibn al-Qāsim"], bonne: 0, explication: "« لَا يُجْزِئُ أَنْ يُعْطِيَ مِسْكِينًا وَاحِدًا أَكْثَرَ مِنْ صَاعٍ » (Abū Muṣʿab, par al-Dasūqī)." },
+      { q: "Mise en situation : Omar doit quatre mesures. Il en donne trois à une famille et partage la dernière entre deux voisins. Qu'en est-il ?", choix: ["La dernière mesure ne compte pas", "C'est interdit", "C'est permis", "Il doit recommencer"], bonne: 2, explication: "« وَدَفْعُ صَاعٍ لِمَسَاكِينَ وَآصُعٍ لِوَاحِدٍ » (Khalīl) : les deux façons sont permises." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "375" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 508 (Shamela 21604, page 507) ; témoins : al-Kharashī et al-ʿAdawī (91/586) ; al-Mawwāq (21611/968–969) ; ʿUlaysh (21614/628)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-15",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 15,
+    titre: "On peut donner de sa nourriture, même moins bonne que celle du pays, mais non par avarice",
+    titre_ar: "وَمِنْ قُوتِهِ الْأَدْوَنِ إلَّا لِشُحٍّ",
+    objectif: "Savoir quoi donner quand on mange moins bien que la plupart des gens.",
+    matn: "وَمِنْ قُوتِهِ الْأَدْوَنِ إلَّا لِشُحٍّ",
+    regle_pratique: "Tu n'as pas les moyens d'acheter la nourriture courante du pays : donne de ce que tu manges, même si c'est moins bon. Mais si tu manges moins bien par avarice, donne la nourriture du pays.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Donnée par avarice dans une nourriture moins bonne, elle ne suffit pas."
+    },
+    explication: "Deux hommes mangent de l'orge dans un pays de blé. Le premier n'a pas de quoi acheter du blé. Lui en demander serait trop dur : il donne de son orge, et tous les savants l'acceptent. Le second est riche, et mange de l'orge parce que dépenser lui fait mal. C'est le شُحّ (chouhh), l'avarice, même envers soi-même. Celui-là doit donner du blé : son avarice ne doit pas coûter au pauvre. Et un troisième homme, à l'aise, qui mange de l'orge par simple habitude, comme un Bédouin installé en ville ? Les savants divergent. La phrase de Khalīl semble l'accepter. L'avis retenu dit non : il a les moyens, il donne du blé.",
+    aqwal: [
+      { auteur: "Avis unanime (par al-Dasūqī)", avis: "Celui qui ne peut pas faire autrement donne de sa nourriture ; l'avare ne le peut pas.", statut: "non_precise" },
+      { auteur: "Khalīl, selon la lecture d'al-Ḥaṭṭāb", avis: "Celui qui mange moins bien par habitude peut donner de sa nourriture.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (par al-Dasūqī)", avis: "Par habitude, cela ne suffit pas.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé quand on n'a pas les moyens, « لِعَدَمِ قُدْرَتِهِ عَلَى قُوتِ أَهْلِ الْبَلَدِ » (al-Dardīr). Par habitude, non : l'avis de Khalīl est jugé faible, « وَالْمَذْهَبُ الْقَوْلُ بِعَدَمِ الْإِجْزَاءِ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb pense que Khalīl a choisi l'un des deux avis sur l'habitude, puisqu'il n'exclut que l'avare. Il ne dit pas lequel il préfère lui-même."
+    ],
+    divergences: [
+      "Manger moins bien pour se rendre humble : al-Dardīr et ʿUlaysh disent que cela ne permet pas de donner moins bon."
+    ],
+    exemple: "Dans un pays où l'on mange du blé, Moussa n'a que du millet : il donne du millet. Son patron pourrait s'offrir le meilleur pain, mais il se contente de millet pour économiser. Lui doit donner du blé. Sa mère, à l'aise elle aussi, préfère le millet de son enfance : l'avis retenu lui demande du blé.",
+    erreurs_frequentes: [
+      "Donner aux pauvres ce que l'on trouve de moins cher, alors que l'on pourrait donner la nourriture du pays.",
+      "Croire que celui qui n'a pas les moyens doit quand même donner la nourriture du pays."
+    ],
+    termes: [
+      { ar: "قُوت", translit: "qoût", def: "Nourriture de base : ce dont on vit." },
+      { ar: "شُحّ", translit: "chouhh", def: "Avarice, même envers soi-même." }
+    ],
+    quiz: [
+      { q: "Tu es trop pauvre pour acheter la nourriture courante du pays. Que donnes-tu ?", choix: ["Rien, jamais", "De l'argent", "La nourriture du pays, en t'endettant", "De ce que tu manges"], bonne: 3, explication: "« لِعَدَمِ قُدْرَتِهِ عَلَى قُوتِ أَهْلِ الْبَلَدِ » (al-Dardīr)." },
+      { q: "Un homme riche mange mal par avarice. Peut-il donner de cette nourriture ?", choix: ["Oui", "Non, cela ne suffit pas", "Oui, s'il en donne le double", "Oui, s'il est seul"], bonne: 1, explication: "« فَلَا يَجُوزُ وَلَا يُجْزِيهِ » (al-Dardīr)." },
+      { q: "Et celui qui a les moyens, mais mange ainsi par habitude ? Que retient al-Dasūqī ?", choix: ["Il ne doit rien", "C'est recommandé", "Cela ne suffit pas", "Cela suffit"], bonne: 2, explication: "« وَهُوَ ضَعِيفٌ وَالْمَذْهَبُ الْقَوْلُ بِعَدَمِ الْإِجْزَاءِ » (al-Dasūqī)." },
+      { q: "Mise en situation : dans un pays de riz, Fanta, sans ressources, ne mange que du sorgho. Il lui en reste une mesure le jour de la fête. Que fait-elle ?", choix: ["Elle ne doit rien", "Elle attend l'année suivante", "Elle emprunte pour acheter du riz", "Elle donne ce sorgho"], bonne: 3, explication: "« لَوْ كُلِّفَ أَنْ يُخْرِجَ مِنْ غَيْرِهِ لَكَانَ مِنْ بَابِ الْحَرَجِ وَالْمَشَقَّةِ » (Bahrām, par al-ʿAdawī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "375" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib porte « إلَّا الشُّحَّ » ; lire « إلَّا لِشُحٍّ », « sauf par avarice » (n° 1809).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 508 (Shamela 21604, page 507) ; témoins : al-Kharashī et al-ʿAdawī (91/586–587) ; al-Mawwāq (21611/969) ; ʿUlaysh (21614/628)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-15b",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 15,
+    titre: "On peut la donner un ou deux jours en avance",
+    titre_ar: "وَإِخْرَاجُهُ قَبْلَهُ بِكَالْيَوْمَيْنِ",
+    objectif: "Savoir de combien de jours on peut avancer la zakât al-fitr.",
+    matn: "وَإِخْرَاجُهُ قَبْلَهُ بِكَالْيَوْمَيْنِ",
+    regle_pratique: "Tu peux donner la zakât al-fitr un jour ou deux avant la fête. Trois jours, c'est déjà trop, selon l'avis retenu.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Donnée plus tôt, et déjà consommée par le pauvre le jour de la fête, elle ne suffit pas."
+    },
+    explication: "La veille d'une fête, on a mille choses à faire, et la famille à qui tu veux donner habite loin. Peux-tu t'en occuper avant ? Oui, un jour ou deux, répond Ibn al-Qāsim. Khalīl écrit « deux jours environ », car il suit al-Jallāb, qui allait jusqu'à trois. Al-Dasūqī préfère s'en tenir à la Mudawwana : deux, pas trois. Et au début du ramadan ? Ibn Yūnus répond que cela ne se fait pas. Une précision qui rassure : si le pauvre a encore ta mesure chez lui au moment où l'obligation naît (fiche 04), elle compte de toute façon, quel que soit le jour où tu l'as donnée. C'est comme si tu la lui donnais à cet instant.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, al-Mudawwana (par al-Mawwāq)", avis: "Donnée un jour ou deux avant la fête, elle suffit.", statut: "non_precise" },
+      { auteur: "Al-Jallāb (par al-Dardīr)", avis: "Jusqu'à trois jours.", statut: "qawl" },
+      { auteur: "Al-Bājī (par al-Mawwāq) ; Saḥnūn", avis: "L'avis répandu est qu'elle ne suffit pas avant l'heure.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : un jour ou deux ; « وَهُوَ الْمُعْتَمَدُ فَلَا يَجُوزُ إخْرَاجُهَا قَبْلَهُ بِثَلَاثَةِ أَيَّامٍ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Elle se perd avant la fête, alors que tu l'avais mise en route un jour ou deux avant : al-Lakhmī dit qu'elle ne suffit pas ; at-Tūnisī, qu'elle suffit, puisque le moment était permis.",
+      "Al-Bājī dit répandu l'avis contraire ; al-Dardīr et al-Dasūqī ne le suivent pas."
+    ],
+    exemple: "La fête est attendue vendredi. Nadir part en voyage jeudi matin. Mercredi, il porte ses trois mesures à une famille. C'est accepté. Son collègue avait donné les siennes au milieu du ramadan, et tout a été mangé depuis : il doit les donner de nouveau.",
+    erreurs_frequentes: [
+      "Donner la zakât al-fitr au début du ramadan.",
+      "Confondre avec la zakât de l'argent, que l'on peut avancer d'un mois (zak-01-07-38)."
+    ],
+    termes: [
+      { ar: "تَعْجِيل", translit: "taʿjîl", def: "Fait d'avancer un acte ; ici, donner sa zakât avant la fin de l'année." }
+    ],
+    quiz: [
+      { q: "De combien de jours peut-on l'avancer, selon l'avis retenu ?", choix: ["Trente", "Dix", "Un ou deux", "Aucun"], bonne: 2, explication: "« إنْ أَدَّاهَا قَبْلَ الْفِطْرِ بِيَوْمٍ أَوْ يَوْمَيْنِ أَجْزَأَهُ » (Ibn al-Qāsim, par al-Mawwāq)." },
+      { q: "Et trois jours avant, selon al-Dasūqī ?", choix: ["Ce n'est pas permis", "C'est recommandé", "C'est obligatoire en voyage", "C'est permis aux riches seulement"], bonne: 0, explication: "« وَهُوَ الْمُعْتَمَدُ فَلَا يَجُوزُ إخْرَاجُهَا قَبْلَهُ بِثَلَاثَةِ أَيَّامٍ » (al-Dasūqī)." },
+      { q: "Tu as donné trop tôt, mais le pauvre a encore la mesure entière quand la fête arrive. Qu'en est-il ?", choix: ["Elle ne compte pas", "Elle compte, tous sont d'accord", "Il doit te la rendre", "Elle compte pour la moitié"], bonne: 1, explication: "« وَإِلَّا أَجْزَأَتْ اتِّفَاقًا » (al-Dardīr)." },
+      { q: "Mise en situation : la fête est samedi, et Sarah ne sera pas chez elle. Quel jour peut-elle donner, au plus tôt ?", choix: ["Jeudi", "Le premier jour du ramadan", "Lundi", "Dimanche, après la fête"], bonne: 0, explication: "« بِيَوْمٍ أَوْ يَوْمَيْنِ » (Ibn al-Qāsim, par al-Mawwāq) : deux jours avant samedi, c'est jeudi." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "375" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr, al-Dasūqī et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 508 (Shamela 21604, page 507) ; témoins : al-Kharashī et al-ʿAdawī (91/587) ; al-Mawwāq (21611/969–970) ; ʿUlaysh (21614/628)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-16",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 16,
+    titre: "Même si on la distribue soi-même ? Deux lectures",
+    titre_ar: "وَهَلْ مُطْلَقًا أَوْ لِمُفَرِّقٍ تَأْوِيلَانِ",
+    objectif: "Savoir si l'on peut distribuer soi-même une zakât al-fitr donnée en avance.",
+    matn: "وَهَلْ مُطْلَقًا أَوْ لِمُفَرِّقٍ تَأْوِيلَانِ",
+    regle_pratique: "Tu veux la donner un jour ou deux avant la fête : tu peux la remettre toi-même au pauvre, ou la confier à quelqu'un qui la distribuera. C'est l'avis le plus fort.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Ibn al-Qāsim a dit : « Un jour ou deux avant, cela suffit. » Mais à qui la remet-on, ces jours-là ? La phrase ne le dit pas, et deux commentateurs l'ont comprise autrement. Khalīl écrit donc تَأْوِيلَانِ (ta'wîlâni), « deux lectures ». Pour al-Lakhmī, peu importe : au pauvre, ou à un intermédiaire. Pour Ibn Yūnus, elle parle seulement de celui qui la confie à une personne chargée de distribuer, comme le faisait ʿUmar. Si tu la donnes toi-même au pauvre deux jours avant, elle ne compterait pas. Al-Ḥaṭṭāb choisit la première lecture : c'est le sens le plus simple des mots de la Mudawwana, et la plupart des savants l'ont suivie.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Dasūqī)", avis: "On peut l'avancer, que l'on distribue soi-même ou par un autre.", statut: "rajih" },
+      { auteur: "Ibn Yūnus (par al-Dasūqī)", avis: "On peut l'avancer seulement si on la confie à quelqu'un qui distribue.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « سَوَاءٌ دَفَعَهَا بِنَفْسِهِ أَوْ لِمَنْ يُفَرِّقُهَا، وَهُوَ الْمَذْهَبُ » (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb retient la première lecture : « وَالْأَرْجَحُ الْإِجْزَاءُ مُطْلَقًا؛ لِأَنَّهُ ظَاهِرُ لَفْظِ الْمُدَوَّنَةِ ».",
+    tanbihat: [
+      "Les deux lectures ont été dites répandues.",
+      "La discussion ne vaut que si le pauvre a déjà consommé la mesure avant le moment de l'obligation. S'il l'a encore, elle compte, sans désaccord (al-Lakhmī)."
+    ],
+    divergences: [],
+    exemple: "Deux jours avant la fête, Karima porte une mesure de riz à sa voisine. Le même jour, son mari confie la sienne à un ami qui connaît des familles pauvres et la leur portera le matin de la fête. Selon l'avis le plus fort, les deux sont quittes. Selon Ibn Yūnus, seul le mari l'est, si la voisine a déjà tout mangé.",
+    erreurs_frequentes: [
+      "Croire que l'on est toujours obligé de passer par un intermédiaire.",
+      "Confier sa mesure à quelqu'un sans savoir s'il la donnera à temps."
+    ],
+    termes: [
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." },
+      { ar: "مُفَرِّق", translit: "moufarriq", def: "Répartiteur : celui qui distribue la zakât à ceux qui y ont droit." }
+    ],
+    quiz: [
+      { q: "Deux jours avant la fête, peux-tu remettre toi-même la mesure au pauvre, selon l'avis le plus fort ?", choix: ["Non", "Oui", "Non, sauf en voyage", "Oui, mais il faut la redonner"], bonne: 1, explication: "« سَوَاءٌ دَفَعَهَا بِنَفْسِهِ أَوْ لِمَنْ يُفَرِّقُهَا، وَهُوَ الْمَذْهَبُ » (al-Dardīr)." },
+      { q: "Que demande la lecture d'Ibn Yūnus ?", choix: ["De la donner la nuit", "De la donner en argent", "De la donner deux fois", "De la confier à quelqu'un qui distribue"], bonne: 3, explication: "« لِمُفَرِّقٍ » (Khalīl) : à une personne chargée de distribuer." },
+      { q: "Pourquoi al-Ḥaṭṭāb choisit-il la première lecture ?", choix: ["C'est la plus récente", "C'est le sens apparent de la Mudawwana", "C'est celle de sa ville", "C'est la plus sévère"], bonne: 1, explication: "« وَالْأَرْجَحُ الْإِجْزَاءُ مُطْلَقًا؛ لِأَنَّهُ ظَاهِرُ لَفْظِ الْمُدَوَّنَةِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : la veille de la fête, Adam remet ses mesures à une famille pauvre, qui les garde pour le repas du lendemain. Que disent les savants ?", choix: ["Elles comptent, sans désaccord", "Elles ne comptent pas", "Il doit attendre midi", "Les deux lectures s'opposent sur ce cas"], bonne: 0, explication: "« كَانَ كَمَنْ ابْتَدَأَ دَفْعَهَا حِينَئِذٍ » (al-Lakhmī, par al-Ḥaṭṭāb) : c'est comme s'il les donnait au moment voulu." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "375" },
+    alertes: [
+      "Texte : le Mukhtaṣar seul omet « أَوْ » ; al-Mawwāq porte « أَوْ إلَّا لِمُفَرِّقٍ » ; même sens (n° 1810).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 508 (Shamela 21604, page 507) ; témoins : al-Kharashī et al-ʿAdawī (91/587) ; al-Mawwāq (21611/970) ; ʿUlaysh (21614/628–629)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-17",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 17,
+    titre: "Une fois le jour de la fête passé, on la doit toujours",
+    titre_ar: "وَلَا تَسْقُطُ بِمُضِيِّ زَمَنِهَا",
+    objectif: "Savoir ce que devient une zakât al-fitr que l'on n'a pas donnée à temps.",
+    matn: "وَلَا تَسْقُطُ بِمُضِيِّ زَمَنِهَا",
+    regle_pratique: "Tu pouvais la donner, et le jour de la fête est passé : tu la dois toujours, même des années après. Retarder ainsi sans raison est un péché. Mais si tu n'avais rien ce jour-là, tu ne dois rien.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La retarder au-delà du jour de la fête, alors qu'on pouvait donner, est un péché ; elle reste due."
+    },
+    explication: "Tu retrouves un vieux carnet et tu comprends que tu n'as rien donné, il y a trois ans. Trop tard ? Non. La Mudawwana est nette : celui qui pouvait et ne l'a pas fait la doit pour toutes les années passées. Le sacrifice de l'autre grande fête, l'أُضْحِيَّة (oudhiyya), ne se rattrape pourtant pas. Pourquoi cette différence ? Al-Ḥaṭṭāb explique : le sacrifice montre à tous un signe de la religion, et son moment est passé. La zakât al-fitr, elle, répond à un besoin, et le besoin est là tous les jours. Pour chaque année oubliée, compte les personnes que tu devais faire vivre cette année-là, et non aujourd'hui.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Ḥaṭṭāb)", avis: "Celui qui avait de quoi et l'a retardée la doit pour les années passées.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, al-Mudawwana (par al-Mawwāq)", avis: "Celui qui n'avait rien ces années-là, puis s'enrichit, ne doit rien pour le passé.", statut: "non_precise" },
+      { auteur: "Mukhtaṣar al-Waqār (par al-Ḥaṭṭāb)", avis: "On compte, pour chaque année, ce que l'on devait alors, pour soi et pour les siens.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَأَثِمَ إنْ أَخَّرَهَا عَنْ يَوْمِ الْفِطْرِ مَعَ الْقُدْرَةِ » (al-Dardīr) : elle reste due, et c'est un péché de la retarder quand on pouvait donner.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Mise en route à temps, puis perdue : on n'en répond pas. Mise en route hors de son temps, puis perdue : on la doit (Ibn Rāshid).",
+      "Tu l'avais mise de côté, puis tu as eu des dettes : elle va aux pauvres, et non à tes créanciers (Ibn al-Mawwāz)."
+    ],
+    divergences: [],
+    exemple: "Il y a deux ans, Gabriel était marié, avec deux enfants, et il a oublié la zakât al-fitr. L'an dernier aussi. Il fait le compte : quatre personnes, deux années, huit mesures. Il les donne cette semaine. Il y a trois ans, étudiant et sans un sou, il n'avait rien : pour cette année-là, il ne doit rien.",
+    erreurs_frequentes: [
+      "Se dire que l'occasion est passée et ne rien faire.",
+      "Compter les années où l'on n'avait vraiment pas de quoi donner."
+    ],
+    termes: [
+      { ar: "قَضَاء", translit: "qadâ'", def: "Rattrapage : faire la prière après la sortie de son temps." },
+      { ar: "أُضْحِيَّة", translit: "oudhiyya", def: "Bête sacrifiée le jour de la fête du sacrifice." }
+    ],
+    quiz: [
+      { q: "Tu pouvais la donner et tu as oublié. Le jour de la fête est passé. La dois-tu encore ?", choix: ["Non", "Non, il faut jeûner à la place", "Oui, mais seulement la moitié", "Oui"], bonne: 3, explication: "« وَإِنْ أَخَّرَهَا الْوَاجِدُ فَعَلَيْهِ قَضَاؤُهَا لِمَاضِي السِّنِينَ » (al-Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Il y a cinq ans, tu n'avais rien ce jour-là. Dois-tu rattraper cette année ?", choix: ["Non", "Oui, si tu es riche aujourd'hui", "Oui", "Oui, le double"], bonne: 0, explication: "« وَأَمَّا لَوْ مَضَى زَمَنُهَا، وَهُوَ مُعْسِرٌ فِيهِ فَإِنَّهَا تَسْقُطُ عَنْهُ » (al-Dasūqī)." },
+      { q: "Pourquoi se rattrape-t-elle, alors que le sacrifice de la fête ne se rattrape pas ?", choix: ["Parce que le grain se garde longtemps", "Parce qu'elle est plus ancienne", "Parce que le besoin des pauvres existe tous les jours", "Parce qu'elle coûte moins cher"], bonne: 2, explication: "« سَدُّ الْخَلَّةِ وَهُوَ حَاصِلٌ فِي كُلِّ وَقْتٍ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Samira a oublié trois années de suite. Chaque année, elle devait donner pour elle seule, et elle en avait les moyens. Combien de mesures doit-elle ?", choix: ["Six", "Trois", "Une", "Aucune"], bonne: 1, explication: "« بِقَدْرِ مَا كَانَ يَلْزَمُهُ مِنْ ذَلِكَ » (Mukhtaṣar al-Waqār, par al-Ḥaṭṭāb) : une par année." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "376-377" },
+    alertes: [
+      "Texte : al-Mawwāq (21611/970) porte « الْوَاحِدُ » ; lire « الْوَاجِدُ », « celui qui a de quoi », comme dans Mawāhib (n° 1816). Mawāhib (569/927) porte « وَمَنَعَ أَيْسَرَ بَعْدَ أَعْوَامٍ لَمْ يَقْبِضْهَا » ; lire « وَمَنْ أَيْسَرَ … لَمْ يَقْضِهَا », « celui qui devient aisé après des années ne la rattrape pas », comme chez al-Dasūqī, imprimé « يَقْضِيهَا » (n° 1817).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 508 (Shamela 21604, page 507) ; témoins : al-Kharashī et al-ʿAdawī (91/587) ; al-Mawwāq (21611/970) ; ʿUlaysh (21614/629)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-18",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 18,
+    titre: "On ne la donne qu'à un pauvre, musulman et libre (la dernière condition relève du droit ancien)",
+    titre_ar: "وَإِنَّمَا تُدْفَعُ لِحُرٍّ مُسْلِمٍ فَقِيرٍ",
+    objectif: "Savoir à qui l'on donne la zakât al-fitr.",
+    matn: "وَإِنَّمَا تُدْفَعُ لِحُرٍّ مُسْلِمٍ فَقِيرٍ",
+    regle_pratique: "Donne-la à une personne pauvre et musulmane. Les autres catégories de la zakât des biens, comme l'endetté ou le voyageur, n'y ont pas droit à ce titre. La condition d'être libre relève du droit ancien.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Donnée en connaissance de cause à quelqu'un qui n'y a pas droit, elle ne suffit pas (Abū al-Ḥasan, par al-Ḥaṭṭāb)."
+    },
+    explication: "La zakât des biens va à huit catégories (zak-01-07-01). Celle-ci n'en garde qu'une : le pauvre. Elle a été voulue pour lui, ce jour-là. Une personne endettée ? Oui, si elle est pauvre ; non, du seul fait de sa dette. Un voyageur à court d'argent ? Oui, s'il n'a pas de quoi manger là où il est ; non, pour payer son billet de retour. Mais pauvre comment ? Pour l'avis répandu, comme pour l'autre zakât : celui qui n'a pas de quoi vivre l'année. Al-Lakhmī est plus exigeant : celui qui n'a rien pour la journée, puisque le but est de lui éviter de mendier ce jour-là. Tu peux la donner à un cousin, à une tante, à ton frère, s'ils sont pauvres et que tu n'es pas obligé de les faire vivre.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Ḥaṭṭāb)", avis: "Le pauvre est ici le même que pour la zakât des biens.", statut: "mashhur" },
+      { auteur: "Al-Lakhmī (par al-Dasūqī)", avis: "Seulement celui qui n'a pas de quoi manger ce jour-là.", statut: "qawl" },
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "On ne la donne ni à un non-musulman ni à un esclave.", statut: "non_precise" },
+      { auteur: "Ash-Shāmil (par al-Ḥaṭṭāb)", avis: "On peut la donner à un proche que l'on n'est pas obligé d'entretenir, selon l'avis le plus clair.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : « فَتُدْفَعُ لِمَالِكِ نِصَابٍ لَا يَكْفِيهِ عَامَهُ » (al-Dardīr) : même à celui qui possède le minimum, si cela ne lui suffit pas pour l'année ; et aux autres seulement « بِوَصْفِ الْفَقْرِ », parce qu'ils sont pauvres. Al-Dardīr en exclut aussi les descendants de Hāshim.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Une femme peut la donner à son mari pauvre. Un mari ne peut pas la donner à sa femme, même pauvre : il doit déjà la faire vivre (ash-Shāmil).",
+      "Donnée par erreur à quelqu'un qui n'y a pas droit : on la lui reprend s'il l'a encore ; sinon, les règles sont celles de la fiche zak-01-07-35.",
+      "Le démuni y a droit à plus forte raison que le pauvre."
+    ],
+    divergences: [
+      "Personne à qui la donner sur place : on l'envoie au pays le plus proche. Le transport est payé par celui qui la donne, et non pris sur la mesure (al-Dasūqī).",
+      "Al-Mawwāq rapporte qu'on ne la donne pas à celui qui possède le minimum (nisâb), sans désaccord connu. Al-Dardīr l'admet, si ce minimum ne suffit pas pour l'année.",
+      "Ibn al-Ḥājib semble l'ouvrir aux huit catégories. Khalīl et al-Ḥaṭṭāb ne le suivent pas."
+    ],
+    exemple: "Pour la fête, Fatou hésite entre trois personnes : un ami qui gagne bien sa vie mais rembourse un gros crédit ; sa tante, veuve, qui n'arrive pas à la fin du mois ; et sa propre fille, étudiante, qu'elle fait vivre. Elle donne à sa tante. L'ami n'est pas pauvre, et la fille est déjà à sa charge.",
+    erreurs_frequentes: [
+      "La donner à quelqu'un parce qu'il a des dettes, sans regarder s'il est pauvre.",
+      "La donner à un proche que l'on doit déjà faire vivre."
+    ],
+    termes: [
+      { ar: "مِسْكِين", translit: "miskîn", def: "Démuni : celui qui n'a rien du tout. Certains savants en font un synonyme de « pauvre »." },
+      { ar: "زَكَاةُ الْفِطْرِ", translit: "zakâtou l-fitr", def: "Zakât de la fin du ramadan : une mesure de nourriture pour chaque personne." }
+    ],
+    quiz: [
+      { q: "À qui donne-t-on la zakât al-fitr ?", choix: ["À une personne pauvre", "À celui qui prie le mieux", "À l'une des huit catégories, au choix", "Au responsable de la collecte"], bonne: 0, explication: "« بَلْ بِوَصْفِ الْفَقْرِ » (al-Dardīr) : parce qu'elle est pauvre." },
+      { q: "Ta sœur est pauvre, et tu n'es pas obligé de la faire vivre. Peux-tu lui donner ?", choix: ["Oui, mais une demi-mesure", "Oui", "Non", "Non, jamais à la famille"], bonne: 1, explication: "« وَجَازَ دَفْعُهَا لِأَقَارِبِهِ الَّذِينَ لَا تَلْزَمُهُ نَفَقَتُهُمْ » (al-Dardīr)." },
+      { q: "Un mari peut-il la donner à sa femme pauvre ?", choix: ["Oui", "Oui, si elle a des dettes", "Non, il doit déjà la faire vivre", "Oui, le jour de la fête seulement"], bonne: 2, explication: "« وَلَا يَجُوزُ لَهُ دَفْعُهَا لَهَا وَلَوْ كَانَتْ فَقِيرَةً » (ash-Shāmil, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : personne n'est pauvre dans la commune de Rémi. Il envoie ses mesures dans la ville voisine. Qui paie le transport, selon al-Dasūqī ?", choix: ["Personne ne peut les envoyer", "Le pauvre qui les reçoit", "On le prend sur les mesures", "Rémi, en plus des mesures"], bonne: 3, explication: "« لَا مِنْهَا لِئَلَّا يَنْقُصَ الصَّاعُ » (al-Dasūqī) : non sur elle, pour que la mesure reste entière." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "376-377" },
+    alertes: [
+      "Texte : qui a dit quoi sur le pauvre ? Al-Ḥaṭṭāb et Ibn ʿArafa rattachent à Abū Muṣʿab l'idée d'une aide pour la seule journée ; al-Dasūqī et ʿUlaysh lui attribuent l'autre avis. Al-Ḥaṭṭāb résume l'avis d'al-Lakhmī ainsi : seul y a droit celui qui ne possède pas le minimum (nisâb). Les avis sont sûrs, non leur auteur (n° 1818).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 508–509 (Shamela 21604, pages 507–508) ; témoins : al-Kharashī et al-ʿAdawī (91/587) ; al-Mawwāq (21611/970–971) ; ʿUlaysh (21614/629)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-syn",
+    type: "synthese",
+    kitab: "zak", bab: "01", fasl: "08",
+    titre: "La zakât de la fin du ramadan (zakât al-fitr)",
+    quiz: [
+      { q: "Mise en situation : Yann vit avec sa femme, qui gagne plus que lui, et leurs trois jeunes enfants. Combien de mesures donne-t-il ?", choix: ["Une", "Cinq", "Quatre", "Trois"], bonne: 1, explication: "Voir la fiche 06 : pour lui, pour sa femme même riche, et pour les trois enfants." },
+      { q: "Tu n'as pas de mesure chez toi. Comment compter un sâʿ ?", choix: ["Quatre fois ce que contiennent deux mains réunies", "Une poignée d'une seule main", "Un kilo exactement", "Dix fois deux mains réunies"], bonne: 0, explication: "Voir la fiche 01." },
+      { q: "Le jour de la fête, il te reste juste une mesure après le repas des tiens, et tu crains de manquer dans deux jours. Que fais-tu ?", choix: ["Tu attends la semaine suivante", "Tu la gardes", "Tu la donnes", "Tu en donnes la moitié"], bonne: 2, explication: "Voir la fiche 02." },
+      { q: "Dans ton pays, on se nourrit surtout de riz. Tu préfères les dattes. Que donnes-tu, en principe ?", choix: ["Des dattes", "Du riz", "Ce qui coûte le moins", "Des lentilles"], bonne: 1, explication: "Voir la fiche 05 : c'est la nourriture du pays qui compte." },
+      { q: "Quel est le meilleur moment pour la donner ?", choix: ["Après l'aube, avant la prière de la fête", "Le soir de la fête", "Une semaine après la fête", "Au milieu du ramadan"], bonne: 0, explication: "Voir la fiche 07." },
+      { q: "Mise en situation : tu veux être plus généreux que la mesure. Que fais-tu ?", choix: ["Tu donnes deux aliments mélangés", "Tu ne donnes rien de plus", "Tu donnes la mesure, et le reste à part", "Tu doubles la mesure"], bonne: 2, explication: "Voir la fiche 12." },
+      { q: "Tu pars en voyage. Quand ta famille peut-elle donner pour toi ?", choix: ["Jamais", "Quand elle veut, sans te le dire", "Seulement si tu pars un an", "Si tu le lui as demandé, ou si c'est l'habitude"], bonne: 3, explication: "Voir la fiche 13b." },
+      { q: "Mise en situation : la fête est attendue dimanche. Quel jour peux-tu la donner au plus tôt, selon l'avis retenu ?", choix: ["Mercredi", "Vendredi", "Le mardi d'avant", "Le premier jour du ramadan"], bonne: 1, explication: "Voir la fiche 15b : un ou deux jours avant." },
+      { q: "L'an dernier, tu pouvais la donner, et tu as oublié. Que dois-tu ?", choix: ["Rien, c'est trop tard", "La donner seulement si tu en as envie", "Jeûner un mois", "La donner maintenant"], bonne: 3, explication: "Voir la fiche 17." },
+      { q: "Un ami gagne bien sa vie, mais il a un gros crédit. Peux-tu lui donner ta zakât al-fitr ?", choix: ["Oui, parce qu'il a une dette", "Oui, s'il est voyageur", "Non, il n'est pas pauvre", "Oui, deux mesures au plus"], bonne: 2, explication: "Voir la fiche 18." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-313 */
 ]);
