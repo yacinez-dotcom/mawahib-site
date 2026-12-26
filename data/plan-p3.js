@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.20 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.21 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -62,7 +62,12 @@
           21604/491–503), contrôlés sur al-Kharashī (91/566–582), al-Mawwāq (21611/929–959), ʿUlaysh (21614/605–623) et le
           Mukhtaṣar seul (11355/87–88) (unité 298, n° 1757 à 1772).
    v1.19 : titre de zak-01-07-12c précisé, « selon Khalīl » : l'avis jugé le plus fort est différent (unité 301).
-   v1.20 : titre de zak-01-07-34 précisé, « selon Khalīl » : d'autres savants de l'école disent qu'elle compte (unité 306). */
+   v1.20 : titre de zak-01-07-34 précisé, « selon Khalīl » : d'autres savants de l'école disent qu'elle compte (unité 306).
+   v1.21 : faṣl zak-01-08 (« فَصْلٌ يَجِبُ بِالسُّنَّةِ صَاعٌ … », la zakât al-fitr), 26 segments : 18 lemmes du « ص » de Mawāhib (t. 2,
+          p. 364–377, Shamela 569/914–927 ; 19 annoncés en v1.7), dont 3 partagés en deux segments ou plus, et 4 segments sans « ص »,
+          d'après al-Dardīr (t. 1, p. 504–509, Shamela 21604/503–508), contrôlés sur al-Kharashī (91/581–587), al-Mawwāq
+          (21611/959–972), ʿUlaysh (21614/623–629) et le Mukhtaṣar seul (11355/89) (unité 309, n° 1803 à 1810).
+          Le livre de la zakât est entièrement relevé ; le kitāb suivant ira dans data/plan-p4.js. */
 App.data.completerPlan({
   kutub: [
     {
@@ -785,12 +790,39 @@ App.data.completerPlan({
                 { id: "zak-01-07-43c", titre: "Le voyageur donne pour ce qu'il a avec lui et pour ce qu'il a laissé, à deux conditions", titre_ar: "وَزَكَّى مُسَافِرٌ مَا مَعَهُ وَمَا غَابَ إنْ لَمْ يَكُنْ مُخْرِجٌ وَلَا ضَرُورَةَ" } /* sans « ص » ; al-Dardīr, t. 1, p. 504 ; al-Dardīr : « مُخْرَجٌ » (n° 1772) */
               ]
             },
-            /* zak-01-08 — t. 2, p. 364–377 (569/914–927) — 19 lemmes ; al-Dardīr, t. 1, p. 504–509 (21604/503–508) ; masāʾil à relever */
+            /* zak-01-08 — t. 2, p. 364–377 (569/914–927) — 18 lemmes du « ص » (19 annoncés en v1.7) ; al-Dardīr, t. 1, p. 504–509 (21604/503–508) */
             {
               id: "zak-01-08",
               titre: "La zakât de la fin du ramadan (zakât al-fitr)",
               titre_ar: "فَصْلٌ يَجِبُ بِالسُّنَّةِ صَاعٌ أَوْ جُزْؤُهُ",
-              masail: []
+              masail: [
+                { id: "zak-01-08-01", titre: "Un sâʿ de nourriture par personne : la Sunna le rend obligatoire ; si l'on a moins, on donne ce que l'on peut", titre_ar: "يَجِبُ بِالسُّنَّةِ صَاعٌ أَوْ جُزْؤُهُ" }, /* t. 2, p. 364 */
+                { id: "zak-01-08-02", titre: "Si l'on possède plus que la nourriture du jour, pour soi et pour les siens", titre_ar: "عَنْهُ فَضَلَ عَنْ قُوتِهِ وَقُوتِ عِيَالِهِ" }, /* t. 2, p. 366 ; « ص » : « فَضْلٌ » (n° 1803) */
+                { id: "zak-01-08-03", titre: "Même en empruntant, si l'on espère pouvoir rembourser", titre_ar: "وَإِنْ بِتَسَلُّفٍ" }, /* t. 2, p. 366 */
+                { id: "zak-01-08-04", titre: "Due au coucher du soleil, la veille de la fête, ou à l'aube ? Les savants divergent", titre_ar: "وَهَلْ بِأَوَّلِ لَيْلَةِ الْعِيدِ أَوْ بِفَجْرِهِ خِلَافٌ" }, /* t. 2, p. 367 (n° 1810) */
+                { id: "zak-01-08-05", titre: "On la donne dans l'aliment principal du pays, parmi neuf aliments", titre_ar: "مِنْ أَغْلَبِ الْقُوتِ مِنْ مُعَشَّرٍ أَوْ أَقِطٍ غَيْرَ عَلَسٍ" }, /* t. 2, p. 367 */
+                { id: "zak-01-08-05b", titre: "Sauf si l'on s'y nourrit d'autre chose", titre_ar: "إلَّا أَنْ يُقْتَاتَ غَيْرُهُ" }, /* même « ص » que 05 ; « ص » : « يَقْتَاتَ غَيْرَهُ » (n° 1804) */
+                { id: "zak-01-08-06", titre: "On la donne aussi pour les musulmans que l'on doit faire vivre : la famille et l'épouse", titre_ar: "وَعَنْ كُلِّ مُسْلِمٍ يَمُونُهُ بِقَرَابَةٍ أَوْ زَوْجِيَّةٍ" }, /* t. 2, p. 370 (n° 1805) */
+                { id: "zak-01-08-06b", titre: "Et même pour l'épouse de son père, et pour leur domestique esclave (droit ancien)", titre_ar: "وَإِنْ لِأَبٍ وَخَادِمِهَا" }, /* même « ص » que 06 */
+                { id: "zak-01-08-06c", titre: "Et pour son esclave, même en fuite si l'on espère son retour (droit ancien)", titre_ar: "أَوْ رِقٍّ وَلَوْ مُكَاتَبًا وَآبِقًا رُجِيَ" }, /* même « ص » que 06 (n° 1805) */
+                { id: "zak-01-08-06d", titre: "L'esclave vendu sous condition, ou prêté pour servir : qui la donne pour lui ? (droit ancien)", titre_ar: "وَمَبِيعًا بِمُوَاضَعَةٍ أَوْ خِيَارٍ وَمُخْدَمًا إلَّا لِحُرِّيَّةٍ فَعَلَى مُخْدَمِهِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 507 (n° 1806) */
+                { id: "zak-01-08-06e", titre: "L'esclave de plusieurs maîtres, ou libéré en partie : chacun donne selon sa part (droit ancien)", titre_ar: "وَالْمُشْتَرَكُ وَالْمُبَعَّضُ بِقَدْرِ الْمِلْكِ وَلَا شَيْءَ عَلَى الْعَبْدِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 507 */
+                { id: "zak-01-08-06f", titre: "L'esclave acheté par une vente non valable : c'est à l'acheteur de donner (droit ancien)", titre_ar: "وَالْمُشْتَرَى فَاسِدًا عَلَى مُشْتَرِيهِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 507 */
+                { id: "zak-01-08-07", titre: "Il est recommandé de la donner entre l'aube et la prière de la fête", titre_ar: "وَنُدِبَ إخْرَاجُهَا بَعْدَ الْفَجْرِ قَبْلَ الصَّلَاةِ" }, /* t. 2, p. 372 ; « ص » : « قَبْلَ الصَّلَاةِ » seulement */
+                { id: "zak-01-08-08", titre: "Et de donner de sa propre nourriture, si elle est meilleure que celle du pays", titre_ar: "وَمِنْ قُوتِهِ الْأَحْسَنِ" }, /* t. 2, p. 373 */
+                { id: "zak-01-08-09", titre: "Et de tamiser le blé ; c'est obligatoire s'il est trop mêlé", titre_ar: "وَغَرْبَلَةُ الْقَمْحِ إلَّا الْغَلِثَ" }, /* t. 2, p. 373 ; « ص » : « إلَّا الْغَلَثَ » seulement (n° 1807) */
+                { id: "zak-01-08-10", titre: "Et de la donner si l'on cesse d'être pauvre, ou esclave, le jour de la fête", titre_ar: "وَدَفْعُهَا لِزَوَالِ فَقْرٍ وَرِقٍّ يَوْمَهُ" }, /* t. 2, p. 373 (n° 1808) */
+                { id: "zak-01-08-11", titre: "Et de la remettre à l'autorité juste", titre_ar: "وَلِلْإِمَامِ الْعَدْلِ" }, /* t. 2, p. 373 */
+                { id: "zak-01-08-12", titre: "Et de ne pas donner plus que la mesure", titre_ar: "وَعَدَمُ زِيَادَةٍ" }, /* t. 2, p. 373 */
+                { id: "zak-01-08-13", titre: "Et que le voyageur la donne lui-même", titre_ar: "وَإِخْرَاجُ الْمُسَافِرِ" }, /* t. 2, p. 374 */
+                { id: "zak-01-08-13b", titre: "Mais sa famille peut la donner pour lui", titre_ar: "وَجَازَ إخْرَاجُ أَهْلِهِ عَنْهُ" }, /* même « ص » que 13 */
+                { id: "zak-01-08-14", titre: "On peut partager une mesure entre plusieurs pauvres, ou en donner plusieurs à un seul", titre_ar: "وَدَفْعُ صَاعٍ لِمَسَاكِينَ وَآصُعٍ لِوَاحِدٍ" }, /* t. 2, p. 375 ; « ص » : « وَآصُعٍ لِوَاحِدٍ » seulement */
+                { id: "zak-01-08-15", titre: "On peut donner de sa nourriture, même moins bonne que celle du pays, mais non par avarice", titre_ar: "وَمِنْ قُوتِهِ الْأَدْوَنِ إلَّا لِشُحٍّ" }, /* t. 2, p. 375 (n° 1809) */
+                { id: "zak-01-08-15b", titre: "On peut la donner un ou deux jours en avance", titre_ar: "وَإِخْرَاجُهُ قَبْلَهُ بِكَالْيَوْمَيْنِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 508 */
+                { id: "zak-01-08-16", titre: "Même si on la distribue soi-même ? Deux lectures", titre_ar: "وَهَلْ مُطْلَقًا أَوْ لِمُفَرِّقٍ تَأْوِيلَانِ" }, /* t. 2, p. 375 (n° 1810) */
+                { id: "zak-01-08-17", titre: "Une fois le jour de la fête passé, on la doit toujours", titre_ar: "وَلَا تَسْقُطُ بِمُضِيِّ زَمَنِهَا" }, /* t. 2, p. 376 */
+                { id: "zak-01-08-18", titre: "On ne la donne qu'à un pauvre, musulman et libre (la dernière condition relève du droit ancien)", titre_ar: "وَإِنَّمَا تُدْفَعُ لِحُرٍّ مُسْلِمٍ فَقِيرٍ" } /* t. 2, p. 376 */
+              ]
             }
           ]
         }
