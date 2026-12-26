@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.15 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.16 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -51,7 +51,8 @@
           (t. 2, p. 318–334, Shamela 569/868–884), en 33 numéros, et 24 segments sans « ص », d'après al-Dardīr (t. 1, p. 472–486,
           Shamela 21604/471–485), contrôlés sur al-Kharashī (91/549–561), al-Mawwāq (21611/898–919), ʿUlaysh (21614/580–599) et le
           Mukhtaṣar seul (11355/83–84) (unité 283, n° 1653 à 1669).
-   v1.15 : titre de zak-01-05-13 précisé, « selon Khalīl » : l'avis retenu est différent (unité 287). */
+   v1.15 : titre de zak-01-05-13 précisé, « selon Khalīl » : l'avis retenu est différent (unité 287).
+   v1.16 : titre de zak-01-05-31 corrigé : il s'agit d'un waqf, non d'un legs, qui suit une autre règle (unité 291). */
 App.data.completerPlan({
   kutub: [
     {
@@ -659,7 +660,7 @@ App.data.completerPlan({
                 { id: "zak-01-05-29e", titre: "On vient de lui effacer sa dette, ou de lui offrir de quoi la couvrir : rien n'est dû avant une année", titre_ar: "وَإِنْ وُهِبَ الدَّيْنُ أَوْ مَا يُجْعَلُ فِيهِ وَلَمْ يَحِلَّ حَوْلُهُ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 484 */
                 { id: "zak-01-05-30", titre: "Un salarié payé d'avance pour trois ans : rien n'est dû à la fin de la première année", titre_ar: "أَوْ مَرَّ لِكَمُؤَجِّرِ نَفْسِهِ بِسِتِّينَ دِينَارًا ثَلَاثَ سِنِينَ حَوْلٌ فَلَا زَكَاةَ" }, /* t. 2, p. 331 ; « ص » : « أَوْ لِكَمُؤَجِّرٍ » (n° 1664) */
                 { id: "zak-01-05-30b", titre: "Cent dinars de dette et deux fois cent dinars, à des dates différentes : on paie sur les premiers", titre_ar: "أَوْ مَدِينِ مِائَةٍ لَهُ مِائَةٌ مُحَرَّمِيَّةٌ وَمِائَةٌ رَجَبِيَّةٌ يُزَكِّي الْأُولَى" }, /* sans « ص » ; al-Dardīr, t. 1, p. 485 ; toutes les éditions : « مَحْرَمِيَّةٌ » (n° 1665) */
-                { id: "zak-01-05-31", titre: "L'argent légué à une fondation pour être prêté est soumis à la zakât", titre_ar: "وَزُكِّيَتْ عَيْنٌ وُقِفَتْ لِلسَّلَفِ" }, /* t. 2, p. 331 */
+                { id: "zak-01-05-31", titre: "L'argent immobilisé en waqf pour être prêté est soumis à la zakât", titre_ar: "وَزُكِّيَتْ عَيْنٌ وُقِفَتْ لِلسَّلَفِ" }, /* t. 2, p. 331 */
                 { id: "zak-01-05-32", titre: "De même pour les cultures et les bêtes d'une fondation, ou les petits de ces bêtes", titre_ar: "كَنَبَاتٍ وَحَيَوَانٍ أَوْ نَسْلِهِ" }, /* t. 2, p. 332 */
                 { id: "zak-01-05-33", titre: "Au profit de mosquées ou de gens non nommés, ou même de personnes nommées, si le fondateur s'en occupe", titre_ar: "عَلَى مَسَاجِدَ أَوْ غَيْرِ مُعَيَّنِينَ كَعَلَيْهِمْ إنْ تَوَلَّى الْمَالِكُ تَفْرِقَتَهُ" }, /* t. 2, p. 332 */
                 { id: "zak-01-05-33b", titre: "Sinon, seulement si la part de chacun atteint le minimum, selon Khalīl", titre_ar: "وَإِلَّا إنْ حَصَلَ لِكُلٍّ نِصَابٌ" }, /* t. 2, p. 332 ; fin du même lemme ; al-Dardīr : faible, on compte le tout */

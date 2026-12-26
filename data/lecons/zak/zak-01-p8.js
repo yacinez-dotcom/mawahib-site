@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 8 — v1.1
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 8 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-05 (les marchandises, l'argent confié, les biens légués, l'effet des dettes).
@@ -7,7 +7,10 @@
           (91/556–557), al-Mawwāq (21611/913–914), ʿUlaysh (21614/592–594).
    v1.1 : unité 290 — zak-01-05-28 à -29e, les biens qui couvrent la dette (Mawāhib, t. 2, p. 329–331 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 483–484) (2026-12-26) ; n° 1715 à 1721 ; témoins : al-Kharashī et al-ʿAdawī
-          (91/557–559), al-Mawwāq (21611/914–916), ʿUlaysh (21614/594–597). */
+          (91/557–559), al-Mawwāq (21611/914–916), ʿUlaysh (21614/594–597).
+   v1.2 : unité 291 — zak-01-05-30 à -33c, le salaire payé d'avance, deux sommes et une dette, les biens d'un waqf (Mawāhib, t. 2,
+          p. 331–334 ; al-Dardīr / al-Dasūqī, t. 1, p. 484–486) (2026-12-26) ; n° 1722 à 1728 ; témoins : al-Kharashī et
+          al-ʿAdawī (91/559–561), al-Mawwāq (21611/916–919), ʿUlaysh (21614/597–599). */
 App.data.ajouterFiches([
   /* Unité 289 — zak-01-05-24c à -27 : les dettes qui dispensent pour l'or et l'argent */
   {
@@ -643,6 +646,360 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 484 (Shamela 21604, page 483) ; témoins : al-Kharashī et al-ʿAdawī (91/558–559) ; al-Mawwāq (21611/916) ; ʿUlaysh (21614/596–597)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-290 */
+  /* Unité 291 — zak-01-05-30 à -33c : le salarié payé d'avance, deux sommes et une dette, les biens d'un waqf */
+  {
+    id: "zak-01-05-30",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 30,
+    titre: "Un salarié payé d'avance pour trois ans : rien n'est dû à la fin de la première année",
+    titre_ar: "أَوْ مَرَّ لِكَمُؤَجِّرِ نَفْسِهِ بِسِتِّينَ دِينَارًا ثَلَاثَ سِنِينَ حَوْلٌ فَلَا زَكَاةَ",
+    objectif: "Savoir quand commence l'année de zakât d'un salaire reçu d'avance.",
+    matn: "أَوْ مَرَّ لِكَمُؤَجِّرِ نَفْسِهِ بِسِتِّينَ دِينَارًا ثَلَاثَ سِنِينَ حَوْلٌ فَلَا زَكَاةَ",
+    regle_pratique: "Tu as reçu d'avance le salaire de plusieurs années de travail, et tu n'as rien d'autre. Ce salaire devient le tien au fur et à mesure que tu travailles. La part de la première année n'est à toi qu'à la fin de cette année : tu donneras la zakât dessus un an plus tard.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû à la fin de la première année."
+    },
+    explication: "On t'engage pour trois ans et l'on te verse tout de suite soixante dinars, vingt par année. L'argent est chez toi. Est-il à toi ? Pas encore. Si tu arrêtais demain, il faudrait le rendre. Al-Dasūqī le compare à un dépôt : tu le gardes, mais tu ne le gagnes qu'en travaillant. À la fin de la première année, vingt dinars deviennent vraiment les tiens. Leur année de zakât commence ce jour-là. À la fin de la deuxième année, tu donnes sur ces vingt dinars. À la fin de la troisième, sur quarante. À la fin de la quatrième, sur les soixante. Chaque fois, tu retires ce que la zakât a déjà pris.",
+    aqwal: [
+      { auteur: "Khalīl ; Ibn Rushd le rattache à Mālik dans la Mudawwana", avis: "Rien à la fin de la première année.", statut: "mashhur" },
+      { auteur: "Un avis de Mālik (par al-ʿAdawī et al-Dasūqī)", avis: "On donne sur vingt dinars dès la fin de la première année.", statut: "qawl" },
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "On donne sur trente-neuf dinars et demi à la fin de la première année.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَمَا مَشَى عَلَيْهِ الْمُصَنِّفُ فِي الْأَخِيرِ هُوَ الْمُعْتَمَدُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb explique le mot « soi-même » : celui qui loue sa bête garde un bien à mettre en face de ce qu'il doit encore, et le calcul change (fiche 29c)."
+    ],
+    divergences: [
+      "Al-Mawwāq penchait d'abord pour donner dès la première année, et al-Ujhūrī l'a suivi. Il dit ensuite avoir découvert un texte d'Ibn Rushd en faveur de Khalīl. Ar-Rammāṣī conclut de même."
+    ],
+    exemple: "Mourad signe pour trois ans et reçoit soixante dinars d'avance. Il les garde. Fin de la première année : rien. Fin de la deuxième : la zakât sur vingt dinars, soit un demi-dinar. Fin de la troisième : la zakât sur quarante, moins le demi-dinar déjà donné.",
+    erreurs_frequentes: [
+      "Donner la zakât sur toute la somme dès la première année.",
+      "Oublier la part de chaque année une fois qu'elle a passé un an chez soi.",
+      "Appliquer cette règle à un salaire versé après le travail : il est à toi le jour où tu le reçois."
+    ],
+    termes: [
+      { ar: "إِجَارَة", translit: "ijâra", def: "Louage de services : contrat par lequel on engage quelqu'un pour un travail contre un salaire." },
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." }
+    ],
+    quiz: [
+      { q: "Tu as reçu soixante dinars d'avance pour trois ans de travail. Que donnes-tu à la fin de la première année ?", choix: ["La zakât sur soixante", "Rien", "La zakât sur quarante", "La zakât sur vingt"], bonne: 1, explication: "« فَإِنَّهُ لَا زَكَاةَ عَلَيْهِ فِي شَيْءٍ مِنْ السِّتِّينَ دِينَارًا » (al-Kharashī)." },
+      { q: "À quoi al-Dasūqī compare-t-il l'argent pas encore gagné ?", choix: ["À un cadeau", "À un butin", "À un héritage", "À un dépôt"], bonne: 3, explication: "« لِأَنَّهَا كَانَتْ عِنْدَهُ بِمَثَابَةِ الْوَدِيعَةِ » (al-Dasūqī)." },
+      { q: "À la fin de la deuxième année, sur combien donnes-tu ?", choix: ["Vingt dinars", "Soixante dinars", "Quarante dinars", "Rien"], bonne: 0, explication: "« فَإِذَا مَرَّ الْحَوْلُ الثَّانِي زَكَّى عِشْرِينَ » (al-Dardīr)." },
+      { q: "Mise en situation : on te verse d'avance quatre-vingts dinars pour deux ans de travail, quarante par année. Un an passe. Quand donneras-tu la zakât sur les quarante premiers ?", choix: ["Aujourd'hui", "Jamais", "Dans un an", "Dans trois ans"], bonne: 2, explication: "Ils ne sont à toi que depuis aujourd'hui : « لَمْ يَتَحَقَّقْ مِلْكُهُ لَهَا إلَّا الْآنَ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "331" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « أَوْ لِكَمُؤَجِّرٍ نَفْسِهِ » ; le titre arabe suit al-Dardīr (n° 1664).",
+      "Texte : al-Dardīr (21604/484) porte « لِمَا رَجَّحَهُ عَلَى الْأُجْهُورِيِّ » ; lire « عَلِيٌّ الْأُجْهُورِيُّ », nom du savant, comme le montre l'abréviation « عج » d'al-Dasūqī (n° 1722).",
+      "Texte : al-Kharashī (91/559) porte « فَإِنْ بَقِيَ مِنْ السِّتِّينَ » ; lire « فَإِنَّ مَا بَقِيَ », « ce qui reste » (n° 1723).",
+      "Texte : al-Mawwāq (21611/916) porte « إلَى أَنْ يُزَكِّيَ جَمِيعَ السِّنِينَ », « toutes les années » ; lire « السِّتِّينَ », « les soixante ». Lecture proposée d'après le sens (n° 1724).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 484–485 (Shamela 21604, pages 483–484) ; témoins : al-Kharashī et al-ʿAdawī (91/559) ; al-Mawwāq (21611/916–917) ; ʿUlaysh (21614/597)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-30b",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 30,
+    titre: "Cent dinars de dette et deux fois cent dinars, à des dates différentes : on paie sur les premiers",
+    titre_ar: "أَوْ مَدِينِ مِائَةٍ لَهُ مِائَةٌ مُحَرَّمِيَّةٌ وَمِائَةٌ رَجَبِيَّةٌ يُزَكِّي الْأُولَى",
+    objectif: "Savoir placer une dette quand on a deux sommes dont l'année finit à des dates différentes.",
+    matn: "أَوْ مَدِينِ مِائَةٍ لَهُ مِائَةٌ مُحَرَّمِيَّةٌ وَمِائَةٌ رَجَبِيَّةٌ يُزَكِّي الْأُولَى",
+    regle_pratique: "Tu as deux sommes, reçues à des mois différents, et une dette égale à l'une d'elles. Mets la seconde somme en face de la dette, et donne la zakât sur la première quand son année se termine. Quand vient la date de la seconde, tu ne donnes rien dessus.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Tu as deux cents dinars et tu en dois cent. Au total, cent dinars sont libres. Mais lesquels ? La question compte, car les cent premiers ont leur date en mouḥarram, et les cent autres en rajab, six mois plus tard. Khalīl répond : la première date arrive, tu paies sur la première somme. L'autre est mise de côté pour ton créancier. C'est comme si tu l'avais déjà remboursé avec elle. En rajab, cette somme est donc prise par la dette, et tu ne donnes rien. Dans le livre d'Ibn Ḥabīb, on lit un autre calcul : à chaque date, on place la dette sur l'autre somme, et l'on paie deux fois.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, selon Abū Muḥammad", avis: "On donne sur la première somme seulement.", statut: "mashhur" },
+      { auteur: "Livre d'Ibn Ḥabīb (par al-Mawwāq)", avis: "On donne sur chaque somme à sa date.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَيَجْعَلُ الرَّجَبِيَّةَ فِي مُقَابَلَةِ الدَّيْنِ عَلَى الْمَشْهُورِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "La seconde somme n'a pas encore passé une année, et elle couvre pourtant la dette. Al-Kharashī y voit un avis répandu bâti sur un avis faible. Al-ʿAdawī répond que la condition d'une année ne vise que les objets (fiche 29c)."
+    ],
+    exemple: "Leïla a reçu cent dinars en mouḥarram et cent autres en rajab. Elle doit cent dinars. En mouḥarram suivant, elle place la dette sur les cent dinars de rajab et donne deux dinars et demi pour les cent premiers. En rajab, elle ne donne rien : cette somme est prise par la dette.",
+    erreurs_frequentes: [
+      "Ne rien donner du tout parce que l'on a une dette.",
+      "Donner sur les deux sommes, alors que la dette en prend une."
+    ],
+    termes: [
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." },
+      { ar: "دَيْن", translit: "dayn", def: "Dette : ce que l'on doit à quelqu'un." }
+    ],
+    quiz: [
+      { q: "Tu as cent dinars de mouḥarram, cent de rajab, et cent de dette. Sur quelle somme donnes-tu ?", choix: ["Celle de mouḥarram", "Celle de rajab", "Les deux", "Aucune"], bonne: 0, explication: "« وَزَكَّى الْمِائَةَ الْأُولَى فَقَطْ وَهِيَ الْمَحْرَمِيَّةُ » (al-Kharashī)." },
+      { q: "Que devient la somme de rajab dans ce calcul ?", choix: ["Elle est donnée aux pauvres", "Elle est ajoutée à la première", "Elle est placée en face de la dette", "Elle commence une nouvelle année"], bonne: 2, explication: "« جَعَلَ الثَّانِيَةَ فِي دَيْنِهِ وَزَكَّى الْأُولَى » (Ibn al-Qāsim, par al-Mawwāq)." },
+      { q: "Pourquoi ne donne-t-on rien en rajab ?", choix: ["Rajab est un mois sacré", "La somme est trop petite", "On a déjà trop donné", "C'est comme si l'on avait remboursé la dette avec cette somme"], bonne: 3, explication: "« فَكَأَنَّهُ قَضَاهَا فَلَمْ يَجِبْ عَلَيْهِ زَكَاتُهَا » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "Mise en situation : tu as quarante dinars dont l'année finit en mars et quarante dont l'année finit en août. Tu dois quarante dinars, et tu n'as rien d'autre. Que donnes-tu en mars ?", choix: ["Rien", "La zakât sur quarante", "La zakât sur quatre-vingts", "La zakât sur vingt"], bonne: 1, explication: "La somme d'août couvre la dette ; celle de mars est libre : « يُزَكِّي الْأُولَى » (Khalīl)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "331" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb à cet endroit ; la fiche suit al-Dardīr. La page indiquée est celle des segments voisins.",
+      "Les éditions lues vocalisent « مَحْرَمِيَّةٌ » ; le titre arabe porte « مُحَرَّمِيَّةٌ », du mois de mouḥarram (n° 1665). Al-Kharashī, al-Mawwāq commencent par « وَمَدِينِ », et al-Dardīr par « أَوْ مَدِينِ ».",
+      "Dans l'exercice, les mois de mars et d'août servent de repères ; l'année de la zakât est lunaire.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 485 (Shamela 21604, page 484) ; témoins : al-Kharashī et al-ʿAdawī (91/559) ; al-Mawwāq (21611/917) ; ʿUlaysh (21614/597)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-31",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 31,
+    titre: "L'argent immobilisé en waqf pour être prêté est soumis à la zakât",
+    titre_ar: "وَزُكِّيَتْ عَيْنٌ وُقِفَتْ لِلسَّلَفِ",
+    objectif: "Savoir si l'argent d'une caisse de prêt, immobilisé pour toujours, est soumis à la zakât.",
+    matn: "وَزُكِّيَتْ عَيْنٌ وُقِفَتْ لِلسَّلَفِ",
+    regle_pratique: "Quelqu'un a immobilisé de l'or ou de l'argent pour qu'on le prête à ceux qui en ont besoin. La zakât reste due chaque année sur ce qui dort dans la caisse, si le minimum est atteint. Le fondateur ou l'administrateur la prend sur cet argent.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Voici une belle idée ancienne : un وَقْف (waqf) d'argent. Un homme met cent dinars dans une caisse. Le voisin en difficulté emprunte, puis rend, et un autre emprunte à son tour. Cet argent sert au bien. Est-il pour autant dispensé de zakât ? Non, car il est toujours considéré comme appartenant au fondateur. Tant que personne n'emprunte, on donne la zakât chaque année. Si quelqu'un emprunte et garde l'argent plusieurs années, on suit la règle des prêts : on donne une seule fois, au retour de l'argent. L'emprunteur, lui, donne la zakât sur ce qu'il a en main, si d'autres biens couvrent sa dette.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana", avis: "Cent dinars immobilisés pour être prêtés sont soumis à la zakât.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "La somme prêtée ne donne lieu à la zakât qu'à son retour, pour une seule année.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « (وَزُكِّيَتْ) وُجُوبًا (عَيْنُ) ذَهَبٍ أَوْ فِضَّةٍ (وُقِفَتْ لِلسَّلَفِ) » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : peu importe que l'argent soit destiné à des personnes nommées ou non.",
+      "Une somme confiée à quelqu'un pour acheter un bien à immobiliser : si l'année passe avant l'achat, la zakât est due (al-Ḥaṭṭāb, d'après an-Nawādir)."
+    ],
+    divergences: [
+      "Certains n'admettent pas que l'on immobilise de l'argent. L'avis retenu l'admet, pour le prêt (al-Dasūqī).",
+      "De l'argent réservé pour être distribué aux pauvres, et non prêté, n'est pas soumis à la zakât (al-Mudawwana, par al-Kharashī)."
+    ],
+    exemple: "Une caisse de cent dinars a été créée pour prêter aux habitants d'un village. Personne n'emprunte pendant un an : l'administrateur donne deux dinars et demi, pris dans la caisse. Puis tout est prêté pendant trois ans. Au retour de l'argent, il donne la zakât d'une seule année.",
+    erreurs_frequentes: [
+      "Croire qu'un argent réservé au bien échappe toujours à la zakât.",
+      "Donner pour chaque année où l'argent était prêté.",
+      "Confondre avec l'argent laissé pour être distribué (fiche zak-01-03-14)."
+    ],
+    termes: [
+      { ar: "وَقْف", translit: "waqf", def: "Bien de mainmorte : bien immobilisé dont le revenu est affecté à une destination fixée par le fondateur." },
+      { ar: "نَاظِر", translit: "nâzir", def: "Administrateur d'un waqf : celui qui en a la charge et veille sur son usage." }
+    ],
+    quiz: [
+      { q: "La somme immobilisée est restée trois ans chez un emprunteur. À son retour, pour combien d'années donne-t-on ?", choix: ["Trois", "Aucune", "Deux", "Une seule"], bonne: 3, explication: "« زُكِّيَتْ بَعْدَ قَبْضِهَا مِنْهُ لِعَامٍ وَاحِدٍ وَلَوْ أَقَامَتْ أَعْوَامًا » (al-Dardīr)." },
+      { q: "Pourquoi cet argent reste-t-il soumis à la zakât ?", choix: ["L'immobiliser ne supprime pas sa zakât", "Il rapporte un bénéfice", "Il appartient à l'État", "Les pauvres le réclament"], bonne: 0, explication: "« إذْ وَقْفُهَا لَا يُسْقِطُ زَكَاتَهَا » (al-Dardīr)." },
+      { q: "Où l'administrateur prend-il cette zakât ?", choix: ["Sur son salaire", "Sur l'argent de la caisse", "Chez les emprunteurs", "Chez les voisins"], bonne: 1, explication: "« وَقَوْلُهُ: وَزُكِّيَتْ عَيْنٌ أَيْ زُكِّيَتْ مِنْهَا » (al-Kharashī)." },
+      { q: "Mise en situation : tu administres une caisse de quarante dinars, immobilisés pour être prêtés. Personne n'a emprunté depuis un an. Que fais-tu ?", choix: ["Rien : c'est une œuvre de bien", "Tu paies de ta poche", "Tu donnes un dinar, pris dans la caisse", "Tu distribues les quarante dinars"], bonne: 2, explication: "« وَتُزَكَّى حَيْثُ لَمْ يَتَسَلَّفْهَا أَحَدٌ وَمَرَّ لَهَا حَوْلٌ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "331-332" },
+    alertes: [
+      "Texte : al-Dasūqī (21604/484) explique « مَا لَمْ يُوقَفْ » par « أَيْ مِنْ مَالِ الْوَقْفِ » ; lire « الْوَاقِفِ », « des biens du fondateur », comme ʿUlaysh dit ailleurs « مِنْ مَالِ الْوَاقِفِ » (n° 1725).",
+      "Les textes parlent d'un waqf fondé par une personne. Ils ne disent rien des caisses d'associations d'aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 485 (Shamela 21604, page 484) ; témoins : al-Kharashī et al-ʿAdawī (91/559) ; al-Mawwāq (21611/917–918) ; ʿUlaysh (21614/597–598)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-32",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 32,
+    titre: "De même pour les cultures et les bêtes d'une fondation, ou les petits de ces bêtes",
+    titre_ar: "كَنَبَاتٍ وَحَيَوَانٍ أَوْ نَسْلِهِ",
+    objectif: "Savoir quels biens d'un waqf restent soumis à la zakât.",
+    matn: "كَنَبَاتٍ وَحَيَوَانٍ أَوْ نَسْلِهِ",
+    regle_pratique: "Des palmiers, un champ ou un troupeau ont été immobilisés au profit d'autres personnes. La zakât reste due sur la récolte et sur le troupeau, si le minimum est atteint.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "La règle de l'argent s'étend ici à ce qui pousse et à ce qui vit. Pour les plantes, il s'agit d'un verger dont on distribue les fruits, ou de grain que l'on sème chaque année : on garde la semence et l'on distribue le reste. Pour les bêtes, on pense à un troupeau dont on donne le lait et la laine, ou qui porte des charges. Les petits suivent leurs mères, même si le fondateur n'en a rien dit. Dans tous ces cas, le bien est toujours compté comme celui du fondateur. S'il manque un peu pour atteindre le minimum, on ajoute ses autres récoltes ou ses autres bêtes.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana", avis: "La zakât est due sur les vergers immobilisés, et sur les chameaux réservés pour porter des charges.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Sans divergence : pour les bêtes réservées à leur produit, elle est due chaque année, que les bénéficiaires soient nommés ou non.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَيُزَكَّى الْحَبُّ وَالثَّمَرُ إنْ كَانَ فِيهِ نِصَابٌ وَلَوْ بِالضَّمِّ لِحَبِّ الْوَاقِفِ إنْ وُجِدَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : les loyers de maisons immobilisées ne sont pas soumis à la zakât quand on les touche. Il en va comme de tout loyer : il faut qu'ils restent une année chez leur propriétaire.",
+      "Si les bêtes elles-mêmes doivent être distribuées, la règle est autre : voir la fiche zak-01-03-14 (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Du grain immobilisé pour être prêté, et non semé, n'est pas soumis à la zakât (al-Dasūqī, d'après al-ʿAdawī)."
+    ],
+    exemple: "Hadj Salah a immobilisé une palmeraie au profit des pauvres du village. Cette année, elle donne huit wasq de dattes, plus que le minimum de cinq. L'administrateur retire d'abord la zakât de cette récolte. Il distribue ensuite le reste.",
+    erreurs_frequentes: [
+      "Croire que le don d'une récolte aux pauvres remplace sa zakât.",
+      "Compter à part les petits d'un troupeau immobilisé."
+    ],
+    termes: [
+      { ar: "وَقْف", translit: "waqf", def: "Bien de mainmorte : bien immobilisé dont le revenu est affecté à une destination fixée par le fondateur." },
+      { ar: "وَاقِف", translit: "wâqif", def: "Fondateur d'un waqf : celui qui immobilise un bien et en fixe la destination." },
+      { ar: "وَسْق", translit: "wasq", def: "Mesure de volume : soixante sâʿ. Cinq wasq font le minimum des récoltes." }
+    ],
+    quiz: [
+      { q: "Un verger immobilisé pour les pauvres donne huit wasq de dattes. La zakât est-elle due ?", choix: ["Non, les pauvres reçoivent tout", "Oui", "Seulement sur trois wasq", "Seulement si on vend les dattes"], bonne: 1, explication: "« تُؤَدَّى الزَّكَاةُ عَلَى الْحَوَائِطِ الْمُحْبَسَةِ » (Mālik, par al-Mawwāq)." },
+      { q: "Le fondateur n'a rien dit des petits du troupeau. Que deviennent-ils ?", choix: ["Ils suivent leurs mères", "Ils sont vendus", "Ils reviennent aux héritiers", "Ils ne comptent jamais"], bonne: 0, explication: "« وَنَسْلُهُ تَبَعٌ لَهُ وَلَوْ سَكَتَ عَنْهُ » (al-Dardīr)." },
+      { q: "La récolte immobilisée n'atteint pas le minimum. Que regarde-t-on ?", choix: ["La récolte de l'an passé", "Celle du voisin", "Le prix du marché", "Les autres récoltes du fondateur"], bonne: 3, explication: "« ضَمَّهُ الْوَاقِفُ لِمَا يُكْمِلُهُ إنْ كَانَ عِنْدَهُ مَا يُكْمِلُهُ » (al-Kharashī)." },
+      { q: "Mise en situation : une maison a été immobilisée au profit d'une école. Le loyer du mois vient d'être versé. Faut-il en donner la zakât aussitôt ?", choix: ["Oui, le dixième", "Oui, le quarantième", "Non", "Oui, la moitié du dixième"], bonne: 2, explication: "« إذَا وُقِفَتْ الدُّورُ فَلَا تَجِبُ الزَّكَاةُ فِي غَلَّاتِهَا » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "332" },
+    alertes: [
+      "Texte : al-Dasūqī (21604/485) porte « فِي نَقْلٍ مِنْ الْأَنْقَالِ التَّفْرِقَةُ فِيهِ », « la distinction y est faite » ; la suite montre qu'il faut lire « لَا تَفْرِقَةَ فِيهِ », « sans distinction » (n° 1726).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 485–486 (Shamela 21604, pages 484–485) ; témoins : al-Kharashī et al-ʿAdawī (91/560) ; al-Mawwāq (21611/917–918) ; ʿUlaysh (21614/598)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-33",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 33,
+    titre: "Au profit de mosquées ou de gens non nommés, ou même de personnes nommées, si le fondateur s'en occupe",
+    titre_ar: "عَلَى مَسَاجِدَ أَوْ غَيْرِ مُعَيَّنِينَ كَعَلَيْهِمْ إنْ تَوَلَّى الْمَالِكُ تَفْرِقَتَهُ",
+    objectif: "Savoir si l'on compte la récolte entière ou la part de chaque bénéficiaire.",
+    matn: "عَلَى مَسَاجِدَ أَوْ غَيْرِ مُعَيَّنِينَ كَعَلَيْهِمْ إنْ تَوَلَّى الْمَالِكُ تَفْرِقَتَهُ",
+    regle_pratique: "La récolte d'un waqf va à des mosquées, ou à des gens que l'on n'a pas nommés, comme les pauvres. On regarde la récolte entière : si elle atteint le minimum, la zakât est due, même si chacun n'en reçoit qu'un peu.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Dix mosquées se partagent dix wasq de dattes. Chacune en reçoit un seul, bien moins que le minimum de cinq. Faut-il donner ? Oui, car on ne regarde pas les parts, mais l'arbre et son fondateur. Ibn Rushd dit que l'école ne diverge pas quand les bénéficiaires sont des gens non nommés, comme les pauvres ou une tribu. Khalīl ajoute un troisième cas : des personnes nommées, « Zayd et ʿAmr », si le fondateur arrose, soigne et partage lui-même. Il garde la main sur tout. C'est donc encore sa récolte que l'on compte. La suite du texte traite le cas où ce sont eux qui s'en occupent (fiche 33b).",
+    aqwal: [
+      { auteur: "Ibn Rushd et ar-Rajrājī, pour les gens non nommés", avis: "Sans divergence, on compte la récolte entière au nom du fondateur.", statut: "non_precise" },
+      { auteur: "At-Tūnisī, pour les mosquées", avis: "De même ; c'est la voie de Khalīl.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī et ʿAbd al-Ḥaqq, pour les mosquées", avis: "Pas de zakât : une mosquée n'a pas d'obligation religieuse, et un mort ne possède plus.", statut: "qawl" },
+      { auteur: "Abū Ḥafṣ, pour les mosquées", avis: "On additionne même ce que plusieurs fondateurs ont donné à la même mosquée.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَالزَّكَاةُ فِي جُمْلَتِهِ عَلَى مِلْكِ الْوَاقِفِ إنْ بَلَغَ نِصَابًا » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : ces distinctions valent si le bien a été remis aux bénéficiaires. S'il ne l'a pas été, il compte simplement parmi les biens du fondateur.",
+      "On n'ajoute les autres récoltes du fondateur que s'il est encore en vie quand les arbres donnent (al-Ḥaṭṭāb, d'après Ibn Rushd)."
+    ],
+    divergences: [
+      "Plusieurs personnes ont donné chacune quelques palmiers à la même mosquée. Abū ʿImrān : on compte à part ce que chacun a donné. Abū Ḥafṣ et Ibn al-ʿAṭṭār : on additionne tout (al-Ḥaṭṭāb)."
+    ],
+    exemple: "Une oliveraie a été immobilisée au profit de six mosquées. La récolte est de sept wasq. Chaque mosquée en reçoit à peine plus d'un. L'administrateur donne la zakât sur les sept wasq, avant de faire les parts.",
+    erreurs_frequentes: [
+      "Diviser la récolte d'abord, puis conclure que chaque part est trop petite.",
+      "Penser que ce qui va à une mosquée échappe à la zakât selon tous."
+    ],
+    termes: [
+      { ar: "وَاقِف", translit: "wâqif", def: "Fondateur d'un waqf : celui qui immobilise un bien et en fixe la destination." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Dix wasq vont à dix mosquées, un wasq pour chacune. Que dit Khalīl ?", choix: ["La zakât est due sur les dix wasq", "Rien n'est dû", "Elle est due sur cinq wasq", "Chaque mosquée décide"], bonne: 0, explication: "« وَإِنْ لَمْ يَنُبْ كُلَّ مِسْكِينٍ، أَوْ مَسْجِدٍ إلَّا وَسْقٌ وَاحِدٌ » (al-Kharashī)." },
+      { q: "Les bénéficiaires sont nommés, et le fondateur arrose, soigne et partage lui-même. Que compte-t-on ?", choix: ["La part de chacun", "La récolte entière", "La moitié", "La part du plus riche"], bonne: 1, explication: "« فَيُزَكِّي الْجُمْلَةَ إنْ كَانَ فِيهِ نِصَابٌ » (al-Dardīr)." },
+      { q: "Lequel de ces groupes est « non nommé » ?", choix: ["Zayd et ʿAmr", "Mes deux voisins, Ali et Omar", "Les pauvres", "Ma sœur Zaynab"], bonne: 2, explication: "« (غَيْرِ مُعَيَّنِينَ) كَالْفُقَرَاءِ » (al-Dardīr)." },
+      { q: "Mise en situation : tu administres un champ immobilisé pour les pauvres. Il donne six wasq de blé, et cent familles attendent leur part. Que fais-tu d'abord ?", choix: ["Tu partages tout", "Tu vends tout", "Tu attends un an", "Tu retires la zakât des six wasq"], bonne: 3, explication: "« زَكَّاهُ الْوَاقِفُ أَوْ النَّاظِرُ قَبْلَ قَسْمِهِ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "332-334" },
+    alertes: [
+      "Al-Ḥaṭṭāb rapporte la phrase de Khalīl aux plantes seulement ; al-Dardīr et al-Kharashī l'étendent aux petits d'un troupeau. Tous écartent les bêtes réservées à leur lait ou à leur laine (fiche 32).",
+      "Texte : Mawāhib (569/884) annonce une réponse d'« أَبُو عُمَرَ », puis la cite sous le nom d'« أَبُو عِمْرَانَ ». La fiche suit le second nom, celui de la citation (n° 1727).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 485–486 (Shamela 21604, pages 484–485) ; témoins : al-Kharashī et al-ʿAdawī (91/560–561) ; al-Mawwāq (21611/918–919) ; ʿUlaysh (21614/598–599)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-33b",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 33,
+    titre: "Sinon, seulement si la part de chacun atteint le minimum, selon Khalīl",
+    titre_ar: "وَإِلَّا إنْ حَصَلَ لِكُلٍّ نِصَابٌ",
+    objectif: "Connaître la règle retenue quand des personnes nommées s'occupent elles-mêmes du waqf.",
+    matn: "وَإِلَّا إنْ حَصَلَ لِكُلٍّ نِصَابٌ",
+    regle_pratique: "Un verger a été immobilisé au profit de personnes nommées, qui l'entretiennent elles-mêmes. L'avis retenu compte quand même la récolte entière : si elle atteint le minimum, la zakât est due. Khalīl, lui, regardait la part de chacun.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Quatre frères reçoivent un verger en waqf. Ils l'arrosent, le taillent et se partagent les fruits. Pour Khalīl, ils ressemblent à des associés. Chacun regarde sa part : s'il a le minimum, il donne ; sinon, il ne donne rien. Le raisonnement se tient. Pourtant, al-Dardīr le dit faible, et ʿUlaysh et al-ʿAdawī aussi. La règle de l'école est plus simple : tout waqf de ce genre se compte en entier, comme si les fruits étaient encore au fondateur, quels que soient les bénéficiaires et ceux qui travaillent. Khalīl a suivi ici Ibn al-Ḥājib, qui disait cet avis répandu. Dans un autre livre, il avoue n'avoir trouvé personne d'autre qui le dise répandu.",
+    aqwal: [
+      { auteur: "Khalīl, d'après Ibn al-Mawwāz et Ashhab", avis: "On compte la part de chacun, si ce sont eux qui s'occupent du verger. Ibn al-Ḥājib dit cet avis répandu ; al-Dardīr le dit faible.", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim dans la Mudawwana, Saḥnūn, les Médinois", avis: "On compte la récolte entière.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé, contre la lettre de Khalīl : « ثُمَّ مَا ذَكَرَهُ الْمُصَنِّفُ مِنْ التَّفْصِيلِ ضَعِيفٌ وَالْمَذْهَبُ أَنَّ النَّبَاتَ وَالنَّسْلَ كَالْحَيَوَانِ تُزَكَّى جُمْلَتُهُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb recense trois avis : au nom des bénéficiaires, au nom du fondateur, et pas de zakât si les bénéficiaires ont eux-mêmes droit à la zakât.",
+      "Selon l'avis de Khalīl, celui dont la part est trop petite y ajoute les fruits de son propre verger, s'il en a un (al-Ḥaṭṭāb, d'après ar-Rajrājī)."
+    ],
+    divergences: [
+      "Khalīl compte la part de chacun ; al-Dardīr, al-ʿAdawī et ʿUlaysh retiennent la récolte entière."
+    ],
+    exemple: "Quatre sœurs entretiennent un verger immobilisé à leur profit. Il donne douze wasq de dattes, trois pour chacune. Selon Khalīl, aucune ne donne, car trois est moins que cinq. Selon l'avis retenu, la zakât est due sur les douze wasq, avant le partage.",
+    erreurs_frequentes: [
+      "S'arrêter à la phrase de Khalīl, que les commentateurs disent faible.",
+      "Appliquer cette règle à de simples associés : eux possèdent leur part ; ici, les arbres restent comptés au fondateur."
+    ],
+    termes: [
+      { ar: "وَقْف", translit: "waqf", def: "Bien de mainmorte : bien immobilisé dont le revenu est affecté à une destination fixée par le fondateur." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Trois cousins nommés entretiennent un verger en waqf. Il donne neuf wasq. Selon l'avis retenu, que fait-on ?", choix: ["Rien : trois wasq chacun", "Seul l'aîné donne", "On donne la zakât sur les neuf wasq", "On attend l'an prochain"], bonne: 2, explication: "« تُزَكَّى جُمْلَتُهُ عَلَى مِلْكِ الْوَاقِفِ إنْ بَلَغَ نِصَابًا » (al-Dardīr)." },
+      { q: "Que disait Khalīl dans ce cas ?", choix: ["On ne donne jamais", "On donne sur le tout", "On donne le double", "Chacun regarde sa propre part"], bonne: 3, explication: "« فَمَنْ حَصَلَ لَهُ نِصَابٌ زَكَّاهُ وَإِلَّا فَلَا » (al-Kharashī)." },
+      { q: "Comment al-Dardīr juge-t-il cette distinction de Khalīl ?", choix: ["Unanime", "Faible", "Obligatoire", "Inconnue"], bonne: 1, explication: "« مَا ذَكَرَهُ الْمُصَنِّفُ مِنْ التَّفْصِيلِ ضَعِيفٌ » (al-Dardīr)." },
+      { q: "Mise en situation : deux amis reçoivent un champ en waqf et le cultivent. Il donne quatre wasq en tout. Le fondateur n'a aucune autre récolte. Que doit-on, selon l'avis retenu ?", choix: ["Rien : le total est sous le minimum", "La zakât sur quatre wasq", "La zakât sur deux wasq", "La zakât sur cinq wasq"], bonne: 0, explication: "Le minimum est de cinq wasq : « إذَا أَخْرَجَ مِنْ الْجَمِيعِ خَمْسَةَ أَوْسُقٍ فَفِيهَا الزَّكَاةُ » (Saḥnūn, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "332-333" },
+    alertes: [
+      "La règle pratique suit l'avis retenu (al-Dardīr), et non la lettre de Khalīl.",
+      "L'avis de Khalīl est rattaché à Ibn al-Mawwāz par al-Lakhmī, à Ibn al-Qāsim par Ibn Shās, à Ashhab par ar-Rajrājī.",
+      "Texte : Mawāhib (569/883), citant Ibn Rushd, porte « وَاخْتُلِفَ إنْ كَانَتْ مُحْبَسَةً عَلَى غَيْرِ مُعَيَّنِينَ », « on diverge pour les gens non nommés » ; lire « لِمُعَيَّنِينَ », « pour des gens nommés », comme al-Mawwāq qui cite le même passage (n° 1728).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 486 (Shamela 21604, page 485) ; témoins : al-Kharashī et al-ʿAdawī (91/560–561) ; al-Mawwāq (21611/918–919) ; ʿUlaysh (21614/599)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-33c",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 33,
+    titre: "« Les enfants d'untel » : personnes nommées ou non ? Deux avis",
+    titre_ar: "وَفِي إلْحَاقِ وَلَدِ فُلَانٍ بِالْمُعَيَّنِينَ أَوْ غَيْرِهِمْ قَوْلَانِ",
+    objectif: "Comprendre une question liée à l'avis de Khalīl, et savoir qu'elle ne change rien en pratique.",
+    matn: "وَفِي إلْحَاقِ وَلَدِ فُلَانٍ بِالْمُعَيَّنِينَ أَوْ غَيْرِهِمْ قَوْلَانِ",
+    regle_pratique: "Un waqf est destiné aux « enfants d'untel ». Selon l'avis retenu, on compte la récolte entière, comme pour tout autre waqf de ce genre. Savoir s'ils sont « nommés » ou non n'a d'importance que dans l'avis de Khalīl.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le fondateur a écrit : « pour les enfants de Zayd ». Zayd est nommé, mais ses enfants, non. Combien sont-ils ? D'autres peuvent naître. Alors, sont-ils « des personnes nommées » ? Ceux qui disent oui regardent le père, que tout le monde connaît. Ceux qui disent non regardent les enfants, dont aucun nom n'est donné. Pour Khalīl, l'enjeu était réel : la part de chacun ne compte que pour des gens nommés (fiche 33b). Mais l'avis retenu ne fait pas cette différence. Al-Dardīr ferme donc la question d'un mot : « Tu connais déjà la règle de l'école. » Al-Mawwāq dit même que Khalīl aurait pu s'en passer.",
+    aqwal: [
+      { auteur: "Premier avis, rapporté sans attribution", avis: "Ils sont comme des personnes nommées, car leur père l'est.", statut: "non_precise" },
+      { auteur: "Second avis, rapporté sans attribution", avis: "Ils sont comme des gens non nommés, car eux-mêmes ne le sont pas.", statut: "non_precise" }
+    ],
+    muatamad: "La question tombe : « (قَوْلَانِ) وَقَدْ عَلِمْت الْمَذْهَبَ » (al-Dardīr) ; al-Dasūqī précise que la divergence ne vaut que sur la voie faible suivie par Khalīl.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Une tribu, comme « les Banū Tamīm », n'est pas dans ce cas : tous la tiennent pour des gens non nommés (al-Dardīr, al-Kharashī)."
+    ],
+    exemple: "Un verger a été immobilisé pour « les enfants de Mansour ». Ils sont sept et l'entretiennent. Il donne quatorze wasq, deux pour chacun. On ne cherche pas s'ils sont « nommés » : la récolte dépasse cinq wasq, la zakât est due sur le tout.",
+    erreurs_frequentes: [
+      "Croire que cette question change la zakât selon l'avis retenu.",
+      "Confondre les enfants d'un homme avec une tribu entière."
+    ],
+    termes: [
+      { ar: "وَقْف", translit: "waqf", def: "Bien de mainmorte : bien immobilisé dont le revenu est affecté à une destination fixée par le fondateur." }
+    ],
+    quiz: [
+      { q: "Selon l'avis retenu, que change la réponse à cette question ?", choix: ["Le montant double", "Seuls les aînés donnent", "La zakât tombe", "Rien : on compte la récolte entière"], bonne: 3, explication: "« لَا فَرْقَ بَيْنَ الْمُعَيَّنِينَ وَغَيْرِهِمْ » (al-Dasūqī)." },
+      { q: "Que regardent ceux qui traitent ces enfants comme des personnes nommées ?", choix: ["Leur âge", "Leur père, qui est nommé", "Leur nombre", "Leur richesse"], bonne: 1, explication: "« (بِالْمُعَيَّنِينَ) نَظَرًا إلَى الْأَبِ » (al-Dardīr)." },
+      { q: "Et une tribu, comme les Banū Tamīm ?", choix: ["Des gens non nommés, selon tous", "Des personnes nommées, selon tous", "Les savants divergent", "Elle ne peut pas recevoir un waqf"], bonne: 0, explication: "« فَمِنْ غَيْرِ الْمُعَيَّنِينَ اتِّفَاقًا » (al-Dardīr)." },
+      { q: "Mise en situation : un champ est immobilisé pour « les enfants de Karim ». Ils sont dix et se partagent vingt wasq, deux chacun. Que donne-t-on, selon l'avis retenu ?", choix: ["Rien, car deux est moins que cinq", "La zakât sur deux wasq", "La zakât sur les vingt wasq", "Karim donne de sa poche"], bonne: 2, explication: "« أَنَّ الْمَوْقُوفَ يُزَكَّى جُمْلَتُهُ عَلَى مِلْكِ الْوَاقِفِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "332-334" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb à cet endroit ; la fiche suit al-Dardīr. Les pages indiquées sont celles du segment précédent.",
+      "La règle pratique suit l'avis retenu (al-Dardīr), et non la lettre de Khalīl.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 486 (Shamela 21604, page 485) ; témoins : al-Kharashī (91/561) ; al-Mawwāq (21611/919) ; ʿUlaysh (21614/599)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-291 */
 ]);
