@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 9 — v1.0
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 9 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-06 (les mines et les trésors enfouis).
    v1.0 : unité 295 — zak-01-06-07 à -13, confier l'exploitation, la pépite, le trésor enfoui (Mawāhib, t. 2, p. 338–340 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 488–490) (2026-12-26) ; n° 1745 à 1750 ; témoins : al-Kharashī et al-ʿAdawī
-          (91/563–564), al-Mawwāq (21611/924–927), ʿUlaysh (21614/602–604). */
+          (91/563–564), al-Mawwāq (21611/924–927), ʿUlaysh (21614/602–604).
+   v1.1 : unité 296 — zak-01-06-14 à -19, la tombe ancienne, à qui va le trésor, l'objet trouvé, la mer (Mawāhib, t. 2,
+          p. 340–342 ; al-Dardīr / al-Dasūqī, t. 1, p. 490–492) (2026-12-26) ; n° 1751 à 1756 ; témoins : al-Kharashī et
+          al-ʿAdawī (91/564–566), al-Mawwāq (21611/925–928), ʿUlaysh (21614/604–605). */
 App.data.ajouterFiches([
   /* Unité 295 — zak-01-06-07 à -13 : confier l'exploitation, la pépite, le trésor enfoui */
   {
@@ -404,6 +407,359 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 490 (Shamela 21604, page 489) ; témoins : al-Kharashī et al-ʿAdawī (91/564) ; al-Mawwāq (21611/926–927) ; ʿUlaysh (21614/603–604)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-295 */
+  /* Unité 296 — zak-01-06-14 à -19 : la tombe ancienne, à qui va le trésor, l'objet trouvé, la mer */
+  {
+    id: "zak-01-06-14",
+    kitab: "zak", bab: "01", fasl: "06", ordre: 14,
+    titre: "Il est déconseillé de creuser une tombe ancienne pour y chercher des richesses",
+    titre_ar: "وَكُرِهَ حَفْرُ قَبْرِهِ وَالطَّلَبُ فِيهِ",
+    objectif: "Savoir pourquoi l'on ne cherche pas de trésor dans les tombes.",
+    matn: "وَكُرِهَ حَفْرُ قَبْرِهِ وَالطَّلَبُ فِيهِ",
+    regle_pratique: "Ne creuse pas une tombe de gens d'avant l'islam pour y chercher des richesses : c'est déconseillé. Ouvrir la tombe d'un musulman pour cela est interdit. Celui qui a trouvé un trésor dans une tombe d'avant l'islam en donne le cinquième.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Celui qui l'a fait quand même donne le cinquième de ce qu'il a trouvé."
+    },
+    explication: "On enterrait parfois les morts d'autrefois avec leur or. La tentation est grande. Mālik n'aimait pas cela, et Ibn al-Qāsim précise : « Je ne pense pas que ce soit interdit. » Al-Dardīr donne deux raisons. C'est un geste indigne : on ne dérange pas un mort pour s'enrichir. Et l'on peut se tromper de tombe, et tomber sur celle d'un homme de bien, un prophète peut-être. Les commentateurs étendent la règle aux tombes dont on ignore l'origine, et à celles des non-musulmans protégés. Certains comprennent aussi que Khalīl vise ceux qui cherchent sans creuser, par des fumées et des formules : c'est tout aussi déconseillé. Pour la tombe d'un musulman, il n'y a pas de discussion : c'est interdit.",
+    aqwal: [
+      { auteur: "Mālik et Ibn al-Qāsim, al-Mudawwana ; avis répandu", avis: "C'est déconseillé, sans être interdit ; le cinquième est dû sur ce que l'on y trouve.", statut: "mashhur" },
+      { auteur: "Ashhab (par al-Dasūqī et al-ʿAdawī)", avis: "C'est permis ; le cinquième est dû.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « لِإِخْلَالِهِ بِالْمُرُوءَةِ وَخَوْفِ مُصَادَفَةِ صَالِحٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite ash-Shāmil : ce que l'on trouve dans une telle tombe est soumis au cinquième."
+    ],
+    divergences: [
+      "Ce que l'on trouve dans la tombe d'un musulman ou d'un non-musulman protégé n'est pas un trésor : c'est un objet trouvé (al-Dasūqī ; voir la fiche 18)."
+    ],
+    exemple: "Autrefois, des hommes proposent à Yahya d'ouvrir une vieille tombe sur la colline. Personne ne sait qui y repose. Yahya refuse : c'est déconseillé, et ce mort est peut-être un homme de bien. L'un des hommes y va quand même et trouve dix pièces d'avant l'islam. Il en doit deux.",
+    erreurs_frequentes: [
+      "Croire que le cinquième rend l'acte permis.",
+      "Penser que la règle ne vaut que si l'on creuse soi-même."
+    ],
+    termes: [
+      { ar: "نَبْش", translit: "nabch", def: "Ouvrir une tombe en creusant." },
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." }
+    ],
+    quiz: [
+      { q: "Que dit l'avis répandu de celui qui creuse une tombe d'avant l'islam pour s'enrichir ?", choix: ["C'est recommandé", "C'est déconseillé", "C'est obligatoire", "C'est permis sans réserve"], bonne: 1, explication: "« كَرِهَ مَالِكٌ حَفْرَ قُبُورِ الْجَاهِلِيَّةِ وَالطَّلَبُ فِيهَا وَلَسْت أَرَاهُ حَرَامًا » (Ibn al-Qāsim, par al-Mawwāq)." },
+      { q: "Et pour la tombe d'un musulman ?", choix: ["C'est interdit", "C'est déconseillé", "C'est permis", "On n'en dit rien"], bonne: 0, explication: "« وَأَمَّا نَبْشُ قُبُورِ الْمُسْلِمِينَ فَحَرَامٌ » (al-Dasūqī)." },
+      { q: "Quelle raison donne al-Dardīr ?", choix: ["L'or des tombes est faux", "La terre appartient à l'armée", "C'est un geste indigne, et l'on peut tomber sur un homme de bien", "Le travail est trop long"], bonne: 2, explication: "« وَخَوْفِ مُصَادَفَةِ صَالِحٍ » (al-Dardīr)." },
+      { q: "Mise en situation : un homme a ouvert une tombe d'avant l'islam et y a trouvé cinquante pièces d'or. Il te demande ce qu'il doit donner. Que lui réponds-tu ?", choix: ["Rien, car son acte était déconseillé", "Un quarantième", "Tout", "Dix pièces, le cinquième"], bonne: 3, explication: "« وَمَا أُصِيبَ فِيهَا مِنْ مَالٍ فَفِيهِ الْخُمْسُ » (Ibn al-Qāsim, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "340" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « وَكُرِهَ حَفْرُ قَبْرِهِ ».",
+      "Texte : al-Kharashī (91/565) porte « تَتَابُعُ الْمَطَالِبِ » et « كَفِعْلِ بِخَوَرٍ » ; lire « تَتَبُّعُ », « rechercher », d'après le sens, et « بَخُورٍ », « des fumées », comme al-Dasūqī (n° 1751).",
+      "Les textes ne disent rien des fouilles menées aujourd'hui par des chercheurs, ni des lois qui protègent les sites anciens.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 490 (Shamela 21604, page 489) ; témoins : al-Kharashī et al-ʿAdawī (91/564–565) ; al-Mawwāq (21611/927) ; ʿUlaysh (21614/604)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-06-14b",
+    kitab: "zak", bab: "01", fasl: "06", ordre: 14,
+    titre: "Le reste du trésor revient au maître de la terre, même si c'est l'armée qui l'a conquise",
+    titre_ar: "وَبَاقِيهِ لِمَالِكِ الْأَرْضِ وَلَوْ جَيْشًا",
+    objectif: "Savoir à qui revient un trésor trouvé dans une terre qui a un maître.",
+    matn: "وَبَاقِيهِ لِمَالِكِ الْأَرْضِ وَلَوْ جَيْشًا",
+    regle_pratique: "Un trésor est trouvé dans une terre qui appartient à quelqu'un. Une fois la part due retirée, le reste revient au maître de la terre, et non à celui qui l'a trouvé. Si ce maître avait acheté la terre, le trésor revient au vendeur.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Tu creuses chez ton voisin et tu trouves une jarre d'or. Tu l'as vue le premier, mais elle n'est pas à toi. Le trésor suit la terre. Encore faut-il savoir ce que veut dire « le maître de la terre ». Pour al-Dardīr, c'est celui qui l'a mise en valeur quand elle n'était à personne. L'acheteur, lui, a payé un champ, et non une jarre dont le vendeur ne savait rien : le trésor reste donc au vendeur. C'est l'avis de Mālik, qu'al-Lakhmī préfère. Khalīl ajoute un cas ancien : la terre prise par une armée. Le trésor est à ces soldats, puis à leurs héritiers. S'il n'en reste aucun, il va au trésor public.",
+    aqwal: [
+      { auteur: "Mālik ; al-Lakhmī le trouve meilleur", avis: "Le trésor d'une terre vendue est au vendeur.", statut: "rajih" },
+      { auteur: "Ibn al-Qāsim (par al-Lakhmī)", avis: "Ce qui est sous la terre vaut ce qui est dessus : il est à l'acheteur.", statut: "qawl" },
+      { auteur: "Muṭarrif, Ibn al-Mājishūn et Ibn Nāfiʿ", avis: "Dans une terre conquise, le reste est à celui qui l'a trouvé, et non à l'armée.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بِإِحْيَاءٍ لَا بِشِرَاءٍ فَلِلْبَائِعِ عَلَى الْأَصْوَبِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite ash-Shāmil : si l'armée et ses héritiers ont disparu, le trésor va aux musulmans ; d'autres disent aux pauvres.",
+      "Il cite aussi Ibn ʿArafa sur la terre vendue : deux avis, et celui de Mālik est « le bon »."
+    ],
+    divergences: [
+      "Quand l'armée et ses héritiers ont disparu : Saḥnūn en fait un objet trouvé, que l'on peut donner en aumône ; al-Dasūqī retient le trésor public.",
+      "Une terre conquise n'appartient pas vraiment à l'armée. Al-Dardīr explique donc le mot « même » de deux façons : l'armée compte comme un maître, ou Khalīl suit ici un avis faible."
+    ],
+    exemple: "Autrefois, Idriss engage Moussa pour creuser un puits dans le champ que son grand-père a défriché. Moussa trouve cent dinars d'avant l'islam. Le cinquième, vingt dinars, va aux besoins de tous. Les quatre-vingts autres sont à Idriss. Moussa garde son salaire.",
+    erreurs_frequentes: [
+      "Croire que celui qui trouve garde toujours le trésor.",
+      "Oublier le cinquième parce que le trésor est chez soi."
+    ],
+    termes: [
+      { ar: "رِكَاز", translit: "rikâz", def: "Trésor enfoui par des gens d'avant l'islam." },
+      { ar: "بَيْتُ الْمَالِ", translit: "baytou l-mâl", def: "Le trésor public de la communauté musulmane." }
+    ],
+    quiz: [
+      { q: "Tu trouves un trésor ancien en creusant dans le champ que ton voisin a lui-même défriché. À qui est le reste, après le cinquième ?", choix: ["À toi", "À vous deux", "À ton voisin", "Aux pauvres"], bonne: 2, explication: "« وَبَاقِيهِ لِمَالِكِ الْأَرْضِ » (Khalīl)." },
+      { q: "Un homme achète un terrain, puis y trouve un trésor d'avant l'islam. À qui est-il, selon l'avis retenu ?", choix: ["À l'acheteur", "Aux voisins", "À l'autorité", "Au vendeur"], bonne: 3, explication: "« أَنَّهُ يَكُونُ لِلْبَائِعِ دُونَ الْمُشْتَرِي » (Mālik, par al-Dasūqī)." },
+      { q: "La terre était à une armée, et il ne reste ni soldats ni héritiers. Où va le trésor, selon al-Dasūqī ?", choix: ["À celui qui l'a trouvé", "Au trésor public", "Au premier acheteur", "On le remet en terre"], bonne: 1, explication: "« مَحَلُّهُ بَيْتُ الْمَالِ مِنْ أَوَّلِ الْأَمْرِ لِأَنَّهُ مَالٌ جُهِلَتْ أَرْبَابُهُ » (al-Dasūqī)." },
+      { q: "Mise en situation : un ouvrier trouve quarante pièces anciennes dans ton champ, défriché par ton père dont tu as hérité. Il a heurté la jarre par hasard. Combien de pièces te reviennent ?", choix: ["Trente-deux", "Quarante", "Huit", "Aucune"], bonne: 0, explication: "Huit pièces pour le cinquième, le reste au maître de la terre : « وَجَدَهُ هُوَ أَوْ غَيْرُهُ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "340" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, mais al-Ḥaṭṭāb le cite et le commente avec les segments voisins. Al-Mawwāq porte « وَبَاقِيهَا » (n° 1739).",
+      "Texte : al-Dasūqī (21604/489) porte « هَلْ يَكُونُ لَهُ أَوَّلُهُمْ » ; lire « لَهُ أَوْ لَهُمْ », « à lui ou à eux », comme al-ʿAdawī (n° 1752).",
+      "Ce qui reste d'une pépite suit la règle de la mine (fiche 02), et non celle-ci (al-Dardīr).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 490–491 (Shamela 21604, pages 489–490) ; témoins : al-Kharashī et al-ʿAdawī (91/565) ; al-Mawwāq (21611/927) ; ʿUlaysh (21614/604)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-06-15",
+    kitab: "zak", bab: "01", fasl: "06", ordre: 15,
+    titre: "Si la terre n'est à personne, il revient à celui qui le trouve",
+    titre_ar: "وَإِلَّا فَلِوَاجِدِهِ",
+    objectif: "Savoir quand celui qui trouve un trésor peut le garder.",
+    matn: "وَإِلَّا فَلِوَاجِدِهِ",
+    regle_pratique: "Tu trouves un trésor ancien dans une terre qui n'est à personne, comme un désert. Tu donnes le cinquième, et le reste est à toi.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Voici enfin le cas dont tout le monde rêve. Pas de maître pour réclamer, pas de voisin, pas d'héritier. Une dune, une plaine vide, une route entre deux villes : la terre n'est à personne, et le trésor non plus. Celui qui le trouve en devient propriétaire, une fois le cinquième donné. Les commentateurs citent les étendues où les Bédouins se déplaçaient sans s'installer. Al-Dasūqī y ajoute les vieux tertres abandonnés, que personne ne possède. Et si l'on ne sait rien du terrain ? Saḥnūn répond de même : le trésor est à celui qui l'a trouvé, et il en donne le cinquième.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "En terre arabe et dans les étendues désertes : à celui qui le trouve, avec le cinquième à donner.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par al-Ḥaṭṭāb)", avis: "De même si l'on ignore le statut du lieu.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « كَمَوَاتِ أَرْضِ الْإِسْلَامِ وَأَرْضِ الْحَرْبِ (فَلِوَاجِدِهِ) » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb résume : le trésor qui n'est pas dans une terre possédée, mais dans les déserts et les lieux vides, est à celui qui le trouve."
+    ],
+    divergences: [],
+    exemple: "Autrefois, une caravane fait halte loin de tout village. Tarek plante le piquet de sa tente et heurte un vase plein : soixante pièces d'or d'un roi d'avant l'islam. Il en remet douze à l'autorité. Les quarante-huit autres sont à lui.",
+    erreurs_frequentes: [
+      "Garder le tout parce que la terre n'est à personne : le cinquième reste dû.",
+      "Appliquer cette règle à un terrain dont le maître est simplement absent."
+    ],
+    termes: [
+      { ar: "رِكَاز", translit: "rikâz", def: "Trésor enfoui par des gens d'avant l'islam." }
+    ],
+    quiz: [
+      { q: "Tu trouves un trésor ancien dans un désert sans propriétaire. Que deviennent les quatre cinquièmes ?", choix: ["Ils vont à l'armée", "Ils sont à toi", "Ils vont aux pauvres", "Ils restent sur place"], bonne: 1, explication: "« بَلْ وُجِدَ فِي الْفَيَافِي وَالْقِفَارِ فَهُوَ لِوَاجِدِهِ » (al-Ḥaṭṭāb)." },
+      { q: "On ne sait pas à qui est le terrain ni quel est son statut. Que dit Saḥnūn ?", choix: ["Le trésor est perdu", "Il va aux voisins", "Il est à celui qui l'a trouvé, avec le cinquième à donner", "On attend cent ans"], bonne: 2, explication: "« هُوَ لِمَنْ أَصَابَهُ وَيُخَمَّسُ » (Saḥnūn, par al-Ḥaṭṭāb)." },
+      { q: "Que désigne ici « une terre qui n'est à personne » ?", choix: ["Une étendue vide que personne n'a mise en valeur", "Un champ en jachère", "Le jardin d'un voisin en voyage", "Une maison louée"], bonne: 0, explication: "« إذَا وُجِدَ فِي أَرْضٍ لَا مَالِكَ لَهَا » (al-Kharashī)." },
+      { q: "Mise en situation : autrefois, tu trouves dans une plaine déserte vingt-cinq pièces d'argent d'avant l'islam. Combien en gardes-tu ?", choix: ["Vingt-cinq", "Cinq", "Aucune", "Vingt"], bonne: 3, explication: "Le cinquième est de cinq pièces : « أَيْ الْبَاقِي » (al-Dardīr), le reste est à toi." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "340" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « فَلِوَاجِدِهِ » ; al-Mawwāq porte « فَلَوْ وَجَدَهُ » (n° 1739).",
+      "Texte : al-ʿAdawī (91/565) porte « لِفَيَافِي الْفَرْقُ » ; lire « لِفَيَافِي الْعَرَبِ », « les étendues des Bédouins », comme al-Kharashī qu'il explique (n° 1753).",
+      "Aujourd'hui, une terre vide appartient le plus souvent à un État ; les textes lus ne parlent pas de ce cas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 491 (Shamela 21604, page 490) ; témoins : al-Kharashī et al-ʿAdawī (91/565) ; al-Mawwāq (21611/925, 927) ; ʿUlaysh (21614/604)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-06-16",
+    kitab: "zak", bab: "01", fasl: "06", ordre: 16,
+    titre: "Le trésor trouvé dans la terre de gens qui ont fait la paix est à eux",
+    titre_ar: "وَإِلَّا دِفْنُ الْمُصَالَحِينَ فَلَهُمْ",
+    objectif: "Connaître la règle ancienne du trésor trouvé en terre de paix.",
+    matn: "وَإِلَّا دِفْنُ الْمُصَالَحِينَ فَلَهُمْ",
+    regle_pratique: "Règle liée à l'histoire des conquêtes. Un trésor trouvé dans une terre que ses habitants ont gardée par un accord de paix est à eux tous, quel que soit celui qui l'a enfoui ou trouvé. On ne leur en prend pas le cinquième.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "La fiche 02b l'a dit pour les mines : un accord de paix se respecte. Il en va de même pour les trésors. Si un musulman de passage découvre une jarre sous un chemin de ce pays, il ne garde rien et l'autorité ne prend rien. La jarre est aux habitants, tous ensemble. Même celui d'entre eux qui l'a trouvée n'a pas plus que les autres. Peu importe aussi qui l'avait cachée : eux, leurs ancêtres ou des étrangers. Saḥnūn précise une limite : il s'agit des gens du village, et non de toute la province. S'ils ont tous disparu, le trésor va au trésor public.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana", avis: "Il est à ceux qui ont fait la paix, et l'on n'en prend pas le cinquième.", statut: "mashhur" },
+      { auteur: "Ibn al-Jallāb", avis: "On en prend le cinquième.", statut: "qawl" },
+      { auteur: "Saḥnūn (par al-Mawwāq)", avis: "Il est aux gens du village, non à la province.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « (فَلَهُمْ) بِلَا تَخْمِيسٍ وَلَوْ دَفَنَهُ غَيْرُهُمْ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite ash-Shāmil : après eux, le trésor est à leurs héritiers ; s'il n'en reste aucun, il suit la règle des biens dont on ignore le maître."
+    ],
+    divergences: [],
+    exemple: "Autrefois, un voyageur trouve quarante pièces anciennes au bord d'un chemin, près d'un village chrétien protégé par un accord de paix. Il les remet aux habitants, qui se les partagent. Le gouverneur ne réclame pas les huit pièces du cinquième.",
+    erreurs_frequentes: [
+      "Croire que le cinquième est dû sur tout trésor sans exception.",
+      "Chercher une application de cette règle aujourd'hui."
+    ],
+    termes: [
+      { ar: "صُلْح", translit: "soulh", def: "Accord de paix ; ici, celui qui laissait à des non-musulmans leurs terres contre une somme fixée." }
+    ],
+    quiz: [
+      { q: "À qui est le trésor trouvé dans une terre gardée par un accord de paix ?", choix: ["À ses habitants", "À celui qui le trouve", "À l'autorité", "À l'armée"], bonne: 0, explication: "« فَهُوَ لِلَّذِينَ صَالَحُوا عَلَى تِلْكَ الْأَرْضِ » (al-Kharashī)." },
+      { q: "Prend-on le cinquième de ce trésor, selon l'avis répandu ?", choix: ["Oui", "Non", "Oui, mais la moitié", "Oui, après un an"], bonne: 1, explication: "« وَالْمَشْهُورُ لَا يُخَمَّسُ » (al-Kharashī)." },
+      { q: "Ce trésor avait été caché par des étrangers. Cela change-t-il la règle ?", choix: ["Oui, il est aux étrangers", "Oui, il est à l'autorité", "Oui, on le partage", "Non"], bonne: 3, explication: "« وَسَوَاءٌ كَانُوا هُمْ الَّذِينَ دَفَنُوهُ، أَوْ دَفَنَهُ غَيْرُهُمْ » (al-Kharashī)." },
+      { q: "Mise en situation : autrefois, l'un des habitants d'une telle terre trouve un trésor sur la place du village. Que lui en revient-il ?", choix: ["Tout", "Rien", "Sa part, comme les autres habitants", "Quatre cinquièmes"], bonne: 2, explication: "« فَإِنْ كَانَ وَاجِدُهُ مِنْهُمْ شَارَكَ فِيهِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "340" },
+    alertes: [
+      "Fiche d'intérêt historique, gardée pour suivre le texte de Khalīl en entier.",
+      "Le « ص » de Mawāhib porte « الْمُصَالِحِينَ » ; le titre arabe suit al-Dardīr (n° 1731).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 491 (Shamela 21604, page 490) ; témoins : al-Kharashī et al-ʿAdawī (91/565–566) ; al-Mawwāq (21611/927–928) ; ʿUlaysh (21614/604)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-06-17",
+    kitab: "zak", bab: "01", fasl: "06", ordre: 17,
+    titre: "Sauf si l'un d'eux le trouve dans sa maison : il est à lui",
+    titre_ar: "إلَّا أَنْ يَجِدَهُ رَبُّ دَارٍ بِهَا فَلَهُ",
+    objectif: "Connaître l'exception de la maison, en terre de paix.",
+    matn: "إلَّا أَنْ يَجِدَهُ رَبُّ دَارٍ بِهَا فَلَهُ",
+    regle_pratique: "Suite de la règle ancienne de la fiche 16. Si le trésor est trouvé dans la maison de l'un de ces habitants, il est au maître de la maison, et non à tout le village. Al-Dardīr le dit même si c'est un autre qui l'a trouvé.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le trésor d'un chemin est à tous. Celui d'une maison est à son maître. La nuance paraît simple, mais les commentateurs s'arrêtent sur deux points. Le premier : que se passe-t-il si un maçon trouve la jarre en abattant un mur ? À lire Khalīl, le maître de la maison n'y a droit que s'il la trouve lui-même. Al-Dardīr et al-Kharashī n'acceptent pas cette limite : la maison est à lui, le trésor aussi. D'autres défendent la lettre de Khalīl, qui suit deux anciens savants. Le second point : la maison a été achetée par quelqu'un de l'extérieur. Al-Dardīr donne le trésor au village ; al-Dasūqī dit que l'avis répandu le donne au maître de la maison.",
+    aqwal: [
+      { auteur: "ʿAbd al-Ḥaqq et Ibn Muḥriz ; Ibn al-Qāsim (al-Mawwāziyya)", avis: "Il est au maître de la maison, quel que soit celui qui le trouve.", statut: "non_precise" },
+      { auteur: "Abū Saʿīd et Ibn Abī Zayd ; lettre de Khalīl", avis: "Il n'est à lui que s'il le trouve lui-même ; sinon, il est à tous les habitants.", statut: "qawl" },
+      { auteur: "Mālik ; al-Lakhmī lui donne raison", avis: "Si le maître de la maison vient de l'extérieur, le trésor est aux habitants.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim", avis: "Même dans ce cas, il est au maître de la maison ; al-Dasūqī dit cet avis répandu.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : « أَوْ يَجِدُهُ غَيْرُهُ بِهَا (فَلَهُ) أَيْ فَلِمَالِكِهَا دُونَهُمْ » (al-Dardīr). Al-Kharashī dit que c'est l'avis à suivre pour répondre aux gens ; al-Dasūqī rapporte qu'ar-Rammāṣī le conteste.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : Khalīl parle d'un maître de maison qui fait partie de ces habitants ; s'il n'en est pas, le trésor est à eux. Il cite Ibn ʿArafa et d'autres."
+    ],
+    divergences: [
+      "Si le maître de la maison devient musulman : al-Dardīr rend la décision à l'autorité, comme pour une mine ; al-Bunānī et ʿUlaysh trouvent la comparaison discutable, car un trésor ne provoque pas de querelles sans fin."
+    ],
+    exemple: "Autrefois, dans un village protégé par un accord de paix, Boutros fait refaire son mur. Le maçon trouve trente pièces anciennes. Elles sont à Boutros, selon al-Dardīr. S'il les avait trouvées sous la place du marché, elles auraient été à tout le village.",
+    erreurs_frequentes: [
+      "Confondre cette maison avec celle d'un musulman en terre d'islam : là, voir la fiche 14b.",
+      "Présenter l'un des avis comme unanime."
+    ],
+    termes: [
+      { ar: "صُلْح", translit: "soulh", def: "Accord de paix ; ici, celui qui laissait à des non-musulmans leurs terres contre une somme fixée." }
+    ],
+    quiz: [
+      { q: "En terre de paix, un habitant trouve un trésor dans sa propre maison. À qui est-il ?", choix: ["À tout le village", "À l'autorité", "Au vendeur de la maison", "À lui seul"], bonne: 3, explication: "« فَهُوَ لَهُ بِمُفْرَدِهِ » (al-Kharashī)." },
+      { q: "Et si c'est un ouvrier qui le trouve chez lui, selon al-Dardīr ?", choix: ["Il est au maître de la maison", "Il est à l'ouvrier", "Il est aux pauvres", "On le partage en deux"], bonne: 0, explication: "« أَوْ يَجِدُهُ غَيْرُهُ بِهَا (فَلَهُ) » (al-Dardīr)." },
+      { q: "Que dit la lettre de Khalīl, que d'autres défendent ?", choix: ["Le trésor est toujours à l'ouvrier", "Il est à l'autorité", "Il est au maître de la maison seulement s'il le trouve lui-même", "Il faut le rendre à la terre"], bonne: 2, explication: "« فَإِنْ وَجَدَهُ بِهَا رَبُّهَا فَهُوَ لَهُ وَإِنْ وَجَدَهُ غَيْرُهُ فَهُوَ لِجَمِيعِ الْمُصَالَحِينَ » (al-Dasūqī)." },
+      { q: "Mise en situation : autrefois, un marchand étranger achète une maison dans un village de paix et y trouve un trésor. Que dois-tu répondre ?", choix: ["Tous le donnent au marchand", "Les savants divergent : au village, ou au marchand", "Tous le donnent à l'autorité", "Il faut le vendre"], bonne: 1, explication: "« وَهُوَ قَوْلُ مَالِكٍ وَصَوَّبَهُ اللَّخْمِيُّ وَقَالَ ابْنُ الْقَاسِمِ إنَّهُ لِرَبِّ الدَّارِ وَهُوَ الْمَشْهُورُ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "340" },
+    alertes: [
+      "Fiche d'intérêt historique, gardée pour suivre le texte de Khalīl en entier.",
+      "La règle pratique suit al-Dardīr quand c'est un autre qui trouve le trésor, et non la lettre de Khalīl.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 491–492 (Shamela 21604, pages 490–491) ; témoins : al-Kharashī et al-ʿAdawī (91/565–566) ; al-Mawwāq (21611/927–928) ; ʿUlaysh (21614/604–605)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-06-18",
+    kitab: "zak", bab: "01", fasl: "06", ordre: 18,
+    titre: "Ce qu'a enfoui un musulman ou un non-musulman protégé est un objet trouvé",
+    titre_ar: "وَدِفْنُ مُسْلِمٍ أَوْ ذِمِّيٍّ لُقَطَةٌ",
+    objectif: "Distinguer un trésor d'un objet trouvé, et savoir que faire du second.",
+    matn: "وَدِفْنُ مُسْلِمٍ أَوْ ذِمِّيٍّ لُقَطَةٌ",
+    regle_pratique: "Une marque montre que le bien enfoui vient d'un musulman ou d'un non-musulman protégé. Ce n'est pas un trésor : tu ne le gardes pas. C'est un objet trouvé, que l'on annonce pendant une année pour retrouver son maître.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Une pièce porte un verset du Coran, un coffret porte le nom d'un marchand connu. Celui qui a caché ce bien avait le droit de le garder, et sa famille aussi. On ne peut pas dire « il n'est à personne ». Il devient une لُقَطَة (louqata), un objet trouvé : on cherche son maître. Si tout montre que ses propriétaires ont disparu depuis longtemps, l'annonce est inutile, et le bien va aussitôt au trésor public. Et s'il n'y a aucune marque ? On revient au trésor, avec le cinquième (fiche 11b). Al-Ḥaṭṭāb s'arrête sur ce cas : Sanad le dit répandu, contre ceux qui voudraient y voir un objet trouvé dès que l'on est en pays d'islam.",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "La marque des musulmans : un objet trouvé. La marque des autres : un trésor, avec le cinquième.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb), pour un bien sans marque trouvé dans une étendue déserte", avis: "Il est à celui qui le trouve, avec le cinquième.", statut: "mashhur" },
+      { auteur: "Certains savants de l'école (par Sanad)", avis: "Sans marque, en terre d'islam, c'est un objet trouvé.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « (وَدِفْنُ مُسْلِمٍ أَوْ ذِمِّيٍّ) عُلِّمَ بِعَلَامَةٍ (لُقَطَةٌ) » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn ʿAbd as-Salām : sans marque, on suppose un bien d'avant l'islam, car enfouir était surtout leur habitude (al-Ḥaṭṭāb).",
+      "Un argument de Sanad : tous donnent le cinquième sur le bien sans marque ; or on ne prend pas de cinquième sur un objet trouvé (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "La règle ne vaut pas que pour ce qui est enfoui : le bien d'un musulman posé sur le sol est aussi un objet trouvé (al-Dasūqī, al-Kharashī)."
+    ],
+    exemple: "En refaisant son dallage, Nora trouve une boîte de pièces. À l'intérieur, un papier porte un nom musulman et une date d'il y a soixante ans. Elle ne garde rien. Elle annonce sa trouvaille et cherche les héritiers. Si les pièces avaient été celles d'un royaume d'avant l'islam, elle aurait donné le cinquième.",
+    erreurs_frequentes: [
+      "Donner le cinquième d'un objet trouvé et garder le reste.",
+      "Traiter comme un trésor un bien dont la marque dit clairement l'origine."
+    ],
+    termes: [
+      { ar: "لُقَطَة", translit: "louqata", def: "Bien perdu que quelqu'un a ramassé." },
+      { ar: "ذِمِّيّ", translit: "dhimmiyy", def: "Non-musulman (juif ou chrétien) vivant sous la protection de l'État musulman ; au féminin ذِمِّيَّة." }
+    ],
+    quiz: [
+      { q: "Tu déterres des pièces qui portent une formule musulmane. Que sont-elles ?", choix: ["Un trésor à toi", "Une mine", "Un objet trouvé", "Un cadeau"], bonne: 2, explication: "« يَكُونُ حُكْمُهُ حُكْمَ اللُّقَطَةِ » (al-Kharashī)." },
+      { q: "Combien de temps annonce-t-on un tel objet ?", choix: ["Un jour", "Une semaine", "Dix ans", "Une année"], bonne: 3, explication: "« فَيُعَرَّفُ سَنَةً » (al-Dasūqī)." },
+      { q: "Le bien ne porte aucune marque, et tu l'as trouvé dans une étendue déserte. Que dit l'avis répandu ?", choix: ["Il est à toi, avec le cinquième à donner", "C'est un objet trouvé", "Il est aux Bédouins", "On le remet en terre"], bonne: 0, explication: "« قَالَ: وَالْأَوَّلُ هُوَ الْمَشْهُورُ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu trouves une bourse cousue au nom d'une famille musulmane éteinte depuis des siècles. Tout montre qu'il n'y a plus d'héritier. Où va-t-elle ?", choix: ["Dans ta poche", "Au trésor public, sans annonce", "On l'annonce dix ans", "On en donne le cinquième, le reste est à toi"], bonne: 1, explication: "« فَيُوضَعُ فِي بَيْتِ الْمَالِ بِلَا تَعْرِيفٍ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "340" },
+    alertes: [
+      "Texte : Mawāhib (569/890) ouvre une citation par « وَقَالَ ابْنُ رُشْدٍ » et la ferme par « كَلَامُ ابْنِ رَاشِدٍ » : c'est un seul auteur, sans doute Ibn Rāshid. La fiche cite directement Sanad, qu'il rapporte (n° 1754).",
+      "Les règles complètes de l'objet trouvé viennent dans un autre livre du Mukhtaṣar.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 492 (Shamela 21604, page 491) ; témoins : al-Kharashī (91/566) ; al-Mawwāq (21611/926, 928) ; ʿUlaysh (21614/605)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-06-19",
+    kitab: "zak", bab: "01", fasl: "06", ordre: 19,
+    titre: "Ce que la mer rejette, comme l'ambre gris, est à celui qui le trouve, sans cinquième à donner",
+    titre_ar: "وَمَا لَفَظَهُ الْبَحْرُ كَعَنْبَرٍ فَلِوَاجِدِهِ بِلَا تَخْمِيسٍ",
+    objectif: "Savoir à qui est ce que la mer apporte sur le rivage.",
+    matn: "وَمَا لَفَظَهُ الْبَحْرُ كَعَنْبَرٍ فَلِوَاجِدِهِ بِلَا تَخْمِيسٍ",
+    regle_pratique: "La mer rejette une chose qui n'a jamais eu de maître : ambre gris, perle, corail. Elle est à celui qui la prend le premier, sans cinquième à donner. Si la chose a déjà appartenu à quelqu'un, une autre règle s'applique.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien n'est à donner sur ces choses."
+    },
+    explication: "L'ambre gris vaut très cher, mais personne ne l'a enfoui et personne ne l'a perdu. C'est comme un poisson ou un gibier : il est à celui qui le prend. Si dix personnes l'aperçoivent en même temps, il est à la première qui met la main dessus. Aucun cinquième, car ce n'est pas un trésor. Tout change si l'objet a eu un maître. Des statuettes d'or d'avant l'islam : c'est un trésor, avec le cinquième. Le bien d'un musulman : on distingue. Son maître l'a jeté lui-même pour sauver le navire : il est à celui qui le trouve, selon Ibn Rushd. Il l'a perdu dans un naufrage : c'est un objet trouvé (fiche 18).",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Ce qui n'a jamais eu de maître est à celui qui le prend, sans cinquième, comme le gibier.", statut: "non_precise" },
+      { auteur: "Al-Mudawwana (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Le bien d'un musulman est un objet trouvé ; celui d'un non-musulman est remis à l'autorité.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Dasūqī et ʿUlaysh)", avis: "Le bien jeté pour sauver le navire est à celui qui le trouve ; le bien perdu est un objet trouvé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « مِمَّا لَمْ يُسْبَقْ عَلَيْهِ مِلْكٌ لِأَحَدٍ (فَلِوَاجِدِهِ بِلَا تَخْمِيسٍ) » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "De l'or lavé dans le sable du rivage suit la règle de la mine, selon la Mudawwana ; al-Lakhmī distingue selon son origine (al-Ḥaṭṭāb).",
+      "Al-Ḥaṭṭāb cite aussi un hadith de Muslim : l'Euphrate découvrira un jour de l'or, et celui qui sera là ne doit rien en prendre."
+    ],
+    divergences: [
+      "Le bien d'un non-musulman protégé : al-Dardīr en fait un objet trouvé ; al-Bunānī et ʿUlaysh corrigent d'après la Mudawwana : l'autorité décide.",
+      "On ne sait pas s'il a eu un maître musulman ou non : un trésor selon al-Dardīr ; un objet trouvé selon une transmission de ʿĪsā, rapportée par al-Ḥaṭṭāb et al-Mawwāq."
+    ],
+    exemple: "Un matin, Sami et trois amis voient un bloc d'ambre gris sur la plage. Sami court et le ramasse. Il est à lui seul, et il ne donne aucun cinquième. Plus loin, un ami trouve une valise échouée avec un nom dedans : elle n'est pas à lui, il doit chercher son maître.",
+    erreurs_frequentes: [
+      "Donner le cinquième sur une perle ou de l'ambre.",
+      "Croire que tout ce qui vient de la mer est à celui qui le trouve."
+    ],
+    termes: [
+      { ar: "عَنْبَر", translit: "ʿanbar", def: "Ambre gris : matière parfumée et précieuse que la mer rejette sur le rivage." },
+      { ar: "لُقَطَة", translit: "louqata", def: "Bien perdu que quelqu'un a ramassé." }
+    ],
+    quiz: [
+      { q: "Tu ramasses une perle rejetée par la mer. Que donnes-tu ?", choix: ["Rien", "Un cinquième", "Un quarantième", "La moitié"], bonne: 0, explication: "« كَعَنْبَرٍ وَلُؤْلُؤٍ لِآخِذِهِ دُونَ تَخْمِيسٍ كَصَيْدٍ » (Ibn ʿArafa, par al-Ḥaṭṭāb)." },
+      { q: "Cinq personnes voient le même morceau d'ambre. À qui est-il ?", choix: ["Aux cinq, à parts égales", "À la plus âgée", "À la première qui le prend", "À l'autorité"], bonne: 2, explication: "« كَالصَّيْدِ يَمْلِكُهُ الْمُبَادِرُ » (al-Kharashī)." },
+      { q: "La mer rejette des figurines d'or d'avant l'islam. Que fait celui qui les trouve ?", choix: ["Il garde tout", "Il en donne le cinquième", "Il les remet à la mer", "Il cherche leur maître un an"], bonne: 1, explication: "« مِنْ تَصَاوِيرِ الذَّهَبِ وَالْفِضَّةِ فَلِوَاجِدِهِ مُخَمَّسًا » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : après un naufrage, tu trouves sur la plage le coffre d'un marchand musulman, perdu avec le navire. Que fais-tu ?", choix: ["Tu le gardes", "Tu en donnes le cinquième et gardes le reste", "Tu le vends", "Tu le traites comme un objet trouvé"], bonne: 3, explication: "« إنْ كَانَ رَبُّهُ تَرَكَهُ لِعَطَبِهِ فَلُقَطَةٌ » (Ibn Rushd, par ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "340-342" },
+    alertes: [
+      "Texte : Mawāhib (569/891) porte « وَلِمُشْرِكٍ لُقَطَةُ الْإِمَامِ » ; lire « نَظَرَ فِيهِ الْإِمَامُ », « l'autorité décide », comme al-Mawwāq qui cite le même texte (n° 1755).",
+      "Texte : al-Dasūqī (21604/491) porte « لِكَوْنِهِ مَعْطُوفًا » ; lire « مَعْطُوبًا », « perdu, abîmé », comme le dit ʿUlaysh, « لِعَطَبِهِ » (n° 1756).",
+      "Les longs cas d'al-Ḥaṭṭāb sur la bête ou les bagages abandonnés en voyage relèvent du livre de l'objet trouvé ; la fiche ne les reprend pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 492 (Shamela 21604, page 491) ; témoins : al-Kharashī (91/566) ; al-Mawwāq (21611/928) ; ʿUlaysh (21614/605)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-296 */
 ]);
