@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.101
+/* Données — Glossaire, partie 3 — v2.102
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -265,7 +265,8 @@
    v2.98 : 3 termes de l’unité 310 (zak-01-08-01 à -05b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.99 : 3 termes de l’unité 311 (zak-01-08-06 à -07) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.100 : 1 terme de l’unité 312 (zak-01-08-09) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.101 : 1 terme de l’unité 313 (zak-01-08-15) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.101 : 1 terme de l’unité 313 (zak-01-08-15) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.102 : 5 termes de l’unité 315 (saw-01-01-01 à -08) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1397,6 +1398,12 @@ App.data.ajouterTermes([
   /* Unité 312 */
   { ar: "غَلِث", translit: "ghalith", def: "Grain mêlé d'autre chose : un autre grain, de la paille, de la terre." },
   /* Unité 313 */
-  { ar: "شُحّ", translit: "chouhh", def: "Avarice, même envers soi-même." }
+  { ar: "شُحّ", translit: "chouhh", def: "Avarice, même envers soi-même." },
+  /* Unité 315 */
+  { ar: "صِيَام", translit: "siyâm", def: "Le jeûne : s'abstenir de manger, de boire et d'avoir des rapports pendant toute la journée, avec l'intention de jeûner." },
+  { ar: "شَعْبَان", translit: "chaʿbân", def: "Le mois qui précède le ramadan, dans le calendrier de la lune." },
+  { ar: "هِلَال", translit: "hilâl", def: "La nouvelle lune : le fin croissant qui annonce le début d'un mois." },
+  { ar: "مُسْتَفِيضَة", translit: "moustafîda", def: "Vision largement répandue : un groupe si nombreux a vu la lune que l'on en est sûr, ou presque." },
+  { ar: "مَطَالِع", translit: "matâliʿ", def: "Les lieux et les moments où la lune se lève, qui changent d'un pays à l'autre." }
 /* FIN-GLOSSAIRE */
 ]);
