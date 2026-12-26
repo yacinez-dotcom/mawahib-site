@@ -1,10 +1,12 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 2 — v1.0
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 2 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-02 (ce qui est recommandé et ce qui est déconseillé au jeûneur).
    v1.0 : unité 319 — saw-01-02-01 à -05, la langue, rompre et manger la nuit, le voyage, ʿArafa et les neuf jours (Mawāhib,
           t. 2, p. 396–403 ; al-Dardīr / al-Dasūqī, t. 1, p. 515–516) (2026-12-26) ; n° 1856 à 1858 ; témoins : al-Kharashī
-          et al-ʿAdawī (91/593–594), al-Mawwāq (21611/989–992), ʿUlaysh (21614/640–641). */
+          et al-ʿAdawī (91/593–594), al-Mawwāq (21611/989–992), ʿUlaysh (21614/640–641).
+   v1.1 : unité 320 — saw-01-02-06 à -08, ʿAchoura, la veille, les mois de mouharram, rajab et chaʿbân (Mawāhib, t. 2,
+          p. 403–413 ; al-Dardīr / al-Dasūqī, t. 1, p. 516) (2026-12-26) ; n° 1859 à 1861. */
 App.data.ajouterFiches([
   /* Unité 319 — saw-01-02-01 à -05 : la langue, le soir et la nuit, le voyage, ʿArafa */
   {
@@ -249,6 +251,168 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 515–516 (Shamela 21604, pages 514–515) ; témoins : al-Kharashī et al-ʿAdawī (91/594) ; al-Mawwāq (21611/992) ; ʿUlaysh (21614/641)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-319 */
+  /* Unité 320 — saw-01-02-06 à -08 : ʿAchoura, la veille, les mois où jeûner davantage */
+  {
+    id: "saw-01-02-06",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 6,
+    titre: "Et ʿAchoura, le dixième jour de mouharram",
+    titre_ar: "وَعَاشُورَاءُ",
+    objectif: "Savoir ce que l'on fait le jour de ʿAchoura, et ce que l'on n'est pas obligé de faire.",
+    matn: "وَعَاشُورَاءُ",
+    regle_pratique: "Jeûne le dixième jour de mouharram, ʿAchoura : c'est recommandé. Ce jour-là, sois aussi un peu plus généreux avec les tiens, sans te forcer.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Quand tombe عَاشُورَاء (ʿâchoûrâ') ? Le dixième jour de mouharram, disent Mālik et la plupart des savants. Le Prophète a dit espérer que ce jeûne efface les fautes de l'année passée. Avant le ramadan, c'était même un jeûne obligatoire. Aujourd'hui, il est recommandé. Une deuxième chose l'est aussi : dépenser un peu plus pour sa famille, ses proches, les orphelins et les pauvres. Une promesse s'y attache : Dieu élargit ce que l'on possède, toute l'année. « Nous l'avons essayé, et c'est bien ainsi », dit Jābir. Mais attention : on donne selon ses moyens. Certains savants s'abstenaient exprès de cette dépense, pour montrer qu'elle n'est pas obligatoire. Et le plat spécial, le khôl, l'encens du jour ? Aucun n'est un devoir.",
+    aqwal: [
+      { auteur: "Mālik et la plupart des savants (al-Ikmāl, par al-Ḥaṭṭāb)", avis: "ʿAchoura est le dixième jour de mouharram.", statut: "non_precise" },
+      { auteur: "Ash-Shāfiʿī (adh-Dhakhīra, par al-Ḥaṭṭāb)", avis: "C'est le neuvième.", statut: "qawl" },
+      { auteur: "Avis répandu (Ibn al-Ḥājib et Ibn ʿArafa, par al-Ḥaṭṭāb)", avis: "Comme pour tout jeûne, il faut avoir décidé la nuit de jeûner.", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Ce jour-là, par exception, on peut décider le matin, et même après avoir mangé.", statut: "shadh" }
+    ],
+    muatamad: "Confirmé : jeûner est recommandé, et la générosité envers les proches aussi, « بِالْمَعْرُوفِ », dans la mesure du raisonnable (al-Dardīr).",
+    tarjih_hattab: "Entre ʿArafa et ʿAchoura, al-Ḥaṭṭāb donne l'avantage à ʿArafa, qui efface deux années. Al-ʿAdawī le confirme : « وَالْمُعْتَمَدُ أَنَّ عَرَفَةَ أَفْضَلُ مِنْ عَاشُورَاءَ ». Pour la générosité, al-Ḥaṭṭāb conseille la nuit et le jour.",
+    tanbihat: [
+      "Les fautes effacées sont les petites. Si l'on n'en a pas, les grandes peuvent être allégées, par la grâce de Dieu ; sinon, on monte en degrés (al-Dasūqī).",
+      "Manger du poulet ou des graines ce jour-là est simplement permis, répond al-ʿIrāqī, un savant shafiite. En faire un rite obligé, non.",
+      "Réserver la visite des tombes à ce jour, ou croire que l'encens acheté ce jour-là guérit : ce sont des inventions (al-Madkhal)."
+    ],
+    divergences: [
+      "Des auteurs citent dix ou douze choses à faire ce jour-là : se laver, mettre du khôl, rendre visite à un savant… Al-Dasūqī les dit recommandées. Al-Kharashī précise que seuls le jeûne et la générosité sont rapportés du Prophète ; pour al-ʿAdawī, le reste est une bonne idée des savants.",
+      "Décider le matin : al-Mawwāq rapporte d'Ibn Yūnus que c'est permis pour ʿAchoura. L'avis répandu, chez al-Ḥaṭṭāb, est l'inverse."
+    ],
+    exemple: "La veille au soir, Maëlle décide de jeûner. Le lendemain, elle rentre avec un gâteau pour ses enfants et un petit cadeau pour sa voisine âgée. Son frère n'a plus un sou : il jeûne, et c'est tout. Tous les deux ont bien fait.",
+    erreurs_frequentes: [
+      "S'endetter pour un grand repas, comme si c'était un devoir.",
+      "Croire que le plat ou l'encens du jour sont des devoirs.",
+      "Attendre midi pour décider de jeûner."
+    ],
+    termes: [
+      { ar: "عَاشُورَاء", translit: "ʿâchoûrâ'", def: "Le dixième jour de mouharram." }
+    ],
+    quiz: [
+      { q: "Quel jour est ʿAchoura, pour Mālik ?", choix: ["Le premier de mouharram", "Le quinzième de chaʿbân", "Le dixième de mouharram", "Le neuvième du mois du pèlerinage"], bonne: 2, explication: "« وَقَالَ مَالِكٌ وَالْأَكْثَرُ: هُوَ الْعَاشِرُ » (al-Ikmāl, par al-Ḥaṭṭāb)." },
+      { q: "Dépenser davantage pour sa famille ce jour-là, c'est…", choix: ["obligatoire", "recommandé, sans se forcer", "interdit", "réservé aux riches"], bonne: 1, explication: "« لَكِنْ بِشَرْطِ عَدَمِ التَّكَلُّفِ » (al-Madkhal, par al-Ḥaṭṭāb) : à condition de ne pas se forcer." },
+      { q: "Lequel efface le plus de fautes ?", choix: ["Aucun des deux", "Le jeûne de ʿAchoura : deux années", "Les deux autant", "Le jeûne de ʿArafa : deux années"], bonne: 3, explication: "« يَوْمُ عَرَفَةَ يُكَفِّرُ » deux années, et ʿAchoura une seule (at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Souleymane apprend à huit heures du matin que c'est ʿAchoura. Il n'avait pas prévu de jeûner. Que dit l'avis répandu ?", choix: ["Son jeûne ne compterait pas : il fallait le décider la nuit", "Il peut commencer à jeûner", "Il doit jeûner jusqu'à midi", "Il doit jeûner et rattraper"], bonne: 0, explication: "« لَا يُجْزِئُ إِلَّا بِنِيَّةٍ مِنَ اللَّيْلِ » (at-Tawḍīḥ, par al-Ḥaṭṭāb). Ibn Ḥabīb pensait l'inverse." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "403-406" },
+    alertes: [
+      "Texte : Mawāhib (569/955) porte que rien n'est établi, parmi ces pratiques, « فِي يَوْمِ الصَّوْمِ وَالتَّوْسِعَةِ », « le jour du jeûne et de la générosité ». Il faut sans doute lire « إِلَّا الصَّوْمَ وَالتَّوْسِعَةَ », « sauf le jeûne et la générosité » : c'est ce que dit al-Kharashī (n° 1859).",
+      "Texte : « وَعَاشُورَاءُ » dans Mawāhib, « وَعَاشُورَاءَ » chez al-Dardīr ; même sens (n° 1827).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 516 (Shamela 21604, page 515) ; témoins : al-Kharashī et al-ʿAdawī (91/595) ; al-Mawwāq (21611/993) ; ʿUlaysh (21614/641)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-07",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 7,
+    titre: "Et la veille, le neuvième",
+    titre_ar: "وَتَاسُوعَاءُ",
+    objectif: "Savoir pourquoi l'on jeûne aussi la veille de ʿAchoura.",
+    matn: "وَتَاسُوعَاءُ",
+    regle_pratique: "Jeûne aussi la veille de ʿAchoura, le neuvième jour de mouharram : c'est recommandé.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le Prophète jeûnait ʿAchoura. Une année, il a dit : « Si je vis jusqu'à l'an prochain, je jeûnerai le neuvième. » Il est mort avant. Ce neuvième jour s'appelle تَاسُوعَاء (tâsoûʿâ'). Pourquoi le jeûner ? Pour suivre ce souhait, d'abord. Et aussi pour être tranquille : quelques savants pensaient que ʿAchoura était le neuvième jour, et non le dixième. En jeûnant les deux, on ne peut pas se tromper. Ibn ʿAbbās faisait ainsi, même en voyage, de peur de manquer ʿAchoura. Si tu ne peux jeûner qu'un seul des deux jours, choisis le dixième : c'est le meilleur.",
+    aqwal: [
+      { auteur: "Al-Ḥaṭṭāb", avis: "Jeûner le neuvième est recommandé.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Qui veut être sûr de ne pas manquer ʿAchoura jeûne les deux jours.", statut: "non_precise" },
+      { auteur: "Certains (Yūsuf ibn ʿUmar, par al-Ḥaṭṭāb)", avis: "On ajoute le onzième jour, au cas où l'on se serait trompé sur le début du mois.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : les deux jours sont recommandés, et ʿAchoura est le meilleur, « لِأَنَّهُ أَفْضَلُ مِنْ تَاسُوعَاءَ » (al-Dardīr).",
+    tarjih_hattab: "Al-Qurṭubī dit que le Prophète n'a jamais jeûné le neuvième. Al-Ḥaṭṭāb lui oppose un récit d'Ibn ʿAbbās, et invite à réfléchir. Al-ʿAdawī conclut : par prudence, on le jeûne.",
+    tanbihat: [
+      "D'autres jours sont conseillés : le 3 de mouharram, le 27 de rajab, le 15 de chaʿbân, le 25 du mois qui précède celui du pèlerinage. Et, chaque semaine, le lundi et le jeudi : le Prophète aimait que ses actes soient présentés à Dieu pendant qu'il jeûnait.",
+      "Le jour anniversaire de la naissance du Prophète : quelques maîtres n'aimaient pas qu'on le jeûne, car ils y voyaient un jour de fête. Al-ʿAdawī répond que le vendredi aussi est un jour de fête.",
+      "Tu as un jour de ramadan à rattraper ? Tu peux le faire le jour de ʿAchoura en visant les deux : pour al-Badr, cité par al-ʿAdawī, il semble que cela compte pour les deux."
+    ],
+    divergences: [],
+    exemple: "Cette année, ʿAchoura tombe un vendredi. Ousmane jeûne le jeudi et le vendredi. Sa femme Clémence travaille de nuit le jeudi : elle ne jeûne que le vendredi, le dixième jour. Elle a gardé le meilleur des deux.",
+    erreurs_frequentes: [
+      "Croire que jeûner le dixième seul ne vaut rien.",
+      "Jeûner le neuvième, et oublier le dixième."
+    ],
+    termes: [
+      { ar: "تَاسُوعَاء", translit: "tâsoûʿâ'", def: "Le neuvième jour de mouharram, veille de ʿAchoura." },
+      { ar: "عَاشُورَاء", translit: "ʿâchoûrâ'", def: "Le dixième jour de mouharram." }
+    ],
+    quiz: [
+      { q: "Qu'avait dit le Prophète, la dernière année ?", choix: ["« Jeûnez tout le mois »", "« Si je vis jusqu'à l'an prochain, je jeûnerai le neuvième »", "« Le neuvième est obligatoire »", "« Ne jeûnez plus ʿAchoura »"], bonne: 1, explication: "« إِلَى قَابِلٍ لِأَصُومَنَّ التَّاسِعَ » (hadith, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi Ibn ʿAbbās jeûnait-il les deux jours ?", choix: ["Pour rattraper le ramadan", "Parce que c'était obligatoire", "Pour être sûr de ne pas manquer ʿAchoura", "Pour préparer un voyage"], bonne: 2, explication: "« خَوْفًا أَنْ يَفُوتَهُ يَوْمَ عَاشُورَاءَ » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "Mise en situation : Teresa ne peut jeûner qu'un seul jour. Lequel choisir ?", choix: ["Le dixième, ʿAchoura", "Le onzième", "Le neuvième", "Aucun : c'est deux ou rien"], bonne: 0, explication: "« لِأَنَّهُ أَفْضَلُ مِنْ تَاسُوعَاءَ » (al-Dardīr)." },
+      { q: "Quels jours de la semaine est-il conseillé de jeûner ?", choix: ["Le vendredi seulement", "Le samedi et le dimanche", "Le lundi et le jeudi", "Le mardi et le mercredi"], bonne: 2, explication: "« فَصِيَامُهُمَا مُسْتَحَبٌّ » (al-Muqaddimāt, par al-Ḥaṭṭāb), à propos du lundi et du jeudi." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "406-407" },
+    alertes: [
+      "Al-Kharashī (91/595) donne le 17 de rajab et le 15 du mois qui précède celui du pèlerinage. Al-Ḥaṭṭāb et al-Mawwāq portent le 27 et le 25, pour les mêmes raisons : la fiche les suit (n° 1860).",
+      "Texte : « وَتَاسُوعَاءُ » dans Mawāhib, « وَتَاسُوعَاءَ » chez al-Dardīr ; même sens (n° 1827).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 516 (Shamela 21604, page 515) ; témoins : al-Kharashī et al-ʿAdawī (91/595) ; al-Mawwāq (21611/994–995) ; ʿUlaysh (21614/641)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-08",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 8,
+    titre: "Et les mois de mouharram, de rajab et de chaʿbân",
+    titre_ar: "وَالْمُحَرَّمُ وَرَجَبٌ وَشَعْبَانُ",
+    objectif: "Savoir dans quels mois jeûner davantage, et se méfier des fausses promesses sur le mois de rajab.",
+    matn: "وَالْمُحَرَّمُ وَرَجَبٌ وَشَعْبَانُ",
+    regle_pratique: "Jeûner pendant les mois de mouharram, de rajab et de chaʿbân est recommandé. Fais ce que tu peux, et ne crois jamais que c'est obligatoire.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Trois mois attirent le jeûneur. Mouharram, d'abord : « Le meilleur jeûne après le ramadan est celui du mois de Dieu, mouharram », dit un hadith. Puis شَعْبَان (chaʿbân) : en dehors du ramadan, c'est le mois où le Prophète jeûnait le plus. Et رَجَب (rajab) ? C'est là que l'on discute. Il fait partie des mois sacrés, الْأَشْهُرُ الْحُرُم (al-achhourou l-houroum), et un hadith invite à y jeûner un peu, puis à s'arrêter. Mais aucun hadith sûr ne parle du jeûne de rajab en particulier. Ibn Ḥajar a examiné ceux qui circulent : ils sont faibles, ou inventés. Peut-on le jeûner quand même ? Oui, répond-il, comme on jeûne n'importe quel jour, sans en faire une obligation ni lui prêter une valeur spéciale. Ceux qui l'interdisaient visaient les gens qui en faisaient un second ramadan.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Les mois où jeûner est conseillé sont trois : mouharram, rajab et chaʿbân.", statut: "non_precise" },
+      { auteur: "ʿIzz ad-Dīn ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "Jeûner rajab est une bonne œuvre ; celui qui l'interdit ne connaît pas les règles.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭurṭūshī (par al-Ḥaṭṭāb)", avis: "Jeûner rajab est déconseillé : les gens finiraient par le croire obligatoire.", statut: "qawl" },
+      { auteur: "Al-Mawwāq", avis: "Khalīl aurait dû citer mouharram et chaʿbân seulement.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : les trois mois sont recommandés, et le reste des mois sacrés aussi (al-Dardīr). Le meilleur est mouharram, puis rajab : « وَأَفْضَلُهَا الْمُحَرَّمُ فَرَجَبٌ ». Al-Dasūqī rappelle l'objection : rajab et les autres mois sacrés ne sont pas dans les textes de l'école.",
+    tarjih_hattab: "Tu fais le vœu de jeûner les quatre mois sacrés : par lequel commencer ? Al-Ḥaṭṭāb pense que l'ordre n'est obligatoire que si tu l'as promis. Sinon, il est seulement préférable.",
+    tanbihat: [
+      "Les quatre mois sacrés : mouharram, rajab, et les deux mois qui se suivent à la fin de l'année, dont celui du pèlerinage.",
+      "La « prière des Raghâ'ib », au mois de rajab, repose sur un hadith inventé (Ibn Ḥajar).",
+      "ʿĀ'isha n'a vu le Prophète jeûner un mois entier que pendant le ramadan. D'autres récits disent qu'il jeûnait chaʿbân presque en entier, ou en entier.",
+      "Ibn ʿArafa ajoute le mois qui suit le ramadan. Al-Ḥaṭṭāb ne l'a trouvé chez aucun autre auteur de l'école."
+    ],
+    divergences: [
+      "Rajab : al-Dardīr le compte parmi les mois recommandés, comme Khalīl et al-Lakhmī ; al-Mawwāq, al-Dasūqī et ʿUlaysh relèvent que les textes de l'école ne le citent pas."
+    ],
+    exemple: "Samba reçoit un message : « Un seul jour de rajab vaut mille ans de jeûne ! Fais suivre ! » Il ne fait pas suivre : ce hadith est inventé. Mais il jeûne quand même deux jours de ce mois, tranquillement, comme il le fait chaque mois.",
+    erreurs_frequentes: [
+      "Faire circuler des récits sur rajab sans vérifier d'où ils viennent.",
+      "Jeûner rajab comme un second ramadan, et se sentir coupable d'en manquer un jour.",
+      "Oublier chaʿbân, le mois où le Prophète jeûnait beaucoup."
+    ],
+    termes: [
+      { ar: "رَجَب", translit: "rajab", def: "L'un des quatre mois sacrés du calendrier de la lune." },
+      { ar: "شَعْبَان", translit: "chaʿbân", def: "Le mois qui précède le ramadan, dans le calendrier de la lune." },
+      { ar: "الْأَشْهُرُ الْحُرُم", translit: "al-achhourou l-houroum", def: "Les quatre mois sacrés : mouharram, rajab et les deux derniers mois de l'année." }
+    ],
+    quiz: [
+      { q: "Quel est le meilleur mois pour jeûner, après le ramadan ?", choix: ["Chaʿbân", "Le mois du pèlerinage", "Rajab", "Mouharram"], bonne: 3, explication: "« أَفْضَلُ الصِّيَامِ بَعْدَ رَمَضَانَ شَهْرُ اللَّهِ الْمُحَرَّمُ » (hadith, par al-Ḥaṭṭāb)." },
+      { q: "Hors du ramadan, dans quel mois le Prophète jeûnait-il le plus ?", choix: ["Chaʿbân", "Aucun en particulier", "Rajab", "Mouharram"], bonne: 0, explication: "« أَكْثَرَ مِنْهُ صِيَامًا فِي شَعْبَانَ » (ʿĀ'isha, par al-Ḥaṭṭāb)." },
+      { q: "Que dit Ibn Ḥajar des hadiths qui vantent le jeûne de rajab ?", choix: ["Ils sont tous sûrs", "Ils sont faibles ou inventés", "Ils interdisent ce jeûne", "Ils rendent ce jeûne obligatoire"], bonne: 1, explication: "« فَهِيَ عَلَى قِسْمَيْنِ: ضَعِيفَةٌ، وَمَوْضُوعَةٌ » (Ibn Ḥajar, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Annabelle veut jeûner quelques jours de rajab, sans les croire obligatoires. Que lui répond Ibn Ḥajar ?", choix: ["C'est interdit", "Elle doit jeûner tout le mois", "Elle doit d'abord faire un vœu", "Rien ne s'y oppose"], bonne: 3, explication: "« مِنْ غَيْرِ أَنْ يَجْعَلَهُ حَتْمًا » (Ibn Ḥajar, par al-Ḥaṭṭāb) : tant qu'elle n'en fait pas une obligation, il n'y a pas de mal." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "407-413" },
+    alertes: [
+      "Al-Dasūqī et ʿUlaysh prêtent à al-Ḥaṭṭāb la phrase : si Khalīl avait dit « وَالْمُحَرَّمِ وَشَعْبَانَ », il aurait suivi les textes. Elle ne figure pas dans ce passage de Mawāhib : elle est chez al-Mawwāq (21611/995). La fiche l'attribue à al-Mawwāq (n° 1861).",
+      "Texte : « وَرَجَبُ » dans Mawāhib, « وَرَجَبٍ » chez al-Dardīr ; même sens (n° 1827).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 516 (Shamela 21604, page 515) ; témoins : al-Kharashī et al-ʿAdawī (91/595–596) ; al-Mawwāq (21611/995–996) ; ʿUlaysh (21614/642)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-320 */
 ]);

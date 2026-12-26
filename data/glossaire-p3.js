@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.106
+/* Données — Glossaire, partie 3 — v2.107
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -270,7 +270,8 @@
    v2.103 : 3 termes de l’unité 316 (saw-01-01-09 à -15) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.104 : 3 termes de l’unité 317 (saw-01-01-16 à -23) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.105 : 1 terme de l’unité 318 (saw-01-01-24) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.106 : 5 termes de l’unité 319 (saw-01-02-01 à -05) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.106 : 5 termes de l’unité 319 (saw-01-02-01 à -05) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.107 : 4 termes de l’unité 320 (saw-01-02-06 à -08) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1424,6 +1425,11 @@ App.data.ajouterTermes([
   { ar: "فِطْر", translit: "fitr", def: "Fait de rompre le jeûne ; le soir, au coucher du soleil." },
   { ar: "سُحُور", translit: "souhoûr", def: "Repas que l'on prend à la fin de la nuit, avant une journée de jeûne." },
   { ar: "وِصَال", translit: "wisâl", def: "Enchaîner deux jours de jeûne sans manger ni boire la nuit." },
-  { ar: "ذُو الْحِجَّةِ", translit: "dhou l-hijja", def: "Le mois du pèlerinage, dernier mois du calendrier de la lune." }
+  { ar: "ذُو الْحِجَّةِ", translit: "dhou l-hijja", def: "Le mois du pèlerinage, dernier mois du calendrier de la lune." },
+  /* Unité 320 */
+  { ar: "عَاشُورَاء", translit: "ʿâchoûrâ'", def: "Le dixième jour de mouharram." },
+  { ar: "تَاسُوعَاء", translit: "tâsoûʿâ'", def: "Le neuvième jour de mouharram, veille de ʿAchoura." },
+  { ar: "رَجَب", translit: "rajab", def: "L'un des quatre mois sacrés du calendrier de la lune." },
+  { ar: "الْأَشْهُرُ الْحُرُم", translit: "al-achhourou l-houroum", def: "Les quatre mois sacrés : mouharram, rajab et les deux derniers mois de l'année." }
 /* FIN-GLOSSAIRE */
 ]);
