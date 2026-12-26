@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.109
+/* Données — Glossaire, partie 3 — v2.110
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -273,7 +273,8 @@
    v2.106 : 5 termes de l’unité 319 (saw-01-02-01 à -05) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.107 : 4 termes de l’unité 320 (saw-01-02-06 à -08) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.108 : 5 termes de l’unité 321 (saw-01-02-09 à -13c) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.109 : 1 terme de l’unité 322 (saw-01-02-14) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.109 : 1 terme de l’unité 322 (saw-01-02-14) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.110 : 1 terme de l’unité 323 (saw-01-03-05) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1440,6 +1441,8 @@ App.data.ajouterTermes([
   { ar: "الْأَيَّامُ الْغُرُّ", translit: "al-ayyâmou l-ghourr", def: "Trois jours répartis dans le mois : le premier, le dixième et le vingtième." },
   { ar: "الْأَيَّامُ الْبِيضُ", translit: "al-ayyâmou l-bîd", def: "Les « jours blancs » : le 13, le 14 et le 15 du mois lunaire, quand la lune éclaire toute la nuit." },
   /* Unité 322 */
-  { ar: "عِلْك", translit: "ʿilk", def: "Gomme que l'on mâche sans qu'elle fonde." }
+  { ar: "عِلْك", translit: "ʿilk", def: "Gomme que l'on mâche sans qu'elle fonde." },
+  /* Unité 323 */
+  { ar: "تَبْيِيت", translit: "tabyît", def: "Décider pendant la nuit, avant l'aube, de jeûner le lendemain." }
 /* FIN-GLOSSAIRE */
 ]);
