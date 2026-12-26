@@ -1,4 +1,4 @@
-/* Données — Manifeste — v1.101 — liste des fichiers de données chargés par le socle (B0), dans l'ordre.
+/* Données — Manifeste — v1.102 — liste des fichiers de données chargés par le socle (B0), dans l'ordre.
    Ajouter un bāb = créer data/lecons/<kitab>/<kitab>-<bab>.js puis ajouter son chemin ci-dessous.
    v1.3 : tah-01 découpé en parties de moins de 200 Ko (tah-01-p1.js à tah-01-p4.js), voir docs/contrat.md §5.
    v1.4 : ajout de tah-01-p5.js (unité 11).
@@ -99,11 +99,13 @@
    v1.98 : ajout de data/lecons/zak/zak-01-p9.js (unité 295, suite du faṣl zak-01-06 ; zak-01-p8.js figé).
    v1.99 : ajout de data/lecons/zak/zak-01-p10.js (unité 301, suite du faṣl zak-01-07 ; zak-01-p9.js figé).
    v1.100 : ajout de data/lecons/zak/zak-01-p11.js (unité 305, suite du faṣl zak-01-07 ; zak-01-p10.js figé).
-   v1.101 : ajout de data/lecons/zak/zak-01-p12.js (unité 310, faṣl zak-01-08 ; zak-01-p11.js figé). */
+   v1.101 : ajout de data/lecons/zak/zak-01-p12.js (unité 310, faṣl zak-01-08 ; zak-01-p11.js figé).
+   v1.102 : ajout de data/plan-p4.js, suite du plan (le livre du jeûne), juste après data/plan-p3.js (unité 314). */
 App.data.manifeste([
   'data/plan.js',
   'data/plan-p2.js',
   'data/plan-p3.js',
+  'data/plan-p4.js',
   'data/glossaire.js',
   'data/glossaire-p2.js',
   'data/glossaire-p3.js',
