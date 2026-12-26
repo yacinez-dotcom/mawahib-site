@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 10 — v1.1
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 10 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-07 (à qui l'on donne la zakât, et comment on la donne).
@@ -7,7 +7,10 @@
           al-ʿAdawī (91/571–572), al-Mawwāq (21611/938–939), ʿUlaysh (21614/609–612).
    v1.1 : unité 302 — zak-01-07-15b à -17b, l'endetté, ses conditions, le combattant et son équipement (Mawāhib, t. 2, p. 351 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 496–497) (2026-12-26) ; n° 1788, 1789 ; témoins : al-Kharashī et al-ʿAdawī
-          (91/572–573), al-Mawwāq (21611/939–941), ʿUlaysh (21614/612–613). */
+          (91/572–573), al-Mawwāq (21611/939–941), ʿUlaysh (21614/612–613).
+   v1.2 : unité 303 — zak-01-07-18 à -21b, le voyageur, reprendre la zakât, répartir, confier à un autre (Mawāhib, t. 2,
+          p. 351–354 ; al-Dardīr / al-Dasūqī, t. 1, p. 497–499) (2026-12-26) ; n° 1790 à 1793 ; témoins : al-Kharashī et
+          al-ʿAdawī (91/573–575), al-Mawwāq (21611/941–945), ʿUlaysh (21614/613–615). */
 App.data.ajouterFiches([
   /* Unité 301 — zak-01-07-12b à -15 : le gardien, les cœurs à gagner, l'esclave à libérer, le prisonnier */
   {
@@ -696,6 +699,398 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 497 (Shamela 21604, page 496) ; témoins : al-Kharashī et al-ʿAdawī (91/573) ; al-Mawwāq (21611/940–941) ; ʿUlaysh (21614/613)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-302 */
+  /* Unité 303 — zak-01-07-18 à -21b : le voyageur, reprendre la zakât, répartir, confier à un autre */
+  {
+    id: "zak-01-07-18",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 18,
+    titre: "Le voyageur loin de chez lui, sans de quoi rentrer, si son voyage n'est pas un péché",
+    titre_ar: "وَغَرِيبٌ مُحْتَاجٌ لِمَا يُوَصِّلُهُ فِي غَيْرِ مَعْصِيَةٍ",
+    objectif: "Savoir quand un voyageur dans le besoin peut recevoir la zakât.",
+    matn: "وَغَرِيبٌ مُحْتَاجٌ لِمَا يُوَصِّلُهُ فِي غَيْرِ مَعْصِيَةٍ",
+    regle_pratique: "Huitième et dernière catégorie : le voyageur loin de chez lui, qui n'a plus de quoi rentrer. Tu peux lui donner de quoi regagner son pays, même s'il y est riche. S'il voyage pour commettre un péché, il ne reçoit rien tant qu'il ne s'est pas repenti.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Un homme aisé se fait voler sa sacoche à mille kilomètres de chez lui. Là-bas, il a une maison et des économies. Ici, il n'a rien. C'est lui, l'ابْنُ السَّبِيلِ (ibnou s-sabîl), « le fils de la route ». On ne lui demande pas s'il est pauvre chez lui : on veut seulement qu'il rentre. Il reçoit donc de quoi faire le chemin, pas plus. S'il a encore assez pour rentrer, il ne reçoit rien. Reste le but du voyage. Celui qui part commettre un crime ne sera pas aidé. Mais attention à la nuance : celui dont le voyage est honnête, et qui commet une faute en route, reçoit quand même.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Kharashī)", avis: "Le voyageur bloqué reçoit de quoi rentrer, même s'il est riche chez lui.", statut: "mashhur" },
+      { auteur: "Ibn al-Qāsim, transmis par Aṣbagh (par al-Ḥaṭṭāb)", avis: "S'il a de quoi se suffire, mieux vaut qu'il refuse ; s'il accepte, il n'y a pas de mal.", statut: "qawl" },
+      { auteur: "Aṣbagh (par al-Ḥaṭṭāb)", avis: "S'il a de quoi se suffire, il ne reçoit rien : il n'est plus de cette catégorie.", statut: "qawl" },
+      { auteur: "Avis rapporté par Ibn ʿArafa (par al-Dasūqī)", avis: "Celui qui voyage pour un péché reçoit s'il risque la mort : « il a désobéi, mais nous ne désobéirons pas ».", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « لِبَلَدٍ وَلَوْ غَنِيًّا فِيهَا لَا إنْ كَانَ مَعَهُ مَا يُوَصِّلُهُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Il peut avoir un peu d'argent pour manger et manquer de quoi rentrer : il reçoit (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Il voyage pour un péché et risque la mort : al-Dardīr refuse, car il lui suffit de se repentir. La Tabṣira, que cite al-Dasūqī, distingue : rien pour continuer sa route, sauf s'il se repent ; mais de quoi rentrer, s'il risque de mourir."
+    ],
+    exemple: "Mehdi, commerçant aisé, est en voyage d'affaires. On lui vole tout. Sa banque est fermée pour plusieurs jours et il ne connaît personne. Un habitant lui donne 150 euros de sa zakât, le prix du billet de retour. S'il lui restait 200 euros en poche, on ne lui donnerait rien à ce titre.",
+    erreurs_frequentes: [
+      "Refuser la zakât à un voyageur bloqué parce qu'il est riche chez lui.",
+      "Lui donner bien plus que ce qu'il faut pour rentrer."
+    ],
+    termes: [
+      { ar: "ابْنُ السَّبِيلِ", translit: "ibnou s-sabîl", def: "Voyageur loin de chez lui, qui n'a plus de quoi rentrer." }
+    ],
+    quiz: [
+      { q: "Un voyageur riche chez lui n'a plus de quoi rentrer. Peut-il recevoir la zakât ?", choix: ["Oui, de quoi rentrer", "Oui, autant qu'il veut", "Non, puisqu'il est riche", "Non, sauf s'il est malade"], bonne: 0, explication: "« لِبَلَدٍ وَلَوْ غَنِيًّا فِيهَا » (al-Dardīr)." },
+      { q: "Quel est le but de cette part, selon al-Kharashī ?", choix: ["Lui permettre de commercer", "Rembourser ses dettes", "Payer son logement pour l'année", "Le ramener dans son pays"], bonne: 3, explication: "« لِأَنَّ الْمَقْصُودَ إنَّمَا هُوَ إيصَالُهُ إلَى بَلَدِهِ » (al-Kharashī)." },
+      { q: "Un homme voyage pour visiter sa mère et commet une faute en chemin. Il se retrouve bloqué. Que dit al-Dasūqī ?", choix: ["Il reçoit la moitié", "Il reçoit, car son voyage était honnête", "Il doit d'abord un an de jeûne", "Il ne reçoit rien"], bonne: 1, explication: "« أَوْ كَانَ عَاصِيًا فِي السَّفَرِ فَيُعْطَى » (al-Dasūqī)." },
+      { q: "Mise en situation : un homme part loin pour se venger et tuer quelqu'un. Il n'a plus d'argent. Que fais-tu, selon al-Dardīr ?", choix: ["Tu lui prêtes ta zakât", "Tu lui donnes de quoi continuer", "Tu lui donnes la moitié du trajet", "Rien, tant qu'il ne s'est pas repenti"], bonne: 3, explication: "« وَإِلَّا لَمْ يُعْطَ مَا لَمْ يَتُبْ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "351-352" },
+    alertes: [
+      "Les sommes en euros de l'exemple sont une illustration de notre part.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 497–498 (Shamela 21604, pages 496–497) ; témoins : al-Kharashī et al-ʿAdawī (91/573) ; al-Mawwāq (21611/941) ; ʿUlaysh (21614/613–614)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-18b",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 18,
+    titre: "S'il a de l'argent chez lui, il ne reçoit que s'il ne trouve personne pour lui prêter",
+    titre_ar: "وَلَمْ يَجِدْ مُسَلِّفًا وَهُوَ مَلِيءٌ بِبَلَدِهِ",
+    objectif: "Savoir si le voyageur doit d'abord chercher à emprunter.",
+    matn: "وَلَمْ يَجِدْ مُسَلِّفًا وَهُوَ مَلِيءٌ بِبَلَدِهِ",
+    regle_pratique: "Le voyageur a de l'argent chez lui, et quelqu'un sur place accepte de lui prêter : il emprunte, et ne reçoit pas la zakât. S'il ne trouve personne pour lui prêter, ou s'il est pauvre chez lui, il la reçoit.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Riche chez lui et sûr de trouver un prêt, il n'a pas droit à la zakât."
+    },
+    explication: "Deux questions suffisent. A-t-il de quoi rembourser chez lui ? Quelqu'un veut-il lui prêter ici ? Si les deux réponses sont oui, un قَرْض (qard), un prêt, règle tout : il rentre et rembourse. Pas besoin de l'argent des pauvres. Si personne ne lui prête, peu importe qu'il soit riche ou pauvre : il est bloqué, on l'aide. Et si quelqu'un veut bien lui prêter, mais qu'il n'a rien chez lui ? On ne va pas l'enfoncer dans une dette. Il reçoit la zakât. La phrase de Khalīl ne vise donc qu'un seul cas : le riche qui trouve à emprunter.",
+    aqwal: [
+      { auteur: "Mālik, d'après al-Lakhmī (par al-Mawwāq)", avis: "S'il trouve quelqu'un pour lui prêter, il ne reçoit rien.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Il reçoit quand même.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَوْ وَجَدَ، وَهُوَ مَلِيءٌ بِهَا لَمْ يُعْطَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Kharashī aurait préféré une phrase plus claire : « s'il ne trouve pas de prêteur, ou s'il en trouve un et n'a rien chez lui »."
+    ],
+    exemple: "Nour et Jad se font voler dans la même gare. Nour a des économies chez elle, et une collègue présente lui propose de l'argent : elle emprunte et remboursera demain. La collègue propose aussi un prêt à Jad, mais il n'a rien chez lui. On donne à Jad de la zakât, pour qu'il ne rentre pas avec une dette.",
+    erreurs_frequentes: [
+      "Donner la zakât à un voyageur riche à qui l'on propose un prêt.",
+      "Pousser un voyageur pauvre à s'endetter pour rentrer."
+    ],
+    termes: [
+      { ar: "قَرْض", translit: "qard", def: "Prêt : remettre une chose à quelqu'un, à charge d'en rendre l'équivalent." },
+      { ar: "ابْنُ السَّبِيلِ", translit: "ibnou s-sabîl", def: "Voyageur loin de chez lui, qui n'a plus de quoi rentrer." }
+    ],
+    quiz: [
+      { q: "Un voyageur est riche chez lui et trouve quelqu'un pour lui prêter. Que fait-il ?", choix: ["Il reçoit la zakât", "Il attend un mois", "Il emprunte", "Il reçoit les deux"], bonne: 2, explication: "« فَلَوْ وَجَدَ، وَهُوَ مَلِيءٌ بِهَا لَمْ يُعْطَ » (al-Dardīr)." },
+      { q: "Un voyageur est pauvre chez lui et on lui propose un prêt. Que dit al-Dasūqī ?", choix: ["Il ne reçoit rien", "Il reçoit la zakât", "Il reçoit la moitié", "Il doit emprunter"], bonne: 1, explication: "« وَإِنْ وَجَدَ مُسَلِّفًا أُعْطِيَ إنْ كَانَ عَدِيمًا بِبَلَدِهِ لَا إنْ كَانَ مَلِيًّا » (al-Dasūqī)." },
+      { q: "Un voyageur ne trouve personne pour lui prêter. Faut-il savoir s'il est riche chez lui ?", choix: ["Non, il reçoit dans les deux cas", "Oui, seul le riche reçoit", "Oui, seul le pauvre reçoit", "Oui, il faut une preuve écrite"], bonne: 0, explication: "« فَإِنْ لَمْ يَجِدْ مُسَلِّفًا أَصْلًا أُعْطِيَ مِنْهَا كَانَ مُعْدِمًا بِبَلَدِهِ أَوْ مَلِيًّا » (al-Dasūqī)." },
+      { q: "Mise en situation : tu rencontres un voyageur bloqué, propriétaire de deux magasins dans sa ville. Ton frère propose de lui prêter le prix du billet. Que fais-tu de ta zakât ?", choix: ["Tu la lui donnes", "Tu lui en donnes la moitié", "Tu la gardes pour quelqu'un d'autre", "Tu la donnes à ton frère"], bonne: 2, explication: "« مُسَلِّفًا فَلَا يُعْطَى » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "351-352" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 498 (Shamela 21604, page 497) ; témoins : al-Kharashī et al-ʿAdawī (91/573) ; al-Mawwāq (21611/941–942) ; ʿUlaysh (21614/614)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-18c",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 18,
+    titre: "On le croit sur parole",
+    titre_ar: "وَصُدِّقَ",
+    objectif: "Savoir s'il faut demander une preuve au voyageur.",
+    matn: "وَصُدِّقَ",
+    regle_pratique: "Un inconnu te dit qu'il est en voyage et n'a plus de quoi rentrer. S'il a l'apparence de quelqu'un dans le besoin, tu peux le croire sans preuve ni serment.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "À qui demanderait-il de témoigner ? Il ne connaît personne ici. Mālik le dit en une question : « Où trouverait-il quelqu'un qui le connaisse ? » On le croit donc, si son apparence s'accorde avec ses paroles. C'est la même confiance que pour le pauvre (fiche 02), avec une raison de plus : la preuve est hors de sa portée. Mālik se montrait plus prudent dans un cas. Un homme vit ici depuis un an ou deux, et répète qu'il lui manque de quoi partir. S'il est connu pour dire vrai, on lui donne. Sinon, on peut craindre qu'il prenne l'argent et reste.",
+    aqwal: [
+      { auteur: "Mālik (par al-Kharashī)", avis: "On le croit : il ne trouverait personne pour le connaître.", statut: "non_precise" },
+      { auteur: "Récit de Muḥammad (par al-Mawwāq)", avis: "On croit celui qui a l'apparence d'un pauvre. Celui qui est là depuis un an ou deux reçoit s'il est connu pour dire vrai.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on le croit, « لِأَنَّهُ لَا يَجِدُ مَنْ يَعْرِفُهُ فِي ذَلِكَ الْمَوْضِعِ حَتَّى يُكَلَّفَ بِالْبَيِّنَةِ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Kharashī précise deux points que le texte de Khalīl ne dit pas : il faut qu'il ait l'apparence d'un pauvre, et l'on ne demande apparemment pas de serment. ʿUlaysh dit de même pour le serment."
+    ],
+    exemple: "Devant une gare, un homme fatigué, un petit sac à la main, explique qu'il a perdu son portefeuille et veut rentrer chez lui. Imane le croit et lui donne de quoi prendre le train. Un autre, qu'elle voit au même endroit depuis dix-huit mois, raconte la même histoire. Pour lui, elle se renseigne d'abord.",
+    erreurs_frequentes: [
+      "Exiger une preuve qu'un voyageur ne peut pas fournir.",
+      "Croire sans se renseigner celui qui répète la même histoire depuis longtemps."
+    ],
+    termes: [
+      { ar: "ابْنُ السَّبِيلِ", translit: "ibnou s-sabîl", def: "Voyageur loin de chez lui, qui n'a plus de quoi rentrer." },
+      { ar: "بَيِّنَة", translit: "bayyina", def: "Preuve, le plus souvent la parole de témoins dignes de confiance." }
+    ],
+    quiz: [
+      { q: "Un voyageur inconnu dit qu'il n'a plus de quoi rentrer. Que fais-tu ?", choix: ["Tu l'emmènes chez un juge", "Tu peux le croire", "Tu exiges deux témoins", "Tu refuses toujours"], bonne: 1, explication: "« قَالَ مَالِكٌ: وَأَيْنَ يَجِدُ مَنْ يَعْرِفُهُ » (al-Kharashī)." },
+      { q: "Quelle condition al-Kharashī ajoute-t-il ?", choix: ["Qu'il ait un métier", "Qu'il voyage à pied", "Qu'il ait l'apparence d'un pauvre", "Qu'il soit âgé"], bonne: 2, explication: "« إذَا كَانَ عَلَى هَيْئَةِ الْفُقَرَاءِ » (al-Kharashī)." },
+      { q: "Mise en situation : un homme vit dans ta ville depuis deux ans et dit encore qu'il attend de quoi partir. Que fais-tu, selon le récit de Muḥammad ?", choix: ["Tu ne lui donnes jamais", "Tu lui donnes s'il est connu pour dire vrai", "Tu lui donnes le double", "Tu lui donnes toujours"], bonne: 1, explication: "« إنْ عُرِفَ صِدْقُهُ أُعْطِيَ أَخَافُ أَنْ يَأْخُذَ وَيُقِيمَ » (par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "351-352" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 498 (Shamela 21604, page 497) ; témoins : al-Kharashī et al-ʿAdawī (91/573) ; al-Mawwāq (21611/942) ; ʿUlaysh (21614/614)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-19",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 19,
+    titre: "S'il reste sur place, on lui reprend la zakât, comme au combattant qui ne part pas",
+    titre_ar: "وَإِنْ جَلَسَ نُزِعَتْ مِنْهُ كَغَازٍ",
+    objectif: "Savoir ce que devient la zakât quand le voyageur ne part pas.",
+    matn: "وَإِنْ جَلَسَ نُزِعَتْ مِنْهُ كَغَازٍ",
+    regle_pratique: "Un voyageur a reçu de quoi rentrer, puis il reste sur place : on lui reprend la zakât, sauf s'il est pauvre. S'il l'a déjà dépensée, on ne lui réclame rien. À l'inverse, celui qui l'a reçue parce qu'il était pauvre la garde, même s'il devient riche ensuite.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Tout dépend de la raison pour laquelle on a donné. Au voyageur, on a donné pour un voyage. Pas de voyage, plus de raison : l'argent retourne à ceux qui y ont droit. Khalīl lui compare le combattant d'autrefois qui ne partait pas. Mais au pauvre, on a donné parce qu'il était pauvre, et c'était vrai ce jour-là. S'il hérite le lendemain, il ne rend rien. Voilà pourquoi le voyageur qui se trouve être pauvre garde l'argent aussi : il y avait droit de toute façon. Et si l'argent est dépensé ? Pour le voyageur, c'est fini. Pour le combattant riche, non : cela restait une dette.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Celui qui a reçu parce qu'il était pauvre ne rend rien, même s'il devient riche avant de dépenser. Le voyageur qui reste rend, sauf s'il est pauvre.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Le voyageur arrivé chez lui n'a pas à rembourser ce qu'il a reçu.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on la lui reprend, « إلَّا أَنْ يَكُونَ فَقِيرًا بِبَلَدِهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb rappelle la règle du pauvre pour éclairer celle du voyageur : ce qui compte est la raison pour laquelle on a donné."
+    ],
+    divergences: [
+      "Quand l'argent est déjà dépensé, al-Dasūqī sépare les deux cas : le voyageur ne doit rien, le combattant riche reste redevable."
+    ],
+    exemple: "Tarik reçoit 120 euros de zakât pour rentrer chez lui, où il a un bon salaire. Il change d'avis et s'installe ici chez un cousin. Il lui reste les 120 euros : il doit les rendre, et ils iront à quelqu'un d'autre. Aïcha a reçu 300 euros parce qu'elle était pauvre. Trois jours après, elle trouve un emploi : elle garde tout.",
+    erreurs_frequentes: [
+      "Réclamer la zakât à un pauvre qui s'est enrichi depuis.",
+      "Garder l'argent d'un voyage que l'on ne fera pas."
+    ],
+    termes: [
+      { ar: "ابْنُ السَّبِيلِ", translit: "ibnou s-sabîl", def: "Voyageur loin de chez lui, qui n'a plus de quoi rentrer." }
+    ],
+    quiz: [
+      { q: "Un voyageur aisé chez lui a reçu de quoi rentrer. Il décide de rester. Que devient l'argent ?", choix: ["Il le garde", "Il en garde la moitié", "On le lui reprend", "Il le rend l'année suivante"], bonne: 2, explication: "« إلَّا أَنْ يَكُونَ فَقِيرًا بِبَلَدِهِ » (al-Dardīr) : seul celui qui est pauvre chez lui le garde." },
+      { q: "Une femme pauvre reçoit la zakât. Le lendemain, elle hérite d'une grosse somme. Que rend-elle ?", choix: ["Tout", "La moitié", "Un quarantième", "Rien"], bonne: 3, explication: "« وَمَنْ أَخَذَ زَكَاةً لِفَقْرِهِ لَمْ يَرُدَّهَا إنْ اسْتَغْنَى قَبْلَ إنْفَاقِهَا » (al-Lakhmī, par al-Ḥaṭṭāb)." },
+      { q: "Le voyageur est resté, mais il a déjà tout dépensé. Que lui réclame-t-on ?", choix: ["Le double", "La moitié", "Rien", "Toute la somme"], bonne: 2, explication: "« فَإِنْ ذَهَبَتْ لَمْ يُرْجَعْ عَلَيْهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : un voyageur reçoit de quoi rentrer, puis reste. Tu apprends qu'il n'a rien non plus dans son pays. Que fais-tu ?", choix: ["Tu lui laisses l'argent", "Tu lui en reprends la moitié", "Tu le fais condamner", "Tu le lui reprends"], bonne: 0, explication: "« فَيَسُوغُ لَهُ أَخْذُهَا لِفَقْرِهِ وَلَا تُنْزَعُ مِنْهُ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "352" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 498 (Shamela 21604, page 497) ; témoins : al-Kharashī et al-ʿAdawī (91/573–574) ; al-Mawwāq (21611/941–942) ; ʿUlaysh (21614/614)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-19b",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 19,
+    titre: "La reprendre à un endetté qui n'en a plus besoin ? Khalīl signale une hésitation",
+    titre_ar: "وَفِي غَارِمٍ يَسْتَغْنِي تَرَدُّدٌ",
+    objectif: "Savoir ce que devient la zakât d'une personne endettée qui n'en a plus besoin.",
+    matn: "وَفِي غَارِمٍ يَسْتَغْنِي تَرَدُّدٌ",
+    regle_pratique: "Une personne reçoit la zakât pour payer sa dette. Avant de payer, elle devient riche. Khalīl signale une hésitation. L'avis retenu : elle rend cette zakât.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Elle a reçu de l'argent pour une dette. Il est encore dans le tiroir quand un héritage arrive. Elle peut maintenant payer seule. Doit-elle rendre ? On peut plaider les deux. Contre : elle a reçu cet argent de façon permise, comme le pauvre de la fiche 19. Pour : on le lui a donné dans un but précis, et ce but n'est pas encore atteint. Khalīl écrit تَرَدُّد (taraddoud), « hésitation ». D'ordinaire, ce mot annonce un désaccord entre plusieurs savants. Ici, c'est l'embarras d'un seul homme, al-Lakhmī. Et il avait fini par pencher d'un côté : la reprendre « serait une opinion solide ».",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Le cas est embarrassant ; dire qu'on la lui reprend serait une opinion solide.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : al-Dardīr et al-Dasūqī retiennent qu'on la reprend ; al-Lakhmī « قَدْ اخْتَارَ بَعْدَ التَّرَدُّدِ النَّزْعَ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite la phrase d'al-Lakhmī, sans la commenter, à propos de la fiche 19."
+    ],
+    divergences: [
+      "Khalīl écrit « hésitation ». Al-Dardīr, al-Kharashī et ʿUlaysh auraient préféré « al-Lakhmī a choisi de la reprendre », puisqu'il a tranché."
+    ],
+    exemple: "Mansour doit 800 euros. On lui donne 800 euros de zakât. Le soir même, il apprend qu'il touche une prime de 3 000 euros. Il n'a pas encore payé son créancier. Il rend les 800 euros de zakât, et paie sa dette avec sa prime.",
+    erreurs_frequentes: [
+      "Garder une zakât reçue pour une dette que l'on peut maintenant payer seul.",
+      "Croire que le mot « hésitation » annonce toujours un désaccord entre plusieurs savants."
+    ],
+    termes: [
+      { ar: "غَارِم", translit: "ghârim", def: "Endetté qui ne peut pas payer : la sixième catégorie de ceux qui reçoivent la zakât." },
+      { ar: "تَرَدُّد", translit: "taraddoud", def: "Hésitation, perplexité. Chez Khalīl : hésitation des savants tardifs, sur la transmission des anciens ou faute de texte des anciens." }
+    ],
+    quiz: [
+      { q: "Une personne reçoit la zakât pour sa dette, puis devient riche avant de l'avoir payée. Que dit l'avis retenu ?", choix: ["Elle la garde", "Elle rend la zakât", "Elle en garde la moitié", "Elle la donne à sa famille"], bonne: 1, explication: "« وَاخْتَارَ أَخْذَهَا مِنْ غَارِمٍ اسْتَغْنَى » (al-Kharashī)." },
+      { q: "Qui hésitait sur ce cas ?", choix: ["Mālik et Ibn al-Qāsim", "Al-Dardīr et al-Dasūqī", "Al-Lakhmī seul", "Tous les savants de Médine"], bonne: 2, explication: "« وَلَوْ قِيلَ يُنْزَعُ مِنْهُ لَكَانَ وَجْهًا » (al-Lakhmī, par al-Ḥaṭṭāb)." },
+      { q: "Quel est l'argument de celui qui la laisserait garder ?", choix: ["Elle l'a reçue de façon permise", "Elle l'a gagnée", "Personne ne la réclame", "Elle est maintenant riche"], bonne: 0, explication: "« لِأَنَّهُ أَخْذٌ بِوَجْهٍ جَائِزٍ » (al-Dasūqī)." },
+      { q: "Mise en situation : tu as reçu 500 euros de zakât pour payer une dette. Avant que tu paies, ton créancier efface ta dette. Quelle est la raison de rendre la zakât ?", choix: ["La somme est trop petite", "Tu n'es plus endetté", "Le créancier en a besoin", "Tu dois remercier le donateur"], bonne: 1, explication: "« لِذَهَابِ وَصْفِ الْغُرْمِ عَنْهُ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "352" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : al-Ḥaṭṭāb en parle à propos de la fiche 19.",
+      "Le cas de la dette effacée, dans le quiz, applique la raison donnée par ʿUlaysh ; les textes ne citent que celui qui devient riche.",
+      "Texte : dans les mots d'al-Lakhmī, Mawāhib (569/902) porte « وَفِي الْغَازِي » ; lire « وَفِي الْغَارِمِ », l'endetté, comme al-Mawwāq (n° 1790).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 498 (Shamela 21604, page 497) ; témoins : al-Kharashī et al-ʿAdawī (91/573–574) ; al-Mawwāq (21611/942) ; ʿUlaysh (21614/614)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-20",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 20,
+    titre: "Il est recommandé de donner davantage au plus démuni, non de servir toutes les catégories",
+    titre_ar: "وَنُدِبَ إيثَارُ الْمُضْطَرِّ دُونَ عُمُومِ الْأَصْنَافِ",
+    objectif: "Savoir comment répartir sa zakât entre plusieurs personnes.",
+    matn: "وَنُدِبَ إيثَارُ الْمُضْطَرِّ دُونَ عُمُومِ الْأَصْنَافِ",
+    regle_pratique: "Quand tu répartis ta zakât, il est recommandé de donner davantage à celui qui en a le plus besoin. Il n'est pas recommandé de servir toutes les catégories : une seule suffit.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Donner à d'autres que les plus démunis reste valable."
+    },
+    explication: "Imagine deux voisins pauvres. L'un mange peu ; l'autre ne mange plus. Leur donner la même somme serait facile, mais Mālik demande de regarder le besoin : il n'y a « pas de part fixée ». Donner plus au plus démuni, c'est l'إِيثَار (îthâr), la préférence. On n'oublie pas l'autre pour autant. Et les huit catégories ? Un autre grand savant, ash-Shāfiʿī, oblige à les servir toutes. L'école de Mālik, non. Elle lit la liste du Coran comme une liste de choix : l'une, ou l'autre. Celui qui tient à respecter aussi l'avis d'ash-Shāfiʿī peut les servir toutes, et c'est alors recommandé. Et à besoin égal ? Mālik préfère le plus pieux, sans priver l'autre.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Ḥaṭṭāb)", avis: "S'il trouve toutes les catégories, il préfère ceux qui sont dans le besoin ; il n'y a pas de part fixée.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Il aime que l'on serve toutes les catégories, pour qu'on n'oublie pas qu'elles y ont droit.", statut: "qawl" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "Le plus rassurant est de les servir toutes, autant que possible.", statut: "qawl" },
+      { auteur: "Mālik (par Sanad, chez al-Ḥaṭṭāb)", avis: "À besoin égal, on préfère le plus pieux, sans priver l'autre.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَيْ الْمُحْتَاجِ عَلَى غَيْرِهِ بِأَنْ يُزَادَ فِي إعْطَائِهِ مِنْهَا » (al-Dardīr).",
+    tarjih_hattab: "Une seule catégorie suffit, sauf les collecteurs : « إلَّا الْعَامِلَ فَلَا تُدْفَعُ إلَيْهِ إلَّا أَنْ تَكُونَ قَدْرَ عَمَلِهِ ». Et l'ordre d'al-Lakhmī est sans doute ce que Khalīl veut dire : « وَلَعَلَّهُ مُرَادُ الْمُؤَلِّفِ ».",
+    tanbihat: [
+      "L'ordre d'al-Lakhmī : les collecteurs, puis les pauvres et les démunis, avant l'esclave à libérer. Un voyageur que l'attente mettrait en danger passe avant le pauvre du lieu.",
+      "Donner tout à une seule personne d'une seule catégorie suffit aussi : c'est ce qu'al-Ḥaṭṭāb comprend d'Ibn ʿAbd as-Salām."
+    ],
+    divergences: [
+      "ʿUlaysh précise que « préférer » veut dire donner plus, et non donner tout. Al-Kharashī ajoute que la préférence vaut aussi entre plusieurs villes."
+    ],
+    exemple: "Leïla a 900 euros de zakât. Elle connaît trois familles pauvres. Deux ont du mal à finir le mois. La troisième n'a plus de chauffage ni de nourriture. Elle donne 200 euros à chacune des deux premières, et 500 euros à la troisième. Elle ne cherche pas de voyageur ni d'endetté pour compléter la liste.",
+    erreurs_frequentes: [
+      "Partager à parts égales sans regarder les besoins.",
+      "Croire qu'il faut chercher les huit catégories pour être quitte."
+    ],
+    termes: [
+      { ar: "إِيثَار", translit: "îthâr", def: "Préférence : donner plus à l'un qu'à l'autre, parce qu'il en a davantage besoin." }
+    ],
+    quiz: [
+      { q: "Que recommande Khalīl à celui qui répartit sa zakât ?", choix: ["De servir les huit catégories", "De donner d'abord à ses amis", "De donner la même somme à tous", "De donner plus au plus démuni"], bonne: 3, explication: "« بِأَنْ يُزَادَ فِي إعْطَائِهِ مِنْهَا » (al-Dardīr)." },
+      { q: "Mālik fixe-t-il une part pour chaque catégorie ?", choix: ["Oui, une part double au pauvre", "Non", "Oui, un quart", "Oui, un huitième"], bonne: 1, explication: "« آثَرَ أَهْلَ الْحَاجَةِ مِنْهُمْ وَلَيْسَ فِي ذَلِكَ قِسْمٌ مُسَمًّى » (al-Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Quand est-il recommandé de servir toutes les catégories, selon al-Dardīr ?", choix: ["Quand on veut respecter aussi l'avis d'ash-Shāfiʿī", "Quand on est très riche", "Pendant le ramadan", "Toujours"], bonne: 0, explication: "« فَلَا يُنْدَبُ إلَّا أَنْ يَقْصِدَ الْخُرُوجَ مِنْ خِلَافِ الشَّافِعِيِّ » (al-Dardīr)." },
+      { q: "Mise en situation : deux personnes ont exactement le même besoin. L'une est connue pour sa piété. Que fais-tu, selon Mālik ?", choix: ["Tu ne donnes qu'à elle", "Tu tires au sort", "Tu la préfères, sans priver l'autre", "Tu ne donnes à personne"], bonne: 2, explication: "« يُؤْثَرُ الْأَدْيَنُ وَلَا يُحْرَمُ غَيْرُهُ » (Mālik, par Sanad, chez al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "352-353" },
+    alertes: [
+      "Texte : al-Kharashī (91/574) porte « وَاسْتَحَبَّ أَصْبَغُ مَذْهَبَ الشَّافِعِيِّ » ; al-Ḥaṭṭāb, d'après adh-Dhakhīra, nomme Ashhab, avec les mêmes raisons. La fiche suit al-Ḥaṭṭāb (n° 1791).",
+      "Texte : dans l'ordre d'al-Lakhmī, Mawāhib (569/902) porte « ثُمَّ بِالْفُقَرَاءِ وَالْمَسَاكِينِ مِنْ الْعِتْقِ » ; lire « عَلَى الْعِتْقِ », avant l'esclave à libérer, comme al-Mawwāq (n° 1792).",
+      "Abū Bakr et ʿUmar préféraient-ils le plus démuni ou le plus méritant ? Al-Ḥaṭṭāb signale que Sanad et Ibn Yūnus rapportent l'inverse l'un de l'autre ; la fiche n'en parle donc pas plus.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 498 (Shamela 21604, page 497) ; témoins : al-Kharashī et al-ʿAdawī (91/574) ; al-Mawwāq (21611/942–943) ; ʿUlaysh (21614/614)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-21",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 21,
+    titre: "Il est recommandé de la faire distribuer par quelqu'un d'autre ; c'est parfois obligatoire",
+    titre_ar: "وَالِاسْتِنَابَةُ وَقَدْ تَجِبُ",
+    objectif: "Savoir quand confier la distribution de sa zakât à quelqu'un d'autre.",
+    matn: "وَالِاسْتِنَابَةُ وَقَدْ تَجِبُ",
+    regle_pratique: "Il est recommandé de confier la distribution de ta zakât à une personne de confiance, pour ne pas chercher les compliments. C'est obligatoire si tu sais que tu le feras pour être vu, ou si tu ne sais pas à qui elle revient et n'as pas appris les règles.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Celui qui sait qu'il cherchera à être vu, ou qui ignore qui y a droit, est obligé de la confier."
+    },
+    explication: "Tu poses toi-même l'enveloppe dans la main du voisin. Il te remercie, d'autres le voient. As-tu donné pour Dieu, ou pour ce regard ? Mālik se méfiait de ce petit plaisir. Il conseille de remettre l'argent à quelqu'un de sûr, qui le partagera : c'est l'اسْتِنَابَة (istinâba). Le danger porte un nom, رِيَاء (riyâ'), agir pour être vu. Faut-il alors toujours se cacher ? Certains disent au contraire qu'une obligation se montre, pour donner l'exemple. Al-Ḥaṭṭāb réconcilie tout le monde : cela dépend de toi. Si ton intention est pure et que tu veux entraîner les autres, montre. Si tu crains de te plaire dans leur regard, cache. Et si tu en es certain, tu dois te faire remplacer.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Ḥaṭṭāb)", avis: "Il n'aime pas que l'on distribue soi-même sa zakât, par crainte des louanges ; donner en secret est meilleur.", statut: "non_precise" },
+      { auteur: "Ibn Baṭṭāl (par al-Ḥaṭṭāb)", avis: "Montrer l'aumône obligatoire est meilleur ; cacher l'aumône volontaire est meilleur.", statut: "qawl" },
+      { auteur: "Zarrūq (par al-Ḥaṭṭāb)", avis: "La cacher est recommandé, sauf là où les gens ne la donnent plus : on la montre alors pour l'exemple.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : obligatoire « إنْ عَلِمَ مِنْ نَفْسِهِ ذَلِكَ أَوْ جَهِلَ مَنْ يَسْتَحِقُّهَا » (al-Dardīr).",
+    tarjih_hattab: "Montrer ou cacher : « يَخْتَلِفُ بِاخْتِلَافِ الْأَحْوَالِ ». Celui qui est sûr de son intention la montre ; celui qui craint l'ostentation la cache ; celui qui est certain d'y tomber doit se faire remplacer.",
+    tanbihat: [
+      "Quelques convenances : donner de la main droite ; celui qui reçoit la zakât pour l'autorité prie pour celui qui la donne. C'est recommandé, et non obligatoire (al-Ḥaṭṭāb).",
+      "Celui à qui l'on confie une zakât à distribuer, et qui est pauvre lui-même, peut en prendre une part raisonnable, sans se servir mieux que les autres (Sanad et Ibn Rushd, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Al-Kharashī : l'ignorant doit se faire remplacer. Al-Ḥaṭṭāb lui laisse un autre choix : apprendre les règles.",
+      "Si l'autorité est juste, Mālik demande de lui remettre la zakât, et non de la distribuer soi-même (al-Mawwāq) ; voir la fiche 43."
+    ],
+    exemple: "Omar aime raconter ce qu'il donne. Il le sait, et cela le gêne. Cette année, il remet ses 700 euros de zakât à son amie Hind, discrète, qui connaît les familles du quartier. Rania, elle, voit que personne autour d'elle ne donne plus la zakât. Elle est sûre de son intention : elle en parle ouvertement, pour encourager les autres.",
+    erreurs_frequentes: [
+      "Distribuer soi-même en sachant que l'on cherche les compliments.",
+      "Confier sa zakât à quelqu'un qui n'en connaît pas les règles.",
+      "Croire qu'il est toujours mauvais de montrer sa zakât."
+    ],
+    termes: [
+      { ar: "اسْتِنَابَة", translit: "istinâba", def: "Fait de charger un autre d'accomplir à sa place une partie d'un acte." },
+      { ar: "رِيَاء", translit: "riyâ'", def: "Ostentation : faire un acte d'adoration pour être vu ou admiré des gens." }
+    ],
+    quiz: [
+      { q: "Pourquoi est-il recommandé de confier sa zakât à quelqu'un ?", choix: ["Pour ne pas chercher les louanges", "Pour gagner du temps", "Pour éviter les pauvres", "Pour payer moins"], bonne: 0, explication: "« خَوْفَ قَصْدِ الْمَحْمَدَةِ » (al-Dardīr)." },
+      { q: "Quand est-ce obligatoire ?", choix: ["Quand on est malade seulement", "Jamais", "Quand la somme est grande", "Quand on est certain de le faire pour être vu"], bonne: 3, explication: "« وَمَنْ تَحَقَّقَ وُقُوعُ الرِّيَاءِ وَجَبَ عَلَيْهِ الْإِخْفَاءُ وَالِاسْتِنَابَةُ » (al-Ḥaṭṭāb)." },
+      { q: "Ton amie pauvre distribue ta zakât. Peut-elle en garder une part, selon Ibn Rushd ?", choix: ["Non, jamais", "Oui, la moitié", "Oui, sans prendre plus que les autres", "Oui, autant qu'elle veut"], bonne: 2, explication: "« وَالْمَعْرُوفُ أَنْ لَا يُحَابِيَ نَفْسَهُ فَيَأْخُذَ أَكْثَرَ مِمَّا يُعْطِي غَيْرَهُ » (Ibn Rushd, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : ton intention est pure, et tu veux encourager tes collègues, qui oublient leur zakât. Que dit al-Ḥaṭṭāb ?", choix: ["Il est recommandé de la montrer", "Il faut attendre qu'ils commencent", "Il est interdit de la montrer", "Il faut la donner la nuit"], bonne: 0, explication: "« فَمَنْ أَيْقَنَ بِسَلَامَتِهِ مِنْ الرِّيَاءِ وَحَسُنَ قَصْدُهُ فِي الْإِظْهَارِ اُسْتُحِبَّ لَهُ ذَلِكَ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "353-354" },
+    alertes: [
+      "Texte : al-Kharashī (91/574) rapporte de ʿIyāḍ « الْإِظْهَارُ فِي الْفَضَائِلِ أَفْضَلُ » ; Mawāhib (569/903) porte « الْفَرَائِضِ », « dans les obligations », ce que la suite confirme. La fiche suit Mawāhib (n° 1793).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 498 (Shamela 21604, page 497) ; témoins : al-Kharashī et al-ʿAdawī (91/574) ; al-Mawwāq (21611/944) ; ʿUlaysh (21614/614–615)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-21b",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 21,
+    titre: "Il est déconseillé à ce mandataire de favoriser les proches",
+    titre_ar: "وَكُرِهَ لَهُ حِينَئِذٍ تَخْصِيصُ قَرِيبِهِ",
+    objectif: "Savoir ce que doit éviter celui qui distribue la zakât d'un autre.",
+    matn: "وَكُرِهَ لَهُ حِينَئِذٍ تَخْصِيصُ قَرِيبِهِ",
+    regle_pratique: "Quelqu'un te confie sa zakât à distribuer. Il est déconseillé d'en réserver une part spéciale à ses proches, ou aux tiens. Leur donner comme aux autres, s'ils y ont droit, est permis. Mais si le propriétaire doit entretenir ce proche, tu ne lui donnes rien.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Donner la zakât à un proche que le propriétaire doit entretenir n'est pas déconseillé, mais interdit."
+    },
+    explication: "On a confié la zakât à un autre pour qu'elle soit distribuée sans complaisance. S'il la garde pour la famille, à quoi bon ? Khalīl parle de « son proche ». Le proche de qui ? Celui du propriétaire de l'argent, répond al-Dardīr, et celui du distributeur aussi. Le mot important est « réserver ». Un cousin pauvre se trouve parmi les pauvres du quartier : il reçoit comme les autres, rien de mal à cela. Ce qui gêne, c'est de le servir mieux, parce qu'il est cousin. Un cas est plus grave. Le propriétaire a un père sans ressources, qu'il doit faire vivre. Lui donner la zakât, ce serait payer une dette avec l'argent des pauvres : c'est interdit. Et si tu distribues ta propre zakât ? Mālik n'aimait pas que l'on serve soi-même ses proches, par crainte de leurs louanges. Mais on l'a vu le faire, et d'autres y voient le meilleur choix : on donne sa zakât, et l'on resserre un lien de famille.",
+    aqwal: [
+      { auteur: "Al-Kharashī", avis: "Réserver la zakât aux proches du propriétaire est déconseillé ; leur donner comme aux autres ne l'est pas.", statut: "non_precise" },
+      { auteur: "Al-Dasūqī et ʿUlaysh", avis: "Le proche du distributeur : c'est déconseillé, même si le distributeur doit l'entretenir, du moment que ce proche est étranger au propriétaire.", statut: "non_precise" },
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Il n'aime pas que l'on donne soi-même sa zakât à ses proches, même ceux que l'on n'entretient pas ; celui qui la distribue pour toi, sans que tu le lui demandes, peut leur donner comme aux autres.", statut: "non_precise" },
+      { auteur: "Mālik, transmis par al-Wāqidī (par al-Mawwāq)", avis: "Le proche que tu n'entretiens pas est le meilleur choix pour ta zakât. Al-Lakhmī préfère cet avis.", statut: "rajih" },
+      { auteur: "Ibn Ḥabīb ; Ibn al-ʿArabī (par al-Mawwāq)", avis: "Donner à ses proches ne pose pas de problème ; pour Ibn al-ʿArabī, c'est meilleur que de donner à des étrangers.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « أَيْ قَرِيبِ رَبِّ الْمَالِ وَكَذَا قَرِيبُهُ هُوَ إنْ كَانَ لَا تَلْزَمُهُ نَفَقَتُهُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Dardīr met la même condition pour les proches du distributeur : qu'il n'ait pas à les entretenir. Al-Dasūqī et ʿUlaysh la retirent : seul l'entretien dû par le propriétaire rend le don interdit.",
+      "Le propriétaire qui distribue lui-même : al-Kharashī trouve déconseillé qu'il réserve sa zakât à un proche. Al-Mawwāq rapporte aussi l'inverse : Muṭarrif a vu Mālik donner la sienne à ses proches."
+    ],
+    exemple: "Sofia confie 1 000 euros de zakât à Bilal. Parmi les dix familles pauvres du quartier se trouve celle du cousin de Sofia. Bilal donne 100 euros à chacune, cousin compris : c'est bien. S'il avait donné 600 euros au cousin parce que « c'est la famille », ce serait déconseillé. Et rien n'ira au père de Sofia, qu'elle doit faire vivre.",
+    erreurs_frequentes: [
+      "Écarter un proche pauvre par principe : il peut recevoir comme les autres, si tu n'as pas à le faire vivre.",
+      "Faire vivre avec la zakât celui que son propriétaire doit entretenir."
+    ],
+    termes: [
+      { ar: "نَفَقَة", translit: "nafaqa", def: "Entretien : ce que l'on doit à un proche pour vivre, nourriture, vêtement et logement." },
+      { ar: "اسْتِنَابَة", translit: "istinâba", def: "Fait de charger un autre d'accomplir à sa place une partie d'un acte." }
+    ],
+    quiz: [
+      { q: "On te confie une zakât. Tu en réserves la plus grande part au cousin du propriétaire, parce qu'il est son cousin. Que dit Khalīl ?", choix: ["C'est recommandé", "C'est obligatoire", "Il n'en dit rien", "C'est déconseillé"], bonne: 3, explication: "« أَيْ قَرِيبِ رَبِّ الْمَالِ » (al-Dardīr), à propos des mots de Khalīl « وَكُرِهَ لَهُ »." },
+      { q: "Ce cousin est pauvre, et tu lui donnes comme aux autres. Est-ce déconseillé, selon al-Kharashī ?", choix: ["Non", "Oui, s'il est marié", "Oui, sauf la nuit", "Oui"], bonne: 0, explication: "« وَأَمَّا إعْطَاؤُهُمْ مِثْلَ غَيْرِهِمْ فَلَا كَرَاهَةَ فِي ذَلِكَ » (al-Kharashī)." },
+      { q: "Et si le propriétaire doit entretenir ce proche ?", choix: ["Lui donner est recommandé", "Lui donner est déconseillé seulement", "Lui donner la moitié suffit", "Lui donner est interdit"], bonne: 3, explication: "« وَإِلَّا مُنِعَ التَّخْصِيصُ بَلْ يُمْنَعُ الْإِعْطَاءُ لَهُ » (al-Dasūqī)." },
+      { q: "Mise en situation : Yanis distribue la zakât d'un collègue. Son propre frère est pauvre, et n'a aucun lien avec ce collègue. Que peut-il faire ?", choix: ["Lui donner presque tout", "Lui donner comme aux autres", "Ne jamais rien lui donner", "Lui donner en cachette une double part"], bonne: 1, explication: "« وَأَمَّا قَرِيبُ النَّائِبِ الْأَجْنَبِيِّ مِنْ الْمُزَكِّي فَيُكْرَهُ تَخْصِيصُهُ » (ʿUlaysh) : c'est le privilège qui est déconseillé." },
+      { q: "Que faisait Mālik de sa propre zakât, selon Muṭarrif ?", choix: ["Il la gardait", "Il la donnait aux juges", "Il n'en donnait jamais à ses proches", "Il en donnait à ses proches"], bonne: 3, explication: "« وَحَضَرْت مَالِكًا يُعْطِي زَكَاتَهُ قَرَابَتَهُ » (Muṭarrif, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "353-354" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 498–499 (Shamela 21604, pages 497–498) ; témoins : al-Kharashī (91/575) ; al-Mawwāq (21611/944–945) ; ʿUlaysh (21614/615)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-303 */
 ]);
