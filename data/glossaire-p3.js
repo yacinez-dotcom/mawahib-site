@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.93
+/* Données — Glossaire, partie 3 — v2.94
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -257,7 +257,8 @@
    v2.90 : 3 termes de l’unité 301 (zak-01-07-12b à -15) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.91 : 2 termes de l’unité 302 (zak-01-07-15b à -17b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.92 : 2 termes de l’unité 303 (zak-01-07-18 à -21b) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.93 : 3 termes de l’unité 304 (zak-01-07-22 à -29) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.93 : 3 termes de l’unité 304 (zak-01-07-22 à -29) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.94 : 2 termes de l’unité 305 (zak-01-07-30 à -33) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1363,6 +1364,9 @@ App.data.ajouterTermes([
   /* Unité 304 */
   { ar: "وَرِق", translit: "wariq", def: "Argent (le métal), par opposition à l'or." },
   { ar: "صَرْف", translit: "sarf", def: "Change : échange de l'or contre l'argent, et le taux de cet échange." },
-  { ar: "سَبْك", translit: "sabk", def: "Fonte : faire fondre un métal pour lui donner une autre forme." }
+  { ar: "سَبْك", translit: "sabk", def: "Fonte : faire fondre un métal pour lui donner une autre forme." },
+  /* Unité 305 */
+  { ar: "مَسَافَةُ الْقَصْرِ", translit: "masâfatou l-qasr", def: "Distance à partir de laquelle un voyageur peut raccourcir sa prière." },
+  { ar: "مُسْتَحِقّ", translit: "moustahiqq", def: "Ici, celui qui a droit à la zakât." }
 /* FIN-GLOSSAIRE */
 ]);
