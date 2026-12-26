@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 12 — v1.1
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 12 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl zak-01-08 (la zakât al-fitr).
@@ -7,7 +7,10 @@
           (91/581–583), al-Mawwāq (21611/959–964), ʿUlaysh (21614/623–625).
    v1.1 : unité 311 — zak-01-08-06 à -07, pour qui on la donne, et le meilleur moment (Mawāhib, t. 2, p. 370–373 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 506–507) (2026-12-26) ; témoins : al-Kharashī et al-ʿAdawī (91/583–585),
-          al-Mawwāq (21611/964–966), ʿUlaysh (21614/625–627). */
+          al-Mawwāq (21611/964–966), ʿUlaysh (21614/625–627).
+   v1.2 : unité 312 — zak-01-08-08 à -13b, ce qui est recommandé, et le voyageur (Mawāhib, t. 2, p. 373–375 ;
+          al-Dardīr / al-Dasūqī, t. 1, p. 507–508) (2026-12-26) ; témoins : al-Kharashī et al-ʿAdawī (91/586),
+          al-Mawwāq (21611/967–968), ʿUlaysh (21614/627–628). */
 App.data.ajouterFiches([
   /* Unité 310 — zak-01-08-01 à -05b : la mesure, qui la doit, le moment, l'aliment */
   {
@@ -675,6 +678,346 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 507 (Shamela 21604, page 506) ; témoins : al-Kharashī et al-ʿAdawī (91/585) ; al-Mawwāq (21611/966) ; ʿUlaysh (21614/627)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-311 */
+  /* Unité 312 — zak-01-08-08 à -13b : ce qui est recommandé, et le voyageur */
+  {
+    id: "zak-01-08-08",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 8,
+    titre: "Et de donner de sa propre nourriture, si elle est meilleure que celle du pays",
+    titre_ar: "وَمِنْ قُوتِهِ الْأَحْسَنِ",
+    objectif: "Savoir quoi donner quand on mange mieux que la plupart des gens.",
+    matn: "وَمِنْ قُوتِهِ الْأَحْسَنِ",
+    regle_pratique: "Si ta nourriture de tous les jours est meilleure que celle de ton pays, il est recommandé de donner de la tienne. Si tu donnes la nourriture courante du pays, cela suffit.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Donner la nourriture courante du pays suffit."
+    },
+    explication: "La règle, on l'a vu, est de donner ce que mange le pays (fiche 05). Mais regarde ton assiette. Autour de toi, on mange de l'orge, et chez toi, du blé. Tu peux donner de l'orge : tu seras quitte. Tu peux aussi donner de ton blé : c'est mieux. Le recommandé est là, dans ce petit pas en plus. Un vieux manuel de l'école pousse la question plus loin. Tu as du bon blé dans ton grenier, et tu vas en acheter un autre au marché pour la zakât al-fitr. Pourquoi ? Si c'est pour garder le meilleur pour toi, ne le fais pas. Si c'est parce que ta famille compte sur ce blé pour manger, il n'y a pas de mal.",
+    aqwal: [
+      { auteur: "Al-Abharī (par al-Mawwāq)", avis: "Celui qui mange mieux que le pays donne de sa nourriture, c'est recommandé ; s'il donne celle du pays, cela suffit.", statut: "non_precise" },
+      { auteur: "Mukhtaṣar al-Waqār (par al-Ḥaṭṭāb)", avis: "Acheter un autre blé pour garder le sien, parce qu'il est meilleur : à éviter.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est recommandé (al-Dardīr). Al-Dasūqī précise le sens : meilleur que la nourriture du pays, et non le meilleur de ce que l'on a chez soi.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ce n'est pas obligatoire : al-Ḥaṭṭāb le dit en toutes lettres."
+    ],
+    divergences: [],
+    exemple: "Dans le pays de Tarek, on se nourrit surtout de sorgho. Lui a les moyens et mange du blé toute l'année. À la fin du ramadan, il donne du blé, quatre doubles poignées par personne. Son voisin mange du blé aussi, mais donne du sorgho : il est quitte.",
+    erreurs_frequentes: [
+      "Croire que l'on est obligé de donner le meilleur.",
+      "Garder le bon grain et acheter exprès un grain moins bon pour les pauvres."
+    ],
+    termes: [
+      { ar: "قُوت", translit: "qoût", def: "Nourriture de base : ce dont on vit." },
+      { ar: "مَنْدُوب", translit: "mandoûb", def: "Recommandé. Chez Khalīl : synonyme de mustaḥabb." }
+    ],
+    quiz: [
+      { q: "Tu manges mieux que les gens de ton pays. Que donnes-tu, de préférence ?", choix: ["Rien de spécial, tu doubles la quantité", "De ta propre nourriture", "Toujours des dattes", "De la nourriture la moins chère"], bonne: 1, explication: "« فَالْمُسْتَحَبُّ أَنْ يُخْرِجَ مِنْ قُوتِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Et si tu donnes quand même la nourriture courante du pays ?", choix: ["Il faut recommencer", "Il faut ajouter de l'argent", "Cela suffit", "Cela ne suffit pas"], bonne: 2, explication: "« فَيُسْتَحَبُّ لَهُ أَنْ يُخْرِجَ مِنْهُ فَإِنْ أَخْرَجَ مِنْ الْغَالِبِ أَجْزَأَهُ » (al-Abharī, par al-Mawwāq)." },
+      { q: "« Meilleure » : par rapport à quoi, selon al-Dardīr ?", choix: ["À la nourriture des gens du pays", "À la nourriture de l'an dernier", "À ce que mangeait le Prophète", "Au prix du marché"], bonne: 0, explication: "« مِنْ قُوتِ أَهْلِ الْبَلَدِ » (al-Dardīr)." },
+      { q: "Mise en situation : Lamia a chez elle un très bon blé. Elle veut acheter un blé ordinaire pour la zakât al-fitr, afin de garder le bon pour ses gâteaux. Que lui dit-on ?", choix: ["Qu'elle doit donner les deux", "Que c'est la meilleure façon de faire", "Que sa zakât al-fitr est interdite", "Qu'il vaut mieux donner du bon blé"], bonne: 3, explication: "« فَإِنْ كَانَ إبْقَاءُ الْقَمْحِ الَّذِي فِي مَنْزِلِهِ صِيَانَةً لِجَوْدَتِهِ فَلَا يَفْعَلُ ذَلِكَ » (Mukhtaṣar al-Waqār, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "373" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 507 (Shamela 21604, page 506) ; témoins : al-Kharashī (91/586) ; al-Mawwāq (21611/967) ; ʿUlaysh (21614/627)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-09",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 9,
+    titre: "Et de tamiser le blé ; c'est obligatoire s'il est trop mêlé",
+    titre_ar: "وَغَرْبَلَةُ الْقَمْحِ إلَّا الْغَلِثَ",
+    objectif: "Savoir dans quel état donner le grain.",
+    matn: "وَغَرْبَلَةُ الْقَمْحِ إلَّا الْغَلِثَ",
+    regle_pratique: "Il est recommandé de nettoyer le grain avant de le donner. Cela devient obligatoire quand il est trop mêlé : plus du tiers de déchets ou d'autre chose. Un grain mangé par les insectes et vidé ne compte pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Si le grain est trop mêlé, le nettoyer est obligatoire."
+    },
+    explication: "Une mesure de blé, oui, mais de blé. Si la moitié du sac est de la paille et des cailloux, le pauvre n'a reçu qu'une demi-mesure. Khalīl appelle ce mélange الْغَلِث (al-ghalith) : du blé mêlé d'orge, ou de tout autre chose. À partir de quand le mélange est-il trop grand ? Ibn Rushd met la limite au tiers : au-delà, on doit tamiser. Ibn ʿArafa est plus exigeant : dès que l'on approche du tiers. Al-Dardīr trouve cet avis plus clair. En dessous, tamiser reste un beau geste. Et l'état du grain lui-même ? Al-Qarāfī distingue deux grains anciens. L'un a changé de goût avec le temps : il est accepté. L'autre, rongé par les insectes, n'est plus qu'une coquille vide : il est refusé.",
+    aqwal: [
+      { auteur: "Al-Mudawwana (par al-Mawwāq)", avis: "Tamiser le blé n'est pas obligatoire.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Dasūqī)", avis: "C'est obligatoire si le mélange dépasse le tiers.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (par al-Dasūqī)", avis: "C'est obligatoire dès le tiers, ou un peu moins.", statut: "rajih" },
+      { auteur: "Al-Qarāfī (par al-Ḥaṭṭāb)", avis: "Le grain vidé par les insectes ne suffit pas ; le grain ancien au goût changé suffit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : recommandé en général, obligatoire si le grain est trop mêlé. Pour la limite, al-Dardīr trouve plus clair que ce soit « وَلَوْ كَانَ الثُّلُثَ أَوْ مَا قَارَبَهُ بِيَسِيرٍ » : dès le tiers, ou à peine moins.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Cette règle ne vaut pas seulement pour le blé, mais pour tout ce que l'on donne (al-Kharashī)."
+    ],
+    exemple: "Bilal a acheté un sac de grain à la ferme. En y plongeant la main, il trouve beaucoup de paille, presque la moitié. Il le tamise, puis mesure ses quatre doubles poignées. Sa voisine a un paquet de riz propre, avec deux ou trois brisures : elle peut le donner tel quel.",
+    erreurs_frequentes: [
+      "Donner un grain trop mêlé sans le tamiser.",
+      "Se débarrasser d'un vieux grain rongé en le donnant aux pauvres."
+    ],
+    termes: [
+      { ar: "غَلِث", translit: "ghalith", def: "Grain mêlé d'autre chose : un autre grain, de la paille, de la terre." },
+      { ar: "صَاع", translit: "sâʿ", def: "Mesure de capacité (quatre mudd), dont le Prophète se servait pour son ghousl." }
+    ],
+    quiz: [
+      { q: "Ton blé est propre, avec un peu de poussière. Dois-tu le tamiser ?", choix: ["C'est déconseillé", "C'est interdit", "C'est recommandé, sans être obligatoire", "C'est obligatoire"], bonne: 2, explication: "« لَيْسَ غَرْبَلَةُ الْقَمْحِ بِوَاجِبٍ » (al-Mudawwana, par al-Mawwāq)." },
+      { q: "Plus du tiers du sac est de la paille. Que fais-tu ?", choix: ["Tu en donnes deux fois moins", "Tu le jettes", "Tu le donnes tel quel", "Tu dois le tamiser"], bonne: 3, explication: "« فَيَجِبُ غَرْبَلَتُهُ إنْ زَادَ الْغَلَثُ عَلَى الثُّلُثِ » (al-Dardīr)." },
+      { q: "Le grain est vieux, et son goût a changé, mais il est entier. Est-il accepté, selon al-Qarāfī ?", choix: ["Non", "Non, sauf pour le riz", "Oui", "Oui, si l'on en donne le double"], bonne: 2, explication: "« وَلَا يُجْزِئُ الْمُسَوَّسُ الْفَارِغُ بِخِلَافِ الْقَدِيمِ الْمُتَغَيِّرِ الطَّعْمِ » (al-Qarāfī, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Hakim retrouve un sac de blé percé par les insectes ; les grains sont vides. Il pense le donner pour la zakât al-fitr. Que lui dit-on ?", choix: ["Qu'il suffit", "Qu'il ne suffit pas", "Qu'il suffit s'il le tamise", "Qu'il doit le vendre et garder l'argent"], bonne: 1, explication: "« وَلَا يُجْزِئُ الْمُسَوَّسُ الْفَارِغُ » (al-Qarāfī, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "373" },
+    alertes: [
+      "Texte : le « ص », al-Dardīr et al-Kharashī portent « الْغَلَثَ », le mélange ; le titre arabe suit ʿUlaysh et al-Mawwāq, « الْغَلِثَ », le blé trop mêlé (n° 1807).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 507 (Shamela 21604, page 506) ; témoins : al-Kharashī et al-ʿAdawī (91/586) ; al-Mawwāq (21611/967) ; ʿUlaysh (21614/627)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-10",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 10,
+    titre: "Et de la donner si l'on cesse d'être pauvre, ou esclave, le jour de la fête",
+    titre_ar: "وَدَفْعُهَا لِزَوَالِ فَقْرٍ وَرِقٍّ يَوْمَهُ",
+    objectif: "Savoir quoi faire quand sa situation change le jour de la fête.",
+    matn: "وَدَفْعُهَا لِزَوَالِ فَقْرٍ وَرِقٍّ يَوْمَهُ",
+    regle_pratique: "Tu n'avais rien, et le jour de la fête tu reçois de quoi donner : il est recommandé de donner la zakât al-fitr. Il en va de même pour celui qui devient musulman ce jour-là, et pour un bébé né ce jour-là.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Au moment où l'obligation est née (fiche 04), tu n'étais pas concerné. Tu étais trop pauvre, ou tu n'étais pas encore musulman, ou ton enfant n'était pas encore né. Tu ne dois donc rien. Mais la journée n'est pas finie, et te voilà en état de donner. Va-t-on te dire que c'est trop tard ? Non : on te le recommande. Les règles s'arrêtent là où elles s'arrêtent, mais le jour reste un jour de partage. Et si l'argent arrive le lendemain ? Ibn Ḥabīb répond qu'il n'y a plus rien à faire, puisque le jour de la fête est passé. Khalīl cite aussi l'esclave libéré ce jour-là : c'est du droit ancien.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Celui qui devient musulman après l'aube de la fête : j'aime qu'il la donne.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "Il est recommandé de la donner pour l'enfant né après le moment de l'obligation.", statut: "non_precise" },
+      { auteur: "Al-Jallāb (par al-Mawwāq)", avis: "Pour le pauvre qui reçoit de quoi donner ce jour-là, c'est recommandé.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "S'il ne reçoit rien avant le lendemain, il ne doit rien.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « نُدِبَ لِمَنْ زَالَ فَقْرُهُ أَوْ رِقُّهُ يَوْمَ الْفِطْرِ أَنْ يُخْرِجَ عَنْ نَفْسِهِ » (al-Dardīr) : recommandé à celui qui cesse d'être pauvre, ou esclave, ce jour-là.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Si le changement a lieu avant l'aube, elle devient obligatoire (al-Dasūqī) ; c'est vrai pour l'avis qui place l'obligation à l'aube, précise al-ʿAdawī.",
+      "Droit ancien : le maître qui libère son esclave le jour de la fête la doit quand même pour lui, et l'homme libéré est invité à la donner aussi : la même personne, deux fois (al-Dasūqī)."
+    ],
+    exemple: "Le matin de la fête, Jonas n'a que le repas de la journée. À onze heures, un ami lui rembourse une vieille dette. Il achète une mesure de riz et la donne à plus pauvre que lui. Personne ne l'y obligeait : c'est recommandé. Le même jour, Emma devient musulmane en début d'après-midi, et donne une mesure, elle aussi.",
+    erreurs_frequentes: [
+      "Croire que c'est obligatoire dans ce cas.",
+      "Croire que c'est inutile, puisque l'obligation est passée."
+    ],
+    termes: [
+      { ar: "مَنْدُوب", translit: "mandoûb", def: "Recommandé. Chez Khalīl : synonyme de mustaḥabb." },
+      { ar: "رِقّ", translit: "riqq", def: "Esclavage : l'état de l'esclave ; droit classique." }
+    ],
+    quiz: [
+      { q: "Tu étais trop pauvre à l'aube de la fête ; à midi, tu as de quoi donner. Que te dit-on ?", choix: ["Il faut attendre l'année suivante", "C'est obligatoire", "Il est recommandé de donner", "C'est interdit"], bonne: 2, explication: "« نُدِبَ لِمَنْ زَالَ فَقْرُهُ أَوْ رِقُّهُ يَوْمَ الْفِطْرِ أَنْ يُخْرِجَ عَنْ نَفْسِهِ » (al-Dardīr)." },
+      { q: "Un homme devient musulman le matin de la fête, après l'aube. Que dit la Mudawwana ?", choix: ["Il ne doit surtout pas donner", "Il est recommandé qu'il donne", "Il doit donner pour toutes les années passées", "Il doit donner le double"], bonne: 1, explication: "« وَكَذَا يُسْتَحَبُّ لِمَنْ أَسْلَمَ بَعْدَ وَقْتِ الْوُجُوبِ » (al-Ḥaṭṭāb, d'après al-Mudawwana)." },
+      { q: "Un pauvre ne reçoit de quoi donner que le lendemain de la fête. Que dit Ibn Ḥabīb ?", choix: ["Il doit une mesure", "Il doit deux mesures", "Il doit jeûner", "Il ne doit rien"], bonne: 3, explication: "« لِأَنَّ يَوْمَ الْفِطْرِ قَدْ زَالَ » (Ibn Ḥabīb, par al-Mawwāq)." },
+      { q: "Mise en situation : le fils de Nora naît à quinze heures, le jour de la fête. Que lui conseille-t-on ?", choix: ["De donner une mesure pour lui, si elle le peut : c'est recommandé", "De ne rien donner, c'est interdit", "De donner, sinon elle a un péché", "D'attendre qu'il ait un an"], bonne: 0, explication: "« وَكَذَا يُسْتَحَبُّ لَهُ أَنْ يُخْرِجَ عَنْ الْمَوْلُودِ بَعْدَ وَقْتِ الْوُجُوبِ » (aṭ-Ṭirāz, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "373" },
+    alertes: [
+      "Texte : le « ص » et ʿUlaysh portent « وَرِقِّ يَوْمِهِ » ; al-Mawwāq, « أَوْ رِقٍّ » ; même sens (n° 1808).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 507 (Shamela 21604, page 506) ; témoins : al-Kharashī et al-ʿAdawī (91/586) ; al-Mawwāq (21611/967–968) ; ʿUlaysh (21614/627)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-11",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 11,
+    titre: "Et de la remettre à l'autorité juste",
+    titre_ar: "وَلِلْإِمَامِ الْعَدْلِ",
+    objectif: "Savoir à qui remettre la zakât al-fitr quand une autorité juste la distribue.",
+    matn: "وَلِلْإِمَامِ الْعَدْلِ",
+    regle_pratique: "Règle ancienne, liée aux gouvernants. Quand une autorité juste distribuait la zakât al-fitr, il était recommandé de la lui remettre. Si elle n'était pas juste, chacun la distribuait lui-même, là où il vivait.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Pour la zakât des biens, on devait la remettre à une autorité juste (zak-01-07-43). Pour celle-ci, Khalīl se contente de le recommander. Pourquoi cette différence ? Al-Kharashī propose une explication toute humaine : donner une partie de sa fortune coûte beaucoup, et certains traîneraient les pieds ; donner une mesure de blé, non. L'autorité n'a donc pas à la réclamer, ajoute al-Qarāfī. Mais tous ne lisent pas la Mudawwana ainsi : à première vue, elle dit que c'est obligatoire. Et si l'autorité n'est pas juste ? La Mudawwana répond sans détour : on ne la lui donne pas. Chaque groupe la distribue chez lui, en ville comme à la campagne.",
+    aqwal: [
+      { auteur: "Khalīl et al-Dardīr", avis: "Il est recommandé de la remettre à l'autorité juste.", statut: "non_precise" },
+      { auteur: "Mālik, al-Mudawwana (par al-Ḥaṭṭāb)", avis: "Si l'autorité est juste, personne ne doit distribuer une zakât lui-même ; si elle ne l'est pas, on ne la lui remet pas.", statut: "non_precise" },
+      { auteur: "Adh-Dhakhīra (par al-Ḥaṭṭāb)", avis: "L'autorité n'a pas à la réclamer comme elle réclame les autres.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : recommandé (al-Dardīr), qui ajoute : « وَظَاهِرُ الْمُدَوَّنَةِ الْوُجُوبُ », à première vue, la Mudawwana en fait une obligation.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "L'autorité la distribue sur place. Elle ne l'envoie ailleurs que s'il n'y a personne à qui la donner, et alors au plus près (al-Mudawwana)."
+    ],
+    divergences: [
+      "Recommandé, ou obligatoire ? Khalīl a choisi le premier sens ; al-Dardīr, al-Kharashī et ʿUlaysh signalent que la Mudawwana semble dire le second."
+    ],
+    exemple: "Autrefois, dans une ville, un gouverneur connu pour sa droiture fait partager le grain de la fête entre les pauvres. Un tisserand lui apporte ses quatre mesures. Dans la ville voisine, le gouverneur remplit ses propres greniers. Là, chacun porte sa part aux pauvres de sa rue.",
+    erreurs_frequentes: [
+      "Croire que l'on ne peut jamais la distribuer soi-même.",
+      "La remettre à quelqu'un dont on sait qu'il ne la donnera pas aux pauvres."
+    ],
+    termes: [
+      { ar: "إِمَامٌ عَدْلٌ", translit: "imâmoun ʿadl", def: "Autorité juste ; ici, celle qui prend la zakât due et la donne à ceux qui y ont droit." },
+      { ar: "مَنْدُوب", translit: "mandoûb", def: "Recommandé. Chez Khalīl : synonyme de mustaḥabb." }
+    ],
+    quiz: [
+      { q: "Autrefois, l'autorité était juste. Que dit Khalīl de la zakât al-fitr ?", choix: ["Elle n'est plus due", "Il est recommandé de la lui remettre", "Il est interdit de la lui remettre", "On lui en remet la moitié"], bonne: 1, explication: "« وَظَاهِرُ الْمُدَوَّنَةِ الْوُجُوبُ » (al-Dardīr) : il recommande, tout en signalant cet autre sens." },
+      { q: "Et si elle n'était pas juste ?", choix: ["On la distribuait soi-même", "On la lui remettait quand même", "On ne donnait rien", "On attendait un an"], bonne: 0, explication: "« وَلَا يَدْفَعُونَهَا إلَى الْإِمَامِ إذَا كَانَ لَا يَعْدِلُ » (al-Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi est-ce moins strict que pour la zakât des biens, selon al-Kharashī ?", choix: ["Parce que les pauvres sont moins nombreux", "Parce que le blé s'abîme", "Parce que la fête est courte", "Parce qu'il est moins pénible de donner cette petite quantité"], bonne: 3, explication: "« مَشَقَّةَ دَفْعِ الْمَالِ عَلَى النَّفْسِ بِخِلَافِ الْفِطْرِ » (al-Kharashī)." },
+      { q: "Mise en situation : autrefois, un gouverneur connu pour détourner le grain des pauvres réclame la zakât al-fitr. Que fait un habitant, selon la Mudawwana ?", choix: ["Il la donne lui-même aux pauvres de l'endroit", "Il la garde", "Il la donne deux fois", "Il la remet au gouverneur"], bonne: 0, explication: "« وَيُفَرِّقُهَا كُلُّ قَوْمٍ فِي أَمْكِنَتِهِمْ » (al-Mudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "373" },
+    alertes: [
+      "Les textes parlent des gouvernants de leur temps. Ils ne disent rien des États, des mosquées ni des associations d'aujourd'hui qui recueillent la zakât al-fitr.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 507–508 (Shamela 21604, pages 506–507) ; témoins : al-Kharashī (91/586) ; al-Mawwāq (21611/968) ; ʿUlaysh (21614/627)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-12",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 12,
+    titre: "Et de ne pas donner plus que la mesure",
+    titre_ar: "وَعَدَمُ زِيَادَةٍ",
+    objectif: "Savoir pourquoi l'on s'en tient à la mesure.",
+    matn: "وَعَدَمُ زِيَادَةٍ",
+    regle_pratique: "Donne une mesure par personne, et pas davantage à ce titre. Si tu veux être plus généreux, donne le reste à part, comme aumône.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Ajouter exprès à la mesure, en croyant mieux faire, est déconseillé."
+    },
+    explication: "« Et si je donnais deux mesures, pour être sûr de bien faire ? » L'idée est généreuse. Mālik répond pourtant non. On lui avait demandé : peut-on se servir d'une mesure plus grande que celle du Prophète ? « Non, avec la sienne. Et si quelqu'un veut faire du bien, qu'il le fasse à part. » Al-Qarāfī explique : à force d'arrondir, on finirait par oublier la vraie mesure. Al-Dardīr prend un exemple que tu connais : après la prière, on dit une formule de louange trente-trois fois. Pas quarante, sous prétexte que c'est mieux. Le nombre fait partie de l'acte. Mais que personne ne compte ses grains avec angoisse : si tu n'es pas sûr d'avoir rempli la mesure, ajoute une poignée sans crainte.",
+    aqwal: [
+      { auteur: "Mālik (par al-Qarāfī, cité par al-Ḥaṭṭāb)", avis: "On garde la mesure du Prophète ; celui qui veut faire plus de bien le fait à part.", statut: "non_precise" },
+      { auteur: "Al-Dardīr et al-Kharashī", avis: "L'ajout est une innovation déconseillée.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Ḥaṭṭāb)", avis: "Il est recommandé de ne pas donner plus d'une mesure à un même pauvre.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِأَنَّهُ تَحْدِيدٌ مِنْ الشَّارِعِ فَالزِّيَادَةُ عَلَيْهِ بِدْعَةٌ مَكْرُوهَةٌ » (al-Dardīr) : la quantité est fixée par la Loi, et y ajouter est déconseillé.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb voit deux sens possibles dans la phrase de Khalīl : ne pas dépasser la mesure, ou ne pas donner plus d'une mesure au même pauvre. Khalīl a peut-être voulu dire les deux. Pour le second sens, voir la fiche 14."
+    ],
+    divergences: [
+      "L'ajout est déconseillé quand il est certain ; dans le doute, non (al-Dardīr). Al-Dasūqī précise : déconseillé si l'on ajoute à la mesure elle-même, et non si l'on donne autre chose à côté."
+    ],
+    exemple: "Rayan doit quatre mesures de riz. Il les prépare avec soin. Il a aussi envie d'offrir des gâteaux et un peu d'argent à la même famille. Il fait deux sacs : le riz, pour la zakât al-fitr ; le reste, comme cadeau. C'est exactement ce que Mālik conseille.",
+    erreurs_frequentes: [
+      "Doubler la mesure « pour être tranquille ».",
+      "Croire que l'on n'a pas le droit d'être plus généreux : on le fait à part."
+    ],
+    termes: [
+      { ar: "صَاع", translit: "sâʿ", def: "Mesure de capacité (quatre mudd), dont le Prophète se servait pour son ghousl." },
+      { ar: "بِدْعَة", translit: "bidʿa", def: "Innovation : pratique introduite dans la religion sans fondement dans la sunna." }
+    ],
+    quiz: [
+      { q: "Tu veux donner plus qu'une mesure par personne. Que conseille Mālik ?", choix: ["De doubler la mesure", "De choisir un aliment plus cher", "De ne rien donner de plus, jamais", "De donner le surplus à part"], bonne: 3, explication: "« فَإِنْ أَرَادَ خَيْرًا فَعَلَى حِدَةِ » (Mālik, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi ne pas ajouter à la mesure ?", choix: ["Parce que c'est trop lourd", "Parce que la Loi a fixé la quantité", "Parce que le grain est rare", "Parce que les pauvres n'en veulent pas"], bonne: 1, explication: "« لِأَنَّهُ تَحْدِيدٌ مِنْ الشَّارِعِ » (al-Dardīr)." },
+      { q: "Tu n'es pas sûr d'avoir bien rempli la mesure. Peux-tu ajouter une poignée ?", choix: ["Oui", "Oui, mais il faut le dire au pauvre", "Non, c'est une innovation", "Non, il faut tout recommencer"], bonne: 0, explication: "« وَأَمَّا مَعَ الشَّكِّ فَلَا » (al-Dardīr) : dans le doute, ajouter n'est pas déconseillé." },
+      { q: "Mise en situation : Salima a donné ses trois mesures et veut encore aider la famille avec un panier de fruits. Que lui dit-on ?", choix: ["Qu'elle doit attendre le lendemain", "Que c'est très bien, à part de la zakât al-fitr", "Que sa zakât al-fitr est annulée", "Que c'est interdit"], bonne: 1, explication: "« فَإِنْ أَرَادَ خَيْرًا فَعَلَى حِدَةِ » (Mālik, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "373-374" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 508 (Shamela 21604, page 507) ; témoins : al-Kharashī et al-ʿAdawī (91/586) ; al-Mawwāq (21611/968) ; ʿUlaysh (21614/627)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-13",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 13,
+    titre: "Et que le voyageur la donne lui-même",
+    titre_ar: "وَإِخْرَاجُ الْمُسَافِرِ",
+    objectif: "Savoir quoi faire si l'on est en voyage le jour de la fête.",
+    matn: "وَإِخْرَاجُ الْمُسَافِرِ",
+    regle_pratique: "Tu es en voyage le jour de la fête : donne toi-même ta zakât al-fitr, là où tu es. C'est recommandé si ta famille la donne d'habitude pour toi, ou si tu le lui as demandé ; sinon, c'est obligatoire.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Si personne n'a été chargé de la donner et que ce n'est pas l'habitude, le voyageur doit la donner lui-même."
+    },
+    explication: "Tu passes la fête loin des tiens. Chez toi, on a peut-être donné pour toi. Peut-être pas. C'est ce « peut-être » qui guide la règle : ta famille a pu oublier, alors donne toi-même. Et pour les tiens, restés à la maison ? Mālik répond avec bon sens : attends, ils ont sans doute donné pour eux-mêmes. Ibn Rushd met de l'ordre. Tu leur as laissé de quoi donner : donne pour toi seul. Tu leur as demandé de donner pour toi : tu n'as plus rien à faire. Tu ne leur as rien laissé : donne sur place, pour toi et pour eux, car c'est à toi de le faire.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Kharashī)", avis: "Le voyageur la donne là où il se trouve.", statut: "non_precise" },
+      { auteur: "Mālik, transmis par Ashhab (par al-Ḥaṭṭāb)", avis: "Il donne pour lui, car il ignore si on l'a fait ; pour sa famille, il attend, car elle a pu donner.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "S'il leur a demandé de donner pour lui, il n'a pas à le faire. S'il ne leur a rien laissé, il donne pour lui et pour eux.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : recommandé, « لِاحْتِمَالِ نِسْيَانِهِمْ وَإِلَّا وَجَبَ عَلَيْهِ الْإِخْرَاجُ » (al-Dardīr) : parce qu'ils ont pu oublier ; et obligatoire si rien n'était prévu.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "S'il n'y a aucun pauvre là où il se trouve, il la donne au plus près (Lubb al-Lubāb)."
+    ],
+    divergences: [
+      "Quel aliment donner ? La nourriture courante de l'endroit où il est (al-Kharashī)."
+    ],
+    exemple: "Ilyas est à l'étranger pour son travail. Il a laissé à sa femme de quoi donner pour elle et les enfants, sans parler de sa propre part. Le matin de la fête, il achète une mesure de riz et la donne à une famille du quartier où il loge. Pour les siens, il n'a rien à faire.",
+    erreurs_frequentes: [
+      "Se dire « ils ont sûrement donné pour moi » sans l'avoir demandé.",
+      "Partir sans rien laisser à sa famille, et oublier de donner pour elle."
+    ],
+    termes: [
+      { ar: "مُسَافِر", translit: "mousâfir", def: "Le voyageur, qui raccourcit les prières de quatre rakʿa à deux." },
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." }
+    ],
+    quiz: [
+      { q: "Tu es en voyage le jour de la fête. Que t'est-il recommandé ?", choix: ["D'attendre ton retour", "De ne rien donner", "De donner toi-même, là où tu es", "De jeûner un jour de plus"], bonne: 2, explication: "« وَيُؤَدِّيهَا الْمُسَافِرُ حَيْثُ هُوَ » (al-Mudawwana, par al-Kharashī)." },
+      { q: "Pourquoi donner soi-même, même si la famille s'en charge d'habitude ?", choix: ["Parce qu'elle n'en a pas le droit", "Parce qu'elle a pu oublier", "Parce que le voyageur paie moins", "Parce que le grain est meilleur ailleurs"], bonne: 1, explication: "« لِاحْتِمَالِ نِسْيَانِهِمْ » (al-Dardīr)." },
+      { q: "Tu as demandé à ta famille de donner pour toi. Es-tu encore obligé de le faire, selon Ibn Rushd ?", choix: ["Non", "Oui, la moitié", "Oui", "Oui, le double"], bonne: 0, explication: "« وَلَوْ أَمَرَهُمْ أَنْ يُؤَدُّوا عَنْهُ فِي مَغِيبِهِ لَمْ يَكُنْ عَلَيْهِ أَنْ يُؤَدِّيَ عَنْ نَفْسِهِ » (Ibn Rushd, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Hamid voyage et n'a rien laissé à sa femme et à son fils pour la zakât al-fitr. Combien de mesures donne-t-il là où il se trouve ?", choix: ["Aucune", "Deux", "Trois", "Une"], bonne: 2, explication: "« لَزِمَهُ أَنْ يُؤَدِّيَ بِمَوْضِعِهِ عَنْهُ وَعَنْهُمْ » (Ibn Rushd, par al-Ḥaṭṭāb) : pour lui, sa femme et son fils." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "374" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 508 (Shamela 21604, page 507) ; témoins : al-Kharashī et al-ʿAdawī (91/586) ; al-Mawwāq (21611/968) ; ʿUlaysh (21614/627)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-13b",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 13,
+    titre: "Mais sa famille peut la donner pour lui",
+    titre_ar: "وَجَازَ إخْرَاجُ أَهْلِهِ عَنْهُ",
+    objectif: "Savoir quand un proche peut donner la zakât al-fitr à la place d'un absent.",
+    matn: "وَجَازَ إخْرَاجُ أَهْلِهِ عَنْهُ",
+    regle_pratique: "Ta famille peut donner la zakât al-fitr pour toi pendant ton voyage, si tu le lui as demandé ou si elle le fait d'habitude. Elle donne de ce que tu manges, toi. Tu peux aussi donner pour elle de là où tu es.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Si l'absent n'a rien demandé et que ce n'est pas l'habitude, cela ne compte pas pour lui, selon al-Dardīr."
+    },
+    explication: "Toute zakât demande une intention. Comment ta famille pourrait-elle l'avoir à ta place ? De deux façons. Tu as dit en partant : « Donnez pour moi. » Ou bien vous faites ainsi chaque année, sans même en parler. La demande, comme l'habitude, tient lieu de نِيَّة (niyya). Et si ta sœur a donné pour toi, par gentillesse, sans que tu le saches ? Les savants divergent. Khalīl, dans le Tawḍīḥ, dit que cela ne compte pas, faute d'intention. Sanad préfère dire que cela compte : quand quelqu'un paie ta dette, tu ne la dois plus, même si tu l'ignores. Al-Ḥaṭṭāb demande une seule chose : que l'on t'ait prévenu.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Kharashī)", avis: "Si sa famille l'a donnée pour lui, cela suffit.", statut: "non_precise" },
+      { auteur: "At-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "Oui, si c'est l'habitude ou s'il l'a demandé ; sinon, non, car il manque l'intention.", statut: "non_precise" },
+      { auteur: "Sanad, aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "Même à son insu, dire que cela suffit est meilleur : c'est un droit sur les biens, comme une dette.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « إنْ كَانَ عَادَتُهُمْ ذَلِكَ أَوْ أَوْصَاهُمْ وَتَكُونُ الْعَادَةُ وَالْوَصِيَّةُ بِمَنْزِلَةِ النِّيَّةِ » (al-Dardīr) : la demande et l'habitude valent l'intention.",
+    tarjih_hattab: "Quand quelqu'un donne pour une autre personne qui aurait dû donner elle-même : al-Ḥaṭṭāb retient que cela suffit si elle a été prévenue, et ne suffit pas sinon.",
+    tanbihat: [
+      "Un père donne pour son enfant qui a des biens à lui : c'est valable s'il est petit. S'il est grand, il faut l'avoir prévenu (Ibn Farḥūn, expliqué par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Quel aliment donner ? Celui que mange la personne pour qui l'on donne (al-Lakhmī, al-Dardīr). Al-Aqfahsī signale deux avis.",
+      "On ignore ce que mange l'absent : al-Dardīr conseille de donner le meilleur aliment ; al-ʿAdawī, d'attendre de le savoir.",
+      "Al-Kharashī demande aussi que le voyageur ait laissé de quoi donner ; al-ʿAdawī répond que ce n'est pas une condition."
+    ],
+    exemple: "Chaque année, la mère de Yanis donne pour ses trois fils, même quand l'un d'eux est au loin. Yanis passe le mois à Tokyo : il sait que sa mère donnera pour lui, comme toujours. Cela suffit. Son ami Paul, parti lui aussi, apprend au retour que son oncle a donné pour lui, de sa propre initiative. Selon al-Dardīr, Paul doit encore la sienne ; selon Sanad, non.",
+    erreurs_frequentes: [
+      "Donner pour un adulte sans le prévenir et croire que tout est réglé.",
+      "Donner l'aliment que l'on préfère, sans penser à ce que mange l'absent."
+    ],
+    termes: [
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." },
+      { ar: "وَكِيل", translit: "wakîl", def: "Mandataire : celui que l'on charge d'agir à sa place, ici pour distribuer la zakât." }
+    ],
+    quiz: [
+      { q: "Quand ta famille peut-elle donner pour toi pendant ton voyage ?", choix: ["Jamais", "Seulement si tu es malade", "Seulement si tu voyages plus d'un an", "Si tu l'as demandé, ou si c'est l'habitude"], bonne: 3, explication: "« إنْ كَانَ عَادَتُهُمْ ذَلِكَ أَوْ أَوْصَاهُمْ » (al-Dardīr)." },
+      { q: "Pourquoi faut-il l'une de ces deux conditions ?", choix: ["Parce que la famille pourrait refuser", "Parce que le grain coûte cher", "Parce qu'elles tiennent lieu d'intention", "Parce que le voyage est long"], bonne: 2, explication: "« وَتَكُونُ الْعَادَةُ وَالْوَصِيَّةُ بِمَنْزِلَةِ النِّيَّةِ » (al-Dardīr)." },
+      { q: "Ta famille mange du riz, et toi, là où tu es, du blé. Elle donne pour toi. Que donne-t-elle, selon al-Lakhmī ?", choix: ["Un mélange des deux", "Du riz", "De l'argent", "Du blé"], bonne: 3, explication: "« وَإِنْ أَخْرَجُوا عَنْهُ فَمِنْ الصِّنْفِ الَّذِي يَأْكُلُهُ » (al-Lakhmī, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Aya, adulte et indépendante, est en voyage. Son frère donne pour elle sans lui en parler ; il ne l'avait jamais fait. Que dit al-Ḥaṭṭāb ?", choix: ["Cela ne suffit pas, car elle n'a pas été prévenue", "Elle doit rembourser le double", "Cela suffit pour la moitié", "Cela suffit toujours"], bonne: 0, explication: "« وَأَمَّا إنْ لَمْ يُعْلِمْهُمْ بِذَلِكَ فَلَا تُجْزِئُ لِفُقْدَانِ النِّيَّةِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "374-375" },
+    alertes: [
+      "Même « ص » que la fiche 13.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 508 (Shamela 21604, page 507) ; témoins : al-Kharashī et al-ʿAdawī (91/586) ; al-Mawwāq (21611/968) ; ʿUlaysh (21614/628)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-312 */
 ]);
