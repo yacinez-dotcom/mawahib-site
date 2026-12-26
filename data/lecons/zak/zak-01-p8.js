@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 8 — v1.2
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 8 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-05 (les marchandises, l'argent confié, les biens légués, l'effet des dettes).
@@ -10,7 +10,9 @@
           (91/557–559), al-Mawwāq (21611/914–916), ʿUlaysh (21614/594–597).
    v1.2 : unité 291 — zak-01-05-30 à -33c, le salaire payé d'avance, deux sommes et une dette, les biens d'un waqf (Mawāhib, t. 2,
           p. 331–334 ; al-Dardīr / al-Dasūqī, t. 1, p. 484–486) (2026-12-26) ; n° 1722 à 1728 ; témoins : al-Kharashī et
-          al-ʿAdawī (91/559–561), al-Mawwāq (21611/916–919), ʿUlaysh (21614/597–599). */
+          al-ʿAdawī (91/559–561), al-Mawwāq (21611/916–919), ʿUlaysh (21614/597–599).
+   v1.3 : unité 292 — synthèse zak-01-05-syn (tableau des 58 règles, quiz de 8 questions) (2026-12-26). Fin du faṣl zak-01-05.
+          Audit : alerte de la fiche 29 renvoyée au n° 1663 (le n° 1717 en était un doublon, annulé). */
 App.data.ajouterFiches([
   /* Unité 289 — zak-01-05-24c à -27 : les dettes qui dispensent pour l'or et l'argent */
   {
@@ -449,7 +451,7 @@ App.data.ajouterFiches([
       "Fiche de droit ancien, gardée pour suivre le texte de Khalīl en entier.",
       "Le « ص » de Mawāhib ne porte que « أَوْ قِيمَةُ كِتَابَةٍ » ; la suite est lue dans al-Dardīr et les autres témoins.",
       "Texte : ʿUlaysh (21614/595) porte « عَلَى أَنَّهُ مَنْ كَانَ تَدْبِيرُهُ » ; lire « عَلَى أَنَّهُ قِنٌّ », « comme un simple esclave », d'après al-Dardīr (n° 1716).",
-      "Texte : al-Dardīr et al-Kharashī portent « مُخْدِمٍ » ; ʿUlaysh épelle le mot avec un fatḥa, « مُخْدَمٍ », et le titre le suit (n° 1717).",
+      "Texte : al-Dardīr et al-Kharashī portent « مُخْدِمٍ » ; ʿUlaysh épelle le mot avec un fatḥa, « مُخْدَمٍ », et le titre le suit (n° 1663).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 483–484 (Shamela 21604, pages 482–483) ; témoins : al-Kharashī et al-ʿAdawī (91/557–558) ; al-Mawwāq (21611/914–915) ; ʿUlaysh (21614/594–595)."
     ],
     verification: "verifie"
@@ -1000,6 +1002,24 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 486 (Shamela 21604, page 485) ; témoins : al-Kharashī (91/561) ; al-Mawwāq (21611/919) ; ʿUlaysh (21614/599)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-291 */
+  /* Unité 292 — zak-01-05-syn : synthèse du faṣl */
+  {
+    id: "zak-01-05-syn",
+    type: "synthese",
+    kitab: "zak", bab: "01", fasl: "05",
+    titre: "Les marchandises, l'argent confié, les dettes et les biens d'un waqf",
+    quiz: [
+      { q: "Mise en situation : tu hérites de vingt tapis et tu les vends aussitôt pour trente dinars. Que dois-tu le jour de la vente ?", choix: ["Un quarantième du prix", "Rien : tu attends un an", "Un tapis", "Un dixième du prix"], bonne: 1, explication: "Voir la fiche 01b : un bien hérité n'est pas une marchandise." },
+      { q: "Tu tiens boutique et tu fais tes comptes à ta date annuelle. Qu'est-ce que tu ne comptes pas ?", choix: ["Ton argent en caisse", "Le stock invendu", "Une vente dont le paiement est attendu et sûr", "Tes outils et tes récipients"], bonne: 3, explication: "Voir la fiche 11 ; pour le reste, les fiches 07, 07b et 09." },
+      { q: "Mise en situation : tu as acheté un terrain pour le revendre quand le prix monterait. Tu le vends six ans après, pour cinquante dinars. Combien d'années de zakât donnes-tu ?", choix: ["Une", "Six", "Aucune", "Cinq"], bonne: 0, explication: "Voir la fiche 06." },
+      { q: "Tu as confié ton argent à un commerçant qui vend au fil des jours, près de toi. Quand donnes-tu la zakât, selon l'avis retenu ?", choix: ["Chaque mois", "Jamais", "Quand vous faites vos comptes et vous séparez, pour chaque année passée", "Le jour où tu le lui confies"], bonne: 2, explication: "Voir la fiche 13 ; Khalīl la fait donner chaque année." },
+      { q: "Tu as emprunté pour semer. Ta récolte dépasse le minimum, mais tu dois plus qu'elle ne vaut. Que fais-tu ?", choix: ["Tu ne donnes rien", "Tu donnes la zakât de la récolte", "Tu donnes la moitié", "Tu attends d'avoir remboursé"], bonne: 1, explication: "Voir les fiches 23 et 24b." },
+      { q: "Mise en situation : tu as trente dinars et tu en dois douze, à payer dans six mois. Tu ne possèdes rien d'autre. Que donnes-tu ?", choix: ["Rien", "La zakât sur trente", "La zakât sur dix-huit", "La zakât sur douze"], bonne: 0, explication: "Voir la fiche 24c : il reste dix-huit dinars, moins que le minimum." },
+      { q: "Mise en situation : tu as trente dinars et tu en dois vingt depuis deux ans. Tu possèdes depuis trois ans des livres qui valent vingt-cinq dinars. Sur combien donnes-tu ?", choix: ["Rien", "Dix", "Vingt-cinq", "Trente"], bonne: 3, explication: "Voir la fiche 29c : les livres couvrent la dette." },
+      { q: "Un verger a été immobilisé pour les pauvres. Il donne neuf wasq de dattes. Que fait l'administrateur ?", choix: ["Il partage tout, sans zakât", "Il attend une année", "Il retire d'abord la zakât des neuf wasq", "Il regarde la part de chaque pauvre"], bonne: 2, explication: "Voir les fiches 32 et 33." }
+    ]
+  }
+  /* FIN-UNITE-292 */
 ]);
