@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.89
+/* Données — Glossaire, partie 3 — v2.90
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -253,7 +253,8 @@
    v2.86 : 4 termes de l’unité 295 (zak-01-06-07 à -13) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.87 : 1 termes de l’unité 296 (zak-01-06-14 à -19) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.88 : 6 termes de l’unité 299 (zak-01-07-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.89 : 4 termes de l’unité 300 (zak-01-07-07 à -12) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.89 : 4 termes de l’unité 300 (zak-01-07-07 à -12) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.90 : 3 termes de l’unité 301 (zak-01-07-12b à -15) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1345,6 +1346,10 @@ App.data.ajouterTermes([
   { ar: "كَسْب", translit: "kasb", def: "Gagne-pain : le fait de gagner sa vie par son travail." },
   { ar: "كِفَايَة", translit: "kifâya", def: "Ce qui suffit : de quoi couvrir les besoins d'une personne et des siens." },
   { ar: "جَابٍ", translit: "jâbin", def: "Collecteur : celui qui recueille la zakât pour l'autorité." },
-  { ar: "مُفَرِّق", translit: "moufarriq", def: "Répartiteur : celui qui distribue la zakât à ceux qui y ont droit." }
+  { ar: "مُفَرِّق", translit: "moufarriq", def: "Répartiteur : celui qui distribue la zakât à ceux qui y ont droit." },
+  /* Unité 301 */
+  { ar: "زَكَاةُ الْفِطْرِ", translit: "zakâtou l-fitr", def: "Zakât de la fin du ramadan : une mesure de nourriture pour chaque personne." },
+  { ar: "الْمُؤَلَّفَةُ قُلُوبُهُمْ", translit: "al-mou'allafa qouloûbouhoum", def: "Ceux dont on veut gagner le cœur à l'islam, ou affermir la foi." },
+  { ar: "وَلَاء", translit: "walâ'", def: "Lien de patronage entre un affranchi et celui qui l'a libéré ; il peut faire hériter." }
 /* FIN-GLOSSAIRE */
 ]);

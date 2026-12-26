@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.18 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.19 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -60,7 +60,8 @@
    v1.18 : faṣl zak-01-07 (« فَصْلٌ وَمَصْرِفُهَا … », à qui l'on donne la zakât, et comment), 70 segments : 43 lemmes du « ص » de Mawāhib (t. 2,
           p. 342–364, Shamela 569/892–914 ; 41 annoncés en v1.7) et 27 segments sans « ص », d'après al-Dardīr (t. 1, p. 492–504, Shamela
           21604/491–503), contrôlés sur al-Kharashī (91/566–582), al-Mawwāq (21611/929–959), ʿUlaysh (21614/605–623) et le
-          Mukhtaṣar seul (11355/87–88) (unité 298, n° 1757 à 1772). */
+          Mukhtaṣar seul (11355/87–88) (unité 298, n° 1757 à 1772).
+   v1.19 : titre de zak-01-07-12c précisé, « selon Khalīl » : l'avis jugé le plus fort est différent (unité 301). */
 App.data.completerPlan({
   kutub: [
     {
@@ -727,7 +728,7 @@ App.data.completerPlan({
                 { id: "zak-01-07-11c", titre: "Même s'ils sont riches ; et on les paie en premier", titre_ar: "وَإِنْ غَنِيًّا وَبُدِئَ بِهِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 495 */
                 { id: "zak-01-07-12", titre: "Le collecteur pauvre reçoit aux deux titres", titre_ar: "وَأَخَذَ الْفَقِيرُ بِوَصْفَيْهِ" }, /* t. 2, p. 349 (n° 1761) */
                 { id: "zak-01-07-12b", titre: "Le gardien de la zakât al-fitr n'est pas payé sur elle", titre_ar: "وَلَا يُعْطَى حَارِسُ الْفِطْرَةِ مِنْهَا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 495 (n° 1761) */
-                { id: "zak-01-07-12c", titre: "Un non-musulman dont on veut gagner le cœur à l'islam ; cette règle demeure", titre_ar: "وَمُؤَلَّفٌ كَافِرٌ لِيُسْلِمَ وَحُكْمُهُ بَاقٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 495 */
+                { id: "zak-01-07-12c", titre: "Un non-musulman dont on veut gagner le cœur à l'islam ; selon Khalīl, cette règle demeure", titre_ar: "وَمُؤَلَّفٌ كَافِرٌ لِيُسْلِمَ وَحُكْمُهُ بَاقٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 495 */
                 { id: "zak-01-07-12d", titre: "Un esclave croyant, même avec un défaut, acheté avec la zakât pour être libéré (droit ancien)", titre_ar: "وَرَقِيقٌ مُؤْمِنٌ وَلَوْ بِعَيْبٍ يُعْتَقُ مِنْهَا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 496 */
                 { id: "zak-01-07-13", titre: "Mais pas celui dont la libération est déjà engagée (droit ancien)", titre_ar: "لَا عَقْدَ حُرِّيَّةٍ فِيهِ" }, /* t. 2, p. 350 */
                 { id: "zak-01-07-13b", titre: "Le lien de patronage de l'affranchi revient à l'ensemble des musulmans (droit ancien)", titre_ar: "وَوَلَاؤُهُ لِلْمُسْلِمِينَ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 496 */
