@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 11 — v1.0
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 11 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-07 (à qui l'on donne la zakât, et comment on la donne).
    v1.0 : unité 305 — zak-01-07-30 à -33, l'intention, le lieu, l'envoi au loin, la zakât donnée trop tôt (Mawāhib, t. 2,
           p. 356–359 ; al-Dardīr / al-Dasūqī, t. 1, p. 500–501) (2026-12-26) ; n° 1796 à 1798 ; témoins : al-Kharashī et
-          al-ʿAdawī (91/576–578), al-Mawwāq (21611/947–952), ʿUlaysh (21614/617–618). */
+          al-ʿAdawī (91/576–578), al-Mawwāq (21611/947–952), ʿUlaysh (21614/617–618).
+   v1.1 : unité 306 — zak-01-07-34 à -38, ce qui ne suffit pas, la contrainte, l'envoi au loin, la zakât donnée en avance
+          (Mawāhib, t. 2, p. 359–362 ; al-Dardīr / al-Dasūqī, t. 1, p. 501–502) (2026-12-26) ; n° 1799, 1800 ; témoins :
+          al-Kharashī et al-ʿAdawī (91/577–579), al-Mawwāq (21611/952–955), ʿUlaysh (21614/618–620). */
 App.data.ajouterFiches([
   /* Unité 305 — zak-01-07-30 à -33 : l'intention, le lieu, l'envoi au loin, la zakât donnée trop tôt */
   {
@@ -366,6 +369,362 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 501 (Shamela 21604, page 500) ; témoins : al-Kharashī (91/578) ; al-Mawwāq (21611/950–952) ; ʿUlaysh (21614/618)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-305 */
+  /* Unité 306 — zak-01-07-34 à -38 : ce qui ne suffit pas, la contrainte, l'envoi au loin, la zakât donnée en avance */
+  {
+    id: "zak-01-07-34",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 34,
+    titre: "L'envoyer au loin à des gens moins pauvres : selon Khalīl, il faut recommencer",
+    titre_ar: "أَوْ نُقِلَتْ لِدُونِهِمْ",
+    objectif: "Savoir si l'on peut envoyer sa zakât à des gens qui en ont moins besoin.",
+    matn: "أَوْ نُقِلَتْ لِدُونِهِمْ",
+    regle_pratique: "N'envoie pas ta zakât au loin à des gens moins pauvres que ceux d'ici : ce n'est pas permis. Selon Khalīl, tu devrais alors la donner de nouveau ; d'autres savants de l'école disent qu'elle compte.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Selon Khalīl et al-Dardīr, la zakât ne compte pas ; selon Ibn Rushd, elle compte."
+    },
+    explication: "Envoyer sa zakât vers une misère plus grande, c'est bien (fiche 31b). Mais l'inverse ? Tes voisins manquent de tout, et tu envoies ta zakât dans une ville lointaine où l'on vit mieux. Ce n'est pas le bon choix. La question est de savoir si l'on doit payer deux fois. Khalīl répond oui. Al-Mawwāq objecte : d'après Ibn Rushd, la doctrine de l'école est que cela compte, car « la zakât n'appartient pas à des pauvres précis ». Ceux qui l'ont reçue y avaient droit, eux aussi. Al-Bunānī, cité par al-Dasūqī, juge cette objection claire. La règle ne vise que le vrai lointain : dans le voisinage, on donne à qui l'on veut.",
+    aqwal: [
+      { auteur: "Khalīl, al-Dardīr et al-Kharashī", avis: "La zakât envoyée au loin à des gens moins pauvres ne compte pas.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Selon la doctrine de l'école, elle compte ; donner sur place est seulement préférable.", statut: "non_precise" },
+      { auteur: "Al-Bunānī (par al-Dasūqī)", avis: "Dire qu'elle compte est clair, puisqu'elle est allée à des gens qui y ont droit.", statut: "non_precise" }
+    ],
+    muatamad: "Partagé : al-Dardīr dit « لَمْ يُجْزِهِ », elle ne compte pas ; al-Dasūqī rapporte l'objection d'al-Mawwāq, « بِأَنَّ الْمَذْهَبَ الْإِجْزَاءُ », et l'approbation d'al-Bunānī. Les textes lus ne tranchent pas.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Où commence le lointain ? Al-Bājī : tout ce qui est plus proche que la distance où l'on raccourcit la prière compte comme une seule ville (par al-Burzulī)."
+    ],
+    divergences: [
+      "Al-Dardīr : ne compte pas. Al-Mawwāq, d'après Ibn Rushd et al-Kāfī : compte. Al-Bunānī et ʿUlaysh trouvent la seconde position claire."
+    ],
+    exemple: "Dans la ville de Rachid, des familles dorment dehors. Il envoie pourtant ses 800 euros de zakât dans une région lointaine, où les pauvres ont au moins un toit. Il n'aurait pas dû. Doit-il encore 800 euros ? Oui selon Khalīl, non selon Ibn Rushd.",
+    erreurs_frequentes: [
+      "Envoyer sa zakât au loin par habitude, sans regarder qui en a le plus besoin.",
+      "Présenter l'un des deux avis comme le seul de l'école."
+    ],
+    termes: [
+      { ar: "مَسَافَةُ الْقَصْرِ", translit: "masâfatou l-qasr", def: "Distance à partir de laquelle un voyageur peut raccourcir sa prière." },
+      { ar: "إِجْزَاء", translit: "ijzâ'", def: "Fait qu'un acte suffit et acquitte de l'obligation, même s'il n'est pas la manière demandée." }
+    ],
+    quiz: [
+      { q: "On envoie sa zakât au loin, à des gens moins pauvres. Que dit Khalīl ?", choix: ["C'est recommandé", "C'est permis", "Il n'en parle pas", "Il faut la donner de nouveau"], bonne: 3, explication: "« فِي الِاحْتِيَاجِ لَمْ يُجْزِهِ » (al-Dardīr), à propos des mots de Khalīl." },
+      { q: "Pourquoi Ibn Rushd dit-il qu'elle compte ?", choix: ["L'argent finit toujours par revenir", "Le voyage est une adoration", "Elle n'appartient pas à des pauvres précis", "Les plus riches la méritent aussi"], bonne: 2, explication: "« وَالزَّكَاةُ لَيْسَتْ لِمَسَاكِينَ بِأَعْيَانِهِمْ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "La commune d'à côté est moins pauvre que la tienne. Tu y donnes ta zakât. La règle de cette fiche te vise-t-elle ?", choix: ["Non, elle vise seulement le lointain", "Oui, si tu y vas à pied", "Oui, sauf pour les récoltes", "Oui, toujours"], bonne: 0, explication: "« كُلَّ مَا دُونَ مَا تُقْصَرُ فِيهِ الصَّلَاةُ كَالْبَلَدِ الْوَاحِدِ » (al-Bājī, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Souad veut envoyer sa zakât très loin, là où les gens vivent mieux que ses voisins. Que lui conseille-t-on ?", choix: ["De l'envoyer quand même, sans hésiter", "D'en envoyer le double", "De ne pas la donner du tout", "De la donner autour d'elle"], bonne: 3, explication: "« يُرِيدُ فِي الِاسْتِحْسَانِ لَا أَنَّهُ يَجِبُ عَلَيْهِ إعَادَتُهَا » (Ibn Rushd, par al-Mawwāq) : même celui qui dit qu'elle compte préfère qu'on la donne sur place." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "359" },
+    alertes: [
+      "Titre et règle disent « selon Khalīl » : d'autres savants de l'école soutiennent le contraire.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 501 (Shamela 21604, page 500) ; témoins : al-Kharashī (91/577–578) ; al-Mawwāq (21611/952) ; ʿUlaysh (21614/618)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-35",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 35,
+    titre: "La donner par erreur à quelqu'un qui n'y a pas droit, sans pouvoir la reprendre : il faut recommencer, sauf pour l'autorité",
+    titre_ar: "أَوْ دُفِعَتْ بِاجْتِهَادٍ لِغَيْرِ مُسْتَحِقٍّ وَتَعَذَّرَ رَدُّهَا إلَّا الْإِمَامَ",
+    objectif: "Savoir quoi faire si l'on s'est trompé de personne.",
+    matn: "أَوْ دُفِعَتْ بِاجْتِهَادٍ لِغَيْرِ مُسْتَحِقٍّ وَتَعَذَّرَ رَدُّهَا إلَّا الْإِمَامَ",
+    regle_pratique: "Tu as donné ta zakât à quelqu'un que tu croyais pauvre, et il ne l'était pas : reprends-la. Si tu ne peux pas, donne-la de nouveau. Mais si c'est l'autorité qui s'est trompée en la distribuant, tu es quitte.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "La zakât donnée soi-même à quelqu'un qui n'y a pas droit ne compte pas, même si l'on s'est trompé de bonne foi."
+    },
+    explication: "Tu as cherché, tu as posé des questions, tu as jugé de ton mieux : c'est l'اِجْتِهَاد (ijtihâd). Et tu apprends plus tard que l'homme était riche. Première chose à faire : récupérer l'argent. S'il l'a dépensé, il en rend autant, car il a épargné son propre argent. S'il l'a perdu par accident, il ne rembourse que s'il t'avait trompé, en se faisant passer pour pauvre. Tu n'as rien pu reprendre ? Alors tu donnes de nouveau. Pourquoi l'autorité est-elle traitée autrement ? Parce que sa décision a la force d'un jugement, dit al-Dardīr, et que l'on ne revient pas dessus. Mais al-Dasūqī précise : si le riche a encore l'argent, on le lui reprend quand même.",
+    aqwal: [
+      { auteur: "Khalīl et al-Dardīr", avis: "Celui qui donne lui-même, et se trompe, n'est pas quitte.", statut: "non_precise" },
+      { auteur: "Avis rapporté par Abū ʿUmar (par al-Mawwāq)", avis: "Il a cherché de son mieux : il ne doit plus rien.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Si l'argent est encore là, on le reprend. S'ils l'ont dépensé, ils le remboursent.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « رَبُّهَا لَا تُجْزِي مُطْلَقًا » (al-Dardīr) : pour le propriétaire, elle ne compte jamais dans ce cas.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le cas inverse : tu donnes à quelqu'un que tu crois riche, et il se révèle pauvre. Ta zakât compte, mais tu n'as pas de récompense, car tu as mal agi (Ibn al-ʿArabī).",
+      "Le tuteur d'une orpheline donne la zakât de ses biens à un homme qu'il croit pauvre, et qui est riche : il n'a rien de plus à faire, car on ne lui demandait que de chercher de son mieux (Ibn Rushd)."
+    ],
+    divergences: [
+      "Al-Dardīr distingue trois personnes : le propriétaire, l'autorité, puis le tuteur, qui est quitte seulement si l'on ne peut pas reprendre l'argent. Al-Dasūqī en voit deux : l'autorité suit la même règle que le tuteur."
+    ],
+    exemple: "Lina donne 300 euros de zakât à un homme qui dit ne plus rien avoir. Une semaine plus tard, elle apprend qu'il possède deux appartements. Elle lui réclame l'argent. Il a disparu. Elle doit encore 300 euros, et les donne cette fois à une famille qu'elle connaît.",
+    erreurs_frequentes: [
+      "Se dire « j'ai fait de mon mieux » et ne pas chercher à reprendre l'argent.",
+      "Donner sans se renseigner, en pensant que l'erreur sera toujours excusée."
+    ],
+    termes: [
+      { ar: "اِجْتِهَاد", translit: "ijtihâd", def: "Effort d'appréciation : rechercher, d'après des indices, le parti le plus probable." },
+      { ar: "مُسْتَحِقّ", translit: "moustahiqq", def: "Ici, celui qui a droit à la zakât." }
+    ],
+    quiz: [
+      { q: "Tu apprends que l'homme à qui tu as donné ta zakât est riche. Que fais-tu d'abord ?", choix: ["Tu lui en donnes encore", "Tu la reprends, si c'est possible", "Tu attends l'année suivante", "Tu ne fais rien"], bonne: 1, explication: "« فَإِنْ أَمْكَنَ رَدُّهَا أَخَذَهَا » (al-Dardīr)." },
+      { q: "Et si tu ne peux pas la reprendre ?", choix: ["Tu la donnes de nouveau", "Tu en donnes la moitié", "Tu es quitte", "Tu portes plainte, et cela suffit"], bonne: 0, explication: "« رَبُّهَا لَا تُجْزِي مُطْلَقًا » (al-Dardīr)." },
+      { q: "Pourquoi est-on quitte quand c'est l'autorité qui s'est trompée ?", choix: ["Elle ne se trompe jamais", "Elle rembourse toujours", "Elle donne plus que les autres", "Sa décision a la force d'un jugement"], bonne: 3, explication: "« لِأَنَّ اجْتِهَادَهُ حُكْمٌ لَا يُتَعَقَّبُ » (al-Dardīr)." },
+      { q: "Un homme t'a trompé en se disant pauvre, puis l'argent a brûlé chez lui. Doit-il te le rendre ?", choix: ["Oui, parce qu'il t'a trompé", "Seulement la moitié", "Non, sauf si tu es pauvre", "Non, c'est un accident"], bonne: 0, explication: "« بِأَنْ أَظْهَرَ لَهُ الْفَقْرَ وَالْحُرِّيَّةَ وَالْإِسْلَامَ » (al-Dasūqī) : voilà ce que veut dire tromper." },
+      { q: "Mise en situation : Omar donne sa zakât à un homme qu'il croit riche, pour lui plaire. L'homme est en fait pauvre. Qu'en est-il ?", choix: ["Elle ne compte pas", "Il doit la reprendre", "Elle compte, et il est récompensé deux fois", "Elle compte, mais Omar a mal agi"], bonne: 3, explication: "« فَإِنَّهَا تُجْزِئُ وَيَأْثَمُ » (al-ʿAdawī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "359" },
+    alertes: [
+      "Texte : al-Mawwāq porte « إلَّا لِلْإِمَامِ » ; lire « إلَّا الْإِمَامَ » (n° 1769).",
+      "Les textes parlent des gouvernants de leur temps, qui prélevaient la zakât. Ils ne disent rien des États ni des impôts d'aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 501–502 (Shamela 21604, pages 500–501) ; témoins : al-Kharashī et al-ʿAdawī (91/578) ; al-Mawwāq (21611/952) ; ʿUlaysh (21614/618–619)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-36",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 36,
+    titre: "La remettre de son plein gré à un pouvoir qui la détourne : il faut recommencer",
+    titre_ar: "أَوْ طَاعَ بِدَفْعِهَا لِجَائِرٍ فِي صَرْفِهَا",
+    objectif: "Comprendre la règle quand le pouvoir détourne la zakât.",
+    matn: "أَوْ طَاعَ بِدَفْعِهَا لِجَائِرٍ فِي صَرْفِهَا",
+    regle_pratique: "Règle liée aux gouvernants qui prélevaient la zakât. Si tu la remets de ton plein gré à un pouvoir connu pour la détourner, et qu'il la détourne, tu n'es pas quitte : tu dois la donner de nouveau.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "La zakât remise de plein gré, puis détournée, ne compte pas."
+    },
+    explication: "Autrefois, un gouverneur envoyait ses hommes ramasser la zakât. S'il était juste, on la lui remettait. Mais s'il était جَائِر (jâ'ir), injuste, et qu'il gardait l'argent au lieu de le donner aux pauvres ? Le lui apporter soi-même, c'est l'aider dans sa faute. Al-Ḥaṭṭāb, citant le Tawḍīḥ, dit qu'il faut alors nier la devoir et la lui soustraire autant que possible, pour la donner soi-même aux pauvres. Il y a deux injustices, à ne pas confondre. Celui qui la détourne : rien ne compte. Celui qui en prend trop, mais donne tout aux pauvres : la zakât compte. Et si le gouverneur injuste, pour une fois, distribue bien ce que tu lui as remis, tu es quitte.",
+    aqwal: [
+      { auteur: "At-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "La remettre au gouvernant qui la détourne ne suffit pas, car c'est l'aider à mal agir.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Si l'on pouvait la lui cacher et qu'on la lui a remise, on doit la donner de nouveau.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Le plus juste : ce que prennent les gouvernants compte, même s'ils le distribuent mal, car refuser mènerait à la révolte et au désordre.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : la zakât ne compte pas si le pouvoir est connu pour son injustice et la détourne vraiment ; « فَإِنْ لَمْ يَجُرْ بِأَنْ دَفَعَهَا لِمُسْتَحِقِّهَا أَجْزَأَتْ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le gouvernant qui prend plus que ce qui est dû, mais le distribue bien : on devrait être quitte, même s'il est déconseillé de la lui remettre (at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Ibn Rushd s'écarte de Khalīl. Pour lui, remettre la zakât aux gouvernants est obligatoire, afin d'éviter la révolte ; et ce qui est obligatoire doit compter."
+    ],
+    exemple: "Autrefois, le gouverneur d'une province garde la zakât pour bâtir son palais, et tout le monde le sait. Un éleveur lui apporte lui-même trois moutons. Les pauvres n'en voient jamais la couleur : il doit encore trois moutons. Son voisin, lui, avait donné ses bêtes directement aux familles pauvres.",
+    erreurs_frequentes: [
+      "Confondre celui qui prend trop et celui qui détourne.",
+      "Se servir de cette règle pour ne pas donner sa zakât du tout : elle reste due aux pauvres."
+    ],
+    termes: [
+      { ar: "جَائِر", translit: "jâ'ir", def: "Injuste ; ici, un gouvernant qui détourne la zakât ou en prend trop." },
+      { ar: "إِجْزَاء", translit: "ijzâ'", def: "Fait qu'un acte suffit et acquitte de l'obligation, même s'il n'est pas la manière demandée." }
+    ],
+    quiz: [
+      { q: "Un pouvoir détourne la zakât. On la lui remet de son plein gré. Est-on quitte, selon Khalīl ?", choix: ["Oui", "Oui, pour les récoltes", "Non", "Oui, si l'on a un reçu"], bonne: 2, explication: "« لِأَنَّهُ مِنْ بَابِ التَّعَاوُنِ عَلَى الْإِثْمِ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
+      { q: "Que veut dire « la détourner », selon al-Dasūqī ?", choix: ["La donner trop tard", "La donner à d'autres que les huit catégories", "La donner en secret", "La donner dans une autre ville"], bonne: 1, explication: "« بِأَنْ يَصْرِفَهَا فِي غَيْرِ الْأَصْنَافِ الثَّمَانِيَةِ » (al-Dasūqī)." },
+      { q: "Pourquoi Ibn Rushd dit-il que ce que prennent les gouvernants compte ?", choix: ["Refuser mènerait à la révolte et au désordre", "L'argent est rendu plus tard", "Les pauvres n'ont besoin de rien", "Les gouvernants sont toujours justes"], bonne: 0, explication: "« لِمَا فِي مَنْعِهَا مِنْ الْخُرُوجِ عَلَيْهِمْ الْمُؤَدِّي إلَى الْهَرْجِ وَالْفَسَادِ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "Mise en situation : autrefois, un gouverneur prend quatre moutons au lieu de trois, puis les donne tous aux pauvres. La zakât compte-t-elle ?", choix: ["Oui, si le gouverneur s'excuse", "Oui", "Non, il faut en donner un autre", "Non, il faut en donner trois autres"], bonne: 1, explication: "« بِمَعْنَى أَنَّهُ يَأْخُذُ أَكْثَرَ مِنْ الْوَاجِبِ فَيَنْبَغِي أَنَّهُ يُجْزِيهِ ذَلِكَ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "359-360" },
+    alertes: [
+      "Les textes parlent des gouvernants de leur temps, qui prélevaient la zakât. Ils ne disent rien des États ni des impôts d'aujourd'hui.",
+      "Texte : al-Mawwāq porte « فِي صُوفِهَا » et al-Dardīr « بِدَفْعِهِمَا » (n° 1769) ; al-Kharashī (91/578) porte « لِجَائِزٍ » pour « لِجَائِرٍ », « à un injuste » (n° 1799).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 502 (Shamela 21604, page 501) ; témoins : al-Kharashī (91/578) ; al-Mawwāq (21611/952) ; ʿUlaysh (21614/619)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-36b",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 36,
+    titre: "Donner une valeur à la place de ce qui est dû : selon Khalīl, cela ne suffit pas",
+    titre_ar: "أَوْ بِقِيمَةٍ لَمْ تُجْزِ",
+    objectif: "Savoir si l'on peut donner la valeur au lieu de la chose due.",
+    matn: "أَوْ بِقِيمَةٍ لَمْ تُجْزِ",
+    regle_pratique: "Donne ce qui est dû : du blé pour du blé, une bête pour un troupeau. Si tu donnes de l'argent à la place, c'est déconseillé, mais tu es quitte selon l'avis le plus fort. Donner des objets à la place est plus discuté : al-Dardīr dit que tu n'es pas quitte.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Selon Khalīl, la valeur ne suffit pas ; selon l'avis le plus fort rapporté par al-Dasūqī, elle suffit, mais c'est déconseillé."
+    },
+    explication: "Tu dois dix sacs de blé. Tu préfères garder ton blé et donner son prix, la قِيمَة (qîma). Khalīl ferme la porte : cela ne suffit pas. Mais c'est l'un des endroits où il est le plus critiqué, et d'abord par lui-même : dans un autre livre, le Tawḍīḥ, il écrit que l'avis répandu y voit une chose déconseillée, non interdite. Pourquoi déconseillée ? Ibn Rushd donne deux raisons. Garder son blé contre de l'argent, c'est comme racheter sa propre aumône. Et l'on risque de donner moins que ce que l'on doit. Al-Dardīr fait un tri. De l'argent pour une récolte ou du bétail : accepté, à regret. Des vêtements ou de la nourriture pour de l'argent, du blé pour des moutons : refusé.",
+    aqwal: [
+      { auteur: "Khalīl, Ibn al-Ḥājib et Ibn Bashīr (par al-Dasūqī)", avis: "Donner la valeur ne suffit pas.", statut: "qawl" },
+      { auteur: "At-Tawḍīḥ ; Ibn ʿAbd as-Salām (par al-Dasūqī)", avis: "C'est déconseillé, et non interdit.", statut: "mashhur" },
+      { auteur: "Al-Misnāwī (par al-Dasūqī)", avis: "Cet avis est le plus fort ; Ibn Rushd dit que l'avis selon lequel cela suffit est « le plus clair ».", statut: "rajih" },
+      { auteur: "Al-Dardīr", avis: "L'argent donné pour une récolte ou du bétail suffit, mais c'est déconseillé ; des objets ne suffisent pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour l'argent donné à la place d'une récolte ou du bétail : cela suffit, mais c'est déconseillé (al-Dardīr). Al-Dasūqī étend cela à la valeur en général : « الْمَشْهُورُ فِي إعْطَاءِ الْقِيمَةِ أَنَّهُ مَكْرُوهٌ لَا مُحَرَّمٌ » (at-Tawḍīḥ).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Misnāwī n'a trouvé chez personne d'autre le tri d'al-Dardīr. Pour lui, l'école n'a que deux positions : la valeur suffit toujours, ou elle ne suffit jamais.",
+      "Pour des objets donnés à la place de l'or ou de l'argent, la fiche 23 cite Ibn ʿArafa : selon l'avis répandu, cela ne suffit pas."
+    ],
+    exemple: "Mourad récolte assez pour devoir dix sacs de blé. Il les vend et donne le prix aux pauvres : ce n'est pas conseillé, mais il est quitte. Son frère donne des couvertures d'une valeur égale : pour al-Dardīr, il doit encore son blé.",
+    erreurs_frequentes: [
+      "Citer la phrase de Khalīl comme si toute l'école la suivait.",
+      "Estimer la valeur à la baisse et priver les pauvres d'une partie de leur droit.",
+      "Croire que ce que l'on donne à la place n'a aucune importance."
+    ],
+    termes: [
+      { ar: "قِيمَة", translit: "qîma", def: "Valeur d'une chose, payée en argent." },
+      { ar: "كَرَاهَة", translit: "karâha", def: "Fait d'être déconseillé ; elle a des degrés selon la force de la demande." }
+    ],
+    quiz: [
+      { q: "Tu dois du blé, et tu donnes de l'argent. Que dit al-Dardīr ?", choix: ["C'est obligatoire", "C'est recommandé", "Cela ne suffit pas", "Cela suffit, mais c'est déconseillé"], bonne: 3, explication: "« أَنْ أَخْرَجَ الْعَيْنَ عَنْ الْحَرْثِ وَالْمَاشِيَةِ يُجْزِئُ مَعَ الْكَرَاهَةِ » (al-Dardīr)." },
+      { q: "Quelle crainte Ibn Rushd a-t-il quand on donne la valeur ?", choix: ["Que le blé pourrisse", "Que le pauvre dépense trop vite", "Que l'on donne moins que ce qui est dû", "Que le prix monte"], bonne: 2, explication: "« وَلِئَلَّا تَكُونَ الْقِيمَةُ أَقَلَّ مِمَّا عَلَيْهِ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "Que dit Khalīl lui-même dans un autre livre, le Tawḍīḥ ?", choix: ["C'est la meilleure façon de donner", "L'avis répandu : c'est déconseillé, pas interdit", "C'est toujours interdit", "Il n'en parle pas"], bonne: 1, explication: "« الْمَشْهُورُ فِي إعْطَاءِ الْقِيمَةِ أَنَّهُ مَكْرُوهٌ لَا مُحَرَّمٌ » (at-Tawḍīḥ, par al-Dasūqī)." },
+      { q: "Mise en situation : un éleveur doit une brebis. Il donne des vêtements neufs à la place. Que lui dit al-Dardīr ?", choix: ["Il est quitte", "Il est quitte si les vêtements sont chers", "Il doit encore sa brebis", "Il doit deux brebis"], bonne: 2, explication: "« وَأَمَّا إخْرَاجُ الْعَرْضِ عَنْهُمَا أَوْ عَنْ الْعَيْنِ لَمْ يُجْزِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "356, 359" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr, al-Dasūqī et les témoins.",
+      "Al-Ḥaṭṭāb parle de la valeur à la page 356, pour des objets donnés à la place de l'or et de l'argent (fiche 23).",
+      "Texte : al-Dardīr (21604/501) est vocalisé « لَمْ يَجُزْ », « n'est pas permis », pour les objets ; lire « لَمْ يُجْزِ », « ne suffit pas », puisqu'il compte les cas qui suffisent (n° 1800).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 502 (Shamela 21604, page 501) ; témoins : al-Kharashī et al-ʿAdawī (91/578) ; al-Mawwāq (21611/952–953) ; ʿUlaysh (21614/619)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-37",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 37,
+    titre: "Mais si l'on y a été forcé, on est quitte",
+    titre_ar: "لَا إنْ أُكْرِهَ",
+    objectif: "Savoir si une zakât prise de force compte.",
+    matn: "لَا إنْ أُكْرِهَ",
+    regle_pratique: "Règle liée aux gouvernants qui prélevaient la zakât. Si un pouvoir injuste te la prend de force, ou t'oblige à en donner la valeur, tu es quitte.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Les hommes du gouverneur sont à ta porte. Tu sais qu'il détourne la zakât, mais tu n'as pas le choix. Devras-tu la payer une seconde fois ? Non : l'avis répandu te déclare quitte. La contrainte n'a pas besoin d'être violente. Craindre que le chef te fasse jurer, par exemple, en est déjà une, dit al-Kharashī. Reste une question. Et si cet homme n'a même pas fait semblant de prendre la zakât pour les pauvres, s'il la prend pour lui ? At-Tawḍīḥ hésite. Al-Dasūqī tranche : tu es quitte même dans ce cas, à une condition, qu'il l'ait prise en disant que c'était la zakât. Ce qui est pris à un autre titre, comme un simple vol, ne compte pas.",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "S'il l'y oblige, cela compte.", statut: "mashhur" },
+      { auteur: "At-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "Oui, s'il l'a prise pour la distribuer ; non, si l'on sait qu'il l'a prise pour lui.", statut: "qawl" },
+      { auteur: "Al-Burzulī (par al-Dasūqī)", avis: "Cela compte même s'il l'a prise pour lui ; c'est l'avis répandu et suivi dans la pratique.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : « فَتُجْزِي » (al-Dardīr), « وَلَوْ أَخَذَهَا الْجَائِرُ لِنَفْسِهِ » (al-Dasūqī) : même si l'injuste l'a prise pour lui.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb remarque que, chez Abū al-Ḥasan, le désaccord semble porter aussi sur le cas où le gouvernant a pris la zakât et l'a dépensée pour lui."
+    ],
+    divergences: [
+      "Pour la valeur : Ibn Rushd dit qu'il n'y a pas de mal si l'autorité oblige à payer de cette façon (al-Mawwāq)."
+    ],
+    exemple: "Autrefois, des soldats arrivent dans une ferme et emportent deux vaches « pour la zakât ». Le fermier sait qu'elles finiront dans les étables du gouverneur. Il n'a rien pu faire : il est quitte. Un mois plus tard, d'autres soldats lui prennent un cheval sans parler de zakât. Cette perte-là ne remplace aucune zakât.",
+    erreurs_frequentes: [
+      "Croire que tout ce que l'on se fait prendre de force compte comme zakât.",
+      "Se dire forcé quand on pouvait facilement refuser."
+    ],
+    termes: [
+      { ar: "جَائِر", translit: "jâ'ir", def: "Injuste ; ici, un gouvernant qui détourne la zakât ou en prend trop." },
+      { ar: "إِجْزَاء", translit: "ijzâ'", def: "Fait qu'un acte suffit et acquitte de l'obligation, même s'il n'est pas la manière demandée." }
+    ],
+    quiz: [
+      { q: "Un pouvoir injuste te prend ta zakât de force. Que dit l'avis répandu ?", choix: ["Tu dois jeûner", "Tu es quitte", "Tu dois la donner de nouveau", "Tu dois en redonner la moitié"], bonne: 1, explication: "« فَإِنْ أَجْبَرَهُ أَجْزَأَ عَلَى الْمَشْهُورِ » (Ibn al-Ḥājib, par al-Ḥaṭṭāb)." },
+      { q: "À quelle condition est-ce vrai, selon al-Dasūqī ?", choix: ["Qu'il l'ait prise en tant que zakât", "Qu'il la rende un jour", "Qu'il ait donné un reçu", "Qu'il soit connu pour sa bonté"], bonne: 0, explication: "« وَهَذَا كُلُّهُ إذَا أَخَذَهَا بِاسْمِ الزَّكَاةِ وَإِلَّا فَلَا تُجْزِي » (al-Dasūqī)." },
+      { q: "Tu crains que le chef te fasse jurer. Est-ce une contrainte, selon al-Kharashī ?", choix: ["Oui, mais seulement la nuit", "Oui", "Non, il faut la prison", "Non, il faut des coups"], bonne: 1, explication: "« كَخَوْفِ أَنْ يُحَلِّفَهُ الْإِمَامُ عَلَيْهَا » (al-Kharashī)." },
+      { q: "Mise en situation : autrefois, des brigands volent dix moutons à un berger, sans dire un mot de zakât. Il en devait un. Que doit-il ?", choix: ["Sa zakât, si le troupeau restant est encore assez grand", "Rien, puisqu'on lui en a pris dix", "Rien pendant dix ans", "Dix moutons"], bonne: 0, explication: "« وَهَذَا كُلُّهُ إذَا أَخَذَهَا بِاسْمِ الزَّكَاةِ وَإِلَّا فَلَا تُجْزِي » (al-Dasūqī) : ce qui est pris à un autre titre ne la remplace pas." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "360" },
+    alertes: [
+      "Les textes parlent des gouvernants de leur temps, qui prélevaient la zakât. Ils ne disent rien des États ni des impôts d'aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 502 (Shamela 21604, page 501) ; témoins : al-Kharashī (91/578) ; al-Mawwāq (21611/953) ; ʿUlaysh (21614/619)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-37b",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 37,
+    titre: "De même si on l'a envoyée au loin à des gens aussi pauvres",
+    titre_ar: "أَوْ نُقِلَتْ لِمِثْلِهِمْ",
+    objectif: "Savoir ce que vaut une zakât envoyée au loin à des gens aussi pauvres.",
+    matn: "أَوْ نُقِلَتْ لِمِثْلِهِمْ",
+    regle_pratique: "N'envoie pas ta zakât au loin quand les gens d'ici sont aussi pauvres que ceux de là-bas : ce n'est pas permis. Mais si tu l'as fait, tu es quitte.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Aucune conséquence : on est quitte, mais on n'aurait pas dû l'envoyer."
+    },
+    explication: "Deux villes, la même misère. Rien ne justifie le voyage : les pauvres d'ici passent d'abord. Pourtant, celui qui a envoyé sa zakât là-bas ne paie pas deux fois. Elle est arrivée chez des gens qui y avaient droit autant que les autres. Il y a donc une différence entre « ce n'est pas permis » et « cela ne compte pas ». Tu peux avoir mal choisi, et être quitte. Voici les trois cas, pour un envoi au loin. Vers des gens plus pauvres : c'est bien (31b). Vers des gens aussi pauvres : ce n'est pas permis, mais cela compte. Vers des gens moins pauvres : ce n'est pas permis, et les savants divergent sur le reste (34).",
+    aqwal: [
+      { auteur: "Al-Dardīr", avis: "Cela compte, même si ce n'est pas permis.", statut: "non_precise" },
+      { auteur: "Al-Mawwāq", avis: "À plus forte raison, puisque, d'après Ibn Rushd, envoyer à des gens moins pauvres compte déjà.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَتُجْزِي وَإِنْ كَانَ لَا يَجُوزُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Dans la ville de Sofiane comme dans celle de ses parents, à l'autre bout du pays, des familles vivent dans la même gêne. Il envoie ses 500 euros là-bas. Il aurait dû les donner autour de lui. Il ne les doit pas une seconde fois.",
+    erreurs_frequentes: [
+      "Croire que tout ce qui est interdit est aussi annulé.",
+      "Croire que, puisque cela compte, on peut le faire chaque année."
+    ],
+    termes: [
+      { ar: "مَسَافَةُ الْقَصْرِ", translit: "masâfatou l-qasr", def: "Distance à partir de laquelle un voyageur peut raccourcir sa prière." },
+      { ar: "إِجْزَاء", translit: "ijzâ'", def: "Fait qu'un acte suffit et acquitte de l'obligation, même s'il n'est pas la manière demandée." }
+    ],
+    quiz: [
+      { q: "On envoie sa zakât au loin, à des gens aussi pauvres que ceux d'ici. Que dit al-Dardīr ?", choix: ["C'est obligatoire", "Cela ne compte pas", "Cela compte, mais ce n'est pas permis", "C'est recommandé"], bonne: 2, explication: "« فَتُجْزِي وَإِنْ كَانَ لَا يَجُوزُ » (al-Dardīr)." },
+      { q: "De quelle distance parle-t-on ?", choix: ["Celle où l'on raccourcit la prière, ou plus", "Le village voisin", "Toute distance, même un pas", "La rue d'à côté"], bonne: 0, explication: "« وَبَيْنَهُمَا مَسَافَةُ قَصْرٍ فَتُجْزِئُ وَإِنْ حَرُمَ » (ʿUlaysh)." },
+      { q: "Quel envoi au loin est approuvé ?", choix: ["Vers des gens aussi pauvres", "Aucun, jamais", "Vers des gens plus pauvres", "Vers des gens moins pauvres"], bonne: 2, explication: "« فَيُنْدَبُ نَقْلُ أَكْثَرِهَا لَهُمْ » (al-Dasūqī, fiche 31b)." },
+      { q: "Mise en situation : Dounia a envoyé sa zakât dans une région lointaine, aussi pauvre que la sienne. Elle s'inquiète. Que lui dit-on ?", choix: ["Elle doit tout redonner", "Elle a fait le meilleur choix", "Elle doit redonner la moitié", "Elle est quitte ; la prochaine fois, qu'elle donne sur place"], bonne: 3, explication: "« وَبَيْنَهُمَا مَسَافَةُ قَصْرٍ فَتُجْزِئُ وَإِنْ حَرُمَ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "359-360" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr, al-Dasūqī et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 502 (Shamela 21604, page 501) ; témoins : al-Kharashī (91/577–578) ; al-Mawwāq (21611/953) ; ʿUlaysh (21614/619)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-38",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 38,
+    titre: "Ou si on l'a donnée jusqu'à un mois en avance, pour l'argent et le bétail",
+    titre_ar: "أَوْ قُدِّمَتْ بِكَشَهْرٍ فِي عَيْنٍ وَمَاشِيَةٍ",
+    objectif: "Savoir de combien on peut avancer sa zakât.",
+    matn: "أَوْ قُدِّمَتْ بِكَشَهْرٍ فِي عَيْنٍ وَمَاشِيَةٍ",
+    regle_pratique: "Tu peux donner la zakât de ton argent ou de ton bétail jusqu'à un mois avant la fin de l'année : elle compte, mais il vaut mieux attendre. Donnée plus d'un mois en avance, elle ne compte pas.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Donnée plus d'un mois avant la fin de l'année, la zakât ne compte pas (al-Dardīr)."
+    },
+    explication: "Ton année finit dans trois semaines, et ton voisin a froid maintenant. Peux-tu donner tout de suite ? Oui. Ashhab était sévère : pour lui, donner avant l'heure, c'est prier avant l'heure, et l'on recommence. Ibn Rushd répond que l'année est un délai accordé à celui qui paie, pour le mettre à l'aise ; elle n'est pas comme l'heure de la prière. Reste à savoir ce que veut dire « un peu en avance ». Un jour ? Dix ? Deux mois ? Al-Ḥaṭṭāb passe en revue toutes les réponses. Celle d'Ibn al-Qāsim l'a emporté : un mois. On ne le fait pas pour le plaisir. Cela reste déconseillé, mais un besoin pressant chez les pauvres peut le rendre utile.",
+    aqwal: [
+      { auteur: "Al-Mudawwana (par al-Ḥaṭṭāb)", avis: "Donnée un peu avant la fin de l'année, elle compte ; bien avant, elle ne compte pas.", statut: "mashhur" },
+      { auteur: "Ibn al-Qāsim, transmis par ʿĪsā (par al-Ḥaṭṭāb)", avis: "« Un peu » veut dire un mois environ.", statut: "mashhur" },
+      { auteur: "Ashhab ; Mālik, transmis par lui (par al-Ḥaṭṭāb)", avis: "Elle ne compte pas avant l'heure, comme la prière.", statut: "qawl" },
+      { auteur: "Ibn al-Mawwāz (par al-Ḥaṭṭāb)", avis: "Un jour, deux jours, à peu près.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Dix jours environ.", statut: "qawl" },
+      { auteur: "Mālik, transmis par Ziyād (par al-Ḥaṭṭāb)", avis: "Deux mois ou moins.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « إذْ لَا تُجْزِي فِي أَكْثَرَ مِنْ شَهْرٍ عَلَى الْمُعْتَمَدِ » (al-Dardīr) : jusqu'à un mois, pas davantage, et c'est déconseillé.",
+    tarjih_hattab: "Al-Ḥaṭṭāb semble retenir la limite d'un mois : il rapporte que l'auteur du Ṭirāz penche pour elle, et ajoute « وَهُوَ الظَّاهِرُ ».",
+    tanbihat: [
+      "Pour le bétail, cela vaut là où aucun collecteur ne passe. S'il en passe un, on l'attend.",
+      "L'auteur du Ṭirāz explique la limite : quand il reste trente jours, on est déjà entré dans le mois de sa zakât, et les pauvres peuvent avoir un besoin pressant.",
+      "Pour aucun savant de l'école, à la connaissance d'al-Ḥaṭṭāb, une zakât donnée longtemps à l'avance ne compte."
+    ],
+    divergences: [
+      "Khalīl écrit « un mois environ ». Al-Dardīr corrige : un mois, pas plus. ʿUlaysh comprend la phrase de la même façon.",
+      "Si le collecteur passe et qu'on lui remet la zakât un mois avant, elle compte (aṭ-Ṭirāz, par al-Dasūqī)."
+    ],
+    exemple: "L'année d'Amine finit le 30 du mois de chaʿbân. Il doit 100 euros sur ses 4 000 euros. Le 10, un voisin perd son logement. Amine lui donne les 100 euros : il a vingt jours d'avance, sa zakât compte. Son cousin, lui, donne la sienne quatre mois avant : il devra la donner de nouveau.",
+    erreurs_frequentes: [
+      "Donner sa zakât très longtemps à l'avance et se croire quitte.",
+      "Avancer la zakât d'une récolte : ce cas est différent (fiche 33).",
+      "Prendre l'habitude de donner en avance sans raison."
+    ],
+    termes: [
+      { ar: "تَعْجِيل", translit: "taʿjîl", def: "Fait d'avancer un acte ; ici, donner sa zakât avant la fin de l'année." },
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." },
+      { ar: "سَاعٍ", translit: "sâʿin", def: "Le collecteur : l'agent envoyé pour recueillir la zakât du bétail." }
+    ],
+    quiz: [
+      { q: "De combien peut-on avancer la zakât de son argent, selon l'avis retenu ?", choix: ["Un mois au plus", "Un an", "Six mois", "Pas même un jour"], bonne: 0, explication: "« إذْ لَا تُجْزِي فِي أَكْثَرَ مِنْ شَهْرٍ عَلَى الْمُعْتَمَدِ » (al-Dardīr)." },
+      { q: "À quoi Ashhab compare-t-il la zakât donnée avant l'heure ?", choix: ["À un voyage", "À une prière faite avant l'heure", "À un cadeau", "À un prêt"], bonne: 1, explication: "« لَا تُجْزِئُ قَبْلَ مَحِلِّهَا كَالصَّلَاةِ » (Ashhab, par al-Ḥaṭṭāb)." },
+      { q: "Que répond Ibn Rushd à cette comparaison ?", choix: ["Ashhab n'a jamais dit cela", "La prière aussi peut être avancée", "La zakât n'est pas obligatoire", "L'année est un délai accordé, pas une heure de prière"], bonne: 3, explication: "« لِأَنَّ الْحَوْلَ تَوْسِعَةٌ فَلَيْسَ كَالصَّلَاةِ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "Donner quinze jours en avance, est-ce conseillé ?", choix: ["Oui, c'est recommandé", "Oui, c'est obligatoire", "Non, c'est accepté mais déconseillé", "Non, et cela ne compte pas"], bonne: 2, explication: "« فَتُجْزِئُ مَعَ كَرَاهَةِ التَّقْدِيمِ » (al-Dardīr)." },
+      { q: "Mise en situation : Yasmina doit donner sa zakât au 1er ramadan. Elle la donne trois mois avant. Que fait-elle au 1er ramadan ?", choix: ["Elle en donne la moitié", "Elle la donne de nouveau", "Rien, elle est quitte", "Elle attend l'année suivante"], bonne: 1, explication: "« إذْ لَا تُجْزِي فِي أَكْثَرَ مِنْ شَهْرٍ عَلَى الْمُعْتَمَدِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "360-362" },
+    alertes: [
+      "Le « ص » de Mawāhib ne contient pas « un mois » (n° 1770). Al-Ḥaṭṭāb regrette que Khalīl n'ait pas précisé la durée ; il ne connaissait pas de copie qui la donne.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 502 (Shamela 21604, page 501) ; témoins : al-Kharashī et al-ʿAdawī (91/578–579) ; al-Mawwāq (21611/953–955) ; ʿUlaysh (21614/619–620)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-306 */
 ]);

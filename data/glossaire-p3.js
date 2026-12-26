@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.94
+/* Données — Glossaire, partie 3 — v2.95
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -258,7 +258,8 @@
    v2.91 : 2 termes de l’unité 302 (zak-01-07-15b à -17b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.92 : 2 termes de l’unité 303 (zak-01-07-18 à -21b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.93 : 3 termes de l’unité 304 (zak-01-07-22 à -29) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.94 : 2 termes de l’unité 305 (zak-01-07-30 à -33) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.94 : 2 termes de l’unité 305 (zak-01-07-30 à -33) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.95 : 2 termes de l’unité 306 (zak-01-07-34 à -38) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1367,6 +1368,9 @@ App.data.ajouterTermes([
   { ar: "سَبْك", translit: "sabk", def: "Fonte : faire fondre un métal pour lui donner une autre forme." },
   /* Unité 305 */
   { ar: "مَسَافَةُ الْقَصْرِ", translit: "masâfatou l-qasr", def: "Distance à partir de laquelle un voyageur peut raccourcir sa prière." },
-  { ar: "مُسْتَحِقّ", translit: "moustahiqq", def: "Ici, celui qui a droit à la zakât." }
+  { ar: "مُسْتَحِقّ", translit: "moustahiqq", def: "Ici, celui qui a droit à la zakât." },
+  /* Unité 306 */
+  { ar: "جَائِر", translit: "jâ'ir", def: "Injuste ; ici, un gouvernant qui détourne la zakât ou en prend trop." },
+  { ar: "تَعْجِيل", translit: "taʿjîl", def: "Fait d'avancer un acte ; ici, donner sa zakât avant la fin de l'année." }
 /* FIN-GLOSSAIRE */
 ]);

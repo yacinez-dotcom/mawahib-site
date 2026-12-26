@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.19 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.20 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -61,7 +61,8 @@
           p. 342–364, Shamela 569/892–914 ; 41 annoncés en v1.7) et 27 segments sans « ص », d'après al-Dardīr (t. 1, p. 492–504, Shamela
           21604/491–503), contrôlés sur al-Kharashī (91/566–582), al-Mawwāq (21611/929–959), ʿUlaysh (21614/605–623) et le
           Mukhtaṣar seul (11355/87–88) (unité 298, n° 1757 à 1772).
-   v1.19 : titre de zak-01-07-12c précisé, « selon Khalīl » : l'avis jugé le plus fort est différent (unité 301). */
+   v1.19 : titre de zak-01-07-12c précisé, « selon Khalīl » : l'avis jugé le plus fort est différent (unité 301).
+   v1.20 : titre de zak-01-07-34 précisé, « selon Khalīl » : d'autres savants de l'école disent qu'elle compte (unité 306). */
 App.data.completerPlan({
   kutub: [
     {
@@ -764,7 +765,7 @@ App.data.completerPlan({
                 { id: "zak-01-07-32", titre: "De même quand il n'y a sur place personne à qui la donner", titre_ar: "كَعَدَمِ مُسْتَحِقٍّ" }, /* t. 2, p. 358 */
                 { id: "zak-01-07-32b", titre: "On l'envoie en avance, pour qu'elle arrive au bout de l'année", titre_ar: "وَقُدِّمَ لِيَصِلَ عِنْدَ الْحَوْلِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 501 ; al-Dardīr : « الْحُلُولِ » (n° 1768) */
                 { id: "zak-01-07-33", titre: "Donner trop tôt pour une récolte, une dette ou une marchandise : il faut recommencer", titre_ar: "وَإِنْ قَدَّمَ مُعَشَّرًا أَوْ دَيْنًا أَوْ عَرْضًا قَبْلَ قَبْضِهِ" }, /* t. 2, p. 358 ; « ص » : « قَبْلَ الْقَبْضِ إلَخْ » (n° 1768) */
-                { id: "zak-01-07-34", titre: "L'envoyer au loin à des gens moins pauvres : il faut recommencer", titre_ar: "أَوْ نُقِلَتْ لِدُونِهِمْ" }, /* t. 2, p. 359 */
+                { id: "zak-01-07-34", titre: "L'envoyer au loin à des gens moins pauvres : selon Khalīl, il faut recommencer", titre_ar: "أَوْ نُقِلَتْ لِدُونِهِمْ" }, /* t. 2, p. 359 */
                 { id: "zak-01-07-35", titre: "La donner par erreur à quelqu'un qui n'y a pas droit, sans pouvoir la reprendre : il faut recommencer, sauf pour l'autorité", titre_ar: "أَوْ دُفِعَتْ بِاجْتِهَادٍ لِغَيْرِ مُسْتَحِقٍّ وَتَعَذَّرَ رَدُّهَا إلَّا الْإِمَامَ" }, /* t. 2, p. 359 ; « ص » : début seulement (n° 1769) */
                 { id: "zak-01-07-36", titre: "La remettre de son plein gré à un pouvoir qui la détourne : il faut recommencer", titre_ar: "أَوْ طَاعَ بِدَفْعِهَا لِجَائِرٍ فِي صَرْفِهَا" }, /* t. 2, p. 359 (n° 1769) */
                 { id: "zak-01-07-36b", titre: "Donner une valeur à la place de ce qui est dû : selon Khalīl, cela ne suffit pas", titre_ar: "أَوْ بِقِيمَةٍ لَمْ تُجْزِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 502 ; al-Dardīr distingue les cas (n° 1769) */
