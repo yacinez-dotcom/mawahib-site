@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.114
+/* Données — Glossaire, partie 3 — v2.115
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -278,7 +278,8 @@
    v2.111 : 1 terme de l’unité 324 (saw-01-03-07) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.112 : 1 terme de l’unité 326 (saw-01-03-18) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.113 : 3 termes de l’unité 328 (saw-01-04-07 et -08) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.114 : 1 terme de l’unité 329 (saw-01-04-15) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.114 : 1 terme de l’unité 329 (saw-01-04-15) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.115 : 1 terme de l’unité 331 (saw-01-05-08) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1457,6 +1458,8 @@ App.data.ajouterTermes([
   { ar: "تَأْوِيلٌ قَرِيب", translit: "ta'wîl qarîb", def: "Excuse « proche » : on s'est cru autorisé à rompre son jeûne, en s'appuyant sur un fait réel. Elle dispense d'expier." },
   { ar: "جَهْل", translit: "jahl", def: "Ignorance : ici, ne pas savoir qu'une chose est interdite pendant le jeûne." },
   /* Unité 329 */
-  { ar: "تَخْيِير", translit: "takhyîr", def: "Libre choix entre plusieurs façons de faire, sans ordre à respecter." }
+  { ar: "تَخْيِير", translit: "takhyîr", def: "Libre choix entre plusieurs façons de faire, sans ordre à respecter." },
+  /* Unité 331 */
+  { ar: "تَأْوِيلٌ بَعِيد", translit: "ta'wîl baʿîd", def: "Excuse « éloignée » : on s'est cru autorisé à rompre son jeûne, sans s'appuyer sur un fait réel. Elle ne dispense pas d'expier." }
 /* FIN-GLOSSAIRE */
 ]);
