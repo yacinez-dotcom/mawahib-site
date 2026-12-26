@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 3 — v1.2
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 3 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-03 (ce qui rend le jeûne valable : le mois, l'intention, et ce dont on s'abstient).
@@ -8,7 +8,9 @@
    v1.1 : unité 324 — saw-01-03-06 à -10b, une intention pour plusieurs jours, ce qui la coupe, les règles (Mawāhib, t. 2,
           p. 419–422 ; al-Dardīr / al-Dasūqī, t. 1, p. 521–522) (2026-12-26) ; n° 1872.
    v1.2 : unité 325 — saw-01-03-11 à -14c, la raison, la perte de connaissance, ce dont on s'abstient (Mawāhib, t. 2,
-          p. 422–424 ; al-Dardīr / al-Dasūqī, t. 1, p. 522–523) (2026-12-26) ; n° 1873 et 1874. */
+          p. 422–424 ; al-Dardīr / al-Dasūqī, t. 1, p. 522–523) (2026-12-26) ; n° 1873 et 1874.
+   v1.3 : unité 326 — saw-01-03-15 à -20, ce qui entre dans le corps, et la synthèse saw-01-03-syn (Mawāhib, t. 2,
+          p. 424–427 ; al-Dardīr / al-Dasūqī, t. 1, p. 523–525) (2026-12-26) ; n° 1875 et 1876. Fin de la partie saw-01-03. */
 App.data.ajouterFiches([
   /* Unité 323 — saw-01-03-01 à -05 : ne pas savoir quel mois on est, l’intention de jeûner */
   {
@@ -892,6 +894,363 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 523 (Shamela 21604, page 522) ; témoins : al-Kharashī et al-ʿAdawī (91/602) ; al-Mawwāq (21611/1010–1011) ; ʿUlaysh (21614/653)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-325 */
+  /* Unité 326 — saw-01-03-15 à -20 et synthèse : ce qui entre dans le corps */
+  {
+    id: "saw-01-03-15",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 15,
+    titre: "Rien ne doit atteindre l'estomac, nourriture ou autre chose",
+    titre_ar: "وَإِيصَالِ مُتَحَلِّلٍ أَوْ غَيْرِهِ عَلَى الْمُخْتَارِ لِمَعِدَةٍ",
+    objectif: "Savoir que rien ne doit atteindre l'estomac.",
+    matn: "وَإِيصَالِ مُتَحَلِّلٍ أَوْ غَيْرِهِ عَلَى الْمُخْتَارِ لِمَعِدَةٍ",
+    regle_pratique: "Quand tu jeûnes, n'avale rien : ni nourriture, ni boisson, ni même un objet comme une pièce ou un caillou. Les petits restes coincés entre les dents ne cassent pas le jeûne.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "On rattrape le jour, même si c'était par distraction. Si l'on a avalé exprès, il y a aussi une expiation."
+    },
+    explication: "Boire et manger cassent le jeûne : personne n'en doute. Mais une pièce de monnaie ? Elle ne nourrit pas. Ibn al-Qāsim en tirait une règle souple. Al-Lakhmī n'était pas d'accord : un caillou occupe l'estomac, la مَعِدَة (maʿida), et trompe un peu la faim. Khalīl le suit. Tout ce qui arrive là par la bouche compte donc. Une seule exception : ce qui restait entre les dents. On a mis cette nourriture dans sa bouche la nuit, à une heure où c'était permis. Si un fragment descend dans la journée, le jeûne tient.",
+    aqwal: [
+      { auteur: "Ibn al-Mājishūn ; choisi par al-Lakhmī, et préféré par Ibn Yūnus (par al-Ḥaṭṭāb)", avis: "Un caillou ou une pièce compte comme de la nourriture : rattrapage si c'est par distraction, expiation en plus si c'est exprès.", statut: "rajih" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Rien, sauf si c'est exprès : dans ce cas, on rattrape.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « كَدِرْهَمٍ مِنْ مَنْفَذٍ عَالٍ », une pièce, par exemple, quand elle arrive par le haut du corps (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un reste coincé entre les dents, avalé exprès : Ibn al-Mājishūn ne demande rien. Ibn Rushd trouve cela difficile à admettre."
+    ],
+    divergences: [
+      "Al-Dardīr et ʿUlaysh suivent pourtant la règle souple : même avalé exprès, ce reste ne casse pas le jeûne.",
+      "Un remède posé sur une plaie profonde du ventre ne casse pas le jeûne : il n'arrive pas là où vont la nourriture et la boisson (Ibn al-Qāsim, par al-Mawwāq)."
+    ],
+    exemple: "Vers dix heures, Alassane sent sous sa langue un grain de riz de la nuit. Avant qu'il y pense, le grain est avalé. Il continue de jeûner. Son petit frère, lui, a avalé une bille en jouant. Il ne jeûne pas, il est trop jeune ; mais on appelle tout de suite le médecin.",
+    erreurs_frequentes: [
+      "Croire que seul ce qui nourrit casse le jeûne.",
+      "Se tourmenter pour un reste minuscule entre deux dents."
+    ],
+    termes: [
+      { ar: "مَعِدَة", translit: "maʿida", def: "Estomac." }
+    ],
+    quiz: [
+      { q: "Tu avales une pièce de monnaie par distraction, en ramadan. Que dois-tu, selon l'avis que suit Khalīl ?", choix: ["Rien, elle ne nourrit pas", "Rattraper ce jour", "Expier", "Jeûner deux mois"], bonne: 1, explication: "« فَعَلَيْهِ فِي السَّهْوِ الْقَضَاءُ » (Ibn al-Mājishūn, par al-Dasūqī)." },
+      { q: "Un reste de la nuit, coincé entre tes dents, descend dans ta gorge à neuf heures. Ton jeûne est-il cassé ?", choix: ["Oui, tu rattrapes", "Oui, tu expies", "Oui, sauf si c'est du riz", "Non"], bonne: 3, explication: "« لَمْ يَجِبْ عَلَيْهِ قَضَاءٌ » (al-Ḥaṭṭāb) : on ne rattrape pas." },
+      { q: "Mise en situation : Dorine se dit qu'un caillou n'est pas de la nourriture, et en avale un exprès pour tenir. Que dit l'avis suivi par Khalīl ?", choix: ["Son jeûne est cassé", "C'est seulement déconseillé", "Son jeûne tient", "C'est une bonne idée"], bonne: 0, explication: "« أَنَّ لِلْحَصَاةِ وَالدِّرْهَمِ حُكْمَ الطَّعَامِ » (Ibn al-Mājishūn, par al-Dasūqī) : cela compte comme de la nourriture." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "424" },
+    alertes: [
+      "Texte : « لِمَعِدَتِهِ » dans Mawāhib, « لِمَعِدَةٍ » ailleurs ; même sens (n° 1834).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 523–524 (Shamela 21604, pages 522–523) ; témoins : al-Kharashī et al-ʿAdawī (91/603) ; al-Mawwāq (21611/1011) ; ʿUlaysh (21614/653)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-16",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 16,
+    titre: "Même par un lavement liquide",
+    titre_ar: "بِحُقْنَةٍ بِمَائِعٍ",
+    objectif: "Savoir si un lavement casse le jeûne.",
+    matn: "بِحُقْنَةٍ بِمَائِعٍ",
+    regle_pratique: "Un lavement liquide casse le jeûne : fais-le la nuit si tu le peux. Si tu en as vraiment besoin dans la journée, soigne-toi, et rattrape ce jour. Un remède solide ne casse pas le jeûne.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "On rattrape le jour, sans expier."
+    },
+    explication: "Le حُقْنَة (houqna), le lavement, est un remède liquide que l'on introduit par le bas. Il ne passe pas par la bouche. Casse-t-il quand même le jeûne ? L'avis répandu dit oui. Sanad, cité par al-Kharashī, explique pourquoi : une fois dans les intestins, le corps peut en tirer profit, un peu comme de la nourriture. Al-Lakhmī pensait le contraire, et trouvait son avis meilleur. Et les remèdes solides ? Là, tous s'accordent : ils ne cassent rien, même enduits d'huile. Que faire quand on est malade ? Ne pas attendre par scrupule. Pour celui qui en a vraiment besoin, le lavement n'est pas interdit, dit al-Ḥaṭṭāb.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Dasūqī et al-Kharashī)", avis: "Un lavement liquide oblige à rattraper.", statut: "mashhur" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Il vaut mieux dire qu'il ne casse pas le jeûne : il n'atteint pas l'estomac.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Dasūqī)", avis: "Rattraper est seulement recommandé.", statut: "qawl" },
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "C'est déconseillé au jeûneur. Si le liquide arrive à l'intérieur, il rattrape sans expier. Avec un remède solide, il ne doit rien.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : un lavement liquide casse le jeûne ; « وَاحْتُرِزَ بِالْمَائِعِ عَنْ الْحُقْنَةِ بِالْجَامِدِ فَلَا قَضَاءَ », un remède solide, non (al-Dardīr).",
+    tarjih_hattab: "Celui qui en a vraiment besoin peut le faire : ce n'est pas interdit pour lui. Et même fait exprès, il n'entraîne pas d'expiation.",
+    tanbihat: [
+      "Abū l-Ḥasan distingue trois cas : on sait que le liquide arrivera à l'intérieur, c'est interdit ; on sait que non, c'est permis ; on l'ignore, c'est déconseillé."
+    ],
+    divergences: [],
+    exemple: "Le médecin de Coralie lui prescrit un lavement. « Est-ce que cela peut attendre ce soir ? » demande-t-elle. « Oui. » Elle le fait après le coucher du soleil, et n'a rien à rattraper. Une autre fois, c'est urgent : elle le fait à midi, et note un jour à rattraper.",
+    erreurs_frequentes: [
+      "Refuser un soin nécessaire pour ne pas perdre sa journée.",
+      "Croire que l'on doit expier."
+    ],
+    termes: [
+      { ar: "حُقْنَة", translit: "houqna", def: "Lavement : remède introduit par l'anus." }
+    ],
+    quiz: [
+      { q: "Un lavement liquide, en plein jour de ramadan : que doit-on, selon l'avis répandu ?", choix: ["Expier seulement", "Rien", "Rattraper et expier", "Rattraper ce jour"], bonne: 3, explication: "« فَلْيَقْضِ وَلَا يُكَفِّرْ » (la Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Et un remède solide, introduit de la même façon ?", choix: ["Rien", "Expier", "Rattraper", "Rattraper deux jours"], bonne: 0, explication: "« وَأَمَّا غَيْرُ الْمَائِعَاتِ فَلَا خِلَافَ فِيهَا » (al-Ḥaṭṭāb) : personne n'en discute." },
+      { q: "Mise en situation : Mounir a besoin d'un lavement tout de suite, dit son médecin. Il jeûne. Que fait-il ?", choix: ["Il attend la fin du mois", "Il se soigne, puis expie", "Il attend la nuit, quoi qu'il arrive", "Il se soigne, puis rattrape ce jour"], bonne: 3, explication: "« وَأَمَّا مَنِ اضْطُرَّ لَهَا فَلَا يُحَرَّمُ عَلَيْهِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "424-425" },
+    alertes: [
+      "Les textes parlent des remèdes de leur temps. Ils ne disent rien des piqûres, des perfusions ou des aérosols : la fiche n'en dit rien non plus.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 524 (Shamela 21604, page 523) ; témoins : al-Kharashī et al-ʿAdawī (91/603) ; al-Mawwāq (21611/1011–1012) ; ʿUlaysh (21614/653)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-17",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 17,
+    titre: "Ni atteindre la gorge",
+    titre_ar: "أَوْ حَلْقٍ",
+    objectif: "Savoir que la gorge est la limite à ne pas franchir.",
+    matn: "أَوْ حَلْقٍ",
+    regle_pratique: "Un liquide qui arrive dans ta gorge casse ton jeûne, même si tu le recraches ensuite. Si un objet solide va jusqu'à la gorge et que tu le ressors, ton jeûne tient.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "On rattrape le jour."
+    },
+    explication: "Où se trouve la frontière ? Pas à l'estomac : plus haut. La bouche est encore dehors : on peut la rincer. La gorge est déjà dedans. Une gorgée qui l'atteint a cassé le jeûne, même si l'on tousse et que tout ressort. Certains voulaient attendre qu'elle descende plus bas : les commentateurs jugent cet avis faible. Pour un objet solide, al-Dardīr est plus souple : tant qu'il n'est pas arrivé à l'estomac, la مَعِدَة (maʿida), on peut encore le ressortir. Et un saignement de nez ? Si le sang passe dans la bouche sans aller à la gorge, il n'y a rien à faire. On crache.",
+    aqwal: [
+      { auteur: "Al-Dardīr, d'après al-Bisāṭī ; al-ʿAdawī", avis: "Un objet solide arrivé à la gorge, puis ressorti, ne casse pas le jeûne.", statut: "non_precise" },
+      { auteur: "At-Talqīn (par al-Ḥaṭṭāb et al-Mawwāq) ; al-Bannānī", avis: "Solide ou liquide, tout ce qui atteint la gorge casse le jeûne.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour les liquides : « فَإِنَّهُ يُفْسِدُ الصَّوْمَ بِمُجَرَّدِ وُصُولِهِ لِلْحَلْقِ », dès qu'ils touchent la gorge (al-Dasūqī). Pour les solides, les commentateurs ne s'accordent pas (voir les divergences).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Du sang de nez passe dans la bouche, mais ne redescend pas dans la gorge : rien (al-Burzulī)."
+    ],
+    divergences: [
+      "L'objet solide ressorti de la gorge : rien pour al-Dardīr et al-ʿAdawī. Al-Bannānī, cité par al-Dasūqī et ʿUlaysh, soutient l'inverse, d'après at-Talqīn. La règle pratique suit al-Dardīr."
+    ],
+    exemple: "Sidy boit par réflexe, en sortant du sport. Il s'en rend compte aussitôt, tousse, et recrache presque tout. Trop tard : l'eau avait atteint la gorge. Il s'abstient jusqu'au soir, et rattrapera. Sa sœur a gardé un noyau de datte dans la bouche ; il glisse, elle le rattrape d'un coup de langue. Pour al-Dardīr, son jeûne tient.",
+    erreurs_frequentes: [
+      "Croire qu'il suffit de tout recracher après avoir bu.",
+      "Croire que le sang de nez casse toujours le jeûne."
+    ],
+    termes: [
+      { ar: "مَعِدَة", translit: "maʿida", def: "Estomac." }
+    ],
+    quiz: [
+      { q: "Une gorgée d'eau atteint ta gorge, puis tu la recraches. Ton jeûne est-il cassé ?", choix: ["Oui, tu rattrapes", "Non", "Seulement si tu avais soif", "Non, si tu te rinces la bouche"], bonne: 0, explication: "« سَوَاءٌ رَدَّهُ أَوْ لَا » (al-Dasūqī) : recrachée ou non." },
+      { q: "Et un noyau arrivé à la gorge, que tu ressors ?", choix: ["Il faut jeûner deux mois", "Rien, selon al-Dardīr", "Il faut expier", "Il faut refaire tout le mois"], bonne: 1, explication: "« فَإِنْ رَدَّهُ بَعْدَ وُصُولِهِ الْحَلْقَ فَلَا شَيْءَ فِيهِ » (al-Dardīr)." },
+      { q: "Mise en situation : Blandine saigne du nez. Du sang passe dans sa bouche. Elle le crache avant qu'il n'aille à la gorge. Que doit-elle ?", choix: ["Expier", "Rattraper ce jour", "S'arrêter de jeûner", "Rien"], bonne: 3, explication: "« وَلَمْ يَرْجِعْ إِلَى حَلْقِهِ فَلَا شَيْءَ عَلَيْهِ » (al-Burzulī, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "425" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 524 (Shamela 21604, page 523) ; témoins : al-Kharashī et al-ʿAdawī (91/603) ; al-Mawwāq (21611/1011–1013) ; ʿUlaysh (21614/654)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-18",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 18,
+    titre: "Même en passant par le nez, l'oreille ou l'œil",
+    titre_ar: "وَإِنْ مِنْ أَنْفٍ وَأُذُنٍ وَعَيْنٍ",
+    objectif: "Savoir ce qu'il en est des gouttes dans le nez, l'oreille ou l'œil.",
+    matn: "وَإِنْ مِنْ أَنْفٍ وَأُذُنٍ وَعَيْنٍ",
+    regle_pratique: "Mets la nuit tes gouttes pour le nez, les oreilles ou les yeux. Mises de jour, elles cassent le jeûne si elles descendent jusqu'à la gorge. Si tu es sûr qu'elles n'y arrivent pas, il n'y a pas de mal.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Si le produit arrive à la gorge : on continue de jeûner ce jour-là, et on le rattrape, sans expier."
+    },
+    explication: "La gorge a plusieurs portes. Le nez y mène tout droit : le سَعُوط (saʿoûṭ), le remède que l'on y verse, finit presque toujours par descendre. L'œil et l'oreille aussi, mais plus rarement. Le كُحْل (kouhl), le khôl, peut laisser un goût au fond de la gorge. Comment savoir ? Abū l-Ḥasan donne un conseil malin : essaie un jour où tu ne jeûnes pas. Tu ne sens rien dans la gorge ? Alors, tu peux le faire en jeûnant. Tu sens le goût ? Garde ce remède pour la nuit. Et si ce que tu as mis la nuit descend le jour ? Cela ne compte pas : le geste a été fait à une heure permise.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "On ne met ni khôl ni huile dans l'oreille, sauf si l'on sait que cela n'arrive pas à la gorge. Si cela y arrive, on finit la journée, et on rattrape sans expier.", statut: "non_precise" },
+      { auteur: "Mālik, selon Ashhab (par al-Mawwāq)", avis: "Le khôl est permis : les gens n'étaient pas si stricts sur ces choses.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَإِنْ تَحَقَّقَ عَدَمُ وُصُولِهِ لِلْحَلْقِ مِنْ هَذِهِ الْمَنَافِذِ فَلَا شَيْءَ عَلَيْهِ », si l'on est sûr que rien n'arrive à la gorge, on ne doit rien (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "De l'huile ou du henné sur la tête : si l'on en sent le goût dans la gorge, on rattrape (Ibn Qaddāḥ). Ibn al-Ḥājib rapporte un avis contraire."
+    ],
+    divergences: [
+      "Tu ne sais pas si le produit arrivera à la gorge : c'est déconseillé (al-Dasūqī). Et si le doute reste ensuite, on rattrape (Abū l-Ḥasan, par al-Ḥaṭṭāb).",
+      "Le produit mis la nuit, qui descend le jour : rien, dit al-Dardīr. Ibn Hilāl, cité par al-Dasūqī, le permet au début de la nuit seulement ; à la fin de la nuit, il l'interdit.",
+      "Tenir de la glace dans la main et en sentir le froid dans la gorge, ou se gratter l'oreille avec un bâtonnet : cela ne casse rien (al-Dardīr ; al-Dasūqī)."
+    ],
+    exemple: "Zineb a des gouttes pour les yeux, trois fois par jour. Son médecin est d'accord pour qu'elle les mette après le coucher du soleil, puis dans la nuit. Son père, lui, doit en mettre à midi, sans pouvoir attendre. Il a essayé avant le ramadan : il ne sent rien dans la gorge. Il continue donc de jeûner.",
+    erreurs_frequentes: [
+      "Arrêter un traitement sans en parler à son médecin.",
+      "Croire que le khôl mis la nuit casse le jeûne s'il descend le jour."
+    ],
+    termes: [
+      { ar: "سَعُوط", translit: "saʿoûṭ", def: "Remède instillé dans le nez ; l'insistance de l'aspiration n'en est pas un (Ibn Farḥūn)." },
+      { ar: "كُحْل", translit: "kouhl", def: "Khôl : fard ou remède que l'on met aux yeux." }
+    ],
+    quiz: [
+      { q: "Tu mets des gouttes dans l'oreille à midi, et tu en sens le goût dans la gorge. Que dois-tu ?", choix: ["Rien", "Finir la journée, puis la rattraper", "Expier", "Manger, puis expier"], bonne: 1, explication: "« فَلْيَتَمَادَ فِي صَوْمِهِ وَلَا يُفْطِرْ بَقِيَّةَ يَوْمِهِ، وَعَلَيْهِ الْقَضَاءُ » (la Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Ce que tu as mis dans l'œil la nuit descend dans la gorge le jour. Ton jeûne est-il cassé ?", choix: ["Non", "Oui, en ramadan seulement", "Oui, si c'est du khôl", "Oui"], bonne: 0, explication: "« وَلَا يَضُرُّهُ هُبُوطُهُ نَهَارًا » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Lucette ne sait pas si son collyre descend dans sa gorge. Que lui conseille Abū l-Ḥasan ?", choix: ["De ne plus se soigner", "De demander à son voisin", "De l'essayer un jour sans jeûne", "De jeûner deux fois"], bonne: 2, explication: "« وَيَخْتَبِرُ نَفْسَهُ فِي غَيْرِ الصَّوْمِ » (Abū l-Ḥasan, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "425" },
+    alertes: [
+      "Texte de Mawāhib, p. 425 : une phrase d'Abū l-Ḥasan est fautive ; al-Ḥaṭṭāb le signale et la corrige (« لَمْ يَكُنْ عَلَيْهِ شَيْءٌ »). La fiche suit sa correction (n° 1875).",
+      "Les textes parlent des remèdes de leur temps. Ils ne disent rien des piqûres, des perfusions ou des aérosols : la fiche n'en dit rien non plus.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 524 (Shamela 21604, page 523) ; témoins : al-Kharashī et al-ʿAdawī (91/603) ; al-Mawwāq (21611/1012–1013) ; ʿUlaysh (21614/654)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-19",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 19,
+    titre: "La fumée que l'on respire compte aussi",
+    titre_ar: "وَبَخُورٍ",
+    objectif: "Savoir quand la fumée casse le jeûne.",
+    matn: "وَبَخُورٍ",
+    regle_pratique: "N'aspire pas la fumée d'encens ni celle du tabac quand tu jeûnes : si elle arrive à la gorge, ton jeûne est cassé. Sentir une odeur ne le casse pas, et la fumée qui entre malgré toi non plus.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Si l'on a aspiré la fumée jusqu'à la gorge, on rattrape le jour."
+    },
+    explication: "Un parfum flotte dans la maison : ton jeûne ne risque rien. Une odeur n'a pas de corps, on ne l'avale pas. Le بَخُور (bakhoûr), l'encens que l'on brûle, c'est autre chose : il donne de la fumée, et la fumée est une matière. Se pencher dessus et l'aspirer jusqu'à la gorge, c'est faire entrer quelque chose. Même règle pour la vapeur d'une marmite que l'on respire exprès : elle donne des forces, dit Abū l-Ḥasan. Et le دُخَان (doukhân), le tabac que l'on fume ? Al-Dardīr le cite nommément : il casse le jeûne. En revanche, le cuisinier qui reçoit la vapeur sans la chercher n'a rien à rattraper.",
+    aqwal: [
+      { auteur: "As-Sulaymāniyya (par al-Ḥaṭṭāb)", avis: "Celui qui respire la fumée d'un remède et en sent le goût dans la gorge rattrape ce jour.", statut: "non_precise" },
+      { auteur: "Ibn Lubāba (par al-Ḥaṭṭāb)", avis: "Respirer l'encens est déconseillé, mais ne casse pas le jeûne.", statut: "qawl" },
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "C'est la matière qui casse le jeûne, et non l'odeur.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَمَتَى وَصَلَ لِلْحَلْقِ أَوْجَبَ الْقَضَاءَ », dès que la fumée arrive à la gorge, on rattrape (al-Dardīr) ; mais non si elle est entrée sans qu'on le veuille (al-Dasūqī).",
+    tarjih_hattab: "Ibn Lubāba parle sans doute de celui qui sent l'odeur, sans le goût de la fumée dans la gorge. Ainsi, les deux avis ne se contredisent pas.",
+    tanbihat: [
+      "Sentir du musc ne casse pas le jeûne : tous sont d'accord.",
+      "Certains auteurs interdisent même de sentir les plantes parfumées. Al-Ḥaṭṭāb s'interroge : celui qui fait une retraite à la mosquée jeûne, et il a le droit de se parfumer."
+    ],
+    divergences: [
+      "La fumée du bois, même respirée exprès : rien pour al-Dasūqī et al-ʿAdawī, car elle ne nourrit pas. Al-Bannānī et ʿUlaysh ne sont pas convaincus par cette différence."
+    ],
+    exemple: "Didier fume depuis vingt ans. Pendant le ramadan, il attend le coucher du soleil pour sa cigarette ; il aimerait d'ailleurs en profiter pour arrêter. Dans l'entrée, sa belle-mère a brûlé de l'encens. Il traverse la pièce, sent le parfum, et son jeûne n'a rien.",
+    erreurs_frequentes: [
+      "Fumer en jeûnant, en se disant que l'on n'avale rien.",
+      "S'inquiéter pour une odeur de cuisine ou de parfum."
+    ],
+    termes: [
+      { ar: "بَخُور", translit: "bakhoûr", def: "Encens : ce que l'on brûle pour parfumer." },
+      { ar: "دُخَان", translit: "doukhân", def: "Fumée." }
+    ],
+    quiz: [
+      { q: "Fumer une cigarette en jeûnant, c'est…", choix: ["seulement déconseillé", "permis, on n'avale rien", "permis après midi", "casser son jeûne"], bonne: 3, explication: "« وَمِنْهُ الدُّخَانُ الَّذِي يُشْرَبُ » (al-Dardīr) : il le range avec la fumée qui casse le jeûne." },
+      { q: "Tu sens un parfum dans la rue. Ton jeûne est-il cassé ?", choix: ["Non", "Oui", "Oui, si le parfum est fort", "Seulement en ramadan"], bonne: 0, explication: "« لَا بِدُخُولِ رَائِحَتِهِ » (Ibn Bashīr, par al-Ḥaṭṭāb) : une odeur ne casse rien." },
+      { q: "Mise en situation : Ismaël prépare le repas du soir. La vapeur de la marmite lui monte au visage, sans qu'il la cherche. Que doit-il ?", choix: ["Rattraper ce jour", "Expier", "Rien", "Arrêter de cuisiner tout le mois"], bonne: 2, explication: "« لَوْ وَصَلَ وَاحِدٌ مِنْهُمَا لِلْحَلْقِ بِغَيْرِ اخْتِيَارِهِ فَلَا قَضَاءَ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "425-426" },
+    alertes: [
+      "Les textes parlent des remèdes de leur temps. Ils ne disent rien des piqûres, des perfusions ou des aérosols : la fiche n'en dit rien non plus.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 525 (Shamela 21604, page 524) ; témoins : al-Kharashī et al-ʿAdawī (91/603–604) ; al-Mawwāq (21611/1013) ; ʿUlaysh (21614/654–655)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-19b",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 19,
+    titre: "Et ce que l'on ravale alors qu'on pouvait le cracher",
+    titre_ar: "وَقَيْءٍ وَبَلْغَمٍ أَمْكَنَ طَرْحُهُ مُطْلَقًا",
+    objectif: "Savoir ce que l'on peut avaler, et ce que l'on doit cracher.",
+    matn: "وَقَيْءٍ وَبَلْغَمٍ أَمْكَنَ طَرْحُهُ مُطْلَقًا",
+    regle_pratique: "Si un peu de nourriture ou de liquide remonte de ton estomac dans ta bouche, crache-le : le ravaler casse ton jeûne. Les glaires et la salive, elles, ne le cassent pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Ravaler ce qui est remonté de l'estomac, même par distraction : on rattrape. Avaler ses glaires : rien."
+    },
+    explication: "Khalīl met ensemble deux choses qui remontent : ce que l'estomac renvoie, et les glaires. Si on pouvait les cracher et qu'on les avale, dit-il, le jeûne est cassé. Pour l'estomac, c'est exact. Le قَيْء (qay'), le vomissement, ou le قَلْس (qals), la petite remontée acide, sont de la nourriture et de la boisson. Une fois dans la bouche, on les crache. Mais pour les glaires, le بَلْغَم (balgham), les commentateurs corrigent Khalīl : elles ne cassent jamais le jeûne, même arrivées au bout de la langue. Sinon, un enrhumé ne s'en sortirait pas ! Al-Qabbāb parle d'un homme qui s'épuisait à tout cracher, faute de connaître cette règle.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb ; Ibn al-Qāsim (par al-Mawwāq)", avis: "Avaler ses glaires n'oblige à rien. Ibn Ḥabīb ajoute : on a tout de même mal agi.", statut: "rajih" },
+      { auteur: "Saḥnūn (par al-Mawwāq)", avis: "Avaler ses glaires oblige à rattraper.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Ravaler une remontée de l'estomac : on rattrape si c'est par distraction ; on expie aussi si c'est exprès.", statut: "non_precise" },
+      { auteur: "Mālik, dans al-Majmūʿa (par al-Mawwāq)", avis: "Ravaler une remontée par distraction n'oblige à rien.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour ce qui remonte de l'estomac. Contre le texte de Khalīl pour les glaires : « لَكِنَّ الْمُعْتَمَدَ فِي الْبَلْغَمِ أَنَّهُ لَا يُفْطِرُ مُطْلَقًا », l'avis retenu est qu'elles ne cassent jamais le jeûne (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Si la remontée n'a pas dépassé la gorge, on ne pouvait pas la cracher : le jeûne tient (al-Dardīr).",
+      "La salive, même rassemblée dans la bouche : Saḥnūn demandait de rattraper. ʿUlaysh retient l'avis d'Ibn Ḥabīb : rien. Al-ʿAdawī aussi."
+    ],
+    exemple: "Tanguy est enrhumé, et il jeûne. Il avale sans arrêt, comme tout enrhumé. Rien à craindre. Après la sieste, un renvoi acide lui remonte dans la bouche. Il va au lavabo, crache, se rince, et continue sa journée.",
+    erreurs_frequentes: [
+      "Cracher sans cesse sa salive ou ses glaires pendant le ramadan.",
+      "Ravaler une remontée acide, alors que l'on pouvait la cracher."
+    ],
+    termes: [
+      { ar: "بَلْغَم", translit: "balgham", def: "Phlegme, glaires : ce qui est coagulé comme le mucus et sort de la poitrine ou tombe de la tête (al-Dardīr)." },
+      { ar: "قَيْء", translit: "qay'", def: "Vomissure ; selon al-Dardīr, la nourriture qui ressort après s'être fixée dans l'estomac." },
+      { ar: "قَلْس", translit: "qals", def: "Remontée : eau que l'estomac rejette, ou qu'un vent pousse de l'entrée de l'estomac, parfois avec de la nourriture (Sanad, al-Dasūqī)." }
+    ],
+    quiz: [
+      { q: "Tu es enrhumé, et tu avales tes glaires en jeûnant. Ton jeûne est-il cassé ?", choix: ["Oui, si tu l'as fait exprès", "Non, jamais", "Oui", "Oui, si elles arrivent sur la langue"], bonne: 1, explication: "« لَا يُفْطِرُ مُطْلَقًا وَلَوْ وَصَلَ إلَى طَرَفِ اللِّسَانِ » (al-Dardīr)." },
+      { q: "Un renvoi acide arrive dans ta bouche. Que fais-tu ?", choix: ["Tu arrêtes de jeûner", "Tu l'avales, c'est sans effet", "Tu le craches", "Tu expies"], bonne: 2, explication: "« أَمْكَنَ طَرْحُهُ » (Khalīl) : on pouvait le cracher ; le ravaler casse le jeûne." },
+      { q: "Mise en situation : Hawa sent une remontée au fond de la gorge. Elle redescend avant d'atteindre la bouche. Que doit-elle ?", choix: ["Rien", "Rattraper", "Expier", "Rattraper deux jours"], bonne: 0, explication: "« فَإِنْ لَمْ يُمْكِنْ طَرْحُهُ بِأَنْ لَمْ يُجَاوِزْ الْحَلْقَ فَلَا شَيْءَ فِيهِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "425-426" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : il est commenté d'après al-Dardīr et les témoins. Les pages indiquées sont celles des segments voisins.",
+      "Texte d'al-Dasūqī, p. 525, sur la salive : un mot semble manquer (« بَعْدَ اجْتِمَاعِهِ »). ʿUlaysh écrit « إلَّا بَعْدَ اجْتِمَاعِهِ » ; la fiche le suit (n° 1876).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 525 (Shamela 21604, page 524) ; témoins : al-Kharashī et al-ʿAdawī (91/604) ; al-Mawwāq (21611/1013–1014) ; ʿUlaysh (21614/655)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-20",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 20,
+    titre: "Et l'eau avalée sans le vouloir en se rinçant la bouche, ou en se brossant les dents",
+    titre_ar: "أَوْ غَالِبٍ مِنْ مَضْمَضَةٍ أَوْ سِوَاكٍ",
+    objectif: "Savoir quoi faire quand on avale de l'eau en se rinçant la bouche.",
+    matn: "أَوْ غَالِبٍ مِنْ مَضْمَضَةٍ أَوْ سِوَاكٍ",
+    regle_pratique: "Tu te rinces la bouche, et un peu d'eau descend malgré toi ? Si ton jeûne est obligatoire, tu rattrapes ce jour. Si c'est un jeûne que tu fais en plus, tu ne dois rien.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Jeûne obligatoire : on rattrape, sans expier. Jeûne en plus : rien."
+    },
+    explication: "Se rincer la bouche fait partie des ablutions : c'est la مَضْمَضَة (madmada). La Loi le demande, et le jeûne ne l'empêche pas. On peut même le faire pour se rafraîchir, dit Mālik. On pourrait donc penser qu'une goutte avalée ainsi est pardonnée. Khalīl prévient : non. De l'eau est entrée, le jour est à rattraper. Même chose avec le سِوَاك (siwâk), le bâtonnet pour les dents : s'il se mouille et que ce liquide descend, le jeûne est cassé. La solution ? Recracher avec soin. Une fois l'eau bien recrachée, la bouche reste humide. Cette humidité se mêle à la salive, et on peut l'avaler sans crainte.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "L'eau a glissé dans la gorge en se rinçant la bouche : on rattrape un jeûne obligatoire, sans expier. Pour un jeûne en plus, on ne rattrape pas.", statut: "non_precise" },
+      { auteur: "Zarrūq (par al-Ḥaṭṭāb)", avis: "Avaler l'eau du rinçage oblige à rattraper. Ce qui en reste dans la salive, après avoir tout recraché, ne fait rien.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on rattrape, « فِي الْفَرْضِ خَاصَّةً », pour un jeûne obligatoire seulement (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Tes gencives saignent. Tu craches jusqu'à ce que la salive soit claire : rien (Ibn Qaddāḥ). Tu pouvais cracher ce sang, et tu l'avales : le jeûne est cassé ; un autre avis dit non (Ibn Shās). S'il coule sans arrêt à cause d'une maladie : rien."
+    ],
+    divergences: [
+      "Aspirer l'eau par le nez suit la même règle (al-Dardīr)."
+    ],
+    exemple: "Il fait trente-huit degrés. Kenza se rince la bouche au lavabo, trois fois, et recrache bien. Elle se sent mieux. Le lendemain, elle le refait en riant avec sa sœur, et une gorgée passe. C'est le ramadan : elle s'abstient jusqu'au soir, et rattrapera ce jour.",
+    erreurs_frequentes: [
+      "Ne plus se rincer la bouche pour les ablutions, par peur d'avaler.",
+      "Croire que l'eau avalée pendant les ablutions est toujours pardonnée.",
+      "Cracher sa salive pendant une heure après s'être rincé la bouche."
+    ],
+    termes: [
+      { ar: "مَضْمَضَة", translit: "madmada", def: "Rinçage de la bouche." },
+      { ar: "سِوَاك", translit: "siwâk", def: "Frottement des dents avec un bâtonnet (ou autre chose) pour les nettoyer ; aussi le bâtonnet lui-même." }
+    ],
+    quiz: [
+      { q: "En ramadan, un peu d'eau descend pendant tes ablutions, sans que tu le veuilles. Que dois-tu ?", choix: ["Expier", "Refaire tes ablutions", "Rattraper ce jour", "Rien"], bonne: 2, explication: "« فَسَبَقَهُ الْمَاءُ إلَى حَلْقِهِ فَلْيَقْضِ » (Mālik, par al-Mawwāq)." },
+      { q: "Et si c'était un jeûne que tu faisais en plus ?", choix: ["Rattraper", "Rien", "Rattraper deux jours", "Expier"], bonne: 1, explication: "« وَإِنْ كَانَ فِي تَطَوُّعٍ لَا يَقْضِي » (Mālik, par al-Mawwāq)." },
+      { q: "Mise en situation : Bertille a chaud. Peut-elle se rincer la bouche en jeûnant, juste pour se rafraîchir ?", choix: ["Seulement pour la prière", "Oui, et elle peut boire un peu", "Oui, en recrachant bien", "Non, c'est interdit"], bonne: 2, explication: "« يَتَمَضْمَضَ مِنْ حَرٍّ يَجِدُهُ » (Mālik, par al-Mawwāq) : il n'y voit pas de mal." },
+      { q: "Tu as bien recraché, mais ta bouche est encore humide. Peux-tu avaler ta salive ?", choix: ["Seulement après une heure", "Oui", "Seulement la nuit", "Non"], bonne: 1, explication: "« لَا بَقَايَاهُ مَعَ الرِّيقِ بَعْدَ طَرْحِهِ بِالْكُلِّيَّةِ » (Zarrūq, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "426-427" },
+    alertes: [
+      "Texte : « وَغَالِبٍ » dans Mawāhib, « أَوْ غَالِبٍ » ailleurs ; même sens (n° 1835).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 525 (Shamela 21604, page 524) ; témoins : al-Kharashī et al-ʿAdawī (91/604) ; al-Mawwāq (21611/1014–1015) ; ʿUlaysh (21614/655)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-syn",
+    type: "synthese",
+    kitab: "saw", bab: "01", fasl: "03",
+    titre: "Ce qui rend le jeûne valable : le mois, l'intention, et ce dont on s'abstient",
+    quiz: [
+      { q: "Un prisonnier ne sait plus du tout quel mois on est. Que fait-il ?", choix: ["Il ne jeûne pas", "Il attend sa libération", "Il jeûne toute sa vie", "Il choisit un mois et le jeûne"], bonne: 3, explication: "Voir la fiche 02." },
+      { q: "Jusqu'à quand peux-tu décider de jeûner le lendemain ?", choix: ["Jusqu'à minuit", "Jusqu'à l'aube", "Jusqu'au petit déjeuner", "Jusqu'à midi"], bonne: 1, explication: "Voir la fiche 05." },
+      { q: "Mise en situation : tu jeûnes le ramadan chez toi, sans interruption. Un soir, tu t'endors sans penser au lendemain. Ce jour compte-t-il ?", choix: ["Non", "Oui, mais tu le rattrapes", "Non, et tu expies", "Oui, l'intention du premier soir suffit"], bonne: 3, explication: "Voir la fiche 06." },
+      { q: "Tes règles sont finies avant l'aube, et tu as décidé de jeûner. Tu te laves après l'aube. Ton jeûne compte-t-il ?", choix: ["Oui", "Seulement la moitié", "Non", "Oui, si tu le rattrapes"], bonne: 0, explication: "Voir la fiche 10." },
+      { q: "Mise en situation : Anatole était évanoui à l'heure de l'aube, et il est revenu à lui peu après. Que doit-il ?", choix: ["Rien", "Jeûner la nuit", "Rattraper ce jour", "Expier"], bonne: 2, explication: "Voir la fiche 12." },
+      { q: "Tu vomis malgré toi, et rien ne redescend. Que se passe-t-il ?", choix: ["Tu rattrapes", "Tu expies", "Tu recommences le mois", "Ton jeûne tient"], bonne: 3, explication: "Voir la fiche 14c." },
+      { q: "Peut-on mettre des gouttes dans le nez pendant la journée ?", choix: ["Oui, si l'on expie ensuite", "Mieux vaut attendre la nuit : elles descendent dans la gorge", "Oui, sans aucun risque", "Oui, mais seulement le vendredi"], bonne: 1, explication: "Voir la fiche 18." },
+      { q: "Laquelle de ces choses casse le jeûne ?", choix: ["Fumer", "Avaler sa salive", "Avaler ses glaires", "Sentir un parfum"], bonne: 0, explication: "Voir les fiches 19 et 19b." },
+      { q: "Mise en situation : pendant ses ablutions, en ramadan, Rokia avale un peu d'eau sans le vouloir. Que doit-elle ?", choix: ["Rien", "Rattraper et expier", "Rattraper ce jour, sans expier", "Refaire tout le mois"], bonne: 2, explication: "Voir la fiche 20." },
+      { q: "Tu rattrapes des jours de ramadan, plusieurs jours de suite. Quand former ton intention ?", choix: ["Une seule fois", "Chaque matin", "Jamais", "Chaque nuit"], bonne: 3, explication: "Voir la fiche 07." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-326 */
 ]);
