@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 2 — v1.2
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 2 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-02 (ce qui est recommandé et ce qui est déconseillé au jeûneur).
@@ -8,7 +8,9 @@
    v1.1 : unité 320 — saw-01-02-06 à -08, ʿAchoura, la veille, les mois de mouharram, rajab et chaʿbân (Mawāhib, t. 2,
           p. 403–413 ; al-Dardīr / al-Dasūqī, t. 1, p. 516) (2026-12-26) ; n° 1859 à 1861.
    v1.2 : unité 321 — saw-01-02-09 à -13c, celui qui devient musulman, le rattrapage, la fidya, trois jours par mois, chawwâl
-          (Mawāhib, t. 2, p. 413–415 ; al-Dardīr / al-Dasūqī, t. 1, p. 516–517) (2026-12-26) ; n° 1862 à 1865. */
+          (Mawāhib, t. 2, p. 413–415 ; al-Dardīr / al-Dasūqī, t. 1, p. 516–517) (2026-12-26) ; n° 1862 à 1865.
+   v1.3 : unité 322 — saw-01-02-14 à -18, ce qui est déconseillé au jeûneur, et la synthèse saw-01-02-syn (Mawāhib, t. 2,
+          p. 415–417 ; al-Dardīr / al-Dasūqī, t. 1, p. 517–519) (2026-12-26) ; n° 1866 à 1868. Fin de la partie saw-01-02. */
 App.data.ajouterFiches([
   /* Unité 319 — saw-01-02-01 à -05 : la langue, le soir et la nuit, le voyage, ʿArafa */
   {
@@ -793,6 +795,316 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 517 (Shamela 21604, page 516) ; témoins : al-Kharashī et al-ʿAdawī (91/597) ; al-Mawwāq (21611/998–999) ; ʿUlaysh (21614/643)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-321 */
+  /* Unité 322 — saw-01-02-14 à -18 et synthèse : goûter, soigner ses dents, promettre, désir, saignée, jeûner en plus */
+  {
+    id: "saw-01-02-14",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 14,
+    titre: "Il est déconseillé de goûter un plat ou de mâcher, même en recrachant",
+    titre_ar: "وَذَوْقُ مِلْحٍ وَعِلْكٍ ثُمَّ يَمُجُّهُ",
+    objectif: "Savoir si l'on peut goûter un plat ou mâcher quelque chose en jeûnant.",
+    matn: "وَذَوْقُ مِلْحٍ وَعِلْكٍ ثُمَّ يَمُجُّهُ",
+    regle_pratique: "Quand tu jeûnes, évite de goûter un plat ou de mâcher quelque chose, même pour le recracher : c'est déconseillé. Si tu l'as fait, recrache tout.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Rien à faire si rien n'est descendu. Si un peu est passé dans la gorge sans que tu le veuilles, tu rattrapes ; si tu l'as avalé exprès pendant le ramadan, tu expies aussi."
+    },
+    explication: "La soupe manque-t-elle de sel ? La tentation est grande : une goutte sur la langue, et on recrache. Le jeûne n'est pas cassé, mais l'école le déconseille. Même au cuisinier, dont c'est le métier. Même à celui qui mâche une datte pour un petit enfant. Et le عِلْك (ʿilk), la gomme que l'on mâche, est dans le même cas. Pourquoi, si l'on n'avale rien ? Parce qu'un peu pourrait passer dans la gorge. Abū l-Ḥasan ajoute une limite : celui qui mâche plusieurs fois et avale sa salive a cassé son jeûne, car il a avalé avec elle un peu de ce qu'il mâchait.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Ḥaṭṭāb)", avis: "Goûter le sel ou un plat, mâcher de la nourriture ou de la gomme : c'est déconseillé, même si rien n'est avalé.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "S'il recrache, il ne doit rien. Si un peu passe par distraction, il rattrape. S'il le fait exprès, il expie et il rattrape.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : déconseillé, « وَلَوْ لِصَانِعٍ », même à celui dont c'est le métier (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pendant un jeûne en plus, non obligatoire : avaler sans le vouloir n'oblige à rien ; avaler exprès oblige à rattraper (Ibn Ḥabīb).",
+      "D'autres choses sont déconseillées au jeûneur : parler pour ne rien dire, et dormir trop pendant la journée (al-Qāḍī ʿIyāḍ et Ibn Juzayy)."
+    ],
+    divergences: [
+      "Recracher est obligatoire, semble-t-il (al-ʿAdawī et ʿUlaysh)."
+    ],
+    exemple: "Baptiste est cuisinier, et il jeûne. Pour le sel, il suit ses mesures, et demande à sa collègue de goûter. Dans la voiture, son fils lui tend un chewing-gum. « Ce soir », répond-il.",
+    erreurs_frequentes: [
+      "Mâcher un chewing-gum toute la journée, en se disant que l'on n'avale rien.",
+      "Croire que son jeûne est cassé parce que l'on a goûté, puis recraché."
+    ],
+    termes: [
+      { ar: "عِلْك", translit: "ʿilk", def: "Gomme que l'on mâche sans qu'elle fonde." },
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." }
+    ],
+    quiz: [
+      { q: "Tu goûtes une sauce, et tu recraches tout. Ton jeûne est-il cassé ?", choix: ["Non, mais c'est déconseillé", "Oui, tu expies", "Non, et c'est même recommandé", "Oui, tu rattrapes"], bonne: 0, explication: "« فَإِنْ فَعَلَ شَيْئًا مِنْ ذَلِكَ ثُمَّ مَجَّهُ فَلَا شَيْءَ عَلَيْهِ » (Ibn Ḥabīb, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi l'école le déconseille-t-elle ?", choix: ["C'est mauvais pour les dents", "Le sel est interdit", "Un peu pourrait passer dans la gorge", "Cela donne faim aux autres"], bonne: 2, explication: "« مَخَافَةَ أَنْ يَصِلَ إِلَى حَلْقِهِ » (Abū l-Ḥasan, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Hélène, en ramadan, goûte un plat. Une goutte descend sans qu'elle le veuille. Que doit-elle ?", choix: ["Jeûner deux mois", "Expier", "Rien", "Rattraper ce jour"], bonne: 3, explication: "« قَضَى فَقَطْ إنْ لَمْ يَتَعَمَّدْ » (al-Dardīr) : elle rattrape seulement." },
+      { q: "Et un cuisinier, dont c'est le métier ?", choix: ["C'est déconseillé pour lui aussi", "C'est obligatoire pour lui", "Il ne doit pas jeûner", "C'est permis pour lui"], bonne: 0, explication: "« وَلَوْ لِصَانِعٍ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "415" },
+    alertes: [
+      "Texte : Mawāhib (569/965) fait dire à an-Nawādir « وَيَذُوقُ الصَّائِمُ الْمِلْحَ وَالْعَسَلَ », « le jeûneur goûte le sel et le miel », au milieu d'une liste de choses déconseillées. Il manque sans doute « لَا », « ne pas » : la Mudawwana, citée par al-Mawwāq (21611/1000), dit que Mālik le déconseille (n° 1866).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 517 (Shamela 21604, page 516) ; témoins : al-Kharashī et al-ʿAdawī (91/597) ; al-Mawwāq (21611/999–1000) ; ʿUlaysh (21614/644)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-15",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 15,
+    titre: "Et de se soigner les dents dans la journée, sauf si attendre fait du tort",
+    titre_ar: "وَمُدَاوَاةُ حَفَرٍ زَمَنَهُ إلَّا لِخَوْفِ ضَرَرٍ",
+    objectif: "Savoir quand se soigner les dents pendant le jeûne.",
+    matn: "وَمُدَاوَاةُ حَفَرٍ زَمَنَهُ إلَّا لِخَوْفِ ضَرَرٍ",
+    regle_pratique: "Pour soigner tes dents, attends la nuit : le faire en jeûnant est déconseillé. Mais si attendre te rend malade ou te fait souffrir, soigne-toi tout de suite. Et si le danger est grave, tu y es obligé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Rien à faire si le produit n'est pas descendu. Avalé sans le vouloir, on rattrape ; avalé exprès, on expie aussi."
+    },
+    explication: "Khalīl parle d'une maladie qui abîme la racine des dents. Le remède se met dans la bouche, et il peut descendre dans la gorge. Voilà pourquoi on préfère attendre la nuit. Mais l'école ne demande pas de souffrir. Ashhab le dit : si patienter jusqu'au soir te fait du tort, tu peux te soigner en plein jour. Quel tort ? Tomber malade, aller plus mal, ou simplement avoir très mal. Et si l'on craint pour sa vie, ou une douleur terrible ? Là, se soigner devient une obligation. Le jeûne passe après.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "Mettre un remède dans sa bouche, puis le recracher, est déconseillé.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "S'il y a du tort à attendre la nuit, on peut se soigner le jour.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Celui qui se soigne ainsi rattrape ce jour : le remède arrive à sa gorge.", statut: "qawl" },
+      { auteur: "Al-Bājī (par al-Ḥaṭṭāb)", avis: "Il ne doit rien, comme pour celui qui se rince la bouche, sauf si le remède est avalé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : déconseillé, sauf si l'on craint un tort ; « بَلْ يَجِبُ إنْ خَافَ هَلَاكًا أَوْ شِدَّةَ أَذًى », c'est même obligatoire si l'on craint pour sa vie ou une grande souffrance (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Tu sens le goût du produit dans ta gorge, sans être sûr de l'avoir avalé ? Pour Sanad, l'école penche pour un jeûne cassé. L'odeur, elle, ne compte pas."
+    ],
+    divergences: [
+      "Un remède mis la nuit descend dans la gorge le jour : al-Dasūqī et ʿUlaysh se demandent ce qu'il faut en conclure, et y voient un cas différent du khôl mis la nuit."
+    ],
+    exemple: "Midi, en ramadan. Cheikh a une rage de dents, sa joue gonfle. Il n'attend pas : il appelle un dentiste, qui le reçoit aussitôt. Sa sœur, elle, a un simple contrôle prévu. Elle a choisi un rendez-vous après la fête.",
+    erreurs_frequentes: [
+      "Attendre la nuit malgré une infection ou une douleur forte.",
+      "Prendre un rendez-vous sans urgence en plein jour de jeûne, alors que l'on pouvait faire autrement."
+    ],
+    termes: [
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." }
+    ],
+    quiz: [
+      { q: "Tu jeûnes. Un soin des dents peut attendre ce soir sans problème. Que vaut-il mieux faire ?", choix: ["Le faire tout de suite", "Ne plus jamais se soigner", "Rompre le jeûne d'abord", "Attendre la nuit"], bonne: 3, explication: "« وَمُدَاوَاةُ حَفَرٍ زَمَنَهُ » (Khalīl) : le faire de jour est déconseillé." },
+      { q: "Mise en situation : Philomène a une infection. Son dentiste lui dit qu'attendre serait dangereux. Que dit al-Dardīr ?", choix: ["Elle doit attendre la fin du ramadan", "Elle doit se soigner maintenant", "Elle peut choisir", "Elle doit attendre la nuit"], bonne: 1, explication: "« بَلْ يَجِبُ إنْ خَافَ هَلَاكًا » (al-Dardīr)." },
+      { q: "Un peu de produit est descendu sans que tu le veuilles. Que dois-tu ?", choix: ["Rattraper ce jour", "Rattraper deux jours", "Rien", "Expier seulement"], bonne: 0, explication: "« فَإِنْ ابْتَلَعَ مِنْهُ شَيْئًا غَلَبَةً قَضَى » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "415-416" },
+    alertes: [
+      "Texte : Mawāhib s'arrête à « زَمَنَهُ » ; « إلَّا لِخَوْفِ ضَرَرٍ » vient d'al-Dardīr et des témoins. Le mot « حَفَر » est vocalisé de plusieurs façons selon les livres (n° 1830).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 517 (Shamela 21604, page 516) ; témoins : al-Kharashī et al-ʿAdawī (91/597–598) ; al-Mawwāq (21611/1000) ; ʿUlaysh (21614/644)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-15b",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 15,
+    titre: "Et de promettre un jeûne qui revient sans cesse, comme tous les jeudis",
+    titre_ar: "وَنَذْرُ يَوْمٍ مُكَرَّرٍ",
+    objectif: "Savoir pourquoi il vaut mieux ne pas promettre un jeûne qui revient toujours.",
+    matn: "وَنَذْرُ يَوْمٍ مُكَرَّرٍ",
+    regle_pratique: "Ne fais pas le vœu de jeûner un jour qui revient sans cesse, comme tous les jeudis : c'est déconseillé. Mais si tu l'as promis, tu dois tenir parole.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Celui qui a fait ce vœu et manque un jour exprès le rattrape."
+    },
+    explication: "« Je le promets à Dieu : je jeûnerai tous les jeudis. » L'idée paraît belle. Pourquoi l'école la déconseille-t-elle ? Parce qu'un نَذْر (nadhr), un vœu, devient une obligation. La première semaine, on jeûne avec joie. La quarantième, on traîne les pieds. On finit par obéir à contrecœur, ou par abandonner. Al-Dardīr le dit sans détour : on le fera avec paresse, et l'on s'éloignera de l'obéissance que l'on cherchait. Ce qui est déconseillé, c'est la promesse, pas le jeûne : celui du jeudi est recommandé (fiche 07). Et promettre un seul jour, une seule fois, n'a rien de déconseillé.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Il n'aime pas que l'on promette un jour fixe. Mais celui qui promet tous les jeudis doit s'y tenir.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : déconseillé, « لِأَنَّهُ يَأْتِي بِهِ عَلَى كَسَلٍ », car il le fera avec paresse (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Une semaine, un mois ou une année qui revient : c'est encore plus déconseillé, car plus lourd (al-Dasūqī et ʿUlaysh).",
+      "Al-Dasūqī et ʿUlaysh ajoutent un autre jeûne déconseillé : celui de l'invité, quand son hôte n'est pas d'accord."
+    ],
+    exemple: "Ella aime jeûner le jeudi. Elle le fait depuis deux ans, sans l'avoir promis. Cette semaine, elle est fatiguée : elle ne jeûne pas, et n'a pas de dette. Son voisin Idris, lui, l'a promis. Même fatigué, il se lève avant l'aube.",
+    erreurs_frequentes: [
+      "Promettre un jeûne à vie, dans un moment d'émotion.",
+      "Croire qu'un vœu déconseillé ne compte pas, et que l'on peut l'oublier."
+    ],
+    termes: [
+      { ar: "نَذْر", translit: "nadhr", def: "Vœu par lequel on s'oblige à une œuvre." }
+    ],
+    quiz: [
+      { q: "Promettre à Dieu de jeûner tous les jeudis, c'est…", choix: ["recommandé", "obligatoire", "déconseillé", "sans aucune valeur"], bonne: 2, explication: "« وَكَرِهَ مَالِكٌ أَنْ يَنْذُرَ صَوْمَ يَوْمٍ يُوَقِّتُهُ » (al-Mawwāq)." },
+      { q: "Mise en situation : Idris l'a promis quand même. Que doit-il faire ?", choix: ["L'oublier", "Tenir sa promesse", "Donner de l'argent à la place", "Jeûner un jeudi sur deux"], bonne: 1, explication: "« مَنْ نَذَرَ صَوْمَ كُلِّ خَمِيسٍ يَأْتِي لَزِمَهُ » (Mālik, par al-Mawwāq)." },
+      { q: "Et jeûner les jeudis sans l'avoir promis ?", choix: ["C'est recommandé", "C'est obligatoire", "C'est déconseillé", "C'est interdit"], bonne: 0, explication: "Voir la fiche 07 : le jeûne du lundi et du jeudi est conseillé." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "415" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb à cet endroit. La fiche suit al-Dardīr et les témoins. La page indiquée est celle des segments voisins.",
+      "Texte : « نَذْرَ » chez al-Dardīr, « نَذْرُ » chez les témoins ; même sens (n° 1831).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 517–518 (Shamela 21604, pages 516–517) ; témoins : al-Kharashī et al-ʿAdawī (91/598) ; al-Mawwāq (21611/1000–1001) ; ʿUlaysh (21614/645)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-16",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 16,
+    titre: "Et les gestes de désir, comme le baiser ; interdits si l'on n'est pas sûr de se maîtriser",
+    titre_ar: "وَمُقَدِّمَةُ جِمَاعٍ كَقُبْلَةٍ وَفِكْرٍ إنْ عُلِمَتْ السَّلَامَةُ وَإِلَّا حَرُمَتْ",
+    objectif: "Savoir quelle distance garder avec son conjoint pendant le jeûne.",
+    matn: "وَمُقَدِّمَةُ جِمَاعٍ كَقُبْلَةٍ وَفِكْرٍ إنْ عُلِمَتْ السَّلَامَةُ وَإِلَّا حَرُمَتْ",
+    regle_pratique: "Pendant que tu jeûnes, évite le baiser et les gestes de désir avec ton conjoint. C'est déconseillé si tu es sûr de te maîtriser. C'est interdit si tu en doutes.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Rien à faire si le corps n'a rien laissé échapper. Sinon, le jour est à rattraper ; dans les cas les plus graves, il faut aussi expier."
+    },
+    explication: "Le jeûne ne concerne pas que la nourriture : jusqu'au soir, on s'abstient aussi des rapports. Et ce qui y conduit ? Khalīl cite deux exemples, le plus léger et l'un des plus forts : une pensée, et un baiser, la قُبْلَة (qoubla). Tout ce qui est entre les deux suit la même règle. Une seule question décide : es-tu sûr de toi ? Oui, tu sais que cela n'ira pas plus loin : c'est seulement déconseillé. Non, ou tu hésites : c'est interdit. La tendresse n'est pas visée. Embrasser son conjoint pour lui dire au revoir, ou le consoler, sans chercher le plaisir, n'a rien de déconseillé.",
+    aqwal: [
+      { auteur: "Avis répandu (Zarrūq, par al-Ḥaṭṭāb)", avis: "Le baiser et les gestes semblables sont déconseillés, si l'on est sûr de se maîtriser.", statut: "mashhur" },
+      { auteur: "Zarrūq, d'après Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "En cas de doute, il y a deux avis, « déconseillé » et « interdit » : le second est plus fort.", statut: "rajih" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Celui qui est sûr de lui peut le faire.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : déconseillé si l'on est sûr de soi, interdit sinon. « أَوْ كَانَتْ الْقُبْلَةُ لِوَدَاعٍ أَوْ رَحْمَةً » : un baiser d'au revoir ou de tendresse n'est pas déconseillé (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ce n'est pas égal partout : la pensée est ce qu'il y a de plus léger, les jeux amoureux sont ce qu'il y a de plus déconseillé (at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Le corps se trouble, mais ne laisse rien échapper. Selon Zarrūq, chez al-Ḥaṭṭāb, il faut rattraper, et c'est l'avis répandu. Al-Dasūqī et al-ʿAdawī retiennent l'autre avis de Mālik : on ne doit rien.",
+      "Le désir est allé jusqu'au bout : faut-il aussi expier ? Oui, selon l'avis répandu chez Zarrūq. Al-Dasūqī distingue : oui, si l'on doutait de soi ; mais si l'on était sûr de se maîtriser, seulement quand on a insisté.",
+      "Une pensée ou un regard qui ne dure pas : ce n'est pas déconseillé, selon un maître cité par al-Dasūqī et ʿUlaysh."
+    ],
+    exemple: "Damien part au travail. Il embrasse sa femme sur le front : bonne journée. Tous les deux jeûnent, et tous les deux peuvent continuer. Le soir, après la prière et le repas, ils ont tout leur temps.",
+    erreurs_frequentes: [
+      "Refuser à son conjoint toute parole douce, au nom du jeûne.",
+      "Se dire « on verra bien », alors que l'on se connaît."
+    ],
+    termes: [
+      { ar: "قُبْلَة", translit: "qoubla", def: "Baiser ; sur la bouche, il annule les ablutions même sans plaisir." }
+    ],
+    quiz: [
+      { q: "Tu jeûnes. Un baiser de désir, en étant sûr de te maîtriser, c'est…", choix: ["recommandé", "déconseillé", "interdit dans tous les cas", "obligatoire"], bonne: 1, explication: "« إنْ عُلِمَتْ السَّلَامَةُ » (Khalīl) : déconseillé si l'on est sûr de soi." },
+      { q: "Et si tu n'es pas sûr de toi ?", choix: ["C'est déconseillé", "Cela dépend de l'heure", "C'est interdit", "C'est permis"], bonne: 2, explication: "« وَإِلَّا حَرُمَتْ » (Khalīl) ; le doute suffit (al-Dardīr)." },
+      { q: "Mise en situation : Awa embrasse son mari sur la joue pour lui dire au revoir. Ils jeûnent. Est-ce déconseillé ?", choix: ["Oui, elle doit rattraper", "Oui, elle doit expier", "Oui", "Non, c'est de la tendresse"], bonne: 3, explication: "« أَوْ كَانَتْ الْقُبْلَةُ لِوَدَاعٍ » (al-Dasūqī) : un baiser d'au revoir n'est pas visé." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "416" },
+    alertes: [
+      "Choix de rédaction : mots simples et pudiques. Les textes distinguent plusieurs cas, avec leurs conséquences précises ; la fiche les résume. Le cas de l'esclave (droit ancien), cité par al-Kharashī, n'est pas repris.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 518 (Shamela 21604, page 517) ; témoins : al-Kharashī et al-ʿAdawī (91/598) ; al-Mawwāq (21611/1001–1002) ; ʿUlaysh (21614/645)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-17",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 17,
+    titre: "Et la saignée pour un malade",
+    titre_ar: "وَحِجَامَةُ مَرِيضٍ فَقَطْ",
+    objectif: "Savoir si un malade peut se faire tirer du sang en jeûnant.",
+    matn: "وَحِجَامَةُ مَرِيضٍ فَقَطْ",
+    regle_pratique: "Tu es malade, tu jeûnes, et tu ne sais pas si tu supporterais une saignée ? Attends la nuit : la faire en jeûnant est déconseillé. Si tu sais qu'elle te ferait rompre le jeûne, c'est interdit. Mais si attendre est dangereux, fais-la : c'est obligatoire.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Si l'on doit ensuite rompre le jeûne, on rattrape ce jour, sans expier."
+    },
+    explication: "On peut tirer du sang pour soigner. L'une des façons s'appelle حِجَامَة (hijâma) : des ventouses avec de petites incisions. Elle ne casse pas le jeûne. Alors, où est le risque ? Dans la faiblesse qui suit. Celui qui s'affaiblit trop devra rompre son jeûne. L'école regarde donc ce que tu sais de toi. Tu es sûr de tenir : c'est permis. Tu ne sais pas : c'est déconseillé. Tu sais que tu ne tiendras pas : c'est interdit. Et si le soin ne peut pas attendre ? Alors on ne discute plus : on le fait, même s'il faut rompre le jeûne. Pour le savoir, demande à un médecin.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "La saignée est déconseillée au jeûneur à cause du risque. S'il la supporte, il ne doit rien.", statut: "non_precise" },
+      { auteur: "Al-Ḥaṭṭāb", avis: "Déconseillé si l'on ne connaît pas son état ; permis si l'on se sait assez solide ; et l'inverse pour l'inverse.", statut: "non_precise" },
+      { auteur: "Ibn Nājī (par al-Ḥaṭṭāb)", avis: "Si attendre fait du tort, il faut la faire, même si cela conduit à rompre le jeûne.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : déconseillé au malade qui doute, permis s'il est sûr, « وَإِنْ عَلِمَ عَدَمَهَا حُرِّمَتْ », interdit s'il sait qu'il ne tiendra pas (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui l'a faite en prenant un risque, et doit ensuite rompre son jeûne, n'expie pas : il ne l'a pas rompu exprès (al-Bājī)."
+    ],
+    divergences: [
+      "Un bien-portant qui doute : pour al-Dardīr, ce n'est pas déconseillé. Selon al-Dasūqī, la Mudawwana et ar-Risāla semblent traiter le malade et le bien-portant de la même façon."
+    ],
+    exemple: "Fanta a rendez-vous pour des ventouses. Elle sort d'une bronchite, et sa tête tourne encore. Elle appelle : « Est-ce que cela peut attendre ce soir ? » Le soignant dit oui. Elle décale.",
+    erreurs_frequentes: [
+      "Croire que tirer du sang casse le jeûne à coup sûr.",
+      "Refuser un soin urgent pour sauver sa journée de jeûne."
+    ],
+    termes: [
+      { ar: "حِجَامَة", translit: "hijâma", def: "Pose de ventouses avec incisions, pour tirer du sang." }
+    ],
+    quiz: [
+      { q: "Pourquoi l'école déconseille-t-elle la saignée au malade qui jeûne ?", choix: ["Elle coûte cher", "Elle peut l'affaiblir au point de devoir rompre", "Elle casse le jeûne à coup sûr", "Le sang est interdit à la vue"], bonne: 1, explication: "« مَخَافَةَ التَّغْرِيرِ فَيُؤَدِّي ذَلِكَ إلَى فِطْرِهِ » (al-Kharashī)." },
+      { q: "Tu te connais bien : tu sais que tu la supporteras. Que dit al-Ḥaṭṭāb ?", choix: ["C'est obligatoire", "Il faut rattraper le jour", "C'est permis", "C'est interdit"], bonne: 2, explication: "« فَهِيَ جَائِزَةٌ بِاتِّفَاقٍ » (al-Ḥaṭṭāb) : tous sont d'accord." },
+      { q: "Mise en situation : selon le médecin de Rodrigue, le soin ne peut pas attendre la nuit. Rodrigue jeûne. Que fait-il ?", choix: ["Il attend la nuit", "Il se soigne, même s'il doit rompre le jeûne", "Il attend la fin du ramadan", "Il se soigne et il expie"], bonne: 1, explication: "« وَإِلَّا وَجَبَ عَلَيْهِ فِعْلُ ذَلِكَ وَإِنْ أَدَّى إِلَى الْفِطْرِ » (Ibn Nājī, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "416-417" },
+    alertes: [
+      "Texte : Mawāhib (569/966) porte, d'al-Bājī, « فَإِنِ احْتَجَّ أَحَدٌ » ; lire « اِحْتَجَمَ », « s'il s'est fait saigner », comme chez al-Mawwāq (21611/1002) (n° 1867).",
+      "Al-Dasūqī et al-ʿAdawī renvoient à al-Ḥaṭṭāb pour la différence entre le malade et le bien-portant ; al-Dasūqī y ajoute que ce serait, chez lui, l'avis répandu d'après Ibn Nājī. Ce passage de Mawāhib (569/966) ne distingue pas les deux : il distingue celui qui connaît son état de celui qui l'ignore (n° 1868).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 518 (Shamela 21604, page 517) ; témoins : al-Kharashī et al-ʿAdawī (91/598) ; al-Mawwāq (21611/1002) ; ʿUlaysh (21614/646)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-18",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 18,
+    titre: "Et de jeûner en plus quand on doit encore un vœu ou un rattrapage",
+    titre_ar: "وَتَطَوُّعٌ قَبْلَ نَذْرٍ أَوْ قَضَاءٍ",
+    objectif: "Savoir s'il faut finir ses jeûnes obligatoires avant d'en ajouter.",
+    matn: "وَتَطَوُّعٌ قَبْلَ نَذْرٍ أَوْ قَضَاءٍ",
+    regle_pratique: "Tu dois encore des jours de ramadan, un vœu ou une expiation ? Commence par eux. Ajouter avant cela un jeûne que rien ne t'impose est déconseillé, mais il compte.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le jeûne ajouté est valable, et l'on doit toujours les autres jours."
+    },
+    explication: "Tu as une dette, et tu fais un cadeau. C'est gentil, mais ne fallait-il pas rembourser d'abord ? L'école raisonne ainsi pour le jeûne. Les jours que tu dois passent avant le تَطَوُّع (tatawwouʿ), le jeûne que tu ajoutes de toi-même. Si tu fais l'inverse, ton jeûne est valable : le jour s'y prêtait. Mais ta dette reste entière. Un vœu fixé à une date précise est à part. Avant cette date, tu peux jeûner ce que tu veux. Le jour venu, tu n'as plus le choix : c'est ton vœu, et rien d'autre. Et le jour de ʿArafa, ou ʿAchoura ? Jeûne-les en rattrapant un jour de ramadan. C'est le plus solide des avis.",
+    aqwal: [
+      { auteur: "Ibn Nāfiʿ (aṭ-Ṭirāz, par al-Ḥaṭṭāb)", avis: "Il finit ce jeûne ajouté, puis rattrape ce qu'il doit ; il a eu tort de l'avancer.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Pour ceux qui pensent que l'on doit rattraper sans attendre, il n'aurait pas le droit de jeûner ʿAchoura avant.", statut: "qawl" },
+      { auteur: "Récit d'Ibn Wahb (par al-Dasūqī)", avis: "Pour un jour comme ʿArafa, mieux vaut le jeûner pour lui-même.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : déconseillé, même pour ʿArafa et ʿAchoura, « وَهُوَ كَذَلِكَ عَلَى الرَّاجِحِ », selon l'avis le plus fort (al-Dasūqī).",
+    tarjih_hattab: "Pour al-Ḥaṭṭāb, tout jeûne obligatoire est à traiter comme le vœu : on le fait avant d'en ajouter d'autres.",
+    tanbihat: [
+      "Tu choisis de jeûner autre chose à la date fixée par ton vœu : c'est une faute, et tu dois rattraper le vœu (al-Muntaqā, cité par ath-Thaʿālibī).",
+      "La Mudawwana permet de rattraper le ramadan pendant les premiers jours du mois du pèlerinage. ʿUmar le recommandait."
+    ],
+    divergences: [
+      "La prière : al-Kharashī dit « déconseillé » pour elle aussi. Al-Dasūqī est plus sévère : prier en plus avant de rattraper ses prières obligatoires est interdit.",
+      "Viser les deux à la fois, le rattrapage et le mérite du jour : voir la fiche 07."
+    ],
+    exemple: "Coumba doit trois jours de ramadan, et ʿAchoura approche. Elle se pose la question, puis trouve la solution : ce jour-là, elle rattrape son premier jour. Elle en fait deux autres la semaine suivante. Ensuite, elle jeûnera les lundis, si elle le veut.",
+    erreurs_frequentes: [
+      "Jeûner chawwâl, les lundis et les jeudis, en oubliant les jours que l'on doit.",
+      "Croire qu'un jeûne ajouté remplace un jour de ramadan manqué."
+    ],
+    termes: [
+      { ar: "تَطَوُّع", translit: "tatawwouʿ", def: "Acte d'adoration volontaire, que l'on fait en plus de ce qui est obligatoire." },
+      { ar: "نَذْر", translit: "nadhr", def: "Vœu par lequel on s'oblige à une œuvre." }
+    ],
+    quiz: [
+      { q: "Tu dois deux jours de ramadan. Tu veux aussi jeûner un lundi, en plus. Que faire, de préférence ?", choix: ["Attendre le ramadan suivant", "Jeûner le lundi d'abord", "Rattraper d'abord", "Ne faire ni l'un ni l'autre"], bonne: 2, explication: "« فَيَسْعَى فِي بَرَاءَتِهَا ثُمَّ يَتَطَوَّعُ بِمَا أَحَبَّ » (aṭ-Ṭirāz, par al-Ḥaṭṭāb)." },
+      { q: "Et si tu as déjà jeûné ce lundi ?", choix: ["Il remplace un jour de ramadan", "Tu dois expier", "Il ne vaut rien", "Il est valable, et tu dois toujours tes deux jours"], bonne: 3, explication: "« فَإِنْ تَطَوَّعَ صَحَّ صَوْمُهُ » (aṭ-Ṭirāz, par al-Ḥaṭṭāb)." },
+      { q: "Tu as fait le vœu de jeûner le 3 mars. Peux-tu, ce jour-là, jeûner pour autre chose ?", choix: ["Non", "Oui, mais c'est déconseillé", "Oui, si c'est un jeudi", "Oui"], bonne: 0, explication: "« لَمْ يَجُزْ لَهُ التَّطَوُّعُ فِيهِ » (al-Muntaqā, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Lamine doit un jour de ramadan, et c'est bientôt ʿArafa. Quel est l'avis le plus fort ?", choix: ["Le jeûner en plus, pour lui-même", "Ne pas jeûner", "Jeûner deux fois", "Rattraper ce jour-là"], bonne: 3, explication: "« قَضَاءً أَرْجَحُ وَأَفْضَلُ مِنْ صَوْمِهِ تَطَوُّعًا » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "417" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 518–519 (Shamela 21604, pages 517–518) ; témoins : al-Kharashī (91/599) ; al-Mawwāq (21611/1002–1003) ; ʿUlaysh (21614/646)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-syn",
+    type: "synthese",
+    kitab: "saw", bab: "01", fasl: "02",
+    titre: "Ce qui est recommandé et ce qui est déconseillé au jeûneur",
+    quiz: [
+      { q: "Tu jeûnes, et l'on t'insulte. Que te conseille le hadith ?", choix: ["De rompre ton jeûne", "De rentrer chez toi", "De dire : « Je jeûne »", "De répondre plus fort"], bonne: 2, explication: "Voir la fiche 01." },
+      { q: "Le soleil est couché, tu en es sûr. Et le repas de la nuit ? Quel est le bon rythme ?", choix: ["Attendre que la nuit soit noire", "Rompre tard le soir, manger tôt dans la nuit", "Ne pas manger la nuit", "Rompre vite le soir, manger tard avant l'aube"], bonne: 3, explication: "Voir la fiche 02." },
+      { q: "Mise en situation : Pauline voyage en train, au frais, pendant le ramadan. Qu'est-ce qui est mieux pour elle ?", choix: ["Payer à la place", "Jeûner", "Jeûner jusqu'à midi", "Ne pas jeûner"], bonne: 1, explication: "Voir la fiche 03 : jeûner est mieux pour qui en a la force." },
+      { q: "Quel jeûne efface, espère-t-on, les fautes de deux années ?", choix: ["Les jours blancs", "Le premier de rajab", "ʿArafa, pour ceux qui ne sont pas en pèlerinage", "ʿAchoura"], bonne: 2, explication: "Voir les fiches 04 et 06." },
+      { q: "On t'envoie un message : « Un jour de rajab vaut mille ans. » Que sais-tu de ces récits ?", choix: ["Ils rendent rajab obligatoire", "Ils sont dans le Coran", "Tous les savants les confirment", "Ils sont faibles ou inventés"], bonne: 3, explication: "Voir la fiche 08." },
+      { q: "Comment rattraper ses jours de ramadan, de préférence ?", choix: ["Vite, et à la suite", "Juste avant le ramadan suivant", "Un par an", "Seulement le vendredi"], bonne: 0, explication: "Voir les fiches 10 et 10b ; les espacer reste valable." },
+      { q: "Mise en situation : la grand-mère d'Amine ne peut plus jeûner, ni en été ni en hiver. Que lui conseille l'école ?", choix: ["De faire jeûner Amine à sa place", "De donner un moudd de nourriture par jour", "De jeûner un jour sur deux", "De rattraper plus tard"], bonne: 1, explication: "Voir la fiche 12." },
+      { q: "Que craignait Mālik à propos des jours blancs et des six jours de chawwâl ?", choix: ["Que les gens s'affaiblissent", "Que les gens oublient la prière", "Que les gens les croient obligatoires", "Que la récompense soit trop petite"], bonne: 2, explication: "Voir les fiches 13b et 13c." },
+      { q: "Mise en situation : Jules jeûne, et une dent le fait terriblement souffrir. Que fait-il ?", choix: ["Il se soigne, puis il expie", "Il attend la fête", "Il attend la nuit, quoi qu'il arrive", "Il se soigne sans attendre"], bonne: 3, explication: "Voir la fiche 15." },
+      { q: "Tu dois trois jours de ramadan. Quand jeûner pour toi, en plus ?", choix: ["Après les avoir rattrapés", "Avant, c'est mieux", "Jamais", "Seulement la nuit"], bonne: 0, explication: "Voir la fiche 18." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-322 */
 ]);
