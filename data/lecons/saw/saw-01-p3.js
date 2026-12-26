@@ -1,10 +1,12 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 3 — v1.0
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 3 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-03 (ce qui rend le jeûne valable : le mois, l'intention, et ce dont on s'abstient).
    v1.0 : unité 323 — saw-01-03-01 à -05, celui qui ne sait pas quel mois on est, et l'intention (Mawāhib, t. 2, p. 417–419 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 519–521) (2026-12-26) ; n° 1869 à 1871 ; témoins : al-Kharashī et al-ʿAdawī
-          (91/599–600), al-Mawwāq (21611/1003–1005), ʿUlaysh (21614/646–649). */
+          (91/599–600), al-Mawwāq (21611/1003–1005), ʿUlaysh (21614/646–649).
+   v1.1 : unité 324 — saw-01-03-06 à -10b, une intention pour plusieurs jours, ce qui la coupe, les règles (Mawāhib, t. 2,
+          p. 419–422 ; al-Dardīr / al-Dasūqī, t. 1, p. 521–522) (2026-12-26) ; n° 1872. */
 App.data.ajouterFiches([
   /* Unité 323 — saw-01-03-01 à -05 : ne pas savoir quel mois on est, l’intention de jeûner */
   {
@@ -333,6 +335,285 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 520–521 (Shamela 21604, pages 519–520) ; témoins : al-Kharashī et al-ʿAdawī (91/600) ; al-Mawwāq (21611/1005) ; ʿUlaysh (21614/649)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-323 */
+  /* Unité 324 — saw-01-03-06 à -10b : une intention pour tout le mois, ce qui la coupe, les règles */
+  {
+    id: "saw-01-03-06",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 6,
+    titre: "Une seule intention suffit pour des jours qui doivent se suivre, comme le ramadan",
+    titre_ar: "وَكَفَتْ نِيَّةٌ لِمَا يَجِبُ تَتَابُعُهُ",
+    objectif: "Savoir s'il faut former son intention chaque nuit du ramadan.",
+    matn: "وَكَفَتْ نِيَّةٌ لِمَا يَجِبُ تَتَابُعُهُ",
+    regle_pratique: "Au début du ramadan, décide de jeûner tout le mois : cette seule intention suffit, tant que tu jeûnes sans interruption. La renouveler chaque nuit est recommandé.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Si l'on n'a formé l'intention ni au début du mois ni cette nuit-là, le jour ne compte pas."
+    },
+    explication: "Trente nuits, trente intentions ? Non. Quand des jours de jeûne doivent se suivre, une seule نِيَّة (niyya) vaut pour tous. On la forme la première nuit, après le coucher du soleil. Pourquoi ? Ces jours forment un tout, un peu comme les unités d'une même prière : on ne refait pas son intention à chacune. C'est le cas du ramadan, pour celui qui est en bonne santé et chez lui. C'est aussi le cas des longs jeûnes d'expiation, et d'un vœu à tenir sans interruption. Tu t'es endormi un soir sans penser au lendemain ? Pas d'inquiétude : l'intention du premier soir tient toujours. Mais c'est un minimum. Y penser chaque nuit reste mieux.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Ḥaṭṭāb)", avis: "Une seule intention, la première nuit, suffit pour tout ce qui doit être jeûné à la suite.", statut: "mashhur" },
+      { auteur: "Mālik, dans un autre récit (par al-Ḥaṭṭāb)", avis: "Il faut une intention chaque nuit. Al-Bayān juge cet avis isolé dans l'école.", statut: "shadh" },
+      { auteur: "Al-Qāḍī ʿIyāḍ et ash-Shabībī (par al-Ḥaṭṭāb)", avis: "Renouveler l'intention chaque nuit du ramadan est recommandé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : une seule suffit pour ce qui doit se suivre, « كَالْعِبَادَةِ الْوَاحِدَةِ », comme une seule adoration (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui est malade ou en voyage n'est pas dans ce cas : voir la fiche 08."
+    ],
+    divergences: [],
+    exemple: "Premier soir du ramadan. Mamadou se dit : « Je jeûne ce mois. » Le douzième soir, épuisé, il s'endort sur le canapé à vingt et une heures, et se réveille à huit heures. Il n'a pensé à rien, ni mangé la nuit. Sa journée de jeûne est valable.",
+    erreurs_frequentes: [
+      "Croire que sa journée est perdue parce que l'on s'est endormi sans y penser.",
+      "Oublier de former l'intention la toute première nuit."
+    ],
+    termes: [
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." },
+      { ar: "تَتَابُع", translit: "tatâbouʿ", def: "Fait de se suivre sans interruption ; ici, enchaîner les jours de jeûne sans en sauter." }
+    ],
+    quiz: [
+      { q: "Tu es chez toi, en bonne santé. Combien d'intentions faut-il, au minimum, pour tout le ramadan ?", choix: ["Aucune", "Une seule, la première nuit", "Trente", "Deux"], bonne: 1, explication: "« يَكْفِي فِيهِ نِيَّةٌ وَاحِدَةٌ فِي أَوَّلِ لَيْلَةٍ » (al-Ḥaṭṭāb)." },
+      { q: "Et la renouveler chaque nuit ?", choix: ["C'est interdit", "Cela annule la première", "C'est obligatoire", "C'est recommandé"], bonne: 3, explication: "« يُسْتَحَبُّ تَجْدِيدُ النِّيَّةِ لِكُلِّ يَوْمٍ مِنْ رَمَضَانَ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le quinzième soir, Clara s'endort sans penser au jeûne. Elle a jeûné tous les jours jusque-là. Son lendemain compte-t-il ?", choix: ["Oui", "Non, et elle doit expier", "Oui, si elle se réveille avant midi", "Non"], bonne: 0, explication: "« فَكَفَتْ النِّيَّةُ الْوَاحِدَةُ » (al-Dardīr) : celle du premier soir suffit." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "419" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 521 (Shamela 21604, page 520) ; témoins : al-Kharashī et al-ʿAdawī (91/600–601) ; al-Mawwāq (21611/1006) ; ʿUlaysh (21614/650)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-07",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 7,
+    titre: "Mais non pour des jours que l'on fait se suivre par choix, ni pour un jour fixe",
+    titre_ar: "لَا مَسْرُودٍ وَيَوْمٍ مُعَيَّنٍ وَرُوِيَتْ عَلَى الِاكْتِفَاءِ فِيهِمَا",
+    objectif: "Savoir quels jeûnes demandent une intention chaque nuit.",
+    matn: "لَا مَسْرُودٍ وَيَوْمٍ مُعَيَّنٍ وَرُوِيَتْ عَلَى الِاكْتِفَاءِ فِيهِمَا",
+    regle_pratique: "Tu jeûnes plusieurs jours de suite par choix, tu rattrapes des jours de ramadan, ou tu jeûnes tous les lundis ? Forme ton intention chaque nuit : une seule pour l'ensemble ne suffit pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Un jour commencé sans intention ne compte pas."
+    },
+    explication: "Pourquoi une seule intention suffit-elle en ramadan, mais pas ici ? Parce qu'ici, rien ne t'oblige à continuer. Enchaîner des jours par choix s'appelle سَرْدُ الصَّوْمِ (sardou s-sawm). Tu pourrais t'arrêter demain : chaque jour est donc une décision nouvelle. Même chose pour celui qui rattrape cinq jours de ramadan à la suite : il a le droit de les espacer. Même chose pour celui qui jeûne tous les lundis, y compris s'il en a fait le vœu. Le moyen le plus simple ? Se le dire le soir : « Demain, je jeûne. »",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Kharashī) ; Ibn al-Qāsim (al-Bayān, par al-Kharashī)", avis: "Il faut une intention chaque nuit.", statut: "non_precise" },
+      { auteur: "Mālik, dans al-Mabsūṭ et al-Wāḍiḥa (Ibn Rushd, par al-Ḥaṭṭāb)", avis: "Celui qui a l'habitude d'enchaîner les jours n'a pas besoin d'une intention chaque nuit.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Pour des jours que l'on peut espacer, une seule intention suffit si l'on a décidé dès le début de les enchaîner. Sinon, il en faut une par jour, et personne ne dit le contraire.", statut: "qawl" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Peut-être Mālik ne pensait-il qu'au cas du vœu.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَا بُدَّ مِنْ تَجْدِيدِ النِّيَّةِ لِكُلِّ لَيْلَةٍ » (al-Dardīr). Il juge faible l'autre lecture de la Mudawwana, que Khalīl signale.",
+    tarjih_hattab: "Khalīl dit que la Mudawwana a été transmise de deux façons sur ce point. Al-Ḥaṭṭāb a cherché : il n'a trouvé personne qui le rapporte.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Leïla rattrape quatre jours de ramadan, du lundi au jeudi. Chaque soir, en réglant son réveil, elle se dit : « Demain, je jeûne. » Le mercredi soir, elle oublie. Au réveil, il est sept heures. Elle ne jeûne pas ce jeudi : elle fera son dernier jour plus tard.",
+    erreurs_frequentes: [
+      "Croire que l'habitude remplace l'intention.",
+      "Traiter le rattrapage comme le ramadan lui-même."
+    ],
+    termes: [
+      { ar: "سَرْدُ الصَّوْمِ", translit: "sardou s-sawm", def: "Enchaîner des jours de jeûne les uns après les autres." },
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." }
+    ],
+    quiz: [
+      { q: "Tu rattrapes trois jours de ramadan à la suite. Quand former ton intention ?", choix: ["Ce n'est pas utile", "Une fois, la première nuit", "Chaque nuit", "Le matin, avant de travailler"], bonne: 2, explication: "« مَنْ أَرَادَ قَضَاءَ رَمَضَانَ مُتَتَابِعًا » (al-Ḥaṭṭāb) : il est cité parmi ceux qui la renouvellent chaque nuit." },
+      { q: "Pourquoi le ramadan est-il traité autrement ?", choix: ["Il est plus court", "Ses jours doivent obligatoirement se suivre", "Il a lieu en été", "Il est plus facile"], bonne: 1, explication: "« لِجَوَازِ فِطْرِهِ » (al-Abharī, par al-Mawwāq) : ici, on a le droit de ne pas jeûner ; en ramadan, non." },
+      { q: "Mise en situation : Augustin jeûne tous les lundis depuis un an. Ce lundi, il se réveille à huit heures. Il n'y avait pas pensé la veille. Son jeûne serait-il valable ?", choix: ["Non", "Oui, s'il n'a pas mangé", "Oui, grâce à l'habitude", "Oui, si c'est un vœu"], bonne: 0, explication: "« لَا بُدَّ لَهُمَا مِنْ التَّبْيِيتِ فِي كُلِّ لَيْلَةٍ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "419-420" },
+    alertes: [
+      "Texte : la phrase de Khalīl est mal vocalisée dans Mawāhib : « وَيَوْمٌ مُعِيَّنٌ، وَرُويْتُ » ; lire « وَيَوْمٍ مُعَيَّنٍ وَرُوِيَتْ » (n° 1832).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 521 (Shamela 21604, page 520) ; témoins : al-Kharashī et al-ʿAdawī (91/601) ; al-Mawwāq (21611/1006–1007) ; ʿUlaysh (21614/650)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-08",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 8,
+    titre: "Ni après une interruption, comme une maladie ou un voyage",
+    titre_ar: "لَا إنْ انْقَطَعَ تَتَابُعُهُ بِكَمَرَضٍ أَوْ سَفَرٍ",
+    objectif: "Savoir quand refaire son intention au milieu du ramadan.",
+    matn: "لَا إنْ انْقَطَعَ تَتَابُعُهُ بِكَمَرَضٍ أَوْ سَفَرٍ",
+    regle_pratique: "Une maladie, un voyage ou les règles ont coupé ton ramadan ? L'intention du premier soir ne suffit plus. Si tu jeûnes malade ou en voyage, forme-la chaque nuit. Quand tout est fini, forme-la de nouveau pour le reste du mois.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Les jours commencés sans nouvelle intention ne comptent pas."
+    },
+    explication: "L'intention du premier soir est comme un fil tendu sur tout le mois. Certaines choses le coupent. La maladie et le voyage, d'abord : on a alors le droit de ne pas jeûner. Les jours ne doivent plus se suivre, et chaque jour redevient un choix. Même si tu jeûnes quand même, il te faut donc une نِيَّة (niyya) chaque nuit. Les règles et l'accouchement, ensuite. La perte de connaissance aussi. Une fois rentré, guérie ou purifiée, combien d'intentions ? Une seule, pour tout ce qui reste.",
+    aqwal: [
+      { auteur: "Mālik, dans al-ʿUtbiyya (par al-Ḥaṭṭāb)", avis: "Celui qui jeûne le ramadan en voyage forme son intention chaque nuit.", statut: "non_precise" },
+      { auteur: "Mālik, dans al-Mabsūṭ (par al-Ḥaṭṭāb)", avis: "S'il continue de jeûner en voyage, la première intention lui suffit.", statut: "qawl" },
+      { auteur: "Avis répandu (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "Celui qui a cessé de jeûner pour une maladie, des règles, un voyage ou par oubli renouvelle son intention.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : il faut la renouveler, « وَلَوْ اسْتَمَرَّ صَائِمًا », même si l'on a continué de jeûner (al-Dardīr) ; « وَهَذَا هُوَ الْمُعْتَمَدُ » (al-Dasūqī).",
+    tarjih_hattab: "Celui qui rompt son jeûne exprès, sans excuse, doit lui aussi refaire son intention.",
+    tanbihat: [
+      "Tu tombes malade ou tu pars au milieu de la journée : ton intention tient pour ce jour-là. C'est à partir de la nuit suivante qu'il faut la refaire (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Tu as mangé par oubli en pleine journée. Chez al-Ḥaṭṭāb, qui suit at-Tawḍīḥ, il faut refaire l'intention. Al-Dasūqī et al-ʿAdawī retiennent que non : le fil n'est pas coupé. Il l'est, en revanche, si l'on a décidé la nuit de ne pas jeûner, même par oubli.",
+      "Quelqu'un t'a forcé à manger : les savants hésitent entre le cas de l'oubli (al-Lakhmī) et celui de la maladie (Ibn Yūnus)."
+    ],
+    exemple: "Aminata a ses règles du dixième au quinzième jour. Le soir du quinzième, elles sont finies. Elle se dit : « Je jeûne le reste du mois. » C'est suffisant. Son mari Vincent, lui, part trois jours en déplacement, et continue de jeûner : pendant ces trois jours, il forme son intention chaque soir.",
+    erreurs_frequentes: [
+      "Reprendre le jeûne après ses règles sans y penser la veille.",
+      "Croire qu'en voyage, l'intention du début du mois suffit encore."
+    ],
+    termes: [
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." },
+      { ar: "حَيْض", translit: "ḥayd", def: "Règles, menstrues." }
+    ],
+    quiz: [
+      { q: "Tu as été malade trois jours, sans jeûner. Tu es guéri. Que fais-tu avant de reprendre ?", choix: ["Une nouvelle intention, chaque heure", "Une nouvelle intention, pour le reste du mois", "Rien, celle du début suffit", "Une expiation"], bonne: 1, explication: "« يَكْتَفِي بِنِيَّةٍ وَاحِدَةٍ لِجَمِيعِ مَا بَقِيَ » (al-Dasūqī)." },
+      { q: "Mise en situation : Basile voyage pendant une semaine de ramadan, et choisit de jeûner. Quand forme-t-il son intention ?", choix: ["Chaque nuit", "Jamais", "Une fois pour la semaine", "Au retour"], bonne: 0, explication: "« بَلْ لَا بُدَّ مِنْ التَّبْيِيتِ كُلَّ لَيْلَةٍ » (al-Dardīr)." },
+      { q: "Tu tombes malade à midi, et tu tiens jusqu'au soir. Ce jour est-il valable ?", choix: ["Seulement si tu manges un peu", "Oui", "Seulement si tu refais l'intention à midi", "Non"], bonne: 1, explication: "Al-Ḥaṭṭāb : la maladie survenue dans la journée ne coupe pas l'intention de ce jour-là." },
+      { q: "Des règles finies le quinzième soir : que faut-il pour jeûner le lendemain ?", choix: ["Rien de plus", "Attendre deux jours", "L'accord d'un savant", "Une nouvelle intention"], bonne: 3, explication: "« فَلَا تَكْفِي النِّيَّةُ الْأُولَى » (al-Dardīr) : al-Dardīr cite les règles parmi ces interruptions." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "420-421" },
+    alertes: [
+      "Texte : « بِمَرَضٍ » dans Mawāhib, « بِكَمَرَضٍ » ailleurs : « comme une maladie », ce qui ouvre la règle aux cas semblables (n° 1833).",
+      "Texte : Mawāhib (569/971) cite deux fois la même phrase d'at-Talqīn, d'abord avec « أَوْ لَا يَنْقَطِعُ اسْتِدَامَتُهَا », puis avec « وَلَا يُقْطَعُ اسْتِدَامَتُهَا ». La seconde forme convient au sens : l'intention du jour en cours n'est pas coupée (n° 1872).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 521 (Shamela 21604, page 520) ; témoins : al-Kharashī et al-ʿAdawī (91/601) ; al-Mawwāq (21611/1007–1008) ; ʿUlaysh (21614/650–651)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-09",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 9,
+    titre: "Les règles empêchent de jeûner",
+    titre_ar: "وَبِنَقَاءٍ",
+    objectif: "Savoir que l'on ne jeûne pas pendant ses règles.",
+    matn: "وَبِنَقَاءٍ",
+    regle_pratique: "Pendant tes règles, ou tant que tu saignes après un accouchement, ne jeûne pas : ce jeûne ne serait pas valable. Tu rattraperas ces jours plus tard.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Pendant ces jours, le jeûne n'est ni obligatoire ni valable. On les rattrape."
+    },
+    explication: "Khalīl n'emploie qu'un mot : نَقَاء (naqâ'), l'absence de sang. Pour qu'un jour de jeûne compte, il faut qu'il soit sans sang du début à la fin : ni celui des règles, le حَيْض (ḥayd), ni celui qui suit un accouchement, le نِفَاس (nifâs). Si les règles arrivent à seize heures, ce jour ne compte donc pas. Et si elles se terminent à seize heures ? Lui non plus. Dans ce cas, inutile de s'abstenir jusqu'au soir : Mālik dit qu'elle mange le reste de la journée. Rien de tout cela n'est une faute. Elle n'était pas obligée de jeûner. Elle rattrape, et c'est tout.",
+    aqwal: [
+      { auteur: "Al-Ḥaṭṭāb", avis: "L'absence de sang, toute la journée, est une condition du jeûne. Tous sont d'accord là-dessus.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Le jeûne ne leur est pas obligatoire, et il n'est pas valable ; mais le rattrapage est obligatoire.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est une condition pour que le jeûne soit valable, et aussi pour qu'il soit obligatoire, « شَرْطُ وُجُوبٍ أَيْضًا » (al-Dardīr).",
+    tarjih_hattab: "Un commentateur avait écrit que, pour la plupart des savants, ce n'est pas une condition de validité. Al-Ḥaṭṭāb le corrige : personne ne conteste que c'en est une.",
+    tanbihat: [],
+    divergences: [
+      "Al-Dasūqī préfère parler d'un empêchement plutôt que d'une condition. En pratique, rien ne change."
+    ],
+    exemple: "Dix-sept heures, un jour de ramadan. Judith découvre que ses règles ont commencé. Elle boit un verre d'eau. Elle note la date dans son téléphone : un jour à rattraper. Sa fille lui demande si c'est grave. « Pas du tout, c'est prévu. »",
+    erreurs_frequentes: [
+      "Continuer de jeûner pendant ses règles, par scrupule.",
+      "S'interdire de manger le reste du jour, une fois les règles arrivées ou finies.",
+      "Oublier de noter les jours à rattraper."
+    ],
+    termes: [
+      { ar: "نَقَاء", translit: "naqâ'", def: "Netteté : jours où la femme ne voit pas de sang." },
+      { ar: "حَيْض", translit: "ḥayd", def: "Règles, menstrues." },
+      { ar: "نِفَاس", translit: "nifâs", def: "Lochies : sang qui suit l'accouchement." }
+    ],
+    quiz: [
+      { q: "Une femme a ses règles pendant le ramadan. Que fait-elle ?", choix: ["Elle ne jeûne pas, et ne rattrape pas", "Elle jeûne sans rattraper", "Elle ne jeûne pas, et rattrape", "Elle jeûne, et rattrape"], bonne: 2, explication: "« لَكِنْ الْقَضَاءُ وَاجِبٌ عَلَيْهِمَا » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "Ses règles se terminent à midi. Doit-elle s'abstenir jusqu'au soir ?", choix: ["Seulement si elle s'est lavée", "Non, elle peut manger", "Oui, c'est obligatoire", "Oui, et ce jour compte"], bonne: 1, explication: "« فَلْتُفْطِرْ بَقِيَّةَ يَوْمِهَا » (Mālik, par al-Mawwāq)." },
+      { q: "Mise en situation : les règles d'Oumou commencent dix minutes avant le coucher du soleil. Ce jour compte-t-il ?", choix: ["Oui, si elle n'a pas mangé", "Oui, il ne restait que dix minutes", "Non, elle le rattrape", "Oui, à moitié"], bonne: 2, explication: "« يُرِيدُ فِي جَمِيعِ النَّهَارِ » (al-Ḥaṭṭāb) : il faut toute la journée sans sang." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "421" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 521 (Shamela 21604, page 520) ; témoins : al-Kharashī et al-ʿAdawī (91/601) ; al-Mawwāq (21611/1008) ; ʿUlaysh (21614/651)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-10",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 10,
+    titre: "Elles finissent juste avant l'aube : on doit jeûner ce jour-là",
+    titre_ar: "وَوَجَبَ إنْ طَهُرَتْ قَبْلَ الْفَجْرِ وَإِنْ لَحْظَةً",
+    objectif: "Savoir si l'on jeûne quand les règles finissent avant l'aube.",
+    matn: "وَوَجَبَ إنْ طَهُرَتْ قَبْلَ الْفَجْرِ وَإِنْ لَحْظَةً",
+    regle_pratique: "Tes règles se terminent avant l'aube, même d'un instant ? Jeûne ce jour-là : c'est obligatoire. Décide de jeûner avant l'aube ; tu pourras te laver après.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Ce jour est dû comme les autres jours du ramadan."
+    },
+    explication: "Il est cinq heures. L'aube est à cinq heures cinq. Elle voit que ses règles sont finies. A-t-elle le temps de se laver ? Non. Peu importe. Pour la prière, il faut le غُسْل (ghousl), les ablutions majeures. Pour le jeûne, non. Il suffit que le sang se soit arrêté, et qu'elle ait décidé de jeûner. Elle se lavera après l'aube, pour prier. Certaines femmes ont l'habitude d'attendre un signe précis avant de se dire purifiées. Ici, elles n'attendent pas : le premier signe de fin suffit.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Ḥaṭṭāb)", avis: "Elle doit jeûner, même si ses règles finissent un instant avant l'aube.", statut: "mashhur" },
+      { auteur: "Ibn al-Mājishūn (par al-Ḥaṭṭāb)", avis: "S'il ne restait pas assez de temps pour se laver, ce jour ne compte pas.", statut: "qawl" },
+      { auteur: "Muḥammad ibn Maslama (par al-Ḥaṭṭāb)", avis: "Elle jeûne, et elle rattrape.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : dès qu'elle voit un signe de fin avant l'aube, elle doit jeûner. Même si ce signe apparaît au moment de l'aube, son jeûne est valable si elle en forme l'intention aussitôt : « صَحَّ صَوْمُهَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Son jeûne est valable même si elle ne s'est pas lavée du tout (al-Dasūqī). Mais elle ne peut pas prier dans cet état : elle se lave donc sans tarder."
+    ],
+    exemple: "Fatou se réveille un quart d'heure avant l'aube. Ses règles sont finies. Elle mange deux dattes, se dit : « Je jeûne aujourd'hui », et boit un verre d'eau. L'aube arrive. Alors elle se lave, puis elle prie.",
+    erreurs_frequentes: [
+      "Ne pas jeûner, parce que l'on n'a pas eu le temps de se laver.",
+      "Oublier de former son intention avant l'aube.",
+      "Repousser le lavage, et manquer la prière de l'aube."
+    ],
+    termes: [
+      { ar: "غُسْل", translit: "ghousl", def: "Lavage majeur : purification de tout le corps, distincte des ablutions." },
+      { ar: "جُفُوف", translit: "joufoûf", def: "Sécheresse : signe de la fin des règles ; le linge introduit dans le sexe ressort sans sang, sans jaunâtre ni trouble." }
+    ],
+    quiz: [
+      { q: "Tes règles finissent cinq minutes avant l'aube. Que fais-tu ce jour-là ?", choix: ["Tu manges", "Tu jeûnes jusqu'à midi", "Tu attends le lendemain", "Tu jeûnes"], bonne: 3, explication: "« وَإِنْ كَانَ ذَلِكَ بِلَحْظَةٍ » (al-Kharashī) : même un instant suffit." },
+      { q: "Tu n'as pas eu le temps de te laver avant l'aube. Ton jeûne compte-t-il ?", choix: ["Non, et tu expies", "Oui, si tu le rattrapes", "Oui", "Non"], bonne: 2, explication: "« الطَّهَارَةَ لَيْسَتْ شَرْطًا فِي الصَّوْمِ » (al-Dasūqī)." },
+      { q: "Mise en situation : les règles de Sabrina finissent à quatre heures. Elle le voit, et se rendort sans décider de jeûner. Elle se réveille après l'aube. Ce jour compte-t-il ?", choix: ["Oui, car elle dormait", "Oui", "Oui, si elle s'était lavée", "Non, il manque l'intention"], bonne: 3, explication: "Voir les fiches 05 et 08 : après des règles, il faut une nouvelle intention, avant l'aube." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "421-422" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 521–522 (Shamela 21604, pages 520–521) ; témoins : al-Kharashī et al-ʿAdawī (91/601) ; al-Mawwāq (21611/1008) ; ʿUlaysh (21614/651)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-10b",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 10,
+    titre: "Avant ou après l'aube ? Dans le doute, elle jeûne et rattrape",
+    titre_ar: "وَمَعَ الْقَضَاءِ إنْ شَكَّتْ",
+    objectif: "Savoir quoi faire quand on ne sait pas si les règles ont fini avant ou après l'aube.",
+    matn: "وَمَعَ الْقَضَاءِ إنْ شَكَّتْ",
+    regle_pratique: "Tu te réveilles après l'aube, tes règles sont finies, et tu ne sais pas depuis quand ? Abstiens-toi jusqu'au soir, et rattrape aussi ce jour.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si elle ne s'abstient pas, il semble qu'elle n'ait pas à expier (al-Dasūqī)."
+    },
+    explication: "Sept heures du matin. Plus de sang. Mais quand s'est-il arrêté ? À quatre heures ? À six ? Impossible à dire. L'école lui demande deux choses, et chacune répond à une possibilité. Le sang s'est peut-être arrêté avant l'aube : alors ce jour était dû, et elle s'abstient jusqu'au soir. Il s'est peut-être arrêté après : alors ce jour ne vaut rien, et elle le rattrape. Mālik résume : une obligation ne disparaît pas sans certitude. Et si elle sait que c'était après l'aube ? Là, il n'y a pas de doute : elle peut manger, et elle rattrape (fiche 09).",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Elle jeûne ce jour, et elle le rattrape.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَوَجَبَ عَلَيْهَا الصَّوْمُ مَعَ الْقَضَاءِ », les deux sont obligatoires (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "La prière, c'est différent. Elle ne sait pas si le sang s'est arrêté avant la fin du temps de la prière de la nuit ? Elle n'a pas à la rattraper. Pour la prière, l'heure est passée ; pour le jeûne, la journée est encore là (al-Dasūqī et ʿUlaysh)."
+    ],
+    exemple: "Élodie se réveille à sept heures. La veille, à minuit, elle saignait encore. Ce matin, plus rien. Elle ne peut pas savoir. Elle ne mange pas jusqu'au soir, et note : « Un jour à rattraper. » Le lendemain, tout est clair : elle jeûne normalement.",
+    erreurs_frequentes: [
+      "Manger, en se disant : « De toute façon, je rattraperai. »",
+      "Ne pas rattraper, parce que l'on s'est abstenue jusqu'au soir."
+    ],
+    termes: [
+      { ar: "حَيْض", translit: "ḥayd", def: "Règles, menstrues." },
+      { ar: "شَكّ", translit: "chakk", def: "Doute : les deux possibilités se valent." }
+    ],
+    quiz: [
+      { q: "Tu te réveilles après l'aube. Tes règles ont fini dans la nuit ou au matin, tu l'ignores. Que fais-tu ?", choix: ["Tu t'abstiens, et tu rattrapes", "Tu manges, sans rattraper", "Tu manges, et tu rattrapes", "Tu t'abstiens, sans rattraper"], bonne: 0, explication: "« فَلْتَصُمْ يَوْمَهَا ذَلِكَ وَتَقْضِيهِ » (Mālik, par al-Mawwāq)." },
+      { q: "Pourquoi rattraper, puisqu'elle s'est abstenue ?", choix: ["Elle a oublié de se laver", "C'est une punition", "Le sang s'est peut-être arrêté après l'aube", "Elle a mal dormi"], bonne: 2, explication: "« وَالْقَضَاءُ لِاحْتِمَالِهِ بَعْدَهُ » (al-Dasūqī)." },
+      { q: "Mise en situation : Maïssa est certaine que ses règles ont fini à neuf heures du matin. Que fait-elle ?", choix: ["Elle peut manger, et elle rattrape", "Elle s'abstient, et ce jour compte", "Elle ne rattrape pas", "Elle s'abstient, et elle expie"], bonne: 0, explication: "« إنْ رَأَتْ الطُّهْرَ بَعْدَ الْفَجْرِ » (Mālik, par al-Mawwāq) : il n'y a pas de doute, voir la fiche 09." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "421-422" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : il est commenté d'après al-Dardīr et les témoins. Les pages indiquées sont celles des segments voisins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 522 (Shamela 21604, page 521) ; témoins : al-Kharashī et al-ʿAdawī (91/601) ; al-Mawwāq (21611/1008) ; ʿUlaysh (21614/651)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-324 */
 ]);
