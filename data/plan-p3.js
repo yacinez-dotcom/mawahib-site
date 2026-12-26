@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.17 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.18 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -56,7 +56,11 @@
    v1.17 : faṣl zak-01-06 (mines et trésors enfouis), 22 segments : 19 lemmes du « ص » de Mawāhib (t. 2, p. 334–342, Shamela
           569/884–892), dont un découpé en deux, et 2 segments sans « ص », d'après al-Dardīr (t. 1, p. 486–492, Shamela 21604/485–491),
           contrôlés sur al-Kharashī (91/561–566), al-Mawwāq (21611/920–928), ʿUlaysh (21614/600–605) et le Mukhtaṣar seul
-          (11355/85–86) (unité 293, n° 1729 à 1739). Titre du faṣl zak-01-05 : « biens d'un waqf » au lieu de « biens légués ». */
+          (11355/85–86) (unité 293, n° 1729 à 1739). Titre du faṣl zak-01-05 : « biens d'un waqf » au lieu de « biens légués ».
+   v1.18 : faṣl zak-01-07 (« فَصْلٌ وَمَصْرِفُهَا … », à qui l'on donne la zakât, et comment), 70 segments : 43 lemmes du « ص » de Mawāhib (t. 2,
+          p. 342–364, Shamela 569/892–914 ; 41 annoncés en v1.7) et 27 segments sans « ص », d'après al-Dardīr (t. 1, p. 492–504, Shamela
+          21604/491–503), contrôlés sur al-Kharashī (91/566–582), al-Mawwāq (21611/929–959), ʿUlaysh (21614/605–623) et le
+          Mukhtaṣar seul (11355/87–88) (unité 298, n° 1757 à 1772). */
 App.data.completerPlan({
   kutub: [
     {
@@ -701,12 +705,83 @@ App.data.completerPlan({
                 { id: "zak-01-06-19", titre: "Ce que la mer rejette, comme l'ambre gris, est à celui qui le trouve, sans cinquième à donner", titre_ar: "وَمَا لَفَظَهُ الْبَحْرُ كَعَنْبَرٍ فَلِوَاجِدِهِ بِلَا تَخْمِيسٍ" } /* t. 2, p. 340 */
               ]
             },
-            /* zak-01-07 — t. 2, p. 342–364 (569/892–914) — 41 lemmes ; al-Dardīr, t. 1, p. 492–504 (21604/491–503) ; masāʾil à relever */
+            /* zak-01-07 — t. 2, p. 342–364 (569/892–914) — 43 lemmes du « ص », en 43 numéros, et 27 segments sans « ص » ; al-Dardīr, t. 1, p. 492–504 (21604/491–503) */
             {
               id: "zak-01-07",
               titre: "À qui l'on donne la zakât, et comment on la donne",
               titre_ar: "فَصْلٌ وَمَصْرِفُهَا فَقِيرٌ وَمِسْكِينٌ",
-              masail: []
+              masail: [
+                { id: "zak-01-07-01", titre: "Le pauvre et le démuni reçoivent la zakât ; le démuni est le plus dans le besoin", titre_ar: "وَمَصْرِفُهَا فَقِيرٌ وَمِسْكِينٌ وَهُوَ أَحْوَجُ" }, /* t. 2, p. 342 */
+                { id: "zak-01-07-02", titre: "On les croit sur parole, sauf si quelque chose fait douter", titre_ar: "وَصُدِّقَا إلَّا لِرِيبَةٍ" }, /* t. 2, p. 342 (n° 1757) */
+                { id: "zak-01-07-02b", titre: "À condition qu'ils soient musulmans et libres (la seconde condition relève du droit ancien)", titre_ar: "إنْ أَسْلَمَ وَتَحَرَّرَ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 492 */
+                { id: "zak-01-07-03", titre: "Et que ni leurs biens, ni une prise en charge, ni un métier ne leur suffisent", titre_ar: "وَعَدِمَ كِفَايَةً بِقَلِيلٍ أَوْ إنْفَاقٍ أَوْ صَنْعَةٍ" }, /* t. 2, p. 342 ; « ص » : « وَعَدَمُ كِفَايَةٍ » (n° 1758) */
+                { id: "zak-01-07-04", titre: "Et qu'ils ne descendent pas de Hāshim, l'ancêtre du Prophète ; pour al-Muṭṭalib, les textes divergent", titre_ar: "وَعَدَمِ بُنُوَّةٍ لِهَاشِمٍ لَا الْمُطَّلِبِ" }, /* t. 2, p. 344 ; « ص » : « لِهَاشِمٍ وَالْمُطَّلِبِ » (n° 1759) */
+                { id: "zak-01-07-05", titre: "Effacer la dette d'un homme sans ressources ne compte pas comme zakât", titre_ar: "كَحَسْبٍ عَلَى عَدِيمٍ" }, /* t. 2, p. 345 ; « ص » : « كَحَسَبٍ » (n° 1760) */
+                { id: "zak-01-07-06", titre: "On peut la donner aux affranchis de la famille de Hāshim (droit ancien)", titre_ar: "وَجَازَ لِمَوْلَاهُمْ" }, /* t. 2, p. 345 */
+                { id: "zak-01-07-07", titre: "On peut la donner à quelqu'un qui est capable de gagner sa vie", titre_ar: "وَقَادِرٍ عَلَى الْكَسْبِ" }, /* t. 2, p. 346 */
+                { id: "zak-01-07-08", titre: "Et à quelqu'un qui possède le minimum soumis à la zakât, si cela ne lui suffit pas pour l'année", titre_ar: "وَمَالِكِ نِصَابٍ" }, /* t. 2, p. 346 ; « ص » : « وَمَالِكُ النِّصَابِ » (n° 1761) */
+                { id: "zak-01-07-09", titre: "On peut donner plus que ce minimum, jusqu'à ce qu'il faut pour vivre une année", titre_ar: "وَدَفْعُ أَكْثَرَ مِنْهُ وَكِفَايَةِ سَنَةٍ" }, /* t. 2, p. 348 */
+                { id: "zak-01-07-10", titre: "La donner à celui qui te doit de l'argent, puis la reprendre en paiement ? Les savants divergent", titre_ar: "وَفِي جَوَازِ دَفْعِهَا لِمَدِينٍ ثُمَّ أَخْذِهَا تَرَدُّدٌ" }, /* t. 2, p. 348 */
+                { id: "zak-01-07-11", titre: "Ceux qui collectent la zakât et la distribuent en reçoivent une part", titre_ar: "وَجَابٍ وَمُفَرِّقٌ" }, /* t. 2, p. 349 */
+                { id: "zak-01-07-11b", titre: "S'ils sont libres, honnêtes et instruits de ses règles, et ne sont ni descendants de Hāshim ni non-musulmans", titre_ar: "حُرٌّ عَدْلٌ عَالِمٌ بِحُكْمِهَا غَيْرُ هَاشِمِيٍّ وَكَافِرٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 495 */
+                { id: "zak-01-07-11c", titre: "Même s'ils sont riches ; et on les paie en premier", titre_ar: "وَإِنْ غَنِيًّا وَبُدِئَ بِهِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 495 */
+                { id: "zak-01-07-12", titre: "Le collecteur pauvre reçoit aux deux titres", titre_ar: "وَأَخَذَ الْفَقِيرُ بِوَصْفَيْهِ" }, /* t. 2, p. 349 (n° 1761) */
+                { id: "zak-01-07-12b", titre: "Le gardien de la zakât al-fitr n'est pas payé sur elle", titre_ar: "وَلَا يُعْطَى حَارِسُ الْفِطْرَةِ مِنْهَا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 495 (n° 1761) */
+                { id: "zak-01-07-12c", titre: "Un non-musulman dont on veut gagner le cœur à l'islam ; cette règle demeure", titre_ar: "وَمُؤَلَّفٌ كَافِرٌ لِيُسْلِمَ وَحُكْمُهُ بَاقٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 495 */
+                { id: "zak-01-07-12d", titre: "Un esclave croyant, même avec un défaut, acheté avec la zakât pour être libéré (droit ancien)", titre_ar: "وَرَقِيقٌ مُؤْمِنٌ وَلَوْ بِعَيْبٍ يُعْتَقُ مِنْهَا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 496 */
+                { id: "zak-01-07-13", titre: "Mais pas celui dont la libération est déjà engagée (droit ancien)", titre_ar: "لَا عَقْدَ حُرِّيَّةٍ فِيهِ" }, /* t. 2, p. 350 */
+                { id: "zak-01-07-13b", titre: "Le lien de patronage de l'affranchi revient à l'ensemble des musulmans (droit ancien)", titre_ar: "وَوَلَاؤُهُ لِلْمُسْلِمِينَ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 496 */
+                { id: "zak-01-07-14", titre: "Et si celui qui donne se réserve ce lien (droit ancien)", titre_ar: "وَإِنْ اشْتَرَطَهُ لَهُ" }, /* t. 2, p. 350 ; deux lectures chez al-Dardīr */
+                { id: "zak-01-07-15", titre: "Racheter un prisonnier avec sa zakât ne suffit pas pour s'en acquitter", titre_ar: "أَوْ فَكَّ أَسِيرًا لَمْ يُجْزِهِ" }, /* t. 2, p. 350 ; « ص » : début seulement */
+                { id: "zak-01-07-15b", titre: "La personne endettée, même si elle est morte", titre_ar: "وَمَدِينٌ وَلَوْ مَاتَ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 496 */
+                { id: "zak-01-07-16", titre: "Pour une dette de celles qui peuvent mener en prison", titre_ar: "يُحْبَسُ فِيهِ" }, /* t. 2, p. 351 */
+                { id: "zak-01-07-16b", titre: "Mais non pour une dette faite dans le péché ou pour toucher la zakât, sauf s'il se repent", titre_ar: "لَا فِي فَسَادٍ وَلَا لِأَخْذِهَا إلَّا أَنْ يَتُوبَ عَلَى الْأَحْسَنِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 497 */
+                { id: "zak-01-07-16c", titre: "Une fois comptés l'argent qu'il a en main et la part de ses biens dont il peut se passer", titre_ar: "إنْ أَعْطَى مَا بِيَدِهِ مِنْ عَيْنٍ وَفَضْلِ غَيْرِهَا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 497 (n° 1762) */
+                { id: "zak-01-07-16d", titre: "Le combattant", titre_ar: "وَمُجَاهِدٌ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 497 */
+                { id: "zak-01-07-17", titre: "Et son équipement", titre_ar: "وَآلَتُهُ" }, /* t. 2, p. 351 */
+                { id: "zak-01-07-17b", titre: "Même s'il est riche ; et l'éclaireur ; mais ni rempart ni navire", titre_ar: "وَلَوْ غَنِيًّا كَجَاسُوسٍ لَا سُورٍ وَمَرْكَبٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 497 (n° 1763) */
+                { id: "zak-01-07-18", titre: "Le voyageur loin de chez lui, sans de quoi rentrer, si son voyage n'est pas un péché", titre_ar: "وَغَرِيبٌ مُحْتَاجٌ لِمَا يُوَصِّلُهُ فِي غَيْرِ مَعْصِيَةٍ" }, /* t. 2, p. 351 */
+                { id: "zak-01-07-18b", titre: "S'il a de l'argent chez lui, il ne reçoit que s'il ne trouve personne pour lui prêter", titre_ar: "وَلَمْ يَجِدْ مُسَلِّفًا وَهُوَ مَلِيءٌ بِبَلَدِهِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 498 */
+                { id: "zak-01-07-18c", titre: "On le croit sur parole", titre_ar: "وَصُدِّقَ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 498 */
+                { id: "zak-01-07-19", titre: "S'il reste sur place, on lui reprend la zakât, comme au combattant qui ne part pas", titre_ar: "وَإِنْ جَلَسَ نُزِعَتْ مِنْهُ كَغَازٍ" }, /* t. 2, p. 352 ; « ص » : sans « كَغَازٍ » */
+                { id: "zak-01-07-19b", titre: "La reprendre à un endetté qui n'en a plus besoin ? Khalīl signale une hésitation", titre_ar: "وَفِي غَارِمٍ يَسْتَغْنِي تَرَدُّدٌ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 498 */
+                { id: "zak-01-07-20", titre: "Il est recommandé de donner davantage au plus démuni, non de servir toutes les catégories", titre_ar: "وَنُدِبَ إيثَارُ الْمُضْطَرِّ دُونَ عُمُومِ الْأَصْنَافِ" }, /* t. 2, p. 352 */
+                { id: "zak-01-07-21", titre: "Il est recommandé de la faire distribuer par quelqu'un d'autre ; c'est parfois obligatoire", titre_ar: "وَالِاسْتِنَابَةُ وَقَدْ تَجِبُ" }, /* t. 2, p. 353 */
+                { id: "zak-01-07-21b", titre: "Il est déconseillé à ce mandataire de favoriser les proches", titre_ar: "وَكُرِهَ لَهُ حِينَئِذٍ تَخْصِيصُ قَرِيبِهِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 498 */
+                { id: "zak-01-07-22", titre: "Une épouse peut-elle donner sa zakât à son mari ? Interdit ou déconseillé : deux lectures", titre_ar: "وَهَلْ يُمْنَعُ إعْطَاءُ زَوْجَةٍ زَوْجًا أَوْ يُكْرَهُ تَأْوِيلَانِ" }, /* t. 2, p. 354 ; « ص » : « زَوْجَهَا » (n° 1764) */
+                { id: "zak-01-07-23", titre: "On peut donner de l'or à la place de l'argent, et l'inverse", titre_ar: "وَجَازَ إخْرَاجُ ذَهَبٍ عَنْ وَرِقٍ وَعَكْسُهُ" }, /* t. 2, p. 354 */
+                { id: "zak-01-07-24", titre: "Au taux de change du jour où l'on donne, quel qu'il soit", titre_ar: "بِصَرْفِ وَقْتِهِ مُطْلَقًا" }, /* t. 2, p. 355 */
+                { id: "zak-01-07-25", titre: "En comptant la valeur que la frappe ajoute à la monnaie", titre_ar: "بِقِيمَةِ السِّكَّةِ" }, /* t. 2, p. 355 */
+                { id: "zak-01-07-26", titre: "Même quand on donne de l'or pour de l'or, ou de l'argent pour de l'argent", titre_ar: "وَلَوْ فِي نَوْعٍ" }, /* t. 2, p. 355 ; « ص » : « وَلَوْ اتَّحَدَ نَوْعٌ » (n° 1765) */
+                { id: "zak-01-07-27", titre: "Mais sans compter le travail du bijoutier", titre_ar: "لَا صِيَاغَةٍ فِيهِ" }, /* t. 2, p. 355 ; « ص » : « صِيَاغَةَ » (n° 1766) */
+                { id: "zak-01-07-28", titre: "Et si l'on donne un métal pour l'autre, compte-t-on ce travail ? Les savants divergent", titre_ar: "وَفِي غَيْرِهِ تَرَدُّدٌ" }, /* t. 2, p. 355 */
+                { id: "zak-01-07-29", titre: "On ne casse pas une pièce de monnaie pour donner la zakât, sauf pour la fondre", titre_ar: "لَا كَسْرُ مَسْكُوكٍ إلَّا لِسَبْكٍ" }, /* t. 2, p. 356 ; « ص » : sans « إلَّا لِسَبْكٍ » */
+                { id: "zak-01-07-30", titre: "L'intention de donner la zakât est obligatoire", titre_ar: "وَوَجَبَ نِيَّتُهَا" }, /* t. 2, p. 356 */
+                { id: "zak-01-07-31", titre: "On la distribue là où elle est due, ou tout près", titre_ar: "وَتَفْرِقَتُهَا بِمَوْضِعِ الْوُجُوبِ أَوْ قُرْبِهِ" }, /* t. 2, p. 357 */
+                { id: "zak-01-07-31b", titre: "Sauf si l'on est plus pauvre ailleurs : on y envoie la plus grande part", titre_ar: "إلَّا لِأَعْدَمَ فَأَكْثَرُهَا لَهُ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 500 */
+                { id: "zak-01-07-31c", titre: "Le transport est payé par le trésor public ; sinon on vend sur place et l'on rachète là-bas", titre_ar: "بِأُجْرَةٍ مِنْ الْفَيْءِ وَإِلَّا بِيعَتْ وَاشْتُرِيَ مِثْلُهَا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 501 (n° 1767) */
+                { id: "zak-01-07-32", titre: "De même quand il n'y a sur place personne à qui la donner", titre_ar: "كَعَدَمِ مُسْتَحِقٍّ" }, /* t. 2, p. 358 */
+                { id: "zak-01-07-32b", titre: "On l'envoie en avance, pour qu'elle arrive au bout de l'année", titre_ar: "وَقُدِّمَ لِيَصِلَ عِنْدَ الْحَوْلِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 501 ; al-Dardīr : « الْحُلُولِ » (n° 1768) */
+                { id: "zak-01-07-33", titre: "Donner trop tôt pour une récolte, une dette ou une marchandise : il faut recommencer", titre_ar: "وَإِنْ قَدَّمَ مُعَشَّرًا أَوْ دَيْنًا أَوْ عَرْضًا قَبْلَ قَبْضِهِ" }, /* t. 2, p. 358 ; « ص » : « قَبْلَ الْقَبْضِ إلَخْ » (n° 1768) */
+                { id: "zak-01-07-34", titre: "L'envoyer au loin à des gens moins pauvres : il faut recommencer", titre_ar: "أَوْ نُقِلَتْ لِدُونِهِمْ" }, /* t. 2, p. 359 */
+                { id: "zak-01-07-35", titre: "La donner par erreur à quelqu'un qui n'y a pas droit, sans pouvoir la reprendre : il faut recommencer, sauf pour l'autorité", titre_ar: "أَوْ دُفِعَتْ بِاجْتِهَادٍ لِغَيْرِ مُسْتَحِقٍّ وَتَعَذَّرَ رَدُّهَا إلَّا الْإِمَامَ" }, /* t. 2, p. 359 ; « ص » : début seulement (n° 1769) */
+                { id: "zak-01-07-36", titre: "La remettre de son plein gré à un pouvoir qui la détourne : il faut recommencer", titre_ar: "أَوْ طَاعَ بِدَفْعِهَا لِجَائِرٍ فِي صَرْفِهَا" }, /* t. 2, p. 359 (n° 1769) */
+                { id: "zak-01-07-36b", titre: "Donner une valeur à la place de ce qui est dû : selon Khalīl, cela ne suffit pas", titre_ar: "أَوْ بِقِيمَةٍ لَمْ تُجْزِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 502 ; al-Dardīr distingue les cas (n° 1769) */
+                { id: "zak-01-07-37", titre: "Mais si l'on y a été forcé, on est quitte", titre_ar: "لَا إنْ أُكْرِهَ" }, /* t. 2, p. 360 */
+                { id: "zak-01-07-37b", titre: "De même si on l'a envoyée au loin à des gens aussi pauvres", titre_ar: "أَوْ نُقِلَتْ لِمِثْلِهِمْ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 502 */
+                { id: "zak-01-07-38", titre: "Ou si on l'a donnée jusqu'à un mois en avance, pour l'argent et le bétail", titre_ar: "أَوْ قُدِّمَتْ بِكَشَهْرٍ فِي عَيْنٍ وَمَاشِيَةٍ" }, /* t. 2, p. 360 ; « ص » : sans « بِكَشَهْرٍ » (n° 1770) */
+                { id: "zak-01-07-39", titre: "Si la part donnée en avance se perd avant d'arriver, on donne la zakât de ce qui reste", titre_ar: "فَإِنْ ضَاعَ الْمُقَدَّمُ فَعَنْ الْبَاقِي" }, /* t. 2, p. 362 */
+                { id: "zak-01-07-39b", titre: "Une partie du bien se perd avant qu'on ait pu donner : la zakât tombe", titre_ar: "وَإِنْ تَلِفَ جُزْءُ نِصَابٍ وَلَمْ يُمْكِنْ الْأَدَاءُ سَقَطَتْ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 503 */
+                { id: "zak-01-07-40", titre: "De même si on l'a mise de côté et qu'elle s'est perdue", titre_ar: "كَعَزْلِهَا فَضَاعَتْ" }, /* t. 2, p. 363 */
+                { id: "zak-01-07-40b", titre: "Mais si c'est le bien lui-même qui se perd, la part mise de côté reste à donner", titre_ar: "لَا إنْ ضَاعَ أَصْلُهَا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 503 */
+                { id: "zak-01-07-41", titre: "Celui qui tarde à la donner après l'année en répond", titre_ar: "وَضَمِنَ إنْ أَخَّرَهَا عَنْ الْحَوْلِ" }, /* t. 2, p. 363 */
+                { id: "zak-01-07-41b", titre: "De même celui qui rentre la part due de sa récolte par négligence, non pour la protéger", titre_ar: "أَوْ أَدْخَلَ عُشْرَهُ مُفَرِّطًا لَا مُحَصِّنًا وَإِلَّا فَتَرَدُّدٌ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 503 ; al-Dardīr : « مُحْصَنًا » (n° 1771) */
+                { id: "zak-01-07-41c", titre: "On la prend sur les biens laissés par un mort", titre_ar: "وَأُخِذَتْ مِنْ تَرِكَةِ الْمَيِّتِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 503 */
+                { id: "zak-01-07-42", titre: "On la prend de force à celui qui refuse, même en le combattant, et on le punit", titre_ar: "وَكُرْهًا وَإِنْ بِقِتَالٍ وَأُدِّبَ" }, /* t. 2, p. 364 ; « ص » : sans « وَأُدِّبَ » */
+                { id: "zak-01-07-43", titre: "On la remet à l'autorité juste, même celle de l'or et de l'argent", titre_ar: "وَدُفِعَتْ لِلْإِمَامِ الْعَدْلِ وَإِنْ عَيْنًا" }, /* t. 2, p. 364 ; « ص » : sans « وَإِنْ عَيْنًا » */
+                { id: "zak-01-07-43b", titre: "Un esclave se fait passer pour un homme libre et la reçoit (droit ancien)", titre_ar: "وَإِنْ غَرَّ عَبْدٌ بِحُرِّيَّةٍ فَجِنَايَةٌ عَلَى الْأَرْجَحِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 503 (n° 1762) */
+                { id: "zak-01-07-43c", titre: "Le voyageur donne pour ce qu'il a avec lui et pour ce qu'il a laissé, à deux conditions", titre_ar: "وَزَكَّى مُسَافِرٌ مَا مَعَهُ وَمَا غَابَ إنْ لَمْ يَكُنْ مُخْرِجٌ وَلَا ضَرُورَةَ" } /* sans « ص » ; al-Dardīr, t. 1, p. 504 ; al-Dardīr : « مُخْرَجٌ » (n° 1772) */
+              ]
             },
             /* zak-01-08 — t. 2, p. 364–377 (569/914–927) — 19 lemmes ; al-Dardīr, t. 1, p. 504–509 (21604/503–508) ; masāʾil à relever */
             {
