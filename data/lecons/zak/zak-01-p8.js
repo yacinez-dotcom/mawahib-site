@@ -1,7 +1,7 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 8 — v1.3
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 8 — v1.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : suite du faṣl zak-01-05 (les marchandises, l'argent confié, les biens légués, l'effet des dettes).
+   Cette partie : fin du faṣl zak-01-05 (les dettes, les biens d'un waqf) et faṣl zak-01-06 (les mines et les trésors enfouis).
    v1.0 : unité 289 — zak-01-05-24c à -27, les dettes qui dispensent pour l'or et l'argent (Mawāhib, t. 2, p. 328–329 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 481–483) (2026-12-26) ; n° 1709 à 1714 ; témoins : al-Kharashī et al-ʿAdawī
           (91/556–557), al-Mawwāq (21611/913–914), ʿUlaysh (21614/592–594).
@@ -12,7 +12,10 @@
           p. 331–334 ; al-Dardīr / al-Dasūqī, t. 1, p. 484–486) (2026-12-26) ; n° 1722 à 1728 ; témoins : al-Kharashī et
           al-ʿAdawī (91/559–561), al-Mawwāq (21611/916–919), ʿUlaysh (21614/597–599).
    v1.3 : unité 292 — synthèse zak-01-05-syn (tableau des 58 règles, quiz de 8 questions) (2026-12-26). Fin du faṣl zak-01-05.
-          Audit : alerte de la fiche 29 renvoyée au n° 1663 (le n° 1717 en était un doublon, annulé). */
+          Audit : alerte de la fiche 29 renvoyée au n° 1663 (le n° 1717 en était un doublon, annulé).
+   v1.4 : unité 294 — zak-01-06-01 à -06, les mines d'or et d'argent (Mawāhib, t. 2, p. 334–338 ; al-Dardīr / al-Dasūqī, t. 1,
+          p. 486–488) (2026-12-26) ; n° 1740 à 1744 ; témoins : al-Kharashī et al-ʿAdawī (91/561–563), al-Mawwāq
+          (21611/920–924), ʿUlaysh (21614/600–602). */
 App.data.ajouterFiches([
   /* Unité 289 — zak-01-05-24c à -27 : les dettes qui dispensent pour l'or et l'argent */
   {
@@ -1020,6 +1023,357 @@ App.data.ajouterFiches([
       { q: "Mise en situation : tu as trente dinars et tu en dois vingt depuis deux ans. Tu possèdes depuis trois ans des livres qui valent vingt-cinq dinars. Sur combien donnes-tu ?", choix: ["Rien", "Dix", "Vingt-cinq", "Trente"], bonne: 3, explication: "Voir la fiche 29c : les livres couvrent la dette." },
       { q: "Un verger a été immobilisé pour les pauvres. Il donne neuf wasq de dattes. Que fait l'administrateur ?", choix: ["Il partage tout, sans zakât", "Il attend une année", "Il retire d'abord la zakât des neuf wasq", "Il regarde la part de chaque pauvre"], bonne: 2, explication: "Voir les fiches 32 et 33." }
     ]
-  }
+  },
   /* FIN-UNITE-292 */
+  /* Unité 294 — zak-01-06-01 à -06 : les mines d'or et d'argent */
+  {
+    id: "zak-01-06-01",
+    kitab: "zak", bab: "01", fasl: "06", ordre: 1,
+    titre: "La zakât des mines ne porte que sur l'or et l'argent",
+    titre_ar: "وَإِنَّمَا يُزَكَّى مَعْدِنُ عَيْنٍ",
+    objectif: "Savoir quelles mines sont soumises à la zakât, et combien on donne.",
+    matn: "وَإِنَّمَا يُزَكَّى مَعْدِنُ عَيْنٍ",
+    regle_pratique: "Tu tires de l'or ou de l'argent d'une mine. Dès que tu atteins le minimum, tu donnes un quarantième, sans attendre une année. Pour le fer, le cuivre et tout autre minerai, tu ne dois rien.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Une mine, مَعْدِن (maʿdin), ressemble à un champ : on récolte ce que la terre a produit. Voilà pourquoi on n'attend pas une année, comme pour le blé. Mais ce que l'on récolte est de l'or ou de l'argent. La part à donner est donc celle de l'or et de l'argent : un quarantième. Le minimum aussi est le même : vingt dinars d'or ou deux cents dirhams d'argent. Une fois ce seuil atteint, tout ce qui sort ensuite du filon est soumis à la zakât, même un petit morceau. Tes dettes n'y changent rien (fiche zak-01-05-23). Et le cuivre, le plomb, les pierres précieuses ? Rien sur ce que l'on extrait, dit Mālik. Une seule exception pour l'or : la pépite déjà pure, dont on donne bien plus (fiche 10).",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Les mines de plomb, d'arsenic et autres matières semblables ne sont pas soumises à la zakât.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, al-Mudawwana (par al-Mawwāq)", avis: "Rien avant vingt dinars d'or ou deux cents dirhams d'argent ; ensuite, un quarantième sur tout ce qui sort, peu ou beaucoup.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « ذَهَبٍ أَوْ فِضَّةٍ لَا غَيْرُهُمَا مِنْ الْمَعَادِنِ كَنُحَاسٍ وَحَدِيدٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : le mot « zakât » montre que cette part va aux mêmes personnes que les autres zakâts, et suit leurs conditions."
+    ],
+    divergences: [
+      "Faut-il être musulman et libre pour la devoir ? Oui, selon Ibn al-Ḥājib, qui ne cite que cet avis. Non, selon al-Jazūlī, qui dit cet autre avis répandu. Al-Ḥaṭṭāb et al-Dasūqī rapportent les deux sans trancher."
+    ],
+    exemple: "Autrefois, Slimane exploite une mine d'or. En trois semaines, il en tire l'équivalent de vingt-quatre dinars. Il donne aussitôt six dixièmes de dinar. Le mois suivant, le même filon lui donne encore deux dinars : il donne un quarantième de ces deux dinars. Son voisin exploite une mine de cuivre : il ne doit rien sur le cuivre extrait.",
+    erreurs_frequentes: [
+      "Attendre une année avant de donner.",
+      "Donner le dixième, comme pour une récolte.",
+      "Croire que le cuivre et le fer extraits sont soumis à la zakât."
+    ],
+    termes: [
+      { ar: "مَعْدِن", translit: "maʿdin", def: "Gisement, mine ; par extension, le minéral resté dans son gisement." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Quelle part donne-t-on sur l'or extrait d'une mine ?", choix: ["Un quarantième", "Un dixième", "Un cinquième", "La moitié"], bonne: 0, explication: "« أَنَّ الْمَأْخُوذَ مِنْهُ رُبْعُ الْعُشْرِ » (al-Ḥaṭṭāb)." },
+      { q: "Tu extrais du cuivre. Que dois-tu sur ce que tu extrais ?", choix: ["Un quarantième", "Un dixième", "Rien", "Un cinquième"], bonne: 2, explication: "« أَنَّ مَعْدِنَ غَيْرِ الْعَيْنِ لَا زَكَاةَ فِيهِ » (al-Ḥaṭṭāb)." },
+      { q: "Combien de temps attend-on avant de donner la zakât d'une mine d'or ?", choix: ["Une année", "On n'attend pas", "Six mois", "Trois ans"], bonne: 1, explication: "« يَجِبُ فِي الْمَعْدِنِ الزَّكَاةُ عِنْدَ ظُهُورِهِ وَلَا يَنْتَظِرُ بِهِ الْحَوْلَ » (al-Bājī, par al-Mawwāq)." },
+      { q: "Mise en situation : tu as tiré vingt dinars d'or d'un filon et donné la zakât. Le lendemain, le même filon te donne un seul dinar. Que fais-tu ?", choix: ["Rien, c'est trop peu", "Tu attends vingt autres dinars", "Tu attends une année", "Tu donnes un quarantième de ce dinar"], bonne: 3, explication: "« ثُمَّ كُلَّمَا اتَّصَلَ بَعْدَ ذَلِكَ خُرُوجُهُ مِمَّا قَلَّ أَوْ كَثُرَ أَخَذَ مِنْهُ رُبْعَ عُشْرِهِ » (Ibn al-Qāsim, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "334" },
+    alertes: [
+      "Le « ص » de Mawāhib et al-Mawwāq portent « مَعْدِنٌ عَيْنٌ » ; le titre arabe suit al-Dardīr (n° 1729).",
+      "Celui qui extrait du cuivre pour en faire commerce n'est pas traité dans ce passage ; pour les marchandises, voir le faṣl zak-01-05.",
+      "Les textes ne disent rien des sociétés minières d'aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 486 (Shamela 21604, page 485) ; témoins : al-Kharashī (91/561) ; al-Mawwāq (21611/920) ; ʿUlaysh (21614/600)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-06-02",
+    kitab: "zak", bab: "01", fasl: "06", ordre: 2,
+    titre: "La mine dépend de l'autorité, même dans la terre de quelqu'un",
+    titre_ar: "وَحُكْمُهُ لِلْإِمَامِ وَلَوْ بِأَرْضِ مُعَيَّنٍ",
+    objectif: "Savoir à qui revient la décision sur une mine, selon l'école.",
+    matn: "وَحُكْمُهُ لِلْإِمَامِ وَلَوْ بِأَرْضِ مُعَيَّنٍ",
+    regle_pratique: "Une mine ne suit pas la propriété du sol. C'est l'autorité qui décide : elle la confie à quelqu'un pour un temps, ou la fait exploiter au profit des musulmans. Cela vaut même si la mine apparaît dans la terre d'une personne.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Tu creuses un puits chez toi et tu tombes sur un filon d'or. Est-il à toi ? L'école répond : non, la décision revient à l'autorité. Mālik en donne une raison très concrète. Une mine attire les pires des hommes. Si chacun se servait, on se battrait et le sang coulerait. Ibn Rushd ajoute une raison de principe : l'or était dans la terre avant tous ses propriétaires ; en achetant le sol, on n'a donc pas acheté l'or. L'autorité peut confier la mine à quelqu'un : c'est l'إِقْطَاع (iqtâʿ). Il l'exploite et garde ce qu'il en tire, mais il ne peut ni la vendre ni la laisser en héritage. Et c'est lui qui donne la zakât.",
+    aqwal: [
+      { auteur: "Mālik ; Ibn al-Qāsim", avis: "La décision revient à l'autorité, même dans la terre d'une personne.", statut: "non_precise" },
+      { auteur: "Livre d'Ibn Saḥnūn (par al-Lakhmī et ar-Rajrājī)", avis: "La mine reste au maître de la terre.", statut: "qawl" },
+      { auteur: "Avis rapporté par Ibn Bashīr", avis: "L'or et l'argent à l'autorité ; les autres minerais au maître de la terre.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَالْمُعْتَمَدُ أَنَّهَا لِلْإِمَامِ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb : la règle vise tous les minerais, et non l'or et l'argent seulement ; il le montre par les textes d'al-Lakhmī et d'Ibn Bashīr.",
+      "Il critique ceux qui ajoutent ici la terre des ennemis : l'autorité musulmane n'y décide de rien."
+    ],
+    divergences: [
+      "Une terre que ses habitants musulmans ont quittée : al-Ḥaṭṭāb la dit toujours à eux ; al-Dasūqī retient que la mine y revient à l'autorité.",
+      "Celui qui reçoit une mine doit-il en prendre possession du vivant du chef qui la lui donne ? Oui, selon al-Dardīr et al-Kharashī (avis répandu) ; al-Bunānī et ʿUlaysh préfèrent l'avis contraire."
+    ],
+    exemple: "Au temps d'al-Ḥaṭṭāb, un paysan découvre de l'argent sous son champ. Il garde son champ. Mais c'est le gouverneur qui décide de l'exploitation de la mine. Il peut la confier au paysan ou à un autre. Celui qui la reçoit donne la zakât sur ce qu'il extrait.",
+    erreurs_frequentes: [
+      "Croire que, dans l'école, le maître du sol possède d'office ce qui est dessous.",
+      "Confondre une mine avec un trésor enfoui par des hommes (fiches 11 à 15)."
+    ],
+    termes: [
+      { ar: "إِقْطَاع", translit: "iqtâʿ", def: "Le fait, pour l'autorité, de confier une terre ou une mine à quelqu'un pour qu'il l'exploite." },
+      { ar: "مَعْدِن", translit: "maʿdin", def: "Gisement, mine ; par extension, le minéral resté dans son gisement." }
+    ],
+    quiz: [
+      { q: "Un filon d'or apparaît dans ton champ. Qui décide de son exploitation, selon l'avis retenu ?", choix: ["Toi seul", "L'autorité", "Le premier qui le voit", "Tes voisins"], bonne: 1, explication: "« وَالْمُعْتَمَدُ أَنَّهَا لِلْإِمَامِ » (al-Dasūqī)." },
+      { q: "Quelle raison Mālik donne-t-il ?", choix: ["L'or est interdit", "Le maître du sol est trop riche", "La zakât serait trop forte", "Les mines attirent les pires des hommes"], bonne: 3, explication: "« لِأَنَّ الْمَعَادِنَ يَجْتَمِعُ إلَيْهَا شِرَارُ النَّاسِ » (Mālik, par al-Ḥaṭṭāb)." },
+      { q: "Celui à qui l'on confie une mine peut-il la vendre ?", choix: ["Non", "Oui, quand il veut", "Oui, après un an", "Oui, à sa famille"], bonne: 0, explication: "« إنَّمَا يَقْطَعُهُ انْتِفَاعًا لَا تَمْلِيكًا » (al-Bājī, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : l'autorité te confie une mine d'argent. Tu en tires cinq cents dirhams. Qui donne la zakât ?", choix: ["L'autorité", "Personne", "Toi", "L'ancien maître du sol"], bonne: 2, explication: "« وَإِنْ أَقْطَعَهُ لِشَخْصٍ وَجَبَ عَلَيْهِ زَكَاتُهُ إنْ خَرَجَ مِنْهُ نِصَابٌ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "334-336" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « بِأَرْضٍ مُعَيَّنٍ » ; le titre arabe suit les autres textes (n° 1730).",
+      "Cette fiche expose la doctrine de l'école. Les textes ne disent rien des lois d'aujourd'hui sur les mines et le sous-sol.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 486–487 (Shamela 21604, pages 485–486) ; témoins : al-Kharashī et al-ʿAdawī (91/561–562) ; al-Mawwāq (21611/920–921) ; ʿUlaysh (21614/600)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-06-02b",
+    kitab: "zak", bab: "01", fasl: "06", ordre: 2,
+    titre: "Sauf dans la terre de gens qui ont fait la paix : la mine est à eux",
+    titre_ar: "إلَّا مَمْلُوكَةً لِمُصَالَحٍ فَلَهُ",
+    objectif: "Connaître l'exception ancienne des terres de paix.",
+    matn: "إلَّا مَمْلُوكَةً لِمُصَالَحٍ فَلَهُ",
+    regle_pratique: "Règle liée à l'histoire des conquêtes. Des non-musulmans ont gardé leur terre par un accord de paix : la mine qui s'y trouve est à eux. Ils peuvent l'exploiter, l'ouvrir à d'autres ou la fermer, et ils n'en donnent pas la zakât.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Quand une région faisait la paix, صُلْح (soulh), avec les musulmans, ses habitants gardaient leurs terres et payaient une somme fixée. Un accord se respecte. Si l'on découvre une mine sur ces terres, l'autorité n'a donc rien à y décider. La Mudawwana le dit clairement : ils peuvent en interdire l'accès, ou laisser d'autres y travailler. Pas de zakât non plus : ce n'est pas un devoir des non-musulmans. Que se passe-t-il s'ils deviennent musulmans ? L'accord n'a plus d'objet, et la mine suit la règle générale de la fiche 02. Une limite : l'exception ne vise que les terres qui leur appartiennent. Une mine trouvée dans un désert voisin, sans propriétaire, revient à l'autorité.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, al-Mudawwana ; Ibn Nāfiʿ (par ar-Rajrājī)", avis: "La mine est aux gens de la paix ; ar-Rajrājī dit cet avis juste.", statut: "rajih" },
+      { auteur: "Al-Wāḍiḥa (par ar-Rajrājī)", avis: "Elle revient à l'autorité.", statut: "qawl" },
+      { auteur: "Saḥnūn", avis: "Elle leur reste même s'ils deviennent musulmans.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَهِيَ لِلْمُصَالَحِ لَا لِلْإِمَامِ إلَّا أَنْ يُسْلِمَ فَيَرْجِعَ حُكْمُهُ لِلْإِمَامِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "S'ils deviennent musulmans, al-Ḥaṭṭāb rapporte d'après Ibn Rushd que la décision revient à l'autorité ; c'est ce qu'Ibn al-Qāsim transmet de Mālik dans la Mudawwana."
+    ],
+    divergences: [],
+    exemple: "Autrefois, un village chrétien a gardé ses terres par un accord de paix. On y découvre de l'argent. Le gouverneur ne peut pas confier la mine à l'un de ses proches : elle est aux villageois. Ils décident de l'exploiter eux-mêmes et ne doivent pas la zakât dessus.",
+    erreurs_frequentes: [
+      "Étendre cette exception à toute terre d'un non-musulman : elle tient à l'accord de paix.",
+      "Chercher une application de cette règle aujourd'hui."
+    ],
+    termes: [
+      { ar: "صُلْح", translit: "soulh", def: "Accord de paix ; ici, celui qui laissait à des non-musulmans leurs terres contre une somme fixée." }
+    ],
+    quiz: [
+      { q: "À qui est la mine trouvée dans une terre gardée par un accord de paix ?", choix: ["À l'autorité", "À l'armée", "À celui qui la trouve", "Aux habitants de cette terre"], bonne: 3, explication: "« فَهِيَ لِأَهْلِ الصُّلْحِ دُونَ الْإِمَامِ » (al-Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Peuvent-ils en interdire l'accès aux autres ?", choix: ["Non, jamais", "Oui", "Seulement un jour sur deux", "Seulement si l'autorité le permet"], bonne: 1, explication: "« وَلَهُمْ أَنْ يَمْنَعُوهَا مِنْ النَّاسِ أَوْ يَأْذَنُوا لَهُمْ فِيهَا » (al-Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Ces habitants deviennent musulmans. Que devient la mine, selon l'avis retenu ?", choix: ["Elle est fermée", "Elle est partagée", "La décision revient à l'autorité", "Rien ne change"], bonne: 2, explication: "« عَلَى مَذْهَبِ الْمُدَوَّنَةِ وَهُوَ الرَّاجِحُ لِزَوَالِ أَحْكَامِ الصُّلْحِ بِالْإِسْلَامِ » (al-Dasūqī)." },
+      { q: "Mise en situation : autrefois, une mine d'or apparaît dans la terre de villageois protégés par un accord de paix. Le collecteur de la zakât vient. Que prend-il ?", choix: ["Rien", "Un quarantième", "Un cinquième", "Un dixième"], bonne: 0, explication: "« فَمَا وُجِدَ فِيهَا مِنْ الْمَعْدِنِ فَهُوَ لَهُ وَلَا يُزَكَّى » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "334-335" },
+    alertes: [
+      "Fiche d'intérêt historique, gardée pour suivre le texte de Khalīl en entier.",
+      "Le « ص » de Mawāhib porte « لِمَصَالِحَ », « pour des intérêts » ; le titre arabe suit al-Dardīr (n° 1731). Al-Dasūqī et al-ʿAdawī admettent « لِمُصَالَحٍ » et « لِمُصَالِحٍ », de même sens.",
+      "Texte : al-Dasūqī (21604/486) porte « وَمَفْهُومُ مَمْلُوكَةٍ إلَى مَا وُجِدَ » ; lire « أَنَّ مَا وُجِدَ », comme al-ʿAdawī (n° 1740).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 487 (Shamela 21604, page 486) ; témoins : al-Kharashī et al-ʿAdawī (91/562) ; al-Mawwāq (21611/920–921) ; ʿUlaysh (21614/600)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-06-03",
+    kitab: "zak", bab: "01", fasl: "06", ordre: 3,
+    titre: "On additionne ce qui sort d'un même filon, même si le travail s'est interrompu",
+    titre_ar: "وَضُمَّ بَقِيَّةُ عِرْقِهِ وَإِنْ تَرَاخَى الْعَمَلُ",
+    objectif: "Savoir additionner ce qu'un même filon donne en plusieurs fois.",
+    matn: "وَضُمَّ بَقِيَّةُ عِرْقِهِ وَإِنْ تَرَاخَى الْعَمَلُ",
+    regle_pratique: "Tu extrais l'or d'un même filon, peu à peu. Additionne tout ce qui en sort, même si tu t'es arrêté de travailler entre-temps, et même si tu as déjà dépensé le début. Quand le total atteint le minimum, tu donnes la zakât sur le tout.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Un filon, عِرْق (ʿirq), se découvre par morceaux. Un jour cinq dinars, un autre jour huit. À chaque fois, on est loin des vingt. Faut-il pour autant ne jamais rien donner ? Non, car c'est une seule et même chose. Dès que le début du filon apparaît, dit al-Māzarī, c'est comme si tout le reste était déjà là. On ne regarde donc que le filon. Continue-t-il ? On additionne. Peu importe que ta pioche se soit cassée, que tu sois tombé malade, ou que tu aies simplement pris du repos. C'est comme un prêt que l'on te rend en plusieurs fois (fiche zak-01-04-05) : les premières sommes comptent, même dépensées.",
+    aqwal: [
+      { auteur: "Khalīl, at-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "Le filon et le travail continuent : on additionne, d'un commun accord.", statut: "non_precise" },
+      { auteur: "Al-Māzarī (par al-Ḥaṭṭāb)", avis: "Le filon continue et le travail s'arrête : on additionne ; sans aucun doute si l'arrêt est forcé, et, à son avis, même s'il est voulu.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par Ibn ʿArafa)", avis: "On compte même ce qui s'est perdu sans que ce soit ta faute.", statut: "non_precise" },
+      { auteur: "Muḥammad (Ibn al-Mawwāz)", avis: "Il diverge avec Ibn al-Qāsim sur ce qui s'est perdu.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « أَيْ انْقَطَعَ اخْتِيَارًا أَوْ اضْطِرَارًا » (al-Dardīr) : même si le travail s'est arrêté, par choix ou par force.",
+    tarjih_hattab: "Il écarte la lecture d'un commentateur, pour qui « le travail traîne » voudrait dire « on travaille lentement », et non « on s'arrête » : « لَيْسَ بِظَاهِرٍ ».",
+    tanbihat: [
+      "Le « travail » est ici l'extraction, et non le nettoyage du métal (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Un filon peut contenir de l'or et de l'argent : on les additionne (al-Dasūqī)."
+    ],
+    exemple: "Autrefois, Kacem tire neuf dinars d'or d'un filon et les dépense. Il tombe malade trois mois. Il revient au même filon et en tire douze autres. Total : vingt et un. Il donne la zakât sur les vingt et un dinars, soit un peu plus d'un demi-dinar.",
+    erreurs_frequentes: [
+      "Recommencer à zéro après chaque arrêt du travail.",
+      "Oublier ce que l'on a déjà dépensé.",
+      "Attendre d'avoir vidé le filon pour donner."
+    ],
+    termes: [
+      { ar: "عِرْق", translit: "ʿirq", def: "Filon : veine de métal que l'on suit dans la mine." }
+    ],
+    quiz: [
+      { q: "Le même filon te donne douze dinars, puis neuf. Sur combien donnes-tu ?", choix: ["Rien", "Douze", "Vingt et un", "Neuf"], bonne: 2, explication: "« يُضَمُّ بَعْضُهُ إلَى بَعْضٍ حَتَّى يَجْتَمِعَ مِنْهُ نِصَابٌ فَيُزَكِّيَهُ » (al-Ḥaṭṭāb)." },
+      { q: "Tu t'es arrêté deux mois, sans raison particulière. Le filon continue. Cela change-t-il le calcul ?", choix: ["Non", "Oui, tu repars de zéro", "Oui, tu ne comptes que la moitié", "Oui, tu attends un an"], bonne: 0, explication: "« وَسَوَاءٌ حَصَلَ انْقِطَاعُهُ اخْتِيَارًا، أَوْ اضْطِرَارًا » (al-Kharashī)." },
+      { q: "Que regarde-t-on pour additionner ?", choix: ["La saison", "Le nombre d'ouvriers", "Le prix de l'or", "Si le filon continue"], bonne: 3, explication: "« أَنَّ الِاعْتِبَارَ بِالنَّيْلِ دُونَ الْعَمَلِ » (adh-Dhakhīra, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu as tiré dix dinars d'un filon et tu les as dépensés. Le même filon t'en donne dix autres. Que dois-tu ?", choix: ["Rien, il ne te reste que dix dinars", "La zakât sur vingt dinars", "La zakât sur dix dinars", "La zakât dans un an"], bonne: 1, explication: "« يُضَمُّ مَا نِيلَ مِنْهُ إلَى مَا قَبْلَهُ وَلَوْ أَنْفَقَ » (Ibn ʿArafa, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "336" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « وَضَمَّ بَقِيَّةِ » ; le titre arabe suit les autres textes (n° 1732).",
+      "Texte : al-Dardīr (21604/487) énumère « وَانْفِصَالُ الْعِرْقِ دُونَ الْعَمَلِ » ; lire « وَاتِّصَالُ الْعِرْقِ », « le filon continue », comme al-Kharashī : c'est le troisième cas, celui que vise Khalīl (n° 1741).",
+      "Texte : Mawāhib (569/886) porte « فَإِنْ انْقَطَعَ اخْتِيَارُ الْغَيْرِ عُذِرَ » ; lire « اخْتِيَارًا لِغَيْرِ عُذْرٍ », « par choix, sans excuse ». Lecture proposée d'après le sens et al-Kharashī (n° 1742).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 487–488 (Shamela 21604, pages 486–487) ; témoins : al-Kharashī (91/562) ; al-Mawwāq (21611/921) ; ʿUlaysh (21614/601)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-06-04",
+    kitab: "zak", bab: "01", fasl: "06", ordre: 4,
+    titre: "Mais on n'additionne ni deux mines, ni deux filons",
+    titre_ar: "لَا مَعَادِنُ وَلَا عِرْقٌ آخَرُ",
+    objectif: "Savoir ce que l'on n'additionne pas dans l'exploitation des mines.",
+    matn: "لَا مَعَادِنُ وَلَا عِرْقٌ آخَرُ",
+    regle_pratique: "Tu exploites deux mines : compte chacune à part. Dans une même mine, un filon s'épuise et tu en trouves un autre : recommence le compte à zéro. Mais si le second filon est apparu avant la fin du premier, additionne-les : c'est l'avis retenu.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû sur une mine ou un filon qui n'atteint pas le minimum à lui seul."
+    },
+    explication: "La fiche 03 additionnait, parce qu'il n'y avait qu'un filon. Ici, il y en a deux. Quand le premier s'épuise, l'histoire est finie. Le suivant est une nouvelle chance, avec un nouveau compte. À plus forte raison, deux mines éloignées ne s'ajoutent pas. On peut s'étonner : deux champs de blé de la même année s'additionnent bien ! Al-Qarāfī répond que le blé des deux champs est à toi avant même la moisson, tandis que l'or n'est à toi qu'une fois extrait. D'autres savants, comme Ibn Rushd, n'acceptent pas cette différence. Reste un cas entre les deux : tu suis un filon, et un second apparaît à côté avant que le premier soit fini. Les commentateurs tardifs retiennent qu'on les additionne.",
+    aqwal: [
+      { auteur: "Saḥnūn ; « c'est la doctrine », dit adh-Dhakhīra", avis: "Deux mines ne s'additionnent pas, même exploitées en même temps.", statut: "non_precise" },
+      { auteur: "Ibn Maslama ; Ibn Rushd y voit le sens de la Mudawwana ; Ibn Yūnus le trouve plus logique", avis: "Deux mines exploitées en même temps s'additionnent, comme deux champs.", statut: "qawl" },
+      { auteur: "Mālik et Ibn al-Mājishūn (al-Wāḍiḥa)", avis: "Un filon s'épuise avant le minimum, un autre apparaît : nouveau compte.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَا يُضَمُّ مَا خَرَجَ مِنْ وَاحِدٍ مِنْهَا لِمَا خَرَجَ مِنْ آخَرَ وَلَوْ فِي وَقْتٍ وَاحِدٍ » (al-Dardīr), pour les mines. Pour un second filon apparu avant la fin du premier, al-Dasūqī retient qu'on les additionne : « وَهَذَا هُوَ الْمُعْتَمَدُ كَمَا قَرَّرَ شَيْخُنَا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb comprend que Khalīl refuse d'additionner deux mines dans tous les cas, même exploitées en même temps.",
+      "Si le second filon apparaît une heure après la fin du premier, on ne les additionne pas non plus (at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Le second filon apparu avant la fin du premier : prise à la lettre, la phrase de Khalīl refuse l'addition ; al-Dasūqī et ʿUlaysh la retiennent."
+    ],
+    exemple: "Autrefois, Hammou tire douze dinars d'un filon, qui s'épuise. Une semaine plus tard, il trouve un autre filon et en tire douze autres. Il ne donne rien. Si le second filon était apparu pendant qu'il travaillait encore sur le premier, il aurait donné la zakât sur vingt-quatre dinars.",
+    erreurs_frequentes: [
+      "Additionner deux mines parce qu'elles ont le même exploitant.",
+      "Confondre l'arrêt du travail, qui ne change rien, et la fin du filon, qui change tout."
+    ],
+    termes: [
+      { ar: "عِرْق", translit: "ʿirq", def: "Filon : veine de métal que l'on suit dans la mine." }
+    ],
+    quiz: [
+      { q: "Tu tires quinze dinars d'une mine et quinze d'une autre. Que donnes-tu, selon l'avis retenu ?", choix: ["Rien", "La zakât sur trente", "La zakât sur quinze", "Un cinquième"], bonne: 0, explication: "« بَلْ يُعْتَبَرُ كُلُّ مَعْدِنٍ عَلَى حِدَتِهِ » (al-Dasūqī)." },
+      { q: "Ton filon est épuisé. Tu en trouves un autre dans la même mine un mois après. Comment comptes-tu ?", choix: ["Tu ajoutes les deux", "Tu prends la moyenne", "Tu attends un an", "Tu recommences à zéro"], bonne: 3, explication: "« فَإِنَّهُ يَسْتَأْنِفُ فِيهِ مُرَاعَاةَ النِّصَابِ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "Pourquoi Ibn Rushd aurait-il additionné deux mines exploitées en même temps ?", choix: ["Elles sont voisines", "Il les compare à deux champs", "L'or est plus rare que le blé", "Le collecteur le demande"], bonne: 1, explication: "« لِأَنَّ الْمَعَادِنَ بِمَنْزِلَةِ الْأَرَضِينَ » (Ibn Rushd, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu as tiré douze dinars d'un filon. Avant qu'il s'épuise, un second filon apparaît à côté et t'en donne dix. Que fais-tu, selon l'avis retenu ?", choix: ["Rien", "La zakât sur douze", "La zakât sur vingt-deux", "La zakât sur dix"], bonne: 2, explication: "« أَنَّهُ يُضَمُّ حَيْثُ بَدَا الْعِرْقُ الثَّانِي قَبْلَ انْقِطَاعِ الْأَوَّلِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "336-337" },
+    alertes: [
+      "La règle pratique suit l'avis retenu (al-Dasūqī, ʿUlaysh) pour le second filon apparu avant la fin du premier, et non la lettre de Khalīl.",
+      "Al-Dasūqī et ʿUlaysh attribuent cet avis à al-Ḥaṭṭāb. Dans l'édition lue (569/886), al-Ḥaṭṭāb dit que les textes de l'école semblent refuser l'addition ; il ne l'admet que si l'on additionne aussi les mines. Al-ʿAdawī, lui, s'appuie sur al-Mawwāq et Bahrām.",
+      "Le « ص » de Mawāhib ne porte que « لَا مَعَادِنَ » ; al-Ḥaṭṭāb et al-Kharashī citent « لَا عِرْقَ لِآخَرَ » (n° 1733).",
+      "Texte : ʿUlaysh (21614/601) porte « (وَ) يُضَمُّ (عِرْقٌ) », « on additionne » ; la négation est tombée, lire « وَلَا يُضَمُّ », comme al-Dardīr (n° 1743).",
+      "Texte : Mawāhib (569/887) porte « إنْ أَبَانَ الزَّرْعُ وَاحِدٌ » ; lire « أَنَّ إبَّانَ الزَّرْعِ وَاحِدٌ », « la saison des semences est la même ». Lecture proposée d'après le sens (n° 1744).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 488 (Shamela 21604, page 487) ; témoins : al-Kharashī et al-ʿAdawī (91/562) ; al-Mawwāq (21611/921–923) ; ʿUlaysh (21614/601)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-06-05",
+    kitab: "zak", bab: "01", fasl: "06", ordre: 5,
+    titre: "Ajouter une somme que l'on possède depuis une année ? Les savants divergent",
+    titre_ar: "وَفِي ضَمِّ فَائِدَةٍ حَالَ حَوْلُهَا",
+    objectif: "Savoir si l'on complète l'or d'une mine avec l'argent que l'on avait déjà.",
+    matn: "وَفِي ضَمِّ فَائِدَةٍ حَالَ حَوْلُهَا",
+    regle_pratique: "Tu as chez toi une somme depuis plus d'une année, et tu tires d'une mine une quantité trop petite pour atteindre le minimum. L'avis retenu : additionne les deux. Si le total atteint le minimum, tu donnes la zakât sur le tout.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Dix dinars dorment dans ton coffre depuis un an. Dix dinars sortent aujourd'hui de ta mine. Les premiers ont attendu leur année. Les seconds n'ont pas besoin d'attendre, puisque la zakât d'une mine est due aussitôt. Les deux sommes sont donc prêtes le même jour. ʿAbd al-Wahhāb et al-Lakhmī en concluent qu'on les additionne. D'autres refusent : une somme soumise à l'année et une autre qui ne l'est pas ne sont pas du même genre. Khalīl écrit seulement que les savants « hésitent ». Al-Ḥaṭṭāb et al-Dardīr trouvent qu'il aurait dû s'en tenir au premier avis. Une condition : la première somme doit être encore là quand l'or sort de la mine.",
+    aqwal: [
+      { auteur: "ʿAbd al-Wahhāb et al-Lakhmī", avis: "On additionne.", statut: "rajih" },
+      { auteur: "Saḥnūn ; Ibn Yūnus comprend ainsi la Mudawwana", avis: "On n'additionne pas, comme pour deux mines.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَهُوَ الْمُعَوَّلُ عَلَيْهِ فَكَانَ عَلَيْهِ الِاقْتِصَارُ عَلَيْهِ » (al-Dardīr) : on s'appuie sur l'avis qui additionne.",
+    tarjih_hattab: "Il préfère l'avis qui additionne, le seul rapporté en toutes lettres : « فَالْقَوْلُ بِالضَّمِّ هُوَ الْمَنْصُوصُ فَكَانَ يَنْبَغِي لِلْمُصَنِّفِ الِاقْتِصَارُ عَلَيْهِ ».",
+    tanbihat: [
+      "Al-Māzarī explique pourquoi l'on ajoute l'argent d'un an, et non l'or d'un ancien filon épuisé : le premier a vraiment passé une année ; pour l'autre, ce n'est qu'une façon de parler (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Et si la somme que tu avais atteint déjà le minimum à elle seule ? At-Tawḍīḥ et al-Dardīr : on ajoute quand même l'or de la mine. Sanad : non, cet or trop petit ne doit rien. Al-Ḥaṭṭāb signale l'écart sans trancher."
+    ],
+    exemple: "Autrefois, Barka possède douze dinars depuis quatorze mois. Il tire neuf dinars d'une mine. Séparément, aucune somme n'atteint vingt. Ensemble, elles font vingt et un : il donne la zakât sur les vingt et un dinars. S'il avait dépensé ses douze dinars avant de trouver l'or, il n'aurait rien dû.",
+    erreurs_frequentes: [
+      "Ajouter une somme que l'on n'a pas encore depuis une année.",
+      "Ajouter une somme dépensée avant l'extraction."
+    ],
+    termes: [
+      { ar: "تَرَدُّد", translit: "taraddoud", def: "Hésitation, perplexité. Chez Khalīl : hésitation des savants tardifs, sur la transmission des anciens ou faute de texte des anciens." },
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." }
+    ],
+    quiz: [
+      { q: "Tu as dix dinars depuis un an et tu en tires onze d'une mine. Que fais-tu, selon l'avis retenu ?", choix: ["Rien", "Tu donnes sur onze", "Tu donnes sur dix", "Tu donnes sur vingt et un"], bonne: 3, explication: "« وَلَكِنَّ الْمُعْتَمَدَ مَا قَالَهُ عَبْدُ الْوَهَّابِ مِنْ الضَّمِّ » (al-Dasūqī)." },
+      { q: "Quelle condition la première somme doit-elle remplir ?", choix: ["Venir aussi d'une mine", "Avoir passé une année chez toi", "Être plus grande que l'autre", "Être en argent"], bonne: 1, explication: "« وَفِي ضَمِّ فَائِدَةٍ حَالَ حَوْلُهَا » (Khalīl)." },
+      { q: "Que reproche al-Ḥaṭṭāb à Khalīl ici ?", choix: ["D'avoir oublié l'argent", "D'avoir changé d'avis", "De ne pas s'être tenu au premier avis", "D'avoir cité Saḥnūn"], bonne: 2, explication: "« فَكَانَ يَنْبَغِي لِلْمُصَنِّفِ الِاقْتِصَارُ عَلَيْهِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : tu avais douze dinars depuis un an. Tu les as dépensés en mars. En avril, tu tires dix dinars d'une mine. Que dois-tu ?", choix: ["Rien", "La zakât sur vingt-deux", "La zakât sur dix", "La zakât sur douze"], bonne: 0, explication: "« لَوْ تَلِفَتْ قَبْلَ الْإِخْرَاجِ فَلَا زَكَاةَ قَطْعًا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "337-338" },
+    alertes: [
+      "La même question a été vue à propos des prêts : fiche zak-01-04-07.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 488 (Shamela 21604, page 487) ; témoins : al-Kharashī et al-ʿAdawī (91/562) ; al-Mawwāq (21611/923–924) ; ʿUlaysh (21614/601)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-06-06",
+    kitab: "zak", bab: "01", fasl: "06", ordre: 6,
+    titre: "La zakât est-elle due dès l'extraction, ou une fois le métal purifié ? Les savants divergent",
+    titre_ar: "وَتَعَلُّقِ الْوُجُوبِ بِإِخْرَاجِهِ أَوْ تَصْفِيَتِهِ تَرَدُّدٌ",
+    objectif: "Savoir à quel moment naît la zakât de l'or extrait d'une mine.",
+    matn: "وَتَعَلُّقِ الْوُجُوبِ بِإِخْرَاجِهِ أَوْ تَصْفِيَتِهِ تَرَدُّدٌ",
+    regle_pratique: "Tu donnes la zakât une fois l'or séparé de sa terre et fondu. Mais naît-elle avant, dès que l'or sort de la mine ? Deux avis existent, et al-Dardīr ne tranche pas. Selon le premier, tu comptes aussi ce que tu as utilisé avant de le purifier ; selon le second, non.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "L'or sort de la mine mêlé de terre. Il faut le laver, puis le fondre : c'est la تَصْفِيَة (tasfiya), la purification. Personne ne demande de donner aux pauvres un tas de boue. Le paiement vient donc toujours après. La question est ailleurs : depuis quand es-tu redevable ? Al-Bājī répond : dès l'extraction. D'autres : seulement quand l'or est pur. Cela change deux choses. D'abord, ce que tu as dépensé ou perdu entre les deux : on le compte selon le premier avis, non selon le second. Ensuite, l'or gardé plusieurs années sans être purifié : le premier avis demande la zakât de chaque année, le second une seule fois.",
+    aqwal: [
+      { auteur: "Al-Bājī ; sens apparent de la Risāla, selon al-Jazūlī", avis: "Elle est due dès l'extraction.", statut: "non_precise" },
+      { auteur: "Autres savants ; as-Sulaymāniyya, selon al-Jazūlī", avis: "Elle n'est due qu'après la purification.", statut: "non_precise" }
+    ],
+    muatamad: "Non tranché par al-Dardīr. Al-Dasūqī rapporte que certains jugent le premier avis plus clair : « وَالْقَوْلُ الْأَوَّلُ لِلْبَاجِيِّ وَاسْتَظْهَرَهُ بَعْضُهُمْ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb rapporte d'al-Jazūlī le cas de l'or gardé plusieurs années sans être purifié."
+    ],
+    divergences: [],
+    exemple: "Autrefois, Idir extrait du minerai qui contient vingt-deux dinars d'or. Avant de le purifier, il en vend une part qui valait trois dinars. Après la fonte, il lui reste dix-neuf dinars. Premier avis : il donne sur vingt-deux. Second avis : il ne donne rien, car dix-neuf est sous le minimum.",
+    erreurs_frequentes: [
+      "Donner du minerai brut à la place de l'or.",
+      "Présenter l'un des deux avis comme le seul."
+    ],
+    termes: [
+      { ar: "تَصْفِيَة", translit: "tasfiya", def: "Purification du métal : le séparer de sa terre, puis le fondre." },
+      { ar: "تَرَدُّد", translit: "taraddoud", def: "Hésitation, perplexité. Chez Khalīl : hésitation des savants tardifs, sur la transmission des anciens ou faute de texte des anciens." }
+    ],
+    quiz: [
+      { q: "Quand remet-on la zakât aux pauvres ?", choix: ["Dès la sortie du minerai", "Après la purification", "Avant de creuser", "Une année après"], bonne: 1, explication: "« وَإِنَّمَا الْمُتَوَقِّفُ عَلَيْهَا الْإِعْطَاءُ لِلْفُقَرَاءِ » (al-Dardīr)." },
+      { q: "Selon al-Bājī, depuis quand es-tu redevable ?", choix: ["Depuis la vente", "Depuis la fonte", "Depuis l'extraction", "Depuis un an"], bonne: 2, explication: "« أَنَّ الْوُجُوبَ يَتَعَلَّقُ بِنَفْسِ خُرُوجِهِ مِنْ الْمَعْدِنِ » (al-Bājī, par al-Ḥaṭṭāb)." },
+      { q: "Tu gardes ton minerai quatre ans avant de le purifier. Que donnes-tu, selon le premier avis ?", choix: ["La zakât de chacune des années", "Une seule zakât", "Rien", "Un cinquième"], bonne: 0, explication: "« وَعَلَى الْأَوَّلِ يُزَكِّيهِ لِكُلِّ عَامٍ » (al-Dasūqī)." },
+      { q: "Mise en situation : ton minerai contenait vingt et un dinars d'or. Tu en as utilisé deux avant de le purifier, et il t'en reste dix-neuf. Que dis-tu à celui qui t'interroge sur la zakât ?", choix: ["Tous les savants l'imposent", "Aucun ne l'impose", "Il faut attendre un an", "Un avis l'impose sur vingt et un, l'autre ne demande rien"], bonne: 3, explication: "« فَعَلَى الْأَوَّلِ يُحْسَبُ دُونَ الثَّانِي » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "338" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 488 (Shamela 21604, page 487) ; témoins : al-Kharashī et al-ʿAdawī (91/562–563) ; al-Mawwāq (21611/924) ; ʿUlaysh (21614/601–602)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-294 */
 ]);
