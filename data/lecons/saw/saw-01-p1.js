@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 1 — v1.3
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 1 — v1.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl saw-01-01 (comment on sait que le ramadan commence).
@@ -13,7 +13,8 @@
           (91/592–593), al-Mawwāq (21611/983–986), ʿUlaysh (21614/637–639).
    v1.3 : unité 318 — saw-01-01-24 à -27, l'enquête sur les témoins, l'excuse qui prend fin dans la journée, et la synthèse
           saw-01-01-syn (Mawāhib, t. 2, p. 394–396 ; al-Dardīr / al-Dasūqī, t. 1, p. 514–515) (2026-12-26) ; témoins :
-          al-Kharashī et al-ʿAdawī (91/593), al-Mawwāq (21611/986–988), ʿUlaysh (21614/639–640). Fin de la partie saw-01-01. */
+          al-Kharashī et al-ʿAdawī (91/593), al-Mawwāq (21611/986–988), ʿUlaysh (21614/639–640). Fin de la partie saw-01-01.
+   v1.4 : unité 319 — deux voyelles corrigées dans des citations (saw-01-01-12 et -15), sans effet sur les règles. */
 App.data.ajouterFiches([
   /* Unité 315 — saw-01-01-01 à -08 : comment on sait que le ramadan commence */
   {
@@ -564,7 +565,7 @@ App.data.ajouterFiches([
       { auteur: "Muṭarrif ibn ash-Shikhkhīr (par al-Ḥaṭṭāb)", avis: "Quand le ciel est couvert, celui qui sait calculer peut suivre son calcul, pour lui seul.", statut: "qawl" }
     ],
     muatamad: "Confirmé : non, « لَا فِي حَقِّ غَيْرِهِ وَلَا فِي حَقِّ نَفْسِهِ », ni pour les autres ni pour soi (al-Dardīr) ; même si l'on a le sentiment qu'il dit vrai (al-Dasūqī).",
-    tarjih_hattab: "Deux témoins sûrs ont vu la lune, et les calculs disent que c'est impossible. Pour al-Ḥaṭṭāb, les propos des savants de l'école montrent que l'on suit les témoins : « لَا يُلْتَفَتُ لِقَوْلِ أَهَّلِ الْحِسَابِ ». Il précise aussi qu'étudier ces calculs n'est pas interdit : ce n'est pas prétendre connaître l'inconnu.",
+    tarjih_hattab: "Deux témoins sûrs ont vu la lune, et les calculs disent que c'est impossible. Pour al-Ḥaṭṭāb, les propos des savants de l'école montrent que l'on suit les témoins : « لَا يُلْتَفَتُ لِقَوْلِ أَهْلِ الْحِسَابِ ». Il précise aussi qu'étudier ces calculs n'est pas interdit : ce n'est pas prétendre connaître l'inconnu.",
     tanbihat: [
       "Ibn Rushd déconseille de passer son temps à calculer quels mois auront vingt-neuf jours. Mais il recommande de connaître les étoiles pour trouver la direction de la prière et les heures de la nuit.",
       "Muṭarrif ibn ash-Shikhkhīr n'est pas le malikite Muṭarrif : il appartient à la génération qui a suivi les Compagnons du Prophète."
@@ -773,7 +774,7 @@ App.data.ajouterFiches([
       { q: "Le dernier jour du ramadan, tu vois la nouvelle lune à dix heures du matin. Que fais-tu ?", choix: ["Tu attends midi, puis tu romps", "Tu jeûnes jusqu'au soir", "Tu fais la prière de la fête", "Tu romps tout de suite"], bonne: 1, explication: "« فَيَسْتَمِرُّ مُفْطِرًا إنْ كَانَ فِي آخِرِ شَعْبَانَ وَصَائِمًا إنْ كَانَ فِي آخِرِ رَمَضَانَ » (al-Dardīr)." },
       { q: "Et si tu la vois le dernier jour de chaʿbân, pendant que tu déjeunes ?", choix: ["Tu rattrapes ce jour", "Tu expies", "Tu continues de manger", "Tu t'arrêtes tout de suite"], bonne: 2, explication: "« وَرُؤْيَتُهُ نَهَارًا لِلْقَابِلَةِ » (Khalīl) : elle est pour la nuit qui vient." },
       { q: "Selon l'avis répandu, l'heure à laquelle on la voit change-t-elle quelque chose ?", choix: ["Oui, au lever du soleil", "Oui, avant le milieu du jour", "Oui, après le milieu du jour", "Non"], bonne: 3, explication: "« وَسَوَاءٌ رُؤِيَ بَعْدَ الزَّوَالِ أَوْ قَبْلَهُ عَلَى الْمَشْهُورِ » (al-Ḥaṭṭāb)." },
-      { q: "Mise en situation : à neuf heures, un collègue de Nora lui montre la lune : « C'est la fête, viens déjeuner ! » C'est le trentième jour du ramadan. Que fait-elle ?", choix: ["Elle mange un peu, en cachette", "Elle jeûne jusqu'au coucher du soleil", "Elle rompt, puis rattrape", "Elle va déjeuner"], bonne: 1, explication: "« أَوْ صَوْمٍ إِنَّ وَقَعَ فِي آخِرِ رَمَضَانَ » (al-Ḥaṭṭāb) : on reste comme on était." }
+      { q: "Mise en situation : à neuf heures, un collègue de Nora lui montre la lune : « C'est la fête, viens déjeuner ! » C'est le trentième jour du ramadan. Que fait-elle ?", choix: ["Elle mange un peu, en cachette", "Elle jeûne jusqu'au coucher du soleil", "Elle rompt, puis rattrape", "Elle va déjeuner"], bonne: 1, explication: "« أَوْ صَوْمٍ إِنْ وَقَعَ فِي آخِرِ رَمَضَانَ » (al-Ḥaṭṭāb) : on reste comme on était." }
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "392" },
     alertes: [
