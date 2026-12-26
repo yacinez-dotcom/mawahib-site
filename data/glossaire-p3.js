@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.92
+/* Données — Glossaire, partie 3 — v2.93
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -256,7 +256,8 @@
    v2.89 : 4 termes de l’unité 300 (zak-01-07-07 à -12) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.90 : 3 termes de l’unité 301 (zak-01-07-12b à -15) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.91 : 2 termes de l’unité 302 (zak-01-07-15b à -17b) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.92 : 2 termes de l’unité 303 (zak-01-07-18 à -21b) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.92 : 2 termes de l’unité 303 (zak-01-07-18 à -21b) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.93 : 3 termes de l’unité 304 (zak-01-07-22 à -29) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1358,6 +1359,10 @@ App.data.ajouterTermes([
   { ar: "رِبَاط", translit: "ribât", def: "Garde d'une frontière exposée, dans les armées d'autrefois." },
   /* Unité 303 */
   { ar: "ابْنُ السَّبِيلِ", translit: "ibnou s-sabîl", def: "Voyageur loin de chez lui, qui n'a plus de quoi rentrer." },
-  { ar: "إِيثَار", translit: "îthâr", def: "Préférence : donner plus à l'un qu'à l'autre, parce qu'il en a davantage besoin." }
+  { ar: "إِيثَار", translit: "îthâr", def: "Préférence : donner plus à l'un qu'à l'autre, parce qu'il en a davantage besoin." },
+  /* Unité 304 */
+  { ar: "وَرِق", translit: "wariq", def: "Argent (le métal), par opposition à l'or." },
+  { ar: "صَرْف", translit: "sarf", def: "Change : échange de l'or contre l'argent, et le taux de cet échange." },
+  { ar: "سَبْك", translit: "sabk", def: "Fonte : faire fondre un métal pour lui donner une autre forme." }
 /* FIN-GLOSSAIRE */
 ]);

@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 10 — v1.2
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 10 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-07 (à qui l'on donne la zakât, et comment on la donne).
@@ -10,7 +10,10 @@
           (91/572–573), al-Mawwāq (21611/939–941), ʿUlaysh (21614/612–613).
    v1.2 : unité 303 — zak-01-07-18 à -21b, le voyageur, reprendre la zakât, répartir, confier à un autre (Mawāhib, t. 2,
           p. 351–354 ; al-Dardīr / al-Dasūqī, t. 1, p. 497–499) (2026-12-26) ; n° 1790 à 1793 ; témoins : al-Kharashī et
-          al-ʿAdawī (91/573–575), al-Mawwāq (21611/941–945), ʿUlaysh (21614/613–615). */
+          al-ʿAdawī (91/573–575), al-Mawwāq (21611/941–945), ʿUlaysh (21614/613–615).
+   v1.3 : unité 304 — zak-01-07-22 à -29, les époux, l'or pour l'argent, le change, la frappe, les bijoux (Mawāhib, t. 2,
+          p. 354–356 ; al-Dardīr / al-Dasūqī, t. 1, p. 499–500) (2026-12-26) ; n° 1794, 1795 ; témoins : al-Kharashī et
+          al-ʿAdawī (91/575–576), al-Mawwāq (21611/945–947), ʿUlaysh (21614/615–617). */
 App.data.ajouterFiches([
   /* Unité 301 — zak-01-07-12b à -15 : le gardien, les cœurs à gagner, l'esclave à libérer, le prisonnier */
   {
@@ -1091,6 +1094,401 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 498–499 (Shamela 21604, pages 497–498) ; témoins : al-Kharashī (91/575) ; al-Mawwāq (21611/944–945) ; ʿUlaysh (21614/615)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-303 */
+  /* Unité 304 — zak-01-07-22 à -29 : les époux, l'or pour l'argent, le change, la frappe, les bijoux */
+  {
+    id: "zak-01-07-22",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 22,
+    titre: "Une épouse peut-elle donner sa zakât à son mari ? Interdit ou déconseillé : deux lectures",
+    titre_ar: "وَهَلْ يُمْنَعُ إعْطَاءُ زَوْجَةٍ زَوْجًا أَوْ يُكْرَهُ تَأْوِيلَانِ",
+    objectif: "Savoir si les époux peuvent se donner leur zakât.",
+    matn: "وَهَلْ يُمْنَعُ إعْطَاءُ زَوْجَةٍ زَوْجًا أَوْ يُكْرَهُ تَأْوِيلَانِ",
+    regle_pratique: "Une femme qui donne sa zakât à son mari pauvre fait une chose déconseillée, mais elle est quitte : c'est l'avis le plus fort. Un mari, lui, ne peut pas donner sa zakât à sa femme, car il doit déjà la faire vivre. Chacun peut toutefois aider l'autre à payer une dette.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "La zakât donnée par le mari à sa femme, pour vivre, ne compte pas."
+    },
+    explication: "Une femme a de l'argent, son mari n'en a pas. Peut-elle l'aider avec sa zakât ? La Mudawwana répond en une phrase : « La femme ne donne pas à son mari de sa zakât. » Interdiction, ou simple conseil ? Khalīl annonce تَأْوِيلَانِ (ta'wîlâni), deux lectures. La gêne vient de ceci : le mari se servira de cet argent pour nourrir le foyer, et donc sa femme. Elle récupère en partie ce qu'elle a donné. Ibn al-Qaṣṣār n'y voit qu'une chose déconseillée, et son avis l'a emporté. Dans l'autre sens, pas de discussion : le mari doit l'entretien, et la zakât ne paie pas ce que l'on doit déjà. Reste la dette : l'argent part chez le créancier, il ne revient pas à la maison.",
+    aqwal: [
+      { auteur: "Ibn al-Qaṣṣār (par al-Dasūqī)", avis: "La femme qui donne à son mari : c'est déconseillé.", statut: "rajih" },
+      { auteur: "Ibn Zarqūn ; Mālik, transmis par Ibn Ḥabīb (par al-Mawwāq)", avis: "C'est interdit, et cela ne suffit pas.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "L'un des époux peut donner à l'autre de quoi payer sa dette, car le profit ne lui revient pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé par al-Dasūqī et ʿUlaysh : « عَلَى الْكَرَاهَةِ، وَهُوَ الرَّاجِحُ ». Al-Dardīr cite les deux lectures ; pour le mari qui donne à sa femme, il tranche : « وَأَمَّا عَكْسُهُ فَيُمْنَعُ قَطْعًا ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Même règle pour les parents : celui qui donne sa zakât à son père et à sa mère, pauvres, pour payer leur dette, est quitte (Abū al-Ḥasan, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Pour les faire vivre, c'est autre chose. Ibn ʿAbd as-Salām distingue deux états du père : gêné, sans plus, son fils peut lui donner la zakât ; dans une grande misère, son fils doit l'entretenir, et ne peut pas lui donner sa zakât (al-Dasūqī)."
+    ],
+    exemple: "Amel doit 600 euros de zakât. Son mari, Reda, a perdu son travail et doit 400 euros à un ami. Elle lui donne 400 euros pour rembourser cet ami : c'est permis. Pour les 200 euros restants, elle préfère une voisine pauvre. Si elle les avait donnés à Reda pour les courses, elle aurait été quitte, mais ce n'est pas conseillé.",
+    erreurs_frequentes: [
+      "Pour un mari, compter comme zakât l'argent qu'il donne à sa femme pour vivre.",
+      "Croire que les époux ne peuvent jamais s'aider avec la zakât : la dette fait exception."
+    ],
+    termes: [
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." },
+      { ar: "نَفَقَة", translit: "nafaqa", def: "Entretien : ce que l'on doit à un proche pour vivre, nourriture, vêtement et logement." }
+    ],
+    quiz: [
+      { q: "Une femme donne sa zakât à son mari pauvre. Que dit l'avis le plus fort ?", choix: ["C'est recommandé", "Elle doit la donner une seconde fois", "C'est déconseillé, mais elle est quitte", "C'est obligatoire"], bonne: 2, explication: "« عَلَى الْكَرَاهَةِ، وَهُوَ الرَّاجِحُ » (al-Dasūqī)." },
+      { q: "Un mari donne sa zakât à sa femme pour ses dépenses. Est-il quitte ?", choix: ["Oui, si elle est d'accord", "Non", "Oui, pour la moitié", "Oui"], bonne: 1, explication: "« فَإِنَّهُ لَا يُجْزِئُهُ بِلَا إشْكَالٍ » (al-Kharashī)." },
+      { q: "Pourquoi est-on gêné quand la femme donne à son mari ?", choix: ["Parce qu'une partie lui revient, en dépenses du foyer", "Parce que le mari est toujours riche", "Parce que la somme est trop petite", "Parce qu'elle doit d'abord demander à un juge"], bonne: 0, explication: "« لِعَوْدِهَا عَلَيْهَا فِي النَّفَقَةِ » (al-Dardīr)." },
+      { q: "Mise en situation : la femme de Karim a une dette ancienne envers une voisine. Peut-il la régler avec sa zakât ?", choix: ["Non, sauf s'ils sont séparés", "Non, c'est sa femme", "Oui, mais cela ne compte pas", "Oui"], bonne: 3, explication: "« جَازَ لِأَنَّ مَنْفَعَةَ ذَلِكَ لَا تَعُودُ لِلْمُعْطِي » (al-Lakhmī, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "354" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « زَوْجَهَا » ; même sens (n° 1764).",
+      "Texte : pour le père simplement gêné, al-Dasūqī (21604/498) porte « لَكِنْ يَشْتَدُّ عَلَيْهِ ذَلِكَ » ; il faut lire « لَا يَشْتَدُّ », « sans que cela devienne grave », puisque la misère grave est le second état (n° 1794).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 499 (Shamela 21604, page 498) ; témoins : al-Kharashī et al-ʿAdawī (91/575) ; al-Mawwāq (21611/945) ; ʿUlaysh (21614/615)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-23",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 23,
+    titre: "On peut donner de l'or à la place de l'argent, et l'inverse",
+    titre_ar: "وَجَازَ إخْرَاجُ ذَهَبٍ عَنْ وَرِقٍ وَعَكْسُهُ",
+    objectif: "Savoir si l'on peut donner un métal précieux à la place de l'autre.",
+    matn: "وَجَازَ إخْرَاجُ ذَهَبٍ عَنْ وَرِقٍ وَعَكْسُهُ",
+    regle_pratique: "Tu dois ta zakât en or : tu peux la donner en argent, et l'inverse. Mais, selon l'avis répandu, tu n'es pas quitte si tu donnes des vêtements ou de la nourriture à la place.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Selon l'avis répandu, des objets ou de la nourriture donnés à la place de l'or ou de l'argent ne suffisent pas."
+    },
+    explication: "Autrefois, on payait avec deux métaux : l'or, et l'argent, que Khalīl appelle وَرِق (wariq). Un homme devait un dinar d'or. Dix pauvres attendaient. Comment couper une pièce en dix ? Il donnait des pièces d'argent, et chacun avait sa part. C'est permis, car c'est un simple échange, dit ʿAbd al-Wahhāb. Et avec les فُلُوس (foulous), les petites pièces de cuivre ? Oui, selon l'avis répandu, mais c'est déconseillé. Avec un manteau ou un sac de farine ? Là, l'école se raidit : on doit de la monnaie, pas un objet choisi à la place du pauvre. Al-Lakhmī est plus souple : si c'est meilleur pour les pauvres, celui qui le fait « fait bien ».",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "On peut donner des dirhams pour des dinars, et l'inverse, selon leur valeur.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par al-ʿAdawī)", avis: "Mieux vaut donner de l'argent pour de l'or : les pauvres le dépensent plus facilement.", statut: "qawl" },
+      { auteur: "Avis répandu (al-Dardīr)", avis: "Donner des pièces de cuivre suffit, mais c'est déconseillé.", statut: "mashhur" },
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "Donner un objet ou de la nourriture ne suffit pas.", statut: "mashhur" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Donner un objet suffit.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Si c'est meilleur pour les pauvres, c'est permis, et même bien.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : c'est permis dans les deux sens, « مِنْ غَيْرِ أَوْلَوِيَّةٍ لِأَحَدِهِمَا عَلَى الْآخَرِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui a donné un objet à la place peut le reprendre et donner ce qu'il doit, s'il avait dit que c'était sa zakât et si le pauvre l'a encore (Mālik, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Les pièces de cuivre : al-Dardīr et al-Dasūqī disent que cela suffit. Al-Mawwāq, lui, n'a pas trouvé de texte ancien à ce sujet et refuse les mauvaises monnaies de son temps."
+    ],
+    exemple: "Autrefois, Haroun doit trois dinars d'or de zakât. Il les change contre des dirhams d'argent et les partage entre douze familles : il est quitte. Son frère doit la même somme. Il achète des couvertures et les distribue. Selon Ibn al-Qāsim, il doit encore sa zakât ; selon Ashhab, il est quitte.",
+    erreurs_frequentes: [
+      "Remplacer sa zakât en monnaie par des vêtements ou des colis, en ignorant que l'avis répandu ne l'accepte pas.",
+      "Croire qu'il faut donner exactement le même métal."
+    ],
+    termes: [
+      { ar: "وَرِق", translit: "wariq", def: "Argent (le métal), par opposition à l'or." },
+      { ar: "فُلُوس", translit: "foulous", def: "Petites pièces de cuivre, distinctes des dinars d'or et des dirhams d'argent." }
+    ],
+    quiz: [
+      { q: "Tu dois ta zakât en or. Peux-tu la donner en argent ?", choix: ["Non", "Oui, une année sur deux", "Oui", "Oui, avec l'accord d'un juge"], bonne: 2, explication: "« مِنْ غَيْرِ أَوْلَوِيَّةٍ لِأَحَدِهِمَا عَلَى الْآخَرِ » (al-Dardīr)." },
+      { q: "Pourquoi Saḥnūn préfère-t-il que l'on donne de l'argent plutôt que de l'or ?", choix: ["Les pauvres le dépensent plus facilement", "Il est plus rare", "Il est plus beau", "Il ne s'use pas"], bonne: 0, explication: "« لِأَنَّ الْوَرِقَ أَيْسَرُ عَلَى الْفُقَرَاءِ » (Saḥnūn, par al-ʿAdawī)." },
+      { q: "On donne des petites pièces de cuivre à la place. Que dit l'avis répandu ?", choix: ["C'est obligatoire", "Cela ne suffit pas", "C'est recommandé", "Cela suffit, mais c'est déconseillé"], bonne: 3, explication: "« فَالْمَشْهُورُ الْإِجْزَاءُ مَعَ الْكَرَاهَةِ » (al-Dardīr)." },
+      { q: "Mise en situation : autrefois, un homme doit deux dinars de zakât. Il achète des manteaux et les donne aux pauvres. Que dit l'avis répandu ?", choix: ["Il est quitte", "Il doit encore sa zakât", "Il est quitte pour la moitié", "Il doit le double"], bonne: 1, explication: "« فَإِنْ وَقَعَ فَالْمَشْهُورُ لَا يُجْزِئُ » (Ibn ʿArafa, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "354, 356" },
+    alertes: [
+      "Les textes parlent de monnaies d'or et d'argent. Ils ne disent rien des billets de banque ni des comptes d'aujourd'hui.",
+      "Donner une valeur à la place de ce qui est dû est repris à la fiche 36b ; al-Ḥaṭṭāb traite ici des objets, à la page 356.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 499 (Shamela 21604, page 498) ; témoins : al-Kharashī et al-ʿAdawī (91/575) ; al-Mawwāq (21611/945–946) ; ʿUlaysh (21614/615)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-24",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 24,
+    titre: "Au taux de change du jour où l'on donne, quel qu'il soit",
+    titre_ar: "بِصَرْفِ وَقْتِهِ مُطْلَقًا",
+    objectif: "Savoir à quel taux on change l'or en argent pour donner sa zakât.",
+    matn: "بِصَرْفِ وَقْتِهِ مُطْلَقًا",
+    regle_pratique: "Tu donnes de l'argent à la place de l'or, ou l'inverse : applique le taux du jour où tu donnes. Peu importe qu'il soit plus haut ou plus bas que le jour où ta zakât est devenue due.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le prix de l'or bouge. Tu devais un dinar il y a trois mois, quand il valait onze dirhams. Aujourd'hui, il en vaut treize. Combien donnes-tu ? Treize. Le صَرْف (sarf), le change, se fait au jour où tu donnes, car c'est ce jour-là que tu échanges. Un autre taux existait dans les textes : dix dirhams pour un dinar, le taux ancien de la Loi. Ibn Ḥabīb voulait en faire un plancher : si le dinar tombait à huit, on en donnait dix quand même, pour protéger les pauvres. L'avis retenu ne le suit pas. Le mot « quel qu'il soit », dans la phrase de Khalīl, vise précisément ce point.",
+    aqwal: [
+      { auteur: "Ibn al-Mawwāz ; ʿAbd al-Wahhāb le dit juste (par al-Mawwāq)", avis: "On suit la valeur du moment, faible ou forte.", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb (par al-Dasūqī)", avis: "On suit le taux du moment, sans descendre sous dix dirhams pour un dinar.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « صَرْفُ وَقْتِ الْإِخْرَاجِ وَلَوْ بَعْدَ زَمَنِ الْوُجُوبِ بِمُدَّةٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "« Quel qu'il soit » : égal au taux ancien, plus bas ou plus haut (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Quel avis est le plus répandu ? Al-Māzarī : le taux du jour. Ibn al-Ḥājib : celui d'Ibn Ḥabīb. Al-Dasūqī retient le premier."
+    ],
+    exemple: "Autrefois, Zakariya devait trois dinars à la fin du mois de rajab. Le dinar valait douze dirhams. Il ne donne que deux mois après, quand le dinar en vaut treize. S'il paie en argent, il donne trente-neuf dirhams, et non trente-six.",
+    erreurs_frequentes: [
+      "Garder le taux du jour où la zakât est devenue due.",
+      "Se servir d'un taux ancien trouvé dans un livre."
+    ],
+    termes: [
+      { ar: "صَرْف", translit: "sarf", def: "Change : échange de l'or contre l'argent, et le taux de cet échange." },
+      { ar: "وَرِق", translit: "wariq", def: "Argent (le métal), par opposition à l'or." }
+    ],
+    quiz: [
+      { q: "Quel taux applique-t-on ?", choix: ["Le plus bas de l'année", "Toujours dix dirhams pour un dinar", "Celui du jour où l'on donne", "Celui du jour où la zakât est devenue due"], bonne: 2, explication: "« فَلْيُخْرِجْ صَرْفَهُ فِي ذَلِكَ الْوَقْتِ » (al-Kharashī)." },
+      { q: "Le taux du jour est plus bas que le taux ancien. Que dit l'avis retenu ?", choix: ["On attend qu'il remonte", "On revient au taux ancien", "On donne le double", "On suit quand même le taux du jour"], bonne: 3, explication: "« أَيْ سَوَاءٌ كَانَ مُسَاوِيًا لِلصَّرْفِ الْأَوَّلِ أَوْ أَنْقَصَ أَوْ أَزْيَدَ » (al-Ḥaṭṭāb)." },
+      { q: "Qui refusait de descendre sous dix dirhams ?", choix: ["Al-Dardīr", "Ibn Ḥabīb", "ʿAbd al-Wahhāb", "Ibn al-Mawwāz"], bonne: 1, explication: "« مَا لَمْ تَنْقُصْ قِيمَتُهُ عَنْ عَشَرَةِ دَرَاهِمَ » (Ibn Ḥabīb, par al-Mawwāq)." },
+      { q: "Mise en situation : autrefois, tu dois deux dinars. Le jour dit, le dinar valait quinze dirhams ; aujourd'hui, il en vaut douze. Tu paies en argent aujourd'hui. Combien donnes-tu ?", choix: ["Vingt-quatre dirhams", "Trente dirhams", "Quinze dirhams", "Vingt dirhams"], bonne: 0, explication: "« صَرْفُ وَقْتِ الْإِخْرَاجِ » (al-Dardīr) : 2 × 12 = 24." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "355" },
+    alertes: [
+      "Les textes parlent de monnaies d'or et d'argent. Ils ne disent rien des billets de banque ni des comptes d'aujourd'hui.",
+      "Texte : dans l'avis d'Ibn Ḥabīb, al-Dasūqī (21604/498) porte « صَرْفُ وَقْتِ الْخَرَاجِ » ; lire « الْإِخْرَاجِ », le moment où l'on donne (n° 1795).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 499 (Shamela 21604, page 498) ; témoins : al-Kharashī (91/575) ; al-Mawwāq (21611/945–946) ; ʿUlaysh (21614/615)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-25",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 25,
+    titre: "En comptant la valeur que la frappe ajoute à la monnaie",
+    titre_ar: "بِقِيمَةِ السِّكَّةِ",
+    objectif: "Comprendre pourquoi une pièce frappée compte plus que son poids.",
+    matn: "بِقِيمَةِ السِّكَّةِ",
+    regle_pratique: "Règle liée aux monnaies d'or et d'argent. Tu dois ta zakât sur des pièces frappées, et tu la donnes en métal brut. Ajoute la valeur que la frappe donne aux pièces, pour que le pauvre n'y perde pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Un lingot et une pièce du même poids n'ont pas le même prix. La pièce est sûre, acceptée partout : la سِكَّة (sikka), la frappe, lui donne un supplément de valeur. Si tes quarante dinars sont des pièces, le pauvre a droit à un quarantième de ces pièces, donc à une pièce. Tu veux lui donner de l'argent brut à la place ? Al-Dasūqī donne les chiffres : le dinar frappé vaut dix dirhams, le même poids d'or brut en vaut neuf. Tu donnes pour dix. Al-Lakhmī explique : les pauvres sont comme tes associés pour cette part ; tu leur rachètes leur pièce, à son vrai prix. Al-Ḥaṭṭāb dit que tous sont d'accord là-dessus.",
+    aqwal: [
+      { auteur: "Al-Ḥaṭṭāb", avis: "Quand on change de métal, la valeur de la frappe compte, d'un commun accord.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Les pauvres sont comme des associés ; on leur rachète leur part au prix où ils la vendraient.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَجَبَ عَلَيْهِ مُرَاعَاةُ سِكَّةِ الدِّينَارِ زِيَادَةً عَلَى صَرْفِهِ غَيْرَ مَسْكُوكٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Dardīr trouve la phrase de Khalīl un peu répétitive : si l'on donne des pièces d'argent pour des pièces d'or, le taux du jour contient déjà la valeur de la frappe.",
+      "Une vieille monnaie dont la frappe ne vaut plus rien : on ne compte que le métal (al-ʿAdawī)."
+    ],
+    exemple: "Autrefois, Selim possède quarante dinars frappés et doit un dinar. Il préfère donner de l'argent brut. Au marché, le dinar frappé vaut dix dirhams ; le même poids d'or brut, neuf. Il donne de l'argent pour une valeur de dix dirhams, et non de neuf.",
+    erreurs_frequentes: [
+      "Compter seulement le poids quand on possède des pièces.",
+      "Confondre avec le minimum soumis à la zakât : pour lui, c'est le poids qui compte."
+    ],
+    termes: [
+      { ar: "سِكَّة", translit: "sikka", def: "Frappe : la marque qui fait d'un morceau de métal une pièce de monnaie." },
+      { ar: "تِبْر", translit: "tibr", def: "Or ou argent brut, qui n'est ni frappé en pièces ni travaillé en bijou." }
+    ],
+    quiz: [
+      { q: "Tu possèdes des pièces frappées et tu donnes du métal brut. Qu'ajoutes-tu ?", choix: ["Le prix du transport", "Rien", "Un dixième", "La valeur de la frappe"], bonne: 3, explication: "« وَجَبَ عَلَيْهِ مُرَاعَاةُ سِكَّةِ الدِّينَارِ » (al-Dardīr)." },
+      { q: "Pourquoi ? Que dit al-Lakhmī des pauvres ?", choix: ["Ils paient un impôt", "Ils ne savent pas peser", "Ils sont comme des associés pour leur part", "Ils aiment les belles pièces"], bonne: 2, explication: "« لِأَنَّ الْمَسَاكِينَ بِذَلِكَ الْجُزْءِ كَالشُّرَكَاءِ » (al-Lakhmī, par al-Mawwāq)." },
+      { q: "Tes pièces sont très anciennes, et leur frappe ne vaut plus rien. Que comptes-tu ?", choix: ["Le métal seulement", "L'âge de la pièce", "Le double du poids", "Le prix d'une pièce neuve"], bonne: 0, explication: "« فَلَوْ كَانَتْ مِنْ السِّكَكِ الْقَدِيمَةِ الَّتِي لَا قِيمَةَ لَهَا لَا تُعْتَبَرُ قِيمَتُهَا » (al-ʿAdawī)." },
+      { q: "Mise en situation : autrefois, tu dois un dinar frappé, qui vaut douze dirhams. Le même poids d'or brut en vaut onze. Tu donnes de l'argent. Pour quelle valeur ?", choix: ["Onze dirhams", "Douze dirhams", "Dix dirhams", "Un dirham"], bonne: 1, explication: "« فَإِنَّ قِيمَةَ السِّكَّةِ مُعْتَبَرَةٌ اتِّفَاقًا » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "355" },
+    alertes: [
+      "Les textes parlent de monnaies d'or et d'argent. Ils ne disent rien des billets de banque ni des comptes d'aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 499–500 (Shamela 21604, pages 498–499) ; témoins : al-Kharashī et al-ʿAdawī (91/575) ; al-Mawwāq (21611/946) ; ʿUlaysh (21614/615–616)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-26",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 26,
+    titre: "Même quand on donne de l'or pour de l'or, ou de l'argent pour de l'argent",
+    titre_ar: "وَلَوْ فِي نَوْعٍ",
+    objectif: "Appliquer la même règle quand on donne le même métal.",
+    matn: "وَلَوْ فِي نَوْعٍ",
+    regle_pratique: "Règle liée aux monnaies d'or et d'argent. Tu possèdes des pièces d'or et tu donnes de l'or brut : ajoute quand même la valeur de la frappe. À l'inverse, si tu possèdes de l'or brut et que tu donnes une pièce, elle doit peser au moins ce que tu dois.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "On pourrait croire que l'or vaut l'or. Tu dois une pièce d'or de tel poids ; tu donnes ce poids d'or en poudre : où est le problème ? Le pauvre reçoit moins, puisque la poudre se vend moins cher que la pièce. L'école demande donc d'ajouter un peu d'or. Ibn Ḥabīb n'était pas de cet avis : le poids suffit. Regarde maintenant l'autre sens. Tu possèdes de l'or brut, et tu veux donner une petite pièce, plus légère, en disant : « Elle vaut autant. » Refusé. Ici, c'est le poids qui commande. Dans les deux cas, al-Dardīr donne la même raison : l'intérêt des pauvres.",
+    aqwal: [
+      { auteur: "Ibn Bashīr, Ibn al-Ḥājib, Ibn ʿAbd as-Salām et Khalīl (par al-Dasūqī)", avis: "La frappe compte, même quand on donne le même métal.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Dasūqī)", avis: "Dans ce cas, on donne seulement le poids dû.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَيَزِيدُهَا عَلَى وَزْنِ الدِّينَارِ » (al-Dardīr) : il ajoute la valeur de la frappe au poids du dinar.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb lit « même si le métal est le même », pour ce que l'on donne et ce que l'on possède."
+    ],
+    divergences: [
+      "Al-Kharashī donne un exemple d'or brut remis pour une part de dinar frappé : la frappe compte, et elle compte à plus forte raison quand les deux métaux diffèrent."
+    ],
+    exemple: "Autrefois, Idris doit un dinar frappé sur ses quarante. Il n'a sous la main que de l'or en poudre. Il en donne le poids d'un dinar, plus un peu, pour compenser la frappe. Son cousin possède quarante mesures d'or brut. Il veut donner une jolie pièce, légère, qui se vend au prix d'une mesure : ce n'est pas permis.",
+    erreurs_frequentes: [
+      "Croire que le poids suffit toujours quand on donne le même métal.",
+      "Donner une pièce trop légère, sous prétexte qu'elle se vend bien."
+    ],
+    termes: [
+      { ar: "سِكَّة", translit: "sikka", def: "Frappe : la marque qui fait d'un morceau de métal une pièce de monnaie." },
+      { ar: "تِبْر", translit: "tibr", def: "Or ou argent brut, qui n'est ni frappé en pièces ni travaillé en bijou." }
+    ],
+    quiz: [
+      { q: "Tu possèdes des pièces d'or et tu donnes de l'or brut. Le poids suffit-il, selon Khalīl ?", choix: ["Oui, si l'or est très pur", "Oui, l'or vaut l'or", "Non, il faut donner le double", "Non, on ajoute la valeur de la frappe"], bonne: 3, explication: "« فَيَزِيدُهَا عَلَى وَزْنِ الدِّينَارِ » (al-Dardīr)." },
+      { q: "Qui pense que le poids suffit dans ce cas ?", choix: ["Ibn Ḥabīb", "Khalīl", "Ibn ʿAbd as-Salām", "Ibn Bashīr"], bonne: 0, explication: "« بَلْ يُخْرِجُ وَزْنَ الْجُزْءِ الَّذِي يَجِبُ إخْرَاجُهُ فَقَطْ » (Ibn Ḥabīb, par al-Dasūqī)." },
+      { q: "Quand la valeur de la frappe compte-t-elle, selon ʿUlaysh ?", choix: ["Jamais", "Quand elle est dans le bien que l'on possède", "Quand elle est dans ce que l'on donne", "Toujours, des deux côtés"], bonne: 1, explication: "« فَهِيَ مُعْتَبَرَةٌ فِي الْمُخْرَجِ عَنْهُ مَلْغِيَّةٌ فِي الْمُخْرَجِ » (ʿUlaysh)." },
+      { q: "Mise en situation : autrefois, tu possèdes de l'or brut et tu dois une mesure. Tu as une pièce plus légère qu'une mesure, mais de même prix. Peux-tu la donner ?", choix: ["Non, son poids est trop faible", "Oui, puisque le prix est le même", "Oui, si elle est neuve", "Oui, avec l'accord du pauvre"], bonne: 0, explication: "« وَلَا يَجُوزُ أَنْ يُخْرِجَ دِينَارًا وَزْنُهُ أَقَلُّ مِنْ الْمِثْقَالِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "355" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « وَلَوْ اتَّحَدَ نَوْعٌ » ; même sens (n° 1765).",
+      "Les textes parlent de monnaies d'or et d'argent. Ils ne disent rien des billets de banque ni des comptes d'aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 499–500 (Shamela 21604, pages 498–499) ; témoins : al-Kharashī et al-ʿAdawī (91/575) ; al-Mawwāq (21611/946) ; ʿUlaysh (21614/616)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-27",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 27,
+    titre: "Mais sans compter le travail du bijoutier",
+    titre_ar: "لَا صِيَاغَةٍ فِيهِ",
+    objectif: "Savoir si la beauté d'un bijou augmente la zakât.",
+    matn: "لَا صِيَاغَةٍ فِيهِ",
+    regle_pratique: "Tu dois la zakât sur un bijou d'or et tu la donnes en or : compte le poids de l'or, et non le prix du bijou. Le travail du bijoutier ne compte pas.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Un collier pèse quarante dinars d'or. Mais il est si finement travaillé qu'il se vend cinquante. Sur combien donnes-tu ? Quarante. La صِيَاغَة (siyâgha), le travail de l'orfèvre, ne compte pas quand tu donnes de l'or pour de l'or. Pourquoi cette différence avec la frappe des pièces ? Al-ʿAdawī a une réponse élégante. Tu as le droit de casser ton bijou et de donner au pauvre un morceau d'or : la forme n'a donc jamais été à lui. Mais tu n'as pas le droit de casser une pièce (fiche 29) : le pauvre avait droit à sa valeur entière. Cette fiche ne dit pas quels bijoux sont soumis à la zakât ; d'autres fiches en parlent.",
+    aqwal: [
+      { auteur: "Khalīl, expliqué par al-Ḥaṭṭāb", avis: "Le travail de l'orfèvre ne compte pas quand on donne le même métal.", statut: "non_precise" },
+      { auteur: "Al-Qābisī et Ibn Abī Zayd (par al-Mawwāq)", avis: "On donne un quarantième de la valeur du bijou travaillé, car les pauvres y ont leur part ; en argent, précise Ibn Yūnus, car le même poids d'or brut ne suffirait pas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَإِنَّهُ يُخْرِجُ عَنْ الْأَرْبَعِينَ وَيَلْغِي الزَّائِدَ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Ibn Yūnus trouve bon l'avis d'al-Qābisī, mais note que la Mudawwana dit, à première vue, le contraire (al-Mawwāq)."
+    ],
+    exemple: "Autrefois, une marchande possède un bracelet d'or de cent dinars de poids, destiné à la vente. Travaillé comme il est, il en vaut cent dix. Elle donne sa zakât en or, sur cent dinars : deux dinars et demi. Les dix dinars de travail ne comptent pas.",
+    erreurs_frequentes: [
+      "Calculer la zakât d'un bijou sur son prix en vitrine, quand on la donne dans le même métal.",
+      "Croire que cette fiche oblige à la zakât sur tous les bijoux."
+    ],
+    termes: [
+      { ar: "صِيَاغَة", translit: "siyâgha", def: "Travail de l'orfèvre : la forme donnée à l'or ou à l'argent." },
+      { ar: "حُلِيّ", translit: "houliyy", def: "Bijoux et ornements d'or ou d'argent." }
+    ],
+    quiz: [
+      { q: "Un bijou pèse quarante dinars d'or et en vaut cinquante. Tu donnes ta zakât en or. Sur combien ?", choix: ["Quarante-cinq", "Dix", "Quarante", "Cinquante"], bonne: 2, explication: "« فَإِنَّهُ يُخْرِجُ عَنْ الْأَرْبَعِينَ وَيَلْغِي الزَّائِدَ » (al-Dardīr)." },
+      { q: "Pourquoi le travail du bijou ne compte-t-il pas, alors que la frappe d'une pièce compte ?", choix: ["Parce que l'on a le droit de casser son bijou", "Parce que l'orfèvre est déjà payé", "Parce qu'un bijou est moins cher", "Parce que les pauvres n'en portent pas"], bonne: 0, explication: "« أَنَّ الْمَصُوغَ لِصَاحِبِهِ كَسْرُهُ وَإِعْطَاءُ الْجُزْءِ الْوَاجِبِ بَعْدَ الْكَسْرِ » (al-ʿAdawī)." },
+      { q: "Un collier très travaillé pèse moins que le minimum, mais sa valeur le dépasse. Que regarde-t-on ?", choix: ["L'âge du collier", "La moyenne des deux", "La valeur", "Le poids"], bonne: 3, explication: "« لِأَنَّ الْمُعْتَبَرَ فِي النِّصَابِ وَالزِّيَادَةِ عَلَيْهِ الْوَزْنُ لَا الْقِيمَةُ » (ʿUlaysh)." },
+      { q: "Mise en situation : autrefois, un bijoutier doit la zakât sur un plateau d'argent de quatre cents dirhams de poids, qui en vaut six cents. Il donne de l'argent. Combien ?", choix: ["Quinze dirhams", "Dix dirhams", "Cinq dirhams", "Vingt dirhams"], bonne: 1, explication: "« يَعْنِي لَا بِقِيمَةِ الصِّيَاغَةِ فِي النَّوْعِ الْوَاحِدِ » (al-Ḥaṭṭāb) : 400 / 40 = 10." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "355" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « لَا صِيَاغَةَ فِيهِ » ; le titre arabe suit al-Dardīr et al-Kharashī (n° 1766).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 500 (Shamela 21604, page 499) ; témoins : al-Kharashī et al-ʿAdawī (91/575–576) ; al-Mawwāq (21611/946–947) ; ʿUlaysh (21614/616)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-28",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 28,
+    titre: "Et si l'on donne un métal pour l'autre, compte-t-on ce travail ? Les savants divergent",
+    titre_ar: "وَفِي غَيْرِهِ تَرَدُّدٌ",
+    objectif: "Savoir calculer quand on donne de l'argent pour un bijou d'or.",
+    matn: "وَفِي غَيْرِهِ تَرَدُّدٌ",
+    regle_pratique: "Tu dois la zakât sur un bijou d'or et tu la donnes en argent. Faut-il compter le travail du bijoutier ? Les savants divergent. L'avis le plus fort : non, compte seulement le poids de l'or, comme dans la fiche 27.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Reprenons le collier : quarante dinars de poids, cinquante de valeur. Cette fois, tu donnes des dirhams. Pour les calculer, il faut bien donner un prix au collier. Lequel ? Ibn al-Kātib : le prix de l'or seul. Tu donnes la valeur d'un dinar. Abū ʿImrān : le vrai prix du collier. Tu donnes la valeur d'un dinar et quart. Les anciens n'avaient rien dit de ce cas, et Khalīl écrit donc تَرَدُّد (taraddoud), « hésitation ». Al-Dardīr trouve plus fort l'avis d'Ibn al-Kātib.",
+    aqwal: [
+      { auteur: "Ibn al-Kātib (par al-Dasūqī)", avis: "Le travail ne compte pas ; on se fonde sur le poids.", statut: "rajih" },
+      { auteur: "Abū ʿImrān (par al-Dasūqī)", avis: "Le travail compte, puisque le métal donné est différent.", statut: "qawl" },
+      { auteur: "Al-Qābisī et Ibn Abī Zayd (par al-Mawwāq)", avis: "On donne un quarantième de la valeur du bijou travaillé.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « كَالنَّوْعِ الْوَاحِدِ، وَهُوَ الرَّاجِحُ » (al-Dardīr) : comme pour le même métal, on ne compte pas le travail.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb explique la phrase de Khalīl d'après at-Tawḍīḥ : elle porte bien sur la valeur du travail quand le métal est différent."
+    ],
+    divergences: [
+      "Al-Mawwāq trouve la phrase de Khalīl difficile et en propose une autre. Il rapporte surtout les savants qui comptent le travail."
+    ],
+    exemple: "Autrefois, Myriam doit la zakât sur un collier d'or destiné à la vente. Il pèse quarante dinars et en vaut cinquante. Le dinar vaut douze dirhams. Selon l'avis le plus fort, elle donne douze dirhams. Selon Abū ʿImrān, elle en donnerait quinze.",
+    erreurs_frequentes: [
+      "Croire que tous les savants sont d'accord sur ce calcul.",
+      "Mélanger les deux méthodes dans un même calcul."
+    ],
+    termes: [
+      { ar: "صِيَاغَة", translit: "siyâgha", def: "Travail de l'orfèvre : la forme donnée à l'or ou à l'argent." },
+      { ar: "تَرَدُّد", translit: "taraddoud", def: "Hésitation, perplexité. Chez Khalīl : hésitation des savants tardifs, sur la transmission des anciens ou faute de texte des anciens." }
+    ],
+    quiz: [
+      { q: "Un bijou d'or pèse quarante dinars et en vaut cinquante. Tu donnes ta zakât en argent. Que dit l'avis le plus fort ?", choix: ["Tu calcules sur quarante", "Tu ne donnes rien", "Tu calcules sur quarante-cinq", "Tu calcules sur cinquante"], bonne: 0, explication: "« كَالنَّوْعِ الْوَاحِدِ، وَهُوَ الرَّاجِحُ » (al-Dardīr)." },
+      { q: "Qui veut que l'on compte le travail du bijoutier ?", choix: ["Ibn Ḥabīb", "Abū ʿImrān", "Ibn al-Kātib", "Al-Dardīr"], bonne: 1, explication: "« وَأَبُو عِمْرَانَ يَقُولُ تُعْتَبَرُ قِيمَةُ الصِّيَاغَةِ » (al-Dasūqī)." },
+      { q: "Pourquoi Khalīl écrit-il « hésitation » ?", choix: ["Les bijoux étaient interdits", "Il avait oublié la réponse", "Le cas ne se présente jamais", "Les anciens n'avaient rien dit de ce cas"], bonne: 3, explication: "« لِعَدَمِ نَصِّ الْمُتَقَدِّمِينَ » (ʿUlaysh)." },
+      { q: "Mise en situation : autrefois, un bijou d'or pèse quatre-vingts dinars et en vaut cent. Le dinar vaut dix dirhams. Tu donnes de l'argent, selon l'avis le plus fort. Combien ?", choix: ["Quarante dirhams", "Dix dirhams", "Vingt dirhams", "Vingt-cinq dirhams"], bonne: 2, explication: "« تُلْغَى قِيمَةُ الصِّيَاغَةِ وَإِنَّمَا يُزَكَّى عَنْ الزِّنَةِ » (Ibn al-Kātib, par al-Dasūqī) : 80 / 40 = 2 dinars, soit 20 dirhams." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "355" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 500 (Shamela 21604, page 499) ; témoins : al-Kharashī et al-ʿAdawī (91/576) ; al-Mawwāq (21611/946–947) ; ʿUlaysh (21614/616)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-29",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 29,
+    titre: "On ne casse pas une pièce de monnaie pour donner la zakât, sauf pour la fondre",
+    titre_ar: "لَا كَسْرُ مَسْكُوكٍ إلَّا لِسَبْكٍ",
+    objectif: "Comprendre pourquoi on ne cassait pas une pièce pour payer sa zakât.",
+    matn: "لَا كَسْرُ مَسْكُوكٍ إلَّا لِسَبْكٍ",
+    regle_pratique: "Règle liée aux monnaies d'or et d'argent. Il est interdit de casser une pièce de monnaie, même pour donner la part exacte de ta zakât. C'est permis seulement si tu veux la fondre, pour en faire un bijou par exemple.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Ce n'est pas la zakât qui est annulée : c'est le fait de casser la monnaie qui est interdit."
+    },
+    explication: "Tu dois un demi-dinar et tu n'as que des dinars entiers. Un coup de ciseaux, et l'affaire est réglée ? Non. Une pièce abîmée circule mal, on la refuse, les prix se dérèglent. Al-Ḥaṭṭāb parle d'un « désordre sur la terre », et ʿUlaysh explique que l'on gêne tout le monde en abîmant ce qui sert à échanger. Que faire alors ? Donner la valeur d'un demi-dinar en argent (fiches 23 et 24). Ou vendre la pièce, donner la moitié du prix aux pauvres et garder l'autre. Un seul motif rend la casse permise : le سَبْك (sabk), la fonte. Le métal change de vie et devient un bijou. Un bijou ou un lingot, eux, peuvent être coupés, puisqu'ils ne sont pas de la monnaie.",
+    aqwal: [
+      { auteur: "Al-Ḥaṭṭāb", avis: "Casser une pièce entière est interdit d'un commun accord ; pour un quart de pièce, il y a deux avis.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Couper des dinars pour en faire des bijoux à sa femme ne pose pas de problème.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Celui qui doit un demi-dinar en donne la valeur, ou vend une pièce et donne la moitié du prix.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بِأَنْ يَجْعَلَهُ حُلِيًّا لِزَوْجَتِهِ أَوْ يُحَلِّيَ بِهِ مُصْحَفًا أَوْ سَيْفًا » (al-Dardīr) : la fonte est le seul cas permis.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour la petite pièce d'un quart, Khalīl penche pour l'interdiction dans at-Tawḍīḥ (al-Ḥaṭṭāb).",
+      "Couper un bijou de commerce pour en donner la zakât : Ibn Rushd n'y voit rien de mal ; Ibn ʿArafa hésite, si cela l'abîme (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Suffit-il de vouloir fondre la pièce, ou faut-il l'avoir fondue ? L'intention suffit (al-Dasūqī).",
+      "Faut-il en faire un bijou ? Al-ʿAdawī : non, un lingot convient aussi."
+    ],
+    exemple: "Autrefois, Khalid doit un demi-dinar sur ses vingt dinars. Il prend une pince pour couper une pièce. Son voisin l'arrête : « Donne plutôt six dirhams, puisque le dinar en vaut douze. » L'année suivante, il fait fondre deux dinars pour offrir une bague à sa femme : c'est permis.",
+    erreurs_frequentes: [
+      "Croire qu'une bonne intention, comme la zakât, permet d'abîmer la monnaie.",
+      "Étendre l'interdiction aux bijoux et aux lingots."
+    ],
+    termes: [
+      { ar: "سَبْك", translit: "sabk", def: "Fonte : faire fondre un métal pour lui donner une autre forme." },
+      { ar: "سِكَّة", translit: "sikka", def: "Frappe : la marque qui fait d'un morceau de métal une pièce de monnaie." }
+    ],
+    quiz: [
+      { q: "Tu dois un demi-dinar et tu n'as que des pièces entières. Peux-tu en couper une ?", choix: ["Oui, si le pauvre est d'accord", "Non", "Oui, une fois par an", "Oui, puisque c'est pour la zakât"], bonne: 1, explication: "« لِأَنَّهُ مِنْ الْفَسَادِ » (al-Dardīr)." },
+      { q: "Quel motif rend la casse d'une pièce permise ?", choix: ["La cacher", "La rendre plus légère", "La fondre, pour un bijou par exemple", "La partager entre deux pauvres"], bonne: 2, explication: "« بِأَنْ يَجْعَلَهُ حُلِيًّا لِزَوْجَتِهِ » (al-Dardīr)." },
+      { q: "Quelle raison ʿUlaysh donne-t-il de l'interdiction ?", choix: ["La pièce appartient au forgeron", "Les pauvres préfèrent les pièces entières", "Le métal perd sa couleur", "On abîme ce qui sert aux échanges, et l'on gêne les gens"], bonne: 3, explication: "« لِأَنَّهُ مِنْ إفْسَادِ مَا بِهِ التَّعَامُلُ فَيُضَيِّقُ عَلَى النَّاسِ » (ʿUlaysh)." },
+      { q: "Mise en situation : autrefois, tu dois un demi-dinar. Le dinar vaut dix dirhams. Que fais-tu ?", choix: ["Tu donnes dix dirhams obligatoirement", "Tu attends d'avoir un dinar à devoir", "Tu donnes cinq dirhams", "Tu coupes un dinar en deux"], bonne: 2, explication: "« أَوْ أَخْرَجَ دِينَارًا فَبَاعَهُ وَأَعْطَى الْمَسَاكِينَ نِصْفَ ثَمَنِهِ » (al-Lakhmī, par al-Mawwāq) : la moitié de dix est cinq." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "356" },
+    alertes: [
+      "Les textes parlent de monnaies d'or et d'argent. Ils ne disent rien des billets de banque ni des comptes d'aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 500 (Shamela 21604, page 499) ; témoins : al-Kharashī et al-ʿAdawī (91/576) ; al-Mawwāq (21611/946–947) ; ʿUlaysh (21614/617)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-304 */
 ]);
