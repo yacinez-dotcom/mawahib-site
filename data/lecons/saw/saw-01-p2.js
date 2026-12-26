@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 2 — v1.1
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 2 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-02 (ce qui est recommandé et ce qui est déconseillé au jeûneur).
@@ -6,7 +6,9 @@
           t. 2, p. 396–403 ; al-Dardīr / al-Dasūqī, t. 1, p. 515–516) (2026-12-26) ; n° 1856 à 1858 ; témoins : al-Kharashī
           et al-ʿAdawī (91/593–594), al-Mawwāq (21611/989–992), ʿUlaysh (21614/640–641).
    v1.1 : unité 320 — saw-01-02-06 à -08, ʿAchoura, la veille, les mois de mouharram, rajab et chaʿbân (Mawāhib, t. 2,
-          p. 403–413 ; al-Dardīr / al-Dasūqī, t. 1, p. 516) (2026-12-26) ; n° 1859 à 1861. */
+          p. 403–413 ; al-Dardīr / al-Dasūqī, t. 1, p. 516) (2026-12-26) ; n° 1859 à 1861.
+   v1.2 : unité 321 — saw-01-02-09 à -13c, celui qui devient musulman, le rattrapage, la fidya, trois jours par mois, chawwâl
+          (Mawāhib, t. 2, p. 413–415 ; al-Dardīr / al-Dasūqī, t. 1, p. 516–517) (2026-12-26) ; n° 1862 à 1865. */
 App.data.ajouterFiches([
   /* Unité 319 — saw-01-02-01 à -05 : la langue, le soir et la nuit, le voyage, ʿArafa */
   {
@@ -413,6 +415,384 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 516 (Shamela 21604, page 515) ; témoins : al-Kharashī et al-ʿAdawī (91/595–596) ; al-Mawwāq (21611/995–996) ; ʿUlaysh (21614/642)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-320 */
+  /* Unité 321 — saw-01-02-09 à -13c : devenir musulman en ramadan, rattraper, ne plus pouvoir jeûner, trois jours par mois, chawwâl */
+  {
+    id: "saw-01-02-09",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 9,
+    titre: "Celui qui devient musulman en pleine journée : s'abstenir jusqu'au soir, puis rattraper ce jour",
+    titre_ar: "وَإِمْسَاكُ بَقِيَّةِ الْيَوْمِ لِمَنْ أَسْلَمَ وَقَضَاؤُهُ",
+    objectif: "Savoir ce que fait celui qui devient musulman pendant une journée de ramadan.",
+    matn: "وَإِمْسَاكُ بَقِيَّةِ الْيَوْمِ لِمَنْ أَسْلَمَ وَقَضَاؤُهُ",
+    regle_pratique: "Tu deviens musulman en pleine journée de ramadan ? Il est recommandé de ne plus manger ni boire jusqu'au soir, puis de rattraper ce jour plus tard. Ce n'est pas obligatoire.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Il n'y a pas de faute : ni l'attente jusqu'au soir ni le rattrapage ne sont obligatoires."
+    },
+    explication: "Il est quinze heures, en plein ramadan. Quelqu'un vient de devenir musulman. Il a déjeuné à midi. Que fait-il ? L'école lui conseille l'إِمْسَاك (imsâk) : ne plus rien manger jusqu'au coucher du soleil. Pourquoi, puisque sa journée ne peut plus compter ? Pour qu'il vive ces heures comme les autres musulmans. Et pourquoi ne pas l'y obliger ? Pour l'accueillir avec douceur, répond al-Dardīr. Plus tard, il lui est aussi conseillé de jeûner un jour à la place. Et les jours de ramadan d'avant ? Il ne doit rien : Dieu lui a pardonné ce qui précède. À partir du lendemain, il jeûne comme tout le monde.",
+    aqwal: [
+      { auteur: "Mālik dans la Mudawwana, Ibn al-Qāsim et d'autres (ʿIyāḍ, par al-Ḥaṭṭāb)", avis: "S'abstenir jusqu'au soir est recommandé.", statut: "non_precise" },
+      { auteur: "Al-Bājī (par al-Ḥaṭṭāb)", avis: "Pour ceux qui pensent que les lois de l'islam s'adressent aussi aux non-musulmans, ce serait obligatoire. ʿIyāḍ juge cette conclusion lointaine.", statut: "qawl" },
+      { auteur: "Ashhab (al-Lakhmī, par al-Ḥaṭṭāb)", avis: "Il n'a pas à s'abstenir. Al-Lakhmī ajoute : ni à rattraper, et c'est mieux ainsi.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : les deux sont recommandés (al-Dardīr). Le rattrapage n'est pas obligatoire, « تَرْغِيبًا لَهُ فِي الْإِسْلَامِ », pour lui rendre l'islam aimable.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un enfant devient pubère dans la journée. S'il jeûnait, il continue. S'il ne jeûnait pas, il n'a pas à s'abstenir, et ne rattrape rien (Sanad). Un livre de l'école conseille pourtant à la jeune fille de rattraper le jour de ses premières règles."
+    ],
+    divergences: [
+      "S'il a mangé après être devenu musulman, doit-il rattraper ? Non, semble-t-il : cela reste conseillé, qu'il ait mangé ou non (al-Dasūqī et al-ʿAdawī).",
+      "Celui qui devient musulman avant l'aube jeûne ce jour-là (Ashhab, par al-Mawwāq)."
+    ],
+    exemple: "Tristan devient musulman un mardi de ramadan, à quinze heures. Ses amis l'invitent à attendre le soir avec eux. Il pose sa bouteille d'eau, et rompt le jeûne à leur table. Le mercredi, il jeûne. Après la fête, il choisit un jour pour remplacer le mardi.",
+    erreurs_frequentes: [
+      "Lui demander de rattraper tous les jours du début du mois.",
+      "Lui faire croire qu'il a commis une faute en déjeunant à midi."
+    ],
+    termes: [
+      { ar: "إِمْسَاك", translit: "imsâk", def: "Fait de s'abstenir de manger et de boire ; ici, sans que cela compte toujours comme un jeûne." }
+    ],
+    quiz: [
+      { q: "Quelqu'un devient musulman à midi, pendant le ramadan. S'abstenir jusqu'au soir, c'est…", choix: ["recommandé", "obligatoire", "interdit", "déconseillé"], bonne: 0, explication: "« يُسْتَحَبُّ لَهُ الْإِمْسَاكُ فِي بَقِيَّةِ ذَلِكَ الْيَوْمِ » (al-Ḥaṭṭāb)." },
+      { q: "Doit-il rattraper les jours de ramadan déjà passés ?", choix: ["Oui, tous", "Oui, la moitié", "Seulement les vendredis", "Non"], bonne: 3, explication: "« فَلَيْسَ عَلَيْهِ قَضَاءُ مَا مَضَى » (Mālik, par al-Mawwāq)." },
+      { q: "Pourquoi l'école ne l'oblige-t-elle pas ?", choix: ["Parce que la journée est trop longue", "Parce qu'il est trop âgé", "Pour lui faire aimer l'islam", "Parce que le jeûne n'est pas important"], bonne: 2, explication: "« تَرْغِيبًا لَهُ فِي الْإِسْلَامِ » (al-Dardīr)." },
+      { q: "Mise en situation : Solène est devenue musulmane hier après-midi, en ramadan. Que fait-elle aujourd'hui ?", choix: ["Elle rattrape d'abord les jours d'avant", "Elle jeûne, comme tout le monde", "Elle attend l'année prochaine", "Elle jeûne jusqu'à midi"], bonne: 1, explication: "« وَلْيَصُمْ بَاقِيَهُ » (Mālik, par al-Mawwāq) : elle jeûne le reste du mois." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "413" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 516 (Shamela 21604, page 515) ; témoins : al-Kharashī et al-ʿAdawī (91/596) ; al-Mawwāq (21611/996–997) ; ʿUlaysh (21614/642)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-10",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 10,
+    titre: "Rattraper sans tarder",
+    titre_ar: "وَتَعْجِيلُ الْقَضَاءِ",
+    objectif: "Savoir quand rattraper les jours de ramadan manqués.",
+    matn: "وَتَعْجِيلُ الْقَضَاءِ",
+    regle_pratique: "Tu as manqué des jours de ramadan ? Rattrape-les dès que tu le peux : c'est recommandé. Le dernier délai est la fin du mois de chaʿbân, juste avant le ramadan suivant.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Attendre n'est pas une faute, tant qu'il reste assez de jours avant le ramadan suivant."
+    },
+    explication: "Rattraper est obligatoire. Mais faut-il le faire tout de suite ? Non : c'est un وُجُوبٌ مُوَسَّعٌ (woujoûboun mouwassaʿ), une obligation qui laisse du temps. Tu as jusqu'au ramadan suivant. Pourtant, le plus tôt est le mieux. Pourquoi ? Al-Lakhmī donne deux raisons. Courir vers une bonne action vaut mieux que la remettre à plus tard. Et une dette payée laisse l'esprit libre. Il en ajoute une autre : certains savants pensent que l'on doit rattraper sans attendre. En faisant vite, tu mets tout le monde d'accord.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Il est recommandé de rattraper dès que l'on est guéri ou rentré de voyage.", statut: "non_precise" },
+      { auteur: "Certains, sans nom (al-Lakhmī, par al-Mawwāq)", avis: "Il faut rattraper sans attendre.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « الْمُبَادَرَةَ إلَى الطَّاعَةِ أَوْلَى », courir vers une bonne action est préférable (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Malade pendant deux ramadans de suite ? Une fois guéri, commence par rattraper le premier. Si tu as commencé par le second, c'est valable (an-Nawādir)."
+    ],
+    divergences: [
+      "Certains jeûnes ne laissent pas ce choix. Quand il fallait jeûner sans interruption pour une expiation, et que l'on a dû s'arrêter pour une bonne raison, on rattrape tout de suite, à la suite (al-Kharashī)."
+    ],
+    exemple: "Jasmin a manqué quatre jours à cause d'une grippe. Elle les rattrape en chawwâl, une fois remise. Son cousin Karl en a manqué quatre aussi. Il dit : « J'ai le temps. » C'est vrai. Mais le voilà en chaʿbân, avec quatre jours à caser et un déménagement.",
+    erreurs_frequentes: [
+      "Croire que l'on a commis une faute parce que l'on n'a pas rattrapé tout de suite.",
+      "Attendre les tout derniers jours de chaʿbân."
+    ],
+    termes: [
+      { ar: "وُجُوبٌ مُوَسَّعٌ", translit: "woujoûboun mouwassaʿ", def: "Obligation large : on peut l'accomplir à tout moment du temps prévu, jusqu'à ce qu'il n'en reste que le nécessaire." },
+      { ar: "شَعْبَان", translit: "chaʿbân", def: "Le mois qui précède le ramadan, dans le calendrier de la lune." }
+    ],
+    quiz: [
+      { q: "Quand vaut-il mieux rattraper un jour de ramadan ?", choix: ["Juste avant le ramadan suivant", "Un vendredi", "Dans dix ans", "Dès que l'on peut"], bonne: 3, explication: "« يُسْتَحَبُّ أَنْ يَقْضِيَ رَمَضَانَ مُتَتَابِعًا عَقِبَ صِحَّتِهِ أَوْ قُدُومِهِ » (al-Lakhmī, par al-Mawwāq)." },
+      { q: "Jusqu'à quand a-t-on le droit d'attendre ?", choix: ["Un mois", "Jusqu'en chaʿbân, tant qu'il reste assez de jours", "Il n'y a pas de limite", "Jusqu'à la fête"], bonne: 1, explication: "« لِجَوَازِ تَأْخِيرِ الْقَضَاءِ لِشَعْبَانَ » (al-Dardīr)." },
+      { q: "Mise en situation : Oumar a été malade pendant deux ramadans. Il est guéri. Par lequel commence-t-il ?", choix: ["Par le premier", "Par le second", "Par aucun : il ne doit plus rien", "Par un tirage au sort"], bonne: 0, explication: "« فَلْيَبْدَأْ إِذَا أَفَاقَ بِالْأَوَّلِ » (an-Nawādir, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "413" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 516 (Shamela 21604, page 515) ; témoins : al-Kharashī (91/596) ; al-Mawwāq (21611/997) ; ʿUlaysh (21614/642)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-10b",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 10,
+    titre: "Et à la suite, comme tout jeûne que l'on a le droit d'espacer",
+    titre_ar: "وَتَتَابُعُهُ كَكُلِّ صَوْمٍ لَمْ يَلْزَمْ تَتَابُعُهُ",
+    objectif: "Savoir s'il faut jeûner à la suite les jours que l'on rattrape.",
+    matn: "وَتَتَابُعُهُ كَكُلِّ صَوْمٍ لَمْ يَلْزَمْ تَتَابُعُهُ",
+    regle_pratique: "Rattrape tes jours de ramadan à la suite, sans en sauter : c'est recommandé. Si tu préfères les espacer, ils comptent quand même.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Les jours espacés sont valables."
+    },
+    explication: "Cinq jours à rattraper. Faut-il les enchaîner ? C'est mieux. En arabe, cette suite sans trou s'appelle تَتَابُع (tatâbouʿ). Et si l'on n'en fait qu'un par semaine ? C'est valable aussi. Khalīl étend la règle à tous les jeûnes que l'on a le droit d'espacer. Par exemple, les trois jours que l'on jeûne pour un serment rompu. Comment reconnaître les autres, ceux qu'il faut enchaîner ? Mālik donne un repère : quand Dieu parle de « mois », c'est à la suite. Quand il parle de « jours », on peut les séparer.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Il préfère que l'on enchaîne ; mais, si l'on sépare les jours, c'est valable.", statut: "non_precise" },
+      { auteur: "Certains, sans nom (al-Lakhmī, par al-Mawwāq)", avis: "Le rattrapage se fait à la suite.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « يُنْدَبُ تَتَابُعُهُ », il est recommandé d'enchaîner (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Séparer les jours : al-Kharashī emploie des mots durs. Al-ʿAdawī les adoucit : il veut sans doute dire « déconseillé ».",
+      "Un jeûne qui devait être sans interruption se rattrape aussi sans interruption ; sauf le ramadan, que l'on peut rattraper jour par jour (al-Dasūqī)."
+    ],
+    exemple: "Hortense doit six jours. Elle les enchaîne pendant ses congés, et c'est fini. Moussa en doit six aussi, mais son métier l'épuise. Il en fait un chaque lundi. Au bout de six semaines, il est quitte.",
+    erreurs_frequentes: [
+      "Croire qu'il faut tout recommencer si l'on saute un jour en rattrapant le ramadan."
+    ],
+    termes: [
+      { ar: "تَتَابُع", translit: "tatâbouʿ", def: "Fait de se suivre sans interruption ; ici, enchaîner les jours de jeûne sans en sauter." }
+    ],
+    quiz: [
+      { q: "Tu dois rattraper cinq jours de ramadan. Comment faire, de préférence ?", choix: ["Seulement la nuit", "Un par mois", "Deux fois chacun", "À la suite"], bonne: 3, explication: "« يُسْتَحَبُّ أَنْ يَكُونَ الْقَضَاءُ مُتَتَابِعًا » (al-Kharashī)." },
+      { q: "Mise en situation : Lina a rattrapé ses jours un par un, chaque jeudi. Sont-ils valables ?", choix: ["Seulement si elle était malade", "Seulement le premier", "Oui", "Non, elle recommence"], bonne: 2, explication: "« فَإِنْ فَرَّقَهُ أَجْزَأَهُ » (Mālik, par al-Mawwāq)." },
+      { q: "Lequel de ces jeûnes suit la même règle ?", choix: ["Tous les jeûnes, sans exception", "Le jour de la fête", "Le ramadan lui-même", "Les trois jours pour un serment rompu"], bonne: 3, explication: "« كَصِيَامِ كَفَّارَةِ الْيَمِينِ ثَلَاثَةَ أَيَّامٍ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "413" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb. La fiche suit al-Dardīr et les témoins. La page indiquée est celle des segments voisins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 516 (Shamela 21604, page 515) ; témoins : al-Kharashī et al-ʿAdawī (91/596) ; al-Mawwāq (21611/997) ; ʿUlaysh (21614/642)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-11",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 11,
+    titre: "Le pèlerin fait d'abord les jeûnes dus pour le pèlerinage, s'il a le temps",
+    titre_ar: "وَبَدْءٌ بِكَصَوْمِ تَمَتُّعٍ إنْ لَمْ يَضِقْ الْوَقْتُ",
+    objectif: "Savoir par quoi commencer quand on doit deux sortes de jeûnes.",
+    matn: "وَبَدْءٌ بِكَصَوْمِ تَمَتُّعٍ إنْ لَمْ يَضِقْ الْوَقْتُ",
+    regle_pratique: "Tu dois des jours de jeûne pour ton pèlerinage, et aussi des jours de ramadan ? Commence par ceux du pèlerinage : c'est recommandé. Mais si le ramadan suivant est tout proche, rattrape d'abord le ramadan : là, c'est obligatoire.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Si le temps manque avant le ramadan suivant, rattraper le ramadan d'abord devient obligatoire."
+    },
+    explication: "Il y a une façon de faire le pèlerinage, le تَمَتُّع (tamattouʿ), qui demande un sacrifice. Qui n'en a pas les moyens jeûne dix jours : trois pendant le pèlerinage, sept une fois rentré. Imagine maintenant que tu rentres, et qu'il te reste aussi des jours de ramadan. Par quoi commencer ? Par les sept jours. Deux raisons à cela. Ils suivent ainsi les trois premiers d'aussi près que possible. Et le ramadan, lui, peut attendre jusqu'en chaʿbân. Bien sûr, si chaʿbân est déjà là, l'ordre s'inverse : le ramadan passe devant.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "On commence par le jeûne qui remplace le sacrifice, sauf si le ramadan suivant est trop proche.", statut: "non_precise" },
+      { auteur: "An-Nawādir (par al-Ḥaṭṭāb)", avis: "Entre un jeûne d'expiation et le rattrapage du ramadan, on commence par celui que l'on veut, si l'on a le temps de faire les deux.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : recommandé si l'on a le temps ; sinon, « وَإِلَّا وَجَبَ تَقْدِيمُهُ », on fait passer le ramadan d'abord, et c'est obligatoire (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Le jeûne d'expiation : an-Nawādir laisse le choix ; al-ʿAdawī le range avec les jeûnes du pèlerinage, à faire d'abord.",
+      "Le ramadan suivant est déjà passé, et tu dois encore les deux ? Commence alors par rattraper le ramadan (Ibn Yūnus, par al-Mawwāq)."
+    ],
+    exemple: "Abdoulaye rentre du pèlerinage. Il lui reste sept jours à jeûner, et trois jours de ramadan. Il a des mois devant lui : il jeûne d'abord les sept, puis les trois. S'il ne lui restait que trois jours avant le ramadan, il ferait l'inverse.",
+    erreurs_frequentes: [
+      "Laisser passer le ramadan suivant sans avoir rattrapé l'ancien, parce que l'on voulait finir autre chose d'abord."
+    ],
+    termes: [
+      { ar: "تَمَتُّع", translit: "tamattouʿ", def: "Façon de faire le pèlerinage qui demande un sacrifice ou, si l'on n'en a pas les moyens, dix jours de jeûne." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Tu as beaucoup de temps. Tu dois sept jours pour ton pèlerinage et deux jours de ramadan. Par quoi commencer, de préférence ?", choix: ["Par aucun", "Par le ramadan", "Par les sept jours du pèlerinage", "Un jour de chaque, en alternant"], bonne: 2, explication: "« فَلْيَبْدَأْ بِصَوْمِ الْهَدْيِ » (la Mudawwana, par al-Mawwāq)." },
+      { q: "Et si le ramadan suivant est tout proche ?", choix: ["On fait comme on veut", "Il faut rattraper le ramadan d'abord", "Il ne faut plus rien jeûner", "Il faut finir le pèlerinage d'abord"], bonne: 1, explication: "« وَإِلَّا وَجَبَ تَقْدِيمُهُ » (al-Dardīr)." },
+      { q: "Pourquoi les jours du pèlerinage passent-ils devant ?", choix: ["Le rattrapage du ramadan peut attendre chaʿbân", "Ils se font la nuit", "Ils sont plus faciles", "Le ramadan n'est pas obligatoire"], bonne: 0, explication: "« لِجَوَازِ تَأْخِيرِ الْقَضَاءِ لِشَعْبَانَ » (al-Dardīr)." },
+      { q: "Mise en situation : Adèle doit un jeûne d'expiation et des jours de ramadan. Le ramadan suivant est encore loin. Que dit an-Nawādir ?", choix: ["Elle doit attendre un an", "Elle commence par celui qu'elle veut", "Elle est obligée de commencer par l'expiation", "Elle est obligée de commencer par le ramadan"], bonne: 1, explication: "« بَدَأَ بِأَيِّهِمَا شَاءَ » (an-Nawādir, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "413-414" },
+    alertes: [
+      "Texte : « بِكصُومِ » dans Mawāhib ; lire « بِكَصَوْمِ », comme chez al-Dardīr (n° 1828).",
+      "Texte : Mawāhib (569/964) finit la citation d'an-Nawādir par « قَبْلَ نَذْرِهِ », « avant son vœu », alors qu'elle parle d'un jeûne d'expiation. Le mot attendu désignerait cette expiation. La règle ne change pas (n° 1862).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 516 (Shamela 21604, page 515) ; témoins : al-Kharashī et al-ʿAdawī (91/596) ; al-Mawwāq (21611/997) ; ʿUlaysh (21614/642)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-12",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 12,
+    titre: "Celui que l'âge ou la soif empêche toujours de jeûner : nourrir un pauvre par jour",
+    titre_ar: "وَفِدْيَةٌ لِهَرِمٍ وَعَطِشٍ",
+    objectif: "Savoir ce que fait celui qui ne pourra plus jamais jeûner.",
+    matn: "وَفِدْيَةٌ لِهَرِمٍ وَعَطِشٍ",
+    regle_pratique: "Tu ne peux plus jeûner, en aucune saison, à cause du grand âge ou d'une soif maladive ? Tu ne jeûnes pas, et tu ne rattrapes pas. Il est recommandé de donner à un pauvre, pour chaque jour, un moudd de nourriture : ce que contiennent deux mains réunies.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Ne rien donner n'est pas une faute : ce don n'est pas obligatoire."
+    },
+    explication: "Certains ne peuvent plus jeûner, ni en été ni en hiver. Une personne très âgée. Ou quelqu'un qu'une maladie oblige à boire sans arrêt. Pour eux, pas de jeûne, et pas de rattrapage non plus. L'école leur conseille un geste : la فِدْيَة (fidya), un مُدّ (moudd) de nourriture donné à un pauvre pour chaque jour. Attention à la condition : il faut ne jamais pouvoir. Tu ne supportes pas le jeûne en août, mais en décembre, si ? Alors tu attends décembre, et tu jeûnes. Dans ce cas, tu n'as rien à donner. Avant de décider que l'on ne peut plus, on en parle à son médecin.",
+    aqwal: [
+      { auteur: "Avis répandu (Zarrūq, par al-ʿAdawī ; al-Dasūqī)", avis: "Donner cette nourriture est recommandé.", statut: "mashhur" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Ils ne doivent rien, ni nourriture ni autre chose.", statut: "qawl" },
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "La personne âgée n'a pas à nourrir. Saḥnūn le recommandait.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : recommandé, « خِلَافًا لِمَا فِي الْمَوَّاقِ عَنْ اللَّخْمِيِّ », contrairement à ce qu'al-Mawwāq rapporte d'al-Lakhmī (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui peut jeûner à une autre période attend cette période. Personne, dans l'école, ne dit qu'il doit nourrir (al-Ḥaṭṭāb, qui renvoie à al-Jazūlī)."
+    ],
+    divergences: [
+      "Celui que la soif oblige à boire peut-il aussi manger ? Non, selon un livre cité par al-Ḥaṭṭāb : il boit, et c'est tout. Si, répondent al-Dasūqī et ʿUlaysh : rien ne l'oblige à se priver du reste.",
+      "Pour l'assoiffé, al-Ujhūrī, cité par al-ʿAdawī, juge plus fort l'avis qui ne demande aucun don."
+    ],
+    exemple: "Le grand-père de Safia a quatre-vingt-douze ans. Son médecin lui interdit de jeûner, été comme hiver. Pendant le ramadan, il prend son repas tranquillement, et sa petite-fille porte chaque jour un peu de riz à un voisin démuni.",
+    erreurs_frequentes: [
+      "Se rendre malade pour jeûner malgré tout.",
+      "Payer au lieu de jeûner, alors que l'on pourrait rattraper en hiver.",
+      "Croire que ce don est une punition."
+    ],
+    termes: [
+      { ar: "فِدْيَة", translit: "fidya", def: "Nourriture donnée à un pauvre par celui qui ne peut plus jeûner : un moudd par jour." },
+      { ar: "مُدّ", translit: "moudd", def: "Mesure de volume : ce que contiennent deux mains réunies, de taille moyenne, ni fermées ni étalées." }
+    ],
+    quiz: [
+      { q: "Une personne très âgée ne peut plus jeûner, en aucune saison. Que lui est-il recommandé ?", choix: ["De rattraper en hiver", "De jeûner la moitié du jour", "De donner un moudd de nourriture par jour", "De faire jeûner son fils à sa place"], bonne: 2, explication: "« يُنْدَبُ لَهُ أَنْ يُخْرِجَ عَنْ كُلِّ يَوْمٍ يُفْطِرُهُ مُدًّا » (al-Kharashī)." },
+      { q: "Est-ce une obligation ?", choix: ["Oui", "Non, c'est recommandé", "Non, c'est même interdit", "Oui, si l'on est riche"], bonne: 1, explication: "« أَنَّهُ لَا فِدْيَةَ وَاجِبَةٌ » (Abū l-Ḥasan, par al-Kharashī) : ce don n'est pas obligatoire." },
+      { q: "Mise en situation : René, soixante-dix ans, ne supporte pas le jeûne en été, mais il y arrive très bien en hiver. Que fait-il ?", choix: ["Il donne de la nourriture et c'est fini", "Il ne doit rien du tout", "Il rattrape en hiver", "Il jeûne en été quand même"], bonne: 2, explication: "« فَيُؤَخَّرُ لِلزَّمَنِ الَّذِي يَقْدِرُ فِيهِ عَلَى الصَّوْمِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "414" },
+    alertes: [
+      "Texte : Mawāhib (569/964) porte « وَلَا يُعِدِ الشُّرْبَ إِلَى غَيْرِهِ ». Al-Dasūqī, qui cite la même phrase, écrit « وَلَا يَعْدِلُ عَنْ الشُّرْبِ إلَى غَيْرِهِ » : « il ne passe pas de la boisson à autre chose ». C'est le sens suivi (n° 1863).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 516 (Shamela 21604, page 515) ; témoins : al-Kharashī et al-ʿAdawī (91/596–597) ; al-Mawwāq (21611/997–998) ; ʿUlaysh (21614/642–643)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-13",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 13,
+    titre: "Jeûner trois jours chaque mois",
+    titre_ar: "وَصَوْمُ ثَلَاثَةٍ مِنْ كُلِّ شَهْرٍ",
+    objectif: "Prendre l'habitude de jeûner un peu chaque mois.",
+    matn: "وَصَوْمُ ثَلَاثَةٍ مِنْ كُلِّ شَهْرٍ",
+    regle_pratique: "Jeûne trois jours chaque mois, ceux que tu veux : c'est recommandé.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Trois jours par mois, est-ce beaucoup ? Chaque bonne action compte dix fois. Trois jours en valent donc trente : un mois entier. Qui le fait toute l'année est comme quelqu'un qui jeûne tous les jours. Abū Hurayra disait que le Prophète, son ami très cher, le lui avait recommandé. Quels jours choisir ? Aucun n'est imposé. Mālik, dit-on, répartissait les siens : un au début du mois, un vers le dix, un vers le vingt. On appelle ces jours الْأَيَّامُ الْغُرُّ (al-ayyâmou l-ghourr). Un autre maître, Abū l-Ḥasan, préférait les faire tous les trois au début du mois.",
+    aqwal: [
+      { auteur: "Mālik (adh-Dhakhīra, par al-Ḥaṭṭāb)", avis: "Jeûner trois jours par mois est recommandé.", statut: "non_precise" },
+      { auteur: "Abū l-Ḥasan (adh-Dhakhīra, par al-Ḥaṭṭāb)", avis: "Mieux vaut les faire dès le début du mois.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : trois jours, « غَيْرِ مُعَيَّنَةٍ », sans dates imposées (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Quels jours Mālik jeûnait-il ? Le 1er, le 10 et le 20, d'après al-Ḥaṭṭāb. Le 1er, le 11 et le 21, d'après al-Dardīr. Al-Dasūqī défend la seconde liste : chaque jour ouvre alors une dizaine.",
+      "Ces trois jours s'ajoutent au lundi et au jeudi, qui sont conseillés pour eux-mêmes (al-Dasūqī)."
+    ],
+    exemple: "Ibrahima note trois jours dans son agenda, au début de chaque mois. En mars, il en a fait trois de suite. En avril, son travail l'a obligé à les éparpiller. Les deux conviennent.",
+    erreurs_frequentes: [
+      "Croire que ces trois jours ont des dates obligatoires.",
+      "Vouloir jeûner tous les jours, et tout abandonner au bout d'une semaine."
+    ],
+    termes: [
+      { ar: "الْأَيَّامُ الْغُرُّ", translit: "al-ayyâmou l-ghourr", def: "Trois jours répartis dans le mois : le premier, le dixième et le vingtième." }
+    ],
+    quiz: [
+      { q: "Combien de jours est-il recommandé de jeûner chaque mois ?", choix: ["Trois", "Quinze", "Dix", "Un"], bonne: 0, explication: "« وَاسْتَحَبَّ مَالِكٌ صِيَامَ ثَلَاثَةٍ مِنْ كُلِّ شَهْرٍ » (adh-Dhakhīra, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi trois jours valent-ils un mois ?", choix: ["Parce que ce sont des vendredis", "Parce que les nuits comptent aussi", "Chaque bonne action compte dix fois", "Parce que le mois est court"], bonne: 2, explication: "« لِأَنَّ الْحَسَنَةَ بِعَشْرِ أَمْثَالِهَا » (adh-Dhakhīra, par al-Ḥaṭṭāb), à propos des six jours de chawwâl ; al-Dasūqī le dit ici." },
+      { q: "Mise en situation : Louane veut jeûner le 4, le 9 et le 27 de ce mois. Est-ce que cela convient ?", choix: ["Oui, elle choisit ses jours", "Non, il faut trois jours de suite", "Non, il faut l'accord d'un savant", "Non, seulement en début de mois"], bonne: 0, explication: "« غَيْرِ مُعَيَّنَةٍ » (al-Dasūqī) : aucune date n'est imposée." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "414" },
+    alertes: [
+      "Texte : « وَصِيَامُ ثَلَاثَةٍ » dans Mawāhib, « وَصَوْمُ ثَلَاثَةٍ » chez al-Dardīr ; même sens.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 517 (Shamela 21604, page 516) ; témoins : al-Kharashī et al-ʿAdawī (91/597) ; al-Mawwāq (21611/998) ; ʿUlaysh (21614/643)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-13b",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 13,
+    titre: "Mais il est déconseillé de choisir exprès les trois « jours blancs », au milieu du mois",
+    titre_ar: "وَكُرِهَ كَوْنُهَا الْبِيضَ",
+    objectif: "Savoir pourquoi Mālik n'aimait pas que l'on fixe les trois jours du milieu du mois.",
+    matn: "وَكُرِهَ كَوْنُهَا الْبِيضَ",
+    regle_pratique: "Ne jeûne pas exprès les 13, 14 et 15 du mois lunaire en pensant que seuls ces jours-là comptent : c'est déconseillé. Si tes trois jours tombent là sans que tu l'aies cherché, il n'y a pas de mal.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Au milieu du mois, la lune éclaire toute la nuit. On appelle ces jours الْأَيَّامُ الْبِيضُ (al-ayyâmou l-bîd), les jours « blancs » : le 13, le 14 et le 15. Des hadiths invitent à les jeûner. Alors, pourquoi Mālik n'aimait-il pas cela ? Il craignait une confusion. Les gens suivaient vite ce qu'il disait. S'il avait fixé ces trois dates, beaucoup auraient fini par les croire obligatoires. Ce qui est déconseillé, c'est donc de s'attacher à ces dates-là, comme si les autres ne valaient rien. Le jeûne lui-même n'est pas en cause.",
+    aqwal: [
+      { auteur: "Mālik (al-Muqaddimāt, par al-Ḥaṭṭāb) ; avis répandu (ʿUlaysh)", avis: "Jeûner exprès ces jours-là est déconseillé, de peur que l'on n'en fasse une obligation.", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq) ; al-ʿUmda (par al-Ḥaṭṭāb)", avis: "Jeûner les jours blancs est recommandé.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : déconseillé si l'on vise ces jours précis ; « وَأَمَّا إنْ كَانَ عَلَى سَبِيلِ الِاتِّفَاقِ فَلَا كَرَاهَةَ », s'ils tombent là par hasard, rien n'est déconseillé (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Ibn Rushd, cité par al-Mawwāq, rapporte que Mālik les jeûnait lui-même et les a conseillés au calife ar-Rashīd. ʿUlaysh répond que ses élèves n'ont pas retenu ce récit."
+    ],
+    exemple: "Wassim jeûne trois jours par mois. Ce mois-ci, il est libre le 13, le 14 et le 15 : il jeûne ces jours-là. Le mois prochain, ce sera le 2, le 8 et le 20. Il ne s'accroche à aucune date.",
+    erreurs_frequentes: [
+      "Dire à quelqu'un que son jeûne du milieu du mois ne vaut rien.",
+      "Croire que trois jours pris ailleurs dans le mois comptent moins."
+    ],
+    termes: [
+      { ar: "الْأَيَّامُ الْبِيضُ", translit: "al-ayyâmou l-bîd", def: "Les « jours blancs » : le 13, le 14 et le 15 du mois lunaire, quand la lune éclaire toute la nuit." }
+    ],
+    quiz: [
+      { q: "Quels sont les « jours blancs » ?", choix: ["Les trois derniers du mois", "Les jours de neige", "Le 1er, le 2 et le 3", "Le 13, le 14 et le 15 du mois lunaire"], bonne: 3, explication: "« وَهُوَ يَوْمُ ثَلَاثَةَ عَشَرَ وَأَرْبَعَةَ عَشَرَ وَخَمْسَةَ عَشَرَ » (al-Muqaddimāt, par al-Ḥaṭṭāb)." },
+      { q: "Que craignait Mālik ?", choix: ["Que l'on oublie la prière", "Que les gens tombent malades", "Que les gens croient ces jours obligatoires", "Que la lune ne se voie pas"], bonne: 2, explication: "« مَخَافَةَ أَنْ يَجْعَلَ صِيَامَهَا وَاجِبًا » (al-Muqaddimāt, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Gaëtan jeûne trois jours ce mois-ci. Par hasard, ce sont le 13, le 14 et le 15. Est-ce déconseillé ?", choix: ["Non", "Oui, il doit recommencer", "Oui", "Oui, sauf en hiver"], bonne: 0, explication: "« عَلَى سَبِيلِ الِاتِّفَاقِ فَلَا كَرَاهَةَ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "414" },
+    alertes: [
+      "Texte : « وَكَرِهَ كَوْنَهَا » dans Mawāhib, « il a déconseillé » ; « وَكُرِهَ كَوْنُهَا » chez al-Dardīr (n° 1829).",
+      "Texte : al-Mawwāq (21611/998) cite un hadith sur trois jours, mais n'en porte que deux, le 13 et le 15 : il manque le 14 (n° 1864).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 517 (Shamela 21604, page 516) ; témoins : al-Kharashī et al-ʿAdawī (91/597) ; al-Mawwāq (21611/998) ; ʿUlaysh (21614/643)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-02-13c",
+    kitab: "saw", bab: "01", fasl: "02", ordre: 13,
+    titre: "Et les six jours de chawwâl, dans certains cas",
+    titre_ar: "كَسِتَّةٍ مِنْ شَوَّالٍ",
+    objectif: "Savoir jeûner les six jours de chawwâl sans en faire une suite du ramadan.",
+    matn: "كَسِتَّةٍ مِنْ شَوَّالٍ",
+    regle_pratique: "Tu peux jeûner six jours de chawwâl, pour toi. Ce qui est déconseillé, c'est de les coller à la fête, tous à la suite, devant tout le monde, comme s'il fallait prolonger le ramadan.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Un hadith promet beaucoup : celui qui jeûne le ramadan, puis six jours de شَوَّال (chawwâl), c'est comme s'il avait jeûné tout le temps. Le calcul est simple. Une bonne action compte dix fois : un mois en vaut dix, et six jours en valent soixante. Cela fait une année. Alors, pourquoi Khalīl parle-t-il de « déconseillé » ? Encore la même crainte de Mālik : que des gens mal informés ajoutent ces six jours au ramadan, comme s'ils en faisaient partie. Celui qui les jeûne pour lui-même, discrètement, n'est pas visé. Et l'on peut les faire un autre mois : la récompense vient du nombre, pas de la date.",
+    aqwal: [
+      { auteur: "Mālik (al-Muqaddimāt, par al-Ḥaṭṭāb)", avis: "Il le déconseille, de peur que l'on n'ajoute au ramadan ce qui n'en est pas. Pour soi-même, ce n'est pas déconseillé.", statut: "non_precise" },
+      { auteur: "Mālik (adh-Dhakhīra, par al-Ḥaṭṭāb)", avis: "Il recommande de les jeûner en dehors de chawwâl.", statut: "non_precise" },
+      { auteur: "Farḍ al-ʿAyn (par al-Ḥaṭṭāb)", avis: "Jeûner ces six jours est recommandé, mais sans les coller à la fête.", statut: "qawl" },
+      { auteur: "Al-ʿĀriḍa (par al-Ḥaṭṭāb)", avis: "Les coller au début de chawwâl est très déconseillé.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Il penche pour les recommander.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé, sous conditions : déconseillé pour quelqu'un que l'on prend en exemple, qui les colle au ramadan, les enchaîne, les montre, et croit que l'on doit les coller. « فَإِنْ انْتَفَى قَيْدٌ مِنْهَا فَلَا كَرَاهَةَ » : s'il en manque une, ce n'est plus déconseillé (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Les jeûner dans les premiers jours du mois du pèlerinage serait encore mieux : on gagne aussi le mérite de ces jours (al-Jawāhir)."
+    ],
+    divergences: [
+      "Le maître d'al-Dasūqī trouve ces conditions trop larges : pour lui, croire qu'il faut coller ces jours au ramadan suffit pour que ce soit déconseillé, même en secret."
+    ],
+    exemple: "Le lendemain de la fête, Penda profite de sa famille. Deux semaines plus tard, elle jeûne un lundi, puis un jeudi, jusqu'à six. Elle ne l'annonce pas. Son oncle, imam, les espace aussi. Il explique aux fidèles que ce n'est pas une obligation.",
+    erreurs_frequentes: [
+      "Croire que le ramadan ne compte pas sans ces six jours.",
+      "Dire que l'école malikite interdit de jeûner en chawwâl.",
+      "Jeûner le jour même de la fête."
+    ],
+    termes: [
+      { ar: "شَوَّال", translit: "chawwâl", def: "Le mois qui suit le ramadan ; son premier jour est celui de la fête." }
+    ],
+    quiz: [
+      { q: "Que craignait Mālik à propos de ces six jours ?", choix: ["Que l'on oublie la fête", "Que l'on gaspille la nourriture", "Que l'on soit trop fatigué", "Que l'on en fasse une partie du ramadan"], bonne: 3, explication: "« مَخَافَةَ أَنْ يُلْحِقَ بِرَمَضَانَ مَا لَيْسَ مِنْهُ » (al-Muqaddimāt, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi un mois et six jours valent-ils une année ?", choix: ["Parce que les nuits comptent double", "Parce que chaque jour compte dix fois", "Parce que l'année lunaire est courte", "Parce que chawwâl est le plus long des mois"], bonne: 1, explication: "« فَالشَّهْرُ بِعَشَرَةِ أَشْهُرٍ وَالسِّتَّةُ بِسِتِّينَ » (adh-Dhakhīra, par al-Ḥaṭṭāb)." },
+      { q: "Peut-on jeûner ces six jours un autre mois ?", choix: ["Oui, la récompense est la même", "Seulement en chaʿbân", "Non, jamais", "Seulement si l'on a été malade"], bonne: 0, explication: "« كَانَ مِنْ شَوَّالٍ أَوْ مِنْ غَيْرِهِ » (al-ʿĀriḍa, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Rosalie jeûne six jours espacés en chawwâl, sans le dire. Elle sait que ce n'est pas obligatoire. Est-ce déconseillé ?", choix: ["Oui, sauf si elle est imam", "Non", "Oui", "Oui, elle doit les refaire"], bonne: 1, explication: "« وَأَمَّا الرَّجُلُ فِي خَاصَّةِ نَفْسِهِ فَلَا يُكْرَهُ لَهُ صِيَامُهَا » (al-Muqaddimāt, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "414-415" },
+    alertes: [
+      "Al-Dasūqī et ʿUlaysh, d'après al-Bannānī, renvoient à al-Ḥaṭṭāb pour une parole de Muṭarrif : Mālik ne visait que les gens mal informés. Elle ne figure pas dans ce passage de Mawāhib (569/964–965) ; elle est chez al-Mawwāq (21611/998). Le sens est le même (n° 1865).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 517 (Shamela 21604, page 516) ; témoins : al-Kharashī et al-ʿAdawī (91/597) ; al-Mawwāq (21611/998–999) ; ʿUlaysh (21614/643)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-321 */
 ]);

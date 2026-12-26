@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.107
+/* Données — Glossaire, partie 3 — v2.108
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -271,7 +271,8 @@
    v2.104 : 3 termes de l’unité 317 (saw-01-01-16 à -23) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.105 : 1 terme de l’unité 318 (saw-01-01-24) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.106 : 5 termes de l’unité 319 (saw-01-02-01 à -05) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.107 : 4 termes de l’unité 320 (saw-01-02-06 à -08) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.107 : 4 termes de l’unité 320 (saw-01-02-06 à -08) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.108 : 5 termes de l’unité 321 (saw-01-02-09 à -13c) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1430,6 +1431,12 @@ App.data.ajouterTermes([
   { ar: "عَاشُورَاء", translit: "ʿâchoûrâ'", def: "Le dixième jour de mouharram." },
   { ar: "تَاسُوعَاء", translit: "tâsoûʿâ'", def: "Le neuvième jour de mouharram, veille de ʿAchoura." },
   { ar: "رَجَب", translit: "rajab", def: "L'un des quatre mois sacrés du calendrier de la lune." },
-  { ar: "الْأَشْهُرُ الْحُرُم", translit: "al-achhourou l-houroum", def: "Les quatre mois sacrés : mouharram, rajab et les deux derniers mois de l'année." }
+  { ar: "الْأَشْهُرُ الْحُرُم", translit: "al-achhourou l-houroum", def: "Les quatre mois sacrés : mouharram, rajab et les deux derniers mois de l'année." },
+  /* Unité 321 */
+  { ar: "تَتَابُع", translit: "tatâbouʿ", def: "Fait de se suivre sans interruption ; ici, enchaîner les jours de jeûne sans en sauter." },
+  { ar: "تَمَتُّع", translit: "tamattouʿ", def: "Façon de faire le pèlerinage qui demande un sacrifice ou, si l'on n'en a pas les moyens, dix jours de jeûne." },
+  { ar: "فِدْيَة", translit: "fidya", def: "Nourriture donnée à un pauvre par celui qui ne peut plus jeûner : un moudd par jour." },
+  { ar: "الْأَيَّامُ الْغُرُّ", translit: "al-ayyâmou l-ghourr", def: "Trois jours répartis dans le mois : le premier, le dixième et le vingtième." },
+  { ar: "الْأَيَّامُ الْبِيضُ", translit: "al-ayyâmou l-bîd", def: "Les « jours blancs » : le 13, le 14 et le 15 du mois lunaire, quand la lune éclaire toute la nuit." }
 /* FIN-GLOSSAIRE */
 ]);
