@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 11 — v1.1
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 11 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-07 (à qui l'on donne la zakât, et comment on la donne).
@@ -7,7 +7,10 @@
           al-ʿAdawī (91/576–578), al-Mawwāq (21611/947–952), ʿUlaysh (21614/617–618).
    v1.1 : unité 306 — zak-01-07-34 à -38, ce qui ne suffit pas, la contrainte, l'envoi au loin, la zakât donnée en avance
           (Mawāhib, t. 2, p. 359–362 ; al-Dardīr / al-Dasūqī, t. 1, p. 501–502) (2026-12-26) ; n° 1799, 1800 ; témoins :
-          al-Kharashī et al-ʿAdawī (91/577–579), al-Mawwāq (21611/952–955), ʿUlaysh (21614/618–620). */
+          al-Kharashī et al-ʿAdawī (91/577–579), al-Mawwāq (21611/952–955), ʿUlaysh (21614/618–620).
+   v1.2 : unité 307 — zak-01-07-39 à -41c, la zakât ou le bien qui se perd, le retard, le mort (Mawāhib, t. 2,
+          p. 362–364 ; al-Dardīr / al-Dasūqī, t. 1, p. 502–503) (2026-12-26) ; n° 1801, 1802 ; témoins : al-Kharashī et
+          al-ʿAdawī (91/579–580), al-Mawwāq (21611/955–958), ʿUlaysh (21614/620–621). */
 App.data.ajouterFiches([
   /* Unité 305 — zak-01-07-30 à -33 : l'intention, le lieu, l'envoi au loin, la zakât donnée trop tôt */
   {
@@ -725,6 +728,345 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 502 (Shamela 21604, page 501) ; témoins : al-Kharashī et al-ʿAdawī (91/578–579) ; al-Mawwāq (21611/953–955) ; ʿUlaysh (21614/619–620)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-306 */
+  /* Unité 307 — zak-01-07-39 à -41c : la zakât ou le bien qui se perd, le retard, le mort */
+  {
+    id: "zak-01-07-39",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 39,
+    titre: "Si la part donnée en avance se perd avant d'arriver, on donne la zakât de ce qui reste",
+    titre_ar: "فَإِنْ ضَاعَ الْمُقَدَّمُ فَعَنْ الْبَاقِي",
+    objectif: "Savoir quoi faire quand une zakât donnée en avance se perd en route.",
+    matn: "فَإِنْ ضَاعَ الْمُقَدَّمُ فَعَنْ الْبَاقِي",
+    regle_pratique: "Tu as confié ta zakât à quelqu'un avant la fin de l'année, et elle s'est perdue avant d'arriver aux pauvres. À la fin de l'année, donne la zakât de ce qui te reste, si cela atteint encore le minimum.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "La fiche 38 t'autorise un peu d'avance. Mais cette avance a un risque. Tu confies la somme à un ami, un وَكِيل (wakîl) chargé de la distribuer, et il se la fait voler. As-tu payé ? Ibn Rushd répond : l'avance est une facilité, une رُخْصَة (roukhsa). Elle ne compte que si l'argent arrive vraiment chez les pauvres. S'il se perd avant, on fait comme s'il n'avait jamais été donné : ce qui a disparu a disparu, et tu comptes sur le reste. Tu ne rembourses pas la somme perdue. Il y a une exception. Quand l'avance était demandée, parce qu'il fallait envoyer la zakât au loin pour qu'elle arrive à temps (fiche 32b), sa perte en route ne t'oblige à rien.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Perdue avant la fin de l'année, elle ne compte pas ; on donne la zakât du reste.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par al-Dasūqī)", avis: "Donnée deux ou trois jours en avance, puis perdue : elle compte, et l'on ne doit plus rien.", statut: "qawl" },
+      { auteur: "Aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "Dans la période où l'avance est permise, elle est donnée à sa place : sa perte ne se répare pas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَعَنْ الْبَاقِي » (al-Dardīr), sur le reste, s'il atteint le minimum. Pour une avance de deux ou trois jours, al-Dasūqī rapporte l'exception d'Ibn al-Mawwāz sans trancher ; al-ʿAdawī la dit faible.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb résume : ou bien elle compte (Ibn al-Mawwāz, aṭ-Ṭirāz), ou bien elle ne compte pas (Ibn Rushd). La phrase de Khalīl suit la seconde position.",
+      "Tu as donné en avance, puis tu perds toute ta fortune avant la fin de l'année. Peux-tu reprendre l'argent ? Oui, si le pauvre l'a encore, et si tu avais dit que c'était une zakât en avance (al-Jawāhir)."
+    ],
+    divergences: [
+      "Reprendre une zakât déjà remise au pauvre : al-Ḥaṭṭāb cite des textes qui le permettent à ces conditions. Al-Kharashī le refuse : elle a été donnée à sa place."
+    ],
+    exemple: "Hugo possède 4 000 euros. Trois semaines avant la fin de l'année, il confie 100 euros à un collègue pour une famille pauvre. Le collègue perd l'enveloppe. À la fin de l'année, Hugo a 3 900 euros, toujours au-dessus du minimum. Il donne la zakât de 3 900 euros : 97,50 euros.",
+    erreurs_frequentes: [
+      "Se croire quitte dès que l'argent a quitté sa main.",
+      "Calculer sur la somme de départ, en oubliant ce qui a été perdu."
+    ],
+    termes: [
+      { ar: "رُخْصَة", translit: "roukhsa", def: "Dispense accordée par la Loi en raison d'une difficulté." },
+      { ar: "تَعْجِيل", translit: "taʿjîl", def: "Fait d'avancer un acte ; ici, donner sa zakât avant la fin de l'année." },
+      { ar: "وَكِيل", translit: "wakîl", def: "Mandataire : celui que l'on charge d'agir à sa place, ici pour distribuer la zakât." }
+    ],
+    quiz: [
+      { q: "Tu as confié ta zakât trois semaines en avance, et elle s'est perdue. Que fais-tu à la fin de l'année ?", choix: ["Tu donnes la zakât de ce qui te reste", "Tu ne fais rien", "Tu attends une année de plus", "Tu donnes deux fois la somme perdue"], bonne: 0, explication: "« وَيُؤَدِّي زَكَاةَ مَا بَقِيَ عِنْدَ حَوْلِهِ » (Ibn Rushd, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi l'avance ne compte-t-elle pas ici, selon Ibn Rushd ?", choix: ["Le messager était pauvre", "La somme était trop petite", "C'est une facilité, qui vaut seulement si l'argent arrive", "L'avance est toujours interdite"], bonne: 2, explication: "« وَإِنَّمَا تُجْزِئُهُ إذَا أَخْرَجَهَا وَنَقَدَهَا كَالرُّخْصَةِ وَالتَّوْسِعَةِ » (Ibn Rushd, par al-Ḥaṭṭāb)." },
+      { q: "Tu devais envoyer ta zakât au loin avant la fin de l'année, et elle s'est perdue en route. Que dois-tu ?", choix: ["La zakât du reste", "La somme perdue", "Le double", "Rien de plus"], bonne: 3, explication: "« وَلَا يُخْرِجُ عَنْ الْبَاقِي » (al-Dardīr) : dans ce cas, l'avance était demandée." },
+      { q: "Mise en situation : Clara possède 6 000 euros. Elle confie 150 euros de zakât un mois en avance. On les lui vole en route. À la fin de l'année, il lui reste 5 850 euros, au-dessus du minimum. Sur combien calcule-t-elle ?", choix: ["150 euros", "Elle ne calcule rien", "5 850 euros", "6 000 euros"], bonne: 2, explication: "« فَعَنْ الْبَاقِي » (al-Dardīr) : sur ce qui reste." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "362-363" },
+    alertes: [
+      "Texte : al-Mawwāq (21611/956) porte « فَإِنَّهُ يَضُمُّهَا » ; lire « يَضْمَنُهَا », « il en répond », comme dans Mawāhib (n° 1801).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 502–503 (Shamela 21604, pages 501–502) ; témoins : al-Kharashī et al-ʿAdawī (91/579–580) ; al-Mawwāq (21611/955–956) ; ʿUlaysh (21614/620)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-39b",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 39,
+    titre: "Une partie du bien se perd avant qu'on ait pu donner : la zakât tombe",
+    titre_ar: "وَإِنْ تَلِفَ جُزْءُ نِصَابٍ وَلَمْ يُمْكِنْ الْأَدَاءُ سَقَطَتْ",
+    objectif: "Savoir si l'on doit encore la zakât d'un bien qui s'est perdu.",
+    matn: "وَإِنْ تَلِفَ جُزْءُ نِصَابٍ وَلَمْ يُمْكِنْ الْأَدَاءُ سَقَطَتْ",
+    regle_pratique: "L'année est finie, mais tu n'as pas encore pu donner ta zakât, et une partie de ton bien se perd sans que ce soit ta faute. Si ce qui reste est au-dessous du minimum, tu ne dois plus rien.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Si l'on pouvait donner et qu'on a négligé de le faire, on doit la zakât malgré la perte (al-Dardīr)."
+    },
+    explication: "Vingt dinars, c'est le minimum, le نِصَاب (nisâb). Ton année se termine ce soir. Cette nuit, un voleur prend un dinar. Il t'en reste dix-neuf. Dois-tu une zakât sur vingt ? Non. Sur dix-neuf ? Non plus : dix-neuf, ce n'est pas assez. Mais il faut deux conditions. La première : tu n'avais pas pu donner. Il n'y avait personne à qui la remettre, tu ne pouvais pas le joindre, ou ton argent était ailleurs. La seconde : tu n'as rien à te reprocher dans la garde de ton bien. Si tu pouvais donner et que tu as laissé traîner, la zakât reste due, même si tu as tout perdu. Et quand la perte arrive avant la fin de l'année ? C'est plus simple : on regarde ce qui reste ce jour-là, sans chercher de faute.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "S'il n'a pas été négligent, et s'il ne reste que dix-neuf dinars, il ne doit rien.", statut: "non_precise" },
+      { auteur: "Ibn al-Jahm (par al-Mawwāq)", avis: "Il donne la zakât des dix-neuf dinars.", statut: "qawl" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Le raisonnement donnerait plutôt raison à Ibn al-Jahm ; il explique pourtant l'avis de Mālik.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la zakât tombe ; « فَإِنْ أَمْكَنَ الْأَدَاءُ وَفَرَّطَ ضَمِنَ » (al-Dardīr) : s'il pouvait donner et a été négligent, il en répond.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Ibn al-Jahm tient compte du fait que les vingt dinars étaient complets à la fin de l'année. Mālik compare la perte à celle qui arrive avant la fin de l'année."
+    ],
+    exemple: "Autrefois, Bilal possède vingt dinars. L'année se termine, mais son argent est chez un associé, à trois jours de route. Avant qu'il le récupère, un incendie en détruit cinq. Il en reste quinze : il ne doit rien. Son frère avait ses vingt dinars sous la main, et des pauvres devant sa porte. Il a attendu trois semaines, puis on l'a volé : il doit sa zakât.",
+    erreurs_frequentes: [
+      "Croire que toute perte efface la zakât, même quand on a trop attendu.",
+      "Compter une dépense comme une perte : Mālik dit que celui qui achète quelque chose avec cet argent, une fois l'année finie, doit la zakât, même si son achat est perdu."
+    ],
+    termes: [
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." },
+      { ar: "تَفْرِيط", translit: "tafrît", def: "Manquement, négligence dans ce qu'on devait faire." }
+    ],
+    quiz: [
+      { q: "L'année est finie, tu n'as pas encore pu donner, et une perte, sans faute de ta part, te fait passer sous le minimum. Que dois-tu ?", choix: ["Le double", "La moitié", "La zakât entière", "Rien"], bonne: 3, explication: "« وَإِنْ لَمْ يُفَرِّطْ حَتَّى ضَاعَ كُلُّهُ أَوْ بَقِيَ مِنْهُ تِسْعَةَ عَشَرَ دِينَارًا فَلَا زَكَاةَ عَلَيْهِ » (Mālik, par al-Mawwāq)." },
+      { q: "Laquelle de ces situations est une vraie impossibilité de donner ?", choix: ["Tu préfères attendre les vacances", "Ton argent est loin de toi", "Tu es fatigué", "Tu veux d'abord en parler à un ami"], bonne: 1, explication: "« إمَّا لِعَدَمِ مُسْتَحِقٍّ أَوْ لِعَدَمِ الْوُصُولِ إلَيْهِ أَوْ لِغَيْبَةِ الْمَالِ » (al-Dardīr)." },
+      { q: "La perte arrive un mois avant la fin de l'année. Que regarde-t-on ?", choix: ["Le nom du voleur", "Ce que l'on avait au début", "Ce qui reste à la fin de l'année", "Si l'on a été négligent"], bonne: 2, explication: "« وَأَمَّا مَا تَلِفَ قَبْلَ الْحَوْلِ فَيُعْتَبَرُ الْبَاقِي بِلَا تَفْصِيلٍ » (al-Dardīr)." },
+      { q: "Mise en situation : autrefois, Karima avait vingt dinars à la fin de l'année. Elle pouvait donner sa zakât, mais elle a laissé passer un mois. On lui vole tout. Que doit-elle ?", choix: ["Rien, elle a tout perdu", "La zakât de dix dinars", "Seulement un repentir", "La zakât des vingt dinars"], bonne: 3, explication: "« فَإِنْ أَمْكَنَ الْأَدَاءُ وَفَرَّطَ ضَمِنَ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "362-363" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr, al-Dasūqī et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 503 (Shamela 21604, page 502) ; témoins : al-Kharashī et al-ʿAdawī (91/579) ; al-Mawwāq (21611/956–957) ; ʿUlaysh (21614/620)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-40",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 40,
+    titre: "De même si on l'a mise de côté et qu'elle s'est perdue",
+    titre_ar: "كَعَزْلِهَا فَضَاعَتْ",
+    objectif: "Savoir quoi faire quand la part mise de côté se perd.",
+    matn: "كَعَزْلِهَا فَضَاعَتْ",
+    regle_pratique: "L'année est finie, tu mets ta zakât de côté pour la donner, et elle se perd sans que ce soit ta faute : tu ne la dois plus. Mais si tu la retrouves, donne-la.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Si on la retrouve, on est obligé de la donner, même si l'on est devenu pauvre ou endetté."
+    },
+    explication: "Tu as compté, tu as préparé l'enveloppe, tu allais partir. Et l'enveloppe est volée. Al-Ḥaṭṭāb est net : tu n'en réponds pas, si tu l'as mise de côté au bon moment et si tu n'as pas été négligent. Ibn Yūnus explique : si toute ta fortune avait brûlé ce jour-là, tu n'aurais rien dû ; il en va de même quand seule la zakât disparaît. Un mois après, tu retrouves l'enveloppe derrière un meuble. Entre-temps, tu as tout perdu et tu as des dettes. À qui est cet argent ? Aux pauvres. Il a été perdu pour eux, il est retrouvé pour eux. Même tes créanciers n'y ont aucun droit, dit Ibn al-Qāsim.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Mise de côté quand elle est due, puis volée ou perdue : elle compte.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Cela vaut si on l'a sortie vers la fin de l'année, à un jour près. Des jours plus tard, on en répond.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Retrouvée, elle est donnée aux pauvres, et les créanciers n'en prennent rien.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « سَقَطَتْ فَإِنْ وَجَدَهَا لَزِمَهُ إخْرَاجُهَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "« Si on la retrouve, on doit la donner, même si l'on est alors pauvre et endetté » : al-Ḥaṭṭāb le rapporte d'Ibn ʿArafa."
+    ],
+    divergences: [
+      "Mise de côté avant la fin de l'année, puis perdue : c'est la règle de la fiche 39, on compte sur le reste (al-Dardīr). Ibn al-Mawwāz fait une exception pour un jour ou deux d'avance ; al-ʿAdawī la dit faible."
+    ],
+    exemple: "L'année de Nadia se termine aujourd'hui. Elle met 250 euros dans une enveloppe et part les porter à une famille. Dans le train, on lui vole son sac. Elle ne doit plus rien. Trois mois après, la police lui rend le sac, avec l'enveloppe. Elle porte les 250 euros à la famille, même si elle vient de perdre son emploi.",
+    erreurs_frequentes: [
+      "Garder pour soi l'enveloppe retrouvée.",
+      "Laisser l'enveloppe des semaines dans un tiroir et croire que l'on n'en répond pas (fiche 41)."
+    ],
+    termes: [
+      { ar: "تَفْرِيط", translit: "tafrît", def: "Manquement, négligence dans ce qu'on devait faire." },
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." }
+    ],
+    quiz: [
+      { q: "Tu mets ta zakât de côté à la fin de l'année. On la vole aussitôt, sans faute de ta part. Dois-tu en donner une autre ?", choix: ["Oui, en entier", "Non", "Oui, mais l'année suivante", "Oui, la moitié"], bonne: 1, explication: "« أَيْ فَإِنَّهُ لَا يَضْمَنُهَا إذَا عَزَلَهَا عِنْدَ وُجُوبِهَا فَضَاعَتْ مِنْ غَيْرِ تَفْرِيطٍ » (al-Ḥaṭṭāb)." },
+      { q: "Tu la retrouves deux mois plus tard. Que fais-tu ?", choix: ["Tu la donnes aux pauvres", "Tu l'ajoutes à tes économies", "Tu la gardes", "Tu la partages avec le voleur"], bonne: 0, explication: "« فَإِنْ وَجَدَهَا لَزِمَهُ إخْرَاجُهَا » (al-Ḥaṭṭāb)." },
+      { q: "Au moment où tu la retrouves, tu as des dettes. Tes créanciers peuvent-ils la réclamer ?", choix: ["Oui, si la dette est ancienne", "Oui, pour la moitié", "Non, elle revient aux pauvres", "Oui, ils passent d'abord"], bonne: 2, explication: "« وَجَبَ أَنْ تَكُونَ لَهُمْ إذَا وُجِدَتْ » (Ibn Yūnus, par al-Mawwāq), à propos des pauvres." },
+      { q: "Mise en situation : Sami met 80 euros de zakât de côté le jour où elle est due. Dans la nuit, sa maison brûle, et l'enveloppe avec. Que doit-il ?", choix: ["160 euros", "Rien", "80 euros", "40 euros"], bonne: 1, explication: "« كَتَلَفِهَا مَعَ جُمْلَةِ الْمَالِ » (Ibn Yūnus, par al-Mawwāq) : c'est comme si elle avait péri avec le reste." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "363" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 503 (Shamela 21604, page 502) ; témoins : al-Kharashī et al-ʿAdawī (91/579–580) ; al-Mawwāq (21611/957) ; ʿUlaysh (21614/620–621)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-40b",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 40,
+    titre: "Mais si c'est le bien lui-même qui se perd, la part mise de côté reste à donner",
+    titre_ar: "لَا إنْ ضَاعَ أَصْلُهَا",
+    objectif: "Savoir quoi faire quand le bien se perd, mais que la part mise de côté est sauve.",
+    matn: "لَا إنْ ضَاعَ أَصْلُهَا",
+    regle_pratique: "Une fois l'année finie, tu as mis ta zakât de côté. Puis tout le reste de ton argent se perd. La part mise de côté reste à donner.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La zakât mise de côté après la fin de l'année n'est jamais effacée par la perte du reste."
+    },
+    explication: "C'est l'inverse de la fiche 40. Le voleur a pris le coffre et oublié l'enveloppe. Tu te retrouves sans rien, avec 250 euros sur la table. La tentation est grande. Mālik, interrogé sur ce cas, répond : « Je suis d'avis qu'il la donne et ne la garde pas. » Ibn Rushd donne la raison. Quand tu as mis cette part de côté, tu as fait un vrai partage avec les pauvres : voici la vôtre, voici la mienne. À partir de là, chacun porte ses pertes. Si leur part se perd, c'est pour eux ; si la tienne se perd, c'est pour toi. Attention à la date : ce partage n'existe qu'une fois l'année finie. Si tu avais mis la somme de côté plus tôt, et tout perdu avant la fin de l'année, tu ne devrais rien.",
+    aqwal: [
+      { auteur: "Mālik, transmis par Ibn al-Qāsim (par al-Mawwāq)", avis: "Le bien est volé et la zakât est restée : il la donne et ne la garde pas.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Mettre la zakât de côté quand elle est due est un partage valable entre lui et les pauvres.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَا تَسْقُطُ وَيُعْطِيهَا لِمُسْتَحِقِّهَا فَرَّطَ أَمْ لَا » (al-Dardīr) : elle reste due, qu'il ait été négligent ou non.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Le 1er du mois, l'année de Yassine se termine. Il met 200 euros de zakât dans un livre. Le 2, on vide son compte par une escroquerie. Les 200 euros sont toujours dans le livre. Ils ne sont plus à lui : il les donne. Si la même escroquerie avait eu lieu avant la fin de l'année, il aurait pu les garder.",
+    erreurs_frequentes: [
+      "Reprendre la part mise de côté parce que l'on vient de tout perdre.",
+      "Confondre avec la perte qui arrive avant la fin de l'année."
+    ],
+    termes: [
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." },
+      { ar: "مُسْتَحِقّ", translit: "moustahiqq", def: "Ici, celui qui a droit à la zakât." }
+    ],
+    quiz: [
+      { q: "Après la fin de l'année, tu as mis ta zakât de côté, puis tout le reste est volé. Que fais-tu de cette part ?", choix: ["Tu en gardes la moitié", "Tu la gardes pour vivre", "Tu la prêtes", "Tu la donnes"], bonne: 3, explication: "« أَرَى أَنْ يُخْرِجَهَا وَلَا يَحْبِسَهَا » (Mālik, par al-Mawwāq)." },
+      { q: "À quoi Ibn Rushd compare-t-il le fait de la mettre de côté ?", choix: ["À un partage entre soi et les pauvres", "À une vente", "À un prêt", "À un cadeau"], bonne: 0, explication: "« رَأَى إخْرَاجَ الزَّكَاةِ عِنْدَ مَحِلِّهَا قِسْمَةً صَحِيحَةً بَيْنَهُ وَبَيْنَ الْمَسَاكِينِ » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "Tu avais mis la somme de côté avant la fin de l'année, et tu as tout perdu avant ce jour. Dois-tu la donner ?", choix: ["Oui, avec une amende", "Non", "Oui, toujours", "Oui, la moitié"], bonne: 1, explication: "« لَوْ عَزَلَهَا قَبْلَهُ فَتَلِفَ أَوْ ضَاعَ أَصْلُهَا قَبْلَ تَمَامِهِ لَمْ يَلْزَمْهُ إخْرَاجُهَا » (al-Dasūqī)." },
+      { q: "Mise en situation : l'année de Rania est finie. Elle a mis 300 euros de côté. Le lendemain, elle fait faillite. Une amie lui dit de garder cette somme. Que répond-elle ?", choix: ["« Tu as raison, j'en ai besoin. »", "« Je la garde jusqu'à l'an prochain. »", "« Je la rends à la banque. »", "« Elle est aux pauvres, je la donne. »"], bonne: 3, explication: "« فَلَا تَسْقُطُ وَيُعْطِيهَا لِمُسْتَحِقِّهَا فَرَّطَ أَمْ لَا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "363" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr, al-Dasūqī et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 503 (Shamela 21604, page 502) ; témoins : al-Kharashī et al-ʿAdawī (91/580) ; al-Mawwāq (21611/957) ; ʿUlaysh (21614/621)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-41",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 41,
+    titre: "Celui qui tarde à la donner après l'année en répond",
+    titre_ar: "وَضَمِنَ إنْ أَخَّرَهَا عَنْ الْحَوْلِ",
+    objectif: "Mesurer le risque que l'on prend en retardant sa zakât.",
+    matn: "وَضَمِنَ إنْ أَخَّرَهَا عَنْ الْحَوْلِ",
+    regle_pratique: "Ne tarde pas. Si tu pouvais donner ta zakât et que tu as laissé passer des jours, tu en réponds : même si l'argent se perd, tu la dois. Un jour ou deux de retard ne changent rien, sauf si tu as mal gardé ton argent.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Après un retard de plusieurs jours, sans empêchement, on doit la zakât même si tout l'argent est perdu."
+    },
+    explication: "Les fiches 39b et 40 pardonnent la malchance. Celle-ci ne pardonne pas la lenteur. L'année est finie, tu connais une famille dans le besoin, l'argent est là. Tu te dis : la semaine prochaine. Et la semaine prochaine, tout est volé. Tu n'as commis aucune faute en gardant ton argent ? Peu importe : ta faute est d'avoir attendu. C'est ce que veut dire ضَمَان (damân), répondre de quelque chose : tu paieras de ta poche. Combien de temps as-tu ? Al-Dardīr compte en jours. Un jour, deux jours : on ne te reproche rien, si tu as bien gardé ton argent. Au-delà, le risque est pour toi.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "L'année est finie, il néglige de donner jusqu'à ce que l'argent se perde : il doit la zakât.", statut: "non_precise" },
+      { auteur: "Al-Dardīr et al-Kharashī", avis: "Il en répond après des jours de retard ; pour un jour ou deux, seulement s'il a mal gardé l'argent.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَيَّامًا مَعَ التَّمَكُّنِ مِنْ الْإِخْرَاجِ » (al-Dardīr) : quand le retard est de plusieurs jours et que l'on pouvait donner.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "L'autorité, elle, peut repousser la collecte à l'année suivante, si elle juge que c'est mieux : al-Ḥaṭṭāb le rapporte du Muʿlim, à propos du récit d'al-ʿAbbās."
+    ],
+    divergences: [],
+    exemple: "L'année de Julien finit le 3 mars. Il doit 180 euros et connaît une voisine qui en a besoin. Il remet cela au mois suivant. Le 25 mars, son argent est volé. Il doit toujours 180 euros. Si le vol avait eu lieu le 4 mars, il n'aurait rien dû, à condition qu'il lui reste moins que le minimum.",
+    erreurs_frequentes: [
+      "Attendre le ramadan pour donner une zakât due depuis des mois.",
+      "Croire qu'un vol efface toujours la dette envers les pauvres."
+    ],
+    termes: [
+      { ar: "ضَمَان", translit: "damân", def: "Garantie : le fait de devoir rembourser un bien s'il est perdu ou abîmé." },
+      { ar: "تَفْرِيط", translit: "tafrît", def: "Manquement, négligence dans ce qu'on devait faire." },
+      { ar: "حَوْل", translit: "hawl", def: "Une année lunaire entière, pendant laquelle on possède le bien." }
+    ],
+    quiz: [
+      { q: "Tu pouvais donner, tu as attendu trois semaines, et ton argent a été volé. Que dois-tu ?", choix: ["La zakât, comme si rien n'avait été volé", "Seulement des excuses", "La moitié", "Rien"], bonne: 0, explication: "« فَإِنَّهُ يَضْمَنُ جُزْءَ الزَّكَاةِ لِتَفْرِيطِهِ » (al-Dasūqī)." },
+      { q: "Et si tu n'avais attendu qu'un jour, en gardant bien ton argent ?", choix: ["Tu dois le double", "Tu dois tout", "Tu dois la moitié", "Tu n'en réponds pas"], bonne: 3, explication: "« لَا يَوْمًا أَوْ يَوْمَيْنِ فَلَا ضَمَانَ إلَّا أَنْ يُقَصِّرَ فِي حِفْظِهَا » (al-Dardīr)." },
+      { q: "Tu as attendu des jours parce que tu ne trouvais personne à qui donner. En réponds-tu ?", choix: ["Oui, sauf en voyage", "Non, tu ne pouvais pas donner", "Oui, toujours", "Oui, si la somme est grande"], bonne: 1, explication: "« أَيَّامًا مَعَ التَّمَكُّنِ مِنْ الْإِخْرَاجِ » (al-Dardīr) : on en répond quand on pouvait donner." },
+      { q: "Mise en situation : la zakât d'Émilie est due depuis dix jours. Elle a l'argent et connaît des familles pauvres. Que lui conseille-t-on ?", choix: ["De la garder en réserve", "D'attendre la fin du mois", "De la donner aujourd'hui", "D'attendre le ramadan"], bonne: 2, explication: "« فَإِنَّهُ يَضْمَنُ جُزْءَ الزَّكَاةِ لِتَفْرِيطِهِ » (al-Dasūqī) : chaque jour de plus est à ses risques." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "363-364" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 503 (Shamela 21604, page 502) ; témoins : al-Kharashī et al-ʿAdawī (91/580) ; al-Mawwāq (21611/956–957) ; ʿUlaysh (21614/621)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-41b",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 41,
+    titre: "De même celui qui rentre la part due de sa récolte par négligence, non pour la protéger",
+    titre_ar: "أَوْ أَدْخَلَ عُشْرَهُ مُفَرِّطًا لَا مُحَصِّنًا وَإِلَّا فَتَرَدُّدٌ",
+    objectif: "Savoir qui répond de la part d'une récolte rentrée à la maison.",
+    matn: "أَوْ أَدْخَلَ عُشْرَهُ مُفَرِّطًا لَا مُحَصِّنًا وَإِلَّا فَتَرَدُّدٌ",
+    regle_pratique: "Règle liée aux récoltes. Tu rentres chez toi la part due aux pauvres et elle se perd. Tu en réponds si tu pouvais la donner, ou si tu l'as mal gardée. Tu n'en réponds pas si tu l'as rentrée pour la protéger, faute de pouvoir la donner.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rentrée par négligence, puis perdue : on doit la remplacer."
+    },
+    explication: "La moisson est finie. Sur l'aire, à côté du tas de blé, il y a la part des pauvres, le dixième : عُشْر (ʿouchr). Tu la rentres dans ta grange, et le feu prend. Tout dépend de la raison de ton geste. Des pauvres attendaient, et tu l'as rentrée quand même ? Tu en réponds. Personne n'était là pour la recevoir, tu craignais les voleurs, tu l'as mise en lieu sûr ? Tu n'en réponds pas. Et si l'on ignore tes raisons, mais que tu dis : « Je voulais la protéger » ? Khalīl écrit تَرَدُّد (taraddoud), les savants hésitent. Al-Dasūqī penche pour te croire : quand on rentre du blé, c'est d'habitude pour le protéger, et toi seul connais ton intention. Si la part se perd dehors, sur le جَرِين (jarîn), l'aire où l'on fait sécher les dattes, tu n'en réponds pas.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "S'il la rentre chez lui avant la venue du collecteur et qu'elle se perd, il en répond.", statut: "non_precise" },
+      { auteur: "Al-Tūnisī (par al-Mawwāq)", avis: "S'il la rentre parce qu'il craint pour elle dehors, il n'en répond pas ; Ibn Rushd dit que personne ne le conteste.", statut: "non_precise" },
+      { auteur: "Premier avis (par al-Dardīr)", avis: "Raison inconnue : on le croit quand il dit qu'il voulait la protéger.", statut: "rajih" },
+      { auteur: "Second avis (par al-Dardīr)", avis: "Raison inconnue : on ne le croit pas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour les deux premiers cas (al-Dardīr). Quand la raison est inconnue, al-Dasūqī retient que l'on croit le propriétaire : « وَالظَّاهِرُ مِنْ الْقَوْلَيْنِ الْأَوَّلُ ».",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Pourquoi hésiter ? Pour le croire : c'est ce que l'on fait d'habitude. Contre : tant que rien n'est prouvé, il reste responsable (al-Kharashī)."
+    ],
+    exemple: "Autrefois, Hamid récolte cent sacs d'orge et met de côté la part des pauvres. L'orage approche, et le collecteur n'est pas encore passé. Il rentre les sacs dans sa grange, qui est solide et fermée. La foudre y met le feu : il ne doit rien. Son voisin a rentré les siens pour ne pas voir les pauvres devant sa porte. Le même orage les détruit : il doit les remplacer.",
+    erreurs_frequentes: [
+      "Croire que la part mise de côté n'est plus sous sa responsabilité, quoi qu'on en fasse.",
+      "Croire que rentrer la récolte est toujours une faute."
+    ],
+    termes: [
+      { ar: "عُشْر", translit: "ʿouchr", def: "Le dixième ; ici, la part d'une récolte due en zakât." },
+      { ar: "جَرِين", translit: "jarîn", def: "Aire où l'on fait sécher les dattes." },
+      { ar: "تَرَدُّد", translit: "taraddoud", def: "Hésitation, perplexité. Chez Khalīl : hésitation des savants tardifs, sur la transmission des anciens ou faute de texte des anciens." },
+      { ar: "تَفْرِيط", translit: "tafrît", def: "Manquement, négligence dans ce qu'on devait faire." }
+    ],
+    quiz: [
+      { q: "Des pauvres attendent leur part de la récolte. Tu la rentres chez toi, et elle brûle. En réponds-tu ?", choix: ["Oui", "Non", "Non, si tu regrettes", "Oui, pour la moitié"], bonne: 0, explication: "« بِأَنْ كَانَ يُمْكِنُهُ الْأَدَاءُ قَبْلَ إدْخَالِهِ » (al-Dardīr)." },
+      { q: "Tu l'as rentrée pour la mettre à l'abri, faute de pouvoir la donner. Elle se perd sans faute de ta part. En réponds-tu ?", choix: ["Oui, pour la moitié", "Oui", "Non", "Oui, si la grange est neuve"], bonne: 2, explication: "« فَأَدْخَلَهُ بَيْتَهُ عَلَى بَابِ الْحِرْزِ لَهُ فَضَاعَ لَمْ يَضْمَنْ شَيْئًا » (al-Tūnisī, par al-Mawwāq)." },
+      { q: "Personne ne sait pourquoi tu l'as rentrée. Tu dis que c'était pour la protéger. Que retient al-Dasūqī ?", choix: ["On te punit", "On te croit", "On ne te croit pas", "On partage la perte en deux"], bonne: 1, explication: "« وَالظَّاهِرُ مِنْ الْقَوْلَيْنِ الْأَوَّلُ » (al-Dasūqī)." },
+      { q: "Mise en situation : autrefois, les dattes de Safia sèchent encore dehors, et la part des pauvres est mise à part. Une nuit, tout est emporté par une crue. Que doit-elle ?", choix: ["Rien", "La part des pauvres", "La récolte suivante", "Le double de cette part"], bonne: 0, explication: "« بِخِلَافِ مَا لَوْ ضَاعَ فِي الْجَرِينِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "363-364" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr, al-Dasūqī et les témoins.",
+      "Al-Mawwāq cite Ibn Rushd : ce passage de la Mudawwana est difficile, et l'on en a longuement débattu.",
+      "Texte : al-Dardīr (21604/502) porte « بِأَنْ لَمْ يُدْخِلْهُ مُفَرِّطًا لَا مُحَصِّنًا » ; lire « وَلَا مُحَصِّنًا », comme chez ʿUlaysh (n° 1802).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 503 (Shamela 21604, page 502) ; témoins : al-Kharashī et al-ʿAdawī (91/580) ; al-Mawwāq (21611/957–958) ; ʿUlaysh (21614/621)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-41c",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 41,
+    titre: "On la prend sur les biens laissés par un mort",
+    titre_ar: "وَأُخِذَتْ مِنْ تَرِكَةِ الْمَيِّتِ",
+    objectif: "Savoir ce que devient la zakât due par une personne qui meurt.",
+    matn: "وَأُخِذَتْ مِنْ تَرِكَةِ الْمَيِّتِ",
+    regle_pratique: "Quelqu'un meurt en devant une zakât. S'il a reconnu qu'elle était due et a demandé qu'on la donne, on la prend sur l'ensemble de ses biens. S'il a seulement demandé qu'on la donne, on la prend sur le tiers.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Pour l'argent, quand le mort n'a rien dit, le passage lu ne précise pas la règle."
+    },
+    explication: "Quand quelqu'un meurt, ses biens forment la تَرِكَة (tarika), que les héritiers se partagent. Avant le partage, on règle certaines choses. La zakât en fait-elle partie ? Oui, mais de deux façons. Imagine un père qui dit : « Ma zakât de cette année est due, je ne l'ai pas donnée, donnez-la. » Il a reconnu une dette : elle passe avant tout partage, sur l'ensemble des biens. Imagine un autre père qui écrit : « Donnez une zakât pour moi. » Il ne dit pas qu'elle est due cette année. C'est alors une وَصِيَّة (wasiyya), un testament, et un testament ne dépasse pas le tiers. Al-Kharashī ajoute un cas : pour une récolte ou un troupeau, on prend la zakât sur l'ensemble, même si le mort n'a rien demandé.",
+    aqwal: [
+      { auteur: "Al-Dardīr et al-Dasūqī", avis: "Demandée par testament : sur le tiers. Reconnue comme due et demandée : sur l'ensemble.", statut: "non_precise" },
+      { auteur: "Al-Kharashī", avis: "Pour les récoltes et le bétail, sur l'ensemble, même sans testament.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَإِنْ اعْتَرَفَ بِحُلُولِهَا وَأَوْصَى بِإِخْرَاجِهَا فَمِنْ رَأْسِ الْمَالِ » (al-Dasūqī) : reconnue et demandée, elle est prise sur l'ensemble.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Mawwāq trouve la phrase de Khalīl obscure à cet endroit, et renvoie au chapitre du testament."
+    ],
+    exemple: "Avant de mourir, Moussa dit à ses enfants : « Mon année s'est terminée la semaine dernière. Je dois 400 euros de zakât et je ne les ai pas donnés. Faites-le pour moi. » Ils donnent d'abord les 400 euros, puis partagent ce qui reste.",
+    erreurs_frequentes: [
+      "Partager l'héritage avant de donner la zakât que le mort avait reconnue.",
+      "Croire que toute zakât laissée par un mort se limite au tiers."
+    ],
+    termes: [
+      { ar: "تَرِكَة", translit: "tarika", def: "Ensemble des biens laissés par un mort." },
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." },
+      { ar: "ثُلُث", translit: "thoulouth", def: "Le tiers des biens du défunt : la part sur laquelle on exécute son testament." }
+    ],
+    quiz: [
+      { q: "Un homme reconnaît que sa zakât est due et demande qu'on la donne. Il meurt. Sur quoi la prend-on ?", choix: ["On ne la prend pas", "Sur le tiers", "Sur l'ensemble de ses biens", "Sur les biens de ses enfants"], bonne: 2, explication: "« وَإِنْ اعْتَرَفَ بِحُلُولِهَا وَأَوْصَى بِإِخْرَاجِهَا فَمِنْ رَأْسِ الْمَالِ » (al-Dasūqī)." },
+      { q: "Il a seulement écrit dans son testament « donnez une zakât pour moi ». Sur quoi la prend-on ?", choix: ["Sur le tiers", "Sur rien", "Sur l'ensemble", "Sur la moitié"], bonne: 0, explication: "« فَإِنْ أَوْصَى بِهَا فَمِنْ الثُّلُثِ » (al-Dasūqī)." },
+      { q: "Un paysan meurt, et la zakât de sa récolte est due. Il n'a rien demandé. Que dit al-Kharashī ?", choix: ["Chaque héritier choisit", "On la prend sur l'ensemble de ses biens", "On la prend sur le tiers", "On l'oublie"], bonne: 1, explication: "« كَالْحَرْثِ وَالْمَاشِيَةِ وَإِنْ لَمْ يُوصِ » (al-Kharashī)." },
+      { q: "Mise en situation : une mère laisse 9 000 euros. Elle avait dit : « Ma zakât est due, 200 euros, donnez-les. » Combien reste-t-il à partager une fois la zakât donnée ?", choix: ["9 000 euros", "8 000 euros", "6 000 euros", "8 800 euros"], bonne: 3, explication: "« فَمِنْ رَأْسِ الْمَالِ » (al-Dasūqī) : 9 000 − 200 = 8 800." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "363-364" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr, al-Dasūqī et les témoins.",
+      "Al-Dardīr renvoie les détails au chapitre du testament, qui n'a pas été lu pour cette fiche. Le cas de l'argent, quand le mort n'a ni reconnu ni demandé, n'est donc pas traité ici.",
+      "Pour un troupeau, la zakât n'est due qu'au passage du collecteur, là où il y en a un : voir zak-01-01-43.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 503 (Shamela 21604, page 502) ; témoins : al-Kharashī (91/580) ; al-Mawwāq (21611/958) ; ʿUlaysh (21614/621)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-307 */
 ]);
