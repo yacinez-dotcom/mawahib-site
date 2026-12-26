@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 1 — v1.1
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 1 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl saw-01-01 (comment on sait que le ramadan commence).
@@ -7,7 +7,10 @@
           al-Mawwāq (21611/973–979), ʿUlaysh (21614/630–634).
    v1.1 : unité 316 — saw-01-01-09 à -15, celui qui a vu la lune seul, le calcul, la lune de la fête, la lune vue le jour
           (Mawāhib, t. 2, p. 386–392 ; al-Dardīr / al-Dasūqī, t. 1, p. 511–512) (2026-12-26) ; n° 1853 ; témoins :
-          al-Kharashī et al-ʿAdawī (91/590–592), al-Mawwāq (21611/979–983), ʿUlaysh (21614/635–637). */
+          al-Kharashī et al-ʿAdawī (91/590–592), al-Mawwāq (21611/979–983), ʿUlaysh (21614/635–637).
+   v1.2 : unité 317 — saw-01-01-16 à -23, apprendre le ramadan en journée ; le jour du doute (Mawāhib, t. 2, p. 392–394 ;
+          al-Dardīr / al-Dasūqī, t. 1, p. 513–514) (2026-12-26) ; n° 1854, 1855 ; témoins : al-Kharashī et al-ʿAdawī
+          (91/592–593), al-Mawwāq (21611/983–986), ʿUlaysh (21614/637–639). */
 App.data.ajouterFiches([
   /* Unité 315 — saw-01-01-01 à -08 : comment on sait que le ramadan commence */
   {
@@ -774,6 +777,377 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 512 (Shamela 21604, page 511) ; témoins : al-Kharashī et al-ʿAdawī (91/591–592) ; al-Mawwāq (21611/983) ; ʿUlaysh (21614/637)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-316 */
+  /* Unité 317 — saw-01-01-16 à -23 : apprendre le ramadan en journée ; le jour du doute */
+  {
+    id: "saw-01-01-16",
+    kitab: "saw", bab: "01", fasl: "01", ordre: 16,
+    titre: "On apprend en pleine journée que c'est le ramadan : on cesse de manger",
+    titre_ar: "وَإِنْ ثَبَتَ نَهَارًا أَمْسَكَ وَإِلَّا كَفَّرَ إنْ انْتَهَكَ",
+    objectif: "Savoir que faire quand on apprend dans la journée que le ramadan a commencé.",
+    matn: "وَإِنْ ثَبَتَ نَهَارًا أَمْسَكَ وَإِلَّا كَفَّرَ إنْ انْتَهَكَ",
+    regle_pratique: "Tu apprends en pleine journée que c'est le ramadan : tu cesses aussitôt de manger et de boire, même si tu as déjà déjeuné. Et tu rattrapes ce jour plus tard.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui continue de manger, en sachant que c'est interdit, rattrape et expie."
+    },
+    explication: "Il est dix heures, tu finis ton café. On t'appelle : la lune a été vue hier soir, c'est confirmé. Tu poses ta tasse. À partir de là, tu t'abstiens jusqu'au coucher du soleil, par respect pour le mois. C'est l'إِمْسَاك (imsâk). Ce jour compte-t-il ? Non, même si tu n'avais encore rien avalé. Tu n'avais pas décidé, la nuit, de jeûner un jour de ramadan. Tu le rattrapes donc. Et celui qui se dit : « Puisque ce jour ne compte pas, autant manger » ? Il se trompe et il doit rattraper le jour, mais il n'expie pas, car son erreur se comprend. En revanche, celui qui sait qu'il doit s'arrêter et mange quand même doit une expiation.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Il s'arrête de manger pour le reste du jour. S'il mange ensuite, il rattrape sans expier, sauf s'il le fait par mépris du mois, en sachant ce qu'il risque.", statut: "non_precise" },
+      { auteur: "Avis rapporté par Ibn Bashīr et Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "Il n'expie dans aucun cas. Ibn ʿArafa dit ne pas connaître cet avis.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : on s'abstient, « وَلَوْ تَقَدَّمَ لَهُ فِطْرٌ لِحُرْمَةِ الزَّمَنِ », même si l'on a déjà mangé, parce que ce temps est sacré (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui mange parce qu'il croit la journée perdue n'expie pas : al-Ḥaṭṭāb n'a trouvé aucun désaccord là-dessus."
+    ],
+    divergences: [],
+    exemple: "Lundi, à onze heures, Félix apprend que la lune a été vue la veille au soir par deux témoins sûrs. Il a pris son petit-déjeuner. Il range son sandwich et ne mange plus jusqu'au soir. Le soir venu, il prend l'intention de jeûner le ramadan. Après la fête, il rattrape le lundi.",
+    erreurs_frequentes: [
+      "Continuer de manger parce que la journée est « déjà perdue ».",
+      "Croire que ce jour compte parce que l'on n'avait encore rien mangé.",
+      "Prendre en pleine journée l'intention de jeûner tout le mois, et ne pas la renouveler le soir : selon al-Dasūqī, elle ne vaut rien, car l'intention se prend la nuit."
+    ],
+    termes: [
+      { ar: "إِمْسَاك", translit: "imsâk", def: "Fait de s'abstenir de manger et de boire ; ici, sans que cela compte toujours comme un jeûne." },
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." }
+    ],
+    quiz: [
+      { q: "À midi, tu apprends que le ramadan a commencé. Tu as déjà mangé. Que fais-tu ?", choix: ["Tu t'arrêtes jusqu'au soir", "Tu manges jusqu'au soir", "Tu commences le lendemain sans rien changer", "Tu finis ton repas, puis tu t'arrêtes"], bonne: 0, explication: "« فَإِنَّهُ يَجِبُ الْإِمْسَاكُ فِي ذَلِكَ الْيَوْمِ عَلَى مَنْ أَكَلَ وَعَلَى مَنْ لَمْ يَأْكُلْ » (al-Ḥaṭṭāb)." },
+      { q: "Tu n'avais encore rien mangé. Ce jour compte-t-il ?", choix: ["Oui", "Non, tu le rattrapes", "Oui, si tu t'arrêtes avant midi", "Oui, si tu avais faim"], bonne: 1, explication: "« وَيَجِبُ قَضَاءُ ذَلِكَ الْيَوْمِ » (al-Ḥaṭṭāb)." },
+      { q: "Il croit que, ce jour ne comptant pas, il a le droit de manger. Que doit-il ?", choix: ["Rien", "Expier seulement", "Rattraper, sans expier", "Rattraper et expier"], bonne: 2, explication: "« بِأَنْ اعْتَقَدَ أَنَّهُ لَمَّا لَمْ يُجْزِهِ صَوْمُهُ جَازَ لَهُ فِطْرُهُ فَلَا كَفَّارَةَ » (al-Dardīr)." },
+      { q: "Mise en situation : Gaëlle apprend à neuf heures que c'est le ramadan. Elle sait qu'elle doit s'arrêter, et déjeune quand même. Que doit-elle ?", choix: ["Rien, elle n'avait pas l'intention", "Rattraper et expier", "Jeûner deux jours, sans expier", "Rattraper seulement"], bonne: 1, explication: "« وَإِلَّا كَفَّرَ إنْ انْتَهَكَ » (Khalīl) : elle expie, si elle méprise l'interdit en le connaissant." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "392" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib porte « كَفَرَ », « il a renié », et al-Dardīr « كُفِّرَ » ; lire « كَفَّرَ », « il expie », comme chez les trois témoins. Le sens change (n° 1823).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 513 (Shamela 21604, page 512) ; témoins : al-Kharashī et al-ʿAdawī (91/592) ; al-Mawwāq (21611/983–984) ; ʿUlaysh (21614/637–638)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-01-17",
+    kitab: "saw", bab: "01", fasl: "01", ordre: 17,
+    titre: "Le « jour du doute » : le lendemain d'une nuit couverte où l'on n'a pas vu la lune",
+    titre_ar: "وَإِنْ غَيَّمَتْ وَلَمْ يُرَ فَصَبِيحَتُهُ يَوْمُ الشَّكِّ",
+    objectif: "Savoir ce qu'est le « jour du doute ».",
+    matn: "وَإِنْ غَيَّمَتْ وَلَمْ يُرَ فَصَبِيحَتُهُ يَوْمُ الشَّكِّ",
+    regle_pratique: "Le soir du vingt-neuvième jour de chaʿbân, le ciel est couvert et la lune n'est pas vue : le lendemain est le « jour du doute ». Ne le jeûne pas comme un jour de ramadan. Le reste est expliqué dans les fiches 18 à 23.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "La lune était peut-être là, derrière les nuages. Ou peut-être pas. Le lendemain, on ne sait donc pas vraiment : fin de chaʿbân, ou premier jour du ramadan ? C'est le يَوْمُ الشَّكِّ (yawmou ch-chakk), le jour du doute. Si le ciel était clair, aucun doute : personne n'a rien vu, on est encore en chaʿbân. Ibn ʿAbd as-Salām n'est pas d'accord avec cette définition. Quand le ciel est couvert, dit-il, le Prophète a donné la règle : on complète trente jours. Il n'y a donc rien à deviner. Pour lui, comme pour les shāfiʿites, le vrai doute naît autrement : le ciel est clair, et des gens dont on ne peut pas recevoir le témoignage racontent qu'ils ont vu la lune.",
+    aqwal: [
+      { auteur: "Khalīl ; Ibn Bashīr (par al-Mawwāq)", avis: "C'est le lendemain d'une nuit couverte.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb et al-Dardīr)", avis: "C'est le lendemain d'une nuit où des personnes que l'on ne peut pas croire disent avoir vu la lune.", statut: "qawl" },
+      { auteur: "ʿUlaysh", avis: "Le doute existe dans les deux cas.", statut: "qawl" }
+    ],
+    muatamad: "Non tranché : al-Dardīr explique la définition de Khalīl, puis rapporte l'objection d'Ibn ʿAbd as-Salām sans y répondre. Al-ʿAdawī penche pour la définition des shāfiʿites.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Le doute vient-il des nuages, ou des rumeurs ? Khalīl dit : des nuages. Al-ʿAdawī écrit qu'il faudrait retenir l'autre définition. ʿUlaysh les réunit."
+    ],
+    exemple: "Le vingt-neuvième soir de chaʿbân, un épais brouillard couvre la vallée où vit Prune. Rien vu, aucune nouvelle. Le lendemain est un jour de doute. Son cousin habite dans le sud d'un autre pays : là-bas, le ciel était pur, et personne n'a vu la lune. Si aucune nouvelle sûre n'arrive, son lendemain est simplement le trentième jour de chaʿbân.",
+    erreurs_frequentes: [
+      "Appeler « jour du doute » n'importe quel trentième jour de chaʿbân."
+    ],
+    termes: [
+      { ar: "يَوْمُ الشَّكِّ", translit: "yawmou ch-chakk", def: "Jour du doute : on ne sait pas s'il est le dernier de chaʿbân ou le premier du ramadan." },
+      { ar: "شَعْبَان", translit: "chaʿbân", def: "Le mois qui précède le ramadan, dans le calendrier de la lune." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce que le jour du doute, selon Khalīl ?", choix: ["Le premier vendredi du ramadan", "Un jour où l'on a oublié son jeûne", "Le dernier jour du ramadan", "Le lendemain d'une nuit couverte où l'on n'a pas vu la lune"], bonne: 3, explication: "« وَإِنْ غَيَّمَتْ وَلَمْ يُرَ فَصَبِيحَتُهُ يَوْمُ الشَّكِّ » (Khalīl)." },
+      { q: "Le ciel était clair, et personne n'a vu la lune. Le lendemain est-il un jour de doute, selon Khalīl ?", choix: ["Non", "Oui, jusqu'à midi", "Oui", "Oui, dans les grandes villes"], bonne: 0, explication: "« وَأَمَّا إِذَا لَمْ تَكُنِ السَّمَاءُ مُغَيِّمَةً فَلَيْسَ ذَلِكَ بِيَوْمِ شَكٍّ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : hier soir, vingt-neuvième jour de chaʿbân, la pluie n'a pas cessé chez Igor. Aucune nouvelle de la lune ce matin. Quel jour est-on ?", choix: ["Le vingt-neuvième jour de chaʿbân", "Un jour de doute", "Le jour de la fête", "Le premier jour du ramadan, à coup sûr"], bonne: 1, explication: "« وَإِنْ غَيَّمَتْ وَلَمْ يُرَ » (Khalīl) : le ciel était couvert, et l'on n'a rien vu." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "392-393" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib porte « فَصَبِيحَةُ يَوْمِ الشَّكِّ » ; lire « فَصَبِيحَتُهُ يَوْمُ الشَّكِّ », « son lendemain est le jour du doute » (n° 1824).",
+      "La qualification « déconseillé » porte sur le fait de le jeûner comme un jour possible de ramadan : voir la fiche 22.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 513 (Shamela 21604, page 512) ; témoins : al-Kharashī et al-ʿAdawī (91/592) ; al-Mawwāq (21611/984) ; ʿUlaysh (21614/638)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-01-18",
+    kitab: "saw", bab: "01", fasl: "01", ordre: 18,
+    titre: "On peut jeûner ce jour-là si l'on en a l'habitude",
+    titre_ar: "وَصِيمَ عَادَةً",
+    objectif: "Savoir si l'on peut garder son habitude de jeûner le jour du doute.",
+    matn: "وَصِيمَ عَادَةً",
+    regle_pratique: "Tu as l'habitude de jeûner, par exemple tous les jeudis, et le jour du doute tombe un jeudi : jeûne comme d'habitude.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "On t'a dit de ne pas jeûner le jour du doute. Mais toi, tu jeûnes chaque jeudi depuis des années, et c'est justement un jeudi. Dois-tu t'arrêter ? Non. Tu ne jeûnes pas « au cas où ce serait le ramadan ». Tu fais ce que tu aurais fait de toute façon. Même chose pour celui qui jeûne presque tous les jours. Le hadith le prévoit : on n'avance pas le ramadan d'un jour ou deux, sauf si ce jour tombe sur un jeûne que l'on avait l'habitude de faire. Et si l'on apprend dans la journée que c'était bien le ramadan ? Ton jeûne ne vaut pas pour ce mois : tu termines la journée, et tu la rattrapes.",
+    aqwal: [
+      { auteur: "Mālik (Ibn Yūnus, par al-Mawwāq)", avis: "On peut le jeûner en volontaire ; le hadith fait exception pour celui dont c'est l'habitude.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَوْ صَادَفَ يَوْمًا جَرَتْ عَادَتُهُ أَنْ يَصُومَهُ كَخَمِيسٍ » (al-Dardīr) : ou s'il tombe un jour que l'on jeûne d'habitude, comme le jeudi.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Vera jeûne tous les lundis. Dimanche soir, le ciel est couvert et l'on ne sait rien. Lundi est un jour de doute : Vera jeûne, comme chaque semaine.",
+    erreurs_frequentes: [
+      "Interrompre une bonne habitude à cause du doute.",
+      "Se servir de cette habitude pour jeûner « au cas où » : l'intention n'est plus la même."
+    ],
+    termes: [
+      { ar: "يَوْمُ الشَّكِّ", translit: "yawmou ch-chakk", def: "Jour du doute : on ne sait pas s'il est le dernier de chaʿbân ou le premier du ramadan." }
+    ],
+    quiz: [
+      { q: "Tu jeûnes tous les jeudis. Le jour du doute est un jeudi. Que fais-tu ?", choix: ["Tu reportes à vendredi", "Tu ne jeûnes pas", "Tu jeûnes jusqu'à midi", "Tu jeûnes"], bonne: 3, explication: "« لِمَنْ كَانَتْ عَادَتُهُ سَرْدَ الصَّوْمِ، أَوْ صَوْمَ يَوْمٍ بِعَيْنِهِ كَالْخَمِيسِ وَالْاثْنَيْنِ فَوَافَقَ ذَلِكَ » (al-Ḥaṭṭāb)." },
+      { q: "Pourquoi est-ce permis ?", choix: ["Tu fais ce que tu aurais fait de toute façon", "Le jeudi est sacré", "Cela remplace un jour de ramadan", "Tu as deux récompenses"], bonne: 0, explication: "« إلَّا أَنْ يُوَافِقَ ذَلِكَ صَوْمًا كَانَ يَصُومُهُ أَحَدُكُمْ فَلْيَصُمْهُ » (hadith, par al-Mawwāq)." },
+      { q: "Mise en situation : Bruno jeûnait par habitude le jour du doute. À quinze heures, il apprend que c'était le premier jour du ramadan. Ce jour compte-t-il pour le ramadan ?", choix: ["Oui", "Oui, à moitié", "Non, il le rattrapera", "Oui, puisqu'il jeûnait"], bonne: 2, explication: "« وَمَنْ صَامَهُ حَوْطَةً أَوْ تَطَوُّعًا ثُمَّ ثَبَتَ أَنَّهُ مِنْ رَمَضَانَ فَلْيَقْضِهِ » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "393" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 513 (Shamela 21604, page 512) ; témoins : al-Kharashī et al-ʿAdawī (91/592) ; al-Mawwāq (21611/984–985) ; ʿUlaysh (21614/638)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-01-19",
+    kitab: "saw", bab: "01", fasl: "01", ordre: 19,
+    titre: "Ou comme jeûne volontaire",
+    titre_ar: "وَتَطَوُّعًا",
+    objectif: "Savoir si l'on peut jeûner le jour du doute par simple envie de faire le bien.",
+    matn: "وَتَطَوُّعًا",
+    regle_pratique: "Tu peux jeûner le jour du doute comme n'importe quel jour volontaire, même si ce n'est pas ton habitude.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Ici, aucune habitude. Tu te lèves avec l'envie de jeûner, pour Dieu, et il se trouve que c'est le jour du doute. L'avis répandu dit oui. C'est un تَطَوُّع (tatawwouʿ), un jeûne volontaire, comme un autre. Mālik s'appuie sur ce qu'il a vu autour de lui : c'est ce que faisaient les savants de Médine. Ibn Maslama y voyait quelque chose de déconseillé. Mais le hadith qui défend d'avancer le ramadan d'un jour ou deux ? Al-Qāḍī ʿIyāḍ l'explique : il vise celui qui jeûne la veille pour honorer le ramadan, comme si le mois avait besoin d'une introduction. On en tire une autre règle : on peut jeûner aussi pendant la seconde moitié de chaʿbân.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Ḥaṭṭāb)", avis: "C'est permis.", statut: "mashhur" },
+      { auteur: "Mālik (par al-Dardīr)", avis: "C'est ce qu'il a vu faire par les savants de Médine.", statut: "non_precise" },
+      { auteur: "Ibn Maslama (par al-Ḥaṭṭāb)", avis: "C'est déconseillé ; al-Lakhmī rapporte pourtant de lui que c'est permis.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « هُوَ الَّذِي أَدْرَكْت عَلَيْهِ أَهْلَ الْعِلْمِ بِالْمَدِينَةِ » (Mālik, par al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Dasūqī note que les shāfiʿites déconseillent le jeûne volontaire dans la seconde moitié de chaʿbân."
+    ],
+    exemple: "Après une semaine difficile, Ophélie a envie de jeûner un jour pour se rapprocher de Dieu. Elle choisit vendredi. Il se trouve que c'est un jour de doute. Elle ne cherche pas à « prendre de l'avance » sur le ramadan : elle peut jeûner.",
+    erreurs_frequentes: [
+      "Jeûner la veille du ramadan pour l'honorer.",
+      "Croire que l'on n'a le droit de jeûner ce jour-là que si l'on en a l'habitude."
+    ],
+    termes: [
+      { ar: "تَطَوُّع", translit: "tatawwouʿ", def: "Acte d'adoration volontaire, que l'on fait en plus de ce qui est obligatoire." },
+      { ar: "يَوْمُ الشَّكِّ", translit: "yawmou ch-chakk", def: "Jour du doute : on ne sait pas s'il est le dernier de chaʿbân ou le premier du ramadan." }
+    ],
+    quiz: [
+      { q: "Peux-tu jeûner le jour du doute en volontaire, sans en avoir l'habitude, selon l'avis répandu ?", choix: ["Seulement si tu jeûnes aussi la veille", "Non, sauf en voyage", "Non", "Oui"], bonne: 3, explication: "« أَنَّهُ يَجُوزُ أَنْ يَصُومَهُ وَحْدَهُ بِنِيَّةِ التَّطَوُّعِ » (al-Ḥaṭṭāb)." },
+      { q: "Sur quoi Mālik s'appuie-t-il ?", choix: ["Sur ce que faisaient les savants de Médine", "Sur un rêve", "Sur un calcul", "Sur la décision d'un juge"], bonne: 0, explication: "« هُوَ الَّذِي أَدْرَكْت عَلَيْهِ أَهْلَ الْعِلْمِ بِالْمَدِينَةِ » (Mālik, par al-Dardīr)." },
+      { q: "Que vise le hadith qui défend d'avancer le ramadan, selon al-Qāḍī ʿIyāḍ ?", choix: ["Le jeûne du jeudi", "Jeûner la veille pour honorer le mois", "Tout jeûne en chaʿbân", "Le repas de la nuit"], bonne: 1, explication: "« بِأَنَّ النَّهْيَ فِي الْحَدِيثِ مَحْمُولٌ عَلَى التَّقْدِيمِ بِقَصْدِ تَعْظِيمِ الشَّهْرِ » (al-Qāḍī ʿIyāḍ, par al-Dasūqī)." },
+      { q: "Mise en situation : Loïc jeûne en volontaire le vingtième jour de chaʿbân. Un ami lui dit que c'est défendu après le milieu du mois. Que répond l'école ?", choix: ["Il doit expier", "C'est obligatoire", "C'est interdit", "C'est permis"], bonne: 3, explication: "« جَوَازُ الصَّوْمِ تَطَوُّعًا فِي النِّصْفِ الثَّانِي مِنْ شَعْبَانَ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "393" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 513 (Shamela 21604, page 512) ; témoins : al-Kharashī et al-ʿAdawī (91/592) ; al-Mawwāq (21611/984–985) ; ʿUlaysh (21614/638–639)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-01-20",
+    kitab: "saw", bab: "01", fasl: "01", ordre: 20,
+    titre: "Ou pour rattraper un jour, ou pour une expiation",
+    titre_ar: "وَقَضَاءً وَكَفَّارَةً",
+    objectif: "Savoir si l'on peut s'acquitter d'un jour dû le jour du doute.",
+    matn: "وَقَضَاءً وَكَفَّارَةً",
+    regle_pratique: "Tu dois encore un jour du ramadan passé, ou un jeûne d'expiation : tu peux le faire le jour du doute. Mais si ce jour se révèle être le premier du ramadan, il ne compte ni pour l'un ni pour l'autre.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "S'il se révèle être un jour de ramadan, on rattrape deux jours : celui du mois présent, et celui que l'on devait déjà."
+    },
+    explication: "L'année est passée vite. Il te reste un jour à rattraper, et le ramadan arrive demain, ou après-demain. Tu profites du jour du doute. C'est permis. Le soir, on confirme que le ramadan commence le lendemain : tout va bien, tu es quitte. Mais imagine que la nouvelle tombe à midi : la lune avait été vue la veille. Ce jour appartenait donc au ramadan. Il ne peut pas servir à rembourser l'an dernier, puisque la place était prise. Il ne vaut pas non plus pour cette année, puisque tu pensais à l'autre. Résultat : deux jours à faire. Il en va de même pour une كَفَّارَة (kaffâra), une expiation, ou pour un vœu sans date fixe.",
+    aqwal: [
+      { auteur: "Al-Ḥaṭṭāb, d'après at-Talqīn", avis: "C'est permis. Si le jour est du ramadan, on fait un jour pour le mois présent, et ce que l'on devait.", statut: "non_precise" },
+      { auteur: "Avis répandu (al-Ḥaṭṭāb)", avis: "Un jour de ramadan jeûné pour rattraper un autre ramadan ne vaut pour aucun des deux.", statut: "mashhur" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Il signale un désaccord : pour certains, ce jour vaudrait pour le rattrapage.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَعَلَيْهِ قَضَاءُ يَوْمٍ لِرَمَضَانَ الْحَاضِرِ وَيَوْمٌ لِلْفَائِتِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Tu te souviens dans la journée que tu avais déjà rattrapé ce jour : Ibn al-Qāsim dit de ne pas rompre. Si tu romps, il te fait rattraper, et Ashhab non ; al-Dasūqī rapporte que c'est l'avis d'Ashhab que l'on a jugé juste."
+    ],
+    exemple: "Irène a manqué un jour l'an dernier. Elle le rattrape le jour du doute. À quatorze heures, elle apprend que le ramadan a commencé la veille au soir. Elle finit sa journée sans manger. Après la fête, elle jeûnera deux jours.",
+    erreurs_frequentes: [
+      "Croire qu'un seul jour de jeûne peut régler deux dettes.",
+      "Se remettre à manger en apprenant, dans la journée, que c'est le ramadan."
+    ],
+    termes: [
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." },
+      { ar: "يَوْمُ الشَّكِّ", translit: "yawmou ch-chakk", def: "Jour du doute : on ne sait pas s'il est le dernier de chaʿbân ou le premier du ramadan." }
+    ],
+    quiz: [
+      { q: "Peux-tu rattraper un jour de l'an dernier le jour du doute ?", choix: ["Oui", "Oui, mais il compte pour moitié", "Oui, si tu es malade", "Non"], bonne: 0, explication: "« كَمَنْ عَلَيْهِ صَوْمٌ مِنْ رَمَضَانَ فَقَضَاهُ فِيهِ فَإِنَّهُ يَجُوزُ » (al-Ḥaṭṭāb)." },
+      { q: "On apprend ensuite que c'était le premier jour du ramadan. Pour quoi ce jour compte-t-il ?", choix: ["Pour le ramadan présent", "Pour l'an dernier", "Pour rien", "Pour les deux"], bonne: 2, explication: "« لَمْ يُجْزِهِ عَنِ الْقَضَاءِ وَلَا عَنْ رَمَضَانَ الْحَاضِرِ » (al-Ḥaṭṭāb)." },
+      { q: "Combien de jours faut-il alors rattraper ?", choix: ["Trois", "Un", "Aucun", "Deux"], bonne: 3, explication: "« وَعَلَيْهِ قَضَاءُ يَوْمِ رَمَضَانَ الْحَاضِرِ وَقَضَاءُ مَا فِي ذِمَّتِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Wassim rattrape un jour pendant le jour du doute. Le soir, on annonce que le ramadan commence le lendemain. Est-il quitte ?", choix: ["Oui", "Non", "Non, il doit deux jours", "Seulement s'il a prévenu quelqu'un"], bonne: 0, explication: "« ثُمَّ إِنْ لَمْ يَثْبُتْ كَوْنُهُ مِنْ رَمَضَانَ فَقَدْ أَجْزَأَهُ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "393" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte que « وَقَضَاءً » ; « وَكَفَّارَةً » vient d'al-Dardīr et des autres textes. Al-Ḥaṭṭāb donne la même règle pour l'expiation.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 513–514 (Shamela 21604, pages 512–513) ; témoins : al-Kharashī et al-ʿAdawī (91/592) ; al-Mawwāq (21611/985–986) ; ʿUlaysh (21614/638)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-01-21",
+    kitab: "saw", bab: "01", fasl: "01", ordre: 21,
+    titre: "Ou si l'on avait promis un jour qui tombe justement là",
+    titre_ar: "وَلِنَذْرٍ صَادَفَ",
+    objectif: "Savoir que faire si un jour promis par un vœu tombe le jour du doute.",
+    matn: "وَلِنَذْرٍ صَادَفَ",
+    regle_pratique: "Tu avais promis de jeûner un jour précis, par exemple jeudi prochain, et il se trouve que c'est le jour du doute : tiens ta promesse.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si ce jour se révèle être du ramadan, il ne compte ni pour le vœu ni pour le ramadan. On rattrape seulement le jour de ramadan : la date du vœu est passée."
+    },
+    explication: "« Si mon frère guérit, je jeûnerai jeudi. » C'est un نَذْر (nadhr), un vœu. Ton frère guérit, et jeudi est un jour de doute. Tu jeûnes : tu n'as pas choisi ce jour à cause du doute, c'est le hasard qui l'a placé là. Le mot de Khalīl, « qui tombe », le dit bien. Et si l'on a promis ce jour-là exprès ? « Je jeûnerai le jour du doute. » Tout dépend de ce que l'on voulait. Si c'était par précaution, au cas où ce serait le ramadan, al-Ḥaṭṭāb dit que le vœu n'engage pas : on ne s'oblige pas à ce qui est déconseillé. Si c'était seulement pour jeûner, il engage, comme tout jeûne volontaire que l'on a promis.",
+    aqwal: [
+      { auteur: "Al-Ḥaṭṭāb, d'après at-Talqīn", avis: "On le jeûne, et il vaut pour le vœu si ce n'était pas le ramadan.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām et Khalīl, dans at-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "Celui qui a promis exprès le jour du doute n'est tenu à rien : c'est promettre une désobéissance.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Il répond que ce n'est pas une désobéissance : l'avis répandu ne déconseille pas de jeûner ce jour-là.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour le jour qui tombe par hasard (al-Dardīr). Pour celui que l'on a promis exprès, al-Dasūqī cite al-ʿAdawī : « الْحَقُّ أَنَّهُ يَلْزَمُهُ صَوْمُهُ », on doit le jeûner.",
+    tarjih_hattab: "Al-Ḥaṭṭāb regarde l'intention de celui qui a promis ce jour exprès. Par précaution : le vœu n'engage pas. Autrement : « فَإِنَّهُ يَلْزَمُهُ وَيَصِحُّ صَوْمُهُ », il engage, et le jeûne est valable.",
+    tanbihat: [],
+    divergences: [
+      "Quand on a promis exprès le jour du doute, ʿUlaysh dit que le vœu engage, sans distinguer. Al-Kharashī dit qu'il n'engage pas ; al-ʿAdawī juge cela faible et suit la distinction d'al-Ḥaṭṭāb."
+    ],
+    exemple: "Judith avait promis de jeûner le jour où sa sœur rentrerait de l'étranger. Sa sœur arrive tard dans la nuit, à la veille d'un jour de doute. Judith jeûne le lendemain, pour tenir parole.",
+    erreurs_frequentes: [
+      "Remettre son vœu à plus tard à cause du doute, alors que l'on avait fixé la date.",
+      "Rattraper aussi le vœu, si le jour se révèle être du ramadan : sa date est passée."
+    ],
+    termes: [
+      { ar: "نَذْر", translit: "nadhr", def: "Vœu par lequel on s'oblige à une œuvre." },
+      { ar: "يَوْمُ الشَّكِّ", translit: "yawmou ch-chakk", def: "Jour du doute : on ne sait pas s'il est le dernier de chaʿbân ou le premier du ramadan." }
+    ],
+    quiz: [
+      { q: "Tu as promis de jeûner jeudi. Jeudi est un jour de doute. Que fais-tu ?", choix: ["Tu nourris un pauvre à la place", "Tu jeûnes", "Tu es libéré de ton vœu", "Tu reportes ton vœu"], bonne: 1, explication: "« كَمَنْ نَذَرَ أَنْ يَصُومَ يَوْمَ الْاثْنَيْنِ أَوِ الْخَمِيسِ فَيُوَافِقُ ذَلِكَ » (al-Ḥaṭṭāb)." },
+      { q: "On apprend que ce jeudi était le premier jour du ramadan. Que rattrapes-tu ?", choix: ["Un jour, pour le ramadan", "Un jour, pour le vœu", "Rien", "Deux jours"], bonne: 0, explication: "« وَلَا قَضَاءَ عَلَيْهِ لِلنَّذْرِ لِكَوْنِهِ مُعَيَّنًا، وَقَدْ فَاتَ » (al-Ḥaṭṭāb) : on ne rattrape pas le vœu, car sa date est passée." },
+      { q: "Tu as promis exprès de jeûner le jour du doute, par précaution. Que dit al-Ḥaṭṭāb ?", choix: ["Il faut expier", "Il faut jeûner deux jours", "Ce vœu n'engage pas", "Il engage"], bonne: 2, explication: "« فَلَا يَلْزَمُهُ؛ لِأَنَّهُ إِمَّا حَرَامٌ أَوْ مَكْرُوهٌ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Samuel a promis : « Je jeûnerai le premier lundi du mois de mai. » C'est un jour de doute, et l'on n'apprend rien de nouveau. Son vœu est-il tenu s'il jeûne ?", choix: ["Seulement à moitié", "Non, il doit recommencer", "Non", "Oui"], bonne: 3, explication: "« فَيَجُوزُ لَهُ صَوْمُهُ وَيُجْزِئُهُ إنْ لَمْ يَثْبُتْ كَوْنُهُ مِنْ رَمَضَانَ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "393" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib porte « وَلِنُذُرٍ » ; lire « وَلِنَذْرٍ », « et pour un vœu » (n° 1825). Son commentaire (569/943) porte « فَلَا يَجُوزُ لَهُ صَوْمُهُ وَيَجْزِيهِ », « il n'a pas le droit de le jeûner, et cela suffit », ce qui se contredit ; lire « فَيَجُوزُ », comme chez al-Kharashī (n° 1854).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 513–514 (Shamela 21604, pages 512–513) ; témoins : al-Kharashī et al-ʿAdawī (91/592) ; al-Mawwāq (21611/985–986) ; ʿUlaysh (21614/639)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-01-22",
+    kitab: "saw", bab: "01", fasl: "01", ordre: 22,
+    titre: "Mais non « par précaution »",
+    titre_ar: "لَا احْتِيَاطًا",
+    objectif: "Savoir s'il faut jeûner le jour du doute « au cas où ».",
+    matn: "لَا احْتِيَاطًا",
+    regle_pratique: "Ne jeûne pas le jour du doute « par précaution », au cas où ce serait le ramadan. C'est fortement déconseillé. Et si c'était bien le ramadan, ce jour ne compterait pas.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "L'idée paraît pieuse. « Je jeûne : si c'est le ramadan, j'ai bien fait ; sinon, c'est du bonus. » Le Prophète l'a pourtant défendu. ʿAmmār ibn Yāsir disait : « Celui qui jeûne le jour du doute a désobéi à Abū l-Qāsim », c'est-à-dire au Prophète. L'اِحْتِيَاط (ihtiyât), la précaution, ne sert ici à rien : si l'on apprend que c'était le ramadan, ton jeûne ne vaut pas, car ton intention hésitait. Interdit, ou déconseillé ? Les savants divergent. L'avis retenu dit déconseillé, et lit dans « a désobéi » une façon forte de le dire.",
+    aqwal: [
+      { auteur: "Ibn ʿAṭā' Allāh (par al-Ḥaṭṭāb)", avis: "Tous s'accordent à le déconseiller.", statut: "rajih" },
+      { auteur: "Mālik, selon al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Il l'a défendu ; à première vue, c'est interdit.", statut: "qawl" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "C'est interdit, d'après les mots du hadith.", statut: "qawl" },
+      { auteur: "ʿĀ'isha, Asmā' ; Ibn ʿUmar par temps couvert (Ibn Farḥūn, par al-Ḥaṭṭāb)", avis: "Ils l'ont permis.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : déconseillé, « أَيْ يُكْرَهُ عَلَى الرَّاجِحِ » (al-Dardīr). Si c'était le ramadan, ce jour ne suffit pas, « لِتَزَلْزُلِ النِّيَّةِ », parce que l'intention hésitait (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui a commencé ce jeûne, puis apprend qu'il ne fallait pas, rompt dès qu'il le sait (al-Wāḍiḥa, par Ibn Yūnus).",
+      "Quand le ciel était clair, tous s'accordent à le déconseiller : la précaution n'a alors aucun sens (al-Fākihānī)."
+    ],
+    divergences: [
+      "Al-ʿAdawī soutient aussi que c'est déconseillé. D'autres lisent la Mudawwana, « il ne convient pas », comme une interdiction (Abū al-Ḥasan, Abū Isḥāq)."
+    ],
+    exemple: "Le ciel était couvert. Ce matin, Damien hésite : « Je jeûne, on ne sait jamais. » Son ami lui répond d'attendre les nouvelles quelques heures (fiche 23), puis de manger si rien n'est annoncé.",
+    erreurs_frequentes: [
+      "Croire que « plus prudent » veut dire « meilleur ».",
+      "Compter ce jour comme un jour de ramadan, si l'on apprend plus tard que c'en était un."
+    ],
+    termes: [
+      { ar: "اِحْتِيَاط", translit: "ihtiyât", def: "Précaution : agir de façon à être quitte quelle que soit la réalité." },
+      { ar: "يَوْمُ الشَّكِّ", translit: "yawmou ch-chakk", def: "Jour du doute : on ne sait pas s'il est le dernier de chaʿbân ou le premier du ramadan." }
+    ],
+    quiz: [
+      { q: "Jeûner le jour du doute « au cas où », selon l'avis retenu, c'est…", choix: ["sans importance", "déconseillé", "recommandé", "obligatoire"], bonne: 1, explication: "« أَيْ يُكْرَهُ عَلَى الرَّاجِحِ » (al-Dardīr)." },
+      { q: "Tu as jeûné « au cas où », et c'était bien le ramadan. Ce jour compte-t-il ?", choix: ["Oui, pour moitié", "Oui", "Non, l'intention hésitait", "Oui, si tu as fini la journée"], bonne: 2, explication: "« فَلَا يُجْزِئُهُ لِتَزَلْزُلِ النِّيَّةِ » (al-Dasūqī)." },
+      { q: "Comment les partisans de l'avis retenu comprennent-ils « il a désobéi » ?", choix: ["Comme une parole sans valeur", "Comme une manière forte de déconseiller", "Comme une plaisanterie", "Comme une obligation de jeûner"], bonne: 1, explication: "« بَلْ كَنَى بِالْعِصْيَانِ عَنْ شِدَّةِ الْكَرَاهَةِ » (al-Dasūqī)." },
+      { q: "Mise en situation : à neuf heures, Ambre jeûne « par précaution ». Elle apprend qu'il ne fallait pas. Aucune nouvelle de la lune. Que fait-elle ?", choix: ["Elle expie", "Elle continue jusqu'au soir", "Elle rompt son jeûne", "Elle jeûne aussi le lendemain pour compenser"], bonne: 2, explication: "« فَلْيُفْطِرْ مَتَى مَا عَلِمَ » (al-Wāḍiḥa, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "393-394" },
+    alertes: [
+      "Texte : al-Dasūqī (21604/513) attribue la parole « celui qui jeûne le jour du doute… » à ʿĀ'isha. Al-Ḥaṭṭāb et ʿUlaysh la rapportent de ʿAmmār ibn Yāsir ; la fiche les suit (n° 1855).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 514 (Shamela 21604, page 513) ; témoins : al-Kharashī et al-ʿAdawī (91/592) ; al-Mawwāq (21611/985) ; ʿUlaysh (21614/639)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-01-23",
+    kitab: "saw", bab: "01", fasl: "01", ordre: 23,
+    titre: "Le jour du doute, il est recommandé d'attendre un peu avant de manger, le temps d'être sûr",
+    titre_ar: "وَنُدِبَ إمْسَاكُهُ لِيَتَحَقَّقَ",
+    objectif: "Savoir que faire le matin du jour du doute.",
+    matn: "وَنُدِبَ إمْسَاكُهُ لِيَتَحَقَّقَ",
+    regle_pratique: "Le matin du jour du doute, attends un peu avant de manger, le temps que les nouvelles arrivent : c'est recommandé. En milieu de matinée, si rien n'est annoncé, mange.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "On ne jeûne pas ce jour-là « au cas où » (fiche 22). Mais on ne se jette pas non plus sur son petit-déjeuner. Entre les deux, l'école propose une attente. Al-Ḥaṭṭāb parle des voyageurs qui arrivent des environs : ils savent peut-être que la lune a été vue ailleurs. Combien de temps ? Le temps habituel pour que ces nouvelles arrivent, dit al-Dardīr. ʿUlaysh précise : jusqu'au milieu de la matinée. Si la lune a été vue, tu restes sans manger, et tu rattraperas ce jour (fiche 16). Sinon, tu manges. Cette attente, l'إِمْسَاك (imsâk), n'est pas un jeûne : tu n'as pas l'intention de jeûner, tu patientes.",
+    aqwal: [
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "On attend que le jour soit bien levé ; si rien n'est confirmé, les gens mangent.", statut: "non_precise" },
+      { auteur: "Al-Qurṭubī (par al-Ḥaṭṭāb)", avis: "Il est recommandé de s'abstenir toute la journée.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « بِقَدْرِ مَا جَرَتْ الْعَادَةُ فِيهِ بِالثُّبُوتِ », le temps habituel pour que la nouvelle soit confirmée (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn ʿAbd as-Salām signale une transmission qui semble demander toute la journée ; il la juge peu crédible. Ibn ʿArafa dit ne pas la connaître. Al-Ḥaṭṭāb trouve la même idée chez al-Qurṭubī."
+    ],
+    divergences: [],
+    exemple: "Hier soir, il pleuvait. Ce matin, Thelma ne prend pas son petit-déjeuner tout de suite. Elle regarde si l'autorité a annoncé quelque chose, et demande autour d'elle. À dix heures et demie, toujours rien : elle mange.",
+    erreurs_frequentes: [
+      "Manger dès le réveil sans se demander si le mois a commencé.",
+      "Prolonger l'attente jusqu'au soir : on finit par jeûner « au cas où »."
+    ],
+    termes: [
+      { ar: "إِمْسَاك", translit: "imsâk", def: "Fait de s'abstenir de manger et de boire ; ici, sans que cela compte toujours comme un jeûne." },
+      { ar: "يَوْمُ الشَّكِّ", translit: "yawmou ch-chakk", def: "Jour du doute : on ne sait pas s'il est le dernier de chaʿbân ou le premier du ramadan." }
+    ],
+    quiz: [
+      { q: "Le matin du jour du doute, que recommande l'école ?", choix: ["Dormir jusqu'à midi", "Attendre un peu avant de manger", "Jeûner toute la journée", "Manger tout de suite"], bonne: 1, explication: "« وَنُدِبَ إمْسَاكُهُ لِيَتَحَقَّقَ » (Khalīl)." },
+      { q: "Jusqu'à quand attend-on ?", choix: ["Jusqu'au lendemain", "Jusqu'au coucher du soleil", "Le temps habituel pour avoir des nouvelles", "Jusqu'à la prière de l'aube"], bonne: 2, explication: "« بِقَدْرِ مَا جَرَتْ الْعَادَةُ فِيهِ بِالثُّبُوتِ » (al-Dardīr)." },
+      { q: "La matinée est bien avancée, et rien n'est confirmé. Que fais-tu ?", choix: ["Tu manges", "Tu continues jusqu'au soir", "Tu rattrapes un jour", "Tu expies"], bonne: 0, explication: "« فَإِنِ ارْتَفَعَ النَّهَارُ، وَلَمْ يَظْهَرْ مُوجِبُ الصِّيَامِ، أَفْطَرَ النَّاسُ » (Ibn ʿAbd as-Salām, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Cyril attend, sans manger. À neuf heures, on confirme que la lune a été vue hier soir. Que fait-il ?", choix: ["Il mange, puisqu'il n'avait pas l'intention de jeûner", "Il mange jusqu'à midi seulement", "Il ne mange pas, et ce jour compte", "Il ne mange pas jusqu'au soir, et rattrapera ce jour"], bonne: 3, explication: "« فَإِنْ ثَبَتَ أَنَّهُ مِنْ رَمَضَانَ وَجَبَ الْإِمْسَاكُ وَالْقَضَاءُ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "394" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 514 (Shamela 21604, page 513) ; témoins : al-Kharashī et al-ʿAdawī (91/592–593) ; al-Mawwāq (21611/984, 986) ; ʿUlaysh (21614/639)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-317 */
 ]);
