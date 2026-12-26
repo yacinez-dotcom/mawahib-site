@@ -1,10 +1,12 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 4 — v1.0
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 4 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-04 (quand on doit rattraper, et quand on doit aussi expier).
    v1.0 : unité 327 — saw-01-04-01 à -05, le rattrapage (Mawāhib, t. 2, p. 427–430 ; al-Dardīr / al-Dasūqī, t. 1,
           p. 525–527) (2026-12-27) ; n° 1877 à 1879 ; témoins : al-Kharashī et al-ʿAdawī (91/604–605), al-Mawwāq
-          (21611/1015–1018), ʿUlaysh (21614/655–657). */
+          (21611/1015–1018), ʿUlaysh (21614/655–657).
+   v1.1 : unité 328 — saw-01-04-06 à -11, céder ou non à autrui, et les conditions de l'expiation (Mawāhib, t. 2,
+          p. 430–434 ; al-Dardīr / al-Dasūqī, t. 1, p. 527–528) (2026-12-27) ; n° 1880 et 1881. */
 App.data.ajouterFiches([
   /* Unité 327 — saw-01-04-01 à -05 : ce que l’on rattrape */
   {
@@ -346,6 +348,347 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 527 (Shamela 21604, page 526) ; témoins : al-Kharashī et al-ʿAdawī (91/605) ; al-Mawwāq (21611/1018) ; ʿUlaysh (21614/657)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-327 */
+  /* Unité 328 — saw-01-04-06 à -11 : céder ou non à autrui ; quand on expie */
+  {
+    id: "saw-01-04-06",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 6,
+    titre: "Même si quelqu'un a juré de divorcer si l'on ne mangeait pas",
+    titre_ar: "وَلَوْ بِطَلَاقِ بَتٍّ",
+    objectif: "Savoir quoi faire quand quelqu'un jure pour te faire manger.",
+    matn: "وَلَوْ بِطَلَاقِ بَتٍّ",
+    regle_pratique: "Tu fais un jeûne en plus, et quelqu'un jure de divorcer si tu ne manges pas ? Ne romps pas ton jeûne pour autant. Si tu le romps, tu dois le rattraper.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'on cède, on rattrape ce jour."
+    },
+    explication: "« Mange, ou je divorce ! » Certains lancent ce genre de serment pour forcer la main d'un invité. Le طَلَاق (talâq), le divorce, est une chose grave : faut-il céder ? Non. Celui qui jure a pris seul ce risque, et c'est à lui de l'assumer. Muṭarrif le dit : laisse-le manquer à son serment. Ton jeûne, lui, est commencé, et tu le finis. Même si c'est un divorce définitif, précise Khalīl. Il écarte ainsi l'avis de ceux qui permettaient de manger dans ce cas. Il reste une exception, quand un vrai malheur est à craindre : elle est dans la fiche suivante.",
+    aqwal: [
+      { auteur: "Muṭarrif (par al-Mawwāq)", avis: "On te presse de rompre en jurant par le divorce : laisse l'autre manquer à son serment, et ne romps pas, sauf si tu y vois une raison valable.", statut: "non_precise" },
+      { auteur: "Certains, sans nom (par al-Dasūqī)", avis: "Si l'on a juré par un divorce définitif, on peut manger, sans rattraper.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَا يَجُوزُ الْفِطْرُ، وَإِنْ أَفْطَرَ قَضَى », on ne rompt pas ; si on le fait, on rattrape (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Et si c'est toi qui as juré de rompre ton jeûne ? Continue de jeûner, et expie ton serment.",
+      "Invité chez des gens, préviens-les que tu jeûnes : ils pourraient cuisiner pour rien. Un hadith dit que l'invité ne fait pas de jeûne en plus sans leur accord. Sa chaîne de transmission est rejetée, mais son sens est juste (al-ʿĀriḍa)."
+    ],
+    divergences: [],
+    exemple: "Repas de famille, un samedi. Cyprien jeûne. Son oncle s'emporte : « Tu manges, ou je divorce de ta tante ! » Un silence. Cyprien lui répond calmement : « Je jeûne, tonton. Garde-moi une part pour ce soir. » Sa tante lève les yeux au ciel et lui prépare une boîte.",
+    erreurs_frequentes: [
+      "Céder à un serment lancé sous la colère.",
+      "Accepter une invitation sans dire que l'on jeûne.",
+      "Jurer par le divorce pour obtenir quelque chose."
+    ],
+    termes: [
+      { ar: "طَلَاق", translit: "talâq", def: "Divorce prononcé par le mari." }
+    ],
+    quiz: [
+      { q: "Tu fais un jeûne en plus. Un ami jure de divorcer si tu ne manges pas. Que fais-tu, en règle générale ?", choix: ["Tu manges la moitié", "Tu continues de jeûner", "Tu manges, sans rien devoir", "Tu manges, puis tu expies"], bonne: 1, explication: "« فَلْيُحَنِّثْهُ وَلَا يُفْطِرُ » (Muṭarrif, par al-Mawwāq)." },
+      { q: "Et si tu as cédé, sans raison valable ?", choix: ["Tu rattrapes ce jour", "Ton ami rattrape pour toi", "Tu expies", "Tu ne dois rien"], bonne: 0, explication: "« وَإِنْ أَفْطَرَ قَضَى » (al-Dardīr)." },
+      { q: "Mise en situation : agacée, Eulalie a juré par Dieu de rompre son jeûne du jour, un jeûne en plus. Que fait-elle ?", choix: ["Elle mange, elle l'a juré", "Elle mange, puis rattrape", "Elle continue, et expie son serment", "Elle continue, et ne doit rien"], bonne: 2, explication: "« كَفَّرَ عَنْ يَمِينِهِ » (al-Ḥaṭṭāb, d'après an-Nawādir)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "430-431" },
+    alertes: [
+      "Texte : « بِطَلَاقٍ بَتَّ » dans Mawāhib, « بِطَلَاقٍ بَتٍّ » ou « بِطَلَاقِ بَتٍّ » ailleurs ; même sens (n° 1836).",
+      "La fiche parle du jeûne. Elle ne dit pas si un tel serment entraîne vraiment un divorce : ces passages n'en traitent pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 527 (Shamela 21604, page 526) ; témoins : al-Kharashī et al-ʿAdawī (91/605–606) ; al-Mawwāq (21611/1018) ; ʿUlaysh (21614/657)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-06b",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 6,
+    titre: "Mais non si un père ou une mère le demande, par affection",
+    titre_ar: "إلَّا لِوَجْهٍ كَوَالِدٍ وَشَيْخٍ وَإِنْ لَمْ يَحْلِفَا",
+    objectif: "Savoir dans quels cas on peut rompre un jeûne fait en plus.",
+    matn: "إلَّا لِوَجْهٍ كَوَالِدٍ وَشَيْخٍ وَإِنْ لَمْ يَحْلِفَا",
+    regle_pratique: "Ton père ou ta mère, par affection, te demande de rompre un jeûne que tu fais en plus ? Tu peux le faire, et tu n'as rien à rattraper. Cela ne vaut pas pour un jeûne obligatoire.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "On peut rompre, et l'on ne rattrape pas."
+    },
+    explication: "Ta mère te trouve pâle. Tu enchaînes les jeûnes depuis des semaines, et elle s'inquiète. Elle n'a pas besoin de jurer : si elle te le demande par tendresse, tu peux manger. C'était un تَطَوُّع (tatawwouʿ), un acte fait en plus. Khalīl parle aussi du cheikh : celui à qui l'on a promis de ne pas désobéir. Et le serment de divorce de la fiche précédente ? Il y a une exception. L'homme est très attaché à sa femme, et tu crains que, même divorcé, il ne la quitte pas. Là, tu manges, pour éviter le pire. Dans tous ces cas, tu avais le droit de rompre : al-Ḥaṭṭāb en conclut que tu ne rattrapes pas.",
+    aqwal: [
+      { auteur: "Muṭarrif (par al-Mawwāq)", avis: "Si ses parents, ou l'un des deux, insistent par tendresse, parce qu'il jeûne sans arrêt, qu'il leur obéisse, même s'ils n'ont pas juré.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ, suivi par Ibn Ghāzī (par al-Ḥaṭṭāb)", avis: "Il faut tout de même rattraper.", statut: "qawl" },
+      { auteur: "Ibn Nājī (par al-Ḥaṭṭāb)", avis: "D'après ce qui ressort de l'école, le professeur n'a pas ici la place du père. Un savant qu'il a connu disait que si.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَيَجُوزُ وَلَا قَضَاءَ », c'est permis, sans rattrapage (al-Dardīr).",
+    tarjih_hattab: "On ne rattrape pas. ʿIyāḍ parlait d'un autre cas, celui d'un ami qui invite à manger, où l'on n'a pas le droit de rompre. Ici, on l'a.",
+    tanbihat: [
+      "Un ami insiste pour que tu manges avec lui : ce n'est pas une raison suffisante, d'après ce qui ressort de l'école (Ibn ʿArafa)."
+    ],
+    divergences: [
+      "Seuls le père et la mère sont visés, pas les grands-parents. Al-Dasūqī précise : des parents musulmans.",
+      "Après avoir rompu pour une telle raison, faut-il encore s'abstenir jusqu'au soir ? ʿUlaysh dit oui. Al-Dardīr n'en parle pas ici."
+    ],
+    exemple: "Depuis un mois, Ildefonse jeûne presque chaque jour, et il a maigri. Un midi, son père pose la main sur son épaule : « Mon fils, mange avec moi. Tu m'inquiètes. » Ildefonse s'assied et mange. Il ne rattrapera pas. Le lendemain, un copain insiste pour une pizza. « Ce soir, avec plaisir ! »",
+    erreurs_frequentes: [
+      "Rompre un jeûne du ramadan parce qu'un parent le demande.",
+      "Mettre sur le même plan un parent inquiet et un ami qui insiste."
+    ],
+    termes: [
+      { ar: "تَطَوُّع", translit: "tatawwouʿ", def: "Acte d'adoration volontaire, que l'on fait en plus de ce qui est obligatoire." }
+    ],
+    quiz: [
+      { q: "Ta mère s'inquiète de te voir jeûner sans arrêt, et te demande de manger. C'est un jeûne en plus. Que peux-tu faire ?", choix: ["Attendre qu'elle jure", "Refuser, c'est obligatoire", "Manger, puis expier", "Manger, sans rien rattraper"], bonne: 3, explication: "« فَلْيُطِعْهُمَا وَإِنْ لَمْ يَحْلِفَا عَلَيْهِ » (Muṭarrif, par al-Mawwāq)." },
+      { q: "Pourquoi ne rattrape-t-on pas, selon al-Ḥaṭṭāb ?", choix: ["Parce que la journée était presque finie", "Parce que l'on avait le droit de rompre", "Parce que l'on a déjà beaucoup jeûné", "Parce que les parents rattrapent"], bonne: 1, explication: "« فَالْفِطْرُ مُبَاحٌ، فَلَا يَجِبُ الْقَضَاءُ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : en plein ramadan, le père de Mélisande lui demande de manger avec lui. Elle va bien. Que fait-elle ?", choix: ["Elle jeûne : c'est obligatoire", "Elle mange, puis rattrape", "Elle mange, sans rattraper", "Elle mange si son père insiste"], bonne: 0, explication: "« مِنْ صَوْمِ التَّطَوُّعِ » (al-Dasūqī) : cette permission ne vaut que pour un jeûne en plus." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "430-431" },
+    alertes: [
+      "Dans Mawāhib, le « ص » ne reprend pas « إلَّا لِوَجْهٍ » ; al-Ḥaṭṭāb l'explique quand même.",
+      "Texte de Mawāhib, p. 431 : « رِقُّهُ عِلَّةً لِإِدَامَةِ صَوْمِهِ » ; lire sans doute « رِقَّةً عَلَيْهِ », « par tendresse pour lui », comme chez al-Mawwāq (n° 1880).",
+      "Texte d'al-Dardīr, p. 527 : « الْوَلَدُ وَالشَّيْخُ » ; lire « الْوَالِدُ », le parent, comme chez ʿUlaysh (n° 1881).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 527 (Shamela 21604, page 526) ; témoins : al-Kharashī et al-ʿAdawī (91/605–606) ; al-Mawwāq (21611/1018) ; ʿUlaysh (21614/657–658)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-07",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 7,
+    titre: "On expie si l'on a rompu exprès, sans excuse sérieuse",
+    titre_ar: "وَكَفَّرَ إنْ تَعَمَّدَ بِلَا تَأْوِيلٍ قَرِيبٍ",
+    objectif: "Savoir quand une rupture de jeûne oblige à expier.",
+    matn: "وَكَفَّرَ إنْ تَعَمَّدَ بِلَا تَأْوِيلٍ قَرِيبٍ",
+    regle_pratique: "Tu expies quand tu as rompu un jour de ramadan exprès, sans y être forcé, et sans excuse sérieuse. Un oubli, un accident, une contrainte ou un malaise n'obligent pas à expier.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "L'expiation reste due, même si l'on n'a pas de quoi la payer pour l'instant (al-Qarāfī)."
+    },
+    explication: "Rattraper, c'est rendre un jour. Expier, c'est réparer une faute. L'expiation ne vise donc que celui qui savait ce qu'il faisait, et qui s'en moquait. Les juristes appellent cela اِنْتِهَاك (intihâk) : fouler aux pieds le respect dû au mois. Et celui qui s'est trompé de bonne foi ? S'il avait une raison sérieuse de se croire autorisé, il a un تَأْوِيلٌ قَرِيب (ta'wîl qarîb), une excuse proche. Par exemple, il mange par oubli, pense que son jeûne est perdu, et continue de manger. Il avait tort, mais il ne se moquait de rien : il rattrape sans expier. La partie suivante du cours détaille ces excuses, et celles qui ne tiennent pas.",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "On expie pour un jour de ramadan gâché en foulant aux pieds son respect. Celui qui a mangé par oubli, ou qui s'est trompé sur l'heure de l'aube, n'expie pas.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "L'excuse est proche quand elle s'appuie sur un fait réel. Dans ce cas, pas d'expiation.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Celui qui vient de lui-même demander quoi faire est cru quand il dit qu'il n'a pas agi par insolence.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَا كَفَّارَةَ عَلَى نَاسٍ », pas d'expiation pour un oubli, ni pour une contrainte ou une excuse proche (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Quelqu'un mange exprès le trentième jour. Puis on apprend que c'était déjà la fête : il n'expie pas et ne rattrape pas.",
+      "Une femme mange exprès, puis comprend que ses règles avaient commencé avant. Expie-t-elle ? Les avis divergent (al-Burzulī). Al-Dasūqī retient que non."
+    ],
+    divergences: [
+      "Manger plusieurs fois le même jour : une seule expiation. Rompre plusieurs jours : une expiation pour chaque jour (al-Kharashī).",
+      "Avoir très faim ou très soif, ou craindre de tomber malade : pas d'expiation (al-Dasūqī)."
+    ],
+    exemple: "Trois amis ont mangé un jour de ramadan. Gontran avait oublié qu'il jeûnait. Hildegarde a eu un malaise, et on lui a donné du sucre. Raoul avait envie d'un sandwich, et il s'est dit : « Tant pis. » Tous les trois rattrapent. Seul Raoul doit aussi expier.",
+    erreurs_frequentes: [
+      "Croire que l'on expie chaque fois que l'on rompt un jour de ramadan.",
+      "Se dire qu'une envie de manger est une excuse.",
+      "N'oser demander à personne, alors que l'on s'est trompé de bonne foi."
+    ],
+    termes: [
+      { ar: "اِنْتِهَاك", translit: "intihâk", def: "Rompre le jeûne du ramadan en sachant que c'est interdit, sans se soucier du respect dû à ce mois." },
+      { ar: "تَأْوِيلٌ قَرِيب", translit: "ta'wîl qarîb", def: "Excuse « proche » : on s'est cru autorisé à rompre son jeûne, en s'appuyant sur un fait réel. Elle dispense d'expier." }
+    ],
+    quiz: [
+      { q: "Tu as mangé par oubli un jour de ramadan. Dois-tu expier ?", choix: ["Oui", "Oui, si tu as beaucoup mangé", "Non, et tu ne rattrapes pas", "Non, tu rattrapes seulement"], bonne: 3, explication: "« فَلَا كَفَّارَةَ عَلَى نَاسٍ » (al-Dardīr)." },
+      { q: "Quelqu'un mange exprès trois fois dans la même journée de ramadan. Combien d'expiations doit-il ?", choix: ["Aucune", "Une", "Trois", "Six"], bonne: 1, explication: "« وَلَا تَتَعَدَّدُ بِتَعَدُّدِ الْأَكَلَاتِ » (al-Kharashī) : on compte les jours, pas les repas." },
+      { q: "Mise en situation : en plein ramadan, Tancrède achète un burger et le mange, parce que l'odeur lui plaisait. Que doit-il ?", choix: ["Rattraper et expier", "Rattraper seulement", "Expier seulement", "Rien"], bonne: 0, explication: "« وَكَفَّرَ إنْ تَعَمَّدَ » (Khalīl) : il l'a fait exprès, et sans excuse." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "431" },
+    alertes: [
+      "« ص » de Mawāhib : seulement jusqu'à « تَعَمَّدَ ». La suite est expliquée d'après al-Dardīr et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 527 (Shamela 21604, page 526) ; témoins : al-Kharashī et al-ʿAdawī (91/606) ; al-Mawwāq (21611/1019–1020) ; ʿUlaysh (21614/658)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-08",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 8,
+    titre: "Et si l'on savait que c'était interdit",
+    titre_ar: "وَجَهْلٍ",
+    objectif: "Savoir si l'on expie quand on ignorait que c'était interdit.",
+    matn: "وَجَهْلٍ",
+    regle_pratique: "Tu as fait en jeûnant une chose interdite, sans savoir qu'elle l'était ? Tu n'expies pas. Mais si tu savais que c'était interdit, ne pas connaître l'existence de l'expiation ne t'en dispense pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "On n'expie pas ce que l'on ignorait être interdit. On expie si l'on savait seulement que c'était interdit."
+    },
+    explication: "Quelqu'un vient d'entrer dans l'islam. On lui a dit : « Le jour, ne mange pas et ne bois pas. » Personne ne lui a parlé des rapports entre époux. Il l'apprend trop tard. Doit-il expier ? Non : il ne savait pas, il n'a donc manqué de respect à rien. C'est le جَهْل (jahl), l'ignorance, dont parle Khalīl. Attention à la nuance. Celui qui dit : « Je savais que c'était interdit, mais pas qu'il fallait nourrir soixante pauvres » a bien commis la faute en connaissance de cause. Lui, il expie. La leçon ? Quand on ne sait pas, on demande avant.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Dans l'école, l'avis connu est que l'ignorant n'expie pas : il n'a pas voulu fouler son jeûne aux pieds.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (al-Jazūlī, par al-Ḥaṭṭāb)", avis: "L'ignorant ne doit rien, dit-il à propos de l'expiation.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "L'ignorant est comme celui qui l'a fait exprès : il rattrape et il expie.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَأَمَّا جَهْلُ وُجُوبِهَا مَعَ عِلْمِ حُرْمَتِهِ فَلَا يُسْقِطُهَا », ignorer qu'il faut expier, tout en sachant que c'est interdit, n'en dispense pas (al-Dardīr).",
+    tarjih_hattab: "Khalīl ne parle pas ici de celui qui ignore que l'on est en ramadan : pour lui, c'est évident, et personne ne discute. Il parle de celui qui ignore une règle connue du jeûne.",
+    tanbihat: [
+      "Tu as mangé le jour du doute, puis tu apprends que c'était le premier jour du ramadan : pas d'expiation.",
+      "On n'a pas le droit de rompre son jeûne en se disant « cela doit être permis », sans l'avoir entendu de quelqu'un (al-Jazūlī)."
+    ],
+    divergences: [],
+    exemple: "Wandrille est musulman depuis dix jours, et c'est son premier ramadan. Il croyait qu'un verre d'eau restait permis. Un collègue lui explique avec le sourire. Wandrille rattrapera, sans expier. Le soir, il écrit une liste de questions pour l'imam. « Comme cela, je saurai. »",
+    erreurs_frequentes: [
+      "Se croire dispensé d'expier parce que l'on ignorait le montant.",
+      "Faire quelque chose sans savoir, au lieu de demander.",
+      "Accabler quelqu'un qui débute."
+    ],
+    termes: [
+      { ar: "جَهْل", translit: "jahl", def: "Ignorance : ici, ne pas savoir qu'une chose est interdite pendant le jeûne." }
+    ],
+    quiz: [
+      { q: "Tu savais que c'était interdit, mais tu ignorais qu'il fallait expier. Dois-tu expier ?", choix: ["Non, si tu regrettes", "Seulement la moitié", "Oui", "Non"], bonne: 2, explication: "« تَلْزَمُهُ الْكَفَّارَةُ » (al-Dasūqī), quand on savait que l'acte était interdit." },
+      { q: "Pourquoi l'ignorant n'expie-t-il pas, selon al-Lakhmī ?", choix: ["Il est trop pauvre", "Il n'a pas voulu manquer de respect à son jeûne", "Il est nouveau dans le quartier", "Il a déjà rattrapé"], bonne: 1, explication: "« لِأَنَّهُ لَمْ يَقْصِدِ انْتِهَاكَ صَوْمِهِ » (al-Lakhmī, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le trentième jour de chaʿbân, Ferréol déjeune. À quinze heures, on annonce que le ramadan avait commencé. Doit-il expier ?", choix: ["Oui, mais à moitié", "Oui", "Oui, s'il a bien mangé", "Non"], bonne: 3, explication: "« لَا كَفَّارَةَ عَلَيْهِ » (al-Ḥaṭṭāb), au sujet de celui qui a mangé avant l'annonce." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "431-432" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 527 (Shamela 21604, page 526) ; témoins : al-Kharashī et al-ʿAdawī (91/606) ; al-Mawwāq (21611/1020) ; ʿUlaysh (21614/658)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-09",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 9,
+    titre: "Seulement pendant le ramadan",
+    titre_ar: "فِي رَمَضَانَ فَقَطْ",
+    objectif: "Savoir pour quels jours l'expiation existe.",
+    matn: "فِي رَمَضَانَ فَقَطْ",
+    regle_pratique: "On expie seulement pour un jour rompu pendant le mois de ramadan lui-même. Rompre un jour de rattrapage, un jour promis ou un jeûne en plus n'oblige jamais à cette expiation.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Hors du ramadan : pas d'expiation. On suit les règles du rattrapage (fiches 01, 04 et 05)."
+    },
+    explication: "En novembre, tu rattrapes un jour de ramadan, et tu manges exprès à midi. Faut-il une كَفَّارَة (kaffâra), une expiation ? Non, même si ce jour est obligatoire. Pourquoi cette différence ? Le mois de ramadan a droit à un respect que les autres jours n'ont pas. Et le texte qui impose l'expiation parle du ramadan. On ne l'étend pas à un autre jeûne. Khalīl tient en deux mots : « seulement en ramadan ». Tu n'es pas libre pour autant de rompre quand tu veux : le jour que tu devais, tu le dois toujours.",
+    aqwal: [
+      { auteur: "Avis répandu (ash-Shāmil, par al-Ḥaṭṭāb)", avis: "Même celui qui a promis de jeûner toute sa vie n'expie pas quand il rompt un jour.", statut: "mashhur" },
+      { auteur: "Saḥnūn (par al-Ḥaṭṭāb)", avis: "Celui qui a promis cela et rompt sans excuse nourrit un pauvre d'une mesure (moudd). Il a dit aussi : soixante pauvres.", statut: "qawl" },
+      { auteur: "Ibn al-Mājishūn (par al-Ḥaṭṭāb)", avis: "Il expie comme pour un jour de ramadan, car il ne lui reste aucun jour pour rattraper.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « لَا فِي قَضَائِهِ وَلَا فِي كَفَّارَةٍ أَوْ غَيْرِهَا », ni pour un rattrapage, ni pour un jeûne d'expiation ou un autre (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui avait promis de jeûner toute sa vie et rompt un jour exprès ne doit rien, mais il demande pardon à Dieu (Abū l-Ḥasan al-Maqdisī)."
+    ],
+    divergences: [
+      "Celui qui a promis les lundis et jeudis et en rompt un exprès : il rattrape, sans expier (al-Dasūqī, d'après al-Majmūʿ)."
+    ],
+    exemple: "Quentin a deux jours à rattraper. Le premier, en janvier, il craque devant une crêpe. « Dois-je expier ? » demande-t-il. « Non, lui répond sa sœur, nous ne sommes plus en ramadan. Mais ce jour, tu le dois encore. » Il recommence la semaine suivante, loin de la crêperie.",
+    erreurs_frequentes: [
+      "Croire qu'un rattrapage rompu oblige à expier.",
+      "Prendre un rattrapage à la légère, parce qu'il n'y a pas d'expiation."
+    ],
+    termes: [
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." }
+    ],
+    quiz: [
+      { q: "Tu romps exprès un jour que tu rattrapais. Dois-tu expier ?", choix: ["Non, mais tu dois toujours ce jour", "Oui, pour deux jours", "Non, et ce jour est effacé", "Oui"], bonne: 0, explication: "« لَا فِي قَضَائِهِ » (al-Dardīr) : pas d'expiation pour un rattrapage." },
+      { q: "Pourquoi expie-t-on seulement pendant le ramadan ?", choix: ["Les autres jeûnes sont tous facultatifs", "On y mange davantage", "Ce mois a droit à un respect particulier", "Les jours y sont plus longs"], bonne: 2, explication: "« لِأَدَاءِ رَمَضَانَ حُرْمَةً لَيْسَتْ لِغَيْرِهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : Séraphine avait promis de jeûner le 3 mai. Ce jour-là, elle mange exprès, sans raison. Que doit-elle ?", choix: ["Rattraper, sans expier", "Rien", "Jeûner deux mois", "Rattraper et nourrir soixante pauvres"], bonne: 0, explication: "« قَضَاهُ » (la Mudawwana, par al-Ḥaṭṭāb), au sujet de celui qui rompt exprès un jeudi promis." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "432-433" },
+    alertes: [
+      "Le mot « expiation » désigne ici l'expiation du ramadan, celle que Khalīl décrit plus loin (soixante pauvres à nourrir).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 527–528 (Shamela 21604, pages 526–527) ; témoins : al-Kharashī et al-ʿAdawī (91/606) ; al-Mawwāq (21611/1020) ; ʿUlaysh (21614/658)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-10",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 10,
+    titre: "Par des rapports",
+    titre_ar: "جِمَاعًا",
+    objectif: "Savoir ce que l'on doit pour des rapports en plein jour de ramadan.",
+    matn: "جِمَاعًا",
+    regle_pratique: "Avoir des rapports exprès, un jour de ramadan, oblige à rattraper ce jour et à expier. Cela vaut pour l'homme comme pour la femme, si elle était d'accord.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "On rattrape le jour, et chacun des deux expie. Par oubli, on rattrape seulement."
+    },
+    explication: "Nous avons vu que les époux attendent la nuit (fiche saw-01-03-14). Et s'ils n'attendent pas ? C'est le premier cas d'expiation que cite Khalīl. Le جِمَاع (jimâʿ), le rapport conjugal, rompt le jeûne, même s'il est bref. Le Prophète lui-même a demandé une expiation pour cela, rappelle Ibn Yūnus. Les conditions des fiches précédentes restent valables : il faut l'avoir fait exprès, librement, en sachant que c'est interdit. Un couple qui avait oublié rattrape, sans plus. Celle que l'on a forcée n'expie pas : c'est l'homme qui expie pour elle. Et un rêve, pendant la sieste ? On ne choisit pas ses rêves : le jeûne tient.",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Le Prophète a rendu l'expiation obligatoire pour celui qui, par un rapport, foule aux pieds le respect du mois.", statut: "non_precise" },
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "Un rapport par oubli pendant le ramadan oblige seulement à rattraper.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Wahhāb (par al-Ḥaṭṭāb)", avis: "Un rêve qui se termine par un écoulement, pendant le jour, ne rompt pas le jeûne.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَسَوَاءٌ كَانَ الْمُتَعَمِّدُ رَجُلًا أَوْ امْرَأَةً », que la personne qui l'a fait exprès soit un homme ou une femme (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour un rapport par oubli, Ibn ʿArafa signale plusieurs avis. L'un d'eux demande de faire le bien que l'on peut."
+    ],
+    divergences: [
+      "La femme était d'accord le matin, et ses règles arrivent le soir : elle doit tout de même rattraper et expier (la Mudawwana, par al-Mawwāq).",
+      "Plusieurs fois le même jour : une seule expiation. Plusieurs jours : une par jour (al-Kharashī)."
+    ],
+    exemple: "Un dimanche de ramadan, un jeune couple se laisse aller en début d'après-midi. Ils savaient que c'était interdit. Le soir, gênés, ils en parlent à un imam. Il ne les accable pas. Il leur explique ce que chacun doit : un jour à rattraper, et une expiation. Ils s'y mettent dès la semaine suivante.",
+    erreurs_frequentes: [
+      "Croire que seul l'homme est concerné.",
+      "Penser que, puisque la journée est perdue, on peut recommencer.",
+      "S'inquiéter d'un rêve fait pendant la sieste."
+    ],
+    termes: [
+      { ar: "جِمَاع", translit: "jimâʿ", def: "Rapport conjugal." }
+    ],
+    quiz: [
+      { q: "Deux époux ont un rapport exprès, en plein jour de ramadan, d'un commun accord. Que doivent-ils ?", choix: ["Ils rattrapent seulement", "La femme seule rattrape", "Chacun rattrape et expie", "L'homme seul expie"], bonne: 2, explication: "« رَجُلًا أَوْ امْرَأَةً » (al-Dardīr) : la règle vise les deux." },
+      { q: "Et s'ils avaient tous les deux oublié que c'était le ramadan ?", choix: ["Ils expient", "Ils ne doivent rien", "Ils recommencent le mois", "Ils rattrapent seulement"], bonne: 3, explication: "« أَوْ جَامَعَ فِي رَمَضَانَ نَاسِيًا فَعَلَيْهِ الْقَضَاءُ فَقَطْ » (la Mudawwana, par al-Mawwāq)." },
+      { q: "Mise en situation : pendant sa sieste, un jour de ramadan, Lubin fait un rêve et se réveille mouillé. Que doit-il ?", choix: ["Rien, son jeûne tient", "Rattraper et expier", "Expier", "Rattraper ce jour"], bonne: 0, explication: "« لَمْ يَفْسُدْ صَوْمُهُ، وَلَا قَضَاءَ عَلَيْهِ » (ʿAbd al-Wahhāb, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "433" },
+    alertes: [
+      "Sujet intime : la fiche emploie des mots simples. Les cas particuliers énumérés par les textes ne sont pas repris.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 528 (Shamela 21604, page 527) ; témoins : al-Kharashī et al-ʿAdawī (91/606) ; al-Mawwāq (21611/1015 et 1020) ; ʿUlaysh (21614/658)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-11",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 11,
+    titre: "Ou en décidant, en pleine journée, de ne plus jeûner",
+    titre_ar: "أَوْ رَفْعَ نِيَّةٍ نَهَارًا",
+    objectif: "Savoir ce qui se passe quand on décide de ne plus jeûner.",
+    matn: "أَوْ رَفْعَ نِيَّةٍ نَهَارًا",
+    regle_pratique: "En ramadan, décider pour de bon, en pleine journée, « je ne jeûne plus » rompt ton jeûne, même si tu n'as rien mangé : tu rattrapes et tu expies. Une simple envie de manger, que tu ne suis pas, ne fait rien.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "On rattrape le jour, et l'on expie."
+    },
+    explication: "Le jeûne tient par deux choses : ne rien avaler, et vouloir jeûner. Si l'on retire la نِيَّة (niyya), l'intention, il s'écroule. Cela s'appelle le رَفْض (rafḍ), le rejet. Même chose si l'aube se lève alors que tu avais décidé de ne pas jeûner : changer d'avis avant le lever du soleil ne sert à rien. Faut-il pour autant surveiller chacune de ses pensées ? Non ! « J'ai faim, je mangerais bien quelque chose » n'est pas un rejet. « Si je trouve du pain, je le mange », puis tu n'en trouves pas : rien non plus. Pour rompre ainsi, il faut une vraie décision d'arrêter.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Celui qui commence la journée en voulant ne pas jeûner rattrape et expie, même s'il n'a rien mangé.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Pour celui qui y renonce plus tard dans la journée, il préfère que l'on expie. Il ne savait plus ce que Mālik avait dit de l'expiation.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par al-Ḥaṭṭāb)", avis: "Pas d'expiation, et le rattrapage est seulement recommandé.", statut: "qawl" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Le vouloir après l'aube ne suffit pas à rompre le jeûne.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : expie celui qui a rejeté son intention exprès, « وَأَوْلَى لَيْلًا وَطَلَعَ الْفَجْرُ رَافِعًا لَهَا », et plus encore s'il l'a fait la nuit et que l'aube l'a trouvé ainsi (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "« Si je trouve à manger, je mange. » Tu en trouves, mais tu ne manges pas : rien, disent al-Dardīr et ʿUlaysh. Mais si tu as dit « si j'en trouve, je ne jeûne plus » et que tu en trouves, al-ʿAdawī demande de rattraper et d'expier. Al-Dasūqī explique que les deux phrases sont différentes.",
+      "Tu veux boire, tu tends la main vers le verre, puis tu y renonces : rien (al-Lakhmī, par al-Dasūqī)."
+    ],
+    exemple: "Quatorze heures, premier jour du ramadan. Blaise a mal au ventre tant il a faim. Il ouvre le frigo, regarde un yaourt, soupire, et referme la porte. Son jeûne est intact. Sa colocataire Ysaline, elle, a posé son sac et décidé : « C'est fini, j'arrête. » Une heure après, elle regrette. Trop tard, même si elle n'a rien avalé.",
+    erreurs_frequentes: [
+      "Croire que seul ce que l'on avale rompt le jeûne.",
+      "Prendre une envie de manger pour un rejet du jeûne.",
+      "Se dire que l'on peut arrêter à midi et reprendre à treize heures."
+    ],
+    termes: [
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." },
+      { ar: "رَفْض", translit: "rafḍ", def: "Rejet d'un acte d'adoration : l'intention de l'annuler." }
+    ],
+    quiz: [
+      { q: "En plein ramadan, tu décides pour de bon de ne plus jeûner, puis tu regrettes. Tu n'as rien mangé. Ton jeûne tient-il ?", choix: ["Oui, si tu regrettes avant le soir", "Oui, si tu bois seulement", "Oui, tu n'as rien avalé", "Non"], bonne: 3, explication: "« أَوْ رَفْعَ نِيَّةٍ نَهَارًا » (Khalīl) : retirer son intention le jour rompt le jeûne." },
+      { q: "Tu te dis : « Si je trouve un gâteau, je le mange. » Tu n'en trouves pas. Que dois-tu ?", choix: ["Rattraper", "Rien", "Rattraper et expier", "Expier"], bonne: 1, explication: "« لَا إنْ عَلَّقَ الْفِطْرَ عَلَى شَيْءٍ وَلَمْ يَحْصُلْ » (al-Dardīr)." },
+      { q: "Mise en situation : en ramadan, Aubin a très soif. Il prend un verre, hésite, puis le repose sans boire. Son jeûne est-il rompu ?", choix: ["Oui, dès qu'il a pris le verre", "Oui, il rattrape", "Non", "Oui, il expie"], bonne: 2, explication: "« لِأَنَّ هَذَا لَيْسَ رَفْعًا لِلنِّيَّةِ » (al-Dasūqī), au sujet de celui qui a voulu manger ou boire, puis y a renoncé." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "433-434" },
+    alertes: [
+      "Texte : « رَفْعُ » dans Mawāhib, « رَفْعَ » ailleurs ; même sens (n° 1837).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 528 (Shamela 21604, page 527) ; témoins : al-Kharashī et al-ʿAdawī (91/606) ; al-Mawwāq (21611/1020) ; ʿUlaysh (21614/658)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-328 */
 ]);
