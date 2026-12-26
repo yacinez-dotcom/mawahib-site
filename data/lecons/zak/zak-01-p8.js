@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 8 — v1.0
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 8 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-05 (les marchandises, l'argent confié, les biens légués, l'effet des dettes).
    v1.0 : unité 289 — zak-01-05-24c à -27, les dettes qui dispensent pour l'or et l'argent (Mawāhib, t. 2, p. 328–329 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 481–483) (2026-12-26) ; n° 1709 à 1714 ; témoins : al-Kharashī et al-ʿAdawī
-          (91/556–557), al-Mawwāq (21611/913–914), ʿUlaysh (21614/592–594). */
+          (91/556–557), al-Mawwāq (21611/913–914), ʿUlaysh (21614/592–594).
+   v1.1 : unité 290 — zak-01-05-28 à -29e, les biens qui couvrent la dette (Mawāhib, t. 2, p. 329–331 ;
+          al-Dardīr / al-Dasūqī, t. 1, p. 483–484) (2026-12-26) ; n° 1715 à 1721 ; témoins : al-Kharashī et al-ʿAdawī
+          (91/557–559), al-Mawwāq (21611/914–916), ʿUlaysh (21614/594–597). */
 App.data.ajouterFiches([
   /* Unité 289 — zak-01-05-24c à -27 : les dettes qui dispensent pour l'or et l'argent */
   {
@@ -343,6 +346,303 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 482–483 (Shamela 21604, pages 481–482) ; témoins : al-Kharashī et al-ʿAdawī (91/557) ; al-Mawwāq (21611/914) ; ʿUlaysh (21614/594)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-289 */
+  /* Unité 290 — zak-01-05-28 à -29e : les biens qui couvrent la dette */
+  {
+    id: "zak-01-05-28",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 28,
+    titre: "La dette ne dispense plus si d'autres biens la couvrent : une récolte, même déjà soumise à la zakât, ou le produit d'une mine",
+    titre_ar: "إلَّا أَنْ يَكُونَ عِنْدَهُ مُعَشَّرٌ زُكِّيَ أَوْ مَعْدِنٌ",
+    objectif: "Savoir mettre une récolte ou le produit d'une mine en face de sa dette.",
+    matn: "إلَّا أَنْ يَكُونَ عِنْدَهُ مُعَشَّرٌ زُكِّيَ أَوْ مَعْدِنٌ",
+    regle_pratique: "Tu as des dettes, mais aussi une récolte, des bêtes ou de l'or tiré d'une mine. Mets d'abord la valeur de ces biens en face de ta dette. Ce qu'ils couvrent ne se retire plus de ton argent : tu donnes la zakât dessus.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Jusqu'ici, la dette effaçait la zakât sur l'or et l'argent (fiche 24c). Voici la grande exception. Une dette ne te rend pauvre que si tu n'as rien d'autre pour la payer. Si ton grenier est plein, ta dette a de quoi être payée, et ton or redevient libre. Tu objecteras peut-être : « J'ai déjà donné la zakât sur cette récolte ! » Peu importe. Khalīl a choisi exprès ce cas pour lever le doute. Le blé qui reste après la zakât est toujours à toi, et il peut toujours payer une dette. Si tu n'as pas eu à donner, parce que la récolte était trop petite, la règle vaut encore plus. Pour la mine, on compte ce que tu en as extrait, et non le gisement.",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "On estime le blé qui reste après la zakât, on le met en face de la dette, et l'on donne sur la même somme d'argent.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par al-Mawwāq)", avis: "De même pour les cent dinars tirés d'une mine.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَا تَسْقُطُ الزَّكَاةُ عَنْهُ لِجَعْلِهِ ذَلِكَ فِيمَا عَلَيْهِ مِنْ الدَّيْنِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite Ibn Ghāzī : la règle vaut aussi pour les troupeaux, et Khalīl aurait été plus clair en les nommant."
+    ],
+    divergences: [
+      "Faut-il avoir la récolte depuis une année ? Al-Ḥaṭṭāb pose la question sans répondre. Al-Dardīr et al-Dasūqī : non, la condition ne vise que les objets (fiche 29c). Al-Kharashī : chaque bien a sa propre « année », et celle de la récolte est sa maturité ; al-ʿAdawī rapporte une critique de cette idée."
+    ],
+    exemple: "Omar a trente dinars et doit seize dinars. Il lui reste, après la zakât, du blé pour une valeur de dix dinars. Ce blé couvre dix dinars de la dette. Les six autres se retirent de son or : il reste vingt-quatre dinars. Il donne six dixièmes de dinar. Sans le blé, il n'aurait rien donné.",
+    erreurs_frequentes: [
+      "Retirer ses dettes de son argent sans regarder ses autres biens.",
+      "Croire qu'une récolte sur laquelle on a déjà donné ne compte plus.",
+      "Compter la valeur du terrain de la mine, au lieu de ce que l'on en a tiré."
+    ],
+    termes: [
+      { ar: "مُعَشَّر", translit: "mouʿachchar", def: "Récolte dont la zakât est le dixième, ou la moitié du dixième." }
+    ],
+    quiz: [
+      { q: "Tu dois vingt dinars, et ta récolte en vaut vingt. Que devient l'or que tu possèdes ?", choix: ["Il n'est jamais soumis à la zakât", "Il va au créancier", "Il est soumis à la zakât, si le minimum est atteint", "Il est soumis pour moitié"], bonne: 2, explication: "« فَإِنَّ الزَّكَاةَ لَا تَسْقُطُ عَنْهُ لِجَعْلِهِ الْمُعَشَّرَ فِي مُقَابَلَةِ مَا عَلَيْهِ مِنْ الدَّيْنِ » (al-Kharashī)." },
+      { q: "Tu as déjà donné la zakât sur cette récolte. Peut-elle encore couvrir ta dette ?", choix: ["Oui, pour ce qu'il en reste", "Non", "Seulement l'année suivante", "Seulement si elle est vendue"], bonne: 0, explication: "« فَإِنَّهُ يُقَوِّمُ مَا بَقِيَ مِنْ الْقَمْحِ فَيَجْعَلُهُ فِي دَيْنِهِ » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "Que compte-t-on dans une mine ?", choix: ["Le terrain", "Les outils", "Le salaire des ouvriers", "Ce que l'on en a extrait"], bonne: 3, explication: "« أَنَّ مَا أَخْرَجَهُ مِنْ الْمَعْدِنِ يَجْعَلُهُ فِي دَيْنِهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : tu as cinquante dinars et tu en dois trente. Tes moutons en valent trente. Sur combien donnes-tu pour ton or ?", choix: ["Vingt", "Cinquante", "Trente", "Rien"], bonne: 1, explication: "Les moutons couvrent toute la dette : « وَمِثْلُ الْمُعَشَّرَاتِ مَاشِيَةٌ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "329-330" },
+    alertes: [
+      "Le « ص » de Mawāhib ne porte pas « أَوْ مَعْدِنٌ » ; ce mot vient d'al-Dardīr et des autres témoins.",
+      "Texte : Mawāhib (569/880) et ʿUlaysh (21614/596) portent « خِدْمَةِ الْمُدِيرِ » ; lire « خِدْمَةِ الْمُدَبَّرِ », comme al-ʿAdawī (n° 1715).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 483–484 (Shamela 21604, pages 482–483) ; témoins : al-Kharashī et al-ʿAdawī (91/557–558) ; al-Mawwāq (21611/914) ; ʿUlaysh (21614/594)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-29",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 29,
+    titre: "Ou la valeur de certains droits sur un esclave (droit ancien)",
+    titre_ar: "أَوْ قِيمَةُ كِتَابَةٍ أَوْ رَقَبَةُ مُدَبَّرٍ أَوْ خِدْمَةُ مُعْتَقٍ لِأَجَلٍ أَوْ مُخْدَمٍ أَوْ رَقَبَتِهِ لِمَنْ مَرْجِعُهَا لَهُ",
+    objectif: "Comprendre un passage de droit ancien sur les biens qui couvrent une dette.",
+    matn: "أَوْ قِيمَةُ كِتَابَةٍ أَوْ رَقَبَةُ مُدَبَّرٍ أَوْ خِدْمَةُ مُعْتَقٍ لِأَجَلٍ أَوْ مُخْدَمٍ أَوْ رَقَبَتِهِ لِمَنْ مَرْجِعُهَا لَهُ",
+    regle_pratique: "Règle de droit ancien, sans application aujourd'hui. Le maître endetté mettait en face de sa dette la valeur des droits qu'il gardait sur un esclave en voie d'être libre, puis donnait la zakât sur l'argent ainsi libéré.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Ce passage parle d'un monde disparu. Il aide pourtant à saisir une idée : un droit qui a un prix peut couvrir une dette, même s'il n'est pas de l'argent. Khalīl cite cinq cas. L'esclave qui rachetait sa liberté par versements : on comptait la valeur des versements encore attendus. Celui qui serait libre à la mort du maître : on comptait sa valeur entière. Celui qui serait libre à une date fixée : seulement son travail jusqu'à cette date. Celui qu'un autre vous avait prêté pour un temps : la valeur de ce travail. Enfin, celui qui devait vous revenir après avoir servi quelqu'un d'autre : sa valeur, compte tenu de cette attente.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim", avis: "Pour l'esclave qui se rachète, on compte la valeur des versements.", statut: "mashhur" },
+      { auteur: "Ashhab", avis: "On compte sa valeur dans son état d'esclave qui se rachète.", statut: "qawl" },
+      { auteur: "Aṣbagh", avis: "On compte sa valeur comme s'il n'y avait aucun contrat.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « (أَوْ مَعْدِنٌ أَوْ قِيمَةُ كِتَابَةٍ أَوْ) قِيمَةُ (رَقَبَةِ مُدَبَّرٍ) عَلَى أَنَّهُ قِنٌّ لَا تَدْبِيرَ فِيهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite Ibn Yūnus : si l'esclave ne pouvait plus payer et valait plus que ses versements, le maître donnait la zakât sur une part de son argent égale à ce surplus."
+    ],
+    divergences: [
+      "Pour l'esclave libre à la mort du maître, si cette promesse était plus ancienne que la dette, Ashhab ne comptait que son travail ; l'avis répandu compte sa valeur entière (al-Dasūqī).",
+      "Pour le travail prêté à vie : Ibn al-Mawwāz le comptait, al-Lakhmī non, car on ne pouvait pas le vendre (al-Dasūqī)."
+    ],
+    exemple: "Exemple d'al-Dasūqī : un homme a quarante dinars et en doit quarante. Les versements attendus valent vingt dinars. Ils couvrent vingt dinars de la dette. Les vingt autres se retirent de son argent. Il lui reste vingt dinars, sur lesquels il donne la zakât.",
+    erreurs_frequentes: [
+      "Croire que cette règle a une application aujourd'hui.",
+      "Confondre l'argent des versements avec leur valeur du moment."
+    ],
+    termes: [
+      { ar: "كِتَابَة", translit: "kitâba", def: "Contrat par lequel un esclave rachetait sa liberté en plusieurs versements ; droit classique." },
+      { ar: "مُدَبَّر", translit: "moudabbar", def: "Esclave que son maître avait déclaré libre à sa mort." }
+    ],
+    quiz: [
+      { q: "Quelle idée générale se cache dans ce passage ancien ?", choix: ["Toute dette s'efface", "Le travail n'a pas de prix", "On ne compte que l'or", "Un droit qui a un prix peut couvrir une dette"], bonne: 3, explication: "« يَجْعَلُ قِيمَةَ كِتَابَةِ مُكَاتَبِهِ فِيمَا عَلَيْهِ مِنْ الدَّيْنِ » (al-Kharashī)." },
+      { q: "Selon l'avis répandu, que comptait-on pour l'esclave qui se rachetait ?", choix: ["Rien", "La valeur des versements attendus", "Son salaire", "Sa valeur sans contrat"], bonne: 1, explication: "« هُوَ قَوْلُ ابْنِ الْقَاسِمِ وَهُوَ الْمَشْهُورُ » (al-Dasūqī)." },
+      { q: "Pour celui qui serait libre à une date fixée, que comptait-on ?", choix: ["La valeur de son travail jusqu'à cette date", "Sa valeur entière", "La moitié de sa valeur", "Une année de nourriture"], bonne: 0, explication: "« فَإِنَّهُ يَجْعَلُ قِيمَةَ خِدْمَتِهِ إلَى ذَلِكَ الْأَجَلِ » (al-Kharashī)." },
+      { q: "Mise en situation : dans l'exemple d'al-Dasūqī, si les versements ne valaient que dix dinars, que donnait l'homme ?", choix: ["La zakât sur quarante", "La zakât sur trente", "Rien", "La zakât sur dix"], bonne: 2, explication: "Dix dinars restent libres, moins que le minimum : « فَلَوْ كَانَتْ قِيمَةُ الْكِتَابَةِ عَشَرَةً فَلَا زَكَاةَ عَلَيْهِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "330" },
+    alertes: [
+      "Fiche de droit ancien, gardée pour suivre le texte de Khalīl en entier.",
+      "Le « ص » de Mawāhib ne porte que « أَوْ قِيمَةُ كِتَابَةٍ » ; la suite est lue dans al-Dardīr et les autres témoins.",
+      "Texte : ʿUlaysh (21614/595) porte « عَلَى أَنَّهُ مَنْ كَانَ تَدْبِيرُهُ » ; lire « عَلَى أَنَّهُ قِنٌّ », « comme un simple esclave », d'après al-Dardīr (n° 1716).",
+      "Texte : al-Dardīr et al-Kharashī portent « مُخْدِمٍ » ; ʿUlaysh épelle le mot avec un fatḥa, « مُخْدَمٍ », et le titre le suit (n° 1717).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 483–484 (Shamela 21604, pages 482–483) ; témoins : al-Kharashī et al-ʿAdawī (91/557–558) ; al-Mawwāq (21611/914–915) ; ʿUlaysh (21614/594–595)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-29b",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 29,
+    titre: "Ou une somme que l'on nous doit, si l'on espère être payé",
+    titre_ar: "أَوْ عَدَدُ دَيْنٍ حَلَّ أَوْ قِيمَةُ مَرْجُوٍّ",
+    objectif: "Savoir compter l'argent que l'on te doit en face de celui que tu dois.",
+    matn: "أَوْ عَدَدُ دَيْنٍ حَلَّ أَوْ قِيمَةُ مَرْجُوٍّ",
+    regle_pratique: "On te doit de l'argent, et tu espères vraiment être payé. Mets cette somme en face de tes propres dettes. Si elle est déjà exigible, compte-la en entier ; si elle est à payer plus tard, compte sa valeur d'aujourd'hui.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Tu dois cent dinars à Karim, et Samir t'en doit cent. En somme, Samir paiera Karim. L'or que tu as chez toi reste donc libre, et tu donnes la zakât dessus. C'est la réponse de Mālik. Deux questions se posent alors. Samir paiera-t-il ? S'il est solvable et de bonne foi, ou si la justice peut l'y obliger, on compte sur lui. Sinon, voir la fiche 29d. Quand paiera-t-il ? Une somme exigible aujourd'hui vaut son montant. Une somme promise pour dans un an vaut un peu moins, car personne ne te l'achèterait au prix plein. Tes propres dettes à terme, elles, se comptent toujours en entier (fiche 24c).",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana", avis: "Cent dinars en main, cent dinars dus, et cent dinars que l'on vous doit : on donne sur les cent dinars en main, si l'on espère être payé.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "La somme exigible se compte en entier, la somme à terme à sa valeur ; il juge cela conforme à l'avis d'Ibn al-Qāsim.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « (عَدَدُ دَيْنٍ حَلَّ) وَرُجِيَ (أَوْ قِيمَةُ) دَيْنٍ مُؤَجَّلٍ (مَرْجُوٍّ) » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite al-Lakhmī : si celui qui te doit ne peut payer que la moitié, tu ne comptes que cette moitié.",
+      "Pour de la nourriture payée d'avance et pas encore livrée, il rapporte deux avis : compter sa valeur, ou le prix que l'on a payé."
+    ],
+    divergences: [],
+    exemple: "Rachid a quarante dinars et en doit vingt. Un ami solvable lui en doit vingt aussi, mais dans un an. Aujourd'hui, cette promesse vaut quinze dinars. Elle couvre quinze dinars de la dette. Les cinq autres se retirent de son or : il donne la zakât sur trente-cinq dinars.",
+    erreurs_frequentes: [
+      "Oublier ce que l'on nous doit quand on fait le compte de ses dettes.",
+      "Compter en entier une somme qui ne sera payée que bien plus tard.",
+      "Confondre avec la zakât sur la créance elle-même, qui a ses propres règles."
+    ],
+    termes: [
+      { ar: "دَيْن", translit: "dayn", def: "Dette : ce que l'on doit à quelqu'un." },
+      { ar: "قِيمَة", translit: "qîma", def: "Valeur d'une chose, payée en argent." }
+    ],
+    quiz: [
+      { q: "On te doit dix dinars, exigibles aujourd'hui, et ton débiteur est solvable. Pour combien les comptes-tu ?", choix: ["Rien", "Dix", "Cinq", "Leur valeur dans un an"], bonne: 1, explication: "« فَالْحَالُّ يَحْسُبُ عَدَدَهُ وَالْمُؤَجَّلُ قِيمَتَهُ » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "Pourquoi une somme à terme se compte-t-elle à sa valeur ?", choix: ["Elle rapporte un intérêt", "Le débiteur est pauvre", "Le juge le fixe", "En cas de faillite, elle serait vendue avant son terme"], bonne: 3, explication: "« لِأَنَّهُ لَوْ مَاتَ أَوْ فَلَّسَ لَبِيعَ الْمُؤَجَّلُ لِغُرَمَائِهِ » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "Quel débiteur permet de compter sur la somme ?", choix: ["Un débiteur en fuite", "Un débiteur ruiné", "Un débiteur solvable et de bonne foi", "Tout débiteur"], bonne: 2, explication: "« بِأَنْ كَانَ عَلَى مَلِيءٍ حَسَنِ الْمُعَامَلَةِ » (ʿUlaysh)." },
+      { q: "Mise en situation : tu as cent dinars, tu en dois cent, et un client sûr t'en doit cent, exigibles aujourd'hui. Que donnes-tu sur l'or que tu as en main ?", choix: ["La zakât sur cent", "Rien", "La zakât sur cinquante", "La zakât sur deux cents"], bonne: 0, explication: "« فَلْيُزَكِّ الْمِائَةَ الَّتِي فِي يَدَيْهِ » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "330-331" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib ; les deux remarques d'al-Ḥaṭṭāb viennent de son commentaire du segment précédent.",
+      "Texte : Mawāhib (569/880) porte « وَإِنْ جَعَلَ مَنَابَهُ فِي حِصَاصِهِ » ; lire sans doute « جُهِلَ », « si l'on ignore sa part », car la phrase finit par « لِجَهْلِهِ ». Lecture proposée d'après le sens, sans autre témoin (n° 1718).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 484 (Shamela 21604, page 483) ; témoins : al-Kharashī (91/558) ; al-Mawwāq (21611/915) ; ʿUlaysh (21614/595)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-29c",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 29,
+    titre: "Ou un objet que l'on possède depuis une année et que l'on vendrait en cas de faillite",
+    titre_ar: "أَوْ عَرْضٌ حَلَّ حَوْلُهُ إنْ بِيعَ وَقُوِّمَ وَقْتَ الْوُجُوبِ عَلَى مُفْلِسٍ",
+    objectif: "Savoir quels objets couvrent une dette, et à quel prix.",
+    matn: "أَوْ عَرْضٌ حَلَّ حَوْلُهُ إنْ بِيعَ وَقُوِّمَ وَقْتَ الْوُجُوبِ عَلَى مُفْلِسٍ",
+    regle_pratique: "Un objet couvre ta dette à deux conditions : tu le possèdes depuis une année, et on le vendrait pour payer tes créanciers si tu faisais faillite. Compte le prix qu'il vaut le jour où ton année de zakât se termine.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Fais le tour de ta maison en te posant une question : si je ne pouvais plus payer mes dettes, que vendrait-on ? Les beaux habits du vendredi, oui, s'ils ont du prix. Les livres, oui. Les vêtements de tous les jours, non : on ne laisse pas un homme sans rien sur le dos. La maison où l'on vit, non plus, si elle n'est pas plus grande que le nécessaire. Tout ce qui se vendrait couvre ta dette, même si tu n'as aucune intention de le vendre. Reste la durée. Selon Ibn al-Qāsim, l'objet doit être à toi depuis une année. Un cadeau reçu la semaine dernière ne prouve pas que tu étais à l'aise toute l'année.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim", avis: "L'objet doit être possédé depuis une année.", statut: "mashhur" },
+      { auteur: "Ashhab", avis: "Cette durée n'est pas une condition.", statut: "qawl" },
+      { auteur: "Al-Mudawwana, Ibn al-Qāsim", avis: "La dette se met en face de tout ce que l'autorité vendrait : serviteur, bague, selle, armes.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « إنْ كَانَ مِمَّا يُبَاعُ عَلَى الْمُفْلِسِ كَثِيَابِ جُمُعَةٍ وَكُتُبِ فِقْهٍ لَا ثِيَابِ جَسَدِهِ وَدَارِ سُكْنَاهُ الَّتِي لَا فَضْلَ فِيهَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "La condition d'une année vaut quand la dette elle-même a duré une année. Sinon, il suffit que l'objet soit à toi depuis aussi longtemps que la dette (al-Dasūqī, d'après Ibn ʿĀshir).",
+      "La Mudawwana, dans al-Mawwāq, dit que l'on vend la maison du failli, sans distinguer ; al-Dardīr excepte celle qui n'a rien de superflu."
+    ],
+    exemple: "Salma a trente dinars et en doit vingt depuis plus d'un an. Elle possède depuis des années une belle collection de livres, qui vaut vingt-cinq dinars. Elle n'a pas envie de la vendre. Mais ces livres couvrent toute la dette. Elle donne donc la zakât sur trente dinars : trois quarts de dinar.",
+    erreurs_frequentes: [
+      "Se dire endetté, sans zakât à donner, quand on possède de beaux biens inutilisés.",
+      "Compter ses vêtements courants ou la maison où l'on vit.",
+      "Prendre le prix d'achat au lieu du prix du jour."
+    ],
+    termes: [
+      { ar: "عَرْض", translit: "ʿard", def: "Marchandise ou objet : tout bien autre que l'or et l'argent." },
+      { ar: "مُفْلِس", translit: "mouflis", def: "Failli : celui dont les dettes dépassent les biens, et dont on vend les biens pour payer les créanciers." }
+    ],
+    quiz: [
+      { q: "Lequel de ces biens peut couvrir une dette ?", choix: ["Les vêtements de tous les jours", "La petite maison où l'on vit", "Des livres qui ont du prix", "La nourriture du jour"], bonne: 2, explication: "« كَثِيَابِ جُمُعَةٍ وَكُتُبِ فِقْهٍ » (al-Dardīr)." },
+      { q: "Quel prix retient-on ?", choix: ["Le prix d'achat", "Le prix à la fin de l'année de zakât", "Le prix le plus haut de l'année", "Le prix fixé par le créancier"], bonne: 1, explication: "« إنَّمَا يُنْظَرُ إلَى قِيمَتِهِ يَوْمَ حَلَّ الْحَوْلُ » (Ibn al-Qāsim, par al-Mawwāq)." },
+      { q: "Selon Ibn al-Qāsim, depuis quand dois-tu posséder l'objet ?", choix: ["Un jour", "Un mois", "Peu importe", "Une année"], bonne: 3, explication: "« إنَّمَا يَجْعَلُ الدَّيْنَ فِيمَا مَلَكَ حَوْلًا » (Ibn al-Qāsim, par al-Mawwāq)." },
+      { q: "Mise en situation : tu as vingt dinars et tu en dois douze depuis deux ans. Tu possèdes depuis trois ans une bague qui vaut quinze dinars. Que donnes-tu sur tes vingt dinars ?", choix: ["La zakât sur vingt", "Rien", "La zakât sur huit", "La zakât sur trois"], bonne: 0, explication: "La bague couvre la dette : « فَإِنْ كَانَ فِي ذَلِكَ وَفَاءُ دَيْنِهِ زَكَّى الْعِشْرِينَ النَّاضَّةَ » (al-Mudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "330-331" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb à cet endroit ; la fiche suit al-Dardīr. Les pages indiquées sont celles des segments voisins.",
+      "Le statut « mashhūr » est donné par al-Kharashī à propos de l'objet reçu en cadeau (fiche 29e), avec la même raison.",
+      "Texte : al-Dasūqī (21604/483) porte « وَقَالَ أَشْهَبُ بَعْدَ اشْتِرَاطِهِ » ; lire « بِعَدَمِ اشْتِرَاطِهِ », comme ʿUlaysh (n° 1719).",
+      "Texte : al-ʿAdawī (91/558) porte « وَثِيَابٍ جَمَعَتْهُ » ; lire « وَثِيَابِ جُمُعَتِهِ », « ses habits du vendredi », comme al-Mawwāq (n° 1720).",
+      "Les textes ne disent rien des biens d'aujourd'hui, comme une voiture ou un ordinateur : la question à se poser reste celle de la vente en cas de faillite.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 484 (Shamela 21604, page 483) ; témoins : al-Kharashī et al-ʿAdawī (91/558) ; al-Mawwāq (21611/915–916) ; ʿUlaysh (21614/595–596)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-29d",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 29,
+    titre: "Mais non un esclave en fuite (droit ancien), ni une dette que l'on n'espère plus",
+    titre_ar: "لَا آبِقٌ وَإِنْ رُجِيَ أَوْ دَيْنٌ لَمْ يُرْجَ",
+    objectif: "Reconnaître les biens trop incertains pour couvrir une dette.",
+    matn: "لَا آبِقٌ وَإِنْ رُجِيَ أَوْ دَيْنٌ لَمْ يُرْجَ",
+    regle_pratique: "Un bien perdu, ou une somme que tu n'espères plus récupérer, ne couvre pas ta dette. Fais comme si tu ne l'avais pas : retire ta dette de ton or et de ton argent.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Aucune zakât sur la part d'or et d'argent égale à la dette, si rien d'autre ne la couvre."
+    },
+    explication: "Un bien ne couvre une dette que si l'on peut en tirer de l'argent. Khalīl écarte deux cas. Le premier vient du droit ancien : l'esclave en fuite. Les commentateurs y ajoutent le chameau échappé. Même si l'on garde l'espoir de le retrouver, personne n'a le droit de vendre ce qu'il ne peut pas livrer. Il ne paiera donc aucun créancier. Le second te concerne : quelqu'un te doit de l'argent, mais il est ruiné, ou il refuse injustement de payer. Sur le papier, tu es riche. En fait, tu n'as rien. Al-Dardīr le dit en deux mots : c'est comme si cette somme n'existait pas.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim, al-Mudawwana", avis: "L'esclave en fuite ne se compte pas, car on ne peut pas le vendre.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "On l'estime, compte tenu du risque.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَا يَجْعَلُهُ فِي دَيْنِهِ لِأَنَّهُ كَالْعَدَمِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Yanis a vingt-quatre dinars et en doit dix. Un ancien associé lui en doit dix, mais il est ruiné. Yanis ne compte pas sur lui. Il retire ses dix dinars : il en reste quatorze. Il ne donne rien. Si l'associé avait été solvable, il aurait donné la zakât sur vingt-quatre dinars.",
+    erreurs_frequentes: [
+      "Donner la zakât comme si l'on était sûr d'être payé par un débiteur ruiné.",
+      "Déclarer une somme perdue alors que le débiteur est solvable."
+    ],
+    termes: [
+      { ar: "آبِق", translit: "âbiq", def: "Esclave en fuite." }
+    ],
+    quiz: [
+      { q: "Un homme ruiné te doit vingt dinars. Peux-tu les mettre en face de ta dette ?", choix: ["Oui, en entier", "Oui, pour moitié", "Oui, si tu as un écrit", "Non"], bonne: 3, explication: "« فَإِنْ كَانَ عَلَى مُعْدِمٍ فَهُوَ كَالْعَدَمِ » (al-Kharashī)." },
+      { q: "Pourquoi un animal échappé ne compte-t-il pas, même si l'on espère le retrouver ?", choix: ["Il ne vaut plus rien", "Il appartient à celui qui le trouve", "On n'a pas le droit de le vendre en cet état", "Il est trop vieux"], bonne: 2, explication: "« إذْ لَا يَجُوزُ بَيْعُهُ بِحَالٍ » (al-Dardīr)." },
+      { q: "Qui estimait malgré tout l'esclave en fuite, en tenant compte du risque ?", choix: ["Ashhab", "Ibn al-Qāsim", "Khalīl", "Al-Dardīr"], bonne: 0, explication: "« خِلَافًا لِأَشْهَبَ أَنَّهُ يُقَوَّمُ عَلَى غَرَرِهِ » (al-Mawwāq)." },
+      { q: "Mise en situation : tu as trente dinars et tu en dois quinze. On t'en doit quinze, mais ton débiteur est riche et refuse de payer, et tu n'as aucun moyen de l'y forcer. Tu n'as rien d'autre. Que donnes-tu ?", choix: ["La zakât sur trente", "Rien", "La zakât sur quinze", "La zakât sur quarante-cinq"], bonne: 1, explication: "Il reste quinze dinars, moins que le minimum : « لِعُسْرِ الْمَدِينِ أَوْ ظُلْمِهِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "330-331" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb à cet endroit ; la fiche suit al-Dardīr. Les pages indiquées sont celles des segments voisins.",
+      "Texte : al-Dardīr (21604/483) porte « ثُمَّ أَخْرَجَ مَالًا يُجْعَلُ », « un bien que l'on met » ; lire « مَا لَا يُجْعَلُ », « ce que l'on ne met pas », comme al-Kharashī (n° 1721).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 484 (Shamela 21604, page 483) ; témoins : al-Kharashī et al-ʿAdawī (91/558) ; al-Mawwāq (21611/916) ; ʿUlaysh (21614/596)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-05-29e",
+    kitab: "zak", bab: "01", fasl: "05", ordre: 29,
+    titre: "On vient de lui effacer sa dette, ou de lui offrir de quoi la couvrir : rien n'est dû avant une année",
+    titre_ar: "وَإِنْ وُهِبَ الدَّيْنُ أَوْ مَا يُجْعَلُ فِيهِ وَلَمْ يَحِلَّ حَوْلُهُ",
+    objectif: "Savoir quand reprend l'année de zakât après la fin d'une dette.",
+    matn: "وَإِنْ وُهِبَ الدَّيْنُ أَوْ مَا يُجْعَلُ فِيهِ وَلَمْ يَحِلَّ حَوْلُهُ",
+    regle_pratique: "Ta dette couvrait tout ton argent, et ton créancier vient de te l'effacer. Tu ne dois rien aujourd'hui. Compte une année à partir de ce cadeau. De même si l'on t'offre un objet qui suffit à couvrir ta dette.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû avant la fin d'une année."
+    },
+    explication: "Hier encore, tu avais cent dinars et tu en devais cent. Tu n'étais pas riche : chaque pièce était promise à un autre. Aujourd'hui, ton créancier te dit : « Garde tout, je te fais cadeau de ta dette. » Tes cent dinars deviennent vraiment les tiens, mais à partir d'aujourd'hui seulement. C'est comme si tu venais de les recevoir. L'année commence donc maintenant, même si les pièces dorment chez toi depuis longtemps. Et si, au lieu d'effacer la dette, on t'offre un objet qui la couvre ? Même réponse : cet objet n'est pas encore resté une année chez toi (fiche 29c). Ashhab, lui, faisait payer tout de suite dans ce second cas.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim", avis: "L'objet offert ne couvre la dette qu'après une année : pas de zakât maintenant.", statut: "mashhur" },
+      { auteur: "Ashhab", avis: "On donne la zakât dès maintenant.", statut: "qawl" },
+      { auteur: "Mālik, al-Mudawwana", avis: "La dette offerte : rien n'est dû, ni par celui qui l'efface ni par celui qui la devait, avant une année chez ce dernier.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَا بُدَّ مِنْ اسْتِقْبَالِ حَوْلٍ مِنْ يَوْمِ الْهِبَةِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Saḥnūn précise : cela vaut pour celui qui n'a rien d'autre. S'il avait de quoi couvrir la dette, il devait déjà la zakât, que la dette soit effacée ou non (al-Mawwāq)."
+    ],
+    exemple: "Le premier mars, Idris a trente dinars et doit trente dinars à son oncle. Il n'a rien d'autre. Ce jour-là, son oncle lui efface la dette. L'année de ses trente dinars se terminait le deux mars : il ne donne rien à cette date. Il compte une année lunaire à partir du premier mars.",
+    erreurs_frequentes: [
+      "Donner la zakât le jour où la dette est effacée, en croyant que l'année était déjà passée.",
+      "Oublier de noter la nouvelle date de départ."
+    ],
+    termes: [
+      { ar: "هِبَة", translit: "hiba", def: "Don : remettre une chose à quelqu'un sans contrepartie." }
+    ],
+    quiz: [
+      { q: "Ta dette couvrait tout ton or. On te l'efface aujourd'hui. Quand donneras-tu la zakât sur cet or ?", choix: ["Dans une année", "Aujourd'hui", "Jamais", "Dans un mois"], bonne: 0, explication: "« فَلَا بُدَّ مِنْ اسْتِقْبَالِ حَوْلٍ مِنْ يَوْمِ الْهِبَةِ » (al-Dardīr)." },
+      { q: "Pourquoi l'année recommence-t-elle ?", choix: ["Le créancier l'a demandé", "L'or a changé de forme", "La dette n'existait pas", "C'est comme si tu recevais cet or aujourd'hui"], bonne: 3, explication: "« لِأَنَّ هِبَةَ الدَّيْنِ مُنْشِئٌ لِمِلْكِ النِّصَابِ » (al-Dardīr)." },
+      { q: "On t'offre un objet qui vaut le montant de ta dette, un mois avant la fin de l'année. Que dit Ibn al-Qāsim ?", choix: ["Tu donnes aussitôt", "Tu ne donnes pas encore", "Tu donnes la moitié", "Tu dois vendre l'objet"], bonne: 1, explication: "« لَا يُزَكِّي حَتَّى يَكُونَ الْعَرْضُ عِنْدَهُ مِنْ أَوَّلِ الْحَوْلِ » (Ibn al-Qāsim, par al-Mawwāq)." },
+      { q: "Mise en situation : tu as cent dinars et tu en dois cent. Tu possèdes depuis des années un terrain qui vaut plus que cette dette. On te l'efface. Que dis-tu de la zakât de cette année ?", choix: ["Elle est annulée par le cadeau", "Elle commence aujourd'hui", "Elle était déjà due, car le terrain couvrait la dette", "Le créancier la paie"], bonne: 2, explication: "« فَإِنْ كَانَ لَهُ مَالٌ أَوْ عَرْضٌ سِوَاهُ فَعَلَيْهِ زَكَاتُهُ، وُهِبَ لَهُ أَمْ لَا » (Saḥnūn, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "330-331" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib, et sans commentaire d'al-Ḥaṭṭāb à cet endroit ; la fiche suit al-Dardīr. Les pages indiquées sont celles des segments voisins.",
+      "Les textes visent une dette qui effaçait toute la zakât. Ils ne traitent pas ici le cas d'une dette qui n'en effaçait qu'une partie.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 484 (Shamela 21604, page 483) ; témoins : al-Kharashī et al-ʿAdawī (91/558–559) ; al-Mawwāq (21611/916) ; ʿUlaysh (21614/596–597)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-290 */
 ]);
