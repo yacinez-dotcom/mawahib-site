@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.96
+/* Données — Glossaire, partie 3 — v2.97
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -260,7 +260,8 @@
    v2.93 : 3 termes de l’unité 304 (zak-01-07-22 à -29) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.94 : 2 termes de l’unité 305 (zak-01-07-30 à -33) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.95 : 2 termes de l’unité 306 (zak-01-07-34 à -38) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.96 : 4 termes de l’unité 307 (zak-01-07-39 à -41c) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.96 : 4 termes de l’unité 307 (zak-01-07-39 à -41c) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.97 : 2 termes de l’unité 308 (zak-01-07-42 à -43c) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1377,6 +1378,9 @@ App.data.ajouterTermes([
   { ar: "وَكِيل", translit: "wakîl", def: "Mandataire : celui que l'on charge d'agir à sa place, ici pour distribuer la zakât." },
   { ar: "عُشْر", translit: "ʿouchr", def: "Le dixième ; ici, la part d'une récolte due en zakât." },
   { ar: "جَرِين", translit: "jarîn", def: "Aire où l'on fait sécher les dattes." },
-  { ar: "تَرِكَة", translit: "tarika", def: "Ensemble des biens laissés par un mort." }
+  { ar: "تَرِكَة", translit: "tarika", def: "Ensemble des biens laissés par un mort." },
+  /* Unité 308 */
+  { ar: "إِمَامٌ عَدْلٌ", translit: "imâmoun ʿadl", def: "Autorité juste ; ici, celle qui prend la zakât due et la donne à ceux qui y ont droit." },
+  { ar: "جِنَايَة", translit: "jinâya", def: "Tort causé à quelqu'un, dont on doit réparation." }
 /* FIN-GLOSSAIRE */
 ]);

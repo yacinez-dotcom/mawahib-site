@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 11 — v1.2
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 11 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-07 (à qui l'on donne la zakât, et comment on la donne).
@@ -10,7 +10,10 @@
           al-Kharashī et al-ʿAdawī (91/577–579), al-Mawwāq (21611/952–955), ʿUlaysh (21614/618–620).
    v1.2 : unité 307 — zak-01-07-39 à -41c, la zakât ou le bien qui se perd, le retard, le mort (Mawāhib, t. 2,
           p. 362–364 ; al-Dardīr / al-Dasūqī, t. 1, p. 502–503) (2026-12-26) ; n° 1801, 1802 ; témoins : al-Kharashī et
-          al-ʿAdawī (91/579–580), al-Mawwāq (21611/955–958), ʿUlaysh (21614/620–621). */
+          al-ʿAdawī (91/579–580), al-Mawwāq (21611/955–958), ʿUlaysh (21614/620–621).
+   v1.3 : unité 308 — zak-01-07-42 à -43c, celui qui refuse, l'autorité juste, le voyageur, et la synthèse zak-01-07-syn
+          (Mawāhib, t. 2, p. 364 ; al-Dardīr / al-Dasūqī, t. 1, p. 503–504) (2026-12-26) ; témoins : al-Kharashī et al-ʿAdawī
+          (91/580–581), al-Mawwāq (21611/944, 958–959), ʿUlaysh (21614/621–623). Faṣl zak-01-07 terminé. */
 App.data.ajouterFiches([
   /* Unité 305 — zak-01-07-30 à -33 : l'intention, le lieu, l'envoi au loin, la zakât donnée trop tôt */
   {
@@ -216,6 +219,7 @@ App.data.ajouterFiches([
     alertes: [
       "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr, al-Dasūqī et les témoins.",
       "Les textes parlent du trésor public et des transports de leur temps. Ils ne disent rien des États, des associations ni des virements d'aujourd'hui.",
+      "Texte : al-Dardīr porte « وَاشْتَرَى مِثْلَهَا » ; le titre arabe suit ʿUlaysh, al-Kharashī et al-Mawwāq : « وَاشْتُرِيَ مِثْلُهَا » (n° 1767).",
       "Les textes ne disent pas qui paie les frais quand on envoie de l'argent : al-Dardīr limite cette règle aux récoltes et au bétail.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 501 (Shamela 21604, page 500) ; témoins : al-Kharashī et al-ʿAdawī (91/577) ; al-Mawwāq (21611/949) ; ʿUlaysh (21614/617–618)."
     ],
@@ -1014,6 +1018,7 @@ App.data.ajouterFiches([
     alertes: [
       "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr, al-Dasūqī et les témoins.",
       "Al-Mawwāq cite Ibn Rushd : ce passage de la Mudawwana est difficile, et l'on en a longuement débattu.",
+      "Texte : al-Dardīr et al-Mawwāq portent « مُحْصَنًا » ou « مُحَصَّنًا » ; le titre arabe suit ʿUlaysh et al-Kharashī : « مُحَصِّنًا », « pour la protéger » (n° 1771).",
       "Texte : al-Dardīr (21604/502) porte « بِأَنْ لَمْ يُدْخِلْهُ مُفَرِّطًا لَا مُحَصِّنًا » ; lire « وَلَا مُحَصِّنًا », comme chez ʿUlaysh (n° 1802).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 503 (Shamela 21604, page 502) ; témoins : al-Kharashī et al-ʿAdawī (91/580) ; al-Mawwāq (21611/957–958) ; ʿUlaysh (21614/621)."
     ],
@@ -1067,6 +1072,225 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 503 (Shamela 21604, page 502) ; témoins : al-Kharashī (91/580) ; al-Mawwāq (21611/958) ; ʿUlaysh (21614/621)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-307 */
+  /* Unité 308 — zak-01-07-42 à -43c et synthèse : celui qui refuse, l'autorité juste, le voyageur */
+  {
+    id: "zak-01-07-42",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 42,
+    titre: "On la prend de force à celui qui refuse, même en le combattant, et on le punit",
+    titre_ar: "وَكُرْهًا وَإِنْ بِقِتَالٍ وَأُدِّبَ",
+    objectif: "Savoir ce que devenait la zakât de celui qui refusait de la donner.",
+    matn: "وَكُرْهًا وَإِنْ بِقِتَالٍ وَأُدِّبَ",
+    regle_pratique: "Personne n'a le droit de garder la part des pauvres. Règle ancienne, liée aux gouvernants : l'autorité prenait la zakât de force à celui qui refusait de la donner, et le punissait. Cette tâche revenait à l'autorité, et à elle seule.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Prise de force par l'autorité, la zakât compte : l'intention de l'autorité suffit (al-Dardīr)."
+    },
+    explication: "Un homme riche dit : « Je sais que la zakât est obligatoire, et je ne la donnerai pas. » Que faisait-on ? L'autorité la lui prenait. Si un groupe armé s'y opposait, elle allait jusqu'à le combattre ; mais le but était de récupérer la zakât, non de tuer, précise al-Dasūqī. Al-Kharashī en donne la raison : c'est le droit des pauvres, et l'autorité doit y veiller. Cela ne regarde donc pas les particuliers. Un pauvre qui se servirait lui-même dans les biens du riche commettrait un vol, et la zakât du riche ne serait pas donnée, faute de نِيَّة (niyya), d'intention. On ne traitait pas non plus les gens en suspects. À celui qui avait montré une partie de ses biens, on ne faisait pas jurer qu'il ne cachait pas le reste : « Ceux qui font jurer les gens ont tort », disait Mālik.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Celui qui reconnaît l'obligation et refuse : on la lui prend de force. Si c'est un groupe qui résiste par les armes, on le combat jusqu'à la prendre.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Dasūqī)", avis: "Si l'on soupçonne quelqu'un de cacher une partie de ses biens, on le croit sans le faire jurer.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَأَجْزَأَتْ نِيَّةُ الْإِمَامِ عَلَى الصَّحِيحِ » (al-Dardīr) : quand l'autorité la prend de force, son intention suffit.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On prend la zakât de force à quelqu'un, puis il regrette son refus. Doit-il la donner de nouveau, puisqu'il n'avait pas l'intention ? Les savants divergent (Zarrūq).",
+      "On croit celui qui dit que son année n'est pas finie. Pour celui qui affirme avoir des dettes, on vérifie (Ibn ʿArafa)."
+    ],
+    divergences: [
+      "Punir celui que l'on a déjà combattu ? Al-Dasūqī : le combat tient lieu de punition."
+    ],
+    exemple: "Autrefois, dans une province, un grand propriétaire refuse de donner la zakât de ses troupeaux. Le gouverneur, connu pour être juste, envoie ses agents. Ils prennent les bêtes dues, pas une de plus, et les remettent aux pauvres. Le propriétaire est sanctionné, mais sa zakât est faite.",
+    erreurs_frequentes: [
+      "Croire qu'un particulier peut se faire justice et prendre la zakât d'un autre.",
+      "Accuser quelqu'un de ne pas donner sa zakât sur un simple soupçon."
+    ],
+    termes: [
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." },
+      { ar: "تَعْزِير", translit: "taʿzîr", def: "Sanction dissuasive laissée à l'appréciation du juge, distincte de la peine légale." }
+    ],
+    quiz: [
+      { q: "L'autorité prend la zakât de force à celui qui refuse. Compte-t-elle ?", choix: ["Non, elle doit être donnée deux fois", "Oui, mais pour la moitié", "Oui, l'intention de l'autorité suffit", "Non, il faut l'accord du propriétaire"], bonne: 2, explication: "« وَأَجْزَأَتْ نِيَّةُ الْإِمَامِ عَلَى الصَّحِيحِ » (al-Dardīr)." },
+      { q: "Un pauvre prend lui-même, en cachette, la somme que le riche devait. Est-ce la zakât du riche ?", choix: ["Non, il manque l'intention", "Oui, la somme est exacte", "Oui, si le riche ne dit rien", "Oui, puisqu'il est pauvre"], bonne: 0, explication: "« بِخِلَافِ مَا لَوْ سَرَقَ الْمُسْتَحِقُّ بِقَدْرِهَا فَلَا يَكْفِي لِعَدَمِ النِّيَّةِ » (al-Dardīr)." },
+      { q: "Pourquoi l'autorité s'en chargeait-elle, selon al-Kharashī ?", choix: ["Pour compter la population", "Pour montrer sa force", "Parce que c'est le droit des pauvres", "Pour enrichir le trésor"], bonne: 2, explication: "« لِأَنَّهُ مِنْ حَقِّ الْفُقَرَاءِ » (al-Kharashī)." },
+      { q: "Mise en situation : Walid est persuadé que son cousin ne donne pas sa zakât. Que peut-il faire ?", choix: ["Le punir lui-même", "Lui faire jurer devant la famille", "Prendre l'argent dans son bureau", "Lui rappeler son devoir, sans rien prendre"], bonne: 3, explication: "« يُصَدَّقُ وَلَا يَحْلِفُ » (Mālik, par al-Dasūqī) ; et ce qui est pris sans l'intention du propriétaire ne compte pas (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "364" },
+    alertes: [
+      "Les textes parlent des gouvernants de leur temps, qui recueillaient la zakât. Ils ne disent rien des États ni des lois d'aujourd'hui.",
+      "Al-Dasūqī précise que l'autorité ne cherche pas à tuer : « وَلَا يَقْصِدُ قَتْلَهُ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 503 (Shamela 21604, page 502) ; témoins : al-Kharashī et al-ʿAdawī (91/580) ; al-Mawwāq (21611/958) ; ʿUlaysh (21614/621–622)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-43",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 43,
+    titre: "On la remet à l'autorité juste, même celle de l'or et de l'argent",
+    titre_ar: "وَدُفِعَتْ لِلْإِمَامِ الْعَدْلِ وَإِنْ عَيْنًا",
+    objectif: "Savoir à qui remettre sa zakât quand une autorité juste la recueille.",
+    matn: "وَدُفِعَتْ لِلْإِمَامِ الْعَدْلِ وَإِنْ عَيْنًا",
+    regle_pratique: "Règle ancienne, liée aux gouvernants. Quand une autorité juste recueille la zakât et la distribue bien, on doit la lui remettre, même celle de l'or et de l'argent. Si elle n'est pas juste, ou si l'on en doute, on ne la lui remet pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Une récolte et un troupeau se voient de loin. L'or et l'argent, non : chacun est seul à savoir ce qu'il possède. On pourrait donc croire que leur zakât est une affaire privée. Khalīl répond que non : devant un إِمَامٌ عَدْلٌ (imâmoun ʿadl), une autorité juste, on remet tout. Mais de quelle justice parle-t-on ? De celle qui compte ici : prendre ce qui est dû, et le donner à ceux qui y ont droit. ʿUlaysh met en garde contre l'abus de cette règle : on ne dit pas aux gens de remettre leur zakât à une autorité dont on sait qu'elle n'est pas juste, ou dont on doute. Dans ce cas, chacun la distribue, ou charge quelqu'un de le faire (fiche 21).",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Quand l'autorité est juste, personne n'a le droit de distribuer lui-même sa zakât, celle de l'argent comprise.", statut: "non_precise" },
+      { auteur: "Mālik et Ibn al-Qāsim (par al-Mawwāq)", avis: "L'autorité juste réclame la zakât. Celui qui répond « je l'ai déjà donnée » n'est pas cru.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "On le croit, si c'est un homme droit.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : on la remet à l'autorité juste dans la façon de la prendre et de la distribuer ; « فَإِنْ طَلَبَهَا الْعَدْلُ فَادَّعَى إخْرَاجَهَا لَمْ يُصَدَّقْ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Des rebelles s'emparent d'un pays et prennent la zakât des habitants : ceux-ci sont quittes (al-Mudawwana, par Ibn ʿArafa)."
+    ],
+    divergences: [
+      "Une autorité juste pour la zakât, mais injuste dans le reste : al-Dardīr laisse entendre qu'on doit la lui remettre. Al-Dasūqī corrige, d'après al-Ḥaṭṭāb et le Tawḍīḥ : c'est déconseillé."
+    ],
+    exemple: "Autrefois, dans une ville, le gouverneur fait ramasser la zakât et la partage devant tous. Un marchand lui remet celle de ses dinars, que personne ne connaissait. Dans la ville voisine, le gouverneur garde tout. Un autre marchand donne donc lui-même la sienne à des familles pauvres.",
+    erreurs_frequentes: [
+      "Appliquer cette règle à n'importe quel pouvoir, sans se demander s'il est juste.",
+      "Penser que la zakât de l'argent échappait à cette règle parce qu'elle est discrète."
+    ],
+    termes: [
+      { ar: "إِمَامٌ عَدْلٌ", translit: "imâmoun ʿadl", def: "Autorité juste ; ici, celle qui prend la zakât due et la donne à ceux qui y ont droit." },
+      { ar: "جَائِر", translit: "jâ'ir", def: "Injuste ; ici, un gouvernant qui détourne la zakât ou en prend trop." }
+    ],
+    quiz: [
+      { q: "Autrefois, une autorité juste recueillait la zakât. Devait-on lui remettre aussi celle de l'or et de l'argent ?", choix: ["Non, seulement les récoltes", "Oui", "Non, seulement le bétail", "Oui, mais la moitié"], bonne: 1, explication: "« لَمْ يَسَعْ أَحَدًا أَنْ يُفَرِّقَ زَكَاةَ مَالِهِ النَّاضِّ وَلَا غَيْرَهُ » (Mālik, par al-Mawwāq)." },
+      { q: "On doute que l'autorité soit juste. Que dit ʿUlaysh ?", choix: ["On ne dit pas aux gens de lui remettre leur zakât", "On attend un an", "On la lui remet quand même", "On lui en remet la moitié"], bonne: 0, explication: "« حَيْثُ عُلِمَ عَدَمُ عَدَالَةِ طَالِبِهَا أَوْ شَكَّ فِيهَا » (ʿUlaysh)." },
+      { q: "En quoi l'autorité doit-elle être juste, selon al-Kharashī ?", choix: ["Dans ses voyages", "Dans le choix de ses vêtements", "Dans la façon de prendre et de distribuer la zakât", "Dans la construction des routes"], bonne: 2, explication: "« يَلْزَمُهُ إذَا كَانَ الْإِمَامُ عَدْلًا فِي أَخْذِهَا وَصَرْفِهَا أَنْ يَدْفَعَهَا لَهُ » (al-Kharashī)." },
+      { q: "Mise en situation : autrefois, un gouverneur juste réclame la zakât à Ismaël, qui répond l'avoir déjà donnée. Que dit Mālik ?", choix: ["On lui rend de l'argent", "On ne le croit pas", "On le croit toujours", "On lui accorde un an"], bonne: 1, explication: "« فَإِنْ طَلَبَهَا الْعَدْلُ فَادَّعَى إخْرَاجَهَا لَمْ يُصَدَّقْ » (al-Dardīr) ; Ashhab, lui, croit l'homme droit." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "364" },
+    alertes: [
+      "Les textes parlent des gouvernants de leur temps, qui recueillaient la zakât. Ils ne disent rien des États ni des lois d'aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 503–504 (Shamela 21604, pages 502–503) ; témoins : al-Kharashī et al-ʿAdawī (91/580) ; al-Mawwāq (21611/944, 958) ; ʿUlaysh (21614/622)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-43b",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 43,
+    titre: "Un esclave se fait passer pour un homme libre et la reçoit (droit ancien)",
+    titre_ar: "وَإِنْ غَرَّ عَبْدٌ بِحُرِّيَّةٍ فَجِنَايَةٌ عَلَى الْأَرْجَحِ",
+    objectif: "Comprendre une règle ancienne sur la tromperie.",
+    matn: "وَإِنْ غَرَّ عَبْدٌ بِحُرِّيَّةٍ فَجِنَايَةٌ عَلَى الْأَرْجَحِ",
+    regle_pratique: "Droit ancien. Un esclave se faisait passer pour un homme libre et recevait la zakât. On la lui reprenait. S'il l'avait dépensée, c'était une faute dont son maître devait répondre pour lui : il payait la somme, ou cédait l'esclave.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "La zakât donnée ainsi ne comptait pas pour celui qui l'avait remise lui-même (voir la fiche 35)."
+    },
+    explication: "Cette règle relève du droit ancien. On la lit pour comprendre le texte de Khalīl. L'esclave n'avait pas droit à la zakât comme pauvre, car son maître devait le faire vivre (fiche 02b). Supposons qu'il dise : « Je suis libre », et qu'on lui donne. Deux questions se posaient. Peut-on reprendre l'argent ? Oui, s'il est encore là. Et s'il est dépensé ? Les savants hésitaient. Pour les uns, c'est une dette personnelle, qu'il paierait s'il devenait libre un jour : après tout, on lui a donné de plein gré. Ibn Yūnus répond que ce don n'était pas libre, puisqu'il reposait sur un mensonge. Il y voit donc une جِنَايَة (jinâya), un tort à réparer tout de suite. Khalīl le suit.",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "C'est un tort à réparer sur-le-champ, car on ne lui a donné que parce qu'il s'est dit libre.", statut: "rajih" },
+      { auteur: "Autre avis (par al-Dardīr)", avis: "C'est une dette personnelle : on la lui réclame s'il est libéré un jour.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَيُخَيَّرُ سَيِّدُهُ بَيْنَ فِدَائِهِ وَإِسْلَامِهِ » (al-Dardīr) : son maître choisit entre payer et le céder.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Dasūqī discute un détail : « al-arjaḥ », chez Khalīl, annonce un choix d'Ibn Yūnus entre des avis existants. Son texte montre que c'est bien le cas ici."
+    ],
+    exemple: "Autrefois, un homme se présente comme libre et reçoit dix dirhams de zakât. On découvre le soir qu'il est esclave. Il lui en reste six : on les reprend. Pour les quatre autres, son maître paie.",
+    erreurs_frequentes: [
+      "Croire que cette règle s'applique à quelqu'un aujourd'hui.",
+      "Oublier l'idée qu'elle contient : un don obtenu par mensonge n'est pas un vrai don."
+    ],
+    termes: [
+      { ar: "جِنَايَة", translit: "jinâya", def: "Tort causé à quelqu'un, dont on doit réparation." },
+      { ar: "مُسْتَحِقّ", translit: "moustahiqq", def: "Ici, celui qui a droit à la zakât." }
+    ],
+    quiz: [
+      { q: "Droit ancien : la zakât obtenue par ce mensonge était encore là. Que faisait-on ?", choix: ["On la reprenait", "On la lui laissait", "On la partageait en deux", "On la donnait à son maître"], bonne: 0, explication: "« أُخِذَتْ أَوْ مَا بَقِيَ مِنْهَا » (al-Kharashī)." },
+      { q: "Pourquoi Ibn Yūnus refuse-t-il d'y voir un don fait de plein gré ?", choix: ["La somme était trop grande", "Le don avait lieu la nuit", "Il n'y avait pas de témoin", "On a donné seulement parce qu'il s'est dit libre"], bonne: 3, explication: "« لِأَنَّهُ لَمْ يَتَطَوَّعْ لَهُ إلَّا لَمَّا أَعْلَمَهُ أَنَّهُ حُرٌّ وَغَرَّهُ » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "Quel était l'autre avis ?", choix: ["Une peine de prison", "Une dette, réclamée s'il devenait libre un jour", "Rien à payer, jamais", "Le double à payer"], bonne: 1, explication: "« وَقِيلَ بِذِمَّتِهِ يَتْبَعُ بِهَا إنْ عَتَقَ يَوْمًا مَا » (al-Dardīr)." },
+      { q: "Mise en situation : autrefois, il avait reçu vingt dirhams et il en restait quinze. Combien le maître devait-il régler, s'il choisissait de payer ?", choix: ["Cinq dirhams", "Vingt dirhams", "Quinze dirhams", "Quarante dirhams"], bonne: 0, explication: "« أُخِذَتْ أَوْ مَا بَقِيَ مِنْهَا » (al-Kharashī) : on reprend quinze ; 20 − 15 = 5." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "364" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr, al-Dasūqī et les témoins.",
+      "Texte : al-Dardīr porte « وَإِنْ غُرَّ عَبْدٌ », « si un esclave est trompé » ; lire « غَرَّ », « trompe » (n° 1762).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 503–504 (Shamela 21604, pages 502–503) ; témoins : al-Kharashī (91/580–581) ; al-Mawwāq (21611/958) ; ʿUlaysh (21614/622–623)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-43c",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 43,
+    titre: "Le voyageur donne pour ce qu'il a avec lui et pour ce qu'il a laissé, à deux conditions",
+    titre_ar: "وَزَكَّى مُسَافِرٌ مَا مَعَهُ وَمَا غَابَ إنْ لَمْ يَكُنْ مُخْرِجٌ وَلَا ضَرُورَةَ",
+    objectif: "Savoir payer sa zakât quand on est loin de chez soi.",
+    matn: "وَزَكَّى مُسَافِرٌ مَا مَعَهُ وَمَا غَابَ إنْ لَمْ يَكُنْ مُخْرِجٌ وَلَا ضَرُورَةَ",
+    regle_pratique: "Ton année se termine pendant un voyage : donne la zakât de ce que tu as avec toi, et aussi de ce que tu as laissé chez toi. Pour ce que tu as laissé, attends ton retour si quelqu'un s'en charge là-bas, ou si tu as besoin de cet argent pour ton voyage.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Ta fortune est coupée en deux : une partie dans ta valise, une partie chez toi. On fait l'addition : si le tout atteint le minimum, la zakât est due, même si ta valise seule n'y suffit pas. Pour l'argent que tu portes, tous sont d'accord : tu donnes là où tu es. Pour le reste, Mālik a eu deux avis. Le premier, que suit Khalīl : on regarde où se trouve le propriétaire, et tu donnes aussi sur place. Le second : on regarde où se trouve l'argent, et tu attends ton retour. Deux cas te permettent d'attendre. Si un وَكِيل (wakîl), un mandataire, s'en occupe chez toi, ne paie pas deux fois. Et si cet argent te manquerait pour vivre ou pour rentrer, garde-le.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Il donne pour ce qu'il a avec lui et pour ce qu'il a laissé, sauf s'il craint d'être dans le besoin et ne trouve personne pour lui prêter.", statut: "non_precise" },
+      { auteur: "Mālik, autre avis (par al-Dasūqī)", avis: "Il attend son retour, car c'est l'endroit où se trouve l'argent qui compte.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Ce second avis est plus clair, car les pauvres du lieu où est l'argent y ont plus de droit.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : il donne pour les deux, « إذَا كَانَ الْجَمِيعُ نِصَابًا فَأَكْثَرَ » (al-Dardīr) : si le total atteint le minimum.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "En cas de besoin, qu'est-ce qui attend ? Al-Kharashī : toute la zakât. Al-Dasūqī : seulement celle de l'argent resté au pays ; on donne quand même pour ce que l'on porte.",
+      "Celui qui n'est pas en voyage, mais possède de l'argent ailleurs, donne pour tout, sans attendre (al-Dasūqī)."
+    ],
+    exemple: "Mehdi est à l'étranger pour deux mois. Son année se termine. Il a 1 000 euros sur lui et 5 000 euros dans un coffre, chez lui ; le total dépasse le minimum. Personne ne s'en occupe à sa place, et il a de quoi vivre. Il donne donc sur place la zakât de 6 000 euros : 150 euros. S'il avait eu besoin de cet argent pour rentrer, il aurait donné 25 euros pour ce qu'il porte, et le reste à son retour.",
+    erreurs_frequentes: [
+      "Oublier l'argent resté chez soi parce qu'on ne l'a pas sous les yeux.",
+      "Donner deux fois, parce qu'un proche s'en est déjà chargé.",
+      "Compter séparément les deux sommes et conclure qu'aucune n'atteint le minimum."
+    ],
+    termes: [
+      { ar: "وَكِيل", translit: "wakîl", def: "Mandataire : celui que l'on charge d'agir à sa place, ici pour distribuer la zakât." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." },
+      { ar: "سَفَر", translit: "safar", def: "Voyage." }
+    ],
+    quiz: [
+      { q: "Tu es en voyage à la fin de ton année. Pour quel argent donnes-tu la zakât ?", choix: ["Seulement celui que tu portes", "Aucun, un voyageur ne doit rien", "Celui que tu portes et celui que tu as laissé", "Seulement celui que tu as laissé"], bonne: 2, explication: "« عَلَى مَنْ كَانَ فِي سَفَرٍ أَنْ يُزَكِّيَ مَا مَعَهُ وَلَا يُؤَخِّرْهُ إلَى بَلَدِهِ » (al-Lakhmī, par al-Mawwāq) ; pour ce qui est resté : la règle de Khalīl." },
+      { q: "Chez toi, un mandataire donne la zakât de ton argent. Que fais-tu pour cette partie ?", choix: ["Tu lui interdis de le faire", "Tu la donnes aussi", "Tu donnes la moitié", "Rien, sinon tu paierais deux fois"], bonne: 3, explication: "« لِئَلَّا يُزَكِّيَ مَرَّتَيْنِ » (al-Kharashī)." },
+      { q: "Tu as besoin de ton argent pour rentrer. Que dit al-Dasūqī ?", choix: ["Tu dois arrêter ton voyage", "Tu donnes pour ce que tu portes, le reste attend ton retour", "Tu ne dois plus rien", "Tu donnes tout, quoi qu'il arrive"], bonne: 1, explication: "« فَإِنَّهُ يُخْرِجُ عَمَّا مَعَهُ وَلَا يُخْرِجُ عَمَّا غَابَ عَنْهُ » (al-Dasūqī)." },
+      { q: "Mise en situation : Sonia part six mois, et son année se terminera pendant ce temps. Que lui conseille al-Lakhmī ?", choix: ["De repousser son voyage", "De ne plus y penser", "De tout donner un an à l'avance", "De charger quelqu'un de donner sa zakât à la date prévue"], bonne: 3, explication: "« وَعَلَى مَنْ أَرَادَ سَفَرًا أَنْ يُوَكِّلَ مَنْ يُخْرِجُ عَنْهُ عِنْدَ حَوْلِهِ » (al-Lakhmī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "364" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr, al-Dasūqī et les témoins.",
+      "Texte : al-Dardīr porte « مُخْرَجٌ » ; lire « مُخْرِجٌ », « quelqu'un qui donne » (n° 1772).",
+      "Cette règle ne concerne pas un troupeau pour lequel passe un collecteur : sa zakât se donne là où il se trouve (al-Dasūqī).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 504 (Shamela 21604, page 503) ; témoins : al-Kharashī et al-ʿAdawī (91/581) ; al-Mawwāq (21611/958–959) ; ʿUlaysh (21614/623)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-syn",
+    type: "synthese",
+    kitab: "zak", bab: "01", fasl: "07",
+    titre: "À qui l'on donne la zakât, et comment on la donne",
+    quiz: [
+      { q: "Mise en situation : tu répartis 600 euros de zakât. Tu connais une famille très pauvre, et personne d'autre. Peux-tu tout lui donner ?", choix: ["Non, la moitié au plus", "Oui", "Oui, mais il faut l'accord d'un juge", "Non, il faut servir huit personnes"], bonne: 1, explication: "Voir la fiche 01 : on n'est pas obligé de servir les huit catégories. Pour la quantité, la fiche 09." },
+      { q: "Un pauvre te doit 200 euros. Tu lui dis : « Je t'efface ta dette, c'est ma zakât. » Es-tu quitte ?", choix: ["Oui", "Oui, s'il est d'accord", "Oui, si la dette est ancienne", "Non"], bonne: 3, explication: "Voir la fiche 05." },
+      { q: "Mise en situation : Hamza a de quoi vivre, mais il doit 5 000 euros qu'il a perdus au jeu, et il continue de jouer. Peux-tu régler cette dette avec ta zakât ?", choix: ["Oui, c'est une dette comme une autre", "Non, on ne paie jamais une dette avec la zakât", "Non, tant qu'il ne s'en repent pas", "Oui, si tu paies le créancier"], bonne: 2, explication: "Voir la fiche 16b." },
+      { q: "Une femme donne sa zakât à son mari pauvre. Que dit l'avis le plus fort ?", choix: ["C'est obligatoire", "C'est recommandé", "Elle doit la donner de nouveau", "C'est déconseillé, mais elle est quitte"], bonne: 3, explication: "Voir la fiche 22." },
+      { q: "Tu as donné 100 euros à un pauvre par simple générosité. Le lendemain, tu décides que c'était ta zakât. Compte-t-elle ?", choix: ["Oui, si la somme est exacte", "Oui, l'intention peut suivre", "Non, l'intention vient trop tard", "Oui, avant la fin du mois"], bonne: 2, explication: "Voir la fiche 30." },
+      { q: "Une région lointaine est frappée par la famine, et il y a aussi des pauvres chez toi, moins démunis. Comment répartis-tu ta zakât ?", choix: ["Rien là-bas, c'est interdit", "La moitié pour toi", "Tout ici, c'est obligatoire", "La plus grande part là-bas, le reste ici"], bonne: 3, explication: "Voir la fiche 31b." },
+      { q: "Mise en situation : tu découvres que l'homme à qui tu as donné ta zakât est riche, et il a disparu. Que fais-tu ?", choix: ["Tu la donnes de nouveau", "Rien, tu étais de bonne foi", "Tu en donnes la moitié", "Tu attends qu'il revienne"], bonne: 0, explication: "Voir la fiche 35." },
+      { q: "Ton année se termine dans deux semaines, et un voisin est dans l'urgence. Tu lui donnes ta zakât aujourd'hui. Compte-t-elle ?", choix: ["Non, il faut attendre le dernier jour", "Non, sauf pour les récoltes", "Oui, mais il vaut mieux attendre quand rien ne presse", "Oui, et c'est obligatoire"], bonne: 2, explication: "Voir la fiche 38 : jusqu'à un mois en avance, pour l'argent." },
+      { q: "Mise en situation : ton année est finie depuis un mois. Tu pouvais donner, et tu as laissé traîner. On te vole tout. Que dois-tu ?", choix: ["Rien, tu n'as plus d'argent", "La moitié de la zakât", "Une expiation", "La zakât, malgré le vol"], bonne: 3, explication: "Voir la fiche 41. Sans retard ni faute, ce serait la fiche 39b." },
+      { q: "Le jour où ta zakât est due, tu la mets dans une enveloppe. Le lendemain, tu perds tout le reste de ton argent. Que fais-tu de l'enveloppe ?", choix: ["Tu la donnes à moitié", "Tu la donnes", "Tu la gardes un an", "Tu la gardes pour vivre"], bonne: 1, explication: "Voir la fiche 40b." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-308 */
 ]);
