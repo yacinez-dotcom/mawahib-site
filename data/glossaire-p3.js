@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.102
+/* Données — Glossaire, partie 3 — v2.103
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -266,7 +266,8 @@
    v2.99 : 3 termes de l’unité 311 (zak-01-08-06 à -07) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.100 : 1 terme de l’unité 312 (zak-01-08-09) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.101 : 1 terme de l’unité 313 (zak-01-08-15) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.102 : 5 termes de l’unité 315 (saw-01-01-01 à -08) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.102 : 5 termes de l’unité 315 (saw-01-01-01 à -08) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.103 : 3 termes de l’unité 316 (saw-01-01-09 à -15) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1404,6 +1405,10 @@ App.data.ajouterTermes([
   { ar: "شَعْبَان", translit: "chaʿbân", def: "Le mois qui précède le ramadan, dans le calendrier de la lune." },
   { ar: "هِلَال", translit: "hilâl", def: "La nouvelle lune : le fin croissant qui annonce le début d'un mois." },
   { ar: "مُسْتَفِيضَة", translit: "moustafîda", def: "Vision largement répandue : un groupe si nombreux a vu la lune que l'on en est sûr, ou presque." },
-  { ar: "مَطَالِع", translit: "matâliʿ", def: "Les lieux et les moments où la lune se lève, qui changent d'un pays à l'autre." }
+  { ar: "مَطَالِع", translit: "matâliʿ", def: "Les lieux et les moments où la lune se lève, qui changent d'un pays à l'autre." },
+  /* Unité 316 */
+  { ar: "مُنَجِّم", translit: "mounajjim", def: "Celui qui observe les astres ; ici, celui qui calcule la position et la lumière du croissant." },
+  { ar: "شَوَّال", translit: "chawwâl", def: "Le mois qui suit le ramadan ; son premier jour est celui de la fête." },
+  { ar: "فَتْوَى", translit: "fatwâ", def: "Avis donné par un savant sur une question ; il éclaire, sans obliger comme le jugement d'un juge." }
 /* FIN-GLOSSAIRE */
 ]);
