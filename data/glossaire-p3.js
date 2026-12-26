@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.87
+/* Données — Glossaire, partie 3 — v2.88
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -251,7 +251,8 @@
    v2.84 : 1 termes de l’unité 291 (zak-01-05-30 à -33c) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.85 : 4 termes de l’unité 294 (zak-01-06-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.86 : 4 termes de l’unité 295 (zak-01-06-07 à -13) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.87 : 1 termes de l’unité 296 (zak-01-06-14 à -19) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.87 : 1 termes de l’unité 296 (zak-01-06-14 à -19) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.88 : 6 termes de l’unité 299 (zak-01-07-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1331,6 +1332,13 @@ App.data.ajouterTermes([
   { ar: "خُمُس", translit: "khoumous", def: "Le cinquième : part due sur un trésor enfoui, une pépite ou un butin." },
   { ar: "رِكَاز", translit: "rikâz", def: "Trésor enfoui par des gens d'avant l'islam." },
   /* Unité 296 */
-  { ar: "عَنْبَر", translit: "ʿanbar", def: "Ambre gris : matière parfumée et précieuse que la mer rejette sur le rivage." }
+  { ar: "عَنْبَر", translit: "ʿanbar", def: "Ambre gris : matière parfumée et précieuse que la mer rejette sur le rivage." },
+  /* Unité 299 */
+  { ar: "مَصْرِف", translit: "masrif", def: "Destination : ici, les personnes à qui l'on remet la zakât." },
+  { ar: "مِسْكِين", translit: "miskîn", def: "Démuni : celui qui n'a rien du tout. Certains savants en font un synonyme de « pauvre »." },
+  { ar: "رِيبَة", translit: "rîba", def: "Doute : ce qui fait soupçonner que quelqu'un ne dit pas vrai." },
+  { ar: "مَلِيء", translit: "malî'", def: "Solvable : qui a de quoi payer ce qu'il doit." },
+  { ar: "عَدِيم", translit: "ʿadîm", def: "Sans ressources : qui n'a rien pour payer sa dette." },
+  { ar: "مَوْلَى", translit: "mawlâ", def: "Affranchi : ancien esclave, resté lié à celui qui l'a libéré." }
 /* FIN-GLOSSAIRE */
 ]);

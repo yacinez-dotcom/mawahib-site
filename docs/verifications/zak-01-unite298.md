@@ -59,7 +59,7 @@ Les écarts viennent de mots coupés par le commentaire ou par une page, d'une o
 Total : dernier n° 1772 (n° 1717 annulé), soit 1 771 anomalies ; prochain n° = 1773. Non résolus : 53 (le n° 1759 s'ajoute ; il sera exposé dans la fiche 04), dont 8 alertes en attente : 1132, 1146, 1182, 1184, 1193, 1261, 1271, 1295.
 
 ## Points à retenir pour les fiches
-- **04 :** al-Ḥaṭṭāb exclut les descendants d'al-Muṭṭalib ; al-Dardīr dit répandu l'avis qui ne les exclut pas.
+- **04 :** al-Ḥaṭṭāb lit et explique « Hāshim et al-Muṭṭalib », mais ajoute que Mālik et la plupart de ses compagnons s'en tiennent à Hāshim ; al-Dardīr dit répandu ce même avis. *(Corrigé à l'unité 299 : la première version disait à tort qu'al-Ḥaṭṭāb excluait les descendants d'al-Muṭṭalib. N° 1759 résolu.)*
 - **07 :** capable de travailler : avis répandu ; Yaḥyā ibn ʿUmar le refuse.
 - **10 :** l’hésitation (taraddoud) vaut s'ils ne se sont pas entendus d'avance ; sinon, c'est refusé.
 - **14 :** « se réserver le lien de patronage » : al-Dardīr donne deux lectures.
