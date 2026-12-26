@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 9 — v1.3
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 9 — v1.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-06 (les mines et les trésors enfouis), puis début du faṣl zak-01-07 (à qui l'on donne la zakât).
@@ -11,7 +11,10 @@
    v1.2 : unité 297 — zak-01-06-syn, synthèse du faṣl (2026-12-26).
    v1.3 : unité 299 — zak-01-07-01 à -06, le pauvre et le démuni, leurs conditions (Mawāhib, t. 2, p. 342–346 ; al-Dardīr /
           al-Dasūqī, t. 1, p. 492–494) (2026-12-26) ; n° 1773 à 1779, n° 1759 résolu ; témoins : al-Kharashī et al-ʿAdawī
-          (91/566–569), al-Mawwāq (21611/929–933), ʿUlaysh (21614/605–607). */
+          (91/566–569), al-Mawwāq (21611/929–933), ʿUlaysh (21614/605–607).
+   v1.4 : unité 300 — zak-01-07-07 à -12, celui qui peut travailler, combien donner, le débiteur, les collecteurs (Mawāhib, t. 2,
+          p. 346–350 ; al-Dardīr / al-Dasūqī, t. 1, p. 494–495) (2026-12-26) ; n° 1780 à 1784 ; témoins : al-Kharashī et
+          al-ʿAdawī (91/569–571), al-Mawwāq (21611/930–938), ʿUlaysh (21614/607–609). */
 App.data.ajouterFiches([
   /* Unité 295 — zak-01-06-07 à -13 : confier l'exploitation, la pépite, le trésor enfoui */
   {
@@ -1151,6 +1154,409 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 494 (Shamela 21604, page 493) ; témoins : al-Kharashī (91/569) ; al-Mawwāq (21611/931, 933) ; ʿUlaysh (21614/607)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-299 */
+  /* Unité 300 — zak-01-07-07 à -12 : celui qui peut travailler, combien donner, le débiteur, les collecteurs */
+  {
+    id: "zak-01-07-07",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 7,
+    titre: "On peut la donner à quelqu'un qui est capable de gagner sa vie",
+    titre_ar: "وَقَادِرٍ عَلَى الْكَسْبِ",
+    objectif: "Savoir si l'on peut donner la zakât à quelqu'un qui pourrait travailler.",
+    matn: "وَقَادِرٍ عَلَى الْكَسْبِ",
+    regle_pratique: "Quelqu'un est dans le besoin. Il pourrait gagner sa vie, mais il ne travaille pas. Tu peux lui donner ta zakât, même s'il a choisi de ne pas travailler. Mieux vaut pourtant la donner à un autre.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "« Il n'a qu'à travailler ! » L'objection vient vite. L'école y répond avec précision. Elle distingue trois personnes. La première travaille : si son métier suffit à sa famille, elle ne reçoit rien ; sinon, on complète (fiche 03). La deuxième n'a pas de métier, ou son métier ne rapporte plus, et elle ne trouve rien d'autre : on lui donne, personne n'en discute. La troisième a un métier qui marche, mais elle le laisse de côté. C'est d'elle que parle Khalīl. Le كَسْب (kasb), gagner sa vie, est à sa portée. L'avis répandu permet de lui donner, car aujourd'hui elle n'a pas de quoi vivre. Al-Kharashī ajoute que faire autrement est préférable.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Ḥaṭṭāb, al-Dasūqī)", avis: "On peut lui donner, même si elle a choisi de ne pas travailler.", statut: "mashhur" },
+      { auteur: "Yaḥyā ibn ʿUmar (par al-Ḥaṭṭāb)", avis: "On ne peut pas lui donner.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Les savants ne divergent que sur celui dont le métier marche ; celui qui ne peut pas travailler, ou dont le métier ne rapporte plus, reçoit sans discussion.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَلَوْ تَرَكَهُ اخْتِيَارًا » (al-Dardīr) : même s'il ne travaille pas par choix.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb délimite le désaccord : il ne porte que sur celui qui a un métier qui se vend bien."
+    ],
+    divergences: [
+      "Al-Kharashī : c'est permis, mais mieux vaut ne pas le faire. Al-Dardīr et al-Dasūqī ne le précisent pas."
+    ],
+    exemple: "Trois voisins demandent l'aide de Farida. Ali est maçon, mais plus aucun chantier n'embauche : elle peut lui donner, sans hésiter. Bilal est malade et ne peut pas travailler : de même. Driss est bon mécanicien, on le réclame partout, et il préfère rester chez lui. Elle pourrait lui donner, mais elle choisit Ali et Bilal.",
+    erreurs_frequentes: [
+      "Croire que toute personne en âge de travailler est exclue de la zakât.",
+      "Mettre sur le même plan celui qui ne trouve pas de travail et celui qui n'en veut pas."
+    ],
+    termes: [
+      { ar: "كَسْب", translit: "kasb", def: "Gagne-pain : le fait de gagner sa vie par son travail." }
+    ],
+    quiz: [
+      { q: "Un homme pourrait travailler, mais il ne le fait pas. Il n'a pas de quoi vivre. Que dit l'avis répandu ?", choix: ["C'est interdit", "On lui donne la moitié", "C'est obligatoire", "On peut lui donner la zakât"], bonne: 3, explication: "« وَلَوْ تَرَكَهُ اخْتِيَارًا » (al-Dardīr)." },
+      { q: "Qui s'y oppose ?", choix: ["Yaḥyā ibn ʿUmar", "Al-Dardīr", "Khalīl", "Mālik"], bonne: 0, explication: "« خِلَافًا لِيَحْيَى بْنِ عُمَرَ الْقَائِلِ لَا يَجُوزُ دَفْعُهَا لِقَادِرٍ عَلَى التَّكَسُّبِ » (al-Dasūqī)." },
+      { q: "Que conseille al-Kharashī, à propos de celui qui pourrait travailler ?", choix: ["De lui donner en premier", "De le faire juger", "De préférer quelqu'un d'autre", "De lui prêter de l'argent"], bonne: 2, explication: "« لَكِنَّ الْأَوْلَى خِلَافُهُ » (al-Kharashī)." },
+      { q: "Mise en situation : une couturière ne reçoit plus aucune commande et ne trouve rien d'autre. Les savants divergent-ils à son sujet ?", choix: ["Oui, sauf si elle est mariée", "Non, elle reçoit la zakât", "Oui, la moitié la lui refuse", "Non, elle en est exclue"], bonne: 1, explication: "« وَلَمْ يَجِدْ مَا يَحْتَرِفُ بِهِ فَهَذَا يُعْطَى » (al-Lakhmī, par al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "346" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 494 (Shamela 21604, page 493) ; témoins : al-Kharashī et al-ʿAdawī (91/569) ; al-Mawwāq (21611/930–931, 933) ; ʿUlaysh (21614/607)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-08",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 8,
+    titre: "Et à quelqu'un qui possède le minimum soumis à la zakât, si cela ne lui suffit pas pour l'année",
+    titre_ar: "وَمَالِكِ نِصَابٍ",
+    objectif: "Savoir si celui qui possède un peu d'argent, un toit ou des outils peut recevoir la zakât.",
+    matn: "وَمَالِكِ نِصَابٍ",
+    regle_pratique: "Quelqu'un possède le minimum à partir duquel on doit la zakât, ou davantage, mais cela ne le fait pas vivre toute l'année, parce que sa famille est nombreuse par exemple. Tu peux lui donner ta zakât. Avoir un logement qui lui convient ne l'exclut pas non plus.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Voici une idée surprenante : la même personne peut devoir la zakât et la recevoir. Elle possède le نِصَاب (nisâb), le minimum : elle donne donc sa part. Mais elle a huit enfants, et cet argent sera fini avant l'été : elle est pauvre aussi. L'école ne mesure pas la pauvreté à une somme fixe. Elle regarde les besoins d'une année. Et la maison ? Mālik répond que l'on donne à celui qui n'a que le logement qu'il lui faut. Si la maison vaut beaucoup plus qu'une maison suffisante, c'est différent : il peut en changer et vivre de la différence. Al-Ḥaṭṭāb ajoute le savant et ses livres : ils lui sont nécessaires, comme le cheval au cavalier.",
+    aqwal: [
+      { auteur: "Avis répandu ; Mālik, al-Mudawwana (par al-Ḥaṭṭāb)", avis: "Celui qui possède ce minimum peut recevoir la zakât si cela ne lui suffit pas.", statut: "mashhur" },
+      { auteur: "Al-Mughīra, d'après Mālik (par al-Dasūqī)", avis: "On ne la donne pas à celui qui possède ce minimum.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "La permettre est un avis faible : cet homme doit la zakât, il compte donc parmi les riches.", statut: "qawl" },
+      { auteur: "Abū ʿUmar (par al-Mawwāq)", avis: "L'avis de Mālik est plus juste : on peut devoir la zakât sur un peu d'orge et rester pauvre.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « حَيْثُ لَا يَكْفِيهِ لِعَامِهِ » (al-Dardīr) : dès lors que cela ne lui suffit pas pour l'année.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le savant qui a besoin de ses livres peut recevoir la zakât, selon Khalīl dans at-Tawḍīḥ et Abū al-Ḥasan. Des livres d'histoire, eux, se vendent (al-Jazūlī).",
+      "Recevoir et demander sont deux choses. Celui qui possède quarante dirhams d'argent ou leur valeur ne devrait pas mendier : c'est déconseillé (Ibn ʿAbd al-Barr)."
+    ],
+    divergences: [
+      "Al-Mawwāq cite surtout les savants qui refusent (al-Mughīra, Ibn Rushd, al-Lakhmī). Al-Dardīr, al-Dasūqī, al-Kharashī et ʿUlaysh retiennent l'avis de Mālik."
+    ],
+    exemple: "Autrefois, Habib possède vingt-cinq dinars, donc plus que le minimum de vingt. Il donne sa zakât dessus. Mais il nourrit onze personnes, et il lui faut quarante dinars par an. Il lui en manque quinze : on peut les lui donner. Sa petite maison ne compte pas.",
+    erreurs_frequentes: [
+      "Croire que celui qui doit la zakât ne peut jamais la recevoir.",
+      "Demander à un pauvre de vendre son logement avant de l'aider."
+    ],
+    termes: [
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Une personne possède ce minimum, mais il ne la fait pas vivre toute l'année. Peut-elle recevoir la zakât, selon l'avis répandu ?", choix: ["Oui", "Non, sauf en voyage", "Non", "Oui, si elle ne donne pas la sienne"], bonne: 0, explication: "« حَيْثُ لَا يَكْفِيهِ لِعَامِهِ » (al-Dardīr)." },
+      { q: "Une famille a une petite maison, juste suffisante, et rien pour manger. Que dit Mālik ?", choix: ["Elle loue sa maison pendant un an", "Elle vend d'abord sa maison", "Elle reçoit la zakât", "Elle ne reçoit rien"], bonne: 2, explication: "« وَمَنْ لَهُ دَارٌ وَخَادِمٌ وَلَا فَضْلَ فِي ثَمَنِهِمَا مِمَّنْ سِوَاهُمَا أُعْطِيَ مِنْ الزَّكَاةِ » (al-Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Un savant pauvre possède les livres dont il a besoin. Que dit Khalīl dans at-Tawḍīḥ ?", choix: ["Il n'est jamais pauvre", "Il doit les prêter", "Il doit vendre ses livres", "On peut lui donner la zakât"], bonne: 3, explication: "« وَالظَّاهِرُ أَنَّهُ يَجُوزُ الْإِعْطَاءُ لِلْفَقِيهِ الَّذِي عِنْدَهُ كُتُبٌ » (par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Khadija possède de quoi faire vivre sa grande famille pendant neuf mois. Combien peut-on lui donner ?", choix: ["La valeur de sa maison", "De quoi finir l'année", "Rien", "Dix ans de dépenses"], bonne: 1, explication: "« فَيُعْطَى مِنْهَا مَا يُكْمِلُ بِهِ الْعَامَ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "346-348" },
+    alertes: [
+      "Le « ص » de Mawāhib porte « وَمَالِكُ النِّصَابِ » ; le titre arabe suit al-Dardīr (n° 1761).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 494 (Shamela 21604, page 493) ; témoins : al-Kharashī et al-ʿAdawī (91/569) ; al-Mawwāq (21611/933–935) ; ʿUlaysh (21614/607)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-09",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 9,
+    titre: "On peut donner plus que ce minimum, jusqu'à ce qu'il faut pour vivre une année",
+    titre_ar: "وَدَفْعُ أَكْثَرَ مِنْهُ وَكِفَايَةِ سَنَةٍ",
+    objectif: "Savoir combien donner à une même personne.",
+    matn: "وَدَفْعُ أَكْثَرَ مِنْهُ وَكِفَايَةِ سَنَةٍ",
+    regle_pratique: "Tu peux donner à une seule personne pauvre de quoi vivre une année entière, nourriture et vêtements, même si la somme dépasse le minimum à partir duquel on doit la zakât. Selon l'avis retenu, ne lui donne pas plus que les besoins d'une année.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Faut-il donner un peu à beaucoup de gens, ou beaucoup à une seule personne ? Khalīl permet la seconde solution. La mesure est la كِفَايَة (kifâya), ce qui suffit pour vivre : une année, et pas plus. Pourquoi une année ? Parce que la zakât revient chaque année. Après, cette personne n'est plus pauvre, et n'y a donc plus droit. Une question gênait les savants. Si je donne beaucoup, je la rends riche, au moment même où je lui donne parce qu'elle est pauvre ! Ce n'est pas un problème : elle était pauvre quand elle a reçu. L'idée se retourne aussi. Là où la zakât est distribuée plusieurs fois par an, on donne de quoi tenir jusqu'à la prochaine. Là où elle ne l'est pas chaque année, on peut donner davantage.",
+    aqwal: [
+      { auteur: "Mālik, transmis par ʿAlī et Ibn Nāfiʿ (par al-Ḥaṭṭāb)", avis: "Il n'y a pas de limite fixée : celui qui distribue en juge.", statut: "non_precise" },
+      { auteur: "Al-Mughīra, d'après Mālik (par al-Ḥaṭṭāb)", avis: "On ne donne pas à une même personne le minimum à partir duquel on doit la zakât.", statut: "qawl" },
+      { auteur: "Al-Qarāfī, adh-Dhakhīra (par al-Ḥaṭṭāb)", avis: "De quoi vivre une année ; et si l'argent est abondant, de quoi se marier.", statut: "non_precise" },
+      { auteur: "Al-Qaṣṣār (par al-Ḥaṭṭāb)", avis: "On peut donner en une fois de quoi vivre jusqu'à la fin de sa vie.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَالْمَدَارُ عَلَى كِفَايَةِ سَنَةٍ وَلَوْ أَكْثَرَ مِنْ نِصَابٍ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Mālik ajoute une limite de bon sens : ne pas donner à un seul la part de beaucoup de pauvres. Un autre est peut-être plus dans le besoin, et il passe avant (al-Ḥaṭṭāb).",
+      "Un vieil homme n'a pour vivre que le petit loyer d'une pièce, et cela ne suffit pas : il est pauvre, et on ne lui demande pas de la vendre (al-Lakhmī et al-Burzulī)."
+    ],
+    divergences: [
+      "Al-Misnāwī : si la zakât n'est pas distribuée chaque année, on peut donner plus que les besoins d'une année ; al-Dasūqī et ʿUlaysh rapportent qu'il juge cela le plus clair."
+    ],
+    exemple: "Inès a besoin de 12 000 euros par an. Elle en gagne 7 000. Un commerçant doit 6 000 euros de zakât. Il peut lui en donner 5 000 d'un coup : elle aura de quoi vivre l'année. Les 1 000 euros qui restent iront à quelqu'un d'autre.",
+    erreurs_frequentes: [
+      "Croire que l'on ne peut donner que de petites sommes.",
+      "Donner à une seule personne bien plus que ses besoins de l'année, quand d'autres attendent."
+    ],
+    termes: [
+      { ar: "كِفَايَة", translit: "kifâya", def: "Ce qui suffit : de quoi couvrir les besoins d'une personne et des siens." },
+      { ar: "نِصَاب", translit: "nisâb", def: "Quantité à partir de laquelle une règle s'applique ; pour la zakât, celle qui la rend obligatoire." }
+    ],
+    quiz: [
+      { q: "Jusqu'à combien peut-on donner à une même personne, selon l'avis retenu ?", choix: ["De quoi vivre une année", "De quoi vivre un mois", "Un quarantième de ses besoins", "De quoi vivre dix ans"], bonne: 0, explication: "« فَلَا يُعْطَى أَكْثَرَ مِنْ كِفَايَةِ سَنَةٍ وَلَوْ أَقَلَّ مِنْ نِصَابٍ » (al-Dardīr)." },
+      { q: "La somme donnée peut-elle dépasser le minimum à partir duquel on doit la zakât ?", choix: ["Seulement pour un savant", "Seulement pour un proche", "Non", "Oui"], bonne: 3, explication: "« فَالْمَدَارُ عَلَى كِفَايَةِ سَنَةٍ وَلَوْ أَكْثَرَ مِنْ نِصَابٍ » (al-Dardīr)." },
+      { q: "Dans un pays, la zakât est distribuée tous les quatre mois. Que donne-t-on à chaque fois, selon al-Kharashī ?", choix: ["De quoi tenir jusqu'à la prochaine distribution", "De quoi vivre une année", "De quoi vivre une semaine", "Toujours la même somme"], bonne: 0, explication: "« وَإِلَّا أَعْطَى مِنْ كُلِّ وَاحِدَةٍ مَا يُبَلِّغَهُ لِلْأُخْرَى » (al-Kharashī)." },
+      { q: "Mise en situation : tu penses donner toute ta zakât à Nabil, qui est pauvre. Tu apprends que Sami est bien plus dans le besoin. Que dit Mālik ?", choix: ["De donner à Nabil, puisque tu l'as choisi en premier", "De ne rien donner", "De tirer au sort", "De faire passer d'abord le plus démuni"], bonne: 3, explication: "« وَقَدْ يَكُونُ غَيْرُهُ أَحْوَجَ فَيُؤْثَرُ الْأَحْوَجُ » (Mālik, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "348" },
+    alertes: [
+      "Les sommes en euros de l'exemple sont une illustration de notre part.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 494 (Shamela 21604, page 493) ; témoins : al-Kharashī et al-ʿAdawī (91/569) ; al-Mawwāq (21611/935–936) ; ʿUlaysh (21614/608)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-10",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 10,
+    titre: "La donner à celui qui te doit de l'argent, puis la reprendre en paiement ? Les savants divergent",
+    titre_ar: "وَفِي جَوَازِ دَفْعِهَا لِمَدِينٍ ثُمَّ أَخْذِهَا تَرَدُّدٌ",
+    objectif: "Savoir si l'on peut donner sa zakât à son débiteur, puis être remboursé avec.",
+    matn: "وَفِي جَوَازِ دَفْعِهَا لِمَدِينٍ ثُمَّ أَخْذِهَا تَرَدُّدٌ",
+    regle_pratique: "Un pauvre te doit de l'argent. Tu peux lui donner ta zakât, et il peut ensuite s'en servir pour te rembourser. Mais vous ne devez pas l'avoir convenu d'avance : dans ce cas, tu n'aurais rien donné, et ta zakât resterait due.",
+    qualification: {
+      hukm: "mubah",
+      nature: "shart",
+      effet_si_omis: "S'ils l'ont convenu d'avance, la zakât ne compte pas : c'est comme si elle n'avait pas été donnée."
+    },
+    explication: "La fiche 05 l'a dit : effacer la dette d'un pauvre ne vaut pas zakât. Alors une idée vient. Je lui donne l'argent, et il me le rend ! Tout dépend de ce qui s'est dit avant. Si vous vous êtes mis d'accord, c'est un jeu d'écriture : l'argent sort de ta poche et y revient. Cela ne vaut pas. Si tu lui as donné librement, l'argent est à lui. Il peut manger avec, ou régler sa dette. Khalīl écrit تَرَدُّد (taraddoud), « hésitation » : les anciens n'ont rien dit de ce cas, et les savants tardifs divergent. Ibn ʿAbd as-Salām le permet. D'une phrase d'al-Bājī, on comprend l'inverse. Al-Ḥaṭṭāb préfère la permission, et al-Dasūqī la retient.",
+    aqwal: [
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "C'est permis.", statut: "rajih" },
+      { auteur: "Al-Bājī, d'après ce que l'on comprend de lui (par al-Ḥaṭṭāb)", avis: "Ce n'est pas permis.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Cela suffit si le pauvre rembourse de lui-même, sans condition posée d'avance. Le lui reprendre de force n'est possible que s'il a de quoi se vêtir et vivre quelques jours.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est permis, « وَهُوَ الْمُعْتَمَدُ » (al-Dasūqī), si rien n'a été convenu d'avance.",
+    tarjih_hattab: "Il préfère la permission : « لَكِنَّ الْجَوَازَ أَظْهَرُ ».",
+    tanbihat: [
+      "Le désaccord ne porte que sur le cas où rien n'a été convenu. Avec un accord, c'est non pour tous (al-Ḥaṭṭāb, d'après Ibn ʿArafa et at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Quel est l'avis de Khalīl lui-même ? Al-Ḥaṭṭāb : dans at-Tawḍīḥ, il préfère la permission. Al-Dasūqī et ʿUlaysh rapportent qu'il est pour l'interdiction. Al-ʿAdawī : il n'a pas tranché.",
+      "At-Tatāʾī place le désaccord à l'inverse, sur le cas où ils s'étaient mis d'accord ; al-Dasūqī et ʿUlaysh suivent al-Ḥaṭṭāb.",
+      "Faut-il laisser passer du temps avant le remboursement ? Al-Kharashī le comprend ainsi. Al-Dasūqī, al-ʿAdawī et ʿUlaysh rapportent que non."
+    ],
+    exemple: "Younes doit 100 euros à Rachid. Rachid lui donne 100 euros de zakât, sans rien demander. Trois jours plus tard, Younes, qui a trouvé un petit travail, lui rend 100 euros. Rachid est quitte de sa zakât. S'il avait dit : « Je te les donne, et tu me les rends », il n'aurait rien donné.",
+    erreurs_frequentes: [
+      "Donner sa zakât à son débiteur en lui faisant promettre de rembourser avec.",
+      "Confondre ce cas avec l'effacement de la dette (fiche 05)."
+    ],
+    termes: [
+      { ar: "تَرَدُّد", translit: "taraddoud", def: "Hésitation, perplexité. Chez Khalīl : hésitation des savants tardifs, sur la transmission des anciens ou faute de texte des anciens." },
+      { ar: "مَدِين", translit: "madîn", def: "Endetté : celui qui doit une somme ou un bien à quelqu'un." }
+    ],
+    quiz: [
+      { q: "Tu donnes ta zakât à ton débiteur, sans condition. Il s'en sert pour te rembourser. Que dit l'avis retenu ?", choix: ["Ta zakât compte pour moitié", "C'est permis", "C'est interdit", "Il faut un juge"], bonne: 1, explication: "« لَكِنَّ الْجَوَازَ أَظْهَرُ » (al-Ḥaṭṭāb)." },
+      { q: "Vous aviez convenu d'avance qu'il te rendrait l'argent. Que vaut ta zakât ?", choix: ["Elle vaut s'il est très pauvre", "Elle vaut après une année", "Elle vaut", "Rien : c'est comme si tu n'avais rien donné"], bonne: 3, explication: "« فَإِنْ تَوَاطَآ عَلَى ذَلِكَ لَمْ تَجُزْ اتِّفَاقًا؛ لِأَنَّهُ كَمَنْ لَمْ يُعْطِهَا » (al-Dasūqī)." },
+      { q: "Pourquoi Khalīl écrit-il « hésitation » ?", choix: ["Parce que Mālik a changé d'avis", "Parce que la question est sans intérêt", "Parce que les anciens n'ont rien dit de ce cas et que les savants tardifs divergent", "Parce que le texte est effacé"], bonne: 2, explication: "« تَرَدُّدٌ لِلْأَشْيَاخِ الْمُتَأَخِّرِينَ لِعَدَمِ نَصِّ الْمُتَقَدِّمِينَ » (al-Kharashī)." },
+      { q: "Mise en situation : tu dis à ton débiteur : « Voici ma zakât, mais tu me la rends ce soir pour ta dette. » Que dois-tu encore ?", choix: ["Une excuse seulement", "La moitié de ta zakât", "Rien", "Toute ta zakât"], bonne: 3, explication: "« لِأَنَّهُ كَمَنْ لَمْ يُعْطِ شَيْئًا » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "348-349" },
+    alertes: [
+      "Texte : dans les mots d'Ibn ʿArafa, Mawāhib (569/899) porte « دُونَ تَقَدُّمِ شَرْطِ إجْزَائِهِ » et al-Mawwāq (21611/936) « شَرْطِهِ أَجْزَأَهُ » ; lire « دُونَ تَقَدُّمِ شَرْطٍ أَجْزَأَهُ », comme al-ʿAdawī : « sans condition préalable, cela suffit » (n° 1780).",
+      "Texte : ʿUlaysh (21614/608) porte « أتت مَحَلُّهُ إذْ تَوَاطَأَ عَلَيْهِ » ; lire « تت مَحَلُّهُ إذَا تَوَاطَأَ عَلَيْهِ », où « تت » désigne at-Tatāʾī, d'après al-Dasūqī (n° 1781).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 494–495 (Shamela 21604, pages 493–494) ; témoins : al-Kharashī et al-ʿAdawī (91/569) ; al-Mawwāq (21611/936–937) ; ʿUlaysh (21614/608)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-11",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 11,
+    titre: "Ceux qui collectent la zakât et la distribuent en reçoivent une part",
+    titre_ar: "وَجَابٍ وَمُفَرِّقٌ",
+    objectif: "Savoir qui, parmi ceux qui s'occupent de la zakât, est payé sur elle.",
+    matn: "وَجَابٍ وَمُفَرِّقٌ",
+    regle_pratique: "Troisième catégorie : ceux que l'autorité charge de recueillir la zakât et de la distribuer. Leur salaire est pris sur elle. Si tu distribues toi-même ta propre zakât, tu ne prends rien pour ta peine.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Recueillir la zakât est un travail. Il faut aller voir les gens, compter, écrire, transporter, partager. Le Coran prévoit une part pour ceux qui le font. Khalīl en nomme deux : le جَابٍ (jâbin), qui la recueille, et le مُفَرِّق (moufarriq), qui la partage. Al-Dardīr ajoute le secrétaire et celui qui rassemble les gens du village autour du collecteur. Al-Ḥaṭṭāb ajoute celui qui estime les récoltes sur pied. Le berger et le gardien, non : d'ordinaire, la zakât est distribuée aussitôt, et l'on n'a pas besoin d'eux. S'il en faut un quand même, le trésor public le paie. Une condition grave s'ajoute : si le chef est injuste, le collecteur n'a rien le droit d'y prendre.",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Ce sont ceux qui la recueillent et l'apportent à l'autorité, ou qui la distribuent.", statut: "non_precise" },
+      { auteur: "Ash-Shāmil et Ibn al-ʿArabī (par al-Ḥaṭṭāb)", avis: "Le secrétaire, l'estimateur des récoltes et le répartiteur sont comme eux.", statut: "non_precise" },
+      { auteur: "Al-Wāḍiḥa et le livre d'Ibn al-Mawwāz (par al-Mawwāq)", avis: "Si le chef est injuste, le collecteur ne peut rien y prendre, et il ne travaille pour lui que forcé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَكَذَا كَاتِبٌ وَحَاشِرٌ، وَهُوَ الَّذِي يَجْمَعُ أَرْبَابَ الْأَمْوَالِ لِلْأَخْذِ مِنْهُمْ لَا رَاعٍ وَحَارِسٌ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Mālik n'aimait pas que les juges et les fonctionnaires soient payés sur la zakât, sauf ceux qui s'en occupent (al-Mawwāq)."
+    ],
+    divergences: [
+      "L'estimateur des récoltes : al-Ḥaṭṭāb le met parmi ces agents, avec ash-Shāmil et Ibn al-ʿArabī ; al-Bājī y voit un simple contrat de louage."
+    ],
+    exemple: "Autrefois, le gouverneur envoie Zayd recueillir la zakât de dix villages. Un secrétaire note tout. Zayd et le secrétaire sont payés sur la zakât. Un berger garde les moutons deux jours : le trésor public le paie. Pendant ce temps, Ahmed distribue lui-même sa zakât à ses voisins. Il ne garde rien pour le temps passé.",
+    erreurs_frequentes: [
+      "Se payer sur sa propre zakât, parce qu'on l'a distribuée soi-même.",
+      "Croire que tout fonctionnaire peut être payé sur la zakât."
+    ],
+    termes: [
+      { ar: "جَابٍ", translit: "jâbin", def: "Collecteur : celui qui recueille la zakât pour l'autorité." },
+      { ar: "مُفَرِّق", translit: "moufarriq", def: "Répartiteur : celui qui distribue la zakât à ceux qui y ont droit." }
+    ],
+    quiz: [
+      { q: "Qui est payé sur la zakât pour son travail ?", choix: ["Celui qui garde les troupeaux", "Celui qui donne sa propre zakât", "Celui que l'autorité charge de la recueillir", "N'importe quel fonctionnaire"], bonne: 2, explication: "« هُمْ جُبَاتُهَا وَمُوَصِّلُوهَا إلَى الْإِمَامِ » (Ibn Bashīr, par al-Mawwāq)." },
+      { q: "Tu passes ta journée à distribuer ta propre zakât. Que prends-tu pour ta peine ?", choix: ["Un quarantième", "Un dixième", "Le prix d'une journée de travail", "Rien"], bonne: 3, explication: "« فَإِنْ فَرَّقَ إنْسَانٌ زَكَاةَ مَالِهِ بِنَفْسِهِ فَلَا يَأْخُذُ أَجْرًا » (Abū ʿUmar, par al-Mawwāq)." },
+      { q: "S'il faut quand même un gardien, qui le paie ?", choix: ["Le propriétaire du troupeau", "La zakât", "Le trésor public", "Les pauvres"], bonne: 2, explication: "« فَأُجْرَتُهُمْ مِنْ بَيْتِ الْمَالِ » (al-Dasūqī)." },
+      { q: "Mise en situation : autrefois, un chef injuste envoie un collecteur prendre la zakât. Que peut prendre ce collecteur pour lui-même ?", choix: ["Rien", "Ce qu'il veut", "Son salaire habituel", "Un cinquième"], bonne: 0, explication: "« إنْ كَانَ الْإِمَامُ غَيْرَ عَدْلٍ لَمْ يَحِلَّ لِلْعَامِلِ عَلَيْهَا الْأَكْلُ مِنْهَا » (al-Wāḍiḥa, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "349" },
+    alertes: [
+      "Texte : ʿUlaysh (21614/608) porte « لِإِتْيَانِ السَّعَادَةِ أَرْبَابَ الْأَمْوَالِ » ; lire « السُّعَاةِ », les collecteurs, d'après al-Dasūqī (n° 1782).",
+      "Les textes parlent d'agents envoyés par l'autorité. Ils ne disent rien des associations qui recueillent la zakât aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 495 (Shamela 21604, page 494) ; témoins : al-Kharashī et al-ʿAdawī (91/569–570) ; al-Mawwāq (21611/937) ; ʿUlaysh (21614/608–609)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-11b",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 11,
+    titre: "S'ils sont libres, honnêtes et instruits de ses règles, et ne sont ni descendants de Hāshim ni non-musulmans",
+    titre_ar: "حُرٌّ عَدْلٌ عَالِمٌ بِحُكْمِهَا غَيْرُ هَاشِمِيٍّ وَكَافِرٍ",
+    objectif: "Connaître les qualités exigées de celui qui recueille ou distribue la zakât.",
+    matn: "حُرٌّ عَدْلٌ عَالِمٌ بِحُكْمِهَا غَيْرُ هَاشِمِيٍّ وَكَافِرٍ",
+    regle_pratique: "Celui qui s'occupe de la zakât doit être honnête dans sa tâche et en connaître les règles. Pour être payé sur elle, il doit aussi être musulman et ne pas descendre de Hāshim. La condition d'être libre et non esclave relève du droit ancien.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Celui qui n'est pas musulman, ou qui descend de Hāshim, est payé par le trésor public et non sur la zakât."
+    },
+    explication: "On ne confie pas l'argent des pauvres à n'importe qui. Deux qualités sont exigées pour la tâche elle-même. D'abord, l'honnêteté. Khalīl ne demande pas un saint : il faut ne pas être un فَاسِق (fâsiq), un homme malhonnête, dans ce que l'on te confie. Le collecteur recueille avec justice, le répartiteur partage avec justice. Ensuite, le savoir : celui qui ignore les règles prendra trop, ou laissera perdre un droit, ou refusera un pauvre qui devait recevoir. Les autres conditions concernent le salaire. La zakât ne va pas à la famille de Hāshim (fiche 04), même comme salaire. Ces personnes peuvent travailler, mais le trésor public les paie.",
+    aqwal: [
+      { auteur: "Al-Dasūqī et ʿUlaysh", avis: "L'honnêteté et le savoir sont exigés pour la tâche. Être libre, musulman et étranger à la famille de Hāshim est exigé seulement pour être payé sur la zakât.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "On n'emploie ni esclave ni chrétien. Si on l'a fait, on reprend ce qu'ils ont reçu et on les paie sur un autre argent.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "On n'emploie pas un membre de la famille du Prophète : le salaire ne change pas la nature de la zakât, et cette tâche l'abaisserait.", statut: "non_precise" },
+      { auteur: "Ibn Muḥriz (par al-Mawwāq)", avis: "On n'y emploie ni femme ni enfant.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est honnête dans sa tâche, « الْمُرَادُ بِهِ هُنَا ضِدُّ الْفَاسِقِ », et il connaît les règles, « لِئَلَّا يَأْخُذَ غَيْرَ حَقِّهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ash-Shāmil : l'esclave ou le chrétien employé quand même est payé par le trésor public, selon l'avis le plus juste ; il rend ce qu'il a pris sur la zakât (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Ces conditions portent-elles sur la tâche ou sur le salaire ? Al-Dardīr en fait des conditions de la tâche. Al-Dasūqī et ʿUlaysh les partagent en deux groupes. Al-Kharashī dit que l'on n'emploie ni un membre de la famille de Hāshim ni un non-musulman.",
+      "Al-Dardīr et al-Kharashī ajoutent deux conditions : être un homme et être adulte."
+    ],
+    exemple: "Autrefois, le gouverneur cherche un collecteur. Mourad est honnête, mais il ne sait pas à partir de combien de moutons on doit la zakât : il devra d'abord l'apprendre. Kamel connaît tout par cœur, mais il a déjà volé dans la caisse : il est écarté. Le choix se porte sur Jaber, honnête et instruit.",
+    erreurs_frequentes: [
+      "Confier la zakât des autres à quelqu'un d'honnête, mais qui en ignore les règles.",
+      "Croire que l'honnêteté exigée ici est celle d'un témoin au tribunal."
+    ],
+    termes: [
+      { ar: "فَاسِق", translit: "fâsiq", def: "Débauché : celui qui commet ouvertement de graves péchés ; sa parole n'est pas acceptée comme information." }
+    ],
+    quiz: [
+      { q: "Quelles qualités la tâche elle-même exige-t-elle, selon al-Dasūqī ?", choix: ["L'éloquence et la mémoire", "L'honnêteté et la connaissance des règles", "La richesse et la force", "Le grand âge et la sagesse"], bonne: 1, explication: "« شَرْطَانِ فِي كَوْنِهِ عَامِلًا وَفِي إعْطَائِهِ مِنْهَا أَيْضًا » (al-Dasūqī)." },
+      { q: "Pourquoi faut-il qu'il connaisse les règles ?", choix: ["Pour ne pas prendre trop, ni refuser celui qui y a droit", "Pour enseigner aux enfants", "Pour voyager plus vite", "Pour remplacer le juge"], bonne: 0, explication: "« لِئَلَّا يَأْخُذَ غَيْرَ حَقِّهِ أَوْ يُضَيِّعَ حَقًّا أَوْ يَمْنَعَ مُسْتَحِقًّا » (al-Dardīr)." },
+      { q: "Un descendant de Hāshim a recueilli la zakât. Qui le paie, selon al-Dasūqī ?", choix: ["Les pauvres", "Personne", "Le trésor public", "La zakât"], bonne: 2, explication: "« وَلَكِنْ لَا يُعْطَى مِنْهَا بَلْ يُعْطَى أُجْرَةَ مِثْلِهِ مِنْ بَيْتِ الْمَالِ » (al-Dasūqī)." },
+      { q: "Mise en situation : un homme très instruit a détourné de l'argent qu'on lui confiait. Peut-on le charger de la zakât ?", choix: ["Oui, pour une année d'essai", "Non, il n'est pas digne de confiance", "Oui, s'il est riche", "Oui, car il connaît les règles"], bonne: 1, explication: "« وَلَا يُسْتَعْمَلُ عَلَيْهَا فَاسِقٌ إذْ لَا أَمَانَةَ لَهُ » (as-Sanhūrī, par al-ʿAdawī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "349" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : il est commenté d'après al-Dardīr ; al-Ḥaṭṭāb en parle à propos de la fiche 11.",
+      "Texte : al-Bājī permet d'employer d'autres personnes pour « الْخِرَاصَةِ », l'estimation des récoltes, selon Mawāhib (569/899) ; pour « الْحِرَاسَةِ وَالسُّوقِ », garder et conduire le bétail, selon al-ʿAdawī (91/570). L'écart n'est pas tranché ; il ne change pas la règle de la fiche (n° 1783).",
+      "Les textes parlent d'agents nommés par l'autorité d'autrefois. Ils ne disent rien des organisations d'aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 495 (Shamela 21604, page 494) ; témoins : al-Kharashī et al-ʿAdawī (91/570) ; al-Mawwāq (21611/937) ; ʿUlaysh (21614/609)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-11c",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 11,
+    titre: "Même s'ils sont riches ; et on les paie en premier",
+    titre_ar: "وَإِنْ غَنِيًّا وَبُدِئَ بِهِ",
+    objectif: "Savoir pourquoi un collecteur riche est payé, et dans quel ordre.",
+    matn: "وَإِنْ غَنِيًّا وَبُدِئَ بِهِ",
+    regle_pratique: "Celui qui recueille la zakât est payé même s'il est riche, car c'est un salaire et non une aide. Il est payé en premier, avant les pauvres. Son salaire correspond à son travail ; il n'est pas une part de ce qu'il recueille.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Un homme aisé reçoit de la zakât : n'est-ce pas choquant ? Non, car il ne la reçoit pas pour sa pauvreté. Il a marché, compté, transporté. C'est une أُجْرَة (oujra), un salaire. Pourquoi le payer avant les pauvres ? Parce que, sans lui, il n'y aurait rien à partager. Al-Dardīr va jusqu'au bout de l'idée : s'il rapporte moins que ce que vaut son travail, tout est pour lui. Mais Abū ʿUmar pose une borne : le salaire est fixé d'avance, selon le travail. On ne lui promet pas « un dixième de ce que tu ramèneras ». Et ensuite ? Les pauvres. Al-Lakhmī fait pourtant passer avant eux ceux dont on veut gagner le cœur, et la défense du pays en cas de danger.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "On paie d'abord les collecteurs, puis on sert les pauvres.", statut: "non_precise" },
+      { auteur: "Abū ʿUmar (par al-Mawwāq)", avis: "Le salaire est connu, selon le travail ; on n'engage pas le collecteur contre une part de la zakât.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par Sanad, chez al-Ḥaṭṭāb)", avis: "On regarde l'importance du travail et ce qu'il a rapporté.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِأَنَّهَا أُجْرَتُهُ فَلَا تُنَافِي الْغِنَى » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le collecteur reçoit le salaire habituel d'un tel travail (al-Jawāhir, par al-Ḥaṭṭāb, à propos de la fiche 09)."
+    ],
+    divergences: [
+      "Al-Kharashī : si un danger menace, la défense passe avant tout, même, semble-t-il, avant le collecteur."
+    ],
+    exemple: "Autrefois, Walid, commerçant aisé, est chargé de recueillir la zakât d'une vallée. Son travail vaut dix dinars. Il en rapporte cent : il en reçoit dix, et quatre-vingt-dix vont aux autres. L'année suivante, après une sécheresse, il n'en rapporte que huit. Les huit sont pour lui.",
+    erreurs_frequentes: [
+      "Refuser son salaire à un collecteur parce qu'il est riche.",
+      "Payer un collecteur au pourcentage de ce qu'il rapporte."
+    ],
+    termes: [
+      { ar: "أُجْرَة", translit: "oujra", def: "Salaire, rémunération d'un travail fixée par un contrat de louage." }
+    ],
+    quiz: [
+      { q: "Un collecteur est riche. Que reçoit-il ?", choix: ["La part d'un pauvre", "Rien", "Son salaire", "La moitié de son salaire"], bonne: 2, explication: "« لِأَنَّهَا أُجْرَتُهُ فَلَا تُنَافِي الْغِنَى » (al-Dardīr)." },
+      { q: "Qui sert-on en premier ?", choix: ["Le collecteur", "Le plus âgé", "Le voyageur", "L'endetté"], bonne: 0, explication: "« يُبْدَأُ مِنْ الزَّكَاةِ بِأَجْرِ الْعَامِلِينَ ثُمَّ بِالْفُقَرَاءِ » (al-Lakhmī, par al-Mawwāq)." },
+      { q: "Peut-on l'engager contre « un dixième de ce qu'il ramènera » ?", choix: ["Oui, si les pauvres sont d'accord", "Non", "Oui", "Oui, s'il est pauvre"], bonne: 1, explication: "« وَتَكُونُ مَعْلُومَةً بِقَدْرِ عَمَلِهِ وَلَا يُسْتَأْجَرُ بِجُزْءٍ مِنْهَا » (Abū ʿUmar, par al-Mawwāq)." },
+      { q: "Mise en situation : le travail d'un collecteur vaut douze dinars. Il n'en rapporte que neuf. Que reçoit-il ?", choix: ["Douze dinars", "Un dinar", "Rien", "Les neuf dinars"], bonne: 3, explication: "« وَيُدْفَعُ لَهُ جَمِيعُهَا إنْ كَانَتْ قَدْرَ عَمَلِهِ فَأَقَلَّ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "348-349" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : il est commenté d'après al-Dardīr ; al-Ḥaṭṭāb parle du salaire à propos de la fiche 09.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 495 (Shamela 21604, page 494) ; témoins : al-Kharashī et al-ʿAdawī (91/570) ; al-Mawwāq (21611/937–938) ; ʿUlaysh (21614/609)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-12",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 12,
+    titre: "Le collecteur pauvre reçoit aux deux titres",
+    titre_ar: "وَأَخَذَ الْفَقِيرُ بِوَصْفَيْهِ",
+    objectif: "Savoir ce que reçoit celui qui remplit deux conditions à la fois.",
+    matn: "وَأَخَذَ الْفَقِيرُ بِوَصْفَيْهِ",
+    regle_pratique: "Un collecteur est pauvre : il reçoit son salaire, et aussi une part comme pauvre si ce salaire ne lui suffit pas. Il en va de même pour toute personne qui appartient à deux catégories. Mais le collecteur ne se sert pas lui-même : c'est l'autorité qui lui donne.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "On peut être deux choses à la fois. Pauvre et endetté. Voyageur et pauvre. Collecteur et pauvre. Chaque raison donne un droit, et les droits s'additionnent. Il y a une limite : si la première part suffit à le sortir du besoin, la seconde n'a plus de raison d'être. Al-Ḥaṭṭāb le dit du collecteur : quand son salaire le met à l'aise, il n'est plus pauvre. Et une précaution : cet homme tient la caisse. S'il décidait lui-même qu'il est pauvre, ou endetté, il serait juge de sa propre cause. L'autorité décide donc pour lui.",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Le collecteur pauvre reçoit pour sa pauvreté et pour son travail.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Seulement si son salaire ne lui suffit pas.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Le collecteur endetté ne prend rien pour sa dette, sauf si l'autorité le lui donne.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "C'est parce qu'il partage lui-même : il ne décide pas pour lui. L'autorité peut lui donner pour sa dette, en plus de son salaire.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَيْ وَصْفِ الْفَقْرِ وَالْعَمَلِ إنْ لَمْ يُغْنِهِ حَظُّ الْعَمَلِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb pose la limite : il ne reçoit aux deux titres que si son salaire ne le met pas à l'aise."
+    ],
+    divergences: [
+      "Al-Kharashī ajoute une condition : qu'il y ait assez d'argent pour tous."
+    ],
+    exemple: "Autrefois, Bachir recueille la zakât. Son salaire est de douze dinars, mais il lui en faut trente pour faire vivre les siens. Le gouverneur lui donne les douze dinars de son travail, puis dix-huit comme pauvre. Bachir ne les a pas pris lui-même dans la caisse : il a attendu que le gouverneur décide.",
+    erreurs_frequentes: [
+      "Se servir soi-même dans une caisse que l'on gère, même si l'on y a droit.",
+      "Croire que l'on ne peut recevoir qu'à un seul titre."
+    ],
+    termes: [
+      { ar: "جَابٍ", translit: "jâbin", def: "Collecteur : celui qui recueille la zakât pour l'autorité." },
+      { ar: "مَدِين", translit: "madîn", def: "Endetté : celui qui doit une somme ou un bien à quelqu'un." }
+    ],
+    quiz: [
+      { q: "Une femme est pauvre et endettée. À combien de titres peut-elle recevoir la zakât ?", choix: ["À aucun", "À deux titres", "À un seul", "À huit titres"], bonne: 1, explication: "« وَكَذَا كُلُّ مَنْ جَمَعَ وَصْفَيْنِ أَخَذَ بِهِمَا » (al-Ḥaṭṭāb)." },
+      { q: "Quand le collecteur pauvre ne reçoit-il que son salaire ?", choix: ["Quand ce salaire lui suffit", "Quand il est jeune", "Quand il est marié", "Quand il a voyagé"], bonne: 0, explication: "« إذَا لَمْ يَكُنْ فِي حَظِّهِ لِأَجْلِ الْعَمَلِ مَا يَصِيرُ بِهِ غَنِيًّا » (al-Ḥaṭṭāb)." },
+      { q: "Pourquoi ne se sert-il pas lui-même ?", choix: ["Parce qu'il est toujours riche", "Parce qu'il serait juge de sa propre cause", "Parce que la zakât est en nature", "Parce qu'il ne sait pas compter"], bonne: 1, explication: "« لِأَنَّ الْعَامِلَ يَقْسِمُهَا فَلَا يَحْكُمُ لِنَفْسِهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : tu es chargé de partager la zakât, et tu as toi-même une dette que tu ne peux pas payer. Que fais-tu ?", choix: ["Tu prends ce qu'il te faut", "Tu caches ta dette et tu ne prends rien", "Tu demandes à l'autorité de décider", "Tu prends la moitié de ta dette"], bonne: 2, explication: "« لَكِنْ لَا يَأْخُذُ إلَّا بِإِعْطَاءِ الْإِمَامِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "349-350" },
+    alertes: [
+      "Al-Mawwāq et le Mukhtaṣar portent « بِوَصْفِهِ » ; le titre arabe suit le « ص » et al-Dardīr (n° 1761).",
+      "Texte : al-Kharashī (91/571) porte « إنْ لَمْ يَفُتْهُ حَظُّ الْعَمَلِ » ; lire « يُغْنِهِ », comme al-Dardīr. Al-Dasūqī (21604/494) porte « بِخَطِّ أَحَدِهِمَا » ; lire « بِحَظِّ » (n° 1784).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 495 (Shamela 21604, page 494) ; témoins : al-Kharashī et al-ʿAdawī (91/570–571) ; al-Mawwāq (21611/938) ; ʿUlaysh (21614/609)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-300 */
 ]);

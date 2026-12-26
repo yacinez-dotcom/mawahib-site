@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.88
+/* Données — Glossaire, partie 3 — v2.89
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -252,7 +252,8 @@
    v2.85 : 4 termes de l’unité 294 (zak-01-06-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.86 : 4 termes de l’unité 295 (zak-01-06-07 à -13) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.87 : 1 termes de l’unité 296 (zak-01-06-14 à -19) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.88 : 6 termes de l’unité 299 (zak-01-07-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.88 : 6 termes de l’unité 299 (zak-01-07-01 à -06) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.89 : 4 termes de l’unité 300 (zak-01-07-07 à -12) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1339,6 +1340,11 @@ App.data.ajouterTermes([
   { ar: "رِيبَة", translit: "rîba", def: "Doute : ce qui fait soupçonner que quelqu'un ne dit pas vrai." },
   { ar: "مَلِيء", translit: "malî'", def: "Solvable : qui a de quoi payer ce qu'il doit." },
   { ar: "عَدِيم", translit: "ʿadîm", def: "Sans ressources : qui n'a rien pour payer sa dette." },
-  { ar: "مَوْلَى", translit: "mawlâ", def: "Affranchi : ancien esclave, resté lié à celui qui l'a libéré." }
+  { ar: "مَوْلَى", translit: "mawlâ", def: "Affranchi : ancien esclave, resté lié à celui qui l'a libéré." },
+  /* Unité 300 */
+  { ar: "كَسْب", translit: "kasb", def: "Gagne-pain : le fait de gagner sa vie par son travail." },
+  { ar: "كِفَايَة", translit: "kifâya", def: "Ce qui suffit : de quoi couvrir les besoins d'une personne et des siens." },
+  { ar: "جَابٍ", translit: "jâbin", def: "Collecteur : celui qui recueille la zakât pour l'autorité." },
+  { ar: "مُفَرِّق", translit: "moufarriq", def: "Répartiteur : celui qui distribue la zakât à ceux qui y ont droit." }
 /* FIN-GLOSSAIRE */
 ]);
