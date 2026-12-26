@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 1 — v1.4
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 1 — v1.5
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl saw-01-01 (comment on sait que le ramadan commence).
@@ -14,7 +14,8 @@
    v1.3 : unité 318 — saw-01-01-24 à -27, l'enquête sur les témoins, l'excuse qui prend fin dans la journée, et la synthèse
           saw-01-01-syn (Mawāhib, t. 2, p. 394–396 ; al-Dardīr / al-Dasūqī, t. 1, p. 514–515) (2026-12-26) ; témoins :
           al-Kharashī et al-ʿAdawī (91/593), al-Mawwāq (21611/986–988), ʿUlaysh (21614/639–640). Fin de la partie saw-01-01.
-   v1.4 : unité 319 — deux voyelles corrigées dans des citations (saw-01-01-12 et -15), sans effet sur les règles. */
+   v1.4 : unité 319 — deux voyelles corrigées dans des citations (saw-01-01-12 et -15), sans effet sur les règles.
+   v1.5 : unité 332 — saw-01-01-11, une remarque nuancée (l'avis d'Ashhab, d'après saw-01-05-09), sans effet sur la règle. */
 App.data.ajouterFiches([
   /* Unité 315 — saw-01-01-01 à -08 : comment on sait que le ramadan commence */
   {
@@ -518,7 +519,7 @@ App.data.ajouterFiches([
     muatamad: "Confirmé : « وَالْمُعْتَمَدُ وُجُوبُ الْكَفَّارَةِ » (al-Dardīr). Il ajoute que Khalīl aurait dû écrire : « ils rattrapent et expient, même s'ils se croyaient dispensés ».",
     tarjih_hattab: "Un homme a jeûné trente jours, seul. Le ciel est clair et personne ne voit la lune de la fête. Certains lui disaient de s'en tenir à ce qu'il avait vu, sans en parler. Al-Ḥaṭṭāb juge cet avis peu crédible : on cesse bien de croire deux témoins dans ce cas (fiche 04), alors un seul !",
     tanbihat: [
-      "Il a prévenu l'autorité, on ne l'a pas cru, et il a mangé : il expie, sans discussion possible (fiche saw-01-05-09).",
+      "Il a prévenu l'autorité, on ne l'a pas cru, et il a mangé : il expie, et al-Dardīr présente ce point comme certain. Ashhab, pourtant, l'en dispensait (fiche saw-01-05-09).",
       "Ceux qui devaient jeûner sur sa parole (fiche 08) et ont mangé expient aussi (al-Dardīr)."
     ],
     divergences: [],
