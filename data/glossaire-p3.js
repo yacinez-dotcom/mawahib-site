@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.80
+/* Données — Glossaire, partie 3 — v2.81
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -244,7 +244,8 @@
    v2.77 : 5 termes de l’unité 284 (zak-01-05-01 à -05) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.78 : 3 termes de l’unité 285 (zak-01-05-05b à -09b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.79 : 2 termes de l’unité 286 (zak-01-05-10 à -12) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.80 : 2 termes de l’unité 287 (zak-01-05-13 à -18) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.80 : 2 termes de l’unité 287 (zak-01-05-13 à -18) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.81 : 5 termes de l’unité 288 (zak-01-05-19 à -24b) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1297,6 +1298,12 @@ App.data.ajouterTermes([
   { ar: "اِحْتِكَار", translit: "ihtikâr", def: "Ici, commerce de celui qui garde sa marchandise en attendant que son prix monte." },
   /* Unité 287 */
   { ar: "قِرَاض", translit: "qirâd", def: "Contrat où l'un confie son argent à un commerçant, et où ils se partagent le gain." },
-  { ar: "مُفَاصَلَة", translit: "moufâsala", def: "Séparation des deux associés, une fois les comptes faits." }
+  { ar: "مُفَاصَلَة", translit: "moufâsala", def: "Séparation des deux associés, une fois les comptes faits." },
+  /* Unité 288 */
+  { ar: "عَامِل", translit: "ʿâmil", def: "Ici, commerçant qui fait fructifier l'argent d'un autre contre une part du gain." },
+  { ar: "شَرِيك", translit: "charîk", def: "Associé : celui qui possède une chose avec un autre." },
+  { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." },
+  { ar: "مَفْقُود", translit: "mafqoûd", def: "Disparu : celui dont on n'a plus de nouvelles, sans savoir s'il est vivant." },
+  { ar: "أَسِير", translit: "asîr", def: "Prisonnier, retenu par l'ennemi." }
 /* FIN-GLOSSAIRE */
 ]);
