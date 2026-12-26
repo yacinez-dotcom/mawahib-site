@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 10 — v1.0
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 10 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-07 (à qui l'on donne la zakât, et comment on la donne).
    v1.0 : unité 301 — zak-01-07-12b à -15, le gardien, les cœurs à gagner, l'esclave à libérer, le prisonnier (Mawāhib, t. 2,
           p. 350 ; al-Dardīr / al-Dasūqī, t. 1, p. 495–496) (2026-12-26) ; n° 1785 à 1787 ; témoins : al-Kharashī et
-          al-ʿAdawī (91/571–572), al-Mawwāq (21611/938–939), ʿUlaysh (21614/609–612). */
+          al-ʿAdawī (91/571–572), al-Mawwāq (21611/938–939), ʿUlaysh (21614/609–612).
+   v1.1 : unité 302 — zak-01-07-15b à -17b, l'endetté, ses conditions, le combattant et son équipement (Mawāhib, t. 2, p. 351 ;
+          al-Dardīr / al-Dasūqī, t. 1, p. 496–497) (2026-12-26) ; n° 1788, 1789 ; témoins : al-Kharashī et al-ʿAdawī
+          (91/572–573), al-Mawwāq (21611/939–941), ʿUlaysh (21614/612–613). */
 App.data.ajouterFiches([
   /* Unité 301 — zak-01-07-12b à -15 : le gardien, les cœurs à gagner, l'esclave à libérer, le prisonnier */
   {
@@ -351,6 +354,348 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 496 (Shamela 21604, page 495) ; témoins : al-Kharashī (91/571–572) ; al-Mawwāq (21611/939) ; ʿUlaysh (21614/611–612)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-301 */
+  /* Unité 302 — zak-01-07-15b à -17b : l'endetté, ses conditions, le combattant et son équipement */
+  {
+    id: "zak-01-07-15b",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 15,
+    titre: "La personne endettée, même si elle est morte",
+    titre_ar: "وَمَدِينٌ وَلَوْ مَاتَ",
+    objectif: "Savoir si la zakât peut servir à payer les dettes de quelqu'un.",
+    matn: "وَمَدِينٌ وَلَوْ مَاتَ",
+    regle_pratique: "Sixième catégorie : la personne endettée qui ne peut pas payer ce qu'elle doit. Tu peux lui donner ta zakât pour régler sa dette. Tu peux même régler ainsi la dette d'une personne morte. Les fiches 16 à 16c posent les conditions.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le Coran nomme cette personne le غَارِم (ghârim). Ce n'est pas tout à fait le pauvre. Quelqu'un peut avoir un toit, un métier, de quoi manger, et une dette qui l'écrase. On l'aide pour sa dette, et seulement à hauteur de ce qu'il doit. S'il est pauvre en plus, il reçoit aux deux titres (fiche 12). Et si la mort survient avant le remboursement ? Certains disaient : c'est au trésor public de payer, pas à la zakât. Khalīl répond « même s'il est mort ». Un argument touche juste : un vivant peut encore gagner de quoi rembourser ; un mort, non. Certains en concluent que sa dette doit passer la première.",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "L'endetté est celui dont les biens sont pris par sa dette ; s'il n'a rien du tout, il est endetté et pauvre, et reçoit aux deux titres.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb et Muḥammad (par al-Mawwāq)", avis: "Ils divergent sur la dette d'un mort : l'un l'accepte, l'autre non.", statut: "qawl" },
+      { auteur: "Certains savants (par al-Dasūqī et al-Kharashī)", avis: "La dette d'un mort passe avant celle d'un vivant, car on n'espère plus qu'elle soit payée.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَيُوَفَّى دَيْنُهُ مِنْهَا » (al-Dardīr) : on règle avec la zakât la dette du mort.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Un descendant de Hāshim endetté : al-Dardīr, al-Dasūqī et ʿUlaysh refusent de lui donner la zakât. Al-ʿAdawī rapporte l'avis de Shabrakhītī, qui accepte : la dette humilie plus que la zakât. Pour celui qui est dans le besoin et privé de sa part, voir la fiche 04."
+    ],
+    exemple: "Le père de Lina est mort en laissant 3 000 euros de dette et aucun bien. Lina ne peut pas payer. Son oncle doit 1 000 euros de zakât. Il les verse à ceux à qui le mort devait de l'argent. La dette tombe à 2 000 euros, et l'oncle est quitte.",
+    erreurs_frequentes: [
+      "Croire que seule une personne sans rien peut recevoir pour ses dettes.",
+      "Croire que la dette d'un mort ne peut plus être aidée."
+    ],
+    termes: [
+      { ar: "غَارِم", translit: "ghârim", def: "Endetté qui ne peut pas payer : la sixième catégorie de ceux qui reçoivent la zakât." },
+      { ar: "مَدِين", translit: "madîn", def: "Endetté : celui qui doit une somme ou un bien à quelqu'un." }
+    ],
+    quiz: [
+      { q: "Karima a un logement et un travail, mais une dette qu'elle ne peut pas payer. Peut-elle recevoir la zakât ?", choix: ["Oui, mais seulement comme pauvre", "Non, puisqu'elle travaille", "Non, puisqu'elle a un logement", "Oui, comme endettée"], bonne: 3, explication: "« يُعْطَى مِنْهَا مَا يُوَفِّي بِهِ دَيْنَهُ » (al-Dardīr)." },
+      { q: "Une personne est morte endettée. Peut-on régler sa dette avec la zakât, selon l'avis retenu ?", choix: ["Oui", "Oui, la moitié", "Non", "Seulement pour un savant"], bonne: 0, explication: "« فَيُوَفَّى دَيْنُهُ مِنْهَا » (al-Dardīr)." },
+      { q: "Pourquoi certains font-ils passer la dette du mort en premier ?", choix: ["Parce qu'elle est toujours plus grande", "Parce qu'il ne pourra plus jamais la payer", "Parce que sa famille est riche", "Parce que le juge l'exige"], bonne: 1, explication: "« لِأَنَّهُ لَا يُرْجَى قَضَاؤُهُ بِخِلَافِ دَيْنِ الْحَيِّ » (al-Dasūqī)." },
+      { q: "Mise en situation : ton voisin n'a ni biens, ni revenu, et il a une dette. À quel titre peut-il recevoir ?", choix: ["Comme voyageur", "À aucun titre", "Comme endetté seulement", "Comme endetté et comme pauvre"], bonne: 3, explication: "« وَإِلَّا فَهُوَ غَارِمٌ فَقِيرٌ يُعْطَى بِالْوَصْفَيْنِ » (Ibn Yūnus, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "350-351" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr et les témoins.",
+      "Al-Mawwāq (21611/940) ne précise pas lequel, d'Ibn Ḥabīb ou de Muḥammad, accepte de régler la dette du mort.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 496 (Shamela 21604, page 495) ; témoins : al-Kharashī et al-ʿAdawī (91/572) ; al-Mawwāq (21611/939–940) ; ʿUlaysh (21614/612)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-16",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 16,
+    titre: "Pour une dette de celles qui peuvent mener en prison",
+    titre_ar: "يُحْبَسُ فِيهِ",
+    objectif: "Savoir quelles dettes la zakât peut régler.",
+    matn: "يُحْبَسُ فِيهِ",
+    regle_pratique: "La zakât règle les dettes envers des personnes : un prêt, un achat, un loyer. Elle ne règle pas ce que l'on doit à Dieu, comme une zakât en retard ou une expiation.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "On ne donne pas la zakât pour régler une zakât en retard ou une expiation."
+    },
+    explication: "Khalīl donne un repère de son époque : une dette « pour laquelle on emprisonne ». Un juge pouvait enfermer celui qui refusait de payer son créancier. Personne n'allait en prison pour une كَفَّارَة (kaffâra), une expiation oubliée. Le repère sépare donc deux genres de dettes : celles que l'on doit aux gens, et celles que l'on doit à Dieu. Seules les premières comptent ici. Faut-il que la personne soit vraiment menacée de prison ? Non, précise al-Dardīr : c'est le genre de la dette qui compte. Un père qui doit de l'argent à son fils n'est pas emprisonné pour cela, par respect. Celui qui n'a rien ne l'est pas non plus. Tous deux peuvent quand même recevoir la zakât.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "La dette doit être due à une personne, et de celles pour lesquelles on emprisonne.", statut: "non_precise" },
+      { auteur: "Al-Bisāṭī (par al-Ḥaṭṭāb)", avis: "Celui qui doit de l'argent à son fils ne recevrait rien, si l'on suit ceux qui n'emprisonnent pas un père.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : c'est le genre de dette qui compte, « وَخَرَجَ دَيْنُ الْكَفَّارَاتِ وَالزَّكَاةِ » (al-Dardīr).",
+    tarjih_hattab: "Un homme à qui un pouvoir injuste réclame de l'argent sous la menace compte parmi les endettés : « وَالظَّاهِرُ أَنَّهُ غَارِمٌ ».",
+    tanbihat: [
+      "Al-Ḥaṭṭāb relève une difficulté : ash-Shāmil dit que l'on emprisonne celui qui refuse la zakât et cache ses biens. La zakât serait donc, elle aussi, une dette « pour laquelle on emprisonne »."
+    ],
+    divergences: [
+      "Le père qui doit de l'argent à son fils : il reçoit la zakât, c'est l'avis retenu (al-Dasūqī, al-ʿAdawī). Al-Fīshī dit le contraire."
+    ],
+    exemple: "Mounir doit 600 euros à son garagiste et 200 euros de zakât qu'il n'a pas donnés l'an dernier. Il n'a rien pour payer. Sa sœur peut lui donner sa zakât pour les 600 euros du garagiste. Pour les 200 euros de zakât en retard, elle ne le peut pas : il les donnera quand il pourra.",
+    erreurs_frequentes: [
+      "Payer la zakât en retard de quelqu'un avec sa propre zakât.",
+      "Croire que la personne doit être réellement menacée de prison."
+    ],
+    termes: [
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." },
+      { ar: "غَارِم", translit: "ghârim", def: "Endetté qui ne peut pas payer : la sixième catégorie de ceux qui reçoivent la zakât." }
+    ],
+    quiz: [
+      { q: "Quelles dettes la zakât peut-elle régler ?", choix: ["Toutes les dettes sans distinction", "Aucune dette", "Celles que l'on doit à des personnes", "Celles que l'on doit à Dieu"], bonne: 2, explication: "« بِشَرْطِ أَنْ يَكُونَ الدَّيْنُ لِآدَمِيٍّ وَمِمَّا يُحْبَسُ فِيهِ » (al-Lakhmī, par al-Mawwāq)." },
+      { q: "Un homme pauvre doit une expiation. Peux-tu la régler avec ta zakât, à titre de dette ?", choix: ["Oui", "Non", "Oui, la moitié", "Oui, s'il te le demande"], bonne: 1, explication: "« وَخَرَجَ دَيْنُ الْكَفَّارَاتِ وَالزَّكَاةِ » (al-Dardīr)." },
+      { q: "Un père doit de l'argent à son fils. Peut-il recevoir la zakât pour le rembourser, selon l'avis retenu ?", choix: ["Non, c'est son fils", "Oui, si le fils est mineur", "Non, sauf s'il est mort", "Oui"], bonne: 3, explication: "« فَيَدْخُلُ دَيْنُ الْوَلَدِ عَلَى وَالِدِهِ وَالدَّيْنُ عَلَى الْمُعْسِرِ » (al-Dardīr)." },
+      { q: "Mise en situation : autrefois, un gouverneur injuste exige d'un marchand une somme qu'il n'a pas, et le maltraite. Que pense al-Ḥaṭṭāb ?", choix: ["Qu'il doit s'enfuir", "Qu'il n'a droit à rien", "Qu'il compte parmi les endettés", "Qu'il doit d'abord une année de zakât"], bonne: 2, explication: "« وَالظَّاهِرُ أَنَّهُ غَارِمٌ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "351" },
+    alertes: [
+      "La prison pour dette est un usage ancien ; ici, elle sert seulement à reconnaître le genre de dette.",
+      "Texte : al-Mawwāq (21611/939) porte « وَدَيْنُ الْكَفَّارَةِ الزَّكَاةُ » ; lire « كَالزَّكَاةِ », « la dette d'expiation est comme la zakât », d'après le sens et al-Dardīr (n° 1788).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 496–497 (Shamela 21604, pages 495–496) ; témoins : al-Kharashī et al-ʿAdawī (91/572) ; al-Mawwāq (21611/939–940) ; ʿUlaysh (21614/612)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-16b",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 16,
+    titre: "Mais non pour une dette faite dans le péché ou pour toucher la zakât, sauf s'il se repent",
+    titre_ar: "لَا فِي فَسَادٍ وَلَا لِأَخْذِهَا إلَّا أَنْ يَتُوبَ عَلَى الْأَحْسَنِ",
+    objectif: "Savoir quand la cause de la dette empêche de recevoir la zakât.",
+    matn: "لَا فِي فَسَادٍ وَلَا لِأَخْذِهَا إلَّا أَنْ يَتُوبَ عَلَى الْأَحْسَنِ",
+    regle_pratique: "On ne donne pas la zakât à celui qui s'est endetté pour un péché, comme le jeu ou l'alcool, ni à celui qui avait de quoi vivre et s'est endetté exprès pour la toucher. S'il s'en repent, on peut lui donner.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Sans repentir, on ne lui donne pas la zakât pour cette dette."
+    },
+    explication: "Deux dettes ferment la porte. La première : l'argent est parti au jeu ou en alcool. L'aider, ce serait payer la prochaine partie. La seconde est plus rusée. Un homme a de quoi vivre. Il emprunte, dépense sans compter, puis tend la main : « Je suis endetté ! » Al-Dardīr appelle cela une intention blâmable. Mais ne confonds pas avec le pauvre qui emprunte pour manger et compte sur la zakât pour rembourser : celui-là n'a rien fait de mal, et on lui donne. La porte se rouvre par la تَوْبَة (tawba), le repentir. L'avis « le meilleur », dit Khalīl, est de lui donner alors.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Endetté pour un péché et sans repentir : il ne reçoit rien, d'un commun accord. Après le repentir, deux avis.", statut: "non_precise" },
+      { auteur: "Muḥammad ibn ʿAbd al-Ḥakam (par al-Mawwāq)", avis: "Quand sa conduite est devenue bonne, on lui donne.", statut: "rajih" },
+      { auteur: "Avis rapporté par Ibn Bashīr (par al-Mawwāq)", avis: "On ne lui donne pas, même après.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : après le repentir, « عَمَّا ذَكَرَ مِنْ الْفَسَادِ وَالْقَصْدِ الذَّمِيمِ فَإِنَّهُ يُعْطَى » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Le repentir rouvre-t-il aussi la porte à celui qui s'est endetté pour toucher la zakât ? Bahrām et al-Kharashī ne l'appliquent qu'au péché. Al-Dardīr et ʿUlaysh l'appliquent aux deux ; al-ʿAdawī, cité par al-Dasūqī, juge cela plus clair."
+    ],
+    exemple: "Fouad a perdu 2 000 euros au jeu et les doit à un ami. Il joue encore : on ne lui donne pas la zakât pour cette dette. Un an plus tard, il a cessé, il regrette, et tout le monde le voit. On peut alors l'aider. Sa voisine Samia, elle, a emprunté pour nourrir ses enfants : on peut l'aider dès maintenant.",
+    erreurs_frequentes: [
+      "Fermer la porte pour toujours à celui qui s'est repenti.",
+      "Traiter comme un tricheur le pauvre qui emprunte pour vivre, en espérant la zakât."
+    ],
+    termes: [
+      { ar: "تَوْبَة", translit: "tawba", def: "Repentir : regretter la faute parce qu'elle est un mal, la cesser et décider de ne plus y revenir." },
+      { ar: "غَارِم", translit: "ghârim", def: "Endetté qui ne peut pas payer : la sixième catégorie de ceux qui reçoivent la zakât." }
+    ],
+    quiz: [
+      { q: "Un homme s'est endetté au jeu et continue de jouer. Lui donne-t-on la zakât pour cette dette ?", choix: ["Non", "Oui, s'il est jeune", "Oui, tout de suite", "Oui, la moitié"], bonne: 0, explication: "« كَشُرْبِ خَمْرٍ وَقِمَارٍ » (al-Dardīr)." },
+      { q: "Il cesse et se repent. Que dit l'avis retenu ?", choix: ["On ne donne qu'à sa famille", "On peut lui donner", "On attend dix ans", "On ne lui donne plus jamais"], bonne: 1, explication: "« إذَا حَسُنَتْ حَالَةُ مَنْ تَدَايَنَ فِي فَسَادٍ أُعْطِيَ مِنْ الزَّكَاةِ » (Muḥammad ibn ʿAbd al-Ḥakam, par al-Mawwāq)." },
+      { q: "Une femme pauvre emprunte pour manger, en comptant sur la zakât pour rembourser. Peut-on lui donner ?", choix: ["Oui, son intention est bonne", "Non, sauf si elle se repent", "Non, c'est une ruse", "Oui, mais une année plus tard"], bonne: 0, explication: "« بِخِلَافِ فَقِيرٍ تَدَايَنَ لِلضَّرُورَةِ نَاوِيًا الْأَخْذَ مِنْهَا فَإِنَّهُ يُعْطَى مِنْهَا لِحُسْنِ قَصْدِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : Rayan a de quoi vivre. Il emprunte pour des vacances de luxe, en pensant : « La zakât paiera. » Que fais-tu ?", choix: ["Tu règles la moitié de sa dette", "Tu ne lui donnes pas ta zakât pour cette dette", "Tu règles toute sa dette", "Tu lui prêtes ta zakât"], bonne: 1, explication: "« وَتَوَسَّعَ فِي الْإِنْفَاقِ بِالدَّيْنِ لِأَجْلِ أَنْ يَأْخُذَ مِنْهَا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "351" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 497 (Shamela 21604, page 496) ; témoins : al-Kharashī et al-ʿAdawī (91/572) ; al-Mawwāq (21611/939–940) ; ʿUlaysh (21614/612–613)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-16c",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 16,
+    titre: "Une fois comptés l'argent qu'il a en main et la part de ses biens dont il peut se passer",
+    titre_ar: "إنْ أَعْطَى مَا بِيَدِهِ مِنْ عَيْنٍ وَفَضْلِ غَيْرِهَا",
+    objectif: "Savoir calculer ce que l'on peut donner à une personne endettée.",
+    matn: "إنْ أَعْطَى مَا بِيَدِهِ مِنْ عَيْنٍ وَفَضْلِ غَيْرِهَا",
+    regle_pratique: "Avant d'aider une personne endettée, compte ce qu'elle peut payer elle-même : son argent, et la part de ses biens dont elle peut se passer. La zakât règle seulement ce qui reste. Si ses biens suffisent à tout payer, elle ne reçoit rien comme endettée.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Tant que ses biens suffisent à payer la dette, elle ne reçoit rien à ce titre."
+    },
+    explication: "Quelqu'un doit quarante dinars, et en a vingt dans son coffre. Peut-il garder ses vingt dinars et demander quarante ? Non. Ses vingt dinars vont d'abord à la dette, et la zakât règle les vingt autres. Khalīl ajoute le « surplus » du reste. Une maison qui vaut cinquante, alors qu'une maison à trente suffirait : la différence, vingt, compte aussi. On ne lui prend pas son toit ; on compte ce qui dépasse. Faut-il attendre qu'il ait vraiment payé et vendu ? Al-Dardīr répond que non : un calcul suffit. On se demande ce qu'il resterait s'il avait tout donné, et c'est ce reste que l'on règle.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Il a mille, il doit deux mille, et une maison et un serviteur sans surplus : il verse ses mille à sa dette ; pour les mille qui restent, il reçoit.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Kharashī)", avis: "Si le surplus règle toute la dette, il n'est plus endetté ; il peut être pauvre.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بَلْ الْمَدَارُ عَلَى إعْطَائِهِ مِنْهَا مَا بَقِيَ عَلَيْهِ عَلَى تَقْدِيرِ إعْطَاءِ مَا بِيَدِهِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Quelle maison lui laisse-t-on ? Celle qui convient à sa condition, dit al-Kharashī. Une maison simplement habitable, répondent al-Dardīr et al-ʿAdawī.",
+      "Ailleurs, l'école fait vendre la maison de celui qui ne peut plus payer, et il devient locataire. Al-Dasūqī signale l'écart : la règle d'ici viserait celui que cela mettrait en danger."
+    ],
+    exemple: "Selma doit 5 000 euros. Elle a 1 500 euros sur son compte et une moto de collection, dont elle peut se passer, qui en vaut 2 000. Elle peut donc payer 3 500 euros. La zakât peut régler les 1 500 euros qui restent. Son logement, modeste, n'entre pas dans le compte.",
+    erreurs_frequentes: [
+      "Régler toute la dette de quelqu'un sans regarder ce qu'il peut payer lui-même.",
+      "Exiger d'une personne endettée qu'elle vende le logement modeste où elle vit."
+    ],
+    termes: [
+      { ar: "عَيْن", translit: "ʿayn", def: "Ici, l'or et l'argent, par opposition aux objets et aux marchandises." },
+      { ar: "غَارِم", translit: "ghârim", def: "Endetté qui ne peut pas payer : la sixième catégorie de ceux qui reçoivent la zakât." }
+    ],
+    quiz: [
+      { q: "Un homme doit quarante dinars et en possède vingt. Combien la zakât peut-elle régler ?", choix: ["Dix dinars", "Quarante dinars", "Vingt dinars", "Rien"], bonne: 2, explication: "« فَإِنَّهُ لَا يُعْطَى شَيْئًا مِنْ الزَّكَاةِ إلَّا بَعْدَ إعْطَاءِ الْعِشْرِينَ الَّتِي بِيَدِهِ لِلْغُرَمَاءِ » (al-Kharashī)." },
+      { q: "Une personne doit trente dinars. Elle habite une maison qui en vaut cent, alors qu'une maison à soixante lui suffirait. Que reçoit-elle comme endettée ?", choix: ["Rien : le surplus couvre la dette", "Dix dinars", "Soixante dinars", "Trente dinars"], bonne: 0, explication: "« إذْ لَمْ يَبْقَ عَلَيْهِ شَيْءٌ مِنْ الدَّيْنِ » (al-Kharashī)." },
+      { q: "Doit-elle avoir réellement tout versé avant de recevoir ?", choix: ["Oui, sauf en voyage", "Non, un calcul suffit", "Oui, devant un juge", "Oui, depuis une année"], bonne: 1, explication: "« عَلَى تَقْدِيرِ إعْطَاءِ مَا بِيَدِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : Amin doit 900 euros. Il en a 300, et des objets inutiles qui en valent 200. Combien peux-tu régler avec ta zakât ?", choix: ["600 euros", "700 euros", "900 euros", "400 euros"], bonne: 3, explication: "« إلَّا أَنْ يُؤَدِّيَ الْأَلْفَ فِي دَيْنِهِ فَيَتَبَقَّى عَلَيْهِ أَلْفٌ فَحِينَئِذٍ يُعْطَى » (al-Mudawwana, par al-Mawwāq) ; ici, 900 − 300 − 200 = 400." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "351" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr et les témoins.",
+      "Al-Dardīr porte « إنْ أُعْطِيَ » ; le titre arabe suit les autres textes (n° 1762).",
+      "Les sommes en euros des exemples sont une illustration de notre part.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 497 (Shamela 21604, page 496) ; témoins : al-Kharashī et al-ʿAdawī (91/572) ; al-Mawwāq (21611/940) ; ʿUlaysh (21614/613)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-16d",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 16,
+    titre: "Le combattant",
+    titre_ar: "وَمُجَاهِدٌ",
+    objectif: "Connaître la septième catégorie, celle du combattant, telle que l'école l'entendait.",
+    matn: "وَمُجَاهِدٌ",
+    regle_pratique: "Règle ancienne, liée aux armées de l'autorité. Septième catégorie : celui qui part combattre dans l'armée des musulmans, ou qui garde une frontière menacée, recevait une part de la zakât.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Le Coran parle de dépenser « dans le chemin de Dieu ». L'école y lit l'armée envoyée par l'autorité, et ceux qui gardaient les frontières : c'est le رِبَاط (ribât). Qui pouvait recevoir cette part ? Celui à qui ce devoir s'adressait : un homme musulman, libre, adulte et capable, et qui ne descende pas de Hāshim. Il fallait aussi qu'il soit réellement engagé, en route ou sur place. Et celui qui a seulement pris la décision de partir ? Les commentateurs en discutent. On craignait une chose toute simple : que l'homme prenne l'argent et reste chez lui. La fiche 19 dit ce que l'on faisait alors.",
+    aqwal: [
+      { auteur: "Abū ʿUmar (par al-Mawwāq)", avis: "« Dans le chemin de Dieu » désigne l'armée et la garde des frontières.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par ʿUlaysh)", avis: "On donne aussi à celui qui a décidé de partir.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Bāqī (par al-Dasūqī)", avis: "On ne donne qu'à celui qui est déjà en route ou sur place.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « أَيْ الْمُتَلَبِّسُ بِهِ إنْ كَانَ مِمَّنْ يَجِبُ عَلَيْهِ » (al-Dardīr) : celui qui y est engagé, et à qui ce devoir s'adresse.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Celui qui a seulement décidé de partir : ʿAbd al-Bāqī refuse ; al-Bunānī et ʿUlaysh acceptent, d'après Ibn ʿArafa."
+    ],
+    exemple: "Autrefois, Hamid part avec l'armée du gouverneur garder un fort sur la côte. Il laisse son champ pour six mois. On lui donne une part de la zakât. Son voisin Jalal dit qu'il partira « peut-être au printemps » : on ne lui donne rien pour l'instant.",
+    erreurs_frequentes: [
+      "Chercher dans cette règle une application aux conflits d'aujourd'hui.",
+      "Donner à cette catégorie un sens que les textes ne lui donnent pas."
+    ],
+    termes: [
+      { ar: "رِبَاط", translit: "ribât", def: "Garde d'une frontière exposée, dans les armées d'autrefois." }
+    ],
+    quiz: [
+      { q: "Qui l'école lit-elle derrière les mots « dans le chemin de Dieu » ?", choix: ["Tous les voyageurs", "Les marchands", "L'armée de l'autorité et ceux qui gardaient les frontières", "Les constructeurs de routes"], bonne: 2, explication: "« وَذَلِكَ الْجِهَادُ وَالرِّبَاطُ » (Abū ʿUmar, par al-Mawwāq)." },
+      { q: "Celui qui garde une frontière est-il compris ?", choix: ["Non", "Seulement après un an", "Seulement s'il est pauvre", "Oui"], bonne: 3, explication: "« وَيَدْخُلُ فِيهِ الْمُرَابِطُ » (al-Dardīr)." },
+      { q: "Un homme a seulement pris la décision de partir. Que dit Ibn ʿArafa ?", choix: ["On lui prête une somme", "On peut lui donner", "On attend son retour", "On ne lui donne rien"], bonne: 1, explication: "« يُعْطَى مَنْ عَزَمَ عَلَى الْخُرُوجِ لِلْجِهَادِ أَوْ السَّفَرِ لَهُ » (Ibn ʿArafa, par ʿUlaysh)." },
+      { q: "Mise en situation : tu lis cette fiche, et un inconnu te demande ta zakât pour des combattants d'un pays lointain. Que t'apprend ce texte ?", choix: ["Rien sur ce cas : il parle des armées d'autrefois, sous l'autorité", "Que tu dois donner", "Que la moitié de ta zakât lui revient", "Que tu dois partir toi-même"], bonne: 0, explication: "« وَهُوَ شَخْصٌ يُرْسِلُهُ الْإِمَامُ » (al-Kharashī, à propos de l'éclaireur, fiche 17b) : les textes parlent de personnes envoyées par l'autorité." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "351" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr et les témoins.",
+      "Cette fiche expose un texte ancien, qui parle des armées envoyées par l'autorité de l'époque. Elle ne dit rien des conflits d'aujourd'hui et ne peut pas servir à justifier l'envoi d'argent à un groupe armé.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 497 (Shamela 21604, page 496) ; témoins : al-Kharashī et al-ʿAdawī (91/572–573) ; al-Mawwāq (21611/940–941) ; ʿUlaysh (21614/613)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-17",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 17,
+    titre: "Et son équipement",
+    titre_ar: "وَآلَتُهُ",
+    objectif: "Savoir ce que la septième part payait, en plus de la personne.",
+    matn: "وَآلَتُهُ",
+    regle_pratique: "Règle ancienne, liée aux armées de l'autorité. La zakât payait aussi l'équipement du combattant. Cet équipement restait à l'armée ; il ne devenait pas la propriété de celui qui s'en servait.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Nourrir un homme ne suffit pas : il lui faut de quoi remplir sa tâche. Al-Dardīr cite l'épée et la lance. Al-ʿAdawī précise un point utile : ce matériel reste pour les suivants. Al-Dasūqī en tire une conséquence. Celui qui s'en sert peut même descendre de Hāshim, puisqu'il ne reçoit rien pour lui. Al-Ḥaṭṭāb s'arrête sur un emploi inattendu, rapporté d'Ibn ʿAbd al-Ḥakam : la même part pouvait servir à faire la paix avec l'ennemi. Payer pour que la guerre s'arrête entre donc aussi, pour lui, dans cette dépense.",
+    aqwal: [
+      { auteur: "Ibn ʿAbd al-Ḥakam (par al-Lakhmī, chez al-Ḥaṭṭāb)", avis: "Cette part peut aussi servir à faire la paix avec l'ennemi.", statut: "non_precise" },
+      { auteur: "Al-Kharashī", avis: "Elle paie l'équipement du combattant.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « كَسَيْفٍ وَرُمْحٍ تُشْتَرَى مِنْهَا » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb retient seulement l'ajout d'Ibn ʿAbd al-Ḥakam sur la paix ; il note qu'Ibn ʿArafa, Bahrām et Zarrūq l'ont repris."
+    ],
+    divergences: [
+      "Le descendant de Hāshim ne reçoit pas la zakât comme combattant, mais il peut se servir de cet équipement (al-Dasūqī)."
+    ],
+    exemple: "Autrefois, un gouverneur achète avec la zakât vingt selles pour les hommes qui gardent la côte. Après six mois, ces hommes rentrent chez eux. Les selles restent au fort, pour ceux qui prennent leur place. La même année, le gouverneur verse une somme à un chef voisin, qui accepte de faire la paix.",
+    erreurs_frequentes: [
+      "Croire que cet équipement appartenait à celui qui l'utilisait.",
+      "Chercher dans cette règle une application aux conflits d'aujourd'hui."
+    ],
+    termes: [
+      { ar: "رِبَاط", translit: "ribât", def: "Garde d'une frontière exposée, dans les armées d'autrefois." }
+    ],
+    quiz: [
+      { q: "Que devenait l'équipement acheté avec la zakât ?", choix: ["Il était rendu au donateur", "Il était à celui qui s'en servait", "Il restait à l'armée", "Il était vendu chaque année"], bonne: 2, explication: "« وَيَبْقَى ذَلِكَ لِلْمُجَاهِدِينَ » (al-ʿAdawī)." },
+      { q: "À quel autre emploi Ibn ʿAbd al-Ḥakam étend-il cette part ?", choix: ["À faire la paix avec l'ennemi", "À construire des écoles", "À acheter des terres", "À payer les juges"], bonne: 0, explication: "« وَفِي صُلْحِ الْعَدُوِّ » (Ibn ʿAbd al-Ḥakam, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi un descendant de Hāshim pouvait-il utiliser cet équipement ?", choix: ["Parce qu'il était riche", "Parce qu'il n'en devenait pas propriétaire", "Parce qu'il l'avait payé", "Parce qu'il était plus fort"], bonne: 1, explication: "« لِأَنَّهَا تَبْقَى لِلْجِهَادِ وَلَا يَأْخُذُهَا » (al-Dasūqī)." },
+      { q: "Mise en situation : autrefois, un homme rentre de l'armée et veut garder l'épée que la zakât avait payée. Que lui dit-on ?", choix: ["Qu'il en garde la moitié", "Qu'il peut la vendre", "Qu'elle doit rester à l'armée", "Qu'elle est à lui"], bonne: 2, explication: "« وَيَبْقَى ذَلِكَ لِلْمُجَاهِدِينَ » (al-ʿAdawī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "351" },
+    alertes: [
+      "Cette fiche expose un texte ancien, qui parle des armées envoyées par l'autorité de l'époque. Elle ne dit rien des conflits d'aujourd'hui et ne peut pas servir à justifier l'envoi d'argent à un groupe armé.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 497 (Shamela 21604, page 496) ; témoins : al-Kharashī et al-ʿAdawī (91/573) ; al-Mawwāq (21611/940–941) ; ʿUlaysh (21614/613)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-07-17b",
+    kitab: "zak", bab: "01", fasl: "07", ordre: 17,
+    titre: "Même s'il est riche ; et l'éclaireur ; mais ni rempart ni navire",
+    titre_ar: "وَلَوْ غَنِيًّا كَجَاسُوسٍ لَا سُورٍ وَمَرْكَبٍ",
+    objectif: "Savoir où s'arrête la septième part : personnes oui, constructions non.",
+    matn: "وَلَوْ غَنِيًّا كَجَاسُوسٍ لَا سُورٍ وَمَرْكَبٍ",
+    regle_pratique: "Règle ancienne, liée aux armées de l'autorité. Le combattant recevait cette part même s'il était riche, et l'éclaireur envoyé par l'autorité aussi, même non musulman. Mais, selon Khalīl, la zakât ne payait ni rempart ni navire. Les travaux publics, comme les ponts, n'en font pas partie non plus.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Pourquoi donner à un riche ? Parce qu'on ne l'aide pas pour sa pauvreté : il laisse ses affaires et risque sa vie pour les autres. ʿĪsā ibn Dīnār pensait le contraire, mais son avis est faible. L'éclaireur informe l'autorité de ce que prépare l'ennemi. Il peut être un كَافِر (kâfir), un non-musulman, car c'est son service que l'on paie. Et les murs de la ville ? Khalīl les écarte, avec Ibn Bashīr, qui dit cet avis répandu. D'autres protestent : Ibn ʿAbd al-Ḥakam les accepte, et Ibn ʿAbd as-Salām trouve que c'est l'avis juste. Al-Kharashī en tire une leçon plus large : mosquées, ponts et linceuls ne sont pas dans la liste des huit.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Kharashī)", avis: "Le combattant reçoit, même riche.", statut: "mashhur" },
+      { auteur: "ʿĪsā ibn Dīnār (par al-Dasūqī)", avis: "S'il a de quoi suffire à son expédition, il ne reçoit rien.", statut: "qawl" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Ni rempart ni navire.", statut: "mashhur" },
+      { auteur: "Ibn ʿAbd al-Ḥakam ; Ibn ʿAbd as-Salām le dit juste (par al-Dasūqī)", avis: "La zakât peut payer remparts et navires.", statut: "rajih" },
+      { auteur: "Ibn al-Jallāb (par al-Kharashī)", avis: "On ne la dépense pas hors des huit emplois : ni mosquées, ni ponts, ni linceuls.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour le riche et l'éclaireur : « فَيُعْطَى وَلَوْ كَافِرًا » (al-Dardīr). Pour les remparts et les navires, al-Dardīr suit Khalīl, mais al-Dasūqī rapporte que d'autres savants jugent l'avis contraire plus juste.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Remparts et navires : al-Mawwāq reproche à Khalīl d'avoir suivi Ibn Bashīr, le seul, à sa connaissance, à les refuser. Al-Lakhmī ne rapporte que la permission, et Khalīl lui-même la trouve plus claire dans at-Tawḍīḥ (al-Dasūqī).",
+      "Le savant, le juge et le mufti ne reçoivent pas la zakât, sauf si le trésor public ne leur verse pas ce qui leur revient. Faut-il alors qu'ils soient pauvres ? Oui, selon l'avis le plus fort (ʿUlaysh) ; non, selon al-Lakhmī et Ibn Rushd."
+    ],
+    exemple: "Autrefois, Taher, riche propriétaire, sert un an dans le fort de la côte : il reçoit sa part. Un marchand non musulman, envoyé par le gouverneur, revient dire où se trouve la flotte ennemie : on le paie aussi. Le mur du fort s'écroule : selon Khalīl, la zakât ne paie pas sa réparation.",
+    erreurs_frequentes: [
+      "Employer sa zakât à un pont, une route ou une mosquée, en pensant à cette catégorie.",
+      "Chercher dans cette règle une application aux conflits d'aujourd'hui."
+    ],
+    termes: [
+      { ar: "كَافِر", translit: "kâfir", def: "Non-musulman : celui qui ne professe pas l'islam." },
+      { ar: "رِبَاط", translit: "ribât", def: "Garde d'une frontière exposée, dans les armées d'autrefois." }
+    ],
+    quiz: [
+      { q: "Un homme riche sert dans l'armée de l'autorité. Reçoit-il cette part, selon l'avis répandu ?", choix: ["Oui, la moitié", "Seulement s'il s'endette", "Non", "Oui"], bonne: 3, explication: "« وَلَوْ كَانَ غَنِيًّا عَلَى الْمَشْهُورِ » (al-Kharashī)." },
+      { q: "Selon Khalīl, la zakât paie-t-elle un rempart ?", choix: ["Non", "Oui, toujours", "Oui, si les pauvres le construisent", "Oui, une année sur deux"], bonne: 0, explication: "« أَنَّ الزَّكَاةَ لَا يَجُوزُ عَمَلُ سُورٍ مِنْهَا وَلَا مَرْكَبٍ عَلَى الْمَشْهُورِ » (al-Kharashī)." },
+      { q: "Qui n'est pas de cet avis ?", choix: ["Al-Dardīr", "Al-Kharashī", "Ibn Bashīr", "Ibn ʿAbd al-Ḥakam"], bonne: 3, explication: "« مَا لِابْنِ عَبْدِ الْحَكَمِ فَيَجُوزُ عِنْدَهُ عَمَلُ الْأَسْوَارِ وَالْمَرَاكِبِ مِنْهَا » (al-Dasūqī)." },
+      { q: "Mise en situation : ta ville collecte de l'argent pour réparer un pont. Peux-tu y mettre ta zakât ?", choix: ["Oui, si tu habites à côté", "Oui, puisque tout le monde y passe", "Non, ce n'est pas l'un des huit emplois", "Oui, à la place des pauvres"], bonne: 2, explication: "« مِنْ عِمَارَةِ الْمَسَاجِدِ أَوْ بِنَاءِ الْقَنَاطِرِ أَوْ تَكْفِينِ الْمَوْتَى » (Ibn al-Jallāb, par al-Kharashī), parmi les emplois refusés." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "351" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr et les témoins.",
+      "Cette fiche expose un texte ancien, qui parle des armées envoyées par l'autorité de l'époque. Elle ne dit rien des conflits d'aujourd'hui et ne peut pas servir à justifier l'envoi d'argent à un groupe armé.",
+      "ʿUlaysh porte « لَا سُوَرٍ » ; le titre arabe suit les autres textes (n° 1763).",
+      "Texte : al-Mawwāq (21611/941) porte « فِي مَعْنَى الْمُعَارَضَةِ وَالْأُجْرَةِ » ; lire « الْمُعَاوَضَةِ », « une contrepartie », d'après le sens (n° 1789).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 497 (Shamela 21604, page 496) ; témoins : al-Kharashī et al-ʿAdawī (91/573) ; al-Mawwāq (21611/940–941) ; ʿUlaysh (21614/613)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-302 */
 ]);
