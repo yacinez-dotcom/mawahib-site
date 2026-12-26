@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 12 — v1.0
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 12 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl zak-01-08 (la zakât al-fitr).
    v1.0 : unité 310 — zak-01-08-01 à -05b, la mesure, qui la doit, le moment, l'aliment (Mawāhib, t. 2, p. 364–370 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 504–506) (2026-12-26) ; n° 1811 à 1815 ; témoins : al-Kharashī et al-ʿAdawī
-          (91/581–583), al-Mawwāq (21611/959–964), ʿUlaysh (21614/623–625). */
+          (91/581–583), al-Mawwāq (21611/959–964), ʿUlaysh (21614/623–625).
+   v1.1 : unité 311 — zak-01-08-06 à -07, pour qui on la donne, et le meilleur moment (Mawāhib, t. 2, p. 370–373 ;
+          al-Dardīr / al-Dasūqī, t. 1, p. 506–507) (2026-12-26) ; témoins : al-Kharashī et al-ʿAdawī (91/583–585),
+          al-Mawwāq (21611/964–966), ʿUlaysh (21614/625–627). */
 App.data.ajouterFiches([
   /* Unité 310 — zak-01-08-01 à -05b : la mesure, qui la doit, le moment, l'aliment */
   {
@@ -328,6 +331,350 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 505–506 (Shamela 21604, pages 504–505) ; témoins : al-Kharashī et al-ʿAdawī (91/583) ; al-Mawwāq (21611/963) ; ʿUlaysh (21614/625)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-310 */
+  /* Unité 311 — zak-01-08-06 à -07 : pour qui on la donne, et le meilleur moment */
+  {
+    id: "zak-01-08-06",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 6,
+    titre: "On la donne aussi pour les musulmans que l'on doit faire vivre : la famille et l'épouse",
+    titre_ar: "وَعَنْ كُلِّ مُسْلِمٍ يَمُونُهُ بِقَرَابَةٍ أَوْ زَوْجِيَّةٍ",
+    objectif: "Savoir pour quelles personnes on doit donner la zakât al-fitr.",
+    matn: "وَعَنْ كُلِّ مُسْلِمٍ يَمُونُهُ بِقَرَابَةٍ أَوْ زَوْجِيَّةٍ",
+    regle_pratique: "Donne une mesure pour toi, et une mesure pour chaque musulman que tu dois faire vivre : tes jeunes enfants, tes parents s'ils sont pauvres, et ton épouse, même si elle est riche.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Regarde autour de ta table. Qui dois-tu nourrir, non par gentillesse, mais parce que c'est ton devoir ? Voilà pour qui tu donnes. C'est la même liste que pour la نَفَقَة (nafaqa), l'entretien. Deux portes y mènent ici. La famille : tes fils jusqu'à la puberté, tes filles jusqu'à leur vie d'épouse, ton père et ta mère s'ils n'ont rien. Le mariage : ton épouse, qu'elle soit pauvre ou riche. Et les autres ? Tu élèves l'enfant de ta femme, né d'un premier mariage ; tu loges et nourris un employé. C'est généreux, ou c'est un salaire. Mais tu ne dois pas la zakât al-fitr pour eux, d'un commun accord, dit Ibn Nājī à propos de l'enfant que l'on a choisi de prendre en charge.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "L'homme la donne pour toutes les personnes musulmanes qu'il est obligé d'entretenir.", statut: "non_precise" },
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Il la donne pour son épouse, même riche.", statut: "non_precise" },
+      { auteur: "Ibn Nājī (par al-Ḥaṭṭāb)", avis: "On ne la doit pas pour un enfant que l'on a pris en charge de son plein gré, comme celui de son épouse.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Ḥaṭṭāb)", avis: "On la donne pour une femme répudiée que l'on peut encore reprendre ; non pour celle dont le divorce est définitif, même enceinte.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : les enfants, « كَالْأَوْلَادِ الذُّكُورِ لِلْبُلُوغِ وَالْإِنَاثِ لِلدُّخُولِ », et les parents pauvres (al-Dardīr) ; l'épouse aussi.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un mari est trop pauvre pour entretenir sa femme : elle ne peut pas compter sur lui. Si elle reste avec lui et se nourrit elle-même, elle donne aussi sa propre zakât al-fitr (aṭ-Ṭirāz).",
+      "Il peut la nourrir, mais il ne lui reste rien pour la zakât al-fitr : ni lui ni elle ne la doivent. Il est recommandé à la femme de la donner (aṭ-Ṭirāz).",
+      "On la doit pour l'épouse une fois que la vie commune a commencé, ou qu'elle a été demandée (Ibn Yūnus)."
+    ],
+    divergences: [
+      "Un grand enfant capable de gagner sa vie : s'il veut que son père la donne pour lui, il doit en être informé, car il faut une intention. Pour un petit enfant, ce n'est pas nécessaire (al-ʿAdawī, d'après Ibn Farḥūn)."
+    ],
+    exemple: "Sofia et Rachid ont deux enfants de six et neuf ans. La mère de Rachid, veuve et sans ressources, vit grâce à lui. Rachid donne cinq mesures : pour lui, pour Sofia, qui a pourtant un bon salaire, pour les deux enfants et pour sa mère. Le fils que Sofia a eu d'un premier mariage vit avec eux : Rachid n'est pas obligé de donner pour lui.",
+    erreurs_frequentes: [
+      "Donner pour soi seul en oubliant ceux que l'on fait vivre.",
+      "Croire que l'épouse riche doit donner sa propre part.",
+      "Croire que l'on doit donner pour toute personne que l'on héberge."
+    ],
+    termes: [
+      { ar: "نَفَقَة", translit: "nafaqa", def: "Entretien : ce que l'on doit à un proche pour vivre, nourriture, vêtement et logement." },
+      { ar: "رَجْعِيَّة", translit: "rajʿiyya", def: "Femme répudiée de façon réversible : le mari peut encore la reprendre pendant son délai." },
+      { ar: "عِيَال", translit: "ʿiyâl", def: "Les siens : les personnes que l'on doit faire vivre." }
+    ],
+    quiz: [
+      { q: "Pour qui un homme doit-il donner, en plus de lui-même ?", choix: ["Pour tous ses voisins", "Pour personne d'autre", "Pour tous ses invités de la fête", "Pour les musulmans qu'il est obligé d'entretenir"], bonne: 3, explication: "« عَنْ نَفْسِهِ، وَصَاعٌ عَنْ كُلِّ مُسْلِمٍ يَمُونُهُ » (al-Kharashī)." },
+      { q: "Son épouse est riche. Donne-t-il quand même pour elle ?", choix: ["Oui", "Oui, la moitié", "Non, elle donne elle-même", "Non, sauf si elle le demande"], bonne: 0, explication: "« فَيُخْرِجُ عَنْهَا، وَإِنْ كَانَتْ مَلِيئَةً » (al-Ḥaṭṭāb)." },
+      { q: "Il élève de son plein gré l'enfant d'un premier mariage de sa femme. Doit-il donner pour lui ?", choix: ["Oui, après dix ans", "Oui, deux mesures", "Oui", "Non"], bonne: 3, explication: "« لَا يَلْزَمُهُ أَنْ يُخْرِجَ عَنْهُ زَكَاةَ الْفِطْرِ بِاتِّفَاقٍ » (Ibn Nājī, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Karim vit avec sa femme, trois jeunes enfants et son père, pauvre, qu'il fait vivre. Combien de mesures donne-t-il ?", choix: ["Cinq", "Six", "Quatre", "Une"], bonne: 1, explication: "« وَالْوَالِدَيْنِ الْفَقِيرَيْنِ » (al-Dardīr) : lui, sa femme, trois enfants et son père font six." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "370-372" },
+    alertes: [
+      "Texte : ʿUlaysh porte « بِقَرَابَةِ زَوْجِيَّةٍ » ; il manque « أَوْ », « ou » (n° 1805).",
+      "La règle décrit l'entretien selon l'école malikite. Elle ne dit rien des lois d'aujourd'hui sur le mariage ou les pensions.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 506 (Shamela 21604, page 505) ; témoins : al-Kharashī et al-ʿAdawī (91/583–584) ; al-Mawwāq (21611/964–965) ; ʿUlaysh (21614/625)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-06b",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 6,
+    titre: "Et même pour l'épouse de son père, et pour leur domestique esclave (droit ancien)",
+    titre_ar: "وَإِنْ لِأَبٍ وَخَادِمِهَا",
+    objectif: "Savoir ce que l'on doit pour l'épouse de son père.",
+    matn: "وَإِنْ لِأَبٍ وَخَادِمِهَا",
+    regle_pratique: "Si ton père est pauvre et que tu dois le faire vivre, donne aussi une mesure pour son épouse, même si elle n'est pas ta mère. La suite de la règle, sur leur domestique esclave, relève du droit ancien.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Ton père s'est remarié. Il n'a plus rien, et c'est toi qui le fais vivre. Peux-tu nourrir ton père et laisser sa femme regarder ? Non : ton devoir s'étend à elle. La zakât al-fitr suit le même chemin. Khalīl ajoute « et son domestique ». Au temps de ces textes, il s'agissait d'un esclave au service de la maison. Al-Dardīr le précise : un domestique payé n'est pas concerné, même quand on doit le nourrir. Ce second point est encore utile à savoir : pour une personne que l'on emploie, on ne donne rien, même si elle est nourrie et logée. Elle donne pour elle-même.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb, Aṣbagh, Ibn ʿAbd al-Ḥakam et Ibn al-Mājishūn (par al-Mawwāq)", avis: "On la donne pour l'épouse d'un père pauvre, et pour son domestique (droit ancien).", statut: "non_precise" },
+      { auteur: "Mālik (par Abū ʿUmar, cité par al-Mawwāq)", avis: "On ne la doit pas pour la personne que l'on emploie.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour l'épouse du père, qu'elle soit la mère ou une autre ; pour le domestique, seulement s'il est esclave, « لَا بِأُجْرَةٍ، وَإِنْ لَزِمَهُ نَفَقَتُهُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Droit ancien : on ne la devait que pour un seul domestique, sauf si l'épouse était d'un rang qui en demandait plusieurs."
+    ],
+    divergences: [
+      "Combien de domestiques ? Al-Dasūqī cite trois avis : un seul, deux, ou tous ceux que demande le rang de la maison (droit ancien)."
+    ],
+    exemple: "Le père d'Anouar, âgé et sans revenu, vit avec sa seconde épouse, Mina. Anouar paie tout pour eux. À la fin du ramadan, il donne une mesure pour son père et une pour Mina. L'aide ménagère, qu'il paie chaque mois, donne la sienne elle-même.",
+    erreurs_frequentes: [
+      "Donner pour son père et oublier son épouse, parce qu'elle n'est pas sa mère.",
+      "Croire que l'on doit donner pour une personne que l'on emploie."
+    ],
+    termes: [
+      { ar: "نَفَقَة", translit: "nafaqa", def: "Entretien : ce que l'on doit à un proche pour vivre, nourriture, vêtement et logement." }
+    ],
+    quiz: [
+      { q: "Tu fais vivre ton père, qui est pauvre et remarié. Donnes-tu pour sa femme ?", choix: ["Oui", "Non, elle n'est pas ta mère", "Oui, si elle a des enfants", "Non, sauf si elle est malade"], bonne: 0, explication: "« يُؤَدِّيهَا عَنْ زَوْجَةِ أَبِيهِ الْفَقِيرِ وَخَادِمِهَا » (al-Mawwāq)." },
+      { q: "À quelle condition, selon al-Kharashī ?", choix: ["Que le père soit âgé", "Que l'épouse le demande", "Que le père soit pauvre", "Qu'ils habitent chez toi"], bonne: 2, explication: "« يُرِيدُ إذَا كَانَ الْأَبُ فَقِيرًا » (al-Kharashī)." },
+      { q: "Tu emploies quelqu'un, nourri et logé. Dois-tu donner pour lui ?", choix: ["Oui, la moitié", "Non", "Oui", "Oui, s'il est étranger"], bonne: 1, explication: "« لَا زَكَاةَ عَلَى الرَّجُلِ فِي أَجِيرِهِ » (Mālik, par al-Mawwāq)." },
+      { q: "Mise en situation : Myriam fait vivre son père pauvre et la femme de celui-ci. Elle n'a pas d'enfant et vit seule. Combien de mesures donne-t-elle ?", choix: ["Quatre", "Deux", "Une", "Trois"], bonne: 3, explication: "« يُؤَدِّيهَا عَنْ زَوْجَةِ أَبِيهِ الْفَقِيرِ » (al-Mawwāq) : elle-même, son père et l'épouse de son père." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "371" },
+    alertes: [
+      "Même « ص » que la fiche 06.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 506 (Shamela 21604, page 505) ; témoins : al-Kharashī et al-ʿAdawī (91/584) ; al-Mawwāq (21611/965) ; ʿUlaysh (21614/625)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-06c",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 6,
+    titre: "Et pour son esclave, même en fuite si l'on espère son retour (droit ancien)",
+    titre_ar: "أَوْ رِقٍّ وَلَوْ مُكَاتَبًا وَآبِقًا رُجِيَ",
+    objectif: "Connaître une règle ancienne sur l'esclave.",
+    matn: "أَوْ رِقٍّ وَلَوْ مُكَاتَبًا وَآبِقًا رُجِيَ",
+    regle_pratique: "Droit ancien. Le maître donnait une mesure pour chacun de ses esclaves musulmans. Il la donnait même pour celui qui rachetait sa liberté par versements, et pour celui qui s'était enfui, si l'on espérait encore son retour.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Cette règle relève du droit ancien ; on la lit pour comprendre le texte de Khalīl. C'est la troisième cause d'entretien, après la famille et le mariage : le رِقّ (riqq), l'esclavage. L'esclave ne donnait rien, puisque son maître devait le nourrir ; c'était donc au maître de donner. Deux cas faisaient débat. Le مُكَاتَب (moukâtab) rachetait sa liberté et se nourrissait lui-même : pourquoi le maître donnait-il encore pour lui ? Parce qu'il restait esclave tant qu'il devait une seule pièce, répond al-Dardīr. L'esclave en fuite, آبِق (âbiq) : le maître donnait pour lui s'il avait une chance de revenir. Sans espoir, il ne devait plus rien.",
+    aqwal: [
+      { auteur: "Al-Mudawwana (par al-Mawwāq)", avis: "L'esclave qui se rachète se nourrit lui-même, et le maître donne la zakât al-fitr pour lui.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (par al-Ḥaṭṭāb)", avis: "On ne la doit pas pour lui ; ou bien il la doit lui-même.", statut: "qawl" },
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Le maître la donne pour l'esclave en fuite dont il espère le retour, non pour celui qu'il n'espère plus.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِأَنَّهُ رَقِيقٌ مَا بَقِيَ عَلَيْهِ دِرْهَمٌ » (al-Dardīr) ; pour celui qui n'est plus espéré, « وَإِلَّا لَمْ تَلْزَمْهُ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Même règle pour l'esclave pris de force par un tiers : le maître donnait pour lui s'il espérait le retrouver.",
+      "On ne donnait pas pour l'esclave de son esclave (al-Mudawwana)."
+    ],
+    divergences: [],
+    exemple: "Autrefois, un marchand a trois esclaves musulmans. Le premier se rachète et n'a plus qu'un versement à faire. Le deuxième s'est enfui la semaine passée, et on l'a vu dans la ville voisine. Le troisième a disparu depuis des années. Le marchand donne deux mesures.",
+    erreurs_frequentes: [
+      "Chercher à appliquer cette règle aujourd'hui.",
+      "La confondre avec le cas d'une personne que l'on emploie (fiche 06b)."
+    ],
+    termes: [
+      { ar: "رِقّ", translit: "riqq", def: "Esclavage : l'état de l'esclave ; droit classique." },
+      { ar: "مُكَاتَب", translit: "moukâtab", def: "Esclave qui avait convenu avec son maître de racheter sa liberté par versements." },
+      { ar: "آبِق", translit: "âbiq", def: "Esclave en fuite." }
+    ],
+    quiz: [
+      { q: "Droit ancien : qui donnait la zakât al-fitr de l'esclave ?", choix: ["Personne", "Lui-même", "Son maître", "Le trésor public"], bonne: 2, explication: "« وَعَنْ كُلِّ مُسْلِمٍ يَمُونُهُ … أَوْ رِقٍّ » (Khalīl)." },
+      { q: "Pourquoi le maître donnait-il encore pour celui qui se rachetait ?", choix: ["Il habitait chez lui", "Il ne savait pas compter", "Il était trop jeune", "Il restait esclave tant qu'il devait une pièce"], bonne: 3, explication: "« لِأَنَّهُ رَقِيقٌ مَا بَقِيَ عَلَيْهِ دِرْهَمٌ » (al-Dardīr)." },
+      { q: "Et pour l'esclave en fuite que l'on n'espérait plus revoir ?", choix: ["Le maître devait deux mesures", "L'esclave devait payer une amende", "Le maître ne devait rien", "Le maître devait une mesure"], bonne: 2, explication: "« وَإِلَّا لَمْ تَلْزَمْهُ » (al-Dardīr)." },
+      { q: "Mise en situation : autrefois, un homme vivait seul. Il avait un esclave musulman qui se rachetait, et un autre, en fuite, attendu d'un jour à l'autre. Combien de mesures donnait-il en tout ?", choix: ["Deux", "Trois", "Une", "Quatre"], bonne: 1, explication: "« فَأَمَّا مَنْ يَرْتَجِيهِ لِقُرْبِهِ فَهِيَ عَلَيْهِ عَنْهُ » (Mālik, par al-Mawwāq) : lui et les deux esclaves." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "370-372" },
+    alertes: [
+      "Même « ص » que la fiche 06. Il porte « رَجَى » ; lire « رُجِيَ », « dont on espère le retour » (n° 1805).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 506–507 (Shamela 21604, pages 505–506) ; témoins : al-Kharashī et al-ʿAdawī (91/584–585) ; al-Mawwāq (21611/965) ; ʿUlaysh (21614/625–626)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-06d",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 6,
+    titre: "L'esclave vendu sous condition, ou prêté pour servir : qui la donne pour lui ? (droit ancien)",
+    titre_ar: "وَمَبِيعًا بِمُوَاضَعَةٍ أَوْ خِيَارٍ وَمُخْدَمًا إلَّا لِحُرِّيَّةٍ فَعَلَى مُخْدَمِهِ",
+    objectif: "Connaître une règle ancienne sur l'esclave vendu ou prêté.",
+    matn: "وَمَبِيعًا بِمُوَاضَعَةٍ أَوْ خِيَارٍ وَمُخْدَمًا إلَّا لِحُرِّيَّةٍ فَعَلَى مُخْدَمِهِ",
+    regle_pratique: "Droit ancien. Un esclave était vendu, mais la vente n'était pas encore définitive : le vendeur donnait pour lui. Un esclave était prêté à quelqu'un pour le servir : son propriétaire donnait pour lui, sauf s'il devait être libre à la fin ; c'était alors à celui qu'il servait.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Cette règle relève du droit ancien. Une seule question la traverse : à qui revient la charge pendant un entre-deux ? Première situation, la vente en suspens. Soit l'acheteur a quelques jours pour se décider : c'est le خِيَار (khiyâr). Soit l'on attend de savoir si une femme esclave est enceinte avant de la remettre à l'acheteur : c'est la مُوَاضَعَة (mouwâdaʿa). La fête tombe pendant ces jours-là ? Le vendeur donne, car il la nourrit encore. Seconde situation, le service prêté. Un maître dit : « Sers cet homme un an. » Il reste propriétaire, il donne. Mais s'il a dit : « Sers-le un an, puis tu seras libre », il n'a plus rien à attendre de lui : c'est à celui qui profite du service de donner.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "Pendant l'attente, l'entretien et la zakât al-fitr sont à la charge du vendeur.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (par al-Dasūqī)", avis: "Dès la vente conclue, tout passe à l'acheteur.", statut: "qawl" },
+      { auteur: "Mālik (par al-Bājī, cité par al-Mawwāq)", avis: "Celui qui sera libre à la fin du service : c'est à celui qu'il sert de donner.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : « فَزَكَاةُ فِطْرِهِمَا عَلَى الْبَائِعِ؛ لِأَنَّ نَفَقَتَهُمَا عَلَيْهِ » (al-Dardīr). Si l'esclave prêté devait ensuite revenir à une troisième personne : « وَالْمُعْتَمَدُ أَنَّهَا عَلَى مَنْ مَرْجِعُهَا لَهُ », c'est à elle, si elle a accepté.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour l'esclave prêté, al-Ḥaṭṭāb rapporte plusieurs avis, puis indique lequel Khalīl a suivi."
+    ],
+    divergences: [
+      "Al-Kharashī remarque que la phrase de Khalīl oublie le cas où l'esclave revient à une troisième personne."
+    ],
+    exemple: "Autrefois, un homme vend un esclave et laisse trois jours à l'acheteur pour se décider. Le deuxième jour est celui de la fête. Le vendeur donne la mesure, même si l'acheteur garde finalement l'esclave.",
+    erreurs_frequentes: [
+      "Chercher à appliquer cette règle aujourd'hui.",
+      "Croire que tout change de mains au moment où l'on conclut la vente."
+    ],
+    termes: [
+      { ar: "خِيَار", translit: "khiyâr", def: "Délai accordé pour confirmer ou annuler une vente." },
+      { ar: "مُوَاضَعَة", translit: "mouwâdaʿa", def: "Attente imposée à la vente d'une femme esclave, jusqu'à ce que l'on sache si elle est enceinte ; droit ancien." },
+      { ar: "مُخْدَم", translit: "moukhdam", def: "Esclave que son maître prêtait à quelqu'un pour le servir ; droit ancien." }
+    ],
+    quiz: [
+      { q: "Droit ancien : la vente n'était pas encore définitive le jour de la fête. Qui donnait ?", choix: ["Tous deux, par moitié", "L'acheteur", "Le vendeur", "Personne"], bonne: 2, explication: "« فَنَفَقَتُهُمْ وَزَكَاةُ فِطْرِهِمْ عَلَى الْبَائِعِ » (al-Mudawwana, par al-Mawwāq)." },
+      { q: "Pourquoi lui ?", choix: ["Parce que l'acheteur était absent", "Parce qu'il devait encore le nourrir", "Parce qu'il était plus riche", "Parce qu'il avait reçu l'argent"], bonne: 1, explication: "« لِأَنَّ نَفَقَتَهُمَا عَلَيْهِ » (al-Dardīr)." },
+      { q: "Un maître prêtait son esclave pour un an, et le récupérait ensuite. Qui donnait ?", choix: ["Le maître", "L'esclave", "Celui qu'il servait", "Le juge"], bonne: 0, explication: "« فَزَكَاتُهُ عَلَى سَيِّدِهِ الْمُخْدِمِ » (al-Dardīr)." },
+      { q: "Mise en situation : autrefois, un maître dit à son esclave : « Sers mon ami deux ans, puis tu seras libre. » La fête arrive au bout d'un an. Qui donne ?", choix: ["Le maître", "L'ami", "Personne", "L'esclave"], bonne: 1, explication: "« الْمُخْدَمُ يَرْجِعُ لِحُرِّيَّةٍ زَكَاةُ فِطْرِهِ عَلَى ذِي خِدْمَتِهِ » (al-Bājī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "372" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr, al-Dasūqī et les témoins. Al-Ḥaṭṭāb parle de l'esclave prêté à propos de la fiche 06.",
+      "Texte : al-Kharashī porte « أَوْ مُخْدِمًا » et al-Dardīr « لَحَرِيَّةٍ » ; lire « مُخْدَمًا », selon ʿUlaysh, et « لِحُرِّيَّةٍ » (n° 1806).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 507 (Shamela 21604, page 506) ; témoins : al-Kharashī et al-ʿAdawī (91/585) ; al-Mawwāq (21611/965) ; ʿUlaysh (21614/626)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-06e",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 6,
+    titre: "L'esclave de plusieurs maîtres, ou libéré en partie : chacun donne selon sa part (droit ancien)",
+    titre_ar: "وَالْمُشْتَرَكُ وَالْمُبَعَّضُ بِقَدْرِ الْمِلْكِ وَلَا شَيْءَ عَلَى الْعَبْدِ",
+    objectif: "Connaître une règle ancienne sur l'esclave partagé.",
+    matn: "وَالْمُشْتَرَكُ وَالْمُبَعَّضُ بِقَدْرِ الْمِلْكِ وَلَا شَيْءَ عَلَى الْعَبْدِ",
+    regle_pratique: "Droit ancien. Un esclave avait plusieurs maîtres : chacun donnait une partie de la mesure, selon sa part. Un esclave était libre pour moitié : son maître donnait la moitié de la mesure, et l'autre moitié n'était due par personne.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Cette règle relève du droit ancien. Voilà pourquoi Khalīl a écrit, au tout début, « une mesure, ou une partie » (fiche 01). Deux frères héritent d'un esclave : l'un a les trois quarts, l'autre un quart. Comment partager ? Selon la part de chacun, dit l'avis le plus fort, et non en deux moitiés égales. Second cas, le مُبَعَّض (moubaʿʿaḍ), libre en partie. Son maître donne pour la part qui lui appartient encore. Et pour la part libre ? On pourrait penser que l'esclave donne lui-même. Non, dit la Mudawwana : il ne doit pas de zakât sur ses biens. Ibn Yūnus ajoute que les règles de l'esclavage l'emportent encore chez lui.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Kharashī)", avis: "Chacun donne selon la part qu'il possède.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (par al-Dasūqī)", avis: "On partage à égalité entre les maîtres, quelles que soient leurs parts.", statut: "qawl" },
+      { auteur: "Mālik, autre avis (par al-ʿAdawī)", avis: "Chaque maître donne une mesure entière.", statut: "qawl" },
+      { auteur: "Al-Mudawwana (par al-Mawwāq)", avis: "L'esclave libre pour moitié ne donne rien pour sa moitié libre.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بِقَدْرِ الْمِلْكِ », selon la part possédée ; « هَذَا هُوَ الرَّاجِحُ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Dasūqī y voit un problème plus large : une charge commune se partage-t-elle selon les parts, ou à égalité ? La réponse change selon les cas. Pour l'entretien des parents pauvres et leur zakât al-fitr, chaque enfant paie selon son aisance : cela vaut encore."
+    ],
+    exemple: "Autrefois, trois associés possèdent un esclave : le premier en a la moitié, les deux autres un quart chacun. Une mesure fait quatre moudd. Le premier en donne deux, et les deux autres, un chacun.",
+    erreurs_frequentes: [
+      "Chercher à appliquer cette règle aujourd'hui.",
+      "Partager à égalité, sans regarder les parts."
+    ],
+    termes: [
+      { ar: "مُبَعَّض", translit: "moubaʿʿaḍ", def: "Esclave en partie affranchi." },
+      { ar: "مُدّ", translit: "moudd", def: "Mesure de volume : ce que contiennent deux mains réunies, de taille moyenne, ni fermées ni étalées." },
+      { ar: "صَاع", translit: "sâʿ", def: "Mesure de capacité (quatre mudd), dont le Prophète se servait pour son ghousl." }
+    ],
+    quiz: [
+      { q: "Droit ancien : deux maîtres possédaient le même esclave, l'un pour trois quarts, l'autre pour un quart. Comment donnaient-ils ?", choix: ["Selon leur part", "Par moitié", "Une mesure chacun", "Seul le premier donnait"], bonne: 0, explication: "« فَيُخْرِجُ كُلُّ وَاحِدٍ مِنْ الْمُشْتَرِكِينَ عَلَى قَدْرِ حِصَّتِهِ » (al-Kharashī)." },
+      { q: "Un esclave était libre pour moitié. Combien son maître donnait-il ?", choix: ["Deux mesures", "Une mesure", "Rien", "Une demi-mesure"], bonne: 3, explication: "« فَلْيُؤَدِّ الَّذِي لَهُ النِّصْفُ نِصْفَ صَدَقَةِ الْفِطْرِ عَنْ حِصَّتِهِ » (al-Mudawwana, par al-Mawwāq)." },
+      { q: "Et qui donnait pour la moitié libre ?", choix: ["Personne", "Le maître", "Le trésor public", "L'esclave"], bonne: 0, explication: "« وَأَمَّا الْجُزْءُ الْحُرُّ فَلَا شَيْءَ فِيهِ » (al-Kharashī)." },
+      { q: "Mise en situation, encore valable : deux sœurs font vivre leur mère pauvre. L'une est bien plus à l'aise que l'autre. Comment se partagent-elles sa zakât al-fitr, selon al-Dasūqī ?", choix: ["À égalité, toujours", "Selon l'aisance de chacune", "Chacune donne une mesure entière", "Seule l'aînée donne"], bonne: 1, explication: "« بِقَدْرِ الْيَسَارِ لَا عَلَى الرُّءُوسِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "370-372" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr, al-Dasūqī et les témoins. Al-Ḥaṭṭāb évoque ces deux cas aux pages 365 et 366, à propos de la fiche 01.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 507 (Shamela 21604, page 506) ; témoins : al-Kharashī et al-ʿAdawī (91/585) ; al-Mawwāq (21611/965) ; ʿUlaysh (21614/626–627)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-06f",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 6,
+    titre: "L'esclave acheté par une vente non valable : c'est à l'acheteur de donner (droit ancien)",
+    titre_ar: "وَالْمُشْتَرَى فَاسِدًا عَلَى مُشْتَرِيهِ",
+    objectif: "Connaître une règle ancienne sur une vente non valable.",
+    matn: "وَالْمُشْتَرَى فَاسِدًا عَلَى مُشْتَرِيهِ",
+    regle_pratique: "Droit ancien. Un esclave était acheté par une vente non valable, et l'acheteur l'avait déjà chez lui : c'était à l'acheteur de donner pour lui. S'il ne l'avait pas encore reçu, c'était au vendeur.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Cette règle relève du droit ancien. Une vente peut être nulle parce qu'il y manque une condition. En principe, il faut tout défaire. Mais la fête arrive avant qu'on l'ait fait : qui donne ? On ne regarde pas le contrat, puisqu'il ne vaut rien. On regarde qui porte le risque. L'acheteur a emmené l'esclave ; s'il lui arrive malheur, la perte est pour lui : c'est le ضَمَان (damân). Il porte la charge, il donne la mesure. Et s'il le rend l'après-midi même ? Cela ne change rien, dit Mālik : le jour de la fête, il était chez lui.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Mawwāq)", avis: "L'acheteur doit l'entretien et la zakât al-fitr, qu'il rende l'esclave le jour même ou plus tard.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est à l'acheteur s'il l'a reçu, « لِأَنَّ ضَمَانَهُ مِنْهُ حِينَئِذٍ » (al-Dardīr) ; sinon, « كَانَتْ زَكَاتُهُ عَلَى الْبَائِعِ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Autrefois, un homme achète un esclave et l'emmène. On découvre que la vente n'était pas valable. Le lendemain, c'est la fête. L'acheteur donne la mesure ; il rendra l'esclave après.",
+    erreurs_frequentes: [
+      "Chercher à appliquer cette règle aujourd'hui.",
+      "Croire qu'une vente non valable n'a aucune conséquence."
+    ],
+    termes: [
+      { ar: "ضَمَان", translit: "damân", def: "Garantie : le fait de devoir rembourser un bien s'il est perdu ou abîmé." }
+    ],
+    quiz: [
+      { q: "Droit ancien : la vente n'était pas valable, mais l'acheteur avait emmené l'esclave. Qui donnait ?", choix: ["Personne", "Le juge", "L'acheteur", "Le vendeur"], bonne: 2, explication: "« فَنَفَقَتُهُ وَزَكَاةُ الْفِطْرِ عَلَى الْمُشْتَرِي » (Mālik, par al-Mawwāq)." },
+      { q: "Pourquoi ?", choix: ["Parce qu'il portait déjà le risque", "Parce qu'il avait signé", "Parce que le vendeur était parti", "Parce qu'il avait payé trop cher"], bonne: 0, explication: "« لِأَنَّ ضَمَانَهُ مِنْهُ حِينَئِذٍ » (al-Dardīr)." },
+      { q: "Mise en situation : autrefois, la vente n'était pas valable, et l'esclave était encore chez le vendeur le jour de la fête. Qui donnait ?", choix: ["L'esclave", "L'acheteur", "Le vendeur", "Tous les deux"], bonne: 2, explication: "« كَانَتْ زَكَاتُهُ عَلَى الْبَائِعِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "370-372" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : la fiche suit al-Dardīr, al-Dasūqī et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 507 (Shamela 21604, page 506) ; témoins : al-Kharashī (91/585) ; al-Mawwāq (21611/965–966) ; ʿUlaysh (21614/627)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "zak-01-08-07",
+    kitab: "zak", bab: "01", fasl: "08", ordre: 7,
+    titre: "Il est recommandé de la donner entre l'aube et la prière de la fête",
+    titre_ar: "وَنُدِبَ إخْرَاجُهَا بَعْدَ الْفَجْرِ قَبْلَ الصَّلَاةِ",
+    objectif: "Savoir quel est le meilleur moment pour donner la zakât al-fitr.",
+    matn: "وَنُدِبَ إخْرَاجُهَا بَعْدَ الْفَجْرِ قَبْلَ الصَّلَاةِ",
+    regle_pratique: "Le meilleur moment, c'est le matin de la fête, après l'aube et avant la prière de la fête. Si tu la donnes après la prière, le même jour, elle compte et tu n'as pas de péché.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Donnée après la prière, le jour même : elle compte, sans péché. Retardée au-delà de ce jour alors qu'on pouvait donner : c'est un péché (fiche 17)."
+    },
+    explication: "Pense au pauvre ce matin-là. Si la mesure arrive à l'aube, il a de quoi préparer un repas et va à la prière l'esprit tranquille. Si elle arrive à midi, il a passé la matinée à s'inquiéter. ʿUlaysh le dit en trois mots : on se presse « pour hâter sa joie ». La Mudawwana conseille de la donner avant de partir pour le lieu de prière. Tu es déjà en route ? Donne-la en chemin : du moment que la prière n'a pas commencé, tu restes dans ce qui est recommandé, précise Abū al-Ḥasan. Certains préfèrent même avant la prière de l'aube. Et après la prière de la fête ? « Il y a de la marge », répond la Mudawwana. Mais tu perds quelque chose : selon al-Qāḍī Abū Bakr, elle ne purifie le jeûneur que si elle est donnée avant la prière.",
+    aqwal: [
+      { auteur: "Mālik, al-Mudawwana (par al-Ḥaṭṭāb)", avis: "Il est recommandé de la donner après l'aube, avant de partir pour la prière ; après la prière, il y a de la marge.", statut: "non_precise" },
+      { auteur: "Al-Jazūlī (par al-Ḥaṭṭāb)", avis: "Le mieux est entre l'aube et la prière de l'aube.", statut: "qawl" },
+      { auteur: "Abū al-Ḥasan (par al-Ḥaṭṭāb)", avis: "Attendre le lever du soleil est déconseillé.", statut: "qawl" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Il n'y a pas de péché tant que dure le jour de la fête ; au-delà, il y en a un, si l'on pouvait donner.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est recommandé avant la prière de la fête (al-Dardīr). Al-Dasūqī discute seulement un détail : avant de se mettre en route, ou avant la prière.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un proche pour qui tu dois donner meurt la nuit ou le jour de la fête : tu dois quand même sa mesure (al-Mudawwana)."
+    ],
+    divergences: [
+      "Le matin même ou un peu avant : pour la donner un ou deux jours en avance, voir la fiche 15b."
+    ],
+    exemple: "La prière de la fête est à huit heures et demie. Samir se lève à l'aube, prie, puis porte trois mesures à une famille de sa rue avant de se préparer. Sa sœur a oublié : elle y pense en rentrant de la prière, à dix heures. Elle la porte aussitôt ; elle a manqué le meilleur moment, mais elle est quitte.",
+    erreurs_frequentes: [
+      "Croire qu'après la prière, il est trop tard et que l'on peut laisser tomber.",
+      "Attendre la fin de la journée, alors que le pauvre en a besoin le matin."
+    ],
+    termes: [
+      { ar: "زَكَاةُ الْفِطْرِ", translit: "zakâtou l-fitr", def: "Zakât de la fin du ramadan : une mesure de nourriture pour chaque personne." }
+    ],
+    quiz: [
+      { q: "Quel est le meilleur moment pour la donner ?", choix: ["Une semaine après la fête", "Entre l'aube et la prière de la fête", "Le soir de la fête", "Au milieu du ramadan"], bonne: 1, explication: "« مَحِلُّ الِاسْتِحْبَابِ إنَّمَا هُوَ قَبْلَ الصَّلَاةِ » (Abū al-Ḥasan, par al-Ḥaṭṭāb)." },
+      { q: "Tu l'as donnée après la prière, le jour même. Compte-t-elle ?", choix: ["Non, sauf pour les enfants", "Oui, mais il faut la doubler", "Non", "Oui"], bonne: 3, explication: "« فَإِنْ أَدَّاهَا بَعْدَ الصَّلَاةِ فَوَاسِعٌ » (al-Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi se presser, selon ʿUlaysh ?", choix: ["Pour que le blé reste frais", "Pour finir plus vite", "Pour hâter la joie du pauvre", "Pour éviter la foule"], bonne: 2, explication: "« تَعْجِيلًا لِمَسَرَّةِ الْفَقِيرِ » (ʿUlaysh)." },
+      { q: "Que perd-on si on la donne après la prière, selon al-Qāḍī Abū Bakr ?", choix: ["Elle ne purifie plus le jeûneur", "Rien du tout", "La prière de la fête est annulée", "Le jeûne du ramadan est annulé"], bonne: 0, explication: "« وَلَا تَكُونُ طُهْرَةً لِلصَّائِمِ إلَّا إذَا أُدِّيَتْ قَبْلَ الصَّلَاةِ » (al-Qāḍī Abū Bakr, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Inès est en route vers la prière de la fête quand elle se rend compte qu'elle n'a rien donné. La prière commence dans une demi-heure, et une famille pauvre habite sur le chemin. Que fait-elle ?", choix: ["Elle attend l'année suivante", "Elle attend le soir", "Elle rentre chez elle et ne prie pas", "Elle la donne tout de suite, c'est encore le bon moment"], bonne: 3, explication: "« مَحِلُّ الِاسْتِحْبَابِ إنَّمَا هُوَ قَبْلَ الصَّلَاةِ » (Abū al-Ḥasan, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "372-373" },
+    alertes: [
+      "Le « ص » de Mawāhib ne contient que « قَبْلَ الصَّلَاةِ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 507 (Shamela 21604, page 506) ; témoins : al-Kharashī et al-ʿAdawī (91/585) ; al-Mawwāq (21611/966) ; ʿUlaysh (21614/627)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-311 */
 ]);

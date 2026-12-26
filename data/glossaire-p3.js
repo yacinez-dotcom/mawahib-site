@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.98
+/* Données — Glossaire, partie 3 — v2.99
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -262,7 +262,8 @@
    v2.95 : 2 termes de l’unité 306 (zak-01-07-34 à -38) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.96 : 4 termes de l’unité 307 (zak-01-07-39 à -41c) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.97 : 2 termes de l’unité 308 (zak-01-07-42 à -43c) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.98 : 3 termes de l’unité 310 (zak-01-08-01 à -05b) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.98 : 3 termes de l’unité 310 (zak-01-08-01 à -05b) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.99 : 3 termes de l’unité 311 (zak-01-08-06 à -07) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1386,6 +1387,10 @@ App.data.ajouterTermes([
   /* Unité 310 */
   { ar: "أَقِط", translit: "aqit", def: "Lait caillé dont on a retiré le beurre, et que l'on fait sécher." },
   { ar: "قُوت", translit: "qoût", def: "Nourriture de base : ce dont on vit." },
-  { ar: "عِيَال", translit: "ʿiyâl", def: "Les siens : les personnes que l'on doit faire vivre." }
+  { ar: "عِيَال", translit: "ʿiyâl", def: "Les siens : les personnes que l'on doit faire vivre." },
+  /* Unité 311 */
+  { ar: "خِيَار", translit: "khiyâr", def: "Délai accordé pour confirmer ou annuler une vente." },
+  { ar: "مُوَاضَعَة", translit: "mouwâdaʿa", def: "Attente imposée à la vente d'une femme esclave, jusqu'à ce que l'on sache si elle est enceinte ; droit ancien." },
+  { ar: "مُخْدَم", translit: "moukhdam", def: "Esclave que son maître prêtait à quelqu'un pour le servir ; droit ancien." }
 /* FIN-GLOSSAIRE */
 ]);
