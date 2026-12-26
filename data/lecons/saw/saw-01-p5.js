@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 5 — v1.1
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 5 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-05 (ceux qui se sont crus autorisés à rompre ; ce qui n'oblige pas à rattraper).
@@ -6,7 +6,9 @@
           t. 1, p. 531–532) (2026-12-27) ; n° 1885 et 1886 ; témoins : al-Kharashī et al-ʿAdawī (91/610–611),
           al-Mawwāq (21611/1020 et 1026–1029), ʿUlaysh (21614/664–666).
    v1.1 : unité 332 — saw-01-05-09 à -14, les excuses éloignées, et ce que l'on ne peut pas éviter (Mawāhib, t. 2,
-          p. 438–441 ; al-Dardīr / al-Dasūqī, t. 1, p. 532–533) (2026-12-27) ; n° 1887 et 1888. */
+          p. 438–441 ; al-Dardīr / al-Dasūqī, t. 1, p. 532–533) (2026-12-27) ; n° 1887 et 1888.
+   v1.2 : unité 333 — saw-01-05-15 à -15d, ce qui n'oblige pas à rattraper (fin), et la synthèse saw-01-05-syn
+          (Mawāhib, t. 2, p. 441–442 ; al-Dardīr / al-Dasūqī, t. 1, p. 533–534) (2026-12-27) ; n° 1889. Fin de la partie saw-01-05. */
 App.data.ajouterFiches([
   /* Unité 331 — saw-01-05-01 à -08 : ceux qui se sont crus autorisés à rompre */
   {
@@ -683,6 +685,213 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 533 (Shamela 21604, page 532) ; témoins : al-Kharashī et al-ʿAdawī (91/612) ; al-Mawwāq (21611/1032) ; ʿUlaysh (21614/668)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-332 */
+  /* Unité 333 — saw-01-05-15 à -15d et synthèse : ce qui n’oblige pas à rattraper */
+  {
+    id: "saw-01-05-15",
+    kitab: "saw", bab: "01", fasl: "05", ordre: 15,
+    titre: "Ni pour un produit introduit dans la verge",
+    titre_ar: "وَحُقْنَةٍ مِنْ إحْلِيلٍ",
+    objectif: "Savoir si un remède introduit par le conduit de l'urine rompt le jeûne.",
+    matn: "وَحُقْنَةٍ مِنْ إحْلِيلٍ",
+    regle_pratique: "Un homme à qui l'on met un remède, même liquide, dans le conduit de l'urine garde son jeûne : il ne rattrape rien. Ne retarde pas un soin pour cela.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien à rattraper."
+    },
+    explication: "Nous avons vu que le lavement liquide rompt le jeûne (fiche saw-01-03-16). On pourrait croire que tout remède introduit par le bas suit la même règle. Non. Le conduit par où sort l'urine, chez l'homme, s'appelle إِحْلِيل (ihlîl). Un remède que l'on y met ne va pas jusqu'à l'estomac. Il ne nourrit pas, et ne rompt donc rien. C'est plus léger qu'un lavement, dit Ibn al-Qāsim. Et chez la femme ? Les commentateurs ne sont pas d'accord. Certains exigent un rattrapage si le remède atteint l'estomac. D'autres répondent que ce passage n'y mène pas du tout.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Kharashī)", avis: "Même liquide, ce remède n'oblige pas à rattraper.", statut: "mashhur" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Verser de l'huile par cette voie n'oblige à rien : c'est plus léger qu'un lavement.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : pas de rattrapage, « وَلَوْ بِمَائِعٍ », même avec un liquide (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le mot désigne le conduit de l'homme, selon ʿIyāḍ et plusieurs dictionnaires. Un autre livre, an-Nihāya, l'emploie aussi pour la femme."
+    ],
+    divergences: [
+      "Pour la femme : ʿAbd al-Bāqī demande de rattraper, comme pour un lavement. Al-Misnāwī, suivi par al-Bannānī et al-Dasūqī, dit que non : cette voie ne mène pas à l'estomac. Al-Dardīr l'a pourtant rangée avec le lavement (t. 1, p. 524)."
+    ],
+    exemple: "Le médecin de Gaspard doit lui appliquer un produit par cette voie, un matin de ramadan. Gaspard propose de repousser. « Pourquoi attendre ? » Il se renseigne : ce soin ne rompt pas le jeûne. Il le fait à dix heures, et continue sa journée.",
+    erreurs_frequentes: [
+      "Repousser un soin par peur de rompre son jeûne.",
+      "Traiter tous les remèdes introduits par le bas de la même façon."
+    ],
+    termes: [
+      { ar: "إِحْلِيل", translit: "ihlîl", def: "Conduit par où sort l'urine, chez l'homme." }
+    ],
+    quiz: [
+      { q: "Un homme reçoit un remède liquide par le conduit de l'urine, en jeûnant. Doit-il rattraper ?", choix: ["Oui", "Oui, si c'est le ramadan", "Oui, et il expie", "Non"], bonne: 3, explication: "« لَا قَضَاءَ فِيهَا عَلَى الْمَشْهُورِ » (al-Kharashī)." },
+      { q: "Pourquoi ce remède ne rompt-il pas le jeûne ?", choix: ["Il est trop froid", "Il n'atteint pas l'estomac", "Il est donné par un médecin", "Il a bon goût"], bonne: 1, explication: "« لِأَنَّهَا لَا تَصِلُ لِمَعِدَتِهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : Nestor a mal, et son médecin peut le soigner ainsi ce matin. Il jeûne. Que fait-il ?", choix: ["Il se soigne, puis expie", "Il arrête de jeûner tout le mois", "Il se soigne, et son jeûne tient", "Il attend la nuit, c'est obligatoire"], bonne: 2, explication: "« وَحُقْنَةٍ مِنْ إحْلِيلٍ » (Khalīl) : il le cite parmi ce qui n'oblige pas à rattraper." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "441-442" },
+    alertes: [
+      "Texte : « فِي إحْلِيلٍ » dans Mawāhib, « مِنْ إحْلِيلٍ » ailleurs ; même sens (n° 1842).",
+      "Sujet intime : la fiche emploie des mots simples.",
+      "Les textes parlent des remèdes de leur temps. Ils ne disent rien des soins modernes, comme une sonde ; la fiche n'en dit rien non plus.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 533 (Shamela 21604, page 532) ; témoins : al-Kharashī et al-ʿAdawī (91/612) ; al-Mawwāq (21611/1011–1012 et 1033–1034) ; ʿUlaysh (21614/669)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-05-15b",
+    kitab: "saw", bab: "01", fasl: "05", ordre: 15,
+    titre: "Ni pour un soin sur une plaie profonde du ventre",
+    titre_ar: "أَوْ دَهْنِ جَائِفَةٍ",
+    objectif: "Savoir si le soin d'une plaie profonde rompt le jeûne.",
+    matn: "أَوْ دَهْنِ جَائِفَةٍ",
+    regle_pratique: "Soigner une plaie, même très profonde, au ventre ou au dos, ne rompt pas le jeûne. Fais-toi soigner sans attendre, et ne rattrape rien pour ce soin.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien à rattraper à cause du soin."
+    },
+    explication: "Une blessure s'enfonce dans le ventre ou dans le dos. Les juristes l'appellent جَائِفَة (jâ'ifa), une plaie qui atteint l'intérieur du corps. On y met un produit gras pour la soigner. Il entre dans le corps : est-ce comme manger ? Non. Il ne rejoint pas le chemin de la nourriture et de la boisson. Les anciens le disaient à leur façon : s'il y arrivait, le blessé mourrait sur-le-champ. Bien sûr, une telle blessure est très grave. La question du jeûne passe après la vie, et un blessé a le droit de ne pas jeûner. La règle dit seulement ceci : le soin, à lui seul, n'annule rien.",
+    aqwal: [
+      { auteur: "La Mudawwana, Ibn al-Qāsim (par al-Mawwāq)", avis: "Soigner une telle plaie avec un remède, liquide ou non, n'oblige ni à rattraper ni à expier.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (par al-Ḥaṭṭāb, t. 2, p. 425)", avis: "Cette plaie suit la même règle que le lavement.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « لِأَنَّهُ لَا يَصِلُ لِمَحَلِّ الطَّعَامِ وَالشَّرَابِ », car le produit n'arrive pas là où vont la nourriture et la boisson (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Kharashī rejette nettement ce que rapporte Ibn al-Ḥājib."
+    ],
+    exemple: "Un ouvrier est tombé sur une barre de fer. À l'hôpital, on nettoie la plaie, on y applique un produit, on recoud. Le soir, il demande : « Et mon jeûne ? » Son frère secoue la tête. « Tu as bu, tu as mangé, et tu en avais besoin. Tu rattraperas quand tu seras guéri. Mais ce n'est pas le pansement qui a rompu ton jeûne. »",
+    erreurs_frequentes: [
+      "Refuser un pansement ou un soin parce que l'on jeûne.",
+      "S'obliger à jeûner avec une blessure grave."
+    ],
+    termes: [
+      { ar: "جَائِفَة", translit: "jâ'ifa", def: "Plaie profonde du ventre ou du dos, qui atteint l'intérieur du corps." }
+    ],
+    quiz: [
+      { q: "On soigne une plaie profonde avec un produit gras, en plein jour de ramadan. Ce soin rompt-il le jeûne ?", choix: ["Oui", "Non", "Oui, il faut expier", "Oui, si le produit est liquide"], bonne: 1, explication: "« فَلَا قَضَاءَ عَلَيْهِ وَلَا كَفَّارَةَ » (la Mudawwana, par al-Mawwāq)." },
+      { q: "Pourquoi ?", choix: ["La plaie est petite", "Le blessé ne l'a pas demandé", "Le produit est cher", "Le produit ne va pas là où vont les aliments"], bonne: 3, explication: "« إلَى مَدْخَلِ الطَّعَامِ وَالشَّرَابِ » (la Mudawwana, par al-Mawwāq) : il n'atteint pas ce chemin-là." },
+      { q: "Mise en situation : Bastien s'est profondément blessé au dos. Il hésite à se faire soigner, parce qu'il jeûne. Que lui dis-tu ?", choix: ["Fais-toi soigner tout de suite", "Attends ce soir", "Mets un tissu et patiente", "Soigne-toi, puis expie"], bonne: 0, explication: "« دَهْنِ جَائِفَةٍ » (Khalīl) : ce soin ne rompt rien, et une blessure grave ne peut pas attendre." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "441-442" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : il est commenté d'après al-Dardīr et les témoins. La page indiquée est celle des segments voisins.",
+      "Les textes ne parlent pas de la perfusion. La fiche n'en dit rien non plus.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 533 (Shamela 21604, page 532) ; témoins : al-Kharashī et al-ʿAdawī (91/603 et 612) ; al-Mawwāq (21611/1011 et 1034) ; ʿUlaysh (21614/669)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-05-15c",
+    kitab: "saw", bab: "01", fasl: "05", ordre: 15,
+    titre: "Ni pour des écoulements que l'on ne maîtrise pas",
+    titre_ar: "وَمَنِيٍّ مُسْتَنْكِحٍ أَوْ مَذْيٍ",
+    objectif: "Savoir ce que doit celui qui a des écoulements qu'il ne maîtrise pas.",
+    matn: "وَمَنِيٍّ مُسْتَنْكِحٍ أَوْ مَذْيٍ",
+    regle_pratique: "Un écoulement de désir te vient sans cesse, au moindre regard ou à la moindre pensée, sans que tu le cherches ? Ton jeûne tient : tu ne rattrapes rien.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien à rattraper, si cela revient très souvent et sans qu'on le cherche. Sinon, on rattrape."
+    },
+    explication: "Dans la partie précédente, un écoulement de désir obligeait à rattraper. Mais chez certaines personnes, homme ou femme, cela arrive presque chaque fois, dès qu'elles voient ou pensent à quelque chose. Elles ne le cherchent pas, elles ne le font pas durer, et elles n'y peuvent rien. Un tel écoulement est dit مُسْتَنْكِح (moustankih) : il s'impose. Leur demander de rattraper leur ramadan chaque année serait une charge sans fin. La Loi les en dispense. Deux conditions, donc : que ce soit fréquent, et que l'on ne prolonge ni le regard ni la pensée. Celui qui insiste retombe sous la règle ordinaire.",
+    aqwal: [
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Un écoulement causé par une simple pensée, que l'on n'a pas prolongée, ne compte pas s'il est fréquent.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Un simple regard mérite encore plus cette indulgence.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : cela lui arrive « كُلَّمَا نَظَرَ أَوْ تَفَكَّرَ مِنْ غَيْرِ تَتَابُعٍ », chaque fois qu'il regarde ou qu'il pense, sans insister ; on l'en dispense à cause de la difficulté (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Si cela arrive rarement, ou une fois sur deux, ce n'est pas « fréquent » (al-ʿAdawī)."
+    ],
+    exemple: "Donatien n'ose en parler à personne. À la moindre image, son corps réagit, et il compte déjà vingt jours à rattraper. Il finit par écrire à un professeur, sans donner son nom. « Tu ne le cherches pas, et cela t'arrive sans cesse ? Tu n'as rien à rattraper. Parles-en aussi à ton médecin, cela se soigne peut-être. »",
+    erreurs_frequentes: [
+      "Accumuler des jours à rattraper pour une chose que l'on ne maîtrise pas.",
+      "Se servir de cette règle pour regarder sans se retenir."
+    ],
+    termes: [
+      { ar: "مُسْتَنْكِح", translit: "moustankih", def: "Chronique : ce qui revient sans cesse et domine la personne (au moins une fois par jour)." }
+    ],
+    quiz: [
+      { q: "Un écoulement te vient très souvent, sans que tu le cherches. Dois-tu rattraper ?", choix: ["Oui, un jour sur deux", "Oui, et expier", "Non", "Oui, chaque fois"], bonne: 2, explication: "« إنْ كَثُرَ لَغْوٌ لِلْمَشَقَّةِ » (Ibn Bashīr, par al-Mawwāq)." },
+      { q: "Quelle est l'une des conditions de cette indulgence ?", choix: ["Ne pas prolonger le regard ou la pensée", "Être marié", "Avoir plus de quarante ans", "Jeûner toute l'année"], bonne: 0, explication: "« مِنْ غَيْرِ تَتَابُعٍ » (al-Dardīr) : sans insister." },
+      { q: "Mise en situation : cela arrive à Honoré une fois par an, après un regard. Peut-il se dire « c'est plus fort que moi » et ne pas rattraper ?", choix: ["Oui", "Non, ce n'est pas fréquent", "Oui, s'il est gêné", "Oui, s'il demande pardon"], bonne: 1, explication: "« فَإِنْ قَلَّ مَجِيئُهُ أَوْ تَسَاوَى هُوَ وَعَدَمُهُ فَغَيْرُ مُسْتَنْكِحٍ » (al-ʿAdawī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "441-442" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : il est commenté d'après al-Dardīr et les témoins. La page indiquée est celle des segments voisins.",
+      "Sujet intime : la fiche emploie des mots simples.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 533 (Shamela 21604, page 532) ; témoins : al-Kharashī et al-ʿAdawī (91/612–613) ; al-Mawwāq (21611/1034) ; ʿUlaysh (21614/669)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-05-15d",
+    kitab: "saw", bab: "01", fasl: "05", ordre: 15,
+    titre: "Ni pour celui qui s'arrête à l'instant où l'aube se lève",
+    titre_ar: "وَنَزْعِ مَأْكُولٍ أَوْ مَشْرُوبٍ أَوْ فَرْجٍ طُلُوعَ الْفَجْرِ",
+    objectif: "Savoir quoi faire quand l'aube se lève pendant que l'on mange.",
+    matn: "وَنَزْعِ مَأْكُولٍ أَوْ مَشْرُوبٍ أَوْ فَرْجٍ طُلُوعَ الْفَجْرِ",
+    regle_pratique: "L'aube se lève et tu as encore la bouche pleine ? Recrache aussitôt : ton jeûne est bon, et tu ne rattrapes rien. De même, des époux surpris par l'aube se séparent aussitôt. Si l'on continue, le jeûne est rompu.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui s'arrête à l'instant ne rattrape rien. Celui qui continue rompt son jeûne."
+    },
+    explication: "Tu as déjà ta نِيَّة (niyya), l'intention de jeûner. Tu mâches, et l'aube paraît. Que faire de la bouchée ? La recracher, sans l'avaler. Le reste de la journée est sauf. Recracher n'est pas manger : tu fais sortir, tu ne fais pas entrer. Faut-il aussi se rincer la bouche ? Non, ce n'est pas nécessaire. Même celui qui s'est endormi avant l'aube sans se rincer la bouche ne doit rien. La règle est la même pour un rapport : on se sépare tout de suite. Ibn al-Mājishūn n'était pas de cet avis, car il voyait dans ce geste encore un rapport. Ibn al-Qāsim, lui, tient ce jeûne pour valable.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Kharashī ; al-Dasūqī)", avis: "Celui qui s'arrête à l'instant de l'aube ne doit rien.", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb, d'après Ibn al-Qāsim (par al-Mawwāq)", avis: "Si l'aube se lève pendant qu'il mange, qu'il jette ce qu'il a dans la bouche. Son jeûne est valable.", statut: "non_precise" },
+      { auteur: "Ibn al-Mājishūn (Ibn Shās, par al-Dasūqī)", avis: "Pour un rapport, il faut rattraper, même si l'on s'arrête aussitôt.", statut: "qawl" },
+      { auteur: "Ibn al-Ḥājj (par ʿUlaysh)", avis: "Il jette ce qu'il a dans la bouche, et se la rince.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : pas de rattrapage, « وَإِنْ لَمْ يَتَمَضْمَضْ مِنْ الْأَكْلِ », même si l'on ne s'est pas rincé la bouche (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Un écoulement survient après s'être séparés : on ne rattrape rien non plus, sauf si on l'a provoqué en y pensant longuement (al-ʿAdawī, par al-Dasūqī)."
+    ],
+    exemple: "Il fait encore nuit. Elvire et son fils grignotent devant la fenêtre. Soudain, l'horizon s'éclaire. « Maman, l'aube ! » Le garçon a une demi-crêpe dans la bouche. Il la recrache dans une serviette, dépité. « Bravo, dit-elle. Ton jeûne vient de commencer. » « Elle était au sucre… » « Il en restera ce soir. »",
+    erreurs_frequentes: [
+      "Finir sa bouchée ou son verre, en se disant que cela ne compte pas.",
+      "Croire que le jeûne est perdu parce que l'aube nous a surpris en train de manger."
+    ],
+    termes: [
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." }
+    ],
+    quiz: [
+      { q: "L'aube se lève, et tu as une bouchée dans la bouche. Que fais-tu ?", choix: ["Tu la gardes jusqu'au soir", "Tu arrêtes de jeûner", "Tu l'avales vite", "Tu la recraches"], bonne: 3, explication: "« فَلْيُلْقِ مَا فِي فِيهِ » (Ibn Ḥabīb, par al-Mawwāq)." },
+      { q: "Tu as recraché aussitôt, sans te rincer la bouche. Ton jeûne compte-t-il ?", choix: ["Oui", "Non, et tu expies", "Non", "Oui, mais tu le rattrapes"], bonne: 0, explication: "« وَلَوْ لَمْ يَتَمَضْمَضْ » (al-Kharashī)." },
+      { q: "Mise en situation : l'aube se lève. Fulbert le voit bien, mais il finit tranquillement son verre. Son jeûne est-il valable ?", choix: ["Oui, si c'est de l'eau", "Oui, s'il boit vite", "Non, il fallait s'arrêter", "Oui, le verre était commencé"], bonne: 2, explication: "« وَنَزْعِ مَأْكُولٍ أَوْ مَشْرُوبٍ » (Khalīl) : le jeûne est sauf pour celui qui retire l'aliment ou la boisson, non pour celui qui les avale." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "441-442" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : il est commenté d'après al-Dardīr et les témoins. La page indiquée est celle des segments voisins.",
+      "Sujet intime : la fiche emploie des mots simples.",
+      "Texte de ʿUlaysh (21614/669) : « هَلْ بَعْدَ النَّزْعِ جِمَاعًا » ; lire « يُعَدُّ » au lieu de « بَعْدَ » (« se retirer compte-t-il comme un rapport ? »), d'après al-Dasūqī (n° 1889).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 533–534 (Shamela 21604, pages 532–533) ; témoins : al-Kharashī et al-ʿAdawī (91/613) ; al-Mawwāq (21611/1034) ; ʿUlaysh (21614/669–670)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-05-syn",
+    type: "synthese",
+    kitab: "saw", bab: "01", fasl: "05",
+    titre: "Ceux qui se sont crus autorisés à rompre ; ce qui n'oblige pas à rattraper",
+    quiz: [
+      { q: "Après avoir mangé par oubli en ramadan, tu as continué, sûr que c'était permis. Que dois-tu ?", choix: ["Rien", "Expier seulement", "Rattraper et expier", "Rattraper, sans expier"], bonne: 3, explication: "Voir la fiche 01." },
+      { q: "Tu te laves seulement après l'aube, un jour où tu voulais jeûner. Ton jeûne est-il bon ?", choix: ["Oui, mais tu le rattrapes", "Non", "Oui", "Non, et tu expies"], bonne: 2, explication: "Voir la fiche 02." },
+      { q: "Mise en situation : tu vas travailler dans la ville voisine, à vingt minutes. Peux-tu ne pas jeûner ?", choix: ["Oui, c'est un voyage", "Oui, si tu es fatigué", "Oui, si tu rattrapes", "Non, le trajet est trop court"], bonne: 3, explication: "Voir la fiche 05." },
+      { q: "Tu doutes d'avoir le droit de rompre, et tu romps quand même. Que dois-tu ?", choix: ["Rien", "Demander, et c'est tout", "Rattraper et expier", "Rattraper seulement"], bonne: 2, explication: "Voir la fiche 07." },
+      { q: "Qu'est-ce qui rend une excuse « éloignée » ?", choix: ["Elle est trop longue", "Elle vient d'un ami", "Elle est donnée en retard", "Elle ne s'appuie sur aucun fait réel"], bonne: 3, explication: "Voir la fiche 08." },
+      { q: "Mise en situation : tu attends tes règles pour aujourd'hui, et rien n'a commencé. Que fais-tu ce matin ?", choix: ["Tu expies par avance", "Tu commences la journée en jeûnant", "Tu manges par avance", "Tu jeûnes demain à la place"], bonne: 1, explication: "Voir la fiche 10." },
+      { q: "Laquelle de ces choses rompt le jeûne ?", choix: ["Une mouche entrée dans la gorge", "Une saignée", "Avaler exprès une bouchée après l'aube", "Dire du mal d'un absent"], bonne: 2, explication: "Voir les fiches 11, 11b, 14 et 15d." },
+      { q: "Tu as expié pour un jour de ramadan rompu exprès. Que reste-t-il à faire ?", choix: ["Rattraper ce jour", "Prévenir l'imam", "Expier une deuxième fois", "Rien"], bonne: 0, explication: "Voir la fiche 12." },
+      { q: "Mise en situation : en route pour le travail, la poussière du chemin t'entre dans la gorge. Que dois-tu ?", choix: ["Rentrer chez toi", "Rien", "Rattraper", "Expier"], bonne: 1, explication: "Voir la fiche 14." },
+      { q: "L'aube se lève pendant que tu manges. Tu recraches aussitôt. Que dois-tu ?", choix: ["Rien, ton jeûne est bon", "Rattraper", "Rattraper et expier", "Expier"], bonne: 0, explication: "Voir la fiche 15d." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-333 */
 ]);
