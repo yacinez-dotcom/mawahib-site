@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 9 — v1.1
+/* Données — Kitāb al-Zakāt, bāb 01 (zak-01) : « بَابٌ تَجِبُ زَكَاةُ نِصَابِ النَّعَمِ » — partie 9 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : suite du faṣl zak-01-06 (les mines et les trésors enfouis).
@@ -7,7 +7,8 @@
           (91/563–564), al-Mawwāq (21611/924–927), ʿUlaysh (21614/602–604).
    v1.1 : unité 296 — zak-01-06-14 à -19, la tombe ancienne, à qui va le trésor, l'objet trouvé, la mer (Mawāhib, t. 2,
           p. 340–342 ; al-Dardīr / al-Dasūqī, t. 1, p. 490–492) (2026-12-26) ; n° 1751 à 1756 ; témoins : al-Kharashī et
-          al-ʿAdawī (91/564–566), al-Mawwāq (21611/925–928), ʿUlaysh (21614/604–605). */
+          al-ʿAdawī (91/564–566), al-Mawwāq (21611/925–928), ʿUlaysh (21614/604–605).
+   v1.2 : unité 297 — zak-01-06-syn, synthèse du faṣl (2026-12-26). */
 App.data.ajouterFiches([
   /* Unité 295 — zak-01-06-07 à -13 : confier l'exploitation, la pépite, le trésor enfoui */
   {
@@ -760,6 +761,25 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 492 (Shamela 21604, page 491) ; témoins : al-Kharashī (91/566) ; al-Mawwāq (21611/928) ; ʿUlaysh (21614/605)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-296 */
+  /* Unité 297 — zak-01-06-syn : synthèse du faṣl */
+  {
+    id: "zak-01-06-syn",
+    type: "synthese",
+    kitab: "zak", bab: "01", fasl: "06",
+    titre: "Les mines, les trésors enfouis et ce que la mer rejette",
+    quiz: [
+      { q: "Mise en situation : tu tires douze dinars d'or d'un filon et tu les dépenses. Le même filon t'en donne ensuite onze. Sur combien donnes-tu un quarantième ?", choix: ["Rien : tu as dépensé le début", "Sur onze dinars", "Sur vingt-trois dinars", "Sur douze dinars"], bonne: 2, explication: "Voir la fiche 03 : on additionne ce qui sort d'un même filon ; pour la part à donner, la fiche 01." },
+      { q: "Mise en situation : un filon te donne quinze dinars d'or, puis s'épuise. Un mois plus tard, tu découvres un autre filon, qui t'en donne dix. Tu ne possèdes rien d'autre. Que dois-tu ?", choix: ["Rien", "Un quarantième de vingt-cinq dinars", "Un quarantième de quinze dinars", "Un cinquième de dix dinars"], bonne: 0, explication: "Voir la fiche 04 : aucun des deux filons n'atteint vingt dinars à lui seul." },
+      { q: "Tu trouves dans une mine, sans grand travail, un morceau d'or déjà pur de cinq dinars. Combien donnes-tu ?", choix: ["Rien", "Un huitième de dinar", "Un demi-dinar", "Un dinar"], bonne: 3, explication: "Voir la fiche 10 : le cinquième, même sous le minimum." },
+      { q: "Mise en situation : tu paies des ouvriers pendant deux mois pour sortir de terre un trésor d'avant l'islam. Il vaut deux cents dinars. Combien donnes-tu ?", choix: ["Quarante dinars", "Cinq dinars", "Vingt dinars", "Rien"], bonne: 1, explication: "Voir la fiche 13 : après de grandes dépenses, un quarantième, et non plus un cinquième." },
+      { q: "Tu trouves dix vases de cuivre enfouis dans un désert qui n'est à personne. Ils ne portent aucune marque. Que fais-tu ?", choix: ["Tu gardes tout : ce n'est ni de l'or ni de l'argent", "Tu remets tout à l'autorité", "Tu donnes un quarantième de leur valeur", "Tu donnes le cinquième et tu gardes le reste"], bonne: 3, explication: "Voir la fiche 11b pour le cinquième, et la fiche 15 pour le reste." },
+      { q: "Mise en situation : ton voisin t'engage pour creuser un puits dans un champ qu'il a lui-même défriché. Tu y trouves un trésor d'avant l'islam. Une fois le cinquième donné, à qui est le reste ?", choix: ["À ton voisin", "À toi", "À vous deux, par moitié", "Au trésor public"], bonne: 0, explication: "Voir la fiche 14b : le reste du trésor revient au maître de la terre." },
+      { q: "Tu déterres une boîte de pièces. Une marque montre qu'elle vient d'un musulman. Que fais-tu ?", choix: ["Tu donnes le cinquième et tu gardes le reste", "Tu gardes tout", "Tu l'annonces pendant une année pour retrouver son maître", "Tu donnes un quarantième"], bonne: 2, explication: "Voir la fiche 18 : c'est un objet trouvé, et non un trésor." },
+      { q: "La mer rejette un bloc d'ambre gris, qui n'a jamais eu de maître. Tu le ramasses le premier. Que donnes-tu ?", choix: ["Un cinquième", "Rien", "Un quarantième", "Un dixième"], bonne: 1, explication: "Voir la fiche 19." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-297 */
 ]);
