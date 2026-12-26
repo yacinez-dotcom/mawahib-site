@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.104
+/* Données — Glossaire, partie 3 — v2.105
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -268,7 +268,8 @@
    v2.101 : 1 terme de l’unité 313 (zak-01-08-15) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.102 : 5 termes de l’unité 315 (saw-01-01-01 à -08) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.103 : 3 termes de l’unité 316 (saw-01-01-09 à -15) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.104 : 3 termes de l’unité 317 (saw-01-01-16 à -23) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.104 : 3 termes de l’unité 317 (saw-01-01-16 à -23) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.105 : 1 terme de l’unité 318 (saw-01-01-24) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1414,6 +1415,8 @@ App.data.ajouterTermes([
   /* Unité 317 */
   { ar: "يَوْمُ الشَّكِّ", translit: "yawmou ch-chakk", def: "Jour du doute : on ne sait pas s'il est le dernier de chaʿbân ou le premier du ramadan." },
   { ar: "إِمْسَاك", translit: "imsâk", def: "Fait de s'abstenir de manger et de boire ; ici, sans que cela compte toujours comme un jeûne." },
-  { ar: "تَطَوُّع", translit: "tatawwouʿ", def: "Acte d'adoration volontaire, que l'on fait en plus de ce qui est obligatoire." }
+  { ar: "تَطَوُّع", translit: "tatawwouʿ", def: "Acte d'adoration volontaire, que l'on fait en plus de ce qui est obligatoire." },
+  /* Unité 318 */
+  { ar: "تَزْكِيَة", translit: "tazkiya", def: "Vérification d'un témoin : des gens qui le connaissent disent s'il est digne de confiance." }
 /* FIN-GLOSSAIRE */
 ]);

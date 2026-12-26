@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 1 — v1.2
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 1 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : faṣl saw-01-01 (comment on sait que le ramadan commence).
@@ -10,7 +10,10 @@
           al-Kharashī et al-ʿAdawī (91/590–592), al-Mawwāq (21611/979–983), ʿUlaysh (21614/635–637).
    v1.2 : unité 317 — saw-01-01-16 à -23, apprendre le ramadan en journée ; le jour du doute (Mawāhib, t. 2, p. 392–394 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 513–514) (2026-12-26) ; n° 1854, 1855 ; témoins : al-Kharashī et al-ʿAdawī
-          (91/592–593), al-Mawwāq (21611/983–986), ʿUlaysh (21614/637–639). */
+          (91/592–593), al-Mawwāq (21611/983–986), ʿUlaysh (21614/637–639).
+   v1.3 : unité 318 — saw-01-01-24 à -27, l'enquête sur les témoins, l'excuse qui prend fin dans la journée, et la synthèse
+          saw-01-01-syn (Mawāhib, t. 2, p. 394–396 ; al-Dardīr / al-Dasūqī, t. 1, p. 514–515) (2026-12-26) ; témoins :
+          al-Kharashī et al-ʿAdawī (91/593), al-Mawwāq (21611/986–988), ʿUlaysh (21614/639–640). Fin de la partie saw-01-01. */
 App.data.ajouterFiches([
   /* Unité 315 — saw-01-01-01 à -08 : comment on sait que le ramadan commence */
   {
@@ -1148,6 +1151,217 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 514 (Shamela 21604, page 513) ; témoins : al-Kharashī et al-ʿAdawī (91/592–593) ; al-Mawwāq (21611/984, 986) ; ʿUlaysh (21614/639)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-317 */
+  /* Unité 318 — saw-01-01-24 à -27 et synthèse : enquête sur les témoins, excuse qui prend fin */
+  {
+    id: "saw-01-01-24",
+    kitab: "saw", bab: "01", fasl: "01", ordre: 24,
+    titre: "Mais non d'attendre que l'on vérifie qui sont les deux témoins",
+    titre_ar: "لَا لِتَزْكِيَةِ شَاهِدَيْنِ",
+    objectif: "Savoir s'il faut attendre toute la journée que l'on vérifie qui sont les témoins.",
+    matn: "لَا لِتَزْكِيَةِ شَاهِدَيْنِ",
+    regle_pratique: "Deux inconnus disent avoir vu la lune, et vérifier s'ils sont dignes de confiance prendra du temps : tu n'as pas à t'abstenir de manger toute la journée en attendant.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Si les témoins sont finalement reconnus sûrs, on rattrape ce jour."
+    },
+    explication: "Deux personnes se présentent : elles ont vu la lune. Mais nul ne les connaît. Le juge doit se renseigner auprès de gens qui les fréquentent. Cette enquête s'appelle la تَزْكِيَة (tazkiya). Elle peut durer jusqu'au soir. Faut-il rester sans manger pendant tout ce temps ? Non. Le matin, tu attends comme pour tout jour du doute (fiche 23), et pas davantage. Si l'enquête aboutit, l'autorité annonce que c'était le ramadan : tu cesses de manger et tu rattraperas ce jour. Al-Ḥaṭṭāb ajoute une nuance de bon sens. Si la vérification ne prend qu'un moment, il est bien sûr recommandé d'attendre la réponse : deux personnes affirment déjà avoir vu la lune.",
+    aqwal: [
+      { auteur: "Ibn ʿAbd al-Ḥakam (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Si l'enquête prend du temps, les gens n'ont pas à jeûner ce jour-là. Si les témoins sont reconnus sûrs, ils le rattrapent.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on n'attend pas « زِيَادَةً عَلَى الْإِمْسَاكِ لِلثُّبُوتِ », plus longtemps que pour tout jour du doute (al-Dardīr). Al-Dasūqī précise, avec al-Ḥaṭṭāb, que cela vaut si l'enquête est longue.",
+    tarjih_hattab: "Al-Ḥaṭṭāb : si la vérification est rapide, attendre est recommandé, et plus encore que dans la fiche 23 : « فَاسْتِحْبَابُ الْإِمْسَاكِ مُتَعَيِّنٌ ».",
+    tanbihat: [
+      "Même situation à la fin du mois : on enquête sur deux témoins de la lune de la fête, et l'on jeûne en attendant. On apprend ensuite qu'ils disaient vrai : on n'a rien à se reprocher d'avoir jeûné (Ibn ʿAbd al-Ḥakam)."
+    ],
+    divergences: [
+      "Al-ʿAdawī rapporte une objection proche de celle d'al-Ḥaṭṭāb : l'annonce des témoins rend l'attente plus utile encore."
+    ],
+    exemple: "Un matin de doute, on apprend que deux voyageurs inconnus ont vu la lune. L'imam écrit à leur ville pour se renseigner : la réponse viendra dans la soirée. À onze heures, Yohan mange. Le soir, la réponse arrive : ils sont dignes de confiance. Yohan rattrapera ce jour après la fête.",
+    erreurs_frequentes: [
+      "Se priver toute la journée en attendant une réponse qui tarde.",
+      "Oublier de rattraper ce jour si les témoins sont finalement reconnus sûrs."
+    ],
+    termes: [
+      { ar: "تَزْكِيَة", translit: "tazkiya", def: "Vérification d'un témoin : des gens qui le connaissent disent s'il est digne de confiance." },
+      { ar: "عَدْل", translit: "ʿadl", def: "Témoin digne de foi : musulman droit, dont l'information est reçue." }
+    ],
+    quiz: [
+      { q: "On enquête sur deux témoins, et la réponse viendra le soir. Dois-tu rester sans manger toute la journée ?", choix: ["Oui, si tu habites près d'eux", "Non", "Oui", "Oui, et tu expies si tu manges"], bonne: 1, explication: "« وَذَلِكَ يَتَأَخَّرُ، فَلَيْسَ عَلَى النَّاسِ صِيَامُ ذَلِكَ الْيَوْمِ » (Ibn ʿAbd al-Ḥakam, par al-Ḥaṭṭāb)." },
+      { q: "Le soir, on apprend qu'ils sont dignes de confiance. Que fais-tu de ce jour ?", choix: ["Tu le rattrapes", "Tu jeûnes deux jours", "Tu expies", "Rien"], bonne: 0, explication: "« فَإِنْ زَكَّوْا بَعْدَ ذَلِكَ أَمَرَ النَّاسَ بِالْقَضَاءِ » (Ibn ʿAbd al-Ḥakam, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : l'enquête sur les deux témoins sera finie dans une heure. Que recommande al-Ḥaṭṭāb à Lou ?", choix: ["De jeûner deux jours", "De ne pas s'en occuper", "D'attendre avant de manger", "De manger tout de suite"], bonne: 2, explication: "« وَكَانَ ذَلِكَ أَمْرًا قَرِيبًا، فَاسْتِحْبَابُ الْإِمْسَاكِ مُتَعَيِّنٌ » (al-Ḥaṭṭāb) : la réponse est proche, attendre est recommandé." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "394-395" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 514 (Shamela 21604, page 513) ; témoins : al-Kharashī et al-ʿAdawī (91/593) ; al-Mawwāq (21611/986–987) ; ʿUlaysh (21614/639)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-01-25",
+    kitab: "saw", bab: "01", fasl: "01", ordre: 25,
+    titre: "Ni de cesser de manger quand l'excuse prend fin dans la journée",
+    titre_ar: "أَوْ زَوَالِ عُذْرٍ مُبَاحٍ لَهُ الْفِطْرُ مَعَ الْعِلْمِ بِرَمَضَانَ",
+    objectif: "Savoir que faire quand l'excuse prend fin au milieu de la journée.",
+    matn: "أَوْ زَوَالِ عُذْرٍ مُبَاحٍ لَهُ الْفِطْرُ مَعَ الْعِلْمِ بِرَمَضَانَ",
+    regle_pratique: "Tu ne jeûnais pas aujourd'hui, avec une bonne excuse : la maladie, un voyage, les règles. L'excuse prend fin dans la journée : tu peux continuer de manger jusqu'au soir.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Celui qui avait mangé par oubli, ou sans savoir que c'était le ramadan, doit au contraire s'abstenir jusqu'au soir."
+    },
+    explication: "Tu étais malade ce matin, tu as mangé. À quinze heures, te voilà guéri. Dois-tu finir la journée comme si tu jeûnais ? L'école malikite répond non, et ce n'est même pas recommandé. Tu avais le droit de manger tout en sachant que c'était le ramadan. Ce jour n'est donc plus un jour de jeûne pour toi ; tu le rattraperas. L'عُذْر (ʿoudhr), l'excuse, vaut pour la journée entière. La règle s'arrête là où l'on ne savait pas. Celui qui a mangé par oubli, ou le jour du doute avant la nouvelle, n'avait pas vraiment la permission : il ignorait. Dès qu'il se souvient, ou qu'il apprend, il s'arrête. Même chose pour celui que l'on a forcé à manger : une fois libre, il s'arrête.",
+    aqwal: [
+      { auteur: "Al-Qāḍī ʿAbd al-Wahhāb (par al-Mawwāq)", avis: "Si l'excuse permettait de manger tout en sachant que c'était le ramadan, il n'est pas tenu de s'abstenir ensuite.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Celui qui reprend connaissance après l'aube ne s'abstient pas non plus.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : ce n'est recommandé à aucun d'eux, « فَلَا يُنْدَبُ لِوَاحِدٍ مِنْهُمْ الْإِمْسَاكُ » : la femme dont les règles finissent, le malade guéri, le voyageur rentré, l'enfant qui devient pubère (al-Dardīr).",
+    tarjih_hattab: "Pour celui qui reprend connaissance après l'aube, al-Ḥaṭṭāb pense que l'école demande plutôt de s'abstenir : son jeûne est peut-être valable, puisque les savants en discutent.",
+    tanbihat: [
+      "Un enfant avait commencé à jeûner et devient pubère dans la journée : il continue son jeûne (at-Ṭirāz).",
+      "Celui que l'on a forcé à manger s'arrête dès qu'il est libre (at-Ṭirāz, Ibn Yūnus, an-Nawādir)."
+    ],
+    divergences: [
+      "Celui qui a perdu connaissance : al-Dasūqī et al-Kharashī le rangent avec ceux qui peuvent continuer de manger ; al-Ḥaṭṭāb penche pour l'inverse.",
+      "Celui qui devient musulman en pleine journée : pour lui, s'abstenir est recommandé (fiche saw-01-02-09)."
+    ],
+    exemple: "Pénélope a ses règles et ne jeûne pas. À treize heures, elles sont finies. Elle peut manger jusqu'au soir. Son collègue Aurélien, lui, a mordu dans une pomme en oubliant que c'était le ramadan. Il s'en souvient : il pose la pomme et ne mange plus rien.",
+    erreurs_frequentes: [
+      "S'imposer de ne pas manger, en croyant que c'est obligatoire quand on vient de guérir.",
+      "Continuer de manger après un oubli, en pensant que la journée est perdue."
+    ],
+    termes: [
+      { ar: "عُذْر", translit: "ʿoudhr", def: "Excuse : circonstance qui justifie une dispense." },
+      { ar: "إِمْسَاك", translit: "imsâk", def: "Fait de s'abstenir de manger et de boire ; ici, sans que cela compte toujours comme un jeûne." }
+    ],
+    quiz: [
+      { q: "Tu étais en voyage et tu mangeais. Tu rentres chez toi à midi. Que fais-tu ?", choix: ["Tu peux continuer de manger", "Tu dois jeûner la nuit", "Tu dois t'abstenir", "Tu dois expier"], bonne: 0, explication: "« فَإِنَّهُ لَا يُسْتَحَبُّ لَهُ الْإِمْسَاكُ فِي بَقِيَّةِ يَوْمِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Tu as mangé par oubli, puis tu te souviens que c'est le ramadan. Que fais-tu ?", choix: ["Tu attends le lendemain", "Tu t'arrêtes tout de suite", "Tu continues de manger", "Tu finis ton repas"], bonne: 1, explication: "« فَإِنَّ زَوَالَ الْعُذْرِ مُوجِبٌ لِلْإِمْسَاكِ » (ʿAbd al-Wahhāb, par al-Mawwāq) : dans ce cas, il faut s'abstenir." },
+      { q: "Qu'est-ce qui fait la différence entre les deux ?", choix: ["Ce que l'on a mangé", "L'âge", "Avoir eu le droit de manger, en sachant que c'était le ramadan", "L'heure de la journée"], bonne: 2, explication: "« مَعَ الْعِلْمِ بِرَمَضَانَ » (Khalīl) : l'excuse permettait de manger tout en sachant que c'était le ramadan." },
+      { q: "Mise en situation : Marius avait une forte fièvre ce matin et a mangé. À quatorze heures, il va très bien. Sa sœur lui dit d'arrêter de manger, par obligation. A-t-elle raison ?", choix: ["Oui, car il a mangé", "Oui", "Oui, jusqu'à seize heures", "Non"], bonne: 3, explication: "« فَلَا يُنْدَبُ لِوَاحِدٍ مِنْهُمْ الْإِمْسَاكُ » (al-Dardīr) : ce n'est même pas recommandé." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "395" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib porte « مُبِيحٍ لَهُ الْفِطْرَ » ; lire « مُبَاحٍ لَهُ الْفِطْرُ », comme chez al-Dardīr et al-Mawwāq. Même sens (n° 1826).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 514 (Shamela 21604, page 513) ; témoins : al-Kharashī et al-ʿAdawī (91/593) ; al-Mawwāq (21611/987) ; ʿUlaysh (21614/640)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-01-26",
+    kitab: "saw", bab: "01", fasl: "01", ordre: 26,
+    titre: "Comme celui que la faim ou la soif a forcé à rompre",
+    titre_ar: "كَمُضْطَرٍّ",
+    objectif: "Savoir ce que peut faire celui que la soif ou la faim a obligé à rompre.",
+    matn: "كَمُضْطَرٍّ",
+    regle_pratique: "Une soif ou une faim insupportable t'a obligé à rompre ton jeûne : tu n'es pas tenu de t'arrêter après la première gorgée. Tu peux manger et boire jusqu'au soir, puis tu rattrapes ce jour.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Il rattrape ce jour, comme tout jour de ramadan manqué."
+    },
+    explication: "Tu jeûnais vraiment. En plein après-midi, sous une chaleur écrasante, la tête te tourne, tu n'en peux plus : tu bois. Tu en avais le droit. Et maintenant ? Un seul verre, puis on reprend ? Ibn Ḥabīb le pensait : on ne prend que de quoi écarter le danger. Saḥnūn répond autrement. La permission a été donnée, le jeûne est rompu ; la journée n'est plus un jour de jeûne. Al-Lakhmī trouve cet avis plus logique. Al-Ḥaṭṭāb rappelle qu'on retrouve ailleurs le même débat : l'affamé qui n'a que de la viande interdite peut-il manger à sa faim, ou seulement survivre ? L'avis répandu dit : à sa faim. C'est une رُخْصَة (roukhsa), une dispense, et selon cet avis, elle vaut jusqu'au soir.",
+    aqwal: [
+      { auteur: "Avis répandu, selon al-Burzulī (par al-Ḥaṭṭāb)", avis: "Il boit et mange à sa faim, et les rapports avec son épouse lui sont permis.", statut: "mashhur" },
+      { auteur: "Saḥnūn (par al-Ḥaṭṭāb)", avis: "Il peut continuer jusqu'au soir. Al-Lakhmī juge cet avis plus logique.", statut: "rajih" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Il écarte seulement le danger, puis s'arrête.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par al-Burzulī, cité par al-Ḥaṭṭāb)", avis: "S'il continue, il rattrape et expie, sauf s'il croyait en avoir le droit.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَيَجُوزُ لَهُمْ التَّمَادِي عَلَى تَعَاطِي الْمُفْطِرِ », ils peuvent continuer (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un malade n'a besoin que d'un médicament à avaler dans la journée : on ne lui demande pas de se priver du reste (al-Lakhmī)."
+    ],
+    divergences: [
+      "Commencer par autre chose que ce dont on a besoin : al-Mawwāq rapporte de ʿAbd al-Malik que celui qui commence par des rapports conjugaux expie, et non celui qui commence par manger ou boire. Al-ʿAdawī cite les deux positions."
+    ],
+    exemple: "Romain travaille sur un toit en plein mois d'août. À seize heures, il a des vertiges, et il boit. Selon l'avis répandu, il peut aussi manger et boire encore jusqu'au soir. Il rattrapera ce jour. Et s'il ne se remet pas vite, il appelle un médecin.",
+    erreurs_frequentes: [
+      "Mettre sa vie en danger pour finir la journée (fiche saw-01-06-08b).",
+      "Rompre pour une simple envie de boire, et l'appeler nécessité."
+    ],
+    termes: [
+      { ar: "رُخْصَة", translit: "roukhsa", def: "Dispense accordée par la Loi en raison d'une difficulté." },
+      { ar: "عُذْر", translit: "ʿoudhr", def: "Excuse : circonstance qui justifie une dispense." }
+    ],
+    quiz: [
+      { q: "La soif t'a obligé à rompre. Peux-tu manger ensuite, selon l'avis répandu ?", choix: ["Oui", "Non", "Oui, mais tu expies", "Seulement du pain"], bonne: 0, explication: "« وَكَذَا هُنَا يَشْرَبُ حَتَّى يَشْبَعَ وَيَأْكُلَ » (al-Burzulī, par al-Ḥaṭṭāb)." },
+      { q: "Qui disait de ne prendre que de quoi écarter le danger ?", choix: ["Al-Lakhmī", "Saḥnūn", "Khalīl", "Ibn Ḥabīb"], bonne: 3, explication: "« يُزِيلُ ضَرُورَتَهُ فَقَطْ » (Ibn Ḥabīb, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi al-Lakhmī préfère-t-il l'avis de Saḥnūn ?", choix: ["Il est plus ancien", "Il a rompu avec une raison permise", "Il vient de Bagdad", "Il est plus sévère"], bonne: 1, explication: "« لِأَنَّهُ أَفْطَرَ لِوَجْهٍ مُبَاحٍ » (al-Lakhmī, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Nadège, prise d'un malaise par la soif, a bu un verre d'eau. Une heure plus tard, elle a faim. Que doit-elle à la fin du mois si elle mange ?", choix: ["Rattraper et expier", "Rien", "Rattraper ce jour", "Deux jours de jeûne"], bonne: 2, explication: "Fiche saw-01-04-01 : un jour de ramadan rompu se rattrape toujours. L'avis répandu lui permettait de continuer : elle n'expie pas." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "395-396" },
+    alertes: [
+      "Ce segment est un exemple de la règle de la fiche 25, ou un cas semblable : al-Kharashī admet les deux lectures.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 514 (Shamela 21604, page 513) ; témoins : al-Kharashī et al-ʿAdawī (91/593) ; al-Mawwāq (21611/987–988) ; ʿUlaysh (21614/640)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-01-27",
+    kitab: "saw", bab: "01", fasl: "01", ordre: 27,
+    titre: "Le voyageur qui rentre en journée peut s'unir à son épouse, si elle vient de finir ses règles",
+    titre_ar: "فَلِقَادِمٍ وَطْءُ زَوْجَةٍ طَهُرَتْ",
+    objectif: "Savoir si la vie conjugale est permise à deux époux qui ne jeûnent pas ce jour-là.",
+    matn: "فَلِقَادِمٍ وَطْءُ زَوْجَةٍ طَهُرَتْ",
+    regle_pratique: "Tu rentres de voyage en pleine journée de ramadan, sans jeûner, et ton épouse ne jeûne pas non plus, car ses règles viennent de finir : vous pouvez avoir des rapports.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Cette fiche applique la règle de la fiche 25. Pendant le ramadan, les rapports sont interdits le jour, parce que l'on jeûne. Mais voici deux époux qui ne jeûnent pas. Lui voyageait, et il avait décidé la nuit de ne pas jeûner. Elle avait ses règles, qui viennent de finir. Tous deux avaient une excuse valable et peuvent manger jusqu'au soir. Les rapports suivent la même règle que la nourriture. Khalīl prend cet exemple parce qu'il est clair : l'excuse a pris fin pour les deux le même jour. Si l'un des deux jeûne, tout change : il doit protéger son jeûne, et l'autre le respecter. Bien sûr, chacun rattrapera ce jour après le ramadan.",
+    aqwal: [
+      { auteur: "Al-Ḥaṭṭāb", avis: "C'est permis : pour chacun, l'excuse permettait de manger en sachant que c'était le ramadan.", statut: "non_precise" },
+      { auteur: "Apparence de l'école (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "C'est permis aussi si l'épouse n'est pas musulmane, car elle ne jeûne pas.", statut: "non_precise" },
+      { auteur: "Ibn Shaʿbān (par al-Ḥaṭṭāb)", avis: "Non, si elle n'est pas musulmane.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : pour celui qui rentre « مِنْ سَفَرِهِ نَهَارًا مُفْطِرًا », en plein jour et sans jeûner, et dont l'épouse ne jeûne pas (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "L'épouse chrétienne qui jeûne selon sa religion : son mari n'a pas le droit de lui faire rompre son jeûne. Ibn Rushd dit que tous en sont d'accord (par al-Dasūqī)."
+    ],
+    exemple: "Jules rentre d'un long voyage à onze heures. Il ne jeûnait pas. Son épouse n'a plus ses règles depuis le matin même : elle ne jeûne pas non plus aujourd'hui. Rien ne leur est interdit jusqu'au soir. Demain, tous deux jeûneront.",
+    erreurs_frequentes: [
+      "Croire que c'est permis dès que l'un des deux ne jeûne pas.",
+      "Oublier que chacun doit rattraper ce jour."
+    ],
+    termes: [
+      { ar: "عُذْر", translit: "ʿoudhr", def: "Excuse : circonstance qui justifie une dispense." }
+    ],
+    quiz: [
+      { q: "Deux époux ne jeûnent pas aujourd'hui, chacun avec une excuse qui vient de finir. La vie conjugale leur est-elle permise ?", choix: ["Oui, mais ils expient", "Oui", "Non", "Seulement après l'après-midi"], bonne: 1, explication: "« لِأَنَّ كُلَّ وَاحِدٍ مِنْهُمَا زَالَ عُذْرُهُ الْمُبِيحُ لَهُ الْفِطْرَ مَعَ الْعِلْمِ بِرَمَضَانَ » (al-Ḥaṭṭāb)." },
+      { q: "L'épouse est chrétienne et jeûne ce jour-là selon sa religion. Son mari peut-il lui faire rompre son jeûne ?", choix: ["Non", "Oui, si c'est le ramadan", "Oui", "Oui, s'il rentre de voyage"], bonne: 0, explication: "« لَا يُفَطِّرُهَا زَوْجُهَا الْمُسْلِمُ » (Ibn al-Qāsim, par al-Dasūqī)." },
+      { q: "Mise en situation : Sacha rentre de voyage à midi, sans jeûner. Son épouse, elle, jeûne le ramadan. Que respecte-t-il ?", choix: ["Son jeûne à lui, qu'il commence à midi", "Seulement l'heure de la prière", "Rien, puisqu'il ne jeûne pas", "Le jeûne de son épouse"], bonne: 3, explication: "« فَلِقَادِمٍ وَطْءُ زَوْجَةٍ طَهُرَتْ » (Khalīl) : la permission vise une épouse qui ne jeûne pas ce jour-là." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "396" },
+    alertes: [
+      "Les textes citent d'autres cas qui relèvent du droit ancien ; la fiche ne les reprend pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 515 (Shamela 21604, page 514) ; témoins : al-Kharashī et al-ʿAdawī (91/593) ; ʿUlaysh (21614/640)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-01-syn",
+    type: "synthese",
+    kitab: "saw", bab: "01", fasl: "01",
+    titre: "Comment on sait que le ramadan commence",
+    quiz: [
+      { q: "Le vingt-neuvième soir de chaʿbân, le ciel est couvert, et l'on n'a aucune nouvelle. Quand commence le ramadan ?", choix: ["Après un trentième jour de chaʿbân", "Quand un calcul l'annonce", "Dès le lendemain, à coup sûr", "Quand on voit la pleine lune"], bonne: 0, explication: "Voir la fiche 01." },
+      { q: "Combien de témoins faut-il, en général, pour annoncer le ramadan ?", choix: ["Un seul, très pieux", "Dix", "Aucun", "Deux, dignes de confiance"], bonne: 3, explication: "Voir la fiche 02 ; pour un seul témoin, voir les fiches 07 et 08." },
+      { q: "Mise en situation : des dizaines de familles, sur une plage, voient la lune de leurs yeux. Faut-il vérifier la réputation de chacun ?", choix: ["Non, car leur parole ne compte pas", "Oui, un par un", "Non, leur nombre suffit", "Oui, celle des hommes"], bonne: 2, explication: "Voir la fiche 05." },
+      { q: "La lune a été vue dans un pays voisin, et la nouvelle est sûre. Que fais-tu ?", choix: ["Tu jeûnes seulement si tu y voyages", "Tu jeûnes un jour plus tard", "Tu attends de la voir chez toi", "Tu jeûnes aussi"], bonne: 3, explication: "Voir la fiche 06." },
+      { q: "Tu es seul à avoir vu la lune du ramadan, et l'autorité ne t'a pas cru. Que fais-tu ?", choix: ["Tu jeûnes en cachette, un jour sur deux", "Tu jeûnes", "Tu ne jeûnes pas et tu expies", "Tu fais comme les autres"], bonne: 1, explication: "Voir les fiches 09 et 11." },
+      { q: "Que vaut le calcul des astres pour commencer le ramadan, selon l'avis répandu de l'école ?", choix: ["Il ne sert que par temps couvert", "Il vaut un témoin", "On ne s'y fie pas", "Il remplace les témoins"], bonne: 2, explication: "Voir la fiche 12." },
+      { q: "Mise en situation : Lila est seule à voir la lune de la fête. Personne d'autre ne l'a vue. Que fait-elle le lendemain ?", choix: ["Elle jeûne avec l'intention du ramadan", "Elle renonce au jeûne dans son cœur, mais ne mange pas", "Elle mange en cachette", "Elle mange devant tout le monde"], bonne: 1, explication: "Voir la fiche 13." },
+      { q: "Tu apprends à midi que le ramadan a commencé. Tu as déjà mangé. Que fais-tu ?", choix: ["Tu manges jusqu'au soir", "Tu t'arrêtes, et ce jour compte", "Tu t'arrêtes, et tu rattrapes ce jour", "Tu expies"], bonne: 2, explication: "Voir la fiche 16." },
+      { q: "Pour quelle raison ne jeûne-t-on pas le jour du doute ?", choix: ["Pour tenir un vœu", "Parce que c'est notre habitude ce jour-là", "Pour rattraper un jour dû", "Par précaution, au cas où ce serait le ramadan"], bonne: 3, explication: "Voir la fiche 22 ; les trois autres raisons sont admises (fiches 18, 20 et 21)." },
+      { q: "Mise en situation : Gabin, malade, a mangé ce matin. À quinze heures, il est guéri. Que peut-il faire ?", choix: ["Continuer de manger jusqu'au soir", "Jeûner la nuit", "Expier", "S'abstenir, c'est obligatoire"], bonne: 0, explication: "Voir la fiche 25." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-318 */
 ]);
