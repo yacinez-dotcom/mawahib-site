@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 3 — v1.16 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
+/* Données — Plan du cours, suite 3 — v1.17 — appelée par data/manifeste.js juste après data/plan-p2.js (B0 v1.5, contrat v1.18).
    Complète le plan par App.data.completerPlan : les nœuds déjà présents dans data/plan.js (même id) sont complétés,
    les nouveaux ajoutés à la suite. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p2.js (v1.19, ≈ 180 Ko) est figé.
@@ -52,7 +52,11 @@
           Shamela 21604/471–485), contrôlés sur al-Kharashī (91/549–561), al-Mawwāq (21611/898–919), ʿUlaysh (21614/580–599) et le
           Mukhtaṣar seul (11355/83–84) (unité 283, n° 1653 à 1669).
    v1.15 : titre de zak-01-05-13 précisé, « selon Khalīl » : l'avis retenu est différent (unité 287).
-   v1.16 : titre de zak-01-05-31 corrigé : il s'agit d'un waqf, non d'un legs, qui suit une autre règle (unité 291). */
+   v1.16 : titre de zak-01-05-31 corrigé : il s'agit d'un waqf, non d'un legs, qui suit une autre règle (unité 291).
+   v1.17 : faṣl zak-01-06 (mines et trésors enfouis), 22 segments : 19 lemmes du « ص » de Mawāhib (t. 2, p. 334–342, Shamela
+          569/884–892), dont un découpé en deux, et 2 segments sans « ص », d'après al-Dardīr (t. 1, p. 486–492, Shamela 21604/485–491),
+          contrôlés sur al-Kharashī (91/561–566), al-Mawwāq (21611/920–928), ʿUlaysh (21614/600–605) et le Mukhtaṣar seul
+          (11355/85–86) (unité 293, n° 1729 à 1739). Titre du faṣl zak-01-05 : « biens d'un waqf » au lieu de « biens légués ». */
 App.data.completerPlan({
   kutub: [
     {
@@ -604,7 +608,7 @@ App.data.completerPlan({
             /* zak-01-05 — t. 2, p. 318–334 (Shamela 569/868–884) — 34 lemmes du « ص », en 33 numéros (06 en réunit deux ; 33 découpé), 24 segments sans « ص » ; al-Dardīr, t. 1, p. 472–486 (21604/471–485) */
             {
               id: "zak-01-05",
-              titre: "La zakât des marchandises, de l'argent confié et des biens légués ; l'effet des dettes",
+              titre: "La zakât des marchandises, de l'argent confié et des biens d'un waqf ; l'effet des dettes",
               titre_ar: "زَكَاةُ الْعُرُوضِ",
               masail: [
                 { id: "zak-01-05-01", titre: "La marchandise : la zakât porte sur son prix, si l'objet n'y est pas lui-même soumis", titre_ar: "وَإِنَّمَا يُزَكَّى عَرْضٌ لَا زَكَاةَ فِي عَيْنِهِ" }, /* t. 2, p. 318 ; « ص » : « لَا زَكَاةَ فِي عَيْنِهِ » seulement */
@@ -667,12 +671,35 @@ App.data.completerPlan({
                 { id: "zak-01-05-33c", titre: "« Les enfants d'untel » : personnes nommées ou non ? Deux avis", titre_ar: "وَفِي إلْحَاقِ وَلَدِ فُلَانٍ بِالْمُعَيَّنِينَ أَوْ غَيْرِهِمْ قَوْلَانِ" } /* sans « ص » ; al-Dardīr, t. 1, p. 486 */
               ]
             },
-            /* zak-01-06 — t. 2, p. 334–342 (569/884–892) — 19 lemmes ; al-Dardīr, t. 1, p. 486–492 (21604/485–491) ; premier segment : « وَإِنَّمَا يُزَكَّى مَعْدِنُ عَيْنٍ » ; masāʾil à relever */
+            /* zak-01-06 — t. 2, p. 334–342 (569/884–892) — 19 lemmes du « ص », en 19 numéros (02 découpé), 2 segments sans « ص » ; al-Dardīr, t. 1, p. 486–492 (21604/485–491) */
             {
               id: "zak-01-06",
               titre: "La zakât des mines et les trésors enfouis",
               titre_ar: "زَكَاةُ الْمَعْدِنِ",
-              masail: []
+              masail: [
+                { id: "zak-01-06-01", titre: "La zakât des mines ne porte que sur l'or et l'argent", titre_ar: "وَإِنَّمَا يُزَكَّى مَعْدِنُ عَيْنٍ" }, /* t. 2, p. 334 ; « ص » : « مَعْدِنٌ عَيْنٌ » (n° 1729) */
+                { id: "zak-01-06-02", titre: "La mine dépend de l'autorité, même dans la terre de quelqu'un", titre_ar: "وَحُكْمُهُ لِلْإِمَامِ وَلَوْ بِأَرْضِ مُعَيَّنٍ" }, /* t. 2, p. 334 ; début d'un lemme découpé en deux (n° 1730) */
+                { id: "zak-01-06-02b", titre: "Sauf dans la terre de gens qui ont fait la paix : la mine est à eux", titre_ar: "إلَّا مَمْلُوكَةً لِمُصَالَحٍ فَلَهُ" }, /* t. 2, p. 334 ; fin du même lemme ; « ص » : « لِمَصَالِحَ » (n° 1731) */
+                { id: "zak-01-06-03", titre: "On additionne ce qui sort d'un même filon, même si le travail s'est interrompu", titre_ar: "وَضُمَّ بَقِيَّةُ عِرْقِهِ وَإِنْ تَرَاخَى الْعَمَلُ" }, /* t. 2, p. 336 (n° 1732) */
+                { id: "zak-01-06-04", titre: "Mais on n'additionne ni deux mines, ni deux filons", titre_ar: "لَا مَعَادِنُ وَلَا عِرْقٌ آخَرُ" }, /* t. 2, p. 336 ; « ص » : sans « وَلَا عِرْقٌ آخَرُ » (n° 1733) */
+                { id: "zak-01-06-05", titre: "Ajouter une somme que l'on possède depuis une année ? Les savants divergent", titre_ar: "وَفِي ضَمِّ فَائِدَةٍ حَالَ حَوْلُهَا" }, /* t. 2, p. 337 ; al-Dardīr : on l'ajoute */
+                { id: "zak-01-06-06", titre: "La zakât est-elle due dès l'extraction, ou une fois le métal purifié ? Les savants divergent", titre_ar: "وَتَعَلُّقِ الْوُجُوبِ بِإِخْرَاجِهِ أَوْ تَصْفِيَتِهِ تَرَدُّدٌ" }, /* t. 2, p. 338 */
+                { id: "zak-01-06-07", titre: "On peut céder l'exploitation contre un loyer qui n'est ni de l'or ni de l'argent ; ce qui sort est à l'exploitant", titre_ar: "وَجَازَ دَفْعُهُ بِأُجْرَةٍ غَيْرِ نَقْدٍ عَلَى أَنَّ الْمُخْرَجَ لِلْمَدْفُوعِ لَهُ" }, /* t. 2, p. 338 ; « ص » : début seulement ; « وَعَلَى » ou « عَلَى » (n° 1734) */
+                { id: "zak-01-06-08", titre: "Quand ils sont plusieurs à exploiter, chacun regarde sa propre part", titre_ar: "وَاعْتُبِرَ مِلْكُ كُلٍّ" }, /* t. 2, p. 338 */
+                { id: "zak-01-06-09", titre: "Céder l'exploitation contre une part de ce qui sort ? Deux avis", titre_ar: "وَفِي بِجُزْءٍ كَالْقِرَاضِ قَوْلَانِ" }, /* t. 2, p. 338 ; « ص » : « وَبِجُزْءٍ » (n° 1735) */
+                { id: "zak-01-06-10", titre: "Une pépite déjà pure : on donne le cinquième", titre_ar: "وَفِي نَدْرَتِهِ الْخُمُسُ" }, /* t. 2, p. 339 ; « ص » : « نُدْرَتِهِ » (n° 1736) */
+                { id: "zak-01-06-11", titre: "Comme pour le trésor enfoui, un bien laissé par des gens d'avant l'islam", titre_ar: "كَالرِّكَازِ وَهُوَ دِفْنُ جَاهِلِيٍّ" }, /* t. 2, p. 339 ; « ص » : « دِفْنٌ جَاهِلِيٌّ » (n° 1737) */
+                { id: "zak-01-06-11b", titre: "Même en cas de doute sur son origine, même s'il est petit, même si c'est un simple objet", titre_ar: "وَإِنْ بِشَكٍّ أَوْ قَلَّ أَوْ عَرْضًا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 490 */
+                { id: "zak-01-06-12", titre: "Même s'il est trouvé par un esclave (droit ancien) ou un non-musulman", titre_ar: "أَوْ وَجَدَهُ عَبْدٌ أَوْ كَافِرٌ" }, /* t. 2, p. 339 */
+                { id: "zak-01-06-13", titre: "Sauf s'il a fallu beaucoup de dépenses ou de travail pour le sortir : on donne alors la zakât ordinaire", titre_ar: "إلَّا لِكَبِيرِ نَفَقَةٍ أَوْ عَمَلٍ فِي تَخْلِيصِهِ فَقَطْ فَالزَّكَاةُ" }, /* t. 2, p. 339 ; « ص » : « عَمِلَ » ; autre copie : « تَحْصِيلِهِ » (n° 1738) */
+                { id: "zak-01-06-14", titre: "Il est déconseillé de creuser une tombe ancienne pour y chercher des richesses", titre_ar: "وَكُرِهَ حَفْرُ قَبْرِهِ وَالطَّلَبُ فِيهِ" }, /* t. 2, p. 340 ; « ص » : sans « وَالطَّلَبُ فِيهِ » */
+                { id: "zak-01-06-14b", titre: "Le reste du trésor revient au maître de la terre, même si c'est l'armée qui l'a conquise", titre_ar: "وَبَاقِيهِ لِمَالِكِ الْأَرْضِ وَلَوْ جَيْشًا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 490–491 */
+                { id: "zak-01-06-15", titre: "Si la terre n'est à personne, il revient à celui qui le trouve", titre_ar: "وَإِلَّا فَلِوَاجِدِهِ" }, /* t. 2, p. 340 ; « ص » : « فَلِوَاجِدِهِ » (n° 1739) */
+                { id: "zak-01-06-16", titre: "Le trésor trouvé dans la terre de gens qui ont fait la paix est à eux", titre_ar: "وَإِلَّا دِفْنُ الْمُصَالَحِينَ فَلَهُمْ" }, /* t. 2, p. 340 ; « ص » : « الْمُصَالِحِينَ » (n° 1731) */
+                { id: "zak-01-06-17", titre: "Sauf si l'un d'eux le trouve dans sa maison : il est à lui", titre_ar: "إلَّا أَنْ يَجِدَهُ رَبُّ دَارٍ بِهَا فَلَهُ" }, /* t. 2, p. 340 */
+                { id: "zak-01-06-18", titre: "Ce qu'a enfoui un musulman ou un non-musulman protégé est un objet trouvé", titre_ar: "وَدِفْنُ مُسْلِمٍ أَوْ ذِمِّيٍّ لُقَطَةٌ" }, /* t. 2, p. 340 */
+                { id: "zak-01-06-19", titre: "Ce que la mer rejette, comme l'ambre gris, est à celui qui le trouve, sans cinquième à donner", titre_ar: "وَمَا لَفَظَهُ الْبَحْرُ كَعَنْبَرٍ فَلِوَاجِدِهِ بِلَا تَخْمِيسٍ" } /* t. 2, p. 340 */
+              ]
             },
             /* zak-01-07 — t. 2, p. 342–364 (569/892–914) — 41 lemmes ; al-Dardīr, t. 1, p. 492–504 (21604/491–503) ; masāʾil à relever */
             {
