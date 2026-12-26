@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 3 — v1.1
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 3 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-03 (ce qui rend le jeûne valable : le mois, l'intention, et ce dont on s'abstient).
@@ -6,7 +6,9 @@
           al-Dardīr / al-Dasūqī, t. 1, p. 519–521) (2026-12-26) ; n° 1869 à 1871 ; témoins : al-Kharashī et al-ʿAdawī
           (91/599–600), al-Mawwāq (21611/1003–1005), ʿUlaysh (21614/646–649).
    v1.1 : unité 324 — saw-01-03-06 à -10b, une intention pour plusieurs jours, ce qui la coupe, les règles (Mawāhib, t. 2,
-          p. 419–422 ; al-Dardīr / al-Dasūqī, t. 1, p. 521–522) (2026-12-26) ; n° 1872. */
+          p. 419–422 ; al-Dardīr / al-Dasūqī, t. 1, p. 521–522) (2026-12-26) ; n° 1872.
+   v1.2 : unité 325 — saw-01-03-11 à -14c, la raison, la perte de connaissance, ce dont on s'abstient (Mawāhib, t. 2,
+          p. 422–424 ; al-Dardīr / al-Dasūqī, t. 1, p. 522–523) (2026-12-26) ; n° 1873 et 1874. */
 App.data.ajouterFiches([
   /* Unité 323 — saw-01-03-01 à -05 : ne pas savoir quel mois on est, l’intention de jeûner */
   {
@@ -614,6 +616,282 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 522 (Shamela 21604, page 521) ; témoins : al-Kharashī et al-ʿAdawī (91/601) ; al-Mawwāq (21611/1008) ; ʿUlaysh (21614/651)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-324 */
+  /* Unité 325 — saw-01-03-11 à -14c : la raison, la perte de connaissance, les rapports, le désir, vomir */
+  {
+    id: "saw-01-03-11",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 11,
+    titre: "Il faut avoir sa raison ; celui qui l'a perdue rattrape, même après des années",
+    titre_ar: "وَبِعَقْلٍ وَإِنْ جُنَّ وَلَوْ سِنِينَ كَثِيرَةً",
+    objectif: "Savoir ce que doit celui qui a perdu la raison, puis l'a retrouvée.",
+    matn: "وَبِعَقْلٍ وَإِنْ جُنَّ وَلَوْ سِنِينَ كَثِيرَةً",
+    regle_pratique: "Celui qui a perdu la raison ne jeûne pas, et son jeûne ne serait pas valable. S'il la retrouve, il rattrape les ramadans manqués, même après de longues années.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Sans la raison, le jeûne n'est ni obligatoire ni valable. Les jours se rattrapent après la guérison."
+    },
+    explication: "Pour jeûner, il faut savoir ce que l'on fait. Celui que frappe le جُنُون (jounoûn), la perte de la raison, n'est donc pas concerné tant que cela dure. Personne ne lui reproche rien. Mais s'il guérit ? L'école le compare à un malade. Dieu dit dans le Coran que le malade jeûnera « d'autres jours ». Lui aussi, donc. Six mois, deux ans, dix ans : la durée n'y change rien. Et les prières ? Celles-là, il ne les rattrape pas. Mālik fait la même différence que pour la femme qui a ses règles : elle rattrape le jeûne, et non la prière.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb) ; avis répandu (al-Dasūqī et ʿUlaysh)", avis: "Il rattrape, que les années soient nombreuses ou non, et qu'il ait perdu la raison avant ou après la puberté.", statut: "mashhur" },
+      { auteur: "Mālik, selon Ibn Ḥabīb (al-Lakhmī, par al-Ḥaṭṭāb)", avis: "Pour peu d'années, comme cinq, il rattrape. Pour beaucoup, non : dix, par exemple (al-Dasūqī).", statut: "qawl" },
+      { auteur: "Certains, sans nom (par al-Ḥaṭṭāb)", avis: "Il ne rattrape que s'il a perdu la raison après la puberté.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : il rattrape, « وَلَوْ جُنَّ سِنِينَ كَثِيرَةً » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Il perd la raison une seule journée : on suit alors les règles de la perte de connaissance (fiches 12 et 13), selon al-Dardīr."
+    ],
+    exemple: "Pendant deux ans, une maladie a privé Théodore de sa raison. Il ne savait plus où il était. Son traitement l'a guéri. Il lui manque deux ramadans. Il en parle à son médecin, puis les rattrape, quelques jours chaque mois.",
+    erreurs_frequentes: [
+      "Exiger le jeûne d'une personne qui n'a plus sa raison.",
+      "Croire qu'il faut aussi rattraper toutes les prières de cette période."
+    ],
+    termes: [
+      { ar: "جُنُون", translit: "jounoûn", def: "Démence : perte de la raison ; celui qui en est atteint n'est pas tenu aux obligations tant qu'elle dure." }
+    ],
+    quiz: [
+      { q: "Une personne a perdu la raison pendant un ramadan, puis elle a guéri. Que fait-elle ?", choix: ["Elle expie", "Elle ne doit rien", "Elle attend dix ans", "Elle rattrape ce ramadan"], bonne: 3, explication: "« يَعْنِي أَنَّ مَنْ جُنَّ فِي رَمَضَانَ فَعَلَيْهِ قَضَاؤُهُ » (al-Ḥaṭṭāb)." },
+      { q: "Et ses prières de cette période ?", choix: ["Elle en rattrape la moitié", "Elle paie à la place", "Elle ne les rattrape pas", "Elle les rattrape toutes"], bonne: 2, explication: "« وَلَا يَقْضِي الصَّلَاةَ كَالْحَائِضِ » (Mālik, par al-Mawwāq)." },
+      { q: "Mise en situation : Gildas guérit après douze ans. Que dit l'avis répandu ?", choix: ["Il rattrape cinq ramadans", "Il rattrape les douze ramadans", "Il ne rattrape rien", "Il rattrape un seul ramadan"], bonne: 1, explication: "« وَسَوَاءً كَانَتِ السُّنُونَ كَثِيرَةً، أَوْ قَلِيلَةً » (al-Ḥaṭṭāb) : nombreuses ou non." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "422" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib commence à « وَإِنْ جُنَّ » ; « وَبِعَقْلٍ » vient d'al-Dardīr et des témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 522 (Shamela 21604, page 521) ; témoins : al-Kharashī et al-ʿAdawī (91/602) ; al-Mawwāq (21611/1009) ; ʿUlaysh (21614/651)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-12",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 12,
+    titre: "Celui qui perd connaissance presque toute la journée, ou à l'heure de l'aube, la rattrape",
+    titre_ar: "أَوْ أُغْمِيَ يَوْمًا أَوْ جُلَّهُ أَوْ أَقَلَّهُ وَلَمْ يَسْلَمْ أَوَّلَهُ فَالْقَضَاءُ",
+    objectif: "Savoir quand une perte de connaissance oblige à rattraper le jour.",
+    matn: "أَوْ أُغْمِيَ يَوْمًا أَوْ جُلَّهُ أَوْ أَقَلَّهُ وَلَمْ يَسْلَمْ أَوَّلَهُ فَالْقَضَاءُ",
+    regle_pratique: "Tu rattrapes ta journée si tu étais sans connaissance à l'heure de l'aube, même un instant, ou si tu l'es resté plus de la moitié du jour.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Dans ces cas, le jour ne compte pas : on le rattrape."
+    },
+    explication: "L'إِغْمَاء (ighmâ'), l'évanouissement, n'est pas un sommeil. Le dormeur, si on le secoue, se réveille. L'évanoui, non : pour un temps, il n'est plus là. Deux questions suffisent. Où étais-tu à l'aube ? C'est le moment où le jeûne commence, et l'intention doit être là. Évanoui à cet instant : le jour est perdu. Combien de temps cela a-t-il duré ? Plus de la moitié de la journée : le jour est perdu aussi, même si tu étais conscient à l'aube. Et le dormeur ? S'il a décidé la nuit de jeûner, il peut dormir toute la journée : son jeûne compte.",
+    aqwal: [
+      { auteur: "Avis répandu (aṭ-Ṭirāz, par al-Ḥaṭṭāb)", avis: "Il rattrape s'il était sans connaissance presque tout le jour, ou une petite partie du jour, mais à l'aube.", statut: "mashhur" },
+      { auteur: "Mālik et Ibn al-Qāsim, dans la Mudawwana (par al-Mawwāq)", avis: "Évanoui de l'aube au milieu de la matinée, ou presque toute la journée : ce jour ne suffit pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بَلْ كَانَ وَقْتَ النِّيَّةِ مُغْمًى عَلَيْهِ », s'il était évanoui à l'heure de l'intention, il rattrape ; de même s'il l'a été tout le jour ou la plus grande partie (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Revenu à lui, il n'est pas tenu de s'abstenir jusqu'au soir (Ibn Ḥabīb). Al-Ḥaṭṭāb ne connaît pas d'avis contraire."
+    ],
+    divergences: [
+      "L'ivresse suit les mêmes règles (al-Dardīr). Celui qui s'est enivré rattrape, et n'a pas le droit de manger le reste du jour (al-Kharashī)."
+    ],
+    exemple: "Quatre heures du matin. Lassana glisse dans l'escalier et perd connaissance. Quand il ouvre les yeux, le soleil est levé, et les secours sont là. On le soigne, il boit. Ce jour ne comptait déjà plus : il le rattrapera, une fois remis.",
+    erreurs_frequentes: [
+      "Confondre l'évanouissement et le sommeil.",
+      "Croire qu'il suffit d'avoir formé son intention la veille, même si l'on était évanoui à l'aube.",
+      "Refuser de boire ou de se soigner après un malaise, pour sauver sa journée."
+    ],
+    termes: [
+      { ar: "إِغْمَاء", translit: "ighmâ'", def: "Évanouissement, perte de connaissance." }
+    ],
+    quiz: [
+      { q: "Tu t'évanouis juste avant l'aube, et tu reviens à toi dix minutes après l'aube. Ton jour compte-t-il ?", choix: ["Non, tu le rattrapes", "Oui, c'était très court", "Oui, si tu avais ton intention", "Non, et tu expies"], bonne: 0, explication: "« مَنْ أُغْمِيَ عَلَيْهِ قَبْلَ الْفَجْرِ فَلَمْ يُفِقْ إلَّا بَعْدَهُ لَمْ يُجْزِهِ صَوْمُهُ » (Ibn al-Qāsim, par al-Mawwāq)." },
+      { q: "Tu as décidé hier soir de jeûner, et tu dors de l'aube au coucher du soleil. Ton jour compte-t-il ?", choix: ["Non", "Oui", "Seulement la moitié", "Seulement si tu étais malade"], bonne: 1, explication: "« وَالنَّائِمُ مُكَلَّفٌ لَوْ نُبِّهَ انْتَبَهَ » (Ibn Yūnus, par al-Mawwāq) : le dormeur se réveillerait si on l'appelait." },
+      { q: "Mise en situation : Capucine perd connaissance à huit heures du matin, et ne revient à elle qu'au coucher du soleil. Son jour compte-t-il ?", choix: ["Non, elle le rattrape", "Oui, elle était consciente à l'aube", "Oui, à moitié", "Oui, si elle n'a rien bu"], bonne: 0, explication: "« لِأَنَّهُ أُغْمِيَ عَلَيْهِ أَكْثَرَ النَّهَارِ » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "422" },
+    alertes: [
+      "Texte : le « ص » de Mawāhib commence à « أَوْ جُلَّهُ » et s'arrête à « أَوَّلَهُ » ; le reste vient d'al-Dardīr et des témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 522 (Shamela 21604, page 521) ; témoins : al-Kharashī et al-ʿAdawī (91/602) ; al-Mawwāq (21611/1009) ; ʿUlaysh (21614/652)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-13",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 13,
+    titre: "Mais non celui qui était conscient à l'aube et l'a perdue la moitié du jour",
+    titre_ar: "لَا إنْ سَلِمَ وَلَوْ نِصْفَهُ",
+    objectif: "Savoir quand une perte de connaissance ne casse pas le jeûne.",
+    matn: "لَا إنْ سَلِمَ وَلَوْ نِصْفَهُ",
+    regle_pratique: "Tu étais conscient à l'aube, et tu as perdu connaissance dans la journée, la moitié du jour ou moins ? Ton jeûne compte.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Il n'y a rien à rattraper."
+    },
+    explication: "Dix heures. Un vertige, le noir. On revient à soi une heure plus tard. A-t-on perdu sa journée ? Non. L'aube avait trouvé quelqu'un d'éveillé, avec son intention. Et l'إِغْمَاء (ighmâ'), l'évanouissement, n'a pas duré plus de la moitié du jour. L'école le traite alors comme un somme. Pourquoi cette indulgence ? Parce que cela arrive souvent. Bien sûr, si l'on a fait boire cette personne pendant ou après son malaise, elle a cessé de jeûner. Et si elle se sent mal, elle a le droit de rompre : la santé d'abord.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "Conscient le matin, avec l'intention de jeûner, puis évanoui jusqu'à midi : ce jour suffit.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "Un court évanouissement après l'aube est comme un sommeil. Mais perdre la raison, même peu de temps, n'est pas dans le même cas.", statut: "qawl" },
+      { auteur: "Aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "Perdre la raison et perdre connaissance suivent la même règle.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : rien à rattraper s'il était conscient à l'aube et s'il l'est resté au moins la moitié du jour, « فَلَا قَضَاءَ فِي الْحَالَتَيْنِ » (al-Dardīr). Pour une seule journée, perdre la raison suit la même règle.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Il s'évanouit pendant la nuit, et revient à lui juste avant l'aube. Doit-il refaire son intention ? Al-Dardīr dit que non. Al-Dasūqī et ʿUlaysh disent que oui, car l'évanouissement l'a effacée."
+    ],
+    exemple: "Au bureau, vers onze heures, Sidonie s'évanouit. Elle revient à elle au bout de vingt minutes. Personne ne lui a rien fait avaler. Le médecin l'examine : simple fatigue, elle peut continuer. Sa journée de jeûne est valable. S'il lui avait conseillé de boire, elle aurait bu.",
+    erreurs_frequentes: [
+      "Croire que tout évanouissement casse le jeûne.",
+      "Continuer de jeûner après un malaise, contre l'avis du médecin."
+    ],
+    termes: [
+      { ar: "إِغْمَاء", translit: "ighmâ'", def: "Évanouissement, perte de connaissance." }
+    ],
+    quiz: [
+      { q: "Tu t'évanouis une heure, en milieu de matinée, sans rien avaler. Ton jour compte-t-il ?", choix: ["Non, et tu expies", "Oui", "Oui, mais tu le rattrapes", "Non"], bonne: 1, explication: "« فَلَا أَثَرَ لَهُ كَالنَّوْمِ » (Ibn ʿAbd as-Salām, par al-Ḥaṭṭāb) : c'est comme un sommeil." },
+      { q: "Mise en situation : Harouna était conscient à l'aube. Il s'évanouit de neuf heures à midi. Que doit-il ?", choix: ["Expier", "Rattraper ce jour", "Jeûner deux jours", "Rien"], bonne: 3, explication: "« فَأَفَاقَ نِصْفَ النَّهَارِ » (la Mudawwana, par al-Mawwāq) : son jour suffit." },
+      { q: "Quelle est la première question à se poser après un évanouissement ?", choix: ["Était-ce un vendredi ?", "Avait-il bien dîné ?", "Était-il conscient à l'aube ?", "Avait-il déjà jeûné la veille ?"], bonne: 2, explication: "« بِأَنْ كَانَ وَقْتَ النِّيَّةِ سَالِمًا » (al-Dardīr) : tout dépend d'abord de l'aube." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "422" },
+    alertes: [
+      "Texte : Mawāhib (569/972) porte « لِقَتْلِهِ », « parce que cela le tue ». Lire sans doute « لِقِلَّتِهِ », « parce que c'est rare » : la phrase d'avant dit que l'évanouissement, lui, est fréquent (n° 1873).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 522 (Shamela 21604, page 521) ; témoins : al-Kharashī et al-ʿAdawī (91/602) ; al-Mawwāq (21611/1009) ; ʿUlaysh (21614/652)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-14",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 14,
+    titre: "Il faut s'abstenir de rapports",
+    titre_ar: "وَبِتَرْكِ جِمَاعٍ",
+    objectif: "Savoir que les rapports conjugaux attendent la nuit.",
+    matn: "وَبِتَرْكِ جِمَاعٍ",
+    regle_pratique: "Quand tu jeûnes, pas de rapports conjugaux entre l'aube et le coucher du soleil : ils cassent le jeûne. La nuit, ils sont permis.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Le jeûne est cassé. Le jour est à rattraper ; l'expiation est traitée dans la partie suivante."
+    },
+    explication: "Jeûner, c'est s'abstenir. De nourriture, de boisson, et aussi du جِمَاع (jimâʿ), le rapport conjugal. La règle est nette : dès que le rapport a lieu, le jeûne est cassé, même s'il est très bref. Mais elle ne concerne que le jour. Du coucher du soleil à l'aube, le couple est libre. Et s'il n'a pas eu le temps de se laver avant l'aube ? Le jeûne est valable : on se lave ensuite, pour prier. Khalīl range cette abstention parmi les conditions du jeûne. D'autres disent qu'elle en est le cœur même. En pratique, c'est pareil : sans elle, pas de jeûne.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Il est obligatoire de s'abstenir de rapports, même s'ils ne vont pas jusqu'au bout.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "C'est interdit pendant le jeûne, sans aucun désaccord.", statut: "non_precise" },
+      { auteur: "Ash-Shāmil (par al-Ḥaṭṭāb)", avis: "S'abstenir est un pilier du jeûne, et non une simple condition.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : le rapport casse le jeûne, « وَإِنْ لَمْ يُنْزِلْ », même s'il ne va pas jusqu'au bout (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Le rapport a eu lieu avant l'aube, et le corps en garde des suites après l'aube : il semble qu'on ne doive rien (al-Dasūqī et al-ʿAdawī)."
+    ],
+    exemple: "Tous les soirs du ramadan, Achille et Khadija ont la nuit devant eux. Un matin, ils se réveillent juste au moment de l'aube, sans s'être lavés. Leur jeûne commence comme prévu. Ils se lavent, puis ils prient.",
+    erreurs_frequentes: [
+      "Croire que le couple doit rester séparé tout le mois, même la nuit.",
+      "Croire que le jeûne n'est pas valable si l'on ne s'est pas lavé avant l'aube."
+    ],
+    termes: [
+      { ar: "جِمَاع", translit: "jimâʿ", def: "Rapport conjugal." },
+      { ar: "غُسْل", translit: "ghousl", def: "Lavage majeur : purification de tout le corps, distincte des ablutions." }
+    ],
+    quiz: [
+      { q: "Quand un couple qui jeûne doit-il s'abstenir de rapports ?", choix: ["De l'aube au coucher du soleil", "Seulement le vendredi", "Seulement les dix derniers jours", "Tout le mois, jour et nuit"], bonne: 0, explication: "« إِمْسَاكٌ مِنْ طُلُوعِ الْفَجْرِ الصَّادِقِ لِلْغُرُوبِ » (ash-Shāmil, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Marcelin et sa femme ont eu un rapport pendant la nuit. L'aube arrive, ils ne se sont pas encore lavés. Leur jeûne est-il valable ?", choix: ["Non, et ils expient", "Oui", "Oui, mais ils rattrapent", "Non"], bonne: 1, explication: "« لِأَنَّ الصَّوْمَ يَصِحُّ بِغَيْرِ غُسْلٍ » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "Un rapport très bref, en pleine journée, casse-t-il le jeûne ?", choix: ["Oui", "Seulement s'il va jusqu'au bout", "Non", "Seulement en ramadan"], bonne: 0, explication: "« يَجِبُ الْإِمْسَاكُ عَنْ الْجِمَاعِ وَإِنْ لَمْ يَكُنْ إنْزَالٌ » (al-Lakhmī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "422-423" },
+    alertes: [
+      "Choix de rédaction : mots simples et pudiques. Les textes énumèrent des cas particuliers que la fiche ne reprend pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 523 (Shamela 21604, page 522) ; témoins : al-Kharashī et al-ʿAdawī (91/602–603) ; al-Mawwāq (21611/1009–1010) ; ʿUlaysh (21614/652)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-14b",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 14,
+    titre: "Et de tout ce qui provoque un écoulement de désir",
+    titre_ar: "وَإِخْرَاجِ مَنِيٍّ وَمَذْيٍ",
+    objectif: "Savoir ce que le désir fait au jeûne.",
+    matn: "وَإِخْرَاجِ مَنِيٍّ وَمَذْيٍ",
+    regle_pratique: "Quand tu jeûnes, ne cherche pas le plaisir : si un écoulement de désir en résulte, ton jeûne est cassé. Ce qui arrive pendant le sommeil, ou sans aucun plaisir, ne le casse pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Un écoulement de désir pendant l'éveil : on rattrape. S'il s'agit de sperme, on expie aussi (al-Dasūqī)."
+    },
+    explication: "Le désir peut faire sortir deux liquides. Le premier, le مَذْي (madhy), est fin et vient quand le désir s'éveille. Le second, le مَنِيّ (maniyy), sort quand il va jusqu'au bout. Les deux cassent le jeûne, si l'on était éveillé et qu'il y avait du plaisir. Le mot de Khalīl compte : il parle de « faire sortir ». Ce que l'on n'a pas provoqué n'est donc pas visé. Un rêve pendant la sieste ? Le jeûne tient. Un écoulement dû à une maladie, qui revient sans cesse ? Il tient aussi. Et un simple trouble, sans rien qui sorte ? L'avis retenu est que l'on ne doit rien.",
+    aqwal: [
+      { auteur: "Mālik, selon Ashhab, dans la Mudawwana (par al-Dasūqī)", avis: "Un trouble sans écoulement : rien à rattraper.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "Un trouble né d'un contact : il faut rattraper. Ibn ʿAbd as-Salām dit que cet avis est le plus connu.", statut: "mashhur" },
+      { auteur: "Les savants de Bagdad (par al-Mawwāq)", avis: "Pour le liquide fin, rattraper est seulement recommandé.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour les deux écoulements. Pour le trouble sans écoulement : rien, « عَلَى الْمُعْتَمَدِ » (al-Dasūqī et ʿUlaysh), même si l'avis contraire est dit « plus connu ».",
+    tarjih_hattab: "Un trouble né d'un regard ou d'une pensée, sans écoulement : pour al-Ḥaṭṭāb, il semble que l'on ne doive rien, même si cela a duré. Il s'appuie sur ʿIyāḍ et Ibn Bashīr.",
+    tanbihat: [],
+    divergences: [
+      "Une pensée ou un regard qui n'a pas duré, et le liquide fin sort. Ibn Rushd et al-Dasūqī penchent pour ne rien demander. Al-ʿAdawī demande de rattraper."
+    ],
+    exemple: "Mathurin fait une sieste pendant le ramadan. Un rêve le réveille : il doit se laver. Il s'inquiète pour son jeûne. Sa femme le rassure : « Tu dormais, tu n'y es pour rien. » Il se lave, et continue de jeûner.",
+    erreurs_frequentes: [
+      "Croire qu'un rêve pendant la sieste casse le jeûne.",
+      "Chercher le plaisir « juste un peu », en pensant que seul le rapport compte."
+    ],
+    termes: [
+      { ar: "مَذْي", translit: "madhy", def: "Liquide fin qui sort quand le désir s'éveille, chez l'homme et la femme." },
+      { ar: "مَنِيّ", translit: "maniyy", def: "Sperme (défini au chapitre du ghousl)." },
+      { ar: "اِحْتِلَام", translit: "ihtilâm", def: "Émission nocturne : éjaculation pendant le sommeil." }
+    ],
+    quiz: [
+      { q: "Un rêve pendant la sieste oblige un jeûneur à se laver. Son jeûne est-il cassé ?", choix: ["Oui, il rattrape", "Oui, s'il dormait depuis longtemps", "Oui, il expie", "Non"], bonne: 3, explication: "« وَلَا يَفْسُدُ بِالْإِنْزَالِ عَنْ الِاحْتِلَامِ » (al-Lakhmī, par al-Mawwāq)." },
+      { q: "Pendant l'éveil, le désir fait sortir le liquide fin (madhy). Que doit le jeûneur ?", choix: ["Rien, dans tous les cas", "Jeûner deux mois", "Rattraper ce jour", "Expier seulement"], bonne: 2, explication: "« فَسَدَ الصَّوْمُ وَوَجَبَ الْقَضَاءُ » (al-Dasūqī)." },
+      { q: "Mise en situation : une maladie provoque chez Fabrice un écoulement qui revient sans cesse, sans aucun plaisir. Il jeûne. Que doit-il ?", choix: ["Rien", "Rattraper chaque jour", "Expier", "Ne plus jeûner"], bonne: 0, explication: "« وَلَا أَثَرَ لِلْمُسْتَنْكِحِ مِنْهُ » (ash-Shāmil, par al-Ḥaṭṭāb) : ce qui revient sans cesse est sans effet." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "422-424" },
+    alertes: [
+      "Texte : dans Mawāhib (569/973–974), la citation d'Ibn Bashīr sur le regard demande l'expiation pour le liquide fin, et le seul rattrapage pour le sperme. Les deux verbes, « أَمْنَى » et « أَمْذَى », ont sans doute été échangés : la même citation dit l'inverse pour la pensée, et al-Mawwāq (21611/1002) rapporte que tous excluent l'expiation pour le liquide fin (n° 1874).",
+      "Choix de rédaction : mots simples et pudiques. Voir aussi la fiche saw-01-02-16, sur les gestes de désir.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 523 (Shamela 21604, page 522) ; témoins : al-Kharashī et al-ʿAdawī (91/602–603) ; al-Mawwāq (21611/1002 et 1010) ; ʿUlaysh (21614/652–653)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-03-14c",
+    kitab: "saw", bab: "01", fasl: "03", ordre: 14,
+    titre: "Et de se faire vomir",
+    titre_ar: "وَقَيْءٍ",
+    objectif: "Savoir si vomir casse le jeûne.",
+    matn: "وَقَيْءٍ",
+    regle_pratique: "Vomir malgré toi ne casse pas ton jeûne, sauf si un peu redescend dans ta gorge. Te faire vomir exprès le casse : tu rattrapes ce jour.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Se faire vomir : on rattrape. Si l'on ravale exprès, on expie aussi."
+    },
+    explication: "Un virage de trop, et l'estomac se révolte. Le jeûne est-il perdu ? Non. Le قَيْء (qay'), le vomissement, est sorti sans demander ton avis. C'est comme un rêve : tu n'y es pour rien. Rince-toi la bouche, recrache bien, et continue. En revanche, celui qui provoque le vomissement en est responsable. Et il prend un risque : un peu peut redescendre. Son jeûne est cassé, même si rien n'est redescendu. Même règle pour un jeûne que l'on fait en plus. Il reste un cas : tu vomis malgré toi, et une partie redescend. Si c'est sans le vouloir, tu rattrapes. Si tu l'avales exprès, tu expies aussi.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Mawwāq)", avis: "Vomir malgré soi : rien. Se faire vomir : on rattrape.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Il s'est fait vomir sans raison, et un peu est redescendu : il expie.", statut: "non_precise" },
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "D'après ce que disent Mālik et ses élèves, il n'expie pas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَإِنْ اسْتَدْعَاهُ فَالْقَضَاءُ دُونَ الْكَفَّارَةِ », s'il l'a provoqué, il rattrape sans expier ; il expie si un peu est redescendu, même sans le vouloir (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "En voiture, sur une route de montagne, Bakary est pris de nausées. Il vomit au bord du chemin. Il se rince la bouche, recrache, et se demande s'il doit continuer. Oui, s'il s'en sent capable. S'il se sent faible ou malade, il rompt son jeûne, et rattrapera.",
+    erreurs_frequentes: [
+      "Croire que tout vomissement casse le jeûne.",
+      "S'obliger à tenir alors que l'on est vraiment malade."
+    ],
+    termes: [
+      { ar: "قَيْء", translit: "qay'", def: "Vomissure ; selon al-Dardīr, la nourriture qui ressort après s'être fixée dans l'estomac." },
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." }
+    ],
+    quiz: [
+      { q: "Tu vomis malgré toi, et rien ne redescend. Ton jeûne est-il cassé ?", choix: ["Seulement s'il est tôt", "Oui, tu rattrapes", "Non", "Oui, tu expies"], bonne: 2, explication: "« مَنْ ذَرَعَهُ الْقَيْءُ فِي رَمَضَانَ فَلَا شَيْءَ عَلَيْهِ » (Mālik, par al-Mawwāq)." },
+      { q: "Et celui qui l'a provoqué ?", choix: ["Il ne doit rien", "Il rattrape ce jour", "Il recommence le mois", "Il jeûne deux mois"], bonne: 1, explication: "« وَإِنْ تَقَيَّأَ فَعَلَيْهِ الْقَضَاءُ » (Mālik, par al-Mawwāq)." },
+      { q: "Mise en situation : Gontran vomit malgré lui, et un peu redescend sans qu'il puisse l'empêcher. Que doit-il ?", choix: ["Rien", "Deux jours", "Rattraper et expier", "Rattraper ce jour"], bonne: 3, explication: "« إلَّا أَنْ يَرْجِعَ مِنْهُ شَيْءٌ فَالْقَضَاءُ فَقَطْ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "422-423" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 523 (Shamela 21604, page 522) ; témoins : al-Kharashī et al-ʿAdawī (91/602) ; al-Mawwāq (21611/1010–1011) ; ʿUlaysh (21614/653)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-325 */
 ]);
