@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 4 — v1.1
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 4 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-04 (quand on doit rattraper, et quand on doit aussi expier).
@@ -6,7 +6,9 @@
           p. 525–527) (2026-12-27) ; n° 1877 à 1879 ; témoins : al-Kharashī et al-ʿAdawī (91/604–605), al-Mawwāq
           (21611/1015–1018), ʿUlaysh (21614/655–657).
    v1.1 : unité 328 — saw-01-04-06 à -11, céder ou non à autrui, et les conditions de l'expiation (Mawāhib, t. 2,
-          p. 430–434 ; al-Dardīr / al-Dasūqī, t. 1, p. 527–528) (2026-12-27) ; n° 1880 et 1881. */
+          p. 430–434 ; al-Dardīr / al-Dasūqī, t. 1, p. 527–528) (2026-12-27) ; n° 1880 et 1881.
+   v1.2 : unité 329 — saw-01-04-12 à -15b, ce qui oblige à expier (suite) et la façon d'expier (Mawāhib, t. 2,
+          p. 434–435 ; al-Dardīr / al-Dasūqī, t. 1, p. 528–530) (2026-12-27) ; n° 1882. */
 App.data.ajouterFiches([
   /* Unité 327 — saw-01-04-01 à -05 : ce que l’on rattrape */
   {
@@ -689,6 +691,385 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 528 (Shamela 21604, page 527) ; témoins : al-Kharashī et al-ʿAdawī (91/606) ; al-Mawwāq (21611/1020) ; ʿUlaysh (21614/658)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-328 */
+  /* Unité 329 — saw-01-04-12 à -15b : manger exprès, chercher le plaisir ; comment expier */
+  {
+    id: "saw-01-04-12",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 12,
+    titre: "Ou en mangeant ou en buvant, par la bouche",
+    titre_ar: "أَوْ أَكْلًا أَوْ شُرْبًا بِفَمٍ فَقَطْ",
+    objectif: "Savoir que manger ou boire exprès en ramadan oblige à expier.",
+    matn: "أَوْ أَكْلًا أَوْ شُرْبًا بِفَمٍ فَقَطْ",
+    regle_pratique: "Manger ou boire exprès un jour de ramadan, même un tout petit peu, oblige à rattraper ce jour et à expier. Ce qui entre par le nez, l'oreille ou l'œil oblige seulement à rattraper.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Par la bouche, exprès : on rattrape et l'on expie. Par une autre voie : on rattrape."
+    },
+    explication: "C'est le cas le plus courant. On a faim ou soif, on n'a pas d'excuse, et l'on mange. Un seul biscuit suffit. Khalīl précise pourtant : « par la bouche, seulement ». Pourquoi ? La كَفَّارَة (kaffâra), l'expiation, est là pour retenir une envie. On a envie de manger un gâteau. Personne n'a envie de boire par le nez ! Celui qui met des gouttes dans son nez en plein jour rattrape donc sa journée, sans expier. Et un caillou avalé exprès ? D'après ce que Khalīl a choisi plus haut, il compte comme de la nourriture. Mais Ibn ʿAbd as-Salām trouvait plus juste de ne pas demander d'expiation.",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "On expie pour ce qui arrive dans le ventre en passant par la bouche.", statut: "non_precise" },
+      { auteur: "Avis répandu (al-Kharashī)", avis: "Ce qui passe par le nez ou l'oreille n'oblige pas à expier.", statut: "mashhur" },
+      { auteur: "Abū Muṣʿab (par Ibn Rushd, dans al-Mawwāq)", avis: "Même par une autre voie que la bouche, on expie si on l'a fait exprès.", statut: "qawl" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "Pour de la terre ou un caillou, il est plus juste de ne pas demander d'expiation.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَا كَفَّارَةَ فِيمَا يَصِلُ مِنْ نَحْوِ أَنْفِهِ », pas d'expiation pour ce qui passe par le nez ou une voie semblable (al-Dardīr).",
+    tarjih_hattab: "Il se demande si Khalīl vise seulement la nourriture habituelle, ou aussi un caillou. Pour lui, le texte de Khalīl va plutôt dans le second sens.",
+    tanbihat: [],
+    divergences: [
+      "L'eau a atteint la gorge, puis on l'a recrachée : il faut rattraper. Faut-il expier ? Al-Dardīr et al-Dasūqī demandent que l'eau soit arrivée dans le ventre. Al-Bannānī, cité par ʿUlaysh, dit que la gorge suffit. ʿUlaysh soutient le premier avis."
+    ],
+    exemple: "Quinze heures, en ramadan. Valère passe devant une boulangerie, achète un chausson aux pommes et le mange en marchant. Il n'est ni malade ni en voyage. Il avait juste envie. Le soir, il le regrette. Il devra jeûner un autre jour, et expier. Sa mère, elle, a mis des gouttes dans son nez à midi : un jour à rattraper, rien de plus.",
+    erreurs_frequentes: [
+      "Croire qu'une petite bouchée ne compte pas.",
+      "Se dire que l'on rattrapera, et oublier l'expiation.",
+      "Croire que des gouttes dans le nez obligent à expier."
+    ],
+    termes: [
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." }
+    ],
+    quiz: [
+      { q: "Tu manges exprès un seul biscuit, un jour de ramadan, sans excuse. Que dois-tu ?", choix: ["Rattraper et expier", "Expier seulement", "Rattraper seulement", "Rien, c'est trop peu"], bonne: 0, explication: "« أَيْ وَلَوْ شَيْئًا قَلِيلًا » (al-Dasūqī) : même un petit peu." },
+      { q: "Pourquoi n'expie-t-on pas pour ce qui passe par le nez ?", choix: ["Parce que c'est un médicament cher", "Parce que le nez est toujours propre", "Parce que cela ne rompt jamais le jeûne", "Personne n'a envie de se nourrir ainsi"], bonne: 3, explication: "« لِأَنَّ هَذَا لَا تَتَشَوَّفُ إلَيْهِ النُّفُوسُ » (al-Dasūqī)." },
+      { q: "Mise en situation : en ramadan, Philibert, en pleine santé, boit un soda à midi parce qu'il fait beau. Que doit-il ?", choix: ["Rattraper et expier", "Rien", "Finir la journée, et c'est tout", "Rattraper seulement"], bonne: 0, explication: "« أَوْ أَكْلًا أَوْ شُرْبًا » (Khalīl) : boire exprès oblige à expier." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "434" },
+    alertes: [
+      "« ص » de Mawāhib : sans « بِفَمٍ فَقَطْ », « par la bouche seulement ». Ces mots sont expliqués d'après al-Dardīr et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 528 (Shamela 21604, page 527) ; témoins : al-Kharashī et al-ʿAdawī (91/606–607) ; al-Mawwāq (21611/1021) ; ʿUlaysh (21614/658–659)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-12b",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 12,
+    titre: "Même en avalant l'écorce qui sert à se frotter les dents",
+    titre_ar: "وَإِنْ بِاسْتِيَاكٍ بِجَوْزَاءَ",
+    objectif: "Savoir ce que l'on risque avec un bâtonnet qui laisse du jus dans la bouche.",
+    matn: "وَإِنْ بِاسْتِيَاكٍ بِجَوْزَاءَ",
+    regle_pratique: "Pendant le jeûne, n'utilise pas un bâtonnet pour les dents qui colore ou parfume ta salive. En ramadan, avaler exprès ce jus oblige à rattraper et à expier.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Avalé exprès : on rattrape et l'on expie. Avalé par oubli : on rattrape."
+    },
+    explication: "Se frotter les dents avec un bâtonnet, le سِوَاك (siwâk), est permis au jeûneur. Mais il y a bâtonnet et bâtonnet. Autrefois, au Maghreb et en Inde, on se servait d'une écorce tirée des racines du noyer. Elle laisse du jus dans la bouche. Khalīl la prend comme exemple extrême : même avec elle, ce qui descend compte. Al-Bājī donne la règle générale. Dès que la salive est changée par ce que l'on mâche, ce n'est plus de la salive. L'avaler exprès, c'est avaler quelque chose. Un bâtonnet sec, sans goût ni jus, ne pose pas ce problème.",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "Un bâtonnet frais change la salive. Avaler ce jus exprès : on expie. Par oubli, ou en se croyant autorisé : on rattrape seulement.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Celui qui ne savait pas qu'il fallait cracher ce jus ne doit rien.", statut: "qawl" },
+      { auteur: "Ibn Lubāba (par al-Kharashī)", avis: "Écorce de noyer utilisée la nuit, et encore dans la bouche le matin : on rattrape. Utilisée le jour : on rattrape et l'on expie.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour celui qui l'utilise exprès le jour et l'avale, « وَابْتَلَعَهَا وَلَوْ غَلَبَةً », même sans le vouloir (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Utilisée la nuit, puis avalée exprès le jour : al-Dardīr demande aussi d'expier. Al-Bannānī, cité par al-Dasūqī, conteste : Ibn Lubāba ne demandait d'expier que pour un usage de jour."
+    ],
+    exemple: "Le grand-père de Thècle lui a offert un bâtonnet encore vert, au goût fort. En ramadan, elle le garde pour le soir. Dans la journée, elle en prend un autre, sec et sans goût. Un midi, distraite, elle prend le vert. Elle sent le jus, crache aussitôt et se rince la bouche.",
+    erreurs_frequentes: [
+      "Penser que tous les bâtonnets se valent pendant le jeûne.",
+      "Avaler le jus en se disant que c'est de la salive."
+    ],
+    termes: [
+      { ar: "سِوَاك", translit: "siwâk", def: "Frottement des dents avec un bâtonnet (ou autre chose) pour les nettoyer ; aussi le bâtonnet lui-même." }
+    ],
+    quiz: [
+      { q: "Ton bâtonnet laisse un jus au goût fort. Tu jeûnes, et tu t'en aperçois. Que fais-tu ?", choix: ["Tu expies tout de suite", "Tu arrêtes de jeûner", "Tu craches", "Tu avales, c'est de la salive"], bonne: 2, explication: "« لِأَنَّهُ يُغَيِّرُ الرِّيقَ » (al-Bājī, par al-Mawwāq) : ce n'est plus de la simple salive." },
+      { q: "En ramadan, on avale ce jus par oubli. Que doit-on, selon al-Bājī ?", choix: ["Expier seulement", "Jeûner deux mois", "Rattraper et expier", "Rattraper seulement"], bonne: 3, explication: "« وَفِي التَّأْوِيلِ وَالنِّسْيَانِ الْقَضَاءُ فَقَطْ » (al-Bājī, par al-Mawwāq)." },
+      { q: "Mise en situation : Anicet jeûne et veut se frotter les dents à midi. Il a un bâtonnet sec et un autre plein de jus. Lequel prend-il ?", choix: ["Aucun, c'est toujours interdit", "Les deux ensemble", "Le sec", "Celui qui est plein de jus"], bonne: 2, explication: "« مُغَيِّرٍ لِلرِّيقِ » (al-Kharashī) : c'est le bâtonnet frais, qui change la salive, qui pose problème." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "434" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : il est commenté d'après al-Dardīr et les témoins. La page indiquée est celle des segments voisins.",
+      "Les textes parlent de bâtonnets et d'écorces. Ils ne disent rien du dentifrice ; la fiche n'en dit rien non plus.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 528–529 (Shamela 21604, pages 527–528) ; témoins : al-Kharashī et al-ʿAdawī (91/607) ; al-Mawwāq (21611/1021) ; ʿUlaysh (21614/659–660)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-12c",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 12,
+    titre: "Ou en provoquant le plaisir, même en y pensant longtemps, selon son habitude",
+    titre_ar: "أَوْ مَنِيًّا وَإِنْ بِإِدَامَةِ فِكْرٍ إلَّا أَنْ يُخَالِفَ عَادَتَهُ عَلَى الْمُخْتَارِ",
+    objectif: "Savoir ce que l'on doit quand on a cherché le plaisir en jeûnant.",
+    matn: "أَوْ مَنِيًّا وَإِنْ بِإِدَامَةِ فِكْرٍ إلَّا أَنْ يُخَالِفَ عَادَتَهُ عَلَى الْمُخْتَارِ",
+    regle_pratique: "En ramadan, provoquer exprès un écoulement de désir oblige à rattraper et à expier, même sans rapport. Cela vaut pour un baiser ou des caresses, et pour des pensées ou des regards que l'on prolonge.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "On rattrape et l'on expie. Pour des pensées ou des regards prolongés, on rattrape sans expier si, d'habitude, ils n'ont pas cet effet."
+    },
+    explication: "Il n'y a pas que les rapports. Celui qui cherche le plaisir en plein jour, jusqu'au bout, a gâché son jeûne de la même façon : il doit la كَفَّارَة (kaffâra), l'expiation. Pour un baiser ou des caresses, une seule fois suffit. Pour une pensée ou un regard, il faut l'avoir fait durer. Une image qui traverse l'esprit n'est pas une faute ; la nourrir pendant une heure, c'est autre chose. Et si l'on ne s'y attendait vraiment pas ? Pour les pensées et les regards, Khalīl en tient compte : si, d'habitude, cela n'a pas cet effet, on rattrape sans expier.",
+    aqwal: [
+      { auteur: "Mālik, dans la Mudawwana (par al-Dasūqī)", avis: "Dans tous ces cas, on rattrape et l'on expie.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, dans la Mudawwana (par al-Dasūqī)", avis: "On rattrape et l'on expie, sauf pour un regard ou une pensée que l'on n'a pas prolongés.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Dasūqī)", avis: "On rattrape, sans expier.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Dasūqī)", avis: "Il faut regarder l'habitude de chacun. Celui à qui cela n'arrive jamais n'expie pas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé. Pour un baiser ou des caresses, on expie « وَإِنْ خَالَفَ عَادَتَهُ عَلَى الْمُعْتَمَدِ », même si cela n'arrive pas d'habitude (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Bannānī, cité par al-Dasūqī, se demande d'où vient cet avis retenu sur le baiser. Al-ʿAdawī, le maître d'al-Dasūqī, le confirme.",
+      "Un baiser d'adieu ou de tendresse, sans chercher le plaisir : on rattrape, sans expier (al-ʿAdawī)."
+    ],
+    exemple: "Le ramadan, Aurélien et sa femme gardent leurs moments de tendresse pour la nuit. Le jour, quand une pensée lui vient, il se lève, téléphone à un ami ou va marcher. Une fois, il s'est laissé entraîner jusqu'au bout. Il a demandé conseil : un jour à rattraper, et une expiation. Depuis, il évite de rester seul avec son écran.",
+    erreurs_frequentes: [
+      "Croire que seul un rapport complet oblige à expier.",
+      "Se sentir coupable d'une pensée passagère.",
+      "Rester dans une situation dont on connaît la suite."
+    ],
+    termes: [
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." }
+    ],
+    quiz: [
+      { q: "En ramadan, quelqu'un cherche le plaisir seul, exprès, jusqu'au bout. Que doit-il ?", choix: ["Rattraper et expier", "Rattraper seulement", "Rien, il n'y a pas eu de rapport", "Expier seulement"], bonne: 0, explication: "« أَوْ مَنِيًّا وَإِنْ بِإِدَامَةِ فِكْرٍ » (Khalīl) : il range ce cas avec ceux qui obligent à expier." },
+      { q: "Une image te traverse l'esprit, et tu passes à autre chose. Rien ne se produit. Ton jeûne est-il touché ?", choix: ["Oui, tu expies", "Oui, tu rattrapes", "Oui, si c'est le ramadan", "Non"], bonne: 3, explication: "« فَالْتَذَّ بِقَلْبِهِ فَلَا حُكْمَ لِلَّذَّةِ » (Ibn Bashīr, par al-Mawwāq)." },
+      { q: "Mise en situation : à la gare, Maxence embrasse sa femme pour lui dire au revoir, sans rien chercher. Doit-il expier s'il en résulte un écoulement ?", choix: ["Non", "Oui", "Oui, mais à moitié", "Oui, tous les deux"], bonne: 0, explication: "« لِقُبْلَةِ وَدَاعٍ، أَوْ رَحْمَةٍ فَلَا كَفَّارَةَ عَلَيْهِ » (al-ʿAdawī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "434" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : il est commenté d'après al-Dardīr et les témoins. La page indiquée est celle des segments voisins.",
+      "Sujet intime : la fiche emploie des mots simples.",
+      "Texte de ʿUlaysh (21614/660) : « الثَّابِتُ لِابْنِ الْقَاسِمِ » ; lire « الثَّالِثُ », le troisième avis, comme chez al-Dasūqī (n° 1882).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 529 (Shamela 21604, page 528) ; témoins : al-Kharashī et al-ʿAdawī (91/607) ; al-Mawwāq (21611/1021–1022) ; ʿUlaysh (21614/660)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-12d",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 12,
+    titre: "Et si un seul regard a suffi ? Deux lectures",
+    titre_ar: "وَإِنْ أَمْنَى بِتَعَمُّدِ نَظْرَةٍ فَتَأْوِيلَانِ",
+    objectif: "Savoir si un seul regard suffit pour devoir expier.",
+    matn: "وَإِنْ أَمْنَى بِتَعَمُّدِ نَظْرَةٍ فَتَأْوِيلَانِ",
+    regle_pratique: "En jeûnant, détourne vite les yeux de ce qui te trouble. Si un seul regard, même voulu, a provoqué un écoulement un jour de ramadan, tu rattrapes ce jour. Selon l'avis le plus solide, tu n'expies pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "On rattrape, sans expier."
+    },
+    explication: "La fiche précédente parlait de regards prolongés. Ici, il n'y en a eu qu'un, mais il était voulu. La Mudawwana dit : sans insister du regard, on rattrape seulement. Al-Qābisī, lui, demande d'expier si ce regard était voulu. Sont-ils d'accord ? Khalīl répond : تَأْوِيلَانِ (ta'wîlâni), deux lectures. Selon ʿAbd al-Ḥaqq, oui : la Mudawwana parlait d'un regard qui n'était pas voulu. Selon Ibn Yūnus, non : ce sont deux avis différents. Les commentateurs retiennent le plus simple. Pour un seul regard, on n'expie pas.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Kharashī)", avis: "Celui qui n'a pas insisté du regard rattrape seulement.", statut: "rajih" },
+      { auteur: "Al-Qābisī (par al-Dasūqī)", avis: "Si ce regard était voulu, il expie.", statut: "qawl" },
+      { auteur: "Al-Bājī (par ʿUlaysh)", avis: "L'avis d'al-Qābisī est le bon.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « الرَّاجِحُ مِنْهُمَا عَدَمُ الْكَفَّارَةِ », la plus solide des deux lectures est de ne pas expier (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Si, d'habitude, un regard n'a pas cet effet, tous sont d'accord : pas d'expiation (al-Dardīr).",
+      "Celui à qui cela arrive sans cesse, sans rien chercher, ne rattrape même pas : ce serait trop pénible (al-ʿAdawī)."
+    ],
+    exemple: "Sur son téléphone, une publicité apparaît. Edmond la regarde deux secondes de trop, puis ferme la page. Le mal est fait. Il interroge l'imam après la prière. « Un jour à rattraper. Rien de plus. » Le soir, Edmond installe un bloqueur de publicités.",
+    erreurs_frequentes: [
+      "Croire que tout regard oblige à expier.",
+      "Prendre cette indulgence pour une permission de regarder."
+    ],
+    termes: [
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." }
+    ],
+    quiz: [
+      { q: "Un seul regard, voulu, a provoqué un écoulement en ramadan. Que dois-tu, selon l'avis le plus solide ?", choix: ["Rattraper et expier", "Rien du tout", "Rattraper, sans expier", "Expier seulement"], bonne: 2, explication: "« الرَّاجِحُ مِنْهُمَا عَدَمُ الْكَفَّارَةِ » (al-Dardīr)." },
+      { q: "Que veut dire Khalīl par « deux lectures » ?", choix: ["Deux jours à rattraper", "Deux façons de comprendre la Mudawwana", "Deux expiations à faire", "Deux regards"], bonne: 1, explication: "« فَالتَّأْوِيلَانِ بِالْوِفَاقِ وَالْخِلَافِ » (al-Dasūqī) : al-Qābisī est-il d'accord avec elle, ou non ?" },
+      { q: "Mise en situation : dans la rue, en ramadan, le regard de Barthélemy tombe sur une affiche. Il détourne les yeux. Rien ne se produit. Que doit-il ?", choix: ["Rattraper et expier", "Expier", "Rattraper ce jour", "Rien"], bonne: 3, explication: "« بِتَعَمُّدِ نَظْرَةٍ » (Khalīl) : la question se pose pour un regard voulu, suivi d'un écoulement. Ici, il n'y a rien eu." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "434" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : il est commenté d'après al-Dardīr et les témoins. La page indiquée est celle des segments voisins.",
+      "Sujet intime : la fiche emploie des mots simples.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 529–530 (Shamela 21604, pages 528–529) ; témoins : al-Kharashī et al-ʿAdawī (91/607–608) ; al-Mawwāq (21611/1022) ; ʿUlaysh (21614/661)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-13",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 13,
+    titre: "Expier, c'est nourrir soixante pauvres",
+    titre_ar: "بِإِطْعَامِ سِتِّينَ مِسْكِينًا",
+    objectif: "Savoir à combien de pauvres on donne pour expier.",
+    matn: "بِإِطْعَامِ سِتِّينَ مِسْكِينًا",
+    regle_pratique: "Pour expier un jour de ramadan, donne à manger à soixante pauvres. Il faut soixante personnes différentes : nourrir la même soixante fois ne compte pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "S'il en manque, on complète jusqu'à soixante personnes."
+    },
+    explication: "Soixante, ce n'est pas un nombre de repas. C'est un nombre de personnes. Un مِسْكِين (miskîn) est quelqu'un qui manque du nécessaire. On pourrait se dire : je connais une famille dans le besoin, je l'aide pendant deux mois, cela revient au même. Eh bien non. Al-Qarāfī explique la différence : le but est de soulager soixante personnes, et non une seule soixante fois. Le bien est plus grand. Et parmi elles, il y a peut-être quelqu'un dont Dieu exauce les prières ! Que leur donne-t-on ? De la nourriture, qui devient à eux : ils la mangent ou la vendent, comme ils veulent.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "Nourrir soixante pauvres, avec une mesure (moudd) pour chacun.", statut: "non_precise" },
+      { auteur: "Al-Qarāfī (par al-Ḥaṭṭāb)", avis: "Le but est de soulager soixante personnes.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : le mot de Khalīl veut dire donner à soixante personnes, « أَيْ مُحْتَاجًا », c'est-à-dire à des gens dans le besoin (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Nourrir un seul pauvre pendant soixante jours ne suffit pas."
+    ],
+    divergences: [
+      "« Pauvre » s'entend ici au sens large : toute personne dans le besoin (al-Dardīr)."
+    ],
+    exemple: "Olympe doit expier un jour. Elle pense d'abord à sa voisine, une dame seule et très pauvre. « Je lui ferai ses courses pendant deux mois ! » C'est une belle idée, mais ce n'est pas l'expiation. Elle aide donc sa voisine d'un côté. De l'autre, elle prépare soixante parts pour soixante personnes.",
+    erreurs_frequentes: [
+      "Donner soixante parts à une seule famille de cinq personnes.",
+      "Compter des repas au lieu de compter des personnes."
+    ],
+    termes: [
+      { ar: "مِسْكِين", translit: "miskîn", def: "Démuni : celui qui n'a rien du tout. Certains savants en font un synonyme de « pauvre »." }
+    ],
+    quiz: [
+      { q: "Peut-on nourrir un seul pauvre pendant soixante jours pour expier ?", choix: ["Oui", "Oui, pendant le ramadan", "Non", "Oui, s'il est très pauvre"], bonne: 2, explication: "« وَلَوْ أَطْعَمَ مِسْكِينًا وَاحِدًا سِتِّينَ يَوْمًا لَمْ يُجْزِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Le pauvre reçoit sa part et préfère la vendre. En a-t-il le droit ?", choix: ["Non, il doit la rendre", "Oui, elle est à lui", "Non, il doit la manger", "Oui, s'il en garde la moitié"], bonne: 1, explication: "« سَوَاءٌ أَكَلَهُ أَوْ بَاعَهُ » (al-Dasūqī)." },
+      { q: "Mise en situation : Ludivine a donné à quarante personnes différentes. Que lui reste-t-il à faire ?", choix: ["Rien, c'est assez", "Tout recommencer", "Donner à vingt autres personnes", "Donner une deuxième part à vingt d'entre elles"], bonne: 2, explication: "« بِإِطْعَامِ سِتِّينَ مِسْكِينًا » (Khalīl) : il faut arriver à soixante personnes." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "434-435" },
+    alertes: [
+      "Ces passages ne parlent ni d'un don en argent, ni d'une association qui distribuerait à ta place. La fiche ne tranche pas ces questions.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 530 (Shamela 21604, page 529) ; témoins : al-Kharashī et al-ʿAdawī (91/608) ; al-Mawwāq (21611/1022) ; ʿUlaysh (21614/661)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-14",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 14,
+    titre: "Une mesure (moudd) pour chacun",
+    titre_ar: "لِكُلٍّ مُدٌّ",
+    objectif: "Savoir quelle quantité donner à chaque pauvre.",
+    matn: "لِكُلٍّ مُدٌّ",
+    regle_pratique: "Donne à chacun des soixante pauvres un moudd de nourriture : ce que contiennent deux mains réunies, de taille moyenne. Les inviter à un repas ne remplace pas cette mesure.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Deux mesures à trente pauvres : il manque trente personnes. On donne à trente autres."
+    },
+    explication: "Le مُدّ (moudd) est une mesure très simple : tu réunis tes deux mains, ni fermées ni bien étalées, et tu les remplis. C'est la part de chacun. On ne peut pas la doubler pour aller plus vite : deux parts à trente personnes, cela fait seulement trente personnes servies. Un grand repas pour soixante invités ? Ashhab l'acceptait, tout en préférant la mesure. L'avis retenu demande de donner la mesure elle-même. Et si l'on doit deux jours ? On expie deux fois, donc cent vingt parts. Mais trois sandwichs avalés le même jour ne font qu'une expiation.",
+    aqwal: [
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "C'est le moudd du Prophète. Donner deux mesures à trente pauvres ne suffit pas.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb ; al-Dardīr)", avis: "Un déjeuner et un dîner conviennent aussi, mais il préfère le moudd.", statut: "qawl" },
+      { auteur: "Ibn al-Jallāb (par al-Ḥaṭṭāb)", avis: "Celui qui doit deux expiations peut donner le lendemain aux mêmes soixante pauvres pour la seconde.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَلَا يُجْزِئُ غَدَاءٌ أَوْ عَشَاءٌ », un déjeuner ou un dîner ne suffit pas (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Tu as donné deux mesures à trente pauvres ? Tu peux leur reprendre la seconde, s'ils l'ont encore, et la donner à trente autres (Abū l-Ḥasan).",
+      "On compte une expiation par jour rompu. Dans un même jour, une seule suffit, même si l'on a recommencé après avoir déjà expié, selon l'avis connu de l'école."
+    ],
+    divergences: [],
+    exemple: "Dimanche, dans la cuisine de Sosthène. Un grand sac, soixante sachets. Pour chacun, il plonge ses deux mains réunies et verse. Sa fille compte à voix haute : « Cinquante-huit, cinquante-neuf, soixante ! » Son neveu avait proposé d'en faire trente gros. « Non, chacun le sien. »",
+    erreurs_frequentes: [
+      "Donner double part à trente personnes.",
+      "Organiser un repas, en croyant que cela suffit.",
+      "Compter une expiation pour chaque bouchée d'une même journée."
+    ],
+    termes: [
+      { ar: "مُدّ", translit: "moudd", def: "Mesure de volume : ce que contiennent deux mains réunies, de taille moyenne, ni fermées ni étalées." }
+    ],
+    quiz: [
+      { q: "Quelle quantité donnes-tu à chaque pauvre ?", choix: ["Une poignée d'une main", "Un kilo de viande", "Un repas complet au restaurant", "Un moudd : deux mains réunies, remplies"], bonne: 3, explication: "« مِلْءُ الْيَدَيْنِ الْمُتَوَسِّطَتَيْنِ » (al-Dardīr)." },
+      { q: "Tu as rompu exprès deux jours de ramadan. Combien d'expiations dois-tu ?", choix: ["Aucune", "Deux", "Une", "Trois"], bonne: 1, explication: "« وَتَعَدَّدَتْ بِتَعَدُّدِ الْأَيَّامِ » (al-Dardīr) : une par jour." },
+      { q: "Mise en situation : Perpétue a donné deux mesures à trente pauvres. A-t-elle fini ?", choix: ["Oui, si elle ajoute un repas", "Non, elle doit jeûner en plus", "Oui, cela fait soixante mesures", "Non, il faut trente autres personnes"], bonne: 3, explication: "« لَمْ يُجْزِهِ حَتَّى يُطْعِمَ ثَلَاثِينَ آخَرِينَ » (adh-Dhakhīra, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "435" },
+    alertes: [
+      "Texte : « لِكُلِّ مُدٍّ » dans Mawāhib ; lire « لِكُلٍّ مُدٌّ », « à chacun un moudd », comme ailleurs (n° 1838).",
+      "Ces passages ne précisent pas quel aliment donner, ni le poids d'un moudd en grammes.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 530 (Shamela 21604, page 529) ; témoins : al-Kharashī et al-ʿAdawī (91/608) ; al-Mawwāq (21611/1022) ; ʿUlaysh (21614/661)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-15",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 15,
+    titre: "C'est le meilleur des trois choix",
+    titre_ar: "وَهُوَ الْأَفْضَلُ",
+    objectif: "Savoir comment choisir sa façon d'expier.",
+    matn: "وَهُوَ الْأَفْضَلُ",
+    regle_pratique: "Pour expier un jour de ramadan, tu as le choix entre plusieurs façons. La meilleure est de nourrir soixante pauvres, parce qu'elle profite à plus de monde.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Une autre façon permise suffit aussi ; celle-ci est la meilleure."
+    },
+    explication: "Khalīl cite trois façons d'expier. Faut-il les essayer dans l'ordre ? Non : c'est le تَخْيِير (takhyîr), le libre choix. Mālik préférait pourtant la nourriture. La raison est simple : jeûner n'aide que toi, nourrir soulage soixante personnes. Al-Ḥaṭṭāb rapporte une histoire. Un émir d'Andalousie avait rompu son jeûne par un rapport. Yaḥyā ibn Yaḥyā lui répondit aussitôt : « Jeûne ! » Les autres savants se turent, puis lui demandèrent pourquoi il n'avait pas parlé du choix. « Si je le lui laissais, dit-il, il libérerait un esclave et recommencerait chaque jour. » On l'a beaucoup discuté. Al-Dardīr maintient la règle, même pour un calife : nourrir reste le meilleur.",
+    aqwal: [
+      { auteur: "Mālik (Ibn Yūnus, par al-Mawwāq)", avis: "Il recommandait de nourrir plutôt que de jeûner ou d'affranchir, car cela profite à plus de monde.", statut: "non_precise" },
+      { auteur: "Avis connu (al-Kharashī et al-Dardīr)", avis: "On choisit librement entre les trois façons.", statut: "non_precise" },
+      { auteur: "Des savants plus tardifs (al-Bājī, par al-Ḥaṭṭāb)", avis: "Ils conseillaient de nourrir dans les temps difficiles, et d'affranchir dans les temps d'abondance.", statut: "qawl" },
+      { auteur: "Abū Ibrāhīm (par al-Ḥaṭṭāb)", avis: "Il répondait à l'homme riche de jeûner.", statut: "qawl" },
+      { auteur: "Un avis rapporté par Bahrām (par al-ʿAdawī)", avis: "Il faut suivre un ordre entre les trois.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « مِنْ الْعِتْقِ وَالصِّيَامِ وَلَوْ لِلْخَلِيفَةِ », nourrir est meilleur que les deux autres, même pour un calife (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un savant nommé Fakhr ad-Dīn critique la réponse de Yaḥyā : la Loi laisse le choix, on ne le retire pas. Al-Qarāfī la défend : l'expiation sert à dissuader, et libérer un esclave ne dissuade pas un roi."
+    ],
+    divergences: [],
+    exemple: "Léonce peut jeûner : il est jeune et en forme. Il peut aussi nourrir soixante personnes, ses économies le permettent. Il hésite. « Les deux sont valables, lui dit sa tante. Mais avec la nourriture, soixante personnes seront contentes, et pas seulement toi. » Il va acheter des sachets.",
+    erreurs_frequentes: [
+      "Croire qu'il faut d'abord prouver que l'on ne peut pas jeûner.",
+      "Croire que la meilleure façon est la seule permise."
+    ],
+    termes: [
+      { ar: "تَخْيِير", translit: "takhyîr", def: "Libre choix entre plusieurs façons de faire, sans ordre à respecter." }
+    ],
+    quiz: [
+      { q: "Pour expier un jour de ramadan, faut-il suivre un ordre entre les façons d'expier ?", choix: ["Non, tu choisis", "Oui, jeûner d'abord", "Oui, nourrir d'abord, c'est obligatoire", "Oui, l'imam choisit"], bonne: 0, explication: "« وَالْمَعْرُوفُ أَنَّهَا عَلَى التَّخْيِيرِ » (al-Dardīr)." },
+      { q: "Pourquoi nourrir est-il préférable ?", choix: ["C'est plus rapide", "Cela profite à plus de monde", "C'est toujours moins cher", "Cela efface le rattrapage"], bonne: 1, explication: "« لِأَنَّهُ أَعَمُّ نَفْعًا » (Ibn Yūnus, par al-Mawwāq)." },
+      { q: "Mise en situation : Irénée a de quoi nourrir soixante pauvres, mais il préfère jeûner. Son expiation est-elle valable ?", choix: ["Oui, même si nourrir est meilleur", "Oui, s'il jeûne quatre mois", "Seulement s'il est pauvre", "Non"], bonne: 0, explication: "« وَإِنْ شَاءَ صَامَ شَهْرَيْنِ » (al-Kharashī) : il a le choix." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "435" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 530 (Shamela 21604, page 529) ; témoins : al-Kharashī et al-ʿAdawī (91/608) ; al-Mawwāq (21611/1023) ; ʿUlaysh (21614/661–662)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-04-15b",
+    kitab: "saw", bab: "01", fasl: "04", ordre: 15,
+    titre: "Ou jeûner deux mois de suite, ou libérer un esclave (le dernier choix relève du droit ancien)",
+    titre_ar: "أَوْ صِيَامِ شَهْرَيْنِ أَوْ عِتْقِ رَقَبَةٍ كَالظِّهَارِ",
+    objectif: "Savoir comment expier en jeûnant.",
+    matn: "أَوْ صِيَامِ شَهْرَيْنِ أَوْ عِتْقِ رَقَبَةٍ كَالظِّهَارِ",
+    regle_pratique: "Tu peux aussi expier en jeûnant deux mois de suite, sans sauter un jour, avec l'intention d'expier. Si tu manges exprès un de ces jours, tu recommences tout.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Un jour rompu exprès fait perdre les précédents."
+    },
+    explication: "Deuxième façon : deux mois de jeûne. Le mot important est تَتَابُع (tatâbouʿ), l'enchaînement. Les jours se suivent, sans trou. Et il faut les jeûner pour expier : on en forme l'intention. Une seule suffit pour l'ensemble, dit al-ʿAdawī. Khalīl compare ce jeûne à celui d'une autre expiation, dont il parle plus loin : les mêmes règles d'enchaînement s'appliquent. Il cite aussi une troisième façon : libérer un esclave. Elle relève du droit ancien ; nous la mentionnons sans la détailler. N'oublie pas le principal : en plus de l'expiation, le jour rompu se rattrape.",
+    aqwal: [
+      { auteur: "Un hadith du Muwaṭṭaʾ (par al-Mawwāq)", avis: "À un homme qui avait rompu son jeûne, le Prophète a demandé de libérer un esclave, ou de jeûner deux mois de suite, ou de nourrir soixante pauvres.", statut: "non_precise" },
+      { auteur: "Al-Bājī (par al-Mawwāq)", avis: "Ce hadith laisse le choix.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : deux mois « مُتَتَابِعَيْنِ », qui se suivent (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Tu manges par oubli pendant ces deux mois : tu finis la journée sans manger, et tu continues, sans tout reprendre (al-Dardīr, t. 1, p. 526).",
+      "Après la nourriture, que préférer ? Libérer un esclave vaut mieux que jeûner, disent al-Dasūqī, al-Kharashī et ʿUlaysh. Al-Kharashī signale aussi l'avis contraire."
+    ],
+    exemple: "Aldric n'a pas d'argent de côté. Il choisit de jeûner. Il prend son calendrier et cherche deux mois sans ramadan, sans fête, sans opération prévue. Il commence un lundi. Au quarantième jour, un collègue lui tend un éclair au chocolat. Il pense aux trente-neuf jours déjà faits, et sourit : « Garde-le-moi pour ce soir ! »",
+    erreurs_frequentes: [
+      "Jeûner soixante jours éparpillés dans l'année.",
+      "Oublier de rattraper, en plus, le jour rompu.",
+      "Commencer sans regarder ce qui va tomber dans ces deux mois."
+    ],
+    termes: [
+      { ar: "تَتَابُع", translit: "tatâbouʿ", def: "Fait de se suivre sans interruption ; ici, enchaîner les jours de jeûne sans en sauter." }
+    ],
+    quiz: [
+      { q: "Tu expies en jeûnant. Peux-tu répartir les jours sur toute l'année ?", choix: ["Oui", "Non, ils se suivent", "Oui, si tu en fais dix de plus", "Oui, les week-ends seulement"], bonne: 1, explication: "« شَهْرَيْنِ مُتَتَابِعَيْنِ » (al-Kharashī) : deux mois qui se suivent." },
+      { q: "Au vingtième jour, tu manges exprès, sans excuse. Que se passe-t-il ?", choix: ["Tu ajoutes un jour à la fin", "Tu dois nourrir vingt pauvres", "Tu recommences depuis le début", "Rien, tu continues"], bonne: 2, explication: "« فَإِنْ أَفْطَرَ عَمْدًا فَلَا إمْسَاكَ لِفَسَادِهِ » (al-Dardīr), au sujet des jeûnes qui doivent se suivre : ce qui précède est perdu." },
+      { q: "Mise en situation : Ernestine a mangé exprès un jour de ramadan, puis a jeûné deux mois pour expier. Lui reste-t-il quelque chose à faire ?", choix: ["Oui, jeûner un troisième mois", "Oui, rattraper le jour rompu", "Non, tout est réglé", "Oui, nourrir soixante pauvres"], bonne: 1, explication: "« وَفِي الْعَمْدِ الْقَضَاءُ وَالْكَفَّارَةُ » (Ibn al-Mājishūn, par al-Ḥaṭṭāb) : les deux ensemble." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "435" },
+    alertes: [
+      "Segment sans « ص » dans Mawāhib : il est commenté d'après al-Dardīr et les témoins. La page indiquée est celle des segments voisins.",
+      "La libération d'un esclave relève du droit ancien : elle est citée, sans détail.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 530 (Shamela 21604, page 529) ; témoins : al-Kharashī et al-ʿAdawī (91/608) ; al-Mawwāq (21611/1023) ; ʿUlaysh (21614/662)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-329 */
 ]);
