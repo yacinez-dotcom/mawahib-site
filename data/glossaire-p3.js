@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.119
+/* Données — Glossaire, partie 3 — v2.120
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -283,7 +283,8 @@
    v2.116 : 2 termes de l’unité 333 (saw-01-05-15 et -15b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.117 : 2 termes de l’unité 334 (saw-01-06-01 et -03) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.118 : 1 terme de l’unité 335 (saw-01-06-08c) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.119 : 1 terme de l’unité 336 (saw-01-06-11) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.119 : 1 terme de l’unité 336 (saw-01-06-11) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.120 : 1 terme de l’unité 337 (saw-01-06-12d) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1474,6 +1475,8 @@ App.data.ajouterTermes([
   /* Unité 335 */
   { ar: "مُرْضِع", translit: "mourdiʿ", def: "Mère qui allaite son enfant." },
   /* Unité 336 */
-  { ar: "قَضَاءُ الْقَضَاءِ", translit: "qadâ'ou l-qadâ'", def: "Rattraper un jour de rattrapage que l'on a rompu." }
+  { ar: "قَضَاءُ الْقَضَاءِ", translit: "qadâ'ou l-qadâ'", def: "Rattraper un jour de rattrapage que l'on a rompu." },
+  /* Unité 337 */
+  { ar: "كَفَّارَةُ التَّفْرِيطِ", translit: "kaffâratou t-tafrît", def: "Un moudd de nourriture par jour, donné par celui qui a laissé passer un an sans rattraper son ramadan." }
 /* FIN-GLOSSAIRE */
 ]);

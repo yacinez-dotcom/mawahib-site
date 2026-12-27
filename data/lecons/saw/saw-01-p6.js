@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 6 — v1.2
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 6 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-06 (ce qui est permis : le voyage, la maladie ; puis le rattrapage).
@@ -10,7 +10,10 @@
           al-ʿAdawī (91/614–615), al-Mawwāq (21611/1037–1041), ʿUlaysh (21614/671–673).
    v1.2 : unité 336 — saw-01-06-09 à -11b, le rattrapage (Mawāhib, t. 2, p. 448–450 ; al-Dardīr / al-Dasūqī, t. 1,
           p. 536–537) (2026-12-27) ; n° 1897 à 1900 ; témoins : al-Kharashī et al-ʿAdawī (91/615–617), al-Mawwāq
-          (21611/1041–1044), ʿUlaysh (21614/674–676). */
+          (21611/1041–1044), ʿUlaysh (21614/674–676).
+   v1.3 : unité 337 — saw-01-06-12 à -12d, trop tarder à rattraper, et la synthèse saw-01-06-syn (Mawāhib, t. 2,
+          p. 450–451 ; al-Dardīr / al-Dasūqī, t. 1, p. 537–538) (2026-12-27) ; n° 1901 et 1902. Fin de la partie saw-01-06.
+          Une alerte de saw-01-06-08c renvoie désormais à -12b. */
 App.data.ajouterFiches([
   /* Unité 334 — saw-01-06-01 à -05 : ce qui est permis au jeûneur, puis le voyage */
   {
@@ -653,7 +656,7 @@ App.data.ajouterFiches([
       "Ce segment n'a pas de paragraphe à lui dans Mawāhib : la page donnée est celle du passage voisin, sur la maladie. L'explication suit al-Dardīr et les témoins.",
       "Les textes parlent d'une nourrice. Ils ne disent rien du biberon ni du lait en poudre. Une mère n'arrête pas d'allaiter sur la foi de cette fiche : elle en parle à un médecin ou à une sage-femme.",
       "Al-Dasūqī (21604/535) cite Ibn Rushd avec, deux fois, une condition que ʿUlaysh n'a pas : « يُمْكِنْهَا الْإِرْضَاعُ », précédé d'une négation, « elle ne peut pas allaiter ». On attendrait plutôt « sans pouvoir engager une nourrice ». La fiche suit ʿUlaysh (n° 1896).",
-      "Le pauvre nourri par celle qui allaite : la quantité est donnée avec le rattrapage, plus loin dans cette partie.",
+      "Le pauvre nourri par celle qui allaite : la quantité est expliquée avec le retard d'un an (saw-01-06-12b).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 535–536 (Shamela 21604, pages 534–535) ; témoins : al-Kharashī et al-ʿAdawī (91/615) ; al-Mawwāq (21611/1040) ; ʿUlaysh (21614/673)."
     ],
     verification: "verifie"
@@ -949,6 +952,223 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 537 (Shamela 21604, page 536) ; témoins : al-Kharashī et al-ʿAdawī (91/616–617) ; al-Mawwāq (21611/1044) ; ʿUlaysh (21614/676)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-336 */
+  /* Unité 337 — saw-01-06-12 à -12d et synthèse : trop tarder à rattraper */
+  {
+    id: "saw-01-06-12",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 12,
+    titre: "Celui qui a laissé passer l'année sans rattraper nourrit en plus un pauvre par jour",
+    titre_ar: "وَإِطْعَامُ مُدِّهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِمُفَرِّطٍ فِي قَضَاءِ رَمَضَانَ لِمِثْلِهِ عَنْ كُلِّ يَوْمٍ لِمِسْكِينٍ",
+    objectif: "Savoir ce que doit celui qui a trop tardé à rattraper ses jours.",
+    matn: "وَإِطْعَامُ مُدِّهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِمُفَرِّطٍ فِي قَضَاءِ رَمَضَانَ لِمِثْلِهِ عَنْ كُلِّ يَوْمٍ لِمِسْكِينٍ",
+    regle_pratique: "Un nouveau ramadan est arrivé, et tu n'avais pas rattrapé l'ancien, alors que tu le pouvais ? Tu rattrapes toujours ces jours. En plus, pour chaque jour, tu donnes à un pauvre un moudd de nourriture : ce que contiennent deux mains réunies.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le rattrapage et la nourriture restent dus. Les années de retard ne multiplient pas la quantité."
+    },
+    explication: "Un an pour rattraper quelques jours : le délai est large. Celui qui le laisse passer sans raison tombe dans le تَفْرِيط (tafrît), la négligence. Il doit alors une petite réparation, bien plus légère que l'expiation du ramadan rompu exprès. Elle se compte en مُدّ (moudd), un par jour manqué, avec ce que les gens du pays mangent d'habitude. Et si deux, trois ou dix ramadans sont passés ? La quantité ne grossit pas : pour cinq jours manqués, cinq moudds, et pas un de plus. Reste le cas de celui qui avait oublié. Les savants ne sont pas d'accord : voir plus bas.",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "L'avis répandu fixe la quantité à un moudd du Prophète.", statut: "mashhur" },
+      { auteur: "As-Suyūrī (par al-Ḥaṭṭāb)", avis: "Celui qui avait oublié n'a rien à donner.", statut: "qawl" },
+      { auteur: "Al-Burzulī (par al-Ḥaṭṭāb)", avis: "D'après le sens apparent de la Mudawwana, même celui qui a oublié doit donner.", statut: "non_precise" },
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "S'il meurt sans avoir donné, on ne prend sur son héritage que s'il l'a demandé par testament, dans la limite du tiers. Sinon, ses héritiers sont libres.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : un moudd par jour, et « وَلَا يَتَكَرَّرُ بِتَكَرُّرِ الْمِثْلِ », la quantité ne se répète pas quand les ramadans passent (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Khalīl écrit : « jusqu'au ramadan suivant ». Al-Ḥaṭṭāb aurait ajouté « ou davantage », pour inclure celui qui a laissé passer deux ramadans ou plus."
+    ],
+    divergences: [
+      "L'oubli : al-Dasūqī le compte comme une négligence, il faut donc donner. ʿUlaysh signale que des maîtres ont préféré l'avis d'as-Suyūrī.",
+      "Celui qui ne savait pas qu'il y avait une date limite : al-Dardīr et al-Dasūqī l'excusent, mais al-Dasūqī rapporte aussi l'avis contraire. Pour ʿUlaysh, il doit donner."
+    ],
+    exemple: "Octavie devait six jours. « Je les ferai cet hiver. » Puis : « Au printemps. » Et voilà la lune du nouveau ramadan. Elle jeûne ce mois-ci, normalement. Ensuite, elle rattrape ses six jours, et donne six moudds de riz, un pour chaque pauvre. Elle a noté sur le frigo : « L'an prochain, dès la fête ! »",
+    erreurs_frequentes: [
+      "Donner de la nourriture et croire que cela remplace le jeûne : on doit les deux.",
+      "Multiplier la quantité par le nombre d'années de retard.",
+      "Commencer par rattraper l'ancien ramadan pendant le nouveau."
+    ],
+    termes: [
+      { ar: "مُدّ", translit: "moudd", def: "Mesure de volume : ce que contiennent deux mains réunies, de taille moyenne, ni fermées ni étalées." },
+      { ar: "تَفْرِيط", translit: "tafrît", def: "Manquement, négligence dans ce qu'on devait faire." }
+    ],
+    quiz: [
+      { q: "Tu devais cinq jours, et tu as laissé passer un an sans raison. Que dois-tu ?", choix: ["Rattraper dix jours", "Donner cinq moudds, sans jeûner", "Nourrir soixante pauvres", "Rattraper cinq jours et donner cinq moudds"], bonne: 3, explication: "« عَنْ كُلِّ يَوْمٍ لِمِسْكِينٍ » (Khalīl) : un moudd par jour, en plus du rattrapage." },
+      { q: "Trois ramadans ont passé depuis. Combien de moudds pour ces cinq jours ?", choix: ["Cinq", "Quinze", "Dix", "Soixante"], bonne: 0, explication: "« وَلَا يَتَكَرَّرُ بِتَكَرُّرِ الْمِثْلِ » (al-Dardīr)." },
+      { q: "Mise en situation : Léandre a trois jours de retard depuis deux ans, sans excuse. Il propose de donner de la nourriture, et d'en rester là. Que lui dis-tu ?", choix: ["Il doit jeûner six jours", "Il doit aussi jeûner trois jours", "C'est suffisant", "Il doit seulement s'excuser"], bonne: 1, explication: "« أَطْعَمَ مُدًّا مَعَ الْقَضَاءِ أَوْ بَعْدَهُ » (ash-Shāmil, par al-Ḥaṭṭāb) : la nourriture accompagne le jeûne, elle ne le remplace pas." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "450" },
+    alertes: [
+      "Les textes parlent de nourriture. Ils ne disent rien ici de l'argent que l'on verserait à la place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 537 (Shamela 21604, page 536) ; témoins : al-Kharashī et al-ʿAdawī (91/617) ; al-Mawwāq (21611/1044) ; ʿUlaysh (21614/676–677)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-06-12b",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 12,
+    titre: "Donner davantage au même pauvre ne compte pas pour un autre jour",
+    titre_ar: "وَلَا يُعْتَدُّ بِالزَّائِدِ",
+    objectif: "Savoir à qui donner cette nourriture, et en quelle quantité.",
+    matn: "وَلَا يُعْتَدُّ بِالزَّائِدِ",
+    regle_pratique: "Donne un seul moudd à chaque pauvre. Si tu en donnes deux au même, pour deux jours de la même année, un seul compte. Tu dois donc trouver autant de pauvres que de jours.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Le surplus ne compte pas : il faut donner à un autre pauvre pour le jour suivant."
+    },
+    explication: "Tu dois dix jours. Il serait bien pratique de remettre un gros sac de riz à une seule personne ! Mais la règle est claire : un jour, un مِسْكِين (miskîn), un démuni, un moudd. Même si tu reviens chaque matin voir le même, cela ne marche pas. L'inverse non plus : partager un seul moudd entre plusieurs pauvres ne vaut pas. Il y a une exception, quand les dettes sont différentes. Tu as été négligent deux années de suite ? Le même pauvre peut recevoir un moudd pour chaque année. Ibn ʿArafa compare cela aux serments : une réparation par serment, une réparation par ramadan.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "Donner beaucoup de moudds à un seul pauvre ne suffit pas : un moudd pour chacun.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Mālik parle d'un même ramadan. Pour deux ramadans, c'est comme pour deux serments.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "On peut donner deux moudds au même pauvre s'ils viennent de deux années, ou de deux causes différentes.", statut: "non_precise" },
+      { auteur: "Khalīl, dans un autre livre (par al-Ḥaṭṭāb)", avis: "On peut penser que c'est déconseillé, d'après ce que dit Mālik.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : deux moudds au même pauvre ne suffisent pas « إنْ كَانَ التَّفْرِيطُ بِعَامٍ وَاحِدٍ », si la négligence porte sur une seule année ; pour deux années, c'est permis (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-ʿAdawī et ʿUlaysh permettent de donner au même pauvre pour deux causes différentes, mais le déconseillent. Al-Dasūqī le permet sans cette réserve."
+    ],
+    exemple: "Quatre jours de retard, quatre moudds à donner. Balthazar prépare quatre petits sacs de farine. Son voisin Émile est très pauvre, et il aimerait tout lui laisser. « Donne-lui un sac pour ta dette, lui dit sa mère, et ajoute ce que tu veux en cadeau. Les trois autres sacs iront à trois autres personnes. »",
+    erreurs_frequentes: [
+      "Donner toute la quantité à une seule personne.",
+      "Couper un moudd en deux pour aider deux personnes."
+    ],
+    termes: [
+      { ar: "مِسْكِين", translit: "miskîn", def: "Démuni : celui qui n'a rien du tout. Certains savants en font un synonyme de « pauvre »." },
+      { ar: "مُدّ", translit: "moudd", def: "Mesure de volume : ce que contiennent deux mains réunies, de taille moyenne, ni fermées ni étalées." }
+    ],
+    quiz: [
+      { q: "Tu dois quatre moudds pour quatre jours de la même année. À combien de pauvres les donnes-tu ?", choix: ["Deux", "Un seul", "Quatre", "Soixante"], bonne: 2, explication: "« وَلَكِنْ مُدًّا لِكُلِّ مِسْكِينٍ » (Mālik, par al-Mawwāq)." },
+      { q: "Quand peut-on donner deux moudds au même pauvre ?", choix: ["Quand il est très pauvre", "Quand ils viennent de deux années différentes", "Quand on est pressé", "Jamais, en aucun cas"], bonne: 1, explication: "« فَإِنْ كَانَ مِنْ عَامَيْنِ جَازَ » (al-Dardīr)." },
+      { q: "Mise en situation : Capucine a donné trois moudds à la même personne, pour trois jours de l'an dernier. Que doit-elle encore ?", choix: ["Rien", "Trois moudds de plus", "Deux moudds, à deux autres pauvres", "Trois jours de jeûne en plus"], bonne: 2, explication: "« وَلَا يُعْتَدُّ بِالزَّائِدِ » (Khalīl) : un seul des trois compte." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "450-451" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui : al-Ḥaṭṭāb en parle avec le segment précédent.",
+      "Pour les deux causes différentes, Ibn ʿAbd as-Salām prend l'exemple d'une femme enceinte. Al-Dasūqī prend celui d'une femme qui allaite, car, selon l'avis répandu, la femme enceinte ne nourrit pas de pauvre (saw-01-06-08c). La fiche ne reprend pas l'exemple.",
+      "Celle qui n'a pas jeûné parce qu'elle allaitait nourrit aussi un pauvre par jour. Al-Dasūqī le cite ici, parmi les dons d'un moudd : si elle a, en plus, trop tardé à rattraper, elle peut donner les deux moudds au même pauvre.",
+      "Al-Dardīr et al-Kharashī ajoutent que l'on peut reprendre le surplus au pauvre, s'il l'a encore ; al-Dasūqī précise : si on lui avait dit de quoi il s'agissait. La fiche conseille plutôt de le laisser en cadeau : c'est un choix de rédaction.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 537–538 (Shamela 21604, pages 536–537) ; témoins : al-Kharashī et al-ʿAdawī (91/617) ; al-Mawwāq (21611/1044) ; ʿUlaysh (21614/677)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-06-12c",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 12,
+    titre: "Il ne le doit que s'il pouvait rattraper en chaʿbân",
+    titre_ar: "إنْ أَمْكَنَ قَضَاؤُهُ بِشَعْبَانَ لَا إنْ اتَّصَلَ مَرَضُهُ",
+    objectif: "Savoir quand un retard d'un an n'oblige pas à donner de la nourriture.",
+    matn: "إنْ أَمْكَنَ قَضَاؤُهُ بِشَعْبَانَ لَا إنْ اتَّصَلَ مَرَضُهُ",
+    regle_pratique: "Tu ne dois cette nourriture que si tu pouvais jeûner juste avant le nouveau ramadan. Regarde les derniers jours de chaʿbân, autant que tu en dois. Si tu étais malade ces jours-là, tu rattrapes plus tard, et tu ne donnes rien.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Si une excuse a couvert ces derniers jours, on rattrape seulement."
+    },
+    explication: "Prends un calendrier. Tu dois cinq jours ? Entoure les cinq derniers jours de شَعْبَان (chaʿbân). Étais-tu en bonne santé et chez toi, sans excuse ? Alors tu pouvais jeûner, et tu dois donner. Étais-tu malade ces cinq jours-là ? Tu ne dois rien de plus, même si tu te portais très bien tout le reste de l'année ! C'est étonnant, mais logique : tu avais le droit d'attendre jusque-là. Et si l'excuse n'a duré qu'une partie de ces jours ? Mālik compte juste : tu donnes pour les jours où tu pouvais jeûner, et pas pour les autres. Les règles et les suites de l'accouchement comptent aussi comme une excuse.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "Guéri quelques jours avant le nouveau ramadan, on donne autant de moudds que de jours où l'on a été négligent. Malade ou en voyage jusqu'au bout, on ne donne rien.", statut: "non_precise" },
+      { auteur: "Explication de la Mudawwana (par al-Mawwāq)", avis: "Même règle pour celui qui allait bien toute l'année, puis a été malade ou en voyage pendant tout chaʿbân : il avait le droit d'attendre ce mois.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il faut qu'il reste assez de jours en chaʿbân, « وَهُوَ غَيْرُ مَعْذُورٍ », et que l'on soit sans excuse (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Le voyage : al-Dardīr le compte parmi les excuses. Al-Dasūqī rapporte un autre avis, pour qui ni l'oubli ni le voyage n'excusent ici.",
+      "ʿUlaysh critique la phrase de Khalīl : à la lettre, il suffirait d'avoir pu jeûner au début de chaʿbân. Or la règle regarde seulement les derniers jours."
+    ],
+    exemple: "Gédéon devait trois jours. Il était en pleine forme toute l'année, et les gardait pour la fin. Quatre jours avant le ramadan, une angine le cloue au lit jusqu'au début du mois. « J'ai été négligent, je dois donner ! » « Non, lui répond son père. Tu avais encore le temps quand tu es tombé malade. Rattrape tes trois jours, c'est tout. Mais avoue que c'était risqué. »",
+    erreurs_frequentes: [
+      "Croire qu'il faut avoir été malade toute l'année pour être excusé.",
+      "Attendre exprès les derniers jours : on risque d'oublier, ou de mal compter."
+    ],
+    termes: [
+      { ar: "عُذْر", translit: "ʿoudhr", def: "Excuse : circonstance qui justifie une dispense." },
+      { ar: "شَعْبَان", translit: "chaʿbân", def: "Le mois qui précède le ramadan, dans le calendrier de la lune." }
+    ],
+    quiz: [
+      { q: "Tu dois cinq jours. Quels jours regarde-t-on pour savoir si tu as été négligent ?", choix: ["Les cinq derniers de chaʿbân", "Toute l'année", "Les cinq premiers de chaʿbân", "Les cinq premiers de chawwâl"], bonne: 0, explication: "« بِأَنْ يَبْقَى مِنْ شَعْبَانَ بِقَدْرِ مَا عَلَيْهِ مِنْ رَمَضَانَ » (al-Dardīr)." },
+      { q: "Malade pendant ces cinq derniers jours, mais en forme avant. Dois-tu donner de la nourriture ?", choix: ["Oui, cinq moudds", "Oui, un moudd par mois", "Non", "Oui, la moitié"], bonne: 2, explication: "« وَلَوْ كَانَ فِيمَا قَبْلَهُ مِنْ الْأَيَّامِ مُتَمَكِّنًا » (al-Kharashī) : même s'il le pouvait auparavant." },
+      { q: "Mise en situation : Hilaire doit dix jours. Il a été malade presque toute l'année, et n'a guéri que quatre jours avant le ramadan. Il n'a pas jeûné ces quatre jours. Combien de moudds doit-il ?", choix: ["Dix", "Six", "Aucun", "Quatre"], bonne: 3, explication: "« فَعَلَيْهِ عَدَدُ هَذِهِ الْأَيَّامِ الَّتِي فَرَّطَ فِيهَا أَمْدَادٌ » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "450-451" },
+    alertes: [
+      "Ce segment n'a pas de paragraphe à lui dans Mawāhib : la page donnée est celle des segments voisins. L'explication suit al-Dardīr et les témoins.",
+      "Seul compte le mois de chaʿbân de la première année. Celui qui avait une excuse à ce moment-là, puis a été négligent l'année suivante, ne donne rien (al-Dasūqī). Il doit toujours rattraper.",
+      "Texte d'al-Dasūqī (21604/537) : « عُذِرَ », « il est excusé » ; lire « عُذْرٌ », « une excuse », qui est le sujet de la phrase (n° 1901).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 538 (Shamela 21604, page 537) ; témoins : al-Kharashī et al-ʿAdawī (91/617) ; al-Mawwāq (21611/1044–1045) ; ʿUlaysh (21614/677–678)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-06-12d",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 12,
+    titre: "Il nourrit le jour où il rattrape, ou après",
+    titre_ar: "مَعَ الْقَضَاءِ أَوْ بَعْدَهُ",
+    objectif: "Savoir à quel moment donner cette nourriture.",
+    matn: "مَعَ الْقَضَاءِ أَوْ بَعْدَهُ",
+    regle_pratique: "Le mieux est de donner un moudd chaque fois que tu rattrapes un jour. Tu peux aussi tout donner à la fin. Mais ne donne rien d'avance, avant que le nouveau ramadan soit arrivé : cela ne compterait pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Donner avant de commencer à rattraper compte aussi, une fois le nouveau ramadan arrivé ; c'est seulement moins bien."
+    },
+    explication: "Un jour jeûné, un pauvre nourri. Ce rythme simple est celui que conseille Ibn Ḥabīb. Il a un avantage : tu ne perds pas le compte. Tu préfères tout régler à la fin ? C'est possible aussi. Et si tu donnes d'abord, pour jeûner ensuite ? Cela compte, à condition que la dette existe déjà. Voilà le point important. La négligence n'est certaine que lorsque le nouveau ramadan arrive, ou lorsqu'il ne reste plus assez de jours pour rattraper. Avant cela, tu ne dois encore rien : ce que tu donnes est une aumône, belle, mais elle ne règle pas la suite.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "On distribue quand on rattrape, au début ou à la fin ; et si l'on n'a rien donné alors, on donne après.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Le mieux est de nourrir un pauvre après chaque jour jeûné.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Kharashī)", avis: "Donner avant de rattraper compte, mais ce n'est pas le mieux.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "On doit vingt jours, et il en reste dix avant le ramadan. Si l'on donne vingt moudds, dix seulement comptent.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : donner après l'arrivée du second ramadan, mais avant de rattraper, « أَجْزَأَ وَخَالَفَ الْمَنْدُوبَ », suffit, sans être le meilleur choix (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "La Mudawwana semble dire que l'on ne donne pas avant de commencer à rattraper. Al-Dasūqī et ʿUlaysh l'accordent avec Ibn Ḥabīb : elle parle du mieux, pas de ce qui est valable."
+    ],
+    exemple: "Chaque lundi de novembre, Sidonie rattrape un jour. Et chaque lundi soir, elle dépose un petit sac de semoule chez quelqu'un qui en a besoin. Cinq lundis, cinq sacs, cinq personnes. « Au moins, dit-elle, je ne me demande jamais où j'en suis. »",
+    erreurs_frequentes: [
+      "Payer d'avance, en se disant que l'on ne rattrapera pas à temps.",
+      "Finir de rattraper, et oublier de donner."
+    ],
+    termes: [
+      { ar: "كَفَّارَةُ التَّفْرِيطِ", translit: "kaffâratou t-tafrît", def: "Un moudd de nourriture par jour, donné par celui qui a laissé passer un an sans rattraper son ramadan." }
+    ],
+    quiz: [
+      { q: "Quel est le meilleur moment pour donner ?", choix: ["Le jour de la fête seulement", "Chaque fois que l'on rattrape un jour", "Un an après", "Avant le nouveau ramadan"], bonne: 1, explication: "« كُلَّمَا صَامَ يَوْمًا أَطْعَمَ مِسْكِينًا » (Ibn Ḥabīb, par al-Mawwāq)." },
+      { q: "Tu as tout rattrapé, et tu n'as encore rien donné. Que fais-tu ?", choix: ["Tu attends le prochain ramadan", "Tu ne dois plus rien", "Tu recommences à jeûner", "Tu donnes maintenant"], bonne: 3, explication: "« مَعَ الْقَضَاءِ أَوْ بَعْدَهُ » (Khalīl) : en rattrapant, ou après." },
+      { q: "Mise en situation : au printemps, Philibert sait déjà qu'il ne rattrapera pas ses deux jours à temps. Il donne deux moudds d'avance. Est-ce valable ?", choix: ["Non, il ne les devait pas encore", "Oui, c'est même mieux", "Oui, s'il en donne quatre", "Oui, et il n'a plus à jeûner"], bonne: 0, explication: "« قَبْلَ وُجُوبِهَا لَمْ يُجْزِهِ » (Ashhab, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "450-451" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui : al-Ḥaṭṭāb cite seulement ash-Shāmil, « avec le rattrapage ou après ». L'explication suit al-Dardīr et les témoins.",
+      "Texte de ʿUlaysh (21614/678) : « فِي الطَّعَامِ الثَّانِي », « dans la seconde nourriture » ; lire « الْعَامِ », « la seconde année », comme chez al-Dardīr (n° 1902).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 538 (Shamela 21604, page 537) ; témoins : al-Kharashī et al-ʿAdawī (91/617) ; al-Mawwāq (21611/1045) ; ʿUlaysh (21614/678)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-06-syn",
+    type: "synthese",
+    kitab: "saw", bab: "01", fasl: "06",
+    titre: "Ce qui est permis : le voyage, la maladie ; puis le rattrapage",
+    quiz: [
+      { q: "En jeûnant, tu as très soif. Que peux-tu faire ?", choix: ["Boire une petite gorgée", "Rien, même te rincer la bouche est interdit", "Te rincer la bouche et recracher", "Boire, puis donner à un pauvre"], bonne: 2, explication: "Voir la fiche 02." },
+      { q: "Mise en situation : tu pars pour un long voyage à neuf heures du matin, en ramadan. Que décides-tu la veille ?", choix: ["De ne rien décider", "De jeûner", "De manger au réveil", "De manger dès la sortie de la ville"], bonne: 1, explication: "Voir la fiche 05." },
+      { q: "Tu as quitté ta ville avant l'aube, pour un long voyage, et jeûner ne t'est pas pénible. Que vaut-il mieux faire ?", choix: ["Jeûner la moitié de la journée", "Jeûner, puis rattraper quand même", "Manger, c'est obligatoire", "Jeûner, sans y être obligé"], bonne: 3, explication: "Voir la fiche 04." },
+      { q: "En voyage, tu avais décidé la nuit de jeûner. À midi, tu manges sans excuse. Que dois-tu ?", choix: ["Rien, tu voyages", "Rattraper et expier", "Donner un moudd", "Rattraper seulement"], bonne: 1, explication: "Voir la fiche 06b." },
+      { q: "Un malade craint de mourir s'il continue de jeûner. Que fait-il ?", choix: ["Il attend le soir", "Il jeûne, puis se soigne", "Il choisit ce qu'il préfère", "Il doit rompre son jeûne"], bonne: 3, explication: "Voir la fiche 08b." },
+      { q: "Mise en situation : enceinte, Mélisande craint que son jeûne rende son enfant malade. Elle ne jeûne pas. Que fera-t-elle plus tard ?", choix: ["Elle rattrapera ces jours", "Elle rattrapera deux fois", "Elle ne devra rien", "Elle expiera"], bonne: 0, explication: "Voir la fiche 08c." },
+      { q: "Tu as manqué un ramadan entier de trente jours. Combien de jours dois-tu jeûner ?", choix: ["Un mois, sans compter les jours", "Vingt-neuf, si le mois choisi est court", "Soixante", "Trente"], bonne: 3, explication: "Voir la fiche 09." },
+      { q: "Lequel de ces jours convient pour rattraper ?", choix: ["Un jour du ramadan suivant", "Le lendemain de la grande fête", "Un jeudi ordinaire de chaʿbân", "Le jour de la petite fête"], bonne: 2, explication: "Voir la fiche 09b." },
+      { q: "Tu découvres en jeûnant que tu avais déjà rattrapé ce jour. Que fais-tu ?", choix: ["Tu termines ta journée", "Tu expies", "Tu manges aussitôt", "Tu recommences le lendemain"], bonne: 0, explication: "Voir la fiche 10." },
+      { q: "Mise en situation : tu devais trois jours, tu étais en bonne santé, et le nouveau ramadan est arrivé. Que dois-tu ?", choix: ["Trois jours de jeûne seulement", "Six jours de jeûne", "Trois jours de jeûne, et trois moudds à trois pauvres", "Trois moudds à la même personne"], bonne: 2, explication: "Voir les fiches 12 et 12b." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-337 */
 ]);
