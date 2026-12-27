@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 02 (saw-02) : « بَابٌ الِاعْتِكَافُ نَافِلَةٌ » (la retraite à la mosquée) — partie 2 — v1.2
+/* Données — Kitāb al-Ṣiyām, bāb 02 (saw-02) : « بَابٌ الِاعْتِكَافُ نَافِلَةٌ » (la retraite à la mosquée) — partie 2 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Ce fichier : saw-02-03 (ce qui est déconseillé, et ce qui est permis pendant la retraite) ; saw-02-04 (ce qui est recommandé, la nuit du destin, et reprendre sa retraite).
@@ -8,7 +8,9 @@
    v1.1 : unité 346 — saw-02-03-06 à -11, et la synthèse saw-02-03-syn (Mawāhib, t. 2, p. 462–463 ; al-Dardīr /
           al-Dasūqī, t. 1, p. 548–550) (2026-12-27) ; n° 1949 à 1953. Fin de la partie saw-02-03.
    v1.2 : unité 347 — saw-02-04-01 à -04b (Mawāhib, t. 2, p. 463–464 ; al-Dardīr / al-Dasūqī, t. 1, p. 550–551)
-          (2026-12-27) ; n° 1954 à 1957. Début de la partie saw-02-04, la dernière du bāb. */
+          (2026-12-27) ; n° 1954 à 1957. Début de la partie saw-02-04, la dernière du bāb.
+   v1.3 : unité 348 — saw-02-04-04c à -06, et la synthèse saw-02-04-syn (Mawāhib, t. 2, p. 464 ; al-Dardīr /
+          al-Dasūqī, t. 1, p. 551–552) (2026-12-27) ; n° 1958 à 1961. Fin de la partie saw-02-04, du bāb saw-02 et du Kitāb al-Ṣiyām. */
 App.data.ajouterFiches([
   /* Unité 345 — saw-02-03-01 à -05b : ce qui est déconseillé pendant la retraite */
   {
@@ -1171,6 +1173,314 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 551 (Shamela 21604, page 550) ; témoins : al-Kharashī et al-ʿAdawī (91/632) ; al-Mawwāq (21611/1066) ; ʿUlaysh (21614/703–704)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-347 */
+  /* Unité 348 — saw-02-04-04c à -06 et synthèse : reprendre sa retraite ; fin du livre du jeûne */
+  {
+    id: "saw-02-04-04c",
+    kitab: "saw", bab: "02", fasl: "04", ordre: 4,
+    titre: "Après un évanouissement ou une perte de raison, on reprend là où l'on s'était arrêté",
+    titre_ar: "وَبَنَى بِزَوَالِ إغْمَاءٍ أَوْ جُنُونٍ",
+    objectif: "Savoir comment reprendre une retraite coupée par un malaise.",
+    matn: "وَبَنَى بِزَوَالِ إغْمَاءٍ أَوْ جُنُونٍ",
+    regle_pratique: "Tu t'évanouis, ou tu perds un moment la raison, pendant une retraite que tu as promise : rien n'est perdu. Dès que tu vas mieux, tu reviens, tu refais les jours manqués et tu finis le reste.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Voir la fiche 05 : celui qui tarde à revenir doit tout recommencer."
+    },
+    explication: "Tu n'as pas choisi de tomber. L'école en tient compte. Les jours déjà faits restent faits. Khalīl cite l'évanouissement et la perte de raison ; al-Dardīr ajoute les règles, les suites d'un accouchement et la maladie grave. Tout ce qui t'empêche à la fois de jeûner et de rester à la mosquée suit la même règle : on s'arrête, on se soigne, on reprend. Et si tu n'avais rien promis ? Alors tu ne refais pas les jours manqués. Tu termines seulement ceux qui restaient. Un malaise n'est jamais à prendre à la légère : ceux qui sont autour appellent les secours, et la retraite attendra.",
+    aqwal: [
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "L'évanouissement et la perte de raison, quand on ne les a pas provoqués : on reprend, on ne recommence pas.", statut: "non_precise" },
+      { auteur: "At-Tawḍīḥ (par al-Dasūqī)", avis: "Dans une retraite volontaire, celui que la maladie ou les règles ont empêché de jeûner ne refait pas ces jours.", statut: "non_precise" },
+      { auteur: "Ibn ʿĀshir (par al-Dasūqī)", avis: "Mais s'il restait des jours prévus, il les termine.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « الْإِتْيَانُ بِبَدَلِ مَا حَصَلَ فِيهِ الْمَانِعُ وَتَكْمِيلُ مَا نَذَرَهُ », remplacer les jours empêchés et finir ce que l'on a promis (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Si l'empêchement arrive avant même le début, tout dépend de la promesse. Des jours sans date, ou des jours du ramadan : on les doit encore. Des jours précis, hors du ramadan : on ne les doit plus (al-Dardīr).",
+      "Sur des jours précis, hors du ramadan, interrompus par la maladie, il y a trois avis (al-Dasūqī). Al-Dardīr demande de les remplacer si la retraite avait commencé."
+    ],
+    exemple: "Cinquième jour sur sept. Thibault se lève trop vite, et le sol vient à sa rencontre. Quand il ouvre les yeux, il est à l'hôpital, une perfusion au bras. Il y reste deux nuits. « Tout est à refaire, alors ? » demande-t-il à l'imam. « Rien n'est à refaire. Reviens quand tu tiens debout. Tu reprendras où tu étais. »",
+    erreurs_frequentes: [
+      "Recommencer du premier jour après un malaise.",
+      "Refuser d'aller à l'hôpital, pour ne pas interrompre sa retraite."
+    ],
+    termes: [
+      { ar: "إِغْمَاء", translit: "ighmâ'", def: "Évanouissement, perte de connaissance." },
+      { ar: "جُنُون", translit: "jounoûn", def: "Démence : perte de la raison ; celui qui en est atteint n'est pas tenu aux obligations tant qu'elle dure." }
+    ],
+    quiz: [
+      { q: "Tu t'évanouis pendant une retraite promise. Que deviennent les jours déjà faits ?", choix: ["Ils sont remplacés par un don", "Ils restent comptés", "Ils comptent pour moitié", "Ils sont perdus"], bonne: 1, explication: "« فَيُوجِبَانِ الْبِنَاءَ دُونَ اسْتِئْنَافٍ » (Ibn Shās, par al-Mawwāq)." },
+      { q: "Et si la retraite était volontaire, sans promesse ?", choix: ["On refait tout", "On expie", "On double les jours", "On ne refait pas les jours manqués"], bonne: 3, explication: "« فَإِنْ كَانَ الِاعْتِكَافُ تَطَوُّعًا فَأَفْطَرَ فِيهِ لِمَرَضٍ أَوْ حَيْضٍ فَلَا قَضَاءَ عَلَيْهِ » (at-Tawḍīḥ, par al-Dasūqī)." },
+      { q: "Mise en situation : Perrine avait promis sept jours. Elle s'évanouit le sixième, et passe une nuit et un jour à l'hôpital. Que fait-elle en sortant ?", choix: ["Elle revient et complète ses sept jours", "Elle recommence sept jours", "Elle ne doit plus rien", "Elle attend l'année suivante"], bonne: 0, explication: "« وَبَنَى بِزَوَالِ إغْمَاءٍ أَوْ جُنُونٍ » (Khalīl) : elle reprend là où elle s'était arrêtée." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "464" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "Le conseil d'appeler les secours est un choix de rédaction.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 551 (Shamela 21604, page 550) ; témoins : al-Kharashī et al-ʿAdawī (91/632) ; al-Mawwāq (21611/1066) ; ʿUlaysh (21614/705)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-04-04d",
+    kitab: "saw", bab: "02", fasl: "04", ordre: 4,
+    titre: "De même si la maladie, les règles ou un jour de fête ont empêché de jeûner",
+    titre_ar: "كَأَنْ مُنِعَ مِنْ الصَّوْمِ لِمَرَضٍ أَوْ حَيْضٍ أَوْ عِيدٍ",
+    objectif: "Savoir quoi faire quand on peut rester à la mosquée, mais pas jeûner.",
+    matn: "كَأَنْ مُنِعَ مِنْ الصَّوْمِ لِمَرَضٍ أَوْ حَيْضٍ أَوْ عِيدٍ",
+    regle_pratique: "Une petite maladie, des règles qui finissent en pleine journée, un jour de fête : tu ne peux pas jeûner ce jour-là. Ta retraite n'est pas perdue. Tu la continues ensuite, et tu remplaces ce jour si tu l'avais promis.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Voir la fiche 05 : celui qui tarde à reprendre doit tout recommencer."
+    },
+    explication: "Pas de retraite sans jeûne, tu le sais depuis le début. Alors, quand un jour sans jeûne se glisse au milieu ? On ne casse pas tout pour autant. Ce jour ne compte pas, mais les autres tiennent. Prends une femme dont les règles s'arrêtent à midi. Elle se lave, puis revient tout de suite à la mosquée. Elle ne jeûne pas ce jour-là, et n'est même pas obligée de s'arrêter de manger. Le vrai compte repart le lendemain. Si elle se retrouve pure avant l'aube, c'est encore mieux : elle a l'intention de jeûner, et cette journée compte.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "Celui que la maladie empêche de jeûner reprend là où il en était quand il guérit.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "La femme pure au début de la journée retourne à la mosquée à l'instant, et continue.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Revenue en cours de journée, elle peut manger, et ce jour ne compte pas. Pure avant l'aube, elle a l'intention de jeûner, et il compte.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la femme pure en journée, « يَجِبُ عَلَيْهَا الرُّجُوعُ لِلْمَسْجِدِ », doit retourner à la mosquée (al-Dardīr) ; après la maladie légère ou la fête, « يَجِبُ عَلَيْهِ الْبِنَاءُ », on doit reprendre (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite l'explication d'Ibn Rushd sous le segment de la fiche 05 : elle précise ce que fait la femme pure en cours de journée."
+    ],
+    divergences: [
+      "Khalīl compte les règles parmi ce qui empêche seulement de jeûner. Or elles empêchent aussi d'être à la mosquée ! Al-Dardīr et al-Kharashī répondent : il parle des règles qui viennent de finir, en pleine journée."
+    ],
+    exemple: "Midi vingt. Noémie sort de la douche, les cheveux enveloppés dans une serviette. Ses règles sont finies. Son sandwich l'attend sur la table. Elle le mange, sans se presser, puis reprend son sac et le chemin de la mosquée. « Déjà ? » s'étonne sa mère. « Déjà. Le vrai retour, c'est demain à l'aube. Mais je dors là-bas. »",
+    erreurs_frequentes: [
+      "Attendre le lendemain pour revenir, puisque la journée ne compte pas.",
+      "Se croire obligée de ne plus manger jusqu'au soir."
+    ],
+    termes: [
+      { ar: "حَيْض", translit: "ḥayd", def: "Règles, menstrues." },
+      { ar: "مُعْتَكِف", translit: "mouʿtakif", def: "Celui qui fait la retraite pieuse (iʿtikâf) à la mosquée." }
+    ],
+    quiz: [
+      { q: "Tes règles s'arrêtent à midi, pendant ta retraite. Que fais-tu ?", choix: ["Tu attends la semaine suivante", "Tu te laves et tu retournes à la mosquée", "Tu recommences ta retraite", "Tu attends le lendemain chez toi"], bonne: 1, explication: "« إنَّهَا تَرْجِعُ إلَى الْمَسْجِدِ سَاعَةَ طَهُرَتْ » (Mālik, par al-Mawwāq)." },
+      { q: "Cette journée compte-t-elle dans ta retraite ?", choix: ["Non", "Oui, pour moitié", "Oui, entière", "Oui, si tu ne manges plus"], bonne: 0, explication: "« وَلَا تَعْتَدُّ بِهِ فِي اعْتِكَافِهَا » (Ibn Rushd, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Edwige a une angine légère. Elle peut rester à la mosquée, mais doit prendre un médicament à midi. Sa retraite promise est-elle perdue ?", choix: ["Oui, sauf en ramadan", "Oui", "Non, et ce jour compte", "Non, elle remplacera ce jour"], bonne: 3, explication: "« كَأَنْ مُنِعَ مِنْ الصَّوْمِ لِمَرَضٍ » (Khalīl)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "464" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "L'explication citée par al-Ḥaṭṭāb vient du commentaire « du premier passage de ce qu'a transmis Ibn al-Qāsim », sans nom d'auteur ; ailleurs, il cite ce commentaire sous le nom d'Ibn Rushd.",
+      "La décision de jeûner ou non quand on est malade se prend avec son médecin.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 551–552 (Shamela 21604, pages 550–551) ; témoins : al-Kharashī et al-ʿAdawī (91/632–633) ; al-Mawwāq (21611/1066–1067) ; ʿUlaysh (21614/705)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-04-04e",
+    kitab: "saw", bab: "02", fasl: "04", ordre: 4,
+    titre: "Sorti pour une excuse, on respecte encore les règles de la retraite",
+    titre_ar: "وَخَرَجَ وَعَلَيْهِ حُرْمَتُهُ",
+    objectif: "Savoir comment se comporter quand on est sorti pour une excuse.",
+    matn: "وَخَرَجَ وَعَلَيْهِ حُرْمَتُهُ",
+    regle_pratique: "Si une excuse t'empêche de rester à la mosquée, tu sors ; mais tu es toujours en retraite : pas de relations intimes, ni de gestes de désir. Si elle t'empêche seulement de jeûner, reste à la mosquée, selon l'avis le plus fort.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui ne respecte pas ces règles dehors perd sa retraite."
+    },
+    explication: "Deux sortes d'excuses, deux conduites. Les règles, un malaise, une maladie grave : tu ne peux pas rester, donc tu sors. C'est même obligatoire. Chez toi, garde en tête que ta retraite est en pause, pas finie. Tu l'as déjà lu à propos de la femme qui a ses règles : l'interdit tient, même à la maison. Seconde sorte : un rhume, ou un jour de fête. Tu ne peux pas jeûner, mais rien ne t'empêche d'être assis là. Alors reste ! Tu pries, tu récites. Tu fais « ce qui est possible », dit Sanad. Tous les savants ne sont pas d'accord sur ce second point, et la Mudawwana parle bien de sortir.",
+    aqwal: [
+      { auteur: "Le Qāḍī ʿAbd al-Wahhāb (par al-Dasūqī)", avis: "Quand seul le jeûne est empêché, on ne sort pas.", statut: "rajih" },
+      { auteur: "La Mudawwana (at-Tawḍīḥ, par al-Dasūqī)", avis: "On sort.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Rester est plus juste.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Mawwāq)", avis: "Si la maladie n'oblige pas à sortir, on doit rester, pour adorer Dieu comme on le peut.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on sort obligatoirement quand on ne peut pas être à la mosquée ; « وَالرَّاجِحُ عَدَمُ جَوَازِ الْخُرُوجِ فِي الْمَانِعِ مِنْ الصَّوْمِ », le plus fort est qu'on ne peut pas sortir quand seul le jeûne est empêché (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Kharashī permet de sortir dans le second cas. Al-ʿAdawī le corrige : l'avis retenu est de rester. Al-Dasūqī note qu'al-Kharashī suit at-Tawḍīḥ, pour qui sortir est l'avis de la Mudawwana."
+    ],
+    exemple: "Le nez rouge, un mouchoir à la main, Gonzague hésite devant la porte. Rentrer ? Il n'a qu'un gros rhume. Le médecin lui a dit de boire et de manger, pas de rester au lit. Il fait demi-tour, s'enroule dans sa couverture, et avale son bouillon dans un coin de la cour. Demain, il jeûnera peut-être.",
+    erreurs_frequentes: [
+      "Se croire en vacances de retraite dès que l'on rentre chez soi.",
+      "Rester à la mosquée avec une maladie grave ou contagieuse."
+    ],
+    termes: [
+      { ar: "مُعْتَكِف", translit: "mouʿtakif", def: "Celui qui fait la retraite pieuse (iʿtikâf) à la mosquée." }
+    ],
+    quiz: [
+      { q: "Tu es rentré chez toi, gravement malade, au milieu de ta retraite. Es-tu encore tenu à ses règles ?", choix: ["Oui, comme l'absence de relations intimes", "Seulement si tu jeûnes", "Seulement la nuit", "Non, plus aucune"], bonne: 0, explication: "« وَخَرَجَ وَعَلَيْهِ حُرْمَتُهُ » (Khalīl)." },
+      { q: "Un simple rhume t'empêche de jeûner. Que fais-tu, selon l'avis le plus fort ?", choix: ["Tu recommences plus tard", "Tu jeûnes quand même", "Tu restes à la mosquée", "Tu rentres jusqu'à la guérison"], bonne: 2, explication: "« عَدَمُ جَوَازِ الْخُرُوجِ فِي الْمَانِعِ مِنْ الصَّوْمِ » (al-Dardīr)." },
+      { q: "Mise en situation : Hermine a de la fièvre et ne tient plus debout. Peut-elle rester dans la salle pour ne pas interrompre sa retraite ?", choix: ["Oui, si elle ne mange pas", "Oui, jusqu'au vendredi", "Oui, c'est obligatoire", "Non, elle sort se soigner"], bonne: 3, explication: "« وَالْمَرَضِ الشَّدِيدِ الَّذِي لَا يُطِيقُ الْإِقَامَةَ مَعَهُ فِي الْمَسْجِدِ » (al-Dasūqī) : dans ce cas, on sort." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "464" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins ; al-Lakhmī est cité par al-Ḥaṭṭāb plus haut (569/1005).",
+      "Ibn al-Ḥājib est cité de deux façons : al-Dasūqī lui prête comme avis répandu celui de rester ; le texte que reproduit ʿUlaysh (21614/706) dit que l'avis répandu est de sortir. L'original n'a pas été lu (n° 1958, non résolue).",
+      "Texte d'al-Mawwāq (21611/1066) : « إنْ كَانَ رَمَضَانُ لَا يَحُوجُهُ » ; lire « مَرَضُهُ », « si sa maladie ne l'oblige pas à sortir » : la suite ne parle que de maladie (n° 1959).",
+      "La remarque sur les maladies contagieuses est un choix de rédaction.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 552 (Shamela 21604, page 551) ; témoins : al-Kharashī et al-ʿAdawī (91/633) ; al-Mawwāq (21611/1066) ; ʿUlaysh (21614/705–706)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-04-05",
+    kitab: "saw", bab: "02", fasl: "04", ordre: 5,
+    titre: "Si l'on tarde à revenir, tout est à refaire",
+    titre_ar: "وَإِنْ أَخَّرَهُ بَطَلَ",
+    objectif: "Savoir à quel moment revenir après une excuse.",
+    matn: "وَإِنْ أَخَّرَهُ بَطَلَ",
+    regle_pratique: "Dès que ton excuse est finie, retourne à la mosquée. Si tu tardes, ta retraite est perdue et tu la recommences, même si c'était par oubli.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "On recommence sa retraite depuis le début."
+    },
+    explication: "L'excuse te protège tant qu'elle dure, pas une journée de plus. Guéri à dix heures, tu ne passes pas l'après-midi au marché. Le lien entre les jours est un fil, et c'est toi qui le tiens. La règle est sévère : même celui qui oublie, même celui que l'on retient de force, doit recommencer. Mais elle n'est pas absurde. Le temps de se laver, de plier ses affaires, de faire le trajet ? Personne ne te le reproche. Seul compte le retard que tout le monde appellerait de la négligence. Et si tu es guéri en pleine nuit, sur une route dangereuse, attends le jour.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Le malade guéri, ou la femme pure, qui tarde à revenir, de nuit ou de jour, recommence.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Ḥaqq (par al-Dasūqī)", avis: "Celui qui attend parce que l'heure est dangereuse ne perd rien.", statut: "non_precise" },
+      { auteur: "Al-Bulaydī (par al-Dasūqī)", avis: "On passe sur un petit retard, celui que l'usage ne compte pas comme de la négligence.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَلَوْ لِعُذْرٍ مِنْ نِسْيَانٍ أَوْ إكْرَاهٍ », même si le retard vient d'un oubli ou d'une contrainte (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "À la femme redevenue pure en cours de journée, le texte cité par al-Ḥaṭṭāb demande de revenir sans attendre, même si ce jour ne compte pas (voir la fiche 04d)."
+    ],
+    divergences: [
+      "Khalīl dit « s'il tarde », sans plus. Al-Dasūqī précise avec ʿAbd al-Ḥaqq et al-Bulaydī : un long retard, et sans danger."
+    ],
+    exemple: "Le médecin a signé la sortie à neuf heures. Ludivine passe chez elle, prend une douche et une chemise propre. Son frère propose un cinéma, « pour fêter ça ». Elle regarde l'affiche, tentée. « Dimanche, d'accord. Là, j'ai cinq jours en jeu. » À dix heures et demie, elle est à sa place, au fond à gauche.",
+    erreurs_frequentes: [
+      "S'accorder un jour de repos avant de revenir.",
+      "Prendre la route de nuit malgré le danger, par peur de tout perdre."
+    ],
+    termes: [
+      { ar: "مُعْتَكِف", translit: "mouʿtakif", def: "Celui qui fait la retraite pieuse (iʿtikâf) à la mosquée." }
+    ],
+    quiz: [
+      { q: "Tu es guéri ce matin. Quand retournes-tu à la mosquée ?", choix: ["Tout de suite", "Quand tu en as envie", "Dans une semaine", "Au prochain vendredi"], bonne: 0, explication: "« رَجَعَ فَوْرًا » (al-Dardīr)." },
+      { q: "Tu as oublié de revenir pendant deux jours. Que devient ta retraite ?", choix: ["Tu ajoutes deux jours", "Tu la recommences", "Rien ne change", "Tu expies"], bonne: 1, explication: "« وَلَوْ لِعُذْرٍ مِنْ نِسْيَانٍ أَوْ إكْرَاهٍ » (al-Dardīr)." },
+      { q: "Mise en situation : Tristan va mieux à minuit, mais la route de la mosquée est dangereuse la nuit. Il part au lever du jour. A-t-il tout perdu ?", choix: ["Oui, s'il a dormi", "Oui", "Non", "Oui, sauf en ramadan"], bonne: 2, explication: "« لِخَوْفِهِ فِي ذَهَابِهِ لَيْلًا » (al-Dasūqī) : la peur du danger l'excuse." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "464" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 552 (Shamela 21604, page 551) ; témoins : al-Kharashī (91/633) ; al-Mawwāq (21611/1067) ; ʿUlaysh (21614/706)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-04-05b",
+    kitab: "saw", bab: "02", fasl: "04", ordre: 5,
+    titre: "Sauf la nuit et le jour de la fête",
+    titre_ar: "إلَّا لَيْلَةَ الْعِيدِ وَيَوْمَهُ",
+    objectif: "Savoir si l'on doit revenir le jour de la fête.",
+    matn: "إلَّا لَيْلَةَ الْعِيدِ وَيَوْمَهُ",
+    regle_pratique: "Ton excuse se termine la nuit ou le jour de la fête ? Rien ne presse : tu peux attendre que la fête soit passée pour revenir. Ta retraite n'est pas perdue.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien : ce retard ne compte pas."
+    },
+    explication: "Hier, on te disait de courir. Aujourd'hui, on te dit d'attendre si tu veux. Pourquoi ? À cause d'une petite différence. Si tu guéris un mardi ordinaire, tu ne jeûnes pas ce jour-là, mais les autres le peuvent : c'est un vrai jour de retraite. Le jour de la fête, personne ne jeûne, nulle part. Ce n'est un jour de retraite pour personne. Ton absence n'enlève donc rien. Pour la grande fête, ajoute les deux jours qui suivent. Et toi qui n'as pas eu d'excuse, qui es à la mosquée quand la fête arrive ? C'est l'autre cas : tu restes, selon l'avis le plus fort.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "On ne passe pas le jour de la fête en retraite, car il n'y a pas de retraite sans jeûne. Le lendemain, on revient et on continue.", statut: "non_precise" },
+      { auteur: "Mālik, transmis par Ibn Nāfiʿ (par al-Mawwāq)", avis: "Il va à la prière de la fête avec les gens, puis revient à la mosquée, et non chez lui. Ce jour ne compte pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَا يَبْطُلُ لِعَدَمِ صِحَّةِ صَوْمِهِ لِكُلِّ أَحَدٍ », elle n'est pas perdue, car personne ne peut jeûner ce jour-là (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Deux passages semblent se contredire : ici, l'on peut attendre ; à la fiche 04e, on ne doit pas sortir. Al-ʿAdawī les accorde : ici, il s'agit de quelqu'un qui était déjà sorti pour une excuse."
+    ],
+    exemple: "L'appel du croissant tombe à vingt heures : la fête, c'est demain. Isaline vient juste de finir ses règles. Il lui reste trois jours de retraite promise. Elle prépare quand même le petit déjeuner de fête, embrasse ses tantes, goûte à tous les gâteaux. Le lendemain soir, avant le coucher du soleil, elle est de retour à la mosquée.",
+    erreurs_frequentes: [
+      "Compter le jour de la fête dans sa retraite.",
+      "Prolonger la fête une semaine, puis reprendre comme si de rien n'était."
+    ],
+    termes: [
+      { ar: "مُعْتَكِف", translit: "mouʿtakif", def: "Celui qui fait la retraite pieuse (iʿtikâf) à la mosquée." }
+    ],
+    quiz: [
+      { q: "Ton excuse finit la nuit de la fête. Dois-tu revenir aussitôt ?", choix: ["Oui, avant minuit", "Non, tu peux attendre la fin de la fête", "Oui, sinon tout est perdu", "Non, ta retraite est finie"], bonne: 1, explication: "« إلَّا لَيْلَةَ الْعِيدِ وَيَوْمَهُ » (Khalīl)." },
+      { q: "Pourquoi ce jour est-il à part ?", choix: ["Il est trop court", "La mosquée est fermée", "Personne ne peut le jeûner", "C'est toujours un vendredi"], bonne: 2, explication: "« بِخِلَافِ يَوْمِ الْعِيدِ فَإِنَّ صَوْمَهُ لَا يَصِحُّ لِأَحَدٍ » (al-Kharashī)." },
+      { q: "Mise en situation : Côme guérit le soir de la grande fête. Jusqu'à quand peut-il attendre pour reprendre sa retraite ?", choix: ["Un mois", "Jusqu'à la fin des deux jours qui suivent la fête", "Jusqu'au vendredi", "Il ne peut pas attendre"], bonne: 1, explication: "« وَتَالِيَاهُ فِي عِيدِ الْأَضْحَى » (al-Kharashī) : et les deux jours suivants, pour la grande fête." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "464" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "L'édition d'al-Dardīr écrit « وَيَؤُمُّهُ », « et il le dirige » ; lire « وَيَوْمَهُ », « et son jour » (n° 1927).",
+      "Texte d'al-ʿAdawī (91/633) : « وَمَكَّنَهُ لَيْلَةَ الْعِيدِ » ; lire « وَمُكْثُهُ », « et rester la nuit de la fête » : il cite la phrase de Khalīl de la fiche 02 (n° 1960).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 552 (Shamela 21604, page 551) ; témoins : al-Kharashī et al-ʿAdawī (91/633) ; al-Mawwāq (21611/1067) ; ʿUlaysh (21614/706)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-04-06",
+    kitab: "saw", bab: "02", fasl: "04", ordre: 6,
+    titre: "Poser comme condition de ne rien rattraper ne sert à rien",
+    titre_ar: "وَإِنْ اشْتَرَطَ سُقُوطَ الْقَضَاءِ لَمْ يُفِدْهُ",
+    objectif: "Savoir si l'on peut fixer ses propres conditions à sa retraite.",
+    matn: "وَإِنْ اشْتَرَطَ سُقُوطَ الْقَضَاءِ لَمْ يُفِدْهُ",
+    regle_pratique: "On ne négocie pas les règles de la retraite. Te dire « si je tombe malade, je ne rattraperai rien » ne sert à rien : ta retraite est valable, mais la condition ne compte pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La condition est nulle, et l'on rattrape ce qu'il faut rattraper."
+    },
+    explication: "Dernière phrase de Khalīl sur la retraite, et dernière du livre du jeûne. Elle vise ceux qui veulent un arrangement. « Je fais une retraite, mais sans jeûner. » « Une retraite, mais seulement le jour. » « Et s'il m'arrive quelque chose, je serai quitte. » La Risāla répond en quatre mots : pas de condition dans la retraite. Tu es libre de la commencer ou non. Tu es libre de choisir sa durée. Une fois dedans, ses règles viennent avec elle. La bonne nouvelle, c'est que ta phrase malheureuse ne gâche rien. On l'efface, et ta retraite continue, comme une vraie.",
+    aqwal: [
+      { auteur: "Avis répandu (par al-Ḥaṭṭāb)", avis: "La retraite est valable, et la condition ne compte pas.", statut: "mashhur" },
+      { auteur: "Ibn al-Qaṣṣār (par al-Ḥaṭṭāb)", avis: "Celui qui met une condition contraire à la retraite n'est tenu à rien : ni condition, ni retraite.", statut: "qawl" },
+      { auteur: "Autre avis (al-Jazūlī et Yūsuf ibn ʿUmar, par al-Ḥaṭṭāb)", avis: "Condition posée avant d'entrer : tout est nul. Après être entré : seule la condition est nulle.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « لَمْ يُفِدْهُ شَرْطُهُ وَوَجَبَ الْعَمَلُ عَلَى مُقْتَضَى شَرْطِ الشَّارِعِ », sa condition ne lui sert à rien, et il suit les conditions de la Loi (al-Dardīr). Al-Dasūqī : « عَلَى الْمُعْتَمَدِ ».",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour des savants de Bagdad, celui qui a promis une retraite avec une telle condition n'y est tenu que s'il l'a commencée. Alors, il la mène jusqu'au bout, sans la condition."
+    ],
+    divergences: [
+      "Al-Dasūqī étend la règle à toute condition contraire à la retraite, comme ne pas jeûner."
+    ],
+    exemple: "« Je signe, mais j'ajoute une petite ligne en bas », plaisante Sigismond en posant son sac. « Si j'ai un rhume, je suis quitte. » Le vieux gardien ne lève pas les yeux de son balai. « Il n'y a pas de petite ligne, ici. » Sigismond rit, retire ses chaussures, et entre. Avec toutes les règles.",
+    erreurs_frequentes: [
+      "Se fabriquer une retraite à la carte.",
+      "Croire qu'une mauvaise condition a détruit sa retraite, et tout arrêter."
+    ],
+    termes: [
+      { ar: "اِعْتِكَاف", translit: "iʿtikâf", def: "Retraite à la mosquée : y rester au moins un jour et une nuit, en jeûnant, pour adorer Dieu." }
+    ],
+    quiz: [
+      { q: "Tu entres en retraite en te disant : « Je ne rattraperai rien, quoi qu'il arrive. » Que vaut cette condition ?", choix: ["Elle vaut un jour", "Elle te protège", "Rien", "Elle vaut si un témoin l'a entendue"], bonne: 2, explication: "« لَمْ يُفِدْهُ » (Khalīl) : cela ne lui sert à rien." },
+      { q: "Et ta retraite, selon l'avis répandu ?", choix: ["Elle est réduite de moitié", "Elle est nulle", "Elle devient une simple visite", "Elle est valable"], bonne: 3, explication: "« وَيَصِحُّ الِاعْتِكَافُ عَلَى الْمَشْهُورِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Pélagie voudrait une retraite de trois jours « sans jeûner, parce que c'est plus simple ». Que lui réponds-tu ?", choix: ["La condition ne compte pas : elle doit jeûner", "C'est possible pour une femme", "C'est possible si elle l'annonce", "C'est possible hors du ramadan"], bonne: 0, explication: "« أَوْ أَعْتَكِفُ وَلَا أَصُومُ » (al-Dasūqī) : c'est l'une des conditions qu'il déclare sans effet." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "464" },
+    alertes: [
+      "Fin du segment : « لَمْ يُعِدْهُ », « il ne le refait pas » (« ص » de Mawāhib, ʿUlaysh) ; « لَمْ يُفِدْهُ », « cela ne lui sert à rien » (al-Dardīr, al-Kharashī, al-Mawwāq). Le sens change ; la fiche suit la seconde lecture, que l'explication d'al-Ḥaṭṭāb confirme (n° 1928).",
+      "Texte d'al-Dasūqī (21604/551) : « بَلْ يُفِدْهُ شَرْطُهُ », « au contraire, elle lui sert » ; lire « لَمْ يُفِدْهُ », comme la suite de sa propre phrase (n° 1961).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 552 (Shamela 21604, page 551) ; témoins : al-Kharashī et al-ʿAdawī (91/633) ; al-Mawwāq (21611/1067) ; ʿUlaysh (21614/707)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-04-syn",
+    type: "synthese",
+    kitab: "saw", bab: "02", fasl: "04",
+    titre: "Réussir sa retraite, chercher la nuit du destin, reprendre après une excuse",
+    quiz: [
+      { q: "Que glisses-tu dans ton sac pour le cas où ton vêtement serait taché ?", choix: ["Une tenue spéciale", "Rien, on n'emporte rien", "Un tapis neuf", "Un vêtement de rechange"], bonne: 3, explication: "Voir la fiche 01." },
+      { q: "Ta retraite finit avec le ramadan. Que te recommande-t-on ?", choix: ["De passer la nuit de la fête à la mosquée", "De jeûner le lendemain", "De sortir avant le coucher du soleil", "De rester une semaine de plus"], bonne: 0, explication: "Voir la fiche 02." },
+      { q: "Mise en situation : Ambroise veut une retraite d'un jour, le samedi. Quand entre-t-il ?", choix: ["Vendredi, à minuit", "Samedi matin", "Vendredi, avant le coucher du soleil", "Samedi, à midi"], bonne: 2, explication: "Voir la fiche 02b." },
+      { q: "Quelle durée est recommandée, selon l'avis le plus fort ?", choix: ["De dix jours à un mois", "De trois à sept jours", "Un jour, jamais plus", "Quarante jours"], bonne: 0, explication: "Voir la fiche 02c." },
+      { q: "Où t'installes-tu de préférence ?", choix: ["Devant la porte", "Au fond, ou là où c'est calme", "À côté de l'imam", "Au milieu du passage"], bonne: 1, explication: "Voir la fiche 03." },
+      { q: "Quand cherches-tu la nuit du destin ?", choix: ["Seulement la nuit du 27", "La première nuit du ramadan", "Pendant toutes les dernières nuits du ramadan", "La nuit de la fête"], bonne: 2, explication: "Voir les fiches 04 et 04b." },
+      { q: "Mise en situation : au quatrième jour d'une retraite promise, Ondine s'évanouit et part à l'hôpital. Que devient sa retraite ?", choix: ["Elle est quitte", "Elle la recommence", "Elle la donne à quelqu'un d'autre", "Elle la reprend où elle s'était arrêtée"], bonne: 3, explication: "Voir la fiche 04c." },
+      { q: "Un rhume t'empêche de jeûner, mais pas d'être assis à la mosquée. Que fais-tu, selon l'avis le plus fort ?", choix: ["Tu rentres chez toi", "Tu arrêtes tout", "Tu restes", "Tu jeûnes malgré tout"], bonne: 2, explication: "Voir la fiche 04e." },
+      { q: "Tu es guéri depuis trois jours, et tu n'es pas revenu, sans raison. Que dois-tu faire ?", choix: ["Ajouter trois jours", "Tout recommencer", "Expier", "Rien"], bonne: 1, explication: "Voir la fiche 05." },
+      { q: "Tu poses une condition : « Une retraite, mais sans jeûner. » Que se passe-t-il ?", choix: ["La condition est acceptée", "La retraite est interdite pour un an", "Il faut deux témoins", "La condition ne compte pas"], bonne: 3, explication: "Voir la fiche 06." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-348 */
 ]);
