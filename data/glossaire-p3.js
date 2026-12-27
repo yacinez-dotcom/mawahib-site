@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.116
+/* Données — Glossaire, partie 3 — v2.117
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -280,7 +280,8 @@
    v2.113 : 3 termes de l’unité 328 (saw-01-04-07 et -08) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.114 : 1 terme de l’unité 329 (saw-01-04-15) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.115 : 1 terme de l’unité 331 (saw-01-05-08) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.116 : 2 termes de l’unité 333 (saw-01-05-15 et -15b) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.116 : 2 termes de l’unité 333 (saw-01-05-15 et -15b) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.117 : 2 termes de l’unité 334 (saw-01-06-01 et -03) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1464,6 +1465,9 @@ App.data.ajouterTermes([
   { ar: "تَأْوِيلٌ بَعِيد", translit: "ta'wîl baʿîd", def: "Excuse « éloignée » : on s'est cru autorisé à rompre son jeûne, sans s'appuyer sur un fait réel. Elle ne dispense pas d'expier." },
   /* Unité 333 */
   { ar: "إِحْلِيل", translit: "ihlîl", def: "Conduit par où sort l'urine, chez l'homme." },
-  { ar: "جَائِفَة", translit: "jâ'ifa", def: "Plaie profonde du ventre ou du dos, qui atteint l'intérieur du corps." }
+  { ar: "جَائِفَة", translit: "jâ'ifa", def: "Plaie profonde du ventre ou du dos, qui atteint l'intérieur du corps." },
+  /* Unité 334 */
+  { ar: "خُلُوف", translit: "khouloûf", def: "Odeur que prend la bouche de celui qui jeûne, parce que son estomac est vide." },
+  { ar: "صَوْمُ الدَّهْرِ", translit: "sawmou d-dahr", def: "Jeûner toute l'année, sauf les jours où le jeûne est interdit." }
 /* FIN-GLOSSAIRE */
 ]);
