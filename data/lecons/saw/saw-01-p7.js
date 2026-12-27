@@ -1,10 +1,12 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 7 — v1.0
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 7 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-07 (le jeûne que l'on a promis par un vœu). Dernière partie du bāb.
    v1.0 : unité 338 — saw-01-07-01 à -05b, tenir son vœu ; « un mois », « une année » (Mawāhib, t. 2, p. 451–452 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 538–539) (2026-12-27) ; n° 1903 à 1905 ; témoins : al-Kharashī et al-ʿAdawī
-          (91/617–618), al-Mawwāq (21611/1045–1048), ʿUlaysh (21614/678–680). */
+          (91/617–618), al-Mawwāq (21611/1045–1048), ʿUlaysh (21614/678–680).
+   v1.1 : unité 339 — saw-01-07-06 à -09, et la synthèse saw-01-07-syn (Mawāhib, t. 2, p. 452–454 ; al-Dardīr /
+          al-Dasūqī, t. 1, p. 539–541) (2026-12-27) ; n° 1906 à 1908. Fin de la partie saw-01-07 et du bāb saw-01. */
 App.data.ajouterFiches([
   /* Unité 338 — saw-01-07-01 à -05b : tenir son vœu ; « un mois », « une année » */
   {
@@ -375,6 +377,319 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 539 (Shamela 21604, page 538) ; témoins : al-Kharashī (91/618) ; al-Mawwāq (21611/1047–1048) ; ʿUlaysh (21614/680)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-338 */
+  /* Unité 339 — saw-01-07-06 à -09 et synthèse : fin du vœu, fin du bāb */
+  {
+    id: "saw-01-07-06",
+    kitab: "saw", bab: "01", fasl: "07", ordre: 6,
+    titre: "« Le jour où untel arrivera » : s'il arrive de nuit, on jeûne le lendemain",
+    titre_ar: "وَصَبِيحَةُ الْقُدُومِ فِي يَوْمِ قُدُومِهِ إنْ قَدِمَ لَيْلَةَ غَيْرِ عِيدٍ وَإِلَّا فَلَا",
+    objectif: "Savoir quand jeûner si l'on a promis « le jour où untel arrivera ».",
+    matn: "وَصَبِيحَةُ الْقُدُومِ فِي يَوْمِ قُدُومِهِ إنْ قَدِمَ لَيْلَةَ غَيْرِ عِيدٍ وَإِلَّا فَلَا",
+    regle_pratique: "Tu as promis de jeûner le jour où quelqu'un arrivera ? S'il arrive la nuit, jeûne le lendemain. S'il arrive en pleine journée, ou la veille d'un jour où l'on ne peut pas jeûner, comme une fête, tu ne dois rien.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il est arrivé de jour, il n'y a rien à remplacer."
+    },
+    explication: "Un jeûne se décide avant l'aube : c'est le تَبْيِيت (tabyît). Tout s'explique par là. Ton frère sonne à deux heures du matin : tu as encore le temps de décider, et tu jeûnes. Il sonne à midi : la journée est déjà entamée, elle ne peut plus devenir un jour de jeûne. Ta promesse portait sur ce jour-là, et ce jour-là n'est plus possible. Tu n'as rien à remplacer. Mais attention si tu as ajouté « toujours ». S'il arrive un lundi, tu jeûneras tous les lundis de ta vie ! Voilà une promesse que l'on regrette vite.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "Arrivé de nuit : on jeûne au matin. Arrivé de jour, alors que l'on avait décidé de ne pas jeûner : rien à remplacer. Avec « toujours » : on jeûne ce jour chaque semaine.", statut: "non_precise" },
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "« Je jeûnerai demain », et demain est un jour de fête : on ne jeûne pas, et l'on ne remplace pas.", statut: "non_precise" },
+      { auteur: "Al-Kharashī", avis: "On ne sait pas s'il est arrivé de nuit ou de jour : on jeûne un jour, par précaution.", statut: "non_precise" },
+      { auteur: "Al-ʿAdawī", avis: "On ramène son corps, car il est mort en route : si la promesse venait de la joie de le revoir, on ne doit rien.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il faut qu'il arrive « لَيْلَةَ يَوْمٍ يُصَامُ تَطَوُّعًا », la nuit d'avant un jour où l'on peut jeûner librement (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "« Toujours », et la personne arrive la veille d'une fête : doit-on jeûner ce jour de la semaine ensuite ? Oui, selon al-Dardīr et al-Dasūqī. Non, selon d'autres."
+    ],
+    exemple: "« Le jour où papa rentre de mission, je jeûne ! » a promis Maxence. Dimanche, il est réveillé par un taxi : il est trois heures du matin, et son père pose ses valises. Ils rient, ils mangent un morceau ensemble avant l'aube. Puis Maxence tient parole.",
+    erreurs_frequentes: [
+      "Ajouter « toujours » sans réfléchir à la suite.",
+      "Jeûner un jour de fête parce qu'on l'avait promis."
+    ],
+    termes: [
+      { ar: "تَبْيِيت", translit: "tabyît", def: "Décider pendant la nuit, avant l'aube, de jeûner le lendemain." },
+      { ar: "نَذْر", translit: "nadhr", def: "Vœu par lequel on s'oblige à une œuvre." }
+    ],
+    quiz: [
+      { q: "La personne arrive à trois heures du matin, avant l'aube. Quand jeûnes-tu ?", choix: ["Jamais", "Le jour qui commence", "La nuit même", "Une semaine plus tard"], bonne: 1, explication: "« فَقَدِمَ لَيْلًا صَامَ صَبِيحَةَ تِلْكَ اللَّيْلَةِ » (la Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Elle arrive à midi, et tu n'avais pas décidé de jeûner ce jour-là. Que dois-tu ?", choix: ["Rien", "Le lendemain", "Deux jours", "Une expiation"], bonne: 0, explication: "« وَإِنْ قَدِمَ نَهَارًا وَبَيَّتَ النَّاذِرُ الْفِطْرَ فَلَا قَضَاءَ عَلَيْهِ » (la Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Diane a promis de jeûner « demain ». Le soir, elle apprend que demain est la grande fête. Que fait-elle ?", choix: ["Elle jeûne jusqu'à midi", "Elle jeûne, elle a promis", "Elle mange, et expie", "Elle mange, et ne remplace rien"], bonne: 3, explication: "« فَلَا يَصُومُهُ وَلَا قَضَاءَ عَلَيْهِ فِيهِ » (la Mudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "452-453" },
+    alertes: [
+      "« ص » de Mawāhib : « لَيْلَةَ غَيْرِ عِيدٍ » ; al-Dardīr et les témoins : « لَيْلَةً غَيْرَ عِيدٍ ». Même sens (n° 1848).",
+      "Texte d'al-Mawwāq (21611/1049) : « وَنِيَّةُ النَّاذِرِ الْفِرَارُ », « avec l'intention de fuir » ; lire « الْفِطْرُ », « de ne pas jeûner », comme chez al-Ḥaṭṭāb (n° 1906).",
+      "Texte de ʿUlaysh (21614/681) : « وَلَمْ أَجِدْ نِصَابًا » ; lire « نَصًّا », « je n'ai pas trouvé de texte » (n° 1907).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 539–540 (Shamela 21604, pages 538–539) ; témoins : al-Kharashī et al-ʿAdawī (91/618–619) ; al-Mawwāq (21611/1048–1049) ; ʿUlaysh (21614/680–681)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-07-07",
+    kitab: "saw", bab: "01", fasl: "07", ordre: 7,
+    titre: "On a oublié quel jour on avait promis : on jeûne la semaine entière",
+    titre_ar: "وَصِيَامُ الْجُمُعَةِ إنْ نَسِيَ الْيَوْمَ عَلَى الْمُخْتَارِ",
+    objectif: "Savoir quoi faire quand on a oublié le jour promis.",
+    matn: "وَصِيَامُ الْجُمُعَةِ إنْ نَسِيَ الْيَوْمَ عَلَى الْمُخْتَارِ",
+    regle_pratique: "Tu as promis de jeûner un jour précis de la semaine, et tu ne sais plus lequel ? Jeûne la semaine entière : ton jour s'y trouve forcément.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Sans cela, on n'est pas sûr d'avoir tenu sa promesse."
+    },
+    explication: "Était-ce mardi ou jeudi ? Impossible de t'en souvenir. Al-Dardīr rapproche ce cas d'un autre, bien connu : quelqu'un a manqué une des cinq prières du jour, et ne sait plus laquelle. Il refait les cinq. Ici, c'est pareil : sept jours, et le doute s'éteint. C'est de l'اِحْتِيَاط (ihtiyât), de la précaution. Le savant Saḥnūn a changé d'avis deux fois sur la question. Il a dit : n'importe quel jour. Puis : le vendredi, car il ferme la semaine, qui commence ici le samedi. Enfin : la semaine entière. C'est ce dernier avis qui l'a emporté. Moralité : note tes promesses !",
+    aqwal: [
+      { auteur: "Saḥnūn, dernier avis (par al-Ḥaṭṭāb)", avis: "On jeûne toute la semaine.", statut: "mashhur" },
+      { auteur: "Saḥnūn, autres avis (par al-Ḥaṭṭāb)", avis: "On jeûne le jour que l'on veut ; ou bien le vendredi.", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim, pour le jour de l'arrivée de quelqu'un (par al-Ḥaṭṭāb)", avis: "On jeûne le dernier jour de la semaine.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « أَيْ الْأُسْبُوعِ بِتَمَامِهِ », la semaine au complet (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un cas voisin : on a jeûné le bon jour, on a mangé par oubli ce jour-là, puis on a oublié quel jour c'était. Un seul jour suffit, avec l'intention de remplacer « ce jour-là »."
+    ],
+    divergences: [
+      "Khalīl attribue ce choix à al-Lakhmī. Al-Dardīr critique le mot employé : pour lui, ce serait une idée personnelle d'al-Lakhmī. Al-Dasūqī et ʿUlaysh montrent que c'est bien un avis de Saḥnūn.",
+      "Celui qui avait promis ce jour « pour toujours », puis l'a oublié : selon l'avis suivi, il jeûnerait tous les jours. D'autres lui laissent choisir un jour par semaine (al-Dasūqī)."
+    ],
+    exemple: "Sur un coup de joie, Blanche a promis un jour de jeûne pour la semaine prochaine. Elle avait dit quel jour, à voix haute, dans la cuisine. Personne ne s'en souvient. « Tant pis, je fais les sept ! » À partir de maintenant, ses promesses vont sur le frigo.",
+    erreurs_frequentes: [
+      "Choisir le jour le plus facile, en se disant que c'était sûrement celui-là.",
+      "Renoncer, puisque l'on a oublié."
+    ],
+    termes: [
+      { ar: "اِحْتِيَاط", translit: "ihtiyât", def: "Précaution : agir de façon à être quitte quelle que soit la réalité." }
+    ],
+    quiz: [
+      { q: "Tu as oublié quel jour de la semaine tu avais promis. Que fais-tu, selon l'avis répandu ?", choix: ["Tu ne dois plus rien", "Tu jeûnes toute la semaine", "Tu jeûnes un mois", "Tu jeûnes le jour de ton choix"], bonne: 1, explication: "« وَالْمَشْهُورُ صَوْمُ الْجُمُعَةِ كُلِّهَا » (al-Ḥaṭṭāb) ; « الْجُمُعَة » veut dire ici la semaine." },
+      { q: "À quoi al-Dardīr compare-t-il ce cas ?", choix: ["À une prière manquée, sans savoir laquelle", "À un repas pris par oubli", "À une dette d'argent", "À un voyage trop court"], bonne: 0, explication: "« كَنَاسِي صَلَاةٍ مِنْ الْخَمْسِ يُصَلِّي خَمْسًا » (al-Dardīr)." },
+      { q: "Mise en situation : Côme a jeûné le jour qu'il avait promis, mais il a mangé par oubli à midi. Un mois plus tard, il ne sait plus quel jour c'était. Que doit-il ?", choix: ["Rien", "Un mois", "Un seul jour, pour remplacer ce jour-là", "La semaine entière"], bonne: 2, explication: "« يُجْزِئُهُ يَوْمٌ وَاحِدٌ يَنْوِي بِهِ ذَلِكَ الْيَوْمَ » (al-Muqaddimāt, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "453" },
+    alertes: [
+      "Texte d'al-Dasūqī (21604/539) : « يَصُومُ يَوْمَ الْجُمُعَةِ كُلِّهَا », « le vendredi en entier » ; lire « الْجُمُعَةَ كُلَّهَا », « la semaine entière », comme chez al-Mawwāq qu'il cite (n° 1908).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 540 (Shamela 21604, page 539) ; témoins : al-Kharashī et al-ʿAdawī (91/619) ; al-Mawwāq (21611/1049) ; ʿUlaysh (21614/681)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-07-08",
+    kitab: "saw", bab: "01", fasl: "07", ordre: 8,
+    titre: "On doit jeûner le quatrième jour de la fête du sacrifice si on l'a promis, mais non les deux d'avant",
+    titre_ar: "وَرَابِعُ النَّحْرِ لِنَاذِرِهِ وَإِنْ تَعْيِينًا لَا سَابِقَيْهِ إلَّا لِمُتَمَتِّعٍ",
+    objectif: "Savoir si l'on peut promettre de jeûner les jours qui suivent la grande fête.",
+    matn: "وَرَابِعُ النَّحْرِ لِنَاذِرِهِ وَإِنْ تَعْيِينًا لَا سَابِقَيْهِ إلَّا لِمُتَمَتِّعٍ",
+    regle_pratique: "Tu as promis de jeûner le quatrième jour de la grande fête ? Tiens ta promesse. Mais ne jeûne jamais les deux jours qui suivent la fête, même promis : c'est interdit. Seul le pèlerin qui doit un sacrifice et n'en a pas les moyens peut les jeûner.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le quatrième jour promis est dû. Une promesse sur les deux jours d'avant n'engage à rien."
+    },
+    explication: "La grande fête, puis trois jours qui portent un nom : أَيَّامُ التَّشْرِيقِ (ayyâmou t-tachrîq). Les deux premiers sont des jours de fête à part entière, on n'y jeûne pas. Un vœu n'y change rien : on ne peut s'engager que pour une bonne action, pas pour une chose interdite. Le dernier, quatrième jour de la fête, est un peu entre deux. Y jeûner sans raison est déconseillé, mais si tu l'as promis, ta parole l'emporte. Et le pèlerin ? Certaines façons de faire le pèlerinage demandent un هَدْي (hady), une bête à sacrifier. Celui qui n'en a pas les moyens jeûne à la place, et on lui ouvre ces jours-là.",
+    aqwal: [
+      { auteur: "Avis répandu (ash-Shabībī, par al-Ḥaṭṭāb)", avis: "Les deux jours après la fête : interdits, sauf pour ce pèlerin. Le quatrième : déconseillé, sauf vœu ou jeûne que l'on fait à la suite.", statut: "mashhur" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Celui qui a promis le quatrième jour le jeûne.", statut: "non_precise" },
+      { auteur: "Ibn al-Mājishūn (par al-Mawwāq)", avis: "Il ne le jeûne pas.", statut: "qawl" },
+      { auteur: "Mālik (al-Bājī, par al-Mawwāq)", avis: "Seul le pèlerin qui ne trouve pas de bête à sacrifier jeûne ces jours.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : promettre les deux premiers jours n'oblige à rien, « بَلْ وَلَا يَجُوزُ », et ce n'est même pas permis (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour le quatrième jour, ash-Shabībī cite trois avis : déconseillé (l'avis répandu), permis, ou interdit."
+    ],
+    divergences: [
+      "Khalīl ne parle que d'une sorte de pèlerin. Al-Dardīr et al-Kharashī élargissent à tous ceux qui doivent une bête pour un manque dans leur pèlerinage, et n'en trouvent pas."
+    ],
+    exemple: "Gaspard a promis de jeûner tous les jeudis. Cette année, la grande fête tombe un lundi. Mardi et mercredi, il mange, comme tout le monde. Jeudi, quatrième jour, il jeûne : c'était promis. Sa tante lui garde une assiette de restes pour le soir.",
+    erreurs_frequentes: [
+      "Jeûner le lendemain de la grande fête.",
+      "Croire qu'un vœu rend permis ce qui est interdit."
+    ],
+    termes: [
+      { ar: "أَيَّامُ التَّشْرِيقِ", translit: "ayyâmou t-tachrîq", def: "Les jours qui suivent le jour du sacrifice ; le dernier est le quatrième jour de la fête." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Tu as promis de jeûner le lendemain de la grande fête. Que fais-tu ?", choix: ["Tu ne jeûnes pas", "Tu jeûnes, c'est promis", "Tu jeûnes, puis tu expies", "Tu jeûnes la moitié du jour"], bonne: 0, explication: "« بَلْ وَلَا يَجُوزُ » (al-Dardīr)." },
+      { q: "Et si tu as promis le quatrième jour ?", choix: ["Tu ne le jeûnes pas", "Tu le jeûnes", "Tu le remplaces par deux jours", "Tu demandes à changer de jour"], bonne: 1, explication: "« وَرَابِعُ النَّحْرِ لِنَاذِرِهِ وَإِنْ تَعْيِينًا » (Khalīl)." },
+      { q: "Mise en situation : Adélie veut jeûner le quatrième jour de la fête, comme jeûne volontaire, sans l'avoir promis. Que lui dis-tu ?", choix: ["C'est très recommandé", "C'est permis au pèlerin seulement", "C'est obligatoire", "C'est déconseillé, choisis un autre jour"], bonne: 3, explication: "« فَيُكْرَهُ صَوْمُهُ عَلَى الْمَشْهُورِ » (ash-Shabībī, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "453" },
+    alertes: [
+      "« ص » de Mawāhib : « لِنَاذِرٍ » ; al-Dardīr : « لِنَاذِرِهِ ». Même sens (n° 1849).",
+      "Le sacrifice et le jeûne du pèlerin sont expliqués dans le livre du pèlerinage.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 540 (Shamela 21604, page 539) ; témoins : al-Kharashī et al-ʿAdawī (91/619) ; al-Mawwāq (21611/1049) ; ʿUlaysh (21614/682–683)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-07-08b",
+    kitab: "saw", bab: "01", fasl: "07", ordre: 8,
+    titre: "Une année, un mois ou des jours promis n'ont pas à se suivre",
+    titre_ar: "لَا تَتَابُعُ سَنَةٍ أَوْ شَهْرٍ أَوْ أَيَّامٍ",
+    objectif: "Savoir s'il faut enchaîner les jours que l'on a promis.",
+    matn: "لَا تَتَابُعُ سَنَةٍ أَوْ شَهْرٍ أَوْ أَيَّامٍ",
+    regle_pratique: "Tu as promis une année, un mois ou quelques jours, sans dire « à la suite » ? Tu peux les espacer. Les enchaîner est recommandé. Mais si tu avais l'intention de les faire à la suite, tu dois les enchaîner.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Rien : les jours espacés comptent."
+    },
+    explication: "Dix jours promis. Dix lundis, ou dix jours d'un coup ? Les deux conviennent. Ce que tu dois, c'est un nombre. Le تَتَابُع (tatâbouʿ), le fait d'enchaîner, est un plus, pas une obligation. C'est la même souplesse que pour le rattrapage du ramadan. Une seule chose peut changer cela : ton intention. Tu avais bien en tête « dix jours de suite » ? Alors c'est cela que tu as promis. Des savants tardifs ont soutenu le contraire, mais plusieurs commentateurs leur répondent que la Mudawwana est claire.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "Des jours, un mois ou des mois promis sans précision : on enchaîne ou l'on espace, comme on veut.", statut: "non_precise" },
+      { auteur: "La Mudawwana (par ʿUlaysh)", avis: "Celui qui avait l'intention d'enchaîner y est tenu.", statut: "non_precise" },
+      { auteur: "Al-Ujhūrī (par al-ʿAdawī)", avis: "On n'y est pas tenu, même avec cette intention.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : enchaîner n'est pas obligatoire, « مَا لَمْ يَنْوِهِ », tant que l'on n'en a pas eu l'intention ; sinon, c'est obligatoire (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Ujhūrī et ʿAbd al-Bāqī disent que l'intention n'oblige pas à enchaîner. Al-Dardīr, al-Dasūqī et ʿUlaysh retiennent le contraire."
+    ],
+    exemple: "Lazare a promis huit jours. Il travaille beaucoup. « Un par semaine, le samedi, ça m'ira. » Huit samedis plus tard, il a tenu parole. Sa cousine Flavie avait promis « huit jours d'affilée ». Elle a posé une semaine de congé.",
+    erreurs_frequentes: [
+      "Oublier que l'on avait dit, ou pensé, « à la suite ».",
+      "Croire que des jours espacés ne comptent pas."
+    ],
+    termes: [
+      { ar: "تَتَابُع", translit: "tatâbouʿ", def: "Fait de se suivre sans interruption ; ici, enchaîner les jours de jeûne sans en sauter." }
+    ],
+    quiz: [
+      { q: "Tu as promis dix jours, sans autre précision. Dois-tu les enchaîner ?", choix: ["Non, c'est même interdit", "Oui, sauf en été", "Non, mais c'est recommandé", "Oui, sinon ils ne comptent pas"], bonne: 2, explication: "« بَلْ يُنْدَبُ » (al-Dasūqī) : c'est seulement recommandé." },
+      { q: "Tu avais l'intention de les faire à la suite. Que dois-tu ?", choix: ["Un seul jour", "Les espacer", "Le double", "Les enchaîner"], bonne: 3, explication: "« فَإِنْ نَوَاهُ لَزِمَهُ » (ʿUlaysh)." },
+      { q: "Mise en situation : Marius a promis un mois de jeûne, sans rien préciser. Il jeûne dix jours par mois, pendant trois mois. A-t-il tenu sa promesse ?", choix: ["Oui, il a fait trente jours", "Oui, mais il doit expier", "Non, il doit recommencer", "Non, il devait les enchaîner"], bonne: 0, explication: "« إنْ شَاءَ تَابَعَهُ أَوْ فَرَّقَهُ » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "453" },
+    alertes: [
+      "Ce segment n'a pas de paragraphe à lui dans Mawāhib : la page donnée est celle des segments voisins. L'explication suit al-Dardīr et les témoins.",
+      "Une année précise, elle, se jeûne sans interruption : voir saw-01-07-04b.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 540–541 (Shamela 21604, pages 539–540) ; témoins : al-Kharashī et al-ʿAdawī (91/619) ; al-Mawwāq (21611/1046 et 1049) ; ʿUlaysh (21614/683)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-07-08c",
+    kitab: "saw", bab: "01", fasl: "07", ordre: 8,
+    titre: "En voyage pendant le ramadan, un jeûne fait pour autre chose ne compte pour rien",
+    titre_ar: "وَإِنْ نَوَى بِرَمَضَانَ فِي سَفَرِهِ غَيْرَهُ أَوْ قَضَاءَ الْخَارِجِ أَوْ نَوَاهُ وَنَذْرًا لَمْ يُجْزِ عَنْ وَاحِدٍ مِنْهُمَا",
+    objectif: "Savoir que le ramadan ne peut servir à aucun autre jeûne.",
+    matn: "وَإِنْ نَوَى بِرَمَضَانَ فِي سَفَرِهِ غَيْرَهُ أَوْ قَضَاءَ الْخَارِجِ أَوْ نَوَاهُ وَنَذْرًا لَمْ يُجْزِ عَنْ وَاحِدٍ مِنْهُمَا",
+    regle_pratique: "Un jour de ramadan ne sert qu'au ramadan. Si tu jeûnes en voyage, ne vise rien d'autre : ni un vœu, ni une expiation, ni un ancien jour à rattraper. Sinon, ta journée ne compte pour aucun des deux.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Le jour ne compte pour rien : on rattrape le ramadan, et l'autre jeûne reste dû."
+    },
+    explication: "L'idée paraît maligne. En voyage, tu n'es pas obligé de jeûner le ramadan. Alors pourquoi ne pas en profiter pour régler une vieille promesse ? Parce que ces jours sont réservés. Ton vœu n'y trouve pas de place. Et comme ta نِيَّة (niyya), ton intention, visait autre chose, le ramadan n'est pas fait non plus. Tu as eu faim pour rien ! Même résultat si tu vises les deux à la fois. Et pour celui qui est chez lui ? La règle est la même, avec une exception. S'il jeûne ce ramadan en voulant rattraper l'ancien, l'avis le plus fort, d'après al-Dardīr, est que sa journée compte pour le ramadan présent.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Celui qui, en voyage, jeûne le ramadan pour en rattraper un autre : cela ne suffit pas.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Le raisonnement voudrait que cela suffise, pour le voyageur.", statut: "qawl" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Chez soi, jeûner le ramadan pour une expiation ne compte ni pour l'un, ni pour l'autre.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لَمْ يُجْزِ عَنْ وَاحِدٍ مِنْهُمَا », cela ne compte pour aucun des deux (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Mawwāq reconnaît n'avoir pas trouvé de texte ancien pour deux de ces cas : le voyageur qui vise un autre jeûne, et celui qui vise à la fois le ramadan et un vœu.",
+      "L'exception de celui qui est chez lui est discutée : al-Bannānī (par ʿUlaysh) rappelle qu'Ibn Rushd et Ibn al-Ḥājib ont jugé exact l'avis contraire, où la journée ne compte pour rien."
+    ],
+    exemple: "En route vers l'Espagne, en plein ramadan, Joséphine jeûne avec une idée derrière la tête : payer son vœu de l'an dernier. Le soir, elle en parle à sa mère. « Tu as jeûné pour ton vœu ? Il ne compte pas. Et ton ramadan non plus. » « J'ai donc perdu une journée ? » « Tu as appris une règle. »",
+    erreurs_frequentes: [
+      "Vouloir faire deux jeûnes en un pendant le ramadan.",
+      "Croire que la dispense du voyage libère ces jours pour autre chose."
+    ],
+    termes: [
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." },
+      { ar: "سَفَر", translit: "safar", def: "Voyage." }
+    ],
+    quiz: [
+      { q: "En voyage, pendant le ramadan, tu jeûnes pour tenir un vœu. Pour quoi ta journée compte-t-elle ?", choix: ["Pour les deux", "Pour le vœu", "Pour rien", "Pour le ramadan"], bonne: 2, explication: "« لَمْ يُجْزِ عَنْ وَاحِدٍ مِنْهُمَا » (Khalīl)." },
+      { q: "Et si tu vises les deux à la fois ?", choix: ["Elle compte à moitié", "Elle compte pour le vœu", "Elle compte pour les deux", "Elle ne compte pour aucun"], bonne: 3, explication: "« أَوْ نَوَاهُ وَنَذْرًا » (Khalīl)." },
+      { q: "Mise en situation : Augustin voyage en ramadan. Il veut jeûner, et il doit aussi trois jours d'un vœu. Que lui conseilles-tu ?", choix: ["De ne plus rien jeûner", "De jeûner pour le ramadan, et de faire son vœu plus tard", "De jeûner pour son vœu d'abord", "De viser les deux, pour gagner du temps"], bonne: 1, explication: "« رَمَضَانَ لَا يُقْبَلُ غَيْرُهُ » (al-Ḥaṭṭāb, p. 449) : ce mois n'accepte aucun autre jeûne." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "453" },
+    alertes: [
+      "Ce segment n'a pas de paragraphe à lui dans Mawāhib : la page donnée est celle des segments voisins. Al-Ḥaṭṭāb en a déjà parlé p. 449 (saw-01-06-09b). L'explication suit al-Dardīr et les témoins.",
+      "Celui qui est chez lui, et a jeûné un ramadan en voulant rattraper l'ancien, trouve deux avis dans saw-01-06-09b.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 541 (Shamela 21604, page 540) ; témoins : al-Kharashī et al-ʿAdawī (91/619) ; al-Mawwāq (21611/1049–1050) ; ʿUlaysh (21614/683–684)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-07-09",
+    kitab: "saw", bab: "01", fasl: "07", ordre: 9,
+    titre: "Une femme mariée demande l'accord de son mari pour un jeûne volontaire, s'il a besoin d'elle",
+    titre_ar: "وَلَيْسَ لِامْرَأَةٍ يَحْتَاجُ لَهَا زَوْجٌ تَطَوُّعٌ بِلَا إذْنٍ",
+    objectif: "Savoir quand une femme mariée demande l'accord de son mari avant un jeûne volontaire.",
+    matn: "وَلَيْسَ لِامْرَأَةٍ يَحْتَاجُ لَهَا زَوْجٌ تَطَوُّعٌ بِلَا إذْنٍ",
+    regle_pratique: "Avant un jeûne volontaire, une femme mariée demande l'accord de son mari, si elle sait qu'il souhaite des moments d'intimité ce jour-là. Pour le ramadan et pour le rattrapage, elle n'a rien à demander.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Jeûner sans cet accord, en sachant qu'il a besoin d'elle, est interdit (al-ʿAdawī)."
+    },
+    explication: "Quand on jeûne, on n'a pas de rapports de toute la journée. Un jeûne volontaire engage donc aussi l'autre. L'idée de la règle : on ne décide pas seule d'un jour qui touche les deux. Elle a des limites claires. Le ramadan ? Rien à demander. Un jour de ramadan à rattraper ? Rien non plus, et son mari ne peut pas l'obliger à attendre chaʿbân. Elle sait qu'il n'a pas ce souhait, par exemple parce qu'il est absent ? Elle jeûne librement. Elle n'en sait rien ? Elle peut jeûner aussi, dit Ibn ʿArafa. Et une fois l'accord donné, le mari ne peut plus le reprendre.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "Si elle sait que son mari a besoin d'elle, elle ne jeûne qu'avec son accord. Si elle sait que non, pas de mal à jeûner.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "Si elle n'en sait rien, le plus proche est que c'est permis.", statut: "non_precise" },
+      { auteur: "Al-Bājī (par al-Ḥaṭṭāb)", avis: "Celle qui a commencé ce jeûne sans accord n'a pas le droit de le rompre d'elle-même.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَإِنْ عَلِمَتْ أَنَّهُ لَا يَحْتَاجُ لَهَا جَازَ لَهَا التَّطَوُّعُ بِلَا إذْنٍ », si elle sait qu'il n'a pas besoin d'elle, elle jeûne sans demander (al-Dardīr).",
+    tarjih_hattab: "Khalīl ne parle que du jeûne volontaire. Al-Ḥaṭṭāb étend la règle à ce que la femme s'est imposé elle-même, comme un vœu ou l'expiation d'un serment.",
+    tanbihat: [
+      "Une épouse chrétienne qui jeûne avec les siens : son mari musulman n'a pas à l'en empêcher, ni à la forcer à manger. Ibn al-Qāsim l'enseigne, et son élève Aṣbagh cite le Coran : « Nulle contrainte en religion. »"
+    ],
+    divergences: [
+      "Elle a jeûné sans l'accord demandé. Al-Dardīr et al-Kharashī disent que le mari peut mettre fin à ce jeûne pour des rapports, mais pas la faire manger ou boire. Al-Ḥaṭṭāb pose la question sans la trancher."
+    ],
+    exemple: "« Je pensais jeûner jeudi, dit Mahaut à son mari au petit-déjeuner. Ça te va ? » « Jeudi, oui. Samedi, j'aurais préféré qu'on soit tous les deux. » « Alors jeudi ! » Trois phrases, et chacun sait à quoi s'en tenir. Pour les deux jours de ramadan qu'elle doit encore, elle l'a simplement prévenu.",
+    erreurs_frequentes: [
+      "Croire qu'une femme doit demander l'accord de son mari pour le ramadan ou son rattrapage.",
+      "Revenir sur un accord déjà donné.",
+      "Se servir de cette règle pour contrôler toute la vie religieuse de son épouse."
+    ],
+    termes: [
+      { ar: "تَطَوُّع", translit: "tatawwouʿ", def: "Acte d'adoration volontaire, que l'on fait en plus de ce qui est obligatoire." },
+      { ar: "إِذْن", translit: "idhn", def: "Permission." }
+    ],
+    quiz: [
+      { q: "Pour quel jeûne une femme mariée n'a-t-elle rien à demander ?", choix: ["Le rattrapage du ramadan", "Trois jours volontaires par mois", "Un lundi volontaire", "Un jour qu'elle a promis par un vœu"], bonne: 0, explication: "« بِخِلَافِ قَضَاءِ رَمَضَانَ » (al-Ḥaṭṭāb)." },
+      { q: "Son mari a donné son accord, puis change d'avis. Peut-il le reprendre ?", choix: ["Oui, une fois par mois", "Oui, quand il veut", "Non", "Oui, avant midi"], bonne: 2, explication: "« لَمْ يَكُنْ لَهُ أَنْ يَرْجِعَ فِي الْإِذْنِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le mari de Quitterie est en déplacement toute la semaine. Elle veut jeûner mercredi, en plus. Que lui dis-tu ?", choix: ["Elle ne peut jeûner que le soir", "Elle peut jeûner", "Elle doit l'expier", "Elle doit attendre son retour"], bonne: 1, explication: "« وَإِنْ عَلِمَتْ عَدَمَهَا فَلَا بَأْسَ » (la Mudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "453-454" },
+    alertes: [
+      "Al-Dardīr : « لِمَرْأَةٍ » et « تَطَوَّعَ » ; Mawāhib : « لِامْرَأَةٍ » et « تَطَوُّعٌ ». Même sens (n° 1850).",
+      "Sujet intime : la fiche emploie des mots simples. Elle ne dit pas qu'un mari aurait le droit de forcer son épouse. Les textes lus ici ne traitent pas de la demande inverse, celle du mari à sa femme.",
+      "Les mêmes textes parlent aussi des femmes esclaves : c'est du droit ancien, non repris.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 541 (Shamela 21604, page 540) ; témoins : al-Kharashī et al-ʿAdawī (91/619–620) ; al-Mawwāq (21611/1050–1051) ; ʿUlaysh (21614/684)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-07-syn",
+    type: "synthese",
+    kitab: "saw", bab: "01", fasl: "07",
+    titre: "Le jeûne que l'on a promis par un vœu",
+    quiz: [
+      { q: "Tu as dit « je dois un jeûne à Dieu », sans penser à un nombre. Combien de jours dois-tu au moins ?", choix: ["Un", "Aucun", "Trente", "Trois"], bonne: 0, explication: "Voir la fiche 01." },
+      { q: "Tu as promis « un mois », et tu commences au milieu d'un mois lunaire. Combien de jours jeûnes-tu ?", choix: ["Quinze", "Trente", "Jusqu'à la nouvelle lune", "Vingt-neuf"], bonne: 1, explication: "Voir la fiche 02." },
+      { q: "Mise en situation : en mai, Valentin promet « une année » de jeûne, sans préciser. Que doit-il ?", choix: ["Douze mois, à commencer le jour même", "La fin de l'année, tout de suite", "Douze mois, quand il pourra", "Rien, c'est trop long"], bonne: 2, explication: "Voir la fiche 03." },
+      { q: "Dans une année non précisée, que fais-tu du mois de ramadan ?", choix: ["Tu le comptes comme un mois promis", "Tu le comptes double", "Tu ne le jeûnes pas", "Tu le remplaces par un autre mois"], bonne: 3, explication: "Voir la fiche 04." },
+      { q: "Tu avais promis une année précise. La maladie t'a fait manquer dix jours. Que dois-tu ?", choix: ["Rien", "Dix jours", "Une expiation", "Une autre année"], bonne: 0, explication: "Voir la fiche 05." },
+      { q: "Lequel de ces jours promis dois-tu remplacer ?", choix: ["Un jour de règles, dans une année précise", "Un jour manqué par maladie", "Un jour manqué en voyage", "Un jour de fête, dans une année précise"], bonne: 2, explication: "Voir les fiches 05 et 05b." },
+      { q: "Mise en situation : tu as promis de jeûner le jour où ta sœur arrivera. Elle arrive à quinze heures. Que fais-tu ?", choix: ["Tu jeûnes le lendemain", "Tu jeûnes jusqu'au soir", "Tu expies", "Tu ne dois rien"], bonne: 3, explication: "Voir la fiche 06." },
+      { q: "Tu as oublié quel jour de la semaine tu avais promis. Que fais-tu ?", choix: ["Tu choisis le vendredi", "Tu jeûnes toute la semaine", "Tu ne dois plus rien", "Tu nourris un pauvre"], bonne: 1, explication: "Voir la fiche 07." },
+      { q: "Tu as promis de jeûner le lendemain de la grande fête. Que fais-tu ?", choix: ["Tu jeûnes en cachette", "Tu jeûnes deux jours plus tôt", "Tu manges, c'est un jour interdit", "Tu jeûnes, c'est promis"], bonne: 2, explication: "Voir la fiche 08." },
+      { q: "En voyage pendant le ramadan, tu jeûnes en visant un vœu. Pour quoi ta journée compte-t-elle ?", choix: ["Pour les deux", "Pour le vœu", "Pour le ramadan", "Pour rien"], bonne: 3, explication: "Voir la fiche 08c." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-339 */
 ]);

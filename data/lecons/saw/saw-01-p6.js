@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 6 — v1.3
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 6 — v1.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-06 (ce qui est permis : le voyage, la maladie ; puis le rattrapage).
@@ -13,7 +13,8 @@
           (21611/1041–1044), ʿUlaysh (21614/674–676).
    v1.3 : unité 337 — saw-01-06-12 à -12d, trop tarder à rattraper, et la synthèse saw-01-06-syn (Mawāhib, t. 2,
           p. 450–451 ; al-Dardīr / al-Dasūqī, t. 1, p. 537–538) (2026-12-27) ; n° 1901 et 1902. Fin de la partie saw-01-06.
-          Une alerte de saw-01-06-08c renvoie désormais à -12b. */
+          Une alerte de saw-01-06-08c renvoie désormais à -12b.
+   v1.4 : unité 339 — saw-01-06-09b, avis le plus fort précisé d'après al-Dardīr, t. 1, p. 541 (21604/540). */
 App.data.ajouterFiches([
   /* Unité 334 — saw-01-06-01 à -05 : ce qui est permis au jeûneur, puis le voyage */
   {
@@ -775,10 +776,10 @@ App.data.ajouterFiches([
     aqwal: [
       { auteur: "Avis répandu (par al-Ḥaṭṭāb)", avis: "Un rattrapage fait un jour de fête, ou l'un des jours qui suivent la grande fête, ne compte pas.", statut: "mashhur" },
       { auteur: "Mālik, Ashhab, Saḥnūn et d'autres (par al-Dasūqī)", avis: "Celui qui est chez lui, et jeûne ce ramadan en voulant rattraper l'ancien : cela ne compte ni pour l'un, ni pour l'autre. Ibn Rushd juge cet avis exact.", statut: "non_precise" },
-      { auteur: "Ibn al-Qāsim (Mudawwana, par al-Dasūqī)", avis: "Son jeûne compte pour le ramadan présent, et l'ancien reste à rattraper.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (Mudawwana, par al-Dasūqī)", avis: "Son jeûne compte pour le ramadan présent, et l'ancien reste à rattraper.", statut: "rajih" },
       { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Celui qui doit deux ramadans commence par le plus ancien ; l'ordre inverse est valable aussi.", statut: "non_precise" }
     ],
-    muatamad: "Confirmé : on ne rattrape ni « فِي يَوْمِ الْعِيدِ وَلَا فِي أَيَّامِ التَّشْرِيقِ الثَّلَاثَةِ », ni le jour d'une fête, ni les trois jours qui suivent la grande fête (al-Dardīr). Sur celui qui s'est trompé d'intention pendant le ramadan, deux avis ont été jugés exacts (al-Dasūqī).",
+    muatamad: "Confirmé : on ne rattrape ni « فِي يَوْمِ الْعِيدِ وَلَا فِي أَيَّامِ التَّشْرِيقِ الثَّلَاثَةِ », ni le jour d'une fête, ni les trois jours qui suivent la grande fête (al-Dardīr). Celui qui, chez lui, jeûne ce ramadan en voulant rattraper l'ancien : « الرَّاجِحُ », l'avis le plus fort, est que cela compte pour le ramadan présent (al-Dardīr, p. 541) ; al-Dasūqī rappelle que l'avis contraire a aussi été jugé exact.",
     tarjih_hattab: "Faut-il rattraper ses jours dans l'ordre, le premier pour le premier manqué ? Al-Ḥaṭṭāb n'a pas trouvé de texte clair, et pense que ce n'est pas obligatoire.",
     tanbihat: [
       "Khalīl écrit « un moment où le jeûne est permis ». Al-Ḥaṭṭāb trouve la formule gênante, car un jeûne volontaire n'est jamais simplement permis : il est recommandé. Il aurait préféré : « un moment où le jeûne volontaire n'est pas défendu »."
