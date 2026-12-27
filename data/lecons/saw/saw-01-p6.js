@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 6 — v1.1
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 6 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-06 (ce qui est permis : le voyage, la maladie ; puis le rattrapage).
@@ -7,7 +7,10 @@
           (91/613–615), al-Mawwāq (21611/1034–1037), ʿUlaysh (21614/670–671).
    v1.1 : unité 335 — saw-01-06-06 à -08d, la rupture en voyage, la maladie, la grossesse et l'allaitement (Mawāhib, t. 2,
           p. 445–448 ; al-Dardīr / al-Dasūqī, t. 1, p. 534–536) (2026-12-27) ; n° 1893 à 1896 ; témoins : al-Kharashī et
-          al-ʿAdawī (91/614–615), al-Mawwāq (21611/1037–1041), ʿUlaysh (21614/671–673). */
+          al-ʿAdawī (91/614–615), al-Mawwāq (21611/1037–1041), ʿUlaysh (21614/671–673).
+   v1.2 : unité 336 — saw-01-06-09 à -11b, le rattrapage (Mawāhib, t. 2, p. 448–450 ; al-Dardīr / al-Dasūqī, t. 1,
+          p. 536–537) (2026-12-27) ; n° 1897 à 1900 ; témoins : al-Kharashī et al-ʿAdawī (91/615–617), al-Mawwāq
+          (21611/1041–1044), ʿUlaysh (21614/674–676). */
 App.data.ajouterFiches([
   /* Unité 334 — saw-01-06-01 à -05 : ce qui est permis au jeûneur, puis le voyage */
   {
@@ -701,6 +704,251 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 536 (Shamela 21604, page 535) ; témoins : al-Kharashī et al-ʿAdawī (91/615) ; al-Mawwāq (21611/1040–1041) ; ʿUlaysh (21614/673)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-335 */
+  /* Unité 336 — saw-01-06-09 à -11b : le rattrapage du ramadan */
+  {
+    id: "saw-01-06-09",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 9,
+    titre: "On rattrape autant de jours que l'on en a manqué",
+    titre_ar: "وَالْقَضَاءُ بِالْعَدَدِ",
+    objectif: "Savoir combien de jours rattraper, et jusqu'à quand.",
+    matn: "وَالْقَضَاءُ بِالْعَدَدِ",
+    regle_pratique: "Compte les jours de ramadan que tu as manqués, et jeûne le même nombre de jours. Tu peux les espacer. Fais-le dès que possible, et au plus tard avant le ramadan suivant.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le jeûne reste dû, même si l'on avait une bonne excuse."
+    },
+    explication: "Un mois lunaire dure vingt-neuf ou trente jours. Cela pose un petit problème. Tu as manqué un ramadan entier de trente jours, et tu le rattrapes pendant un mois qui n'en a que vingt-neuf. Est-ce fini ? Non : il te manque un jour. Ce qui compte, c'est le nombre, car le Coran parle d'« un nombre égal d'autres jours ». À l'inverse, si ton ramadan avait vingt-neuf jours, arrête-toi à vingt-neuf. Es-tu pressé ? Pas forcément. Le rattrapage est تَرَاخٍ (tarâkhin) : un délai t'est laissé. ʿĀ'icha elle-même raconte qu'elle ne pouvait rattraper ses jours qu'en chaʿbân, le mois juste avant le ramadan. Mais s'en débarrasser tôt reste le meilleur conseil.",
+    aqwal: [
+      { auteur: "Avis répandu (par al-Ḥaṭṭāb)", avis: "On compte les jours manqués, que l'on ait commencé au début d'un mois lunaire ou non.", statut: "mashhur" },
+      { auteur: "Mālik, transmis par Ibn Wahb (par al-Ḥaṭṭāb)", avis: "Un mois lunaire entier suffit, même plus court ; s'il est plus long, on le termine.", statut: "qawl" },
+      { auteur: "Avis répandu sur le délai (par al-Ḥaṭṭāb)", avis: "On n'est pas obligé de rattraper tout de suite.", statut: "mashhur" },
+      { auteur: "Ad-Dāwūdī (par al-Ḥaṭṭāb)", avis: "Il faut commencer dès le deuxième jour de chawwâl ; tarder est une faute.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : celui qui a manqué trente jours et jeûne un mois de vingt-neuf « صَامَ يَوْمًا آخَرَ », jeûne un jour de plus (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Jusqu'à quand attendre ? Al-Ḥaṭṭāb cite l'ouvrage adh-Dhakhîra : on peut repousser jusqu'en chaʿbân, et c'est interdit après."
+    ],
+    divergences: [],
+    exemple: "Opérée au printemps, Héloïse a manqué tout le ramadan : trente jours. Elle choisit un mois d'hiver et jeûne du premier au dernier jour. Son mari compte sur ses doigts : « Vingt-neuf. Il t'en manque un. » Elle soupire, sourit, et jeûne le lundi suivant.",
+    erreurs_frequentes: [
+      "Croire qu'un mois en vaut un autre, sans compter les jours.",
+      "Repousser d'année en année.",
+      "Oublier de noter combien de jours on doit."
+    ],
+    termes: [
+      { ar: "تَرَاخٍ", translit: "tarâkhin", def: "Délai : pouvoir attendre avant de faire une chose due. Contraire : fawr." },
+      { ar: "شَعْبَان", translit: "chaʿbân", def: "Le mois qui précède le ramadan, dans le calendrier de la lune." }
+    ],
+    quiz: [
+      { q: "Tu as manqué un ramadan de trente jours. Tu as jeûné un mois entier de vingt-neuf jours. As-tu fini ?", choix: ["Non, il manque un mois", "Oui, si le mois était froid", "Non, il manque un jour", "Oui, un mois est un mois"], bonne: 2, explication: "« وَالْقَضَاءُ بِالْعَدَدِ » (Khalīl) : c'est le nombre de jours qui compte." },
+      { q: "Es-tu obligé de rattraper dès le lendemain de la fête ?", choix: ["Non, tu as dix ans", "Oui, sinon c'est perdu", "Oui, sauf en été", "Non, mais c'est mieux de ne pas tarder"], bonne: 3, explication: "« لَا يَجِبُ قَضَاءُ رَمَضَانَ عَلَى الْفَوْرِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Lubin a manqué quatre jours pour une grippe. Il en rattrape deux en novembre et deux en janvier. A-t-il bien fait ?", choix: ["Oui, il a jeûné quatre jours", "Non, il devait les coller", "Non, il devait attendre l'été", "Non, il en doit huit"], bonne: 0, explication: "« فَلَا يَجِبُ عَلَيْهِ إلَّا عَدَدُ الْأَيَّامِ » (Ibn Bashīr, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "448" },
+    alertes: [
+      "Jeûner ces jours à la suite est recommandé, mais pas obligatoire : voir saw-01-02-10b. Ce que doit celui qui a laissé passer l'année vient dans les fiches suivantes (saw-01-06-12).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 536 (Shamela 21604, page 535) ; témoins : al-Kharashī et al-ʿAdawī (91/615–616) ; al-Mawwāq (21611/1041–1042) ; ʿUlaysh (21614/674)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-06-09b",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 9,
+    titre: "Un jour où le jeûne est permis, et hors du ramadan",
+    titre_ar: "بِزَمَنٍ أُبِيحَ صَوْمُهُ غَيْرَ رَمَضَانَ",
+    objectif: "Savoir quels jours on ne peut pas choisir pour rattraper.",
+    matn: "بِزَمَنٍ أُبِيحَ صَوْمُهُ غَيْرَ رَمَضَانَ",
+    regle_pratique: "Rattrape n'importe quel jour de l'année, sauf les jours de fête, les trois jours qui suivent la grande fête, et le mois de ramadan lui-même. Un jour que tu as déjà promis à Dieu par un vœu ne convient pas non plus.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Le jour rattrapé à un mauvais moment ne compte pas : on recommence."
+    },
+    explication: "Pour rattraper, il faut un jour libre. Certains ne le sont pas. Les deux fêtes et les deux jours après la grande fête : jeûner y est interdit. Le quatrième jour de cette fête : c'est déconseillé, et cela suffit pour que ton rattrapage ne compte pas, selon l'avis répandu. Et le ramadan ? Il est déjà pris ! Chaque jour de ce mois appartient au ramadan de l'année. Même le voyageur, qui a le droit de ne pas jeûner, ne peut pas en profiter pour régler une vieille dette. Tous les autres jours conviennent, y compris le يَوْمُ الشَّكِّ (yawmou ch-chakk), le jour du doute.",
+    aqwal: [
+      { auteur: "Avis répandu (par al-Ḥaṭṭāb)", avis: "Un rattrapage fait un jour de fête, ou l'un des jours qui suivent la grande fête, ne compte pas.", statut: "mashhur" },
+      { auteur: "Mālik, Ashhab, Saḥnūn et d'autres (par al-Dasūqī)", avis: "Celui qui est chez lui, et jeûne ce ramadan en voulant rattraper l'ancien : cela ne compte ni pour l'un, ni pour l'autre. Ibn Rushd juge cet avis exact.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (Mudawwana, par al-Dasūqī)", avis: "Son jeûne compte pour le ramadan présent, et l'ancien reste à rattraper.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Celui qui doit deux ramadans commence par le plus ancien ; l'ordre inverse est valable aussi.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on ne rattrape ni « فِي يَوْمِ الْعِيدِ وَلَا فِي أَيَّامِ التَّشْرِيقِ الثَّلَاثَةِ », ni le jour d'une fête, ni les trois jours qui suivent la grande fête (al-Dardīr). Sur celui qui s'est trompé d'intention pendant le ramadan, deux avis ont été jugés exacts (al-Dasūqī).",
+    tarjih_hattab: "Faut-il rattraper ses jours dans l'ordre, le premier pour le premier manqué ? Al-Ḥaṭṭāb n'a pas trouvé de texte clair, et pense que ce n'est pas obligatoire.",
+    tanbihat: [
+      "Khalīl écrit « un moment où le jeûne est permis ». Al-Ḥaṭṭāb trouve la formule gênante, car un jeûne volontaire n'est jamais simplement permis : il est recommandé. Il aurait préféré : « un moment où le jeûne volontaire n'est pas défendu »."
+    ],
+    divergences: [],
+    exemple: "Isidore veut en finir avec ses trois jours de retard. Il ouvre son agenda : « Demain, c'est la grande fête, je suis en congé, parfait ! » Sa sœur lève les yeux au ciel. « Demain, on mange. Et les trois jours d'après aussi. Prends plutôt la semaine prochaine. »",
+    erreurs_frequentes: [
+      "Rattraper un jour de fête parce que l'on est en congé.",
+      "Vouloir rattraper l'ancien ramadan pendant le nouveau.",
+      "Croire que le vendredi ou l'hiver ne conviennent pas."
+    ],
+    termes: [
+      { ar: "أَيَّامُ التَّشْرِيقِ", translit: "ayyâmou t-tachrîq", def: "Les jours qui suivent le jour du sacrifice ; le dernier est le quatrième jour de la fête." },
+      { ar: "يَوْمُ الشَّكِّ", translit: "yawmou ch-chakk", def: "Jour du doute : on ne sait pas s'il est le dernier de chaʿbân ou le premier du ramadan." }
+    ],
+    quiz: [
+      { q: "Lequel de ces jours convient pour rattraper ?", choix: ["Un jour du ramadan suivant", "Un mardi ordinaire", "Le jour de la grande fête", "Le lendemain de la grande fête"], bonne: 1, explication: "« بِزَمَنٍ أُبِيحَ صَوْمُهُ غَيْرَ رَمَضَانَ » (Khalīl)." },
+      { q: "Un voyageur dispensé de jeûner peut-il rattraper l'ancien ramadan pendant le nouveau ?", choix: ["Oui, mais seulement la nuit", "Oui, un jour sur deux", "Oui, puisqu'il est libre", "Non"], bonne: 3, explication: "« فَلَا يَقْضِي مُسَافِرٌ مَا عَلَيْهِ مِنْ رَمَضَانَ الْمَاضِي فِيهِ » (al-Dardīr)." },
+      { q: "Dois-tu rattraper tes jours dans l'ordre où tu les as manqués ?", choix: ["Seulement les jours pairs", "Non, selon al-Ḥaṭṭāb", "Oui, à l'envers", "Oui, toujours"], bonne: 1, explication: "« وَالظَّاهِرُ أَنَّهُ لَا يَجِبُ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Clotilde a rattrapé un jour le lendemain de la grande fête. Que lui dis-tu ?", choix: ["Il compte, mais il faut expier", "Il compte double", "Ce jour ne compte pas, choisis-en un autre", "C'est parfait"], bonne: 2, explication: "« وَالْيَوْمَانِ بَعْدَهُ » (al-Ḥaṭṭāb) : les deux jours qui suivent sont exclus eux aussi." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "449" },
+    alertes: [
+      "Texte de Mawāhib, p. 449 : « فَلِأَنَّهُ لَمْ يُجْزِهِ », « car il n'en est pas quitte », donné comme raison… de ce qu'il n'en est pas quitte. On attendrait « لَمْ يَنْوِهِ », « car il ne l'a pas voulu ». Aucun témoin lu ne le confirme (n° 1897).",
+      "Texte de Mawāhib, p. 449 : « مِنْ الْكُلِّ يَوْمًا » n'a pas de sens ici ; d'après al-Kharashī et ʿUlaysh, il s'agit de nourrir un pauvre pour chaque jour (n° 1898).",
+      "Celui qui a jeûné un ramadan avec la mauvaise intention demande conseil : les savants ne sont pas d'accord sur ce qu'il doit.",
+      "Le jour du doute : voir saw-01-01-20.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 536–537 (Shamela 21604, pages 535–536) ; témoins : al-Kharashī et al-ʿAdawī (91/616) ; al-Mawwāq (21611/1042–1043) ; ʿUlaysh (21614/674–675)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-06-10",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 10,
+    titre: "On jeûne pour rattraper, puis on se souvient que c'était déjà fait : on termine la journée",
+    titre_ar: "وَإِتْمَامُهُ إنْ ذَكَرَ قَضَاءَهُ",
+    objectif: "Savoir quoi faire si l'on découvre, en jeûnant, que l'on ne devait plus rien.",
+    matn: "وَإِتْمَامُهُ إنْ ذَكَرَ قَضَاءَهُ",
+    regle_pratique: "Tu jeûnes pour rattraper un jour, et tu te souviens soudain que c'était déjà fait ? Termine ta journée. Elle compte comme un jeûne volontaire.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'on rompt exprès, on rattrape ce jour, selon l'avis retenu."
+    },
+    explication: "Bonne nouvelle : ta dette était déjà réglée. Mauvaise nouvelle : tu n'as pas le droit d'aller déjeuner ! Ton jeûne vient de changer de nature. Ce n'est plus un rattrapage, c'est un تَطَوُّع (tatawwouʿ), une action volontaire. Et dans l'école malikite, un jeûne volontaire que l'on a commencé, on le finit. Al-Ḥaṭṭāb rapproche ce cas d'autres situations. Tu commences la prière de midi, et tu te rappelles l'avoir déjà faite : tu continues, comme prière en plus. Tu pars faire le pèlerinage obligatoire, et tu découvres qu'il était déjà fait : tu vas au bout.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Kharashī)", avis: "Commencer ce jeûne oblige à le finir.", statut: "non_precise" },
+      { auteur: "La Mudawwana (Ibn ʿArafa, par al-Mawwāq)", avis: "Il n'est pas permis de rompre.", statut: "non_precise" },
+      { auteur: "Ibn Abī Zayd et Ibn Shablūn (par al-Dasūqī)", avis: "Celui qui rompt exprès rattrape ce jour.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Dasūqī)", avis: "Il n'a pas à le rattraper.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَإِنْ أَفْطَرَ وَجَبَ قَضَاؤُهُ », s'il rompt, il doit rattraper (al-Dardīr) ; al-Dasūqī précise : s'il l'a fait exprès.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La prière de l'après-midi est un cas à part. Si tu te souviens l'avoir déjà faite avant d'avoir fini une rakʿa, tu t'arrêtes. Sinon, tu ajoutes une seconde rakʿa et tu salues."
+    ],
+    divergences: [],
+    exemple: "Dix heures du matin. Ursule jeûne pour son dernier jour de retard. En rangeant un tiroir, elle tombe sur son carnet : « Six jours sur six, terminé ! » C'était en octobre. Elle regarde la cafetière, puis referme le carnet. « Bon. Un jour de plus, pour le plaisir. »",
+    erreurs_frequentes: [
+      "Rompre aussitôt, parce que l'on ne devait rien.",
+      "Ne pas noter les jours déjà rattrapés."
+    ],
+    termes: [
+      { ar: "تَطَوُّع", translit: "tatawwouʿ", def: "Acte d'adoration volontaire, que l'on fait en plus de ce qui est obligatoire." },
+      { ar: "نَافِلَة", translit: "nâfila", def: "Œuvre surérogatoire ; chez Ibn Rushd et al-Māzirī, troisième rang du recommandé." }
+    ],
+    quiz: [
+      { q: "Tu rattrapes un jour, et tu découvres à midi que tu n'en devais plus. Que fais-tu ?", choix: ["Tu jeûnes deux jours de plus", "Tu manges aussitôt", "Tu expies", "Tu finis la journée"], bonne: 3, explication: "« وَإِتْمَامُهُ إنْ ذَكَرَ قَضَاءَهُ » (Khalīl)." },
+      { q: "Pourquoi ne peux-tu pas t'arrêter ?", choix: ["Les autres te regardent", "Il est trop tard pour cuisiner", "C'est devenu un jeûne volontaire, et on le termine", "La journée est déjà payée"], bonne: 2, explication: "« لِأَنَّهُ صَارَ نَفْلًا » (al-Dasūqī)." },
+      { q: "Mise en situation : Wilfried s'aperçoit à quinze heures que ses jours étaient déjà tous rattrapés. Il mange exprès. Que doit-il, selon l'avis retenu ?", choix: ["Rattraper cette journée", "Rattraper et expier", "Rattraper tout le mois", "Rien"], bonne: 0, explication: "« فَإِنْ أَفْطَرَ عَمْدًا وَجَبَ عَلَيْهِ قَضَاؤُهُ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "449-450" },
+    alertes: [
+      "« ص » de Mawāhib : « وَتَمَامُهُ » ; al-Dardīr : « وَإِتْمَامُهُ ». Le sens est le même (n° 1845).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 537 (Shamela 21604, page 536) ; témoins : al-Kharashī et al-ʿAdawī (91/616) ; al-Mawwāq (21611/1043–1044) ; ʿUlaysh (21614/675)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-06-11",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 11,
+    titre: "Faut-il rattraper un rattrapage rompu exprès ? Les savants divergent",
+    titre_ar: "وَفِي وُجُوبِ قَضَاءِ الْقَضَاءِ خِلَافٌ",
+    objectif: "Savoir combien de jours doit celui qui a rompu un rattrapage.",
+    matn: "وَفِي وُجُوبِ قَضَاءِ الْقَضَاءِ خِلَافٌ",
+    regle_pratique: "Quand tu rattrapes un jour, ne romps pas exprès : c'est interdit. Si tu l'as fait, tu dois toujours un jour, selon l'avis le plus fort. D'autres savants disent deux jours.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Un jour reste dû. D'autres en demandent deux, si l'on a rompu exprès."
+    },
+    explication: "Un jour manqué en ramadan : une dette. Tu commences à la payer, et tu abandonnes en route. Dois-tu un jour, ou deux ? C'est la question du قَضَاءُ الْقَضَاءِ (qadâ'ou l-qadâ'), le rattrapage d'un rattrapage. Pour les uns, tu dois deux jours : un pour le ramadan, un pour le jeûne que tu viens de rompre. Et si tu recommences, le compte monte ! Pour les autres, le jour de rattrapage n'était qu'un remplaçant. Le remplaçant a échoué : c'est toujours la même dette, et un seul jour suffit. Chaque camp dit que son avis est le plus répandu. Et si tu as mangé par oubli ? Un seul jour, sans débat, selon al-Dardīr.",
+    aqwal: [
+      { auteur: "Ibn Ghallāb (par al-Ḥaṭṭāb)", avis: "On doit aussi rattraper le rattrapage : deux jours.", statut: "mashhur" },
+      { auteur: "Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "On ne doit que le jour d'origine.", statut: "mashhur" },
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "Un endroit du livre dit un jour, un autre en dit deux.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Un seul jour : « c'est ce que je préfère ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : un seul jour, « لِأَنَّهُ الْوَاجِبُ أَصَالَةً، وَهُوَ الْأَرْجَحُ », car c'est lui qui était dû au départ, et c'est l'avis le plus fort (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Rompre un rattrapage par oubli : al-Dardīr dit que tout le monde s'accorde sur un seul jour. Al-Dasūqī signale que le juge Sanad y voit le même désaccord, et qu'al-Kharashī l'a suivi. Al-ʿAdawī retient que le désaccord ne porte que sur celui qui l'a fait exprès."
+    ],
+    exemple: "Yves rattrape un jour de ramadan. Une réunion s'éternise, on apporte des pizzas, et il se laisse tenter. Le soir, il s'inquiète : « J'en dois combien, maintenant ? » « Un, toujours le même, lui répond un ami instruit. Certains te diraient deux. Mais surtout, la prochaine fois, laisse la pizza. »",
+    erreurs_frequentes: [
+      "Croire qu'un rattrapage peut être abandonné sans conséquence.",
+      "Penser que l'on doit expier : l'expiation est pour le ramadan lui-même."
+    ],
+    termes: [
+      { ar: "قَضَاءُ الْقَضَاءِ", translit: "qadâ'ou l-qadâ'", def: "Rattraper un jour de rattrapage que l'on a rompu." }
+    ],
+    quiz: [
+      { q: "Tu as rompu exprès un jour de rattrapage. Combien de jours dois-tu, selon l'avis le plus fort ?", choix: ["Soixante", "Trois", "Deux", "Un"], bonne: 3, explication: "« فَيَقْضِي يَوْمًا عَنْ الْأَصْلِ فَقَطْ » (al-Dardīr)." },
+      { q: "Pourquoi certains savants en demandent-ils deux ?", choix: ["Un pour le ramadan, un pour le rattrapage rompu", "Un pour soi, un pour sa famille", "Un pour chaque repas", "Un par semaine de retard"], bonne: 0, explication: "« يَوْمًا عَنْ الْأَصْلِ وَيَوْمًا عَنْ الْقَضَاءِ » (al-Dardīr)." },
+      { q: "Mise en situation : Zélie rattrape un jour. Elle croque une pomme sans y penser, puis se rappelle qu'elle jeûnait. Combien de jours doit-elle, d'après al-Dardīr ?", choix: ["Aucun", "Un seul", "Un, et elle expie", "Deux, c'est certain"], bonne: 1, explication: "« فَإِنْ أَفْطَرَ فِي الْقَضَاءِ سَهْوًا فَلَا يَقْضِي اتِّفَاقًا » (al-Dardīr) : on ne rattrape pas ce rattrapage ; reste le jour du ramadan." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "450" },
+    alertes: [
+      "Texte d'al-Kharashī (91/616) : « قَضَائِهِ وَشَهْرٍ », « et un mois » ; lire « وَشُهِرَ », « et cet avis a été dit répandu », comme à la fin de sa phrase (n° 1899).",
+      "Texte de ʿUlaysh (21614/675) : « يَوْمَيْنِ عَنْ الْأَصْلِ وَيَوْمًا », « deux jours pour l'origine et un jour » ; il manque « يَوْمًا », un seul jour pour l'origine, comme chez al-Dardīr (n° 1900).",
+      "Pas d'expiation pour un rattrapage rompu : l'expiation ne concerne que le mois de ramadan (saw-01-04).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 537 (Shamela 21604, page 536) ; témoins : al-Kharashī et al-ʿAdawī (91/616) ; al-Mawwāq (21611/1044) ; ʿUlaysh (21614/675–676)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-06-11b",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 11,
+    titre: "Rompre exprès était puni, sauf si l'on venait se repentir (règle ancienne)",
+    titre_ar: "وَأَدَبُ الْمُفْطِرِ عَمْدًا إلَّا أَنْ يَأْتِيَ تَائِبًا",
+    objectif: "Savoir ce que doit faire aujourd'hui celui qui a rompu exprès un jour de ramadan.",
+    matn: "وَأَدَبُ الْمُفْطِرِ عَمْدًا إلَّا أَنْ يَأْتِيَ تَائِبًا",
+    regle_pratique: "Rompre exprès un jour de ramadan, sans excuse, est une faute grave. Si cela t'est arrivé, repens-toi, rattrape ce jour et expie. Tu peux demander conseil sans avoir peur d'être puni.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "On rattrape et l'on expie. La punition par un juge relevait du droit ancien."
+    },
+    explication: "Autrefois, le juge pouvait punir celui que l'on surprenait à manger exprès en plein ramadan. Ce droit ancien n'est pas une règle que quelqu'un pourrait appliquer autour de toi. Ce qu'il faut en garder, c'est l'exception. Celui qui venait de lui-même, plein de regret, n'était pas puni. Mālik en donne une belle raison : si on le punissait, plus personne n'oserait venir poser de question. Et il rappelle que le Prophète n'a pas puni l'homme venu l'interroger. La porte de la تَوْبَة (tawba), le repentir, doit rester ouverte.",
+    aqwal: [
+      { auteur: "Mālik (al-Mabsūṭ, par al-Mawwāq)", avis: "Celui qui vient demander ce qu'il doit faire n'est pas puni ; sinon, plus personne ne viendrait.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Le juge punit celui que l'on a surpris. Pour celui qui vient de lui-même, il signale qu'un autre avis serait possible.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (par ʿUlaysh)", avis: "S'il vient en se repentant, le plus clair est qu'on lui pardonne.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : s'il se repent avant d'être découvert, « فَلَا أَدَبَ », il n'y a pas de punition (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Dardīr étend la règle à celui qui rompt un jeûne volontaire. Al-Dasūqī répond que c'est inexact : al-Lakhmī, qui a posé la règle, ne parlait que du ramadan. ʿUlaysh défend al-Dardīr."
+    ],
+    exemple: "Brunehilde n'a jamais osé en parler. À vingt ans, elle a mangé exprès trois jours de ramadan. Aujourd'hui, elle pose enfin la question. On ne la gronde pas. On lui explique : regretter, rattraper trois jours, et expier. Elle repart avec un plan, et le cœur plus léger.",
+    erreurs_frequentes: [
+      "Punir, humilier ou dénoncer quelqu'un qui ne jeûne pas : ce n'est le rôle d'aucun particulier.",
+      "Cacher sa faute au point de ne jamais demander comment la réparer.",
+      "Supposer que quelqu'un mange sans excuse : il est peut-être malade ou en voyage."
+    ],
+    termes: [
+      { ar: "تَوْبَة", translit: "tawba", def: "Repentir : regretter la faute parce qu'elle est un mal, la cesser et décider de ne plus y revenir." }
+    ],
+    quiz: [
+      { q: "Tu as rompu exprès un jour de ramadan, sans excuse. Que fais-tu ?", choix: ["Tu n'y penses plus", "Tu attends que l'on te punisse", "Tu te repens, tu rattrapes et tu expies", "Tu jeûnes seulement le lendemain"], bonne: 2, explication: "« وَالْكَفَّارَةُ ثَابِتَةٌ » (al-Lakhmī, par al-Mawwāq) : l'expiation reste due." },
+      { q: "Pourquoi Mālik ne voulait-il pas que l'on punisse celui qui vient demander conseil ?", choix: ["Plus personne n'oserait poser de question", "Le juge était trop occupé", "La faute n'était pas grave", "Il ne le croyait pas"], bonne: 0, explication: "« خَشِيتُ أَنْ لَا يَأْتِيَ أَحَدٌ يَسْتَفْتِي » (Mālik, par al-Mawwāq)." },
+      { q: "Mise en situation : en plein ramadan, Thibault voit son voisin boire un café. Que fait-il ?", choix: ["Il lui prend sa tasse", "Rien : son voisin a peut-être une excuse", "Il le dénonce", "Il l'insulte"], bonne: 1, explication: "« لَمْ يُعَاقِبْ السَّائِلَ » (Mālik, au sujet du Prophète, par al-Mawwāq) : la douceur d'abord. Et la peine, autrefois, ne revenait qu'au juge." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "450" },
+    alertes: [
+      "Ce segment n'a pas de paragraphe à lui dans Mawāhib : la page donnée est celle des segments voisins. L'explication suit al-Dardīr et les témoins.",
+      "La punition relève du droit ancien et du seul juge. La fiche la mentionne sans la détailler, et ne la reprend pas comme une règle à appliquer.",
+      "Le conseil de ne pas soupçonner son voisin est un choix de rédaction : les textes lus ne parlent que de celui qui a été découvert.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 537 (Shamela 21604, page 536) ; témoins : al-Kharashī et al-ʿAdawī (91/616–617) ; al-Mawwāq (21611/1044) ; ʿUlaysh (21614/676)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-336 */
 ]);
