@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 02 (saw-02) : « بَابٌ الِاعْتِكَافُ نَافِلَةٌ » (la retraite à la mosquée) — partie 1 — v1.2
+/* Données — Kitāb al-Ṣiyām, bāb 02 (saw-02) : « بَابٌ الِاعْتِكَافُ نَافِلَةٌ » (la retraite à la mosquée) — partie 1 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Ce fichier : saw-02-01 (ce qu'est la retraite, et ce qui la rend valable) ; saw-02-02 (l'accord des proches, le vœu et la durée).
@@ -9,7 +9,9 @@
           al-Dasūqī, t. 1, p. 543–545) (2026-12-27) ; n° 1934 et 1935. Fin de la partie saw-02-01.
    v1.2 : unité 343 — saw-02-02-01 à -05 (Mawāhib, t. 2, p. 458–459 ; al-Dardīr / al-Dasūqī, t. 1, p. 545–546)
           (2026-12-27) ; n° 1936. Début de la partie saw-02-02.
-          Astérisques parasites retirés de saw-02-01-03, -07 et -09. */
+          Astérisques parasites retirés de saw-02-01-03, -07 et -09.
+   v1.3 : unité 344 — saw-02-02-05b à -09b, et la synthèse saw-02-02-syn (Mawāhib, t. 2, p. 459–461 ; al-Dardīr /
+          al-Dasūqī, t. 1, p. 546–547) (2026-12-27) ; n° 1937 à 1944. Fin de la partie saw-02-02. */
 App.data.ajouterFiches([
   /* Unité 341 — saw-02-01-01 à -07 : la retraite à la mosquée */
   {
@@ -1173,6 +1175,410 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 546 (Shamela 21604, page 545) ; témoins : al-Kharashī et al-ʿAdawī (91/625) ; al-Mawwāq (21611/1058–1059) ; ʿUlaysh (21614/693)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-343 */
+  /* Unité 344 — saw-02-02-05b à -09b et synthèse : la durée, rester à la mosquée, promettre ailleurs */
+  {
+    id: "saw-02-02-05b",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 5,
+    titre: "Les jours promis se suivent, si l'on n'a rien précisé",
+    titre_ar: "وَتَتَابُعُهُ فِي مُطْلَقِهِ",
+    objectif: "Savoir si les jours d'une retraite promise doivent se suivre.",
+    matn: "وَتَتَابُعُهُ فِي مُطْلَقِهِ",
+    regle_pratique: "Tu as promis plusieurs jours de retraite, sans rien préciser : fais-les d'affilée. Si tu pensais les séparer en faisant ta promesse, tu n'es pas obligé de les enchaîner.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Bizarre, non ? Celui qui promet un mois de jeûne peut le couper en morceaux. Celui qui promet un mois de retraite, non. La différence tient à la nuit. Un jeûne s'arrête chaque soir : ses jours sont comme des perles séparées. La retraite, elle, ne s'arrête ni le jour ni la nuit. C'est un seul fil. Al-Kharashī prend l'exemple d'une location : quand tu loues une maison un mois, tu as les jours, les nuits, et tout se suit. Mais si, dans ta tête, tu prévoyais deux jours maintenant et deux jours plus tard, c'est ton intention qui compte.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Kharashī)", avis: "Celui qui promet un mois de retraite, ou trente jours, ne les sépare pas.", statut: "non_precise" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "Même s'il ne l'a pas précisé, les jours se suivent. Un mois lunaire lui suffit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « تَتَابُعُهُ فِي مُطْلَقِهِ أَيْ الَّذِي لَمْ يُقَيَّدْ بِتَتَابُعٍ وَلَا عَدَمِهِ », les jours se suivent si l'on n'a rien précisé dans un sens ni dans l'autre (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Si l'on voulait séparer les jours, al-Dardīr dit de suivre cette intention. Al-Bannānī corrige (par al-Dasūqī) : on est libre, on peut les séparer ou les enchaîner."
+    ],
+    exemple: "Romaric avait promis quatre jours de retraite. Il ouvre son agenda : un samedi par mois, ce serait pratique. Avait-il pensé à cela en promettant ? Non, il avait juste dit « quatre jours ». Il tourne les pages jusqu'aux vacances de printemps, et trace un seul trait, du lundi au jeudi.",
+    erreurs_frequentes: [
+      "Répartir ses jours après coup, parce que c'est plus commode.",
+      "Appliquer au jeûne promis la règle de la retraite promise."
+    ],
+    termes: [
+      { ar: "تَتَابُع", translit: "tatâbouʿ", def: "Fait de se suivre sans interruption ; ici, enchaîner les jours de jeûne sans en sauter." },
+      { ar: "نَذْر", translit: "nadhr", def: "Vœu par lequel on s'oblige à une œuvre." }
+    ],
+    quiz: [
+      { q: "Tu as promis cinq jours de retraite, sans rien préciser. Comment les fais-tu ?", choix: ["Un par semaine", "Comme tu veux", "Un par mois", "D'affilée"], bonne: 3, explication: "« وَتَتَابُعُهُ فِي مُطْلَقِهِ » (Khalīl)." },
+      { q: "Pourquoi cette différence avec un mois de jeûne promis ?", choix: ["La retraite est plus courte", "La retraite couvre aussi les nuits", "Le jeûne est plus facile", "Le jeûne est interdit la nuit"], bonne: 1, explication: "« وَالِاعْتِكَافُ يَسْتَغْرِقُ الزَّمَانَيْنِ اللَّيْلَ وَالنَّهَارَ » (al-Kharashī)." },
+      { q: "Mise en situation : en promettant six jours, Faustine prévoyait déjà deux fois trois jours. Que peut-elle faire ?", choix: ["Seulement les enchaîner", "Tout annuler", "Les séparer comme prévu", "N'en faire que trois"], bonne: 2, explication: "« فَإِنْ نَوَى أَحَدَهُمَا عَمِلَ بِهِ » (al-Dardīr) : on suit ce qu'elle avait en tête." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "459" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "Pour un mois de jeûne promis, voir la partie saw-01-07.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 546 (Shamela 21604, page 545) ; témoins : al-Kharashī et al-ʿAdawī (91/625–626) ; al-Mawwāq (21611/1059) ; ʿUlaysh (21614/693)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-05c",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 5,
+    titre: "Une fois entré, on doit le nombre de jours que l'on avait décidé",
+    titre_ar: "وَمَنْوِيُّهُ حِينَ دُخُولِهِ",
+    objectif: "Savoir à quoi engage une retraite que l'on commence sans l'avoir promise.",
+    matn: "وَمَنْوِيُّهُ حِينَ دُخُولِهِ",
+    regle_pratique: "Tu entres à la mosquée en ayant décidé une retraite de dix jours, sans l'avoir promise : tu dois maintenant les dix jours. Tant que tu n'es pas entré, tu peux encore changer d'avis.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Une idée dans ta tête ne t'oblige à rien. Tu peux en parler, faire ton sac, et changer d'avis sur le seuil. Mais une fois la porte passée, avec cette intention, tu es engagé pour toute la durée prévue. Pourquoi pas seulement pour le premier jour, comme dans un jeûne volontaire de plusieurs jours ? Toujours la même raison : la retraite est d'un seul tenant. Ibn Yūnus la compare à une seule journée. On ne s'arrête pas au milieu. Un conseil, donc : vise ce que tu peux tenir. Un jour et une nuit, c'est déjà une retraite.",
+    aqwal: [
+      { auteur: "Al-Majmūʿa (par al-Mawwāq)", avis: "Avant d'entrer, on peut laisser ce que l'on avait prévu.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (par al-Mawwāq)", avis: "Dès que l'on est entré, ce que l'on avait décidé devient obligatoire.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Dans un jeûne de plusieurs jours, on ne doit que le premier. La retraite, elle, est comme un seul jour.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بِأَنْ نَوَى فِي التَّطَوُّعِ عَشْرَةَ أَيَّامٍ مَثَلًا لَزِمَهُ », celui qui a visé dix jours les doit (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Dardīr et al-Kharashī discutent d'un mot : est-ce « on doit, dès l'entrée », ou « ce que l'on visait à l'entrée » ? Al-Dardīr accepte les deux. La règle ne change pas."
+    ],
+    exemple: "« Dix jours ! » avait annoncé Gaspard à ses amis. Devant la mosquée, il pose son sac et réfléchit. Il reprend le travail dans une semaine. Il n'est pas encore entré. Alors il change son intention, à voix basse : trois jours. Puis il pousse la porte. Mieux vaut trois jours bien tenus que dix abandonnés.",
+    erreurs_frequentes: [
+      "Viser une longue durée par enthousiasme, sans regarder son agenda.",
+      "Partir au bout de deux jours, alors que l'on en avait décidé cinq en entrant."
+    ],
+    termes: [
+      { ar: "اِعْتِكَاف", translit: "iʿtikâf", def: "Retraite à la mosquée : y rester au moins un jour et une nuit, en jeûnant, pour adorer Dieu." }
+    ],
+    quiz: [
+      { q: "Tu as prévu dix jours, sans promesse, et tu n'es pas encore entré. Que peux-tu faire ?", choix: ["Rien, tu dois les dix jours", "Changer d'avis", "Expier", "Seulement en faire plus"], bonne: 1, explication: "« لَهُ أَنْ يَتْرُكَ مَا نَوَى قَبْلَ أَنْ يَدْخُلَ فِيهِ » (al-Majmūʿa, par al-Mawwāq)." },
+      { q: "Et une fois entré avec cette intention ?", choix: ["Tu dois les dix jours", "Tu dois un seul jour", "Tu ne dois rien", "Tu dois la moitié"], bonne: 0, explication: "« فَإِذَا دَخَلَ وَجَبَ الْمَنْوِيُّ » (Ibn al-Ḥājib, par al-Mawwāq)." },
+      { q: "Mise en situation : Léontine est entrée pour quatre jours. Au deuxième, elle s'ennuie et voudrait partir. Que lui dis-tu ?", choix: ["Pars, tu n'avais rien promis", "Pars, et fais un don", "Finis tes quatre jours", "Pars ce soir, après le repas"], bonne: 2, explication: "« وَمَنْوِيُّهُ حِينَ دُخُولِهِ » (Khalīl)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "459" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "Le conseil de viser une durée que l'on peut tenir est un choix de rédaction.",
+      "La maladie et les autres empêchements sont traités ailleurs dans le chapitre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 546 (Shamela 21604, page 545) ; témoins : al-Kharashī et al-ʿAdawī (91/626) ; al-Mawwāq (21611/1059) ; ʿUlaysh (21614/693)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-06",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 6,
+    titre: "Promettre de « rester près de la mosquée », c'est promettre une retraite",
+    titre_ar: "كَمُطْلَقِ الْجِوَارِ",
+    objectif: "Savoir que le mot employé ne change pas la promesse.",
+    matn: "كَمُطْلَقِ الْجِوَارِ",
+    regle_pratique: "Tu as promis de « rester à la mosquée » pendant plusieurs jours, sans parler du jour seul ou de la nuit seule : c'est une retraite, avec toutes ses règles, même si tu n'as pas dit le mot.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Les mêmes conséquences que pour une retraite."
+    },
+    explication: "Les anciens avaient deux mots. L'un est اِعْتِكَاف, que tu connais. L'autre est جِوَار (jiwâr), le fait de « rester en voisin » de la mosquée. Si tu dis « je promets de rester dix jours à la mosquée », quelle différence avec une retraite de dix jours ? Aucune, répond Sanad : on ne s'attache pas au mot, mais à ce qu'il veut dire. Tu jeûnes, tu restes jour et nuit, et ce qui fait perdre la retraite fait perdre aussi celle-ci. Une seule sortie : si tu avais prévu de ne pas jeûner, ce n'est plus une retraite. Les fiches suivantes en parlent.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "« Je fais une retraite de dix jours » et « je reste dix jours à la mosquée » : c'est la même chose. On regarde le sens, non le mot.", statut: "non_precise" },
+      { auteur: "Abū l-Ḥasan (par al-Ḥaṭṭāb)", avis: "Il doit jeûner, qu'il l'ait prévu ou qu'il n'ait rien prévu. S'il avait prévu de ne pas jeûner, il en a le droit.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "C'est comme une retraite quand il s'est imposé d'y jeûner.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَهُوَ نَذْرُ اعْتِكَافٍ بِلَفْظِ جِوَارٍ », c'est promettre une retraite avec un autre mot (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Même sans aucun des deux mots, dit Sanad, celui qui commence à rester plusieurs jours d'affilée à la mosquée pour adorer Dieu suit les règles de la retraite."
+    ],
+    divergences: [
+      "Que faire si l'on n'a pas pensé au jeûne ? Pour al-Dardīr et Abū l-Ḥasan, on doit jeûner. Al-Mawwāq comprend d'Ibn Rushd que ce n'est une retraite que si l'on s'est imposé le jeûne."
+    ],
+    exemple: "« J'ai promis de m'installer trois jours à la mosquée, raconte Edgar. Rien de compliqué, hein ? Pas une retraite. » Son oncle sourit. « Tu comptais rentrer le soir ? » « Non, y dormir. » « Alors, tu as promis une retraite. Tu n'avais juste pas le mot. »",
+    erreurs_frequentes: [
+      "Croire qu'en évitant le mot « retraite », on échappe à ses règles.",
+      "Oublier de jeûner, parce qu'on a seulement dit « rester »."
+    ],
+    termes: [
+      { ar: "جِوَار", translit: "jiwâr", def: "Rester à la mosquée, en « voisin ». Jour et nuit, c'est une retraite ; le jour seulement, c'est une bonne action plus légère, sans jeûne obligatoire." },
+      { ar: "اِعْتِكَاف", translit: "iʿtikâf", def: "Retraite à la mosquée : y rester au moins un jour et une nuit, en jeûnant, pour adorer Dieu." }
+    ],
+    quiz: [
+      { q: "Tu as promis de « rester cinq jours à la mosquée », sans rien préciser. Qu'as-tu promis ?", choix: ["Cinq visites", "Une retraite de cinq jours", "Rien de précis, donc rien", "Cinq prières"], bonne: 1, explication: "« كَمُطْلَقِ الْجِوَارِ » (Khalīl)." },
+      { q: "Qu'est-ce qui compte dans une promesse, d'après Sanad ?", choix: ["La langue employée", "Le nombre de témoins", "Le sens", "Le mot exact"], bonne: 2, explication: "« وَاللَّفْظُ لَا يُرَادُ لِعَيْنِهِ وَإِنَّمَا يُرَادُ لِمَعْنَاهُ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Bérengère a promis de rester deux jours et deux nuits à la mosquée. Doit-elle jeûner ?", choix: ["Seulement en ramadan", "Non, elle n'a pas dit « retraite »", "Un jour sur deux", "Oui"], bonne: 3, explication: "« وَيَلْزَمُ فِيهِ الصَّوْمُ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "459" },
+    alertes: [
+      "Texte de Mawāhib (569/1009) : « مُلَازَمَةَ الْمَسْجِدِ لِلْعِبَارَةِ » ; lire « لِلْعِبَادَةِ », « pour l'adoration », comme al-Kharashī (n° 1937).",
+      "Texte d'al-Kharashī (91/626) : « أَيَّامًا إلَيْهِ » ; lire « أَيَّامًا مُتَوَالِيَةً », « des jours d'affilée », comme Mawāhib (n° 1938).",
+      "Paroles de Sanad : « لَيْلًا أَوْ نَهَارًا », « la nuit ou le jour » (Mawāhib) ; « لَيْلًا وَنَهَارًا », « la nuit et le jour » (al-Kharashī). La fiche suit al-Kharashī : c'est le sens de la phrase, puisque le jour seul a une autre règle (n° 1939).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 546 (Shamela 21604, page 545) ; témoins : al-Kharashī et al-ʿAdawī (91/626) ; al-Mawwāq (21611/1059) ; ʿUlaysh (21614/693–694)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-07",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 7,
+    titre: "Mais rester seulement le jour n'oblige que si on l'a promis à voix haute",
+    titre_ar: "لَا النَّهَارِ فَقَطْ فَبِاللَّفْظِ",
+    objectif: "Savoir ce que l'on doit quand on promet de passer seulement ses journées à la mosquée.",
+    matn: "لَا النَّهَارِ فَقَطْ فَبِاللَّفْظِ",
+    regle_pratique: "Passer ses journées à la mosquée, et rentrer dormir chez soi, n'est pas une retraite. Tu ne le dois que si tu l'as promis à Dieu en le disant. L'avoir seulement prévu ne t'oblige pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Promis avec des mots : on tient sa promesse. Seulement prévu : on ne doit rien."
+    },
+    explication: "Tout le monde ne peut pas quitter sa maison jour et nuit. Alors il existe plus léger. Les gens de La Mecque le faisaient : la journée à la mosquée, la nuit chez eux. Sanad y voit une douceur de la religion : la retraite est difficile pour la plupart, et ceci est à leur portée. Cela reste une belle action. Mais comme ce n'est pas une vraie retraite, elle n'engage pas aussi vite. Souviens-toi : pour une retraite, entrer avec l'intention suffit à t'obliger. Ici, non. Il faut l'avoir promis avec des mots. Même règle pour qui promettrait seulement ses nuits.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "C'est rester à la mosquée le jour, sans la nuit. Rien de ce que la retraite interdit n'y est interdit.", statut: "non_precise" },
+      { auteur: "Mālik (la Mudawwana, par al-Mawwāq)", avis: "L'intention ne suffit pas : il faut l'avoir promis.", statut: "non_precise" },
+      { auteur: "Abū l-Ḥasan (par al-Ḥaṭṭāb)", avis: "C'est recommandé, et cela fait partie des bonnes actions volontaires.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَيْ لَا يَلْزَمُ إلَّا بِالتَّلَفُّظِ بِنَذْرِهِ », on ne le doit que si l'on a prononcé sa promesse (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Et si l'on fait un vœu dans son cœur, sans le dire ? At-Tawḍīḥ répond : cela dépend d'un autre désaccord, celui sur le serment fait dans le cœur."
+    ],
+    divergences: [
+      "Peut-on sortir voir un malade ? Al-Bājī le permet à celui qui passe ainsi ses journées (par al-Ḥaṭṭāb). Al-Dardīr précise : pas à celui qui l'a promis, car il doit ses journées à la mosquée."
+    ],
+    exemple: "Depuis qu'il ne travaille plus, Eustache a trouvé son rythme : la mosquée de l'ouverture au coucher du soleil, puis la soupe avec sa femme. Il n'a rien promis. Un mardi, sa petite-fille est malade, et il reste avec elle. « Tu ne vas pas à la mosquée ? » « Demain. Dieu sait où je suis. »",
+    erreurs_frequentes: [
+      "Croire que l'on a commis une faute en manquant une journée que l'on avait seulement prévue.",
+      "Appeler cela une retraite, et en attendre toutes les règles."
+    ],
+    termes: [
+      { ar: "جِوَار", translit: "jiwâr", def: "Rester à la mosquée, en « voisin ». Jour et nuit, c'est une retraite ; le jour seulement, c'est une bonne action plus légère, sans jeûne obligatoire." },
+      { ar: "نَذْر", translit: "nadhr", def: "Vœu par lequel on s'oblige à une œuvre." }
+    ],
+    quiz: [
+      { q: "Passer ses journées à la mosquée et dormir chez soi, est-ce une retraite ?", choix: ["Oui, en ramadan", "Non", "Oui", "Oui, si l'on jeûne la nuit"], bonne: 1, explication: "« وَذَلِكَ خَارِجٌ عَنْ سُنَّةِ الِاعْتِكَافِ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Quand le doit-on ?", choix: ["Dès que l'on y pense", "Toujours", "Dès que l'on entre", "Quand on l'a promis avec des mots"], bonne: 3, explication: "« فَبِاللَّفْظِ » (Khalīl)." },
+      { q: "Mise en situation : Sidonie avait prévu, sans rien promettre, de passer trois journées à la mosquée. Après la première, elle n'y retourne pas. Que doit-elle ?", choix: ["Rien", "Trois journées", "Deux journées", "Une expiation"], bonne: 0, explication: "« وَلَا يَلْزَمُهُ هَذَا الْجِوَارُ بِالنِّيَّةِ إلَّا أَنْ يَنْذُرَ » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "459" },
+    alertes: [
+      "Voyelle finale : « النَّهَارُ » (« ص » de Mawāhib, al-Kharashī) ou « النَّهَارِ » (al-Dardīr, al-Mawwāq, ʿUlaysh, suivis ici) (n° 1915).",
+      "« À voix haute », dans le titre, veut dire « avec des mots ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 546–547 (Shamela 21604, pages 545–546) ; témoins : al-Kharashī et al-ʿAdawī (91/626) ; al-Mawwāq (21611/1060) ; ʿUlaysh (21614/694)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-07b",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 7,
+    titre: "Et l'on n'est alors pas obligé de jeûner",
+    titre_ar: "وَلَا يَلْزَمُ فِيهِ حِينَئِذٍ صَوْمٌ",
+    objectif: "Savoir si l'on jeûne quand on a promis de passer ses journées à la mosquée.",
+    matn: "وَلَا يَلْزَمُ فِيهِ حِينَئِذٍ صَوْمٌ",
+    regle_pratique: "Si tu as promis de passer seulement tes journées à la mosquée, tu n'es pas obligé de jeûner. Les autres règles propres à la retraite ne s'appliquent pas non plus.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien : le jeûne n'est pas une condition ici."
+    },
+    explication: "La retraite est un ensemble : jour, nuit, jeûne, vie de couple mise de côté. Retire la nuit, et l'ensemble se défait. Tu peux donc déjeuner. Rentré chez toi le soir, tu retrouves ta vie de couple comme d'habitude. Mālik le dit clairement. Reste une chose, et c'est la seule : tu as promis tes journées à la mosquée. Tu ne pars donc pas te promener à onze heures. Tu sors pour ce qui est nécessaire, comme le ferait quelqu'un en retraite, puis tu reviens.",
+    aqwal: [
+      { auteur: "Mālik (al-Majmūʿa, par al-Ḥaṭṭāb)", avis: "Il peut ne pas jeûner, et avoir une vie de couple.", statut: "non_precise" },
+      { auteur: "Mālik (la Mudawwana, par al-Mawwāq)", avis: "Celui qui promet de passer ses journées à la mosquée et de rentrer le soir n'a pas à jeûner.", statut: "non_precise" },
+      { auteur: "Abū l-Faraj (al-Ḥāwī, par al-Ḥaṭṭāb)", avis: "Promettre de rester dans une mosquée oblige à jeûner, sauf si l'on prévoit de rentrer chez soi la nuit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « صَوْمٌ وَلَا غَيْرُهُ مِنْ لَوَازِمِ الِاعْتِكَافِ », ni jeûne, ni les autres obligations de la retraite (al-Dardīr).",
+    tarjih_hattab: "Celui qui promet de rester jour et nuit, mais sans jeûner, a fait une promesse valable, et il la doit s'il l'a dite avec des mots : c'est ce qui paraît clair à al-Ḥaṭṭāb.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Une promesse à Dieu : ses cinq prochains jours à la mosquée, de neuf heures au coucher du soleil. Le premier midi, Blanche hésite devant sa boîte de riz. Une habituée s'assoit à côté d'elle. « Tu dors chez toi ? Alors mange, ma fille. » Elles partagent aussi une orange.",
+    erreurs_frequentes: [
+      "Se priver de déjeuner en croyant sa promesse perdue sinon.",
+      "Sortir faire ses courses au milieu d'une journée que l'on a promise."
+    ],
+    termes: [
+      { ar: "جِوَار", translit: "jiwâr", def: "Rester à la mosquée, en « voisin ». Jour et nuit, c'est une retraite ; le jour seulement, c'est une bonne action plus légère, sans jeûne obligatoire." }
+    ],
+    quiz: [
+      { q: "Tu as promis tes journées à la mosquée, et tu rentres le soir. Dois-tu jeûner ?", choix: ["Oui, le premier jour", "Oui, tous les jours", "Non", "Oui, le vendredi"], bonne: 2, explication: "« وَلَا يَلْزَمُ فِيهِ حِينَئِذٍ صَوْمٌ » (Khalīl)." },
+      { q: "La vie de couple est-elle interdite, le soir, chez soi ?", choix: ["Non", "Oui, jusqu'au dernier jour", "Oui", "Oui, si l'on a jeûné"], bonne: 0, explication: "« لَهُ أَنْ يُفْطِرَ وَيُجَامِعَ أَهْلَهُ » (Mālik, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Gontran a promis toute sa journée de samedi à la mosquée. À onze heures, un ami lui propose une balade. Que fait-il ?", choix: ["Il y va, s'il ne jeûne pas", "Il y va, ce n'est pas une retraite", "Il y va, puis jeûne dimanche", "Il reste : il a promis sa journée"], bonne: 3, explication: "« وَلَا يَخْرُجُ لِمَا لَا يَخْرُجُ لَهُ » (al-Dardīr) : on ne sort que pour ce qui permet aussi de sortir d'une retraite." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "460" },
+    alertes: [
+      "Al-Ḥaṭṭāb explique ce segment après le suivant, sans lui donner de « ص » à part.",
+      "Texte de Mawāhib (569/1010) : « فَإِذَا نَذَرَهُ بِلَفْظِهِ وَلَزِمَهُ حِينَئِذٍ صَوْمٌ », « il doit alors jeûner » ; c'est l'inverse du texte expliqué, et des citations qui suivent. Il manque une négation : « وَلَا يَلْزَمُهُ » (n° 1940).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 547 (Shamela 21604, page 546) ; témoins : al-Kharashī et al-ʿAdawī (91/626) ; al-Mawwāq (21611/1060) ; ʿUlaysh (21614/694)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-08",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 8,
+    titre: "Doit-on finir le jour où l'on est entré ? Deux lectures",
+    titre_ar: "وَفِي يَوْمِ دُخُولِهِ تَأْوِيلَانِ",
+    objectif: "Savoir si l'on peut partir au milieu d'une journée que l'on avait prévue à la mosquée.",
+    matn: "وَفِي يَوْمِ دُخُولِهِ تَأْوِيلَانِ",
+    regle_pratique: "Tu avais prévu, sans rien promettre, de passer ta journée à la mosquée, et tu veux partir avant la fin. Les savants ont deux lectures. La plus forte : tu peux partir quand tu veux.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien, selon la lecture la plus forte."
+    },
+    explication: "Une chose est sûre : tu ne dois pas les journées suivantes. Mais celle que tu as commencée ? Ibn Yūnus la compare au jeûne. On ne jeûne pas une moitié de journée : une fois commencée, tu la finis. Abū ʿImrān répond : regarde ce que tu fais là. Tu pries, tu récites, tu te souviens de Dieu. Chaque minute a sa récompense, même si la suivante ne vient pas. Partir n'abîme rien de ce qui précède. Voilà pourquoi beaucoup préfèrent sa lecture. Une limite, pourtant : finis ce que tu as en cours. On ne coupe pas une prière en deux !",
+    aqwal: [
+      { auteur: "Ibn Yūnus et ʿAbd al-Ḥaqq (par al-Ḥaṭṭāb)", avis: "Il doit finir la journée où il est entré.", statut: "qawl" },
+      { auteur: "Abū ʿImrān (par al-Ḥaṭṭāb)", avis: "Il ne le doit pas : on peut passer une partie de la journée à la mosquée, et chaque moment est récompensé.", statut: "rajih" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Il peut sortir quand il veut, s'il n'est pas au milieu d'un acte que son départ gâcherait : c'est l'avis le plus clair.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : « وَعَدَمِ لُزُومِهِ إذْ لَا صَوْمَ فِيهِ، وَهُوَ الْأَرْجَحُ », on n'est pas obligé de finir, puisque l'on ne jeûne pas : c'est le plus fort (al-Dardīr). Al-Dasūqī : « وَالرَّاجِحُ مِنْهُمَا الْأَوَّلُ ».",
+    tarjih_hattab: "On n'est pas obligé de finir la journée : « وَهَذَا هُوَ الظَّاهِرُ », c'est ce qui paraît clair.",
+    tanbihat: [
+      "Celui qui entre en se disant « je reste tant que je reste », ou « une heure », ne doit pas la fin de la journée.",
+      "Le livre al-Madkhal conseille d'y penser en allant à la mosquée : avoir l'intention d'y « rester », le temps que l'on y sera."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb applique les deux lectures à celui qui avait prévu un seul jour, ou plusieurs. Al-Dardīr et ʿUlaysh disent que, pour un seul jour, tout le monde s'accorde : on peut partir. Al-Bannānī défend la lecture d'al-Ḥaṭṭāb."
+    ],
+    exemple: "Samedi, dix heures. Clovis s'installe à la mosquée pour la journée, Coran en main. À quinze heures, ses yeux se ferment tout seuls. Il termine sa page, marque l'endroit avec un ticket de bus, et rentre. Cinq heures, au lieu de huit. Cinq bonnes heures.",
+    erreurs_frequentes: [
+      "Ne jamais s'installer à la mosquée, de peur de devoir y rester jusqu'au soir.",
+      "Confondre avec la vraie retraite, que l'on ne peut pas quitter ainsi."
+    ],
+    termes: [
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." },
+      { ar: "جِوَار", translit: "jiwâr", def: "Rester à la mosquée, en « voisin ». Jour et nuit, c'est une retraite ; le jour seulement, c'est une bonne action plus légère, sans jeûne obligatoire." }
+    ],
+    quiz: [
+      { q: "Tu avais prévu ta journée à la mosquée, sans promesse ni retraite. Peux-tu partir à midi, selon la lecture la plus forte ?", choix: ["Oui", "Non, tu dois aussi le lendemain", "Oui, mais tu expies", "Non, tu dois finir"], bonne: 0, explication: "« وَلَهُ أَنْ يَخْرُجَ مَتَى شَاءَ مِنْ يَوْمِهِ ذَلِكَ » (Ibn Rushd, par al-Ḥaṭṭāb)." },
+      { q: "Quel est l'argument d'Abū ʿImrān ?", choix: ["Le jeûne est trop difficile", "La mosquée ferme le soir", "Chaque moment passé là a sa récompense", "Personne ne finit jamais"], bonne: 2, explication: "« وَالْجِوَارُ يَصِحُّ فِي بَعْضِ الْيَوْمِ » (Abū ʿImrān, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Apollinaire voulait passer trois journées à la mosquée, sans rien promettre. La première est finie. Doit-il les deux autres ?", choix: ["Non, sur ce point tous sont d'accord", "Une seule", "Oui", "Les savants ont deux lectures"], bonne: 0, explication: "« وَأَمَّا بَعْدَهُ فَلَا يَلْزَمُ اتِّفَاقًا » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "459-460" },
+    alertes: [
+      "« ص » de Mawāhib : « وَفِي يَوْمِ دُخُولِهِ لَهُ تَأْوِيلَانِ » ; les autres textes n'ont pas « لَهُ » (n° 1916).",
+      "Texte d'al-Kharashī (91/627) : « فِي الْجَوَازِ الْمُقَيَّدِ » ; lire « الْجِوَارِ » (n° 1941).",
+      "Al-Mawwāq (21611/1060) fait dire à Ibn Rushd : « لَا يَلْزَمُهُ إلَّا الْيَوْمَ الْأَوَّلَ », « il ne doit que le premier jour ». Deux phrases plus haut, et chez al-Ḥaṭṭāb, Ibn Rushd dit qu'il ne le doit pas non plus : la fiche suit ce second texte (n° 1942).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 547 (Shamela 21604, page 546) ; témoins : al-Kharashī et al-ʿAdawī (91/626–627) ; al-Mawwāq (21611/1059–1060) ; ʿUlaysh (21614/694)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-09",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 9,
+    titre: "On a promis de jeûner dans une ville de garde, au bord de la mer : on y va",
+    titre_ar: "وَإِتْيَانُ سَاحِلٍ لِنَاذِرِ صَوْمٍ بِهِ مُطْلَقًا",
+    objectif: "Savoir si l'on doit voyager quand on a promis de jeûner ailleurs.",
+    matn: "وَإِتْيَانُ سَاحِلٍ لِنَاذِرِ صَوْمٍ بِهِ مُطْلَقًا",
+    regle_pratique: "Autrefois, celui qui avait promis de jeûner dans une ville de garde, au bord de la mer, devait s'y rendre. Si tu promets de jeûner dans une ville ordinaire, tu n'as pas à voyager : jeûne là où tu es.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La promesse reste due."
+    },
+    explication: "Au bord de la mer, certaines villes étaient exposées : Damiette, Alexandrie, Ascalon. Des hommes y restaient pour veiller sur les habitants. On appelait cela le رِبَاط (ribât). Y aller, c'était déjà faire quelque chose pour Dieu. Jeûner là-bas n'empêche pas de monter la garde. Voilà pourquoi la promesse obligeait à faire le voyage, même en partant de La Mecque. Ce n'est donc pas la plage qui compte ! Une ville sans cette mission n'ajoute rien à ton jeûne. Un jour de jeûne à Dijon vaut un jour de jeûne à Lille : tu le fais chez toi.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Promettre de jeûner dans une ville de garde oblige à y aller, même pour un habitant de La Mecque ou de Médine.", statut: "non_precise" },
+      { auteur: "Transmission d'Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "Promettre de jeûner ailleurs que dans les trois mosquées ou une ville de garde n'oblige pas à y aller : on jeûne chez soi.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « الْمُرَادُ بِهِ مَحَلُّ الرِّبَاطِ », il s'agit d'un lieu de garde (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "À plus forte raison, celui qui promet de jeûner à La Mecque, à Médine ou à Jérusalem doit s'y rendre, comme le dit la Mudawwana."
+    ],
+    divergences: [
+      "Al-Dardīr ajoute la prière : promettre de prier dans une ville de garde oblige aussi à y aller. Al-Ḥaṭṭāb ne parle que du jeûne."
+    ],
+    exemple: "« Si mon frère guérit, je jeûnerai trois jours à Annecy. » C'est là qu'ils ont grandi. Le frère est guéri. Maïwenn habite maintenant à Lille, et le trajet coûte cher. Doit-elle repartir ? Non. Annecy est la ville de son enfance, pas une ville de garde. Elle jeûne à Lille, et appelle son frère chaque soir au moment de manger.",
+    erreurs_frequentes: [
+      "Croire que la règle vise n'importe quelle ville au bord de la mer.",
+      "Laisser tomber le jeûne promis, parce que l'on ne peut pas voyager."
+    ],
+    termes: [
+      { ar: "رِبَاط", translit: "ribât", def: "Garde d'une frontière exposée, dans les armées d'autrefois." },
+      { ar: "نَاذِر", translit: "nâdhir", def: "Celui qui a fait un vœu." }
+    ],
+    quiz: [
+      { q: "Pourquoi devait-on se rendre dans ces villes de la côte ?", choix: ["L'air y était meilleur", "On y montait la garde", "Le jeûne y était plus facile", "Il y avait une grande mosquée"], bonne: 1, explication: "« يُرِيدُ إنْ كَانَ ذَلِكَ السَّاحِلُ مَحَلَّ رِبَاطٍ » (al-Ḥaṭṭāb)." },
+      { q: "Tu as promis de jeûner deux jours dans une ville ordinaire. Où les jeûnes-tu ?", choix: ["Dans cette ville, obligatoirement", "À La Mecque", "Là où tu es", "Nulle part"], bonne: 2, explication: "« لَمْ يَلْزَمْهُ الْإِتْيَانُ إلَيْهِ وَيَصُومُ بِمَوْضِعِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Titouan a promis de jeûner un jour à Médine. La règle de la ville ordinaire s'applique-t-elle ?", choix: ["Oui, s'il jeûne deux jours", "Non, il doit s'y rendre", "Il ne doit rien", "Oui, il jeûne chez lui"], bonne: 1, explication: "« لَزِمَهُ الْإِتْيَانُ إلَيْهِ مِنْ بَابِ أَحْرَى » (al-Ḥaṭṭāb) : c'est vrai à plus forte raison des trois villes." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "460-461" },
+    alertes: [
+      "Fin du segment : « لِنَذْرِ » (« ص » de Mawāhib, al-Mawwāq) ou « لِنَاذِرِ » (al-Dardīr et les autres, suivis ici). Même sens (n° 1917).",
+      "Les textes parlent des villes de garde de leur époque. Ils ne disent pas si un lieu d'aujourd'hui a ce statut ; la fiche ne le décide pas. Ils ne parlent pas non plus de celui qui n'a pas les moyens de voyager.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 547 (Shamela 21604, page 546) ; témoins : al-Kharashī et al-ʿAdawī (91/627) ; al-Mawwāq (21611/1059, 1061) ; ʿUlaysh (21614/694)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-09b",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 9,
+    titre: "Pour une retraite promise ailleurs, on ne voyage que vers les trois grandes mosquées",
+    titre_ar: "وَالْمَسَاجِدِ الثَّلَاثَةِ فَقَطْ لِنَاذِرِ عُكُوفٍ بِهَا وَإِلَّا فَبِمَوْضِعِهِ",
+    objectif: "Savoir si l'on doit voyager quand on a promis une retraite dans une autre mosquée.",
+    matn: "وَالْمَسَاجِدِ الثَّلَاثَةِ فَقَطْ لِنَاذِرِ عُكُوفٍ بِهَا وَإِلَّا فَبِمَوْضِعِهِ",
+    regle_pratique: "Tu as promis une retraite à La Mecque, à Médine ou à Jérusalem : tu dois t'y rendre. Pour toute autre mosquée éloignée, tu fais ta retraite là où tu es.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La retraite promise reste due."
+    },
+    explication: "Trois mosquées ne ressemblent à aucune autre : celle de La Mecque, celle du Prophète à Médine, et celle de Jérusalem. Promettre d'y faire une retraite, c'est promettre d'y aller. Toutes les autres se valent sur ce point, même les plus célèbres. Al-Dardīr cite al-Azhar, au Caire. Et la ville de garde de la fiche précédente ? Pour une retraite, on n'y va pas. Le garde doit pouvoir courir, veiller, sortir ; celui qui est en retraite ne le peut pas. Autant la faire chez soi. Et si l'autre mosquée est toute proche ? Là, les savants ont deux avis.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Celui qui promet une retraite dans la mosquée de Fousṭāṭ la fait là où il est. On ne voyage que pour La Mecque, Médine et Jérusalem.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Pour une ville de garde, il fait sa retraite chez lui : une retraite empêcherait de monter la garde.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « الْمَسَاجِدِ الثَّلَاثَةِ فَقَطْ », ces trois mosquées seulement ; et « فَبِمَوْضِعِهِ إنْ بَعُدَ وَإِلَّا فَقَوْلَانِ », pour une autre, là où l'on est si elle est loin, sinon deux avis (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Celui qui habite Médine et promet une retraite à Jérusalem doit-il quitter un lieu meilleur pour un autre ? Khalīl ne fait pas d'exception. Al-Dasūqī rapporte deux avis ; le plus fort est qu'il n'y va pas."
+    ],
+    exemple: "Omar étudiait au Caire quand il a promis cinq jours de retraite à al-Azhar. Dix ans après, il vit à Bruxelles. La promesse l'a suivi dans ses déménagements, comme un carton jamais ouvert. Un soir, il pose la question. « Fais-la ici », lui répond-on. Le jeudi suivant, il entre dans la mosquée de son quartier.",
+    erreurs_frequentes: [
+      "Attendre des années un voyage que la promesse n'exigeait pas.",
+      "Faire chez soi une retraite promise à La Mecque, alors que l'on pourrait s'y rendre."
+    ],
+    termes: [
+      { ar: "الْمَسَاجِدُ الثَّلَاثَةُ", translit: "al-masâjidou th-thalâtha", def: "Les trois mosquées de mérite : la mosquée sacrée de La Mecque, la mosquée du Prophète à Médine et la mosquée de Jérusalem." },
+      { ar: "نَاذِر", translit: "nâdhir", def: "Celui qui a fait un vœu." }
+    ],
+    quiz: [
+      { q: "Tu as promis une retraite dans une célèbre mosquée d'Istanbul, et tu vis à Paris. Que fais-tu ?", choix: ["Tu pars à Istanbul", "Tu pars à La Mecque", "Tu ne dois rien", "Une retraite dans une mosquée près de chez toi"], bonne: 3, explication: "« وَإِلَّا فَبِمَوْضِعِهِ » (Khalīl)." },
+      { q: "Pourquoi ne va-t-on pas dans une ville de garde pour une retraite ?", choix: ["La retraite empêche de monter la garde", "La mer est dangereuse", "Il n'y a pas de mosquée", "C'est réservé aux soldats"], bonne: 0, explication: "« وَالِاعْتِكَافُ يَمْنَعُ ذَلِكَ » (al-Dasūqī)." },
+      { q: "Mise en situation : Ségolène a promis une retraite dans la mosquée du Prophète, à Médine. Peut-elle la faire dans son quartier ?", choix: ["Oui, si elle double les jours", "Oui, si c'est une grande mosquée", "Oui, toutes les mosquées se valent", "Non, elle doit s'y rendre"], bonne: 3, explication: "« لَزِمَهُ أَنْ يَأْتِيَهُ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "460-461" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib, mais al-Ḥaṭṭāb en donne la règle sous la fiche précédente.",
+      "Texte d'al-Mawwāq (21611/1060) : « مِنْ الْحِرْصِ وَالْجِهَادِ » ; lire « الْحَرَسِ », « la garde », comme al-Dasūqī (n° 1943).",
+      "Texte de ʿUlaysh (21614/695) : « أَوْ صَوْمٍ أَوْ كَفَّارَةٍ » ; lire « أَوْ صَلَاةٍ », « ou une prière », comme al-Dardīr et comme sa propre conclusion (n° 1944).",
+      "Les textes lus ici ne parlent pas de celui qui ne peut pas faire le voyage (argent, santé, danger, autorisation). Pour un cas réel, on demande conseil.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 547 (Shamela 21604, page 546) ; témoins : al-Kharashī et al-ʿAdawī (91/627–628) ; al-Mawwāq (21611/1059–1061) ; ʿUlaysh (21614/695)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-syn",
+    type: "synthese",
+    kitab: "saw", bab: "02", fasl: "02",
+    titre: "L'accord des proches, le vœu et la durée de la retraite",
+    quiz: [
+      { q: "Un mari a donné son accord, et sa femme a promis une retraite à des dates précises. Peut-il revenir dessus ?", choix: ["Oui, s'il change d'avis", "Non", "Oui, une seule fois", "Oui, avant le début"], bonne: 1, explication: "Voir la fiche 01." },
+      { q: "La retraite est volontaire. À partir de quand le mari qui a dit oui ne peut-il plus l'arrêter ?", choix: ["Dès qu'il a dit oui", "Jamais", "Dès qu'elle a commencé", "Après un jour"], bonne: 2, explication: "Voir la fiche 01b." },
+      { q: "Mise en situation : une femme apprend son divorce au milieu de sa retraite. Que fait-elle ?", choix: ["Elle la finit, puis rentre", "Elle reste jusqu'à la fin du délai", "Elle la recommence", "Elle rentre aussitôt"], bonne: 0, explication: "Voir la fiche 02." },
+      { q: "Tu as promis « une nuit » de retraite. Que dois-tu ?", choix: ["Trois nuits", "La nuit seule", "Rien", "La nuit et le jour"], bonne: 3, explication: "Voir la fiche 04." },
+      { q: "Tu as promis « une semaine » de retraite, sans rien préciser. Comment la fais-tu ?", choix: ["Sept jours séparés", "Un jour par mois", "Sept jours d'affilée", "Les week-ends"], bonne: 2, explication: "Voir la fiche 05b." },
+      { q: "Mise en situation : Hippolyte entre à la mosquée, décidé à faire six jours de retraite. Il n'a rien promis. Que doit-il ?", choix: ["Les six jours", "Un jour", "Rien", "Trois jours"], bonne: 0, explication: "Voir la fiche 05c." },
+      { q: "Tu as promis de rester quatre jours et quatre nuits à la mosquée, sans dire « retraite ». Qu'est-ce que c'est ?", choix: ["Un jeûne sans retraite", "Une promesse sans valeur", "Une retraite", "Une simple visite"], bonne: 2, explication: "Voir la fiche 06." },
+      { q: "Laquelle de ces promesses n'oblige pas à jeûner ?", choix: ["Trois jours de retraite", "Une nuit de retraite", "Un jour de retraite", "Passer ses journées à la mosquée et dormir chez soi"], bonne: 3, explication: "Voir la fiche 07b." },
+      { q: "Sans promesse ni retraite, tu avais prévu ta journée à la mosquée. À midi, tu es fatigué. Que dit la lecture la plus forte ?", choix: ["Tu dois revenir demain", "Tu peux partir", "Tu dois jeûner", "Tu dois finir la journée"], bonne: 1, explication: "Voir la fiche 08." },
+      { q: "Pour laquelle de ces mosquées dois-tu voyager, si tu y as promis une retraite ?", choix: ["Celle de Cordoue", "Celle de Kairouan", "Al-Azhar, au Caire", "Celle du Prophète, à Médine"], bonne: 3, explication: "Voir la fiche 09b." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-344 */
 ]);
