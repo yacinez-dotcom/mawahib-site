@@ -1,10 +1,12 @@
-/* Données — Kitāb al-Ṣiyām, bāb 02 (saw-02) : « بَابٌ الِاعْتِكَافُ نَافِلَةٌ » (la retraite à la mosquée) — partie 2 — v1.0
+/* Données — Kitāb al-Ṣiyām, bāb 02 (saw-02) : « بَابٌ الِاعْتِكَافُ نَافِلَةٌ » (la retraite à la mosquée) — partie 2 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Ce fichier : saw-02-03 (ce qui est déconseillé, et ce qui est permis pendant la retraite).
    v1.0 : unité 345 — saw-02-03-01 à -05b (Mawāhib, t. 2, p. 461–462 ; al-Dardīr / al-Dasūqī, t. 1, p. 547–548)
           (2026-12-27) ; n° 1945 à 1948 ; témoins : al-Kharashī et al-ʿAdawī (91/628–629), al-Mawwāq (21611/1061–1063),
-          ʿUlaysh (21614/695–697). */
+          ʿUlaysh (21614/695–697).
+   v1.1 : unité 346 — saw-02-03-06 à -11, et la synthèse saw-02-03-syn (Mawāhib, t. 2, p. 462–463 ; al-Dardīr /
+          al-Dasūqī, t. 1, p. 548–550) (2026-12-27) ; n° 1949 à 1953. Fin de la partie saw-02-03. */
 App.data.ajouterFiches([
   /* Unité 345 — saw-02-03-01 à -05b : ce qui est déconseillé pendant la retraite */
   {
@@ -386,6 +388,403 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 548 (Shamela 21604, page 547) ; témoins : al-Kharashī et al-ʿAdawī (91/629) ; al-Mawwāq (21611/1063) ; ʿUlaysh (21614/697)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-345 */
+  /* Unité 346 — saw-02-03-06 à -11 et synthèse : ce qui est permis pendant la retraite */
+  {
+    id: "saw-02-03-06",
+    kitab: "saw", bab: "02", fasl: "03", ordre: 6,
+    titre: "Peut-on être l'imam de la mosquée pendant sa retraite ?",
+    titre_ar: "وَتَرَتُّبُهُ لِلْإِمَامَةِ",
+    objectif: "Savoir si l'on peut diriger la prière pendant sa retraite.",
+    matn: "وَتَرَتُّبُهُ لِلْإِمَامَةِ",
+    regle_pratique: "Oui, tu peux être l'imam de la mosquée où tu fais ta retraite. C'est même recommandé, selon l'avis retenu.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Rien : on peut aussi prier derrière un autre."
+    },
+    explication: "Khalīl range ceci parmi les choses déconseillées. C'est l'un des moments où ses commentateurs le reprennent. D'où vient son avis ? De Saḥnūn, qui en avait deux. Khalīl a retenu le plus sévère. Les autres savants répondent par un exemple qui ferme la discussion : le Prophète lui-même. Il était en retraite dans sa mosquée, il se levait de sa place, et il dirigeait la prière. Marcher vers l'imam, pour lancer la prière, éloigne un peu de sa retraite. Diriger la prière, non : c'est de la prière, et la retraite est faite pour cela.",
+    aqwal: [
+      { auteur: "Avis répandu (Ibn Nājī, par al-Ḥaṭṭāb)", avis: "Être imam pendant sa retraite est permis.", statut: "mashhur" },
+      { auteur: "Saḥnūn (par al-Ḥaṭṭāb)", avis: "Il a deux avis : c'est déconseillé, ou c'est permis.", statut: "qawl" },
+      { auteur: "Mālik (Muṭarrif, par al-Mawwāq)", avis: "« Il n'y a pas de mal à cela, et personne ne l'a critiqué. »", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (par al-Mawwāq)", avis: "Le Prophète allait de sa place de retraite à sa place d'imam, et cela ne gâchait pas sa retraite.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, contre la phrase de Khalīl : « الْمُعْتَمَدُ الْجَوَازُ بَلْ الِاسْتِحْبَابُ », l'avis retenu est que c'est permis, et même recommandé (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb signale que la Risāla et al-Lakhmī ne citent que l'avis qui permet."
+    ],
+    divergences: [
+      "Khalīl : déconseillé. Al-Dardīr, al-Kharashī et ʿUlaysh : permis, et même recommandé."
+    ],
+    exemple: "L'imam a perdu sa voix. Dans la rangée, on se regarde. « Et Barthélemy ? Il est là depuis trois jours, il connaît bien le Coran. » Barthélemy hésite : a-t-il le droit de quitter son coin ? Un ancien le rassure. Il s'avance, dirige la prière, puis retourne s'asseoir près de son sac.",
+    erreurs_frequentes: [
+      "S'arrêter à la phrase de Khalīl, sans lire ses commentateurs.",
+      "Refuser de diriger la prière, de peur de perdre sa retraite."
+    ],
+    termes: [
+      { ar: "إِمَام", translit: "imâm", def: "Celui qui dirige la prière et que les autres suivent." }
+    ],
+    quiz: [
+      { q: "Peut-on être imam pendant sa retraite, selon l'avis retenu ?", choix: ["Oui, c'est même recommandé", "Seulement le vendredi", "Non, c'est interdit", "Oui, mais c'est déconseillé"], bonne: 0, explication: "« الْمُعْتَمَدُ الْجَوَازُ بَلْ الِاسْتِحْبَابُ » (al-Dardīr)." },
+      { q: "Quel exemple cite ʿIyāḍ ?", choix: ["Celui d'un voyageur", "Celui d'un juge", "Celui de Saḥnūn", "Celui du Prophète"], bonne: 3, explication: "« غَيْرُ قَادِحٍ فِي الِاعْتِكَافِ » (ʿIyāḍ, par al-Mawwāq) : cela ne gâchait pas sa retraite." },
+      { q: "Mise en situation : Valère lit dans le livre de Khalīl que c'est déconseillé. Que doit-il encore faire ?", choix: ["Recommencer sa retraite", "Lire ce que disent les commentateurs", "Quitter la mosquée", "Rien, Khalīl suffit"], bonne: 1, explication: "« إنَّهُ الْمَشْهُورُ » (Ibn Nājī, par al-Ḥaṭṭāb) : l'avis répandu est que c'est permis." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "462" },
+    alertes: [
+      "« ص » de Mawāhib : « وَتَرَتُّبِهِ » ; les autres : « وَتَرَتُّبُهُ ». Al-Dardīr ajoute « أَنَّهُ ». Des copies ont « لِلْإِقَامَةِ », « pour lancer la prière » : cela, Mālik le déconseille bien (saw-02-03-05b) (n° 1921).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 548 (Shamela 21604, page 547) ; témoins : al-Kharashī et al-ʿAdawī (91/629) ; al-Mawwāq (21611/1063) ; ʿUlaysh (21614/697–698)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-03-07",
+    kitab: "saw", bab: "02", fasl: "03", ordre: 7,
+    titre: "Il est déconseillé au juge de l'en faire sortir, sauf s'il se cache pour ne pas payer",
+    titre_ar: "وَإِخْرَاجُهُ لِحُكُومَةٍ إنْ لَمْ يَلُدَّ بِهِ",
+    objectif: "Savoir ce qui se passe si un juge a besoin d'une personne en retraite.",
+    matn: "وَإِخْرَاجُهُ لِحُكُومَةٍ إنْ لَمْ يَلُدَّ بِهِ",
+    regle_pratique: "Un juge évite de faire sortir quelqu'un de sa retraite pour une affaire : il attend la fin. Mais si cette personne s'est réfugiée à la mosquée pour ne pas payer ce qu'elle doit, il la fait sortir.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Sorti de force : la retraite n'est pas perdue, sauf si l'on fuyait. Sorti de soi-même : elle est perdue."
+    },
+    explication: "Cette fois, la règle s'adresse au juge. On te réclame quelque chose, et tu es en retraite pour deux jours encore. L'affaire peut bien attendre deux jours ! Mais imagine que ta retraite dure un mois. Celui que tu dois payer, lui, a son loyer. Son droit passe avant ton calme. Et il y a pire : celui qui entre à la mosquée justement pour qu'on le laisse tranquille. Un tapis et un Coran, pour cacher une dette. Là, plus aucun égard : le juge le fait sortir, et sa retraite est perdue. La mosquée n'est pas une cachette.",
+    aqwal: [
+      { auteur: "Mālik, transmis par Ibn Nāfiʿ (par al-Ḥaṭṭāb)", avis: "Celui que le juge fait sortir malgré lui : « j'aime mieux qu'il recommence », mais s'il reprend là où il en était, cela suffit.", statut: "non_precise" },
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "Celui qui sort pour réclamer un droit, ou qu'on fait sortir pour ce qu'il doit, perd sa retraite.", statut: "non_precise" },
+      { auteur: "Al-Qalshānī (par al-Dasūqī)", avis: "S'il fuyait ce qu'il doit, sa retraite est perdue : tous sont d'accord.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est déconseillé au juge, « مَا لَمْ تَطُلْ مُدَّةُ الِاعْتِكَافِ بِحَيْثُ تَضُرُّ بِرَبِّ الْحَقِّ », tant que la retraite n'est pas si longue qu'elle nuise à celui qui réclame son droit (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Pour celui qui fuit, al-Kharashī et al-Dasūqī le font sortir même s'il reste peu de temps. ʿUlaysh dit qu'on attend, s'il ne reste presque rien et que l'on ne craint pas qu'il s'échappe."
+    ],
+    exemple: "Autrefois, au Caire, un marchand de tissu s'installe à la mosquée le jour où il doit rembourser trois associés. « Je suis en retraite, dit-il. Pour quarante jours. » Le juge écoute, sourit, et envoie deux hommes. Le marchand paie. Son tapis, dit-on, n'avait même pas été déroulé.",
+    erreurs_frequentes: [
+      "Se servir d'une retraite pour repousser un paiement.",
+      "Commencer une retraite sans avoir réglé, ou au moins annoncé, ce que l'on doit."
+    ],
+    termes: [
+      { ar: "دَيْن", translit: "dayn", def: "Dette : ce que l'on doit à quelqu'un." }
+    ],
+    quiz: [
+      { q: "Le juge peut-il faire sortir celui qui se cache à la mosquée pour ne pas payer ?", choix: ["Non, la mosquée le protège", "Seulement en ramadan", "Seulement après un mois", "Oui"], bonne: 3, explication: "« إنَّمَا اعْتَكَفَ فِرَارًا مِنْ إعْطَاءِ الْحَقِّ » (al-Kharashī) : dans ce cas, il le fait sortir." },
+      { q: "Et quelqu'un de bonne foi, dont la retraite finit demain ?", choix: ["Le juge attend de préférence", "Le juge le fait sortir de force", "L'affaire est annulée", "Le juge le punit"], bonne: 0, explication: "« يُكْرَهُ لِلْقَاضِي أَنْ يُخْرِجَهُ » (al-Dardīr)." },
+      { q: "Mise en situation : Archibald est en retraite. Il sort de lui-même pour réclamer de l'argent qu'on lui doit. Que devient sa retraite ?", choix: ["Elle compte double", "Elle continue", "Elle est perdue", "Elle est mise en pause"], bonne: 2, explication: "« إنْ خَرَجَ طَائِعًا لِطَلَبِ حَقٍّ لَهُ » (al-Dasūqī) : il a choisi de sortir." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "462" },
+    alertes: [
+      "« يَلُدَّ » (« ص » de Mawāhib, al-Dardīr) ; « يَلُذْ » (al-Mawwāq) ; « يَلَدَّ » (ʿUlaysh). Le sens est le même : se dérober à ce que l'on doit (n° 1922).",
+      "Texte d'al-ʿAdawī (91/629) : « قَاضٍ لَحِقَ » ; lire « قَاضٍ لِحَقٍّ », « un juge, pour un droit » (n° 1949).",
+      "Les textes parlent d'un juge d'autrefois. Pour une convocation officielle, voir l'alerte de saw-02-01-08b.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 549 (Shamela 21604, page 548) ; témoins : al-Kharashī et al-ʿAdawī (91/629) ; al-Mawwāq (21611/1063) ; ʿUlaysh (21614/698)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-03-08",
+    kitab: "saw", bab: "02", fasl: "03", ordre: 8,
+    titre: "On peut faire réciter le Coran à quelqu'un, ou l'écouter",
+    titre_ar: "وَجَازَ إقْرَاءُ قُرْآنٍ",
+    objectif: "Savoir si l'on peut réciter le Coran avec quelqu'un pendant sa retraite.",
+    matn: "وَجَازَ إقْرَاءُ قُرْآنٍ",
+    regle_pratique: "Tu peux réciter le Coran à quelqu'un, ou l'écouter réciter. Si cela devient une longue leçon, c'est déconseillé.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien."
+    },
+    explication: "Deux personnes, un seul Coran. L'une récite, l'autre écoute, puis on échange. C'est encore du souvenir de Dieu : la retraite ne perd rien. Mais où finit la récitation, et où commence le cours ? Certains, comme l'auteur d'al-Jallāb, permettaient même d'enseigner. D'autres, comme Sanad, le déconseillaient. Al-Bannānī met tout le monde d'accord. Réciter à quelqu'un, même longtemps : oui. Corriger un peu, au passage : oui. Donner des leçons toute la journée : non. Tu reconnais la règle de l'étude, vue plus haut.",
+    aqwal: [
+      { auteur: "Al-Jallāb (par al-Ḥaṭṭāb)", avis: "On peut réciter, ou faire réciter le Coran à un autre, sans bouger de sa place.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Faire réciter et enseigner ne font pas partie de la retraite : l'école le déconseille.", statut: "non_precise" },
+      { auteur: "Al-Shārmasāḥī (par al-Dasūqī)", avis: "C'est permis, même si c'est beaucoup. Mais celui qui le fait pour enseigner s'en tient à peu.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لَا عَلَى وَجْهِ التَّعْلِيمِ وَالتَّعَلُّمِ وَإِلَّا كُرِهَ », permis, mais pas pour enseigner ou apprendre, sinon c'est déconseillé (al-Dardīr).",
+    tarjih_hattab: "Khalīl parle de réciter le Coran à un autre, ou de l'écouter réciter.",
+    tanbihat: [
+      "Un commentateur limitait la phrase d'al-Jallāb à celui qui n'enseigne pas. Al-Ḥaṭṭāb ne trouve pas cette limite évidente : pour l'auteur d'aṭ-Ṭirāz, al-Jallāb s'écarte simplement de l'école."
+    ],
+    divergences: [
+      "Al-Dasūqī rapporte qu'al-Jallāb a été suivi par plusieurs grands auteurs, et propose avec al-Bannānī de concilier les deux avis par la quantité."
+    ],
+    exemple: "Deux tapis côte à côte. Ariane récite, Yolande suit du doigt. « Tu as sauté un mot », glisse Yolande. Ariane reprend le verset. Une demi-page plus loin, elles échangent. Personne n'est le professeur de personne. Dehors, on entend passer le tramway.",
+    erreurs_frequentes: [
+      "Monter une école du Coran pendant sa retraite.",
+      "Refuser d'aider son voisin à lire un mot."
+    ],
+    termes: [
+      { ar: "ذِكْر", translit: "dhikr", def: "Invocation, évocation d'Allah (formules de glorification, de louange…)." }
+    ],
+    quiz: [
+      { q: "Peux-tu écouter quelqu'un réciter le Coran pendant ta retraite ?", choix: ["Seulement la nuit", "Seulement un imam", "Non", "Oui"], bonne: 3, explication: "« أَوْ سَمَاعُهُ مِنْ الْغَيْرِ » (al-Dardīr)." },
+      { q: "À partir de quand est-ce déconseillé ?", choix: ["Quand on est deux", "Dès le premier verset", "Quand cela devient une longue leçon", "Quand on lit sans livre"], bonne: 2, explication: "« إلَّا أَنْ يَكُونَ قَاصِدًا لِلتَّعْلِيمِ فَيَمْتَنِعُ كَثِيرُهُ » (al-Shārmasāḥī, par al-Dasūqī)." },
+      { q: "Mise en situation : Joachim, en retraite, propose un cours de lecture du Coran, de dix heures à dix-huit heures, chaque jour. Que dit la règle ?", choix: ["C'est le meilleur usage de sa retraite", "C'est déconseillé", "Sa retraite est perdue", "C'est obligatoire"], bonne: 1, explication: "« وَإِلَّا كُرِهَ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "462" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 549 (Shamela 21604, page 548) ; témoins : al-Kharashī et al-ʿAdawī (91/629) ; al-Mawwāq (21611/1063) ; ʿUlaysh (21614/698–699)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-03-08b",
+    kitab: "saw", bab: "02", fasl: "03", ordre: 8,
+    titre: "Et prendre des nouvelles de son voisin, sans se déplacer",
+    titre_ar: "وَسَلَامُهُ عَلَى مَنْ بِقُرْبِهِ",
+    objectif: "Savoir si l'on peut parler à son voisin pendant sa retraite.",
+    matn: "وَسَلَامُهُ عَلَى مَنْ بِقُرْبِهِ",
+    regle_pratique: "Tu peux demander à la personne assise près de toi comment elle va, sans te lever et sans que cela dure. Dire « salâm » ne pose jamais de problème.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien. Si l'on se lève pour cela, ou si cela dure, c'est déconseillé."
+    },
+    explication: "La retraite n'est pas un vœu de silence. Quelqu'un s'assoit à côté de toi : « Bonjour, ça va ? Et les enfants ? » C'est de la simple politesse. Khalīl appelle cela « saluer ». Le mot « salâm », lui, fait partie du souvenir de Dieu : tu peux le dire à qui tu veux. Ce que l'on surveille, c'est la suite. Une question, une réponse, un sourire, et chacun retourne à sa prière. Si tu traverses la salle pour aller discuter, c'est déconseillé. Et si tu sors de la mosquée pour cela, ta retraite est perdue.",
+    aqwal: [
+      { auteur: "Ibn Nāfiʿ (par al-Mawwāq)", avis: "Si un malade prie à côté de lui, il lui demande comment il va et le salue. Il ne se lève pour personne.", statut: "non_precise" },
+      { auteur: "Al-Dasūqī", avis: "C'est permis si la question est légère, sans longueur.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « كَيْفَ حَالُك وَكَيْفَ أَصْبَحْت », « comment vas-tu, comment te sens-tu ce matin ? », sans bouger de sa place (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "« Bien dormi ? » chuchote Wendeline à sa voisine de tapis. « Pas trop, j'ai mal au dos. » Wendeline lui tend son coussin. Elles échangent encore trois mots, puis le silence revient, doux comme un drap. À midi, c'est la voisine qui demande : « Et toi, ça va ? »",
+    erreurs_frequentes: [
+      "Croire que l'on doit se taire pendant toute sa retraite.",
+      "Passer ses soirées à bavarder d'un tapis à l'autre."
+    ],
+    termes: [
+      { ar: "مُعْتَكِف", translit: "mouʿtakif", def: "Celui qui fait la retraite pieuse (iʿtikâf) à la mosquée." }
+    ],
+    quiz: [
+      { q: "Peux-tu demander des nouvelles à ton voisin de tapis ?", choix: ["Oui, brièvement", "Seulement s'il est malade", "Seulement par écrit", "Non, il faut se taire"], bonne: 0, explication: "« سُؤَالُهُ عَنْ حَالِهِ » (al-Dardīr)." },
+      { q: "Et traverser la mosquée pour aller discuter ?", choix: ["La retraite est perdue", "C'est obligatoire", "C'est déconseillé", "C'est recommandé"], bonne: 2, explication: "« مِنْ غَيْرِ انْتِقَالٍ لَهُ عَنْ مَجْلِسِهِ وَإِلَّا كُرِهَ » (al-Dardīr)." },
+      { q: "Mise en situation : Onésime voit passer un ami dans la rue. Il sort de la mosquée pour bavarder avec lui. Que devient sa retraite ?", choix: ["Elle est perdue", "Elle continue", "Elle est prolongée d'une heure", "C'est seulement déconseillé"], bonne: 0, explication: "« انْتِقَالٌ لِخَارِجِ الْمَسْجِدِ بَطَلَ اعْتِكَافُهُ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "462" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 549 (Shamela 21604, page 548) ; témoins : al-Kharashī (91/629) ; al-Mawwāq (21611/1063) ; ʿUlaysh (21614/699)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-03-09",
+    kitab: "saw", bab: "02", fasl: "03", ordre: 9,
+    titre: "Et se parfumer",
+    titre_ar: "وَتَطَيُّبُهُ",
+    objectif: "Savoir si l'on peut se parfumer pendant sa retraite.",
+    matn: "وَتَطَيُّبُهُ",
+    regle_pratique: "Pendant ta retraite, tu peux te parfumer, de jour comme de nuit, avec le parfum que tu veux.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien."
+    },
+    explication: "Attends : celui qui jeûne chez lui, on lui déconseille de se parfumer en journée. Et celui qui est en retraite, qui jeûne aussi, en a le droit ? Oui, et l'explication est simple. On craint que le parfum réveille le désir. À la maison, rien n'arrête la suite. À la mosquée, le lieu te garde, et tu dors loin de ton mari ou de ta femme. La raison de la prudence tombe, la prudence aussi. Pense quand même à tes voisins de tapis : un nuage de parfum, dans une salle fermée, tout le monde n'aime pas.",
+    aqwal: [
+      { auteur: "Avis répandu (par al-Dasūqī)", avis: "C'est permis, de nuit comme de jour, à l'homme et à la femme.", statut: "mashhur" },
+      { auteur: "Ḥamdīs (par al-Dasūqī)", avis: "C'est déconseillé à l'homme et à la femme.", statut: "qawl" },
+      { auteur: "Ibn Ḥanbal (aṭ-Ṭirāz, par al-Ḥaṭṭāb)", avis: "Dans son école, il vaut mieux ne pas se parfumer, ni porter de beaux vêtements.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بِأَنْوَاعِ الطِّيبِ، وَإِنْ كُرِهَ لِصَائِمٍ غَيْرِهِ مُعْتَكِفٍ », tous les parfums, même si c'est déconseillé à celui qui jeûne sans être en retraite (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb s'interroge : un livre, ash-Shāmil, dit que celui qui jeûne ne sent pas de plantes parfumées. Or la personne en retraite jeûne toujours."
+    ],
+    divergences: [
+      "Pour une femme, al-Fākihānī (par al-ʿAdawī) signale un désaccord : Mālik, selon Ibn Wahb, ne le lui permettait pas ; al-Majmūʿa le permet."
+    ],
+    exemple: "Trois gouttes d'eau de rose, derrière l'oreille : c'est le petit plaisir de Rosemonde, chaque vendredi depuis quarante ans. En retraite, elle avait laissé le flacon à la maison, dans le doute. Sa fille le lui apporte, avec un mot : « J'ai demandé. Tu as le droit. »",
+    erreurs_frequentes: [
+      "Croire que la retraite interdit tout ce qui est agréable.",
+      "Aspirer de la fumée d'encens en journée : la fumée qui arrive à la gorge casse le jeûne."
+    ],
+    termes: [
+      { ar: "مُعْتَكِف", translit: "mouʿtakif", def: "Celui qui fait la retraite pieuse (iʿtikâf) à la mosquée." }
+    ],
+    quiz: [
+      { q: "Peut-on se parfumer pendant sa retraite, en journée ?", choix: ["Non", "Seulement le vendredi", "Seulement après le coucher du soleil", "Oui"], bonne: 3, explication: "« وَلَا بَأْسَ أَنْ يَتَطَيَّبَ الْمُعْتَكِفُ » (la Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi est-ce plus souple que pour celui qui jeûne chez lui ?", choix: ["Le parfum purifie la mosquée", "Il est seul dans la salle", "La mosquée le protège de la suite", "Il ne jeûne pas"], bonne: 2, explication: "« لِأَنَّ هَذَا مَعَهُ مَانِعٌ يَمْنَعُهُ » (al-Dardīr)." },
+      { q: "Mise en situation : Aldric, en retraite, brûle de l'encens en plein jour et en respire la fumée jusqu'à la gorge. Que penser ?", choix: ["C'est permis à midi seulement", "Son jeûne est en danger, à cause de la fumée", "Sa retraite devient meilleure", "Tout va bien, le parfum est permis"], bonne: 1, explication: "« وَالْمُعْتَكِفَ لَا يَكُونُ إلَّا صَائِمًا » (al-Ḥaṭṭāb) : il jeûne. Pour la fumée, voir saw-01-03-19." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "462" },
+    alertes: [
+      "Le conseil de penser à ses voisins est un choix de rédaction.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 549 (Shamela 21604, page 548) ; témoins : al-Kharashī et al-ʿAdawī (91/629–630) ; al-Mawwāq (21611/1063–1064) ; ʿUlaysh (21614/699)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-03-09b",
+    kitab: "saw", bab: "02", fasl: "03", ordre: 9,
+    titre: "Et se marier, ou marier quelqu'un, sans quitter sa place",
+    titre_ar: "وَأَنْ يَنْكِحَ وَيُنْكِحَ بِمَجْلِسِهِ",
+    objectif: "Savoir si l'on peut se marier pendant sa retraite.",
+    matn: "وَأَنْ يَنْكِحَ وَيُنْكِحَ بِمَجْلِسِهِ",
+    regle_pratique: "Tu peux conclure un mariage pendant ta retraite, le tien ou celui d'une personne que tu as la charge de marier, à condition de rester à ta place et que cela ne dure pas.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien. Si l'on se déplace dans la mosquée, ou si cela dure, c'est déconseillé. Si l'on sort, la retraite est perdue."
+    },
+    explication: "Un mariage, à la mosquée, en pleine retraite ? Oui, si l'on parle bien du contrat : quelques mots, un accord, et c'est fait. La nuit de noces, elle, attendra la fin ! Une question vient tout de suite. Le pèlerin en état de sacralisation, lui, n'a pas le droit de conclure un mariage. Pourquoi cette différence ? Les savants en donnent plusieurs raisons. Un texte particulier l'interdit au pèlerin, et aucun à la personne en retraite. Et puis le pèlerin est souvent en voyage depuis longtemps, sans rien pour le retenir. Toi, tu as le jeûne et la mosquée.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "Il n'y a pas de mal à se parfumer et à se marier.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Conclure un mariage à sa place, pour soi ou pour un autre, n'est pas interdit. Mais s'occuper longtemps de ce genre de choses est déconseillé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بِغَيْرِ انْتِقَالٍ وَلَا طُولٍ », sans se déplacer et sans que cela dure (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-ʿAdawī se demande si marier un fils adulte n'est pas déconseillé, puisque c'est une occupation de plus. Il laisse la question ouverte."
+    ],
+    exemple: "« Et tu tiens à le faire maintenant ? » « Son père reprend l'avion ce soir. » Alors les deux familles viennent s'asseoir en cercle, autour du sac de couchage de Léandre. Dix minutes, quelques mots, beaucoup de sourires. On lui laisse une boîte de gâteaux pour le soir. Dimanche, il rentrera chez lui marié.",
+    erreurs_frequentes: [
+      "Organiser une fête autour de sa place.",
+      "Confondre le contrat, qui est permis, et la vie de couple, qui attend la fin de la retraite."
+    ],
+    termes: [
+      { ar: "نِكَاح", translit: "nikâh", def: "Mariage ; ici, le contrat de mariage." },
+      { ar: "مُحْرِم", translit: "mouhrim", def: "Pèlerin en état de sacralisation (iḥrām)." }
+    ],
+    quiz: [
+      { q: "Peux-tu conclure ton contrat de mariage pendant ta retraite ?", choix: ["Seulement après la moitié", "Non, c'est interdit", "Oui, en sortant une heure", "Oui, à ta place et brièvement"], bonne: 3, explication: "« وَأَنْ يَنْكِحَ وَيُنْكِحَ بِمَجْلِسِهِ » (Khalīl)." },
+      { q: "Qui, au contraire, ne peut pas conclure de mariage ?", choix: ["Le pèlerin en état de sacralisation", "Celui qui jeûne", "Le muezzin", "Le voyageur"], bonne: 0, explication: "« خَرَجَ الْمُحْرِمُ بِالْحَدِيثِ » (al-ʿAdawī) : un texte particulier le lui interdit." },
+      { q: "Mise en situation : pour son contrat, Tancrède quitte la mosquée et va chez ses beaux-parents. Que devient sa retraite ?", choix: ["C'est seulement déconseillé", "Elle continue, c'est un mariage", "Elle est perdue", "Elle reprend le lendemain"], bonne: 2, explication: "« وَإِنْ كَانَ خَارِجَهُ بَطَلَ اعْتِكَافُهُ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "462" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "L'édition d'al-Dardīr met « بِغَيْرِ انْتِقَالٍ وَلَا طُولٍ » entre parenthèses, comme si c'était du Khalīl. Les autres textes ne l'ont pas : c'est l'explication d'al-Dardīr (n° 1950).",
+      "Les conditions du mariage lui-même sont dans un autre livre du Mukhtaṣar. Les textes ne parlent pas du mariage à la mairie.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 549 (Shamela 21604, page 548) ; témoins : al-Kharashī et al-ʿAdawī (91/629–630) ; al-Mawwāq (21611/1063–1064) ; ʿUlaysh (21614/699)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-03-10",
+    kitab: "saw", bab: "02", fasl: "03", ordre: 10,
+    titre: "Et se couper les ongles ou la moustache, quand on est sorti se laver",
+    titre_ar: "وَأَخْذُهُ إذَا خَرَجَ لِكَغُسْلِ جُمُعَةٍ ظُفْرًا أَوْ شَارِبًا",
+    objectif: "Savoir quand se couper les ongles pendant sa retraite.",
+    matn: "وَأَخْذُهُ إذَا خَرَجَ لِكَغُسْلِ جُمُعَةٍ ظُفْرًا أَوْ شَارِبًا",
+    regle_pratique: "Tu es sorti te laver, pour le vendredi par exemple ? Profites-en pour te couper les ongles ou la moustache. Mais ne sors pas seulement pour cela, et évite de le faire dans la mosquée.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien. Dans la mosquée, c'est déconseillé."
+    },
+    explication: "Se laver pour la prière du vendredi ne se fait pas au milieu des tapis. On sort donc, et c'est permis. Pendant que tu es dehors, autant faire ta toilette complète : ongles, moustache, aisselles. Cinq minutes de plus, et tu reviens net. Dans la mosquée, en revanche, on s'abstient, même en ramassant tout. C'est une question de respect du lieu. Et un ongle cassé, un mardi ? Aṭ-Ṭirāz donne une solution amusante : tu passes la main par la porte, et tu le coupes dehors ! ʿĀ'icha coiffait ainsi le Prophète. Il restait dans la mosquée, et penchait la tête vers sa chambre à elle.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "On sort pour se laver le vendredi.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "On peut se couper les ongles et s'épiler chez soi, quand on est sorti pour le lavage du vendredi : cela fait partie de la propreté.", statut: "non_precise" },
+      { auteur: "Aṭ-Ṭirāz (par al-Ḥaṭṭāb)", avis: "Celui qui est en état de grande impureté sort se laver tout de suite : tous les savants sont d'accord.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : pour le vendredi, « أَوْ جَنَابَةٍ أَوْ عِيدٍ », après une grande impureté ou pour une fête, hors de la mosquée ; « وَكُرِهَ فِيهِ », à l'intérieur, c'est déconseillé (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On ne sort pas seulement pour cela, rappelle al-Ḥaṭṭāb.",
+      "Mālik n'aimait pas que l'on se frotte les dents dans la mosquée, à cause de ce qui tombe de la bouche."
+    ],
+    divergences: [
+      "Se raser la tête une fois dehors : al-Kharashī le permet. Al-Dardīr le déconseille, sauf si l'on en souffre, et ʿUlaysh dit que cela prend trop de temps. On penche alors la tête vers quelqu'un qui est dehors."
+    ],
+    exemple: "Vendredi, dix heures. Zacharie file à la douche, serviette sur l'épaule, coupe-ongles dans la poche. Dix minutes plus tard, il est de retour, les cheveux mouillés. « Tu sens le savon », dit son voisin. « Et j'ai enfin des ongles présentables », répond Zacharie en montrant ses mains.",
+    erreurs_frequentes: [
+      "Se couper les ongles sur les tapis de la mosquée.",
+      "Sortir exprès chez le coiffeur.",
+      "Attendre pour se laver, alors que l'on est en état de grande impureté."
+    ],
+    termes: [
+      { ar: "غُسْلُ الْجُمُعَةِ", translit: "ghouslou l-joumouʿa", def: "Le grand lavage fait le vendredi pour la prière du vendredi." }
+    ],
+    quiz: [
+      { q: "Tu es sorti te laver pour le vendredi. Peux-tu te couper les ongles ?", choix: ["Seulement dans la mosquée", "Oui", "Seulement une main", "Non"], bonne: 1, explication: "« وَأَخْذُهُ إذَا خَرَجَ لِكَغُسْلِ جُمُعَةٍ ظُفْرًا أَوْ شَارِبًا » (Khalīl)." },
+      { q: "Et sortir uniquement pour cela ?", choix: ["Oui, si l'on fait vite", "Oui, quand on veut", "Non, on ne sort pas pour cela seul", "Oui, une fois par jour"], bonne: 2, explication: "« أَنَّهُ لَا يَخْرُجُ لِذَلِكَ مُسْتَقِلًّا » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : une nuit, en retraite, Aymeric se réveille en état de grande impureté. Que fait-il ?", choix: ["Il recommence sa retraite", "Il sort se laver tout de suite", "Il attend le vendredi", "Il se rendort jusqu'à midi"], bonne: 1, explication: "« وَيَخْرُجُ لِغُسْلِ الْجَنَابَةِ إجْمَاعًا وَلَا يُؤَخِّرُ ذَلِكَ » (aṭ-Ṭirāz, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "462-463" },
+    alertes: [
+      "Texte de Mawāhib (569/1012) : « يُتِمُّ لِاسْتِبَاحَةِ اللُّبْثِ » ; lire « يَتَيَمَّمُ », « il fait l'ablution sèche », comme la suite et ʿUlaysh (n° 1951).",
+      "Texte de Mawāhib (569/1013) : « وَإِنْ جُمُعَةً » ; lire « وَإِنْ جَمَعَهُ », « même s'il le recueille », comme al-ʿAdawī, qui cite Mawāhib. Même confusion chez ʿUlaysh, « وَلَوْ جُمُعَةً فِي ثَوْبٍ » (n° 1952).",
+      "Texte de ʿUlaysh (21614/699) : « أَوْ عَبْدٍ أَوْ لِحُرٍّ أَصَابَهُ أَوْ جِنَايَةٌ » ; lire « عِيدٍ », « لِحَرٍّ » et « جَنَابَةٍ » : « pour une fête, à cause de la chaleur, ou d'une grande impureté », comme al-Kharashī (n° 1953).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 549 (Shamela 21604, page 548) ; témoins : al-Kharashī et al-ʿAdawī (91/630) ; al-Mawwāq (21611/1064–1065) ; ʿUlaysh (21614/699–700)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-03-11",
+    kitab: "saw", bab: "02", fasl: "03", ordre: 11,
+    titre: "Et attendre dehors que son vêtement soit lavé et sec",
+    titre_ar: "وَانْتِظَارُ غَسْلِ ثَوْبِهِ أَوْ تَجْفِيفِهِ",
+    objectif: "Savoir quoi faire si son seul vêtement est sale pendant sa retraite.",
+    matn: "وَانْتِظَارُ غَسْلِ ثَوْبِهِ أَوْ تَجْفِيفِهِ",
+    regle_pratique: "Ton vêtement est taché d'impureté, et tu n'en as pas d'autre ? Tu peux attendre dehors qu'il soit lavé et sec. Si tu en as un autre, ou si quelqu'un peut s'en occuper pour toi, n'attends pas : c'est déconseillé.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien, si l'on n'a pas le choix."
+    },
+    explication: "Tu ne vas pas revenir à moitié habillé ! Voilà le bon sens de cette règle. Mais la Mudawwana dit pourtant : « il n'attend pas que son vêtement soit lavé et sec ». Une contradiction ? Non, répond Sanad. La Mudawwana parle de celui qui a de quoi se changer. Khalīl parle de celui qui n'a rien d'autre. Dans ce cas, attendre devient une nécessité, comme aller aux toilettes. Tu vois le conseil arriver : glisse un vêtement de rechange dans ton sac. C'est justement la première recommandation de la partie suivante.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "Il n'attend pas que son vêtement soit lavé et sec.", statut: "non_precise" },
+      { auteur: "Première lecture (Abū l-Ḥasan, par al-Ḥaṭṭāb)", avis: "Il n'attend ni le lavage, ni le séchage.", statut: "qawl" },
+      { auteur: "Deuxième lecture (Abū l-Ḥasan, par al-Ḥaṭṭāb)", avis: "Il lave lui-même, et attend que cela sèche.", statut: "qawl" },
+      { auteur: "Sanad (par al-Kharashī)", avis: "Il attend s'il n'a pas d'autre vêtement, ni personne pour le faire à sa place.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « إذَا لَمْ يَكُنْ لَهُ غَيْرُهُ وَإِلَّا كُرِهَ », s'il n'en a pas d'autre ; sinon, c'est déconseillé (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb rapporte les deux lectures de la Mudawwana. Ibn al-Ḥājib suit la première ; les mots d'Ibn ʿArafa vont dans le sens de la seconde."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb s'arrête au désaccord sur la Mudawwana. Al-Kharashī et ʿUlaysh, avec Sanad, le résolvent : elle vise celui qui a un vêtement de rechange."
+    ],
+    exemple: "Le tambour de la machine tourne. Ghislaine est assise à la laverie, enroulée dans un grand manteau prêté, son Coran sur les genoux. Une seule robe, quelle idée ! Dans dix-huit minutes, tout sera sec. Elle récite à voix basse. L'an prochain, elle en apportera deux.",
+    erreurs_frequentes: [
+      "S'attarder dehors, alors qu'un vêtement propre attend dans son sac.",
+      "Prier avec un vêtement impur, pour ne pas sortir."
+    ],
+    termes: [
+      { ar: "مُعْتَكِف", translit: "mouʿtakif", def: "Celui qui fait la retraite pieuse (iʿtikâf) à la mosquée." }
+    ],
+    quiz: [
+      { q: "Tu n'as qu'un vêtement, et il est devenu impur. Que peux-tu faire ?", choix: ["Attendre dehors qu'il soit lavé et sec", "Rentrer chez toi pour deux jours", "Rester avec toute ta retraite", "Arrêter ta retraite"], bonne: 0, explication: "« وَانْتِظَارُ غَسْلِ ثَوْبِهِ أَوْ تَجْفِيفِهِ » (Khalīl)." },
+      { q: "Et si tu as un vêtement de rechange ?", choix: ["Tu dois jeter le premier", "Tu dois attendre aussi", "Ta retraite est perdue", "Il est déconseillé d'attendre"], bonne: 3, explication: "« وَإِلَّا كُرِهَ » (al-Dardīr)." },
+      { q: "Mise en situation : Lysandre n'a qu'une tunique, mais son frère propose de la laver et de la lui rapporter, et lui prête un manteau. Doit-il attendre à la laverie ?", choix: ["Non, et sa retraite est finie", "Non, son frère s'en charge", "Oui, il doit être présent", "Oui, sinon elle reste impure"], bonne: 1, explication: "« وَلَا وَجَدَ مَنْ يَسْتَنِيبُهُ » (al-Kharashī) : on n'attend que si personne ne peut le faire à sa place." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "463" },
+    alertes: [
+      "Fin du segment : « وَتَجْفِيفِهِ » (« ص » de Mawāhib, al-Kharashī) ou « أَوْ تَجْفِيفِهِ » (al-Mawwāq, ʿUlaysh, suivis ici). Al-Dardīr écrit « غُسْلِ » (n° 1923).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 549–550 (Shamela 21604, pages 548–549) ; témoins : al-Kharashī et al-ʿAdawī (91/630) ; al-Mawwāq (21611/1065) ; ʿUlaysh (21614/700)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-03-syn",
+    type: "synthese",
+    kitab: "saw", bab: "02", fasl: "03",
+    titre: "Pendant la retraite : ce qui est déconseillé, ce qui est permis",
+    quiz: [
+      { q: "Où manges-tu pendant ta retraite ?", choix: ["Chez toi", "Au restaurant d'à côté", "Dans la mosquée ou sa cour intérieure", "Devant la porte"], bonne: 2, explication: "Voir la fiche 01." },
+      { q: "Mise en situation : tu sors acheter du pain, faute de provisions. Que dois-tu éviter ?", choix: ["De payer", "De t'arrêter pour discuter", "De revenir aussitôt", "De choisir le magasin le plus proche"], bonne: 1, explication: "Voir la fiche 02." },
+      { q: "Quelles sont les trois occupations de la retraite ?", choix: ["Évoquer Dieu, prier, réciter le Coran", "Étudier, écrire, enseigner", "Lire, dormir, manger", "Prier, visiter, soigner"], bonne: 0, explication: "Voir la fiche 04." },
+      { q: "Laquelle de ces choses fait perdre la retraite ?", choix: ["Écrire deux lignes dans un carnet", "Sortir visiter un ami malade", "Se parfumer", "Saluer son voisin"], bonne: 1, explication: "Voir les fiches 03, 05, 08b et 09." },
+      { q: "Peut-on être l'imam de la mosquée pendant sa retraite, selon l'avis retenu ?", choix: ["Seulement si l'on ne jeûne pas", "Non", "Oui, mais c'est déconseillé", "Oui, c'est même recommandé"], bonne: 3, explication: "Voir la fiche 06." },
+      { q: "Quelqu'un entre en retraite pour échapper à une dette. Que fait le juge ?", choix: ["Il ne peut rien faire", "Il le fait sortir", "Il efface la dette", "Il attend quarante jours"], bonne: 1, explication: "Voir la fiche 07." },
+      { q: "Réciter le Coran à deux, à tour de rôle, est-ce permis ?", choix: ["Non", "Seulement avec un professeur", "Seulement hors de la mosquée", "Oui"], bonne: 3, explication: "Voir la fiche 08." },
+      { q: "Mise en situation : Gédéon veut conclure son contrat de mariage pendant sa retraite. Que lui dis-tu ?", choix: ["C'est interdit, comme pour le pèlerin", "Sors une heure pour le faire", "Fais-le à ta place, en quelques minutes", "Fais-le, avec une fête dans la mosquée"], bonne: 2, explication: "Voir la fiche 09b." },
+      { q: "Quand te coupes-tu les ongles pendant ta retraite ?", choix: ["Quand tu es sorti te laver", "En sortant exprès pour cela", "Jamais", "Quand tu veux, sur ton tapis"], bonne: 0, explication: "Voir la fiche 10." },
+      { q: "Ton seul vêtement est impur, et personne ne peut t'aider. Que fais-tu ?", choix: ["Tu arrêtes ta retraite", "Tu attends la fin de ta retraite", "Tu le gardes sur toi", "Tu attends dehors qu'il soit lavé et sec"], bonne: 3, explication: "Voir la fiche 11." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-346 */
 ]);
