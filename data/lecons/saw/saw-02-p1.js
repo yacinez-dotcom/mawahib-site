@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ṣiyām, bāb 02 (saw-02) : « بَابٌ الِاعْتِكَافُ نَافِلَةٌ » (la retraite à la mosquée) — partie 1 — v1.3
+/* Données — Kitāb al-Ṣiyām, bāb 02 (saw-02) : « بَابٌ الِاعْتِكَافُ نَافِلَةٌ » (la retraite à la mosquée) — partie 1 — v1.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Ce fichier : saw-02-01 (ce qu'est la retraite, et ce qui la rend valable) ; saw-02-02 (l'accord des proches, le vœu et la durée).
@@ -11,7 +11,8 @@
           (2026-12-27) ; n° 1936. Début de la partie saw-02-02.
           Astérisques parasites retirés de saw-02-01-03, -07 et -09.
    v1.3 : unité 344 — saw-02-02-05b à -09b, et la synthèse saw-02-02-syn (Mawāhib, t. 2, p. 459–461 ; al-Dardīr /
-          al-Dasūqī, t. 1, p. 546–547) (2026-12-27) ; n° 1937 à 1944. Fin de la partie saw-02-02. */
+          al-Dasūqī, t. 1, p. 546–547) (2026-12-27) ; n° 1937 à 1944. Fin de la partie saw-02-02.
+   v1.4 : unité 347 — saw-02-01-01 et saw-02-02-05c renvoient à saw-02-04-02c pour la durée recommandée. */
 App.data.ajouterFiches([
   /* Unité 341 — saw-02-01-01 à -07 : la retraite à la mosquée */
   {
@@ -60,6 +61,7 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "454" },
     alertes: [
+      "Durée : un jour et une nuit suffisent pour que la retraite soit valable ; la durée recommandée est de dix jours (voir saw-02-04-02c).",
       "Dans la définition d'Ibn ʿArafa, Mawāhib écrit « لِقُرْبَةٍ نَاجِزَةٍ », « pour une adoration immédiate » ; al-Kharashī : « قَاصِرَةٍ », « qui ne profite qu'à soi », comme la prière. Al-ʿAdawī et ʿUlaysh suivent ce second texte (n° 1929).",
       "Texte de ʿUlaysh (21614/685) : « لِعَارِضَةِ سُنَّةٍ » ; il s'agit d'un titre de livre : lire « الْعَارِضَةِ سُنَّةٌ », « [dans] al-ʿĀriḍa : c'est une sunna », comme dans Mawāhib (n° 1930).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 541 (Shamela 21604, page 540) ; témoins : al-Kharashī et al-ʿAdawī (91/620–621) ; al-Mawwāq (21611/1051) ; ʿUlaysh (21614/685)."
@@ -1264,6 +1266,7 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "459" },
     alertes: [
+      "Une retraite de moins de dix jours est valable, mais dix jours valent mieux (voir saw-02-04-02c).",
       "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
       "Le conseil de viser une durée que l'on peut tenir est un choix de rédaction.",
       "La maladie et les autres empêchements sont traités ailleurs dans le chapitre.",

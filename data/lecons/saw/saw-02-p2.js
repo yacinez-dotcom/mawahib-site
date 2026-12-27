@@ -1,12 +1,14 @@
-/* Données — Kitāb al-Ṣiyām, bāb 02 (saw-02) : « بَابٌ الِاعْتِكَافُ نَافِلَةٌ » (la retraite à la mosquée) — partie 2 — v1.1
+/* Données — Kitāb al-Ṣiyām, bāb 02 (saw-02) : « بَابٌ الِاعْتِكَافُ نَافِلَةٌ » (la retraite à la mosquée) — partie 2 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Ce fichier : saw-02-03 (ce qui est déconseillé, et ce qui est permis pendant la retraite).
+   Ce fichier : saw-02-03 (ce qui est déconseillé, et ce qui est permis pendant la retraite) ; saw-02-04 (ce qui est recommandé, la nuit du destin, et reprendre sa retraite).
    v1.0 : unité 345 — saw-02-03-01 à -05b (Mawāhib, t. 2, p. 461–462 ; al-Dardīr / al-Dasūqī, t. 1, p. 547–548)
           (2026-12-27) ; n° 1945 à 1948 ; témoins : al-Kharashī et al-ʿAdawī (91/628–629), al-Mawwāq (21611/1061–1063),
           ʿUlaysh (21614/695–697).
    v1.1 : unité 346 — saw-02-03-06 à -11, et la synthèse saw-02-03-syn (Mawāhib, t. 2, p. 462–463 ; al-Dardīr /
-          al-Dasūqī, t. 1, p. 548–550) (2026-12-27) ; n° 1949 à 1953. Fin de la partie saw-02-03. */
+          al-Dasūqī, t. 1, p. 548–550) (2026-12-27) ; n° 1949 à 1953. Fin de la partie saw-02-03.
+   v1.2 : unité 347 — saw-02-04-01 à -04b (Mawāhib, t. 2, p. 463–464 ; al-Dardīr / al-Dasūqī, t. 1, p. 550–551)
+          (2026-12-27) ; n° 1954 à 1957. Début de la partie saw-02-04, la dernière du bāb. */
 App.data.ajouterFiches([
   /* Unité 345 — saw-02-03-01 à -05b : ce qui est déconseillé pendant la retraite */
   {
@@ -785,6 +787,390 @@ App.data.ajouterFiches([
       { q: "Ton seul vêtement est impur, et personne ne peut t'aider. Que fais-tu ?", choix: ["Tu arrêtes ta retraite", "Tu attends la fin de ta retraite", "Tu le gardes sur toi", "Tu attends dehors qu'il soit lavé et sec"], bonne: 3, explication: "Voir la fiche 11." }
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-346 */
+  /* Unité 347 — saw-02-04-01 à -04b : ce qui est recommandé, la nuit du destin */
+  {
+    id: "saw-02-04-01",
+    kitab: "saw", bab: "02", fasl: "04", ordre: 1,
+    titre: "Il est recommandé de prévoir un vêtement de rechange",
+    titre_ar: "وَنُدِبَ إعْدَادُ ثَوْبٍ",
+    objectif: "Savoir quoi glisser dans son sac avant une retraite.",
+    matn: "وَنُدِبَ إعْدَادُ ثَوْبٍ",
+    regle_pratique: "Emporte un vêtement de rechange. Si une impureté tache celui que tu portes, tu pourras te changer sans attendre.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Rien : la retraite est valable sans cela."
+    },
+    explication: "Tu te souviens de celle qui attendait devant la machine à laver, enroulée dans un manteau prêté ? Voici le conseil qui lui aurait évité cela. Mālik le donne simplement : « J'aime mieux qu'il prépare un autre vêtement. » Attention à ne pas comprendre de travers. Il ne s'agit pas d'acheter une tenue spéciale pour la retraite, ni de quitter tes habits de tous les jours. Garde ce que tu portes. Ajoute seulement de quoi te changer. Al-Dardīr prend l'exemple de la mère qui allaite : elle aussi garde un vêtement propre pour la prière, au cas où.",
+    aqwal: [
+      { auteur: "Mālik (la Mudawwana, par al-Mawwāq)", avis: "« J'aime mieux qu'il prépare un autre vêtement », qu'il prendra s'il en a besoin.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « آخَرَ يَلْبَسُهُ إنْ أَصَابَ الَّذِي عَلَيْهِ نَجَاسَةٌ », un autre vêtement, à mettre si une impureté atteint celui que l'on porte (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Kharashī trouve la phrase de Khalīl trop courte : on pourrait croire à un vêtement réservé à la retraite. Il aurait dû dire « un autre vêtement »."
+    ],
+    exemple: "Deux tuniques sur le lit. Eulalie hésite : la bleue, ou la grise ? Elle se rappelle la laverie de l'an dernier, et ses dix-huit minutes d'attente. Elle plie les deux. Le sac ferme mal, tant pis. Elle s'assoit dessus, et tire sur la fermeture éclair en riant toute seule.",
+    erreurs_frequentes: [
+      "Acheter une tenue neuve, en croyant qu'il faut un habit spécial.",
+      "Partir sans rien, puis devoir attendre dehors."
+    ],
+    termes: [
+      { ar: "مُعْتَكِف", translit: "mouʿtakif", def: "Celui qui fait la retraite pieuse (iʿtikâf) à la mosquée." }
+    ],
+    quiz: [
+      { q: "Que recommande-t-on d'emporter ?", choix: ["Un vêtement de rechange", "Un vêtement blanc et neuf", "Une tenue spéciale pour la retraite", "Rien du tout"], bonne: 0, explication: "« وَنُدِبَ إعْدَادُ ثَوْبٍ » (Khalīl)." },
+      { q: "À quoi sert-il ?", choix: ["À recevoir des invités", "À marquer sa place", "À se changer si une impureté tache le premier", "À dormir dessus"], bonne: 2, explication: "« يَلْبَسُهُ إنْ أَصَابَ الَّذِي عَلَيْهِ نَجَاسَةٌ » (al-Dardīr)." },
+      { q: "Mise en situation : Gaspard veut quitter ses habits ordinaires et louer une longue robe pour sa retraite. Est-ce ce que le texte demande ?", choix: ["Oui, sinon elle n'est pas valable", "Oui, mais seulement en ramadan", "Oui, c'est obligatoire", "Non, ses habits conviennent"], bonne: 3, explication: "« وَلَيْسَ الْمُرَادُ أَنْ يُعِدَّ لَهُ ثَوْبًا لِلِاعْتِكَافِ » (al-Dardīr) : ce n'est pas le sens." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "463" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 550 (Shamela 21604, page 549) ; témoins : al-Kharashī (91/630) ; al-Mawwāq (21611/1065) ; ʿUlaysh (21614/700)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-04-02",
+    kitab: "saw", bab: "02", fasl: "04", ordre: 2,
+    titre: "Et de rester à la mosquée la nuit de la fête",
+    titre_ar: "وَمُكْثُهُ لَيْلَةَ الْعِيدِ",
+    objectif: "Savoir quand rentrer chez soi à la fin du ramadan.",
+    matn: "وَمُكْثُهُ لَيْلَةَ الْعِيدِ",
+    regle_pratique: "Ta retraite se termine avec le dernier jour du ramadan ? Passe encore la nuit de la fête à la mosquée, et va directement de là à la prière de la fête. C'est recommandé.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "La retraite reste valable : on a seulement manqué une belle façon de la finir."
+    },
+    explication: "Le croissant est apparu. Dehors, on s'embrasse, on prépare les gâteaux. Ta retraite est finie. Tu pourrais rentrer. Reste encore un peu, dit Khalīl. Demain matin, tu passeras de la mosquée à la prière de la fête, sans rien entre les deux. Une adoration touche l'autre. Et si ta retraite s'arrête avant, le 10 ou le 20 du mois ? Alors rien ne te retient : tu sors au coucher du soleil. Dernier cas, plus rare : la fête tombe au milieu de ta retraite, parce que tu continues après. Là, rester n'est plus un simple conseil. C'est une obligation, selon l'avis le plus fort.",
+    aqwal: [
+      { auteur: "Avis répandu (par al-Ḥaṭṭāb)", avis: "Rester la nuit de la fête est recommandé. Celui qui sort ne gâche pas sa retraite.", statut: "mashhur" },
+      { auteur: "Saḥnūn (par al-Ḥaṭṭāb)", avis: "Celui qui sort cette nuit-là gâche sa retraite.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "On demande à celui qui a passé les dix dernières nuits de rester jusqu'à l'aube, puis d'aller à la prière de la fête. Est-ce obligatoire, ou recommandé ? Il y a deux avis.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِيَمْضِيَ مِنْ مُعْتَكَفِهِ إلَى الْمُصَلَّى لِإِيصَالِ عِبَادَةٍ بِعِبَادَةٍ », pour aller de sa retraite à la prière et relier deux adorations (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui, cette nuit-là, fait une chose interdite pendant la retraite ne la gâche pas non plus. Ibn al-Mājishūn pense le contraire."
+    ],
+    divergences: [
+      "Quand la fête tombe au milieu de la retraite, al-Dardīr ajoute ce que Khalīl ne dit pas : rester est obligatoire selon l'avis le plus fort. Celui qui sort commet une faute, mais ne perd pas sa retraite.",
+      "ʿUlaysh se demande si la règle vaut aussi pour la grande fête. Les savants semblent la limiter à celle qui suit le ramadan."
+    ],
+    exemple: "Trois téléphones sonnent en même temps : c'est la fête demain ! Dans la mosquée, les gens se serrent dans les bras et s'en vont. Honoré, lui, déplie une dernière fois sa couverture. À l'aube, son fils lui apporte une chemise repassée et une part de gâteau. Ils partent ensemble à la prière.",
+    erreurs_frequentes: [
+      "Se croire en faute d'être rentré le soir du dernier jour.",
+      "Attendre la nuit de la fête à la mosquée, alors que sa retraite s'est terminée au milieu du mois."
+    ],
+    termes: [
+      { ar: "مُعْتَكِف", translit: "mouʿtakif", def: "Celui qui fait la retraite pieuse (iʿtikâf) à la mosquée." }
+    ],
+    quiz: [
+      { q: "Ta retraite finit avec le ramadan. Que te recommande-t-on ?", choix: ["De jeûner le jour de la fête", "De rester jusqu'à la prière de la fête", "De recommencer dix jours", "De rentrer avant le coucher du soleil"], bonne: 1, explication: "« وَمُكْثُهُ لَيْلَةَ الْعِيدِ » (Khalīl)." },
+      { q: "Tu rentres quand même ce soir-là. Que devient ta retraite, selon l'avis répandu ?", choix: ["Elle est à moitié perdue", "Elle est à refaire l'an prochain", "Elle reste valable", "Elle est perdue"], bonne: 2, explication: "« فَلَوْ خَرَجَ فِيهَا لَمْ يَفْسُدْ اعْتِكَافُهُ عِنْدَ مَالِكٍ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : la retraite de Rosalba va du 1er au 10 du ramadan. Quand peut-elle sortir ?", choix: ["Le 11, après l'aube", "Au coucher du soleil, le 10", "La nuit de la fête", "Le lendemain à midi"], bonne: 1, explication: "« فَيَخْرُجُ إذَا غَرَبَتْ الشَّمْسُ آخِرَ أَيَّامِ اعْتِكَافِهِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "463" },
+    alertes: [
+      "« ص » de Mawāhib : « وَمُكْثُ لَيْلَةِ الْعِيدِ » ; les autres : « وَمُكْثُهُ لَيْلَةَ الْعِيدِ ». Même sens (n° 1924).",
+      "La fête au milieu de la retraite revient plus loin, avec le jour de la fête lui-même.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 550 (Shamela 21604, page 549) ; témoins : al-Kharashī et al-ʿAdawī (91/630) ; al-Mawwāq (21611/1065) ; ʿUlaysh (21614/700)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-04-02b",
+    kitab: "saw", bab: "02", fasl: "04", ordre: 2,
+    titre: "Et d'entrer avant le coucher du soleil",
+    titre_ar: "وَدُخُولُهُ قَبْلَ الْغُرُوبِ وَصَحَّ إنْ دَخَلَ قَبْلَ الْفَجْرِ",
+    objectif: "Savoir à quelle heure commencer sa retraite.",
+    matn: "وَدُخُولُهُ قَبْلَ الْغُرُوبِ وَصَحَّ إنْ دَخَلَ قَبْلَ الْفَجْرِ",
+    regle_pratique: "Entre à la mosquée avant le coucher du soleil, ou juste à ce moment, la veille de ton premier jour. Khalīl le recommande ; selon l'avis le plus fort, c'est obligatoire.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'on entre plus tard dans la nuit, avant l'aube : retraite valable pour Khalīl, mais pas selon al-Dardīr, à moins d'ajouter une nuit à la fin."
+    },
+    explication: "Tu veux commencer samedi ? Sois là vendredi soir, avant que le soleil se couche. Rappelle-toi : la retraite la plus courte fait un jour et une nuit, et la nuit vient d'abord. Celui qui arrive à minuit a déjà perdu un morceau de sa nuit. Khalīl est plus souple : il accepte jusqu'à l'aube. D'où vient cet écart ? Un autre avis dit qu'un seul jour suffit, sans la nuit. ʿUlaysh rapporte que Khalīl l'a suivi ici sans voir qu'il contredisait ce qu'il avait écrit plus haut. Ton train a eu du retard, tu entres à vingt-deux heures ? Reste une nuit de plus à la fin, et ton compte y est.",
+    aqwal: [
+      { auteur: "Avis cité par Khalīl dans at-Tawḍīḥ (par al-Dasūqī)", avis: "Entrer entre le coucher du soleil et l'aube : la journée compte.", statut: "mashhur" },
+      { auteur: "Saḥnūn (par al-Dasūqī)", avis: "Elle ne compte pas.", statut: "qawl" },
+      { auteur: "La Mudawwana (par al-ʿAdawī)", avis: "Un jour demande un jour et une nuit. On entre donc au coucher du soleil.", statut: "non_precise" },
+      { auteur: "Al-Dasūqī", avis: "Celui qui entre avant l'aube n'est pas quitte, sauf s'il ajoute une nuit ensuite.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَالرَّاجِحُ الْوُجُوبُ », le plus fort est que c'est obligatoire ; et pour celui qui entre juste avant l'aube, « وَالرَّاجِحُ أَنَّهُ لَا يَصِحُّ », le plus fort est que ce n'est pas valable (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Khalīl : recommandé, et valable jusqu'à l'aube. Al-Dardīr : obligatoire, et non valable après la nuit commencée.",
+      "Al-Bannānī (par al-Dasūqī) conteste al-Dardīr : pour lui, l'avis retenu est que cette journée compte. Al-Dasūqī rapporte ensuite, d'après al-ʿAdawī, que la durée la plus courte est bien d'un jour et une nuit.",
+      "Pour une retraite promise, al-Dardīr et al-Kharashī rendent obligatoire d'entrer au coucher du soleil (voir saw-02-02-04)."
+    ],
+    exemple: "Dix-sept heures dix. Le soleil se couche dans quarante minutes, et le bus de Donatienne est coincé derrière un camion. Elle regarde l'heure, le ciel, l'heure. Finalement, elle descend et marche. À la porte, elle retire ses chaussures d'un coup de talon. Le ciel est encore orange. Elle est dans les temps.",
+    erreurs_frequentes: [
+      "Arriver le matin, en pensant que la retraite commence avec le jour.",
+      "Oublier la nuit qui précède le premier jour."
+    ],
+    termes: [
+      { ar: "اِعْتِكَاف", translit: "iʿtikâf", def: "Retraite à la mosquée : y rester au moins un jour et une nuit, en jeûnant, pour adorer Dieu." }
+    ],
+    quiz: [
+      { q: "Tu veux que ta retraite commence avec la journée de mardi. Quand entres-tu ?", choix: ["Mardi, à midi", "Mardi, après l'aube", "Lundi, avant le coucher du soleil", "Mardi, au coucher du soleil"], bonne: 2, explication: "« وَدُخُولُهُ قَبْلَ الْغُرُوبِ » (Khalīl)." },
+      { q: "Pourquoi la nuit compte-t-elle ?", choix: ["La nuit est plus longue", "La mosquée ferme le jour", "On ne jeûne que la nuit", "Une retraite dure au moins un jour et une nuit"], bonne: 3, explication: "« أَقَلُّهُ يَوْمٌ وَلَيْلَةٌ » (al-Dardīr)." },
+      { q: "Mise en situation : Ferréol voulait faire une retraite d'un jour. Retardé, il entre à minuit. Que peut-il faire, d'après al-Dasūqī ?", choix: ["Rien, il est en avance", "Rentrer chez lui, c'est perdu", "Rester une nuit de plus à la fin", "Jeûner deux jours chez lui"], bonne: 2, explication: "« مَا لَمْ يَضُمَّ لَهُ لَيْلَةً فِي الْمُسْتَقْبَلِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "463" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "Le statut du tableau suit l'avis le plus fort d'après al-Dardīr. Le titre reprend la phrase de Khalīl, qui dit « recommandé ».",
+      "Texte d'al-Dasūqī (21604/549) : « إذَا عَلِمْت هَذَا لَا تَعْلَمُ » ; lire « تَعْلَمُ », « tu sais donc » (n° 1954).",
+      "Même page : il fait dire à al-Dardīr « وَالرَّاجِحُ أَنَّهُ يَصِحُّ », « le plus fort est que c'est valable ». Le texte d'al-Dardīr dit l'inverse, « لَا يَصِحُّ » ; al-Dasūqī le cite bien ainsi quelques lignes plus loin (n° 1955).",
+      "Texte de ʿUlaysh (21614/701) : « لِأَنَّ إعَادَتَهُ » ; lire « عَادَتَهُ », « son habitude », comme al-ʿAdawī (n° 1956).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 550 (Shamela 21604, page 549) ; témoins : al-Kharashī et al-ʿAdawī (91/630–631) ; al-Mawwāq (21611/1065) ; ʿUlaysh (21614/700–701)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-04-02c",
+    kitab: "saw", bab: "02", fasl: "04", ordre: 2,
+    titre: "Et de rester dix jours",
+    titre_ar: "وَاعْتِكَافُ عَشَرَةٍ",
+    objectif: "Savoir combien de jours l'on recommande.",
+    matn: "وَاعْتِكَافُ عَشَرَةٍ",
+    regle_pratique: "La durée recommandée va de dix jours à un mois. Moins de dix jours, ou plus d'un mois, la retraite est valable, mais déconseillée selon l'avis le plus fort.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "La retraite plus courte reste valable, à partir d'un jour et une nuit."
+    },
+    explication: "Pourquoi dix ? Parce que le Prophète ne faisait pas moins. Voilà la mesure idéale. Mais ne laisse pas ce chiffre te décourager. Al-Lakhmī rapporte que Mālik, ailleurs, ne voyait « pas de mal » à une retraite plus courte. Et si tu as promis trois jours, tu les dois : ils comptent. Il faut simplement garder les deux choses en tête. Il y a la retraite la plus courte qui soit valable, un jour et une nuit. Et il y a la plus belle, dix jours. Entre les deux, chacun fait selon son travail, sa famille, ses forces.",
+    aqwal: [
+      { auteur: "Al-Dardīr", avis: "Le plus fort : de dix jours à un mois. En dehors, c'est déconseillé.", statut: "rajih" },
+      { auteur: "Autre avis (par al-Dardīr)", avis: "Dix jours sont le maximum. Au-delà, c'est déconseillé. En dessous, il y a deux avis.", statut: "qawl" },
+      { auteur: "Mālik (la Mudawwana, par al-ʿAdawī)", avis: "On lui rapportait qu'il fixait le minimum à un jour et une nuit. Il l'a nié : « Le minimum est de dix jours. »", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-ʿAdawī)", avis: "Moins de dix jours : Mālik le déconseille dans la Mudawwana, et ailleurs n'y voit pas de mal.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَهَذَا أَقَلُّ الْمَنْدُوبِ وَأَكْثَرُهُ شَهْرٌ », dix jours sont le minimum recommandé, un mois le maximum ; « هَذَا هُوَ الرَّاجِحُ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Lakhmī ne veut pas dépasser dix jours, puisque le Prophète ne l'a pas fait. Al-ʿAdawī répond par un hadith où il fit successivement les trois dizaines du ramadan."
+    ],
+    exemple: "Dix jours ! Yvonne tient une boulangerie, seule. Elle compte, recompte : impossible. Elle choisit le dernier samedi, du coucher du soleil au coucher du soleil. « C'est peu », s'excuse-t-elle. La vieille Zahra, qui en est à son huitième jour, lui fait une place. « C'est un jour que tu n'avais pas hier. »",
+    erreurs_frequentes: [
+      "Renoncer à toute retraite, faute de pouvoir faire dix jours.",
+      "Croire qu'une retraite de deux jours n'est pas valable."
+    ],
+    termes: [
+      { ar: "اِعْتِكَاف", translit: "iʿtikâf", def: "Retraite à la mosquée : y rester au moins un jour et une nuit, en jeûnant, pour adorer Dieu." }
+    ],
+    quiz: [
+      { q: "Quelle durée minimale est recommandée ?", choix: ["Dix jours", "Un an", "Quarante jours", "Trois jours"], bonne: 0, explication: "« وَاعْتِكَافُ عَشَرَةٍ » (Khalīl)." },
+      { q: "Pourquoi ce nombre ?", choix: ["C'est la durée d'un voyage", "Le Prophète ne faisait pas moins", "Il est écrit dans le Coran", "C'est un tiers de l'année"], bonne: 1, explication: "« لَمْ يُنْقِصْ عَنْهَا » (al-Dardīr)." },
+      { q: "Mise en situation : Wilfrid ne peut prendre que deux jours de congé. Sa retraite de deux jours sera-t-elle valable ?", choix: ["Non, sauf en ramadan", "Oui, mais il en devra huit", "Non, il faut dix jours", "Oui, même si dix jours valent mieux"], bonne: 3, explication: "« يَوْمٌ وَلَيْلَةٌ، وَهُوَ الْمُعْتَمَدُ » (al-Dasūqī) : c'est la plus courte retraite valable." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "463" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "« عَشَرَةٍ » (al-Dardīr, al-Mawwāq), « عَشْرَةٍ » (ʿUlaysh), « عَشْرَةَ أَيَّامٍ » (al-Kharashī). Même sens (n° 1925).",
+      "Dans l'édition de ʿUlaysh (21614/702), un membre de phrase est imprimé deux fois. La fiche suit al-Dasūqī (n° 1957).",
+      "Inviter chacun à faire selon ses moyens est un choix de rédaction.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 550 (Shamela 21604, page 549) ; témoins : al-Kharashī et al-ʿAdawī (91/631) ; al-Mawwāq (21611/1065) ; ʿUlaysh (21614/701–702)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-04-03",
+    kitab: "saw", bab: "02", fasl: "04", ordre: 3,
+    titre: "Et de s'installer au fond de la mosquée",
+    titre_ar: "وَبِآخِرِ الْمَسْجِدِ",
+    objectif: "Savoir où s'installer dans la mosquée.",
+    matn: "وَبِآخِرِ الْمَسْجِدِ",
+    regle_pratique: "Installe-toi plutôt au fond de la mosquée, là où il y a le moins de monde. Si c'est l'avant qui est calme, choisis l'avant.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Rien : on peut s'installer ailleurs dans la mosquée."
+    },
+    explication: "Deux raisons, très pratiques. Au fond, on ne te voit pas : ton adoration reste entre toi et Dieu. Et personne ne s'arrête pour discuter. Al-ʿAdawī en tire la conséquence logique : si le fond est bondé et l'avant désert, fais l'inverse. Ce n'est pas le mur du fond qui compte, c'est le calme. Et au moment de la prière ? Tu peux rejoindre le premier rang, dit al-Lakhmī. Ton sac reste à sa place, toi tu avances. La Mudawwana permet même de planter une petite tente, dans la cour.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "On fait sa retraite au fond de la mosquée. Il n'y a pas de mal à s'installer dans sa cour.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "On peut chercher le mérite du premier rang pour la prière.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِيَبْعُدَ عَمَّنْ يَشْغَلُهُ بِالْحَدِيثِ », pour être loin de ceux qui le distrairaient en parlant (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb n'ajoute qu'une chose, mais utile : être installé au fond n'empêche pas de prier au premier rang."
+    ],
+    divergences: [
+      "Al-Kharashī écarte la « rahaba », moins bonne que l'intérieur de la mosquée. La Mudawwana permet la cour (al-Mawwāq)."
+    ],
+    exemple: "Côté droit, près du radiateur : tout le monde s'y presse. Lambert fait le tour de la salle, son matelas sous le bras. Au fond à gauche, derrière un pilier, il fait un peu frais, et il n'y a personne. Il déroule son matelas. À l'heure de la prière, il traverse la salle et trouve une place au premier rang.",
+    erreurs_frequentes: [
+      "Choisir la place la plus en vue.",
+      "Rester au fond pendant la prière, alors qu'il y a de la place devant."
+    ],
+    termes: [
+      { ar: "صَحْن", translit: "ṣaḥn", def: "Cour de la mosquée ; pour la seconde prière en groupe, elle compte comme la mosquée (al-Dasūqī)." }
+    ],
+    quiz: [
+      { q: "Où te recommande-t-on de t'installer ?", choix: ["À la place de l'imam", "Sur le trottoir", "Au fond de la mosquée", "Près de la porte d'entrée"], bonne: 2, explication: "« وَبِآخِرِ الْمَسْجِدِ » (Khalīl)." },
+      { q: "Pourquoi ?", choix: ["Parce qu'il y fait plus chaud", "Parce que l'avant est interdit", "Pour sortir plus vite", "Pour être au calme et loin des bavardages"], bonne: 3, explication: "« لِأَجْلِ إخْفَاءِ الْعِبَادَةِ وَلِبُعْدِهِ عَمَّنْ يَشْغَلُهُ بِالْحَدِيثِ » (al-Kharashī)." },
+      { q: "Mise en situation : à la mosquée de Sixtine, le fond est plein d'enfants qui jouent, et l'avant est vide. Où s'installe-t-elle ?", choix: ["Au fond, c'est la règle", "À l'avant", "Chez elle", "Dehors"], bonne: 1, explication: "« فَإِنْ كَثُرَ النَّاسُ بِهِ وَقَلُّوا بِصَدْرِهِ نُدِبَ بِصَدْرِهِ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "463" },
+    alertes: [
+      "Les textes ne parlent pas d'une salle réservée aux femmes. Chacune choisit l'endroit calme de celle où elle prie : c'est un choix de rédaction.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 550 (Shamela 21604, page 549) ; témoins : al-Kharashī et al-ʿAdawī (91/631) ; al-Mawwāq (21611/1065) ; ʿUlaysh (21614/702)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-04-03b",
+    kitab: "saw", bab: "02", fasl: "04", ordre: 3,
+    titre: "Et de choisir le ramadan, surtout ses dix derniers jours",
+    titre_ar: "وَبِرَمَضَانَ وَبِالْعَشْرِ الْأَخِيرِ",
+    objectif: "Savoir quel moment de l'année choisir.",
+    matn: "وَبِرَمَضَانَ وَبِالْعَشْرِ الْأَخِيرِ",
+    regle_pratique: "Le meilleur moment pour une retraite est le ramadan, et surtout ses dix derniers jours.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Rien : la retraite est valable toute l'année."
+    },
+    explication: "Compte les bonnes raisons, comme le fait al-ʿAdawī. Faire une retraite est recommandé : une. La faire en ramadan : deux. La faire dans les dix derniers jours : trois ! Le ramadan est « le seigneur des mois », dit al-Dardīr. Et sa fin contient un trésor. Un récit le raconte joliment. Le Prophète avait passé les dix premiers jours en retraite. L'ange Jibrîl vint lui dire : ce que tu cherches est devant toi. Il fit les dix suivants. Jibrîl revint : c'est encore devant. Alors il fit les dix derniers. Et chaque nuit de cette fin de mois, il réveillait les siens.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "La meilleure retraite est celle des dix derniers jours du ramadan, pour chercher la nuit du destin.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd al-Salām (par al-Ḥaṭṭāb)", avis: "Ces dix jours sont les meilleurs parce que le Prophète y tenait. La nuit du destin vient en plus, car la retraite ne concerne pas que la nuit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِكَوْنِهِ سَيِّدَ الشُّهُورِ », en ramadan, car il est le seigneur des mois, et dans ses dix derniers jours : « فَهُوَ مَنْدُوبٌ ثَالِثٌ », une troisième recommandation (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn ʿAbd al-Salām discute la raison donnée par Khalīl, puis cite un hadith qui va dans son sens : « Cherchez-la dans les dix derniers jours. »"
+    ],
+    divergences: [],
+    exemple: "Le patron de Marcelin accepte dix jours de congé, au choix. En juillet, il y a la mer. Au début du ramadan, il y a le cousin de Marseille. Marcelin pose le doigt sur la dernière dizaine du mois, et l'entoure au feutre rouge. « Ceux-là. » Le cousin comprendra.",
+    erreurs_frequentes: [
+      "Croire qu'une retraite hors du ramadan n'est pas valable.",
+      "Garder ses forces pour le début du mois, et finir à bout."
+    ],
+    termes: [
+      { ar: "لَيْلَةُ الْقَدْرِ", translit: "laylatou l-qadr", def: "La nuit du destin : une nuit où une bonne action vaut mieux que mille mois de bonnes actions." }
+    ],
+    quiz: [
+      { q: "Quel est le meilleur moment pour une retraite ?", choix: ["Le mois de chaʿbân", "Les dix premiers jours du ramadan", "N'importe quel vendredi", "Les dix derniers jours du ramadan"], bonne: 3, explication: "« وَبِرَمَضَانَ وَبِالْعَشْرِ الْأَخِيرِ » (Khalīl)." },
+      { q: "Combien de recommandations suit celui qui se retire à ce moment-là ?", choix: ["Trois", "Dix", "Une", "Deux"], bonne: 0, explication: "« فَقَدْ أَتَى بِثَلَاثِ مُسْتَحَبَّاتٍ » (al-ʿAdawī)." },
+      { q: "Mise en situation : Clémence ne peut se libérer qu'en novembre, hors du ramadan. Sa retraite sera-t-elle valable, si elle jeûne ?", choix: ["Non, sauf dix jours", "Oui", "Oui, mais elle devra la refaire", "Non, il faut attendre le ramadan"], bonne: 1, explication: "« بِرَمَضَانَ » est rangé parmi les choses recommandées (al-Dardīr) : ce n'est pas une condition." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "463-464" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. Al-Ḥaṭṭāb en parle avec le suivant.",
+      "« الْأَوَاخِرِ » (al-Mawwāq) ou « الْأَخِيرِ » (les autres, suivis ici). Même sens (n° 1926).",
+      "Le récit de l'ange est rapporté par ʿUlaysh et al-ʿAdawī, sans référence.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 550 (Shamela 21604, page 549) ; témoins : al-Kharashī et al-ʿAdawī (91/631–632) ; al-Mawwāq (21611/1065–1066) ; ʿUlaysh (21614/702)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-04-04",
+    kitab: "saw", bab: "02", fasl: "04", ordre: 4,
+    titre: "À cause de la nuit du destin : est-elle toujours en ramadan ?",
+    titre_ar: "لِلَيْلَةِ الْقَدْرِ الْغَالِبَةِ بِهِ وَفِي كَوْنِهَا بِالْعَامِ أَوْ بِرَمَضَانَ خِلَافٌ",
+    objectif: "Savoir ce qu'est la nuit du destin, et quand la chercher.",
+    matn: "لِلَيْلَةِ الْقَدْرِ الْغَالِبَةِ بِهِ وَفِي كَوْنِهَا بِالْعَامِ أَوْ بِرَمَضَانَ خِلَافٌ",
+    regle_pratique: "Cherche la nuit du destin pendant les dix dernières nuits du ramadan : c'est là qu'elle se trouve le plus souvent. Les savants ne savent pas la fixer avec certitude.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Rien : on a manqué une grande occasion, sans commettre de faute."
+    },
+    explication: "Une nuit vaut plus que mille mois. Mille mois : plus de quatre-vingts ans, une vie entière de bonnes actions ! C'est لَيْلَةُ الْقَدْرِ (laylatou l-qadr). Pourquoi ce nom ? Peut-être parce que les destins de l'année y sont montrés aux anges. Peut-être à cause de sa grande valeur. Mais laquelle est-ce ? Ibn ʿArafa a compté dix-neuf réponses. Khalīl en retient deux : elle peut tomber n'importe quand dans l'année, ou seulement en ramadan. Bonne nouvelle : pour toi, cela ne change presque rien. Les deux camps disent que c'est le plus souvent à la fin du ramadan. Et si tu pries cette nuit-là sans le savoir ? La récompense est la même, dit al-Dardīr.",
+    aqwal: [
+      { auteur: "Mālik et la plupart des savants (Ibn Rushd, par al-Dasūqī)", avis: "Elle tourne sur toute l'année. Ibn Rushd juge cet avis le plus juste.", statut: "mashhur" },
+      { auteur: "Ibn Ghallāb (par al-Dasūqī)", avis: "Elle est toujours en ramadan : il en fait l'avis répandu.", statut: "mashhur" },
+      { auteur: "At-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "Elle change d'une année à l'autre. Elle n'est pas réservée aux dix dernières nuits, mais c'est là qu'elle est le plus souvent : c'est l'avis le plus exact.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "La plupart des récits la placent dans les dix dernières nuits du ramadan.", statut: "non_precise" }
+    ],
+    muatamad: "Non tranché : al-Dardīr rapporte les deux avis sans choisir. Il confirme qu'elle a lieu le plus souvent « فِي رَمَضَانَ أَوْ فِي الْعَشْرِ الْأَوَاخِرِ », en ramadan ou dans ses dix dernières nuits.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "At-Tawḍīḥ range les avis en trois groupes : une nuit fixe, mais inconnue ; une nuit fixe et connue (la 21e, la 23e ou la 27e) ; une nuit qui change."
+    ],
+    divergences: [
+      "ʿUlaysh rapporte qu'at-Tawḍīḥ la place toujours dans les dix dernières nuits, et qu'elle y tourne. Le passage cité par al-Ḥaṭṭāb est plus nuancé : « le plus souvent »."
+    ],
+    exemple: "Deux heures du matin. Bastien bâille, assis en tailleur. « Et si ce n'était pas ce soir ? » « Alors c'était peut-être hier, ou ce sera demain », répond Oumar en lui versant du thé. « On ne saura jamais, alors ? » « Non. C'est pour ça que tu es là les dix soirs. »",
+    erreurs_frequentes: [
+      "Ne prier qu'une seule nuit, en étant sûr d'avoir trouvé la bonne.",
+      "Se décourager parce que l'on ne sait pas laquelle c'est."
+    ],
+    termes: [
+      { ar: "لَيْلَةُ الْقَدْرِ", translit: "laylatou l-qadr", def: "La nuit du destin : une nuit où une bonne action vaut mieux que mille mois de bonnes actions." }
+    ],
+    quiz: [
+      { q: "Quand cherche-t-on surtout la nuit du destin ?", choix: ["Dans les dix dernières nuits du ramadan", "La nuit de la fête", "Une nuit de pleine lune", "La première nuit du ramadan"], bonne: 0, explication: "« الْتَمِسُوهَا فِي الْعَشْرِ الْأَوَاخِرِ » (hadith cité par al-Ḥaṭṭāb)." },
+      { q: "Combien vaut une bonne action faite cette nuit-là ?", choix: ["Le double", "Autant qu'un mois", "Plus que mille mois de bonnes actions", "Autant qu'une prière en groupe"], bonne: 2, explication: "« خَيْرٌ مِنْ أَلْفِ شَهْرٍ » (al-Dardīr)." },
+      { q: "Mise en situation : Lazarine a prié toute une nuit, sans savoir que c'était la nuit du destin. A-t-elle sa récompense ?", choix: ["Oui", "Seulement si elle l'apprend ensuite", "Non, il fallait le savoir", "La moitié"], bonne: 0, explication: "« سَوَاءٌ عُلِمَتْ أَوْ لَمْ تُعْلَمْ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "463-464" },
+    alertes: [
+      "Khalīl écrit « خِلَافٌ » : les savants ne sont pas d'accord sur l'avis le plus répandu. Les deux premiers avis portent donc ce statut.",
+      "Al-Ḥaṭṭāb rapporte ensuite une longue question sur un divorce lié à cette nuit. Elle relève du livre du divorce, et n'est pas reprise.",
+      "« Plus de quatre-vingts ans » est un calcul : mille mois, divisés par douze.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 550–551 (Shamela 21604, pages 549–550) ; témoins : al-Kharashī et al-ʿAdawī (91/632) ; al-Mawwāq (21611/1066) ; ʿUlaysh (21614/702–703)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-04-04b",
+    kitab: "saw", bab: "02", fasl: "04", ordre: 4,
+    titre: "Elle change de date ; dans le hadith, « la septième » se compte à partir de la fin",
+    titre_ar: "وَانْتَقَلَتْ وَالْمُرَادُ بِكَسَابِعَةٍ مَا بَقِيَ",
+    objectif: "Comprendre quelles nuits désigne le hadith sur la nuit du destin.",
+    matn: "وَانْتَقَلَتْ وَالْمُرَادُ بِكَسَابِعَةٍ مَا بَقِيَ",
+    regle_pratique: "La nuit du destin change de date d'une année à l'autre. Pour ne pas la manquer, cherche-la pendant toute la fin du ramadan, sans te limiter à une seule nuit.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Rien : on a manqué une grande occasion, sans commettre de faute."
+    },
+    explication: "Le Prophète a dit : « Cherchez-la dans la neuvième, la septième et la cinquième. » La neuvième quoi ? Tout dépend du sens dans lequel tu comptes. Mālik compte à l'envers, depuis la fin du mois : la neuvième avant la fin, c'est la nuit du 21. La septième, celle du 23. La cinquième, celle du 25. Il s'appuie sur un autre récit, qui dit « quand il en reste neuf ». D'autres comptent à l'endroit, et trouvent le 29, le 27 et le 25. Et si le mois a trente jours, tout se décale d'une nuit ! Al-ʿAdawī conclut avec sagesse : par prudence, suis les deux calculs. Autant dire : garde toutes ces nuits.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "La neuvième est la nuit du 21, la septième celle du 23, la cinquième celle du 25.", statut: "non_precise" },
+      { auteur: "Autre avis (par al-Dardīr)", avis: "On compte depuis le début de la dizaine : la nuit du 29, du 27 et du 25.", statut: "qawl" },
+      { auteur: "Les Anṣār (par al-ʿAdawī)", avis: "Ils comptent un mois de trente jours : la nuit du 22, du 24 et du 26.", statut: "qawl" },
+      { auteur: "Ath-Thaʿālibī (par ʿUlaysh)", avis: "De son temps, tout le monde honorait la nuit du 27, à cause d'un hadith d'Oubayy ibn Kaʿb, transmis par Mouslim.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَالْمُرَادُ بِالتَّاسِعَةِ لَيْلَةُ إحْدَى وَعِشْرِينَ وَالسَّابِعَةِ لَيْلَةُ ثَلَاثٍ وَعِشْرِينَ وَالْخَامِسَةِ لَيْلَةُ خَمْسٍ وَعِشْرِينَ », 21, 23 et 25 (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Kharashī dit que Khalīl a choisi « la septième » parce que beaucoup la pensent la plus probable. Al-ʿAdawī lui répond que cela vise la nuit du 27, donc l'autre façon de compter."
+    ],
+    exemple: "Sur le frigo de Célestine, dix cases, une par nuit. Elle coche la 21, la 22, la 23. « Pourquoi tu fais aussi les paires ? » demande son petit frère. Elle hausse les épaules. « Parce que je ne sais pas si le mois aura vingt-neuf ou trente jours. » Il prend le feutre, et coche la 24 à sa place.",
+    erreurs_frequentes: [
+      "Ne prier que la nuit du 27, et dormir toutes les autres.",
+      "Compter depuis la fin sans penser que le mois peut avoir trente jours."
+    ],
+    termes: [
+      { ar: "لَيْلَةُ الْقَدْرِ", translit: "laylatou l-qadr", def: "La nuit du destin : une nuit où une bonne action vaut mieux que mille mois de bonnes actions." }
+    ],
+    quiz: [
+      { q: "La nuit du destin tombe-t-elle chaque année à la même date ?", choix: ["Oui, le 21", "Non, elle change", "Oui, mais seul l'imam la connaît", "Oui, le 27"], bonne: 1, explication: "« وَانْتَقَلَتْ » (Khalīl)." },
+      { q: "Selon Mālik, quelle nuit est « la septième » du hadith ?", choix: ["Celle du 7", "Celle du 17", "Celle du 27", "Celle du 23"], bonne: 3, explication: "« وَالسَّابِعَةِ لَيْلَةُ ثَلَاثٍ وَعِشْرِينَ » (al-Dardīr) : il compte depuis la fin." },
+      { q: "Mise en situation : Fidèle veut suivre le conseil de prudence d'al-ʿAdawī. Que fait-il ?", choix: ["Il tient compte des deux façons de compter", "Il attend un signe dans le ciel", "Il choisit une nuit au hasard", "Il ne prie que la dernière nuit"], bonne: 0, explication: "« وَالِاحْتِيَاطُ الْعَمَلُ بِكُلٍّ مِنْ الْقَوْلَيْنِ » (al-ʿAdawī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "464" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "Al-Dasūqī cite des signes de cette nuit : un ciel clair, une nuit ni chaude ni froide, et un soleil sans rayons le lendemain matin. Ils servent après coup, non à la choisir : cette dernière remarque est un choix de rédaction.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 551 (Shamela 21604, page 550) ; témoins : al-Kharashī et al-ʿAdawī (91/632) ; al-Mawwāq (21611/1066) ; ʿUlaysh (21614/703–704)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-347 */
 ]);

@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.123
+/* Données — Glossaire, partie 3 — v2.124
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -287,7 +287,8 @@
    v2.120 : 1 terme de l’unité 337 (saw-01-06-12d) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.121 : 2 termes de l’unité 338 (saw-01-07-01 et -04b) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.122 : 1 terme de l’unité 341 (saw-02-01-01) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.123 : 1 terme de l’unité 344 (saw-02-02-06). */
+   v2.123 : 1 terme de l’unité 344 (saw-02-02-06) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.124 : 1 terme de l’unité 347 (saw-02-04-04) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1487,6 +1488,8 @@ App.data.ajouterTermes([
   /* Unité 341 */
   { ar: "اِعْتِكَاف", translit: "iʿtikâf", def: "Retraite à la mosquée : y rester au moins un jour et une nuit, en jeûnant, pour adorer Dieu." },
   /* Unité 344 */
-  { ar: "جِوَار", translit: "jiwâr", def: "Rester à la mosquée, en « voisin ». Jour et nuit, c'est une retraite ; le jour seulement, c'est une bonne action plus légère, sans jeûne obligatoire." }
+  { ar: "جِوَار", translit: "jiwâr", def: "Rester à la mosquée, en « voisin ». Jour et nuit, c'est une retraite ; le jour seulement, c'est une bonne action plus légère, sans jeûne obligatoire." },
+  /* Unité 347 */
+  { ar: "لَيْلَةُ الْقَدْرِ", translit: "laylatou l-qadr", def: "La nuit du destin : une nuit où une bonne action vaut mieux que mille mois de bonnes actions." }
 /* FIN-GLOSSAIRE */
 ]);
