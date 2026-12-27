@@ -1,4 +1,4 @@
-/* Données — Glossaire, partie 3 — v2.121
+/* Données — Glossaire, partie 3 — v2.122
    Suite de data/glossaire.js (v1.26) et de data/glossaire-p2.js (v1.84), inchangés, chargée après eux par data/manifeste.js.
    Le socle (B0) réunit les termes de toutes les parties ; un terme déjà défini dans une partie précédente est signalé et ignoré.
    v1.0 : partie créée à l’unité 82 (2026-11-28), glossaire-p2.js (v1.84) n’étant pas disponible en entier dans le dépôt ;
@@ -285,7 +285,8 @@
    v2.118 : 1 terme de l’unité 335 (saw-01-06-08c) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.119 : 1 terme de l’unité 336 (saw-01-06-11) ; les autres termes, déjà définis, restent dans les fiches seulement.
    v2.120 : 1 terme de l’unité 337 (saw-01-06-12d) ; les autres termes, déjà définis, restent dans les fiches seulement.
-   v2.121 : 2 termes de l’unité 338 (saw-01-07-01 et -04b) ; les autres termes, déjà définis, restent dans les fiches seulement. */
+   v2.121 : 2 termes de l’unité 338 (saw-01-07-01 et -04b) ; les autres termes, déjà définis, restent dans les fiches seulement.
+   v2.122 : 1 terme de l’unité 341 (saw-02-01-01) ; les autres termes, déjà définis, restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 82 — sal-01-01-07 à -11b */
   { ar: "مُضَيَّق", translit: "moudayyaq", def: "Étroit : temps qui ne laisse plus de choix, l'acte devant être fait aussitôt ; opposé au temps large (مُوَسَّع)." },
@@ -1481,6 +1482,8 @@ App.data.ajouterTermes([
   { ar: "كَفَّارَةُ التَّفْرِيطِ", translit: "kaffâratou t-tafrît", def: "Un moudd de nourriture par jour, donné par celui qui a laissé passer un an sans rattraper son ramadan." },
   /* Unité 338 */
   { ar: "نَاذِر", translit: "nâdhir", def: "Celui qui a fait un vœu." },
-  { ar: "سَنَةٌ مُعَيَّنَة", translit: "sana mouʿayyana", def: "Une année précise, que l'on a nommée ou désignée dans son vœu." }
+  { ar: "سَنَةٌ مُعَيَّنَة", translit: "sana mouʿayyana", def: "Une année précise, que l'on a nommée ou désignée dans son vœu." },
+  /* Unité 341 */
+  { ar: "اِعْتِكَاف", translit: "iʿtikâf", def: "Retraite à la mosquée : y rester au moins un jour et une nuit, en jeûnant, pour adorer Dieu." }
 /* FIN-GLOSSAIRE */
 ]);
