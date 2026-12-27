@@ -1,10 +1,12 @@
-/* Données — Kitāb al-Ṣiyām, bāb 02 (saw-02) : « بَابٌ الِاعْتِكَافُ نَافِلَةٌ » (la retraite à la mosquée) — partie 1 — v1.0
+/* Données — Kitāb al-Ṣiyām, bāb 02 (saw-02) : « بَابٌ الِاعْتِكَافُ نَافِلَةٌ » (la retraite à la mosquée) — partie 1 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-02-01 (ce qu'est la retraite, et ce qui la rend valable).
    v1.0 : unité 341 — saw-02-01-01 à -07 (Mawāhib, t. 2, p. 454–456 ; al-Dardīr / al-Dasūqī, t. 1, p. 541–543)
           (2026-12-27) ; n° 1929 à 1933 ; témoins : al-Kharashī et al-ʿAdawī (91/620–622), al-Mawwāq (21611/1051–1054),
-          ʿUlaysh (21614/685–687). */
+          ʿUlaysh (21614/685–687).
+   v1.1 : unité 342 — saw-02-01-08 à -11b, et la synthèse saw-02-01-syn (Mawāhib, t. 2, p. 456–458 ; al-Dardīr /
+          al-Dasūqī, t. 1, p. 543–545) (2026-12-27) ; n° 1934 et 1935. Fin de la partie saw-02-01. */
 App.data.ajouterFiches([
   /* Unité 341 — saw-02-01-01 à -07 : la retraite à la mosquée */
   {
@@ -390,6 +392,407 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 543 (Shamela 21604, page 542) ; témoins : al-Kharashī et al-ʿAdawī (91/622) ; al-Mawwāq (21611/1054) ; ʿUlaysh (21614/687)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-341 */
+  /* Unité 342 — saw-02-01-08 à -11b et synthèse : ce qui fait perdre la retraite */
+  {
+    id: "saw-02-01-08",
+    kitab: "saw", bab: "02", fasl: "01", ordre: 8,
+    titre: "Mais non pour leur enterrement, si tous deux sont morts",
+    titre_ar: "لَا جِنَازَتِهِمَا مَعًا",
+    objectif: "Savoir si l'on sort de sa retraite pour l'enterrement d'un parent.",
+    matn: "لَا جِنَازَتِهِمَا مَعًا",
+    regle_pratique: "Si l'un de tes parents meurt et que l'autre est en vie, sors pour l'enterrement : c'est une obligation. Si tous deux sont morts, l'avis répandu est de rester, sauf si l'on a besoin de toi pour organiser l'enterrement.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Dans tous les cas, sortir met fin à la retraite. On la recommence plus tard."
+    },
+    explication: "Cette règle peut surprendre. Voici le raisonnement des savants. Tant qu'un père ou une mère est en vie, tu lui dois ton soutien. Ta mère vient de perdre ton père : ton absence la blesserait, et elle a besoin de toi. Tu sors, sans hésiter. Quand les deux sont partis, il n'y a plus personne à blesser, dit al-Bājī : ce n'est pas un manque de respect. C'est aussi ce que dit Mālik dans le Mouwaṭṭa'. Mais tous ne l'entendent pas ainsi. Sanad répond : prier sur ses parents quand ils meurent, c'est encore un droit qu'ils ont sur nous. Et si personne d'autre ne peut s'occuper de l'enterrement, tout le monde est d'accord : tu dois sortir.",
+    aqwal: [
+      { auteur: "Avis répandu (par al-Dasūqī)", avis: "On ne sort pas pour l'enterrement, quand les deux parents sont morts.", statut: "mashhur" },
+      { auteur: "Al-Jazūlī (par al-Dasūqī)", avis: "On doit sortir, comme on le doit quand ils sont malades.", statut: "qawl" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Prier sur eux fait partie de leurs droits. Mālik voulait peut-être seulement dire que sortir met fin à la retraite.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَلَا يَجُوزُ خُرُوجُهُ », on ne sort pas ; « فَإِنْ كَانَ الْآخَرُ حَيًّا خَرَجَ », mais si l'autre parent est en vie, on sort (al-Dardīr).",
+    tarjih_hattab: "Si l'un meurt et que l'autre vit, on doit sortir, de peur de blesser celui qui reste.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb rapporte la critique de Sanad contre al-Bājī. Il en retient une partie : le devoir de sortir, quand l'un des deux parents est en vie."
+    ],
+    divergences: [
+      "« Tous les deux » ne veut pas dire « le même jour » : la règle vaut aussi quand l'un est mort bien avant l'autre (al-Dardīr)."
+    ],
+    exemple: "Au troisième soir de sa retraite, Augustin apprend la mort de son père. Sa mère est seule à la maison. Il range ses affaires sans attendre. Le gardien de la mosquée l'accompagne jusqu'à la porte et lui serre l'épaule. « Va. C'est là-bas que l'on t'attend. »",
+    erreurs_frequentes: [
+      "Laisser son père ou sa mère vivre seul cet enterrement, pour finir sa retraite.",
+      "Croire que l'on commet une faute envers ses parents en suivant l'avis répandu."
+    ],
+    termes: [
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." }
+    ],
+    quiz: [
+      { q: "Ton père meurt pendant ta retraite. Ta mère est en vie. Que fais-tu ?", choix: ["Tu envoies un ami", "Tu sors", "Tu sors après ta retraite", "Tu restes"], bonne: 1, explication: "« فَإِنْ كَانَ الْآخَرُ حَيًّا خَرَجَ » (al-Dardīr)." },
+      { q: "Que devient la retraite de celui qui sort pour un enterrement ?", choix: ["Elle prend fin", "Elle compte double", "Elle reprend le soir", "Elle continue à la maison"], bonne: 0, explication: "« وَيَبْطُلُ اعْتِكَافُهُ » (al-Kharashī)." },
+      { q: "Mise en situation : Clotilde a perdu son père il y a dix ans. Sa mère meurt pendant sa retraite. Personne d'autre ne peut organiser l'enterrement. Que fait-elle ?", choix: ["Elle doit rester", "Elle choisit, sans obligation", "Elle doit sortir", "Elle finit d'abord sa retraite"], bonne: 2, explication: "« وَإِلَّا وَجَبَ اتِّفَاقًا » (al-Dasūqī) : si l'enterrement dépend d'elle, tous sont d'accord." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "456" },
+    alertes: [
+      "« ص » de Mawāhib : « وَلَا جِنَازَتِهِمَا » ; al-Dardīr et al-Mawwāq : « لَا جِنَازَتِهِمَا » (n° 1910).",
+      "« Interdit », dans le tableau, vise un seul cas : sortir quand les deux parents sont morts et que d'autres s'occupent de l'enterrement.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 543 (Shamela 21604, page 542) ; témoins : al-Kharashī et al-ʿAdawī (91/622) ; al-Mawwāq (21611/1054) ; ʿUlaysh (21614/687)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-01-08b",
+    kitab: "saw", bab: "02", fasl: "01", ordre: 8,
+    titre: "Ni pour témoigner : on témoigne depuis la mosquée",
+    titre_ar: "وَكَشَهَادَةٍ وَإِنْ وَجَبَتْ وَلْتُؤَدَّ بِالْمَسْجِدِ أَوْ تُنْقَلْ عَنْهُ",
+    objectif: "Savoir quoi faire si l'on doit témoigner pendant sa retraite.",
+    matn: "وَكَشَهَادَةٍ وَإِنْ وَجَبَتْ وَلْتُؤَدَّ بِالْمَسْجِدِ أَوْ تُنْقَلْ عَنْهُ",
+    regle_pratique: "On ne sort pas de sa retraite pour témoigner, même si l'on est le seul à pouvoir le faire. On témoigne depuis la mosquée, ou bien d'autres personnes rapportent ce que l'on a dit.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Celui qui sort met fin à sa retraite."
+    },
+    explication: "Dire la vérité devant un juge est un devoir. Rester dans sa retraite aussi, une fois qu'on l'a commencée. Alors on cherche comment garder les deux. Première solution : le juge vient à la mosquée pour t'écouter. Seconde solution : tu confies ton témoignage à deux personnes de confiance, qui le répètent devant lui. D'habitude, on n'accepte cela que si le témoin est loin, malade ou mort. Ici, on fait une exception. Même chose pour une dette : celui que tu dois rembourser vient à la mosquée, et tu le paies là.",
+    aqwal: [
+      { auteur: "Mālik, transmis par Ibn Nāfiʿ (par al-Mawwāq)", avis: "On ne sort pas pour témoigner : on le fait dans sa mosquée.", statut: "non_precise" },
+      { auteur: "Transmission d'al-ʿUtbī (par al-Mawwāq)", avis: "On témoigne à la mosquée, et d'autres rapportent ce témoignage.", statut: "non_precise" },
+      { auteur: "Ibn Muḥriz (par al-Mawwāq)", avis: "Le témoin en retraite ressemble à celui qu'une maladie retient.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَا يَجُوزُ الْخُرُوجُ لَهَا فَإِنْ خَرَجَ بَطَل اعْتِكَافُهُ », on ne sort pas pour cela, et sortir met fin à la retraite (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Dardīr parle du témoin qui raconte, mais aussi de celui que l'on appelle pour assister à un accord. Al-ʿAdawī rapporte que, pour beaucoup, la règle ne vise que le premier."
+    ],
+    exemple: "« Tu me dois quarante euros », rappelle Siméon au téléphone. Baptiste est en retraite jusqu'à dimanche. Il ne sort pas pour autant. « Passe à la mosquée après la prière, j'ai l'argent sur moi. » À dix-huit heures, tout est réglé, devant l'étagère à chaussures.",
+    erreurs_frequentes: [
+      "Sortir pour une affaire que l'on peut régler sur place.",
+      "Refuser de témoigner, sous prétexte que l'on est en retraite."
+    ],
+    termes: [
+      { ar: "مُعْتَكِف", translit: "mouʿtakif", def: "Celui qui fait la retraite pieuse (iʿtikâf) à la mosquée." }
+    ],
+    quiz: [
+      { q: "On a besoin de ton témoignage pendant ta retraite. Quelle est la règle ?", choix: ["Tu témoignes depuis la mosquée", "Tu sors si tu es le seul témoin", "Tu sors une heure", "Tu refuses de parler"], bonne: 0, explication: "« وَلْتُؤَدَّ بِالْمَسْجِدِ » (Khalīl)." },
+      { q: "Quelle autre solution le texte propose-t-il ?", choix: ["Ton frère témoigne à ta place", "On attend un an", "D'autres rapportent ton témoignage", "On se passe de toi"], bonne: 2, explication: "« أَوْ تُنْقَلْ عَنْهُ » (Khalīl)." },
+      { q: "Mise en situation : Solange, en retraite, doit rembourser une voisine aujourd'hui. Que fait-elle ?", choix: ["Elle annule la dette", "Elle garde l'argent", "Elle sort la payer", "Elle la paie à la mosquée"], bonne: 3, explication: "« فَلْيُوَفِّهِ فِي الْمَسْجِدِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "456" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "Les textes parlent d'un juge qui peut se déplacer. Ils ne disent rien d'une convocation officielle d'aujourd'hui. On ne l'ignore pas : mieux vaut choisir d'autres dates pour sa retraite, ou prévenir le tribunal.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 543 (Shamela 21604, page 542) ; témoins : al-Kharashī et al-ʿAdawī (91/622) ; al-Mawwāq (21611/1054–1055) ; ʿUlaysh (21614/687–688)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-01-08c",
+    kitab: "saw", bab: "02", fasl: "01", ordre: 8,
+    titre: "Quitter l'islam annule la retraite",
+    titre_ar: "وَكَرِدَّةٍ",
+    objectif: "Savoir ce que devient la retraite de celui qui quitte l'islam.",
+    matn: "وَكَرِدَّةٍ",
+    regle_pratique: "Celui qui quitte l'islam pendant sa retraite y met fin. S'il revient à l'islam, il n'est pas obligé de la refaire, selon l'avis suivi par al-Dardīr.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "La retraite prend fin."
+    },
+    explication: "Tu l'as vu au début : pour faire une retraite, il faut être musulman. Cette condition vaut du premier au dernier instant. Si elle disparaît en chemin, la retraite disparaît avec elle. Et après ? Imagine quelqu'un qui s'éloigne, puis qui revient. Doit-il reprendre ses jours perdus ? Les savants ne sont pas d'accord. Al-Dardīr lui ouvre la porte sans rien lui réclamer : on le traite comme une personne qui entre dans l'islam pour la première fois. Cela vaut même s'il avait promis des jours précis.",
+    aqwal: [
+      { auteur: "Ibn Shās (par al-Dasūqī)", avis: "Celui qui revient doit recommencer sa retraite.", statut: "qawl" },
+      { auteur: "Al-Dasūqī", avis: "Ne rien lui demander s'accorde mieux avec les règles de l'école.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَلَا يَجِبُ عَلَيْهِ اسْتِئْنَافٌ إذَا تَابَ », il n'a pas à la recommencer s'il revient (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Bannānī oppose à al-Dardīr le texte d'Ibn Shās. Al-Dasūqī et ʿUlaysh donnent finalement raison à al-Dardīr."
+    ],
+    exemple: "Après des mois loin de la foi, Lazare pousse à nouveau la porte de la mosquée. Une question le travaille : il avait abandonné une retraite, avec tout le reste. « Dois-je la refaire ? » L'imam lui montre une place au premier rang. « Assieds-toi. Tu ne dois rien. Tu es là. »",
+    erreurs_frequentes: [
+      "Demander à celui qui revient de tout rattraper, comme condition de son retour."
+    ],
+    termes: [
+      { ar: "رِدَّة", translit: "ridda", def: "Apostasie : renier l'islam par une parole, un acte ou une croyance." }
+    ],
+    quiz: [
+      { q: "Que devient la retraite de celui qui quitte l'islam ?", choix: ["Elle est mise en pause", "Elle prend fin", "Elle compte pour moitié", "Elle continue"], bonne: 1, explication: "« لِأَنَّ شَرْطَ صِحَّتِهِ الْإِسْلَامُ » (al-Dardīr)." },
+      { q: "S'il revient, comment al-Dardīr le considère-t-il ?", choix: ["Comme quelqu'un qui a une dette", "Comme un malade", "Comme un voyageur", "Comme quelqu'un qui entre dans l'islam"], bonne: 3, explication: "« لِتَقْدِيرِهِ كَافِرًا أَصْلِيًّا » (al-Dardīr) : on fait comme s'il n'avait jamais été musulman avant." },
+      { q: "Mise en situation : Séverin est revenu à l'islam. Il avait promis une retraite pour cette semaine, et il reste deux jours. Doit-il la finir, selon al-Dardīr ?", choix: ["Oui, et il expie", "Non", "Oui, toute la semaine", "Oui, les deux jours"], bonne: 1, explication: "« فَلَا يَلْزَمُهُ إتْمَامُهَا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "456" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. La fiche suit al-Dardīr et les témoins, et ne traite que de la retraite.",
+      "Al-Mawwāq (21611/1055) attribue à « ابْنُ رُشْدٍ » la phrase « الرِّدَّةُ وَالسُّكْرُ وَالْمُكْتَسَبُ » ; al-Dasūqī et ʿUlaysh la donnent à Ibn Shās. Al-ʿAdawī, qui cite le même livre, écrit « وَالسُّكْرُ الْمُكْتَسَبُ », « l'ivresse que l'on a provoquée » : ce texte est retenu (n° 1934).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 543 (Shamela 21604, page 542) ; témoins : al-Kharashī et al-ʿAdawī (91/622) ; al-Mawwāq (21611/1055) ; ʿUlaysh (21614/688)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-01-09",
+    kitab: "saw", bab: "02", fasl: "01", ordre: 9,
+    titre: "Et rompre exprès son jeûne",
+    titre_ar: "وَكَمُبْطِلٍ صَوْمَهُ",
+    objectif: "Savoir ce qui arrive si l'on mange pendant sa retraite.",
+    matn: "وَكَمُبْطِلٍ صَوْمَهُ",
+    regle_pratique: "Manger ou boire exprès dans la journée, sans excuse, fait perdre toute la retraite : tu recommences depuis le premier jour. Si c'était par oubli, tu continues, et tu ajoutes un jour à la fin.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Exprès : on recommence tout. Par oubli : on ajoute un jour, sans s'arrêter."
+    },
+    explication: "Une retraite de cinq jours n'est pas cinq retraites d'un jour. C'est un seul bloc, comme une prière. Romps-la exprès au quatrième jour, et les trois premiers tombent avec. Mais l'oubli n'est pas un choix. Tu as bu machinalement un verre d'eau ? Ta retraite tient toujours. Tu restes un jour de plus, collé aux autres. La maladie et les règles ne font pas tout perdre non plus. On reprend ensuite, là où l'on s'était arrêté. Faut-il alors remplacer les jours manqués ? Oui si le jeûne était obligatoire ou promis, non s'il était volontaire. Tu te sens mal ? Mange, bois, soigne-toi : ta santé passe d'abord.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "Par oubli : on remplace ce jour, à la suite des autres. Exprès : on recommence tout.", statut: "non_precise" },
+      { auteur: "Avis retenu (par al-ʿAdawī)", avis: "Même quand le jeûne est volontaire, celui qui a mangé par oubli remplace ce jour.", statut: "rajih" },
+      { auteur: "ʿAbd al-Malik et Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Si le jeûne est volontaire, l'oubli n'oblige à rien. C'est l'un des deux avis de ʿAbd al-Malik. ʿIyāḍ juge cet avis plus exact.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : celui qui le fait exprès recommence tout, « فَيَسْتَأْنِفُهُ » (al-Dardīr). Pour l'oubli pendant un jeûne volontaire, on remplace le jour « عَلَى الْمُعْتَمَدِ » (al-Dasūqī).",
+    tarjih_hattab: "La phrase de Khalīl est trop large : on croirait que tout ce qui gâche le jeûne gâche la retraite, même l'oubli. Il manque sans doute les mots « exprès, et autrement que par des rapports ».",
+    tanbihat: [
+      "D'habitude, celui qui mange par oubli pendant un jeûne volontaire ne doit rien. Ici, il remplace le jour : la retraite rend ce jeûne plus fort."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb pense qu'il manque des mots dans la phrase. Al-Dardīr la lit autrement : « comme **celui qui** gâche son jeûne », donc exprès. Les deux arrivent à la même règle."
+    ],
+    exemple: "Deuxième jour. Philibert prend une datte dans le plat du voisin, la croque, et s'arrête net. On est en plein après-midi ! Il avait complètement oublié. Le voisin rit doucement : « Tu n'as rien perdu. Tu resteras un jour de plus avec nous. » Philibert repose le noyau. Finalement, l'idée ne lui déplaît pas.",
+    erreurs_frequentes: [
+      "Tout abandonner après avoir mangé par oubli.",
+      "Manger exprès, puis reprendre au même point.",
+      "Se priver d'un médicament ou d'eau quand on se sent mal, pour sauver sa retraite."
+    ],
+    termes: [
+      { ar: "تَتَابُع", translit: "tatâbouʿ", def: "Fait de se suivre sans interruption ; ici, enchaîner les jours de jeûne sans en sauter." }
+    ],
+    quiz: [
+      { q: "Tu manges exprès, sans excuse, au quatrième jour de ta retraite. Que devient-elle ?", choix: ["Tu perds seulement ce jour", "Rien ne change", "Tu la recommences depuis le début", "Tu ajoutes un jour"], bonne: 2, explication: "« فَسَدَ اعْتِكَافُهُ وَابْتَدَأَهُ » (la Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Et si c'était par oubli ?", choix: ["Tu ajoutes un jour à la fin", "Tu nourris un pauvre", "Tu sors aussitôt", "Tu recommences tout"], bonne: 0, explication: "« فَإِنْ أَفْطَرَ يَوْمًا نَاسِيًا فَلْيَقْضِهِ وَاصِلًا بِاعْتِكَافِهِ » (la Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Bertille jeûne le ramadan et fait une retraite de six jours. Une forte fièvre l'oblige à manger le troisième. A-t-elle tout perdu ?", choix: ["Non, et elle ne remplace pas ce jour", "Oui, elle recommence", "Non, elle reprendra là où elle s'est arrêtée", "Oui, et elle expie"], bonne: 2, explication: "« أَوْ مَرَضٍ قَضَى مُتَّصِلًا » (al-Kharashī) : elle remplace ce jour, à la suite des autres." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "456-457" },
+    alertes: [
+      "Les autres causes d'arrêt (maladie, règles, jour de fête) reviennent à la fin du chapitre, avec plus de détails.",
+      "Le conseil de santé est un choix de rédaction. ʿUlaysh précise que la règle vise celui qui mange « عَمْدًا بِلَا عُذْرٍ », exprès et sans excuse.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 543–544 (Shamela 21604, pages 542–543) ; témoins : al-Kharashī et al-ʿAdawī (91/622–623) ; al-Mawwāq (21611/1055) ; ʿUlaysh (21614/688–689)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-01-09b",
+    kitab: "saw", bab: "02", fasl: "01", ordre: 9,
+    titre: "Et s'enivrer, même la nuit",
+    titre_ar: "وَكَسُكْرِهِ لَيْلًا",
+    objectif: "Savoir que l'ivresse fait perdre la retraite.",
+    matn: "وَكَسُكْرِهِ لَيْلًا",
+    regle_pratique: "S'enivrer, ou prendre une drogue, met fin à la retraite, même la nuit, et même si l'on a retrouvé ses esprits avant l'aube.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "On recommence sa retraite depuis le début."
+    },
+    explication: "On pourrait se dire : la nuit, on ne jeûne pas. À l'aube, tout est rentré dans l'ordre. Où est le problème ? La retraite ne s'arrête pas au coucher du soleil. Elle couvre aussi les nuits. Celui qui s'enivre perd ce temps, et il commet une faute grave. Et celui qui n'y est pour rien ? Imagine un produit permis, qui endort l'esprit sans qu'on l'ait voulu. On ne le traite pas comme un fautif, mais comme quelqu'un qui s'est évanoui. Si cela lui arrive en journée, il ne perd que cette journée.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "S'il s'enivre la nuit et retrouve ses esprits avant l'aube, sa retraite est quand même perdue.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Il la recommence.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « حَرَامًا، وَإِنْ صَحَا مِنْهُ قَبْلَ الْفَجْرِ », quand c'est par un produit interdit, et même si l'on a retrouvé ses esprits avant l'aube (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Dasūqī précise : c'est vrai de toute drogue qui fait perdre l'esprit, et à plus forte raison si cela se passe en journée."
+    ],
+    exemple: "Lors d'une réunion d'entraide, Ghislain se confie. L'an dernier, une nuit, il a craqué, en pleine retraite. Il croyait que tout était fini pour lui. « J'ai recommencé, dit-il. La retraite, et le reste aussi. » Autour de la table, quelqu'un pousse vers lui une tasse de thé.",
+    erreurs_frequentes: [
+      "Croire que la nuit ne compte pas, parce qu'on ne jeûne pas.",
+      "Rester seul avec une dépendance, au lieu d'en parler à un médecin ou à un proche."
+    ],
+    termes: [
+      { ar: "سُكْر", translit: "soukr", def: "Ivresse ; illicite, elle n'excuse pas le retard de la prière ; non illicite, elle est assimilée à la démence." }
+    ],
+    quiz: [
+      { q: "S'enivrer la nuit fait-il perdre la retraite ?", choix: ["Seulement en ramadan", "Seulement si l'on dort dehors", "Non, la nuit ne compte pas", "Oui"], bonne: 3, explication: "« وَكَسُكْرِهِ لَيْلًا » (Khalīl)." },
+      { q: "Et si l'on a retrouvé ses esprits avant l'aube ?", choix: ["Elle est quand même perdue", "Seule la nuit est perdue", "Elle est sauvée", "On ajoute une heure"], bonne: 0, explication: "« إنْ سَكِرَ لَيْلًا وَصَحَا قَبْلَ الْفَجْرِ فَسَدَ اعْتِكَافُهُ » (la Mudawwana, par al-Mawwāq)." },
+      { q: "Mise en situation : le soir, Rosalie prend un remède permis. Le lendemain matin, sans l'avoir voulu, elle n'a plus toute sa tête pendant des heures. Perd-elle toute sa retraite ?", choix: ["Oui, et elle expie", "Non, elle ne perd jamais rien", "Oui, depuis le début", "Non, seulement cette journée"], bonne: 3, explication: "« وَأَمَّا بِحَلَالٍ فَيَبْطُلُ اعْتِكَافُ يَوْمِهِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "456" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "Texte d'al-Kharashī (91/623) : « وَلَمْ يَسْلُكْ أَوَّلَهُ » ; lire « وَلَمْ يَسْلَمْ أَوَّلَهُ », comme al-Dasūqī (n° 1935).",
+      "Celui qui perd connaissance en journée : les détails dépendent de la durée, et sont donnés avec l'évanouissement pendant le jeûne.",
+      "Le remède est un exemple de rédaction. Les textes disent seulement « par un produit permis ». On suit l'avis de son médecin.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 544 (Shamela 21604, page 543) ; témoins : al-Kharashī et al-ʿAdawī (91/623) ; al-Mawwāq (21611/1055–1056) ; ʿUlaysh (21614/689)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-01-10",
+    kitab: "saw", bab: "02", fasl: "01", ordre: 10,
+    titre: "Les autres fautes graves annulent-elles la retraite ? Deux lectures",
+    titre_ar: "وَفِي إلْحَاقِ الْكَبَائِرِ بِهِ تَأْوِيلَانِ",
+    objectif: "Savoir si une faute grave fait perdre la retraite.",
+    matn: "وَفِي إلْحَاقِ الْكَبَائِرِ بِهِ تَأْوِيلَانِ",
+    regle_pratique: "Une petite faute ne fait pas perdre la retraite. Pour une faute grave, comme voler ou dire du mal d'un absent, les savants ont deux lectures : l'une dit que la retraite est perdue, l'autre dit que non.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Faute grave : retraite perdue ou non, selon la lecture. Petite faute : la retraite reste valable."
+    },
+    explication: "Tout part de la fiche précédente. Celui qui s'enivre perd sa retraite. Mais pourquoi, au juste ? Les savants de Bagdad répondent : parce que c'est une faute grave. Alors toute faute grave a le même effet : voler, calomnier, dire du mal d'un absent. Ceux du Maghreb répondent : parce que l'ivresse lui a volé son temps d'adoration. Dans ce cas, les autres fautes graves restent des fautes, mais la retraite tient debout. Même phrase de la Mudawwana, deux raisons, deux résultats. Khalīl appelle cela تَأْوِيلَانِ (ta'wîlâni) et ne choisit pas.",
+    aqwal: [
+      { auteur: "Savants de Bagdad (par al-Dasūqī)", avis: "L'ivresse fait perdre la retraite parce que c'est une faute grave. Les autres fautes graves la font donc perdre aussi.", statut: "qawl" },
+      { auteur: "Savants du Maghreb (par al-Dasūqī)", avis: "Elle la fait perdre parce qu'elle vole le temps de l'adoration. Les autres fautes graves n'ont pas cet effet.", statut: "qawl" },
+      { auteur: "Ibn Shihāb et ʿAṭāʾ (Ibn Yūnus, par al-Mawwāq)", avis: "Celui qui commet un péché interdit pendant sa retraite la recommence.", statut: "non_precise" }
+    ],
+    muatamad: "Non confirmé : al-Dardīr rapporte les deux lectures sans choisir. Pour les petites fautes, il confirme : la retraite reste valable.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Une petite faute fait quand même perdre la retraite si elle gâche le jeûne lui-même. Al-Ḥaṭṭāb juge cela évident."
+    ],
+    divergences: [
+      "Al-Dasūqī signale qu'une minorité a aussi rapporté un désaccord sur les petites fautes."
+    ],
+    exemple: "Trois hommes chuchotent près d'une colonne. On parle d'un quatrième, qui n'est pas là. Isidore sent la conversation glisser. Il ne sait plus si cela ferait tomber sa retraite ou non, les savants en discutent. Mais il sait déjà que ce n'est pas bien. « On lit un peu ? » propose-t-il en ouvrant son Coran.",
+    erreurs_frequentes: [
+      "Se dire : « Puisque les savants hésitent, je peux y aller. » La faute reste une faute dans les deux lectures.",
+      "Profiter de ces longues heures ensemble pour parler des absents."
+    ],
+    termes: [
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." },
+      { ar: "كَبِيرَة", translit: "kabîra", def: "Grand péché, comme l'adultère ou l'ivresse." },
+      { ar: "غِيبَة", translit: "ghîba", def: "Dire du mal d'un absent." }
+    ],
+    quiz: [
+      { q: "Une petite faute fait-elle perdre la retraite ?", choix: ["Non, si elle ne gâche pas le jeûne", "Oui, si quelqu'un l'a vue", "Oui, toujours", "Oui, la nuit"], bonne: 0, explication: "« أَنَّ الصَّغَائِرَ لَا تُبْطِلُ الِاعْتِكَافَ وَهُوَ كَذَلِكَ » (al-Ḥaṭṭāb)." },
+      { q: "Pour les savants du Maghreb, pourquoi l'ivresse fait-elle perdre la retraite ?", choix: ["Elle salit la mosquée", "Elle fait perdre le temps d'adoration", "Elle coûte de l'argent", "Elle dérange les autres"], bonne: 1, explication: "« لِتَعْطِيلِ عَمَلِهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : Honorine a dit du mal d'une absente pendant sa retraite. Est-elle perdue ?", choix: ["Non, tous sont d'accord", "Oui, sauf en ramadan", "Oui, tous sont d'accord", "Les savants ont deux lectures"], bonne: 3, explication: "« وَفِي إلْحَاقِ الْكَبَائِرِ بِهِ تَأْوِيلَانِ » (Khalīl)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "457" },
+    alertes: [
+      "Al-Kharashī nomme « الْعِرَاقِيِّينَ », ceux d'Irak ; al-Dasūqī et ʿUlaysh, « الْبَغْدَادِيُّونَ », ceux de Bagdad. Il s'agit de la même lecture.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 544 (Shamela 21604, page 543) ; témoins : al-Kharashī et al-ʿAdawī (91/623) ; al-Mawwāq (21611/1056) ; ʿUlaysh (21614/689)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-01-11",
+    kitab: "saw", bab: "02", fasl: "01", ordre: 11,
+    titre: "Pas de rapports, ni de baiser ou de caresse de désir, même la nuit",
+    titre_ar: "وَبِعَدَمِ وَطْءٍ وَقُبْلَةِ شَهْوَةٍ وَلَمْسٍ وَمُبَاشَرَةٍ",
+    objectif: "Savoir ce qui est interdit entre époux pendant la retraite.",
+    matn: "وَبِعَدَمِ وَطْءٍ وَقُبْلَةِ شَهْوَةٍ وَلَمْسٍ وَمُبَاشَرَةٍ",
+    regle_pratique: "Pendant toute ta retraite, pas de relations intimes, ni de baiser ou de caresse de désir : ni le jour, ni la nuit. Même par oubli, ta retraite est à recommencer.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "On recommence sa retraite depuis le début, même si c'était par oubli."
+    },
+    explication: "Pendant le ramadan, les époux se retrouvent une fois le soleil couché. Pendant la retraite, non. Ces jours et ces nuits sont mis à part. Et attention à une différence. Manger par oubli ne fait pas tout perdre, tu l'as vu. Ici, si. Pourquoi ? Manger n'est pas interdit par la retraite elle-même : la nuit, on dîne ! La vie de couple, si. Mais la tendresse n'est pas bannie. Embrasser son mari ou sa femme pour dire au revoir, sans chercher ni ressentir de désir, ne gâche rien. Un rêve pendant le sommeil non plus : tu n'y es pour rien. On se lave, et on continue.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "Des rapports, de jour ou de nuit, même par oubli, un baiser, une caresse : la retraite est perdue, et on la recommence.", statut: "non_precise" },
+      { auteur: "Abū l-Ḥasan (par al-Ḥaṭṭāb)", avis: "Cela vaut pour celui qui cherche le plaisir, ou qui le ressent.", statut: "non_precise" },
+      { auteur: "Muṭarrif (Ibn Rushd, par al-Ḥaṭṭāb)", avis: "Même sans plaisir, le baiser ou la caresse la font perdre.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Ibn al-Ḥājib a mis l'oubli, ici, au même rang que l'oubli en mangeant : c'est une erreur.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « عَمْدُهُمَا وَسَهْوُهُمَا سَوَاءٌ فِي الْإِفْسَادِ », exprès ou par oubli, la retraite est perdue (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Khalīl a précisé « de désir » pour suivre l'explication d'Abū l-Ḥasan, dit al-Ḥaṭṭāb."
+    ],
+    divergences: [
+      "Le baiser sur la bouche : al-Dasūqī juge clair qu'il fait perdre la retraite, même sans désir. ʿUlaysh rapporte un avis contraire, puis la réponse d'al-Bannānī, qui rejoint al-Dasūqī."
+    ],
+    exemple: "Mathurin accompagne sa femme jusqu'à l'entrée de la mosquée. Elle part pour trois jours. Il lui tend son sac, l'embrasse sur le front. « Prie pour nous. » Elle sourit, et passe la porte. Trois jours, ce n'est pas si long. Ils se raconteront tout dimanche soir.",
+    erreurs_frequentes: [
+      "Croire que tout redevient permis après le coucher du soleil.",
+      "Reprendre comme si de rien n'était, parce que c'était par oubli.",
+      "S'inquiéter d'un rêve, dont on n'est pas responsable."
+    ],
+    termes: [
+      { ar: "قُبْلَة", translit: "qoubla", def: "Baiser ; sur la bouche, il annule les ablutions même sans plaisir." },
+      { ar: "لَمْس", translit: "lams", def: "Toucher : contact où l'on recherche quelque chose (chaleur, douceur, plaisir) ; il n'annule qu'avec recherche ou sensation de plaisir." }
+    ],
+    quiz: [
+      { q: "Les relations intimes sont-elles permises la nuit, pendant une retraite ?", choix: ["Oui, si l'on est marié", "Oui, hors du ramadan", "Non", "Oui, après le coucher du soleil"], bonne: 2, explication: "« وَإِنْ جَامَعَ فِي لَيْلٍ أَوْ نَهَارٍ » (la Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi l'oubli n'excuse-t-il pas, alors qu'il excuse en partie celui qui mange ?", choix: ["L'oubli n'excuse jamais", "Manger n'est pas interdit par la retraite elle-même", "Manger est moins important", "C'est une punition"], bonne: 1, explication: "« أَنَّ الْأَكْلَ لَيْسَ مِنْ مَحْظُورَاتِ الِاعْتِكَافِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : sur le pas de la porte, Hortense embrasse son mari sur la joue pour lui dire au revoir, sans rien chercher de plus. Il est en retraite. A-t-il tout perdu ?", choix: ["Oui, s'il l'embrasse aussi", "Oui, si c'est le jour", "Oui", "Non"], bonne: 3, explication: "« أَوْ قَبَّلَ زَوْجَتَهُ لِوَدَاعٍ » (al-Kharashī) : sans désir, rien n'est perdu." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "457-458" },
+    alertes: [
+      "« ص » de Mawāhib : « وَقُبْلَةٌ بِشَهْوَةٍ » ; al-Dardīr et les témoins : « وَقُبْلَةِ شَهْوَةٍ » (n° 1911).",
+      "Les textes parlent aussi d'une personne forcée ou endormie. La fiche ne reprend pas ce cas. Personne n'a le droit de contraindre l'autre, même dans un couple : ce rappel est un choix de rédaction.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 544 (Shamela 21604, page 543) ; témoins : al-Kharashī et al-ʿAdawī (91/623–624) ; al-Mawwāq (21611/1055–1056) ; ʿUlaysh (21614/689–690)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-01-11b",
+    kitab: "saw", bab: "02", fasl: "01", ordre: 11,
+    titre: "Même pour une femme sortie à cause de ses règles, et qui a oublié",
+    titre_ar: "وَإِنْ لِحَائِضٍ نَاسِيَةٍ",
+    objectif: "Savoir ce qui reste interdit à la femme qui interrompt sa retraite pour ses règles.",
+    matn: "وَإِنْ لِحَائِضٍ نَاسِيَةٍ",
+    regle_pratique: "Une femme qui a ses règles quitte la mosquée, mais sa retraite n'est pas finie : elle la reprendra. En attendant, relations intimes, baisers et caresses de désir lui restent interdits, même chez elle, et même si elle oublie.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "La retraite est perdue, et elle la recommence depuis le début."
+    },
+    explication: "Elle est rentrée chez elle. Elle ne jeûne plus, elle n'est plus à la mosquée. Elle peut très bien oublier que quelque chose est en cours ! Pourtant, sa retraite n'est pas annulée : elle est en pause. Le lien n'est pas coupé, et l'interdit de la fiche précédente continue. Khalīl a choisi exprès ce cas, le plus difficile à deviner. Elle avait trois bonnes raisons de se croire excusée : elle est sortie, elle ne jeûne pas, et elle a oublié. Malgré tout, la règle tient. Elle vaut aussi pour un homme ou une femme rentré chez soi à cause d'une maladie.",
+    aqwal: [
+      { auteur: "Ibn Yūnus (par al-Mawwāq)", avis: "Si son mari la caresse pendant ses règles, sa retraite est perdue. L'oubli n'y change rien.", statut: "non_precise" },
+      { auteur: "Al-Dasūqī", avis: "Sortie pour ses règles, elle reste tenue de respecter sa retraite.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِئَلَّا يُتَوَهَّمَ أَنَّهَا مَعْذُورَةٌ بِالْخُرُوجِ مِنْ الْمَسْجِدِ وَالْفِطْرِ وَالنِّسْيَانِ », Khalīl le précise pour qu'on ne la croie pas excusée parce qu'elle est sortie, ne jeûne plus et a oublié (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Dardīr et al-Dasūqī étendent la règle à tous ceux qu'une excuse a fait sortir, comme les malades."
+    ],
+    exemple: "Mercredi, Perrine rentre plus tôt que prévu. Ses règles ont commencé. Elle pose son sac et prévient son mari : « Je ne suis pas en vacances de retraite ! J'y retourne dans quelques jours. » Il accroche un petit mot sur le frigo, pour ne pas oublier non plus.",
+    erreurs_frequentes: [
+      "Croire que tout est annulé, parce qu'on a dû rentrer.",
+      "Oublier de prévenir son mari ou sa femme que la retraite continue."
+    ],
+    termes: [
+      { ar: "حَيْض", translit: "ḥayd", def: "Règles, menstrues." }
+    ],
+    quiz: [
+      { q: "Une femme sort de sa retraite à cause de ses règles. Que devient sa retraite ?", choix: ["Elle est en pause, et reprendra ensuite", "Elle est terminée et comptée entière", "Elle est annulée", "Elle passe à son mari"], bonne: 0, explication: "« عَلَيْهَا حُرْمَةُ الِاعْتِكَافِ » (al-Dasūqī) : elle reste liée à sa retraite." },
+      { q: "L'oubli l'excuse-t-il ?", choix: ["Oui", "Oui, la nuit", "Non", "Oui, si elle est chez elle"], bonne: 2, explication: "« وَإِنْ لِحَائِضٍ نَاسِيَةٍ » (Khalīl)." },
+      { q: "Mise en situation : Aurélien est rentré chez lui, malade, au milieu de sa retraite. Il compte la reprendre. Les relations intimes lui sont-elles permises ce soir ?", choix: ["Oui, il est malade", "Non", "Oui, il ne jeûne pas", "Oui, il est chez lui"], bonne: 1, explication: "« بَلْ الْمَرَضُ وَغَيْرُهُ مِنْ الْأَعْذَارِ » (al-Kharashī) : la maladie suit la même règle." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "457" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "Al-Mawwāq ajoute au texte de Khalīl « أَوْ نَائِمَةٍ », « ou endormie » ; la fiche suit al-Dardīr (n° 1912).",
+      "Comment et quand elle reprend sa retraite : voir la fin du chapitre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 545 (Shamela 21604, page 544) ; témoins : al-Kharashī et al-ʿAdawī (91/624) ; al-Mawwāq (21611/1056–1057) ; ʿUlaysh (21614/690)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-01-syn",
+    type: "synthese",
+    kitab: "saw", bab: "02", fasl: "01",
+    titre: "La retraite à la mosquée : ce qu'elle est, et ce qui la rend valable",
+    quiz: [
+      { q: "Combien de temps dure une retraite, au minimum ?", choix: ["Une heure", "Une nuit", "Dix jours", "Un jour et une nuit"], bonne: 3, explication: "Voir la fiche 01." },
+      { q: "Que faut-il faire en plus de rester à la mosquée ?", choix: ["Donner de l'argent", "Jeûner", "Rester debout", "Se taire"], bonne: 1, explication: "Voir la fiche 02." },
+      { q: "Mise en situation : Blandine a un joli coin de prière dans son salon. Peut-elle y faire une retraite ?", choix: ["Oui, si elle ferme la porte", "Oui, c'est réservé aux femmes", "Non, il faut une mosquée ouverte à tous", "Oui, en ramadan"], bonne: 2, explication: "Voir la fiche 04." },
+      { q: "Tu dois la prière du vendredi, et ta retraite dure huit jours. Quelle mosquée choisis-tu ?", choix: ["La plus petite", "Une mosquée où cette prière a lieu", "N'importe laquelle", "Celle de ta famille"], bonne: 1, explication: "Voir la fiche 05." },
+      { q: "Ta mère est malade, et ta retraite était promise. Que fais-tu ?", choix: ["Tu y vas sans perdre ta retraite", "Tu restes, c'est un vœu", "Tu y vas après ta retraite", "Tu vas la voir, puis tu recommenceras"], bonne: 3, explication: "Voir la fiche 07." },
+      { q: "Pour lequel de ces motifs dois-tu sortir ?", choix: ["L'enterrement de ton père, si ta mère est en vie", "Un témoignage", "Une dette à payer", "La visite d'un ami malade"], bonne: 0, explication: "Voir les fiches 07, 08 et 08b." },
+      { q: "Mise en situation : au cinquième jour, Fulbert boit un verre d'eau par oubli. Que fait-il ?", choix: ["Il recommence tout", "Il continue, et ajoute un jour", "Il expie", "Il arrête là"], bonne: 1, explication: "Voir la fiche 09." },
+      { q: "Laquelle de ces choses fait perdre la retraite à coup sûr, même la nuit ?", choix: ["Dormir", "Faire un rêve", "Dîner", "S'enivrer"], bonne: 3, explication: "Voir les fiches 09b et 11." },
+      { q: "Dire du mal d'un absent fait-il perdre la retraite ?", choix: ["Seulement le vendredi", "Non, c'est certain", "Il y a deux lectures", "Oui, c'est certain"], bonne: 2, explication: "Voir la fiche 10." },
+      { q: "Une femme a quitté sa retraite pour ses règles. Qu'est-ce qui lui reste interdit chez elle ?", choix: ["Les relations intimes", "Manger", "Dormir", "Parler"], bonne: 0, explication: "Voir la fiche 11b." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-342 */
 ]);
