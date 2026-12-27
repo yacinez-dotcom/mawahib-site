@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 6 — v1.0
+/* Données — Kitāb al-Ṣiyām, bāb 01 (saw-01) : « بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ » — partie 6 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
    Cette partie : saw-01-06 (ce qui est permis : le voyage, la maladie ; puis le rattrapage).
    v1.0 : unité 334 — saw-01-06-01 à -05, ce qui est permis au jeûneur, puis le voyage (Mawāhib, t. 2, p. 442–445 ;
           al-Dardīr / al-Dasūqī, t. 1, p. 534) (2026-12-27) ; n° 1890 à 1892 ; témoins : al-Kharashī et al-ʿAdawī
-          (91/613–615), al-Mawwāq (21611/1034–1037), ʿUlaysh (21614/670–671). */
+          (91/613–615), al-Mawwāq (21611/1034–1037), ʿUlaysh (21614/670–671).
+   v1.1 : unité 335 — saw-01-06-06 à -08d, la rupture en voyage, la maladie, la grossesse et l'allaitement (Mawāhib, t. 2,
+          p. 445–448 ; al-Dardīr / al-Dasūqī, t. 1, p. 534–536) (2026-12-27) ; n° 1893 à 1896 ; témoins : al-Kharashī et
+          al-ʿAdawī (91/614–615), al-Mawwāq (21611/1037–1041), ʿUlaysh (21614/671–673). */
 App.data.ajouterFiches([
   /* Unité 334 — saw-01-06-01 à -05 : ce qui est permis au jeûneur, puis le voyage */
   {
@@ -354,6 +357,350 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 534 (Shamela 21604, page 533) ; témoins : al-Kharashī et al-ʿAdawī (91/614–615) ; al-Mawwāq (21611/1037) ; ʿUlaysh (21614/671)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-334 */
+  /* Unité 335 — saw-01-06-06 à -08d : rompre en voyage ; la maladie, la grossesse, l'allaitement */
+  {
+    id: "saw-01-06-06",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 6,
+    titre: "Sinon, on rattrape, même un jeûne volontaire",
+    titre_ar: "وَإِلَّا قَضَى وَلَوْ تَطَوُّعًا",
+    objectif: "Savoir ce que doit celui qui a mangé en voyage sans en avoir le droit.",
+    matn: "وَإِلَّا قَضَى وَلَوْ تَطَوُّعًا",
+    regle_pratique: "Tu as rompu ton jeûne en voyage alors qu'une condition manquait ? Tu rattrapes ce jour. C'est vrai aussi pour un jeûne volontaire : le voyage seul ne donne pas le droit de l'interrompre.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le jour rompu se rattrape. Pour un jeûne volontaire, on ne rattrape que si l'on a rompu sans vraie raison."
+    },
+    explication: "En ramadan, tout jour non jeûné se rattrape, qu'on ait eu le droit de manger ou pas. Alors pourquoi Khalīl le répète-t-il ici ? Pour ajouter trois mots : « même un jeûne volontaire ». Imagine. Tu as choisi de jeûner un lundi ordinaire. Tu prends la route, et tu te dis : « Je suis en voyage, je peux manger. » Non ! La dispense du voyage a été donnée pour le ramadan, pas pour les jeûnes que tu choisis toi-même. Si tu romps sans raison, tu dois rattraper ce lundi. Si tu étais malade ou à bout de forces, tu ne dois rien.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Mawwāq)", avis: "Celui qui jeûnait volontairement, puis a rompu en voyage : s'il avait une excuse, il ne rattrape pas ; sinon, il rattrape.", statut: "non_precise" },
+      { auteur: "Al-Ḥaṭṭāb", avis: "Il rattrape dans les deux cas : s'il a commencé à jeûner chez lui, ou s'il l'a décidé en route.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on rattrape, « لِأَنَّ رُخْصَةَ الْفِطْرِ خَاصَّةٌ بِرَمَضَانَ », car la dispense du voyage est réservée au ramadan (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb explique pourquoi Khalīl parle de rattrapage alors que c'est évident pour le ramadan : il prépare la suite de sa phrase, sur le jeûne volontaire."
+    ],
+    divergences: [
+      "Al-Dardīr et al-Dasūqī trouvent la phrase inutile, car Khalīl a déjà donné la règle plus haut. Il aurait suffi, dit al-Dasūqī, d'écrire : « sinon, ce n'est pas permis »."
+    ],
+    exemple: "Perrine jeûne un jeudi de mars, pour elle-même. À onze heures, elle prend le train pour Marseille, et l'odeur des croissants est redoutable. « Je voyage, j'ai le droit ! » Elle en mange un. Le soir, elle apprend que ce droit ne vaut que pour le ramadan. Elle jeûnera un autre jour à la place.",
+    erreurs_frequentes: [
+      "Croire que le voyage autorise à rompre n'importe quel jeûne.",
+      "Oublier de rattraper un jeûne volontaire rompu sans raison."
+    ],
+    termes: [
+      { ar: "رُخْصَة", translit: "roukhsa", def: "Dispense accordée par la Loi en raison d'une difficulté." },
+      { ar: "تَطَوُّع", translit: "tatawwouʿ", def: "Acte d'adoration volontaire, que l'on fait en plus de ce qui est obligatoire." }
+    ],
+    quiz: [
+      { q: "Tu fais un jeûne volontaire et tu pars en voyage. Peux-tu manger, juste parce que tu voyages ?", choix: ["Non", "Oui, si le trajet est beau", "Oui, toujours", "Oui, après midi"], bonne: 0, explication: "« لِأَنَّ رُخْصَةَ الْفِطْرِ خَاصَّةٌ بِرَمَضَانَ » (al-Dardīr)." },
+      { q: "Tu as rompu ce jeûne volontaire en route, sans aucune raison. Que dois-tu ?", choix: ["Rattraper et expier", "Rattraper ce jour", "Donner à manger à un pauvre", "Rien du tout"], bonne: 1, explication: "« ثُمَّ أَفْطَرَ مِنْ غَيْرِ ضَرُورَةٍ فَعَلَيْهِ الْقَضَاءُ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Odilon faisait un jeûne volontaire en voyage. Pris de malaise, il a dû boire. Doit-il rattraper ce jour ?", choix: ["Oui, le lendemain même", "Oui, et il expie", "Non", "Oui, deux jours"], bonne: 2, explication: "« فَإِنْ كَانَ مِنْ عُذْرٍ فَلَا قَضَاءَ عَلَيْهِ » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "445" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 534–535 (Shamela 21604, pages 533–534) ; témoins : al-Kharashī et al-ʿAdawī (91/614–615) ; al-Mawwāq (21611/1037–1038) ; ʿUlaysh (21614/671)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-06-06b",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 6,
+    titre: "Et l'on n'expie pas, sauf si l'on avait décidé de jeûner pendant le voyage",
+    titre_ar: "وَلَا كَفَّارَةَ إلَّا أَنْ يَنْوِيَهُ بِسَفَرٍ",
+    objectif: "Savoir si celui qui a rompu son jeûne de voyage doit aussi expier.",
+    matn: "وَلَا كَفَّارَةَ إلَّا أَنْ يَنْوِيَهُ بِسَفَرٍ",
+    regle_pratique: "Tu as commencé ta journée de ramadan en jeûnant chez toi, tu es parti, puis tu as mangé en route : tu rattrapes, sans expier. Mais si tu avais décidé de jeûner alors que tu étais déjà en voyage, et que tu manges sans excuse, tu rattrapes et tu expies. Et ne mange jamais avant d'être parti.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "On rattrape toujours. On expie si l'on avait décidé de jeûner en voyage, ou si l'on a refusé de jeûner alors que l'on était encore chez soi à l'aube."
+    },
+    explication: "Cela semble à l'envers, non ? Le premier était chez lui, le second était déjà en route, et c'est le second qui doit la كَفَّارَة (kaffâra), l'expiation. Ibn al-Qāsim a expliqué la différence. Le premier était obligé de jeûner, puis le voyage est arrivé dans sa journée : il est devenu quelqu'un qui peut être dispensé. Cela allège sa faute, sans la permettre. Le second avait le choix. Il a refusé la dispense et choisi le jeûne : rien de nouveau ne vient l'excuser. Quant à celui qui n'est pas encore parti, il est comme tout le monde. Une valise prête n'est pas une excuse.",
+    aqwal: [
+      { auteur: "Mālik (Mudawwana, par al-Ḥaṭṭāb)", avis: "Parti après l'aube, puis rompu en route : on rattrape seulement. Jeûne décidé en voyage, puis rompu sans excuse : on rattrape et l'on expie.", statut: "mashhur" },
+      { auteur: "Al-Makhzūmī et Ibn Kināna (par al-Ḥaṭṭāb)", avis: "C'est l'inverse : le premier expie, pas le second.", statut: "qawl" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Celui qui avait décidé de jeûner en voyage n'expie pas, s'il s'est cru autorisé à rompre. Ibn Rushd trouve cet avis plus clair.", statut: "qawl" },
+      { auteur: "Abū al-Ḥasan (par al-Ḥaṭṭāb)", avis: "Encore chez soi à l'aube, sans avoir décidé de jeûner : on rattrape et l'on expie, sans désaccord, que l'on voyage ensuite ou non.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Celui qui jeûnait, puis a mangé avant de partir en se croyant autorisé : quatre avis. Le plus clair, selon lui, est qu'il n'expie pas.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « فَإِنْ بَيَّتَهُ فِيهِ وَأَفْطَرَ كَفَّرَ تَأَوَّلَ أَوْ لَا », celui qui a décidé en voyage de jeûner, puis a rompu, expie, qu'il se soit cru autorisé ou non (al-Dardīr).",
+    tarjih_hattab: "Celui qui mange chez lui, avant de partir, doit expier : c'est pour al-Ḥaṭṭāb l'avis le plus fort, car il est attribué à Mālik.",
+    tanbihat: [
+      "À lire Khalīl au pied de la lettre, une seule personne expie : celle qui a décidé de jeûner en voyage. Al-Ḥaṭṭāb corrige : celui qui était chez lui à l'aube et avait décidé de ne pas jeûner expie aussi. Khalīl, pense-t-il, ne voulait parler que de ceux qui ont mangé en route."
+    ],
+    divergences: [
+      "Celui qui a mangé avant de partir : al-Dardīr le dispense d'expier s'il s'est vraiment cru autorisé et s'il est bien parti le jour même. Dans les autres cas, il expie."
+    ],
+    exemple: "Trois cousins se retrouvent sur une aire d'autoroute, en ramadan. Edwige est partie à neuf heures, en jeûnant ; elle vient de craquer pour un sandwich. Elle rattrapera un jour. Fernand roule depuis la veille. Il avait décidé cette nuit de jeûner, et il a mangé lui aussi, par gourmandise. Il rattrapera, et il expiera. Rosalie, partie avant l'aube, n'avait pas décidé de jeûner : elle rattrapera un jour, c'est tout.",
+    erreurs_frequentes: [
+      "Prendre un petit-déjeuner chez soi parce que l'on part à dix heures.",
+      "Décider de jeûner en voyage, puis changer d'avis à midi.",
+      "Croire que le mot « voyage » efface toutes les expiations."
+    ],
+    termes: [
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." },
+      { ar: "تَبْيِيت", translit: "tabyît", def: "Décider pendant la nuit, avant l'aube, de jeûner le lendemain." }
+    ],
+    quiz: [
+      { q: "Tu jeûnais, tu es parti à dix heures, et tu as mangé en route sans excuse. Que dois-tu, selon l'avis répandu ?", choix: ["Rien", "Rattraper, sans expier", "Rattraper et expier", "Expier seulement"], bonne: 1, explication: "« فَإِنْ أَفْطَرَ بَعْدَ أَنْ سَافَرَ لَزِمَهُ الْقَضَاءُ فَقَطْ » (Mālik, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi celui qui a choisi de jeûner en voyage est-il traité plus sévèrement ?", choix: ["Il voyage plus loin", "Il a mangé plus", "Il aurait dû prévenir quelqu'un", "Il avait le choix, et a choisi de jeûner"], bonne: 3, explication: "« فَاخْتَارَ الصَّوْمَ وَتَرَكَ الرُّخْصَةَ » (Ibn al-Qāsim, par ʿUlaysh)." },
+      { q: "Son train part à onze heures. La veille, Ambroise a décidé de ne pas jeûner, et il déjeune chez lui à huit heures. Que doit-il ?", choix: ["Jeûner l'après-midi", "Rattraper et expier", "Rattraper seulement", "Rien, puisqu'il voyage"], bonne: 1, explication: "« سَوَاءٌ سَافَرَ أَمْ لَا » (Abū al-Ḥasan, par al-Ḥaṭṭāb) : partir ensuite n'y change rien." },
+      { q: "Mise en situation : en voyage depuis trois jours, Célestin a décidé cette nuit de jeûner. À midi, en pleine forme, il hésite devant un restaurant. Que lui dis-tu ?", choix: ["Tiens bon : si tu manges, tu devras expier", "Mange la moitié", "Mange, tu rattraperas", "Vas-y, tu voyages"], bonne: 0, explication: "« فَلْيُكَفِّرْ مَعَ الْقَضَاءِ » (Mālik, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "445-447" },
+    alertes: [
+      "Texte de Mawāhib, p. 447 : « الْمَشْهُورُ أَنَّهُ يَجُوزُ لَهُ الْفِطْرُ », « l'avis répandu est qu'il peut rompre ». Il manque la négation : lire « لَا يَجُوزُ », comme à la p. 445, et puisque l'avis contraire vient juste après (n° 1893).",
+      "Texte de Mawāhib, p. 445 : la phrase d'Ashhab, « إنْ تَأَوَّلَ », « s'il s'est cru autorisé », est coupée. La p. 447 en donne la suite : il n'expie pas (n° 1894).",
+      "Ce segment n'a pas de « ص » à lui : al-Ḥaṭṭāb l'explique avec les segments voisins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 535 (Shamela 21604, page 534) ; témoins : al-Kharashī et al-ʿAdawī (91/614) ; al-Mawwāq (21611/1037–1038) ; ʿUlaysh (21614/671–672)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-06-07",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 7,
+    titre: "Ou si l'on a rompu une fois rentré chez soi",
+    titre_ar: "كَفِطْرِهِ بَعْدَ دُخُولِهِ",
+    objectif: "Savoir ce que doit le voyageur qui jeûnait et qui a mangé une fois rentré.",
+    matn: "كَفِطْرِهِ بَعْدَ دُخُولِهِ",
+    regle_pratique: "Tu avais décidé de jeûner pendant ton voyage, et tu rentres chez toi dans la journée : termine ton jeûne. Si tu manges sans excuse, tu rattrapes ce jour et tu expies.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "On rattrape et l'on expie."
+    },
+    explication: "Ton voyage est fini, et tu jeûnes toujours. Tu n'as plus aucune raison de t'arrêter : tu es chez toi. Rompre ici est donc plus grave encore que rompre en route. Même Ashhab ne lui trouve pas d'excuse. Il en trouvait pourtant une à celui qui s'était cru autorisé à rompre en route. Attention à ne pas confondre avec un autre voyageur, celui qui rentre sans avoir jeûné ce jour-là. Lui avait une bonne raison de manger le matin : il peut continuer jusqu'au soir.",
+    aqwal: [
+      { auteur: "Mālik et Ashhab (par al-Ḥaṭṭāb)", avis: "On rattrape et l'on expie, que l'on ait mangé au début ou à la fin de la journée. « Personne n'est excusé » dans un cas pareil, dit Ashhab.", statut: "non_precise" },
+      { auteur: "Al-Ḥaṭṭāb", avis: "D'après ce que disent les savants, il n'y a pas de désaccord.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il expie aussi, à plus forte raison, car « وَهَذَا أَفْطَرَ فِي الْحَضَرِ », il a rompu chez lui (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Khalīl aurait pu se passer de cette phrase : si l'on expie pour avoir rompu en route, on expie d'autant plus après être rentré. Ibn Ghāzī pense qu'il a voulu citer les deux cas que donnaient les anciens."
+    ],
+    divergences: [],
+    exemple: "Solange rentre de Bordeaux vers seize heures. Elle a jeûné tout le trajet. À peine la porte ouverte, son fils sort un gâteau du four. « Mange, maman, tu étais en voyage ! » Elle rit. « J'étais, justement. Garde-m'en une part pour ce soir. »",
+    erreurs_frequentes: [
+      "Se croire encore en voyage une fois rentré.",
+      "Confondre avec celui qui ne jeûnait pas ce jour-là, et qui peut continuer de manger."
+    ],
+    termes: [
+      { ar: "حَضَر", translit: "hadar", def: "Résidence : le fait d'être chez soi, par opposition au voyage." },
+      { ar: "كَفَّارَة", translit: "kaffâra", def: "Expiation : acte imposé pour réparer certaines fautes, comme nourrir des pauvres ou jeûner." }
+    ],
+    quiz: [
+      { q: "Tu jeûnais en voyage. Tu rentres à quinze heures et tu manges, sans excuse. Que dois-tu ?", choix: ["Rattraper seulement", "Expier seulement", "Rien", "Rattraper et expier"], bonne: 3, explication: "« فَيَلْزَمُهُ الْقَضَاءُ وَالْكَفَّارَةُ بِلَا خِلَافٍ » (al-Ḥaṭṭāb)." },
+      { q: "Pourquoi est-ce plus grave que de rompre en route ?", choix: ["On mange davantage", "On n'est plus en voyage", "La maison est plus calme", "Il est plus tard"], bonne: 1, explication: "« وَهَذَا أَفْطَرَ فِي الْحَضَرِ » (al-Dardīr)." },
+      { q: "Mise en situation : Armand rentre à midi. Parti avant l'aube, il n'a pas jeûné ce matin. Peut-il déjeuner chez lui ?", choix: ["Oui, s'il se cache", "Non, il doit expier", "Oui, il ne jeûnait pas", "Non, il jeûne jusqu'au soir"], bonne: 2, explication: "« بَيَّتَ الصِّيَامَ فِي السَّفَرِ ثُمَّ دَخَلَ الْقَرْيَةَ فَأَفْطَرَ » (al-Ḥaṭṭāb) : la règle vise celui qui jeûnait. Pour Armand, voir saw-01-01-25." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "445-447" },
+    alertes: [
+      "ʿUlaysh précise où le voyage s'arrête : dans sa ville, là où vit son épouse, ou là où l'on a décidé de rester quatre jours.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 535 (Shamela 21604, page 534) ; témoins : al-Kharashī et al-ʿAdawī (91/614) ; al-Mawwāq (21611/1038) ; ʿUlaysh (21614/672)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-06-08",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 8,
+    titre: "Le malade qui craint d'aller plus mal, ou de guérir plus tard, peut ne pas jeûner",
+    titre_ar: "وَبِمَرَضٍ خَافَ زِيَادَتَهُ أَوْ تَمَادِيهِ",
+    objectif: "Savoir quand une maladie permet de ne pas jeûner.",
+    matn: "وَبِمَرَضٍ خَافَ زِيَادَتَهُ أَوْ تَمَادِيهِ",
+    regle_pratique: "Tu es malade, et tu crains que jeûner aggrave ta maladie, la fasse durer, ou te fatigue beaucoup ? Tu as le droit de ne pas jeûner. Demande à un médecin de confiance. Tu rattraperas après ta guérison.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Les jours non jeûnés se rattrapent après la guérison."
+    },
+    explication: "« La religion de Dieu est facilité », dit Ashhab en parlant du malade. Pas besoin d'être à l'article de la mort. Il suffit de craindre que le jeûne empire les choses, ou retarde la guérison. Comment le savoir ? Un médecin compétent te l'a dit. Ou tu l'as déjà vécu. Ou bien c'est arrivé à quelqu'un qui a la même constitution que toi. Une grosse مَشَقَّة (machaqqa), une vraie peine, suffit aussi, quand on est malade. Mālik raconte avoir vu Rabīʿa manger pendant une maladie qu'un autre aurait supportée : chacun est jugé selon ses propres forces. Et si tu vas bien, mais que tu as peur de tomber malade ? La réponse est discutée : voir plus bas.",
+    aqwal: [
+      { auteur: "Avis répandu (al-Burzulī, par al-Ḥaṭṭāb)", avis: "Quand on craint moins que la mort, ne pas jeûner est permis.", statut: "mashhur" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Le malade qui pourrait jeûner, mais avec peine et fatigue, ne jeûne pas.", statut: "non_precise" },
+      { auteur: "Ibn Abī Zayd (par al-Ḥaṭṭāb)", avis: "Il peut manger s'il craint pour sa maladie, sa vue ou un autre organe. On croit le médecin digne de confiance.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "S'il craint que la maladie dure, ou qu'une autre arrive, il n'a pas le droit de jeûner ; mais s'il jeûne, son jeûne compte.", statut: "qawl" },
+      { auteur: "Certains anciens (par al-Ḥaṭṭāb)", avis: "Toute maladie, même légère, permet de ne pas jeûner.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : c'est permis si l'on craint, « لِقَوْلِ طَبِيبٍ عَارِفٍ أَوْ تَجْرِبَةٍ », d'après un médecin compétent ou par expérience, que la maladie empire ou dure (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Une personne atteinte d'un mal qui ne guérit pas ne jeûne pas non plus, si le jeûne lui nuit. C'est vrai pour tout jeûne, et pas seulement celui du ramadan (Ibn Abī Zayd)."
+    ],
+    divergences: [
+      "Tu es en bonne santé et tu crains de tomber malade en jeûnant : l'avis répandu, dit al-Dasūqī, ne permet pas de manger, car la maladie ne viendra peut-être pas. Al-ʿAdawī penche au contraire pour la permission, si des gens compétents le confirment.",
+      "Tu es en bonne santé, mais le jeûne te fatigue beaucoup : la simple fatigue ne suffit pas, selon l'avis répandu (al-Dasūqī). D'autres le permettent aussi."
+    ],
+    exemple: "Tiphaine a une bronchite. Le médecin lui prescrit un traitement matin, midi et soir, et beaucoup d'eau. « Mais c'est le ramadan ! » « Alors guérissez d'abord. En jeûnant, vous en auriez pour trois semaines. » Elle mange, elle dort, elle guérit. En hiver, quand les jours seront courts, elle rattrapera.",
+    erreurs_frequentes: [
+      "Jeûner contre l'avis de son médecin, par fierté.",
+      "Croire qu'il faut être mourant pour avoir le droit de manger.",
+      "Arrêter de jeûner pour une fatigue ordinaire, sans être malade."
+    ],
+    termes: [
+      { ar: "مَشَقَّة", translit: "machaqqa", def: "Difficulté, peine ; selon son degré, elle fait tomber ou non une obligation." }
+    ],
+    quiz: [
+      { q: "Quand un malade peut-il ne pas jeûner ?", choix: ["S'il craint d'aller plus mal ou de guérir plus tard", "S'il va mourir, et seulement alors", "S'il s'ennuie", "S'il a reçu de la visite"], bonne: 0, explication: "« خَافَ زِيَادَتَهُ أَوْ تَمَادِيهِ » (Khalīl)." },
+      { q: "Comment peut-on savoir que le jeûne aggravera la maladie ?", choix: ["En attendant d'aller très mal", "En lisant l'heure", "En tirant au sort", "Par un médecin compétent, ou par expérience"], bonne: 3, explication: "« لِقَوْلِ طَبِيبٍ عَارِفٍ أَوْ تَجْرِبَةٍ » (al-Dardīr)." },
+      { q: "Pourquoi Mālik raconte-t-il que Rabīʿa a mangé pendant une maladie ?", choix: ["Pour parler d'un remède", "Pour dire qu'il a eu tort", "Pour montrer que chacun a ses propres forces", "Pour se moquer de lui"], bonne: 2, explication: "« إنَّمَا ذَلِكَ بِقَدْرِ طَاقَةِ النَّاسِ » (Mālik, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Norbert a une forte fièvre. Son médecin lui demande de boire toute la journée. C'est le ramadan. Que fait-il ?", choix: ["Il boit, et ne rattrape jamais", "Il boit, et rattrape après sa guérison", "Il boit, et expie", "Il jeûne quand même"], bonne: 1, explication: "« وَدِينُ اللَّهِ يُسْرٌ » (Ashhab, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "447-448" },
+    alertes: [
+      "« ص » de Mawāhib : « أَوْ بِمَرَضٍ » ; al-Dardīr et les autres : « وَبِمَرَضٍ ». Le sens est le même (n° 1843).",
+      "Texte d'al-Dasūqī (21604/534) : « الْقَصْرُ بِسَبَبِ مَرَضٍ », « raccourcir la prière à cause d'une maladie » ; lire « الْفِطْرُ », « ne pas jeûner », le sujet de la phrase (n° 1895).",
+      "Cette fiche ne remplace pas un avis médical. Celui qui suit un traitement, ou qui a une maladie longue, en parle à son médecin avant de jeûner.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 535 (Shamela 21604, page 534) ; témoins : al-Kharashī et al-ʿAdawī (91/615) ; al-Mawwāq (21611/1039–1040) ; ʿUlaysh (21614/672)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-06-08b",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 8,
+    titre: "Et il doit rompre s'il craint pour sa vie, ou un grave dommage",
+    titre_ar: "وَوَجَبَ إنْ خَافَ هَلَاكًا أَوْ شَدِيدَ أَذًى",
+    objectif: "Savoir quand il est obligatoire de manger ou de boire.",
+    matn: "وَوَجَبَ إنْ خَافَ هَلَاكًا أَوْ شَدِيدَ أَذًى",
+    regle_pratique: "Si tu crains que le jeûne mette ta vie en danger, ou abîme gravement ton corps, comme ta vue ou ton audition, tu dois rompre ton jeûne. Ce n'est plus un choix, c'est une obligation, même si tu étais en bonne santé le matin.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Continuer de jeûner est interdit. Le jour rompu se rattrape."
+    },
+    explication: "Il y a un moment où jeûner devient une faute. Le Coran dit : « Ne vous jetez pas vous-mêmes dans la perte. » Protéger sa vie est un devoir, et ce devoir passe avant le jeûne. On n'attend pas d'être sûr, ni que le malheur arrive : la crainte sérieuse suffit. La règle ne vise pas seulement les malades. Un ouvrier en plein soleil, un marcheur perdu, une personne qui sent venir le malaise : tous doivent boire. Personne ne discute ce point quand la vie est en jeu, dit al-Burzulī.",
+    aqwal: [
+      { auteur: "Al-Burzulī (par al-Ḥaṭṭāb)", avis: "Aucun désaccord, si l'on craint de mourir.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Mawwāq)", avis: "Il est interdit de jeûner malade, quand cela mène à la mort ou à un grave dommage.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : rompre est obligatoire, « لِوُجُوبِ حِفْظِ النَّفْسِ », car on doit protéger sa vie (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Quinze heures, la canicule. Gisèle a des crampes, la tête qui tourne, et sent qu'elle va tomber. Son mari l'installe à l'ombre, lui tend de l'eau et appelle les secours. « Et mon jeûne ? » demande-t-elle. « Ton jeûne te demande de vivre. Bois. »",
+    erreurs_frequentes: [
+      "Attendre de s'évanouir pour boire.",
+      "Croire que tenir à tout prix est plus pieux.",
+      "Penser que la règle ne vise que les personnes déjà malades."
+    ],
+    termes: [
+      { ar: "رُخْصَة", translit: "roukhsa", def: "Dispense accordée par la Loi en raison d'une difficulté." }
+    ],
+    quiz: [
+      { q: "Tu crains sérieusement pour ta vie si tu continues de jeûner. Que dois-tu faire ?", choix: ["Rompre ton jeûne, c'est obligatoire", "Choisir ce que tu préfères", "Attendre le coucher du soleil", "Continuer, c'est plus beau"], bonne: 0, explication: "« وَوَجَبَ إنْ خَافَ هَلَاكًا أَوْ شَدِيدَ أَذًى » (Khalīl)." },
+      { q: "Faut-il attendre que le danger soit là pour manger ou boire ?", choix: ["Non, mais il faut trois témoins", "Oui, toujours", "Non, une crainte sérieuse suffit", "Oui, sauf le vendredi"], bonne: 2, explication: "« فَمُجَرَّدُ الْخَوْفِ كَافٍ فِي وُجُوبِ الْفِطْرِ » (al-Kharashī)." },
+      { q: "Mise en situation : en pleine randonnée, Rosalie a la tête qui tourne et voit trouble. Elle jeûne, et elle n'était pas malade. Que fait-elle ?", choix: ["Elle attend le soir", "Elle ne boit pas, car elle n'est pas malade", "Elle accélère pour rentrer", "Elle boit, mange et demande de l'aide"], bonne: 3, explication: "« لِمَرِيضٍ وَصَحِيحٍ » (al-Dardīr) : pour le malade comme pour celui qui se portait bien." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "447-448" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib : al-Ḥaṭṭāb en parle avec la maladie. L'explication suit surtout al-Dardīr et les témoins.",
+      "L'exemple décrit une urgence : dans un cas pareil, on appelle les secours sans attendre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 535 (Shamela 21604, page 534) ; témoins : al-Kharashī et al-ʿAdawī (91/615) ; al-Mawwāq (21611/1039–1040) ; ʿUlaysh (21614/672)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-06-08c",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 8,
+    titre: "Même règle pour la femme enceinte, ou qui allaite, si elle craint pour l'enfant",
+    titre_ar: "كَحَامِلٍ وَمُرْضِعٍ لَمْ يُمْكِنْهَا اسْتِئْجَارٌ أَوْ غَيْرُهُ خَافَتَا عَلَى وَلَدَيْهِمَا",
+    objectif: "Savoir quand une femme enceinte ou qui allaite peut ne pas jeûner.",
+    matn: "كَحَامِلٍ وَمُرْضِعٍ لَمْ يُمْكِنْهَا اسْتِئْجَارٌ أَوْ غَيْرُهُ خَافَتَا عَلَى وَلَدَيْهِمَا",
+    regle_pratique: "Tu es enceinte ou tu allaites, et tu crains que ton jeûne rende ton enfant malade ? Tu as le droit de ne pas jeûner. Si tu crains pour sa vie, ou un grave dommage, tu dois manger. Il en va de même si tu crains pour toi. Tu rattraperas ces jours plus tard.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Les jours se rattrapent. Celle qui allaitait nourrit en plus un pauvre par jour, selon la Mudawwana ; la femme enceinte, non."
+    },
+    explication: "Pour l'école malikite, la grossesse compte comme une maladie, et l'allaitement lui ressemble. On retrouve donc les deux degrés vus plus haut. Crainte d'une maladie : c'est permis. Crainte de la mort ou d'un mal grave : c'est obligatoire. Pour la mère qui allaite, la مُرْضِع (mourdiʿ), les textes ajoutent une question : quelqu'un d'autre peut-il nourrir l'enfant ? À leur époque, on engageait une nourrice. Si l'enfant l'accepte, et que l'on peut la payer, la mère jeûne. Sinon, elle mange. Et si l'enfant ne risque rien, mais que la mère est à bout ? Al-Lakhmī lui donne le choix, et d'autres savants l'approuvent.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Le jeûne est obligatoire s'il n'est pas pénible. S'il est dur, sans danger, la femme choisit. Si elle craint une maladie pour elle ou pour l'enfant, elle ne doit pas jeûner.", statut: "non_precise" },
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "La femme enceinte rattrape, sans nourrir de pauvre, car elle est comme une malade. Celle qui allaite rattrape et nourrit un pauvre par jour.", statut: "mashhur" },
+      { auteur: "Le Mukhtaṣar (par al-Mawwāq)", avis: "Celle qui allaite n'a pas non plus à nourrir de pauvre. Al-Mawwāq rapporte que c'est jugé meilleur.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par ʿUlaysh)", avis: "Celle qui allaite et que l'allaitement épuise peut ne pas jeûner, même sans craindre pour l'enfant.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : « فَيَجُوزُ فِطْرُهُمَا إنْ خَافَتَا عَلَيْهِ الْمَرَضَ أَوْ زِيَادَتَهُ », c'est permis si elles craignent que l'enfant tombe malade ou aille plus mal ; obligatoire si elles craignent sa mort ou un mal grave (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "À lire Khalīl au pied de la lettre, la fatigue seule ne suffit pas. Al-Dasūqī et ʿUlaysh rappellent qu'al-Lakhmī la juge suffisante pour ces deux femmes, et que Khalīl lui-même penche pour cet avis dans un autre livre."
+    ],
+    exemple: "Edwige est enceinte de sept mois. Après trois jours de jeûne, elle a des vertiges, et elle s'inquiète. Sa sage-femme est claire : « Mangez, et buvez. » Edwige culpabilise un peu. Sa grand-mère la rassure : « Tu n'es pas en train de fuir le ramadan. Tu prends soin de quelqu'un. Tu rattraperas quand il fera ses nuits. »",
+    erreurs_frequentes: [
+      "Jeûner malgré un risque pour l'enfant, par peur du regard des autres.",
+      "Croire que ces jours n'ont pas à être rattrapés.",
+      "Penser que la grossesse interdit toujours de jeûner : si tout va bien et que ce n'est pas pénible, on jeûne."
+    ],
+    termes: [
+      { ar: "مُرْضِع", translit: "mourdiʿ", def: "Mère qui allaite son enfant." },
+      { ar: "حَمْل", translit: "haml", def: "Grossesse." }
+    ],
+    quiz: [
+      { q: "Une femme enceinte craint que son jeûne rende son enfant malade. Que peut-elle faire ?", choix: ["Ne pas jeûner, et ne jamais rattraper", "Ne pas jeûner, et rattraper plus tard", "Jeûner quand même, c'est obligatoire", "Jeûner un jour sur deux, sans rattraper"], bonne: 1, explication: "« كَحَامِلٍ وَمُرْضِعٍ » (Khalīl) : même règle que pour le malade." },
+      { q: "Et si elle craint pour la vie de l'enfant ?", choix: ["Elle doit expier", "Elle jeûne jusqu'à midi", "Elle choisit", "Elle doit manger"], bonne: 3, explication: "« وَيَجِبُ إنْ خَافَتَا هَلَاكًا أَوْ شَدِيدَ أَذًى » (al-Dardīr)." },
+      { q: "Pourquoi la femme enceinte n'a-t-elle pas à nourrir un pauvre ?", choix: ["Le pauvre pourrait refuser", "Elle nourrit déjà son enfant", "Elle est considérée comme une malade", "Elle est trop fatiguée pour cuisiner"], bonne: 2, explication: "« لِأَنَّهَا مَرِيضَةٌ » (la Mudawwana, par al-Mawwāq)." },
+      { q: "Mise en situation : Tiphaine allaite son bébé de deux mois, qui ne prend que le sein. Depuis qu'elle jeûne, elle a peu de lait, et il maigrit. Que fait-elle ?", choix: ["Elle mange, et consulte vite un médecin", "Elle jeûne un jour sur deux", "Elle boit seulement le soir", "Elle attend la fin du ramadan"], bonne: 0, explication: "« أَوْ مِنْ قِلَّةِ اللَّبَنِ بِسَبَبِ صَوْمِ الْمُرْضِعِ » (al-Dasūqī) : le manque de lait est justement le cas prévu." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "447-448" },
+    alertes: [
+      "Ce segment n'a pas de paragraphe à lui dans Mawāhib : la page donnée est celle du passage voisin, sur la maladie. L'explication suit al-Dardīr et les témoins.",
+      "Les textes parlent d'une nourrice. Ils ne disent rien du biberon ni du lait en poudre. Une mère n'arrête pas d'allaiter sur la foi de cette fiche : elle en parle à un médecin ou à une sage-femme.",
+      "Al-Dasūqī (21604/535) cite Ibn Rushd avec, deux fois, une condition que ʿUlaysh n'a pas : « يُمْكِنْهَا الْإِرْضَاعُ », précédé d'une négation, « elle ne peut pas allaiter ». On attendrait plutôt « sans pouvoir engager une nourrice ». La fiche suit ʿUlaysh (n° 1896).",
+      "Le pauvre nourri par celle qui allaite : la quantité est donnée avec le rattrapage, plus loin dans cette partie.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 535–536 (Shamela 21604, pages 534–535) ; témoins : al-Kharashī et al-ʿAdawī (91/615) ; al-Mawwāq (21611/1040) ; ʿUlaysh (21614/673)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-01-06-08d",
+    kitab: "saw", bab: "01", fasl: "06", ordre: 8,
+    titre: "Qui paie la nourrice ?",
+    titre_ar: "وَالْأُجْرَةُ فِي مَالِ الْوَلَدِ ثُمَّ هَلْ فِي مَالِ الْأَبِ أَوْ مَالِهَا تَأْوِيلَانِ",
+    objectif: "Savoir qui paie la nourrice, quand la mère jeûne.",
+    matn: "وَالْأُجْرَةُ فِي مَالِ الْوَلَدِ ثُمَّ هَلْ فِي مَالِ الْأَبِ أَوْ مَالِهَا تَأْوِيلَانِ",
+    regle_pratique: "Quand on engage une nourrice pour que la mère puisse jeûner, on la paie d'abord avec l'argent de l'enfant, s'il en a. Sinon, c'est le père qui paie. Si le père n'a rien, c'est la mère.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Rien de plus n'est précisé dans le passage."
+    },
+    explication: "Un bébé qui a de l'argent ? Cela arrive : il a pu hériter, ou recevoir un cadeau. Son lait fait partie de sa نَفَقَة (nafaqa), ce qu'il faut pour vivre, et l'on prend donc d'abord sur ce qui lui appartient. S'il n'a rien, deux explications s'opposent. Pour l'une, le père paie, puisque c'est à lui d'entretenir son enfant. Pour l'autre, c'est la mère : elle devait allaiter, et la nourrice la remplace. La première l'emporte. Le débat ne se pose que si la mère était tenue d'allaiter. Si elle ne l'était pas, par exemple parce qu'elle est définitivement divorcée, tout le monde dit que le père paie.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "On prend sur l'argent de l'enfant, puis du père, puis de la mère.", statut: "rajih" },
+      { auteur: "Sanad (par al-Kharashī)", avis: "Si l'enfant n'a rien, la mère paie : la nourrice remplace l'allaitement qu'elle devait.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : si l'enfant n'a rien, on prend sur l'argent du père, « وَهُوَ الرَّاجِحُ », et c'est l'avis le plus fort (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Khalīl parle de deux façons de comprendre la Mudawwana. Al-Dasūqī le corrige : ce sont deux avis de savants, et Khalīl aurait dû ne garder que le premier."
+    ],
+    exemple: "Anatole et Blandine viennent d'avoir une fille. Son arrière-grand-père lui a laissé une petite somme. Ils engagent quelqu'un pour la nourrir le temps du ramadan. « On paie avec quoi ? » demande Blandine. « Avec ce qu'elle a reçu, répond Anatole. Et quand il n'y en aura plus, c'est moi. »",
+    erreurs_frequentes: [
+      "Faire payer la mère en premier.",
+      "Oublier que l'enfant peut avoir de l'argent à lui."
+    ],
+    termes: [
+      { ar: "نَفَقَة", translit: "nafaqa", def: "Entretien : ce que l'on doit à un proche pour vivre, nourriture, vêtement et logement." },
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." }
+    ],
+    quiz: [
+      { q: "Qui paie d'abord la nourrice ?", choix: ["La mère", "Les voisins", "L'enfant, s'il a de l'argent", "Le père, toujours"], bonne: 2, explication: "« وَالْأُجْرَةُ فِي مَالِ الْوَلَدِ » (Khalīl)." },
+      { q: "L'enfant n'a rien. Qui paie, selon l'avis le plus fort ?", choix: ["Les deux, moitié-moitié", "La mère", "Personne", "Le père"], bonne: 3, explication: "« لِأَنَّ نَفَقَتَهُ حِينَئِذٍ عَلَيْهِ » (al-Dardīr) : l'entretien de l'enfant revient alors au père." },
+      { q: "Mise en situation : ni le bébé ni son père n'ont d'argent. La mère, elle, en a. Qui paie la nourrice ?", choix: ["La mère", "L'imam", "Le père, à crédit", "Personne, le bébé attend"], bonne: 0, explication: "« فَإِنْ لَمْ يَكُنْ فَمَالِ الْأُمِّ » (al-Lakhmī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "447-448" },
+    alertes: [
+      "Ce segment n'a pas de paragraphe à lui dans Mawāhib : la page donnée est celle du passage voisin. L'explication suit al-Dardīr et les témoins.",
+      "Dans l'édition d'al-Kharashī, « أَوْ مَالُهَا » au lieu de « أَوْ مَالِهَا » : le sens ne change pas (n° 1844).",
+      "Engager une nourrice est devenu rare. La fiche garde la règle ; pour un cas réel, on demande conseil.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 536 (Shamela 21604, page 535) ; témoins : al-Kharashī et al-ʿAdawī (91/615) ; al-Mawwāq (21611/1040–1041) ; ʿUlaysh (21614/673)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-335 */
 ]);
