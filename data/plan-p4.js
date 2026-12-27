@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 4 — v1.0 — appelée par data/manifeste.js juste après data/plan-p3.js (B0 v1.5, contrat v1.20).
+/* Données — Plan du cours, suite 4 — v1.1 — appelée par data/manifeste.js juste après data/plan-p3.js (B0 v1.5, contrat v1.20).
    Complète le plan par App.data.completerPlan. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p3.js (v1.21, ≈ 191 Ko) est figé.
    v1.0 : le livre du jeûne. Bāb saw-01 (« بَابٌ يَثْبُتُ رَمَضَانُ بِكَمَالِ شَعْبَانَ … »), 159 segments : 118 lemmes du « ص » de Mawāhib
@@ -6,7 +6,11 @@
           al-Dardīr (t. 1, p. 509–541, Shamela 21604/508–540), contrôlés sur al-Kharashī (91/588–619), al-Mawwāq (21611/973–1050),
           ʿUlaysh (21614/630–684) et le Mukhtaṣar seul (11355/90–92) (unité 314, n° 1819 à 1850).
           Khalīl ne coupe pas ce bāb en fuṣūl : les sept parties sont un découpage par thème, comme pour zak-01-01 à -06.
-          Bāb saw-02 (la retraite à la mosquée) : annoncé, à détailler. */
+          Bāb saw-02 (la retraite à la mosquée) : annoncé, à détailler.
+   v1.1 : bāb saw-02 (« بَابٌ الِاعْتِكَافُ نَافِلَةٌ … ») détaillé, 62 segments : 34 lemmes du « ص » de Mawāhib (t. 2, p. 454–464,
+          Shamela 569/1004–1014) et 28 segments sans « ص », d'après al-Dardīr (t. 1, p. 541–552, Shamela 21604/540–551), contrôlés
+          sur al-Kharashī (91/620–633), al-Mawwāq (21611/1051–1067), ʿUlaysh (21614/685–707) et le Mukhtaṣar seul (11355/93–94)
+          (unité 340, n° 1909 à 1928). Quatre parties, découpées par thème : Khalīl ne coupe pas ce bāb en fuṣūl. */
 App.data.completerPlan({
   kutub: [
     {
@@ -241,12 +245,99 @@ App.data.completerPlan({
           titre: "La retraite à la mosquée (iʿtikâf)",
           titre_ar: "بَابٌ الِاعْتِكَافُ نَافِلَةٌ",
           fusul: [
-            /* saw-02-01 — t. 2, p. 454–464 (569/1004–1014) ; al-Dardīr, t. 1, à partir de la p. 541 (21604/540) ; masāʾil à relever */
+            /* saw-02-01 — t. 2, p. 454–457 (569/1004–1007) — 11 lemmes du « ص », 5 segments sans « ص » */
             {
               id: "saw-02-01",
-              titre: "La retraite à la mosquée",
-              titre_ar: "الِاعْتِكَافُ",
-              masail: []
+              titre: "Ce qu'est la retraite, et ce qui la rend valable",
+              titre_ar: "حُكْمُ الِاعْتِكَافِ وَشُرُوطُ صِحَّتِهِ",
+              masail: [
+                { id: "saw-02-01-01", titre: "Se retirer à la mosquée pour adorer Dieu est recommandé", titre_ar: "الِاعْتِكَافُ نَافِلَةٌ" }, /* t. 2, p. 454 */
+                { id: "saw-02-01-01b", titre: "Il faut être musulman, et assez grand pour comprendre", titre_ar: "وَصِحَّتُهُ لِمُسْلِمٍ مُمَيِّزٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 541 */
+                { id: "saw-02-01-02", titre: "Il faut jeûner, quel que soit le jeûne", titre_ar: "بِمُطْلَقِ صَوْمٍ" }, /* t. 2, p. 454 ; « ص » : « وَصِحَّتُهُ بِمُطْلَقِ صَوْمٍ » */
+                { id: "saw-02-01-03", titre: "Même pour une retraite promise par un vœu", titre_ar: "وَلَوْ نَذْرًا" }, /* t. 2, p. 455 */
+                { id: "saw-02-01-04", titre: "Il faut être dans une mosquée", titre_ar: "وَمَسْجِدٍ" }, /* t. 2, p. 455 */
+                { id: "saw-02-01-05", titre: "Et dans une grande mosquée du vendredi, si la prière du vendredi tombe pendant la retraite", titre_ar: "إلَّا لِمَنْ فَرْضُهُ الْجُمُعَةُ وَتَجِبُ بِهِ فَالْجَامِعُ مِمَّا تَصِحُّ فِيهِ الْجُمُعَةُ" }, /* t. 2, p. 455 ; « ص » : « وَتَجِبُ بِهِ » (n° 1909) */
+                { id: "saw-02-01-06", titre: "Sinon, on sort pour le vendredi, et la retraite est perdue", titre_ar: "وَإِلَّا خَرَجَ وَبَطَلَ" }, /* t. 2, p. 455 */
+                { id: "saw-02-01-07", titre: "On sort aussi pour son père ou sa mère malade, et la retraite est perdue", titre_ar: "كَمَرَضِ أَبَوَيْهِ" }, /* t. 2, p. 456 */
+                { id: "saw-02-01-08", titre: "Mais non pour leur enterrement, si tous deux sont morts", titre_ar: "لَا جِنَازَتِهِمَا مَعًا" }, /* t. 2, p. 456 ; « ص » : « وَلَا » (n° 1910) */
+                { id: "saw-02-01-08b", titre: "Ni pour témoigner : on témoigne depuis la mosquée", titre_ar: "وَكَشَهَادَةٍ وَإِنْ وَجَبَتْ وَلْتُؤَدَّ بِالْمَسْجِدِ أَوْ تُنْقَلْ عَنْهُ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 543 */
+                { id: "saw-02-01-08c", titre: "Quitter l'islam annule la retraite", titre_ar: "وَكَرِدَّةٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 543 */
+                { id: "saw-02-01-09", titre: "Et rompre exprès son jeûne", titre_ar: "وَكَمُبْطِلٍ صَوْمَهُ" }, /* t. 2, p. 456 */
+                { id: "saw-02-01-09b", titre: "Et s'enivrer, même la nuit", titre_ar: "وَكَسُكْرِهِ لَيْلًا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 544 */
+                { id: "saw-02-01-10", titre: "Les autres fautes graves annulent-elles la retraite ? Deux lectures", titre_ar: "وَفِي إلْحَاقِ الْكَبَائِرِ بِهِ تَأْوِيلَانِ" }, /* t. 2, p. 457 */
+                { id: "saw-02-01-11", titre: "Pas de rapports, ni de baiser ou de caresse de désir, même la nuit", titre_ar: "وَبِعَدَمِ وَطْءٍ وَقُبْلَةِ شَهْوَةٍ وَلَمْسٍ وَمُبَاشَرَةٍ" }, /* t. 2, p. 457 ; « ص » : « وَقُبْلَةٌ بِشَهْوَةٍ » (n° 1911) */
+                { id: "saw-02-01-11b", titre: "Même pour une femme sortie à cause de ses règles, et qui a oublié", titre_ar: "وَإِنْ لِحَائِضٍ نَاسِيَةٍ" } /* sans « ص » ; al-Dardīr, t. 1, p. 545 (n° 1912) */
+              ]
+            },
+            /* saw-02-02 — t. 2, p. 458–460 (569/1008–1010) — 8 lemmes du « ص », 8 segments sans « ص » */
+            {
+              id: "saw-02-02",
+              titre: "L'accord des proches, le vœu et la durée",
+              titre_ar: "الْإِذْنُ وَالنَّذْرُ وَمُدَّةُ الِاعْتِكَافِ",
+              masail: [
+                { id: "saw-02-02-01", titre: "Le mari qui a permis à sa femme de promettre une retraite ne peut plus l'en empêcher", titre_ar: "وَإِنْ أَذِنَ لِعَبْدٍ أَوْ امْرَأَةٍ فِي نَذْرٍ فَلَا مَنْعَ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 545 */
+                { id: "saw-02-02-01b", titre: "Ni interrompre une retraite volontaire qu'il a permise, une fois commencée", titre_ar: "كَغَيْرِهِ إنْ دَخَلَا" }, /* sans « ص » ; al-Dardīr, t. 1, p. 545 */
+                { id: "saw-02-02-02", titre: "Une femme divorcée ou veuve finit d'abord ce qu'elle avait commencé : la retraite, ou son délai d'attente", titre_ar: "وَأَتَمَّتْ مَا سَبَقَ مِنْهُ أَوْ عِدَّةٍ" }, /* t. 2, p. 458 (n° 1913) */
+                { id: "saw-02-02-02b", titre: "Sauf si elle est entrée en état de pèlerinage", titre_ar: "إلَّا أَنْ تُحْرِمَ وَإِنْ بِعِدَّةِ مَوْتٍ فَيَنْفُذُ وَتَبْطُلُ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 545 */
+                { id: "saw-02-02-03", titre: "L'esclave empêché de tenir son vœu le tient une fois libre (droit ancien)", titre_ar: "وَإِنْ مَنَعَ عَبْدَهُ نَذْرًا فَعَلَيْهِ إنْ عَتَقَ" }, /* t. 2, p. 458 (n° 1914) */
+                { id: "saw-02-02-03b", titre: "L'esclave qui rachète sa liberté peut faire une courte retraite (droit ancien)", titre_ar: "وَلَا يُمْنَعُ مُكَاتَبٌ يَسِيرَهُ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 546 */
+                { id: "saw-02-02-04", titre: "On a promis une nuit : on doit aussi le jour", titre_ar: "وَلَزِمَ يَوْمٌ إنْ نَذَرَ لَيْلَةً" }, /* t. 2, p. 458 */
+                { id: "saw-02-02-05", titre: "On a promis une partie de journée : on ne doit rien", titre_ar: "لَا بَعْضَ يَوْمٍ" }, /* t. 2, p. 459 */
+                { id: "saw-02-02-05b", titre: "Les jours promis se suivent, si l'on n'a rien précisé", titre_ar: "وَتَتَابُعُهُ فِي مُطْلَقِهِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 546 */
+                { id: "saw-02-02-05c", titre: "Une fois entré, on doit le nombre de jours que l'on avait décidé", titre_ar: "وَمَنْوِيُّهُ حِينَ دُخُولِهِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 546 */
+                { id: "saw-02-02-06", titre: "Promettre de « rester près de la mosquée », c'est promettre une retraite", titre_ar: "كَمُطْلَقِ الْجِوَارِ" }, /* t. 2, p. 459 */
+                { id: "saw-02-02-07", titre: "Mais rester seulement le jour n'oblige que si on l'a promis à voix haute", titre_ar: "لَا النَّهَارِ فَقَطْ فَبِاللَّفْظِ" }, /* t. 2, p. 459 (n° 1915) */
+                { id: "saw-02-02-07b", titre: "Et l'on n'est alors pas obligé de jeûner", titre_ar: "وَلَا يَلْزَمُ فِيهِ حِينَئِذٍ صَوْمٌ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 547 */
+                { id: "saw-02-02-08", titre: "Doit-on finir le jour où l'on est entré ? Deux lectures", titre_ar: "وَفِي يَوْمِ دُخُولِهِ تَأْوِيلَانِ" }, /* t. 2, p. 459 (n° 1916) */
+                { id: "saw-02-02-09", titre: "On a promis de jeûner dans une ville de garde, au bord de la mer : on y va", titre_ar: "وَإِتْيَانُ سَاحِلٍ لِنَاذِرِ صَوْمٍ بِهِ مُطْلَقًا" }, /* t. 2, p. 460 (n° 1917) */
+                { id: "saw-02-02-09b", titre: "Pour une retraite promise ailleurs, on ne voyage que vers les trois grandes mosquées", titre_ar: "وَالْمَسَاجِدِ الثَّلَاثَةِ فَقَطْ لِنَاذِرِ عُكُوفٍ بِهَا وَإِلَّا فَبِمَوْضِعِهِ" } /* sans « ص » ; al-Dardīr, t. 1, p. 547 */
+              ]
+            },
+            /* saw-02-03 — t. 2, p. 461–463 (569/1011–1013) — 10 lemmes du « ص », 6 segments sans « ص » */
+            {
+              id: "saw-02-03",
+              titre: "Ce qui est déconseillé, et ce qui est permis pendant la retraite",
+              titre_ar: "مَا يُكْرَهُ لِلْمُعْتَكِفِ وَمَا يَجُوزُ",
+              masail: [
+                { id: "saw-02-03-01", titre: "Il est déconseillé de manger hors de la mosquée", titre_ar: "وَكُرِهَ أَكْلُهُ خَارِجَ الْمَسْجِدِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 547 */
+                { id: "saw-02-03-02", titre: "Et d'entrer en retraite sans avoir prévu de quoi vivre", titre_ar: "وَاعْتِكَافُهُ غَيْرَ مَكْفِيٍّ" }, /* t. 2, p. 461 (n° 1918) */
+                { id: "saw-02-03-02b", titre: "Et de passer chez soi, même pour ses besoins", titre_ar: "وَدُخُولُهُ مَنْزِلَهُ وَإِنْ لِغَائِطٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 548 */
+                { id: "saw-02-03-02c", titre: "Et de passer son temps à étudier", titre_ar: "وَاشْتِغَالُهُ بِعِلْمٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 548 */
+                { id: "saw-02-03-03", titre: "Et de beaucoup écrire, même le Coran", titre_ar: "وَكِتَابَتُهُ وَإِنْ مُصْحَفًا إنْ كَثُرَ" }, /* t. 2, p. 461 ; « ص » : « وَإِنْ كَثُرَ » (n° 1919) */
+                { id: "saw-02-03-04", titre: "Et de faire autre chose que prier, réciter le Coran et évoquer Dieu", titre_ar: "وَفِعْلُ غَيْرِ ذِكْرٍ وَصَلَاةٍ وَتِلَاوَةٍ" }, /* t. 2, p. 461 (n° 1920) */
+                { id: "saw-02-03-05", titre: "Comme visiter un malade ou suivre un enterrement, même tout près", titre_ar: "كَعِيَادَةٍ وَجِنَازَةٍ وَلَوْ لَاصَقَتْ" }, /* t. 2, p. 461 */
+                { id: "saw-02-03-05b", titre: "Ou monter au minaret ou sur le toit pour l'appel à la prière", titre_ar: "وَصُعُودُهُ لِتَأْذِينٍ بِمَنَارٍ أَوْ سَطْحٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 548 */
+                { id: "saw-02-03-06", titre: "Peut-on être l'imam de la mosquée pendant sa retraite ?", titre_ar: "وَتَرَتُّبُهُ لِلْإِمَامَةِ" }, /* t. 2, p. 462 (n° 1921) */
+                { id: "saw-02-03-07", titre: "Il est déconseillé au juge de l'en faire sortir, sauf s'il se cache pour ne pas payer", titre_ar: "وَإِخْرَاجُهُ لِحُكُومَةٍ إنْ لَمْ يَلُدَّ بِهِ" }, /* t. 2, p. 462 (n° 1922) */
+                { id: "saw-02-03-08", titre: "On peut faire réciter le Coran à quelqu'un, ou l'écouter", titre_ar: "وَجَازَ إقْرَاءُ قُرْآنٍ" }, /* t. 2, p. 462 */
+                { id: "saw-02-03-08b", titre: "Et prendre des nouvelles de son voisin, sans se déplacer", titre_ar: "وَسَلَامُهُ عَلَى مَنْ بِقُرْبِهِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 549 */
+                { id: "saw-02-03-09", titre: "Et se parfumer", titre_ar: "وَتَطَيُّبُهُ" }, /* t. 2, p. 462 */
+                { id: "saw-02-03-09b", titre: "Et se marier, ou marier quelqu'un, sans quitter sa place", titre_ar: "وَأَنْ يَنْكِحَ وَيُنْكِحَ بِمَجْلِسِهِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 549 */
+                { id: "saw-02-03-10", titre: "Et se couper les ongles ou la moustache, quand on est sorti se laver", titre_ar: "وَأَخْذُهُ إذَا خَرَجَ لِكَغُسْلِ جُمُعَةٍ ظُفْرًا أَوْ شَارِبًا" }, /* t. 2, p. 462 */
+                { id: "saw-02-03-11", titre: "Et attendre dehors que son vêtement soit lavé et sec", titre_ar: "وَانْتِظَارُ غَسْلِ ثَوْبِهِ أَوْ تَجْفِيفِهِ" } /* t. 2, p. 463 (n° 1923) */
+              ]
+            },
+            /* saw-02-04 — t. 2, p. 463–464 (569/1013–1014) — 5 lemmes du « ص », 9 segments sans « ص » */
+            {
+              id: "saw-02-04",
+              titre: "Ce qui est recommandé, la nuit du destin, et reprendre sa retraite",
+              titre_ar: "مَا يُنْدَبُ لِلْمُعْتَكِفِ وَلَيْلَةُ الْقَدْرِ وَالْبِنَاءُ",
+              masail: [
+                { id: "saw-02-04-01", titre: "Il est recommandé de prévoir un vêtement de rechange", titre_ar: "وَنُدِبَ إعْدَادُ ثَوْبٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 550 */
+                { id: "saw-02-04-02", titre: "Et de rester à la mosquée la nuit de la fête", titre_ar: "وَمُكْثُهُ لَيْلَةَ الْعِيدِ" }, /* t. 2, p. 463 (n° 1924) */
+                { id: "saw-02-04-02b", titre: "Et d'entrer avant le coucher du soleil", titre_ar: "وَدُخُولُهُ قَبْلَ الْغُرُوبِ وَصَحَّ إنْ دَخَلَ قَبْلَ الْفَجْرِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 550 */
+                { id: "saw-02-04-02c", titre: "Et de rester dix jours", titre_ar: "وَاعْتِكَافُ عَشَرَةٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 550 (n° 1925) */
+                { id: "saw-02-04-03", titre: "Et de s'installer au fond de la mosquée", titre_ar: "وَبِآخِرِ الْمَسْجِدِ" }, /* t. 2, p. 463 */
+                { id: "saw-02-04-03b", titre: "Et de choisir le ramadan, surtout ses dix derniers jours", titre_ar: "وَبِرَمَضَانَ وَبِالْعَشْرِ الْأَخِيرِ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 550 (n° 1926) */
+                { id: "saw-02-04-04", titre: "À cause de la nuit du destin : est-elle toujours en ramadan ?", titre_ar: "لِلَيْلَةِ الْقَدْرِ الْغَالِبَةِ بِهِ وَفِي كَوْنِهَا بِالْعَامِ أَوْ بِرَمَضَانَ خِلَافٌ" }, /* t. 2, p. 463 */
+                { id: "saw-02-04-04b", titre: "Elle change de date ; dans le hadith, « la septième » se compte à partir de la fin", titre_ar: "وَانْتَقَلَتْ وَالْمُرَادُ بِكَسَابِعَةٍ مَا بَقِيَ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 551 */
+                { id: "saw-02-04-04c", titre: "Après un évanouissement ou une perte de raison, on reprend là où l'on s'était arrêté", titre_ar: "وَبَنَى بِزَوَالِ إغْمَاءٍ أَوْ جُنُونٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 551 */
+                { id: "saw-02-04-04d", titre: "De même si la maladie, les règles ou un jour de fête ont empêché de jeûner", titre_ar: "كَأَنْ مُنِعَ مِنْ الصَّوْمِ لِمَرَضٍ أَوْ حَيْضٍ أَوْ عِيدٍ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 551–552 */
+                { id: "saw-02-04-04e", titre: "Sorti pour une excuse, on respecte encore les règles de la retraite", titre_ar: "وَخَرَجَ وَعَلَيْهِ حُرْمَتُهُ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 552 */
+                { id: "saw-02-04-05", titre: "Si l'on tarde à revenir, tout est à refaire", titre_ar: "وَإِنْ أَخَّرَهُ بَطَلَ" }, /* t. 2, p. 464 */
+                { id: "saw-02-04-05b", titre: "Sauf la nuit et le jour de la fête", titre_ar: "إلَّا لَيْلَةَ الْعِيدِ وَيَوْمَهُ" }, /* sans « ص » ; al-Dardīr, t. 1, p. 552 (n° 1927) */
+                { id: "saw-02-04-06", titre: "Poser comme condition de ne rien rattraper ne sert à rien", titre_ar: "وَإِنْ اشْتَرَطَ سُقُوطَ الْقَضَاءِ لَمْ يُفِدْهُ" } /* t. 2, p. 464 ; « ص » : « لَمْ يُعِدْهُ » (n° 1928) */
+              ]
             }
           ]
         }
