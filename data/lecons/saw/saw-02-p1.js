@@ -1,12 +1,15 @@
-/* Données — Kitāb al-Ṣiyām, bāb 02 (saw-02) : « بَابٌ الِاعْتِكَافُ نَافِلَةٌ » (la retraite à la mosquée) — partie 1 — v1.1
+/* Données — Kitāb al-Ṣiyām, bāb 02 (saw-02) : « بَابٌ الِاعْتِكَافُ نَافِلَةٌ » (la retraite à la mosquée) — partie 1 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 1.
-   Cette partie : saw-02-01 (ce qu'est la retraite, et ce qui la rend valable).
+   Ce fichier : saw-02-01 (ce qu'est la retraite, et ce qui la rend valable) ; saw-02-02 (l'accord des proches, le vœu et la durée).
    v1.0 : unité 341 — saw-02-01-01 à -07 (Mawāhib, t. 2, p. 454–456 ; al-Dardīr / al-Dasūqī, t. 1, p. 541–543)
           (2026-12-27) ; n° 1929 à 1933 ; témoins : al-Kharashī et al-ʿAdawī (91/620–622), al-Mawwāq (21611/1051–1054),
           ʿUlaysh (21614/685–687).
    v1.1 : unité 342 — saw-02-01-08 à -11b, et la synthèse saw-02-01-syn (Mawāhib, t. 2, p. 456–458 ; al-Dardīr /
-          al-Dasūqī, t. 1, p. 543–545) (2026-12-27) ; n° 1934 et 1935. Fin de la partie saw-02-01. */
+          al-Dasūqī, t. 1, p. 543–545) (2026-12-27) ; n° 1934 et 1935. Fin de la partie saw-02-01.
+   v1.2 : unité 343 — saw-02-02-01 à -05 (Mawāhib, t. 2, p. 458–459 ; al-Dardīr / al-Dasūqī, t. 1, p. 545–546)
+          (2026-12-27) ; n° 1936. Début de la partie saw-02-02.
+          Astérisques parasites retirés de saw-02-01-03, -07 et -09. */
 App.data.ajouterFiches([
   /* Unité 341 — saw-02-01-01 à -07 : la retraite à la mosquée */
   {
@@ -175,7 +178,7 @@ App.data.ajouterFiches([
     muatamad: "Confirmé : « بَلْ يَجُوزُ فِعْلُهُ فِي رَمَضَانَ وَغَيْرِهِ عَلَى الْمَشْهُورِ », on peut la faire en ramadan ou à un autre moment, selon l'avis répandu (al-Dardīr).",
     tarjih_hattab: null,
     tanbihat: [
-      "Un commentateur avait compris : « même si le **jeûne** a été promis ». Al-Ḥaṭṭāb corrige : il s'agit de la **retraite** promise."
+      "Un commentateur avait compris : « même si le jeûne a été promis ». Al-Ḥaṭṭāb corrige : il s'agit de la retraite promise."
     ],
     divergences: [
       "Ibn ʿArafa (par ʿUlaysh) signale qu'un savant, Ibn Zarqūn, n'a pas retrouvé cet avis chez Mālik lui-même."
@@ -386,7 +389,7 @@ App.data.ajouterFiches([
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "456" },
     alertes: [
-      "Texte de Mawāhib (569/1006) : « أَنَّ مَرَضَ الْأَبَوَيْنِ لَا يَخْرُجُ لَهُ » ; il manque « أَحَدِ » : on pourrait croire que l'on ne sort pas pour **un seul** des deux, « et ce n'est pas le cas », dit al-Ḥaṭṭāb, qui venait d'écrire le contraire (n° 1932).",
+      "Texte de Mawāhib (569/1006) : « أَنَّ مَرَضَ الْأَبَوَيْنِ لَا يَخْرُجُ لَهُ » ; il manque « أَحَدِ » : on pourrait croire que l'on ne sort pas pour un seul des deux, « et ce n'est pas le cas », dit al-Ḥaṭṭāb, qui venait d'écrire le contraire (n° 1932).",
       "Texte de Mawāhib (569/1006) : « لِتَخْلِيصِ الْغُرَمَاءِ أَوْ الْهَرَمِيِّ » ; lire « الْغَرْقَى وَالْهَدْمَى », « sauver ceux qui se noient ou sont sous les décombres », comme chez al-Kharashī (n° 1933).",
       "Les textes parlent d'une visite. Ils ne disent rien du téléphone.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 543 (Shamela 21604, page 542) ; témoins : al-Kharashī et al-ʿAdawī (91/622) ; al-Mawwāq (21611/1054) ; ʿUlaysh (21614/687)."
@@ -558,7 +561,7 @@ App.data.ajouterFiches([
       "D'habitude, celui qui mange par oubli pendant un jeûne volontaire ne doit rien. Ici, il remplace le jour : la retraite rend ce jeûne plus fort."
     ],
     divergences: [
-      "Al-Ḥaṭṭāb pense qu'il manque des mots dans la phrase. Al-Dardīr la lit autrement : « comme **celui qui** gâche son jeûne », donc exprès. Les deux arrivent à la même règle."
+      "Al-Ḥaṭṭāb pense qu'il manque des mots dans la phrase. Al-Dardīr la lit autrement : « comme celui qui gâche son jeûne », donc exprès. Les deux arrivent à la même règle."
     ],
     exemple: "Deuxième jour. Philibert prend une datte dans le plat du voisin, la croque, et s'arrête net. On est en plein après-midi ! Il avait complètement oublié. Le voisin rit doucement : « Tu n'as rien perdu. Tu resteras un jour de plus avec nous. » Philibert repose le noyau. Finalement, l'idée ne lui déplaît pas.",
     erreurs_frequentes: [
@@ -793,6 +796,383 @@ App.data.ajouterFiches([
       { q: "Une femme a quitté sa retraite pour ses règles. Qu'est-ce qui lui reste interdit chez elle ?", choix: ["Les relations intimes", "Manger", "Dormir", "Parler"], bonne: 0, explication: "Voir la fiche 11b." }
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-342 */
+  /* Unité 343 — saw-02-02-01 à -05 : l'accord des proches, une nuit ou un jour promis */
+  {
+    id: "saw-02-02-01",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 1,
+    titre: "Le mari qui a permis à sa femme de promettre une retraite ne peut plus l'en empêcher",
+    titre_ar: "وَإِنْ أَذِنَ لِعَبْدٍ أَوْ امْرَأَةٍ فِي نَذْرٍ فَلَا مَنْعَ",
+    objectif: "Savoir qu'un accord donné pour une retraite promise ne se reprend pas.",
+    matn: "وَإِنْ أَذِنَ لِعَبْدٍ أَوْ امْرَأَةٍ فِي نَذْرٍ فَلَا مَنْعَ",
+    regle_pratique: "Un mari a dit oui quand sa femme a voulu promettre une retraite à des dates précises : une fois la promesse faite, il ne peut plus l'empêcher de la tenir.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "L'empêchement n'est pas permis : la femme peut tenir sa promesse."
+    },
+    explication: "Une retraite, ce sont des jours et des nuits loin de la maison. Le sujet concerne donc le couple. Voilà pourquoi les textes demandent un accord, quand le mari a besoin de la présence de sa femme. Mais un accord engage celui qui le donne. Il a dit oui, elle a promis à Dieu des jours précis : il n'a plus le droit de revenir en arrière. Et si elle a promis sans fixer de date ? Rien ne presse alors. Il peut lui demander d'attendre un meilleur moment. La promesse, elle, reste à tenir. Si elle sait que son mari n'a pas ce besoin, elle fait sa retraite sans rien demander.",
+    aqwal: [
+      { auteur: "Al-Dardīr", avis: "L'accord porte sur des dates précises : l'empêcher n'est plus permis. Sans date, il peut faire attendre.", statut: "non_precise" },
+      { auteur: "Al-Dasūqī", avis: "Quand le mari n'a pas besoin de sa présence, elle fait sa retraite sans lui demander, même longue.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَيْ لَا يَجُوزُ الْمَنْعُ », l'empêcher n'est pas permis (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Kharashī dit que le mari ne peut pas empêcher une courte retraite. Al-Dasūqī le conteste : sans accord, il le peut, même si elle est courte."
+    ],
+    exemple: "« Les trois derniers jours de ramadan, je peux ? » demande Apolline en février. « Bien sûr », répond Raoul. Elle le promet à Dieu. Le ramadan arrive, et Raoul fait la moue : son frère vient dîner. Puis il se reprend. Il avait dit oui. Il cuisinera lui-même.",
+    erreurs_frequentes: [
+      "Donner son accord à la légère, puis le retirer.",
+      "Promettre des dates sans en avoir parlé à son mari ou à sa femme."
+    ],
+    termes: [
+      { ar: "إِذْن", translit: "idhn", def: "Permission." },
+      { ar: "نَذْر", translit: "nadhr", def: "Vœu par lequel on s'oblige à une œuvre." }
+    ],
+    quiz: [
+      { q: "Un mari a donné son accord, et sa femme a promis des jours précis. Peut-il changer d'avis ?", choix: ["Oui, avant le premier soir", "Oui, s'il a une bonne raison", "Non", "Oui, à tout moment"], bonne: 2, explication: "« فَلَا مَنْعَ » (Khalīl)." },
+      { q: "Elle a promis une retraite, avec son accord, mais sans date. Que peut-il demander ?", choix: ["De la faire à la maison", "D'attendre un autre moment", "D'annuler la promesse", "De la faire à sa place"], bonne: 1, explication: "« لِأَنَّهُ لَيْسَ عَلَى الْفَوْرِ » (al-Dardīr) : rien n'oblige à le faire tout de suite." },
+      { q: "Mise en situation : le mari de Capucine est en mission à l'étranger pour un mois. Elle sait qu'il n'a pas besoin de sa présence. Doit-elle attendre son accord pour une retraite ?", choix: ["Oui, toujours", "Oui, hors du ramadan", "Non", "Oui, si elle dure plus d'un jour"], bonne: 2, explication: "« فَيَجُوزُ لَهَا أَنْ تَعْتَكِفَ بِغَيْرِ إذْنِهِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "458" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "Le texte parle aussi de l'esclave et de son maître : c'est du droit ancien, non repris ici.",
+      "Les textes lus ici ne parlent que de l'accord du mari. Ils ne disent rien de la demande inverse. Conseiller à chacun d'en parler à l'autre est un choix de rédaction.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 545 (Shamela 21604, page 544) ; témoins : al-Kharashī et al-ʿAdawī (91/624–625) ; al-Mawwāq (21611/1057) ; ʿUlaysh (21614/690)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-01b",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 1,
+    titre: "Ni interrompre une retraite volontaire qu'il a permise, une fois commencée",
+    titre_ar: "كَغَيْرِهِ إنْ دَخَلَا",
+    objectif: "Savoir qu'une retraite commencée avec un accord ne s'interrompt pas.",
+    matn: "كَغَيْرِهِ إنْ دَخَلَا",
+    regle_pratique: "Si la retraite est volontaire, le mari peut changer d'avis tant qu'elle n'a pas commencé. Dès que sa femme y est entrée avec son accord, il ne peut plus l'arrêter.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "L'interruption n'est pas permise : la femme poursuit sa retraite."
+    },
+    explication: "Ici, aucune promesse faite à Dieu. Juste une envie, et un « d'accord ». Le moment qui compte n'est donc plus la promesse, mais le premier pas dans la mosquée. Avant, tout peut encore se discuter : un enfant malade, une visite, un oubli. Après, c'est trop tard. Elle a commencé quelque chose pour Dieu, et il l'avait accepté. Tu te souviens de la fiche précédente ? La règle est la même, seul le moment change : là, on ne revient plus en arrière dès la promesse ; ici, dès l'entrée.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "S'il a donné son accord, il ne peut plus l'interrompre une fois qu'elle a commencé.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Il peut l'empêcher tant qu'elle n'a pas commencé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : al-Dardīr applique la condition « une fois commencé » à l'accord donné « فِي غَيْرِ نَذْرٍ بَلْ فِي تَطَوُّعٍ », hors de toute promesse, pour une action volontaire.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Et s'ils ne sont pas d'accord sur ce qui a été dit ? Sur l'existence de la promesse, on croit la femme (al-Dasūqī). Sur l'existence de l'accord, on croit le mari (al-ʿAdawī)."
+    ],
+    exemple: "Le sac d'Ombeline attend dans l'entrée. Jeudi soir, son mari l'appelle, gêné : il doit partir en urgence, et les enfants sont petits. Elle soupire, puis défait le sac. « La semaine prochaine, alors. » S'il avait appelé une heure plus tard, elle aurait déjà été à la mosquée, et la réponse aurait été différente.",
+    erreurs_frequentes: [
+      "Demander à sa femme de rentrer au milieu d'une retraite que l'on avait acceptée.",
+      "Croire qu'un accord donné pour une action volontaire ne peut jamais changer, même avant le début."
+    ],
+    termes: [
+      { ar: "إِذْن", translit: "idhn", def: "Permission." }
+    ],
+    quiz: [
+      { q: "La retraite est volontaire, et le mari est d'accord. Jusqu'à quand peut-il changer d'avis ?", choix: ["Jusqu'à ce qu'elle commence", "Il ne peut jamais", "Jusqu'au dernier jour", "Jusqu'au premier matin"], bonne: 0, explication: "« لَهُ مَنْعُهُمَا مَا لَمْ يَدْخُلَا » (Ibn Rushd, par al-Mawwāq)." },
+      { q: "Quelle différence avec la retraite promise à des dates précises ?", choix: ["Là, il peut toujours l'arrêter", "Aucune", "Là, il n'y a pas besoin d'accord", "Là, c'est la promesse qui compte, pas l'entrée"], bonne: 3, explication: "« وَإِنْ لَمْ يَدْخُلَا فِيهَا » (al-Kharashī) : pour la promesse, même si elle n'a pas commencé." },
+      { q: "Mise en situation : Zélie est à la mosquée depuis hier, avec l'accord de son mari. Il lui demande de rentrer, parce qu'il s'ennuie. En a-t-il le droit ?", choix: ["Non", "Oui, s'il insiste", "Oui, elle n'avait rien promis", "Oui, après la prière du soir"], bonne: 0, explication: "« فَلَيْسَ لَهُ قَطْعُهُ إنْ دَخَلَا » (la Mudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "458" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "Les textes parlent d'un droit, non d'une urgence. Si un enfant ou un proche a besoin d'elle, elle en juge ; pour un parent malade, voir saw-02-01-07.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 545 (Shamela 21604, page 544) ; témoins : al-Kharashī et al-ʿAdawī (91/624) ; al-Mawwāq (21611/1057) ; ʿUlaysh (21614/690–691)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-02",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 2,
+    titre: "Une femme divorcée ou veuve finit d'abord ce qu'elle avait commencé : la retraite, ou son délai d'attente",
+    titre_ar: "وَأَتَمَّتْ مَا سَبَقَ مِنْهُ أَوْ عِدَّةٍ",
+    objectif: "Savoir quoi faire quand un divorce ou un deuil arrive près d'une retraite.",
+    matn: "وَأَتَمَّتْ مَا سَبَقَ مِنْهُ أَوْ عِدَّةٍ",
+    regle_pratique: "Une femme apprend son divorce, ou la mort de son mari, pendant sa retraite : elle finit sa retraite, puis passe chez elle le reste du délai d'attente. Si le délai avait déjà commencé, elle le termine d'abord.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage pour la femme qui sort avant la fin."
+    },
+    explication: "Après un divorce ou la mort de son mari, une femme attend un certain temps avant de pouvoir se remarier. C'est la عِدَّة (ʿidda). Pendant ce temps, elle vit chez elle. Or une retraite se passe à la mosquée. On ne peut pas être aux deux endroits ! La règle est simple : ce qui a commencé en premier passe en premier. Elle était en retraite ? Elle va jusqu'au bout, puis rentre. Elle était déjà en délai d'attente ? Elle reste chez elle, et fera sa retraite ensuite. Si elle l'avait promise pour des dates précises, elle fait les jours qui restent. S'il n'en reste aucun, elle ne doit rien.",
+    aqwal: [
+      { auteur: "Mālik (la Mudawwana, par al-Mawwāq)", avis: "Elle finit sa retraite, puis rentre chez elle pour le reste du délai. Si le divorce est arrivé avant, elle attend la fin du délai.", statut: "non_precise" },
+      { auteur: "Ibn Yūnus (par al-Ḥaṭṭāb)", avis: "Elle avait promis un mois précis, et le délai commence avant ce mois. Il a d'abord pensé qu'elle reste chez elle et jeûne ce mois. Puis il a pensé qu'elle va à la mosquée.", statut: "qawl" },
+      { auteur: "Ibn Rushd (par ʿUlaysh)", avis: "Dans ce cas, elle reste chez elle : c'est l'avis juste.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : « فَتَتَمَادَى عَلَى اعْتِكَافِهَا », elle poursuit sa retraite ; et « فَتَسْتَمِرُّ فِي مَنْزِلِ عِدَّتِهَا », elle reste chez elle si le délai a commencé avant (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Elle était sortie pour ses règles, et le divorce arrive à ce moment-là : elle retourne quand même finir sa retraite. C'est comme si elle avait été à la mosquée.",
+      "Sur le mois promis d'avance, al-Ḥaṭṭāb note que ʿAbd al-Ḥaqq ne cite que le premier avis d'Ibn Yūnus. Pour ʿUlaysh, cela montre lequel est le plus fort."
+    ],
+    divergences: [],
+    exemple: "Vendredi soir, le mari d'Églantine s'éteint à l'hôpital. Elle est en retraite depuis la veille. On lui annonce la nouvelle doucement, dans un coin tranquille. Elle pleure longtemps. Une femme reste assise près d'elle. Il lui reste une nuit et un jour. Elle les passe à prier pour lui, puis sa fille vient la chercher et la ramène à la maison.",
+    erreurs_frequentes: [
+      "Commencer une retraite pendant son délai d'attente.",
+      "Croire que la retraite remplace le délai d'attente : les deux se font."
+    ],
+    termes: [
+      { ar: "عِدَّة", translit: "ʿidda", def: "Délai de viduité : période que la femme divorcée ou veuve attend avant de pouvoir se remarier." }
+    ],
+    quiz: [
+      { q: "Un divorce arrive pendant la retraite. Que fait la femme ?", choix: ["Elle rentre tout de suite", "Elle finit sa retraite, puis rentre", "Elle n'a plus de délai à respecter", "Elle recommence sa retraite"], bonne: 1, explication: "« فَلْتَمْضِ عَلَى اعْتِكَافِهَا تُتِمُّهُ » (Mālik, par al-Mawwāq)." },
+      { q: "Une femme est déjà en délai d'attente. Quand peut-elle faire une retraite ?", choix: ["Quand le délai est fini", "Jamais", "La nuit seulement", "Tout de suite"], bonne: 0, explication: "« فَلَا تَعْتَكِفُ حَتَّى تَحِلَّ » (la Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : pendant son délai d'attente, Lucille a vu passer toutes les dates d'une retraite promise après le divorce. Que doit-elle ?", choix: ["Le double des jours", "Une expiation", "Une autre retraite", "Rien"], bonne: 3, explication: "« فَلَا قَضَاءَ عَلَيْهَا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "458" },
+    alertes: [
+      "Dernier mot du segment : « عِدَّةً » (« ص » de Mawāhib et al-Kharashī), « عِدَّةٌ » (al-Mawwāq et ʿUlaysh), « عِدَّةٍ » (al-Dardīr, suivi ici). Même sens (n° 1913).",
+      "La durée du délai et ce qu'il demande sont traités dans un autre livre du Mukhtaṣar.",
+      "L'exemple ne décide pas pour une vraie famille en deuil. Les textes ne parlent pas de l'enterrement du mari : on demande conseil.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 545 (Shamela 21604, page 544) ; témoins : al-Kharashī et al-ʿAdawī (91/624) ; al-Mawwāq (21611/1057) ; ʿUlaysh (21614/691–692)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-02b",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 2,
+    titre: "Sauf si elle est entrée en état de pèlerinage",
+    titre_ar: "إلَّا أَنْ تُحْرِمَ وَإِنْ بِعِدَّةِ مَوْتٍ فَيَنْفُذُ وَتَبْطُلُ",
+    objectif: "Savoir ce qui se passe si une femme entre en pèlerinage pendant son délai d'attente.",
+    matn: "إلَّا أَنْ تُحْرِمَ وَإِنْ بِعِدَّةِ مَوْتٍ فَيَنْفُذُ وَتَبْطُلُ",
+    regle_pratique: "Pendant son délai d'attente, une femme ne commence pas de pèlerinage. Si elle l'a fait quand même, son entrée en pèlerinage compte : elle part et va au bout. Son délai continue pendant ce temps.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Commencer est une faute, mais le pèlerinage est valable et doit être mené à son terme."
+    },
+    explication: "La règle précédente disait : ce qui est commencé d'abord passe d'abord. Voici l'exception. Une femme en délai d'attente prononce son intention de pèlerinage. Elle n'aurait pas dû. Mais une fois entrée dans cet état, on n'en sort pas d'un simple geste. Alors elle part. Ce qu'elle perd, c'est l'obligation de dormir chez elle. Le délai, lui, court toujours : les jours du voyage comptent, et elle finit le reste au retour. Elle ne peut toujours pas se remarier avant la fin. C'est vrai après un divorce, et même après la mort du mari.",
+    aqwal: [
+      { auteur: "Abū l-Ḥasan (par al-Ḥaṭṭāb)", avis: "Si elle y entre après la mort de son mari, cela compte, mais elle a désobéi.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Ce n'est « pas valable » pour elle d'y entrer avant la fin du délai.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « إحْرَامُهَا مَعَ إثْمِهَا فَتَخْرُجُ لَهُ », cela compte, avec une faute, et elle part (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Les deux avis semblent opposés. Khalīl les rapproche dans at-Tawḍīḥ : quand Ibn Rushd dit « pas valable », il veut peut-être dire « pas permis »."
+    ],
+    divergences: [
+      "Et une femme en retraite qui entre en état de pèlerinage ? Al-Dardīr : elle finit sa retraite, sauf si elle risque de manquer le ḥajj ; mais si la retraite est obligatoire et le ḥajj volontaire, elle finit la retraite. Al-Dasūqī rapporte que deux savants, Abū l-Ḥasan et Abū ʿImrān, ne font pas cette exception."
+    ],
+    exemple: "Garance a divorcé il y a trois semaines. Une agence l'appelle : une place s'est libérée pour une ʿumra. Elle hésite, la valise déjà ouverte sur le lit. Puis elle rappelle : « Gardez mon nom pour le prochain groupe. » Elle n'a encore rien commencé. Elle peut attendre sans rien perdre.",
+    erreurs_frequentes: [
+      "Partir, en croyant que le pèlerinage efface le délai d'attente.",
+      "Abandonner en route un pèlerinage déjà commencé, parce qu'on apprend la règle trop tard."
+    ],
+    termes: [
+      { ar: "مُحْرِم", translit: "mouhrim", def: "Pèlerin en état de sacralisation (iḥrām)." },
+      { ar: "عِدَّة", translit: "ʿidda", def: "Délai de viduité : période que la femme divorcée ou veuve attend avant de pouvoir se remarier." }
+    ],
+    quiz: [
+      { q: "Une femme en délai d'attente est entrée en état de pèlerinage. Que fait-elle ?", choix: ["Elle attend la fin du délai pour partir", "Elle annule tout", "Elle va au bout", "Elle envoie quelqu'un à sa place"], bonne: 2, explication: "« فَيَنْفُذُ » (Khalīl)." },
+      { q: "Que devient son délai d'attente ?", choix: ["Il repart de zéro au retour", "Il continue pendant le voyage", "Il est réduit de moitié", "Il est effacé"], bonne: 1, explication: "« لَا أَصْلُ الْعِدَّةِ » (al-Dardīr) : elle perd l'obligation de dormir chez elle, pas le délai." },
+      { q: "Mise en situation : Philomène est veuve depuis un mois. Elle veut commencer une ʿumra la semaine prochaine. Que lui dit la règle ?", choix: ["Pars, le pèlerinage passe toujours avant", "Pars, mais sans dormir en route", "Attends la fin de ton délai", "Pars, une veuve n'a pas de délai"], bonne: 2, explication: "« حَتَّى تَنْقَضِيَ الْعِدَّةُ » (Ibn Rushd, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "458" },
+    alertes: [
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib, mais al-Ḥaṭṭāb en parle dans son deuxième avertissement, sous la fiche précédente.",
+      "Les textes ne parlent pas de billets déjà payés, ni d'un visa. Pour un cas réel, on demande conseil.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 545 (Shamela 21604, page 544) ; témoins : al-Kharashī et al-ʿAdawī (91/624–625) ; al-Mawwāq (21611/1057) ; ʿUlaysh (21614/691)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-03",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 3,
+    titre: "L'esclave empêché de tenir son vœu le tient une fois libre (droit ancien)",
+    titre_ar: "وَإِنْ مَنَعَ عَبْدَهُ نَذْرًا فَعَلَيْهِ إنْ عَتَقَ",
+    objectif: "Comprendre une règle ancienne sur le vœu d'un esclave.",
+    matn: "وَإِنْ مَنَعَ عَبْدَهُ نَذْرًا فَعَلَيْهِ إنْ عَتَقَ",
+    regle_pratique: "Droit ancien : un esclave avait promis une retraite sans demander à son maître, et le maître l'en avait empêché. S'il devenait libre, il tenait sa promesse.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si les jours promis étaient précis et déjà passés, il ne devait rien, selon l'avis retenu."
+    },
+    explication: "L'esclavage a disparu de nos lois, et cette fiche sert seulement à lire le texte. Elle contient pourtant une idée forte. Un maître pouvait retarder ce que son esclave avait promis à Dieu. Il ne pouvait pas l'effacer. « Le maître n'a pas le droit de l'en dispenser », rapporte al-Ḥaṭṭāb. La promesse restait là, intacte, à attendre. Le jour où l'homme devenait libre, elle l'attendait encore. Et si les jours promis étaient passés ? Al-Ḥaṭṭāb corrige ici un commentateur : non, tous les savants ne sont pas d'accord.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (la Mudawwana, par al-Ḥaṭṭāb)", avis: "Il la doit, s'il est libéré. Sa phrase ne fait pas de différence entre jours précis et jours libres.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par al-Ḥaṭṭāb)", avis: "Si les jours étaient précis, il ne les remplace pas.", statut: "rajih" }
+    ],
+    muatamad: "Confirmé : « مَضْمُونًا أَوْ مُعَيَّنًا وَبَقِيَ وَقْتُهُ وَإِلَّا لَمْ يَقْضِهِ », il la doit si elle était sans date, ou si ses jours n'étaient pas passés ; sinon, il ne la remplace pas (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le maître pouvait annuler une dette de son esclave, mais non un vœu (at-Tawḍīḥ, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb montre que la question était discutée. Al-Dardīr et ʿUlaysh retiennent l'avis de Saḥnūn."
+    ],
+    exemple: "Autrefois, à Kairouan, Mabrouk promet dix jours de retraite. Son maître refuse : c'est la saison des olives. Six ans plus tard, Mabrouk est affranchi. Le soir même, il pose son balluchon dans un coin de la mosquée. « Dix jours, dit-il. Je n'ai pas oublié. »",
+    erreurs_frequentes: [
+      "Chercher une application de cette règle aujourd'hui.",
+      "En tirer qu'une personne peut effacer la promesse qu'une autre a faite à Dieu."
+    ],
+    termes: [
+      { ar: "نَذْر", translit: "nadhr", def: "Vœu par lequel on s'oblige à une œuvre." }
+    ],
+    quiz: [
+      { q: "Le maître empêchait l'esclave de tenir son vœu. Que devenait le vœu s'il était libéré ?", choix: ["Il valait moitié", "Son maître le devait", "Il était effacé", "Il devait le tenir"], bonne: 3, explication: "« كَانَ ذَلِكَ عَلَيْهِ إنْ أَعْتَقَ » (la Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Les jours étaient précis, et passés. Que devait-il, selon l'avis retenu ?", choix: ["D'autres jours", "Le double", "Rien", "Une expiation"], bonne: 2, explication: "« وَإِلَّا لَمْ يَقْضِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : tu lis chez un commentateur que tous s'accordent sur ce point. Que réponds-tu avec al-Ḥaṭṭāb ?", choix: ["Que Saḥnūn a changé d'avis", "Qu'il a raison", "Que la Mudawwana n'en parle pas", "Que ce n'est pas exact"], bonne: 3, explication: "« ظَاهِرُهُ أَنَّهُ مُتَّفَقٌ عَلَيْهِ وَلَيْسَ كَذَلِكَ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "458" },
+    alertes: [
+      "Droit ancien : la fiche n'explique le texte que pour permettre de le lire.",
+      "L'édition d'al-Dardīr ajoute « وَفَاؤُهُ » au texte de Khalīl. Même sens (n° 1914).",
+      "Texte d'al-ʿAdawī (91/625) : « وَكَانَ مُعَيَّنًا وَنَذْرَهُ لَهُ مَنْعُهُ », « il peut l'en empêcher » ; il manque « لَيْسَ », d'après al-Kharashī (91/624) : « فَلَيْسَ لَهُ بَعْدَ ذَلِكَ مَنْعُ الْوَفَاءِ بِهَا », « il ne peut plus » (n° 1936).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 545 (Shamela 21604, page 544) ; témoins : al-Kharashī et al-ʿAdawī (91/625) ; al-Mawwāq (21611/1057–1058) ; ʿUlaysh (21614/692)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-03b",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 3,
+    titre: "L'esclave qui rachète sa liberté peut faire une courte retraite (droit ancien)",
+    titre_ar: "وَلَا يُمْنَعُ مُكَاتَبٌ يَسِيرَهُ",
+    objectif: "Comprendre une règle ancienne sur l'esclave qui rachetait sa liberté.",
+    matn: "وَلَا يُمْنَعُ مُكَاتَبٌ يَسِيرَهُ",
+    regle_pratique: "Droit ancien : un esclave qui rachetait sa liberté par versements pouvait faire une courte retraite. Son maître n'avait pas le droit de l'en empêcher, tant que les versements n'en souffraient pas.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Non précisé dans le passage."
+    },
+    explication: "Un مُكَاتَب (moukâtab) avait passé un accord avec son maître : telle somme, en plusieurs fois, et il serait libre. En attendant, il travaillait pour gagner cet argent. Pouvait-il s'arrêter quelques jours pour prier ? Oui, si c'était court. Dès lors que l'argent arrivait à temps, le maître n'avait rien à dire. Une longue retraite, en revanche, risquait de lui faire manquer un versement, et donc de perdre sa liberté. Là, le maître pouvait refuser. L'idée se comprend encore : prier est un droit, tenir ses engagements aussi.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Mawwāq)", avis: "S'il promet une courte retraite qui ne nuit pas à son maître, celui-ci ne peut pas l'en empêcher.", statut: "non_precise" },
+      { auteur: "Al-Kharashī", avis: "La même chose devrait valoir pour le jeûne et les autres adorations.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَيْ لَيْسَ لِسَيِّدِهِ مَنْعُهُ مِنْ يَسِيرِ الِاعْتِكَافِ », son maître ne peut pas l'empêcher de faire une courte retraite (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Kharashī ajoute ici le cas de la femme mariée ; al-Dasūqī conteste cet ajout (voir la fiche 01)."
+    ],
+    exemple: "Autrefois, à Fès, Bilāl doit encore quatre versements. Il est en avance. Il annonce trois jours de retraite. Le maître fronce les sourcils, recompte les pièces, et se tait : il n'a rien à opposer. Bilāl sort sans se retourner. Trois jours à prier, et quatre versements avant d'être libre.",
+    erreurs_frequentes: [
+      "Chercher une application de cette règle aujourd'hui.",
+      "L'appliquer telle quelle à un salarié : le texte ne parle pas du travail d'aujourd'hui."
+    ],
+    termes: [
+      { ar: "مُكَاتَب", translit: "moukâtab", def: "Esclave qui avait convenu avec son maître de racheter sa liberté par versements." }
+    ],
+    quiz: [
+      { q: "Que pouvait faire l'esclave qui rachetait sa liberté ?", choix: ["Une courte retraite", "Aucune retraite", "Une retraite chez son maître", "Une retraite d'un an"], bonne: 0, explication: "« وَلَا يُمْنَعُ مُكَاتَبٌ يَسِيرَهُ » (Khalīl)." },
+      { q: "Pourquoi le maître pouvait-il refuser une longue retraite ?", choix: ["La mosquée était trop petite", "Une longue retraite est interdite", "L'esclave ne savait pas prier", "Elle risquait d'empêcher les versements"], bonne: 3, explication: "« وَيُمْنَعُ مِنْ كَثِيرٍ يَضُرُّ بِذَلِكَ » (al-Kharashī)." },
+      { q: "Mise en situation : autrefois, un maître interdit deux jours de retraite à un esclave qui a déjà payé d'avance. En avait-il le droit ?", choix: ["Oui, hors du ramadan", "Non", "Oui, s'il rend l'argent", "Oui, c'est le maître"], bonne: 1, explication: "« لَا ضَرَرَ فِيهِ عَلَى سَيِّدِهِ فَلَيْسَ لَهُ مَنْعُهُ » (la Mudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "458" },
+    alertes: [
+      "Droit ancien : la fiche n'explique le texte que pour permettre de le lire.",
+      "Ce segment n'a pas de « ص » à lui dans Mawāhib. L'explication suit al-Dardīr et les témoins.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 546 (Shamela 21604, page 545) ; témoins : al-Kharashī (91/625) ; al-Mawwāq (21611/1058) ; ʿUlaysh (21614/692–693)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-04",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 4,
+    titre: "On a promis une nuit : on doit aussi le jour",
+    titre_ar: "وَلَزِمَ يَوْمٌ إنْ نَذَرَ لَيْلَةً",
+    objectif: "Savoir ce que l'on doit quand on a promis une nuit, ou un jour, de retraite.",
+    matn: "وَلَزِمَ يَوْمٌ إنْ نَذَرَ لَيْلَةً",
+    regle_pratique: "Tu as promis une nuit de retraite ? Tu dois la nuit et le jour. Tu as promis un jour ? Tu dois aussi la nuit qui le précède. Entre à la mosquée avant le coucher du soleil.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La promesse n'est pas tenue : la retraite reste due."
+    },
+    explication: "Souviens-toi : la retraite la plus courte dure un jour et une nuit. En dessous, elle n'existe pas. Alors quand tu dis « une nuit », on complète. Certains savants objectaient : la nuit, on ne jeûne pas, donc cette promesse ne vaut rien. L'école n'a pas suivi cet avis. Tu as voulu faire quelque chose pour Dieu : on donne à ta promesse sa forme entière. Et le jour ? Dans ces textes, la nuit vient avant son jour. Si tu as promis samedi, tu entres vendredi, au coucher du soleil, et tu sors le samedi soir.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Qu'il ait promis un jour ou une nuit, il doit un jour et une nuit.", statut: "non_precise" },
+      { auteur: "Saḥnūn (par al-Ḥaṭṭāb)", avis: "Celui qui a promis un jour et n'est entré que juste avant l'aube n'a pas tenu sa promesse.", statut: "non_precise" },
+      { auteur: "Le Qāḍī, et Mālik dans al-Mabsūṭ (par al-Ḥaṭṭāb)", avis: "Entrer juste avant l'aube suffit à celui qui a promis un jour.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَلَزِمَ يَوْمٌ إنْ نَذَرَ لَيْلَةً وَأَوْلَى عَكْسُهُ », promettre une nuit oblige au jour, et l'inverse à plus forte raison (al-Dardīr). Al-Dasūqī précise : on entre avant le coucher du soleil, ou au moment même.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ibn Yūnus distingue la promesse et la simple intention. Celui qui a seulement eu l'intention d'un jour, sans rien promettre, peut entrer juste avant l'aube.",
+      "Aṭ-Ṭirāz rapporte le désaccord entre Saḥnūn et le Qāḍī sur l'entrée avant l'aube."
+    ],
+    divergences: [],
+    exemple: "« Si je guéris, je passerai une nuit à la mosquée. » Anselme est guéri. Il arrive un jeudi, un peu avant le coucher du soleil, avec une couverture. « Tu repars demain matin ? » demande un habitué. « Non, au coucher du soleil. Une nuit promise, c'est aussi le jour. » Il a déjà prévu de jeûner.",
+    erreurs_frequentes: [
+      "Passer seulement la nuit, puis rentrer au petit matin.",
+      "Entrer après le coucher du soleil, alors qu'on a promis un jour entier.",
+      "Oublier de jeûner le jour."
+    ],
+    termes: [
+      { ar: "نَذْر", translit: "nadhr", def: "Vœu par lequel on s'oblige à une œuvre." }
+    ],
+    quiz: [
+      { q: "Tu as promis une nuit de retraite. Que dois-tu ?", choix: ["La nuit et le jour", "Rien", "La nuit seule", "Trois jours"], bonne: 0, explication: "« وَلَزِمَ يَوْمٌ إنْ نَذَرَ لَيْلَةً » (Khalīl)." },
+      { q: "Tu as promis un jour. Quelle nuit lui ajoute-t-on ?", choix: ["Les deux", "Celle qui le précède", "Celle qui le suit", "Aucune"], bonne: 1, explication: "« لَيْلَةُ الْيَوْمِ الَّذِي نَذَرَهُ لَا اللَّيْلَةُ الَّتِي بَعْدَهُ » (al-Dasūqī)." },
+      { q: "Mise en situation : Emmanuelle a promis une retraite pour le dimanche. Quand entre-t-elle ?", choix: ["Dimanche, au coucher du soleil", "Dimanche, à midi", "Samedi, avant le coucher du soleil", "Dimanche, après l'aube"], bonne: 2, explication: "« دُخُولُهُ الْمُعْتَكَفَ قَبْلَ الْغُرُوبِ أَوْ مَعَهُ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "458-459" },
+    alertes: [
+      "L'heure d'entrée, pour une retraite promise ou non, revient plus loin dans le chapitre.",
+      "Pour le jour de sortie, l'exemple suit la durée promise : un jour et une nuit.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 546 (Shamela 21604, page 545) ; témoins : al-Kharashī et al-ʿAdawī (91/625) ; al-Mawwāq (21611/1058) ; ʿUlaysh (21614/693)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "saw-02-02-05",
+    kitab: "saw", bab: "02", fasl: "02", ordre: 5,
+    titre: "On a promis une partie de journée : on ne doit rien",
+    titre_ar: "لَا بَعْضَ يَوْمٍ",
+    objectif: "Savoir ce que l'on doit quand on a promis moins d'un jour de retraite.",
+    matn: "لَا بَعْضَ يَوْمٍ",
+    regle_pratique: "Tu as promis une retraite de quelques heures ? Tu ne dois rien, car une retraite dure au moins un jour et une nuit. Mais si tu voulais simplement dire « rester à la mosquée », tiens ta parole.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "On n'a rien à rattraper."
+    },
+    explication: "Pourquoi compléter une nuit, et pas un après-midi ? Parce qu'on ne jeûne pas un morceau de journée, répond al-Dardīr. Étrange, pourtant ! Celui qui promet une seule rakʿa doit en prier deux, et celui qui promet un demi-jour de jeûne doit jeûner tout le jour. C'est l'avis d'Ibn al-Qāsim. La prière et le jeûne sont des piliers de l'islam : leur promesse pèse plus lourd. La retraite n'a pas ce rang. Reste ton intention. Si, dans ta tête, tu promettais trois heures de prière et de calme, sans plus, alors tu savais ce que tu disais. Fais-le, sans jeûner.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim et Saḥnūn (par al-Dasūqī)", avis: "Promettre une partie de journée de retraite n'oblige à rien.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Il devrait quand même rester ce temps-là à la mosquée, sans jeûner. Ce ne serait pas une retraite.", statut: "qawl" },
+      { auteur: "Al-Shāfiʿī (par al-Mawwāq)", avis: "Dans son école, cette promesse est valable.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَا يَلْزَمُهُ شَيْءٌ إذْ لَا يُصَامُ بَعْضُ يَوْمٍ », il ne doit rien, car on ne jeûne pas une partie de journée (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Al-Dasūqī et al-Kharashī ajoutent une limite : sauf s'il voulait dire « rester à la mosquée ». Il doit alors ce qu'il a promis. Sanad va dans ce sens chez al-Ḥaṭṭāb."
+    ],
+    exemple: "Avant son examen, Célestin a lancé : « Si je l'ai, je ferai une retraite tout un après-midi ! » Il l'a eu. Il pose la question à l'imam. « Qu'est-ce que tu voulais dire, au juste ? » « Venir ici, prier, remercier Dieu. » L'imam ouvre la porte. « Alors viens. Pas besoin de jeûner. »",
+    erreurs_frequentes: [
+      "Croire qu'une promesse de quelques heures oblige à un jour entier.",
+      "Employer le mot « retraite » sans savoir à quoi il engage."
+    ],
+    termes: [
+      { ar: "نَذْر", translit: "nadhr", def: "Vœu par lequel on s'oblige à une œuvre." },
+      { ar: "اِعْتِكَاف", translit: "iʿtikâf", def: "Retraite à la mosquée : y rester au moins un jour et une nuit, en jeûnant, pour adorer Dieu." }
+    ],
+    quiz: [
+      { q: "Tu as promis une retraite d'une demi-journée, au sens strict. Que dois-tu ?", choix: ["Rien", "Un jour et une nuit", "Une demi-journée de jeûne", "Une expiation"], bonne: 0, explication: "« لَا بَعْضَ يَوْمٍ » (Khalīl)." },
+      { q: "Pourquoi complète-t-on une promesse de prière ou de jeûne, et pas celle-ci ?", choix: ["La retraite est interdite", "La retraite est trop facile", "La prière est plus courte", "La prière et le jeûne sont des piliers de l'islam"], bonne: 3, explication: "« لَمَّا كَانَا مِنْ دَعَائِمِ الْإِسْلَامِ » (al-Dardīr)." },
+      { q: "Mise en situation : Joséphine a promis « deux heures de retraite ». Elle voulait dire : rester deux heures à la mosquée pour lire le Coran. Que fait-elle ?", choix: ["Elle reste un jour et une nuit", "Elle reste deux heures, sans devoir jeûner", "Elle jeûne deux jours", "Elle ne fait rien"], bonne: 1, explication: "« إلَّا أَنْ يَنْوِيَ الْجِوَارَ فَيَلْزَمُهُ مَا نَوَى » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "459" },
+    alertes: [
+      "Rester à la mosquée sans faire une vraie retraite porte un nom, الْجِوَار : les fiches suivantes l'expliquent.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 1, p. 546 (Shamela 21604, page 545) ; témoins : al-Kharashī et al-ʿAdawī (91/625) ; al-Mawwāq (21611/1058–1059) ; ʿUlaysh (21614/693)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-343 */
 ]);
