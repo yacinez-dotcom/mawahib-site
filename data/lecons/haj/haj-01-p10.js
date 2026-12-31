@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 10 — v1.2
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 10 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p9.js — haj-01-11 (la nuit à Mouzdalifa), puis haj-01-12 (le jour de la fête).
@@ -10,7 +10,10 @@
           ʿUlaysh (21614/799–800), at-Tawḍīḥ (14442/1103–1106). Fin de la partie haj-01-11.
    v1.2 : unité 392 — haj-01-12-01 à -08 (Mawāhib, t. 3, p. 125–127 ; al-Dardīr / al-Dasūqī, t. 2, p. 45–46)
           (2026-12-31) ; n° 2419 et 2420 ; témoins : al-Kharashī et al-ʿAdawī (91/687–688), al-Mawwāq (21611/1216–1218),
-          ʿUlaysh (21614/800–802), at-Tawḍīḥ (14442/1106–1107). */
+          ʿUlaysh (21614/800–802), at-Tawḍīḥ (14442/1106–1107).
+   v1.3 : unité 393 — haj-01-12-09 à -16 (Mawāhib, t. 3, p. 127–130 ; al-Dardīr / al-Dasūqī, t. 2, p. 46–47)
+          (2026-12-31) ; n° 2421 à 2423 ; témoins : al-Kharashī et al-ʿAdawī (91/688–689), al-Mawwāq (21611/1218–1221),
+          ʿUlaysh (21614/802–804), at-Tawḍīḥ (14442/1107–1111). */
 App.data.ajouterFiches([
   /* Unité 390 — haj-01-11-01 à -04 : prier, dormir, s'arrêter à Mouzdalifa */
   {
@@ -986,6 +989,390 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 46 (Shamela 21604, page 596) ; témoins : al-Kharashī (91/688) ; al-Mawwāq (21611/1218) ; ʿUlaysh (21614/801–802)."
     ],
     verification: "verifie"
+  },
+  /* Unité 393 — haj-01-12-09 à -16 : la bête perdue, les cheveux, le grand tour, la grande sortie */
+  {
+    id: "haj-01-12-09",
+    kitab: "haj", bab: "01", fasl: "12", ordre: 9,
+    titre: "Si elle s'est perdue, la chercher jusque vers midi",
+    titre_ar: "وَطَلَبُ بَدَنَتِهِ لَهُ لِيَحْلِقَ",
+    objectif: "Savoir que faire si l'on ne trouve pas sa bête le matin de la fête.",
+    matn: "وَطَلَبُ بَدَنَتِهِ لَهُ لِيَحْلِقَ",
+    regle_pratique: "Ta bête s'est perdue, ou tu dois encore l'acheter ? Cherche-la dans la matinée, avant de toucher à tes cheveux. Si midi approche et que tu ne l'as toujours pas, rase-toi sans attendre. C'est recommandé.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Ces passages n'indiquent aucune réparation. Se raser après midi sans raison est déconseillé."
+    },
+    explication: "Deux belles choses, et tu ne peux peut-être pas avoir les deux. La première : sacrifier avant de te raser. La seconde : te raser avant midi. Tant que la matinée dure, cours après la première. Mais midi approche, et l'enclos est toujours vide ? Alors sauve au moins la seconde. Sinon, tu perdras les deux. C'est du bon sens de paysan : on ne laisse pas pourrir la récolte pour chercher un épi. Et ta bête ? Le rasoir ne règle pas son affaire : si tu la devais, tu la dois toujours. Simplement, tes cheveux n'attendent plus.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Celui qui a perdu sa bête le jour de la fête retarde ses cheveux et la cherche jusqu'à midi. S'il la trouve, bien ; sinon, il se rase.", statut: "non_precise" },
+      { auteur: "at-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "Se raser après midi sans excuse est déconseillé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé de la chercher jusqu'à ce qu'il reste juste le temps de se raser avant midi ; sinon, on se rase, « لِئَلَّا تَفُوتَهُ الْفَضِيلَتَانِ », pour ne pas perdre les deux mérites (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "« Chercher » vaut aussi pour celui qui n'a pas encore de bête et doit en acheter une (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "« Elle était attachée là ! » Hippolyte montre un piquet, une corde, et rien au bout. Dix heures. Ils fouillent entre les tentes, ils soulèvent des bâches, ils interrogent un enfant qui mange une pastèque. Onze heures. « Une chèvre, brune, avec une oreille cassée ? » Personne. Astrid regarde le soleil, presque au-dessus d'eux. Elle sort le rasoir de sa poche et le lui tend. « Assieds-toi. » « Mais la chèvre ! » « On la cherchera après. Assieds-toi. » Il s'assoit sur une caisse, la tête basse. La première mèche tombe. Et derrière la bâche, juste derrière, quelque chose se met à bêler.",
+    erreurs_frequentes: [
+      "Se raser dès le matin sans avoir cherché sa bête.",
+      "Laisser passer midi à chercher, et perdre les deux."
+    ],
+    termes: [
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." },
+      { ar: "زَوَال", translit: "zawâl", def: "Déclin du soleil : le moment où il quitte le milieu du ciel vers l'ouest ; il marque l'entrée du ẓuhr." },
+      { ar: "حِلَاق", translit: "hilâq", def: "Se raser la tête à la fin du pèlerinage ou de la ʿoumra ; ce n'est pas un pilier, mais c'est obligatoire." }
+    ],
+    quiz: [
+      { q: "Jusqu'à quand cherche-t-on sa bête avant de se raser ?", choix: ["Jusque vers midi", "Jusqu'au soir", "Jusqu'au lendemain", "Une heure, pas plus"], bonne: 0, explication: "« وَطَلَبُ بَدَنَتِهِ لَهُ لِيَحْلِقَ » (Khalīl) : jusqu'à midi." },
+      { q: "Et si midi approche sans qu'on l'ait trouvée ?", choix: ["On attend", "On se rase quand même", "On rentre chez soi", "On jeûne"], bonne: 1, explication: "« فَإِنْ لَمْ يَجِدْهَا وَخَشِيَ الزَّوَالَ حَلَقَ قَبْلَهُ » (al-Dardīr)." },
+      { q: "Mise en situation : il est neuf heures, et la chèvre d'Hippolyte a disparu. Que fait-il d'abord ?", choix: ["Il se rase", "Il quitte Minā", "Il fait le grand tour", "Il la cherche"], bonne: 3, explication: "« أَخَّرَ الْحِلَاقَ وَطَلَبَهَا مَا بَيْنَهُ وَبَيْنَ الزَّوَالِ » (al-Moudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "127" },
+    alertes: [
+      "Mawāhib écrit « بَدَنَةٍ » (« une bête ») ; nous gardons « بَدَنَتِهِ », « sa bête » (n° 2386). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 46 (Shamela 21604, page 596) ; témoins : al-Kharashī et al-ʿAdawī (91/688) ; al-Mawwāq (21611/1218–1219) ; ʿUlaysh (21614/802) ; at-Tawḍīḥ (14442/1107)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-12-10",
+    kitab: "haj", bab: "01", fasl: "12", ordre: 10,
+    titre: "Puis se raser toute la tête",
+    titre_ar: "ثُمَّ حَلْقُهُ وَلَوْ بِنُورَةٍ إنْ عَمَّ رَأْسَهُ",
+    objectif: "Savoir se raser la tête à la fin du pèlerinage.",
+    matn: "ثُمَّ حَلْقُهُ وَلَوْ بِنُورَةٍ إنْ عَمَّ رَأْسَهُ",
+    regle_pratique: "Après tes cailloux et ta bête, l'homme se rase toute la tête, ou raccourcit ses cheveux : l'un des deux est obligatoire, et se raser vaut mieux. N'en laisse pas un morceau : une tête rasée à moitié ne compte pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Ne pas le faire avant de rentrer chez soi coûte une bête (fiche 17)."
+    },
+    explication: "Abū Ḥanīfa, un des plus grands savants de l'islam, va se faire raser à Minā. Il demande le prix. « On ne marchande pas un rite, assieds-toi. » Il s'assoit de travers. « Tourne-toi vers la Kaʿba. » Il tend le côté gauche. « Le droit d'abord. » Il se tait. « Dis Allâhou akbar. » Le barbier lui a appris plusieurs choses ce jour-là, et le grand homme le racontait lui-même ! Al-Ḥaṭṭāb rapporte cette histoire avec un plaisir visible. Alors, tu seras chauve ce soir, et ce n'est pas grave. Demande beaucoup à Dieu pendant que le rasoir passe : on dit que la miséricorde enveloppe le pèlerin à ce moment-là.",
+    aqwal: [
+      { auteur: "al-Kāfī (par al-Mawwāq)", avis: "On prend toute la tête, que l'on rase ou que l'on raccourcisse. S'arrêter à une partie ne suffit pas.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Enlever ses cheveux avec une pâte à épiler suffit.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Dasūqī)", avis: "La pâte à épiler ne suffit pas.", statut: "non_precise" },
+      { auteur: "Mālik (al-Mawwāziyya, par al-Ḥaṭṭāb)", avis: "Celui qu'un mal de tête empêche de se raser et de raccourcir doit une bête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : l'ordre est recommandé, après la bête ; « وَأَمَّا الْحَلْقُ فِي نَفْسِهِ فَوَاجِبٌ », se raser est en soi obligatoire (al-Dardīr), ou raccourcir (al-Kharashī). La pâte à épiler suffit (al-Dasūqī).",
+    tarjih_hattab: "Pour al-Ḥaṭṭāb, « commencer par la droite » veut dire la droite de celui que l'on rase. Et celui qui n'a pas pu se raser parce qu'il avait mal devrait le faire une fois guéri.",
+    tanbihat: [
+      "Le chauve passe le rasoir sur son crâne (al-Moudawwana, par al-Ḥaṭṭāb).",
+      "On commence par la droite, tourné vers la Kaʿba (Ibn Ḥabīb et Ibn Shaʿbān, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Benoît tient beaucoup à ses boucles. « Juste un peu sur les côtés ? » tente-t-il. Le rasoir s'arrête en l'air. « Tout », répond Davy, derrière lui, « ou bien on raccourcit, mais partout. » Benoît ferme les yeux. « Tout. » Il sent le froid de la lame, à droite d'abord, puis l'air sur sa peau, là où il n'y en avait jamais eu. Il murmure des choses, vite, les poings serrés sur les genoux. Une boucle tombe sur sa main. Quand c'est fini, il passe la paume sur son crâne, une fois, deux fois. Il cherche un miroir. Davy penche la tête. « Tu ressembles à ton père. »",
+    erreurs_frequentes: [
+      "Couper trois mèches et croire que cela suffit.",
+      "Se raser seulement les côtés.",
+      "Se raser avant d'avoir jeté ses cailloux (fiche 26)."
+    ],
+    termes: [
+      { ar: "حِلَاق", translit: "hilâq", def: "Se raser la tête à la fin du pèlerinage ou de la ʿoumra ; ce n'est pas un pilier, mais c'est obligatoire." },
+      { ar: "نُورَة", translit: "noûra", def: "Chaux employée pour épiler." }
+    ],
+    quiz: [
+      { q: "Quelle part de la tête faut-il raser ?", choix: ["Le tiers", "Le côté droit", "Toute la tête", "Ce que l'on veut"], bonne: 2, explication: "« إنْ عَمَّ رَأْسَهُ » (Khalīl)." },
+      { q: "Par quel côté commence-t-on ?", choix: ["Le droit", "Le gauche", "La nuque", "Le front"], bonne: 0, explication: "« وَيَبْدَأُ فِي حِلَاقِهِ بِالشِّقِّ الْأَيْمَنِ » (Ibn Ḥabīb, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le père de Davy est complètement chauve. Que fait-il ?", choix: ["Rien", "Il passe le rasoir sur son crâne", "Il offre une bête", "Il se rase la barbe"], bonne: 1, explication: "« فَإِنَّهُ يُمِرُّ الْمُوسَى عَلَى رَأْسِهِ » (al-Moudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "127–128" },
+    alertes: [
+      "ʿUlaysh écrit « وَإِنْ عَمَّ » (« même si cela prend toute la tête ») ; nous gardons « إنْ عَمَّ », « à condition de prendre toute la tête » (n° 2387). Le sens change.",
+      "Ces textes ne parlent pas d'hygiène. Aujourd'hui, exige une lame neuve : une lame partagée peut transmettre des maladies.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 46 (Shamela 21604, page 596) ; témoins : al-Kharashī et al-ʿAdawī (91/688) ; al-Mawwāq (21611/1219) ; ʿUlaysh (21614/802)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-12-11",
+    kitab: "haj", bab: "01", fasl: "12", ordre: 11,
+    titre: "Raccourcir ses cheveux suffit",
+    titre_ar: "وَالتَّقْصِيرُ مُجْزٍ",
+    objectif: "Savoir si l'homme peut raccourcir ses cheveux au lieu de les raser.",
+    matn: "وَالتَّقْصِيرُ مُجْزٍ",
+    regle_pratique: "L'homme peut raccourcir ses cheveux au lieu de les raser : cela suffit, mais se raser vaut mieux. Deux cas à part. Si tu finis une ʿoumra et que ton pèlerinage suit de près, raccourcis plutôt. Et si tu as collé, tressé ou noué tes cheveux, tu dois les raser.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien : raccourcir remplace le rasoir."
+    },
+    explication: "« Ô Dieu, fais miséricorde à ceux qui se sont rasés. » « Et ceux qui ont raccourci ? » « À ceux qui se sont rasés. » Ils insistent. Le Prophète répète. Et tout à la fin, il ajoute : « Et à ceux qui ont raccourci. » Voilà toute la règle dans une scène. Raccourcir compte, mais arrive après. Alors pourquoi, parfois, vaut-il mieux raccourcir ? Parce que tu viens de finir ta ʿoumra, et que le pèlerinage commence dans quelques jours. Il te faudra des cheveux à offrir ! Garde-les. Quant à celui qui les avait collés pour les garder bien propres, il a eu ce confort. Maintenant, il les donne.",
+    aqwal: [
+      { auteur: "Ibn Rouchd (par al-Ḥaṭṭāb)", avis: "Se raser est meilleur : Dieu l'a cité en premier, et le Prophète a prié trois fois pour ceux qui se rasent, une fois pour ceux qui raccourcissent.", statut: "non_precise" },
+      { auteur: "Mālik (par Ibn al-Qāsim, cité par al-Ḥaṭṭāb)", avis: "Celui qui finit une ʿoumra se rase, sauf si le pèlerinage est tout proche : alors raccourcir lui plaît mieux.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Dasūqī)", avis: "Celui qui a tressé, noué ou collé ses cheveux doit les raser.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : raccourcir suffit à l'homme, « لِمَنْ لَهُ الْحَلْقُ أَفْضَلُ », pour qui se raser est meilleur ; sauf celui qui enchaîne sa ʿoumra et son pèlerinage : raccourcir est meilleur pour lui (al-Dardīr). Cheveux collés, tressés ou noués : il faut raser (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb précise : raccourcir n'est meilleur après la ʿoumra que si les jours du pèlerinage sont proches, à partir du début du mois environ.",
+    tanbihat: [
+      "Si les cheveux sont trop courts pour être raccourcis, il faut raser (al-Ḥaṭṭāb).",
+      "Raser une partie et raccourcir le reste suffit, mais c'est déconseillé (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Ugo compte sur ses doigts. « On a fini la ʿoumra. Le pèlerinage est dans cinq jours. » Il s'est déjà assis chez le barbier, la serviette autour du cou, prêt pour le grand geste. « À blanc ! » lance-t-il. Régnier pose une main sur son épaule. « Et dans cinq jours, tu raseras quoi ? » Ugo ouvre la bouche. Il la referme. Il se regarde dans le petit miroir piqué de rouille, il passe la main dans ses cheveux noirs. « Court, alors, dit-il au barbier. Mais laissez-en. » L'homme éclate de rire et change de ciseaux. « Ceux-là, on les garde pour plus tard. »",
+    erreurs_frequentes: [
+      "Croire que raccourcir ne vaut rien.",
+      "Se raser à blanc après la ʿoumra, à quelques jours du pèlerinage."
+    ],
+    termes: [
+      { ar: "حِلَاق", translit: "hilâq", def: "Se raser la tête à la fin du pèlerinage ou de la ʿoumra ; ce n'est pas un pilier, mais c'est obligatoire." },
+      { ar: "تَلْبِيد", translit: "talbîd", def: "Fait de coller les cheveux avec une gomme ou un onguent (pratique de l'état de sacralisation)." },
+      { ar: "تَمَتُّع", translit: "tamattouʿ", def: "Façon de faire le pèlerinage qui demande un sacrifice ou, si l'on n'en a pas les moyens, dix jours de jeûne." }
+    ],
+    quiz: [
+      { q: "Pour l'homme, le jour de la fête, qu'est-ce qui est meilleur ?", choix: ["Raccourcir", "Ne rien faire", "Couper une mèche", "Se raser"], bonne: 3, explication: "« وَالْحَلْقُ أَفْضَلُ » (ʿUlaysh)." },
+      { q: "Quand vaut-il mieux raccourcir ?", choix: ["Quand il fait froid", "Quand on est jeune", "Après une ʿoumra suivie de près par le pèlerinage", "Jamais"], bonne: 2, explication: "« فَالتَّقْصِيرُ لَهُ أَفْضَلُ لِبَقَاءِ الشَّعَثِ فِي الْحَجِّ » (al-Dardīr)." },
+      { q: "Mise en situation : Régnier avait collé ses cheveux avec une gomme en commençant son pèlerinage. Que fait-il le jour de la fête ?", choix: ["Il les rase", "Il en coupe un centimètre", "Il les lave seulement", "Il choisit"], bonne: 0, explication: "« أَوْ لَبَّدَ فَعَلَيْهِ الْحِلَاقُ » (al-Moudawwana, par al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "127–129" },
+    alertes: [
+      "Al-Kharashī et al-Mawwāq écrivent « مُجْزِئٌ » ; nous gardons « مُجْزٍ ». Même sens (n° 2388).",
+      "Al-Ḥaṭṭāb ne commente pas ces mots sous ce titre ; il en parle en expliquant la fiche 10.",
+      "Texte de Mawāhib (569/1236) : « أَرَى أَنْ يَحْلِقَ وَيُقَصِّرَ أَحَبُّ إلَيَّ » (« qu'il se rase et raccourcisse ») ; la suite, chez Ibn Rouchd et Ibn ʿArafa, dit que raccourcir est alors meilleur (n° 2421). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 46 (Shamela 21604, page 596) ; témoins : al-Kharashī (91/688–689) ; al-Mawwāq (21611/1219–1220) ; ʿUlaysh (21614/802–803) ; at-Tawḍīḥ (14442/1107)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-12-12",
+    kitab: "haj", bab: "01", fasl: "12", ordre: 12,
+    titre: "La femme raccourcit, elle ne se rase pas",
+    titre_ar: "وَهُوَ سُنَّةُ الْمَرْأَةِ",
+    objectif: "Savoir ce que fait la femme pour ses cheveux.",
+    matn: "وَهُوَ سُنَّةُ الْمَرْأَةِ",
+    regle_pratique: "La femme raccourcit ses cheveux : c'est obligatoire, et c'est tout ce qu'on lui demande. Elle ne se rase pas la tête : cela lui est interdit, sauf si un mal à la tête l'exige.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Ces passages ne le précisent pas pour elle à part ; pour la règle générale, voir la fiche 17."
+    },
+    explication: "Khalīl écrit : « la sunna de la femme ». Ne te laisse pas prendre par le mot. Ici, il ne veut pas dire « un geste conseillé, laissé à ton choix ». Il veut dire : sa manière à elle. L'homme choisit entre deux gestes, elle n'en a qu'un. Raser la tête d'une femme, disent les savants, c'est l'abîmer. Le pèlerinage demande un signe, pas une blessure. Même si elle avait collé ses cheveux pour le voyage, alors que l'homme, dans ce cas, devrait se raser : elle les démêle, elle les peigne, et elle raccourcit. Une petite longueur suffit. La fiche suivante dit combien.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Kharashī)", avis: "Les femmes n'ont qu'à raccourcir.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Se raser est interdit à la femme, car cela l'abîme ; permis si elle a un mal à la tête et que cela lui fait du bien.", statut: "non_precise" },
+      { auteur: "al-Balansī (par al-Ḥaṭṭāb)", avis: "Se raser lui est déconseillé.", statut: "non_precise" },
+      { auteur: "Mālik (par Ibn al-Mawwāz, cité par al-Ḥaṭṭāb)", avis: "Pour la petite fille, il préfère que l'on rase.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : raccourcir est sa manière de faire, « طَرِيقَتُهَا، وَإِلَّا فَهُوَ مُتَعَيَّنٌ فِي حَقِّهَا », et c'est obligatoire pour elle (al-Dardīr). Se raser lui est interdit, « لِأَنَّهُ مُثْلَةٌ », car cela l'abîme (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Avant neuf ans, on peut raser ou raccourcir (al-ʿAdawī, ʿUlaysh).",
+      "Le Prophète a dit que les femmes n'ont qu'à raccourcir (par al-Mawwāq)."
+    ],
+    divergences: [
+      "Interdit, pour al-Dasūqī et al-Kharashī ; déconseillé, selon al-Balansī (par at-Tawḍīḥ, cité par al-Ḥaṭṭāb)."
+    ],
+    exemple: "Victorine a la main sur sa natte. Une natte grise, longue, qui lui bat les reins depuis quarante ans. Autour d'elle, les hommes sortent des boutiques le crâne luisant, et elle a pâli. « Moi aussi, je dois… ? » « Mais non ! » s'écrie Camille. Elle sort de son sac de petits ciseaux de couture. « Toi, tu en donnes un bout. » « Un bout grand comment ? » Camille lui montre le bout de son doigt. Victorine pousse un tel soupir que tout le monde se retourne. Alors elle défait sa natte, lentement, sous son voile, et elle se met à rire toute seule.",
+    erreurs_frequentes: [
+      "Croire que la femme gagne plus à se raser.",
+      "Croire que le mot « sunna » veut dire ici que c'est facultatif."
+    ],
+    termes: [
+      { ar: "حِلَاق", translit: "hilâq", def: "Se raser la tête à la fin du pèlerinage ou de la ʿoumra ; ce n'est pas un pilier, mais c'est obligatoire." },
+      { ar: "تَلْبِيد", translit: "talbîd", def: "Fait de coller les cheveux avec une gomme ou un onguent (pratique de l'état de sacralisation)." }
+    ],
+    quiz: [
+      { q: "Que fait la femme pour ses cheveux ?", choix: ["Elle les rase", "Elle les raccourcit", "Rien", "Elle choisit"], bonne: 1, explication: "« وَلَيْسَ عَلَى النِّسَاءِ إلَّا التَّقْصِيرُ » (al-Moudawwana, par al-Kharashī)." },
+      { q: "Que veut dire ici « la sunna de la femme » ?", choix: ["Un geste facultatif", "Une habitude ancienne", "Un geste réservé aux jeunes", "Sa manière à elle, la seule"], bonne: 3, explication: "« أَنَّهُ لَيْسَ لِلْمَرْأَةِ إلَّا هُوَ » (al-Kharashī)." },
+      { q: "Mise en situation : Camille avait collé ses cheveux pour le voyage. Que fait-elle ?", choix: ["Elle se rase", "Elle offre une bête", "Elle les démêle, puis les raccourcit", "Elle attend un mois"], bonne: 2, explication: "« تُقَصِّرُهُ بَعْدَ زَوَالِ تَلْبِيدِهِ بِالِامْتِشَاطِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "129" },
+    alertes: [
+      "Texte de ʿUlaysh (21614/803) : « لِأَنَّهُ مِثْلَهُ » (« parce que c'est pareil ») ; lire « مُثْلَةٌ », « parce que cela l'abîme » (al-Ḥaṭṭāb, al-Dasūqī) (n° 2422). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 46 (Shamela 21604, page 596) ; témoins : al-Kharashī et al-ʿAdawī (91/689) ; al-Mawwāq (21611/1220–1221) ; ʿUlaysh (21614/803)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-12-13",
+    kitab: "haj", bab: "01", fasl: "12", ordre: 13,
+    titre: "De combien raccourcir, pour la femme et pour l'homme",
+    titre_ar: "تَأْخُذُ قَدْرَ الْأُنْمُلَةِ وَالرَّجُلُ مِنْ قُرْبِ أَصْلِهِ",
+    objectif: "Savoir de combien raccourcir ses cheveux.",
+    matn: "تَأْخُذُ قَدْرَ الْأُنْمُلَةِ وَالرَّجُلُ مِنْ قُرْبِ أَصْلِهِ",
+    regle_pratique: "La femme coupe à peu près la longueur d'un bout de doigt, sur toute sa chevelure. L'homme qui raccourcit coupe près de la racine, partout lui aussi. S'il n'a coupé que les pointes, il a mal fait, mais cela suffit.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien sur la longueur. Mais laisser une partie des cheveux sans y toucher ne suffit pas."
+    },
+    explication: "Regarde le bout de ton index, au-dessus de la dernière pliure. C'est cela, la mesure de la femme. Un peu plus, un peu moins, personne ne sortira une règle. L'homme, lui, doit y aller plus franchement. Mālik a une image : il tond, comme on tond la laine. Les pointes ? Trop timide ! Mais trop timide, ce n'est pas nul. Une seule chose ne se discute pas, pour elle comme pour lui : partout. Les longs, les courts, devant, derrière. On ne donne pas un coin de sa tête à Dieu en gardant le reste pour soi.",
+    aqwal: [
+      { auteur: "Mālik (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "L'homme ne coupe pas les pointes : il tond. S'il n'a pris que les pointes, il s'est trompé, mais cela suffit.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "L'homme prend de tous ses cheveux ; ce qu'il en prend suffit.", statut: "non_precise" },
+      { auteur: "Mālik (al-Mawwāziyya, par al-Ḥaṭṭāb)", avis: "Il n'y a pas de limite connue : ce que l'homme ou la femme en prend suffit.", statut: "non_precise" },
+      { auteur: "Ibn Farḥoūn (par al-Ḥaṭṭāb)", avis: "La femme doit prendre de tous ses cheveux, les longs et les courts.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la femme prend « مِنْ جَمِيعِ شَعْرِهَا قَدْرَ الْأُنْمُلَةِ », de tous ses cheveux, un bout de doigt, un peu plus ou un peu moins ; l'homme, près de la racine, de préférence ; les pointes suffisent (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb : ces mesures disent ce qui est mieux, et non ce qui est obligatoire.",
+    tanbihat: [
+      "ʿĀ'icha coupait à peu près le bout de ses mèches (par al-Mawwāq)."
+    ],
+    divergences: [],
+    exemple: "« Un bout de doigt, dit Emeline. Le mien ou le tien ? » Elles comparent leurs index, sérieusement, comme deux couturières. Celui de Servane est plus long. « Le tien, alors. Tu couperas moins. » Emeline rassemble toute sa chevelure dans son poing. Les longues mèches, d'accord. Et les petites, derrière l'oreille, celles qui s'échappent toujours ? Servane les attrape une par une. « Celles-là aussi. » Les ciseaux crissent. Une pluie de petits cheveux bruns sur la serviette. Emeline secoue la tête, étonnée de se sentir si légère. « On ne voit même pas la différence. » Servane replie la serviette. « Lui, Il la voit. »",
+    erreurs_frequentes: [
+      "Couper trois cheveux et s'arrêter là.",
+      "Oublier les mèches courtes."
+    ],
+    termes: [
+      { ar: "حِلَاق", translit: "hilâq", def: "Se raser la tête à la fin du pèlerinage ou de la ʿoumra ; ce n'est pas un pilier, mais c'est obligatoire." }
+    ],
+    quiz: [
+      { q: "Quelle longueur la femme coupe-t-elle ?", choix: ["Un bout de doigt, environ", "La moitié", "Une main", "Jusqu'à la racine"], bonne: 0, explication: "« تَأْخُذُ قَدْرَ الْأُنْمُلَةِ » (Khalīl)." },
+      { q: "L'homme n'a coupé que ses pointes, sur toute la tête. Cela suffit-il ?", choix: ["Non, c'est nul", "Oui, mais il aurait dû couper plus court", "Oui, contre une bête", "Non, il doit se raser"], bonne: 1, explication: "« فَإِنْ أَخَذَ مِنْ أَطْرَافِهِ أَخْطَأَ وَأَجْزَأَ » (al-Dardīr)." },
+      { q: "Mise en situation : Emeline n'a coupé que deux mèches, devant. Que lui dis-tu ?", choix: ["« C'est parfait »", "« Tu dois une bête »", "« Rase tout »", "« Continue : il faut en prendre partout »"], bonne: 3, explication: "« وَلَا يَجُوزُ لَهُمَا أَنْ يُقَصِّرَا بَعْضًا وَيُبْقَيَا بَعْضًا » (par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "129" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 46 (Shamela 21604, page 596) ; témoins : al-Kharashī et al-ʿAdawī (91/689) ; al-Mawwāq (21611/1221) ; ʿUlaysh (21614/803)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-12-14",
+    kitab: "haj", bab: "01", fasl: "12", ordre: 14,
+    titre: "Puis aller faire le grand tour",
+    titre_ar: "ثُمَّ يُفِيضُ",
+    objectif: "Savoir quand aller faire le grand tour.",
+    matn: "ثُمَّ يُفِيضُ",
+    regle_pratique: "Tes cheveux coupés, va à La Mecque faire les sept tours du grand tour, le jour même, encore vêtu en pèlerin. Le grand tour est un pilier ; se dépêcher est recommandé. Puis reviens à Minā.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien si on le fait dans les jours qui suivent. Le retarder jusqu'au mois suivant coûte une bête (fiche 18)."
+    },
+    explication: "Quatre gestes dans la même journée, dans cet ordre : les cailloux, la bête, les cheveux, et la Kaʿba. Tu l'as quittée il y a deux jours, et tu reviens différent. Fatigué, le crâne nu, avec ta poussière de Mouzdalifa. On t'invite à venir tel quel, dans tes deux tissus de pèlerin, sans traîner : juste le temps de faire ce qui ne peut pas attendre. Et ensuite ? Tu aimerais rester, tourner encore, savourer. Mālik préfère que tu rentres à Minā. Tes nuits sont là-bas. L'amour de la Kaʿba, ce jour-là, c'est aussi de savoir la quitter.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Il est recommandé de faire le grand tour dans ses deux vêtements de pèlerin.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Ḥaṭṭāb)", avis: "Le grand tour fini, il préfère que l'on retourne à Minā, sans faire d'autres tours en plus.", statut: "non_precise" },
+      { auteur: "Ibn al-Jallāb (at-Tawḍīḥ)", avis: "On peut le retarder jusqu'au dernier jour de Minā ; se dépêcher est meilleur.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé de le faire « فِي ثَوْبَيْ إحْرَامِهِ وَعَقِبَ حَلْقِهِ », dans ses vêtements de pèlerin, juste après les cheveux, sans tarder plus qu'il ne faut (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Son temps commence à l'aube du jour de la fête (al-ʿAdawī, ʿUlaysh), mais il vient après les cailloux (fiche 26).",
+      "Si l'appel à la prière retentit pendant que tu es à La Mecque, tu peux y prier avant de rentrer (Mālik, par al-Ḥaṭṭāb).",
+      "Tu n'as pas encore fait tes sept trajets entre Ṣafā et Marwa ? Fais-les juste après (haj-01-06-21)."
+    ],
+    divergences: [],
+    exemple: "« On se change d'abord ? » Thibaud a déjà sorti son pantalon. Mahaut secoue la tête : « Comme ça. » Ils sont affreux, tous les deux. Lui, le crâne rouge, le tissu blanc devenu gris. Elle, les yeux cernés, une feuille séchée accrochée à la manche. Ils marchent vers la Kaʿba, et personne ne les regarde, parce que tout le monde leur ressemble. Un tour. Deux tours. Au septième, Thibaud s'arrête, la main sur la poitrine. « Je resterais bien là toute la nuit. » « Moi aussi. » Un silence. Elle le tire par le coude. « Minā. » Il recule, à petits pas, sans tourner le dos tout de suite.",
+    erreurs_frequentes: [
+      "Remettre le grand tour à plus tard sans raison, et l'oublier.",
+      "Rester dormir à La Mecque au lieu de rentrer à Minā."
+    ],
+    termes: [
+      { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." }
+    ],
+    quiz: [
+      { q: "Quand fait-on le grand tour, de préférence ?", choix: ["La veille de ʿArafa", "Un mois après", "Le jour de la fête, après les cheveux", "Avant les cailloux"], bonne: 2, explication: "« ثُمَّ يُفِيضُ » (Khalīl), après les cheveux." },
+      { q: "Dans quels vêtements ?", choix: ["Ceux du pèlerin, de préférence", "Des habits neufs, obligatoirement", "Des habits noirs", "Peu importe, mais parfumés"], bonne: 0, explication: "« يُسْتَحَبُّ لِلْحَاجِّ أَنْ يَطُوفَ لِلْإِفَاضَةِ فِي ثَوْبَيْ إحْرَامِهِ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Thibaud a fini son grand tour, et la soirée commence. Que lui conseilles-tu ?", choix: ["De rentrer chez lui", "De retourner à Minā", "De faire dix tours de plus", "D'aller à ʿArafa"], bonne: 1, explication: "« أَنْ يَرْجِعَ إلَى مِنًى، وَلَا يَتَنَفَّلُ بِطَوَافٍ » (Mālik, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "129" },
+    alertes: [
+      "Texte d'al-Mawwāq (21611/1221) : « لِجَوَازِ الْإِفَاضَةِ » (« pour la permission du grand tour ») ; le contexte demande « لِطَوَافِ الْإِفَاضَةِ », « pour faire le grand tour » (n° 2423). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 46 (Shamela 21604, page 596) ; témoins : al-Kharashī et al-ʿAdawī (91/689) ; al-Mawwāq (21611/1221) ; ʿUlaysh (21614/803–804) ; at-Tawḍīḥ (14442/1110–1111)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-12-15",
+    kitab: "haj", bab: "01", fasl: "12", ordre: 15,
+    titre: "Après lui, tout redevient permis, si l'on s'est rasé",
+    titre_ar: "وَحَلَّ بِهِ مَا بَقِيَ إنْ حَلَقَ",
+    objectif: "Savoir quand l'état de pèlerin est complètement terminé.",
+    matn: "وَحَلَّ بِهِ مَا بَقِيَ إنْ حَلَقَ",
+    regle_pratique: "Tout te redevient permis, même l'intimité du couple, le mariage et la chasse, quand quatre choses sont faites : les cailloux de la grande stèle (ou leur heure passée), les cheveux, le grand tour, et les sept trajets entre Ṣafā et Marwa. S'il en manque une, attends.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Reprendre l'intimité avant que tout soit fait coûte au moins une bête (fiche 16)."
+    },
+    explication: "La petite sortie t'avait rendu ta chemise. La grande te rend le reste. On l'attend, on la guette, on court même un peu, avouons-le. Mais fais tes comptes avant d'ouvrir les bras. As-tu coupé tes cheveux ? Khalīl le rappelle en deux mots, parce que l'on oublie. As-tu fait tes trajets entre Ṣafā et Marwa ? Beaucoup les ont faits à l'arrivée ; ceux qui ne les ont pas faits doivent les faire maintenant. Quatre cases à cocher. Quand la dernière est cochée, le pèlerinage te lâche la main. Il reste des nuits à Minā et des cailloux. Mais toi, tu es libre.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Celui qui n'a pas fait ses trajets avant ʿArafa n'est libéré qu'après le grand tour et les trajets.", statut: "non_precise" },
+      { auteur: "al-Kharashī", avis: "Alors tout ce qui était interdit ou déconseillé redevient permis : l'intimité, la chasse, le parfum. Les nuits de Minā qui restent n'y changent rien.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est la grande sortie, « وَهُوَ التَّحَلُّلُ الْأَكْبَرُ », si l'on s'est rasé ou si l'on a raccourci, et si l'on avait déjà fait ses trajets ; sinon, il faut d'abord les faire (al-Dardīr). Les cailloux doivent être jetés, ou leur heure passée (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb insiste sur les trajets : sans eux, la grande sortie n'a pas lieu, et tous les textes de l'école le disent clairement.",
+    tanbihat: [
+      "La règle est la même pour la femme."
+    ],
+    divergences: [],
+    exemple: "« Cailloux ? » « Faits. » « Cheveux ? » Nils se frotte le crâne. « Faits. » « Grand tour ? » « On en sort ! » Paloma tient un petit papier plié, elle coche au crayon. Ils sont mariés depuis onze mois, et ils ont l'air de deux écoliers qui préparent une évasion. « Trajets ? » Silence. Nils arrête de sourire. « On les a faits en arrivant… non ? » « Toi, oui. Moi, j'avais mes règles, tu te souviens ? On a dit : plus tard. » Il regarde la longue galerie, là-bas, entre les deux collines. Il lui prend le sac des épaules. « Alors on y va. Je marche avec toi. »",
+    erreurs_frequentes: [
+      "Oublier ses trajets et se croire libre.",
+      "Croire qu'il faut attendre la fin des jours de Minā."
+    ],
+    termes: [
+      { ar: "التَّحَلُّلُ الْأَكْبَرُ", translit: "at-tahalloulou l-akbar", def: "La grande sortie : après le grand tour, et les trajets s'il en reste à faire, tout redevient permis." },
+      { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce qui redevient permis après le grand tour, si tout est fait ?", choix: ["Seulement le parfum", "Seulement la chasse", "Rien", "Tout, même l'intimité du couple"], bonne: 3, explication: "« وَحَلَّ بِهِ مَا بَقِيَ » (Khalīl)." },
+      { q: "On a fait le grand tour, mais pas encore coupé ses cheveux. Est-on libéré ?", choix: ["Oui", "Oui, contre une bête", "Non", "Oui, mais seulement le soir"], bonne: 2, explication: "« إنْ حَلَقَ » (Khalīl) : à condition de s'être rasé." },
+      { q: "Mise en situation : Paloma a tout fait, sauf ses trajets entre Ṣafā et Marwa. Où en est-elle ?", choix: ["Complètement libérée", "Pas encore libérée : elle fait d'abord ses trajets", "Son pèlerinage est perdu", "Elle recommence ʿArafa"], bonne: 1, explication: "« وَإِلَّا لَمْ يَحِلَّ إلَّا بِسَعْيِهِ بَعْدَ الْإِفَاضَةِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "129–130" },
+    alertes: [
+      "Dans Mawāhib, la parenthèse qui ouvre ces mots manque. ʿUlaysh écrit « وَإِنْ حَلَقَ » (« même s'il s'est rasé ») ; nous gardons « إنْ حَلَقَ », « s'il s'est rasé » (n° 2389). Le sens change.",
+      "La remarque sur la femme reprend ce qu'al-Dasūqī dit de la petite sortie (fiche 03).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 46–47 (Shamela 21604, pages 596–597) ; témoins : al-Kharashī (91/689) ; al-Mawwāq (21611/1221) ; ʿUlaysh (21614/804)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-12-16",
+    kitab: "haj", bab: "01", fasl: "12", ordre: 16,
+    titre: "Des rapports conjugaux avant de se raser obligent à une bête ; la chasse, non",
+    titre_ar: "وَإِنْ وَطِئَ قَبْلَهُ فَدَمٌ بِخِلَافِ الصَّيْدِ",
+    objectif: "Savoir ce que coûte l'intimité reprise trop tôt.",
+    matn: "وَإِنْ وَطِئَ قَبْلَهُ فَدَمٌ بِخِلَافِ الصَّيْدِ",
+    regle_pratique: "Tu as fait le grand tour, mais tu n'as pas encore coupé tes cheveux ? N'aie pas encore de rapports avec ton conjoint : cela coûterait une bête. La chasse ou le parfum, à ce moment-là, ne coûtent rien.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Des rapports à ce moment-là coûtent une bête. Le pèlerinage reste valable."
+    },
+    explication: "Il ne restait que les cheveux. Une paire de ciseaux, deux minutes. Et on n'a pas attendu. Le pèlerinage n'est pas gâché, le grand tour est fait ; mais cette hâte a un prix, une bête. Pourquoi alors ne rien demander à celui qui a chassé au même moment ? Parce que les deux ne pèsent pas pareil. Entre tous les interdits du pèlerin, l'union du couple est le plus lourd ; la chasse est plus légère. Attention, tout change s'il manquait aussi les trajets entre Ṣafā et Marwa : là, même la chasse se paie. Moralité ? Garde des ciseaux dans ta poche.",
+    aqwal: [
+      { auteur: "al-Kharashī", avis: "Des rapports entre le grand tour et les cheveux : une bête. La chasse au même moment : rien, car elle est plus légère.", statut: "non_precise" },
+      { auteur: "al-ʿAdawī", avis: "Avant les trajets entre Ṣafā et Marwa, les rapports demandent une bête, et la chasse, sa propre compensation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَدَمٌ بِخِلَافِ الصَّيْدِ », une bête pour les rapports, rien pour la chasse, « لِخِفَّتِهِ عَنْ الْوَطْءِ », car elle est plus légère ; mais avant les trajets, les deux se paient (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour les rapports avant le grand tour, la règle est plus grave et sera vue plus loin, avec les interdits du pèlerin."
+    ],
+    divergences: [
+      "Al-Mawwāq comprend « avant le grand tour » ; al-Dasūqī, d'après al-Bannānī, corrige : « avant les cheveux »."
+    ],
+    exemple: "Loup a retrouvé la paire de ciseaux sous le lit, le lendemain matin. Il s'assoit au bord du matelas, il la tourne entre ses doigts, et il ne dit rien pendant un long moment. « On avait tout fait, murmure Wilhelmine. Tout. » « Sauf ça. » Elle se cache le visage dans l'oreiller. Il voudrait rire, il n'y arrive pas tout à fait. « C'est perdu ? Dis-moi que ce n'est pas perdu. » « Ce n'est pas perdu. C'est une bête. » Elle relève la tête, les cheveux en bataille. Il lui tend les ciseaux. « Coupe d'abord. Après, on ira voir le marchand. »",
+    erreurs_frequentes: [
+      "Croire son pèlerinage annulé, et ne rien réparer.",
+      "Oublier ses cheveux en rentrant tard du grand tour."
+    ],
+    termes: [
+      { ar: "جِمَاع", translit: "jimâʿ", def: "Rapport conjugal." },
+      { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Des rapports après le grand tour, mais avant les cheveux :", choix: ["Une bête", "Rien", "Le pèlerinage est nul", "Un pauvre à nourrir"], bonne: 0, explication: "« وَإِنْ وَطِئَ قَبْلَهُ فَدَمٌ » (Khalīl)." },
+      { q: "Et la chasse, au même moment ?", choix: ["Une bête", "Deux bêtes", "Trois jours de jeûne", "Rien"], bonne: 3, explication: "« بِخِلَافِ الصَّيْدِ » (Khalīl)." },
+      { q: "Mise en situation : Loup et Wilhelmine demandent si leur pèlerinage est perdu. Que réponds-tu ?", choix: ["« Oui, recommencez »", "« Non, et vous ne devez rien »", "« Non, mais il faut offrir une bête »", "« Oui, sauf si vous jeûnez »"], bonne: 2, explication: "« فَعَلَيْهِ دَمٌ » (al-Kharashī) : les textes ne parlent que d'une bête, pas d'un pèlerinage perdu." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "130" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr, al-Dasūqī et al-Kharashī. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 47 (Shamela 21604, page 597) ; témoins : al-Kharashī et al-ʿAdawī (91/689) ; ʿUlaysh (21614/804)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-392 */
+  /* FIN-UNITE-393 */
 ]);
