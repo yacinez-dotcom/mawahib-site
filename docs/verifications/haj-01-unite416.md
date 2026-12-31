@@ -27,7 +27,7 @@ Lemmes du « ص » dans ces pages : 110. Les parties 24 et 25 forment le troisi�
 ## Contrôle des titres arabes
 Les 130 `titre_ar` ont été cherchés par outil dans six textes, sans voyelles ni espaces.
 - **127 se trouvent entiers dans au moins deux textes.**
-- 21-12 seulement chez al-Kharashī, et 23-16 seulement chez al-Dardīr (n° 2583 et 2593) ; 24-11 n'est entier nulle part, car chaque édition varie d'un mot : il a été reconstitué par morceaux (n° 2597).
+- 21-12 seulement chez al-Kharashī, et 23-16 seulement chez al-Dardīr (n° 2579 et 2593) ; 24-11 n'est entier nulle part, car chaque édition varie d'un mot : il a été reconstitué par morceaux (n° 2597).
 - **Voyelles :** 127 titres se retrouvent à l'identique dans au moins un texte vocalisé. Les trois autres (20-17, 21-04, 24-11) ont été contrôlés par morceaux.
 - **Titres français :** ils suivent le matn commenté d'al-Dardīr. Le commentaire d'al-Ḥaṭṭāb et la glose d'al-Dasūqī seront lus fiche par fiche.
 
