@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 5 — v1.7 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
+/* Données — Plan du cours, suite 5 — v1.8 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
    Complète le plan par App.data.completerPlan. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p4.js (v1.1, le livre du jeûne) est figé.
    v1.0 : le livre du pèlerinage (préfixe haj). Bāb haj-01 (« بَابٌ فُرِضَ الْحَجُّ … »), trois premières parties, 81 segments :
@@ -24,7 +24,11 @@
    v1.7 : unité 388 — parties haj-01-10 à -14, 92 segments : 58 avec « ص » (61 lemmes, t. 3, p. 117–140, Shamela 569/1226–1249),
           4 de plus par partage et 30 sans « ص », d'après al-Dardīr (t. 2, p. 43–54, Shamela 21604/593–604), contrôlés sur
           al-Kharashī (91/684–698), al-Mawwāq (21611/1210–1240), ʿUlaysh (21614/795–822) et le Mukhtaṣar seul (11355/99–100)
-          (n° 2375 à 2411). Fin du premier faṣl. La suite est à détailler à partir de « فَصْلٌ حَرُمَ بِالْإِحْرَامِ » (t. 3, p. 140). */
+          (n° 2375 à 2411). Fin du premier faṣl. La suite est à détailler à partir de « فَصْلٌ حَرُمَ بِالْإِحْرَامِ » (t. 3, p. 140).
+   v1.8 : unité 401 — parties haj-01-15 à -18, 110 segments : 75 avec « ص » (84 lemmes, t. 3, p. 140–170, Shamela 569/1249–1279)
+          et 35 sans « ص », d'après al-Dardīr (t. 2, p. 54–71, Shamela 21604/604–621), contrôlés sur al-Kharashī (91/698–716),
+          al-Mawwāq (21611/1237–), ʿUlaysh (21614/823–860) et le Mukhtaṣar seul (11355/101–103) (n° 2448 à 2487). Début du
+          deuxième faṣl (« حَرُمَ بِالْإِحْرَامِ »). La suite est à détailler à partir de « وَحَرُمَ بِهِ وَبِالْحَرَمِ » (t. 3, p. 170). */
 App.data.completerPlan({
   kutub: [
     {
@@ -476,6 +480,148 @@ App.data.completerPlan({
                 { id: "haj-01-14-14", titre: "Mais on peut les garder pour les tours et dans le demi-cercle", titre_ar: "بِخِلَافِ الطَّوَافِ وَالْحِجْرِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 54 (n° 2410) */
                 { id: "haj-01-14-15", titre: "Porter quelqu'un pendant ses tours : on ne compte pas les mêmes tours pour deux", titre_ar: "وَإِنْ قَصَدَ بِطَوَافِهِ نَفْسَهُ مَعَ مَحْمُولِهِ لَمْ يُجْزِ عَنْ وَاحِدٍ مِنْهُمَا" }, /* t. 3, p. 140 (n° 2411) */
                 { id: "haj-01-14-16", titre: "Pour les trajets, oui", titre_ar: "وَأَجْزَأَ السَّعْيُ عَنْهُمَا كَمَحْمُولَيْنِ فِيهِمَا" } /* sans « ص » ; al-Dardīr, t. 2, p. 54 */
+              ]
+            },
+            /* haj-01-15 — t. 3, p. 140–147 (569/1249–1256) — 23 segments avec « ص », 9 sans « ص » */
+            {
+              id: "haj-01-15",
+              titre: "Les vêtements, l'ombre, les pansements",
+              titre_ar: "مَا يَحْرُمُ مِنْ اللِّبَاسِ وَمَا يَجُوزُ",
+              masail: [
+                { id: "haj-01-15-01", titre: "Une femme ne porte pas de gants", titre_ar: "حَرُمَ بِالْإِحْرَامِ عَلَى الْمَرْأَةِ لُبْسُ قُفَّازٍ" }, /* t. 3, p. 140 (n° 2487) */
+                { id: "haj-01-15-02", titre: "Elle garde le visage découvert", titre_ar: "وَسَتْرُ وَجْهٍ" }, /* t. 3, p. 140 */
+                { id: "haj-01-15-03", titre: "Sauf pour se cacher des regards, sans épingle ni nœud", titre_ar: "إلَّا لِسَتْرٍ بِلَا غَرْزٍ وَرَبْطٍ وَإِلَّا فَفِدْيَةٌ" }, /* t. 3, p. 141 */
+                { id: "haj-01-15-04", titre: "Un homme ne porte rien qui prend la forme du corps", titre_ar: "وَعَلَى الرَّجُلِ مُحِيطٌ بِعُضْوٍ وَإِنْ بِنَسْجٍ أَوْ زِرٍّ أَوْ عَقْدٍ" }, /* t. 3, p. 141 */
+                { id: "haj-01-15-05", titre: "Ni bague, pour un homme", titre_ar: "كَخَاتَمٍ" }, /* t. 3, p. 141 */
+                { id: "haj-01-15-06", titre: "Ni manteau, même sans enfiler les manches", titre_ar: "وَقَبَاءٍ وَإِنْ لَمْ يُدْخِلْ كُمًّا" }, /* t. 3, p. 142 */
+                { id: "haj-01-15-07", titre: "Un homme ne couvre ni son visage ni sa tête", titre_ar: "وَسَتْرُ وَجْهٍ أَوْ رَأْسٍ بِمَا يُعَدُّ سَاتِرًا كَطِينٍ" }, /* t. 3, p. 142 */
+                { id: "haj-01-15-08", titre: "Une épée à l'épaule : pas de compensation", titre_ar: "وَلَا فِدْيَةَ فِي سَيْفٍ وَإِنْ بِلَا عُذْرٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 55 (n° 2448) */
+                { id: "haj-01-15-09", titre: "Serrer ou relever son pagne pour travailler", titre_ar: "وَاحْتِزَامٍ أَوْ اسْتِثْفَارٍ لِعَمَلٍ فَقَطْ" }, /* t. 3, p. 142 (n° 2449) */
+                { id: "haj-01-15-10", titre: "Des chaussures coupées sous la cheville, faute de sandales", titre_ar: "وَجَازَ خُفٌّ قُطِعَ أَسْفَلَ مِنْ كَعْبٍ لِفَقْدِ نَعْلٍ أَوْ غُلُوِّهِ فَاحِشًا" }, /* t. 3, p. 142 */
+                { id: "haj-01-15-11", titre: "Se protéger du soleil ou du vent avec la main", titre_ar: "وَاتِّقَاءُ شَمْسٍ أَوْ رِيحٍ بِيَدٍ" }, /* t. 3, p. 143 */
+                { id: "haj-01-15-12", titre: "Se protéger de la pluie avec un tissu tenu au-dessus de la tête", titre_ar: "أَوْ مَطَرٍ بِمُرْتَفِعٍ" }, /* t. 3, p. 143 */
+                { id: "haj-01-15-13", titre: "Couper un ongle cassé", titre_ar: "وَتَقْلِيمُ ظُفُرٍ انْكَسَرَ" }, /* t. 3, p. 143 */
+                { id: "haj-01-15-14", titre: "Draper une chemise sur ses épaules, sans l'enfiler", titre_ar: "وَارْتِدَاءٌ بِقَمِيصٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 56 */
+                { id: "haj-01-15-15", titre: "Draper un pantalon : deux avis rapportés de Mālik", titre_ar: "وَفِي كُرْهِ السَّرَاوِيلِ رِوَايَتَانِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 56 */
+                { id: "haj-01-15-16", titre: "Se mettre à l'ombre d'un mur ou sous une tente", titre_ar: "وَتَظَلُّلٌ بِبِنَاءٍ وَخِبَاءٍ" }, /* t. 3, p. 143 (n° 2450) */
+                { id: "haj-01-15-17", titre: "L'ombre d'une litière, dehors et dedans", titre_ar: "وَمَحَارَةٍ لَا فِيهَا" }, /* t. 3, p. 143 (n° 2451) */
+                { id: "haj-01-15-18", titre: "Un tissu tendu sur un bâton", titre_ar: "كَثَوْبٍ بِعَصًا فَفِي وُجُوبِ الْفِدْيَةِ خِلَافٌ" }, /* t. 3, p. 144 (n° 2452) */
+                { id: "haj-01-15-19", titre: "Porter un fardeau sur la tête, par besoin", titre_ar: "وَحَمْلٌ لِحَاجَةٍ أَوْ فَقْرٍ بِلَا تَجْرٍ" }, /* t. 3, p. 145 (n° 2453) */
+                { id: "haj-01-15-20", titre: "Changer de tissu, ou le vendre", titre_ar: "وَإِبْدَالُ ثَوْبِهِ أَوْ بَيْعُهُ" }, /* t. 3, p. 145 (n° 2454) */
+                { id: "haj-01-15-21", titre: "Laver son tissu : seulement s'il est impur, et à l'eau seule", titre_ar: "بِخِلَافِ غَسْلِهِ إلَّا لِنَجَسٍ فَبِالْمَاءِ فَقَطْ" }, /* t. 3, p. 145 (n° 2455) */
+                { id: "haj-01-15-22", titre: "Percer une plaie", titre_ar: "وَبَطُّ جُرْحِهِ" }, /* t. 3, p. 146 (n° 2456) */
+                { id: "haj-01-15-23", titre: "Se gratter doucement là où l'on ne voit pas", titre_ar: "وَحَكُّ مَا خَفِيَ بِرِفْقٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 58 */
+                { id: "haj-01-15-24", titre: "Une saignée, sans bandage", titre_ar: "وَفَصْدٌ إنْ لَمْ يَعْصِبْهُ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 58 */
+                { id: "haj-01-15-25", titre: "Porter son argent dans une ceinture, à même la peau", titre_ar: "وَشَدُّ مِنْطَقَةٍ لِنَفَقَتِهِ عَلَى جِلْدِهِ" }, /* t. 3, p. 146 (n° 2457) */
+                { id: "haj-01-15-26", titre: "Y ajouter l'argent d'un autre", titre_ar: "وَإِضَافَةُ نَفَقَةِ غَيْرِهِ وَإِلَّا فَفِدْيَةٌ" }, /* t. 3, p. 146 */
+                { id: "haj-01-15-27", titre: "Bander une plaie ou sa tête coûte une compensation", titre_ar: "كَعَصْبِ جُرْحِهِ أَوْ رَأْسِهِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 58 */
+                { id: "haj-01-15-28", titre: "Coller un pansement, à partir d'une certaine taille", titre_ar: "أَوْ لَصْقِ خِرْقَةٍ كَدِرْهَمٍ" }, /* t. 3, p. 147 */
+                { id: "haj-01-15-29", titre: "Enrouler un tissu contre les fuites", titre_ar: "أَوْ لَفِّهَا عَلَى ذَكَرٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 58 */
+                { id: "haj-01-15-30", titre: "Du coton dans les oreilles, un papier sur les tempes", titre_ar: "أَوْ قُطْنَةٍ بِأُذُنَيْهِ أَوْ قِرْطَاسٍ بِصُدْغَيْهِ" }, /* t. 3, p. 147 */
+                { id: "haj-01-15-31", titre: "Garder dans sa ceinture l'argent que l'on aurait dû rendre", titre_ar: "أَوْ تَرْكِ ذِي نَفَقَةٍ ذَهَبَ أَوْ رَدِّهَا لَهُ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 59 (n° 2458) */
+                { id: "haj-01-15-32", titre: "Une femme peut porter de la soie et des bijoux", titre_ar: "وَلِمَرْأَةٍ خَزٌّ وَحُلِيٌّ" } /* sans « ص » ; al-Dardīr, t. 2, p. 59 (n° 2459) */
+              ]
+            },
+            /* haj-01-16 — t. 3, p. 147–161 (569/1256–1270) — 20 segments avec « ص », 6 sans « ص » */
+            {
+              id: "haj-01-16",
+              titre: "Ce qui est déconseillé, les cheveux et les ongles, le parfum",
+              titre_ar: "مَا يُكْرَهُ وَإِزَالَةُ الشَّعْرِ وَالطِّيبُ",
+              masail: [
+                { id: "haj-01-16-01", titre: "Attacher son argent au bras ou à la cuisse", titre_ar: "وَكُرِهَ شَدُّ نَفَقَتِهِ بِعَضُدِهِ أَوْ فَخِذِهِ" }, /* t. 3, p. 147 */
+                { id: "haj-01-16-02", titre: "Enfouir son visage dans un oreiller", titre_ar: "وَكَبُّ رَأْسٍ عَلَى وِسَادَةٍ" }, /* t. 3, p. 147 */
+                { id: "haj-01-16-03", titre: "Un tissu teint, pour celui que l'on imite", titre_ar: "وَمَصْبُوغٌ لِمُقْتَدًى بِهِ" }, /* t. 3, p. 147 */
+                { id: "haj-01-16-04", titre: "Sentir une plante parfumée", titre_ar: "وَشَمُّ كَرَيْحَانٍ" }, /* t. 3, p. 154 */
+                { id: "haj-01-16-05", titre: "Rester dans un lieu parfumé, ou garder du parfum avec soi", titre_ar: "وَمُكْثٌ بِمَكَانٍ بِهِ طِيبٌ وَاسْتِصْحَابُهُ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 59 (n° 2460) */
+                { id: "haj-01-16-06", titre: "Se faire poser des ventouses sans raison", titre_ar: "وَحِجَامَةٌ بِلَا عُذْرٍ" }, /* t. 3, p. 155 */
+                { id: "haj-01-16-07", titre: "Plonger la tête dans l'eau, ou la frotter fort pour la sécher", titre_ar: "وَغَمْسُ رَأْسٍ أَوْ تَجْفِيفُهُ بِشِدَّةٍ" }, /* t. 3, p. 155 (n° 2461) */
+                { id: "haj-01-16-08", titre: "Se regarder dans un miroir", titre_ar: "وَنَظَرٌ بِمِرْآةٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 60 */
+                { id: "haj-01-16-09", titre: "Une femme qui porte un manteau ouvert", titre_ar: "وَلُبْسُ امْرَأَةٍ قَبَاءً مُطْلَقًا" }, /* t. 3, p. 155 (n° 2462) */
+                { id: "haj-01-16-10", titre: "Ne pas huiler ses cheveux ni sa barbe", titre_ar: "وَعَلَيْهِمَا دَهْنُ اللِّحْيَةِ وَالرَّأْسِ وَإِنْ صَلَعًا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 60 */
+                { id: "haj-01-16-11", titre: "Ne couper ni ongle ni poil, ne pas enlever la crasse", titre_ar: "وَإِبَانَةُ ظُفُرٍ أَوْ شَعْرٍ أَوْ وَسَخٍ" }, /* t. 3, p. 156 */
+                { id: "haj-01-16-12", titre: "Se laver les mains reste permis", titre_ar: "إلَّا غَسْلَ يَدَيْهِ بِمُزِيلِهِ" }, /* t. 3, p. 156 */
+                { id: "haj-01-16-13", titre: "Des poils qui tombent pendant les ablutions", titre_ar: "وَتَسَاقُطَ شَعْرٍ لِوُضُوءٍ أَوْ رُكُوبٍ" }, /* t. 3, p. 156 (n° 2463) */
+                { id: "haj-01-16-14", titre: "S'enduire le corps d'huile", titre_ar: "وَدَهْنُ الْجَسَدِ كَكَفٍّ وَرِجْلٍ بِمُطَيِّبٍ أَوْ لِغَيْرِ عِلَّةٍ" }, /* t. 3, p. 156 (n° 2464) */
+                { id: "haj-01-16-15", titre: "Et si c'est pour se soigner ? Deux avis", titre_ar: "وَلَهَا قَوْلَانِ اُخْتُصِرَتْ عَلَيْهِمَا" }, /* t. 3, p. 156 */
+                { id: "haj-01-16-16", titre: "Ne pas se parfumer", titre_ar: "وَتَطَيُّبٌ بِكَوَرْسٍ" }, /* t. 3, p. 158 */
+                { id: "haj-01-16-17", titre: "Même si le parfum ne sent plus rien", titre_ar: "وَإِنْ ذَهَبَ رِيحُهُ" }, /* t. 3, p. 158 */
+                { id: "haj-01-16-18", titre: "Un collyre parfumé, même par nécessité", titre_ar: "أَوْ لِضَرُورَةِ كُحْلٍ" }, /* t. 3, p. 159 */
+                { id: "haj-01-16-19", titre: "Du parfum dans un plat, ou touché sans qu'il en reste", titre_ar: "وَلَوْ فِي طَعَامٍ أَوْ لَمْ يَعْلَقْ" }, /* t. 3, p. 159 */
+                { id: "haj-01-16-20", titre: "Un flacon bien fermé : rien", titre_ar: "إلَّا قَارُورَةً سُدَّتْ" }, /* t. 3, p. 160 */
+                { id: "haj-01-16-21", titre: "Un parfum cuit dans la nourriture : rien", titre_ar: "وَمَطْبُوخًا" }, /* t. 3, p. 160 */
+                { id: "haj-01-16-22", titre: "Ce qui reste du parfum mis avant d'entrer en état de pèlerinage", titre_ar: "وَبَاقِيًا مِمَّا قَبْلَ إحْرَامِهِ" }, /* t. 3, p. 160 */
+                { id: "haj-01-16-23", titre: "Le parfum venu du vent, d'un autre, ou de la Kaʿba", titre_ar: "وَمُصِيبًا مِنْ إلْقَاءِ رِيحٍ أَوْ غَيْرِهِ أَوْ خَلُوقِ كَعْبَةٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 62 */
+                { id: "haj-01-16-24", titre: "Faut-il l'enlever, et à quelle vitesse ?", titre_ar: "وَخُيِّرَ فِي نَزْعِ يَسِيرِهِ وَإِلَّا افْتَدَى إنْ تَرَاخَى" }, /* t. 3, p. 161 */
+                { id: "haj-01-16-25", titre: "On t'a couvert la tête pendant ton sommeil", titre_ar: "كَتَغْطِيَةِ رَأْسِهِ نَائِمًا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 63 */
+                { id: "haj-01-16-26", titre: "Ne pas parfumer la Kaʿba pendant les jours du pèlerinage", titre_ar: "وَلَا تُخَلَّقُ أَيَّامَ الْحَجِّ وَيُقَامُ الْعَطَّارُونَ فِيهَا مِنْ الْمَسْعَى" } /* sans « ص » ; al-Dardīr, t. 2, p. 63 (n° 2465) */
+              ]
+            },
+            /* haj-01-17 — t. 3, p. 162–166 (569/1271–1275) — 19 segments avec « ص », 6 sans « ص » */
+            {
+              id: "haj-01-17",
+              titre: "La compensation : quand, combien, comment",
+              titre_ar: "الْفِدْيَةُ",
+              masail: [
+                { id: "haj-01-17-01", titre: "Celui qui jette du parfum sur un pèlerin endormi", titre_ar: "وَافْتَدَى الْمُلْقِي الْحِلُّ إنْ لَمْ تَلْزَمْهُ بِلَا صَوْمٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 63 */
+                { id: "haj-01-17-02", titre: "S'il n'a pas de quoi, le pèlerin paie à sa place", titre_ar: "وَإِنْ لَمْ يَجِدْ فَلْيَفْتَدِ الْمُحْرِمُ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 63 */
+                { id: "haj-01-17-03", titre: "On lui a rasé la tête : il paie, puis se fait rembourser", titre_ar: "كَأَنْ حَلَقَ رَأْسَهُ وَرَجَعَ بِالْأَقَلِّ إنْ لَمْ يَفْتَدِ بِصَوْمٍ" }, /* t. 3, p. 162 (n° 2466) */
+                { id: "haj-01-17-04", titre: "Un pèlerin parfume un pèlerin : deux compensations", titre_ar: "وَعَلَى الْمُحْرِمِ الْمُلْقِي فِدْيَتَانِ عَلَى الْأَرْجَحِ" }, /* t. 3, p. 162 (n° 2467) */
+                { id: "haj-01-17-05", titre: "Rasé avec sa permission, ou sans", titre_ar: "وَإِنْ حَلَقَ حِلٌّ مُحْرِمًا بِإِذْنٍ فَعَلَى الْمُحْرِمِ وَإِلَّا فَعَلَيْهِ" }, /* t. 3, p. 162 */
+                { id: "haj-01-17-06", titre: "Un pèlerin qui rase quelqu'un qui ne l'est pas", titre_ar: "وَإِنْ حَلَقَ مُحْرِمٌ رَأْسَ حِلٍّ أَطْعَمَ وَهَلْ حَفْنَةٌ أَوْ فِدْيَةٌ تَأْوِيلَانِ" }, /* t. 3, p. 163 */
+                { id: "haj-01-17-07", titre: "Un seul ongle, sans raison : une poignée de nourriture", titre_ar: "وَفِي الظُّفُرِ الْوَاحِدِ لَا لِإِمَاطَةِ الْأَذَى حَفْنَةٌ" }, /* t. 3, p. 163 (n° 2468) */
+                { id: "haj-01-17-08", titre: "Quelques poils, quelques poux : une poignée aussi", titre_ar: "كَشَعْرَةٍ أَوْ شَعَرَاتٍ أَوْ قَمْلَةٍ أَوْ قَمَلَاتٍ وَطَرْحِهَا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 64 (n° 2469) */
+                { id: "haj-01-17-09", titre: "Raser la place des ventouses d'un autre pèlerin", titre_ar: "كَحَلْقِ مُحْرِمٍ لِمِثْلِهِ مَوْضِعَ الْحِجَامَةِ إلَّا أَنْ يَتَحَقَّقَ نَفْيَ الْقَمْلِ" }, /* t. 3, p. 163 (n° 2470) */
+                { id: "haj-01-17-10", titre: "Enlever les tiques de sa monture, une sangsue ou une puce", titre_ar: "وَتَقْرِيدِ بَعِيرِهِ لَا كَطَرْحِ عَلَقَةٍ أَوْ بُرْغُوثٍ" }, /* t. 3, p. 163 (n° 2471) */
+                { id: "haj-01-17-11", titre: "La règle : le confort, ou une gêne que l'on enlève", titre_ar: "وَالْفِدْيَةُ فِيمَا يُتَرَفَّهُ بِهِ أَوْ يُزِيلُ أَذًى كَقَصِّ الشَّارِبِ أَوْ ظُفُرٍ وَقَتْلِ قَمْلٍ كَثُرَ" }, /* t. 3, p. 164 (n° 2472) */
+                { id: "haj-01-17-12", titre: "Se teindre au henné", titre_ar: "وَخَضْبٍ بِكَحِنَّاءٍ وَإِنْ رُقْعَةً إنْ كَبُرَتْ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 65 (n° 2473) */
+                { id: "haj-01-17-13", titre: "Le bain chaud", titre_ar: "وَمُجَرَّدِ حَمَّامٍ عَلَى الْمُخْتَارِ" }, /* t. 3, p. 164 */
+                { id: "haj-01-17-14", titre: "Une seule compensation pour tout, si l'on se croyait libre", titre_ar: "وَاتَّحَدَتْ إنْ ظَنَّ الْإِبَاحَةَ" }, /* t. 3, p. 164 */
+                { id: "haj-01-17-15", titre: "Une seule, si tout a été fait d'un coup", titre_ar: "أَوْ تَعَدَّدَ مُوجِبُهَا بِفَوْرٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 66 */
+                { id: "haj-01-17-16", titre: "Une seule, si l'on comptait recommencer", titre_ar: "أَوْ نَوَى التَّكْرَارَ" }, /* t. 3, p. 165 */
+                { id: "haj-01-17-17", titre: "Une seule, si l'on a mis le plus grand vêtement d'abord", titre_ar: "أَوْ قَدَّمَ الثَّوْبَ عَلَى السَّرَاوِيلِ" }, /* t. 3, p. 165 */
+                { id: "haj-01-17-18", titre: "Un vêtement enlevé aussitôt : rien", titre_ar: "وَشَرْطُهَا فِي اللُّبْسِ انْتِفَاعٌ مِنْ حَرٍّ أَوْ بَرْدٍ لَا إنْ نَزَعَ مَكَانَهُ" }, /* t. 3, p. 165 */
+                { id: "haj-01-17-19", titre: "Un vêtement porté le temps d'une prière", titre_ar: "وَفِي صَلَاةٍ قَوْلَانِ" }, /* t. 3, p. 165 */
+                { id: "haj-01-17-20", titre: "Avec une excuse, on paie, mais sans faute", titre_ar: "وَلَمْ يَأْثَمْ إنْ فَعَلَ لِعُذْرٍ" }, /* t. 3, p. 166 */
+                { id: "haj-01-17-21", titre: "Premier choix : un mouton, ou mieux", titre_ar: "وَهِيَ نُسُكٌ بِشَاةٍ فَأَعْلَى" }, /* t. 3, p. 166 (n° 2474) */
+                { id: "haj-01-17-22", titre: "Deuxième choix : nourrir six pauvres", titre_ar: "أَوْ إطْعَامُ سِتَّةِ مَسَاكِينَ لِكُلٍّ مُدَّانِ كَالْكَفَّارَةِ" }, /* t. 3, p. 166 */
+                { id: "haj-01-17-23", titre: "Troisième choix : trois jours de jeûne", titre_ar: "أَوْ صِيَامُ ثَلَاثَةِ أَيَّامٍ وَلَوْ أَيَّامَ مِنًى" }, /* t. 3, p. 166 */
+                { id: "haj-01-17-24", titre: "Où l'on veut, quand on veut", titre_ar: "وَلَمْ يَخْتَصَّ بِزَمَانٍ أَوْ مَكَانٍ إلَّا أَنْ يَنْوِيَ بِالذِّبْحِ الْهَدْيَ فَكَحُكْمِهِ" }, /* t. 3, p. 166 (n° 2475) */
+                { id: "haj-01-17-25", titre: "Un déjeuner et un dîner ne remplacent pas la mesure", titre_ar: "وَلَا يُجْزِئُ غَدَاءٌ وَعَشَاءٌ إنْ لَمْ يَبْلُغْ مُدَّيْنِ" } /* sans « ص » ; al-Dardīr, t. 2, p. 67 (n° 2476) */
+              ]
+            },
+            /* haj-01-18 — t. 3, p. 166–170 (569/1275–1279) — 13 segments avec « ص », 14 sans « ص » */
+            {
+              id: "haj-01-18",
+              titre: "L'intimité du couple, et le pèlerinage à refaire",
+              titre_ar: "الْجِمَاعُ وَقَضَاءُ الْمُفْسَدِ",
+              masail: [
+                { id: "haj-01-18-01", titre: "Le couple renonce à l'intimité", titre_ar: "وَالْجِمَاعُ وَمُقَدِّمَاتُهُ" }, /* t. 3, p. 166 */
+                { id: "haj-01-18-02", titre: "Le rapport annule le pèlerinage, même par oubli", titre_ar: "وَأَفْسَدَ مُطْلَقًا" }, /* t. 3, p. 166 (n° 2477) */
+                { id: "haj-01-18-03", titre: "Le plaisir provoqué l'annule aussi", titre_ar: "كَاسْتِدْعَاءِ مَنِيٍّ وَإِنْ بِنَظَرٍ" }, /* t. 3, p. 166 */
+                { id: "haj-01-18-04", titre: "Avant ʿArafa, dans tous les cas", titre_ar: "إنْ وَقَعَ قَبْلَ الْوُقُوفِ مُطْلَقًا" }, /* t. 3, p. 167 (n° 2478) */
+                { id: "haj-01-18-05", titre: "Après ʿArafa : annulé, ou une bête, selon le moment", titre_ar: "أَوْ بَعْدَهُ إنْ وَقَعَ قَبْلَ إفَاضَةٍ وَعَقَبَةٍ يَوْمَ النَّحْرِ أَوْ قَبْلَهُ وَإِلَّا فَهَدْيٌ" }, /* t. 3, p. 167 (n° 2479) */
+                { id: "haj-01-18-06", titre: "Ce qui coûte une bête sans annuler", titre_ar: "كَإِنْزَالٍ ابْتِدَاءً وَإِمْذَائِهِ وَقُبْلَتِهِ" }, /* t. 3, p. 167 */
+                { id: "haj-01-18-07", titre: "Pendant la ʿoumra : avant ou après les sept trajets", titre_ar: "وَوُقُوعِهِ بَعْدَ سَعْيٍ فِي عُمْرَتِهِ وَإِلَّا فَسَدَتْ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 68 */
+                { id: "haj-01-18-08", titre: "Terminer quand même le pèlerinage annulé", titre_ar: "وَوَجَبَ إتْمَامُ الْمُفْسَدِ وَإِلَّا فَهُوَ عَلَيْهِ وَإِنْ أَحْرَمَ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 68 (n° 2480) */
+                { id: "haj-01-18-09", titre: "Celui qui ne l'a pas terminé ne le refait qu'à la troisième fois", titre_ar: "وَلَمْ يَقَعْ قَضَاؤُهُ إلَّا فِي ثَالِثَةٍ" }, /* t. 3, p. 168 (n° 2481) */
+                { id: "haj-01-18-10", titre: "Le refaire sans attendre, même s'il était volontaire", titre_ar: "وَفَوْرِيَّةُ الْقَضَاءِ وَإِنْ تَطَوُّعًا" }, /* t. 3, p. 168 */
+                { id: "haj-01-18-11", titre: "Et si l'on annule aussi celui que l'on refait ?", titre_ar: "وَقَضَاءُ الْقَضَاءِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 69 */
+                { id: "haj-01-18-12", titre: "Offrir une bête l'année où on le refait", titre_ar: "وَنَحْرُ هَدْيٍ فِي الْقَضَاءِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 69 */
+                { id: "haj-01-18-13", titre: "Une seule bête, même si la faute s'est répétée", titre_ar: "وَاتَّحَدَ وَإِنْ تَكَرَّرَ لِنِسَاءٍ بِخِلَافِ صَيْدٍ وَفِدْيَةٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 69 */
+                { id: "haj-01-18-14", titre: "Offerte en avance, elle compte", titre_ar: "وَأَجْزَأَ إنْ عَجَّلَ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 69 */
+                { id: "haj-01-18-15", titre: "Trois bêtes, pour les deux réunis, annulés, puis manqués", titre_ar: "وَثَلَاثَةٌ إنْ أَفْسَدَ قَارِنًا ثُمَّ فَاتَهُ وَقَضَى" }, /* sans « ص » ; al-Dardīr, t. 2, p. 69 */
+                { id: "haj-01-18-16", titre: "Une ʿoumra en plus, si c'est arrivé avant la fin du grand tour", titre_ar: "وَعُمْرَةٌ إنْ وَقَعَ قَبْلَ رَكْعَتَيْ الطَّوَافِ" }, /* t. 3, p. 169 */
+                { id: "haj-01-18-17", titre: "Celui qui a forcé une femme paie son nouveau pèlerinage", titre_ar: "وَإِحْجَاجُ مُكْرَهَتِهِ وَإِنْ نَكَحَتْ غَيْرَهُ" }, /* t. 3, p. 169 (n° 2482) */
+                { id: "haj-01-18-18", titre: "S'il est sans argent, elle avance les frais et se fait rembourser", titre_ar: "وَعَلَيْهَا إنْ أَعْدَمَ وَرَجَعَتْ عَلَيْهِ كَالْمُتَقَدِّمِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 70 (n° 2483) */
+                { id: "haj-01-18-19", titre: "En le refaisant, le couple se sépare jusqu'à la fin", titre_ar: "وَفَارَقَ مَنْ أَفْسَدَ مَعَهُ مِنْ إحْرَامِهِ لِتَحَلُّلِهِ" }, /* t. 3, p. 169 */
+                { id: "haj-01-18-20", titre: "On n'est pas obligé de commencer à la même date", titre_ar: "وَلَا يُرَاعَى زَمَنُ إحْرَامِهِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 70 */
+                { id: "haj-01-18-21", titre: "Mais au même lieu d'entrée, oui", titre_ar: "بِخِلَافِ مِيقَاتٍ إنْ شُرِعَ وَإِنْ تَعَدَّاهُ فَدَمٌ" }, /* t. 3, p. 170 (n° 2484) */
+                { id: "haj-01-18-22", titre: "Changer de manière : ce qui est accepté", titre_ar: "وَأَجْزَأَ تَمَتُّعٌ عَنْ إفْرَادٍ وَعَكْسُهُ" }, /* t. 3, p. 170 */
+                { id: "haj-01-18-23", titre: "Changer de manière : ce qui ne l'est pas", titre_ar: "لَا قِرَانٌ عَنْ إفْرَادٍ أَوْ تَمَتُّعٍ وَعَكْسُهُمَا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 71 */
+                { id: "haj-01-18-24", titre: "Refaire un pèlerinage volontaire ne remplace pas l'obligatoire", titre_ar: "وَلَمْ يَنُبْ قَضَاءُ تَطَوُّعٍ عَنْ وَاجِبٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 71 */
+                { id: "haj-01-18-25", titre: "Porter sa femme pour l'aider à monter", titre_ar: "وَكُرِهَ حَمْلُهَا لِلْمَحْمِلِ وَلِذَلِكَ اُتُّخِذَتْ السَّلَالِمُ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 71 (n° 2485) */
+                { id: "haj-01-18-26", titre: "Regarder ses bras, ou ses cheveux", titre_ar: "وَرُؤْيَةُ ذِرَاعَيْهَا لَا شَعْرِهَا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 71 */
+                { id: "haj-01-18-27", titre: "Parler des questions de femmes, pour un savant", titre_ar: "وَالْفَتْوَى فِي أُمُورِهِنَّ" } /* sans « ص » ; al-Dardīr, t. 2, p. 71 (n° 2486) */
               ]
             }
           ]
