@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 5 — v1.9 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
+/* Données — Plan du cours, suite 5 — v1.10 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
    Complète le plan par App.data.completerPlan. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p4.js (v1.1, le livre du jeûne) est figé.
    v1.0 : le livre du pèlerinage (préfixe haj). Bāb haj-01 (« بَابٌ فُرِضَ الْحَجُّ … »), trois premières parties, 81 segments :
@@ -29,7 +29,12 @@
           et 35 sans « ص », d'après al-Dardīr (t. 2, p. 54–71, Shamela 21604/604–621), contrôlés sur al-Kharashī (91/698–716),
           al-Mawwāq (21611/1237–), ʿUlaysh (21614/823–860) et le Mukhtaṣar seul (11355/101–103) (n° 2448 à 2487). Début du
           deuxième faṣl (« حَرُمَ بِالْإِحْرَامِ »). La suite est à détailler à partir de « وَحَرُمَ بِهِ وَبِالْحَرَمِ » (t. 3, p. 170).
-   v1.9 : unité 405 — repère de haj-01-15-27 corrigé : le « ص » de Mawāhib existe, coupé entre les p. 146 et 147. */
+   v1.9 : unité 405 — repère de haj-01-15-27 corrigé : le « ص » de Mawāhib existe, coupé entre les p. 146 et 147.
+   v1.10 : unité 416 — parties haj-01-19 à -25, 130 segments : 87 avec « ص » (110 lemmes, t. 3, p. 170–207, Shamela 569/1279–1316)
+          et 43 sans « ص », d'après al-Dardīr (t. 2, p. 71–99, Shamela 21604/621–649), contrôlés sur al-Kharashī (91/717–749),
+          al-Mawwāq (21611/1274–), ʿUlaysh (21614/861–) et le Mukhtaṣar seul (11355/103–107) (n° 2563 à 2605). Les parties 24
+          et 25 forment le troisième faṣl (« وَإِنْ مَنَعَهُ عَدُوٌّ »). Fin du livre du pèlerinage ; le livre suivant est
+          l'abattage rituel (« بَابُ الذَّكَاةِ », t. 3, p. 207). */
 App.data.completerPlan({
   kutub: [
     {
@@ -623,6 +628,192 @@ App.data.completerPlan({
                 { id: "haj-01-18-25", titre: "Porter sa femme pour l'aider à monter", titre_ar: "وَكُرِهَ حَمْلُهَا لِلْمَحْمِلِ وَلِذَلِكَ اُتُّخِذَتْ السَّلَالِمُ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 71 (n° 2485) */
                 { id: "haj-01-18-26", titre: "Regarder ses bras, ou ses cheveux", titre_ar: "وَرُؤْيَةُ ذِرَاعَيْهَا لَا شَعْرِهَا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 71 */
                 { id: "haj-01-18-27", titre: "Parler des questions de femmes, pour un savant", titre_ar: "وَالْفَتْوَى فِي أُمُورِهِنَّ" } /* sans « ص » ; al-Dardīr, t. 2, p. 71 (n° 2486) */
+              ]
+            },
+            /* haj-01-19 — t. 3, p. 170–173 (569/1279–1282) — 11 segments avec « ص », 6 sans « ص » */
+            {
+              id: "haj-01-19",
+              titre: "Le territoire sacré et les animaux sauvages",
+              titre_ar: "الْحَرَمُ وَصَيْدُهُ",
+              masail: [
+                { id: "haj-01-19-01", titre: "Un animal sauvage : intouchable pour le pèlerin, et pour tous à La Mecque", titre_ar: "وَحَرُمَ بِهِ وَبِالْحَرَمِ" }, /* t. 3, p. 170 */
+                { id: "haj-01-19-02", titre: "Jusqu'où va le territoire sacré", titre_ar: "مِنْ نَحْوِ الْمَدِينَةِ أَرْبَعَةُ أَمْيَالٍ أَوْ خَمْسَةٌ لِلتَّنْعِيمِ وَمِنْ الْعِرَاقِ ثَمَانِيَةٌ لِلْمَقْطَعِ وَمِنْ عَرَفَةَ تِسْعَةٌ وَمِنْ جُدَّةَ عَشْرَةٌ لِآخِرِ الْحُدَيْبِيَةِ" }, /* t. 3, p. 170 (n° 2563) */
+                { id: "haj-01-19-03", titre: "Un signe pour le reconnaître : l'eau de l'extérieur n'y entre pas", titre_ar: "وَيَقِفُ سَيْلُ الْحِلِّ دُونَهُ" }, /* t. 3, p. 171 */
+                { id: "haj-01-19-04", titre: "Même apprivoisé, et même s'il ne se mange pas", titre_ar: "تَعَرُّضُ بَرِّيٍّ وَإِنْ تَأَنَّسَ أَوْ لَمْ يُؤْكَلْ أَوْ طَيْرَ مَاءٍ" }, /* t. 3, p. 171 */
+                { id: "haj-01-19-05", titre: "Ni une plume, ni un œuf", titre_ar: "وَجُزْأَهُ وَبَيْضَهُ" }, /* t. 3, p. 171 */
+                { id: "haj-01-19-06", titre: "Relâcher l'animal sauvage que l'on avait avec soi", titre_ar: "وَلْيُرْسِلْهُ بِيَدِهِ أَوْ رُفْقَتِهِ وَزَالَ مِلْكُهُ عَنْهُ" }, /* t. 3, p. 171 */
+                { id: "haj-01-19-07", titre: "L'animal resté à la maison", titre_ar: "لَا بِبَيْتِهِ وَهَلْ وَإِنْ أَحْرَمَ مِنْهُ تَأْوِيلَانِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 72 */
+                { id: "haj-01-19-08", titre: "Ne pas en acheter, ne pas en recevoir", titre_ar: "فَلَا يَسْتَجِدُّ مِلْكَهُ" }, /* t. 3, p. 172 */
+                { id: "haj-01-19-09", titre: "Garder l'animal de quelqu'un d'autre", titre_ar: "وَلَا يَسْتَوْدِعُهُ وَرَدَّ إنْ وَجَدَ مُودِعَهُ وَإِلَّا بَقِيَ" }, /* t. 3, p. 172 */
+                { id: "haj-01-19-10", titre: "S'il en achète quand même, la vente compte-t-elle ?", titre_ar: "وَفِي صِحَّةِ شِرَائِهِ قَوْلَانِ" }, /* t. 3, p. 172 (n° 2564) */
+                { id: "haj-01-19-11", titre: "La souris, le serpent et le scorpion : on peut les tuer", titre_ar: "إلَّا الْفَأْرَةَ وَالْحَيَّةَ وَالْعَقْرَبَ مُطْلَقًا" }, /* t. 3, p. 173 */
+                { id: "haj-01-19-12", titre: "Le corbeau et le milan, et leurs petits", titre_ar: "وَغُرَابًا وَحِدَأَةً وَفِي صَغِيرِهِمَا خِلَافٌ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 74 */
+                { id: "haj-01-19-13", titre: "Le loup et les bêtes féroces adultes", titre_ar: "كَعَادِي سَبُعٍ كَذِئْبٍ إنْ كَبُرَ" }, /* t. 3, p. 173 (n° 2565) */
+                { id: "haj-01-19-14", titre: "Un oiseau dangereux, s'il n'y a pas d'autre moyen", titre_ar: "كَطَيْرٍ خِيفَ إلَّا بِقَتْلِهِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 74 */
+                { id: "haj-01-19-15", titre: "Le gecko : permis à celui qui n'est pas pèlerin", titre_ar: "وَوَزَغًا لِحِلٍّ بِحَرَمٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 74 */
+                { id: "haj-01-19-16", titre: "Des criquets partout sous les pieds", titre_ar: "كَأَنْ عَمَّ الْجَرَادُ وَاجْتَهَدَ وَإِلَّا فَقِيمَتُهُ وَفِي الْوَاحِدَةِ حَفْنَةٌ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 74 (n° 2566) */
+                { id: "haj-01-19-17", titre: "En dormant, et pour les vers ou les fourmis : une poignée aussi", titre_ar: "وَإِنْ فِي نَوْمٍ كَدُودٍ" } /* sans « ص » ; al-Dardīr, t. 2, p. 74 */
+              ]
+            },
+            /* haj-01-20 — t. 3, p. 174–178 (569/1283–1287) — 17 segments avec « ص », 11 sans « ص » */
+            {
+              id: "haj-01-20",
+              titre: "Tuer ou blesser un animal sauvage",
+              titre_ar: "قَتْلُ الصَّيْدِ",
+              masail: [
+                { id: "haj-01-20-01", titre: "Il faut réparer, même si l'on mourait de faim", titre_ar: "وَالْجَزَاءُ بِقَتْلِهِ وَإِنْ لِمَخْمَصَةٍ" }, /* t. 3, p. 174 (n° 2567) */
+                { id: "haj-01-20-02", titre: "Par ignorance ou par oubli aussi, et chaque fois", titre_ar: "وَجَهْلٍ وَنِسْيَانٍ وَتَكَرَّرَ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 74 */
+                { id: "haj-01-20-03", titre: "La flèche ou le chien qui traverse le territoire sacré", titre_ar: "كَسَهْمٍ مَرَّ بِالْحَرَمِ وَكَلْبٍ تَعَيَّنَ طَرِيقُهُ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 75 */
+                { id: "haj-01-20-04", titre: "Un chien mal attaché", titre_ar: "أَوْ قَصَّرَ فِي رَبْطِهِ" }, /* t. 3, p. 174 */
+                { id: "haj-01-20-05", titre: "Un chien lâché tout près du territoire sacré", titre_ar: "أَوْ أَرْسَلَ بِقُرْبِهِ فَقَتَلَ خَارِجَهُ" }, /* t. 3, p. 174 */
+                { id: "haj-01-20-06", titre: "Chasser l'animal hors du territoire sacré", titre_ar: "وَطَرْدِهِ مِنْ حَرَمٍ" }, /* t. 3, p. 175 */
+                { id: "haj-01-20-07", titre: "Tirer de l'intérieur, ou vers l'intérieur", titre_ar: "وَرَمْيٍ مِنْهُ أَوْ لَهُ" }, /* t. 3, p. 175 (n° 2568) */
+                { id: "haj-01-20-08", titre: "Le blesser, ou lui arracher les plumes", titre_ar: "وَتَعْرِيضِهِ لِلتَّلَفِ وَجَرْحِهِ وَلَمْ تَتَحَقَّقْ سَلَامَتُهُ وَلَوْ بِنَقْصٍ" }, /* t. 3, p. 175 (n° 2569) */
+                { id: "haj-01-20-09", titre: "On a réparé trop tôt, et il meurt ensuite", titre_ar: "وَكَرَّرَ إنْ أَخْرَجَ لِشَكٍّ ثُمَّ تَحَقَّقَ مَوْتُهُ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 76 */
+                { id: "haj-01-20-10", titre: "Plusieurs chasseurs : une réparation pour chacun", titre_ar: "كَكُلٍّ مِنْ الْمُشْتَرِكِينَ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 76 */
+                { id: "haj-01-20-11", titre: "On visait un fauve, un autre animal est pris", titre_ar: "وَبِإِرْسَالٍ لِسَبُعٍ أَوْ نَصْبِ شَرَكٍ لَهُ" }, /* t. 3, p. 175 */
+                { id: "haj-01-20-12", titre: "Un ordre mal compris : « lâche-le » devient « tue-le »", titre_ar: "وَبِقَتْلِ غُلَامٍ أُمِرَ بِإِفْلَاتِهِ فَظَنَّ الْقَتْلَ وَهَلْ إنْ تَسَبَّبَ السَّيِّدُ فِيهِ أَوْ لَا تَأْوِيلَانِ" }, /* t. 3, p. 176 */
+                { id: "haj-01-20-13", titre: "Il meurt de peur en te voyant", titre_ar: "وَبِسَبَبٍ وَلَوْ اتَّفَقَ كَفَزَعِهِ فَمَاتَ وَالْأَظْهَرُ وَالْأَصَحُّ خِلَافُهُ" }, /* t. 3, p. 176 (n° 2570) */
+                { id: "haj-01-20-14", titre: "Il se prend dans ta tente, ou tombe dans ton puits", titre_ar: "كَفُسْطَاطِهِ وَبِئْرٍ لِمَاءٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 77 (n° 2571) */
+                { id: "haj-01-20-15", titre: "Montrer un gibier à quelqu'un", titre_ar: "وَدَلَالَةِ مُحْرِمٍ أَوْ حِلٍّ" }, /* t. 3, p. 176 */
+                { id: "haj-01-20-16", titre: "La branche est dehors, la racine est dedans", titre_ar: "وَرَمْيِهِ عَلَى فَرْعٍ أَصْلُهُ بِالْحَرَمِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 77 (n° 2572) */
+                { id: "haj-01-20-17", titre: "Touché dehors, il vient mourir dedans", titre_ar: "أَوْ بِحِلٍّ وَتَحَامَلَ فَمَاتَ بِهِ إنْ أَنْفَذَ مَقْتَلَهُ وَكَذَا إنْ لَمْ يَنْفُذْ عَلَى الْمُخْتَارِ" }, /* t. 3, p. 177 (n° 2573) */
+                { id: "haj-01-20-18", titre: "Tu le tenais pour le relâcher, un autre le tue", titre_ar: "أَوْ أَمْسَكَهُ لِيُرْسِلَهُ فَقَتَلَهُ مُحْرِمٌ وَإِلَّا فَعَلَيْهِ وَغَرِمَ الْحِلُّ لَهُ الْأَقَلَّ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 77 */
+                { id: "haj-01-20-19", titre: "Tu le tenais pour qu'on le tue", titre_ar: "وَلِلْقَتْلِ شَرِيكَانِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 78 */
+                { id: "haj-01-20-20", titre: "Chassé par un pèlerin, ou pour lui : personne n'en mange", titre_ar: "وَمَا صَادَهُ مُحْرِمٌ أَوْ صِيدَ لَهُ مَيْتَةٌ" }, /* t. 3, p. 177 */
+                { id: "haj-01-20-21", titre: "Les œufs qu'il casse non plus", titre_ar: "كَبَيْضِهِ" }, /* t. 3, p. 177 */
+                { id: "haj-01-20-22", titre: "En manger en sachant qu'il a été chassé pour un pèlerin", titre_ar: "وَفِيهِ الْجَزَاءُ إنْ عَلِمَ وَأَكَلَ لَا فِي أَكْلِهَا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 78 */
+                { id: "haj-01-20-23", titre: "Le gibier qu'un non-pèlerin a chassé pour un non-pèlerin", titre_ar: "وَجَازَ مَصِيدُ حِلٍّ لِحِلٍّ وَإِنْ سَيُحْرِمُ" }, /* t. 3, p. 177 */
+                { id: "haj-01-20-24", titre: "Chassé dehors, égorgé dans le territoire sacré", titre_ar: "وَذَبْحُهُ بِحَرَمٍ مَا صِيدَ بِحِلٍّ" }, /* t. 3, p. 177 (n° 2574) */
+                { id: "haj-01-20-25", titre: "L'oie et la poule, oui ; le pigeon, non", titre_ar: "وَلَيْسَ الْإِوَزُّ وَالدَّجَاجُ بِصَيْدٍ بِخِلَافِ الْحَمَامِ" }, /* t. 3, p. 178 */
+                { id: "haj-01-20-26", titre: "Les plantes sauvages du territoire sacré", titre_ar: "وَحَرُمَ بِهِ قَطْعُ مَا يَنْبُتُ بِنَفْسِهِ إلَّا الْإِذْخِرَ وَالسَّنَا" }, /* t. 3, p. 178 */
+                { id: "haj-01-20-27", titre: "Légumes et fruits que l'on cultive : on peut les couper", titre_ar: "كَمَا يُسْتَنْبَتُ وَإِنْ لَمْ يُعَالَجْ وَلَا جَزَاءَ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 79 */
+                { id: "haj-01-20-28", titre: "À Médine aussi : les animaux et les arbres", titre_ar: "كَصَيْدِ الْمَدِينَةِ بَيْنَ الْحِرَارِ وَشَجَرِهَا بَرِيدًا فِي بَرِيدٍ" } /* sans « ص » ; al-Dardīr, t. 2, p. 79 */
+              ]
+            },
+            /* haj-01-21 — t. 3, p. 179–182 (569/1288–1291) — 10 segments avec « ص », 6 sans « ص » */
+            {
+              id: "haj-01-21",
+              titre: "La réparation pour un animal tué",
+              titre_ar: "جَزَاءُ الصَّيْدِ",
+              masail: [
+                { id: "haj-01-21-01", titre: "Deux hommes justes et savants décident", titre_ar: "وَالْجَزَاءُ بِحُكْمِ عَدْلَيْنِ فَقِيهَيْنِ بِذَلِكَ" }, /* t. 3, p. 179 */
+                { id: "haj-01-21-02", titre: "Premier choix : une bête qui lui ressemble", titre_ar: "مِثْلُهُ مِنْ النَّعَمِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 80 */
+                { id: "haj-01-21-03", titre: "Deuxième choix : sa valeur en nourriture, sur place", titre_ar: "أَوْ إطْعَامٌ بِقِيمَةِ الصَّيْدِ يَوْمَ التَّلَفِ بِمَحَلِّهِ وَإِلَّا فَبِقُرْبِهِ وَلَا يُجْزِئُ بِغَيْرِهِ" }, /* t. 3, p. 180 (n° 2575) */
+                { id: "haj-01-21-04", titre: "Un moudd par pauvre, ni plus ni moins", titre_ar: "وَلَا زَائِدٌ عَلَى مُدٍّ لِمِسْكِينٍ إلَّا أَنْ يُسَاوِيَ سِعْرَهُ فَتَأْوِيلَانِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 81 (n° 2576) */
+                { id: "haj-01-21-05", titre: "Troisième choix : un jour de jeûne par moudd", titre_ar: "أَوْ لِكُلِّ مُدٍّ صَوْمُ يَوْمٍ وَكَمَّلَ لِكَسْرِهِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 81 */
+                { id: "haj-01-21-06", titre: "L'autruche et l'éléphant : un chameau", titre_ar: "فَالنَّعَامَةُ بَدَنَةٌ وَالْفِيلُ بِذَاتِ سَنَامَيْنِ" }, /* t. 3, p. 181 */
+                { id: "haj-01-21-07", titre: "L'âne sauvage : une vache ; l'hyène et le renard : un mouton", titre_ar: "وَحِمَارُ الْوَحْشِ وَبَقَرُهُ بَقَرَةٌ وَالضَّبُعُ وَالثَّعْلَبُ شَاةٌ" }, /* t. 3, p. 181 */
+                { id: "haj-01-21-08", titre: "Un pigeon de La Mecque : un mouton, sans jugement", titre_ar: "كَحَمَامِ مَكَّةَ وَالْحَرَمِ وَيَمَامِهِ بِلَا حُكْمٍ" }, /* t. 3, p. 181 (n° 2577) */
+                { id: "haj-01-21-09", titre: "Le lièvre, la gerboise, les autres oiseaux : leur valeur en nourriture", titre_ar: "وَلِلْحِلِّ وَضَبٍّ وَأَرْنَبٍ وَيَرْبُوعٍ وَجَمِيعِ الطَّيْرِ الْقِيمَةُ طَعَامًا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 82 (n° 2578) */
+                { id: "haj-01-21-10", titre: "Petit, malade ou beau : la même réparation", titre_ar: "وَالصَّغِيرُ وَالْمَرِيضُ وَالْجَمِيلُ كَغَيْرِهِ" }, /* t. 3, p. 182 */
+                { id: "haj-01-21-11", titre: "S'il avait un propriétaire, on le paie aussi", titre_ar: "وَقُوِّمَ لِرَبِّهِ بِذَلِكَ مَعَهَا" }, /* t. 3, p. 182 */
+                { id: "haj-01-21-12", titre: "Les deux juges réfléchissent, même quand un exemple est connu", titre_ar: "وَاجْتَهَدَا وَإِنْ رُوِيَ فِيهِ فِيهِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 83 (n° 2579) */
+                { id: "haj-01-21-13", titre: "Changer de choix après leur décision", titre_ar: "وَلَهُ أَنْ يَنْتَقِلَ إلَّا أَنْ يَلْتَزِمَ فَتَأْوِيلَانِ" }, /* t. 3, p. 182 */
+                { id: "haj-01-21-14", titre: "S'ils ne sont pas d'accord, on recommence", titre_ar: "وَإِنْ اخْتَلَفَا اُبْتُدِئَ وَالْأَوْلَى كَوْنُهُمَا بِمَجْلِسٍ" }, /* t. 3, p. 182 (n° 2580) */
+                { id: "haj-01-21-15", titre: "Une erreur évidente annule leur décision", titre_ar: "وَنُقِضَ إنْ تَبَيَّنَ الْخَطَأُ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 83 */
+                { id: "haj-01-21-16", titre: "Un œuf cassé, un petit perdu : un dixième", titre_ar: "وَفِي الْجَنِينِ وَالْبَيْضِ عُشْرُ دِيَةِ الْأُمِّ وَلَوْ تَحَرَّكَ وَدِيَتُهَا إنْ اسْتَهَلَّ" } /* t. 3, p. 182 */
+              ]
+            },
+            /* haj-01-22 — t. 3, p. 183–190 (569/1292–1299) — 17 segments avec « ص », 6 sans « ص » */
+            {
+              id: "haj-01-22",
+              titre: "La bête du pèlerinage : laquelle, où, quand",
+              titre_ar: "الْهَدْيُ",
+              masail: [
+                { id: "haj-01-22-01", titre: "Les autres réparations : une bête, et à défaut le jeûne", titre_ar: "وَغَيْرُ الْفِدْيَةِ وَالصَّيْدِ مُرَتَّبٌ هَدْيٌ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 84 */
+                { id: "haj-01-22-02", titre: "La meilleure bête : le chameau, puis la vache", titre_ar: "وَنُدِبَ إبِلٌ فَبَقَرٌ" }, /* t. 3, p. 183 (n° 2581) */
+                { id: "haj-01-22-03", titre: "Pas de bête : trois jours de jeûne pendant le pèlerinage", titre_ar: "ثُمَّ صِيَامُ ثَلَاثَةِ أَيَّامٍ مِنْ إحْرَامِهِ وَصَامَ أَيَّامَ مِنًى بِنَقْصٍ بِحَجٍّ إنْ تَقَدَّمَ عَلَى الْوُقُوفِ" }, /* t. 3, p. 183 (n° 2582) */
+                { id: "haj-01-22-04", titre: "Puis sept jours, une fois revenu de Minā", titre_ar: "وَسَبْعَةٍ إذَا رَجَعَ مِنْ مِنًى وَلَمْ تُجْزِ إنْ قُدِّمَتْ عَلَى وُقُوفِهِ" }, /* t. 3, p. 183 */
+                { id: "haj-01-22-05", titre: "Il trouve de l'argent, ou quelqu'un qui lui en prête", titre_ar: "كَصَوْمٍ أَيْسَرَ قَبْلَهُ أَوْ وَجَدَ مُسَلِّفًا لِمَالٍ بِبَلَدِهِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 85 */
+                { id: "haj-01-22-06", titre: "L'argent arrive après un ou deux jours de jeûne", titre_ar: "وَنُدِبَ الرُّجُوعُ لَهُ بَعْدَ يَوْمَيْنِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 85 */
+                { id: "haj-01-22-07", titre: "Emmener sa bête à ʿArafa", titre_ar: "وَوُقُوفُهُ بِهِ الْمَوَاقِفَ" }, /* t. 3, p. 184 */
+                { id: "haj-01-22-08", titre: "L'égorger à Minā : trois conditions", titre_ar: "وَالنَّحْرُ بِمِنًى إنْ كَانَ فِي حَجٍّ وَوَقَفَ بِهِ هُوَ أَوْ نَائِبُهُ كَهُوَ بِأَيَّامِهَا" }, /* t. 3, p. 184 */
+                { id: "haj-01-22-09", titre: "Sinon à La Mecque, si elle est passée hors du territoire sacré", titre_ar: "وَإِلَّا فَمَكَّةُ وَأَجْزَأَ إنْ أُخْرِجَ لِحِلٍّ" }, /* t. 3, p. 185 */
+                { id: "haj-01-22-10", titre: "Perdue après ʿArafa, et retrouvée déjà égorgée", titre_ar: "كَأَنْ وَقَفَ بِهِ فَضَلَّ مُقَلَّدًا وَنُحِرَ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 86 (n° 2583) */
+                { id: "haj-01-22-11", titre: "Pendant une ʿoumra : à La Mecque, après les sept trajets", titre_ar: "وَفِي الْعُمْرَةِ بِمَكَّةَ بَعْدَ سَعْيِهَا ثُمَّ حَلَقَ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 87 */
+                { id: "haj-01-22-12", titre: "Une bête volontaire peut servir quand on réunit les deux", titre_ar: "وَإِنْ أَرْدَفَ لِخَوْفِ فَوَاتٍ أَوْ لِحَيْضٍ أَجْزَأَ التَّطَوُّعُ لِقِرَانِهِ" }, /* t. 3, p. 186 (n° 2584) */
+                { id: "haj-01-22-13", titre: "Et pour la ʿoumra suivie du pèlerinage", titre_ar: "كَأَنْ سَاقَهُ فِيهَا ثُمَّ حَجَّ مِنْ عَامِهِ وَتُؤُوِّلَتْ أَيْضًا بِمَا إذَا سِيقَ لِلتَّمَتُّعِ" }, /* t. 3, p. 186 */
+                { id: "haj-01-22-14", titre: "À La Mecque, le meilleur endroit est Marwa", titre_ar: "وَالْمَنْدُوبُ بِمَكَّةَ الْمَرْوَةُ" }, /* t. 3, p. 186 */
+                { id: "haj-01-22-15", titre: "L'égorger soi-même", titre_ar: "وَكُرِهَ نَحْرُ غَيْرِهِ كَالْأُضْحِيَّةِ" }, /* t. 3, p. 186 */
+                { id: "haj-01-22-16", titre: "Il meurt avant de l'avoir offerte", titre_ar: "وَإِنْ مَاتَ مُتَمَتِّعٌ فَالْهَدْيُ مِنْ رَأْسِ مَالِهِ إنْ رَمَى الْعَقَبَةَ" }, /* t. 3, p. 186 */
+                { id: "haj-01-22-17", titre: "L'âge et la santé de la bête", titre_ar: "وَسِنُّ الْجَمِيعِ وَعَيْبُهُ كَالضَّحِيَّةِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 87 (n° 2585) */
+                { id: "haj-01-22-18", titre: "Malade le jour où on la choisit, ou seulement plus tard", titre_ar: "وَالْمُعْتَبَرُ حِينَ وُجُوبِهِ وَتَقْلِيدِهِ فَلَا يُجْزِئُ مُقَلَّدٌ بِعَيْبٍ وَلَوْ سَلِمَ بِخِلَافِ عَكْسِهِ إنْ تَطَوَّعَ" }, /* t. 3, p. 187 */
+                { id: "haj-01-22-19", titre: "Le vendeur rembourse un défaut : que faire de cet argent ?", titre_ar: "وَأَرْشُهُ وَثَمَنُهُ فِي هَدْيٍ إنْ بَلَغَ وَإِلَّا تَصَدَّقَ بِهِ وَفِي الْفَرْضِ يَسْتَعِينُ بِهِ فِي غَيْرٍ" }, /* t. 3, p. 188 (n° 2586) */
+                { id: "haj-01-22-20", titre: "Marquer le chameau à la bosse", titre_ar: "وَسُنَّ إشْعَارُ سُنُمِهَا مِنْ الْأَيْسَرِ لِلرَّقَبَةِ مُسَمِّيًا" }, /* t. 3, p. 189 */
+                { id: "haj-01-22-21", titre: "Lui mettre un collier, avec deux sandales", titre_ar: "وَتَقْلِيدٌ وَنُدِبَ نَعْلَانِ بِنَبَاتِ الْأَرْضِ" }, /* t. 3, p. 189 */
+                { id: "haj-01-22-22", titre: "Le couvrir d'un tissu", titre_ar: "وَتَجْلِيلُهَا وَشَقُّهَا إنْ لَمْ تَرْتَفِعْ" }, /* t. 3, p. 189 */
+                { id: "haj-01-22-23", titre: "La vache : un collier ; le mouton : rien", titre_ar: "وَقُلِّدَتْ الْبَقَرُ فَقَطْ إلَّا بِأَسْنِمَةٍ لَا الْغَنَمُ" } /* t. 3, p. 190 */
+              ]
+            },
+            /* haj-01-23 — t. 3, p. 190–195 (569/1299–1304) — 10 segments avec « ص », 6 sans « ص » */
+            {
+              id: "haj-01-23",
+              titre: "La bête du pèlerinage : ce que l'on en fait",
+              titre_ar: "الْأَكْلُ مِنْ الْهَدْيِ وَالِانْتِفَاعُ بِهِ",
+              masail: [
+                { id: "haj-01-23-01", titre: "Une bête promise aux pauvres : on n'en mange jamais", titre_ar: "وَلَمْ يُؤْكَلْ مِنْ نَذْرِ مَسَاكِينَ عُيِّنَ مُطْلَقًا" }, /* t. 3, p. 190 */
+                { id: "haj-01-23-02", titre: "Les autres : on en mange, et on en offre", titre_ar: "عَكْسَ الْجَمِيعِ فَلَهُ إطْعَامُ الْغَنِيِّ وَالْقَرِيبِ وَكُرِهَ لِذِمِّيٍّ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 89 */
+                { id: "haj-01-23-03", titre: "Trois bêtes que l'on ne mange plus une fois arrivées", titre_ar: "إلَّا نَذْرًا لَمْ يُعَيَّنْ وَالْفِدْيَةَ وَالْجَزَاءَ بَعْدَ الْمَحَلِّ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 90 */
+                { id: "haj-01-23-04", titre: "Une bête volontaire qui n'arrive pas : on la laisse aux gens", titre_ar: "وَهَدْيَ تَطَوُّعٍ إنْ عَطِبَ قَبْلَ مَحَلِّهِ فَتُلْقَى قِلَادَتُهُ بِدَمِهِ وَيُخَلَّى لِلنَّاسِ" }, /* t. 3, p. 191 (n° 2587) */
+                { id: "haj-01-23-05", titre: "Celui à qui on l'a confiée", titre_ar: "كَرَسُولِهِ" }, /* t. 3, p. 191 */
+                { id: "haj-01-23-06", titre: "En avoir mangé à tort : on en offre une autre", titre_ar: "وَضَمِنَ فِي غَيْرِ الرَّسُولِ بِأَمْرِهِ بِأَخْذِ شَيْءٍ كَأَكْلِهِ مِنْ مَمْنُوعٍ بَدَلَهُ" }, /* t. 3, p. 191 (n° 2588) */
+                { id: "haj-01-23-07", titre: "Ou bien rembourser seulement ce que l'on a mangé ?", titre_ar: "وَهَلْ إلَّا نَذْرَ مَسَاكِينَ عُيِّنَ فَقَدْرُ أَكْلِهِ خِلَافٌ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 91 (n° 2589) */
+                { id: "haj-01-23-08", titre: "Sa corde et son tissu suivent la viande", titre_ar: "وَالْخِطَامُ وَالْجِلَالُ كَاللَّحْمِ" }, /* t. 3, p. 193 */
+                { id: "haj-01-23-09", titre: "Volée avant, ou après avoir été égorgée", titre_ar: "وَإِنْ سُرِقَ بَعْدَ ذَبْحِهِ أَجْزَأَ لَا قَبْلَهُ" }, /* t. 3, p. 193 */
+                { id: "haj-01-23-10", titre: "Son petit, né en chemin", titre_ar: "وَحُمِلَ الْوَلَدُ عَلَى غَيْرٍ ثُمَّ عَلَيْهَا وَإِلَّا فَإِنْ لَمْ يُمْكِنْ تَرْكُهُ لِيَشْتَدَّ فَكَالتَّطَوُّعِ" }, /* t. 3, p. 194 (n° 2590) */
+                { id: "haj-01-23-11", titre: "Ne pas boire son lait", titre_ar: "وَلَا يَشْرَبُ مِنْ اللَّبَنِ وَإِنْ فَضَلَ وَغَرِمَ إنْ أَضَرَّ بِشُرْبِهِ الْأُمَّ أَوْ الْوَلَدَ مُوجَبَ فِعْلِهِ" }, /* t. 3, p. 194 */
+                { id: "haj-01-23-12", titre: "Ne pas monter dessus sans besoin", titre_ar: "وَنُدِبَ عَدَمُ رُكُوبِهَا بِلَا عُذْرٍ وَلَا يَلْزَمُ النُّزُولُ بَعْدَ الرَّاحَةِ" }, /* t. 3, p. 194 (n° 2591) */
+                { id: "haj-01-23-13", titre: "Égorger le chameau debout", titre_ar: "وَنَحْرُهَا قَائِمَةً أَوْ مَعْقُولَةً" }, /* sans « ص » ; al-Dardīr, t. 2, p. 92 */
+                { id: "haj-01-23-14", titre: "Quelqu'un d'autre l'égorge par erreur", titre_ar: "وَأَجْزَأَ إنْ ذَبَحَ غَيْرُهُ مُقَلَّدًا وَلَوْ نَوَى عَنْ نَفْسِهِ إنْ غَلِطَ" }, /* t. 3, p. 195 (n° 2592) */
+                { id: "haj-01-23-15", titre: "On ne partage pas une bête à plusieurs", titre_ar: "وَلَا يُشْتَرَكُ فِي هَدْيٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 92 */
+                { id: "haj-01-23-16", titre: "La bête perdue est retrouvée", titre_ar: "وَإِنْ وُجِدَ بَعْدَ نَحْرِ بَدَلِهِ نُحِرَ إنْ قُلِّدَ وَقَبْلَ نَحْرِهِ نُحِرَا مَعًا إنْ قُلِّدَا وَإِلَّا بِيعَ وَاحِدٌ" } /* sans « ص » ; al-Dardīr, t. 2, p. 92 (n° 2593) */
+              ]
+            },
+            /* haj-01-24 — t. 3, p. 195–203 (569/1304–1312) — 14 segments avec « ص », 6 sans « ص » */
+            {
+              id: "haj-01-24",
+              titre: "Empêché de finir son pèlerinage",
+              titre_ar: "فَصْلٌ وَإِنْ مَنَعَهُ عَدُوٌّ",
+              masail: [
+                { id: "haj-01-24-01", titre: "La guerre, les troubles, une prison injuste : on peut s'arrêter", titre_ar: "وَإِنْ مَنَعَهُ عَدُوٌّ أَوْ فِتْنَةٌ أَوْ حَبْسٌ لَا بِحَقٍّ بِحَجٍّ أَوْ عُمْرَةٍ فَلَهُ التَّحَلُّلُ" }, /* t. 3, p. 195 */
+                { id: "haj-01-24-02", titre: "À condition de ne pas l'avoir su, et de n'avoir plus d'espoir", titre_ar: "إنْ لَمْ يَعْلَمْ بِهِ وَأَيِسَ مِنْ زَوَالِهِ قَبْلَ فَوْتِهِ وَلَا دَمَ" }, /* t. 3, p. 196 */
+                { id: "haj-01-24-03", titre: "Comment s'arrêter : la bête que l'on avait, puis les cheveux", titre_ar: "بِنَحْرِ هَدْيِهِ وَحَلْقِهِ وَلَا دَمَ إنْ أَخَّرَهُ" }, /* t. 3, p. 198 */
+                { id: "haj-01-24-04", titre: "Un détour dangereux n'est pas obligatoire", titre_ar: "وَلَا يَلْزَمُهُ طَرِيقٌ مَخُوفٌ" }, /* t. 3, p. 198 (n° 2594) */
+                { id: "haj-01-24-05", titre: "Rester en état de pèlerinage jusqu'à l'année suivante", titre_ar: "وَكُرِهَ إبْقَاءُ إحْرَامِهِ إنْ قَارَبَ مَكَّةَ أَوْ دَخَلَهَا" }, /* t. 3, p. 198 (n° 2595) */
+                { id: "haj-01-24-06", titre: "S'il a attendu la nouvelle saison, qu'il ne s'arrête plus", titre_ar: "وَلَا يَتَحَلَّلُ إنْ دَخَلَ وَقْتُهُ وَإِلَّا فَثَالِثُهَا يَمْضِي وَهُوَ مُتَمَتِّعٌ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 94 */
+                { id: "haj-01-24-07", titre: "Le pèlerinage obligatoire reste dû", titre_ar: "وَلَا يَسْقُطُ عَنْهُ الْفَرْضُ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 94 */
+                { id: "haj-01-24-08", titre: "Un rapport conjugal avant de s'être arrêté", titre_ar: "وَلَمْ يَفْسُدْ بِوَطْءٍ إنْ لَمْ يَنْوِ الْبَقَاءَ" }, /* t. 3, p. 199 (n° 2596) */
+                { id: "haj-01-24-09", titre: "Empêché après ʿArafa : il reste le grand tour", titre_ar: "وَإِنْ وَقَفَ وَحُصِرَ عَنْ الْبَيْتِ فَحَجُّهُ تَمَّ وَلَا يَحِلُّ إلَّا بِالْإِفَاضَةِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 95 */
+                { id: "haj-01-24-10", titre: "Une seule bête pour tout ce qui a été manqué", titre_ar: "وَعَلَيْهِ لِلرَّمْيِ وَمَبِيتِ مِنًى وَمُزْدَلِفَةَ هَدْيٌ كَنِسْيَانِ الْجَمِيعِ" }, /* t. 3, p. 199 */
+                { id: "haj-01-24-11", titre: "ʿArafa manquée, par maladie ou erreur de date : finir par une ʿoumra", titre_ar: "وَإِنْ حُصِرَ عَنْ الْإِفَاضَةِ أَوْ فَاتَهُ الْوُقُوفُ بِغَيْرٍ كَمَرَضٍ أَوْ خَطَأِ عَدَدٍ أَوْ حَبْسٍ بِحَقٍّ لَمْ يَحِلَّ إلَّا بِفِعْلِ عُمْرَةٍ بِلَا إحْرَامٍ" }, /* t. 3, p. 200 (n° 2597) */
+                { id: "haj-01-24-12", titre: "Les tours de l'arrivée ne suffisent pas", titre_ar: "وَلَا يَكْفِي قُدُومُهُ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 95 */
+                { id: "haj-01-24-13", titre: "Garder sa bête avec soi", titre_ar: "وَحَبَسَ هَدْيَهُ مَعَهُ إنْ لَمْ يَخَفْ عَلَيْهِ وَلَمْ يُجْزِهِ عَنْ فَوَاتٍ" }, /* t. 3, p. 202 */
+                { id: "haj-01-24-14", titre: "Sortir d'abord du territoire sacré", titre_ar: "وَخَرَجَ لِلْحِلِّ إنْ أَحْرَمَ بِحَرَمٍ أَوْ أَرْدَفَ" }, /* t. 3, p. 202 */
+                { id: "haj-01-24-15", titre: "La bête du pèlerinage manqué s'offre en le refaisant", titre_ar: "وَأَخَّرَ دَمَ الْفَوَاتِ لِلْقَضَاءِ وَأَجْزَأَ إنْ قَدَّمَ" }, /* t. 3, p. 202 (n° 2598) */
+                { id: "haj-01-24-16", titre: "Annulé et manqué : s'arrêter, puis refaire", titre_ar: "وَإِنْ أَفْسَدَ ثُمَّ فَاتَ أَوْ بِالْعَكْسِ وَإِنْ بِعُمْرَةِ التَّحَلُّلِ تَحَلَّلَ وَقَضَاهُ دُونَهَا" }, /* t. 3, p. 203 */
+                { id: "haj-01-24-17", titre: "Une bête pour l'annulation, une pour ʿArafa manquée", titre_ar: "وَعَلَيْهِ هَدْيَانِ لَا دَمُ قِرَانٍ وَمُتْعَةٍ لِلْفَائِتِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 96 */
+                { id: "haj-01-24-18", titre: "« Si je tombe malade, j'arrête » : cette condition ne sert à rien", titre_ar: "وَلَا يُفِيدُ لِمَرَضٍ أَوْ غَيْرِهِ نِيَّةُ التَّحَلُّلِ بِحُصُولِهِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 97 */
+                { id: "haj-01-24-19", titre: "Payer celui qui bloque la route", titre_ar: "وَلَا يَجُوزُ دَفْعُ مَالٍ لِحَاصِرٍ إنْ كَفَرَ" }, /* t. 3, p. 203 (n° 2599) */
+                { id: "haj-01-24-20", titre: "Combattre celui qui bloque la route ? Les savants hésitent", titre_ar: "وَفِي جَوَازِ الْقِتَالِ مُطْلَقًا تَرَدُّدٌ" } /* t. 3, p. 203 */
+              ]
+            },
+            /* haj-01-25 — t. 3, p. 205–207 (569/1314–1316) — 8 segments avec « ص », 2 sans « ص » */
+            {
+              id: "haj-01-25",
+              titre: "Partir sans l'accord de son tuteur ou de son mari",
+              titre_ar: "مَنْعُ الْوَلِيِّ وَالزَّوْجِ وَالسَّيِّدِ",
+              masail: [
+                { id: "haj-01-25-01", titre: "Le tuteur de celui qui ne sait pas gérer son argent", titre_ar: "وَلِلْوَلِيِّ مَنْعُ سَفِيهٍ" }, /* t. 3, p. 205 */
+                { id: "haj-01-25-02", titre: "Le mari, et le pèlerinage volontaire de sa femme", titre_ar: "كَزَوْجٍ فِي تَطَوُّعٍ" }, /* t. 3, p. 205 (n° 2600) */
+                { id: "haj-01-25-03", titre: "Elle l'a commencé sans son accord", titre_ar: "وَإِنْ لَمْ يَأْذَنْ فَلَهُ التَّحَلُّلُ وَعَلَيْهَا الْقَضَاءُ" }, /* t. 3, p. 205 (n° 2601) */
+                { id: "haj-01-25-04", titre: "L'esclave parti sans l'accord de son maître (droit ancien)", titre_ar: "كَالْعَبْدِ" }, /* t. 3, p. 206 (n° 2602) */
+                { id: "haj-01-25-05", titre: "Refuser de s'arrêter", titre_ar: "وَأَثِمَ مَنْ لَمْ يَقْبَلْ وَلَهُ مُبَاشَرَتُهَا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 97 */
+                { id: "haj-01-25-06", titre: "Le pèlerinage obligatoire, commencé trop tôt", titre_ar: "كَفَرِيضَةٍ قَبْلَ الْمِيقَاتِ" }, /* t. 3, p. 206 */
+                { id: "haj-01-25-07", titre: "Un accord donné ne se reprend plus", titre_ar: "وَإِلَّا فَلَا إنْ دَخَلَ" }, /* t. 3, p. 206 */
+                { id: "haj-01-25-08", titre: "L'esclave vendu pendant son pèlerinage (droit ancien)", titre_ar: "وَلِلْمُشْتَرِي إنْ لَمْ يَعْلَمْ رَدُّهُ لَا تَحْلِيلُهُ" }, /* t. 3, p. 206 (n° 2603) */
+                { id: "haj-01-25-09", titre: "L'esclave qui a annulé le sien (droit ancien)", titre_ar: "وَإِنْ أَذِنَ فَأَفْسَدَ لَمْ يَلْزَمْهُ إذْنٌ لِلْقَضَاءِ عَلَى الْأَصَحِّ" }, /* t. 3, p. 207 (n° 2604) */
+                { id: "haj-01-25-10", titre: "Les réparations que doit l'esclave (droit ancien)", titre_ar: "وَمَا لَزِمَهُ عَنْ خَطَأٍ أَوْ ضَرُورَةٍ فَإِنْ أَذِنَ لَهُ السَّيِّدُ فِي الْإِخْرَاجِ وَإِلَّا صَامَ بِلَا مَنْعٍ وَإِنْ تَعَمَّدَ فَلَهُ مَنْعُهُ إنْ أَضَرَّ بِهِ فِي عَمَلِهِ" } /* sans « ص » ; al-Dardīr, t. 2, p. 98 (n° 2605) */
               ]
             }
           ]
