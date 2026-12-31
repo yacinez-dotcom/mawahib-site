@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 9 — v1.1
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 9 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p8.js — haj-01-09 (les beaux gestes des tours, des trajets et de l'arrivée), à partir de la fiche 14.
@@ -7,7 +7,10 @@
           ʿUlaysh (21614/791–793), at-Tawḍīḥ (14442/1057–1058, 1072–1074, 1078–1079, 1084).
    v1.1 : unité 386 — haj-01-09-22 à -29 (Mawāhib, t. 3, p. 113–115 ; al-Dardīr / al-Dasūqī, t. 2, p. 42–43)
           (2026-12-31) ; n° 2371 à 2373 ; témoins : al-Kharashī et al-ʿAdawī (91/683–684), al-Mawwāq (21611/1206–1208),
-          ʿUlaysh (21614/793–794), at-Tawḍīḥ (14442/1057, 1072–1074, 1081–1082). */
+          ʿUlaysh (21614/793–794), at-Tawḍīḥ (14442/1057, 1072–1074, 1081–1082).
+   v1.2 : unité 387 — haj-01-09-30 et -31, et la synthèse haj-01-09-syn (Mawāhib, t. 3, p. 115–117 ; al-Dardīr / al-Dasūqī,
+          t. 2, p. 43) (2026-12-31) ; n° 2374 ; témoins : al-Kharashī et al-ʿAdawī (91/684), al-Mawwāq (21611/1208–1210),
+          ʿUlaysh (21614/794–795). Fin de la partie haj-01-09. */
 App.data.ajouterFiches([
   /* Unité 385 — haj-01-09-14 à -21 : les deux rakʿas, le mur, la Pierre, l'arrivée à La Mecque */
   {
@@ -748,6 +751,122 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 43 (Shamela 21604, page 593) ; témoins : al-Kharashī et al-ʿAdawī (91/684) ; al-Mawwāq (21611/1208) ; ʿUlaysh (21614/794)."
     ],
     verification: "verifie"
+  },
+  /* Unité 387 — haj-01-09-30, -31 et synthèse : Zamzam, les ablutions pour les trajets */
+  {
+    id: "haj-01-09-30",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 30,
+    titre: "Boire beaucoup d'eau de Zamzam, et en emporter",
+    titre_ar: "وَكَثْرَةُ شُرْبِ مَاءِ زَمْزَمَ وَنَقْلُهُ",
+    objectif: "Savoir profiter de l'eau de Zamzam.",
+    matn: "وَكَثْرَةُ شُرْبِ مَاءِ زَمْزَمَ وَنَقْلُهُ",
+    regle_pratique: "Tant que tu es à La Mecque, bois beaucoup d'eau de Zamzam, et demande à Dieu en la buvant. Tu peux aussi faire tes ablutions et te laver avec. Emporte-en chez toi si tu peux. Tout cela est recommandé.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "On rapporte que cette eau sert à ce pour quoi on la boit. Al-Ḥaṭṭāb consacre une page entière à peser cette parole : certains spécialistes l'ont jugée solide, d'autres l'ont discutée. Puis il se met à raconter. Un savant l'a bue pour devenir un grand connaisseur du hadith ; vingt ans plus tard, il était revenu demander davantage. Quelqu'un l'a bue pour ne plus avoir soif le jour du Jugement. Et lui ? « J'en ai bu pour plusieurs choses. J'en ai obtenu certaines, et j'espère les autres. » Voilà. On sent l'homme derrière le livre, son gobelet à la main. Bois, demande, et garde l'espoir pour le reste.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Celui qui fait le pèlerinage boit beaucoup de cette eau, s'en sert pour ses ablutions et pour se laver, invoque Dieu en la buvant, et en emporte dans son pays.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbbās (par al-Mawwāq)", avis: "Que l'on dise en la buvant : « Ô Dieu, je Te demande une science utile et la guérison de tout mal. »", statut: "non_precise" },
+      { auteur: "al-Kharashī", avis: "ʿĀ'icha emportait de cette eau, et disait que le Prophète le faisait aussi.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé d'en boire beaucoup, et de l'emporter « إلَى الْبِلَادِ », dans son pays (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb défend la parole « l'eau de Zamzam sert à ce pour quoi on la boit », et rejette comme fausse celle qui dit la même chose de l'aubergine.",
+    tanbihat: [
+      "Il est aussi recommandé de tourner souvent autour de la Kaʿba pendant son séjour (Ibn Ḥabīb et Ibn al-Ḥājj, par al-Ḥaṭṭāb). Pour celui qui vient de loin, tourner vaut mieux que prier des prières en plus.",
+      "Une fois emportée, cette eau garde ce qu'elle a de particulier (ʿUlaysh)."
+    ],
+    divergences: [],
+    exemple: "Bruno remplit son gobelet pour la troisième fois. « Celui-là, c'est pour quoi ? » demande Lisa. « Pour mes genoux. » « Et le deuxième ? » « Pour que le petit ait son examen. » « Et le premier ? » Il rougit un peu. « J'avais soif. » Elle éclate de rire, si fort que des gens se retournent. Puis elle prend le gobelet, le remplit à ras bord, et ne dit plus rien. Elle le tient longtemps à deux mains, sans boire. Bruno attend. Il voit ses lèvres bouger, s'arrêter, recommencer. Elle boit enfin, d'un trait, les yeux fermés. « C'était pour quoi ? » Elle s'essuie la bouche. « Pour toi. »",
+    erreurs_frequentes: [
+      "Boire sans rien demander, par pure habitude.",
+      "Répandre des paroles inventées sur les vertus d'un aliment."
+    ],
+    termes: [
+      { ar: "زَمْزَم", translit: "zamzam", def: "Puits de La Mecque ; son eau est une eau absolue." },
+      { ar: "دُعَاء", translit: "douʿâ'", def: "Invocation : demande adressée à Allah." }
+    ],
+    quiz: [
+      { q: "Que fait-on en buvant l'eau de Zamzam ?", choix: ["On invoque Dieu", "On se tait toute la journée", "On jeûne ensuite", "On compte les gorgées à voix haute"], bonne: 0, explication: "« وَيُكْثِرُ مِنْ الدُّعَاءِ عِنْدَ شُرْبِهِ » (Ibn Ḥabīb, par al-Ḥaṭṭāb)." },
+      { q: "Peut-on faire ses ablutions avec cette eau ?", choix: ["Non, c'est interdit", "Seulement la nuit", "Oui, c'est même recommandé pendant le séjour", "Seulement si elle est chaude"], bonne: 2, explication: "« وَيَكُونُ مِنْهُ شُرْبُهُ وَوُضُوءُهُ وَاغْتِسَالُهُ مَا أَقَامَ بِمَكَّةَ » (Ibn Ḥabīb, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Lisa met une petite bouteille d'eau de Zamzam dans sa valise. Que lui dis-tu ?", choix: ["« C'est défendu »", "« Elle ne vaut plus rien dehors »", "« Tu dois une bête »", "« Bonne idée : c'est recommandé »"], bonne: 3, explication: "« وَيُسْتَحَبُّ لِمَنْ حَجَّ أَنْ يَتَزَوَّدَ مِنْهُ إلَى بَلَدِهِ » (Ibn Ḥabīb, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "115–117" },
+    alertes: [
+      "Mawāhib et al-Kharashī écrivent « وَنَقَلَهُ » (« il l'a emportée ») ; nous gardons « وَنَقْلُهُ », « et l'emporter ». Même sens (n° 2338).",
+      "Texte de Mawāhib (569/1225) : Ibn Ḥajar y dirait de cette parole du Prophète « لَا يَصْلُحُ لِلِاحْتِجَاجِ بِهِ » (« elle ne peut pas servir de preuve ») ; al-Kharashī (91/684) cite la même phrase sans « لَا » : « elle peut servir de preuve ». Le reste du passage va dans le sens d'al-Kharashī (n° 2374). Le sens s'inverse.",
+      "Ces textes parlent d'espérance et de prière. Boire cette eau ne remplace pas un traitement.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 43 (Shamela 21604, page 593) ; témoins : al-Kharashī et al-ʿAdawī (91/684) ; al-Mawwāq (21611/1208–1209) ; ʿUlaysh (21614/794–795)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-31",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 31,
+    titre: "Faire ses trajets avec ses ablutions, propre et couvert",
+    titre_ar: "وَلِلسَّعْيِ شُرُوطُ الصَّلَاةِ",
+    objectif: "Savoir s'il faut ses ablutions pour les trajets entre Ṣafā et Marwa.",
+    matn: "وَلِلسَّعْيِ شُرُوطُ الصَّلَاةِ",
+    regle_pratique: "Fais tes trajets avec tes ablutions, sans impureté sur toi et le corps couvert : c'est recommandé. Si tu perds tes ablutions en route, tu peux les refaire et reprendre où tu en étais, ou continuer ainsi : tes trajets sont valables.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien : les trajets faits sans ablutions sont valables."
+    },
+    explication: "Les tours sont comme une prière ; les trajets, non. Voilà toute la différence. Pendant les tours, perdre ses ablutions oblige à tout reprendre. Entre Ṣafā et Marwa, on respire. Une femme qui a fait ses tours et ses deux rakʿas en état de pureté, et dont les règles arrivent juste après ? Elle peut faire ses trajets. Al-Ḥaṭṭāb se pose alors une bonne question : ces trajets doivent se suivre sans longue coupure ; comment peut-on s'arrêter pour des ablutions qui ne sont que recommandées ? Réponse : parce que cela prend peu de temps. Et si c'est un besoin pressant qui te tord le ventre, vas-y sans remords.",
+    aqwal: [
+      { auteur: "Mālik (par al-Ḥaṭṭāb)", avis: "Celui qui perd ses ablutions les refait de préférence et reprend où il en était ; s'il continue, il n'a rien à refaire.", statut: "non_precise" },
+      { auteur: "Ibn Hāroūn (par al-Ḥaṭṭāb)", avis: "C'est surtout pour celui qu'un besoin pressant a fait sortir ; pour un simple gaz, il continue.", statut: "non_precise" },
+      { auteur: "Ibn Yoūnous (par al-Mawwāq)", avis: "La femme qui a ses règles fait ses trajets, si elle était en état de pureté pendant ses tours et ses deux rakʿas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est recommandé « طَهَارَةِ حَدَثٍ وَخَبَثٍ وَسَتْرِ عَوْرَةٍ », ses ablutions, la propreté et le corps couvert (al-Dardīr). Al-Dasūqī : celui qui continue sans ablutions a des trajets valables.",
+    tarjih_hattab: "Al-Ḥaṭṭāb comprend des paroles de Mālik que refaire ses ablutions est recommandé dans tous les cas, même pour un simple gaz.",
+    tanbihat: [
+      "Se tourner vers la Kaʿba ne fait pas partie de cette recommandation : en marchant, c'est impossible (al-Dardīr)."
+    ],
+    divergences: [],
+    exemple: "Coralie s'arrête net entre Ṣafā et Marwa. Elle vient de comprendre. Ses règles. Maintenant. « Non, non, non. » Elle cherche des yeux un mur, une chaise, une sortie. Maud revient sur ses pas. « Tu as fini tes tours ? » « Oui. » « Et tes deux rakʿas ? » « Oui, il y a dix minutes. Pourquoi ? » « Alors marche. » « Mais je ne peux pas ! » « Pour les tours, tu ne pourrais pas. Ici, tu peux. » Coralie la regarde, bouche ouverte. Elle fait un pas, comme on teste la glace d'un lac. Puis un autre. Au bout du trajet, elle monte sur Marwa, elle se retourne, et elle rit, et elle pleure.",
+    erreurs_frequentes: [
+      "Interrompre ses trajets et rentrer à l'hôtel parce qu'on a perdu ses ablutions.",
+      "Croire que la même souplesse vaut pour les tours."
+    ],
+    termes: [
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "وُضُوء", translit: "woudoû'", def: "Ablutions mineures : laver des membres déterminés d'une manière déterminée ; avec fatḥa (waḍoû'), l'eau des ablutions." },
+      { ar: "حَيْض", translit: "ḥayd", def: "Règles, menstrues." }
+    ],
+    quiz: [
+      { q: "Pour les trajets, avoir ses ablutions est :", choix: ["Obligatoire", "Recommandé", "Interdit", "Un pilier"], bonne: 1, explication: "« وَلِلسَّعْيِ شُرُوطُ الصَّلَاةِ » (Khalīl), parmi les gestes recommandés." },
+      { q: "Et si l'on continue sans ablutions ?", choix: ["Les trajets sont valables", "Ils sont nuls", "On doit une bête", "On recommence les tours"], bonne: 0, explication: "« فَإِنْ لَمْ يَتَوَضَّأْ فَلَا شَيْءَ عَلَيْهِ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : au quatrième trajet, Yann perd ses ablutions. Il les refait à la fontaine la plus proche. Où reprend-il ?", choix: ["Au premier trajet", "Il refait d'abord ses tours", "Là où il s'était arrêté", "Le lendemain"], bonne: 2, explication: "« أَنْ يَتَوَضَّأَ وَيَبْنِيَ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "117" },
+    alertes: [
+      "Al-Mawwāq écrit « شُرُوطٌ الصَّلَاةُ » ; nous gardons « شُرُوطُ الصَّلَاةِ ». Même sens (n° 2339).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 43 (Shamela 21604, page 593) ; témoins : al-Kharashī et al-ʿAdawī (91/684) ; al-Mawwāq (21611/1209–1210) ; ʿUlaysh (21614/795)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-syn",
+    type: "synthese",
+    kitab: "haj", bab: "01", fasl: "09",
+    titre: "Les beaux gestes des tours, des trajets et de l'arrivée à La Mecque",
+    quiz: [
+      { q: "Tu peux marcher. Comment fais-tu tes tours obligatoires ?", choix: ["Porté, si je préfère", "Dans un fauteuil, pour aller vite", "Comme je veux", "À pied : c'est obligatoire"], bonne: 3, explication: "L'avis retenu : marcher est obligatoire (al-Dardīr, al-Ḥaṭṭāb), et non une simple sunna. Fiches 01 et 02." },
+      { q: "Trop de monde devant la Pierre noire. Que fais-tu ?", choix: ["Je pousse", "Je dis « Allāhou akbar » en passant, et j'avance", "Je m'arrête et je fais de grands signes", "J'abandonne mes tours"], bonne: 1, explication: "« وَلِلزَّحْمَةِ لَمْسٌ بِيَدٍ ثُمَّ عُودٍ وَوُضِعَا عَلَى فِيهِ ثُمَّ كَبَّرَ » (Khalīl). Fiche 05." },
+      { q: "Quand l'homme qui vient de loin presse-t-il le pas ?", choix: ["Aux trois premiers tours de l'arrivée ou de la ʿoumra", "Pendant les sept tours", "Pendant les tours d'adieu", "Jamais"], bonne: 0, explication: "« وَرَمَلُ رَجُلٍ فِي الثَّلَاثَةِ الْأُوَلِ » (Khalīl). Fiches 07 et 29." },
+      { q: "Mise en situation : Samson a fini ses tours obligatoires et file vers Ṣafā. Qu'a-t-il oublié d'obligatoire ?", choix: ["De boire", "De se raser", "Ses deux rakʿas", "De changer de vêtements"], bonne: 2, explication: "« وَفِي سُنِّيَّةِ رَكْعَتَيْ الطَّوَافِ وَوُجُوبِهِمَا تَرَدُّدٌ » (Khalīl) ; l'avis retenu les dit obligatoires après des tours obligatoires. Fiche 14." },
+      { q: "Où prie-t-on ces deux rakʿas, si c'est possible sans gêner ?", choix: ["Sur le toit de la Kaʿba", "Dans la rue", "Dans le demi-cercle", "Derrière le Maqām d'Ibrāhīm"], bonne: 3, explication: "« وَبِالْمَقَامِ » (Khalīl). Fiche 16." },
+      { q: "Entre Ṣafā et Marwa, où l'homme accélère-t-il ?", choix: ["Partout", "Entre les deux repères verts", "En haut des collines", "Nulle part"], bonne: 1, explication: "« وَإِسْرَاعٌ بَيْنَ الْأَخْضَرَيْنِ فَوْقَ الرَّمَلِ » (Khalīl). Fiche 12." },
+      { q: "Mise en situation : tours finis après l'ʿasr. Elie garde ses ablutions et attend. Quand prie-t-il ses deux rakʿas ?", choix: ["Après le maghrib, avant toute prière en plus", "Tout de suite", "Le lendemain midi", "Il ne les prie pas"], bonne: 0, explication: "« وَرُكُوعُهُ لِلطَّوَافِ بَعْدَ الْمَغْرِبِ قَبْلَ تَنَفُّلِهِ » (Khalīl). Fiche 25." },
+      { q: "Que dit-on à Dieu pendant les tours et les trajets ?", choix: ["Un texte imposé", "Rien", "Une formule par tour", "Ce que l'on veut"], bonne: 3, explication: "« وَالدُّعَاءُ بِلَا حَدٍّ » (Khalīl). Fiches 06 et 13." },
+      { q: "On ne peut pas entrer dans la Kaʿba. Que peut-on faire à la place ?", choix: ["Payer le gardien", "Entrer dans la partie du demi-cercle qui appartient à la Kaʿba", "Recommencer son pèlerinage", "Offrir une bête"], bonne: 1, explication: "« وَالْبَيْتِ » (Khalīl) ; al-Dasūqī : le demi-cercle suffit pour ce geste. Fiche 21." },
+      { q: "Mise en situation : pendant ses trajets, une amie de Maud perd ses ablutions et continue. Ses trajets ?", choix: ["Nuls", "À refaire avec les tours", "Valables", "Valables avec une bête"], bonne: 2, explication: "« وَلِلسَّعْيِ شُرُوطُ الصَّلَاةِ » (Khalīl) : c'est seulement recommandé. Fiche 31." }
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-386 */
+  /* FIN-UNITE-387 */
 ]);
