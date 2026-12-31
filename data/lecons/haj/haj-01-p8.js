@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 8 — v1.2
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 8 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p7.js — haj-01-08 (entrer en état de pèlerinage avec soin, et dire « Me voici »), puis début de haj-01-09.
@@ -10,7 +10,10 @@
           ʿUlaysh (21614/784–787), at-Tawḍīḥ (14442/1053–1056).
    v1.2 : unité 383 — haj-01-08-16 à -18, la synthèse haj-01-08-syn, et haj-01-09-01 à -05 (Mawāhib, t. 3, p. 107–109 ;
           al-Dardīr / al-Dasūqī, t. 2, p. 40–41) (2026-12-31) ; n° 2361 à 2363 ; témoins : al-Kharashī et al-ʿAdawī (91/679–680),
-          al-Mawwāq (21611/1196–1199), ʿUlaysh (21614/787–789), at-Tawḍīḥ (14442/1056, 1078–1079). Fin de la partie haj-01-08. */
+          al-Mawwāq (21611/1196–1199), ʿUlaysh (21614/787–789), at-Tawḍīḥ (14442/1056, 1078–1079). Fin de la partie haj-01-08.
+   v1.3 : unité 384 — haj-01-09-06 à -13 (Mawāhib, t. 3, p. 109–110 ; al-Dardīr / al-Dasūqī, t. 2, p. 41)
+          (2026-12-31) ; n° 2364 à 2366 ; témoins : al-Kharashī et al-ʿAdawī (91/680–681), al-Mawwāq (21611/1199–1202),
+          ʿUlaysh (21614/789–791), at-Tawḍīḥ (14442/1080–1082, 1085–1086). */
 App.data.ajouterFiches([
   /* Unité 381 — haj-01-08-01 à -07 : bains, tenue, bête, prière avant l'entrée en pèlerinage */
   {
@@ -1187,6 +1190,392 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 41 (Shamela 21604, page 591) ; témoins : al-Kharashī et al-ʿAdawī (91/680) ; al-Mawwāq (21611/1198–1199) ; ʿUlaysh (21614/789) ; at-Tawḍīḥ (14442/1078–1079)."
     ],
     verification: "verifie"
+  },
+  /* Unité 384 — haj-01-09-06 à -13 : invoquer Dieu, presser le pas, Ṣafā et Marwa */
+  {
+    id: "haj-01-09-06",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 6,
+    titre: "Invoquer Dieu, avec les mots que l'on veut",
+    titre_ar: "وَالدُّعَاءُ بِلَا حَدٍّ",
+    objectif: "Savoir quoi dire à Dieu pendant ses tours.",
+    matn: "وَالدُّعَاءُ بِلَا حَدٍّ",
+    regle_pratique: "Pendant tes tours, demande à Dieu ce que tu veux, avec tes mots, pour toi et pour les autres. C'est une sunna, et aucune formule n'est imposée. Tu peux aussi Le louer et Le glorifier. Si tu récites du Coran, fais-le tout bas.",
+    qualification: {
+      hukm: "sunna",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "On voit des pèlerins, un petit livre à la main, lire une prière par tour : la première, la deuxième, la troisième… Ils ont peur de se tromper de page. Khalīl tient en deux mots : « sans limite ». Pas de liste, pas de texte officiel. Demande pour ton travail et pour ton âme, pour ta mère, pour ton voisin fâché. ʿUlaysh trouve même déconseillé d'en fixer un. Et le Coran ? C'est la plus belle des paroles, mais on ne rapporte pas que le Prophète l'ait récité en tournant ; al-Ḥaṭṭāb cite donc ce conseil : plutôt des louanges, et si tu récites, que ton voisin ne l'entende pas. Lui aussi parle à Quelqu'un.",
+    aqwal: [
+      { auteur: "Ibn ʿAbd al-Barr (par al-Mawwāq)", avis: "Des invocations sont proposées, mais aucune n'est fixée ; on peut ne pas les dire.", statut: "non_precise" },
+      { auteur: "Le commentaire de la ʿOumda (par al-Ḥaṭṭāb)", avis: "Il est recommandé de dire « Gloire à Dieu, louange à Dieu, pas de dieu en dehors de Dieu, Dieu est le plus grand » ; on ne récite pas le Coran, ou alors tout bas.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (at-Tawḍīḥ)", avis: "Il recommande quelques formules, dont : « Seigneur, donne-nous le bien ici-bas et le bien dans l'au-delà. »", statut: "non_precise" },
+      { auteur: "Mālik (at-Tawḍīḥ)", avis: "Il n'a pas reconnu la formule de départ proposée par Ibn Ḥabīb : ce n'était pas l'usage.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est une sunna, sans limite « فِي الدُّعَاءِ وَالْمَدْعُوِّ بِهِ جَمِيعًا فَلَا يَقْتَصِرُ عَلَى شَيْءٍ مُعَيَّنٍ », ni dans les mots, ni dans ce que l'on demande (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Dire « Seigneur, donne-nous le bien ici-bas… » est un verset du Coran, mais on peut le dire comme une demande (al-ʿAdawī)."
+    ],
+    divergences: [],
+    exemple: "« Page quatre ! On en est au quatrième tour, tourne ! » Fantine tourne la page, perd sa ligne, bouscule quelqu'un. Les lettres dansent. Elle ne comprend pas la moitié des mots. Au cinquième tour, le livret glisse, tombe, et mille pieds passent dessus. Elle s'arrête, affolée. « Et maintenant, qu'est-ce que je dis ? » Raymond ralentit à côté d'elle. « Qu'est-ce que tu voulais Lui dire, avant d'acheter le livre ? » Elle ouvre la bouche. Rien. Et puis d'un coup, tout. Son fils qui n'appelle plus. Sa peur, la nuit. Ses excuses. Elle parle, elle parle, à voix basse, et les deux derniers tours sont trop courts.",
+    erreurs_frequentes: [
+      "Croire qu'il faut une invocation précise pour chaque tour.",
+      "Réciter ou invoquer si fort que l'on gêne ceux qui tournent à côté."
+    ],
+    termes: [
+      { ar: "دُعَاء", translit: "douʿâ'", def: "Invocation : demande adressée à Allah." },
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." },
+      { ar: "ذِكْر", translit: "dhikr", def: "Invocation, évocation d'Allah (formules de glorification, de louange…)." }
+    ],
+    quiz: [
+      { q: "Quelle invocation est imposée pendant les tours ?", choix: ["Aucune", "Une différente à chaque tour", "Celle du livret", "Une seule, en arabe"], bonne: 0, explication: "« وَالدُّعَاءُ بِلَا حَدٍّ » (Khalīl)." },
+      { q: "Et si l'on récite du Coran ?", choix: ["À voix haute", "Seulement au septième tour", "Tout bas, pour ne pas gêner les autres", "Avec un micro"], bonne: 2, explication: "« فَإِنْ فَعَلَ فَلْيُسِرَّ الْقِرَاءَةَ لِئَلَّا يَشْغَلَ غَيْرَهُ عَنْ الذِّكْرِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Fantine a perdu son livret et a fini ses tours avec ses propres mots. Que valent-ils ?", choix: ["Rien", "La moitié", "Il faut les refaire avec le livret", "Ils sont bons : on demande ce que l'on veut"], bonne: 3, explication: "« فَلَا يَقْتَصِرُ عَلَى شَيْءٍ مُعَيَّنٍ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "109" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 41 (Shamela 21604, page 591) ; témoins : al-Kharashī et al-ʿAdawī (91/680) ; al-Mawwāq (21611/1199) ; ʿUlaysh (21614/789–790) ; at-Tawḍīḥ (14442/1080)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-07",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 7,
+    titre: "Les hommes pressent le pas pendant les trois premiers tours",
+    titre_ar: "وَرَمَلُ رَجُلٍ فِي الثَّلَاثَةِ الْأُوَلِ",
+    objectif: "Savoir qui presse le pas pendant les tours, et comment.",
+    matn: "وَرَمَلُ رَجُلٍ فِي الثَّلَاثَةِ الْأُوَلِ",
+    regle_pratique: "Homme, tu arrives de loin, en état de pèlerinage ou de ʿoumra ? Pendant les trois premiers tours, presse le pas à petits bonds légers. Marche normalement aux quatre autres. C'est une sunna. La femme, elle, marche tout le temps.",
+    qualification: {
+      hukm: "sunna",
+      nature: "adab",
+      effet_si_omis: "Rien, même si on l'a laissé exprès. On ne le rattrape pas aux tours suivants."
+    },
+    explication: "Ce n'est pas courir. C'est un pas qui rebondit un peu, les épaules qui bougent, une allure d'homme en forme. Trois tours ainsi, puis quatre au pas. Et si l'on a oublié, on ne se rattrape pas au quatrième : le moment est passé, comme on ne récite pas à la fin de la prière ce qu'on a oublié au début. Mālik a changé d'avis : il demandait une bête, puis il n'a plus rien demandé. Cette allure ne va pas avec n'importe quels tours : ce sont ceux de l'arrivée, ou ceux de la ʿoumra, pour celui qui vient d'un lieu d'entrée. Quant aux femmes, tous sont d'accord : elles marchent.",
+    aqwal: [
+      { auteur: "al-Kharashī", avis: "Celui qui laisse cette allure, même exprès, ne doit pas de bête.", statut: "mashhur" },
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "Il demandait d'abord une bête, puis il est revenu à : rien.", statut: "non_precise" },
+      { auteur: "Mālik (al-Moudawwana, at-Tawḍīḥ)", avis: "Celui qui s'en souvient au quatrième tour continue, sans rien devoir.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd al-Barr (at-Tawḍīḥ)", avis: "Tous sont d'accord : les femmes ne pressent pas le pas pendant les tours.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est une sunna, « وَهِيَ مُخْتَصَّةٌ بِمَنْ أَحْرَمَ مِنْ الْمِيقَاتِ بِحَجٍّ، أَوْ عُمْرَةٍ », seulement pour celui qui a commencé à un lieu d'entrée, pour un pèlerinage ou une ʿoumra (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Une femme qui fait les tours à la place d'un homme ne presse pas le pas (al-ʿAdawī)."
+    ],
+    divergences: [],
+    exemple: "Raide comme un piquet, Killian fait ses premiers mètres en se demandant s'il a l'air ridicule. Petits bonds. Épaules. Il se sent comme un boxeur qui entre sur le ring. Devant lui, un monsieur de soixante-dix ans sautille, léger, un grand sourire dans la barbe. Alors Killian s'y met. Un tour, deux tours, trois. Il transpire, il rit tout seul. Au quatrième, son corps continue sur sa lancée ; Lorraine, qui marche tranquillement un peu plus loin, lui fait signe de la main : doucement. Il compte sur ses doigts. Trois. C'est vrai. Il reprend son souffle, et se met à marcher. Elle le rejoint.",
+    erreurs_frequentes: [
+      "Courir, ou bousculer les gens.",
+      "Presser le pas pendant les sept tours, ou se rattraper aux derniers."
+    ],
+    termes: [
+      { ar: "الرَّمَلُ", translit: "ar-ramal", def: "Presser le pas en faisant de petits bonds légers et en bougeant les épaules, pendant les trois premiers tours." },
+      { ar: "طَوَافُ الْقُدُومِ", translit: "tawâfou l-qoudoûm", def: "Les tours de l'arrivée : les premiers sept tours de la Kaʿba, faits par celui qui arrive pour le pèlerinage." },
+      { ar: "عُمْرَة", translit: "ʿoumra", def: "Visite de la Kaʿba : les sept tours et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage, sans se tenir à ʿArafa." },
+      { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." }
+    ],
+    quiz: [
+      { q: "Pendant combien de tours presse-t-on le pas ?", choix: ["Un", "Les trois premiers", "Les quatre derniers", "Les sept"], bonne: 1, explication: "« وَرَمَلُ رَجُلٍ فِي الثَّلَاثَةِ الْأُوَلِ » (Khalīl)." },
+      { q: "À quoi ressemble cette allure ?", choix: ["À de petits bonds légers, en bougeant les épaules", "À une course", "À une marche arrière", "À une marche très lente"], bonne: 0, explication: "« أَنْ يَثِبَ فِي مَشْيِهِ وَثْبًا خَفِيفًا يَهُزُّ مَنْكِبَيْهِ، وَلَيْسَ بِالْوَثْبِ الشَّدِيدِ » (al-Kharashī)." },
+      { q: "Mise en situation : au cinquième tour, Killian se rappelle qu'il a marché depuis le début. Que fait-il ?", choix: ["Il court les trois derniers", "Il recommence tout", "Il continue à marcher, sans rien devoir", "Il offre une bête"], bonne: 2, explication: "« وَلَا دَمَ عَلَى تَارِكِهِ، وَلَوْ عَمْدًا » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "109" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et les autres commentateurs. La page indiquée est celle où ces mots prendraient place.",
+      "Al-Kharashī écrit « وَرَمَلَ رَجُلٌ » ; nous gardons « وَرَمَلُ رَجُلٍ ». Même sens (n° 2324).",
+      "Texte d'at-Tawḍīḥ (14442/1080) : « وليس بالثوب الشديد » (« et non avec le vêtement fort ») ; lire « بِالْوَثْبِ », « et non un grand bond » (91/680) (n° 2364). Le sens change.",
+      "Texte d'at-Tawḍīḥ (14442/1080) : « ولم ير أنه بعيد » (« il n'a pas pensé que c'était loin ») ; lire « يُعِيدُ », « il n'a pas pensé qu'il fallait recommencer », d'après le contexte (n° 2365). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 41 (Shamela 21604, page 591) ; témoins : al-Kharashī et al-ʿAdawī (91/680) ; al-Mawwāq (21611/1199–1200) ; ʿUlaysh (21614/790) ; at-Tawḍīḥ (14442/1080–1082)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-08",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 8,
+    titre: "Même en portant un malade ou un enfant",
+    titre_ar: "وَلَوْ مَرِيضًا وَصَبِيًّا حُمِلَا",
+    objectif: "Savoir si l'on presse le pas en portant quelqu'un.",
+    matn: "وَلَوْ مَرِيضًا وَصَبِيًّا حُمِلَا",
+    regle_pratique: "Tu portes un petit garçon ou un malade pendant ses trois premiers tours ? Presse le pas pour lui, doucement. C'est une sunna. S'il est sur une bête, on la fait avancer un peu plus vite.",
+    qualification: {
+      hukm: "sunna",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "On aurait pu dire : un malade, laissez-le tranquille. L'école voit plus loin. Cet homme allongé a commencé son pèlerinage comme les autres, il a droit à la même allure que les autres ; ce sera la tienne, puisque ce sont tes jambes. Même chose pour le petit garçon sur tes épaules, qui va d'ailleurs trouver cela formidable. Mais il y a eu débat. Un avis rapporté d'Ibn al-Qāsim dit non. Et Khalīl lui-même, dans un autre livre, trouve l'idée raisonnable pour l'enfant, moins pour le malade, que les secousses font souffrir. Retiens la règle, et garde les yeux ouverts : si son visage se crispe, marche.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "Celui qui porte l'enfant presse le pas aux trois premiers tours.", statut: "non_precise" },
+      { auteur: "Al-Mawwāziyya (at-Tawḍīḥ)", avis: "On presse le pas en portant le malade.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (at-Tawḍīḥ)", avis: "On ne presse pas le pas en portant l'enfant. Al-Lakhmī préfère cet avis.", statut: "non_precise" },
+      { auteur: "Khalīl (at-Tawḍīḥ)", avis: "On pourrait le faire pour l'enfant, et non pour le malade, car il en souffre souvent.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Si l'on presse le pas en portant quelqu'un, on fait aussi presser la bête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَيَرْمُلُ الْحَامِلُ وَتُحَرَّكُ الدَّابَّةُ », celui qui porte presse le pas, et l'on fait avancer la bête plus vite (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb trouve juste que celui qui est sur une bête la fasse presser, comme l'avait déduit at-Tādalī.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "« Plus vite, papa ! » Théo, quatre ans, tient les oreilles de son père comme un guidon. Cédric sautille, rouge, en nage. Les gens s'écartent en souriant. À leur hauteur, un autre homme porte un vieillard, presque au même rythme. Presque. Cédric voit la main du vieux se refermer sur l'épaule de son porteur. Il voit la bouche se tordre. Le porteur l'a senti aussi. Il ralentit, d'un coup, et se met au pas, en berçant presque. « Pourquoi il ne court plus, le monsieur ? » demande Théo. « Parce qu'il écoute », dit Cédric. « Et toi, tu m'écoutes ? » « Toi, tu cries. » « Plus vite ! »",
+    erreurs_frequentes: [
+      "Secouer un malade qui souffre, pour une sunna.",
+      "Croire qu'un enfant porté n'est pas concerné par les gestes des grands."
+    ],
+    termes: [
+      { ar: "الرَّمَلُ", translit: "ar-ramal", def: "Presser le pas en faisant de petits bonds légers et en bougeant les épaules, pendant les trois premiers tours." },
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." }
+    ],
+    quiz: [
+      { q: "Tu portes un petit garçon aux trois premiers tours. Que fais-tu ?", choix: ["Tu cours", "Tu le poses", "Tu t'arrêtes à chaque tour", "Tu presses le pas pour lui"], bonne: 3, explication: "« فَيَرْمُلُ الْحَامِلُ » (al-Dardīr)." },
+      { q: "Pourquoi Khalīl hésite-t-il pour le malade ?", choix: ["Parce qu'il est lourd", "Parce que les secousses le font souvent souffrir", "Parce qu'il est âgé", "Parce qu'il est interdit de le porter"], bonne: 1, explication: "« لأنه يتأذى بذلك غالبا » (at-Tawḍīḥ)." },
+      { q: "Mise en situation : le vieillard grimace à chaque secousse. Son porteur se met à marcher. Que doit-il pour cela ?", choix: ["Rien", "Une bête", "Trois tours de plus", "Une aumône"], bonne: 0, explication: "Laisser cette allure n'oblige à rien : « وَلَا دَمَ عَلَى تَارِكِهِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "109" },
+    alertes: [
+      "Al-Kharashī écrit « حَمْلًا » ; nous gardons « حُمِلَا ». Même sens (n° 2325).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 41 (Shamela 21604, page 591) ; témoins : al-Kharashī et al-ʿAdawī (91/680) ; al-Mawwāq (21611/1200) ; ʿUlaysh (21614/790) ; at-Tawḍīḥ (14442/1082)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-09",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 9,
+    titre: "Dans la foule, on fait ce que l'on peut",
+    titre_ar: "وَلِلزَّحْمَةِ الطَّاقَةُ",
+    objectif: "Savoir presser le pas quand il y a trop de monde.",
+    matn: "وَلِلزَّحْمَةِ الطَّاقَةُ",
+    regle_pratique: "Trop de monde pour presser le pas ? Fais ce que tu peux. Attends un espace s'il va s'en ouvrir un ; sinon, éloigne-toi un peu de la Kaʿba. Et si même là c'est impossible, marche : tu es excusé.",
+    qualification: {
+      hukm: "sunna",
+      nature: "adab",
+      effet_si_omis: "Rien : on ne demande à personne plus que ce qu'il peut."
+    },
+    explication: "Sanad te guide comme s'il était à côté de toi. Il y a du monde ? Regarde d'abord si un trou va se former ; il suffit parfois d'attendre un instant. Aucun espoir ? Alors choisis : rester collé à la Kaʿba en marchant, ou t'éloigner et presser le pas ? Beaucoup prendraient la première. Lui choisit la seconde : l'allure vaut mieux que la proximité. Et si la foule est partout la même, tu marches, et ton excuse est toute prête. Il y a aussi ceux qui, coincés, sautillent sur place en agitant les épaules. Non : si l'on ne peut pas avancer, on ne bouge pas pour faire semblant.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "S'il ne trouve pas de passage, il presse le pas comme il peut.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "S'éloigner pour presser le pas vaut mieux que rester près de la Kaʿba en marchant.", statut: "non_precise" },
+      { auteur: "Des savants de Bagdad (par al-Ḥaṭṭāb)", avis: "Celui qui est bloqué sur place n'a pas à s'agiter.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il fait ce qu'il peut, « فَلَا يُكَلَّفُ فَوْقَهَا », on ne lui demande pas davantage (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un auteur cité par al-Ḥaṭṭāb déconseille de tourner mêlé aux femmes."
+    ],
+    divergences: [],
+    exemple: "Une épaule. Un sac. Un coude. Vianney est à deux mètres de la Kaʿba et il n'avance plus que par vagues, comme un bouchon. Il essaie un petit bond : il écrase un pied. « Pardon. Pardon, madame. » Il est si près ! Il pourrait presque toucher l'étoffe. Il regarde vers l'extérieur, là-bas, où les gens circulent. Il hésite. Puis il se laisse glisser, de biais, un rang, trois rangs, dix rangs. La Kaʿba devient plus petite. Mais il a de l'air, de la place, ses jambes se délient, et il part, à petits bonds, le visage levé vers elle. De loin, il la voit tout entière.",
+    erreurs_frequentes: [
+      "S'accrocher au premier rang et bousculer tout le monde pour presser le pas.",
+      "Sautiller sur place, bloqué dans la foule."
+    ],
+    termes: [
+      { ar: "الرَّمَلُ", translit: "ar-ramal", def: "Presser le pas en faisant de petits bonds légers et en bougeant les épaules, pendant les trois premiers tours." },
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." }
+    ],
+    quiz: [
+      { q: "Que vaut-il mieux, d'après Sanad ?", choix: ["Marcher tout près de la Kaʿba", "S'arrêter", "S'éloigner un peu et presser le pas", "Revenir la nuit"], bonne: 2, explication: "« وَرَمَلُهُ مَعَ ذَلِكَ أَوْلَى مِنْ قُرْبِهِ بِالْبَيْتِ مِنْ غَيْرِ رَمَلٍ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Et si la foule est serrée partout ?", choix: ["On abandonne ses tours", "On pousse", "On doit une bête", "On marche, et l'on est excusé"], bonne: 3, explication: "« فَإِنَّهُ يَمْشِي وَيُعْذَرُ فِي تَرْكِ الرَّمَلِ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Vianney est coincé au premier rang, mais il voit un espace s'ouvrir dans un instant. Que peut-il faire ?", choix: ["Crier", "Attendre un peu, puis presser le pas", "Sauter sur place", "Sortir de la mosquée"], bonne: 1, explication: "« تَرَبَّصَ، فَإِذَا وَجَدَ فُرْجَةً رَمَلَ » (Sanad, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "109–110" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 41 (Shamela 21604, page 591) ; témoins : al-Kharashī (91/680) ; al-Mawwāq (21611/1200) ; ʿUlaysh (21614/790)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-10",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 10,
+    titre: "Avant les trajets, embrasser encore la Pierre noire",
+    titre_ar: "وَلِلسَّعْيِ تَقْبِيلُ الْحَجَرِ",
+    objectif: "Savoir ce que l'on fait entre ses tours et ses trajets.",
+    matn: "وَلِلسَّعْيِ تَقْبِيلُ الْحَجَرِ",
+    regle_pratique: "Tes tours sont finis, tes deux rakʿas sont priées ? Avant d'aller faire tes trajets, retourne embrasser la Pierre noire, si tu le peux. C'est une sunna. Garde tes ablutions pour cela. Si tu ne le fais pas, tu ne dois rien.",
+    qualification: {
+      hukm: "sunna",
+      nature: "adab",
+      effet_si_omis: "Rien (al-Moudawwana, par al-Ḥaṭṭāb)."
+    },
+    explication: "Un dernier au revoir avant de changer de lieu. Sept tours, deux rakʿas, et l'on revient vers la Pierre, comme on se retourne sur le pas de la porte. Pourquoi ici, et pas après n'importe quels tours ? Sanad l'explique : quand des trajets suivent, tu n'as pas fini ; tu es encore au milieu de ta prière, et ce geste en fait partie. S'il n'y a pas de trajets, il devient libre. S'il y a foule, tu connais la suite : la main, le bâton, ou la voix. En chemin, on te conseille aussi de boire de l'eau de Zamzam, et de sortir par la porte de Ṣafā, pour une raison toute simple : c'est la plus proche.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "Il ne sort pas vers Ṣafā et Marwa avant d'avoir touché la Pierre ; s'il ne le fait pas, il ne doit rien.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Quand des trajets suivent les tours, ce geste fait encore partie de l'ensemble ; sinon, chacun fait comme il veut.", statut: "non_precise" },
+      { auteur: "Zarroūq (par al-Ḥaṭṭāb)", avis: "On embrasse la Pierre, puis on passe par Zamzam, on boit et l'on invoque Dieu.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est une sunna des trajets, « بَعْدَ رَكْعَتَيْ الطَّوَافِ », après les deux rakʿas ; boire de l'eau de Zamzam puis sortir par la porte de Ṣafā est recommandé (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb approuve Ibn Farḥoūn : sans ablutions, on ne touche pas la Pierre.",
+    tanbihat: [
+      "En cas de foule, on suit les mêmes étapes que pendant les tours : la main, le bâton, puis « Allāhou akbar » (ʿUlaysh)."
+    ],
+    divergences: [],
+    exemple: "« Par ici, les trajets, c'est par ici ! » Doriane tire sa sœur par la manche. Mais Prune ne vient pas. Elle regarde en arrière. « J'ai oublié quelque chose. » « Ton sac ? » « Non. » Elle remonte le courant, à contresens, en s'excusant tous les deux pas. Elle n'arrivera pas jusqu'à la Pierre, c'est évident, il y a au moins cent personnes. Elle s'arrête à sa hauteur, loin, sur la pointe des pieds. « Allāhou akbar. » C'est tout. Elle revient. Doriane a les poings sur les hanches. « Tout ça pour ça ? » « Tu pars de chez quelqu'un sans dire au revoir, toi ? »",
+    erreurs_frequentes: [
+      "Se croire obligé de fendre la foule pour ce geste.",
+      "Le faire sans ablutions."
+    ],
+    termes: [
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "الْحَجَرُ الْأَسْوَدُ", translit: "al-hajarou l-aswad", def: "La Pierre noire, placée dans un angle de la Kaʿba : chaque tour part d'elle et se termine à elle." },
+      { ar: "رَكْعَتَا الطَّوَافِ", translit: "rakʿatâ t-tawâf", def: "Les deux unités de prière que l'on fait après le ṭawâf." },
+      { ar: "الصَّفَا وَالْمَرْوَةُ", translit: "as-safâ wa l-marwa", def: "Ṣafā et Marwa : deux petites collines près de la Kaʿba, entre lesquelles on fait les sept trajets." }
+    ],
+    quiz: [
+      { q: "Quand retourne-t-on à la Pierre noire ?", choix: ["Après les deux rakʿas, avant d'aller à Ṣafā", "Après le troisième trajet", "Avant les tours seulement", "Après ʿArafa"], bonne: 0, explication: "« فَلَا يَخْرُجُ إلَى الصَّفَا وَالْمَرْوَةِ حَتَّى يَسْتَلِمَ الْحَجَرَ » (al-Moudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Que faut-il pour toucher la Pierre ?", choix: ["De l'argent", "Un guide", "Avoir ses ablutions", "Être un homme"], bonne: 2, explication: "« فَإِنَّ الْحَجَرَ لَا يَسْتَلِمُهُ إلَّا مُتَوَضِّئٌ » (Ibn Farḥoūn, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Doriane est partie directement à Ṣafā sans revenir vers la Pierre. Que doit-elle ?", choix: ["Une bête", "Refaire ses tours", "Refaire ses deux rakʿas", "Rien"], bonne: 3, explication: "« فَإِنْ لَمْ يَفْعَلْ فَلَا شَيْءَ عَلَيْهِ » (al-Moudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "110" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 41 (Shamela 21604, page 591) ; témoins : al-Kharashī et al-ʿAdawī (91/681) ; al-Mawwāq (21611/1200–1201) ; ʿUlaysh (21614/790) ; at-Tawḍīḥ (14442/1085)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-11",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 11,
+    titre: "Monter sur Ṣafā et sur Marwa",
+    titre_ar: "وَرُقِيُّهُ عَلَيْهِمَا كَامْرَأَةٍ إنْ خَلَا",
+    objectif: "Savoir ce que l'on fait en arrivant à Ṣafā et à Marwa.",
+    matn: "وَرُقِيُّهُ عَلَيْهِمَا كَامْرَأَةٍ إنْ خَلَا",
+    regle_pratique: "À chaque arrivée à Ṣafā ou à Marwa, monte un peu, même d'une seule marche. C'est une sunna. Monter tout en haut et rester debout, c'est encore mieux. La femme monte aussi, s'il n'y a pas de bousculade ; sinon, elle reste en bas.",
+    qualification: {
+      hukm: "sunna",
+      nature: "adab",
+      effet_si_omis: "Rien. Ne monter que quelquefois, c'est ne faire qu'une partie de la sunna."
+    },
+    explication: "Le trajet n'est pas un couloir où l'on fait demi-tour en touchant le mur. À chaque bout, il y a une colline, et l'on y monte. Une marche suffit pour la sunna ; le sommet est plus beau, parce que de là-haut, dit Mālik, on voit la Kaʿba. Et il faut le faire à chaque arrivée, pas seulement la première fois. Fatigué, tu peux t'asseoir en haut : tu ne dois rien, même si Mālik préférait te voir debout. Et les femmes ? La règle ne les écarte pas ; elle les protège. Quand la place est libre, elles montent, et c'est mieux pour elles. Quand on s'y écrase, elles s'arrêtent en bas, et rien ne leur manque.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "Je préfère qu'il monte tout en haut, là d'où il voit la Kaʿba, et qu'il ne prie pas Dieu assis, sauf s'il est malade.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Les femmes se tiennent en bas et ne sont pas tenues de monter, sauf s'il n'y a pas de foule.", statut: "non_precise" },
+      { auteur: "Ibn Farḥoūn (par al-Dardīr)", avis: "La sunna est de s'y tenir debout, sauf excuse ; celui qui s'assoit en haut ne doit rien.", statut: "non_precise" },
+      { auteur: "al-ʿAdawī (par al-Dasūqī)", avis: "Rester debout est seulement recommandé : c'est l'avis retenu.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : monter est une sunna, « كُلَّمَا وَصَلَ لِأَحَدِهِمَا لَا مَرَّةً فَقَطْ », à chaque arrivée et pas une seule fois (al-Dardīr). Al-Dasūqī : une seule marche suffit ; monter en haut et rester debout est recommandé.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "« S'il n'y a pas d'hommes » veut dire : si l'on n'est pas bousculée par eux (al-ʿAdawī, ʿUlaysh)."
+    ],
+    divergences: [],
+    exemple: "Ivan touche la première pierre du bout de la sandale et repart aussi sec. Demi-tour, efficace, chronométré. Au troisième passage, un petit monsieur l'attrape doucement par le coude. « Vous êtes pressé ? » « Non... Si. Je ne sais pas. » « Venez. » Il le fait monter d'une marche. Puis de deux. Ils se retournent. D'ici, on voit toute la longueur du chemin, les milliers de têtes qui vont et viennent comme une respiration. Ivan ne dit rien. « Le Prophète montait ici jusqu'à voir la Kaʿba », murmure le monsieur. « Et il restait. » Ivan regarde sa montre. Il la retire, et la met dans sa poche.",
+    erreurs_frequentes: [
+      "Faire demi-tour sans monter, pour gagner du temps.",
+      "Ne monter que la première fois."
+    ],
+    termes: [
+      { ar: "الصَّفَا وَالْمَرْوَةُ", translit: "as-safâ wa l-marwa", def: "Ṣafā et Marwa : deux petites collines près de la Kaʿba, entre lesquelles on fait les sept trajets." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." }
+    ],
+    quiz: [
+      { q: "Que faut-il au minimum pour faire cette sunna ?", choix: ["Monter jusqu'au sommet", "Monter un peu, même d'une marche", "Toucher le mur", "Rester une heure"], bonne: 1, explication: "« أَنَّ السُّنَّةَ تَحْصُلُ بِمُطْلَقِ الرُّقِيِّ وَلَوْ عَلَى سُلَّمٍ وَاحِدٍ » (al-Dasūqī)." },
+      { q: "Quand la femme monte-t-elle ?", choix: ["Quand elle ne risque pas d'être bousculée", "Jamais", "Seulement la nuit", "Seulement avec un groupe"], bonne: 0, explication: "« كَامْرَأَةٍ إنْ خَلَا » (Khalīl)." },
+      { q: "Mise en situation : épuisé, Ivan s'assoit en haut de Ṣafā pour invoquer Dieu. Que doit-il ?", choix: ["Une bête", "Refaire ce trajet", "Rien", "Redescendre tout de suite"], bonne: 2, explication: "« فَإِنْ جَلَسَ فِي أَعْلَى الصَّفَا فَلَا شَيْءَ عَلَيْهِ » (Ibn Farḥoūn, par al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "110" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr, al-Dasūqī et les autres commentateurs. La page indiquée est celle où ces mots prendraient place.",
+      "Al-Kharashī écrit « وَرَقْيُهُ », et « كَمَرْأَةٍ » comme al-Mawwāq ; nous gardons « وَرُقِيُّهُ » et « كَامْرَأَةٍ ». Même sens (n° 2326).",
+      "Ces textes parlent des collines telles qu'elles étaient. Ils ne décrivent pas le bâtiment d'aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 41 (Shamela 21604, page 591) ; témoins : al-Kharashī et al-ʿAdawī (91/681) ; al-Mawwāq (21611/1201) ; ʿUlaysh (21614/790) ; at-Tawḍīḥ (14442/1085)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-12",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 12,
+    titre: "Les hommes accélèrent entre les deux repères verts",
+    titre_ar: "وَإِسْرَاعٌ بَيْنَ الْأَخْضَرَيْنِ فَوْقَ الرَّمَلِ",
+    objectif: "Savoir où l'on accélère pendant les trajets.",
+    matn: "وَإِسْرَاعٌ بَيْنَ الْأَخْضَرَيْنِ فَوْقَ الرَّمَلِ",
+    regle_pratique: "Homme, entre les deux repères verts, accélère franchement en allant vers Marwa. Puis reprends ta marche. C'est une sunna. Au retour vers Ṣafā, les savants ne sont pas d'accord : al-Dardīr dit de marcher. La femme marche tout du long.",
+    qualification: {
+      hukm: "sunna",
+      nature: "adab",
+      effet_si_omis: "Rien. Accélérer sur tout le trajet est mal, mais le trajet compte (al-Moudawwana, at-Tawḍīḥ)."
+    },
+    explication: "Au milieu du chemin, il y avait autrefois un creux : le lit d'un ruisseau. Là, le Prophète pressait l'allure, puis remontait au pas. Des repères verts marquent l'endroit. Al-Ḥaṭṭāb raconte même que le premier a été déplacé, parce que les crues l'emportaient ! On accélère plus que pendant les tours ; c'est presque courir. Faut-il aussi accélérer dans l'autre sens ? Al-Dardīr répond non. Al-Bannānī, lui, n'a trouvé cette limite chez aucun ancien, et pense que le retour est comme l'aller. ʿUlaysh les cite tous les deux. Nous suivons al-Dardīr ; mais celui qui accélère au retour a, lui aussi, ses savants.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "On accélère fort un peu avant le premier repère, à six coudées environ, jusqu'aux repères suivants ; puis on marche jusqu'à Marwa.", statut: "non_precise" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "Les hommes accélèrent dans le creux, entre les deux repères verts ; pas les femmes.", statut: "non_precise" },
+      { auteur: "Al-Bannānī (par al-Dasūqī et ʿUlaysh)", avis: "On accélère à l'aller et au retour ; il cite des textes à l'appui.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd al-Barr (at-Tawḍīḥ)", avis: "Tous sont d'accord : les femmes ne pressent pas le pas pendant leurs trajets.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est une sunna pour l'homme, « حَالَ ذَهَابِهِ فَقَطْ لَا فِي الْعَوْدِ مِنْهَا إلَى الصَّفَا », à l'aller seulement (al-Dardīr). Pour le retour, al-Dasūqī rapporte qu'al-Bannānī n'est pas d'accord, et renvoie à ses preuves.",
+    tarjih_hattab: "Al-Ḥaṭṭāb suit Sanad : on commence à accélérer un peu avant le premier repère, car il avait été déplacé.",
+    tanbihat: [],
+    divergences: [
+      "Le retour vers Ṣafā : on marche, d'après al-Dardīr et al-ʿAdawī ; on accélère aussi, d'après al-Bannānī.",
+      "Le départ : un peu avant le premier repère, d'après al-Ḥaṭṭāb et Sanad ; au repère même, d'après Ibn ʿArafa et al-Mawwāq, que suit al-Kharashī."
+    ],
+    exemple: "« Attention... prêt... partez ! » Eliott, neuf ans, a repéré le vert avant tout le monde. Il file, ses deux tissus volent, une sandale claque plus fort que l'autre. Abel, son grand-père, trottine derrière en tenant son étoffe d'une main. Il souffle comme une locomotive. Au repère suivant, Eliott freine et se retourne, triomphant. « J'ai gagné ! » « Ce n'est pas... une course... mon garçon. » « Alors pourquoi on court ? » Abel s'appuie sur ses genoux, reprend de l'air. « Parce que le Prophète pressait le pas, juste ici. » Eliott regarde le sol. « Ici ici ? » « Ici ici. » Au trajet suivant, il file encore. Mais il ne dit plus « partez ».",
+    erreurs_frequentes: [
+      "Courir d'une colline à l'autre, sur toute la longueur.",
+      "Traiter d'ignorant celui qui accélère aussi au retour."
+    ],
+    termes: [
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "الصَّفَا وَالْمَرْوَةُ", translit: "as-safâ wa l-marwa", def: "Ṣafā et Marwa : deux petites collines près de la Kaʿba, entre lesquelles on fait les sept trajets." },
+      { ar: "الرَّمَلُ", translit: "ar-ramal", def: "Presser le pas en faisant de petits bonds légers et en bougeant les épaules, pendant les trois premiers tours." }
+    ],
+    quiz: [
+      { q: "Où l'homme accélère-t-il ?", choix: ["Sur tout le trajet", "En haut de Marwa", "Avant de commencer", "Entre les deux repères verts"], bonne: 3, explication: "« وَإِسْرَاعٌ بَيْنَ الْأَخْضَرَيْنِ فَوْقَ الرَّمَلِ » (Khalīl)." },
+      { q: "Et la femme ?", choix: ["Elle accélère plus que lui", "Elle marche", "Elle s'arrête au repère", "Elle attend en bas"], bonne: 1, explication: "« السُّنَّةُ الثَّالِثَةُ لِلرَّجُلِ فَقَطْ » (al-Dardīr) : cette sunna est pour l'homme seulement." },
+      { q: "Mise en situation : essoufflé, Abel a fait ses sept trajets en marchant. Que doit-il ?", choix: ["Rien", "Une bête", "Refaire les trajets", "Trois jours de jeûne"], bonne: 0, explication: "« وإن لم يرمل في بطن المسيل فلا شيء عليه » (al-Moudawwana, at-Tawḍīḥ)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "110" },
+    alertes: [
+      "Mawāhib écrit ces mots sans « فَوْقَ الرَّمَلِ », « plus que pendant les tours » ; nous gardons la phrase entière, comme les autres (n° 2327).",
+      "Texte d'al-ʿAdawī (91/681) : on accélère là parce que c'est « مَحَلُّ الْأَنْصَابِ », « l'endroit des idoles » ; Mawāhib (569/1219) dit « مَحَلُّ الِانْصِبَابِ », « l'endroit où le terrain descend » (n° 2366). Le sens change. Nous suivons Mawāhib.",
+      "Les textes situent ces repères par rapport à des bâtiments d'autrefois. Sur place, on suit les repères actuels.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 41 (Shamela 21604, page 591) ; témoins : al-Kharashī et al-ʿAdawī (91/681) ; al-Mawwāq (21611/1201–1202) ; ʿUlaysh (21614/790–791) ; at-Tawḍīḥ (14442/1080, 1086)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-13",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 13,
+    titre: "Et invoquer Dieu sur les deux collines",
+    titre_ar: "وَدُعَاءٌ",
+    objectif: "Savoir quoi dire à Dieu pendant ses trajets.",
+    matn: "وَدُعَاءٌ",
+    regle_pratique: "Invoque Dieu en haut de Ṣafā et de Marwa, et aussi en marchant entre les deux. C'est une sunna, avec les mots que tu veux. Celui qui n'est pas monté invoque Dieu aussi.",
+    qualification: {
+      hukm: "sunna",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "Là encore, Mālik n'a fixé aucun texte. Mais si tu veux savoir ce que disait le Prophète, at-Tawḍīḥ le rapporte du recueil de Mouslim. Il montait sur Ṣafā jusqu'à voir la Kaʿba, se tournait vers elle, et proclamait qu'il n'y a pas de dieu en dehors de Dieu, l'Unique, qui a tenu Sa promesse et secouru Son serviteur. Puis il demandait. Trois fois. Et il refaisait pareil sur Marwa. Khalīl place cette invocation sur les collines ; al-Dasūqī élargit : tout le trajet en est rempli. Lève-t-on les mains ? Mālik aimait mieux ne pas les lever, ou alors un peu. Les deux avis existent.",
+    aqwal: [
+      { auteur: "Mālik (par al-Kharashī)", avis: "Il n'a fixé aucune limite à cette invocation.", statut: "non_precise" },
+      { auteur: "al-Dasūqī", avis: "C'est une sunna pendant tout le trajet, pas seulement en haut des collines.", statut: "non_precise" },
+      { auteur: "Mālik (al-Moudawwana, at-Tawḍīḥ)", avis: "Si l'on lève les mains, que ce soit un peu ; il préfère ne pas les lever.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (at-Tawḍīḥ)", avis: "On lève les mains.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : une sunna « بِلَا حَدٍّ عِنْدَ الصَّفَا وَالْمَرْوَةِ لِمَنْ يَرْقَى وَغَيْرِهِ », sans limite, pour celui qui monte et pour les autres (al-Dardīr). Al-Dasūqī : et pendant la marche aussi.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Où invoquer Dieu : sur les deux collines, d'après al-Dardīr ; pendant tout le trajet, d'après al-Dasūqī et ʿUlaysh."
+    ],
+    exemple: "Cinquième trajet. Amaury ne sait plus quoi demander. Il a tout dit : la santé, les enfants, le toit qui fuit. Sa liste est vide, et il reste deux allers. « Je fais quoi, maintenant ? » demande-t-il à Philippine. Elle marche à côté de lui, les lèvres qui bougent. « Tu as demandé pour qui, jusqu'ici ? » « Pour nous. » « Et ton frère ? » Son frère. Onze ans qu'ils ne se parlent plus. Amaury se tait. Ils passent le premier repère, puis le second. En haut de Marwa, il s'arrête, face à la Kaʿba. Il dit un prénom. Juste un prénom. Philippine fait semblant de n'avoir rien entendu.",
+    erreurs_frequentes: [
+      "Lire un texte appris par cœur sans penser à ce qu'on demande.",
+      "Se taire en marchant, parce qu'on croit que l'invocation n'est que pour les collines."
+    ],
+    termes: [
+      { ar: "دُعَاء", translit: "douʿâ'", def: "Invocation : demande adressée à Allah." },
+      { ar: "الصَّفَا وَالْمَرْوَةُ", translit: "as-safâ wa l-marwa", def: "Ṣafā et Marwa : deux petites collines près de la Kaʿba, entre lesquelles on fait les sept trajets." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." }
+    ],
+    quiz: [
+      { q: "Quelle invocation Mālik a-t-il imposée pendant les trajets ?", choix: ["Une longue", "Une par trajet", "Aucune : il n'a pas fixé de limite", "La même que pour les tours"], bonne: 2, explication: "« وَلَمْ يَحُدَّ مَالِكٌ فِيهِ حَدًّا » (al-Kharashī)." },
+      { q: "D'après al-Dasūqī, où invoque-t-on Dieu ?", choix: ["Seulement sur Ṣafā", "Seulement sur Marwa", "Seulement entre les repères", "En haut des collines, et aussi en marchant"], bonne: 3, explication: "« وَلَا يَتَقَيَّدُ بِالرُّقِيِّ عَلَيْهِمَا » (al-Dasūqī)." },
+      { q: "Mise en situation : trop de monde, Philippine reste en bas de Ṣafā. Peut-elle quand même invoquer Dieu là ?", choix: ["Non", "Oui, c'est une sunna pour elle aussi", "Seulement si elle monte ensuite", "Seulement en silence"], bonne: 1, explication: "« لِمَنْ يَرْقَى وَغَيْرِهِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "110" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ce mot : la fiche s'appuie sur al-Dardīr, al-Dasūqī et les autres commentateurs. La page indiquée est celle où ce mot prendrait place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 41 (Shamela 21604, page 591) ; témoins : al-Kharashī et al-ʿAdawī (91/681) ; al-Mawwāq (21611/1201–1202) ; ʿUlaysh (21614/791) ; at-Tawḍīḥ (14442/1085–1086)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-383 */
+  /* FIN-UNITE-384 */
 ]);
