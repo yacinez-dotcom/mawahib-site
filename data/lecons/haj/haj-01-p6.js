@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 6 — v1.2
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 6 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p5.js — haj-01-05 (l'intention, et les trois façons de faire le pèlerinage), à partir de la fiche 22.
@@ -10,7 +10,10 @@
           (21611/1158–1160), ʿUlaysh (21614/763–764), at-Tawḍīḥ (14442/1043, 1045–1047). Fin de la partie haj-01-05.
    v1.2 : unité 374 — haj-01-06-01 à -07 (Mawāhib, t. 3, p. 64–75 ; al-Dardīr / al-Dasūqī, t. 2, p. 30–32)
           (2026-12-31) ; n° 2254 à 2265 ; témoins : al-Kharashī et al-ʿAdawī (91/667–669), al-Mawwāq (21611/1160–1166),
-          ʿUlaysh (21614/764–767), at-Tawḍīḥ (14442/1060–1061, 1067–1068). */
+          ʿUlaysh (21614/764–767), at-Tawḍīḥ (14442/1060–1061, 1067–1068).
+   v1.3 : unité 375 — haj-01-06-08 à -15 (Mawāhib, t. 3, p. 75–79 ; al-Dardīr / al-Dasūqī, t. 2, p. 31–33)
+          (2026-12-31) ; n° 2266 à 2279 ; témoins : al-Kharashī et al-ʿAdawī (91/669–670), al-Mawwāq (21611/1163, 1166–1170),
+          ʿUlaysh (21614/767–769), at-Tawḍīḥ (14442/1065–1066, 1069–1071). */
 App.data.ajouterFiches([
   /* Unité 372 — haj-01-05-22 à -29 : qui est compté comme habitant de La Mecque, les autres conditions de la bête */
   {
@@ -923,6 +926,397 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 31 (Shamela 21604, page 581) ; témoins : al-Kharashī et al-ʿAdawī (91/669) ; al-Mawwāq (21611/1165–1166) ; ʿUlaysh (21614/767) ; at-Tawḍīḥ (14442/1068)."
     ],
     verification: "verifie"
+  },
+  /* Unité 375 — haj-01-06-08 à -15 : dans la mosquée, à la suite, et quand on est interrompu */
+  {
+    id: "haj-01-06-08",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 8,
+    titre: "Les tours se font à l'intérieur de la mosquée",
+    titre_ar: "دَاخِلَ الْمَسْجِدِ",
+    objectif: "Savoir où l'on a le droit de faire ses tours.",
+    matn: "دَاخِلَ الْمَسْجِدِ",
+    regle_pratique: "Fais tes sept tours à l'intérieur de la mosquée de La Mecque. Des tours faits en dehors de la mosquée ne comptent pas. Et rapproche-toi de la Kaʿba quand tu le peux sans gêner personne : c'est recommandé.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Des tours faits en dehors de la mosquée ne comptent pas."
+    },
+    explication: "On pourrait se dire : du moment que je fais le tour de la Kaʿba, peu importe la distance. Eh bien non. Autour d'une ville entière, ce serait encore « tourner autour » ! La mosquée fixe la limite. À l'intérieur, plus on est près, mieux c'est : Sanad compare cela au premier rang dans la prière. Al-Bājī ajoute que les femmes tournent derrière les hommes, comme pour la prière. Reste la question du toit. Al-Ḥaṭṭāb est franc : il n'a trouvé aucun texte de l'école là-dessus. Il pense que cela ne suffit pas ; d'autres écoles l'acceptent. Une réponse honnête, et on voit qu'il l'a cherchée.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Des tours faits hors de la mosquée ne suffisent pas ; là-dessus, aucun désaccord.", statut: "non_precise" },
+      { auteur: "al-Ḥaṭṭāb", avis: "Sur le toit de la mosquée, il en va de même à son avis ; il précise n'avoir trouvé aucun texte.", statut: "non_precise" },
+      { auteur: "Les écoles d'ach-Chāfiʿī et d'Aboū Ḥanīfa (par al-Ḥaṭṭāb)", avis: "On peut faire ses tours sur le toit de la mosquée.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Mawwāq)", avis: "Il est recommandé de se rapprocher de la Kaʿba, comme on recherche le premier rang.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « دَاخِلَ الْمَسْجِدِ », à l'intérieur de la mosquée, est la sixième condition des tours (al-Dardīr).",
+    tarjih_hattab: "Pour al-Ḥaṭṭāb, tourner sur le toit revient à tourner dehors. Il le dit avec prudence : c'est son avis, il n'a pas trouvé de texte.",
+    tanbihat: [
+      "Tourner sous les anciennes galeries de la mosquée, à cause de la foule : ce cas a sa propre fiche, plus loin (fiche 18)."
+    ],
+    divergences: [],
+    exemple: "Germaine tourne tout au bord, loin, là où l'on respire. Son petit-fils lui montre le milieu : « Mamie, là-bas, on touche presque ! » Elle regarde la foule serrée. « Va, toi. Moi, d'ici, je la vois tout entière. » Il hésite. Il fait trois pas vers la Kaʿba, revient, lui reprend le bras. « On se rapproche un peu quand même ? » Un peu, alors. Un mètre par tour. Au septième, Germaine lève la tête : le grand tissu noir est juste là. « Tu as triché », dit-elle. Il sourit : « Un mètre par tour. »",
+    erreurs_frequentes: [
+      "Croire que l'on peut tourner dans les rues autour de la mosquée quand il y a trop de monde.",
+      "Pousser les autres pour se rapprocher : c'est seulement recommandé."
+    ],
+    termes: [
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." }
+    ],
+    quiz: [
+      { q: "Où fait-on ses sept tours ?", choix: ["Dans les rues voisines, si l'on veut", "N'importe où à La Mecque", "À l'intérieur de la mosquée", "Seulement au premier rang"], bonne: 2, explication: "« فَلَوْ طَافَ خَارِجَهُ لَمْ يُجْزِهِ » (al-Ḥaṭṭāb)." },
+      { q: "À quoi Sanad compare-t-il le fait de tourner près de la Kaʿba ?", choix: ["Au premier rang dans la prière", "À un pilier", "À une aumône", "À un jeûne"], bonne: 0, explication: "« الدُّنُوُّ مِنْ الْبَيْتِ كَالصَّفِّ الْأَوَّلِ » (Sanad, par al-Mawwāq)." },
+      { q: "Mise en situation : effrayé par la foule, le voisin de Germaine veut faire ses sept tours sur le trottoir, autour de la mosquée. Que lui dis-tu ?", choix: ["C'est mieux ainsi", "C'est valable s'il voit la Kaʿba", "C'est valable avec une bête", "Ces tours ne compteront pas"], bonne: 3, explication: "« مِنْ شُرُوطِ الطَّوَافِ أَنْ يَكُونَ دَاخِلَ الْمَسْجِدِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "75" },
+    alertes: [
+      "Le texte parle de la mosquée de l'époque et de son toit. Il ne dit rien des étages d'aujourd'hui : cette fiche ne tranche pas ce point.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 31–32 (Shamela 21604, pages 581–582) ; témoins : al-Kharashī et al-ʿAdawī (91/669) ; al-Mawwāq (21611/1166) ; ʿUlaysh (21614/767) ; at-Tawḍīḥ (14442/1069)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-09",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 9,
+    titre: "Et à la suite, sans longue pause",
+    titre_ar: "وَوِلَاءً",
+    objectif: "Savoir si l'on peut faire une pause entre les tours.",
+    matn: "وَوِلَاءً",
+    regle_pratique: "Fais tes sept tours à la suite. Une petite pause ne casse rien. Une longue pause sans raison t'oblige à tout recommencer ; avec une vraie raison, tu reprends où tu en étais, si tu as gardé tes ablutions.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Après une longue pause sans raison, on recommence les sept tours. Une courte pause ne les annule pas."
+    },
+    explication: "Les sept tours sont comme une phrase. Tu peux reprendre ton souffle au milieu ; si tu pars déjeuner entre deux mots, il faut la redire depuis le début. Le mot important est donc « longue ». S'arrêter un instant pour attendre sa femme, boire parce qu'on a soif, ramasser un objet au bout de la mosquée : al-Ḥaṭṭāb rassure, les tours restent bons. Mais ce n'est pas une invitation à flâner. S'arrêter pour bavarder, dit Ibn Ḥabīb, c'est plus gênant que de parler en marchant. Et Sanad conseille, si l'on a fait une petite pause sans raison, de recommencer. Conseil, pas obligation.",
+    aqwal: [
+      { auteur: "Ibn Bachīr (par al-Ḥaṭṭāb)", avis: "On ne sépare pas les tours ; sinon on recommence, sauf nécessité, comme la prière obligatoire qui commence.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Une petite pause est sans conséquence ; une pause justifiée aussi, si l'on a gardé ses ablutions.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "La petite pause n'annule rien ; sans raison, elle est déconseillée, et mieux vaut alors recommencer.", statut: "non_precise" },
+      { auteur: "Mālik (al-Mawwāziyya, par al-Ḥaṭṭāb)", avis: "Pas de mal à boire de l'eau pendant les tours, pour celui qui a soif.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لَا يُفَرِّقُ بَيْنَ أَجْزَائِهِ وَإِلَّا ابْتَدَأَ », on ne coupe pas ses tours, sinon on recommence ; une petite pause ne fait rien, même sans raison (al-Dardīr).",
+    tarjih_hattab: "Celui qui s'arrête un instant pendant ses tours, ou qui va prendre un objet oublié au bout de la mosquée, ne les annule pas.",
+    tanbihat: [
+      "La même suite est demandée entre les tours, les deux rakʿas et les trajets entre Ṣafā et Marwa (al-Lakhmī, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "« Stop, dit Félix. J'ai un caillou dans la chaussette. » « On n'a pas le droit de s'arrêter ! » souffle sa femme. Ils s'arrêtent quand même, une main contre un pilier. Pas de caillou. Un pli. Elle s'agite : « On doit tout refaire, tu crois ? » Un vieux monsieur, assis là, un Coran sur les genoux, a tout entendu. « Trente secondes, dit-il sans lever les yeux. Pour un pli de chaussette, Dieu ne fait pas d'histoires. » Félix remet son pied par terre. « Quatrième », dit-il. Et ils se glissent de nouveau dans le courant.",
+    erreurs_frequentes: [
+      "Recommencer ses sept tours parce qu'on s'est arrêté une minute.",
+      "Faire quatre tours le matin et trois l'après-midi, sans raison."
+    ],
+    termes: [
+      { ar: "شَوْط", translit: "chawt", def: "Un tour complet de la Kaʿba, ou un trajet entre Ṣafā et Marwa." },
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." }
+    ],
+    quiz: [
+      { q: "Tu t'arrêtes une minute pour souffler. Tes tours sont-ils perdus ?", choix: ["Oui, tous", "Non, une petite pause ne casse rien", "Oui, sauf le premier", "Seulement si tu t'es assis"], bonne: 1, explication: "« التَّفْرِيقَ الْيَسِيرَ لَا يُفْسِدُ الطَّوَافَ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Quand une pause oblige-t-elle à recommencer ?", choix: ["Quand on a bu", "Quand on a parlé", "Toujours", "Quand elle est longue et sans raison"], bonne: 3, explication: "« مُتَوَالِيًا بِلَا فَصْلٍ كَثِيرٍ بَيْنَ أَجْزَائِهِ بِلَا عُذْرٍ » (ʿUlaysh)." },
+      { q: "Mise en situation : après trois tours, Félix rentre faire la sieste à l'hôtel, puis revient deux heures plus tard, sans autre raison. Que fait-il ?", choix: ["Il reprend au quatrième tour", "Il ne fait plus rien", "Il recommence ses sept tours", "Il donne une aumône"], bonne: 2, explication: "« وَإِلَّا ابْتَدَأَ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "75–76" },
+    alertes: [
+      "Mawāhib écrit « وَوَلَاءٌ » (« une allégeance ») ; nous gardons « وَوِلَاءً », « à la suite », comme al-Dardīr (n° 2143). Le sens change.",
+      "Texte de Mawāhib (569/1185) : « وَلَمْ يَجْرِ فِيهِ التَّفْرِيقُ الْيَسِيرُ مَعَ الذِّكْرِ لِمَا جَاوَزَهُ لِلْفَرِيضَةِ » ; lire sans doute « وَلَوْ لَمْ يَجُزْ … لَمَا جَازَ », « si une petite pause volontaire n'était pas permise, elle ne le serait pas non plus pour la prière obligatoire » : c'est ce que demande la suite du raisonnement (n° 2266). Le sens s'inverse.",
+      "Texte d'al-Dardīr (21604/582) : « أَوْ كَثِيرَ الْعُذْرِ » (« ou qu'il ait beaucoup d'excuses ») ; lire « أَوْ كَثِيرًا لِعُذْرٍ », « ou une longue pause avec une raison » (ʿUlaysh, 21614/767) (n° 2267). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 32 (Shamela 21604, page 582) ; témoins : al-Kharashī et al-ʿAdawī (91/669) ; al-Mawwāq (21611/1166–1167) ; ʿUlaysh (21614/767) ; at-Tawḍīḥ (14442/1070)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-10",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 10,
+    titre: "Si l'on s'arrête pour un enterrement ou pour de l'argent oublié, on recommence",
+    titre_ar: "وَابْتَدَأَ إنْ قَطَعَ لِجِنَازَةٍ أَوْ نَفَقَةٍ",
+    objectif: "Savoir que faire si un enterrement, ou de l'argent oublié, t'appelle pendant tes tours.",
+    matn: "وَابْتَدَأَ إنْ قَطَعَ لِجِنَازَةٍ أَوْ نَفَقَةٍ",
+    regle_pratique: "N'interromps pas tes tours pour prier sur un mort : si tu le fais, tu recommences les sept. Même chose si tu sors de la mosquée chercher de l'argent oublié. Si tu le récupères sans sortir de la mosquée, tu reprends où tu en étais.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Celui qui s'est arrêté pour cela recommence ses sept tours, qu'ils soient obligatoires ou faits en plus."
+    },
+    explication: "Deux bonnes raisons de s'arrêter, dirait-on. Pourquoi l'école est-elle si ferme ? Pour l'enterrement, parce que d'autres s'en chargent déjà : tu quittes une obligation à toi pour une prière que l'assemblée assure sans toi. Et si personne d'autre ne peut le faire, et que le corps ne peut pas attendre ? Alors tout change : tu t'arrêtes, et tu reprends ensuite. Pour l'argent, Khalīl lui-même trouvait la règle un peu dure : on a bien le droit de couper sa prière pour sauver une somme importante ! D'autres lui ont répondu avec malice : pendant tes tours, tu as le droit de parler. Alors demande à quelqu'un d'y aller.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "Celui qui s'est arrêté pour prier sur un mort recommence : il a fait un autre acte, qui ne lui incombait pas.", statut: "mashhur" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Il reprend là où il en était.", statut: "non_precise" },
+      { auteur: "Khalīl, dans ses Manāsik (par al-Ḥaṭṭāb)", avis: "On s'arrête pour son argent oublié, comme dans la prière ; mais ensuite on recommence.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par at-Tawḍīḥ)", avis: "On ne sort de ses tours que pour la prière obligatoire.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « إنْ قَطَعَ لِجِنَازَةٍ » ou pour de l'argent, il recommence. Il n'a pas le droit de s'arrêter pour cela, sauf si la prière sur le mort repose sur lui et que le corps risque de s'abîmer : il s'arrête alors, et reprend ensuite (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb approuve Khalīl : on peut s'arrêter pour son argent, quitte à recommencer. Et l'on ne recommence que si l'on est sorti de la mosquée.",
+    tanbihat: [],
+    divergences: [
+      "S'arrêter pour de l'argent : al-Ḥaṭṭāb trouve juste que ce soit permis, comme Khalīl dans ses Manāsik. Al-Dardīr dit que ce n'est pas permis, puis rapporte la préférence de Khalīl."
+    ],
+    exemple: "Troisième tour. Gaston se tape la poche. Vide. L'autre poche. Vide. « Le portefeuille, dit-il. Il est resté au restaurant. » Il est déjà en train de chercher la sortie. Sa fille l'attrape par le tissu : « Papa. Tu as le droit de parler ? » « Quoi ? » « Pendant les tours. Tu as le droit ? » « Oui, mais... » « Alors parle. » Elle lui montre son frère, assis contre un mur, qui a fini depuis longtemps. Gaston met ses mains en porte-voix. Dix minutes plus tard, au sixième tour, un bras se tend dans la foule. Au bout, un portefeuille.",
+    erreurs_frequentes: [
+      "Quitter ses tours pour suivre une prière sur un mort, puis reprendre au milieu.",
+      "Croire qu'il faut recommencer quand on a ramassé son sac au bord des tours."
+    ],
+    termes: [
+      { ar: "جِنَازَة", translit: "jinâza", def: "Le défunt porté pour être enterré ; ici, la prière sur le défunt." },
+      { ar: "شَوْط", translit: "chawt", def: "Un tour complet de la Kaʿba, ou un trajet entre Ṣafā et Marwa." }
+    ],
+    quiz: [
+      { q: "Tu t'es arrêté au quatrième tour pour prier sur un mort, avec tout le monde. Et maintenant ?", choix: ["Je recommence mes sept tours", "Je reprends au quatrième", "J'ai fini", "Je sacrifie une bête"], bonne: 0, explication: "« فَإِنَّهُ يَبْتَدِئُ الطَّوَافَ مِنْ أَوَّلِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Dans quel cas s'arrête-t-on quand même pour un mort ?", choix: ["Quand on le connaît", "Quand il y a foule", "Jamais", "Quand cela repose sur nous et que le corps ne peut pas attendre"], bonne: 3, explication: "« فَإِنْ تَعَيَّنَتْ وَجَبَ الْقَطْعُ إنْ خَشِيَ تَغَيُّرَهَا » (al-Dardīr)." },
+      { q: "Mise en situation : Gaston voit son portefeuille par terre, au bord des tours, dans la mosquée. Il va le ramasser et revient. Que devient son compte ?", choix: ["Il repart de zéro", "Il reprend où il en était", "Il perd deux tours", "Il doit sortir de la mosquée"], bonne: 1, explication: "« وَلَمْ يَخْرُجْ مِنْ الْمَسْجِدِ فَإِنَّهُ يَبْنِي عَلَى طَوَافِهِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "76" },
+    alertes: [
+      "Mawāhib écrit « إنْ قَطْعَ الْجِنَازَةَ وَنَفَقَةً » ; nous gardons « إنْ قَطَعَ لِجِنَازَةٍ أَوْ نَفَقَةٍ », comme les autres commentaires (n° 2144).",
+      "Texte de Mawāhib (569/1185) : « لِأَنَّهُ فَصْلٌ طَوِيلٌ » (« parce que c'est une longue pause ») ; lire « لَا لِأَنَّهُ », « et non parce que » : la règle vaut même si la pause est courte (al-Kharashī, 91/669) (n° 2268). Le sens s'inverse.",
+      "Texte de Mawāhib (569/1185) : « وَهَذَا أَشَدُّ حُرْمَةً » (« et ceci est plus sacré ») ; lire « وَهِيَ », « et elle, la prière, est plus sacrée » (al-ʿAdawī, 91/669) (n° 2269). Le sens s'inverse.",
+      "Texte de ʿUlaysh (21614/767) : « فَاضْطَرَّ لِقَطْعِ الْكَلَامِ جَائِزٌ » ; des mots manquent : « il a dû couper sa prière, alors que parler est permis pendant les tours » (al-ʿAdawī, 91/669) (n° 2270).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 32 (Shamela 21604, page 582) ; témoins : al-Kharashī et al-ʿAdawī (91/669) ; al-Mawwāq (21611/1167) ; ʿUlaysh (21614/767) ; at-Tawḍīḥ (14442/1071)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-11",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 11,
+    titre: "De même si l'on a oublié une partie des tours et que l'on s'en aperçoit trop tard",
+    titre_ar: "أَوْ نَسِيَ بَعْضَهُ إنْ فَرَغَ سَعْيُهُ",
+    objectif: "Savoir que faire si l'on s'aperçoit qu'il manquait un tour.",
+    matn: "أَوْ نَسِيَ بَعْضَهُ إنْ فَرَغَ سَعْيُهُ",
+    regle_pratique: "Tu te souviens, après coup, qu'il te manquait un tour ou un morceau de tour. Si c'est tout récent et que tu as gardé tes ablutions, complète ce qui manque. Si c'est trop tard, ou si tu les as perdues, recommence les sept.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Tours incomplets : on les complète ou on les recommence, puis on refait les deux rakʿas et les trajets entre Ṣafā et Marwa qui en dépendaient."
+    },
+    explication: "Le doute arrive souvent quand les jambes se reposent. « Attends... j'en ai fait six, non ? » Deux questions suffisent. Est-ce que je viens de finir ? Est-ce que j'ai encore mes ablutions ? Deux « oui », et tu vas faire le tour manquant. Un seul « non », et tu recommences. Ce qui surprend, c'est que les trajets entre Ṣafā et Marwa ne comptent pas comme une longue pause, alors qu'ils prennent du temps ! Sanad l'explique : ils sont attachés aux tours, l'ensemble avance comme une seule prière. On compte donc le temps à partir de la fin des trajets.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Il ne recommence que s'il s'est écoulé longtemps après ses trajets, ou s'il a perdu ses ablutions ; sinon il complète.", statut: "mashhur" },
+      { auteur: "Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "S'il a fini ses trajets, il recommence ses tours. Khalīl corrige cette phrase dans at-Tawḍīḥ.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Ce sont les usages des gens qui disent si c'est « récent » ou « ancien ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est le temps écoulé qui compte. « وَطَالَ الزَّمَنُ بَعْدَ فَرَاغِهِ بِالْعُرْفِ », s'il s'est passé longtemps après la fin, selon l'usage, il recommence ; sinon il complète (al-Dardīr).",
+    tarjih_hattab: "Quand aucun trajet ne suit les tours, comme pour les tours d'adieu ou les tours faits en plus, on compte le temps à partir de la fin des tours.",
+    tanbihat: [
+      "S'il s'en souvient au milieu de ses trajets, il les arrête, complète ses tours, refait ses deux rakʿas, puis reprend ses trajets depuis le début (at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "La phrase de Khalīl fait croire que l'on recommence dès que les trajets sont finis. Al-Ḥaṭṭāb et al-Dardīr la complètent : il faut aussi que du temps soit passé, ou que les ablutions soient perdues."
+    ],
+    exemple: "Irène vient de s'asseoir, à Marwa, les pieds en feu. Sa cousine lui tend une datte. « Sept tours, sept trajets, on est des championnes ! » Irène mâche, puis s'arrête de mâcher. « La Pierre noire... on l'a saluée combien de fois ? » Elles comptent. Elles recomptent. Il manque un tour. Silence. « Tu as encore tes ablutions ? » « Oui. Et toi ? » « Oui. » La cousine referme lentement la boîte de dattes. « Alors on y retourne. Un seul. » Puis elle pense aux trajets à refaire, regarde ses pieds, et éclate de rire.",
+    erreurs_frequentes: [
+      "Se dire « six ou sept, c'est pareil ».",
+      "Compléter le tour manquant, mais oublier de refaire les trajets."
+    ],
+    termes: [
+      { ar: "شَوْط", translit: "chawt", def: "Un tour complet de la Kaʿba, ou un trajet entre Ṣafā et Marwa." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "رَكْعَتَا الطَّوَافِ", translit: "rakʿatâ t-tawâf", def: "Les deux unités de prière que l'on fait après le ṭawâf." }
+    ],
+    quiz: [
+      { q: "Quelles sont les deux questions à se poser ?", choix: ["Ai-je payé ? Ai-je mangé ?", "Suis-je seul ? Fait-il nuit ?", "Est-ce récent ? Ai-je encore mes ablutions ?", "Ai-je bu ? Ai-je parlé ?"], bonne: 2, explication: "« إذَا طَالَ أَمْرُهُ بَعْدَ إكْمَالِ سَعْيِهِ أَوْ انْتَقَضَ وُضُوءُهُ » (al-Ḥaṭṭāb)." },
+      { q: "Pourquoi les trajets ne comptent-ils pas comme une longue pause ?", choix: ["Parce qu'ils sont courts", "Parce qu'ils sont attachés aux tours", "Parce qu'on y court", "Parce qu'ils sont facultatifs"], bonne: 1, explication: "« لَمَّا كَانَ السَّعْيُ مُرْتَبِطًا بِالطَّوَافِ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Irène complète son septième tour juste après ses trajets. Que fait-elle ensuite ?", choix: ["Ses deux rakʿas, puis de nouveau ses trajets", "Rien, c'est fini", "Seulement une aumône", "Six autres tours"], bonne: 0, explication: "« بَنَى إنْ قَرُبَ وَبَقِيَ وُضُوءُهُ وَرَكَعَ وَسَعَى » (al-Moudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "76–77" },
+    alertes: [
+      "ʿUlaysh écrit, dans le texte de Khalīl, « وَإِنْ فَرَغَ » (« même s'il a fini ») ; nous gardons « إنْ فَرَغَ », « s'il a fini », comme les autres (n° 2145). Le sens change.",
+      "Texte d'al-Mawwāq (21611/1167) : « شُرُوطًا » (« des conditions ») ; lire « شَوْطًا », « un tour », d'après la suite (n° 2271). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 32 (Shamela 21604, page 582) ; témoins : al-Kharashī et al-ʿAdawī (91/669) ; al-Mawwāq (21611/1167–1168) ; ʿUlaysh (21614/768) ; at-Tawḍīḥ (14442/1065, 1070)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-12",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 12,
+    titre: "Mais on s'arrête pour la prière obligatoire, quand elle commence",
+    titre_ar: "وَقَطَعَهُ لِلْفَرِيضَةِ",
+    objectif: "Savoir que faire quand la prière commence pendant tes tours.",
+    matn: "وَقَطَعَهُ لِلْفَرِيضَةِ",
+    regle_pratique: "La prière obligatoire commence dans la mosquée pendant tes tours ? Arrête-toi et prie avec l'imam. Ensuite, reprends tes tours où tu en étais. C'est la même règle pour les tours obligatoires et pour ceux que tu fais en plus.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le texte demande de s'arrêter ; il ne dit pas que les tours seraient annulés si l'on continue."
+    },
+    explication: "C'est l'un des plus beaux moments de La Mecque : l'appel retentit, le grand cercle ralentit, se fige, et devient des rangs. Pourquoi s'arrêter pour cette prière-là, et pas pour un enterrement ? Parce que celle-ci, elle est pour toi. Et l'on ne reste pas à part quand l'imam fait prier l'assemblée. Mais al-Ḥaṭṭāb donne un conseil d'ami : regarde l'heure avant de commencer. Si l'appel est pour dans cinq minutes, attends. Et pour les deux petites rakʿas d'avant la prière de l'aube ? On ne coupe pas pour elles des tours obligatoires. Des tours faits en plus, oui, Mālik l'a permis.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "On ne quitte ses tours obligatoires que pour la prière obligatoire.", statut: "non_precise" },
+      { auteur: "Khalīl, dans at-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "Les textes de l'école montrent que s'arrêter est une obligation, pas un choix.", statut: "non_precise" },
+      { auteur: "Ibn al-Jallāb (par al-Ḥaṭṭāb)", avis: "Pas de mal à s'arrêter. Al-Ḥaṭṭāb l'explique : il voulait seulement écarter l'idée que ce serait interdit.", statut: "non_precise" },
+      { auteur: "Ibn al-Mājishoūn (par Ibn Farḥoūn, cité par al-Ḥaṭṭāb)", avis: "Celui qui a déjà fait cette prière chez lui peut continuer ses tours.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il s'arrête « وُجُوبًا وَلَوْ رُكْنًا », obligatoirement, même si ces tours sont un pilier, quand la prière commence avec l'imam attitré (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb pense que l'on s'arrête aussi si l'on avait déjà fait cette prière chez soi, contre Ibn al-Mājishoūn. Al-Dardīr dit de même pour celui qui l'avait faite seul.",
+    tanbihat: [
+      "Tu te souviens, pendant tes tours, d'une prière dont l'heure va finir : arrête-toi, fais-la, puis reprends (al-Ḥaṭṭāb).",
+      "Le vendredi, quand l'imam est entré pour le sermon, on ne commence pas ses tours. Celui qui tournait déjà s'arrête quand le sermon commence (al-Ḥaṭṭāb, qui n'a pas trouvé de texte sur ce dernier cas)."
+    ],
+    divergences: [],
+    exemple: "Cinquième tour. L'appel éclate dans les haut-parleurs, et Joël sent la foule changer. Devant lui, un homme déplie une veste par terre. Une dame s'assoit. En une minute, il n'y a plus de cercle, il y a des lignes, partout, comme de la limaille autour d'un aimant. « Et mes tours ? » demande Joël, resté debout, tout seul. Son voisin tapote le sol à côté de lui. « Ils t'attendent. Ils ne vont nulle part. » Joël s'aligne. Et quand la prière finit, le cercle se remet à tourner, avec lui dedans, au cinquième.",
+    erreurs_frequentes: [
+      "Continuer à tourner pendant que l'imam prie, « parce qu'il ne reste que deux tours ».",
+      "Recommencer ses sept tours après la prière."
+    ],
+    termes: [
+      { ar: "شَوْط", translit: "chawt", def: "Un tour complet de la Kaʿba, ou un trajet entre Ṣafā et Marwa." },
+      { ar: "إِقَامَة", translit: "iqâma", def: "Second appel, dit juste avant de commencer la prière obligatoire." },
+      { ar: "رَاتِب", translit: "râtib", def: "Imam attitré d'une mosquée." }
+    ],
+    quiz: [
+      { q: "La prière obligatoire commence pendant ton troisième tour. Que fais-tu ?", choix: ["Je continue", "Je marche plus vite", "Je sors de la mosquée", "Je m'arrête et je prie avec l'imam"], bonne: 3, explication: "« ظَاهِرُهُ وُجُوبُ الْقَطْعِ لِلْفَرِيضَةِ » (al-Ḥaṭṭāb)." },
+      { q: "Et après la prière ?", choix: ["Je recommence les sept tours", "Je reprends où j'en étais", "Je suis dispensé du reste", "Je sacrifie une bête"], bonne: 1, explication: "« إذَا قَطَعَهُ لِلْفَرِيضَةِ، كَمَا إذَا رَعَفَ، فَإِنَّهُ يَبْنِي » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Joël arrive à la mosquée cinq minutes avant le début de la prière. Que lui conseille al-Ḥaṭṭāb ?", choix: ["De commencer vite", "De tourner dehors", "D'attendre, puis de tourner après la prière", "De renoncer à ses tours"], bonne: 2, explication: "« فَالْأَوْلَى بِالشَّخْصِ أَنْ لَا يَشْرَعَ فِي الطَّوَافِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "77–78" },
+    alertes: [
+      "Texte de Mawāhib (569/1187) : « فَيَجِبُ قَطْعُ الطَّوَافِ لِأَجْلِهِ » (« on doit s'arrêter pour lui ») ; lire « فَلَا يَجِبُ » : la phrase d'avant dit que l'on ne s'arrête pas pour un second imam (n° 2272). Le sens s'inverse.",
+      "Texte de Mawāhib (569/1187) : « فَلَا يَقْطَعُ لِإِقَامَةِ صَلَاةِ الْإِمَامِ الْأَوَّلِ » (« on ne s'arrête pas pour le premier imam ») ; lire « إلَّا لِإِقَامَةِ », « on ne s'arrête que pour lui » (al-Dardīr, 21604/582) (n° 2273). Le sens s'inverse.",
+      "Al-Ḥaṭṭāb parle ici de quatre imams dans la mosquée, un par école : c'était l'usage à son époque.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 32 (Shamela 21604, page 582) ; témoins : al-Kharashī et al-ʿAdawī (91/669–670) ; al-Mawwāq (21611/1168–1169) ; ʿUlaysh (21614/768) ; at-Tawḍīḥ (14442/1070–1071)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-13",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 13,
+    titre: "Mieux vaut finir le tour en cours avant de s'arrêter",
+    titre_ar: "وَنُدِبَ كَمَالُ الشَّوْطِ",
+    objectif: "Savoir à quel endroit s'arrêter quand la prière commence.",
+    matn: "وَنُدِبَ كَمَالُ الشَّوْطِ",
+    regle_pratique: "Quand la prière obligatoire interrompt tes tours, finis si possible le tour en cours, jusqu'à la Pierre noire, avant de t'arrêter. C'est recommandé. Après la prière, reprends tout de suite, sans faire d'autres prières ni t'asseoir longtemps.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Celui qui s'est arrêté au milieu d'un tour reprend de cet endroit ; il est recommandé de refaire ce tour en entier. Celui qui a tardé, ou fait d'autres prières, recommence ses sept tours."
+    },
+    explication: "C'est comme un livre : on préfère poser le marque-page à la fin d'un chapitre. Ici, la fin du chapitre, c'est la Pierre noire. Tu y arrives, tu t'arrêtes, tu sais exactement où tu en es. Et si tu étais trop loin, ou trop serré ? Pas de panique. Tu repères l'endroit, et tu repars de là. Attention surtout à l'après. La prière finie, on est bien, assis, on prend son chapelet, on discute avec son voisin... et les tours s'effacent. Al-Ḥaṭṭāb prévient : une longue pause, même pour évoquer Dieu, oblige à tout refaire. D'abord les tours, ensuite le reste.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Il est recommandé de s'arrêter à la fin d'un tour, à la hauteur de la Pierre noire.", statut: "non_precise" },
+      { auteur: "al-Moudawwana et al-Mawwāziyya (par at-Tawḍīḥ)", avis: "Celui qui s'est arrêté au milieu reprend de cet endroit.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Mieux vaut refaire ce tour depuis son début.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājj (par al-Ḥaṭṭāb)", avis: "S'il a fait des prières en plus avant de finir ses tours, il recommence.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé de finir le tour en cours ; sinon il reprend « مِنْ مَوْضِعِ خَرَجَ », de l'endroit où il s'est arrêté, et le mieux est de refaire ce tour en entier (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb pense que l'on peut finir son tour même si l'imam a déjà commencé la prière ; mais on n'en commence pas un nouveau. Et les deux avis sur l'endroit où reprendre se complètent.",
+    tanbihat: [
+      "S'il ne reste qu'un ou deux tours, on peut les finir tant que les rangs ne sont pas en place (al-Mawwāziyya, par at-Tawḍīḥ)."
+    ],
+    divergences: [],
+    exemple: "« On s'arrête là ? » « Non, dit Bernadette. Jusqu'à la Pierre. » Autour d'elles, les rangs se forment déjà. Encore vingt mètres. Elles se faufilent, demandent pardon, enjambent un tapis. Dix mètres. La Pierre noire est là. Bernadette pose le pied, et souffle : « Cinq. Cinq tout ronds. » Après la prière, son amie s'étire, sort un paquet de biscuits, s'installe. Bernadette est déjà debout, la main tendue. « Les biscuits, au septième. » « Tu es dure. » « Je suis ronde », répond Bernadette. « Comme mes tours. »",
+    erreurs_frequentes: [
+      "Commencer un nouveau tour alors que l'imam prie déjà.",
+      "Rester longtemps assis après la prière, puis reprendre au milieu de ses tours."
+    ],
+    termes: [
+      { ar: "شَوْط", translit: "chawt", def: "Un tour complet de la Kaʿba, ou un trajet entre Ṣafā et Marwa." },
+      { ar: "الْحَجَرُ الْأَسْوَدُ", translit: "al-hajarou l-aswad", def: "La Pierre noire, placée dans un angle de la Kaʿba : chaque tour part d'elle et se termine à elle." },
+      { ar: "نَفْل", translit: "nafl", def: "Prière ou œuvre surérogatoire (pluriel نَوَافِل) ; chez al-Dardīr, ici, tout ce qui n'est pas obligatoire." }
+    ],
+    quiz: [
+      { q: "Où vaut-il mieux s'arrêter ?", choix: ["À la hauteur de la Pierre noire, à la fin d'un tour", "N'importe où, tout de suite", "À la porte de la mosquée", "Au milieu du Ḥijr"], bonne: 0, explication: "« أَنْ يَخْرُجَ عَلَى تَمَامِ شَوْطٍ، وَهُوَ إذَا بَلَغَ الْحَجَرَ الْأَسْوَدَ » (al-Ḥaṭṭāb)." },
+      { q: "Tu as dû t'arrêter au milieu d'un tour. Après la prière, que vaut-il mieux faire ?", choix: ["Recommencer les sept", "Sauter ce tour", "Refaire ce tour depuis son début", "Sacrifier une bête"], bonne: 2, explication: "« وَاسْتَحَبَّ ابْنُ حَبِيبٍ أَنْ يَبْتَدِئَ ذَلِكَ الشَّوْطَ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : après la prière, l'amie de Bernadette reste une heure à bavarder. Il lui restait deux tours. Que fait-elle ?", choix: ["Ses deux tours", "Un seul tour", "Rien", "Elle recommence les sept"], bonne: 3, explication: "« فَإِنَّهُ يَسْتَأْنِفُ الطَّوَافَ لِتَرْكِ الْمُوَالَاةِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "78–79" },
+    alertes: [
+      "Texte d'al-Kharashī (91/670) : « مِنْ عِنْدِ الْحِجْرِ » (« du demi-cercle ») ; lire « الْحَجَرِ », « de la Pierre noire », comme le précise al-ʿAdawī (n° 2274). Le sens change.",
+      "Textes d'al-Kharashī (91/670) et de ʿUlaysh (21614/768) : reprendre de l'endroit où l'on s'est arrêté y est mis sous le nom d'Ibn Ḥabīb ; at-Tawḍīḥ (14442/1071) l'attribue à al-Moudawwana et al-Mawwāziyya, et donne à Ibn Ḥabīb l'autre avis (n° 2275). Un nom a été pris pour un autre.",
+      "Texte d'al-Kharashī (91/670) : « ابْنُ الْحَاجِبِ » ; Mawāhib (569/1187) nomme « ابْنُ الْحَاجِّ », Ibn al-Ḥājj ; nous suivons Mawāhib (n° 2276). Un nom a été pris pour un autre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 32 (Shamela 21604, page 582) ; témoins : al-Kharashī et al-ʿAdawī (91/670) ; al-Mawwāq (21611/1169) ; ʿUlaysh (21614/768) ; at-Tawḍīḥ (14442/1071)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-14",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 14,
+    titre: "Celui qui saigne du nez se lave, puis reprend où il en était",
+    titre_ar: "وَبَنَى إنْ رَعَفَ",
+    objectif: "Savoir que faire si l'on saigne du nez pendant ses tours.",
+    matn: "وَبَنَى إنْ رَعَفَ",
+    regle_pratique: "Tu saignes du nez pendant tes tours ? Sors tout de suite laver le sang, puis reviens et reprends où tu en étais. Va au point d'eau le plus proche, sans marcher dans la saleté, et ne t'éloigne pas trop.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui respecte ces conditions garde ses tours déjà faits. S'il va trop loin sans nécessité, ou marche sur une impureté, il ne peut plus reprendre où il en était."
+    },
+    explication: "Ici, pas besoin de finir son tour : on sort dès que cela coule. Le saignement de nez a déjà eu tout un chapitre dans le livre de la prière, tu t'en souviens peut-être, avec ses conditions très précises. Pour les tours, c'est plus léger. On a le droit de parler. On n'a pas à rester tourné vers la Kaʿba en allant se laver. Il reste trois choses simples, dictées par le bon sens : au plus près, pas trop loin, et les pieds au propre. Al-Ḥaṭṭāb avoue que l'école n'avait pas écrit ces conditions ; il les propose lui-même, et les auteurs suivants l'ont suivi.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Celui qui saigne du nez reprend ses tours là où il en était.", statut: "non_precise" },
+      { auteur: "al-Ḥaṭṭāb", avis: "Il pose deux conditions : ne pas dépasser un endroit proche pour un autre bien plus loin, et ne pas trop s'éloigner.", statut: "non_precise" },
+      { auteur: "al-Kharashī", avis: "Il ajoute : ne pas marcher sur une impureté.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il reprend « بَعْدَ غَسْلِ الدَّمِ », après avoir lavé le sang, à condition de ne pas dépasser un endroit proche, de ne pas trop s'éloigner et de ne pas marcher sur une impureté (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb aurait préféré que Khalīl écrive « comme s'il saigne du nez » : on comprendrait ainsi que l'on reprend aussi ses tours après la prière obligatoire.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Une goutte rouge sur le tissu blanc. Puis deux. Rémi lève la main vers son nez. « Penche la tête ! » « Non, en avant ! » « Non, en arrière ! » Tout le monde a un avis. Un garçon d'une dizaine d'années, lui, a un mouchoir. « L'eau, c'est là », dit-il en pointant le doigt. Rémi se lave, attend, revient. Le garçon est resté au même endroit, planté comme un piquet, les bras écartés pour garder la place. « Vous étiez exactement ici. » Rémi rit, le nez encore plein de coton. « Quatrième, alors ? » « Quatrième », confirme le piquet.",
+    erreurs_frequentes: [
+      "Finir son tour en laissant le sang couler, pour s'arrêter à la Pierre noire.",
+      "Rentrer se laver à l'hôtel alors qu'il y a de l'eau tout près."
+    ],
+    termes: [
+      { ar: "رُعَاف", translit: "ruʿâf", def: "Saignement de nez ; chapitre où sont réglés les cas de sang qui coule pendant la prière." },
+      { ar: "شَوْط", translit: "chawt", def: "Un tour complet de la Kaʿba, ou un trajet entre Ṣafā et Marwa." }
+    ],
+    quiz: [
+      { q: "Tu saignes du nez au quatrième tour. Que deviennent les tours déjà faits ?", choix: ["Ils sont perdus", "Je les garde, et je reprends après m'être lavé", "Un sur deux compte", "Ils comptent double"], bonne: 1, explication: "« رَجَعَ، وَبَنَى عَلَى طَوَافِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Doit-on d'abord finir le tour en cours ?", choix: ["Oui, toujours", "Oui, si l'on est loin", "Oui, en se cachant", "Non, on sort dès que cela coule"], bonne: 3, explication: "« يَخْرُجُ بِمُجَرَّدِ حُصُولِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : Rémi passe devant un point d'eau libre, mais préfère aller à son hôtel, à un quart d'heure de là. Peut-il ensuite reprendre au quatrième tour ?", choix: ["Non, il s'est trop éloigné", "Oui, sans problème", "Oui, s'il court", "Oui, s'il a pris un taxi"], bonne: 0, explication: "« وَأَنْ لَا يَبْعُدَ الْمَكَانُ جِدًّا » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "79" },
+    alertes: [
+      "Texte de ʿUlaysh (21614/769) : « يَبْنِي قَبْلَ تَنَقُّلِهِ » (« avant de se déplacer ») ; lire « تَنَفُّلِهِ », « avant de faire des prières en plus », d'après la suite (n° 2277). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 32 (Shamela 21604, page 582) ; témoins : al-Kharashī et al-ʿAdawī (91/670) ; al-Mawwāq (21611/1169) ; ʿUlaysh (21614/769) ; at-Tawḍīḥ (14442/1066)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-15",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 15,
+    titre: "Il découvre une impureté sur lui pendant les tours : reprendre, ou recommencer ?",
+    titre_ar: "أَوْ عَلِمَ بِنَجَسٍ",
+    objectif: "Savoir que faire si l'on découvre une impureté sur soi au milieu des tours.",
+    matn: "أَوْ عَلِمَ بِنَجَسٍ",
+    regle_pratique: "Tu découvres une impureté sur toi pendant tes tours : enlève-la ou lave-la. Ensuite, al-Dardīr demande de recommencer les sept tours. Khalīl et d'autres permettent de reprendre où l'on en était, si cela a été rapide.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'on a mis longtemps à l'enlever, on recommence. Si cela a été rapide, les auteurs sont partagés."
+    },
+    explication: "Voici un vrai désaccord, et il ne faut pas te le cacher. D'un côté, Khalīl : tu ne savais pas, tu l'enlèves, tu continues. Les tours sont plus souples que la prière, dit-il. De l'autre, Ashhab : comme dans la prière, tout est à refaire. Et chacun a ses défenseurs. Al-Dardīr choisit de recommencer ; al-ʿAdawī aussi. Al-Dasūqī répond que l'avis de Khalīl suit Mālik et Ibn al-Qāsim : comment le dire faible ? Que faire, alors ? Recommencer, c'est suivre al-Dardīr ; reprendre après un geste rapide, c'est suivre Khalīl et al-Ḥaṭṭāb.",
+    aqwal: [
+      { auteur: "Khalīl et Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "Il enlève l'impureté et reprend où il en était.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Il recommence ses tours.", statut: "non_precise" },
+      { auteur: "Aboū Isḥāq at-Toūnisī (par al-Ḥaṭṭāb)", avis: "D'après la règle d'Ibn al-Qāsim, il semble qu'il reprenne où il en était.", statut: "non_precise" },
+      { auteur: "al-Dardīr", avis: "Il ne reprend pas : il recommence.", statut: "rajih" }
+    ],
+    muatamad: "Non départagé : al-Dardīr écrit « وَالرَّاجِحُ أَنَّهُ لَا يَبْنِي بَلْ يَبْطُلُ وَيَبْتَدِئُ », le plus fort est qu'il recommence, et al-ʿAdawī dit de même. Al-Dasūqī, avec al-Bannānī, défend l'avis de Khalīl, conforme pour eux à Mālik et à Ibn al-Qāsim.",
+    tarjih_hattab: "Al-Ḥaṭṭāb trouve solide ce que dit Khalīl : on enlève l'impureté et on reprend, si cela n'a pas duré longtemps.",
+    tanbihat: [
+      "Celui qui a tourné en sachant qu'il portait une impureté refait ses tours : pour al-Ḥaṭṭāb, c'est ce qui ressort de l'école."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb, comme Khalīl : reprendre où l'on en était. Al-Dardīr : recommencer. Al-Dasūqī conteste al-Dardīr sur ce point."
+    ],
+    exemple: "Ghislaine a porté sa petite-fille pendant deux tours. En la reposant, elle sent quelque chose d'humide sur sa manche. Elle ferme les yeux. « Ma chérie... » « J'avais dit pipi, mamie. » « Tu l'avais dit quand ? » « Au premier tour. » Ghislaine lave sa manche, change la petite, revient. Elle en était au troisième. Elle pourrait discuter longtemps avec elle-même. Elle regarde la fillette, toute propre, toute fière. « On refait depuis le début ? » « Tu me portes ? » « Non, dit Ghislaine. Cette fois, tu marches. »",
+    erreurs_frequentes: [
+      "Garder l'impureté sur soi jusqu'à la fin, puisque « c'est presque fini ».",
+      "Affirmer que tous les savants disent la même chose sur ce point."
+    ],
+    termes: [
+      { ar: "شَوْط", translit: "chawt", def: "Un tour complet de la Kaʿba, ou un trajet entre Ṣafā et Marwa." }
+    ],
+    quiz: [
+      { q: "Tu découvres une impureté sur toi au milieu de tes tours. Quelle est la première chose à faire ?", choix: ["Finir vite", "Sacrifier une bête", "L'enlever ou la laver", "Prier deux rakʿas"], bonne: 2, explication: "« فَطَرَحَهَا، أَوْ غَسَلَهَا » (al-Dardīr)." },
+      { q: "Que retient al-Dardīr pour la suite ?", choix: ["Reprendre où l'on en était", "Ne rien faire", "Compléter le lendemain", "Recommencer les tours"], bonne: 3, explication: "« وَالرَّاجِحُ أَنَّهُ لَا يَبْنِي بَلْ يَبْطُلُ وَيَبْتَدِئُ » (al-Dardīr)." },
+      { q: "Mise en situation : une amie de Ghislaine a mis une heure à se changer, puis a repris au troisième tour. Que disent les textes ?", choix: ["C'est bon pour Khalīl", "C'était trop long : elle devait recommencer", "C'est bon si elle a fait une aumône", "Il lui manque un seul tour"], bonne: 1, explication: "« وَيَبْنِي عَلَى مَا تَقَدَّمَ مِنْ طَوَافِهِ إنْ لَمْ يَطُلْ، وَإِلَّا بَطَلَ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "79" },
+    alertes: [
+      "Le muʿtamad n'est pas départagé : la règle pratique donne donc les deux avis.",
+      "Texte de Mawāhib (569/1188) : « وَلَا يَجُوزُ لَهُ الْبِنَاءُ عَلَى رِوَايَةِ ابْنِ حَبِيبٍ » (« il ne peut pas reprendre, selon le récit d'Ibn Ḥabīb ») ; des mots manquent : c'est dans la prière que l'on ne peut pas reprendre ; dans les tours, le récit d'Ibn Ḥabīb le permet (569/1178) (n° 2278). Le sens s'inverse.",
+      "Texte de Mawāhib (569/1188) : « إنَّ ذِكْرَهَا فِيهِ لَا أَعْرِفُهُ » ; il manque « بَنَى » : Ibn ʿArafa ne connaît pas l'avis « s'il s'en souvient pendant ses tours, il reprend » (al-Mawwāq, 21611/1163) (n° 2279).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 32–33 (Shamela 21604, pages 582–583) ; témoins : al-Kharashī et al-ʿAdawī (91/670) ; al-Mawwāq (21611/1163, 1170) ; ʿUlaysh (21614/769) ; at-Tawḍīḥ (14442/1066)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-374 */
+  /* FIN-UNITE-375 */
 ]);
