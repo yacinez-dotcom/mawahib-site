@@ -22,7 +22,7 @@ Lemmes du « ص » dans ces pages : 84.
 **Sans « ص » :** 15-08, 15-14, 15-15, 15-23, 15-24, 15-27, 15-29, 15-31, 15-32, 16-05, 16-08, 16-10, 16-23, 16-25, 16-26, 17-01, 17-02, 17-08, 17-12, 17-15, 17-25, 18-07, 18-08, 18-11 à -15, 18-18, 18-20, 18-23 à -27. Leurs fiches s'appuieront sur al-Dardīr et al-Dasūqī, en le disant.
 
 ## Contrôle des titres arabes
-Les 110 `titre_ar` ont été cherchés par outil dans six textes, sans voyelles ni espaces. **109 se trouvent entiers dans au moins deux textes** ; 17-08 n'est entier que chez ʿUlaysh et dans le Mukhtaṣar seul (les autres varient d'une lettre : n° 2469).
+Les 110 `titre_ar` ont été cherchés par outil dans six textes, sans voyelles ni espaces. **Chacun se trouve entier dans au moins deux textes** ; 17-08 seulement chez ʿUlaysh et dans le Mukhtaṣar seul (les autres varient d'un mot : n° 2469).
 **Voyelles :** 106 titres se retrouvent à l'identique dans au moins un texte vocalisé. Les quatre autres (16-10, 16-11, 17-11, 17-24) ont été contrôlés par morceaux ; al-Dardīr discute lui-même les voyelles de « صلعا » (16-10).
 **Titres français :** ils suivent le matn commenté d'al-Dardīr, lu en entier pour ces quatre parties. Le commentaire d'al-Ḥaṭṭāb et la glose d'al-Dasūqī seront lus fiche par fiche.
 **Absents du matn imprimé d'al-Kharashī :** 16-14, 16-15, 16-20, 16-21, 16-24, 17-02, 18-03, 18-27 (à revoir dans son commentaire).
