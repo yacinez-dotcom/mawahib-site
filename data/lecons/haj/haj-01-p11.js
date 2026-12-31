@@ -947,7 +947,7 @@ App.data.ajouterFiches([
       nature: "shart",
       effet_si_omis: "Avant midi : à refaire. Après le coucher : on jette quand même, avec une bête."
     },
-    explication: "Le jour de la fête, on pouvait y aller dès le matin. C'est fini. Maintenant, on attend. Le soleil monte, la chaleur aussi, tes cailloux sont prêts depuis l'aube, et tu attends qu'il bascule. ʿOumar, raconte-t-on, sortait alors de sa tente en disant « Allâhou akbar » ; les gens le reprenaient, de proche en proche, et l'on savait que c'était l'heure. Trop tôt, ton caillou n'est rien qu'un caillou. Trop tard, il coûte une bête. Entre les deux, tu as tout un après-midi. Vise le début si tu peux ; et si la foule te fait peur, laisse passer la première vague.",
+    explication: "Le jour de la fête, on pouvait y aller dès le matin. C'est fini. Maintenant, on attend. Le soleil monte, la chaleur aussi, tes cailloux sont prêts depuis l'aube, et tu attends qu'il bascule. ʿOumar, raconte-t-on, sortait alors en disant « Allâhou akbar » ; les gens le reprenaient, de proche en proche, et l'on savait que c'était l'heure. Trop tôt, ton caillou n'est rien qu'un caillou. Trop tard, il coûte une bête. Entre les deux, tu as tout un après-midi. Vise le début si tu peux ; et si la foule te fait peur, laisse passer la première vague.",
     aqwal: [
       { auteur: "al-Ḥaṭṭāb", avis: "C'est l'heure normale ; le meilleur de ce temps va de midi au moment où le soleil jaunit.", statut: "non_precise" },
       { auteur: "al-Kharashī", avis: "Jeter avant midi, un de ces trois jours, ne suffit pas.", statut: "non_precise" },
@@ -994,7 +994,7 @@ App.data.ajouterFiches([
       nature: "shart",
       effet_si_omis: "Ce qui n'est pas une pierre, ou qui est trop petit, ne compte pas."
     },
-    explication: "Les enfants arabes avaient un jeu : une petite pierre pincée entre deux doigts, une pichenette, et hop. Ces pierres-là, tout le monde en connaissait la taille. C'est la mesure que l'on a gardée pour Minā. Une fève, dit l'un. Un noyau de datte, dit l'autre. Entre la pistache et la noisette, dit un troisième, et l'on se croirait au marché. Marbre, silex, granit, peu importe : pourvu que ce soit de la pierre. Et le gros caillou de l'homme en colère, qui veut assommer Satan ? Satan n'aura rien, mais le voisin, si. Mālik, prudent, les aimait juste un peu plus gros que ceux du jeu.",
+    explication: "Les enfants arabes avaient un jeu : une petite pierre pincée entre deux doigts, une pichenette, et hop. Ces pierres-là, tout le monde en connaissait la taille. C'est la mesure que l'on a gardée pour Minā. Une fève, dit l'un. Un noyau de datte, dit l'autre. Entre la pistache et la noisette, dit un troisième, et l'on se croirait au marché. Marbre ou silex, peu importe : pourvu que ce soit de la pierre. Et le gros caillou de l'homme en colère, qui veut assommer Satan ? Satan n'aura rien, mais le voisin, si. Mālik, prudent, les aimait juste un peu plus gros que ceux du jeu.",
     aqwal: [
       { auteur: "Mālik (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "Il aime que les cailloux soient un peu plus gros que ceux que l'on lance entre deux doigts.", statut: "non_precise" },
       { auteur: "Ibn Shās (par al-Ḥaṭṭāb)", avis: "Il faut que ce soit de la pierre ; rien d'autre ne suffit.", statut: "non_precise" },
