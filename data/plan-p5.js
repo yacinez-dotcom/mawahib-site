@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 5 — v1.1 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
+/* Données — Plan du cours, suite 5 — v1.2 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
    Complète le plan par App.data.completerPlan. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p4.js (v1.1, le livre du jeûne) est figé.
    v1.0 : le livre du pèlerinage (préfixe haj). Bāb haj-01 (« بَابٌ فُرِضَ الْحَجُّ … »), trois premières parties, 81 segments :
@@ -7,7 +7,8 @@
           ʿUlaysh (21614/708–815) et le Mukhtaṣar seul (11355/95–96) (unité 349, n° 1962 à 1996).
           Les parties sont un découpage par thème, comme pour zak-01-01 à -06 et saw-01. La suite du bāb est à détailler, à partir
           de « وَرُكْنُهُمَا الْإِحْرَامُ » (t. 3, p. 7).
-   v1.1 : unité 356 — titre de haj-01-03-04 corrigé (il parlait d'un lieu « de départ » ; il s'agit du lieu où l'on entre en état de pèlerinage). */
+   v1.1 : unité 356 — titre de haj-01-03-04 corrigé (il parlait d'un lieu « de départ » ; il s'agit du lieu où l'on entre en état de pèlerinage).
+   v1.2 : titre de haj-01-03-24 précisé (unité 359) : l'année fixée est une condition dans les deux cas (al-Dardīr). */
 App.data.completerPlan({
   kutub: [
     {
@@ -102,7 +103,7 @@ App.data.completerPlan({
                 { id: "haj-01-03-21", titre: "On lui avait demandé le pèlerinage seul, et il y a joint une ʿoumra : cela compte, sauf si le défunt l'avait exigé", titre_ar: "أَوْ خَالَفَ إفْرَادًا لِغَيْرِهِ إنْ لَمْ يَشْتَرِطْهُ الْمَيِّتُ" }, /* t. 2, p. 556 (n° 1982) */
                 { id: "haj-01-03-22", titre: "Les autres changements de ce genre ne sont pas acceptés", titre_ar: "وَإِلَّا فَلَا كَتَمَتُّعٍ بِقِرَانٍ أَوْ عَكْسِهِ أَوْ هُمَا بِإِفْرَادٍ" }, /* t. 2, p. 556 ; deux « ص » */
                 { id: "haj-01-03-23", titre: "Ni de changer le lieu d'entrée que l'on avait fixé", titre_ar: "أَوْ مِيقَاتًا شُرِطَ" }, /* t. 2, p. 557 (n° 1983) */
-                { id: "haj-01-03-24", titre: "Le contrat est alors annulé, si l'année était fixée, ou si le pèlerinage est manqué", titre_ar: "وَفُسِخَتْ إنْ عُيِّنَ الْعَامُ أَوْ عُدِمَ" }, /* t. 2, p. 557 (n° 1984) */
+                { id: "haj-01-03-24", titre: "Si l'année était fixée, ce changement annule le contrat ; un pèlerinage manqué aussi", titre_ar: "وَفُسِخَتْ إنْ عُيِّنَ الْعَامُ أَوْ عُدِمَ" }, /* t. 2, p. 557 (n° 1984) */
                 { id: "haj-01-03-25", titre: "Annulé aussi, sans année fixée, s'il a réuni les deux en une fois, ou s'il a gardé le pèlerinage pour lui", titre_ar: "كَغَيْرِهِ وَقَرَنَ أَوْ صَرَفَهُ لِنَفْسِهِ" }, /* t. 2, p. 558 (n° 1984) */
                 { id: "haj-01-03-25b", titre: "Mais s'il a fait la ʿoumra d'abord, puis le pèlerinage, il recommence l'année suivante", titre_ar: "وَأَعَادَ إنْ تَمَتَّعَ" }, /* même « ص » que 25 */
                 { id: "haj-01-03-26", titre: "L'envoyé a fait d'abord une ʿoumra pour lui-même : le contrat tient-il ? Deux lectures", titre_ar: "وَهَلْ تَنْفَسِخُ إنْ اعْتَمَرَ عَنْ نَفْسِهِ فِي الْمُعَيَّنِ أَوْ إلَّا أَنْ يَرْجِعَ لِلْمِيقَاتِ فَيُحْرِمَ عَنْ الْمَيِّتِ فَيُجْزِيَهُ تَأْوِيلَانِ" }, /* t. 2, p. 559 (n° 1985) */
