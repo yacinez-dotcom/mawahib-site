@@ -1,13 +1,16 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 8 — v1.1
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 8 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
-   Ce fichier : suite de haj-01-p7.js — haj-01-08 (entrer en état de pèlerinage avec soin, et dire « Me voici »).
+   Ce fichier : suite de haj-01-p7.js — haj-01-08 (entrer en état de pèlerinage avec soin, et dire « Me voici »), puis début de haj-01-09.
    v1.0 : unité 381 — haj-01-08-01 à -07 (Mawāhib, t. 3, p. 101–105 ; al-Dardīr / al-Dasūqī, t. 2, p. 38–39)
           (2026-12-31) ; n° 2351 à 2357 ; témoins : al-Kharashī et al-ʿAdawī (91/676–678), al-Mawwāq (21611/1188–1194),
           ʿUlaysh (21614/780–784), at-Tawḍīḥ (14442/1049–1053).
    v1.1 : unité 382 — haj-01-08-08 à -15 (Mawāhib, t. 3, p. 105–107 ; al-Dardīr / al-Dasūqī, t. 2, p. 39–40)
           (2026-12-31) ; n° 2358 à 2360 ; témoins : al-Kharashī et al-ʿAdawī (91/678–679), al-Mawwāq (21611/1194–1196),
-          ʿUlaysh (21614/784–787), at-Tawḍīḥ (14442/1053–1056). */
+          ʿUlaysh (21614/784–787), at-Tawḍīḥ (14442/1053–1056).
+   v1.2 : unité 383 — haj-01-08-16 à -18, la synthèse haj-01-08-syn, et haj-01-09-01 à -05 (Mawāhib, t. 3, p. 107–109 ;
+          al-Dardīr / al-Dasūqī, t. 2, p. 40–41) (2026-12-31) ; n° 2361 à 2363 ; témoins : al-Kharashī et al-ʿAdawī (91/679–680),
+          al-Mawwāq (21611/1196–1199), ʿUlaysh (21614/787–789), at-Tawḍīḥ (14442/1056, 1078–1079). Fin de la partie haj-01-08. */
 App.data.ajouterFiches([
   /* Unité 381 — haj-01-08-01 à -07 : bains, tenue, bête, prière avant l'entrée en pèlerinage */
   {
@@ -786,6 +789,404 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 40 (Shamela 21604, page 590) ; témoins : al-Kharashī et al-ʿAdawī (91/678–679) ; al-Mawwāq (21611/1195–1196) ; ʿUlaysh (21614/787) ; at-Tawḍīḥ (14442/1054–1056)."
     ],
     verification: "verifie"
+  },
+  /* Unité 383 — haj-01-08-16 à -18 et synthèse ; haj-01-09-01 à -05 : marcher, et la Pierre noire */
+  {
+    id: "haj-01-08-16",
+    kitab: "haj", bab: "01", fasl: "08", ordre: 16,
+    titre: "Celui qui commence à La Mecque la dit d'abord dans la mosquée",
+    titre_ar: "وَمُحْرِمُ مَكَّةَ يُلَبِّي بِالْمَسْجِدِ",
+    objectif: "Savoir où dire « Me voici » quand on commence son pèlerinage à La Mecque.",
+    matn: "وَمُحْرِمُ مَكَّةَ يُلَبِّي بِالْمَسْجِدِ",
+    regle_pratique: "Tu es à La Mecque, et tu y entres en état de pèlerinage ? Commence à dire la parole du pèlerin dans la grande mosquée. Tu t'arrêtes au même moment que les autres : à la mosquée de ʿArafa, midi passé.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Le lieu n'oblige à rien. C'est ne pas dire la parole au début, longtemps, qui oblige à offrir une bête (fiche 13)."
+    },
+    explication: "Celui qui vient de loin a commencé à répondre sur la route, des jours durant. Et celui qui habite déjà la ville, ou qui y loge depuis sa ʿoumra ? Il n'a pas de route. Alors sa route commence dans la mosquée, devant la Kaʿba, et c'est là que sa première réponse s'élève. Puis il sort, avec tous les autres, vers Minā, vers ʿArafa. Le début change, la fin est la même. Al-Dardīr rappelle au passage que cela ne vaut que pour le pèlerinage seul : pour une ʿoumra, ou pour les deux réunis, il faut d'abord sortir du territoire sacré.",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib (par al-Mawwāq)", avis: "Celui qui commence à La Mecque dit la parole dans la mosquée.", statut: "non_precise" },
+      { auteur: "al-Dardīr", avis: "Il commence dans la mosquée, et s'arrête à la mosquée de ʿArafa, comme les autres.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَيْ ابْتِدَاءُ تَلْبِيَتِهِ الْمَسْجِدُ وَانْتِهَاؤُهَا إلَى مُصَلَّى عَرَفَةَ كَغَيْرِهِ », il commence dans la mosquée et finit à la mosquée de ʿArafa, comme les autres (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Hector habite à dix minutes de la Kaʿba depuis quatre ans. Il y vient comme d'autres vont au parc, le soir, avec son thermos. Mais ce matin, il porte deux tissus blancs, et le gardien, qui le connaît bien, ouvre de grands yeux. « Toi aussi, tu pars ? » « Moi aussi. » « Et tu pars d'où ? » Hector regarde autour de lui. La Kaʿba, les colonnes, la lumière. Il n'a pas de valise, pas de billet, pas de frontière à passer. « D'ici », dit-il. Et la phrase qu'il a entendue mille fois dans la bouche des autres sort enfin de la sienne.",
+    erreurs_frequentes: [
+      "Croire que l'habitant de La Mecque n'a pas à dire cette parole.",
+      "Entrer en état de ʿoumra dans la mosquée, sans sortir du territoire sacré."
+    ],
+    termes: [
+      { ar: "تَلْبِيَة", translit: "talbiya", def: "Formule « labbayka Llâhoumma labbayk » que le pèlerin répète ; même règle que l'adhān pour le salut." },
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
+      { ar: "الْحَرَمُ", translit: "al-haram", def: "Le territoire sacré : La Mecque et la terre qui l'entoure, jusqu'à des limites fixées ; on n'y chasse pas." }
+    ],
+    quiz: [
+      { q: "Où l'habitant de La Mecque commence-t-il à dire la parole, pour son pèlerinage ?", choix: ["Dans la grande mosquée", "À Médine", "Chez lui, la nuit", "À ʿArafa seulement"], bonne: 0, explication: "« وَمُحْرِمُ مَكَّةَ يُلَبِّي بِالْمَسْجِدِ » (Khalīl)." },
+      { q: "Et quand s'arrête-t-il ?", choix: ["En sortant de la mosquée", "À Minā", "Comme les autres, à la mosquée de ʿArafa, midi passé", "Jamais"], bonne: 2, explication: "« وَانْتِهَاؤُهَا إلَى مُصَلَّى عَرَفَةَ كَغَيْرِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : Hector veut faire une ʿoumra, cette fois. Peut-il y entrer depuis la mosquée, comme pour son pèlerinage ?", choix: ["Oui", "Oui, la nuit", "Oui, avec une bête", "Non : il sort d'abord du territoire sacré"], bonne: 3, explication: "Entrer en pèlerinage à La Mecque, c'est pour le pèlerinage seul (al-Dardīr) ; pour la ʿoumra, on part de l'extérieur du territoire sacré (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "107" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et les autres commentateurs. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 40 (Shamela 21604, page 590) ; témoins : al-Kharashī (91/679) ; al-Mawwāq (21611/1196) ; ʿUlaysh (21614/787) ; at-Tawḍīḥ (14442/1056)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-08-17",
+    kitab: "haj", bab: "01", fasl: "08", ordre: 17,
+    titre: "Pour une ʿoumra commencée loin, on s'arrête au territoire sacré",
+    titre_ar: "وَمُعْتَمِرُ الْمِيقَاتِ وَفَائِتُ الْحَجِّ لِلْحَرَمِ",
+    objectif: "Savoir quand s'arrêter de dire « Me voici » pour une ʿoumra commencée loin.",
+    matn: "وَمُعْتَمِرُ الْمِيقَاتِ وَفَائِتُ الْحَجِّ لِلْحَرَمِ",
+    regle_pratique: "Tu viens pour une ʿoumra, et tu y es entré au lieu prévu, loin de La Mecque ? Arrête de dire la parole en entrant dans le territoire sacré. C'est pareil pour celui qui a manqué son pèlerinage et en sort par une ʿoumra.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "Deux voyageurs, une même règle. Le premier vient de loin pour une ʿoumra : il a répondu tout le long du chemin, alors, dès la limite du territoire sacré, il se tait. Il a assez dit « j'arrive » ; il est arrivé. Le second a une histoire plus triste. Il venait pour le grand pèlerinage ; une maladie ou un ennemi l'a retenu, et ʿArafa est passé sans lui. Que fait-il de ses deux tissus blancs ? Il les garde, et il finit par une ʿoumra. Son voyage a changé de nom, sa règle aussi. Il se tait à la limite, comme les autres, et il entre. Rien n'est perdu pour celui qui continue.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "Il s'arrête en entrant dans le territoire sacré, et ne reprend plus ; de même celui qui a manqué son pèlerinage.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (par al-Kharashī)", avis: "Il s'arrête en voyant les maisons. Khalīl note que tous les autres disent le contraire (at-Tawḍīḥ).", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لَا إلَى رُؤْيَةِ الْبُيُوتِ », tous deux la disent jusqu'au territoire sacré, et non jusqu'à la vue des maisons (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour la ʿoumra, on ne reprend pas la parole après les trajets (al-Moudawwana, par al-Mawwāq)."
+    ],
+    divergences: [
+      "Al-Dasūqī explique ici « le territoire sacré » par la grande mosquée. Al-Moudawwana et ʿUlaysh parlent bien du territoire : celui dont les limites sont bornées."
+    ],
+    exemple: "L'hôpital a gardé Ingrid huit jours. Par la fenêtre, elle a vu les cars partir pour ʿArafa, puis les cars revenir. « C'est fini, alors ? » a-t-elle demandé. Son fils Jonas lui a pris la main. « Le pèlerinage, oui. Pas toi. » Aujourd'hui, il conduit doucement, à cause de sa cicatrice. Elle murmure la phrase, la joue contre la vitre. Un grand panneau approche. « C'est la limite, maman. » Elle s'arrête au milieu d'un mot. Le silence remplit la voiture. « Je croyais que j'avais raté la porte », dit-elle après un moment. Jonas met le clignotant. « Il y en avait une autre. »",
+    erreurs_frequentes: [
+      "Suivre, pour une ʿoumra, les mêmes moments que pour le grand pèlerinage.",
+      "Celui qui a manqué ʿArafa : enlever ses deux tissus et rentrer chez lui, sans faire de ʿoumra."
+    ],
+    termes: [
+      { ar: "تَلْبِيَة", translit: "talbiya", def: "Formule « labbayka Llâhoumma labbayk » que le pèlerin répète ; même règle que l'adhān pour le salut." },
+      { ar: "عُمْرَة", translit: "ʿoumra", def: "Visite de la Kaʿba : les sept tours et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage, sans se tenir à ʿArafa." },
+      { ar: "الْحَرَمُ", translit: "al-haram", def: "Le territoire sacré : La Mecque et la terre qui l'entoure, jusqu'à des limites fixées ; on n'y chasse pas." },
+      { ar: "فَوَاتُ الْحَجِّ", translit: "fawâtou l-hajj", def: "Pèlerinage manqué : on n'était pas à ʿArafa au moment fixé." }
+    ],
+    quiz: [
+      { q: "Pour une ʿoumra commencée loin, quand se tait-on ?", choix: ["À la fin des trajets", "En entrant dans le territoire sacré", "Une fois chez soi", "À ʿArafa"], bonne: 1, explication: "« قَطَعَ التَّلْبِيَةَ إذَا دَخَلَ أَوَّلَ الْحَرَمِ » (al-Moudawwana, par al-Mawwāq)." },
+      { q: "Pourquoi celui qui a manqué son pèlerinage suit-il la même règle ?", choix: ["Parce que son voyage est devenu une ʿoumra", "Parce qu'il est puni", "Parce qu'il est fatigué", "Parce qu'il a payé"], bonne: 0, explication: "« لِأَنَّ عَمَلَهُمْ صَارَ كَالْعُمْرَةِ » (al-Moudawwana, par al-Mawwāq)." },
+      { q: "Mise en situation : après ses trajets, un voisin d'Ingrid, venu pour une ʿoumra, recommence à dire « Me voici ». Que lui dis-tu ?", choix: ["« Continue jusqu'à ʿArafa »", "« Plus fort »", "« Pour la ʿoumra, on ne la reprend pas »", "« Tu dois une bête »"], bonne: 2, explication: "« ثُمَّ لَا يُعَاوِدُهَا » (al-Moudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "107" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et les autres commentateurs. La page indiquée est celle où ces mots prendraient place.",
+      "La fin du mot « وَفَائِتُ الْحَجِّ » est écrite de plusieurs façons selon les livres. Même sens (n° 2321).",
+      "Texte d'at-Tawḍīḥ (14442/1056) : « إذا دخل المحرم » (« quand entre le pèlerin », ou « le mois de mouḥarram »), deux fois ; lire « الْحَرَمَ », « quand il entre dans le territoire sacré » (21611/1196) (n° 2361). Le sens change.",
+      "Texte de ʿUlaysh (21614/787) : « الْمُحَدَّدِ بِالْإِعْلَامِ » (« délimité par l'annonce ») ; lire « بِالْأَعْلَامِ », « délimité par les bornes », d'après le contexte (n° 2362). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 40 (Shamela 21604, page 590) ; témoins : al-Kharashī et al-ʿAdawī (91/679) ; al-Mawwāq (21611/1196) ; ʿUlaysh (21614/787–788) ; at-Tawḍīḥ (14442/1056)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-08-18",
+    kitab: "haj", bab: "01", fasl: "08", ordre: 18,
+    titre: "Pour une ʿoumra commencée tout près, aux premières maisons",
+    titre_ar: "وَمِنْ الْجِعْرَانَةِ وَالتَّنْعِيمِ لِلْبُيُوتِ",
+    objectif: "Savoir quand s'arrêter de dire « Me voici » pour une ʿoumra commencée tout près.",
+    matn: "وَمِنْ الْجِعْرَانَةِ وَالتَّنْعِيمِ لِلْبُيُوتِ",
+    regle_pratique: "Tu habites ou tu loges à La Mecque, et tu es allé commencer une ʿoumra tout près, à at-Tanʿīm ou à al-Jiʿrāna ? Dis la parole jusqu'aux premières maisons de La Mecque. Continuer jusqu'à la mosquée est permis aussi.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "Pourquoi une autre limite que dans la fiche d'avant ? Une question de distance. At-Tanʿīm est juste au bord du territoire sacré. Si l'on appliquait la règle des grands voyageurs, tu dirais « me voici »… et deux pas plus loin tu devrais te taire ! Alors on t'accorde un peu de route : jusqu'aux maisons de la ville. La règle n'est pas rigide, elle te laisse le temps de répondre. Al-Moudawwana le montre bien : les maisons, ou la mosquée, tout cela est large, dit-elle. Khalīl n'a gardé que les maisons, et ʿUlaysh se demande gentiment s'il ne manquait pas deux mots à son exemplaire.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "Jusqu'aux maisons de La Mecque ou jusqu'à la mosquée : les deux conviennent.", statut: "non_precise" },
+      { auteur: "Ibn al-Jallāb (at-Tawḍīḥ)", avis: "Depuis al-Jiʿrāna, jusqu'aux maisons ; depuis at-Tanʿīm, jusqu'à la vue de la Kaʿba.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَيْ إلَى دُخُولِ بُيُوتِ مَكَّةَ لِقُرْبِ الْمَسَافَةِ », jusqu'à l'entrée parmi les maisons de La Mecque, parce que la distance est courte (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Le trajet dure un quart d'heure, et Maëlle voudrait qu'il dure la journée. Ils ont prié deux rakʿas à at-Tanʿīm, son mari et elle, puis ils sont remontés dans le taxi, un peu gauches, tout propres. « Labbayka Llāhoumma labbayk. » Le chauffeur baisse la radio. Il ne dit rien, il a l'habitude. Mais au bout d'une minute, dans le rétroviseur, Maëlle voit ses lèvres bouger. Les premiers immeubles arrivent déjà. « On s'arrête là », souffle Narcisse. « Déjà ? » Elle finit sa phrase, en traînant un peu sur le dernier mot. Le chauffeur, lui, laisse la radio éteinte.",
+    erreurs_frequentes: [
+      "Se taire aussitôt parti d'at-Tanʿīm, parce qu'on est déjà dans le territoire sacré.",
+      "Continuer pendant les tours."
+    ],
+    termes: [
+      { ar: "التَّنْعِيمُ", translit: "at-tanʿîm", def: "At-Tanʿîm : lieu proche de La Mecque, hors du territoire sacré, d'où ʿÂ'icha a fait une ʿoumra." },
+      { ar: "الْجِعْرَانَةُ", translit: "al-jiʿrâna", def: "Al-Jiʿrâna : lieu situé entre La Mecque et Ṭâ'if, hors du territoire sacré, d'où le Prophète a fait une ʿoumra." },
+      { ar: "عُمْرَة", translit: "ʿoumra", def: "Visite de la Kaʿba : les sept tours et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage, sans se tenir à ʿArafa." },
+      { ar: "تَلْبِيَة", translit: "talbiya", def: "Formule « labbayka Llâhoumma labbayk » que le pèlerin répète ; même règle que l'adhān pour le salut." }
+    ],
+    quiz: [
+      { q: "Jusqu'où dit-on la parole depuis at-Tanʿīm, d'après Khalīl ?", choix: ["Jusqu'à ʿArafa", "Jusqu'à Minā", "Jusqu'à la fin des trajets", "Jusqu'aux maisons de La Mecque"], bonne: 3, explication: "« وَمِنْ الْجِعْرَانَةِ وَالتَّنْعِيمِ لِلْبُيُوتِ » (Khalīl)." },
+      { q: "Pourquoi plus loin que pour celui qui vient de l'étranger ?", choix: ["Parce que c'est plus beau", "Parce que la distance est courte", "Parce qu'il fait nuit", "Parce que le taxi va vite"], bonne: 1, explication: "« لِقُرْبِ الْمَسَافَةِ » (al-Dardīr)." },
+      { q: "Mise en situation : Narcisse n'a pas vu passer les premiers immeubles, et il a continué jusqu'à la porte de la mosquée. A-t-il mal fait ?", choix: ["Non : al-Moudawwana permet les deux", "Oui, il doit une bête", "Oui, il recommence", "Oui, il jeûne trois jours"], bonne: 0, explication: "« يَقْطَعُ إذَا دَخَلَ بُيُوتَ مَكَّةَ أَوْ الْمَسْجِدَ الْحَرَامَ » (al-Moudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "107" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et les autres commentateurs. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 40 (Shamela 21604, page 590) ; témoins : al-Kharashī et al-ʿAdawī (91/679) ; al-Mawwāq (21611/1196–1197) ; ʿUlaysh (21614/788) ; at-Tawḍīḥ (14442/1056)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-08-syn",
+    type: "synthese",
+    kitab: "haj", bab: "01", fasl: "08",
+    titre: "Entrer en état de pèlerinage avec soin, et dire « Me voici »",
+    quiz: [
+      { q: "Que fait-on juste avant d'entrer en état de pèlerinage ?", choix: ["Un long repas", "Un voyage de nuit", "On se lave tout le corps, et l'on prie au moins deux rakʿas", "On offre une bête, toujours"], bonne: 2, explication: "« وَالسُّنَّةُ غُسْلٌ مُتَّصِلٌ » puis « ثُمَّ رَكْعَتَانِ » (Khalīl). Fiches 01 et 06." },
+      { q: "Mise en situation : un ami d'Hector garde son pantalon sous ses deux tissus. Que lui dis-tu ?", choix: ["« C'est mieux ainsi »", "« Enlève aussi tes sandales »", "« Ajoute une veste »", "« Retire-le : quitter les vêtements cousus est obligatoire pour l'homme »"], bonne: 3, explication: "« لِأَنَّ التَّجَرُّدَ وَاجِبٌ » (al-Ḥaṭṭāb). Fiche 04." },
+      { q: "Dire « Me voici » au début, c'est :", choix: ["Permis", "Obligatoire, et la dire aussitôt est une sunna", "Déconseillé", "Réservé aux hommes"], bonne: 1, explication: "« أَنَّ التَّلْبِيَةَ فِي ذَاتِهَا وَاجِبَةٌ » (al-Dasūqī). Fiche 09." },
+      { q: "Tu ne l'as dite qu'après de longues heures. Que dois-tu ?", choix: ["Une bête", "Rien", "Recommencer", "Dix jours de jeûne"], bonne: 0, explication: "« وَإِنْ تُرِكَتْ أَوَّلَهُ فَدَمٌ إنْ طَالَ » (Khalīl). Fiche 13." },
+      { q: "Pendant les tours et les trajets, que fait-on de cette parole ?", choix: ["On la crie", "On la dit à voix basse", "On la dit une fois par tour", "On ne la dit pas"], bonne: 3, explication: "« فَلَا يُلَبِّي إذَا شَرَعَ فِي الطَّوَافِ بِلَا خِلَافٍ حَتَّى يُكْمِلَ سَعْيَهُ » (al-Ḥaṭṭāb). Fiche 12." },
+      { q: "Pour le pèlerinage, quand s'arrête-t-on pour de bon ?", choix: ["À Minā", "À la mosquée de ʿArafa, midi passé", "Au premier jour", "En rentrant chez soi"], bonne: 1, explication: "« لِرَوَاحِ مُصَلَّى عَرَفَةَ » (Khalīl), après midi (al-Dardīr). Fiche 15." },
+      { q: "Mise en situation : Ingrid vient de loin pour une ʿoumra. Où se tait-elle ?", choix: ["À la fin des trajets", "À ʿArafa", "En entrant dans le territoire sacré", "À l'hôtel"], bonne: 2, explication: "« وَمُعْتَمِرُ الْمِيقَاتِ وَفَائِتُ الْحَجِّ لِلْحَرَمِ » (Khalīl). Fiche 17." },
+      { q: "Avec quelle voix la femme dit-elle « Me voici » ?", choix: ["Juste assez fort pour s'entendre", "Le plus fort possible", "Elle ne la dit pas", "En chantant"], bonne: 0, explication: "La femme n'élève pas la voix (Ibn ʿAbd al-Barr, dans at-Tawḍīḥ). Fiche 14." }
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-01",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 1,
+    titre: "Faire ses tours à pied",
+    titre_ar: "وَلِلطَّوَافِ الْمَشْيُ",
+    objectif: "Savoir qu'il faut faire ses tours à pied si on le peut.",
+    matn: "وَلِلطَّوَافِ الْمَشْيُ",
+    regle_pratique: "Si tu peux marcher, fais tes tours obligatoires à pied : c'est obligatoire. Les trajets entre Ṣafā et Marwa aussi. Pour des tours en plus, que rien ne t'oblige à faire, marcher est une sunna.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui pouvait marcher et s'est fait porter doit refaire ses tours, ou offrir une bête (fiche suivante)."
+    },
+    explication: "Sanad donne une raison qui va droit au but : tourner est une prière du corps. C'est ton corps qui doit la faire. Quand quelqu'un te porte, ce sont ses pieds à lui qui tournent ; toi, tu es le passager. Il va jusqu'à trouver qu'être porté par un homme est plus gênant qu'être sur une bête, car la bête, au moins, c'est toi qui la mènes ! Khalīl range la marche parmi les sunnas. Al-Ḥaṭṭāb n'est pas de cet avis : une sunna que l'on répare par une bête, cela s'appelle une obligation. Al-Dardīr le dit aussi. Marche donc, même lentement, même en t'arrêtant pour souffler.",
+    aqwal: [
+      { auteur: "Ibn Rāchid (par al-Ḥaṭṭāb)", avis: "Marcher fait partie des obligations que l'on répare par une bête.", statut: "mashhur" },
+      { auteur: "Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "Marcher est une sunna.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "On ne porte quelqu'un pour ses tours que s'il a une excuse.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "On ne fait pas non plus ses trajets sur une monture sans excuse.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, contre la lettre de Khalīl : « إذْ هُوَ وَاجِبٌ يَنْجَبِرُ بِالدَّمِ », marcher est obligatoire, et se répare par une bête (al-Dardīr). Al-Dasūqī : pour des tours qui ne sont pas obligatoires, c'est une sunna.",
+    tarjih_hattab: "Al-Ḥaṭṭāb retient que marcher est obligatoire.",
+    tanbihat: [],
+    divergences: [
+      "ʿUlaysh rapporte une réponse : certains appellent « sunna » ce que d'autres appellent « obligation », et la différence est surtout dans les mots."
+    ],
+    exemple: "« Trente euros, et vous tournez assis », dit l'homme au fauteuil roulant. Roxane a trente-deux ans, des baskets de course et une cloque au talon. Une toute petite cloque. Elle regarde la foule, dense, bruyante, elle regarde le fauteuil. Le coussin a l'air si doux. « J'ai un peu mal au pied », commence-t-elle. Une vieille femme passe devant elle, cassée en deux, la main sur l'épaule de son petit-fils. Un pas. Un autre pas. Elle ne regarde personne. Elle sourit à la Kaʿba. Roxane resserre son lacet. « Non merci, monsieur. » Et elle entre dans le courant.",
+    erreurs_frequentes: [
+      "Se faire pousser ou porter par simple fatigue.",
+      "Croire que l'obligation de marcher ne concerne que les tours, et pas les trajets."
+    ],
+    termes: [
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Pourquoi faut-il tourner à pied ?", choix: ["Parce que c'est plus rapide", "Parce que les fauteuils sont interdits", "Parce que c'est un acte du corps : chacun le fait lui-même", "Parce que c'est moins cher"], bonne: 2, explication: "« لِأَنَّ الطَّوَافَ عِبَادَةٌ بَدَنِيَّةٌ فَيَنْبَغِي أَنْ يُبَاشِرَهَا الْمَرْءُ بِنَفْسِهِ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Quel est le statut de la marche, pour des tours obligatoires ?", choix: ["Permis", "Déconseillé", "Simple habitude", "Obligatoire"], bonne: 3, explication: "« إذْ هُوَ وَاجِبٌ يَنْجَبِرُ بِالدَّمِ » (al-Dardīr)." },
+      { q: "Mise en situation : en forme, l'amie de Roxane veut faire ses trajets entre Ṣafā et Marwa en fauteuil, « pour voir ». Que lui dis-tu ?", choix: ["« Bonne idée »", "« Marche : c'est la même règle que pour les tours »", "« Seulement à l'aller »", "« Oui, si tu paies »"], bonne: 1, explication: "« لَا يَسْعَى رَاكِبٌ لِغَيْرِ عُذْرٍ » (al-Moudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "107" },
+    alertes: [
+      "Ces textes parlent de montures et de porteurs, pas de fauteuils roulants. Le point commun retenu ici est de ne pas marcher soi-même.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 40 (Shamela 21604, page 590) ; témoins : al-Kharashī et al-ʿAdawī (91/679) ; al-Mawwāq (21611/1197) ; ʿUlaysh (21614/788)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-02",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 2,
+    titre: "Celui qui pouvait marcher et s'est fait porter les refait, ou doit une bête",
+    titre_ar: "وَإِلَّا فَدَمٌ لِقَادِرٍ لَمْ يُعِدْهُ",
+    objectif: "Savoir ce que doit celui qui pouvait marcher et ne l'a pas fait.",
+    matn: "وَإِلَّا فَدَمٌ لِقَادِرٍ لَمْ يُعِدْهُ",
+    regle_pratique: "Tu pouvais marcher, et tu t'es fait porter pendant tes tours obligatoires ? Tant que tu es à La Mecque, refais-les à pied. Si tu es déjà rentré chez toi, offre une bête. Celui qui ne peut pas marcher ne doit rien.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "À La Mecque, la bête ne suffit pas : on refait ses tours. Rentré chez soi, on ne revient pas pour cela : on offre une bête."
+    },
+    explication: "On peut se tromper, et la porte reste ouverte. Tu es encore en ville ? Recommence à pied, et c'est comme si rien ne s'était passé. Tu es à des milliers de kilomètres ? Personne ne te demande de revenir ; une bête répare. Et si un jour tu reviens et que tu les refais, même la bête tombe. Maintenant, parlons de celui qui ne peut pas. On ne lui demande pas d'être paralysé ! Une maladie qui rend la marche pénible suffit. L'âge aussi est une excuse, dit Ibn Nāfiʿ. À lui, rien : ni bête, ni reproche. Ses tours sont entiers, sur les épaules d'un autre.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (al-Moudawwana, par al-Mawwāq)", avis: "Porté sans excuse, ses tours comptent ; il les refait, et s'il est rentré chez lui, il offre une bête.", statut: "non_precise" },
+      { auteur: "Ibn Nāfiʿ (par al-Ḥaṭṭāb)", avis: "Le grand âge est une excuse.", statut: "non_precise" },
+      { auteur: "Khalīl (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "Une maladie qui rend la marche pénible suffit ; il n'est pas nécessaire d'en être incapable.", statut: "non_precise" },
+      { auteur: "Mālik (par ʿUlaysh)", avis: "Le malade qui guérit : je préfère qu'il les refasse.", statut: "non_precise" },
+      { auteur: "Saḥnoūn (par al-Ḥaṭṭāb)", avis: "On porte le malade, on ne le met pas sur une bête : les bêtes n'entrent pas dans la mosquée.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَمَا دَامَ بَاقِيًا بِمَكَّةَ فَيُؤْمَرُ بِإِعَادَتِهِ مَاشِيًا », tant qu'il est à La Mecque, il refait ses tours à pied ; sinon, une bête. Celui qui ne peut pas marcher ne doit rien (al-Dardīr).",
+    tarjih_hattab: "Celui qui s'est fait porter pour ses tours et pour ses trajets ne doit sans doute qu'une seule bête pour les deux.",
+    tanbihat: [
+      "Celui qui est rentré chez lui, puis revient et refait ses tours à pied, ne doit plus la bête (al-Dardīr)."
+    ],
+    divergences: [],
+    exemple: "Timothée porte sa mère. Quarante-six kilos, il les connaît, il l'a soulevée du lit au fauteuil pendant tout l'hiver. Au quatrième tour, elle lui tapote l'épaule. « Pose-moi. » « Maman, tes genoux... » « Je t'ai fait mal au dos. » « Tu ne m'as pas fait mal. » Elle se tait. La Pierre noire passe, là-bas, au-dessus des têtes. « Mes tours comptent, si c'est toi qui marches ? » Timothée remonte ses mains sous ses genoux. Il est en sueur, il a le cœur plein. « Ils comptent, maman. Tout entiers. » « Et les tiens ? » « Je les ai faits ce matin. Ceux-là, c'est cadeau. »",
+    erreurs_frequentes: [
+      "Offrir une bête alors qu'on est encore à La Mecque et qu'on peut refaire ses tours.",
+      "Faire marcher de force une personne âgée ou malade."
+    ],
+    termes: [
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Il pouvait marcher, il s'est fait porter, il est encore à La Mecque. Que fait-il ?", choix: ["Il refait ses tours à pied", "Il offre une bête et s'en va", "Rien", "Il jeûne"], bonne: 0, explication: "« وَمَا دَامَ بَاقِيًا بِمَكَّةَ فَيُؤْمَرُ بِإِعَادَتِهِ مَاشِيًا » (al-Dardīr)." },
+      { q: "Quelle maladie suffit pour être porté ?", choix: ["Seulement la paralysie", "Seulement une fièvre", "Celle qui rend la marche pénible", "Aucune"], bonne: 2, explication: "« بَلْ يَكْفِي الْمَرَضُ الَّذِي يَشُقُّ مَعَهُ الْمَشْيُ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : la mère de Timothée ne marche presque plus. Il l'a portée pendant ses sept tours. Que doit-elle ?", choix: ["Une bête", "Sept aumônes", "Revenir l'an prochain", "Rien"], bonne: 3, explication: "« وَأَمَّا الْعَاجِزُ فَلَا دَمَ عَلَيْهِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "107–108" },
+    alertes: [
+      "Mawāhib écrit « وَالْإِقْدَامُ لِقَادِرٍ لَمْ يَعُدَّهُ » (« et l'audace, pour qui ne l'a pas comptée ») ; nous gardons « وَإِلَّا فَدَمٌ لِقَادِرٍ لَمْ يُعِدْهُ », « sinon, une bête » (n° 2322). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 40 (Shamela 21604, page 590) ; témoins : al-Kharashī et al-ʿAdawī (91/679) ; al-Mawwāq (21611/1197) ; ʿUlaysh (21614/788)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-03",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 3,
+    titre: "Embrasser la Pierre noire au premier tour",
+    titre_ar: "وَتَقْبِيلُ حَجَرٍ بِفَمٍ أَوَّلَهُ",
+    objectif: "Savoir commencer ses tours par la Pierre noire.",
+    matn: "وَتَقْبِيلُ حَجَرٍ بِفَمٍ أَوَّلَهُ",
+    regle_pratique: "Au début de tes tours, embrasse la Pierre noire si tu peux l'atteindre sans faire mal à personne. C'est une sunna au premier tour ; aux tours suivants, c'est recommandé. Il faut avoir ses ablutions. Si tu n'y arrives pas, tu ne dois rien.",
+    qualification: {
+      hukm: "sunna",
+      nature: "adab",
+      effet_si_omis: "Rien. La fiche 05 dit quoi faire quand il y a trop de monde."
+    },
+    explication: "Tout le monde rêve de ce baiser. Et c'est justement ce qui le rend difficile. Mālik t'autorise à te faufiler, avec une limite nette : tant que cela ne blesse personne. Un coude dans les côtes d'une vieille dame, pour une sunna ? Tu aurais perdu plus que tu n'as gagné. Au premier tour, on touche aussi de la main l'angle yéménite, sans l'embrasser. Ces gestes sont-ils pour tous les tours, même ceux que l'on fait en plus ? Khalīl parle en général ; al-Moudawwana ne le demande vraiment que pour les tours obligatoires. Pour les autres, tu es libre : si tu veux, tu y vas.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "En entrant, on commence par la Pierre noire, avec la bouche si l'on peut.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "On peut se frayer un chemin vers elle, tant qu'on ne fait pas de mal.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Dasūqī)", avis: "Ce n'est demandé, au début, que pour les tours obligatoires.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī, d'après l'école (par al-Dasūqī)", avis: "C'est demandé pour tous les tours.", statut: "non_precise" },
+      { auteur: "al-Bājī (at-Tawḍīḥ)", avis: "Il faut être en état de pureté pour toucher la Pierre.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est une sunna au premier tour, et « فِي بَاقِي الْأَشْوَاطِ مُسْتَحَبٌّ », recommandé aux suivants (al-Dardīr). Al-Dasūqī signale qu'al-Moudawwana ne le demande que pour les tours obligatoires.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Au premier tour, toucher l'angle yéménite de la main est aussi une sunna (al-Dardīr)."
+    ],
+    divergences: [],
+    exemple: "Cinq mètres. Quatre. Sidoine avance de profil, porté par la foule, et la Pierre est là, dans son cercle d'argent, il en voit le noir luisant. Trois mètres. Il rêve de cela depuis qu'il a sept ans, depuis l'image dans le salon de sa grand-mère. Deux. Quelque chose bloque contre sa hanche. Il baisse les yeux : un petit garçon, écrasé, la bouche ouverte, qui ne crie même plus. Sidoine cale son dos contre la foule. Il pousse, à l'envers, de toutes ses forces, et il ouvre un passage à l'enfant. Le courant l'emporte. La Pierre s'éloigne. « Allāhou akbar », souffle-t-il, sans regret. L'enfant respire.",
+    erreurs_frequentes: [
+      "Pousser, écraser, crier pour atteindre la Pierre.",
+      "Croire que les tours ne valent rien sans ce baiser."
+    ],
+    termes: [
+      { ar: "الْحَجَرُ الْأَسْوَدُ", translit: "al-hajarou l-aswad", def: "La Pierre noire, placée dans un angle de la Kaʿba : chaque tour part d'elle et se termine à elle." },
+      { ar: "الرُّكْنُ الْيَمَانِيُّ", translit: "ar-roukn al-yamânî", def: "L'angle yéménite de la Kaʿba : pendant les tours, on le touche de la main, sans l'embrasser." },
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." }
+    ],
+    quiz: [
+      { q: "Embrasser la Pierre au premier tour, c'est :", choix: ["Obligatoire", "Une sunna", "Déconseillé", "Interdit"], bonne: 1, explication: "« وَتَقْبِيلُ حَجَرٍ بِفَمٍ أَوَّلَهُ » (Khalīl), parmi les sunnas des tours." },
+      { q: "Quelle limite Mālik fixe-t-il à celui qui veut l'atteindre ?", choix: ["Ne faire de mal à personne", "Ne pas y aller le vendredi", "Y aller seul", "Payer d'abord"], bonne: 0, explication: "« وَلْيُزَاحِمْ عَلَى الْحَجَرِ الْأَسْوَدِ مَا لَمْ يَكُنْ أَذًى » (Mālik, par al-Mawwāq)." },
+      { q: "Mise en situation : Sidoine n'a pas pu toucher la Pierre de tous ses tours. Que doit-il ?", choix: ["Une bête", "Recommencer", "Rien", "Une aumône"], bonne: 2, explication: "C'est une sunna, et ces textes prévoient le cas de la foule : on dit alors seulement « Dieu est le plus grand » (fiche 05)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "108" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr, al-Dasūqī et les autres commentateurs. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 40–41 (Shamela 21604, pages 590–591) ; témoins : al-Kharashī et al-ʿAdawī (91/679–680) ; al-Mawwāq (21611/1197–1198) ; ʿUlaysh (21614/788–789) ; at-Tawḍīḥ (14442/1078)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-04",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 4,
+    titre: "Peut-on faire entendre le baiser ? Deux avis",
+    titre_ar: "وَفِي الصَّوْتِ قَوْلَانِ",
+    objectif: "Savoir si le baiser sur la Pierre noire peut s'entendre.",
+    matn: "وَفِي الصَّوْتِ قَوْلَانِ",
+    regle_pratique: "Ton baiser sur la Pierre noire a fait un petit bruit ? Ne t'inquiète pas. Certains savants le déconseillent, d'autres le permettent, et plusieurs préfèrent ce second avis. En revanche, n'y pose pas ton front et n'y frotte pas ton visage.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien, dans un cas comme dans l'autre."
+    },
+    explication: "Oui, les savants ont discuté du bruit d'un baiser ! Les uns voulaient un geste silencieux, tout en retenue. Les autres ont haussé les épaules : c'est bien étroit, disait Aboū ʿImrān. Al-Ḥaṭṭāb raconte une histoire délicieuse. Un homme vient demander au savant al-Mouḥibb aṭ-Ṭabarī comment embrasser la Pierre. « Sans bruit », répond-il. L'homme avoue : « Je n'y arrive pas. » Le savant baisse la tête un moment, puis lui répond en vers, en substance : comment demander à des lèvres amoureuses de se retenir ? Sur le front et les joues, en revanche, Mālik est clair : il n'aime pas cela.",
+    aqwal: [
+      { auteur: "Ibn Waḍḍāḥ (at-Tawḍīḥ)", avis: "On embrasse la Pierre sans bruit.", statut: "non_precise" },
+      { auteur: "Aboū ʿImrān (par al-Mawwāq)", avis: "Avec ou sans bruit, c'est pareil ; l'autre avis est trop étroit.", statut: "non_precise" },
+      { auteur: "Zarroūq (par al-Ḥaṭṭāb)", avis: "Plusieurs savants ont préféré l'avis qui permet.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Ḥaṭṭāb)", avis: "Il déconseille de poser le front sur la Pierre et d'y frotter son visage. Un maître rapporte qu'il le faisait quand il y était seul.", statut: "non_precise" }
+    ],
+    muatamad: "Non départagé : al-Dardīr rapporte les deux avis, « بِالْكَرَاهَةِ وَالْإِبَاحَةِ », déconseillé ou permis. Al-Dasūqī et al-ʿAdawī ajoutent que plusieurs savants ont préféré la permission.",
+    tarjih_hattab: "Al-Ḥaṭṭāb ne tranche pas ; il cite Zarroūq, pour qui plusieurs savants ont préféré la permission.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Smack. Un vrai baiser de grand-mère, bien rond, bien sonore. Olive se redresse, écarlate, la main sur la bouche. « Oh non. Tout le monde a entendu. » Derrière elle, un jeune homme très sérieux fronce les sourcils ; il a lu quelque chose là-dessus. Mais le vieil homme d'à côté se met à rire, sans bruit, les épaules secouées. « Madame, dit-il, j'ai attendu soixante ans. Le mien, on l'a entendu jusqu'à Médine. » Olive rit aussi, les yeux pleins de larmes. Le jeune homme les regarde l'un après l'autre. Puis il se penche à son tour sur la Pierre. Et on entend un tout petit bruit.",
+    erreurs_frequentes: [
+      "Reprendre quelqu'un sèchement pour un bruit.",
+      "Poser le front ou les joues sur la Pierre, et bloquer tout le monde."
+    ],
+    termes: [
+      { ar: "الْحَجَرُ الْأَسْوَدُ", translit: "al-hajarou l-aswad", def: "La Pierre noire, placée dans un angle de la Kaʿba : chaque tour part d'elle et se termine à elle." }
+    ],
+    quiz: [
+      { q: "Que disent les savants du bruit de ce baiser ?", choix: ["Il annule les tours", "Il oblige à une bête", "Il est obligatoire", "Il y a deux avis : déconseillé ou permis"], bonne: 3, explication: "« وَفِي الصَّوْتِ قَوْلَانِ » (Khalīl)." },
+      { q: "Qu'est-ce que Mālik déconseille ?", choix: ["De regarder la Pierre", "D'y poser le front et d'y frotter son visage", "De la toucher de la main", "De passer devant elle"], bonne: 1, explication: "« وَكَرِهَ مَالِكٌ السُّجُودَ عَلَى الْحَجَرِ، وَتَمْرِيغَ الْوَجْهِ » (Zarroūq, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Olive a peur que son baiser sonore ait gâché ses tours. Que lui réponds-tu ?", choix: ["« Tes tours sont bons, et plusieurs savants le permettent »", "« Recommence »", "« Offre une bête »", "« Ne reviens plus »"], bonne: 0, explication: "« وَرَجَّحَ غَيْرُ وَاحِدٍ الْجَوَازَ » (Zarroūq, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "108" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 41 (Shamela 21604, page 591) ; témoins : al-Kharashī et al-ʿAdawī (91/680) ; al-Mawwāq (21611/1198) ; ʿUlaysh (21614/789) ; at-Tawḍīḥ (14442/1079)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-05",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 5,
+    titre: "S'il y a foule : la main, puis un bâton, puis seulement « Dieu est le plus grand »",
+    titre_ar: "وَلِلزَّحْمَةِ لَمْسٌ بِيَدٍ ثُمَّ عُودٍ وَوُضِعَا عَلَى فِيهِ ثُمَّ كَبَّرَ",
+    objectif: "Savoir quoi faire quand la foule empêche d'embrasser la Pierre noire.",
+    matn: "وَلِلزَّحْمَةِ لَمْسٌ بِيَدٍ ثُمَّ عُودٍ وَوُضِعَا عَلَى فِيهِ ثُمَّ كَبَّرَ",
+    regle_pratique: "Tu ne peux pas embrasser la Pierre ? Touche-la de la main, puis pose ta main sur ta bouche. Trop loin ? Touche-la avec un bâton, sans gêner personne. Impossible ? Dis « Allāhou akbar » et avance, sans faire de signe. Dis-le aussi quand tu as pu l'embrasser.",
+    qualification: {
+      hukm: "sunna",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "La bouche, la main, le bâton, la voix. Quatre marches, de la plus proche à la plus lointaine, et chacun s'arrête à celle qu'il peut atteindre. On ne saute pas une marche : pas de bâton si la main suffit. Aujourd'hui, pour beaucoup, ce sera la dernière. Et alors ? Elle fait partie de la règle autant que la première. Khalīl semblait dire que l'on ne prononce « Dieu est le plus grand » que faute de mieux. Al-Ḥaṭṭāb relit les vieux livres ligne à ligne et le corrige : on le dit à chaque passage, baiser ou pas. Une chose que l'école ne demande pas, en revanche : lever la main vers la Pierre.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "La main se pose sur la bouche, sans l'embrasser ; si l'on ne peut pas toucher, on dit « Dieu est le plus grand » et l'on continue.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "On réunit les deux : toucher la Pierre et dire « Dieu est le plus grand ».", statut: "non_precise" },
+      { auteur: "Al-Mawwāziyya (at-Tawḍīḥ)", avis: "On embrasse sa main. Al-Lakhmī trouve cela bien.", statut: "non_precise" },
+      { auteur: "Le cadi ʿIyāḍ (par al-Ḥaṭṭāb)", avis: "Il choisit de faire un signe de la main ; la plupart ne le demandent pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, contre la lettre de Khalīl : « وَالْمُعْتَمَدُ التَّكْبِيرُ مَعَ التَّقْبِيلِ وَاللَّمْسِ بِالْيَدِ وَالْعُودِ », on dit « Dieu est le plus grand » aussi en embrassant et en touchant (al-Dardīr).",
+    tarjih_hattab: "Pour al-Ḥaṭṭāb, le juste est ce que dit Ibn al-Ḥājib : on réunit les deux. Avant ou après le baiser ? Le plus clair, dans al-Moudawwana, est après ; « l'affaire est simple », ajoute-t-il.",
+    tanbihat: [
+      "Pour l'angle yéménite : la main, puis « Dieu est le plus grand » si la foule empêche de le toucher ; on ne l'embrasse pas (al-Moudawwana, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Embrasser sa main après avoir touché la Pierre : non, d'après al-Moudawwana et al-Dardīr ; oui, d'après al-Mawwāziyya."
+    ],
+    exemple: "Wilfried est tout au bord, au troisième anneau de la foule, là où marchent les familles et les fatigués. D'ici, on ne voit pas la Pierre. On la devine. Son fils, sur ses épaules, sert de guetteur. « Maintenant ? » « Pas encore... Pas encore... Maintenant, papa ! » « Allāhou akbar ! » disent-ils ensemble, et ils avancent. Au quatrième passage, le petit demande : « Elle nous entend, la pierre ? » « Non. » « Alors on parle à qui ? » Wilfried serre les deux petites chevilles contre sa poitrine. « Prépare-toi, dit-il. Le prochain tour, c'est toi qui commences. »",
+    erreurs_frequentes: [
+      "S'arrêter en pleine foule, face à la Pierre, pour faire des signes.",
+      "Croire que dire « Allāhou akbar » de loin est une moitié de geste."
+    ],
+    termes: [
+      { ar: "الْحَجَرُ الْأَسْوَدُ", translit: "al-hajarou l-aswad", def: "La Pierre noire, placée dans un angle de la Kaʿba : chaque tour part d'elle et se termine à elle." },
+      { ar: "تَكْبِير", translit: "takbîr", def: "Dire « Allâhou akbar » (Dieu est plus grand)." },
+      { ar: "الرُّكْنُ الْيَمَانِيُّ", translit: "ar-roukn al-yamânî", def: "L'angle yéménite de la Kaʿba : pendant les tours, on le touche de la main, sans l'embrasser." }
+    ],
+    quiz: [
+      { q: "Tu as touché la Pierre de la main. Que fais-tu de ta main, d'après al-Moudawwana ?", choix: ["Tu la laves", "Tu la lèves au ciel", "Tu la poses sur ta bouche, sans l'embrasser", "Tu la passes sur tes yeux"], bonne: 2, explication: "« ثُمَّ وَضَعَهَا عَلَى فِيهِ مِنْ غَيْرِ تَقْبِيلٍ » (al-Moudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Quand dit-on « Allāhou akbar », d'après l'avis retenu ?", choix: ["Seulement si l'on n'a pas pu toucher la Pierre", "Seulement au dernier tour", "Jamais", "À chaque passage, même quand on a pu l'embrasser"], bonne: 3, explication: "« وَالْمُعْتَمَدُ التَّكْبِيرُ مَعَ التَّقْبِيلِ وَاللَّمْسِ بِالْيَدِ وَالْعُودِ » (al-Dardīr)." },
+      { q: "Mise en situation : Wilfried est à vingt mètres de la Pierre, avec son fils sur les épaules. Que fait-il en passant à sa hauteur ?", choix: ["Il fend la foule", "Il dit « Allāhou akbar » et avance", "Il s'arrête et fait un signe", "Il recommence son tour"], bonne: 1, explication: "« كَبَّرَ فَقَطْ مِنْ غَيْرِ إشَارَةٍ بِيَدِهِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "108–109" },
+    alertes: [
+      "Mawāhib écrit « ثُمَّ عَوْدٌ وَوَضَعَهَا » (« puis un retour, et il l'a posée ») ; nous gardons « ثُمَّ عُودٍ وَوُضِعَا », « puis un bâton, et on les pose » (n° 2323). Le sens change.",
+      "Texte d'al-Kharashī (91/680) : ʿIyāḍ choisirait le signe « مَعَ التَّقْبِيلِ » (« avec le baiser ») ; lire « مَعَ التَّكْبِيرِ », « avec “Dieu est le plus grand” » (569/1218) (n° 2363). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 41 (Shamela 21604, page 591) ; témoins : al-Kharashī et al-ʿAdawī (91/680) ; al-Mawwāq (21611/1198–1199) ; ʿUlaysh (21614/789) ; at-Tawḍīḥ (14442/1078–1079)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-382 */
+  /* FIN-UNITE-383 */
 ]);
