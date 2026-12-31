@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 5 — v1.5 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
+/* Données — Plan du cours, suite 5 — v1.6 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
    Complète le plan par App.data.completerPlan. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p4.js (v1.1, le livre du jeûne) est figé.
    v1.0 : le livre du pèlerinage (préfixe haj). Bāb haj-01 (« بَابٌ فُرِضَ الْحَجُّ … »), trois premières parties, 81 segments :
@@ -16,7 +16,11 @@
           est à détailler à partir de « وَلِلْحَجِّ حُضُورُ جُزْءِ عَرَفَةَ » (t. 3, p. 91).
    v1.5 : unité 371 — repère de haj-01-05-21b corrigé : ce segment a bien son « ص » dans Mawāhib (t. 3, p. 55–56), coupé
           par un changement de page. Titre de
-          haj-01-05-19 corrigé : ce pèlerinage est valable, mais on n'a pas le droit de le commencer ainsi (al-Dasūqī). */
+          haj-01-05-19 corrigé : ce pèlerinage est valable, mais on n'a pas le droit de le commencer ainsi (al-Dasūqī).
+   v1.6 : unité 379 — parties haj-01-07 à -09, 58 segments : 44 lemmes du « ص » (t. 3, p. 91–117, Shamela 569/1200–1226),
+          2 de plus par partage et 12 sans « ص », d'après al-Dardīr (t. 2, p. 36–43, Shamela 21604/586–593), contrôlés sur
+          al-Kharashī (91), al-Mawwāq (21611), ʿUlaysh (21614) et le Mukhtaṣar seul (11355/98–99) (n° 2309 à 2339). La suite
+          est à détailler à partir de « وَخُطْبَةٌ بَعْدَ ظُهْرِ السَّابِعِ » (t. 3, p. 117). */
 App.data.completerPlan({
   kutub: [
     {
@@ -254,6 +258,88 @@ App.data.completerPlan({
                 { id: "haj-01-06-28", titre: "Et pour le grand tour, sauf si l'on en a fait d'autres depuis", titre_ar: "وَالْإِفَاضَةِ إلَّا أَنْ يَتَطَوَّعَ بَعْدَهُ وَلَا دَمَ" }, /* t. 3, p. 88 (n° 2152) */
                 { id: "haj-01-06-29", titre: "Dans ces deux cas, presque tout est redevenu permis, sauf les rapports conjugaux et la chasse", titre_ar: "حِلًّا إلَّا مِنْ نِسَاءٍ وَصَيْدٍ وَكُرِهَ الطِّيبُ" }, /* t. 3, p. 89 (n° 2153) */
                 { id: "haj-01-06-29b", titre: "Doit-il aussi faire une ʿoumra ?", titre_ar: "وَاعْتَمَرَ وَالْأَكْثَرُ إنْ وَطِئَ" } /* t. 3, p. 89 (n° 2154) */
+              ]
+            },
+            /* haj-01-07 — t. 3, p. 91–98 (569/1200–1207) — 7 lemmes du « ص », 1 de plus par partage, 0 sans « ص » */
+            {
+              id: "haj-01-07",
+              titre: "Le quatrième pilier : être présent à ʿArafa",
+              titre_ar: "الْوُقُوفُ بِعَرَفَةَ",
+              masail: [
+                { id: "haj-01-07-01", titre: "Quatrième pilier, pour le pèlerinage seulement : être à ʿArafa, un moment de la nuit de la fête", titre_ar: "وَلِلْحَجِّ حُضُورُ جُزْءِ عَرَفَةَ سَاعَةً لَيْلَةَ النَّحْرِ" }, /* t. 3, p. 91 (n° 2309) */
+                { id: "haj-01-07-01b", titre: "Même en ne faisant que passer, si l'on en a l'intention", titre_ar: "وَلَوْ مَرَّ إنْ نَوَاهُ" }, /* t. 3, p. 91 */
+                { id: "haj-01-07-02", titre: "Même évanoui depuis avant midi", titre_ar: "أَوْ بِإِغْمَاءٍ قَبْلَ الزَّوَالِ" }, /* t. 3, p. 95 */
+                { id: "haj-01-07-03", titre: "Même si tous les pèlerins se sont trompés d'un jour", titre_ar: "أَوْ أَخْطَأَ الْجَمُّ بِعَاشِرٍ فَقَطْ" }, /* t. 3, p. 95 (n° 2310) */
+                { id: "haj-01-07-04", titre: "Mais pas celui qui passe sans savoir que c'est ʿArafa", titre_ar: "لَا الْجَاهِلُ" }, /* t. 3, p. 96 (n° 2311) */
+                { id: "haj-01-07-05", titre: "Ni celui qui reste dans la vallée de ʿOurana, juste à côté", titre_ar: "كَبَطْنِ عُرَنَةَ" }, /* t. 3, p. 97 (n° 2312) */
+                { id: "haj-01-07-06", titre: "La mosquée de ʿOurana suffit, mais c'est déconseillé", titre_ar: "وَأَجْزَأَ بِمَسْجِدِهَا بِكُرْهٍ" }, /* t. 3, p. 97 (n° 2313) */
+                { id: "haj-01-07-07", titre: "La prière du soir, ou ʿArafa, s'il ne reste le temps que pour l'une des deux ?", titre_ar: "وَصَلَّى وَلَوْ فَاتَ" } /* t. 3, p. 98 */
+              ]
+            },
+            /* haj-01-08 — t. 3, p. 101–107 (569/1210–1216) — 13 lemmes du « ص », 1 de plus par partage, 5 sans « ص » */
+            {
+              id: "haj-01-08",
+              titre: "Entrer en état de pèlerinage avec soin, et dire « Me voici »",
+              titre_ar: "سُنَنُ الْإِحْرَامِ وَالتَّلْبِيَةُ",
+              masail: [
+                { id: "haj-01-08-01", titre: "Se laver tout le corps, juste avant", titre_ar: "وَالسُّنَّةُ غُسْلٌ مُتَّصِلٌ وَلَا دَمَ" }, /* t. 3, p. 101 */
+                { id: "haj-01-08-02", titre: "Celui qui part de Médine se lave de préférence à Médine", titre_ar: "وَنُدِبَ بِالْمَدِينَةِ لِلْحُلَيْفِيِّ" }, /* t. 3, p. 102 */
+                { id: "haj-01-08-03", titre: "Se laver aussi avant d'entrer à La Mecque", titre_ar: "وَلِدُخُولِ غَيْرِ حَائِضٍ مَكَّةَ بِطُوًى" }, /* t. 3, p. 103 (n° 2314) */
+                { id: "haj-01-08-03b", titre: "Et avant de se tenir à ʿArafa", titre_ar: "وَلِلْوُقُوفِ" }, /* t. 3, p. 103 */
+                { id: "haj-01-08-04", titre: "S'habiller de deux tissus et de sandales", titre_ar: "وَلُبْسُ إزَارٍ وَرِدَاءٍ وَنَعْلَيْنِ" }, /* t. 3, p. 104 */
+                { id: "haj-01-08-05", titre: "Marquer la bête que l'on emmène", titre_ar: "وَتَقْلِيدُ هَدْيٍ ثُمَّ إشْعَارُهُ" }, /* t. 3, p. 105 */
+                { id: "haj-01-08-06", titre: "Prier deux rakʿas", titre_ar: "ثُمَّ رَكْعَتَانِ" }, /* t. 3, p. 105 */
+                { id: "haj-01-08-07", titre: "Une prière obligatoire peut en tenir lieu", titre_ar: "وَالْفَرْضُ مُجْزٍ" }, /* t. 3, p. 105 (n° 2315) */
+                { id: "haj-01-08-08", titre: "Commencer une fois sur sa monture, ou dès les premiers pas", titre_ar: "يُحْرِمُ الرَّاكِبُ إذَا اسْتَوَى وَالْمَاشِي إذَا مَشَى" }, /* t. 3, p. 105 (n° 2316) */
+                { id: "haj-01-08-09", titre: "Dire aussitôt la parole du pèlerin : « Me voici, ô Dieu »", titre_ar: "وَتَلْبِيَةٌ" }, /* t. 3, p. 106 */
+                { id: "haj-01-08-10", titre: "La redire chaque fois que quelque chose change", titre_ar: "وَجُدِّدَتْ لِتَغَيُّرِ حَالٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 39 (n° 2317) */
+                { id: "haj-01-08-11", titre: "Et après chaque prière", titre_ar: "وَخَلْفَ صَلَاةٍ" }, /* t. 3, p. 106 */
+                { id: "haj-01-08-12", titre: "Quand s'arrête-t-on : en entrant à La Mecque, ou au début des tours ?", titre_ar: "وَهَلْ لِمَكَّةَ أَوْ لِلطَّوَافِ خِلَافٌ" }, /* t. 3, p. 106 */
+                { id: "haj-01-08-13", titre: "Celui qui a trop tardé à la dire au début doit une bête", titre_ar: "وَإِنْ تُرِكَتْ أَوَّلَهُ فَدَمٌ إنْ طَالَ" }, /* t. 3, p. 106 (n° 2318) */
+                { id: "haj-01-08-14", titre: "Ni trop fort, ni sans arrêt", titre_ar: "وَتَوَسُّطٌ فِي عُلُوِّ صَوْتِهِ وَفِيهَا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 40 (n° 2319) */
+                { id: "haj-01-08-15", titre: "La reprendre après les trajets, jusqu'au départ pour la prière à ʿArafa", titre_ar: "وَعَاوَدَهَا بَعْدَ سَعْيٍ وَإِنْ بِالْمَسْجِدِ لِرَوَاحِ مُصَلَّى عَرَفَةَ" }, /* t. 3, p. 107 (n° 2320) */
+                { id: "haj-01-08-16", titre: "Celui qui commence à La Mecque la dit d'abord dans la mosquée", titre_ar: "وَمُحْرِمُ مَكَّةَ يُلَبِّي بِالْمَسْجِدِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 40 */
+                { id: "haj-01-08-17", titre: "Pour une ʿoumra commencée loin, on s'arrête au territoire sacré", titre_ar: "وَمُعْتَمِرُ الْمِيقَاتِ وَفَائِتُ الْحَجِّ لِلْحَرَمِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 40 (n° 2321) */
+                { id: "haj-01-08-18", titre: "Pour une ʿoumra commencée tout près, aux premières maisons", titre_ar: "وَمِنْ الْجِعْرَانَةِ وَالتَّنْعِيمِ لِلْبُيُوتِ" } /* sans « ص » ; al-Dardīr, t. 2, p. 40 */
+              ]
+            },
+            /* haj-01-09 — t. 3, p. 107–117 (569/1216–1226) — 24 lemmes du « ص », 0 de plus par partage, 7 sans « ص » */
+            {
+              id: "haj-01-09",
+              titre: "Les beaux gestes des tours, des trajets et de l'arrivée à La Mecque",
+              titre_ar: "سُنَنُ الطَّوَافِ وَالسَّعْيِ وَدُخُولُ مَكَّةَ",
+              masail: [
+                { id: "haj-01-09-01", titre: "Faire ses tours à pied", titre_ar: "وَلِلطَّوَافِ الْمَشْيُ" }, /* t. 3, p. 107 */
+                { id: "haj-01-09-02", titre: "Celui qui pouvait marcher et s'est fait porter les refait, ou doit une bête", titre_ar: "وَإِلَّا فَدَمٌ لِقَادِرٍ لَمْ يُعِدْهُ" }, /* t. 3, p. 107 (n° 2322) */
+                { id: "haj-01-09-03", titre: "Embrasser la Pierre noire au premier tour", titre_ar: "وَتَقْبِيلُ حَجَرٍ بِفَمٍ أَوَّلَهُ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 40 */
+                { id: "haj-01-09-04", titre: "Peut-on faire entendre le baiser ? Deux avis", titre_ar: "وَفِي الصَّوْتِ قَوْلَانِ" }, /* t. 3, p. 108 */
+                { id: "haj-01-09-05", titre: "S'il y a foule : la main, puis un bâton, puis seulement « Dieu est le plus grand »", titre_ar: "وَلِلزَّحْمَةِ لَمْسٌ بِيَدٍ ثُمَّ عُودٍ وَوُضِعَا عَلَى فِيهِ ثُمَّ كَبَّرَ" }, /* t. 3, p. 108 (n° 2323) */
+                { id: "haj-01-09-06", titre: "Invoquer Dieu, avec les mots que l'on veut", titre_ar: "وَالدُّعَاءُ بِلَا حَدٍّ" }, /* t. 3, p. 109 */
+                { id: "haj-01-09-07", titre: "Les hommes pressent le pas pendant les trois premiers tours", titre_ar: "وَرَمَلُ رَجُلٍ فِي الثَّلَاثَةِ الْأُوَلِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 41 (n° 2324) */
+                { id: "haj-01-09-08", titre: "Même en portant un malade ou un enfant", titre_ar: "وَلَوْ مَرِيضًا وَصَبِيًّا حُمِلَا" }, /* t. 3, p. 109 (n° 2325) */
+                { id: "haj-01-09-09", titre: "Dans la foule, on fait ce que l'on peut", titre_ar: "وَلِلزَّحْمَةِ الطَّاقَةُ" }, /* t. 3, p. 109 */
+                { id: "haj-01-09-10", titre: "Avant les trajets, embrasser encore la Pierre noire", titre_ar: "وَلِلسَّعْيِ تَقْبِيلُ الْحَجَرِ" }, /* t. 3, p. 110 */
+                { id: "haj-01-09-11", titre: "Monter sur Ṣafā et sur Marwa", titre_ar: "وَرُقِيُّهُ عَلَيْهِمَا كَامْرَأَةٍ إنْ خَلَا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 41 (n° 2326) */
+                { id: "haj-01-09-12", titre: "Les hommes accélèrent entre les deux repères verts", titre_ar: "وَإِسْرَاعٌ بَيْنَ الْأَخْضَرَيْنِ فَوْقَ الرَّمَلِ" }, /* t. 3, p. 110 (n° 2327) */
+                { id: "haj-01-09-13", titre: "Et invoquer Dieu sur les deux collines", titre_ar: "وَدُعَاءٌ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 41 */
+                { id: "haj-01-09-14", titre: "Les deux rakʿas qui suivent les tours : sunna, ou obligation ? Les savants hésitent", titre_ar: "وَفِي سُنِّيَّةِ رَكْعَتَيْ الطَّوَافِ وَوُجُوبِهِمَا تَرَدُّدٌ" }, /* t. 3, p. 110 (n° 2328) */
+                { id: "haj-01-09-15", titre: "Quelles sourates y réciter", titre_ar: "وَنُدِبَا كَالْإِحْرَامِ بِالْكَافِرُونَ وَالْإِخْلَاصِ" }, /* t. 3, p. 111 (n° 2329) */
+                { id: "haj-01-09-16", titre: "Les prier derrière le Maqâm d'Ibrâhîm", titre_ar: "وَبِالْمَقَامِ" }, /* t. 3, p. 111 */
+                { id: "haj-01-09-17", titre: "Invoquer Dieu entre la porte et la Pierre noire", titre_ar: "وَدُعَاءٌ بِالْمُلْتَزَمِ" }, /* t. 3, p. 112 (n° 2330) */
+                { id: "haj-01-09-18", titre: "Embrasser la Pierre et toucher l'angle yéménite aux tours suivants", titre_ar: "وَاسْتِلَامُ الْحَجَرِ وَالْيَمَانِيِّ بَعْدَ الْأَوَّلِ" }, /* t. 3, p. 112 (n° 2331) */
+                { id: "haj-01-09-19", titre: "S'en tenir à la parole du pèlerin enseignée par le Prophète", titre_ar: "وَاقْتِصَارٌ عَلَى تَلْبِيَةِ الرَّسُولِ" }, /* t. 3, p. 112 */
+                { id: "haj-01-09-20", titre: "Entrer à La Mecque de jour", titre_ar: "وَدُخُولُ مَكَّةَ نَهَارًا" }, /* t. 3, p. 112 */
+                { id: "haj-01-09-21", titre: "Entrer dans la Kaʿba, si l'on peut", titre_ar: "وَالْبَيْتِ" }, /* t. 3, p. 113 (n° 2332) */
+                { id: "haj-01-09-22", titre: "Celui qui vient de Médine entre par le haut de la ville", titre_ar: "وَمِنْ كَدَاءٍ لِمَدَنِيٍّ" }, /* t. 3, p. 113 */
+                { id: "haj-01-09-23", titre: "Et dans la mosquée par la porte des Banoû Chayba", titre_ar: "وَالْمَسْجِدِ مِنْ بَابِ بَنِي شَيْبَةَ" }, /* t. 3, p. 113 (n° 2333) */
+                { id: "haj-01-09-24", titre: "Il repart par le bas de la ville", titre_ar: "وَخُرُوجُهُ مِنْ كُدًى" }, /* sans « ص » ; al-Dardīr, t. 2, p. 42 */
+                { id: "haj-01-09-25", titre: "Tours finis après la prière de l'après-midi : prier les deux rakʿas après le coucher du soleil", titre_ar: "وَرُكُوعُهُ لِلطَّوَافِ بَعْدَ الْمَغْرِبِ قَبْلَ تَنَفُّلِهِ" }, /* t. 3, p. 114 */
+                { id: "haj-01-09-26", titre: "Et les prier dans la mosquée", titre_ar: "وَبِالْمَسْجِدِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 43 (n° 2334) */
+                { id: "haj-01-09-27", titre: "Presser aussi le pas si l'on commence tout près de La Mecque", titre_ar: "وَرَمَلُ مُحْرِمٍ مِنْ كَالتَّنْعِيمِ" }, /* t. 3, p. 115 (n° 2335) */
+                { id: "haj-01-09-28", titre: "Ou pendant le grand tour, pour qui n'a pas fait les tours de l'arrivée", titre_ar: "أَوْ بِالْإِفَاضَةِ لِمُرَاهَقٍ" }, /* t. 3, p. 115 (n° 2336) */
+                { id: "haj-01-09-29", titre: "Mais pas pour des tours en plus, ni pour ceux de l'adieu", titre_ar: "لَا تَطَوُّعٍ وَوَدَاعٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 43 (n° 2337) */
+                { id: "haj-01-09-30", titre: "Boire beaucoup d'eau de Zamzam, et en emporter", titre_ar: "وَكَثْرَةُ شُرْبِ مَاءِ زَمْزَمَ وَنَقْلُهُ" }, /* t. 3, p. 115 (n° 2338) */
+                { id: "haj-01-09-31", titre: "Faire ses trajets avec ses ablutions, propre et couvert", titre_ar: "وَلِلسَّعْيِ شُرُوطُ الصَّلَاةِ" } /* t. 3, p. 117 (n° 2339) */
               ]
             }
           ]
