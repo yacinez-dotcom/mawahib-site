@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 15 — v1.0
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 15 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
-   Ce fichier : suite de haj-01-p14.js — haj-01-17 (la compensation), à partir de la fiche 15.
+   Ce fichier : suite de haj-01-p14.js — haj-01-17 (la compensation), à partir de la fiche 15, puis haj-01-18 (l'intimité du couple).
    v1.0 : unité 411 — haj-01-17-15 à -22 (Mawāhib, t. 3, p. 165–166 ; al-Dardīr / al-Dasūqī, t. 2, p. 66–67)
           (2026-12-31) ; n° 2534 à 2538 ; témoins : al-Kharashī et al-ʿAdawī (91/710–712), al-Mawwāq (21611/1264–1267),
-          ʿUlaysh (21614/848–851), at-Tawḍīḥ (14442/1179–1181). */
+          ʿUlaysh (21614/848–851), at-Tawḍīḥ (14442/1179–1181).
+   v1.1 : unité 412 — haj-01-17-23 à -25, la synthèse haj-01-17-syn, haj-01-18-01 à -05 (Mawāhib, t. 3, p. 166–168 ;
+          al-Dardīr / al-Dasūqī, t. 2, p. 67–68) (2026-12-31) ; n° 2539 à 2542 ; témoins : al-Kharashī et al-ʿAdawī (91/711–713),
+          al-Mawwāq (21611/1267–1268), ʿUlaysh (21614/851–852), at-Tawḍīḥ (14442/1138–1143). */
 App.data.ajouterFiches([
   /* Unité 411 — haj-01-17-15 à -22 : une seule compensation, le vêtement, la prière, l'excuse, le mouton, les six pauvres */
   {
@@ -388,6 +391,405 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 67 (Shamela 21604, page 617) ; témoins : al-Kharashī et al-ʿAdawī (91/711–712) ; al-Mawwāq (21611/1267) ; ʿUlaysh (21614/850–851)."
     ],
     verification: "verifie"
+  },
+  /* Unité 412 — haj-01-17-23 à -25 et synthèse ; haj-01-18-01 à -05 : jeûne, lieu, repas ; ce qui annule le pèlerinage */
+  {
+    id: "haj-01-17-23",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 23,
+    titre: "Troisième choix : trois jours de jeûne",
+    titre_ar: "أَوْ صِيَامُ ثَلَاثَةِ أَيَّامٍ وَلَوْ أَيَّامَ مِنًى",
+    objectif: "Connaître le troisième choix de la compensation.",
+    matn: "أَوْ صِيَامُ ثَلَاثَةِ أَيَّامٍ وَلَوْ أَيَّامَ مِنًى",
+    regle_pratique: "Troisième choix : jeûner trois jours. Tu peux même jeûner pendant les trois jours qui suivent la fête du sacrifice, alors que le jeûne y est d'habitude écarté.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La compensation reste due ; on peut encore choisir le mouton ou les six pauvres."
+    },
+    explication: "C'est la porte de ceux qui n'ont rien. Pas de troupeau, pas de sac de riz ? Tu as un ventre, cela suffit. Et si tu as tout le reste, cette porte est ouverte pour toi aussi, car on ne vérifie pas tes comptes. Quelque chose me plaît dans ces trois jours : six pauvres mangent, ou bien c'est toi qui as faim comme eux. Dans les deux cas, on s'est rapproché. Quant aux jours de Minā, al-Ḥaṭṭāb fronce les sourcils. Khalīl n'avait-il pas dit autre chose dans le chapitre du jeûne ? Il compare, il note l'écart, puis il remarque que la permission vient d'al-Moudawwana. Et il referme le livre.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Il jeûne où il veut ; et il peut le faire pendant les jours où l'on jette les cailloux.", statut: "non_precise" },
+      { auteur: "al-Mawwāziyya (par al-Mawwāq, d'après al-Lakhmī)", avis: "Jeûner ces jours-là est déconseillé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَوْ صِيَامُ ثَلَاثَةِ أَيَّامٍ وَلَوْ أَيَّامَ مِنًى خِلَافًا لِمَنْ قَالَ بِالْمَنْعِ فِيهَا », trois jours, même les jours de Minā, contre ceux qui l'interdisent (al-Dardīr) : le deuxième, le troisième et le quatrième jour de la fête (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb relève que cette permission ne s'accorde pas avec ce que Khalīl laisse entendre dans son chapitre sur le jeûne ; il rappelle qu'elle est attribuée à al-Moudawwana.",
+    tanbihat: [
+      "Si l'on doit la compensation avant le jour de ʿArafa et que l'on veut jeûner, on jeûne avant ce jour (al-Lakhmī, par al-Mawwāq)."
+    ],
+    divergences: [
+      "Jeûner les jours de Minā pour une compensation : permis (al-Moudawwana), déconseillé (al-Mawwāziyya), ou interdit (avis rapporté sans nom par al-Dardīr)."
+    ],
+    exemple: "Le frigo de Théo contient une moutarde et un citron. Il a tout donné pour ce voyage, jusqu'au vélo. Alors, quand il fait le compte de sa compensation, il rit un peu jaune. « Un mouton ! » dit-il au citron. Sa grand-mère Raymonde, au téléphone, l'entend refermer la porte. « Tu ne manges pas ? » « Je jeûne, mamie. Trois jours. » « Tu es puni ? » Il réfléchit, le front contre le frigo froid. « Non. Je rends quelque chose. » Un silence sur la ligne. « Et le quatrième jour ? » « Le quatrième, je mange. » « Quoi ? » Il rouvre, il regarde encore une fois. « Un citron à la moutarde. » Le soir même, il y a un paquet devant sa porte, encore chaud.",
+    erreurs_frequentes: [
+      "Croire que le jeûne est réservé aux pauvres.",
+      "Croire que l'on peut jeûner à la place d'un autre : haj-01-17-01."
+    ],
+    termes: [
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." },
+      { ar: "أَيَّامُ التَّشْرِيقِ", translit: "ayyâmou t-tachrîq", def: "Les jours qui suivent le jour du sacrifice ; le dernier est le quatrième jour de la fête." }
+    ],
+    quiz: [
+      { q: "Combien de jours jeûne-t-on pour une compensation ?", choix: ["Trois", "Dix", "Six", "Un"], bonne: 0, explication: "« أَوْ صِيَامُ ثَلَاثَةِ أَيَّامٍ » (Khalīl)." },
+      { q: "Peut-on jeûner les trois jours qui suivent la fête, pour cette raison ?", choix: ["Non, jamais", "Un seul des trois", "Oui", "Seulement la nuit"], bonne: 2, explication: "« وَلَوْ أَيَّامَ مِنًى » (Khalīl)." },
+      { q: "Mise en situation : Théo est riche, mais il préfère jeûner. Que lui dis-tu ?", choix: ["« Les riches doivent un mouton »", "« C'est permis, tu choisis »", "« Jeûne trente jours »", "« Fais les trois »"], bonne: 1, explication: "La compensation est « عَلَى التَّخْيِيرِ », au choix (Ibn ʿArafa, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "166" },
+    alertes: [
+      "Ces pages ne précisent pas si les trois jours doivent se suivre. Demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 67 (Shamela 21604, page 617) ; témoins : al-Kharashī (91/711–712) ; al-Mawwāq (21611/1267) ; ʿUlaysh (21614/851)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-24",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 24,
+    titre: "Où l'on veut, quand on veut",
+    titre_ar: "وَلَمْ يَخْتَصَّ بِزَمَانٍ أَوْ مَكَانٍ إلَّا أَنْ يَنْوِيَ بِالذِّبْحِ الْهَدْيَ فَكَحُكْمِهِ",
+    objectif: "Savoir où et quand donner sa compensation.",
+    matn: "وَلَمْ يَخْتَصَّ بِزَمَانٍ أَوْ مَكَانٍ إلَّا أَنْ يَنْوِيَ بِالذِّبْحِ الْهَدْيَ فَكَحُكْمِهِ",
+    regle_pratique: "Donne ta compensation où tu veux et quand tu veux : à La Mecque, à Minā, ou une fois rentré chez toi. Seule exception : si tu décides de faire de ta bête une bête du pèlerinage, elle s'offre alors à Minā ou à La Mecque.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien : on est libre du lieu et du moment."
+    },
+    explication: "Les pauvres de La Mecque ne sont pas les seuls à avoir faim. Ibn al-Mawwāz fait une remarque de lecteur attentif : le Coran donne une adresse aux bêtes du pèlerinage, et à la compensation, il n'en donne aucune. Dieu ne l'a pas dit, donc tu es libre. Rentre chez toi, ouvre ta porte, regarde qui habite en face. Peut-être que tes six pauvres sont dans ta rue. Mais si tu veux donner plus de solennité à ta bête, si tu dis en toi-même : celle-ci, je l'offre comme une bête du pèlerinage, alors elle entre dans une autre maison, avec d'autres horaires. Et là, tu suis les horaires. On est libre de choisir une règle, pas de la choisir à moitié.",
+    aqwal: [
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "Il égorge où il veut, de nuit ou de jour, dans son pays aussi. De même pour les repas et le jeûne : Dieu n'a pas fixé de lieu à la compensation.", statut: "non_precise" },
+      { auteur: "al-Bājī et Ibn Shās (par al-Dasūqī)", avis: "Vouloir en faire une bête du pèlerinage suffit pour qu'elle en suive les règles.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَلَمْ يَخْتَصَّ… بِأَنْوَاعِهَا الثَّلَاثَةِ بِزَمَانٍ كَأَيَّامِ مِنًى أَوْ مَكَانٍ كَمَكَّةَ أَوْ مِنًى », aucun des trois choix n'a de moment ni de lieu fixé (al-Dardīr) ; sauf la bête que l'on veut offrir comme bête du pèlerinage : l'intention seule suffit, « وَالْمُعْتَمَدُ » (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb précise : même offerte comme bête du pèlerinage, elle n'en suit les règles que pour le lieu et le moment. On n'en mange toujours pas.",
+    tanbihat: [
+      "Payer avant d'avoir fait le geste ne compte pas (Zarroūq, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Pour en faire une bête du pèlerinage : l'intention suffit (al-Bājī, Ibn Shās, al-Dardīr), ou il faut lui mettre un collier ou une marque (avis rapporté sans nom par al-Dardīr)."
+    ],
+    exemple: "L'avion est rentré depuis une semaine, et le papier est toujours aimanté sur le frigo : « six repas ». Lorette passe devant chaque matin, avec un petit pincement. « C'est trop tard, dit-elle, il fallait le faire là-bas. » Hakim boit son café debout, il regarde par la fenêtre. En bas, devant la boulangerie, ils sont toujours les mêmes, le monsieur au bonnet rouge, la jeune femme avec le chien. « Qui a dit ça ? » « Dit quoi ? » « Là-bas. » Elle ne sait pas. Elle regarde aussi. Ils comptent ensemble, à voix basse. Quatre. Et les deux sur le banc. « Six », disent-ils en même temps. Elle décroche le papier du frigo, et elle attrape son manteau.",
+    erreurs_frequentes: [
+      "Abandonner une compensation parce qu'on est rentré.",
+      "Payer d'avance, avant même d'avoir fait le geste."
+    ],
+    termes: [
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Où peut-on nourrir ses six pauvres ?", choix: ["À La Mecque seulement", "À Minā seulement", "À Médine", "Où l'on veut"], bonne: 3, explication: "« وَلَمْ يَخْتَصَّ بِزَمَانٍ أَوْ مَكَانٍ » (Khalīl)." },
+      { q: "Peut-on payer avant de faire le geste interdit ?", choix: ["Oui, c'est plus prudent", "Non, cela ne compte pas", "Oui, à Minā", "Oui, en jeûnant"], bonne: 1, explication: "« وَلَوْ افْتَدَى مِنْ شَيْءٍ قَبْلَ فِعْلِهِ لَمْ يُجْزِهِ » (Zarroūq, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Lorette est rentrée chez elle sans avoir donné ses six repas. Que fait-elle ?", choix: ["Elle les donne dans sa ville", "Elle retourne à La Mecque", "Elle ne doit plus rien", "Elle attend l'année suivante"], bonne: 0, explication: "« وَكَذَلِكَ الْإِطْعَامُ وَالصِّيَامُ حَيْثُ شَاءَ مِنْ الْبِلَادِ » (Ibn al-Mawwāz, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "166" },
+    alertes: [
+      "Al-Mawwāq écrit « أَوْ بِمَكَانٍ ». Même sens (n° 2475).",
+      "Texte d'al-Mawwāq (21611/1267) : « ثُمَّ يَنْحَرُهُ إذَا قَلَّدَهُ إلَّا بِمِنًى أَوْ بِمَكَّةَ » (« il l'égorge, sauf à Minā ou à La Mecque ») ; lire « ثُمَّ لَا يَنْحَرُهُ », « il ne l'égorge qu'à » ces deux endroits (al-Dardīr) (n° 2539). Le sens s'inverse.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 67 (Shamela 21604, page 617) ; témoins : al-Kharashī et al-ʿAdawī (91/712) ; al-Mawwāq (21611/1267) ; ʿUlaysh (21614/851)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-25",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 25,
+    titre: "Un déjeuner et un dîner ne remplacent pas la mesure",
+    titre_ar: "وَلَا يُجْزِئُ غَدَاءٌ وَعَشَاءٌ إنْ لَمْ يَبْلُغْ مُدَّيْنِ",
+    objectif: "Savoir si l'on peut inviter les pauvres à manger au lieu de donner une mesure.",
+    matn: "وَلَا يُجْزِئُ غَدَاءٌ وَعَشَاءٌ إنْ لَمْ يَبْلُغْ مُدَّيْنِ",
+    regle_pratique: "Inviter six pauvres à déjeuner et à dîner ne suffit pas, sauf si chacun a bien reçu, en tout, la valeur de deux moudds de nourriture. Le plus sûr est de donner la mesure elle-même.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Des repas trop petits ne comptent pas pour la compensation, tant que la mesure n'est pas atteinte."
+    },
+    explication: "Quoi, je les invite à ma table, je leur sers deux repas chauds, je fais la vaisselle, et cela ne compterait pas ? C'est vexant. Mais fais le calcul avec al-ʿAdawī : ce qu'un homme mange dans sa journée tient à peu près dans un moudd. Un déjeuner et un dîner, c'est une journée. Or on t'en demande deux ! Ton invité est reparti content, il lui manque demain. C'est cela que la mesure voyait, et que ta gentillesse ne voyait pas. Rien ne t'empêche de faire les deux, remarque bien. Invite-les, sers-les, et glisse-leur un sac en partant. On peut être généreux et exact en même temps. C'est rare, et c'est très beau.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Le déjeuner et le dîner ne suffisent pas, car le Prophète a parlé de deux moudds.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "Sauf s'ils atteignent cette mesure.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَلَا يُجْزِئُ عَنْ الْإِطْعَامِ غَدَاءٌ وَعَشَاءٌ… إنْ لَمْ يَبْلُغْ مَا ذُكِرَ مُدَّيْنِ لِكُلِّ وَاحِدٍ عَلَى انْفِرَادِهِ وَإِلَّا أَجْزَأَ », cela ne suffit pas, sauf si chacun a atteint deux moudds (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Deux déjeuners, ou deux dîners, c'est pareil (al-Dasūqī, ʿUlaysh).",
+      "Un seul repas suffit aussi, s'il atteint la mesure pour chacun (al-Dasūqī)."
+    ],
+    divergences: [
+      "Al-Moudawwana refuse sans réserve ; Ashhab accepte si la mesure est atteinte. On se demande s'il l'explique ou s'il la contredit (al-ʿAdawī)."
+    ],
+    exemple: "Marianne a cuisiné toute la journée. Il y a des nappes, des bougies, et six invités un peu intimidés qui n'osent pas toucher aux serviettes. Au dessert, on rit, quelqu'un chante. Quand la porte se referme, elle s'affale sur une chaise, épuisée, radieuse. « Et voilà ma compensation. » Farès range les assiettes. Il hésite. « C'était magnifique », dit-il. « Mais ? » « Mais il manque demain. » Elle le regarde, elle regarde la porte. Puis elle se relève d'un bond, elle attrape les six sacs de riz qu'il avait préparés derrière le canapé. « Tu ne pouvais pas le dire avant le dessert ? » crie-t-elle dans l'escalier. « Ils riaient ! » répond-il. Et il descend derrière elle, trois sacs sous chaque bras.",
+    erreurs_frequentes: [
+      "Compter un repas partagé sans savoir ce que chacun a reçu.",
+      "Renoncer à inviter : on peut faire les deux."
+    ],
+    termes: [
+      { ar: "مُدّ", translit: "moudd", def: "Mesure de volume : ce que contiennent deux mains réunies, de taille moyenne, ni fermées ni étalées." },
+      { ar: "مِسْكِين", translit: "miskîn", def: "Démuni : celui qui n'a rien du tout. Certains savants en font un synonyme de « pauvre »." }
+    ],
+    quiz: [
+      { q: "Pourquoi un déjeuner et un dîner ne suffisent-ils pas, en général ?", choix: ["Il faut cuisiner soi-même", "Il faut de la viande", "Ils ne font qu'une journée, et l'on doit deux moudds", "Il faut manger avec eux"], bonne: 2, explication: "« وَهُمَا قَدْرُ أَكْلِ الشَّخْصِ فِي يَوْمَيْنِ » (al-ʿAdawī)." },
+      { q: "Quand ces repas suffisent-ils ?", choix: ["Si chacun a reçu deux moudds", "S'ils sont chauds", "S'ils sont servis à La Mecque", "Jamais, dit al-Dardīr"], bonne: 0, explication: "« إنْ لَمْ يَبْلُغْ مُدَّيْنِ » (Khalīl) : s'ils les atteignent, cela suffit." },
+      { q: "Mise en situation : Marianne a offert un seul dîner à six pauvres. Que lui conseilles-tu ?", choix: ["De s'arrêter là", "De les inviter à chanter", "De tout recommencer à Minā", "De leur compléter la mesure"], bonne: 3, explication: "Il faut deux moudds « لِكُلِّ وَاحِدٍ عَلَى انْفِرَادِهِ », pour chacun (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "166" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Al-Kharashī n'imprime pas « إنْ لَمْ يَبْلُغْ مُدَّيْنِ » à cet endroit, mais il l'explique plus bas. Le sens change (n° 2476).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 67–68 (Shamela 21604, pages 617–618) ; témoins : al-Kharashī et al-ʿAdawī (91/712) ; al-Mawwāq (21611/1267) ; ʿUlaysh (21614/851)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-syn",
+    type: "synthese",
+    kitab: "haj", bab: "01", fasl: "17",
+    titre: "La compensation : quand, combien, comment",
+    quiz: [
+      { q: "Qu'est-ce qui fait devoir une compensation ?", choix: ["Une mauvaise pensée", "Un confort, ou une gêne que l'on enlève", "Un retard", "Une dispute"], bonne: 1, explication: "« فِيمَا يُتَرَفَّهُ بِهِ أَوْ يُزِيلُ أَذًى » (Khalīl). Fiche 11." },
+      { q: "Un seul ongle, coupé sans raison, coûte :", choix: ["Un mouton", "Trois jours de jeûne", "Rien", "Une poignée de nourriture"], bonne: 3, explication: "« وَفِي الظُّفُرِ الْوَاحِدِ لَا لِإِمَاطَةِ الْأَذَى حَفْنَةٌ » (Khalīl). Fiche 07." },
+      { q: "Les trois choix de la compensation :", choix: ["Un mouton, six pauvres, ou trois jours de jeûne", "Un mouton, puis six pauvres, puis dix jours", "Une prière, un jeûne, une aumône", "Un chameau, une vache, un mouton"], bonne: 0, explication: "« وَهِيَ نُسُكٌ بِشَاةٍ فَأَعْلَى أَوْ إطْعَامُ سِتَّةِ مَسَاكِينَ… أَوْ صِيَامُ ثَلَاثَةِ أَيَّامٍ » (Khalīl). Fiches 21 à 23." },
+      { q: "Mise en situation : un malade doit se couvrir la tête. Que lui dis-tu ?", choix: ["« Refuse, c'est un péché »", "« Couvre-toi, tu ne dois rien »", "« Couvre-toi sans crainte, et donne une compensation »", "« Rentre chez toi »"], bonne: 2, explication: "« وَلَمْ يَأْثَمْ إنْ فَعَلَ لِعُذْرٍ » (Khalīl). Fiche 20." },
+      { q: "Quelqu'un rase un pèlerin endormi. Qui paie ?", choix: ["Le pèlerin", "Celui qui l'a rasé", "Personne", "Les témoins"], bonne: 1, explication: "« كَأَنْ حَلَقَ رَأْسَهُ » (Khalīl). Fiches 03 et 05." },
+      { q: "Bonnet, chemise et parfum mis au même moment :", choix: ["Trois compensations", "Aucune", "Deux", "Une seule"], bonne: 3, explication: "« أَوْ تَعَدَّدَ مُوجِبُهَا بِفَوْرٍ » (Khalīl). Fiche 15." },
+      { q: "Un homme enfile un manteau et le retire aussitôt :", choix: ["Il ne doit rien", "Il doit une compensation", "Il doit une bête", "Il doit une poignée"], bonne: 0, explication: "« لَا إنْ نَزَعَ مَكَانَهُ » (Khalīl). Fiche 18." },
+      { q: "Mise en situation : une pèlerine est rentrée chez elle sans avoir payé sa compensation. Que fait-elle ?", choix: ["Plus rien, c'est trop tard", "Elle repart à La Mecque", "Elle la donne chez elle", "Elle refait son pèlerinage"], bonne: 2, explication: "« وَلَمْ يَخْتَصَّ بِزَمَانٍ أَوْ مَكَانٍ » (Khalīl). Fiche 24." }
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-18-01",
+    kitab: "haj", bab: "01", fasl: "18", ordre: 1,
+    titre: "Le couple renonce à l'intimité",
+    titre_ar: "وَالْجِمَاعُ وَمُقَدِّمَاتُهُ",
+    objectif: "Savoir à quoi un couple renonce pendant le pèlerinage.",
+    matn: "وَالْجِمَاعُ وَمُقَدِّمَاتُهُ",
+    regle_pratique: "En état de pèlerinage, mari et femme renoncent aux rapports, et à tout ce qui les prépare : baisers, caresses, paroles de désir. Se tenir la main pour s'aider, ou s'embrasser pour se dire au revoir, sans désir, reste permis.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Selon le geste et le moment : rien d'autre que la faute, une bête à offrir, ou un pèlerinage à refaire. Voir les fiches suivantes."
+    },
+    explication: "Ce n'est pas que l'amour soit sale. Personne, dans ces livres, ne dit cela. C'est qu'il y a un temps pour regarder l'autre, et un temps pour regarder ensemble dans la même direction. Pendant quelques jours, vous êtes deux pèlerins. Vous portez les sacs, vous partagez l'eau, vous vous perdez dans la foule et vous vous retrouvez. Et la règle est fine : elle ne vise pas la main, elle vise le désir. La même main, posée sur le même bras, pour traverser la rue ? Rien. Qui sait, vous vous parlerez peut-être plus que d'habitude. Quant au baiser sur la bouche, que l'on donne d'habitude par désir, les savants ne discutent même pas : après.",
+    aqwal: [
+      { auteur: "al-Bājī (par al-Ḥaṭṭāb)", avis: "Tout plaisir pris avec sa femme est interdit au pèlerin. Un baiser se donne par plaisir. Toucher sa main, non : interdit si c'est par plaisir, permis sinon.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "Le verset « pas de rapports, ni de perversité » englobe tout ce qui les prépare, même les paroles. Personne ne permet le baiser, ni au vieillard ni à un autre.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَحَرُمَ عَلَيْهِمَا الْجِمَاعُ وَمُقَدِّمَاتُهُ وَلَوْ عُلِمَتْ السَّلَامَةُ », interdits à l'homme et à la femme, avec ce qui les prépare, même si l'on est sûr de soi (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb : tout ce qui prépare les rapports est interdit, et tout suit la même règle, pas seulement le baiser.",
+    tanbihat: [
+      "Un baiser d'adieu ou de tendresse, sans désir, fait exception (al-Kharashī, al-Dasūqī)."
+    ],
+    divergences: [
+      "Quand on est sûr de se maîtriser : interdit (al-Dardīr), ou seulement déconseillé, comme pendant le jeûne (al-Oujhoūrī, par al-Dasūqī)."
+    ],
+    exemple: "Trente et un ans de mariage, et ils dorment dans des dortoirs séparés. Le soir, ils se retrouvent en bas, sur le muret, avec deux verres de thé. Constance a les pieds gonflés. Victor a pris un coup de soleil sur le crâne. Ils ne disent rien pendant un long moment. « Tu as pensé à quoi, aujourd'hui ? » demande-t-il. Elle lui raconte. Sa mère, une vieille dispute, une chose qu'elle n'avait jamais dite. Il écoute, il ne coupe pas. Autour d'eux, la foule passe comme un fleuve. Quand elle se lève, elle vacille un peu, et il lui tend la main. Elle la prend, le temps de retrouver l'équilibre. Puis chacun remonte de son côté. « À demain », dit-elle. Il a l'air d'avoir vingt ans.",
+    erreurs_frequentes: [
+      "Croire que l'on ne peut plus se toucher du tout.",
+      "Se dire qu'un baiser ne compte pas, puisqu'on se maîtrise."
+    ],
+    termes: [
+      { ar: "جِمَاع", translit: "jimâʿ", def: "Rapport conjugal." },
+      { ar: "قُبْلَة", translit: "qoubla", def: "Baiser ; sur la bouche, il annule les ablutions même sans plaisir." }
+    ],
+    quiz: [
+      { q: "Que fait un couple en état de pèlerinage ?", choix: ["Il vit comme d'habitude", "Il renonce aux rapports et à ce qui les prépare", "Il ne se parle plus", "Il divorce pour quelques jours"], bonne: 1, explication: "« وَالْجِمَاعُ وَمُقَدِّمَاتُهُ » (Khalīl)." },
+      { q: "Prendre la main de sa femme pour l'aider à marcher, sans désir :", choix: ["Est permis", "Est interdit", "Coûte une bête", "Annule le pèlerinage"], bonne: 0, explication: "« وَمَا كَانَ لِغَيْرِ لَذَّةٍ فَمُبَاحٌ » (al-Bājī, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Victor embrasse sa femme sur le front pour lui dire au revoir, sans désir. Que lui dis-tu ?", choix: ["« Ton pèlerinage est annulé »", "« Une bête »", "« Une compensation »", "« Ce n'est pas interdit »"], bonne: 3, explication: "« وَيُسْتَثْنَى مِنْ ذَلِكَ الْقُبْلَةُ لِوَدَاعٍ أَوْ رَحْمَةٍ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "166–168" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 68 (Shamela 21604, page 618) ; témoins : al-Kharashī (91/712) ; al-Mawwāq (21611/1267) ; ʿUlaysh (21614/851)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-18-02",
+    kitab: "haj", bab: "01", fasl: "18", ordre: 2,
+    titre: "Le rapport annule le pèlerinage, même par oubli",
+    titre_ar: "وَأَفْسَدَ مُطْلَقًا",
+    objectif: "Savoir qu'un rapport peut annuler le pèlerinage.",
+    matn: "وَأَفْسَدَ مُطْلَقًا",
+    regle_pratique: "Un rapport conjugal annule le pèlerinage ou la ʿoumra, même par oubli ou par ignorance, s'il a lieu avant un certain moment, expliqué dans les fiches 04, 05 et 07. Il faut alors terminer ce pèlerinage, le refaire, et offrir une bête.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Pèlerinage annulé : on le termine quand même, on le refait, et on offre une bête."
+    },
+    explication: "Voici donc ce qui annule. Le parfum, la chemise, les cheveux : tout cela se répare avec six repas. Ceci, non. Et l'on ne te demande pas si tu avais oublié. Dure, cette phrase, surtout pour un oubli. D'autres écoles sont plus souples, et at-Tawḍīḥ le signale. Mais si cela t'est arrivé, écoute surtout la suite : tu n'es pas chassé. Tu restes pèlerin, tu continues avec les autres, tu iras au bout, et tu reviendras. Personne n'a besoin de savoir. Une chose encore, qui doit être dite clairement : celle ou celui que l'on a forcé n'a commis aucune faute. Les textes font peser les frais sur l'autre, nous y viendrons.",
+    aqwal: [
+      { auteur: "at-Tawḍīḥ (Khalīl)", avis: "Tous les savants sont d'accord : un rapport volontaire avant ʿArafa annule le pèlerinage, et l'on doit une bête et un nouveau pèlerinage. L'oubli compte de même chez nous, à la différence d'al-Chāfiʿī, fondateur d'une autre école.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib et al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Volontairement, par oubli ou par ignorance, c'est la même chose.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَأَفْسَدَ الْجِمَاعُ الْحَجَّ وَالْعُمْرَةَ مُطْلَقًا وَلَوْ سَهْوًا أَوْ مُكْرَهًا », il annule le pèlerinage et la ʿoumra dans tous les cas, même par oubli ou sous la contrainte (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui a forcé une femme paie son nouveau pèlerinage, à elle : haj-01-18-17."
+    ],
+    divergences: [
+      "Rapport d'un garçon avant la puberté : il annule aussi (al-Dardīr) ; non, selon al-Bannānī, qui n'a trouvé personne pour le dire (par al-Dasūqī)."
+    ],
+    exemple: "Ils sont assis très droits devant le bureau de l'imam, à une chaise l'un de l'autre. C'est elle qui parle. Lui regarde le tapis. « Nous étions si fatigués. Nous n'avons pas pensé. » Elle s'arrête. L'imam a posé son stylo, il ne demande aucun détail. « Vous êtes venus me voir, dit-il. C'est déjà beaucoup. » Puis il explique, calmement, comme on explique un trajet : vous continuez, demain, avec les autres. Vous offrirez une bête. Et l'an prochain, vous reviendrez. « On ne nous renvoie pas ? » demande l'homme, d'une voix étranglée. « Vous renvoyer où ? » Dehors, le groupe s'est mis en route. Ils se lèvent. À la porte, la femme se retourne. « L'an prochain », répète-t-elle, et on dirait une promesse.",
+    erreurs_frequentes: [
+      "Croire que l'oubli excuse, dans cette école.",
+      "Tout abandonner et rentrer : il faut terminer (fiche 08)."
+    ],
+    termes: [
+      { ar: "إِفْسَادُ الْحَجِّ", translit: "ifsâdou l-hajj", def: "Rendre son pèlerinage invalide, par exemple par un rapport conjugal : on le termine quand même, puis on le refait." },
+      { ar: "جِمَاع", translit: "jimâʿ", def: "Rapport conjugal." }
+    ],
+    quiz: [
+      { q: "Un couple oublie qu'il est en état de pèlerinage et a un rapport, avant ʿArafa. Que devient leur pèlerinage ?", choix: ["Il reste valable", "Il coûte six repas", "Il est annulé", "Il devient une ʿoumra"], bonne: 2, explication: "« وَالنِّسْيَانُ عِنْدَنَا كَالْعَمْدِ » (at-Tawḍīḥ)." },
+      { q: "Que fait-on d'un pèlerinage annulé ainsi ?", choix: ["On rentre aussitôt", "On le termine, puis on le refait", "On le vend", "On n'en parle plus"], bonne: 1, explication: "« وَيُوجِبُ الْهَدْيَ وَالْقَضَاءَ » (at-Tawḍīḥ) ; et l'on termine d'abord : fiche 08." },
+      { q: "Mise en situation : une femme a été forcée. Qui porte la faute et les frais ?", choix: ["Celui qui l'a forcée", "Elle", "Les deux", "Personne"], bonne: 0, explication: "« وَإِحْجَاجُ مُكْرَهَتِهِ » (Khalīl) : c'est lui qui paie le nouveau pèlerinage de celle qu'il a forcée. Elle n'a commis aucune faute." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "166" },
+    alertes: [
+      "Mawāhib imprime « وَأُفْسِدَ » pour « وَأَفْسَدَ ». Même sens (n° 2477).",
+      "Si tu as subi une contrainte, tu n'es pas coupable. Parles-en à une personne de confiance.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 68 (Shamela 21604, page 618) ; témoins : al-Kharashī et al-ʿAdawī (91/712) ; al-Mawwāq (21611/1268) ; ʿUlaysh (21614/851–852) ; at-Tawḍīḥ (14442/1138)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-18-03",
+    kitab: "haj", bab: "01", fasl: "18", ordre: 3,
+    titre: "Le plaisir provoqué l'annule aussi",
+    titre_ar: "كَاسْتِدْعَاءِ مَنِيٍّ وَإِنْ بِنَظَرٍ",
+    objectif: "Savoir que le plaisir recherché seul a le même effet.",
+    matn: "كَاسْتِدْعَاءِ مَنِيٍّ وَإِنْ بِنَظَرٍ",
+    regle_pratique: "Rechercher le plaisir jusqu'à son terme, sans rapport, annule aussi le pèlerinage, que ce soit par des caresses, ou par un regard ou une pensée que l'on a entretenus. Ce qui arrive en dormant ne compte pas.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Pèlerinage annulé, comme pour un rapport : on le termine, on le refait, on offre une bête. Si rien n'est venu : fiche 06."
+    },
+    explication: "Un regard, on ne le choisit pas toujours. Une image passe, elle est là avant toi. De celle-là, on ne te demande pas grand-chose. Mais il y a une seconde où tu pourrais détourner la tête, et où tu ne le fais pas. Tout se joue dans cette seconde. Les savants emploient un mot simple : prolonger. Tu as gardé, tu as nourri, tu es allé jusqu'au bout ; ce n'était plus un accident. J'aime que la règle ne traite personne de monstre. Elle distingue le passant et celui qui s'installe. Et la nuit, quand ton corps vit sans toi ? Rien, écrit Ibn ʿArafa. Lave-toi, et repars. On ne juge pas un homme sur ses rêves.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Celui qui entretient une pensée, un regard ou un contact par désir, jusqu'au terme, a annulé son pèlerinage ; de même pour la femme.", statut: "non_precise" },
+      { auteur: "Ashhab (par at-Tawḍīḥ)", avis: "Pour une simple pensée, même menée à son terme, il ne doit qu'une bête.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Ce que l'on provoque exprès est comme un rapport ; ce qui vient en rêve ne compte pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « كَاسْتِدْعَاءِ مَنِيٍّ فَإِنَّهُ يَحْرُمُ وَيُفْسِدُ إنْ خَرَجَ وَإِنْ بِنَظَرٍ أَوْ فِكْرٍ اُسْتُدِيمَ », cela est interdit et annule, même par un regard ou une pensée que l'on a prolongés (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour une caresse ou un baiser, il n'est pas nécessaire d'avoir prolongé (al-Dardīr)."
+    ],
+    divergences: [
+      "Un regard ou une pensée entretenus jusqu'au terme : le pèlerinage est annulé (al-Moudawwana), ou il coûte une bête (Ashhab).",
+      "Quand le geste, d'habitude, n'a pas cet effet sur la personne : non annulé, mais une bête (al-Lakhmī) ; Sanad refuse cette idée pour le baiser (par al-Ḥaṭṭāb)."
+    ],
+    exemple: "Julien a posé son téléphone sur la table, écran contre le bois. Son ami Nils le regarde faire. « Tu attends un appel ? » « Non. Justement. » Il hésite. « C'est trop facile, là-dedans. Tu cherches l'heure de la prière, et dix minutes plus tard, tu ne sais plus ce que tu regardes. » Nils ne sourit pas. Il sort son téléphone à lui, il le retourne aussi, à côté de l'autre. Deux rectangles noirs. « Et pour l'heure de la prière ? » demande-t-il. Ils lèvent la tête. De l'autre côté de la rue, une très vieille pendule est accrochée au mur d'une pharmacie. « Elle retarde », dit Julien. « On se lèvera plus tôt », dit Nils.",
+    erreurs_frequentes: [
+      "Croire que seul un rapport annule le pèlerinage.",
+      "Se croire coupable d'un rêve."
+    ],
+    termes: [
+      { ar: "إِفْسَادُ الْحَجِّ", translit: "ifsâdou l-hajj", def: "Rendre son pèlerinage invalide, par exemple par un rapport conjugal : on le termine quand même, puis on le refait." }
+    ],
+    quiz: [
+      { q: "Un pèlerin fait un rêve, et se réveille dans l'état qui demande le grand lavage. Que devient son pèlerinage ?", choix: ["Il est annulé", "Il coûte une bête", "Il coûte six repas", "Rien ne change, il se lave"], bonne: 3, explication: "« وَالِاحْتِلَامُ لَغْوٌ » (Ibn ʿArafa, par al-Ḥaṭṭāb)." },
+      { q: "Qu'est-ce qui fait la gravité d'un regard, ici ?", choix: ["Sa couleur", "Sa distance", "De l'avoir prolongé jusqu'au terme", "De l'avoir eu le matin"], bonne: 2, explication: "« وَإِنْ بِنَظَرٍ أَوْ فِكْرٍ اُسْتُدِيمَ » (al-Dardīr)." },
+      { q: "Mise en situation : une image surprend Julien, il détourne aussitôt les yeux, et rien ne se passe. Que lui dis-tu ?", choix: ["« Ton pèlerinage est annulé »", "« Tu ne dois rien, continue »", "« Une bête »", "« Recommence demain »"], bonne: 1, explication: "Al-Ḥaṭṭāb rapporte que l'école ne voit pas d'annulation pour un regard qui n'est pas répété ; et ici, rien n'est arrivé." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "166–167" },
+    alertes: [
+      "Al-Kharashī n'imprime pas ces mots à leur place dans le texte de Khalīl, mais il les explique avec la fiche 02.",
+      "Texte d'al-Mawwāq (21611/1268) : « إنْ أَرَادَ الْمُحْرِمُ النَّظَرَ » (« s'il veut regarder ») ; lire « أَدَامَ », « s'il prolonge » (at-Tawḍīḥ, 14442/1142) (n° 2540). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 68 (Shamela 21604, page 618) ; témoins : al-Kharashī et al-ʿAdawī (91/712–713) ; al-Mawwāq (21611/1268) ; ʿUlaysh (21614/852) ; at-Tawḍīḥ (14442/1142–1143)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-18-04",
+    kitab: "haj", bab: "01", fasl: "18", ordre: 4,
+    titre: "Avant ʿArafa, dans tous les cas",
+    titre_ar: "إنْ وَقَعَ قَبْلَ الْوُقُوفِ مُطْلَقًا",
+    objectif: "Savoir que tout se joue autour du jour de ʿArafa.",
+    matn: "إنْ وَقَعَ قَبْلَ الْوُقُوفِ مُطْلَقًا",
+    regle_pratique: "Un rapport avant de se tenir à ʿArafa annule le pèlerinage dans tous les cas, même si tu avais déjà fait les tours de l'arrivée et les sept trajets.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Pèlerinage annulé : on le termine, on le refait, on offre une bête."
+    },
+    explication: "« Mais j'avais déjà fait la moitié ! » On comprend le cri. Tu es arrivé, tu as tourné sept fois, tu as marché entre les deux collines, tu avais mal aux pieds, et cela ne te protège pas ? Non. Le pèlerinage n'est pas une addition où chaque étape serait rangée dans un coffre. Il a un cœur, et ce cœur est ʿArafa. Tant que tu n'y es pas passé, rien n'est encore à l'abri. Al-Ḥaṭṭāb explique pourquoi Khalīl a pris la peine d'écrire « dans tous les cas » : après ʿArafa, on comptera les étapes, on fera des différences. Avant, aucune. Un seul mot, pour t'éviter une fausse espérance. Alors garde-toi, et ne compte pas les étapes.",
+    aqwal: [
+      { auteur: "al-Bājī (par al-Mawwāq)", avis: "Un rapport avant ʿArafa annule le pèlerinage, même par oubli.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « إنْ وَقَعَ قَبْلَ الْوُقُوفِ مُطْلَقًا فَعَلَ شَيْئًا بَعْدَ إحْرَامِهِ كَالْقُدُومِ وَالسَّعْيِ أَمْ لَا », avant ʿArafa, qu'il ait déjà fait quelque chose, comme les tours de l'arrivée et les trajets, ou non (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb explique le mot de Khalīl, « dans tous les cas » : avant les tours de l'arrivée et les sept trajets, après, ou entre les deux.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Sur la feuille de route, il y a des petites cases. Sofia les a dessinées elle-même. Les tours de l'arrivée : cochés. Les sept trajets : cochés, avec une étoile, parce qu'elle a eu une ampoule. Puis une grande case vide, entourée deux fois en rouge : ʿArafa. Son mari Amir se penche par-dessus son épaule. « On a fait le plus dur, non ? » Elle secoue la tête, elle pose le doigt sur la case rouge. « Le plus important n'est pas encore fait. » Il compte. Quatre jours. Il s'assoit à l'autre bout du banc, il lui tend une moitié d'orange, à bout de bras, avec un grand geste cérémonieux. Elle rit. « Quatre jours », dit-elle. « Quatre jours », répète-t-il. Et ils mangent chacun leur moitié.",
+    erreurs_frequentes: [
+      "Croire que les tours de l'arrivée mettent le pèlerinage à l'abri.",
+      "Confondre avec la ʿoumra, qui a sa propre règle : fiche 07."
+    ],
+    termes: [
+      { ar: "الْوُقُوفُ بِعَرَفَةَ", translit: "al-wouqoûfou bi-ʿarafa", def: "Fait de se tenir à ʿArafa au moment fixé : sans cela, pas de pèlerinage." },
+      { ar: "إِفْسَادُ الْحَجِّ", translit: "ifsâdou l-hajj", def: "Rendre son pèlerinage invalide, par exemple par un rapport conjugal : on le termine quand même, puis on le refait." }
+    ],
+    quiz: [
+      { q: "Un pèlerin a fait les tours de l'arrivée et les sept trajets. Un rapport avant ʿArafa :", choix: ["Coûte seulement une bête", "Ne coûte rien", "Coûte six repas", "Annule son pèlerinage"], bonne: 3, explication: "« قَبْلَ الْوُقُوفِ مُطْلَقًا » (Khalīl)." },
+      { q: "Pourquoi Khalīl écrit-il « dans tous les cas » ?", choix: ["Pour les hommes comme les femmes", "Pour faire joli", "Parce qu'avant ʿArafa, l'étape où l'on en est ne change rien", "Pour parler de la ʿoumra"], bonne: 2, explication: "« أَيْ سَوَاءٌ وَقَعَ قَبْلَ طَوَافِ الْقُدُومِ وَالسَّعْيِ أَوْ بَعْدَهُمَا أَوْ بَيْنَهُمَا » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Amir pense que « le plus dur est fait » et que l'interdit est levé. Que lui dis-tu ?", choix: ["« Attends : rien n'est à l'abri avant ʿArafa »", "« Tu as raison »", "« C'est permis la nuit »", "« C'est permis à Minā »"], bonne: 0, explication: "Avant ʿArafa, l'annulation vaut à toutes les étapes : « مُطْلَقًا » (Khalīl)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "167" },
+    alertes: [
+      "Mawāhib, al-Kharashī et al-Mawwāq n'impriment pas « إنْ وَقَعَ » (« si cela arrive »), et ʿUlaysh imprime « وَإِنْ وَقَعَ » (« même si »). Nous gardons « إنْ وَقَعَ » avec al-Dardīr. Le sens change (n° 2478).",
+      "Texte d'al-ʿAdawī (91/713) : « وَالسَّعْيُ رُكْنٌ وَطَوَافُ الْإِفَاضَةِ وَاجِبٌ » (« le grand tour est un simple devoir ») ; lire « وَطَوَافُ الْقُدُومِ », « les tours de l'arrivée » (al-Ḥaṭṭāb, 569/1276) (n° 2541). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 68 (Shamela 21604, page 618) ; témoins : al-Kharashī (91/713) ; al-Mawwāq (21611/1268) ; ʿUlaysh (21614/852) ; at-Tawḍīḥ (14442/1138)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-18-05",
+    kitab: "haj", bab: "01", fasl: "18", ordre: 5,
+    titre: "Après ʿArafa : annulé, ou une bête, selon le moment",
+    titre_ar: "أَوْ بَعْدَهُ إنْ وَقَعَ قَبْلَ إفَاضَةٍ وَعَقَبَةٍ يَوْمَ النَّحْرِ أَوْ قَبْلَهُ وَإِلَّا فَهَدْيٌ",
+    objectif: "Savoir ce qui change après ʿArafa.",
+    matn: "أَوْ بَعْدَهُ إنْ وَقَعَ قَبْلَ إفَاضَةٍ وَعَقَبَةٍ يَوْمَ النَّحْرِ أَوْ قَبْلَهُ وَإِلَّا فَهَدْيٌ",
+    regle_pratique: "Après ʿArafa, un rapport annule encore le pèlerinage si tu n'as fait ni le jet de cailloux de la grande stèle, ni le grand tour, et que le jour de la fête n'est pas fini. Si tu as fait l'un des deux, ou si ce jour est passé, ton pèlerinage reste valable, mais tu offres une bête.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Avant les deux gestes, jusqu'à la fin du jour de la fête : pèlerinage annulé. Ensuite, tant que l'un des deux manque : une bête, et parfois une ʿoumra (fiche 16)."
+    },
+    explication: "Imagine un pont. Tu as passé ʿArafa, tu es au milieu. Sur l'autre rive, deux portes : les cailloux de la grande stèle, et le grand tour. Dès que tu en as ouvert une, le pont ne peut plus s'écrouler sous toi. Tu peux encore t'y blesser, il faudra offrir une bête ; mais tu passeras. Et si le jour de la fête finit sans que tu aies ouvert aucune porte ? Là, surprise : le pèlerinage tient aussi. On s'est demandé pourquoi. Parce que ces deux gestes sont alors en retard, répond-on, et que ce que l'on rattrape a moins de force que ce que l'on fait à l'heure. Mais ne compte pas sur les surprises. Finis, et la porte s'ouvrira en grand.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par at-Tawḍīḥ)", avis: "S'il n'a fait ni l'un ni l'autre, le jour de la fête ou avant : annulé. Sinon, non.", statut: "mashhur" },
+      { auteur: "Aboū Mouṣʿab, rapportant Mālik (par at-Tawḍīḥ)", avis: "Après les cailloux, mais avant le grand tour, il est annulé aussi.", statut: "non_precise" },
+      { auteur: "Ibn al-Jallāb, rapportant Mālik (par at-Tawḍīḥ)", avis: "Après ʿArafa, il n'est annulé dans aucun cas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : annulé « إنْ وَقَعَ قَبْلَ طَوَافِ إفَاضَةٍ… وَرَمْيِ عَقَبَةٍ يَوْمَ النَّحْرِ أَوْ قَبْلَهُ », avant le grand tour et la grande stèle, le jour de la fête ou la nuit d'avant ; « وَإِلَّا… فَهَدْيٌ وَاجِبٌ وَلَا فَسَادَ », sinon, une bête obligatoire, sans annulation (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb souligne que les mots « ou avant » sont indispensables : sans eux, on croirait que seul le jour de la fête est concerné.",
+    tanbihat: [
+      "Quand les deux gestes sont faits, et les cheveux coupés, on ne doit plus rien (al-Kharashī).",
+      "Pour celui qui a retardé les sept trajets, le grand tour n'est complet qu'avec eux (al-Dardīr)."
+    ],
+    divergences: [
+      "Après les deux gestes, mais avant d'avoir coupé ses cheveux : une bête (al-Kharashī)."
+    ],
+    exemple: "C'est le matin de la fête. Le téléphone d'Odile affiche huit heures, elle est debout depuis la veille. Elle a jeté ses sept cailloux, elle a coupé une mèche de ses cheveux, elle tient à peine sur ses jambes. Son mari Armand rayonne. « C'est fini ! » « Pas tout à fait. Il reste le grand tour. » « On pourrait dormir d'abord. » Elle regarde le lit, à travers la porte ouverte. Un lit immense, blanc. Elle regarde la fenêtre, et au loin, les minarets. « Chacun dans sa chambre, alors, dit-elle. Et on se retrouve à midi pour y aller. » Il prend un air tragique. Puis il ramasse son oreiller, il s'en va dans le couloir, il se retourne. « À midi pile », dit-il. Elle dort déjà, debout.",
+    erreurs_frequentes: [
+      "Croire que tout redevient permis dès les cailloux jetés : le couple attend le grand tour.",
+      "Croire que « valable » veut dire « sans rien devoir »."
+    ],
+    termes: [
+      { ar: "جَمْرَةُ الْعَقَبَةِ", translit: "jamratou l-ʿaqaba", def: "La grande stèle de Minā, sur laquelle on jette sept cailloux le matin de la fête." },
+      { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "La nuit après ʿArafa, avant d'avoir rien fait d'autre, un rapport :", choix: ["Ne coûte rien", "Coûte seulement une bête", "Est permis", "Annule le pèlerinage"], bonne: 3, explication: "« يَوْمَ النَّحْرِ أَوْ قَبْلَهُ » (Khalīl) : la nuit d'avant est comprise." },
+      { q: "Le pèlerin a jeté ses cailloux, mais n'a pas fait le grand tour. Un rapport :", choix: ["Annule tout", "N'annule pas, mais il offre une bête", "Est permis", "Coûte une poignée de nourriture"], bonne: 1, explication: "« أَوْ بَعْدَ أَحَدِهِمَا فِي يَوْمِ النَّحْرِ فَهَدْيٌ وَاجِبٌ » (al-Dardīr)." },
+      { q: "Mise en situation : Armand a jeté ses cailloux et coupé ses cheveux ce matin. Quand retrouve-t-il sa vie de couple ?", choix: ["Tout de suite", "Dans un an", "Après le grand tour", "Au coucher du soleil"], bonne: 2, explication: "Tant que le grand tour n'est pas fait, un rapport coûte une bête (al-Dardīr) ; le grand tour lève cet interdit." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "167" },
+    alertes: [
+      "Al-Mawwāq n'imprime pas « أَوْ بَعْدَهُ », « ou après ». Le sens change (n° 2479).",
+      "Texte d'at-Tawḍīḥ (14442/1138) : « يَقَعَ قَبْلَهَا بَعْدَ يَوْمِ النَّحْرِ » (« avant elle ») ; lire « قَبْلَهُمَا », « avant les deux », comme il l'écrit à la page suivante (n° 2542). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 68 (Shamela 21604, page 618) ; témoins : al-Kharashī et al-ʿAdawī (91/713) ; al-Mawwāq (21611/1268) ; ʿUlaysh (21614/852) ; at-Tawḍīḥ (14442/1138–1139)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-411 */
+  /* FIN-UNITE-412 */
 ]);
