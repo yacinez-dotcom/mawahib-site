@@ -1,4 +1,4 @@
-/* Données — Manifeste — v1.113 — liste des fichiers de données chargés par le socle (B0), dans l'ordre.
+/* Données — Manifeste — v1.114 — liste des fichiers de données chargés par le socle (B0), dans l'ordre.
    Ajouter un bāb = créer data/lecons/<kitab>/<kitab>-<bab>.js puis ajouter son chemin ci-dessous.
    v1.3 : tah-01 découpé en parties de moins de 200 Ko (tah-01-p1.js à tah-01-p4.js), voir docs/contrat.md §5.
    v1.4 : ajout de tah-01-p5.js (unité 11).
@@ -111,7 +111,8 @@
    v1.110 : ajout de data/lecons/saw/saw-02-p1.js (unité 341, saw-02-01 ; saw-01-p7.js figé, bāb saw-01 complet).
    v1.111 : ajout de data/lecons/saw/saw-02-p2.js (unité 345, saw-02-03 ; saw-02-p1.js figé).
    v1.112 : ajout de data/plan-p5.js, suite du plan (le livre du pèlerinage), juste après data/plan-p4.js (unité 349).
-   v1.113 : ajout de data/glossaire-p4.js (suite du glossaire) et de data/lecons/haj/haj-01-p1.js (unité 350). */
+   v1.113 : ajout de data/glossaire-p4.js (suite du glossaire) et de data/lecons/haj/haj-01-p1.js (unité 350).
+   v1.114 : ajout de haj-01-p2.js (unité 355). */
 App.data.manifeste([
   'data/plan.js',
   'data/plan-p2.js',
@@ -233,5 +234,6 @@ App.data.manifeste([
   'data/lecons/saw/saw-01-p7.js',
   'data/lecons/saw/saw-02-p1.js',
   'data/lecons/saw/saw-02-p2.js',
-  'data/lecons/haj/haj-01-p1.js'
+  'data/lecons/haj/haj-01-p1.js',
+  'data/lecons/haj/haj-01-p2.js'
 ]);
