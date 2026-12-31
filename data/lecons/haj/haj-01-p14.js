@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 14 — v1.2
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 14 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p13.js — haj-01-16 (l'huile, les poils, le parfum), à partir de la fiche 9, puis haj-01-17 (la compensation).
@@ -10,7 +10,10 @@
           ʿUlaysh (21614/839–842), at-Tawḍīḥ (14442/1164–1171).
    v1.2 : unité 409 — haj-01-16-25, -26, la synthèse haj-01-16-syn, haj-01-17-01 à -06 (Mawāhib, t. 3, p. 161–163 ;
           al-Dardīr / al-Dasūqī, t. 2, p. 63–64) (2026-12-31) ; n° 2525 à 2527 ; témoins : al-Kharashī et al-ʿAdawī (91/707–708),
-          al-Mawwāq (21611/1259–1261), ʿUlaysh (21614/843–845), at-Tawḍīḥ (14442/1166–1169). */
+          al-Mawwāq (21611/1259–1261), ʿUlaysh (21614/843–845), at-Tawḍīḥ (14442/1166–1169).
+   v1.3 : unité 410 — haj-01-17-07 à -14 (Mawāhib, t. 3, p. 163–165 ; al-Dardīr / al-Dasūqī, t. 2, p. 64–66)
+          (2026-12-31) ; n° 2528 à 2533 ; témoins : al-Kharashī et al-ʿAdawī (91/708–710), al-Mawwāq (21611/1261–1265),
+          ʿUlaysh (21614/845–848), at-Tawḍīḥ (14442/1166–1178). */
 App.data.ajouterFiches([
   /* Unité 407 — haj-01-16-09 à -16 : manteau d'une femme, huile, ongles et poils, mains, parfum */
   {
@@ -1176,6 +1179,402 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 64 (Shamela 21604, page 614) ; témoins : al-Kharashī et al-ʿAdawī (91/708) ; al-Mawwāq (21611/1261) ; ʿUlaysh (21614/844–845)."
     ],
     verification: "verifie"
+  },
+  /* Unité 410 — haj-01-17-07 à -14 : ongle, poils, poux, petites bêtes, la règle générale, henné, bain, une seule pour tout */
+  {
+    id: "haj-01-17-07",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 7,
+    titre: "Un seul ongle, sans raison : une poignée de nourriture",
+    titre_ar: "وَفِي الظُّفُرِ الْوَاحِدِ لَا لِإِمَاطَةِ الْأَذَى حَفْنَةٌ",
+    objectif: "Savoir ce que coûte un ongle coupé.",
+    matn: "وَفِي الظُّفُرِ الْوَاحِدِ لَا لِإِمَاطَةِ الْأَذَى حَفْنَةٌ",
+    regle_pratique: "Tu as coupé un seul ongle, sans raison, en état de pèlerinage ? Donne une poignée de nourriture. S'il te gênait, ou si tu en as coupé plusieurs d'un coup, c'est une compensation entière. S'il était cassé, tu ne dois rien.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une poignée de nourriture pour un seul ongle coupé sans raison. Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, pour un ongle qui gênait, ou pour plusieurs."
+    },
+    explication: "Un ongle, trois prix. Il s'est cassé : rien. Tu t'ennuyais, tu l'as coupé : une poignée de riz. Il te gênait, il accrochait partout : un mouton ! Attends, c'est le monde à l'envers ? Celui qui avait une raison paie plus que celui qui n'en avait pas ? Oui, et relis bien : la compensation n'est pas une amende. Elle est la contrepartie d'un soulagement. Celui qui joue avec un ongle n'a rien gagné. Celui qui l'enlève parce qu'il n'en pouvait plus a retrouvé la paix, et cette paix a un prix. Quand tu auras compris cela, tu auras compris presque tout ce chapitre. Le reste, ce sont des doigts.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "S'il coupe un ongle pour se débarrasser d'une gêne, il donne une compensation ; sinon, de la nourriture.", statut: "non_precise" },
+      { auteur: "al-Bājī (par al-Ḥaṭṭāb)", avis: "La gêne, c'est un ongle trop long qui agace, ou un doigt malade que l'on ne peut soigner autrement.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "S'il coupe un ongle, donne la nourriture, puis en coupe un autre, il donne de nouveau de la nourriture. D'un seul coup, c'est différent.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَفِي قَلْمِ الظُّفُرِ الْوَاحِدِ لَا لِإِمَاطَةِ الْأَذَى وَلَا لِكَسْرِهِ… حَفْنَةٌ مِنْ طَعَامٍ وَفِي قَصِّ مَا زَادَ عَلَى الْوَاحِدِ فِدْيَةٌ », un seul, sans gêne ni cassure, une poignée de nourriture ; plus d'un, une compensation (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour deux ongles coupés ensemble, al-Ḥaṭṭāb n'a trouvé aucun désaccord : une compensation.",
+      "La poignée est ce que tient une seule main (al-Moudawwana, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "L'ongle qui gêne : une compensation (l'avis le plus répandu) ; un pauvre à nourrir (al-Jallāb) ; un peu de nourriture (Ashhab) (par at-Tawḍīḥ)."
+    ],
+    exemple: "Le tribunal siège sur le bord du lit. L'accusé, un ongle de pouce, repose dans un mouchoir. « Pourquoi l'as-tu coupé ? » demande Gaëlle, très droite. Titouan regarde ses pieds. « Je ne sais pas. J'avais le coupe-ongles dans la main. » « Il te faisait mal ? » « Non. » « Il était cassé ? » « Non plus. » « Il t'agaçait ? » Il réfléchit honnêtement. « Même pas. Je pensais à autre chose. » Elle hoche la tête, elle rend son verdict : une poignée. Il ouvre le sachet de riz, il en remplit sa main, la grande, celle qui a encore quatre ongles longs. Il en ajoute un peu. « Pour les frais du tribunal », dit-il.",
+    erreurs_frequentes: [
+      "Croire qu'une bonne raison rend l'ongle gratuit.",
+      "Couper les dix en se disant que cela fera dix poignées."
+    ],
+    termes: [
+      { ar: "ظُفْر", translit: "zoufr", def: "Ongle, griffe : celui de l'humain, du chameau, de l'oie, de la poule, de l'autruche." },
+      { ar: "حَفْنَة", translit: "hafna", def: "Poignée ; pour la nourriture que doit un pèlerin, ce que tient une seule main." }
+    ],
+    quiz: [
+      { q: "Un seul ongle coupé par ennui :", choix: ["Une bête", "Une poignée de nourriture", "Une compensation", "Rien"], bonne: 1, explication: "« لَا لِإِمَاطَةِ الْأَذَى حَفْنَةٌ » (Khalīl)." },
+      { q: "Et si l'on coupe les cinq ongles d'une main d'un seul coup ?", choix: ["Cinq poignées", "Rien", "Une poignée", "Une compensation"], bonne: 3, explication: "« وَفِي قَصِّ مَا زَادَ عَلَى الْوَاحِدِ فِدْيَةٌ » (al-Dardīr)." },
+      { q: "Mise en situation : l'ongle de Titouan s'est cassé sur la valise, et il l'égalise. Que doit-il ?", choix: ["Une poignée de nourriture", "Une compensation", "Rien", "Un jour de jeûne"], bonne: 2, explication: "« إنْ انْكَسَرَ فَقَلَمَهُ فَلَا شَيْءَ فِيهِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "163–164" },
+    alertes: [
+      "ʿUlaysh imprime « فِي الظُّفْرِ », sans « وَ ». Même sens (n° 2468).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 64 (Shamela 21604, page 614) ; témoins : al-Kharashī et al-ʿAdawī (91/708–709) ; al-Mawwāq (21611/1261–1264) ; ʿUlaysh (21614/845) ; at-Tawḍīḥ (14442/1176–1177)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-08",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 8,
+    titre: "Quelques poils, quelques poux : une poignée aussi",
+    titre_ar: "كَشَعْرَةٍ أَوْ شَعَرَاتٍ أَوْ قَمْلَةٍ أَوْ قَمَلَاتٍ وَطَرْحِهَا",
+    objectif: "Savoir ce que coûtent quelques poils ou quelques poux.",
+    matn: "كَشَعْرَةٍ أَوْ شَعَرَاتٍ أَوْ قَمْلَةٍ أَوْ قَمَلَاتٍ وَطَرْحِهَا",
+    regle_pratique: "Tu as arraché un poil, ou jusqu'à une dizaine, sans que rien te gêne ? Donne une poignée de nourriture. De même si tu as tué ou jeté un pou, ou une dizaine. Au-delà, ou pour des poils qui te gênaient, c'est une compensation entière.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une poignée de nourriture jusqu'à dix environ. Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, au-delà, ou pour des poils qui gênaient."
+    },
+    explication: "Voici un livre où des hommes très sérieux ont débattu du nombre de poux. Dix ? Douze ? L'un d'eux tient à douze. On sourit, puis on se demande : pourquoi jeter un pou coûte-t-il autant que le tuer ? Parce qu'il vit de toi. Sur le sol, il meurt. Tu ne l'as pas écrasé, tu l'as seulement mis dehors, et c'est pareil. Il y a des façons de tuer très propres. Mālik, lui, laisse le pèlerin prendre la bestiole et la poser un peu plus loin, sur lui. Tu gardes ton locataire, tu changes la chambre. Je ne sais pas si l'on peut pousser plus loin la délicatesse envers quelque chose qui vous mange la tête.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Pour un pou ou deux, une poignée de nourriture ; pour beaucoup, une compensation.", statut: "non_precise" },
+      { auteur: "Mālik (par at-Tawḍīḥ)", avis: "Pas de mal à déplacer un pou de son vêtement ou de son corps.", statut: "non_precise" },
+      { auteur: "Khalīl, dans at-Tawḍīḥ", avis: "On ne connaît dans l'école aucun avis qui demande une compensation pour un ou quelques poux.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « شَعَرَاتٌ عَشَرَةٌ فَأَقَلُّ لِغَيْرِ إمَاطَةِ أَذًى فِيهَا حَفْنَةٌ مِنْ طَعَامٍ وَلِإِمَاطَتِهِ فِدْيَةٌ », dix poils au plus, sans gêne : une poignée ; pour enlever une gêne : une compensation (al-Dardīr). Pour les poux, al-Dasūqī le corrige : une poignée seulement, même s'ils gênaient ; et onze ou douze comptent comme dix.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un poil tombé tout seul ne coûte rien : haj-01-16-13."
+    ],
+    divergences: [
+      "Quelques poux tués parce qu'ils gênaient : une compensation (al-Dardīr) ; une poignée (Khalīl dans at-Tawḍīḥ, ʿUlaysh, al-Dasūqī)."
+    ],
+    exemple: "Il est blanc, il est raide, il pousse droit devant au milieu de la barbe noire de Mounir. Un traître. Depuis ce matin, il l'attrape entre deux doigts pendant qu'il lit, il le tortille, il pense à autre chose. Et puis, tac. Il regarde ses doigts. « Fleur. » « Mmh ? » « Je crois que j'ai arraché quelqu'un. » Elle vient voir, elle tient le poil à la lumière. « Il te gênait ? » « Pas du tout. Je le connaissais depuis hier. » Elle va chercher le sac de lentilles. Mounir y plonge la main, il en sort une poignée bien ronde, il la verse dans un sachet. Il pose le poil dessus, une seconde, avec solennité. Puis il l'enlève. « Non, ça, on ne va pas le donner », dit Fleur.",
+    erreurs_frequentes: [
+      "Croire que jeter un pou est plus léger que de le tuer.",
+      "Ajouter un poil après l'autre, en ne comptant que le dernier."
+    ],
+    termes: [
+      { ar: "شَعْر", translit: "chaʿr", def: "Poil, crin, cheveu : le mot le plus général, pour l'humain comme pour les animaux." },
+      { ar: "قَمْلَة", translit: "qamla", def: "Pou." },
+      { ar: "حَفْنَة", translit: "hafna", def: "Poignée ; pour la nourriture que doit un pèlerin, ce que tient une seule main." }
+    ],
+    quiz: [
+      { q: "Trois poils arrachés machinalement, sans gêne :", choix: ["Une poignée de nourriture", "Une compensation", "Trois compensations", "Rien"], bonne: 0, explication: "« كَشَعْرَةٍ أَوْ شَعَرَاتٍ » (Khalīl), à la suite de la poignée." },
+      { q: "Jeter un pou par terre, sans l'écraser :", choix: ["Ne coûte rien", "Coûte autant que le tuer", "Est recommandé", "Coûte une bête"], bonne: 1, explication: "« لِأَنَّهُ يُؤَدِّي لِقَتْلِهَا » (al-Dardīr)." },
+      { q: "Mise en situation : Mounir s'est épilé une trentaine de poils. Que doit-il ?", choix: ["Trente poignées", "Une poignée", "Rien", "Une compensation"], bonne: 3, explication: "« كَمَا لَوْ زَادَتْ عَلَى الْعَشَرَةِ مُطْلَقًا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "163" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Dasūqī. La page indiquée est celle où ces mots prendraient place.",
+      "Al-Mawwāq écrit « أَوْ طَرَحَهَا », al-Dardīr « وَقَمْلَةٍ », et al-Kharashī n'imprime pas « وَطَرْحِهَا » à cet endroit. Même sens (n° 2469).",
+      "Texte d'at-Tawḍīḥ (14442/1174) : « لِلشَّعْرَةِ فَأَقَلَّ » (« un poil ou moins ») ; lire « لِلْعَشَرَةِ », « dix ou moins » (n° 2528). Le sens change.",
+      "Texte d'at-Tawḍīḥ (14442/1175) : « قَبْضَةٌ وَهِيَ الْحَفْنَةُ » (« c'est la même poignée ») ; al-Ḥaṭṭāb (569/1272) le cite avec « دُونَ », « plus petite que » (n° 2529). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 64 (Shamela 21604, pages 614–615) ; témoins : al-Kharashī et al-ʿAdawī (91/709) ; al-Mawwāq (21611/1262) ; ʿUlaysh (21614/846)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-09",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 9,
+    titre: "Raser la place des ventouses d'un autre pèlerin",
+    titre_ar: "كَحَلْقِ مُحْرِمٍ لِمِثْلِهِ مَوْضِعَ الْحِجَامَةِ إلَّا أَنْ يَتَحَقَّقَ نَفْيَ الْقَمْلِ",
+    objectif: "Savoir si un pèlerin peut aider un autre à poser des ventouses.",
+    matn: "كَحَلْقِ مُحْرِمٍ لِمِثْلِهِ مَوْضِعَ الْحِجَامَةِ إلَّا أَنْ يَتَحَقَّقَ نَفْيَ الْقَمْلِ",
+    regle_pratique: "Un autre pèlerin a besoin de ventouses, et tu dois lui raser un coin de peau ? Tu peux l'aider. Si tu es sûr qu'il n'y a pas de poux à cet endroit, tu ne dois rien ; sinon, tu donnes une poignée de nourriture. Lui, dans tous les cas, donne une compensation.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Pour celui qui rase : rien, ou une poignée de nourriture s'il n'est pas sûr. Pour celui que l'on soigne : une compensation, car on lui a enlevé des poils."
+    },
+    explication: "Deux hommes en blanc, un rasoir, un dos. Qui doit quoi ? Chacun paie pour ce qui le regarde. L'homme au dos douloureux y gagne d'être soigné, il perd des poils : une compensation. L'homme au rasoir n'y gagne rien, il a mal au bras. Il ne répond que de ce qu'il a pu écraser au passage. Regarde donc avant de raser ! C'est tout ce qu'on lui demande. Cette règle a l'air minuscule, et elle dit pourtant une chose large : on a le droit d'aider. Être en état de pèlerinage ne te transforme pas en statue au milieu des gens qui souffrent. Penche-toi sur ce dos.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Si un pèlerin est forcé de se faire poser des ventouses, un autre pèlerin peut raser l'endroit et les lui poser, s'il sait qu'il ne tue pas de poux ; s'il craint d'en tuer, non. La compensation est pour celui que l'on soigne.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Celui qui rase ne doit rien s'il n'y a pas de poux ; un peu de nourriture s'il y en a peu ; s'il y en a beaucoup, une compensation pour Mālik, de la nourriture pour Ibn al-Qāsim.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « يَلْزَمُ الْحَالِقَ حَفْنَةٌ مِنْ طَعَامٍ إلَّا أَنْ يَتَحَقَّقَ الْحَالِقُ نَفْيَ الْقَمْلِ فَلَا شَيْءَ عَلَيْهِ وَعَلَى الْمَحْلُوقِ فِي الْحَالَيْنِ الْفِدْيَةُ », une poignée pour celui qui rase, sauf s'il est sûr qu'il n'y a pas de poux ; une compensation pour l'autre dans les deux cas (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb précise : cela suppose l'accord de celui que l'on rase ; sans son accord, tout est pour celui qui l'a fait. Et s'il est sûr d'avoir tué beaucoup de poux, celui qui rase doit une compensation.",
+    tanbihat: [
+      "Se faire poser des ventouses sans besoin est déconseillé : haj-01-16-06."
+    ],
+    divergences: [],
+    exemple: "Anselme a soixante-dix ans et un dos comme une carte de montagne. Il est assis à l'envers sur une chaise, les bras croisés sur le dossier. Derrière lui, Côme tient le petit rasoir, et il ne bouge plus. « Alors ? » grogne Anselme. « J'inspecte. » « Tu inspectes quoi ? » « Les habitants. » Il a pris la lampe de son téléphone, il suit les vertèbres une par une. Rien. Trois grains de beauté, un vieux coup de soleil. « Personne », annonce-t-il. Il rase un carré grand comme un timbre, il souffle dessus. « Tu devras une compensation. Moi, rien du tout. » « Et l'amitié ? » « L'amitié, c'est que je t'ai regardé le dos avec une lampe. »",
+    erreurs_frequentes: [
+      "Laisser souffrir un compagnon par peur de payer.",
+      "Croire que celui qui aide paie à la place du malade."
+    ],
+    termes: [
+      { ar: "حِجَامَة", translit: "hijâma", def: "Pose de ventouses avec incisions, pour tirer du sang." },
+      { ar: "قَمْلَة", translit: "qamla", def: "Pou." },
+      { ar: "حَفْنَة", translit: "hafna", def: "Poignée ; pour la nourriture que doit un pèlerin, ce que tient une seule main." }
+    ],
+    quiz: [
+      { q: "Qui donne la compensation entière ?", choix: ["Celui qui rase", "Les deux", "Celui que l'on soigne", "Personne"], bonne: 2, explication: "« وَعَلَى الْمَحْلُوقِ فِي الْحَالَيْنِ الْفِدْيَةُ » (al-Dardīr)." },
+      { q: "Et celui qui rase, sûr qu'il n'y avait pas de poux ?", choix: ["Il ne doit rien", "Il doit une bête", "Il doit une poignée", "Il doit deux poignées"], bonne: 0, explication: "« إلَّا أَنْ يَتَحَقَّقَ نَفْيَ الْقَمْلِ » (Khalīl)." },
+      { q: "Mise en situation : Côme a rasé le dos d'Anselme sans regarder, et il doute. Que donne-t-il ?", choix: ["Une compensation", "Une poignée de nourriture", "Rien", "Le prix des ventouses"], bonne: 1, explication: "« يَلْزَمُ الْحَالِقَ حَفْنَةٌ مِنْ طَعَامٍ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "163" },
+    alertes: [
+      "Mawāhib écrit « الْمَحَاجِمِ » (« des ventouses »). Même sens (n° 2470).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 64–65 (Shamela 21604, pages 614–615) ; témoins : al-Kharashī (91/709) ; al-Mawwāq (21611/1262–1263) ; ʿUlaysh (21614/846) ; at-Tawḍīḥ (14442/1172, 1178)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-10",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 10,
+    titre: "Enlever les tiques de sa monture, une sangsue ou une puce",
+    titre_ar: "وَتَقْرِيدِ بَعِيرِهِ لَا كَطَرْحِ عَلَقَةٍ أَوْ بُرْغُوثٍ",
+    objectif: "Savoir quelles petites bêtes on peut chasser.",
+    matn: "وَتَقْرِيدِ بَعِيرِهِ لَا كَطَرْحِ عَلَقَةٍ أَوْ بُرْغُوثٍ",
+    regle_pratique: "Tu peux chasser de ton corps une puce, une fourmi, une mouche, un moustique, une sangsue ou une tique : tu ne dois rien. Chasse-les, ne les tue pas. Mais si tu enlèves les tiques de ton chameau, tu donnes une poignée de nourriture.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Enlever les tiques de sa monture : une poignée de nourriture. Chasser les autres bêtes : rien."
+    },
+    explication: "Qui habite chez qui ? Toute la règle est là. La fourmi vit par terre. Tu la souffles de ton bras, elle retombe chez elle, bonne journée. La tique du chameau vit sur le chameau ; ôte-la de là, et tu l'as mise à la rue. Mais si cette même tique se retrouve sur toi ? Elle s'est trompée d'adresse, tu peux la congédier. J'adore cette justice de concierge. Elle suppose que l'on regarde les bêtes d'assez près pour savoir où elles dorment. Un homme a écrit la liste de leurs noms, selon leur taille, de la plus petite à la plus grosse. Il avait donc passé du temps, lui aussi, penché sur un chameau.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "S'il chasse de lui une tique ou une puce, ou une sangsue de lui ou de sa monture, rien. S'il enlève les tiques de son chameau, qu'il donne de la nourriture.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Il y a les bêtes qui vivent sur un corps : on ne les tue pas, on ne les en ôte pas. Et celles qui n'y vivent pas, comme la fourmi : la chasser n'oblige à rien.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Dasūqī)", avis: "Beaucoup de tiques enlevées à son chameau : une compensation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « تَقْرِيدُ بَعِيرِهِ أَيْ إزَالَةُ الْقُرَادِ عَنْهُ وَظَاهِرُهُ وَلَوْ كَثُرَ », une poignée pour les tiques de son chameau, même nombreuses ; rien pour une sangsue ou une puce chassée, ni pour les fourmis, les vers, les mouches (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un homme, en attrapant une punaise, la tue sans le vouloir : il ne doit rien, a répondu Mālik (Ibn al-Ḥājj, par at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Beaucoup de tiques : une poignée (Ibn al-Qāsim), ou une compensation (Mālik).",
+      "Tuer une puce : rien, un peu de nourriture, ou une compensation si elles sont nombreuses (al-Dasūqī cite ces avis)."
+    ],
+    exemple: "Bzzz. Séverine ne dort plus. Il est là, quelque part entre son oreille et le plafond. Elle lève la main, prête à frapper. « Non ! » souffle Aïcha dans le lit voisin. « Je le chasse, alors ? » « Chasse. » Commence une danse étrange : une femme en chemise de nuit, à trois heures du matin, qui raccompagne un moustique vers la fenêtre avec une serviette, en lui parlant gentiment. « Par ici. Non, pas là. Par ici. » Il hésite sur le rideau. Il a l'air de réfléchir. Puis il sort. Elle referme d'un coup sec, le front contre la vitre. « Il est parti », dit-elle. « Merci pour lui », répond Aïcha. Bzzz, fait quelque chose, près de l'armoire.",
+    erreurs_frequentes: [
+      "Écraser par réflexe ce que l'on pouvait chasser.",
+      "Croire qu'il faut supporter une puce sans bouger."
+    ],
+    termes: [
+      { ar: "قُرَاد", translit: "qourâd", def: "Tique." },
+      { ar: "بُرْغُوث", translit: "bourghoûth", def: "Puce." },
+      { ar: "عَلَقَة", translit: "ʿalaqa", def: "Sangsue." },
+      { ar: "بَعِير", translit: "baʿîr", def: "Chameau, mâle ou femelle." }
+    ],
+    quiz: [
+      { q: "Une puce saute sur ton bras. Que fais-tu ?", choix: ["Tu la gardes", "Tu l'écrases", "Tu paies une poignée", "Tu la chasses, sans rien devoir"], bonne: 3, explication: "« لَا كَطَرْحِ عَلَقَةٍ أَوْ بُرْغُوثٍ » (Khalīl)." },
+      { q: "Pourquoi les tiques du chameau sont-elles à part ?", choix: ["Elles sont rares", "Elles ont mauvais goût", "Elles vivent sur lui", "Elles volent"], bonne: 2, explication: "« ضَرْبٌ يَخْتَصُّ بِالْأَجْسَامِ وَمِنْهَا يَعِيشُ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Séverine raccompagne un moustique à la fenêtre. Que doit-elle ?", choix: ["Rien", "Une poignée de nourriture", "Une compensation", "Un jour de jeûne"], bonne: 0, explication: "Al-Dasūqī cite le moustique (« وَبَعُوضٍ ») parmi les bêtes que l'on peut chasser." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "163–164" },
+    alertes: [
+      "Le Mukhtaṣar seul imprime « رغوث » ; lire « بُرْغُوثٍ », une lettre est tombée (n° 2471).",
+      "Al-Mawwāq (21611/1263) fait dire à al-Moudawwana que l'on peut chasser « الْقَمْلَةَ », le pou ; lire « الْحَلَمَةَ », la grosse tique, comme al-Ḥaṭṭāb (569/1273) ; pour le pou, c'est l'inverse (fiche 08) (n° 2530). Le sens s'inverse.",
+      "Les textes ne parlent que du chameau et des montures. Pour un animal de compagnie, demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 65 (Shamela 21604, page 615) ; témoins : al-Kharashī et al-ʿAdawī (91/709) ; al-Mawwāq (21611/1263) ; ʿUlaysh (21614/846–847) ; at-Tawḍīḥ (14442/1174–1176)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-11",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 11,
+    titre: "La règle : le confort, ou une gêne que l'on enlève",
+    titre_ar: "وَالْفِدْيَةُ فِيمَا يُتَرَفَّهُ بِهِ أَوْ يُزِيلُ أَذًى كَقَصِّ الشَّارِبِ أَوْ ظُفُرٍ وَقَتْلِ قَمْلٍ كَثُرَ",
+    objectif: "Retenir la règle qui résume tout.",
+    matn: "وَالْفِدْيَةُ فِيمَا يُتَرَفَّهُ بِهِ أَوْ يُزِيلُ أَذًى كَقَصِّ الشَّارِبِ أَوْ ظُفُرٍ وَقَتْلِ قَمْلٍ كَثُرَ",
+    regle_pratique: "En état de pèlerinage, tu dois une compensation chaque fois que tu fais une chose interdite qui t'apporte du confort, ou qui te débarrasse d'une gêne : te couper la moustache, un ongle qui agace, tuer beaucoup de poux.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La compensation reste due tant qu'on ne l'a pas donnée."
+    },
+    explication: "Enfin, la clé ! On a visité trente chambres, et voici le trousseau. Deux questions suffisent. Est-ce que cela m'a fait du bien ? Est-ce que cela m'a ôté un ennui ? Si l'une des réponses est oui, tu donnes. Cela vient de loin : le Coran parle d'un homme qui a mal à la tête, et à qui l'on dit de se raser. Rase-toi, puis jeûne, ou nourris des pauvres, ou offre une bête. Regarde l'ordre. D'abord le soulagement, ensuite le don. On ne lui demande pas de souffrir pour plaire à Dieu. On lui dit : tu vas mieux ? Alors que quelqu'un d'autre aille mieux aussi. Six personnes, par exemple.",
+    aqwal: [
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "Elle est entière dès que l'on rase ce qui apporte du confort et enlève une gêne. Se couper la moustache, c'est enlever une gêne.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Dasūqī)", avis: "Beaucoup de poux tués : une compensation.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Dasūqī)", avis: "Même pour beaucoup de poux, il donne un morceau de pain.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَالْفِدْيَةُ مُنْحَصِرَةٌ فِيمَا يُتَرَفَّهُ أَيْ يُتَنَعَّمُ بِهِ أَوْ فِيمَا يُزِيلُ بِهِ أَذًى », elle n'est due que pour ce qui donne du confort ou enlève une gêne ; et pour plus de dix poux (al-Dardīr), plus de douze selon al-Dasūqī.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Poux tués pendant le grand lavage obligatoire : rien, même beaucoup (al-Dardīr).",
+      "S'épiler les aisselles, le nez ou le bas du ventre suit la même règle (al-Kharashī)."
+    ],
+    divergences: [
+      "Beaucoup de poux : une compensation (Mālik, Khalīl), ou un peu de nourriture (Ibn al-Qāsim)."
+    ],
+    exemple: "Elle lui chatouille la lèvre depuis quatre jours. Au réveil, au repas, pendant qu'il parle. Rodrigue n'a jamais laissé pousser sa moustache, et il découvre qu'elle a un caractère. Ce soir, il pose les petits ciseaux sur la table et il s'assoit devant. « Je la coupe », dit-il. Apolline ne répond pas tout de suite. « Elle te gêne ? » « Elle me rend fou. » « Alors coupe. Et demain, on achète six repas. » Il lève la tête. « Tu ne me dis pas de patienter ? » « Tu as déjà mangé trois fois ton propre poil. » Il coupe. Le silence, sur sa lèvre. Il ferme les yeux de bonheur. « Six repas, dit-il. J'en offrirais dix. »",
+    erreurs_frequentes: [
+      "Chercher si l'on est coupable, au lieu de se demander si l'on a été soulagé.",
+      "Croire qu'une bonne excuse supprime la compensation : fiche 20."
+    ],
+    termes: [
+      { ar: "تَرَفُّه", translit: "taraffouh", def: "Recherche du confort : faire une chose pour sa commodité, sans besoin." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." },
+      { ar: "قَمْلَة", translit: "qamla", def: "Pou." }
+    ],
+    quiz: [
+      { q: "Quelles sont les deux raisons qui font devoir une compensation ?", choix: ["L'oubli et la peur", "Le confort, ou une gêne que l'on enlève", "Le jour et la nuit", "L'argent et la santé"], bonne: 1, explication: "« فِيمَا يُتَرَفَّهُ بِهِ أَوْ يُزِيلُ أَذًى » (Khalīl)." },
+      { q: "Un pèlerin tue des dizaines de poux dans sa tête. Que doit-il, selon l'avis suivi ?", choix: ["Une compensation", "Une poignée", "Rien", "Une prière"], bonne: 0, explication: "« وَقَتْلِ قَمْلٍ كَثُرَ » (Khalīl)." },
+      { q: "Mise en situation : Rodrigue coupe sa moustache, qui l'agaçait. Que doit-il ?", choix: ["Rien, elle l'agaçait", "Une poignée de nourriture", "Recommencer", "Une compensation"], bonne: 3, explication: "« كَقَصِّ الشَّارِبِ » (Khalīl)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "163–164" },
+    alertes: [
+      "Al-Kharashī écrit « أَوْ قَتْلِ », al-Mawwāq « كَثِيرٍ ». Même sens (n° 2472).",
+      "Le passage du Coran résumé ici est « فَمَنْ كَانَ مِنْكُمْ مَرِيضًا أَوْ بِهِ أَذًى مِنْ رَأْسِهِ فَفِدْيَةٌ » (2, 196), cité par al-Ḥaṭṭāb.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 65 (Shamela 21604, page 615) ; témoins : al-Kharashī et al-ʿAdawī (91/709) ; al-Mawwāq (21611/1263–1264) ; ʿUlaysh (21614/847) ; at-Tawḍīḥ (14442/1174–1175)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-12",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 12,
+    titre: "Se teindre au henné",
+    titre_ar: "وَخَضْبٍ بِكَحِنَّاءٍ وَإِنْ رُقْعَةً إنْ كَبُرَتْ",
+    objectif: "Savoir si l'on peut mettre du henné.",
+    matn: "وَخَضْبٍ بِكَحِنَّاءٍ وَإِنْ رُقْعَةً إنْ كَبُرَتْ",
+    regle_pratique: "Homme ou femme, pas de henné sur les cheveux, la barbe, les mains ou les pieds en état de pèlerinage : tu devrais une compensation, même si tu l'enlèves aussitôt. Une tache plus petite qu'un dirham, ou du henné mis dans une plaie, ne coûte rien.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, à partir de la taille d'un dirham."
+    },
+    explication: "Le henné fait trop de choses à la fois. Il teint, il parfume, il lisse, il tue même les poux : quatre raisons d'être refusé, c'est un exploit ! On l'a pourtant classé parmi les plantes, avec la rose et le basilic, que l'on peut sentir sans rien devoir. Mais lui, il s'installe. Il reste sur la paume des semaines. Et pourtant, on fait une exception pour la plaie. Mets-en dans une coupure, autant que tu veux, et tu ne dois rien. Tu ne te pares pas, tu te soignes. Même plante, même main, à deux centimètres de distance. Tu commences à connaître la musique, n'est-ce pas ?",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "L'homme qui teint sa barbe ou sa tête, la femme qui teint sa tête, ses pieds ou le bout de ses doigts au henné donnent une compensation.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par at-Tawḍīḥ)", avis: "S'il teint son doigt au henné à cause d'une blessure : grande tache, une compensation ; petite, rien.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : une compensation pour qui se teint la tête, la barbe ou autre chose, « لَا لِجُرْحٍ », non pour une plaie, « وَإِنْ كَانَ الْخَضْبُ بِهِ رُقْعَةً إنْ كَبُرَتْ كَدِرْهَمٍ », même une simple tache, si elle a la taille d'un dirham (al-Dardīr) ; même enlevée aussitôt (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le boire, ou en remplir ses crevasses, ne coûte rien, même en quantité (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Toute la famille est venue dire au revoir, et tante Monique a apporté le bol. La pâte verte, l'odeur de terre mouillée, le petit bâton. « Donne tes mains, ma belle. » Lou les a déjà tendues quand elle se rappelle. Elle s'est mise en état de pèlerinage il y a une heure, dans la chambre. Elle referme les doigts. « Je ne peux plus, tata. » Un silence tombe sur le salon. On n'avait pas pensé à l'heure. Tante Monique regarde son bol, elle regarde les mains nues. Puis elle attrape celles du grand-père, qui ne part pas. « Toi, alors ! » Il proteste, il rit, il se laisse faire. À l'aéroport, c'est lui qui agite une main orange, très haut, au-dessus de la foule.",
+    erreurs_frequentes: [
+      "Se faire dessiner les mains juste après être entrée en état de pèlerinage.",
+      "Croire que le henné n'est interdit qu'aux hommes."
+    ],
+    termes: [
+      { ar: "حِنَّاء", translit: "hinnâ'", def: "Henné." },
+      { ar: "دِرْهَم", translit: "dirham", def: "Pièce d'argent ; ici, mesure de surface d'une tache (le dirham « baghlī »)." }
+    ],
+    quiz: [
+      { q: "Une femme se teint le bout des doigts au henné, en état de pèlerinage :", choix: ["C'est permis aux femmes", "C'est recommandé", "Une compensation", "Une poignée"], bonne: 2, explication: "« أَوْ طَرَّفَتْ أَصَابِعَهَا بِحِنَّاءٍ » (al-Moudawwana, par al-Mawwāq)." },
+      { q: "Du henné mis dans une plaie :", choix: ["Coûte une bête", "Ne coûte rien", "Est interdit", "Coûte deux compensations"], bonne: 1, explication: "« لَوْ جَعَلَهَا فِي فَمِ جُرْحٍ… فَإِنَّهُ لَا شَيْءَ عَلَيْهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : on dessine une grande fleur sur la main de Lou, déjà en état de pèlerinage, et elle la lave tout de suite. Que doit-elle ?", choix: ["Une compensation", "Rien, elle l'a lavée", "Une poignée", "Un jour de jeûne"], bonne: 0, explication: "« وَلَوْ نَزَعَهَا مَكَانَهُ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "164" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Dasūqī. La page indiquée est celle où ces mots prendraient place.",
+      "Al-Mawwāq écrit « إنْ كَثُرَتْ », « si elles sont nombreuses » ; nous gardons « إنْ كَبُرَتْ », « si elle est grande » (n° 2473). Le sens change.",
+      "Ces textes parlent du henné et d'une plante que l'on y mêle, non des colorations d'aujourd'hui. Demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 65 (Shamela 21604, page 615) ; témoins : al-Kharashī et al-ʿAdawī (91/709–710) ; al-Mawwāq (21611/1264) ; ʿUlaysh (21614/847) ; at-Tawḍīḥ (14442/1166)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-13",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 13,
+    titre: "Le bain chaud",
+    titre_ar: "وَمُجَرَّدِ حَمَّامٍ عَلَى الْمُخْتَارِ",
+    objectif: "Savoir si l'on peut se laver à l'eau chaude.",
+    matn: "وَمُجَرَّدِ حَمَّامٍ عَلَى الْمُخْتَارِ",
+    regle_pratique: "Se laver au bain chaud ne coûte une compensation que si tu te frottes et que tu enlèves la crasse. Laisse donc couler l'eau sans te récurer. Entrer dans un bain pour se réchauffer, sans se laver, ou se verser de l'eau froide, ne coûte rien.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si l'on s'est frotté et que l'on a enlevé la crasse."
+    },
+    explication: "Il y a la crasse, et il y a Khalīl. Il a suivi al-Lakhmī, qui raisonnait ainsi : qui a déjà transpiré dans un bain, reçu l'eau chaude, et gardé sa crasse ? Personne ! Elle part toute seule. Donc, compensation. C'est malin, c'est même probablement vrai. Mais al-Moudawwana avait dit plus simple : il faut qu'il se frotte, et que cela parte. Et ceux qui sont venus après ont ramené Khalīl au vieux texte. On ne te juge pas sur ce qui a pu se passer dans la vapeur, on te juge sur ce que ta main a fait. Prends ta douche, laisse couler, et garde tes ongles pour toi.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Le pèlerin n'entre pas au bain ; s'il y entre, se frotte et enlève la crasse, il donne une compensation.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par al-Mawwāq)", avis: "Je pense qu'il la donne même sans se frotter, car d'ordinaire la crasse part.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, contre le texte de Khalīl : « ضَعِيفٌ وَالْمُعْتَمَدُ مَذْهَبُ الْمُدَوَّنَةِ مِنْ أَنَّهُ إنَّمَا تَجِبُ الْفِدْيَةُ عَلَى دَاخِلِهِ إنْ دَلَكَ وَأَزَالَ الْوَسَخَ », l'avis de Khalīl est faible ; il faut s'être frotté et avoir enlevé la crasse (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Y entrer pour se réchauffer, sans se laver, est permis (at-Tawḍīḥ, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Trois avis rapportés de l'école : l'eau chaude suffit (retenu par al-Lakhmī et Khalīl) ; il faut se frotter ; il faut se frotter et enlever la crasse (al-Moudawwana)."
+    ],
+    exemple: "« Trente secondes », avait promis Ghislain. Cela fait un quart d'heure. La vapeur passe sous la porte, elle a déjà envahi le miroir de l'entrée. Bachir frappe. « Tu frottes ? » « Non ! » « Qu'est-ce que tu fais, alors ? » Un long silence mouillé. « Je suis debout. » « Tu es debout. » « Sous l'eau. Les bras le long du corps. Je ne touche à rien. » La porte s'ouvre enfin. Il sort, rouge comme une écrevisse, les cheveux plaqués, avec le sourire d'un bébé. Sur l'étagère, le gant de crin est toujours dans son emballage. Bachir le vérifie, par acquit de conscience. « Il y a encore de l'eau chaude ? » demande-t-il. Ghislain fait une petite grimace. « C'est-à-dire que… »",
+    erreurs_frequentes: [
+      "Se priver d'eau chaude pendant tout le pèlerinage.",
+      "Se récurer au gant en se disant que ce n'est que de l'eau."
+    ],
+    termes: [
+      { ar: "حَمَّام", translit: "hammâm", def: "Bain public." },
+      { ar: "وَسَخ", translit: "wasakh", def: "Crasse, saleté." }
+    ],
+    quiz: [
+      { q: "Selon l'avis retenu, quand le bain chaud coûte-t-il une compensation ?", choix: ["Dès que l'on y entre", "Quand l'eau est tiède", "Si l'on y reste une heure", "Si l'on se frotte et que la crasse part"], bonne: 3, explication: "« إنْ دَلَكَ وَأَزَالَ الْوَسَخَ » (al-Dardīr)." },
+      { q: "Entrer dans un bain chaud pour se réchauffer, sans se laver :", choix: ["Coûte une bête", "Est permis", "Est interdit", "Coûte une poignée"], bonne: 1, explication: "« بَلْ لِلتَّدَفِّي فَإِنَّهُ جَائِزٌ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Ghislain est resté sous l'eau chaude sans se frotter. Que doit-il, selon l'avis retenu ?", choix: ["Une compensation", "Une poignée", "Rien", "Une bête"], bonne: 2, explication: "« وَالْمُعْتَمَدُ مَذْهَبُ الْمُدَوَّنَةِ » (al-Dardīr) : il ne s'est pas frotté." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "164" },
+    alertes: [
+      "Texte d'al-Ḥaṭṭāb (569/1273) : « دُونَ تَرْكٍ » (« sans abandon ») ; lire « دُونَ تَدَلُّكٍ », « sans se frotter » (al-Dardīr, 21604/615) (n° 2531). Le sens change.",
+      "Texte d'al-Mawwāq (21611/1264) : « وَأَلْقَى الْوَسَخَ » (« jeter ») ; lire « وَأَنْقَى », « nettoyer » (at-Tawḍīḥ, 14442/1170) (n° 2532). Le sens reste proche.",
+      "Texte d'al-Dasūqī (21604/615) : « عِدَّةٍ مِنْ الْأَشْيَاءِ » (« plusieurs choses ») ; lire « الْأَشْيَاخِ », « plusieurs maîtres » (al-Kharashī, 91/710) (n° 2533). Le sens change.",
+      "Ces textes parlent du bain public. La douche chaude n'y est pas nommée : la fiche l'en rapproche.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 65 (Shamela 21604, page 615) ; témoins : al-Kharashī et al-ʿAdawī (91/710) ; al-Mawwāq (21611/1264) ; ʿUlaysh (21614/847–848) ; at-Tawḍīḥ (14442/1170)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-14",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 14,
+    titre: "Une seule compensation pour tout, si l'on se croyait libre",
+    titre_ar: "وَاتَّحَدَتْ إنْ ظَنَّ الْإِبَاحَةَ",
+    objectif: "Savoir quand une seule compensation suffit pour plusieurs gestes.",
+    matn: "وَاتَّحَدَتْ إنْ ظَنَّ الْإِبَاحَةَ",
+    regle_pratique: "Tu as cru, de bonne foi, que ton pèlerinage ou ta ʿoumra était fini, et tu t'es habillé, parfumé, rasé ? Si tu apprends ensuite que ce n'était pas le cas, une seule compensation suffit pour tout. Mais ne pas connaître les interdits ne donne pas cette facilité.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Une seule compensation dans ce cas. Sinon, en principe, une pour chaque geste."
+    },
+    explication: "Normalement, on compte. Une chemise, une compensation ; un parfum, une autre ; des cheveux, une troisième. Voilà qui peut coûter cher ! Mais imagine cet homme : il a tourné autour de la Kaʿba, il a marché entre les collines, il s'est rasé, il a mis sa plus belle chemise, il rayonne. Et quelqu'un lui demande s'il avait fait ses ablutions. Son sourire tombe. Pour lui, il n'y a pas eu trois fautes, il y en a eu une, celle d'avoir cru que c'était fini. On ne lui en compte donc qu'une. Et celui qui croyait que la chemise était permise ? Non, dit al-Ḥaṭṭāb. L'un s'est trompé d'heure, l'autre n'avait pas lu la règle.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Comme celui qui fait les tours de sa ʿoumra sans ablutions, marche entre Ṣafā et Marwa, puis sort de son état.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "De même celui qui a gâché son pèlerinage par des rapports, et qui croit, à tort, que les interdits tombent avec lui.", statut: "non_precise" },
+      { auteur: "al-Kharashī", avis: "De même celui qui ne connaissait pas la règle ou l'avait oubliée. Al-ʿAdawī n'accepte pas cette explication.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَاتَّحَدَتْ إنْ ظَنَّ الْفَاعِلُ الْإِبَاحَةَ بِأَنْ يَعْتَقِدَ أَنَّهُ خَرَجَ مِنْ إحْرَامِهِ », une seule, s'il croyait être sorti de son état ; non pour celui qui ignore les interdits (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb n'a trouvé personne qui étende cette facilité à celui qui croyait les interdits permis, contre deux commentateurs qui l'expliquent ainsi.",
+    tanbihat: [
+      "S'il avait un doute, au lieu de le croire vraiment, les compensations se comptent une par une (al-Dasūqī)."
+    ],
+    divergences: [
+      "Celui qui ignore la règle : une seule compensation (al-Kharashī et d'autres), ou une par geste (al-Ḥaṭṭāb, al-Dardīr, al-ʿAdawī)."
+    ],
+    exemple: "Boris est magnifique. Chemise blanche, joues lisses, une goutte de parfum derrière l'oreille. Il vient de finir sa ʿoumra, il embrasse tout le monde. « Tu as tourné quand ? » demande Orianne. « Ce matin, juste après ma sieste. » « Et tes ablutions ? » Il ouvre la bouche. Il la referme. On voit passer sur son visage la sieste, le réveil, l'ascenseur, la foule. Pas de lavabo. Nulle part, un lavabo. « Oh non », dit-il tout bas. Il renifle son col, il touche ses joues, il compte sur ses doigts, de plus en plus pâle. Elle lui prend la main, elle replie les doigts, elle n'en laisse qu'un. « Une seule, dit-elle. Tu ne savais pas. Mais viens, il faut y retourner. »",
+    erreurs_frequentes: [
+      "Croire que dire « je ne savais pas » efface tout.",
+      "Oublier de refaire ses tours : la compensation ne les remplace pas."
+    ],
+    termes: [
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Un homme croit sa ʿoumra finie, s'habille et se parfume, puis découvre qu'il a tourné sans ablutions. Combien de compensations ?", choix: ["Une seule", "Deux", "Aucune", "Une par heure"], bonne: 0, explication: "« وَاتَّحَدَتْ إنْ ظَنَّ الْإِبَاحَةَ » (Khalīl)." },
+      { q: "Et celui qui savait être en pèlerinage, mais ignorait que le parfum et la chemise étaient interdits ?", choix: ["Rien du tout", "Une prière", "Une seule pour tout, selon al-Dardīr", "Une pour chaque geste, selon al-Dardīr"], bonne: 3, explication: "Al-Dardīr écrit que cela « لَا يُوجِبُ اتِّحَادًا » : on ne les réunit pas." },
+      { q: "Mise en situation : Boris apprend que ses tours ne comptaient pas, après s'être habillé et rasé. Que lui dis-tu ?", choix: ["« Trois compensations »", "« Rien à faire »", "« Une seule compensation, et tu retournes faire tes tours »", "« Ta ʿoumra est perdue pour toujours »"], bonne: 2, explication: "« كَأَنْ يَطُوفَ لِعُمْرَتِهِ عَلَى غَيْرِ وُضُوءٍ » (al-Dardīr) : c'est exactement son cas." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "164–165" },
+    alertes: [
+      "Ce passage traite de la compensation. La façon de refaire des tours manqués a ses propres fiches.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 65–66 (Shamela 21604, pages 615–616) ; témoins : al-Kharashī et al-ʿAdawī (91/710) ; al-Mawwāq (21611/1264–1265) ; ʿUlaysh (21614/848)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-409 */
+  /* FIN-UNITE-410 */
 ]);
