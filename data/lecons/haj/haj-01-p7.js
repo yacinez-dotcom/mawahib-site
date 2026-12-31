@@ -1,7 +1,7 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 7 — v1.2
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 7 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
-   Ce fichier : suite de haj-01-p6.js — haj-01-06 (les sept tours de la Kaʿba, et les sept trajets), à partir de la fiche 16.
+   Ce fichier : suite de haj-01-p6.js — haj-01-06 (les sept tours de la Kaʿba, et les sept trajets), à partir de la fiche 16, puis haj-01-07 (ʿArafa).
    v1.0 : unité 376 — haj-01-06-16 à -22 (Mawāhib, t. 3, p. 79–84 ; al-Dardīr / al-Dasūqī, t. 2, p. 33–34)
           (2026-12-31) ; n° 2280 à 2289 ; témoins : al-Kharashī et al-ʿAdawī (91/670–671), al-Mawwāq (21611/1166, 1170–1175),
           ʿUlaysh (21614/769–772), at-Tawḍīḥ (14442/1058–1059, 1066–1067, 1069–1070).
@@ -10,7 +10,10 @@
           ʿUlaysh (21614/772–774), at-Tawḍīḥ (14442/1061–1062, 1064–1065, 1086–1087, 1090–1091).
    v1.2 : unité 378 — haj-01-06-29 et -29b, et la synthèse haj-01-06-syn (Mawāhib, t. 3, p. 89–91 ; al-Dardīr / al-Dasūqī,
           t. 2, p. 36) (2026-12-31) ; n° 2302 à 2308 ; témoins : al-Kharashī et al-ʿAdawī (91/673–674), al-Mawwāq
-          (21611/1180–1182), ʿUlaysh (21614/774–775), at-Tawḍīḥ (14442/1062–1064). Fin de la partie haj-01-06. */
+          (21611/1180–1182), ʿUlaysh (21614/774–775), at-Tawḍīḥ (14442/1062–1064). Fin de la partie haj-01-06.
+   v1.3 : unité 380 — haj-01-07-01 à -07, et la synthèse haj-01-07-syn (Mawāhib, t. 3, p. 91–101 ; al-Dardīr / al-Dasūqī, t. 2, p. 36–38)
+          (2026-12-31) ; n° 2340 à 2350 ; témoins : al-Kharashī et al-ʿAdawī (91/674–676), al-Mawwāq (21611/1182–1188),
+          ʿUlaysh (21614/776–780), at-Tawḍīḥ (14442/1097–1100, 1102). */
 App.data.ajouterFiches([
   /* Unité 376 — haj-01-06-16 à -22 : l'impureté vue après, le doute, les galeries, les tours de l'arrivée */
   {
@@ -827,6 +830,412 @@ App.data.ajouterFiches([
       { q: "Mise en situation : rentrée chez elle, Nicole découvre que son grand tour était nul. Le dernier jour, sans rien savoir, elle avait fait de bons tours d'adieu. Que doit-elle faire ?", choix: ["Revenir", "Rien : ces tours prennent la place du grand tour", "Offrir deux bêtes", "Refaire une ʿoumra"], bonne: 1, explication: "« وَالْإِفَاضَةِ إلَّا أَنْ يَتَطَوَّعَ بَعْدَهُ وَلَا دَمَ » (Khalīl). Fiche 28." }
     ],
     verification: "verifie"
+  },
+  /* Unité 380 — haj-01-07-01 à -07 : le quatrième pilier, être présent à ʿArafa */
+  {
+    id: "haj-01-07-01",
+    kitab: "haj", bab: "01", fasl: "07", ordre: 1,
+    titre: "Quatrième pilier, pour le pèlerinage seulement : être à ʿArafa, un moment de la nuit de la fête",
+    titre_ar: "وَلِلْحَجِّ حُضُورُ جُزْءِ عَرَفَةَ سَاعَةً لَيْلَةَ النَّحْرِ",
+    objectif: "Savoir quand et comment être présent à ʿArafa.",
+    matn: "وَلِلْحَجِّ حُضُورُ جُزْءِ عَرَفَةَ سَاعَةً لَيْلَةَ النَّحْرِ",
+    regle_pratique: "Sois à ʿArafa après le coucher du soleil, au moins un moment de la nuit de la fête : sans cela, pas de pèlerinage. Sois-y aussi une partie de l'après-midi : c'est obligatoire. Debout, assis, couché, comme tu veux.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "Celui qui n'y est pas de toute la nuit, avant l'aube, a manqué son pèlerinage. Celui qui a laissé l'après-midi sans excuse doit une bête."
+    },
+    explication: "Voici le jour autour duquel tout tourne. Et le mot « se tenir » trompe beaucoup de monde : on imagine des heures debout. Non. Être là suffit. Al-Ḥaṭṭāb insiste : debout, assis, allongé, sur sa monture. Ce qui compte, c'est l'heure. Pour Mālik, le cœur du pèlerinage bat après le coucher du soleil. Celui qui passe tout l'après-midi à ʿArafa et part cinq minutes avant le coucher n'a pas encore son pilier. Beaucoup de savants pensent autrement et commencent à midi ; al-Ḥaṭṭāb le dit honnêtement. Alors la sagesse est simple : arrive l'après-midi, et ne pars pas avant la nuit. Tu auras tout.",
+    aqwal: [
+      { auteur: "Mālik (par al-Ḥaṭṭāb)", avis: "Le moment du pilier commence au coucher du soleil et finit à l'aube ; l'après-midi seul ne suffit pas.", statut: "non_precise" },
+      { auteur: "La majorité des savants, al-Lakhmī et Ibn al-ʿArabī (par al-Ḥaṭṭāb)", avis: "Ce moment commence dès midi.", statut: "non_precise" },
+      { auteur: "Ach-Chāfiʿī et Aboū Ḥanīfa (par al-Ḥaṭṭāb)", avis: "L'après-midi seul suffit, avec une bête.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Personne n'exige d'être debout ; il est recommandé de l'être, tourné vers la Kaʿba.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il suffit d'un instant de la nuit de la fête, qui commence « بِالْغُرُوبِ », au coucher du soleil ; être là le jour est obligatoire, mais se répare par une bête (al-Dardīr).",
+    tarjih_hattab: "Celui qui se déplace avant le coucher du soleil à cause de la foule, avec l'intention de rester à ʿArafa jusqu'à la nuit, ne doit rien.",
+    tanbihat: [
+      "Celui qui a quitté sa place avant le coucher pour partir, mais que la nuit a surpris encore à ʿArafa, a son pilier ; il doit une bête (al-Mawwāziyya, par al-Ḥaṭṭāb).",
+      "Celui qui est parti trop tôt et revient avant l'aube n'a rien perdu et ne doit rien (al-Ḥaṭṭāb).",
+      "On peut se tenir n'importe où à ʿArafa. Croire qu'il faut monter sur la montagne est une erreur (Ibn Jamāʿa, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Les cars démarrent. Le soleil est encore là, posé sur la colline, énorme, orange. « On devrait y aller, avant les embouteillages », dit Victor en ramassant les coussins. Adèle ne bouge pas. Elle est assise dans la poussière, les mains ouvertes sur les genoux. « Regarde-le », dit-elle. « Qui ? » « Le soleil. C'est lui qui donne le départ. » Victor regarde les cars, regarde le soleil. Il repose les coussins. Un quart, une moitié, un fil. Puis plus rien. Quelqu'un, tout près, éclate en sanglots. « Maintenant », dit Adèle. Et elle reste encore un peu.",
+    erreurs_frequentes: [
+      "Quitter ʿArafa avant le coucher du soleil pour éviter la foule.",
+      "Croire qu'il faut rester debout, ou monter sur la montagne."
+    ],
+    termes: [
+      { ar: "الْوُقُوفُ بِعَرَفَةَ", translit: "al-wouqoûfou bi-ʿarafa", def: "Fait de se tenir à ʿArafa au moment fixé : sans cela, pas de pèlerinage." },
+      { ar: "لَيْلَةُ النَّحْرِ", translit: "laylatou n-nahr", def: "La nuit de la fête : la nuit qui suit le jour de ʿArafa, du coucher du soleil jusqu'à l'aube." },
+      { ar: "رُكْن", translit: "roukn", def: "Pilier : partie constitutive d'un acte, à l'intérieur de celui-ci, au contraire de la condition." },
+      { ar: "فَوَاتُ الْحَجِّ", translit: "fawâtou l-hajj", def: "Pèlerinage manqué : on n'était pas à ʿArafa au moment fixé." }
+    ],
+    quiz: [
+      { q: "Pour Mālik, quand faut-il absolument être à ʿArafa ?", choix: ["Le matin", "À midi exactement", "Au moins un moment après le coucher du soleil", "Trois jours de suite"], bonne: 2, explication: "« مَنْ وَقَفَ بِعَرَفَةَ نَهَارًا، وَلَمْ يَقِفْ لَيْلًا لَمْ يُجْزِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Doit-on rester debout ?", choix: ["Non : debout, assis ou allongé, tout convient", "Oui, tout le temps", "Oui, une heure", "Oui, sauf les enfants"], bonne: 0, explication: "« بِقِيَامٍ أَوْ جُلُوسٍ أَوْ اضْطِجَاعٍ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : arrivé seulement à la nuit tombée, sans excuse, l'ami de Victor reste un moment à ʿArafa. Où en est-il ?", choix: ["Son pèlerinage est manqué", "Il doit revenir le lendemain", "Tout est parfait", "Il a son pilier, mais il doit une bête pour l'après-midi"], bonne: 3, explication: "« فَمَنْ تَرَكَهُ مِنْ غَيْرِ عُذْرٍ لَزِمَهُ دَمٌ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "91–95" },
+    alertes: [
+      "Mawāhib écrit « سَاعَةَ لَيْلَةِ النَّحْرِ » ; nous gardons « سَاعَةً لَيْلَةَ النَّحْرِ », comme al-Dardīr (n° 2309).",
+      "Texte de Mawāhib (569/1202) : « وَعُرَنَةُ كُلُّ سَهْلٍ وَجَبَلٍ » (« ʿOurana, c'est toute plaine et toute colline… ») ; lire « وَعَرَفَةُ », « ʿArafa », comme quelques lignes plus haut (n° 2340). Le sens s'inverse.",
+      "Texte de Mawāhib (569/1202) : « مِنْ لَفْظِ الْوَقُورِ » (« le mot “digne” ») ; lire « الْوُقُوفِ », « le mot “se tenir” », d'après la suite (n° 2341). Le sens change.",
+      "Texte de Mawāhib (569/1203) : « سَنَةَ الْغُلُوِّ » (« l'année de l'excès ») ; lire « سَنَةَ الْعَلَوِيِّ », « l'année de l'Alide » (at-Tawḍīḥ, 14442/1097) (n° 2342). Un nom a été pris pour un autre mot.",
+      "Texte de ʿUlaysh (21614/776) : « وَارْتَفَعُوا عَنْ بَطْنِ عَرَفَةَ » (« éloignez-vous de la vallée de ʿArafa ») ; lire « عُرَنَةَ », « de ʿOurana » : c'est elle qui n'est pas ʿArafa (n° 2343). Le sens s'inverse.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 36–37 (Shamela 21604, pages 586–587) ; témoins : al-Kharashī et al-ʿAdawī (91/674–675) ; al-Mawwāq (21611/1182) ; ʿUlaysh (21614/776) ; at-Tawḍīḥ (14442/1097–1098, 1100)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-07-01b",
+    kitab: "haj", bab: "01", fasl: "07", ordre: 1,
+    titre: "Même en ne faisant que passer, si l'on en a l'intention",
+    titre_ar: "وَلَوْ مَرَّ إنْ نَوَاهُ",
+    objectif: "Savoir s'il suffit de traverser ʿArafa sans s'arrêter.",
+    matn: "وَلَوْ مَرَّ إنْ نَوَاهُ",
+    regle_pratique: "À ʿArafa, arrête-toi, même un court instant. Celui qui ne fait que traverser la nuit a quand même son pèlerinage, à deux conditions : savoir que c'est ʿArafa, et vouloir y être présent. Mais il doit une bête, parce qu'il ne s'est pas arrêté.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Traverser sans s'arrêter, en le sachant et en le voulant : le pilier est là, mais on doit une bête."
+    },
+    explication: "Imagine quelqu'un qui court toute la nuit pour arriver à temps. L'aube est là dans un instant. Il traverse un coin de ʿArafa au pas de course. Son pèlerinage est-il sauvé ? Oui, dit Khalīl, s'il le voulait vraiment. Pourquoi lui demande-t-on une intention, alors qu'on n'en demande pas à celui qui s'assoit ? Parce que l'homme assis à ʿArafa ce soir-là a l'air d'un pèlerin : ses gestes parlent pour lui. Celui qui passe a l'air d'un passant. Il faut donc que son cœur dise ce que ses pieds ne disent pas. Et la bête vient pour ce qui a manqué : le calme.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Celui qui passe après le départ de l'imam, sans s'arrêter : cela suffit, s'il voulait être présent.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par al-Ḥaṭṭāb)", avis: "Cela suffit, avec une bête.", statut: "non_precise" },
+      { auteur: "D'autres avis, rapportés par Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Savoir que c'est ʿArafa suffit, sans intention ; ou bien il faut en plus évoquer Dieu ; ou bien l'on ne se prononce pas.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Passer suffit, même sans savoir que c'est ʿArafa.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَلَكِنْ عَلَيْهِ دَمٌ فَالِاسْتِقْرَارُ مُطْمَئِنًّا وَاجِبٌ », cela suffit, mais il doit une bête, car s'arrêter calmement est obligatoire (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "« Arrête-toi. » « On n'a pas le temps ! » Gabin conduit penché sur le volant. Quatre pannes depuis hier. Le ciel, à droite, commence à blanchir. Suzette a lu le panneau, elle : ils viennent d'entrer dans ʿArafa. « Arrête-toi, Gabin. Même dix secondes. » Il freine, au milieu de rien. Le moteur tousse et se tait. On entend le vent. Personne autour, juste des sacs plastiques qui volent, et la montagne, sombre, au loin. Il lâche enfin le volant. Ses mains tremblent. « On y est ? » « On y est », dit Suzette. Dix secondes. Peut-être vingt. Puis l'aube.",
+    erreurs_frequentes: [
+      "Croire qu'il suffit de voir ʿArafa depuis la route, sans y entrer.",
+      "Traverser vite, par habitude, sans penser à rien."
+    ],
+    termes: [
+      { ar: "الْوُقُوفُ بِعَرَفَةَ", translit: "al-wouqoûfou bi-ʿarafa", def: "Fait de se tenir à ʿArafa au moment fixé : sans cela, pas de pèlerinage." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Quelles sont les deux conditions pour celui qui ne fait que traverser ?", choix: ["Être à pied et à jeun", "Savoir que c'est ʿArafa et vouloir y être", "Être seul et silencieux", "Avoir payé et signé"], bonne: 1, explication: "« أَنَّهُ يُجْزِئُ إذَا نَوَى بِهِ الْوُقُوفَ » (al-Ḥaṭṭāb)." },
+      { q: "Pourquoi doit-il une bête ?", choix: ["Parce qu'il est arrivé à pied", "Parce qu'il a parlé", "Parce qu'il ne s'est pas arrêté calmement", "Parce qu'il faisait nuit"], bonne: 2, explication: "« فَالِاسْتِقْرَارُ مُطْمَئِنًّا وَاجِبٌ » (al-Dardīr)." },
+      { q: "Mise en situation : Gabin et Suzette se sont arrêtés vingt secondes à ʿArafa avant l'aube. Leur retard venait de quatre pannes. Ont-ils leur pilier ?", choix: ["Oui", "Non, il fallait une heure", "Non, il fallait être debout", "Non, il fallait l'imam"], bonne: 0, explication: "Un instant suffit : « سَاعَةً أَيْ لَحْظَةً » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "94" },
+    alertes: [
+      "Texte de Mawāhib (569/1203) : « إلَّا لِجَاهِلٍ » (« sauf pour un ignorant ») ; lire « لَا الْجَاهِلُ », « mais pas l'ignorant », les mots mêmes de Khalīl (n° 2344). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 37 (Shamela 21604, page 587) ; témoins : al-Kharashī et al-ʿAdawī (91/675) ; al-Mawwāq (21611/1182–1183) ; ʿUlaysh (21614/776–777) ; at-Tawḍīḥ (14442/1099)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-07-02",
+    kitab: "haj", bab: "01", fasl: "07", ordre: 2,
+    titre: "Même évanoui depuis avant midi",
+    titre_ar: "أَوْ بِإِغْمَاءٍ قَبْلَ الزَّوَالِ",
+    objectif: "Savoir si celui qui est évanoui ou endormi à ʿArafa a fait son pèlerinage.",
+    matn: "أَوْ بِإِغْمَاءٍ قَبْلَ الزَّوَالِ",
+    regle_pratique: "Un pèlerin s'évanouit avant ʿArafa et ne se réveille pas ? S'il était déjà en état de pèlerinage, et que ses compagnons le gardent à ʿArafa un moment de la nuit, c'est valable. Il ne doit aucune bête. Même règle pour celui qui dort.",
+    qualification: {
+      hukm: "fard",
+      nature: "autre",
+      effet_si_omis: "Si ses compagnons l'emmènent hors de ʿArafa avant le coucher du soleil, cela ne suffit pas."
+    },
+    explication: "On porte un homme jusqu'à ʿArafa. Il n'entend rien, ne voit rien. A-t-il fait son pèlerinage ? Oui. Parce qu'il l'avait commencé, lui, de son plein gré, avec toute sa tête. L'évanouissement n'éteint pas cette intention ; elle veille à sa place. Cela dit quelque chose de l'islam : on peut être porté. Mais ceux qui le portent ont une vraie responsabilité. Ils doivent rester là avec lui après le coucher du soleil, au moins un moment. Et celui qui a perdu la tête parce qu'il a bu ? Al-Ḥaṭṭāb n'a pas trouvé de texte. Il distingue : si on l'a trompé, il est comme l'évanoui ; s'il l'a choisi, non.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "L'évanoui que l'on garde à ʿArafa a son pilier, à condition d'y être un moment de la nuit.", statut: "mashhur" },
+      { auteur: "Mouṭarrif et Ibn al-Mājishoūn (par al-Ḥaṭṭāb)", avis: "S'il s'est évanoui avant midi, cela ne suffit pas ; après midi, si.", statut: "non_precise" },
+      { auteur: "Ashhab et Ibn Nāfiʿ (par al-Ḥaṭṭāb)", avis: "Cela ne suffit que s'il s'est évanoui après avoir commencé à se tenir à ʿArafa.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Celui qui est arrivé endormi, et a dormi jusqu'au départ, a son pilier.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : même évanoui avant midi et jusqu'à l'aube, cela suffit, « وَلَا دَمَ عَلَيْهِ », et il ne doit pas de bête (al-Dardīr).",
+    tarjih_hattab: "Pour celui qui est ivre ou drogué, al-Ḥaṭṭāb pense que cela suffit s'il n'y est pour rien, et ne suffit pas s'il l'a voulu.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Honoré n'a pas rouvert les yeux depuis dix heures du matin. Le médecin est passé : la chaleur, le cœur, du repos, surveillez-le. Alors ses deux fils se relaient sous la tente. Un linge mouillé. Un verre d'eau, au cas où. Dehors, des millions de voix montent en même temps. Le soleil tombe. « On reste encore », dit Jules. « Le médecin a dit... » « Il a dit de ne pas le bouger. » Ils restent. La nuit descend sur ʿArafa. Jules se penche à l'oreille de son père : « Papa, tu y es. » La main du vieil homme, dans la sienne, serre. Un tout petit peu.",
+    erreurs_frequentes: [
+      "Emmener le malade avant le coucher du soleil en croyant que son pèlerinage est de toute façon perdu.",
+      "Croire qu'il faudra tout refaire parce qu'il n'était pas conscient."
+    ],
+    termes: [
+      { ar: "إِغْمَاء", translit: "ighmâ'", def: "Évanouissement, perte de connaissance." },
+      { ar: "الْوُقُوفُ بِعَرَفَةَ", translit: "al-wouqoûfou bi-ʿarafa", def: "Fait de se tenir à ʿArafa au moment fixé : sans cela, pas de pèlerinage." }
+    ],
+    quiz: [
+      { q: "Pourquoi l'évanoui a-t-il son pilier ?", choix: ["Parce qu'on a payé pour lui", "Parce qu'il est vieux", "Parce que ses fils l'ont remplacé", "Parce que son état de pèlerinage continue malgré l'évanouissement"], bonne: 3, explication: "« لِأَنَّ الْإِغْمَاءَ لَا يُبْطِلُ الْإِحْرَامَ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Que doivent faire ses compagnons ?", choix: ["Le réveiller de force", "Le garder à ʿArafa un moment de la nuit", "Jeûner pour lui", "Sacrifier une bête"], bonne: 1, explication: "« وَلَا بُدَّ أَنْ يَقِفَ بِهِ أَصْحَابُهُ جُزْءًا مِنْ اللَّيْلِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : épuisée, une voisine de tente s'est endormie à midi et n'a ouvert les yeux qu'au départ, la nuit, avec tout le monde. Son pilier ?", choix: ["Il est manqué", "Elle doit une bête", "Elle l'a", "Elle doit revenir l'an prochain"], bonne: 2, explication: "« وَأَقَامَ فِي نَوْمِهِ حَتَّى دَفَعَ النَّاسُ، وَهُوَ مَعَهُمْ أَجْزَأَهُ وُقُوفُهُ » (Sanad, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "95" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 37 (Shamela 21604, page 587) ; témoins : al-Kharashī et al-ʿAdawī (91/675) ; al-Mawwāq (21611/1183–1184) ; ʿUlaysh (21614/777) ; at-Tawḍīḥ (14442/1100)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-07-03",
+    kitab: "haj", bab: "01", fasl: "07", ordre: 3,
+    titre: "Même si tous les pèlerins se sont trompés d'un jour",
+    titre_ar: "أَوْ أَخْطَأَ الْجَمُّ بِعَاشِرٍ فَقَطْ",
+    objectif: "Savoir ce qui se passe si tous les pèlerins se sont trompés de jour.",
+    matn: "أَوْ أَخْطَأَ الْجَمُّ بِعَاشِرٍ فَقَطْ",
+    regle_pratique: "La lune était cachée, et tous les pèlerins se sont tenus à ʿArafa un jour trop tard, le dixième : leur pèlerinage est valable. Mais pas s'ils étaient en avance d'un jour. Et celui qui se trompe seul, ou en petit groupe, a manqué son pèlerinage.",
+    qualification: {
+      hukm: "fard",
+      nature: "autre",
+      effet_si_omis: "Tous en retard d'un jour : valable, et le reste du pèlerinage se décale d'un jour. En avance d'un jour, ou erreur d'une partie des gens : non valable."
+    },
+    explication: "Des foules immenses, au bon endroit, le mauvais jour. Tout serait perdu ? Non. Les savants regardent ce que ces gens ont fait : le ciel était couvert, ils ont compté trente jours, comme le Prophète l'a demandé. Ils ont obéi. Dieu ne leur demandait rien de plus. Alors pourquoi pas la même douceur pour un jour d'avance ? Parce que, dans ce cas, on a cru un témoin qui se trompait, ou l'on a calculé de travers. Et pour une seule personne qui se trompe ? Elle avait un moyen simple : suivre les autres. Voilà pourquoi, à ʿArafa, on ne joue pas au savant dans son coin.",
+    aqwal: [
+      { auteur: "Mālik et la plupart des savants (par al-Ḥaṭṭāb)", avis: "Le dixième jour suffit, pas le huitième.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "S'ils apprennent l'erreur avant d'aller à ʿArafa, ils n'y vont pas.", statut: "non_precise" },
+      { auteur: "Mālik (al-ʿOutbiyya, par al-Ḥaṭṭāb)", avis: "Même s'ils l'apprennent dans la journée, ils continuent, et tout ce qui reste se décale d'un jour.", statut: "non_precise" },
+      { auteur: "Avis rapportés par Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "Valable dans les deux cas ; ou dans aucun des deux.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : l'erreur de tous, « بِعَاشِرٍ », le dixième jour, est valable ; pas celle d'une partie, même la plus grande, ni celle du huitième jour (al-Dardīr).",
+    tarjih_hattab: "Pour al-Ḥaṭṭāb, ils continuent, que l'erreur soit découverte pendant la journée ou après. Il doute de la règle de Sanad, si elle vise ceux qui n'ont plus le temps d'aller à ʿArafa avant l'aube.",
+    tanbihat: [
+      "Celui qui a vu la lune et que le juge n'a pas cru se tient à ʿArafa d'après ce qu'il a vu, comme pour le jeûne (Sanad, par al-Ḥaṭṭāb).",
+      "Cette facilité vaut pour l'erreur sur la lune. S'ils connaissaient le premier jour du mois et ont mal compté ensuite, cela ne suffit pas (al-Dasūqī)."
+    ],
+    divergences: [
+      "L'erreur découverte avant d'aller à ʿArafa : al-Dasūqī, avec Sanad, dit qu'ils n'y vont plus et que cela ne suffirait pas. ʿUlaysh retient que cela suffit dans les deux cas.",
+      "Al-ʿAdawī écrit qu'il y a une bête dans les deux cas ; al-Dardīr, al-Dasūqī et al-Ḥaṭṭāb n'en parlent pas ici."
+    ],
+    exemple: "« Attendez, attendez. » À Minā, Lionel étale trois journaux et deux calendriers sur la table. « Si la lune a été vue mardi à tel endroit, alors hier, à ʿArafa, on n'était pas le neuf, on était le dix ! » Le silence tombe. Quelqu'un pose son verre. Ernestine continue d'éplucher son orange. « Et tous ces gens, avec nous ? » « Eux aussi ! » « Tous ? » « Tous. » Elle lui tend un quartier. « Alors tout va bien. » « Comment ça, tout va bien ? » « Si on se trompe tous ensemble en ayant fait ce qu'il fallait, Dieu compte avec nous. Mange. »",
+    erreurs_frequentes: [
+      "Aller à ʿArafa un autre jour que tout le monde, d'après ses propres calculs.",
+      "Croire que l'erreur d'un petit groupe est pardonnée comme celle de tous."
+    ],
+    termes: [
+      { ar: "هِلَال", translit: "hilâl", def: "La nouvelle lune : le fin croissant qui annonce le début d'un mois." },
+      { ar: "يَوْمُ عَرَفَة", translit: "yawmou ʿarafa", def: "Le jour où les pèlerins se tiennent à ʿArafa." },
+      { ar: "فَوَاتُ الْحَجِّ", translit: "fawâtou l-hajj", def: "Pèlerinage manqué : on n'était pas à ʿArafa au moment fixé." }
+    ],
+    quiz: [
+      { q: "Tous les pèlerins étaient à ʿArafa un jour trop tard. Leur pèlerinage ?", choix: ["Valable", "Nul", "Valable avec une bête chacun", "À refaire en partie"], bonne: 0, explication: "« فَوَقَفُوا فِي الْيَوْمِ الْعَاشِرِ، فَإِنَّ وُقُوفَهُمْ يُجْزِئُهُمْ » (al-Ḥaṭṭāb)." },
+      { q: "Pourquoi cette facilité ?", choix: ["Parce qu'ils sont nombreux", "Parce qu'ils viennent de loin", "Parce que c'est la nuit", "Parce qu'ils ont fait ce que Dieu leur demandait : compter trente jours"], bonne: 3, explication: "« فَعَلُوا مَا تَعَبَّدَهُمْ اللَّهُ بِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : trois amis de Lionel, sûrs de leur calcul, restent à l'hôtel et vont à ʿArafa le lendemain des autres. Que leur arrive-t-il ?", choix: ["Rien", "Leur pèlerinage est manqué : ils en sortent par une ʿoumra", "Ils doivent une bête, et c'est fini", "Ils attendent un jour de plus"], bonne: 1, explication: "« فَإِنَّ الْحَجَّ فَاتَهُمْ وَيَتَحَلَّلُونَ بِأَفْعَالِ عُمْرَةٍ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "95–96" },
+    alertes: [
+      "Mawāhib écrit « أَوْ أَخْطَأَ الْحَجَّ » (« il s'est trompé de pèlerinage ») ; nous gardons « الْجَمُّ », « tous les pèlerins », comme les autres (n° 2310). Le sens change.",
+      "Texte d'al-Mawwāq (21611/1184) : « وَيَمْضُونَ عَلَى عِلْمِهِمْ » (« ils suivent leur savoir ») ; lire « عَلَى عَمَلِهِمْ », « ils continuent ce qu'ils font » (569/1205) (n° 2345). Le sens change.",
+      "Texte d'at-Tawḍīḥ (14442/1102) : « فلا يلزمه … ما يلزم من فاته الحج » (« il n'est pas tenu à ce que doit celui qui a manqué son pèlerinage ») ; lire « فَيَلْزَمُهُ », « il y est tenu » (al-Kharashī, 91/675) (n° 2346). Le sens s'inverse.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 37–38 (Shamela 21604, pages 587–588) ; témoins : al-Kharashī et al-ʿAdawī (91/675) ; al-Mawwāq (21611/1184–1185) ; ʿUlaysh (21614/777–779) ; at-Tawḍīḥ (14442/1102)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-07-04",
+    kitab: "haj", bab: "01", fasl: "07", ordre: 4,
+    titre: "Mais pas celui qui passe sans savoir que c'est ʿArafa",
+    titre_ar: "لَا الْجَاهِلُ",
+    objectif: "Savoir si l'on peut avoir son pilier sans savoir que l'on est à ʿArafa.",
+    matn: "لَا الْجَاهِلُ",
+    regle_pratique: "Tu traverses ʿArafa la nuit sans savoir que c'est ʿArafa, et sans t'arrêter ? Cela ne compte pas. Si tu t'es arrêté calmement, en revanche, tu as ton pilier, même sans avoir su où tu étais. Le plus sûr : demande où tu es.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Celui qui a seulement traversé sans savoir n'a pas son pilier. S'il reste du temps avant l'aube, il y retourne."
+    },
+    explication: "L'évanoui, oui ; l'ignorant, non ? Al-Ḥaṭṭāb voit venir ta question. Sa réponse : l'évanoui n'y peut rien, son corps l'a lâché. L'ignorant, lui, aurait pu demander. Une seule question à un voisin, et tout était réglé. Mais ne serrons pas trop la vis. Al-Kharashī et al-Dasūqī précisent que cela ne vise que celui qui passe. Celui qui s'est posé là, parmi les pèlerins, a fait un geste de pèlerin ; qu'il ait su ou non le nom de l'endroit, son intention du premier jour le couvre. Certains, comme Sanad, sont plus doux encore, et acceptent même le passant qui ne savait pas.",
+    aqwal: [
+      { auteur: "Ibn al-Mawwāz (par al-Ḥaṭṭāb)", avis: "Celui qui passe sans connaître ʿArafa n'a pas son pilier.", statut: "mashhur" },
+      { auteur: "Mālik (par Ibn al-Mundhir, cité par al-Ḥaṭṭāb)", avis: "Cela lui suffit. Sanad trouve cet avis plus clair.", statut: "non_precise" },
+      { auteur: "al-Kharashī", avis: "Ne pas savoir ne gêne que celui qui passe ; celui qui s'arrête a son pilier.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : celui qui passe « الْجَاهِلُ بِعَرَفَةَ فَلَا يَجْزِيهِ », sans savoir que c'est ʿArafa, n'a pas son pilier (al-Dardīr). Al-Dasūqī : celui qui s'est arrêté calmement, si.",
+    tarjih_hattab: "Al-Ḥaṭṭāb explique la différence avec l'évanoui : l'ignorant a une part de négligence. Et il corrige Khalīl, qui prêtait à Sanad un mot plus fort que ce qu'il avait écrit.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "« On a roulé toute la nuit, et on n'a jamais vu ʿArafa ! » Tristan est au bord des larmes. Elsa déplie la carte sur le capot, suit la route du doigt, s'arrête. « Ici. Quand tu as fait ta pause. » « La pause pipi ? » « Tu es resté dix minutes. Tu as même râlé contre le vent. » Il se penche sur la carte. Il lit le nom. Il le relit. « J'étais à ʿArafa ? » « Dix minutes, après le coucher du soleil. » « Mais je ne le savais pas ! » « Tu t'es arrêté, dit Elsa. Ça suffit. » Tristan se tourne vers la nuit. « La prochaine fois, je demanderai. »",
+    erreurs_frequentes: [
+      "Suivre le car sans jamais demander où l'on se trouve.",
+      "Croire que celui qui s'est arrêté sans savoir doit tout refaire."
+    ],
+    termes: [
+      { ar: "الْوُقُوفُ بِعَرَفَةَ", translit: "al-wouqoûfou bi-ʿarafa", def: "Fait de se tenir à ʿArafa au moment fixé : sans cela, pas de pèlerinage." }
+    ],
+    quiz: [
+      { q: "Qui n'a pas son pilier ?", choix: ["Celui qui dort à ʿArafa", "Celui qui s'y assoit", "Celui qui traverse sans savoir que c'est ʿArafa", "Celui qui y prie"], bonne: 2, explication: "« أَنَّ مَنْ مَرَّ بِعَرَفَةَ جَاهِلًا بِهَا، فَإِنَّهُ لَا يُجْزِئُهُ ذَلِكَ » (al-Ḥaṭṭāb)." },
+      { q: "Pourquoi est-on plus doux avec l'évanoui ?", choix: ["Parce qu'il n'y peut rien, alors que l'ignorant pouvait demander", "Parce qu'il est malade", "Parce qu'il a payé", "Parce qu'il dort mieux"], bonne: 0, explication: "« أَنَّ الْجَاهِلَ مَعَهُ ضَرْبٌ مِنْ التَّفْرِيطِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : un ami de Tristan a passé la soirée assis sous une tente, à ʿArafa, en croyant être à Minā. A-t-il son pilier ?", choix: ["Non", "Oui : il s'est arrêté", "Non, sauf avec une bête", "Seulement s'il le raconte à l'imam"], bonne: 1, explication: "« وَأَمَّا مَنْ وَقَفَ بِهَا فَإِنَّهُ لَا يَضُرُّ جَهْلُهُ بِهَا » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "96–97" },
+    alertes: [
+      "Mawāhib écrit « لَا الْجَاهِلَ », al-Mawwāq « لَا بِالْجَاهِلِ » ; nous gardons « لَا الْجَاهِلُ ». Même sens (n° 2311).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 38 (Shamela 21604, page 588) ; témoins : al-Kharashī et al-ʿAdawī (91/675) ; al-Mawwāq (21611/1183, 1185) ; ʿUlaysh (21614/779) ; at-Tawḍīḥ (14442/1099–1100)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-07-05",
+    kitab: "haj", bab: "01", fasl: "07", ordre: 5,
+    titre: "Ni celui qui reste dans la vallée de ʿOurana, juste à côté",
+    titre_ar: "كَبَطْنِ عُرَنَةَ",
+    objectif: "Savoir jusqu'où va ʿArafa.",
+    matn: "كَبَطْنِ عُرَنَةَ",
+    regle_pratique: "Vérifie que tu es bien à l'intérieur de ʿArafa. Juste à côté, du côté de La Mecque, il y a une vallée au nom presque pareil, ʿOurana : elle n'en fait pas partie. Rester là toute la soirée ne compte pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Celui qui est resté à ʿOurana n'a pas son pilier. S'il reste du temps avant l'aube, il entre dans ʿArafa."
+    },
+    explication: "Une lettre change, et tout change. ʿArafa, ʿOurana : à l'oreille, on dirait la même chose, et même les copistes se trompent ! Sur le terrain, c'est une vallée coincée entre deux paires de bornes : d'un côté, celles de ʿArafa ; de l'autre, celles du territoire sacré. Elle n'est ni l'un ni l'autre. Un couloir. Des savants ont pensé que se tenir là pouvait suffire, avec une bête ; l'école, dans son ensemble, dit non. Imagine quelqu'un qui prie, pleure, invoque Dieu tout l'après-midi, à cent pas de la limite, du mauvais côté. Personne ne le lui a dit. Alors, si tu le vois, dis-le-lui.",
+    aqwal: [
+      { auteur: "L'école (par al-Ḥaṭṭāb, d'après Khalīl)", avis: "Se tenir dans la vallée de ʿOurana ne suffit pas : c'est l'avis connu.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Tous sont d'accord : cette vallée n'est pas ʿArafa.", statut: "non_precise" },
+      { auteur: "Mālik (par Ibn al-Mundhir, cité par al-Ḥaṭṭāb)", avis: "Son pèlerinage est complet, et il doit une bête. Al-Ḥaṭṭāb rapporte les doutes des savants sur ce récit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَيْسَتْ عُرَنَةُ بِالنُّونِ مِنْ عَرَفَةَ بَلْ وَلَا مِنْ الْحَرَمِ », ʿOurana n'est ni de ʿArafa ni du territoire sacré ; s'y tenir ne suffit pas (al-Dardīr).",
+    tarjih_hattab: "Des trois avis sur cette vallée, al-Ḥaṭṭāb tient pour juste celui-ci : elle n'est ni de ʿArafa, ni du territoire sacré.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "L'endroit est parfait. Un peu d'ombre, du vent, presque personne. « On a eu de la chance », dit Boris en étalant la couverture. Viviane, elle, regarde les grands panneaux, là-bas, et les gens, tous massés de l'autre côté. « Pourquoi ils ne viennent pas ici, s'il y a de la place ? » « Ils n'ont pas trouvé ! » Elle se lève, fait quelques pas, met sa main en visière. Elle revient, et commence à replier la couverture avec Boris encore assis dessus. « On est dehors. » « Dehors de quoi ? » « De tout. Lève-toi, c'est à trois cents mètres. »",
+    erreurs_frequentes: [
+      "S'installer à l'écart, là où il y a de la place, sans vérifier les limites.",
+      "Confondre les deux noms."
+    ],
+    termes: [
+      { ar: "عُرَنَةُ", translit: "ʿourana", def: "Vallée située juste à côté de ʿArafa, du côté de La Mecque ; elle ne fait pas partie de ʿArafa." },
+      { ar: "الْحَرَمُ", translit: "al-haram", def: "Le territoire sacré : La Mecque et la terre qui l'entoure, jusqu'à des limites fixées ; on n'y chasse pas." },
+      { ar: "الْوُقُوفُ بِعَرَفَةَ", translit: "al-wouqoûfou bi-ʿarafa", def: "Fait de se tenir à ʿArafa au moment fixé : sans cela, pas de pèlerinage." }
+    ],
+    quiz: [
+      { q: "ʿOurana, qu'est-ce que c'est ?", choix: ["Le sommet de ʿArafa", "Un autre nom de Minā", "Une porte de La Mecque", "Une vallée à côté de ʿArafa, mais qui n'en fait pas partie"], bonne: 3, explication: "« الصَّحِيحُ: أَنَّهُ لَيْسَ مِنْ عَرَفَةَ، وَلَا مِنْ الْحَرَمِ » (al-Ḥaṭṭāb)." },
+      { q: "Quelqu'un y est resté tout l'après-midi et toute la nuit. Son pilier ?", choix: ["Il l'a", "Il l'a, avec une aumône", "Il ne l'a pas", "Il l'a à moitié"], bonne: 2, explication: "« أَنَّ مَنْ وَقَفَ فِي بَطْنِ عُرَنَةَ لَا يَصِحُّ وُقُوفُهُ بِهَا » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : il est neuf heures du soir. Boris comprend qu'il est encore à ʿOurana. Que fait-il ?", choix: ["Il entre dans ʿArafa tout de suite : il a jusqu'à l'aube", "Il rentre chez lui", "Il attend le lendemain", "Il sacrifie une bête et reste là"], bonne: 0, explication: "Le moment du pilier dure toute la nuit, jusqu'à l'aube : « وَآخِرُهُ طُلُوعُ الْفَجْرِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "97" },
+    alertes: [
+      "Al-Kharashī écrit « كَبَطْنِ عَرَفَةَ » (« la vallée de ʿArafa ») ; nous gardons « عُرَنَةَ », « la vallée de ʿOurana » (n° 2312). Le sens change.",
+      "Texte d'at-Tawḍīḥ (14442/1098) : « وبطن عرفة: هو المسجد » (« la vallée de ʿArafa, c'est la mosquée ») ; lire « عُرَنَةَ » (569/1206) (n° 2347). Le sens change.",
+      "Les bornes et les panneaux d'aujourd'hui ne sont pas décrits dans ces textes : sur place, on suit les limites affichées.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 38 (Shamela 21604, page 588) ; témoins : al-Kharashī et al-ʿAdawī (91/675–676) ; al-Mawwāq (21611/1185–1186) ; ʿUlaysh (21614/779) ; at-Tawḍīḥ (14442/1098)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-07-06",
+    kitab: "haj", bab: "01", fasl: "07", ordre: 6,
+    titre: "La mosquée de ʿOurana suffit, mais c'est déconseillé",
+    titre_ar: "وَأَجْزَأَ بِمَسْجِدِهَا بِكُرْهٍ",
+    objectif: "Savoir si l'on peut rester dans la mosquée qui borde ʿArafa.",
+    matn: "وَأَجْزَأَ بِمَسْجِدِهَا بِكُرْهٍ",
+    regle_pratique: "Rester dans la mosquée construite au bord de ʿArafa suffit, mais c'est déconseillé : les savants ont hésité, car son mur touche la vallée de ʿOurana. Mieux vaut t'installer plus loin, là où personne ne doute que tu es à ʿArafa.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Celui qui y est resté a son pilier ; Khalīl et al-Dardīr ne demandent pas de bête."
+    },
+    explication: "On a posé la question à Mālik : et celui qui est resté dans la mosquée ? Écoute sa réponse, elle est belle : « Je ne sais pas. » Lui, le maître de l'école, sur un point du pèlerinage ! C'est que cette mosquée est juste sur la ligne. Si son mur du côté de La Mecque s'écroulait, disent les anciens, il tomberait dans la vallée de ʿOurana. À l'intérieur, on serait donc encore à ʿArafa, mais de justesse. Ses élèves se sont partagés. Khalīl retient une position du milieu : c'est bon, mais pourquoi vivre ce jour-là avec un doute ? ʿArafa est immense. Fais quelques pas de plus.",
+    aqwal: [
+      { auteur: "Mālik et Ibn ʿAbd al-Ḥakam (par al-Ḥaṭṭāb)", avis: "Ils ne se sont pas prononcés.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz et Ibn Mouzayn (par al-Ḥaṭṭāb)", avis: "Cela suffit.", statut: "non_precise" },
+      { auteur: "Aṣbagh (par al-Ḥaṭṭāb)", avis: "Cela ne suffit pas.", statut: "non_precise" },
+      { auteur: "Ibn al-Jallāb (par al-Ḥaṭṭāb)", avis: "Cela suffit, mais c'est déconseillé.", statut: "non_precise" },
+      { auteur: "Mālik (par Ibn al-Mundhir, cité par Ibn Farḥoūn)", avis: "Cela suffit, avec une bête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : cela suffit, car la mosquée est de ʿArafa, mais « بِكُرْهٍ », c'est déconseillé, parce que certains l'ont dite de ʿOurana (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb compte cinq avis et juge bien fondé celui de Khalīl, d'après Ibn al-Jallāb.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Dans la mosquée, il fait frais. Il y a des tapis, des ventilateurs, et Cyril a trouvé un coin contre le mur. Il pourrait y passer la journée. Angèle vient le chercher, son chapeau à la main. « Tu sais ce que Mālik a répondu, pour ici ? » « Non. » « Qu'il ne savait pas. » Cyril lève un sourcil. « Mālik ? » « Mālik. » Il regarde le mur contre lequel il est adossé. Il pense à ce qu'il a économisé, aux deux ans d'attente, à cette seule soirée. Puis il attrape ses chaussures. « Je préfère avoir chaud et être sûr. »",
+    erreurs_frequentes: [
+      "Passer toute la soirée dans la mosquée pour le confort.",
+      "Dire à quelqu'un qui y est resté que son pèlerinage est perdu."
+    ],
+    termes: [
+      { ar: "عُرَنَةُ", translit: "ʿourana", def: "Vallée située juste à côté de ʿArafa, du côté de La Mecque ; elle ne fait pas partie de ʿArafa." },
+      { ar: "الْوُقُوفُ بِعَرَفَةَ", translit: "al-wouqoûfou bi-ʿarafa", def: "Fait de se tenir à ʿArafa au moment fixé : sans cela, pas de pèlerinage." }
+    ],
+    quiz: [
+      { q: "Quelqu'un est resté dans la mosquée au bord de ʿArafa. Que disent Khalīl et al-Dardīr ?", choix: ["C'est nul", "C'est valable, mais déconseillé", "C'est le mieux", "C'est interdit"], bonne: 1, explication: "« فَإِنَّهُ يُجْزِئُهُ وُقُوفُهُ مَعَ الْكَرَاهَةِ » (al-Ḥaṭṭāb)." },
+      { q: "Pourquoi est-ce déconseillé ?", choix: ["Parce qu'il y fait trop frais", "Parce que c'est payant", "Parce qu'on y dort", "Parce qu'on s'est demandé si elle était bien dans ʿArafa"], bonne: 3, explication: "« لِلشَّكِّ هَلْ هُوَ مِنْ عَرَفَةَ أَمْ لَا » (al-Kharashī)." },
+      { q: "Mise en situation : Cyril a prié dans la mosquée l'après-midi, puis il est allé s'asseoir au milieu de ʿArafa jusqu'à la nuit tombée. Que lui manque-t-il ?", choix: ["Une bête", "Une seconde journée", "Rien", "Une ʿoumra"], bonne: 2, explication: "Il était à ʿArafa, sans aucun doute, au coucher du soleil et après : « وَتَدْخُلُ بِالْغُرُوبِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "97–98" },
+    alertes: [
+      "Al-Kharashī écrit « يُكْرَهُ » ; nous gardons « بِكُرْهٍ ». Même sens (n° 2313).",
+      "Texte d'al-Dardīr (21604/588) : « حَائِطُهُ الْقَلْبِيُّ » (« son mur du cœur ») ; lire « الْقِبْلِيُّ », « son mur du côté de La Mecque » (al-Kharashī, 91/676) (n° 2348). Le sens change.",
+      "Ces textes parlent de la mosquée telle qu'elle était. Ils ne disent rien d'éventuels agrandissements.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 38 (Shamela 21604, page 588) ; témoins : al-Kharashī et al-ʿAdawī (91/676) ; al-Mawwāq (21611/1186–1187) ; ʿUlaysh (21614/779) ; at-Tawḍīḥ (14442/1098–1099)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-07-07",
+    kitab: "haj", bab: "01", fasl: "07", ordre: 7,
+    titre: "La prière du soir, ou ʿArafa, s'il ne reste le temps que pour l'une des deux ?",
+    titre_ar: "وَصَلَّى وَلَوْ فَاتَ",
+    objectif: "Savoir quoi choisir quand il ne reste du temps que pour la prière ou pour ʿArafa.",
+    matn: "وَصَلَّى وَلَوْ فَاتَ",
+    regle_pratique: "L'aube approche. Tu n'as pas prié le soir, et tu n'es pas encore à ʿArafa. S'il ne reste le temps que pour l'un des deux, va à ʿArafa, puis prie aussitôt après : c'est l'avis suivi pour la fatwa. Si tu peux prier en y arrivant, fais les deux.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "ʿArafa manqué, c'est tout le pèlerinage de l'année qui est manqué. La prière, elle, se rattrape aussitôt après."
+    },
+    explication: "Deux obligations, une seule minute. Khalīl choisit la prière : rien n'est au-dessus d'elle. On le comprend. Mais al-Ḥaṭṭāb consacre des pages à montrer l'autre côté. La prière manquée se rattrape dans un quart d'heure. ʿArafa manqué se rattrape dans un an, si l'on est encore vivant, si l'on a encore l'argent et la force. De deux dommages, on choisit le plus léger. Al-Dardīr le confirme : la fatwa se donne ainsi. Et souvent, il y a une troisième porte. Entre dans ʿArafa, et prie là, debout, au premier mètre. Tu pries, et tu es présent. Les deux d'un seul geste. Al-Ḥaṭṭāb n'en doute pas un instant.",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājj, dans al-Madkhal (par al-Ḥaṭṭāb)", avis: "Il prie, même s'il manque son pèlerinage.", statut: "mashhur" },
+      { auteur: "al-Lakhmī et Sanad (par al-Ḥaṭṭāb)", avis: "ʿArafa passe d'abord, à cause de la gravité de ce que l'on perdrait.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par al-Ḥaṭṭāb)", avis: "S'il est tout près de ʿArafa, il y va ; s'il est loin, il prie, car il n'est pas sûr d'arriver.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd al-Ḥakam (par al-Ḥaṭṭāb)", avis: "L'habitant de La Mecque prie ; celui qui vient de loin va à ʿArafa.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Ḥamīd (par al-Ḥaṭṭāb)", avis: "Il prie par signes, comme celui qui se bat.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, contre la lettre de Khalīl : « لَكِنَّ الَّذِي بِهِ الْفَتْوَى تَقْدِيمُ الْوُقُوفِ عَلَى الصَّلَاةِ », la fatwa fait passer ʿArafa avant la prière (al-Dardīr). Al-Dasūqī : c'est l'avis de la plupart des savants de l'école.",
+    tarjih_hattab: "Al-Ḥaṭṭāb donne de longues raisons de faire passer ʿArafa d'abord. Et il ne doute pas que l'on soit « présent » à ʿArafa pendant qu'on y prie.",
+    tanbihat: [
+      "Tout cela vise la prière du soir de cette nuit-là. Une ancienne prière oubliée, dont l'heure est passée, ne retarde pas ʿArafa : ʿArafa passe d'abord (al-Kharashī, ʿUlaysh).",
+      "Celui qui est entré à ʿArafa avant l'aube a son pilier, même si l'aube le trouve encore sur place (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Khalīl fait passer la prière, et des auteurs disent que c'est l'avis le plus répandu. Al-Ḥaṭṭāb, al-Dardīr et al-Dasūqī penchent pour ʿArafa."
+    ],
+    exemple: "Le chauffeur éteint les phares : plus besoin, le ciel pâlit. « Douze minutes, dit-il. ʿArafa est à dix. » Norbert a la gorge sèche. Avec les pannes et les barrages, personne n'a prié depuis le coucher du soleil. « On s'arrête prier ? » demande quelqu'un au fond. Un silence énorme. C'est la plus jeune, Odette, qui répond : « On roule. Et on prie là-bas, dès qu'on a un pied dedans. » Ils roulent. Le panneau. Les freins. Dix personnes sautent du car et s'alignent n'importe comment dans les cailloux. « Allāhou akbar. » Ils prient. Ils y sont.",
+    erreurs_frequentes: [
+      "Perdre du temps à hésiter, et manquer les deux.",
+      "S'appuyer sur cette règle pour retarder ses prières quand on a le temps."
+    ],
+    termes: [
+      { ar: "فَوَاتُ الْحَجِّ", translit: "fawâtou l-hajj", def: "Pèlerinage manqué : on n'était pas à ʿArafa au moment fixé." },
+      { ar: "الْوُقُوفُ بِعَرَفَةَ", translit: "al-wouqoûfou bi-ʿarafa", def: "Fait de se tenir à ʿArafa au moment fixé : sans cela, pas de pèlerinage." }
+    ],
+    quiz: [
+      { q: "Il ne reste de temps que pour ʿArafa ou pour la prière du soir. Que dit la fatwa, d'après al-Dardīr ?", choix: ["ʿArafa d'abord", "La prière d'abord", "Ni l'un ni l'autre", "Tirer au sort"], bonne: 0, explication: "« لَكِنَّ الَّذِي بِهِ الْفَتْوَى تَقْدِيمُ الْوُقُوفِ عَلَى الصَّلَاةِ » (al-Dardīr)." },
+      { q: "Quelle raison donne-t-on ?", choix: ["ʿArafa est plus beau", "On choisit le dommage le plus léger : la prière se rattrape vite, le pèlerinage non", "La prière est facultative en voyage", "Il fait trop froid pour prier"], bonne: 1, explication: "« ارْتِكَابَ أَخَفِّ الضَّرَرَيْنِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Norbert entre dans ʿArafa quatre minutes avant l'aube et prie aussitôt, sur place. A-t-il aussi son pilier ?", choix: ["Non, il fallait d'abord s'asseoir", "Non, prier l'en a empêché", "Seulement avec une bête", "Oui : en priant là, il y est présent"], bonne: 3, explication: "« أَعْنِي كَوْنَ الْوُقُوفِ يَحْصُلُ بِمُكْثِهِ فِي الصَّلَاةِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "98–101" },
+    alertes: [
+      "Texte de ʿUlaysh (21614/779) : al-Qarāfī y est compté parmi ceux qui font passer ʿArafa d'abord. D'après Mawāhib (569/1208), il écrit le contraire dans ses Qawāʿid : la prière est meilleure (n° 2349). Nous ne reprenons pas cette attribution.",
+      "Texte d'al-Mawwāq (21611/1187–1188) : Ibn al-Mawwāz y ferait toujours passer la prière. La phrase est coupée : s'il est près de ʿArafa, il y va d'abord (569/1207) (n° 2350). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 38 (Shamela 21604, page 588) ; témoins : al-Kharashī et al-ʿAdawī (91/676) ; al-Mawwāq (21611/1187–1188) ; ʿUlaysh (21614/779–780)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-07-syn",
+    type: "synthese",
+    kitab: "haj", bab: "01", fasl: "07",
+    titre: "Le quatrième pilier : être présent à ʿArafa",
+    quiz: [
+      { q: "Quel moment faut-il absolument passer à ʿArafa ?", choix: ["Un moment de la nuit de la fête, entre le coucher du soleil et l'aube", "La matinée", "Toute la nuit", "L'heure de midi"], bonne: 0, explication: "« حُضُورُ جُزْءِ عَرَفَةَ سَاعَةً لَيْلَةَ النَّحْرِ » (Khalīl). Fiche 01." },
+      { q: "Tu ne fais que traverser ʿArafa la nuit. Quand cela suffit-il ?", choix: ["Toujours", "Jamais", "Si je sais que c'est ʿArafa et que je veux y être ; mais je dois une bête", "Si je cours"], bonne: 2, explication: "« وَلَوْ مَرَّ إنْ نَوَاهُ » (Khalīl) ; la bête : al-Dardīr. Fiches 01b et 04." },
+      { q: "Mise en situation : une amie d'Adèle s'est évanouie en fin de matinée. On l'a gardée à ʿArafa jusqu'après le coucher du soleil. Son pilier ?", choix: ["Manqué", "Valable, sans bête", "Valable, avec deux bêtes", "À refaire le lendemain"], bonne: 1, explication: "« أَوْ بِإِغْمَاءٍ قَبْلَ الزَّوَالِ » (Khalīl). Fiche 02." },
+      { q: "Tous les pèlerins se sont trompés de jour. Quand est-ce valable quand même ?", choix: ["S'ils avaient deux jours d'avance", "S'ils avaient un jour d'avance", "Jamais", "S'ils avaient un jour de retard"], bonne: 3, explication: "« أَوْ أَخْطَأَ الْجَمُّ بِعَاشِرٍ فَقَطْ » (Khalīl). Fiche 03." },
+      { q: "Quel endroit ne compte pas ?", choix: ["Le bas de la montagne", "La plaine de ʿArafa", "La vallée de ʿOurana", "Une tente, à ʿArafa"], bonne: 2, explication: "« كَبَطْنِ عُرَنَةَ » (Khalīl). Fiche 05." },
+      { q: "La mosquée au bord de ʿArafa, tu en penses quoi pour ce soir-là ?", choix: ["C'est interdit", "C'est obligatoire", "C'est le meilleur endroit", "Cela suffit, mais mieux vaut aller plus loin"], bonne: 3, explication: "« وَأَجْزَأَ بِمَسْجِدِهَا بِكُرْهٍ » (Khalīl). Fiche 06." },
+      { q: "Mise en situation : l'aube arrive. Jules n'a pas prié le soir, et il est à la porte de ʿArafa. Il ne peut pas faire les deux l'un après l'autre. Quelle est la meilleure solution ?", choix: ["Entrer, et prier à ʿArafa même", "Rester dehors et prier", "Attendre l'aube", "Rentrer dormir"], bonne: 0, explication: "Il y est présent pendant qu'il prie (al-Ḥaṭṭāb) ; ʿUlaysh dit que tous sont d'accord là-dessus. Fiche 07." },
+      { q: "Et s'il ne reste vraiment le temps que pour ʿArafa ou pour la prière ?", choix: ["Ni l'un ni l'autre", "ʿArafa, puis la prière aussitôt après", "La prière, et le pèlerinage l'an prochain", "Demander à quelqu'un de prier pour toi"], bonne: 1, explication: "Khalīl dit : « وَصَلَّى وَلَوْ فَاتَ » ; mais la fatwa fait passer ʿArafa d'abord (al-Dardīr). Fiche 07." }
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-378 */
+  /* FIN-UNITE-380 */
 ]);
