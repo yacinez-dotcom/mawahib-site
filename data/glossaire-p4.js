@@ -1,4 +1,4 @@
-/* Données — Glossaire global, partie 4 — v1.11 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.12 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
@@ -11,7 +11,8 @@
    v1.8 : 2 termes de l'unité 359 (haj-01-03-21) ; les termes déjà définis restent dans les fiches seulement.
    v1.9 : 1 terme de l'unité 360 (haj-01-03-27c) ; les termes déjà définis restent dans les fiches seulement.
    v1.10 : 5 termes de l'unité 364 (haj-01-04-02, -04, -05, -06b) ; les termes déjà définis restent dans les fiches seulement.
-   v1.11 : 4 termes de l'unité 365 (haj-01-04-10, -10b) ; les termes déjà définis restent dans les fiches seulement. */
+   v1.11 : 4 termes de l'unité 365 (haj-01-04-10, -10b) ; les termes déjà définis restent dans les fiches seulement.
+   v1.12 : 5 termes de l'unité 366 (haj-01-04-13, -15) ; les termes déjà définis restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -52,6 +53,12 @@ App.data.ajouterTermes([
   { ar: "الْحَرَمُ", translit: "al-haram", def: "Le territoire sacré : La Mecque et la terre qui l'entoure, jusqu'à des limites fixées ; on n'y chasse pas." },
   { ar: "الْحِلُّ", translit: "al-hill", def: "Tout ce qui est au-delà du territoire sacré ; la chasse y est permise." },
   { ar: "الْجِعْرَانَةُ", translit: "al-jiʿrâna", def: "Al-Jiʿrâna : lieu situé entre La Mecque et Ṭâ'if, hors du territoire sacré, d'où le Prophète a fait une ʿoumra." },
-  { ar: "التَّنْعِيمُ", translit: "at-tanʿîm", def: "At-Tanʿîm : lieu proche de La Mecque, hors du territoire sacré, d'où ʿÂ'icha a fait une ʿoumra." }
+  { ar: "التَّنْعِيمُ", translit: "at-tanʿîm", def: "At-Tanʿîm : lieu proche de La Mecque, hors du territoire sacré, d'où ʿÂ'icha a fait une ʿoumra." },
+  /* Unité 366 */
+  { ar: "ذُو الْحُلَيْفَةِ", translit: "dhou l-ḥoulayfa", def: "Dhou l-Ḥoulayfa : lieu d'entrée en état de pèlerinage de ceux qui viennent de Médine, tout près de cette ville." },
+  { ar: "يَلَمْلَمُ", translit: "yalamlam", def: "Yalamlam : lieu d'entrée en état de pèlerinage de ceux qui viennent du Yémen ou de l'Inde." },
+  { ar: "قَرْنُ الْمَنَازِلِ", translit: "qarnou l-manâzil", def: "Qarn, ou Qarn al-Manâzil : lieu d'entrée en état de pèlerinage de ceux qui viennent du Najd." },
+  { ar: "ذَاتُ عِرْقٍ", translit: "dhâtou ʿirq", def: "Dhât ʿIrq : lieu d'entrée en état de pèlerinage de ceux qui viennent d'Irak et de plus loin à l'est." },
+  { ar: "مُحَاذَاةُ الْمِيقَاتِ", translit: "mouḥâdhâtou l-mîqât", def: "Passer à la hauteur d'un lieu d'entrée, en l'ayant sur sa droite ou sur sa gauche, sans y passer." }
 /* FIN-GLOSSAIRE */
 ]);

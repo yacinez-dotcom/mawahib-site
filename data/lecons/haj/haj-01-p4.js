@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 4 — v1.1
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 4 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p3.js — haj-01-04 (entrer en état de pèlerinage : quand, et où).
@@ -7,7 +7,10 @@
           ʿUlaysh (21614/744–746), at-Tawḍīḥ (14442/1016–1018, 1025).
    v1.1 : unité 365 — haj-01-04-07 à -12 (Mawāhib, t. 3, p. 26–30 ; al-Dardīr / al-Dasūqī, t. 2, p. 22–23)
           (2026-12-31) ; n° 2168 à 2173 ; témoins : al-Kharashī et al-ʿAdawī (91/655–656), al-Mawwāq (21611/1126–1130),
-          ʿUlaysh (21614/747–749), at-Tawḍīḥ (14442/1019–1021). */
+          ʿUlaysh (21614/747–749), at-Tawḍīḥ (14442/1019–1021).
+   v1.2 : unité 366 — haj-01-04-13 à -19 (Mawāhib, t. 3, p. 30–40 ; al-Dardīr / al-Dasūqī, t. 2, p. 23–24)
+          (2026-12-31) ; n° 2174 à 2180 ; témoins : al-Kharashī et al-ʿAdawī (91/656–657), al-Mawwāq (21611/1130–1134),
+          ʿUlaysh (21614/749–752), at-Tawḍīḥ (14442/1021–1025). */
 App.data.ajouterFiches([
   /* Unité 364 — haj-01-04-01 à -06b : l'intention, les mois du pèlerinage, Râbigh, les jours de la ʿoumra */
   {
@@ -749,6 +752,366 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 23 (Shamela 21604, page 573) ; témoins : al-Kharashī et al-ʿAdawī (91/656) ; al-Mawwāq (21611/1130) ; ʿUlaysh (21614/748–749)."
     ],
     verification: "verifie"
+  },
+  /* Unité 366 — haj-01-04-13 à -19 : les cinq lieux d'entrée, passer à leur hauteur, la mer, Dhou l-Ḥoulayfa, les règles */
+  {
+    id: "haj-01-04-13",
+    kitab: "haj", bab: "01", fasl: "04", ordre: 13,
+    titre: "Pour ceux qui viennent de plus loin : cinq lieux d'entrée",
+    titre_ar: "وَإِلَّا فَلَهُمَا ذُو الْحُلَيْفَةِ وَالْجُحْفَةُ وَيَلَمْلَمُ وَقَرْنٌ وَذَاتُ عِرْقٍ",
+    objectif: "Connaître les cinq lieux où l'on entre en état de pèlerinage.",
+    matn: "وَإِلَّا فَلَهُمَا ذُو الْحُلَيْفَةِ وَالْجُحْفَةُ وَيَلَمْلَمُ وَقَرْنٌ وَذَاتُ عِرْقٍ",
+    regle_pratique: "Tu viens de loin pour un pèlerinage ou une ʿoumra ? Il y a cinq lieux d'entrée autour de La Mecque : Dhou l-Ḥoulayfa, al-Jouḥfa, Yalamlam, Qarn et Dhât ʿIrq. Entre en état de pèlerinage à celui de ta route.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "On ne le dépasse pas sans être en état de pèlerinage quand on vient pour un pèlerinage ou une ʿoumra. Que faire si c'est arrivé ? Voir la fin de cette partie."
+    },
+    explication: "Pense à cinq portes, une pour chaque côté. Au nord, Dhou l-Ḥoulayfa, tout près de Médine : c'est la plus lointaine. Sur la route de l'ouest, al-Jouḥfa, pour la Syrie, l'Égypte, le Maghreb, l'Andalousie. Au sud, Yalamlam, pour le Yémen et l'Inde. Vers l'est, Qarn pour le Najd, et Dhât ʿIrq pour l'Irak et tout ce qui est derrière. Les quatre premières ont été fixées par le Prophète, paix sur lui. À propos de la cinquième, on a beaucoup discuté : lui, ou ʿOumar ? Sur la règle elle-même, tout le monde est d'accord.",
+    aqwal: [
+      { auteur: "Les savants (par al-Ḥaṭṭāb)", avis: "Tous sont d'accord sur ces cinq lieux.", statut: "non_precise" },
+      { auteur: "Mālik (al-Moudawwana)", avis: "C'est ʿOumar qui a fixé Dhât ʿIrq pour les gens d'Irak.", statut: "non_precise" },
+      { auteur: "ash-Shāfiʿī (par al-Ḥaṭṭāb)", avis: "Pour l'Irak, il vaut mieux commencer à al-ʿAqīq, qui est plus loin de La Mecque.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَالْمِيقَاتُ الْمَكَانِيُّ لِلْحَجِّ وَالْعُمْرَةِ », ce sont ces cinq lieux, pour le pèlerinage comme pour la ʿoumra (al-Dardīr).",
+    tarjih_hattab: "Pour al-Ḥaṭṭāb, c'est bien le Prophète, paix sur lui, qui a fixé Dhât ʿIrq. ʿOumar, qui ne le savait pas, est tombé juste par sa réflexion.",
+    tanbihat: [
+      "C'est l'endroit qui compte, pas son nom. Si un village se déplace en gardant son nom, on entre à l'ancien emplacement (Sanad, par al-Ḥaṭṭāb).",
+      "Ceux de Médine commencent à Dhou l-Ḥoulayfa, et non dans Médine même : ce serait contraire à ce qu'a fait le Prophète, paix sur lui (Sanad, par al-Ḥaṭṭāb).",
+      "À Dhou l-Ḥoulayfa, certains jetaient des pierres dans un puits, à cause d'une légende sur ʿAlī. Al-Ḥaṭṭāb rapporte que cette histoire est inconnue des savants, et qu'il ne faut pas le faire."
+    ],
+    divergences: [
+      "Le lieu le plus proche de La Mecque : Qarn, selon at-Tawḍīḥ et al-Ḥaṭṭāb ; Yalamlam, selon Ibn Mousdī."
+    ],
+    exemple: "Médard a dessiné La Mecque au milieu de la feuille, et cinq croix autour. Sa fille pose le doigt sur l'une d'elles. « Et nous, on passe par où ? » « Ça dépend de la route. Regarde : si on s'arrête d'abord à Médine, c'est celle-ci. » « Et si on se trompe de porte ? » « Il n'y a pas de mauvaise porte. Il y a seulement une façon de ne pas entrer comme dans un moulin. » Elle colorie la croix en vert.",
+    erreurs_frequentes: [
+      "Croire qu'il existe un seul lieu d'entrée pour tout le monde.",
+      "Croire que ces lieux ne concernent que le pèlerinage, et pas la ʿoumra."
+    ],
+    termes: [
+      { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." },
+      { ar: "ذُو الْحُلَيْفَةِ", translit: "dhou l-ḥoulayfa", def: "Dhou l-Ḥoulayfa : lieu d'entrée en état de pèlerinage de ceux qui viennent de Médine, tout près de cette ville." },
+      { ar: "الْجُحْفَة", translit: "al-jouhfa", def: "Al-Jouḥfa : lieu d'entrée en état de pèlerinage pour ceux qui viennent, par exemple, d'Égypte ou de Syrie." },
+      { ar: "يَلَمْلَمُ", translit: "yalamlam", def: "Yalamlam : lieu d'entrée en état de pèlerinage de ceux qui viennent du Yémen ou de l'Inde." },
+      { ar: "قَرْنُ الْمَنَازِلِ", translit: "qarnou l-manâzil", def: "Qarn, ou Qarn al-Manâzil : lieu d'entrée en état de pèlerinage de ceux qui viennent du Najd." },
+      { ar: "ذَاتُ عِرْقٍ", translit: "dhâtou ʿirq", def: "Dhât ʿIrq : lieu d'entrée en état de pèlerinage de ceux qui viennent d'Irak et de plus loin à l'est." }
+    ],
+    quiz: [
+      { q: "Combien y a-t-il de lieux d'entrée pour ceux qui viennent de loin ?", choix: ["Cinq", "Un seul", "Trois", "Sept"], bonne: 0, explication: "« أَجْمَعَ الْعُلَمَاءُ عَلَى هَذِهِ الْمَوَاقِيتِ الْخَمْسَةِ » (al-Ḥaṭṭāb)." },
+      { q: "Lequel est le plus éloigné de La Mecque ?", choix: ["Qarn", "Dhou l-Ḥoulayfa", "Yalamlam", "Dhât ʿIrq"], bonne: 1, explication: "« وَأَبْعَدُ الْمَوَاقِيتِ ذُو الْحُلَيْفَةِ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Médard part de Médine en car pour une ʿoumra. Où entre-t-il en état de pèlerinage ?", choix: ["À l'arrivée à La Mecque", "À Yalamlam", "À Dhou l-Ḥoulayfa", "À Qarn"], bonne: 2, explication: "« فَأَمَّا ذُو الْحُلَيْفَةِ فَهُوَ مِيقَاتُ أَهْلِ الْمَدِينَةِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "30–34" },
+    alertes: [
+      "Texte de Mawāhib (569/1142) : « لِحَدِيثِ أَبِي رَوَاهُ التِّرْمِذِيُّ » ; un mot manque après « أَبِي » : sans doute « دَاوُد », car at-Tawḍīḥ (14442/1023) cite ce hadith d'après Abū Dāwoūd (n° 2174).",
+      "Texte de ʿUlaysh (21614/749) : al-Jouḥfa serait à huit étapes de La Mecque ; Mawāhib (569/1140) et al-Kharashī (91/656) : cinq étapes de La Mecque, et huit de Médine. Une ville a sans doute été prise pour l'autre (n° 2175). Le sens change.",
+      "La France n'est pas nommée dans ces textes. Al-Ḥaṭṭāb cite l'Andalousie et les Roûm pour al-Jouḥfa. Ce qui compte est la route que l'on suit : voir les fiches 15 et 16.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 23 (Shamela 21604, page 573) ; témoins : al-Kharashī et al-ʿAdawī (91/656) ; al-Mawwāq (21611/1130–1131) ; ʿUlaysh (21614/749) ; at-Tawḍīḥ (14442/1021–1023)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-04-14",
+    kitab: "haj", bab: "01", fasl: "04", ordre: 14,
+    titre: "Celui qui habite plus près de La Mecque part de chez lui",
+    titre_ar: "وَمَسْكَنٌ دُونَهَا",
+    objectif: "Savoir où commence celui qui habite entre un lieu d'entrée et La Mecque.",
+    matn: "وَمَسْكَنٌ دُونَهَا",
+    regle_pratique: "Tu habites plus près de La Mecque que ces cinq lieux ? Entre en état de pèlerinage chez toi, ou dans ta mosquée. Ne remets pas à plus tard, sur la route.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Dépasser sa maison sans être en état de pèlerinage, c'est comme dépasser un lieu d'entrée : on doit une bête."
+    },
+    explication: "Le Prophète, paix sur lui, a pensé à tout le monde. Après avoir nommé les lieux, il a ajouté : et celui qui habite en deçà, c'est depuis chez lui. Pas besoin donc de rebrousser chemin jusqu'au lieu fixé pour les voyageurs. Ta porte devient ton lieu d'entrée. Mais attention à l'autre erreur : se dire que l'on est si près qu'il n'y a pas d'urgence, et commencer un peu plus loin. Non. On ne quitte pas sa maison comme pour aller au marché. On la quitte en pèlerin.",
+    aqwal: [
+      { auteur: "Mālik (al-Mawwāziyya)", avis: "De sa maison ou de sa mosquée, sans attendre.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Le mieux est de choisir, des deux, l'endroit le plus éloigné de La Mecque.", statut: "non_precise" },
+      { auteur: "Ibn al-Jallāb (par al-Ḥaṭṭāb)", avis: "Celui qui attend au-delà de sa maison est comme celui qui a dépassé son lieu d'entrée.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَيُحْرِمُ مِنْ مَسْكَنِهِ أَوْ مَسْجِدِهِ », de sa maison ou de sa mosquée (al-Dardīr) ; attendre oblige à sacrifier une bête (al-Dasūqī).",
+    tarjih_hattab: "Quelqu'un habite près de La Mecque, a voyagé loin, et revient pour un pèlerinage. Il peut commencer au lieu d'entrée ou attendre d'être chez lui, dit Sanad. Al-Qourṭoubī l'oblige à commencer au lieu d'entrée. Al-Ḥaṭṭāb trouve l'avis de Sanad plus clair ; mais commencer au lieu d'entrée reste le mieux.",
+    tanbihat: [
+      "Si la maison est dans le territoire sacré, cela vaut pour le pèlerinage seul. Pour une ʿoumra, ou pour réunir les deux, il faut d'abord en sortir (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Barnabé loue une chambre à ʿOusfân, sur la route de La Mecque. Il a compté : moins d'une heure de trajet. « Je mettrai mon intention en arrivant, c'est à côté. » Le propriétaire de l'épicerie lève la tête. « Tu as ton sac ? » « Oui. » « Tu as tes sandales ? » « Oui. » « Alors qu'est-ce que tu attends ? Ton lieu d'entrée, c'est cette porte. » Barnabé regarde la porte. Elle grince, elle est bleue, il ne l'avait jamais vue comme ça.",
+    erreurs_frequentes: [
+      "Retourner jusqu'au lieu des voyageurs, alors qu'on habite plus près.",
+      "Attendre d'être sur la route, ou aux portes de La Mecque, pour commencer."
+    ],
+    termes: [
+      { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." },
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
+      { ar: "الْحَرَمُ", translit: "al-haram", def: "Le territoire sacré : La Mecque et la terre qui l'entoure, jusqu'à des limites fixées ; on n'y chasse pas." }
+    ],
+    quiz: [
+      { q: "Quelqu'un habite entre al-Jouḥfa et La Mecque. D'où commence-t-il ?", choix: ["De al-Jouḥfa", "De chez lui", "De La Mecque", "De Médine"], bonne: 1, explication: "« أَنَّ مَنْ بَيْنَ مَكَّةَ وَالْمَوَاقِيتِ فَمِيقَاتُهُ مَنْزِلُهُ » (al-Ḥaṭṭāb)." },
+      { q: "Entre sa maison et sa mosquée, laquelle vaut-il mieux choisir ?", choix: ["La plus éloignée de La Mecque", "La plus proche de La Mecque", "La plus grande", "La plus ancienne"], bonne: 0, explication: "« وَالْأَحْسَنُ أَنْ يُحْرِمَ مِنْ أَبْعَدِهِمَا مِنْ مَكَّةَ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Barnabé est parti de chez lui sans rien, et n'a mis son intention qu'en arrivant. Que dit-on ?", choix: ["Rien, il était tout près", "Il recommence l'année prochaine", "Sa ʿoumra est annulée", "C'est comme s'il avait dépassé un lieu d'entrée"], bonne: 3, explication: "« كَتَأْخِيرِهِ عَنْ الْمَوَاقِيتِ فِي لُزُومِ الدَّمِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "34, 36" },
+    alertes: [
+      "Texte de Mawāhib (569/1145) : « وَلَوْ مَرَّ مِنْ مَنْزِلِهِ بَعْدَ الْمَوَاقِيتِ » (« s'il passe depuis sa maison ») ; lire « مَنْ مَنْزِلُهُ », « si passe celui dont la maison est… » (n° 2176). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 23 (Shamela 21604, page 573) ; témoins : al-Kharashī et al-ʿAdawī (91/656–657) ; al-Mawwāq (21611/1131–1132) ; ʿUlaysh (21614/749–750) ; at-Tawḍīḥ (14442/1023)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-04-15",
+    kitab: "haj", bab: "01", fasl: "04", ordre: 15,
+    titre: "On entre aussi à la hauteur d'un de ces lieux, ou en y passant",
+    titre_ar: "وَحَيْثُ حَاذَى وَاحِدًا أَوْ مَرَّ",
+    objectif: "Savoir que faire quand la route passe à côté d'un lieu d'entrée, ou par celui d'un autre pays.",
+    matn: "وَحَيْثُ حَاذَى وَاحِدًا أَوْ مَرَّ",
+    regle_pratique: "Ta route ne traverse aucun des cinq lieux ? Entre en état de pèlerinage quand tu arrives à la hauteur de l'un d'eux, sur ta droite ou sur ta gauche. Et si tu passes par celui d'un autre pays que le tien, entre là.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui dépasse ce point pour un pèlerinage ou une ʿoumra, sans être en état de pèlerinage, doit une bête s'il n'a pas un autre lieu d'entrée devant lui."
+    },
+    explication: "Le Prophète, paix sur lui, a dit de ces lieux : ils sont pour leurs habitants, et pour ceux qui y passent sans en être. Un Égyptien qui arrive par le Yémen entre donc à Yalamlam, comme un Yéménite. C'est la route qui commande, pas le passeport. Et celui qui passe au large ? On ne lui demande pas un détour de plusieurs jours : ce serait parfois aussi long que d'aller à La Mecque. Il cherche le moment où le lieu se trouve à côté de lui, il estime au mieux, et il entre.",
+    aqwal: [
+      { auteur: "Abū Isḥāq at-Toūnousī (par al-Ḥaṭṭāb)", avis: "Celui qui passe loin estime la hauteur du lieu comme il peut, et n'a pas à s'y rendre.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "L'habitant de La Mecque qui rentre de voyage entre lui aussi au lieu où il passe.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par at-Tawḍīḥ)", avis: "Celui qui entre un peu plus près de La Mecque, mais tout à côté du lieu, ne doit pas de bête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : là où l'on arrive à la hauteur d'un de ces lieux, « أَوْ مَرَّ بِهِ مِنْهَا وَإِنْ لَمْ يَكُنْ مِنْ أَهْلِهِ », ou bien là où l'on y passe, même si l'on n'est pas de ce pays (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui habite à la hauteur d'un lieu d'entrée commence chez lui. S'il en est tout proche, le mieux est d'y aller (al-Ḥaṭṭāb).",
+      "L'habitant de La Mecque ne peut pas attendre d'être chez lui : ces lieux servent justement à ne pas entrer à La Mecque sans être en état de pèlerinage (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Al-Dardīr parle d'être « en face » du lieu ; al-Dasūqī précise : le lieu doit être sur la droite ou sur la gauche. Tant qu'il est devant soi, on attend d'y arriver."
+    ],
+    exemple: "« On l'a passé ? » Prosper colle son front à la vitre du car. Des cailloux, du ciel, rien d'écrit. « Pas encore », dit le guide, un doigt sur la carte. « Il est là, à notre gauche, derrière les collines. » « Mais on n'y va pas ? » « On n'y va pas. Lui vient à côté de nous. » Le guide compte à voix basse, puis se tourne vers le fond du car. « Maintenant. » Trente voix disent « labbayka » d'un coup. Prosper en a la chair de poule.",
+    erreurs_frequentes: [
+      "Dire « ce n'est pas le lieu de mon pays », et passer sans entrer.",
+      "S'imposer un grand détour pour atteindre le lieu exact."
+    ],
+    termes: [
+      { ar: "مُحَاذَاةُ الْمِيقَاتِ", translit: "mouḥâdhâtou l-mîqât", def: "Passer à la hauteur d'un lieu d'entrée, en l'ayant sur sa droite ou sur sa gauche, sans y passer." },
+      { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." },
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
+      { ar: "مَكِّيّ", translit: "makkiyy", def: "Habitant de La Mecque." }
+    ],
+    quiz: [
+      { q: "Un Égyptien arrive par la route du Yémen. Où entre-t-il en état de pèlerinage ?", choix: ["À Yalamlam, où il passe", "À al-Jouḥfa, son lieu", "À La Mecque", "Il choisit en arrivant"], bonne: 0, explication: "« كَالْمِصْرِيِّ يَمُرُّ بِيَلَمْلَمَ » (at-Tawḍīḥ)." },
+      { q: "Le lieu est loin sur la gauche, et la route n'y passe pas. Faut-il s'y rendre ?", choix: ["Oui, toujours", "Oui, sauf la nuit", "Non, on entre à sa hauteur", "Non, on entre à La Mecque"], bonne: 2, explication: "« وَلَمْ يَلْزَمْهُ السَّيْرُ إلَى الْمِيقَاتِ » (Abū Isḥāq at-Toūnousī, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le guide de Prosper n'est pas sûr de l'endroit exact. Que fait-il ?", choix: ["Il renonce au voyage", "Il estime du mieux qu'il peut", "Il attend La Mecque", "Il fait demi-tour"], bonne: 1, explication: "« فَإِذَا حَاذَى الْمِيقَاتَ بِالتَّقْدِيرِ وَالتَّحَرِّي أَحْرَمَ » (Abū Isḥāq at-Toūnousī, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "34–35" },
+    alertes: [
+      "L'exemple montre un car. Pour le bateau, voir la fiche 16. L'avion n'existait pas : ces textes n'en parlent pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 23 (Shamela 21604, page 573) ; témoins : al-Kharashī et al-ʿAdawī (91/657) ; al-Mawwāq (21611/1131–1132) ; ʿUlaysh (21614/750) ; at-Tawḍīḥ (14442/1022–1024)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-04-16",
+    kitab: "haj", bab: "01", fasl: "04", ordre: 16,
+    titre: "Même en voyageant par la mer ?",
+    titre_ar: "وَلَوْ بِبَحْرٍ",
+    objectif: "Savoir quand entrer en état de pèlerinage lorsque l'on arrive par la mer.",
+    matn: "وَلَوْ بِبَحْرٍ",
+    regle_pratique: "Tu arrives en bateau, le long de la côte ? Entre en état de pèlerinage à bord, quand tu passes à la hauteur du lieu d'entrée. Si le bateau navigue au large, loin de toute côte, tu peux attendre de toucher terre.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le long de la côte : celui qui attend la terre doit une bête. Au large : il ne doit rien, mais il ne quitte pas le port sans être en état de pèlerinage."
+    },
+    explication: "Imagine un voilier d'autrefois. Les pèlerins sont entrés en état de pèlerinage en pleine mer. Le vent tourne et les repousse, pour des semaines, parfois des mois. Les voilà bloqués, privés de tout ce qui leur est interdit, sans pouvoir descendre. Sanad a eu pitié d'eux. Il distingue deux mers. Celle qui longe la côte, vers Suez : on peut toujours s'arrêter, donc on entre à bord. Celle du large : on ne peut descendre nulle part, donc on attend la terre. La religion n'a pas mis de gêne insupportable sur les gens.",
+    aqwal: [
+      { auteur: "Mālik (al-Mawwāziyya)", avis: "Celui qui vient par la mer entre quand il est à la hauteur d'al-Jouḥfa.", statut: "non_precise" },
+      { auteur: "Mālik (transmis par Ibn Nāfiʿ)", avis: "On n'entre pas en état de pèlerinage sur un bateau.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Le long de la côte, on entre à bord ; on peut attendre la terre à cause de la gêne, mais on doit alors une bête. Au large, on attend la terre et l'on ne doit rien.", statut: "non_precise" },
+      { auteur: "al-Bannānī (par al-Dasūqī)", avis: "On peut attendre la terre dans tous les cas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, en limitant la phrase de Khalīl : « لَكِنَّ الْمُعْتَمَدَ تَقْيِيدُهُ بِبَحْرِ الْقُلْزُمِ », elle ne vaut que pour la mer qui longe la côte, vers Suez (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb choisit l'avis de Sanad et dit qu'il faut lire Khalīl ainsi. Il a vu son père le donner en réponse plus d'une fois.",
+    tanbihat: [
+      "Arrivé à Jedda, on n'en repart qu'en état de pèlerinage : la gêne a disparu (Sanad, par al-Ḥaṭṭāb).",
+      "Où, à Jedda ? Au moment du départ plutôt qu'en débarquant : l'entrée suit mieux la mise en route (Sanad, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Al-Kharashī prend la phrase de Khalīl telle quelle : toutes les mers. Al-ʿAdawī le corrige et revient à l'avis de Sanad."
+    ],
+    exemple: "Le ferry descend la mer Rouge, la côte bien visible à gauche. Félicie s'est accoudée au bastingage. « On attend Jedda ? » « Pourquoi attendre ? » dit une dame en repliant son éventail. « On voit la terre, on voit l'heure, et le capitaine a dit : dans dix minutes. » « Et autrefois, avec les voiles ? » « Autrefois, ma fille, on ne savait pas quand on arriverait. » La sirène mugit. Félicie serre la main de la dame. C'est à elles.",
+    erreurs_frequentes: [
+      "Croire que rien ne compte tant que l'on n'a pas touché terre.",
+      "Quitter le port sans être en état de pèlerinage, parce que l'on avait eu le droit d'attendre."
+    ],
+    termes: [
+      { ar: "مُحَاذَاةُ الْمِيقَاتِ", translit: "mouḥâdhâtou l-mîqât", def: "Passer à la hauteur d'un lieu d'entrée, en l'ayant sur sa droite ou sur sa gauche, sans y passer." },
+      { ar: "الْجُحْفَة", translit: "al-jouhfa", def: "Al-Jouḥfa : lieu d'entrée en état de pèlerinage pour ceux qui viennent, par exemple, d'Égypte ou de Syrie." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." },
+      { ar: "رُخْصَة", translit: "roukhsa", def: "Dispense accordée par la Loi en raison d'une difficulté." }
+    ],
+    quiz: [
+      { q: "Un bateau longe la côte. Quand entre-t-on en état de pèlerinage ?", choix: ["Au départ du port", "À La Mecque", "Une fois à l'hôtel", "À la hauteur du lieu d'entrée"], bonne: 3, explication: "« وَمَنْ سَافَرَ فِي الْبَحْرِ أَحْرَمَ أَيْضًا فِي الْبَحْرِ إذَا حَاذَاهُ » (Khalīl, dans ses Manāsik, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi Sanad permet-il d'attendre la terre quand on est au large ?", choix: ["Parce que l'eau est salée", "Parce que le vent peut repousser le bateau et bloquer les pèlerins", "Parce que c'est plus joli à terre", "Parce que l'on dort à bord"], bonne: 1, explication: "« وَهَذَا مِنْ أَعْظَمِ الْحَرَجِ الْمَنْفِيِّ مِنْ الدِّينِ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : un voyageur venu du large débarque à Jedda pour une ʿoumra. Que fait-il ?", choix: ["Il ne repart de Jedda qu'en état de pèlerinage", "Il entre à La Mecque et verra ensuite", "Il retourne en mer", "Il sacrifie une bête et n'y pense plus"], bonne: 0, explication: "« وَلَا يَرْحَلُ مِنْ جُدَّةَ إلَّا مُحْرِمًا » (Sanad, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "35–36" },
+    alertes: [
+      "L'avion n'est pas traité dans ces textes. Cette fiche ne dit donc pas quoi faire en vol : demande à un savant avant de partir.",
+      "Texte de Mawāhib (569/1144) : « وَمَنْ حَجَّ فِي الْبَحْرِ مِنْ أَهْلِ مِصْرَ وَشَبَهِهِمْ إذَا حَاذَى الْجُحْفَةَ » ; le verbe manque : « il entre en état de pèlerinage quand… » (al-Mawwāq, 21611/1131 : « أَحْرَمَ إذَا حَاذَاهَا ») (n° 2177).",
+      "Texte de Mawāhib (569/1144) : « لِلصَّرُورَةِ » (« pour celui qui n'a jamais fait le pèlerinage »), plusieurs fois ; lire « لِلضَّرُورَةِ », « par nécessité » (ʿUlaysh, 21614/751) (n° 2178). Le sens change.",
+      "Texte de ʿUlaysh (21614/751) : « رَدَّتْهُ الرِّبْحُ » (« le bénéfice le repousse ») ; lire « الرِّيحُ », « le vent » (n° 2179). Le sens change.",
+      "Texte de ʿUlaysh (21614/751) : « الْحَطّ قَبْلَ تَقْيِيدِ سَنَدٍ » (« avant ») ; lire « قَبِلَ تَقْيِيدَ سَنَدٍ », « ils ont accepté la précision de Sanad », d'après Mawāhib (569/1144) (n° 2180). Le sens change.",
+      "Al-Dasūqī corrige aussi al-Dardīr : pour la mer du côté du Yémen et de l'Inde, le lieu que l'on croise est Yalamlam, et non al-Jouḥfa.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 23–24 (Shamela 21604, pages 573–574) ; témoins : al-Kharashī et al-ʿAdawī (91/657) ; al-Mawwāq (21611/1131) ; ʿUlaysh (21614/750–751)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-04-17",
+    kitab: "haj", bab: "01", fasl: "04", ordre: 17,
+    titre: "L'Égyptien qui passe par Dhou l-Ḥoulayfa peut attendre al-Jouḥfa, mais ce n'est pas le mieux",
+    titre_ar: "إلَّا كَمِصْرِيٍّ يَمُرُّ بِالْحُلَيْفَةِ فَهُوَ أَوْلَى",
+    objectif: "Savoir qui peut passer à Dhou l-Ḥoulayfa sans y entrer en état de pèlerinage.",
+    matn: "إلَّا كَمِصْرِيٍّ يَمُرُّ بِالْحُلَيْفَةِ فَهُوَ أَوْلَى",
+    regle_pratique: "Ton lieu d'entrée est al-Jouḥfa, comme pour un Égyptien ou un Maghrébin, mais tu passes d'abord par Dhou l-Ḥoulayfa ? Entre là : c'est mieux. Tu as le droit d'attendre al-Jouḥfa, si ta route y passe ou va à sa hauteur.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Attendre al-Jouḥfa est permis, sans bête. Mais si la route n'y passe pas, ni à sa hauteur, entrer à Dhou l-Ḥoulayfa devient obligatoire."
+    },
+    explication: "C'est l'exception à la règle de la fiche 15. Normalement, on entre au premier lieu que l'on traverse. Mais ceux qui dépendent d'al-Jouḥfa ont un cas à part : après Médine, leur propre lieu est encore devant eux. L'école leur laisse donc le choix. Le choix, mais pas l'égalité. À Dhou l-Ḥoulayfa, c'est le Prophète, paix sur lui, qui est entré en état de pèlerinage. Qui voudrait passer à cet endroit et remettre à plus tard ? Quant à l'Irakien, au Yéménite, à tous les autres, ils n'ont rien devant eux : pour eux, c'est ici, et c'est obligatoire.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana)", avis: "Celui d'Irak ne dépasse pas Dhou l-Ḥoulayfa : aucun lieu à lui ne l'attend plus loin.", statut: "non_precise" },
+      { auteur: "Mālik (dans al-Moukhtaṣar, par Sanad)", avis: "Pour ceux de l'est, il aime mieux qu'ils entrent à Dhou l-Ḥoulayfa : ce serait seulement recommandé. Sanad préfère le premier avis.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb, expliqué par al-Lakhmī", avis: "Celui qui ne passera ni par al-Jouḥfa ni à sa hauteur n'a pas le droit d'attendre.", statut: "non_precise" },
+      { auteur: "La plupart des savants des autres écoles (par at-Tawḍīḥ)", avis: "Entrer à Dhou l-Ḥoulayfa est obligatoire pour tous ceux qui y passent.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَوْلَى فَقَطْ لَا وَاجِبٌ لِأَنَّ مِيقَاتَهُ أَمَامَهُ », c'est mieux, sans être obligatoire, car son lieu est encore devant lui (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb suit al-Lakhmī : passer à la hauteur d'al-Jouḥfa suffit pour avoir le droit d'attendre.",
+    tanbihat: [
+      "Le malade de Médine peut-il attendre al-Jouḥfa ? Mālik a dit oui, et a dit non. Ibn Bazîza donne le oui comme le plus répandu ; al-Lakhmī, Sanad et Ibn ʿAbd as-Salām préfèrent le non : il entre, et compense s'il doit se couvrir (al-Ḥaṭṭāb).",
+      "L'habitant de La Mecque qui passe à Dhou l-Ḥoulayfa doit y entrer (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Casimir, né à Rabat, sort de Médine avec son groupe. Le car s'arrête à Dhou l-Ḥoulayfa. « Mon lieu à moi, c'est al-Jouḥfa, dit-il. J'ai encore deux heures de parfum devant moi. » Son ami rit. « Tu as le droit. » Puis, plus bas : « Mais c'est ici que le Prophète est entré. Ici. » Casimir regarde le bitume, les bus, les distributeurs de boissons. Ici. Il referme son flacon et le donne au chauffeur.",
+    erreurs_frequentes: [
+      "Croire que tout le monde peut dépasser Dhou l-Ḥoulayfa sans y entrer.",
+      "Attendre al-Jouḥfa, alors que la route ne va pas dans cette direction."
+    ],
+    termes: [
+      { ar: "ذُو الْحُلَيْفَةِ", translit: "dhou l-ḥoulayfa", def: "Dhou l-Ḥoulayfa : lieu d'entrée en état de pèlerinage de ceux qui viennent de Médine, tout près de cette ville." },
+      { ar: "الْجُحْفَة", translit: "al-jouhfa", def: "Al-Jouḥfa : lieu d'entrée en état de pèlerinage pour ceux qui viennent, par exemple, d'Égypte ou de Syrie." },
+      { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." },
+      { ar: "مَنْدُوب", translit: "mandoûb", def: "Recommandé. Chez Khalīl : synonyme de mustaḥabb." }
+    ],
+    quiz: [
+      { q: "Pourquoi vaut-il mieux entrer à Dhou l-Ḥoulayfa quand on y passe ?", choix: ["C'est moins cher", "Il y a plus d'eau", "C'est là que le Prophète, paix sur lui, est entré en état de pèlerinage", "C'est plus près de La Mecque"], bonne: 2, explication: "« لِأَنَّ النَّبِيَّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - أَحْرَمَ مِنْهُ » (al-Kharashī)." },
+      { q: "Un Irakien passe à Dhou l-Ḥoulayfa. Peut-il attendre al-Jouḥfa ?", choix: ["Non, il doit entrer là", "Oui, comme l'Égyptien", "Oui, s'il est fatigué", "Oui, en hiver"], bonne: 0, explication: "« إذْ لَا يَتَعَدَّاهُ إلَى مِيقَاتٍ لَهُ » (ar-Risāla, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Casimir a finalement attendu al-Jouḥfa, où passait sa route. Que doit-il ?", choix: ["Une bête", "Rien", "Trois jours de jeûne", "Un nouveau pèlerinage"], bonne: 1, explication: "« وَيَجُوزُ لَهُ أَنْ يُؤَخِّرَ إحْرَامَهُ إلَى مِيقَاتِهِ الَّذِي هُوَ الْجُحْفَةُ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "36–37, 38–39" },
+    alertes: [
+      "Texte de Mawāhib (569/1145) : « كَمِصْرِيٍّ بِمَا يَمُرُّ بِالْحُلَيْفَةِ فَهِيَ أَوْلَى » ; lire « كَمِصْرِيٍّ يَمُرُّ بِالْحُلَيْفَةِ فَهُوَ أَوْلَى » (al-Dardīr) (n° 2122).",
+      "La durée du trajet dans l'exemple est inventée pour l'histoire.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 24 (Shamela 21604, page 574) ; témoins : al-Kharashī et al-ʿAdawī (91/657) ; al-Mawwāq (21611/1132–1133) ; ʿUlaysh (21614/751–752) ; at-Tawḍīḥ (14442/1024)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-04-18",
+    kitab: "haj", bab: "01", fasl: "04", ordre: 18,
+    titre: "De même pour une femme qui a ses règles, même si elle espère qu'elles finiront avant",
+    titre_ar: "وَإِنْ لِحَيْضٍ رُجِيَ رَفْعُهُ",
+    objectif: "Savoir si une femme qui a ses règles attend pour entrer en état de pèlerinage.",
+    matn: "وَإِنْ لِحَيْضٍ رُجِيَ رَفْعُهُ",
+    regle_pratique: "Tu passes à Dhou l-Ḥoulayfa pendant tes règles ? N'attends pas qu'elles finissent. Lave-toi, mets ton intention et entre en état de pèlerinage tout de suite : c'est mieux que d'attendre al-Jouḥfa en espérant pouvoir prier.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Celle dont le lieu d'entrée est al-Jouḥfa peut attendre, sans rien devoir. Celle de Médine ne doit pas dépasser Dhou l-Ḥoulayfa."
+    },
+    explication: "Avant d'entrer en état de pèlerinage, on prie, d'habitude, deux unités. Une femme qui a ses règles ne peut pas. Elle se dit alors : si j'attends quelques jours, je serai pure en arrivant à al-Jouḥfa, et je ferai tout comme il faut. Mālik lui répond de ne pas attendre. Fais le compte. D'un côté, une prière en moins. De l'autre, des jours entiers d'adoration, commencés là où le Prophète, paix sur lui, a commencé. Une courte prière ne pèse pas autant. Rien ne manque à celle qui part ainsi. Au contraire, elle a pris de l'avance.",
+    aqwal: [
+      { auteur: "Mālik (dans al-Moukhtaṣar, par Sanad)", avis: "Elle n'attend pas al-Jouḥfa dans l'espoir d'être pure.", statut: "non_precise" },
+      { auteur: "ash-Shāfiʿī (par Sanad)", avis: "Si elle habite sur place et que rien ne la presse, il est bon qu'elle retarde son départ jusqu'à la fin des règles.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَالْأَوْلَى لَهَا الْإِحْرَامُ مِنْ الْحُلَيْفَةِ », le mieux pour elle est d'entrer à Dhou l-Ḥoulayfa, même sans prière (al-Dardīr).",
+    tarjih_hattab: "Sanad parle du lavage qu'elle manquerait. Al-Ḥaṭṭāb corrige : elle se lave comme les autres ; c'est la prière qui lui manque.",
+    tanbihat: [
+      "Elle n'entre pas dans la mosquée de Dhou l-Ḥoulayfa : elle met son intention dans la cour qui est devant (al-Ḥaṭṭāb).",
+      "La même règle vaut pour celle qui saigne après un accouchement (al-Dardīr)."
+    ],
+    divergences: [],
+    exemple: "Clotilde est restée sur le trottoir, son sac contre elle. Les autres sortent de la mosquée, les cheveux encore humides. « Ça va ? » demande sa cousine. « C'est mal tombé. Je crois que je vais attendre al-Jouḥfa. Peut-être que d'ici là... » « Tu t'es lavée ? » « Oui. » « Alors tu es prête. Il te manque une prière, pas un pèlerinage. » Clotilde pose son sac. Elle n'entre pas. Elle ferme les yeux, là, devant la porte, et elle part.",
+    erreurs_frequentes: [
+      "Croire qu'une femme qui a ses règles ne peut pas entrer en état de pèlerinage.",
+      "Oublier le lavage, en pensant qu'il ne sert à rien pendant les règles."
+    ],
+    termes: [
+      { ar: "حَيْض", translit: "ḥayd", def: "Règles, menstrues." },
+      { ar: "نِفَاس", translit: "nifâs", def: "Lochies : sang qui suit l'accouchement." },
+      { ar: "ذُو الْحُلَيْفَةِ", translit: "dhou l-ḥoulayfa", def: "Dhou l-Ḥoulayfa : lieu d'entrée en état de pèlerinage de ceux qui viennent de Médine, tout près de cette ville." },
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." }
+    ],
+    quiz: [
+      { q: "Une femme a ses règles. Peut-elle entrer en état de pèlerinage ?", choix: ["Non, elle attend d'être pure", "Oui, avec une bête", "Seulement si elle est âgée", "Oui, sans rien devoir"], bonne: 3, explication: "« فَالْأَوْلَى لَهَا الْإِحْرَامُ مِنْ الْحُلَيْفَةِ » (al-Dardīr)." },
+      { q: "Que ne peut-elle pas faire à ce moment-là ?", choix: ["Se laver", "Mettre son intention", "Faire la prière qui précède", "Dire « labbayka »"], bonne: 2, explication: "« وَإِنْ أَدَّى ذَلِكَ إلَى إحْرَامِهَا الْآنَ بِلَا صَلَاةٍ » (al-Dardīr)." },
+      { q: "Mise en situation : Clotilde est devant la mosquée de Dhou l-Ḥoulayfa. Où met-elle son intention ?", choix: ["À l'intérieur, au premier rang", "Dans la cour, devant la mosquée", "Nulle part, elle rentre", "À La Mecque"], bonne: 1, explication: "« وَالْحَائِضُ تُحْرِمُ مِنْ فِنَاءِ مَسْجِدِهَا » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "37–38" },
+    alertes: [
+      "Al-ʿAdawī fait la même correction qu'al-Ḥaṭṭāb au texte d'al-Kharashī, qui parlait lui aussi du lavage.",
+      "Ce qu'une femme qui a ses règles peut faire une fois à La Mecque, en particulier les tours de la Kaʿba, n'est pas traité ici.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 24 (Shamela 21604, page 574) ; témoins : al-Kharashī et al-ʿAdawī (91/657) ; al-Mawwāq (21611/1133) ; ʿUlaysh (21614/752)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-04-19",
+    kitab: "haj", bab: "01", fasl: "04", ordre: 19,
+    titre: "Mieux vaut entrer en état de pèlerinage dès le début du lieu",
+    titre_ar: "كَإِحْرَامِهِ أَوَّلَهُ",
+    objectif: "Savoir à quel endroit du lieu d'entrée il vaut mieux commencer.",
+    matn: "كَإِحْرَامِهِ أَوَّلَهُ",
+    regle_pratique: "Arrivé au lieu d'entrée, commence dès le début, sans attendre d'en sortir. À Dhou l-Ḥoulayfa, c'est un peu différent : prie d'abord dans la mosquée, puis entre en état de pèlerinage.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Tout le lieu convient. Mais attendre la fin est déconseillé."
+    },
+    explication: "Un lieu d'entrée n'est pas une ligne peinte par terre. C'est parfois toute une vallée. On a demandé à Mālik : au milieu, ou au bout ? Il a répondu que tout convenait, mais qu'il aimait mieux le début. Pourquoi ? Parce qu'on ne traîne pas devant une bonne chose. Un seul lieu échappe à ce conseil : Dhou l-Ḥoulayfa. Là, le Prophète, paix sur lui, a prié, puis il est parti. On cherche donc sa mosquée, et non le premier mètre du village.",
+    aqwal: [
+      { auteur: "Mālik (dans al-Mawwāziyya)", avis: "Toute la vallée d'al-Jouḥfa convient, et j'aime mieux le début.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Pour Dhou l-Ḥoulayfa, on vise la mosquée ; pour tous les autres lieux, le début.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : le début du lieu, « لِمَا فِيهِ مِنْ الْمُبَادَرَةِ لِلطَّاعَةِ », pour se hâter vers le bien ; à Dhou l-Ḥoulayfa, la mosquée (al-Dardīr) ; attendre la fin est déconseillé (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb précise la phrase de Khalīl : elle ne vaut pas pour Dhou l-Ḥoulayfa.",
+    tanbihat: [
+      "Un homme voulait commencer plus tôt que le Prophète, paix sur lui : « Ce ne sont que quelques milles de plus ! » Mālik lui a dit qu'il craignait pour lui l'épreuve : croire que l'on a trouvé un mérite que le Prophète aurait manqué (Ibn Mousdī, par al-Ḥaṭṭāb).",
+      "Le chauffeur doit laisser aux pèlerins le temps de prier dans la mosquée de Dhou l-Ḥoulayfa, et les attendre à la porte : Mālik le disait déjà du loueur de chameaux (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Al-Jouḥfa. Hilaire a gardé ses chaussures, son téléphone et ses doutes. « On a toute la vallée, dit-il. Je finis mon café, et je m'y mets à la sortie. » Sa femme est déjà debout, le visage encore mouillé. « Quand ta mère arrive sur le quai, tu finis ton café, toi ? » Il rougit. « Non. » « Tu cours. » Hilaire regarde le gobelet, puis le jette, à moitié plein. Il n'a jamais trouvé une porte aussi vite.",
+    erreurs_frequentes: [
+      "Attendre la dernière minute, et finir par dépasser le lieu.",
+      "Se croire en faute parce que l'on a commencé au milieu."
+    ],
+    termes: [
+      { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." },
+      { ar: "ذُو الْحُلَيْفَةِ", translit: "dhou l-ḥoulayfa", def: "Dhou l-Ḥoulayfa : lieu d'entrée en état de pèlerinage de ceux qui viennent de Médine, tout près de cette ville." },
+      { ar: "الْجُحْفَة", translit: "al-jouhfa", def: "Al-Jouḥfa : lieu d'entrée en état de pèlerinage pour ceux qui viennent, par exemple, d'Égypte ou de Syrie." },
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." }
+    ],
+    quiz: [
+      { q: "Dans la vallée d'al-Jouḥfa, où vaut-il mieux commencer ?", choix: ["Au début", "Au milieu", "À la fin", "Le plus haut possible"], bonne: 0, explication: "« وَلْيُحْرِمْ مِنْ أَوَّلِهِ أَحَبُّ إلَيَّ » (Mālik, par al-Ḥaṭṭāb)." },
+      { q: "Et à Dhou l-Ḥoulayfa ?", choix: ["À l'entrée du village", "À la sortie", "Sur la route de La Mecque", "À la mosquée, après y avoir prié"], bonne: 3, explication: "« فَالْأَفْضَلُ الْإِحْرَامُ مِنْ مَسْجِدِهَا » (al-Dardīr)." },
+      { q: "Mise en situation : Hilaire a commencé au milieu de la vallée d'al-Jouḥfa. Est-ce valable ?", choix: ["Non, il recommence", "Oui, avec une bête", "Oui, tout le lieu convient", "Non, sauf s'il était malade"], bonne: 2, explication: "« كُلُّهُ مُهَلٌّ » (Mālik, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "38, 39–40" },
+    alertes: [
+      "Al-Ḥaṭṭāb se demande si le « premier endroit » dont parle Mālik à propos d'al-Jouḥfa est Râbigh ; il ne tranche pas (voir la fiche 04).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 24 (Shamela 21604, page 574) ; témoins : al-Kharashī et al-ʿAdawī (91/657) ; al-Mawwāq (21611/1134) ; ʿUlaysh (21614/752) ; at-Tawḍīḥ (14442/1025)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-365 */
+  /* FIN-UNITE-366 */
 ]);
