@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 13 — v1.1
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 13 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p12.js — haj-01-15 (les vêtements, l'ombre, les pansements), à partir de la fiche 9.
@@ -8,7 +8,10 @@
    v1.1 : unité 404 — haj-01-15-17 à -24 (Mawāhib, t. 3, p. 143–146 ; al-Dardīr / al-Dasūqī, t. 2, p. 56–58)
           (2026-12-31) ; n° 2496 à 2500 ; témoins : al-Kharashī et al-ʿAdawī (91/701–703), al-Mawwāq (21611/1243–1247),
           ʿUlaysh (21614/829–832), at-Tawḍīḥ (14442/1157–1159) ; fiche 15-12 corrigée : la phrase « le plus proche est que
-          ce soit permis » est de Khalīl (at-Tawḍīḥ, 14442/1159), cité par al-Ḥaṭṭāb, et non d'al-Ḥaṭṭāb. */
+          ce soit permis » est de Khalīl (at-Tawḍīḥ, 14442/1159), cité par al-Ḥaṭṭāb, et non d'al-Ḥaṭṭāb.
+   v1.2 : unité 405 — haj-01-15-25 à -32 et la synthèse haj-01-15-syn (Mawāhib, t. 3, p. 146–147 ;
+          al-Dardīr / al-Dasūqī, t. 2, p. 58–59) (2026-12-31) ; n° 2501 à 2505 ; témoins : al-Kharashī et al-ʿAdawī (91/703),
+          al-Mawwāq (21611/1247–1249), ʿUlaysh (21614/832–833), at-Tawḍīḥ (14442/1159–1162). */
 App.data.ajouterFiches([
   /* Unité 403 — haj-01-15-09 à -16 : travailler, se chausser, s'abriter, l'ongle cassé, la chemise et le pantalon */
   {
@@ -789,6 +792,412 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 58 (Shamela 21604, page 608) ; témoins : al-Kharashī (91/703) ; al-Mawwāq (21611/1247) ; ʿUlaysh (21614/832)."
     ],
     verification: "verifie"
+  },
+  /* Unité 405 — haj-01-15-25 à -32 et synthèse : ceinture d'argent, bandages, pansements, soie et bijoux */
+  {
+    id: "haj-01-15-25",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 25,
+    titre: "Porter son argent dans une ceinture, à même la peau",
+    titre_ar: "وَشَدُّ مِنْطَقَةٍ لِنَفَقَتِهِ عَلَى جِلْدِهِ",
+    objectif: "Savoir comment garder son argent sur soi, sans poche.",
+    matn: "وَشَدُّ مِنْطَقَةٍ لِنَفَقَتِهِ عَلَى جِلْدِهِ",
+    regle_pratique: "Homme, tu peux porter une ceinture où tu ranges ton argent, si elle est directement sur ta peau, sous le tissu du bas. Ferme-la par sa boucle, sans faire de nœud. Par-dessus le tissu, ou vide, ou pour l'argent d'un commerce, elle te coûterait une compensation.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si la ceinture est par-dessus le tissu, nouée, vide, ou portée pour un commerce."
+    },
+    explication: "Deux draps, zéro poche. Où mets-tu l'argent du repas, celui du retour ? Les savants n'ont pas répondu : confie-toi à Dieu, et perds-le. Ils ont pris une ceinture, et ils ont regardé où elle se pose. Dessus, elle serre ton vêtement, elle t'habille : non. Dessous, contre ta peau, elle ne fait que garder tes sous : oui. C'est la même lanière, déplacée de deux millimètres ! Mais la porte ne s'ouvre que pour le besoin. Une ceinture vide, que garde-t-elle ? Rien. Alors elle redevient un vêtement. J'aime cette règle : elle sait que l'on peut avoir le cœur tourné vers Dieu, et la main, de temps en temps, sur son portefeuille.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Pas de mal à attacher sa ceinture sous le tissu du bas, pour son argent, en passant les lanières dans les trous. Par-dessus, il donne une compensation.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb et Ibn Yoūnous (par at-Tawḍīḥ)", avis: "S'il l'attache pour une autre raison que son argent à dépenser, comme le commerce, il donne une compensation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis « عَلَى جِلْدِهِ، أَيْ تَحْتَ إزَارِهِ لَا فَوْقَهُ », sur la peau, sous le tissu du bas et non dessus ; vide, pour un commerce, ou par-dessus : une compensation (al-Dardīr). La nouer en coûte une aussi (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Qu'elle soit en cuir ou en tissu, c'est la même règle (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Lazare a tout son argent dans la main. Il l'a compté trois fois, il transpire dessus. « Tu vas le tenir jusqu'à Minā ? » demande Solveig. « Je n'ai pas de poche. » Elle fouille dans la valise et lui lance une ceinture plate, avec une petite boucle. Il la passe par-dessus le drap, très fier. « Dessous », dit-elle. « Ça se voit moins ? » « Ça, et puis c'est la règle. » Il disparaît dans la salle de bains. Bruit de chute, un juron étouffé, une excuse. Il ressort, les deux mains libres, et il ne sait plus quoi en faire. Alors il prend celle de sa mère, et ils y vont.",
+    erreurs_frequentes: [
+      "Porter la ceinture par-dessus le tissu, pour le tenir.",
+      "La garder autour de soi une fois vide."
+    ],
+    termes: [
+      { ar: "مِنْطَقَة", translit: "mintaqa", def: "Ceinture que l'on serre à la taille." },
+      { ar: "هِمْيَان", translit: "himyân", def: "Ceinture creuse, comme une bourse, où l'on range son argent." },
+      { ar: "نَفَقَة", translit: "nafaqa", def: "Entretien : ce que l'on doit à un proche pour vivre, nourriture, vêtement et logement." }
+    ],
+    quiz: [
+      { q: "Où l'homme porte-t-il sa ceinture d'argent ?", choix: ["Sur le tissu du bas", "Sur la peau, sous le tissu", "Autour du bras", "Autour du cou"], bonne: 1, explication: "« وَشَدُّ مِنْطَقَةٍ لِنَفَقَتِهِ عَلَى جِلْدِهِ » (Khalīl)." },
+      { q: "Il la porte vide, parce qu'elle lui plaît. Que doit-il ?", choix: ["Une compensation", "Rien", "Deux bêtes", "Le prix de la ceinture"], bonne: 0, explication: "« بِأَنْ شَدَّهَا لَا لِنَفَقَةٍ لَهُ بَلْ فَارِغَةً » (al-Dardīr)." },
+      { q: "Mise en situation : Lazare veut faire un nœud à sa ceinture, car la boucle a lâché. Que lui dis-tu ?", choix: ["« Un nœud, c'est mieux »", "« Fais deux nœuds »", "« Porte-la dessus »", "« Trouve une boucle : la nouer coûte une compensation »"], bonne: 3, explication: "« وَأَمَّا لَوْ عَقَدَهَا عَلَى جِلْدِهِ افْتَدَى » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "146" },
+    alertes: [
+      "Al-Mawwāq écrit « مِنْطَقَتِهِ », « sa ceinture ». Même sens (n° 2457).",
+      "Texte d'al-Ḥaṭṭāb (569/1255) : « عَنْ حَبِيبٍ وَابْنِ يُونُسَ » ; lire « ابْنِ حَبِيبٍ », comme at-Tawḍīḥ (14442/1160) (n° 2501). Le nom change, pas la règle.",
+      "Ces textes ne parlent ni de la banane, ni de la pochette en bandoulière. Demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 58 (Shamela 21604, page 608) ; témoins : al-Kharashī et al-ʿAdawī (91/703) ; al-Mawwāq (21611/1248) ; ʿUlaysh (21614/832) ; at-Tawḍīḥ (14442/1159–1160)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-26",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 26,
+    titre: "Y ajouter l'argent d'un autre",
+    titre_ar: "وَإِضَافَةُ نَفَقَةِ غَيْرِهِ وَإِلَّا فَفِدْيَةٌ",
+    objectif: "Savoir si l'on peut garder l'argent d'un autre dans sa ceinture.",
+    matn: "وَإِضَافَةُ نَفَقَةِ غَيْرِهِ وَإِلَّا فَفِدْيَةٌ",
+    regle_pratique: "Tu portes déjà ta ceinture pour ton propre argent ? Tu peux y ajouter celui d'un ami. Mais ne la mets pas exprès pour garder l'argent de quelqu'un d'autre : tu devrais une compensation.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si on la porte pour l'argent d'un autre."
+    },
+    explication: "« Tu peux me garder ça ? » Trois mots, et te voilà banquier. Bien sûr que tu peux. La ceinture est déjà là, elle est là pour toi, un billet de plus n'y change rien. Mais imagine quelqu'un qui n'a pas un sou, et qui s'équipe d'une ceinture seulement pour rendre service. Ou plus malin : il y glisse deux pièces à lui, pour avoir le droit. Al-Ḥaṭṭāb rapporte la réponse : il doit une compensation. On ne trompe pas une règle avec deux pièces. Alors, au moment de l'attacher, pose-toi la seule question qui compte : pour qui est-ce que je la mets ? Si c'est pour toi, tout le monde peut monter à bord.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Il peut y mettre l'argent d'un autre après le sien. S'il l'attache pour l'argent d'un autre, il donne une compensation.", statut: "non_precise" },
+      { auteur: "Sanad (aṭ-Ṭirāz, par al-Ḥaṭṭāb)", avis: "S'il l'attache pour l'argent d'un autre, et y met le sien pour se le permettre, il doit une compensation.", statut: "non_precise" },
+      { auteur: "Khalīl, dans at-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "S'il l'attache d'emblée pour les deux, le plus proche est qu'il ne doit rien : l'argent de l'autre ne fait que suivre.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis d'ajouter l'argent d'un autre au sien ; pour celui d'un autre seulement, « أَوْ لِغَيْرِهِ فَقَطْ… فَفِدْيَةٌ », une compensation (al-Dardīr). Mis ensemble dès le départ : al-ʿAdawī accorde les deux avis, tout dépend de ce qui l'a poussé à la mettre (par al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Attachée dès le départ pour les deux : permis selon le sens apparent du Tawḍīḥ, d'al-Jallāb et d'al-Lakhmī (al-Dasūqī) ; non permis pour Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)."
+    ],
+    exemple: "Yvette perd tout. Ses clés, ses lunettes, une fois un parapluie qu'elle tenait. Alors, devant l'ascenseur, elle tend une enveloppe à Tanguy. « Mets ça avec le tien, je t'en supplie. » Il hésite, une main sur le ventre, là où se trouve sa ceinture. « J'ai le droit ? » « Elle est à qui, la ceinture ? » « À moi. Pour mes sous. » « Eh bien, les miens viennent en visite. » Il rit, il se tourne vers le mur, il range l'enveloppe. Le soir, il l'écrit sur un bout de papier : combien, à qui. Yvette le regarde faire. « Tu es quelqu'un de bien », dit-elle. Puis elle cherche sa chaussure.",
+    erreurs_frequentes: [
+      "Mettre une ceinture uniquement pour rendre service.",
+      "Oublier de rendre l'argent quand le sien est fini : fiche 31."
+    ],
+    termes: [
+      { ar: "مِنْطَقَة", translit: "mintaqa", def: "Ceinture que l'on serre à la taille." },
+      { ar: "نَفَقَة", translit: "nafaqa", def: "Entretien : ce que l'on doit à un proche pour vivre, nourriture, vêtement et logement." }
+    ],
+    quiz: [
+      { q: "Ta ceinture garde déjà ton argent. Peux-tu y mettre celui d'un ami ?", choix: ["Non", "Seulement s'il est pauvre", "Oui", "Oui, contre une compensation"], bonne: 2, explication: "« وَإِضَافَةُ نَفَقَةِ غَيْرِهِ » (Khalīl)." },
+      { q: "Tu n'as pas d'argent, et tu mets une ceinture pour garder celui d'un autre :", choix: ["C'est recommandé", "Tu dois une compensation", "Tu ne dois rien", "Tu dois une bête obligatoirement"], bonne: 1, explication: "« أَوْ لِغَيْرِهِ فَقَطْ » (al-Dardīr) : là, il faut une compensation." },
+      { q: "Mise en situation : Tanguy porte sa ceinture depuis hier pour ses dépenses. Yvette lui confie son enveloppe. Que doit-il ?", choix: ["Rien", "Une compensation", "Un jour de jeûne", "Rendre l'enveloppe tout de suite"], bonne: 0, explication: "« وَجَعْلُ نَفَقَةِ غَيْرِهِ فِيهَا بَعْدَ نَفَقَتِهِ » (al-Moudawwana, par al-Mawwāq) : pas de mal." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "146" },
+    alertes: [
+      "Texte d'al-Dasūqī (21604/608) : « جَوَازُ الْإِفَاضَةِ » ; lire « الْإِضَافَةِ », « l'ajout », dont il parle (n° 2502). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 58 (Shamela 21604, page 608) ; témoins : al-Kharashī et al-ʿAdawī (91/703) ; al-Mawwāq (21611/1248) ; ʿUlaysh (21614/832) ; at-Tawḍīḥ (14442/1159)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-27",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 27,
+    titre: "Bander une plaie ou sa tête coûte une compensation",
+    titre_ar: "كَعَصْبِ جُرْحِهِ أَوْ رَأْسِهِ",
+    objectif: "Savoir ce que l'on doit quand on se fait un bandage.",
+    matn: "كَعَصْبِ جُرْحِهِ أَوْ رَأْسِهِ",
+    regle_pratique: "Homme, si tu es blessé ou si ta tête te fait mal, tu as le droit d'enrouler un bandage. Mais tu donnes une compensation, que la bande soit petite ou grande, et même si tu ne pouvais pas faire autrement.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, pour tout bandage enroulé, même nécessaire."
+    },
+    explication: "C'est injuste, non ? Tu n'as pas choisi de te blesser. Et l'on te demande encore quelque chose ? Regarde de plus près : personne ne te punit. Punir, c'est pour celui qui a mal fait. Toi, tu as bien fait, soigne-toi ! La compensation dit autre chose. Elle dit : ton état de pèlerinage avait une forme, un corps que rien n'entoure, et cette forme a été touchée. Alors on la répare, comme on recoud un accroc dont personne n'est coupable. Certains ont voulu être plus doux pour les petites bandes. On leur a répondu qu'une bande, même étroite, fait forcément le tour, et prend au passage de la peau qui n'avait rien demandé.",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "Celui qui bande sa plaie ou sa tête donne une compensation.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "Pas de différence entre un grand bandage et un petit.", statut: "non_precise" },
+      { auteur: "al-Mawwāziyya (par at-Tawḍīḥ)", avis: "Elle distingue les petites bandes et les grandes.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : une compensation est due, « كَعَصْبِ جُرْحِهِ أَوْ رَأْسِهِ وَلَوْ جَازَ لِضَرُورَةٍ », même quand la nécessité le permet (al-Dardīr), bande petite ou grande (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Coller n'est pas enrouler : la fiche 28 est plus souple."
+    ],
+    divergences: [
+      "Petite bande : rien, pour Ibn al-Mawwāz (al-Dasūqī).",
+      "Un doigt blessé, enveloppé d'un bout de tissu : rien, selon un avis de l'école qu'al-Lakhmī trouve bon (par at-Tawḍīḥ)."
+    ],
+    exemple: "Régis n'a pas vu la barre. Tout le monde l'a entendue. Maintenant, il est assis par terre, et Blandine lui enroule une bande autour du front, avec des gestes d'infirmière qu'elle a appris à la télévision. « Doucement. » « Tu saignes, tais-toi. » Il se tait. Il regarde ses genoux. « Mais la tête… on ne doit pas la couvrir. » « Régis. Tu saignes. » Elle fait un dernier tour, elle recule pour juger l'effet. Il ressemble à un pirate triste. Alors elle s'assoit à côté de lui. « Tu nourriras six personnes, et voilà. » Il réfléchit. « Du riz et du poulet ? » « Du riz et du poulet. » Il sourit, ça tire un peu.",
+    erreurs_frequentes: [
+      "Refuser un bandage utile par peur de la compensation.",
+      "Croire que la nécessité efface la compensation."
+    ],
+    termes: [
+      { ar: "جُرْح", translit: "jourh", def: "Blessure, plaie ; avec ḍamma, l'endroit blessé (c'est lui qu'on essuie)." },
+      { ar: "عِصَابَة", translit: "ʿisâba", def: "Bande, bandage noué par-dessus l'attelle pour la tenir (pluriel : عَصَائِب)." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Le bandage était nécessaire. Que doit l'homme ?", choix: ["Rien", "Une poignée de nourriture", "Son pèlerinage à refaire", "Une compensation"], bonne: 3, explication: "« وَلَوْ جَازَ لِضَرُورَةٍ » (al-Dardīr)." },
+      { q: "Et si la bande est toute petite ?", choix: ["Rien, de l'accord de tous", "Une demi-compensation", "La même chose", "Un jour de jeûne"], bonne: 2, explication: "« وَلَا فَرْقَ فِي ذَلِكَ بَيْنَ كَبِيرِ الْعِصَابَةِ وَصَغِيرِهَا » (Ibn ʿAbd as-Salām, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Régis saigne du front et refuse le bandage, par respect pour son pèlerinage. Que lui dis-tu ?", choix: ["« Laisse-toi soigner, tu as le droit ; tu donneras une compensation »", "« Tu as raison, attends »", "« Rentre chez toi »", "« Prends la bande, tu ne dois rien »"], bonne: 0, explication: "« لَمْ يَكْرَهْ مَالِكٌ أَنْ يَعْصِبَ الْمُحْرِمُ عَلَى جِرَاحِهِ خِرَقًا فَإِنْ فَعَلَ افْتَدَى » (par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "147" },
+    alertes: [
+      "Texte d'at-Tawḍīḥ (14442/1161) : « فِي الْعَبِيَّةِ » ; lire « الْعُتْبِيَّةِ », nom du recueil cité plus bas dans la même page (n° 2503). Le nom change, pas la règle.",
+      "Ces textes ne parlent pas à part du bandage d'une femme, ni du plâtre, ni de l'attelle. Demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 58 (Shamela 21604, page 608) ; témoins : al-Kharashī et al-ʿAdawī (91/703) ; al-Mawwāq (21611/1247–1248) ; ʿUlaysh (21614/832) ; at-Tawḍīḥ (14442/1161)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-28",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 28,
+    titre: "Coller un pansement, à partir d'une certaine taille",
+    titre_ar: "أَوْ لَصْقِ خِرْقَةٍ كَدِرْهَمٍ",
+    objectif: "Savoir quand un pansement collé demande une compensation.",
+    matn: "أَوْ لَصْقِ خِرْقَةٍ كَدِرْهَمٍ",
+    regle_pratique: "Homme, colle un pansement sur ton bras, ta jambe ou ton pied : tu ne dois rien. Sur le visage ou la tête, tu ne dois rien non plus s'il est plus petit qu'un dirham, une pièce ancienne. De cette taille ou plus grand, tu donnes une compensation.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si le pansement est sur la tête ou le visage, et qu'il a la taille d'un dirham ou plus."
+    },
+    explication: "Pourquoi le visage, et pas le genou ? Parce que l'homme garde le visage et la tête découverts, tandis que son genou, déjà, vit sous le tissu. Coller quelque chose sur ta jambe ne cache rien qui devait se montrer. Et pourquoi une pièce de monnaie ? Parce qu'il faut bien une limite, et que tout le monde, au marché, avait celle-là dans la main. Au-dessous, on ferme les yeux : qui n'a pas une coupure au menton ? Al-Ḥaṭṭāb, lui, imagine le malchanceux. Trois petits pansements, qui mis bout à bout feraient une pièce ! Faut-il les additionner ? On cherche dans les livres, et l'on respire : non.",
+    aqwal: [
+      { auteur: "Mouḥammad (par al-Mawwāq)", avis: "Un morceau de tissu de la taille d'un dirham est grand : il demande une compensation.", statut: "non_precise" },
+      { auteur: "Ibn ʿĀshir (par al-Dasūqī)", avis: "C'est propre aux plaies du visage et de la tête, qu'il faut découvrir ; ailleurs sur le corps, coller un tissu n'oblige à rien.", statut: "non_precise" },
+      { auteur: "at-Toūnisī (par ʿUlaysh)", avis: "Enrouler est plus fort que coller, car la bande touche forcément de la peau saine.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : une compensation si le tissu collé est « كَدِرْهَمٍ… فَأَكْثَرَ », de la taille d'un dirham ou plus ; plusieurs, une seule compensation (al-Dardīr). Sur le visage et la tête seulement (Ibn ʿĀshir, par al-Dasūqī). Plusieurs petits qui, ensemble, feraient un dirham : rien, « وَهُوَ الْمَعْمُولُ عَلَيْهِ » (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb pose la question des petits pansements que l'on additionnerait : le sens apparent du Tawḍīḥ et d'Ibn al-Ḥājib est qu'on ne doit rien.",
+    tanbihat: [
+      "Le dirham dont on parle est celui dit « baghlī » (al-Dardīr) : voir le mot dirham au glossaire."
+    ],
+    divergences: [
+      "Petits pansements à additionner : une compensation pour certains (cité par al-Dasūqī comme « on a dit ») ; rien, selon l'avis suivi."
+    ],
+    exemple: "Il n'aurait pas dû se raser si vite, juste avant de partir. Corentin a une coupure au menton, et elle est vexante : elle s'arrête, elle attend qu'il parle, elle repart. Ida découpe un tout petit carré, grand comme un ongle d'enfant. « Ne bouge pas. » Il loucherait presque pour le voir. « C'est autorisé ? » « À cette taille, oui. » « Et celui du talon ? » Il lève le pied : là, c'est un pansement énorme, un drap, une œuvre. « Le talon, tu fais ce que tu veux. » Il pose le pied, rassuré. Puis il sourit, et la coupure repart. Ida ne dit rien. Elle découpe un deuxième petit carré.",
+    erreurs_frequentes: [
+      "Payer une compensation pour un pansement au pied.",
+      "Confondre coller et enrouler : enrouler coûte toujours (fiche 27)."
+    ],
+    termes: [
+      { ar: "خِرْقَة", translit: "khirqa", def: "Linge, chiffon (ici, pour se protéger d'un écoulement)." },
+      { ar: "دِرْهَم", translit: "dirham", def: "Pièce d'argent ; ici, mesure de surface d'une tache (le dirham « baghlī »)." },
+      { ar: "جُرْح", translit: "jourh", def: "Blessure, plaie ; avec ḍamma, l'endroit blessé (c'est lui qu'on essuie)." }
+    ],
+    quiz: [
+      { q: "Un grand pansement collé sur le genou :", choix: ["Coûte une compensation", "Ne coûte rien", "Est interdit", "Coûte une bête"], bonne: 1, explication: "« فَلَصْقُ الْخِرْقَةِ عَلَى الْجُرْحِ الَّذِي فِي غَيْرِ الْوَجْهِ وَالرَّأْسِ لَا شَيْءَ فِيهِ » (al-Dasūqī)." },
+      { q: "Sur le visage, à partir de quelle taille doit-on une compensation ?", choix: ["Dès le plus petit", "La taille de la main", "La moitié du visage", "La taille d'un dirham"], bonne: 3, explication: "« أَوْ لَصْقِ خِرْقَةٍ كَدِرْهَمٍ » (Khalīl)." },
+      { q: "Mise en situation : Corentin a trois minuscules pansements sur le visage, bien séparés. Que doit-il ?", choix: ["Trois compensations", "Une compensation", "Rien", "Les retirer"], bonne: 2, explication: "« أَنَّهُ لَا شَيْءَ عَلَيْهِ » (al-Dasūqī, qui suit le sens apparent du Tawḍīḥ)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "147" },
+    alertes: [
+      "Ces textes parlent d'un bout de tissu collé sur une plaie. Le pansement adhésif n'y est pas nommé : la fiche l'en rapproche.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 58 (Shamela 21604, page 608) ; témoins : al-Kharashī et al-ʿAdawī (91/703) ; al-Mawwāq (21611/1248) ; ʿUlaysh (21614/833) ; at-Tawḍīḥ (14442/1161)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-29",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 29,
+    titre: "Enrouler un tissu contre les fuites",
+    titre_ar: "أَوْ لَفِّهَا عَلَى ذَكَرٍ",
+    objectif: "Savoir comment se protéger des fuites, en état de pèlerinage.",
+    matn: "أَوْ لَفِّهَا عَلَى ذَكَرٍ",
+    regle_pratique: "Un homme qui a des fuites peut enrouler un linge sur lui pour garder ses vêtements propres : il donne alors une compensation. S'il pose seulement un linge pour dormir, sans l'enrouler, il ne doit rien.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si le linge est enroulé."
+    },
+    explication: "On n'ose pas poser cette question. On la garde pour soi, on part inquiet, on s'éloigne un peu des autres. Et voilà que Khalīl l'écrit, en quatre mots, entre un pansement et un bout de coton. Sans gêne, sans soupir. Ibn al-Qāsim, déjà, avait entendu la réponse. Tu n'es donc ni le premier, ni le seul. Retiens la même différence que partout dans ce chapitre : ce qui entoure coûte, ce qui est simplement posé ne coûte rien. Et si cela dure tout le pèlerinage ? Une seule compensation suffit ; il n'y en a une autre que si tu fais une ʿoumra ensuite. On a pensé à ta fatigue aussi.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (ce qu'il a entendu, par al-Mawwāq)", avis: "Pas de mal, ni compensation, à se placer dans un linge pour dormir ; s'il l'enroule à cause de l'urine ou d'un écoulement, il donne une compensation.", statut: "non_precise" },
+      { auteur: "al-ʿOutbiyya et al-Mawwāziyya (par at-Tawḍīḥ)", avis: "Si cela lui arrive sans cesse, une seule compensation lui suffit tant qu'il le garde ; s'il fait ensuite une ʿoumra, il en donne une deuxième.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : une compensation s'il l'enroule, « لِمَذْيٍ أَوْ بَوْلٍ », contre un écoulement ou l'urine ; « بِخِلَافِ جَعْلِهَا عَلَيْهِ عِنْدَ النَّوْمِ بِلَا لَفٍّ فَلَا شَيْءَ عَلَيْهِ », posé pour dormir, sans l'enrouler, il ne doit rien (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un petit sac de tissu coûte aussi une compensation, à plus forte raison (ʿUlaysh)."
+    ],
+    divergences: [],
+    exemple: "Roland a attendu que la chambre soit vide. Il a tourné trois fois autour du sujet, il a parlé du climat, de l'autobus. Son fils Armel plie des serviettes et le laisse venir. « Depuis l'opération, finit par dire Roland, la nuit… et le jour aussi, un peu. » Il fixe la fenêtre. Armel continue de plier. « C'est prévu, papa. » « Comment ça, prévu ? » « Dans les livres. Depuis mille ans. Tu mets ce qu'il te faut, tu donnes de quoi nourrir six pauvres, une fois pour tout le pèlerinage. » Roland se retourne lentement. « Une fois ? » « Une fois. » Le vieil homme hoche la tête, plusieurs fois. Puis il prend une serviette, et il plie, lui aussi.",
+    erreurs_frequentes: [
+      "Renoncer au pèlerinage à cause de cette gêne.",
+      "Payer une compensation chaque jour, alors qu'une seule suffit tant que cela continue."
+    ],
+    termes: [
+      { ar: "سَلَس", translit: "salas", def: "Incontinence : écoulement d'urine, de madhy ou d'autre chose qu'on ne peut retenir." },
+      { ar: "خِرْقَة", translit: "khirqa", def: "Linge, chiffon (ici, pour se protéger d'un écoulement)." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Il enroule un linge contre les fuites. Que doit-il ?", choix: ["Une compensation", "Rien", "Une compensation par jour", "Une bête obligatoirement"], bonne: 0, explication: "« أَوْ لَفِّهَا عَلَى ذَكَرٍ » (Khalīl), dans la liste de ce qui demande une compensation." },
+      { q: "Il pose seulement un linge pour la nuit, sans l'enrouler :", choix: ["C'est interdit", "Il ne doit rien", "Il doit une compensation", "Il doit un jour de jeûne"], bonne: 1, explication: "« بِلَا لَفٍّ فَلَا شَيْءَ عَلَيْهِ » (al-Dardīr)." },
+      { q: "Mise en situation : Roland a des fuites sans arrêt, et garde sa protection pendant tout le pèlerinage. Combien de compensations ?", choix: ["Une par jour", "Une par prière", "Aucune", "Une seule"], bonne: 3, explication: "« فَفِدْيَةٌ وَاحِدَةٌ تُجْزِئُهُ إذَا اسْتَدَامَهُ » (at-Tawḍīḥ)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "147" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Ces textes ne parlent pas des protections d'aujourd'hui : la fiche les rapproche du linge enroulé. Demande confirmation à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 58 (Shamela 21604, page 608) ; témoins : al-Kharashī et al-ʿAdawī (91/703) ; al-Mawwāq (21611/1248) ; ʿUlaysh (21614/833) ; at-Tawḍīḥ (14442/1162)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-30",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 30,
+    titre: "Du coton dans les oreilles, un papier sur les tempes",
+    titre_ar: "أَوْ قُطْنَةٍ بِأُذُنَيْهِ أَوْ قِرْطَاسٍ بِصُدْغَيْهِ",
+    objectif: "Savoir si l'on peut se boucher les oreilles ou se coller quelque chose sur les tempes.",
+    matn: "أَوْ قُطْنَةٍ بِأُذُنَيْهِ أَوْ قِرْطَاسٍ بِصُدْغَيْهِ",
+    regle_pratique: "Homme, un bout de coton dans l'oreille, ou un papier collé sur la tempe, te coûte une compensation, même tout petit, même contre une douleur. Si tu as mal, tu peux le faire, et tu donnes la compensation.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, même avec un vrai besoin. Sans besoin, on ne le fait pas."
+    },
+    explication: "Voilà qui agace un esprit logique. Un pansement minuscule sur la joue ne coûte rien, et un minuscule bout de coton dans l'oreille, si ? Quelqu'un l'a fait remarquer, bien sûr. On imagine la salle, l'élève qui lève la main, le maître qui se gratte la barbe. La réponse est très fine : on ne mesure pas la taille, on mesure ce que cela t'apporte. Un petit carré sur une grande plaie ne sert à rien. Un petit coton dans l'oreille, lui, change tout ! Le bruit s'éloigne, le vent se tait, tu es ailleurs. Petit objet, grand confort. Il compte donc comme un grand.",
+    aqwal: [
+      { auteur: "aṭ-Ṭirāz (Sanad, par al-Ḥaṭṭāb)", avis: "Une seule compensation, qu'il bouche une oreille ou les deux, avec ou sans parfum, malade ou non.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Mettre du coton dans ses oreilles, pour un mal qu'on y a, demande une compensation.", statut: "non_precise" },
+      { auteur: "Khalīl, dans at-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "Pourquoi même un petit coton ? Parce que se boucher l'oreille sert beaucoup : il ressemble à un grand.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : une compensation pour le coton, « وَلَوْ صَغِيرَةً غَيْرَ مُطَيَّبَةٍ », même petit et sans parfum, dans une oreille ou deux, et pour le papier sur une tempe ou deux, « وَإِنْ جَازَ لِضَرُورَةٍ », même permis par nécessité (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Avec une nécessité, il n'y a aucun péché, seulement la compensation (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Le dortoir ronfle. Ce n'est pas un ronflement, c'est un orchestre, avec un soliste au fond à droite. Ludovic a les yeux grands ouverts. Il sort de sa trousse un petit bout de coton, il l'approche de son oreille, et sent un regard. Adhémar, dans le lit voisin, ne dort pas non plus. « Ça coûte une compensation », chuchote-t-il. « Pour ça ? C'est minuscule ! » « Justement, ça marche trop bien. » Ludovic contemple le coton, il écoute le soliste, il fait le calcul. Puis il le range. « Raconte-moi quelque chose, alors. » Adhémar commence à voix basse l'histoire de son grand-père et d'une mule. Il ne l'a pas finie que le soliste a un nouveau collègue.",
+    erreurs_frequentes: [
+      "Appliquer ici la règle du dirham, qui vaut pour les pansements.",
+      "Compter deux compensations pour deux oreilles."
+    ],
+    termes: [
+      { ar: "قُطْن", translit: "qoutn", def: "Coton." },
+      { ar: "قِرْطَاس", translit: "qirtâs", def: "Feuille de papier ; ici, papier collé sur la tempe contre le mal de tête." },
+      { ar: "صُدْغ", translit: "soudgh", def: "Tempe : entre l'œil et l'oreille." }
+    ],
+    quiz: [
+      { q: "Un homme met un petit coton dans une seule oreille. Que doit-il ?", choix: ["Rien", "Une demi-compensation", "Une compensation", "Deux compensations"], bonne: 2, explication: "« وَلَوْ صَغِيرَةً… بِأُذُنَيْهِ أَوْ بِوَاحِدَةٍ » (al-Dardīr)." },
+      { q: "Pourquoi si peu de coton compte-t-il autant ?", choix: ["Il sert beaucoup à l'oreille", "Il est blanc", "Il est cher", "Il est parfumé"], bonne: 0, explication: "« لِكَثْرَةِ انْتِفَاعِهِ بِسَدِّ الْأُذُنِ أَشْبَهَ الْكَثِيرَ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Ludovic a une otite, il met du coton dans les deux oreilles. Que doit-il ?", choix: ["Rien, il est malade", "Une compensation", "Deux compensations", "Une bête obligatoirement"], bonne: 1, explication: "« وَالْفِدْيَةُ فِي ذَلِكَ فِدْيَةٌ وَاحِدَةٌ » (aṭ-Ṭirāz, par al-Ḥaṭṭāb), malade ou non." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "147" },
+    alertes: [
+      "Texte d'al-Mawwāq (21611/1248) : « مَنْ جَعَلَ صُدْغَيْنِ افْتَدَى » (« qui met deux tempes ») ; il manque le papier, « قِرْطَاسًا عَلَى صُدْغَيْهِ » (at-Tawḍīḥ, 14442/1161) (n° 2504). Le sens change.",
+      "Ces textes ne parlent ni des bouchons d'oreilles, ni des écouteurs, ni des appareils auditifs. Demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 58–59 (Shamela 21604, pages 608–609) ; témoins : al-Kharashī (91/703) ; al-Mawwāq (21611/1248) ; ʿUlaysh (21614/833) ; at-Tawḍīḥ (14442/1161–1162)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-31",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 31,
+    titre: "Garder dans sa ceinture l'argent que l'on aurait dû rendre",
+    titre_ar: "أَوْ تَرْكِ ذِي نَفَقَةٍ ذَهَبَ أَوْ رَدِّهَا لَهُ",
+    objectif: "Savoir quand rendre l'argent que l'on garde pour un autre.",
+    matn: "أَوْ تَرْكِ ذِي نَفَقَةٍ ذَهَبَ أَوْ رَدِّهَا لَهُ",
+    regle_pratique: "Tu gardais l'argent d'un ami dans ta ceinture, avec le tien. Ton argent est fini ? Rends-lui le sien, et retire la ceinture. Si tu ne le rends pas, ou si tu le laisses partir en le sachant, tu dois une compensation. S'il est parti sans que tu le saches, tu ne dois rien : garde son argent pour lui.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne."
+    },
+    explication: "Souviens-toi : la ceinture était là pour toi, et l'argent de ton ami n'était qu'un invité. Or voici que tes poches sont vides. L'hôte est parti, l'invité est resté seul dans la maison ! La ceinture ne garde plus que l'argent d'un autre, et cela, on l'a vu, n'est pas permis. Tu n'as rien fait de nouveau, tu n'as même pas bougé ; c'est la situation qui a tourné autour de toi. Voilà ce que ce petit cas apprend : une permission a une raison, et quand la raison s'en va, il faut s'en apercevoir. Mais regarde aussi la douceur de la fin. Tu ne savais pas qu'il partait ? Alors rien. Garde bien son argent.",
+    aqwal: [
+      { auteur: "al-Jallāb (par al-Mawwāq)", avis: "Quand son argent est fini, il retire la ceinture ; s'il la garde, il donne une compensation.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par al-Mawwāq)", avis: "Il rend l'argent à son propriétaire, sinon une compensation. S'il est parti et qu'il le savait, une compensation ; s'il ne le savait pas, rien.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : une compensation s'il laisse partir le propriétaire « بَعْدَ فَرَاغِ نَفَقَتِهِ وَلَمْ يَدْفَعْهَا لَهُ وَهُوَ عَالِمٌ بِذَهَابِهِ », son propre argent fini, sans le lui rendre et en le sachant, ou s'il ne le lui rend pas alors qu'il le peut (al-Dardīr) ; s'il ne savait pas, rien (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Parti sans que tu le saches, son argent reste avec toi : tu ne le remets pas à quelqu'un d'autre (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Gwenaël achète deux jus d'orange, et il entend sous ses doigts le bruit du vide. Il ne reste dans la ceinture qu'une enveloppe bleue, celle de Perrine. Il revient vers elle, un gobelet dans chaque main, avec un drôle d'air. « Tiens. Et tiens. » Le jus, puis l'enveloppe. « Déjà ? Garde-la, elle est mieux chez toi. » « Je ne peux plus. Je suis ruiné. » Elle ne voit pas le rapport ; il le lui explique, elle éclate de rire. « Donc c'est tes sous qui protégeaient les miens ? » « C'est ça. » Elle ouvre l'enveloppe, elle compte, elle lui tend un billet. « Pour le jus. » Il hésite. « Et pour demain », ajoute-t-elle.",
+    erreurs_frequentes: [
+      "Garder la ceinture par habitude une fois son argent dépensé.",
+      "Confier l'argent à une autre personne quand son propriétaire est introuvable."
+    ],
+    termes: [
+      { ar: "مِنْطَقَة", translit: "mintaqa", def: "Ceinture que l'on serre à la taille." },
+      { ar: "نَفَقَة", translit: "nafaqa", def: "Entretien : ce que l'on doit à un proche pour vivre, nourriture, vêtement et logement." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Ton argent est fini, celui de ton ami reste dans ta ceinture. Que fais-tu ?", choix: ["Tu ne changes rien", "Tu le dépenses", "Tu l'offres aux pauvres", "Tu le lui rends"], bonne: 3, explication: "« رَدَّ نَفَقَةَ غَيْرِهِ إلَى صَاحِبِهَا وَإِنْ تَرَكَهَا افْتَدَى » (al-Lakhmī, par al-Mawwāq)." },
+      { q: "Ton ami est parti, et tu ne le savais pas. Que dois-tu ?", choix: ["Une compensation", "Une bête", "Rien", "Un jour de jeûne"], bonne: 2, explication: "« فَإِنْ لَمْ يَعْلَمْ فَلَا شَيْءَ عَلَيْهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : Gwenaël n'a plus un sou. Il voit Perrine partir avec son groupe, et ne lui rend pas son enveloppe. Que doit-il ?", choix: ["Une compensation", "Rien", "Le double de la somme", "Une poignée de nourriture"], bonne: 0, explication: "« وَلَمْ يَدْفَعْهَا لَهُ وَهُوَ عَالِمٌ بِذَهَابِهِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "147" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Al-Mawwāq écrit « ذَهَبَتْ », « l'argent est parti », et al-Kharashī imprime « ذَهَبٍ », « de l'or » ; nous gardons « ذَهَبَ », « son propriétaire est parti » (al-Dardīr) (n° 2458). Le sens change.",
+      "Al-Dasūqī et al-Mawwāq impriment « نَفِذَتْ » (« a traversé ») ; lire « نَفِدَتْ », « est épuisé », comme al-Kharashī (91/703) (n° 2505). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 58–59 (Shamela 21604, pages 608–609) ; témoins : al-Kharashī et al-ʿAdawī (91/703) ; al-Mawwāq (21611/1249) ; ʿUlaysh (21614/833) ; at-Tawḍīḥ (14442/1160)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-32",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 32,
+    titre: "Une femme peut porter de la soie et des bijoux",
+    titre_ar: "وَلِمَرْأَةٍ خَزٌّ وَحُلِيٌّ",
+    objectif: "Savoir ce qu'une femme peut porter en état de pèlerinage.",
+    matn: "وَلِمَرْأَةٍ خَزٌّ وَحُلِيٌّ",
+    regle_pratique: "Femme, tu gardes tes vêtements habituels : robe cousue, soie, bijoux, bague, tout t'est permis comme avant. Une seule chose change : ton visage et tes mains, voir les fiches 01 à 03.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien."
+    },
+    explication: "Trente et une fiches de ceintures, de nœuds et de chapeaux, et au bout du chemin, Khalīl se tourne vers les femmes et dit en deux mots : pour vous, rien de tout cela. Les deux draps blancs, c'est l'habit des hommes. Toi, tu viens dans ta robe, celle que tu veux. Ta bague de mariage ? Garde-la. Le collier de ta grand-mère ? Garde-le aussi. On demande à l'homme de quitter ses habits, et à toi de découvrir tes mains et ton visage : à chacun sa façon d'arriver sans masque. Et que cela ne te fasse pas oublier le reste, le parfum surtout, qui n'est plus permis à personne. Il attend dans la partie suivante.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "La femme en état de pèlerinage peut porter la soie et les bijoux.", statut: "non_precise" },
+      { auteur: "al-Kharashī", avis: "C'est l'avis le plus répandu : elle porte la soie mêlée, les bijoux et tous les vêtements.", statut: "mashhur" },
+      { auteur: "Ibn ʿĀshir (par al-Dasūqī)", avis: "Elle ne porte pas de bague.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis, soie, bijoux et tous les vêtements, « لِأَنَّ حُكْمَهَا بَعْدَ الْإِحْرَامِ كَحُكْمِهَا قَبْلَهُ إلَّا فِي سَتْرِ الْوَجْهِ وَالْكَفَّيْنِ », car sa règle reste la même qu'avant, sauf pour couvrir le visage et les mains (al-Dardīr) ; la bague aussi (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La bague lui est permise même si elle cache un peu ses doigts (ʿUlaysh)."
+    ],
+    divergences: [
+      "Un autre avis ne permet ni la soie ni les bijoux, et demande une compensation (rapporté sans nom par al-ʿAdawī)."
+    ],
+    exemple: "« Tu enlèves tout », avait dit la voisine. Alors Nabila est devant le miroir de l'hôtel, et elle tire sur son alliance. Trente-quatre ans qu'elle est là. Elle ne bouge pas d'un millimètre. Savon, huile, rien. Elle a les larmes aux yeux, de douleur et d'autre chose. Mahaut entre avec les billets. « Qu'est-ce que tu fais ? » « J'enlève ma bague. Il faut. » « Mais non. Pas toi. Pas nous. » Nabila arrête de tirer. Elle regarde sa main rouge, l'anneau bien à sa place, têtu. « Il n'a jamais voulu partir, celui-là », dit-elle. Et l'on ne sait pas trop si elle parle de la bague ou de son mari.",
+    erreurs_frequentes: [
+      "Croire que la femme doit porter du blanc ou des tissus non cousus.",
+      "Retirer ses bijoux en pensant que c'est obligatoire."
+    ],
+    termes: [
+      { ar: "خَزّ", translit: "khazz", def: "Tissu dont la chaîne est de soie et la trame d'une autre matière (poil, coton, lin)." },
+      { ar: "حَرِير", translit: "harîr", def: "Soie." },
+      { ar: "حُلِيّ", translit: "houliyy", def: "Bijoux et ornements d'or ou d'argent." },
+      { ar: "خَاتَم", translit: "khâtam", def: "Bague." }
+    ],
+    quiz: [
+      { q: "Une femme peut-elle garder ses bijoux en état de pèlerinage ?", choix: ["Non", "Oui", "Seulement en argent", "Contre une compensation"], bonne: 1, explication: "« وَلِمَرْأَةٍ خَزٌّ وَحُلِيٌّ » (Khalīl)." },
+      { q: "Qu'est-ce qui change pour elle, dans ses vêtements ?", choix: ["Tout", "La couleur", "Les coutures", "Son visage et ses mains"], bonne: 3, explication: "« إلَّا فِي سَتْرِ الْوَجْهِ وَالْكَفَّيْنِ » (al-Dardīr)." },
+      { q: "Mise en situation : Nabila n'arrive pas à retirer son alliance. Que lui dis-tu ?", choix: ["« Coupe-la »", "« Donne une compensation »", "« Garde-la, elle t'est permise »", "« Mets un gant dessus »"], bonne: 2, explication: "« يَدْخُلُ فِي الْحُلِيِّ الْخَاتَمُ فَيَجُوزُ لِلْمَرْأَةِ لُبْسُهُ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "147" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Dasūqī. La page indiquée est celle où ces mots prendraient place.",
+      "Al-Mawwāq écrit « وَلِلْمَرْأَةِ ». Même sens (n° 2459).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 59 (Shamela 21604, page 609) ; témoins : al-Kharashī et al-ʿAdawī (91/703) ; al-Mawwāq (21611/1249) ; ʿUlaysh (21614/833) ; at-Tawḍīḥ (14442/1162)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-syn",
+    type: "synthese",
+    kitab: "haj", bab: "01", fasl: "15",
+    titre: "Les vêtements, l'ombre, les pansements",
+    quiz: [
+      { q: "Qu'est-ce qu'une femme en état de pèlerinage ne met pas ?", choix: ["Des gants", "Une robe cousue", "Une bague", "De la soie"], bonne: 0, explication: "Le visage et les mains sont la seule différence pour elle : « إلَّا فِي سَتْرِ الْوَجْهِ وَالْكَفَّيْنِ » (al-Dardīr). Fiches 01 et 32." },
+      { q: "Un homme peut-il porter une bague ?", choix: ["Oui, toujours", "Non, selon l'avis de ce chapitre", "Seulement en argent", "Seulement la nuit"], bonne: 1, explication: "Elle entoure le doigt, comme un vêtement ajusté : « وَالْمَعْرُوفُ مِنْ قَوْلِ مَالِكٍ مَنْعُهُ » (at-Tawḍīḥ). Fiche 05." },
+      { q: "Il pleut. Que peut faire un homme ?", choix: ["Mettre un bonnet", "Enfiler un manteau", "Rien du tout", "Tenir un tissu au-dessus de sa tête"], bonne: 3, explication: "« وَلَهُ أَنْ يَرْفَعَ فَوْقَ رَأْسِهِ شَيْئًا يَقِيهِ مِنَ الْمَطَرِ » (at-Tawḍīḥ). Fiche 12." },
+      { q: "Mise en situation : un homme marche au soleil sous un drap tendu sur un bâton. Que lui conseilles-tu ?", choix: ["De continuer", "De le poser sur sa tête", "D'aller sous une tente ou à l'ombre d'un mur", "De rentrer chez lui"], bonne: 2, explication: "« فَلَا يَجُوزُ سَائِرًا اتِّفَاقًا » (al-Dardīr) ; la tente et le mur sont permis. Fiches 16 et 18." },
+      { q: "Tes tissus sont sales, et tu es sûr qu'ils n'ont pas de poux :", choix: ["Lave-les ou change-les, comme tu veux", "Garde-les jusqu'au bout", "Lave-les contre une compensation", "Jette-les"], bonne: 0, explication: "« فَإِنْ تَحَقَّقَ نَفْيَ الدَّوَابِّ جَازَ مُطْلَقًا » (al-Dardīr). Fiches 20 et 21." },
+      { q: "Lequel de ces gestes coûte une compensation à un homme ?", choix: ["Se gratter le bras", "Percer un bouton", "Coller un pansement au talon", "Enrouler un bandage sur sa plaie"], bonne: 3, explication: "« كَعَصْبِ جُرْحِهِ أَوْ رَأْسِهِ » (Khalīl). Fiches 22, 23, 27 et 28." },
+      { q: "Où un homme garde-t-il son argent ?", choix: ["Dans une ceinture par-dessus le tissu", "Dans une ceinture sur la peau, sous le tissu", "Dans un turban", "Dans un gant"], bonne: 1, explication: "« وَشَدُّ مِنْطَقَةٍ لِنَفَقَتِهِ عَلَى جِلْدِهِ » (Khalīl). Fiche 25." },
+      { q: "Mise en situation : un homme blessé à la tête a besoin d'un bandage. Que fait-il ?", choix: ["Il attend la fin du pèlerinage", "Il le met et ne doit rien", "Il le met et donne une compensation", "Il arrête son pèlerinage"], bonne: 2, explication: "« وَلَوْ جَازَ لِضَرُورَةٍ » (al-Dardīr) : permis, avec compensation. Fiche 27." }
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-404 */
+  /* FIN-UNITE-405 */
 ]);

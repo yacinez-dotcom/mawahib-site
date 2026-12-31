@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 5 — v1.8 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
+/* Données — Plan du cours, suite 5 — v1.9 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
    Complète le plan par App.data.completerPlan. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p4.js (v1.1, le livre du jeûne) est figé.
    v1.0 : le livre du pèlerinage (préfixe haj). Bāb haj-01 (« بَابٌ فُرِضَ الْحَجُّ … »), trois premières parties, 81 segments :
@@ -28,7 +28,8 @@
    v1.8 : unité 401 — parties haj-01-15 à -18, 110 segments : 75 avec « ص » (84 lemmes, t. 3, p. 140–170, Shamela 569/1249–1279)
           et 35 sans « ص », d'après al-Dardīr (t. 2, p. 54–71, Shamela 21604/604–621), contrôlés sur al-Kharashī (91/698–716),
           al-Mawwāq (21611/1237–), ʿUlaysh (21614/823–860) et le Mukhtaṣar seul (11355/101–103) (n° 2448 à 2487). Début du
-          deuxième faṣl (« حَرُمَ بِالْإِحْرَامِ »). La suite est à détailler à partir de « وَحَرُمَ بِهِ وَبِالْحَرَمِ » (t. 3, p. 170). */
+          deuxième faṣl (« حَرُمَ بِالْإِحْرَامِ »). La suite est à détailler à partir de « وَحَرُمَ بِهِ وَبِالْحَرَمِ » (t. 3, p. 170).
+   v1.9 : unité 405 — repère de haj-01-15-27 corrigé : le « ص » de Mawāhib existe, coupé entre les p. 146 et 147. */
 App.data.completerPlan({
   kutub: [
     {
@@ -514,7 +515,7 @@ App.data.completerPlan({
                 { id: "haj-01-15-24", titre: "Une saignée, sans bandage", titre_ar: "وَفَصْدٌ إنْ لَمْ يَعْصِبْهُ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 58 */
                 { id: "haj-01-15-25", titre: "Porter son argent dans une ceinture, à même la peau", titre_ar: "وَشَدُّ مِنْطَقَةٍ لِنَفَقَتِهِ عَلَى جِلْدِهِ" }, /* t. 3, p. 146 (n° 2457) */
                 { id: "haj-01-15-26", titre: "Y ajouter l'argent d'un autre", titre_ar: "وَإِضَافَةُ نَفَقَةِ غَيْرِهِ وَإِلَّا فَفِدْيَةٌ" }, /* t. 3, p. 146 */
-                { id: "haj-01-15-27", titre: "Bander une plaie ou sa tête coûte une compensation", titre_ar: "كَعَصْبِ جُرْحِهِ أَوْ رَأْسِهِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 58 */
+                { id: "haj-01-15-27", titre: "Bander une plaie ou sa tête coûte une compensation", titre_ar: "كَعَصْبِ جُرْحِهِ أَوْ رَأْسِهِ" }, /* t. 3, p. 146–147 */
                 { id: "haj-01-15-28", titre: "Coller un pansement, à partir d'une certaine taille", titre_ar: "أَوْ لَصْقِ خِرْقَةٍ كَدِرْهَمٍ" }, /* t. 3, p. 147 */
                 { id: "haj-01-15-29", titre: "Enrouler un tissu contre les fuites", titre_ar: "أَوْ لَفِّهَا عَلَى ذَكَرٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 58 */
                 { id: "haj-01-15-30", titre: "Du coton dans les oreilles, un papier sur les tempes", titre_ar: "أَوْ قُطْنَةٍ بِأُذُنَيْهِ أَوْ قِرْطَاسٍ بِصُدْغَيْهِ" }, /* t. 3, p. 147 */
