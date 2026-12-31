@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 15 — v1.1
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 15 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p14.js — haj-01-17 (la compensation), à partir de la fiche 15, puis haj-01-18 (l'intimité du couple).
@@ -7,7 +7,10 @@
           ʿUlaysh (21614/848–851), at-Tawḍīḥ (14442/1179–1181).
    v1.1 : unité 412 — haj-01-17-23 à -25, la synthèse haj-01-17-syn, haj-01-18-01 à -05 (Mawāhib, t. 3, p. 166–168 ;
           al-Dardīr / al-Dasūqī, t. 2, p. 67–68) (2026-12-31) ; n° 2539 à 2542 ; témoins : al-Kharashī et al-ʿAdawī (91/711–713),
-          al-Mawwāq (21611/1267–1268), ʿUlaysh (21614/851–852), at-Tawḍīḥ (14442/1138–1143). */
+          al-Mawwāq (21611/1267–1268), ʿUlaysh (21614/851–852), at-Tawḍīḥ (14442/1138–1143).
+   v1.2 : unité 413 — haj-01-18-06 à -13 (Mawāhib, t. 3, p. 167–169 ; al-Dardīr / al-Dasūqī, t. 2, p. 68–69)
+          (2026-12-31) ; n° 2543 à 2548 ; témoins : al-Kharashī et al-ʿAdawī (91/713–714), al-Mawwāq (21611/1269–1271),
+          ʿUlaysh (21614/852–855), at-Tawḍīḥ (14442/1140–1150). */
 App.data.ajouterFiches([
   /* Unité 411 — haj-01-17-15 à -22 : une seule compensation, le vêtement, la prière, l'excuse, le mouton, les six pauvres */
   {
@@ -790,6 +793,390 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 68 (Shamela 21604, page 618) ; témoins : al-Kharashī et al-ʿAdawī (91/713) ; al-Mawwāq (21611/1268) ; ʿUlaysh (21614/852) ; at-Tawḍīḥ (14442/1138–1139)."
     ],
     verification: "verifie"
+  },
+  /* Unité 413 — haj-01-18-06 à -13 : ce qui coûte une bête, la ʿoumra, terminer et refaire un pèlerinage annulé */
+  {
+    id: "haj-01-18-06",
+    kitab: "haj", bab: "01", fasl: "18", ordre: 6,
+    titre: "Ce qui coûte une bête sans annuler",
+    titre_ar: "كَإِنْزَالٍ ابْتِدَاءً وَإِمْذَائِهِ وَقُبْلَتِهِ",
+    objectif: "Savoir ce qui coûte une bête sans annuler le pèlerinage.",
+    matn: "كَإِنْزَالٍ ابْتِدَاءً وَإِمْذَائِهِ وَقُبْلَتِهِ",
+    regle_pratique: "Un baiser sur la bouche donné par désir, ou de longues caresses, ne suffisent pas à annuler le pèlerinage si rien d'autre n'arrive ; mais tu offres une bête. C'est pareil si le corps a réagi à un simple regard ou à une pensée que tu n'as pas entretenus.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une bête à offrir. Le pèlerinage reste valable."
+    },
+    explication: "Entre rien et tout, il fallait une place. La voici. Tu n'as pas tout gâché, tu n'as pas non plus rien fait. Tu as abîmé un coin du tissu, et l'on te demande une pièce pour le recoudre. J'aime la précision d'al-Bājī : le pèlerinage est debout, dit-il, tu y as seulement introduit un manque. Et les regards ? Une image te surprend, ton corps répond sans te demander ton avis. On ne te dira pas que tout est perdu, comme à celui qui s'y est installé. Mais on te demandera cette bête quand même. Pas pour te punir d'être vivant. Pour que tu remettes, avec tes propres moyens, ce qui a été ôté.",
+    aqwal: [
+      { auteur: "al-Bājī (par al-Mawwāq)", avis: "Le baiser est interdit au pèlerin ; il a introduit un manque dans son pèlerinage, il doit une bête.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "S'il a regardé sans insister, et que le corps est allé jusqu'au bout, il doit une bête, et son pèlerinage est entier.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd al-Barr (al-Kāfī, par al-Ḥaṭṭāb)", avis: "Pour un baiser ou un contact par désir, sans plus : une bête ; un mouton suffit.", statut: "non_precise" },
+      { auteur: "Mālik (par at-Tawḍīḥ)", avis: "Pour un baiser à sa femme, sans plus : qu'il offre un chameau.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « كَإِنْزَالٍ ابْتِدَاءً أَيْ بِمُجَرَّدِ نَظَرٍ أَوْ فِكْرٍ مِنْ غَيْرِ إدَامَةٍ فَعَلَيْهِ الْهَدْيُ… وَقُبْلَتُهُ فِيهَا الْهَدْيُ إنْ كَانَتْ بِفَمٍ », une bête pour un simple regard ou une pensée non prolongés, si le corps est allé jusqu'au bout, et pour un baiser sur la bouche (al-Dardīr) ; pas pour un baiser d'adieu ou de tendresse (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb ajoute les longues caresses : elles coûtent une bête, car elles sont plus fortes encore que le baiser.",
+    tanbihat: [
+      "Un contact bref, par désir, sans que le corps réagisse, reste une faute, mais ne coûte pas de bête (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Contact bref, quand le corps a commencé à réagir : une bête, l'avis le plus clair pour al-Ḥaṭṭāb ; il rapporte aussi l'avis contraire."
+    ],
+    exemple: "Maëlle a la voix basse des gens qui ont honte. Elle a appelé la ligne du groupe, celle où une femme savante répond aux femmes. Elle dit deux phrases, elle s'arrête. À l'autre bout, un petit bruit de tasse que l'on repose. « Et c'est tout ? » demande la voix. « C'est tout. Un baiser. On s'est arrêtés. Mon mari est assis dans l'escalier, il croit qu'il a tout perdu. » « Il n'a rien perdu. Allez lui dire. Vous offrirez une bête, et vous continuez. » Maëlle raccroche, elle ouvre la porte. Aurélien lève la tête, il a les yeux rouges. « On continue », dit-elle. Il se met à pleurer pour de bon, de soulagement cette fois. Elle s'assoit trois marches plus bas.",
+    erreurs_frequentes: [
+      "Croire que tout est annulé après un baiser, et abandonner.",
+      "Croire que « valable » veut dire que ce geste est permis."
+    ],
+    termes: [
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." },
+      { ar: "قُبْلَة", translit: "qoubla", def: "Baiser ; sur la bouche, il annule les ablutions même sans plaisir." }
+    ],
+    quiz: [
+      { q: "Un pèlerin embrasse sa femme sur la bouche par désir, et s'arrête là. Que se passe-t-il ?", choix: ["Son pèlerinage est annulé", "Il doit une bête, son pèlerinage reste valable", "Rien du tout", "Il doit une poignée de nourriture"], bonne: 1, explication: "« وَقُبْلَتِهِ » (Khalīl), dans la liste de ce qui coûte une bête." },
+      { q: "Pourquoi une longue caresse coûte-t-elle une bête, selon al-Ḥaṭṭāb ?", choix: ["Elle dure une heure", "Elle fait du bruit", "Elle est plus forte que le baiser", "Elle est rare"], bonne: 2, explication: "« لِأَنَّ ذَلِكَ أَشَدُّ مِنْ الْقُبْلَةِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Aurélien croit que son pèlerinage est perdu à cause d'un baiser. Que lui dis-tu ?", choix: ["« Continue, et offre une bête »", "« Rentre chez toi »", "« Refais tout l'an prochain »", "« Jeûne un jour »"], bonne: 0, explication: "« فَلَزِمَهُ الْهَدْيُ » (al-Bājī, par al-Mawwāq) : il doit une bête, et rien n'est annulé." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "167–168" },
+    alertes: [
+      "Texte d'al-Mawwāq (21611/1269), citant Mālik : « وَهَدْيُهُ مَمْنُوعَةٌ لِحَقِّ الْإِحْرَامِ », phrase brouillée, reprise de la ligne d'avant ; at-Tawḍīḥ (14442/1143) donne « فَلْيُهْدِ بَدَنَةً », « qu'il offre un chameau » (n° 2543). Le sens change.",
+      "Texte d'al-Ḥaṭṭāb (569/1276), citant Sanad : « وَتَغْلِبُ الْقُوَّةُ » (« la force l'emporte ») ; at-Tawḍīḥ (14442/1143) écrit « اللَّذَّةُ », « le plaisir » (n° 2544). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 68 (Shamela 21604, page 618) ; témoins : al-Kharashī et al-ʿAdawī (91/713) ; al-Mawwāq (21611/1269) ; ʿUlaysh (21614/852–853) ; at-Tawḍīḥ (14442/1143, 1149–1150)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-18-07",
+    kitab: "haj", bab: "01", fasl: "18", ordre: 7,
+    titre: "Pendant la ʿoumra : avant ou après les sept trajets",
+    titre_ar: "وَوُقُوعِهِ بَعْدَ سَعْيٍ فِي عُمْرَتِهِ وَإِلَّا فَسَدَتْ",
+    objectif: "Savoir ce qui annule une ʿoumra.",
+    matn: "وَوُقُوعِهِ بَعْدَ سَعْيٍ فِي عُمْرَتِهِ وَإِلَّا فَسَدَتْ",
+    regle_pratique: "Pendant une ʿoumra, un rapport avant la fin des sept trajets entre Ṣafā et Marwa l'annule : il faut la terminer, la refaire et offrir une bête. Après les sept trajets, mais avant de couper tes cheveux, elle reste valable ; tu offres une bête.",
+    qualification: {
+      hukm: "haram",
+      nature: "mubtil",
+      effet_si_omis: "Avant la fin des trajets : ʿoumra annulée, à terminer, à refaire, avec une bête. Entre les trajets et la coupe des cheveux : une bête."
+    },
+    explication: "Un trajet. Il manquait un seul trajet, écrit-on, et c'est annulé quand même ! Al-Dardīr le précise exprès, parce qu'il connaît les gens qui arrondissent. Six, ce n'est pas presque sept. La ʿoumra est courte, elle tient dans une matinée : quelques tours, quelques allers-retours, une mèche de cheveux. On se dit que, si près du but, ce n'est plus la peine d'être prudent. C'est justement là que l'on trébuche. Dès que ton pied touche la colline pour la septième fois, l'essentiel est posé, et plus rien ne pourra le défaire. Il ne reste que les ciseaux. Alors, coupe d'abord. Deux minutes, vraiment. Tu as attendu si longtemps pour venir.",
+    aqwal: [
+      { auteur: "al-Kāfī (par al-Mawwāq)", avis: "Avant la fin des tours et des trajets, il a annulé sa ʿoumra. Après les trajets, et avant de se raser, il doit une bête, et sa ʿoumra est entière.", statut: "non_precise" },
+      { auteur: "un avis rapporté de Mālik (par at-Tawḍīḥ)", avis: "Même après les trajets, tant que les cheveux ne sont pas coupés, elle est annulée.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بَعْدَ تَمَامِ سَعْيٍ وَقَبْلَ الْحِلَاقِ فِي عُمْرَتِهِ فَالْهَدْيُ وَإِلَّا بِأَنْ حَصَلَ قَبْلَ تَمَامِ السَّعْيِ… فَسَدَتْ وَوَجَبَ الْقَضَاءُ وَالْهَدْيُ », après les trajets et avant la coupe, une bête ; avant leur fin, elle est annulée, à refaire, avec une bête (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Un baiser ou de longues caresses pendant la ʿoumra : une bête, comme pour le pèlerinage (Sālim ; al-ʿAdawī conseille de le suivre, par al-Dasūqī) ; rien, car la ʿoumra est plus légère (sens apparent de Bahrām, al-Kharashī)."
+    ],
+    exemple: "Tout est terminé, ou presque. Souad s'est assise au pied de Marwa, elle masse sa cheville. Le septième trajet a été le plus long. Tarek arrive, il se laisse tomber à côté d'elle. « Et maintenant ? » « Les cheveux. » « Je suis mort. À l'hôtel, demain matin. » Elle fouille dans son sac, elle en sort de petits ciseaux d'écolière, à bouts ronds. « Maintenant. » « Tu les as apportés jusqu'ici ? » « Je te connais. » Elle coupe une mèche des siens, grande comme une phalange. Puis elle lui désigne, de l'autre côté de la place, une enseigne de coiffeur encore allumée. Il gémit, il se relève, il y va en boitant. Il revient chauve, transfiguré. « Je me sens léger », dit-il.",
+    erreurs_frequentes: [
+      "Remettre la coupe des cheveux au lendemain.",
+      "Appliquer à la ʿoumra les règles de ʿArafa : elle n'en a pas."
+    ],
+    termes: [
+      { ar: "جِمَاع", translit: "jimâʿ", def: "Rapport conjugal." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Un rapport après six trajets sur sept, pendant une ʿoumra :", choix: ["Ne coûte rien", "Coûte seulement une bête", "Coûte six repas", "Annule la ʿoumra"], bonne: 3, explication: "« قَبْلَ تَمَامِ السَّعْيِ » (al-Dardīr), même s'il ne manque qu'un trajet." },
+      { q: "Et après les sept trajets, avant la coupe des cheveux ?", choix: ["La ʿoumra est valable, avec une bête à offrir", "Elle est annulée, selon l'avis retenu", "C'est permis", "Elle devient un pèlerinage"], bonne: 0, explication: "« وَوُقُوعِهِ بَعْدَ سَعْيٍ فِي عُمْرَتِهِ » (Khalīl), dans la liste de ce qui coûte une bête." },
+      { q: "Mise en situation : Tarek a fini ses sept trajets et veut se couper les cheveux demain. Que lui conseilles-tu ?", choix: ["D'attendre une semaine", "De refaire un trajet", "De le faire maintenant, car il est encore en état de ʿoumra", "De ne pas les couper"], bonne: 2, explication: "Tant que les cheveux ne sont pas coupés, un rapport coûte une bête : « وَقَبْلَ الْحِلَاقِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "168" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Texte d'al-Dardīr (21604/618) : « وَلَوْ بِشَرْطٍ » (« même avec une condition ») ; lire « وَلَوْ بِشَوْطٍ », « même d'un seul trajet » (al-Kharashī, 91/713) (n° 2545). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 68–69 (Shamela 21604, pages 618–619) ; témoins : al-Kharashī et al-ʿAdawī (91/713) ; al-Mawwāq (21611/1269) ; ʿUlaysh (21614/853) ; at-Tawḍīḥ (14442/1141)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-18-08",
+    kitab: "haj", bab: "01", fasl: "18", ordre: 8,
+    titre: "Terminer quand même le pèlerinage annulé",
+    titre_ar: "وَوَجَبَ إتْمَامُ الْمُفْسَدِ وَإِلَّا فَهُوَ عَلَيْهِ وَإِنْ أَحْرَمَ",
+    objectif: "Savoir quoi faire d'un pèlerinage annulé.",
+    matn: "وَوَجَبَ إتْمَامُ الْمُفْسَدِ وَإِلَّا فَهُوَ عَلَيْهِ وَإِنْ أَحْرَمَ",
+    regle_pratique: "Ton pèlerinage ou ta ʿoumra est annulé ? Ne rentre pas : termine tout, comme si de rien n'était. Tant que tu ne l'as pas terminé, tu es toujours en état de pèlerinage, même si tu en commences un autre.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "On reste en état de pèlerinage, avec tous ses interdits, jusqu'à ce qu'on l'ait terminé."
+    },
+    explication: "Continuer quelque chose qui ne comptera pas. Y a-t-il plus difficile ? Tu te lèves à l'aube avec les autres, tu portes la même étoffe, tu dis les mêmes mots, et toi seul sais. Presque tous les savants le demandent, sauf un. Dieu dit : achevez le pèlerinage et la ʿoumra. Il n'a pas ajouté : s'ils sont réussis. Je ne connais pas de leçon plus utile, bien au-delà de La Mecque. On n'a pas le droit de tout casser parce qu'une chose s'est cassée. Tu crois que tu fais semblant ; tu es en train d'apprendre à finir. Et qui sait ce que vaut, vu d'en haut, un pas fait par quelqu'un qui n'attend plus rien pour lui ?",
+    aqwal: [
+      { auteur: "al-Kāfī (par al-Mawwāq)", avis: "Il va jusqu'au bout de son pèlerinage, et en sort comme celui qui ne l'a pas annulé ; puis il le remplace par un autre, l'année suivante, et offre une bête.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "S'il ne l'a pas terminé et commence celui de remplacement, ce nouveau ne compte pas : il est toujours dans celui qu'il a annulé.", statut: "non_precise" },
+      { auteur: "Dāwoūd, fondateur d'une autre école (par al-Dardīr)", avis: "Il est seul à ne pas demander de le terminer.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَوَجَبَ… إتْمَامُ الْمُفْسَدِ مِنْ حَجٍّ أَوْ عُمْرَةٍ فَيَتَمَادَى عَلَيْهِ كَالصَّحِيحِ إذَا أَدْرَكَ الْوُقُوفَ… وَإِلَّا فَهُوَ بَاقٍ عَلَيْهِ وَإِنْ أَحْرَمَ », obligatoire, comme un pèlerinage valable, s'il a pu être à ʿArafa ; sinon il y reste lié, même s'il en commence un autre (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui a aussi manqué ʿArafa en sort par une ʿoumra ; il n'a pas le droit de rester ainsi jusqu'à l'année suivante (al-Dardīr)."
+    ],
+    divergences: [
+      "Terminer un pèlerinage annulé : obligatoire pour presque tous ; non pour Dāwoūd."
+    ],
+    exemple: "Alban a rangé ses affaires. Le sac est fermé, posé contre la porte, il a même regardé les horaires d'avion. Son beau-père Lucien entre sans frapper. Il ne sait pas ce qui s'est passé, il a seulement vu le sac. « Tu vas où ? » « Ça ne sert plus à rien. » Lucien s'assoit. Il a soixante-quinze ans et il parle peu. « Une fois, j'ai planté un champ entier, dit-il enfin. La grêle est tombée en mai. J'ai fini les rangs quand même. » « Pourquoi ? » Le vieil homme réfléchit, longuement. « Je ne sais pas. Je n'aurais pas pu dormir. » Il se lève, il prend le sac, il le pose sur le lit, et il ouvre la fermeture. Dehors, on appelle pour le départ. Alban se lève aussi.",
+    erreurs_frequentes: [
+      "Rentrer chez soi en croyant que tout est fini.",
+      "Enlever ses deux tissus et reprendre sa vie normale."
+    ],
+    termes: [
+      { ar: "إِفْسَادُ الْحَجِّ", translit: "ifsâdou l-hajj", def: "Rendre son pèlerinage invalide, par exemple par un rapport conjugal : on le termine quand même, puis on le refait." },
+      { ar: "الْوُقُوفُ بِعَرَفَةَ", translit: "al-wouqoûfou bi-ʿarafa", def: "Fait de se tenir à ʿArafa au moment fixé : sans cela, pas de pèlerinage." }
+    ],
+    quiz: [
+      { q: "Un pèlerinage vient d'être annulé. Que fait-on ?", choix: ["On le termine jusqu'au bout", "On rentre aussitôt", "On change de tissus et on attend", "On en commence un autre le jour même"], bonne: 0, explication: "« وَوَجَبَ إتْمَامُ الْمُفْسَدِ » (Khalīl)." },
+      { q: "Celui qui rentre chez lui sans l'avoir terminé :", choix: ["Est libre", "Est toujours en état de pèlerinage", "Doit seulement six repas", "Devient en état de ʿoumra"], bonne: 1, explication: "« وَإِلَّا فَهُوَ عَلَيْهِ » (Khalīl)." },
+      { q: "Mise en situation : Alban veut prendre l'avion, puisque « ça ne compte plus ». Que lui dis-tu ?", choix: ["« Bonne route »", "« Paie d'abord un mouton »", "« Attends l'an prochain ici »", "« Termine avec les autres, c'est obligatoire »"], bonne: 3, explication: "« فَيَتَمَادَى عَلَيْهِ كَالصَّحِيحِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "168" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Al-Kharashī écrit « فَهُوَ بَاقٍ عَلَيْهِ ». Même sens (n° 2480).",
+      "Texte d'al-Mawwāq (21611/1271) : « نَقْضًا لِحَجَّتِهِ الْفَاسِدَةِ » (« une rupture ») ; lire « قَضَاءً », « un remplacement » (al-Dasūqī, 21604/619) (n° 2546). Le sens change.",
+      "Le verset résumé est « وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ » (2, 196), cité par al-Kharashī.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 68–69 (Shamela 21604, pages 618–619) ; témoins : al-Kharashī et al-ʿAdawī (91/713–714) ; al-Mawwāq (21611/1269–1271) ; ʿUlaysh (21614/853) ; at-Tawḍīḥ (14442/1145)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-18-09",
+    kitab: "haj", bab: "01", fasl: "18", ordre: 9,
+    titre: "Celui qui ne l'a pas terminé ne le refait qu'à la troisième fois",
+    titre_ar: "وَلَمْ يَقَعْ قَضَاؤُهُ إلَّا فِي ثَالِثَةٍ",
+    objectif: "Comprendre ce qui arrive à celui qui n'a pas terminé.",
+    matn: "وَلَمْ يَقَعْ قَضَاؤُهُ إلَّا فِي ثَالِثَةٍ",
+    regle_pratique: "Tu n'as pas terminé ton pèlerinage annulé, et tu es revenu l'année suivante pour le refaire ? Cette deuxième année sert seulement à terminer le premier. Le remplacement ne se fait qu'à la troisième. Si tu t'en rends compte avant ʿArafa, demande vite à un savant : tu peux encore gagner une année.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le pèlerinage de la deuxième année ne compte pas comme remplacement."
+    },
+    explication: "Prends un cahier. Première année : il annule son pèlerinage, il rentre chez lui sans l'avoir fini. Il range ses tissus, il croit la page tournée. Deuxième année : il revient, le cœur gros, il recommence tout. Sauf qu'il n'était jamais sorti ! Pendant douze mois, sans le savoir, il est resté pèlerin, au bureau, au marché, à la plage. Ce qu'il croyait recommencer, il le finissait. Troisième année, enfin, il peut le refaire. On a envie de le prendre dans ses bras. Cette règle n'a l'air que d'un calcul, mais elle dit une chose assez profonde. On ne remplace pas ce qu'on n'a pas terminé. On croit repartir de zéro, et l'on marche encore dans l'ancien chemin.",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib (par at-Tawḍīḥ)", avis: "S'il ne l'a pas terminé, puis commence le remplacement une autre année, il est toujours dans l'ancien, et le remplacement n'arrive qu'à la troisième.", statut: "non_precise" },
+      { auteur: "al-Ḥaṭṭāb", avis: "Cela, s'il ne s'en aperçoit qu'une fois ʿArafa passé, la deuxième année. S'il l'apprend avant, il sort de l'ancien par une ʿoumra, et fait le remplacement la même année.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لَمْ يَقَعْ قَضَاؤُهُ إلَّا فِي… سَنَةٍ ثَالِثَةٍ إنْ كَانَ حَجًّا إذَا لَمْ يُطَّلَعْ عَلَيْهِ فِي الْعَامِ الثَّانِي إلَّا بَعْدَ الْوُقُوفِ », seulement la troisième année, s'il ne s'en aperçoit qu'après ʿArafa (al-Dardīr). S'il s'en aperçoit avant : une seule chose diffère, la façon de clore l'ancien (voir les désaccords).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour une ʿoumra, on ne parle pas d'années, mais de fois : la troisième (al-Dardīr)."
+    ],
+    divergences: [
+      "Averti avant ʿArafa, la deuxième année : il clôt l'ancien par une ʿoumra (al-Ḥaṭṭāb, al-Kharashī, ʿUlaysh) ; ou par le grand tour seulement, s'il avait été à ʿArafa la première année (al-Dardīr ; al-ʿAdawī va dans ce sens)."
+    ],
+    exemple: "Sur la nappe en papier, l'imam dessine trois ronds. Gérard, coude contre coude avec lui, suit la pointe du stylo. Dans le premier rond, l'imam écrit : annulé, pas fini. Dans le deuxième : fini. Dans le troisième : refait. Gérard pose le doigt sur celui du milieu. « Ça, c'était l'an dernier. J'ai tout fait, pourtant. J'étais si content en rentrant. » « Tu as fini celui d'avant. » « Je croyais que c'était le nouveau. » « Je sais. » Un silence. Gérard contemple le troisième rond, encore vide. Il a soixante-huit ans. Il prend le stylo des mains de l'imam et, à l'intérieur, très soigneusement, il écrit une date. Puis il plie la nappe, avec la tache de sauce, et il la met dans sa poche.",
+    erreurs_frequentes: [
+      "Croire que commencer un nouveau pèlerinage efface l'ancien.",
+      "Attendre l'année suivante pour poser la question."
+    ],
+    termes: [
+      { ar: "إِفْسَادُ الْحَجِّ", translit: "ifsâdou l-hajj", def: "Rendre son pèlerinage invalide, par exemple par un rapport conjugal : on le termine quand même, puis on le refait." },
+      { ar: "الْوُقُوفُ بِعَرَفَةَ", translit: "al-wouqoûfou bi-ʿarafa", def: "Fait de se tenir à ʿArafa au moment fixé : sans cela, pas de pèlerinage." }
+    ],
+    quiz: [
+      { q: "Il n'a pas terminé le premier. À quoi sert le pèlerinage de la deuxième année ?", choix: ["Il ne sert à rien", "Il remplace le premier", "À terminer le premier", "Il compte double"], bonne: 2, explication: "« وَيَكُونُ فِعْلُهُ فِي الْقَابِلِ مُتَمِّمًا لِلْفَاسِدِ » (al-Dardīr)." },
+      { q: "Quand fait-il alors le remplacement ?", choix: ["La troisième année", "La deuxième", "Dix ans plus tard", "Jamais"], bonne: 0, explication: "« وَلَمْ يَقَعْ قَضَاؤُهُ إلَّا فِي ثَالِثَةٍ » (Khalīl)." },
+      { q: "Mise en situation : Gérard, revenu la deuxième année, apprend son erreur trois jours avant ʿArafa. Que fait-il ?", choix: ["Il rentre chez lui", "Il demande vite à un savant : il peut encore faire le remplacement cette année", "Il attend la troisième année sans rien faire", "Il offre un mouton et n'y pense plus"], bonne: 1, explication: "« وَيَقْضِيهِ فِي الْعَامِ الثَّانِي » (al-Ḥaṭṭāb), s'il l'apprend avant que ʿArafa soit passé." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "168" },
+    alertes: [
+      "ʿUlaysh et le Mukhtaṣar seul impriment « ثَالِثِهِ ». Même sens (n° 2481).",
+      "Le bureau, le marché et la plage sont une image de la fiche.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 69 (Shamela 21604, page 619) ; témoins : al-Kharashī et al-ʿAdawī (91/713–714) ; al-Mawwāq (21611/1271) ; ʿUlaysh (21614/854) ; at-Tawḍīḥ (14442/1145)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-18-10",
+    kitab: "haj", bab: "01", fasl: "18", ordre: 10,
+    titre: "Le refaire sans attendre, même s'il était volontaire",
+    titre_ar: "وَفَوْرِيَّةُ الْقَضَاءِ وَإِنْ تَطَوُّعًا",
+    objectif: "Savoir quand refaire un pèlerinage annulé.",
+    matn: "وَفَوْرِيَّةُ الْقَضَاءِ وَإِنْ تَطَوُّعًا",
+    regle_pratique: "Refais ton pèlerinage annulé dès l'année suivante, sans attendre, même s'il était volontaire. Pour une ʿoumra, refais-la dès que tu es sorti de celle que tu as annulée.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Retarder est une faute ; le remplacement reste dû."
+    },
+    explication: "« Personne ne m'obligeait à venir », pense-t-il. C'est vrai, et c'est pour cela que la règle étonne. Un pèlerinage volontaire, que l'on refait par obligation ! Mais tu connais l'histoire : personne ne t'obligeait à promettre non plus. Le jour où tu as dit « me voici », la porte s'est refermée doucement derrière toi. On entre librement, on ne sort pas n'importe comment. Et pourquoi si vite ? Parce que tu sais bien ce que deviennent les choses remises. Un an, puis les travaux de la cuisine, puis le petit dernier, puis le dos. Certains disaient que l'on peut retarder son pèlerinage obligatoire. Même ceux-là, ici, ne laissent pas traîner. Prends ton billet pendant que cela te brûle encore.",
+    aqwal: [
+      { auteur: "Ibn al-Ḥājib (par at-Tawḍīḥ)", avis: "On doit terminer celui que l'on a annulé, et le refaire aussitôt, l'année suivante, volontaire ou obligatoire.", statut: "non_precise" },
+      { auteur: "Khalīl et Ibn ʿAbd as-Salām (sens apparent, par al-Ḥaṭṭāb)", avis: "Celui qui a annulé un pèlerinage volontaire fait avant l'obligatoire refait d'abord celui-ci.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَوَجَبَ فَوْرِيَّةُ الْقَضَاءِ لِلْمُفْسَدِ مِنْ حَجٍّ أَوْ عُمْرَةٍ وَلَوْ عَلَى الْقَوْلِ بِالتَّرَاخِي وَإِنْ كَانَ الْمُفْسَدُ تَطَوُّعًا », le refaire aussitôt est obligatoire, même volontaire, et même pour ceux qui permettent de retarder le pèlerinage (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Refaire un pèlerinage obligatoire annulé : cela tient lieu de l'obligatoire (Sālim, approuvé par des maîtres d'al-ʿAdawī) ; ou il faut encore le pèlerinage obligatoire ensuite (al-Oujhoūrī) (par al-Dasūqī)."
+    ],
+    exemple: "Il y a une boîte à biscuits au-dessus du placard. Romane l'a posée là le soir du retour, elle a écrit « l'an prochain » dessus, au feutre. Elle y met un billet chaque vendredi. En février, la machine à laver a rendu l'âme, avec un bruit d'avion. Son frère Abdel a regardé la boîte. « On pourrait… » « Non. » « Juste cent euros. C'était un voyage en plus, Romane, tu n'étais pas obligée d'y aller. » Elle est descendue de la chaise, la boîte serrée contre elle. « Je n'étais pas obligée de commencer », a-t-elle dit. Ils ont lavé leur linge à la main pendant trois semaines, dans la baignoire, en chantant faux. En juin, elle a ouvert la boîte. Il manquait vingt euros. Abdel les a sortis de sa poche, l'air de rien.",
+    erreurs_frequentes: [
+      "Croire qu'un pèlerinage volontaire annulé ne se refait pas.",
+      "Remettre à « quand j'aurai le temps »."
+    ],
+    termes: [
+      { ar: "إِفْسَادُ الْحَجِّ", translit: "ifsâdou l-hajj", def: "Rendre son pèlerinage invalide, par exemple par un rapport conjugal : on le termine quand même, puis on le refait." },
+      { ar: "فَوْر", translit: "fawr", def: "Immédiateté : faire une chose aussitôt, sans délai." }
+    ],
+    quiz: [
+      { q: "Un pèlerinage volontaire a été annulé. Faut-il le refaire ?", choix: ["Non, il était volontaire", "Oui, un jour ou l'autre", "Seulement si l'on est riche", "Oui, dès l'année suivante"], bonne: 3, explication: "« وَفَوْرِيَّةُ الْقَضَاءِ وَإِنْ تَطَوُّعًا » (Khalīl)." },
+      { q: "Quand refait-on une ʿoumra annulée ?", choix: ["Dans dix ans", "Au prochain pèlerinage", "Dès que l'on est sorti de celle que l'on a annulée", "On ne la refait pas"], bonne: 2, explication: "« وَأَمَّا الْعُمْرَةُ فَعِنْدَ التَّحَلُّلِ » (at-Tawḍīḥ)." },
+      { q: "Mise en situation : Romane a l'argent et la santé, mais hésite à attendre trois ans. Que lui dis-tu ?", choix: ["« N'attends pas : retarder est une faute »", "« Rien ne presse »", "« Attends d'être à la retraite »", "« Envoie quelqu'un d'autre »"], bonne: 0, explication: "« فَإِنْ أَخَّرَ ذَلِكَ وَلَمْ يَفْعَلْهُ فَوْرًا فَقَدْ أَثِمَ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "168–169" },
+    alertes: [
+      "Texte d'al-Mawwāq (21611/1269) : « وَفِي الْفَاسِدِ… مَا أَبْدَاهُ » (« ce qu'il a montré ») ; lire « مَا أَفْسَدَهُ », « ce qu'il a annulé » (contexte) (n° 2547). Le sens change.",
+      "Ces textes ne parlent pas des quotas de visas, qui peuvent empêcher de partir l'année suivante. Demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 69 (Shamela 21604, page 619) ; témoins : al-Kharashī et al-ʿAdawī (91/714) ; al-Mawwāq (21611/1269–1271) ; ʿUlaysh (21614/854) ; at-Tawḍīḥ (14442/1145)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-18-11",
+    kitab: "haj", bab: "01", fasl: "18", ordre: 11,
+    titre: "Et si l'on annule aussi celui que l'on refait ?",
+    titre_ar: "وَقَضَاءُ الْقَضَاءِ",
+    objectif: "Savoir ce qui arrive si l'on annule aussi le remplacement.",
+    matn: "وَقَضَاءُ الْقَضَاءِ",
+    regle_pratique: "Tu refaisais ton pèlerinage annulé, et tu as annulé celui-là aussi ? Selon l'avis retenu, tu en dois deux : un pour le premier, un pour le second, et une bête avec chacun.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Deux pèlerinages et deux bêtes restent dus."
+    },
+    explication: "Deux fois. On n'ose même pas l'imaginer, et pourtant ils ont prévu la page. Pour le jeûne, celui qui casse un jour de remplacement n'en refait qu'un seul. Pourquoi être plus dur ici ? Parce que le pèlerinage coûte tant de peine, répondent-ils, que l'on finirait par en faire bon marché. Curieux raisonnement, à première vue ! Relis-le : plus une chose est lourde, plus on est tenté de la bâcler, et plus il faut des barrières au bord de la route. D'autres savants, et des grands, trouvaient qu'un seul suffisait bien. Tu peux les entendre soupirer. Mais que cette page ne te fasse pas peur. Elle est écrite pour que tu n'aies jamais besoin d'y revenir.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Kharashī)", avis: "Deux pèlerinages, et deux bêtes. C'est l'avis le plus répandu.", statut: "mashhur" },
+      { auteur: "Ibn al-Mawwāz, Ibn Wahb et ʿAbd al-Malik (par at-Tawḍīḥ)", avis: "Un seul : le remplacement du premier. ʿAbd al-Ḥaqq et al-Lakhmī préfèrent cet avis.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَوَجَبَ قَضَاءُ الْقَضَاءِ إذَا فَسَدَ وَلَوْ تَسَلْسَلَ فَيَأْتِي بِحَجَّتَيْنِ إحْدَاهُمَا قَضَاءٌ عَنْ الْأُولَى وَالثَّانِيَةُ قَضَاءٌ عَنْ الْقَضَاءِ وَعَلَيْهِ هَدْيَانِ », deux pèlerinages et deux bêtes, et ainsi de suite si cela se répète (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour le jeûne de Ramadan, l'avis le plus répandu est au contraire de ne refaire qu'un jour (al-Dasūqī)."
+    ],
+    divergences: [
+      "Un remplacement annulé : deux pèlerinages (Ibn al-Qāsim), ou un seul (Ibn al-Mawwāz, Ibn Wahb, ʿAbd al-Malik). Pour ceux-ci, une ou deux bêtes : deux (Ibn Wahb), une (ʿAbd al-Malik)."
+    ],
+    exemple: "Rémi a apporté son vieux classeur au rendez-vous. Il l'ouvre sur les genoux, il tourne les pages, tout est daté, tout est rangé. « La première fois, là. Et la deuxième, ici. » Il ne cherche pas à se défendre. La femme qui le reçoit, Jeanne, a des lunettes attachées à un cordon. Elle lit lentement, puis elle referme le classeur et garde la main dessus. « Vous en devez deux », dit-elle. Il hoche la tête, il s'y attendait. « Vous connaissez beaucoup de gens dans mon cas ? » « En trente ans ? Vous êtes le premier. » Il rit, malgré lui. Elle aussi. « Je suis dans les livres, alors », dit-il. « Vous y êtes depuis des siècles », répond-elle. « On vous attendait. »",
+    erreurs_frequentes: [
+      "Appliquer au pèlerinage la règle du jeûne.",
+      "Se décourager et n'en refaire aucun."
+    ],
+    termes: [
+      { ar: "إِفْسَادُ الْحَجِّ", translit: "ifsâdou l-hajj", def: "Rendre son pèlerinage invalide, par exemple par un rapport conjugal : on le termine quand même, puis on le refait." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Il annule son pèlerinage, puis annule celui qu'il refaisait. Combien en doit-il, selon l'avis retenu ?", choix: ["Un", "Deux", "Trois", "Aucun"], bonne: 1, explication: "« فَيَأْتِي بِحَجَّتَيْنِ » (al-Dardīr)." },
+      { q: "Et pour un jour de Ramadan, remplacé puis cassé, selon l'avis le plus répandu ?", choix: ["Dix jours", "Deux jours", "Aucun", "Un seul jour"], bonne: 3, explication: "« بِخِلَافِ قَضَاءِ الْقَضَاءِ فِي رَمَضَانَ فَالْمَشْهُورُ أَنَّهُ لَا يَجِبُ » (al-Dasūqī)." },
+      { q: "Mise en situation : Rémi demande pourquoi le pèlerinage est traité plus sévèrement que le jeûne. Que lui réponds-tu ?", choix: ["« Parce qu'il est plus court »", "« Par hasard »", "« Il coûte tant de peine que l'on serait tenté de le négliger »", "« Parce qu'il est volontaire »"], bonne: 2, explication: "« سَدًّا لِلذَّرِيعَةِ لِئَلَّا يَتَهَاوَنَ بِهِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "168–169" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et at-Tawḍīḥ. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 69 (Shamela 21604, page 619) ; témoins : al-Kharashī et al-ʿAdawī (91/714) ; al-Mawwāq (21611/1271) ; ʿUlaysh (21614/854) ; at-Tawḍīḥ (14442/1140–1141)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-18-12",
+    kitab: "haj", bab: "01", fasl: "18", ordre: 12,
+    titre: "Offrir une bête l'année où on le refait",
+    titre_ar: "وَنَحْرُ هَدْيٍ فِي الْقَضَاءِ",
+    objectif: "Savoir quand offrir la bête due pour un pèlerinage annulé.",
+    matn: "وَنَحْرُ هَدْيٍ فِي الْقَضَاءِ",
+    regle_pratique: "La bête que tu dois pour un pèlerinage annulé s'offre l'année où tu le refais, et non l'année où tu l'as annulé.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Offerte plus tôt, elle compte quand même : fiche 14."
+    },
+    explication: "Pourquoi attendre ? Tu as l'argent, tu as le remords, tu voudrais payer tout de suite et respirer. La réponse tient en une image. Il y a eu une cassure, et il faut deux choses pour la réparer : un pèlerinage neuf, et une bête. L'une vient de tes jambes, l'autre de ta bourse. Les savants aiment qu'elles arrivent ensemble, comme les deux bords d'une plaie que l'on rapproche. Un autre savant trouvait plus logique de payer sur-le-champ, à côté de la faute. Cela se défend très bien ! Mais regarde ce que la première façon fait de toi. Elle te garde lié à ce jour qui vient. Tu ne règles pas ton passé, tu prépares ton retour.",
+    aqwal: [
+      { auteur: "Ibn Shās (par at-Tawḍīḥ)", avis: "Il l'égorge l'année du remplacement : c'est l'avis le plus répandu.", statut: "mashhur" },
+      { auteur: "Ibn ʿAbd as-Salām (par at-Tawḍīḥ)", avis: "L'autre avis, l'année même de l'annulation, serait plus logique : la réparation irait avec ce qu'elle répare.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Je n'aime pas qu'il l'égorge avant ; mais s'il le fait puis refait son pèlerinage, cela suffit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَوَجَبَ نَحْرُ هَدْيٍ فِي زَمَنِ الْقَضَاءِ وَلَا يُقَدِّمُهُ زَمَنَ الْفَسَادِ وَإِنْ كَانَ وُجُوبُهُ لِلْفَسَادِ », au moment du remplacement, non au moment de l'annulation, bien que ce soit elle qui la cause (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "S'il meurt avant d'avoir refait son pèlerinage, on offre la bête pour lui (Ibn al-Qāsim, par al-Mawwāq)."
+    ],
+    divergences: [
+      "L'année du remplacement (l'avis le plus répandu), ou l'année de l'annulation (avis rapporté par at-Tawḍīḥ)."
+    ],
+    exemple: "Le chèque est prêt. Bahia l'a rempli sur le capot de la voiture, d'une écriture nerveuse, elle veut en finir ce soir. « Attends l'an prochain », lui dit Faustine, qui l'a accompagnée. « Pourquoi ? Je peux payer maintenant. Je ne veux plus y penser ! » L'éleveur, appuyé à la barrière, fait semblant de regarder ses chèvres. Faustine ne répond pas tout de suite. « Justement, dit-elle. Si tu paies ce soir, tu n'y penseras plus. » Le vent soulève le chèque, Bahia le rattrape. Elle le regarde encore. Puis elle le déchire, en deux, en quatre, et met les morceaux dans sa poche. « L'an prochain, dit-elle à l'éleveur. Je reviendrai le chercher avant de partir. » « Je vous en garderai une belle », répond-il.",
+    erreurs_frequentes: [
+      "Croire qu'une bête offerte suffit, sans refaire le pèlerinage.",
+      "Payer la bête et oublier le retour."
+    ],
+    termes: [
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." },
+      { ar: "إِفْسَادُ الْحَجِّ", translit: "ifsâdou l-hajj", def: "Rendre son pèlerinage invalide, par exemple par un rapport conjugal : on le termine quand même, puis on le refait." }
+    ],
+    quiz: [
+      { q: "Quand offre-t-on cette bête, selon l'avis retenu ?", choix: ["Le jour même", "Avant de partir de chez soi, la première fois", "Dix ans après", "L'année où l'on refait le pèlerinage"], bonne: 3, explication: "« وَنَحْرُ هَدْيٍ فِي الْقَضَاءِ » (Khalīl)." },
+      { q: "Pourquoi réunir la bête et le nouveau pèlerinage ?", choix: ["C'est moins cher", "Ce sont les deux réparations d'une même cassure", "La bête grossit", "L'éleveur le demande"], bonne: 1, explication: "« لِأَجْلِ أَنْ يَجْتَمِعَ لَهُ الْجَابِرُ الْمَالِيُّ وَالْجَابِرُ النُّسُكِيُّ » (al-Dasūqī)." },
+      { q: "Mise en situation : Bahia offre une bête, et pense que son pèlerinage annulé est réglé. Que lui dis-tu ?", choix: ["« Il te reste à le refaire »", "« C'est terminé »", "« Offre une deuxième bête et c'est bon »", "« Jeûne trois jours et c'est bon »"], bonne: 0, explication: "La bête s'ajoute au remplacement, elle ne le remplace pas : « ثُمَّ عَلَيْهِ بَدَلُهَا بِحَجَّةٍ أُخْرَى مِنْ قَابِلٍ وَالْهَدْيُ » (al-Kāfī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "168–169" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Dasūqī. La page indiquée est celle où ces mots prendraient place.",
+      "Texte de ʿUlaysh (21614/854) : « الْجَابِرُ وَالنُّسُكِيُّ وَالْمَالِيُّ », avec un « et » de trop ; lire « الْجَابِرُ النُّسُكِيُّ وَالْمَالِيُّ » (al-Kharashī, 91/714) (n° 2548). Même sens.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 69 (Shamela 21604, page 619) ; témoins : al-Kharashī et al-ʿAdawī (91/714) ; al-Mawwāq (21611/1271) ; ʿUlaysh (21614/854–855) ; at-Tawḍīḥ (14442/1141–1142)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-18-13",
+    kitab: "haj", bab: "01", fasl: "18", ordre: 13,
+    titre: "Une seule bête, même si la faute s'est répétée",
+    titre_ar: "وَاتَّحَدَ وَإِنْ تَكَرَّرَ لِنِسَاءٍ بِخِلَافِ صَيْدٍ وَفِدْيَةٍ",
+    objectif: "Savoir si plusieurs fautes de même sorte se comptent.",
+    matn: "وَاتَّحَدَ وَإِنْ تَكَرَّرَ لِنِسَاءٍ بِخِلَافِ صَيْدٍ وَفِدْيَةٍ",
+    regle_pratique: "Un rapport a annulé ton pèlerinage, et cela s'est reproduit ? Tu ne dois qu'une seule bête pour l'annulation. Mais les interdits tiennent toujours, et chaque gibier tué se paie. Les parfums et les vêtements aussi, sauf dans les cas où une seule compensation suffit.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Une seule bête pour l'annulation. Une réparation pour chaque gibier, et une compensation pour chaque parfum ou vêtement, sauf haj-01-17-14 à -17."
+    },
+    explication: "Un vase tombe, il se brise. On marche ensuite sur les morceaux : est-il plus cassé ? Non. Voilà pourquoi une seule bête suffit, quoi qu'il arrive après. Mais le gibier ? Chaque animal avait sa vie, et l'on ne tue pas deux fois le même. Chacun se paie. Et le parfum, la chemise ? Chaque fois, tu en as profité à nouveau. Ils tiennent donc trois comptes différents, avec trois logiques, et ils ne les mélangent jamais. Surtout, n'en tire pas la mauvaise conclusion. « Puisque c'est cassé, autant en profiter » : on entend cela partout, et pas seulement en pèlerinage. Tu es encore en état de pèlerinage, tu l'as lu. Une seule bête, oui. Mais ce qui était interdit hier l'est encore ce soir.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Une fois ou plusieurs, avec une ou plusieurs épouses : une seule bête, car c'est le premier rapport qui a annulé le pèlerinage.", statut: "non_precise" },
+      { auteur: "Ibn Yoūnous (par al-Mawwāq)", avis: "Le premier a fait entrer l'annulation ; c'est lui qui compte.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَاتَّحَدَ الْهَدْيُ وَإِنْ تَكَرَّرَ وَطْؤُهُ… بِخِلَافِ جَزَاءِ صَيْدٍ فَيَتَعَدَّدُ بِتَعَدُّدِ الصَّيْدِ وَبِخِلَافِ فِدْيَةٍ فَتَتَعَدَّدُ بِتَعَدُّدِ مُوجِبِهَا إلَّا فِي الْمَسَائِلِ الْأَرْبَعَةِ », une seule bête ; mais une réparation par gibier, et une compensation par geste, sauf dans les quatre cas déjà vus (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui croyait, à tort, que les interdits étaient tombés avec l'annulation ne doit qu'une compensation pour ses parfums et ses vêtements : haj-01-17-14."
+    ],
+    divergences: [],
+    exemple: "« De toute façon, c'est fichu. » Corinne a dit cela à voix haute, dans la salle de bains commune, en tendant la main vers le parfum d'une inconnue. Le miroir lui renvoie une femme fatiguée, qu'elle évite de regarder. Son amie Joëlle, à côté, se lave les mains. Elle ne sait rien, elle ne pose pas de question. « Mon fils disait ça, raconte-t-elle au robinet. Il avait raté un contrôle, en octobre. Il a arrêté de travailler. En juin, il avait raté l'année. » Elle ferme l'eau. « C'était juste un contrôle. » Corinne garde le bras tendu encore une seconde. Puis elle repousse le flacon, du bout des doigts, contre le carrelage. « Et ton fils, maintenant ? » « Il est professeur », dit Joëlle. « Il rate encore des trucs. »",
+    erreurs_frequentes: [
+      "Se dire que plus rien ne compte, puisque le pèlerinage est annulé.",
+      "Croire que la bête de l'annulation paie aussi les parfums et les vêtements."
+    ],
+    termes: [
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." },
+      { ar: "إِفْسَادُ الْحَجِّ", translit: "ifsâdou l-hajj", def: "Rendre son pèlerinage invalide, par exemple par un rapport conjugal : on le termine quand même, puis on le refait." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "La faute qui a annulé le pèlerinage se répète. Combien de bêtes pour l'annulation ?", choix: ["Une par fois", "Une seule", "Deux au plus", "Aucune"], bonne: 1, explication: "« وَاتَّحَدَ وَإِنْ تَكَرَّرَ » (Khalīl)." },
+      { q: "Et si un pèlerin tue trois gibiers ?", choix: ["Une réparation en tout", "Rien, le premier suffit", "Une poignée de nourriture", "Une réparation pour chacun"], bonne: 3, explication: "« فَيَتَعَدَّدُ بِتَعَدُّدِ الصَّيْدِ » (al-Dardīr)." },
+      { q: "Mise en situation : Corinne se dit que, son pèlerinage étant annulé, elle peut se parfumer. Que lui réponds-tu ?", choix: ["« Oui, plus rien ne compte »", "« Oui, une seule fois »", "« Non, les interdits tiennent jusqu'à la fin »", "« Oui, si elle paie d'avance »"], bonne: 2, explication: "Le pèlerinage annulé se poursuit « كَالصَّحِيحِ », comme un pèlerinage valable (al-Dardīr) : fiche 08." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "168–169" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 69 (Shamela 21604, page 619) ; témoins : al-Kharashī et al-ʿAdawī (91/714) ; al-Mawwāq (21611/1271) ; ʿUlaysh (21614/855) ; at-Tawḍīḥ (14442/1148–1149)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-412 */
+  /* FIN-UNITE-413 */
 ]);
