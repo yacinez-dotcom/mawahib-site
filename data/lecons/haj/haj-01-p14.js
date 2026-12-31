@@ -1,13 +1,16 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 14 — v1.1
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 14 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
-   Ce fichier : suite de haj-01-p13.js — haj-01-16 (l'huile, les poils, le parfum), à partir de la fiche 9.
+   Ce fichier : suite de haj-01-p13.js — haj-01-16 (l'huile, les poils, le parfum), à partir de la fiche 9, puis haj-01-17 (la compensation).
    v1.0 : unité 407 — haj-01-16-09 à -16 (Mawāhib, t. 3, p. 155–158 ; al-Dardīr / al-Dasūqī, t. 2, p. 60–61)
           (2026-12-31) ; n° 2512 à 2518 ; témoins : al-Kharashī et al-ʿAdawī (91/705–706), al-Mawwāq (21611/1252–1255),
           ʿUlaysh (21614/837–839), at-Tawḍīḥ (14442/1164–1172).
    v1.1 : unité 408 — haj-01-16-17 à -24 (Mawāhib, t. 3, p. 158–162 ; al-Dardīr / al-Dasūqī, t. 2, p. 61–63)
           (2026-12-31) ; n° 2519 à 2524 ; témoins : al-Kharashī et al-ʿAdawī (91/706–707), al-Mawwāq (21611/1255–1260),
-          ʿUlaysh (21614/839–842), at-Tawḍīḥ (14442/1164–1171). */
+          ʿUlaysh (21614/839–842), at-Tawḍīḥ (14442/1164–1171).
+   v1.2 : unité 409 — haj-01-16-25, -26, la synthèse haj-01-16-syn, haj-01-17-01 à -06 (Mawāhib, t. 3, p. 161–163 ;
+          al-Dardīr / al-Dasūqī, t. 2, p. 63–64) (2026-12-31) ; n° 2525 à 2527 ; témoins : al-Kharashī et al-ʿAdawī (91/707–708),
+          al-Mawwāq (21611/1259–1261), ʿUlaysh (21614/843–845), at-Tawḍīḥ (14442/1166–1169). */
 App.data.ajouterFiches([
   /* Unité 407 — haj-01-16-09 à -16 : manteau d'une femme, huile, ongles et poils, mains, parfum */
   {
@@ -777,6 +780,402 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 62–63 (Shamela 21604, pages 612–613) ; témoins : al-Kharashī et al-ʿAdawī (91/707) ; al-Mawwāq (21611/1259–1260) ; ʿUlaysh (21614/841–842) ; at-Tawḍīḥ (14442/1166)."
     ],
     verification: "verifie"
+  },
+  /* Unité 409 — haj-01-16-25, -26 et synthèse ; haj-01-17-01 à -06 : parfumer, couvrir ou raser quelqu'un d'autre */
+  {
+    id: "haj-01-16-25",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 25,
+    titre: "On t'a couvert la tête pendant ton sommeil",
+    titre_ar: "كَتَغْطِيَةِ رَأْسِهِ نَائِمًا",
+    objectif: "Savoir quoi faire si l'on se réveille la tête couverte.",
+    matn: "كَتَغْطِيَةِ رَأْسِهِ نَائِمًا",
+    regle_pratique: "Homme, tu te réveilles avec la couverture sur la tête, que tu l'aies tirée toi-même ou qu'on t'ait couvert ? Retire-la tout de suite : tu ne dois rien. Si tu la gardes, une fois réveillé, tu dois une compensation.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien si l'on se découvre dès le réveil. Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si l'on tarde."
+    },
+    explication: "La nuit, ta main vit sa vie. Elle a froid, elle tire la couverture, elle la remonte jusqu'aux cheveux, et toi, tu rêves. Es-tu coupable ? Al-Moudawwana répond non, même si cela a duré toute la nuit. Le temps du sommeil ne t'est pas compté. Ce qui compte, c'est la seconde où tu ouvres les yeux dans le noir, sous la laine, bien au chaud. Cette seconde-là, elle est à toi. Et tout le monde la connaît : on est si bien, encore un peu, juste un peu. C'est là, sous une couverture, que se joue ton obéissance. Personne ne te voit. Allez, sors la tête. L'air est froid, et tu es libre.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Ce que le pèlerin a tiré de sa couverture sur son visage en dormant, puis retiré à son réveil, ne lui coûte rien, même si cela a duré. Si un autre lui a couvert la tête, c'est cet autre qui donne la compensation.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "S'il se réveille et ne lave pas aussitôt le parfum mis par un autre, il doit une compensation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « كَتَغْطِيَةِ رَأْسِهِ… بِفِعْلِهِ أَوْ فِعْلِ غَيْرِهِ نَائِمًا فَإِنْ تَرَاخَى فِي نَزْعِهِ بَعْدَ يَقَظَتِهِ افْتَدَى وَإِنْ نَزَعَهُ فَوْرًا فَلَا فِدْيَةَ », couvert par lui-même ou par un autre en dormant : une compensation s'il tarde après son réveil, rien s'il se découvre aussitôt (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui t'a couvert la tête doit, lui, la compensation, si tu te découvres vite (al-Moudawwana, par al-Mawwāq)."
+    ],
+    divergences: [],
+    exemple: "Quatre heures du matin. Quelque chose de doux recouvre le crâne de Zacharie, et il n'a pas très envie de savoir quoi. Il fait si chaud là-dessous. Puis un mot traverse le brouillard : pèlerinage. Il ouvre les yeux. Noir. Laine. « Ah non », dit-il tout haut, et il rejette la couverture jusqu'aux genoux. Le froid lui mord les oreilles. Dans le lit d'à côté, Yvon se redresse, en panique. « Quoi ? Quoi ? » « J'avais la tête couverte. » « Depuis quand ? » « Aucune idée. Je dormais. » « Alors ça va », bâille Yvon, et il retombe. Zacharie garde les yeux ouverts un moment. Il a froid, il est content, il ne saurait pas dire pourquoi.",
+    erreurs_frequentes: [
+      "Se croire coupable de ce que l'on a fait en dormant.",
+      "Se rendormir la tête couverte après s'être réveillé."
+    ],
+    termes: [
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Un homme se réveille la tête couverte et se découvre aussitôt. Que doit-il ?", choix: ["Rien", "Une compensation", "Une bête", "Une poignée de nourriture"], bonne: 0, explication: "« وَإِنْ نَزَعَهُ فَوْرًا فَلَا فِدْيَةَ » (al-Dardīr)." },
+      { q: "Et s'il reste une heure sous la couverture, bien réveillé ?", choix: ["Rien, c'est la nuit", "Une compensation", "Il recommence tout", "Une prière en plus"], bonne: 1, explication: "« فَإِنْ تَرَاخَى فِي نَزْعِهِ بَعْدَ يَقَظَتِهِ افْتَدَى » (al-Dardīr)." },
+      { q: "Mise en situation : Zacharie a dormi toute la nuit la tête sous la couverture, sans le savoir. Que lui dis-tu ?", choix: ["« Une compensation par heure »", "« Dors assis »", "« Une bête »", "« Tu ne dois rien, tu l'as retirée en te réveillant »"], bonne: 3, explication: "« فَلَا شَيْءَ عَلَيْهِ وَإِنْ طَالَ » (al-Moudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "161–162" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 63 (Shamela 21604, page 613) ; témoins : al-Kharashī et al-ʿAdawī (91/707) ; al-Mawwāq (21611/1260) ; ʿUlaysh (21614/843) ; at-Tawḍīḥ (14442/1168)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-26",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 26,
+    titre: "Ne pas parfumer la Kaʿba pendant les jours du pèlerinage",
+    titre_ar: "وَلَا تُخَلَّقُ أَيَّامَ الْحَجِّ وَيُقَامُ الْعَطَّارُونَ فِيهَا مِنْ الْمَسْعَى",
+    objectif: "Savoir pourquoi on ne parfume pas la Kaʿba en pleine saison.",
+    matn: "وَلَا تُخَلَّقُ أَيَّامَ الْحَجِّ وَيُقَامُ الْعَطَّارُونَ فِيهَا مِنْ الْمَسْعَى",
+    regle_pratique: "Pendant les jours du pèlerinage, il vaut mieux ne pas parfumer la Kaʿba, et éloigner les vendeurs de parfum du chemin entre Ṣafā et Marwa. C'est l'affaire des responsables du lieu, pas la tienne.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Rien n'est dû. Le pèlerin touché par ce parfum suit les fiches 23 et 24."
+    },
+    explication: "Parfumer la maison de Dieu, qui serait contre ? Mālik. Enfin, pas toujours, pas toute l'année. Pendant ces quelques jours où des milliers de gens se pressent contre elle, les mains tendues, et où le parfum leur est interdit. Un geste magnifique, au mauvais moment, devient un piège. C'est une pensée d'organisateur, et elle me touche : avant de faire une belle chose, il s'est demandé sur qui elle retomberait. Il pense aux parfumeurs, aussi, et leur demande de s'installer un peu plus loin. On aime parfois tellement un lieu qu'on oublie ceux qui y viennent. Lui, il les avait comptés.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "Je ne trouve pas bon que l'on parfume la Kaʿba les jours du pèlerinage ; et l'on fait lever les parfumeurs entre Ṣafā et Marwa.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَلَا تُخَلَّقُ الْكَعْبَةُ أَيَّامَ الْحَجِّ أَيْ يُكْرَهُ فِيمَا يَظْهَرُ », déconseillé, semble-t-il, et l'on éloigne les parfumeurs, « نَدْبًا », par recommandation (al-Dardīr) ; à cause de la foule, qui le toucherait (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ces jours sont les dix premiers du mois du pèlerinage (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Elvire travaille à l'accueil d'une grande mosquée, à des milliers de kilomètres de La Mecque. Ce soir, on attend un car de pèlerins qui partent directement pour l'aéroport, déjà en tissus blancs. Moussa, plein d'enthousiasme, a sorti le brûle-parfum, le grand, celui des fêtes. « Pour les honorer ! » Elvire pose la main sur le couvercle. « Justement. Eux n'ont plus le droit. » Il reste un instant, l'allumette à la main. « On les accueille comment, alors ? » Elle réfléchit. Quand le car arrive, il y a des dattes, de l'eau fraîche, toutes les fenêtres ouvertes. Un vieux pèlerin entre, il inspire, il sourit. « Ça sent la pluie », dit-il.",
+    erreurs_frequentes: [
+      "Croire qu'il est toujours déconseillé de parfumer la Kaʿba.",
+      "Reprocher cela à un pèlerin, qui n'y peut rien."
+    ],
+    termes: [
+      { ar: "خَلُوق", translit: "khaloûq", def: "Parfum composé, à base de safran, de couleur rouge et jaune ; on en mettait sur la Kaʿba." },
+      { ar: "عَطَّار", translit: "ʿattâr", def: "Parfumeur, vendeur de parfums." }
+    ],
+    quiz: [
+      { q: "Pourquoi éviter de parfumer la Kaʿba ces jours-là ?", choix: ["Le parfum abîme la pierre", "La foule des pèlerins le toucherait", "Il coûte trop cher", "Il fait trop chaud"], bonne: 1, explication: "« لِكَثْرَةِ ازْدِحَامِ الطَّائِفِينَ » (al-Dasūqī)." },
+      { q: "Que fait-on des vendeurs de parfum ?", choix: ["On les éloigne du chemin entre Ṣafā et Marwa", "On leur donne une amende", "On les laisse près de la Kaʿba", "On achète tout leur parfum"], bonne: 0, explication: "« وَيُقَامُ الْعَطَّارُونَ فِيهَا مِنَ الْمَسْعَى » (Khalīl)." },
+      { q: "Mise en situation : Moussa veut accueillir des pèlerins, déjà en tissus blancs, avec un nuage d'encens. Que lui conseilles-tu ?", choix: ["D'en mettre deux fois plus", "De les asperger un par un", "De leur offrir autre chose, sans parfum", "De fermer les fenêtres"], bonne: 2, explication: "C'est la même attention que celle de Mālik : ne pas exposer au parfum ceux à qui il est interdit." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "161–162" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr, al-Dasūqī et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "ʿUlaysh imprime « وَلَا تُخْلَقُ » (« n'est pas créée ») ; nous gardons « وَلَا تُخَلَّقُ », « n'est pas parfumée » (n° 2465). Le sens change.",
+      "Ces textes ne disent pas ce qui se fait aujourd'hui sur place. L'accueil de pèlerins loin de La Mecque, dans l'exemple, est un rapprochement de la fiche.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 63 (Shamela 21604, page 613) ; témoins : al-Kharashī (91/707) ; al-Mawwāq (21611/1259–1260) ; ʿUlaysh (21614/843) ; at-Tawḍīḥ (14442/1166)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-syn",
+    type: "synthese",
+    kitab: "haj", bab: "01", fasl: "16",
+    titre: "Ce qui est déconseillé, les cheveux et les ongles, le parfum",
+    quiz: [
+      { q: "« Déconseillé », pour un pèlerin, cela veut dire en général :", choix: ["Interdit, avec une compensation", "Mieux vaut l'éviter, mais on ne doit rien", "Obligatoire", "Réservé aux femmes"], bonne: 1, explication: "« وَلَا فِدْيَةَ » (al-Dardīr), à propos de l'argent attaché au bras. Fiches 01 à 08." },
+      { q: "Qu'est-ce qui est interdit, et pas seulement déconseillé ?", choix: ["Se parfumer", "Se regarder dans un miroir", "Sentir une rose", "Rester chez un parfumeur"], bonne: 0, explication: "« وَتَطَيُّبٌ بِكَوَرْسٍ » (Khalīl). Fiches 04, 05, 08 et 16." },
+      { q: "Une huile sans parfum. Où peut-on la mettre sans rien devoir ?", choix: ["Dans les cheveux", "Dans la barbe", "Sur les bras, pour la beauté", "Sur les crevasses des talons"], bonne: 3, explication: "« وَأَمَّا هُمَا فَلَا فِدْيَةَ اتِّفَاقًا » (al-Dardīr) : la paume et la plante, pour un besoin. Fiches 10, 14 et 15." },
+      { q: "Mise en situation : quelques cheveux tombent dans le lavabo pendant tes ablutions. Que fais-tu ?", choix: ["Tu donnes une compensation", "Tu recommences sans te mouiller la tête", "Tu ne fais rien de plus, tu vas prier", "Tu les comptes"], bonne: 2, explication: "« وَهَذَا خَفِيفٌ وَلَا بُدَّ لِلنَّاسِ مِنْهُ » (Mālik, par al-Ḥaṭṭāb). Fiche 13." },
+      { q: "Le safran dans un plat :", choix: ["Cuit et fondu, il est permis ; cru, il coûte une compensation", "Il est toujours interdit", "Il est toujours permis", "Il est permis le soir"], bonne: 0, explication: "« وَلَوْ فِي طَعَامٍ » et « وَمَطْبُوخًا » (Khalīl). Fiches 19 et 21." },
+      { q: "Avec quel savon le pèlerin se lave-t-il les mains ?", choix: ["Aucun", "Un savon sans parfum", "Un savon à la rose", "Un savon au musc"], bonne: 1, explication: "« إنْ لَمْ يَكُنْ الْمُزِيلُ مُطَيَّبًا » (al-Dardīr). Fiche 12." },
+      { q: "Mise en situation : un inconnu t'asperge de parfum dans la foule. Que fais-tu ?", choix: ["Tu attends que l'odeur parte", "Tu refais ton pèlerinage", "Tu le gardes, ce n'est pas ta faute", "Tu l'enlèves tout de suite"], bonne: 3, explication: "« فَيَجِبُ نَزْعُ يَسِيرِهِ وَكَثِيرِهِ فَوْرًا » (al-Dardīr). Fiches 23 et 24." },
+      { q: "Un ongle ou un poil, enlevé exprès, sans raison :", choix: ["Permis s'il est petit", "Permis la nuit", "Interdit", "Recommandé"], bonne: 2, explication: "« وَإِبَانَةُ ظُفُرٍ أَوْ شَعْرٍ » (Khalīl). Fiche 11." }
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-01",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 1,
+    titre: "Celui qui jette du parfum sur un pèlerin endormi",
+    titre_ar: "وَافْتَدَى الْمُلْقِي الْحِلُّ إنْ لَمْ تَلْزَمْهُ بِلَا صَوْمٍ",
+    objectif: "Savoir ce que doit celui qui parfume ou couvre un pèlerin endormi.",
+    matn: "وَافْتَدَى الْمُلْقِي الْحِلُّ إنْ لَمْ تَلْزَمْهُ بِلَا صَوْمٍ",
+    regle_pratique: "Tu n'es pas en état de pèlerinage, et tu mets du parfum sur un pèlerin qui dort, ou un tissu sur la tête d'un homme pèlerin ? Si, à son réveil, il l'enlève aussitôt, c'est toi qui paies : un mouton, ou six pauvres à nourrir. Tu ne peux pas jeûner à la place.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La dette reste sur celui qui l'a fait. Si le pèlerin a tardé à l'enlever, c'est le pèlerin qui paie, et l'autre ne doit rien."
+    },
+    explication: "Il a froid, le pauvre, se dit-on, et l'on pose un châle sur sa tête. Quelle douceur ! Et quelle facture. La règle ne te gronde pas, elle ne parle pas de ton intention, elle constate : quelqu'un a touché à l'état d'un autre, et cet autre dormait. Il faut réparer, donc c'est à toi. Mais pourquoi pas le jeûne ? Parce que l'on peut acheter un mouton pour quelqu'un, on peut nourrir des pauvres en son nom ; on ne peut pas avoir faim à sa place. Cette phrase est vieille, et elle vaut pour bien des choses. Alors, la prochaine fois qu'un pèlerin grelotte près de toi, couvre-lui les pieds.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "S'il dort et qu'un homme lui couvre la tête ou le parfume, puis qu'on le lui enlève, il ne doit rien : la compensation est pour celui qui l'a fait.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "Celui qui l'a fait ne peut pas jeûner ; il offre une bête ou nourrit des pauvres.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par at-Tawḍīḥ)", avis: "Pour le parfum enlevé dès le réveil, il voit le même désaccord que pour celui qui se parfume et l'enlève vite. Khalīl répond que le dormeur est plus excusable.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَافْتَدَى الْمُلْقِي… الْحِلُّ إنْ لَمْ تَلْزَمْهُ… بِإِطْعَامِ سِتَّةِ مَسَاكِينَ أَوْ نُسُكٍ بِلَا صَوْمٍ », celui qui l'a jeté, s'il n'est pas pèlerin, nourrit six pauvres ou offre une bête, sans jeûner, quand le pèlerin ne doit rien (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Chaque pauvre reçoit deux moudds, c'est-à-dire deux fois ce que contiennent deux mains réunies (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Il dort la bouche ouverte, dans la salle d'embarquement, ses deux tissus blancs un peu de travers. Suzanne ne le connaît pas. Mais la climatisation souffle droit sur son crâne chauve, et elle a cinq petits-fils, alors c'est plus fort qu'elle : elle retire son écharpe et la lui pose sur la tête, tout doucement. « Madame ! » chuchote une hôtesse. « Il est en pèlerinage ! » L'homme sursaute, il porte la main à son front, il arrache l'écharpe. Tous trois se regardent. On explique à Suzanne. Elle devient toute rouge. « Alors je paie », dit-elle. « Six repas. » L'homme veut protester, elle lève un doigt. « C'est moi qui l'ai mise. » Il lui rend l'écharpe, pliée en quatre. « Merci quand même », dit-il.",
+    erreurs_frequentes: [
+      "Croire que la bonne intention efface la dette.",
+      "Vouloir jeûner trois jours à la place du pèlerin."
+    ],
+    termes: [
+      { ar: "طِيب", translit: "tîb", def: "Parfum." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." },
+      { ar: "مُدّ", translit: "moudd", def: "Mesure de volume : ce que contiennent deux mains réunies, de taille moyenne, ni fermées ni étalées." }
+    ],
+    quiz: [
+      { q: "Une passante couvre la tête d'un pèlerin endormi, qui se découvre dès son réveil. Qui paie ?", choix: ["Le pèlerin", "Les deux", "Personne", "La passante"], bonne: 3, explication: "« وَالْفِدْيَةُ عَلَى مَنْ فَعَلَ ذَلِكَ بِهِ » (al-Moudawwana, par al-Mawwāq)." },
+      { q: "Que ne peut-elle pas faire pour payer ?", choix: ["Offrir un mouton", "Nourrir six pauvres", "Jeûner trois jours", "Donner de la nourriture en son nom à lui"], bonne: 2, explication: "« بِلَا صَوْمٍ لِأَنَّهُ عِبَادَةٌ بَدَنِيَّةٌ لَا تَكُونُ عَنْ الْغَيْرِ » (al-Dardīr)." },
+      { q: "Mise en situation : le pèlerin se réveille, sent l'écharpe de Suzanne sur sa tête, et la garde une heure. Qui paie ?", choix: ["Suzanne", "Le pèlerin", "L'hôtesse", "Personne"], bonne: 1, explication: "« وَأَمَّا إنْ تَرَاخَى فَالْفِدْيَةُ لَازِمَةٌ لَهُ وَلَا شَيْءَ عَلَى الْمُلْقِي » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "162" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 63 (Shamela 21604, page 613) ; témoins : al-Kharashī (91/707) ; al-Mawwāq (21611/1260) ; ʿUlaysh (21614/843) ; at-Tawḍīḥ (14442/1168)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-02",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 2,
+    titre: "S'il n'a pas de quoi, le pèlerin paie à sa place",
+    titre_ar: "وَإِنْ لَمْ يَجِدْ فَلْيَفْتَدِ الْمُحْرِمُ",
+    objectif: "Savoir ce qui se passe quand celui qui doit payer n'a rien.",
+    matn: "وَإِنْ لَمْ يَجِدْ فَلْيَفْتَدِ الْمُحْرِمُ",
+    regle_pratique: "Celui qui t'a parfumé ou couvert la tête pendant ton sommeil n'a pas de quoi payer ? Le plus prudent est de donner la compensation toi-même, comme tu veux : un mouton, six pauvres à nourrir, ou trois jours de jeûne. Certains disent que tu ne dois rien.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Désaccord : la compensation est obligatoire pour les uns, et rien n'est dû pour les autres."
+    },
+    explication: "Voilà qui fait grincer des dents. On dort, on ne demande rien à personne, un inconnu vous arrose, il est sans le sou, et c'est à vous de payer ? Deux grands savants ont dit non : tu n'as rien fait, tu n'as rien gardé, laisse tomber. Al-Dasūqī trouve qu'ils parlent bien. L'autre réponse a pourtant sa logique, moins tendre : le parfum était sur ta peau, la réparation concerne ton pèlerinage. Et comme il s'agit de toi cette fois, le jeûne redevient possible. Alors, que choisir ? Trois jours de jeûne ne coûtent pas un centime. Tu auras le cœur tranquille, et tu n'auras pas couru après un homme pauvre.",
+    aqwal: [
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "Si celui qui l'a fait n'a rien, que le pèlerin donne la compensation pour lui-même.", statut: "non_precise" },
+      { auteur: "al-Kharashī", avis: "C'est obligatoire, et c'est l'avis le plus fort ; d'autres disent que c'est recommandé.", statut: "rajih" },
+      { auteur: "Ibn Yoūnous et ʿAbd al-Ḥaqq (par al-Dasūqī)", avis: "Le pèlerin qui l'a enlevé aussitôt ne doit rien.", statut: "non_precise" }
+    ],
+    muatamad: "Non départagé : « وَإِنْ لَمْ يَجِدْ… فَلْيَفْتَدِ الْمُحْرِمُ بِأَنْوَاعِ الْفِدْيَةِ الثَّلَاثَةِ », que le pèlerin choisisse l'une des trois compensations (al-Dardīr) ; mais al-Dasūqī trouve bien fondé l'avis qui ne lui demande rien, « لِأَنَّهُ لَمْ يَحْصُلْ مِنْهُ تَعَدٍّ », car il n'a commis aucune faute.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui a payé peut se faire rembourser plus tard, si l'autre retrouve de l'argent : fiche 03."
+    ],
+    divergences: [
+      "Le pèlerin paie (Ibn al-Mawwāz, Khalīl, al-Kharashī) ; il ne doit rien (Ibn Yoūnous, ʿAbd al-Ḥaqq)."
+    ],
+    exemple: "« C'était pour une blague. » Le jeune homme a dix-neuf ans, des baskets trouées et un flacon vide à la main. Thibaud, lui, sent la vanille et le musc de la tête aux pieds, et il vient de passer vingt minutes sous le robinet. « Tu me dois un mouton », dit-il. Le garçon retourne ses poches. Il en tombe un ticket de bus et un chewing-gum. Ils contemplent tous les deux le chewing-gum. Khadija se retient de rire. « Bon », dit Thibaud. « Trois jours. Je jeûnerai trois jours. » « Je peux jeûner à votre place ! » s'écrie le garçon. « Justement, non. » Un silence. « Mais tu peux venir couper le fromage, le soir », dit Khadija. Et il vient.",
+    erreurs_frequentes: [
+      "Laisser l'affaire en suspens en attendant que l'autre s'enrichisse.",
+      "Accepter que l'autre jeûne à sa place."
+    ],
+    termes: [
+      { ar: "مُعْسِر", translit: "mouʿsir", def: "Débiteur qui n'a pas de quoi payer sa dette." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Celui qui a jeté le parfum n'a rien. Que dit al-Dardīr ?", choix: ["On oublie tout", "On attend dix ans", "Le pèlerin donne la compensation", "Un tiers paie"], bonne: 2, explication: "« فَلْيَفْتَدِ الْمُحْرِمُ » (Khalīl)." },
+      { q: "Le pèlerin, lui, peut-il choisir le jeûne ?", choix: ["Oui", "Non", "Seulement s'il est riche", "Seulement un jour"], bonne: 0, explication: "« بِأَنْوَاعِ الْفِدْيَةِ الثَّلَاثَةِ » (al-Dardīr) : les trois, jeûne compris." },
+      { q: "Mise en situation : Thibaud s'est lavé dès son réveil, et le farceur n'a pas un sou. Que lui conseilles-tu ?", choix: ["De se venger", "De refaire son pèlerinage", "De donner deux compensations", "De donner la compensation, par prudence"], bonne: 3, explication: "Les uns la disent obligatoire (« وَالْأَوَّلُ هُوَ الرَّاجِحُ », al-Kharashī), d'autres non : la donner met à l'abri." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "162" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Dasūqī. La page indiquée est celle où ces mots prendraient place.",
+      "Règle et statut suivent la prudence, car les textes ne départagent pas les deux avis. Al-Bannānī demande d'où al-Kharashī tient que l'obligation est l'avis le plus fort (par al-Dasūqī).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 63 (Shamela 21604, page 613) ; témoins : al-Kharashī (91/707) ; al-Mawwāq (21611/1260) ; ʿUlaysh (21614/843) ; at-Tawḍīḥ (14442/1169)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-03",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 3,
+    titre: "On lui a rasé la tête : il paie, puis se fait rembourser",
+    titre_ar: "كَأَنْ حَلَقَ رَأْسَهُ وَرَجَعَ بِالْأَقَلِّ إنْ لَمْ يَفْتَدِ بِصَوْمٍ",
+    objectif: "Savoir comment se faire rembourser une compensation payée pour un autre.",
+    matn: "كَأَنْ حَلَقَ رَأْسَهُ وَرَجَعَ بِالْأَقَلِّ إنْ لَمْ يَفْتَدِ بِصَوْمٍ",
+    regle_pratique: "On t'a rasé pendant ton sommeil, et tu as payé la compensation à la place de celui qui l'a fait ? Tu peux lui réclamer la moins chère des deux, le mouton ou la nourriture. Mais si tu as jeûné, tu ne lui réclames rien.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien : se faire rembourser est un droit, pas un devoir."
+    },
+    explication: "Al-Ḥaṭṭāb s'attarde d'abord sur un soupçon : Khalīl ne se répète-t-il pas ? Raser un pèlerin, il en reparle deux lignes plus loin ! Non, dit-il : ici, on apprend comment payer ; là-bas, qui doit payer. Passons à la note, justement. Tu as offert un mouton superbe, et tu présentes la facture. On te rendra le prix du moins cher. Pourquoi ? Parce que tu avais le choix, et que ta générosité, c'est toi qui te l'offres, pas lui. Et tes trois jours de faim ? Combien valent-ils ? Rien, dit la règle. Je préfère comprendre : ils n'ont pas de prix. Certaines choses que l'on fait pour réparer ne se remboursent pas.",
+    aqwal: [
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "Quand l'autre retrouve de l'argent, il lui réclame le moins cher, de la nourriture ou de la bête, s'il a payé ainsi. S'il a jeûné, il ne réclame rien.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَرَجَعَ عَلَى الْفَاعِلِ بِالْأَقَلِّ مِنْ قِيمَةِ النُّسُكِ وَكَيْلِ الطَّعَامِ… إنْ لَمْ يَفْتَدِ الْمُحْرِمُ بِصَوْمٍ وَإِلَّا فَلَا رُجُوعَ », il réclame le moins élevé, du prix de la bête ou de la nourriture ; rien s'il a jeûné (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb défend Khalīl : ces mots disent comment paie celui qui a rasé, et la fiche 05 dit lequel des deux doit payer ; ce n'est pas une répétition.",
+    tanbihat: [
+      "La nourriture achetée se rembourse à son prix ; tirée de ses propres réserves, en même quantité (ʿUlaysh)."
+    ],
+    divergences: [],
+    exemple: "La tondeuse, c'était un pari entre cousins. Adrien s'est endormi avec des boucles, il s'est réveillé avec un court de tennis au milieu du crâne. On a beaucoup crié. Farid, le coupable, était fauché. Alors Adrien a payé, le plus beau mouton du troupeau, par orgueil. Six mois plus tard, Farid sonne à la porte. Il a trouvé du travail, il tient une enveloppe. Adrien l'ouvre, il compte. « Ce n'est pas le prix du mouton. » « C'est le prix de six repas. Je me suis renseigné. » Adrien le regarde longuement, puis il passe la main dans ses boucles, qui ont repoussé. « Tu t'es renseigné », répète-t-il. Il range l'enveloppe. « Entre, il reste du gâteau. Et pose tes mains sur la table. »",
+    erreurs_frequentes: [
+      "Réclamer le prix du plus beau mouton.",
+      "Réclamer de l'argent pour des jours de jeûne."
+    ],
+    termes: [
+      { ar: "شَعْر", translit: "chaʿr", def: "Poil, crin, cheveu : le mot le plus général, pour l'humain comme pour les animaux." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Combien peut-on réclamer à celui qui a rasé ?", choix: ["Le moins cher, du mouton ou de la nourriture", "Le plus cher", "Le double", "La moitié"], bonne: 0, explication: "« وَرَجَعَ بِالْأَقَلِّ » (Khalīl)." },
+      { q: "Le pèlerin avait choisi de jeûner. Que réclame-t-il ?", choix: ["Le prix de trois repas", "Rien", "Le prix d'un mouton", "Trois jours de travail"], bonne: 1, explication: "« إنْ لَمْ يَفْتَدِ بِصَوْمٍ » (Khalīl)." },
+      { q: "Mise en situation : Adrien a offert un mouton très cher, alors que nourrir six pauvres coûtait moins. Que lui doit Farid ?", choix: ["Le prix du mouton", "Rien", "Le prix de la nourriture", "Un mouton neuf"], bonne: 2, explication: "« بِالْأَقَلِّ مِنْ قِيمَةِ النُّسُكِ وَكَيْلِ الطَّعَامِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "162" },
+    alertes: [
+      "Mawāhib écrit « بِالصَّوْمِ » pour « بِصَوْمٍ ». Même sens (n° 2466).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 63 (Shamela 21604, page 613) ; témoins : al-Kharashī (91/707) ; al-Mawwāq (21611/1260) ; ʿUlaysh (21614/843–844) ; at-Tawḍīḥ (14442/1169)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-04",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 4,
+    titre: "Un pèlerin parfume un pèlerin : deux compensations",
+    titre_ar: "وَعَلَى الْمُحْرِمِ الْمُلْقِي فِدْيَتَانِ عَلَى الْأَرْجَحِ",
+    objectif: "Savoir ce que doit un pèlerin qui en parfume un autre.",
+    matn: "وَعَلَى الْمُحْرِمِ الْمُلْقِي فِدْيَتَانِ عَلَى الْأَرْجَحِ",
+    regle_pratique: "Tu es toi-même en état de pèlerinage, et tu mets du parfum, avec ta main, sur un pèlerin endormi, qui l'enlève dès son réveil ? Tu dois deux compensations : une parce que tu as touché le parfum, une parce que tu l'en as couvert.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Deux compensations si l'on a touché le parfum ; une seule si on l'a jeté sans le toucher. Si l'autre a tardé à l'enlever, il paie pour lui-même."
+    },
+    explication: "Compte avec moi. Ta main a touché le parfum : un. Ta main l'a posé sur un autre : deux. Un geste, deux affaires. Un savant a pourtant protesté : quand on se parfume soi-même, on touche aussi, et l'on ne paie qu'une fois ! C'est vrai. Mais là, il n'y avait que toi. Ici, vous êtes deux. Ensuite viennent les cas, et al-Dardīr les aligne comme des dominos : il a touché ou non, l'autre a vite réagi ou non. Quatre cas. Ne les apprends pas par cœur. Il suffit de poser deux questions. Qui a touché le parfum ? Qui l'a gardé sur lui ? Chacun paie pour ce qu'il a fait, et le dormeur, pour ce qu'il a fait réveillé.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par at-Tawḍīḥ)", avis: "Deux compensations : l'une pour l'avoir touché, l'autre pour avoir parfumé le dormeur.", statut: "non_precise" },
+      { auteur: "Ibn al-Qābisī (par al-Mawwāq)", avis: "Deux compensations. Ibn Yoūnous trouve cela plus juste ; pour Sanad, c'est plus clair ; pour Ibn ʿAbd as-Salām, c'est l'avis correct (par al-Ḥaṭṭāb).", statut: "non_precise" },
+      { auteur: "Ibn Abī Zayd (par at-Tawḍīḥ)", avis: "Une seule, comme s'il s'était parfumé lui-même.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فِدْيَتَانِ عَلَى الْأَرْجَحِ فِدْيَةٌ لِمَسِّهِ وَأُخْرَى لِتَطْيِيبِهِ النَّائِمَ », deux, une pour le toucher et une pour avoir parfumé le dormeur (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb précise : deux compensations s'il a touché le parfum de sa main ; sinon, une seule.",
+    tanbihat: [
+      "Un pèlerin qui parfume quelqu'un qui n'est pas pèlerin doit une compensation s'il a touché le parfum, rien sinon (al-ʿAdawī)."
+    ],
+    divergences: [
+      "Deux compensations (Ibn al-Qābisī, Ibn Yoūnous, Sanad, Khalīl) ; une seule (Ibn Abī Zayd)."
+    ],
+    exemple: "Toinon voulait lui faire une surprise. Sa meilleure amie dort depuis deux heures, le visage gris de fatigue, et elle adore le musc. Le petit flacon est dans la valise. Toinon verse une goutte de musc sur son doigt, elle se penche, elle a la main à deux centimètres de la joue d'Ariane quand elle voit sa propre manche, blanche. Et celle d'Ariane, blanche aussi. Elle reste ainsi, pliée en deux, le doigt en l'air. « Qu'est-ce que tu fais ? » demande Ariane sans ouvrir les yeux. « Rien. Je dois déjà une compensation. Je m'arrête avant la deuxième. » Ariane ouvre un œil, elle voit le doigt, elle comprend. Elle rit si fort que tout le dortoir se réveille.",
+    erreurs_frequentes: [
+      "Croire que deux pèlerins peuvent se parfumer l'un l'autre.",
+      "Oublier que toucher le parfum compte déjà."
+    ],
+    termes: [
+      { ar: "طِيب", translit: "tîb", def: "Parfum." },
+      { ar: "مِسْك", translit: "misk", def: "Musc : parfum ; selon al-Dardīr, un sang coagulé transformé en chose bonne, donc pur." }
+    ],
+    quiz: [
+      { q: "Pourquoi deux compensations ?", choix: ["Une par personne présente", "Une par main", "Une pour le jour, une pour la nuit", "Une pour avoir touché, une pour avoir parfumé"], bonne: 3, explication: "« فِدْيَةٌ لِمَسِّهِ وَأُخْرَى لِتَطْيِيبِهِ النَّائِمَ » (al-Dardīr)." },
+      { q: "Et s'il a versé le parfum sans le toucher ?", choix: ["Toujours deux", "Une seule", "Aucune", "Trois"], bonne: 1, explication: "« أَمَّا إذَا لَمْ يَمَسَّهُ فَلَيْسَ عَلَيْهِ إلَّا فِدْيَةٌ وَاحِدَةٌ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Toinon a mis une goutte de musc sur son doigt, mais n'a pas touché Ariane. Que doit-elle ?", choix: ["Une compensation", "Deux compensations", "Rien", "Une bête obligatoirement"], bonne: 0, explication: "La première seulement, pour l'avoir touché : « وَلَوْ… لَمْ يَعْلَقْ » (Khalīl), haj-01-16-19." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "162" },
+    alertes: [
+      "ʿUlaysh et le Mukhtaṣar seul impriment « الْمُلْتَقِي » (« celui qui rencontre ») ; nous gardons « الْمُلْقِي », « celui qui jette » (n° 2467). Le sens change.",
+      "Texte d'al-Dasūqī (21604/613) : « وَأَحْرَى لِتَطْيِيبِهِ » (« à plus forte raison ») ; lire « وَأُخْرَى », « et une autre », comme al-Dardīr (n° 2525). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 63–64 (Shamela 21604, pages 613–614) ; témoins : al-Kharashī et al-ʿAdawī (91/708) ; al-Mawwāq (21611/1260–1261) ; ʿUlaysh (21614/844) ; at-Tawḍīḥ (14442/1169)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-05",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 5,
+    titre: "Rasé avec sa permission, ou sans",
+    titre_ar: "وَإِنْ حَلَقَ حِلٌّ مُحْرِمًا بِإِذْنٍ فَعَلَى الْمُحْرِمِ وَإِلَّا فَعَلَيْهِ",
+    objectif: "Savoir qui paie quand quelqu'un rase un pèlerin.",
+    matn: "وَإِنْ حَلَقَ حِلٌّ مُحْرِمًا بِإِذْنٍ فَعَلَى الْمُحْرِمِ وَإِلَّا فَعَلَيْهِ",
+    regle_pratique: "Quelqu'un qui n'est pas en état de pèlerinage te rase, te coupe un ongle ou te parfume. Si tu étais d'accord, ou si tu l'as laissé faire sans rien dire, c'est toi qui paies. Si tu dormais, ou si l'on t'a forcé, c'est lui.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne : pour le pèlerin s'il était d'accord ; sinon, pour celui qui l'a fait, sans pouvoir jeûner."
+    },
+    explication: "« Mais je n'ai rien dit ! » Justement. Sanad regarde cet homme assis sur la chaise du coiffeur, bien réveillé, que personne ne tient, et qui voit tomber ses cheveux un par un sans ouvrir la bouche. Tu pouvais te lever. Tu ne l'as pas fait. Alors c'est à toi de payer. Il y a des silences qui sont des oui. Al-Ḥaṭṭāb, ici, a un petit plaisir de chercheur : un auteur présentait cette idée comme la sienne, d'autres l'avaient crue de lui, et lui la retrouve, écrite noir sur blanc, dans un livre plus ancien. Il ne se moque pas. Il donne la page. Et toi, la prochaine fois que tu n'es pas d'accord, dis-le.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Celui qui rase la tête d'un pèlerin endormi, ou la lui couvre, donne la compensation.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "S'il ne dort pas, n'est pas forcé, et se tait jusqu'à ce qu'on lui ait coupé les ongles ou rasé les cheveux, alors qu'il pouvait refuser : c'est lui qui paie.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par al-Mawwāq, d'après Ibn ʿArafa)", avis: "Quand un homme le débarrasse d'une gêne avec sa permission, c'est au pèlerin de payer.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : avec sa permission, « وَلَوْ حُكْمًا بِأَنْ رَضِيَ بِفِعْلِهِ فَعَلَى الْمُحْرِمِ الْفِدْيَةُ », même s'il a seulement laissé faire, le pèlerin paie ; « بِأَنْ كَانَ نَائِمًا أَوْ أُكْرِهَ », endormi ou forcé, c'est l'autre (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Même sans argent, le pèlerin d'accord reste celui qui doit la compensation (ʿUlaysh, al-ʿAdawī)."
+    ],
+    divergences: [
+      "Ashhab n'est pas de cet avis (al-Ḥaṭṭāb le signale, sans donner ici le détail)."
+    ],
+    exemple: "Le coiffeur parle beaucoup. Il parle du match, de sa fille, du prix des tomates, et ses ciseaux parlent avec lui. Loïc attendait un ami, il s'était juste assis dans le fauteuil vide. « Un petit coup derrière ? » Clic. Loïc sent quelque chose tomber dans son cou. Il est en état de pèlerinage. Il le sait. Il n'ose pas l'interrompre, c'est tellement gênant. Clic, clic. « Stop ! » crie Emma depuis la porte. Les ciseaux s'immobilisent. « Mais il n'a rien dit ! » proteste le coiffeur. « C'est bien le problème », dit-elle. Loïc se lève, une mèche sur l'épaule, tout penaud. « C'est pour moi, dit-il au coiffeur. La compensation. Vous, vous ne pouviez pas savoir. »",
+    erreurs_frequentes: [
+      "Se croire dégagé parce qu'on n'a pas dit oui.",
+      "Faire payer celui que l'on a rasé de force."
+    ],
+    termes: [
+      { ar: "شَعْر", translit: "chaʿr", def: "Poil, crin, cheveu : le mot le plus général, pour l'humain comme pour les animaux." },
+      { ar: "ظُفْر", translit: "zoufr", def: "Ongle, griffe : celui de l'humain, du chameau, de l'oie, de la poule, de l'autruche." },
+      { ar: "مُكْرَه", translit: "moukrah", def: "Celui qui agit sous la contrainte ; on discute si sa prière ou sa purification faites sous la menace sont valables." }
+    ],
+    quiz: [
+      { q: "Un coiffeur rase un pèlerin réveillé, qui se tait et laisse faire. Qui paie ?", choix: ["Le coiffeur", "Les deux à moitié", "Le pèlerin", "Personne"], bonne: 2, explication: "« إلَّا أَنَّهُ سَاكِتٌ… وَلَوْ شَاءَ لَامْتَنَعَ فَالْفِدْيَةُ عَلَيْهِ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Et si on l'a forcé ?", choix: ["Le pèlerin quand même", "Le coiffeur ne doit qu'un pardon", "Les témoins", "Celui qui l'a rasé"], bonne: 3, explication: "« بِأَنْ كَانَ نَائِمًا أَوْ أُكْرِهَ » (al-Dardīr)." },
+      { q: "Mise en situation : Loïc sent les ciseaux et n'ose rien dire. Que lui conseilles-tu ?", choix: ["De rester poli et muet", "De dire non tout de suite", "De fermer les yeux", "De faire payer le coiffeur"], bonne: 1, explication: "Se taire quand on peut refuser, c'est accepter : « لَمَّا فَعَلَ الْحَلَالُ بِهِ ذَلِكَ لَمْ يَمْنَعْهُ » (Ibn ʿAbd as-Salām, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "162–163" },
+    alertes: [
+      "Texte d'al-Mawwāq (21611/1261) : « أَوْ غِطَاءٌ الْفِدْيَةُ » (« ou une couverture ») ; lire « أَوْ غَطَّاهُ », « ou l'a couvert » (sens de la phrase citée page 1260) (n° 2526). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 63–64 (Shamela 21604, pages 613–614) ; témoins : al-Kharashī et al-ʿAdawī (91/708) ; al-Mawwāq (21611/1261) ; ʿUlaysh (21614/844)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-17-06",
+    kitab: "haj", bab: "01", fasl: "17", ordre: 6,
+    titre: "Un pèlerin qui rase quelqu'un qui ne l'est pas",
+    titre_ar: "وَإِنْ حَلَقَ مُحْرِمٌ رَأْسَ حِلٍّ أَطْعَمَ وَهَلْ حَفْنَةٌ أَوْ فِدْيَةٌ تَأْوِيلَانِ",
+    objectif: "Savoir si un pèlerin peut raser quelqu'un qui ne l'est pas.",
+    matn: "وَإِنْ حَلَقَ مُحْرِمٌ رَأْسَ حِلٍّ أَطْعَمَ وَهَلْ حَفْنَةٌ أَوْ فِدْيَةٌ تَأْوِيلَانِ",
+    regle_pratique: "Tu es en état de pèlerinage, et tu rases la tête de quelqu'un qui ne l'est pas. Si tu es sûr qu'il n'avait pas de poux, tu ne dois rien. Sinon, tu donnes : une poignée de nourriture pour les uns, une compensation entière pour les autres.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "On doit de la nourriture en cas de doute sur les poux : une poignée ou une compensation entière, selon les avis. Lui couper un ongle : rien."
+    },
+    explication: "Encore les poux ! On croyait en avoir fini. Mais réfléchis : cet homme-là a le droit d'être rasé, lui. Il peut se faire beau du matin au soir. Alors d'où viendrait ta faute ? Du rasoir qui passe, et qui coupe peut-être en deux une petite bête. La preuve, disent-ils, c'est l'ongle. Coupe-lui un ongle, tu ne dois rien, car personne n'habite sous un ongle. Mālik avait dit : une compensation. Son élève : un peu de nourriture. Et depuis, les savants se demandent si l'élève expliquait le maître, ou s'il le contredisait. On ne le saura jamais. J'aime les imaginer tous les deux, souriant de nous voir chercher encore.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "Le pèlerin qui rase la tête de quelqu'un qui ne l'est pas donne une compensation.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Moi, je pense qu'il donne un peu de nourriture.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par al-Ḥaṭṭāb)", avis: "S'il n'y a pas de poux, rien ; s'il y en a peu, un peu de nourriture ; s'il y en a beaucoup, les deux avis ci-dessus.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé s'il n'y a pas de poux : « فَإِنْ تَيَقَّنَ نَفْيَهُ فَلَا », sûr qu'il n'y en a pas, il ne doit rien (al-Dardīr). Non départagé sinon : « حَفْنَةٌ… أَوْ فِدْيَةٌ… تَأْوِيلَانِ », une poignée ou une compensation, deux lectures.",
+    tarjih_hattab: "Al-Ḥaṭṭāb : rien si l'on est sûr qu'il n'y avait pas de poux ; et s'il en a tué beaucoup, une compensation.",
+    tanbihat: [
+      "Une poignée, c'est ici ce que tient une seule main (al-Dardīr)."
+    ],
+    divergences: [
+      "Ce qui compte est le pou tué (al-Lakhmī, Sanad, al-Dasūqī) ; ou le fait de raser, même sans pou (des savants de Bagdad, Ibn Rouchd) : alors on donne dans tous les cas."
+    ],
+    exemple: "Régine coupe les cheveux de tout l'immeuble. Alors, quand la réceptionniste de l'hôtel se plaint de sa frange, sa main cherche déjà des ciseaux. Elle est en état de pèlerinage, l'autre ne l'est pas. « Attends », dit Gisèle. « Et ses poux ? » La réceptionniste, qui a tout entendu, porte les deux mains à sa tête. « Mes quoi ? » « Vous en avez ? » demande Régine, avec le plus grand sérieux. « Mais non ! » « Vous êtes sûre ? » « Je travaille dans un hôtel, madame ! » Régine se tourne vers Gisèle, triomphante. « Sûre. » Trois coups de ciseaux, la frange tombe droite. La réceptionniste se regarde, ravie, puis se gratte, une fois, derrière l'oreille. Tout le monde se fige. « C'est vous, dit-elle, vous m'avez donné envie ! »",
+    erreurs_frequentes: [
+      "Appliquer cette règle à deux pèlerins : là, c'est aussi le rasage qui compte.",
+      "Payer quand on est sûr qu'il n'y avait pas de poux."
+    ],
+    termes: [
+      { ar: "حَفْنَة", translit: "hafna", def: "Poignée ; pour la nourriture que doit un pèlerin, ce que tient une seule main." },
+      { ar: "قَمْلَة", translit: "qamla", def: "Pou." },
+      { ar: "شَعْر", translit: "chaʿr", def: "Poil, crin, cheveu : le mot le plus général, pour l'humain comme pour les animaux." }
+    ],
+    quiz: [
+      { q: "Un pèlerin rase quelqu'un qui ne l'est pas, sûr qu'il n'avait pas de poux. Que doit-il ?", choix: ["Rien", "Une compensation", "Une bête", "Trois poignées"], bonne: 0, explication: "« فَإِنْ تَيَقَّنَ نَفْيَهُ فَلَا » (al-Dardīr)." },
+      { q: "Pourquoi couper l'ongle de cette même personne ne coûte-t-il rien ?", choix: ["L'ongle est petit", "L'ongle repousse", "Un ongle est impur", "Aucune petite bête n'y vit"], bonne: 3, explication: "« إذْ الظُّفُرُ لَيْسَ فِيهِ دَوَابُّ » (al-Dardīr)." },
+      { q: "Mise en situation : Régine a rasé un homme sans vérifier, et elle a un doute sur les poux. Que donne-t-elle ?", choix: ["Rien", "Le prix de la coupe", "Une poignée de nourriture, ou une compensation pour d'autres", "Un jour de jeûne"], bonne: 2, explication: "« وَهَلْ حَفْنَةٌ أَوْ فِدْيَةٌ تَأْوِيلَانِ » (Khalīl)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "163" },
+    alertes: [
+      "Texte de ʿUlaysh (21614/845) : « وَلَمْ يَدْرِ مَأْثَمٌ » (« un péché ») ; lire « مَا ثَمَّ », « ce qu'il y avait là » (n° 2527). Le sens change.",
+      "Ces pages ne parlent pas de deux pèlerins qui se rasent l'un l'autre à la fin du pèlerinage, quand vient l'heure de se raser. Demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 64 (Shamela 21604, page 614) ; témoins : al-Kharashī et al-ʿAdawī (91/708) ; al-Mawwāq (21611/1261) ; ʿUlaysh (21614/844–845)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-408 */
+  /* FIN-UNITE-409 */
 ]);
