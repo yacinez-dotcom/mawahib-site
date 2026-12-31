@@ -1,8 +1,8 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 12 — v1.2
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 12 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p11.js — haj-01-13 (les jours de Minā), à partir de la fiche 21, et sa synthèse ;
-   puis haj-01-14 (quitter Minā, puis La Mecque).
+   puis haj-01-14 (quitter Minā, puis La Mecque) et le début de haj-01-15 (les vêtements).
    v1.0 : unité 398 — haj-01-13-21 à -25 et la synthèse haj-01-13-syn (Mawāhib, t. 3, p. 136 ;
           al-Dardīr / al-Dasūqī, t. 2, p. 52) (2026-12-31) ; n° 2436 à 2438 ; témoins : al-Kharashī et al-ʿAdawī (91/694–695),
           al-Mawwāq (21611/1230–1231), ʿUlaysh (21614/815–817), at-Tawḍīḥ (14442/1118–1119).
@@ -11,7 +11,10 @@
           ʿUlaysh (21614/817–820), at-Tawḍīḥ (14442/1133–1137).
    v1.2 : unité 400 — haj-01-14-09 à -16 et la synthèse haj-01-14-syn (Mawāhib, t. 3, p. 138–140 ;
           al-Dardīr / al-Dasūqī, t. 2, p. 54) (2026-12-31) ; n° 2444 à 2447 ; témoins : al-Kharashī et al-ʿAdawī (91/697–698),
-          al-Mawwāq (21611/1235–1237), ʿUlaysh (21614/820–822), at-Tawḍīḥ (14442/1083–1084, 1108, 1113, 1137). */
+          al-Mawwāq (21611/1235–1237), ʿUlaysh (21614/820–822), at-Tawḍīḥ (14442/1083–1084, 1108, 1113, 1137).
+   v1.3 : unité 402 — haj-01-15-01 à -08 (Mawāhib, t. 3, p. 140–142 ; al-Dardīr / al-Dasūqī, t. 2, p. 54–55)
+          (2026-12-31) ; n° 2488 à 2492 ; témoins : al-Kharashī et al-ʿAdawī (91/698–700), al-Mawwāq (21611/1237–1240),
+          ʿUlaysh (21614/823–826), at-Tawḍīḥ (14442/1152–1164). */
 App.data.ajouterFiches([
   /* Unité 398 — haj-01-13-21 à -25 : jeter pour un enfant, les meilleurs moments, les invocations ; synthèse */
   {
@@ -1128,6 +1131,402 @@ App.data.ajouterFiches([
       { q: "Mise en situation : Bérénice porte son fils, et fait sept tours pour elle et lui à la fois. Que lui dis-tu ?", choix: ["« C'est parfait »", "« Cela compte pour lui »", "« Tu dois une bête »", "« Refais-les : sept pour toi, puis sept pour lui »"], bonne: 3, explication: "« لَمْ يُجْزِ عَنْ وَاحِدٍ مِنْهُمَا » (Khalīl). Fiche 15." }
     ],
     verification: "verifie"
+  },
+  /* Unité 402 — haj-01-15-01 à -08 : gants, visage, vêtements d'homme, bague, tête, épée */
+  {
+    id: "haj-01-15-01",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 1,
+    titre: "Une femme ne porte pas de gants",
+    titre_ar: "حَرُمَ بِالْإِحْرَامِ عَلَى الْمَرْأَةِ لُبْسُ قُفَّازٍ",
+    objectif: "Savoir ce qu'une femme ne met pas sur ses mains pendant le pèlerinage.",
+    matn: "حَرُمَ بِالْإِحْرَامِ عَلَى الْمَرْأَةِ لُبْسُ قُفَّازٍ",
+    regle_pratique: "Femme, tant que tu es en état de pèlerinage, ne porte pas de gants, ni rien qui soit fait à la forme de la main ou d'un doigt. Pour cacher tes mains ou les réchauffer, rentre-les dans tes manches : cela, tu peux.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si on les a gardés un moment. Enlevés aussitôt : rien."
+    },
+    explication: "On commence par les femmes, et c'est assez rare pour le remarquer. Al-Ḥaṭṭāb lui-même s'en étonne ! La liste sera courte, dit-il. Une femme garde ses vêtements ordinaires, ses couleurs, ses chaussures. On ne lui demande que deux choses : les mains et le visage. Pourquoi les mains ? Le Prophète l'a dit ainsi : que la femme en état de pèlerinage ne porte pas de gants. Rien de plus. Mais regarde bien, on ne te dit pas de montrer tes mains à tout le monde. On te dit de ne pas les habiller. La différence est fine, et toute la suite du chapitre tient dessus : ce qui enveloppe, d'un côté ; ce qui couvre simplement, de l'autre.",
+    aqwal: [
+      { auteur: "al-Bājī (par al-Ḥaṭṭāb)", avis: "Elle enlève ses gants, c'est obligatoire ; rentrer ses mains dans sa chemise n'oblige à rien.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (par al-Mawwāq)", avis: "Les gants demandent une compensation.", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb (par at-Tawḍīḥ)", avis: "Il ne va pas jusqu'à demander une compensation, car une permission est rapportée de ʿĀʾicha.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : interdit à la femme, même petite fille, « لُبْسُ مُحِيطٍ بِيَدَيْهَا نَحْوِ قُفَّازٍ », de porter ce qui épouse ses mains, comme des gants, et de même pour un seul doigt ; avec une compensation si cela dure (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour une petite fille, c'est celui qui a la charge d'elle qui y veille (al-Dardīr)."
+    ],
+    divergences: [],
+    exemple: "Cinq heures du matin, sur la route de Minā. Le vent passe à travers tout. Garance claque des dents et fouille le fond de son sac. Victoire : des gants en laine, un peu troués. Elle en a déjà enfilé un quand Rosine pose la main sur la sienne. « Pas ceux-là. » « Mais je gèle ! » « Je sais. Tire tes manches. » Garance regarde son manteau. Les manches sont immenses, elle avait toujours détesté ça. Elle les tire. Ses mains disparaissent. On dirait une petite fille qui a pris l'habit de sa mère. « C'est bête, dit-elle au bout d'un moment. C'est plus chaud que les gants. »",
+    erreurs_frequentes: [
+      "Garder ses gants parce qu'on a l'habitude d'en porter.",
+      "Croire qu'il faut laisser ses mains bien en vue : les manches suffisent à les couvrir."
+    ],
+    termes: [
+      { ar: "قُفَّاز", translit: "qouffâz", def: "Gant : ce qui est fait à la forme de la main pour la protéger." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." },
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." }
+    ],
+    quiz: [
+      { q: "Que fait une femme de ses gants, en état de pèlerinage ?", choix: ["Elle les garde", "Elle les enlève", "Elle les garde la nuit", "Elle n'en garde qu'un"], bonne: 1, explication: "« حَرُمَ بِالْإِحْرَامِ عَلَى الْمَرْأَةِ لُبْسُ قُفَّازٍ » (Khalīl)." },
+      { q: "Comment peut-elle couvrir ses mains ?", choix: ["En les rentrant dans ses manches", "Avec des gants fins", "Avec des mitaines", "Elle ne peut pas"], bonne: 0, explication: "« فَإِنْ أَدْخَلَتْ يَدَيْهَا فِي قَمِيصِهَا فَلَا شَيْءَ عَلَيْهَا » (al-Dardīr)." },
+      { q: "Mise en situation : Garance enfile un gant, s'en souvient, et l'enlève aussitôt. Que doit-elle ?", choix: ["Une bête", "Trois jours de jeûne", "Recommencer son pèlerinage", "Rien"], bonne: 3, explication: "« فَلَا فِدْيَةَ؛ لِأَنَّ شَرْطَهَا الِانْتِفَاعُ » (al-Dasūqī) : elle n'en a pas profité." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "140" },
+    alertes: [
+      "Al-Kharashī écrit « عَلَى امْرَأَةٍ ». Même sens (n° 2487).",
+      "Ces textes ne parlent pas des gants que l'on porte pour soigner. Si tu en as besoin, demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 54–55 (Shamela 21604, pages 604–605) ; témoins : al-Kharashī et al-ʿAdawī (91/698) ; al-Mawwāq (21611/1237–1239) ; ʿUlaysh (21614/823) ; at-Tawḍīḥ (14442/1162, 1164)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-02",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 2,
+    titre: "Elle garde le visage découvert",
+    titre_ar: "وَسَتْرُ وَجْهٍ",
+    objectif: "Savoir qu'une femme garde le visage découvert pendant le pèlerinage.",
+    matn: "وَسَتْرُ وَجْهٍ",
+    regle_pratique: "Femme, tant que tu es en état de pèlerinage, ne couvre pas ton visage, même en partie : ni voile de visage, ni bandeau, ni tissu contre le soleil ou le froid. Garde ton foulard, bien sûr. Pour te cacher des regards, c'est différent : voir la fiche 03.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si on l'a gardé un moment."
+    },
+    explication: "Le foulard descend un peu sur le front. Il mord sur la joue. Est-ce que c'est déjà trop ? Non, respire. Sanad y a pensé : tu dois couvrir tes cheveux, et personne ne peut les couvrir au millimètre près. Entre un bout de cheveu qui dépasse et un bout de front caché, on préfère le front caché. Pour le reste, le visage sort au grand jour. Ce sont des semaines à visage nu, devant Dieu, au milieu d'une foule immense. Celle qui porte toujours le voile du visage va se sentir étrange, les premières heures. Qu'elle le sache : elle n'a rien perdu. Elle obéit, simplement, à une autre consigne.",
+    aqwal: [
+      { auteur: "Khalīl, dans son livre sur le pèlerinage (par al-Ḥaṭṭāb)", avis: "Couvrir son visage ou une partie demande une compensation, comme de porter un voile de visage ou un bandeau.", statut: "non_precise" },
+      { auteur: "al-Kāfī (par al-Mawwāq)", avis: "Elle porte ce qu'elle veut, sauf les gants et les voiles de visage.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Ce que le foulard cache forcément du visage est pardonné : couvrir la tête passe avant.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : interdit, « وَسَتْرُ وَجْهٍ أَوْ بَعْضِهِ », de couvrir son visage ou une partie, sauf pour se cacher des regards (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb précise que la compensation ne vise pas la petite partie du visage que le foulard cache forcément.",
+    tanbihat: [
+      "Le côté du visage, entre la tempe et l'oreille, ne compte pas : on peut le couvrir (ʿAbd al-Wahhāb, par al-Ḥaṭṭāb).",
+      "Couvrir le menton ne pose pas de problème (al-Moudawwana, par ʿUlaysh)."
+    ],
+    divergences: [
+      "Une partie du visage : comme le tout (al-Dardīr, d'après al-Ḥaṭṭāb), ou deux lectures d'al-Moudawwana, comme pour l'homme (al-Dasūqī)."
+    ],
+    exemple: "Inès passe un doigt sur sa joue. L'air est frais. Voilà douze ans qu'elle n'a pas senti le vent à cet endroit-là dans la rue. Dans le car, elle baisse la tête, elle ne sait pas quoi faire de sa bouche, de son nez. Une vieille femme s'assoit à côté d'elle, toute ridée, toute brune, et lui sourit de ses trois dents. Inès sourit aussi. Et la vieille femme rit, elle lui prend le menton entre deux doigts, comme à une enfant. « Que tu es belle, ma fille. Tu as un grain de beauté. » Inès touche son grain de beauté. Elle l'avait presque oublié.",
+    erreurs_frequentes: [
+      "Garder un voile attaché sur le visage par habitude.",
+      "Se couvrir le visage d'un tissu à cause du soleil.",
+      "S'inquiéter pour le bord du foulard qui touche le front."
+    ],
+    termes: [
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Le foulard d'une femme descend un peu sur son front. Que doit-elle ?", choix: ["Une compensation", "Une bête", "Rien", "Le resserrer à chaque instant"], bonne: 2, explication: "« فَإِنَّهُ يُعْفَى عَنْ سَتْرِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Peut-elle se couvrir le visage contre le soleil ?", choix: ["Oui", "Non", "Seulement à midi", "Oui, avec une épingle"], bonne: 1, explication: "« أَوْ سَتَرَتْهُ لِحَرٍّ أَوْ بَرْدٍ لَزِمَتْهَا الْفِدْيَةُ » (al-Kharashī)." },
+      { q: "Mise en situation : Inès entre en état de pèlerinage, et porte d'habitude un voile attaché sur le visage. Que fait-elle ?", choix: ["Elle l'enlève", "Elle le garde", "Elle le garde le jour seulement", "Elle enlève aussi son foulard"], bonne: 0, explication: "« وَسَتْرُ وَجْهٍ » (Khalīl) est interdit ; « غَيْرَ الْقُفَّازَيْنِ وَالْبُرْقُعِ وَالنِّقَابِ » (al-Kāfī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "140–141" },
+    alertes: [
+      "Ces textes ne parlent pas du masque médical. Si tu dois en porter un, demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 55 (Shamela 21604, page 605) ; témoins : al-Kharashī et al-ʿAdawī (91/699) ; al-Mawwāq (21611/1237–1239) ; ʿUlaysh (21614/823, 825) ; at-Tawḍīḥ (14442/1156–1157, 1162)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-03",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 3,
+    titre: "Sauf pour se cacher des regards, sans épingle ni nœud",
+    titre_ar: "إلَّا لِسَتْرٍ بِلَا غَرْزٍ وَرَبْطٍ وَإِلَّا فَفِدْيَةٌ",
+    objectif: "Savoir comment une femme peut se cacher des regards.",
+    matn: "إلَّا لِسَتْرٍ بِلَا غَرْزٍ وَرَبْطٍ وَإِلَّا فَفِدْيَةٌ",
+    regle_pratique: "Femme, si des hommes te regardent et que tu veux te cacher, fais tomber un pan de ton vêtement devant ton visage, depuis le haut de la tête. C'est permis, même s'il touche ta peau. Mais ne l'attache pas : ni épingle, ni nœud, ni élastique.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si on l'attache et qu'il reste un moment, ou si l'on se couvre pour une autre raison."
+    },
+    explication: "La règle a du cœur. Elle a demandé le visage découvert, et elle voit bien que parfois, c'est gênant. Alors elle ouvre une porte. Tu laisses glisser le tissu, comme un rideau. Quand ils sont passés, tu le relèves. Sanad donne plusieurs idées, on dirait une amie qui conseille : un éventail à la main, cela suffit peut-être ! Sinon, un pan de ta robe, ou ta manche. Ce qu'on ne veut pas, c'est que tu l'accroches. Une épingle, un nœud, et ce n'est plus un rideau que l'on tire un instant : c'est un voile que l'on porte. Et ce voile-là, tu viens justement de l'enlever.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par at-Tawḍīḥ)", avis: "Mālik lui permet de laisser tomber son vêtement du haut de sa tête sur son visage, si elle veut se cacher ; sinon, non.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par at-Tawḍīḥ)", avis: "À sa connaissance, Mālik ne lui demandait pas d'écarter le tissu de sa peau.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Si elle le remonte depuis le bas du visage, elle doit une compensation, car il ne tient que si on l'attache.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : pas d'interdiction si c'est pour se cacher des regards, « بَلْ يَجِبُ إنْ ظَنَّتْ الْفِتْنَةَ بِهَا », c'est même obligatoire si elle pense attirer un désir interdit ; sans épingle ni nœud, sinon une compensation (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb voyait les femmes de son temps s'attacher un petit panier de feuilles sur le visage, puis y poser le tissu : il lui semble qu'elles doivent une compensation, si cela dure.",
+    tanbihat: [
+      "Un nœud défait tout de suite ne coûte rien (Sanad, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Le groupe d'hommes remonte l'allée en sens inverse, serré, bruyant. L'un d'eux dévisage Ophélie sans se gêner. Elle sent ses joues brûler. D'un geste, elle fait glisser le bord de son grand châle, il tombe devant ses yeux, tout devient bleu et flou. Elle avance à petits pas, accrochée au bras de Mélisande. « Ils sont partis ? » « Encore un. Voilà. » Elle relève le tissu. Le monde reprend ses couleurs. « J'ai une épingle, si tu veux », propose Mélisande. « Non, justement. » Ophélie rejette le châle en arrière. « Pas d'épingle. Un rideau, ça s'ouvre. »",
+    erreurs_frequentes: [
+      "Attacher le tissu avec une épingle, un nœud ou un élastique.",
+      "Porter une armature attachée au front pour éloigner le tissu : le tissu a le droit de toucher la peau.",
+      "Garder le tissu baissé toute la journée contre le soleil."
+    ],
+    termes: [
+      { ar: "فِتْنَة", translit: "fitna", def: "Ici : la tentation, le risque d'attirer un désir interdit." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Comment une femme peut-elle cacher son visage des regards ?", choix: ["Avec un voile noué", "Avec une épingle", "Elle ne peut jamais", "En laissant tomber un tissu du haut de sa tête"], bonne: 3, explication: "« أَنْ تَسْدُلَ رِدَاءَهَا مِنْ فَوْقِ رَأْسِهَا عَلَى وَجْهِهَا إذَا أَرَادَتْ سَتْرًا » (al-Moudawwana, par at-Tawḍīḥ)." },
+      { q: "Le tissu touche sa peau. Est-ce un problème ?", choix: ["Oui, elle doit une bête", "Oui, elle doit l'écarter", "Non", "Seulement à ʿArafa"], bonne: 2, explication: "« وَلَا يَضُرُّهَا تَرْكُ مُجَافَاةِ رِدَائِهَا عَنْ وَجْهِهَا » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Ophélie fixe son tissu avec deux épingles et marche ainsi toute la matinée. Que doit-elle ?", choix: ["Une compensation", "Rien", "Une bête obligatoirement", "Refaire son pèlerinage"], bonne: 0, explication: "« أَوْ غَرَزَتْ، أَوْ عَقَدَتْ مَا سَدَلَتْهُ فَفِدْيَةٌ إنْ طَالَ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "141" },
+    alertes: [
+      "Texte d'al-Ḥaṭṭāb (569/1250), citant Ibn Farḥoūn : « وَأَمَّا لِأَجْلِ حَرٍّ أَوْ بَرْدٍ أَوْ لِغَيْرِ سَبَبٍ لَهَا ذَلِكَ » (« contre la chaleur ou le froid, elle le peut ») ; il manque une négation, « فَلَيْسَ لَهَا ذَلِكَ », « elle ne le peut pas », comme le disent les lignes voisines (n° 2488). Le sens s'inverse.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 55 (Shamela 21604, page 605) ; témoins : al-Kharashī et al-ʿAdawī (91/699) ; al-Mawwāq (21611/1237–1239) ; ʿUlaysh (21614/823–824) ; at-Tawḍīḥ (14442/1162–1163)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-04",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 4,
+    titre: "Un homme ne porte rien qui prend la forme du corps",
+    titre_ar: "وَعَلَى الرَّجُلِ مُحِيطٌ بِعُضْوٍ وَإِنْ بِنَسْجٍ أَوْ زِرٍّ أَوْ عَقْدٍ",
+    objectif: "Savoir reconnaître un vêtement interdit à l'homme en état de pèlerinage.",
+    matn: "وَعَلَى الرَّجُلِ مُحِيطٌ بِعُضْوٍ وَإِنْ بِنَسْجٍ أَوْ زِرٍّ أَوْ عَقْدٍ",
+    regle_pratique: "Homme, tant que tu es en état de pèlerinage, ne porte rien qui soit fait à la forme de ton corps : chemise, pantalon, sous-vêtement, chaussettes. Ne ferme pas non plus tes deux tissus avec un bouton, un nœud ou une épingle. Une couture, à elle seule, n'est pas le problème : un drap rapiécé convient.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si on l'a porté un moment."
+    },
+    explication: "On dit partout « pas de vêtement cousu », et l'on finit par chercher les coutures à la loupe. Khalīl choisit un autre mot, à une seule lettre près en arabe : non pas ce qui est cousu, mais ce qui entoure. Une cotte de mailles n'a pas un point de couture, et elle est interdite, parce qu'elle te prend les bras. Un drap déchiré, recousu de haut en bas, est permis, parce qu'il pend. Pose-toi donc une seule question : est-ce que ce tissu a la forme d'un homme ? Si oui, laisse-le dans la valise. Il te reste deux rectangles. Le balayeur et le ministre portent les mêmes, et de loin, bien malin qui les distingue.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Fixer avec un petit bâton, nouer, boutonner : c'est comme coudre.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Le feutre et le tissage à la forme d'un vêtement interdit sont interdits aussi ; porter ce qui est permis de la façon permise reste permis.", statut: "non_precise" },
+      { auteur: "Zarroūq (par al-Ḥaṭṭāb)", avis: "Il croise les deux bords de son tissu et les enroule sur lui, sans bouton ni nœud.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : interdit à l'homme, même enfant, « مُحِيطٌ بِعُضْوٍ », ce qui entoure un membre, par couture, tissage, bouton, nœud ou petit bâton ; mais non ce qui est cousu sans entourer, « كَإِزَارٍ مُرَقَّعٍ », comme un pagne rapiécé (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour un petit garçon, c'est celui qui en a la charge qui y veille (al-Dardīr).",
+      "La femme garde ses vêtements : elle n'a que le visage et les mains à découvrir (al-Dardīr)."
+    ],
+    divergences: [
+      "Fixer le tissu avec un petit bâton : interdit (al-Moudawwana) ; Ibn Farḥoūn rapporte une permission du livre d'Ibn al-Mawwāz, qu'Ibn ʿArafa n'a pas retrouvée (al-Ḥaṭṭāb)."
+    ],
+    exemple: "« Et s'il tombe ? » Firmin serre son tissu à deux mains, l'air d'un homme qui sort de la douche pendant un incendie. Hadrien a déjà enroulé le sien, tranquille. « Tu croises, tu tournes, tu rabats le bord. » « Une petite épingle à nourrice ? Une seule ? Personne ne la verra ! » « Toi, tu la sentiras. » Firmin croise, tourne, rabat. Il fait un pas. Deux pas. Il lâche une main, puis l'autre. Rien ne tombe. Il lève les bras au ciel, triomphant, et là, tout glisse. Hadrien le rattrape au vol. « Tourne deux fois », dit-il, très sérieux, en se mordant les joues.",
+    erreurs_frequentes: [
+      "Garder son caleçon ou ses chaussettes sous les deux tissus.",
+      "Fermer le tissu avec une épingle ou un nœud.",
+      "Refuser un drap parce qu'il a une couture ou un ourlet."
+    ],
+    termes: [
+      { ar: "مُحِيط", translit: "mouhît", def: "Ce qui entoure : ici, le vêtement qui prend la forme du corps ou d'un membre." },
+      { ar: "إِزَار", translit: "izâr", def: "Pagne : pièce d'étoffe qui couvre le corps de la taille vers le bas." },
+      { ar: "التَّجَرُّدُ مِنَ الْمَخِيطِ", translit: "at-tajarroudou mina l-makhît", def: "Pour l'homme : retirer ses vêtements cousus pour entrer en état de pèlerinage." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce qui rend un vêtement interdit à l'homme, ici ?", choix: ["Sa couleur", "Il prend la forme du corps", "Il a une couture", "Son prix"], bonne: 1, explication: "« مُحِيطٌ بِعُضْوٍ وَإِنْ بِنَسْجٍ » (Khalīl) : même tissé, sans couture." },
+      { q: "Un grand drap rapiécé, posé sur les épaules, est :", choix: ["Interdit", "Permis la nuit", "Permis contre une compensation", "Permis"], bonne: 3, explication: "« كَإِزَارٍ مُرَقَّعٍ وَبُرْدَةٍ مُلَفَّقَةٍ بِفَلْقَتَيْنِ فَيَجُوزُ » (al-Dardīr)." },
+      { q: "Mise en situation : Firmin veut garder son caleçon, « puisque personne ne le voit ». Que lui dis-tu ?", choix: ["« D'accord, sous le tissu »", "« Seulement jusqu'à midi »", "« Enlève-le : il prend la forme du corps »", "« Couds-le au tissu »"], bonne: 2, explication: "« مُحِيطٌ بِعُضْوٍ » (Khalīl) ; « لَا يَلْبَسُ الْمُحْرِمُ قَمِيصًا وَلَا مَخِيطًا وَلَا عِمَامَةً وَلَا سَرَاوِيلَ » (al-Kāfī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "141" },
+    alertes: [
+      "Texte d'al-Ḥaṭṭāb (569/1250), citant al-Bājī : « كَمِئْزَرٍ وَرِدَاءٍ مُرْفَقَيْنِ » ; lire sans doute « مُلَفَّقَيْنِ », « faits de deux morceaux assemblés », d'après l'exemple d'al-Dardīr (21604/605) (n° 2489). Le sens change.",
+      "Al-Dardīr imprime « التَّامُوسَةُ », le nom d'une chaussure ; ʿUlaysh (21614/824) écrit « التَّاسُومَةُ » (n° 2490). Même objet.",
+      "Ces textes ne parlent pas des protections pour l'incontinence. Si tu en portes, demande à un savant (voir aussi la fiche 29).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 55 (Shamela 21604, page 605) ; témoins : al-Kharashī et al-ʿAdawī (91/699) ; al-Mawwāq (21611/1239–1240) ; ʿUlaysh (21614/824) ; at-Tawḍīḥ (14442/1152)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-05",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 5,
+    titre: "Ni bague, pour un homme",
+    titre_ar: "كَخَاتَمٍ",
+    objectif: "Savoir si l'on garde sa bague pendant le pèlerinage.",
+    matn: "كَخَاتَمٍ",
+    regle_pratique: "Homme, enlève ta bague ou ton bracelet avant d'entrer en état de pèlerinage. Femme, tu peux garder les tiens.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, pour l'homme qui la garde ; d'autres savants n'en demandent pas."
+    },
+    explication: "Si petite, une bague ! Pourtant, reprends la question de tout à l'heure : est-ce qu'elle entoure ? Oui, parfaitement, tout autour du doigt. Alors elle suit la règle. Des savants ont trouvé cela sévère. On ne se réchauffe pas avec une bague, disaient-ils, elle ne protège de rien. Et l'on rapporte même un avis de Mālik où il n'y voyait pas de mal. Mais l'avis connu de lui est de l'enlever. Au fond, c'est peut-être l'objet le plus difficile à quitter. Une chemise, on en a dix. Une alliance, une chevalière de grand-père… Tu la poses, et tu arrives les mains vides. C'est un peu l'idée.",
+    aqwal: [
+      { auteur: "al-Lakhmī et Ibn Rouchd (par al-Ḥaṭṭāb)", avis: "L'avis connu de Mālik est de l'interdire, car elle entoure le doigt comme un vêtement.", statut: "non_precise" },
+      { auteur: "Moukhtaṣar mā laysa fī l-Moukhtaṣar (par al-Ḥaṭṭāb)", avis: "Il n'y a pas de mal à la porter.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "Si on l'interdit, il y a deux avis sur la compensation.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "Il est plus juste de ne pas demander de compensation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « كَخَاتَمٍ » suit la règle, dans l'interdiction et dans la compensation ; de même un bracelet pour l'homme ; la femme, elle, peut les porter (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb pense que celui qui l'interdit demande une compensation, et que celui qui n'en demande pas la permet.",
+    tanbihat: [
+      "Al-Moudawwana permet de faire entrer un petit garçon en état de pèlerinage avec ses bracelets (al-Ḥaṭṭāb, at-Tawḍīḥ)."
+    ],
+    divergences: [],
+    exemple: "Elle ne passe pas la jointure. Norbert tire, tourne, tire encore. Trente-quatre ans qu'elle est là. « Avec du savon », dit Estelle. Le lavabo de l'hôtel, la mousse, une grimace, et la bague saute, elle roule, elle disparaît sous la baignoire. Ils se retrouvent tous les deux à plat ventre sur le carrelage, une brosse à dents à la main. Quand il la repêche enfin, il regarde son doigt. Il y a une marque toute blanche, comme une deuxième bague. Estelle glisse la vraie à son pouce, à côté de la sienne. « Je te la garde », dit-elle. « Tu me la rendras ? » Elle fait semblant de réfléchir.",
+    erreurs_frequentes: [
+      "Croire que seule la bague en or est concernée.",
+      "Se blesser pour l'enlever : fais-le chez toi, à l'avance."
+    ],
+    termes: [
+      { ar: "خَاتَم", translit: "khâtam", def: "Bague." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Que fait un homme de sa bague, en état de pèlerinage ?", choix: ["Il l'enlève", "Il la garde", "Il la tourne vers l'intérieur", "Il la met à l'autre main"], bonne: 0, explication: "« كَخَاتَمٍ وَسِوَارٍ لِرَجُلٍ » (al-Dardīr) : c'est interdit, comme le vêtement." },
+      { q: "Et une femme ?", choix: ["Elle l'enlève aussi", "Elle peut la garder", "Elle la garde si elle est en argent", "Elle paie pour la garder"], bonne: 1, explication: "« وَأَمَّا الْمَرْأَةُ، فَيَجُوزُ لَهَا لُبْسُ الْخَاتَمِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Norbert s'aperçoit à Minā qu'il porte sa bague depuis trois jours. Que lui dis-tu ?", choix: ["« Garde-la, c'est trop tard »", "« Ton pèlerinage est nul »", "« Rien, une bague ne compte pas »", "« Enlève-la, et donne une compensation »"], bonne: 3, explication: "« وَشُبِّهَ فِي الْمَنْعِ وَوُجُوبِ الْفِدْيَةِ » (al-Dardīr) ; d'autres savants n'en demandent pas." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "141–142" },
+    alertes: [
+      "Ces textes ne parlent ni de la montre, ni du bracelet d'identité que l'on remet aux pèlerins. Demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 55 (Shamela 21604, page 605) ; témoins : al-Kharashī et al-ʿAdawī (91/699) ; al-Mawwāq (21611/1240) ; ʿUlaysh (21614/824) ; at-Tawḍīḥ (14442/1161–1162)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-06",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 6,
+    titre: "Ni manteau, même sans enfiler les manches",
+    titre_ar: "وَقَبَاءٍ وَإِنْ لَمْ يُدْخِلْ كُمًّا",
+    objectif: "Savoir si l'on peut poser une veste sur ses épaules.",
+    matn: "وَقَبَاءٍ وَإِنْ لَمْ يُدْخِلْ كُمًّا",
+    regle_pratique: "Homme, ne mets pas de veste ni de manteau sur tes épaules, même sans enfiler les manches : dès que tes épaules y ont pris leur place, tu l'as porté. Si tu as froid, pose-le à l'envers, le bas sur les épaules, comme une simple couverture.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne."
+    },
+    explication: "On connaît tous cette façon de porter sa veste, jetée sur le dos, les manches qui pendent. On ne l'a pas enfilée, donc on ne la porte pas ? Mālik ne s'y laisse pas prendre. Une fois tes épaules dedans, dit-il, tu es entré dans l'habit. Et voici la partie que j'aime : retourne ce même manteau, la tête en bas, et te voilà en règle. Même tissu, même chaleur, même homme. Qu'est-ce qui a changé ? Il ne sait plus qu'il est un manteau. Il est redevenu un morceau d'étoffe. Tout le chapitre est là : on ne te prive pas de chaleur, on te demande de quitter, pour quelques jours, le costume de ton personnage.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par at-Tawḍīḥ)", avis: "Mālik n'aime pas qu'il y passe ses épaules, même sans mettre les bras ni fermer le bouton, car c'est entrer dedans et le porter.", statut: "non_precise" },
+      { auteur: "Khalīl (at-Tawḍīḥ)", avis: "Dans cette phrase, « je n'aime pas » veut dire « c'est interdit ».", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "D'après al-Moudawwana, il n'y a compensation que si les épaules y sont entrées.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : interdit « وَإِنْ لَمْ يُدْخِلْ كُمًّا », même sans enfiler une manche, si les deux épaules sont à leur place ; à l'envers, « فَلَا فِدْيَةَ », pas de compensation (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "À l'envers, mais les jambes passées dans les manches : là, il y a compensation (al-Dasūqī).",
+      "Une seule épaule à sa place suffit pour que ce soit interdit (ʿUlaysh)."
+    ],
+    divergences: [],
+    exemple: "La nuit tombe d'un coup sur Mouzdalifa, et le froid avec. Blaise a posé son blouson sur ses épaules, il se frotte les bras, il soupire d'aise. Joachim, assis sur un caillou, l'observe. « Tu l'as mis. » « Non ! Les manches pendent ! » « Tes épaules sont dedans. » Blaise ouvre la bouche, il la referme. Il retire le blouson, vexé, et le vent en profite. Joachim se lève, il prend le vêtement par le bas, il le retourne et le lui pose sur le dos, le col vers les reins, les manches qui traînent par terre. « Voilà. » « J'ai l'air d'un épouvantail. » « Oui. Et tu as chaud ? » Blaise renifle. Oui.",
+    erreurs_frequentes: [
+      "Jeter sa veste sur les épaules en se disant qu'on ne l'a pas enfilée.",
+      "Grelotter toute la nuit sans penser à une couverture, qui est permise."
+    ],
+    termes: [
+      { ar: "قَبَاء", translit: "qabâ'", def: "Manteau ouvert devant, comme un caftan." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Une veste posée sur les épaules, sans enfiler les manches :", choix: ["Est permise", "Est permise la nuit", "Est interdite à l'homme", "Est recommandée"], bonne: 2, explication: "« وَقَبَاءٍ وَإِنْ لَمْ يُدْخِلْ كُمًّا » (Khalīl)." },
+      { q: "Comment peut-on s'en couvrir quand même ?", choix: ["En la posant à l'envers, le bas sur les épaules", "En la boutonnant", "En enfilant une seule manche", "En la mettant sous le tissu"], bonne: 0, explication: "« فَإِنْ نَكَّسَهُ بِأَنْ جَعَلَ أَسْفَلَهُ عَلَى مَنْكِبَيْهِ فَلَا فِدْيَةَ » (al-Dardīr)." },
+      { q: "Mise en situation : Blaise a froid, et il n'a que sa veste et une couverture. Que lui conseilles-tu ?", choix: ["D'enfiler la veste", "De s'enrouler dans la couverture", "De ne rien mettre", "De quitter Mouzdalifa"], bonne: 1, explication: "La couverture n'a pas la forme du corps : seul ce qui entoure est interdit, « إنَّمَا يَحْرُمُ بِنَوْعٍ خَاصٍّ وَهُوَ الْمُحِيطُ » (al-Dardīr). Qu'il ne s'en couvre pas la tête." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "142" },
+    alertes: [
+      "Texte de ʿUlaysh (21614/824), sur l'origine du mot : « مُشْتَقٌّ مِنْ الْقُبُورِ » (« des tombes ») ; lire « الْقَبْوِ », « le fait de rassembler », comme il l'explique aussitôt (n° 2491). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 55 (Shamela 21604, page 605) ; témoins : al-Kharashī et al-ʿAdawī (91/699) ; al-Mawwāq (21611/1240) ; ʿUlaysh (21614/824–825) ; at-Tawḍīḥ (14442/1152)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-07",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 7,
+    titre: "Un homme ne couvre ni son visage ni sa tête",
+    titre_ar: "وَسَتْرُ وَجْهٍ أَوْ رَأْسٍ بِمَا يُعَدُّ سَاتِرًا كَطِينٍ",
+    objectif: "Savoir ce qu'un homme ne met pas sur sa tête ni sur son visage.",
+    matn: "وَسَتْرُ وَجْهٍ أَوْ رَأْسٍ بِمَا يُعَدُّ سَاتِرًا كَطِينٍ",
+    regle_pratique: "Homme, tant que tu es en état de pèlerinage, garde la tête et le visage découverts : ni casquette, ni turban, ni capuche, ni serviette, pas même une couche de terre ou de henné. Si tu te couvres sans y penser, enlève-le tout de suite : tu ne dois rien.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si l'on en a profité un moment, même par oubli."
+    },
+    explication: "Pour le corps, on demandait seulement : est-ce que cela entoure ? Pour la tête, c'est plus strict. Tout ce qui couvre est de trop, même un drap, même de la boue ! Quelqu'un avait dû essayer. Pas de turban, pas de bonnet, rien qui dise qui tu es. Et le Prophète a parlé un jour d'un pèlerin tombé de sa chamelle, et mort sur le coup, dans ses deux tissus. Ne lui couvrez ni la tête ni le visage, a-t-il dit, car il se relèvera, au dernier jour, en répétant « labbayka ». Tu marches sous le soleil avec cette image-là. Ce n'est plus tout à fait la même chaleur.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Toute la tête ou une partie, c'est pareil.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par ʿUlaysh)", avis: "S'il l'a couverte par oubli ou par ignorance et l'enlève aussitôt, rien ; s'il en a profité, une compensation.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par at-Tawḍīḥ)", avis: "Pour le visage, il ne voit pas de compensation, car on rapporte que ʿOuthmān a couvert le sien.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (at-Tawḍīḥ)", avis: "L'homme peut couvrir son visage. Il dit que c'est l'avis le plus répandu ; Khalīl ne sait pas d'où il le tient.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : interdit « بِمَا يُعَدُّ سَاتِرًا كَطِينٍ », de couvrir sa tête ou son visage, en entier ou en partie, de tout ce qui couvre, même de la boue, et à plus forte raison d'un bonnet (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Couvrir la partie de la barbe qui pend sous le menton ne pose pas de problème (Sanad, par al-Ḥaṭṭāb).",
+      "Se mettre à l'ombre d'un mur ou d'une tente est permis : fiche 16."
+    ],
+    divergences: [
+      "Une partie du visage : deux lectures d'al-Moudawwana, avec ou sans compensation (al-Dasūqī, ʿUlaysh).",
+      "Le visage de l'homme : interdit (Mālik), déconseillé, ou permis (plusieurs compagnons du Prophète, dont ʿOuthmān) (at-Tawḍīḥ)."
+    ],
+    exemple: "Lucas a le crâne rasé et la peau claire. À onze heures, il est déjà de la couleur d'une tomate. Sa main monte toute seule, elle rabat le bord du tissu sur sa tête. L'ombre. Le bonheur. « Lucas ! » Damien court derrière lui. « Ta tête ! » « Oh ! » Il arrache le tissu comme s'il brûlait. « Combien de temps ? » « Trois secondes. » « C'est grave ? » « Tu l'as enlevé tout de suite : non. » Lucas lève les yeux vers le soleil, sans amitié. Damien le tire par le coude, vers la grande tente blanche. « Viens. L'ombre, tu y as droit. Il faut juste qu'elle ne soit pas posée sur toi. »",
+    erreurs_frequentes: [
+      "Rabattre son tissu sur la tête, la nuit ou au soleil.",
+      "Mettre une casquette « parce qu'on risque une insolation », sans savoir qu'une compensation est due.",
+      "Se croire obligé de rester en plein soleil : l'ombre est permise."
+    ],
+    termes: [
+      { ar: "مُحْرِم", translit: "mouhrim", def: "Pèlerin en état de sacralisation (iḥrām)." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." },
+      { ar: "رِدَاء", translit: "ridâ'", def: "Manteau : pièce d'étoffe posée sur les épaules, par-dessus les autres vêtements." }
+    ],
+    quiz: [
+      { q: "Que peut mettre un homme sur sa tête, en état de pèlerinage ?", choix: ["Un turban blanc", "Un mouchoir", "Une couche de boue", "Rien qui la couvre"], bonne: 3, explication: "« بِكُلِّ مَا يُعَدُّ سَاتِرًا مُطْلَقًا » (al-Dardīr)." },
+      { q: "Il l'a couverte par oubli, et l'enlève aussitôt. Que doit-il ?", choix: ["Une compensation", "Une bête", "Rien", "Un jour de jeûne"], bonne: 2, explication: "« فَإِنْ نَزَعَهُ مِنْ مَكَانِهِ فَلَا شَيْءَ عَلَيْهِ » (al-Moudawwana, par ʿUlaysh)." },
+      { q: "Mise en situation : Lucas a mal à la tête au soleil, et son médecin lui ordonne une casquette toute la journée. Que lui dis-tu ?", choix: ["« Refuse, c'est interdit »", "« Mets-la, et donne une compensation »", "« Mets-la, tu ne dois rien »", "« Rentre chez toi »"], bonne: 1, explication: "Avec une excuse, pas de péché, mais la compensation reste : « وَلَمْ يَأْثَمْ إنْ فَعَلَ لِعُذْرٍ » (Khalīl, fiche haj-01-17-20)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "142" },
+    alertes: [
+      "Texte d'at-Tawḍīḥ (14442/1156) : « لَوْ قَامَ فَغَطَّى رَجُلٌ وَجْهَهُ » (« s'il s'est levé ») ; lire « نَامَ », « s'il s'est endormi » (ʿUlaysh, 21614/825) (n° 2492). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 55 (Shamela 21604, page 605) ; témoins : al-Kharashī et al-ʿAdawī (91/699–700) ; ʿUlaysh (21614/825–826) ; at-Tawḍīḥ (14442/1155–1157)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-08",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 8,
+    titre: "Une épée à l'épaule : pas de compensation",
+    titre_ar: "وَلَا فِدْيَةَ فِي سَيْفٍ وَإِنْ بِلَا عُذْرٍ",
+    objectif: "Savoir si l'on peut porter une arme en bandoulière.",
+    matn: "وَلَا فِدْيَةَ فِي سَيْفٍ وَإِنْ بِلَا عُذْرٍ",
+    regle_pratique: "Porter une épée en bandoulière est permis en cas de besoin. Sans besoin, c'est interdit, et on l'enlève. Dans les deux cas, pas de compensation, si la courroie est unique et étroite.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Rien à payer : on l'enlève. Avec un vrai besoin, c'est permis. Une courroie large ou multiple demande une compensation."
+    },
+    explication: "Les routes du pèlerinage n'étaient pas sûres. On venait de loin, avec de l'argent, et des hommes attendaient derrière les collines. Alors on gardait son épée. Mais comment la tenir, sans ceinture ni poche ? Par une courroie, passée autour du cou. Et la question est venue : cette courroie, c'est un vêtement ? Non, ont répondu la plupart. Elle ne réchauffe pas, elle n'habille pas. Celui qui la porte pour faire le beau a tort, il doit l'enlever. Mais il ne paie pas. Vois comme les deux choses se séparent : on peut être en faute sans devoir une amende, et devoir une amende sans être en faute. Tout le chapitre joue sur ces deux cordes.",
+    aqwal: [
+      { auteur: "Mālik et Mouḥammad Ibn al-Mawwāz (par at-Tawḍīḥ)", avis: "Même sans nécessité, il ne doit rien, car cela ressemble trop peu à un vêtement.", statut: "non_precise" },
+      { auteur: "Mālik (Ibn al-Mawwāz, par al-Kharashī)", avis: "Qu'il l'enlève aussitôt.", statut: "non_precise" },
+      { auteur: "Ibn Wahb (par at-Tawḍīḥ)", avis: "Sans nécessité, il doit une compensation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَلَا فِدْيَةَ فِي تَقَلُّدٍ بِسَيْفٍ وَإِنْ بِلَا عُذْرٍ، وَإِنْ حَرُمَ ابْتِدَاءً », pas de compensation, même sans excuse, bien que ce soit alors interdit (al-Dardīr) ; à condition que la courroie ne soit ni large ni multiple (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un couteau n'est pas traité comme l'épée : la permission ne s'étend pas (al-Dasūqī, al-ʿAdawī)."
+    ],
+    divergences: [
+      "Aṣbagh : al-Lakhmī rapporte de lui qu'il demande une compensation, Ibn Yoūnous le contraire (at-Tawḍīḥ)."
+    ],
+    exemple: "Dans la vitrine du petit musée, une vieille épée dort sur un coussin, avec sa courroie de cuir usée. « Celle d'un pèlerin », lit Karine sur le carton. « Trois mois de route. » Pierre-Yves colle son nez à la vitre. Il cherche à imaginer l'homme : deux tissus, une épée, et la nuit autour. « Il avait le droit ? » « S'il avait peur, oui. » « Et s'il n'avait pas peur ? » « Alors il devait l'enlever. » Il regarde encore la courroie. À l'endroit de l'épaule, le cuir est poli, presque brillant. « Il avait peur », dit-il doucement. Dehors, leur car climatisé les attend, moteur allumé.",
+    erreurs_frequentes: [
+      "Conclure que toute arme est permise : il faut un vrai besoin, et les lois du pays s'appliquent.",
+      "Étendre la permission à tout ce que l'on attache sur soi."
+    ],
+    termes: [
+      { ar: "سَيْف", translit: "sayf", def: "Épée ; chez Ibn Nājī, petite excroissance de peau qui pousse le long de l'ongle." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Il a porté son épée en bandoulière sans besoin. Que doit-il ?", choix: ["L'enlever, sans compensation", "Une bête", "Refaire son pèlerinage", "Trois jours de jeûne"], bonne: 0, explication: "« وَلَا فِدْيَةَ فِي سَيْفٍ وَإِنْ بِلَا عُذْرٍ » (Khalīl) ; il l'enlève (al-Dardīr)." },
+      { q: "Quand la courroie change-t-elle la règle ?", choix: ["Quand elle est vieille", "Quand elle est noire", "Quand elle est courte", "Quand elle est large ou multiple"], bonne: 3, explication: "« مَا لَمْ تَكُنْ عَلَاقَتُهُ عَرِيضَةً أَوْ مُتَعَدِّدَةً، وَإِلَّا افْتَدَى » (al-Dasūqī)." },
+      { q: "Mise en situation : au temps des caravanes, un pèlerin craint les voleurs et garde son épée. Que lui dis-tu ?", choix: ["« C'est interdit »", "« Paie une compensation »", "« C'est permis, tu ne dois rien »", "« Cache-la dans ta chemise »"], bonne: 2, explication: "« أَنَّ التَّقَلُّدَ بِهِ لِعُذْرٍ جَائِزٌ وَلَا فِدْيَةَ فِيهِ اتِّفَاقًا » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "142" },
+    alertes: [
+      "Al-Mawwāq écrit « وَلَا بِلَا عُذْرٍ », al-Kharashī « وَلَوْ بِلَا عُذْرٍ ». Même sens (n° 2448).",
+      "Al-Ḥaṭṭāb ne commente pas ces mots à cet endroit : la fiche s'appuie sur al-Dardīr et al-Dasūqī. La page indiquée est celle où ces mots prendraient place.",
+      "Ces textes ne parlent pas du sac en bandoulière : pour l'argent que l'on porte sur soi, voir la fiche 25 ; pour un sac, demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 55 (Shamela 21604, page 605) ; témoins : al-Kharashī et al-ʿAdawī (91/700) ; ʿUlaysh (21614/826) ; at-Tawḍīḥ (14442/1160)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-400 */
+  /* FIN-UNITE-402 */
 ]);
