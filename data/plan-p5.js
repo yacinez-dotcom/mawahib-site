@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 5 — v1.6 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
+/* Données — Plan du cours, suite 5 — v1.7 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
    Complète le plan par App.data.completerPlan. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p4.js (v1.1, le livre du jeûne) est figé.
    v1.0 : le livre du pèlerinage (préfixe haj). Bāb haj-01 (« بَابٌ فُرِضَ الْحَجُّ … »), trois premières parties, 81 segments :
@@ -20,7 +20,11 @@
    v1.6 : unité 379 — parties haj-01-07 à -09, 58 segments : 44 lemmes du « ص » (t. 3, p. 91–117, Shamela 569/1200–1226),
           2 de plus par partage et 12 sans « ص », d'après al-Dardīr (t. 2, p. 36–43, Shamela 21604/586–593), contrôlés sur
           al-Kharashī (91), al-Mawwāq (21611), ʿUlaysh (21614) et le Mukhtaṣar seul (11355/98–99) (n° 2309 à 2339). La suite
-          est à détailler à partir de « وَخُطْبَةٌ بَعْدَ ظُهْرِ السَّابِعِ » (t. 3, p. 117). */
+          est à détailler à partir de « وَخُطْبَةٌ بَعْدَ ظُهْرِ السَّابِعِ » (t. 3, p. 117).
+   v1.7 : unité 388 — parties haj-01-10 à -14, 92 segments : 58 avec « ص » (61 lemmes, t. 3, p. 117–140, Shamela 569/1226–1249),
+          4 de plus par partage et 30 sans « ص », d'après al-Dardīr (t. 2, p. 43–54, Shamela 21604/593–604), contrôlés sur
+          al-Kharashī (91/684–698), al-Mawwāq (21611/1210–1240), ʿUlaysh (21614/795–822) et le Mukhtaṣar seul (11355/99–100)
+          (n° 2375 à 2411). Fin du premier faṣl. La suite est à détailler à partir de « فَصْلٌ حَرُمَ بِالْإِحْرَامِ » (t. 3, p. 140). */
 App.data.completerPlan({
   kutub: [
     {
@@ -340,6 +344,138 @@ App.data.completerPlan({
                 { id: "haj-01-09-29", titre: "Mais pas pour des tours en plus, ni pour ceux de l'adieu", titre_ar: "لَا تَطَوُّعٍ وَوَدَاعٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 43 (n° 2337) */
                 { id: "haj-01-09-30", titre: "Boire beaucoup d'eau de Zamzam, et en emporter", titre_ar: "وَكَثْرَةُ شُرْبِ مَاءِ زَمْزَمَ وَنَقْلُهُ" }, /* t. 3, p. 115 (n° 2338) */
                 { id: "haj-01-09-31", titre: "Faire ses trajets avec ses ablutions, propre et couvert", titre_ar: "وَلِلسَّعْيِ شُرُوطُ الصَّلَاةِ" } /* t. 3, p. 117 (n° 2339) */
+              ]
+            },
+            /* haj-01-10 — t. 3, p. 117–119 (569/1226–1228) — 7 segments avec « ص », 0 de plus par partage, 4 sans « ص » */
+            {
+              id: "haj-01-10",
+              titre: "De La Mecque à ʿArafa : Minā, puis le grand après-midi",
+              titre_ar: "مِنْ مَكَّةَ إلَى عَرَفَةَ",
+              masail: [
+                { id: "haj-01-10-01", titre: "Le septième jour, l'imam explique aux pèlerins ce qui les attend", titre_ar: "وَخُطْبَةٌ بَعْدَ ظُهْرِ السَّابِعِ بِمَكَّةَ وَاحِدَةٌ يُخْبِرُ فِيهَا بِالْمَنَاسِكِ" }, /* t. 3, p. 117 (n° 2375) */
+                { id: "haj-01-10-02", titre: "Partir à Minā, à temps pour y prier le ẓuhr", titre_ar: "وَخُرُوجُهُ لِمِنًى قَدْرَ مَا يُدْرِكُ بِهَا الظُّهْرَ" }, /* t. 3, p. 118 (n° 2376) */
+                { id: "haj-01-10-03", titre: "Y passer la nuit", titre_ar: "وَبَيَاتُهُ بِهَا" }, /* t. 3, p. 118 */
+                { id: "haj-01-10-04", titre: "Partir à ʿArafa une fois le soleil levé", titre_ar: "وَسَيْرُهُ لِعَرَفَةَ بَعْدَ الطُّلُوعِ" }, /* t. 3, p. 118 */
+                { id: "haj-01-10-05", titre: "S'installer d'abord à Namira", titre_ar: "وَنُزُولُهُ بِنَمِرَةَ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 43 */
+                { id: "haj-01-10-06", titre: "Écouter l'imam, après midi", titre_ar: "وَخُطْبَتَانِ بَعْدَ الزَّوَالِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 43 */
+                { id: "haj-01-10-07", titre: "Prier ensemble le ẓuhr et l'ʿasr", titre_ar: "ثُمَّ أُذِّنَ وَجَمَعَ بَيْنَ الظُّهْرَيْنِ إثْرَ الزَّوَالِ" }, /* t. 3, p. 118 (n° 2377) */
+                { id: "haj-01-10-08", titre: "Invoquer Dieu, humblement, jusqu'au coucher du soleil", titre_ar: "وَدُعَاءٌ وَتَضَرُّعٌ لِلْغُرُوبِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 44 */
+                { id: "haj-01-10-09", titre: "Être à ʿArafa avec ses ablutions", titre_ar: "وَوُقُوفُهُ بِوُضُوءٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 44 */
+                { id: "haj-01-10-10", titre: "S'y tenir sur sa monture", titre_ar: "وَرُكُوبُهُ بِهِ" }, /* t. 3, p. 119 (n° 2378) */
+                { id: "haj-01-10-11", titre: "Sinon debout, sauf si l'on est fatigué", titre_ar: "ثُمَّ قِيَامٌ إلَّا لِتَعَبٍ" } /* t. 3, p. 119 */
+              ]
+            },
+            /* haj-01-11 — t. 3, p. 119–125 (569/1228–1234) — 8 segments avec « ص », 1 de plus par partage, 3 sans « ص » */
+            {
+              id: "haj-01-11",
+              titre: "La nuit à Mouzdalifa",
+              titre_ar: "الْمُزْدَلِفَةُ وَالْمَشْعَرُ الْحَرَامُ",
+              masail: [
+                { id: "haj-01-11-01", titre: "Y prier les deux prières du soir", titre_ar: "وَصَلَاتُهُ بِمُزْدَلِفَةَ الْعِشَاءَيْنِ" }, /* t. 3, p. 119 */
+                { id: "haj-01-11-02", titre: "Y passer la nuit", titre_ar: "وَبَيَاتُهُ بِهَا" }, /* t. 3, p. 119 */
+                { id: "haj-01-11-03", titre: "Celui qui ne s'y arrête pas du tout doit une bête", titre_ar: "وَإِنْ لَمْ يَنْزِلْ فَالدَّمُ" }, /* t. 3, p. 119 */
+                { id: "haj-01-11-04", titre: "Réunir les deux prières et raccourcir, sauf si l'on habite là", titre_ar: "وَجَمَعَ وَقَصَرَ إلَّا أَهْلُهَا كَمِنًى وَعَرَفَةَ" }, /* t. 3, p. 120 (n° 2379) */
+                { id: "haj-01-11-05", titre: "Celui qui ne peut pas suivre les autres les prie en route, à la nuit tombée", titre_ar: "وَإِنْ عَجَزَ فَبَعْدَ الشَّفَقِ إنْ نَفَرَ مَعَ الْإِمَامِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 44 (n° 2380) */
+                { id: "haj-01-11-06", titre: "Celui qui n'était pas à ʿArafa avec l'imam prie chacune à son heure", titre_ar: "وَإِلَّا فَكُلٌّ لِوَقْتِهِ" }, /* t. 3, p. 125 (n° 2381) */
+                { id: "haj-01-11-07", titre: "Celles que l'on a priées avant d'arriver, on les refait", titre_ar: "وَإِنْ قُدِّمَتَا عَلَيْهِ أَعَادَهُمَا" }, /* t. 3, p. 125 */
+                { id: "haj-01-11-08", titre: "Repartir après la prière de l'aube, quand il fait encore sombre", titre_ar: "وَارْتِحَالُهُ بَعْدَ الصُّبْحِ مُغَلِّسًا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 45 */
+                { id: "haj-01-11-09", titre: "S'arrêter au Monument sacré pour invoquer Dieu, jusqu'à ce qu'il fasse clair", titre_ar: "وَوُقُوفُهُ بِالْمَشْعَرِ الْحَرَامِ يُكَبِّرُ وَيَدْعُو لِلْإِسْفَارِ" }, /* t. 3, p. 125 (n° 2382) */
+                { id: "haj-01-11-10", titre: "Tourné vers la Kaʿba", titre_ar: "وَاسْتِقْبَالُهُ بِهِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 45 */
+                { id: "haj-01-11-11", titre: "Pas après, ni avant la prière de l'aube", titre_ar: "وَلَا وُقُوفَ بَعْدَهُ وَلَا قَبْلَ الصُّبْحِ" }, /* t. 3, p. 125 */
+                { id: "haj-01-11-12", titre: "Presser l'allure dans la vallée de Mouḥassir", titre_ar: "وَإِسْرَاعٌ بِبَطْنِ مُحَسِّرٍ" } /* t. 3, p. 125 */
+              ]
+            },
+            /* haj-01-12 — t. 3, p. 125–131 (569/1234–1240) — 18 segments avec « ص », 1 de plus par partage, 8 sans « ص » */
+            {
+              id: "haj-01-12",
+              titre: "Le jour de la fête : les cailloux, la bête, les cheveux, le grand tour",
+              titre_ar: "أَعْمَالُ يَوْمِ النَّحْرِ",
+              masail: [
+                { id: "haj-01-12-01", titre: "Jeter ses cailloux sur la grande stèle dès l'arrivée à Minā", titre_ar: "وَرَمْيُهُ الْعَقَبَةَ حِينَ وُصُولِهِ وَإِنْ رَاكِبًا" }, /* t. 3, p. 125 (n° 2383) */
+                { id: "haj-01-12-02", titre: "Pour les autres stèles, y aller à pied", titre_ar: "وَالْمَشْيُ فِي غَيْرِهَا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 45 */
+                { id: "haj-01-12-03", titre: "Après elle, tout redevient permis, sauf les rapports conjugaux et la chasse", titre_ar: "وَحَلَّ بِهَا غَيْرُ نِسَاءٍ وَصَيْدٍ" }, /* t. 3, p. 126 (n° 2384) */
+                { id: "haj-01-12-04", titre: "Le parfum reste déconseillé", titre_ar: "وَكُرِهَ الطِّيبُ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 45 */
+                { id: "haj-01-12-05", titre: "Dire « Dieu est le plus grand » avec chaque caillou", titre_ar: "وَتَكْبِيرُهُ مَعَ كُلِّ حَصَاةٍ" }, /* t. 3, p. 126 */
+                { id: "haj-01-12-06", titre: "Les jeter l'un après l'autre, sans pause", titre_ar: "وَتَتَابُعُهَا" }, /* t. 3, p. 126 (n° 2385) */
+                { id: "haj-01-12-07", titre: "Ramasser ses cailloux, ne pas casser de pierres", titre_ar: "وَلَقْطُهَا" }, /* t. 3, p. 127 */
+                { id: "haj-01-12-08", titre: "Sacrifier sa bête avant midi", titre_ar: "وَذَبْحٌ قَبْلَ الزَّوَالِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 46 */
+                { id: "haj-01-12-09", titre: "Si elle s'est perdue, la chercher jusque vers midi", titre_ar: "وَطَلَبُ بَدَنَتِهِ لَهُ لِيَحْلِقَ" }, /* t. 3, p. 127 (n° 2386) */
+                { id: "haj-01-12-10", titre: "Puis se raser toute la tête", titre_ar: "ثُمَّ حَلْقُهُ وَلَوْ بِنُورَةٍ إنْ عَمَّ رَأْسَهُ" }, /* t. 3, p. 127 (n° 2387) */
+                { id: "haj-01-12-11", titre: "Raccourcir ses cheveux suffit", titre_ar: "وَالتَّقْصِيرُ مُجْزٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 46 (n° 2388) */
+                { id: "haj-01-12-12", titre: "La femme raccourcit, elle ne se rase pas", titre_ar: "وَهُوَ سُنَّةُ الْمَرْأَةِ" }, /* t. 3, p. 129 */
+                { id: "haj-01-12-13", titre: "De combien raccourcir, pour la femme et pour l'homme", titre_ar: "تَأْخُذُ قَدْرَ الْأُنْمُلَةِ وَالرَّجُلُ مِنْ قُرْبِ أَصْلِهِ" }, /* t. 3, p. 129 */
+                { id: "haj-01-12-14", titre: "Puis aller faire le grand tour", titre_ar: "ثُمَّ يُفِيضُ" }, /* t. 3, p. 129 */
+                { id: "haj-01-12-15", titre: "Après lui, tout redevient permis, si l'on s'est rasé", titre_ar: "وَحَلَّ بِهِ مَا بَقِيَ إنْ حَلَقَ" }, /* t. 3, p. 129 (n° 2389) */
+                { id: "haj-01-12-16", titre: "Des rapports conjugaux avant de se raser obligent à une bête ; la chasse, non", titre_ar: "وَإِنْ وَطِئَ قَبْلَهُ فَدَمٌ بِخِلَافِ الصَّيْدِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 47 */
+                { id: "haj-01-12-17", titre: "Rentrer chez soi sans s'être rasé oblige aussi à une bête", titre_ar: "كَتَأْخِيرِ الْحَلْقِ لِبَلَدِهِ" }, /* t. 3, p. 130 (n° 2390) */
+                { id: "haj-01-12-18", titre: "Retarder le grand tour jusqu'au mois suivant aussi", titre_ar: "أَوْ الْإِفَاضَةِ لِلْمُحَرَّمِ" }, /* t. 3, p. 130 (n° 2391) */
+                { id: "haj-01-12-19", titre: "Jeter un caillou, ou tous, la nuit au lieu du jour : une bête", titre_ar: "وَرَمْيِ كُلِّ حَصَاةٍ أَوْ الْجَمِيعِ لِلَّيْلِ" }, /* t. 3, p. 130 */
+                { id: "haj-01-12-20", titre: "Même pour un petit enfant ou pour quelqu'un qui ne peut pas", titre_ar: "وَإِنْ لِصَغِيرٍ لَا يُحْسِنُ الرَّمْيَ أَوْ عَاجِزٍ" }, /* t. 3, p. 130 */
+                { id: "haj-01-12-21", titre: "Celui qui ne peut pas les fait jeter par un autre", titre_ar: "وَيَسْتَنِيبُ فَيَتَحَرَّى وَقْتَ الرَّمْيِ وَيُكَبِّرُ" }, /* t. 3, p. 130 (n° 2392) */
+                { id: "haj-01-12-22", titre: "S'il guérit à temps, il les jette lui-même", titre_ar: "وَأَعَادَ إنْ صَحَّ قَبْلَ الْفَوَاتِ بِالْغُرُوبِ مِنْ الرَّابِعِ" }, /* t. 3, p. 131 */
+                { id: "haj-01-12-23", titre: "On peut se rattraper jusqu'au coucher du soleil du quatrième jour", titre_ar: "وَقَضَاءُ كُلٍّ إلَيْهِ وَاللَّيْلُ قَضَاءٌ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 48 */
+                { id: "haj-01-12-24", titre: "Celui qui peut jeter mais pas marcher se fait porter", titre_ar: "وَحُمِلَ مُطِيقٌ وَرَمَى" }, /* sans « ص » ; al-Dardīr, t. 2, p. 48 (n° 2393) */
+                { id: "haj-01-12-25", titre: "On ne jette pas son caillou dans la main d'un autre", titre_ar: "وَلَا يَرْمِي فِي كَفِّ غَيْرِهِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 48 */
+                { id: "haj-01-12-26", titre: "Se raser, ou faire le grand tour, avant de jeter ses cailloux", titre_ar: "وَتَقْدِيمُ الْحَلْقِ أَوْ الْإِفَاضَةِ عَلَى الرَّمْيِ" }, /* t. 3, p. 131 */
+                { id: "haj-01-12-27", titre: "Pour le reste, changer l'ordre n'oblige à rien", titre_ar: "لَا إنْ خَالَفَ فِي غَيْرٍ" } /* t. 3, p. 131 */
+              ]
+            },
+            /* haj-01-13 — t. 3, p. 131–136 (569/1240–1245) — 12 segments avec « ص », 0 de plus par partage, 13 sans « ص » */
+            {
+              id: "haj-01-13",
+              titre: "Les jours de Minā : les nuits et les trois stèles",
+              titre_ar: "أَيَّامُ مِنًى وَرَمْيُ الْجِمَارِ",
+              masail: [
+                { id: "haj-01-13-01", titre: "Revenir dormir à Minā, trois nuits", titre_ar: "وَعَادَ لِلْمَبِيتِ بِمِنًى فَوْقَ الْعَقَبَةِ ثَلَاثًا" }, /* t. 3, p. 131 (n° 2394) */
+                { id: "haj-01-13-02", titre: "Manquer la plus grande partie d'une nuit oblige à une bête", titre_ar: "وَإِنْ تَرَكَ جُلَّ لَيْلَةٍ فَدَمٌ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 49 */
+                { id: "haj-01-13-03", titre: "Deux nuits suffisent à celui qui est pressé", titre_ar: "أَوْ لَيْلَتَيْنِ إنْ تَعَجَّلَ وَلَوْ بَاتَ بِمَكَّةَ أَوْ مَكِّيًّا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 49 */
+                { id: "haj-01-13-04", titre: "À condition de partir avant le coucher du soleil", titre_ar: "قَبْلَ الْغُرُوبِ مِنْ الثَّانِي فَيَسْقُطُ عَنْهُ رَمْيُ الثَّالِثِ" }, /* t. 3, p. 132 */
+                { id: "haj-01-13-05", titre: "Les bergers ont le droit de partir et de revenir le troisième jour", titre_ar: "وَرُخِّصَ لِرَاعٍ بَعْدَ الْعَقَبَةِ أَنْ يَنْصَرِفَ وَيَأْتِيَ الثَّالِثَ فَيَرْمِيَ لِلْيَوْمَيْنِ" }, /* t. 3, p. 132 */
+                { id: "haj-01-13-06", titre: "Les plus faibles peuvent quitter Mouzdalifa pendant la nuit", titre_ar: "وَتَقْدِيمُ الضَّعَفَةِ فِي الرَّدِّ لِلْمُزْدَلِفَةِ" }, /* t. 3, p. 133 */
+                { id: "haj-01-13-07", titre: "L'étape d'al-Mouḥaṣṣab : on peut la laisser, sauf si l'on sert d'exemple", titre_ar: "وَتَرْكُ التَّحْصِيبِ لِغَيْرِ مُقْتَدًى بِهِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 50 */
+                { id: "haj-01-13-08", titre: "Chaque jour, les trois stèles, la grande en dernier", titre_ar: "وَرَمَى كُلَّ يَوْمٍ الثَّلَاثَ وَخَتَمَ بِالْعَقَبَةِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 50 (n° 2395) */
+                { id: "haj-01-13-09", titre: "De midi au coucher du soleil", titre_ar: "مِنْ الزَّوَالِ لِلْغُرُوبِ" }, /* t. 3, p. 133 */
+                { id: "haj-01-13-10", titre: "Avec quoi : une petite pierre", titre_ar: "وَصِحَّتُهُ بِحَجَرٍ كَحَصَى الْخَذْفِ" }, /* t. 3, p. 133 (n° 2396) */
+                { id: "haj-01-13-11", titre: "Il faut la jeter, et vers la stèle", titre_ar: "وَرَمْيٍ وَإِنْ بِمُتَنَجِّسٍ عَلَى الْجَمْرَةِ" }, /* t. 3, p. 133 (n° 2397) */
+                { id: "haj-01-13-12", titre: "Elle a d'abord touché autre chose", titre_ar: "وَإِنْ أَصَابَتْ غَيْرَهَا إنْ ذَهَبَتْ بِقُوَّةٍ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 50 (n° 2398) */
+                { id: "haj-01-13-13", titre: "Elle est tombée avant la stèle", titre_ar: "لَا دُونَهَا وَإِنْ أَطَارَتْ غَيْرَهَا لَهَا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 50 */
+                { id: "haj-01-13-14", titre: "Ni terre, ni métal", titre_ar: "وَلَا طِينٌ وَمَعْدِنٌ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 50 (n° 2399) */
+                { id: "haj-01-13-15", titre: "Le caillou resté coincé dans la stèle : les savants hésitent", titre_ar: "وَفِي إجْزَاءِ مَا وَقَفَ بِالْبِنَاءِ تَرَدُّدٌ" }, /* t. 3, p. 134 */
+                { id: "haj-01-13-16", titre: "Il faut suivre l'ordre des trois stèles", titre_ar: "وَبِتَرَتُّبِهِنَّ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 51 */
+                { id: "haj-01-13-17", titre: "Celui qui a oublié une stèle", titre_ar: "وَأَعَادَ مَا حَضَرَ بَعْدَ الْمَنْسِيَّةِ وَمَا بَعْدَهَا فِي يَوْمِهَا فَقَطْ" }, /* t. 3, p. 134 */
+                { id: "haj-01-13-18", titre: "Ne pas traîner entre deux jets", titre_ar: "وَنُدِبَ تَتَابُعُهُ" }, /* t. 3, p. 134 */
+                { id: "haj-01-13-19", titre: "Celui qui n'a jeté que cinq cailloux à chaque stèle", titre_ar: "فَإِنْ رَمَى بِخَمْسٍ خَمْسٍ اعْتَدَّ بِالْخَمْسِ الْأُوَلِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 51 */
+                { id: "haj-01-13-20", titre: "Celui à qui il manque un caillou, sans savoir où", titre_ar: "وَإِنْ لَمْ يَدْرِ مَوْضِعَ حَصَاةٍ اعْتَدَّ بِسِتٍّ مِنْ الْأُولَى" }, /* sans « ص » ; al-Dardīr, t. 2, p. 51 */
+                { id: "haj-01-13-21", titre: "Jeter pour soi et pour un enfant", titre_ar: "وَأَجْزَأَ عَنْهُ وَعَنْ صَبِيٍّ وَلَوْ حَصَاةً حَصَاةً" }, /* sans « ص » ; al-Dardīr, t. 2, p. 52 (n° 2400) */
+                { id: "haj-01-13-22", titre: "Le premier jour, le meilleur moment est après le lever du soleil", titre_ar: "وَرَمْيُ الْعَقَبَةِ أَوَّلَ يَوْمٍ طُلُوعَ الشَّمْسِ" }, /* t. 3, p. 136 (n° 2401) */
+                { id: "haj-01-13-23", titre: "Les autres jours, juste après midi, avant de prier", titre_ar: "وَإِلَّا إثْرَ الزَّوَالِ قَبْلَ الظُّهْرِ" }, /* t. 3, p. 136 */
+                { id: "haj-01-13-24", titre: "S'arrêter longuement après les deux premières stèles pour invoquer Dieu", titre_ar: "وَوُقُوفُهُ إثْرَ الْأُولَيَيْنِ قَدْرَ إسْرَاعِ الْبَقَرَةِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 52 */
+                { id: "haj-01-13-25", titre: "Où se placer après la deuxième", titre_ar: "وَتَيَاسُرُهُ فِي الثَّانِيَةِ" } /* sans « ص » ; al-Dardīr, t. 2, p. 52 */
+              ]
+            },
+            /* haj-01-14 — t. 3, p. 136–140 (569/1245–1249) — 13 segments avec « ص », 2 de plus par partage, 2 sans « ص » */
+            {
+              id: "haj-01-14",
+              titre: "Quitter Minā, puis La Mecque : les tours d'adieu",
+              titre_ar: "التَّحْصِيبُ وَطَوَافُ الْوَدَاعِ",
+              masail: [
+                { id: "haj-01-14-01", titre: "En rentrant de Minā, s'arrêter à al-Mouḥaṣṣab pour quatre prières", titre_ar: "وَتَحْصِيبُ الرَّاجِعِ لِيُصَلِّيَ أَرْبَعَ صَلَوَاتٍ" }, /* t. 3, p. 136 (n° 2402) */
+                { id: "haj-01-14-02", titre: "Celui qui part loin fait les tours d'adieu", titre_ar: "وَطَوَافُ الْوَدَاعِ إنْ خَرَجَ لِكَالْجُحْفَةِ لَا كَالتَّنْعِيمِ" }, /* t. 3, p. 137 */
+                { id: "haj-01-14-03", titre: "Même un enfant", titre_ar: "وَإِنْ صَغِيرًا" }, /* t. 3, p. 137 */
+                { id: "haj-01-14-04", titre: "Le grand tour, ou ceux d'une ʿoumra, peuvent en tenir lieu", titre_ar: "وَتَأَدَّى بِالْإِفَاضَةِ وَالْعُمْرَةِ" }, /* t. 3, p. 137 (n° 2403) */
+                { id: "haj-01-14-05", titre: "On ne s'en va pas à reculons", titre_ar: "وَلَا يَرْجِعُ الْقَهْقَرَى" }, /* t. 3, p. 137 */
+                { id: "haj-01-14-06", titre: "S'attarder une partie de la journée les annule ; une petite affaire, non", titre_ar: "وَبَطَلَ بِإِقَامَةِ بَعْضِ يَوْمٍ بِمَكَّةَ لَا بِشُغْلٍ خَفَّ" }, /* t. 3, p. 138 (n° 2404) */
+                { id: "haj-01-14-07", titre: "Celui qui les a manqués revient, s'il ne risque pas de perdre son groupe", titre_ar: "وَرَجَعَ لَهُ إنْ لَمْ يَخَفْ فَوَاتَ أَصْحَابِهِ" }, /* t. 3, p. 138 (n° 2405) */
+                { id: "haj-01-14-08", titre: "Le transporteur et le proche attendent la femme qui a ses règles", titre_ar: "وَحُبِسَ الْكَرِيُّ وَالْوَلِيُّ لِحَيْضٍ أَوْ نِفَاسٍ قَدْرَهُ" }, /* t. 3, p. 138 (n° 2406) */
+                { id: "haj-01-14-08b", titre: "Si la route est sûre", titre_ar: "وَقُيِّدَ إنْ أُمِنَ" }, /* t. 3, p. 138 (n° 2407) */
+                { id: "haj-01-14-09", titre: "Le groupe attend un jour ou deux", titre_ar: "وَالرُّفْقَةُ فِي كَيَوْمَيْنِ" }, /* t. 3, p. 138 */
+                { id: "haj-01-14-10", titre: "Il est déconseillé de jeter un caillou qui a déjà servi", titre_ar: "وَكُرِهَ رَمْيٌ بِمَرْمِيٍّ بِهِ" }, /* t. 3, p. 139 */
+                { id: "haj-01-14-11", titre: "Des mots à éviter : « la visite », pour le grand tour", titre_ar: "كَأَنْ يُقَالَ لِلْإِفَاضَةِ طَوَافُ الزِّيَارَةِ" }, /* t. 3, p. 139 (n° 2408) */
+                { id: "haj-01-14-12", titre: "Et « nous avons visité sa tombe », pour le Prophète", titre_ar: "أَوْ زُرْنَا قَبْرَهُ" }, /* t. 3, p. 139 */
+                { id: "haj-01-14-13", titre: "Ne pas entrer dans la Kaʿba avec ses sandales", titre_ar: "وَرُقِيُّ الْبَيْتِ أَوْ عَلَيْهِ أَوْ عَلَى مِنْبَرِهِ بِنَعْلٍ" }, /* t. 3, p. 139 (n° 2409) */
+                { id: "haj-01-14-14", titre: "Mais on peut les garder pour les tours et dans le demi-cercle", titre_ar: "بِخِلَافِ الطَّوَافِ وَالْحِجْرِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 54 (n° 2410) */
+                { id: "haj-01-14-15", titre: "Porter quelqu'un pendant ses tours : on ne compte pas les mêmes tours pour deux", titre_ar: "وَإِنْ قَصَدَ بِطَوَافِهِ نَفْسَهُ مَعَ مَحْمُولِهِ لَمْ يُجْزِ عَنْ وَاحِدٍ مِنْهُمَا" }, /* t. 3, p. 140 (n° 2411) */
+                { id: "haj-01-14-16", titre: "Pour les trajets, oui", titre_ar: "وَأَجْزَأَ السَّعْيُ عَنْهُمَا كَمَحْمُولَيْنِ فِيهِمَا" } /* sans « ص » ; al-Dardīr, t. 2, p. 54 */
               ]
             }
           ]
