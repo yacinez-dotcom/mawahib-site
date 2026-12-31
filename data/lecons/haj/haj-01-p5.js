@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 5 — v1.1
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 5 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p4.js — haj-01-04 (entrer en état de pèlerinage : quand, et où), à partir de la fiche 26.
@@ -7,7 +7,10 @@
           (21611/1139–1142), ʿUlaysh (21614/755), at-Tawḍīḥ (14442/1027–1029). Fin de la partie haj-01-04.
    v1.1 : unité 369 — haj-01-05-01 à -08 (Mawāhib, t. 3, p. 44–48 ; al-Dardīr / al-Dasūqī, t. 2, p. 26–27)
           (2026-12-31) ; n° 2202 à 2215 ; témoins : al-Kharashī et al-ʿAdawī (91/660–662), al-Mawwāq (21611/1142–1145),
-          ʿUlaysh (21614/755–758), at-Tawḍīḥ (14442/1013, 1047–1049). */
+          ʿUlaysh (21614/755–758), at-Tawḍīḥ (14442/1013, 1047–1049).
+   v1.2 : unité 370 — haj-01-05-09 à -15 (Mawāhib, t. 3, p. 48–51 ; al-Dardīr / al-Dasūqī, t. 2, p. 27–28)
+          (2026-12-31) ; n° 2216 à 2224 ; témoins : al-Kharashī et al-ʿAdawī (91/662–664), al-Mawwāq (21611/1146–1149),
+          ʿUlaysh (21614/758–760), at-Tawḍīḥ (14442/1035–1039, 1047). */
 App.data.ajouterFiches([
   /* Unité 368 — haj-01-04-26 à -30 et synthèse : revenir au lieu d'entrée que l'on a passé */
   {
@@ -683,6 +686,408 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 27 (Shamela 21604, page 577) ; témoins : al-Kharashī et al-ʿAdawī (91/662) ; al-Mawwāq (21611/1144–1145) ; ʿUlaysh (21614/758) ; at-Tawḍīḥ (14442/1048–1049)."
     ],
     verification: "verifie"
+  },
+  /* Unité 370 — haj-01-05-09 à -15 : ce qui ne compte pas, la meilleure façon, réunir la ʿoumra et le pèlerinage */
+  {
+    id: "haj-01-05-09",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 9,
+    titre: "Ajouter une ʿoumra à un pèlerinage déjà commencé ne compte pas ; en commencer deux à la fois, non plus",
+    titre_ar: "وَلَغَا عُمْرَةٌ عَلَيْهِ كَالثَّانِي فِي حَجَّتَيْنِ أَوْ عُمْرَتَيْنِ",
+    objectif: "Savoir ce qui se passe quand on veut ajouter une ʿoumra à son pèlerinage, ou en faire deux d'un coup.",
+    matn: "وَلَغَا عُمْرَةٌ عَلَيْهِ كَالثَّانِي فِي حَجَّتَيْنِ أَوْ عُمْرَتَيْنِ",
+    regle_pratique: "Tu as commencé un pèlerinage ? N'y ajoute pas une ʿoumra en route : elle ne compterait pas. Ne commence pas non plus deux pèlerinages ou deux ʿoumras à la fois : tu n'en ferais qu'un. Termine d'abord, et fais ta ʿoumra après.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Celui qui l'a fait quand même ne doit rien pour ce qu'il a ajouté : ni bête, ni rattrapage. Il continue simplement ce qu'il avait commencé."
+    },
+    explication: "On est là-bas, on a le cœur grand, on voudrait tout prendre. Pourquoi pas deux d'un coup ? Parce que cela n'ajoute rien. Les savants donnent une image de poids : le pèlerinage est fort, la ʿoumra est plus légère. On peut poser le lourd sur le léger : ajouter un pèlerinage à une ʿoumra, cela marche, tu le verras à la fiche 13b. Mais le léger ne se pose pas sur le lourd. Et deux choses pareilles ? La première donne déjà tout ce que la seconde aurait donné. La bonne nouvelle, c'est que cette erreur ne coûte rien. Tu n'as pas cassé ton pèlerinage. Il est toujours là, il t'attend.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "Il déconseille d'ajouter à un pèlerinage un autre pèlerinage ou une ʿoumra. Celui qui l'a fait a mal agi ; il continue et ne doit rien.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Dans l'école, on considère que celui-là n'a pas réuni les deux.", statut: "non_precise" },
+      { auteur: "Le cadi ʿAbd al-Wahhāb (par al-Lakhmī, dans at-Tawḍīḥ)", avis: "Il rapporte deux avis sur ce que l'on a ajouté en vain : le rattraper plus tard, ou non.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : l'ajout est sans effet, « لِضَعْفِهَا وَقُوَّتِهِ », parce que la ʿoumra est faible et le pèlerinage fort (al-Dardīr). Al-Dasūqī précise : elle n'a même pas commencé, et l'on ne doit rien du tout.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Vouloir les deux ensemble, dès le premier instant, c'est autre chose : c'est permis, et cela compte. Voir la fiche 13 (al-ʿAdawī)."
+    ],
+    divergences: [],
+    exemple: "Justine a une idée. Elle la chuchote à sa voisine de tente, comme un secret. « Demain, je glisse une ʿoumra au milieu. Pour maman. » La voisine se redresse sur un coude. « Au milieu de quoi ? » « De mon pèlerinage. » « Elle ne prendra pas. » « Mais c'est pour maman ! » La voisine cherche sa main dans le noir. « Finis celui-ci. Et après, tu lui en fais une entière, toute à elle. » Justine réfléchit longtemps. « Entière, dit-elle, c'est mieux. »",
+    erreurs_frequentes: [
+      "Croire que deux intentions donnent deux pèlerinages.",
+      "Avoir peur d'avoir gâché son pèlerinage en y ajoutant quelque chose."
+    ],
+    termes: [
+      { ar: "لَغْو", translit: "laghw", def: "Sans effet : acte qui ne compte pas et doit être refait (al-Dardīr, à propos du witr prié trop tôt)." },
+      { ar: "عُمْرَة", translit: "ʿoumra", def: "Visite de la Kaʿba : les sept tours et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage, sans se tenir à ʿArafa." },
+      { ar: "إِرْدَافُ الْحَجِّ", translit: "irdâfou l-hajj", def: "Ajouter un pèlerinage à une ʿoumra que l'on a déjà commencée ; on réunit alors les deux." }
+    ],
+    quiz: [
+      { q: "Tu es en plein pèlerinage et tu décides d'y ajouter une ʿoumra. Que vaut cet ajout ?", choix: ["Il compte double", "Il annule le pèlerinage", "Il ne compte pas", "Il oblige à une bête"], bonne: 2, explication: "« فَإِنَّ الْعُمْرَةَ لَغْوٌ » (al-Ḥaṭṭāb)." },
+      { q: "Quelqu'un commence deux pèlerinages en même temps. Combien en fait-il ?", choix: ["Un seul", "Deux", "Aucun", "Un, et une ʿoumra"], bonne: 0, explication: "« فَإِنَّهُ يَلْزَمُهُ حَجَّةٌ وَاحِدَةٌ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Justine a quand même ajouté sa ʿoumra. Que doit-elle maintenant ?", choix: ["Une bête", "Refaire son pèlerinage", "Jeûner dix jours", "Rien : elle continue son pèlerinage"], bonne: 3, explication: "« وَلْيَتَمَادَ عَلَى حَجِّهِ، وَلَا يَلْزَمُهُ شَيْءٌ فِيمَا أَرْدَفَهُ » (al-Moudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "48" },
+    alertes: [
+      "Texte de Mawāhib (569/1157) : « وَأَلْغَى عُمْرَةٌ » ; lire « وَلَغَا عُمْرَةٌ », comme al-Dardīr. Même sens (n° 2130).",
+      "Texte de Mawāhib (569/1157) : « أَوَّلَ دُخُولِهِ مَكَّةَ بِعَرَفَةَ » (« en entrant à La Mecque, à ʿArafa ») ; lire sans doute « أَوْ بِعَرَفَةَ », « ou à ʿArafa » : ce sont deux moments différents (n° 2216). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 27 (Shamela 21604, page 577) ; témoins : al-Kharashī et al-ʿAdawī (91/662) ; al-Mawwāq (21611/1146) ; ʿUlaysh (21614/758–759) ; at-Tawḍīḥ (14442/1037, 1039)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-05-10",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 10,
+    titre: "On ne sort pas de l'état de pèlerinage en y renonçant",
+    titre_ar: "وَرَفْضُهُ",
+    objectif: "Savoir si l'on peut arrêter un pèlerinage ou une ʿoumra en décidant de renoncer.",
+    matn: "وَرَفْضُهُ",
+    regle_pratique: "Tu ne peux pas sortir de l'état de pèlerinage en te disant « j'arrête ». Tu y es toujours, avec tous ses interdits. Continue et termine ce que tu as commencé.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Y avoir renoncé dans son cœur ne coûte rien et ne change rien. Mais si l'on a renoncé pendant les tours ou les trajets, ceux-là ne comptent pas : on les refait."
+    },
+    explication: "Il y a des heures où l'on n'en peut plus. La chaleur, la foule, les pieds en sang. On pose son sac et l'on dit : « C'est fini, j'arrête. » On comprend. Mais on n'en sort pas comme cela. On sort de la prière en y renonçant, du jeûne aussi. Du pèlerinage, non. C'est rassurant, quand on y pense : un moment de découragement ne détruit pas ce que tu as construit. Demain matin tu te lèveras, et ton pèlerinage sera encore là. Une précision quand même : les tours que tu faisais en ayant décidé d'arrêter, ceux-là, il faut les refaire. Un geste sans cœur ne compte pas ; mais l'ensemble, lui, tient bon.",
+    aqwal: [
+      { auteur: "al-Kharashī", avis: "Renoncer au pèlerinage ne lui fait rien, au contraire de la prière et du jeûne.", statut: "mashhur" },
+      { auteur: "ʿAbd al-Ḥaqq (par al-Dasūqī)", avis: "Celui qui renonce, puis fait les gestes demandés, n'a rien perdu. Mais les tours faits pendant qu'il renonçait sont comme s'il ne les avait pas faits.", statut: "non_precise" },
+      { auteur: "Mālik et les grands savants (par Sanad, cité par al-Mawwāq)", avis: "Celui qui y renonce sans raison est toujours en état de pèlerinage.", statut: "non_precise" },
+      { auteur: "Dāwoūd (par Sanad, cité par al-Mawwāq)", avis: "Il n'est pas de cet avis.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : le renoncement est sans effet, « وَلَوْ حَصَلَ الرَّفْضُ فِي الْأَثْنَاءِ », même s'il arrive au milieu (al-Dardīr).",
+    tarjih_hattab: "Pour al-Ḥaṭṭāb, une seule chose y met fin de cette façon : quitter l'islam. Il renvoie au passage où il en parle.",
+    tanbihat: [
+      "Pas besoin de remettre une nouvelle intention pour la suite : la première tient toujours (al-ʿAdawī)."
+    ],
+    divergences: [],
+    exemple: "Valentin est assis par terre, le dos contre un mur, les sandales à la main. « J'arrête », dit-il. Personne ne répond. Son père s'assoit à côté de lui, avec une bouteille d'eau. Ils regardent passer les gens. « J'ai dit que j'arrêtais. » « J'ai entendu. » « Alors je peux me changer ? » « Non. » « Pourquoi ? » « Parce que toi, tu as arrêté. Mais lui, il continue. » Valentin boit. Il boit longtemps. Puis il remet une sandale. « Il est têtu », dit-il.",
+    erreurs_frequentes: [
+      "Se rhabiller et se parfumer parce que l'on a décidé d'arrêter.",
+      "Croire qu'un moment de découragement a tout annulé."
+    ],
+    termes: [
+      { ar: "رَفْض", translit: "rafḍ", def: "Rejet d'un acte d'adoration : l'intention de l'annuler." },
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
+      { ar: "لَغْو", translit: "laghw", def: "Sans effet : acte qui ne compte pas et doit être refait (al-Dardīr, à propos du witr prié trop tôt)." }
+    ],
+    quiz: [
+      { q: "Tu décides d'abandonner ton pèlerinage. Que se passe-t-il ?", choix: ["Il est annulé", "Rien : tu es toujours en état de pèlerinage", "Il devient une ʿoumra", "Tu dois une bête"], bonne: 1, explication: "« أَنَّ رَفْضَ الْإِحْرَامِ لَغْوٌ لَا يُعْتَدُّ بِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Et si tu y as renoncé pendant que tu faisais tes sept tours ?", choix: ["Tout est perdu", "Tes tours comptent double", "Tu passes aux trajets", "Tu refais ces tours, et le reste tient"], bonne: 3, explication: "« اُرْتُفِضَ ذَلِكَ الْفِعْلُ فَقَطْ » (al-Dasūqī)." },
+      { q: "Mise en situation : Valentin a dit « j'arrête » à midi. Le soir, on lui tend du parfum. Peut-il en mettre ?", choix: ["Non, il est toujours en état de pèlerinage", "Oui, il a arrêté", "Oui, après une douche", "Oui, contre une bête"], bonne: 0, explication: "« فَيَجِبُ إتْمَامُهُ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "48–49" },
+    alertes: [
+      "Texte de Mawāhib (569/1157) : « وَرَفَضَهُ » (« et il y a renoncé ») ; lire « وَرَفْضُهُ », « et son renoncement », comme al-Dardīr (n° 2131). Le sens change.",
+      "Texte d'al-ʿAdawī (91/663) : « إنَّمَا نَفَى مَوَاضِعَ يَأْتِيهَا » (« il a nié ») ; lire « رَفَضَ », « il a renoncé à » (al-Mawwāq, 21611/1147) (n° 2217). Le sens change.",
+      "Texte d'al-Mawwāq (21611/1147) : « لَمْ يُحْمَلْ لِرَفْضِهِ حُكْمٌ … رَافِضٌ بَعْدُ » ; lire « لَمْ يَحْصُلْ … يُعَدُّ », « son renoncement n'a aucun effet… il est compté comme » (al-Dasūqī ; ʿUlaysh) (n° 2218). Le sens change.",
+      "Celui qu'une maladie ou un ennemi empêche de continuer, c'est un autre sujet : Khalīl en parle plus loin.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 27 (Shamela 21604, page 577) ; témoins : al-Kharashī et al-ʿAdawī (91/663) ; al-Mawwāq (21611/1146–1147) ; ʿUlaysh (21614/759)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-05-11",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 11,
+    titre: "« Je fais comme Zayd » : cette intention est-elle permise ? Les savants hésitent",
+    titre_ar: "وَفِي كَإِحْرَامِ زَيْدٍ تَرَدُّدٌ",
+    objectif: "Savoir si l'on peut entrer en état de pèlerinage « comme » quelqu'un d'autre.",
+    matn: "وَفِي كَإِحْرَامِ زَيْدٍ تَرَدُّدٌ",
+    regle_pratique: "Tu peux entrer en état de pèlerinage en te disant « je fais comme Zayd », même sans savoir ce qu'il fait. Demande-le-lui ensuite, et suis-le. S'il n'avait rien commencé, tu choisis toi-même.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Si l'on n'arrive pas à savoir ce que Zayd avait commencé, on est quand même en état de pèlerinage, et l'on choisit."
+    },
+    explication: "Est-ce sérieux, de commencer un si grand acte en copiant son voisin ? Certains ont trouvé que non : l'intention doit être ferme, et celle-là est floue. Mais regarde qui l'a fait. ʿAlī et Aboū Moūsā arrivaient du Yémen. Ils ne savaient pas ce que le Prophète avait commencé. Ils ont dit : « comme lui ». Et il l'a accepté. L'intention n'est donc pas si floue : tu sais très bien ce que tu veux, tu veux faire comme lui. Il te manque seulement le nom de la chose. Attention, tu ne copies que la façon de faire. Que ce soit ton pèlerinage obligatoire ou un pèlerinage en plus, cela te regarde, toi.",
+    aqwal: [
+      { auteur: "Ashhab (par at-Tawḍīḥ, d'après Sanad)", avis: "C'est permis.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Qourṭoubī, dans al-Moufhim, cité par al-Ḥaṭṭāb)", avis: "Ce n'est pas permis.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Si l'on découvre que Zayd n'avait rien commencé, on est entré sans préciser, et l'on choisit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé par al-Dasūqī. Al-Dardīr laisse les deux avis ; al-Dasūqī tranche : « الْمُعْتَمَدَ مِنْ الْقَوْلَيْنِ الْقَوْلُ بِالْجَوَازِ », l'avis retenu est que c'est permis. ʿUlaysh dit de même.",
+    tarjih_hattab: "Pour al-Ḥaṭṭāb, c'est le premier avis qui paraît juste : c'est valable. Si Zayd est mort, ou n'avait rien précisé, il pense que l'on choisit aussi ; il n'a pas trouvé de texte de l'école sur ce point.",
+    tanbihat: [
+      "On suit Zayd dans la façon de faire seulement. Pour le reste, obligatoire ou en plus, chacun garde sa propre intention (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb explique le mot de Khalīl par une hésitation des savants tardifs sur ce que dit l'école. Al-Dasūqī répond qu'il s'agit simplement de deux avis : l'un d'Ashhab, l'autre de Mālik."
+    ],
+    exemple: "« Tu as mis quelle intention, toi ? » demande Zacharie. « La même que mon grand frère », dit Sylvain. « Et c'est laquelle ? » « Aucune idée. Il est dans l'autre car. » Zacharie éclate de rire. Sylvain hausse les épaules. « Quand il fait quelque chose, c'est bien fait. » À l'arrêt suivant, il court le long des vitres, frappe à l'une d'elles, parle avec les mains, revient essoufflé. « Pèlerinage seul ! » crie-t-il. Et il a l'air de quelqu'un qui vient d'apprendre son propre nom.",
+    erreurs_frequentes: [
+      "Commencer ses tours sans être allé demander.",
+      "Croire que l'on copie aussi le caractère obligatoire, ou non, de son pèlerinage."
+    ],
+    termes: [
+      { ar: "تَرَدُّد", translit: "taraddoud", def: "Hésitation, perplexité. Chez Khalīl : hésitation des savants tardifs, sur la transmission des anciens ou faute de texte des anciens." },
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." },
+      { ar: "الْإِحْرَامُ الْمُبْهَمُ", translit: "al-ihrâmou l-moubham", def: "Entrer en état de pèlerinage sans préciser si c'est pour le pèlerinage, pour la ʿoumra, ou pour les deux." }
+    ],
+    quiz: [
+      { q: "Tu as dit « comme Zayd », et tu apprends que Zayd n'avait rien commencé. Où en es-tu ?", choix: ["Je n'ai rien commencé non plus", "Je dois une bête", "Je suis en état de pèlerinage, et je choisis", "J'attends que Zayd commence"], bonne: 2, explication: "« فَإِحْرَامُهُ يَقَعُ مُطْلَقًا وَيُعَيِّنُهُ بِمَا شَاءَ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Qui a fait ainsi, et le Prophète l'a accepté ?", choix: ["Mālik et Ashhab", "ʿAlī et Aboū Moūsā", "Les habitants de La Mecque", "Personne"], bonne: 1, explication: "« إهْلَالِ عَلِيٍّ وَأَبِي مُوسَى » (hadith d'al-Boukhārī, par ʿUlaysh)." },
+      { q: "Mise en situation : le frère de Sylvain fait un pèlerinage en plus. Sylvain, lui, n'a jamais fait l'obligatoire. Lequel fait-il ?", choix: ["Un pèlerinage en plus, comme son frère", "Aucun", "Les deux", "Celui qu'il a voulu faire, lui"], bonne: 3, explication: "« أَمَّا كُلُّ شَخْصٍ، فَهُوَ عَلَى مَا نَوَاهُ مِنْ فَرْضٍ وَنَفْلٍ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "49" },
+    alertes: [
+      "Al-Dasūqī (21604/577) attribue à al-Māzarī le récit de l'interdiction par Mālik. Mawāhib, at-Tawḍīḥ et ʿUlaysh nomment l'auteur d'al-Moufhim, al-Qourṭoubī. Nous suivons ces trois textes.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 27 (Shamela 21604, page 577) ; témoins : al-Kharashī et al-ʿAdawī (91/663) ; al-Mawwāq (21611/1147) ; ʿUlaysh (21614/759) ; at-Tawḍīḥ (14442/1047)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-05-12",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 12,
+    titre: "La meilleure façon : le pèlerinage seul",
+    titre_ar: "وَنُدِبَ إفْرَادٌ",
+    objectif: "Connaître la façon de faire le pèlerinage que l'école préfère.",
+    matn: "وَنُدِبَ إفْرَادٌ",
+    regle_pratique: "Si tu as le choix, fais le pèlerinage seul : c'est la meilleure des trois façons, et elle ne demande pas de bête. Puis, quand il est fini, fais une ʿoumra : c'est une sunna.",
+    qualification: {
+      hukm: "mandub",
+      nature: "autre",
+      effet_si_omis: "Les deux autres façons sont permises et ne sont pas déconseillées ; mais on y sacrifie une bête."
+    },
+    explication: "Trois chemins, un seul but. Le pèlerinage seul. La ʿoumra et le pèlerinage réunis. La ʿoumra d'abord, le pèlerinage ensuite. Pourquoi l'école met-elle le premier en tête ? C'est ainsi, rapportent Mālik et al-Boukhārī, que le Prophète a fait. Et puis c'est le plus droit : chaque chose à sa place, l'une après l'autre, sans pause au milieu. Sanad a remarqué un détail qui dit tout : les deux autres façons demandent une bête, celle-là non. Or on ne répare que ce qui a un manque. Mais ne va pas juger ton voisin de tente qui fait autrement. Dans l'école même, al-Lakhmī préférait la troisième façon.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "Le pèlerinage seul est mieux que les deux autres façons.", statut: "non_precise" },
+      { auteur: "aṭ-Ṭourṭoūchī (par al-Ḥaṭṭāb)", avis: "Mālik et ses élèves sont d'accord là-dessus.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par at-Tawḍīḥ et al-Mawwāq)", avis: "La meilleure est la ʿoumra d'abord, puis le pèlerinage.", statut: "non_precise" },
+      { auteur: "Mālik (par Ashhab, cité par al-Dasūqī)", avis: "Celui qui arrive juste à temps fait le pèlerinage seul. Celui qui arrive longtemps avant, et craint de manquer de patience, fait plutôt la ʿoumra d'abord.", statut: "non_precise" },
+      { auteur: "al-Maqqarī (par al-Ḥaṭṭāb)", avis: "Le pèlerinage seul est le meilleur à condition de faire une ʿoumra après ; sinon, mieux vaut réunir les deux.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé. Al-Dardīr semble demander une ʿoumra ensuite pour que cette façon soit la meilleure. Al-Dasūqī corrige : « وَالْمُعْتَمَدُ أَنَّ الْإِفْرَادَ أَفْضَلُ وَلَوْ لَمْ يَعْتَمِرْ بَعْدَهُ », l'avis retenu est qu'elle est la meilleure, même sans ʿoumra après.",
+    tarjih_hattab: "Al-Ḥaṭṭāb répond à al-Maqqarī qu'aucun savant de l'école, à sa connaissance, n'a posé cette condition. Son argument : l'école s'appuie sur ce qu'a fait le Prophète, et l'on ne rapporte pas qu'il ait fait une ʿoumra après son pèlerinage.",
+    tanbihat: [
+      "La ʿoumra que l'on fait après est une sunna à part. Celui qui la laisse manque une sunna, mais son pèlerinage garde sa valeur (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Sur la ʿoumra à faire après, al-Ḥaṭṭāb et al-Dasūqī disent la même chose ; les mots d'al-Dardīr vont dans l'autre sens."
+    ],
+    exemple: "Autour de la table, Yvonne a étalé trois feuilles. « Première solution. Deuxième. Troisième. » Elle a tout comparé, même les prix. Son mari montre la première. « Celle-là. » « Pourquoi ? C'est celle où l'on reste le plus longtemps sans parfum, sans rien ! » « Justement. On y va pour une chose, on fait cette chose. » Yvonne regarde ses trois feuilles. Elle en retourne deux. « Et la ʿoumra ? » « Après. Quand on aura fini, on aura encore des jambes. » « Toi, peut-être », dit Yvonne.",
+    erreurs_frequentes: [
+      "Croire que les deux autres façons sont mauvaises ou interdites.",
+      "Croire que, sans ʿoumra après, on a mal fait son pèlerinage."
+    ],
+    termes: [
+      { ar: "إِفْرَاد", translit: "ifrâd", def: "Faire le pèlerinage seul, sans y joindre de ʿoumra." },
+      { ar: "قِرَان", translit: "qirân", def: "Réunir la ʿoumra et le pèlerinage en une seule fois, par l'intention." },
+      { ar: "تَمَتُّع", translit: "tamattouʿ", def: "Façon de faire le pèlerinage qui demande un sacrifice ou, si l'on n'en a pas les moyens, dix jours de jeûne." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Quelle façon de faire l'école préfère-t-elle ?", choix: ["Le pèlerinage seul", "La ʿoumra et le pèlerinage réunis", "La ʿoumra d'abord, puis le pèlerinage", "La ʿoumra seule"], bonne: 0, explication: "« أَفْضَلُ مِنْ الْإِحْرَامِ بِالْقِرَانِ أَوْ التَّمَتُّعِ » (al-Ḥaṭṭāb)." },
+      { q: "Quel signe Sanad donne-t-il de cette préférence ?", choix: ["Elle est plus courte", "Elle est moins chère", "Elle ne demande pas de bête", "Elle est plus récente"], bonne: 2, explication: "« أَنَّهُ لَا يَتَعَلَّقُ بِهِ وُجُوبُ الدَّمِ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Yvonne fait le pèlerinage seul, puis tombe de fatigue et rentre sans avoir fait de ʿoumra. Qu'a-t-elle manqué ?", choix: ["Son pèlerinage", "Une sunna, pas plus", "Un pilier", "Une obligation, avec une bête"], bonne: 1, explication: "« فَإِذَا أَحْرَمَ بِالْحَجِّ وَتَرَكَ الْعُمْرَةَ فَقَدْ تَرَكَ سُنَّةً » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "49" },
+    alertes: [
+      "Texte de Mawāhib (569/1158) : « وَتَرَكَ الْعُمْرَةَ، وَتَرَكَ السُّنَّةَ » (« et il a laissé la ʿoumra, et il a laissé la sunna ») ; lire « فَقَدْ تَرَكَ السُّنَّةَ », « alors il a laissé la sunna » (al-Kharashī ; al-Dasūqī) (n° 2219). Le sens change.",
+      "Texte de Mawāhib (569/1158) : « بِتَفْضِيلِ الْمُتَمَتِّعِ » (« préférer celui qui fait ainsi ») ; lire « التَّمَتُّعِ », « préférer cette façon de faire » (n° 2220).",
+      "Texte de ʿUlaysh (21614/759) : « لِأَنَّهُ هَدْيٌ فِيهِ » (« car il y a une bête ») ; lire « لَا هَدْيَ فِيهِ », « car il n'y en a pas » (al-ʿAdawī, 91/663, et la suite de la phrase) (n° 2221). Le sens s'inverse.",
+      "Texte d'al-ʿAdawī (91/663) : « مَنْ قَدَّمَ مُرَاهِقًا » (« celui qui présente ») ; lire « قَدِمَ », « celui qui arrive » juste à temps (al-Dasūqī, 21604/577) (n° 2222). Le sens change.",
+      "L'avis d'Ashhab n'est pas rapporté partout de la même façon. Pour al-Dasūqī, il préfère réunir les deux. Chez al-Mawwāq, il ne met cette façon qu'en deuxième.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 27–28 (Shamela 21604, pages 577–578) ; témoins : al-Kharashī et al-ʿAdawī (91/663) ; al-Mawwāq (21611/1147–1148) ; ʿUlaysh (21614/759) ; at-Tawḍīḥ (14442/1035)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-05-13",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 13,
+    titre: "Ensuite : réunir la ʿoumra et le pèlerinage dès le début",
+    titre_ar: "ثُمَّ قِرَانٌ بِأَنْ يُحْرِمَ بِهِمَا وَقَدَّمَهَا",
+    objectif: "Savoir réunir la ʿoumra et le pèlerinage dès le départ.",
+    matn: "ثُمَّ قِرَانٌ بِأَنْ يُحْرِمَ بِهِمَا وَقَدَّمَهَا",
+    regle_pratique: "La deuxième façon, par ordre de mérite, est de réunir la ʿoumra et le pèlerinage. Mets l'intention des deux au même moment. Si tu les nommes, dis la ʿoumra en premier. Tu sacrifieras une bête.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Celui qui choisit cette façon doit une bête. Si l'on met les deux intentions l'une après l'autre, la ʿoumra doit venir en premier : sinon, elle ne compte pas."
+    },
+    explication: "Un seul voyage, un seul départ, et les deux actes dedans. Vu de l'extérieur, celui qui fait cela ressemble tout à fait à celui qui fait le pèlerinage seul : mêmes gestes, mêmes jours, pas de pause. C'est pour cela que l'école le met juste derrière. Et l'ordre des mots ? Il y a deux cas. Tu veux les deux d'un seul élan : l'ordre n'est qu'une politesse, la ʿoumra d'abord, mais l'inverse est valable. Tu veux l'un, puis l'autre juste après : là, l'ordre compte vraiment. Souviens-toi de la fiche 09 : on ajoute un pèlerinage à une ʿoumra, jamais le contraire.",
+    aqwal: [
+      { auteur: "Mālik (par Sanad, cité par al-Ḥaṭṭāb)", avis: "Cette façon vient juste après le pèlerinage seul, parce que les gestes sont presque les mêmes.", statut: "non_precise" },
+      { auteur: "Khalīl (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "Il est difficile de prouver par la Sunna qu'elle vaut mieux que la ʿoumra d'abord.", statut: "non_precise" },
+      { auteur: "al-Abharī (par al-Ḥaṭṭāb)", avis: "Celui qui a nommé le pèlerinage avant la ʿoumra a bien réuni les deux.", statut: "non_precise" },
+      { auteur: "Ashhab et l'auteur d'at-Talqīn (par at-Tawḍīḥ)", avis: "La ʿoumra d'abord, puis le pèlerinage, vaut mieux que de réunir les deux.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « قِرَانٌ » vient en deuxième, « لِأَنَّ الْقَارِنَ فِي عَمَلِهِ كَالْمُفْرِدِ », car celui qui réunit les deux fait les mêmes gestes que celui qui fait le pèlerinage seul (al-Dardīr).",
+    tarjih_hattab: "Al-Bājī explique qu'al-Abharī parlait de quelqu'un qui voulait les deux ensemble. Al-Ḥaṭṭāb lui donne raison : ce n'est donc pas un avis contraire à celui de l'école.",
+    tanbihat: [
+      "Celui qui a commencé par le pèlerinage, puis y ajoute une ʿoumra, n'a pas réuni les deux : c'est ce que l'on connaît dans l'école (Sanad, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Ashhab : voir la fiche 12, les récits sur sa préférence diffèrent."
+    ],
+    exemple: "Augustine s'entraîne devant la glace. « Labbayka pour un pèlerinage et une ʿoumra. » Elle s'arrête. « Non. Pour une ʿoumra et un pèlerinage. » Sa petite-fille lève la tête de son livre. « C'est grave, si tu dis dans l'autre sens ? » « Si je veux les deux d'un coup, non. » « Alors pourquoi tu répètes ? » Augustine s'approche de la glace, remet une mèche en place. « Parce que quand on est invitée, dit-elle, on entre par la bonne porte. »",
+    erreurs_frequentes: [
+      "Commencer un pèlerinage, puis y ajouter une ʿoumra, en croyant réunir les deux.",
+      "Oublier la bête que cette façon de faire demande."
+    ],
+    termes: [
+      { ar: "قِرَان", translit: "qirân", def: "Réunir la ʿoumra et le pèlerinage en une seule fois, par l'intention." },
+      { ar: "إِفْرَاد", translit: "ifrâd", def: "Faire le pèlerinage seul, sans y joindre de ʿoumra." },
+      { ar: "عُمْرَة", translit: "ʿoumra", def: "Visite de la Kaʿba : les sept tours et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage, sans se tenir à ʿArafa." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Pourquoi cette façon vient-elle juste après le pèlerinage seul ?", choix: ["Parce qu'elle est plus rapide", "Parce que les gestes sont presque les mêmes", "Parce qu'elle ne coûte rien", "Parce qu'elle est réservée aux Mecquois"], bonne: 1, explication: "« أَنَّ الْقَارِنَ فِي عَمَلِهِ كَالْمُفْرِدِ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Tu veux les deux d'un seul élan, et tu nommes le pèlerinage en premier. Est-ce valable ?", choix: ["Non, recommence", "Non, tu dois deux bêtes", "Seulement à La Mecque", "Oui, mais nommer d'abord la ʿoumra est mieux"], bonne: 3, explication: "« وَلَوْ عَكَسَ فِي التَّسْمِيَةِ صَحَّ » (al-Dasūqī)." },
+      { q: "Mise en situation : le fils d'Augustine met d'abord l'intention du pèlerinage ; une heure après, celle d'une ʿoumra. Qu'est-il en train de faire ?", choix: ["Les deux réunis", "Une ʿoumra seule", "Un pèlerinage seul", "Rien du tout"], bonne: 2, explication: "« وَإِنْ سَبَقَتْ نِيَّةُ الْحَجِّ لَمْ يَجُزْ أَنْ يُدْخِلَ الْعُمْرَةَ عَلَيْهِ » (Sanad, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "50" },
+    alertes: [
+      "Texte de Mawāhib (569/1159) : « ثُمَّ قَرَنَ » (« puis il a réuni ») ; lire « ثُمَّ قِرَانٌ », « puis réunir les deux », comme al-Dardīr (n° 2132). Le sens change.",
+      "Texte de Mawāhib (569/1159) : « فَلَا يَبْعُدُ قَوْلُ الْأَبْهَرِيِّ خِلَافًا » (« il n'est pas loin d'être un avis contraire ») ; lire « فَلَا يُعَدُّ », « on ne le compte pas comme un avis contraire » : al-Ḥaṭṭāb vient de donner raison à al-Bājī (n° 2223). Le sens s'inverse.",
+      "La bête, et ceux qui en sont dispensés parce qu'ils vivent à La Mecque : voir la fiche 21b.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 28 (Shamela 21604, page 578) ; témoins : al-Kharashī et al-ʿAdawī (91/663–664) ; al-Mawwāq (21611/1148) ; ʿUlaysh (21614/759–760) ; at-Tawḍīḥ (14442/1035)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-05-13b",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 13,
+    titre: "Ou ajouter le pèlerinage à une ʿoumra commencée, avant la fin de ses tours",
+    titre_ar: "أَوْ يُرْدِفَهُ بِطَوَافِهَا",
+    objectif: "Savoir ajouter un pèlerinage à une ʿoumra déjà commencée.",
+    matn: "أَوْ يُرْدِفَهُ بِطَوَافِهَا",
+    regle_pratique: "Tu as commencé une ʿoumra, et tu voudrais finalement les deux ? Mets l'intention du pèlerinage avant d'avoir fini les sept tours de cette ʿoumra. Tu réunis alors les deux, et tu sacrifieras une bête.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Celui qui a laissé passer ce moment ne peut plus réunir les deux de cette façon sans souci : voir les fiches 17 et 18."
+    },
+    explication: "La vie change les plans. Tu étais parti pour une ʿoumra, et voilà que le pèlerinage devient possible. Faut-il tout finir, puis tout recommencer ? Pas forcément. Tu poses le pèlerinage par-dessus la ʿoumra, et les deux n'en font plus qu'un. C'est le lourd sur le léger de la fiche 09. Mais la porte ne reste pas ouverte longtemps. Avant de tourner autour de la Kaʿba, tout le monde est d'accord : c'est possible. Pendant les tours, Ibn al-Qāsim dit encore oui, et c'est lui que l'on suit. Ensuite, elle se referme, doucement d'abord, puis pour de bon.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "On peut l'ajouter pendant les tours, et ce n'est pas déconseillé.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb, d'après al-Bājī)", avis: "Dès que l'on a commencé les tours, c'est trop tard.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Lakhmī et ʿIyāḍ, cités par al-Ḥaṭṭāb)", avis: "C'est trop tard seulement si l'on va au bout de ces tours ; si on les interrompt, on peut encore.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : avant les tours, ou pendant, « قَبْلَ تَمَامِهِ », avant de les avoir finis (al-Dardīr). C'est l'avis d'Ibn al-Qāsim (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb relève une inattention dans at-Tawḍīḥ, où Khalīl écrit que c'est permis même après la fin des tours. Il faut dire : tant que les tours ne sont pas finis. Après, c'est déconseillé.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb aurait écrit « même pendant ses tours » : on aurait compris que c'est possible avant, et qu'il y a un désaccord pour pendant."
+    ],
+    divergences: [],
+    exemple: "Troisième tour. Le téléphone d'Aristide vibre dans sa ceinture : le visa est prolongé. Il peut rester. Il peut faire le pèlerinage. Il s'arrête une seconde, la foule le pousse, il repart. « Papa ? dit sa fille. Ça va ? » « On reste », dit-il. « On reste où ? » « Ici. Pour tout. » Il a les yeux qui brillent. Il ferme les paupières, il ajoute quelque chose à ce qu'il avait déjà dans le cœur. Et quand il les rouvre, c'est toujours le troisième tour, et ce n'est plus le même voyage.",
+    erreurs_frequentes: [
+      "Croire qu'il faut d'abord terminer la ʿoumra et se raser pour pouvoir commencer un pèlerinage.",
+      "Attendre la fin des tours pour se décider."
+    ],
+    termes: [
+      { ar: "إِرْدَافُ الْحَجِّ", translit: "irdâfou l-hajj", def: "Ajouter un pèlerinage à une ʿoumra que l'on a déjà commencée ; on réunit alors les deux." },
+      { ar: "قِرَان", translit: "qirân", def: "Réunir la ʿoumra et le pèlerinage en une seule fois, par l'intention." },
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." }
+    ],
+    quiz: [
+      { q: "Jusqu'à quel moment peut-on ajouter le pèlerinage à sa ʿoumra sans que ce soit déconseillé ?", choix: ["Tant que les sept tours ne sont pas finis", "Jusqu'à la fin des trajets", "Jusqu'au rasage", "Jusqu'au retour à la maison"], bonne: 0, explication: "« جَائِزٌ عِنْدَهُ مَا لَمْ يُتِمَّ الطَّوَافَ » (al-Ḥaṭṭāb, sur l'avis d'Ibn al-Qāsim)." },
+      { q: "Qui dit que c'est trop tard dès le début des tours ?", choix: ["Ibn al-Qāsim", "Mālik", "al-Dardīr", "Ashhab"], bonne: 3, explication: "« فَإِذَا شَرَعَ فِي الطَّوَافِ فَاتَ الْإِرْدَافُ عِنْدَ أَشْهَبَ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Aristide met l'intention du pèlerinage à son troisième tour. Que fait-il, à partir de là ?", choix: ["Une ʿoumra seule", "Deux ʿoumras", "La ʿoumra et le pèlerinage réunis", "Rien, c'est trop tard"], bonne: 2, explication: "« إنْ أَرْدَفَ الْحَجَّ عَلَى الْعُمْرَةِ قَبْلَ أَنْ يُتِمَّ طَوَافَهُ فَهُوَ قَارِنٌ » (al-Kāfī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "50–51" },
+    alertes: [
+      "Vocalisation : al-Dardīr et ʿUlaysh écrivent « يُرْدِفُهُ » ; nous gardons « يُرْدِفَهُ », comme Mawāhib et al-Kharashī. Même sens (n° 2133).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 28 (Shamela 21604, page 578) ; témoins : al-Kharashī et al-ʿAdawī (91/664) ; al-Mawwāq (21611/1148–1149) ; ʿUlaysh (21614/760) ; at-Tawḍīḥ (14442/1036)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-05-14",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 14,
+    titre: "À condition que la ʿoumra soit encore valable",
+    titre_ar: "إنْ صَحَّتْ",
+    objectif: "Savoir si l'on peut ajouter un pèlerinage à une ʿoumra devenue invalide.",
+    matn: "إنْ صَحَّتْ",
+    regle_pratique: "On n'ajoute un pèlerinage qu'à une ʿoumra encore valable. Si la tienne est devenue invalide, par un rapport conjugal par exemple, termine-la quand même. Ensuite, tu dois la refaire.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Le pèlerinage ajouté à une ʿoumra invalide n'a pas commencé : on ne le termine pas, et l'on n'a pas à le rattraper. On reste dans sa ʿoumra."
+    },
+    explication: "On ne construit pas un étage sur un mur fendu. Ajouter un pèlerinage, c'est l'attacher à la ʿoumra : si celle-ci est gâtée, tout le serait. La règle te protège donc. Ton pèlerinage ne commence pas, et tu n'as rien perdu. Mais que faire, si le temps presse et que le pèlerinage arrive ? D'abord finir cette ʿoumra, même abîmée. Une fois sorti, tu peux commencer un pèlerinage, tout seul, bien propre : il est complet. Et la ʿoumra à refaire ? Elle attendra que tu aies fini. L'idéal reste de la refaire avant, si tu en as le temps.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "On ne peut pas ajouter un pèlerinage à une ʿoumra invalide : on reste dans sa ʿoumra.", statut: "mashhur" },
+      { auteur: "ʿAbd al-Malik (par al-Ḥaṭṭāb)", avis: "On le peut ; on doit alors tout refaire l'année suivante, avec les bêtes que cela demande.", statut: "non_precise" },
+      { auteur: "Mouḥammad (par al-Ḥaṭṭāb)", avis: "Il a terminé sa ʿoumra invalide, puis fait le pèlerinage la même année, avant de la refaire : son pèlerinage est complet, et il refait la ʿoumra après.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَإِنْ فَسَدَتْ لَمْ يَصِحَّ », si la ʿoumra est invalide, l'ajout n'est pas valable (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui a terminé cette ʿoumra dans les mois du pèlerinage, puis fait le pèlerinage la même année, est dans la troisième façon de faire (al-Ḥaṭṭāb). Voir la fiche 21."
+    ],
+    divergences: [],
+    exemple: "Le couple s'est assis au bout de la rangée, un peu à l'écart. C'est elle qui parle. « Notre ʿoumra n'est plus valable. C'est notre faute. Alors on a pensé : on met tout de suite l'intention du pèlerinage par-dessus, et ça efface. » L'homme qui les écoute ne demande rien de plus. « Ça n'efface pas, dit-il doucement. Mais ce n'est pas fermé non plus. Finissez celle-ci. Après, vous commencerez le pèlerinage. Et après encore, vous referez la ʿoumra. » Elle compte sur ses doigts. « Trois choses. » « Trois choses », dit-il. Le mari respire enfin.",
+    erreurs_frequentes: [
+      "Ajouter un pèlerinage en pensant réparer une ʿoumra invalide.",
+      "Abandonner une ʿoumra invalide sans la terminer."
+    ],
+    termes: [
+      { ar: "عُمْرَةٌ فَاسِدَة", translit: "ʿoumratoun fâsida", def: "ʿOumra devenue invalide, par exemple par un rapport conjugal : on la termine quand même, puis on la refait." },
+      { ar: "إِرْدَافُ الْحَجِّ", translit: "irdâfou l-hajj", def: "Ajouter un pèlerinage à une ʿoumra que l'on a déjà commencée ; on réunit alors les deux." },
+      { ar: "عُمْرَة", translit: "ʿoumra", def: "Visite de la Kaʿba : les sept tours et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage, sans se tenir à ʿArafa." }
+    ],
+    quiz: [
+      { q: "Peut-on ajouter un pèlerinage à une ʿoumra invalide ?", choix: ["Oui, et cela la répare", "Non, l'ajout ne compte pas", "Oui, contre deux bêtes", "Oui, avant midi"], bonne: 1, explication: "« شَرْطَ الْإِرْدَافِ أَنْ تَكُونَ الْعُمْرَةُ صَحِيحَةً » (al-Ḥaṭṭāb)." },
+      { q: "Que fait-on alors de cette ʿoumra ?", choix: ["On la termine, puis on la refait", "On l'abandonne", "On la transforme en pèlerinage", "On n'y pense plus"], bonne: 0, explication: "« وَهُوَ عَلَى عُمْرَتِهِ الْفَاسِدَةِ فَيُتِمُّهَا وَيَقْضِيهَا » (ʿUlaysh)." },
+      { q: "Mise en situation : ce couple a terminé sa ʿoumra invalide. Le pèlerinage commence demain, et la ʿoumra n'est pas refaite. S'ils font le pèlerinage, que vaut-il ?", choix: ["Il est invalide aussi", "Il compte pour la ʿoumra", "Il ne vaut qu'à moitié", "Il est complet ; ils referont la ʿoumra après"], bonne: 3, explication: "« وَحَجُّهُ تَامٌّ » (Mouḥammad, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "51" },
+    alertes: [
+      "Al-Ḥaṭṭāb écrit d'abord que cette personne « ne fait pas le pèlerinage avant d'avoir refait sa ʿoumra », puis que, si elle l'a fait avant, il est valable. Nous comprenons : refaire d'abord est ce qui est demandé, mais l'ordre inverse n'annule rien.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 28 (Shamela 21604, page 578) ; témoins : al-Kharashī et al-ʿAdawī (91/664) ; al-Mawwāq (21611/1149) ; ʿUlaysh (21614/760) ; at-Tawḍīḥ (14442/1038)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-05-15",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 15,
+    titre: "Il termine alors ses tours, mais ne fait pas tout de suite les trajets",
+    titre_ar: "وَكَمَّلَهُ وَلَا يَسْعَى",
+    objectif: "Savoir ce que l'on fait juste après avoir ajouté le pèlerinage au milieu de ses tours.",
+    matn: "وَكَمَّلَهُ وَلَا يَسْعَى",
+    regle_pratique: "Tu as ajouté le pèlerinage au milieu de tes tours ? Finis les sept tours et fais la prière qui suit. Mais ne fais pas tout de suite les trajets entre Ṣafā et Marwa : garde-les pour plus tard, après le grand tour.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Des trajets faits juste après ces tours ne sont pas à leur place : on doit les faire après un tour obligatoire, ici le grand tour."
+    },
+    explication: "Tu étais lancé : sept tours, puis sept trajets, c'était le programme de ta ʿoumra. Et d'un coup, au quatrième tour, tu as changé de programme. Tu fais maintenant le pèlerinage, et tu le commences de La Mecque même. Or celui qui part de La Mecque n'a pas de tours d'arrivée à faire : il est déjà là. Tes tours sont donc devenus un cadeau, un acte en plus. On ne laisse pas un cadeau à moitié : tu les finis. Mais les trajets, eux, doivent suivre des tours obligatoires. Les prochains, ce sera le grand tour, au retour de ʿArafa. Un peu de patience : ils t'attendent.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par at-Tawḍīḥ)", avis: "Il finit ses tours et ne fait pas les trajets.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par at-Tawḍīḥ)", avis: "Il n'est pas obligé de finir ses tours. Khalīl : ce n'est pas ce que dit al-Moudawwana à première lecture.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il les finit « وُجُوبًا وَصَلَّى رَكْعَتَيْنِ », obligatoirement, et prie deux rakʿas ; « فَيُؤَخِّرُ السَّعْيَ لِلْإِفَاضَةِ », il garde les trajets pour après le grand tour (al-Dardīr).",
+    tarjih_hattab: "Un commentateur du livre pense que Khalīl parle ici d'une ʿoumra invalide. Pour al-Ḥaṭṭāb, c'est une inattention évidente : à une ʿoumra invalide, on ne peut rien ajouter, et l'on fait donc ses trajets normalement.",
+    tanbihat: [
+      "Celui qui a ajouté le pèlerinage à La Mecque avant de commencer ses tours n'a ni tours ni trajets à faire pour l'instant (al-Ḥaṭṭāb).",
+      "Celui qui l'a ajouté avant d'entrer dans le territoire sacré fait les tours de l'arrivée, puis les trajets, comme tous ceux qui arrivent (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Septième tour. Aristide a prié ses deux rakʿas, et sa fille l'attrape par la manche. « Allez, papa, Ṣafā, c'est par là ! » « Non. » « Comment, non ? On a répété le plan hier ! » « Le plan a changé au troisième tour. » Elle ouvre la bouche. Il pose un doigt sur le plan, sur le petit dessin des deux collines, et le fait glisser tout au bout de la feuille, après ʿArafa. « On le fera là. » « Mais on est à côté ! » « Oui, dit Aristide. On viendra exprès. »",
+    erreurs_frequentes: [
+      "Enchaîner avec les trajets, par habitude.",
+      "S'arrêter au milieu des tours parce que l'on a changé de programme."
+    ],
+    termes: [
+      { ar: "إِرْدَافُ الْحَجِّ", translit: "irdâfou l-hajj", def: "Ajouter un pèlerinage à une ʿoumra que l'on a déjà commencée ; on réunit alors les deux." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." },
+      { ar: "طَوَافُ الْقُدُومِ", translit: "tawâfou l-qoudoûm", def: "Les tours de l'arrivée : les premiers sept tours de la Kaʿba, faits par celui qui arrive pour le pèlerinage." },
+      { ar: "رَكْعَتَا الطَّوَافِ", translit: "rakʿatâ t-tawâf", def: "Les deux unités de prière que l'on fait après le ṭawâf." }
+    ],
+    quiz: [
+      { q: "Tu as ajouté le pèlerinage au quatrième tour. Que fais-tu des trois autres ?", choix: ["Je les laisse", "Je les remplace par une bête", "Je les finis", "J'en refais sept de plus"], bonne: 2, explication: "« أَيْ الطَّوَافَ الَّذِي أَرْدَفَ الْحَجَّ فِيهِ وُجُوبًا » (al-Dardīr)." },
+      { q: "Quand feras-tu les trajets entre Ṣafā et Marwa ?", choix: ["Tout de suite", "Après le grand tour", "Avant ʿArafa, la nuit", "Jamais"], bonne: 1, explication: "« أَنْ لَا يَسْعَى إلَّا بَعْدَ طَوَافِ الْإِفَاضَةِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le frère d'Aristide a ajouté le pèlerinage à sa ʿoumra sur la route, bien avant le territoire sacré. En arrivant, que fait-il ?", choix: ["Les tours de l'arrivée, puis les trajets", "Rien avant ʿArafa", "Les trajets seulement", "Une autre ʿoumra"], bonne: 0, explication: "« لَزِمَهُ طَوَافُ الْقُدُومِ وَتَقْدِيمُ السَّعْيِ بَعْدَهُ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "51" },
+    alertes: [
+      "Texte d'al-Dardīr (21604/578) : « بَعْدَ طَوَافٍ وَاجِبٍ بِالْإِرْدَافِ سَقَطَ طَوَافُ الْقُدُومِ » ; lire « وَاجِبٍ، وَبِالْإِرْدَافِ سَقَطَ », « après un tour obligatoire ; or, avec cet ajout, les tours de l'arrivée ne sont plus dus », d'après la suite de la phrase (n° 2224). Le sens change.",
+      "ʿUlaysh (21614/760) dit de celui qui ajoute avant ses tours qu'il n'a ni tours ni trajets avant le retour de ʿArafa. Al-Ḥaṭṭāb distingue : ajouté à La Mecque, oui ; ajouté avant le territoire sacré, il fait les tours de l'arrivée.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 28 (Shamela 21604, page 578) ; témoins : al-Kharashī et al-ʿAdawī (91/664) ; al-Mawwāq (21611/1149) ; ʿUlaysh (21614/760) ; at-Tawḍīḥ (14442/1037)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-369 */
+  /* FIN-UNITE-370 */
 ]);

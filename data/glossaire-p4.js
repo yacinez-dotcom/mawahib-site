@@ -1,4 +1,4 @@
-/* Données — Glossaire global, partie 4 — v1.15 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.16 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
@@ -15,7 +15,8 @@
    v1.12 : 5 termes de l'unité 366 (haj-01-04-13, -15) ; les termes déjà définis restent dans les fiches seulement.
    v1.13 : 2 termes de l'unité 367 (haj-01-04-20, -21) ; les termes déjà définis restent dans les fiches seulement.
    v1.14 : 2 termes de l'unité 368 (haj-01-04-28, -30) ; les termes déjà définis restent dans les fiches seulement.
-   v1.15 : 3 termes de l'unité 369 (haj-01-05-05, -06, -07) ; les termes déjà définis restent dans les fiches seulement. */
+   v1.15 : 3 termes de l'unité 369 (haj-01-05-05, -06, -07) ; les termes déjà définis restent dans les fiches seulement.
+   v1.16 : 1 terme de l'unité 370 (haj-01-05-14) ; les termes déjà définis restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -72,6 +73,8 @@ App.data.ajouterTermes([
   /* Unité 369 */
   { ar: "الْإِحْرَامُ الْمُبْهَمُ", translit: "al-ihrâmou l-moubham", def: "Entrer en état de pèlerinage sans préciser si c'est pour le pèlerinage, pour la ʿoumra, ou pour les deux." },
   { ar: "طَوَافُ الْقُدُومِ", translit: "tawâfou l-qoudoûm", def: "Les tours de l'arrivée : les premiers sept tours de la Kaʿba, faits par celui qui arrive pour le pèlerinage." },
-  { ar: "إِرْدَافُ الْحَجِّ", translit: "irdâfou l-hajj", def: "Ajouter un pèlerinage à une ʿoumra que l'on a déjà commencée ; on réunit alors les deux." }
+  { ar: "إِرْدَافُ الْحَجِّ", translit: "irdâfou l-hajj", def: "Ajouter un pèlerinage à une ʿoumra que l'on a déjà commencée ; on réunit alors les deux." },
+  /* Unité 370 */
+  { ar: "عُمْرَةٌ فَاسِدَة", translit: "ʿoumratoun fâsida", def: "ʿOumra devenue invalide, par exemple par un rapport conjugal : on la termine quand même, puis on la refait." }
 /* FIN-GLOSSAIRE */
 ]);
