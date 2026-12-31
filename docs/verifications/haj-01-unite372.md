@@ -6,8 +6,9 @@
 **Témoins :** al-Kharashī et al-ʿAdawī (91/665–666) ; al-Mawwāq (21611/1154–1158) ; ʿUlaysh (21614/761–763) ; at-Tawḍīḥ (14442/1038, 1041–1044).
 
 **Fichiers :**
-- `data/lecons/haj/haj-01-p5.js` v1.4 ;
-- inchangés : le code, le plan, le manifeste, le glossaire (tous les termes étaient déjà définis).
+- `data/lecons/haj/haj-01-p6.js` v1.0 (nouveau : `haj-01-p5.js` aurait dépassé 200 Ko ; il reste en v1.3, désormais figé) ;
+- `data/manifeste.js` v1.118 (ajout de ce fichier) ;
+- inchangés : le code, le plan, le glossaire (tous les termes étaient déjà définis).
 
 **Livraison :** commit sur `main` (GitHub) et copie dans `livrables\unite372\` sur le PC. Rapport non enregistré dans le Projet, qui est plein.
 
@@ -34,7 +35,7 @@
 Citées aussi : 2136 à 2138. Dernier n° 2244 (n° 1717 annulé), soit 2 243 anomalies ; prochain n° = 2245. Non résolues : 65, dont 8 alertes en attente : 1132, 1146, 1182, 1184, 1193, 1261, 1271, 1295.
 
 ## Contrôles techniques
-- `node --check` : haj-01-p5.js : OK. `verif.js` (haj) : erreurs 0 ; 2 200 termes, aucun doublon.
+- `node --check` : haj-01-p6.js, manifeste.js : OK. `verif.js` (haj) : erreurs 0 ; 2 200 termes, aucun doublon.
 - `quizstat.js` (tout le cours) : A 2 447 | B 2 446 | C 2 446 | D 2 447. Unité 372 : 24 questions, aucune position répétée deux fois de suite ; dernière réponse : C.
 - Contrôle du site : 2 417 fiches chargées, erreurs 0, anomalies 0 ; rendu des 31 pages de la partie : termes coupés 0, quiz en échec 0, erreurs JS 0 ; fiche 25 regardée à l'écran.
 
@@ -49,7 +50,7 @@ En attente de l'accord de l'utilisateur : étape 2 du site (chargement par kitā
 ```
 Site : B0 v1.5 ✓ | B1 ✓ | B2 v1.2 ✓ | B3 ✓ | B4 ✓ | B5 ✓ | B6 v1.4 ✓ | B7 v1.1 ✓ | B8 ✓ ; contrat v1.20
 Cours : Module 0 ✓ | tah-01 ✓ | sal-01 ✓ | zak-01 ✓ | saw ✓ (221 fiches) | haj-01-01 à -04 ✓ (114 fiches) | haj-01-05 : 31 fiches sur 34 | haj-01-06 : plan ✓
-Données : plan-p5.js v1.5 | manifeste.js v1.117 | glossaire-p4.js v1.17 | haj-01-p5.js v1.4
+Données : plan-p5.js v1.5 | manifeste.js v1.118 | glossaire-p4.js v1.17 | haj-01-p6.js v1.0
 Quiz : A 2 447 | B 2 446 | C 2 446 | D 2 447 ; dernière réponse : C
 Anomalies : dernier n° 2244 (n° 1717 annulé) ; prochain n° = 2245 ; alertes en attente : 8
 Prochaine unité : 373 = haj-01-05-30 à -32, synthèse et contrôle de la partie
