@@ -1,4 +1,4 @@
-/* Données — Glossaire global, partie 4 — v1.10 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.11 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
@@ -10,7 +10,8 @@
    v1.7 : 1 terme de l'unité 358 (haj-01-03-20) ; les termes déjà définis restent dans les fiches seulement.
    v1.8 : 2 termes de l'unité 359 (haj-01-03-21) ; les termes déjà définis restent dans les fiches seulement.
    v1.9 : 1 terme de l'unité 360 (haj-01-03-27c) ; les termes déjà définis restent dans les fiches seulement.
-   v1.10 : 5 termes de l'unité 364 (haj-01-04-02, -04, -05, -06b) ; les termes déjà définis restent dans les fiches seulement. */
+   v1.10 : 5 termes de l'unité 364 (haj-01-04-02, -04, -05, -06b) ; les termes déjà définis restent dans les fiches seulement.
+   v1.11 : 4 termes de l'unité 365 (haj-01-04-10, -10b) ; les termes déjà définis restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -46,6 +47,11 @@ App.data.ajouterTermes([
   { ar: "الْجُحْفَة", translit: "al-jouhfa", def: "Al-Jouḥfa : lieu d'entrée en état de pèlerinage pour ceux qui viennent, par exemple, d'Égypte ou de Syrie." },
   { ar: "رَمْيُ الْجِمَارِ", translit: "ramyou l-jimâr", def: "Lancer des cailloux à Minā, le jour du sacrifice et les jours qui suivent." },
   { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." },
-  { ar: "التَّحَلُّلُ مِنَ الْحَجِّ", translit: "at-tahalloulou mina l-hajj", def: "Sortie de l'état de pèlerinage : en deux étapes, ce qui était interdit redevient permis." }
+  { ar: "التَّحَلُّلُ مِنَ الْحَجِّ", translit: "at-tahalloulou mina l-hajj", def: "Sortie de l'état de pèlerinage : en deux étapes, ce qui était interdit redevient permis." },
+  /* Unité 365 */
+  { ar: "الْحَرَمُ", translit: "al-haram", def: "Le territoire sacré : La Mecque et la terre qui l'entoure, jusqu'à des limites fixées ; on n'y chasse pas." },
+  { ar: "الْحِلُّ", translit: "al-hill", def: "Tout ce qui est au-delà du territoire sacré ; la chasse y est permise." },
+  { ar: "الْجِعْرَانَةُ", translit: "al-jiʿrâna", def: "Al-Jiʿrâna : lieu situé entre La Mecque et Ṭâ'if, hors du territoire sacré, d'où le Prophète a fait une ʿoumra." },
+  { ar: "التَّنْعِيمُ", translit: "at-tanʿîm", def: "At-Tanʿîm : lieu proche de La Mecque, hors du territoire sacré, d'où ʿÂ'icha a fait une ʿoumra." }
 /* FIN-GLOSSAIRE */
 ]);
