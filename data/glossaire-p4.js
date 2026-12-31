@@ -1,4 +1,4 @@
-/* Données — Glossaire global, partie 4 — v1.34 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.35 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
@@ -34,7 +34,8 @@
    v1.31 : 1 terme de l'unité 395 (haj-01-13-03).
    v1.32 : 3 termes de l'unité 396 (haj-01-13-07, -10).
    v1.33 : 2 termes de l'unité 397 (haj-01-13-16, -18).
-   v1.34 : 3 termes de l'unité 402 (haj-01-15-01, -04, -06). */
+   v1.34 : 3 termes de l'unité 402 (haj-01-15-01, -04, -06).
+   v1.35 : 2 termes de l'unité 403 (haj-01-15-09, -12). */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -151,6 +152,9 @@ App.data.ajouterTermes([
   /* Unité 402 */
   { ar: "قُفَّاز", translit: "qouffâz", def: "Gant : ce qui est fait à la forme de la main pour la protéger." },
   { ar: "مُحِيط", translit: "mouhît", def: "Ce qui entoure : ici, le vêtement qui prend la forme du corps ou d'un membre." },
-  { ar: "قَبَاء", translit: "qabâ'", def: "Manteau ouvert devant, comme un caftan." }
+  { ar: "قَبَاء", translit: "qabâ'", def: "Manteau ouvert devant, comme un caftan." },
+  /* Unité 403 */
+  { ar: "الِاحْتِزَامُ", translit: "al-ihtizâm", def: "Se serrer la taille avec une ceinture, un tissu ou une corde." },
+  { ar: "الِاسْتِظْلَالُ", translit: "al-istizlâl", def: "Se mettre à l'ombre." }
 /* FIN-GLOSSAIRE */
 ]);
