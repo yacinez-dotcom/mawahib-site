@@ -1,10 +1,11 @@
-/* Données — Glossaire global, partie 4 — v1.4 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.5 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
    v1.2 : 1 terme de l'unité 352 (haj-01-02-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.3 : 1 terme de l'unité 353 (haj-01-02-09) ; les termes déjà définis restent dans les fiches seulement.
-   v1.4 : 1 terme de l'unité 354 (haj-01-02-13) ; les termes déjà définis restent dans les fiches seulement. */
+   v1.4 : 1 terme de l'unité 354 (haj-01-02-13) ; les termes déjà définis restent dans les fiches seulement.
+   v1.5 : 2 termes de l'unité 356 (haj-01-03-01) ; les termes déjà définis restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -21,6 +22,9 @@ App.data.ajouterTermes([
   /* Unité 353 */
   { ar: "سُؤَالُ النَّاسِ", translit: "sou'âlou n-nâs", def: "Demander l'aumône : tendre la main aux gens pour vivre." },
   /* Unité 354 */
-  { ar: "ذُو مَحْرَمٍ", translit: "dhoû mahram", def: "Pour une femme : l'homme qu'elle ne pourra jamais épouser, par la parenté, l'alliance ou le lait (père, frère, fils, oncle…)." }
+  { ar: "ذُو مَحْرَمٍ", translit: "dhoû mahram", def: "Pour une femme : l'homme qu'elle ne pourra jamais épouser, par la parenté, l'alliance ou le lait (père, frère, fils, oncle…)." },
+  /* Unité 356 */
+  { ar: "إِجَارَةُ الضَّمَانِ", translit: "ijâratou ḍ-ḍamân", def: "Contrat à prix fixé pour envoyer un pèlerin : la somme est à lui, et il doit aller au bout." },
+  { ar: "إِجَارَةُ الْبَلَاغِ", translit: "ijâratou l-balâgh", def: "Contrat où l'on paie au pèlerin envoyé ses frais, à l'aller et au retour." }
 /* FIN-GLOSSAIRE */
 ]);

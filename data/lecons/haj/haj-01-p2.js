@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 2 — v1.0
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 2 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
-   Ce fichier : suite de haj-01-p1.js — haj-01-02 (être capable de partir), à partir de la fiche 15.
+   Ce fichier : suite de haj-01-p1.js — haj-01-02 (être capable de partir), à partir de la fiche 15 ; haj-01-03 (faire faire le pèlerinage par un autre).
    v1.0 : unité 355 — haj-01-02-15 à -19, et la synthèse haj-01-02-syn (Mawāhib, t. 2, p. 528–546 ; al-Dardīr / al-Dasūqī,
           t. 2, p. 10) (2026-12-31) ; n° 2036 à 2046 ; témoins : al-Kharashī et al-ʿAdawī (91/642–643), al-Mawwāq
-          (21611/1093–1098), ʿUlaysh (21614/721–723). Fin de la partie haj-01-02. */
+          (21611/1093–1098), ʿUlaysh (21614/721–723). Fin de la partie haj-01-02.
+   v1.1 : unité 356 — haj-01-03-01 à -07 (Mawāhib, t. 2, p. 546–552 ; al-Dardīr / al-Dasūqī, t. 2, p. 11–12)
+          (2026-12-31) ; n° 2047 à 2054 ; témoins : al-Kharashī et al-ʿAdawī (91/643–644), al-Mawwāq (21611/1098–1104),
+          ʿUlaysh (21614/724–727). */
 App.data.ajouterFiches([
   /* Unité 355 — haj-01-02-15 à -19 et synthèse : l'argent du voyage, la façon de partir, les défunts */
   {
@@ -289,6 +292,368 @@ App.data.ajouterFiches([
       { q: "Que vaut-il mieux offrir à un proche décédé ?", choix: ["Une aumône ou une invocation", "Un pèlerinage en plus", "Un jeûne à sa place", "Un voyage touristique"], bonne: 0, explication: "« كَصَدَقَةٍ وَدُعَاءٍ » (Khalīl). Fiche 19." }
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-355 */
+  /* Unité 356 — haj-01-03-01 à -07 : envoyer quelqu'un, le contrat à prix fixé */
+  {
+    id: "haj-01-03-01",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 1,
+    titre: "Mieux vaut un contrat à prix fixé qu'un simple remboursement des frais",
+    titre_ar: "وَإِجَارَةُ ضَمَانٍ عَلَى بَلَاغٍ",
+    objectif: "Connaître les façons de payer quelqu'un pour faire un pèlerinage à la place d'un autre.",
+    matn: "وَإِجَارَةُ ضَمَانٍ عَلَى بَلَاغٍ",
+    regle_pratique: "L'école n'aime pas que l'on paie quelqu'un pour faire le pèlerinage d'un autre. Si on le fait quand même, mieux vaut fixer un prix dès le départ que promettre de rembourser les frais.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Le contrat est valable, même s'il est déconseillé."
+    },
+    explication: "Un défunt a demandé dans son testament que l'on fasse le pèlerinage pour lui. Sa famille cherche un homme de confiance. Comment le payer ? Première façon : on s'accorde sur une somme. S'il dépense moins, il garde le reste ; s'il dépense plus, c'est pour lui. Deuxième façon : on lui rembourse ses frais, aller et retour. L'école préfère la première, parce qu'elle protège mieux l'argent de la famille. Si l'homme ne va pas au bout, on refait les comptes, et il rend ce qui n'a pas été gagné. Attention au mot « mieux » : il veut dire plus sûr, et non plus méritoire. Qui a le droit d'envoyer un autre à sa place ? D'autres fiches le diront.",
+    aqwal: [
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "Il préfère le contrat à prix fixé au remboursement des frais.", statut: "non_precise" },
+      { auteur: "An-Nawādir (par al-Ḥaṭṭāb)", avis: "Les deux contrats sont déconseillés au même titre ; le prix fixé est plus prudent.", statut: "non_precise" },
+      { auteur: "Al-Moutaytiyya (par al-Ḥaṭṭāb)", avis: "Ces deux contrats sont l'avis répandu. Des savants en ajoutent deux autres.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : le prix fixé est préféré « لِكَوْنِهَا أَحْوَطَ », parce qu'il est plus sûr ; mais les deux sont déconseillés, « وَإِلَّا فَهُمَا مَكْرُوهَتَانِ » (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Il existe quatre arrangements : un prix fixé pour une personne précise ; un prix fixé, qui que ce soit qui parte ; le remboursement des frais ; une récompense payée seulement si le pèlerinage est mené au bout.",
+      "On peut aussi simplement aider quelqu'un qui part, par un don, sans contrat."
+    ],
+    divergences: [
+      "Ibn ʿĀchir s'étonne : si le défunt a choisi, on lui obéit ; s'il n'a rien dit, c'est le prix fixé. Où est la préférence ? Al-Bannānī (par al-Dasūqī) répond : c'est un conseil pour celui qui rédige son testament."
+    ],
+    exemple: "« Votre oncle voulait qu'un pèlerin parte pour lui », lit la notaire. Autour de la table, silence. « On remboursera les frais », propose Baudouin. Sa cousine fait glisser une feuille. « Il y a trois ans, tu as remboursé les frais de ton déménageur. » « ... Il avait vraiment pris l'autoroute deux fois ? » « Un prix fixé », dit-elle. « Noir sur blanc. »",
+    erreurs_frequentes: [
+      "Croire que « mieux » veut dire que l'on y gagne une plus grande récompense.",
+      "Envoyer quelqu'un sans avoir écrit ce qui est convenu."
+    ],
+    termes: [
+      { ar: "إِجَارَةُ الضَّمَانِ", translit: "ijâratou ḍ-ḍamân", def: "Contrat à prix fixé pour envoyer un pèlerin : la somme est à lui, et il doit aller au bout." },
+      { ar: "إِجَارَةُ الْبَلَاغِ", translit: "ijâratou l-balâgh", def: "Contrat où l'on paie au pèlerin envoyé ses frais, à l'aller et au retour." },
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." },
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." }
+    ],
+    quiz: [
+      { q: "Pourquoi préfère-t-on le prix fixé ?", choix: ["C'est toujours moins cher", "L'argent est mieux protégé", "Le voyage est plus court", "La récompense est plus grande"], bonne: 1, explication: "« فَكَانَ هَذَا أَحْوَطَ مِنْ الْبَلَاغِ » (an-Nawādir, par al-Ḥaṭṭāb)." },
+      { q: "On a fixé un prix. L'envoyé a dépensé moins que prévu. À qui revient le reste ?", choix: ["À lui", "À une mosquée", "À la famille", "Aux autres pèlerins"], bonne: 0, explication: "« فَيَكُونَ الْفَضْلُ لَهُ وَالنُّقْصَانُ عَلَيْهِ » (Ibn al-Jallāb, par al-Mawwāq)." },
+      { q: "Mise en situation : Edwige veut écrire dans son testament qu'un pèlerin parte pour elle. Elle demande quel arrangement choisir. Que lui conseille l'école, si elle y tient ?", choix: ["Une loterie entre ses neveux", "Un accord oral, sans montant", "Un prix fixé d'avance", "Des frais remboursés sans limite"], bonne: 2, explication: "« وَإِجَارَةُ ضَمَانٍ عَلَى بَلَاغٍ » (Khalīl) : le prix fixé passe avant le remboursement des frais." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "546–548" },
+    alertes: [
+      "Texte de Mawāhib (569/1096), sur la récompense promise à la fin : « وَهُوَ أَنْ يُلْزِمَ نَفْسَهُ شَيْئًا », « il s'engage » ; lire « أَنْ لَا يُلْزِمَ », « il ne s'engage pas » (al-Mawwāq) (n° 2047). Le sens s'inverse.",
+      "Texte de Mawāhib (569/1097) : « فِي غَيْرِ الْأَجِيرِ » ; lire « فِي عَيْنِ الْأَجِيرِ », « liée à la personne engagée », comme plus haut sur la même page (n° 2048).",
+      "Texte de Mawāhib (569/1097) : « إنْ لَمْ يَكْفُلْ » ; lire « يُكْمِلْ », « s'il ne va pas au bout » : la phrase parle de celui qui meurt avant la fin (n° 2049).",
+      "Texte d'al-Dasūqī (21604/561) : « مُحَاسَبَةِ الْأَخِيرِ » ; lire « الْأَجِيرِ », « la personne engagée » (al-Dardīr) (n° 2050).",
+      "Texte de ʿUlaysh (21614/724) : « مَا يُنْفِقُهُ بِيَدٍ أَوْ عَوْدًا » ; lire « بَدْءًا وَعَوْدًا », « à l'aller et au retour » (al-Kharashī, al-Dasūqī) (n° 2051).",
+      "Les agences qui proposent aujourd'hui un « pèlerinage pour autrui » ne sont pas dans ces textes. Avant de payer, on vérifie le sérieux de la personne, et l'on demande l'avis d'un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 11 (Shamela 21604, page 561) ; témoins : al-Kharashī et al-ʿAdawī (91/643) ; al-Mawwāq (21611/1098–1099) ; ʿUlaysh (21614/724)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-02",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 2,
+    titre: "Ce contrat à prix fixé suit les mêmes règles que les autres contrats",
+    titre_ar: "فَالْمَضْمُونَةُ كَغَيْرِهِ",
+    objectif: "Savoir à quoi engage le contrat à prix fixé.",
+    matn: "فَالْمَضْمُونَةُ كَغَيْرِهِ",
+    regle_pratique: "Ce contrat suit les règles de tous les contrats de travail : une somme connue, un travail connu, et chacun tient parole. L'envoyé dispose de l'argent comme il veut, et il doit faire le pèlerinage promis.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Une fois le contrat conclu, on ne peut plus s'en dégager seul, même si on apprend qu'il était déconseillé."
+    },
+    explication: "Une phrase de quatre mots, et deux lectures. Première lecture : ce contrat ressemble à celui d'un maçon ou d'un transporteur. La somme convenue appartient à l'envoyé ; s'il lui en manque, il complète de sa poche ; s'il lui en reste, tant mieux pour lui. Deuxième lecture : il ressemble aux autres façons d'envoyer quelqu'un, car il est déconseillé comme elles. Les deux idées sont justes. Et voici un cas que l'on a vraiment soumis à Ibn al-Qāsim. Un homme a signé, puis il apprend que l'école n'aime pas cela. Peut-il renoncer ? Non, répond-il. Il fallait y penser avant : la parole donnée l'engage.",
+    aqwal: [
+      { auteur: "Ibn Shās (al-Jawāhir, par al-Ḥaṭṭāb)", avis: "C'est un contrat de travail comme les autres : la somme est à l'envoyé, qu'elle suffise ou non.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "Celui qui s'est engagé, puis change d'avis parce que c'est déconseillé, reste tenu par son contrat.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Si une personne précise est engagée, elle se met en route sans tarder ; sinon, on peut convenir de plusieurs années à l'avance.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : le contrat engage, et porte sur une somme « مَالٍ مَعْلُومٍ يَمْلِكُهُ الْأَجِيرُ », connue, qui appartient à la personne engagée (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb donne les deux lectures de la phrase de Khalīl, sans choisir."
+    ],
+    divergences: [
+      "Al-Dasūqī trouve la deuxième lecture peu naturelle : elle renverrait à une règle que Khalīl n'a pas encore donnée."
+    ],
+    exemple: "« J'ai promis d'y aller pour le père de Monsieur Vasseur », marmonne Gontran, le contrat à la main. « Et je viens de lire que c'est déconseillé. » Sa femme continue d'éplucher ses pommes. « Tu as signé ? » « Oui. » « Alors tu y vas. Et tu y vas bien. » Elle lui tend un quartier. « La prochaine fois, lis avant. »",
+    erreurs_frequentes: [
+      "Réclamer un supplément parce que le voyage a coûté plus cher que prévu.",
+      "Abandonner un engagement en découvrant, après coup, qu'il était déconseillé."
+    ],
+    termes: [
+      { ar: "إِجَارَةُ الضَّمَانِ", translit: "ijâratou ḍ-ḍamân", def: "Contrat à prix fixé pour envoyer un pèlerin : la somme est à lui, et il doit aller au bout." },
+      { ar: "إِجَارَة", translit: "ijâra", def: "Louage de services : contrat par lequel on engage quelqu'un pour un travail contre un salaire." },
+      { ar: "أُجْرَة", translit: "oujra", def: "Salaire, rémunération d'un travail fixée par un contrat de louage." },
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." }
+    ],
+    quiz: [
+      { q: "Le prix est fixé, et l'envoyé a tout dépensé avant la fin. Qui paie la suite ?", choix: ["Personne : il s'arrête là", "Le premier qui passe", "La famille du défunt", "Lui, sur son argent"], bonne: 3, explication: "« فَإِنْ عَجَزَ عَنْ كِفَايَتِهِ لَزِمَهُ تَمَامُهُ مِنْ مَالِهِ » (al-Jawāhir, par al-Ḥaṭṭāb)." },
+      { q: "À quoi al-Dardīr compare-t-il ce contrat ?", choix: ["À un pari", "À un contrat pour un autre travail", "À une aumône", "À un cadeau"], bonne: 1, explication: "« كَالْمَضْمُونَةِ فِي غَيْرِ الْحَجِّ » (al-Dardīr) : comme le même contrat, en dehors du pèlerinage." },
+      { q: "Mise en situation : Parfait a accepté, contre une somme fixée, de partir pour un défunt. Une semaine avant le départ, il veut renoncer, parce qu'un ami lui a dit que c'était déconseillé. Que dit Ibn al-Qāsim ?", choix: ["Il doit tenir son engagement", "Il attend que la famille oublie", "Il garde l'argent et reste chez lui", "Il envoie un message d'excuse"], bonne: 0, explication: "« الْإِجَارَةُ تَلْزَمُهُ » (Ibn al-Qāsim, an-Nawādir, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "548" },
+    alertes: [
+      "« ص » de Mawāhib et al-Mawwāq : « وَالْمَضْمُونَةُ » ; la fiche suit « فَالْمَضْمُونَةُ » (al-Dardīr, al-Kharashī, ʿUlaysh) ; même sens (n° 1974).",
+      "Les règles sur le moment du paiement sont plus détaillées dans les textes ; la fiche n'en garde que l'essentiel. Un vrai contrat se rédige aussi selon la loi du pays.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 11 (Shamela 21604, page 561) ; témoins : al-Kharashī et al-ʿAdawī (91/643) ; al-Mawwāq (21611/1099–1100) ; ʿUlaysh (21614/725)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-03",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 3,
+    titre: "C'est lui que l'on choisit quand le défunt n'a rien précisé",
+    titre_ar: "وَتَعَيَّنَتْ فِي الْإِطْلَاقِ",
+    objectif: "Savoir quel contrat choisir quand le défunt n'a rien précisé.",
+    matn: "وَتَعَيَّنَتْ فِي الْإِطْلَاقِ",
+    regle_pratique: "Un défunt a demandé que l'on fasse le pèlerinage pour lui, sans dire comment payer ? Celui qui s'occupe du testament choisit le prix fixé. Si le défunt avait précisé, on suit ce qu'il a dit.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'on a choisi quand même le remboursement des frais, le pèlerinage compte."
+    },
+    explication: "« Faites le pèlerinage pour moi. » Il n'a rien écrit d'autre. Le voilà qui n'est plus là pour répondre, et c'est toi qui tiens la plume. Que choisir ? Le contrat à prix fixé, dit Khalīl. Rembourser des frais que l'on ne connaît pas, c'est exposer l'argent du défunt au hasard, et cet argent n'est pas le tien. Tu en prends donc plus de soin que du tien. En revanche, s'il avait dit : « Payez-lui ses frais », tu fais ce qu'il a dit, même si tu aurais choisi autrement. Un testament se respecte. Ce n'est pas l'occasion d'avoir raison contre un mort.",
+    aqwal: [
+      { auteur: "Al-Moutaytiyya (par al-Ḥaṭṭāb)", avis: "Sans demande du défunt, on ne choisit pas le remboursement des frais : ce serait risquer son argent.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿAṭṭār (par al-Ḥaṭṭāb)", avis: "Changer le type de contrat choisi par le défunt, c'est trahir son testament.", statut: "non_precise" },
+      { auteur: "Un juge de Cordoue et Ibn Zarb (par al-Ḥaṭṭāb)", avis: "Ils imposaient la forme la plus sûre du contrat, quoi qu'ait dit le défunt.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : le prix fixé s'impose à celui qui exécute le testament, « لِأَنَّهُ تَغْرِيرٌ بِالْمَالِ », car l'autre contrat met l'argent en danger (al-Dardīr).",
+    tarjih_hattab: "Certains comprennent : quand le contrat lui-même ne précise rien. « وَهَذَا لَيْسَ بِصَحِيحٍ », répond al-Ḥaṭṭāb : un contrat doit toujours dire comment on est payé.",
+    tanbihat: [
+      "Entre les deux formes de prix fixé, la plus sûre est celle qui n'est pas liée à une seule personne : si l'envoyé meurt, le pèlerinage reste dû."
+    ],
+    divergences: [
+      "Al-Dasūqī précise : si l'on a quand même choisi le remboursement des frais, cela suffit."
+    ],
+    exemple: "Le testament tient sur une demi-page. « Un pèlerinage pour moi. Merci. » Apollinaire retourne la feuille : rien au dos. « Grand-père n'a jamais été bavard », soupire-t-il. Il décroche le téléphone, note trois prix, les entoure, en barre deux. « C'est son argent, pas le mien », dit-il à sa sœur. « Alors je recompte. »",
+    erreurs_frequentes: [
+      "Gérer l'argent d'un défunt avec moins de soin que le sien.",
+      "Modifier un testament clair, parce que l'on a une meilleure idée."
+    ],
+    termes: [
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." },
+      { ar: "إِجَارَةُ الضَّمَانِ", translit: "ijâratou ḍ-ḍamân", def: "Contrat à prix fixé pour envoyer un pèlerin : la somme est à lui, et il doit aller au bout." },
+      { ar: "إِجَارَةُ الْبَلَاغِ", translit: "ijâratou l-balâgh", def: "Contrat où l'on paie au pèlerin envoyé ses frais, à l'aller et au retour." }
+    ],
+    quiz: [
+      { q: "Le défunt a demandé un pèlerinage, sans préciser comment payer. Que choisit-on ?", choix: ["Le remboursement des frais", "Ce que préfère l'envoyé", "Rien : on annule", "Un prix fixé"], bonne: 3, explication: "« وَتَعَيَّنَتْ فِي الْإِطْلَاقِ » (Khalīl)." },
+      { q: "Le défunt avait écrit : « Remboursez-lui ses frais. » Que fait-on ?", choix: ["Ce qu'il a écrit", "Un prix fixé, malgré tout", "Un tirage au sort", "Un vote dans la famille"], bonne: 0, explication: "« أَنَّهُ إنْ قَيَّدَ بِشَيْءٍ تَعَيَّنَ وَلَوْ الْبَلَاغَ » (ʿUlaysh) : s'il a précisé, on le suit." },
+      { q: "Mise en situation : Bertille exécute le testament de sa tante. Un voyageur lui dit : « Donnez-moi votre carte, on verra bien ce que ça coûte. » La tante n'avait rien précisé. Que répond Bertille ?", choix: ["Voici la carte et le code", "Partez, on en reparlera", "Convenons d'abord d'un prix", "Payez tout, vous serez récompensé"], bonne: 2, explication: "« فَلَا يَسْتَأْجِرُ النَّاظِرُ بَلَاغًا » (al-Dardīr) : celui qui gère n'engage pas à frais ouverts." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "548–549" },
+    alertes: [
+      "Un pèlerinage demandé par testament est pris sur le tiers des biens au plus ; cela sera vu plus loin dans cette partie. Pour un vrai testament, on consulte aussi un notaire.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 11–12 (Shamela 21604, pages 561–562) ; témoins : al-Kharashī et al-ʿAdawī (91/643–644) ; al-Mawwāq (21611/1100) ; ʿUlaysh (21614/725)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-04",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 4,
+    titre: "De même, l'envoyé entre alors en état de pèlerinage au lieu fixé pour le pays du défunt",
+    titre_ar: "كَمِيقَاتِ الْمَيِّتِ",
+    objectif: "Savoir où l'envoyé entre en état de pèlerinage.",
+    matn: "كَمِيقَاتِ الْمَيِّتِ",
+    regle_pratique: "Si le défunt n'a rien précisé, l'envoyé entre en état de pèlerinage au lieu fixé pour les gens du pays du défunt, et non au lieu fixé pour son propre pays. Si le défunt avait choisi un lieu, on le suit.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Ce qui se passe s'il ne le respecte pas est traité plus loin, dans cette même partie."
+    },
+    explication: "Autour de La Mecque, il y a des lieux où le pèlerin change d'état : il se prépare, il dit son intention, et le pèlerinage commence. Chaque pays a le sien. Un voyageur d'Égypte s'arrête à al-Jouḥfa, un voyageur du Yémen à Yalamlam. Mais si un homme de Médine part pour un défunt égyptien ? Il représente l'Égyptien : il passe donc par le lieu des Égyptiens. Al-Ḥaṭṭāb voit les choses autrement : pour lui, c'est le pays où l'on a conclu le contrat qui compte. Les deux avis ont de solides défenseurs. Alors, le plus simple est de l'écrire dans le contrat.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (al-ʿOutbiyya, par al-Ḥaṭṭāb)", avis: "Il entre en état de pèlerinage au lieu fixé pour le défunt, que l'on ait posé cette condition ou non.", statut: "rajih" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "On part du lieu où le défunt a fait son testament, même hors de son pays.", statut: "qawl" },
+      { auteur: "Mālik (an-Nawādir, par al-Ḥaṭṭāb)", avis: "À La Mecque, celui qui part pour un autre rejoint de préférence le lieu fixé pour cet homme ; depuis La Mecque, cela suffit aussi.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est le lieu fixé pour le pays du défunt, où que le contrat ait été conclu, « وَهُوَ الْمُعْتَمَدُ » (al-Dasūqī).",
+    tarjih_hattab: "C'est le lieu fixé pour le pays où l'on a conclu le contrat. Khalīl aurait dû dire « كَمِيقَاتِ مَحِلِّ الْعَقْدِ » : ce serait plus complet et plus clair.",
+    tanbihat: [
+      "Pour une personne vivante, le lieu de son pays n'est pas imposé, seulement recommandé (al-ʿAdawī)."
+    ],
+    divergences: [
+      "Désaccord net : al-Dardīr, al-Dasūqī et ʿUlaysh retiennent le pays du défunt ; al-Ḥaṭṭāb, le pays du contrat. Al-Bannānī (par ʿUlaysh) trouve ce second avis plus fort."
+    ],
+    exemple: "Sur la carte étalée au milieu du salon, Ignace suit une route du doigt. « Ton père vivait à Dakar. Toi, tu m'engages à Lyon. Et moi, je suis né à Istanbul. Je commence où ? » Sa cliente réfléchit, puis pose un sucre sur Dakar. « Là. C'est lui que tu représentes. » Ignace note, relit, hoche la tête. « Je l'écris dans le contrat. »",
+    erreurs_frequentes: [
+      "Croire que l'envoyé peut commencer où cela l'arrange.",
+      "Laisser ce point dans le vague au moment de signer."
+    ],
+    termes: [
+      { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." },
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." },
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." }
+    ],
+    quiz: [
+      { q: "Le défunt n'a rien précisé. Où l'envoyé entre-t-il en état de pèlerinage, selon l'avis retenu ?", choix: ["Où il veut", "À l'aéroport de départ", "Au lieu le plus proche de chez lui", "Au lieu fixé pour le pays du défunt"], bonne: 3, explication: "« أَنْ يُحْرِمَ مِنْ مِيقَاتِ بَلَدِ الْمَيِّتِ » (al-Dasūqī)." },
+      { q: "Le défunt avait nommé un lieu précis. Que fait-on ?", choix: ["On choisit plus près", "On le respecte", "On demande au juge", "On tire au sort"], bonne: 1, explication: "« أَنَّ الْمُوصِيَ إذَا عَيَّنَ مَوْضِعَ الْإِحْرَامِ » (al-Dasūqī) : s'il l'a fixé, personne ne discute." },
+      { q: "Mise en situation : Sosthène, qui vit à Médine, part pour un défunt égyptien. Le contrat a été signé en Égypte et ne dit rien du lieu. Que fait-il ?", choix: ["Il commence à ʿArafa", "Il suit le lieu des Médinois", "Il annule tout", "Il suit le lieu des Égyptiens"], bonne: 3, explication: "Ici, tous les avis se rejoignent : le pays du défunt est aussi celui du contrat. « مِيقَاتِ الْمَيِّتِ » (Khalīl)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "549" },
+    alertes: [
+      "Texte de Mawāhib (569/1099) : « فِي الْعَقْدِ بَرِيدٌ », « dans le contrat, une étape » ; lire « يُرِيدُ », « il veut dire » : c'est le verbe qui introduit l'explication (n° 2052).",
+      "Texte de Mawāhib (569/1099) : « إلَى نَفْسِ الْمَيِّتِ », « vers le défunt lui-même » ; lire « الْمِيقَاتِ », « le lieu fixé lui-même », comme quelques lignes plus haut (n° 2053).",
+      "Al-Dasūqī présente ici Ashhab comme celui qui retient le pays du contrat ; al-Ḥaṭṭāb, d'après al-Lakhmī, lui fait dire : le lieu où le testament a été fait. La fiche suit al-Ḥaṭṭāb.",
+      "Les lieux fixés seront étudiés dans la suite du livre. Le titre de cette fiche a été corrigé dans le plan : il parlait d'un lieu « de départ ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 12 (Shamela 21604, page 562) ; témoins : al-Kharashī et al-ʿAdawī (91/644) ; al-Mawwāq (21611/1100) ; ʿUlaysh (21614/725)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-05",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 5,
+    titre: "Si l'envoyé meurt en route, on paie la part du trajet déjà faite",
+    titre_ar: "وَلَهُ بِالْحِسَابِ إنْ مَاتَ وَلَوْ بِمَكَّةَ",
+    objectif: "Savoir ce qui est dû si l'envoyé meurt avant la fin.",
+    matn: "وَلَهُ بِالْحِسَابِ إنْ مَاتَ وَلَوْ بِمَكَّةَ",
+    regle_pratique: "L'envoyé meurt en route, même à La Mecque ? On paie la part du travail déjà faite. Pour la calculer, on regarde la longueur du trajet, mais aussi sa difficulté et ses dangers.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il avait déjà tout reçu, ses héritiers rendent le reste, pris sur ce qu'il laisse."
+    },
+    explication: "Personne n'aime prévoir ce cas, et c'est pourquoi il faut le prévoir. L'homme avait accepté mille pièces pour tout le voyage. Il meurt à mi-chemin. Lui doit-on la moitié ? Pas forcément. On demande à ceux qui connaissent la route : combien coûterait le voyage entier ? Dix. Et depuis l'endroit où il est mort ? Huit. Il a donc fait deux parts sur dix, soit un cinquième : c'est ce qui revient à ses enfants. Un quart de route difficile peut valoir la moitié du prix. Tout cela se fait avec délicatesse : il y a deux familles en deuil dans cette histoire.",
+    aqwal: [
+      { auteur: "Avis répandu (par al-Ḥaṭṭāb)", avis: "On compte la part faite, même s'il est mort à La Mecque.", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "S'il est mort après être entré à La Mecque, tout le prix est dû. Khalīl juge cet avis faible.", statut: "qawl" },
+      { auteur: "Ibn Zarb et d'autres (al-Moutaytiyya, par al-Ḥaṭṭāb)", avis: "Dans une forme de ce contrat, tout serait à rendre. Ibn al-Hindī le leur reproche : sa peine serait perdue.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : il reçoit sa part « بِحَسَبِ صُعُوبَةِ الْمَسَافَةِ وَسُهُولَتِهَا وَأَمْنِهَا وَخَوْفِهَا », selon que la route est dure ou facile, sûre ou dangereuse (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Si le contrat ne visait pas une personne précise, un héritier peut finir à sa place ; sinon, on prend dans ses biens de quoi payer un autre pèlerin.",
+      "Si l'on remboursait les frais, on lui doit ce qu'il a dépensé. Si l'on avait promis une récompense à la fin, rien n'est dû."
+    ],
+    divergences: [
+      "Al-Dardīr applique ce calcul aux deux formes de prix fixé. Al-Dasūqī le corrige : il ne vaut que si une personne précise était engagée."
+    ],
+    exemple: "La veuve ouvre la porte avant même qu'il sonne. « Vous venez pour l'argent », dit-elle. Donatien ôte sa casquette. « Je viens pour vous. L'argent, on verra. » Il sort une feuille pliée. « Il avait fait le plus dur, vous savez. La montagne. » Il pose le doigt sur un chiffre. « Ça, c'est à lui. Donc à vous. »",
+    erreurs_frequentes: [
+      "Diviser la somme selon les kilomètres, sans regarder la difficulté.",
+      "Réclamer brutalement l'argent à une famille en deuil."
+    ],
+    termes: [
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." },
+      { ar: "أُجْرَة", translit: "oujra", def: "Salaire, rémunération d'un travail fixée par un contrat de louage." },
+      { ar: "تَرِكَة", translit: "tarika", def: "Ensemble des biens laissés par un mort." },
+      { ar: "وَارِث", translit: "wârith", def: "Héritier : celui à qui revient une part des biens du défunt." }
+    ],
+    quiz: [
+      { q: "L'envoyé, engagé à prix fixé, meurt en chemin. Que doit-on à sa famille ?", choix: ["La part du travail faite", "Le double", "Tout le prix", "Rien"], bonne: 0, explication: "« وَلَهُ بِالْحِسَابِ إنْ مَاتَ » (Khalīl)." },
+      { q: "Comment mesure-t-on cette part ?", choix: ["Par le poids de ses bagages", "Par l'âge de l'envoyé", "Par la distance, la difficulté et le danger", "Par le nombre de jours, et rien d'autre"], bonne: 2, explication: "« لَا بِمُجَرَّدِ قَطْعِ الْمَسَافَةِ » (al-Ḥaṭṭāb) : la distance seule ne suffit pas." },
+      { q: "Mise en situation : un envoyé engagé pour 1 000 pièces meurt en route. Le voyage entier vaut 10, le reste du voyage vaut 8. Combien revient à sa famille ?", choix: ["800 pièces", "200 pièces", "500 pièces", "1 000 pièces"], bonne: 1, explication: "C'est l'exemple d'al-Ḥaṭṭāb : « فَيَرُدُّ أَرْبَعَةَ أَخْمَاسِ الْأُجْرَةِ ». On rend quatre cinquièmes, soit 800 ; un cinquième reste dû, soit 200." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "549–550" },
+    alertes: [
+      "La somme de mille pièces est un choix de la fiche ; les proportions (dix et huit) sont celles des textes.",
+      "Aujourd'hui, le droit du travail et les assurances règlent aussi ces situations : on s'y renseigne.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 12 (Shamela 21604, page 562) ; témoins : al-Kharashī et al-ʿAdawī (91/644) ; al-Mawwāq (21611/1100–1102) ; ʿUlaysh (21614/725–726)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-06",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 6,
+    titre: "De même s'il est bloqué ; il peut aussi attendre l'année suivante",
+    titre_ar: "أَوْ صُدَّ وَالْبَقَاءُ لِقَابِلٍ",
+    objectif: "Savoir ce qui se passe si l'envoyé est bloqué en route.",
+    matn: "أَوْ صُدَّ وَالْبَقَاءُ لِقَابِلٍ",
+    regle_pratique: "L'envoyé est arrêté par la maladie ou par un danger ? On lui paie aussi la part déjà faite. Il peut également garder le contrat et partir l'année suivante. Si l'année était fixée, il faut que les deux soient d'accord.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Si l'un des deux préfère mettre fin au contrat, quand l'année était fixée, on y met fin."
+    },
+    explication: "Une frontière qui ferme, une jambe cassée, et tout s'arrête. Deux portes restent ouvertes. La première : on refait les comptes, comme pour celui qui est mort, et chacun reprend sa route. La seconde : on attend l'année prochaine. Qui décide ? Cela dépend de ce qui était écrit. Si aucune année n'était fixée, l'envoyé choisit, quand l'attente lui serait pénible ; si elle ne l'est pas, il attend et il part. Si l'année était fixée, on ne peut attendre qu'ensemble. Des savants tardifs refusaient cette attente, pour une raison technique : on échangerait une dette contre une autre. Ibn Abī Zayd l'a permise : personne n'avait cherché cela.",
+    aqwal: [
+      { auteur: "Ibn Abī Zayd (par al-Ḥaṭṭāb)", avis: "Attendre l'année suivante est permis, même si l'année était fixée, car personne ne l'avait calculé.", statut: "rajih" },
+      { auteur: "Des savants tardifs (par al-Ḥaṭṭāb)", avis: "C'est interdit quand l'année était fixée : ce serait changer une dette en une autre dette.", statut: "qawl" },
+      { auteur: "Ibn Rāshid (par al-Ḥaṭṭāb)", avis: "Si l'année n'était pas fixée et que l'attente n'est pas pénible, le contrat continue ; si elle est pénible, l'envoyé choisit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : si l'année était fixée et qu'ils veulent continuer, « فَإِنْ تَرَاضَيَا عَلَى الْبَقَاءِ كَانَ لَهُمَا ذَلِكَ », s'ils sont d'accord, ils le peuvent (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb comprend que Khalīl suit l'avis qui permet d'attendre : « وَعَلَيْهِ مَشَى الْمُؤَلِّفُ ».",
+    tanbihat: [
+      "Avec des frais remboursés, l'envoyé bloqué est aussi remboursé de son retour.",
+      "Celui qui aurait dû finir et qui a mal compté les jours est traité comme celui qui a été bloqué (al-Kharashī)."
+    ],
+    divergences: [
+      "Avec des frais remboursés, peut-on aussi attendre ? Al-ʿAdawī dit non. Al-Bannānī (par al-Dasūqī) dit oui, d'après Khalīl lui-même."
+    ],
+    exemple: "« Plâtre jusqu'en août », annonce Wandrille au téléphone, le pied sur un coussin. Au bout du fil, un silence, puis un soupir. « Papa attendra bien un an de plus. Il a toujours été en retard. » Wandrille rit, puis grimace. « On écrit quelque chose, quand même ? » « On écrit. Et tu ne montes plus sur ce toit. »",
+    erreurs_frequentes: [
+      "Décider seul de repousser d'un an, quand l'année était convenue.",
+      "Garder tout l'argent alors que le voyage s'est arrêté en chemin."
+    ],
+    termes: [
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." },
+      { ar: "أُجْرَة", translit: "oujra", def: "Salaire, rémunération d'un travail fixée par un contrat de louage." },
+      { ar: "إِجَارَةُ الضَّمَانِ", translit: "ijâratou ḍ-ḍamân", def: "Contrat à prix fixé pour envoyer un pèlerin : la somme est à lui, et il doit aller au bout." }
+    ],
+    quiz: [
+      { q: "Un envoyé, engagé à prix fixé, est arrêté par la maladie et met fin au contrat. Que lui doit-on ?", choix: ["Le prix entier", "Un autre voyage", "La part déjà faite", "Rien"], bonne: 2, explication: "« وَكَذَلِكَ يَكُونُ لِلْأَجِيرِ بِحِسَابِ مَا سَارَ إذَا صُدَّ » (al-Ḥaṭṭāb)." },
+      { q: "L'année était fixée dans le contrat. À quelle condition peut-on attendre la suivante ?", choix: ["Si les deux sont d'accord", "Jamais, d'après Khalīl", "Si l'envoyé le veut, seul", "Si la famille le veut, seule"], bonne: 0, explication: "« لَمْ يَكُنْ لَهُ الْبَقَاءُ إلَّا بِاتِّفَاقِ الْأَجِيرِ وَالْمُؤَجِّرِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le contrat de Ghislaine portait sur cette année précise. Elle est bloquée, et propose de partir l'an prochain. La famille du défunt préfère arrêter. Qui a le dernier mot ?", choix: ["Le premier qui a appelé", "Ghislaine : elle partira", "L'agence de voyage", "La famille : on arrête et on compte"], bonne: 3, explication: "« فَالْقَوْلُ لِمَنْ طَلَبَ الْفَسْخَ مِنْهُمَا » (al-Dardīr) : on suit celui qui demande la fin du contrat." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "550–551" },
+    alertes: [
+      "Texte de ʿUlaysh (21614/726) : « وَصَدَفِيَّةٍ بِمَرَضٍ », deux mots collés par erreur ; lire « وَصُدَّ فِيهِ », « et il y est arrêté » (al-Dasūqī) (n° 2054).",
+      "Les visas refusés et les vols annulés ne sont pas dans ces textes : on relit le contrat, les assurances et la loi. Ce que fait le pèlerin bloqué après être entré en état de pèlerinage sera vu plus loin dans le livre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 12 (Shamela 21604, page 562) ; témoins : al-Kharashī et al-ʿAdawī (91/644) ; al-Mawwāq (21611/1101–1104) ; ʿUlaysh (21614/726–727)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-07",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 7,
+    titre: "On engage alors quelqu'un d'autre, à partir du lieu où il s'est arrêté",
+    titre_ar: "وَاسْتُؤْجِرَ مِنْ الِانْتِهَاءِ",
+    objectif: "Savoir comment remplacer un envoyé qui n'est pas allé au bout.",
+    matn: "وَاسْتُؤْجِرَ مِنْ الِانْتِهَاءِ",
+    regle_pratique: "L'envoyé est mort, ou il s'est arrêté ? On engage quelqu'un d'autre à partir de l'endroit atteint, sans repayer le début du trajet. Mais ce second pèlerin fait un pèlerinage entier : il ne finit pas celui du premier.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'année était fixée et qu'il est trop tard, on n'engage personne : on récupère la part non faite."
+    },
+    explication: "Le premier voyageur s'est arrêté à Médine. Faut-il en faire partir un autre du pays du défunt ? Non : le trajet jusqu'à Médine a été fait, et payé. On cherche donc quelqu'un à Médine. Voilà pour la route. Pour le pèlerinage lui-même, c'est l'inverse : on ne le coupe pas en morceaux. Le premier avait déjà tourné autour de la Kaʿba ? Il ne lui restait qu'un seul geste ? Peu importe. Le second reprend depuis le début : l'entrée en état de pèlerinage, ʿArafa, tout. Un trajet se partage. Un acte d'adoration, non.",
+    aqwal: [
+      { auteur: "Al-Qābisī (par al-Mawwāq)", avis: "On engage un remplaçant à partir du lieu où le premier est mort, ou a été arrêté.", statut: "non_precise" },
+      { auteur: "Khalīl (al-Manāsik, par al-Mawwāq)", avis: "Oui, si c'est possible, car le premier a déjà représenté le défunt jusque-là.", statut: "non_precise" },
+      { auteur: "Le commentaire de la ʿOumda (par al-Ḥaṭṭāb)", avis: "Si l'on ne trouve personne, ou si l'argent ne suffit pas, il revient aux héritiers.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on reprend « مِنْ الِانْتِهَاءِ فِي الْمَسَافَةِ لَا الْعَمَلِ », au point atteint sur la route, et non dans les gestes du pèlerinage (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Cela concerne le prix fixé comme le remboursement des frais (al-Dardīr)."
+    ],
+    divergences: [
+      "Un commentateur cité par al-Kharashī disait que le second termine le travail du premier. Al-Kharashī rejette cette lecture.",
+      "Al-ʿAdawī ajoute : si le premier a dépassé le lieu fixé pour entrer en état de pèlerinage, le second doit quand même commencer à ce lieu."
+    ],
+    exemple: "« Il était arrivé jusqu'à Médine », résume Calixte. « On a trouvé un étudiant, sur place, sérieux. » Sa tante plisse les yeux. « Et il fera juste la fin ? » « Non, tante. La route, on la partage. Le pèlerinage, il le fait en entier. » Elle réfléchit, puis approuve. « Comme une soupe. On ne finit pas celle d'un autre. »",
+    erreurs_frequentes: [
+      "Repayer un voyage complet depuis le pays du défunt, sans raison.",
+      "Croire que deux personnes peuvent se partager les gestes d'un seul pèlerinage."
+    ],
+    termes: [
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." },
+      { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." },
+      { ar: "تَرِكَة", translit: "tarika", def: "Ensemble des biens laissés par un mort." }
+    ],
+    quiz: [
+      { q: "Le premier envoyé est mort à mi-chemin. D'où part son remplaçant ?", choix: ["Du pays du défunt, forcément", "Du lieu atteint par le premier", "De la ville du remplaçant, aux frais de la famille", "De ʿArafa"], bonne: 1, explication: "« مِنْ الْمَوْضِعِ الَّذِي وَصَلَ إلَيْهِ الْأَجِيرُ الْأَوَّلُ » (al-Ḥaṭṭāb)." },
+      { q: "Le premier avait déjà fait une partie des gestes du pèlerinage. Que fait le second ?", choix: ["Il recommence le pèlerinage en entier", "Il fait seulement ce qui manque", "Il prie à sa place", "Il fait la moitié"], bonne: 0, explication: "« فَيَبْتَدِئُ الثَّانِي الْعَمَلَ وَلَا يُكْمِلُ عَلَى مَا سَبَقَ » (al-Dardīr)." },
+      { q: "Mise en situation : le contrat portait sur cette année seulement. L'envoyé est mort après la journée de ʿArafa, et il est trop tard pour recommencer cette année. Que fait la famille du défunt ?", choix: ["Elle engage quelqu'un pour finir les gestes", "Elle repaie tout le voyage", "Elle récupère la part non faite", "Elle garde le contrat ouvert dix ans"], bonne: 2, explication: "« وَإِلَّا فَلَا اسْتِئْجَارَ وَتَعَيَّنَ فَسْخُ إجَارَةِ الْأَوَّلِ فِيمَا بَقِيَ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "551–552" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 12 (Shamela 21604, page 562) ; témoins : al-Kharashī et al-ʿAdawī (91/644) ; al-Mawwāq (21611/1104) ; ʿUlaysh (21614/727)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-356 */
 ]);

@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 5 — v1.0 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
+/* Données — Plan du cours, suite 5 — v1.1 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
    Complète le plan par App.data.completerPlan. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p4.js (v1.1, le livre du jeûne) est figé.
    v1.0 : le livre du pèlerinage (préfixe haj). Bāb haj-01 (« بَابٌ فُرِضَ الْحَجُّ … »), trois premières parties, 81 segments :
@@ -6,7 +6,8 @@
           al-Dardīr (t. 2, p. 2–21, Shamela 21604/552–571), contrôlés sur al-Kharashī (91/634–653), al-Mawwāq (21611/1068–1122),
           ʿUlaysh (21614/708–815) et le Mukhtaṣar seul (11355/95–96) (unité 349, n° 1962 à 1996).
           Les parties sont un découpage par thème, comme pour zak-01-01 à -06 et saw-01. La suite du bāb est à détailler, à partir
-          de « وَرُكْنُهُمَا الْإِحْرَامُ » (t. 3, p. 7). */
+          de « وَرُكْنُهُمَا الْإِحْرَامُ » (t. 3, p. 7).
+   v1.1 : unité 356 — titre de haj-01-03-04 corrigé (il parlait d'un lieu « de départ » ; il s'agit du lieu où l'on entre en état de pèlerinage). */
 App.data.completerPlan({
   kutub: [
     {
@@ -78,7 +79,7 @@ App.data.completerPlan({
                 { id: "haj-01-03-01", titre: "Mieux vaut un contrat à prix fixé qu'un simple remboursement des frais", titre_ar: "وَإِجَارَةُ ضَمَانٍ عَلَى بَلَاغٍ" }, /* t. 2, p. 546 */
                 { id: "haj-01-03-02", titre: "Ce contrat à prix fixé suit les mêmes règles que les autres contrats", titre_ar: "فَالْمَضْمُونَةُ كَغَيْرِهِ" }, /* t. 2, p. 548 (n° 1974) */
                 { id: "haj-01-03-03", titre: "C'est lui que l'on choisit quand le défunt n'a rien précisé", titre_ar: "وَتَعَيَّنَتْ فِي الْإِطْلَاقِ" }, /* t. 2, p. 548 */
-                { id: "haj-01-03-04", titre: "De même, on part alors du lieu habituel de départ de son pays", titre_ar: "كَمِيقَاتِ الْمَيِّتِ" }, /* t. 2, p. 549 */
+                { id: "haj-01-03-04", titre: "De même, l'envoyé entre alors en état de pèlerinage au lieu fixé pour le pays du défunt", titre_ar: "كَمِيقَاتِ الْمَيِّتِ" }, /* t. 2, p. 549 */
                 { id: "haj-01-03-05", titre: "Si l'envoyé meurt en route, on paie la part du trajet déjà faite", titre_ar: "وَلَهُ بِالْحِسَابِ إنْ مَاتَ وَلَوْ بِمَكَّةَ" }, /* t. 2, p. 549 */
                 { id: "haj-01-03-06", titre: "De même s'il est bloqué ; il peut aussi attendre l'année suivante", titre_ar: "أَوْ صُدَّ وَالْبَقَاءُ لِقَابِلٍ" }, /* t. 2, p. 550 */
                 { id: "haj-01-03-07", titre: "On engage alors quelqu'un d'autre, à partir du lieu où il s'est arrêté", titre_ar: "وَاسْتُؤْجِرَ مِنْ الِانْتِهَاءِ" }, /* t. 2, p. 551 */
