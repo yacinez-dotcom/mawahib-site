@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 1 — v1.2
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 1 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : haj-01-01 (l'obligation du pèlerinage, et le pèlerinage des enfants) ; haj-01-02 (être capable de partir).
@@ -9,7 +9,10 @@
           al-Dasūqī, t. 2, p. 4–5) (2026-12-31) ; n° 2004 à 2010. Fin de la partie haj-01-01.
    v1.2 : unité 352 — haj-01-02-01 à -06 (Mawāhib, t. 2, p. 491–502 ; al-Dardīr / al-Dasūqī, t. 2, p. 5–7)
           (2026-12-31) ; n° 2011 à 2017 ; témoins : al-Kharashī et al-ʿAdawī (91/638–639), al-Mawwāq (21611/1079–1085),
-          ʿUlaysh (21614/714–717). */
+          ʿUlaysh (21614/714–717).
+   v1.3 : unité 353 — haj-01-02-07 à -11 (Mawāhib, t. 2, p. 502–518 ; al-Dardīr / al-Dasūqī, t. 2, p. 7–8)
+          (2026-12-31) ; n° 2018 à 2027 ; fiche 06 : une alerte précisée (maison habitée) ; témoins : al-Kharashī et
+          al-ʿAdawī (91/639–640), al-Mawwāq (21611/1085–1090), ʿUlaysh (21614/717–719). */
 App.data.ajouterFiches([
   /* Unité 350 — haj-01-01-01 à -07 : l'obligation du pèlerinage, le pèlerinage des enfants */
   {
@@ -1073,10 +1076,283 @@ App.data.ajouterFiches([
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "502" },
     alertes: [
       "Trois témoins écrivent « الْمُفْلِسِ » ; la fiche suit « الْمُفَلَّسِ » (« ص » de Mawāhib, al-Dardīr) : celui dont un juge a vendu les biens. ʿUlaysh l'épelle ainsi dans son commentaire.",
-      "Ces pages ne disent rien de précis sur le seul logement d'une famille, ni sur la voiture nécessaire au travail. Pour un cas personnel, on demande l'avis d'un savant.",
+      "Pour la maison que l'on habite, voir la fiche 07. Ces pages ne disent rien de précis sur la voiture nécessaire au travail. Pour un cas personnel, on demande l'avis d'un savant.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 7 (Shamela 21604, page 557) ; témoins : al-Kharashī (91/639) ; al-Mawwāq (21611/1084–1085) ; ʿUlaysh (21614/717)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-352 */
+  /* Unité 353 — haj-01-02-07 à -11 : jusqu'où aller pour partir */
+  {
+    id: "haj-01-02-07",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 7,
+    titre: "Même si l'on doit revenir pauvre, ou que les enfants vivent d'aumônes, sans danger pour eux",
+    titre_ar: "أَوْ بِافْتِقَارِهِ أَوْ تَرْكِ وَلَدِهِ لِلصَّدَقَةِ إنْ لَمْ يَخْشَ هَلَاكًا",
+    objectif: "Savoir jusqu'où aller dans ses dépenses, quand on a une famille.",
+    matn: "أَوْ بِافْتِقَارِهِ أَوْ تَرْكِ وَلَدِهِ لِلصَّدَقَةِ إنْ لَمْ يَخْشَ هَلَاكًا",
+    regle_pratique: "Si tu as de quoi faire le voyage, tu pars, même si tu dois revenir pauvre. Mais ni toi ni ceux qui dépendent de toi ne devez risquer la mort ou un grave préjudice. Sinon, tu restes avec eux.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si l'on craint la mort ou un grave préjudice pour soi ou pour les siens, le pèlerinage n'est plus dû."
+    },
+    explication: "« Et après, comment ferons-nous ? » La question est juste, et l'école y répond en deux temps. Avoir moins d'argent au retour ne dispense pas : ce qui viendra ensuite est entre les mains de Dieu. Mais laisser les tiens en danger, non. Ibn Rushd le dit nettement : si l'argent ne suffit pas pour les deux, on commence par nourrir ses enfants. Tes père et mère, si tu les fais vivre, comptent comme tes enfants. Et tes dettes ? Elles passent avant le voyage, sans aucune discussion. Al-Lakhmī allait plus loin : si les enfants devaient mendier, il préférait que leur père reste auprès d'eux.",
+    aqwal: [
+      { auteur: "Mālik (par al-Ḥaṭṭāb)", avis: "On vend sa terre pour le pèlerinage obligatoire, même si les enfants doivent vivre d'aumônes.", statut: "mashhur" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "À condition que les enfants ne risquent rien ; sinon, on les nourrit d'abord.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Si les enfants étaient laissés à l'abandon, il reste avec eux, et le pèlerinage n'est plus dû.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « إنْ لَمْ يَخْشَ هَلَاكًا أَوْ شَدِيدَ أَذًى », s'il ne craint ni la mort ni un grave préjudice (al-Dardīr).",
+    tarjih_hattab: "Une zakât en retard passe avant le pèlerinage : « وَالظَّاهِرُ أَنَّهُ يَجِبُ عَلَيْهِ أَنْ يُؤَدِّيَ دَيْنَ الزَّكَاةِ ».",
+    tanbihat: [
+      "Cette règle suit l'avis qu'il faut partir dès que l'on peut. Selon l'autre avis, on peut attendre, et l'on assure d'abord la vie des siens.",
+      "La maison : si, en la vendant, on peut en louer une autre et payer le voyage, on la vend, d'après Sanad. Il en dit autant du commerce ou de la terre dont on vit, sauf danger.",
+      "Se marier ou partir, quand on n'a de quoi faire que l'un des deux ? On part, sauf si l'on craint de tomber dans une relation interdite.",
+      "Une fois que l'on a la somme, on ne la donne pas en aumône pour éviter de partir."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb parle de la crainte de mourir. Al-Dardīr et al-ʿAdawī ajoutent celle d'un grave préjudice."
+    ],
+    exemple: "Le carnet est ouvert entre les tasses. « Billets, hôtel, visas », lit Clémence. « Et ici, pendant ce temps ? » Lucien montre l'autre colonne : le loyer payé, les courses prévues, sa sœur qui passera chaque soir. « Et au retour ? » « Au retour, des pâtes. Jusqu'en mars. » Elle referme le carnet en riant. « J'aime bien les pâtes. »",
+    erreurs_frequentes: [
+      "Partir en laissant les siens sans rien pour vivre.",
+      "Oublier ses dettes parce que le voyage est pour Dieu.",
+      "Attendre d'être riche, alors que l'on pourrait déjà partir."
+    ],
+    termes: [
+      { ar: "نَفَقَة", translit: "nafaqa", def: "Entretien : ce que l'on doit à un proche pour vivre, nourriture, vêtement et logement." },
+      { ar: "فَوْر", translit: "fawr", def: "Immédiateté : faire une chose aussitôt, sans délai." },
+      { ar: "تَرَاخٍ", translit: "tarâkhin", def: "Délai : pouvoir attendre avant de faire une chose due. Contraire : fawr." },
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." }
+    ],
+    quiz: [
+      { q: "Tu as de quoi partir, et ta famille ne manquera de rien. Mais tu reviendras avec un compte vide. Que fais-tu ?", choix: ["Tu y renonces pour toujours", "Tu empruntes d'abord", "Tu attends d'avoir le double", "Tu pars"], bonne: 3, explication: "« الْمَشْهُورُ الْوُجُوبُ مِنْ غَيْرِ نَظَرٍ إلَى مَا يَئُولُ إلَيْهِ أَمْرُهُ » (Khalīl, at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
+      { q: "Tu as une dette, et de quoi payer soit la dette, soit le voyage. Que passes-tu en premier ?", choix: ["La dette", "La moitié de chaque", "Ce que préfère ta famille", "Le voyage"], bonne: 0, explication: "« فَقَضَاؤُهُ مُقَدَّمٌ عَلَى الْحَجِّ بِلَا خِلَافٍ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : si Gédéon part, ses enfants n'auront ni nourriture ni personne pour veiller sur eux. Que dit la règle ?", choix: ["Il part, et Dieu y pourvoira", "Il part moins longtemps", "Il part avec le plus jeune", "Il reste, et il n'est pas en faute"], bonne: 3, explication: "« وَجَبَ عَلَيْهِ أَنْ يَبْدَأَ بِنَفَقَةِ الْوَلَدِ لِئَلَّا يَهْلَكُوا » (Ibn Rushd, par al-Ḥaṭṭāb)." },
+      { q: "Tu as enfin la somme. Peux-tu la donner en aumône, et te dire dispensé ?", choix: ["Oui, l'aumône vaut mieux", "Oui, si le pauvre est ton voisin", "Non", "Oui, une fois sur deux"], bonne: 2, explication: "« إذَا وَجَدَ مَا يَحُجُّ بِهِ فَلَا يَجُوزُ لَهُ أَنْ يَتَصَدَّقَ بِهِ » (al-Madkhal, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "502–505" },
+    alertes: [
+      "Al-Mawwāq écrit « تَرَكَ وَلَدَهُ » ; la fiche suit « تَرْكِ وَلَدِهِ » (n° 1969).",
+      "Texte de Mawāhib (569/1053) : « بِمَهْلٍ حَتَّى يَجِدَ » ; lire « يُمْهَلُ », « on lui laisse un délai » (n° 2018).",
+      "Texte de Mawāhib (569/1053) : « لِأَبِي الْقَاسِمِ » ; lire « لِابْنِ الْقَاسِمِ », comme plus bas sur la même page (n° 2019).",
+      "Les textes discutent aussi de l'épouse : selon l'avis qu'il faut partir dès que l'on peut, le voyage passe avant ce qu'on lui doit pour vivre, et elle peut alors demander le divorce. La fiche le signale sans en faire un conseil : aujourd'hui, la loi oblige à faire vivre les siens, et l'on en parle à deux.",
+      "Vendre sa maison ou son commerce est une décision grave : pour un cas personnel, on demande l'avis d'un savant et d'un conseiller.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 7 (Shamela 21604, page 557) ; témoins : al-Kharashī et al-ʿAdawī (91/639) ; al-Mawwāq (21611/1085–1086) ; ʿUlaysh (21614/717)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-02-08",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 8,
+    titre: "On n'a pas à emprunter, ni à accepter un cadeau pour partir",
+    titre_ar: "لَا بِدَيْنٍ أَوْ عَطِيَّةٍ",
+    objectif: "Savoir s'il faut emprunter, ou accepter un cadeau, pour partir.",
+    matn: "لَا بِدَيْنٍ أَوْ عَطِيَّةٍ",
+    regle_pratique: "Tu n'as pas à t'endetter pour partir, si tu n'as pas de quoi rembourser. Tu n'as pas non plus à accepter l'argent que l'on t'offre pour le voyage. Mais si tu l'acceptes, tu es devenu capable, et tu pars.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Refuser un prêt ou un cadeau n'est pas une faute. Emprunter sans pouvoir rendre est déconseillé, ou interdit."
+    },
+    explication: "Un jeune tailleur s'était arrêté en route, sans un sou. Un soldat, qui l'aimait bien, lui apporta quatre cents dirhams : « Prends, et va au pèlerinage ! » Le jeune homme leva la tête. « Je te croyais raisonnable. Dieu m'a libéré de cette obligation, et toi, tu veux la remettre sur mes épaules ? » L'histoire fait sourire, mais elle dit l'essentiel. Une dette pèse. Un cadeau aussi, parfois, quand on te le rappelle toute ta vie. Tu ne dois rien à Dieu dans ce cas-là : ne te charge pas. Et si tu as des biens qui rembourseront le prêt ? Alors c'est différent : tu étais déjà capable.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "On n'est pas tenu d'accepter l'argent offert, sauf s'il vient de son enfant.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Qurṭubī, chez al-Ḥaṭṭāb)", avis: "Un père n'est même pas tenu d'accepter celui de son enfant, par égard pour sa place de père.", statut: "non_precise" },
+      { auteur: "Khalīl (al-Manāsik, par al-Ḥaṭṭāb)", avis: "S'endetter sans pouvoir rendre est un acte laid : on se charge alors que l'on ne devait rien.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَإِنَّهُ لَا يَلْزَمُهُ أَنْ يَقْبَلَهُ وَيَحُجَّ بِهِ », il n'est pas tenu de l'accepter et de partir avec ; mais s'il l'accepte, il doit partir (al-Dasūqī).",
+    tarjih_hattab: "Quand l'argent vient de son enfant : « وَمَا قَالَهُ صَاحِبُ الطِّرَازِ أَظْهَرُ », l'avis de Sanad est plus clair ; le père l'accepte.",
+    tanbihat: [
+      "Emprunter à quelqu'un qui sait que l'on ne pourra peut-être pas rendre, et qui l'accepte : ce n'est pas interdit, mais il vaut mieux s'en passer.",
+      "Celui dont les biens sont dans un pays lointain, hors d'atteinte, n'est pas tenu d'emprunter en attendant."
+    ],
+    divergences: [
+      "Le cadeau d'un enfant à son père : Sanad demande de l'accepter, et al-Ḥaṭṭāb le suit ; al-Kharashī comprend de Khalīl que non."
+    ],
+    exemple: "« On s'est tous cotisés ! » Les collègues poussent une enveloppe vers Honorine. Elle la regarde sans y toucher. « Vous êtes adorables. Et si je dis non ? » Un blanc. « Eh bien... on t'achète une plante », propose le comptable. Elle éclate de rire. Puis, plus bas : « Laissez-moi y penser. Je veux que ce soit un cadeau, pas une dette. »",
+    erreurs_frequentes: [
+      "Prendre un crédit pour partir sans savoir comment le rendre.",
+      "Forcer la main à quelqu'un avec un cadeau qu'il ne veut pas."
+    ],
+    termes: [
+      { ar: "دَيْن", translit: "dayn", def: "Dette : ce que l'on doit à quelqu'un." },
+      { ar: "عَطِيَّة", translit: "ʿatiyya", def: "Ce que l'on reçoit en cadeau." },
+      { ar: "مِنَّة", translit: "minna", def: "Faveur reprochée : le bienfait que le donateur peut faire valoir ; si on le craint, on n'est pas tenu d'accepter le don." },
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." }
+    ],
+    quiz: [
+      { q: "Tu n'as pas les moyens, et tu ne pourrais pas rembourser un prêt. Dois-tu emprunter pour partir ?", choix: ["Oui, à partir de soixante ans", "Oui, Dieu remboursera", "Oui, si le prêt est sans intérêt", "Non"], bonne: 3, explication: "« وَلَا جِهَةَ وَفَاءٍ لَهُ فَإِنَّ الْحَجَّ لَا يَجِبُ عَلَيْهِ » (al-Ḥaṭṭāb)." },
+      { q: "Tu as accepté l'argent qu'un ami t'offrait pour le pèlerinage. Qu'est-ce qui change ?", choix: ["Tu es maintenant tenu de partir", "Rien du tout", "Tu dois le rendre doublé", "Il doit partir avec toi"], bonne: 0, explication: "« فَإِنْ وَقَعَ وَنَزَلَ وَقَبِلَهُ وَجَبَ الْحَجُّ عَلَيْهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : un cousin offre le voyage à Fulgence, qui refuse poliment, de peur qu'on le lui rappelle toute sa vie. Est-il en faute ?", choix: ["Oui, on ne refuse pas un pèlerinage", "Non", "Oui, s'il n'est jamais parti", "Oui, sauf s'il est malade"], bonne: 1, explication: "« لَمْ يَلْزَمْهُ قَبُولُهُ عِنْدَ الْجَمِيعِ » (Sanad, par al-Ḥaṭṭāb) ; il en donne la raison : le poids d'une faveur que l'on vous rappelle." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "505–508" },
+    alertes: [
+      "Texte de Mawāhib (569/1056) : « وَإِنْ بُذِلَ لَهُ فَرْضًا », « à titre d'obligation » ; lire « قَرْضًا », « à titre de prêt » : la suite parle de dette (n° 2020).",
+      "Texte de Mawāhib (569/1057) : « فَرَفَعَ الشَّارِبُ رَأْسَهُ », « le buveur leva la tête » ; lire « الشَّابُّ », « le jeune homme », dont parle l'histoire (n° 2021).",
+      "Texte d'al-Kharashī (91/640) : « قَدْ جَزَّأَهُ », « il l'a partagé » ; lire « جَزَاهُ », « il l'a payé de retour » (al-Ḥaṭṭāb) (n° 2022).",
+      "Ces pages ne parlent pas des crédits à la consommation. L'intérêt est une autre question, que la fiche ne traite pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 7–8 (Shamela 21604, pages 557–558) ; témoins : al-Kharashī et al-ʿAdawī (91/639–640) ; al-Mawwāq (21611/1086–1087) ; ʿUlaysh (21614/717–718)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-02-09",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 9,
+    titre: "Ni à demander l'aumône",
+    titre_ar: "أَوْ سُؤَالٍ مُطْلَقًا",
+    objectif: "Savoir si l'on peut partir en comptant sur l'aumône des gens.",
+    matn: "أَوْ سُؤَالٍ مُطْلَقًا",
+    regle_pratique: "Tu n'as pas à mendier pour faire le pèlerinage. Partir en comptant sur la générosité des autres est déconseillé si tu ne vis pas déjà ainsi, et interdit si personne ne te donnera.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Celui qui ne pourrait partir qu'en mendiant n'est pas tenu de partir."
+    },
+    explication: "« Dieu y pourvoira », dit-on, et l'on part les poches vides. L'école aime la confiance en Dieu, pas l'imprudence. Partir sans rien, là où personne ne donnera, c'est se jeter soi-même dans le danger. Mais que faire si tu croises, en route, quelqu'un qui a commis cette erreur ? Tu l'aides, avec ce que tu as, « ne serait-ce qu'une gorgée ou deux, une bouchée ou deux ». Un cas reste à part : le pauvre qui vit déjà d'aumônes chez lui. S'il sait qu'on lui donnera autant en chemin, il est capable de partir, comme un autre avec son métier.",
+    aqwal: [
+      { auteur: "Khalīl (al-Manāsik, par al-Mawwāq)", avis: "Même celui qui a l'habitude de mendier n'est pas tenu de partir.", statut: "qawl" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Celui qui mendie chez lui, et trouvera de quoi vivre en mendiant en route, est « capable ».", statut: "rajih" },
+      { auteur: "Mālik (par Ibn al-Qāsim, chez al-Ḥaṭṭāb)", avis: "Il n'aime pas que l'on parte sans rien, en demandant aux gens.", statut: "rajih" },
+      { auteur: "Mālik (par Ibn ʿAbd al-Ḥakam, chez al-Ḥaṭṭāb)", avis: "Il n'y a pas de mal à cela.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : celui qui ne mendie pas chez lui n'est pas tenu de partir. Pour celui qui en vit, « لَكِنَّ الرَّاجِحَ » est qu'il parte, s'il pense recevoir assez et peut faire la route (al-Dardīr).",
+    tarjih_hattab: "Celui qui vit d'aumônes et en trouvera en route doit partir : « نُصُوصَ الْمَذْهَبِ مُصَرِّحَةٌ بِأَنَّ الْحَجَّ وَاجِبٌ فِي هَذِهِ الصُّورَةِ », les textes de l'école le disent clairement.",
+    tanbihat: [
+      "Avant le départ, on n'aide pas quelqu'un à partir avec une somme qui ne lui suffira pas. En chemin, au contraire, on l'aide (al-Madkhal).",
+      "An-Nawawī, un savant d'une autre école, ajoute : on le soutient, et on ne lui fait pas de reproches."
+    ],
+    divergences: [
+      "Khalīl dispense tous ceux qui devraient mendier. Al-Ḥaṭṭāb, al-Dardīr et al-Dasūqī font une exception pour celui qui vit déjà ainsi."
+    ],
+    exemple: "Sur l'aire d'autoroute, un homme demande de quoi payer le bateau. « Je vais à La Mecque », dit-il. « J'ai fait confiance. » Prosper lui tend un sandwich, une bouteille d'eau, puis son téléphone. « Mangez. Ensuite, on appelle votre famille. » « Vous me faites la leçon ? » « Pas avant le dessert. »",
+    erreurs_frequentes: [
+      "Confondre confiance en Dieu et imprudence.",
+      "Refuser d'aider quelqu'un en détresse, parce qu'il a eu tort de partir."
+    ],
+    termes: [
+      { ar: "سُؤَالُ النَّاسِ", translit: "sou'âlou n-nâs", def: "Demander l'aumône : tendre la main aux gens pour vivre." },
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." }
+    ],
+    quiz: [
+      { q: "Tu ne peux partir qu'en demandant de l'argent aux passants, ce que tu n'as jamais fait. Es-tu tenu de partir ?", choix: ["Oui, c'est une épreuve", "Oui, si tu es jeune", "Non", "Oui, une seule fois"], bonne: 2, explication: "« وَلَا يَجِبُ عَلَى فَقِيرٍ غَيْرِ سَائِلٍ بِالْحَضَرِ » (Ibn ʿArafa, par al-Ḥaṭṭāb)." },
+      { q: "Quelqu'un part sans rien, là où personne ne lui donnera. Comment l'école juge-t-elle son départ ?", choix: ["Il est recommandé", "Il est interdit", "Il est courageux", "Il est obligatoire"], bonne: 1, explication: "« لِأَنَّهُ مِنْ الْإِلْقَاءِ بِنَفْسِهِ إلَى التَّهْلُكَةِ » (al-Ḥaṭṭāb) : c'est se jeter dans le danger." },
+      { q: "Mise en situation : pendant le voyage, Blandine rencontre un pèlerin parti sans argent, épuisé et affamé. Que fait-elle ?", choix: ["Elle l'aide avec ce qu'elle a", "Elle lui prend son passeport", "Elle attend qu'il s'excuse", "Elle le laisse, c'est sa faute"], bonne: 0, explication: "« إعَانَتَهُمْ بِمَا تَيَسَّرَ فِي الْوَقْتِ وَلَوْ بِالشَّرْبَةِ وَالشَّرْبَتَيْنِ » (al-Madkhal, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "508–510" },
+    alertes: [
+      "Texte d'al-Mawwāq (21611/1087) : deux phrases d'Ibn ʿArafa y sont mêlées, et le sens se brouille ; la fiche suit la citation complète d'al-Ḥaṭṭāb (569/1060) (n° 2023).",
+      "Texte de Mawāhib (569/1060) : « وَفِي كَرَاهَتِهِ وَإِبَاحَتِهِ », dans un ordre qui inverse les deux transmetteurs ; lire « إبَاحَتِهِ وَكَرَاهَتِهِ » (al-Dasūqī, ʿUlaysh, et al-Ḥaṭṭāb lui-même à la page précédente) (n° 2024).",
+      "Les cagnottes en ligne ne sont pas dans ces textes ; la fiche ne dit rien de leur statut.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 8 (Shamela 21604, page 558) ; témoins : al-Kharashī et al-ʿAdawī (91/640) ; al-Mawwāq (21611/1087–1088) ; ʿUlaysh (21614/718)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-02-10",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 10,
+    titre: "Il faut aussi de quoi revenir, si l'on risque d'être sans ressources là-bas",
+    titre_ar: "وَاعْتُبِرَ مَا يُرَدُّ بِهِ إنْ خَشِيَ ضَيَاعًا",
+    objectif: "Savoir s'il faut aussi avoir de quoi revenir.",
+    matn: "وَاعْتُبِرَ مَا يُرَدُّ بِهِ إنْ خَشِيَ ضَيَاعًا",
+    regle_pratique: "Compte aussi l'argent du retour, si tu risques de te retrouver sans ressources là-bas. Il te faut au moins de quoi rejoindre un endroit où tu peux gagner ta vie dignement.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Si l'on risque d'être sans ressources là-bas et que l'on n'a pas de quoi repartir, le pèlerinage n'est pas dû."
+    },
+    explication: "Arriver, c'est bien. Et ensuite ? Khalīl a parlé de la route pour aller ; il craint maintenant que tu oublies l'autre. Si tu pouvais rester à La Mecque et y vivre de ton travail, seul l'aller compterait. Mais si tu devais t'y retrouver sans rien, l'argent du retour entre dans le calcul. Le retour jusqu'où ? L'avis suivi dit : jusqu'à l'endroit le plus proche où tu peux gagner ta vie. D'autres disent : jusque chez toi, tout simplement. Obliger quelqu'un à vivre loin de son pays, c'est lui imposer une grande gêne, explique at-Tilimsānī.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "On ne compte que l'aller, sauf si l'on serait perdu là-bas ; on compte alors le retour jusqu'à l'endroit le plus proche où l'on peut vivre.", statut: "mashhur" },
+      { auteur: "At-Tilimsānī (par al-Ḥaṭṭāb)", avis: "On compte toujours le retour jusque chez soi. Al-Jouzoûlī dit que c'est l'avis répandu.", statut: "mashhur" },
+      { auteur: "Sens littéral de la Risāla (par al-Ḥaṭṭāb)", avis: "On ne compte que l'aller.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « إلَى أَقْرَبِ مَكَان يُمْكِنُ فِيهِ التَّمَعُّشُ بِمَا لَا يُزْرِي بِهِ مِنْ الْحِرَفِ », jusqu'au lieu le plus proche où l'on peut vivre d'un métier qui n'humilie pas (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui peut vivre à La Mecque de son travail n'a pas à compter le retour, à condition que ce travail ne l'humilie pas."
+    ],
+    divergences: [
+      "Dans son livre sur le pèlerinage, Khalīl penche pour compter le retour jusque chez soi ; ici, il suit al-Lakhmī."
+    ],
+    exemple: "« J'ai trouvé un billet incroyable ! » Isidore brandit son téléphone. « Moitié prix ! » Sa femme se penche. « C'est un aller simple. » « ... Ah. » « Tu comptais rentrer à la nage ? » Il fait défiler l'écran, l'oreille rouge. « Voilà, aller-retour. C'est moins incroyable. » « Mais je te récupère. »",
+    erreurs_frequentes: [
+      "Dépenser tout son argent à l'aller, sans penser au retour.",
+      "Compter sur les autres pèlerins pour se faire ramener."
+    ],
+    termes: [
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." }
+    ],
+    quiz: [
+      { q: "Tu as juste de quoi payer l'aller, et tu serais sans ressources là-bas. Es-tu capable de partir ?", choix: ["Oui, si tu pars en groupe", "Oui, seul l'aller compte", "Oui, si tu jeûnes au retour", "Non"], bonne: 3, explication: "« وَاعْتُبِرَ مَا يُرَدُّ بِهِ إنْ خَشِيَ ضَيَاعًا » (Khalīl)." },
+      { q: "Jusqu'où faut-il pouvoir revenir, selon l'avis retenu ?", choix: ["Jusqu'à Médine", "Jusqu'au premier lieu où l'on peut vivre", "Jusqu'au lieu de sa naissance", "Jusqu'à la mer"], bonne: 1, explication: "« وَيَرْجِعُ بِهِ إلَى أَقْرَبَ الْمَوَاضِعِ مِمَّا يُمْكِنُهُ التَّعَيُّشُ فِيهِ » (al-Lakhmī, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Eudes, qui vit à Nantes, fait ses comptes. Que doit-il prévoir, d'après l'avis d'at-Tilimsānī ?", choix: ["La moitié du trajet", "Le retour seulement", "L'aller et le retour jusque chez lui", "L'aller seulement"], bonne: 2, explication: "« مِنْ اعْتِبَارِ الذَّهَابِ وَالرُّجُوعِ إلَى بَلَدِهِ » (Ibn Mouʿallâ, d'après des savants tardifs, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "510–511" },
+    alertes: [
+      "Al-Mawwāq (21611/1088) écrit le texte de Khalīl sans « إنْ » : « مَا يُرَدُّ بِهِ خَشِيَ ضَيَاعًا » ; la fiche suit les autres témoins (n° 2025).",
+      "Aujourd'hui, un pèlerin entre avec une autorisation limitée et doit repartir : en pratique, on compte l'aller et le retour. C'est une remarque de la fiche, non un texte de l'école.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 8 (Shamela 21604, page 558) ; témoins : al-Kharashī et al-ʿAdawī (91/640) ; al-Mawwāq (21611/1088–1089) ; ʿUlaysh (21614/718)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-02-11",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 11,
+    titre: "La mer est comme la terre, sauf si le danger l'emporte ou si l'on ne peut plus prier correctement",
+    titre_ar: "وَالْبَحْرُ كَالْبَرِّ إلَّا أَنْ يَغْلِبَ عَطَبُهُ أَوْ يُضَيِّعَ رُكْنَ صَلَاةٍ لِكَمَيْدٍ",
+    objectif: "Savoir quand on peut, ou doit, voyager par la mer.",
+    matn: "وَالْبَحْرُ كَالْبَرِّ إلَّا أَنْ يَغْلِبَ عَطَبُهُ أَوْ يُضَيِّعَ رُكْنَ صَلَاةٍ لِكَمَيْدٍ",
+    regle_pratique: "La mer est une route comme une autre : si c'est la seule, tu la prends. Tu ne la prends pas si le naufrage est à craindre, ni si tu sais que tu n'y pourras plus faire tes prières comme il faut.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Si le danger l'emporte, ou si le voyage fait perdre la prière, il est interdit de prendre la mer, et cette route n'est plus due."
+    },
+    explication: "Pour l'habitant d'une île, pas de mystère : c'est le bateau, ou rien. Le bateau est donc obligatoire, s'il est sûr. Qui décide qu'il est sûr ? Pas toi, pas ton cousin optimiste : les gens du métier. S'ils annoncent la tempête, tu restes au port. L'autre limite surprend davantage. Si tu sais que le mal de mer t'empêchera de prier, tu ne montes pas. « Il embarquerait là où il ne peut pas prier ? » s'indigne Mālik. On ne perd pas des prières pour gagner un pèlerinage. Tu n'es pas sûr de ton estomac ? Tu peux embarquer, mais on te le déconseille.",
+    aqwal: [
+      { auteur: "Avis répandu, d'après Sanad (par al-Ḥaṭṭāb)", avis: "La mer est comme la terre : obligatoire si elle est la seule route, permise sinon.", statut: "mashhur" },
+      { auteur: "Mālik (par Ibn al-Qāsim, chez al-Ḥaṭṭāb)", avis: "Il n'aime pas que l'on parte par la mer, sauf pour ceux qui n'ont pas d'autre route.", statut: "qawl" },
+      { auteur: "Ibn Shaʿbān (par al-Ḥaṭṭāb)", avis: "Les habitants des îles ne doivent pas le pèlerinage.", statut: "shadh" },
+      { auteur: "Al-Bājī (par al-Ḥaṭṭāb)", avis: "Il penche pour permettre la mer, même si l'on y perd une partie des règles de la prière.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé, avec une précision : « فَلَا يَجِبُ إلَّا إذَا غَلَبَتْ السَّلَامَةُ », on n'est tenu de partir que si l'arrivée à bon port est la plus probable (al-Dardīr).",
+    tarjih_hattab: "Celui qui a pris la mer en se croyant à l'abri du mal de mer, ou sans le savoir, et n'a pas pu prier normalement, n'a rien à refaire.",
+    tanbihat: [
+      "Une fois à bord, on prie comme on peut : debout si possible, sinon assis.",
+      "Celui qui embarque en sachant qu'il perdra sa prière la refait, même longtemps après.",
+      "La règle vaut aussi sur terre : si le voyage fait manquer la prière, on ne part pas (al-Madkhal)."
+    ],
+    divergences: [
+      "Chances égales de naufrage et d'arrivée : d'après la phrase de Khalīl, on pourrait partir ; al-Dardīr et ʿUlaysh disent que non.",
+      "Celui qui ne pourrait prier qu'assis : le texte de Khalīl l'arrête, et al-Dasūqī le confirme ; al-Lakhmī et Sanad le laissent partir."
+    ],
+    exemple: "Le ferry n'a pas encore quitté le quai que Théophile est déjà vert. « Tu es sûr de toi ? » demande sa fille. « J'ai une pastille, un sac et l'horaire des prières. » « Et la météo ? » « Mer calme. J'ai demandé au capitaine, pas à ton oncle. » Elle hoche la tête, soulagée. L'oncle, derrière, fait semblant de ne pas entendre.",
+    erreurs_frequentes: [
+      "Se fier à un ami plutôt qu'aux gens du métier.",
+      "Laisser passer ses prières pendant le voyage, en se disant que le pèlerinage effacera tout."
+    ],
+    termes: [
+      { ar: "مَيْدُ الْبَحْرِ", translit: "maydou l-bahr", def: "Mal de mer ; Ibn Wahb le compte parmi les maladies qui permettent le tayammoum." },
+      { ar: "رُكْن", translit: "roukn", def: "Pilier : partie constitutive d'un acte, à l'intérieur de celui-ci, au contraire de la condition." },
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." }
+    ],
+    quiz: [
+      { q: "Tu vis sur une île, et le bateau est sûr. Es-tu tenu de partir par la mer, si tu en as les moyens ?", choix: ["Oui", "Oui, mais à la rame", "Non, sauf l'été", "Non, la mer dispense toujours"], bonne: 0, explication: "« فَيَجِبُ سُلُوكُهُ إذَا تَعَيَّنَ وَلَمْ يَكُنْ ثَمَّ طَرِيقٌ سِوَاهُ » (al-Ḥaṭṭāb)." },
+      { q: "À qui se fier pour savoir si la mer est dangereuse ?", choix: ["À son rêve de la veille", "À la majorité des passagers", "Aux gens du métier", "Au plus âgé du groupe"], bonne: 2, explication: "« وَيُرْجَعُ فِي ذَلِكَ لِقَوْلِ أَهْلِ الْمَعْرِفَةِ » (al-Dardīr)." },
+      { q: "Mise en situation : chaque fois qu'elle prend la mer, Ombeline est si malade qu'elle perd connaissance et manque toutes ses prières. Une route par la terre existe. Que fait-elle ?", choix: ["Elle prend la route de terre", "Elle embarque de nuit", "Elle embarque et rattrapera tout", "Elle prie avant pour toute la semaine"], bonne: 0, explication: "« فَلَا خِلَافَ فِي عَدَمِ جَوَازِ رُكُوبِهِ » (al-Ḥaṭṭāb), à propos de celui qui sait que cela lui arrivera." },
+      { q: "Tu ignores si tu auras le mal de mer. Que dit l'école ?", choix: ["C'est obligatoire", "C'est permis, mais déconseillé", "C'est interdit", "C'est recommandé"], bonne: 1, explication: "« وَإِنْ شَكَّ كُرِهَ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "511–518" },
+    alertes: [
+      "« ص » de Mawāhib : « لَكَمِيدٍ » ; al-Mawwāq : « صَلَاتِهِ لِكَمِيدِ » ; ʿUlaysh : « يُضَيِّعُ » ; la fiche suit « يُضَيِّعَ رُكْنَ صَلَاةٍ لِكَمَيْدٍ », « à cause du mal de mer, par exemple » (al-Dardīr) (n° 1970).",
+      "Texte de Mawāhib (569/1061) : « لَا يَجِدُ طَرِيقًا سَوَاءٌ » ; lire « سِوَاهُ », « d'autre route » (n° 2026).",
+      "Texte de Mawāhib (569/1064) : « يَسْقُطُ الْقِيَامُ فِي النَّقْلِ » ; lire « فِي النَّفْلِ », « dans la prière en plus » (n° 2027).",
+      "Les textes ne parlent pas de l'avion. Prier à bord est une question à part, que la fiche ne tranche pas.",
+      "Al-Ḥaṭṭāb discute longuement du voyage sur les bateaux de pays en guerre : c'est une question d'une autre époque, que la fiche ne reprend pas. Pour le mal de mer, on demande conseil à un médecin.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 8 (Shamela 21604, page 558) ; témoins : al-Kharashī et al-ʿAdawī (91/640) ; al-Mawwāq (21611/1089–1090) ; ʿUlaysh (21614/718–719)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-353 */
 ]);
