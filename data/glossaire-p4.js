@@ -1,4 +1,4 @@
-/* Données — Glossaire global, partie 4 — v1.9 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.10 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
@@ -9,7 +9,8 @@
    v1.6 : 2 termes de l'unité 357 (haj-01-03-11, -14) ; les termes déjà définis restent dans les fiches seulement.
    v1.7 : 1 terme de l'unité 358 (haj-01-03-20) ; les termes déjà définis restent dans les fiches seulement.
    v1.8 : 2 termes de l'unité 359 (haj-01-03-21) ; les termes déjà définis restent dans les fiches seulement.
-   v1.9 : 1 terme de l'unité 360 (haj-01-03-27c) ; les termes déjà définis restent dans les fiches seulement. */
+   v1.9 : 1 terme de l'unité 360 (haj-01-03-27c) ; les termes déjà définis restent dans les fiches seulement.
+   v1.10 : 5 termes de l'unité 364 (haj-01-04-02, -04, -05, -06b) ; les termes déjà définis restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -39,6 +40,12 @@ App.data.ajouterTermes([
   { ar: "إِفْرَاد", translit: "ifrâd", def: "Faire le pèlerinage seul, sans y joindre de ʿoumra." },
   { ar: "قِرَان", translit: "qirân", def: "Réunir la ʿoumra et le pèlerinage en une seule fois, par l'intention." },
   /* Unité 360 */
-  { ar: "صَرُورَة", translit: "saroûra", def: "Personne qui n'a encore jamais fait le pèlerinage." }
+  { ar: "صَرُورَة", translit: "saroûra", def: "Personne qui n'a encore jamais fait le pèlerinage." },
+  /* Unité 364 */
+  { ar: "أَشْهُرُ الْحَجِّ", translit: "achhourou l-hajj", def: "Les mois du pèlerinage : chawwâl, dhou l-qaʿda et dhou l-hijja." },
+  { ar: "الْجُحْفَة", translit: "al-jouhfa", def: "Al-Jouḥfa : lieu d'entrée en état de pèlerinage pour ceux qui viennent, par exemple, d'Égypte ou de Syrie." },
+  { ar: "رَمْيُ الْجِمَارِ", translit: "ramyou l-jimâr", def: "Lancer des cailloux à Minā, le jour du sacrifice et les jours qui suivent." },
+  { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." },
+  { ar: "التَّحَلُّلُ مِنَ الْحَجِّ", translit: "at-tahalloulou mina l-hajj", def: "Sortie de l'état de pèlerinage : en deux étapes, ce qui était interdit redevient permis." }
 /* FIN-GLOSSAIRE */
 ]);
