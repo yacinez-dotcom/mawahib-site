@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 5 — v1.3
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 5 — v1.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p4.js — haj-01-04 (entrer en état de pèlerinage : quand, et où), à partir de la fiche 26.
@@ -13,7 +13,8 @@
           ʿUlaysh (21614/758–760), at-Tawḍīḥ (14442/1035–1039, 1047).
    v1.3 : unité 371 — haj-01-05-16 à -21b (Mawāhib, t. 3, p. 51–57 ; al-Dardīr / al-Dasūqī, t. 2, p. 28–29)
           (2026-12-31) ; n° 2225 à 2234 ; témoins : al-Kharashī et al-ʿAdawī (91/664–665), al-Mawwāq (21611/1149–1154),
-          ʿUlaysh (21614/760–761), at-Tawḍīḥ (14442/1035–1041). */
+          ʿUlaysh (21614/760–761), at-Tawḍīḥ (14442/1035–1041).
+   v1.4 : unité 373 — haj-01-05-13, question 1 : ordre des réponses changé (la bonne tombait deux fois de suite à la même place). */
 App.data.ajouterFiches([
   /* Unité 368 — haj-01-04-26 à -30 et synthèse : revenir au lieu d'entrée que l'on a passé */
   {
@@ -935,7 +936,7 @@ App.data.ajouterFiches([
       { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
     ],
     quiz: [
-      { q: "Pourquoi cette façon vient-elle juste après le pèlerinage seul ?", choix: ["Parce qu'elle est plus rapide", "Parce que les gestes sont presque les mêmes", "Parce qu'elle ne coûte rien", "Parce qu'elle est réservée aux Mecquois"], bonne: 1, explication: "« أَنَّ الْقَارِنَ فِي عَمَلِهِ كَالْمُفْرِدِ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi cette façon vient-elle juste après le pèlerinage seul ?", choix: ["Parce qu'elle est plus rapide", "Parce qu'elle ne coûte rien", "Parce que les gestes sont presque les mêmes", "Parce qu'elle est réservée aux Mecquois"], bonne: 2, explication: "« أَنَّ الْقَارِنَ فِي عَمَلِهِ كَالْمُفْرِدِ » (Sanad, par al-Ḥaṭṭāb)." },
       { q: "Tu veux les deux d'un seul élan, et tu nommes le pèlerinage en premier. Est-ce valable ?", choix: ["Non, recommence", "Non, tu dois deux bêtes", "Seulement à La Mecque", "Oui, mais nommer d'abord la ʿoumra est mieux"], bonne: 3, explication: "« وَلَوْ عَكَسَ فِي التَّسْمِيَةِ صَحَّ » (al-Dasūqī)." },
       { q: "Mise en situation : le fils d'Augustine met d'abord l'intention du pèlerinage ; une heure après, celle d'une ʿoumra. Qu'est-il en train de faire ?", choix: ["Les deux réunis", "Une ʿoumra seule", "Un pèlerinage seul", "Rien du tout"], bonne: 2, explication: "« وَإِنْ سَبَقَتْ نِيَّةُ الْحَجِّ لَمْ يَجُزْ أَنْ يُدْخِلَ الْعُمْرَةَ عَلَيْهِ » (Sanad, par al-Ḥaṭṭāb)." }
     ],

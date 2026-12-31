@@ -35,7 +35,7 @@ Citées aussi : 2130 à 2133. Dernier n° 2224 (n° 1717 annulé), soit 2 223 an
 
 ## Contrôles techniques
 - `node --check` : haj-01-p5.js, glossaire-p4.js : OK. `verif.js` (haj) : erreurs 0 ; 2 197 termes, aucun doublon.
-- `quizstat.js` (tout le cours) : A 2 435 | B 2 435 | C 2 435 | D 2 436. Unité 370 : 24 questions, aucune position répétée deux fois de suite ; dernière réponse : A.
+- `quizstat.js` (tout le cours) : A 2 435 | B 2 435 | C 2 435 | D 2 436. Unité 370 : 24 questions ; dernière réponse : A. (Rectificatif, unité 373 : une position était répétée, entre les fiches 12 et 13 ; corrigé.)
 - Contrôle du site : 2 402 fiches chargées, erreurs 0, anomalies 0 ; rendu des 16 pages de la partie : termes coupés 0, quiz en échec 0, erreurs JS 0 ; fiche 12 regardée à l'écran.
 
 ## Verdict
