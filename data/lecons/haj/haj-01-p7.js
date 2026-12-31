@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 7 — v1.1
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 7 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p6.js — haj-01-06 (les sept tours de la Kaʿba, et les sept trajets), à partir de la fiche 16.
@@ -7,7 +7,10 @@
           ʿUlaysh (21614/769–772), at-Tawḍīḥ (14442/1058–1059, 1066–1067, 1069–1070).
    v1.1 : unité 377 — haj-01-06-23 à -28 (Mawāhib, t. 3, p. 84–89 ; al-Dardīr / al-Dasūqī, t. 2, p. 34–36)
           (2026-12-31) ; n° 2290 à 2301 ; témoins : al-Kharashī et al-ʿAdawī (91/671–673), al-Mawwāq (21611/1175–1181),
-          ʿUlaysh (21614/772–774), at-Tawḍīḥ (14442/1061–1062, 1064–1065, 1086–1087, 1090–1091). */
+          ʿUlaysh (21614/772–774), at-Tawḍīḥ (14442/1061–1062, 1064–1065, 1086–1087, 1090–1091).
+   v1.2 : unité 378 — haj-01-06-29 et -29b, et la synthèse haj-01-06-syn (Mawāhib, t. 3, p. 89–91 ; al-Dardīr / al-Dasūqī,
+          t. 2, p. 36) (2026-12-31) ; n° 2302 à 2308 ; témoins : al-Kharashī et al-ʿAdawī (91/673–674), al-Mawwāq
+          (21611/1180–1182), ʿUlaysh (21614/774–775), at-Tawḍīḥ (14442/1062–1064). Fin de la partie haj-01-06. */
 App.data.ajouterFiches([
   /* Unité 376 — haj-01-06-16 à -22 : l'impureté vue après, le doute, les galeries, les tours de l'arrivée */
   {
@@ -698,6 +701,132 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 35–36 (Shamela 21604, pages 585–586) ; témoins : al-Kharashī et al-ʿAdawī (91/673) ; al-Mawwāq (21611/1179–1181) ; ʿUlaysh (21614/774) ; at-Tawḍīḥ (14442/1061–1062)."
     ],
     verification: "verifie"
+  },
+  /* Unité 378 — haj-01-06-29, -29b et synthèse : revenir finir son pèlerinage */
+  {
+    id: "haj-01-06-29",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 29,
+    titre: "Dans ces deux cas, presque tout est redevenu permis, sauf les rapports conjugaux et la chasse",
+    titre_ar: "حِلًّا إلَّا مِنْ نِسَاءٍ وَصَيْدٍ وَكُرِهَ الطِّيبُ",
+    objectif: "Savoir ce qui est permis et interdit à celui qui revient finir son pèlerinage.",
+    matn: "حِلًّا إلَّا مِنْ نِسَاءٍ وَصَيْدٍ وَكُرِهَ الطِّيبُ",
+    regle_pratique: "Tu reviens de ton pays pour refaire ton grand tour, ou tes trajets ? Tu peux garder tes vêtements ordinaires. Mais les rapports conjugaux et la chasse te restent interdits jusqu'à ce que tu aies fini. Le parfum est déconseillé.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le statut « interdit » vise les rapports conjugaux et la chasse. Un animal chassé demande une compensation ; pour les rapports conjugaux, voir la fiche 29b. Pour le parfum, on ne doit rien."
+    },
+    explication: "On sort du pèlerinage par deux portes. La petite s'ouvre le jour de la fête, une fois les cailloux jetés sur la grande stèle : tu te rases, tu remets ta chemise. La grande s'ouvre après le grand tour, et là, tout est permis. Toi, tu as passé la petite porte, mais pas la grande. Voilà pourquoi tu voyages dans un drôle d'entre-deux : habillé comme tout le monde, et pourtant pas tout à fait sorti. Ne remets pas la tenue, ne recommence pas les formules du départ, ne te rase pas de nouveau. Tu ne commences rien. Tu viens fermer une porte.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Il revient habillé, tout lui est permis, sauf les rapports conjugaux, la chasse et le parfum ; pour le parfum, il ne doit rien.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Il ne se remet pas en état de pèlerinage au lieu de départ, et ne redit pas les formules du pèlerin en chemin.", statut: "non_precise" },
+      { auteur: "Khalīl, dans at-Tawḍīḥ (par al-Ḥaṭṭāb)", avis: "La règle est la même, que l'erreur ait touché le grand tour, ou les tours de l'arrivée suivis des trajets.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il revient sans les interdits, « إلَّا مِنْ نِسَاءٍ وَصَيْدٍ », sauf les rapports conjugaux et la chasse, qu'il doit éviter (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb confirme que les deux cas se valent : dans les deux, il manque encore la grande sortie.",
+    tanbihat: [
+      "Celui dont le grand tour était nul refait seulement le grand tour. Celui dont les tours de l'arrivée étaient nuls refait le grand tour et les trajets (al-Dardīr)."
+    ],
+    divergences: [
+      "Le parfum : al-Moudawwana le range parmi ce qui reste interdit, mais sans rien demander à celui qui en a mis. Khalīl, al-Ḥaṭṭāb et al-Dardīr disent « déconseillé »."
+    ],
+    exemple: "Hervé a ressorti la tenue blanche. Il l'a lavée, repassée, pliée sur le lit. « Tu n'en as pas besoin », dit Nicole depuis la porte. « Je retourne finir mon pèlerinage ! » « Justement. Tu l'as déjà quittée, celle-là, le jour de la fête. » Il caresse le tissu, un peu déçu. « Alors je pars comment ? » « En chemise. » Elle réfléchit. « La bleue. » Il ouvre le flacon d'eau de Cologne, par habitude, et surprend son regard. Il le rebouche. « Même ça ? » « Mieux vaut pas. » Hervé boutonne sa chemise bleue. « Drôle de pèlerin », dit-il au miroir.",
+    erreurs_frequentes: [
+      "Se remettre en état de pèlerinage au lieu de départ, comme la première fois.",
+      "Croire que, puisqu'on porte des vêtements ordinaires, tout est redevenu permis."
+    ],
+    termes: [
+      { ar: "التَّحَلُّلُ الْأَصْغَرُ", translit: "at-tahalloulou l-asghar", def: "La petite sortie : après les cailloux jetés sur la grande stèle, presque tout redevient permis, sauf les rapports conjugaux et la chasse." },
+      { ar: "التَّحَلُّلُ الْأَكْبَرُ", translit: "at-tahalloulou l-akbar", def: "La grande sortie : après le grand tour, et les trajets s'il en reste à faire, tout redevient permis." },
+      { ar: "جَزَاءُ الصَّيْدِ", translit: "jazâ'ou ṣ-ṣayd", def: "Compensation due pour un animal sauvage tué en état de pèlerinage, ou dans le territoire sacré." },
+      { ar: "جَمْرَةُ الْعَقَبَةِ", translit: "jamratou l-ʿaqaba", def: "La grande stèle de Minā, sur laquelle on jette sept cailloux le matin de la fête." }
+    ],
+    quiz: [
+      { q: "Tu reviens refaire ton grand tour. Comment t'habilles-tu ?", choix: ["Avec la tenue du pèlerin", "Tout en noir", "Sans chaussures", "Avec mes vêtements ordinaires"], bonne: 3, explication: "« فَلْيَرْجِعْ لَابِسًا لِلثِّيَابِ » (al-Moudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Qu'est-ce qui te reste interdit jusqu'à la fin ?", choix: ["Les rapports conjugaux et la chasse", "De manger", "De parler", "De dormir"], bonne: 0, explication: "« إلَّا مِنْ نِسَاءٍ وَصَيْدٍ » (Khalīl)." },
+      { q: "Mise en situation : après son grand tour, Hervé cherche un coiffeur pour se raser la tête une seconde fois. Que lui dis-tu ?", choix: ["« Vite, avant midi »", "« Seulement les côtés »", "« Inutile : tu l'as déjà fait à Minā »", "« Il faut aussi une bête »"], bonne: 2, explication: "« وَلَا يَحْلِقُ وَاحِدٌ مِنْهُمَا لِأَنَّهُ حَلَقَ بِمِنًى » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "89" },
+    alertes: [
+      "Mawāhib et al-Mawwāq écrivent « حَلَالًا » ; nous gardons « حِلًّا ». Même sens (n° 2153).",
+      "Texte de Mawāhib (569/1198) : « وَلَمْ يُعِدْ بَعْدَ طَوَافِ السَّعْيِ الْإِفَاضَةَ » (« il n'a pas refait le grand tour après les tours des trajets ») ; des mots sont déplacés : « il n'a pas refait les trajets après le grand tour » (569/1199) (n° 2302). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 36 (Shamela 21604, page 586) ; témoins : al-Kharashī et al-ʿAdawī (91/673–674) ; al-Mawwāq (21611/1180–1182) ; ʿUlaysh (21614/774–775) ; at-Tawḍīḥ (14442/1062–1064)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-29b",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 29,
+    titre: "Doit-il aussi faire une ʿoumra ?",
+    titre_ar: "وَاعْتَمَرَ وَالْأَكْثَرُ إنْ وَطِئَ",
+    objectif: "Savoir si celui qui est revenu finir son pèlerinage doit aussi faire une ʿoumra.",
+    matn: "وَاعْتَمَرَ وَالْأَكْثَرُ إنْ وَطِئَ",
+    regle_pratique: "Tu es revenu et tu as terminé ce qui manquait à ton pèlerinage. Si tu avais eu des rapports conjugaux entre-temps, fais ensuite une ʿoumra, et offre une bête. Si tu n'en avais pas eu, tu n'as pas de ʿoumra à faire.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La ʿoumra et la bête concernent celui qui a eu des rapports conjugaux avant d'avoir fini. Pour les autres, pas de ʿoumra ; une bête, si le mois de mouharram a commencé."
+    },
+    explication: "À quoi sert cette ʿoumra ? À offrir à la Kaʿba des tours sans tache. Tu lui devais un grand tour fait avant que tout redevienne permis ; dans ton cas, l'ordre s'est inversé, par ignorance. Une ʿoumra contient justement sept tours tout neufs, dans un état tout neuf. Elle vient réparer. Et si rien ne s'est passé entre-temps ? Alors il n'y a rien à réparer. Khalīl semble écrire autre chose, comme si la ʿoumra était pour tout le monde. Al-Ḥaṭṭāb a fouillé les livres de l'école : il n'a trouvé cela presque nulle part, et il conclut, tranquille, que cet avis n'a pas de raison d'être.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Celui qui a eu des rapports conjugaux finit son pèlerinage, puis fait une ʿoumra et offre une bête.", statut: "mashhur" },
+      { auteur: "Ibn al-Mawwāz (par Ibn Yoūnous, cité par al-Ḥaṭṭāb)", avis: "Sans rapports conjugaux, pas de ʿoumra, mais une bête ; s'il s'en souvient encore à La Mecque, pas de bête non plus.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "Il fait une ʿoumra dans tous les cas. Al-Ḥaṭṭāb rejette cet avis.", statut: "non_precise" },
+      { auteur: "Ibn al-Mousayyib, al-Qāsim ibn Mouḥammad et ʿAṭāʾ (par al-Ḥaṭṭāb)", avis: "Pas de ʿoumra, même avec des rapports conjugaux. Ce sont eux, « la majorité » dont parle Khalīl : des savants extérieurs à l'école.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, en corrigeant la lettre de Khalīl : s'il y a eu des rapports conjugaux, « فَإِنَّهُ يَأْتِي بِعُمْرَةٍ وَيُهْدِي », il fait une ʿoumra et offre une bête ; sinon, pas de ʿoumra (al-Dardīr). Al-Dasūqī : c'est la position d'al-Moudawwana.",
+    tarjih_hattab: "Pour la bête de celui qui n'a pas eu de rapports conjugaux, al-Ḥaṭṭāb approuve Sanad : revenu avant la fin des mois du pèlerinage, c'est sans gravité ; après, il doit une bête, parce que le temps est passé.",
+    tanbihat: [
+      "Cette ʿoumra se fait après avoir fini le pèlerinage, et non pour entrer à La Mecque : al-Ḥaṭṭāb corrige un commentateur sur ce point."
+    ],
+    divergences: [
+      "Deux bêtes ou une seule, si l'on est revenu après le début de mouharram en ayant eu des rapports conjugaux ? Ashhab dit deux, Ibn al-Qāsim une. Sanad trouve le premier avis plus logique."
+    ],
+    exemple: "C'est fini. Brice vient de terminer son grand tour, le vrai, cette fois. Muriel, sa femme, l'attend près d'un pilier avec une bouteille d'eau. Il boit, puis baisse la voix. « Il reste la ʿoumra. À cause de... enfin, de la maison. » Elle rougit, il rougit, ils regardent ailleurs tous les deux. « On ne savait pas », dit-elle. « On ne savait pas. » Un silence. Puis Muriel resserre son foulard. « Je la fais avec toi, celle-là. Je n'y suis pas obligée. » Elle a déjà pris la direction de la sortie. « Mais ça me fait plaisir. »",
+    erreurs_frequentes: [
+      "Faire cette ʿoumra avant d'avoir terminé son pèlerinage.",
+      "Croire que tous ceux qui reviennent doivent une ʿoumra."
+    ],
+    termes: [
+      { ar: "عُمْرَة", translit: "ʿoumra", def: "Visite de la Kaʿba : les sept tours et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage, sans se tenir à ʿArafa." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Quand cette ʿoumra est-elle demandée ?", choix: ["Toujours", "Quand il y a eu des rapports conjugaux avant la fin", "Jamais", "Quand on habite loin"], bonne: 1, explication: "« وَإِنْ لَمْ يَحْصُلْ مِنْهُ وَطْءٌ فَلَا عُمْرَةَ عَلَيْهِ » (al-Dardīr)." },
+      { q: "Qui est « la majorité » dont parle Khalīl ?", choix: ["Les habitants de La Mecque", "Les élèves de Mālik", "Tous les Malikites", "Des savants extérieurs à l'école"], bonne: 3, explication: "« جُلُّ الْعُلَمَاءِ خَارِجُ الْمَذْهَبِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le cousin de Brice est revenu lui aussi, mais il vit seul et rien ne s'est passé. Il vient de finir son grand tour. Doit-il une ʿoumra ?", choix: ["Non", "Oui, tout de suite", "Oui, l'an prochain", "Oui, deux"], bonne: 0, explication: "« وَلَا وَجْهَ لِلْعُمْرَةِ إذَا لَمْ يَحْصُلْ وَطْءٌ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "89–91" },
+    alertes: [
+      "Mawāhib écrit « وَإِلَّا كَثُرَ » (« sinon, il est nombreux ») ; nous gardons « وَالْأَكْثَرُ », « et la majorité » (n° 2154). Le sens change.",
+      "Texte d'al-Dardīr (21604/586) : « وَيُهْدِيَ إنْ لَمْ يَطَأْ » (« il offre une bête s'il n'a pas eu de rapports conjugaux ») ; il manque « وَ » : « il offre une bête. Et s'il n'en a pas eu, pas de ʿoumra » ; al-Dardīr le redit lui-même plus bas (n° 2303). Le sens change.",
+      "Texte de Mawāhib (569/1199) : « وَقَبْلَهُ ابْنُ عَبْدِ السَّلَامِ » (« et avant lui ») ; lire « وَقَبِلَهُ », « et ces auteurs l'ont accepté » : Ibn ʿAbd as-Salām a commenté Ibn al-Ḥājib, il ne l'a pas précédé (n° 2304). Le sens change.",
+      "Texte de Mawāhib (569/1199) : « يُخْتَلَفُ فِي طَلَبِ الْعُمْرَةِ » (« on est en désaccord ») ; lire « لَمْ يُخْتَلَفْ », « on n'est pas en désaccord sur le principe » (at-Tawḍīḥ, 14442/1063) (n° 2305). Le sens s'inverse.",
+      "Texte de ʿUlaysh (21614/775) : « إلَى الْمُحْرِمِ » (« jusqu'au pèlerin ») ; lire « إلَى الْمُحَرَّمِ », « jusqu'au mois de mouharram » (569/1200) (n° 2306). Le sens change.",
+      "Texte de ʿUlaysh (21614/775) : « هُدًى وَاحِدٌ » (« une seule guidée ») ; lire « هَدْيٌ وَاحِدٌ », « une seule bête » (569/1200) (n° 2307). Le sens change.",
+      "Texte d'al-ʿAdawī (91/674) : « قَبْلَ دُخُولِ الْحَرَمِ » (« avant d'entrer dans le territoire sacré ») ; lire « الْمُحَرَّمِ », « avant le mois de mouharram » (569/1200) (n° 2308). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 36 (Shamela 21604, page 586) ; témoins : al-Kharashī et al-ʿAdawī (91/674) ; al-Mawwāq (21611/1181–1182) ; ʿUlaysh (21614/775) ; at-Tawḍīḥ (14442/1062–1064)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-syn",
+    type: "synthese",
+    kitab: "haj", bab: "01", fasl: "06",
+    titre: "Les sept tours de la Kaʿba, et les sept trajets entre Ṣafā et Marwa",
+    quiz: [
+      { q: "Combien de tours de la Kaʿba, et que doit-on garder avec soi pour les faire ?", choix: ["Trois, habillé comme on veut", "Cinq, à jeun", "Sept, avec ses ablutions, des vêtements propres et le corps couvert", "Sept, en silence complet"], bonne: 2, explication: "« ثُمَّ الطَّوَافُ لَهُمَا سَبْعًا » puis « بِالطُّهْرَيْنِ وَالسَّتْرِ » (Khalīl). Fiches 01 et 02." },
+      { q: "Tu perds tes ablutions au cinquième tour obligatoire. Que fais-tu ?", choix: ["Je finis vite", "Je les refais et je recommence au premier tour", "Je les refais et je reprends au cinquième", "Je sacrifie une bête"], bonne: 1, explication: "« وَبَطَلَ بِحَدَثٍ بِنَاءٌ » (Khalīl). Fiche 03." },
+      { q: "Mise en situation : pour gagner du temps, Loïc traverse le demi-cercle, à côté de la Kaʿba. Que lui dis-tu ?", choix: ["« Bonne idée »", "« Fais-le seulement la nuit »", "« Marche sur le muret »", "« Passe derrière : ce tour ne compte pas »"], bonne: 3, explication: "« وَسِتَّةِ أَذْرُعٍ مِنْ الْحِجْرِ » (Khalīl) ; l'avis retenu demande de passer derrière tout le Ḥijr. Fiche 06." },
+      { q: "La prière obligatoire commence pendant tes tours. Que fais-tu ?", choix: ["Je m'arrête, je prie, puis je reprends où j'en étais", "Je continue", "Je recommence les sept après", "Je sors de la mosquée"], bonne: 0, explication: "« وَقَطَعَهُ لِلْفَرِيضَةِ » (Khalīl). Fiches 12 et 13." },
+      { q: "Trois tours ou quatre ? Tu ne sais plus, et cela t'arrive rarement. Combien comptes-tu ?", choix: ["Quatre", "Trois", "Zéro", "Sept"], bonne: 1, explication: "« وَعَلَى الْأَقَلِّ إنْ شَكَّ » (Khalīl). Fiche 17." },
+      { q: "Qui doit faire les tours de l'arrivée ?", choix: ["Tout le monde, toujours", "Seulement les femmes", "Celui qui a commencé hors du territoire sacré, a le temps, et n'a pas ajouté son pèlerinage une fois dans ce territoire", "Seulement les habitants de La Mecque"], bonne: 2, explication: "« إنْ أَحْرَمَ مِنْ الْحِلِّ وَلَمْ يُرَاهَقْ وَلَمْ يُرْدِفْ بِحَرَمٍ » (Khalīl). Fiches 19 et 20." },
+      { q: "Mise en situation : Loïc a commencé son pèlerinage à La Mecque et a déjà fait ses trajets. Il vient de finir le grand tour, il est encore là. Que lui reste-t-il ?", choix: ["Rien", "Une bête", "Recommencer ses tours", "Refaire ses trajets"], bonne: 3, explication: "« وَإِلَّا فَدَمٌ إنْ قَدَّمَ وَلَمْ يُعِدْ » (Khalīl) : s'il les refait, pas de bête. Fiche 22." },
+      { q: "Où se termine le septième trajet ?", choix: ["À Marwa", "À Ṣafā", "À la Kaʿba", "Au milieu"], bonne: 0, explication: "« مِنْهُ الْبَدْءُ مَرَّةً وَالْعَوْدُ أُخْرَى » (Khalīl) : on part de Ṣafā, et chaque passage compte. Fiche 23." },
+      { q: "Les tours de ta ʿoumra n'étaient pas valables. Comment reviens-tu les faire ?", choix: ["En vêtements ordinaires", "Je n'ai pas à revenir", "En état de pèlerinage, car je n'en suis jamais sorti", "L'année suivante seulement"], bonne: 2, explication: "« وَرَجَعَ إنْ لَمْ يَصِحَّ طَوَافُ عُمْرَةٍ حِرْمًا » (Khalīl). Fiche 25." },
+      { q: "Mise en situation : rentrée chez elle, Nicole découvre que son grand tour était nul. Le dernier jour, sans rien savoir, elle avait fait de bons tours d'adieu. Que doit-elle faire ?", choix: ["Revenir", "Rien : ces tours prennent la place du grand tour", "Offrir deux bêtes", "Refaire une ʿoumra"], bonne: 1, explication: "« وَالْإِفَاضَةِ إلَّا أَنْ يَتَطَوَّعَ بَعْدَهُ وَلَا دَمَ » (Khalīl). Fiche 28." }
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-377 */
+  /* FIN-UNITE-378 */
 ]);

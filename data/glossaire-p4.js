@@ -1,4 +1,4 @@
-/* Données — Glossaire global, partie 4 — v1.20 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.21 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
@@ -20,7 +20,8 @@
    v1.17 : 3 termes de l'unité 371 (haj-01-05-16, -21b) ; les termes déjà définis restent dans les fiches seulement.
    v1.18 : 2 termes de l'unité 373 (haj-01-05-32) ; les termes déjà définis restent dans les fiches seulement.
    v1.19 : 4 termes de l'unité 374 (haj-01-06-01, -05, -06) ; les termes déjà définis restent dans les fiches seulement.
-   v1.20 : 1 terme de l'unité 376 (haj-01-06-20) ; les termes déjà définis restent dans les fiches seulement. */
+   v1.20 : 1 terme de l'unité 376 (haj-01-06-20) ; les termes déjà définis restent dans les fiches seulement.
+   v1.21 : 2 termes de l'unité 378 (haj-01-06-29) ; les termes déjà définis restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -93,6 +94,9 @@ App.data.ajouterTermes([
   { ar: "الشَّاذَرْوَانُ", translit: "ach-châdharwân", def: "Petit rebord bâti au pied du mur de la Kaʿba." },
   { ar: "الْحِجْرُ", translit: "al-hijr", def: "L'espace en demi-cercle, entouré d'un muret, à côté de la Kaʿba ; une partie appartenait à la Kaʿba." },
   /* Unité 376 */
-  { ar: "رَاهَقَ", translit: "râhaqa", def: "Dans le pèlerinage : arriver si tard que l'on risque de manquer ʿArafa si l'on fait d'abord ses tours." }
+  { ar: "رَاهَقَ", translit: "râhaqa", def: "Dans le pèlerinage : arriver si tard que l'on risque de manquer ʿArafa si l'on fait d'abord ses tours." },
+  /* Unité 378 */
+  { ar: "التَّحَلُّلُ الْأَصْغَرُ", translit: "at-tahalloulou l-asghar", def: "La petite sortie : après les cailloux jetés sur la grande stèle, presque tout redevient permis, sauf les rapports conjugaux et la chasse." },
+  { ar: "التَّحَلُّلُ الْأَكْبَرُ", translit: "at-tahalloulou l-akbar", def: "La grande sortie : après le grand tour, et les trajets s'il en reste à faire, tout redevient permis." }
 /* FIN-GLOSSAIRE */
 ]);
