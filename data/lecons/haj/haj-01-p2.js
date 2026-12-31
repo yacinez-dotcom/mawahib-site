@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 2 — v1.2
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 2 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p1.js — haj-01-02 (être capable de partir), à partir de la fiche 15 ; haj-01-03 (faire faire le pèlerinage par un autre).
@@ -10,7 +10,10 @@
           ʿUlaysh (21614/724–727).
    v1.2 : unité 357 — haj-01-03-08 à -14b (Mawāhib, t. 2, p. 552–555 ; al-Dardīr / al-Dasūqī, t. 2, p. 12–14)
           (2026-12-31) ; n° 2055 à 2064 ; témoins : al-Kharashī et al-ʿAdawī (91/644–646), al-Mawwāq (21611/1104–1108),
-          ʿUlaysh (21614/727–730). */
+          ʿUlaysh (21614/727–730).
+   v1.3 : unité 358 — haj-01-03-15 à -20 (Mawāhib, t. 2, p. 554–556 ; al-Dardīr / al-Dasūqī, t. 2, p. 14–16)
+          (2026-12-31) ; n° 2065 à 2075 ; témoins : al-Kharashī et al-ʿAdawī (91/646–647), al-Mawwāq (21611/1107–1110),
+          ʿUlaysh (21614/730–731), at-Tawḍīḥ (14442/998–1000, 1003). */
 App.data.ajouterFiches([
   /* Unité 355 — haj-01-02-15 à -19 et synthèse : l'argent du voyage, la façon de partir, les défunts */
   {
@@ -1113,6 +1116,370 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 14 (Shamela 21604, page 564) ; témoins : al-Kharashī et al-ʿAdawī (91/646) ; al-Mawwāq (21611/1107–1108) ; ʿUlaysh (21614/730)."
     ],
     verification: "verifie"
+  },
+  /* Unité 358 — haj-01-03-15 à -20 : l'argent épuisé ou perdu, la maladie, l'année avancée, la visite à Médine */
+  {
+    id: "haj-01-03-15",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 15,
+    titre: "Si l'argent est épuisé, il continue",
+    titre_ar: "وَاسْتَمَرَّ إنْ فَرَغَ",
+    objectif: "Savoir ce que fait l'envoyé quand la bourse est vide.",
+    matn: "وَاسْتَمَرَّ إنْ فَرَغَ",
+    regle_pratique: "L'envoyé payé par ses frais a tout dépensé, sans gaspiller ? Il ne fait pas demi-tour. Il finit le pèlerinage, et on lui rembourse ce qu'il a avancé.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le contrat continue, que l'argent soit épuisé avant ou après l'entrée en état de pèlerinage."
+    },
+    explication: "La route a coûté plus cher que prévu. Le lit, le pain, le transport : il ne reste rien. Est-ce une raison pour rentrer ? Non. Dans ce contrat, on a promis à l'envoyé ses frais, pas une somme. Une bourse finit toujours par se vider : les deux le savaient en signant. Il avance donc l'argent, et il le réclame ensuite. À qui ? À celui qui l'a engagé, et non à l'héritage du défunt. Pourquoi lui ? Parce qu'il pouvait choisir l'autre contrat, à prix fixé, plus sûr pour l'argent du défunt. Si c'est le défunt qui avait demandé ce contrat-là, voir la fiche 18.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Il continue, que l'argent soit épuisé avant ou après l'entrée en état de pèlerinage. Ses frais sont à la charge de ceux qui l'ont engagé, car le contrat tient toujours.", statut: "non_precise" },
+      { auteur: "Khalīl (al-Manāsik, par al-Mawwāq)", avis: "Si l'argent ne suffit pas, celui qui l'a engagé doit compléter ses frais.", statut: "non_precise" },
+      { auteur: "As-Shāmil (par al-Ḥaṭṭāb)", avis: "S'il entre en état de pèlerinage une fois l'argent épuisé, il n'a droit à rien.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il continue « إلَى تَمَامِ الْحَجِّ », jusqu'à la fin du pèlerinage, année fixée ou non, et il réclame ce qu'il a dépensé « عَلَى مُسْتَأْجِرِهِ لَا عَلَى الْمُوصِي », à celui qui l'a engagé et non au défunt (al-Dardīr).",
+    tarjih_hattab: "Il écarte la phrase d'as-Shāmil : elle est « مُخَالِفٌ لِمَا ذَكَرْنَاهُ », contraire à ce qui précède, et contraire à ce que ce même livre dit ailleurs.",
+    tanbihat: [
+      "Épuisé n'est pas perdu. Dépenser l'argent était prévu ; le perdre ne l'était pas. Pour l'argent perdu, la règle change (fiche 17)."
+    ],
+    divergences: [],
+    exemple: "« Il me reste de quoi acheter un citron », annonce Amédée au téléphone. Loin de là, Clotilde pose ses lunettes. « Tu as tenu ton carnet ? » « Chaque ligne. L'auberge a doublé ses prix. » Elle regarde la photo de sa mère, sur le buffet. « Alors avance ce qu'il faut, et continue. Je te rembourserai. » Un temps. « Et Amédée ? Mange autre chose que le citron. »",
+    erreurs_frequentes: [
+      "Rentrer parce que la bourse est vide, alors que l'on peut continuer.",
+      "Prendre le remboursement sur l'héritage, quand le défunt n'avait pas choisi ce contrat."
+    ],
+    termes: [
+      { ar: "إِجَارَةُ الْبَلَاغِ", translit: "ijâratou l-balâgh", def: "Contrat où l'on paie au pèlerin envoyé ses frais, à l'aller et au retour." },
+      { ar: "إِجَارَةُ الضَّمَانِ", translit: "ijâratou ḍ-ḍamân", def: "Contrat à prix fixé pour envoyer un pèlerin : la somme est à lui, et il doit aller au bout." },
+      { ar: "تَفْرِيط", translit: "tafrît", def: "Manquement, négligence dans ce qu'on devait faire." }
+    ],
+    quiz: [
+      { q: "L'envoyé a dépensé toute la bourse, sans gaspiller. Que fait-il ?", choix: ["Il rentre chez lui", "Il garde la moitié de la route pour l'an prochain", "Il attend sur place qu'on vienne le chercher", "Il continue jusqu'au bout"], bonne: 3, explication: "« وَاسْتَمَرَّ إنْ فَرَغَ » (Khalīl)." },
+      { q: "Qui lui rembourse ce qu'il a avancé, si le défunt n'avait rien précisé ?", choix: ["Le défunt, sur son héritage", "Celui qui l'a engagé", "Ses compagnons de route", "Personne"], bonne: 1, explication: "« عَلَى مُسْتَأْجِرِهِ لَا عَلَى الْمُوصِي » (al-Dardīr)." },
+      { q: "Mise en situation : Firmin est payé par ses frais. L'argent est fini avant même qu'il entre en état de pèlerinage. Il peut avancer la suite. Que fait-il ?", choix: ["Il rentre, puisqu'il n'a pas commencé", "Il change de défunt", "Il continue, et il note ses dépenses", "Il continue, mais sans rien réclamer"], bonne: 2, explication: "« وَسَوَاءٌ كَانَ فَرَاغُهُ قَبْلَ الْإِحْرَامِ أَوْ بَعْدِهِ » (al-Ḥaṭṭāb, d'après Sanad) : avant ou après, c'est la même règle." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "554–555" },
+    alertes: [
+      "Les textes ne parlent pas de celui qui n'a rien à avancer et ne trouve personne pour l'aider. La fiche ne tranche pas ce cas : il prévient aussitôt celui qui l'a engagé.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 14 (Shamela 21604, page 564) ; témoins : al-Kharashī (91/646) ; al-Mawwāq (21611/1107) ; ʿUlaysh (21614/730) ; at-Tawḍīḥ (14442/999)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-16",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 16,
+    titre: "S'il tombe malade après être entré en état de pèlerinage, il continue aussi",
+    titre_ar: "أَوْ أَحْرَمَ وَمَرِضَ",
+    objectif: "Savoir ce que devient le contrat quand l'envoyé tombe malade.",
+    matn: "أَوْ أَحْرَمَ وَمَرِضَ",
+    regle_pratique: "L'envoyé tombe malade après être entré en état de pèlerinage ? Il continue, et ses frais habituels restent payés pendant la maladie. Mais si l'année était fixée et qu'il a manqué le pèlerinage, le contrat prend fin.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Malade avant d'entrer en état de pèlerinage, au point de le manquer : il rentre, et on lui paie son séjour de malade et son retour."
+    },
+    explication: "Une fièvre, une jambe cassée : cela arrive en route. Tout dépend du moment. Il était déjà entré en état de pèlerinage ? On n'en sort pas comme on ôte un manteau. Il se soigne, il reste, puis il termine. Il n'y était pas encore, et le pèlerinage est manqué ? Il rentre à la maison. Dans les deux cas, on paie ce qu'il dépensait en bonne santé : le lit, le repas. Les remèdes, eux, sont à sa charge. Et l'année écrite dans le contrat ? Si elle est passée, le contrat s'arrête : on ne peut plus faire ce qui était promis. Il garde ce qu'il a déjà dépensé, et on lui paie le retour. La santé passe d'abord : un malade voit un médecin, où qu'il soit.",
+    aqwal: [
+      { auteur: "Al-Lakhmī (par al-Mawwāq)", avis: "Malade après être entré en état de pèlerinage, il continue. Les frais de la suite et du retour sont pour celui qui l'a engagé.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "On lui paie ce qu'on lui devait quand il était en bonne santé. Ce qui dépasse est pour lui.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Malade avant, il a manqué le pèlerinage, mais il va quand même à La Mecque : cette suite n'est pas payée.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, avec une précision : il continue « إنْ كَانَ الْعَامُ غَيْرَ مُعَيَّنٍ », si l'année n'était pas fixée ; « وَإِلَّا فُسِخَ », sinon le contrat est rompu (al-Dardīr). La même règle vaut s'il est bloqué, ou s'il manque ʿArafa par une erreur de date.",
+    tarjih_hattab: "Il tire des mots de Sanad que les remèdes sont payés par l'envoyé : « كَانَ ذَلِكَ فِي مَالِهِ », c'est sur son argent.",
+    tanbihat: [
+      "Il peut rentrer, mais il reste sur place, malade : ce séjour n'est pas payé, seul le retour l'est (al-ʿAdawī, pour la maladie venue avant)."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb dit « il continue », sans parler de l'année. Al-Dardīr, al-Kharashī et ʿUlaysh limitent cela au contrat sans année fixée.",
+      "Quand le contrat est rompu, al-Kharashī et ʿUlaysh écrivent que son salaire tombe ; al-Dasūqī dit qu'il garde ce qu'il a dépensé, et que son retour est payé."
+    ],
+    exemple: "Mélanie compte les gouttes dans un verre d'eau. Sur le lit voisin, Basile fixe le plafond. « Trois semaines que je mange aux frais de cette famille, et je n'ai encore rien fait. » « Vous êtes malade, pas en vacances. » « Et le sirop, qui le paie ? » « Vous. » Il fait la grimace en l'avalant. « Au prix où il est, il pourrait avoir bon goût. »",
+    erreurs_frequentes: [
+      "Croire qu'une maladie fait sortir de l'état de pèlerinage.",
+      "Mettre les remèdes sur la note de la famille, sans que cela ait été convenu."
+    ],
+    termes: [
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
+      { ar: "إِجَارَةُ الْبَلَاغِ", translit: "ijâratou l-balâgh", def: "Contrat où l'on paie au pèlerin envoyé ses frais, à l'aller et au retour." },
+      { ar: "نَفَقَة", translit: "nafaqa", def: "Entretien : ce que l'on doit à un proche pour vivre, nourriture, vêtement et logement." }
+    ],
+    quiz: [
+      { q: "Aucune année n'était fixée. L'envoyé tombe malade après être entré en état de pèlerinage. Que fait-il ?", choix: ["Il quitte l'état de pèlerinage et rentre", "Il rend tout l'argent", "Il se fait remplacer le jour même", "Il se soigne et il continue"], bonne: 3, explication: "« أَوْ أَحْرَمَ وَمَرِضَ » (Khalīl) : ici aussi, il continue." },
+      { q: "Qui paie ses remèdes ?", choix: ["Le défunt", "Celui qui l'a engagé", "L'envoyé", "Le chef du groupe"], bonne: 2, explication: "« لِدَوَاءٍ وَنَحْوِهِ كَانَ ذَلِكَ فِي مَالِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le contrat de Zélie fixe l'année. Elle entre en état de pèlerinage, tombe malade et manque ʿArafa. Que devient le contrat ?", choix: ["Il double", "Il prend fin", "Il passe à son frère", "Il continue dix ans"], bonne: 1, explication: "« وَإِنْ كَانَ مُعَيَّنًا فَإِنَّهُ يُفْسَخُ » (al-Dasūqī). Pour quitter l'état de pèlerinage, elle demande la marche à suivre : c'est une autre question." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "555" },
+    alertes: [
+      "Texte d'al-Dasūqī (21604/564) : « فَإِنَّهُ يُطَالِبُ بِالرُّجُوعِ », « il réclame le retour » ; lire « يُطَالَبُ », « on lui demande de rentrer » (al-Dasūqī, page suivante) (n° 2065). Le sens change.",
+      "Texte d'al-Kharashī (91/646) : « لِخَطَأٍ عَدَدٌ » ; lire « لِخَطَأِ عَدَدٍ », « par une erreur de date » (ʿUlaysh, al-Dardīr) (n° 2066).",
+      "Les assurances et les rapatriements d'aujourd'hui ne sont pas dans ces textes. Comment sortir de l'état de pèlerinage quand on l'a manqué sera étudié plus loin dans le livre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 14–15 (Shamela 21604, pages 564–565) ; témoins : al-Kharashī et al-ʿAdawī (91/646) ; al-Mawwāq (21611/1108) ; ʿUlaysh (21614/730) ; at-Tawḍīḥ (14442/998–999)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-17",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 17,
+    titre: "Si l'argent est perdu avant ce moment, il rentre",
+    titre_ar: "وَإِنْ ضَاعَتْ قَبْلَهُ رَجَعَ",
+    objectif: "Savoir ce que fait l'envoyé quand on lui vole la bourse, ou qu'il la perd.",
+    matn: "وَإِنْ ضَاعَتْ قَبْلَهُ رَجَعَ",
+    regle_pratique: "L'envoyé perd la bourse avant d'entrer en état de pèlerinage, et il le sait à temps ? Il rentre, et on lui paie le retour. Il ne rembourse pas l'argent perdu. S'il préfère continuer, c'est à ses frais.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il continue alors qu'il pouvait rentrer, il paie sa route jusqu'à La Mecque, puis jusqu'au lieu où il a perdu l'argent. De là jusque chez lui, on le paie."
+    },
+    explication: "Le sac était là. Il n'y est plus. Que faire ? Le pèlerinage n'est pas encore commencé, et le contrat portait sur cet argent-là. Il rentre donc. On ne lui demande pas de rembourser : cet argent lui était confié. Et s'il ment ? On ne prend pas un témoin pour perdre un sac ! Il jure qu'il dit vrai, et on le croit, qu'il l'ait dit tout de suite ou une fois rentré. Deux exceptions. Le contrat avait prévu ce cas : on suit le contrat. Le retour est impossible : il continue, et la fiche suivante dit qui paie.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "Il rentre : l'argent remis est devenu comme l'objet même du contrat. Son retour est payé par celui qui l'a engagé.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "En toute logique, il ne devrait pas rentrer ; mais Ibn al-Qāsim dit qu'il rentre. S'il y a une condition entre eux, on la suit.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "S'il continue au lieu de rentrer, il le fait de son plein gré : on ne lui doit rien pour l'aller.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Dasūqī)", avis: "Les héritiers doivent envoyer quelqu'un d'autre, si le tiers restant le permet. Pour Ibn al-Qāsim, ils n'y sont pas obligés.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « رَجَعَ إنْ أَمْكَنَهُ الرُّجُوعُ », il rentre s'il le peut ; et l'on paie sa route « مِنْ مَوْضِعِ الضَّيَاعِ لِبَلَدِهِ », du lieu de la perte jusqu'à son pays (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On le croit « مَعَ يَمِينِهِ », s'il jure, parce qu'il ne pouvait pas prendre de témoins (al-Ḥaṭṭāb, d'après aṭ-Ṭirāz).",
+      "Avec un contrat à prix fixé, c'est l'inverse : l'argent est à lui, la perte aussi, et il doit toujours le pèlerinage (Ibn al-Qāsim, par al-Mawwāq)."
+    ],
+    divergences: [
+      "S'il a continué, qui paie du lieu de la perte jusque chez lui ? Celui qui l'a engagé, d'après une version suivie par Ibn al-Qāsim, « وَالْأَوَّلُ أَحْسَنُ », la meilleure (at-Tawḍīḥ, par al-Ḥaṭṭāb). L'envoyé, d'après l'autre version, suivie par Ibn Ḥabīb et Ibn Yūnus (at-Tawḍīḥ)."
+    ],
+    exemple: "Célestin retourne son sac pour la quatrième fois. Une chaussette, un peigne, une carte postale. « Elle était là. » Le vieux gardien de l'auberge lui apporte un thé. « Vous êtes déjà en état de pèlerinage ? » « Non. Demain. » « Alors c'est simple, mon fils : vous rentrez. » Célestin baisse la tête. « Ils ne vont jamais me croire. » « Vous jurerez la vérité. Et vous boirez ce thé avant. »",
+    erreurs_frequentes: [
+      "Réclamer la bourse perdue à celui à qui on l'avait confiée, comme s'il l'avait volée.",
+      "Continuer malgré tout, puis présenter la note à la famille."
+    ],
+    termes: [
+      { ar: "إِجَارَةُ الْبَلَاغِ", translit: "ijâratou l-balâgh", def: "Contrat où l'on paie au pèlerin envoyé ses frais, à l'aller et au retour." },
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
+      { ar: "نَفَقَة", translit: "nafaqa", def: "Entretien : ce que l'on doit à un proche pour vivre, nourriture, vêtement et logement." }
+    ],
+    quiz: [
+      { q: "La bourse est perdue avant l'entrée en état de pèlerinage. L'envoyé l'apprend aussitôt. Que fait-il ?", choix: ["Il emprunte et présente la note", "Il attend un an sur place", "Il signe un autre contrat en route", "Il rentre"], bonne: 3, explication: "« وَإِنْ ضَاعَتْ قَبْلَهُ رَجَعَ » (Khalīl)." },
+      { q: "Personne n'a vu la perte. Que demande-t-on à l'envoyé ?", choix: ["De jurer qu'il dit vrai", "De trouver deux témoins", "De tout rembourser", "De refaire la route"], bonne: 0, explication: "« وَالْقَوْلُ قَوْلُ الْأَجِيرِ فِي ضَيَاعِ النَّفَقَةِ مَعَ يَمِينِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : on vole la bourse d'Hortense avant qu'elle entre en état de pèlerinage. Elle pourrait rentrer, mais elle continue. Qui paie sa route du lieu du vol jusqu'à La Mecque ?", choix: ["La famille du défunt", "Le gardien de l'auberge", "Hortense", "L'héritage"], bonne: 2, explication: "« فَإِنْ اسْتَمَرَّ فَلَا نَفَقَةَ لَهُ مِنْ مَوْضِعِ عِلْمِهِ بِضَيَاعِهَا » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "555" },
+    alertes: [
+      "Une attribution discordante : al-Kharashī prête à Ibn Yūnus les mots « وَهُوَ أَحْسَنُ », « c'est mieux », sur le premier avis ; at-Tawḍīḥ et al-Ḥaṭṭāb le rangent avec le second (n° 2067, non résolue). La règle pratique n'en dépend pas.",
+      "Texte d'al-ʿAdawī (91/647) : « جَمَعَ الثُّلُثَ وَعَلَيْهِ رَاضُوهُ » ; lire « جَمِيعَ الثُّلُثِ », « tout le tiers » (Mawāhib, at-Tawḍīḥ) (n° 2068).",
+      "Texte de ʿUlaysh (21614/730) : « وَنَفَقَتُهُ عَلَى مُسْتَأْجَرِهِ », où le mot désigne l'envoyé ; lire « مُسْتَأْجِرِهِ », celui qui l'a engagé (al-Dardīr) (n° 2069). Le sens s'inverse.",
+      "En cas de vol, on prévient aussi la police du lieu : cela ne se trouve pas dans ces textes.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 15 (Shamela 21604, page 565) ; témoins : al-Kharashī et al-ʿAdawī (91/646–647) ; al-Mawwāq (21611/1108–1109) ; ʿUlaysh (21614/730) ; at-Tawḍīḥ (14442/999)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-17b",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 17,
+    titre: "Sinon, celui qui l'a engagé paie ses frais",
+    titre_ar: "وَإِلَّا فَنَفَقَتُهُ عَلَى آجِرِهِ",
+    objectif: "Savoir qui paie quand l'envoyé doit continuer sans argent.",
+    matn: "وَإِلَّا فَنَفَقَتُهُ عَلَى آجِرِهِ",
+    regle_pratique: "L'argent est perdu alors que l'envoyé est déjà en état de pèlerinage ? Il va jusqu'au bout. Celui qui l'a engagé paie la suite et le retour. De même s'il a appris la perte trop tard, ou s'il ne peut pas rentrer.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui l'a engagé paie sur son argent à lui, et non sur celui du défunt, sauf dans le cas de la fiche 18."
+    },
+    explication: "Une fois en état de pèlerinage, on ne rentre pas chez soi parce qu'un sac a disparu. L'envoyé continue donc. Mais qui paie ? Celui qui l'a engagé. Cela semble dur : il n'a rien perdu, lui ! Les savants répondent : il avait le choix entre deux contrats. Avec le prix fixé, la perte aurait été pour l'envoyé. Il a choisi l'autre. Il en porte le risque, même si le défunt a laissé de l'argent. Trois cas suivent cette règle : l'argent est perdu après l'entrée en état de pèlerinage ; il était perdu avant, mais l'envoyé l'a appris après ; il ne peut pas faire demi-tour.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "L'argent est perdu après l'entrée en état de pèlerinage : il continue. L'aller et le retour sont à la charge de celui qui lui a remis l'argent.", statut: "non_precise" },
+      { auteur: "Al-Moudawwana (par al-Kharashī)", avis: "C'est à celui qui l'a engagé de payer, même si le défunt a laissé de l'argent.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (al-Manāsik de Khalīl, par al-Mawwāq)", avis: "S'il reste quelque chose du tiers, on paie sur l'argent du défunt.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَا يَرْجِعُ بَلْ يَسْتَمِرُّ », il ne rentre pas, il continue ; ses frais sont pour celui qui l'a engagé, « لَا عَلَى الْمُوصِي », et non pour le défunt (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui l'a engagé est « مُفَرِّطٌ فِي تَرْكِ إجَارَةِ الضَّمَانِ » : il a manqué de prudence en laissant de côté le contrat à prix fixé (al-Dasūqī).",
+      "S'il ne peut pas rentrer, al-ʿAdawī précise qu'il continue jusqu'à un lieu où l'on peut lui venir en aide."
+    ],
+    divergences: [
+      "ʿUlaysh et al-Dardīr disent que celui qui ne peut pas rentrer finit le pèlerinage. Al-ʿAdawī s'arrête au premier lieu sûr."
+    ],
+    exemple: "Le message arrive en pleine réunion. « Bourse volée. Déjà en état de pèlerinage. Je fais quoi ? » Gédéon sort dans le couloir. Son associé le suit des yeux. « Un souci ? » « Non. Un choix que j'ai fait en mars. » Il ouvre l'application de sa banque et tape le montant. Son pouce hésite une seconde au-dessus de l'écran. Puis il écrit : « Continue. C'est pour moi. »",
+    erreurs_frequentes: [
+      "Dire à l'envoyé, déjà en état de pèlerinage, de rentrer.",
+      "Se servir dans l'héritage pour réparer un choix que le défunt n'avait pas fait."
+    ],
+    termes: [
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
+      { ar: "إِجَارَةُ الْبَلَاغِ", translit: "ijâratou l-balâgh", def: "Contrat où l'on paie au pèlerin envoyé ses frais, à l'aller et au retour." },
+      { ar: "إِجَارَةُ الضَّمَانِ", translit: "ijâratou ḍ-ḍamân", def: "Contrat à prix fixé pour envoyer un pèlerin : la somme est à lui, et il doit aller au bout." }
+    ],
+    quiz: [
+      { q: "L'envoyé est en état de pèlerinage quand il perd l'argent. Que fait-il ?", choix: ["Il rentre aussitôt", "Il change d'habits et attend", "Il annule son intention", "Il va jusqu'au bout"], bonne: 3, explication: "« فَلَا يَرْجِعُ بَلْ يَسْتَمِرُّ » (al-Dardīr)." },
+      { q: "Le défunt n'avait pas choisi le contrat. Qui paie la suite ?", choix: ["Les autres pèlerins", "L'envoyé", "Celui qui l'a engagé", "Le défunt"], bonne: 2, explication: "« وَإِلَّا فَنَفَقَتُهُ عَلَى آجِرِهِ » (Khalīl)." },
+      { q: "Mise en situation : Philémon entre en état de pèlerinage le matin. Le soir, il découvre que la bourse avait disparu la veille. Que fait-il ?", choix: ["Il rentre : la perte date d'avant", "Il paie tout lui-même", "Il rend le contrat", "Il continue, aux frais de celui qui l'a engagé"], bonne: 3, explication: "« أَوْ لَمْ يَعْلَمْ بِهِ حَتَّى أَحْرَمَ » (al-Dardīr) : apprendre la perte après revient à perdre l'argent après." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "555" },
+    alertes: [
+      "Cette phrase de Khalīl n'est pas relevée à part dans le « ص » de Mawāhib. La fiche suit al-Dardīr et les témoins.",
+      "Texte d'al-ʿAdawī (91/647) : « وَالنَّفَقَةُ عَلَى الْأَجِيرِ بَعْدَ أَنْ لَمْ يُوصِ » ; lire « عَلَى الْآجِرِ بَعْدُ إنْ لَمْ يُوصِ », les frais sont pour celui qui engage (phrase de Khalīl ; al-Dardīr) (n° 2070). Le sens s'inverse.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 15 (Shamela 21604, page 565) ; témoins : al-Kharashī et al-ʿAdawī (91/646–647) ; al-Mawwāq (21611/1108–1109) ; ʿUlaysh (21614/730) ; at-Tawḍīḥ (14442/1000)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-18",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 18,
+    titre: "Sauf si le défunt avait demandé ce type de contrat : on paie alors sur son héritage, dans la limite du tiers",
+    titre_ar: "إلَّا أَنْ يُوصِيَ بِالْبَلَاغِ فَفِي بَقِيَّةِ ثُلُثِهِ وَلَوْ قُسِمَ",
+    objectif: "Savoir sur quel argent on paie quand le défunt avait choisi lui-même le contrat.",
+    matn: "إلَّا أَنْ يُوصِيَ بِالْبَلَاغِ فَفِي بَقِيَّةِ ثُلُثِهِ وَلَوْ قُسِمَ",
+    regle_pratique: "Le défunt avait demandé qu'on envoie quelqu'un en payant ses frais ? Si l'argent manque ou se perd, l'envoyé continue, et on le paie sur ce qui reste du tiers de l'héritage, même déjà partagé.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il ne reste rien du tiers, ou pas assez, c'est celui qui a signé le contrat qui paie."
+    },
+    explication: "Jusqu'ici, celui qui avait choisi ce contrat en portait le risque. La logique reste la même : cette fois, c'est le défunt qui a choisi. On paie donc sur son argent. Mais un testament ne dépasse jamais le tiers des biens. On puise dans ce qui reste de ce tiers. Les héritiers ont déjà tout partagé ? Cela ne change rien : on paie quand même sur ce reste. Et si l'envoyé perd l'argent avant même d'entrer en état de pèlerinage ? Il ne rentre pas : il continue. Il ne reste rien du tiers ? Alors celui qui a signé paie, sauf s'il avait prévenu dès le départ : « C'est tout ce que le défunt a laissé pour cela, tu n'auras rien d'autre. »",
+    aqwal: [
+      { auteur: "Al-Kharashī", avis: "On paie sur le reste du tiers, même si l'héritage est déjà partagé : c'est l'avis le plus répandu.", statut: "mashhur" },
+      { auteur: "Ibn Rāshid (par al-Dasūqī)", avis: "Avis déduit d'un autre cas : une fois l'héritage partagé, on ne réclame plus rien au tiers, mais à celui qui a engagé l'envoyé.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "S'il ne reste rien du tiers, c'est celui qui a conclu le contrat qui paie, qu'il soit chargé du testament ou non.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَالرُّجُوعُ فِي بَقِيَّةِ ثُلُثِ مَالِ الْمُوصِي », on réclame sur le reste du tiers du défunt ; « فَإِنْ لَمْ يَبْقَ شَيْءٌ فَعَلَى آجِرِهِ », et s'il n'en reste rien, à celui qui l'a engagé (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "« C'est tout ce qu'il y a : si tu dépenses plus, tu n'auras rien ; s'il en reste, tu le gardes. » C'est alors un prix fixé, et non plus un paiement des frais (Sanad, par al-Ḥaṭṭāb).",
+      "« S'il en reste, tu rends ; s'il en manque, tu n'auras rien. » Si l'on ne sait pas d'avance si la somme suffira, c'est un petit risque : « غَرَرٌ يَسِيرٌ », et le contrat tient (Sanad, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Quand rien n'est encore partagé, at-Tawḍīḥ rapporte l'accord des savants. Le désaccord ne porte que sur l'héritage déjà partagé, et il est déduit d'un autre cas : le testament qui demande d'acheter un esclave pour le libérer."
+    ],
+    exemple: "Ils sont quatre autour de la table, et personne ne touche au gâteau. « On a déjà tout partagé », répète l'aîné. La plus jeune déplie le testament et pose le doigt sur une ligne. « Papa a écrit : payez-lui ses frais. Pas une somme. Ses frais. » Le silence dure. L'aîné soupire, tire son portefeuille, le pose au milieu. « Il a toujours su nous faire asseoir à la même table. »",
+    erreurs_frequentes: [
+      "Croire que le partage de l'héritage efface ce que demandait le testament.",
+      "Dépasser le tiers des biens pour payer ces frais."
+    ],
+    termes: [
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." },
+      { ar: "ثُلُث", translit: "thoulouth", def: "Le tiers des biens du défunt : la part sur laquelle on exécute son testament." },
+      { ar: "إِجَارَةُ الْبَلَاغِ", translit: "ijâratou l-balâgh", def: "Contrat où l'on paie au pèlerin envoyé ses frais, à l'aller et au retour." },
+      { ar: "غَرَر", translit: "gharar", def: "Flou, risque : ce qu'un contrat laisse inconnu, au point que l'un des deux peut y perdre." }
+    ],
+    quiz: [
+      { q: "Le défunt avait lui-même demandé ce contrat. Sur quel argent paie-t-on la suite ?", choix: ["Sur tout l'héritage, sans limite", "Sur ce qui reste du tiers", "Sur le salaire de l'envoyé", "Sur l'aumône du quartier"], bonne: 1, explication: "« إلَّا أَنْ يُوصِيَ بِالْبَلَاغِ فَفِي بَقِيَّةِ ثُلُثِهِ وَلَوْ قُسِمَ » (Khalīl)." },
+      { q: "Il ne reste rien de ce tiers. Qui paie, si personne n'avait prévenu l'envoyé ?", choix: ["Le plus pauvre des héritiers", "Le voisin du défunt", "L'envoyé, dans tous les cas", "Celui qui l'a engagé"], bonne: 3, explication: "« فَإِنْ لَمْ يَبْقَ شَيْءٌ فَعَلَى آجِرِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : le testament demandait de payer les frais d'un pèlerin. L'héritage est partagé depuis un mois. L'envoyé, en route, perd la bourse. Il reste de l'argent sur le tiers. Que répondent les héritiers ?", choix: ["« C'est trop tard, on a tout partagé »", "« Rentre, et rembourse-nous »", "« Continue, on paie sur ce qui reste du tiers »", "« Vends ta valise »"], bonne: 2, explication: "« وَلَوْ قُسِّمَ عَلَى الْمَشْهُورِ » (al-Kharashī) : même déjà partagé, selon l'avis le plus répandu." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "555–556" },
+    alertes: [
+      "Texte de Mawāhib (569/1105) : « وَلَوْ قِسْمٌ » ; lire « وَلَوْ قُسِمَ », « même déjà partagé » (al-Dardīr, ʿUlaysh, al-Mawwāq) (n° 1979).",
+      "Pour partager un héritage réel ou exécuter un testament, on s'adresse à un savant et à un notaire : la fiche ne tranche aucun cas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 15 (Shamela 21604, page 565) ; témoins : al-Kharashī et al-ʿAdawī (91/647) ; al-Mawwāq (21611/1109) ; ʿUlaysh (21614/730–731) ; at-Tawḍīḥ (14442/1000)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-19",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 19,
+    titre: "Partir avant l'année convenue est accepté",
+    titre_ar: "وَأَجْزَأَ إنْ قَدَّمَ عَلَى عَامِ الشَّرْطِ",
+    objectif: "Savoir si l'envoyé peut partir plus tôt que prévu.",
+    matn: "وَأَجْزَأَ إنْ قَدَّمَ عَلَى عَامِ الشَّرْطِ",
+    regle_pratique: "Le contrat fixe une année, et l'envoyé fait le pèlerinage avant ? C'est accepté : il a rempli son contrat et il a droit à son salaire. S'il le fait après l'année fixée, ce n'est pas accepté.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Pour certains savants, partir plus tôt est accepté, mais déconseillé."
+    },
+    explication: "Tu dois de l'argent pour l'été, et tu le rends au printemps. Ton ami peut-il refuser ? Non : une dette payée en avance est une dette payée. Le pèlerinage promis suit la même idée. L'année écrite dans le contrat sert surtout à laisser du temps à l'envoyé. S'il n'en a pas besoin, il y renonce. Et si le client tenait à cette année-là, pour une raison à lui ? Même alors, dit al-Dardīr. Attention au mot « accepté » : il veut dire que l'envoyé est quitte. Il ne veut pas dire que l'obligation du défunt est effacée. Al-Dardīr et al-Kharashī le précisent tous les deux.",
+    aqwal: [
+      { auteur: "Un savant non nommé (al-Moutaytiyya, par al-Ḥaṭṭāb)", avis: "C'est accepté : cela revient à payer une dette en avance, et celui à qui on la doit est obligé de l'accepter.", statut: "non_precise" },
+      { auteur: "Certains savants d'al-Andalus (al-Manāsik de Khalīl, par al-Mawwāq)", avis: "C'est accepté, comme une dette payée avant son terme.", statut: "non_precise" },
+      { auteur: "Certains maîtres (par al-ʿAdawī)", avis: "C'est accepté une fois fait, mais déconseillé au départ : Khalīl dit seulement « accepté ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِأَنَّهُ كَدَيْنٍ قُدِّمَ قَبْلَ أَجَلِهِ », c'est comme une dette payée avant son terme ; « وَأَمَّا إنْ أَخَّرَهُ عَنْ عَامِ الشَّرْطِ فَلَا يُجْزِئُ », mais après l'année fixée, ce n'est pas accepté (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On attribuait cette règle au seul Ibn Rāshid. Al-Ḥaṭṭāb corrige : elle se trouve déjà dans al-Moutaytiyya.",
+      "Repousser l'année par un nouvel accord : Ibn Zarb, Ibn al-Hindī et Ibn al-ʿAṭṭār l'interdisent, car c'est échanger une dette contre une autre ; Ibn Abī Zamanīn l'admet (al-Moutaytiyya, par al-Ḥaṭṭāb). La fiche 06 retient que les deux peuvent se mettre d'accord."
+    ],
+    divergences: [
+      "Permis dès le départ, ou déconseillé ? La comparaison avec la dette mène à « permis » ; d'autres retiennent « déconseillé » (al-Dasūqī, al-ʿAdawī, ʿUlaysh). Aucun ne tranche nettement.",
+      "Que la condition vienne du défunt ou de celui qui exécute son testament, la règle est la même (al-Dasūqī, d'après al-Bannānī, contre Ibn ʿĀshir)."
+    ],
+    exemple: "« Vous êtes déjà rentré ? » Philippa garde la main sur la porte. « Le contrat disait l'année prochaine. » « J'ai trouvé une place », répond Maxence. « Je me suis dit : pourquoi attendre ? » Elle ne sait pas si elle doit rire ou se fâcher. « J'avais prévu de penser à lui ce jour-là. » Il sort une feuille de sa poche. « Je vous ai noté le jour, et l'heure. Il n'est pas trop tard pour y penser. »",
+    erreurs_frequentes: [
+      "Croire que « plus tôt » et « plus tard » reviennent au même.",
+      "Croire que « accepté » veut dire que l'obligation du défunt est effacée."
+    ],
+    termes: [
+      { ar: "إِجْزَاء", translit: "ijzâ'", def: "Fait qu'un acte suffit et acquitte de l'obligation, même s'il n'est pas la manière demandée." },
+      { ar: "بَرَاءَةُ الذِّمَّةِ", translit: "barâ'atou dh-dhimma", def: "Le fait d'être quitte de ce qu'on devait." },
+      { ar: "دَيْن", translit: "dayn", def: "Dette : ce que l'on doit à quelqu'un." },
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." }
+    ],
+    quiz: [
+      { q: "Le contrat fixait une année. L'envoyé a fait le pèlerinage un an plus tôt. Qu'en dit-on ?", choix: ["Il doit tout recommencer", "C'est accepté", "Il perd son salaire", "Il paie une amende"], bonne: 1, explication: "« وَأَجْزَأَ إنْ قَدَّمَ عَلَى عَامِ الشَّرْطِ » (Khalīl)." },
+      { q: "Que veut dire « accepté », ici ?", choix: ["Que le défunt n'a plus d'obligation", "Que le contrat recommence", "Que le client paie deux fois", "Que l'envoyé est quitte de ce qu'il devait"], bonne: 3, explication: "« وَمَعْنَى الْإِجْزَاءِ بَرَاءَةُ ذِمَّةِ الْأَجِيرِ » (al-Dardīr)." },
+      { q: "Mise en situation : le contrat de Barthélemy fixe cette année. Il ne part pas, et propose de le faire l'an prochain, sans avoir demandé l'accord de personne. Que lui dit-on ?", choix: ["Ce n'est pas accepté ainsi", "C'est mieux encore", "Cela compte double", "Peu importe la date"], bonne: 0, explication: "« وَأَمَّا إنْ أَخَّرَهُ عَنْ عَامِ الشَّرْطِ فَلَا يُجْزِئُ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "556" },
+    alertes: [
+      "Texte d'al-Mawwāq (21611/1109) : « عَلَى عَامِ الشَّوْطِ », « l'année du tour » ; lire « عَامِ الشَّرْطِ », « l'année convenue » (n° 1980).",
+      "Texte de ʿUlaysh (21614/731) : « عَلَى عَدَمِ الشَّرْطِ », « sur l'absence de condition » ; lire « عَلَى عَامِ الشَّرْطِ » (ʿUlaysh, même page) (n° 2071). Le sens change.",
+      "Texte d'al-Dardīr (21604/565) : « كَكَوْنِ وَقْفَتِهِ بِالْجُمْلَةِ » ; lire « بِالْجُمُعَةِ », « que le jour de ʿArafa tombe un vendredi » (al-Kharashī, ʿUlaysh) (n° 2072). Le sens change.",
+      "Texte de Mawāhib (569/1106) : « إنَّهُ يُجْزَ بِهِ » ; lire « يُجْزِئُهُ », « c'est accepté » (at-Tawḍīḥ, al-Mawwāq) (n° 2073).",
+      "Texte de Mawāhib (569/1106) : « الْإِجَارَةَ مُفْتَرِقَةٌ إلَى أَجَلِهِ » ; peut-être « مُفْتَقِرَةٌ إلَى أَجَلٍ », « ce contrat a besoin d'une date » (n° 2074, non résolue : aucun autre témoin). La fiche ne s'appuie pas dessus.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 15–16 (Shamela 21604, pages 565–566) ; témoins : al-Kharashī et al-ʿAdawī (91/647) ; al-Mawwāq (21611/1109–1110) ; ʿUlaysh (21614/731) ; at-Tawḍīḥ (14442/1003)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-20",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 20,
+    titre: "S'il n'a pas visité Médine, le pèlerinage compte, mais il rend une part du prix",
+    titre_ar: "أَوْ تَرَكَ الزِّيَارَةَ وَرَجَعَ بِقِسْطِهَا",
+    objectif: "Savoir ce que doit l'envoyé qui n'est pas passé par Médine.",
+    matn: "أَوْ تَرَكَ الزِّيَارَةَ وَرَجَعَ بِقِسْطِهَا",
+    regle_pratique: "La visite à Médine était prévue, ou elle est dans l'usage, et l'envoyé n'y est pas allé ? Le pèlerinage compte. Mais il rend la part du prix qui correspond à cette visite. De même pour une ʿoumra promise et non faite.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "On calcule la part à rendre d'après le trajet qu'il n'a pas fait."
+    },
+    explication: "Le pèlerinage se fait à La Mecque et autour. La visite à Médine, pour saluer le Prophète, n'en fait pas partie : sans elle, le pèlerinage est complet. Mais on l'avait payée. Tu commandes un repas avec dessert, et le dessert n'arrive pas : le repas était bon, et pourtant on te rembourse le dessert. Combien ? Le prix du trajet manqué. Et que devient cet argent ? Al-Dardīr laisse le choix : le rendre aux héritiers, ou le donner en aumône pour le défunt, explique al-Dasūqī. Doit-il retourner à Médine pour se rattraper ? Là, les savants ne sont pas d'accord.",
+    aqwal: [
+      { auteur: "Ibn Abī Zayd (al-Manāsik de Khalīl, par al-Mawwāq)", avis: "La visite lui a été impossible : il rend une part du salaire, à la mesure du trajet de la visite.", statut: "non_precise" },
+      { auteur: "Avis rapporté sans attribution (même source)", avis: "Il y retourne, jusqu'à faire la visite.", statut: "non_precise" },
+      { auteur: "Al-Moutaytiyya (par al-Ḥaṭṭāb)", avis: "S'il laisse la ʿoumra ou la visite, on retire du salaire ce que l'on estime juste.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَيُجْزِئُ الْحَجُّ », le pèlerinage compte, et l'on reprend « بِعِدْلِهَا مِنْ الْأُجْرَةِ », sa valeur sur le salaire (al-Dardīr). Pour celui qui l'a laissée sans excuse, voir les divergences.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb étend la règle : « وَكَذَا لَوْ شَرَطَ عَلَيْهِ الْعُمْرَةَ بَعْدَ الْحَجِّ فَتَرَكَهَا », de même pour la ʿoumra demandée après le pèlerinage et laissée de côté."
+    ],
+    divergences: [
+      "Il l'a laissée sans excuse. Al-Dasūqī et ʿUlaysh, d'après aṭ-Ṭafī : on lui ordonne d'y retourner, sans désaccord. Al-ʿAdawī : avec ou sans excuse, il rend la part, et on ne lui demande pas d'y retourner."
+    ],
+    exemple: "Une grève, trois jours de bus arrêtés, puis l'avion du retour. Rosemonde pose une enveloppe sur la table de la cuisine. « Le prix de la route de Médine. Je n'ai pas pu. » Le fils du défunt la pousse du doigt, sans l'ouvrir. « Le pèlerinage, lui, est fait ? » « En entier. » Il hoche la tête, longtemps. « Alors ça, dit-il en prenant l'enveloppe, ce sera pour les pauvres, de sa part. »",
+    erreurs_frequentes: [
+      "Croire que le pèlerinage est nul sans la visite à Médine.",
+      "Garder pour soi le prix d'un trajet que l'on n'a pas fait."
+    ],
+    termes: [
+      { ar: "زِيَارَة", translit: "ziyâra", def: "Visite ; dans le livre du pèlerinage, la visite à Médine pour saluer le Prophète." },
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." },
+      { ar: "عُذْر", translit: "ʿoudhr", def: "Excuse : circonstance qui justifie une dispense." }
+    ],
+    quiz: [
+      { q: "L'envoyé n'est pas allé à Médine. Que vaut le pèlerinage ?", choix: ["Il est à refaire", "Il compte pour moitié", "Il compte pour l'envoyé seulement", "Il compte"], bonne: 3, explication: "« فَيُجْزِئُ الْحَجُّ » (al-Dardīr)." },
+      { q: "Que rend-il ?", choix: ["Tout le salaire", "La part du prix de la visite", "Rien du tout", "Le prix de l'avion du retour"], bonne: 1, explication: "« أَوْ تَرَكَ الزِّيَارَةَ وَرَجَعَ بِقِسْطِهَا » (Khalīl)." },
+      { q: "Mise en situation : le contrat de Sosthène prévoyait le pèlerinage, puis une ʿoumra. Il a fait le pèlerinage, et la ʿoumra lui a été impossible. Que fait-il ?", choix: ["Il garde tout : l'essentiel est fait", "Il refait le pèlerinage", "Il rend la part du prix de la ʿoumra", "Il envoie un ami sans rien dire"], bonne: 2, explication: "« رَجَعَ عَلَيْهِ بِقِسْطِ ذَلِكَ مِنْ الْإِجَارَةِ » (al-Ḥaṭṭāb, d'après al-Moutaytiyya)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "556" },
+    alertes: [
+      "Texte de Mawāhib (569/1106) : « أَوْ تَرَكَ الزِّيَادَةَ », « le supplément » ; lire « الزِّيَارَةَ », « la visite » (tous les autres) (n° 1981). Le sens change.",
+      "Texte de ʿUlaysh (21614/731) : « فَقَالَ ابْنُ زَيْدٍ » ; lire « ابْنُ أَبِي زَيْدٍ » (al-Mawwāq, at-Tawḍīḥ) (n° 2075).",
+      "Le mérite de la visite et ses règles seront étudiés plus loin dans le livre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 16 (Shamela 21604, page 566) ; témoins : al-Kharashī et al-ʿAdawī (91/647) ; al-Mawwāq (21611/1110) ; ʿUlaysh (21614/731) ; at-Tawḍīḥ (14442/1003)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-357 */
+  /* FIN-UNITE-358 */
 ]);

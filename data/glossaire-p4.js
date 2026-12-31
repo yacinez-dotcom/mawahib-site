@@ -1,4 +1,4 @@
-/* Données — Glossaire global, partie 4 — v1.6 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.7 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
@@ -6,7 +6,8 @@
    v1.3 : 1 terme de l'unité 353 (haj-01-02-09) ; les termes déjà définis restent dans les fiches seulement.
    v1.4 : 1 terme de l'unité 354 (haj-01-02-13) ; les termes déjà définis restent dans les fiches seulement.
    v1.5 : 2 termes de l'unité 356 (haj-01-03-01) ; les termes déjà définis restent dans les fiches seulement.
-   v1.6 : 2 termes de l'unité 357 (haj-01-03-11, -14) ; les termes déjà définis restent dans les fiches seulement. */
+   v1.6 : 2 termes de l'unité 357 (haj-01-03-11, -14) ; les termes déjà définis restent dans les fiches seulement.
+   v1.7 : 1 terme de l'unité 358 (haj-01-03-20) ; les termes déjà définis restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -29,6 +30,8 @@ App.data.ajouterTermes([
   { ar: "إِجَارَةُ الْبَلَاغِ", translit: "ijâratou l-balâgh", def: "Contrat où l'on paie au pèlerin envoyé ses frais, à l'aller et au retour." },
   /* Unité 357 */
   { ar: "جِعَالَة", translit: "jiʿâla", def: "Promesse de payer une somme à celui qui mène un travail au bout ; s'il ne finit pas, il n'a rien." },
-  { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+  { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." },
+  /* Unité 358 */
+  { ar: "زِيَارَة", translit: "ziyâra", def: "Visite ; dans le livre du pèlerinage, la visite à Médine pour saluer le Prophète." }
 /* FIN-GLOSSAIRE */
 ]);
