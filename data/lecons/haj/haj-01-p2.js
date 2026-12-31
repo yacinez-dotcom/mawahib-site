@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 2 — v1.1
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 2 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p1.js — haj-01-02 (être capable de partir), à partir de la fiche 15 ; haj-01-03 (faire faire le pèlerinage par un autre).
@@ -7,7 +7,10 @@
           (21611/1093–1098), ʿUlaysh (21614/721–723). Fin de la partie haj-01-02.
    v1.1 : unité 356 — haj-01-03-01 à -07 (Mawāhib, t. 2, p. 546–552 ; al-Dardīr / al-Dasūqī, t. 2, p. 11–12)
           (2026-12-31) ; n° 2047 à 2054 ; témoins : al-Kharashī et al-ʿAdawī (91/643–644), al-Mawwāq (21611/1098–1104),
-          ʿUlaysh (21614/724–727). */
+          ʿUlaysh (21614/724–727).
+   v1.2 : unité 357 — haj-01-03-08 à -14b (Mawāhib, t. 2, p. 552–555 ; al-Dardīr / al-Dasūqī, t. 2, p. 12–14)
+          (2026-12-31) ; n° 2055 à 2064 ; témoins : al-Kharashī et al-ʿAdawī (91/644–646), al-Mawwāq (21611/1104–1108),
+          ʿUlaysh (21614/727–730). */
 App.data.ajouterFiches([
   /* Unité 355 — haj-01-02-15 à -19 et synthèse : l'argent du voyage, la façon de partir, les défunts */
   {
@@ -654,6 +657,462 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 12 (Shamela 21604, page 562) ; témoins : al-Kharashī et al-ʿAdawī (91/644) ; al-Mawwāq (21611/1104) ; ʿUlaysh (21614/727)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-356 */
+  /* Unité 357 — haj-01-03-08 à -14b : l'année du contrat, la récompense à la fin, les frais payés */
+  {
+    id: "haj-01-03-08",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 8,
+    titre: "On ne peut pas lui imposer de payer lui-même la bête à sacrifier",
+    titre_ar: "وَلَا يَجُوزُ اشْتِرَاطٌ كَهَدْيِ تَمَتُّعٍ عَلَيْهِ",
+    objectif: "Savoir qui paie la bête à sacrifier, dans un contrat à prix fixé.",
+    matn: "وَلَا يَجُوزُ اشْتِرَاطٌ كَهَدْيِ تَمَتُّعٍ عَلَيْهِ",
+    regle_pratique: "Le client a accepté une façon de faire le pèlerinage qui demande un sacrifice ? C'est lui qui paie la bête. Il ne peut pas la mettre à la charge de l'envoyé, sauf si elle est décrite avec précision dans le contrat.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "La condition est interdite, parce qu'elle rend le salaire flou."
+    },
+    explication: "Certaines façons de faire le pèlerinage obligent à sacrifier une bête. Qui la paie, si le client les a acceptées ? Le client. Peut-il écrire dans le contrat : « La bête est pour toi » ? Non, car on ne sait plus combien gagne l'envoyé. Mille pièces, moins une bête : mais laquelle ? Une petite, une grande, à quel prix ? Le salaire devient une devinette. Si tout est écrit, l'animal, son âge, la date, alors la devinette disparaît, et c'est permis. Dernier cas : l'envoyé choisit cette façon de faire sans permission. Là, la bête est pour lui.",
+    aqwal: [
+      { auteur: "Sanad (at-Tirāz, par al-Ḥaṭṭāb)", avis: "Avec la permission du client, la bête est à sa charge. Sans permission, elle est à la charge de l'envoyé.", statut: "non_precise" },
+      { auteur: "Avis répandu (par al-Ḥaṭṭāb)", avis: "Si la bête et la date sont précisées, on peut l'inclure : une vente et un travail peuvent tenir dans un seul contrat.", statut: "mashhur" },
+      { auteur: "Bahrām (par al-Ḥaṭṭāb)", avis: "L'interdiction vaudrait aussi pour les autres compensations, comme celle de la chasse.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : l'interdiction vient « لِلْجَهْلِ بِثَمَنِ الْهَدْيِ », de ce que l'on ignore le prix de la bête ; si elle est bien décrite, c'est permis (al-Dardīr).",
+    tarjih_hattab: "La phrase ne parle que de la bête due pour une façon de faire que le client a permise. Les autres compensations sont à la charge de l'envoyé, qu'on l'ait écrit ou non.",
+    tanbihat: [
+      "Avec un prix fixé, l'envoyé paie de sa poche ce que ses erreurs entraînent, même s'il ne l'a pas fait exprès (al-Moudawwana).",
+      "Un manquement réparé par un sacrifice n'empêche pas le pèlerinage de compter pour le défunt."
+    ],
+    divergences: [
+      "Al-Kharashī propose aussi le sens inverse : l'envoyé ne peut pas faire payer ses fautes par le client. Al-Ḥaṭṭāb trouve cette lecture éloignée du texte."
+    ],
+    exemple: "« Et la bête, elle est pour toi », ajoute Ferdinand en bas de la page. Yolande retient son stylo. « Quelle bête ? » « Eh bien... une bête. » « Un mouton ? Un chameau ? » Il hésite. « On verra sur place. » Elle repousse la feuille en souriant. « Un chameau, Ferdinand, ça ne se voit pas sur place. Ça se compte avant. »",
+    erreurs_frequentes: [
+      "Glisser dans un contrat une dépense dont personne ne connaît le prix.",
+      "Choisir, sans prévenir le client, une façon de faire qui coûte une bête."
+    ],
+    termes: [
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." },
+      { ar: "تَمَتُّع", translit: "tamattouʿ", def: "Façon de faire le pèlerinage qui demande un sacrifice ou, si l'on n'en a pas les moyens, dix jours de jeûne." },
+      { ar: "غَرَر", translit: "gharar", def: "Flou, risque : ce qu'un contrat laisse inconnu, au point que l'un des deux peut y perdre." },
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." }
+    ],
+    quiz: [
+      { q: "Le client a permis une façon de faire qui demande un sacrifice. Qui paie la bête ?", choix: ["Le client", "Personne", "Les autres pèlerins", "L'envoyé"], bonne: 0, explication: "« فَإِنَّ الْهَدْيَ عَلَى الْمُسْتَأْجِرِ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi ne peut-on pas la mettre à la charge de l'envoyé ?", choix: ["Le voyage est trop long", "Il n'a pas de couteau", "Il n'aime pas la viande", "On ne connaît pas son prix"], bonne: 3, explication: "« لِأَنَّهُ فِي حُكْمِ مَبِيعٍ مَجْهُولٍ صِفَتُهُ » (al-Ḥaṭṭāb) : c'est comme une vente dont l'objet est inconnu." },
+      { q: "Mise en situation : le contrat de Théodule est à prix fixé. Sans rien demander, il choisit une façon de faire le pèlerinage qui impose un sacrifice. Qui paie ?", choix: ["La famille du défunt", "Théodule", "Le notaire", "Moitié-moitié"], bonne: 1, explication: "« فَإِنْ فَعَلَ ذَلِكَ بِغَيْرِ إذْنِهِ فَهُوَ عَلَى الْأَجِيرِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "552–553" },
+    alertes: [
+      "Texte d'al-Mawwāq : « اشْتِرَاطُ كَهَدْيِ » ; la fiche suit « اشْتِرَاطٌ كَهَدْيِ » (« ص » de Mawāhib, al-Dardīr, ʿUlaysh) ; même sens (n° 1975).",
+      "Texte d'al-Kharashī (91/645) : « بَلْ الْهَدْيُ فِي ذَلِكَ عَلَى الْمُسْتَأْجَرِ », « à la charge de celui qui est engagé » ; lire « الْمُسْتَأْجِرِ », « de celui qui engage » (al-Ḥaṭṭāb, d'après la même source) (n° 2055). Une voyelle, et le sens s'inverse.",
+      "Les différentes façons de faire le pèlerinage seront étudiées dans la suite du livre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 12–13 (Shamela 21604, pages 562–563) ; témoins : al-Kharashī et al-ʿAdawī (91/644–645) ; al-Mawwāq (21611/1104) ; ʿUlaysh (21614/727)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-09",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 9,
+    titre: "Le contrat est valable sans préciser l'année : c'est alors la première",
+    titre_ar: "وَصَحَّ إنْ لَمْ يُعَيِّنْ الْعَامَ وَتَعَيَّنَ الْأَوَّلُ",
+    objectif: "Savoir quand partir, si le contrat ne dit pas l'année.",
+    matn: "وَصَحَّ إنْ لَمْ يُعَيِّنْ الْعَامَ وَتَعَيَّنَ الْأَوَّلُ",
+    regle_pratique: "Le contrat est valable même si l'on a oublié d'écrire l'année. L'envoyé part alors dès la première année où il le peut. S'il la laisse passer, il reste tenu de partir ensuite.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il a retardé exprès, il commet une faute ; le contrat continue, et il part après."
+    },
+    explication: "On a tout écrit : le nom, le prix, le lieu. Tout, sauf la date. Le contrat est-il nul ? Non. Quand tu appelles un plombier sans fixer de jour, tu ne veux pas dire « dans dix ans ». Tu veux dire : dès que possible. C'est pareil ici. L'envoyé doit partir au premier pèlerinage qu'il peut faire. Et s'il le manque ? Le contrat ne tombe pas : il partira après. Mais s'il a traîné volontairement, il est en faute envers celui qui attendait.",
+    aqwal: [
+      { auteur: "Avis répandu (par al-Kharashī)", avis: "Le contrat est valable, et la première année s'impose.", statut: "mashhur" },
+      { auteur: "Khalīl (at-Tawdīh, par al-Ḥaṭṭāb)", avis: "C'est l'avis le plus clair, comme dans les autres contrats : on retient le moment le plus proche.", statut: "non_precise" },
+      { auteur: "Ibn al-ʿAṭṭār (par al-Ḥaṭṭāb)", avis: "Sans année, le contrat ne vaut rien. Ibn Rushd répond : c'est une erreur.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : l'année qui s'impose est la première, « فَإِنْ لَمْ يَفْعَلْ فِيهِ أَثِمَ وَلَزِمَهُ فِيمَا بَعْدَهُ » : s'il ne part pas, il est en faute, et il reste tenu de partir ensuite (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Si l'envoyé rate la première année, bloqué par un ennemi ou parce qu'il a mal compté les jours, il refait le pèlerinage l'année suivante (Ibn Rushd)."
+    ],
+    divergences: [
+      "Al-Dasūqī précise : la faute suppose un retard volontaire. Et cette année n'a pas la force d'une année écrite : si elle passe, le contrat ne tombe pas."
+    ],
+    exemple: "« Tu n'as pas mis la date », remarque Honorine en relisant le contrat de son frère. « Ah. Donc je pars quand je veux ? » Il a déjà l'air soulagé. « Donc tu pars au prochain. » Le soulagement s'en va. « Et si j'avais voulu attendre ? » « Il fallait l'écrire. » Elle lui rend la feuille. « Ta valise est au grenier. »",
+    erreurs_frequentes: [
+      "Croire qu'un contrat sans date laisse tout le temps que l'on veut.",
+      "Croire que le contrat tombe de lui-même, parce que la première année est passée."
+    ],
+    termes: [
+      { ar: "إِجَارَة", translit: "ijâra", def: "Louage de services : contrat par lequel on engage quelqu'un pour un travail contre un salaire." },
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." },
+      { ar: "غَرَر", translit: "gharar", def: "Flou, risque : ce qu'un contrat laisse inconnu, au point que l'un des deux peut y perdre." }
+    ],
+    quiz: [
+      { q: "Le contrat ne dit pas l'année. Est-il valable ?", choix: ["Oui, mais pour dix ans", "Seulement si un juge le signe", "Oui", "Non"], bonne: 2, explication: "« وَصَحَّ إنْ لَمْ يُعَيِّنْ الْعَامَ » (Khalīl)." },
+      { q: "Quand l'envoyé doit-il partir ?", choix: ["Dans sept ans", "La dernière année de sa vie", "Quand on le lui rappelle", "La première année possible"], bonne: 3, explication: "« أَنْ يَحُجَّ فِي أَوَّلِ عَامٍ يُمْكِنُهُ الْحَجُّ فِيهِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le contrat d'Aristide ne dit pas l'année. Il a raté le premier pèlerinage, parce qu'il avait la flemme. Où en est-il ?", choix: ["Il est en faute, et doit partir ensuite", "Il garde l'argent en dédommagement", "Il est libre, le contrat est fini", "Il doit en trouver deux autres"], bonne: 0, explication: "« أَثِمَ وَلَزِمَهُ فِيمَا بَعْدَهُ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "553" },
+    alertes: [
+      "« ص » de Mawāhib : « وَصَحَّتْ … وَيُعَيَّنُ » ; la fiche suit « وَصَحَّ … وَتَعَيَّنَ » (al-Dardīr et les témoins) ; même sens (n° 1976).",
+      "Texte d'al-Kharashī (91/645) : « وَصَحَّ أَنْ يُعَيِّنَ الْعَامَ », « il est valable de préciser l'année » ; lire « إنْ لَمْ يُعَيِّنْ », « même sans la préciser », comme sur la même page (n° 2056). Le sens s'inverse.",
+      "Al-Dasūqī attribue l'avis contraire à Ibn al-Qaṣṣār ; al-Ḥaṭṭāb, al-ʿAdawī et ʿUlaysh, à Ibn al-ʿAṭṭār. La fiche suit ces derniers.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 13 (Shamela 21604, page 563) ; témoins : al-Kharashī et al-ʿAdawī (91/645) ; al-Mawwāq (21611/1104–1105) ; ʿUlaysh (21614/727)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-10",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 10,
+    titre: "Mais il vaut mieux préciser l'année",
+    titre_ar: "وَعَلَى عَامٍ مُطْلَقٍ",
+    objectif: "Choisir entre une année précise et « l'année que tu veux ».",
+    matn: "وَعَلَى عَامٍ مُطْلَقٍ",
+    regle_pratique: "On peut dire à l'envoyé : « Pars l'année que tu veux. » Le contrat est valable. Mais il est plus prudent de fixer une année : d'ici là, il peut mourir, ou l'argent disparaître.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le contrat reste valable si l'on a laissé le choix de l'année."
+    },
+    explication: "Trois contrats se ressemblent. « Pars cette année-ci » : la date est fixée. « Pars pour mon père », sans rien ajouter : c'est la première année possible, comme dans la fiche précédente. « Pars quand tu veux » : c'est lui qui choisit. Ce troisième contrat est permis. Est-il sage ? Imagine : tu as payé, et l'homme attend. Une année, deux années. Il tombe malade, il dépense tout, il meurt sans rien laisser. Et ton père n'a toujours pas eu son pèlerinage. Voilà pourquoi al-Dardīr préfère une date.",
+    aqwal: [
+      { auteur: "Al-Bisātī (par al-Ḥaṭṭāb)", avis: "Khalīl veut dire : on peut engager quelqu'un pour l'année de son choix.", statut: "non_precise" },
+      { auteur: "Bahrām (par al-Ḥaṭṭāb)", avis: "Khalīl veut dire : une année fixée vaut mieux qu'une année laissée libre.", statut: "non_precise" },
+      { auteur: "Un récit d'Abou Mouhammad (par al-Mawwāq)", avis: "Sans date de départ, le contrat n'est pas permis, sauf si l'on exige qu'il se mette en route.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé pour la prudence : fixer l'année est « أَحْوَطُ مِنْ الْمُطْلَقِ », plus sûr (al-Dardīr). Al-Dasūqī confirme aussi que laisser le choix est valable.",
+    tarjih_hattab: "Al-Ḥaṭṭāb lit la phrase comme al-Bisātī, « فِي أَيِّ عَامٍ شَاءَ », l'année qu'il veut. L'autre lecture lui paraît éloignée du texte.",
+    tanbihat: [],
+    divergences: [
+      "Al-Dardīr suit la lecture de Bahrām, qui a donné le titre de cette fiche. Al-Dasūqī penche pour celle d'al-Ḥaṭṭāb. Les deux règles se complètent."
+    ],
+    exemple: "« Quand tu veux, prends ton temps ! » Barnabé avait dit cela il y a quatre ans, dans un élan de générosité. Aujourd'hui, il regarde passer, sous sa fenêtre, l'envoyé de sa famille, au volant d'une voiture neuve. « Il a l'air en forme », commente sa mère. « Très », dit Barnabé. Il reprend le contrat. « Trop. »",
+    erreurs_frequentes: [
+      "Dire « quand tu veux », puis reprocher à l'autre de ne pas être parti.",
+      "Payer longtemps à l'avance, sans fixer de date ni demander de nouvelles."
+    ],
+    termes: [
+      { ar: "إِجَارَة", translit: "ijâra", def: "Louage de services : contrat par lequel on engage quelqu'un pour un travail contre un salaire." },
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." },
+      { ar: "تَرِكَة", translit: "tarika", def: "Ensemble des biens laissés par un mort." }
+    ],
+    quiz: [
+      { q: "On a dit à l'envoyé : « Pars l'année que tu veux. » Le contrat est-il valable ?", choix: ["Seulement s'il est jeune", "Oui", "Seulement s'il habite La Mecque", "Non"], bonne: 1, explication: "« أَنْ يَحُجَّ عَنْهُ حَجَّةً فِي أَيِّ عَامٍ شَاءَ » (al-Ḥaṭṭāb) : c'est valable." },
+      { q: "Pourquoi vaut-il mieux fixer l'année ?", choix: ["Pour choisir la météo", "C'est une obligation absolue", "Les billets sont moins chers", "Il peut mourir, et l'argent se perdre"], bonne: 3, explication: "« لِاحْتِمَالِ مَوْتِ الْأَجِيرِ وَنَفَادِ الْمَالِ مِنْ يَدِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : Léopoldine engage un envoyé pour sa grand-mère défunte. Elle veut mettre toutes les chances de son côté. Qu'écrit-elle ?", choix: ["« Un jour, peut-être »", "L'année du départ", "« Quand tu veux »", "« Après tes vacances »"], bonne: 1, explication: "« وَفُضِّلَ عَامٌ مُعَيَّنٌ عَلَى عَامٍ مُطْلَقٍ » (al-Dasūqī, qui explique al-Dardīr) : une année fixée est plus prudente." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "553" },
+    alertes: [
+      "Texte de Mawāhib (569/1103) : « عَلَى عِزَّاوِيٍّ », mot sans sens ici ; lire « عَلَى غَزْوٍ », « sur une expédition » : ce sont les mots de Khalīl auxquels Bahrām rattache la phrase (al-ʿAdawī) (n° 2057).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 13 (Shamela 21604, page 563) ; témoins : al-Kharashī et al-ʿAdawī (91/645) ; al-Mawwāq (21611/1105) ; ʿUlaysh (21614/727–728)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-11",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 11,
+    titre: "Et mieux vaut ce contrat qu'une récompense payée seulement à la fin",
+    titre_ar: "وَعَلَى الْجِعَالَةِ",
+    objectif: "Comprendre la récompense payée seulement à la fin.",
+    matn: "وَعَلَى الْجِعَالَةِ",
+    regle_pratique: "On peut aussi promettre une récompense : « Si tu fais ce pèlerinage, tu auras telle somme. » S'il ne va pas au bout, il n'a rien. C'est permis, mais un vrai contrat est plus sûr, car celui-là n'oblige pas l'autre à partir.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Si le pèlerinage n'est pas achevé, rien n'est dû."
+    },
+    explication: "Tu connais les affiches « Chat perdu, récompense » ? Personne n'est obligé de chercher le chat. Celui qui le rapporte est payé ; les autres, non. Ici, c'est pareil. Avantage : tu ne paies qu'à la fin, tu ne risques donc pas ton argent. Inconvénient : l'homme peut changer d'avis, et tu ne peux rien lui reprocher. Il n'avait rien promis. Avec un contrat, il est tenu. À toi de voir ce qui t'inquiète le plus : perdre l'argent, ou perdre l'année.",
+    aqwal: [
+      { auteur: "Al-Moutaytiyya (par al-Ḥaṭṭāb)", avis: "On ne peut pas exiger que la récompense soit payée d'avance ; la donner d'avance de soi-même est permis.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "On parle de récompense quand le paiement dépend de l'achèvement.", statut: "non_precise" },
+      { auteur: "Al-Bannānī (par al-Dasūqī)", avis: "La récompense est au contraire plus sûre, puisque l'on paie après. Khalīl veut seulement dire qu'elle est valable.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : le contrat est « أَحْوَطُ », plus sûr, et non plus méritoire (al-Dardīr). Al-Dasūqī nuance : il est plus sûr parce qu'il engage ; la récompense protège mieux l'argent.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Deux lectures : « mieux vaut un contrat qu'une récompense » (al-Dardīr) ; « la récompense est valable aussi » (al-Bannānī)."
+    ],
+    exemple: "« Mille pièces si tu y vas », propose Anatole. « Et si je n'y vas pas ? » « Rien. » Son voisin réfléchit, la main sur le portail. « Et si je dis oui, et que demain j'ai mal au dos ? » « Rien non plus. » Le voisin sourit. « Ça me plaît, comme accord. » Anatole, lui, commence à avoir un doute.",
+    erreurs_frequentes: [
+      "Exiger d'avance l'argent d'une récompense promise pour la fin.",
+      "Croire que l'on peut obliger à partir quelqu'un qui n'a signé aucun contrat."
+    ],
+    termes: [
+      { ar: "جِعَالَة", translit: "jiʿâla", def: "Promesse de payer une somme à celui qui mène un travail au bout ; s'il ne finit pas, il n'a rien." },
+      { ar: "إِجَارَة", translit: "ijâra", def: "Louage de services : contrat par lequel on engage quelqu'un pour un travail contre un salaire." },
+      { ar: "غَرَر", translit: "gharar", def: "Flou, risque : ce qu'un contrat laisse inconnu, au point que l'un des deux peut y perdre." }
+    ],
+    quiz: [
+      { q: "On a promis une récompense. L'envoyé s'arrête à mi-chemin. Que lui doit-on ?", choix: ["Rien", "La moitié", "Le prix du retour, dans tous les cas", "Tout"], bonne: 0, explication: "« إنْ وَفَّى بِالْحَجِّ كَانَ لَهُ جَمِيعُ مَا دَخَلَ عَلَيْهِ وَإِلَّا فَلَا شَيْءَ لَهُ » (al-Kharashī)." },
+      { q: "Quel est le point faible de cette promesse ?", choix: ["Elle est interdite", "Elle oblige à payer d'avance", "Elle n'oblige pas l'autre à partir", "Elle coûte le double"], bonne: 2, explication: "« لِكَوْنِ الْعَقْدِ لَيْسَ بِلَازِمٍ » (al-Dasūqī) : cet accord n'engage pas." },
+      { q: "Mise en situation : Rosalie promet une récompense à Zéphyrin s'il fait le pèlerinage pour son oncle défunt. Il exige, comme condition, d'être payé avant de partir. Que dit al-Moutaytiyya ?", choix: ["C'est permis s'il insiste", "C'est permis le vendredi", "C'est obligatoire", "Ce n'est pas permis comme condition"], bonne: 3, explication: "« وَلَا يَجُوزُ دَفْعُ الْجُعْلِ بِشَرْطٍ » (al-Moutaytiyya, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "553" },
+    alertes: [
+      "Le « ص » de Mawāhib écrit « الْجَعَالَةِ », al-Dardīr « الْجِعَالَةِ » : le même mot, avec une autre voyelle.",
+      "Al-Kharashī et ʿUlaysh rappellent ici que ces contrats n'apportent pas de récompense divine particulière à celui qui paie ; ce point sera repris plus loin dans cette partie.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 13 (Shamela 21604, page 563) ; témoins : al-Kharashī et al-ʿAdawī (91/645) ; al-Mawwāq (21611/1105–1106) ; ʿUlaysh (21614/728)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-12",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 12,
+    titre: "L'envoyé suit ce que l'on a compris de la volonté du défunt",
+    titre_ar: "وَحَجَّ عَلَى مَا فُهِمَ",
+    objectif: "Savoir comment voyager quand on part pour un défunt.",
+    matn: "وَحَجَّ عَلَى مَا فُهِمَ",
+    regle_pratique: "L'envoyé voyage comme le défunt l'aurait voulu, d'après ses mots ou les circonstances. Si rien ne l'indique, il prend le même genre de monture que le défunt.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Voyager à pied, quand le défunt voulait un voyage en monture, ne remplit pas la mission, selon al-Dardīr."
+    },
+    explication: "Le défunt voyageait en litière, à l'abri du soleil. Il a laissé une belle somme. L'envoyé, lui, trouve que ses jambes suffisent, et que la différence irait bien dans sa poche. Est-ce honnête ? Non. Il doit chercher ce que cet homme voulait, et le respecter. Qui décide de ce qu'il voulait ? Pas l'envoyé : il a trop d'intérêt à mal comprendre. On regarde ce que les gens, autour, auraient compris. La question à se poser est simple : s'il me voyait, serait-il content ?",
+    aqwal: [
+      { auteur: "As-Soulaymāniyya (par al-Lakhmī, chez al-Mawwāq)", avis: "L'envoyé ne devrait prendre que le genre de monture que prenait le défunt.", statut: "non_precise" },
+      { auteur: "Même source (par al-Ḥaṭṭāb)", avis: "« Aujourd'hui, l'usage est différent » : chacun fait comme il veut, même à pied.", statut: "non_precise" },
+      { auteur: "Al-Laqānī (par al-Dasūqī)", avis: "Ce qui compte est ce que les gens comprennent, et non ce que comprend l'envoyé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il part « عَلَى مَا فُهِمَ مِنْ حَالِ الْمُوصِي », selon ce que l'on a compris du défunt, et c'est une obligation (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Cette règle vaut pour le prix fixé comme pour le remboursement des frais (al-Dardīr)."
+    ],
+    divergences: [
+      "ʿUlaysh explique pourquoi l'on se méfie de l'avis de l'envoyé : on le soupçonne de vouloir garder l'argent pour lui."
+    ],
+    exemple: "« Il aurait adoré que j'y aille en stop », assure Ulysse, le pouce déjà levé. Autour de la table, personne ne parle. Sa tante ouvre l'album. Le grand-père en cravate, dans le train. Le grand-père en cravate, à la plage. « En stop », répète-t-elle doucement. Ulysse baisse le pouce. « Je vais regarder les billets. »",
+    erreurs_frequentes: [
+      "Décider seul de ce que voulait le défunt, quand cela nous arrange.",
+      "Garder pour soi l'argent prévu pour un voyage correct."
+    ],
+    termes: [
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." },
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." },
+      { ar: "رَاحِلَة", translit: "râḥila", def: "Monture de voyage." }
+    ],
+    quiz: [
+      { q: "Comment l'envoyé doit-il voyager ?", choix: ["Comme on l'a compris du défunt", "Toujours en litière", "Comme cela lui coûte le moins", "Toujours à pied"], bonne: 0, explication: "« وَحَجَّ عَلَى مَا فُهِمَ » (Khalīl)." },
+      { q: "Qui juge de ce que voulait le défunt ?", choix: ["L'envoyé, tout seul", "Le vendeur de billets", "Le plus jeune des héritiers", "Les gens, d'après les indices"], bonne: 3, explication: "« وَلَا عِبْرَةَ بِفَهْمِ الْأَجِيرِ الْمُخَالِفِ لِفَهْمِ النَّاسِ » (al-Dasūqī)." },
+      { q: "Mise en situation : rien, dans le testament, n'indique comment voyager. Maximilienne part pour un défunt qui se déplaçait toujours à dos de chameau. Que lui conseille al-Dasūqī ?", choix: ["De partir en courant", "De choisir le plus luxueux", "De voyager comme lui", "D'attendre un songe"], bonne: 2, explication: "« فَيَنْبَغِي لَهُ أَنْ لَا يَرْكَبَ إلَّا مَا كَانَ يَرْكَبُهُ الْمُوصِي » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "553–554" },
+    alertes: [
+      "« ص » de Mawāhib et al-Kharashī : « مَا فَهِمَ », « ce qu'il a compris » ; la fiche suit « مَا فُهِمَ », « ce que l'on a compris » (al-Dardīr, al-Mawwāq, ʿUlaysh) (n° 1977). Le sens change.",
+      "Texte de Mawāhib (569/1104) : « إلَى مَا كَانَ الْمَيِّتُ يَرْكَبُ » ; lire « إلَّا مَا », « sauf ce que » (al-Mawwāq, qui cite le même passage) (n° 2058).",
+      "Texte de Mawāhib (569/1103) : « لَا يَتَعَيَّنُ », « il n'est pas imposé » ; lire « لَا يَنْبَغِي », « il ne convient pas » (al-Mawwāq) (n° 2059). Le sens change.",
+      "Texte de ʿUlaysh (21614/728) : « وَالْعِبْرَةُ يُفْهَمُ غَيْرُ الْأَجِيرِ » ; lire « بِفَهْمِ غَيْرِ الْأَجِيرِ », « on retient ce que comprend un autre que l'envoyé » (al-Dasūqī) (n° 2060).",
+      "L'avion n'est évidemment pas dans ces textes : on garde l'idée, un voyage du genre que le défunt aurait choisi.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 13 (Shamela 21604, page 563) ; témoins : al-Kharashī et al-ʿAdawī (91/645) ; al-Mawwāq (21611/1106) ; ʿUlaysh (21614/728)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-12b",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 12,
+    titre: "S'il utilise l'argent pour payer ses dettes, puis part à pied, il est en faute",
+    titre_ar: "وَجَنَى إنْ وَفَّى دَيْنَهُ وَمَشَى",
+    objectif: "Savoir que l'argent reçu pour un pèlerinage sert au pèlerinage.",
+    matn: "وَجَنَى إنْ وَفَّى دَيْنَهُ وَمَشَى",
+    regle_pratique: "L'envoyé paie ses dettes avec l'argent du défunt, puis fait le voyage à pied ? Il est en faute. Cet argent lui était donné pour un pèlerinage digne de ce que voulait le défunt.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Les savants discutent de ce qu'il doit rendre : voir l'explication."
+    },
+    explication: "L'argent est arrivé le matin. À midi, le créancier était payé. Le soir, il restait une paire de sandales et une longue route. L'homme est parti quand même, à pied, en demandant à manger ici et là. Il a fait le pèlerinage ! Oui, mais il a trahi une confiance. Que se passe-t-il ensuite ? Al-Dardīr : il refait un pèlerinage comme il faut, ou il rend l'argent ; si l'année était fixée, le contrat tombe. Al-Ḥaṭṭāb : avec un prix fixé, on ne lui reprend rien, mais cela s'appelle une trahison.",
+    aqwal: [
+      { auteur: "As-Soulaymāniyya (par al-Lakhmī, chez al-Ḥaṭṭāb)", avis: "Il ne paie pas ses dettes avec cet argent, pour ensuite demander aux gens : « c'est une trahison ».", statut: "non_precise" },
+      { auteur: "ʿAbd al-Bāqī (par al-Dasūqī)", avis: "Si l'année était fixée, on lui reprend l'argent. Sinon, il repart une autre année, ou il le rend.", statut: "non_precise" },
+      { auteur: "Al-Bannānī (par al-Dasūqī)", avis: "Il dit ne pas savoir sur quoi ʿAbd al-Bāqī s'appuie pour faire rendre l'argent.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour la faute : « وَجَنَى الْأَجِيرُ أَيْ أَثِمَ » (al-Dardīr). Pour l'argent à rendre, al-Dardīr et al-Ḥaṭṭāb ne sont pas d'accord.",
+    tarjih_hattab: "À prix fixé, « فَالظَّاهِرُ أَنَّهُ لَا يَرْجِعُ عَلَيْهِ بِشَيْءٍ » : on ne lui reprend rien, semble-t-il. Si l'on remboursait ses frais, on lui laisse le prix d'un voyage normal, et l'on reprend le reste.",
+    tanbihat: [
+      "Al-Ḥaṭṭāb a lu dans sa source « خِيَانَةٌ », une trahison ; Khalīl semble avoir lu « جِنَايَةٌ », un tort causé. Un point sépare les deux mots.",
+      "S'il est découvert avant de partir, on lui reprend l'argent (al-Dasūqī)."
+    ],
+    divergences: [
+      "Al-Kharashī propose une lecture où marcher suffit. Al-ʿAdawī la juge faible.",
+      "Donner l'argent en aumône, ou s'en servir pour se marier, revient au même que payer ses dettes (ʿUlaysh)."
+    ],
+    exemple: "Le téléphone de Cyprien vibre : la banque le remercie. Il se sent léger, pour la première fois depuis des mois. Puis il voit, sur la table, l'enveloppe vide où sa voisine avait écrit : « Pour maman. » Il reste debout un long moment. Il finit par sonner chez elle. « J'ai fait une bêtise, dit-il. Je préfère que vous l'appreniez par moi. »",
+    erreurs_frequentes: [
+      "Se dire « c'est juste un emprunt » avec l'argent d'un autre.",
+      "Croire qu'un pèlerinage fait à pied efface l'usage que l'on a fait de l'argent."
+    ],
+    termes: [
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." },
+      { ar: "دَيْن", translit: "dayn", def: "Dette : ce que l'on doit à quelqu'un." },
+      { ar: "سُؤَالُ النَّاسِ", translit: "sou'âlou n-nâs", def: "Demander l'aumône : tendre la main aux gens pour vivre." }
+    ],
+    quiz: [
+      { q: "L'envoyé paie ses dettes avec l'argent, puis part à pied. Que dit-on de lui ?", choix: ["Il a doublé sa récompense", "Il n'a rien à se reprocher", "Il est très malin", "Il est en faute"], bonne: 3, explication: "« وَجَنَى إنْ وَفَّى دَيْنَهُ وَمَشَى » (Khalīl)." },
+      { q: "On le découvre avant son départ. Que fait-on, selon al-Dasūqī ?", choix: ["On l'accompagne à pied", "On attend dix ans", "On lui reprend l'argent", "On lui en donne encore"], bonne: 2, explication: "« فَلَا إشْكَالَ أَنَّهُ يَرْجِعُ عَلَيْهِ بِالْمَالِ » (al-Dasūqī)." },
+      { q: "Mise en situation : Isidore a reçu une somme pour partir au nom d'un défunt. Un ami lui propose : « Règle tes dettes avec, et fais la route à pied. » Que répond-il ?", choix: ["Oui, si personne ne le voit", "Non : cet argent est pour le voyage", "Bonne idée, on partage", "Oui, mais seulement la moitié"], bonne: 1, explication: "« وَإِنَّمَا أَرَادَ الْمَيِّتُ أَنْ يَحُجَّ عَنْهُ بِمَالِهِ » (as-Soulaymāniyya, par al-Ḥaṭṭāb) : le défunt voulait un pèlerinage fait avec son argent." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "553–554" },
+    alertes: [
+      "Texte d'al-Dasūqī (21604/563) : « أَنْ يَطَّلِعَ عِلِّيّه » ; lire « عَلَيْهِ », « qu'on le découvre » (ʿUlaysh, même phrase) (n° 2061).",
+      "Celui qui a déjà fait cela en parle à la famille et demande conseil à un savant : la fiche ne tranche pas son cas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 13–14 (Shamela 21604, pages 563–564) ; témoins : al-Kharashī et al-ʿAdawī (91/645–646) ; al-Mawwāq (21611/1106) ; ʿUlaysh (21614/728–729)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-13",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 13,
+    titre: "L'autre contrat : on lui donne ses frais, aller et retour, selon l'usage",
+    titre_ar: "وَالْبَلَاغُ إعْطَاءُ مَا يُنْفِقُهُ بَدْءًا وَعَوْدًا بِالْعُرْفِ",
+    objectif: "Comprendre le contrat où l'on paie les frais du voyage.",
+    matn: "وَالْبَلَاغُ إعْطَاءُ مَا يُنْفِقُهُ بَدْءًا وَعَوْدًا بِالْعُرْفِ",
+    regle_pratique: "Dans ce contrat, on donne à l'envoyé de quoi vivre à l'aller et au retour, selon l'usage : ni luxe, ni privation. Au retour, il rend ce qui reste, même les vêtements achetés avec cet argent.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "L'argent est donné avant le départ : s'il l'avance de sa poche pour être remboursé, le contrat n'est pas valable."
+    },
+    explication: "Ici, l'argent n'est pas un salaire. C'est une bourse de voyage, que l'on confie à quelqu'un. Il y prend ce qu'il lui faut : du pain, de l'huile, de la viande de temps en temps, une couverture, des chaussures. Le lendemain du retour, il vide ses poches et ses valises. Le reste de l'argent, il le rend. Le manteau acheté en route, il le rend aussi. Pour éviter les disputes, al-Ḥaṭṭāb donne un conseil simple : dire dès le départ combien il peut dépenser. « L'usage » ne sert que si l'on a oublié d'en parler.",
+    aqwal: [
+      { auteur: "Ibn al-Mawwāz (par al-Ḥaṭṭāb)", avis: "Il dépense pour le nécessaire : biscuits, vinaigre, huile, viande de temps en temps, vêtements, couchage, chaussures.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Il faut lui donner d'avance de quoi couvrir, en général, l'aller et le retour. S'il avance l'argent, on mêle un prêt et un contrat de travail.", statut: "non_precise" },
+      { auteur: "Ibn ʿAskar (par al-Ḥaṭṭāb)", avis: "Pour cet argent, il est comme un mandataire : rien ne va à autre chose qu'au pèlerinage, et il ne garde pas le reste.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la dépense suit l'usage, « فَلَا يُوَسِّعُ وَلَا يُقَتِّرُ », sans largesse ni avarice ; au retour, « رَدَّ مَا فَضَلَ », il rend le reste (al-Dardīr).",
+    tarjih_hattab: "« L'usage » vaut une fois la chose faite. Avant, il convient de fixer la dépense : « فَيَنْبَغِي لَهُ أَنْ يُعَيِّنَ النَّفَقَةَ ».",
+    tanbihat: [
+      "À prix fixé, l'argent est à lui. Ici, il a seulement le droit de s'en servir pour le voyage."
+    ],
+    divergences: [
+      "Al-Dasūqī donne un exemple de contrat clair : cent dinars, dont dix dirhams à dépenser par jour."
+    ],
+    exemple: "Eustache pose sur la table une enveloppe, un carnet et une paire de chaussures. « Il reste ceci. Tout est noté. » La fille du défunt tourne les pages. Pain. Pain. Pain. Poulet. Pain. « Vous avez mangé du poulet une fois en trois semaines ? » Il rougit. « Deux. La deuxième, c'était sur mon argent. » Elle repousse les chaussures vers lui. « Gardez-les. C'est moi qui vous les offre. »",
+    erreurs_frequentes: [
+      "Prendre l'argent des frais pour un salaire, et garder le reste.",
+      "Partir sans avoir parlé de la dépense par jour."
+    ],
+    termes: [
+      { ar: "إِجَارَةُ الْبَلَاغِ", translit: "ijâratou l-balâgh", def: "Contrat où l'on paie au pèlerin envoyé ses frais, à l'aller et au retour." },
+      { ar: "عُرْف", translit: "ʿourf", def: "L'usage reconnu des gens, qui sert à apprécier une notion que le texte ne mesure pas." },
+      { ar: "نَفَقَة", translit: "nafaqa", def: "Entretien : ce que l'on doit à un proche pour vivre, nourriture, vêtement et logement." },
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." }
+    ],
+    quiz: [
+      { q: "Dans ce contrat, que fait l'envoyé de l'argent qui reste ?", choix: ["Il le dépense vite", "Il l'oublie dans sa valise", "Il le rend", "Il le garde"], bonne: 2, explication: "« فَإِذَا رَجَعَ رَدَّ مَا فَضَلَ » (al-Dardīr)." },
+      { q: "Que conseille al-Ḥaṭṭāb au moment de signer ?", choix: ["Fixer la dépense", "Compter sur la chance", "Ne parler de rien", "Tout payer au retour"], bonne: 0, explication: "« فَيَنْبَغِي لَهُ أَنْ يُعَيِّنَ النَّفَقَةَ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : une famille dit à Philomène : « Avancez tous les frais, on vous remboursera au retour. » Que penser de cet accord ?", choix: ["Il est valable si elle est riche", "C'est la meilleure formule", "Il n'est pas valable ainsi", "Il est obligatoire"], bonne: 2, explication: "« فَإِنَّهُ لَا يَكُونُ بَلَاغًا جَائِزًا » (al-Dasūqī) : ce serait mêler un prêt et un contrat de travail." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "554" },
+    alertes: [
+      "Texte de Mawāhib (569/1104) : « وَمَا تَلِفَ بِغَيْرِ شَرْطٍ لَمْ يَضْمَنْهُ », « ce qui se perd sans condition » ; peut-être « بِغَيْرِ تَفْرِيطٍ », « sans négligence » (n° 2062, non résolue : aucun autre témoin). La fiche ne s'appuie pas sur cette phrase.",
+      "Texte d'al-Mawwāq (21611/1106) : « أَنْ يُنْفِقَ مَالًا بَدَلَهُ مِنْهُ » ; lire « مَا لَا بُدَّ لَهُ مِنْهُ », « ce qui lui est nécessaire » (Mawāhib, et al-Mawwāq page suivante) (n° 2063).",
+      "Les notes de frais et les cartes bancaires d'aujourd'hui ne sont pas dans ces textes. L'idée reste la même : une dépense claire, et des comptes au retour.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 14 (Shamela 21604, page 564) ; témoins : al-Kharashī et al-ʿAdawī (91/646) ; al-Mawwāq (21611/1106–1107) ; ʿUlaysh (21614/729)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-14",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 14,
+    titre: "On lui rembourse aussi une bête ou une compensation, s'il n'a pas fait exprès",
+    titre_ar: "وَفِي هَدْيٍ وَفِدْيَةٍ لَمْ يَتَعَمَّدْ مُوجِبَهُمَا",
+    objectif: "Savoir qui paie quand l'envoyé doit réparer un manquement.",
+    matn: "وَفِي هَدْيٍ وَفِدْيَةٍ لَمْ يَتَعَمَّدْ مُوجِبَهُمَا",
+    regle_pratique: "Avec ce contrat, si l'envoyé doit une bête ou une compensation sans l'avoir voulu, par oubli ou par nécessité, l'argent du client la paie. S'il l'a fait exprès, il paie lui-même.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "En cas de doute, on suppose qu'il ne l'a pas fait exprès."
+    },
+    explication: "Pendant le pèlerinage, certains gestes se réparent : par une bête à sacrifier, ou par une compensation. L'envoyé a oublié quelque chose, ou il a dû se soigner. C'est un risque normal du voyage, au même titre qu'un repas ou une nuit d'auberge : la bourse paie. Mais s'il a décidé, tranquillement, de faire ce qui est interdit ? Alors c'est son affaire, et c'est son argent. Et si l'on ne sait pas ? On lui fait confiance, jusqu'à preuve du contraire.",
+    aqwal: [
+      { auteur: "Al-Moudawwana (par al-Mawwāq)", avis: "Ce qu'il n'a pas fait exprès, ou qu'il a fait par nécessité, est pris sur l'argent du défunt. Ce qu'il a fait exprès, sur le sien.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "On suppose qu'il ne l'a pas fait exprès, tant que le contraire n'est pas prouvé.", statut: "non_precise" },
+      { auteur: "Khalīl (al-Manāsik, par al-Mawwāq)", avis: "Le client paie la bête et la compensation, si l'envoyé n'en a pas provoqué la cause exprès.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : cela vaut s'il a agi « سَهْوًا أَوْ اضْطِرَارًا », par oubli ou par nécessité ; « فَإِنْ تَعَمَّدَ مُوجِبَهُمَا فَلَا يَرْجِعُ », sinon il ne réclame rien (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "C'est la grande différence avec le prix fixé : là, l'envoyé paie tout, exprès ou non (fiche 08)."
+    ],
+    divergences: [
+      "Al-ʿAdawī ajoute : si le contrat prévoit que ces frais seront remboursés, ils le sont même s'il l'a fait exprès."
+    ],
+    exemple: "« J'ai une dépense bizarre », avoue Séverin en ouvrant son carnet. « Une compensation. J'avais une plaie à la tête, il a fallu raser. » La nièce du défunt lève les yeux. « Vous allez mieux ? » « Très bien. » Elle prend un stylo et ajoute la ligne au total. « Alors c'est pour nous. » Elle réfléchit. « Vous auriez pu nous prévenir, tout de même. »",
+    erreurs_frequentes: [
+      "Faire payer au client une faute que l'on a commise exprès.",
+      "Accuser l'envoyé de l'avoir fait exprès, sans aucune preuve."
+    ],
+    termes: [
+      { ar: "إِجَارَةُ الْبَلَاغِ", translit: "ijâratou l-balâgh", def: "Contrat où l'on paie au pèlerin envoyé ses frais, à l'aller et au retour." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." },
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." }
+    ],
+    quiz: [
+      { q: "L'envoyé, payé par ses frais, doit une compensation à cause d'un oubli. Qui la paie ?", choix: ["Le guide", "Le client", "L'envoyé", "Personne"], bonne: 1, explication: "« وَفِي هَدْيٍ وَفِدْيَةٍ لَمْ يَتَعَمَّدْ مُوجِبَهُمَا » (Khalīl)." },
+      { q: "On ne sait pas s'il l'a fait exprès. Que suppose-t-on ?", choix: ["Qu'il ne l'a pas fait exprès", "Que c'est la faute du guide", "Que tout est annulé", "Qu'il l'a fait exprès"], bonne: 0, explication: "« هُوَ مَحْمُولٌ عَلَى عَدَمِ التَّعَمُّدِ » (al-Ḥaṭṭāb, d'après Sanad)." },
+      { q: "Mise en situation : Odilon voyage avec la bourse d'une famille. Sans aucune raison, et en le sachant, il fait un geste interdit qui oblige à une compensation. Qui la paie ?", choix: ["Le groupe entier", "Odilon", "Sa mairie", "La famille"], bonne: 1, explication: "« وَمَا وَجَبَ عَلَيْهِ مِنْ ذَلِكَ لِتَعَمُّدِهِ فَهُوَ فِي مَالِهِ » (al-Moudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "554" },
+    alertes: [
+      "Texte d'al-Dardīr : « يَتَعَمَّدُ » ; ʿUlaysh : « مُوجِبُهُمَا » ; la fiche suit « لَمْ يَتَعَمَّدْ مُوجِبَهُمَا » (« ص » de Mawāhib) ; même sens (n° 1978).",
+      "Texte d'al-Dasūqī (21604/564) : « حَيْثُ يَثْبُتُ التَّعَمُّدُ », « là où c'est prouvé » ; lire « حَتَّى يَثْبُتَ », « jusqu'à ce que ce soit prouvé » (Sanad, par al-Ḥaṭṭāb ; ʿUlaysh) (n° 2064). Le sens change.",
+      "Les gestes interdits et leurs compensations seront étudiés dans la suite du livre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 14 (Shamela 21604, page 564) ; témoins : al-Kharashī et al-ʿAdawī (91/646) ; al-Mawwāq (21611/1107) ; ʿUlaysh (21614/729–730)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-14b",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 14,
+    titre: "Mais il rend ce qu'il a dépensé en trop",
+    titre_ar: "وَرُجِعَ عَلَيْهِ بِالسَّرَفِ",
+    objectif: "Savoir ce que l'envoyé doit rendre s'il a trop dépensé.",
+    matn: "وَرُجِعَ عَلَيْهِ بِالسَّرَفِ",
+    regle_pratique: "L'envoyé qui dépense au-delà de l'usage rend le surplus. On juge d'après sa vie à lui, et non d'après celle du défunt. Les cadeaux pour ses proches sont aussi à sa charge.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Il rembourse seulement ce qui dépasse l'usage."
+    },
+    explication: "On t'a confié une bourse pour vivre en voyage. Pas pour vivre mieux qu'à la maison ! Un repas correct, oui ; un festin chaque soir, non. Qui fixe la limite ? On regarde ta vie habituelle. Le défunt était très riche et dormait dans la soie ? Ce n'est pas lui qui voyage, c'est toi. Et les cadeaux, au retour ? Ils font plaisir à tes amis : c'est donc à toi de les offrir.",
+    aqwal: [
+      { auteur: "Khalīl (al-Manāsik, par al-Mawwāq)", avis: "Ce qu'il dépense en trop, ou pour autre chose que le pèlerinage, comme un cadeau à ses amis, est à sa charge.", statut: "non_precise" },
+      { auteur: "As-Shāmil (par al-Ḥaṭṭāb)", avis: "Il paie le gaspillage, il rend ce qui reste, et il réclame ce qu'il a dû ajouter.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il rend « الزَّائِدِ عَلَى الْعُرْفِ », ce qui dépasse l'usage. C'est « مَا لَا يَلِيقُ بِحَالِهِ لَا مَا لَا يَلِيقُ بِحَالِ الْمُوصِي », ce qui ne va pas avec sa situation à lui, et non celle du défunt (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Le texte de Khalīl se lit de deux façons : « on lui réclame » ou « le client lui réclame ». Al-Dasūqī accepte les deux."
+    ],
+    exemple: "« Hammam, hammam, hammam », lit Bérengère à voix haute. « Porte-clés, quarante. » « C'était pour les collègues », explique Dieudonné. « Quarante collègues ? » « ... On est une grande équipe. » Elle entoure deux lignes en rouge et lui rend le carnet, sans se fâcher. « Le pain et le lit, c'est pour nous. La grande équipe, c'est pour toi. »",
+    erreurs_frequentes: [
+      "Se dire que le défunt était riche, et dépenser comme lui.",
+      "Mettre ses souvenirs et ses cadeaux sur la note."
+    ],
+    termes: [
+      { ar: "سَرَف", translit: "saraf", def: "Gaspillage, dépense excessive." },
+      { ar: "عُرْف", translit: "ʿourf", def: "L'usage reconnu des gens, qui sert à apprécier une notion que le texte ne mesure pas." },
+      { ar: "إِجَارَةُ الْبَلَاغِ", translit: "ijâratou l-balâgh", def: "Contrat où l'on paie au pèlerin envoyé ses frais, à l'aller et au retour." }
+    ],
+    quiz: [
+      { q: "L'envoyé a dépensé bien au-delà de l'usage. Que fait-il ?", choix: ["Il rend toute la bourse", "Il refait le pèlerinage", "Il rend le surplus", "Il ne rend rien"], bonne: 2, explication: "« وَرُجِعَ عَلَيْهِ بِالسَّرَفِ » (Khalīl)." },
+      { q: "D'après quelle vie juge-t-on qu'une dépense est excessive ?", choix: ["Celle du défunt", "Celle de l'envoyé", "Celle du plus riche du groupe", "Celle du voisin"], bonne: 1, explication: "« مَا لَا يَلِيقُ بِحَالِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : Prosper voyage avec la bourse d'une famille. Il achète des tapis pour ses cousins. Qui les paie ?", choix: ["Prosper", "Le vendeur", "La famille", "Les cousins du défunt"], bonne: 0, explication: "« كَهَدِيَّةٍ لِأَصْحَابِهِ فَإِنَّ ذَلِكَ عَلَيْهِ » (al-Manāsik de Khalīl, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "555" },
+    alertes: [
+      "Cette phrase de Khalīl n'est pas relevée dans le « ص » de Mawāhib ; la fiche suit al-Dardīr. Al-Ḥaṭṭāb n'en dit qu'un mot, une page plus loin, en citant as-Shāmil.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 14 (Shamela 21604, page 564) ; témoins : al-Kharashī et al-ʿAdawī (91/646) ; al-Mawwāq (21611/1107–1108) ; ʿUlaysh (21614/730)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-357 */
 ]);
