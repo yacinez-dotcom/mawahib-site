@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 1 — v1.3
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 1 — v1.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : haj-01-01 (l'obligation du pèlerinage, et le pèlerinage des enfants) ; haj-01-02 (être capable de partir).
@@ -12,7 +12,10 @@
           ʿUlaysh (21614/714–717).
    v1.3 : unité 353 — haj-01-02-07 à -11 (Mawāhib, t. 2, p. 502–518 ; al-Dardīr / al-Dasūqī, t. 2, p. 7–8)
           (2026-12-31) ; n° 2018 à 2027 ; fiche 06 : une alerte précisée (maison habitée) ; témoins : al-Kharashī et
-          al-ʿAdawī (91/639–640), al-Mawwāq (21611/1085–1090), ʿUlaysh (21614/717–719). */
+          al-ʿAdawī (91/639–640), al-Mawwāq (21611/1085–1090), ʿUlaysh (21614/717–719).
+   v1.4 : unité 354 — haj-01-02-12 à -14 (Mawāhib, t. 2, p. 518–528 ; al-Dardīr / al-Dasūqī, t. 2, p. 8–10)
+          (2026-12-31) ; n° 2028 à 2035 ; témoins : al-Kharashī et al-ʿAdawī (91/640–641), al-Mawwāq (21611/1090–1093),
+          ʿUlaysh (21614/719–721). */
 App.data.ajouterFiches([
   /* Unité 350 — haj-01-01-01 à -07 : l'obligation du pèlerinage, le pèlerinage des enfants */
   {
@@ -1353,6 +1356,174 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 8 (Shamela 21604, page 558) ; témoins : al-Kharashī et al-ʿAdawī (91/640) ; al-Mawwāq (21611/1089–1090) ; ʿUlaysh (21614/718–719)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-353 */
+  /* Unité 354 — haj-01-02-12 à -14 : le voyage de la femme */
+  {
+    id: "haj-01-02-12",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 12,
+    titre: "La femme est comme l'homme, sauf pour une longue marche et pour la mer, si elle n'a pas un endroit à elle",
+    titre_ar: "وَالْمَرْأَةُ كَالرَّجُلِ إلَّا فِي بَعِيدِ مَشْيٍ وَرُكُوبِ بَحْرٍ إلَّا أَنْ تَخْتَصَّ بِمَكَانٍ",
+    objectif: "Savoir ce qui est demandé à la femme pour le pèlerinage, et ce qui ne lui est pas demandé.",
+    matn: "وَالْمَرْأَةُ كَالرَّجُلِ إلَّا فِي بَعِيدِ مَشْيٍ وَرُكُوبِ بَحْرٍ إلَّا أَنْ تَخْتَصَّ بِمَكَانٍ",
+    regle_pratique: "Le pèlerinage est dû à la femme comme à l'homme. Mais on ne lui demande pas de faire une longue route à pied. Et elle prend le bateau si elle y a un endroit à elle, à l'écart des hommes.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Sans autre moyen qu'une longue marche, ou qu'un bateau sans endroit à elle, le pèlerinage n'est pas dû ; partir ainsi est déconseillé."
+    },
+    explication: "« Dieu a demandé ce voyage aux gens. » Aux gens : donc aux femmes aussi. Même devoir, même récompense espérée, mêmes conditions. Deux allègements s'y ajoutent. Pense à une route de plusieurs semaines, à pied, sans lieu fermé pour dormir ou se laver. Pense aux bateaux d'autrefois, où tout le monde s'entassait sur le pont. Mālik n'aimait pas y voir une femme : « La mer est rude », disait-il, et il craignait pour son intimité. Et sur un grand bateau, avec un endroit réservé ? Alors l'obstacle tombe : elle est comme l'homme, et la mer devient une route pour elle aussi.",
+    aqwal: [
+      { auteur: "Mālik (al-Mawwāziyya, par al-Ḥaṭṭāb)", avis: "La longue marche ne lui est pas demandée, même si elle en a la force. Pour la mer, il préfère qu'elle s'en passe.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (par al-Ḥaṭṭāb)", avis: "Elle peut prendre un grand bateau où les femmes ont un endroit à elles.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "La femme âgée fait la route à pied, comme l'homme, si elle le peut.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la longue marche et la mer lui sont déconseillées, « إلَّا أَنْ تَخْتَصَّ بِمَكَانٍ عَنْ الرِّجَالِ », sauf, en bateau, si elle a un endroit à l'écart des hommes (al-Dardīr).",
+    tarjih_hattab: "Qu'est-ce qu'une « longue » marche ? « وَالظَّاهِرُ أَنَّهُ يَخْتَلِفُ بِاخْتِلَافِ الْأَشْخَاصِ » : cela dépend de chacune.",
+    tanbihat: [
+      "Celle qui habite tout près de La Mecque, et qui peut marcher, y va à pied.",
+      "D'après Ibn Rushd, prendre un bateau où elle serait mêlée aux hommes jusque dans l'intimité, ou ne pourrait pas prier, n'est pas permis."
+    ],
+    divergences: [
+      "La limite de la « longue » marche : pour al-Dardīr, la distance où l'on raccourcit la prière ; pour al-Lakhmī, plus que la route de Médine à La Mecque.",
+      "Un bateau assez vaste pour que l'on n'y soit pas mêlés suffit aussi, même sans endroit réservé (al-Dasūqī)."
+    ],
+    exemple: "« Cabine pour deux, avec salle d'eau », lit Eulalie sur le billet. Sa sœur vérifie la porte, le verrou, le hublot. « Et les hommes ? » « Pont du dessous. Même le capitaine frappe avant d'entrer. » Eulalie s'assoit sur la couchette, qui grince. « Bon. Il ne reste plus qu'à trouver la direction de la prière. »",
+    erreurs_frequentes: [
+      "Croire que le pèlerinage serait surtout l'affaire des hommes.",
+      "Croire qu'une femme qui en est capable en serait dispensée d'office."
+    ],
+    termes: [
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." },
+      { ar: "مَسَافَةُ الْقَصْرِ", translit: "masâfatou l-qasr", def: "Distance à partir de laquelle un voyageur peut raccourcir sa prière." }
+    ],
+    quiz: [
+      { q: "Une femme a les moyens de partir, en sécurité. Le pèlerinage lui est-il demandé ?", choix: ["Seulement après soixante ans", "Non, jamais", "Oui, comme à l'homme", "Seulement si elle est mariée"], bonne: 2, explication: "« وَالْمَرْأَةُ كَالرَّجُلِ » (Khalīl)." },
+      { q: "Quand la mer devient-elle pour elle une route comme une autre ?", choix: ["Quand elle sait nager", "Quand elle a un endroit à elle à bord", "Quand il fait nuit", "Quand le voyage dure un mois"], bonne: 1, explication: "« إلَّا أَنْ تَخْتَصَّ بِمَكَانٍ » (Khalīl) : un endroit à l'écart des hommes." },
+      { q: "Mise en situation : la seule façon pour Sabine d'aller à La Mecque serait de marcher des semaines. Elle est sportive et s'en sent capable. Y est-elle obligée ?", choix: ["Oui, mais seulement la nuit", "Oui, puisqu'elle est sportive", "Oui, si elle s'entraîne assez", "Non"], bonne: 3, explication: "« لَا أَرَى عَلَيْهَا مَشْيًا وَإِنْ قَوِيَتْ عَلَيْهِ » (Mālik, par al-Lakhmī, chez al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "518–521" },
+    alertes: [
+      "« ص » de Mawāhib, al-Kharashī et al-Mawwāq : « تُخَصَّ » ; la fiche suit « تَخْتَصَّ » (al-Dardīr, ʿUlaysh) ; même sens (n° 1971).",
+      "Texte de Mawāhib (569/1068) : « أَنْ تَحُجَّ فِي الْبَرِّ », « par la terre » ; lire « الْبَحْرِ », « par la mer » : c'est le sujet, et la raison donnée est celle de la mer (n° 2028).",
+      "Texte d'al-Mawwāq (21611/1090) : « وَمَا حَوْلَهَا أَقْرَبُ مِنْهَا » ; lire « وَمَا قَرُبَ مِنْهَا », « et ce qui en est proche » (al-Ḥaṭṭāb) (n° 2029).",
+      "Les textes donnent comme raisons la fatigue et l'intimité, dans les voyages de leur temps. Ils ne parlent ni de l'avion, ni des cabines d'aujourd'hui : l'exemple est un choix de la fiche.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 8–9 (Shamela 21604, pages 558–559) ; témoins : al-Kharashī et al-ʿAdawī (91/640–641) ; al-Mawwāq (21611/1090–1091) ; ʿUlaysh (21614/719)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-02-13",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 13,
+    titre: "Elle voyage avec son mari, un proche parent, ou un groupe sûr si le pèlerinage est obligatoire pour elle",
+    titre_ar: "وَزِيَادَةِ مَحْرَمٍ أَوْ زَوْجٍ لَهَا كَرُفْقَةٍ أُمِنَتْ بِفَرْضٍ",
+    objectif: "Savoir avec qui une femme voyage pour le pèlerinage.",
+    matn: "وَزِيَادَةِ مَحْرَمٍ أَوْ زَوْجٍ لَهَا كَرُفْقَةٍ أُمِنَتْ بِفَرْضٍ",
+    regle_pratique: "Pour le pèlerinage obligatoire, une femme voyage avec son mari ou un proche parent. Si elle n'en a pas, ou s'ils refusent ou ne peuvent pas, elle part avec un groupe sûr. Elle n'abandonne pas son pèlerinage pour cela.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Sans mari, sans proche parent et sans groupe sûr, le pèlerinage n'est pas dû."
+    },
+    explication: "« Personne ne peut m'accompagner. » Est-ce la fin du voyage ? Mālik répond non, et sa phrase est belle : elle ne laisse pas ce que Dieu lui a demandé. Le proche parent, c'est l'homme qu'elle ne pourra jamais épouser : un père, un frère, un fils, un oncle, un frère de lait. À défaut, elle part avec un groupe de confiance. L'école s'appuie sur une comparaison : une femme devenue musulmane en pays ennemi doit le quitter, même sans proche parent. Une obligation peut donc l'emporter sur cette condition. Pour un pèlerinage « en plus », c'est différent : il lui faut son mari ou un proche parent.",
+    aqwal: [
+      { auteur: "Mālik (al-Mouwaṭṭaʾ, par al-Ḥaṭṭāb)", avis: "Celle qui n'a pas encore fait le pèlerinage, et que personne ne peut accompagner, part avec un groupe de femmes.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (par al-Ḥaṭṭāb)", avis: "Elle ne voyage jamais sans son mari ou un proche parent, même pour le pèlerinage obligatoire.", statut: "qawl" },
+      { auteur: "Al-Bājī (par al-Ḥaṭṭāb)", avis: "Les très grandes caravanes sont comme une ville : elle peut y voyager sans proche parent.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : le groupe sûr suffit « عِنْدَ عَدَمِ الزَّوْجِ، أَوْ الْمَحْرَمِ، أَوْ امْتِنَاعِهِمَا أَوْ عَجْزِهِمَا », quand mari et proche parent manquent, refusent ou ne peuvent pas (al-Dardīr).",
+    tarjih_hattab: "Le proche parent n'a pas besoin d'être adulte : « وَالظَّاهِرُ أَنَّهُ يَكْفِي فِي ذَلِكَ وُجُودُ الْكِفَايَةِ », il suffit qu'il soit à la hauteur. Il n'a pas non plus à rester à ses côtés tout le temps.",
+    tanbihat: [
+      "Si le mari ou le parent demande à être payé pour venir, elle le paie si elle le peut ; sinon, elle part avec le groupe.",
+      "Si celui qui l'accompagnait meurt une fois le pèlerinage accompli, elle peut rentrer avec un groupe sûr.",
+      "Il est recommandé au mari et au proche parent de l'accompagner."
+    ],
+    divergences: [
+      "Payer l'accompagnateur : al-Ḥaṭṭāb ne fixe pas de limite ; al-ʿAdawī (par al-Dasūqī) précise : si cela ne l'écrase pas.",
+      "Voyager avec le fils de son mari : Mālik ne l'aimait pas dans certains cas. Les savants discutent de la raison."
+    ],
+    exemple: "« Ton frère ne peut pas, il opère toute la semaine », dit la mère d'Ariane. « Et papa ne marche plus. » Ariane pousse un dossier sur la table : l'agence, le groupe, les huit femmes déjà inscrites, le numéro de la responsable. La mère chausse ses lunettes, lit tout, deux fois. Puis elle sort un stylo. « Dis-leur : neuf. »",
+    erreurs_frequentes: [
+      "Renoncer pour toujours au pèlerinage obligatoire, faute d'accompagnateur.",
+      "Partir avec un groupe que l'on ne connaît pas, sans rien vérifier."
+    ],
+    termes: [
+      { ar: "ذُو مَحْرَمٍ", translit: "dhoû mahram", def: "Pour une femme : l'homme qu'elle ne pourra jamais épouser, par la parenté, l'alliance ou le lait (père, frère, fils, oncle…)." },
+      { ar: "رُفْقَة", translit: "roufqa", def: "Compagnie de voyage : groupe qui fait halte et repart ensemble." },
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." }
+    ],
+    quiz: [
+      { q: "Une femme n'a personne pour l'accompagner à son premier pèlerinage. Que dit l'avis répandu ?", choix: ["Elle part avec un groupe sûr", "Elle doit d'abord se marier", "Elle envoie quelqu'un à sa place", "Elle y renonce pour toujours"], bonne: 0, explication: "« أَنَّهَا لَا تَتْرُكُ فَرِيضَةَ اللَّهِ عَلَيْهَا فِي الْحَجِّ » (Mālik, al-Mouwaṭṭaʾ, par al-Ḥaṭṭāb)." },
+      { q: "Pour quel voyage ce groupe sûr suffit-il, d'après Khalīl ?", choix: ["Un voyage payé par un ami", "N'importe quelles vacances", "Un voyage de moins d'un an", "Un voyage obligatoire"], bonne: 3, explication: "« كَرُفْقَةٍ أُمِنَتْ بِفَرْضٍ » (Khalīl) : pour une obligation." },
+      { q: "Qu'est-ce que le « proche parent » dont parle cette fiche ?", choix: ["Un homme qu'elle ne pourra jamais épouser", "Un collègue marié", "Un voisin de confiance", "Le plus âgé du groupe"], bonne: 0, explication: "« بِمَنْ تَأَبَّدَ تَحْرِيمُهَا » (al-Bājī, par al-Ḥaṭṭāb) : celui à qui elle est interdite pour toujours." },
+      { q: "Mise en situation : Mireille a déjà fait son pèlerinage obligatoire. Elle veut y retourner. Son frère est prêt à venir. Que fait-elle, d'après Khalīl ?", choix: ["Elle part seule", "Elle part avec son frère", "Elle attend dix ans", "Elle n'a plus le droit d'y retourner"], bonne: 1, explication: "« سَفَرَهَا فِي التَّطَوُّعِ لَا يَجُوزُ إلَّا بِزَوْجٍ أَوْ مَحْرَمٍ » (al-Ḥaṭṭāb) : pour un pèlerinage en plus, il lui faut son mari ou un proche parent." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "521–527" },
+    alertes: [
+      "« ص » de Mawāhib : « وَزِيَادَةُ » ; plusieurs témoins n'ont pas « لَهَا » ; la fiche suit al-Dardīr (n° 1972).",
+      "Texte de Mawāhib (569/1074) : au quatrième point, une phrase du sixième s'est glissée par erreur (« لَا بِزَوْجٍ أَوْ مَحْرَمٍ … وَقَيَّدَ الْقَلِيلَ ») ; la fiche suit le sixième point (n° 2030).",
+      "Texte de Mawāhib (569/1074) : « قَوْلُهُ يَعْرِضُ » ; lire « بِفَرْضٍ », le mot de Khalīl qui est expliqué là (n° 2031).",
+      "Texte de ʿUlaysh (21614/720) : « مَعَ الْوَفْدِ » ; lire « الْوَغْدِ » (al-Dasūqī) ; le passage touche au droit ancien, et la fiche ne le reprend pas (n° 2032).",
+      "Texte d'al-Dasūqī (21604/559), sur celle qui doit choisir entre deux dangers : « فَإِنْ خِيفَ أَحَدُهُمَا ارْتَكَبَتْهُ », « si l'un est à craindre, elle le choisit » ; lire « خَفَّ », « s'il est moindre » (al-ʿAdawī) (n° 2033). Le sens s'inverse.",
+      "Ces règles viennent de voyages longs et dangereux. Les textes ne disent rien de l'avion ni des agences. Les autorités du pays d'accueil ont aussi leurs propres règles, qui changent : on s'y renseigne avant de partir.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 9 (Shamela 21604, page 559) ; témoins : al-Kharashī et al-ʿAdawī (91/641) ; al-Mawwāq (21611/1091–1092) ; ʿUlaysh (21614/720–721)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-02-14",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 14,
+    titre: "Ce groupe sûr : des femmes, des hommes, ou les deux ? Les savants hésitent",
+    titre_ar: "وَفِي الِاكْتِفَاءِ بِنِسَاءٍ أَوْ رِجَالٍ أَوْ بِالْمَجْمُوعِ تَرَدُّدٌ",
+    objectif: "Savoir de qui peut être composé le groupe sûr.",
+    matn: "وَفِي الِاكْتِفَاءِ بِنِسَاءٍ أَوْ رِجَالٍ أَوْ بِالْمَجْمُوعِ تَرَدُّدٌ",
+    regle_pratique: "Pour son pèlerinage obligatoire, une femme sans accompagnateur peut partir avec un groupe de confiance composé de femmes, d'hommes, ou des deux. C'est l'avis retenu. Si elle le peut, elle choisit un groupe où il y a des femmes.",
+    qualification: {
+      hukm: "mubah",
+      nature: "shart",
+      effet_si_omis: "Si aucun groupe n'est sûr, elle n'est pas tenue de partir."
+    },
+    explication: "Une petite conjonction a occupé de grands savants. Mālik a dit qu'elle part « avec des hommes et des femmes ». Faut-il les deux ? Ou l'un des deux suffit-il ? Certains ont recopié « et », d'autres « ou ». Voilà l'hésitation de Khalīl. L'avis retenu est le plus souple : un groupe de confiance suffit, quelle que soit sa composition. Mais ʿIyāḍ note que la plupart des savants de l'école rapportent de Mālik une condition : la présence de femmes. On comprend pourquoi. Un voyage, ce sont aussi des chambres, des nuits, des malaises, des petites choses que l'on ne dit pas à tout le monde.",
+    aqwal: [
+      { auteur: "Avis lu chez al-Barādhiʿī et Ibn Yūnus (par al-Ḥaṭṭāb)", avis: "Des hommes ou des femmes de confiance : l'un des deux suffit.", statut: "rajih" },
+      { auteur: "Avis lu chez Ibn Abī Zamanīn et Sanad (par al-Ḥaṭṭāb)", avis: "Le texte dit « des hommes et des femmes » : certains en tirent qu'il faut les deux.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (par al-Ḥaṭṭāb)", avis: "La plupart rapportent de Mālik qu'il faut des femmes, seules ou avec des hommes.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Il préfère qu'elle ne parte pas avec des hommes sans proche parent.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « الْمُعْتَمَدُ الِاكْتِفَاءُ بِجَمَاعَةٍ مِنْ أَحَدِ الْجِنْسَيْنِ », un groupe d'hommes ou de femmes suffit ; un groupe des deux, à plus forte raison (al-ʿAdawī, par al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Wāḍiḥa donne un ordre : d'abord un proche parent ; sinon un groupe de femmes de bien ; sinon un groupe de pèlerins.",
+      "D'après ce que l'on comprend de ʿIyāḍ, une seule femme de confiance dans le groupe suffirait.",
+      "Un homme qui trouve une femme perdue et en danger doit l'accompagner jusqu'à un lieu sûr, avec respect et retenue."
+    ],
+    divergences: [
+      "Al-Dardīr et ʿUlaysh corrigent un mot de Khalīl : il ne s'agit pas d'une « hésitation » des savants tardifs, mais de deux lectures de la Moudawwana."
+    ],
+    exemple: "Dans le hall, Solène compte les étiquettes sur les valises : trois couples, deux sœurs, une grand-mère, un étudiant perdu. « C'est vous, la dame seule ? » demande la grand-mère. « C'est moi. » « Plus maintenant. » Elle lui tend un bonbon à la menthe et s'installe à côté d'elle. « Je ronfle. Je préfère le dire tout de suite. »",
+    erreurs_frequentes: [
+      "Regarder seulement le prix du groupe, et pas la confiance qu'il mérite.",
+      "Croire que seul un groupe de femmes serait permis, ou seul un groupe mixte."
+    ],
+    termes: [
+      { ar: "رُفْقَة", translit: "roufqa", def: "Compagnie de voyage : groupe qui fait halte et repart ensemble." },
+      { ar: "تَرَدُّد", translit: "taraddoud", def: "Hésitation, perplexité. Chez Khalīl : hésitation des savants tardifs, sur la transmission des anciens ou faute de texte des anciens." },
+      { ar: "ذُو مَحْرَمٍ", translit: "dhoû mahram", def: "Pour une femme : l'homme qu'elle ne pourra jamais épouser, par la parenté, l'alliance ou le lait (père, frère, fils, oncle…)." }
+    ],
+    quiz: [
+      { q: "Quelle qualité est exigée du groupe, dans tous les avis ?", choix: ["Qu'il soit sûr", "Qu'il vienne de la même ville", "Qu'il soit très pieux", "Qu'il soit nombreux"], bonne: 0, explication: "« مِنْ رِجَالٍ أَوْ نِسَاءٍ مَأْمُونِينَ » (al-Barādhiʿī, par al-Ḥaṭṭāb) : des gens de confiance." },
+      { q: "D'où vient l'hésitation des savants ?", choix: ["D'un rêve", "D'un verset oublié", "D'une phrase de Mālik, lue de deux façons", "D'une dispute entre deux villes"], bonne: 2, explication: "« هَلْ الْوَاوُ عَلَى حَالِهَا فَلَا بُدَّ مِنْ الْمَجْمُوعِ » (al-Bisāṭī, par al-Ḥaṭṭāb) : faut-il prendre le « et » au pied de la lettre ?" },
+      { q: "Mise en situation : Garance, sans accompagnateur, hésite entre deux groupes aussi sérieux pour son premier pèlerinage. L'un compte des femmes, l'autre n'a que des hommes. Que lui conseilles-tu ?", choix: ["Partir seule entre les deux", "Le groupe où il y a des femmes", "Le groupe d'hommes, plus rapide", "Aucun des deux, c'est interdit"], bonne: 1, explication: "« وَأَكْثَرُ مَا نَقَلَهُ عَنْهُ أَصْحَابُنَا اشْتِرَاطُ النِّسَاءِ » (ʿIyāḍ, par al-Ḥaṭṭāb) : c'est ce que la plupart rapportent de Mālik." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "527–528" },
+    alertes: [
+      "Texte de Mawāhib (569/1077) : « بِغَيْرِ الْفَاءِ », « sans la lettre fāʾ » ; lire « بِغَيْرِ الْأَلِفِ », « sans la lettre alif » : tout le débat est entre « et » et « ou » (n° 2034).",
+      "Texte d'al-Mawwāq (21611/1092) : « مِنْ حَدِّ الْجِنْسَيْنِ » ; lire « أَحَدِ », « l'un des deux » (al-Ḥaṭṭāb) (n° 2035).",
+      "Le conseil de préférer un groupe où il y a des femmes est une prudence de la fiche, tirée des avis cités ; l'avis retenu ne l'exige pas.",
+      "Les agences d'aujourd'hui ne sont pas dans ces textes : on vérifie leur sérieux, et les règles officielles du moment.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 9–10 (Shamela 21604, pages 559–560) ; témoins : al-Kharashī et al-ʿAdawī (91/641) ; al-Mawwāq (21611/1092–1093) ; ʿUlaysh (21614/721)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-354 */
 ]);
