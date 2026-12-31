@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 3 — v1.1
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 3 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tomes 2 et 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p2.js — haj-01-03 (faire faire le pèlerinage par un autre), à partir de la fiche 21.
@@ -7,7 +7,10 @@
           ʿUlaysh (21614/731–735), at-Tawḍīḥ (14442/1001–1004).
    v1.1 : unité 360 — haj-01-03-27 à -31 (Mawāhib, t. 3, p. 2–4 ; al-Dardīr / al-Dasūqī, t. 2, p. 17–19)
           (2026-12-31) ; n° 2086 à 2099 ; témoins : al-Kharashī et al-ʿAdawī (91/649–651), al-Mawwāq (21611/1115–1118),
-          ʿUlaysh (21614/735–738), at-Tawḍīḥ (14442/994–996, 1005–1006). */
+          ʿUlaysh (21614/735–738), at-Tawḍīḥ (14442/994–996, 1005–1006).
+   v1.2 : unité 361 — haj-01-03-32 à -36 (Mawāhib, t. 3, p. 4–6 ; al-Dardīr / al-Dasūqī, t. 2, p. 19–20)
+          (2026-12-31) ; n° 2100 à 2109 ; témoins : al-Kharashī et al-ʿAdawī (91/651–652), al-Mawwāq (21611/1117–1120),
+          ʿUlaysh (21614/738–741), at-Tawḍīḥ (14442/1005–1008). */
 App.data.ajouterFiches([
   /* Unité 359 — haj-01-03-21 à -26 : l'envoyé qui ne respecte pas le contrat */
   {
@@ -731,6 +734,368 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 19 (Shamela 21604, page 569) ; témoins : al-Kharashī et al-ʿAdawī (91/651) ; al-Mawwāq (21611/1117–1118) ; ʿUlaysh (21614/737–738) ; at-Tawḍīḥ (14442/1005–1006)."
     ],
     verification: "verifie"
+  },
+  /* Unité 361 — haj-01-03-32 à -36 : la somme, la personne choisie, l'erreur de bonne foi */
+  {
+    id: "haj-01-03-32",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 32,
+    titre: "Sauf s'il a dit « que l'on fasse le pèlerinage pour moi avec cette somme » ? Deux lectures",
+    titre_ar: "وَهَلْ إلَّا أَنْ يَقُولَ يُحَجُّ عَنِّي بِكَذَا فَحِجَجٌ تَأْوِيلَانِ",
+    objectif: "Voir pourquoi un testament doit être précis, et ce que l'on fait quand il ne l'est pas.",
+    matn: "وَهَلْ إلَّا أَنْ يَقُولَ يُحَجُّ عَنِّي بِكَذَا فَحِجَجٌ تَأْوِيلَانِ",
+    regle_pratique: "Le défunt a dit « avec cette somme », sans dire « un seul pèlerinage », et il reste de l'argent ? Deux lectures : le reste revient aux héritiers, ou il sert à d'autres pèlerinages. Si tu écris ton testament, précise ce que tu veux.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il a écrit « un pèlerinage », il n'y a pas de désaccord ici : le reste revient aux héritiers."
+    },
+    explication: "« Que l'on fasse le pèlerinage pour moi avec ces cent. » On trouve quelqu'un pour soixante. Que voulait-il ? Un pèlerinage, et cent était son estimation ? Alors les quarante reviennent à la famille. Ou bien voulait-il que tout l'argent parte en pèlerinages ? Alors on continue tant qu'il en reste. La phrase se lit des deux façons, et son auteur n'est plus là pour nous répondre. Ibn al-Qāsim a compris la première, Ibn al-Mawwāz la seconde. Sont-ils vraiment en désaccord, ou le second explique-t-il le premier ? Là encore, on discute. Un seul mot de plus dans le testament, et personne n'aurait eu à deviner.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (al-Manāsik de Khalīl, par al-Ḥaṭṭāb)", avis: "Qu'il ait dit « un pèlerinage » ou non, le reste revient aux héritiers.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (même source)", avis: "S'il n'a pas dit « un pèlerinage », on dépense tout en plusieurs pèlerinages.", statut: "non_precise" },
+      { auteur: "Khalīl (al-Manāsik, par al-Ḥaṭṭāb)", avis: "Le second explique-t-il le premier, ou s'y oppose-t-il ? « Le plus proche », c'est qu'il s'y oppose.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par at-Tawḍīḥ)", avis: "Tout mettre dans un seul pèlerinage serait encore mieux.", statut: "non_precise" }
+    ],
+    muatamad: "Non départagé : al-Dardīr et al-Dasūqī exposent les deux lectures. Al-Kharashī note que la première est « ظَاهِرُ الْمُدَوَّنَةِ », le sens apparent de la Moudawwana. Si la somme est vraiment très grande, tous sont d'accord : on la dépense en pèlerinages (al-Dasūqī).",
+    tarjih_hattab: "Il ne choisit pas entre les deux lectures. Il défend sa façon d'expliquer la phrase de Khalīl : « هُوَ الْمُتَعَيَّنُ دُونَ مَا سِوَاهُ », c'est la seule que les textes appuient.",
+    tanbihat: [
+      "Les deux lectures ne portent que sur une somme qui ressemble au prix d'un seul pèlerinage (al-Dasūqī, d'après al-Bannānī)."
+    ],
+    divergences: [
+      "Quelqu'un part gratuitement. Pour al-Dardīr, toute la somme revient aux héritiers, d'un commun accord. Pour al-Ḥaṭṭāb, al-Kharashī et al-Bannānī, les deux lectures valent aussi dans ce cas."
+    ],
+    exemple: "« Relis encore », demande Ninon. Son cousin reprend la feuille. « Que l'on fasse le pèlerinage pour moi avec ces cent. » « Un, ou plusieurs ? » « C'est tout ce qu'il y a. » Ils se regardent. Dehors, la nuit tombe. Ninon attrape soudain une feuille blanche et un stylo. « Qu'est-ce que tu fais ? » « Le mien. » Elle écrit, puis souligne deux fois. « Un. Seul. Pèlerinage. »",
+    erreurs_frequentes: [
+      "Écrire un testament vague, et laisser les autres deviner.",
+      "Présenter une seule des deux lectures comme si elle était la seule."
+    ],
+    termes: [
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." },
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." },
+      { ar: "وَارِث", translit: "wârith", def: "Héritier : celui à qui revient une part des biens du défunt." }
+    ],
+    quiz: [
+      { q: "Il a dit « avec cette somme », sans préciser le nombre, et il reste de l'argent. Qu'en disent les savants ?", choix: ["Le reste va toujours à l'envoyé", "Il y a deux lectures", "Le testament est nul", "Le reste va à la mosquée"], bonne: 1, explication: "« وَهَلْ إلَّا أَنْ يَقُولَ يُحَجُّ عَنِّي بِكَذَا فَحِجَجٌ تَأْوِيلَانِ » (Khalīl)." },
+      { q: "Selon Ibn al-Qāsim, à qui va le reste ?", choix: ["À l'envoyé", "Au notaire", "À un second pèlerin", "Aux héritiers"], bonne: 3, explication: "« كَانَ الْفَاضِلُ مِيرَاثًا » (al-Manāsik de Khalīl, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Odette écrit son testament. Elle veut un seul pèlerinage, et que le reste aille à ses enfants. Que lui conseille-t-on ?", choix: ["D'écrire clairement « un seul pèlerinage »", "De ne rien écrire", "De le dire à une voisine", "D'écrire « avec cette somme »"], bonne: 0, explication: "« هَذَا إنْ سَمَّى حَجَّةً » (al-Manāsik, par al-Ḥaṭṭāb) : quand il a dit « un pèlerinage », le reste revient aux héritiers." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "4" },
+    alertes: [
+      "Texte de ʿUlaysh (21614/738) : « يَقُولَ وَيُحَجُّ » ; lire « يَقُولَ يُحَجُّ » (Mawāhib, al-Dardīr) (n° 1990).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 19 (Shamela 21604, page 569) ; témoins : al-Kharashī et al-ʿAdawī (91/651) ; al-Mawwāq (21611/1117–1118) ; ʿUlaysh (21614/738–739) ; at-Tawḍīḥ (14442/1005–1007)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-32b",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 32,
+    titre: "Il a voulu donner toute la somme à une personne précise : on la lui donne, si elle n'hérite pas",
+    titre_ar: "وَدُفِعَ الْمُسَمَّى وَإِنْ زَادَ عَلَى أُجْرَتِهِ لِمُعَيَّنٍ لَا يَرِثُ فُهِمَ إعْطَاؤُهُ لَهُ",
+    objectif: "Savoir quand la somme entière va à la personne choisie par le défunt.",
+    matn: "وَدُفِعَ الْمُسَمَّى وَإِنْ زَادَ عَلَى أُجْرَتِهِ لِمُعَيَّنٍ لَا يَرِثُ فُهِمَ إعْطَاؤُهُ لَهُ",
+    regle_pratique: "Le défunt a fixé une somme pour une personne précise, et l'on comprend qu'il voulait la lui offrir tout entière ? On la lui donne, même si elle dépasse le prix habituel, à condition qu'elle n'hérite pas et que le tiers suffise.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Elle refuse de partir : la somme revient aux héritiers. Elle accepte moins, en connaissant le testament : la différence leur revient aussi."
+    },
+    explication: "« Donnez deux cents à Rufin, qu'il fasse le pèlerinage pour moi. » Le voyage en vaut cent. Le défunt s'est-il trompé ? Peut-être pas. Rufin était son ami d'enfance, et il n'a jamais eu grand-chose. On comprend le cadeau caché dans la phrase, et on le respecte. Mais il faut que tout concorde. Rufin accepte de partir. Il n'est pas héritier : on ne favorise pas un héritier par testament. Le tiers des biens suffit. Et l'on comprend vraiment que c'était un cadeau. S'il manque un seul de ces points, Rufin touche le prix habituel, et pas davantage.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (al-Moudawwana, par al-Mawwāq)", avis: "« Donnez quarante dinars à untel, qu'il fasse le pèlerinage pour moi. » On l'a engagé pour trente : les dix qui restent sont pour les héritiers.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "Cela vaut s'il connaissait la somme laissée et a accepté moins. Sinon, on applique le testament en entier.", statut: "non_precise" },
+      { auteur: "Al-Kāfī (par al-Mawwāq)", avis: "La personne choisie est un héritier : c'est permis, et elle reçoit le prix habituel. Le surplus ne lui revient que si les autres héritiers l'acceptent.", statut: "non_precise" },
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "Si l'on voit qu'il voulait donner toute la somme à cet homme-là, on la lui donne.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : toute la somme va à la personne choisie, « فَلَوْ كَانَ وَارِثًا أَوْ لَمْ يُفْهَمْ بِالنَّصِّ أَوْ الْقَرَائِنِ الْإِعْطَاءُ لَهُ، لَمْ يُزَدْ عَلَى أُجْرَةِ الْمِثْلِ », mais si elle hérite, ou si l'intention d'offrir n'est pas claire, on ne dépasse pas le prix habituel (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dasūqī compte cinq conditions : elle accepte la somme ; elle n'hérite pas ; l'intention d'offrir est claire ; le tiers suffit ; elle n'a pas accepté moins.",
+      "Est-elle héritière ? On regarde au moment où l'on exécute le testament, et non au moment où il a été écrit (al-Dasūqī)."
+    ],
+    divergences: [
+      "L'intention d'offrir n'est pas claire, et la personne refuse le prix habituel. Pour ʿAbd al-Bāqī, elle n'a rien. Al-Bannānī n'est pas d'accord : on peut au moins augmenter d'un tiers, comme dans la fiche 33 (ʿUlaysh)."
+    ],
+    exemple: "Rufin lit la somme, puis la relit. « Il y a une erreur. Le voyage coûte la moitié. » La fille du défunt secoue la tête. « Papa savait compter. » « Alors pourquoi ? » Elle ouvre un tiroir et sort une photo : deux gamins pieds nus, un seul vélo. « Il disait que vous le laissiez toujours pédaler. » Rufin pose la photo sur ses genoux. Il ne dit plus rien pendant un bon moment.",
+    erreurs_frequentes: [
+      "Négocier en cachette avec la personne choisie, sans lui dire ce que prévoyait le testament.",
+      "Avantager un héritier par ce moyen, sans l'accord des autres."
+    ],
+    termes: [
+      { ar: "أُجْرَة", translit: "oujra", def: "Salaire, rémunération d'un travail fixée par un contrat de louage." },
+      { ar: "وَارِث", translit: "wârith", def: "Héritier : celui à qui revient une part des biens du défunt." },
+      { ar: "ثُلُث", translit: "thoulouth", def: "Le tiers des biens du défunt : la part sur laquelle on exécute son testament." },
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." }
+    ],
+    quiz: [
+      { q: "Le défunt voulait clairement offrir toute la somme à un ami qui n'hérite pas. Elle dépasse le prix du voyage. Que fait-on ?", choix: ["On lui donne la moitié", "On engage quelqu'un de moins cher", "On la lui donne tout entière, si le tiers suffit", "On la partage entre voisins"], bonne: 2, explication: "« وَدُفِعَ الْمُسَمَّى وَإِنْ زَادَ عَلَى أُجْرَتِهِ لِمُعَيَّنٍ لَا يَرِثُ » (Khalīl)." },
+      { q: "La personne choisie est un héritier. Que reçoit-elle, sans l'accord des autres ?", choix: ["Toute la somme", "Le prix habituel", "Le double", "Rien, même si elle part"], bonne: 1, explication: "« لَمْ يُزَدْ عَلَى أُجْرَةِ الْمِثْلِ » (al-Dardīr)." },
+      { q: "Mise en situation : Ghislaine exécute un testament. L'ami du défunt, à qui la somme est destinée, refuse de partir. Que devient l'argent ?", choix: ["Il le garde quand même", "Il paie des vacances à la famille", "Il est bloqué pour toujours", "Il revient aux héritiers"], bonne: 3, explication: "« فَإِنْ لَمْ يَرْضَ بِهِ رَجَعَ ذَلِكَ الْمُسَمَّى مِيرَاثًا » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "4" },
+    alertes: [
+      "Cette phrase de Khalīl n'est pas relevée dans le « ص » de Mawāhib. La fiche suit al-Dardīr et les témoins.",
+      "Texte d'al-Kharashī (91/651) : « لِمُعَيِّنٍ » ; lire « لِمُعَيَّنٍ », « à une personne désignée » (al-Dardīr) (n° 1991).",
+      "Texte de ʿUlaysh (21614/739) : « الْمُعْتَبَرُ مَالُهُ », « ce qui compte, c'est son argent » ; lire « مَآلُهُ », « ce qu'il est à la fin » : c'est ce que dit la phrase précédente (n° 2100). Le sens change.",
+      "La fiche ne tranche aucun héritage réel : on s'adresse à un notaire et à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 19–20 (Shamela 21604, pages 569–570) ; témoins : al-Kharashī et al-ʿAdawī (91/651) ; al-Mawwāq (21611/1118) ; ʿUlaysh (21614/739–740) ; at-Tawḍīḥ (14442/1005–1006)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-33",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 33,
+    titre: "Il a choisi quelqu'un sans fixer de somme : on peut augmenter le prix d'un tiers, puis on attend un peu",
+    titre_ar: "وَإِنْ عَيَّنَ غَيْرَ وَارِثٍ وَلَمْ يُسَمِّ زِيدَ إنْ لَمْ يَرْضَ بِأُجْرَةِ مِثْلِهِ ثُلُثُهَا ثُمَّ تُرُبِّصَ",
+    objectif: "Savoir jusqu'où aller pour convaincre la personne que le défunt a choisie.",
+    matn: "وَإِنْ عَيَّنَ غَيْرَ وَارِثٍ وَلَمْ يُسَمِّ زِيدَ إنْ لَمْ يَرْضَ بِأُجْرَةِ مِثْلِهِ ثُلُثُهَا ثُمَّ تُرُبِّصَ",
+    regle_pratique: "Le défunt a choisi quelqu'un, qui n'hérite pas, sans fixer de somme ? On lui propose le prix habituel. S'il refuse, on ajoute jusqu'à un tiers de ce prix. S'il refuse encore, on patiente un peu.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le tiers des biens doit suffire à payer le prix et son augmentation. Si une somme était fixée, on n'ajoute rien."
+    },
+    explication: "Le défunt tenait à cette personne. Il ne l'a pas choisie au hasard, et l'on ne passe pas au nom suivant au premier « non ». On lui offre le prix que recevrait quelqu'un comme elle. Trop peu ? On monte, mais pas sans fin : un tiers de plus, et c'est tout. Le voyage vaut neuf cents ? On va jusqu'à mille deux cents. C'est encore non ? On lui laisse du temps, car on change parfois d'avis. Combien de temps ? Les uns disent : ce qui paraît raisonnable ; les autres : une année. Et si son refus est définitif ? Alors attendre ne sert à rien.",
+    aqwal: [
+      { auteur: "Ibn Rushd (par al-Mawwāq)", avis: "Il ne veut partir que pour plus que le prix habituel : on ajoute un tiers de ce prix. S'il en veut encore plus, on ne va pas au-delà.", statut: "non_precise" },
+      { auteur: "Al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Autre phrase : « Faites partir untel au pèlerinage », sans dire « pour moi ». On lui donne, sur le tiers, de quoi faire le sien. S'il refuse, il n'a rien.", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Pour cette autre phrase, on lui paie son transport, sa nourriture, ses vêtements de voyage et son logement à La Mecque.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on ajoute un tiers « إنْ كَانَ الثُّلُثُ يَحْمِلُ ذَلِكَ », si le tiers des biens le permet ; puis on attend « قَلِيلًا لَعَلَّهُ أَنْ يَرْضَى », un peu, au cas où il accepterait (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Deux « tiers » à ne pas confondre : le tiers des biens du défunt, qui est la limite de tout testament, et le tiers du prix, que l'on ajoute pour convaincre.",
+      "« Faites partir untel », et untel est un héritier : on ne lui donne rien, car ce serait un testament en faveur d'un héritier (al-Ḥaṭṭāb, d'après Abū al-Ḥasan)."
+    ],
+    divergences: [
+      "Attendre combien de temps ? Al-Dardīr et al-Kharashī : un peu. Al-Dasūqī, al-ʿAdawī et ʿUlaysh rapportent aussi un avis qui fixe une année."
+    ],
+    exemple: "« Neuf cents », propose Eudes. Le vieux Lubin continue de tailler sa haie. « Onze cents. » Un coup de sécateur. « Mille deux cents, et je ne peux pas aller plus haut. » Lubin s'arrête enfin. « Ce n'est pas l'argent. C'est la hanche. Le médecin me dit en février. » Eudes replie son papier. « Février, c'est demain. Mon père vous aurait attendu. » Lubin coupe une rose et la lui tend, sans un mot.",
+    erreurs_frequentes: [
+      "Remplacer la personne choisie dès son premier refus.",
+      "Augmenter le prix sans limite, avec l'argent des héritiers."
+    ],
+    termes: [
+      { ar: "أُجْرَة", translit: "oujra", def: "Salaire, rémunération d'un travail fixée par un contrat de louage." },
+      { ar: "ثُلُث", translit: "thoulouth", def: "Le tiers des biens du défunt : la part sur laquelle on exécute son testament." },
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." }
+    ],
+    quiz: [
+      { q: "La personne choisie refuse le prix habituel. De combien peut-on l'augmenter ?", choix: ["D'un tiers de ce prix", "Du double", "Autant qu'elle le demande", "On ne peut rien ajouter"], bonne: 0, explication: "« زِيدَ إنْ لَمْ يَرْضَ بِأُجْرَةِ مِثْلِهِ ثُلُثُهَا » (Khalīl)." },
+      { q: "Elle refuse encore. Que fait-on d'abord ?", choix: ["On vend la maison", "On lui fait un procès", "On patiente un peu", "On oublie le testament"], bonne: 2, explication: "« ثُمَّ تُرُبِّصَ » (Khalīl)." },
+      { q: "Mise en situation : le testament dit : « Mille à Quentin, pour qu'il parte à ma place. » Quentin n'hérite pas, et demande mille cinq cents. Que lui répond-on ?", choix: ["On accepte aussitôt", "On n'ajoute rien : la somme était fixée", "On lui propose mille trois cents", "On partage la différence"], bonne: 1, explication: "« فَإِنْ سَمَّى لَهُ شَيْئًا لَمْ يُزَدْ عَلَيْهِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "4–5" },
+    alertes: [
+      "Texte de Mawāhib, d'al-Mawwāq et de ʿUlaysh : « ثُلُثَهَا » ; la fiche suit « ثُلُثُهَا » (al-Dardīr) ; même sens (n° 1992).",
+      "Texte d'al-ʿAdawī (91/651) : « وَهَلْ سُنَّةٌ », « est-ce une sunna ? » ; lire « وَهَلْ سَنَةً », « est-ce une année ? » (ʿUlaysh, al-Dasūqī) (n° 2101). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 20 (Shamela 21604, page 570) ; témoins : al-Kharashī et al-ʿAdawī (91/651–652) ; al-Mawwāq (21611/1118–1119) ; ʿUlaysh (21614/740)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-34",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 34,
+    titre: "Puis on engage un autre, mais seulement si le défunt n'avait jamais fait le pèlerinage",
+    titre_ar: "ثُمَّ أُوجِرَ لِلصَّرُورَةِ فَقَطْ غَيْرُ عَبْدٍ وَصَبِيٍّ وَإِنْ امْرَأَةً",
+    objectif: "Savoir qui l'on engage quand la personne choisie refuse pour de bon.",
+    matn: "ثُمَّ أُوجِرَ لِلصَّرُورَةِ فَقَطْ غَيْرُ عَبْدٍ وَصَبِيٍّ وَإِنْ امْرَأَةً",
+    regle_pratique: "La personne choisie refuse définitivement ? Si le défunt n'avait jamais fait le pèlerinage, on engage quelqu'un d'autre : un adulte, homme ou femme. S'il l'avait déjà fait, l'argent revient aux héritiers.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Un enfant ne convient pas pour celui qui n'avait jamais fait le pèlerinage, sauf si le défunt l'avait permis."
+    },
+    explication: "Le défunt voulait deux choses : un pèlerinage, et cette personne. La personne dit non. Laquelle des deux comptait le plus ? S'il n'avait jamais fait le pèlerinage, on se dit que c'était le pèlerinage. On cherche donc quelqu'un d'autre. S'il l'avait déjà fait, il voulait surtout que cet ami parte pour lui. L'ami refuse : le testament n'a plus d'objet, et l'argent revient à la famille. Une femme peut-elle partir pour un homme ? Oui. Un homme pour une femme ? Oui aussi. Mais pas un enfant : on veut quelqu'un à qui le pèlerinage est vraiment demandé.",
+    aqwal: [
+      { auteur: "Al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Il n'avait jamais fait le pèlerinage et l'homme choisi refuse : un autre part pour lui. Il l'avait déjà fait : la somme revient aux héritiers.", statut: "non_precise" },
+      { auteur: "Avis d'un autre qu'Ibn al-Qāsim (al-Moudawwana, par Ibn Rushd, chez al-Mawwāq)", avis: "Même s'il l'avait déjà fait, on engage quelqu'un d'autre.", statut: "non_precise" },
+      { auteur: "Al-Moudawwana (par al-Ḥaṭṭāb)", avis: "La femme part pour l'homme, et l'homme pour la femme. Je préfère quelqu'un qui a déjà fait le pèlerinage ; sinon, cela est accepté.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أُوجِرَ لِلصَّرُورَةِ … فَقَطْ دُونَ مَا لَيْسَ بِصَرُورَةٍ », on engage un autre pour celui qui n'avait jamais fait le pèlerinage, et pour lui seulement ; sinon, « وَيَرْجِعُ الْمَالُ كُلُّهُ مِيرَاثًا », tout revient à l'héritage (al-Dardīr).",
+    tarjih_hattab: "Le défunt avait choisi un enfant, et le père refuse : on attend que l'enfant grandisse. Il avait choisi un esclave, et le maître refuse : on n'attend pas. « لِأَنَّ لِبُلُوغِ الصَّبِيِّ حَدًّا », grandir a un terme connu ; être libéré n'en a pas (droit ancien).",
+    tanbihat: [
+      "Le défunt avait déjà fait le pèlerinage et n'avait choisi personne : on peut alors envoyer un enfant en âge de comprendre, sauf s'il l'avait interdit (at-Tawḍīḥ et Zarrūq, par al-Ḥaṭṭāb).",
+      "Khalīl cite aussi l'esclave : dans le droit ancien, il ne convenait pas non plus, car le pèlerinage ne lui était pas demandé."
+    ],
+    divergences: [
+      "Il n'avait jamais fait le pèlerinage et demande que ce soit un enfant qui parte. La Moudawwana : on suit ce qu'il a permis. Ibn al-Qāsim, dans al-Mawwāziyya : on engage quelqu'un d'autre."
+    ],
+    exemple: "« Non, c'est non », a dit l'ami d'enfance, et la porte s'est refermée. Sur le trottoir, Aubin relit la dernière page. « Papa n'y était jamais allé ? » « Jamais, répond sa sœur. Il disait : l'an prochain. » « Alors on cherche quelqu'un d'autre. » Elle hésite. « Madame Pernelle, au troisième. Elle l'a fait deux fois. » « Pour un homme, une femme ? » « Pour papa, dit-elle, quelqu'un de bien. »",
+    erreurs_frequentes: [
+      "Croire qu'une femme ne peut pas partir pour un homme.",
+      "Engager un autre pèlerin quand le défunt avait déjà fait le sien, au lieu de rendre l'argent aux héritiers."
+    ],
+    termes: [
+      { ar: "صَرُورَة", translit: "saroûra", def: "Personne qui n'a encore jamais fait le pèlerinage." },
+      { ar: "بَالِغ", translit: "bâligh", def: "Pubère : qui a atteint la puberté et est donc soumis aux obligations." },
+      { ar: "صَبِيّ", translit: "sabiyy", def: "Enfant qui n'a pas atteint la puberté ; ici, garçon ou fille (al-Dardīr : « ذَكَرٌ أَوْ أُنْثَى »)." },
+      { ar: "وَارِث", translit: "wârith", def: "Héritier : celui à qui revient une part des biens du défunt." }
+    ],
+    quiz: [
+      { q: "Le défunt n'avait jamais fait le pèlerinage, et la personne choisie refuse pour de bon. Que fait-on ?", choix: ["On rend l'argent aux héritiers", "On garde l'argent en banque", "On attend dix ans", "On engage quelqu'un d'autre"], bonne: 3, explication: "« ثُمَّ أُوجِرَ لِلصَّرُورَةِ » (Khalīl)." },
+      { q: "Il l'avait déjà fait, et la personne choisie refuse. Que devient l'argent ?", choix: ["Il revient aux héritiers", "Il paie deux pèlerins", "Il va à l'ami qui a refusé", "Il sert à un repas"], bonne: 0, explication: "« وَيَرْجِعُ الْمَالُ كُلُّهُ مِيرَاثًا » (al-Dardīr)." },
+      { q: "Mise en situation : pour remplacer l'ami qui a refusé, la famille pense à Bertille, soixante ans, qui a déjà fait le pèlerinage. Le défunt était un homme. Peut-elle partir pour lui ?", choix: ["Non, il faut un homme", "Oui, mais avec un enfant à sa place", "Oui", "Non, il faut un cousin"], bonne: 2, explication: "« وَتَحُجُّ الْمَرْأَةُ عَنْ الرَّجُلِ وَالرَّجُلُ عَنْ الْمَرْأَةِ » (al-Moudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "5–6" },
+    alertes: [
+      "Texte de Mawāhib et de ʿUlaysh : « لِلضَّرُورَةِ », « en cas de nécessité » ; lire « لِلصَّرُورَةِ », « pour celui qui n'a jamais fait le pèlerinage » (al-Dardīr, al-Mawwāq, al-Kharashī) (n° 1993). Le sens change.",
+      "Texte de Mawāhib (569/1114) : « إلَّا إنْ كَانَ الْمَيِّتُ صَرُورَةً », « sauf si le défunt n'avait jamais fait le pèlerinage » ; lire « إنْ كَانَ », « si » (la suite de la phrase ; at-Tawḍīḥ) (n° 2102). Le sens s'inverse.",
+      "Mawāhib (569/1114) : « لِأَنَّهُ مُشْتَغِلٌ », « il est occupé » ; ʿUlaysh (21614/741) : « نَقْلٌ » ; lire « مُتَنَفِّلٌ » et « نَفْلٌ », « c'est un pèlerinage en plus » : le sens de la règle l'impose (n° 2103). Le sens change.",
+      "Texte d'al-Kharashī (91/652) : « وَلِمَنْ يُنْفِقَاهَا » ; lire « وَلَمْ يُنْفِقَاهَا », « ils ne les ont pas dépensées » (al-Dardīr) (n° 2104). Le sens change.",
+      "Texte de ʿUlaysh (21614/740) : « وَالِاسْتِيفَاءِ », « le paiement complet » ; lire « وَالِاسْتِينَاءِ », « l'attente » (at-Tawḍīḥ, par al-Ḥaṭṭāb ; al-Mawwāq) (n° 2105). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 20 (Shamela 21604, page 570) ; témoins : al-Kharashī et al-ʿAdawī (91/652) ; al-Mawwāq (21611/1119–1120) ; ʿUlaysh (21614/740–741) ; at-Tawḍīḥ (14442/1005, 1008)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-35",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 35,
+    titre: "Si l'on s'est trompé de bonne foi sur l'envoyé, on ne rembourse rien",
+    titre_ar: "وَلَمْ يَضْمَنْ وَصِيٌّ دَفَعَ لَهُمَا مُجْتَهِدًا",
+    objectif: "Savoir quand celui qui exécute un testament est responsable d'une erreur.",
+    matn: "وَلَمْ يَضْمَنْ وَصِيٌّ دَفَعَ لَهُمَا مُجْتَهِدًا",
+    regle_pratique: "Tu exécutes un testament et tu confies l'argent à quelqu'un qui ne convenait pas, par exemple un enfant que tu croyais adulte ? Si tu avais vraiment vérifié, tu ne rembourses rien. Si tu n'as pas vérifié, tu rembourses.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "S'il reste de l'argent, on le reprend. Si l'envoyé a menti sur lui-même, c'est lui qui doit la somme."
+    },
+    explication: "Il était grand pour son âge, et il parlait comme un homme. Tu lui as demandé son âge, tu t'es renseigné. Et l'on découvre après coup que c'était encore un enfant ! Dois-tu tout rembourser de ta poche ? Non. On te demande de chercher, et de bien chercher. On ne te demande pas de deviner. Mais si tu as tendu l'enveloppe au premier venu, sans une question, c'est différent : tu as joué avec l'argent d'un mort, et tu répares. Le mot de Khalīl est beau, ici. Il désigne celui qui a fait l'effort de chercher le plus probable.",
+    aqwal: [
+      { auteur: "Al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Celui qui leur remet l'argent en répond, sauf s'il a fait un effort pour vérifier et n'a pas su.", statut: "non_precise" },
+      { auteur: "Avis d'un autre qu'Ibn al-Qāsim (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "Son ignorance ne l'excuse pas : il rembourse.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il ne rembourse pas s'il les croyait adulte ou libre, qu'ils aient fait le pèlerinage ou que l'argent soit perdu ; mais « وَيَضْمَنَانِ إنْ غَرَّا », ils doivent la somme s'ils l'ont trompé (al-Dardīr). Sans avoir vérifié, « ضَمِنَ لِتَعَدِّيهِ », il rembourse, car il est en faute (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pourquoi le testament n'est-il pas perdu pour autant ? Le but était la récompense, et l'argent donné en a apporté une, même ainsi (al-Dasūqī, al-Kharashī).",
+      "Si le défunt avait lui-même permis d'envoyer un enfant, ou s'il avait déjà fait son pèlerinage sans l'interdire, il n'y a pas de faute du tout (al-Dasūqī, al-ʿAdawī)."
+    ],
+    divergences: [
+      "L'enfant a menti. Al-Dardīr : on prend sur ce qu'il possède. Al-Bannānī : s'il n'a rien, il reste une dette pour lui (al-Dasūqī)."
+    ],
+    exemple: "« Treize ans ? » répète Florentin, le téléphone à la main. « Vous m'aviez dit dix-huit. Vous m'aviez montré une carte. » Au bout du fil, un reniflement. « C'était celle de mon frère. » Florentin ferme les yeux et compte jusqu'à dix. Il ouvre un dossier : la copie de la carte est là, avec le nom du voisin qui l'avait recommandé. « Rentrez, dit-il enfin. Rapportez ce qui reste. Et prévenez votre mère avant que je l'appelle. »",
+    erreurs_frequentes: [
+      "Confier l'argent d'un défunt sans vérifier à qui on le donne.",
+      "Croire qu'une erreur honnête se paie toujours de sa poche."
+    ],
+    termes: [
+      { ar: "اِجْتِهَاد", translit: "ijtihâd", def: "Effort d'appréciation : rechercher, d'après des indices, le parti le plus probable." },
+      { ar: "بَالِغ", translit: "bâligh", def: "Pubère : qui a atteint la puberté et est donc soumis aux obligations." },
+      { ar: "صَبِيّ", translit: "sabiyy", def: "Enfant qui n'a pas atteint la puberté ; ici, garçon ou fille (al-Dardīr : « ذَكَرٌ أَوْ أُنْثَى »)." },
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." }
+    ],
+    quiz: [
+      { q: "Celui qui exécute le testament s'est trompé, après avoir vraiment vérifié. Que doit-il ?", choix: ["Il rembourse tout", "Il ne rembourse rien", "Il refait le pèlerinage", "Il paie le double"], bonne: 1, explication: "« وَلَمْ يَضْمَنْ وَصِيٌّ دَفَعَ لَهُمَا مُجْتَهِدًا » (Khalīl)." },
+      { q: "Il savait que l'envoyé était un enfant, et lui a donné l'argent quand même, sans que le défunt l'ait permis. Que doit-il ?", choix: ["Rien du tout", "Une excuse suffit", "Il attend que l'enfant grandisse", "Il rembourse"], bonne: 3, explication: "« ضَمِنَ لِتَعَدِّيهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : Maïwenn exécute le testament de sa tante. Un jeune homme se présente pour partir. Que fait-elle avant de lui remettre l'argent ?", choix: ["Elle vérifie qui il est, et son âge", "Elle lui donne tout, pour aller vite", "Elle lui demande de ne rien dire", "Elle tire au sort"], bonne: 0, explication: "« أَنَّهُ لَوْ دَفَعَ إلَيْهِمَا غَيْرَ مُجْتَهِدٍ ضَمِنَ » (al-Ḥaṭṭāb) : sans vérifier, elle devrait rembourser." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "5–6" },
+    alertes: [
+      "Texte d'al-Mawwāq (21611/1120) : il ajoute « وَحَاجٌّ » ; la fiche suit la phrase sans cet ajout (Mawāhib, al-Dardīr, ʿUlaysh) (n° 1994).",
+      "Texte d'al-Kharashī (91/652) : « لَوْ لَمْ يُتْلِفْ الْمَالَ لِنَزْعٍ مِنْهُمَا » ; lire « لَوْ لَمْ يَتْلَفْ الْمَالُ لَنُزِعَ مِنْهُمَا », « si l'argent n'est pas perdu, on le leur reprend » (al-Dardīr) (n° 2106). Le sens change.",
+      "Texte d'at-Tawḍīḥ (14442/1008) : « إن ظن الموصي », « si le défunt a cru » ; lire « الوصي », « si celui qui exécute le testament a cru » (Mawāhib, qui le cite) (n° 2107). Le sens change.",
+      "L'exemple de Khalīl parle aussi d'un esclave pris pour un homme libre : c'est du droit ancien.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 20 (Shamela 21604, page 570) ; témoins : al-Kharashī et al-ʿAdawī (91/652) ; al-Mawwāq (21611/1119–1120) ; ʿUlaysh (21614/741) ; at-Tawḍīḥ (14442/1008)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-35b",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 35,
+    titre: "La somme ne suffit pas depuis son pays : on fait partir quelqu'un de plus près",
+    titre_ar: "وَإِنْ لَمْ يُوجَدْ بِمَا سَمَّى مِنْ مَكَانِهِ حُجَّ مِنْ الْمُمْكِنِ وَلَوْ سَمَّى إلَّا أَنْ يَمْنَعَ فَمِيرَاثٌ",
+    objectif: "Savoir quoi faire quand la somme laissée est trop petite.",
+    matn: "وَإِنْ لَمْ يُوجَدْ بِمَا سَمَّى مِنْ مَكَانِهِ حُجَّ مِنْ الْمُمْكِنِ وَلَوْ سَمَّى إلَّا أَنْ يَمْنَعَ فَمِيرَاثٌ",
+    regle_pratique: "La somme fixée ne suffit pas pour partir du pays du défunt ? On fait partir quelqu'un d'un lieu plus proche de La Mecque, même si le défunt avait nommé un lieu. S'il avait interdit de partir d'ailleurs, l'argent revient aux héritiers.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Quand la somme suffit, on fait partir l'envoyé du pays où le défunt est mort."
+    },
+    explication: "Il avait laissé cinq cents. C'était beaucoup, à l'époque où il l'a écrit. Aujourd'hui, avec cinq cents, on ne traverse plus la mer. Abandonne-t-on ? Non. Quelqu'un, plus près de La Mecque, peut partir pour cette somme. Le pèlerinage sera le même, seule la route est plus courte. Et s'il avait écrit : « depuis Marseille » ? Même réponse, selon l'avis le plus répandu : il parlait de ce qui lui semblait normal, il ne posait pas une condition. Mais s'il a écrit : « depuis Marseille, et de nulle part ailleurs », sa volonté est claire. On ne la contourne pas. L'argent revient à la famille.",
+    aqwal: [
+      { auteur: "Al-Kharashī", avis: "Il avait nommé un lieu et la somme ne suffit pas : on engage quelqu'un depuis un lieu possible. C'est l'avis le plus répandu.", statut: "mashhur" },
+      { auteur: "Ibn al-Qāsim (al-ʿOutbiyya, par at-Tawḍīḥ)", avis: "Il avait nommé son pays, et il y est mort : la somme revient aux héritiers.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Mawwāq)", avis: "On engage quelqu'un là où l'on en trouve, sauf si le défunt a clairement exigé son pays.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par at-Tawḍīḥ)", avis: "S'il avait déjà fait le pèlerinage, la somme revient aux héritiers. S'il ne l'avait jamais fait, on engage quelqu'un là où l'on en trouve.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « (حُجَّ) عَنْهُ (مِنْ) الْمَكَانِ (الْمُمْكِنِ) », on fait partir quelqu'un du lieu possible, même s'il en avait nommé un autre ; « وَلَا يَرْجِعُ مِيرَاثًا (إلَّا أَنْ يَمْنَعَ) », l'argent ne revient à l'héritage que s'il a interdit un autre lieu (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Quand le défunt n'a nommé aucun lieu, il n'y a pas de désaccord : on part de là où la somme le permet (Ibn Rushd, par al-Mawwāq).",
+      "« Son pays » veut dire : le lieu où il est mort (Ibn ʿArafa, par al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "« Cinq cents, dit l'agence, c'est le prix du train. » Honorat raccroche. Il a retrouvé l'enveloppe de son arrière-grand-père derrière une armoire, avec trois lignes à l'encre violette. Sa femme se penche sur la carte. « Et si quelqu'un partait de là ? » Son doigt est posé tout près de La Mecque. « De Taïf ? Ce n'est même pas un voyage ! » Elle sourit. « Lui aurait dit : ce n'est même pas un prix. »",
+    erreurs_frequentes: [
+      "Abandonner le testament parce que la somme est petite.",
+      "Passer outre, quand le défunt a clairement interdit un autre lieu de départ."
+    ],
+    termes: [
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." },
+      { ar: "ثُلُث", translit: "thoulouth", def: "Le tiers des biens du défunt : la part sur laquelle on exécute son testament." },
+      { ar: "وَارِث", translit: "wârith", def: "Héritier : celui à qui revient une part des biens du défunt." }
+    ],
+    quiz: [
+      { q: "La somme ne suffit pas depuis le pays du défunt. Que fait-on ?", choix: ["On rend l'argent à la banque", "On fait partir quelqu'un de plus près", "On double la somme sur l'héritage", "On n'exécute plus le testament"], bonne: 1, explication: "« حُجَّ مِنْ الْمُمْكِنِ وَلَوْ سَمَّى » (Khalīl)." },
+      { q: "Le défunt a écrit : « de ce lieu, et de nulle part ailleurs », et la somme ne suffit pas. Que devient-elle ?", choix: ["Elle paie un départ de La Mecque", "Elle est donnée à l'envoyé", "Elle revient aux héritiers", "Elle attend cent ans"], bonne: 2, explication: "« إلَّا أَنْ يَمْنَعَ فَمِيرَاثٌ » (Khalīl)." },
+      { q: "Mise en situation : le testament de Baptistin dit : « Un pèlerinage pour moi avec huit cents. » Aucun lieu n'est nommé. Depuis sa ville, il faudrait deux mille. Que propose-t-on à sa famille ?", choix: ["De payer la différence, c'est obligatoire", "De renoncer", "D'envoyer quelqu'un à mi-chemin seulement", "D'engager quelqu'un qui part de plus près"], bonne: 3, explication: "« فَلَا خِلَافَ أَنْ يَحُجَّ بِهَا عَنْهُ مِنْ حَيْثُ يُوجَدُ » (Ibn Rushd, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "6" },
+    alertes: [
+      "Cette phrase de Khalīl n'est pas relevée dans le « ص » de Mawāhib. La fiche suit al-Dardīr et les témoins.",
+      "Al-Mawwāq (21611/1118 et 1120), citant les Manāsik de Khalīl, prête à Ibn al-Mawwāz l'avis inverse : « كَالْأَوَّلِ إنْ كَانَ الْمَيِّتُ حَجَّ ». La fiche suit Ibn Rushd (al-Mawwāq, même page ; at-Tawḍīḥ) (n° 2108). Le sens s'inverse.",
+      "Al-Dasūqī (21604/570) prête à Ashhab l'avis qui rend la somme aux héritiers ; d'après Ibn Rushd (al-Mawwāq, at-Tawḍīḥ), il dit le contraire. Lire sans doute « أَصْبَغ », Aṣbagh, que cite al-ʿAdawī (91/652) (n° 2109). Le sens s'inverse.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 20 (Shamela 21604, page 570) ; témoins : al-Kharashī et al-ʿAdawī (91/652) ; al-Mawwāq (21611/1118, 1120) ; ʿUlaysh (21614/741) ; at-Tawḍīḥ (14442/1007)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-36",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 36,
+    titre: "L'envoyé que l'on a choisi doit partir lui-même",
+    titre_ar: "وَلَزِمَهُ الْحَجُّ بِنَفْسِهِ",
+    objectif: "Savoir si l'envoyé peut passer le travail à quelqu'un d'autre.",
+    matn: "وَلَزِمَهُ الْحَجُّ بِنَفْسِهِ",
+    regle_pratique: "On t'a choisi pour partir au nom d'un défunt ? Pars toi-même. Tu ne peux pas envoyer quelqu'un d'autre à ta place, sauf si celui qui t'a engagé est d'accord.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "L'envoyé choisi en personne ne peut pas non plus être remplacé par son héritier. L'autre cas est dans la fiche 38."
+    },
+    explication: "Tu commandes un gâteau : peu importe qui le met au four, s'il est bon. Un pèlerinage pour un défunt, c'est autre chose. On t'a choisi parce que tu pries bien, parce que tu es honnête, parce que la famille te connaît. On espère tes invocations à toi. Voilà pourquoi ce contrat est attaché à ta personne. As-tu un empêchement ? Appelle la famille et parles-en. Si elle accepte un remplaçant, tout va bien. Ce qui n'est pas permis, c'est d'engager quelqu'un en silence, surtout si c'est pour garder la différence.",
+    aqwal: [
+      { auteur: "Al-Jallāb (par al-Ḥaṭṭāb)", avis: "Celui que l'on a engagé pour faire le pèlerinage d'un autre ne peut pas engager quelqu'un à sa place, sauf si celui qui l'a engagé le permet.", statut: "non_precise" },
+      { auteur: "Ibn ʿAskar (par al-Ḥaṭṭāb)", avis: "Si le contrat le dit, il y est tenu. Si le contrat ne le dit pas, mais qu'on l'a choisi pour sa science et sa droiture, aussi. Sinon, non.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "S'il y a un indice, on le suit. Le désaccord ne porte que sur le cas sans indice. Dans les autres contrats de travail, on n'exigerait pas la personne.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il y est tenu « إنْ عَيَّنَهُ وَلَوْ بِقَرِينَةٍ », si on l'a choisi, même par un simple indice ; « فَلَا يَجُوزُ لَهُ اسْتِئْجَارُ غَيْرِهِ », il ne peut engager personne d'autre (al-Dardīr). Sans indice, le contrat adressé à lui se comprend de la même façon (al-Dasūqī : c'est l'avis que Khalīl donne comme le plus répandu).",
+    tarjih_hattab: "« هَذَا هُوَ الْمَشْهُورُ » : c'est l'avis le plus répandu.",
+    tanbihat: [
+      "Pourquoi le pèlerinage diffère-t-il des autres travaux ? Ici, on cherche la récompense, et l'on tient à la recevoir par telle personne plutôt que par telle autre (al-ʿAdawī)."
+    ],
+    divergences: [],
+    exemple: "« J'ai trouvé un remplaçant », annonce Cléophas, très content de lui. « Moins cher que moi. » La vieille dame pose son tricot. « Il priera pour mon mari ? » « Bien sûr ! Comme tout le monde. » « Mon mari vous aimait bien, vous. Il disait que vous fermiez les yeux en priant, comme si vous écoutiez quelque chose. » Cléophas regarde ses chaussures. Le lendemain, il rappelle le remplaçant pour s'excuser.",
+    erreurs_frequentes: [
+      "Engager un remplaçant moins cher et garder la différence.",
+      "Cacher un empêchement à la famille, au lieu de lui demander son avis."
+    ],
+    termes: [
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." },
+      { ar: "قَرِينَة", translit: "qarîna", def: "Indice qui détourne un mot ou un ordre de son sens apparent." },
+      { ar: "اسْتِنَابَة", translit: "istinâba", def: "Fait de charger un autre d'accomplir à sa place une partie d'un acte." }
+    ],
+    quiz: [
+      { q: "On t'a choisi pour partir au nom d'un défunt. Peux-tu envoyer un ami à ta place, sans rien dire ?", choix: ["Oui, s'il est moins cher", "Non", "Oui, s'il est plus âgé", "Oui, si tu es fatigué"], bonne: 1, explication: "« وَلَزِمَهُ الْحَجُّ بِنَفْسِهِ » (Khalīl)." },
+      { q: "Quand un remplaçant est-il possible ?", choix: ["Quand celui qui t'a engagé est d'accord", "Jamais, même avec son accord", "Quand personne ne regarde", "Quand il pleut"], bonne: 0, explication: "« إلَّا بِإِذْنِ مَنْ اسْتَأْجَرَهُ » (al-Jallāb, par al-Mawwāq)." },
+      { q: "Mise en situation : Philibert a été choisi parce qu'il est connu pour sa piété. Le contrat ne dit pas s'il doit partir en personne. Que comprend-on ?", choix: ["Qu'il peut envoyer n'importe qui", "Que le contrat est nul", "Qu'il doit partir lui-même", "Qu'il doit payer deux personnes"], bonne: 2, explication: "« وَكَانَ مَرْغُوبًا فِيهِ لَعِلْمه وَصَلَاحِهِ تَعَيَّنَ » (Ibn ʿAskar, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "6" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 20 (Shamela 21604, page 570) ; témoins : al-Kharashī et al-ʿAdawī (91/652) ; al-Mawwāq (21611/1113, 1120) ; at-Tawḍīḥ (14442/1005)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-360 */
+  /* FIN-UNITE-361 */
 ]);
