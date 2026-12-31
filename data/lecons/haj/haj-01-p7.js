@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 7 — v1.0
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 7 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p6.js — haj-01-06 (les sept tours de la Kaʿba, et les sept trajets), à partir de la fiche 16.
    v1.0 : unité 376 — haj-01-06-16 à -22 (Mawāhib, t. 3, p. 79–84 ; al-Dardīr / al-Dasūqī, t. 2, p. 33–34)
           (2026-12-31) ; n° 2280 à 2289 ; témoins : al-Kharashī et al-ʿAdawī (91/670–671), al-Mawwāq (21611/1166, 1170–1175),
-          ʿUlaysh (21614/769–772), at-Tawḍīḥ (14442/1058–1059, 1066–1067, 1069–1070). */
+          ʿUlaysh (21614/769–772), at-Tawḍīḥ (14442/1058–1059, 1066–1067, 1069–1070).
+   v1.1 : unité 377 — haj-01-06-23 à -28 (Mawāhib, t. 3, p. 84–89 ; al-Dardīr / al-Dasūqī, t. 2, p. 34–36)
+          (2026-12-31) ; n° 2290 à 2301 ; témoins : al-Kharashī et al-ʿAdawī (91/671–673), al-Mawwāq (21611/1175–1181),
+          ʿUlaysh (21614/772–774), at-Tawḍīḥ (14442/1061–1062, 1064–1065, 1086–1087, 1090–1091). */
 App.data.ajouterFiches([
   /* Unité 376 — haj-01-06-16 à -22 : l'impureté vue après, le doute, les galeries, les tours de l'arrivée */
   {
@@ -353,6 +356,348 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 34 (Shamela 21604, page 584) ; témoins : al-Kharashī et al-ʿAdawī (91/671) ; al-Mawwāq (21611/1174–1175) ; ʿUlaysh (21614/771–772) ; at-Tawḍīḥ (14442/1059)."
     ],
     verification: "verifie"
+  },
+  /* Unité 377 — haj-01-06-23 à -28 : les sept trajets, et les tours qui n'étaient pas valables */
+  {
+    id: "haj-01-06-23",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 23,
+    titre: "Troisième pilier : sept trajets, en commençant par Ṣafā",
+    titre_ar: "ثُمَّ السَّعْيُ سَبْعًا بَيْنَ الصَّفَا وَالْمَرْوَةِ مِنْهُ الْبَدْءُ مَرَّةً وَالْعَوْدُ أُخْرَى",
+    objectif: "Savoir faire et compter les sept trajets entre Ṣafā et Marwa.",
+    matn: "ثُمَّ السَّعْيُ سَبْعًا بَيْنَ الصَّفَا وَالْمَرْوَةِ مِنْهُ الْبَدْءُ مَرَّةً وَالْعَوْدُ أُخْرَى",
+    regle_pratique: "Fais sept trajets entre Ṣafā et Marwa, en commençant par Ṣafā. L'aller compte pour un, le retour pour un autre : tu finis donc à Marwa. C'est un pilier du pèlerinage et de la ʿoumra : il ne doit pas en manquer un seul mètre.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "S'il manque un trajet, ou même un bout de trajet, on revient le faire, même de son pays. Un premier trajet commencé à Marwa ne compte pas."
+    },
+    explication: "Beaucoup de gens se trompent ici, et on les comprend : aller et revenir, est-ce un, ou deux ? C'est deux. Ṣafā vers Marwa : un. Marwa vers Ṣafā : deux. Compte sur tes doigts, et tu verras que le septième s'arrête à Marwa. Si tu finis à Ṣafā, quelque chose a mal tourné ! Faut-il grimper jusqu'en haut des deux collines ? C'est bien, mais ce n'est pas exigé ; il faut seulement parcourir toute la distance. Et entre les deux, tu peux souffler, t'asseoir un instant, repartir. Même sans ablutions, ces trajets restent bons. L'important est de ne rien couper.",
+    aqwal: [
+      { auteur: "L'école (par al-Ḥaṭṭāb)", avis: "C'est un pilier ; celui qui en laisse même une coudée revient de son pays.", statut: "non_precise" },
+      { auteur: "Mālik (par Ibn al-Qaṣṣār, cité par al-Ḥaṭṭāb)", avis: "C'est obligatoire, mais une bête le remplace pour celui qui est rentré. Al-Lakhmī et Ibn Rushd l'expliquent comme une souplesse, à cause du désaccord entre savants.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "On n'est pas tenu de coller ses talons à la colline : il suffit de l'atteindre.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Celui qui s'assoit un peu continue ; s'il reste longtemps, il recommence.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَالْبَدْءُ مِنْ الصَّفَا إلَى الْمَرْوَةِ شَوْطٌ وَالْعَوْدُ إلَى الصَّفَا شَوْطٌ آخَرُ », l'aller est un trajet, le retour en est un autre (al-Dardīr). C'est le troisième pilier.",
+    tarjih_hattab: "Al-Ḥaṭṭāb rappelle deux conditions que Khalīl ne cite pas : faire les trajets à la suite des tours, et à la suite les uns des autres. Une petite coupure est pardonnée.",
+    tanbihat: [
+      "Acheter, vendre, bavarder pendant ses trajets : mieux vaut éviter ; si c'est bref, on continue (al-Moudawwana, par al-Ḥaṭṭāb).",
+      "Une femme dont les règles commencent après les tours et les deux rakʿas fait quand même ses trajets (Sanad, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Raoul arrive en haut de Ṣafā, essoufflé, triomphant. « Sept ! » Il lève les bras. Sa petite-fille Fanny, neuf ans, ne lève rien du tout. « Papi, on est à Ṣafā. » « Oui, et alors ? » « On est partis de Ṣafā. Sept, c'est impair. On devrait être de l'autre côté. » Raoul baisse un bras. Puis l'autre. Il regarde Marwa, tout là-bas. « Tu es sûre ? » « On l'a fait en classe, les pairs et les impairs. » Il soupire si fort qu'un inconnu se retourne en souriant. « Six, alors. » « Six », dit Fanny. Et elle lui tend sa main pour le dernier.",
+    erreurs_frequentes: [
+      "Compter l'aller et le retour pour un seul trajet, et en faire quatorze.",
+      "Commencer par Marwa et compter ce premier trajet."
+    ],
+    termes: [
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "شَوْط", translit: "chawt", def: "Un tour complet de la Kaʿba, ou un trajet entre Ṣafā et Marwa." },
+      { ar: "رُكْن", translit: "roukn", def: "Pilier : partie constitutive d'un acte, à l'intérieur de celui-ci, au contraire de la condition." }
+    ],
+    quiz: [
+      { q: "Tu vas de Ṣafā à Marwa, puis tu reviens à Ṣafā. Combien de trajets as-tu faits ?", choix: ["Deux", "Un", "Un et demi", "Quatre"], bonne: 0, explication: "« وَأَنَّهُ يَحْسِبُ ذَلِكَ شَوْطًا، وَيَحْسِبُ الْعَوْدَ شَوْطًا آخَرَ » (al-Ḥaṭṭāb)." },
+      { q: "Quelqu'un a commencé par Marwa. Que vaut ce premier trajet ?", choix: ["Il compte double", "Il compte", "Il compte pour une moitié", "Il ne compte pas"], bonne: 3, explication: "« فَإِنْ بَدَأَ مِنْ الْمَرْوَةِ لَمْ يُعْتَدَّ بِذَلِكَ الشَّوْطِ الْأَوَّلِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : au quatrième trajet, Raoul s'assoit deux minutes sur un banc pour reposer ses genoux. Que fait-il ensuite ?", choix: ["Il recommence tout", "Il reprend au quatrième", "Il sacrifie une bête", "Il refait aussi ses tours"], bonne: 1, explication: "« وَإِنْ جَلَسَ … شَيْئًا خَفِيفًا فَلَا شَيْءَ عَلَيْهِ » (al-Moudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "84–87" },
+    alertes: [
+      "Texte de Mawāhib (569/1193) : « وَأَنَّ الْقَوْلَ بِالرُّجُوعِ مُرَاعَاةً لِلْخِلَافِ » (« l'avis qu'il revient tient compte du désaccord ») ; lire « بِعَدَمِ الرُّجُوعِ », « qu'il ne revient pas », d'après les lignes d'avant (n° 2290). Le sens s'inverse.",
+      "Texte de Mawāhib (569/1195–1196) : au milieu d'une phrase d'al-Moudawwana sur les trajets, l'édition en ligne insère un long passage sur les lieux où l'on se met en état de pèlerinage. Ce passage est une répétition de la page 569/1148, où il est à sa place ; la phrase reprend à la page suivante (n° 2291). Nous ne l'avons pas utilisé.",
+      "Texte de Mawāhib (569/1195) : « بَيْنَ طُهْرَانَيْ سَعْيِهِ » ; lire « ظَهْرَانَيْ », « au milieu de ses trajets » (n° 2292). Le sens change.",
+      "La prière commence pendant les trajets : ʿUlaysh et al-ʿAdawī disent de ne pas s'arrêter, parce que le lieu était alors en dehors de la mosquée. Nous n'en tirons pas de règle pour les lieux d'aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 34 (Shamela 21604, page 584) ; témoins : al-Kharashī et al-ʿAdawī (91/671–672) ; al-Mawwāq (21611/1175–1176) ; ʿUlaysh (21614/772) ; at-Tawḍīḥ (14442/1086, 1090–1091)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-24",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 24,
+    titre: "Les trajets ne comptent qu'après des tours",
+    titre_ar: "وَصِحَّتُهُ بِتَقَدُّمِ طَوَافٍ",
+    objectif: "Savoir ce qui doit venir avant les sept trajets.",
+    matn: "وَصِحَّتُهُ بِتَقَدُّمِ طَوَافٍ",
+    regle_pratique: "Ne fais jamais tes trajets entre Ṣafā et Marwa sans avoir d'abord fait sept tours de la Kaʿba. Des trajets faits sans tours avant eux ne comptent pas du tout.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Ces trajets sont nuls : on fait ses tours, puis on refait ses trajets."
+    },
+    explication: "L'ordre ne se discute pas : la Kaʿba d'abord, les collines ensuite. Là-dessus, pas la moindre dispute entre les savants de l'école. Les trajets sont comme la réponse à une question : sans la question, la réponse flotte dans le vide. Quels tours, alors ? N'importe lesquels suffisent pour que les trajets existent : les tours de l'arrivée, le grand tour, ceux de la ʿoumra, même des tours faits en plus. Attention quand même. « Exister » et « être parfait », ce sont deux choses. Avec des tours faits en plus, il reste un problème à régler ; c'est la fiche suivante.",
+    aqwal: [
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "Les trajets doivent venir après des tours : tous sont d'accord.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par Ibn ʿArafa, cité par al-Ḥaṭṭāb)", avis: "Il n'est pas exigé que ces tours soient obligatoires.", statut: "mashhur" },
+      { auteur: "Ibn ʿAbd al-Ḥakam (par al-Ḥaṭṭāb)", avis: "Il faut que ces tours soient obligatoires.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la condition est qu'il y ait des tours avant, « أَيَّ طَوَافٍ كَانَ وَلَوْ نَفْلًا », n'importe lesquels, même faits en plus (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "« On commence par Ṣafā, propose Didier, il n'y a personne ! » Il a raison, c'est presque désert. En bas, autour de la Kaʿba, une mer de têtes. Louise réfléchit, elle est tentée. Puis elle lui demande : « Quand tu vas voir ta mère, tu commences par le jardin ? » « Non, je commence par... » Il s'arrête. « Par elle. » « Eh bien voilà. » Ils descendent vers la foule. Au premier passage devant la porte de la Kaʿba, Didier marmonne quelque chose. « Tu disais ? » « Rien, dit-il. Je lui disais bonjour. »",
+    erreurs_frequentes: [
+      "Faire ses trajets d'abord, parce qu'il y a moins de monde.",
+      "Refaire des tours après, en pensant que cela rattrape des trajets faits avant."
+    ],
+    termes: [
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." }
+    ],
+    quiz: [
+      { q: "Que doit-on faire avant les trajets entre Ṣafā et Marwa ?", choix: ["Aller à ʿArafa", "Se raser", "Sept tours de la Kaʿba", "Dormir à Minā"], bonne: 2, explication: "« أَنَّ شَرْطَ صِحَّةِ السَّعْيِ أَنْ يَتَقَدَّمَهُ طَوَافٌ » (al-Ḥaṭṭāb)." },
+      { q: "Que valent des trajets faits sans aucun tour avant eux ?", choix: ["Rien", "La moitié", "Tout, avec une bête", "Tout, avec une aumône"], bonne: 0, explication: "« فَلَوْ سَعَى مِنْ غَيْرِ طَوَافٍ لَمْ يَجْزِهِ ذَلِكَ السَّعْيُ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le voisin de Didier a fait ses sept trajets, puis ses sept tours. Il est encore là. Que lui manque-t-il ?", choix: ["Rien", "Une bête", "Un tour", "Refaire ses trajets, après ses tours"], bonne: 3, explication: "« فَإِنْ سَعَى مِنْ غَيْرِ تَقَدُّمِ طَوَافٍ كَانَ ذَلِكَ السَّعْيُ بَاطِلًا » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "85" },
+    alertes: [
+      "Texte de Mawāhib (569/1194) : « وَيَكْفِي فِيهِ أَيُّ طَوَافٍ كَانَ » (« et n'importe quels tours suffisent ») ; lire « أَوْ يَكْفِي », « ou bien suffisent-ils ? » : ce sont les deux avis d'un désaccord (14442/1087) (n° 2293). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 34 (Shamela 21604, page 584) ; témoins : al-Kharashī (91/672) ; al-Mawwāq (21611/1176–1177) ; ʿUlaysh (21614/772–773) ; at-Tawḍīḥ (14442/1087)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-24b",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 24,
+    titre: "Et ces tours doivent être faits comme obligatoires",
+    titre_ar: "وَنَوَى فَرْضِيَّتَهُ وَإِلَّا فَدَمٌ",
+    objectif: "Savoir après quels tours faire ses trajets pour ne rien devoir.",
+    matn: "وَنَوَى فَرْضِيَّتَهُ وَإِلَّا فَدَمٌ",
+    regle_pratique: "Fais tes trajets juste après des tours obligatoires de ton pèlerinage ou de ta ʿoumra, en sachant qu'ils le sont. Si tu les as faits après des tours en plus, fais des tours obligatoires, puis refais tes trajets. Si tu es déjà loin de La Mecque, tes trajets restent bons, mais tu dois une bête.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Tant que l'on est à La Mecque ou tout près, on refait des tours obligatoires et ses trajets. Une fois loin, on doit une bête."
+    },
+    explication: "Pas de panique sur le mot « en sachant ». Personne ne te demande de réciter dans ta tête : « ceci est obligatoire ». Al-Ḥaṭṭāb prend l'exemple de la prière de midi : tu la fais sans te répéter qu'elle est obligatoire, et elle est bonne. Il suffit de le savoir. Et si tu te disais « ces tours de l'arrivée sont une sunna » ? Tout dépend de ce que tu entends par là. Si tu sais qu'on ne peut pas les laisser sans rien devoir, le mot importe peu. Mais si tu pensais « je les fais si je veux », alors, pour toi, c'étaient des tours en plus. Et il faut recommencer.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "Celui qui a fait ses premiers tours sans penser ni « obligatoire » ni « en plus » les refait, avec ses trajets ; une fois loin, c'est valable, avec une bête, « et la bête est ici légère ».", statut: "non_precise" },
+      { auteur: "Khalīl, dans son Mansik (par ʿUlaysh)", avis: "Il n'est pas exigé que ces tours soient obligatoires pour que les trajets soient valables.", statut: "mashhur" },
+      { auteur: "al-Kharashī", avis: "Avoir en tête que c'est obligatoire est une sunna. Al-ʿAdawī répond : si l'on doit une bête sans cela, c'est une obligation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : ce n'est pas une condition pour que les trajets soient valables, mais « شَرْطٌ لِعَدَمِ إعَادَتِهِ وَعَدَمِ تَرَتُّبِ دَمٍ عَلَيْهِ », pour ne pas avoir à les refaire ni à donner une bête (al-Dardīr).",
+    tarjih_hattab: "La phrase de Khalīl semble dire « une bête, et voilà ». Al-Ḥaṭṭāb corrige : on demande d'abord de refaire, tant que l'on est proche.",
+    tanbihat: [
+      "« Obligatoires » comprend ici les tours de l'arrivée, le grand tour et les tours de la ʿoumra (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "« Moi, les tours de l'arrivée, je les ai faits pour le plaisir, raconte Hugo. C'est facultatif, non ? » Autour de la table, les fourchettes s'arrêtent. « Facultatif ? » répète Martine. « Ben... je croyais. » « Et tes trajets, tu les as faits après ? » « Juste après. » Elle pose son verre. Elle a la voix douce des gens qui annoncent une corvée. « Tu les as faits après des tours que tu pensais libres. » Hugo comprend lentement. « Je refais tout ? » « Ce soir, avec moi. » Il finit ses lentilles. « Bon. Au moins, ce soir, je saurai ce que je fais. »",
+    erreurs_frequentes: [
+      "Croire que les tours de l'arrivée sont au choix.",
+      "S'inquiéter parce qu'on n'a pas pensé, sur le moment, au mot « obligatoire »."
+    ],
+    termes: [
+      { ar: "طَوَافُ الْقُدُومِ", translit: "tawâfou l-qoudoûm", def: "Les tours de l'arrivée : les premiers sept tours de la Kaʿba, faits par celui qui arrive pour le pèlerinage." },
+      { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." },
+      { ar: "تَطَوُّع", translit: "tatawwouʿ", def: "Acte d'adoration volontaire, que l'on fait en plus de ce qui est obligatoire." }
+    ],
+    quiz: [
+      { q: "Tu as fait tes trajets après des tours en plus. Tu es toujours à La Mecque. Que fais-tu ?", choix: ["Rien", "Des tours obligatoires, puis mes trajets", "Une bête, et c'est fini", "Seulement les trajets"], bonne: 1, explication: "« فَإِنْ لَمْ يَتَبَاعَدْ رَجَعَ فَطَافَ وَسَعَى » (al-Moudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Tu savais que tes tours de l'arrivée étaient obligatoires, mais tu n'y as pas pensé sur le moment. Est-ce grave ?", choix: ["Oui, il faut recommencer", "Oui, il faut une bête", "Non", "Oui, si c'était la nuit"], bonne: 2, explication: "« فَإِنْ كَانَ يَعْلَمُ أَنَّهُ وَاجِبٌ فَهَذَا لَا يَضُرُّ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : un ami de Hugo, dans le même cas que lui, est rentré chez lui depuis des mois. Que doit-il ?", choix: ["Une bête", "Revenir tout de suite", "Refaire son pèlerinage", "Rien du tout"], bonne: 0, explication: "« أَجْزَأَهُ ذَلِكَ، وَعَلَيْهِ دَمٌ، وَالدَّمُ فِي هَذَا خَفِيفٌ » (al-Moudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "85–87" },
+    alertes: [
+      "Mawāhib écrit « فَرِيضَتَهُ » ; nous gardons « فَرْضِيَّتَهُ », comme les autres. Même sens (n° 2149).",
+      "Texte de ʿUlaysh (21614/773) : « فَفِي قَوْلِهِ وَالْإِقْدَامُ مُسَامَحَةٌ » (« dans ses mots “et l'audace” ») ; lire « وَإِلَّا فَدَمٌ », « sinon, une bête », les mots de Khalīl (al-Dasūqī, 21604/585) (n° 2294). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 34–35 (Shamela 21604, pages 584–585) ; témoins : al-Kharashī et al-ʿAdawī (91/672) ; al-Mawwāq (21611/1176–1177) ; ʿUlaysh (21614/773) ; at-Tawḍīḥ (14442/1087)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-25",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 25,
+    titre: "Les tours de la ʿoumra n'étaient pas valables : on revient les faire, toujours en état de pèlerinage",
+    titre_ar: "وَرَجَعَ إنْ لَمْ يَصِحَّ طَوَافُ عُمْرَةٍ حِرْمًا وَافْتَدَى لِحَلْقِهِ",
+    objectif: "Savoir que faire si les tours de sa ʿoumra n'étaient pas valables.",
+    matn: "وَرَجَعَ إنْ لَمْ يَصِحَّ طَوَافُ عُمْرَةٍ حِرْمًا وَافْتَدَى لِحَلْقِهِ",
+    regle_pratique: "Tu découvres que les tours de ta ʿoumra ne comptaient pas, par exemple parce que tu n'avais pas tes ablutions ? Tu es toujours en état de pèlerinage. Remets ta tenue, reviens, même de ton pays, refais les tours et les trajets, et rase-toi de nouveau.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "On reste en état de pèlerinage tant que l'on n'a pas refait ses tours et ses trajets. On doit une compensation si l'on s'était rasé, habillé ou parfumé."
+    },
+    explication: "C'est dur à entendre, alors disons-le doucement : tu croyais être sorti, et la porte ne s'était jamais ouverte. Ta ʿoumra n'est pas perdue, elle est en pause. Il te reste une seule chose d'elle : l'état de pèlerinage, dans lequel tu es encore. Alors tu reviens comme tu étais parti. Et ce que tu as fait entre-temps, te raser, remettre une chemise, tu l'as fait sans le savoir dans un état où c'est interdit : cela demande une compensation. Une seule peut suffire pour plusieurs gestes, si tu croyais que tout était permis. Moralité : vérifie tes ablutions avant d'entrer. Trente secondes au robinet valent un voyage.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Il revient en état de pèlerinage, comme s'il n'avait pas fait ses tours ; s'il s'était rasé, il doit une compensation.", statut: "non_precise" },
+      { auteur: "al-Mawwāziyya (par al-Ḥaṭṭāb)", avis: "S'il a eu des rapports conjugaux entre-temps, il termine cette ʿoumra, la refait, et offre une bête.", statut: "non_precise" },
+      { auteur: "Ibn Yoūnous (par al-Ḥaṭṭāb)", avis: "S'il s'est parfumé, il doit une compensation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il revient de n'importe quel endroit de la terre, « مُحْرِمًا مُتَجَرِّدًا عَنْ الْمَخِيطِ », en état de pèlerinage et sans vêtement cousu ; il se rase une seconde fois, car la première ne comptait pas (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb félicite Khalīl d'avoir écrit « n'est pas valable », sans parler seulement des ablutions : la règle vaut pour toute condition manquante.",
+    tanbihat: [
+      "S'il avait fait depuis d'autres tours, suivis de trajets, cela lui suffit et il ne revient pas ; mais il doit une bête s'il est loin (al-Kharashī, al-Dasūqī).",
+      "Rapports conjugaux entre-temps : il refait la ʿoumra depuis le lieu où il avait commencé la première (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Il est minuit chez Estelle, à trois mille kilomètres de La Mecque. Elle se redresse d'un coup dans son lit. « Je m'étais endormie dans le car. » Alban grogne. « Quel car ? » « Le car, juste avant les tours ! Je me suis endormie, et je suis allée tourner directement. » Il s'assoit à son tour. Ils cherchent ensemble le souvenir d'un robinet, d'une serviette, de n'importe quoi. Rien. Le lendemain, elle téléphone à un savant ; elle sort la tenue de l'armoire, elle pleure un peu dessus. Alban, lui, a ouvert l'ordinateur. « Mardi, il y a un départ. » « Tu viens ? » « Quelle question. »",
+    erreurs_frequentes: [
+      "Se dire qu'une ʿoumra finie est finie, même sans ablutions.",
+      "Recommencer une nouvelle ʿoumra au lieu de terminer la première."
+    ],
+    termes: [
+      { ar: "عُمْرَة", translit: "ʿoumra", def: "Visite de la Kaʿba : les sept tours et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage, sans se tenir à ʿArafa." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Les tours de ta ʿoumra n'étaient pas valables. Dans quel état es-tu ?", choix: ["Libre de tout", "Libre, sauf le vendredi", "Puni pour un an", "Toujours en état de pèlerinage"], bonne: 3, explication: "« فَإِنَّهُ يَرْجِعُ مُحْرِمًا لِبَقَائِهِ عَلَى إحْرَامِهِ » (al-Kharashī)." },
+      { q: "Tu t'étais rasé la tête en croyant avoir fini. Que dois-tu pour cela ?", choix: ["Une compensation, et te raser de nouveau à la fin", "Rien", "Deux bêtes", "Une nouvelle ʿoumra"], bonne: 0, explication: "« وَافْتَدَى لِحَلْقِهِ » (Khalīl)." },
+      { q: "Mise en situation : une amie d'Estelle, dans le même cas, avait refait depuis des tours en plus, puis des trajets, avant de rentrer. Doit-elle revenir ?", choix: ["Oui, tout de suite", "Oui, dans l'année", "Non, mais elle doit une bête, puisqu'elle est loin", "Non, et elle ne doit rien"], bonne: 2, explication: "« فَيُجْزِئُ وَلَا يَرْجِعُ لَكِنْ عَلَيْهِ دَمٌ إنْ تَبَاعَدَ عَنْ مَكَّةَ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "87" },
+    alertes: [
+      "Mawāhib écrit « طَوَافُ عُمْرَتِهِ حَرَامًا » et ne donne pas la fin de la phrase ; nous gardons le texte d'al-Dardīr et de ʿUlaysh (n° 2150).",
+      "Texte de ʿUlaysh (21614/773) : « مُتَجَرِّدًا مِنْ الْمُحِيطِ » (« dépouillé de ce qui l'entoure ») ; lire « الْمَخِيطِ », « du vêtement cousu » (569/1196) (n° 2295). Le sens change.",
+      "Texte d'al-Kharashī (91/673) : « ثُمَّ يَقْضِيهَا … وَيَفْتَدِي » (« et il donne une compensation ») ; lire « وَيُهْدِي », « et il offre une bête » (al-Dardīr, 21604/585) (n° 2296). Le sens change.",
+      "Texte d'al-Kharashī (91/673) : « وَأَعَادَهُ إنْ لَمْ يُصَادِفْ مَحَلًّا » (« il se rase de nouveau si la première fois ne comptait pas ») ; lire « إذْ », « puisque » (al-Dardīr, 21604/585) (n° 2297). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 35 (Shamela 21604, page 585) ; témoins : al-Kharashī et al-ʿAdawī (91/672–673) ; al-Mawwāq (21611/1177–1178) ; ʿUlaysh (21614/773–774) ; at-Tawḍīḥ (14442/1065)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-26",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 26,
+    titre: "S'il avait entre-temps commencé un pèlerinage, il a réuni les deux",
+    titre_ar: "وَإِنْ أَحْرَمَ بَعْدَ سَعْيِهِ بِحَجٍّ فَقَارِنٌ",
+    objectif: "Savoir ce que l'on est devenu si l'on a commencé un pèlerinage après une ʿoumra mal faite.",
+    matn: "وَإِنْ أَحْرَمَ بَعْدَ سَعْيِهِ بِحَجٍّ فَقَارِنٌ",
+    regle_pratique: "Les tours de ta ʿoumra n'étaient pas valables, et tu avais ensuite commencé ton pèlerinage sans le savoir ? Ton pèlerinage est bon. Mais les deux se sont réunis : tu es comme celui qui a fait la ʿoumra et le pèlerinage ensemble, et tu dois la bête prévue pour cela.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Il doit la bête due par celui qui réunit la ʿoumra et le pèlerinage."
+    },
+    explication: "C'est presque une bonne nouvelle. Reprenons. Ta ʿoumra n'avait plus que son point de départ : l'état de pèlerinage. Des tours nuls, des trajets nuls après eux. Et là-dessus, tu as mis l'intention du pèlerinage. Or, ajouter un pèlerinage à une ʿoumra dont on n'a pas encore fait les tours, c'est permis ; tu connais même le nom de cela, c'est réunir les deux. Tu l'as fait sans t'en rendre compte. Les gestes du pèlerinage serviront donc pour les deux. Pas de retour, pas de ʿoumra à refaire. Seulement une bête. Et si c'était une seconde ʿoumra que tu avais commencée ? En la finissant, tu as fini la première.",
+    aqwal: [
+      { auteur: "Khalīl, dans at-Tawḍīḥ", avis: "Il réunit les deux, parce qu'il a ajouté le pèlerinage avant que les tours de la ʿoumra soient valables ; il doit la bête.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "S'il a commencé et fini une seconde ʿoumra, il est sorti de la première par la même occasion.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Ḥaqq (par al-Ḥaṭṭāb)", avis: "S'il n'avait oublié que les deux rakʿas, il n'a pas réuni les deux. Ibn Yoūnous dit que c'est juste.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَقَارِنٌ », il a réuni les deux, car ses tours nuls sont comme s'ils n'existaient pas (al-Dardīr). Al-Dasūqī : il doit donc la bête.",
+    tarjih_hattab: "Al-Ḥaṭṭāb écrit seulement que la règle est claire, puis ajoute le cas des deux rakʿas oubliées, où l'on hésite entre deux avis.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "« Donc je suis quoi, exactement ? » Octave a besoin que les choses aient un nom. Rachel a dessiné deux ronds sur la nappe en papier. « Ça, ta ʿoumra. Tours sans ablutions, donc... » Elle gomme avec son doigt. « Ça, ton pèlerinage, commencé trois jours après. » Elle regarde les deux ronds, puis en trace un grand, autour. « Tu as réuni les deux. » « Sans le vouloir ? » « Sans le vouloir. » Octave étudie le dessin un long moment. « Et je dois ? » « Une bête. » Il plie la nappe en quatre et la range dans sa poche. « Je la garde. C'est mon certificat. »",
+    erreurs_frequentes: [
+      "Croire que le pèlerinage est nul parce que la ʿoumra d'avant l'était.",
+      "Refaire la ʿoumra après coup, alors qu'elle est comprise dans le pèlerinage."
+    ],
+    termes: [
+      { ar: "قِرَان", translit: "qirân", def: "Réunir la ʿoumra et le pèlerinage en une seule fois, par l'intention." },
+      { ar: "إِرْدَافُ الْحَجِّ", translit: "irdâfou l-hajj", def: "Ajouter un pèlerinage à une ʿoumra que l'on a déjà commencée ; on réunit alors les deux." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Pourquoi dit-on que les deux se sont réunis ?", choix: ["Parce qu'il l'a crié", "Parce que ses tours nuls ne comptaient pas : le pèlerinage est venu s'ajouter à une ʿoumra encore ouverte", "Parce qu'il est venu de loin", "Parce qu'il a payé deux fois"], bonne: 1, explication: "« لِأَنَّ طَوَافَهُ الْفَاسِدَ كَالْعَدَمِ » (al-Dardīr)." },
+      { q: "Que doit-il de ce fait ?", choix: ["Deux pèlerinages", "Un jour de jeûne", "Rien", "La bête de celui qui réunit les deux"], bonne: 3, explication: "« وَحِينَئِذٍ يَلْزَمُهُ دَمُ الْقِرَانِ » (al-Dasūqī)." },
+      { q: "Mise en situation : le frère d'Octave avait raté les tours d'une première ʿoumra, puis en a fait une seconde, bien complète. Où en est-il ?", choix: ["En sortant de la seconde, il est sorti de la première", "Il doit revenir pour la première", "Il doit en faire une troisième", "Il est encore en état de pèlerinage"], bonne: 0, explication: "« كَانَ تَحَلُّلُهُ مِنْ الثَّانِيَةِ تَحَلُّلًا مِنْ الْأُولَى » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "87–88" },
+    alertes: [
+      "Mawāhib écrit « فَقَارَنَ » ; nous gardons « فَقَارِنٌ ». Même sens (n° 2151).",
+      "Texte d'al-ʿAdawī (91/673) : « إنْ حَلَّ مِنْ عَرَفَةَ فِي أَشْهُرِ الْحَجِّ » (« s'il est sorti de ʿArafa ») ; lire « مِنْ عُمْرَةٍ », « de sa ʿoumra » (al-Dasūqī, 21604/585) (n° 2298). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 35 (Shamela 21604, page 585) ; témoins : al-Kharashī et al-ʿAdawī (91/673) ; al-Mawwāq (21611/1178) ; ʿUlaysh (21614/774) ; at-Tawḍīḥ (14442/1065)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-27",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 27,
+    titre: "On revient aussi pour les tours de l'arrivée, si les trajets en dépendaient",
+    titre_ar: "كَطَوَافِ الْقُدُومِ إنْ سَعَى بَعْدَهُ وَاقْتَصَرَ",
+    objectif: "Savoir que faire si les tours de l'arrivée n'étaient pas valables.",
+    matn: "كَطَوَافِ الْقُدُومِ إنْ سَعَى بَعْدَهُ وَاقْتَصَرَ",
+    regle_pratique: "Tes tours de l'arrivée n'étaient pas valables, et tu avais fait tes trajets juste après ? Ces trajets ne comptent pas non plus. Si tu ne les as pas refaits après le grand tour, tu dois revenir, même de ton pays : tu refais le grand tour, puis les trajets.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Il manque un pilier, les trajets : on revient les faire. Si on les avait déjà refaits après le grand tour, on ne doit rien, pas même une bête."
+    },
+    explication: "Regarde bien pourquoi l'on revient. Ce n'est pas pour les tours de l'arrivée : ils se réparent, et leur moment est passé. C'est pour les trajets, qui sont tombés avec eux, comme deux dominos. Or les trajets sont un pilier. Une fois là-bas, on ne refait pas les tours de l'arrivée, puisqu'on est arrivé depuis longtemps ! On refait le grand tour, et on y accroche les trajets. Bonne nouvelle : si tu avais, sans raison spéciale, refait tes trajets après le grand tour, tout est réparé. Et si tu découvres l'erreur avant de quitter La Mecque, il suffit d'y retourner ce soir.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Il revient faire des tours et ses trajets, même si le grand tour, lui, était valable.", statut: "non_precise" },
+      { auteur: "Ibn Yoūnous (par al-Ḥaṭṭāb)", avis: "S'il avait refait ses trajets après le grand tour sans connaître l'erreur, cela lui suffit une fois rentré ; il doit une bête, légère.", statut: "non_precise" },
+      { auteur: "Certains de ses compagnons (par Ibn Yoūnous, cité par al-Ḥaṭṭāb)", avis: "Cela ne lui suffit pas : on ne fait pas de trajets « en plus ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَالرُّجُوعُ فِي الْحَقِيقَةِ لَيْسَ لِلْقُدُومِ بَلْ لِلسَّعْيِ », il revient en réalité non pour les tours de l'arrivée, mais pour les trajets (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb précise l'intention à mettre au retour : celle du grand tour, car le moment des tours de l'arrivée s'est achevé à ʿArafa.",
+    tanbihat: [
+      "S'il avait refait ses trajets après des tours en plus, et non après le grand tour, il ne revient pas, mais il doit une bête (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Corinne tient un petit carnet. Jour par jour, tout y est : les repas, les prix, les ampoules. « Mardi, tours de l'arrivée, puis trajets. » Elle relit la ligne d'au-dessus. « Mardi, sieste dans le hall. » Elle relit encore. Sieste. Tours. Aucune ligne « ablutions ». Son mari Simon regarde par-dessus son épaule, et il a vu, lui aussi. « Et après ʿArafa ? » demande-t-il vite. Elle tourne les pages, les mains un peu froides. Dimanche. Grand tour. Et, en dessous, de sa propre écriture : « Refait les trajets avec maman, elle ne voulait pas y aller seule. » Corinne ferme les yeux. « Merci, maman. »",
+    erreurs_frequentes: [
+      "Revenir et refaire des tours « de l'arrivée ».",
+      "Croire qu'une bête remplace les trajets manquants."
+    ],
+    termes: [
+      { ar: "طَوَافُ الْقُدُومِ", translit: "tawâfou l-qoudoûm", def: "Les tours de l'arrivée : les premiers sept tours de la Kaʿba, faits par celui qui arrive pour le pèlerinage." },
+      { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." }
+    ],
+    quiz: [
+      { q: "Pourquoi revient-on, en réalité ?", choix: ["Pour les tours de l'arrivée", "Pour ʿArafa", "Pour les trajets entre Ṣafā et Marwa", "Pour se raser"], bonne: 2, explication: "« وَفِي الْحَقِيقَةِ إنَّمَا يَرْجِعُ لِلسَّعْيِ » (al-Ḥaṭṭāb)." },
+      { q: "Au retour, quels tours fait-on avant les trajets ?", choix: ["Ceux de l'arrivée", "Le grand tour", "Ceux de l'adieu", "Aucun"], bonne: 1, explication: "« وَيَنْوِي بِطَوَافِهِ … طَوَافَ الْإِفَاضَةِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : une voisine de Corinne découvre que ses tours de l'arrivée étaient nuls. Elle le savait déjà avant le grand tour, et a refait ses trajets après lui. Que doit-elle ?", choix: ["Revenir", "Une bête", "Deux bêtes", "Rien"], bonne: 3, explication: "« فَلَا شَيْءَ عَلَيْهِ، وَلَا يَلْزَمُهُ دَمٌ لِتَرْكِ طَوَافِ الْقُدُومِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "88" },
+    alertes: [
+      "Dans l'exemple, la mère de Corinne l'a emmenée aux trajets sans connaître l'erreur : c'est le cas discuté par Ibn Yoūnous, qui le juge suffisant une fois rentré, avec une bête légère.",
+      "Texte de ʿUlaysh (21614/774) : « إعَادَةُ السَّعْيِ يُعِدْ طَوَافَ الْإِفَاضَةِ » (« refaire les trajets, il refait le grand tour ») ; lire « بَعْدَ », « refaire les trajets après le grand tour » (569/1198) (n° 2299). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 35 (Shamela 21604, page 585) ; témoins : al-Kharashī et al-ʿAdawī (91/673) ; al-Mawwāq (21611/1179) ; ʿUlaysh (21614/774) ; at-Tawḍīḥ (14442/1064)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-28",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 28,
+    titre: "Et pour le grand tour, sauf si l'on en a fait d'autres depuis",
+    titre_ar: "وَالْإِفَاضَةِ إلَّا أَنْ يَتَطَوَّعَ بَعْدَهُ وَلَا دَمَ",
+    objectif: "Savoir que faire si le grand tour n'était pas valable.",
+    matn: "وَالْإِفَاضَةِ إلَّا أَنْ يَتَطَوَّعَ بَعْدَهُ وَلَا دَمَ",
+    regle_pratique: "Ton grand tour n'était pas valable ? Tu reviens le faire, même de ton pays. Une exception : si, après lui, tu avais fait d'autres tours valables, comme ceux de l'adieu, ils prennent sa place une fois que tu es rentré. Tu ne reviens pas, et tu ne dois aucune bête.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Sans autres tours valables après lui, il manque un pilier : on revient. Si l'on est encore à La Mecque, on refait le grand tour dans tous les cas."
+    },
+    explication: "Voilà une des plus belles douceurs du livre du pèlerinage. Ailleurs, un acte en plus ne remplace pas un acte obligatoire : deux rakʿas de plus ne rattrapent pas la prière de l'aube oubliée. Mais dans le pèlerinage, si. Pourquoi ? Parce que ton intention du premier jour couvre tout, du début à la fin, comme un grand manteau. Ces tours d'adieu, tu les as faits dans ton pèlerinage ; et comme il manquait le grand tour, ils se glissent à sa place. À une condition : que tu n'aies rien su. Celui qui sait qu'il lui manque le grand tour, et fait quand même des tours d'adieu, ne peut pas compter dessus.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Celui qui a fait son grand tour sans ablutions revient, sauf s'il a fait depuis des tours en plus : ils suffisent.", statut: "mashhur" },
+      { auteur: "Ibn ʿAbd al-Ḥakam (par at-Tawḍīḥ)", avis: "Ces tours en plus ne suffisent pas.", statut: "non_precise" },
+      { auteur: "Ibn Yoūnous (par al-Ḥaṭṭāb)", avis: "Dans ce cas, il ne doit pas de bête.", statut: "non_precise" },
+      { auteur: "al-Jazūlī (par al-Ḥaṭṭāb)", avis: "S'il a fait ses tours d'adieu en se souvenant que le grand tour lui manquait, ils ne suffisent pas : aucun désaccord.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : d'autres tours valables « فَيُجْزِئَهُ عَنْ الْفَرْضِ الْفَاسِدِ وَلَا يَرْجِعَ لَهُ », suffisent, et il ne revient pas ; mais s'il est à La Mecque, on lui demande de refaire (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb pense que cette facilité est pour celui qui avait oublié, non pour celui qui le savait. Et elle vaut pour celui qui est déjà rentré.",
+    tanbihat: [
+      "Celui qui a complètement oublié le grand tour a la même règle que celui dont le grand tour était nul (Sanad, par al-Ḥaṭṭāb).",
+      "Les tours de l'arrivée, eux, ne remplacent pas le grand tour (at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Al-Kharashī et al-Dasūqī lisent dans Mawāhib que la facilité vaut même pour celui qui savait. Dans notre édition, al-Ḥaṭṭāb écrit au contraire que le plus juste est de la réserver à l'oubli."
+    ],
+    exemple: "Jocelyn n'en dort plus. Le grand tour. Il est presque certain de l'avoir fait sans ablutions, dans la bousculade, en portant sa tante. « Tu es rentré depuis deux mois », dit Roland. « Justement. » Roland verse le thé, pousse la tasse. « Et le dernier matin ? » « Le dernier matin ? » « Avant le départ. Tu m'as raconté que tu avais couru dire au revoir à la Kaʿba. Sept tours, à l'aube, lavé, rasé, tout propre. Tu en as parlé pendant une heure. » Jocelyn garde la tasse en l'air. « J'ai dit au revoir », répète-t-il. « Eh bien, dit Roland, tu as fait mieux que cela. »",
+    erreurs_frequentes: [
+      "Se croire dispensé quand on est encore à La Mecque : on refait le grand tour.",
+      "Faire exprès des tours d'adieu à la place du grand tour."
+    ],
+    termes: [
+      { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." },
+      { ar: "تَطَوُّع", translit: "tatawwouʿ", def: "Acte d'adoration volontaire, que l'on fait en plus de ce qui est obligatoire." }
+    ],
+    quiz: [
+      { q: "Ton grand tour était nul, mais tu as fait ensuite de bons tours d'adieu, sans rien savoir. Tu es rentré. Que fais-tu ?", choix: ["Rien : ils ont pris sa place", "Je reviens", "Je sacrifie une bête", "Je refais un pèlerinage"], bonne: 0, explication: "« وَيُجْزِئُهُ مَا طَافَهُ تَطَوُّعًا عَنْ طَوَافِ الْإِفَاضَةِ » (al-Ḥaṭṭāb)." },
+      { q: "Et si tu t'en aperçois avant de quitter La Mecque ?", choix: ["Rien", "Je donne une aumône", "Je refais le grand tour", "J'attends d'être rentré"], bonne: 2, explication: "« إنْ كَانَ بِمَكَّةَ طُولِبَ بِالْإِعَادَةِ » (al-Dardīr)." },
+      { q: "Mise en situation : le cousin de Jocelyn savait que son grand tour ne valait rien. Pressé, il a fait des tours d'adieu et il est parti. Que lui dis-tu ?", choix: ["C'est bon", "Il doit revenir : ces tours ne le remplacent pas", "Il doit seulement une bête", "Il doit jeûner"], bonne: 1, explication: "« إذَا طَافَ لِلْوَدَاعِ، وَهُوَ ذَاكِرٌ الْإِفَاضَةَ أَنَّهُ لَا يُجْزِئُهُ » (al-Jazūlī, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "88–89" },
+    alertes: [
+      "Mawāhib écrit « وَالْإِفَاضَةَ » ; nous gardons « وَالْإِفَاضَةِ », comme al-Dardīr (n° 2152).",
+      "Texte d'al-Mawwāq (21611/1180) : « رَجَعَ لِذَلِكَ مِنْ أَنْ يَكُونَ قَدْ طَافَ » ; il manque « بَلَدِهِ إلَّا » : « il revient de son pays, sauf s'il a fait depuis d'autres tours » (569/1197) (n° 2300). Le sens s'inverse.",
+      "Texte de Mawāhib (569/1197) : « وَقَالَ ابْنُ عَبْدِ الْحَكَمِ: لِأَنَّهَا عِبَادَةٌ » ; lire « وَقَالَهُ », « Ibn ʿAbd al-Ḥakam l'a dit aussi », c'est-à-dire que cela ne suffit pas (14442/1061) (n° 2301).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 35–36 (Shamela 21604, pages 585–586) ; témoins : al-Kharashī et al-ʿAdawī (91/673) ; al-Mawwāq (21611/1179–1181) ; ʿUlaysh (21614/774) ; at-Tawḍīḥ (14442/1061–1062)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-376 */
+  /* FIN-UNITE-377 */
 ]);
