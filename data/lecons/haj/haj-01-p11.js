@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 11 — v1.1
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 11 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p10.js — haj-01-12 (le jour de la fête), à partir de la fiche 17 ; puis haj-01-13 (les jours de Minā).
@@ -7,7 +7,10 @@
           ʿUlaysh (21614/804–806), at-Tawḍīḥ (14442/1110–1111).
    v1.1 : unité 395 — haj-01-12-25 à -27, la synthèse haj-01-12-syn, et haj-01-13-01 à -04 (Mawāhib, t. 3, p. 131–132 ;
           al-Dardīr / al-Dasūqī, t. 2, p. 48–49) (2026-12-31) ; n° 2425 ; témoins : al-Kharashī et al-ʿAdawī (91/691–692),
-          al-Mawwāq (21611/1224–1226), ʿUlaysh (21614/806–808), at-Tawḍīḥ (14442/1107–1116). */
+          al-Mawwāq (21611/1224–1226), ʿUlaysh (21614/806–808), at-Tawḍīḥ (14442/1107–1116).
+   v1.2 : unité 396 — haj-01-13-05 à -12 (Mawāhib, t. 3, p. 132–134 ; al-Dardīr / al-Dasūqī, t. 2, p. 49–50)
+          (2026-12-31) ; n° 2426 et 2427 ; témoins : al-Kharashī et al-ʿAdawī (91/691–693), al-Mawwāq (21611/1223–1228),
+          ʿUlaysh (21614/809–811), at-Tawḍīḥ (14442/1112–1121) ; fiche 13-04 complétée (at-Tawḍīḥ, 14442/1121). */
 App.data.ajouterFiches([
   /* Unité 394 — haj-01-12-17 à -24 : les retards, le malade, le rattrapage */
   {
@@ -712,7 +715,8 @@ App.data.ajouterFiches([
     tarjih_hattab: "Al-Ḥaṭṭāb : c'est la grande stèle qu'il faut avoir dépassée avant le coucher.",
     tanbihat: [
       "Tu peux changer d'avis jusqu'au dernier moment : revenu à Minā, tu peux encore décider de partir avant le coucher (al-Ḥaṭṭāb).",
-      "Tu es à La Mecque dans la journée et tu décides, avant le coucher, d'y passer la nuit ? C'est permis. Le soleil couché, il est trop tard : tu devras jeter le lendemain (al-Ḥaṭṭāb)."
+      "Tu es à La Mecque dans la journée et tu décides, avant le coucher, d'y passer la nuit ? C'est permis. Le soleil couché, il est trop tard : tu devras jeter le lendemain (al-Ḥaṭṭāb).",
+      "Tu étais déjà parti, et tu repasses par Minā, sur ta route ou pour un objet oublié ? Si le soleil s'y couche, tu peux repartir quand même (Mālik, par at-Tawḍīḥ)."
     ],
     divergences: [
       "Al-Dasūqī écrit que sortir avant le coucher n'est exigé que des gens de La Mecque, et que l'intention suffit aux autres. Al-ʿAdawī dit autre chose : l'intention suffit à celui qui n'est déjà plus à Minā. Al-Ḥaṭṭāb et al-Kharashī demandent à tous d'avoir dépassé la grande stèle ; la fiche les suit."
@@ -736,9 +740,392 @@ App.data.ajouterFiches([
     alertes: [
       "« Le deuxième jour » se compte après la fête : c'est le douzième jour du mois. Le lendemain est le troisième jour des cailloux, et le quatrième de la fête.",
       "Ces textes ne parlent pas de celui qui était en route et qu'un embouteillage a bloqué à l'intérieur de Minā. Dans ce cas, demande à un savant.",
-      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 49 (Shamela 21604, page 599) ; témoins : al-Kharashī et al-ʿAdawī (91/692) ; al-Mawwāq (21611/1225–1226)."
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 49 (Shamela 21604, page 599) ; témoins : al-Kharashī et al-ʿAdawī (91/692) ; al-Mawwāq (21611/1225–1226) ; ʿUlaysh (21614/809) ; at-Tawḍīḥ (14442/1121)."
+    ],
+    verification: "verifie"
+  },
+  /* Unité 396 — haj-01-13-05 à -12 : les dispenses, les trois stèles, le caillou et le lancer */
+  {
+    id: "haj-01-13-05",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 5,
+    titre: "Les bergers ont le droit de partir et de revenir le troisième jour",
+    titre_ar: "وَرُخِّصَ لِرَاعٍ بَعْدَ الْعَقَبَةِ أَنْ يَنْصَرِفَ وَيَأْتِيَ الثَّالِثَ فَيَرْمِيَ لِلْيَوْمَيْنِ",
+    objectif: "Savoir qui est dispensé des nuits de Minā, et comment.",
+    matn: "وَرُخِّصَ لِرَاعٍ بَعْدَ الْعَقَبَةِ أَنْ يَنْصَرِفَ وَيَأْتِيَ الثَّالِثَ فَيَرْمِيَ لِلْيَوْمَيْنِ",
+    regle_pratique: "Le berger de chameaux peut quitter Minā après la grande stèle, le jour de la fête, et ne revenir que deux jours plus tard : il jette alors les cailloux des deux jours, sans rien devoir. Si tu n'es pas dans ce cas, cette dispense n'est pas pour toi.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien : c'est une permission. S'il revient encore plus tard, il doit une bête."
+    },
+    explication: "Pendant que des milliers de pèlerins prient à Minā, qui garde leurs chameaux ? Il faut bien quelqu'un. Et ce quelqu'un est aussi un pèlerin ! Le Prophète y a pensé : va avec tes bêtes, et reviens après-demain, tu jetteras pour les deux jours. Ceux qui puisaient l'eau de Zamzam pour les autres avaient aussi leur dispense, un peu différente : la nuit seulement, car on puisait la nuit. Le jour, ils venaient jeter comme tout le monde. Tu vois la finesse ? On ne dispense pas quelqu'un de tout parce qu'il est occupé. On regarde ce que son travail l'empêche de faire, et on lui rend juste cela.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Les bergers de chameaux jettent sur la grande stèle, s'en vont, et reviennent le deuxième jour de Minā jeter pour la veille et pour le jour même. Ensuite, ils partent ou ils restent.", statut: "non_precise" },
+      { auteur: "Mouḥammad Ibn al-Mawwāz (par al-Ḥaṭṭāb)", avis: "Ils peuvent aussi venir jeter la nuit ce qu'ils ont manqué le jour.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Ceux qui donnent à boire dorment à La Mecque, viennent jeter à Minā le jour, et repartent.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَرُخِّصَ جَوَازًا لِرَاعٍ لِإِبِلٍ فَقَطْ », c'est permis au berger de chameaux seulement, qui jette pour les deux jours le troisième jour de la fête ; et celui qui donne l'eau est dispensé des nuits seulement (al-Dardīr).",
+    tarjih_hattab: "Pour al-Ḥaṭṭāb, venir jeter la nuit leur est permis à plus forte raison, et cela ne contredit personne.",
+    tanbihat: [
+      "Le « troisième jour » se compte à partir de la fête : c'est le douzième jour du mois (al-Kharashī)."
+    ],
+    divergences: [
+      "Bergers de chameaux seulement (al-Dardīr) ou bergers en général (Khalīl, tel qu'il s'exprime) : al-Dasūqī et ʿUlaysh rapportent la discussion.",
+      "Jeter la nuit : al-Ḥaṭṭāb l'accepte ; al-Dasūqī juge cet avis faible, car une dispense ne s'étend pas."
+    ],
+    exemple: "Odilon garde quarante chameaux dans un vallon où il n'y a que du vent. Il est midi. Là-bas, derrière la montagne, tout le monde jette ses cailloux. Il le sait, il entend presque les voix. Une chamelle lui mâchonne la manche. « Toi, tu t'en moques », lui dit-il. Le lendemain, un cousin vient prendre la relève. Odilon marche toute la matinée. À midi passé, il est devant la première stèle, poussiéreux, les poches pleines. Il jette pour hier. Il refait le chemin, il jette pour aujourd'hui. Un gamin l'observe, sourcils froncés. « Pourquoi vous le faites deux fois ? » « Parce qu'hier, je gardais ton chameau. »",
+    erreurs_frequentes: [
+      "Se croire dispensé parce qu'on a du travail ou un magasin.",
+      "Croire que le berger ne jette rien pour la journée manquée."
+    ],
+    termes: [
+      { ar: "رُخْصَة", translit: "roukhsa", def: "Dispense accordée par la Loi en raison d'une difficulté." },
+      { ar: "رَمْيُ الْجِمَارِ", translit: "ramyou l-jimâr", def: "Lancer des cailloux à Minā, le jour du sacrifice et les jours qui suivent." }
+    ],
+    quiz: [
+      { q: "Que fait le berger quand il revient à Minā ?", choix: ["Il ne jette plus rien", "Il jette pour les deux jours", "Il offre deux bêtes", "Il refait le grand tour"], bonne: 1, explication: "« فَيَرْمِيَ لِلْيَوْمَيْنِ » (Khalīl)." },
+      { q: "De quoi sont dispensés ceux qui puisent l'eau pour les pèlerins ?", choix: ["Des nuits à Minā, seulement", "De tous les cailloux", "De ʿArafa", "De tout"], bonne: 0, explication: "« فِي تَرْكِ الْمَبِيتِ خَاصَّةً » (al-Dardīr)." },
+      { q: "Mise en situation : le cousin d'Odilon tient une boutique à La Mecque et voudrait la même dispense. Que lui dis-tu ?", choix: ["« Bien sûr »", "« Oui, contre une bête payée d'avance »", "« Oui, un jour sur deux »", "« Non : elle est pour les bergers »"], bonne: 3, explication: "« وَمَعْلُومٌ أَنَّ الرُّخْصَةَ لَا تَتَعَدَّى مَحَلَّهَا » (al-Dasūqī) : une dispense ne s'étend pas." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "132" },
+    alertes: [
+      "Ces textes ne parlent pas des métiers d'aujourd'hui (soignants, chauffeurs, agents de sécurité). Si tu es dans ce cas, demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 49 (Shamela 21604, page 599) ; témoins : al-Kharashī et al-ʿAdawī (91/692) ; al-Mawwāq (21611/1226) ; ʿUlaysh (21614/809–810) ; at-Tawḍīḥ (14442/1121)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-06",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 6,
+    titre: "Les plus faibles peuvent quitter Mouzdalifa pendant la nuit",
+    titre_ar: "وَتَقْدِيمُ الضَّعَفَةِ فِي الرَّدِّ لِلْمُزْدَلِفَةِ",
+    objectif: "Savoir faire partir les plus fragiles avant la foule.",
+    matn: "وَتَقْدِيمُ الضَّعَفَةِ فِي الرَّدِّ لِلْمُزْدَلِفَةِ",
+    regle_pratique: "Les femmes, les enfants, les malades et ceux qui les valent peuvent quitter Mouzdalifa dans la nuit, avant la foule. C'est même recommandé pour eux. Deux conditions : s'être arrêté un moment à Mouzdalifa, et ne pas jeter ses cailloux avant l'aube.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien s'ils restent. Traverser Mouzdalifa sans s'arrêter coûte une bête, même à eux."
+    },
+    explication: "Imagine le matin de la fête. Des centaines de milliers de gens se lèvent en même temps et prennent la même route. Maintenant, imagine une grand-mère au milieu. Le Prophète a fait partir les siens en avance, dans le noir et le calme. Voilà d'où vient la règle. Ce n'est pas une petite faveur que l'on accorde en soupirant : pour eux, c'est le mieux. Al-Dasūqī va jusqu'à dire qu'ils gardent la récompense de la nuit qu'ils n'ont pas finie. On peut aussi faire l'inverse : les laisser dormir, et partir quand la route s'est vidée. L'essentiel est de ne pas les jeter dans la cohue.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "L'homme part avec l'imam, de préférence ; les femmes et les enfants peuvent partir avant ou après.", statut: "non_precise" },
+      { auteur: "Zarroūq (par al-Ḥaṭṭāb)", avis: "Il n'y a pas de mal à faire partir les faibles pendant la nuit.", statut: "non_precise" },
+      { auteur: "at-Talqīn (par al-Ḥaṭṭāb)", avis: "L'imam peut faire partir les faibles de sa famille, avec une bête. Al-Ḥaṭṭāb trouve cela difficile à comprendre.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَرُخِّصَ نَدْبًا تَقْدِيمُ الضَّعَفَةِ », c'est une dispense recommandée, pour les femmes, les enfants, les malades et ceux qui leur ressemblent ; elle ne permet pas de se passer tout à fait de l'arrêt à Mouzdalifa (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Arrivés à Minā dans la nuit, ils attendent l'aube pour jeter leurs cailloux (al-Kharashī), et de préférence le lever du soleil (al-Dasūqī).",
+      "Ils sont dispensés de la halte au Monument sacré après la prière de l'aube (ʿUlaysh)."
+    ],
+    divergences: [],
+    exemple: "Deux heures du matin. Bertille boutonne le manteau de sa mère, un bouton sur deux, parce que ses doigts sont gelés. « Et toi, tu ne viens pas ? » « Moi, je reste avec les autres. » La vieille dame serre les lèvres. « Je ne veux pas qu'on me traite comme une infirme. » Marceau s'accroupit devant elle, il cale ses pieds sur les repose-pieds du fauteuil. « Le Prophète l'a fait pour les siens, madame. » Elle réfléchit. Elle relève le menton, comme une reine qui accepte un carrosse. « Dans ce cas. » La route est vide, fraîche, bleue. Marceau pousse. On entend juste les roues.",
+    erreurs_frequentes: [
+      "Jeter les cailloux de la grande stèle avant l'aube parce qu'on est arrivé tôt.",
+      "Passer par Mouzdalifa sans s'y arrêter du tout.",
+      "Envoyer en avant des hommes en pleine forme, pour gagner du temps."
+    ],
+    termes: [
+      { ar: "مُزْدَلِفَة", translit: "mouzdalifa", def: "Mouzdalifa : lieu où les pèlerins passent la nuit après ʿArafa." },
+      { ar: "رُخْصَة", translit: "roukhsa", def: "Dispense accordée par la Loi en raison d'une difficulté." }
+    ],
+    quiz: [
+      { q: "Qui peut quitter Mouzdalifa pendant la nuit ?", choix: ["Tout le monde, c'est mieux", "Seulement l'imam", "Les femmes, les enfants, les malades", "Personne"], bonne: 2, explication: "« وَتَقْدِيمُ الضَّعَفَةِ » (Khalīl), « مِنْ النِّسَاءِ وَالصِّبْيَانِ وَالْمَرْضَى » (al-Dardīr)." },
+      { q: "Que doivent-ils faire avant de partir ?", choix: ["Voir le lever du soleil", "S'être arrêtés un moment à Mouzdalifa", "Sacrifier leur bête", "Se raser"], bonne: 1, explication: "« بَعْدَ الْقَدْرِ الْوَاجِبِ مِنْ النُّزُولِ بِهَا » (al-Kharashī)." },
+      { q: "Mise en situation : la mère de Bertille arrive à la grande stèle à trois heures du matin. Que fait-elle ?", choix: ["Elle attend l'aube pour jeter", "Elle jette tout de suite", "Elle ne jettera pas", "Elle retourne à Mouzdalifa"], bonne: 0, explication: "« وَمَنْ أَتَى مِنًى قَبْلَ الْفَجْرِ أَخَّرَ رَمْيَ جَمْرَةِ الْعَقَبَةِ إلَى الْفَجْرِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "133" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 49–50 (Shamela 21604, pages 599–600) ; témoins : al-Kharashī et al-ʿAdawī (91/692) ; al-Mawwāq (21611/1227) ; ʿUlaysh (21614/811)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-07",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 7,
+    titre: "L'étape d'al-Mouḥaṣṣab : on peut la laisser, sauf si l'on sert d'exemple",
+    titre_ar: "وَتَرْكُ التَّحْصِيبِ لِغَيْرِ مُقْتَدًى بِهِ",
+    objectif: "Savoir s'il faut s'arrêter à al-Mouḥaṣṣab en rentrant à La Mecque.",
+    matn: "وَتَرْكُ التَّحْصِيبِ لِغَيْرِ مُقْتَدًى بِهِ",
+    regle_pratique: "En quittant Minā le dernier jour, il est recommandé de s'arrêter à al-Mouḥaṣṣab, juste avant La Mecque, et d'y prier du ẓuhr au ʿishāʾ. Tu peux t'en passer sans rien devoir. Seul celui que les gens prennent en exemple devrait éviter de le laisser.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien. C'est seulement moins bien, et déconseillé à celui que l'on imite."
+    },
+    explication: "Un vallon plein de gravier, entre deux montagnes, à l'entrée de La Mecque. Les torrents y ont roulé leurs cailloux pendant des siècles : c'est de là que vient son nom. Le Prophète s'y est arrêté en revenant de Minā. Il y a prié quatre prières, puis il est entré dans la ville. Rien d'obligatoire là-dedans. Mais Khalīl glisse une remarque pleine de sagesse : si l'on te regarde, si l'on t'imite, arrête-toi. Un geste que plus personne ne fait finit par disparaître. Ceux que les autres suivent ont une charge en plus : ils gardent la mémoire. Toi, si personne ne te suit, tu choisis.",
+    aqwal: [
+      { auteur: "Mālik (par al-ʿAdawī)", avis: "Si le départ tombe un vendredi, il n'aime pas que l'imam reste à al-Mouḥaṣṣab : qu'il entre à La Mecque prier le vendredi avec les gens.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est permis de laisser « النُّزُولِ بِالْمُحَصَّبِ », l'arrêt à al-Mouḥaṣṣab, sauf à celui que l'on prend en exemple, à moins que ce ne soit un vendredi (al-Dardīr). C'est moins bien pour les uns, déconseillé pour les autres (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Cela ne concerne pas celui qui est parti de Minā un jour plus tôt (al-Dasūqī, al-Kharashī)."
+    ],
+    divergences: [],
+    exemple: "Le car s'arrête, et tout le monde proteste. « Pourquoi ici ? Il n'y a rien ! » Hermance, elle, est déjà descendue. C'est elle qui guide le groupe depuis trois semaines ; quand elle boit, ils boivent, quand elle s'assoit, ils s'assoient. Elle étale son tapis. Un à un, en grommelant, ils la rejoignent. « Le Prophète a prié ici, dit-elle. Quatre prières. » Donovan regarde autour de lui le béton, les fils électriques, un chat. « Et si on était rentrés directement ? » « Vous, rien de grave. » « Et vous ? » Elle lisse un pli du tapis. « Moi, vous me regardez. »",
+    erreurs_frequentes: [
+      "Croire que manquer cet arrêt coûte une bête.",
+      "Confondre al-Mouḥaṣṣab avec Mouḥassir, la petite vallée où l'on presse le pas."
+    ],
+    termes: [
+      { ar: "الْمُحَصَّبُ", translit: "al-mouhassab", def: "Al-Mouḥaṣṣab : vallon de gravier, à l'entrée de La Mecque, où le Prophète s'est arrêté en revenant de Minā." },
+      { ar: "التَّحْصِيبُ", translit: "at-tahsîb", def: "S'arrêter à al-Mouḥaṣṣab, en revenant de Minā." }
+    ],
+    quiz: [
+      { q: "Laisser l'arrêt à al-Mouḥaṣṣab, pour un pèlerin ordinaire :", choix: ["Coûte une bête", "Annule le pèlerinage", "Est interdit", "Est permis, même si s'arrêter est mieux"], bonne: 3, explication: "« وَتَرْكُ التَّحْصِيبِ لِغَيْرِ مُقْتَدًى بِهِ » (Khalīl), parmi les permissions." },
+      { q: "Pour qui est-ce déconseillé de le laisser ?", choix: ["Pour les malades", "Pour les enfants", "Pour celui que les gens prennent en exemple", "Pour les bergers"], bonne: 2, explication: "« وَأَمَّا الْمُقْتَدَى بِهِ فَلَا يُرَخَّصُ لَهُ فِي تَرْكِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : Donovan rentre directement à La Mecque avec sa mère fatiguée. Que doit-il ?", choix: ["Rien", "Une bête", "Quatre prières de plus", "Revenir le lendemain"], bonne: 0, explication: "C'est une permission : « وَرُخِّصَ » (al-Dardīr) ; al-Dasūqī : simplement moins bien." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "133" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr, al-Dasūqī et al-Kharashī. La page indiquée est celle où ces mots prendraient place.",
+      "Ces textes décrivent l'endroit tel qu'il était. Nous ne disons rien de ce qu'il est aujourd'hui : le décor de la scène est inventé.",
+      "Khalīl revient sur cet arrêt un peu plus loin (haj-01-14-01).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 50 (Shamela 21604, page 600) ; témoins : al-Kharashī et al-ʿAdawī (91/692–693) ; ʿUlaysh (21614/811)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-08",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 8,
+    titre: "Chaque jour, les trois stèles, la grande en dernier",
+    titre_ar: "وَرَمَى كُلَّ يَوْمٍ الثَّلَاثَ وَخَتَمَ بِالْعَقَبَةِ",
+    objectif: "Savoir combien de cailloux jeter chaque jour, et où.",
+    matn: "وَرَمَى كُلَّ يَوْمٍ الثَّلَاثَ وَخَتَمَ بِالْعَقَبَةِ",
+    regle_pratique: "Chacun des jours de Minā qui suivent la fête, jette vingt et un cailloux : sept sur la première stèle, la plus proche de la mosquée de Minā, sept sur celle du milieu, et sept sur la grande, en dernier. C'est obligatoire.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Une bête, si l'on en laisse ne serait-ce qu'un seul sans le jeter à temps (haj-01-12-19)."
+    },
+    explication: "Le jour de la fête, une seule stèle. Maintenant, les trois. Tu pars du côté de la mosquée, et tu avances vers La Mecque. La première. Puis celle du milieu. Puis la grande, que tu connais déjà. On tourne le dos à ʿArafa, on marche vers la maison. Sept, sept, sept. Le lendemain, tu recommences, exactement pareil, et l'on se surprend à trouver cela presque doux. Compte sur la semaine : sept le premier jour, vingt et un chaque jour ensuite. Si tu restes jusqu'au bout, soixante-dix. Si tu pars plus tôt, quarante-neuf. C'est tout un sac, au départ. À la fin, il est vide.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Les trois jours qui suivent la fête, on jette chaque jour sur trois stèles, à pied, après midi et avant la prière, sept cailloux sur chacune.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "On s'arrête pour invoquer Dieu près des deux premières ; près de la grande, non.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « كُلَّ وَاحِدَةٍ بِسَبْعِ حَصَيَاتٍ », sept cailloux sur chacune, en commençant par celle de la mosquée, puis celle du milieu, et en finissant par la grande (al-Dardīr). C'est obligatoire (ʿUlaysh).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Soixante-dix cailloux en tout pour celui qui reste, quarante-neuf pour celui qui part plus tôt (al-Dardīr)."
+    ],
+    divergences: [],
+    exemple: "« Première », annonce Lison, sérieuse comme un contrôleur. Elle a neuf ans, un carnet, et un crayon attaché par une ficelle. Son père jette. Elle trace des barres. Sept. « Deuxième ! » Ils marchent, il lui tient la main dans la foule. Sept barres encore. « Et la grande. » Il est fatigué, il lance un peu vite. « Papa. » « Quoi ? » « Six. » Il fouille ses poches. Rien. Il retourne le sac. Un caillou tombe, le dernier, caché dans la couture. Il le lui montre, entre deux doigts. Elle attend qu'il touche la stèle avant de tracer la dernière barre.",
+    erreurs_frequentes: [
+      "Commencer par la grande stèle parce qu'elle est plus proche de l'hôtel.",
+      "Jeter sept cailloux en tout, au lieu de sept par stèle."
+    ],
+    termes: [
+      { ar: "رَمْيُ الْجِمَارِ", translit: "ramyou l-jimâr", def: "Lancer des cailloux à Minā, le jour du sacrifice et les jours qui suivent." },
+      { ar: "جَمْرَةُ الْعَقَبَةِ", translit: "jamratou l-ʿaqaba", def: "La grande stèle de Minā, sur laquelle on jette sept cailloux le matin de la fête." },
+      { ar: "أَيَّامُ التَّشْرِيقِ", translit: "ayyâmou t-tachrîq", def: "Les jours qui suivent le jour du sacrifice ; le dernier est le quatrième jour de la fête." }
+    ],
+    quiz: [
+      { q: "Combien de cailloux par jour, après la fête ?", choix: ["Sept", "Vingt et un", "Quarante-neuf", "Trois"], bonne: 1, explication: "« الثَّلَاثَ كُلَّ وَاحِدَةٍ بِسَبْعِ حَصَيَاتٍ » (al-Dardīr) : trois fois sept." },
+      { q: "Par quelle stèle finit-on ?", choix: ["Celle de la mosquée", "Celle du milieu", "N'importe laquelle", "La grande"], bonne: 3, explication: "« وَخَتَمَ بِالْعَقَبَةِ » (Khalīl)." },
+      { q: "Mise en situation : Lison compte seulement six barres pour la grande stèle. Que dit-elle à son père ?", choix: ["« Ça ira »", "« Recommence les vingt et un »", "« Il t'en manque un »", "« Tu dois sept bêtes »"], bonne: 2, explication: "Il en faut sept sur chacune : « كُلَّ وَاحِدَةٍ بِسَبْعِ حَصَيَاتٍ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "133" },
+    alertes: [
+      "Al-Mawwāq écrit « وَرَمْيُ كُلِّ يَوْمٍ », ʿUlaysh « وَرَمْيِ ». Même sens (n° 2395).",
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 50 (Shamela 21604, page 600) ; témoins : al-Kharashī et al-ʿAdawī (91/693) ; al-Mawwāq (21611/1227) ; ʿUlaysh (21614/811) ; at-Tawḍīḥ (14442/1112, 1114)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-09",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 9,
+    titre: "De midi au coucher du soleil",
+    titre_ar: "مِنْ الزَّوَالِ لِلْغُرُوبِ",
+    objectif: "Savoir à quelle heure jeter ses cailloux, les jours après la fête.",
+    matn: "مِنْ الزَّوَالِ لِلْغُرُوبِ",
+    regle_pratique: "Les jours qui suivent la fête, jette tes cailloux après midi et avant le coucher du soleil. Avant midi, ils ne comptent pas. N'attends pas la fin de l'après-midi, quand le soleil jaunit : c'est déconseillé.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Avant midi : à refaire. Après le coucher : on jette quand même, avec une bête."
+    },
+    explication: "Le jour de la fête, on pouvait y aller dès le matin. C'est fini. Maintenant, on attend. Le soleil monte, la chaleur aussi, tes cailloux sont prêts depuis l'aube, et tu attends qu'il bascule. ʿOumar, raconte-t-on, sortait alors de sa tente en disant « Allâhou akbar » ; les gens le reprenaient, de proche en proche, et l'on savait que c'était l'heure. Trop tôt, ton caillou n'est rien qu'un caillou. Trop tard, il coûte une bête. Entre les deux, tu as tout un après-midi. Vise le début si tu peux ; et si la foule te fait peur, laisse passer la première vague.",
+    aqwal: [
+      { auteur: "al-Ḥaṭṭāb", avis: "C'est l'heure normale ; le meilleur de ce temps va de midi au moment où le soleil jaunit.", statut: "non_precise" },
+      { auteur: "al-Kharashī", avis: "Jeter avant midi, un de ces trois jours, ne suffit pas.", statut: "non_precise" },
+      { auteur: "al-ʿOutbiyya (par al-Mawwāq)", avis: "Après le jaunissement, l'heure est passée, sauf pour un malade ou celui qui avait oublié.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : l'heure normale de chacune va « مِنْ الزَّوَالِ لِلْغُرُوبِ », de midi au coucher (al-Dardīr) ; la nuit est un rattrapage, avec une bête (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb partage cette heure en deux : la meilleure jusqu'au jaunissement du soleil, puis le reste jusqu'au coucher.",
+    tanbihat: [
+      "Le mieux est de jeter juste après midi, avant de prier le ẓuhr (al-Kharashī) : voir la fiche 23."
+    ],
+    divergences: [],
+    exemple: "Il est onze heures, et l'allée est presque vide. Ilan n'en revient pas. « Regarde ! Personne ! On y va maintenant, on a fini en dix minutes ! » Kenza vérifie l'heure sur son téléphone. « Non. » « Mais dans deux heures, ce sera l'enfer ! » « Dans deux heures, ça comptera. » Il gémit, il se rassoit à l'ombre, il fait rouler ses cailloux d'une main dans l'autre. Le temps ne passe pas. Une fourmi traverse sa sandale. Enfin, l'appel. Kenza se lève, elle secoue sa robe. « Maintenant ? » « Maintenant. Mais on laisse passer les plus pressés. » Il soupire. « Tu es insupportable. » « Je sais. »",
+    erreurs_frequentes: [
+      "Jeter le matin pour éviter la foule : ces cailloux ne comptent pas.",
+      "Confondre avec le jour de la fête, où l'on peut jeter dès le matin."
+    ],
+    termes: [
+      { ar: "زَوَال", translit: "zawâl", def: "Déclin du soleil : le moment où il quitte le milieu du ciel vers l'ouest ; il marque l'entrée du ẓuhr." },
+      { ar: "غُرُوب", translit: "ghouroûb", def: "Coucher du soleil ; pour la Loi, la disparition de tout le disque." },
+      { ar: "رَمْيُ الْجِمَارِ", translit: "ramyou l-jimâr", def: "Lancer des cailloux à Minā, le jour du sacrifice et les jours qui suivent." }
+    ],
+    quiz: [
+      { q: "À partir de quand jette-t-on, les jours après la fête ?", choix: ["À partir de midi", "À partir de l'aube", "À partir du lever du soleil", "À partir du coucher"], bonne: 0, explication: "« مِنْ الزَّوَالِ لِلْغُرُوبِ » (Khalīl)." },
+      { q: "Quand devient-il déconseillé d'attendre encore ?", choix: ["Dès une heure", "Quand le soleil jaunit", "Juste après le ẓuhr", "Jamais"], bonne: 1, explication: "« الْوَقْتُ الْمُخْتَارُ مِنْهُ مِنْ الزَّوَالِ إلَى الِاصْفِرَارِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Ilan a jeté ses cailloux à onze heures, le lendemain de la fête. Que doit-il faire ?", choix: ["Rien", "Offrir une bête, c'est tout", "Rentrer chez lui", "Les rejeter après midi"], bonne: 3, explication: "« فَلَوْ رَمَى فِي وَاحِدٍ قَبْلَ الزَّوَالِ لَمْ يُجْزِهِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "133" },
+    alertes: [
+      "Ces textes disent que jeter avant midi ne suffit pas, sans parler de la foule d'aujourd'hui. Si l'on t'impose une autre heure, demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 50 (Shamela 21604, page 600) ; témoins : al-Kharashī (91/691, 693) ; al-Mawwāq (21611/1223–1224, 1227) ; ʿUlaysh (21614/811) ; at-Tawḍīḥ (14442/1119)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-10",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 10,
+    titre: "Avec quoi : une petite pierre",
+    titre_ar: "وَصِحَّتُهُ بِحَجَرٍ كَحَصَى الْخَذْفِ",
+    objectif: "Savoir avec quoi jeter.",
+    matn: "وَصِحَّتُهُ بِحَجَرٍ كَحَصَى الْخَذْفِ",
+    regle_pratique: "Jette de vraies pierres, petites, à peu près comme une fève. C'est une condition. Trop petites, comme un pois chiche, elles ne comptent pas. Trop grosses, elles comptent, mais c'est déconseillé : tu pourrais blesser quelqu'un.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Ce qui n'est pas une pierre, ou qui est trop petit, ne compte pas."
+    },
+    explication: "Les enfants arabes avaient un jeu : une petite pierre pincée entre deux doigts, une pichenette, et hop. Ces pierres-là, tout le monde en connaissait la taille. C'est la mesure que l'on a gardée pour Minā. Une fève, dit l'un. Un noyau de datte, dit l'autre. Entre la pistache et la noisette, dit un troisième, et l'on se croirait au marché. Marbre, silex, granit, peu importe : pourvu que ce soit de la pierre. Et le gros caillou de l'homme en colère, qui veut assommer Satan ? Satan n'aura rien, mais le voisin, si. Mālik, prudent, les aimait juste un peu plus gros que ceux du jeu.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "Il aime que les cailloux soient un peu plus gros que ceux que l'on lance entre deux doigts.", statut: "non_precise" },
+      { auteur: "Ibn Shās (par al-Ḥaṭṭāb)", avis: "Il faut que ce soit de la pierre ; rien d'autre ne suffit.", statut: "non_precise" },
+      { auteur: "Ibn Nājī (par al-Ḥaṭṭāb)", avis: "Plus gros qu'une pistache, plus petit qu'une noisette.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est une condition, « بِحَجَرٍ لَا طِينٍ وَمَعْدِنٍ », de la pierre, ni terre ni métal ; trop petite, « كَالْحِمَّصَةِ », comme un pois chiche, elle ne suffit pas ; trop grosse, elle suffit mais c'est déconseillé (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Chacun porte ses propres cailloux, de préférence, sans les faire porter par un autre (az-Zāhī, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Al-Kharashī exclut une sorte de galet, « الزَّلَط » ; al-ʿAdawī le corrige, et al-Dasūqī le compte parmi les pierres."
+    ],
+    exemple: "Priam pose sa trouvaille sur la natte avec un bruit sourd. Eliette lâche sa tasse. « Tu comptes jeter ça ? » C'est un pavé. Un vrai. « Il l'a bien mérité ! » Il a les yeux qui brillent, il pense à toutes les mauvaises idées de sa vie. Elle prend le pavé, elle a besoin des deux mains. « Et le monsieur qui est devant toi, il a mérité quoi ? » Il ouvre la bouche. Il imagine le monsieur. Il rougit jusqu'aux oreilles. Alors il sort dans la nuit, il s'accroupit, et il cherche longtemps, à la lueur du téléphone, des choses minuscules.",
+    erreurs_frequentes: [
+      "Lancer de grosses pierres par colère.",
+      "Lancer des graviers minuscules, du sable, des pièces ou des bouchons."
+    ],
+    termes: [
+      { ar: "حَصَى الْخَذْفِ", translit: "hasâ l-khadhf", def: "Petites pierres que l'on lance entre deux doigts, grosses à peu près comme une fève." },
+      { ar: "رَمْيُ الْجِمَارِ", translit: "ramyou l-jimâr", def: "Lancer des cailloux à Minā, le jour du sacrifice et les jours qui suivent." }
+    ],
+    quiz: [
+      { q: "Quelle est la bonne taille ?", choix: ["Un pois chiche", "Un poing", "Une fève, à peu près", "Une orange"], bonne: 2, explication: "« وَهُوَ قَدْرُ الْفُولِ » (al-Dardīr)." },
+      { q: "Une grosse pierre a été lancée. Compte-t-elle ?", choix: ["Oui, mais c'est déconseillé", "Non", "Oui, et c'est mieux", "Elle compte pour trois"], bonne: 0, explication: "« وَيَكْرَهُ الْكَبِيرُ خَوْفَ الْأَذِيَّةِ وَلِمُخَالَفَتِهِ السُّنَّةَ وَأَجْزَأَ » (al-Dardīr)." },
+      { q: "Mise en situation : à court de cailloux, Eliette veut lancer des bouchons de bouteille. Que lui dis-tu ?", choix: ["« Bonne idée »", "« Non : il faut de la pierre »", "« Oui, s'ils sont lourds »", "« Oui, mais deux par deux »"], bonne: 1, explication: "« وَلَا يُجْزِي غَيْرُ الْحَجَرِ » (Ibn Shās, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "133" },
+    alertes: [
+      "Al-Dardīr imprime le mot « الْخَذْفِ » hors du texte de Khalīl. Même sens (n° 2396).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 50 (Shamela 21604, page 600) ; témoins : al-Kharashī et al-ʿAdawī (91/693) ; al-Mawwāq (21611/1227) ; at-Tawḍīḥ (14442/1112, 1114)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-11",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 11,
+    titre: "Il faut la jeter, et vers la stèle",
+    titre_ar: "وَرَمْيٍ وَإِنْ بِمُتَنَجِّسٍ عَلَى الْجَمْرَةِ",
+    objectif: "Savoir ce qui fait qu'un caillou est vraiment « jeté ».",
+    matn: "وَرَمْيٍ وَإِنْ بِمُتَنَجِّسٍ عَلَى الْجَمْرَةِ",
+    regle_pratique: "Il faut lancer le caillou, de la main, et vers la stèle : c'est une condition. Le poser ou le laisser tomber ne suffit pas. Vise plutôt le pied de la stèle, là où les cailloux s'amassent. Un caillou sali par une impureté compte, mais c'est déconseillé.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Un caillou posé, ou lancé ailleurs, ne compte pas : on en jette un autre."
+    },
+    explication: "Tu es tout près. Si près que tu pourrais tendre le bras et poser ton caillou, bien proprement. Eh bien, non. On a dit : jeter. Il faut un élan, même petit. De la main, précise al-Dasūqī, qui avait dû tout voir : ni avec un arc, ni du pied, ni en soufflant de la bouche ! Et où viser ? Le pilier que tu vois n'est qu'un repère. Quelqu'un l'a bâti au milieu pour dire : c'est ici. La vraie cible, c'est l'endroit où tombent les cailloux, à son pied. Alors ne cherche pas l'exploit, le caillou tout en haut. Vise bas.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "S'il l'a posé, ou laissé tomber, cela ne suffit pas, car le Prophète les a lancés.", statut: "non_precise" },
+      { auteur: "Ibn Farḥoūn (par al-Ḥaṭṭāb)", avis: "Le pilier n'est pas la stèle : il est là comme un signe, au milieu. Le mot désigne le tout.", statut: "non_precise" },
+      { auteur: "Zarroūq (par al-Ḥaṭṭāb)", avis: "De quelque côté que l'on lance, si cela tombe au bon endroit, c'est valable.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Un caillou impur suffit, mais il vaut mieux recommencer tant qu'on le peut.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « كَوْنُهُ بِرَمْيٍ لَا وَضْعٍ، أَوْ طَرْحٍ », lancer, et non poser ni laisser tomber ; la stèle est « الْبِنَاءُ وَمَا تَحْتَهُ », le pilier et ce qui est à son pied ; un caillou impur suffit, mais on le refait de préférence (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb regrette que Khalīl ne dise pas que le caillou impur est déconseillé.",
+    tanbihat: [
+      "Celui qui lance sept cailloux d'un coup n'en a jeté qu'un (al-Dasūqī)."
+    ],
+    divergences: [
+      "La stèle, c'est le pilier avec son pied (al-Dardīr, et c'est l'avis retenu selon al-Dasūqī), ou seulement l'endroit où tombent les cailloux (al-Bājī, par al-Ḥaṭṭāb)."
+    ],
+    exemple: "Charlie a réussi à atteindre le bord. Il est collé à la barrière, le nez presque sur les cailloux. « Je n'ai plus qu'à les poser ! » crie-t-il par-dessus son épaule. Gilda, écrasée contre son dos, secoue la tête. « Lance ! » « Mais je suis à dix centimètres ! » « Lance quand même ! » Il recule le coude, il cogne un monsieur, il s'excuse. Il lance. Le caillou fait un tout petit saut ridicule et retombe parmi les autres. « Comme ça ? » « Comme ça. » Il recommence, six fois, six petits sauts. Le monsieur derrière lui se met à compter tout haut, pour l'aider.",
+    erreurs_frequentes: [
+      "Poser le caillou au lieu de le lancer.",
+      "Viser le haut du pilier, au risque que le caillou reparte dans la foule.",
+      "Donner des coups de pied ou frapper le pilier."
+    ],
+    termes: [
+      { ar: "رَمْيُ الْجِمَارِ", translit: "ramyou l-jimâr", def: "Lancer des cailloux à Minā, le jour du sacrifice et les jours qui suivent." },
+      { ar: "مُتَنَجِّس", translit: "moutanajjis", def: "Chose pure en soi devenue souillée par une impureté." }
+    ],
+    quiz: [
+      { q: "On pose le caillou au pied de la stèle, délicatement. Compte-t-il ?", choix: ["Oui", "Oui, si l'on dit « Allâhou akbar »", "Oui, s'il est propre", "Non : il faut le lancer"], bonne: 3, explication: "« إنْ وَضَعَ الْحَصَاةَ وَضْعًا أَوْ طَرَحَهَا لَمْ يُجْزِهِ » (al-Moudawwana, par al-Mawwāq)." },
+      { q: "Que vise-t-on de préférence ?", choix: ["Le sommet du pilier", "Le ciel", "Le pied du pilier, où s'amassent les cailloux", "Le mur d'en face"], bonne: 2, explication: "« وَلَا تَرْمِ فِي الْبِنَاءِ، بَلْ ارْمِ أَسْفَلَهُ » (Khalīl, dans son livre sur le pèlerinage, par al-ʿAdawī)." },
+      { q: "Mise en situation : Gilda s'aperçoit que le caillou qu'elle vient de lancer était sale. Que doit-elle ?", choix: ["Une bête", "Rien d'obligatoire : il compte, et le refaire est mieux", "Tout recommencer depuis la première stèle", "Laver la stèle"], bonne: 1, explication: "« وَإِنْ بِمُتَنَجِّسٍ لَكِنَّهُ يُكْرَهُ وَنُدِبَ إعَادَتُهُ بِطَاهِرٍ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "133–134" },
+    alertes: [
+      "Al-Mawwāq et ʿUlaysh écrivent « وَرَمَى » (« et il a jeté »), al-Kharashī « وَرَمْيٌ » ; nous gardons « وَرَمْيٍ », « à condition de lancer » (n° 2397). Le sens change.",
+      "Ces textes parlent des stèles de leur époque. Sur place, suis les indications.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 50 (Shamela 21604, page 600) ; témoins : al-Kharashī et al-ʿAdawī (91/693) ; al-Mawwāq (21611/1227–1228) ; at-Tawḍīḥ (14442/1114–1115)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-12",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 12,
+    titre: "Elle a d'abord touché autre chose",
+    titre_ar: "وَإِنْ أَصَابَتْ غَيْرَهَا إنْ ذَهَبَتْ بِقُوَّةٍ",
+    objectif: "Savoir si un caillou qui a rebondi compte.",
+    matn: "وَإِنْ أَصَابَتْ غَيْرَهَا إنْ ذَهَبَتْ بِقُوَّةٍ",
+    regle_pratique: "Ton caillou touche d'abord autre chose, un sac, une épaule, puis arrive à la stèle par la force de ton lancer ? Il compte. S'il s'est arrêté en route et que quelqu'un d'autre l'y a envoyé, il ne compte pas : jettes-en un autre.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Arrivé par ton seul lancer, le caillou compte. Sinon, on en jette un autre."
+    },
+    explication: "Le caillou part, il tape contre un bagage, il ricoche, et plouf, il tombe au bon endroit. Tu es sauvé ? Oui. C'est toujours ton bras qui l'a porté jusque-là. Maintenant, change une seule chose : il tombe dans le bagage, il y reste. Le propriétaire le trouve, il secoue son sac, et le caillou roule jusqu'à la stèle. Là, non. Ce n'est plus ton lancer, c'est le sien. La question n'est donc pas « où est-il arrivé ? », mais « qui l'y a conduit ? ». Même un caillou tombé un peu court, qui roule tout seul jusqu'à la stèle, compte : c'est encore toi.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par at-Tawḍīḥ)", avis: "Tombé dans la litière d'un homme qui l'a secouée : cela ne suffit pas. Il a touché la litière, puis a continué par la force du premier lancer jusqu'à la stèle : cela suffit.", statut: "non_precise" },
+      { auteur: "Sanad (at-Tawḍīḥ)", avis: "S'il roule jusqu'à la stèle, il compte, car c'est l'effet du lancer. Si l'on doute qu'il soit arrivé, il semble que cela ne suffise pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : toucher d'abord autre chose n'empêche rien, « إنْ ذَهَبَتْ بَعْدَ إصَابَتِهَا غَيْرَهَا إلَى الْجَمْرَةِ بِقُوَّةٍ », si le caillou continue avec force jusqu'à la stèle (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un caillou tombé un peu avant, et qui roule jusqu'à la stèle, compte aussi (al-Dardīr). S'il redescend vers elle depuis une hauteur, non (Sanad, par al-Kharashī)."
+    ],
+    divergences: [],
+    exemple: "Le caillou de Jade part de travers. Il tape le parapluie d'un monsieur, clac, il rebondit, et il disparaît au milieu des autres, au pied de la stèle. Elle met la main devant sa bouche. Le monsieur se retourne, il cherche des yeux. « Pardon ! » Il hausse les épaules, il rit, il en a vu d'autres. « Ça compte, ça ? » demande-t-elle à Nolwenn. « Il est arrivé tout seul ? » « Tout seul. » « Alors il compte. » Le suivant tombe tout droit dans la capuche du même monsieur. Il s'y installe. Jade attend un miracle. Rien. Nolwenn lui tend un autre caillou. « Celui-là, tu le recommences. »",
+    erreurs_frequentes: [
+      "Compter un caillou resté dans le sac ou la capuche de quelqu'un.",
+      "Se dire « il a dû arriver » quand on n'en sait rien."
+    ],
+    termes: [
+      { ar: "رَمْيُ الْجِمَارِ", translit: "ramyou l-jimâr", def: "Lancer des cailloux à Minā, le jour du sacrifice et les jours qui suivent." }
+    ],
+    quiz: [
+      { q: "Le caillou rebondit sur un sac et arrive à la stèle par sa force. Compte-t-il ?", choix: ["Oui", "Non", "À moitié", "Seulement le jour de la fête"], bonne: 0, explication: "« وَإِنْ أَصَابَتْ غَيْرَهَا إنْ ذَهَبَتْ بِقُوَّةٍ » (Khalīl)." },
+      { q: "Il reste dans le sac, et le propriétaire le secoue au-dessus de la stèle. Compte-t-il ?", choix: ["Oui", "Oui, si le propriétaire est d'accord", "Oui, contre une bête", "Non"], bonne: 3, explication: "« وإن وقعت في محمل رجل فنفضها صاحب المحمل لم يجزه » (al-Moudawwana, par at-Tawḍīḥ)." },
+      { q: "Mise en situation : la foule est dense, et Jade ne sait pas si son caillou est arrivé. Que fait-elle ?", choix: ["Elle le compte", "Elle compte pour deux", "Elle en jette un autre", "Elle offre une bête"], bonne: 2, explication: "« فَلَوْ شَكَّ فِي وُصُولِهَا فَالظَّاهِرُ عَدَمُ الْإِجْزَاءِ » (Sanad, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "134" },
+    alertes: [
+      "ʿUlaysh écrit « وَإِنْ ذَهَبَتْ » (« même s'il est parti avec force ») ; nous gardons « إنْ ذَهَبَتْ », « s'il est parti avec force » (n° 2398). Le sens change.",
+      "Texte d'al-Mawwāq (21611/1228) : « فَقَبَضَهَا صَاحِبُ الْمَحْمَلِ » (« le propriétaire l'a attrapé ») ; lire « فَنَفَضَهَا », « il l'a secoué » (at-Tawḍīḥ, 14442/1115) (n° 2426). Le sens change.",
+      "Texte d'al-Kharashī (91/693) : « مِنْ تَحَمُّلٍ » (« par endurance ») ; lire « مِنْ مَحْمِلٍ », « une litière » (al-Dardīr, 21604/600) (n° 2427). Le sens change.",
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr, al-Mawwāq et at-Tawḍīḥ. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 50 (Shamela 21604, page 600) ; témoins : al-Kharashī et al-ʿAdawī (91/693) ; al-Mawwāq (21611/1228) ; at-Tawḍīḥ (14442/1115)."
     ],
     verification: "verifie"
   }
-  /* FIN-UNITE-395 */
+  /* FIN-UNITE-396 */
 ]);
