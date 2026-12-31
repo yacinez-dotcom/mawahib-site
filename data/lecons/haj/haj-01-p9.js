@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 9 — v1.0
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 9 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p8.js — haj-01-09 (les beaux gestes des tours, des trajets et de l'arrivée), à partir de la fiche 14.
    v1.0 : unité 385 — haj-01-09-14 à -21 (Mawāhib, t. 3, p. 110–113 ; al-Dardīr / al-Dasūqī, t. 2, p. 41–42)
           (2026-12-31) ; n° 2367 à 2370 ; témoins : al-Kharashī et al-ʿAdawī (91/681–683), al-Mawwāq (21611/1202–1205),
-          ʿUlaysh (21614/791–793), at-Tawḍīḥ (14442/1057–1058, 1072–1074, 1078–1079, 1084). */
+          ʿUlaysh (21614/791–793), at-Tawḍīḥ (14442/1057–1058, 1072–1074, 1078–1079, 1084).
+   v1.1 : unité 386 — haj-01-09-22 à -29 (Mawāhib, t. 3, p. 113–115 ; al-Dardīr / al-Dasūqī, t. 2, p. 42–43)
+          (2026-12-31) ; n° 2371 à 2373 ; témoins : al-Kharashī et al-ʿAdawī (91/683–684), al-Mawwāq (21611/1206–1208),
+          ʿUlaysh (21614/793–794), at-Tawḍīḥ (14442/1057, 1072–1074, 1081–1082). */
 App.data.ajouterFiches([
   /* Unité 385 — haj-01-09-14 à -21 : les deux rakʿas, le mur, la Pierre, l'arrivée à La Mecque */
   {
@@ -376,6 +379,375 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 42 (Shamela 21604, page 592) ; témoins : al-Kharashī et al-ʿAdawī (91/683) ; al-Mawwāq (21611/1205) ; ʿUlaysh (21614/793) ; at-Tawḍīḥ (14442/1084)."
     ],
     verification: "verifie"
+  },
+  /* Unité 386 — haj-01-09-22 à -29 : entrer, sortir, prier après les tours, presser le pas */
+  {
+    id: "haj-01-09-22",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 22,
+    titre: "Celui qui vient de Médine entre par le haut de la ville",
+    titre_ar: "وَمِنْ كَدَاءٍ لِمَدَنِيٍّ",
+    objectif: "Savoir par quel côté entrer à La Mecque.",
+    matn: "وَمِنْ كَدَاءٍ لِمَدَنِيٍّ",
+    regle_pratique: "Tu arrives de Médine ? Entre de préférence à La Mecque par le haut de la ville, comme le Prophète, si c'est possible et sans gêner personne. C'est recommandé. Si ta route passe ailleurs, tu ne dois rien.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien : ce n'est ni une obligation, ni même une sunna (al-Fākihānī, par al-Ḥaṭṭāb)."
+    },
+    explication: "Le haut de la ville, c'est un passage étroit appelé Kadā'. Pourquoi là ? As-Souhaylī raconte : c'est de cet endroit qu'Ibrāhīm avait demandé à Dieu que des cœurs descendent vers les siens. Alors le voyageur descend, comme dans la prière. Les savants ont discuté : est-ce pour tout le monde, ou seulement pour ceux dont c'est la route ? Khalīl et al-Dardīr disent : pour qui vient de Médine. Al-Fākihānī dit : pour tous, quitte à faire un détour. Et si le passage est bouché de monde ? Al-Dasūqī est catégorique : on n'y va pas. Une belle entrée ne se fait pas sur les pieds des autres.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Pour celui qui arrive de Médine.", statut: "non_precise" },
+      { auteur: "al-Fākihānī (par al-Ḥaṭṭāb)", avis: "Pour tout le monde, même si ce n'est pas sa route.", statut: "mashhur" },
+      { auteur: "Al-Jazūlī (par al-Ḥaṭṭāb)", avis: "Pour toute personne qui entre, d'après ar-Risāla.", statut: "non_precise" },
+      { auteur: "Ibn Jamāʿa (par al-Dasūqī)", avis: "Seulement si cela ne cause ni foule, ni gêne pour personne.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est recommandé « لِمَنْ أَتَى مِنْ طَرِيقِ الْمَدِينَةِ », à celui qui arrive par la route de Médine, qu'il y habite ou non (al-Dardīr). Al-Dasūqī signale qu'al-Ajhoūrī penche pour l'avis d'al-Fākihānī : tout le monde.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Pour qui ? Pour celui qui vient de Médine, d'après Khalīl et al-Dardīr ; pour tous, d'après al-Fākihānī."
+    ],
+    exemple: "« Le chauffeur dit que par en haut, c'est fermé. Travaux. » Francine replie la carte sur laquelle elle avait tracé la route au feutre rouge. Elle avait tout préparé, des semaines entières. Entrer par là, pas ailleurs. Rodrigue la regarde du coin de l'œil. « Ça va ? » « Ça va. » Ça ne va pas. Le car s'enfonce dans un tunnel, un virage, un autre. Elle fixe ses mains. Et puis la route descend. Elle descend longuement, en courbe, et la ville s'ouvre en dessous, pleine de lumières. Francine pose la main sur la vitre. « On descend », dit-elle. « On descend quand même. »",
+    erreurs_frequentes: [
+      "Croire que l'entrée par un autre côté gâche quelque chose.",
+      "Forcer un passage bondé pour suivre cette recommandation."
+    ],
+    termes: [
+      { ar: "كَدَاءٌ", translit: "kadâ'", def: "Kadā' : passage sur les hauteurs de La Mecque, par où le Prophète est entré dans la ville." }
+    ],
+    quiz: [
+      { q: "Pour qui Khalīl et al-Dardīr recommandent-ils d'entrer par le haut ?", choix: ["Pour celui qui arrive par la route de Médine", "Pour les habitants de La Mecque", "Pour les malades", "Pour personne"], bonne: 0, explication: "« وَمِنْ كَدَاءٍ لِمَدَنِيٍّ » (Khalīl)." },
+      { q: "Et si le passage est bondé ?", choix: ["On pousse", "On attend trois jours", "On passe ailleurs", "On doit une bête"], bonne: 2, explication: "« إنْ لَمْ يُؤَدِّ لِزَحْمَةٍ، أَوْ ضِيقٍ أَوْ أَذِيَّةِ أَحَدٍ » (al-Dasūqī) : seulement si cela ne gêne personne." },
+      { q: "Mise en situation : le car de Rodrigue est entré par un autre côté. Que doit-il ?", choix: ["Une bête", "Ressortir et recommencer", "Un jeûne", "Rien"], bonne: 3, explication: "« فَإِنْ لَمْ يَفْعَلْ فَلَا حَرَجَ » (al-Fākihānī, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "113" },
+    alertes: [
+      "Les textes décrivent la ville d'autrefois. Les routes d'aujourd'hui ne sont pas étudiées ici.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 42 (Shamela 21604, page 592) ; témoins : al-Kharashī et al-ʿAdawī (91/683) ; al-Mawwāq (21611/1206) ; ʿUlaysh (21614/793) ; at-Tawḍīḥ (14442/1057)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-23",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 23,
+    titre: "Et dans la mosquée par la porte des Banoû Chayba",
+    titre_ar: "وَالْمَسْجِدِ مِنْ بَابِ بَنِي شَيْبَةَ",
+    objectif: "Savoir par quelle porte entrer dans la grande mosquée.",
+    matn: "وَالْمَسْجِدِ مِنْ بَابِ بَنِي شَيْبَةَ",
+    regle_pratique: "Entre de préférence dans la grande mosquée par la porte des Banoū Chayba, appelée ensuite « porte de la Paix », même si elle n'est pas sur ton chemin. C'est recommandé. Avance le pied droit, et demande à Dieu les portes de Sa miséricorde.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "Le Prophète est entré par cette porte-là. Al-Ḥaṭṭāb se demande : faut-il la chercher, même quand on arrive de l'autre côté ? Oui, dit-il, car ce n'est pas un grand effort. Il a même trouvé des savants qui la conseillent à celui qui revient de Minā. Mais retiens surtout la seconde moitié de la règle, celle qui vaut pour toutes les portes, de toutes les mosquées du monde : le pied droit d'abord, et cette phrase, « ouvre-moi les portes de Ta miséricorde ». Tu peux rater la bonne porte de pierre. Celle-là, tu peux toujours la demander.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Le Prophète est entré par la porte des Banoū Chayba.", statut: "non_precise" },
+      { auteur: "Khalīl, dans ses Manāsik (par al-Mawwāq)", avis: "On avance le pied droit, on prie pour le Prophète, puis l'on demande pardon et miséricorde ; c'est recommandé dans toute mosquée.", statut: "non_precise" },
+      { auteur: "Yoūsouf ibn ʿOumar et ath-Thaʿālibī (par al-Ḥaṭṭāb)", avis: "Celui qui revient de Minā pour le grand tour entre aussi par là.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est recommandé, et cette porte est « الْمَعْرُوفِ الْآنَ بِبَابِ السَّلَامِ », celle que l'on appelait déjà « porte de la Paix » du temps d'al-Dardīr. Al-Dasūqī : même si elle n'est pas sur le chemin.",
+    tarjih_hattab: "Pour al-Ḥaṭṭāb, il est recommandé de la chercher même si elle n'est pas sur ta route, car l'effort n'est pas grand.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Deux heures qu'ils tournent autour des murs. Jérémie montre son téléphone à un gardien, puis à un autre ; chacun tend le bras dans une direction différente. « On prend celle-ci ! » supplie Kelly, qui boite. « Mais ce n'est pas la bonne. » « Jérémie. Il y a combien de portes ? » Il ne sait pas. Beaucoup. Elle s'arrête devant la plus proche, retire ses chaussures, les serre contre elle. Elle avance le pied droit, très lentement, comme on entre dans l'eau. Ses lèvres remuent. Jérémie range son téléphone. Il a cherché la porte tout l'après-midi. Elle, elle a demandé qu'on lui ouvre.",
+    erreurs_frequentes: [
+      "Épuiser sa famille pour trouver une porte précise.",
+      "Entrer sans rien dire, les yeux sur son téléphone."
+    ],
+    termes: [
+      { ar: "دُعَاء", translit: "douʿâ'", def: "Invocation : demande adressée à Allah." }
+    ],
+    quiz: [
+      { q: "Quel pied avance-t-on en entrant dans une mosquée ?", choix: ["Le gauche", "Le droit", "Les deux ensemble", "Peu importe"], bonne: 1, explication: "« وَيُقَدِّمُ رِجْلَهُ الْيُمْنَى عِنْدَ الدُّخُولِ » (Khalīl, par al-Mawwāq)." },
+      { q: "Cette porte n'est pas sur ton chemin. Que dit al-Ḥaṭṭāb ?", choix: ["On la cherche quand même : l'effort est petit", "On l'oublie, c'est interdit", "On doit une bête", "On entre par le toit"], bonne: 0, explication: "« إذْ لَا كَبِيرَ كُلْفَةٍ فِي ذَلِكَ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : épuisée, Kelly est entrée par la porte la plus proche. Ses tours sont-ils valables ?", choix: ["Non", "Oui, avec une bête", "Oui", "Seulement si elle ressort par la bonne porte"], bonne: 2, explication: "C'est une simple recommandation : « وَالْمَسْجِدِ مِنْ بَابِ بَنِي شَيْبَةَ » vient dans la liste des gestes recommandés (Khalīl, al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "113–114" },
+    alertes: [
+      "Mawāhib et al-Kharashī écrivent « وَالْمَسْجِدُ » ; nous gardons « وَالْمَسْجِدِ ». Même sens (n° 2333).",
+      "La mosquée a changé depuis ces textes. Ils ne disent pas où se trouve cette porte aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 42 (Shamela 21604, page 592) ; témoins : al-Kharashī et al-ʿAdawī (91/683) ; al-Mawwāq (21611/1206–1207) ; ʿUlaysh (21614/793)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-24",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 24,
+    titre: "Il repart par le bas de la ville",
+    titre_ar: "وَخُرُوجُهُ مِنْ كُدًى",
+    objectif: "Savoir par quel côté quitter La Mecque.",
+    matn: "وَخُرُوجُهُ مِنْ كُدًى",
+    regle_pratique: "Quand tu quittes La Mecque pour Médine, sors de préférence par le bas de la ville, comme le Prophète. C'est recommandé. Si ta route passe ailleurs, tu ne dois rien.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "On entre par le haut, on sort par le bas. Les deux passages ont presque le même nom : Kadā' pour l'entrée, Koudā pour la sortie. ʿUlaysh s'arrête sur ce détail et en fait un petit bijou. Le premier nom se prononce la bouche ouverte, et il s'allonge : celui qui arrive ouvre grand la porte de l'espérance. Le second se dit les lèvres serrées, et il est court : celui qui part serre contre lui ce qu'il a reçu, et ne demande plus rien d'autre. Voilà peut-être le seul conseil dont tu aies besoin le dernier jour. Ne pas regarder ce qui t'a manqué. Bien tenir ce que tu emportes.",
+    aqwal: [
+      { auteur: "Al-Mouwaṭṭa' (par al-Mawwāq)", avis: "Le Prophète entrait par le passage du haut et sortait par celui du bas.", statut: "non_precise" },
+      { auteur: "La plupart des savants (at-Tawḍīḥ)", avis: "L'entrée se dit « Kadā' », la sortie « Koudā ». Certains disent l'inverse.", statut: "non_precise" },
+      { auteur: "Al-Qarāfī (par al-Mawwāq)", avis: "Il donne au second une autre prononciation : « Koudayy ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé à celui qui vient de Médine « مِنْ كُدًى », de sortir par Koudā (al-Dardīr) ; al-Dasūqī : « وَهِيَ الطَّرِيقُ الَّتِي بِأَسْفَلِ مَكَّةَ », le passage du bas de La Mecque.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "« Tu regardes quoi ? » demande Gauthier. Béatrice est à genoux sur la banquette arrière, le front contre la lunette, comme les enfants. Les minarets rapetissent. « Je n'ai pas touché la Pierre », dit-elle. « Je n'ai pas prié derrière le Maqām. J'ai été malade deux jours. » Une bosse, un virage, et la ville disparaît d'un seul coup. Elle reste là un moment, face à la vitre vide. Puis elle se retourne et s'assoit. Elle ouvre son sac, vérifie : la petite bouteille, le chapelet de sa mère, un caillou de rien. Elle referme. Elle serre le sac contre elle, à deux bras. « Mais j'y étais », dit-elle.",
+    erreurs_frequentes: [
+      "Partir en ne pensant qu'à ce qu'on n'a pas pu faire.",
+      "Faire un long détour pour sortir par un endroit précis."
+    ],
+    termes: [
+      { ar: "كُدًى", translit: "koudâ", def: "Koudā : passage dans le bas de La Mecque, par où le Prophète est sorti de la ville." },
+      { ar: "كَدَاءٌ", translit: "kadâ'", def: "Kadā' : passage sur les hauteurs de La Mecque, par où le Prophète est entré dans la ville." }
+    ],
+    quiz: [
+      { q: "Par où le Prophète sortait-il de La Mecque ?", choix: ["Par le haut", "Par la porte de Ṣafā", "Par ʿArafa", "Par le passage du bas"], bonne: 3, explication: "« وَيَخْرُجُ مِنْ الثَّنِيَّةِ السُّفْلَى » (al-Mouwaṭṭa', par al-Mawwāq)." },
+      { q: "Que voit ʿUlaysh dans la différence entre les deux noms ?", choix: ["Une erreur", "Celui qui entre ouvre la porte de l'espérance ; celui qui sort serre ce qu'il a reçu", "Deux tribus", "Deux saisons"], bonne: 1, explication: "« الدَّاخِلَ يَفْتَحُ بَابَ الرَّجَاءِ » (ʿUlaysh)." },
+      { q: "Mise en situation : la voiture de Gauthier est sortie par une autre route. Que doit-il ?", choix: ["Rien", "Une bête", "Revenir", "Une aumône"], bonne: 0, explication: "C'est seulement recommandé : « وَمِمَّا يُسْتَحَبُّ الْخُرُوجُ لِلْمَدَنِيِّ مِنْ مَكَّةَ مِنْ كُدًى » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "114" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et les autres commentateurs. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 42 (Shamela 21604, page 592) ; témoins : al-Kharashī et al-ʿAdawī (91/683) ; al-Mawwāq (21611/1207) ; ʿUlaysh (21614/793–794) ; at-Tawḍīḥ (14442/1057)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-25",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 25,
+    titre: "Tours finis après la prière de l'après-midi : prier les deux rakʿas après le coucher du soleil",
+    titre_ar: "وَرُكُوعُهُ لِلطَّوَافِ بَعْدَ الْمَغْرِبِ قَبْلَ تَنَفُّلِهِ",
+    objectif: "Savoir quand prier les deux rakʿas si l'on a fini ses tours après l'ʿasr ou après le ṣoubḥ.",
+    matn: "وَرُكُوعُهُ لِلطَّوَافِ بَعْدَ الْمَغْرِبِ قَبْلَ تَنَفُّلِهِ",
+    regle_pratique: "Tu finis tes tours après la prière de l'ʿasr ? Attends le coucher du soleil, prie le maghrib, puis tes deux rakʿas, avant toute autre prière en plus. Après le ṣoubḥ, attends que le soleil soit levé. Garde tes ablutions jusque-là.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Les prier juste avant le maghrib, une fois le soleil couché, est permis (Mālik, par al-Mawwāq)."
+    },
+    explication: "Il y a deux moments où l'on ne fait pas de prières en plus : après le ṣoubḥ et après l'ʿasr. Tes deux rakʿas se plient à cette règle, même quand elles sont obligatoires. Alors elles attendent, et toi aussi. Combien de temps ? Jusqu'après le maghrib. Et là, elles passent avant tout le reste. Ibn Rouchd aurait préféré les faire avant le maghrib, pour ne pas les éloigner des tours ; elles sont si courtes. Al-Dasūqī retient quand même l'avis de Khalīl. Le vrai piège est ailleurs : perdre ses ablutions pendant l'attente. Après des tours obligatoires, il faudrait les refaire. Et n'enchaîne pas sept tours, puis sept autres, pour passer le temps !",
+    aqwal: [
+      { auteur: "Mālik (Ibn al-Qāsim, par al-Mawwāq)", avis: "Après le maghrib de préférence ; juste avant, c'est permis.", statut: "non_precise" },
+      { auteur: "Ibn Rouchd (at-Tawḍīḥ)", avis: "Mieux vaut les prier avant le maghrib : elles restent proches des tours et sont courtes.", statut: "non_precise" },
+      { auteur: "Al-Qarāfī (par al-Mawwāq)", avis: "Après le ṣoubḥ, on attend que le soleil se lève.", statut: "mashhur" },
+      { auteur: "Mouṭarrif et Ibn al-Mājishoūn (at-Tawḍīḥ)", avis: "Après le ṣoubḥ, s'il fait encore sombre, on peut les prier.", statut: "non_precise" },
+      { auteur: "Ibn al-Jallāb (par al-Ḥaṭṭāb)", avis: "Il est déconseillé d'enchaîner plusieurs fois sept tours et de regrouper leurs rakʿas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : après le maghrib et « قَبْلَ تَنَفُّلِهِ », avant toute prière en plus (al-Dardīr). Al-Dasūqī : c'est l'avis retenu, contre celui d'Ibn Rouchd.",
+    tarjih_hattab: "Al-Ḥaṭṭāb précise que tout cela suppose que l'on ait gardé ses ablutions.",
+    tanbihat: [
+      "Celui qui a enchaîné deux fois sept tours, exprès ou par oubli, prie deux rakʿas pour chacune (al-Moudawwana, par al-Ḥaṭṭāb).",
+      "Ablutions perdues avant les deux rakʿas : après des tours obligatoires, on recommence les tours ; après des tours en plus, seulement si on le veut, à condition de ne pas les avoir perdues exprès (Mālik, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Quarante minutes. C'est ce qu'il reste avant le coucher du soleil, et Isabelle, assise en tailleur, garde ses ablutions comme on porte un verre plein. Pas un geste de trop. Pas une gorgée d'eau : on ne sait jamais. « Tu veux un café ? » lui propose Nathan. « Surtout pas. » « On fait encore sept tours, en attendant ? » « Non plus. D'abord je finis ceux-là. » Il soupire, s'assoit à côté d'elle. Ils regardent les gens tourner. La lumière devient dorée, puis rose, puis grise. L'appel. Le maghrib. Et juste après, avant même que Nathan ait tourné la tête, elle est debout. Deux rakʿas. Le verre n'a pas débordé.",
+    erreurs_frequentes: [
+      "Prier les deux rakʿas juste après l'ʿasr.",
+      "Enchaîner sept nouveaux tours sans avoir prié pour les premiers."
+    ],
+    termes: [
+      { ar: "رَكْعَتَا الطَّوَافِ", translit: "rakʿatâ t-tawâf", def: "Les deux unités de prière que l'on fait après le ṭawâf." },
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." },
+      { ar: "نَفْل", translit: "nafl", def: "Prière ou œuvre surérogatoire (pluriel نَوَافِل) ; chez al-Dardīr, ici, tout ce qui n'est pas obligatoire." }
+    ],
+    quiz: [
+      { q: "Tu finis tes tours après l'ʿasr. Quand pries-tu les deux rakʿas, de préférence ?", choix: ["Tout de suite", "Le lendemain", "Après le maghrib, avant toute prière en plus", "Avant de dormir"], bonne: 2, explication: "« وَرُكُوعُهُ لِلطَّوَافِ بَعْدَ الْمَغْرِبِ قَبْلَ تَنَفُّلِهِ » (Khalīl)." },
+      { q: "Peut-on enchaîner trois fois sept tours, puis prier pour tous ?", choix: ["Oui, c'est mieux", "Oui, la nuit seulement", "Oui, sans prier du tout", "C'est déconseillé : on prie après chaque fois sept"], bonne: 3, explication: "« وَيُكْرَهُ أَنْ يَطُوفَ الْمَرْءُ أَسَابِيعَ » (Ibn al-Jallāb, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Nathan prie ses deux rakʿas une fois le soleil couché, mais juste avant le maghrib. Que lui dis-tu ?", choix: ["« C'est nul »", "« C'est permis ; après le maghrib, c'est encore mieux »", "« Refais tes tours »", "« Tu dois une bête »"], bonne: 1, explication: "« وَإِنْ رَكَعَهُمَا قَبْلَ الْمَغْرِبِ فَجَائِزٌ وَبَعْدَ الْمَغْرِبِ أَحَبُّ إلَيْنَا » (al-Mawwāq, d'après Ibn al-Qāsim)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "114–115" },
+    alertes: [
+      "Texte de Mawāhib (569/1223) : « وَهَذَا حُكْمُ الْعَائِدِ فِي ذَلِكَ » (« c'est la règle de celui qui revient ») ; lire « الْعَامِدِ », « de celui qui le fait exprès », d'après la suite (n° 2371). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 42–43 (Shamela 21604, pages 592–593) ; témoins : al-Kharashī et al-ʿAdawī (91/683–684) ; al-Mawwāq (21611/1207–1208) ; ʿUlaysh (21614/794) ; at-Tawḍīḥ (14442/1072–1074)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-26",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 26,
+    titre: "Et les prier dans la mosquée",
+    titre_ar: "وَبِالْمَسْجِدِ",
+    objectif: "Savoir s'il vaut mieux prier les deux rakʿas dans la mosquée.",
+    matn: "وَبِالْمَسْجِدِ",
+    regle_pratique: "Prie tes deux rakʿas dans la grande mosquée de préférence. Si tu as dû sortir, prie-les là où tu es, tant que tu as tes ablutions : c'est valable, et tu n'as pas à revenir.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien, si l'on a gardé ses ablutions."
+    },
+    explication: "Khalīl avait déjà dit : derrière le Maqām. Pourquoi ajouter : dans la mosquée ? Al-Dasūqī se pose la même question et sourit presque : c'était déjà compris. Mais pense à celui qui vient de finir ses tours après l'ʿasr. Il doit attendre une heure, il a faim, son hôtel est à cinq minutes. Il sort. C'est pour lui que cette petite règle existe. Reste, si tu le peux : l'attente fait partie du voyage, et la mosquée est le plus bel endroit pour attendre. Et si tu es sorti, le soleil se couche, tu pries dans ta chambre, sur ta serviette. C'est bon. Personne ne te renverra là-bas.",
+    aqwal: [
+      { auteur: "al-Bājī (at-Tawḍīḥ)", avis: "Il est recommandé de les prier dans la mosquée.", statut: "non_precise" },
+      { auteur: "Mālik (al-Mawwāziyya, at-Tawḍīḥ)", avis: "L'heure le surprend chez lui : j'espère que cela suffit s'il les prie là.", statut: "non_precise" },
+      { auteur: "Al-Qarāfī (par al-Mawwāq)", avis: "Priées en chemin avec les mêmes ablutions, elles comptent ; il ne revient pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est recommandé dans la mosquée ; « فَلَوْ صَلَّاهُمَا خَارِجَهُ أَجْزَأَهُ », et priées dehors, elles comptent (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Dardīr parle de les refaire, tant qu'on a ses ablutions, quand on les a priées dehors. Al-Qarāfī dit seulement que l'on n'a pas à revenir."
+    ],
+    divergences: [],
+    exemple: "Sandrine a dû remonter : l'enfant dormait debout. Elle l'a couché dans le grand lit, tout habillé, une sandale encore au pied. Par la fenêtre, dix étages plus bas, la mosquée est comme un lac de lumière. L'appel du maghrib monte. Elle prie entre le lit et la valise. Puis ses deux rakʿas, celles des tours, qu'elle garde depuis l'après-midi. Quand elle a fini, elle appuie son front à la vitre. « Tu aurais voulu être en bas », dit Evariste, qui vient de rentrer avec le pain. L'enfant bouge, soupire, attrape un coin de son voile. « Non », dit-elle. « Ici, c'est bien aussi. »",
+    erreurs_frequentes: [
+      "Croire que les deux rakʿas priées à l'hôtel sont perdues.",
+      "Quitter la mosquée sans raison, et perdre ses ablutions en route."
+    ],
+    termes: [
+      { ar: "رَكْعَتَا الطَّوَافِ", translit: "rakʿatâ t-tawâf", def: "Les deux unités de prière que l'on fait après le ṭawâf." }
+    ],
+    quiz: [
+      { q: "Où prie-t-on ces deux rakʿas, de préférence ?", choix: ["Dans la grande mosquée", "Dans la rue", "À Minā", "Chez soi, toujours"], bonne: 0, explication: "« وَبِالْمَسْجِدِ » (Khalīl)." },
+      { q: "Priées à l'hôtel, avec les mêmes ablutions, elles sont :", choix: ["Nulles", "À payer par une bête", "Valables", "À refaire le lendemain"], bonne: 2, explication: "« فَلَوْ صَلَّاهُمَا خَارِجَهُ أَجْزَأَهُ » (al-Dardīr)." },
+      { q: "Mise en situation : Evariste a prié les siennes sur le parking, en rentrant, avec ses ablutions des tours. Doit-il retourner à la mosquée ?", choix: ["Oui, tout de suite", "Oui, avant minuit", "Oui, avec une aumône", "Non"], bonne: 3, explication: "« فَإِنْ صَلَّاهُمَا فِي طَرِيقِهِ بِوُضُوءٍ وَاحِدٍ فَلَا رُجُوعَ عَلَيْهِ » (al-Qarāfī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "115" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ce mot ici : la fiche s'appuie sur al-Dardīr, al-Dasūqī et les autres commentateurs. La page indiquée est celle où ce mot prendrait place.",
+      "ʿUlaysh écrit « بِالْمَسْجِدِ », sans « et » ; nous gardons « وَبِالْمَسْجِدِ », une recommandation de plus (n° 2334).",
+      "Texte d'al-Dardīr (21604/593) : « أَجْزَأَهُ أَوْ أَعَادَهُمَا » (« cela suffit, ou il les refait ») ; la phrase se lit mieux avec « وَأَعَادَهُمَا », « et il les refait », sans certitude (n° 2372). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 43 (Shamela 21604, page 593) ; témoins : al-Kharashī et al-ʿAdawī (91/684) ; al-Mawwāq (21611/1208) ; ʿUlaysh (21614/794) ; at-Tawḍīḥ (14442/1073)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-27",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 27,
+    titre: "Presser aussi le pas si l'on commence tout près de La Mecque",
+    titre_ar: "وَرَمَلُ مُحْرِمٍ مِنْ كَالتَّنْعِيمِ",
+    objectif: "Savoir si l'on presse le pas quand on a commencé tout près de La Mecque.",
+    matn: "وَرَمَلُ مُحْرِمٍ مِنْ كَالتَّنْعِيمِ",
+    regle_pratique: "Homme, tu es entré en état de ʿoumra tout près, à at-Tanʿīm par exemple ? Presse le pas aussi pendant tes trois premiers tours. Pour toi, c'est recommandé ; pour celui qui vient de loin, c'est une sunna.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "Celui qui arrive de loin presse le pas, on l'a vu. Mais celui qui habite l'hôtel d'en face, et qui a pris un taxi pour aller à at-Tanʿīm et revenir ? On hésite. Est-il vraiment quelqu'un qui « arrive » ? Trois réponses circulaient : oui comme les autres, non pas du tout, oui mais moins fort. La troisième l'a emporté. Al-Moudawwana le dit joliment : pour lui, ce n'est pas demandé avec la même force. Alors ne te crois pas trop voisin pour ce geste. Même après un quart d'heure de route, tu entres chez Quelqu'un. On peut arriver de tout près.",
+    aqwal: [
+      { auteur: "al-Moudawwana (at-Tawḍīḥ)", avis: "C'est recommandé, avec moins d'insistance que pour celui qui vient d'un lieu d'entrée.", statut: "mashhur" },
+      { auteur: "Mālik (at-Tawḍīḥ)", avis: "Celui qui fait une ʿoumra presse le pas, qu'il habite La Mecque ou non, car il arrive.", statut: "non_precise" },
+      { auteur: "Ibn ʿOumar (par Ibn al-Mawwāz, at-Tawḍīḥ)", avis: "Quand il commençait à La Mecque, il ne pressait pas le pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est recommandé à l'homme qui a commencé à at-Tanʿīm ou à al-Jiʿrāna, « فِي الْأَشْوَاطِ الثَّلَاثَةِ الْأُوَلِ مِنْ طَوَافِهِ », pendant les trois premiers tours (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb précise que cela vaut pour un pèlerinage, une ʿoumra, ou les deux réunis.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "« Vous venez d'où ? » demande le jeune homme, en sautillant à côté de lui. « Moi ? De Dakar. Deux jours de voyage. » Il est poussiéreux, radieux. « Et vous ? » Urbain hésite. Il pourrait dire Lille. Mais il est ici depuis trois semaines, et ce matin, il est juste allé à at-Tanʿīm, en taxi, entre le petit déjeuner et la sieste. « De l'hôtel », avoue-t-il. Le jeune homme éclate de rire. « Alors vous aussi, vous arrivez ! » Et il lui prend le bras. Urbain se met à sautiller, un peu gêné d'abord. Au deuxième tour, il a oublié l'hôtel. Au troisième, il a deux jours de voyage dans les jambes.",
+    erreurs_frequentes: [
+      "Croire que ce geste est réservé à ceux qui viennent de très loin.",
+      "Se le reprocher si l'on a marché."
+    ],
+    termes: [
+      { ar: "الرَّمَلُ", translit: "ar-ramal", def: "Presser le pas en faisant de petits bonds légers et en bougeant les épaules, pendant les trois premiers tours." },
+      { ar: "التَّنْعِيمُ", translit: "at-tanʿîm", def: "At-Tanʿîm : lieu proche de La Mecque, hors du territoire sacré, d'où ʿÂ'icha a fait une ʿoumra." },
+      { ar: "عُمْرَة", translit: "ʿoumra", def: "Visite de la Kaʿba : les sept tours et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage, sans se tenir à ʿArafa." }
+    ],
+    quiz: [
+      { q: "Pour celui qui a commencé à at-Tanʿīm, presser le pas est :", choix: ["Obligatoire", "Recommandé", "Interdit", "Inutile"], bonne: 1, explication: "« مُسْتَحَبٌّ سَوَاءٌ أَحْرَمَ بِحَجٍّ أَوْ بِعُمْرَةٍ أَوْ بِقِرَانٍ » (al-Ḥaṭṭāb)." },
+      { q: "Pendant quels tours ?", choix: ["Les trois premiers", "Les quatre derniers", "Les sept", "Le dernier seulement"], bonne: 0, explication: "« فِي الْأَشْوَاطِ الثَّلَاثَةِ الْأُوَلِ مِنْ طَوَافِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : la femme de Urbain a fait la même ʿoumra depuis at-Tanʿīm. Presse-t-elle le pas ?", choix: ["Oui, comme lui", "Oui, deux fois plus", "Non : ce geste est pour l'homme", "Seulement la nuit"], bonne: 2, explication: "Al-Dardīr parle ici de « رَمَلُ رَجُلٍ », l'homme ; les femmes marchent (fiche 07)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "115" },
+    alertes: [
+      "Mawāhib écrit « وَرَمَلَ مُحْرِمٌ مَنْ كَالتَّنْعِيمِ » (« un pèlerin a pressé le pas, celui qui… ») ; nous gardons « وَرَمَلُ مُحْرِمٍ مِنْ كَالتَّنْعِيمِ » (n° 2335). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 43 (Shamela 21604, page 593) ; témoins : al-Kharashī et al-ʿAdawī (91/684) ; al-Mawwāq (21611/1208) ; ʿUlaysh (21614/794) ; at-Tawḍīḥ (14442/1081–1082)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-28",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 28,
+    titre: "Ou pendant le grand tour, pour qui n'a pas fait les tours de l'arrivée",
+    titre_ar: "أَوْ بِالْإِفَاضَةِ لِمُرَاهَقٍ",
+    objectif: "Savoir si l'on presse le pas pendant le grand tour.",
+    matn: "أَوْ بِالْإِفَاضَةِ لِمُرَاهَقٍ",
+    regle_pratique: "Homme, tu n'as pas fait les tours de l'arrivée, parce que tu étais en retard ou que tu as commencé à La Mecque ? Presse le pas pendant les trois premiers tours du grand tour, après ʿArafa. C'est recommandé. Si tu avais fait les tours de l'arrivée, marche.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "Presser le pas est le geste de l'arrivée. Mais certains n'ont jamais « arrivé » : le retardataire qui a filé droit à ʿArafa, celui qui a commencé à La Mecque même, celui qui a oublié. Pour eux, le premier vrai rendez-vous avec la Kaʿba, c'est le grand tour. Alors le geste se déplace : ils le font là. Et celui qui a bien fait ses tours d'arrivée, mais en marchant, exprès ou par oubli ? Pour lui, c'est trop tard, et ce n'est pas grave : on ne se rattrape pas ici. Khalīl n'a cité que le retardataire ; al-Ḥaṭṭāb et al-Dardīr ont élargi la phrase, pour que chacun s'y retrouve.",
+    aqwal: [
+      { auteur: "al-Dardīr", avis: "Pour tous ceux qui n'ont pas fait les tours de l'arrivée, quelle qu'en soit la raison.", statut: "non_precise" },
+      { auteur: "Ibn Yoūnous (par al-Mawwāq)", avis: "On presse le pas seulement pendant les tours que suivent des trajets : ceux de l'arrivée, ou le grand tour pour le retardataire.", statut: "non_precise" },
+      { auteur: "Khalīl (at-Tawḍīḥ)", avis: "Le grand tour est pour eux le premier.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est recommandé à « كُلِّ مَنْ لَمْ يَطُفْ لِلْقُدُومِ لِفَقْدِ شَرْطِهِ، أَوْ نِسْيَانِهِ », tous ceux qui n'ont pas fait les tours de l'arrivée, parce qu'ils n'étaient pas demandés ou par oubli (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb aurait préféré que Khalīl écrive « quelqu'un comme le retardataire », pour inclure celui qui commence à La Mecque et celui qui a oublié.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Oriane filme tout. Ce matin, son mari Florian entre enfin sur l'esplanade, pour la toute première fois. Pneu crevé, frontière fermée, deux nuits sans dormir : il est arrivé à ʿArafa avec une heure d'avance, et rien d'autre. La Kaʿba, il ne l'avait jamais vue. Il s'arrête net. Sa main cherche le mur. Autour de lui, les gens tournent en marchant, tranquilles, ils la connaissent depuis une semaine. Florian, lui, commence à trotter, à petits bonds, comme un gamin. « Pourquoi il court, papa ? » demande la petite. Oriane baisse son téléphone. « Parce que lui, dit-elle, il arrive seulement maintenant. »",
+    erreurs_frequentes: [
+      "Presser le pas pendant le grand tour alors qu'on a déjà fait les tours de l'arrivée.",
+      "Croire que le retardataire a perdu ce geste pour de bon."
+    ],
+    termes: [
+      { ar: "الرَّمَلُ", translit: "ar-ramal", def: "Presser le pas en faisant de petits bonds légers et en bougeant les épaules, pendant les trois premiers tours." },
+      { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." },
+      { ar: "رَاهَقَ", translit: "râhaqa", def: "Dans le pèlerinage : arriver si tard que l'on risque de manquer ʿArafa si l'on fait d'abord ses tours." }
+    ],
+    quiz: [
+      { q: "Qui presse le pas pendant le grand tour ?", choix: ["Tout le monde", "Personne", "Les femmes", "L'homme qui n'a pas fait les tours de l'arrivée"], bonne: 3, explication: "« أَوْ بِالْإِفَاضَةِ لِمُرَاهَقٍ » (Khalīl), élargi par al-Dardīr." },
+      { q: "Il a fait les tours de l'arrivée, mais en marchant. Presse-t-il le pas pendant le grand tour ?", choix: ["Oui, pour rattraper", "Non", "Oui, deux fois", "Oui, avec une bête"], bonne: 1, explication: "« فَلَا يُنْدَبُ الرَّمَلُ فِي الْإِفَاضَةِ » (al-Dardīr)." },
+      { q: "Mise en situation : le frère d'Florian habite La Mecque et a commencé son pèlerinage là. Que fait-il pendant ses trois premiers tours, après ʿArafa ?", choix: ["Il presse le pas, de préférence", "Il marche obligatoirement", "Il s'arrête à chaque tour", "Il se fait porter"], bonne: 0, explication: "Celui qui commence à La Mecque n'a pas de tours d'arrivée : il est concerné lui aussi (al-Ḥaṭṭāb, al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "115" },
+    alertes: [
+      "Le Mukhtaṣar seul écrit « بِالْإِضَافَةِ » (« par ajout »), et Mawāhib « لِمُرَاهِقٍ » ; nous gardons « بِالْإِفَاضَةِ لِمُرَاهَقٍ », « pendant le grand tour, pour le retardataire » (n° 2336). Le sens change.",
+      "Texte d'al-Kharashī (91/684) : « أَيْ: إضَافَةَ الْوَقْتِ » (« c'est-à-dire l'ajout du temps ») ; lire « أَضَاقَ بِهِ الْوَقْتُ » ou une forme proche, « le temps lui a manqué », d'après le contexte (n° 2373). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 43 (Shamela 21604, page 593) ; témoins : al-Kharashī et al-ʿAdawī (91/684) ; al-Mawwāq (21611/1208) ; ʿUlaysh (21614/794) ; at-Tawḍīḥ (14442/1081–1082)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-09-29",
+    kitab: "haj", bab: "01", fasl: "09", ordre: 29,
+    titre: "Mais pas pour des tours en plus, ni pour ceux de l'adieu",
+    titre_ar: "لَا تَطَوُّعٍ وَوَدَاعٍ",
+    objectif: "Savoir pendant quels tours on ne presse pas le pas.",
+    matn: "لَا تَطَوُّعٍ وَوَدَاعٍ",
+    regle_pratique: "Pour des tours que tu fais en plus, et pour les tours d'adieu, marche tranquillement. Ne presse pas le pas : ce n'est pas demandé, et c'est même déconseillé.",
+    qualification: {
+      hukm: "makruh",
+      nature: "adab",
+      effet_si_omis: "Celui qui presse le pas quand même ne doit rien : ses tours sont valables."
+    },
+    explication: "Un geste a son moment. Petits bonds et épaules qui roulent, c'est la joie de l'arrivée. Un soir où tu viens tourner pour le plaisir, tu n'arrives pas : tu es là. Et le dernier jour, pour les tours d'adieu, encore moins. Qui voudrait se presser ? Les savants sont tous d'accord sur ce point. La raison d'al-Kharashī est simple : rien n'est rapporté là-dessus. Voilà une façon de penser à garder. Une bonne chose n'est pas bonne partout. On n'invente pas des gestes parce qu'on les trouve beaux ; on demande quand ils ont été faits. Marche, donc. Lentement, si tu veux. C'est la dernière fois.",
+    aqwal: [
+      { auteur: "Sanad (par al-Mawwāq)", avis: "Pour les tours d'adieu, personne ne dit le contraire : on marche.", statut: "non_precise" },
+      { auteur: "Ibn Yoūnous (par al-Mawwāq)", avis: "On ne presse pas le pas pendant des tours en plus.", statut: "non_precise" },
+      { auteur: "al-Kharashī et ʿUlaysh", avis: "C'est déconseillé dans les deux cas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لَا تَطَوُّعٍ وَوَدَاعٍ », presser le pas n'est recommandé ni pour des tours en plus, ni pour ceux de l'adieu (al-Dardīr). Al-Kharashī et ʿUlaysh précisent : c'est déconseillé.",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Le car part dans deux heures. Thaïs a mis exprès ses chaussettes épaisses, celles qui ne glissent pas. Elle connaît le chemin par cœur, maintenant : le vert, l'angle, le vent toujours un peu frais près du demi-cercle. À côté d'elle, un homme trotte, à petits bonds, un tout nouveau, les yeux partout. Elle lui sourit. Elle, elle ralentit. Au cinquième tour, elle ralentit encore. Au septième, elle marche si doucement que des enfants la dépassent. Margaux, sa fille, a compris ; elle a glissé sa main dans la sienne et ne dit rien. Il reste vingt mètres. Dix. Thaïs fait des pas de plus en plus petits.",
+    erreurs_frequentes: [
+      "Presser le pas à chaque fois que l'on tourne autour de la Kaʿba.",
+      "Se dépêcher pendant les tours d'adieu pour ne pas rater le car."
+    ],
+    termes: [
+      { ar: "الرَّمَلُ", translit: "ar-ramal", def: "Presser le pas en faisant de petits bonds légers et en bougeant les épaules, pendant les trois premiers tours." },
+      { ar: "طَوَافُ الْوَدَاعِ", translit: "tawâfou l-wadâʿ", def: "Les tours d'adieu : les sept tours que l'on fait avant de quitter La Mecque." },
+      { ar: "تَطَوُّع", translit: "tatawwouʿ", def: "Acte d'adoration volontaire, que l'on fait en plus de ce qui est obligatoire." }
+    ],
+    quiz: [
+      { q: "Pour les tours d'adieu, comment tourne-t-on ?", choix: ["En courant", "En pressant le pas trois tours", "En marchant", "À reculons"], bonne: 2, explication: "« لَا يُخْتَلَفُ فِي طَوَافِ الْوَدَاعِ أَنَّهُ لَا رَمَلَ فِيهِ » (Sanad, par al-Mawwāq)." },
+      { q: "Pourquoi ne presse-t-on pas le pas pendant des tours en plus, d'après al-Kharashī ?", choix: ["Parce qu'on est fatigué", "Parce que c'est la nuit", "Parce que le sol glisse", "Parce que rien n'est rapporté là-dessus"], bonne: 3, explication: "« لَا يُسْتَحَبُّ الرَّمَلُ فِي حَقِّهِ لِعَدَمِ الْوَارِدِ فِيهِ » (al-Kharashī)." },
+      { q: "Mise en situation : le mari de Margaux a pressé le pas pendant ses tours d'adieu. Que lui dis-tu ?", choix: ["« Tes tours sont nuls »", "« Tes tours sont bons, mais pour l'adieu, on marche »", "« Offre une bête »", "« Recommence demain »"], bonne: 1, explication: "C'est seulement déconseillé : « وَالظَّاهِرُ كَرَاهَتُهُ فِيهِمَا » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "115" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et les autres commentateurs. La page indiquée est celle où ces mots prendraient place.",
+      "Al-Kharashī écrit « لَا تَطَوُّعَ وَوَدَاعَ » ; nous gardons « لَا تَطَوُّعٍ وَوَدَاعٍ ». Même sens (n° 2337).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 43 (Shamela 21604, page 593) ; témoins : al-Kharashī et al-ʿAdawī (91/684) ; al-Mawwāq (21611/1208) ; ʿUlaysh (21614/794)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-385 */
+  /* FIN-UNITE-386 */
 ]);
