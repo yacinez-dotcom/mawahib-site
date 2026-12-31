@@ -1,7 +1,7 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 9 — v1.2
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 9 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
-   Ce fichier : suite de haj-01-p8.js — haj-01-09 (les beaux gestes des tours, des trajets et de l'arrivée), à partir de la fiche 14.
+   Ce fichier : suite de haj-01-p8.js — haj-01-09 (les beaux gestes des tours, des trajets et de l'arrivée), à partir de la fiche 14 ; puis haj-01-10.
    v1.0 : unité 385 — haj-01-09-14 à -21 (Mawāhib, t. 3, p. 110–113 ; al-Dardīr / al-Dasūqī, t. 2, p. 41–42)
           (2026-12-31) ; n° 2367 à 2370 ; témoins : al-Kharashī et al-ʿAdawī (91/681–683), al-Mawwāq (21611/1202–1205),
           ʿUlaysh (21614/791–793), at-Tawḍīḥ (14442/1057–1058, 1072–1074, 1078–1079, 1084).
@@ -10,7 +10,10 @@
           ʿUlaysh (21614/793–794), at-Tawḍīḥ (14442/1057, 1072–1074, 1081–1082).
    v1.2 : unité 387 — haj-01-09-30 et -31, et la synthèse haj-01-09-syn (Mawāhib, t. 3, p. 115–117 ; al-Dardīr / al-Dasūqī,
           t. 2, p. 43) (2026-12-31) ; n° 2374 ; témoins : al-Kharashī et al-ʿAdawī (91/684), al-Mawwāq (21611/1208–1210),
-          ʿUlaysh (21614/794–795). Fin de la partie haj-01-09. */
+          ʿUlaysh (21614/794–795). Fin de la partie haj-01-09.
+   v1.3 : unité 389 — haj-01-10-01 à -08 (Mawāhib, t. 3, p. 117–119 ; al-Dardīr / al-Dasūqī, t. 2, p. 43–44)
+          (2026-12-31) ; n° 2412 et 2413 ; témoins : al-Kharashī et al-ʿAdawī (91/684–686), al-Mawwāq (21611/1210–1212),
+          ʿUlaysh (21614/795–797), at-Tawḍīḥ (14442/1091–1096). */
 App.data.ajouterFiches([
   /* Unité 385 — haj-01-09-14 à -21 : les deux rakʿas, le mur, la Pierre, l'arrivée à La Mecque */
   {
@@ -867,6 +870,401 @@ App.data.ajouterFiches([
       { q: "Mise en situation : pendant ses trajets, une amie de Maud perd ses ablutions et continue. Ses trajets ?", choix: ["Nuls", "À refaire avec les tours", "Valables", "Valables avec une bête"], bonne: 2, explication: "« وَلِلسَّعْيِ شُرُوطُ الصَّلَاةِ » (Khalīl) : c'est seulement recommandé. Fiche 31." }
     ],
     verification: "verifie"
+  },
+  /* Unité 389 — haj-01-10-01 à -08 : du septième jour à l'après-midi de ʿArafa */
+  {
+    id: "haj-01-10-01",
+    kitab: "haj", bab: "01", fasl: "10", ordre: 1,
+    titre: "Le septième jour, l'imam explique aux pèlerins ce qui les attend",
+    titre_ar: "وَخُطْبَةٌ بَعْدَ ظُهْرِ السَّابِعِ بِمَكَّةَ وَاحِدَةٌ يُخْبِرُ فِيهَا بِالْمَنَاسِكِ",
+    objectif: "Savoir à quoi sert le discours du septième jour.",
+    matn: "وَخُطْبَةٌ بَعْدَ ظُهْرِ السَّابِعِ بِمَكَّةَ وَاحِدَةٌ يُخْبِرُ فِيهَا بِالْمَنَاسِكِ",
+    regle_pratique: "Le septième jour du mois du pèlerinage, à La Mecque, après la prière du ẓuhr, l'imam explique aux pèlerins les gestes des deux jours qui viennent. C'est une sunna. Si tu es là, va l'écouter : c'est pour toi qu'il parle.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Ces passages n'indiquent aucune réparation."
+    },
+    explication: "Demain, tout commence. Alors, la veille, quelqu'un se lève et dit : voilà ce qui vous attend. À quelle heure partir, où prier, où dormir, quand reprendre la route. Rien de plus, rien de moins : juste le programme jusqu'au prochain discours, celui de ʿArafa. On n'apprend pas tout d'un coup, on apprend ce dont on a besoin demain. Celui qui sait déjà se rafraîchit la mémoire ; celui qui ne sait rien arrête de paniquer. Ce septième jour portait un joli nom : le jour de la parure. Le père d'al-Ḥaṭṭāb propose son explication : c'est le jour où tout le monde se retrouve, comme pour une fête.",
+    aqwal: [
+      { auteur: "Ibn al-Mawwāz (par al-Ḥaṭṭāb)", avis: "L'imam parle d'une seule traite, sans s'asseoir au milieu.", statut: "mashhur" },
+      { auteur: "Mouṭarrif et Ibn al-Mājishoūn (par Ibn Ḥabīb, cité par al-Ḥaṭṭāb)", avis: "Il s'assoit au milieu : cela fait deux parties. C'est ce que dit al-Moudawwana.", statut: "rajih" },
+      { auteur: "Moukhtaṣar al-Waqār (par al-Ḥaṭṭāb)", avis: "Ce discours a lieu le matin.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, contre la lettre de Khalīl, qui le compte parmi les gestes recommandés : « وَالْمُعْتَمَدُ أَنَّهَا سُنَّةٌ », c'est une sunna (al-Dasūqī) ; et il se fait en deux parties, avec une pause assise (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb range ce discours parmi les sunnas, et juge solide l'avis de la pause au milieu. Pour lui, l'imam déjà en état de pèlerinage commence de préférence par la parole du pèlerin ; sinon, par « Allâhou akbar ».",
+    tanbihat: [
+      "Le pèlerinage compte trois discours : le septième jour à La Mecque, le neuvième à ʿArafa, le onzième à Minā (at-Tawḍīḥ).",
+      "Expliquer les gestes est le but même : un imam qui n'en dirait rien n'aurait pas fait ce discours (al-ʿAdawī)."
+    ],
+    divergences: [
+      "Un seul discours sans pause est l'avis « connu » ; al-Dardīr et al-Dasūqī donnent pourtant plus de poids aux deux parties, parce que cela vient d'al-Moudawwana. ʿUlaysh rapporte une réserve : personne n'a appelé ce second avis « connu »."
+    ],
+    exemple: "Ludivine a tout noté dans un carnet. Trois pages. Avec des flèches. La veille du départ, elle ne comprend plus aucune flèche. « On part quand, déjà ? Et on dort où ? » Gatien hausse les épaules : « Je croyais que c'était toi qui savais. » Ils se regardent, et c'est un petit moment de solitude. Puis l'imam se lève, après la prière. Demain, Minā. Vous y prierez, vous y dormirez. Après-demain, le soleil se lève, et vous partez. Ludivine l'écoute, le stylo en l'air. C'est tout ? C'est tout. Elle barre ses trois pages, tranquillement, et elle écrit une seule ligne : demain, Minā.",
+    erreurs_frequentes: [
+      "Partir sans savoir ce que l'on va faire, parce qu'on n'a pas osé demander.",
+      "Croire que ce discours est une prière du vendredi : c'est une explication."
+    ],
+    termes: [
+      { ar: "خُطْبَة", translit: "khoutba", def: "Sermon ; celui du vendredi précède la prière du vendredi, et pendant ce temps la surérogatoire est interdite." },
+      { ar: "تَلْبِيَة", translit: "talbiya", def: "Formule « labbayka Llâhoumma labbayk » que le pèlerin répète ; même règle que l'adhān pour le salut." }
+    ],
+    quiz: [
+      { q: "Quand a lieu le premier discours du pèlerinage ?", choix: ["Le jour de la fête", "Le septième jour, après le ẓuhr", "La nuit de ʿArafa", "Le dernier jour, avant les tours d'adieu"], bonne: 1, explication: "« بَعْدَ ظُهْرِ السَّابِعِ بِمَكَّةَ » (Khalīl)." },
+      { q: "De quoi parle l'imam ce jour-là ?", choix: ["Des gestes à faire jusqu'au discours suivant", "De l'histoire de la ville", "Du prix des bêtes", "De tout le pèlerinage, en détail"], bonne: 0, explication: "« الَّتِي تُفْعَلُ مِنْهَا إلَى الْخُطْبَةِ الثَّانِيَةِ » (al-Dardīr)." },
+      { q: "Mise en situation : Gatien connaît déjà tous les gestes. Ce discours le concerne-t-il ?", choix: ["Non, il est réservé aux débutants", "Non, il est réservé aux habitants de La Mecque", "Seulement s'il a fait une erreur", "Oui : il lui rappelle ce qu'il sait"], bonne: 3, explication: "« تَذْكِيرًا لِلْعَالِمِ وَتَعْلِيمًا لِلْجَاهِلِ » (ʿUlaysh) : un rappel pour celui qui sait, une leçon pour celui qui ne sait pas." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "117–118" },
+    alertes: [
+      "Mawāhib ne donne pas les mots « يُخْبِرُ فِيهَا بِالْمَنَاسِكِ » ; al-Kharashī et al-Mawwāq les écrivent sans « فِيهَا ». Même sens (n° 2375).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 43 (Shamela 21604, page 593) ; témoins : al-Kharashī et al-ʿAdawī (91/684) ; al-Mawwāq (21611/1210–1211) ; ʿUlaysh (21614/795–796) ; at-Tawḍīḥ (14442/1091–1092, 1094)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-10-02",
+    kitab: "haj", bab: "01", fasl: "10", ordre: 2,
+    titre: "Partir à Minā, à temps pour y prier le ẓuhr",
+    titre_ar: "وَخُرُوجُهُ لِمِنًى قَدْرَ مَا يُدْرِكُ بِهَا الظُّهْرَ",
+    objectif: "Savoir quand partir de La Mecque pour Minā.",
+    matn: "وَخُرُوجُهُ لِمِنًى قَدْرَ مَا يُدْرِكُ بِهَا الظُّهْرَ",
+    regle_pratique: "Le huitième jour, quitte La Mecque pour Minā assez tôt pour y prier le ẓuhr à l'heure. Pars après midi si tu marches bien, dès le matin si tu es faible ou lent. C'est recommandé. Ne pars pas la veille : c'est déconseillé.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Ces passages n'indiquent aucune réparation. Mais retarder le ẓuhr au-delà de son temps normal n'est pas permis."
+    },
+    explication: "Le vrai départ, c'est aujourd'hui. On l'appelle le jour de l'eau : autrefois, on remplissait les outres pour ʿArafa. Tu quittes La Mecque, et tu vises une chose simple : être à Minā pour le ẓuhr. Mais si l'on part après midi, on arrive tard, non ? Al-Ḥaṭṭāb fait le calcul, et il répond : ce qu'on vise, c'est la fin du temps normal du ẓuhr. Donc pas de course. Et si tu es malade, âgé, chargé ? Pars le matin, sans te sentir en faute. Le seul départ déconseillé, c'est celui d'un autre jour : prendre de l'avance d'une nuit, ou même envoyer ses bagages devant.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "C'est la sunna de quitter La Mecque ce jour-là, assez tôt pour prier le ẓuhr à Minā.", statut: "non_precise" },
+      { auteur: "Mālik (al-Moudawwana, par at-Tawḍīḥ)", avis: "Il n'aime pas que l'on parte à Minā avant ce jour, ni à ʿArafa avant le sien.", statut: "non_precise" },
+      { auteur: "al-Jazūlī (par al-Ḥaṭṭāb)", avis: "On sort après le lever du soleil, pour arriver vers midi.", statut: "non_precise" },
+      { auteur: "Ashhab (at-Tawḍīḥ)", avis: "Il permet d'envoyer les tentes à l'avance.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé de partir le huitième jour « قَدْرَ مَا يُدْرِكُ بِهَا الظُّهْرَ », assez tôt pour prier le ẓuhr à Minā dans son temps normal (al-Dardīr). Partir avant ce jour est déconseillé, même pour les bagages (al-Dasūqī).",
+    tarjih_hattab: "Pour al-Ḥaṭṭāb, il s'agit d'arriver avant la fin du temps normal du ẓuhr. Partir dès le matin du huitième jour ne pose pas de problème.",
+    tanbihat: [
+      "À Minā, chaque prière se fait à son heure, sans les réunir ; celles de quatre rakʿas sont raccourcies à deux (at-Tawḍīḥ).",
+      "Si ce jour tombe un vendredi : pour le voyageur, prier le ẓuhr à Minā vaut mieux. Celui qui habite La Mecque, ou qui y séjourne et compte comme résident, doit y prier le vendredi avant de partir (al-Dasūqī)."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb compte ce départ parmi les sunnas, comme les gestes qui suivent jusqu'à la prière de ʿArafa ; al-Dardīr le laisse parmi les gestes recommandés."
+    ],
+    exemple: "« On part maintenant », dit Armelle. Il est sept heures du matin. Hugues, déjà en sandales, déjà impatient, applaudit. Mais elle secoue la tête : « Pas toi. Papa et moi. » Le vieux monsieur est assis sur le lit, sa canne entre les genoux. Il marche comme on compte des pièces. « Vous allez arriver des heures avant tout le monde ! » « Oui. Et si on part à midi avec toi, on arrivera à la nuit. » Hugues réfléchit. Il regarde la canne. Il prend le sac de son père, sans un mot, et il ouvre la porte. « Finalement, je n'aime pas marcher vite. »",
+    erreurs_frequentes: [
+      "Partir la veille pour avoir une bonne place.",
+      "Attendre l'après-midi avec quelqu'un qui marche lentement, et rater l'heure du ẓuhr."
+    ],
+    termes: [
+      { ar: "يَوْمُ التَّرْوِيَةِ", translit: "yawmou t-tarwiya", def: "Le huitième jour du mois du pèlerinage, où l'on part à Minā ; on y faisait autrefois provision d'eau pour ʿArafa." },
+      { ar: "الْوَقْتُ الْمُخْتَارُ", translit: "al-waqtou l-moukhtâr", def: "Le temps « choisi » d'une prière, par opposition au temps de nécessité (al-waqt ad-darourî) qui le suit." },
+      { ar: "قَصْرُ الصَّلَاةِ", translit: "qasrou s-salât", def: "Raccourcissement de la prière : prier deux unités au lieu de quatre en voyage." }
+    ],
+    quiz: [
+      { q: "Où prie-t-on le ẓuhr du huitième jour ?", choix: ["À ʿArafa", "À Mouzdalifa", "À Minā", "Devant la Kaʿba, obligatoirement"], bonne: 2, explication: "« وَخُرُوجُهُ لِمِنًى قَدْرَ مَا يُدْرِكُ بِهَا الظُّهْرَ » (Khalīl)." },
+      { q: "Peut-on partir à Minā la veille, le septième jour ?", choix: ["Oui, c'est mieux", "C'est déconseillé", "C'est obligatoire pour les femmes", "Oui, si l'on envoie d'abord ses bagages"], bonne: 1, explication: "« فَيَكْرَهُ الْخُرُوجُ لِكُلٍّ مِنْهُمَا قَبْلَ يَوْمِهِ وَلَوْ بِتَقْدِيمِ الْأَثْقَالِ » (al-Dasūqī)." },
+      { q: "Mise en situation : le père d'Armelle marche très lentement. Quand part-il, le huitième jour ?", choix: ["Dès le matin, pour arriver à temps", "Après le coucher du soleil", "Le lendemain", "Il doit attendre l'imam"], bonne: 0, explication: "« فَلَا بَأْسَ أَنْ يَخْرُجَ مِنْ أَوَّلِ النَّهَارِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "118" },
+    alertes: [
+      "Mawāhib et al-Mawwāq écrivent « يُدْرِكُ بِهِ » ; al-Mawwāq écrit « وَخُرُوجُهُ بِمِنًى » (« sa sortie, à Minā ») ; nous gardons « لِمِنًى », « vers Minā » (n° 2376). Le sens change.",
+      "Texte de Mawāhib (569/1227) : la phrase qui commence par « وَالْحَاصِلُ » est brouillée ; elle semble dire que l'on déconseille aussi le départ au matin du huitième jour. La suite de la page et at-Tawḍīḥ (14442/1095) disent clairement le contraire : seul le départ avant ce jour est déconseillé (n° 2412). Le sens change.",
+      "Les heures de départ sont souvent fixées par l'organisation du groupe. Ces textes n'en parlent pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 43 (Shamela 21604, page 593) ; témoins : al-Kharashī et al-ʿAdawī (91/684–685) ; al-Mawwāq (21611/1211) ; ʿUlaysh (21614/796) ; at-Tawḍīḥ (14442/1094–1096)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-10-03",
+    kitab: "haj", bab: "01", fasl: "10", ordre: 3,
+    titre: "Y passer la nuit",
+    titre_ar: "وَبَيَاتُهُ بِهَا",
+    objectif: "Savoir où passer la nuit qui précède ʿArafa.",
+    matn: "وَبَيَاتُهُ بِهَا",
+    regle_pratique: "Passe à Minā la nuit qui précède ʿArafa, et pries-y le ṣoubḥ. C'est recommandé. Si tu ne peux pas y dormir, tu ne dois rien.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien : pas de bête, selon l'avis connu."
+    },
+    explication: "C'est une nuit entre deux mondes. La Mecque est derrière, ʿArafa est devant. On ne te demande presque rien : cinq prières à Minā, du ẓuhr au ṣoubḥ, et du sommeil. Pourquoi s'arrêter là ? At-Tawḍīḥ a une réponse toute simple : pour couper la route en deux. Ce n'est pas un rite que l'on répare, c'est une étape. Et c'est bien pour cela que manquer cette nuit ne coûte rien. Attention, ne la confonds pas avec les nuits de Minā qui viennent après la fête : celles-là suivent d'autres règles, que l'on verra plus loin.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Le pèlerin passe à Minā cette nuit-là, la nuit de ʿArafa.", statut: "non_precise" },
+      { auteur: "al-Jazūlī (par al-Ḥaṭṭāb)", avis: "Celui qui n'y passe pas la nuit ne doit pas de bête.", statut: "mashhur" },
+      { auteur: "Ibn al-ʿArabī (par al-Ḥaṭṭāb)", avis: "Il doit une bête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé « بَيَاتُهُ بِهَا وَصَلَاةُ الصُّبْحِ بِهَا », d'y passer la nuit et d'y prier le ṣoubḥ (al-Dardīr). Al-Kharashī : aucune bête si on ne le fait pas.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pas de bête, parce que cette halte sert seulement à raccourcir le trajet : ce n'est pas un rite à part entière (at-Tawḍīḥ)."
+    ],
+    divergences: [],
+    exemple: "Côme n'arrive pas à dormir. Il est deux heures du matin, et le voisin ronfle comme un tracteur. Il se tourne. Il se retourne. Il finit par s'asseoir, et il voit que Régine, sa tante, ne dort pas non plus. « Tu as peur de demain ? » chuchote-t-elle. « Un peu. Et si je rate quelque chose ? » « Cette nuit, tu ne peux rien rater. Tu es là. C'est tout ce qu'on te demande. » Il réfléchit à cela. Être là. Il se rallonge, il remonte la couverture, il écoute le tracteur. Trois respirations plus tard, il ronfle aussi.",
+    erreurs_frequentes: [
+      "Croire son pèlerinage abîmé parce qu'on n'a pas dormi à Minā cette nuit-là.",
+      "Confondre cette nuit avec les nuits de Minā d'après la fête."
+    ],
+    termes: [
+      { ar: "يَوْمُ التَّرْوِيَةِ", translit: "yawmou t-tarwiya", def: "Le huitième jour du mois du pèlerinage, où l'on part à Minā ; on y faisait autrefois provision d'eau pour ʿArafa." }
+    ],
+    quiz: [
+      { q: "Passer à Minā la nuit d'avant ʿArafa, c'est :", choix: ["Un pilier", "Une obligation", "Interdit", "Recommandé"], bonne: 3, explication: "« وَنُدِبَ بَيَاتُهُ بِهَا » (al-Dardīr)." },
+      { q: "Pourquoi s'arrête-t-on à Minā cette nuit-là, selon at-Tawḍīḥ ?", choix: ["Pour acheter une bête", "Pour attendre la pluie", "Pour couper la route en deux", "Pour jeter les cailloux"], bonne: 2, explication: "« لأن المقصود به تقريب المسافة فقط » (at-Tawḍīḥ)." },
+      { q: "Mise en situation : le car de Côme tombe en panne, et il passe cette nuit-là à La Mecque. Que doit-il ?", choix: ["Rien", "Une bête", "Un jeûne de trois jours", "Recommencer l'année suivante"], bonne: 0, explication: "« فَإِنْ لَمْ يَبِتْ فَالْمَشْهُورُ لَا دَمَ عَلَيْهِ » (al-Jazūlī, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "118" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 43 (Shamela 21604, page 593) ; témoins : al-Kharashī et al-ʿAdawī (91/685) ; al-Mawwāq (21611/1211–1212) ; ʿUlaysh (21614/796) ; at-Tawḍīḥ (14442/1095)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-10-04",
+    kitab: "haj", bab: "01", fasl: "10", ordre: 4,
+    titre: "Partir à ʿArafa une fois le soleil levé",
+    titre_ar: "وَسَيْرُهُ لِعَرَفَةَ بَعْدَ الطُّلُوعِ",
+    objectif: "Savoir quand quitter Minā pour ʿArafa.",
+    matn: "وَسَيْرُهُ لِعَرَفَةَ بَعْدَ الطُّلُوعِ",
+    regle_pratique: "Le neuvième jour, prie le ṣoubḥ à Minā, attends que le soleil soit levé, puis pars à ʿArafa. C'est recommandé. Si tu es faible ou malade, tu peux partir plus tôt.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Ces passages n'indiquent aucune réparation."
+    },
+    explication: "Tu as prié. Il fait encore gris. Tout ton corps veut partir, et on te dit : attends. Attends que le soleil touche la montagne en face. C'est peut-être la première leçon de cette journée : elle ne t'appartient pas. Une petite vallée, Mouḥassir, sert de repère. Elle compte encore comme Minā ; ne la dépasse donc pas avant le lever. Quant au chemin, plusieurs savants conseillent de passer entre deux montagnes, les Ma'zimān. Et les faibles ? Pour eux, aucune attente : ils prennent la route quand ils veulent. On ne fait pas la course avec quelqu'un qui boite.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "On prie le ṣoubḥ à Minā, puis on part à ʿArafa.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "On part après le lever du soleil ; le faible et le malade peuvent partir avant.", statut: "non_precise" },
+      { auteur: "al-Jazūlī (par al-Ḥaṭṭāb)", avis: "Il est recommandé de passer entre les Ma'zimān, à l'aller comme au retour ; l'oublier ne demande pas de bête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé de partir « بَعْدَ الطُّلُوعِ لِلشَّمْسِ », une fois le soleil levé, sans dépasser avant cela la vallée de Mouḥassir (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On attend que le soleil éclaire le mont Thabīr (al-Kharashī)."
+    ],
+    divergences: [],
+    exemple: "Perceval a sa montre dans une main et son sac dans l'autre. « Maintenant ? » « Non », dit Mireille. Le ciel est rose. « Et maintenant ? » « Non plus. » Il soupire. Il refait son lacet, qui n'en avait pas besoin. Autour d'eux, des centaines de gens debout, sacs aux pieds, regardent la même crête sans bouger. On dirait le départ d'une course dont personne ne veut gagner. Et puis une ligne d'or, là-haut. Elle descend sur la pierre, lentement, comme si on tirait un drap. Personne n'a crié. Tout le monde s'est mis à marcher.",
+    erreurs_frequentes: [
+      "Partir en pleine nuit sans raison, seulement pour arriver le premier.",
+      "Obliger une personne malade à attendre le lever du soleil."
+    ],
+    termes: [
+      { ar: "مُحَسِّرٌ", translit: "mouhassir", def: "Mouḥassir : petite vallée entre Mouzdalifa et Minā." }
+    ],
+    quiz: [
+      { q: "Quand part-on de Minā pour ʿArafa ?", choix: ["À minuit", "Après le lever du soleil", "Après midi", "Au coucher du soleil"], bonne: 1, explication: "« وَسَيْرُهُ لِعَرَفَةَ بَعْدَ الطُّلُوعِ » (Khalīl)." },
+      { q: "Quelle limite ne dépasse-t-on pas avant le lever du soleil ?", choix: ["La porte de La Mecque", "La colline de Ṣafā", "Le Maqām d'Ibrāhīm", "La vallée de Mouḥassir"], bonne: 3, explication: "« وَلَا يُجَاوِزُ بَطْنَ مُحَسِّرٍ » (al-Dardīr)." },
+      { q: "Mise en situation : la mère de Mireille est malade et marche mal. Peut-elle partir avant le lever du soleil ?", choix: ["Non, jamais", "Oui, mais elle doit une bête", "Oui, sans aucun problème", "Seulement si l'imam part avec elle"], bonne: 2, explication: "« وَلَا بَأْسَ لِلضَّعِيفِ وَمَنْ بِهِ عِلَّةٌ أَنْ يَغْدُوَ قَبْلَ ذَلِكَ » (Ibn al-Mawwāz, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "118" },
+    alertes: [
+      "Al-Ḥaṭṭāb dit seulement que ces mots sont clairs, puis parle du chemin. Le reste de la fiche s'appuie sur al-Dardīr, al-Mawwāq et al-Kharashī.",
+      "Les heures et les chemins sont aujourd'hui souvent imposés aux groupes. Ces textes n'en parlent pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 43 (Shamela 21604, page 593 ; p. 45, page 595, pour la place de Mouḥassir) ; témoins : al-Kharashī et al-ʿAdawī (91/685) ; al-Mawwāq (21611/1212) ; ʿUlaysh (21614/796) ; at-Tawḍīḥ (14442/1095–1096)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-10-05",
+    kitab: "haj", bab: "01", fasl: "10", ordre: 5,
+    titre: "S'installer d'abord à Namira",
+    titre_ar: "وَنُزُولُهُ بِنَمِرَةَ",
+    objectif: "Savoir où s'arrêter le matin, avant la prière de ʿArafa.",
+    matn: "وَنُزُولُهُ بِنَمِرَةَ",
+    regle_pratique: "En arrivant près de ʿArafa, le matin, installe-toi d'abord à Namira, si tu le peux, jusqu'à midi passé. C'est recommandé. Puis va prier, et passe le reste de la journée bien à l'intérieur de ʿArafa.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Ces passages n'indiquent aucune réparation."
+    },
+    explication: "Le Prophète avait fait dresser là une petite tente. Voilà pourquoi on s'arrête à Namira : pour attendre midi où il s'est arrêté, lui. Khalīl, dans un autre livre, raconte que déjà, à son époque, presque plus personne ne le faisait ; il fallait que l'imam le rappelle. Mais où est Namira, au juste ? Là, les livres ne sont pas d'accord. Un endroit de ʿArafa, disent la plupart. Une vallée juste avant, dit ʿUlaysh, celle qu'on appelle aussi ʿOurana. Cela change tout pour la suite : ʿOurana ne compte pas. Alors, ne prends pas de risque : le matin à Namira, l'après-midi et le soir dans ʿArafa.",
+    aqwal: [
+      { auteur: "Sanad (par al-Mawwāq)", avis: "Il est recommandé à l'imam et aux autres de s'installer à Namira ; l'imam y dresse une tente, comme l'a fait le Prophète.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (at-Tawḍīḥ)", avis: "Quand midi est passé, on va de là à la mosquée de ʿArafa.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé « نُزُولُهُ بِنَمِرَةَ », de s'installer à Namira (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "À midi passé, on se lave, puis on entre dans ʿArafa pour réunir les deux prières (ʿUlaysh)."
+    ],
+    divergences: [
+      "Namira est « مَوْضِعٌ بِعَرَفَةَ », un endroit de ʿArafa, pour al-Dardīr, al-Mawwāq et al-Kharashī ; ʿUlaysh y voit une vallée entre le territoire sacré et ʿArafa, appelée aussi ʿOurana."
+    ],
+    exemple: "« On est arrivés ! » crie Loïc. Il jette son sac par terre, il s'étale à l'ombre, il ferme les yeux. Domitille reste debout, le plan plié en huit entre les doigts. « On est à Namira. » « Et alors ? C'est bien, non ? » « C'est très bien. Jusqu'à midi. » Il ouvre un œil. « Et après ? » « Après, on prie, et on va plus loin. Bien au-delà de la limite. » « Tu ne me laisseras jamais dormir, hein ? » « Si. Dedans. » Elle montre la plaine, là-bas, blanche de monde. Loïc regarde, longtemps. Il se redresse, et il remet déjà sa chaussure.",
+    erreurs_frequentes: [
+      "Rester à Namira toute la journée sans vérifier que l'on est dans ʿArafa.",
+      "Se croire en faute parce que le car est allé directement dans ʿArafa : c'est seulement recommandé."
+    ],
+    termes: [
+      { ar: "نَمِرَةُ", translit: "namira", def: "Namira : lieu où l'on s'installe le matin du neuvième jour, avant la prière de ʿArafa." },
+      { ar: "عُرَنَةُ", translit: "ʿourana", def: "Vallée située juste à côté de ʿArafa, du côté de La Mecque ; elle ne fait pas partie de ʿArafa." }
+    ],
+    quiz: [
+      { q: "Jusqu'à quand reste-t-on à Namira ?", choix: ["Jusqu'à midi passé", "Jusqu'à l'aube", "Jusqu'à la fête", "Jusqu'au coucher du soleil"], bonne: 0, explication: "« حَتَّى تَزُولَ الشَّمْسُ » (ʿUlaysh)." },
+      { q: "S'arrêter à Namira est :", choix: ["Un pilier", "Recommandé", "Obligatoire", "Déconseillé"], bonne: 1, explication: "« وَنُدِبَ نُزُولُهُ بِنَمِرَةَ » (al-Dardīr)." },
+      { q: "Mise en situation : midi est passé, Loïc a prié. Il veut retourner dormir à Namira jusqu'à la nuit. Que lui dis-tu ?", choix: ["« C'est encore mieux »", "« Tu dois d'abord te raser »", "« Retourne plutôt à La Mecque »", "« Reste à l'intérieur de ʿArafa : c'est plus sûr »"], bonne: 3, explication: "ʿUlaysh place Namira dans la vallée de ʿOurana ; or « فَلَيْسَتْ عُرَنَةُ بِالنُّونِ مِنْ عَرَفَةَ » (al-Dardīr). Voir haj-01-07-05." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "118" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr, al-Mawwāq, al-Kharashī et ʿUlaysh. La page indiquée est celle où ces mots prendraient place.",
+      "Les livres ne placent pas Namira au même endroit. Le conseil de passer l'après-midi à l'intérieur de ʿArafa est une précaution tirée de ce désaccord. Sur place, on suit les limites affichées.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 43 (Shamela 21604, page 593 ; p. 38, page 588, pour ʿOurana) ; témoins : al-Kharashī et al-ʿAdawī (91/685) ; al-Mawwāq (21611/1212) ; ʿUlaysh (21614/796) ; at-Tawḍīḥ (14442/1094, 1096)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-10-06",
+    kitab: "haj", bab: "01", fasl: "10", ordre: 6,
+    titre: "Écouter l'imam, après midi",
+    titre_ar: "وَخُطْبَتَانِ بَعْدَ الزَّوَالِ",
+    objectif: "Savoir ce qu'est le discours de ʿArafa.",
+    matn: "وَخُطْبَتَانِ بَعْدَ الزَّوَالِ",
+    regle_pratique: "À ʿArafa, une fois midi passé et avant la prière, l'imam parle en deux parties et explique les gestes qui restent. C'est une sunna. Si tu n'as pas pu l'entendre, ta prière et ton pèlerinage n'en souffrent pas.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "La prière faite sans ce discours est valable."
+    },
+    explication: "Tu es à ʿArafa. Le soleil vient de basculer. L'imam se lève, et il ne fait pas de grande théorie. Il dit : ce soir, vous irez là. Vous ramasserez vos affaires, vous dormirez, vous jetterez vos cailloux, vous couperez vos cheveux, vous irez tourner autour de la Kaʿba. Le pèlerinage est un chemin que l'on éclaire morceau par morceau. Ce discours ressemble à celui du vendredi, avec sa pause assise au milieu. Mais il n'a pas le même rôle : il n'est pas là pour la prière, il est là pour t'apprendre. C'est pourquoi, sans lui, la prière tient quand même debout.",
+    aqwal: [
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "C'est le deuxième discours du pèlerinage. L'imam le fait à ʿArafa avant le ẓuhr et s'assoit au milieu.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (at-Tawḍīḥ)", avis: "L'imam peut commencer un peu avant midi, à condition de finir après.", statut: "non_precise" },
+      { auteur: "Ashhab (at-Tawḍīḥ)", avis: "Avant midi, non : il le refait, sauf si la prière est déjà passée.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (par ʿUlaysh)", avis: "C'est une sunna pour les savants de Médine et du Maghreb ; pour ceux d'Irak, ʿArafa n'est pas un lieu de discours.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, contre la lettre de Khalīl, qui le compte parmi les gestes recommandés : « وَالرَّاجِحُ أَنَّهُمَا سُنَّةٌ », ces deux parties sont une sunna (al-Dardīr). Avant midi, ou sans discours du tout, la prière reste valable (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb compte ce discours parmi les sunnas, avec celui du septième jour.",
+    tanbihat: [
+      "Garder le silence n'est pas exigé pendant les discours du pèlerinage, contrairement à celui du vendredi (al-Balansī, par at-Tawḍīḥ)."
+    ],
+    divergences: [],
+    exemple: "Sixtine tend l'oreille. Rien. Un haut-parleur grésille quelque part, un bébé pleure, une marmite tombe. « Je n'entends pas un mot ! » Elle en a les larmes aux yeux. Venir de si loin, et manquer cela ! Erwan s'approche. Il a trouvé une place plus près, tout à l'heure, et il a retenu. Il compte sur ses doigts : « Ce soir, Mouzdalifa. On y dort. Demain, les cailloux, les cheveux, et on va tourner autour de la Kaʿba. » Elle répète, doigt après doigt. Au dernier, elle s'arrête. « C'est tout ce qu'il a dit ? » « Non. Mais c'est ce qu'il voulait que tu saches. »",
+    erreurs_frequentes: [
+      "Croire que la prière de ʿArafa ne vaut rien si l'on n'a pas entendu le discours.",
+      "Prendre ce discours pour celui du vendredi."
+    ],
+    termes: [
+      { ar: "خُطْبَة", translit: "khoutba", def: "Sermon ; celui du vendredi précède la prière du vendredi, et pendant ce temps la surérogatoire est interdite." },
+      { ar: "زَوَال", translit: "zawâl", def: "Déclin du soleil : le moment où il quitte le milieu du ciel vers l'ouest ; il marque l'entrée du ẓuhr." }
+    ],
+    quiz: [
+      { q: "Quand l'imam parle-t-il à ʿArafa ?", choix: ["Au lever du soleil", "Après le coucher", "Après midi, avant la prière", "Après l'ʿasr"], bonne: 2, explication: "« وَخُطْبَتَانِ بَعْدَ الزَّوَالِ » (Khalīl)." },
+      { q: "Et si l'on prie sans qu'il y ait eu de discours ?", choix: ["La prière est valable", "La prière est à refaire", "On doit une bête", "Le pèlerinage est perdu"], bonne: 0, explication: "« أَوْ صَلَّى بِغَيْرِ خُطْبَةٍ أَجْزَأَهُ إجْمَاعًا » (al-Dasūqī)." },
+      { q: "Mise en situation : Sixtine était trop loin pour entendre. Que doit-elle faire ?", choix: ["Recommencer la prière", "Demander à quelqu'un la suite des gestes, et continuer", "Offrir une bête", "Rentrer chez elle"], bonne: 1, explication: "Le discours sert à apprendre : « يُعَلِّمُ النَّاسَ فِيهِمَا مَا بَقِيَ مِنْ مَنَاسِكِ الْحَجِّ » (al-Dardīr) ; et la prière est valable même sans lui." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "118" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots sous ce titre ; il parle de ce discours en expliquant celui du septième jour. La fiche s'appuie sur al-Dardīr et al-Dasūqī. La page indiquée est celle où ces mots prendraient place.",
+      "Texte d'at-Tawḍīḥ (14442/1091) : « خطب قبل الزوال أو صلى بعده أجزأه » (« s'il parle avant midi, ou s'il prie après ») ; lire « وصلى », « s'il parle avant midi et prie après » (al-Kharashī, 91/685 ; al-Dasūqī, 21604/593) (n° 2413). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 43–44 (Shamela 21604, pages 593–594) ; témoins : al-Kharashī et al-ʿAdawī (91/685) ; al-Mawwāq (21611/1212) ; ʿUlaysh (21614/796–797) ; at-Tawḍīḥ (14442/1091–1092)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-10-07",
+    kitab: "haj", bab: "01", fasl: "10", ordre: 7,
+    titre: "Prier ensemble le ẓuhr et l'ʿasr",
+    titre_ar: "ثُمَّ أُذِّنَ وَجَمَعَ بَيْنَ الظُّهْرَيْنِ إثْرَ الزَّوَالِ",
+    objectif: "Savoir prier le ẓuhr et l'ʿasr à ʿArafa.",
+    matn: "ثُمَّ أُذِّنَ وَجَمَعَ بَيْنَ الظُّهْرَيْنِ إثْرَ الزَّوَالِ",
+    regle_pratique: "À ʿArafa, juste après midi, prie le ẓuhr puis l'ʿasr à la suite, avec l'imam. C'est une sunna. Deux rakʿas chacune, sauf si tu habites ʿArafa, et aucune prière en plus entre les deux. Si tu as manqué l'imam, réunis-les là où tu es installé.",
+    qualification: {
+      hukm: "sunna",
+      nature: "autre",
+      effet_si_omis: "Ne pas les réunir du tout : un livre demande une bête, mais cet avis est peut-être faible."
+    },
+    explication: "Pourquoi si vite ? Pourquoi coller l'ʿasr au ẓuhr ? Regarde ce qui vient derrière : tout un après-midi, immense, pour parler à Dieu. On te débarrasse la table. Un appel, le ẓuhr. Un second appel, l'ʿasr. C'est fini. Et si c'est un vendredi ? Al-Kharashī raconte une scène. Le calife réunit Mālik et Abū Yoūsouf. « Le Prophète a prié le vendredi à ʿArafa, dit Abū Yoūsouf : deux discours, puis deux rakʿas ! » Mālik demande : « A-t-il récité à voix haute, comme on le fait le vendredi ? » Silence. Abū Yoūsouf s'incline. À ʿArafa, on prie donc le ẓuhr, même un vendredi.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "L'imam parle, puis réunit le ẓuhr et l'ʿasr, avec deux appels et deux iqāmas. La récitation se fait à voix basse, même un vendredi.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim, Ibn al-Mājishoūn et Ibn al-Mawwāz (par al-Dasūqī)", avis: "Un seul appel pour les deux prières.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (at-Tawḍīḥ)", avis: "On ne laisse jamais la réunion avec l'imam.", statut: "non_precise" },
+      { auteur: "al-Jazūlī (par al-Ḥaṭṭāb)", avis: "Celui qui a manqué la réunion des prières ne les réunit pas seul. Al-Ḥaṭṭāb trouve cela étrange.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : les réunir est une sunna, « اسْتِنَانًا » ; « وَمَنْ فَاتَهُ الْجَمْعُ مَعَ الْإِمَامِ جَمَعَ فِي رَحْلِهِ », celui qui a manqué l'imam les réunit là où il campe (al-Dardīr). Le second appel, pour l'ʿasr, est la position d'al-Moudawwana (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb rapporte, comme avis connu, que celui qui a manqué l'imam ne réunit pas seul ; il ajoute : « وَهُوَ غَرِيبٌ », c'est étrange.",
+    tanbihat: [
+      "Le premier appel peut se faire pendant le discours ou après : Mālik laisse le choix (al-Moudawwana, par al-Dasūqī).",
+      "Les habitants de ʿArafa réunissent les deux prières, mais les font complètes (al-Dardīr, al-Dasūqī)."
+    ],
+    divergences: [
+      "Celui qui a manqué l'imam : il réunit seul (al-Dardīr, al-ʿAdawī, ʿUlaysh, at-Tawḍīḥ) ; al-Jazūlī, cité par al-Ḥaṭṭāb, dit que non.",
+      "Ne pas réunir du tout : une bête selon al-Loumaʿ ; al-Badr al-Qarāfī s'en étonne et y voit peut-être un avis faible (al-Dasūqī)."
+    ],
+    exemple: "Fabien arrive en courant, le tapis sous le bras, le souffle court. Trop tard. Les rangs se défont. « Ils ont fini ? » « Les deux », dit Solveig. Il se laisse tomber sur une caisse. « Alors j'ai raté l'ʿasr ? » « Tu n'as rien raté. Prie le ẓuhr ici. » « Et l'ʿasr, à quelle heure ? » « Juste après. » « Tout seul ? Les deux ensemble ? » « Tout seul. Les deux ensemble. » Il déplie son tapis entre une glacière et une chaise pliante. Deux rakʿas. Il se relève. Deux autres. Quand il termine, l'après-midi est là, entier, devant lui.",
+    erreurs_frequentes: [
+      "Attendre l'heure habituelle de l'ʿasr pour le prier.",
+      "Prier des rakʿas en plus entre les deux prières.",
+      "Vouloir organiser la prière du vendredi à ʿArafa."
+    ],
+    termes: [
+      { ar: "جَمْعُ تَقْدِيمٍ", translit: "jamʿou taqdîm", def: "Réunion avancée : prier la seconde prière à l'heure de la première." },
+      { ar: "قَصْرُ الصَّلَاةِ", translit: "qasrou s-salât", def: "Raccourcissement de la prière : prier deux unités au lieu de quatre en voyage." },
+      { ar: "أَذَان", translit: "adhân", def: "Appel à la prière : l'annonce de l'entrée du temps de la prière, par des formules prescrites." },
+      { ar: "إِقَامَة", translit: "iqâma", def: "Second appel, dit juste avant de commencer la prière obligatoire." }
+    ],
+    quiz: [
+      { q: "Que prie-t-on entre le ẓuhr et l'ʿasr, à ʿArafa ?", choix: ["Deux rakʿas en plus", "Quatre rakʿas en plus", "La prière du vendredi", "Rien"], bonne: 3, explication: "« مِنْ غَيْرِ تَنَفُّلٍ بَيْنَهُمَا » (al-Dardīr)." },
+      { q: "ʿArafa tombe un vendredi. Que prie-t-on à midi ?", choix: ["La prière du vendredi", "Rien du tout", "Le ẓuhr, puis l'ʿasr", "Seulement l'ʿasr"], bonne: 2, explication: "« وَيُصَلِّي الظُّهْرَ، وَلَوْ وَافَقَ جُمُعَةً » (Ibn Ḥabīb, par al-Kharashī)." },
+      { q: "Mise en situation : Fabien arrive quand l'imam a déjà terminé les deux prières. Que fait-il ?", choix: ["Il attend le soir", "Il réunit les deux là où il est installé", "Il ne prie que le ẓuhr", "Il recommence son pèlerinage"], bonne: 1, explication: "« وَمَنْ فَاتَهُ الْجَمْعُ مَعَ الْإِمَامِ جَمَعَ فِي رَحْلِهِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "118–119" },
+    alertes: [
+      "Mawāhib ne donne que « وَجَمَعَ بَيْنَ الظُّهْرَيْنِ » ; al-Kharashī écrit « وَجَمْعٌ » et « أَثَرَ », al-Mawwāq « ثُمَّ أَذَانٌ وَجَمْعٌ » ; nous gardons « ثُمَّ أُذِّنَ وَجَمَعَ ». Même sens (n° 2377).",
+      "L'avis connu rapporté par al-Jazūlī va contre al-Dardīr. La fiche suit al-Dardīr, et le dit.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 44 (Shamela 21604, page 594) ; témoins : al-Kharashī et al-ʿAdawī (91/685) ; al-Mawwāq (21611/1212) ; ʿUlaysh (21614/797) ; at-Tawḍīḥ (14442/1092–1095)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-10-08",
+    kitab: "haj", bab: "01", fasl: "10", ordre: 8,
+    titre: "Invoquer Dieu, humblement, jusqu'au coucher du soleil",
+    titre_ar: "وَدُعَاءٌ وَتَضَرُّعٌ لِلْغُرُوبِ",
+    objectif: "Savoir comment remplir l'après-midi de ʿArafa.",
+    matn: "وَدُعَاءٌ وَتَضَرُّعٌ لِلْغُرُوبِ",
+    regle_pratique: "Les deux prières finies, tourne-toi vers la Kaʿba, demande à Dieu et répète Son nom, humblement, jusqu'au coucher du soleil. C'est recommandé. Et reste à ʿArafa jusqu'à ce que le soleil soit couché.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien pour l'invocation. Mais être à ʿArafa un moment après le coucher est un pilier (haj-01-07-01)."
+    },
+    explication: "Maintenant, il n'y a plus rien à faire. Plus de trajet, plus de tour, plus de caillou. Juste toi. Al-ʿAdawī décrit comment demander, et on croirait qu'il parle de quelqu'un qui se noie : avec un cœur serré, en montrant qu'on a besoin, qu'on n'a rien, qu'on n'est rien. Pas du bout des lèvres. Pas affalé. Ibn Ḥabīb, lui, parle des mains : quand tu demandes, tends-les ouvertes ; quand tu as peur et que tu demandes pardon, retourne-les. Tu n'as plus de mots ? Dis « lâ ilâha illâ Llâh », dis merci, prie sur le Prophète. Et recommence. Le Prophète a dit que la meilleure invocation est celle de ce jour.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Tourné vers la qibla, humble, on multiplie les paroles de louange, la prière sur le Prophète, les demandes pour soi et pour ses parents, et les demandes de pardon, jusqu'au coucher du soleil.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Celui qui a une monture y reste ; celui qui est à pied, qu'il invoque Dieu debout, de préférence.", statut: "non_precise" },
+      { auteur: "Ibn Shaʿbān (at-Tawḍīḥ)", avis: "On répète souvent : « Il n'y a de dieu que Dieu, Seul, sans associé ; à Lui la royauté, à Lui la louange, et Il peut tout. »", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé « دُعَاءٌ وَتَضَرُّعٌ أَيْ تَذَلُّلٌ », d'invoquer Dieu en se faisant humble, après la prière et jusqu'au coucher du soleil (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Il ne s'agit pas seulement de demander : dire « lâ ilâha illâ Llâh » et « Allâhou akbar » en fait partie (at-Tawḍīḥ)."
+    ],
+    divergences: [],
+    exemple: "Quentin avait une liste. Quarante demandes, numérotées, dans son téléphone. À quatre heures, il les a toutes lues, et il lui reste deux heures. « J'ai fini », dit-il, un peu gêné. À côté de lui, une vieille dame qu'il ne connaît pas, Maïté, sourit sans tourner la tête. « Fini de lire, ou fini de demander ? » Il range le téléphone. Il ouvre les mains. Au début, rien ne vient. Et puis un nom, qui n'était pas sur la liste. Son frère. Celui à qui il ne parle plus. Quelque chose lâche dans sa gorge. Le soleil descend, énorme. Il n'a pas vu passer l'heure.",
+    erreurs_frequentes: [
+      "Passer l'après-midi à bavarder ou à dormir.",
+      "Monter dans le car avant le coucher du soleil et sortir de ʿArafa.",
+      "Croire qu'il faut des formules compliquées."
+    ],
+    termes: [
+      { ar: "دُعَاء", translit: "douʿâ'", def: "Invocation : demande adressée à Allah." },
+      { ar: "تَضَرُّعٌ", translit: "tadarrouʿ", def: "Demander à Dieu en se faisant tout petit, avec insistance et humilité." },
+      { ar: "تَهْلِيل", translit: "tahlîl", def: "Dire « lâ ilâha illâ Llâh »." },
+      { ar: "غُرُوب", translit: "ghouroûb", def: "Coucher du soleil ; pour la Loi, la disparition de tout le disque." }
+    ],
+    quiz: [
+      { q: "Jusqu'à quand invoque-t-on Dieu à ʿArafa ?", choix: ["Jusqu'au coucher du soleil", "Jusqu'à l'ʿasr", "Jusqu'à midi", "Jusqu'au départ du premier car"], bonne: 0, explication: "« وَدُعَاءٌ وَتَضَرُّعٌ لِلْغُرُوبِ » (Khalīl)." },
+      { q: "Faut-il une formule précise ?", choix: ["Oui, une seule", "Oui, en vers", "Oui, celle de l'imam", "Non : on demande, on loue Dieu, on prie sur le Prophète"], bonne: 3, explication: "« وَكَثْرَةِ الذِّكْرِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ » (Ibn Ḥabīb, par al-Mawwāq)." },
+      { q: "Mise en situation : une heure avant le coucher, Quentin veut quitter ʿArafa pour éviter la foule. Que lui dis-tu ?", choix: ["« Bonne idée »", "« Pars, mais jeûne demain »", "« Reste jusqu'après le coucher : ton pèlerinage en dépend »", "« Pars, si tu as fini ta liste »"], bonne: 2, explication: "Être à ʿArafa un moment de la nuit, qui commence « بِالْغُرُوبِ », est un pilier (al-Dardīr). Voir haj-01-07-01." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "119" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr, al-ʿAdawī et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Al-Kharashī cite la parole « أَفْضَلُ الدُّعَاءِ دُعَاءُ يَوْمِ عَرَفَةَ » sans dire d'où elle vient.",
+      "Rester au soleil des heures peut être dangereux. Boire, s'asseoir et se mettre à l'ombre n'enlèvent rien à ce jour : la présence suffit (haj-01-07-01).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 44 (Shamela 21604, page 594) ; témoins : al-Kharashī et al-ʿAdawī (91/685–686) ; al-Mawwāq (21611/1212) ; ʿUlaysh (21614/797) ; at-Tawḍīḥ (14442/1096)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-387 */
+  /* FIN-UNITE-389 */
 ]);
