@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 8 — v1.0
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 8 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p7.js — haj-01-08 (entrer en état de pèlerinage avec soin, et dire « Me voici »).
    v1.0 : unité 381 — haj-01-08-01 à -07 (Mawāhib, t. 3, p. 101–105 ; al-Dardīr / al-Dasūqī, t. 2, p. 38–39)
           (2026-12-31) ; n° 2351 à 2357 ; témoins : al-Kharashī et al-ʿAdawī (91/676–678), al-Mawwāq (21611/1188–1194),
-          ʿUlaysh (21614/780–784), at-Tawḍīḥ (14442/1049–1053). */
+          ʿUlaysh (21614/780–784), at-Tawḍīḥ (14442/1049–1053).
+   v1.1 : unité 382 — haj-01-08-08 à -15 (Mawāhib, t. 3, p. 105–107 ; al-Dardīr / al-Dasūqī, t. 2, p. 39–40)
+          (2026-12-31) ; n° 2358 à 2360 ; témoins : al-Kharashī et al-ʿAdawī (91/678–679), al-Mawwāq (21611/1194–1196),
+          ʿUlaysh (21614/784–787), at-Tawḍīḥ (14442/1053–1056). */
 App.data.ajouterFiches([
   /* Unité 381 — haj-01-08-01 à -07 : bains, tenue, bête, prière avant l'entrée en pèlerinage */
   {
@@ -399,6 +402,390 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 39 (Shamela 21604, page 589) ; témoins : al-Kharashī et al-ʿAdawī (91/677–678) ; al-Mawwāq (21611/1193–1194) ; ʿUlaysh (21614/784) ; at-Tawḍīḥ (14442/1052)."
     ],
     verification: "verifie"
+  },
+  /* Unité 382 — haj-01-08-08 à -15 : le départ, et la parole « Me voici » */
+  {
+    id: "haj-01-08-08",
+    kitab: "haj", bab: "01", fasl: "08", ordre: 8,
+    titre: "Commencer une fois sur sa monture, ou dès les premiers pas",
+    titre_ar: "يُحْرِمُ الرَّاكِبُ إذَا اسْتَوَى وَالْمَاشِي إذَا مَشَى",
+    objectif: "Savoir à quel moment exact on entre en état de pèlerinage.",
+    matn: "يُحْرِمُ الرَّاكِبُ إذَا اسْتَوَى وَالْمَاشِي إذَا مَشَى",
+    regle_pratique: "Ta prière est finie ? N'entre pas encore en état de pèlerinage. Si tu as une monture, fais-le une fois bien installé dessus. Si tu marches, fais-le dès tes premiers pas. C'est recommandé ; un peu plus tôt, cela compte aussi.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Celui qui le fait plus tôt est bien en état de pèlerinage, mais c'est déconseillé (al-Dasūqī). Il ne doit rien."
+    },
+    explication: "On pourrait croire que tout se passe à la fin de la prière, dans le silence. Non : cela se passe au moment du départ. C'est beau, quand on y pense. L'intention ne reste pas assise ; elle se lève et elle part. Pour le cavalier, c'est quand la bête est debout et qu'il est dessus, sans attendre qu'elle avance. Pour le marcheur, c'est au premier pas. Pourquoi cette différence ? Parce qu'on ne monte sur une bête que pour voyager, alors qu'on se lève pour mille raisons. Le pas du marcheur, c'est sa façon à lui de dire : cette fois, c'est vrai. Pas besoin non plus d'attendre la grande plaine, plus loin.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "On n'entre pas en pèlerinage assis dans la mosquée après la prière, mais en montant sur sa bête, ou en sortant pour marcher.", statut: "non_precise" },
+      { auteur: "al-Kharashī", avis: "On n'attend pas que la bête se mette en marche.", statut: "mashhur" },
+      { auteur: "Ibn Ḥabīb (at-Tawḍīḥ)", avis: "Il est d'un autre avis sur ce point.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : le cavalier une fois installé, « وَلَا يَتَوَقَّفُ عَلَى مَشْيِهَا », sans attendre que sa bête avance ; le marcheur dès qu'il marche (al-Dardīr). C'est seulement préférable (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Al-Ḥaṭṭāb cite Yoūsouf ibn ʿOumar : la prière finie, on monte ; quand la bête est debout, on entre en pèlerinage."
+    ],
+    divergences: [
+      "Le faire avant de monter ou de marcher : cela suffit, mais c'est déconseillé, d'après al-Dasūqī ; pour ʿUlaysh, on ne doit rien."
+    ],
+    exemple: "Aimé a rangé son tapis, serré ses sandales, bu trois gorgées. Il est debout sur le seuil, et il ne bouge plus. Derrière lui, la fraîcheur de la mosquée. Devant, la route blanche. « Ça y est ? » demande Flora. « Tu l'as fait ? » « Pas encore. » « Tu attends quoi ? » « Mon pied. » Elle éclate de rire. Lui ne rit pas. Il regarde sa sandale comme s'il la voyait pour la première fois. Cinquante-huit ans qu'il marche. Pour aller au travail, pour acheter le pain. Il respire. Il avance le pied droit. « Voilà », souffle-t-il. Et sa voix tremble.",
+    erreurs_frequentes: [
+      "Attendre d'être déjà loin sur la route.",
+      "Croire que l'on est entré en pèlerinage dès le bain ou dès les vêtements."
+    ],
+    termes: [
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
+      { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." }
+    ],
+    quiz: [
+      { q: "Tu pars à pied. Quand entres-tu en état de pèlerinage, de préférence ?", choix: ["Dès que je me mets en marche", "Pendant le bain", "En arrivant à La Mecque", "La veille au soir"], bonne: 0, explication: "« وَالْمَاشِي إذَا مَشَى » (Khalīl)." },
+      { q: "Pourquoi le marcheur attend-il son premier pas ?", choix: ["Parce qu'il est fatigué", "Parce que ses sandales sont neuves", "Parce qu'on se lève pour mille raisons ; marcher montre qu'on part vraiment", "Parce qu'il doit compter ses pas"], bonne: 2, explication: "C'est l'explication d'Ibn ʿAbd al-Barr, dans at-Tawḍīḥ : le premier pas du marcheur vaut le cavalier qui s'installe." },
+      { q: "Mise en situation : trop ému, Aimé avait déjà formulé son intention dans la mosquée, avant de se lever. Est-il entré en état de pèlerinage ?", choix: ["Non", "Non, il doit refaire son bain", "Oui, mais il doit une bête", "Oui"], bonne: 3, explication: "« كَفَاهُ ذَلِكَ مَعَ الْكَرَاهَةِ » (al-Dasūqī) : cela suffit, même si c'est déconseillé." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "105–106" },
+    alertes: [
+      "Mawāhib écrit « يَحْرُمُ إذَا اسْتَوَى » (« c'est interdit quand il est monté »), et ni lui ni al-Mawwāq n'ont le mot « الرَّاكِبُ » ; nous gardons « يُحْرِمُ الرَّاكِبُ », « le cavalier entre en état de pèlerinage » (n° 2316). Le sens change.",
+      "Ces textes parlent d'une monture. Ils ne disent rien des moyens de transport d'aujourd'hui.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 39 (Shamela 21604, page 589) ; témoins : al-Kharashī et al-ʿAdawī (91/678) ; al-Mawwāq (21611/1194) ; ʿUlaysh (21614/784) ; at-Tawḍīḥ (14442/1053)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-08-09",
+    kitab: "haj", bab: "01", fasl: "08", ordre: 9,
+    titre: "Dire aussitôt la parole du pèlerin : « Me voici, ô Dieu »",
+    titre_ar: "وَتَلْبِيَةٌ",
+    objectif: "Savoir dire la parole du pèlerin, et quand la dire.",
+    matn: "وَتَلْبِيَةٌ",
+    regle_pratique: "Dès que tu entres en état de pèlerinage, dis : « Me voici, ô Dieu, me voici » (la phrase complète est dans l'explication). La dire est obligatoire ; la dire tout de suite est une sunna. Une fois suffit au début. La femme qui a ses règles la dit aussi.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Ne pas la dire, ou la dire très tard, oblige à offrir une bête. Avec un petit retard, on perd seulement la sunna."
+    },
+    explication: "« لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ ». Me voici, ô Dieu, me voici ; Tu n'as pas d'associé, me voici ; la louange, le bienfait et la royauté sont à Toi ; Tu n'as pas d'associé. C'est une réponse. On ne dit « me voici » que si l'on a été appelé. Khalīl la range parmi les sunnas ; al-Ḥaṭṭāb démêle : la parole est obligatoire, c'est la dire aussitôt qui est sunna. Et pendant que tu la dis, ne t'interromps pas : même un salut attendra trois secondes. Tu ne parles pas arabe ? Apprends-la, elle est courte. Et si personne n'est là pour te l'apprendre, dis-la dans ta langue. Il comprend.",
+    aqwal: [
+      { auteur: "al-Ḥaṭṭāb", avis: "La parole est obligatoire ; la coller à l'entrée en pèlerinage est une sunna.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par ʿUlaysh)", avis: "Il la dit obligatoire.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa et al-Fākihānī (par ʿUlaysh)", avis: "Ils la disent sunna.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Ḥaṭṭāb)", avis: "Celui que l'on salue ne répond qu'après l'avoir finie.", statut: "non_precise" },
+      { auteur: "Mālik (al-Mawwāziyya, par al-Ḥaṭṭāb)", avis: "Celui qui ne parle pas arabe la dit dans sa langue.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَنَّ التَّلْبِيَةَ فِي ذَاتِهَا وَاجِبَةٌ », elle est obligatoire ; ne pas trop tarder l'est aussi ; la dire aussitôt est une sunna (al-Dasūqī).",
+    tarjih_hattab: "Compter cette parole parmi les sunnas est une façon de parler : ce qui est sunna, c'est de la dire sans attendre.",
+    tanbihat: [
+      "Répondre « me voici » à quelqu'un qui t'appelle n'a rien de déconseillé. C'est la formule entière du pèlerin que l'on ne dit pas hors du pèlerinage, sauf pour l'apprendre (Ibn Hāroūn, par al-Ḥaṭṭāb).",
+      "Celui qui est en état de grande impureté la dit aussi (Zarroūq, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Noé a six ans et il a tout entendu à travers la cloison. « Maman, pourquoi papi a dit “me voici” ? Il était déjà là. » Ophélie s'arrête de plier le linge. Au téléphone, tout à l'heure, son père leur a fait écouter sa première talbiya. Une voix qu'elle ne lui connaissait pas. « Quand je t'appelle, du fond du jardin, tu réponds quoi ? » « J'arrive ! » « Eh bien voilà. » Il réfléchit, le menton sur la table. « Alors quelqu'un l'a appelé. » « Oui. » « Il y a longtemps ? » Ophélie repense aux années de travail, à la petite boîte en fer. « Très longtemps », dit-elle. « Il arrivait. »",
+    erreurs_frequentes: [
+      "Avoir l'intention, partir, et oublier de dire la parole.",
+      "Croire que la femme qui a ses règles doit se taire."
+    ],
+    termes: [
+      { ar: "تَلْبِيَة", translit: "talbiya", def: "Formule « labbayka Llâhoumma labbayk » que le pèlerin répète ; même règle que l'adhān pour le salut." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce qui est sunna, exactement ?", choix: ["La parole elle-même", "La dire aussitôt que l'on entre en pèlerinage", "La dire assis", "La dire sept fois"], bonne: 1, explication: "« أَنَّ إيصَالَ التَّلْبِيَةِ بِالْإِحْرَامِ مِنْ غَيْرِ فَصْلٍ سُنَّةٌ، وَأَمَّا التَّلْبِيَةُ فِي نَفْسِهَا فَوَاجِبَةٌ » (al-Ḥaṭṭāb)." },
+      { q: "On te salue au milieu de la phrase. Que fais-tu ?", choix: ["Je finis, puis je réponds", "Je réponds tout de suite", "Je ne réponds jamais", "Je recommence au début"], bonne: 0, explication: "« لَا يَرُدُّ حَتَّى يَفْرُغَ مِنْ تَلْبِيَتِهِ » (Mālik, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le grand-père de Noé voyage avec un ami qui ne sait pas un mot d'arabe, et personne ne peut lui apprendre la phrase. Que fait-il ?", choix: ["Il se tait", "Il offre une bête", "Il la dit dans sa langue", "Il rentre chez lui"], bonne: 2, explication: "« فَإِنْ لَمْ يَجِدْ مَنْ يُعَلِّمُهُ لَبَّى بِلِسَانِهِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "106" },
+    alertes: [
+      "Texte de Mawāhib (569/1215) : « لَا يُذْكَرُ بِغَيْرِ مَا لَبَّى بِهِ نَفْسَهُ » (« on ne L'évoque que par ce avec quoi Il S'est répondu “me voici” ») ; lire « مَا سَمَّى بِهِ نَفْسَهُ », « les noms qu'Il S'est donnés », d'après le contexte (n° 2358). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 39–40 (Shamela 21604, pages 589–590) ; témoins : al-Kharashī et al-ʿAdawī (91/678) ; al-Mawwāq (21611/1194) ; ʿUlaysh (21614/784–787) ; at-Tawḍīḥ (14442/1053–1054)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-08-10",
+    kitab: "haj", bab: "01", fasl: "08", ordre: 10,
+    titre: "La redire chaque fois que quelque chose change",
+    titre_ar: "وَجُدِّدَتْ لِتَغَيُّرِ حَالٍ",
+    objectif: "Savoir quand redire « Me voici » pendant la route.",
+    matn: "وَجُدِّدَتْ لِتَغَيُّرِ حَالٍ",
+    regle_pratique: "En route, redis la parole du pèlerin chaque fois que quelque chose change : tu te lèves, tu t'assois, tu montes, tu descends, tu croises un groupe. C'est recommandé. Si tu en manques une, tu ne dois rien.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "La route est longue, et l'esprit s'en va. On pense au repas, aux ampoules, au voisin qui ronfle. Alors la parole revient, accrochée à de toutes petites choses. Une côte : me voici. Une descente : me voici. Un groupe inconnu qui arrive en face, couvert de poussière, et qui la dit aussi : me voici, me voici ! Khalīl n'en fait pas un compte à tenir. Il te donne des rendez-vous. Le monde bouge autour de toi, et à chaque mouvement tu te rappelles où tu vas. Certains savants y voient une sunna ; l'avis d'al-Dardīr est que c'est recommandé.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par ʿUlaysh)", avis: "La redire est recommandé.", statut: "non_precise" },
+      { auteur: "Ibn Shās (par ʿUlaysh)", avis: "La redire est une sunna.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "On la dit après les prières et sur chaque hauteur.", statut: "non_precise" },
+      { auteur: "Ar-Risāla (par al-Mawwāq)", avis: "On la dit aussi quand on rencontre des compagnons de route.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est recommandé, « كَقِيَامٍ وَقُعُودٍ وَصُعُودٍ وَهُبُوطٍ وَرُكُوبٍ وَمُلَاقَاةِ رِفَاقٍ », quand on se lève, s'assoit, monte, descend, se met en selle ou croise des compagnons (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On la redit aussi quand on entend quelqu'un la dire (ʿUlaysh, at-Tawḍīḥ)."
+    ],
+    divergences: [],
+    exemple: "La côte n'en finit pas. Émile compte ses pas, perd le compte, recommence. À côté de lui, Jeannine ne dit rien depuis une heure ; ils se sont disputés, ce matin, pour une histoire de gourde. En haut, enfin, le vent. Et toute la vallée, d'un coup. « Labbayka », murmure Émile, parce qu'on le dit sur les hauteurs. Il n'a pas fini que la voix de Jeannine se pose sur la sienne, un peu en retard, un peu cassée. Ils vont jusqu'au bout de la phrase ensemble. Puis elle lui tend la gourde. « Tiens. Tu dois avoir soif. »",
+    erreurs_frequentes: [
+      "La dire une fois au départ et l'oublier jusqu'à La Mecque.",
+      "S'inquiéter parce qu'on a manqué une occasion de la dire."
+    ],
+    termes: [
+      { ar: "تَلْبِيَة", translit: "talbiya", def: "Formule « labbayka Llâhoumma labbayk » que le pèlerin répète ; même règle que l'adhān pour le salut." }
+    ],
+    quiz: [
+      { q: "Quand redit-on la parole du pèlerin ?", choix: ["Une fois par jour, à midi", "Seulement la nuit", "Seulement devant la Kaʿba", "Quand quelque chose change : monter, descendre, se lever, croiser un groupe"], bonne: 3, explication: "« وَجُدِّدَتْ لِتَغَيُّرِ حَالٍ » (Khalīl)." },
+      { q: "Est-ce obligatoire à chaque fois ?", choix: ["Oui, sinon une bête", "Non, c'est recommandé", "Oui, sinon une aumône", "Non, c'est déconseillé"], bonne: 1, explication: "Al-Dardīr : « وَجُدِّدَتْ نَدْبًا », on la redit, et c'est recommandé." },
+      { q: "Mise en situation : Jeannine se repose à l'ombre. Un groupe passe en disant « Labbayka ». Que fait-elle, si elle peut ?", choix: ["Elle la dit aussi", "Elle se tait par respect", "Elle leur demande d'arrêter", "Elle attend la nuit"], bonne: 0, explication: "« وَسَمَاعِ مُلَبٍّ » (ʿUlaysh) : on la redit aussi en l'entendant." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "106" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr, al-Dasūqī et les autres commentateurs.",
+      "ʿUlaysh et le Mukhtaṣar seul écrivent « لِغَيْرِ حَالٍ » (« pour autre qu'un état »), al-Mawwāq « لِتَغْيِيرِ » ; nous gardons « لِتَغَيُّرِ حَالٍ », « quand l'état change » (n° 2317). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 39 (Shamela 21604, page 589) ; témoins : al-Kharashī et al-ʿAdawī (91/678) ; al-Mawwāq (21611/1195) ; ʿUlaysh (21614/785) ; at-Tawḍīḥ (14442/1054)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-08-11",
+    kitab: "haj", bab: "01", fasl: "08", ordre: 11,
+    titre: "Et après chaque prière",
+    titre_ar: "وَخَلْفَ صَلَاةٍ",
+    objectif: "Savoir que l'on dit « Me voici » après les prières.",
+    matn: "وَخَلْفَ صَلَاةٍ",
+    regle_pratique: "Après chaque prière, dis la parole du pèlerin, que la prière soit obligatoire ou en plus. C'est recommandé. Cela te donne au moins cinq rendez-vous par jour, même quand tu ne voyages pas.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "Les jours où l'on ne bouge pas, où l'on attend dans une chambre, à quoi accrocher la parole ? À la prière. Tu salues à droite, et avant même de te lever, tu réponds encore une fois à l'appel. Un mot de Khalīl, minuscule, a retenu les savants : il a dit « une prière », pas « la prière ». Exprès. Donc toutes : le ẓuhr, bien sûr, mais aussi les deux petites rakʿas que tu fais seul dans un coin, sans que personne te voie. Al-Ḥaṭṭāb s'est même posé une question dont il n'a trouvé la réponse nulle part : et la prière que l'on fait au milieu des tours, quand on s'est arrêté pour elle ? Là, dit-il, on ne la dit pas : les trajets ne sont pas finis.",
+    aqwal: [
+      { auteur: "Ibn al-Mawwāz et Ibn Ḥabīb (at-Tawḍīḥ, par al-Ḥaṭṭāb)", avis: "Après toute prière, obligatoire ou en plus.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Il est recommandé de la dire à la fin des prières.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : après une prière, « وَلَوْ نَافِلَةً », même une prière en plus (al-Dardīr).",
+    tarjih_hattab: "Celui qui s'arrête au milieu de ses tours pour une prière ne dit pas la parole après elle : c'est ce qui paraît juste à al-Ḥaṭṭāb, qui n'a pas trouvé de texte.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Quatre heures du matin. Tiphaine n'arrive pas à dormir. Dans la chambre, cinq respirations régulières, et le climatiseur qui claque. Elle se lève sans bruit, prie deux rakʿas entre deux lits, sur une serviette. Elle salue. Et là, elle hésite. Est-ce qu'on le dit aussi pour celles-là, les petites, celles de la nuit ? Elle le dit. Tout bas, juste pour ses propres oreilles. « Labbayka Llāhoumma labbayk. » Une respiration s'arrête. Puis, du lit du fond, une voix pâteuse, les yeux fermés, reprend la suite. Tiphaine sourit dans le noir.",
+    erreurs_frequentes: [
+      "Croire qu'on ne la dit qu'après les cinq prières.",
+      "Se lever tout de suite après la prière, sans y penser."
+    ],
+    termes: [
+      { ar: "تَلْبِيَة", translit: "talbiya", def: "Formule « labbayka Llâhoumma labbayk » que le pèlerin répète ; même règle que l'adhān pour le salut." },
+      { ar: "نَافِلَة", translit: "nâfila", def: "Œuvre surérogatoire ; chez Ibn Rushd et al-Māzirī, troisième rang du recommandé." }
+    ],
+    quiz: [
+      { q: "Après quelles prières la dit-on ?", choix: ["Le fajr seulement", "Les prières faites en groupe", "Toutes, obligatoires ou en plus", "Aucune"], bonne: 2, explication: "« يُرِيدُ الْفَرْضَ وَالنَّفَلَ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
+      { q: "Tu t'es arrêté au milieu de tes tours pour prier avec l'imam. Dis-tu la parole juste après ?", choix: ["Oui, très fort", "Oui, sept fois", "Seulement si l'imam la dit", "Non, d'après al-Ḥaṭṭāb : les trajets ne sont pas finis"], bonne: 3, explication: "« فَلَا يُلَبِّي إذَا شَرَعَ فِي الطَّوَافِ بِلَا خِلَافٍ حَتَّى يُكْمِلَ سَعْيَهُ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Tiphaine a oublié de la dire après l'ʿasr. Que doit-elle ?", choix: ["Une bête", "Rien : elle la dira à la prochaine occasion", "Refaire l'ʿasr", "Une aumône"], bonne: 1, explication: "C'est seulement recommandé : « وَتُسْتَحَبُّ التَّلْبِيَةُ عِنْدَ أَدْبَارِ الصَّلَوَاتِ » (al-Moudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "106" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 39 (Shamela 21604, page 589) ; témoins : al-Kharashī et al-ʿAdawī (91/678) ; al-Mawwāq (21611/1195) ; ʿUlaysh (21614/785) ; at-Tawḍīḥ (14442/1054)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-08-12",
+    kitab: "haj", bab: "01", fasl: "08", ordre: 12,
+    titre: "Quand s'arrête-t-on : en entrant à La Mecque, ou au début des tours ?",
+    titre_ar: "وَهَلْ لِمَكَّةَ أَوْ لِلطَّوَافِ خِلَافٌ",
+    objectif: "Savoir quand s'arrêter de dire « Me voici » en arrivant.",
+    matn: "وَهَلْ لِمَكَّةَ أَوْ لِلطَّوَافِ خِلَافٌ",
+    regle_pratique: "En arrivant pour ton pèlerinage, quand te taire ? Deux avis solides : en entrant à La Mecque, ou au moment de commencer tes tours. Suis l'un ou l'autre. Une chose est sûre : pendant les tours et les trajets, on ne la dit plus.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien : celui qui continue un peu plus longtemps n'est pas blâmé (at-Tawḍīḥ)."
+    },
+    explication: "Tu réponds à un appel depuis des jours. Tu arrives. Doit-on encore dire « me voici » quand on est devant la porte ? Khalīl met les deux avis côte à côte et ne choisit pas. Le premier dit : tu es dans la ville, tu es arrivé, tais-toi. Le second : tu n'es arrivé que lorsque tes pieds commencent à tourner. L'un vient d'ar-Risāla, l'autre d'al-Moudawwana ; deux grands livres, rien que cela. Ne t'en fais pas une montagne : on parle ici d'un geste recommandé. Et après ? Le silence dure le temps des tours et des trajets, puis la parole revient jusqu'à ʿArafa. Elle fait une pause ; elle n'est pas finie.",
+    aqwal: [
+      { auteur: "Ar-Risāla (par al-Dasūqī), préférée par Ibn Bachīr", avis: "On s'arrête en entrant à La Mecque.", statut: "mashhur" },
+      { auteur: "al-Moudawwana (par al-Dasūqī)", avis: "On s'arrête en commençant les tours.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (at-Tawḍīḥ)", avis: "Celui qui vient de loin s'arrête à l'entrée du territoire sacré.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (par ʿUlaysh)", avis: "On s'arrête en voyant la Kaʿba.", statut: "non_precise" }
+    ],
+    muatamad: "Non départagé : « الْأَوَّلُ مَذْهَبُ الرِّسَالَةِ وَشَهَّرَهُ ابْنُ بَشِيرٍ وَالثَّانِي مَذْهَبُ الْمُدَوَّنَةِ », le premier avis est celui d'ar-Risāla, le second celui d'al-Moudawwana (al-Dasūqī). Al-Dardīr ne choisit pas non plus.",
+    tarjih_hattab: "Al-Ḥaṭṭāb ne choisit pas entre les deux. Il note seulement qu'une fois les tours commencés, tous sont d'accord pour se taire jusqu'à la fin des trajets.",
+    tanbihat: [
+      "Cette fiche parle du pèlerinage. Pour la ʿoumra, les moments sont différents ; ils viennent plus loin."
+    ],
+    divergences: [],
+    exemple: "« Labbayka Llāhoumma... » Le car a chanté pendant trois cents kilomètres. Et puis les premiers immeubles. Une voix s'éteint, puis une autre. Bérénice s'arrête aussi. Au fond, Gaël continue, seul, les yeux fermés. Une dame lui touche le bras : « On est arrivés, on se tait. » « Mon guide m'a dit : jusqu'aux tours. » « Le mien m'a dit : jusqu'à la ville. » Ils se regardent. Un petit silence, le bruit du moteur. « Alors on a tous les deux raison ? » dit Gaël. « Il paraît. » Il reprend, plus bas. Et la dame, la joue contre la vitre, l'écoute jusqu'au parking.",
+    erreurs_frequentes: [
+      "Continuer pendant les tours et les trajets.",
+      "Reprendre durement celui qui suit l'autre avis."
+    ],
+    termes: [
+      { ar: "تَلْبِيَة", translit: "talbiya", def: "Formule « labbayka Llâhoumma labbayk » que le pèlerin répète ; même règle que l'adhān pour le salut." },
+      { ar: "طَوَافُ الْقُدُومِ", translit: "tawâfou l-qoudoûm", def: "Les tours de l'arrivée : les premiers sept tours de la Kaʿba, faits par celui qui arrive pour le pèlerinage." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." }
+    ],
+    quiz: [
+      { q: "Sur quoi tout le monde est-il d'accord, d'après al-Ḥaṭṭāb ?", choix: ["On ne la dit plus une fois les tours commencés, jusqu'à la fin des trajets", "On s'arrête à l'hôtel", "On ne s'arrête jamais", "On s'arrête la nuit"], bonne: 0, explication: "« فَلَا يُلَبِّي إذَا شَرَعَ فِي الطَّوَافِ بِلَا خِلَافٍ حَتَّى يُكْمِلَ سَعْيَهُ » (al-Ḥaṭṭāb)." },
+      { q: "Quels sont les deux avis cités par Khalīl ?", choix: ["Le matin ou le soir", "Avant ou après le repas", "En entrant à La Mecque, ou en commençant les tours", "À Médine ou à Minā"], bonne: 2, explication: "« وَهَلْ لِمَكَّةَ أَوْ لِلطَّوَافِ خِلَافٌ » (Khalīl)." },
+      { q: "Mise en situation : Bérénice s'est tue en ville, Gaël a continué jusqu'à ses tours. Lequel des deux doit réparer quelque chose ?", choix: ["Gaël : une bête", "Bérénice : une bête", "Les deux", "Aucun des deux"], bonne: 3, explication: "Les deux avis sont connus dans l'école, et celui qui continue un peu « فَهُوَ فِي سَعَةٍ », n'est pas gêné (at-Tawḍīḥ)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "106" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 39–40 (Shamela 21604, pages 589–590) ; témoins : al-Kharashī et al-ʿAdawī (91/678) ; al-Mawwāq (21611/1195) ; ʿUlaysh (21614/785) ; at-Tawḍīḥ (14442/1054)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-08-13",
+    kitab: "haj", bab: "01", fasl: "08", ordre: 13,
+    titre: "Celui qui a trop tardé à la dire au début doit une bête",
+    titre_ar: "وَإِنْ تُرِكَتْ أَوَّلَهُ فَدَمٌ إنْ طَالَ",
+    objectif: "Savoir ce que doit celui qui a oublié de dire « Me voici » au début.",
+    matn: "وَإِنْ تُرِكَتْ أَوَّلَهُ فَدَمٌ إنْ طَالَ",
+    regle_pratique: "Tu es entré en état de pèlerinage et tu as oublié la parole ? Dis-la dès que tu y penses. Si c'est tout de suite, tu ne dois rien. Si un long moment a passé, tu dois une bête, même si tu la dis ensuite.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Un long retard, ou ne jamais la dire : une bête, que ce soit exprès ou par oubli."
+    },
+    explication: "L'émotion du départ, le bruit, et l'on oublie la seule phrase qu'il fallait dire. Cela arrive. La règle est douce si tu t'en aperçois vite : tu la dis, et l'affaire est close. Si le temps a passé, il y a une bête, et la dire enfin n'efface pas la dette. Dis-la quand même ! Les savants discutent d'un autre cas : celui qui l'a bien dite au départ, puis plus rien. Pour beaucoup, une seule fois a suffi ; pour d'autres, et non des moindres, il doit une bête. Al-Ḥaṭṭāb trouve que Khalīl a raison de s'en tenir au début. Mais n'oublie pas de la reprendre après tes trajets : c'est une autre histoire, et elle a sa fiche.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "S'il y pense peu après, il la dit et ne doit rien ; si un long temps a passé, ou s'il a tout fini, il offre une bête.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Ḥaqq (par al-Ḥaṭṭāb)", avis: "La dire après un long temps n'efface pas la bête ; celui qui l'a dite au début, puis laissée, ne doit rien.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Celui qui l'a dite au début puis l'a laissée doit une bête.", statut: "mashhur" },
+      { auteur: "Ibn ʿAttāb et Ibn Loubāba (par al-Kharashī)", avis: "Celui qui la dit enfin, même tard, ne doit plus la bête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : une bête si le retard est long, « وَلَوْ رَجَعَ وَلَبَّى لَا يَسْقُطُ عَنْهُ », et la dire ensuite ne l'annule pas (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb trouve juste la position de Khalīl : la bête est pour celui qui l'a laissée au début, non pour celui qui l'a dite, puis s'est tu.",
+    tanbihat: [
+      "Pour le long retard, ces textes ne donnent pas de durée précise."
+    ],
+    divergences: [
+      "Celui qui l'a dite une fois, puis plus jamais : rien, d'après Khalīl et al-Ḥaṭṭāb ; une bête, d'après Ibn ʿArafa. Al-Dasūqī retient la bête pour celui qui ne la reprend pas après ses trajets (fiche 15)."
+    ],
+    exemple: "Ils sont partis depuis à peine cinq minutes quand Urbain blêmit. « La phrase. » « Quelle phrase ? » « LA phrase ! Je ne l'ai pas dite ! » Il a tout fait, pourtant : le bain, les tissus, la prière, l'intention. Tout, sauf ouvrir la bouche. Daphné regarde sa montre, regarde son père, dont les yeux s'affolent déjà. « Papa. Cinq minutes. » « Et alors ? C'est trop tard ? » « Alors dis-la. » Il la dit. Trop vite, d'abord, en mangeant les mots. Daphné attend. Il la redit, lentement. La couleur lui revient aux joues. « Encore une fois ? » propose-t-elle. « Encore une fois. »",
+    erreurs_frequentes: [
+      "Croire que l'oubli efface la bête, même après des heures.",
+      "Ne plus la dire du tout, puisqu'on doit déjà une bête."
+    ],
+    termes: [
+      { ar: "تَلْبِيَة", translit: "talbiya", def: "Formule « labbayka Llâhoumma labbayk » que le pèlerin répète ; même règle que l'adhān pour le salut." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Tu y penses quelques instants après. Que dois-tu ?", choix: ["Une bête", "Rien : je la dis", "Dix jours de jeûne", "Tout recommencer"], bonne: 1, explication: "« وَإِنْ ذَكَرَ مِنْ قَرِيبٍ لَبَّى، وَلَا شَيْءَ عَلَيْهِ » (al-Moudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Un long moment a passé, puis tu la dis. La bête est-elle encore due ?", choix: ["Oui", "Non", "Seulement si c'était exprès", "Seulement pour les hommes"], bonne: 0, explication: "« وَلَوْ رَجَعَ وَلَبَّى لَا يَسْقُطُ عَنْهُ » (al-Dardīr)." },
+      { q: "Mise en situation : le voisin d'Urbain rentre du pèlerinage et s'aperçoit qu'il n'a jamais dit cette parole, par ignorance. Son pèlerinage ?", choix: ["Il est nul", "Il est parfait", "Il est valable, mais il doit une bête", "Il doit le refaire l'an prochain"], bonne: 2, explication: "« أَوْ نَسِيَهُ حَتَّى يَفْرُغَ مِنْ حَجِّهِ فَلْيُهْرِقْ دَمًا » (al-Moudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "106–107" },
+    alertes: [
+      "Al-Kharashī écrit « تَرَكْت », al-Mawwāq « أَوَّلُهُ » ; nous gardons « تُرِكَتْ أَوَّلَهُ ». Même sens (n° 2318).",
+      "Texte de Mawāhib (569/1216) : « إذَا بَنَى فِي أَوَّلِ الْإِحْرَامِ » (« s'il a construit au début ») ; lire « لَبَّى », « s'il a dit la parole », d'après la suite (n° 2359). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 40 (Shamela 21604, page 590) ; témoins : al-Kharashī et al-ʿAdawī (91/678) ; al-Mawwāq (21611/1195–1196) ; ʿUlaysh (21614/785)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-08-14",
+    kitab: "haj", bab: "01", fasl: "08", ordre: 14,
+    titre: "Ni trop fort, ni sans arrêt",
+    titre_ar: "وَتَوَسُّطٌ فِي عُلُوِّ صَوْتِهِ وَفِيهَا",
+    objectif: "Savoir avec quelle voix, et combien de fois, dire « Me voici ».",
+    matn: "وَتَوَسُّطٌ فِي عُلُوِّ صَوْتِهِ وَفِيهَا",
+    regle_pratique: "Homme, dis-la d'une voix claire, sans crier à t'abîmer la gorge. Femme, dis-la juste assez fort pour t'entendre. Et pour le nombre : souvent, mais pas sans arrêt, pour ne pas t'en lasser. Tout cela est recommandé.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "Le premier jour, on crie. Le deuxième, on n'a plus de voix. Le troisième, on n'en a plus envie. Voilà exactement ce que Khalīl veut t'éviter. Une phrase de Mālik tient ici lieu de boussole : Dieu a donné à chaque chose une mesure. Ni le silence, ni l'acharnement. Assez fort pour que ton voisin t'entende, pas au point de te briser la gorge. Assez souvent pour que l'air en soit plein, pas au point que la phrase devienne un bruit. Dans une mosquée ordinaire, un ton plus bas : on n'est pas là pour se montrer. À La Mecque et à Minā, tu peux hausser la voix : tout le monde le fait, personne ne te remarquera.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "On ne la dit pas sans jamais se taire ; chaque chose a sa mesure.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd al-Barr (at-Tawḍīḥ)", avis: "Tous sont d'accord : la femme n'élève pas la voix, elle s'entend elle-même.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par al-Mawwāq)", avis: "Dans les mosquées, on se fait entendre de soi et de ses voisins ; à La Mecque et à Minā, on hausse la voix.", statut: "non_precise" },
+      { auteur: "al-Kharashī", avis: "Cette mesure est une sunna. Al-ʿAdawī : l'avis retenu est qu'elle est recommandée.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est recommandé, « فَلَا يُكْثِرُ جِدًّا حَتَّى يَلْحَقَهُ الضَّجَرُ وَلَا يُقَلِّلُ حَتَّى تَفُوتَهُ الشَّعِيرَةُ », ni jusqu'à la lassitude, ni si peu qu'on ne l'entende plus (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "« LABBAYKA ! » Tout le car sursaute. Lambert est debout dans l'allée, les veines du cou gonflées, magnifique. Vingt minutes plus tard, il tousse. Une heure plus tard, il réclame du miel. Sa femme, Clarisse, deux rangs derrière, la dit depuis le matin, pour elle seule, les lèvres qui bougent à peine. « Comment tu fais pour tenir ? » souffle-t-il d'une voix de vieille porte. « Je ne la crie pas. » « Mais je veux qu'Il m'entende ! » Elle pose la main sur la sienne. « Il t'entendait déjà quand tu ne disais rien. » Lambert baisse la tête, et recommence. Tout doucement.",
+    erreurs_frequentes: [
+      "Crier jusqu'à perdre la voix dès le premier jour.",
+      "Se forcer à la répéter sans pause, jusqu'à ne plus penser à ce qu'on dit."
+    ],
+    termes: [
+      { ar: "تَلْبِيَة", translit: "talbiya", def: "Formule « labbayka Llâhoumma labbayk » que le pèlerin répète ; même règle que l'adhān pour le salut." }
+    ],
+    quiz: [
+      { q: "Avec quelle voix l'homme la dit-il ?", choix: ["En criant le plus fort possible", "En silence, toujours", "En chantant", "Assez fort pour que son voisin l'entende, sans s'abîmer la gorge"], bonne: 3, explication: "« فَلَا يَرْفَعُهُ جِدًّا حَتَّى يَعْقِرَهُ، وَلَا يَخْفِضُهُ حَتَّى لَا يَسْمَعَهُ مَنْ يَلِيهِ » (al-Kharashī)." },
+      { q: "Pourquoi ne pas la répéter sans arrêt ?", choix: ["Parce que c'est interdit", "Pour ne pas s'en lasser", "Parce qu'il faut dormir", "Parce que Khalīl l'a comptée"], bonne: 1, explication: "« فَلَا يُكْثِرُ جِدًّا حَتَّى يَلْحَقَهُ الضَّجَرُ » (al-Dardīr)." },
+      { q: "Mise en situation : Clarisse entend des hommes la dire à haute voix à Minā. Comment la dit-elle ?", choix: ["Juste assez fort pour s'entendre", "Plus fort qu'eux", "Elle se tait", "Elle demande à Lambert de la dire à sa place"], bonne: 0, explication: "La femme n'élève pas la voix ; elle s'entend elle-même (Ibn ʿAbd al-Barr, dans at-Tawḍīḥ)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "107" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et les autres commentateurs. La page indiquée est celle où ces mots prendraient place.",
+      "Al-Kharashī écrit « وَتَوَسَّطَ » ; nous gardons « وَتَوَسُّطٌ ». Même sens (n° 2319).",
+      "Texte d'al-Mawwāq (21611/1195) : « فَلَا يَسْكُبُ » (« et il ne verse pas ») ; lire « فَلَا يَسْكُتُ », « et il ne se tait pas » (21611/1196) (n° 2360). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 40 (Shamela 21604, page 590) ; témoins : al-Kharashī et al-ʿAdawī (91/678) ; al-Mawwāq (21611/1195–1196) ; ʿUlaysh (21614/785–786) ; at-Tawḍīḥ (14442/1053–1054, 1056)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-08-15",
+    kitab: "haj", bab: "01", fasl: "08", ordre: 15,
+    titre: "La reprendre après les trajets, jusqu'au départ pour la prière à ʿArafa",
+    titre_ar: "وَعَاوَدَهَا بَعْدَ سَعْيٍ وَإِنْ بِالْمَسْجِدِ لِرَوَاحِ مُصَلَّى عَرَفَةَ",
+    objectif: "Savoir quand reprendre « Me voici », et quand la dire pour la dernière fois.",
+    matn: "وَعَاوَدَهَا بَعْدَ سَعْيٍ وَإِنْ بِالْمَسْجِدِ لِرَوَاحِ مُصَلَّى عَرَفَةَ",
+    regle_pratique: "Tes trajets de l'arrivée sont finis ? Reprends la parole du pèlerin, même dans la mosquée. Continue les jours suivants, jusqu'à ce que tu sois à la mosquée de ʿArafa, et midi passé. Là, tu t'arrêtes. Si tu ne la reprends jamais, tu dois une bête.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Ne plus jamais la dire après les trajets oblige à offrir une bête, d'après l'avis retenu (al-Dasūqī)."
+    },
+    explication: "La parole s'était tue pour laisser parler les pieds. Les trajets finis, elle revient. Et elle a maintenant une destination : ʿArafa. Deux choses doivent être réunies pour te taire : être arrivé à la mosquée où l'on prie là-bas, et que midi soit passé. Tu arrives tôt ? Tu continues jusqu'à midi. Midi te surprend en chemin ? Tu continues jusqu'à l'arrivée. Pourquoi là, et pas ailleurs ? Un savant répond : c'est de là qu'Ibrāhīm a appelé les gens. On répond à quelqu'un tant qu'on marche vers lui. Une fois devant lui, on ne dit plus « j'arrive ». D'autres ont continué jusqu'aux premiers cailloux ; Mālik, lui, a fini par choisir ʿArafa.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, at-Tawḍīḥ)", avis: "On s'arrête quand midi est passé et que l'on va à la prière ; c'est l'avis auquel il est revenu.", statut: "non_precise" },
+      { auteur: "Ashhab, préféré par Saḥnoūn (at-Tawḍīḥ)", avis: "On s'arrête en allant se tenir à ʿArafa.", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (at-Tawḍīḥ)", avis: "On s'arrête à midi.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (at-Tawḍīḥ)", avis: "Il penche pour continuer jusqu'aux cailloux de la grande stèle, comme dans un récit du recueil de Mouslim.", statut: "non_precise" },
+      { auteur: "al-Qarāfī (par al-Ḥaṭṭāb)", avis: "Celui qui entre en pèlerinage à ʿArafa même la dit, puis s'arrête.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : on la reprend jusqu'à la mosquée de ʿArafa, « بَعْدَ الزَّوَالِ », après midi (al-Dardīr). Et la reprendre est obligatoire : « فَإِنْ لَمْ يُعِدْهَا أَصْلًا بَعْدَهُ فَدَمٌ عَلَى الْمُعَوَّلِ عَلَيْهِ » (al-Dasūqī) ; al-ʿAdawī dit de même.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui entre en pèlerinage à ʿArafa après midi : pour Ibn al-Jallāb, il la dit jusqu'aux premiers cailloux ; al-Qarāfī dit qu'il s'arrête sur place (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Reprendre la parole : al-Kharashī et d'autres le disent recommandé. Al-Dasūqī et al-ʿAdawī retiennent que c'est obligatoire ; ʿUlaysh n'en est pas convaincu."
+    ],
+    exemple: "Sylviane range ses sandales dans leur sac. Sept trajets, terminés. Ses mollets brûlent. Autour d'elle, dans la mosquée, ça bourdonne. « Je croyais qu'on ne la disait plus », chuchote-t-elle. Corentin, son petit-fils, a révisé toute la semaine. « Pendant les tours et les trajets, non. Maintenant, si. » « Jusqu'à quand ? » « ʿArafa. À midi. » Elle compte sur ses doigts : cinq jours encore. Elle avait peur que ce soit déjà fini. Elle ferme son sac, s'adosse à la colonne fraîche, et reprend là où elle s'était arrêtée. « Labbayka Llāhoumma labbayk. » Comme on retrouve quelqu'un.",
+    erreurs_frequentes: [
+      "Croire qu'après les tours et les trajets, on ne la dit plus jamais.",
+      "S'arrêter à midi alors que l'on est encore en route pour ʿArafa."
+    ],
+    termes: [
+      { ar: "تَلْبِيَة", translit: "talbiya", def: "Formule « labbayka Llâhoumma labbayk » que le pèlerin répète ; même règle que l'adhān pour le salut." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "يَوْمُ عَرَفَة", translit: "yawmou ʿarafa", def: "Le jour où les pèlerins se tiennent à ʿArafa." },
+      { ar: "زَوَال", translit: "zawâl", def: "Déclin du soleil : le moment où il quitte le milieu du ciel vers l'ouest ; il marque l'entrée du ẓuhr." }
+    ],
+    quiz: [
+      { q: "Quand reprend-on la parole ?", choix: ["Après ʿArafa", "Pendant les tours", "Une fois les trajets de l'arrivée finis", "L'année suivante"], bonne: 2, explication: "« وَعَاوَدَهَا بَعْدَ سَعْيٍ » (Khalīl)." },
+      { q: "Celui qui ne la reprend jamais, que doit-il, d'après al-Dasūqī ?", choix: ["Rien", "Trois jours de jeûne", "Refaire ses trajets", "Une bête"], bonne: 3, explication: "« فَإِنْ لَمْ يُعِدْهَا أَصْلًا بَعْدَهُ فَدَمٌ عَلَى الْمُعَوَّلِ عَلَيْهِ » (al-Dasūqī)." },
+      { q: "Mise en situation : le jour de ʿArafa, Sylviane arrive à la mosquée de ʿArafa à dix heures du matin. Que fait-elle ?", choix: ["Elle s'arrête tout de suite", "Elle continue jusqu'à midi", "Elle continue jusqu'au lendemain", "Elle repart à Minā"], bonne: 1, explication: "« فَإِنْ وَصَلَ قَبْلَ الزَّوَالِ لَبَّى إلَيْهِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "107" },
+    alertes: [
+      "Mawāhib ne donne que la fin de ces mots, avec « بِرَوَاحِ » ; ʿUlaysh et le Mukhtaṣar seul écrivent « لِرَوَاجِ » (« pour le succès ») ; nous gardons « لِرَوَاحِ », « jusqu'au départ » (n° 2320). Le sens change.",
+      "La mosquée de ʿArafa est à droite de la route pour al-Kharashī, à gauche pour ʿUlaysh. La fiche ne s'appuie pas sur ce détail.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 40 (Shamela 21604, page 590) ; témoins : al-Kharashī et al-ʿAdawī (91/678–679) ; al-Mawwāq (21611/1195–1196) ; ʿUlaysh (21614/787) ; at-Tawḍīḥ (14442/1054–1056)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-381 */
+  /* FIN-UNITE-382 */
 ]);
