@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 4 — v1.2
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 4 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p3.js — haj-01-04 (entrer en état de pèlerinage : quand, et où).
@@ -10,7 +10,10 @@
           ʿUlaysh (21614/747–749), at-Tawḍīḥ (14442/1019–1021).
    v1.2 : unité 366 — haj-01-04-13 à -19 (Mawāhib, t. 3, p. 30–40 ; al-Dardīr / al-Dasūqī, t. 2, p. 23–24)
           (2026-12-31) ; n° 2174 à 2180 ; témoins : al-Kharashī et al-ʿAdawī (91/656–657), al-Mawwāq (21611/1130–1134),
-          ʿUlaysh (21614/749–752), at-Tawḍīḥ (14442/1021–1025). */
+          ʿUlaysh (21614/749–752), at-Tawḍīḥ (14442/1021–1025).
+   v1.3 : unité 367 — haj-01-04-20 à -25b (Mawāhib, t. 3, p. 40–43 ; al-Dardīr / al-Dasūqī, t. 2, p. 24–25)
+          (2026-12-31) ; n° 2181 à 2194 ; témoins : al-Kharashī et al-ʿAdawī (91/657–659), al-Mawwāq (21611/1135–1139),
+          ʿUlaysh (21614/752–754), at-Tawḍīḥ (14442/1029–1030). */
 App.data.ajouterFiches([
   /* Unité 364 — haj-01-04-01 à -06b : l'intention, les mois du pèlerinage, Râbigh, les jours de la ʿoumra */
   {
@@ -1112,6 +1115,366 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 24 (Shamela 21604, page 574) ; témoins : al-Kharashī et al-ʿAdawī (91/657) ; al-Mawwāq (21611/1134) ; ʿUlaysh (21614/752) ; at-Tawḍīḥ (14442/1025)."
     ],
     verification: "verifie"
+  },
+  /* Unité 367 — haj-01-04-20 à -25b : se préparer, l'intention sans paroles, qui doit entrer en état de pèlerinage */
+  {
+    id: "haj-01-04-20",
+    kitab: "haj", bab: "01", fasl: "04", ordre: 20,
+    titre: "Et se préparer avant : ongles, moustache, poils",
+    titre_ar: "وَإِزَالَةِ شَعَثِهِ",
+    objectif: "Savoir comment se préparer avant d'entrer en état de pèlerinage.",
+    matn: "وَإِزَالَةِ شَعَثِهِ",
+    regle_pratique: "Avant de mettre ton intention, prépare-toi : coupe tes ongles, taille ta moustache, enlève les poils des aisselles, du pubis et du corps. Mais laisse tes cheveux. Après, il sera trop tard pour le faire.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Celui qui ne l'a pas fait est quand même en état de pèlerinage, sans rien devoir."
+    },
+    explication: "Le pèlerin arrive devant Dieu couvert de poussière, et c'est beau. Mais il ne part pas sale. Il y a donc un avant et un après. Avant : on se nettoie, on coupe, on taille, car dans quelques minutes ce sera interdit. Après : on laisse faire la route. Et les cheveux ? Eux, on les garde. Ils vont s'emmêler, prendre le vent, et c'est voulu. Autrefois, on les collait même avec un peu de gomme, pour éviter les poux. On se coiffe pour partir. On ne se coiffera plus avant d'avoir fini.",
+    aqwal: [
+      { auteur: "al-Ḥaṭṭāb", avis: "Le mieux est de couper ses ongles, tailler sa moustache et enlever ses poils, sauf les cheveux.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "Le mieux est de coller ses cheveux avec de la gomme, ou un produit de lavage.", statut: "non_precise" },
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "On peut s'huiler la tête avec une huile sans parfum. Mais pas avec un produit dont l'odeur reste.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « إلَّا شَعْرَ رَأْسِهِ فَالْأَفْضَلُ إبْقَاؤُهُ », tout nettoyer sauf les cheveux, qu'il vaut mieux garder (al-Dardīr).",
+    tarjih_hattab: "At-Tawḍīḥ dit que coller ses cheveux « tue les poux ». Al-Ḥaṭṭāb pense qu'il faut lire : « pour qu'il y ait peu de poux ». On ne cherche pas à en tuer une fois en état de pèlerinage.",
+    tanbihat: [
+      "Le cheikh Zarroūq recommande de bien se laver et de se couper les ongles avant (par al-Ḥaṭṭāb).",
+      "Une femme peut se peigner avec du henné, ou un produit sans parfum, avant d'entrer en état de pèlerinage (al-Moudawwana, par al-Mawwāq)."
+    ],
+    divergences: [],
+    exemple: "Il reste vingt minutes. Augustin fouille sa trousse. « Coupe-ongles, ciseaux, rasoir... » « Tu pars en pèlerinage ou tu ouvres un salon ? » demande son fils. « Après, je n'ai plus le droit. Alors c'est maintenant. » Le fils s'assoit sur le bord de la baignoire. « Et les cheveux ? » Augustin se regarde dans la glace, passe la main dans sa tignasse grise. « Les cheveux, non. Ceux-là, je les emmène. »",
+    erreurs_frequentes: [
+      "Se raser la tête avant de partir, en croyant bien faire.",
+      "Se couper les ongles après avoir mis son intention."
+    ],
+    termes: [
+      { ar: "إِزَالَةُ الشَّعَثِ", translit: "izâlatou ch-chaʿath", def: "Se nettoyer avant d'entrer en état de pèlerinage : ongles, moustache, poils du corps." },
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
+      { ar: "تَلْبِيد", translit: "talbîd", def: "Fait de coller les cheveux avec une gomme ou un onguent (pratique de l'état de sacralisation)." }
+    ],
+    quiz: [
+      { q: "Que vaut-il mieux garder avant d'entrer en état de pèlerinage ?", choix: ["Ses ongles longs", "Sa moustache", "Les poils des aisselles", "Ses cheveux"], bonne: 3, explication: "« فَالْأَفْضَلُ إبْقَاؤُهُ طَلَبًا لِلشَّعْثِ فِي الْحَجِّ » (al-Dardīr)." },
+      { q: "Quand fait-on ce nettoyage ?", choix: ["Après l'intention", "Avant l'intention", "À ʿArafa", "En rentrant chez soi"], bonne: 1, explication: "« وَيُسْتَحَبُّ الْمُبَالَغَةُ فِي إزَالَةِ دَرَنِهِ وَتَقْلِيمِ أَظْفَارِهِ قَبْلَ إحْرَامِهِ » (Zarroūq, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : dans la bousculade, Augustin a oublié de se couper les ongles et vient de mettre son intention. Que dit-on ?", choix: ["Il est en état de pèlerinage, et il n'y touche plus", "Son intention est nulle", "Il les coupe vite, personne ne regarde", "Il recommence depuis chez lui"], bonne: 0, explication: "C'était seulement recommandé : « أَنَّ الْأَفْضَلَ لِمَنْ يُرِيدُ الْإِحْرَامَ أَنْ يُزِيلَ شَعَثَهُ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "40" },
+    alertes: [
+      "Texte de Mawāhib (569/1149) : « وَإِزَالَةُ شَعَثِهِ » ; lire « وَإِزَالَةِ », comme al-Dardīr. Même sens (n° 2123).",
+      "Texte de Mawāhib (569/1149) : « وَالْقَشَبُ » ; lire « وَالْقَشَفُ », « le manque de soin » (al-Dardīr, al-Kharashī) (n° 2181). Le sens change.",
+      "Aujourd'hui, beaucoup de savons et de crèmes sont parfumés. D'après al-Moudawwana (par al-Mawwāq), on évite avant d'entrer ce dont l'odeur reste.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 24 (Shamela 21604, page 574) ; témoins : al-Kharashī et al-ʿAdawī (91/657–658) ; al-Mawwāq (21611/1135–1136) ; ʿUlaysh (21614/752)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-04-21",
+    kitab: "haj", bab: "01", fasl: "04", ordre: 21,
+    titre: "Et garder l'intention dans son cœur, sans la dire",
+    titre_ar: "وَتَرْكِ اللَّفْظِ بِهِ",
+    objectif: "Savoir s'il faut dire son intention à voix haute.",
+    matn: "وَتَرْكِ اللَّفْظِ بِهِ",
+    regle_pratique: "Garde ton intention dans ton cœur : c'est mieux que de la dire. Pas besoin d'annoncer « j'entre pour un pèlerinage » ou « pour une ʿoumra ». Dis simplement « labbayka », en sachant ce que tu veux faire.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Celui qui le dit avec des mots n'a pas mal agi : c'est permis, et cela ne change rien."
+    },
+    explication: "On a parfois peur que l'intention ne « prenne » pas si on ne la prononce pas bien. Alors on cherche la bonne phrase, on répète, on recommence. Mālik calme tout le monde : ton cœur sait pourquoi tu es là. L'intention n'est pas un formulaire que l'on lit au guichet. C'est comme pour la prière : on se lève, on sait laquelle on fait, et l'on commence. Il ne faut pas confondre avec « labbayka ». Cette phrase-là, on la dit, et même très souvent. Mais elle répond à Dieu, elle ne Lui explique pas ce que l'on fait.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "L'intention suffit ; il aime mieux que l'on ne nomme ni pèlerinage ni ʿoumra.", statut: "non_precise" },
+      { auteur: "Mālik (avis rapporté, par al-Ḥaṭṭāb)", avis: "Le dire est déconseillé.", statut: "non_precise" },
+      { auteur: "Mālik (al-Mawwāziyya)", avis: "On a le choix : le nommer, ou non.", statut: "non_precise" },
+      { auteur: "Ibn Wahb (par al-Ḥaṭṭāb)", avis: "Il aime mieux qu'on le nomme.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بِأَنْ يَقْتَصِرَ عَلَى النِّيَّةِ أَوْلَى كَالصَّلَاةِ », s'en tenir à l'intention, c'est mieux, comme pour la prière (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ath-Thaʿālibī rapporte un autre conseil : le dire, pour sortir du désaccord avec Abū Ḥanīfa, chez qui l'intention seule ne suffit pas (par al-Ḥaṭṭāb).",
+      "Le nommer, c'est dire par exemple « labbayka pour un pèlerinage », ou « j'entre en état de pèlerinage pour une ʿoumra » (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Ursule tient un papier plié en quatre. Elle le lit, bute sur un mot, recommence. « J'ai peur de me tromper. » Son amie lui prend le papier, très doucement. « Qu'est-ce que tu viens faire ici ? » « Une ʿoumra. » « Tu en es sûre ? » « Évidemment que j'en suis sûre ! » « Alors c'est fait. » Ursule reste la bouche ouverte. Puis elle dit « labbayka », et sa voix ne tremble plus.",
+    erreurs_frequentes: [
+      "Répéter plusieurs fois son intention, de peur qu'elle ne compte pas.",
+      "Croire qu'il faut une formule en arabe pour que l'intention soit valable."
+    ],
+    termes: [
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." },
+      { ar: "التَّلَفُّظُ بِالنِّيَّةِ", translit: "at-talaffoudhou bi n-niyya", def: "Dire son intention avec des mots, au lieu de la garder dans son cœur." },
+      { ar: "تَلْبِيَة", translit: "talbiya", def: "Formule « labbayka Llâhoumma labbayk » que le pèlerin répète ; même règle que l'adhān pour le salut." }
+    ],
+    quiz: [
+      { q: "Que préfère Mālik ?", choix: ["Crier son intention", "L'écrire", "La garder dans son cœur", "La faire dire par un autre"], bonne: 2, explication: "« ذَلِكَ أَحَبُّ إلَى مَالِكٍ مِنْ تَسْمِيَةِ ذَلِكَ » (al-Moudawwana, par al-Mawwāq)." },
+      { q: "Et la phrase « labbayka » ?", choix: ["On ne la dit jamais", "On la garde aussi dans son cœur", "On la dit seulement à ʿArafa", "On la dit : elle n'est pas l'annonce de l'intention"], bonne: 3, explication: "« يُجْزِئُ مَنْ أَرَادَ الْإِحْرَامَ التَّلْبِيَةُ وَيَنْوِي بِهَا مَا أَرَادَ » (al-Moudawwana, par al-Mawwāq)." },
+      { q: "Mise en situation : Ursule a dit à voix haute « j'entre pour une ʿoumra ». A-t-elle mal agi ?", choix: ["Oui, elle recommence", "Non, c'est permis", "Oui, elle doit une bête", "Oui, sa ʿoumra est nulle"], bonne: 1, explication: "« ذَلِكَ وَاسِعٌ سَمَّى أَوْ تَرَكَ » (Mālik, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "40" },
+    alertes: [
+      "Texte de Mawāhib (569/1149) : « وَتَرْكُ » ; lire « وَتَرْكِ », comme al-Dardīr. Même sens (n° 2123).",
+      "Texte de Mawāhib (569/1149) : « أَنَّ مَنْ تَرَكَ التَّلَفُّظَ » (« celui qui a laissé ») ; lire « أَنَّ تَرْكَ التَّلَفُّظِ » (« laisser »), d'après la suite de la phrase (n° 2182).",
+      "Texte de Mawāhib (569/1149), à propos d'Abū Ḥanīfa : « إنْ لَمْ يَنْطِقْ يَنْعَقِدُ إحْرَامُهُ » (« s'il ne parle pas, c'est valable ») ; lire « لَمْ يَنْعَقِدْ » (« ce n'est pas valable ») : ʿUlaysh (21614/752) (n° 2183). Le sens s'inverse.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 24 (Shamela 21604, page 574) ; témoins : al-Kharashī et al-ʿAdawī (91/658) ; al-Mawwāq (21611/1136) ; ʿUlaysh (21614/752)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-04-22",
+    kitab: "haj", bab: "01", fasl: "04", ordre: 22,
+    titre: "Celui qui passe sans vouloir aller à La Mecque, ou à qui le pèlerinage n'est pas demandé, n'a rien à faire",
+    titre_ar: "وَالْمَارُّ بِهِ إنْ لَمْ يُرِدْ مَكَّةَ أَوْ كَعَبْدٍ فَلَا إحْرَامَ عَلَيْهِ وَلَا دَمَ وَإِنْ أَحْرَمَ",
+    objectif: "Savoir qui peut passer un lieu d'entrée sans rien faire.",
+    matn: "وَالْمَارُّ بِهِ إنْ لَمْ يُرِدْ مَكَّةَ أَوْ كَعَبْدٍ فَلَا إحْرَامَ عَلَيْهِ وَلَا دَمَ وَإِنْ أَحْرَمَ",
+    regle_pratique: "Tu passes un lieu d'entrée, mais tu ne vas pas à La Mecque ? Continue ta route, tu n'as rien à faire. Un enfant n'y est pas obligé non plus. Et si tu changes d'avis plus loin, commence là où tu es : tu ne dois rien.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Il n'y a pas de faute, et pas de bête à sacrifier, même si l'on entre en état de pèlerinage plus tard."
+    },
+    explication: "Ces lieux ne sont pas des péages. Ils existent pour ceux qui vont à La Mecque. Tu vas à Jedda pour une réunion ? La règle ne te regarde pas. Il y a aussi ceux qui vont bien à La Mecque, mais à qui le pèlerinage n'est pas demandé : l'enfant, celui qui n'a pas sa raison. Supposons maintenant que tout change en chemin. L'enfant devient adulte, un homme devient musulman, un voyageur se dit : et si j'y allais ? On ne leur reproche pas d'avoir passé la porte sans frapper. À ce moment-là, ce n'était pas la leur.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana)", avis: "Celui qui devient musulman, ou l'enfant qui devient adulte, même à ʿArafa, entre en état de pèlerinage sur place. Son pèlerinage obligatoire est fait, et il ne doit pas de bête.", statut: "non_precise" },
+      { auteur: "Ibn Yoūnous (par al-Ḥaṭṭāb)", avis: "Parce qu'ils ont passé le lieu avant que le pèlerinage ne leur soit demandé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِأَنَّهُمْ جَاوَزُوا الْمِيقَاتَ قَبْلَ تَوَجُّهِ الْخِطَابِ عَلَيْهِمْ », ils sont passés avant que cela ne leur soit demandé (al-Dardīr).",
+    tarjih_hattab: "Une femme accompagne son mari pour un voyage qui n'est pas son pèlerinage obligatoire. Al-Ḥaṭṭāb réfléchit : si le mari entre en état de pèlerinage, elle doit entrer aussi. S'il en est dispensé, elle n'entre pas sans son accord.",
+    tanbihat: [
+      "Celui qui perd connaissance, puis se réveille et arrive à temps à ʿArafa, est dans le même cas : al-Moudawwana espère qu'il ne doit rien (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Thibault a une réunion à Jedda, rien d'autre. Le deuxième soir, un collègue lui montre une photo sur son téléphone : « C'est à une heure d'ici, tu sais. » Thibault regarde la photo longtemps. « Je suis passé devant le lieu d'entrée sans m'arrêter. C'est grave ? » « Tu voulais aller à La Mecque, ce jour-là ? » « Non. Je voulais vendre des ascenseurs. » « Alors commence d'ici. » Thibault éteint son ordinateur. La réunion est à dix heures. Il a la nuit.",
+    erreurs_frequentes: [
+      "Croire que tout voyageur qui passe un lieu d'entrée doit y entrer en état de pèlerinage.",
+      "Repartir en arrière alors que l'on a changé d'avis plus tard, sans l'avoir prévu."
+    ],
+    termes: [
+      { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." },
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
+      { ar: "مُكَلَّف", translit: "moukallaf", def: "Personne responsable devant la Loi : pubère et saine d'esprit." }
+    ],
+    quiz: [
+      { q: "Quelqu'un passe un lieu d'entrée pour aller travailler à Jedda. Que doit-il faire ?", choix: ["Rien", "Entrer en état de pèlerinage", "Sacrifier une bête", "Faire un détour"], bonne: 0, explication: "« إذَا لَمْ يُرِدْ دُخُولَ مَكَّةَ بَلْ كَانَتْ حَاجَتُهُ دُونَ مَكَّةَ أَوْ فِي جِهَةٍ أُخْرَى، فَإِنَّهُ لَا إحْرَامَ عَلَيْهِ » (al-Ḥaṭṭāb)." },
+      { q: "Un homme devient musulman à ʿArafa, le jour même. Son pèlerinage est-il valable ?", choix: ["Non, il est trop tard", "Oui, avec une bête", "Oui, mais il devra le refaire", "Oui, et il ne doit rien"], bonne: 3, explication: "« أَجْزَأَتْهُمْ عَنْ حَجَّةِ الْإِسْلَامِ، وَلَا دَمَ عَلَيْهِمْ لِتَرْكِ الْمِيقَاتِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Thibault, à Jedda, décide de faire une ʿoumra. D'où commence-t-il ?", choix: ["De l'aéroport de Paris", "De La Mecque", "De Jedda, là où il est", "Il ne peut plus"], bonne: 2, explication: "« فَإِنَّهُ يَلْزَمُهُ الْإِحْرَامُ مِنْ مَوْضِعِهِ ذَلِكَ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "40–41, 42" },
+    alertes: [
+      "Al-Kharashī (91/658) et ʿUlaysh (21614/752) écrivent « لَمْ يَرِدْ » (« n'arrive pas ») dans le texte de Khalīl ; lire « لَمْ يُرِدْ », « ne veut pas », comme ʿUlaysh l'épelle ensuite (n° 2124). Le sens change.",
+      "Khalīl donne l'exemple de l'esclave. L'esclavage a disparu : la fiche garde les autres cas, l'enfant et celui qui n'a pas sa raison.",
+      "Texte de Mawāhib (569/1150), à propos de la femme : « فَيَجِبُ عَلَيْهِ الْإِحْرَامُ » (« lui ») ; lire « عَلَيْهَا » (« elle ») : la phrase parle d'elle (n° 2184). Le sens change.",
+      "Texte de ʿUlaysh (21614/753) : « أَوْ إذَا الْوَلِيُّ » ; lire « أَوْ أَذِنَ الْوَلِيُّ », « ou si le responsable donne son accord » (al-Dardīr) (n° 2185). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 24 (Shamela 21604, page 574) ; témoins : al-Kharashī et al-ʿAdawī (91/658) ; al-Mawwāq (21611/1136–1137) ; ʿUlaysh (21614/752–753)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-04-23",
+    kitab: "haj", bab: "01", fasl: "04", ordre: 23,
+    titre: "Et s'il n'a jamais fait le pèlerinage, alors qu'il en est capable ? Deux lectures",
+    titre_ar: "إلَّا الصَّرُورَةَ الْمُسْتَطِيعَ فَتَأْوِيلَانِ",
+    objectif: "Savoir si celui qui n'a jamais fait le pèlerinage doit une bête quand il change d'avis en route.",
+    matn: "إلَّا الصَّرُورَةَ الْمُسْتَطِيعَ فَتَأْوِيلَانِ",
+    regle_pratique: "Tu n'as jamais fait le pèlerinage, tu en es capable, et tu passes un lieu d'entrée sans vouloir aller à La Mecque. Plus loin, tu décides de le faire. Commence là où tu es : selon l'avis le plus fort, tu ne dois pas de bête.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Selon l'autre lecture, on doit une bête, car on devait déjà ce pèlerinage en passant."
+    },
+    explication: "C'est la suite de la fiche 22, avec une question plus fine. Cet homme-là n'est pas un voyageur comme les autres : le pèlerinage l'attend depuis des années, et il en a les moyens. Peut-il dire, en passant la porte, « cela ne me regarde pas » ? Ibn Shabloūn répond que non : tu le devais déjà, donc paie. Ibn Abī Zayd répond que si : ce qui compte, c'est ce que tu voulais ce jour-là. Deux grands lecteurs, une seule phrase de Mālik. Ibn Yoūnous a donné raison au second, et al-Dardīr aussi.",
+    aqwal: [
+      { auteur: "Ibn Abī Zayd", avis: "Pas de bête, sauf s'il voulait déjà faire le pèlerinage en passant le lieu.", statut: "rajih" },
+      { auteur: "Ibn Shabloūn", avis: "Il doit une bête, qu'il l'ait voulu ou non en passant.", statut: "non_precise" },
+      { auteur: "Ibn Yoūnous (par al-Ḥaṭṭāb)", avis: "L'avis d'Ibn Abī Zayd est le bon.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَالرَّاجِحُ الثَّانِي », le plus fort est le second avis, celui qui ne demande pas de bête (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb limite la question à celui qui entre ensuite vraiment en état de pèlerinage, et pendant les mois du pèlerinage. L'étendre à celui qui n'entre pas du tout lui paraît « lointain ».",
+    tanbihat: [
+      "Quatre conditions doivent être réunies pour que le désaccord existe : il entre pendant les mois du pèlerinage ; il ne l'a jamais fait ; il en est capable ; il ne voulait pas aller à La Mecque en passant. S'il voulait y aller, il doit une bête, sans désaccord (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Noémie, comptable, quarante ans, jamais partie. Un congrès à Jedda, trois jours, rien de plus. Et puis ces gens en blanc dans le hall de l'hôtel. Elle compte dans sa tête, comme toujours. Les congés : elle les a. L'argent : elle l'a. Les papiers : son amie s'en occupe. « Je suis passée sans rien faire, au lieu d'entrée. Je paie quelque chose ? » « Rien, dit l'amie. Mais tu as mis quarante ans. » Noémie rit, et pleure un peu.",
+    erreurs_frequentes: [
+      "Croire que le désaccord concerne aussi celui qui voulait aller à La Mecque dès le départ.",
+      "Oublier que le pèlerinage est dû, sous prétexte qu'on ne doit pas de bête."
+    ],
+    termes: [
+      { ar: "صَرُورَة", translit: "saroûra", def: "Personne qui n'a encore jamais fait le pèlerinage." },
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." },
+      { ar: "تَأْوِيلَانِ", translit: "ta'wîlâni", def: "« Deux interprétations » : deux façons dont les commentateurs ont compris un passage de la Mudawwana." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "De qui parle cette fiche ?", choix: ["D'un enfant", "De quelqu'un qui n'a jamais fait le pèlerinage et qui en est capable", "D'un habitant de La Mecque", "D'un malade"], bonne: 1, explication: "« إلَّا الصَّرُورَةَ الْمُسْتَطِيعَ » (Khalīl)." },
+      { q: "Selon l'avis le plus fort, doit-il une bête ?", choix: ["Non", "Oui, une", "Oui, deux", "Oui, s'il est riche"], bonne: 0, explication: "« وَقَوْلُ أَبِي مُحَمَّدٍ هُوَ الصَّوَابُ » (Ibn Yoūnous, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Edmond passe le lieu d'entrée en sachant qu'il va faire son pèlerinage, mais n'y entre pas en état de pèlerinage. Il le fait plus loin. Est-il dans ce cas ?", choix: ["Oui, il ne doit rien", "Oui, il choisit", "Personne ne le sait", "Non : il le voulait déjà, il doit une bête"], bonne: 3, explication: "« لَا يَلْزَمُهُ الدَّمُ إلَّا إذَا جَاوَزَ الْمِيقَاتَ، وَهُوَ مُرِيدٌ لِلْحَجِّ » (Ibn Abī Zayd, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "41" },
+    alertes: [
+      "Le Mukhtaṣar seul écrit « الضرورة » (« la nécessité ») ; al-Mawwāq et ʿUlaysh, « الْمُسْتَطِيعُ » ; lire « الصَّرُورَةَ الْمُسْتَطِيعَ », « celui qui n'a jamais fait le pèlerinage et qui en est capable » (n° 2125). Le sens change.",
+      "Texte d'al-Mawwāq (21611/1137) : « عَفْوٌ لِغَيْرِ ضَرُورَةٍ » (« pour qui n'est pas dans la nécessité ») ; lire « لِغَيْرِ صَرُورَةٍ » (« pour qui a déjà fait le pèlerinage ») (n° 2186). Le sens change.",
+      "At-Tawḍīḥ (14442/1030) relie ce désaccord à un autre : faut-il partir dès que l'on peut ? Voir haj-01-01.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 24–25 (Shamela 21604, pages 574–575) ; témoins : al-Kharashī et al-ʿAdawī (91/658) ; al-Mawwāq (21611/1136–1137) ; ʿUlaysh (21614/753) ; at-Tawḍīḥ (14442/1030)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-04-24",
+    kitab: "haj", bab: "01", fasl: "04", ordre: 24,
+    titre: "Celui qui va et vient souvent à La Mecque, ou qui y revient de tout près, n'a rien à faire non plus",
+    titre_ar: "وَمُرِيدُهَا إنْ تَرَدَّدَ أَوْ عَادَ لَهَا لِأَمْرٍ فَكَذَلِكَ",
+    objectif: "Savoir qui peut entrer à La Mecque sans être en état de pèlerinage.",
+    matn: "وَمُرِيدُهَا إنْ تَرَدَّدَ أَوْ عَادَ لَهَا لِأَمْرٍ فَكَذَلِكَ",
+    regle_pratique: "Tu vas et viens sans cesse à La Mecque depuis un endroit proche, pour ton travail ? Tu peux y entrer sans être en état de pèlerinage. De même si tu viens d'en partir et qu'un imprévu te ramène de tout près.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Entrer en état de pèlerinage reste possible, et même recommandé la première fois pour celui qui va et vient."
+    },
+    explication: "Imagine le marchand de fruits qui descend à La Mecque chaque matin. S'il devait faire une ʿoumra à chaque cageot, il n'y aurait plus de fruits. L'école l'en dispense. Elle dispense aussi celui qui revient de près à cause d'un imprévu. C'est arrivé à Ibn ʿOumar : parti de La Mecque, il apprend en route que Médine est en plein trouble. Il fait demi-tour et rentre comme il est. Mais attention, cela ne vaut pas pour un caprice. Et si l'on revient pour une ʿoumra ou un pèlerinage, la règle normale reprend.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana)", avis: "C'est permis à ceux de Ṭā'if, de ʿOusfân et de Jedda qui apportent des fruits, de la nourriture ou du bois, car cela leur arrive trop souvent.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Il leur est recommandé d'entrer en état de pèlerinage la première fois.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Celui qui est parti en pensant revenir, tout près et pour peu de temps, rentre sans rien. Celui qui est parti pour de bon ne le peut que si un obstacle l'a arrêté.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "De même celui qui craint une injustice et ne peut pas se montrer.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لَا يَلْزَمُهُ إحْرَامٌ وَلَا دَمٌ », ni état de pèlerinage, ni bête (al-Dardīr) ; al-Dasūqī précise : seulement pour celui qui vient de près, en deçà des lieux d'entrée.",
+    tarjih_hattab: "Où finit « tout près » ? Ibn Rushd dit : aux lieux d'entrée. Al-Ḥaṭṭāb préfère : la distance à partir de laquelle on raccourcit la prière. Car Ṭā'if est au-delà d'un lieu d'entrée, et Mālik le compte comme proche.",
+    tanbihat: [
+      "Celui qui revient de près avec l'idée de faire une ʿoumra ou un pèlerinage commence là où il se trouve, sinon il doit une bête. Le père d'al-Ḥaṭṭāb répondait ainsi (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Al-Dardīr explique la phrase comme si celui qui va et vient pouvait passer un lieu d'entrée ainsi. Al-Dasūqī et ʿUlaysh corrigent, d'après ar-Ramāṣī : celui qui passe un lieu d'entrée pour La Mecque doit y entrer en état de pèlerinage, à chaque fois."
+    ],
+    exemple: "Basile conduit un camion de légumes entre un village et La Mecque, six jours par semaine. Au rond-point, un nouveau le regarde avec des yeux ronds. « Tu entres comme ça ? En salopette ? » « Six fois par semaine, oui. » « Et tu n'as jamais… » « La première fois, si. J'ai laissé le camion, et j'ai tout fait, comme il faut. » Il redémarre. Une caisse de tomates glisse. « Et je le referai, dit-il par la fenêtre. Mais pas aujourd'hui. Aujourd'hui, ça mûrit. »",
+    erreurs_frequentes: [
+      "Se croire dispensé parce que l'on vient deux fois par an.",
+      "Utiliser cette dispense alors que l'on vient faire une ʿoumra."
+    ],
+    termes: [
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
+      { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." },
+      { ar: "رُخْصَة", translit: "roukhsa", def: "Dispense accordée par la Loi en raison d'une difficulté." }
+    ],
+    quiz: [
+      { q: "Pourquoi le marchand qui descend chaque jour à La Mecque est-il dispensé ?", choix: ["Parce qu'il est pauvre", "Parce que cela lui arrive trop souvent", "Parce qu'il vend des fruits", "Parce qu'il est de La Mecque"], bonne: 1, explication: "« لِأَنَّ ذَلِكَ يَكْثُرُ عَلَيْهِمْ » (Mālik, par al-Mawwāq)." },
+      { q: "Que lui recommande al-Lakhmī ?", choix: ["De changer de métier", "De payer une bête par an", "D'entrer en état de pèlerinage la première fois", "De ne venir que la nuit"], bonne: 2, explication: "« وَاسْتَحَبَّ اللَّخْمِيُّ لَهُمْ أَنْ يُحْرِمُوا أَوَّلَ مَرَّةٍ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Basile est allé pour la journée dans un village tout proche et revient à La Mecque. Cette fois, c'est pour faire une ʿoumra. Que fait-il ?", choix: ["Il entre en état de pèlerinage là où il se trouve", "Il rentre comme d'habitude", "Il attend un an", "Il va jusqu'à Médine"], bonne: 0, explication: "« أَمَّا إنْ أَرَادَ ذَلِكَ فَيَتَعَيَّنُ عَلَيْهِ الْإِحْرَامُ مِنْ مَوْضِعِهِ الَّذِي خَرَجَ إلَيْهِ إنْ كَانَ دُونَ الْمِيقَاتِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "41–42" },
+    alertes: [
+      "Texte de Mawāhib (569/1150) : « وَمَرِيدُهَا » ; lire « وَمُرِيدُهَا » ; ailleurs « لَأَمْرٍ » (al-Dardīr) et « عادلها » (Mukhtaṣar seul, ʿUlaysh) ; lire « عَادَ لَهَا لِأَمْرٍ » (n° 2126).",
+      "Texte de Mawāhib (569/1150) : « إلَى فَدِيدٍ » ; lire « قُدَيْد », le nom du lieu (al-Mawwāq, ʿUlaysh) (n° 2187).",
+      "Texte de Mawāhib (569/1150) : « أَوْ قَرِيبًا بِهِ فَعَلَيْهِ أَنْ يَدْخُلَ مُحْرِمًا » ; des mots manquent : « ou proche, s'il y est resté longtemps » (même page, plus haut ; al-Dasūqī) (n° 2188). Le sens change.",
+      "Texte de Mawāhib (569/1151) : « بِعُذْرِ الْمُخَالَفَةِ » (« l'excuse du désaccord ») ; lire « الْمَخَافَةِ » (« de la crainte ») : al-ʿAdawī, ʿUlaysh (n° 2189). Le sens change.",
+      "Texte de Mawāhib (569/1151) : « أَخَّرَ الْإِحْرَامَ إلَى جُدَّةَ » ; lire « إلَى حِدَّةَ », un village entre Jedda et La Mecque, qu'al-Ḥaṭṭāb épelle juste après (n° 2190). Le sens change.",
+      "Texte d'al-Kharashī (91/659) : « فَاتَهُ لَا يَدْخُلُ مَكَّةَ » ; lire « فَإِنَّهُ » (n° 2191).",
+      "Texte de ʿUlaysh (21614/753) : « كَمَا تُقَيِّدُهُ الْمُدَوَّنَةُ » (« le limite ») ; lire « تُفِيدُهُ » (« l'indique ») : al-Dasūqī (n° 2192). Le sens change.",
+      "Texte de ʿUlaysh (21614/754) : « رَجَعَ لَهَا الْفِتْنَةُ » (« les troubles y sont revenus ») ; lire « لِفِتْنَةٍ » (« il y est revenu à cause de troubles ») (n° 2193). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 25 (Shamela 21604, page 575) ; témoins : al-Kharashī et al-ʿAdawī (91/658–659) ; al-Mawwāq (21611/1137–1139) ; ʿUlaysh (21614/753–754) ; at-Tawḍīḥ (14442/1030)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-04-25",
+    kitab: "haj", bab: "01", fasl: "04", ordre: 25,
+    titre: "Tous les autres doivent être en état de pèlerinage pour aller à La Mecque",
+    titre_ar: "وَإِلَّا وَجَبَ الْإِحْرَامُ وَأَسَاءَ تَارِكُهُ",
+    objectif: "Savoir si l'on peut aller à La Mecque sans être en état de pèlerinage.",
+    matn: "وَإِلَّا وَجَبَ الْإِحْرَامُ وَأَسَاءَ تَارِكُهُ",
+    regle_pratique: "Tu vas à La Mecque, même pour ton travail, pour voir ta famille ou pour rentrer chez toi ? Entre en état de pèlerinage au lieu d'entrée. Seuls en sont dispensés ceux des fiches 22 et 24.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "C'est un péché. On n'a pourtant rien à rattraper ensuite. Faut-il une bête ? Voir la fiche 25b."
+    },
+    explication: "On n'entre pas à La Mecque comme dans une autre ville. Al-Ḥaṭṭāb cite une belle comparaison. Quand tu entres dans une mosquée, tu la salues par une prière. La Mecque, on la salue en y arrivant en état de pèlerinage. Même si l'on venait pour affaires ? Même. L'école dit que seul le Prophète, paix sur lui, a eu le droit d'y entrer autrement. Khalīl ajoute que celui qui laisse cela « agit mal ». Le mot paraît doux. Al-Dardīr prévient : il veut dire, ici, que c'est un péché.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Personne n'entre à La Mecque sans être en état de pèlerinage ; celui qui le fait a désobéi.", statut: "non_precise" },
+      { auteur: "Aboū Mouṣʿab (par at-Tawḍīḥ)", avis: "C'est permis à celui qui ne vient ni pour un pèlerinage ni pour une ʿoumra : le hadith parle de « ceux qui veulent le pèlerinage et la ʿoumra ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَجَبَ عَلَيْهِ الْإِحْرَامُ مِنْ الْمِيقَاتِ إنْ وَصَلَهُ، وَإِلَّا فَدُونَهُ », c'est obligatoire, au lieu d'entrée s'il l'a atteint, sinon là où il était (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui est quand même entré ainsi, puis veut faire le pèlerinage, fait mieux de retourner à son lieu d'entrée s'il a le temps ; sinon, il sort du territoire sacré (al-Lakhmī, Sanad et al-Mawwāziyya, par al-Ḥaṭṭāb).",
+      "S'il est reparti dans son pays sans rien faire, il n'a rien à rattraper, comme celui qui n'a pas salué la mosquée (at-Tilimsānī, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Des commentateurs ont compris « agit mal » comme « fait une chose déconseillée ». Al-Dardīr le refuse : c'est un péché. Al-Kharashī et al-Ḥaṭṭāb disent de même."
+    ],
+    exemple: "Colombe a trois cartons de tissu à livrer à La Mecque. « J'entre, je dépose, je ressors. Une heure. » Au lieu d'entrée, son associé coupe le moteur. « On descend. » « Mais on vient pour des rideaux ! » « Toi, tu viens pour des rideaux. Elle, elle est la même pour tout le monde. » Colombe regarde sa montre, les cartons, la petite mosquée au bord de la route. Une ʿoumra, trois heures peut-être. Elle détache sa ceinture. Les rideaux attendront.",
+    erreurs_frequentes: [
+      "Se dire « je viens pour affaires, cela ne me concerne pas ».",
+      "Croire que l'expression « agit mal » désigne une petite chose sans importance."
+    ],
+    termes: [
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
+      { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." },
+      { ar: "إِثْم", translit: "ithm", def: "Péché : ce qui expose à la sanction de Dieu ; ici, retarder la prière sans excuse jusqu'au temps de nécessité." },
+      { ar: "وَاجِب", translit: "wâjib", def: "Obligatoire : ce dont l'abandon est un péché ; parfois, ce dont dépend la validité d'un acte." }
+    ],
+    quiz: [
+      { q: "Un commerçant vient de loin à La Mecque pour vendre, une fois par an. Que doit-il faire au lieu d'entrée ?", choix: ["Rien, il travaille", "Donner une aumône", "Attendre la nuit", "Entrer en état de pèlerinage"], bonne: 3, explication: "« أَرَادَهَا لِنُسُكٍ أَوْ تِجَارَةٍ، أَوْ لِأَنَّهَا بَلَدُهُ » (al-Dardīr)." },
+      { q: "Quand Khalīl écrit « il agit mal », que veut-il dire ?", choix: ["C'est un péché", "C'est un peu dommage", "C'est permis", "C'est mal élevé"], bonne: 0, explication: "« فَقَدْ أَسَاءَ أَيْ: أَثِمَ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : l'an dernier, Colombe est entrée à La Mecque sans être en état de pèlerinage, puis est rentrée chez elle. Doit-elle rattraper une ʿoumra ?", choix: ["Oui, une", "Oui, deux", "Non, mais c'était un péché", "Oui, avant la fin de l'année"], bonne: 2, explication: "« فَقَدْ عَصَى، وَلَا قَضَاءَ عَلَيْهِ » (at-Tilimsānī, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "42–43" },
+    alertes: [
+      "Al-Kharashī (91/659) écrit « وَالْأَوْجَبُ » (« le plus obligatoire ») ; lire « وَإِلَّا وَجَبَ », « sinon, il est obligatoire » (n° 2127). Le sens change.",
+      "D'autres écoles, et Aboū Mouṣʿab dans l'école même, permettent d'entrer à La Mecque pour le travail sans état de pèlerinage. Cette fiche donne l'avis retenu dans l'école malikite.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 25 (Shamela 21604, page 575) ; témoins : al-Kharashī et al-ʿAdawī (91/659) ; al-Mawwāq (21611/1138–1139) ; ʿUlaysh (21614/754) ; at-Tawḍīḥ (14442/1029)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-04-25b",
+    kitab: "haj", bab: "01", fasl: "04", ordre: 25,
+    titre: "Faut-il sacrifier une bête quand on ne l'a pas fait ?",
+    titre_ar: "وَلَا دَمَ إنْ لَمْ يَقْصِدْ نُسُكًا",
+    objectif: "Savoir si l'on doit une bête quand on est entré à La Mecque sans être en état de pèlerinage.",
+    matn: "وَلَا دَمَ إنْ لَمْ يَقْصِدْ نُسُكًا",
+    regle_pratique: "Tu as passé le lieu d'entrée pour aller à La Mecque, sans être en état de pèlerinage, alors que tu y étais tenu ? Selon l'avis retenu, tu dois sacrifier une bête, même si tu ne venais ni pour un pèlerinage ni pour une ʿoumra.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La bête reste due. Khalīl, lui, ne la demandait pas à celui qui ne venait pas pour un rite."
+    },
+    explication: "Voici une règle où Khalīl n'est pas suivi. Lui distingue. Tu venais pour un pèlerinage ou une ʿoumra ? Une bête. Tu venais vendre des tissus ? Tu as péché, mais pas de bête. C'est aussi ce que dit al-Moudawwana, et al-Ḥaṭṭāb le répète. Plus tard, Ibn ʿArafa rapporte autre chose : vouloir aller à La Mecque, c'est déjà comme vouloir un rite. Et les savants d'après se sont appuyés sur lui. Si tu tombes sur un livre qui dit le contraire de cette fiche, tu sauras donc pourquoi : les deux avis viennent de l'école.",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Dardīr)", avis: "Vouloir aller à La Mecque compte comme vouloir un rite : on doit une bête.", statut: "non_precise" },
+      { auteur: "Al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Pas de bête pour celui qui ne voulait pas de rite en passant, même s'il change d'avis plus loin.", statut: "non_precise" },
+      { auteur: "Ibn al-Qaṣṣār (par al-Ḥaṭṭāb)", avis: "Il doit une bête.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (par at-Tawḍīḥ)", avis: "Il doit une bête s'il n'a jamais fait le pèlerinage, en est capable, et entre ensuite en état de pèlerinage.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé, contre la lettre de Khalīl : « أَنَّ قَصْدَ مَكَّةَ كَقَصْدِ النُّسُكِ فِي لُزُومِ الدَّمِ وَاعْتَمَدُوهُ », vouloir aller à La Mecque oblige à la bête comme vouloir un rite, et c'est l'avis sur lequel on s'appuie (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb suit Khalīl et al-Moudawwana : pas de bête pour celui qui ne voulait pas de rite en passant.",
+    tanbihat: [
+      "Celui qui n'a pas passé de lieu d'entrée, parce qu'il vient de plus près, ne doit pas de bête (aṭ-Ṭafī, par ʿUlaysh)."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb : pas de bête. Al-Dardīr, d'après Ibn ʿArafa, et ʿUlaysh : une bête. Al-ʿAdawī juge aussi cet avis fort. Al-Dasūqī rappelle que « pas de bête » est l'avis d'al-Moudawwana, et que d'autres donnent comme le plus répandu un avis intermédiaire."
+    ],
+    exemple: "« C'était pour les rideaux », répète Colombe. Elle a tout raconté, l'année d'avant, la porte passée sans s'arrêter. L'homme en face d'elle a deux livres ouverts. « Celui-ci dit que vous ne devez rien. » Elle se redresse. « Et celui-là dit que si, et c'est lui que l'on suit. » Elle s'affaisse. « Pourquoi me montrer les deux, alors ? » « Pour que vous ne pensiez pas que je l'ai inventé. » Colombe sort son carnet. « Une bête. Bon. Je note. »",
+    erreurs_frequentes: [
+      "Croire que le péché et la bête vont toujours ensemble dans tous les avis.",
+      "Croire que Khalīl donne toujours l'avis suivi dans l'école."
+    ],
+    termes: [
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." },
+      { ar: "نُسُك", translit: "nousouk", def: "Les rites du pèlerinage." },
+      { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." }
+    ],
+    quiz: [
+      { q: "Selon l'avis retenu, que doit celui qui est entré à La Mecque pour affaires, sans être en état de pèlerinage ?", choix: ["Rien", "Un an d'attente", "Deux ʿoumra", "Une bête"], bonne: 3, explication: "« كَقَصْدِ النُّسُكِ فِي لُزُومِ الدَّمِ » (al-Dardīr)." },
+      { q: "Et selon Khalīl ?", choix: ["Deux bêtes", "Pas de bête, s'il ne venait pas pour un rite", "Une bête dans tous les cas", "Il ne dit rien"], bonne: 1, explication: "« وَلَا دَمَ إنْ لَمْ يَقْصِدْ نُسُكًا » (Khalīl)." },
+      { q: "Mise en situation : Colombe lit dans un livre qu'elle ne doit rien, et dans un autre qu'elle doit une bête. Comment l'expliquer ?", choix: ["L'un des deux ment", "L'un parle des hommes, l'autre des femmes", "Les deux avis existent dans l'école, et un seul est retenu", "L'un des livres parle du jeûne"], bonne: 2, explication: "« لَكِنْ نَقَلَ ابْنُ عَرَفَةَ أَنَّ قَصْدَ مَكَّةَ كَقَصْدِ النُّسُكِ فِي لُزُومِ الدَّمِ وَاعْتَمَدُوهُ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "42" },
+    alertes: [
+      "Texte de Mawāhib (569/1151) : « وَلَوْ أَرَادَ النُّسُكَ بِغَيْرِ ذَلِكَ » (« autrement que cela ») ; lire « بَعْدَ ذَلِكَ » (« après cela ») : al-Kharashī (91/659), « وَلَوْ قَصَدَ النُّسُكَ بَعْدَ ذَلِكَ » (n° 2194). Le sens change.",
+      "Statut : at-Tawḍīḥ (14442/1029) rapporte cinq avis. Le plus répandu, selon Ibn al-Ḥājib, est un avis intermédiaire ; l'avis retenu ici est celui d'al-Dardīr et de ʿUlaysh.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 25 (Shamela 21604, page 575) ; témoins : al-Kharashī et al-ʿAdawī (91/659) ; al-Mawwāq (21611/1138) ; ʿUlaysh (21614/754) ; at-Tawḍīḥ (14442/1029)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-366 */
+  /* FIN-UNITE-367 */
 ]);
