@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 3 — v1.2
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 3 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tomes 2 et 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p2.js — haj-01-03 (faire faire le pèlerinage par un autre), à partir de la fiche 21.
@@ -10,7 +10,11 @@
           ʿUlaysh (21614/735–738), at-Tawḍīḥ (14442/994–996, 1005–1006).
    v1.2 : unité 361 — haj-01-03-32 à -36 (Mawāhib, t. 3, p. 4–6 ; al-Dardīr / al-Dasūqī, t. 2, p. 19–20)
           (2026-12-31) ; n° 2100 à 2109 ; témoins : al-Kharashī et al-ʿAdawī (91/651–652), al-Mawwāq (21611/1117–1120),
-          ʿUlaysh (21614/738–741), at-Tawḍīḥ (14442/1005–1008). */
+          ʿUlaysh (21614/738–741), at-Tawḍīḥ (14442/1005–1008).
+   v1.3 : unité 362 — haj-01-03-37 à -39, et la synthèse haj-01-03-syn (Mawāhib, t. 3, p. 6–7 ; al-Dardīr / al-Dasūqī,
+          t. 2, p. 20–21) (2026-12-31) ; n° 2110 à 2114 ; témoins : al-Kharashī et al-ʿAdawī (91/652–653), al-Mawwāq
+          (21611/1120–1122), ʿUlaysh (21614/742–743), at-Tawḍīḥ (14442/994, 1008). Fin de la partie haj-01-03.
+          haj-01-03-35b : alerte n° 2109 complétée (ʿUlaysh, 21614/742). */
 App.data.ajouterFiches([
   /* Unité 359 — haj-01-03-21 à -26 : l'envoyé qui ne respecte pas le contrat */
   {
@@ -1046,7 +1050,7 @@ App.data.ajouterFiches([
     alertes: [
       "Cette phrase de Khalīl n'est pas relevée dans le « ص » de Mawāhib. La fiche suit al-Dardīr et les témoins.",
       "Al-Mawwāq (21611/1118 et 1120), citant les Manāsik de Khalīl, prête à Ibn al-Mawwāz l'avis inverse : « كَالْأَوَّلِ إنْ كَانَ الْمَيِّتُ حَجَّ ». La fiche suit Ibn Rushd (al-Mawwāq, même page ; at-Tawḍīḥ) (n° 2108). Le sens s'inverse.",
-      "Al-Dasūqī (21604/570) prête à Ashhab l'avis qui rend la somme aux héritiers ; d'après Ibn Rushd (al-Mawwāq, at-Tawḍīḥ), il dit le contraire. Lire sans doute « أَصْبَغ », Aṣbagh, que cite al-ʿAdawī (91/652) (n° 2109). Le sens s'inverse.",
+      "Al-Dasūqī (21604/570) prête à Ashhab l'avis qui rend la somme aux héritiers ; d'après Ibn Rushd (al-Mawwāq, at-Tawḍīḥ), il dit le contraire. Lire sans doute « أَصْبَغ », Aṣbagh, que cite al-ʿAdawī (91/652) ; ʿUlaysh (21614/742) attribue bien à Ashhab l'avis suivi par Khalīl (n° 2109). Le sens s'inverse.",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 20 (Shamela 21604, page 570) ; témoins : al-Kharashī et al-ʿAdawī (91/652) ; al-Mawwāq (21611/1118, 1120) ; ʿUlaysh (21614/741) ; at-Tawḍīḥ (14442/1007)."
     ],
     verification: "verifie"
@@ -1096,6 +1100,183 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 20 (Shamela 21604, page 570) ; témoins : al-Kharashī et al-ʿAdawī (91/652) ; al-Mawwāq (21611/1113, 1120) ; at-Tawḍīḥ (14442/1005)."
     ],
     verification: "verifie"
+  },
+  /* Unité 362 — haj-01-03-37 à -39 et synthèse : les témoins, l'héritier de l'envoyé, ce que reçoit le défunt */
+  {
+    id: "haj-01-03-37",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 37,
+    titre: "Il n'a pas besoin de témoins, sauf si c'est l'usage",
+    titre_ar: "لَا الْإِشْهَادُ إلَّا أَنْ يُعْرَفَ",
+    objectif: "Savoir si l'envoyé doit prouver qu'il est bien parti pour le défunt.",
+    matn: "لَا الْإِشْهَادُ إلَّا أَنْ يُعْرَفَ",
+    regle_pratique: "L'envoyé n'a pas besoin de témoins pour dire : « J'entre en état de pèlerinage pour untel. » On le croit. Mais si le contrat ou l'usage du pays demande des témoins, il doit en prendre.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Les témoins étaient prévus, et il n'en a pas : on ne le croit pas, même s'il jure, et il n'a pas droit au salaire."
+    },
+    explication: "Une intention ne se photographie pas. L'envoyé seul sait pour qui il est parti. L'école choisit la confiance : on l'a choisi pour son sérieux, on ne va pas le traiter en suspect. S'il a déjà reçu son salaire, on ne lui demande rien, sauf si l'on découvre qu'il a trompé tout le monde. S'il attend encore d'être payé, on regarde qui il est. Un homme honnête ? On le croit. Un homme dont on se méfie ? Qu'il prenne des témoins. Et si tout le monde, dans ce pays, prend des témoins, ou si le contrat le dit ? Alors c'est une règle du jeu, et il la suit, même s'il est le plus honnête des hommes.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "On suit la condition ou l'usage. Sans l'un ni l'autre : s'il a reçu son salaire, on lui fait confiance ; s'il ne l'a pas reçu et qu'on le soupçonne, il lui faut une preuve.", statut: "non_precise" },
+      { auteur: "Abū ʿImrān (par al-Mawwāq)", avis: "Les envoyés n'ont pas à prendre de témoins.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd ar-Raḥmān (par al-Mawwāq)", avis: "Il doit en prendre, car c'est devenu l'usage des gens, et l'usage vaut une condition. Ibn Yūnus l'approuve.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : s'il a été payé, « وَقُبِلَ قَوْلُهُ بِلَا يَمِينٍ », on accepte sa parole, sans serment ; s'il n'a pas été payé et qu'on le soupçonne, « لَزِمَهُ », il lui faut des témoins, même si ce n'est pas l'usage (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "L'intention suffit pour partir au nom d'un autre. Il n'est pas obligé de dire à voix haute : « Me voici, pour untel » (al-Moudawwana, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Il n'est pas payé et on ne le soupçonne pas : doit-il jurer ? ʿUlaysh dit oui, puis note que Sanad semble dire non. Al-Kharashī et al-ʿAdawī : on le croit sans serment."
+    ],
+    exemple: "« Des témoins ? » Barthélemy éclate de rire. « Pour une intention ? Vous voulez une photo de mon cœur ? » La nièce du défunt rougit. « C'est mon oncle notaire qui... » « Dites à votre oncle que je partirai pour votre père. Je l'ai promis. » Il sort un petit carnet et note un prénom sur la première page. « Voilà. C'est pour moi, ça. Pour ne pas l'oublier, au moment des invocations. »",
+    erreurs_frequentes: [
+      "Soupçonner un envoyé honnête, sans aucune raison.",
+      "Oublier de prendre des témoins, alors que le contrat le demandait."
+    ],
+    termes: [
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." },
+      { ar: "نِيَّة", translit: "niyya", def: "Intention : volonté de faire un acte d'adoration ; elle n'est pas exigée pour ôter l'impureté." },
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." }
+    ],
+    quiz: [
+      { q: "L'envoyé a été payé. Rien n'était prévu, et ce n'est pas l'usage. Doit-il prendre des témoins ?", choix: ["Oui, deux au moins", "Oui, sinon tout est nul", "Oui, à chaque étape", "Non"], bonne: 3, explication: "« لَا الْإِشْهَادُ » (Khalīl)." },
+      { q: "Le contrat exigeait des témoins, et l'envoyé n'en a pas pris. Que dit-on ?", choix: ["On le croit s'il jure", "On ne le croit pas", "On le paie le double", "On tire au sort"], bonne: 1, explication: "« فَإِنَّهُ لَا يُصَدَّقُ » (al-ʿAdawī)." },
+      { q: "Mise en situation : Clémentin part pour un défunt. Doit-il dire à voix haute : « Me voici, pour untel » ?", choix: ["Non, son intention suffit", "Oui, sinon cela ne compte pas", "Oui, trois fois par jour", "Oui, devant un juge"], bonne: 0, explication: "« فَالنِّيَّةُ تُجْزِئُهُ » (al-Moudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "6–7" },
+    alertes: [
+      "Texte de Mawāhib (569/1115) : « لَا الْإِشْهَادِ » ; lire « لَا الْإِشْهَادُ » (al-Mawwāq, ʿUlaysh) (n° 1995).",
+      "Texte de Mawāhib (569/1115) : « فَلَا شَيْءَ لَهُ يَثْبُتُ أَنَّهُ وَفَّى » ; un mot manque : « حَتَّى يَثْبُتَ », « rien pour lui, jusqu'à ce qu'il soit prouvé qu'il a tenu parole » (n° 2110). Le sens change.",
+      "Les photos, les messages et les attestations d'agence ne sont pas dans ces textes. Si on les demande dans le contrat, ils deviennent une condition que l'on respecte.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 20–21 (Shamela 21604, pages 570–571) ; témoins : al-Kharashī et al-ʿAdawī (91/652–653) ; al-Mawwāq (21611/1120–1121) ; ʿUlaysh (21614/742) ; at-Tawḍīḥ (14442/1008)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-38",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 38,
+    titre: "S'il n'a pas été choisi en personne et qu'il meurt, son héritier peut le remplacer",
+    titre_ar: "وَقَامَ وَارِثُهُ مَقَامَهُ فِيمَنْ يَأْخُذُهُ فِي حَجَّةٍ",
+    objectif: "Savoir ce que devient le contrat quand l'envoyé meurt et que sa personne n'était pas exigée.",
+    matn: "وَقَامَ وَارِثُهُ مَقَامَهُ فِيمَنْ يَأْخُذُهُ فِي حَجَّةٍ",
+    regle_pratique: "On avait dit : « Qui prend cette somme pour un pèlerinage ? », et celui qui l'a prise meurt ? Son héritier peut terminer l'affaire : il part lui-même, ou il engage quelqu'un. Le pèlerinage recommence alors depuis le début.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "L'héritier refuse : on engage un pèlerin, payé sur les biens laissés par l'envoyé. L'héritier ne paie rien de sa poche."
+    },
+    explication: "La fiche 36 disait : l'envoyé part lui-même, et personne ne le remplace. Voici l'exception. Ici, on n'a choisi personne. On a posé une somme sur la table et l'on a demandé qui la prenait. Un homme s'est levé. Ce qu'il doit, ce n'est pas sa présence, c'est un pèlerinage. C'est comme une dette. Il meurt ? La dette est toujours là, et son fils peut s'en charger. S'il s'en sort pour moins cher, il garde la différence. Si cela coûte plus, c'est pour lui. Mais il ne reprend pas au milieu : un pèlerinage n'est pas un relais. Il part de zéro, depuis le lieu d'entrée convenu.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Sa personne n'était pas exigée, et il meurt avant d'être entré en état de pèlerinage : son héritier prend sa place, pour le salaire comme pour le devoir.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (al-Mawwāziyya, par al-Ḥaṭṭāb)", avis: "Celui qui devait ce pèlerinage est mort : on le prend sur ses biens, quel qu'en soit le prix. Aṣbagh dit de même.", statut: "non_precise" },
+      { auteur: "Sanad (année fixée, par al-Ḥaṭṭāb)", avis: "L'année était fixée, et le jour de ʿArafa est passé : le contrat est annulé, et l'on rend le reste de la somme.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : l'héritier prend sa place « إنْ شَاءَ », s'il le veut ; « كِرَاءٌ مَضْمُونٌ لَا يَنْفَسِخُ بِمَوْتِهِ », c'est un engagement que la mort n'annule pas (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "L'envoyé était déjà en état de pèlerinage quand il est mort : l'héritier ne continue pas ce que le mort avait commencé. Il entre lui-même en état de pèlerinage (Sanad, par al-Ḥaṭṭāb ; ʿUlaysh)."
+    ],
+    divergences: [
+      "Sans année fixée, le client veut annuler parce que cela prend du retard. Sanad : en toute logique, il ne le peut pas, car aucune année ne lui était due."
+    ],
+    exemple: "Dans la poche du manteau, Gildas a trouvé le contrat de son père. « Il devait partir en mai. » Sa mère plie des chemises, lentement. « On va rendre l'argent ? » « On pourrait. » Il relit : « À celui qui la prendra pour un pèlerinage. » Aucun nom. « Ou alors je pars, moi. » Elle s'arrête de plier. « Tu n'as pas les mêmes jambes que lui. » « J'ai les siennes en plus jeunes. » Elle sourit, pour la première fois de la semaine.",
+    erreurs_frequentes: [
+      "Croire que l'héritier doit payer de sa poche ce que l'envoyé devait.",
+      "Reprendre le pèlerinage là où le mort l'avait laissé."
+    ],
+    termes: [
+      { ar: "وَارِث", translit: "wârith", def: "Héritier : celui à qui revient une part des biens du défunt." },
+      { ar: "ذِمَّة", translit: "dhimma", def: "Engagement de la personne : ce qui est dû « dans sa dhimma » est une dette à payer plus tard." },
+      { ar: "إِجَارَةُ الضَّمَانِ", translit: "ijâratou ḍ-ḍamân", def: "Contrat à prix fixé pour envoyer un pèlerin : la somme est à lui, et il doit aller au bout." }
+    ],
+    quiz: [
+      { q: "On avait demandé : « Qui prend cette somme pour un pèlerinage ? » Celui qui l'a prise meurt. Que se passe-t-il ?", choix: ["Tout est perdu", "Le client doit partir lui-même", "Son héritier peut prendre sa place", "Sa veuve rend le double"], bonne: 2, explication: "« وَقَامَ وَارِثُهُ مَقَامَهُ فِيمَنْ يَأْخُذُهُ فِي حَجَّةٍ » (Khalīl)." },
+      { q: "L'envoyé est mort au milieu du pèlerinage. Que fait l'héritier qui le remplace ?", choix: ["Il recommence depuis le début", "Il continue là où il s'était arrêté", "Il fait seulement la moitié", "Il paie une amende"], bonne: 0, explication: "« فَإِنَّهُ يَبْتَدِئُ الْحَجَّ وَلَا يُكَمِّلُ عَلَى فِعْلِ مُوَرِّثِهِ » (al-ʿAdawī)." },
+      { q: "Mise en situation : le père d'Isaure avait pris une somme « pour un pèlerinage », sans être choisi en personne. Il meurt. Elle ne veut pas s'en occuper. Que fait-on ?", choix: ["On l'oblige à partir", "On prend l'argent sur son salaire à elle", "On oublie le défunt", "On engage un pèlerin, payé sur ce que son père a laissé"], bonne: 3, explication: "« فَإِنَّهُ يَسْتَأْجِرُ مِنْ تَرِكَةِ ذَلِكَ الْأَجِيرِ مَنْ يَحُجُّ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "6–7" },
+    alertes: [
+      "Texte de Mawāhib (569/1115) : « إذَا مَاتَ أَوْ كَانَتْ الْإِجَارَةُ مَضْمُونَةً », « s'il meurt, ou si » ; lire « إذَا مَاتَ وَكَانَتْ », « s'il meurt, et que » (ʿUlaysh, même règle) (n° 2111). Le sens change.",
+      "Texte de Mawāhib (569/1116) : « وَلَا يَجْتَرِئُ بِمَا فَعَلَ الْمَيِّتُ », « il n'ose pas » ; lire « وَلَا يَجْتَزِئُ », « il ne se contente pas de ce que le mort a fait » (ʿUlaysh, al-ʿAdawī, même règle) (n° 2112). Le sens change.",
+      "Texte de Mawāhib (569/1116) : « وَرَضِيَ الْمُسْتَأْجَرُ », où le mot désigne l'envoyé ; lire « الْمُسْتَأْجِرُ », « et que le client est d'accord » : l'envoyé est mort (n° 2113). Le sens s'inverse.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 21 (Shamela 21604, page 571) ; témoins : al-Kharashī et al-ʿAdawī (91/653) ; al-Mawwāq (21611/1121) ; ʿUlaysh (21614/743)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-39",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 39,
+    titre: "L'obligation n'est pas effacée ; mais on reçoit la récompense de la dépense et des prières",
+    titre_ar: "وَلَا يَسْقُطُ فَرْضُ مَنْ حُجَّ عَنْهُ وَلَهُ أَجْرُ النَّفَقَةِ وَالدُّعَاءِ",
+    objectif: "Savoir ce que reçoit la personne pour qui l'on a fait le pèlerinage.",
+    matn: "وَلَا يَسْقُطُ فَرْضُ مَنْ حُجَّ عَنْهُ وَلَهُ أَجْرُ النَّفَقَةِ وَالدُّعَاءِ",
+    regle_pratique: "Le pèlerinage fait par un autre n'efface pas ton obligation. Ce que tu y gagnes : la récompense de l'argent dépensé, et les invocations faites pour toi. Tant que tu peux partir, pars toi-même.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Il en va de même pour un vivant et pour un défunt : l'obligation n'est pas acquittée par un autre."
+    },
+    explication: "Voici la phrase qui éclaire toutes les autres. Pourquoi l'école est-elle si réservée devant ces contrats ? Parce que, pour elle, le pèlerinage est comme la prière : personne ne le fait à ta place. Celui qui part récolte ce qu'il fait. Alors, est-ce inutile pour le défunt ? Pas du tout. Il a donné son argent pour qu'un homme aille prier à La Mecque : cet argent lui sera compté. Et si, là-bas, l'envoyé dit : « Mon Dieu, fais-lui miséricorde », cette invocation est pour lui. Quant à l'obligation elle-même, Dieu connaît l'histoire de chacun : l'empêchement, le regret, l'espoir de partir un jour. Les textes disent la règle. Ils ne disent pas ce que Dieu fait de Sa miséricorde.",
+    aqwal: [
+      { auteur: "Al-Qarāfī (par al-Mawwāq)", avis: "L'école dit : le pèlerinage de l'envoyé n'acquitte pas celui qui l'a envoyé.", statut: "non_precise" },
+      { auteur: "Ibn Farḥūn (par al-Ḥaṭṭāb)", avis: "La récompense du pèlerinage est pour celui qui le fait. L'autre reçoit la bénédiction des invocations, et la récompense d'avoir aidé avec son argent.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "En vérité, le pèlerinage profite à celui qui le fait, car c'est son effort. Il cite le verset : l'homme n'a que ce à quoi il s'est efforcé (sourate 53, verset 39).", statut: "non_precise" },
+      { auteur: "Ash-Shabrakhītī (par al-ʿAdawī)", avis: "Le défunt en a, semble-t-il, la récompense, comme pour un pèlerinage en plus.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : l'obligation n'est pas effacée, et ce n'est pas compté non plus comme un pèlerinage en plus, « لِأَنَّهُ لَا يَقْبَلُ النِّيَابَةَ », car il ne se fait pas à la place d'un autre. Il a la récompense de la dépense, celle des invocations, et celle d'avoir été « مُتَسَبِّبٌ فِي الْخَيْرِ », à l'origine d'un bien (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour qui compte ce pèlerinage ? Pour l'envoyé, comme un pèlerinage en plus (al-Dardīr ; al-Ḥaṭṭāb cite Sanad et Ibn Farḥūn en ce sens).",
+      "Un hadith bien connu parle d'un homme dont le père, très âgé, ne pouvait pas partir. Le Prophète lui permet de faire le pèlerinage pour lui, et le compare à une dette que l'on paie. Réponse rapportée par al-Mawwāq : ce père n'avait pas l'obligation ; les invocations et la dépense lui profitent."
+    ],
+    divergences: [
+      "Al-ʿAdawī signale que « compté pour l'envoyé comme un pèlerinage en plus » ne serait pas l'avis le plus répandu.",
+      "« La récompense des invocations » : al-Dasūqī et al-ʿAdawī précisent que la récompense de l'invocation va à celui qui la dit ; le défunt reçoit ce que l'on demande pour lui, à condition que l'on prie pour lui."
+    ],
+    exemple: "Il est revenu avec un petit sac et la voix cassée. « Je l'ai nommé partout, dit-il à la veuve. Autour de la Kaʿba, à ʿArafa, sous la pluie, une fois, au milieu de la nuit. » « Sous la pluie ? » « Trois gouttes. Tout le monde pleurait, on ne savait plus. » Elle serre le sac contre elle. « Et pour lui, alors ? C'est fait ? » Il cherche ses mots. « Ce que j'ai demandé pour lui, c'est entre de bonnes mains. »",
+    erreurs_frequentes: [
+      "Payer quelqu'un et se croire quitte de son propre pèlerinage.",
+      "Dire à une famille que tout cela n'a servi à rien : la dépense et les invocations comptent."
+    ],
+    termes: [
+      { ar: "دُعَاء", translit: "douʿâ'", def: "Invocation : demande adressée à Allah." },
+      { ar: "حَجَّةُ الْإِسْلَامِ", translit: "hajjatou l-islâm", def: "Le pèlerinage obligatoire, celui que l'on doit une fois dans sa vie." },
+      { ar: "تَطَوُّع", translit: "tatawwouʿ", def: "Acte d'adoration volontaire, que l'on fait en plus de ce qui est obligatoire." },
+      { ar: "اسْتِنَابَة", translit: "istinâba", def: "Fait de charger un autre d'accomplir à sa place une partie d'un acte." }
+    ],
+    quiz: [
+      { q: "Quelqu'un a fait le pèlerinage à ta place. Ton obligation est-elle effacée ?", choix: ["Oui, complètement", "Non", "Oui, si tu as payé", "Oui, pour dix ans"], bonne: 1, explication: "« وَلَا يَسْقُطُ فَرْضُ مَنْ حُجَّ عَنْهُ » (Khalīl)." },
+      { q: "Que reçoit la personne pour qui l'on est parti ?", choix: ["Rien du tout", "Deux pèlerinages", "Le salaire de l'envoyé", "La récompense de la dépense et des invocations"], bonne: 3, explication: "« وَلَهُ أَجْرُ النَّفَقَةِ وَالدُّعَاءِ » (Khalīl)." },
+      { q: "Mise en situation : Régine part pour une amie décédée. Que peut-elle faire là-bas qui profite vraiment à son amie ?", choix: ["Acheter des cadeaux", "Rester dormir à l'hôtel", "Prier Dieu pour elle, en la nommant", "Raconter son voyage en direct"], bonne: 2, explication: "« اللَّهُمَّ ارْحَمْ فُلَانًا، أَوْ اغْفِرْ لَهُ » (al-Dasūqī) : c'est cette invocation-là qui est pour elle." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "7" },
+    alertes: [
+      "Texte de Mawāhib et des témoins : « مَنْ حَجَّ عَنْهُ » ; lire « مَنْ حُجَّ عَنْهُ », « celui pour qui l'on a fait le pèlerinage » (al-Dardīr) (n° 1996).",
+      "Al-Mawwāq (21611/1121) attribue à Khalīl la phrase « le pèlerinage est compté en plus pour l'envoyé », « proche de l'avis de Mālik » ; Mawāhib (569/1116) la donne, d'après Sanad, comme l'avis d'Abū Ḥanīfa (n° 2114). Un nom a sans doute été pris pour un autre.",
+      "D'autres écoles ont un avis différent sur l'obligation d'un défunt ou d'un malade. Cette fiche expose seulement l'école malikite.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 21 (Shamela 21604, page 571) ; témoins : al-Kharashī et al-ʿAdawī (91/653) ; al-Mawwāq (21611/1121–1122) ; ʿUlaysh (21614/743) ; at-Tawḍīḥ (14442/994)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-syn",
+    type: "synthese",
+    kitab: "haj", bab: "01", fasl: "03",
+    titre: "Faire accomplir le pèlerinage par quelqu'un d'autre",
+    quiz: [
+      { q: "Ton obligation : quelqu'un peut-il s'en acquitter à ta place ?", choix: ["Non, même s'il est payé", "Oui, si c'est ton fils", "Oui, si tu es très occupé", "Oui, une fois dans ta vie"], bonne: 0, explication: "« وَلَا يَسْقُطُ فَرْضُ مَنْ حُجَّ عَنْهُ » (Khalīl). Fiches 27 et 39." },
+      { q: "Pour envoyer un pèlerin, quel contrat l'école préfère-t-elle ?", choix: ["Aucun contrat, juste une promesse", "Un remboursement sans limite", "Un paiement en cadeaux", "Un prix fixé dès le départ"], bonne: 3, explication: "« لِكَوْنِهَا أَحْوَطَ » (al-Dardīr) : il est plus sûr. Fiche 01." },
+      { q: "Mise en situation : Hubert a reçu l'argent d'une famille pour partir. Il veut d'abord payer ses dettes avec, puis voyager à pied. Que lui dit-on ?", choix: ["Bonne idée", "C'est permis s'il marche vite", "Non : il serait en faute", "C'est recommandé"], bonne: 2, explication: "« وَجَنَى إنْ وَفَّى دَيْنَهُ وَمَشَى » (Khalīl). Fiche 12b." },
+      { q: "L'envoyé est payé par ses frais, et la bourse est épuisée. Que fait-il ?", choix: ["Il rentre", "Il continue, et on le rembourse", "Il vend sa place", "Il attend un an"], bonne: 1, explication: "« وَاسْتَمَرَّ إنْ فَرَغَ » (Khalīl). Fiche 15." },
+      { q: "On lui vole la bourse avant qu'il entre en état de pèlerinage, et il peut rentrer. Que fait-il ?", choix: ["Il rentre, et on lui paie le retour", "Il rembourse tout", "Il continue aux frais de la famille", "Il emprunte au nom du défunt"], bonne: 0, explication: "« وَإِنْ ضَاعَتْ قَبْلَهُ رَجَعَ » (Khalīl). Fiche 17." },
+      { q: "Le défunt avait exigé le pèlerinage seul. L'envoyé y a joint une ʿoumra. Qu'en dit-on ?", choix: ["C'est mieux", "C'est accepté", "Ce n'est pas accepté", "Cela dépend de la météo"], bonne: 2, explication: "« إنْ لَمْ يَشْتَرِطْهُ الْمَيِّتُ » (Khalīl) : accepté seulement si le défunt ne l'avait pas exigé. Fiche 21." },
+      { q: "Tu n'as pas fait ton pèlerinage, et tu peux partir. On te propose de partir pour un autre. Que fais-tu ?", choix: ["J'accepte aussitôt", "J'accepte si c'est bien payé", "Je fais les deux à la fois", "Je fais d'abord le mien"], bonne: 3, explication: "« وَالرَّاجِحُ الْحُرْمَةُ بِنَاءً عَلَى الْفَوْرِ » (al-Dardīr). Fiche 27c." },
+      { q: "Un testament demande un pèlerinage. Quelle est la limite de la dépense ?", choix: ["Le tiers des biens", "La moitié des biens", "Tous les biens", "Il n'y a pas de limite"], bonne: 0, explication: "« وَنَفَذَتْ الْوَصِيَّةُ بِهِ مِنْ الثُّلُثِ » (Khalīl). Fiche 29." },
+      { q: "Mise en situation : Edmée exécute un testament. La somme fixée ne suffit pas pour partir du pays du défunt, qui n'a rien interdit. Que fait-elle ?", choix: ["Elle garde l'argent", "Elle annule tout", "Elle engage quelqu'un qui part de plus près", "Elle ajoute l'argent des voisins"], bonne: 2, explication: "« حُجَّ مِنْ الْمُمْكِنِ » (Khalīl). Fiche 35b." },
+      { q: "Que reçoit le défunt pour qui l'on est parti ?", choix: ["Le titre de pèlerin", "La récompense de la dépense et des invocations", "Rien du tout", "La moitié du salaire"], bonne: 1, explication: "« وَلَهُ أَجْرُ النَّفَقَةِ وَالدُّعَاءِ » (Khalīl). Fiche 39." }
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-361 */
+  /* FIN-UNITE-362 */
 ]);
