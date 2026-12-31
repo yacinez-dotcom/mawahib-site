@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 5 — v1.3 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
+/* Données — Plan du cours, suite 5 — v1.4 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
    Complète le plan par App.data.completerPlan. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p4.js (v1.1, le livre du jeûne) est figé.
    v1.0 : le livre du pèlerinage (préfixe haj). Bāb haj-01 (« بَابٌ فُرِضَ الْحَجُّ … »), trois premières parties, 81 segments :
@@ -9,7 +9,11 @@
           de « وَرُكْنُهُمَا الْإِحْرَامُ » (t. 3, p. 7).
    v1.1 : unité 356 — titre de haj-01-03-04 corrigé (il parlait d'un lieu « de départ » ; il s'agit du lieu où l'on entre en état de pèlerinage).
    v1.2 : titre de haj-01-03-24 précisé (unité 359) : l'année fixée est une condition dans les deux cas (al-Dardīr).
-   v1.3 : titre de haj-01-03-27b précisé (unité 360) : l'avis retenu (al-Dasūqī) va contre la lettre de Khalīl. */
+   v1.3 : titre de haj-01-03-27b précisé (unité 360) : l'avis retenu (al-Dasūqī) va contre la lettre de Khalīl.
+   v1.4 : unité 363 — parties haj-01-04 à -06, 98 segments : 89 lemmes du « ص » (t. 3, p. 7–89, Shamela 569/1116–1198),
+          8 de plus par partage et 1 sans « ص », d'après al-Dardīr (t. 2, p. 21–36, Shamela 21604/571–586), contrôlés sur
+          al-Kharashī (91), al-Mawwāq (21611), ʿUlaysh (21614) et le Mukhtaṣar seul (11355/96–98) (n° 2115 à 2154). La suite
+          est à détailler à partir de « وَلِلْحَجِّ حُضُورُ جُزْءِ عَرَفَةَ » (t. 3, p. 91). */
 App.data.completerPlan({
   kutub: [
     {
@@ -125,6 +129,128 @@ App.data.completerPlan({
                 { id: "haj-01-03-37", titre: "Il n'a pas besoin de témoins, sauf si c'est l'usage", titre_ar: "لَا الْإِشْهَادُ إلَّا أَنْ يُعْرَفَ" }, /* t. 3, p. 6 (n° 1995) */
                 { id: "haj-01-03-38", titre: "S'il n'a pas été choisi en personne et qu'il meurt, son héritier peut le remplacer", titre_ar: "وَقَامَ وَارِثُهُ مَقَامَهُ فِيمَنْ يَأْخُذُهُ فِي حَجَّةٍ" }, /* t. 3, p. 6 */
                 { id: "haj-01-03-39", titre: "L'obligation n'est pas effacée ; mais on reçoit la récompense de la dépense et des prières", titre_ar: "وَلَا يَسْقُطُ فَرْضُ مَنْ حُجَّ عَنْهُ وَلَهُ أَجْرُ النَّفَقَةِ وَالدُّعَاءِ" } /* t. 3, p. 7 (n° 1996) */
+              ]
+            },
+            /* haj-01-04 — t. 3, p. 7–44 (569/1116–1153) — 28 lemmes du « ص », 5 de plus par partage, 0 sans « ص » */
+            {
+              id: "haj-01-04",
+              titre: "Entrer en état de pèlerinage : quand, et où ?",
+              titre_ar: "الْإِحْرَامُ وَمَوَاقِيتُهُ",
+              masail: [
+                { id: "haj-01-04-01", titre: "Entrer en état de pèlerinage : le premier pilier du pèlerinage et de la ʿoumra", titre_ar: "وَرُكْنُهُمَا الْإِحْرَامُ" }, /* t. 3, p. 7 (n° 2115) */
+                { id: "haj-01-04-02", titre: "Pour le pèlerinage, le moment commence avec le mois de chawwâl", titre_ar: "وَوَقْتُهُ لِلْحَجِّ شَوَّالٌ لِآخِرِ الْحِجَّةِ" }, /* t. 3, p. 15 (n° 2116) */
+                { id: "haj-01-04-03", titre: "Commencer avant ce moment, ou avant le lieu prévu, est déconseillé", titre_ar: "وَكُرِهَ قَبْلَهُ كَمَكَانِهِ" }, /* t. 3, p. 18 */
+                { id: "haj-01-04-04", titre: "Et à Râbigh, un peu avant al-Jouḥfa ? Les savants hésitent", titre_ar: "وَفِي رَابِغٍ تَرَدُّدٌ" }, /* t. 3, p. 18 (n° 2117) */
+                { id: "haj-01-04-05", titre: "Mais celui qui commence trop tôt est bien entré en état de pèlerinage", titre_ar: "وَصَحَّ" }, /* t. 3, p. 18 */
+                { id: "haj-01-04-06", titre: "La ʿoumra peut se faire toute l'année", titre_ar: "وَلِلْعُمْرَةِ أَبَدًا" }, /* t. 3, p. 22 */
+                { id: "haj-01-04-06b", titre: "Sauf pour celui qui fait son pèlerinage : il attend d'avoir tout fini", titre_ar: "إلَّا لِمُحْرِمٍ بِحَجٍّ فَلِتَحَلُّلِهِ وَكُرِهَ بَعْدَهُمَا وَقَبْلَ غُرُوبِ الرَّابِعِ" }, /* t. 3, p. 22 (n° 2118) */
+                { id: "haj-01-04-07", titre: "Celui qui se trouve à La Mecque commence son pèlerinage à La Mecque", titre_ar: "وَمَكَانُهُ لَهُ لِلْمُقِيمِ بِمَكَّةَ" }, /* t. 3, p. 26 (n° 2119) */
+                { id: "haj-01-04-08", titre: "Et de préférence dans la mosquée", titre_ar: "وَنُدِبَ بِالْمَسْجِدِ" }, /* t. 3, p. 26 (n° 2120) */
+                { id: "haj-01-04-09", titre: "Le visiteur qui a le temps fait mieux de retourner à son lieu d'entrée", titre_ar: "كَخُرُوجِ ذِي النَّفَسِ لِمِيقَاتِهِ" }, /* t. 3, p. 27 (n° 2121) */
+                { id: "haj-01-04-10", titre: "Pour une ʿoumra, ou pour réunir les deux, on sort d'abord du territoire sacré", titre_ar: "وَلَهَا وَلِلْقِرَانِ الْحِلُّ" }, /* t. 3, p. 28 */
+                { id: "haj-01-04-10b", titre: "Les meilleurs endroits pour cela : al-Jiʿrâna, puis at-Tanʿîm", titre_ar: "وَالْجِعْرَانَةُ أَوْلَى ثُمَّ التَّنْعِيمُ" }, /* t. 3, p. 28 */
+                { id: "haj-01-04-11", titre: "S'il n'est pas sorti, il sort, puis il refait ses tours et ses trajets", titre_ar: "وَإِنْ لَمْ يَخْرُجْ أَعَادَ طَوَافَهُ وَسَعْيَهُ بَعْدَهُ" }, /* t. 3, p. 29 */
+                { id: "haj-01-04-12", titre: "Et s'il s'était déjà rasé, il doit une compensation", titre_ar: "وَأَهْدَى إنْ حَلَقَ" }, /* t. 3, p. 30 */
+                { id: "haj-01-04-13", titre: "Pour ceux qui viennent de plus loin : cinq lieux d'entrée", titre_ar: "وَإِلَّا فَلَهُمَا ذُو الْحُلَيْفَةِ وَالْجُحْفَةُ وَيَلَمْلَمُ وَقَرْنٌ وَذَاتُ عِرْقٍ" }, /* t. 3, p. 30 */
+                { id: "haj-01-04-14", titre: "Celui qui habite plus près de La Mecque part de chez lui", titre_ar: "وَمَسْكَنٌ دُونَهَا" }, /* t. 3, p. 34 */
+                { id: "haj-01-04-15", titre: "On entre aussi à la hauteur d'un de ces lieux, ou en y passant", titre_ar: "وَحَيْثُ حَاذَى وَاحِدًا أَوْ مَرَّ" }, /* t. 3, p. 34 */
+                { id: "haj-01-04-16", titre: "Même en voyageant par la mer ?", titre_ar: "وَلَوْ بِبَحْرٍ" }, /* t. 3, p. 35 */
+                { id: "haj-01-04-17", titre: "L'Égyptien qui passe par Dhou l-Ḥoulayfa peut attendre al-Jouḥfa, mais ce n'est pas le mieux", titre_ar: "إلَّا كَمِصْرِيٍّ يَمُرُّ بِالْحُلَيْفَةِ فَهُوَ أَوْلَى" }, /* t. 3, p. 36 (n° 2122) */
+                { id: "haj-01-04-18", titre: "De même pour une femme qui a ses règles, même si elle espère qu'elles finiront avant", titre_ar: "وَإِنْ لِحَيْضٍ رُجِيَ رَفْعُهُ" }, /* t. 3, p. 37 */
+                { id: "haj-01-04-19", titre: "Mieux vaut entrer en état de pèlerinage dès le début du lieu", titre_ar: "كَإِحْرَامِهِ أَوَّلَهُ" }, /* t. 3, p. 39 */
+                { id: "haj-01-04-20", titre: "Et se préparer avant : ongles, moustache, poils", titre_ar: "وَإِزَالَةِ شَعَثِهِ" }, /* t. 3, p. 40 (n° 2123) */
+                { id: "haj-01-04-21", titre: "Et garder l'intention dans son cœur, sans la dire", titre_ar: "وَتَرْكِ اللَّفْظِ بِهِ" }, /* t. 3, p. 40 (n° 2123) */
+                { id: "haj-01-04-22", titre: "Celui qui passe sans vouloir aller à La Mecque, ou à qui le pèlerinage n'est pas demandé, n'a rien à faire", titre_ar: "وَالْمَارُّ بِهِ إنْ لَمْ يُرِدْ مَكَّةَ أَوْ كَعَبْدٍ فَلَا إحْرَامَ عَلَيْهِ وَلَا دَمَ وَإِنْ أَحْرَمَ" }, /* t. 3, p. 40 (n° 2124) */
+                { id: "haj-01-04-23", titre: "Et s'il n'a jamais fait le pèlerinage, alors qu'il en est capable ? Deux lectures", titre_ar: "إلَّا الصَّرُورَةَ الْمُسْتَطِيعَ فَتَأْوِيلَانِ" }, /* t. 3, p. 41 (n° 2125) */
+                { id: "haj-01-04-24", titre: "Celui qui va et vient souvent à La Mecque, ou qui y revient de tout près, n'a rien à faire non plus", titre_ar: "وَمُرِيدُهَا إنْ تَرَدَّدَ أَوْ عَادَ لَهَا لِأَمْرٍ فَكَذَلِكَ" }, /* t. 3, p. 41 (n° 2126) */
+                { id: "haj-01-04-25", titre: "Tous les autres doivent être en état de pèlerinage pour aller à La Mecque", titre_ar: "وَإِلَّا وَجَبَ الْإِحْرَامُ وَأَسَاءَ تَارِكُهُ" }, /* t. 3, p. 42 (n° 2127) */
+                { id: "haj-01-04-25b", titre: "Faut-il sacrifier une bête quand on ne l'a pas fait ?", titre_ar: "وَلَا دَمَ إنْ لَمْ يَقْصِدْ نُسُكًا" }, /* t. 3, p. 42 */
+                { id: "haj-01-04-26", titre: "Celui qui voulait un pèlerinage ou une ʿoumra retourne au lieu d'entrée", titre_ar: "وَإِلَّا رَجَعَ وَإِنْ شَارَفَهَا" }, /* t. 3, p. 42 */
+                { id: "haj-01-04-27", titre: "S'il y retourne à temps, il ne doit rien, même s'il savait", titre_ar: "وَلَا دَمَ وَإِنْ عَلِمَ" }, /* t. 3, p. 43 (n° 2128) */
+                { id: "haj-01-04-28", titre: "S'il risque de tout manquer, il continue et sacrifie une bête", titre_ar: "مَا لَمْ يَخَفْ فَوْتًا فَالدَّمُ" }, /* t. 3, p. 44 */
+                { id: "haj-01-04-29", titre: "Retourner après être entré en état de pèlerinage ne répare rien", titre_ar: "كَرَاجِعٍ بَعْدَ إحْرَامِهِ" }, /* t. 3, p. 44 */
+                { id: "haj-01-04-30", titre: "Même s'il a rendu son pèlerinage invalide ; mais pas s'il l'a manqué", titre_ar: "وَلَوْ أَفْسَدَ لَا فَاتَ" } /* t. 3, p. 44 */
+              ]
+            },
+            /* haj-01-05 — t. 3, p. 44–60 (569/1153–1169) — 32 lemmes du « ص », 1 de plus par partage, 1 sans « ص » */
+            {
+              id: "haj-01-05",
+              titre: "L'intention, et les trois façons de faire le pèlerinage",
+              titre_ar: "نِيَّةُ الْإِحْرَامِ وَأَوْجُهُهُ",
+              masail: [
+                { id: "haj-01-05-01", titre: "C'est l'intention qui fait entrer en état de pèlerinage", titre_ar: "وَإِنَّمَا يَنْعَقِدُ بِالنِّيَّةِ" }, /* t. 3, p. 44 */
+                { id: "haj-01-05-02", titre: "Même si les mots disent autre chose que l'intention", titre_ar: "وَإِنْ خَالَفَهَا لَفْظُهُ" }, /* t. 3, p. 44 */
+                { id: "haj-01-05-03", titre: "Un mot de travers n'oblige à rien ; l'intention compte même au milieu d'un rapport conjugal, mais ce pèlerinage sera à refaire", titre_ar: "وَلَا دَمَ وَإِنْ بِجِمَاعٍ" }, /* t. 3, p. 44 */
+                { id: "haj-01-05-04", titre: "Faut-il ajouter une parole ou un geste ? Khalīl dit oui ; l'avis le plus fort dit non", titre_ar: "مَعَ قَوْلٍ أَوْ فِعْلٍ تَعَلَّقَا بِهِ" }, /* t. 3, p. 45 */
+                { id: "haj-01-05-05", titre: "On peut préciser ce que l'on commence, ou le laisser ouvert", titre_ar: "بَيَّنَ أَوْ أَبْهَمَ" }, /* t. 3, p. 46 */
+                { id: "haj-01-05-06", titre: "Celui qui n'a rien précisé choisit ensuite : plutôt le pèlerinage seul", titre_ar: "وَصَرَفَهُ لِحَجٍّ وَالْقِيَاسُ لِقِرَانٍ" }, /* t. 3, p. 46 (n° 2129) */
+                { id: "haj-01-05-07", titre: "Il a oublié ce qu'il avait commencé : il fait comme s'il réunissait les deux", titre_ar: "وَإِنْ نَسِيَ فَقِرَانٌ وَنَوَى الْحَجَّ وَبَرِئَ مِنْهُ فَقَطْ" }, /* t. 3, p. 47 */
+                { id: "haj-01-05-08", titre: "Il hésite entre le pèlerinage seul et la ʿoumra : même règle", titre_ar: "كَشَكِّهِ أَفْرَدَ أَوْ تَمَتَّعَ" }, /* t. 3, p. 47 */
+                { id: "haj-01-05-09", titre: "Ajouter une ʿoumra à un pèlerinage déjà commencé ne compte pas ; en commencer deux à la fois, non plus", titre_ar: "وَلَغَا عُمْرَةٌ عَلَيْهِ كَالثَّانِي فِي حَجَّتَيْنِ أَوْ عُمْرَتَيْنِ" }, /* t. 3, p. 48 (n° 2130) */
+                { id: "haj-01-05-10", titre: "On ne sort pas de l'état de pèlerinage en y renonçant", titre_ar: "وَرَفْضُهُ" }, /* t. 3, p. 48 (n° 2131) */
+                { id: "haj-01-05-11", titre: "« Je fais comme Zayd » : cette intention est-elle permise ? Les savants hésitent", titre_ar: "وَفِي كَإِحْرَامِ زَيْدٍ تَرَدُّدٌ" }, /* t. 3, p. 49 */
+                { id: "haj-01-05-12", titre: "La meilleure façon : le pèlerinage seul", titre_ar: "وَنُدِبَ إفْرَادٌ" }, /* t. 3, p. 49 */
+                { id: "haj-01-05-13", titre: "Ensuite : réunir la ʿoumra et le pèlerinage dès le début", titre_ar: "ثُمَّ قِرَانٌ بِأَنْ يُحْرِمَ بِهِمَا وَقَدَّمَهَا" }, /* t. 3, p. 50 (n° 2132) */
+                { id: "haj-01-05-13b", titre: "Ou ajouter le pèlerinage à une ʿoumra commencée, avant la fin de ses tours", titre_ar: "أَوْ يُرْدِفَهُ بِطَوَافِهَا" }, /* t. 3, p. 50 (n° 2133) */
+                { id: "haj-01-05-14", titre: "À condition que la ʿoumra soit encore valable", titre_ar: "إنْ صَحَّتْ" }, /* t. 3, p. 51 */
+                { id: "haj-01-05-15", titre: "Il termine alors ses tours, mais ne fait pas tout de suite les trajets", titre_ar: "وَكَمَّلَهُ وَلَا يَسْعَى" }, /* t. 3, p. 51 */
+                { id: "haj-01-05-16", titre: "Les gestes de la ʿoumra sont compris dans ceux du pèlerinage", titre_ar: "وَتَنْدَرِجُ" }, /* t. 3, p. 51 */
+                { id: "haj-01-05-17", titre: "Ajouter le pèlerinage après les tours, juste avant la prière, est déconseillé", titre_ar: "وَكُرِهَ قَبْلَ الرُّكُوعِ" }, /* t. 3, p. 53 */
+                { id: "haj-01-05-18", titre: "Après cette prière, ce n'est plus possible", titre_ar: "لَا بَعْدَهُ" }, /* t. 3, p. 53 */
+                { id: "haj-01-05-19", titre: "Après les trajets de la ʿoumra, on peut commencer un pèlerinage à part", titre_ar: "وَصَحَّ بَعْدَ سَعْيٍ" }, /* t. 3, p. 54 */
+                { id: "haj-01-05-20", titre: "Mais on ne se rase plus avant la fin, et l'on sacrifie une bête", titre_ar: "وَحَرُمَ الْحَلْقُ وَأَهْدَى لِتَأْخِيرِهِ وَلَوْ فَعَلَهُ" }, /* t. 3, p. 54 */
+                { id: "haj-01-05-21", titre: "Troisième façon : la ʿoumra d'abord, puis le pèlerinage la même année", titre_ar: "ثُمَّ تَمَتُّعٌ بِأَنْ يَحُجَّ بَعْدَهَا وَإِنْ بِقِرَانٍ" }, /* t. 3, p. 55 (n° 2134) */
+                { id: "haj-01-05-21b", titre: "Ces deux façons obligent à sacrifier une bête, sauf pour ceux qui vivent à La Mecque", titre_ar: "وَشَرْطُ دَمِهِمَا عَدَمُ إقَامَةٍ بِمَكَّةَ أَوْ ذِي طُوًى وَقْتَ فِعْلِهِمَا وَإِنْ بِانْقِطَاعٍ بِهَا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 29 (n° 2135) */
+                { id: "haj-01-05-22", titre: "L'habitant de La Mecque parti pour une affaire reste un habitant", titre_ar: "أَوْ خَرَجَ لِحَاجَةٍ" }, /* t. 3, p. 57 */
+                { id: "haj-01-05-23", titre: "Mais pas s'il s'est installé ailleurs", titre_ar: "لَا انْقَطَعَ بِغَيْرِهَا" }, /* t. 3, p. 57 */
+                { id: "haj-01-05-24", titre: "Ni celui qui arrive avec l'intention de s'installer", titre_ar: "أَوْ قَدِمَ بِهَا يَنْوِي الْإِقَامَةَ" }, /* t. 3, p. 57 */
+                { id: "haj-01-05-25", titre: "Il a une famille à La Mecque et une autre ailleurs : sacrifier est recommandé. Deux lectures", titre_ar: "وَنُدِبَ لِذِي أَهْلَيْنِ وَهَلْ إلَّا أَنْ يُقِيمَ بِأَحَدِهِمَا أَكْثَرَ فَيُعْتَبَرُ تَأْوِيلَانِ" }, /* t. 3, p. 57 */
+                { id: "haj-01-05-26", titre: "Autre condition : faire le pèlerinage la même année", titre_ar: "وَحَجَّ مِنْ عَامِهِ" }, /* t. 3, p. 58 */
+                { id: "haj-01-05-27", titre: "Pour la troisième façon : ne pas être rentré chez soi entre les deux", titre_ar: "وَلِلتَّمَتُّعِ عَدَمُ عَوْدِهِ لِبَلَدِهِ" }, /* t. 3, p. 58 (n° 2136) */
+                { id: "haj-01-05-28", titre: "Ni être allé aussi loin que chez soi", titre_ar: "أَوْ مِثْلِهِ وَلَوْ بِالْحِجَازِ" }, /* t. 3, p. 58 (n° 2137) */
+                { id: "haj-01-05-29", titre: "Un déplacement plus court ne change rien", titre_ar: "لَا أَقَلَّ" }, /* t. 3, p. 58 (n° 2138) */
+                { id: "haj-01-05-30", titre: "Et avoir fait au moins une partie de la ʿoumra dans les mois du pèlerinage", titre_ar: "وَفِعْلُ بَعْضِ رُكْنِهَا فِي وَقْتِهِ" }, /* t. 3, p. 59 (n° 2139) */
+                { id: "haj-01-05-31", titre: "Faut-il que les deux soient pour la même personne ? Les savants hésitent", titre_ar: "وَفِي شَرْطِ كَوْنِهِمَا عَنْ وَاحِدٍ تَرَدُّدٌ" }, /* t. 3, p. 59 */
+                { id: "haj-01-05-32", titre: "À quel moment la bête est-elle due, et peut-on la préparer avant ?", titre_ar: "وَدَمُ التَّمَتُّعِ يَجِبُ بِإِحْرَامِ الْحَجِّ وَأَجْزَأَ قَبْلَهُ" } /* t. 3, p. 60 */
+              ]
+            },
+            /* haj-01-06 — t. 3, p. 64–89 (569/1173–1198) — 29 lemmes du « ص », 2 de plus par partage, 0 sans « ص » */
+            {
+              id: "haj-01-06",
+              titre: "Les sept tours de la Kaʿba, et les sept trajets entre Ṣafā et Marwa",
+              titre_ar: "الطَّوَافُ وَالسَّعْيُ",
+              masail: [
+                { id: "haj-01-06-01", titre: "Deuxième pilier : sept tours autour de la Kaʿba", titre_ar: "ثُمَّ الطَّوَافُ لَهُمَا سَبْعًا" }, /* t. 3, p. 64 */
+                { id: "haj-01-06-02", titre: "Il faut être pur, et être couvert", titre_ar: "بِالطُّهْرَيْنِ وَالسَّتْرِ" }, /* t. 3, p. 67 (n° 2140) */
+                { id: "haj-01-06-03", titre: "Si l'on perd ses ablutions, on recommence depuis le début", titre_ar: "وَبَطَلَ بِحَدَثٍ بِنَاءٌ" }, /* t. 3, p. 68 */
+                { id: "haj-01-06-04", titre: "On garde la Kaʿba à sa gauche", titre_ar: "وَجَعْلِ الْبَيْتِ عَنْ يَسَارِهِ" }, /* t. 3, p. 69 (n° 2141) */
+                { id: "haj-01-06-05", titre: "Tout le corps passe en dehors du petit rebord de la Kaʿba", titre_ar: "وَخُرُوجِ كُلِّ الْبَدَنِ عَنْ الشَّاذَرْوَانِ" }, /* t. 3, p. 70 (n° 2141) */
+                { id: "haj-01-06-06", titre: "Et en dehors du Ḥijr, le demi-cercle à côté d'elle", titre_ar: "وَسِتَّةِ أَذْرُعٍ مِنْ الْحِجْرِ" }, /* t. 3, p. 71 (n° 2141) */
+                { id: "haj-01-06-07", titre: "Celui qui a embrassé la Pierre noire se redresse avant d'avancer", titre_ar: "وَنَصَبَ الْمُقَبِّلُ قَامَتَهُ" }, /* t. 3, p. 74 (n° 2142) */
+                { id: "haj-01-06-08", titre: "Les tours se font à l'intérieur de la mosquée", titre_ar: "دَاخِلَ الْمَسْجِدِ" }, /* t. 3, p. 75 */
+                { id: "haj-01-06-09", titre: "Et à la suite, sans longue pause", titre_ar: "وَوِلَاءً" }, /* t. 3, p. 75 (n° 2143) */
+                { id: "haj-01-06-10", titre: "Si l'on s'arrête pour un enterrement ou pour de l'argent oublié, on recommence", titre_ar: "وَابْتَدَأَ إنْ قَطَعَ لِجِنَازَةٍ أَوْ نَفَقَةٍ" }, /* t. 3, p. 76 (n° 2144) */
+                { id: "haj-01-06-11", titre: "De même si l'on a oublié une partie des tours et que l'on s'en aperçoit trop tard", titre_ar: "أَوْ نَسِيَ بَعْضَهُ إنْ فَرَغَ سَعْيُهُ" }, /* t. 3, p. 76 (n° 2145) */
+                { id: "haj-01-06-12", titre: "Mais on s'arrête pour la prière obligatoire, quand elle commence", titre_ar: "وَقَطَعَهُ لِلْفَرِيضَةِ" }, /* t. 3, p. 77 */
+                { id: "haj-01-06-13", titre: "Mieux vaut finir le tour en cours avant de s'arrêter", titre_ar: "وَنُدِبَ كَمَالُ الشَّوْطِ" }, /* t. 3, p. 78 */
+                { id: "haj-01-06-14", titre: "Celui qui saigne du nez se lave, puis reprend où il en était", titre_ar: "وَبَنَى إنْ رَعَفَ" }, /* t. 3, p. 79 */
+                { id: "haj-01-06-15", titre: "Il découvre une impureté sur lui pendant les tours : reprendre, ou recommencer ?", titre_ar: "أَوْ عَلِمَ بِنَجَسٍ" }, /* t. 3, p. 79 */
+                { id: "haj-01-06-16", titre: "Il la découvre après : il refait seulement sa prière, si c'est tout récent", titre_ar: "وَأَعَادَ رَكْعَتَيْهِ بِالْقُرْبِ" }, /* t. 3, p. 79 */
+                { id: "haj-01-06-17", titre: "S'il ne sait plus combien de tours il a faits, il compte le plus petit nombre", titre_ar: "وَعَلَى الْأَقَلِّ إنْ شَكَّ" }, /* t. 3, p. 80 */
+                { id: "haj-01-06-18", titre: "Tourner sous les galeries, quand il y a foule", titre_ar: "وَجَازَ بِسَقَائِفَ لِزَحْمَةٍ وَإِلَّا أَعَادَ وَلَمْ يَرْجِعْ لَهُ وَلَا دَمَ" }, /* t. 3, p. 80 (n° 2146) */
+                { id: "haj-01-06-19", titre: "Les tours de l'arrivée sont obligatoires, et les trajets se font juste après, avant ʿArafa", titre_ar: "وَوَجَبَ كَالسَّعْيِ قَبْلَ عَرَفَةَ" }, /* t. 3, p. 82 */
+                { id: "haj-01-06-20", titre: "À trois conditions", titre_ar: "إنْ أَحْرَمَ مِنْ الْحِلِّ وَلَمْ يُرَاهَقْ وَلَمْ يُرْدِفْ بِحَرَمٍ" }, /* t. 3, p. 82 (n° 2147) */
+                { id: "haj-01-06-21", titre: "Sinon, on fait les trajets plus tard, après le grand tour qui suit ʿArafa", titre_ar: "وَإِلَّا سَعَى بَعْدَ الْإِفَاضَةِ" }, /* t. 3, p. 83 */
+                { id: "haj-01-06-22", titre: "Celui qui les a faits trop tôt et ne les refait pas sacrifie une bête", titre_ar: "وَإِلَّا فَدَمٌ إنْ قَدَّمَ وَلَمْ يُعِدْ" }, /* t. 3, p. 83 (n° 2148) */
+                { id: "haj-01-06-23", titre: "Troisième pilier : sept trajets, en commençant par Ṣafā", titre_ar: "ثُمَّ السَّعْيُ سَبْعًا بَيْنَ الصَّفَا وَالْمَرْوَةِ مِنْهُ الْبَدْءُ مَرَّةً وَالْعَوْدُ أُخْرَى" }, /* t. 3, p. 84 */
+                { id: "haj-01-06-24", titre: "Les trajets ne comptent qu'après des tours", titre_ar: "وَصِحَّتُهُ بِتَقَدُّمِ طَوَافٍ" }, /* t. 3, p. 85 */
+                { id: "haj-01-06-24b", titre: "Et ces tours doivent être faits comme obligatoires", titre_ar: "وَنَوَى فَرْضِيَّتَهُ وَإِلَّا فَدَمٌ" }, /* t. 3, p. 85 (n° 2149) */
+                { id: "haj-01-06-25", titre: "Les tours de la ʿoumra n'étaient pas valables : on revient les faire, toujours en état de pèlerinage", titre_ar: "وَرَجَعَ إنْ لَمْ يَصِحَّ طَوَافُ عُمْرَةٍ حِرْمًا وَافْتَدَى لِحَلْقِهِ" }, /* t. 3, p. 87 (n° 2150) */
+                { id: "haj-01-06-26", titre: "S'il avait entre-temps commencé un pèlerinage, il a réuni les deux", titre_ar: "وَإِنْ أَحْرَمَ بَعْدَ سَعْيِهِ بِحَجٍّ فَقَارِنٌ" }, /* t. 3, p. 87 (n° 2151) */
+                { id: "haj-01-06-27", titre: "On revient aussi pour les tours de l'arrivée, si les trajets en dépendaient", titre_ar: "كَطَوَافِ الْقُدُومِ إنْ سَعَى بَعْدَهُ وَاقْتَصَرَ" }, /* t. 3, p. 88 */
+                { id: "haj-01-06-28", titre: "Et pour le grand tour, sauf si l'on en a fait d'autres depuis", titre_ar: "وَالْإِفَاضَةِ إلَّا أَنْ يَتَطَوَّعَ بَعْدَهُ وَلَا دَمَ" }, /* t. 3, p. 88 (n° 2152) */
+                { id: "haj-01-06-29", titre: "Dans ces deux cas, presque tout est redevenu permis, sauf les rapports conjugaux et la chasse", titre_ar: "حِلًّا إلَّا مِنْ نِسَاءٍ وَصَيْدٍ وَكُرِهَ الطِّيبُ" }, /* t. 3, p. 89 (n° 2153) */
+                { id: "haj-01-06-29b", titre: "Doit-il aussi faire une ʿoumra ?", titre_ar: "وَاعْتَمَرَ وَالْأَكْثَرُ إنْ وَطِئَ" } /* t. 3, p. 89 (n° 2154) */
               ]
             }
           ]
