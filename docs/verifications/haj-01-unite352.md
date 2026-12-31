@@ -16,8 +16,8 @@
 1. **Traçabilité** : 49 fragments arabes relevés par l'outil ; les citations ont été cherchées dans les pages lues. Une citation (06, Ibn Shās) est à cheval sur 21611/1084–1085. Restent des mots isolés et des corrections proposées, présentés comme tels. Les phrases en français ont été relues, sans outil.
 2. **Corrections à la relecture** : 03, une citation d'al-Ḥaṭṭāb commençait par un mot de trop (« وَهُوَ » pour « هُوَ ») ; 05, un bout de phrase sans appui dans le texte a été retiré.
 3. **Statuts** : mashhūr : 02, 04. Rājiḥ : 03 (« الْأَظْهَرِ »). Muʿtamad confirmé pour les sept (05 : règle ancienne).
-4. **Tarjīḥ d'al-Ḥaṭṭāb** : 01 à 05.
-5. **Divergences** : 02 à 06.
+4. **Tarjīḥ d'al-Ḥaṭṭāb** : 01, 02, 03, 04, 05.
+5. **Divergences** : 02, 03, 04, 04b, 05, 06.
 6. **Statuts juridiques** : `wajib` 7.
 7. **Droit ancien signalé** : 05 (vente d'un esclave). **Choix de rédaction signalé** : 05.
 8. **Silences signalés** : 02 (visas, quotas, santé), 03 (frais officiels), 04 (frontières, travail à l'étranger), 04b (fauteuils roulants), 06 (seul logement, voiture nécessaire au travail).
@@ -43,7 +43,7 @@ Citée aussi : 1968 (04). Dernier n° 2017 (n° 1717 annulé), soit 2 016 anomal
 7 fiches `verifie`.
 
 ## Suite
-Prochaine unité : 353 = haj-01-02-07 et suivantes. Sources : Mawāhib t. 2, à partir de la p. 502 (569/1052) ; al-Dardīr / al-Dasūqī t. 2, p. 7 et suivantes (21604/557) ; al-Kharashī à partir de 91/639 ; al-Mawwāq à partir de 21611/1085 ; ʿUlaysh à partir de 21614/717.
+Prochaine unité : 353 = haj-01-02-07 à -11. Sources : Mawāhib t. 2, à partir de la p. 502 (569/1052) ; al-Dardīr / al-Dasūqī t. 2, p. 7 et suivantes (21604/557) ; al-Kharashī à partir de 91/639 ; al-Mawwāq à partir de 21611/1085 ; ʿUlaysh à partir de 21614/717.
 En attente de l'accord de l'utilisateur : étape 2 du site (chargement par kitāb).
 
 ## ÉTAT DU PROJET — 2026-12-31 (fin de l'unité 352)
@@ -53,6 +53,6 @@ Cours : Module 0 ✓ | tah-01 ✓ | sal-01 ✓ | zak-01 ✓ | saw ✓ (221 fiche
 Données : plan-p5.js v1.0 | manifeste.js v1.113 | glossaire-p4.js v1.2 | haj-01-p1.js v1.2
 Quiz : A 2 349 | B 2 346 | C 2 344 | D 2 342 ; dernière réponse : B
 Anomalies : dernier n° 2017 (n° 1717 annulé) ; prochain n° = 2018 ; alertes en attente : 8
-Prochaine unité : 353 = haj-01-02-07 et suivantes
+Prochaine unité : 353 = haj-01-02-07 à -11
 Textes attendus : aucun (lecture sur Shamela)
 ```
