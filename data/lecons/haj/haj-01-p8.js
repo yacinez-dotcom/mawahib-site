@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 8 — v1.3
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 8 — v1.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p7.js — haj-01-08 (entrer en état de pèlerinage avec soin, et dire « Me voici »), puis début de haj-01-09.
@@ -13,7 +13,8 @@
           al-Mawwāq (21611/1196–1199), ʿUlaysh (21614/787–789), at-Tawḍīḥ (14442/1056, 1078–1079). Fin de la partie haj-01-08.
    v1.3 : unité 384 — haj-01-09-06 à -13 (Mawāhib, t. 3, p. 109–110 ; al-Dardīr / al-Dasūqī, t. 2, p. 41)
           (2026-12-31) ; n° 2364 à 2366 ; témoins : al-Kharashī et al-ʿAdawī (91/680–681), al-Mawwāq (21611/1199–1202),
-          ʿUlaysh (21614/789–791), at-Tawḍīḥ (14442/1080–1082, 1085–1086). */
+          ʿUlaysh (21614/789–791), at-Tawḍīḥ (14442/1080–1082, 1085–1086).
+   v1.4 : unité 385 — haj-01-08-09 corrigée : un « لَبَّيْكَ » manquait dans la parole du pèlerin (al-Mawwāq, n° 2369). */
 App.data.ajouterFiches([
   /* Unité 381 — haj-01-08-01 à -07 : bains, tenue, bête, prière avant l'entrée en pèlerinage */
   {
@@ -472,7 +473,7 @@ App.data.ajouterFiches([
       nature: "autre",
       effet_si_omis: "Ne pas la dire, ou la dire très tard, oblige à offrir une bête. Avec un petit retard, on perd seulement la sunna."
     },
-    explication: "« لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ ». Me voici, ô Dieu, me voici ; Tu n'as pas d'associé, me voici ; la louange, le bienfait et la royauté sont à Toi ; Tu n'as pas d'associé. C'est une réponse. On ne dit « me voici » que si l'on a été appelé. Khalīl la range parmi les sunnas ; al-Ḥaṭṭāb démêle : la parole est obligatoire, c'est la dire aussitôt qui est sunna. Et pendant que tu la dis, ne t'interromps pas : même un salut attendra trois secondes. Tu ne parles pas arabe ? Apprends-la, elle est courte. Et si personne n'est là pour te l'apprendre, dis-la dans ta langue. Il comprend.",
+    explication: "« لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ ». Me voici, ô Dieu, me voici ; me voici, Tu n'as pas d'associé, me voici ; la louange, le bienfait et la royauté sont à Toi ; Tu n'as pas d'associé. C'est une réponse. On ne dit « me voici » que si l'on a été appelé. Khalīl la range parmi les sunnas ; al-Ḥaṭṭāb démêle : la parole est obligatoire, c'est la dire aussitôt qui est sunna. Et pendant que tu la dis, ne t'interromps pas : même un salut attendra trois secondes. Tu ne parles pas arabe ? Apprends-la, elle est courte. Et si personne n'est là pour te l'apprendre, dis-la dans ta langue. Il comprend.",
     aqwal: [
       { auteur: "al-Ḥaṭṭāb", avis: "La parole est obligatoire ; la coller à l'entrée en pèlerinage est une sunna.", statut: "non_precise" },
       { auteur: "Ibn Ḥabīb (par ʿUlaysh)", avis: "Il la dit obligatoire.", statut: "non_precise" },
@@ -504,6 +505,7 @@ App.data.ajouterFiches([
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "106" },
     alertes: [
       "Texte de Mawāhib (569/1215) : « لَا يُذْكَرُ بِغَيْرِ مَا لَبَّى بِهِ نَفْسَهُ » (« on ne L'évoque que par ce avec quoi Il S'est répondu “me voici” ») ; lire « مَا سَمَّى بِهِ نَفْسَهُ », « les noms qu'Il S'est donnés », d'après le contexte (n° 2358). Le sens change.",
+      "La parole du pèlerin est donnée d'après al-Dardīr (21604/592), al-Kharashī et ʿUlaysh. Al-Mawwāq (21611/1194) la cite avec un « لَبَّيْكَ » de moins (n° 2369).",
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 39–40 (Shamela 21604, pages 589–590) ; témoins : al-Kharashī et al-ʿAdawī (91/678) ; al-Mawwāq (21611/1194) ; ʿUlaysh (21614/784–787) ; at-Tawḍīḥ (14442/1053–1054)."
     ],
     verification: "verifie"
