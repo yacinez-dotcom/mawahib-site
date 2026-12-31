@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 5 — v1.2
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 5 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p4.js — haj-01-04 (entrer en état de pèlerinage : quand, et où), à partir de la fiche 26.
@@ -10,7 +10,10 @@
           ʿUlaysh (21614/755–758), at-Tawḍīḥ (14442/1013, 1047–1049).
    v1.2 : unité 370 — haj-01-05-09 à -15 (Mawāhib, t. 3, p. 48–51 ; al-Dardīr / al-Dasūqī, t. 2, p. 27–28)
           (2026-12-31) ; n° 2216 à 2224 ; témoins : al-Kharashī et al-ʿAdawī (91/662–664), al-Mawwāq (21611/1146–1149),
-          ʿUlaysh (21614/758–760), at-Tawḍīḥ (14442/1035–1039, 1047). */
+          ʿUlaysh (21614/758–760), at-Tawḍīḥ (14442/1035–1039, 1047).
+   v1.3 : unité 371 — haj-01-05-16 à -21b (Mawāhib, t. 3, p. 51–57 ; al-Dardīr / al-Dasūqī, t. 2, p. 28–29)
+          (2026-12-31) ; n° 2225 à 2234 ; témoins : al-Kharashī et al-ʿAdawī (91/664–665), al-Mawwāq (21611/1149–1154),
+          ʿUlaysh (21614/760–761), at-Tawḍīḥ (14442/1035–1041). */
 App.data.ajouterFiches([
   /* Unité 368 — haj-01-04-26 à -30 et synthèse : revenir au lieu d'entrée que l'on a passé */
   {
@@ -1088,6 +1091,359 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 28 (Shamela 21604, page 578) ; témoins : al-Kharashī et al-ʿAdawī (91/664) ; al-Mawwāq (21611/1149) ; ʿUlaysh (21614/760) ; at-Tawḍīḥ (14442/1037)."
     ],
     verification: "verifie"
+  },
+  /* Unité 371 — haj-01-05-16 à -21b : quand il est trop tard, le rasage, la troisième façon et sa bête */
+  {
+    id: "haj-01-05-16",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 16,
+    titre: "Les gestes de la ʿoumra sont compris dans ceux du pèlerinage",
+    titre_ar: "وَتَنْدَرِجُ",
+    objectif: "Savoir combien de fois faire chaque geste quand on a réuni la ʿoumra et le pèlerinage.",
+    matn: "وَتَنْدَرِجُ",
+    regle_pratique: "Tu as réuni la ʿoumra et le pèlerinage ? Ne fais pas tout en double. Fais les gestes du pèlerinage, une seule fois : ils comptent pour les deux. Et ne te rase pas après tes premiers tours et tes trajets : tu n'as encore rien terminé.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Celui qui se croit sorti de sa ʿoumra après les tours et les trajets, et qui se rase ou se parfume, doit une compensation. S'il a un rapport conjugal, son pèlerinage est à refaire, en réunissant de nouveau les deux."
+    },
+    explication: "Imagine deux rivières qui se rejoignent. Après, il n'y a plus qu'un seul lit, et l'on ne sait plus dire « cette eau-là vient de celle-ci ». C'est exactement cela. Aboū Ḥanīfa demande deux fois les tours et deux fois les trajets ; l'école malikite, une seule. Le piège est dans la tête. On arrive, on fait ses tours, ses trajets, et l'on se dit : « Bon, la ʿoumra, c'est fait. » Non ! Rien n'est fait. Al-Ḥaṭṭāb insiste beaucoup : la ʿoumra dure jusqu'à la fin, comme le pèlerinage. Les deux sortent ensemble, par la même porte.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Ses premiers tours et ses trajets sont pour les deux à la fois ; il ne sort pas de l'un sans l'autre.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "Les tours, les trajets et le rasage du pèlerinage dispensent de ceux de la ʿoumra.", statut: "non_precise" },
+      { auteur: "Aboū Ḥanīfa (par al-Kharashī)", avis: "Il faut faire deux fois les tours et deux fois les trajets.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « يَسْتَغْنِي بِطَوَافِهِ وَسَعْيِهِ وَحِلَاقِهِ عَمَّا وَافَقَ ذَلِكَ مِنْ عَمَلِهَا », les tours, les trajets et le rasage du pèlerinage suffisent aussi pour la ʿoumra (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb explique quelle intention avoir : on fait les tours de l'arrivée, puis les trajets, pour cet état de pèlerinage où l'on est entré pour les deux. On ne vise pas « les gestes de la ʿoumra », et l'on ne se dit pas qu'elle est finie.",
+    tanbihat: [
+      "Pas besoin de penser « ceci est pour les deux » à chaque geste. Même celui qui n'y a pas pensé du tout a bien fait (al-Ḥaṭṭāb).",
+      "Quelqu'un croyait ne faire qu'une ʿoumra pendant ses premiers tours. S'il s'en rend compte à La Mecque, il recommence les tours et les trajets ; s'il est déjà rentré chez lui, c'est valable (al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "« Et de une ! » dit Désiré en descendant de Marwa. Il cherche déjà le coiffeur des yeux. Odile le retient par le bras. « Où tu vas ? » « Me raser. La ʿoumra, c'est fini, non ? » « Pour ceux qui ne font qu'elle. Toi, tu as pris les deux. » Désiré passe la main dans ses cheveux, qui sont longs, et pleins de poussière. « Alors c'est fini quand ? » « Quand tout sera fini. » Il soupire. « Et de zéro », dit-il. Et ils rient, tous les deux, au milieu de la foule.",
+    erreurs_frequentes: [
+      "Se raser après les premiers trajets, en croyant sa ʿoumra terminée.",
+      "Faire deux fois les tours et deux fois les trajets."
+    ],
+    termes: [
+      { ar: "قِرَان", translit: "qirân", def: "Réunir la ʿoumra et le pèlerinage en une seule fois, par l'intention." },
+      { ar: "طَوَافُ الْقُدُومِ", translit: "tawâfou l-qoudoûm", def: "Les tours de l'arrivée : les premiers sept tours de la Kaʿba, faits par celui qui arrive pour le pèlerinage." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "حِلَاق", translit: "hilâq", def: "Se raser la tête à la fin du pèlerinage ou de la ʿoumra ; ce n'est pas un pilier, mais c'est obligatoire." }
+    ],
+    quiz: [
+      { q: "Tu as réuni les deux. Combien de fois fais-tu les trajets entre Ṣafā et Marwa ?", choix: ["Deux fois", "Trois fois", "Jamais", "Une fois, pour les deux"], bonne: 3, explication: "« يَسْتَغْنِي بِطَوَافِهِ وَسَعْيِهِ » (al-Dardīr)." },
+      { q: "Tu as oublié de penser à la ʿoumra pendant tes tours. Que se passe-t-il ?", choix: ["La ʿoumra est perdue", "Rien : c'est valable", "Tu dois une bête", "Tu recommences le voyage"], bonne: 1, explication: "« بَلْ لَوْ لَمْ يَسْتَشْعِرْ الْعُمْرَةَ أَجْزَأَهُ » (al-Dasūqī)." },
+      { q: "Mise en situation : Désiré a fait ses premiers tours et ses trajets. Il veut se raser. Que lui dis-tu ?", choix: ["« Vas-y, la ʿoumra est finie »", "« Vas-y, mais paie une bête »", "« Attends : tu ne sortiras de l'une qu'avec l'autre »", "« Demande d'abord au coiffeur »"], bonne: 2, explication: "« وَلَا يَحِلُّ مِنْ وَاحِدَةٍ مِنْهُمَا دُونَ الْأُخْرَى » (al-Moudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "51–53" },
+    alertes: [
+      "Sanad déconseille à celui qui arrive avant les mois du pèlerinage de faire tout de suite les trajets. Al-Ḥaṭṭāb n'est pas convaincu : pour lui, al-Moudawwana dit plutôt qu'on les fait avant ʿArafa.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 28 (Shamela 21604, page 578) ; témoins : al-Kharashī et al-ʿAdawī (91/664) ; al-Mawwāq (21611/1149–1150) ; ʿUlaysh (21614/760) ; at-Tawḍīḥ (14442/1035–1036, 1038)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-05-17",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 17,
+    titre: "Ajouter le pèlerinage après les tours, juste avant la prière, est déconseillé",
+    titre_ar: "وَكُرِهَ قَبْلَ الرُّكُوعِ",
+    objectif: "Savoir ce qui se passe si l'on ajoute le pèlerinage juste après les tours, avant la prière.",
+    matn: "وَكُرِهَ قَبْلَ الرُّكُوعِ",
+    regle_pratique: "Tu as fini les sept tours de ta ʿoumra, mais pas encore prié les deux rakʿas qui suivent. N'ajoute pas ton pèlerinage à ce moment-là : c'est déconseillé. Si tu l'as fait, cela compte : tu as réuni les deux, et tu dois une bête.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "L'ajout est valable : on prie ses deux rakʿas, on ne fait pas les trajets tout de suite, et l'on doit la bête de ceux qui réunissent les deux."
+    },
+    explication: "La porte est en train de se fermer, et tu passes le pied. C'est encore possible, mais ce n'est pas élégant. Pourquoi ce moment plutôt qu'un autre ? Parce que les tours sont faits : la ʿoumra a déjà eu l'essentiel d'elle-même, et ce temps-là est à elle. Il ne lui reste que sa prière. Y glisser un pèlerinage, c'est un peu couper la parole à quelqu'un juste avant son dernier mot. Mais ces deux rakʿas font partie des tours : tant qu'elles ne sont pas dites, les tours ne sont pas tout à fait clos. Voilà pourquoi l'ajout passe encore.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "C'est déconseillé. S'il l'a fait, il y est tenu, il a réuni les deux et doit une bête.", statut: "non_precise" },
+      { auteur: "L'école (par al-Ḥaṭṭāb)", avis: "Ajouté après les tours et avant la prière, c'est valable.", statut: "mashhur" },
+      { auteur: "Mālik et Ibn al-Qāsim (par at-Tawḍīḥ)", avis: "On rapporte d'eux deux réponses : on peut l'ajouter à ce moment, ou on ne le peut plus.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est déconseillé, « وَيَصِحُّ إرْدَافُهُ », et l'ajout est valable (al-Dardīr). Pendant la prière elle-même, il est valable aussi.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Raison donnée par al-Kharashī : ce moment appartient à la ʿoumra."
+    ],
+    divergences: [],
+    exemple: "Thérèse a fini. Sept tours, comptés sur les grains de son bracelet. Elle cherche un coin pour prier, et l'idée lui vient, toute chaude : « Et si je restais pour le pèlerinage ? » Elle ferme les yeux et le décide. Puis elle prie. Ensuite seulement, elle le raconte à son fils. Il fait une grimace. « Maman. Deux minutes plus tôt, c'était parfait. » « Et maintenant, c'est raté ? » « Non. C'est compté. C'était juste... pas le bon moment. » Thérèse hausse les épaules. « Les bonnes idées, dit-elle, ça ne prévient pas. »",
+    erreurs_frequentes: [
+      "Croire que, puisque c'est déconseillé, cela ne compte pas.",
+      "Faire les trajets juste après, comme si l'on était encore dans une ʿoumra seule."
+    ],
+    termes: [
+      { ar: "إِرْدَافُ الْحَجِّ", translit: "irdâfou l-hajj", def: "Ajouter un pèlerinage à une ʿoumra que l'on a déjà commencée ; on réunit alors les deux." },
+      { ar: "رَكْعَتَا الطَّوَافِ", translit: "rakʿatâ t-tawâf", def: "Les deux unités de prière que l'on fait après le ṭawâf." },
+      { ar: "قِرَان", translit: "qirân", def: "Réunir la ʿoumra et le pèlerinage en une seule fois, par l'intention." }
+    ],
+    quiz: [
+      { q: "Quelqu'un ajoute son pèlerinage après ses tours, avant de prier. Que vaut cet ajout ?", choix: ["Il est valable, mais déconseillé", "Il est nul", "Il est recommandé", "Il annule la ʿoumra"], bonne: 0, explication: "« كُرِهَ لَهُ أَنْ يُرْدِفَ الْحَجَّ، فَإِنْ فَعَلَ لَزِمَهُ » (al-Moudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi est-ce déconseillé à ce moment ?", choix: ["Parce qu'il y a trop de monde", "Parce qu'il fait nuit", "Parce que la prière est annulée", "Parce que ce moment appartient à la ʿoumra"], bonne: 3, explication: "« كَوْنُ الْوَقْتِ مُخْتَصًّا لِلْعُمْرَةِ » (al-Kharashī)." },
+      { q: "Mise en situation : Thérèse a ajouté son pèlerinage, puis prié ses deux rakʿas. Que fait-elle des trajets entre Ṣafā et Marwa ?", choix: ["Elle les fait tout de suite", "Elle les garde pour après le grand tour", "Elle n'en fera jamais", "Elle les fait deux fois"], bonne: 1, explication: "« وَيَرْكَعُ لِذَلِكَ الطَّوَافِ وَيَسْعَى بَعْدَ الْإِفَاضَةِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "53" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 28 (Shamela 21604, page 578) ; témoins : al-Kharashī et al-ʿAdawī (91/664) ; al-Mawwāq (21611/1149–1152) ; ʿUlaysh (21614/760) ; at-Tawḍīḥ (14442/1036–1037)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-05-18",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 18,
+    titre: "Après cette prière, ce n'est plus possible",
+    titre_ar: "لَا بَعْدَهُ",
+    objectif: "Savoir à partir de quand on ne peut plus ajouter le pèlerinage à sa ʿoumra.",
+    matn: "لَا بَعْدَهُ",
+    regle_pratique: "Tu as prié les deux rakʿas après tes tours, ou tu es en train de faire les trajets ? C'est trop tard pour ajouter ton pèlerinage : cela ne compterait pas. Termine ta ʿoumra, rase-toi, puis commence ton pèlerinage à part.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Celui qui l'a fait quand même continue sa ʿoumra. Il ne doit pas de bête, ni de rattrapage pour cet ajout. S'il n'a jamais fait le pèlerinage obligatoire, il lui reste à le faire."
+    },
+    explication: "Cette fois, la porte est fermée. Les tours sont faits, la prière est dite : la ʿoumra va vers sa fin, et plus rien ne peut s'y accrocher. Est-ce une mauvaise nouvelle ? Pas du tout. Il te reste les trajets et le rasage : c'est court. Après, tu seras libre, et tu pourras commencer un pèlerinage tout neuf. Tu feras simplement la troisième façon au lieu de la deuxième. Beaucoup s'inquiètent : « Mais je l'ai dit ! Je me suis engagé ! » Selon l'avis le plus répandu, tu ne dois rien. Tu avais promis quelque chose qui ne pouvait pas commencer.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "C'est déconseillé. S'il l'a fait, il continue ses trajets, sort de sa ʿoumra, puis commence le pèlerinage.", statut: "non_precise" },
+      { auteur: "Yaḥyā ibn ʿOumar (par al-Ḥaṭṭāb)", avis: "« Puis commence le pèlerinage » : s'il le veut.", statut: "non_precise" },
+      { auteur: "Ibn Bachîr (par al-Ḥaṭṭāb)", avis: "Il n'a pas à rattraper ce qu'il a ajouté.", statut: "mashhur" },
+      { auteur: "ʿIyāḍ (par al-Ḥaṭṭāb)", avis: "La plupart des savants l'obligent à faire ce pèlerinage.", statut: "non_precise" },
+      { auteur: "Mālik (autre réponse, par at-Tawḍīḥ)", avis: "On peut encore l'ajouter tant que les trajets ne sont pas finis.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَيْ بَعْدَ الرُّكُوعِ فَلَا يَصِحُّ », après cette prière, l'ajout n'est pas valable (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb prévient d'une mauvaise lecture : Khalīl ne veut pas dire « après la prière, ce n'est plus déconseillé ». C'est toujours déconseillé, et en plus cela ne compte pas.",
+    tanbihat: [
+      "Un cas difficile : quelqu'un a tout terminé, puis se souvient qu'il a manqué un tour de la Kaʿba, sans savoir si c'était pour sa ʿoumra ou pour son pèlerinage. Il revient faire ses tours et ses trajets, et sacrifie une bête. S'il y a eu un rapport conjugal entre-temps, il doit davantage (at-Tawḍīḥ, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "Irénée court derrière Basile, entre Ṣafā et Marwa. « Attends ! J'ai décidé : j'ajoute le pèlerinage ! » Basile ne ralentit pas. « Trop tard. » « Comment ça, trop tard ? Le pèlerinage est dans une semaine ! » « Trop tard pour l'ajouter. Pas trop tard pour le faire. » Irénée trottine, essoufflé, il réfléchit. « Donc je finis ça... » « Oui. » « Je me rase... » « Oui. » « Et je recommence du début ? » « Voilà. » « Tu aurais pu le dire en marchant moins vite », dit Irénée.",
+    erreurs_frequentes: [
+      "Croire que l'on a réuni les deux, et ne pas se raser à la fin de sa ʿoumra.",
+      "Croire que l'on a manqué son pèlerinage : on peut encore le commencer à part."
+    ],
+    termes: [
+      { ar: "إِرْدَافُ الْحَجِّ", translit: "irdâfou l-hajj", def: "Ajouter un pèlerinage à une ʿoumra que l'on a déjà commencée ; on réunit alors les deux." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "تَمَتُّع", translit: "tamattouʿ", def: "Façon de faire le pèlerinage qui demande un sacrifice ou, si l'on n'en a pas les moyens, dix jours de jeûne." },
+      { ar: "رَكْعَتَا الطَّوَافِ", translit: "rakʿatâ t-tawâf", def: "Les deux unités de prière que l'on fait après le ṭawâf." }
+    ],
+    quiz: [
+      { q: "À quel moment est-il trop tard pour ajouter son pèlerinage à sa ʿoumra ?", choix: ["Dès l'arrivée à La Mecque", "Au premier tour", "Après la prière qui suit les tours", "Seulement après le rasage"], bonne: 2, explication: "« وَلَا يَصِحُّ الْإِرْدَافُ حِينَئِذٍ » (al-Ḥaṭṭāb)." },
+      { q: "Quelqu'un l'a fait pendant les trajets. Que doit-il ?", choix: ["Terminer sa ʿoumra, et rien de plus", "Une bête", "Deux bêtes", "Refaire sa ʿoumra"], bonne: 0, explication: "« فَإِنْ فَعَلَ فَلْيَمْضِ عَلَى سَعْيِهِ فَيَحِلَّ » (al-Moudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Irénée n'a jamais fait le pèlerinage. Il croit l'avoir commencé pendant ses trajets, puis il rentre chez lui après sa ʿoumra. Où en est-il ?", choix: ["Il est en état de pèlerinage pour un an", "Il a fait les deux", "Il doit une bête et c'est réglé", "Il a fait une ʿoumra ; le pèlerinage lui reste à faire"], bonne: 3, explication: "« فَإِنْ كَانَ الْحَجُّ حَجَّ الْإِسْلَامِ فَهُوَ فِي ذِمَّتِهِ » (Sanad, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "53–54" },
+    alertes: [
+      "Texte de Mawāhib (569/1163) : « فَإِنْ شَرَعَ فِي الطَّوَافِ بَعْدَ أَنْ يَرْكَعَ كُرِهَ » (« après avoir prié ») ; lire « قَبْلَ أَنْ يَرْكَعَ », « avant d'avoir prié » : al-Ḥaṭṭāb cite la même phrase ainsi à la page précédente (n° 2225). Le sens s'inverse.",
+      "Texte de Mawāhib (569/1162) : « أَوْ عُمْرَةً عَلَى عُمْرَةٍ عَلَى حَجٍّ » (« une ʿoumra sur une ʿoumra sur un pèlerinage ») ; lire sans doute « أَوْ عُمْرَةً عَلَى عُمْرَةٍ أَوْ عَلَى حَجٍّ », « sur une ʿoumra ou sur un pèlerinage » (n° 2226). Le sens change.",
+      "Texte de Mawāhib (569/1163) : « هَلْ يَلْزَمُهُ إحْرَامُهُ … أَمْ ذَلِكَ إذَا » ; il manque un mot ; lire « أَمْ لَا؟ وَذَلِكَ إذَا », « y est-il tenu, ou non ? C'est le cas quand… » (n° 2227). Le sens change.",
+      "Texte de Mawāhib (569/1163) : « فَقَدْ أَسَاءَ لِلتَّبَاعُدِ » (« il a mal agi ») ; lire « فَسَدَ », « ces tours sont nuls », parce que trop de temps a passé (at-Tawḍīḥ, 14442/1037) (n° 2228). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 28 (Shamela 21604, page 578) ; témoins : al-Kharashī et al-ʿAdawī (91/664) ; al-Mawwāq (21611/1151–1152) ; ʿUlaysh (21614/760) ; at-Tawḍīḥ (14442/1036–1037)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-05-19",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 19,
+    titre: "Commencer son pèlerinage après les trajets, sans s'être rasé : valable, mais pas permis",
+    titre_ar: "وَصَحَّ بَعْدَ سَعْيٍ",
+    objectif: "Savoir si l'on peut commencer un pèlerinage entre les trajets de la ʿoumra et le rasage.",
+    matn: "وَصَحَّ بَعْدَ سَعْيٍ",
+    regle_pratique: "Tu as fini les trajets de ta ʿoumra ? Rase-toi d'abord, et commence ton pèlerinage après. Si tu l'as commencé avant de te raser, il est valable, mais tu n'avais pas le droit de le faire, et tu dois une bête.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le pèlerinage commencé trop tôt est valable. On ne peut plus se raser avant sa fin, et l'on doit une bête pour ce retard : voir la fiche 20."
+    },
+    explication: "Il ne reste qu'une chose à faire, une seule : le rasage. Et on l'oublie, ou bien on est pressé. Que se passe-t-il ? La ʿoumra est complète pour l'essentiel : ses piliers sont faits, et le rasage n'en est pas un. Donc rien n'empêche ton pèlerinage de commencer. Il est bien là, tout seul, sans être réuni à la ʿoumra. Alors où est le problème ? Tu viens de t'interdire de te raser, puisque tu es de nouveau en état de pèlerinage. Et ta ʿoumra attend toujours son dernier geste. Khalīl choisit ses mots avec finesse : il n'écrit pas « c'est permis », il écrit « c'est valable ».",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Il fait un pèlerinage seul, et doit une bête pour avoir retardé le rasage de sa ʿoumra.", statut: "non_precise" },
+      { auteur: "Khalīl, dans ses Manāsik (par al-Ḥaṭṭāb)", avis: "Tous sont d'accord : il n'a pas réuni les deux. Il est dans la troisième façon de faire s'il est sorti de sa ʿoumra dans les mois du pèlerinage.", statut: "non_precise" },
+      { auteur: "Ibn Yoūnous (par al-Ḥaṭṭāb)", avis: "C'est « permis ». Al-Ḥaṭṭāb : il faut comprendre « valable ».", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَصَحَّ » veut dire que le pèlerinage est valable ; mais « لَا يَجُوزُ الْقُدُومُ عَلَى ذَلِكَ », on n'a pas le droit de le faire (al-Dasūqī). Al-Dardīr le dit valable, puis demande une bête.",
+    tarjih_hattab: "Al-Ḥaṭṭāb trouve évident que ce n'est pas permis : on retarde, ou l'on perd, le rasage de sa ʿoumra.",
+    tanbihat: [
+      "Si la ʿoumra a été finie avant les mois du pèlerinage, on fait simplement un pèlerinage seul (al-Dardīr)."
+    ],
+    divergences: [],
+    exemple: "Le car pour Minā démarre dans dix minutes. Colette a fini ses trajets à l'instant, les joues rouges. « Vite, mon intention pour le pèlerinage ! » « Et tes cheveux ? » demande Gisèle. « Quoi, mes cheveux ? » « Ta ʿoumra attend encore un petit coup de ciseaux. » « On n'a pas le temps ! » Gisèle fouille dans son sac, en sort une minuscule paire de ciseaux dorés, une paire de couturière. « Trente secondes », dit-elle. Et le car, pour une fois, part en retard.",
+    erreurs_frequentes: [
+      "Croire que « valable » veut dire « permis ».",
+      "Oublier le dernier geste de sa ʿoumra parce que l'on est pressé."
+    ],
+    termes: [
+      { ar: "حِلَاق", translit: "hilâq", def: "Se raser la tête à la fin du pèlerinage ou de la ʿoumra ; ce n'est pas un pilier, mais c'est obligatoire." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "عُمْرَة", translit: "ʿoumra", def: "Visite de la Kaʿba : les sept tours et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage, sans se tenir à ʿArafa." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Tu as fini les trajets de ta ʿoumra. Que fais-tu avant de commencer ton pèlerinage ?", choix: ["Je recommence les tours", "Je me rase", "Je sacrifie une bête", "J'attends l'année suivante"], bonne: 1, explication: "« تَرْكُ الْإِحْرَامِ بِالْحَجِّ حَتَّى يَحْلِقَ لِلْعُمْرَةِ » (al-Dasūqī)." },
+      { q: "Pourquoi le pèlerinage commencé trop tôt est-il quand même valable ?", choix: ["Parce qu'il ne manquait que le rasage, qui n'est pas un pilier", "Parce que tout est permis à La Mecque", "Parce que l'on a payé", "Parce que la ʿoumra est annulée"], bonne: 0, explication: "« لِأَنَّهُ لَمْ يَبْقَ إلَّا الْحَلْقُ، وَلَيْسَ بِرُكْنٍ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le mari de Colette n'a pas attendu les ciseaux. Il a déjà mis son intention de pèlerinage. Que fait-il ?", choix: ["Il la retire", "Un pèlerinage réuni à sa ʿoumra", "Un pèlerinage valable, à part, avec une bête à offrir", "Rien : il doit tout refaire"], bonne: 2, explication: "« فَإِنْ أَرْدَفَ بَعْدَ السَّعْيِ لَمْ يَكُنْ قَارِنًا اتِّفَاقًا » (Khalīl, dans ses Manāsik, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "54" },
+    alertes: [
+      "Texte de Mawāhib (569/1163) : « لَا أَنَّهُ لَا يَجُوزُ الْإِقْدَامُ عَلَيْهِ » (« et non pas que c'est interdit ») ; le second « لَا » est en trop : « et non pas que c'est permis », d'après la phrase d'avant (n° 2229). Le sens s'inverse.",
+      "Texte de ʿUlaysh (21614/760) : « وَأَشْعَرَ قَوْلُهُ صَحَّ بَعْدَ جَوَازِهِ » (« après sa permission ») ; lire « بِعَدَمِ جَوَازِهِ », « le mot \"valable\" laisse entendre que ce n'est pas permis » (n° 2230). Le sens s'inverse.",
+      "Le statut « interdit » vient de la formule « on n'a pas le droit » (al-Kharashī, al-Dasūqī). Al-ʿAdawī précise : c'est bien une interdiction que l'on comprend.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 28 (Shamela 21604, page 578) ; témoins : al-Kharashī et al-ʿAdawī (91/664–665) ; al-Mawwāq (21611/1152) ; ʿUlaysh (21614/760)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-05-20",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 20,
+    titre: "Mais on ne se rase plus avant la fin, et l'on sacrifie une bête",
+    titre_ar: "وَحَرُمَ الْحَلْقُ وَأَهْدَى لِتَأْخِيرِهِ وَلَوْ فَعَلَهُ",
+    objectif: "Savoir que faire de ses cheveux quand on a commencé son pèlerinage trop tôt.",
+    matn: "وَحَرُمَ الْحَلْقُ وَأَهْدَى لِتَأْخِيرِهِ وَلَوْ فَعَلَهُ",
+    regle_pratique: "Tu as commencé ton pèlerinage sans t'être rasé à la fin de ta ʿoumra ? Ne te rase plus avant la fin du pèlerinage, et sacrifie une bête. Si tu te rases quand même, tu dois la bête, et une compensation en plus.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Celui qui se rase avant la fin de son pèlerinage doit deux choses : la bête, et la compensation de celui qui se rase en état de pèlerinage."
+    },
+    explication: "On connaît tous ce réflexe : on a oublié quelque chose, alors on se dépêche de le faire, même trop tard. Ici, surtout pas. Tu étais en retard d'un rasage ; maintenant, te raser est une faute de plus. Les savants ont bien vu la tentation, et Khalīl ajoute exprès : « même s'il l'a fait ». Autrement dit : te raser n'efface pas la bête. Elle est due depuis l'instant où tu as commencé trop tôt. C'est un peu comme repasser un feu rouge en marche arrière. On ne répare pas une erreur par une autre ; on la laisse derrière soi, on paie ce que l'on doit, et on avance.",
+    aqwal: [
+      { auteur: "ʿAbd al-Ḥaqq (par al-Ḥaṭṭāb)", avis: "La bête reste due, et celui qui se rase doit aussi une compensation.", statut: "non_precise" },
+      { auteur: "Un compagnon d'Ibn Yoūnous (par al-Ḥaṭṭāb)", avis: "S'il se rase, la bête du retard tombe, par comparaison avec une règle de la prière.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "S'il se rase, il n'y a plus de retard, donc plus de bête ; il ne doit que la compensation.", statut: "non_precise" },
+      { auteur: "Ibn ʿAṭā' Allāh (par al-Ḥaṭṭāb, d'après at-Tādalī)", avis: "Pas de bête si le pèlerinage commence juste avant ʿArafa et que l'on se rase le jour de la fête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَا يُفِيدُهُ، وَلَا بُدَّ مِنْ الْهَدْيِ وَعَلَيْهِ حِينَئِذٍ فِدْيَةٌ أَيْضًا », se raser ne lui sert à rien : il faut la bête, et il doit alors aussi une compensation (al-Dardīr).",
+    tarjih_hattab: "Même si le temps entre les deux est très court, al-Ḥaṭṭāb pense que la bête est due : ce rasage-là appartient au pèlerinage, pas à la ʿoumra.",
+    tanbihat: [
+      "Al-Dasūqī et al-ʿAdawī retiennent la même chose : même la veille, la bête est due."
+    ],
+    divergences: [],
+    exemple: "« J'ai oublié de me raser ! » Nestor a déjà la tondeuse en main. « Pose ça », dit sa femme. « Mais justement, je suis en retard ! » « Tu étais en retard hier. Aujourd'hui, tu es en pèlerinage. » Nestor regarde la tondeuse, qui ronronne. « Donc, si je me rase, je me trompe. Et si je ne me rase pas... » « Tu t'es déjà trompé. Une fois. » Elle appuie sur le bouton, et la tondeuse se tait. « Une fois, dit-elle, ça suffit. »",
+    erreurs_frequentes: [
+      "Se raser en vitesse pour « rattraper » sa ʿoumra.",
+      "Croire que l'on ne doit plus la bête parce que l'on s'est rasé."
+    ],
+    termes: [
+      { ar: "حِلَاق", translit: "hilâq", def: "Se raser la tête à la fin du pèlerinage ou de la ʿoumra ; ce n'est pas un pilier, mais c'est obligatoire." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Tu as commencé ton pèlerinage sans t'être rasé pour ta ʿoumra. Quand te raseras-tu ?", choix: ["Tout de suite", "Avant ʿArafa", "Jamais", "À la fin de mon pèlerinage"], bonne: 3, explication: "« حَتَّى يَفْرُغَ مِنْ حَجِّهِ » (al-Dardīr)." },
+      { q: "Quelqu'un se rase quand même, trop tôt. Que doit-il ?", choix: ["Une bête et une compensation", "Rien", "Une compensation seulement", "Refaire sa ʿoumra"], bonne: 0, explication: "« فَيَلْزَمُهُ هَدْيٌ وَفِدْيَةٌ مَعًا » (al-Kharashī)." },
+      { q: "Mise en situation : Nestor dit : « Si je me rase maintenant, il n'y a plus de retard, donc plus de bête. » Que lui réponds-tu ?", choix: ["« C'est vrai »", "« La bête est déjà due, et tu devrais une compensation en plus »", "« Seulement si tu te rases la nuit »", "« Demande pardon, et c'est tout »"], bonne: 1, explication: "« وَلَا يَسْقُطُ عَنْهُ دَمُ تَأْخِيرِ الْحِلَاقِ » (ʿAbd al-Ḥaqq, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "54–55" },
+    alertes: [
+      "Al-Dasūqī explique la bête de deux façons : d'abord parce que l'on a commencé avant de se raser ; ensuite, pour celui qui se rase trop tôt, parce qu'il n'a pas attendu. Le résultat est le même : une bête et une compensation.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 28–29 (Shamela 21604, pages 578–579) ; témoins : al-Kharashī et al-ʿAdawī (91/664–665) ; al-Mawwāq (21611/1152–1153) ; ʿUlaysh (21614/760–761)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-05-21",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 21,
+    titre: "Troisième façon : la ʿoumra d'abord, puis le pèlerinage la même année",
+    titre_ar: "ثُمَّ تَمَتُّعٌ بِأَنْ يَحُجَّ بَعْدَهَا وَإِنْ بِقِرَانٍ",
+    objectif: "Connaître la troisième façon de faire : la ʿoumra d'abord, puis le pèlerinage.",
+    matn: "ثُمَّ تَمَتُّعٌ بِأَنْ يَحُجَّ بَعْدَهَا وَإِنْ بِقِرَانٍ",
+    regle_pratique: "La troisième façon : tu fais une ʿoumra dans les mois du pèlerinage, tu en sors, puis tu fais ton pèlerinage la même année. Entre les deux, tu vis normalement. Tu sacrifieras une bête.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Celui qui choisit cette façon doit une bête, si les conditions des fiches 21b à 31 sont réunies. S'il réunit en plus une autre ʿoumra à son pèlerinage, il en doit deux."
+    },
+    explication: "C'est la façon la plus légère, et son nom le dit : « tamattouʿ », c'est profiter. Profiter de quoi ? D'un voyage économisé, disent les uns : tu fais en une fois ce qui en demandait deux. Du répit entre les deux, disent les autres : une fois ta ʿoumra finie, tu retrouves ton parfum, tes vêtements, ta vie de couple, jusqu'au jour où tu recommences. L'école malikite la place en troisième, justement à cause de cette pause. Mais la troisième sur trois bonnes façons ! Al-Lakhmī la mettait première, et des savants refusaient même de les classer, puisque le Prophète les a permises toutes les trois.",
+    aqwal: [
+      { auteur: "L'école (par al-Kharashī)", avis: "Cette façon vient après la réunion des deux.", statut: "mashhur" },
+      { auteur: "Le cadi ʿAbd al-Wahhāb et al-Lakhmī (par al-ʿAdawī)", avis: "Elle vaut mieux que de réunir les deux.", statut: "non_precise" },
+      { auteur: "Un groupe de savants (par Ibn Rushd, cité par al-Mawwāq)", avis: "On ne classe pas ces trois façons : le Prophète les a toutes établies, sans en préférer une.", statut: "non_precise" },
+      { auteur: "Des savants de Kairouan (par al-Ḥaṭṭāb)", avis: "Celui qui fait la ʿoumra, puis réunit une ʿoumra et un pèlerinage, pourrait ne devoir qu'une bête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on fait une ʿoumra, « ثُمَّ يُحِلَّ مِنْهَا فِي أَشْهُرِ الْحَجِّ », on en sort dans les mois du pèlerinage, puis on fait le pèlerinage ; si on le réunit à une autre ʿoumra, « وَلَزِمَهُ هَدْيَانِ », on doit deux bêtes (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui a fait plusieurs ʿoumras dans les mois du pèlerinage, puis le pèlerinage, ne doit qu'une seule bête (an-Nawādir, par al-Ḥaṭṭāb).",
+      "Même après une ʿoumra devenue invalide, on est dans cette façon de faire (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Célestine a vingt jours devant elle. Le premier soir, elle fait sa ʿoumra. Le lendemain, elle sort de l'hôtel en robe bleue, parfumée, les cheveux coupés. Un voisin de palier s'arrête, choqué. « Vous n'êtes pas en pèlerinage ? » « Pas encore. » « Mais vous êtes à La Mecque ! » « J'ai fini la première partie. La deuxième commence dans deux semaines. » « Et entre les deux ? » Célestine ajuste son foulard, elle sent la fleur d'oranger. « Entre les deux, dit-elle, je vis. C'est même prévu. »",
+    erreurs_frequentes: [
+      "Croire que l'on doit rester sans parfum entre la ʿoumra et le pèlerinage.",
+      "Oublier la bête, parce que cette façon paraît plus simple."
+    ],
+    termes: [
+      { ar: "تَمَتُّع", translit: "tamattouʿ", def: "Façon de faire le pèlerinage qui demande un sacrifice ou, si l'on n'en a pas les moyens, dix jours de jeûne." },
+      { ar: "عُمْرَة", translit: "ʿoumra", def: "Visite de la Kaʿba : les sept tours et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage, sans se tenir à ʿArafa." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." },
+      { ar: "قِرَان", translit: "qirân", def: "Réunir la ʿoumra et le pèlerinage en une seule fois, par l'intention." }
+    ],
+    quiz: [
+      { q: "Quel est l'ordre, dans la troisième façon ?", choix: ["Le pèlerinage, puis la ʿoumra", "Les deux en même temps", "La ʿoumra, on en sort, puis le pèlerinage", "Le pèlerinage seulement"], bonne: 2, explication: "« بِأَنْ يُحْرِمَ بِعُمْرَةٍ وَيَحِلَّ مِنْهَا فِي أَشْهُرِ الْحَجِّ ثُمَّ يَحُجُّ بَعْدَهَا » (al-Ḥaṭṭāb)." },
+      { q: "Quelqu'un fait trois ʿoumras en chawwâl, puis le pèlerinage. Combien de bêtes doit-il ?", choix: ["Une", "Trois", "Quatre", "Aucune"], bonne: 0, explication: "« فَهَدْيٌ وَاحِدٌ يُجْزِئُهُ » (an-Nawādir, par al-Dasūqī)." },
+      { q: "Mise en situation : Célestine a terminé sa ʿoumra et attend le pèlerinage. Peut-elle se parfumer ?", choix: ["Non, jamais à La Mecque", "Non, elle est en état de pèlerinage", "Oui, contre une compensation", "Oui, jusqu'à ce qu'elle commence son pèlerinage"], bonne: 3, explication: "« لِأَنَّهُ تَمَتَّعَ مِنْ عُمْرَتِهِ بِالنِّسَاءِ وَالطِّيبِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "55" },
+    alertes: [
+      "Texte de Mawāhib (569/1164) : « ثُمَّ تَمَتَّعَ » (« puis il a profité ») ; lire « ثُمَّ تَمَتُّعٌ », « puis le tamattouʿ », comme al-Dardīr (n° 2134). Le sens change.",
+      "Texte de Mawāhib (569/1164) : « دَمَانِ لِتَمَتُّعِهِ وَدَمٌ لِقِرَانِهِ » (« deux bêtes pour l'un, et une pour l'autre ») ; lire « دَمَانِ، دَمٌ لِتَمَتُّعِهِ وَدَمٌ لِقِرَانِهِ », « deux bêtes : une pour l'un, une pour l'autre » (at-Tawḍīḥ, 14442/1040) (n° 2231). Le sens change.",
+      "Plusieurs ʿoumras : Mawāhib (569/1164) cite aussi ash-Shāmil, où il est écrit que la bête se répète à chaque ʿoumra. Nous suivons an-Nawādir, repris par al-Kharashī, al-Dasūqī et ʿUlaysh : une seule.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 29 (Shamela 21604, page 579) ; témoins : al-Kharashī et al-ʿAdawī (91/665) ; al-Mawwāq (21611/1153–1154) ; ʿUlaysh (21614/761) ; at-Tawḍīḥ (14442/1035, 1040)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-05-21b",
+    kitab: "haj", bab: "01", fasl: "05", ordre: 21,
+    titre: "Ces deux façons obligent à sacrifier une bête, sauf pour ceux qui vivent à La Mecque",
+    titre_ar: "وَشَرْطُ دَمِهِمَا عَدَمُ إقَامَةٍ بِمَكَّةَ أَوْ ذِي طُوًى وَقْتَ فِعْلِهِمَا وَإِنْ بِانْقِطَاعٍ بِهَا",
+    objectif: "Savoir qui doit la bête de la deuxième et de la troisième façon.",
+    matn: "وَشَرْطُ دَمِهِمَا عَدَمُ إقَامَةٍ بِمَكَّةَ أَوْ ذِي طُوًى وَقْتَ فِعْلِهِمَا وَإِنْ بِانْقِطَاعٍ بِهَا",
+    regle_pratique: "Tu as réuni la ʿoumra et le pèlerinage, ou fait l'une puis l'autre ? Tu dois une bête. Seuls en sont dispensés ceux qui vivent pour de bon à La Mecque, ou tout près, au moment où ils commencent. Y passer quelques mois ne suffit pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "La bête reste due. Celui qui vit à La Mecque, lui, ne doit rien."
+    },
+    explication: "Pourquoi l'habitant de La Mecque est-il dispensé ? Khalīl s'appuie sur le Coran, qui réserve cette règle à « celui dont la famille n'habite pas près de la Mosquée sacrée ». Et cela se comprend : toi, tu as économisé un voyage ; lui, il est chez lui, il n'a rien économisé. Reste à savoir ce que veut dire « habiter ». Deux ans dans un appartement, à cinq minutes de la Kaʿba, avec un billet de retour dans le tiroir : tu n'habites pas, tu séjournes. Habiter, c'est ne plus prévoir de partir. Celui qui a quitté son pays et s'est installé là pour toujours est compté comme un enfant de La Mecque.",
+    aqwal: [
+      { auteur: "Mālik (al-Mouwaṭṭa', par al-Ḥaṭṭāb)", avis: "Celui qui est venu s'installer à La Mecque et y habite, puis fait une ʿoumra et le pèlerinage, est comme les gens de La Mecque.", statut: "non_precise" },
+      { auteur: "al-Bājī (par al-Ḥaṭṭāb)", avis: "Il faut s'être installé avant de commencer sa ʿoumra.", statut: "non_precise" },
+      { auteur: "L'école (par at-Tawḍīḥ)", avis: "L'habitant de La Mecque qui réunit les deux ne doit pas de bête.", statut: "mashhur" },
+      { auteur: "Ibn al-Mājishoūn (par at-Tawḍīḥ)", avis: "Il en doit une ; al-Lakhmī a choisi cet avis.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la bête est due à condition de ne pas être installé à La Mecque ; celui qui y séjourne, « الَّذِي نِيَّتُهُ الِانْتِقَالُ مِنْهَا، أَوْ لَا نِيَّةَ لَهُ فَعَلَيْهِ الْهَدْيُ », avec l'intention d'en partir, ou sans intention précise, doit la bête (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb conclut, après avoir cité plusieurs livres : ce qui dispense, c'est de s'être installé pour de bon. Un séjour sans cette intention ne dispense pas, même s'il est très long.",
+    tanbihat: [
+      "Dhou Ṭouwā est un lieu à l'entrée de La Mecque : il est compté comme La Mecque. Il en va de même de tout endroit que le voyageur qui part de La Mecque doit dépasser avant de pouvoir raccourcir sa prière (al-Dasūqī).",
+      "L'habitant de La Mecque a le droit, lui aussi, de choisir ces façons de faire (at-Tawḍīḥ)."
+    ],
+    divergences: [],
+    exemple: "« On est de La Mecque, nous, maintenant », dit Basile. Sa femme lève un sourcil. « Depuis quand ? » « Quatorze mois ! Le boulanger me fait crédit. » « Et la maison de Saumur ? » « On la garde, pour la retraite. » « Et les cartons, dans le couloir ? » Basile regarde les cartons. Il ne les a jamais ouverts. Il y a écrit dessus, de sa main : À RAMENER. « Bon, dit-il. On n'est peut-être pas tout à fait de La Mecque. » « Alors on offrira une bête », dit-elle. « Et le boulanger en aura un morceau. »",
+    erreurs_frequentes: [
+      "Se croire dispensé parce que l'on travaille à La Mecque depuis des mois.",
+      "Croire que l'habitant de La Mecque n'a droit qu'au pèlerinage seul."
+    ],
+    termes: [
+      { ar: "حَاضِرُو الْمَسْجِدِ الْحَرَامِ", translit: "hâdirou l-masjidi l-harâm", def: "Ceux qui vivent à La Mecque pour de bon, ou tout près : ils ne doivent pas la bête du qirân ni celle du tamattouʿ." },
+      { ar: "ذُو طُوًى", translit: "dhoû touwâ", def: "Lieu à l'entrée de La Mecque, compté comme La Mecque elle-même." },
+      { ar: "وَطَن", translit: "watan", def: "Résidence définitive : le lieu qu'on habite avec l'intention de ne pas le quitter." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "Qui est dispensé de la bête ?", choix: ["Celui qui a passé un mois à La Mecque", "Celui qui y habite pour de bon", "Celui qui a déjà fait dix pèlerinages", "Celui qui voyage seul"], bonne: 1, explication: "« وَالْمُرَادُ بِالْإِقَامَةِ: الِاسْتِيطَانُ » (al-Ḥaṭṭāb)." },
+      { q: "Un séjour de cinq ans à La Mecque, avec l'idée de rentrer un jour : la bête est-elle due ?", choix: ["Oui", "Non", "Oui, mais la moitié", "Non, après la première année"], bonne: 0, explication: "« وَأَنَّ الْإِقَامَةَ بِغَيْرِ نِيَّةِ الِاسْتِيطَانِ لَا تُسْقِطُ الدَّمَ، وَلَوْ طَالَتْ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : une voisine de Basile a tout vendu et s'est installée à La Mecque pour toujours, il y a un an. Elle fait une ʿoumra, puis le pèlerinage. Que doit-elle ?", choix: ["Une bête", "Deux bêtes", "Rien", "Dix jours de jeûne"], bonne: 2, explication: "« وَهُوَ بِمَنْزِلَةِ أَهْلِ مَكَّةَ إذَا كَانَ مِنْ سَاكِنِيهَا » (Mālik, al-Mouwaṭṭa', par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "55–57" },
+    alertes: [
+      "Al-Mawwāq (21611/1154) écrit « إقَامَتِهِ » dans le texte de Khalīl, au lieu de « إقَامَةٍ ». Même sens (n° 2135).",
+      "Texte de Mawāhib (569/1165) : « بَيْنَ الْحَجُوقَيْنِ » ; lire « الْحَجُونَيْنِ », nom de lieu à La Mecque (al-ʿAdawī, 91/665 ; ʿUlaysh, 21614/761) (n° 2232).",
+      "Texte de Mawāhib (569/1165) : « نَاوِيهِ لَمْ يَفْدِهِ » (« il ne l'a pas racheté ») ; lire « لَمْ يُفِدْهُ », « avoir l'intention de s'installer ne lui sert pas », d'après la suite (n° 2233). Le sens change.",
+      "Texte d'al-Dasūqī (21604/579) : « يَهْبِطُ مِنْهَا الْمُقْبِرَةُ مَكَّةَ » (« le cimetière en descend ») ; lire « إلَى مَقْبَرَةِ مَكَّةَ », « par où l'on descend vers le cimetière de La Mecque » (569/1165) (n° 2234). Le sens change.",
+      "Les autres cas (celui qui s'absente, celui qui arrive pour s'installer, celui qui a deux foyers) : fiches 22 à 25.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 29 (Shamela 21604, page 579) ; témoins : al-Kharashī et al-ʿAdawī (91/665) ; al-Mawwāq (21611/1154) ; ʿUlaysh (21614/761) ; at-Tawḍīḥ (14442/1038, 1040–1041)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-370 */
+  /* FIN-UNITE-371 */
 ]);

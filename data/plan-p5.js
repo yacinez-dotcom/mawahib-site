@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 5 — v1.4 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
+/* Données — Plan du cours, suite 5 — v1.5 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
    Complète le plan par App.data.completerPlan. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p4.js (v1.1, le livre du jeûne) est figé.
    v1.0 : le livre du pèlerinage (préfixe haj). Bāb haj-01 (« بَابٌ فُرِضَ الْحَجُّ … »), trois premières parties, 81 segments :
@@ -13,7 +13,10 @@
    v1.4 : unité 363 — parties haj-01-04 à -06, 98 segments : 89 lemmes du « ص » (t. 3, p. 7–89, Shamela 569/1116–1198),
           8 de plus par partage et 1 sans « ص », d'après al-Dardīr (t. 2, p. 21–36, Shamela 21604/571–586), contrôlés sur
           al-Kharashī (91), al-Mawwāq (21611), ʿUlaysh (21614) et le Mukhtaṣar seul (11355/96–98) (n° 2115 à 2154). La suite
-          est à détailler à partir de « وَلِلْحَجِّ حُضُورُ جُزْءِ عَرَفَةَ » (t. 3, p. 91). */
+          est à détailler à partir de « وَلِلْحَجِّ حُضُورُ جُزْءِ عَرَفَةَ » (t. 3, p. 91).
+   v1.5 : unité 371 — repère de haj-01-05-21b corrigé : ce segment a bien son « ص » dans Mawāhib (t. 3, p. 55–56), coupé
+          par un changement de page. Titre de
+          haj-01-05-19 corrigé : ce pèlerinage est valable, mais on n'a pas le droit de le commencer ainsi (al-Dasūqī). */
 App.data.completerPlan({
   kutub: [
     {
@@ -172,7 +175,7 @@ App.data.completerPlan({
                 { id: "haj-01-04-30", titre: "Même s'il a rendu son pèlerinage invalide ; mais pas s'il l'a manqué", titre_ar: "وَلَوْ أَفْسَدَ لَا فَاتَ" } /* t. 3, p. 44 */
               ]
             },
-            /* haj-01-05 — t. 3, p. 44–60 (569/1153–1169) — 32 lemmes du « ص », 1 de plus par partage, 1 sans « ص » */
+            /* haj-01-05 — t. 3, p. 44–60 (569/1153–1169) — 33 lemmes du « ص », 1 de plus par partage, 0 sans « ص » */
             {
               id: "haj-01-05",
               titre: "L'intention, et les trois façons de faire le pèlerinage",
@@ -197,10 +200,10 @@ App.data.completerPlan({
                 { id: "haj-01-05-16", titre: "Les gestes de la ʿoumra sont compris dans ceux du pèlerinage", titre_ar: "وَتَنْدَرِجُ" }, /* t. 3, p. 51 */
                 { id: "haj-01-05-17", titre: "Ajouter le pèlerinage après les tours, juste avant la prière, est déconseillé", titre_ar: "وَكُرِهَ قَبْلَ الرُّكُوعِ" }, /* t. 3, p. 53 */
                 { id: "haj-01-05-18", titre: "Après cette prière, ce n'est plus possible", titre_ar: "لَا بَعْدَهُ" }, /* t. 3, p. 53 */
-                { id: "haj-01-05-19", titre: "Après les trajets de la ʿoumra, on peut commencer un pèlerinage à part", titre_ar: "وَصَحَّ بَعْدَ سَعْيٍ" }, /* t. 3, p. 54 */
+                { id: "haj-01-05-19", titre: "Commencer son pèlerinage après les trajets, sans s'être rasé : valable, mais pas permis", titre_ar: "وَصَحَّ بَعْدَ سَعْيٍ" }, /* t. 3, p. 54 */
                 { id: "haj-01-05-20", titre: "Mais on ne se rase plus avant la fin, et l'on sacrifie une bête", titre_ar: "وَحَرُمَ الْحَلْقُ وَأَهْدَى لِتَأْخِيرِهِ وَلَوْ فَعَلَهُ" }, /* t. 3, p. 54 */
                 { id: "haj-01-05-21", titre: "Troisième façon : la ʿoumra d'abord, puis le pèlerinage la même année", titre_ar: "ثُمَّ تَمَتُّعٌ بِأَنْ يَحُجَّ بَعْدَهَا وَإِنْ بِقِرَانٍ" }, /* t. 3, p. 55 (n° 2134) */
-                { id: "haj-01-05-21b", titre: "Ces deux façons obligent à sacrifier une bête, sauf pour ceux qui vivent à La Mecque", titre_ar: "وَشَرْطُ دَمِهِمَا عَدَمُ إقَامَةٍ بِمَكَّةَ أَوْ ذِي طُوًى وَقْتَ فِعْلِهِمَا وَإِنْ بِانْقِطَاعٍ بِهَا" }, /* sans « ص » ; al-Dardīr, t. 2, p. 29 (n° 2135) */
+                { id: "haj-01-05-21b", titre: "Ces deux façons obligent à sacrifier une bête, sauf pour ceux qui vivent à La Mecque", titre_ar: "وَشَرْطُ دَمِهِمَا عَدَمُ إقَامَةٍ بِمَكَّةَ أَوْ ذِي طُوًى وَقْتَ فِعْلِهِمَا وَإِنْ بِانْقِطَاعٍ بِهَا" }, /* t. 3, p. 55–56 (n° 2135) */
                 { id: "haj-01-05-22", titre: "L'habitant de La Mecque parti pour une affaire reste un habitant", titre_ar: "أَوْ خَرَجَ لِحَاجَةٍ" }, /* t. 3, p. 57 */
                 { id: "haj-01-05-23", titre: "Mais pas s'il s'est installé ailleurs", titre_ar: "لَا انْقَطَعَ بِغَيْرِهَا" }, /* t. 3, p. 57 */
                 { id: "haj-01-05-24", titre: "Ni celui qui arrive avec l'intention de s'installer", titre_ar: "أَوْ قَدِمَ بِهَا يَنْوِي الْإِقَامَةَ" }, /* t. 3, p. 57 */
