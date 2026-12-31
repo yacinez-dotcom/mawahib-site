@@ -1,7 +1,8 @@
-/* Données — Glossaire global, partie 4 — v1.1 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.2 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
-   v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement. */
+   v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
+   v1.2 : 1 terme de l'unité 352 (haj-01-02-01) ; les termes déjà définis restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -12,6 +13,8 @@ App.data.ajouterTermes([
   { ar: "الْوُقُوفُ بِعَرَفَةَ", translit: "al-wouqoûfou bi-ʿarafa", def: "Fait de se tenir à ʿArafa au moment fixé : sans cela, pas de pèlerinage." },
   { ar: "مُزْدَلِفَة", translit: "mouzdalifa", def: "Mouzdalifa : lieu où les pèlerins passent la nuit après ʿArafa." },
   { ar: "جَزَاءُ الصَّيْدِ", translit: "jazâ'ou ṣ-ṣayd", def: "Compensation due pour un animal sauvage tué en état de pèlerinage, ou dans le territoire sacré." },
-  { ar: "حَجَّةُ الْإِسْلَامِ", translit: "hajjatou l-islâm", def: "Le pèlerinage obligatoire, celui que l'on doit une fois dans sa vie." }
+  { ar: "حَجَّةُ الْإِسْلَامِ", translit: "hajjatou l-islâm", def: "Le pèlerinage obligatoire, celui que l'on doit une fois dans sa vie." },
+  /* Unité 352 */
+  { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." }
 /* FIN-GLOSSAIRE */
 ]);

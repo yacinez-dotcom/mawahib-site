@@ -1,12 +1,15 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 1 — v1.1
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 1 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
-   Ce fichier : haj-01-01 (l'obligation du pèlerinage, et le pèlerinage des enfants).
+   Ce fichier : haj-01-01 (l'obligation du pèlerinage, et le pèlerinage des enfants) ; haj-01-02 (être capable de partir).
    v1.0 : unité 350 — haj-01-01-01 à -07 (Mawāhib, t. 2, p. 465–482 ; al-Dardīr / al-Dasūqī, t. 2, p. 2–4)
           (2026-12-31) ; n° 1997 à 2003 ; témoins : al-Kharashī et al-ʿAdawī (91/634–637), al-Mawwāq (21611/1068–1072),
           ʿUlaysh (21614/708–711).
    v1.1 : unité 351 — haj-01-01-08 à -13b, et la synthèse haj-01-01-syn (Mawāhib, t. 2, p. 482–491 ; al-Dardīr /
-          al-Dasūqī, t. 2, p. 4–5) (2026-12-31) ; n° 2004 à 2010. Fin de la partie haj-01-01. */
+          al-Dasūqī, t. 2, p. 4–5) (2026-12-31) ; n° 2004 à 2010. Fin de la partie haj-01-01.
+   v1.2 : unité 352 — haj-01-02-01 à -06 (Mawāhib, t. 2, p. 491–502 ; al-Dardīr / al-Dasūqī, t. 2, p. 5–7)
+          (2026-12-31) ; n° 2011 à 2017 ; témoins : al-Kharashī et al-ʿAdawī (91/638–639), al-Mawwāq (21611/1079–1085),
+          ʿUlaysh (21614/714–717). */
 App.data.ajouterFiches([
   /* Unité 350 — haj-01-01-01 à -07 : l'obligation du pèlerinage, le pèlerinage des enfants */
   {
@@ -728,6 +731,352 @@ App.data.ajouterFiches([
       { q: "Tu as fait le pèlerinage à sept ans. Que fais-tu, une fois adulte et capable ?", choix: ["Tu fais ton pèlerinage obligatoire", "Tu jeûnes un mois", "Tu donnes le prix du voyage", "Rien, tu es quitte"], bonne: 0, explication: "Voir la fiche 13." }
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-351 */
+  /* Unité 352 — haj-01-02-01 à -06 : être capable de partir */
+  {
+    id: "haj-01-02-01",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 1,
+    titre: "Le pèlerinage n'est obligatoire que si l'on en est capable",
+    titre_ar: "وَوَجَبَ بِاسْتِطَاعَةٍ",
+    objectif: "Savoir quand le pèlerinage devient obligatoire pour toi.",
+    matn: "وَوَجَبَ بِاسْتِطَاعَةٍ",
+    regle_pratique: "Tu dois faire le pèlerinage le jour où tu en es capable, pas avant. Tant que tu ne l'es pas, tu n'es pas en faute, et rien ne t'oblige à te priver pour le devenir.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Sans la capacité de partir, le pèlerinage n'est pas dû. Celui qui part quand même a accompli son obligation."
+    },
+    explication: "« Pour qui en est capable », dit le Coran à propos de ce voyage. Quatre mots, et beaucoup de cœurs apaisés. Tu n'as pas les moyens ? Ta santé te retient ? Tu ne dois rien, et tu n'as pas à en rougir. Ce qui compte, c'est ta situation d'aujourd'hui, dit al-Dasūqī. Tu n'es même pas obligé de mettre de côté, mois après mois, pour y arriver un jour. Le faire est beau ; ne pas le faire n'est pas une faute. Encore faut-il avoir le temps du voyage : si tu deviens capable trop tard dans l'année, ce sera pour la prochaine.",
+    aqwal: [
+      { auteur: "Al-Qarāfī (par al-Ḥaṭṭāb)", avis: "La capacité est la cause qui rend le pèlerinage obligatoire.", statut: "non_precise" },
+      { auteur: "La plupart des savants de l'école, comme Ibn Shās (par al-Ḥaṭṭāb)", avis: "Elle est une condition pour qu'il soit obligatoire.", statut: "non_precise" },
+      { auteur: "At-Talqīn (par al-Ḥaṭṭāb)", avis: "Elle est une condition pour qu'il soit bien accompli.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَالْمُعْتَبَرُ الِاسْتِطَاعَةُ الْحَالِيَّةُ », ce qui compte, c'est la capacité présente (al-Dasūqī).",
+    tarjih_hattab: "Dire que la capacité est une condition pour que le pèlerinage soit valable, « وَهُوَ ضَعِيفٌ », est un avis faible.",
+    tanbihat: [
+      "Cause ou condition, les deux premiers avis se rejoignent presque : sans capacité, pas d'obligation.",
+      "S'il ne reste plus assez de temps pour faire la route cette année, on n'est pas tenu de partir avant l'année suivante (Sanad)."
+    ],
+    divergences: [],
+    exemple: "Dans la cuisine, Ferdinand étale ses factures en éventail. « Tout le monde part, sauf moi », soupire-t-il. Sa voisine pose une tarte sur le radiateur. « Tu dois ton loyer, pas le pèlerinage. » Il relève la tête. « Vraiment ? » « Vraiment. Le jour où tu pourras, tu partiras. En attendant, mange. »",
+    erreurs_frequentes: [
+      "Se sentir coupable de ne pas partir quand on n'en a pas les moyens.",
+      "Se dire incapable par habitude, sans avoir jamais regardé ses comptes."
+    ],
+    termes: [
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." }
+    ],
+    quiz: [
+      { q: "Tu n'as pas les moyens de partir. Es-tu en faute ?", choix: ["Oui, si tes amis sont partis", "Non", "Oui, après quarante ans", "Oui"], bonne: 1, explication: "« وَمَنْ لَا اسْتِطَاعَةَ لَهُ لَا حَجَّ عَلَيْهِ » (Zarrūq, par al-Ḥaṭṭāb)." },
+      { q: "Es-tu obligé d'économiser chaque mois pour devenir capable de partir ?", choix: ["Non, mais c'est une belle idée", "Oui, dès la majorité", "Non, c'est même interdit", "Oui, un dixième de ton salaire"], bonne: 0, explication: "« لَا يَجِبُ عَلَيْهِ التَّوْفِيرُ وَالْجَمْعُ حَتَّى يَصِيرَ مُسْتَطِيعًا » (al-ʿAdawī)." },
+      { q: "Mise en situation : Marceline reçoit un héritage la veille de ʿArafa. Elle pourrait payer le voyage, mais n'arriverait plus à temps. Que dit la règle ?", choix: ["Elle est en faute", "Elle n'aura plus jamais à partir", "Elle n'est pas tenue de partir cette année", "Elle doit payer quelqu'un sur place"], bonne: 2, explication: "« فَلَا يَلْزَمُهُ الْحَجُّ فِي هَذِهِ السَّنَةِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "491" },
+    alertes: [
+      "Texte de Mawāhib (569/1041) : « مِنْهُمْ ابْنُ الْحَاجِبِ », parmi ceux qui parlent de validité ; lire « ابْنُ الْحَاجِّ », comme plus haut (569/1025) : Ibn al-Ḥājib vient d'être cité dans l'avis contraire (n° 2011).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 5–7 (Shamela 21604, pages 555–557) ; témoins : al-Kharashī et al-ʿAdawī (91/638–639) ; al-Mawwāq (21611/1079) ; ʿUlaysh (21614/714)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-02-02",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 2,
+    titre: "C'est-à-dire si l'on peut arriver là-bas sans peine extrême, en sécurité pour soi et pour ses biens",
+    titre_ar: "بِإِمْكَانِ الْوُصُولِ بِلَا مَشَقَّةٍ عَظُمَتْ وَأَمْنٍ عَلَى نَفْسٍ وَمَالٍ",
+    objectif: "Savoir ce que veut dire « être capable » de partir.",
+    matn: "بِإِمْكَانِ الْوُصُولِ بِلَا مَشَقَّةٍ عَظُمَتْ وَأَمْنٍ عَلَى نَفْسٍ وَمَالٍ",
+    regle_pratique: "Être capable, c'est pouvoir arriver là-bas sans une peine extrême pour toi, sans danger pour ta vie, et sans craindre que l'on te dépouille. Aucune somme n'est fixée : cela dépend de chacun.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Si la peine est trop grande ou la route dangereuse, le pèlerinage n'est pas dû."
+    },
+    explication: "On demanda à Mālik si « être capable » voulait dire avoir des provisions et une monture. « Non, par Dieu ! C'est ce que les gens peuvent. » L'un a tout ce qu'il faut et ne tient pas debout ; l'autre part à pied et arrive en chantant. Regarde donc ta situation à toi. Un peu de fatigue ? Tout voyage en donne : ce n'est pas une excuse. Une peine hors du commun, pour ton âge ou ton état ? C'en est une. La route n'est pas sûre ? S'il en existe une autre, même plus longue, tu la prends. Quant au petit voleur que l'on évite en surveillant son sac, il ne dispense de rien.",
+    aqwal: [
+      { auteur: "Mālik (par al-Ḥaṭṭāb)", avis: "La capacité, c'est ce que chacun peut ; rien ne le dit mieux que le verset.", statut: "mashhur" },
+      { auteur: "Saḥnūn et Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "C'est avoir des provisions et une monture, pour celui qui habite loin.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Si l'autre route est trop dure, ou dangereuse elle aussi, le pèlerinage n'est plus dû.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la peine qui dispense est celle qui « خَرَجَتْ عَنْ الْمُعْتَادِ بِالنِّسْبَةِ لِلشَّخْصِ », sort de l'ordinaire pour cette personne (al-Dardīr).",
+    tarjih_hattab: "Le chef d'État dont le départ livrerait son peuple au désordre ou à l'ennemi : « فَالظَّاهِرُ أَنَّهُ غَيْرُ مُسْتَطِيعٍ », il n'est pas considéré comme capable.",
+    tanbihat: [
+      "Des savants d'autrefois disaient le pèlerinage impossible depuis le Maghreb, tant la route était dangereuse. Ibn al-ʿArabī s'en étonnait : les mêmes traversaient les mers pour leurs affaires !"
+    ],
+    divergences: [
+      "Al-Dasūqī ajoute une mise en garde : on n'a pas le droit d'aider quelqu'un d'incapable à partir avec une somme qui ne lui suffira pas."
+    ],
+    exemple: "« J'ai la hanche en plastique et soixante-dix-huit ans », annonce Raymonde au médecin. « Je peux ? » Il regarde ses examens, lui fait monter trois marches, prend sa tension. « Avec un fauteuil pour les longues distances, oui. » Raymonde se tourne vers son fils, triomphante. « Tu vois ? Prends les billets. Et de la crème solaire. »",
+    erreurs_frequentes: [
+      "Se dire incapable à la première fatigue.",
+      "Partir malgré un danger sérieux pour sa santé ou sa vie."
+    ],
+    termes: [
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." },
+      { ar: "مَشَقَّة", translit: "machaqqa", def: "Difficulté, peine ; selon son degré, elle fait tomber ou non une obligation." }
+    ],
+    quiz: [
+      { q: "Quelle peine dispense du pèlerinage ?", choix: ["Une peine hors du commun pour toi", "L'ennui de l'avion", "Le décalage horaire", "La fatigue de n'importe quel voyage"], bonne: 0, explication: "« وَلَا عِبْرَةَ بِمُطْلَقِ الْمَشَقَّةِ فَإِنَّ السَّفَرَ لَا يَخْلُو عَنْهَا » (al-Kharashī)." },
+      { q: "La route habituelle est fermée, mais une autre, plus longue, est sûre. Que fais-tu ?", choix: ["Tu envoies quelqu'un", "Tu es dispensé pour toujours", "Tu prends l'autre route", "Tu attends dix ans"], bonne: 2, explication: "« فَإِنْ كَانَتْ لَهُ طَرِيقٌ أُخْرَى لَمْ يَسْقُطْ الْوُجُوبُ وَإِنْ كَانَتْ أَبْعَدَ » (aṭ-Ṭirāz, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Edmond a l'argent, mais une maladie grave du cœur. Son médecin lui interdit tout voyage. Que dit la règle ?", choix: ["Il doit partir, puisqu'il a l'argent", "Il est en faute", "Il doit partir à pied", "Il n'est pas tenu de partir"], bonne: 3, explication: "« الرَّجُلُ يَجِدُ الزَّادَ وَالرَّاحِلَةَ وَلَا يَقْدِرُ عَلَى الْمَسِيرِ » (Mālik, par al-Ḥaṭṭāb) : avoir l'argent ne suffit pas." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "491–495" },
+    alertes: [
+      "Texte de Mawāhib (569/1043) : « مِنْ عُذْرٍ », « par crainte d'une excuse » ; lire « مِنْ عَدُوٍّ », « d'un ennemi », comme quelques lignes plus bas (n° 2012).",
+      "Texte de Mawāhib (569/1044) : « بَيْنَ الْمُدَوَّنَةِ وَغَيْرِهَا » ; lire « الْمَدِينَةِ », « entre Médine et les autres villes », dont parle la phrase précédente (n° 2013).",
+      "Texte d'al-Dasūqī (21604/556), sur le petit voleur : « لَا يُمْكِنُ دَفْعُهُ », « on ne peut pas l'écarter » ; le sens demande le contraire : « on peut l'écarter en montant la garde » (ʿUlaysh, al-Ḥaṭṭāb) (n° 2014).",
+      "Les textes ne parlent ni des visas, ni des quotas, ni des certificats médicaux. Pour la santé, on demande l'avis d'un médecin.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 6 (Shamela 21604, page 556) ; témoins : al-Kharashī (91/638) ; al-Mawwāq (21611/1079–1081) ; ʿUlaysh (21614/714)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-02-03",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 3,
+    titre: "Une petite somme prise injustement sur la route ne dispense pas de partir",
+    titre_ar: "إلَّا لِأَخْذِ ظَالِمٍ مَا قَلَّ لَا يَنْكُثُ عَلَى الْأَظْهَرِ",
+    objectif: "Savoir si une taxe injuste, en route, dispense de partir.",
+    matn: "إلَّا لِأَخْذِ ظَالِمٍ مَا قَلَّ لَا يَنْكُثُ عَلَى الْأَظْهَرِ",
+    regle_pratique: "On te réclame injustement de l'argent sur la route ? Si la somme est petite pour toi, et que l'on ne te la redemandera pas, tu pars quand même. Si elle est lourde, ou si cela risque de recommencer, tu n'es pas tenu de partir.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Une petite perte de ce genre ne dispense pas du pèlerinage."
+    },
+    explication: "Imagine une barrière, un homme en armes, une main tendue. C'est injuste, bien sûr. Mais faut-il renoncer pour si peu ? Al-Abharī compare avec l'eau des ablutions : si l'eau est vendue à un prix raisonnable, tu l'achètes ; à un prix écrasant, non. « Petit » se mesure à ta bourse, pas à la somme : une pièce ruine l'un, dix pièces ne gênent pas l'autre. Deux cas font tomber l'obligation. La somme est lourde pour toi. Ou l'homme est connu pour revenir à la charge, ou tu n'en sais rien. Et le guide, et ceux qui protègent le convoi ? Rien à voir : ceux-là travaillent, et tu les paies.",
+    aqwal: [
+      { auteur: "Al-Abharī (par al-Mawwāq)", avis: "Pour une somme légère, le pèlerinage reste dû ; pour une somme lourde, non.", statut: "rajih" },
+      { auteur: "Des savants de l'école (par al-Mawwāq, d'après Ibn al-Qaṣṣār)", avis: "S'il faut payer un puissant injuste, le pèlerinage n'est plus dû.", statut: "qawl" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Un homme aisé n'est pas dispensé pour un dinar de moins.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَلَا يَسْقُطُ الْحَجُّ عَلَى الْأَظْهَرِ », le pèlerinage reste dû, selon l'avis le plus clair (al-Dardīr).",
+    tarjih_hattab: "« Petit » veut dire : qui n'écrase pas celui qui paie. « هُوَ ظَاهِرُ عِبَارَةِ الْأَكْثَرِ وَهُوَ الظَّاهِرُ », c'est ce que disent la plupart, et c'est le plus clair.",
+    tanbihat: [
+      "Le salaire du guide, et celui des gardes qui protègent les pèlerins, ne dispensent pas de partir : c'est un travail, pas une injustice."
+    ],
+    divergences: [
+      "Khalīl attribue cet avis à Ibn Rushd. Ibn Ghāzī et al-Mawwāq ne l'ont pas trouvé chez lui. Al-Ḥaṭṭāb a découvert une réponse d'Ibn Rushd, rapportée par al-Burzulī, qui lui donne raison.",
+      "Si l'on ignore si l'homme recommencera, al-Ajhūrī ne dispense pas de partir. ʿUlaysh répond qu'il n'apporte aucun texte."
+    ],
+    exemple: "À la frontière, un homme sans badge réclame « une petite contribution » pour les valises. Sidonie connaît le tarif : le prix d'un café. Elle soupire. « C'est du vol. » « Oui », dit son mari. Elle regarde la route, derrière la barrière, puis le ciel. « On ne va pas rater La Mecque pour un café. »",
+    erreurs_frequentes: [
+      "Renoncer au pèlerinage pour une somme sans importance.",
+      "Appeler « injuste » le salaire normal d'un guide ou d'une agence."
+    ],
+    termes: [
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." }
+    ],
+    quiz: [
+      { q: "En route, on te prendra injustement une somme très légère pour toi, une seule fois. Es-tu dispensé ?", choix: ["Seulement pour la ʿoumra", "Oui, si tu es fâché", "Non", "Oui"], bonne: 2, explication: "« وَإِنْ كَانَ شَيْئًا قَرِيبًا فَالْحَجُّ وَاجِبٌ عَلَيْهِ » (al-Abharī, par al-Mawwāq)." },
+      { q: "Comment sait-on si la somme est « petite » ?", choix: ["Elle l'est toujours", "En regardant un tarif officiel", "Elle l'est au-dessous d'un dinar", "En la comparant à ce que l'on possède"], bonne: 3, explication: "« قَلِيلًا بِالنِّسْبَةِ إلَى الْمَأْخُوذِ مِنْهُ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : sur la seule route possible, des hommes armés dépouillent les voyageurs, plusieurs fois de suite. Que dit la règle à Hugues ?", choix: ["Il n'est pas tenu de partir", "Il doit partir et tout donner", "Il doit emprunter pour payer", "Il doit partir seul, la nuit"], bonne: 0, explication: "« فَإِنْ عَلِمَ أَنَّهُ يَنْكُثُ أَوْ جَهِلَ سَقَطَ وُجُوبُ الْحَجِّ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "495–498" },
+    alertes: [
+      "Texte de Mawāhib (569/1043), citant ash-Shāmil : « كَأَخْذِهِ مَالًا يُجْحِفُ », « une somme écrasante » ; lire « مَا لَا يُجْحِفُ », « ce qui n'écrase pas » (n° 2015). Le sens s'inverse.",
+      "Les textes parlent de brigands et de péages anciens, non des frais officiels d'aujourd'hui (visa, taxes). La fiche n'encourage personne à verser un pot-de-vin : on respecte la loi des pays traversés.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 6 (Shamela 21604, page 556) ; témoins : al-Kharashī et al-ʿAdawī (91/638–639) ; al-Mawwāq (21611/1081–1082) ; ʿUlaysh (21614/714–716)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-02-04",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 4,
+    titre: "On peut être capable sans provisions ni monture, si l'on vit de son métier et que l'on peut marcher",
+    titre_ar: "وَلَوْ بِلَا زَادٍ وَرَاحِلَةٍ لِذِي صَنْعَةٍ تَقُومُ بِهِ وَقَدَرَ عَلَى الْمَشْيِ",
+    objectif: "Savoir si l'on doit partir sans argent d'avance ni moyen de transport.",
+    matn: "وَلَوْ بِلَا زَادٍ وَرَاحِلَةٍ لِذِي صَنْعَةٍ تَقُومُ بِهِ وَقَدَرَ عَلَى الْمَشْيِ",
+    regle_pratique: "Tu n'as pas d'argent d'avance, mais ton métier peut te nourrir en route ? Tu n'as pas de monture, mais tu peux marcher jusque là-bas ? Alors tu es capable, et tu pars.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Si le métier ne suffit pas, ou si l'on ne peut pas marcher, voir la fiche 04b."
+    },
+    explication: "Un coiffeur a ses ciseaux, un menuisier ses outils, un tailleur son aiguille. À chaque étape, il y a des cheveux à couper et des vêtements à recoudre. Pour ces gens-là, le métier remplace les provisions, et les jambes remplacent la monture. Deux limites, tout de même. Le métier doit rapporter assez, et il ne doit pas humilier celui qui l'exerce. La marche doit être possible sans peine extrême. Aujourd'hui, qui part à pied depuis Lyon, son rabot sur l'épaule ? Presque personne. Mais l'idée demeure : être capable ne veut pas dire être riche. Regarde ce que tu sais faire, pas seulement ce que tu possèdes.",
+    aqwal: [
+      { auteur: "Avis répandu (par al-Ḥaṭṭāb)", avis: "Celui que son métier nourrit et qui peut marcher doit partir, sans provisions ni monture.", statut: "mashhur" },
+      { auteur: "Saḥnūn et Ibn Ḥabīb (par al-Ḥaṭṭāb)", avis: "Il faut avoir des provisions et une monture.", statut: "qawl" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Peu importe que l'on n'ait pas l'habitude de marcher.", statut: "non_precise" },
+      { auteur: "Al-Bājī et le Qāḍī ʿAbd al-Wahhāb (par al-Ḥaṭṭāb)", avis: "Il faut avoir l'habitude de marcher.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « لِذِي صَنْعَةٍ تَقُومُ بِهِ لَا تُزْرِي بِهِ », pour celui qui a un métier qui le nourrit sans l'humilier (al-Dardīr).",
+    tarjih_hattab: "Le transport coûte plus cher que d'habitude, mais tu peux payer ? « لَزِمَهُ ذَلِكَ », tu y es tenu, d'après ce qu'al-Ḥaṭṭāb comprend des savants de l'école.",
+    tanbihat: [
+      "Celui qui peut marcher une partie de la route et trouver un transport pour le reste est capable (aṭ-Ṭirāz).",
+      "Il faut aussi trouver de l'eau aux étapes habituelles. Ibn ʿArafa raconte que la plupart de ses maîtres n'ont pas fait le pèlerinage à cause de cela."
+    ],
+    divergences: [
+      "Khalīl ne dit pas si la marche doit être habituelle. Al-Dasūqī rapporte les deux avis, sans trancher."
+    ],
+    exemple: "Baptiste répare des téléphones. Il a une petite trousse, vingt tournevis minuscules, et presque rien à la banque. « Je pars quatre mois, par la route », annonce-t-il. « Et tu vivras de quoi ? » Il secoue la trousse, qui tinte. « Tu as déjà vu une ville sans écran cassé ? »",
+    erreurs_frequentes: [
+      "Croire que seuls les riches sont concernés.",
+      "Partir en comptant sur un métier dont personne n'aura besoin."
+    ],
+    termes: [
+      { ar: "رَاحِلَة", translit: "râḥila", def: "Monture de voyage." },
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce qui peut remplacer les provisions, d'après l'avis répandu ?", choix: ["Le jeûne", "Un métier qui te nourrit en route", "Un bon ami", "La chance"], bonne: 1, explication: "« وَصَنْعَتُهُ تَقُومُ مَقَامَ الزَّادِ » (al-Kharashī)." },
+      { q: "Ton métier te nourrirait en route, mais dans des conditions humiliantes pour toi. Es-tu tenu de partir ainsi ?", choix: ["Non", "Oui, l'humiliation rapproche de Dieu", "Oui, si tu es jeune", "Oui, mais seulement à pied"], bonne: 0, explication: "« أَنْ لَا تَزْرِيَ بِهِ » (al-Ḥaṭṭāb) : c'est une condition du métier dont on parle." },
+      { q: "Mise en situation : Gwenaëlle peut faire la moitié du trajet à pied, et trouve un transport abordable pour l'autre moitié. Est-elle « capable », si elle voyage en sécurité ?", choix: ["Non, il faut tout faire en voiture", "Oui, à condition que cette marche ne soit pas une longue route : pour une femme, la règle est différente", "Non, il faut tout faire à pied", "Oui, sans aucune réserve"], bonne: 1, explication: "« إلَّا فِي بَعِيدِ مَشْيٍ » (Khalīl) : la fiche 12 dira ce qui change pour la femme quand la marche est longue." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "498–500" },
+    alertes: [
+      "« ص » de Mawāhib : « الَّذِي لَهُ صَنْعَةٌ » ; al-Mawwāq : « كَذِي صَنْعَةٍ » ; la fiche suit « لِذِي صَنْعَةٍ » (al-Dardīr, ʿUlaysh) (n° 1968).",
+      "Texte d'al-Kharashī (91/639) : « الْقَاضِي عِيَاضٌ … اعْتِبَارَهُ » ; il s'agit du Qāḍī ʿAbd al-Wahhāb, qui demande « اعْتِيَادَهُ », « l'habitude » de marcher (al-Ḥaṭṭāb, al-Dasūqī) (n° 2016).",
+      "Texte de ʿUlaysh (21614/716) : « وَلَوْ لَمْ يُعِدْ الْمَشْيَ », « même s'il ne refait pas la marche » ; lire « يَعْتَدْ », « même s'il n'en a pas l'habitude » (n° 2017).",
+      "Les frontières, les visas et le droit de travailler à l'étranger ne sont pas traités par ces textes : ils comptent aujourd'hui dans la capacité de partir, et l'on se renseigne.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 6 (Shamela 21604, page 556) ; témoins : al-Kharashī et al-ʿAdawī (91/639) ; al-Mawwāq (21611/1082) ; ʿUlaysh (21614/716)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-02-04b",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 4,
+    titre: "Comme l'aveugle qui a un guide ; sinon, ce qui manque dispense de partir",
+    titre_ar: "كَأَعْمَى بِقَائِدٍ وَإِلَّا اُعْتُبِرَ الْمَعْجُوزُ عَنْهُ مِنْهُمَا",
+    objectif: "Savoir si un handicap dispense du pèlerinage.",
+    matn: "كَأَعْمَى بِقَائِدٍ وَإِلَّا اُعْتُبِرَ الْمَعْجُوزُ عَنْهُ مِنْهُمَا",
+    regle_pratique: "Un handicap ne dispense pas toujours. L'aveugle qui a un guide, et de quoi faire le voyage, est capable de partir. Mais s'il te manque l'essentiel, argent ou moyen de te déplacer, tu n'es pas tenu de partir.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "S'il manque l'argent, ou le moyen d'arriver, le pèlerinage n'est pas dû."
+    },
+    explication: "L'école ne regarde pas d'abord ce qui manque au corps. Elle demande : peux-tu y arriver, sans peine extrême ? Un aveugle avec un guide, même payé ; un homme à qui il manque une main ou une jambe ; un sourd, « à plus forte raison », dit al-Ḥaṭṭāb. Si tu peux, l'invitation est aussi pour toi. Et si une selle ordinaire te fait trop souffrir ? Sanad répond : alors c'est une litière qu'il te faut, et si elle ne suffit pas, une litière couverte. Autrement dit, on compte avec l'équipement dont toi, tu as besoin. Il n'est pas à ta portée ? Alors tu n'es pas tenu de partir, et tu n'as rien à te reprocher.",
+    aqwal: [
+      { auteur: "Ibn ʿArafa (par al-Mawwāq)", avis: "L'aveugle capable d'arriver avec un guide est « capable ».", statut: "non_precise" },
+      { auteur: "Al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Celui qui a un handicap, mais peut voyager sur une monture et payer quelqu'un pour l'aider, doit partir.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "S'il souffre trop sur une selle, on demande qu'il ait un transport plus confortable.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَأَيُّهُمَا عَجَزَ عَنْهُ لَمْ يَكُنْ مُسْتَطِيعًا », celui à qui manque l'une des deux choses, provisions ou transport, n'est pas capable (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Il peut manquer l'argent, le transport, ou les deux : dans les trois cas, c'est ce qui manque qui décide."
+    ],
+    divergences: [
+      "L'aveugle doit-il avoir de l'argent, ou suffit-il qu'il puisse demander l'aumône ? Al-Dasūqī demande de l'argent ; al-Lakhmī accepte le second cas.",
+      "Pour la femme aveugle, faire la route à pied avec un guide n'est pas demandé, et c'est même déconseillé (al-Dasūqī, d'après al-ʿAdawī)."
+    ],
+    exemple: "« Décris-moi », demande Clovis, la main sur l'épaule de son cousin. « Il y a du monde. Beaucoup. Du blanc partout. Devant, la Kaʿba. » Clovis, aveugle depuis l'enfance, lève le visage. Il écoute les pas, les voix, les pigeons. « Tu pleures ? » demande le cousin. « Continue de décrire, au lieu de poser des questions. »",
+    erreurs_frequentes: [
+      "Décider à la place d'une personne handicapée qu'elle ne peut pas partir.",
+      "Faire honte à celui dont l'état ne le permet vraiment pas."
+    ],
+    termes: [
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." },
+      { ar: "مَشَقَّة", translit: "machaqqa", def: "Difficulté, peine ; selon son degré, elle fait tomber ou non une obligation." }
+    ],
+    quiz: [
+      { q: "Un homme aveugle a de l'argent et un guide. Le pèlerinage lui est-il demandé ?", choix: ["Seulement si le guide est son fils", "Non, jamais", "Seulement la ʿoumra", "Oui"], bonne: 3, explication: "« قُدْرَةُ أَعْمَى عَلَى وُصُولِهِ بِقَائِدٍ اسْتِطَاعَةٌ » (Ibn ʿArafa, par al-Mawwāq)." },
+      { q: "Tu souffres trop dans un transport ordinaire, et tu as les moyens d'un transport adapté. Que dit la règle ?", choix: ["Tu es dispensé", "Tu es capable, avec ce transport", "Tu dois supporter la douleur", "Tu dois marcher"], bonne: 1, explication: "« اُعْتُبِرَ فِي حَقِّهِ وُجُودُ الْمَحْمَلِ وَالْقُدْرَةِ عَلَيْهِ » (al-Ḥaṭṭāb) : on tient compte du transport qu'il lui faut." },
+      { q: "Mise en situation : Apolline ne se déplace qu'avec un fauteuil électrique et une aide à plein temps. Le voyage adapté dépasse de loin ses moyens. Que dit la règle ?", choix: ["Elle est en faute", "Elle doit partir sans fauteuil", "Elle doit s'endetter", "Elle n'est pas tenue de partir"], bonne: 3, explication: "« فَأَيُّهُمَا عَجَزَ عَنْهُ فَلَا يَجِبُ عَلَيْهِ الْحَجُّ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "498–500" },
+    alertes: [
+      "Les textes parlent de selles et de litières ; les fauteuils roulants et les transports adaptés d'aujourd'hui n'y sont pas. La fiche applique ce que dit Sanad du transport dont chacun a besoin.",
+      "Pour un cas personnel, on demande l'avis d'un savant et d'un médecin.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 6–7 (Shamela 21604, pages 556–557) ; témoins : al-Kharashī et al-ʿAdawī (91/639) ; al-Mawwāq (21611/1082–1083) ; ʿUlaysh (21614/716)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-02-05",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 5,
+    titre: "L'argent tiré de la vente d'un esclave (droit ancien)",
+    titre_ar: "وَإِنْ بِثَمَنِ وَلَدِ زِنًا",
+    objectif: "Comprendre une règle ancienne, et ce qu'elle nous apprend sur l'enfant né hors mariage.",
+    matn: "وَإِنْ بِثَمَنِ وَلَدِ زِنًا",
+    regle_pratique: "Autrefois, l'argent de la vente d'un esclave servait à payer le voyage, même si cet esclave était né hors mariage. L'esclavage a disparu, et cette règle avec lui. Reste une leçon : un enfant ne porte pas la faute de ses parents.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Droit ancien : cette règle ne s'applique plus."
+    },
+    explication: "Pourquoi Khalīl parle-t-il de cela ? Parce que certains auraient pu croire cet argent « sali » par la naissance de l'enfant. L'école répond non. La faute appartient aux parents ; l'enfant n'y est pour rien. Nous ne vendons plus personne, et c'est heureux. Mais il y a encore des gens pour murmurer dans le dos d'un enfant sans père connu. Al-Ḥaṭṭāb rapporte la parole de ʿUmar : honorez-le, et soyez bons avec lui. Et celle d'Ibn ʿAbbās : c'est un serviteur de Dieu comme un autre. S'il fait le bien, il en est récompensé.",
+    aqwal: [
+      { auteur: "Mālik (par al-Ḥaṭṭāb)", avis: "Interrogé sur le pèlerinage payé avec cet argent : « Il n'y a pas de mal à cela » (droit ancien).", statut: "non_precise" },
+      { auteur: "ʿUmar (an-Nawādir, par al-Ḥaṭṭāb)", avis: "Honorez l'enfant né hors mariage, et soyez bons avec lui.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbbās (par al-Ḥaṭṭāb)", avis: "C'est un serviteur parmi les serviteurs de Dieu : récompensé s'il fait le bien, puni s'il fait le mal.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, pour la règle ancienne : cet argent est licite, « لَا شُبْهَةَ فِيهِ », sans aucun doute (al-Dasūqī, d'après al-Ḥaṭṭāb).",
+    tarjih_hattab: "Celui qui n'avait que cet argent devait partir avec : « وَهُوَ الظَّاهِرُ » (droit ancien).",
+    tanbihat: [
+      "Des paroles très dures circulent sur ces enfants. Ibn Rushd explique qu'on ne les prend pas au pied de la lettre : « وَلَيْسَتْ الْأَحَادِيثُ عَلَى ظَاهِرِهَا ». ʿĀʾicha disait que la plus connue visait un homme précis, qui faisait du mal au Prophète."
+    ],
+    divergences: [
+      "Al-Bisāṭī aurait préféré que Khalīl évite une expression aussi rude dans le livre du pèlerinage. Al-Ḥaṭṭāb défend Khalīl."
+    ],
+    exemple: "« Il paraît que son père n'est pas son père », chuchote une femme à la sortie de l'école. Rosalie, qui range les vélos, se redresse. « Il paraît surtout que ce petit a partagé son goûter toute la semaine. » Silence. L'enfant passe, le cartable de travers. « Bonjour, madame Rosalie ! » « Bonjour, mon grand. »",
+    erreurs_frequentes: [
+      "Faire porter à un enfant la honte de sa naissance.",
+      "Répéter une parole blessante sur ces enfants sans savoir ce que les savants en ont dit."
+    ],
+    termes: [
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." }
+    ],
+    quiz: [
+      { q: "Un enfant né hors mariage porte-t-il la faute de ses parents ?", choix: ["Oui", "Oui, jusqu'à ses vingt ans", "Non", "Oui, si on ignore qui est son père"], bonne: 2, explication: "« لِأَنَّهُ لَا يُؤْخَذُ بِمَا اقْتَرَفَهُ أَبَوَاهُ » (Ibn Rushd, par al-Ḥaṭṭāb)." },
+      { q: "Que disait ʿUmar à propos de ces enfants ?", choix: ["N'en parlez jamais", "Tenez-les à l'écart", "Donnez-leur un autre nom", "Honorez-les et soyez bons avec eux"], bonne: 3, explication: "« أَكْرِمُوا وَلَدَ الزِّنَا وَأَحْسِنُوا إلَيْهِ » (ʿUmar, an-Nawādir, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : à table, un oncle dit que Séraphin « vaut moins que les autres », à cause de sa naissance. Que lui réponds-tu ?", choix: ["Que Dieu le jugera sur ce qu'il fait, comme tout le monde", "Qu'il a raison", "Que l'on ne peut pas savoir", "Que cela dépend de sa mère"], bonne: 0, explication: "« إنْ أَحْسَنَ جُوزِيَ وَإِنْ أَسَاءَ عُوقِبَ » (Ibn ʿAbbās, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "500–502" },
+    alertes: [
+      "Règle de droit ancien, liée à l'esclavage, aujourd'hui disparu. La fiche garde ce qui parle encore au lecteur ; ce choix est un choix de rédaction.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 7 (Shamela 21604, page 557) ; témoins : al-Kharashī (91/639) ; al-Mawwāq (21611/1083) ; ʿUlaysh (21614/716–717)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-02-06",
+    kitab: "haj", bab: "01", fasl: "02", ordre: 6,
+    titre: "On vend, s'il le faut, ce qu'un homme en faillite devrait vendre",
+    titre_ar: "أَوْ مَا يُبَاعُ عَلَى الْمُفَلَّسِ",
+    objectif: "Savoir si l'on doit vendre des biens pour partir.",
+    matn: "أَوْ مَا يُبَاعُ عَلَى الْمُفَلَّسِ",
+    regle_pratique: "Tu n'as pas la somme sur ton compte, mais tu possèdes des biens : un terrain, un véhicule, du bétail, des objets de valeur ? Tu en vends assez pour partir. On vend ce que l'on vendrait à un homme en faillite pour payer ses dettes.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui a de tels biens est capable, même sans argent disponible."
+    },
+    explication: "« Je n'ai pas d'argent » : est-ce bien vrai ? Al-Ḥaṭṭāb fait la liste avec toi. Un terrain, une bâtisse, des bêtes, un cheval, des armes de prix, et jusqu'aux livres de science, même si tu t'en sers. Al-Kharashī ajoute la belle tenue du vendredi, si elle vaut une fortune. L'idée est simple : si un juge pouvait vendre ce bien pour rembourser quelqu'un, il peut aussi payer ta dette envers Dieu. Cette règle suit l'avis que l'on part dès que l'on peut. Elle ne va pas jusqu'à te mettre en danger, toi ou les tiens : la fiche suivante fixe cette limite.",
+    aqwal: [
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "Celui qui n'a pas d'argent liquide, mais des biens, vend pour le pèlerinage ce que l'on vendrait pour ses dettes.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (par al-Ḥaṭṭāb)", avis: "Dieu l'oblige à vendre pour le pèlerinage ce que l'autorité vendrait pour ses dettes.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : le pèlerinage est dû, même avec le prix de ce que l'on vend au failli, « مِنْ مَاشِيَةٍ وَعَقَارٍ وَكُتُبِ عِلْمٍ وَنَحْوِهَا » : bétail, terrains et bâtisses, livres de science, et autres (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Cette règle repose sur l'avis qu'il faut partir dès que l'on peut (voir la fiche 02 de la première partie)."
+    ],
+    divergences: [
+      "Faut-il vendre aussi les outils de son métier ? Al-Kharashī rapporte que les savants hésitent."
+    ],
+    exemple: "Dans le garage de Norbert dort une moto de collection, sous un drap. Il la fait briller chaque dimanche ; il ne roule jamais avec. « Je n'ai pas les moyens de partir », répète-t-il. Son petit-fils soulève un coin du drap. « Papi, ça vaut combien, ça ? » Norbert ouvre la bouche. La referme. Le chrome lui renvoie son reflet.",
+    erreurs_frequentes: [
+      "Se dire sans moyens en oubliant ce que l'on possède.",
+      "Vendre dans la précipitation ce dont dépend la sécurité de sa famille."
+    ],
+    termes: [
+      { ar: "مُفْلِس", translit: "mouflis", def: "Failli : celui dont les dettes dépassent les biens, et dont on vend les biens pour payer les créanciers." },
+      { ar: "اِسْتِطَاعَة", translit: "istitâʿa", def: "Capacité de partir : pouvoir arriver à La Mecque sans peine extrême, en sécurité pour soi et pour ses biens." }
+    ],
+    quiz: [
+      { q: "Tu n'as presque rien à la banque, mais un terrain qui ne te sert pas. Es-tu capable de partir ?", choix: ["Oui, mais seulement pour une ʿoumra", "Non, un terrain ne se vend pas", "Oui, en le vendant", "Non, il faut de l'argent liquide"], bonne: 2, explication: "« فَيَلْزَمُهُ أَنْ يَبِيعَ مِنْ عُرُوضِهِ لِلْحَجِّ مَا يُبَاعُ عَلَيْهِ فِي الدَّيْنِ » (Ibn Shās, par al-Mawwāq)." },
+      { q: "Quel est le point de comparaison choisi par Khalīl ?", choix: ["Ce que l'on vend à un homme en faillite", "Ce que l'on offre à un mariage", "Ce que l'on lègue à ses enfants", "Ce que l'on donne en zakât"], bonne: 0, explication: "« أَوْ مَا يُبَاعُ عَلَى الْمُفَلَّسِ » (Khalīl)." },
+      { q: "Mise en situation : Violaine collectionne des bijoux anciens de grande valeur, qu'elle ne porte pas. Elle dit ne pas pouvoir s'offrir le pèlerinage. Que lui dis-tu ?", choix: ["Elle doit emprunter", "Quelques bijoux vendus suffiraient peut-être", "Elle doit d'abord tout donner", "Elle a raison, elle n'est pas capable"], bonne: 1, explication: "« لَيْسَ مِنْ شُرُوطِ الِاسْتِطَاعَةِ أَنْ يَكُونَ عِنْدَهُ مِنْ الدَّنَانِيرِ أَوْ الدَّرَاهِمِ مَا يَصْرِفُهُ » (al-Ḥaṭṭāb) : il n'est pas exigé d'avoir la somme en argent." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "502" },
+    alertes: [
+      "Trois témoins écrivent « الْمُفْلِسِ » ; la fiche suit « الْمُفَلَّسِ » (« ص » de Mawāhib, al-Dardīr) : celui dont un juge a vendu les biens. ʿUlaysh l'épelle ainsi dans son commentaire.",
+      "Ces pages ne disent rien de précis sur le seul logement d'une famille, ni sur la voiture nécessaire au travail. Pour un cas personnel, on demande l'avis d'un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 7 (Shamela 21604, page 557) ; témoins : al-Kharashī (91/639) ; al-Mawwāq (21611/1084–1085) ; ʿUlaysh (21614/717)."
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-352 */
 ]);
