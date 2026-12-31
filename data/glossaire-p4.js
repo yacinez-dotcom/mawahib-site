@@ -1,11 +1,17 @@
-/* Données — Glossaire global, partie 4 — v1.0 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.1 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
-   v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01). */
+   v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
+   v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
   { ar: "عُمْرَة", translit: "ʿoumra", def: "Visite de la Kaʿba : les sept tours et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage, sans se tenir à ʿArafa." },
   { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
-  { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." }
+  { ar: "مِيقَات", translit: "mîqât", def: "Lieu, ou moment, fixé pour entrer en état de pèlerinage." },
+  /* Unité 351 */
+  { ar: "الْوُقُوفُ بِعَرَفَةَ", translit: "al-wouqoûfou bi-ʿarafa", def: "Fait de se tenir à ʿArafa au moment fixé : sans cela, pas de pèlerinage." },
+  { ar: "مُزْدَلِفَة", translit: "mouzdalifa", def: "Mouzdalifa : lieu où les pèlerins passent la nuit après ʿArafa." },
+  { ar: "جَزَاءُ الصَّيْدِ", translit: "jazâ'ou ṣ-ṣayd", def: "Compensation due pour un animal sauvage tué en état de pèlerinage, ou dans le territoire sacré." },
+  { ar: "حَجَّةُ الْإِسْلَامِ", translit: "hajjatou l-islâm", def: "Le pèlerinage obligatoire, celui que l'on doit une fois dans sa vie." }
 /* FIN-GLOSSAIRE */
 ]);

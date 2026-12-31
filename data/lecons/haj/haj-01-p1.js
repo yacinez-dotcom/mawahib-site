@@ -1,10 +1,12 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 1 — v1.0
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 1 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 2 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : haj-01-01 (l'obligation du pèlerinage, et le pèlerinage des enfants).
    v1.0 : unité 350 — haj-01-01-01 à -07 (Mawāhib, t. 2, p. 465–482 ; al-Dardīr / al-Dasūqī, t. 2, p. 2–4)
           (2026-12-31) ; n° 1997 à 2003 ; témoins : al-Kharashī et al-ʿAdawī (91/634–637), al-Mawwāq (21611/1068–1072),
-          ʿUlaysh (21614/708–711). */
+          ʿUlaysh (21614/708–711).
+   v1.1 : unité 351 — haj-01-01-08 à -13b, et la synthèse haj-01-01-syn (Mawāhib, t. 2, p. 482–491 ; al-Dardīr /
+          al-Dasūqī, t. 2, p. 4–5) (2026-12-31) ; n° 2004 à 2010. Fin de la partie haj-01-01. */
 App.data.ajouterFiches([
   /* Unité 350 — haj-01-01-01 à -07 : l'obligation du pèlerinage, le pèlerinage des enfants */
   {
@@ -358,6 +360,374 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 3–4 (Shamela 21604, pages 553–554) ; témoins : al-Kharashī et al-ʿAdawī (91/636–637) ; ʿUlaysh (21614/711)."
     ],
     verification: "verifie"
-  }
+  },
   /* FIN-UNITE-350 */
+  /* Unité 351 — haj-01-01-08 à -13b et synthèse : l'enfant et ses proches, les conditions de l'obligation */
+  {
+    id: "haj-01-01-08",
+    kitab: "haj", bab: "01", fasl: "01", ordre: 8,
+    titre: "L'enfant arrêté ainsi n'a rien à rattraper ; l'esclave, si (droit ancien)",
+    titre_ar: "وَلَا قَضَاءَ بِخِلَافِ الْعَبْدِ",
+    objectif: "Savoir si l'enfant que l'on a arrêté doit refaire ce pèlerinage.",
+    matn: "وَلَا قَضَاءَ بِخِلَافِ الْعَبْدِ",
+    regle_pratique: "Ton enfant avait commencé sans ton accord, et tu as mis fin à son pèlerinage ? Il ne doit rien rattraper, ni maintenant, ni quand il sera grand.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien à rattraper pour l'enfant."
+    },
+    explication: "On ne demande pas à un enfant de réparer. Pourquoi ? Parce qu'il n'est pas encore tenu aux obligations, et que l'arrêt était dans son intérêt. L'affaire est close. Khalīl oppose aussitôt un autre cas, celui de l'esclave arrêté par son maître : lui doit refaire ce pèlerinage, une fois libre. C'est du droit ancien. Mais la même idée vaut pour l'épouse, disent al-Dardīr et ʿUlaysh. Elle commence un pèlerinage en plus sans l'accord de son mari, et il y met fin : elle le refera plus tard. Pour son pèlerinage obligatoire, c'est différent : là, il n'a pas le droit de l'arrêter.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "L'esclave arrêté par son maître rattrape ce pèlerinage (droit ancien).", statut: "mashhur" },
+      { auteur: "Ashhab et Saḥnūn (par al-Ḥaṭṭāb)", avis: "Il ne rattrape rien, comme l'enfant (droit ancien).", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : « وَلَا قَضَاءَ عَلَيْهِ إذَا حَلَّلَهُ ثُمَّ بَلَغَ », rien à rattraper s'il a été arrêté puis est devenu adulte (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La différence entre l'enfant et l'esclave : l'enfant n'est pas encore tenu aux obligations, l'esclave l'est."
+    ],
+    divergences: [
+      "Al-Dasūqī explique la différence autrement : on limite l'enfant pour son propre bien, alors que l'esclave et l'épouse le sont pour le droit de quelqu'un d'autre."
+    ],
+    exemple: "« Alors j'ai un pèlerinage à rendre ? » s'inquiète Théophile, neuf ans, le crâne fraîchement tondu. Il était entré en état de pèlerinage sans rien dire à personne. Hier, avec cette fièvre, son père a tout arrêté. « Tu ne dois rien à personne », dit celui-ci en lui tendant une gourde. Théophile passe la main sur sa tête. « Même pas les cheveux ? » « Même pas les cheveux. »",
+    erreurs_frequentes: [
+      "Faire porter à un enfant la dette d'un pèlerinage interrompu.",
+      "Confondre ce pèlerinage arrêté avec le pèlerinage obligatoire, qu'il devra faire une fois adulte."
+    ],
+    termes: [
+      { ar: "مُمَيِّز", translit: "moumayyiz", def: "Enfant doué de discernement, qui comprend ce qu'on lui dit et sait répondre." },
+      { ar: "بُلُوغ", translit: "bouloûgh", def: "Puberté : l'âge où l'on devient responsable des obligations." }
+    ],
+    quiz: [
+      { q: "Ton enfant avait commencé sans ton accord, et tu l'as arrêté. Que doit-il ?", choix: ["Rien", "Un mois de jeûne", "Un pèlerinage à rattraper", "Une bête à sacrifier"], bonne: 0, explication: "« فَلَا يَجِبُ عَلَيْهِ قَضَاؤُهُ لَا قَبْلَ الْبُلُوغِ وَلَا بَعْدَهُ » (al-Ḥaṭṭāb)." },
+      { q: "Une épouse entre en état de pèlerinage pour son pèlerinage obligatoire. Son mari peut-il y mettre fin ?", choix: ["Oui, toujours", "Oui, avant ʿArafa", "Oui, s'il paie le voyage", "Non"], bonne: 3, explication: "« وَأَمَّا إذَا أَحْرَمَتْ بِفَرْضٍ فَلَيْسَ لَهُ أَنْ يُحَلِّلَهَا مِنْهُ » (al-Dasūqī)." },
+      { q: "Mise en situation : à dix ans, Côme a vu son pèlerinage arrêté par sa mère. Il a maintenant vingt ans. Doit-il d'abord rattraper celui de ses dix ans ?", choix: ["Oui, avant tout autre", "Oui, mais seulement une ʿoumra", "Non, il fait simplement son pèlerinage obligatoire", "Oui, avec une compensation"], bonne: 2, explication: "« وَلَا قَضَاءَ » (Khalīl) : celui de l'enfance n'est pas à rattraper." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "482–483" },
+    alertes: [
+      "Le cas de l'esclave relève du droit ancien : la fiche le résume.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 4 (Shamela 21604, page 554) ; témoins : al-Kharashī (91/636–637) ; al-Mawwāq (21611/1074–1075) ; ʿUlaysh (21614/711)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-01-09",
+    kitab: "haj", bab: "01", fasl: "01", ordre: 9,
+    titre: "L'enfant fait lui-même tout ce qu'il peut ; pour le reste, l'adulte agit à sa place, quand c'est possible",
+    titre_ar: "وَأَمَرَهُ مَقْدُورَهُ وَإِلَّا نَابَ عَنْهُ إنْ قَبِلَهَا كَطَوَافٍ لَا كَتَلْبِيَةٍ وَرُكُوعٍ",
+    objectif: "Savoir ce que l'enfant fait lui-même, et ce que l'on fait pour lui.",
+    matn: "وَأَمَرَهُ مَقْدُورَهُ وَإِلَّا نَابَ عَنْهُ إنْ قَبِلَهَا كَطَوَافٍ لَا كَتَلْبِيَةٍ وَرُكُوعٍ",
+    regle_pratique: "Ton enfant fait lui-même tout ce qu'il peut. Il ne peut pas marcher ? Tu le portes pour les tours et les trajets. Il ne peut pas lancer les cailloux ? Tu les lances pour lui. La talbiya et la prière, elles, ne se font pas à sa place.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Ce que personne ne peut faire à sa place, comme la talbiya, tombe simplement."
+    },
+    explication: "Quatre cas, et l'on s'y retrouve toujours. Un : il y arrive seul, alors il le fait. Deux : il n'y arrive pas seul, mais on peut le faire avec lui, sur ton dos ou dans tes bras ; c'est le cas des tours de la Kaʿba. Trois : ce n'est pas possible non plus, mais un autre peut agir pour lui, comme pour les cailloux. Quatre : rien de tout cela, et l'acte tombe, sans rien à payer. Nul ne prie pour un autre. Un détail pratique, rapporté d'al-Qarāfī : fais d'abord tes propres tours, puis les siens. Pour les trajets entre Ṣafā et Marwa, une seule fois suffit pour vous deux. Et s'il parle, apprends-lui la talbiya !",
+    aqwal: [
+      { auteur: "Avis répandu (par al-Ḥaṭṭāb)", avis: "La talbiya et les deux rakʿas ne se font pas à la place de l'enfant.", statut: "mashhur" },
+      { auteur: "Ḥamdīs, d'après Ibn ʿAbd al-Ḥakam (par al-Ḥaṭṭāb)", avis: "Son responsable prie pour lui les deux rakʿas des tours.", statut: "qawl" },
+      { auteur: "Al-Qarāfī (par al-Mawwāq)", avis: "Celui qui porte l'enfant a déjà fait ses propres tours ; celui qui lance pour lui a déjà lancé les siens.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَأَمَرَهُ وَلِيُّهُ وُجُوبًا مَقْدُورَهُ », son responsable doit lui faire faire ce dont il est capable (al-Dardīr).",
+    tarjih_hattab: "Porter l'enfant, ce n'est pas le remplacer : il fait les tours avec toi. Al-Ḥaṭṭāb propose donc de parler de ce qui se fait « avec lui » : « فَعَلَ بِهِ كَالطَّوَافِ وَالسَّعْيِ ».",
+    tanbihat: [
+      "Pour les tours, l'enfant suit les mêmes conditions que tout le monde, comme être propre et couvert. Un tout-petit qui perd ses ablutions en route n'annule pas ses tours (Ibn Farḥūn).",
+      "Tout cela vaut aussi pour la personne qui a perdu durablement la raison (la Mudawwana)."
+    ],
+    divergences: [
+      "Khalīl donne les tours comme exemple de ce que l'on fait à la place de l'enfant. Al-Ḥaṭṭāb, al-Dardīr et ʿUlaysh trouvent l'exemple mal choisi : lancer les cailloux convient mieux."
+    ],
+    exemple: "Troisième tour. Iris, quatre ans, marche encore, la main dans celle de son père. Au cinquième, elle s'arrête net. « Mes jambes sont cassées. » Hop, sur les épaules. De là-haut, elle voit tout, et elle répète la talbiya une syllabe sur deux. Demain, il lancera les cailloux pour elle, après les siens.",
+    erreurs_frequentes: [
+      "Lancer d'abord les cailloux de l'enfant, puis les siens.",
+      "Prier à la place de son enfant."
+    ],
+    termes: [
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "تَلْبِيَة", translit: "talbiya", def: "Formule « labbayka Llâhoumma labbayk » que le pèlerin répète ; même règle que l'adhān pour le salut." }
+    ],
+    quiz: [
+      { q: "Ton enfant ne peut plus marcher pendant les tours de la Kaʿba. Que fais-tu ?", choix: ["Tu le portes", "Tu paies quelqu'un pour les faire chez lui", "Tu fais ses tours sans lui", "Tu les remplaces par une prière"], bonne: 0, explication: "« لَا بُدَّ أَنْ يُطَافَ بِهِ وَيَسْعَى مَحْمُولًا » (al-Ḥaṭṭāb)." },
+      { q: "Un bébé ne peut pas dire la talbiya. Que fais-tu ?", choix: ["Tu la dis pour lui", "Tu attends qu'il parle", "Tu sacrifies une bête", "Rien, elle tombe"], bonne: 3, explication: "« سَقَطَ حُكْمُ التَّلْبِيَةِ فِي حَقِّهِ » (aṭ-Ṭirāz, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Bastien doit lancer ses cailloux et ceux de sa fille de deux ans. Dans quel ordre ?", choix: ["Seulement les siens, les autres ne comptent pas", "Les siens, puis ceux de sa fille", "Ceux de sa fille, puis les siens", "Tous en même temps"], bonne: 1, explication: "« وَلَا يَرْمِي عَنْهُ إلَّا مَنْ رَمَى عَنْ نَفْسِهِ » (al-Qarāfī, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "483–484" },
+    alertes: [
+      "« ص » de Mawāhib : « مَقْدُورُهُ » et « قَبْلَهَا » (« avant elle ») ; la fiche suit « مَقْدُورَهُ » et « قَبِلَهَا », « si l'acte accepte que l'on agisse pour lui » (tous les autres) (n° 1964).",
+      "Les textes ne parlent pas des poussettes ni des fauteuils roulants.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 4 (Shamela 21604, page 554) ; témoins : al-Kharashī et al-ʿAdawī (91/637) ; al-Mawwāq (21611/1075–1076) ; ʿUlaysh (21614/711–712)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-01-10",
+    kitab: "haj", bab: "01", fasl: "01", ordre: 10,
+    titre: "L'adulte l'emmène à tous les endroits où il faut être présent",
+    titre_ar: "وَأَحْضَرَهُمْ الْمَوَاقِفَ",
+    objectif: "Savoir où emmener l'enfant pendant le pèlerinage.",
+    matn: "وَأَحْضَرَهُمْ الْمَوَاقِفَ",
+    regle_pratique: "Emmène l'enfant avec toi à ʿArafa : c'est obligatoire, et personne ne peut y être à sa place. L'emmener aussi à Mouzdalifa et à Minā est recommandé.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Sans sa présence à ʿArafa, son pèlerinage n'est pas complet."
+    },
+    explication: "On vient de lire que l'on peut agir pour l'enfant. Un parent fatigué pourrait se dire : « Je vais à ʿArafa pour lui, il reste à l'hôtel. » Khalīl ferme cette porte tout de suite. Être présent, cela ne se fait pas par quelqu'un d'autre. L'enfant doit y être, même endormi contre toi, même dans son landau. Cela vaut pour le bébé, pour l'enfant qui comprend, et pour la personne qui a perdu la raison. Pour les autres étapes, Mouzdalifa et Minā, c'est vivement conseillé, sans être obligatoire. Tiens compte de la foule et de la chaleur.",
+    aqwal: [
+      { auteur: "Al-Qarāfī (par al-Mawwāq)", avis: "On part avec lui le huitième jour du mois, on se tient avec lui à ʿArafa et on passe la nuit avec lui à Mouzdalifa.", statut: "non_precise" },
+      { auteur: "Al-Bisāṭī (par al-Ḥaṭṭāb)", avis: "Khalīl le précise pour que l'on ne croie pas leur présence inutile.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وُجُوبًا بِعَرَفَةَ وَنَدْبًا بِغَيْرِهَا », obligatoire à ʿArafa, recommandé ailleurs (al-Dardīr).",
+    tarjih_hattab: "Khalīl parle de trois lieux : ʿArafa, Mouzdalifa et Minā. Al-Ḥaṭṭāb écarte ceux qui n'y voyaient que ʿArafa : « وَهَذَا لَيْسَ بِظَاهِرٍ ».",
+    tanbihat: [],
+    divergences: [
+      "Al-Kharashī ajoute celui qui s'évanouit après être entré en état de pèlerinage : on l'emmène aussi. Al-Ḥaṭṭāb trouve que la phrase de Khalīl ne parle pas de lui.",
+      "Al-Dardīr aurait préféré un autre mot que « lieux où l'on se tient », car on ne se tient, à proprement parler, qu'à ʿArafa."
+    ],
+    exemple: "Sous la tente, à ʿArafa, Lubin dort, la bouche ouverte, un éventail en carton au-dessus de lui. « Il ne se rend compte de rien », sourit sa grand-mère. Elle agite l'éventail d'une main et lève l'autre vers le ciel. Dehors, des milliers de voix. Lubin se retourne, et soupire. Il y était.",
+    erreurs_frequentes: [
+      "Laisser l'enfant à l'hôtel pendant la journée de ʿArafa, en croyant y être pour lui.",
+      "Épuiser un tout-petit pour des étapes qui ne sont que recommandées."
+    ],
+    termes: [
+      { ar: "الْوُقُوفُ بِعَرَفَةَ", translit: "al-wouqoûfou bi-ʿarafa", def: "Fait de se tenir à ʿArafa au moment fixé : sans cela, pas de pèlerinage." },
+      { ar: "مُزْدَلِفَة", translit: "mouzdalifa", def: "Mouzdalifa : lieu où les pèlerins passent la nuit après ʿArafa." }
+    ],
+    quiz: [
+      { q: "Peux-tu te tenir à ʿArafa à la place de ton enfant, resté à l'hôtel ?", choix: ["Oui, si tu en as l'intention", "Oui, s'il fait chaud", "Non, il doit y être", "Oui, s'il a moins de deux ans"], bonne: 2, explication: "« وَلَا يَنُوبُ عَنْهُمْ فِي ذَلِكَ » (al-Ḥaṭṭāb)." },
+      { q: "L'emmener à Mouzdalifa et à Minā, est-ce obligatoire ?", choix: ["Non, c'est recommandé", "Non, c'est interdit", "Oui, autant qu'à ʿArafa", "Oui, sinon tout est à refaire"], bonne: 0, explication: "« وَنَدْبًا فِي الْبَاقِي » (ʿUlaysh)." },
+      { q: "Mise en situation : le petit Oscar s'est endormi avant d'arriver à ʿArafa, et ne se réveille pas de l'après-midi. Était-il présent ?", choix: ["Non, il fallait qu'il soit réveillé", "Oui, il y était, dans les bras de sa mère", "Oui, mais il doit une compensation", "Non, il fallait qu'il parle"], bonne: 1, explication: "« أَحْضَرَ الْوَلِيُّ الرَّضِيعَ » (al-Dardīr) : ce qui est demandé au responsable, c'est de l'amener." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "484" },
+    alertes: [
+      "Le sommeil de l'enfant n'est pas traité par ces textes : la fiche s'appuie sur ce qu'ils disent du bébé, qu'il suffit d'amener.",
+      "Le conseil sur la foule et la chaleur est un choix de rédaction.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 4 (Shamela 21604, page 554) ; témoins : al-Kharashī et al-ʿAdawī (91/637) ; al-Mawwāq (21611/1076) ; ʿUlaysh (21614/712)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-01-11",
+    kitab: "haj", bab: "01", fasl: "01", ordre: 11,
+    titre: "Qui paie le surcoût du voyage de l'enfant ?",
+    titre_ar: "وَزِيَادَةُ النَّفَقَةِ عَلَيْهِ إنْ خِيفَ ضَيْعَةٌ وَإِلَّا فَوَلِيُّهُ",
+    objectif: "Savoir qui paie le voyage d'un enfant qui a son propre argent.",
+    matn: "وَزِيَادَةُ النَّفَقَةِ عَلَيْهِ إنْ خِيفَ ضَيْعَةٌ وَإِلَّا فَوَلِيُّهُ",
+    regle_pratique: "Un voyage coûte plus cher que la vie à la maison. Si l'enfant avait quelqu'un pour le garder, c'est toi qui paies la différence. Si le laisser l'aurait mis en danger, on peut la prendre sur son argent à lui.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui a dépensé à tort l'argent de l'enfant le lui rend."
+    },
+    explication: "La règle vise d'abord l'enfant qui possède quelque chose : un héritage, une épargne. Son argent n'est pas le tien. Tu as envie qu'il vienne ? Belle idée, mais c'est ton envie : tu paies le billet, et tout ce qui dépasse ses dépenses ordinaires. Ses repas de tous les jours, eux, peuvent rester à sa charge, comme à la maison. Et si personne ne peut s'occuper de lui en ton absence ? Alors le voyage est dans son intérêt, et le surcoût aussi. Il n'a rien du tout ? C'est toi qui paies, et tu ne lui laisses pas de dette. Le danger, précise al-Dasūqī, ce peut être aussi de mauvaises fréquentations.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "Père, mère ou tuteur : nul ne dépense l'argent de l'enfant pour ce voyage, sauf s'il craint pour lui en le laissant. Sinon, il rembourse.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Si le voyage est dangereux pour lui, par grande chaleur ou grand froid, on n'a pas le droit de l'emmener.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَوَلِيُّهُ الْغَارِمُ لِتِلْكَ الزِّيَادَةِ », c'est son responsable qui supporte cette différence (al-Dardīr).",
+    tarjih_hattab: "Une mère peut voyager avec son enfant, même sans craindre pour lui, quand le père est mort et n'a pas désigné de tuteur : sa tendresse vaut celle du père, « بَلْ هِيَ أَعْظَمُ », et même plus.",
+    tanbihat: [
+      "Si le père est vivant, la mère n'emmène l'enfant au loin qu'avec son accord (Sanad).",
+      "Si l'enfant tombe malade ou meurt en voyage sans aucune négligence, son responsable n'a rien à payer (Sanad)."
+    ],
+    divergences: [
+      "Khalīl dit que la différence est « à la charge de l'enfant ». Al-Dardīr aurait préféré « sur son argent » : s'il n'en a pas, il ne doit rien."
+    ],
+    exemple: "À la mort de ses parents, Gaspard a reçu un livret d'épargne. Son oncle Fulbert le garde comme un œuf. « Je l'emmène à La Mecque », annonce-t-il au dîner. « Avec son livret ? » demande sa femme. « Avec le mien. Ta sœur voulait bien le garder. C'est moi qui ai envie qu'il vienne. »",
+    erreurs_frequentes: [
+      "Se servir dans l'épargne de l'enfant parce que « c'est pour son bien ».",
+      "Emmener un enfant fragile en pleine canicule."
+    ],
+    termes: [
+      { ar: "نَفَقَة", translit: "nafaqa", def: "Entretien : ce que l'on doit à un proche pour vivre, nourriture, vêtement et logement." },
+      { ar: "وَلِيّ", translit: "waliyy", def: "Tuteur : le père, ou celui qui a la charge de l'enfant ; c'est lui qui ordonne la prière." }
+    ],
+    quiz: [
+      { q: "Ta nièce, dont tu as la garde, a un héritage. Sa grand-mère pouvait la garder, mais tu l'emmènes. Qui paie le billet ?", choix: ["Sa grand-mère", "Ta nièce, sur son héritage", "Toi", "Personne, on emprunte pour elle"], bonne: 2, explication: "« لِأَنَّهُ أَدْخَلَهُ فِي ذَلِكَ مِنْ غَيْرِ ضَرُورَةٍ » (al-Kharashī)." },
+      { q: "Et si personne d'autre ne pouvait s'occuper d'elle ?", choix: ["Tu dois payer quand même", "La mosquée paie", "Il faut annuler le voyage", "Le surcoût peut être pris sur son argent"], bonne: 3, explication: "« لِأَنَّ النَّفَقَةَ حِينَئِذٍ مِنْ مَصَالِحِهِ » (al-Kharashī)." },
+      { q: "Mise en situation : Clotilde a pris le voyage sur l'épargne de son neveu, alors que ses grands-parents voulaient bien le garder. Que fait-elle ?", choix: ["Rien, c'était pour un pèlerinage", "Elle rembourse ce qui dépasse ses dépenses ordinaires", "Elle rembourse la moitié", "Elle attend qu'il réclame"], bonne: 1, explication: "« إلَّا قَدْرَ مَا كَانَ يُنْفِقُ عَلَيْهِ فِي مَقَامِهِ » (la Mudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "484–486" },
+    alertes: [
+      "« ص » de Mawāhib : « ضَيَاعُهُ » ; al-Mawwāq : « ضَيْعَتُهُ » ; ʿUlaysh : « ضَيْعَةً » ; la fiche suit « ضَيْعَةٌ » (al-Dardīr, al-Kharashī) ; même sens (n° 1965).",
+      "Texte de Mawāhib (569/1035) : « مَنْ يُكَلِّفُهُ », « quelqu'un qui le charge » ; lire « مَنْ يَكْفُلُهُ », « quelqu'un qui s'occupe de lui » (n° 2004).",
+      "Texte de ʿUlaysh (21614/712) : « أَيًّا كَانَ أَوْ وَصِيَّهُ » ; lire « أَبًا كَانَ », « que ce soit le père, ou son tuteur » (n° 2005).",
+      "Les lois d'aujourd'hui sur l'argent des mineurs et l'autorisation de voyager s'appliquent aussi : on se renseigne.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 4 (Shamela 21604, page 554) ; témoins : al-Kharashī et al-ʿAdawī (91/637) ; al-Mawwāq (21611/1076–1077) ; ʿUlaysh (21614/712)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-01-12",
+    kitab: "haj", bab: "01", fasl: "01", ordre: 12,
+    titre: "Et qui répare ses erreurs pendant le pèlerinage ?",
+    titre_ar: "كَجَزَاءِ صَيْدٍ وَفِدْيَةٍ بِلَا ضَرُورَةٍ",
+    objectif: "Savoir qui répare les écarts d'un enfant en état de pèlerinage.",
+    matn: "كَجَزَاءِ صَيْدٍ وَفِدْيَةٍ بِلَا ضَرُورَةٍ",
+    regle_pratique: "Ton enfant s'est parfumé, ou a porté un vêtement cousu, alors qu'il était en état de pèlerinage ? La compensation est à ta charge, sur ton argent, même s'il en a, et même si c'était nécessaire.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La compensation reste due par le responsable."
+    },
+    explication: "C'est toi qui l'as fait entrer dans cet état, avec ses interdits. Tu aurais pu l'emmener sans cela ! Il est donc juste que tu en portes les conséquences. Voilà toute la différence avec la fiche précédente : ici, peu importe qu'il ait eu, ou non, quelqu'un pour le garder. Même un parfum mis pour le soigner entre dans la règle. Khalīl écrit pourtant « sans nécessité ». Les commentateurs corrigent : avec ou sans nécessité, c'est pareil. Une précision : tu répares en nourrissant des pauvres ou en sacrifiant une bête. Tu ne peux pas jeûner à sa place.",
+    aqwal: [
+      { auteur: "La Mudawwana (par al-Ḥaṭṭāb)", avis: "C'est au père de payer, même si l'enfant a de l'argent. Al-Kāfī dit que c'est l'avis le plus connu.", statut: "mashhur" },
+      { auteur: "Mālik dans al-Mawwāziyya (par al-Ḥaṭṭāb)", avis: "On suit la règle du surcoût : sur l'argent de l'enfant s'il ne pouvait rester seul, sinon sur celui du responsable. Ibn Yūnus le préfère, et Sanad le dit répandu.", statut: "mashhur" },
+      { auteur: "Troisième avis (rapporté sans attribution par al-Ḥaṭṭāb)", avis: "Toujours sur l'argent de l'enfant.", statut: "qawl" }
+    ],
+    muatamad: "Confirmé : la compensation est toujours à la charge du responsable, nécessité ou non : « هُوَ ظَاهِرُ الْمُدَوَّنَةِ وَهُوَ الْمَذْهَبُ » (al-Dasūqī).",
+    tarjih_hattab: "Le premier avis est la lecture la plus juste de Khalīl : « وَالِاحْتِمَالُ الْأَوَّلُ أَقْرَبُ وَأَوْلَى ».",
+    tanbihat: [
+      "Un animal sauvage tué à l'intérieur du territoire sacré : c'est une faute de l'enfant lui-même, dit Sanad, et l'on prend sur son argent. Al-Ḥaṭṭāb le suit."
+    ],
+    divergences: [
+      "Les mots de Khalīl, « sans nécessité », sont faibles, dit ʿUlaysh : mieux valait les supprimer.",
+      "Pour l'animal tué dans le territoire sacré, al-Dardīr suit la règle du surcoût (fiche 11), et non celle de Sanad."
+    ],
+    exemple: "« Papa, ça sent bon ! » Aglaé, trois ans, a vidé le flacon de sa tante sur sa petite tenue blanche. Son père ferme les yeux une seconde. Il avait oublié de ranger ce sac. Il rince la fillette, note quelque chose sur son téléphone, puis sourit malgré lui. « C'est papa qui paiera. Toi, tu sens la rose. »",
+    erreurs_frequentes: [
+      "Prendre la compensation sur la tirelire de l'enfant.",
+      "Jeûner à la place de l'enfant pour réparer."
+    ],
+    termes: [
+      { ar: "جَزَاءُ الصَّيْدِ", translit: "jazâ'ou ṣ-ṣayd", def: "Compensation due pour un animal sauvage tué en état de pèlerinage, ou dans le territoire sacré." },
+      { ar: "وَلِيّ", translit: "waliyy", def: "Tuteur : le père, ou celui qui a la charge de l'enfant ; c'est lui qui ordonne la prière." }
+    ],
+    quiz: [
+      { q: "Ton enfant, en état de pèlerinage, s'est parfumé. Sur quel argent paies-tu la compensation ?", choix: ["Le tien", "Le sien", "Celui du groupe", "Moitié-moitié"], bonne: 0, explication: "« فَالْجَزَاءُ وَالْفِدْيَةُ عَلَى الْأَبِ وَإِنْ كَانَ لِلصَّبِيِّ مَالٌ » (la Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Peux-tu jeûner à sa place pour réparer ?", choix: ["Oui, un mois", "Oui, trois jours", "Non, tu nourris des pauvres ou tu sacrifies", "Oui, s'il est d'accord"], bonne: 2, explication: "« وَلَا يَصُومُ عَنْهُ وَالِدُهُ فِي الْجَزَاءِ وَالْفِدْيَةِ وَلَكِنْ يُطْعِمُ أَوْ يُهْدِي » (la Mudawwana, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Aymeric met une pommade parfumée à son fils malade, en état de pèlerinage. Qui doit la compensation ?", choix: ["Aymeric", "Le médecin", "Personne, c'était pour le soigner", "Son fils, quand il sera grand"], bonne: 0, explication: "« كَمَا إذَا اسْتَعْمَلَ الطِّيبَ بِقَصْدِ الْمُدَاوَاةِ » (al-Dasūqī) : là aussi, c'est au responsable." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "486–487" },
+    alertes: [
+      "Al-Dardīr écrit « كَجَزَاءٍ صَيْدٍ », et al-Kharashī « كَجَزَاءِ الصَّيْدِ » ; la fiche suit « كَجَزَاءِ صَيْدٍ » (n° 1966).",
+      "Texte d'al-Dasūqī (21604/555) : « إدْخَالِهِ الشَّكَّ », « le faire entrer dans le doute » ; lire « النُّسُكَ », « dans l'acte du pèlerinage » (n° 2006).",
+      "Texte de Mawāhib (569/1037), citant Sanad : « جَنَابَةٌ » (« une impureté ») ; lire « جِنَايَةٌ », « une faute », comme quelques lignes plus haut (n° 2007). Le sens change.",
+      "Les interdits de l'état de pèlerinage et le détail des compensations viendront plus loin dans ce livre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 4–5 (Shamela 21604, pages 554–555) ; témoins : al-Kharashī et al-ʿAdawī (91/637) ; al-Mawwāq (21611/1077–1078) ; ʿUlaysh (21614/712–713)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-01-13",
+    kitab: "haj", bab: "01", fasl: "01", ordre: 13,
+    titre: "Le pèlerinage devient obligatoire quand on est adulte et sain d'esprit ; avant, il ne remplace pas l'obligation",
+    titre_ar: "وَشَرْطُ وُجُوبِهِ كَوُقُوعِهِ فَرْضًا حُرِّيَّةٌ وَتَكْلِيفٌ",
+    objectif: "Savoir à partir de quand le pèlerinage est obligatoire.",
+    matn: "وَشَرْطُ وُجُوبِهِ كَوُقُوعِهِ فَرْضًا حُرِّيَّةٌ وَتَكْلِيفٌ",
+    regle_pratique: "Le pèlerinage devient obligatoire quand on est adulte et sain d'esprit, si l'on en est capable. Celui que l'on a fait enfant est valable, mais ne le remplace pas : il faudra le refaire.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Sans ces conditions, le pèlerinage est valable en plus, et l'obligation reste à accomplir."
+    },
+    explication: "Ta fille a fait le pèlerinage à huit ans. Elle en est fière, et elle a raison : ses bonnes actions lui sont comptées. Mais à vingt ans, elle devra repartir. Un acte fait avant d'être responsable n'acquitte pas l'obligation d'un adulte, même si l'enfant en avait l'intention. Il en va de même pour celui qui avait perdu la raison et la retrouve. Khalīl ajoute une condition, être libre, qui relève du droit ancien. Et la capacité de partir ? Elle rend le pèlerinage obligatoire, mais rien de plus : celui qui n'en avait pas les moyens et part quand même, au prix de grands efforts, a accompli son obligation.",
+    aqwal: [
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "Pour que le pèlerinage compte comme celui de l'islam, il faut être musulman, libre et responsable.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَلَا يَقَعُ مِنْهُمْ فَرْضًا وَلَوْ نَوَوْهُ », il ne compte pas comme obligatoire, même s'ils en avaient l'intention (al-Dardīr).",
+    tarjih_hattab: "Celui dont l'esprit est seulement faible, sans avoir perdu la raison, doit le pèlerinage : « فَالظَّاهِرُ أَنَّ الْحَجَّ لَا يَسْقُطُ عَنْهُ ».",
+    tanbihat: [
+      "La capacité de partir n'est pas demandée pour que l'obligation soit accomplie : le pauvre arrivé là-bas par n'importe quel moyen fait un pèlerinage obligatoire (at-Tamhīd)."
+    ],
+    divergences: [
+      "Sur la personne à l'esprit faible, al-Kharashī dit le contraire d'al-Ḥaṭṭāb : elle ne le doit pas."
+    ],
+    exemple: "Dans le vieil album, Honorine, sept ans, tient la main de son grand-père devant la Kaʿba. Elle a vingt-six ans aujourd'hui, et un premier salaire. « Tu l'as déjà fait, toi », dit son frère en tournant la page. « Celui-là, c'était un cadeau. » Elle referme l'album. « Le mien, je le prépare. »",
+    erreurs_frequentes: [
+      "Se croire quitte grâce à un pèlerinage fait dans l'enfance.",
+      "Croire qu'un pèlerinage d'enfant n'a aucune valeur."
+    ],
+    termes: [
+      { ar: "مُكَلَّف", translit: "moukallaf", def: "Personne responsable devant la Loi : pubère et saine d'esprit." },
+      { ar: "بُلُوغ", translit: "bouloûgh", def: "Puberté : l'âge où l'on devient responsable des obligations." },
+      { ar: "حَجَّةُ الْإِسْلَامِ", translit: "hajjatou l-islâm", def: "Le pèlerinage obligatoire, celui que l'on doit une fois dans sa vie." }
+    ],
+    quiz: [
+      { q: "Tu as fait le pèlerinage à neuf ans. Es-tu quitte, une fois adulte ?", choix: ["Oui, si tu en avais l'intention", "Oui, si tes parents étaient avec toi", "Oui", "Non, il faut le refaire"], bonne: 3, explication: "« فَلَا يَجِبُ وَلَا يَقَعُ فَرْضًا مِنْ صَبِيٍّ » (ʿUlaysh)." },
+      { q: "Un homme sans moyens part quand même, au prix de grands efforts. Que vaut son pèlerinage ?", choix: ["Il est à refaire quand il aura de l'argent", "Il compte comme son pèlerinage obligatoire", "Il ne vaut rien", "Il compte comme une ʿoumra"], bonne: 1, explication: "« لَوْ تَكَلَّفَهُ غَيْرُ الْمُسْتَطِيعِ وَقَعَ فَرْضًا » (al-Kharashī)." },
+      { q: "Mise en situation : Lazare, dix-neuf ans, a fait le pèlerinage à six ans, sur les épaules de son père. Il a maintenant les moyens de partir. Que fait-il ?", choix: ["Il se contente d'une ʿoumra", "Rien, il est quitte", "Il paie un pauvre à la place", "Il part faire son pèlerinage obligatoire"], bonne: 3, explication: "« وَلَا يُجْزِئُ عَنْ الْفَرْضِ » (al-Ḥaṭṭāb) : le pèlerinage de l'enfant n'acquitte pas l'obligation." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "487" },
+    alertes: [
+      "Texte d'al-Dardīr (21604/555) : « وَهُوَ ضَرُورَةٌ فَرْضًا » ; lire « وَهُوَ صَرُورَةٌ وَقَعَ فَرْضًا », « s'il ne l'avait jamais fait, cela compte comme obligatoire » (ʿUlaysh, 21614/714) (n° 2008).",
+      "La condition d'être libre relève du droit ancien.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 5 (Shamela 21604, page 555) ; témoins : al-Kharashī et al-ʿAdawī (91/638) ; al-Mawwāq (21611/1078) ; ʿUlaysh (21614/713–714)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-01-13b",
+    kitab: "haj", bab: "01", fasl: "01", ordre: 13,
+    titre: "Il faut l'être déjà au moment où l'on entre en état de pèlerinage, et ne pas avoir voulu un pèlerinage en plus",
+    titre_ar: "وَقْتَ إحْرَامِهِ بِلَا نِيَّةِ نَفْلٍ",
+    objectif: "Savoir à quel moment ces conditions comptent, et avec quelle intention.",
+    matn: "وَقْتَ إحْرَامِهِ بِلَا نِيَّةِ نَفْلٍ",
+    regle_pratique: "Pour que ton pèlerinage acquitte l'obligation, sois adulte et sain d'esprit dès l'entrée en état de pèlerinage. Et n'aie pas l'intention d'un pèlerinage « en plus » : fais d'abord l'obligatoire.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Le pèlerinage est valable en plus ; il reste à faire l'obligatoire, une autre année."
+    },
+    explication: "Tout se joue au départ. Un garçon entre en état de pèlerinage, et devient pubère trois jours plus tard, à la veille de ʿArafa. Peut-il recommencer aussitôt, pour que cela compte ? Non. Il continue ce qu'il a commencé, et refera son pèlerinage plus tard. Un acte commencé « en plus » ne devient pas obligatoire en chemin. Deuxième point, ton intention. Tu dis simplement : « Je fais le pèlerinage » ? Alors c'est ton obligatoire qui compte. Tu décides, au contraire, d'en faire un en plus, avant l'obligatoire ? Il sera en plus, et ton obligation t'attendra encore.",
+    aqwal: [
+      { auteur: "Mālik (la Mudawwana, par al-Ḥaṭṭāb)", avis: "L'enfant qui devient adulte en route continue son pèlerinage ; il ne peut pas recommencer, et il devra faire celui de l'islam.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (par al-Ḥaṭṭāb)", avis: "Il rapporte de Mālik que recommencer avant ʿArafa suffirait. Al-Ḥaṭṭāb répond que c'est contraire à la Mudawwana.", statut: "qawl" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Celui qui a l'intention du pèlerinage sans préciser accomplit son pèlerinage obligatoire.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَإِنْ نَوَى وَقْتَ إحْرَامِهِ النَّفَلَ وَقَعَ نَفْلًا وَالْفَرْضُ بَاقٍ عَلَيْهِ », avec l'intention d'un pèlerinage en plus, il est en plus, et l'obligation reste (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui avait perdu la raison et la retrouve après que son responsable l'a fait entrer en état de pèlerinage : il continue, semble-t-il à al-Ḥaṭṭāb, sans pouvoir recommencer pour son obligation."
+    ],
+    divergences: [
+      "Faire un pèlerinage en plus avant l'obligatoire : c'est déconseillé, disent al-Ḥaṭṭāb et al-Kharashī. Al-Dasūqī va plus loin : si l'on doit partir dès que l'on peut, c'est interdit."
+    ],
+    exemple: "Dans la file des bagages, Barnabé discute avec son voisin. « C'est mon premier. Je me suis dit : un en plus, pour m'entraîner, et le vrai dans dix ans. » L'homme pose sa valise. « Tu es là, tu es adulte, tu ne l'as jamais fait. Pourquoi t'entraîner ? » Barnabé rougit. « Je peux encore changer d'intention, on n'est pas arrivés ? » « Oui. Avant d'entrer, oui. »",
+    erreurs_frequentes: [
+      "Faire un pèlerinage « d'entraînement » avant l'obligatoire.",
+      "Recommencer son entrée en état de pèlerinage au milieu, pour le transformer en obligatoire."
+    ],
+    termes: [
+      { ar: "الْإِحْرَامُ بِالْحَجِّ", translit: "al-ihrâmou bi l-hajj", def: "État de pèlerinage : on y entre par l'intention ; certaines choses sont alors interdites, comme le parfum." },
+      { ar: "نَفْل", translit: "nafl", def: "Prière ou œuvre surérogatoire (pluriel نَوَافِل) ; chez al-Dardīr, ici, tout ce qui n'est pas obligatoire." },
+      { ar: "حَجَّةُ الْإِسْلَامِ", translit: "hajjatou l-islâm", def: "Le pèlerinage obligatoire, celui que l'on doit une fois dans sa vie." }
+    ],
+    quiz: [
+      { q: "Tu fais ton premier pèlerinage, adulte, en te disant seulement : « Je fais le pèlerinage. » Que vaut-il ?", choix: ["C'est ton pèlerinage obligatoire", "C'est un pèlerinage en plus", "C'est une ʿoumra", "Il ne vaut rien sans précision"], bonne: 0, explication: "« فَإِنَّهُ يَنْصَرِفُ إلَى حَجَّةِ الْإِسْلَامِ » (al-Ḥaṭṭāb)." },
+      { q: "Un garçon devient pubère après être entré en état de pèlerinage. Que fait-il ?", choix: ["Il continue, et il est quitte", "Il recommence tout de suite", "Il continue, et refera son pèlerinage plus tard", "Il s'arrête et rentre"], bonne: 2, explication: "« فَيُتِمُّهُ نَفْلًا وُجُوبًا وَيَحُجُّ حَجَّةَ الْإِسْلَامِ فِي الْعَامِ الْقَابِلِ » (ʿUlaysh)." },
+      { q: "Mise en situation : Hortense, adulte, n'a jamais fait le pèlerinage. Elle est entrée en état de pèlerinage en voulant « un pèlerinage en plus ». Est-elle quitte ?", choix: ["Oui, si elle ajoute une ʿoumra", "Non, l'obligation reste à faire", "Oui, si elle le regrette après", "Oui, tout premier pèlerinage suffit"], bonne: 1, explication: "« مَنْ نَوَى النَّفَلَ لَمْ يُجْزِهِ عَنْ الْفَرْضِ » (Ibn al-Ḥājib, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 2, pages: "487–491" },
+    alertes: [
+      "« ص » de Mawāhib : « وَقْتُ » ; la fiche suit « وَقْتَ », « au moment où » (n° 1967).",
+      "Texte d'al-Kharashī (91/638) : « لِمَا بَعْدَ الْكَافِرِ », « à ce qui suit le non-croyant » ; lire « الْكَافِ », la lettre « k » du mot de Khalīl « كَوُقُوعِهِ », comme chez al-Dasūqī (n° 2009).",
+      "Texte de Mawāhib (569/1040) : « بِلَا نِيَّةٍ وَنَفْلٍ », « sans intention et en plus » ; lire « بِلَا نِيَّةِ نَفْلٍ », « sans l'intention d'un pèlerinage en plus » (n° 2010).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 5 (Shamela 21604, page 555) ; témoins : al-Kharashī et al-ʿAdawī (91/638) ; al-Mawwāq (21611/1078–1079) ; ʿUlaysh (21614/713–714)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-01-syn",
+    type: "synthese",
+    kitab: "haj", bab: "01", fasl: "01",
+    titre: "À qui le pèlerinage est demandé, et le pèlerinage des enfants",
+    quiz: [
+      { q: "Combien de fois le pèlerinage est-il obligatoire ?", choix: ["Une fois dans la vie", "Une fois par an", "Autant de fois que l'on peut", "Deux fois"], bonne: 0, explication: "Voir la fiche 01." },
+      { q: "Tu es capable de partir dès cette année. Que dit l'avis retenu ?", choix: ["Attends d'avoir des petits-enfants", "Pars à la première occasion", "Attends la retraite", "Pars quand tu veux, sans limite"], bonne: 1, explication: "Voir la fiche 02." },
+      { q: "Mise en situation : Cassandre est musulmane depuis deux mois. Sa ʿoumra serait-elle valable ?", choix: ["Non, il faut parler arabe", "Non, il faut d'abord un pèlerinage", "Oui", "Non, il faut un an"], bonne: 2, explication: "Voir la fiche 03." },
+      { q: "Où fait-on entrer un bébé en état de pèlerinage ?", choix: ["Près de La Mecque", "À la maison", "Dans l'avion", "À ʿArafa"], bonne: 0, explication: "Voir la fiche 04." },
+      { q: "Un compagnon est évanoui avant l'entrée en état de pèlerinage. Que fais-tu ?", choix: ["Tu lui fais dire l'intention à l'oreille", "Tu attends son réveil", "Tu paies une bête pour lui", "Tu y entres à sa place"], bonne: 1, explication: "Voir la fiche 06." },
+      { q: "Un enfant de dix ans comprend tout ce qu'on lui dit. Qui a l'intention de son pèlerinage ?", choix: ["Son père, toujours", "Le guide", "Lui, avec l'accord de son responsable", "Personne"], bonne: 2, explication: "Voir la fiche 07." },
+      { q: "Quel acte ne fait-on jamais à la place d'un tout-petit ?", choix: ["Avoir l'intention", "Lancer les cailloux", "Sacrifier une bête", "La prière"], bonne: 3, explication: "Voir la fiche 09." },
+      { q: "À quel endroit la présence de l'enfant est-elle obligatoire ?", choix: ["À l'hôtel", "À ʿArafa", "Au marché de La Mecque", "À Médine"], bonne: 1, explication: "Voir la fiche 10." },
+      { q: "Mise en situation : le petit Marius, en état de pèlerinage, s'est aspergé de parfum. Il a une épargne. Qui paie la compensation ?", choix: ["Personne, il est trop petit", "Marius, sur son épargne", "Le vendeur de parfum", "Son responsable"], bonne: 3, explication: "Voir la fiche 12." },
+      { q: "Tu as fait le pèlerinage à sept ans. Que fais-tu, une fois adulte et capable ?", choix: ["Tu fais ton pèlerinage obligatoire", "Tu jeûnes un mois", "Tu donnes le prix du voyage", "Rien, tu es quitte"], bonne: 0, explication: "Voir la fiche 13." }
+    ],
+    verification: "verifie"
+  }
+  /* FIN-UNITE-351 */
 ]);
