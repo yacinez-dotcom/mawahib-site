@@ -1,4 +1,4 @@
-/* Données — Glossaire global, partie 4 — v1.32 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.33 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
@@ -32,7 +32,8 @@
    v1.29 : 1 terme de l'unité 391 (haj-01-11-08).
    v1.30 : 2 termes de l'unité 394 (haj-01-12-18, -21).
    v1.31 : 1 terme de l'unité 395 (haj-01-13-03).
-   v1.32 : 3 termes de l'unité 396 (haj-01-13-07, -10). */
+   v1.32 : 3 termes de l'unité 396 (haj-01-13-07, -10).
+   v1.33 : 2 termes de l'unité 397 (haj-01-13-16, -18). */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -142,6 +143,9 @@ App.data.ajouterTermes([
   /* Unité 396 */
   { ar: "الْمُحَصَّبُ", translit: "al-mouhassab", def: "Al-Mouḥaṣṣab : vallon de gravier, à l'entrée de La Mecque, où le Prophète s'est arrêté en revenant de Minā." },
   { ar: "التَّحْصِيبُ", translit: "at-tahsîb", def: "S'arrêter à al-Mouḥaṣṣab, en revenant de Minā." },
-  { ar: "حَصَى الْخَذْفِ", translit: "hasâ l-khadhf", def: "Petites pierres que l'on lance entre deux doigts, grosses à peu près comme une fève." }
+  { ar: "حَصَى الْخَذْفِ", translit: "hasâ l-khadhf", def: "Petites pierres que l'on lance entre deux doigts, grosses à peu près comme une fève." },
+  /* Unité 397 */
+  { ar: "تَرْتِيبُ الْجِمَارِ", translit: "tartîb al-jimâr", def: "L'ordre des trois stèles : celle de la mosquée de Minā, celle du milieu, puis la grande." },
+  { ar: "تَتَابُعُ الرَّمْيِ", translit: "tatâbouʿ ar-ramy", def: "Enchaîner les jets de cailloux, sans pause inutile." }
 /* FIN-GLOSSAIRE */
 ]);

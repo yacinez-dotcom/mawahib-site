@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 11 — v1.2
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 11 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p10.js — haj-01-12 (le jour de la fête), à partir de la fiche 17 ; puis haj-01-13 (les jours de Minā).
@@ -10,7 +10,10 @@
           al-Mawwāq (21611/1224–1226), ʿUlaysh (21614/806–808), at-Tawḍīḥ (14442/1107–1116).
    v1.2 : unité 396 — haj-01-13-05 à -12 (Mawāhib, t. 3, p. 132–134 ; al-Dardīr / al-Dasūqī, t. 2, p. 49–50)
           (2026-12-31) ; n° 2426 et 2427 ; témoins : al-Kharashī et al-ʿAdawī (91/691–693), al-Mawwāq (21611/1223–1228),
-          ʿUlaysh (21614/809–811), at-Tawḍīḥ (14442/1112–1121) ; fiche 13-04 complétée (at-Tawḍīḥ, 14442/1121). */
+          ʿUlaysh (21614/809–811), at-Tawḍīḥ (14442/1112–1121) ; fiche 13-04 complétée (at-Tawḍīḥ, 14442/1121).
+   v1.3 : unité 397 — haj-01-13-13 à -20 (Mawāhib, t. 3, p. 134–136 ; al-Dardīr / al-Dasūqī, t. 2, p. 50–52)
+          (2026-12-31) ; n° 2428 à 2435 ; témoins : al-Kharashī et al-ʿAdawī (91/693–694), al-Mawwāq (21611/1228–1230),
+          ʿUlaysh (21614/812–815), at-Tawḍīḥ (14442/1115, 1117). */
 App.data.ajouterFiches([
   /* Unité 394 — haj-01-12-17 à -24 : les retards, le malade, le rattrapage */
   {
@@ -1126,6 +1129,394 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 50 (Shamela 21604, page 600) ; témoins : al-Kharashī et al-ʿAdawī (91/693) ; al-Mawwāq (21611/1228) ; at-Tawḍīḥ (14442/1115)."
     ],
     verification: "verifie"
+  },
+  /* Unité 397 — haj-01-13-13 à -20 : le caillou perdu, l'ordre des stèles, les oublis */
+  {
+    id: "haj-01-13-13",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 13,
+    titre: "Elle est tombée avant la stèle",
+    titre_ar: "لَا دُونَهَا وَإِنْ أَطَارَتْ غَيْرَهَا لَهَا",
+    objectif: "Savoir que faire d'un caillou qui n'est pas arrivé.",
+    matn: "لَا دُونَهَا وَإِنْ أَطَارَتْ غَيْرَهَا لَهَا",
+    regle_pratique: "Un caillou tombé avant la stèle, ou passé loin derrière, ne compte pas : jettes-en un autre. C'est vrai même s'il a heurté un autre caillou et que celui-là a sauté jusqu'à la stèle.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Le caillou ne compte pas : on en jette un autre."
+    },
+    explication: "Tu lances. Trop court. Ton caillou s'arrête par terre, au milieu des sandales, et tu sens bien qu'il n'ira pas plus loin. Un de perdu, un autre à jeter, ce n'est pas un drame. Mais voici plus drôle : il tombe sur un caillou qui traînait là, et c'est l'autre qui bondit, tout droit, au bon endroit ! Un coup de billard. On applaudirait presque. Seulement, celui que tu as lancé est resté dehors, et celui qui est arrivé, tu ne l'as pas lancé. Rien ne compte. En revanche, si ton propre caillou roule jusqu'au bout, même lentement, même en hésitant, il est à toi.",
+    aqwal: [
+      { auteur: "Ibn ʿAbd al-Barr (par al-Mawwāq)", avis: "Tous sont d'accord : si le caillou n'est tombé ni dans la stèle ni près d'elle, on recommence.", statut: "non_precise" },
+      { auteur: "Sanad (par at-Tawḍīḥ)", avis: "Tombé avant, sur un autre caillou qui s'envole jusqu'au but : cela ne suffit pas.", statut: "non_precise" },
+      { auteur: "Sanad (par at-Tawḍīḥ)", avis: "Viser autre chose exprès, et tomber dans la stèle par hasard, ne suffit pas non plus : l'intention manque.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : tombé « دُونَهَا وَلَمْ تَصِلْ فَلَا تُجْزِئُ », avant la stèle et sans l'atteindre, il ne suffit pas ; de même s'il la dépasse et tombe loin d'elle ; mais s'il roule jusqu'à elle, il suffit (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Jeté trop loin, il ne compte pas davantage (al-Dardīr).",
+      "Tu ne sais pas s'il est arrivé ? Il semble qu'il ne compte pas (Sanad)."
+    ],
+    divergences: [],
+    exemple: "Barnabé prend son élan comme s'il lançait un javelot. Le caillou file, il tape le sol un mètre trop tôt, toc, et un autre caillou s'envole, décrit une jolie courbe et disparaît au pied de la stèle. Il se retourne, les deux bras en l'air. « Vous avez vu ça ? Vous avez vu ? » Hortense a vu. « Magnifique, dit-elle. Et le tien, il est où ? » Il baisse les bras. Il cherche par terre. Le sien est là, tout bête, contre la sandale d'un inconnu. « Ah. » Elle lui ouvre la main et y dépose un caillou neuf. « Celui-ci, sans billard. »",
+    erreurs_frequentes: [
+      "Compter un caillou tombé trop court, parce qu'on a « bien visé ».",
+      "Compter celui des autres, que le tien a fait sauter."
+    ],
+    termes: [
+      { ar: "رَمْيُ الْجِمَارِ", translit: "ramyou l-jimâr", def: "Lancer des cailloux à Minā, le jour du sacrifice et les jours qui suivent." }
+    ],
+    quiz: [
+      { q: "Ton caillou tombe trop court et s'arrête. Que fais-tu ?", choix: ["Rien, l'intention suffit", "Tu en jettes un autre", "Tu recommences les sept", "Tu offres une bête"], bonne: 1, explication: "« دُونَهَا وَلَمْ تَصِلْ فَلَا تُجْزِئُ » (al-Dardīr)." },
+      { q: "Il tombe trop court, puis roule tout seul jusqu'à la stèle. Compte-t-il ?", choix: ["Oui", "Non", "Oui, mais seulement la nuit", "Oui, pour la moitié"], bonne: 0, explication: "« وَتَدَحْرَجَتْ حَتَّى وَصَلَتْ إلَيْهَا أَجْزَأَتْ » (al-Dardīr)." },
+      { q: "Mise en situation : le caillou de Barnabé reste par terre, mais en fait sauter un autre dans la stèle. Combien en a-t-il jeté ?", choix: ["Un", "Deux", "Un et demi", "Aucun"], bonne: 3, explication: "« وَإِنْ أَطَارَتْ » (Khalīl) : « لَمْ تُجْزِهِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "134" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr, al-Mawwāq et at-Tawḍīḥ. La page indiquée est celle où ces mots prendraient place.",
+      "Texte d'al-Mawwāq (21611/1228) : « وَقَدْ خَرَجَتْ إلَيْهَا » (« alors qu'il était sorti vers elle ») ; lire « وَتَدَحْرَجَتْ إلَيْهَا », « et il a roulé jusqu'à elle » (at-Tawḍīḥ, 14442/1115) (n° 2428). Le sens change.",
+      "Texte d'al-Mawwāq (21611/1228) : « دُونَ الْمَرْسَى » (« avant le port ») ; lire « دُونَ الْمَرْمَى », « avant le but » (at-Tawḍīḥ, 14442/1115) (n° 2429). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 50 (Shamela 21604, page 600) ; témoins : al-Kharashī (91/693) ; al-Mawwāq (21611/1228) ; ʿUlaysh (21614/813) ; at-Tawḍīḥ (14442/1115)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-14",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 14,
+    titre: "Ni terre, ni métal",
+    titre_ar: "وَلَا طِينٌ وَمَعْدِنٌ",
+    objectif: "Savoir ce que l'on ne peut pas jeter à la place d'une pierre.",
+    matn: "وَلَا طِينٌ وَمَعْدِنٌ",
+    regle_pratique: "Ne jette ni terre, ni métal : cela ne compte pas. Une motte sèche, une pièce, un boulon, de l'or même, rien de cela ne remplace un petit caillou.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Ce que l'on a jeté ne compte pas : il faut jeter de vraies pierres à la place."
+    },
+    explication: "Il y a toujours quelqu'un pour demander : et avec une pièce d'or, alors ? C'est mieux qu'un caillou, non ? C'est plus cher ! Justement, non. On ne fait pas de cadeau à la stèle, et le prix n'a rien à voir. On refait un geste, avec ce que le Prophète avait jeté : des petites pierres. La terre séchée se défait dans la main. Le fer, le cuivre, le soufre sortent bien du sol, eux aussi, mais personne ne les appelle des cailloux. Ce qui compte ici ne vaut rien. Il suffit de se baisser. Riche ou pauvre, tout le monde se baisse pareil.",
+    aqwal: [
+      { auteur: "adh-Dhakhīra (par al-Mawwāq)", avis: "L'avis apparent de l'école écarte la terre et les métaux, ceux que l'on forge comme le fer, et les autres minerais.", statut: "non_precise" },
+      { auteur: "al-Kāfī (par al-Mawwāq)", avis: "Ni motte de terre, ni rien d'autre que la pierre.", statut: "non_precise" },
+      { auteur: "Ibn Hāroūn (par al-Ḥaṭṭāb)", avis: "Dire que rien d'autre que la pierre ne suffit mérite discussion.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : ne suffit ni la terre ni le métal, « كَذَهَبٍ وَحَدِيدٍ وَمَغْرَةٍ وَكِبْرِيتٍ », comme l'or, le fer, l'ocre et le soufre, car il faut que ce soit de la pierre (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le marbre est permis ici : c'est de la pierre (al-Kharashī).",
+      "La poterie et le plâtre ne comptent pas non plus (ʿUlaysh)."
+    ],
+    divergences: [],
+    exemple: "Octave tâte ses poches pour la troisième fois. Il lui manque un caillou. Un seul. Autour de lui, le sol est lisse, balayé, pas un gravier. Ses doigts tombent sur une pièce. Il la regarde. Elle est ronde, elle est lourde, elle a la bonne taille. « Suzon… » « Non. » « Je n'ai rien dit. » « Tu allais lancer une pièce. » Il la remet dans sa poche, vexé. « Dieu sait bien que je n'ai plus de caillou. » Elle dénoue un petit sac, elle le secoue, il en tombe trois. « Et moi, je sais bien que tu comptes mal. »",
+    erreurs_frequentes: [
+      "Lancer une pièce, une clé ou un bijou quand on manque de cailloux.",
+      "Croire qu'un objet précieux vaut mieux qu'une pierre."
+    ],
+    termes: [
+      { ar: "طِين", translit: "tîn", def: "Boue, terre mouillée." },
+      { ar: "مَعْدِن", translit: "maʿdin", def: "Gisement, mine ; par extension, le minéral resté dans son gisement." }
+    ],
+    quiz: [
+      { q: "Peut-on jeter une petite boule de terre séchée ?", choix: ["Oui", "Oui, si elle est dure", "Non", "Oui, le dernier jour"], bonne: 2, explication: "« وَلَا طِينٌ » (Khalīl) : cela ne suffit pas (al-Dardīr)." },
+      { q: "Pourquoi l'or et le fer ne comptent-ils pas ?", choix: ["Parce que c'est du gaspillage", "Parce qu'il faut de la pierre", "Parce qu'ils sont trop lourds", "Parce qu'ils brillent"], bonne: 1, explication: "« لِاشْتِرَاطِ الْحَجَرِيَّةِ » (al-Dardīr)." },
+      { q: "Mise en situation : Octave a déjà lancé sa pièce. Que fait-il ?", choix: ["Il jette un vrai caillou à la place", "Il lance une deuxième pièce", "Il va rechercher la première", "Rien"], bonne: 0, explication: "La pièce ne compte pas : « وَلَا يُجْزِئُ طِينٌ وَلَا مَعْدِنٌ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "134" },
+    alertes: [
+      "Al-Mawwāq écrit « وَلَا طِينٍ وَلَا مَعْدِنٍ », ʿUlaysh « وَلَا طِينٍ وَمَعْدِنٍ ». Même sens (n° 2399).",
+      "Ces textes ne parlent pas du béton ni du goudron. Dans le doute, prends un vrai caillou.",
+      "Al-Ḥaṭṭāb ne commente pas ces mots à cet endroit : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 50 (Shamela 21604, page 600) ; témoins : al-Kharashī (91/693–694) ; al-Mawwāq (21611/1228) ; ʿUlaysh (21614/812–813)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-15",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 15,
+    titre: "Le caillou resté coincé dans la stèle : les savants hésitent",
+    titre_ar: "وَفِي إجْزَاءِ مَا وَقَفَ بِالْبِنَاءِ تَرَدُّدٌ",
+    objectif: "Savoir si un caillou coincé dans le pilier compte.",
+    matn: "وَفِي إجْزَاءِ مَا وَقَفَ بِالْبِنَاءِ تَرَدُّدٌ",
+    regle_pratique: "Ton caillou s'est coincé dans une fente du pilier et n'est pas retombé ? Il compte, selon l'avis le mieux fondé. Mais des savants ont hésité : si tu as encore un caillou en main, en lancer un autre te met l'esprit en paix.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Le caillou coincé compte, selon l'avis retenu ; selon l'autre avis, il faut en jeter un autre."
+    },
+    explication: "Voilà une question que les anciens n'avaient pas posée. Le caillou monte, il tape le pilier, et il reste là-haut, logé dans une fissure, comme un oiseau dans un mur. A-t-il touché la stèle ? Tout dépend de ce qu'on appelle la stèle. Le pilier en fait-il partie ? Alors oui, il y est. Est-ce seulement le sol, à son pied ? Alors non, il est encore en route. Khalīl avait deux maîtres, et ils ne répondaient pas pareil : l'un penchait pour oui, l'autre, à La Mecque, disait non. Il a écrit honnêtement : on hésite. Ceux qui sont venus après ont tranché pour le oui.",
+    aqwal: [
+      { auteur: "al-Ḥaṭṭāb", avis: "Il semble que cela suffise.", statut: "non_precise" },
+      { auteur: "al-Manoūfī, maître de Khalīl (par at-Tawḍīḥ)", avis: "Il penchait pour dire que cela suffit, car le pilier tient à la stèle.", statut: "non_precise" },
+      { auteur: "Khalīl de La Mecque, autre maître de Khalīl (par at-Tawḍīḥ)", avis: "Il répondait que cela ne suffit pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : cela suffit, « وَهُوَ الْأَوْجَهُ », c'est l'avis le mieux fondé, puisque la stèle comprend le pilier ; Khalīl aurait pu ne pas parler d'hésitation (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb penche pour dire que cela suffit : « الظَّاهِرُ الْإِجْزَاءُ ».",
+    tanbihat: [
+      "Un caillou tombé derrière la grande stèle, sur son dos, ne compte pas, sans hésitation (al-ʿAdawī, ʿUlaysh).",
+      "Pour éviter la question, vise le pied du pilier (Khalīl, dans son livre sur le pèlerinage)."
+    ],
+    divergences: [],
+    exemple: "« Il est resté ! » Timothée pointe le doigt vers le haut. Tout le monde lève la tête. Dans une fente du mur, à trois mètres, son caillou le nargue. « Il va tomber », dit Prune. Ils attendent. Il ne tombe pas. Un pigeon vient l'examiner, il repart. « Et maintenant ? » Prune hausse les épaules. « Il compte. Enfin, la plupart le disent. » « La plupart ? » Il se mord la lèvre, il fouille son sac, il en trouve un de trop. « Tu sais quoi ? Je le lance. » Cette fois, il vise en bas. Il l'entend tomber parmi les autres. Il respire.",
+    erreurs_frequentes: [
+      "Viser le haut du pilier pour le plaisir.",
+      "Croire que les savants qui hésitent ne savent rien : ici, l'hésitation a été levée."
+    ],
+    termes: [
+      { ar: "تَرَدُّد", translit: "taraddoud", def: "Hésitation, perplexité. Chez Khalīl : hésitation des savants tardifs, sur la transmission des anciens ou faute de texte des anciens." }
+    ],
+    quiz: [
+      { q: "Le caillou reste coincé dans le pilier. Quel est l'avis retenu ?", choix: ["Tout est à refaire", "Il ne compte pas", "Il compte s'il tombe avant la nuit", "Il compte"], bonne: 3, explication: "« فَمَا وَقَفَ مِنْ الْحَصَيَاتِ بِالْبِنَاءِ مُجْزِئٌ » (al-Dardīr)." },
+      { q: "Qui hésitait, dans la phrase de Khalīl ?", choix: ["Mālik et Ibn al-Qāsim", "Les compagnons du Prophète", "Ses deux maîtres", "Les pèlerins"], bonne: 2, explication: "« تَرَدُّدٌ » : « بَيْنَ شَيْخَيْ الْمُصَنِّفِ » (al-Dasūqī)." },
+      { q: "Mise en situation : Timothée n'a plus un seul caillou, et le dernier est coincé là-haut. Que lui dis-tu ?", choix: ["« Il compte, selon l'avis retenu »", "« Grimpe le chercher »", "« Tu dois une bête »", "« Recommence les sept »"], bonne: 0, explication: "« الظَّاهِرُ الْإِجْزَاءُ » (al-Ḥaṭṭāb) ; « وَهُوَ الْأَوْجَهُ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "134" },
+    alertes: [
+      "Texte de ʿUlaysh (21614/813) : « لِلشَّيْخَيْنِ الْمُتَقَدِّمِينَ لِعَدَمِ نَصِّ الْمُتَقَدِّمِينَ » (« deux maîtres anciens, faute de texte des anciens ») ; lire « الْمُتَأَخِّرَيْنِ », « deux maîtres tardifs » (al-Kharashī, 91/694) (n° 2431). Le sens s'inverse.",
+      "Relancer un caillou pour être tranquille est un conseil de prudence de cette fiche : ces textes ne le demandent pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 50–51 (Shamela 21604, pages 600–601) ; témoins : al-Kharashī et al-ʿAdawī (91/693–694) ; al-Mawwāq (21611/1228) ; ʿUlaysh (21614/813) ; at-Tawḍīḥ (14442/1115)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-16",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 16,
+    titre: "Il faut suivre l'ordre des trois stèles",
+    titre_ar: "وَبِتَرَتُّبِهِنَّ",
+    objectif: "Savoir jeter sur les trois stèles dans le bon ordre.",
+    matn: "وَبِتَرَتُّبِهِنَّ",
+    regle_pratique: "Respecte l'ordre : d'abord la stèle proche de la mosquée de Minā, puis celle du milieu, puis la grande. C'est une condition. Si tu t'es trompé, même sans le vouloir, refais celle que tu avais jetée trop tôt, et celles qui viennent après elle.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Ce qui a été jeté trop tôt ne compte pas. Refait le jour même : rien de plus. Jamais refait : une bête."
+    },
+    explication: "Un, deux, trois. Pas deux, un, trois. On dirait un escalier : tu ne peux pas poser le pied sur la troisième marche tant que la deuxième n'est pas là. Si tu commences par la grande stèle, tes sept cailloux tombent dans le vide, en quelque sorte. Ils sont bien partis, bien lancés, ils ne comptent pas. Et ne dis pas « je ne savais pas » : ici, l'oubli n'excuse pas. La bonne nouvelle, c'est qu'il ne faut presque jamais tout refaire. Cherche simplement jusqu'où l'ordre était bon. À partir de là, tu reprends. Le jour même, cela ne coûte que des cailloux et un peu de marche.",
+    aqwal: [
+      { auteur: "Mālik et Ibn al-Qāsim (par al-Mawwāq)", avis: "Celui qui a inversé l'ordre refait celle qu'il a avancée et ce qui vient après elle, seulement.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est une condition, « فَإِنْ نَكَّسَ، أَوْ تَرَكَ الْأُولَى مَثَلًا، أَوْ بَعْضَهَا وَلَوْ سَهْوًا لَمْ يُجْزِهِ », s'il inverse, s'il laisse la première ou une partie, même par oubli, cela ne suffit pas (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ne rien refaire du tout revient à n'avoir pas jeté : une bête est due (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Malo sort de l'hôtel, il marche droit devant lui, et la première stèle qu'il rencontre, c'est la grande. Alors il jette. Sept beaux lancers. Puis la suivante. Puis la dernière, tout au bout, près de la mosquée. Il rentre, content. Nadège, qui épluche une orange, lui demande par où il est passé. Il raconte. L'épluchure s'arrête. « Tu l'as fait à l'envers. » « Comment ça, à l'envers ? » Elle aligne trois quartiers sur la serviette et les touche du doigt. « Celle de la mosquée, tu l'as faite : elle est bonne. Il te reste le milieu, puis la grande. » Quatorze cailloux. Il regarde l'heure, il attrape un quartier. « Je le mange en route. »",
+    erreurs_frequentes: [
+      "Commencer par la grande stèle parce que l'on arrive du côté de La Mecque.",
+      "Croire que l'oubli ou l'ignorance rend l'ordre facultatif.",
+      "Tout recommencer depuis le début quand la première était bonne."
+    ],
+    termes: [
+      { ar: "تَرْتِيبُ الْجِمَارِ", translit: "tartîb al-jimâr", def: "L'ordre des trois stèles : celle de la mosquée de Minā, celle du milieu, puis la grande." },
+      { ar: "جَمْرَةُ الْعَقَبَةِ", translit: "jamratou l-ʿaqaba", def: "La grande stèle de Minā, sur laquelle on jette sept cailloux le matin de la fête." }
+    ],
+    quiz: [
+      { q: "Quel est le bon ordre ?", choix: ["La grande, le milieu, la mosquée", "La mosquée, le milieu, la grande", "Le milieu, la grande, la mosquée", "Comme on veut"], bonne: 1, explication: "« يَبْدَأَ بِاَلَّتِي تَلِي مَسْجِدَ مِنًى، ثُمَّ بِالْوُسْطَى وَيَخْتِمَ بِالْعَقَبَةِ » (al-Dardīr)." },
+      { q: "Il s'est trompé d'ordre sans le savoir. Est-ce valable ?", choix: ["Oui, l'oubli excuse", "Oui, contre une prière", "Oui, pour un premier pèlerinage", "Non"], bonne: 3, explication: "« وَلَوْ سَهْوًا لَمْ يُجْزِهِ » (al-Dardīr)." },
+      { q: "Mise en situation : Malo a fait la grande, puis le milieu, puis celle de la mosquée. Que doit-il refaire ce soir, avant le coucher ?", choix: ["Rien", "Les trois", "Le milieu, puis la grande", "La mosquée seulement"], bonne: 2, explication: "Seule la première est à sa place : « أَعَادَ الْمُقَدَّمَ وَمَا بَعْدَهُ فَقَطْ » (Mālik et Ibn al-Qāsim, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "134" },
+    alertes: [
+      "Attention aux noms : al-Kharashī appelle « la plus grande » la stèle proche de la mosquée. Dans nos fiches, « la grande » est toujours celle du côté de La Mecque.",
+      "Texte d'al-Mawwāq (21611/1229) : le passage d'al-Kāfī sur l'ordre inversé est brouillé, des mots y sont répétés ou déplacés (n° 2430). Nous ne l'utilisons pas ; la règle de Mālik, juste avant, est claire.",
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Dasūqī. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 51 (Shamela 21604, page 601) ; témoins : al-Kharashī (91/694) ; al-Mawwāq (21611/1228–1229) ; ʿUlaysh (21614/813–814)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-17",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 17,
+    titre: "Celui qui a oublié une stèle",
+    titre_ar: "وَأَعَادَ مَا حَضَرَ بَعْدَ الْمَنْسِيَّةِ وَمَا بَعْدَهَا فِي يَوْمِهَا فَقَطْ",
+    objectif: "Savoir réparer l'oubli d'une stèle, un autre jour.",
+    matn: "وَأَعَادَ مَا حَضَرَ بَعْدَ الْمَنْسِيَّةِ وَمَا بَعْدَهَا فِي يَوْمِهَا فَقَطْ",
+    regle_pratique: "Tu découvres un autre jour que tu avais oublié une stèle ? Jette-la, puis celles qui la suivaient ce jour-là. Si tu avais déjà jeté pour aujourd'hui, recommence aussi, de préférence. Ne refais pas les jours entre les deux. Et tu dois une bête pour le retard.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Une bête est due pour le retard. Après le coucher du soleil du treizième jour, on ne peut plus jeter."
+    },
+    explication: "C'est un peu comme un carnet où il manque une ligne. Tu ne déchires pas tout le carnet. Tu ouvres la bonne page, tu écris la ligne qui manque, et tu recopies ce qui venait dessous. Ensuite, tu reviens à la page du jour. Et les pages du milieu ? Fermées. Elles sont justes, leur heure est passée, laisse-les dormir. Al-Kharashī compare avec la prière : tu as oublié celle de l'aube, tu t'en aperçois le soir ; tu la fais, puis celles dont l'heure n'est pas finie, et tu ne reviens pas sur le ẓuhr ni le ʿasr. C'est le même esprit : on répare, on ne se noie pas.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "S'il se rappelle, avant le coucher du soleil, un caillou oublié la veille à la première stèle : un caillou sur la première, sept et sept sur les deux autres, puis il refait ceux du jour. Il doit une bête pour la veille.", statut: "non_precise" },
+      { auteur: "Ibn Hāroūn (par al-Ḥaṭṭāb)", avis: "Refaire ceux du jour est seulement recommandé.", statut: "non_precise" },
+      { auteur: "un avis rapporté par Ibn Shās (par al-Ḥaṭṭāb)", avis: "Il ne refait pas ce qu'il a jeté le jour même.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : la stèle oubliée et celles d'après, le même jour, « وُجُوبًا », c'est obligatoire ; celles du jour présent, « نَدْبًا », c'est recommandé ; les jours entre les deux ne sont pas refaits (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb n'a trouvé aucun texte pour celui qui n'a plus le temps que d'une série avant le coucher. Il lui semble que l'on rattrape d'abord la veille ; sauf le dernier jour, où l'on jette d'abord pour le jour même.",
+    tanbihat: [
+      "Tu t'en souviens avant d'avoir jeté pour aujourd'hui ? Rattrape d'abord, puis jette pour aujourd'hui : là, l'ordre est obligatoire (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Gontran ouvre son sac le dernier jour, il a fini, il veut jeter le papier. Dedans, un petit paquet noué. Sept cailloux. Sur le papier, son écriture : « 11, première. » Il s'assoit d'un coup sur la valise. « Esther. Le premier jour. La première stèle. » Elle comprend aussitôt. Il est quatre heures, le soleil est encore haut. « Tu fais celle-là. Puis les deux autres, pour ce jour-là. Hier, tu n'y touches pas. » « Et aujourd'hui ? » « Aujourd'hui, tu recommences, c'est mieux. » Il compte sur ses doigts. Quarante-deux cailloux. Il retire sa veste, il la lui tend. « Garde-moi la valise. »",
+    erreurs_frequentes: [
+      "Ne jeter que la stèle oubliée, sans celles qui la suivaient.",
+      "Recommencer tous les jours depuis le début.",
+      "Attendre d'être rentré : après le coucher du soleil du treizième jour, il est trop tard."
+    ],
+    termes: [
+      { ar: "تَرْتِيبُ الْجِمَارِ", translit: "tartîb al-jimâr", def: "L'ordre des trois stèles : celle de la mosquée de Minā, celle du milieu, puis la grande." },
+      { ar: "قَضَاء", translit: "qadâ'", def: "Rattrapage : faire la prière après la sortie de son temps." }
+    ],
+    quiz: [
+      { q: "Le lendemain, on se rappelle avoir oublié la première stèle. Que jette-t-on pour la veille ?", choix: ["Les trois : elle, puis les deux suivantes", "Elle seule", "La grande seule", "Rien, c'est trop tard"], bonne: 0, explication: "« وَإِعَادَةِ مَا بَعْدَهَا وُجُوبًا أَيْضًا لِوُجُوبِ التَّرْتِيبِ » (al-Dardīr)." },
+      { q: "Que fait-on des jours passés entre l'oubli et aujourd'hui ?", choix: ["On les refait tous", "On n'y touche pas", "On en refait la moitié", "On paie pour chacun"], bonne: 1, explication: "« وَلَا يُعِيدُ جَمَرَاتِ الْيَوْمِ الثَّالِثِ » (al-Dardīr)." },
+      { q: "Mise en situation : Gontran veut tout laisser et rentrer chez lui. Il est quatre heures, le dernier jour. Que lui dis-tu ?", choix: ["« Rentre, ça n'a pas d'importance »", "« Jette ce soir, après le coucher »", "« Attends demain »", "« Rattrape-toi maintenant, et offre une bête »"], bonne: 3, explication: "Il en est encore temps avant le coucher ; « وَعَلَيْهِ دَمٌ لِلْأَمْسِ » (al-Moudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "134–135" },
+    alertes: [
+      "Texte de ʿUlaysh (21614/814) : « أَوْ رَمَى فِي رَابِعِهِ » (« ou bien il a jeté le quatrième jour ») ; lire « وَرَمَى », « et il a jeté » (al-Kharashī, 91/694 : « ثُمَّ رَمَى ») (n° 2432). Le sens change.",
+      "Texte d'al-Mawwāq (21611/1230) : « وَإِنْ لَمْ يَذْكُرْ إلَّا بَعْدَ يَوْمِهِ » (« après son jour ») ; lire « بَعْدَ رَمْيِ يَوْمَيْنِ », « après deux jours de jet » (al-Ḥaṭṭāb, 569/1244) (n° 2433). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 51 (Shamela 21604, page 601) ; témoins : al-Kharashī (91/694) ; al-Mawwāq (21611/1229–1230) ; ʿUlaysh (21614/814) ; at-Tawḍīḥ (14442/1117)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-18",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 18,
+    titre: "Ne pas traîner entre deux jets",
+    titre_ar: "وَنُدِبَ تَتَابُعُهُ",
+    objectif: "Savoir s'il faut jeter ses cailloux sans s'arrêter.",
+    matn: "وَنُدِبَ تَتَابُعُهُ",
+    regle_pratique: "Jette tes cailloux l'un après l'autre, sans traîner, et passe d'une stèle à la suivante en ne t'arrêtant que pour invoquer Dieu. C'est recommandé. Une pause, un imprévu, un oubli n'annulent rien : tu reprends où tu en étais.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien : les cailloux déjà jetés comptent. Évite pourtant de t'interrompre exprès : pour certains savants, cela annule."
+    },
+    explication: "Le geste a son rythme. Un caillou, « Allâhou akbar ». Un autre, « Allâhou akbar ». Pas besoin de courir, pas besoin de consulter son téléphone entre le troisième et le quatrième non plus. Mais la vie s'en mêle : quelqu'un te bouscule, un enfant pleure, tes cailloux s'éparpillent. Faut-il tout reprendre ? Non. Compare avec les ablutions, dit Khalīl dans un autre livre, c'est exactement l'inverse : là-bas, il faut enchaîner, et l'ordre est souple ; ici, l'ordre est strict, et l'on peut souffler. Souviens-toi de cela : à Minā, ce qui compte, c'est « lequel d'abord », pas « combien de temps entre deux ».",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "On enchaîne les jets, sans rien attendre entre deux cailloux.", statut: "non_precise" },
+      { auteur: "Abū al-Ḥasan aṣ-Ṣaghīr (par al-Ḥaṭṭāb)", avis: "C'est seulement le meilleur : les cas d'oubli, dans al-Moudawwana, le montrent.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "Celui qui sait où manque un caillou jette ce caillou seulement, sans refaire toute la stèle.", statut: "mashhur" },
+      { auteur: "Ibn ʿAbd as-Salām (par al-Ḥaṭṭāb)", avis: "S'interrompre exprès ne suffit pas, de l'accord de tous.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَنُدِبَ تَتَابُعُهُ », enchaîner est recommandé ; al-Dardīr l'explique des stèles entre elles, puis juge plus juste de l'entendre des cailloux entre eux. Al-Bājī, Ibn Bashīr et Ibn Rāshid donnent cet avis comme le plus répandu (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb expose deux voies sans trancher en son nom : recommandé en tout cas (l'avis le plus répandu), ou condition pour celui qui n'a pas oublié.",
+    tanbihat: [
+      "Jeter un caillou sur chaque stèle, et faire sept fois le tour, laisse la première complète et un seul caillou valable sur la deuxième : il en reste six, puis sept (Ibn al-Mawwāz, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Enchaîner est recommandé (Ibn Bashīr, Abū al-Ḥasan, Khalīl) ; pour Sanad, Ibn Hāroūn et Ibn ʿAbd as-Salām, c'est une condition quand on n'a pas oublié (al-Ḥaṭṭāb, al-Dasūqī)."
+    ],
+    exemple: "Quatre. Cinq. Et là, un coup d'épaule, et le sac de Kléber se renverse. Les cailloux roulent partout, sous les pieds, sous les robes. Il se retrouve à quatre pattes. « Laisse-les ! » crie Imane. « Ils sont propres ! » « On va te marcher dessus ! » Elle le tire par la ceinture, elle l'emmène à l'écart, elle vérifie qu'il a ses dix doigts. Ils boivent. Il tremble un peu. Dix minutes passent. « Il faut que je recommence tout ? » Elle lui donne deux cailloux à elle. « Tu en étais à cinq. » « Oui. » « Alors six, et sept. » Il se relève, il inspire. « Allâhou akbar. »",
+    erreurs_frequentes: [
+      "Recommencer les sept cailloux parce que l'on a été interrompu.",
+      "S'arrêter exprès au milieu pour téléphoner ou se filmer."
+    ],
+    termes: [
+      { ar: "تَتَابُعُ الرَّمْيِ", translit: "tatâbouʿ ar-ramy", def: "Enchaîner les jets de cailloux, sans pause inutile." },
+      { ar: "تَرْتِيبُ الْجِمَارِ", translit: "tartîb al-jimâr", def: "L'ordre des trois stèles : celle de la mosquée de Minā, celle du milieu, puis la grande." }
+    ],
+    quiz: [
+      { q: "Enchaîner les cailloux sans pause est :", choix: ["Interdit", "Obligatoire, sinon tout est nul", "Recommandé", "Sans intérêt"], bonne: 2, explication: "« وَنُدِبَ تَتَابُعُهُ » (Khalīl)." },
+      { q: "À Minā, qu'est-ce qui est strict ?", choix: ["L'ordre des stèles", "La vitesse", "Le silence", "La couleur des cailloux"], bonne: 0, explication: "« لِأَنَّ التَّرْتِيبَ هُنَا وَاجِبٌ وَالْفَوْرَ لَيْسَ بِوَاجِبٍ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Kléber a jeté cinq cailloux, puis a dû s'arrêter dix minutes. Combien en jette-t-il encore sur cette stèle ?", choix: ["Sept", "Deux", "Cinq", "Aucun"], bonne: 1, explication: "Les cinq premiers comptent : « اعْتَدَّ بِالْخَمْسِ الْأُوَلِ » (Khalīl)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "134–136" },
+    alertes: [
+      "Texte d'al-Ḥaṭṭāb (569/1244) : « إلَّا أَنَّهُ مِنْ شُرُوطِ صِحَّةِ الرَّمْيِ » (« sauf que c'est une condition ») ; lire « لَا أَنَّهُ », « et non une condition », comme l'exigent la suite de la phrase et le résumé d'al-Ḥaṭṭāb (569/1245) (n° 2434). Le sens s'inverse.",
+      "Texte d'al-Ḥaṭṭāb (569/1245) : « وَاجِبٌ مُطْلَقًا مَعَ الذِّكْرِ » ; lire « مُطْلَقًا أَوْ مَعَ الذِّكْرِ », « dans tous les cas, ou seulement quand on n'a pas oublié » (569/1243) (n° 2435). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 51 (Shamela 21604, page 601) ; témoins : al-Kharashī et al-ʿAdawī (91/694) ; al-Mawwāq (21611/1229) ; ʿUlaysh (21614/814–815)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-19",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 19,
+    titre: "Celui qui n'a jeté que cinq cailloux à chaque stèle",
+    titre_ar: "فَإِنْ رَمَى بِخَمْسٍ خَمْسٍ اعْتَدَّ بِالْخَمْسِ الْأُوَلِ",
+    objectif: "Savoir corriger un compte trop court sur les trois stèles.",
+    matn: "فَإِنْ رَمَى بِخَمْسٍ خَمْسٍ اعْتَدَّ بِالْخَمْسِ الْأُوَلِ",
+    regle_pratique: "Tu n'as jeté que cinq cailloux sur chaque stèle ? Seuls les cinq de la première comptent. Ajoutes-y deux, puis jette sept cailloux sur la deuxième et sept sur la grande. Le jour même, tu ne dois rien d'autre ; plus tard, tu dois aussi une bête.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Complété le jour même : rien de plus. Complété après le coucher du soleil : une bête."
+    },
+    explication: "On croirait un problème d'école. Cinq, cinq et cinq : il en manque deux partout, donc six à jeter ? Eh non ! Réfléchis avec l'escalier. La première stèle n'était pas finie quand tu es passé à la deuxième. Donc la deuxième est venue trop tôt. Et la troisième aussi. Ces dix cailloux-là s'effacent. Mais les cinq premiers, eux, étaient à leur place, et rien ne les abîme : tu les gardes. Deux plus sept plus sept, seize. Tu tiens là toute la leçon des deux fiches d'avant, en un seul exemple : l'ordre est obligatoire, voilà pourquoi tu perds dix cailloux ; enchaîner est seulement recommandé, voilà pourquoi tu en sauves cinq.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Il s'en souvient le jour même : deux cailloux sur la première, sept sur celle du milieu, sept sur la grande, et aucune bête. Le lendemain, il fait de même, et offre une bête, selon l'un des deux avis de Mālik.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il garde les cinq premiers, « وَكَمَّلَهَا بِحَصَاتَيْنِ وَرَمَى الثَّانِيَةَ وَالثَّالِثَةَ بِسَبْعٍ سَبْعٍ », il les complète par deux cailloux et en jette sept sur chacune des deux autres, sans bête s'il s'en souvient le jour même (al-Dardīr) ; après le coucher, une bête (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Que ce soit exprès ou par oubli, le compte est le même (al-Dasūqī)."
+    ],
+    divergences: [
+      "Pour ceux qui font de l'enchaînement une condition, même les cinq premiers sont perdus (al-Dasūqī, ʿUlaysh)."
+    ],
+    exemple: "« Cinq, comme les cinq prières », explique Raoul, très fier de sa logique. Léopoldine pose sa fourchette. « Cinq cailloux ? Par stèle ? » « Bien sûr. » Autour de la table, on arrête de mâcher. Elle prend le sel, le poivre et la moutarde, elle les met en file. « Là, sur la première, il t'en manque deux. Tu y vas, tu les jettes. » Il hoche la tête. « Et deux au poivre, et deux à la moutarde. » « Non. Sept au poivre. Sept à la moutarde. » « Mais j'en avais déjà mis cinq ! » « Trop tôt. » Il contemple la moutarde avec rancune. Dehors, il fait encore jour. Il prend ses chaussures.",
+    erreurs_frequentes: [
+      "Ajouter deux cailloux à chaque stèle, et se croire quitte.",
+      "Tout refaire, vingt et un cailloux, alors que cinq sont déjà bons."
+    ],
+    termes: [
+      { ar: "تَرْتِيبُ الْجِمَارِ", translit: "tartîb al-jimâr", def: "L'ordre des trois stèles : celle de la mosquée de Minā, celle du milieu, puis la grande." },
+      { ar: "تَتَابُعُ الرَّمْيِ", translit: "tatâbouʿ ar-ramy", def: "Enchaîner les jets de cailloux, sans pause inutile." }
+    ],
+    quiz: [
+      { q: "Cinq cailloux sur chaque stèle : combien restent valables ?", choix: ["Quinze", "Dix", "Aucun", "Cinq"], bonne: 3, explication: "« اعْتَدَّ بِالْخَمْسِ الْأُوَلِ » (Khalīl)." },
+      { q: "Pourquoi les dix autres sont-ils perdus ?", choix: ["Ils étaient trop petits", "Il faisait nuit", "La première stèle n'était pas finie", "Il a mal visé"], bonne: 2, explication: "« لِأَنَّ الثَّانِيَةَ وَالثَّالِثَةَ وَقَعَتَا قَبْلَ إكْمَالِ الْأُولَى » (al-Dardīr)." },
+      { q: "Mise en situation : Raoul repart avant le coucher du soleil. Combien de cailloux emporte-t-il ?", choix: ["Six", "Seize", "Vingt et un", "Deux"], bonne: 1, explication: "Deux, puis sept, puis sept : « رَمَى الْأُولَى بِحَصَاتَيْنِ ثُمَّ الْوُسْطَى بِسَبْعٍ ثُمَّ الْعَقَبَةَ بِسَبْعٍ » (al-Moudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "135" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne reprend pas ces mots de Khalīl à part, mais il cite le cas d'al-Moudawwana dans son commentaire de l'enchaînement (p. 135).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 51 (Shamela 21604, page 601) ; témoins : al-Kharashī et al-ʿAdawī (91/694) ; al-Mawwāq (21611/1229–1230) ; ʿUlaysh (21614/814–815)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-20",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 20,
+    titre: "Celui à qui il manque un caillou, sans savoir où",
+    titre_ar: "وَإِنْ لَمْ يَدْرِ مَوْضِعَ حَصَاةٍ اعْتَدَّ بِسِتٍّ مِنْ الْأُولَى",
+    objectif: "Savoir que faire quand il manque un caillou, sans savoir où.",
+    matn: "وَإِنْ لَمْ يَدْرِ مَوْضِعَ حَصَاةٍ اعْتَدَّ بِسِتٍّ مِنْ الْأُولَى",
+    regle_pratique: "Il te manque un caillou, et tu ne sais pas à quelle stèle ? Fais comme s'il manquait à la première : jettes-y un caillou, puis sept sur celle du milieu et sept sur la grande. Fait le jour même, cela ne coûte rien d'autre.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Un caillou manque peut-être. Réparé le jour même : rien de plus ; un autre jour : une bête."
+    },
+    explication: "Tu glisses la main dans ta poche, et tu sens quelque chose de dur. Un caillou. Il ne devrait pas être là. Lequel est-ce ? Le septième de la première ? Le quatrième de la grande ? Tu as beau fermer les yeux et refaire le chemin, rien. On ne te demande pas de deviner. On te demande de prendre le cas le plus gênant : il manquait à la première. Tu la complètes, et tu refais les deux autres, puisqu'elles sont peut-être venues trop tôt. Quinze cailloux, et plus aucun doute, quel que soit l'endroit. C'est le prix de la tranquillité. Il n'est pas très élevé.",
+    aqwal: [
+      { auteur: "Mālik, premier avis (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "Un caillou sur la première, puis sept et sept sur les deux autres. C'est l'avis que prend Ibn al-Qāsim.", statut: "mashhur" },
+      { auteur: "Mālik, second avis (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "Sept cailloux sur chacune des trois.", statut: "non_precise" },
+      { auteur: "Livre d'al-Abharī (par al-Ḥaṭṭāb)", avis: "Celui à qui il reste un caillou en main le jette sur la première, puis sept et sept. D'autres disent qu'il recommence tout ; le premier avis nous plaît davantage.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « اعْتَدَّ بِسِتٍّ مِنْ الْأُولَى », il compte six cailloux sur la première, qu'il soit sûr de l'oubli ou qu'il en doute (al-Dardīr), puis il la complète et jette sept et sept (al-Dasūqī). Al-Bājī dit que c'est l'avis le plus répandu (ʿUlaysh).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Sûr d'avoir fini la première ? Un caillou sur la deuxième, puis sept sur la grande (al-Dardīr, al-Dasūqī). Sûr des deux premières ? Un caillou sur la grande suffit (ʿUlaysh).",
+      "Deux cailloux manquants ? Il en compte cinq sur la première, et ainsi de suite (al-Dasūqī).",
+      "Il ne sait même plus de quel jour il s'agit ? Il fait cette réparation pour chacun des deux jours, avec une bête (al-Dasūqī)."
+    ],
+    divergences: [
+      "Mālik est revenu de ce premier avis (al-Mawwāq, ʿUlaysh) ; l'école a pourtant gardé le premier, celui de Khalīl et d'Ibn al-Qāsim."
+    ],
+    exemple: "Cyprien vide ses poches sur le lit : un mouchoir, un ticket, un bonbon, un caillou. Il fixe le caillou. Le caillou le fixe. « Jonas ? » « Mmh. » « Tu en avais pris combien pour moi ? » « Vingt et un. Je les ai comptés deux fois. » Silence. Jonas se redresse sur un coude. « Oh non. » « Je ne sais pas laquelle. » Ils refont tout, à voix basse, la dame au parapluie, le petit garçon, le moment où il a éternué. « C'est là ! Non. Peut-être. » Jonas se lève, il cherche ses sandales sous le lit. « Un, sept et sept. Viens. Je t'accompagne, et cette fois, on compte tout haut. »",
+    erreurs_frequentes: [
+      "Jeter le caillou restant au hasard et se dire que c'est fait.",
+      "Se torturer pour deviner, au lieu de suivre la règle.",
+      "Compter dans sa tête quand on est fatigué : à voix haute, on se trompe moins."
+    ],
+    termes: [
+      { ar: "شَكّ", translit: "chakk", def: "Doute : les deux possibilités se valent." },
+      { ar: "تَرْتِيبُ الْجِمَارِ", translit: "tartîb al-jimâr", def: "L'ordre des trois stèles : celle de la mosquée de Minā, celle du milieu, puis la grande." }
+    ],
+    quiz: [
+      { q: "Il manque un caillou, on ne sait où. À quelle stèle le compte-t-on ?", choix: ["À la première", "À celle du milieu", "À la grande", "À aucune"], bonne: 0, explication: "« اعْتَدَّ بِسِتٍّ مِنْ الْأُولَى » (Khalīl)." },
+      { q: "Et si l'on est sûr d'avoir bien fini la première ?", choix: ["On la refait quand même", "On ne fait rien", "On recommence les trois", "On fait comme s'il manquait à la deuxième"], bonne: 3, explication: "« اعْتَدَّ بِسِتٍّ مِنْ الثَّانِيَةِ » (al-Dardīr)." },
+      { q: "Mise en situation : Cyprien trouve un caillou dans sa poche, l'après-midi même, sans savoir d'où il vient. Combien en jette-t-il en tout ?", choix: ["Un", "Vingt et un", "Quinze", "Sept"], bonne: 2, explication: "Un, puis sept, puis sept : « فَيُكَمِّلُهَا بِحَصَاةٍ، ثُمَّ يَرْمِي الثَّانِيَةَ وَالثَّالِثَةَ بِسَبْعٍ سَبْعٍ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "135" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne reprend pas ces mots de Khalīl à part, mais il cite le cas d'al-Moudawwana dans son commentaire de l'enchaînement (p. 135).",
+      "Ces textes ne parlent pas ici de celui qui doute sans cesse, à chaque prière et à chaque compte. Si c'est ton cas, demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 51–52 (Shamela 21604, pages 601–602) ; témoins : al-Kharashī (91/694) ; al-Mawwāq (21611/1230) ; ʿUlaysh (21614/815)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-396 */
+  /* FIN-UNITE-397 */
 ]);
