@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 12 — v1.1
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 12 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p11.js — haj-01-13 (les jours de Minā), à partir de la fiche 21, et sa synthèse ;
@@ -8,7 +8,10 @@
           al-Mawwāq (21611/1230–1231), ʿUlaysh (21614/815–817), at-Tawḍīḥ (14442/1118–1119).
    v1.1 : unité 399 — haj-01-14-01 à -08b (Mawāhib, t. 3, p. 136–139 ; al-Dardīr / al-Dasūqī, t. 2, p. 52–54)
           (2026-12-31) ; n° 2439 à 2443 ; témoins : al-Kharashī et al-ʿAdawī (91/695–697), al-Mawwāq (21611/1231–1234),
-          ʿUlaysh (21614/817–820), at-Tawḍīḥ (14442/1133–1137). */
+          ʿUlaysh (21614/817–820), at-Tawḍīḥ (14442/1133–1137).
+   v1.2 : unité 400 — haj-01-14-09 à -16 et la synthèse haj-01-14-syn (Mawāhib, t. 3, p. 138–140 ;
+          al-Dardīr / al-Dasūqī, t. 2, p. 54) (2026-12-31) ; n° 2444 à 2447 ; témoins : al-Kharashī et al-ʿAdawī (91/697–698),
+          al-Mawwāq (21611/1235–1237), ʿUlaysh (21614/820–822), at-Tawḍīḥ (14442/1083–1084, 1108, 1113, 1137). */
 App.data.ajouterFiches([
   /* Unité 398 — haj-01-13-21 à -25 : jeter pour un enfant, les meilleurs moments, les invocations ; synthèse */
   {
@@ -714,6 +717,417 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 54 (Shamela 21604, page 604) ; témoins : al-Kharashī et al-ʿAdawī (91/697) ; al-Mawwāq (21611/1234) ; ʿUlaysh (21614/820) ; at-Tawḍīḥ (14442/1137)."
     ],
     verification: "verifie"
+  },
+  /* Unité 400 — haj-01-14-09 à -16 et synthèse : le groupe, les mots, les sandales, porter quelqu'un */
+  {
+    id: "haj-01-14-09",
+    kitab: "haj", bab: "01", fasl: "14", ordre: 9,
+    titre: "Le groupe attend un jour ou deux",
+    titre_ar: "وَالرُّفْقَةُ فِي كَيَوْمَيْنِ",
+    objectif: "Savoir quand tout le groupe doit attendre une femme.",
+    matn: "وَالرُّفْقَةُ فِي كَيَوْمَيْنِ",
+    regle_pratique: "Une femme du groupe a ses règles et n'a pas encore fait son grand tour ? Si elle sera pure d'ici un jour ou deux environ, tout le groupe l'attend. Si c'est plus long, le groupe peut partir ; son mari ou proche et celui qui la transporte restent avec elle.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Au-delà de deux jours environ, le groupe n'est plus tenu d'attendre."
+    },
+    explication: "Un groupe, c'est quoi ? Des gens qui ont pris la même route, et qui, au bout de trois semaines, connaissent le ronflement de chacun. Il manque deux jours à l'une d'entre eux. On regarde sa montre, on soupire, on pense au travail. La règle tranche avec bon sens : deux jours, cela se partage. On attend, tous. Dix jours, non, ce serait écraser trente personnes pour une seule ; là, ceux qui sont responsables d'elle restent, et les autres rentrent. Entre « chacun pour soi » et « tout le monde s'arrête », les savants ont cherché le point où la solidarité reste possible. Ils ont dit : deux jours, environ.",
+    aqwal: [
+      { auteur: "Mālik (par at-Tawḍīḥ)", avis: "Si l'empêchement dure un jour, deux jours ou à peu près, on retient ses compagnons ; plus longtemps, non.", statut: "non_precise" },
+      { auteur: "al-Bājī (par al-Mawwāq)", avis: "Cela concerne, à son avis, la femme sans proche avec elle, dans un grand convoi ; celle qui a un proche, sur une route sûre, non.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَحُبِسَتْ لَهَا الرُّفْقَةُ أَيْضًا فِي كَيَوْمَيْنِ… لَا أَكْثَرَ مِنْ ذَلِكَ », le groupe est retenu pour elle deux jours environ, pas davantage ; sans doute à condition que la route soit sûre (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Au-delà, on ne retient que le transporteur et le mari ou proche (al-Dasūqī)."
+    ],
+    divergences: [
+      "« Deux jours environ » : exactement deux (ce que suggère adh-Dhakhīra), ou un peu plus (ce que suggère al-Mawwāziyya) ; personne ne dit combien (al-ʿAdawī)."
+    ],
+    exemple: "Germain tape du doigt sur le programme. « Le départ, c'est ce soir. C'est imprimé ! » Dans le hall, les valises forment une petite muraille. Au fond, une jeune femme regarde ses pieds. Honorine, soixante-dix ans, s'assoit posément sur la plus grosse valise. Elle sort son tricot. « Combien ? » demande-t-elle à la jeune femme. « Demain soir, je pense. » « Alors demain soir. » « Mais… » commence Germain. Les aiguilles cliquettent. Un monsieur s'assoit à côté d'Honorine. Puis un autre. Quelqu'un propose du thé. Germain replie son programme en quatre, puis en huit. « Avec du sucre », dit-il enfin.",
+    erreurs_frequentes: [
+      "Partir sans elle alors qu'il ne manque qu'un jour.",
+      "Lui faire sentir qu'elle dérange tout le monde.",
+      "Obliger tout un groupe à rester dix jours."
+    ],
+    termes: [
+      { ar: "رُفْقَة", translit: "roufqa", def: "Compagnie de voyage : groupe qui fait halte et repart ensemble." },
+      { ar: "حَيْض", translit: "ḥayd", def: "Règles, menstrues." },
+      { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." }
+    ],
+    quiz: [
+      { q: "Combien de temps tout le groupe attend-il la femme qui n'a pas fait son grand tour ?", choix: ["Une semaine", "Deux jours environ", "Un mois", "Pas une heure"], bonne: 1, explication: "« وَالرُّفْقَةُ فِي كَيَوْمَيْنِ » (Khalīl)." },
+      { q: "Et s'il faut attendre plus longtemps ?", choix: ["Le groupe peut partir, ses proches restent", "Tout le monde reste", "Tout le monde part", "On tire au sort"], bonne: 0, explication: "« وَإِنَّمَا يُحْبَسُ الْكَرِيُّ وَالْوَلِيُّ فَقَطْ » (al-Dasūqī)." },
+      { q: "Mise en situation : une femme du groupe de Germain sera pure demain. Que lui dis-tu ?", choix: ["« Pars sans elle »", "« Qu'elle paie l'hôtel de tous »", "« Qu'elle fasse ses tours tout de suite »", "« Attendez-la »"], bonne: 3, explication: "« حُبِسَ الْكَرِيُّ وَمَنْ مَعَهُ مِنْ أَهْلِ رُفْقَتِهِ » (Mālik, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "138" },
+    alertes: [
+      "Ces textes ne parlent ni des avions ni des visas. Si le groupe ne peut vraiment pas attendre, demande à un savant : voir la fiche 08b.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 54 (Shamela 21604, page 604) ; témoins : al-Kharashī et al-ʿAdawī (91/697) ; al-Mawwāq (21611/1235–1236) ; ʿUlaysh (21614/820) ; at-Tawḍīḥ (14442/1137)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-14-10",
+    kitab: "haj", bab: "01", fasl: "14", ordre: 10,
+    titre: "Il est déconseillé de jeter un caillou qui a déjà servi",
+    titre_ar: "وَكُرِهَ رَمْيٌ بِمَرْمِيٍّ بِهِ",
+    objectif: "Savoir si l'on peut ramasser un caillou au pied des stèles.",
+    matn: "وَكُرِهَ رَمْيٌ بِمَرْمِيٍّ بِهِ",
+    regle_pratique: "Ne ramasse pas, pour le jeter, un caillou qui a déjà été jeté, par toi ou par un autre : c'est déconseillé. Si tu l'as fait, il compte. Prends plutôt tes cailloux ailleurs, et quelques-uns de plus.",
+    qualification: {
+      hukm: "makruh",
+      nature: "adab",
+      effet_si_omis: "Le caillou compte. Il vaut mieux en jeter un autre tant que les jours de Minā durent."
+    },
+    explication: "Il t'en manque un. Et devant toi, il y en a des milliers. La tentation est énorme ! Ibn al-Qāsim, le grand élève de Mālik, y a cédé lui-même. Un caillou lui échappe, il ne le retrouve pas, il en attrape un autre dans le tas, et hop. Il le raconte ensuite à son maître, sûrement pas très fier. « C'est déconseillé, dit Mālik. Mais je ne vois rien que tu doives faire. » Voilà le ton juste. Pourquoi déconseillé ? Parce que ce caillou a déjà fait son travail, comme l'eau qui a déjà servi à des ablutions. Le tien, celui que tu as choisi, porté, compté, n'a encore servi à personne.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "C'est déconseillé, et je ne vois rien que tu doives.", statut: "non_precise" },
+      { auteur: "at-Toūnisī (par ʿUlaysh)", avis: "Il vaut mieux en rejeter un autre tant que les jours de Minā ne sont pas finis ; après, on ne doit rien.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Jeter sept fois le même caillou ne suffit pas. Ibn ʿArafa discute ce point.", statut: "non_precise" },
+      { auteur: "Ibn Chaʿbān (par at-Tawḍīḥ)", avis: "Un caillou qui a déjà servi ne suffit pas.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَكُرِهَ رَمْيٌ بِمَرْمِيٍّ بِهِ », c'est déconseillé, que le caillou ait été jeté par lui ou par un autre, ce jour-là ou un autre, et même, semble-t-il, l'année d'avant (al-Dardīr) ; il suffit pourtant (al-Kharashī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ton propre caillou est tombé de ta main, et tu es sûr que c'est lui ? Reprends-le : il n'a pas servi (Mālik, par at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Un seul caillou : Mālik s'y montrait moins sévère ; ʿUlaysh retient que c'est déconseillé même pour un seul."
+    ],
+    exemple: "Quatre, cinq, six… Cédric ouvre la main. Vide. Le septième a glissé quelque part entre l'hôtel et ici. À ses pieds, au bord du bassin, il y en a un, rond, parfait, presque tiède. Il se baisse. « Hé, dit Daphné. Celui-là a déjà travaillé. » Il reste plié en deux, le bras tendu. « Tu en as un, toi ? » Elle fouille sa trousse, sous les mouchoirs, sous le baume à lèvres. Elle finit par en sortir un tout petit sac fermé d'un ruban. « Trois de secours. » « Tu les avais prévus ? » « Je te connais depuis onze ans. » Il en choisit un, avec respect. Sept.",
+    erreurs_frequentes: [
+      "Se servir au pied des stèles parce que c'est plus simple.",
+      "Croire qu'un tel caillou oblige à tout refaire.",
+      "Ramasser son caillou et le relancer sept fois."
+    ],
+    termes: [
+      { ar: "رَمْيُ الْجِمَارِ", translit: "ramyou l-jimâr", def: "Lancer des cailloux à Minā, le jour du sacrifice et les jours qui suivent." }
+    ],
+    quiz: [
+      { q: "Ramasser un caillou déjà jeté, pour le jeter soi-même :", choix: ["Est recommandé", "Est obligatoire", "Est déconseillé, mais il compte", "Annule le pèlerinage"], bonne: 2, explication: "« إنَّهُ لَمَكْرُوهٌ وَمَا أَرَى عَلَيْكَ شَيْئًا » (Mālik, par al-Mawwāq)." },
+      { q: "À quoi compare-t-on ce caillou ?", choix: ["À une pièce de monnaie", "À du pain sec", "À une bougie éteinte", "À l'eau qui a déjà servi aux ablutions"], bonne: 3, explication: "« لِأَنَّهُ أُدِّيَتْ بِهِ عِبَادَةٌ كَمَاءٍ تُوُضِّئَ بِهِ » (al-Kharashī)." },
+      { q: "Mise en situation : Cédric laisse tomber son caillou, et il est sûr de le reconnaître par terre. Que fait-il ?", choix: ["Il le reprend et le jette", "Il en prend un au pied de la stèle", "Il recommence les sept", "Il laisse tomber"], bonne: 0, explication: "« إنْ تَيَقَّنَ أَنَّهَا الْحَصَاةُ الَّتِي سَقَطَتْ مِنْهُ فَلْيَأْخُذْهَا » (Mālik, par at-Tawḍīḥ)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "139" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 54 (Shamela 21604, page 604) ; témoins : al-Kharashī et al-ʿAdawī (91/697–698) ; al-Mawwāq (21611/1236) ; ʿUlaysh (21614/821) ; at-Tawḍīḥ (14442/1113)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-14-11",
+    kitab: "haj", bab: "01", fasl: "14", ordre: 11,
+    titre: "Des mots à éviter : « la visite », pour le grand tour",
+    titre_ar: "كَأَنْ يُقَالَ لِلْإِفَاضَةِ طَوَافُ الزِّيَارَةِ",
+    objectif: "Savoir quels mots éviter pour parler du grand tour.",
+    matn: "كَأَنْ يُقَالَ لِلْإِفَاضَةِ طَوَافُ الزِّيَارَةِ",
+    regle_pratique: "En arabe, n'appelle pas le grand tour « les tours de la visite » : c'est déconseillé. Une visite, on la fait si l'on veut ; le grand tour, lui, est un pilier du pèlerinage. Dis « ṭawâf al-ifâḍa ».",
+    qualification: {
+      hukm: "makruh",
+      nature: "adab",
+      effet_si_omis: "Rien : c'est une question de mots, le grand tour reste valable."
+    },
+    explication: "Mālik avait l'oreille fine. Il entendait, derrière un mot, tout ce que le mot laisse passer. Une « visite », c'est quoi ? On passe, si l'on a le temps. On s'excuse, si l'on ne peut pas. Or voilà sept tours sans lesquels le pèlerinage n'existe pas ! Appeler cela une visite, dit al-Dardīr, c'est presque dire un mensonge. Bien sûr, personne n'a menti exprès. Mais les mots font leur chemin tout seuls. À force d'entendre « visite », un jour, quelqu'un croira qu'il peut s'en passer. Prendre soin de ses mots, c'est prendre soin de ceux qui les écoutent.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Le grand tour est celui que l'on nomme les tours de la visite ; Mālik n'aimait pas que l'on dise cela.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Ḥaqq (par al-Ḥaṭṭāb)", avis: "Mālik n'aimait pas non plus que l'on appelle les jours de Minā « ayyâm at-tachrîq ».", statut: "non_precise" },
+      { auteur: "Ibn Abī Zayd (par al-Ḥaṭṭāb)", avis: "Mālik refusait aussi le nom d'ʿatama pour la prière du ʿishāʾ, parce que le Coran la nomme ʿishāʾ.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : c'est déconseillé, « لِأَنَّهُ لَفْظٌ يَقْتَضِي التَّخْيِيرَ وَهُوَ رُكْنٌ », car le mot laisse croire que l'on a le choix, alors que c'est un pilier (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour les jours de Minā, Mālik préférait les mots du Coran : « des jours comptés » (al-Ḥaṭṭāb, d'après Ibn Abī Zayd)."
+    ],
+    divergences: [],
+    exemple: "« Demain, la petite visite, et on rentre ! » lance Paulin en bouclant son sac. Dans la chambre, on rit, on range. Seul Idriss a levé la tête. « La petite visite ? » « Oui, tu sais, les tours, là. Après, shopping. » « Et si tu n'as pas le temps, demain ? » « Bah, tant pis. » Idriss s'assoit au bord du lit, il cherche comment dire. « Paulin. Sans ces tours-là, tu n'as pas fait ton pèlerinage. » Le zip s'arrête à mi-chemin. « Mais tout le monde dit “ la visite ”. » « Oui. C'est bien le problème. » Paulin défait lentement son sac. Il cherche ses sandales.",
+    erreurs_frequentes: [
+      "Croire, à cause du mot, que ce tour est facultatif.",
+      "Corriger durement quelqu'un : ce n'est qu'un mot déconseillé."
+    ],
+    termes: [
+      { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." },
+      { ar: "زِيَارَة", translit: "ziyâra", def: "Visite ; dans le livre du pèlerinage, la visite à Médine pour saluer le Prophète." },
+      { ar: "أَيَّامُ التَّشْرِيقِ", translit: "ayyâmou t-tachrîq", def: "Les jours qui suivent le jour du sacrifice ; le dernier est le quatrième jour de la fête." }
+    ],
+    quiz: [
+      { q: "Pourquoi éviter le mot « visite » pour le grand tour ?", choix: ["Il est trop long", "Il laisse croire que l'on a le choix", "Il est étranger", "Il porte malheur"], bonne: 1, explication: "« لَفْظٌ يَقْتَضِي التَّخْيِيرَ وَهُوَ رُكْنٌ » (al-Dardīr)." },
+      { q: "Que vaut le grand tour de celui qui l'a appelé « visite » ?", choix: ["Il est nul", "Il compte à moitié", "Il est valable", "Il coûte une bête"], bonne: 2, explication: "C'est seulement un mot déconseillé : « أَيْ يُكْرَهُ » (al-Dardīr)." },
+      { q: "Mise en situation : Paulin veut sauter « la petite visite » pour faire des achats. Que lui dis-tu ?", choix: ["« Tu as raison »", "« Envoie quelqu'un à ta place »", "« Une bête suffira »", "« C'est un pilier : sans lui, ton pèlerinage n'est pas fini »"], bonne: 3, explication: "« وَهُوَ رُكْنٌ لَا تَخْيِيرَ فِيهِ وَلَا يَنْجَبِرُ بِالدَّمِ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "139" },
+    alertes: [
+      "ʿUlaysh imprime « طَوَافُ الزِّيَادَةِ » (« les tours de l'ajout ») ; lire « طَوَافُ الزِّيَارَةِ », « les tours de la visite » (n° 2408). Le sens change.",
+      "Texte d'al-Ḥaṭṭāb (569/1248) : « بِالْأَيَّامِ الْمَعْلُومَاتِ » (« les jours connus ») ; lire « الْمَعْدُودَاتِ », « les jours comptés », comme dans le verset cité juste après (n° 2444). Le sens change.",
+      "Nos fiches emploient « ayyâm at-tachrîq », comme les commentateurs de Khalīl eux-mêmes.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 54 (Shamela 21604, page 604) ; témoins : al-Kharashī (91/698) ; al-Mawwāq (21611/1236) ; ʿUlaysh (21614/821) ; at-Tawḍīḥ (14442/1108)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-14-12",
+    kitab: "haj", bab: "01", fasl: "14", ordre: 12,
+    titre: "Et « nous avons visité sa tombe », pour le Prophète",
+    titre_ar: "أَوْ زُرْنَا قَبْرَهُ",
+    objectif: "Savoir comment parler de sa venue auprès du Prophète.",
+    matn: "أَوْ زُرْنَا قَبْرَهُ",
+    regle_pratique: "Aller saluer le Prophète à Médine est une très belle œuvre. En arabe, Mālik n'aimait pourtant pas que l'on dise « nous avons visité sa tombe » : dis plutôt « nous sommes allés à lui ». Aujourd'hui, ce mot sert à honorer, note al-Dardīr : ne reprends donc personne là-dessus.",
+    qualification: {
+      hukm: "makruh",
+      nature: "adab",
+      effet_si_omis: "Rien : c'est une question de mots."
+    },
+    explication: "Encore un mot, et toujours la même oreille. Qui « visite » qui ? Un ami son ami, un égal son égal. Et souvent, on a l'air de faire un cadeau : « Je suis passé te voir. » Personne ne dit cela d'un roi à qui il vient demander justice. Alors, du Prophète ? C'est toi qui as besoin d'y aller, pas lui qui attend ta politesse. Voilà ce que sentait Mālik. Ce n'était pas du tout contre le voyage ! C'était pour que le mot soit à la hauteur. Et puis les mots vieillissent, ils changent de couleur. Al-Dardīr le remarque avec finesse : de son temps déjà, « visiter » s'était mis à dire le respect.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "Il n'aimait pas que l'on dise : nous avons visité la tombe du Prophète.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "C'est déconseillé même sans le mot « tombe ». Ce mot s'emploie entre égaux, et le visiteur a l'air de faire une faveur ; or, là-bas, c'est nous qui demandons.", statut: "non_precise" },
+      { auteur: "al-Bisāṭī (par al-Ḥaṭṭāb)", avis: "C'est permis.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : le mot est déconseillé ; on dit « قَصَدْنَاهُ », nous sommes allés à lui. Mais « لَعَلَّ هَذِهِ بِالنِّسْبَةِ لِلْأَزْمِنَةِ السَّالِفَةِ », cela visait peut-être les temps passés ; à présent, on l'emploie pour honorer (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb juge que l'explication de Sanad est la meilleure.",
+    tanbihat: [
+      "Se rendre auprès de lui compte parmi les plus grandes œuvres qui rapprochent de Dieu (al-Kharashī)."
+    ],
+    divergences: [
+      "D'autres raisons ont été données. Al-Qāḍī ʿIyāḍ en conteste une, en rappelant que des hadiths emploient eux-mêmes ce mot (ʿUlaysh)."
+    ],
+    exemple: "Léontine a préparé sa phrase tout le long du trajet. Dans le car pour Médine, elle la répète à voix basse, en arabe, avec un accent terrible. « Nous venons visiter… » Le vieux Kamel, devant elle, se retourne. Elle rougit. « C'est faux ? » « Non, non. Tout le monde le dit. » Il sourit, il cherche. « Mais chez moi, mon grand-père disait : “ Nous allons à lui. ” » « Quelle différence ? » « Quand tu visites, tu peux repartir comme tu es venue. » Elle regarde les palmiers défiler. Elle n'a pas tout compris. Pourtant, au moment d'entrer, c'est cette phrase-là qui lui vient, toute seule.",
+    erreurs_frequentes: [
+      "Croire que Mālik déconseillait d'aller saluer le Prophète : il parlait d'un mot.",
+      "Reprendre sèchement un pèlerin heureux qui dit « j'ai visité »."
+    ],
+    termes: [
+      { ar: "زِيَارَة", translit: "ziyâra", def: "Visite ; dans le livre du pèlerinage, la visite à Médine pour saluer le Prophète." }
+    ],
+    quiz: [
+      { q: "Que n'aimait pas Mālik, ici ?", choix: ["Une façon de parler", "Le voyage à Médine", "La mosquée du Prophète", "Le salut au Prophète"], bonne: 0, explication: "« أَوْ زُرْنَا قَبْرَهُ » : c'est ce que l'on dit, « كَأَنْ يُقَالَ » (Khalīl)." },
+      { q: "Que remarque al-Dardīr sur ce mot, à son époque ?", choix: ["Plus personne ne le dit", "On l'emploie pour honorer", "Il est devenu une insulte", "Il veut dire « acheter »"], bonne: 1, explication: "« وَأَمَّا الْآنَ فَإِنَّمَا تُسْتَعْمَلُ فِي التَّعْظِيمِ » (al-Dardīr)." },
+      { q: "Mise en situation : Léontine raconte à tous qu'elle a « visité la tombe du Prophète ». Que fais-tu ?", choix: ["Tu la reprends devant tout le monde", "Tu lui dis de refaire le voyage", "Tu te réjouis avec elle", "Tu lui dis d'offrir une bête"], bonne: 2, explication: "Ce n'est qu'un mot, et il sert aujourd'hui à honorer (al-Dardīr) ; aller à lui est « مِنْ أَعْظَمِ الْقُرَبِ » (al-Kharashī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "139" },
+    alertes: [
+      "Texte d'al-Ḥaṭṭāb (569/1248), citant Sanad : « مَنْ سَعَى يَطْلُبُ حَاجَةً… يُعَدُّ زَائِرًا » (« est compté comme un visiteur ») ; le raisonnement et sa conclusion exigent « لَا يُعَدُّ زَائِرًا », « n'est pas compté » (n° 2445). Le sens s'inverse.",
+      "Ces textes parlent du mot arabe. Ils ne disent rien du mot français « visiter ».",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 54 (Shamela 21604, page 604) ; témoins : al-Kharashī et al-ʿAdawī (91/698) ; al-Mawwāq (21611/1236) ; ʿUlaysh (21614/821) ; at-Tawḍīḥ (14442/1108)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-14-13",
+    kitab: "haj", bab: "01", fasl: "14", ordre: 13,
+    titre: "Ne pas entrer dans la Kaʿba avec ses sandales",
+    titre_ar: "وَرُقِيُّ الْبَيْتِ أَوْ عَلَيْهِ أَوْ عَلَى مِنْبَرِهِ بِنَعْلٍ",
+    objectif: "Savoir où l'on n'entre pas avec ses sandales.",
+    matn: "وَرُقِيُّ الْبَيْتِ أَوْ عَلَيْهِ أَوْ عَلَى مِنْبَرِهِ بِنَعْلٍ",
+    regle_pratique: "Si tu as un jour la chance d'entrer dans la Kaʿba, enlève tes sandales, même parfaitement propres : les garder est déconseillé. Il en va de même pour monter sur son toit, ou sur la chaire du Prophète à Médine.",
+    qualification: {
+      hukm: "makruh",
+      nature: "adab",
+      effet_si_omis: "Rien : c'est un manque d'égards, pas une faute qui se répare."
+    },
+    explication: "Tu entres chez quelqu'un que tu aimes. Le tapis est beau. Personne ne te dit rien, et pourtant tu te baisses pour défaire tes lacets. C'est exactement cela. Tes sandales sont propres, tu l'as vérifié. Mais il y a des endroits où propre ne suffit pas. Mālik en comptait deux, plus hauts que tous les autres : la Maison de Dieu, et la chaire d'où parlait le Prophète. Il allait plus loin encore : si tu t'assois à l'intérieur pour invoquer Dieu, ne pose pas tes sandales par terre à côté de toi. Glisse-les dans ta ceinture. Peu d'entre nous y entreront un jour. Mais on peut apprendre d'avance à se déchausser.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "Il n'aimait pas que l'on entre dans la Kaʿba avec des sandales ou des chaussures de cuir, ni que l'imam ou un autre monte ainsi sur la chaire du Prophète, par respect pour lui.", statut: "non_precise" },
+      { auteur: "Mālik (par al-Ḥaṭṭāb)", avis: "Il n'aimait pas que l'on pose ses sandales dans la Kaʿba quand on s'assoit pour invoquer Dieu.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : déconseillé d'y entrer, de monter dessus ou sur la chaire « بِنَعْلٍ مُحَقَّقِ الطَّهَارَةِ أَوْ خُفٍّ », avec une sandale, même sûrement propre, ou une chaussure de cuir (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb comprend qu'il n'est pas déconseillé de garder ses sandales sur les marches qui mènent à la porte.",
+    tanbihat: [
+      "Entrer dans la Kaʿba est recommandé, car le Prophète l'a fait (Sanad, par at-Tawḍīḥ).",
+      "Poser un exemplaire du Coran sur une sandale est interdit, même si elle est propre (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Personne ne croira Sidonie. Elle-même n'y croit pas. On a ouvert la porte, là-haut, on a fait signe à quelques personnes, et l'une d'elles, c'est elle. Elle monte. Chaque marche dure une année. En haut, elle s'arrête si brusquement que l'homme derrière manque de tomber. « Avancez, madame ! » « Mes sandales. » Elle tremble tellement qu'elle n'arrive pas à défaire la boucle. Il se penche, il l'aide, sans un mot. Puis il regarde ses propres pieds, et il se déchausse à son tour. Elle serre ses vieilles sandales contre elle, sous son voile. Elle passe la porte pieds nus.",
+    erreurs_frequentes: [
+      "Penser que « c'est propre » suffit partout.",
+      "Poser ses sandales près de soi, à l'intérieur de la Kaʿba."
+    ],
+    termes: [
+      { ar: "نَعْل", translit: "naʿl", def: "Sandale." },
+      { ar: "مِنْبَر", translit: "minbar", def: "Chaire : le lieu élevé d'où l'imam fait le sermon." }
+    ],
+    quiz: [
+      { q: "Entrer dans la Kaʿba avec des sandales propres est :", choix: ["Recommandé", "Obligatoire", "Permis sans réserve", "Déconseillé"], bonne: 3, explication: "« وَكُرِهَ رُقِيُّ الْبَيْتِ أَيْ دُخُولُهُ… بِنَعْلٍ » (al-Dardīr)." },
+      { q: "Où met-on ses sandales, si l'on s'assoit dans la Kaʿba ?", choix: ["Sur soi, dans sa ceinture", "Par terre, à côté", "Contre le mur", "Sur un Coran"], bonne: 0, explication: "« وَلْيَجْعَلْهَا فِي حُجْزَتِهِ » (al-Kharashī)." },
+      { q: "Mise en situation : Sidonie s'aperçoit, une fois sortie, qu'elle avait gardé ses sandales. Que doit-elle ?", choix: ["Une bête", "Rien", "Une compensation", "Revenir"], bonne: 1, explication: "C'est seulement déconseillé : « وَكُرِهَ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "139–140" },
+    alertes: [
+      "Mawāhib et al-Mawwāq écrivent « أَوْ مِنْبَرِهِ », sans « عَلَى ». Même sens (n° 2409).",
+      "Textes d'al-Ḥaṭṭāb (569/1249), d'al-Mawwāq (21611/1237) et de ʿUlaysh (21614/821) : « فِي حُجْرَتِهِ » (« dans sa chambre ») ; lire « فِي حُجْزَتِهِ », « dans sa ceinture », comme l'explique al-ʿAdawī (91/698) ; at-Tawḍīḥ (14442/1084) a « فِي حِجْرِهِ », « sur ses genoux » (n° 2446). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 54 (Shamela 21604, page 604) ; témoins : al-Kharashī et al-ʿAdawī (91/698) ; al-Mawwāq (21611/1236–1237) ; ʿUlaysh (21614/821) ; at-Tawḍīḥ (14442/1084)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-14-14",
+    kitab: "haj", bab: "01", fasl: "14", ordre: 14,
+    titre: "Mais on peut les garder pour les tours et dans le demi-cercle",
+    titre_ar: "بِخِلَافِ الطَّوَافِ وَالْحِجْرِ",
+    objectif: "Savoir où l'on peut garder ses sandales.",
+    matn: "بِخِلَافِ الطَّوَافِ وَالْحِجْرِ",
+    regle_pratique: "Tu peux garder tes sandales pour faire tes tours autour de la Kaʿba, et pour entrer dans le Ḥijr, l'espace en demi-cercle à côté d'elle. Une condition : être sûr qu'elles sont propres de toute impureté.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien. Avec des sandales impures, les tours ne vont pas : ils exigent la pureté, comme la prière."
+    },
+    explication: "Après le respect, la simplicité. Le sol brûle, tu as les pieds en sang, et l'on ne te demande pas d'être un héros. Garde tes sandales, si elles sont propres. Mālik ne voyait là aucun manque d'égards : autour de la Maison, on marche, et l'on marche beaucoup. Et dans le demi-cercle ? Là, les savants se sont regardés. Une partie de cet espace appartient à la Kaʿba, dit-on. Alors, faut-il s'y déchausser comme à l'intérieur ? Ashhab le pensait. La plupart ont répondu : non, ce n'est pas tout à fait elle. Tu vois, le respect a des degrés, et il sait aussi laisser les pieds tranquilles.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par at-Tawḍīḥ)", avis: "Il ne voyait pas de mal aux tours faits en sandales ou en chaussures de cuir, et il permettait d'entrer ainsi dans le demi-cercle.", statut: "non_precise" },
+      { auteur: "Ashhab (par at-Tawḍīḥ)", avis: "Il n'aimait pas que l'on entre en sandales dans le demi-cercle ; et dans la Kaʿba, encore moins.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « بِخِلَافِ الطَّوَافِ وَدُخُولِ الْحِجْرِ بِالْكَسْرِ بِنَعْلٍ طَاهِرٍ فَلَا يُكْرَهُ », pour les tours et pour l'entrée dans le Ḥijr, une sandale propre n'est pas déconseillée (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On ne le déconseille pas, même si une partie du Ḥijr est comptée comme étant de la Kaʿba : ce point n'est pas certain (al-Kharashī)."
+    ],
+    divergences: [
+      "Ashhab le déconseille dans le Ḥijr (al-Kharashī, at-Tawḍīḥ)."
+    ],
+    exemple: "Le marbre est blanc, le soleil est droit, et Romuald sautille d'un pied sur l'autre comme un moineau. « Aïe. Aïe. Aïe. » « Pourquoi tu es pieds nus ? » demande Bérénice. « Par respect ! » Il a les orteils rouges. Elle regarde ses propres sandales, neuves, lavées le matin même. « Tu en as une paire propre, dans le sac. » « On a le droit ? » « Pour tourner, oui. » Il s'arrête, un pied en l'air, partagé entre la gloire et le soulagement. Le soulagement gagne. « Personne ne m'a jamais dit ça », murmure-t-il en les enfilant. Au tour suivant, il pense enfin à autre chose qu'à ses pieds.",
+    erreurs_frequentes: [
+      "Se brûler les pieds en croyant que les sandales sont interdites.",
+      "Garder des sandales sales qui ont traîné dans les toilettes."
+    ],
+    termes: [
+      { ar: "الْحِجْرُ", translit: "al-hijr", def: "L'espace en demi-cercle, entouré d'un muret, à côté de la Kaʿba ; une partie appartenait à la Kaʿba." },
+      { ar: "نَعْل", translit: "naʿl", def: "Sandale." },
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." }
+    ],
+    quiz: [
+      { q: "Peut-on faire ses tours en sandales propres ?", choix: ["Non, jamais", "Seulement la nuit", "Oui", "Seulement les malades"], bonne: 2, explication: "« بِنَعْلٍ طَاهِرٍ فَلَا يُكْرَهُ » (al-Dardīr)." },
+      { q: "Qui déconseillait les sandales dans le demi-cercle ?", choix: ["Ashhab", "Mālik", "Khalīl", "al-Dardīr"], bonne: 0, explication: "« وَكَرِهَهُ أَشْهَبُ » (al-Kharashī)." },
+      { q: "Mise en situation : Romuald sort des toilettes et veut tourner avec les mêmes sandales, sans savoir si elles sont propres. Que lui dis-tu ?", choix: ["« Vas-y »", "« Garde-les, mais marche vite »", "« Tu dois une bête »", "« Assure-toi d'abord qu'elles sont propres »"], bonne: 3, explication: "Il faut que l'on soit sûr de leur propreté : « بِنَعْلٍ مُحَقَّقِ الطَّهَارَةِ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "140" },
+    alertes: [
+      "Al-Kharashī, al-Mawwāq et ʿUlaysh impriment « وَالْحَجَرِ » (« la Pierre ») ; al-Dardīr précise la voyelle : « وَالْحِجْرِ », « le demi-cercle » (n° 2410). Le sens change.",
+      "Texte d'al-Mawwāq (21611/1237) : « وَأَيَّامَ دُخُولِ الْحِجْرِ » (« et les jours où l'on entre ») ; lire « وَأَجَازَ دُخُولَ الْحِجْرِ », « et il a permis d'y entrer » (at-Tawḍīḥ, 14442/1084) (n° 2447). Le sens change.",
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Sur place, suis les consignes de la mosquée : elles peuvent demander de se déchausser.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 54 (Shamela 21604, page 604) ; témoins : al-Kharashī (91/698) ; al-Mawwāq (21611/1236–1237) ; ʿUlaysh (21614/821–822) ; at-Tawḍīḥ (14442/1084)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-14-15",
+    kitab: "haj", bab: "01", fasl: "14", ordre: 15,
+    titre: "Porter quelqu'un pendant ses tours : on ne compte pas les mêmes tours pour deux",
+    titre_ar: "وَإِنْ قَصَدَ بِطَوَافِهِ نَفْسَهُ مَعَ مَحْمُولِهِ لَمْ يُجْزِ عَنْ وَاحِدٍ مِنْهُمَا",
+    objectif: "Savoir faire les tours d'un enfant que l'on porte.",
+    matn: "وَإِنْ قَصَدَ بِطَوَافِهِ نَفْسَهُ مَعَ مَحْمُولِهِ لَمْ يُجْزِ عَنْ وَاحِدٍ مِنْهُمَا",
+    regle_pratique: "Tu portes un enfant ou un malade autour de la Kaʿba ? Fais d'abord tes sept tours pour toi. Ensuite, fais-en sept autres pour lui. Les mêmes tours, faits pour vous deux à la fois, ne comptent ni pour toi ni pour lui.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Les tours faits pour les deux à la fois sont à refaire, pour l'un et pour l'autre."
+    },
+    explication: "C'est lourd, un enfant qui dort. Et quatorze tours, c'est long. On voudrait bien que ses sept tours à lui se glissent dans les tiens, puisqu'il est là, dans tes bras, et qu'il tourne aussi, après tout ! Mais les tours sont une prière, disent les savants, et personne ne prie une seule prière pour deux. Alors on fait en deux fois. Les tiens d'abord, tranquillement ; et si quelqu'un peut garder le petit pendant ce temps, tant mieux. Puis tu le prends, et ceux-là sont à lui, rien qu'à lui. C'est peut-être le premier cadeau que tu lui fais dont il n'aura jamais aucun souvenir.",
+    aqwal: [
+      { auteur: "Mālik (par at-Tawḍīḥ)", avis: "Cela ne compte ni pour celui qui porte, ni pour l'enfant.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Cela compte pour l'enfant ; il aime mieux que celui qui porte recommence pour lui-même.", statut: "non_precise" },
+      { auteur: "Aṣbagh (par al-Mawwāq)", avis: "Celui qui porte doit recommencer pour lui-même.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Malik (par at-Tawḍīḥ)", avis: "Cela compte pour l'homme, non pour l'enfant.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (par al-Ḥaṭṭāb)", avis: "Cela ne compte pour aucun des deux.", statut: "mashhur" }
+    ],
+    muatamad: "Confirmé : « لَمْ يُجْزِ الطَّوَافُ عَنْ وَاحِدٍ مِنْهُمَا لِأَنَّ الطَّوَافَ صَلَاةٌ وَهِيَ لَا تَكُونُ عَنْ اثْنَيْنِ », ces tours ne comptent pour aucun des deux, car les tours sont une prière, et une prière ne se fait pas pour deux (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb signale que Khalīl n'a vu personne d'autre qu'Ibn al-Ḥājib dire que cet avis est le plus répandu, et que Sanad semble préférer que cela compte pour les deux.",
+    tanbihat: [
+      "Al-Moudawwana ne veut pas que l'on fasse les tours d'un enfant avant d'avoir fait les siens (at-Tawḍīḥ, al-Mawwāq)."
+    ],
+    divergences: [
+      "Quatre avis en tout : pour les deux, pour aucun, pour celui qui porte, pour l'enfant (al-Ḥaṭṭāb).",
+      "Un adulte porté fait ses tours avec sa propre intention, et celui qui le porte aussi : al-Ḥaṭṭāb ne fait pas de différence ; pour ʿUlaysh, ils comptent au moins pour celui qui porte."
+    ],
+    exemple: "Au septième tour, Tristan a l'épaule gauche en feu. Le petit Achille pèse comme un âne mort. « Fini ! » souffle-t-il. Oriane ne sourit pas autant qu'il l'espérait. « Tu les as faits pour qui ? » « Pour nous deux. » Elle grimace. « Quoi ? » « Ça ne marche pas pour deux. » Il s'adosse à une colonne, il glisse jusqu'au sol, l'enfant toujours endormi sur lui. Il calcule. Sept pour lui. Sept pour le petit. « Quatorze ? » « Donne-le-moi. Fais les tiens. » Elle prend Achille, qui ouvre un œil, voit le ciel, et se rendort. « Et les siens ? » « On verra lequel de nous deux a encore des bras. »",
+    erreurs_frequentes: [
+      "Compter les mêmes tours pour soi et pour l'enfant porté.",
+      "Commencer par l'enfant, avant ses propres tours."
+    ],
+    termes: [
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." },
+      { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." }
+    ],
+    quiz: [
+      { q: "Tu fais sept tours pour toi et pour l'enfant à la fois. Selon l'avis retenu :", choix: ["Ils comptent pour les deux", "Ils ne comptent pour aucun", "Ils comptent pour toi", "Ils comptent pour lui"], bonne: 1, explication: "« لَمْ يُجْزِ عَنْ وَاحِدٍ مِنْهُمَا » (Khalīl)." },
+      { q: "Par qui commence-t-on ?", choix: ["Par l'enfant", "Par le plus lourd", "Peu importe", "Par soi-même"], bonne: 3, explication: "« لَا يَطُوفُ بِالصَّبِيِّ إلَّا مَنْ طَافَ لِنَفْسِهِ » (al-Moudawwana, par al-Mawwāq)." },
+      { q: "Mise en situation : Tristan n'a encore fait aucun tour, ni pour lui, ni pour Achille. Combien en faut-il en tout ?", choix: ["Sept", "Huit", "Quatorze", "Vingt et un"], bonne: 2, explication: "Sept pour chacun, car les tours sont une prière qui « لَا تَكُونُ عَنْ اثْنَيْنِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "140" },
+    alertes: [
+      "Mawāhib écrit « لَمْ يُجْزِ وَاحِدًا », al-Kharashī « لَمْ يَجُزْ » (« ce n'est pas permis »), al-Mawwāq « لَمْ يُجِزْ » ; nous gardons « لَمْ يُجْزِ عَنْ وَاحِدٍ مِنْهُمَا », « cela ne compte pour aucun des deux » (n° 2411). Le sens change.",
+      "Ces textes parlent de porter quelqu'un. Ils ne disent rien du fauteuil roulant que l'on pousse. Si la personne fait ses tours avec sa propre intention, demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 54 (Shamela 21604, page 604) ; témoins : al-Kharashī et al-ʿAdawī (91/698) ; al-Mawwāq (21611/1237) ; ʿUlaysh (21614/822) ; at-Tawḍīḥ (14442/1083–1084)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-14-16",
+    kitab: "haj", bab: "01", fasl: "14", ordre: 16,
+    titre: "Pour les trajets, oui",
+    titre_ar: "وَأَجْزَأَ السَّعْيُ عَنْهُمَا كَمَحْمُولَيْنِ فِيهِمَا",
+    objectif: "Savoir quand une seule marche compte pour plusieurs.",
+    matn: "وَأَجْزَأَ السَّعْيُ عَنْهُمَا كَمَحْمُولَيْنِ فِيهِمَا",
+    regle_pratique: "Entre Ṣafā et Marwa, les mêmes sept trajets comptent pour toi et pour l'enfant que tu portes. Et si tu portes deux enfants à la fois, une seule série compte pour eux deux, autour de la Kaʿba comme entre Ṣafā et Marwa.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien pour l'enfant ou le malade. Un adulte qui pouvait marcher et s'est fait porter refait à pied, ou doit une bête."
+    },
+    explication: "Bonne nouvelle pour tes épaules ! Ce qui était refusé autour de la Kaʿba est accepté ici. Pourquoi ? Parce que les trajets n'ont pas la même exigence : on peut les faire sans ablutions. Ce n'est pas une prière, c'est une marche, celle où Hājar, la mère d'Ismāʿīl, a pressé le pas ; peut-être que cela te parle, avec ton petit dans les bras. Et les jumeaux ? Un sur chaque bras, et tu tournes une seule fois pour les deux. Curieux, non ? Pas pour toi et lui, mais pour lui et elle, oui. Portés ensemble, disent les savants, ils ne font plus qu'un.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Il n'y a pas de mal à faire une seule série de trajets pour soi et pour l'enfant que l'on porte.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Celui qui a fait ses propres tours peut porter deux ou trois enfants et tourner une seule fois pour eux tous.", statut: "non_precise" },
+      { auteur: "at-Toūnisī (par at-Tawḍīḥ)", avis: "Il ne voyait pas de raison claire de traiter différemment les tours et les trajets, car les deux sont obligatoires.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَأَجْزَأَ السَّعْيُ الَّذِي نَوَى بِهِ نَفْسَهُ وَمَحْمُولَهُ عَنْهُمَا », les trajets faits pour soi et pour celui que l'on porte comptent pour les deux ; et ceux que l'on porte ensemble comptent tous, dans les tours et dans les trajets (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Pour les tours d'un tout-petit, ce sont les ablutions de celui qui porte qui comptent ; si l'enfant comprend déjà, ce sont les siennes (al-Dasūqī).",
+      "Un adulte en bonne santé que l'on porte doit une bête s'il ne refait pas à pied (al-Dardīr)."
+    ],
+    divergences: [],
+    exemple: "Ursule a un jumeau dans l'écharpe, devant, et l'autre dans le porte-bébé, derrière. De loin, on dirait une tortue très affairée. Elle a fini ses propres tours tout à l'heure, pendant qu'Émilien les gardait. « Bon, dit-elle. Un tour pour chacun, ça fait… » « Ça fait sept, coupe Émilien. Pas quatorze. Ils sont deux, mais tu les portes ensemble. » Elle s'arrête, elle vérifie dans ses yeux qu'il ne plaisante pas. Puis elle se met en marche. Devant, le premier bave paisiblement. Derrière, le second a attrapé son voile et le mâche. Sept tours. Entre Ṣafā et Marwa, elle leur raconte l'histoire de Hājar et d'Ismāʿīl.",
+    erreurs_frequentes: [
+      "Faire deux séries de trajets, une pour soi, une pour l'enfant porté : une seule suffit.",
+      "Étendre cette facilité aux tours, pour soi et pour l'enfant."
+    ],
+    termes: [
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." },
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." }
+    ],
+    quiz: [
+      { q: "Les trajets faits pour toi et pour l'enfant que tu portes :", choix: ["Comptent pour les deux", "Ne comptent pour personne", "Comptent pour toi seul", "Comptent pour lui seul"], bonne: 0, explication: "« وَأَجْزَأَ السَّعْيُ عَنْهُمَا » (Khalīl)." },
+      { q: "Pourquoi est-ce plus facile que pour les tours ?", choix: ["Le chemin est plus court", "Les trajets n'exigent pas les ablutions", "Il y a moins de monde", "L'enfant y dort mieux"], bonne: 1, explication: "« لِخِفَّةِ أَمْرِ السَّعْيِ إذْ لَا يُشْتَرَطُ فِيهِ طَهَارَةٌ » (al-Dardīr)." },
+      { q: "Mise en situation : Ursule a déjà fait ses propres tours. Elle porte ses deux bébés ensemble autour de la Kaʿba. Combien de tours pour eux ?", choix: ["Quatorze", "Vingt et un", "Aucun", "Sept"], bonne: 3, explication: "« كَمَحْمُولَيْنِ فِيهِمَا » (Khalīl) : une seule série pour les deux." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "140" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Le souvenir de Hājar, qui s'est hâtée entre Ṣafā et Marwa, vient de ʿUlaysh (21614/791).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 54 (Shamela 21604, page 604) ; témoins : al-Kharashī et al-ʿAdawī (91/698) ; al-Mawwāq (21611/1237) ; ʿUlaysh (21614/822) ; at-Tawḍīḥ (14442/1083–1084)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-14-syn",
+    type: "synthese",
+    kitab: "haj", bab: "01", fasl: "14",
+    titre: "Quitter Minā, puis La Mecque : les tours d'adieu",
+    quiz: [
+      { q: "Avant de rentrer chez soi, loin de La Mecque, que fait-on de préférence ?", choix: ["Une ʿoumra", "Un sacrifice", "Les tours d'adieu", "Un jour de jeûne"], bonne: 2, explication: "« وَطَوَافُ الْوَدَاعِ إنْ خَرَجَ لِكَالْجُحْفَةِ » (Khalīl). Fiche 02." },
+      { q: "On part juste après son grand tour. Et l'adieu ?", choix: ["Le grand tour en tient lieu", "Il faut sept tours de plus", "On doit une bête", "On reste un jour"], bonne: 0, explication: "« وَتَأَدَّى بِالْإِفَاضَةِ وَالْعُمْرَةِ » (Khalīl). Fiche 04." },
+      { q: "Comment s'éloigne-t-on de la Kaʿba ?", choix: ["À reculons", "En marchant normalement, dos à elle", "En courant", "Les yeux fermés"], bonne: 1, explication: "« وَلَا يَرْجِعُ الْقَهْقَرَى » (Khalīl). Fiche 05." },
+      { q: "Mise en situation : Germain a fait ses tours d'adieu ce matin, puis il a passé l'après-midi en ville. Que lui conseilles-tu ?", choix: ["De partir ainsi", "D'offrir une bête", "De les refaire avant de partir", "De refaire son grand tour"], bonne: 2, explication: "« وَبَطَلَ بِإِقَامَةِ بَعْضِ يَوْمٍ بِمَكَّةَ » (Khalīl). Fiche 06." },
+      { q: "Une femme a ses règles, et son grand tour est déjà fait. Que fait-elle le jour du départ ?", choix: ["Elle attend d'être pure", "Elle doit une bête", "Elle refait tout", "Elle part"], bonne: 3, explication: "Les tours d'adieu : « يَسْقُطُ عَنْ الْحَائِضِ وَالنُّفَسَاءِ » (al-Dasūqī). Fiches 02 et 08." },
+      { q: "Et si son grand tour n'est pas fait ?", choix: ["Son mari ou proche l'attend", "Il part sans elle", "Quelqu'un tourne à sa place", "Une bête suffit"], bonne: 0, explication: "« وَحُبِسَ الْكَرِيُّ وَالْوَلِيُّ لِحَيْضٍ أَوْ نِفَاسٍ قَدْرَهُ » (Khalīl). Fiches 08 et 08b." },
+      { q: "Un caillou ramassé au pied de la stèle, puis jeté :", choix: ["Est interdit et nul", "Est le meilleur", "Est déconseillé, mais il compte", "Coûte une bête"], bonne: 2, explication: "« وَكُرِهَ رَمْيٌ بِمَرْمِيٍّ بِهِ » (Khalīl). Fiche 10." },
+      { q: "Où garde-t-on ses sandales propres sans que ce soit déconseillé ?", choix: ["À l'intérieur de la Kaʿba", "Autour de la Kaʿba, pendant les tours", "Sur le toit de la Kaʿba", "Sur la chaire du Prophète"], bonne: 1, explication: "« بِخِلَافِ الطَّوَافِ وَالْحِجْرِ » (Khalīl). Fiches 13 et 14." },
+      { q: "Mise en situation : Bérénice porte son fils, et fait sept tours pour elle et lui à la fois. Que lui dis-tu ?", choix: ["« C'est parfait »", "« Cela compte pour lui »", "« Tu dois une bête »", "« Refais-les : sept pour toi, puis sept pour lui »"], bonne: 3, explication: "« لَمْ يُجْزِ عَنْ وَاحِدٍ مِنْهُمَا » (Khalīl). Fiche 15." }
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-399 */
+  /* FIN-UNITE-400 */
 ]);
