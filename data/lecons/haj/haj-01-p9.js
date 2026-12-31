@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 9 — v1.3
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 9 — v1.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p8.js — haj-01-09 (les beaux gestes des tours, des trajets et de l'arrivée), à partir de la fiche 14 ; puis haj-01-10.
@@ -13,7 +13,10 @@
           ʿUlaysh (21614/794–795). Fin de la partie haj-01-09.
    v1.3 : unité 389 — haj-01-10-01 à -08 (Mawāhib, t. 3, p. 117–119 ; al-Dardīr / al-Dasūqī, t. 2, p. 43–44)
           (2026-12-31) ; n° 2412 et 2413 ; témoins : al-Kharashī et al-ʿAdawī (91/684–686), al-Mawwāq (21611/1210–1212),
-          ʿUlaysh (21614/795–797), at-Tawḍīḥ (14442/1091–1096). */
+          ʿUlaysh (21614/795–797), at-Tawḍīḥ (14442/1091–1096).
+   v1.4 : unité 390 — haj-01-10-09 à -11, et la synthèse haj-01-10-syn (Mawāhib, t. 3, p. 119 ; al-Dardīr / al-Dasūqī,
+          t. 2, p. 44) (2026-12-31) ; témoins : al-Kharashī et al-ʿAdawī (91/686), al-Mawwāq (21611/1212),
+          ʿUlaysh (21614/797–798), at-Tawḍīḥ (14442/1096–1097). Fin de la partie haj-01-10 ; suite dans haj-01-p10.js. */
 App.data.ajouterFiches([
   /* Unité 385 — haj-01-09-14 à -21 : les deux rakʿas, le mur, la Pierre, l'arrivée à La Mecque */
   {
@@ -1265,6 +1268,158 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 44 (Shamela 21604, page 594) ; témoins : al-Kharashī et al-ʿAdawī (91/685–686) ; al-Mawwāq (21611/1212) ; ʿUlaysh (21614/797) ; at-Tawḍīḥ (14442/1096)."
     ],
     verification: "verifie"
+  },
+  /* Unité 390 — haj-01-10-09 à -11 et synthèse : comment se tenir à ʿArafa */
+  {
+    id: "haj-01-10-09",
+    kitab: "haj", bab: "01", fasl: "10", ordre: 9,
+    titre: "Être à ʿArafa avec ses ablutions",
+    titre_ar: "وَوُقُوفُهُ بِوُضُوءٍ",
+    objectif: "Savoir s'il faut ses ablutions pour être à ʿArafa.",
+    matn: "وَوُقُوفُهُ بِوُضُوءٍ",
+    regle_pratique: "Sois à ʿArafa avec tes ablutions : c'est recommandé. Si tu les perds, ou si tu as tes règles, ta présence compte quand même. Et si les garder t'épuise, laisse.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien : la présence à ʿArafa est valable sans ablutions."
+    },
+    explication: "Ce jour-là, on ne te demande pas d'être parfait. On te demande d'être présent. Mais puisque tu vas parler à Dieu tout l'après-midi, autant le faire dans ton plus bel état, dit al-Kharashī. Comme on se lave les mains avant de tenir un nouveau-né. Et si l'eau est loin, si la file est longue, si ton ventre te joue des tours ? Alors écoute al-Moudawwana : même celui qui aurait besoin du grand lavage a son pilier. Al-Dasūqī va plus loin : quand rester en état d'ablutions devient une fatigue, il vaut mieux ne pas s'y accrocher. Garde tes forces pour demander.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Se tenir à ʿArafa sans ablutions, ou en ayant besoin du grand lavage après un rêve, suffit ; être en état de pureté est préférable.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé « وُقُوفُهُ أَيْ حُضُورُهُ بِوُضُوءٍ », d'y être présent avec ses ablutions (al-Dardīr). Si les garder fatigue, s'en passer est mieux (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Ici, « se tenir » à ʿArafa veut dire y être présent, et non rester debout (al-Dardīr, al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Pauline fixe la file des toilettes. Elle fait trois fois le tour du campement. « J'ai perdu mes ablutions », souffle-t-elle à Anaëlle, comme on avoue avoir cassé un vase. « Il est cinq heures. Si je fais la queue, je passe toute la fin de la journée debout, là-bas, à regarder des nuques. » Anaëlle lui tend une bouteille d'eau, à moitié pleine. « Il y en a assez ? » « Je crois. » Pauline s'accroupit près d'une roue, elle se lave le visage, les bras, avec trois fois rien. L'eau file dans la poussière. « Et si je n'avais pas eu ta bouteille ? » « Tu serais restée. Tu es à ʿArafa, Pauline. »",
+    erreurs_frequentes: [
+      "Croire son pèlerinage perdu parce qu'on n'avait plus ses ablutions à ʿArafa.",
+      "Passer l'après-midi dans une file au lieu d'invoquer Dieu."
+    ],
+    termes: [
+      { ar: "وُضُوء", translit: "woudoû'", def: "Ablutions mineures : laver des membres déterminés d'une manière déterminée ; avec fatḥa (waḍoû'), l'eau des ablutions." },
+      { ar: "جَنَابَة", translit: "janâba", def: "État de celui qui doit faire le ghousl après un rapport ou la sortie du sperme." }
+    ],
+    quiz: [
+      { q: "Être à ʿArafa avec ses ablutions est :", choix: ["Recommandé", "Un pilier", "Obligatoire", "Interdit"], bonne: 0, explication: "« وَوُقُوفُهُ بِوُضُوءٍ » (Khalīl), parmi les gestes recommandés." },
+      { q: "Garder ses ablutions tout l'après-midi t'épuise. Que vaut-il mieux faire ?", choix: ["Quitter ʿArafa", "Offrir une bête", "Jeûner", "Ne pas s'y forcer"], bonne: 3, explication: "« أَوْ مِنْ إدَامَةِ الْوُضُوءِ فَيَكُونُ عَدَمُ ذَلِكَ أَفْضَلَ » (al-Dasūqī)." },
+      { q: "Mise en situation : Pauline n'a plus ses ablutions au coucher du soleil, à ʿArafa. Son pilier ?", choix: ["Perdu", "Valable", "Valable avec une bête", "À refaire le lendemain"], bonne: 1, explication: "« أَوْ عَلَى غَيْرِ وُضُوءٍ أَجْزَاهُ » (al-Moudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "119" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr, al-Dasūqī et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Al-Moudawwana parle ici de celui qui aurait besoin du grand lavage. Pour la femme qui a ses règles, voir haj-01-08-03b : elle se lave ce jour-là et se tient à ʿArafa comme les autres.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 44 (Shamela 21604, page 594) ; témoins : al-Kharashī et al-ʿAdawī (91/686) ; al-Mawwāq (21611/1212) ; ʿUlaysh (21614/797) ; at-Tawḍīḥ (14442/1096)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-10-10",
+    kitab: "haj", bab: "01", fasl: "10", ordre: 10,
+    titre: "S'y tenir sur sa monture",
+    titre_ar: "وَرُكُوبُهُ بِهِ",
+    objectif: "Comprendre pourquoi les textes conseillent de rester sur sa monture.",
+    matn: "وَرُكُوبُهُ بِهِ",
+    regle_pratique: "Celui qui a une monture à ʿArafa y reste pour invoquer Dieu, tant que l'animal n'en souffre pas. C'est recommandé. Si l'animal fatigue, on descend. Si tu n'as pas de monture, passe à la fiche suivante.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien."
+    },
+    explication: "Imagine la plaine d'autrefois, des milliers de chameaux, et là-haut, sur leurs selles, des gens qui parlent à Dieu. Pourquoi rester perché ? Parce que le Prophète l'a fait. Et parce qu'on tient plus longtemps assis là-haut que debout au soleil : on garde ses forces pour demander. Mais une autre parole du Prophète revient aussitôt : ne prenez pas le dos des bêtes pour des chaises. Alors ? Les savants ont trouvé l'équilibre, et il tient en une condition. Tant que l'animal va bien, reste. Dès qu'il peine, descends. Même le jour où tout le ciel t'écoute, un chameau fatigué passe avant ton confort.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Il est recommandé de se tenir à ʿArafa sur sa monture.", statut: "non_precise" },
+      { auteur: "Mālik (al-Mouwaṭṭa', par at-Tawḍīḥ)", avis: "Oui, sauf si l'homme ou la bête a un mal : Dieu est le plus indulgent pour celui qui a une excuse.", statut: "non_precise" },
+      { auteur: "Yoūsouf b. ʿOumar et Ibn Hāroūn (par al-Ḥaṭṭāb)", avis: "Tant que cela ne fait pas de mal à la bête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il est recommandé « رُكُوبُهُ بِهِ أَيْ بِالْوُقُوفِ », d'être sur sa monture pendant ce temps (al-Dardīr) ; sauf si la bête ou son cavalier en souffre (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "L'interdiction de prendre le dos des bêtes pour des chaises vise le cas où l'animal souffre ; ou bien ʿArafa est une exception (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "« Descendez », dit Vadim. Le vieux Ghislain, là-haut, n'entend pas, ou fait semblant. Il a les mains ouvertes, les yeux fermés. Sous lui, la chamelle a les flancs qui battent vite, trop vite. « Monsieur Ghislain. Elle tremble. » Le vieil homme ouvre les yeux. Il se penche, il pose sa paume sur l'encolure, et son visage change. Il descend, une jambe, puis l'autre, en s'accrochant à Vadim. Ses genoux craquent. Il apporte l'eau lui-même. La bête boit longtemps, bruyamment. Ghislain reste à côté d'elle, une main sur son cou, et il reprend sa prière là où il l'avait laissée.",
+    erreurs_frequentes: [
+      "Rester sur un animal épuisé pour suivre la recommandation.",
+      "Croire qu'il faut absolument louer une monture ce jour-là."
+    ],
+    termes: [
+      { ar: "رَاحِلَة", translit: "râḥila", def: "Monture de voyage." }
+    ],
+    quiz: [
+      { q: "Pourquoi rester sur sa monture à ʿArafa ?", choix: ["Pour voir l'imam", "Pour partir plus vite", "Pour éviter la poussière", "Parce que le Prophète l'a fait, et que cela aide à invoquer longtemps"], bonne: 3, explication: "« أَعْوَنَ عَلَى مُوَاصَلَةِ الدُّعَاءِ » (al-Dasūqī)." },
+      { q: "À quelle condition ?", choix: ["Que l'animal n'en souffre pas", "Qu'il soit blanc", "Qu'on soit seul", "Qu'on soit près de l'imam"], bonne: 0, explication: "« وَيَقِفُ عَلَى الدَّوَابِّ مَا لَمْ يَضُرَّ بِهَا » (Ibn Hāroūn, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : la chamelle de Ghislain tremble de fatigue. Que fait-il ?", choix: ["Il reste, c'est la sunna", "Il quitte ʿArafa", "Il descend, et continue à invoquer Dieu", "Il doit une bête"], bonne: 2, explication: "Al-Dasūqī compte la fatigue de la bête parmi les cas où l'on fait mieux de laisser cette recommandation : « أَوْ لِلدَّابَّةِ »." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "119" },
+    alertes: [
+      "Mawāhib et al-Mawwāq écrivent « وَرُكُوبُهُ » sans « بِهِ ». Même sens (n° 2378).",
+      "Ces textes parlent d'animaux. Ils ne disent rien des cars ni des voitures.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 44 (Shamela 21604, page 594) ; témoins : al-Kharashī et al-ʿAdawī (91/686) ; al-Mawwāq (21611/1212) ; ʿUlaysh (21614/797–798) ; at-Tawḍīḥ (14442/1096–1097)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-10-11",
+    kitab: "haj", bab: "01", fasl: "10", ordre: 11,
+    titre: "Sinon debout, sauf si l'on est fatigué",
+    titre_ar: "ثُمَّ قِيَامٌ إلَّا لِتَعَبٍ",
+    objectif: "Savoir comment se tenir à ʿArafa quand on n'a pas de monture.",
+    matn: "ثُمَّ قِيَامٌ إلَّا لِتَعَبٍ",
+    regle_pratique: "Tu n'as pas de monture ? Invoque Dieu debout, tant que tu tiens : c'est recommandé à l'homme. Fatigué, assieds-toi : c'est mieux. Pour la femme, rester debout est déconseillé : elle s'assoit.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien : assis, debout ou couché, la présence compte."
+    },
+    explication: "Debout, on demande autrement. On est comme devant une porte. Voilà pourquoi, à défaut de monture, l'homme se lève. Mais regarde le petit mot de Khalīl : « sauf ». Sauf fatigue. Ce n'est pas une épreuve d'endurance, et personne ne compte les minutes. Al-Dasūqī dresse même la liste des fatigues qui dispensent : la tienne, celle de ta bête, celle que donne la selle, celle de garder ses ablutions. Dans chacune, se reposer n'est pas seulement permis : c'est mieux. Un ancien livre disait d'ailleurs que celui qui est assis vaut mieux que celui qui est debout. Alors, tes jambes tremblent ? Assieds-toi, et continue à parler.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Celui qui est à pied, qu'il invoque Dieu debout, de préférence.", statut: "non_precise" },
+      { auteur: "al-Ḥaṭṭāb", avis: "Debout, sauf fatigue : c'est l'avis connu.", statut: "mashhur" },
+      { auteur: "Moukhtaṣar al-Waqār (par al-Ḥaṭṭāb)", avis: "Être sur sa monture ou assis vaut mieux qu'être debout.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : après la monture vient « قِيَامٌ لِلرِّجَالِ إلَّا لِتَعَبٍ », rester debout, pour les hommes, sauf fatigue (al-Dardīr). Pour les femmes, c'est déconseillé (al-ʿAdawī, ʿUlaysh).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Quatre fatigues rendent le repos meilleur : rester debout, la peine de la bête, celle du cavalier, et garder ses ablutions (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "Teddy s'est promis de rester debout jusqu'au bout. À trois heures, ça va. À quatre heures, il danse d'un pied sur l'autre. À cinq heures, il ne prie plus, il compte. Encore cinquante minutes. Encore quarante-neuf. Swann, assis en tailleur à ses pieds, lève la tête. « Tu demandes quoi, là ? » « Que ça se termine. » Il a répondu sans réfléchir. Ils éclatent de rire tous les deux. Teddy se laisse tomber sur la natte, il étend ses jambes, et un long soupir lui sort de la poitrine. Puis il ouvre les mains. Cette fois, il a quelque chose à dire.",
+    erreurs_frequentes: [
+      "Se forcer à rester debout jusqu'à ne plus penser à rien d'autre.",
+      "Reprocher à quelqu'un d'invoquer Dieu assis."
+    ],
+    termes: [
+      { ar: "تَضَرُّعٌ", translit: "tadarrouʿ", def: "Demander à Dieu en se faisant tout petit, avec insistance et humilité." }
+    ],
+    quiz: [
+      { q: "Sans monture, comment l'homme se tient-il de préférence ?", choix: ["Couché", "Debout, s'il n'est pas fatigué", "En marchant", "À genoux"], bonne: 1, explication: "« ثُمَّ قِيَامٌ إلَّا لِتَعَبٍ » (Khalīl)." },
+      { q: "Et la femme ?", choix: ["Debout aussi, c'est obligatoire", "Elle attend dans le car", "Rester debout lui est déconseillé", "Elle marche"], bonne: 2, explication: "« أَيْ: لِلرِّجَالِ فَقَطْ وَكُرِهَ لِلنِّسَاءِ » (al-ʿAdawī)." },
+      { q: "Mise en situation : Teddy a les jambes qui tremblent. Que lui conseilles-tu ?", choix: ["« Assieds-toi, c'est mieux »", "« Tiens bon, sinon c'est perdu »", "« Quitte ʿArafa »", "« Offre une bête »"], bonne: 0, explication: "« إلَّا لِتَعَبٍ » (Khalīl) ; al-Dasūqī : le repos est alors « أَفْضَلَ », meilleur." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "119" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 44 (Shamela 21604, page 594) ; témoins : al-Kharashī et al-ʿAdawī (91/686) ; al-Mawwāq (21611/1212) ; ʿUlaysh (21614/798) ; at-Tawḍīḥ (14442/1096–1097)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-10-syn",
+    type: "synthese",
+    kitab: "haj", bab: "01", fasl: "10",
+    titre: "De La Mecque à ʿArafa : Minā, puis le grand après-midi",
+    quiz: [
+      { q: "Que se passe-t-il à La Mecque le septième jour, après le ẓuhr ?", choix: ["On se rase", "On jette des cailloux", "On part à ʿArafa", "L'imam explique les gestes à venir"], bonne: 3, explication: "« وَخُطْبَةٌ بَعْدَ ظُهْرِ السَّابِعِ بِمَكَّةَ » (Khalīl). Fiche 01." },
+      { q: "Où est-on le soir du huitième jour ?", choix: ["À ʿArafa", "À Minā", "À Mouzdalifa", "À Médine"], bonne: 1, explication: "« وَبَيَاتُهُ بِهَا » (Khalīl) : la nuit à Minā, recommandée. Fiches 02 et 03." },
+      { q: "Mise en situation : il fait encore nuit, le neuvième jour. Swann, en pleine forme, veut déjà partir à ʿArafa. Que lui conseilles-tu ?", choix: ["Partir tout de suite", "Retourner à La Mecque", "Attendre le lever du soleil", "Attendre le coucher"], bonne: 2, explication: "« وَسَيْرُهُ لِعَرَفَةَ بَعْدَ الطُّلُوعِ » (Khalīl) ; seuls les faibles et les malades partent avant. Fiche 04." },
+      { q: "Comment prie-t-on le ẓuhr et l'ʿasr à ʿArafa ?", choix: ["À la suite, juste après midi", "Chacun à son heure", "Le soir, à Mouzdalifa", "On ne les prie pas"], bonne: 0, explication: "« وَجَمَعَ بَيْنَ الظُّهْرَيْنِ إثْرَ الزَّوَالِ » (Khalīl). Fiche 07." },
+      { q: "À quoi sert l'après-midi de ʿArafa ?", choix: ["À faire des achats", "À invoquer Dieu, humblement, jusqu'au coucher du soleil", "À ramasser des cailloux", "À faire des tours"], bonne: 1, explication: "« وَدُعَاءٌ وَتَضَرُّعٌ لِلْغُرُوبِ » (Khalīl). Fiche 08." },
+      { q: "Mise en situation : Pauline a perdu ses ablutions, et ses jambes ne la portent plus. À ʿArafa, elle peut :", choix: ["Seulement rentrer", "Seulement payer une bête", "Seulement attendre en silence", "S'asseoir et continuer à invoquer Dieu : sa présence compte"], bonne: 3, explication: "« وَوُقُوفُهُ بِوُضُوءٍ » et « ثُمَّ قِيَامٌ إلَّا لِتَعَبٍ » (Khalīl) : ce sont des recommandations. Fiches 09 et 11." },
+      { q: "Midi est passé, tu quittes Namira. Où passes-tu le reste de la journée ?", choix: ["Dans la vallée de ʿOurana", "À Minā", "À l'intérieur de ʿArafa", "Sur la route"], bonne: 2, explication: "« فَلَيْسَتْ عُرَنَةُ بِالنُّونِ مِنْ عَرَفَةَ » (al-Dardīr) : seule la présence dans ʿArafa compte. Fiche 05." }
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-389 */
+  /* FIN-UNITE-390 */
 ]);
