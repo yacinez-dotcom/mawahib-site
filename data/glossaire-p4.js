@@ -1,4 +1,4 @@
-/* Données — Glossaire global, partie 4 — v1.30 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.31 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
@@ -30,7 +30,8 @@
    v1.27 : 3 termes de l'unité 386 (haj-01-09-22, -24, -29).
    v1.28 : 4 termes de l'unité 389 (haj-01-10-02, -04, -05, -08).
    v1.29 : 1 terme de l'unité 391 (haj-01-11-08).
-   v1.30 : 2 termes de l'unité 394 (haj-01-12-18, -21). */
+   v1.30 : 2 termes de l'unité 394 (haj-01-12-18, -21).
+   v1.31 : 1 terme de l'unité 395 (haj-01-13-03). */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -134,6 +135,8 @@ App.data.ajouterTermes([
   { ar: "غَلَسٌ", translit: "ghalas", def: "La pénombre qui reste après l'aube, avant que le jour soit clair." },
   /* Unité 394 */
   { ar: "الِاسْتِنَابَةُ", translit: "al-istinâba", def: "Demander à quelqu'un de faire un geste à sa place." },
-  { ar: "الْمُحَرَّمُ", translit: "al-mouharram", def: "Mouḥarram : le premier mois de l'année lunaire, juste après le mois du pèlerinage." }
+  { ar: "الْمُحَرَّمُ", translit: "al-mouharram", def: "Mouḥarram : le premier mois de l'année lunaire, juste après le mois du pèlerinage." },
+  /* Unité 395 */
+  { ar: "التَّعْجِيلُ", translit: "at-taʿjîl", def: "Quitter Minā un jour plus tôt, après deux nuits au lieu de trois." }
 /* FIN-GLOSSAIRE */
 ]);

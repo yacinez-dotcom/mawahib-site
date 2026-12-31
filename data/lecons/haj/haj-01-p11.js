@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 11 — v1.0
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 11 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
-   Ce fichier : suite de haj-01-p10.js — haj-01-12 (le jour de la fête), à partir de la fiche 17.
+   Ce fichier : suite de haj-01-p10.js — haj-01-12 (le jour de la fête), à partir de la fiche 17 ; puis haj-01-13 (les jours de Minā).
    v1.0 : unité 394 — haj-01-12-17 à -24 (Mawāhib, t. 3, p. 130–131 ; al-Dardīr / al-Dasūqī, t. 2, p. 47–48)
           (2026-12-31) ; n° 2424 ; témoins : al-Kharashī et al-ʿAdawī (91/689–691), al-Mawwāq (21611/1222–1224),
-          ʿUlaysh (21614/804–806), at-Tawḍīḥ (14442/1110–1111). */
+          ʿUlaysh (21614/804–806), at-Tawḍīḥ (14442/1110–1111).
+   v1.1 : unité 395 — haj-01-12-25 à -27, la synthèse haj-01-12-syn, et haj-01-13-01 à -04 (Mawāhib, t. 3, p. 131–132 ;
+          al-Dardīr / al-Dasūqī, t. 2, p. 48–49) (2026-12-31) ; n° 2425 ; témoins : al-Kharashī et al-ʿAdawī (91/691–692),
+          al-Mawwāq (21611/1224–1226), ʿUlaysh (21614/806–808), at-Tawḍīḥ (14442/1107–1116). */
 App.data.ajouterFiches([
   /* Unité 394 — haj-01-12-17 à -24 : les retards, le malade, le rattrapage */
   {
@@ -382,6 +385,360 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 48 (Shamela 21604, page 598) ; témoins : al-Kharashī (91/691) ; al-Mawwāq (21611/1223–1224) ; ʿUlaysh (21614/806)."
     ],
     verification: "verifie"
+  },
+  /* Unité 395 — haj-01-12-25 à -27 et synthèse ; haj-01-13-01 à -04 : l'ordre des gestes, les nuits de Minā */
+  {
+    id: "haj-01-12-25",
+    kitab: "haj", bab: "01", fasl: "12", ordre: 25,
+    titre: "On ne jette pas son caillou dans la main d'un autre",
+    titre_ar: "وَلَا يَرْمِي فِي كَفِّ غَيْرِهِ",
+    objectif: "Savoir éviter une fausse solution quand on ne peut pas lancer jusqu'à la stèle.",
+    matn: "وَلَا يَرْمِي فِي كَفِّ غَيْرِهِ",
+    regle_pratique: "Tu ne peux pas aller jusqu'à la stèle ? Ne « lance » pas ton caillou dans la main d'un ami pour qu'il le relance : cela ne compte pas. Soit on t'emmène et tu jettes toi-même (fiche 24), soit ton ami jette vraiment à ta place (fiche 21).",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Un caillou lancé ainsi ne compte pas : il reste à jeter."
+    },
+    explication: "L'idée a l'air maligne. Le malade est dans sa tente, il lance son caillou, l'ami l'attrape au vol, il court, il le relance sur la stèle. Comme ça, tout le monde a lancé ! Eh bien, non. Al-Kharashī répond en quelques mots : cela ne s'appelle pas jeter. Jeter, c'est viser la stèle. Une paume n'est pas une stèle. Les savants chaféites ont une autre habitude, qui ressemble un peu : le malade pose simplement le caillou dans la main de son remplaçant. Chez nous, on ne demande même pas cela. Ton ami jette pour toi, toi tu dis « Allâhou akbar » de loin, et chacun a son rôle.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Il ne jette pas le caillou dans la main d'un autre pour que celui-ci le jette à sa place.", statut: "non_precise" },
+      { auteur: "al-Kharashī", avis: "Cela ne suffit pas, car cela ne s'appelle pas jeter.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَإِنْ فَعَلَ لَمْ يُجْزِهِ », s'il le fait, cela ne compte pas (al-Dardīr). C'est interdit, et sans valeur (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Les chaféites recommandent au malade de déposer le caillou dans la main de son remplaçant (par al-Mawwāq)."
+    ],
+    divergences: [],
+    exemple: "« Attrape ! » Oscar a le pied dans le plâtre et une idée de génie. Il lance son caillou depuis le lit de camp. Philéas le bloque des deux mains, comme un gardien de but. « Et maintenant, tu cours le jeter là-bas. Comme ça, c'est moi qui ai lancé ! » Philéas regarde le caillou dans sa paume. Il a envie de dire oui, Oscar a l'air si content. « Tu as lancé sur moi », dit-il enfin. « Je ne suis pas une stèle. » Un silence. Oscar éclate de rire, il se tient les côtes. « Bon. Alors le fauteuil ? » « Alors le fauteuil. »",
+    erreurs_frequentes: [
+      "Croire que le caillou « passe » par la main de l'ami jusqu'à la stèle.",
+      "Chercher une astuce quand il suffit de se faire emmener."
+    ],
+    termes: [
+      { ar: "الِاسْتِنَابَةُ", translit: "al-istinâba", def: "Demander à quelqu'un de faire un geste à sa place." },
+      { ar: "رَمْيُ الْجِمَارِ", translit: "ramyou l-jimâr", def: "Lancer des cailloux à Minā, le jour du sacrifice et les jours qui suivent." }
+    ],
+    quiz: [
+      { q: "Un malade lance son caillou dans la main d'un ami, qui le relance sur la stèle. Ce caillou :", choix: ["Ne compte pas", "Compte", "Compte double", "Compte contre une bête"], bonne: 0, explication: "« وَلَا يَرْمِي فِي كَفِّ غَيْرِهِ » (Khalīl) ; « لَمْ يُجْزِهِ » (al-Dardīr)." },
+      { q: "Pourquoi ?", choix: ["Parce que l'ami est debout", "Parce qu'il faut être seul", "Parce que le caillou est trop petit", "Parce que cela ne s'appelle pas jeter"], bonne: 3, explication: "« لِأَنَّ ذَلِكَ لَا يُعَدُّ رَمْيًا » (al-Kharashī)." },
+      { q: "Mise en situation : Oscar peut lancer, et Philéas a trouvé un fauteuil. Que font-ils ?", choix: ["Philéas jette pour lui", "Philéas l'emmène, et Oscar jette lui-même", "Ils attendent un an", "Oscar lance depuis la tente"], bonne: 1, explication: "« وَحُمِلَ مُطِيقٌ وَرَمَى » (Khalīl, fiche 24)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "131" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr, al-Dasūqī et al-Kharashī. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 48 (Shamela 21604, page 598) ; témoins : al-Kharashī (91/691) ; al-Mawwāq (21611/1224) ; ʿUlaysh (21614/806) ; at-Tawḍīḥ (14442/1115–1116)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-12-26",
+    kitab: "haj", bab: "01", fasl: "12", ordre: 26,
+    titre: "Se raser, ou faire le grand tour, avant de jeter ses cailloux",
+    titre_ar: "وَتَقْدِيمُ الْحَلْقِ أَوْ الْإِفَاضَةِ عَلَى الرَّمْيِ",
+    objectif: "Savoir ce que coûte de passer avant ses cailloux.",
+    matn: "وَتَقْدِيمُ الْحَلْقِ أَوْ الْإِفَاضَةِ عَلَى الرَّمْيِ",
+    regle_pratique: "Le jour de la fête, jette tes cailloux avant de te raser et avant le grand tour : c'est obligatoire. Rasé avant ? Tu dois une compensation, et tu repasses le rasoir après les cailloux. Grand tour fait avant ? Il compte, mais tu dois une bête.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Cheveux d'abord : une compensation (fidya). Grand tour d'abord : une bête. Les deux d'abord : les deux."
+    },
+    explication: "Pourquoi les cailloux d'abord, coûte que coûte ? Parce qu'ils ouvrent la porte. Tant que tu ne les as pas jetés, tu es encore tout entier dans ton état de pèlerin, et un pèlerin ne se rase pas. Celui qui passe chez le barbier avant paie donc comme n'importe quel pèlerin qui se serait coupé les cheveux en chemin. Et ce rasoir-là n'a servi à rien : on le repasse, après, sur un crâne déjà nu. Pour le grand tour, c'est différent. Il est arrivé trop tôt dans la journée, mais il est arrivé : il compte. On répare seulement le désordre.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb et al-Mawwāq)", avis: "Celui qui s'est rasé avant de jeter doit une compensation.", statut: "non_precise" },
+      { auteur: "Mālik (par Ibn al-Qāsim, cité par al-Ḥaṭṭāb)", avis: "Le grand tour fait avant les cailloux compte, avec une bête.", statut: "mashhur" },
+      { auteur: "Mālik (autre récit, par al-Ḥaṭṭāb)", avis: "Il ne compte pas : c'est comme s'il n'avait pas été fait.", statut: "non_precise" },
+      { auteur: "Aṣbagh (par al-Ḥaṭṭāb)", avis: "Il aime mieux que l'on refasse le grand tour, surtout le jour de la fête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : se raser d'abord, « فِيهِ الدَّمُ أَيْ الْفِدْيَةُ », une compensation ; faire le grand tour d'abord, « أَيْ هَدْيٌ », une bête ; les deux d'abord, les deux (al-Dardīr). Le grand tour compte (al-Dasūqī).",
+    tarjih_hattab: "Pour al-Ḥaṭṭāb, refaire le grand tour après les cailloux ne semble pas effacer la bête.",
+    tanbihat: [
+      "Un grand tour fait avant le jour de la fête, lui, ne compte pas du tout : son temps n'a pas commencé (al-Kharashī)."
+    ],
+    divergences: [
+      "Refaire le grand tour après les cailloux efface-t-il la bête ? Al-Dardīr penche pour oui ; al-Ḥaṭṭāb, suivi par al-ʿAdawī, pour non.",
+      "Al-Mawwāq prête à al-Moudawwana l'avis que ce grand tour ne compte pas ; ar-Ramāṣī, cité par al-Dasūqī et ʿUlaysh, répond qu'elle ne dit pas cela."
+    ],
+    exemple: "Mathis sort de chez le barbier en se caressant le crâne. Neuf heures du matin, pas un nuage. « Voilà une bonne chose de faite ! » Lucile le regarde venir. Elle a son petit sac de cailloux à la main, fermé, plein. Elle regarde le sac. Elle regarde le crâne. « Mathis. Tes cailloux. » La main s'arrête sur la tête. « J'y allais justement. » « Après le barbier. » « Il n'y avait personne, alors je me suis dit… » Il ne finit pas sa phrase. Ils vont à la stèle. Au retour, le même barbier le voit s'asseoir dans le même fauteuil, avec rien du tout à raser.",
+    erreurs_frequentes: [
+      "Profiter d'une place libre chez le barbier avant d'aller à la stèle.",
+      "Partir à La Mecque dès le matin pour éviter la foule, sans avoir jeté.",
+      "Confondre la compensation et la bête."
+    ],
+    termes: [
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." },
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." },
+      { ar: "طَوَافُ الْإِفَاضَةِ", translit: "tawâfou l-ifâda", def: "Le grand tour : les sept tours obligatoires de la Kaʿba, après ʿArafa." }
+    ],
+    quiz: [
+      { q: "Quel geste vient obligatoirement en premier, le jour de la fête ?", choix: ["Les cheveux", "Le grand tour", "La bête", "Les cailloux de la grande stèle"], bonne: 3, explication: "« فَتَقْدِيمُ الرَّمْيِ عَلَى الْحَلْقِ وَالْإِفَاضَةِ وَاجِبٌ » (al-Dardīr)." },
+      { q: "Que doit celui qui s'est rasé avant ses cailloux ?", choix: ["Une compensation, et repasser le rasoir ensuite", "Rien", "Recommencer le pèlerinage", "Deux bêtes"], bonne: 0, explication: "« أَمَرَّ الْمُوسَى عَلَى رَأْسِهِ » (al-Dasūqī), en plus de la compensation." },
+      { q: "Mise en situation : Lucile a fait son grand tour à l'aube, puis elle a jeté ses cailloux. Son grand tour ?", choix: ["Nul", "Valable, sans rien devoir", "Valable, avec une bête", "À refaire l'année suivante"], bonne: 2, explication: "« الْإِجْزَاءَ مَعَ الْهَدْيِ » (Ibn al-Qāsim d'après Mālik, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "131" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 48 (Shamela 21604, page 598 ; p. 46, page 596, pour l'ordre des quatre gestes) ; témoins : al-Kharashī et al-ʿAdawī (91/691) ; al-Mawwāq (21611/1224) ; ʿUlaysh (21614/806–807) ; at-Tawḍīḥ (14442/1107–1109)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-12-27",
+    kitab: "haj", bab: "01", fasl: "12", ordre: 27,
+    titre: "Pour le reste, changer l'ordre n'oblige à rien",
+    titre_ar: "لَا إنْ خَالَفَ فِي غَيْرٍ",
+    objectif: "Savoir quels changements d'ordre ne coûtent rien.",
+    matn: "لَا إنْ خَالَفَ فِي غَيْرٍ",
+    regle_pratique: "Le bon ordre du jour de la fête : les cailloux, la bête, les cheveux, le grand tour. Le suivre est recommandé. Si tu l'as changé sans passer devant les cailloux avec tes cheveux ou ton grand tour, tu ne dois rien, même si tu l'as fait exprès.",
+    qualification: {
+      hukm: "mandub",
+      nature: "adab",
+      effet_si_omis: "Rien, sauf dans les deux cas de la fiche 26."
+    },
+    explication: "Le Prophète est debout à Minā, et les gens affluent, paniqués. « Je ne savais pas, je me suis rasé avant de sacrifier ! » « Sacrifie, pas de mal. » « Je ne savais pas, j'ai sacrifié avant de jeter ! » « Jette, pas de mal. » Celui qui raconte ajoute : ce jour-là, sur tout ce qu'on lui demanda, avancé ou retardé, il répondit la même chose. Pas de mal. On entend le soupir de soulagement à travers les siècles. Mālik garde seulement deux exceptions, celles de la fiche précédente, parce qu'elles touchent la porte de sortie. Pour les cinq autres mélanges, respire.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Celui qui sacrifie avant de jeter, ou se rase après les cailloux mais avant de sacrifier : cela compte, et il ne doit rien.", statut: "non_precise" },
+      { auteur: "Ibn al-Mājishoūn (at-Tawḍīḥ)", avis: "Celui qui se rase avant de sacrifier doit une bête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : changer l'ordre ailleurs, « عَمْدًا، أَوْ نِسْيَانًا… فَلَا دَمَ », exprès ou par oubli, ne demande pas de bête (al-Dardīr) ; cela fait cinq cas (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb énumère les cinq cas : la bête avant les cailloux ; les cheveux avant la bête ; le grand tour avant la bête, avant les cheveux, ou avant les deux.",
+    tanbihat: [
+      "Ne rien devoir ne veut pas dire que l'ordre est sans importance : le Prophète l'a suivi (par al-Mawwāq)."
+    ],
+    divergences: [],
+    exemple: "« J'ai tout fait à l'envers ! » Héloïse débarque sous la tente, essoufflée, les cheveux déjà raccourcis, un reçu à la main. « Les cailloux, d'accord. Mais après, les cheveux, le grand tour, et la bête, elle vient seulement d'être sacrifiée ! La bête en dernier ! » Dimitri lève un sourcil. « Les cailloux en premier ? » « Oui, je te dis. » « Alors assieds-toi. Bois quelque chose. » « Mais je dois combien ? » « Rien. » Elle reste debout, le reçu tremble un peu. « Rien ? » « Rien du tout. » Elle s'assoit enfin, elle boit le verre d'un trait, et elle demande s'il reste des dattes.",
+    erreurs_frequentes: [
+      "Offrir une bête par peur pour un simple changement d'ordre.",
+      "Se servir de cette règle pour passer chez le barbier avant les cailloux."
+    ],
+    termes: [
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." }
+    ],
+    quiz: [
+      { q: "On s'est rasé après les cailloux, mais avant de sacrifier. Que doit-on ?", choix: ["Une bête", "Rien", "Une compensation", "Un jeûne"], bonne: 1, explication: "« لَا إنْ خَالَفَ فِي غَيْرٍ » (Khalīl)." },
+      { q: "Quel est le bon ordre ?", choix: ["Bête, cailloux, cheveux, grand tour", "Grand tour, cailloux, bête, cheveux", "Cailloux, bête, cheveux, grand tour", "Cheveux, bête, grand tour, cailloux"], bonne: 2, explication: "« رَمْيُ الْعَقَبَةِ فَالنَّحْرُ فَالْحَلْقُ فَالْإِفَاضَةُ » (al-Dardīr)." },
+      { q: "Mise en situation : Héloïse a jeté, raccourci ses cheveux, fait le grand tour, puis sacrifié. Que doit-elle ?", choix: ["Rien", "Une bête de plus", "Refaire le grand tour", "Repasser les ciseaux"], bonne: 0, explication: "« أَوْ قَدَّمَ الْإِفَاضَةَ عَلَى النَّحْرِ » (al-Ḥaṭṭāb) : c'est un des cinq cas sans rien à payer." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "131" },
+    alertes: [
+      "ʿUlaysh signale que des savants jugent ce récit du Prophète assez large pour couvrir aussi les deux cas de la fiche 26. L'école de Mālik ne le comprend pas ainsi.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 48 (Shamela 21604, page 598 ; p. 46, page 596, pour l'ordre des quatre gestes) ; témoins : al-Kharashī (91/691) ; al-Mawwāq (21611/1224) ; ʿUlaysh (21614/807–808) ; at-Tawḍīḥ (14442/1108)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-12-syn",
+    type: "synthese",
+    kitab: "haj", bab: "01", fasl: "12",
+    titre: "Le jour de la fête : les cailloux, la bête, les cheveux, le grand tour",
+    quiz: [
+      { q: "En arrivant à Minā le jour de la fête, par quoi commence-t-on ?", choix: ["Le grand tour", "Les cheveux", "Le repas", "Les sept cailloux de la grande stèle"], bonne: 3, explication: "« وَرَمْيُهُ الْعَقَبَةَ حِينَ وُصُولِهِ » (Khalīl). Fiche 01." },
+      { q: "Après ces cailloux, qu'est-ce qui reste interdit ?", choix: ["Les vêtements cousus", "L'intimité du couple, le mariage et la chasse", "Le sommeil", "Tout"], bonne: 1, explication: "« وَحَلَّ بِهَا غَيْرُ نِسَاءٍ وَصَيْدٍ » (Khalīl). Fiche 03." },
+      { q: "Mise en situation : dans la bousculade, Dimitri lance ses sept cailloux en une seule poignée. Que lui dis-tu ?", choix: ["« C'est fait »", "« Tu dois sept bêtes »", "« Cela compte pour un : il t'en reste six »", "« Recommence demain »"], bonne: 2, explication: "« عَدَّهَا حَصَاةً وَاحِدَةً » (al-Kāfī, par al-Mawwāq). Fiche 06." },
+      { q: "Que fait la femme pour ses cheveux ?", choix: ["Elle en coupe un bout de doigt, partout", "Elle les rase", "Rien", "Elle coupe une seule mèche"], bonne: 0, explication: "« وَهُوَ سُنَّةُ الْمَرْأَةِ تَأْخُذُ قَدْرَ الْأُنْمُلَةِ » (Khalīl). Fiches 12 et 13." },
+      { q: "On est rentré chez soi sans avoir coupé ses cheveux :", choix: ["Rien à faire", "On les coupe, et l'on offre une bête", "Le pèlerinage est nul", "On jeûne un mois"], bonne: 1, explication: "« كَتَأْخِيرِ الْحَلْقِ لِبَلَدِهِ » (Khalīl). Fiche 17." },
+      { q: "Un adulte malade fait jeter ses cailloux par un ami et ne guérit pas. Que doit-il ?", choix: ["Rien", "Un jour de jeûne", "Refaire son pèlerinage", "Une bête"], bonne: 3, explication: "« لَا تُسْقِطُ عَنْهُ الْهَدْيَ » (al-Ḥaṭṭāb). Fiches 20 et 21." },
+      { q: "Mise en situation : Héloïse a jeté ses cailloux, puis elle a coupé ses cheveux avant de sacrifier sa bête. Que doit-elle ?", choix: ["Une compensation", "Une bête de plus", "Rien", "Refaire le tout"], bonne: 2, explication: "« لَا إنْ خَالَفَ فِي غَيْرٍ » (Khalīl). Fiche 27." }
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-01",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 1,
+    titre: "Revenir dormir à Minā, trois nuits",
+    titre_ar: "وَعَادَ لِلْمَبِيتِ بِمِنًى فَوْقَ الْعَقَبَةِ ثَلَاثًا",
+    objectif: "Savoir où passer les nuits qui suivent la fête.",
+    matn: "وَعَادَ لِلْمَبِيتِ بِمِنًى فَوْقَ الْعَقَبَةِ ثَلَاثًا",
+    regle_pratique: "Après le grand tour, reviens à Minā et passes-y les nuits qui suivent la fête : trois nuits, ou deux si tu pars plus tôt (fiche 03). C'est obligatoire. Attention à la limite : au-delà de la grande stèle, du côté de La Mecque, ce n'est plus Minā.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Une bête, si l'on manque la plus grande partie d'une nuit (fiche 02)."
+    },
+    explication: "Le plus dur est derrière toi. On pourrait croire que c'est fini, et l'hôtel de La Mecque est si confortable. Mais non : on te ramène sous la tente. Pourquoi ? Ces pages ne le disent pas. Elles montrent seulement ʿOumar, le calife, qui faisait repasser la limite aux retardataires : que personne ne dorme derrière la grande stèle ! Il y a quelque chose de beau dans ces nuits où il n'y a presque rien à faire. On a crié, marché, pleuré, tourné. Maintenant, on mange, on parle, on dort côte à côte. C'est peut-être là, sans s'en rendre compte, que le pèlerinage descend en nous.",
+    aqwal: [
+      { auteur: "ʿOumar (al-Mouwaṭṭa', par al-Ḥaṭṭāb)", avis: "Qu'aucun pèlerin ne passe les nuits de Minā derrière la grande stèle.", statut: "non_precise" },
+      { auteur: "ʿIyāḍ (par al-Kharashī)", avis: "Passer ces nuits à Minā est une sunna.", statut: "non_precise" },
+      { auteur: "al-Kāfī (par al-Mawwāq)", avis: "Le grand tour fini, on revient à Minā et on y passe toutes ses nuits.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَعَادَ وُجُوبًا… لِلْمَبِيتِ بِمِنًى », le retour pour y passer la nuit est obligatoire ; revenir tout de suite est mieux (al-Dardīr, al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb tient à la limite : « au-dessus de la ʿaqaba » veut dire du côté de Minā par rapport à la grande stèle ; tout le monde est d'accord là-dessus.",
+    tanbihat: [
+      "Minā va de la grande stèle, côté La Mecque, à la vallée de Mouḥassir, côté Mouzdalifa (ʿUlaysh).",
+      "Même un vendredi, mieux vaut rentrer à Minā que rester prier le vendredi à La Mecque (al-Dardīr)."
+    ],
+    divergences: [
+      "Obligatoire pour al-Dardīr, al-Dasūqī et ʿUlaysh ; al-Kharashī et ʿIyāḍ disent « sunna ». Al-ʿAdawī y voit surtout une affaire de mots ; et tous demandent une bête à celui qui y manque."
+    ],
+    exemple: "L'ascenseur sent le propre, le lit fait deux mètres. Elouan s'y laisse tomber, les bras en croix. « On dort ici. Une seule nuit. Qui le saura ? » Flavie n'a pas enlevé ses chaussures. Elle est debout devant la fenêtre, le sac sur le dos. En bas, la ville clignote. « Nous, répond-elle. Nous, on le saura. » Il grogne dans l'oreiller. Il reste encore une minute, juste une, à écouter le silence de la climatisation. Une heure plus tard, il est allongé sur un matelas mince comme une crêpe, entre un ronfleur et une bouilloire. Quelqu'un lui passe une tasse de thé. Il s'endort en souriant.",
+    erreurs_frequentes: [
+      "Dormir à l'hôtel de La Mecque parce que c'est plus confortable.",
+      "S'installer juste derrière la grande stèle, en croyant être encore à Minā."
+    ],
+    termes: [
+      { ar: "أَيَّامُ التَّشْرِيقِ", translit: "ayyâmou t-tachrîq", def: "Les jours qui suivent le jour du sacrifice ; le dernier est le quatrième jour de la fête." },
+      { ar: "جَمْرَةُ الْعَقَبَةِ", translit: "jamratou l-ʿaqaba", def: "La grande stèle de Minā, sur laquelle on jette sept cailloux le matin de la fête." }
+    ],
+    quiz: [
+      { q: "Où passe-t-on les nuits qui suivent la fête ?", choix: ["À La Mecque", "À Minā", "À ʿArafa", "À Mouzdalifa"], bonne: 1, explication: "« وَعَادَ لِلْمَبِيتِ بِمِنًى » (Khalīl)." },
+      { q: "Où finit Minā, du côté de La Mecque ?", choix: ["À la Kaʿba", "À Mouzdalifa", "Au premier panneau", "À la grande stèle"], bonne: 3, explication: "« لِأَنَّ الْعَقَبَةَ حَدُّ مِنًى مِنْ جِهَةِ مَكَّةَ » (al-Dasūqī)." },
+      { q: "Mise en situation : Elouan veut dormir dans son hôtel de La Mecque pour être mieux reposé. Que lui dis-tu ?", choix: ["« Reviens à Minā : c'est obligatoire »", "« Aucun problème »", "« Seulement si tu jeûnes »", "« Seulement la première nuit »"], bonne: 0, explication: "« أَنَّ الرُّجُوعَ لِلْمَبِيتِ بِمِنًى وَاجِبٌ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "131–132" },
+    alertes: [
+      "Mawāhib ne donne que « فَوْقَ الْعَقَبَةِ » ; al-Mawwāq écrit « لِلْمَبِيتِ فِيهِ بِمِنًى ». Même sens (n° 2394).",
+      "Aujourd'hui, des groupes sont logés hors des limites de Minā, faute de place. Ces textes n'en parlent pas : demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 48 (Shamela 21604, page 598) ; témoins : al-Kharashī et al-ʿAdawī (91/691) ; al-Mawwāq (21611/1224–1225) ; ʿUlaysh (21614/808) ; at-Tawḍīḥ (14442/1111–1112)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-02",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 2,
+    titre: "Manquer la plus grande partie d'une nuit oblige à une bête",
+    titre_ar: "وَإِنْ تَرَكَ جُلَّ لَيْلَةٍ فَدَمٌ",
+    objectif: "Savoir à partir de quand une nuit manquée coûte une bête.",
+    matn: "وَإِنْ تَرَكَ جُلَّ لَيْلَةٍ فَدَمٌ",
+    regle_pratique: "Passe au moins la moitié de chaque nuit à Minā. Si tu en manques plus de la moitié, tu dois une bête, même si tu avais un vrai empêchement. Et si tu manques toutes les nuits, c'est toujours une seule bête.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Une bête, une seule, pour la plus grande partie d'une nuit comme pour toutes les nuits."
+    },
+    explication: "Tu es parti dîner à La Mecque. Le taxi est coincé, l'heure tourne. Combien de temps as-tu ? La réponse est précise : la moitié de la nuit. Si tu es rentré avant, tout va bien. Au-delà, une bête. « Mais ce n'est pas ma faute ! » Je sais. Et Mālik ne dit pas que tu as péché : à celui qui était resté malade à La Mecque, il a quand même demandé une bête. Il y a des choses que l'on répare sans être coupable, comme on remplace le verre que son enfant a cassé. La bonne nouvelle, c'est que l'on ne compte pas les verres : une bête pour tout.",
+    aqwal: [
+      { auteur: "al-Kharashī", avis: "Manquer la plus grande partie d'une nuit demande une bête.", statut: "mashhur" },
+      { auteur: "Mālik (al-Mawwāziyya, par al-Ḥaṭṭāb)", avis: "Selon un récit, rien n'est dû tant que l'on n'a pas passé la nuit entière hors de Minā.", statut: "non_precise" },
+      { auteur: "Mālik (par Ibn Nāfiʿ, cité par al-Dasūqī)", avis: "Celui qu'une maladie a retenu une nuit à La Mecque doit une bête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « جُلَّ لَيْلَةٍ فَأَكْثَرَ فَدَمٌ وَلَوْ كَانَ التَّرْكُ لِضَرُورَةٍ », la plus grande partie d'une nuit ou davantage : une bête, même en cas de nécessité (al-Dardīr) ; une seule, quel que soit le nombre de nuits ; et rien pour une moitié (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui avait une vraie raison doit la bête, mais il n'a pas de faute (ʿUlaysh).",
+      "Exceptions : les bergers et ceux qui donnent à boire aux pèlerins (fiche 05)."
+    ],
+    divergences: [],
+    exemple: "Vingt-trois heures. Le bus n'avance plus. Clélia compte les minutes sur la buée de la vitre. « Le soleil s'est couché à quelle heure ? » « Dix-neuf heures », dit Gauvain. « Et l'aube ? » Il calcule, il se trompe, il recommence. « Le milieu, c'est à peu près minuit. » Ils se regardent. Ils se lèvent en même temps. « Monsieur, vous pouvez ouvrir ? » Et les voilà sur le bas-côté, à marcher entre les phares, Clélia en tête, ses sandales à la main parce que la lanière a lâché. Une tente, deux tentes, mille tentes. « Quelle heure ? » « Moins dix. » Elle s'assoit par terre, là, n'importe où.",
+    erreurs_frequentes: [
+      "Croire qu'une bonne raison supprime la bête.",
+      "Offrir trois bêtes pour trois nuits manquées."
+    ],
+    termes: [
+      { ar: "هَدْي", translit: "hady", def: "Bête sacrifiée à l'occasion du pèlerinage, parfois à cause d'un manquement." },
+      { ar: "أَيَّامُ التَّشْرِيقِ", translit: "ayyâmou t-tachrîq", def: "Les jours qui suivent le jour du sacrifice ; le dernier est le quatrième jour de la fête." }
+    ],
+    quiz: [
+      { q: "Combien de temps faut-il manquer pour devoir une bête ?", choix: ["Une heure", "Un quart de la nuit", "Plus de la moitié d'une nuit", "Deux nuits entières"], bonne: 2, explication: "« وَإِنْ تَرَكَ جُلَّ لَيْلَةٍ فَدَمٌ » (Khalīl), « أَيْ لَا نِصْفَهَا » (al-Dasūqī)." },
+      { q: "On a manqué les trois nuits. Combien de bêtes ?", choix: ["Une", "Trois", "Aucune", "Six"], bonne: 0, explication: "« فَاللَّازِمُ دَمٌ وَاحِدٌ وَلَا يَتَعَدَّدُ » (al-Dasūqī)." },
+      { q: "Mise en situation : Gauvain, fiévreux, est gardé toute la nuit à l'hôpital de La Mecque. Que doit-il ?", choix: ["Rien", "Un jeûne d'un jour", "Refaire son pèlerinage", "Une bête, sans aucune faute"], bonne: 3, explication: "« فِيمَنْ حَبَسَهُ مَرَضٌ فَبَاتَ فِي مَكَّةَ فَإِنَّ عَلَيْهِ هَدْيًا » (Mālik, par al-Dasūqī) ; « وَإِنْ لَمْ يَأْثَمْ » (ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "131–132" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots sous ce titre ; il en parle en expliquant la fiche 01. La fiche s'appuie sur al-Dardīr, al-Dasūqī et al-Kharashī.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 49 (Shamela 21604, page 599) ; témoins : al-Kharashī et al-ʿAdawī (91/691) ; al-Mawwāq (21611/1225) ; ʿUlaysh (21614/808) ; at-Tawḍīḥ (14442/1111–1112)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-03",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 3,
+    titre: "Deux nuits suffisent à celui qui est pressé",
+    titre_ar: "أَوْ لَيْلَتَيْنِ إنْ تَعَجَّلَ وَلَوْ بَاتَ بِمَكَّةَ أَوْ مَكِّيًّا",
+    objectif: "Savoir si l'on peut quitter Minā un jour plus tôt.",
+    matn: "أَوْ لَيْلَتَيْنِ إنْ تَعَجَّلَ وَلَوْ بَاتَ بِمَكَّةَ أَوْ مَكِّيًّا",
+    regle_pratique: "Tu peux quitter Minā après deux nuits au lieu de trois, une fois jetés les cailloux du deuxième jour. C'est permis, que tu habites loin ou à La Mecque, et même si tu passes la nuit suivante à La Mecque. Rester la troisième nuit est permis aussi.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien : les deux choix se valent."
+    },
+    explication: "« Celui qui se hâte et part en deux jours, pas de péché sur lui ; et celui qui s'attarde, pas de péché sur lui. » C'est dans le Coran, et l'on dirait que Dieu coupe court à une dispute avant qu'elle ne commence. Car il y en avait une ! Certains, autrefois, accusaient ceux qui restaient. Voilà donc les deux camps renvoyés dos à dos. Tu as un avion, des enfants fatigués, ou simplement envie de rentrer ? Pars. Tu veux une nuit de plus sous les étoiles ? Reste. Al-Dasūqī précise : ce n'est ni mieux, ni moins bien. Seul le chef du pèlerinage ferait mieux de ne pas partir le premier.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Le pèlerin peut partir plus tôt, après avoir jeté les cailloux du deuxième jour.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Les gens de La Mecque aussi. Ibn al-Qāsim préfère cet avis.", statut: "non_precise" },
+      { auteur: "Mālik (autre récit, par al-Dasūqī)", avis: "Non, pas les gens de La Mecque, sauf s'ils ont une excuse, comme un commerce ou une maladie.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Malik et Ibn Ḥabīb (par al-Dasūqī)", avis: "Celui qui part plus tôt, puis dort à La Mecque, doit revenir jeter, et doit une bête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَالتَّعْجِيلُ جَائِزٌ », partir plus tôt est permis, même pour celui qui dort ensuite à La Mecque ou qui y habite ; c'est déconseillé à l'imam (al-Dardīr). Ce n'est ni recommandé ni moins bien (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui part plus tôt aura jeté quarante-neuf cailloux ; celui qui reste, soixante-dix (at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Al-Kharashī hésite : rester, n'est-ce pas mieux, puisqu'on en fait plus ? Al-Dasūqī répond que les deux se valent."
+    ],
+    exemple: "Ismérie plie sa couverture. Adeline déplie la sienne. Elles sont côte à côte, elles se regardent, et elles ont la même phrase au bord des lèvres : « Tu ne… ? » « Moi, je pars, dit Ismérie. Les petits m'attendent. » « Moi, je reste. Je ne reviendrai peut-être jamais. » Un silence un peu gêné. Chacune se demande si l'autre a raison. Puis Adeline récite le verset, doucement : pas de péché sur l'une, pas de péché sur l'autre. Ismérie rit, elle a les yeux mouillés. Elle vide ses derniers biscuits dans la main de son amie. « Alors regarde le ciel pour moi, cette nuit. »",
+    erreurs_frequentes: [
+      "Reprocher à quelqu'un de partir plus tôt, ou de rester.",
+      "Partir plus tôt sans avoir jeté les cailloux du deuxième jour."
+    ],
+    termes: [
+      { ar: "التَّعْجِيلُ", translit: "at-taʿjîl", def: "Quitter Minā un jour plus tôt, après deux nuits au lieu de trois." },
+      { ar: "أَيَّامُ التَّشْرِيقِ", translit: "ayyâmou t-tachrîq", def: "Les jours qui suivent le jour du sacrifice ; le dernier est le quatrième jour de la fête." }
+    ],
+    quiz: [
+      { q: "Partir de Minā après deux nuits est :", choix: ["Interdit", "Permis", "Obligatoire", "Une faute à réparer"], bonne: 1, explication: "« أَوْ لَيْلَتَيْنِ إنْ تَعَجَّلَ » (Khalīl)." },
+      { q: "Un habitant de La Mecque peut-il le faire ?", choix: ["Non", "Oui, contre une bête", "Seulement les vieillards", "Oui"], bonne: 3, explication: "« أَوْ مَكِّيًّا » (Khalīl)." },
+      { q: "Mise en situation : Adeline reste une troisième nuit, et Ismérie s'en va. Laquelle a raison ?", choix: ["Adeline", "Ismérie", "Les deux", "Aucune"], bonne: 2, explication: "« جَوَازًا مُسْتَوِيَ الطَّرَفَيْنِ » (al-Dasūqī) : les deux choix se valent." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "132" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr, al-Dasūqī et al-Kharashī. La page indiquée est celle où ces mots prendraient place.",
+      "Texte d'al-Mawwāq (21611/1225) : « بِسَبْعٍ وَأَرْبَعِينَ حَصَاةً » (« quarante-sept cailloux ») ; le compte est de quarante-neuf : 7 le jour de la fête, puis 21 et 21 (at-Tawḍīḥ, 14442/1114) (n° 2425). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 49 (Shamela 21604, page 599) ; témoins : al-Kharashī et al-ʿAdawī (91/692) ; al-Mawwāq (21611/1225) ; ʿUlaysh (21614/808) ; at-Tawḍīḥ (14442/1114)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-13-04",
+    kitab: "haj", bab: "01", fasl: "13", ordre: 4,
+    titre: "À condition de partir avant le coucher du soleil",
+    titre_ar: "قَبْلَ الْغُرُوبِ مِنْ الثَّانِي فَيَسْقُطُ عَنْهُ رَمْيُ الثَّالِثِ",
+    objectif: "Savoir jusqu'à quelle heure on peut encore quitter Minā plus tôt.",
+    matn: "قَبْلَ الْغُرُوبِ مِنْ الثَّانِي فَيَسْقُطُ عَنْهُ رَمْيُ الثَّالِثِ",
+    regle_pratique: "Pour partir plus tôt, il faut avoir quitté Minā, au-delà de la grande stèle, avant le coucher du soleil du deuxième jour après la fête. Si le soleil se couche alors que tu y es encore, tu restes : tu y passes la nuit, et tu jettes les cailloux du lendemain.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Le soleil couché, la troisième nuit et les cailloux du troisième jour redeviennent obligatoires."
+    },
+    explication: "Le soleil est l'arbitre, une fois de plus. Tant qu'il est au-dessus de la crête, tu es libre. Il passe derrière, et c'est comme si tu avais signé pour une nuit de plus. Al-Dasūqī le dit joliment : celui qui est encore là s'est engagé. Et si tu pars à temps, que faire des vingt et un cailloux que tu avais ramassés pour le dernier jour ? Beaucoup les enterrent, avec sérieux, comme un petit trésor. Sanad hausse les épaules : on ne connaît aucune origine à cela. Jette-les par terre, ou donne-les à quelqu'un qui reste. Ce ne sont que des cailloux.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Tant que le soleil n'est pas couché. S'il se couche et que l'on est à Minā, on reste pour jeter le lendemain. Celui qui part quand même agit mal et doit une bête.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Celui qui est parti à temps ne jette pas le troisième jour. Enterrer les cailloux qui restent n'a aucune origine connue.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَإِنْ غَرَبَتْ وَهُوَ بِمِنًى لَمْ يُبَحْ لَهُ التَّعْجِيلُ », si le soleil se couche alors qu'il est à Minā, il ne peut plus partir plus tôt ; parti à temps, il n'a plus ni la nuit ni les cailloux du troisième jour (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb : c'est la grande stèle qu'il faut avoir dépassée avant le coucher.",
+    tanbihat: [
+      "Tu peux changer d'avis jusqu'au dernier moment : revenu à Minā, tu peux encore décider de partir avant le coucher (al-Ḥaṭṭāb).",
+      "Tu es à La Mecque dans la journée et tu décides, avant le coucher, d'y passer la nuit ? C'est permis. Le soleil couché, il est trop tard : tu devras jeter le lendemain (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Al-Dasūqī écrit que sortir avant le coucher n'est exigé que des gens de La Mecque, et que l'intention suffit aux autres. Al-ʿAdawī dit autre chose : l'intention suffit à celui qui n'est déjà plus à Minā. Al-Ḥaṭṭāb et al-Kharashī demandent à tous d'avoir dépassé la grande stèle ; la fiche les suit."
+    ],
+    exemple: "Samuel ferme la dernière valise à genoux. « On y est ! » Dehors, la lumière est déjà longue et dorée. Trop longue. Lise lève la main pour se protéger les yeux. Entre eux et la grande stèle, il y a dix mille personnes qui ont eu la même idée. Ils poussent, ils tirent, une roulette se casse. Le soleil touche la crête. La moitié. Un trait. Plus rien. Autour d'eux, les épaules retombent, une par une. Samuel regarde la stèle, là-bas, à trois cents pas. Lise s'assoit sur la valise. « Bon, dit-elle. Il te reste des cailloux ? » Il fouille sa poche. « Vingt et un. »",
+    erreurs_frequentes: [
+      "Commencer ses valises en fin d'après-midi.",
+      "Partir de nuit en se disant qu'on avait l'intention de partir plus tôt.",
+      "Croire qu'il faut enterrer les cailloux qui restent."
+    ],
+    termes: [
+      { ar: "التَّعْجِيلُ", translit: "at-taʿjîl", def: "Quitter Minā un jour plus tôt, après deux nuits au lieu de trois." },
+      { ar: "جَمْرَةُ الْعَقَبَةِ", translit: "jamratou l-ʿaqaba", def: "La grande stèle de Minā, sur laquelle on jette sept cailloux le matin de la fête." }
+    ],
+    quiz: [
+      { q: "Avant quel moment faut-il avoir quitté Minā pour partir plus tôt ?", choix: ["Le coucher du soleil du deuxième jour après la fête", "Midi", "Minuit", "L'aube du quatrième jour"], bonne: 0, explication: "« قَبْلَ الْغُرُوبِ مِنْ الثَّانِي » (Khalīl)." },
+      { q: "Que faire des cailloux que l'on n'a pas eu à jeter ?", choix: ["Les enterrer, obligatoirement", "Les laisser, ou les donner", "Les rapporter à La Mecque", "Les jeter la veille"], bonne: 1, explication: "« وَمَا يَفْعَلُهُ النَّاسُ مِنْ دَفْنِهِ لَا يُعْرَفُ لَهُ أَصْلٌ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le soleil se couche, et Samuel et Lise sont encore dans Minā avec leurs valises. Que font-ils ?", choix: ["Ils partent quand même, sans rien devoir", "Ils partent et jeûnent", "Ils passent la nuit et jettent le lendemain", "Ils refont ʿArafa"], bonne: 2, explication: "« لَزِمَهُ الْمَبِيتُ بِمِنًى وَرَمَى الْيَوْمَ الرَّابِعَ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "132" },
+    alertes: [
+      "« Le deuxième jour » se compte après la fête : c'est le douzième jour du mois. Le lendemain est le troisième jour des cailloux, et le quatrième de la fête.",
+      "Ces textes ne parlent pas de celui qui était en route et qu'un embouteillage a bloqué à l'intérieur de Minā. Dans ce cas, demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 49 (Shamela 21604, page 599) ; témoins : al-Kharashī et al-ʿAdawī (91/692) ; al-Mawwāq (21611/1225–1226)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-394 */
+  /* FIN-UNITE-395 */
 ]);
