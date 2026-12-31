@@ -11,7 +11,7 @@
 ## Contrôles des 8 fiches
 1. **Traçabilité** : les citations arabes ont été recherchées par outil dans les pages lues ; celles que le matn entre parenthèses coupe ont été vérifiées à l'œil. Les phrases en français ont été relues, sans outil.
 2. **11** : al-Dardīr veut que la main ne touche pas la tête ; al-Dasūqī dit cet avis faible : la règle suit al-Dasūqī.
-3. **12** : contre le soleil, l'avis retenu (al-Dardīr) refuse le tissu levé ; al-Ḥaṭṭāb penche pour le permettre, d'après un hadith : cité dans `tarjih_hattab` et dans la règle par le mot « avis retenu ».
+3. **12** : contre le soleil, l'avis retenu (al-Dardīr) refuse le tissu levé ; al-Ḥaṭṭāb penche pour le permettre, d'après un hadith : cité dans `tarjih_hattab` et dans la règle par le mot « avis retenu ». **Corrigé en unité 404 : cette phrase est de Khalīl (at-Tawḍīḥ, 14442/1159), citée par al-Ḥaṭṭāb.**
 4. **15** : deux avis rapportés de Mālik sur le fait de se draper dans un pantalon : `muatamad` « Non départagé » ; `makruh` par prudence, l'alerte le dit. Pour le fait de le porter, avis retenu donné par al-Dasūqī ; hadith contraire et réponse d'Ibn ʿAbd as-Salām cités.
 5. **14, 15** : sans « ص » : l'alerte le dit.
 6. **Questions d'aujourd'hui** non traitées par les textes, signalées : modèles de chaussures, crème solaire, parapluie.

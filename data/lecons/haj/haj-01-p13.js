@@ -1,10 +1,14 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 13 — v1.0
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 13 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p12.js — haj-01-15 (les vêtements, l'ombre, les pansements), à partir de la fiche 9.
    v1.0 : unité 403 — haj-01-15-09 à -16 (Mawāhib, t. 3, p. 142–143 ; al-Dardīr / al-Dasūqī, t. 2, p. 55–57)
           (2026-12-31) ; n° 2493 à 2495 ; témoins : al-Kharashī et al-ʿAdawī (91/700–701), al-Mawwāq (21611/1241–1244),
-          ʿUlaysh (21614/826–828), at-Tawḍīḥ (14442/1152–1164). */
+          ʿUlaysh (21614/826–828), at-Tawḍīḥ (14442/1152–1164).
+   v1.1 : unité 404 — haj-01-15-17 à -24 (Mawāhib, t. 3, p. 143–146 ; al-Dardīr / al-Dasūqī, t. 2, p. 56–58)
+          (2026-12-31) ; n° 2496 à 2500 ; témoins : al-Kharashī et al-ʿAdawī (91/701–703), al-Mawwāq (21611/1243–1247),
+          ʿUlaysh (21614/829–832), at-Tawḍīḥ (14442/1157–1159) ; fiche 15-12 corrigée : la phrase « le plus proche est que
+          ce soit permis » est de Khalīl (at-Tawḍīḥ, 14442/1159), cité par al-Ḥaṭṭāb, et non d'al-Ḥaṭṭāb. */
 App.data.ajouterFiches([
   /* Unité 403 — haj-01-15-09 à -16 : travailler, se chausser, s'abriter, l'ongle cassé, la chemise et le pantalon */
   {
@@ -168,7 +172,7 @@ App.data.ajouterFiches([
       nature: "autre",
       effet_si_omis: "Rien, contre la pluie. Un tissu posé sur la tête d'un homme demande une compensation, s'il y reste."
     },
-    explication: "Le ciel ne prévient pas toujours. Une heure de feu, puis l'averse, et l'on se retrouve à courir sous des trombes d'eau avec deux serviettes sur le dos. Alors oui, lève un tissu, abrite-toi. Mais au soleil, on te répond non ? C'est étrange, et al-Ḥaṭṭāb s'arrête lui aussi. Il ouvre les recueils de hadiths. Une femme y raconte : j'ai fait le pèlerinage avec le Prophète, et j'ai vu Oussâma et Bilâl. L'un tenait la bride de sa chamelle. L'autre levait son vêtement au-dessus de lui, pour l'abriter de la chaleur. Alors al-Ḥaṭṭāb écrit, tranquillement : le plus proche, c'est que ce soit permis. On aime qu'un savant rouvre ainsi une porte, une preuve à la main.",
+    explication: "Le ciel ne prévient pas toujours. Une heure de feu, puis l'averse, et l'on se retrouve à courir sous des trombes d'eau avec deux serviettes sur le dos. Alors oui, lève un tissu, abrite-toi. Mais au soleil, on te répond non ? C'est étrange, et Khalīl s'arrête lui aussi, dans un autre de ses livres. Il ouvre les recueils de hadiths. Une femme y raconte : j'ai fait le pèlerinage avec le Prophète, et j'ai vu Oussâma et Bilâl. L'un tenait la bride de sa chamelle. L'autre levait son vêtement au-dessus de lui, pour l'abriter de la chaleur. Alors Khalīl écrit, tranquillement : le plus proche, c'est que ce soit permis. Et al-Ḥaṭṭāb recopie la page. On aime qu'un savant rouvre ainsi une porte, une preuve à la main.",
     aqwal: [
       { auteur: "Ibn Rouchd (par al-Mawwāq)", avis: "Il peut lever quelque chose au-dessus de lui contre la pluie.", statut: "non_precise" },
       { auteur: "Mālik (Ibn Abī Ouways, par al-Ḥaṭṭāb)", avis: "Il le permet aussi contre le froid.", statut: "non_precise" },
@@ -176,12 +180,12 @@ App.data.ajouterFiches([
       { auteur: "Ibn al-Mawwāz (par al-Dasūqī)", avis: "On peut s'abriter du soleil sous un tissu levé sur un bâton, sans compensation.", statut: "non_precise" }
     ],
     muatamad: "Confirmé : permis contre la pluie ou le froid, « بِمُرْتَفِعٍ عَنْ رَأْسِهِ مِنْ ثَوْبٍ », avec un tissu tenu au-dessus de la tête ; contre le soleil ou le vent, non (al-Dardīr).",
-    tarjih_hattab: "Al-Ḥaṭṭāb penche pour permettre aussi le tissu levé contre la chaleur, à cause du hadith d'Oumm al-Ḥouṣayn, où un compagnon abritait ainsi le Prophète.",
+    tarjih_hattab: null,
     tanbihat: [
       "Sous une tente ou un toit, on entre quand on veut, qu'il pleuve ou non (al-Ḥaṭṭāb)."
     ],
     divergences: [
-      "Contre la chaleur : al-Dardīr refuse, avec Mālik ; al-Ḥaṭṭāb et Ibn al-Mawwāz permettent."
+      "Contre la chaleur : al-Dardīr refuse, avec Mālik ; Ibn al-Mawwāz permet, et Khalīl penche pour la permission dans at-Tawḍīḥ, à cause du hadith d'Oumm al-Ḥouṣayn, où un compagnon abritait ainsi le Prophète (cité par al-Ḥaṭṭāb)."
     ],
     exemple: "La première goutte est énorme. La deuxième tombe dans le thé de Bettina. Puis tout le ciel vient d'un coup. Oswald arrache la nappe, le pain vole, les olives roulent. Il la tend au-dessus de leurs têtes, les bras écartés comme un oiseau. « Elle ne me touche pas ? » crie-t-il. « Pas encore ! » L'eau fait une poche, la poche descend, descend. Bettina la repousse du poing, et la cascade tombe pile dans les sandales d'Oswald. Ils rient tellement qu'ils n'arrivent plus à tenir. Quand l'averse s'arrête, ils sont trempés jusqu'aux os. La nappe, elle, n'a pas touché sa tête. Il en est très fier.",
     erreurs_frequentes: [
@@ -194,14 +198,14 @@ App.data.ajouterFiches([
     ],
     quiz: [
       { q: "Il pleut. Que peut faire un homme en état de pèlerinage ?", choix: ["Mettre un bonnet", "Tenir un tissu au-dessus de sa tête, sans qu'il la touche", "Poser le tissu sur sa tête", "Rien du tout"], bonne: 1, explication: "« أَوْ مَطَرٍ بِمُرْتَفِعٍ » (Khalīl)." },
-      { q: "Que pense al-Ḥaṭṭāb du même tissu, levé contre la chaleur ?", choix: ["C'est interdit à tous", "C'est permis aux malades seulement", "Il refuse de répondre", "Le plus proche est que ce soit permis"], bonne: 3, explication: "« وَالْأَقْرَبُ جَوَازُ ذَلِكَ » (al-Ḥaṭṭāb)." },
+      { q: "Que pense Khalīl, dans son livre at-Tawḍīḥ, du même tissu levé contre la chaleur ?", choix: ["C'est interdit à tous", "C'est permis aux malades seulement", "Il refuse de répondre", "Le plus proche est que ce soit permis"], bonne: 3, explication: "« وَالْأَقْرَبُ جَوَازُ ذَلِكَ » (Khalīl, at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
       { q: "Mise en situation : Oswald est surpris par l'averse à deux pas d'une tente. Peut-il y entrer ?", choix: ["Non", "Oui, contre une compensation", "Oui", "Seulement s'il est malade"], bonne: 2, explication: "« وَأَمَّا الْخَيْمَةُ فَجَائِزٌ الدُّخُولُ تَحْتَهَا بِلَا عُذْرٍ » (al-Dardīr)." }
     ],
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "143" },
     alertes: [
-      "Texte d'al-Ḥaṭṭāb (569/1252), citant Ibn al-Ḥājj : les mots « وَهُوَ رَأْيُ ابْنِ الْقَاسِمِ فِي الْمَدِينَةِ » (« c'est l'avis d'Ibn al-Qāsim ») sont répétés là où Mālik permet l'abri contre le froid ; la suite dit qu'Ibn al-Qāsim ne le permet pas (n° 2494). Le sens change.",
+      "Texte d'al-Ḥaṭṭāb (569/1252), citant Ibn al-Ḥājj : les mots « وَهُوَ رَأْيُ ابْنِ الْقَاسِمِ فِي الْمَدِينَةِ » (« c'est l'avis d'Ibn al-Qāsim ») sont répétés là où Mālik permet l'abri contre le froid ; la suite dit qu'Ibn al-Qāsim ne le permet pas, et at-Tawḍīḥ (14442/1159) n'a pas ces mots (n° 2494). Le sens change.",
       "Ces textes ne parlent pas du parapluie. Contre la pluie, il ressemble au tissu levé. Contre le soleil, demande à un savant.",
-      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 56 (Shamela 21604, page 606) ; témoins : al-Kharashī et al-ʿAdawī (91/701) ; al-Mawwāq (21611/1242) ; ʿUlaysh (21614/827)."
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 56 (Shamela 21604, page 606) ; témoins : al-Kharashī et al-ʿAdawī (91/701) ; al-Mawwāq (21611/1242) ; ʿUlaysh (21614/827) ; at-Tawḍīḥ (14442/1159)."
     ],
     verification: "verifie"
   },
@@ -397,6 +401,394 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 56 (Shamela 21604, page 606) ; témoins : al-Kharashī (91/701) ; al-Mawwāq (21611/1243–1244) ; ʿUlaysh (21614/828) ; at-Tawḍīḥ (14442/1158)."
     ],
     verification: "verifie"
+  },
+  /* Unité 404 — haj-01-15-17 à -24 : litière, tissu levé, fardeau, changer et laver, soigner */
+  {
+    id: "haj-01-15-17",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 17,
+    titre: "L'ombre d'une litière, dehors et dedans",
+    titre_ar: "وَمَحَارَةٍ لَا فِيهَا",
+    objectif: "Savoir si l'on peut voyager à l'abri pendant le pèlerinage.",
+    matn: "وَمَحَارَةٍ لَا فِيهَا",
+    regle_pratique: "Tu peux te mettre à l'ombre à côté d'une litière, sous elle, et aussi à l'intérieur, sous son propre toit. Ce qui n'est pas permis à l'homme, c'est d'y jeter en plus un tissu qui n'en fait pas partie, pour s'abriter dessous.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien sous le toit de la litière. Sous un tissu ajouté : voir la fiche 18."
+    },
+    explication: "Une litière, c'est une petite chambre qui se balance sur le dos d'un chameau. Khalīl la refuse : son ombre, oui, l'intérieur, non. Mais ceux qui viennent après lui regardent comment elle est faite. Le toit est cloué, les parois tiennent ; en quoi est-ce différent d'une tente, ou d'une maison ? Alors al-Dardīr le dit sans détour : ce mot de Khalīl est faible, on peut y entrer. On raconte pourtant qu'un savant marchait en plein midi, tête nue. « Il y a des avis plus souples », lui dit un ami. Il répondit par des vers : il préférait brûler ici pour avoir de l'ombre là-haut. Belle réponse. Mais c'était son choix, pas ta règle.",
+    aqwal: [
+      { auteur: "Mālik (par at-Tawḍīḥ)", avis: "S'il s'abrite dans sa litière, il doit une compensation.", statut: "non_precise" },
+      { auteur: "Ibn Farḥoūn (par al-Ḥaṭṭāb)", avis: "Une litière à toit bombé est comme un bâtiment ou une tente : c'est permis.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par al-Mawwāq)", avis: "S'il ne découvre pas la litière, il doit une compensation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, contre la lettre de Khalīl : on peut être dedans, « تَحْتَ سَقْفِهَا بِأَنْ يَدْخُلَ فِيهَا كَدُخُولِهِ الْخِبَاءَ… عَلَى الْمُعْتَمَدِ », sous son toit, comme on entre sous une tente ; « لَا فِيهَا » est un avis faible (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb trouve que l'avis d'Ibn Farḥoūn se défend, mais que le sens apparent de l'école est celui de Khalīl.",
+    tanbihat: [
+      "À côté d'un chameau, couché ou en marche, l'ombre est permise aussi (Ibn Farḥoūn, par al-Ḥaṭṭāb).",
+      "Sur un bateau, les cabines sont comme des maisons, et l'ombre de la voile n'oblige à rien, lui semble-t-il (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "À l'intérieur : permis (Ibn Farḥoūn, al-Dardīr, al-ʿAdawī) ; interdit (Khalīl, al-Lakhmī)."
+    ],
+    exemple: "Au musée du désert, il y a une litière, une vraie, avec son petit toit de bois et ses rideaux fanés. Interdit de toucher, dit le panneau. Le gardien, lui, dit : « Montez, allez, vite. » Cosima grimpe et tire Léonard derrière elle. Ils sont assis l'un en face de l'autre, genoux contre genoux. Ça sent la poussière et le cumin. « Trois mois là-dedans », souffle-t-il. « Avec le roulis. » Elle passe la tête entre les rideaux, elle regarde un chameau imaginaire. « Tu crois qu'ils se disputaient ? » « Tout le temps. » Le gardien tousse, quelqu'un arrive. Ils redescendent en gloussant. Leur car les attend dehors, avec quarante sièges et la même poussière.",
+    erreurs_frequentes: [
+      "Voyager exprès en plein soleil en croyant que tout toit est interdit.",
+      "Ajouter un drap au-dessus de soi pour avoir plus d'ombre."
+    ],
+    termes: [
+      { ar: "مَحْمِل", translit: "maḥmil", def: "Litière posée sur la monture, où l'on voyage assis." },
+      { ar: "الِاسْتِظْلَالُ", translit: "al-istizlâl", def: "Se mettre à l'ombre." },
+      { ar: "خِبَاء", translit: "khibâ'", def: "Tente (de poil ou de tissu)." }
+    ],
+    quiz: [
+      { q: "Selon l'avis retenu, peut-on s'abriter à l'intérieur de la litière, sous son toit ?", choix: ["Non", "Oui", "La nuit seulement", "Seulement les femmes"], bonne: 1, explication: "« وَكَذَا يَجُوزُ تَحْتَ سَقْفِهَا » (al-Dardīr)." },
+      { q: "Que dit al-Dardīr des mots de Khalīl, « mais pas dedans » ?", choix: ["C'est un avis faible", "C'est un accord de tous", "C'est un hadith", "C'est obligatoire"], bonne: 0, explication: "« فَقَوْلُهُ لَا فِيهَا ضَعِيفٌ » (al-Dardīr)." },
+      { q: "Mise en situation : au temps des caravanes, Léonard fait halte et s'assoit à l'ombre, contre le flanc du chameau. Que doit-il ?", choix: ["Une bête", "Une compensation", "Un jour de jeûne", "Rien"], bonne: 3, explication: "« وَالصَّحِيحُ فِي الْمَسْأَلَتَيْنِ الْجَوَازُ » (Ibn Farḥoūn, par al-Ḥaṭṭāb) : la litière et le chameau." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "143–144" },
+    alertes: [
+      "Al-Kharashī n'imprime pas « لَا فِيهَا » (« mais pas dedans »). Le sens change (n° 2451).",
+      "Ces textes ne parlent ni des voitures, ni des cars, ni des avions. Leur toit fait partie du véhicule, comme celui de la litière chez al-Dardīr ; si tu hésites, demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 56–57 (Shamela 21604, pages 606–607) ; témoins : al-Kharashī et al-ʿAdawī (91/701–702) ; al-Mawwāq (21611/1243–1244) ; ʿUlaysh (21614/829–830) ; at-Tawḍīḥ (14442/1158–1159)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-18",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 18,
+    titre: "Un tissu tendu sur un bâton",
+    titre_ar: "كَثَوْبٍ بِعَصًا فَفِي وُجُوبِ الْفِدْيَةِ خِلَافٌ",
+    objectif: "Savoir si l'on peut s'abriter du soleil sous un tissu levé.",
+    matn: "كَثَوْبٍ بِعَصًا فَفِي وُجُوبِ الْفِدْيَةِ خِلَافٌ",
+    regle_pratique: "Homme, ne marche pas au soleil sous un tissu tendu sur un bâton : l'avis retenu ne le permet pas, même à l'arrêt. Attaché au sol avec des cordes et des piquets, ce même tissu devient une tente : là, tu peux t'installer dessous. Contre la pluie, c'est permis (fiche 12).",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne ; pour certains, elle est obligatoire, pour d'autres seulement recommandée."
+    },
+    explication: "Où finit le tissu, où commence la tente ? Nulle part, et partout ! Les savants ont trouvé ce mot : ce qui tient. Un mur tient. Une tente tient. Un drap au bout d'un bâton, il faut que tu le tiennes, il te suit, il va où va ta tête : c'est presque un chapeau très haut. Al-Ḥaṭṭāb tire alors le fil avec malice. Si la raison est que cela ne tient pas, dit-il, prends des cordes, plante des piquets, et ton drap tiendra. Le voilà permis ! Même tissu, encore une fois. Remarque aussi l'honnêteté de Khalīl : faut-il payer ? Il écrit simplement « désaccord », parce qu'il en a trouvé un, et il te le laisse.",
+    aqwal: [
+      { auteur: "Mālik (par al-Mawwāq)", avis: "Un tissu jeté sur un arbre pour s'abriter à l'arrêt : il ne le permet pas.", statut: "non_precise" },
+      { auteur: "ʿAbd al-Malik (par al-Mawwāq)", avis: "Il le permet à l'arrêt, comme une tente. Pour celui qui voyage sur sa monture, tous le refusent.", statut: "non_precise" },
+      { auteur: "Khalīl, dans son livre sur le pèlerinage (par al-Ḥaṭṭāb)", avis: "Le sens apparent de l'école est que ce n'est pas permis et qu'une compensation est due.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājj (par al-Ḥaṭṭāb)", avis: "Le plus juste est que la compensation est recommandée, non obligatoire.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour l'interdiction : « فَلَا يَجُوزُ سَائِرًا اتِّفَاقًا وَلَا نَازِلًا عِنْدَ مَالِكٍ », ni en marche, de l'accord de tous, ni à l'arrêt, selon Mālik (al-Dardīr) ; c'est l'avis retenu (al-Dasūqī). Non départagé pour la compensation : obligatoire ou recommandée.",
+    tarjih_hattab: "Al-Ḥaṭṭāb : si le tissu est fixé par des piquets et des cordes, au point de tenir comme une tente, il est permis de s'abriter dessous.",
+    tanbihat: [
+      "Ibn ʿAbd al-Barr rapporte que tous permettent, à l'arrêt, de jeter un tissu sur l'arbre sous lequel on s'est arrêté (par al-Ḥaṭṭāb, fiche 16)."
+    ],
+    divergences: [
+      "Ibn al-Mawwāz permet de s'abriter ainsi du soleil (al-Dasūqī).",
+      "Khalīl, dans at-Tawḍīḥ, penche pour permettre le tissu levé contre la chaleur, d'après un hadith (fiche 12)."
+    ],
+    exemple: "Philibert a tout prévu : un manche à balai, un drap, deux pinces à linge. Il avance au milieu de l'allée comme un petit voilier. Il est très content de lui. Thelma le suit en se tenant les côtes. « Quoi ? » « Rien. Tu as l'air d'un monument. » Un vieux monsieur s'approche, lui prend doucement le manche des mains, et montre le bord de l'esplanade, où des gens tendent des cordes entre deux poteaux. Philibert comprend. Il apporte son drap. On l'attache, on tire, on fait un nœud de marin. Dix minutes plus tard, ils sont quatorze à dormir dessous. Son drap n'a jamais été aussi utile. « Un voilier au port », murmure Thelma avant de fermer les yeux.",
+    erreurs_frequentes: [
+      "Confondre la pluie et le soleil : le tissu levé est permis contre la première.",
+      "Croire que toute ombre est interdite, et rester au soleil."
+    ],
+    termes: [
+      { ar: "الِاسْتِظْلَالُ", translit: "al-istizlâl", def: "Se mettre à l'ombre." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Un drap tendu sur un bâton, contre le soleil, quand on marche. Selon l'avis retenu :", choix: ["C'est recommandé", "C'est permis", "Ce n'est pas permis", "C'est permis le matin"], bonne: 2, explication: "« فَلَا يَجُوزُ سَائِرًا اتِّفَاقًا » (al-Dardīr)." },
+      { q: "Quand ce même drap devient-il permis ?", choix: ["Quand il est blanc", "Quand il est fixé comme une tente", "Quand il est mouillé", "Quand il est loué"], bonne: 1, explication: "« إذَا رُبِطَ الثَّوْبُ بِأَوْتَادٍ وَحِبَالٍ حَتَّى صَارَ كَالْخِبَاءِ الثَّابِتِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Philibert a marché une heure sous son drap, contre le soleil. Que lui dis-tu ?", choix: ["« Donne une compensation : c'est obligatoire, ou recommandé selon d'autres »", "« Tu ne risques rien, personne n'en parle »", "« Ton pèlerinage est nul »", "« Tu dois deux bêtes »"], bonne: 0, explication: "« فَفِي وُجُوبِ الْفِدْيَةِ خِلَافٌ » (Khalīl)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "144" },
+    alertes: [
+      "Mawāhib écrit « بِعِصِيٍّ », « sur des bâtons ». Même sens (n° 2452).",
+      "Texte d'al-Ḥaṭṭāb (569/1253), citant Sanad : Ibn al-Mājishoūn y permet, puis y refuse la même chose, à deux lignes d'écart ; l'un des deux noms est sans doute faux (n° 2496). Al-Mawwāq (21611/1245) lui attribue la permission. Le sens change.",
+      "Texte de ʿUlaysh (21614/830) : « فَلَا يَجُوزُ سَاتِرًا » (« en couvrant ») ; lire « سَائِرًا », « en marche » (al-Dardīr, 21604/607) (n° 2497). Le sens change.",
+      "Ces textes ne parlent pas du parasol. Demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 57 (Shamela 21604, page 607) ; témoins : al-Kharashī et al-ʿAdawī (91/702) ; al-Mawwāq (21611/1244–1245) ; ʿUlaysh (21614/830) ; at-Tawḍīḥ (14442/1158–1159)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-19",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 19,
+    titre: "Porter un fardeau sur la tête, par besoin",
+    titre_ar: "وَحَمْلٌ لِحَاجَةٍ أَوْ فَقْرٍ بِلَا تَجْرٍ",
+    objectif: "Savoir si l'on peut porter quelque chose sur la tête.",
+    matn: "وَحَمْلٌ لِحَاجَةٍ أَوْ فَقْرٍ بِلَا تَجْرٍ",
+    regle_pratique: "Homme, tu peux porter ton sac sur la tête si tu en as besoin et que personne ne peut le porter pour toi, ou si c'est ainsi que tu gagnes ta vie. Mais pas pour faire du commerce, ni par avarice, ni pour rendre service : tu devrais une compensation.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si on le fait sans ce besoin."
+    },
+    explication: "On avait dit : rien sur la tête. Et voici un homme qui passe, un ballot de bois plus gros que lui en équilibre sur le crâne. Que lui dit-on ? D'aller mourir de faim en règle ? Non. On s'écarte pour le laisser passer. La règle connaît la différence entre un chapeau et un gagne-pain. Mais elle a l'œil vif. Le riche qui a trois serviteurs, et qui porte lui-même sa malle pour économiser deux pièces, celui-là, elle l'arrête. Et celui qui la porte par humilité, pour se faire petit devant Dieu ? Un commentateur dit qu'il ne doit rien. Deux hommes, la même malle, sur la même tête. Seul le cœur change.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "S'il marche à pied, il peut porter sur la tête ce dont il ne peut se passer, comme son sac de provisions ; mais non pour un autre, gratuitement ou contre salaire, sinon une compensation.", statut: "non_precise" },
+      { auteur: "Ashhab (par at-Tawḍīḥ)", avis: "Sauf si c'est ainsi qu'il vit. Khalīl comprend que cela précise l'avis d'al-Moudawwana.", statut: "non_precise" },
+      { auteur: "Aboū al-Ḥasan (par al-ʿAdawī)", avis: "S'il porte sa charge par humilité, alors qu'il pourrait la confier à un autre, il ne doit rien.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis « لِحَاجَةٍ », par besoin, s'il ne trouve personne pour porter à sa place, ou « أَوْ فَقْرٍ », par pauvreté, comme un fagot dont il vit ; « بِلَا تَجْرٍ، وَإِلَّا فَلَا وَافْتَدَى », sans commerce, sinon c'est interdit et il donne une compensation (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Attacher sa charge avec une corde passée sur la poitrine est permis (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Porter pour un salaire : al-Moudawwana demande une compensation ; si l'on en vit, on ne doit rien (Ashhab, al-Dardīr)."
+    ],
+    exemple: "Nestor porte des valises depuis l'âge de treize ans. Une sur chaque épaule, une sur la tête, et il monte les escaliers en sifflant. Cette année, il est pèlerin lui-même, deux tissus blancs, et il travaille quand même : il a promis des cartables neufs à ses filles. Odette veut l'aider. « Pas sur la tête, monsieur ! Vous n'avez pas le droit ! » Il s'arrête sur la troisième marche, inquiet. Elle se tourne vers Edmond, qui hoche la tête. « C'est son métier. Il en vit. » Nestor respire. Il remet la valise d'aplomb, d'un petit coup de nuque très élégant. « Elles s'appellent Rose et Lila », dit-il en repartant.",
+    erreurs_frequentes: [
+      "Poser son sac sur la tête pour s'abriter du soleil.",
+      "Reprocher à un porteur de faire son travail."
+    ],
+    termes: [
+      { ar: "تِجَارَة", translit: "tijâra", def: "Commerce : acheter pour revendre avec un gain." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Qui peut porter une charge sur la tête, sans rien devoir ?", choix: ["Le commerçant qui transporte ses marchandises", "L'avare qui économise un porteur", "Celui qui veut de l'ombre", "Celui qui gagne ainsi sa vie"], bonne: 3, explication: "« أَوْ فَقْرٍ كَأَنْ يَحْمِلَ حُزْمَةَ حَطَبٍ يَتَعَيَّشُ بِثَمَنِهَا » (al-Dardīr)." },
+      { q: "Un homme riche porte sa malle sur la tête pour ne pas payer un porteur. Que doit-il ?", choix: ["Rien", "Une bête obligatoirement", "Une compensation", "Le prix du porteur"], bonne: 2, explication: "« وَأَمَّا إنْ حَمَلَ زَادَهُ، وَمَا يَحْتَاجُ إلَيْهِ بُخْلًا فَعَلَيْهِ الْفِدْيَةُ » (al-Ḥaṭṭāb, d'après Ibn Yoūnous)." },
+      { q: "Mise en situation : Edmond est seul, sans porteur, avec un sac trop lourd pour ses bras. Peut-il le mettre sur la tête ?", choix: ["Oui", "Non", "Oui, contre une compensation", "Seulement la nuit"], bonne: 0, explication: "« لِحَاجَةٍ… وَلَمْ يَجِدْ مَنْ يَحْمِلُ لَهُ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "145" },
+    alertes: [
+      "Mawāhib et al-Mawwāq écrivent « وَفَقْرٍ », « besoin et pauvreté » ; nous gardons « أَوْ فَقْرٍ », « ou pauvreté » : l'un des deux suffit (al-Kharashī) (n° 2453). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 57 (Shamela 21604, page 607) ; témoins : al-Kharashī et al-ʿAdawī (91/702) ; al-Mawwāq (21611/1245–1246) ; ʿUlaysh (21614/830) ; at-Tawḍīḥ (14442/1157–1158)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-20",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 20,
+    titre: "Changer de tissu, ou le vendre",
+    titre_ar: "وَإِبْدَالُ ثَوْبِهِ أَوْ بَيْعُهُ",
+    objectif: "Savoir si l'on peut changer de tissus pendant le pèlerinage.",
+    matn: "وَإِبْدَالُ ثَوْبِهِ أَوْ بَيْعُهُ",
+    regle_pratique: "Tu peux changer de tissus autant de fois que tu veux, et même vendre ceux avec lesquels tu as commencé. Rien ne t'oblige à garder les mêmes jusqu'à la fin.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien."
+    },
+    explication: "Beaucoup de pèlerins l'ignorent. Ils gardent leurs deux tissus comme une seconde peau, tachés de thé, raides de sueur, persuadés que les quitter une minute ferait tout tomber. Mais non ! Ce n'est pas le drap qui est en état de pèlerinage, c'est toi. Change-le. Et Mālik va plus loin, avec un sens du détail qui fait sourire. Et s'il y a des poux dans le vieux ? On n'a pas le droit de les tuer. Alors, est-ce qu'on les abandonne ? Il répond : celui qui déménage et laisse les punaises dans l'ancienne maison, on ne dit pas qu'il les a tuées. Prends donc ta serviette propre, et pars l'esprit tranquille.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Pas de mal à changer les vêtements avec lesquels il est entré en état de pèlerinage, ou à les vendre, à cause des poux qui le gênent ou pour une autre raison.", statut: "non_precise" },
+      { auteur: "Saḥnoūn (par ʿUlaysh)", avis: "Vendre le vêtement qui a des poux, c'est comme chasser un gibier.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Mais prendre les poux sur soi et les mettre dans le vêtement que l'on va jeter, c'est comme les jeter eux-mêmes.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis de changer de tissu, « وَلَوْ كَانَ بِالْأَوَّلِ قَمْلٌ », même si le premier a des poux, ou de le vendre (al-Dardīr) ; c'est l'avis le plus répandu (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La femme aussi change de vêtements comme elle veut : ses habits restent les mêmes qu'avant, sauf pour le visage et les mains (al-Dardīr)."
+    ],
+    divergences: [],
+    exemple: "« Ne me touche pas, je colle. » Gilbert a renversé tout un gobelet de soupe sur lui, il y a deux jours. Il y a des lentilles. Il s'en excuse auprès de chaque personne qui s'assoit à côté de lui, et de moins en moins de gens s'assoient. Fanny sort de son sac deux tissus pliés, blancs, qui sentent le placard. « Tiens. » Il recule. « Je ne peux pas ! J'ai commencé avec ceux-là ! » « Et alors ? C'est toi qui fais le pèlerinage, ou c'est ta serviette ? » Il reste bouche bée. Il disparaît derrière un rideau, il revient, tout neuf. Quelqu'un, aussitôt, s'assoit à côté de lui.",
+    erreurs_frequentes: [
+      "Garder des tissus sales jusqu'au bout en croyant que c'est obligatoire.",
+      "Se promener sans rien entre les deux : on se change à l'abri des regards."
+    ],
+    termes: [
+      { ar: "إِزَار", translit: "izâr", def: "Pagne : pièce d'étoffe qui couvre le corps de la taille vers le bas." },
+      { ar: "رِدَاء", translit: "ridâ'", def: "Manteau : pièce d'étoffe posée sur les épaules, par-dessus les autres vêtements." },
+      { ar: "قَمْلَة", translit: "qamla", def: "Pou." }
+    ],
+    quiz: [
+      { q: "Peut-on changer de tissus pendant le pèlerinage ?", choix: ["Non", "Oui", "Une seule fois", "Contre une compensation"], bonne: 1, explication: "« وَإِبْدَالُ ثَوْبِهِ أَوْ بَيْعُهُ » (Khalīl)." },
+      { q: "Le premier tissu a des poux. Peut-on quand même le quitter ?", choix: ["Non", "Oui, après les avoir tués", "Oui, contre une bête", "Oui"], bonne: 3, explication: "« وَلَوْ كَانَ بِالْأَوَّلِ قَمْلٌ » (al-Dardīr)." },
+      { q: "Mise en situation : Gilbert croit que changer de tissu annule son pèlerinage. Que lui dis-tu ?", choix: ["« C'est vrai »", "« Attends la fin »", "« Change-toi, il ne se passe rien »", "« Change seulement celui du haut »"], bonne: 2, explication: "« لَا بَأْسَ أَنْ يُبَدِّلَ ثِيَابَهُ الَّتِي أَحْرَمَ فِيهَا » (al-Moudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "145" },
+    alertes: [
+      "Mawāhib écrit « وَإِبْدَالُهُ ثَوْبَهُ ». Même sens (n° 2454).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 57 (Shamela 21604, page 607) ; témoins : al-Kharashī et al-ʿAdawī (91/702) ; al-Mawwāq (21611/1246) ; ʿUlaysh (21614/830–831)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-21",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 21,
+    titre: "Laver son tissu : seulement s'il est impur, et à l'eau seule",
+    titre_ar: "بِخِلَافِ غَسْلِهِ إلَّا لِنَجَسٍ فَبِالْمَاءِ فَقَطْ",
+    objectif: "Savoir quand et comment laver ses tissus.",
+    matn: "بِخِلَافِ غَسْلِهِ إلَّا لِنَجَسٍ فَبِالْمَاءِ فَقَطْ",
+    regle_pratique: "Tu es sûr que ton tissu n'a pas de poux ? Lave-le comme tu veux, même au savon. Il en a, ou tu en doutes ? Ne le lave que s'il a touché une impureté, et à l'eau seule. Dans tous les cas, tu peux simplement en changer.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Laver un tissu qui a, ou peut avoir, des poux, sans impureté : si l'on en tue, une poignée de nourriture, ou une compensation s'il y en a beaucoup."
+    },
+    explication: "Au fond, on ne parle pas de lessive. On parle de petites vies. En état de pèlerinage, tu ne tues pas, même le pou qui te rend fou. Et la lessive, à l'époque, c'était frotter, tordre, battre : une hécatombe. Voilà toute la raison. Sanad le dit très clairement : ce n'est pas la propreté que l'on interdit. Enlève les poux de l'histoire, et la règle s'en va avec eux. Aujourd'hui, la plupart d'entre nous n'en ont jamais vu un seul. Alors lave ton drap, il en a sûrement besoin. Mais garde au coin de la tête cette drôle d'idée : pendant quelques jours, même une bête que personne n'aime est à l'abri de ta main.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Il n'aime pas qu'il lave son vêtement ou celui d'un autre, de peur de tuer des bêtes, sauf s'il a touché une impureté : alors, à l'eau seule.", statut: "non_precise" },
+      { auteur: "al-Mawwāziyya (par al-Ḥaṭṭāb)", avis: "De même, mais on peut aussi laver la saleté, à l'eau seule.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Laver n'est pas interdit parce que l'on nettoie, mais parce que l'on tue des bêtes.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « أَيْ يَحْرُمُ عَلَى الْمُعْتَمَدِ », c'est interdit, si l'on doute ou si l'on est sûr qu'il y a des poux ; sauf pour une impureté, à l'eau seule ; sûr qu'il n'y en a pas, « جَازَ مُطْلَقًا وَلَوْ بِصَابُونٍ », c'est permis en tout cas, même au savon (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb résume de même les deux cas sûrs : pas de poux, on lave avec ce que l'on veut ; sinon, l'impureté seule, à l'eau. Pour la saleté, il laisse les deux avis.",
+    tanbihat: [
+      "Lavé à l'eau pour une impureté, s'il découvre qu'il a tué un pou, il ne doit rien (al-Dardīr)."
+    ],
+    divergences: [
+      "Laver par simple goût du propre : interdit (Sanad, al-Dardīr), ou déconseillé (Khalīl dans at-Tawḍīḥ, Ibn ʿAbd as-Salām)."
+    ],
+    exemple: "Katia frotte une tache de café dans le lavabo de la chambre, avec un petit savon d'hôtel en forme de coquillage. Vincent arrive en courant. « Arrête ! On n'a pas le droit de laver ! » Elle garde les mains dans la mousse. « À cause de quoi ? » « À cause… des poux. » Un silence. Ils se penchent tous les deux sur le tissu. Vincent met même ses lunettes. Il est blanc, il est neuf, il sort de son plastique depuis hier. « Tu en vois ? » demande-t-elle gravement. « Non. » « Moi non plus. » Il reste encore un peu, par acquit de conscience. Puis il prend un bout du drap et l'aide à le tordre.",
+    erreurs_frequentes: [
+      "Interdire toute lessive, sans savoir que la raison est de ne pas tuer de bêtes.",
+      "Prendre une lessive très parfumée : le parfum est une autre question (partie 16)."
+    ],
+    termes: [
+      { ar: "قَمْلَة", translit: "qamla", def: "Pou." },
+      { ar: "النَّجَس", translit: "an-najas", def: "Avec fatḥa : la substance impure elle-même (urine, sang répandu…), par opposition à la chose souillée (النَّجِس, مُتَنَجِّس)." },
+      { ar: "صَابُون", translit: "sâboûn", def: "Savon." }
+    ],
+    quiz: [
+      { q: "Ton tissu est neuf, sûrement sans poux. Peux-tu le laver au savon ?", choix: ["Oui", "Non", "À l'eau seulement", "Contre une compensation"], bonne: 0, explication: "« فَإِنْ تَحَقَّقَ نَفْيَ الدَّوَابِّ جَازَ مُطْلَقًا وَلَوْ بِصَابُونٍ » (al-Dardīr)." },
+      { q: "Pourquoi les savants limitaient-ils la lessive ?", choix: ["Pour économiser l'eau", "Pour ne pas tuer de petites bêtes", "Parce que le blanc s'abîme", "Parce qu'il faut rester sale"], bonne: 1, explication: "« وَإِنَّمَا يُمْنَعُ لِأَجْلِ قَتْلِ الْهَوَامِّ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : un tissu où l'on a vu des poux est taché d'urine. Comment le laver ?", choix: ["Au savon", "Il ne faut pas le laver", "À l'eau bouillante", "À l'eau seule"], bonne: 3, explication: "« إلَّا لِنَجَسٍ فَبِالْمَاءِ فَقَطْ » (Khalīl)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "145–146" },
+    alertes: [
+      "Mawāhib et al-Mawwāq écrivent « إلَّا النَّجِسَ ». Même sens (n° 2455).",
+      "Texte de ʿUlaysh (21614/831) : « قَالَ قَتَلَ شَيْئًا » (« il dit : il a tué ») ; lire « فَإِنْ قَتَلَ », « s'il a tué » (al-Dardīr, 21604/607) (n° 2498). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 57–58 (Shamela 21604, pages 607–608) ; témoins : al-Kharashī et al-ʿAdawī (91/702) ; al-Mawwāq (21611/1246–1247) ; ʿUlaysh (21614/831)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-22",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 22,
+    titre: "Percer une plaie",
+    titre_ar: "وَبَطُّ جُرْحِهِ",
+    objectif: "Savoir si l'on peut soigner une plaie pendant le pèlerinage.",
+    matn: "وَبَطُّ جُرْحِهِ",
+    regle_pratique: "Une plaie ou un bouton s'est infecté ? Tu peux le percer, le vider, y poser un remède : c'est permis si tu en as besoin, et tu ne dois rien. Attention seulement au bandage, qui a sa propre règle : fiches 27 et 28.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien. Sans besoin, c'est déconseillé."
+    },
+    explication: "On n'a pas le droit de se couper un ongle, et l'on pourrait s'ouvrir la peau ? Oui. Parce que rien, dans l'état de pèlerinage, ne te demande de souffrir ou de laisser une infection monter. Se soigner n'est ni du confort, ni de la coquetterie. Presse, nettoie, mets ce qu'il faut. Le corps que tu amènes devant la Kaʿba, on te l'a confié, prends-en soin. Au passage, al-Ḥaṭṭāb glisse ici une petite note pratique, sans rapport ou presque : tu peux te brosser les dents avec un bâtonnet, dit-il, même si ta gencive saigne. Tout le monde est d'accord. On l'imagine levant les yeux de son livre, se souvenant d'une question qu'on lui avait posée le matin même.",
+    aqwal: [
+      { auteur: "al-Kharashī", avis: "Il perce sa plaie s'il en a besoin, la presse pour la vider, ou y pose un emplâtre ; de même un furoncle.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājj (par al-Ḥaṭṭāb)", avis: "Tous sont d'accord : le pèlerin peut se frotter les dents, même si sa bouche saigne.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis, « بَطُّ أَيْ شَقُّ جُرْحِهِ وَدُمَّلِهِ لِإِخْرَاجِ مَا فِيهِ », de percer sa plaie ou son furoncle pour le vider (al-Dardīr), s'il en a besoin ; sans besoin, c'est déconseillé (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un remède parfumé pose une autre question : voir la partie 16."
+    ],
+    divergences: [],
+    exemple: "L'ampoule fait la taille d'une pièce de deux euros. Simon la contemple avec un mélange d'horreur et de fierté. « Quarante mille pas », annonce-t-il. L'infirmière du campement, une petite dame aux lunettes rouges, enfile ses gants. « On perce. » « On peut ? Je suis en état de pèlerinage. » « Et moi, je suis en état de vous soigner. Oui, on peut. » Elle travaille vite, elle presse, elle nettoie. Simon regarde fixement le plafond de la tente. Rébecca lui tient la main, puis se rend compte que c'est lui qui tremble. « C'est fini », dit la dame. Il baisse les yeux. Il ne reste presque rien. Il en est un peu déçu.",
+    erreurs_frequentes: [
+      "Laisser une plaie s'infecter par peur de mal faire.",
+      "Se bander largement ensuite sans savoir qu'une compensation est due."
+    ],
+    termes: [
+      { ar: "جُرْح", translit: "jourh", def: "Blessure, plaie ; avec ḍamma, l'endroit blessé (c'est lui qu'on essuie)." },
+      { ar: "دُمَّل", translit: "doummal", def: "Furoncle." }
+    ],
+    quiz: [
+      { q: "Percer un furoncle qui fait mal, en état de pèlerinage :", choix: ["Est interdit", "Demande une bête", "Est permis, sans rien devoir", "Annule le pèlerinage"], bonne: 2, explication: "« وَجَازَ بَطُّ أَيْ شَقُّ جُرْحِهِ وَدُمَّلِهِ » (al-Dardīr)." },
+      { q: "Peut-on se brosser les dents avec un bâtonnet, si la gencive saigne ?", choix: ["Oui", "Non", "Une fois par jour", "Oui, contre une compensation"], bonne: 0, explication: "« أَنَّ لِلْمُحْرِمِ أَنْ يَتَسَوَّكَ وَإِنْ دَمِيَ فَمُهُ » (Ibn al-Ḥājj, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le pied de Simon s'infecte, et il veut attendre la fin du pèlerinage. Que lui dis-tu ?", choix: ["« Tu as raison »", "« Fais-toi soigner maintenant, c'est permis »", "« Paie d'abord »", "« Rentre chez toi »"], bonne: 1, explication: "« إنْ احْتَاجَ لِذَلِكَ لِأَجْلِ إخْرَاجِ مَا فِيهِ » (al-Dasūqī) : avec un besoin, c'est permis." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "146" },
+    alertes: [
+      "Mawāhib et al-Mawwāq écrivent « وَرَبْطُ جُرْحِهِ » (« bander sa plaie »), et al-Mawwāq cite al-Jallāb dans ce sens ; nous gardons « وَبَطُّ », « percer », avec les quatre autres textes : bander demande une compensation (fiche 27) (n° 2456). Le sens s'inverse.",
+      "Texte d'al-Dasūqī (21604/608) : « فِي قَوْلِهِ وَقَصْدٌ » (« et une intention ») ; lire « وَفَصْدٌ », « et une saignée » (fiche 24) (n° 2499). Le sens change.",
+      "Ces textes parlent des soins de leur temps. Pour une opération ou un traitement, suis ton médecin, et demande à un savant ce que tu dois ensuite.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 58 (Shamela 21604, page 608) ; témoins : al-Kharashī (91/702–703) ; al-Mawwāq (21611/1247) ; ʿUlaysh (21614/831)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-23",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 23,
+    titre: "Se gratter doucement là où l'on ne voit pas",
+    titre_ar: "وَحَكُّ مَا خَفِيَ بِرِفْقٍ",
+    objectif: "Savoir comment se gratter en état de pèlerinage.",
+    matn: "وَحَكُّ مَا خَفِيَ بِرِفْقٍ",
+    regle_pratique: "Ça te démange ? Gratte-toi. Doucement, là où tu ne vois pas ce que tu fais, comme la tête ou le dos ; autant que tu veux, là où tu le vois. Tu ne dois rien.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien. Gratter fort un endroit que l'on ne voit pas est déconseillé."
+    },
+    explication: "Fais l'expérience : dis à quelqu'un qu'il ne doit surtout pas se gratter. En dix secondes, tout son corps le démange. Des pèlerins vivent ainsi pendant une semaine, les mains croisées dans le dos, au supplice. Laisse-les donc faire, disent les savants ! La seule réserve est pour la tête et le dos : il pourrait s'y cacher une petite bête, et l'on ne voudrait pas l'écraser sans la voir. Alors, là, vas-y avec la pulpe des doigts. Sur ton bras, sur ta jambe, tu vois bien qu'il n'y a personne : gratte jusqu'au sang si cela te chante, écrivent-ils mot pour mot. Quel soulagement, rien qu'à le lire.",
+    aqwal: [
+      { auteur: "al-Jallāb (par al-Mawwāq)", avis: "Qu'il n'appuie pas trop en grattant ce qu'il ne voit pas de son corps ; pour ce qu'il voit, pas de mal.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis, « بِرِفْقٍ خِيفَةَ قَتْلِ شَيْءٍ », doucement, de peur de tuer quelque chose, là où l'on ne voit pas ; « وَأَمَّا مَا يَرَاهُ فَلَا حَرَجَ فِي حَكِّهِ مُطْلَقًا », là où l'on voit, aucune gêne (al-Dardīr), même jusqu'au sang (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un cheveu tombe quand tu te grattes doucement ? Voir la partie 17 pour ce que coûtent quelques cheveux arrachés."
+    ],
+    divergences: [],
+    exemple: "Ça a commencé derrière l'oreille. Jérémy l'a ignoré, noblement. Puis le coude. Puis le milieu du dos, là où aucune main humaine n'arrive. Maintenant, il se tortille contre un poteau comme un ours. Irène l'observe depuis cinq minutes. « Tu as un problème ? » « Je ne me gratte pas. » « Je vois. » « On n'a pas le droit. » « Qui t'a dit ça ? » Il réfléchit. Personne. Il l'avait lu quelque part, ou rêvé. Elle lui fait signe de se tourner, et du bout des doigts, à travers le tissu, elle gratte. « Plus haut. À gauche. Oui. Oh, oui. » Il a les larmes aux yeux. « Trois jours », dit-il. « Trois jours. »",
+    erreurs_frequentes: [
+      "S'interdire de se gratter, par peur de perdre un cheveu.",
+      "Se frotter la tête brutalement."
+    ],
+    termes: [
+      { ar: "قَمْلَة", translit: "qamla", def: "Pou." }
+    ],
+    quiz: [
+      { q: "Comment se gratte-t-on la tête, en état de pèlerinage ?", choix: ["On ne se gratte pas", "Très fort", "Avec un peigne", "Doucement"], bonne: 3, explication: "« وَحَكُّ مَا خَفِيَ بِرِفْقٍ » (Khalīl)." },
+      { q: "Et le bras, que l'on voit bien ?", choix: ["Jamais", "Une fois par jour", "Comme on veut", "Avec un tissu"], bonne: 2, explication: "« وَأَمَّا مَا يَرَاهُ فَلَا حَرَجَ فِي حَكِّهِ مُطْلَقًا » (al-Dardīr)." },
+      { q: "Mise en situation : Jérémy s'est gratté la jambe jusqu'au sang. Que doit-il ?", choix: ["Une compensation", "Rien", "Une poignée de nourriture", "Une bête"], bonne: 1, explication: "« وَلَوْ أَدْمَاهُ » (al-Dasūqī) : même s'il saigne." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "146" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Dasūqī. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 58 (Shamela 21604, page 608) ; témoins : al-Kharashī (91/703) ; al-Mawwāq (21611/1247) ; ʿUlaysh (21614/831–832)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-15-24",
+    kitab: "haj", bab: "01", fasl: "15", ordre: 24,
+    titre: "Une saignée, sans bandage",
+    titre_ar: "وَفَصْدٌ إنْ لَمْ يَعْصِبْهُ",
+    objectif: "Savoir si l'on peut se faire tirer du sang.",
+    matn: "وَفَصْدٌ إنْ لَمْ يَعْصِبْهُ",
+    regle_pratique: "Autrefois, on soignait en ouvrant une veine. Si tu as besoin de te faire tirer du sang, c'est permis, et tu ne dois rien, tant que l'on ne te met pas de bandage autour. Si l'on en met un, même par nécessité, tu donnes une compensation.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si l'on bande le bras. Sans besoin, la saignée est déconseillée."
+    },
+    explication: "Voici un joli cas où l'interdit se cache à côté de ce que l'on croit. Le sang ? Aucun problème. La lame, la veine ouverte ? Aucun problème. Ce qui coûte, c'est la petite bande de tissu qu'on enroule après, bien serrée. Pourquoi ? Parce qu'elle entoure. Encore cette idée, qui revient depuis la première fiche, comme un refrain ! La nécessité te donne le droit de la mettre, et personne ne t'en fera reproche. Mais elle ne t'enlève pas la compensation. Retiens cette différence, elle te servira souvent : « j'avais le droit » répond à une question, « je ne dois rien » répond à une autre.",
+    aqwal: [
+      { auteur: "Ibn Ḥabīb (par al-Mawwāq)", avis: "Il n'aime pas les ventouses pour le pèlerin, sauf nécessité ; elles n'obligent à aucune compensation.", statut: "non_precise" },
+      { auteur: "Mālik (al-Moudawwana, par al-Mawwāq)", avis: "Il ne voit pas de mal à ce qu'il bande ses plaies ; mais s'il le fait, il donne une compensation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : permis en cas de besoin, « إنْ لَمْ يَعْصِبْهُ فَإِنْ عَصَبَهُ وَلَوْ لِضَرُورَةٍ افْتَدَى », s'il ne le bande pas ; s'il le bande, même par nécessité, il donne une compensation ; sans besoin, c'est déconseillé (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Les ventouses ont leur propre règle : haj-01-16-06."
+    ],
+    divergences: [],
+    exemple: "« Serrez le poing. » Achour serre, et détourne la tête. Il a peur des aiguilles depuis toujours ; à soixante ans, il a renoncé à le cacher. Margot lui raconte la météo. Le petit tube se remplit. « Voilà, monsieur. » L'infirmier cherche déjà une bande. « Attendez, dit Margot. Est-ce qu'on peut juste appuyer ? » L'infirmier hausse les épaules, il lui tend un coton. Achour appuie, de toutes ses forces, le bras plié, comme s'il retenait un oiseau. Une minute. Deux. Il soulève un coin. Plus rien. « C'est tout ? » dit-il. Il regarde le petit point rouge, presque attendri. « C'est ça qui me fait peur depuis cinquante-cinq ans ? »",
+    erreurs_frequentes: [
+      "Refuser une prise de sang nécessaire en croyant qu'elle est interdite.",
+      "Croire que la nécessité dispense de la compensation pour un bandage."
+    ],
+    termes: [
+      { ar: "فَصْد", translit: "fasd", def: "Saignée : incision d'une veine pour en faire couler le sang." },
+      { ar: "عِصَابَة", translit: "ʿisâba", def: "Bande, bandage noué par-dessus l'attelle pour la tenir (pluriel : عَصَائِب)." },
+      { ar: "فِدْيَةُ الْأَذَى", translit: "fidyatou l-adhâ", def: "Compensation due par le pèlerin qui a fait un geste interdit, par exemple se raser à cause d'une gêne." }
+    ],
+    quiz: [
+      { q: "Qu'est-ce qui demande une compensation, dans une saignée ?", choix: ["Le bandage", "Le sang", "La lame", "La douleur"], bonne: 0, explication: "« إنْ لَمْ يَعْصِبْهُ » (Khalīl)." },
+      { q: "Le bandage était nécessaire. Que doit-on ?", choix: ["Rien", "Une bête obligatoirement", "Une poignée de nourriture", "Une compensation"], bonne: 3, explication: "« فَإِنْ عَصَبَهُ وَلَوْ لِضَرُورَةٍ افْتَدَى » (al-Dardīr)." },
+      { q: "Mise en situation : le médecin demande une prise de sang à Achour, et l'on arrête le sang en appuyant avec un coton. Que doit-il ?", choix: ["Une compensation", "Refuser", "Rien", "Recommencer ses ablutions seulement"], bonne: 2, explication: "Une saignée utile est permise ; seul le bandage enroulé coûte : « وَفَصْدٌ لِحَاجَةٍ… إنْ لَمْ يَعْصِبْهُ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "146" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Al-Dardīr imprime « وَافْتَدَى », avec un « et » de trop ; ʿUlaysh (21614/832) écrit « افْتَدَى ». Même sens (n° 2500).",
+      "Ces textes parlent de la saignée, un soin d'autrefois. Ils ne parlent ni de la prise de sang, ni de la perfusion : la fiche les en rapproche, demande confirmation à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 58 (Shamela 21604, page 608) ; témoins : al-Kharashī (91/703) ; al-Mawwāq (21611/1247) ; ʿUlaysh (21614/832)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-403 */
+  /* FIN-UNITE-404 */
 ]);
