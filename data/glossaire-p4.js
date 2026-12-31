@@ -1,4 +1,4 @@
-/* Données — Glossaire global, partie 4 — v1.18 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.19 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
@@ -18,7 +18,8 @@
    v1.15 : 3 termes de l'unité 369 (haj-01-05-05, -06, -07) ; les termes déjà définis restent dans les fiches seulement.
    v1.16 : 1 terme de l'unité 370 (haj-01-05-14) ; les termes déjà définis restent dans les fiches seulement.
    v1.17 : 3 termes de l'unité 371 (haj-01-05-16, -21b) ; les termes déjà définis restent dans les fiches seulement.
-   v1.18 : 2 termes de l'unité 373 (haj-01-05-32) ; les termes déjà définis restent dans les fiches seulement. */
+   v1.18 : 2 termes de l'unité 373 (haj-01-05-32) ; les termes déjà définis restent dans les fiches seulement.
+   v1.19 : 4 termes de l'unité 374 (haj-01-06-01, -05, -06) ; les termes déjà définis restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -84,6 +85,11 @@ App.data.ajouterTermes([
   { ar: "ذُو طُوًى", translit: "dhoû touwâ", def: "Lieu à l'entrée de La Mecque, compté comme La Mecque elle-même." },
   /* Unité 373 */
   { ar: "تَقْلِيدُ الْهَدْيِ", translit: "taqlîdou l-hady", def: "Mettre un collier à la bête que l'on offrira, pour montrer qu'elle est réservée au sacrifice." },
-  { ar: "جَمْرَةُ الْعَقَبَةِ", translit: "jamratou l-ʿaqaba", def: "La grande stèle de Minā, sur laquelle on jette sept cailloux le matin de la fête." }
+  { ar: "جَمْرَةُ الْعَقَبَةِ", translit: "jamratou l-ʿaqaba", def: "La grande stèle de Minā, sur laquelle on jette sept cailloux le matin de la fête." },
+  /* Unité 374 */
+  { ar: "الْحَجَرُ الْأَسْوَدُ", translit: "al-hajarou l-aswad", def: "La Pierre noire, placée dans un angle de la Kaʿba : chaque tour part d'elle et se termine à elle." },
+  { ar: "شَوْط", translit: "chawt", def: "Un tour complet de la Kaʿba, ou un trajet entre Ṣafā et Marwa." },
+  { ar: "الشَّاذَرْوَانُ", translit: "ach-châdharwân", def: "Petit rebord bâti au pied du mur de la Kaʿba." },
+  { ar: "الْحِجْرُ", translit: "al-hijr", def: "L'espace en demi-cercle, entouré d'un muret, à côté de la Kaʿba ; une partie appartenait à la Kaʿba." }
 /* FIN-GLOSSAIRE */
 ]);

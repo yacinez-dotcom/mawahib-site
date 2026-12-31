@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 6 — v1.1
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 6 — v1.2
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p5.js — haj-01-05 (l'intention, et les trois façons de faire le pèlerinage), à partir de la fiche 22.
@@ -7,7 +7,10 @@
           ʿUlaysh (21614/761–763), at-Tawḍīḥ (14442/1038, 1041–1044).
    v1.1 : unité 373 — haj-01-05-30 à -32, et la synthèse haj-01-05-syn (Mawāhib, t. 3, p. 59–64 ; al-Dardīr / al-Dasūqī,
           t. 2, p. 30) (2026-12-31) ; n° 2245 à 2253 ; témoins : al-Kharashī et al-ʿAdawī (91/666–667), al-Mawwāq
-          (21611/1158–1160), ʿUlaysh (21614/763–764), at-Tawḍīḥ (14442/1043, 1045–1047). Fin de la partie haj-01-05. */
+          (21611/1158–1160), ʿUlaysh (21614/763–764), at-Tawḍīḥ (14442/1043, 1045–1047). Fin de la partie haj-01-05.
+   v1.2 : unité 374 — haj-01-06-01 à -07 (Mawāhib, t. 3, p. 64–75 ; al-Dardīr / al-Dasūqī, t. 2, p. 30–32)
+          (2026-12-31) ; n° 2254 à 2265 ; témoins : al-Kharashī et al-ʿAdawī (91/667–669), al-Mawwāq (21611/1160–1166),
+          ʿUlaysh (21614/764–767), at-Tawḍīḥ (14442/1060–1061, 1067–1068). */
 App.data.ajouterFiches([
   /* Unité 372 — haj-01-05-22 à -29 : qui est compté comme habitant de La Mecque, les autres conditions de la bête */
   {
@@ -571,6 +574,355 @@ App.data.ajouterFiches([
       { q: "Mise en situation : Lazare finit sa ʿoumra en chawwâl et veut sacrifier sa bête tout de suite, avant le pèlerinage. Que lui dit-on ?", choix: ["« Vas-y, c'est fait »", "« Réserve-la, mais attends le jour de la fête »", "« Tu n'en dois pas »", "« Il en faut deux »"], bonne: 1, explication: "« وَدَمُ التَّمَتُّعِ يَجِبُ بِإِحْرَامِ الْحَجِّ وَأَجْزَأَ قَبْلَهُ » (Khalīl) : ce qui suffit avant, c'est de la marquer. Fiche 32." }
     ],
     verification: "verifie"
+  },
+  /* Unité 374 — haj-01-06-01 à -07 : les sept tours de la Kaʿba, et leurs premières conditions */
+  {
+    id: "haj-01-06-01",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 1,
+    titre: "Deuxième pilier : sept tours autour de la Kaʿba",
+    titre_ar: "ثُمَّ الطَّوَافُ لَهُمَا سَبْعًا",
+    objectif: "Savoir combien de tours faire autour de la Kaʿba, et d'où partir.",
+    matn: "ثُمَّ الطَّوَافُ لَهُمَا سَبْعًا",
+    regle_pratique: "Fais sept tours complets de la Kaʿba, ni plus ni moins, en partant de la Pierre noire et en revenant à elle. C'est un pilier du pèlerinage comme de la ʿoumra : s'il manque même un morceau de tour, aucune bête ne le remplace.",
+    qualification: {
+      hukm: "fard",
+      nature: "rukn",
+      effet_si_omis: "S'il manque un tour, ou une partie, on revient le faire, même de son pays. Si l'on n'est pas parti de la Pierre noire, on complète jusqu'à elle ; rentré chez soi, on doit une bête pour cela."
+    },
+    explication: "Voilà le cœur de tout. On a parlé d'intentions, de lieux, de conditions ; maintenant, on marche. Sept fois. Pourquoi être si strict sur le nombre ? Ibn al-Qāsim avait d'abord été plus doux : un tour ou deux oubliés, une fois rentré au pays, on laissait passer. Puis il a changé d'avis et suivi Mālik : on revient. Mais ne tombe pas dans l'autre excès. Certains livres conseillent de reculer de trois pas, de se placer au millimètre devant la Pierre. Ibn Farḥoūn appelle cela une gêne que personne ne t'impose. Pars de la Pierre, reviens à la Pierre, compte jusqu'à sept. C'est tout.",
+    aqwal: [
+      { auteur: "Mālik (par Ibn al-Mawwāz, cité par al-Ḥaṭṭāb)", avis: "Celui qui se souvient d'un tour manquant revient le faire, même de son pays ; de même s'il a un doute.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (premier avis, par al-Ḥaṭṭāb)", avis: "Il passait sur un tour ou deux pour celui qui était rentré chez lui ; il a ensuite suivi Mālik.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Partir de la Pierre noire est une sunna ; si l'on y manque, une bête répare.", statut: "non_precise" },
+      { auteur: "Ibn Farḥoūn (par al-Ḥaṭṭāb)", avis: "L'école n'impose pas de position précise devant la Pierre : on veille seulement à partir d'elle.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : sept tours sont une condition, et « وَابْتِدَاؤُهُ مِنْ الْحَجَرِ الْأَسْوَدِ وَاجِبٌ », partir de la Pierre noire est obligatoire (al-Dardīr).",
+    tarjih_hattab: "Pour al-Ḥaṭṭāb, partir de la Pierre noire est obligatoire, même si des auteurs disent « sunna » : la définition de l'obligatoire s'y applique. Il refuse aussi l'idée qu'un petit morceau de tour manquant soit sans importance.",
+    tanbihat: [
+      "Celui qui est parti d'un peu plus loin que la Pierre, avant la porte, et a terminé ses sept tours au même endroit, a bien fait (al-Ḥaṭṭāb).",
+      "Celui qui en a fait huit par distraction s'arrête et prie ses deux rakʿas : le tour en trop ne compte pas (al-Bājī, par al-Dasūqī)."
+    ],
+    divergences: [
+      "Partir de la Pierre noire : Khalīl, dans ses Manāsik, et Sanad disent « sunna ». Al-Ḥaṭṭāb et al-Dardīr disent « obligatoire ». Le résultat est le même : une bête pour celui qui est rentré sans l'avoir fait."
+    ],
+    exemple: "Hélène a noué sept fils de laine à son poignet. À chaque passage devant la Pierre noire, elle en rabat un. Rouge. Jaune. Vert. Au cinquième, la foule l'emporte, elle perd sa sœur, la retrouve, rit, pleure un peu. « On en est à combien ? » crie sa sœur. Hélène lève le bras. Deux fils pendent encore. « Deux ! » « Tu es sûre ? » « La laine est sûre. » Et elles repartent, serrées l'une contre l'autre, dans le grand cercle qui tourne.",
+    erreurs_frequentes: [
+      "S'arrêter avant d'être revenu à la hauteur de la Pierre noire, au septième tour.",
+      "Bloquer la foule pour se placer exactement devant la Pierre."
+    ],
+    termes: [
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." },
+      { ar: "شَوْط", translit: "chawt", def: "Un tour complet de la Kaʿba, ou un trajet entre Ṣafā et Marwa." },
+      { ar: "الْحَجَرُ الْأَسْوَدُ", translit: "al-hajarou l-aswad", def: "La Pierre noire, placée dans un angle de la Kaʿba : chaque tour part d'elle et se termine à elle." },
+      { ar: "رُكْن", translit: "roukn", def: "Pilier : partie constitutive d'un acte, à l'intérieur de celui-ci, au contraire de la condition." }
+    ],
+    quiz: [
+      { q: "Combien de tours, et à partir d'où ?", choix: ["Sept, en partant de la Pierre noire", "Sept, en partant de la porte", "Trois, en partant de la Pierre noire", "Autant que l'on veut"], bonne: 0, explication: "« وَابْتِدَاؤُهُ مِنْ الْحَجَرِ الْأَسْوَدِ وَاجِبٌ » (al-Dardīr)." },
+      { q: "Il manque un tour au grand tour obligatoire. Une bête peut-elle le remplacer ?", choix: ["Oui", "Oui, si l'on est loin", "Oui, avec un jeûne", "Non, on revient le faire"], bonne: 3, explication: "« وَلَمْ يَنُبْ عَنْهُ الدَّمُ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Hélène est partie d'un autre angle de la Kaʿba, sans le savoir, et s'est arrêtée à ce même angle au septième tour. Elle s'en aperçoit aussitôt. Que fait-elle ?", choix: ["Elle refait sept tours", "Rien", "Elle continue jusqu'à la Pierre noire", "Elle sacrifie une bête"], bonne: 2, explication: "« لَغَا مَا قَبْلَ الْحَجَرِ وَأَتَمَّ إلَيْهِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "64–67" },
+    alertes: [
+      "Texte de Mawāhib (569/1173) : « وَلَا يُجْزِي لِاسْتِيفَاءِ أَشْوَاطِهِ » (« il ne suffit pas, parce que l'on complète ses tours ») ; lire « إلَّا بِاسْتِيفَاءِ », « il ne suffit que si l'on complète ses tours », d'après la suite (n° 2254). Le sens s'inverse.",
+      "Texte de Mawāhib (569/1173) : « فَإِذَا فَرَغَ مِنْ سَعْيِهِ » (« quand il a fini ses trajets ») ; lire « سُبْعِهِ », « ses sept tours » : al-Ḥaṭṭāb explique lui-même ce mot à la page suivante (n° 2255). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 30–31 (Shamela 21604, pages 580–581) ; témoins : al-Kharashī (91/667) ; al-Mawwāq (21611/1160–1161) ; ʿUlaysh (21614/764–765) ; at-Tawḍīḥ (14442/1067–1068)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-02",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 2,
+    titre: "Il faut être pur, et être couvert",
+    titre_ar: "بِالطُّهْرَيْنِ وَالسَّتْرِ",
+    objectif: "Savoir dans quel état on doit être pour faire les tours.",
+    matn: "بِالطُّهْرَيْنِ وَالسَّتْرِ",
+    regle_pratique: "Pour tourner autour de la Kaʿba, prépare-toi comme pour la prière : fais tes ablutions, porte des vêtements propres de toute impureté, et couvre ton corps. Une différence avec la prière : tu as le droit de parler.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Sans ablutions, les tours ne comptent pas, même par oubli : on revient les faire. Une impureté sur soi, que l'on n'a remarquée qu'après, n'oblige pas à les refaire."
+    },
+    explication: "Le Prophète a comparé ces tours à une prière. C'est une prière qui marche. Alors on y entre comme dans une prière : lavé, propre, couvert. Si tu découvres, une fois rentré, que tu n'avais pas tes ablutions, il faut revenir : ce n'est pas une punition, c'est que la porte n'avait jamais été ouverte. Pour une tache d'impureté que tu ignorais, l'école est plus douce, comme pour la prière. Et la parole ? Permise. On peut dire « attends-moi », « donne-moi la main ». Mālik aimait pourtant que l'on parle peu. On ne bavarde pas, quand on tourne autour de la maison de Dieu.",
+    aqwal: [
+      { auteur: "L'école (par al-Ḥaṭṭāb)", avis: "Celui qui a tourné sans ablutions, exprès, par ignorance ou par oubli, n'a pas fait ses tours ; il revient, même de son pays.", statut: "non_precise" },
+      { auteur: "al-Moughīra (par at-Tawḍīḥ)", avis: "Il les refait tant qu'il est à La Mecque ; rentré chez lui, c'est valable.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "Celui qui remarque une impureté après ses tours ne les refait pas ; il change de vêtement et prie ses deux rakʿas.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Deux avis sur celui qui a tourné en sachant qu'il portait une impureté. Al-Ḥaṭṭāb : le plus juste est qu'il refait ses tours.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « طَهَارَةِ الْحَدَثِ وَالْخَبَثِ », être en état d'ablutions et sans impureté, et couvrir son corps, sont des conditions des tours (al-Dardīr).",
+    tarjih_hattab: "Une femme a tourné avec les cheveux ou les pieds découverts : pour l'école, ses tours sont valables, contrairement à ce que dit an-Nawawī. Ibn Mouʿallā lui conseille de les refaire si elle peut ; al-Ḥaṭṭāb pense que ce n'est même pas recommandé.",
+    tanbihat: [
+      "Manger et boire pendant les tours est déconseillé, sauf si l'on a vraiment soif (al-Ḥaṭṭāb).",
+      "Celui qui doute de ses ablutions pendant ses tours, puis se rend compte qu'il les avait, ne refait rien (al-Dardīr)."
+    ],
+    divergences: [],
+    exemple: "Devant le robinet, Maurice compte ses doigts mouillés. « Encore ? dit son neveu. Tu les as faites à l'hôtel ! » « J'ai un doute. » « Tu as toujours un doute. » « Oui, dit Maurice, et l'eau est gratuite. » Il se sèche, vérifie son épaule, secoue le tissu blanc comme une nappe. Le neveu soupire, puis remonte sa propre manche, l'air de rien, et tourne le robinet. Ils entrent ensemble. « Et on a le droit de parler ? » « On a le droit », dit Maurice. Et ni l'un ni l'autre ne dit plus un mot.",
+    erreurs_frequentes: [
+      "Croire que, puisqu'on a le droit de parler, on n'a pas besoin d'ablutions.",
+      "Refaire tous ses tours pour une petite tache découverte après."
+    ],
+    termes: [
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." },
+      { ar: "حَدَث", translit: "hadath", def: "Ce qui annule les ablutions (vent, urine…) ; ici, tout annulatif des ablutions." },
+      { ar: "عَوْرَة", translit: "ʿawra", def: "Parties du corps qu'on doit couvrir ; les découvrir devant autrui est interdit." }
+    ],
+    quiz: [
+      { q: "Quelle est la différence entre ces tours et la prière ?", choix: ["On peut les faire sans ablutions", "On peut y parler", "On peut les faire découvert", "On peut les faire en dormant"], bonne: 1, explication: "« إلَّا أَنَّهُ يُبَاحُ فِيهِ الْكَلَامُ » (al-Kharashī)." },
+      { q: "Quelqu'un a fait le grand tour sans ablutions, par oubli. Rentré chez lui, il s'en souvient. Que dit l'école ?", choix: ["Il revient le faire", "C'est pardonné", "Il offre une bête et c'est tout", "Il jeûne"], bonne: 0, explication: "« لَمْ يَصِحَّ طَوَافُهُ وَرَجَعَ إلَى ذَلِكَ مِنْ بَلَدِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : après ses sept tours, avant de prier, Maurice voit une tache d'impureté sur son tissu. Il ne savait pas. Que fait-il ?", choix: ["Il refait ses tours", "Il rentre chez lui", "Il sacrifie une bête", "Il change de vêtement et prie ses deux rakʿas"], bonne: 3, explication: "« وَيَقْلَعُ الثَّوْبَ وَيُصَلِّي الرَّكْعَتَيْنِ بِثَوْبٍ طَاهِرٍ » (Ibn al-Qāsim, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "67–68" },
+    alertes: [
+      "Mawāhib et al-Kharashī écrivent « وَالسِّتْرِ » ; nous gardons « وَالسَّتْرِ », comme al-Dardīr. Même sens (n° 2140).",
+      "Texte de Mawāhib (569/1176) : « الْأَلِفُ وَاللَّامُ … لِلْعَبْدِ » (« pour l'esclave ») ; lire « لِلْعَهْدِ », « ces mots renvoient à ce que l'on connaît déjà », dans le livre de la prière (al-Kharashī, 91/668) (n° 2256). Le sens change.",
+      "Celle qui a tourné alors qu'elle avait ses règles, ou celui qui a fait depuis d'autres tours en plus : ces cas viennent plus loin dans le livre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 31 (Shamela 21604, page 581) ; témoins : al-Kharashī et al-ʿAdawī (91/667–668) ; al-Mawwāq (21611/1161–1162) ; ʿUlaysh (21614/765) ; at-Tawḍīḥ (14442/1060–1061)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-03",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 3,
+    titre: "Si l'on perd ses ablutions, on recommence depuis le début",
+    titre_ar: "وَبَطَلَ بِحَدَثٍ بِنَاءٌ",
+    objectif: "Savoir que faire si l'on perd ses ablutions au milieu des tours.",
+    matn: "وَبَطَلَ بِحَدَثٍ بِنَاءٌ",
+    regle_pratique: "Tu perds tes ablutions au milieu de tes sept tours ? Sors les refaire, puis recommence depuis le premier tour : ceux d'avant ne comptent plus. Si c'étaient des tours en plus, non obligatoires, tu n'es pas tenu de les refaire.",
+    qualification: {
+      hukm: "wajib",
+      nature: "mubtil",
+      effet_si_omis: "Celui qui reprend là où il s'était arrêté est comme quelqu'un qui n'a pas fait ses tours."
+    },
+    explication: "Tu en étais au sixième. Il en restait un, un seul ! Et voilà. On a envie de négocier : « Je me lave vite, et je fais le dernier. » L'école répond non, gentiment. Pense encore à la prière : si tu perds tes ablutions à la dernière rakʿa, tu ne reviens pas faire « juste la dernière ». Les tours forment un seul bloc. Même après le septième, tant que tu n'as pas prié les deux rakʿas qui suivent, le bloc n'est pas refermé. Une consolation : pour les trajets entre Ṣafā et Marwa, c'est différent. Les ablutions y sont conseillées, pas obligatoires. Une fois là-bas, tu peux souffler.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "S'il reprend là où il en était, c'est comme s'il n'avait pas fait ses tours.", statut: "mashhur" },
+      { auteur: "Mālik (par Ibn Ḥabīb, cité par al-Ḥaṭṭāb)", avis: "Il refait ses ablutions et reprend là où il en était. Ibn Yoūnous juge ce récit faible.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَجَبَ اسْتِئْنَافُ الطَّوَافِ إنْ كَانَ وَاجِبًا », il faut recommencer ses tours s'ils sont obligatoires, ou si on les faisait en plus et que l'on a perdu ses ablutions exprès (al-Dardīr). « وَهُوَ الْمُعْتَمَدُ », c'est l'avis retenu (al-Dasūqī).",
+    tarjih_hattab: "Quelqu'un avait repris au milieu, puis apprend qu'il devait recommencer. Al-Ḥaṭṭāb pense qu'il peut compter les tours faits depuis ses nouvelles ablutions, et compléter jusqu'à sept.",
+    tanbihat: [
+      "Ablutions perdues après les sept tours, mais avant les deux rakʿas : on refait aussi les tours. Celui qui a seulement prié, fait ses trajets, et se trouve déjà loin de La Mecque, prie là où il est et envoie une bête (Ibn Yoūnous, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [],
+    exemple: "« Sixième ! » annonce Théodore. Puis il devient tout rouge, et s'arrête. Sa femme comprend avant qu'il ait parlé. « Oh non. » « Si. » « Il en restait un ! » Il regarde la Kaʿba, puis la sortie, puis le monde entre les deux. « Je reviens faire le septième. » « Non. Tu reviens faire le premier. » Théodore ferme les yeux. Il a mal aux pieds. Il a soixante ans. Quand il les rouvre, elle a déjà attrapé sa main. « Je recommence avec toi, dit-elle. Je n'étais pas pressée de finir. »",
+    erreurs_frequentes: [
+      "Reprendre au tour où l'on s'était arrêté.",
+      "Continuer sans rien dire, parce qu'il ne reste qu'un tour."
+    ],
+    termes: [
+      { ar: "حَدَث", translit: "hadath", def: "Ce qui annule les ablutions (vent, urine…) ; ici, tout annulatif des ablutions." },
+      { ar: "شَوْط", translit: "chawt", def: "Un tour complet de la Kaʿba, ou un trajet entre Ṣafā et Marwa." },
+      { ar: "رَكْعَتَا الطَّوَافِ", translit: "rakʿatâ t-tawâf", def: "Les deux unités de prière que l'on fait après le ṭawâf." },
+      { ar: "سَعْي", translit: "saʿy", def: "Les sept allers-retours entre Ṣafā et Marwa, pendant le pèlerinage." }
+    ],
+    quiz: [
+      { q: "Tu perds tes ablutions au sixième tour obligatoire. Par lequel reprends-tu ?", choix: ["Par le sixième", "Par le septième", "Par le premier", "Je n'ai plus rien à faire"], bonne: 2, explication: "« تَوَضَّأَ وَاسْتَأْنَفَهُ » (al-Ḥaṭṭāb)." },
+      { q: "Et si cela arrive pendant les trajets entre Ṣafā et Marwa ?", choix: ["On recommence tout", "Les trajets restent valables sans ablutions", "On sacrifie une bête", "On refait aussi les tours"], bonne: 1, explication: "« فَلَوْ أَتَمَّ سَعْيَهُ، وَهُوَ مُحْدِثٌ أَجْزَأَهُ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : la femme de Théodore faisait sept tours en plus, pour le plaisir. Un vent lui échappe au quatrième. Est-elle obligée de recommencer ?", choix: ["Non", "Oui, tout de suite", "Oui, avant la nuit", "Oui, avec une bête"], bonne: 0, explication: "« وَإِنْ كَانَ تَطَوُّعًا لَمْ يَكُنْ عَلَيْهِ إعَادَتُهُ إلَّا أَنْ يَتَعَمَّدَ الْحَدَثَ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "68–69" },
+    alertes: [
+      "Al-Dardīr aurait préféré que Khalīl écrive « ces tours sont annulés, et l'on ne reprend pas là où l'on en était » : la phrase actuelle laisse croire que l'on pouvait reprendre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 31 (Shamela 21604, page 581) ; témoins : al-Kharashī et al-ʿAdawī (91/668) ; al-Mawwāq (21611/1162) ; ʿUlaysh (21614/765)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-04",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 4,
+    titre: "On garde la Kaʿba à sa gauche",
+    titre_ar: "وَجَعْلِ الْبَيْتِ عَنْ يَسَارِهِ",
+    objectif: "Savoir de quel côté garder la Kaʿba.",
+    matn: "وَجَعْلِ الْبَيْتِ عَنْ يَسَارِهِ",
+    regle_pratique: "Tourne en gardant la Kaʿba à ta gauche, et marche droit devant toi. Si elle était à ta droite, devant toi ou dans ton dos, ou si tu marchais à reculons, ces tours ne comptent pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Ces tours ne comptent pas : on les refait. Pour les tours qui sont un pilier, on revient, même de son pays."
+    },
+    explication: "Pourquoi à gauche ? Pose la main sur ta poitrine : ton cœur est de ce côté-là. Tu tournes avec le cœur vers la Kaʿba. Al-Qarāfī donne une autre image. La porte de la Kaʿba est comme son visage. En partant de la Pierre noire avec la maison à ta gauche, tu vas à la rencontre de ce visage. De l'autre côté, tu lui tournerais le dos, et l'on ne passe pas ainsi devant quelqu'un de noble. Mais la vraie raison est plus simple : c'est ainsi que le Prophète a tourné, et il a dit : « Prenez de moi vos rites. » Personne, parmi ses compagnons, n'a tourné autrement.",
+    aqwal: [
+      { auteur: "Mālik (par al-Ḥaṭṭāb)", avis: "C'est une condition : sans elle, c'est comme si l'on n'avait pas fait ses tours.", statut: "non_precise" },
+      { auteur: "L'école (par al-Kharashī)", avis: "Celui qui l'a fait à l'envers revient, même de son pays.", statut: "mashhur" },
+      { auteur: "Avis rapporté par at-Tawḍīḥ, sans attribution", avis: "Rentré chez lui, il n'a rien à refaire. Khalīl trouve cela peu convaincant.", statut: "non_precise" },
+      { auteur: "Aboū Ḥanīfa (par al-Ḥaṭṭāb)", avis: "C'est une sunna ; celui qui est rentré sans l'avoir suivie doit une bête.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : si la Kaʿba était à sa droite, devant lui ou dans son dos, « لَمْ يَجْزِهِ », cela ne suffit pas ; il faut aussi marcher vers l'avant (al-Dardīr).",
+    tarjih_hattab: "Celui qui garde la Kaʿba à sa gauche mais marche à reculons : al-Ḥaṭṭāb pense que ses tours ne comptent pas.",
+    tanbihat: [],
+    divergences: [],
+    exemple: "Lydie a dessiné une flèche au stylo sur la main gauche de son fils. « Celle-là, toujours du côté de la Kaʿba. » Il a neuf ans, il prend cela très au sérieux. Au deuxième tour, il aperçoit son oncle derrière eux, se retourne, veut marcher à reculons pour lui faire des grimaces. « La flèche ! » dit Lydie. Il regarde sa main, se remet dans le bon sens. Un peu plus loin, il chuchote : « Pourquoi à gauche ? » Lydie prend sa main, la pose sur sa petite poitrine. « Écoute », dit-elle.",
+    erreurs_frequentes: [
+      "Se retourner et marcher à reculons pour attendre quelqu'un ou prendre une photo.",
+      "Avancer de côté, le visage tourné vers la Kaʿba, sur une partie du tour."
+    ],
+    termes: [
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." },
+      { ar: "الْحَجَرُ الْأَسْوَدُ", translit: "al-hajarou l-aswad", def: "La Pierre noire, placée dans un angle de la Kaʿba : chaque tour part d'elle et se termine à elle." }
+    ],
+    quiz: [
+      { q: "De quel côté garde-t-on la Kaʿba ?", choix: ["À droite", "Devant soi", "Peu importe", "À gauche"], bonne: 3, explication: "« أَنْ يَجْعَلَ الْبَيْتَ عَلَى يَسَارِهِ » (al-Ḥaṭṭāb)." },
+      { q: "Quelle sagesse al-Ḥaṭṭāb y voit-il ?", choix: ["C'est plus rapide", "Le cœur est ainsi du côté de la Kaʿba", "On voit mieux la foule", "On se fatigue moins"], bonne: 1, explication: "« لِيَكُونَ قَلْبُهُ إلَى جِهَةِ الْبَيْتِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le fils de Lydie a fait la moitié d'un tour à reculons, la Kaʿba bien à sa gauche. Cette moitié compte-t-elle ?", choix: ["Oui, elle était à gauche", "Oui, il est petit", "Non : il faut marcher vers l'avant", "Oui, s'il paie une aumône"], bonne: 2, explication: "« رَجَعَ الْقَهْقَرَى … لَمْ يَجْزِهِ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "69–70" },
+    alertes: [
+      "Mawāhib et al-Mawwāq écrivent « وَجَعَلَ الْبَيْتَ » ; nous gardons « وَجَعْلِ », à la suite des autres conditions, comme al-Dardīr (n° 2141).",
+      "Texte d'al-Dardīr (21604/581) : « رَجَعَ الْقَهْقَرَى مِنْ الْأَسْوَدِ الْيَمَانِي » ; il manque « إلَى », « à reculons, de la Pierre noire vers l'angle yéménite » (569/1179) (n° 2257).",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 31 (Shamela 21604, page 581) ; témoins : al-Kharashī et al-ʿAdawī (91/668) ; al-Mawwāq (21611/1163–1164) ; ʿUlaysh (21614/765–766) ; at-Tawḍīḥ (14442/1067)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-05",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 5,
+    titre: "Tout le corps passe en dehors du petit rebord de la Kaʿba",
+    titre_ar: "وَخُرُوجِ كُلِّ الْبَدَنِ عَنْ الشَّاذَرْوَانِ",
+    objectif: "Savoir où passer quand on marche tout près du mur de la Kaʿba.",
+    matn: "وَخُرُوجِ كُلِّ الْبَدَنِ عَنْ الشَّاذَرْوَانِ",
+    regle_pratique: "Au pied du mur de la Kaʿba, il y a un petit rebord. Ne marche pas dessus, et garde tout ton corps en dehors, bras compris. Il compte comme un morceau de la Kaʿba, et l'on tourne autour d'elle, pas dedans.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "On refait ces tours tant que l'on est à La Mecque. Si l'on s'en souvient une fois loin, al-Ḥaṭṭāb pense que l'on n'est pas obligé de revenir, à cause du désaccord sur ce rebord."
+    },
+    explication: "Selon les savants que Khalīl a suivis, les gens de Qouraych, en rebâtissant la Kaʿba, ont fait le mur un peu plus étroit que les fondations. Il est resté ce rebord : le châdharwân. D'où l'idée : si tu passes par-dessus, une partie de toi traverse la maison. Al-Ḥaṭṭāb consacre des pages à ce petit bout de pierre, car d'autres savants ne sont pas du tout d'accord. Ibn Rouchayd s'étonne : aucun compagnon du Prophète n'en a jamais parlé ! Al-Ḥaṭṭāb choisit la prudence, sans dramatiser. Évite-le. Si tu ne l'as pas fait, recommence tant que tu es là. Et si tu es déjà loin, n'en perds pas le sommeil.",
+    aqwal: [
+      { auteur: "Sanad, Ibn Shās, et ceux qui les suivent (par al-Ḥaṭṭāb)", avis: "Ce rebord fait partie de la Kaʿba : on n'y marche pas.", statut: "non_precise" },
+      { auteur: "Ibn Rouchayd, al-Qabbāb et Ibn Farḥoūn (par al-Ḥaṭṭāb)", avis: "Il n'en fait pas partie.", statut: "non_precise" },
+      { auteur: "Aboū Ḥanīfa (par al-Ḥaṭṭāb)", avis: "On peut tourner en marchant dessus.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَهُوَ مِنْ أَصْلِ الْبَيْتِ », il fait partie de la Kaʿba ; celui qui y pose parfois le pied n'a pas fait des tours valables (al-Dardīr). Al-Dasūqī : c'est l'avis de la plupart, et il reprend la conclusion d'al-Ḥaṭṭāb pour celui qui est déjà loin.",
+    tarjih_hattab: "Al-Ḥaṭṭāb résume : le désaccord est grand ; on doit éviter ce rebord ; si on ne l'a pas fait, on recommence tant que l'on est à La Mecque ; une fois loin, il convient de ne pas obliger à revenir.",
+    tanbihat: [],
+    divergences: [
+      "Al-Dardīr dit seulement que ces tours ne sont pas valables. Al-Ḥaṭṭāb, repris par al-Dasūqī et ʿUlaysh, dispense du retour celui qui est déjà loin."
+    ],
+    exemple: "Il y a tellement de monde que Gérald finit collé au mur. C'est inespéré : la Kaʿba, là, sous sa joue presque. Il tend la main pour la laisser glisser le long de la pierre en marchant. Quelqu'un lui touche le coude. Une vieille dame, minuscule, lui montre le bas du mur, puis son bras tendu. « Vous êtes à moitié dedans », dit-elle. Gérald retire sa main comme d'une plaque chaude. « Je voulais juste... » « Je sais, dit-elle. Moi aussi. » Et ils s'écartent tous les deux, d'un pas.",
+    erreurs_frequentes: [
+      "Avancer en laissant sa main traîner sur le mur, au-dessus du rebord.",
+      "Croire que l'on a perdu son pèlerinage à cause d'un pas sur ce rebord, il y a des années."
+    ],
+    termes: [
+      { ar: "الشَّاذَرْوَانُ", translit: "ach-châdharwân", def: "Petit rebord bâti au pied du mur de la Kaʿba." },
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." }
+    ],
+    quiz: [
+      { q: "Pourquoi évite-t-on ce petit rebord ?", choix: ["Parce qu'il compte comme un morceau de la Kaʿba", "Parce qu'il glisse", "Parce qu'il est réservé aux gardiens", "Parce qu'il est sale"], bonne: 0, explication: "« أَنَّ الشَّاذَرْوَانَ مِنْ الْبَيْتِ » (al-Ḥaṭṭāb)." },
+      { q: "Les savants de l'école sont-ils tous d'accord là-dessus ?", choix: ["Oui, tous", "Oui, sauf un", "Personne n'en parle", "Non, et le désaccord est grand"], bonne: 3, explication: "« فَقَدْ كَثُرَ الِاضْطِرَابُ فِي الشَّاذَرْوَانِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : rentré chez lui depuis un mois, Gérald se souvient qu'il a marché un moment sur ce rebord. Que dit al-Ḥaṭṭāb ?", choix: ["Il doit revenir", "Il convient de ne pas l'obliger à revenir", "Son pèlerinage est nul", "Il doit deux bêtes"], bonne: 1, explication: "« فَيَنْبَغِي أَنْ لَا يُلْزَمَ بِالرُّجُوعِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "70–71" },
+    alertes: [
+      "Mawāhib et al-Mawwāq écrivent « وَخُرُوجُ » ; nous gardons « وَخُرُوجِ », à la suite des autres conditions (n° 2141).",
+      "Texte de Mawāhib (569/1179) : « فَلَا يَمْشِي عَلَى شَاذٍّ رُوَاتِهِ » (« sur le plus rare de ses transmetteurs ») ; lire « عَلَى شَاذَرْوَانِهِ », « sur son rebord » (569/1181) (n° 2258). Le sens change.",
+      "Texte d'al-Mawwāq (21611/1164) : cette condition y est attribuée à Ibn Rushd ; ce sont les mots d'Ibn Shās (569/1181) (n° 2259). Un nom a été pris pour un autre.",
+      "Textes d'al-ʿAdawī (91/668) et de ʿUlaysh (21614/766) : « ابْنُ رُشْدٍ » ; lire « ابْنُ رُشَيْدٍ », Ibn Rouchayd, comme Mawāhib (569/1179) (n° 2260). Un nom a été pris pour un autre.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 31 (Shamela 21604, page 581) ; témoins : al-Kharashī et al-ʿAdawī (91/668–669) ; al-Mawwāq (21611/1164) ; ʿUlaysh (21614/766) ; at-Tawḍīḥ (14442/1068)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-06",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 6,
+    titre: "Et en dehors du Ḥijr, le demi-cercle à côté d'elle",
+    titre_ar: "وَسِتَّةِ أَذْرُعٍ مِنْ الْحِجْرِ",
+    objectif: "Savoir si l'on peut couper par le demi-cercle, à côté de la Kaʿba.",
+    matn: "وَسِتَّةِ أَذْرُعٍ مِنْ الْحِجْرِ",
+    regle_pratique: "À côté de la Kaʿba, il y a un muret en demi-cercle : le Ḥijr. Fais toujours tes tours en passant derrière ce muret, jamais à l'intérieur. Un tour qui coupe par là ne compte pas.",
+    qualification: {
+      hukm: "wajib",
+      nature: "shart",
+      effet_si_omis: "Ce que l'on a tourné à l'intérieur ne compte pas : on le refait. Pour des tours qui sont un pilier, on revient, même de son pays."
+    },
+    explication: "C'est tentant : il y a une ouverture d'un côté, une autre en face, et un raccourci entre les deux. Mais regarde bien ce que tu traverses. Quand Qouraych a rebâti la Kaʿba, elle a laissé une partie de la maison de ce côté-là. En coupant, tu passes donc à travers. Khalīl est précis : une partie seulement est de la Kaʿba, six coudées. Alors, au-delà, on pourrait ? C'est ici qu'al-Ḥaṭṭāb nous donne une belle leçon. Il avait suivi Khalīl dans un livre précédent, puis il a changé d'avis, et il le dit lui-même. Le Prophète est passé derrière tout le demi-cercle, et il a dit de faire comme lui.",
+    aqwal: [
+      { auteur: "Mālik (al-Moudawwana, par al-Ḥaṭṭāb)", avis: "Ce que l'on tourne à l'intérieur du Ḥijr ne compte pas ; celui qui s'en souvient dans son pays revient.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Passer par-dessus le muret, tout au bout, suffirait, car ce n'est plus la Kaʿba ; mais ce n'est pas bien de le faire.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Marcher sur le muret du Ḥijr ne compte pas non plus.", statut: "non_precise" },
+      { auteur: "al-Dardīr", avis: "Il faut passer en dehors du Ḥijr tout entier.", statut: "rajih" },
+      { auteur: "Aboū Ḥanīfa (par al-Ḥaṭṭāb)", avis: "Tourner à l'intérieur suffit ; il est recommandé de refaire.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé, contre la lettre de Khalīl qui dit « six coudées » : « وَالرَّاجِحُ أَنَّهُ لَا بُدَّ مِنْ الْخُرُوجِ عَنْ جَمِيعِ الْحِجْرِ », le plus fort est qu'il faut passer en dehors du Ḥijr tout entier (al-Dardīr). Al-ʿAdawī et al-Dasūqī disent de même.",
+    tarjih_hattab: "Al-Ḥaṭṭāb revient sur ce qu'il avait écrit : on passe derrière tout le Ḥijr. Celui qui a tourné au-delà des six coudées refait ses tours s'il est à La Mecque ; rentré chez lui, il convient de ne pas l'obliger à revenir.",
+    tanbihat: [
+      "Les tours faits correctement avant restent comptés : on ne refait que ce qui a été tourné à l'intérieur (al-Moudawwana, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Khalīl, d'après al-Lakhmī, demande de passer au-delà de six coudées. Al-Ḥaṭṭāb, al-Dardīr, al-Dasūqī et al-ʿAdawī demandent de passer derrière tout le Ḥijr."
+    ],
+    exemple: "« Par ici, c'est plus court ! » Edgar a trouvé l'ouverture du muret, il est ravi. Trois personnes le suivent déjà. Arlette reste plantée dehors. « Edgar. Tu tournes autour de quoi, là ? » « De la Kaʿba ! » « Et tu marches où ? » Il regarde ses pieds. Il regarde le muret, d'un côté, de l'autre. « ... Dedans ? » Les trois personnes derrière lui regardent leurs pieds aussi. Tout le monde ressort, à la queue leu leu, un peu penaud. « Ce n'est pas un raccourci, dit Arlette. C'est une maison. »",
+    erreurs_frequentes: [
+      "Prendre les ouvertures du muret comme un raccourci.",
+      "Croire que l'on peut passer dans le fond du Ḥijr, parce que Khalīl parle de six coudées."
+    ],
+    termes: [
+      { ar: "الْحِجْرُ", translit: "al-hijr", def: "L'espace en demi-cercle, entouré d'un muret, à côté de la Kaʿba ; une partie appartenait à la Kaʿba." },
+      { ar: "طَوَاف", translit: "ṭawâf", def: "Les sept tours que l'on fait autour de la Kaʿba." },
+      { ar: "شَوْط", translit: "chawt", def: "Un tour complet de la Kaʿba, ou un trajet entre Ṣafā et Marwa." }
+    ],
+    quiz: [
+      { q: "Où passe-t-on, quand on arrive au demi-cercle ?", choix: ["Par l'ouverture du milieu", "Sur le muret", "Derrière le muret, en dehors", "Peu importe"], bonne: 2, explication: "« لَا بُدَّ مِنْ الْخُرُوجِ عَنْ جَمِيعِ الْحِجْرِ » (al-Dardīr)." },
+      { q: "Pourquoi un tour qui coupe à l'intérieur ne compte-t-il pas ?", choix: ["Parce qu'il est trop court", "Parce qu'on y traverse une partie de la Kaʿba", "Parce que le sol y est différent", "Parce que c'est réservé à la prière"], bonne: 1, explication: "« فَكَأَنَّمَا طَافَ بِبَعْضِ الْبَيْتِ » (al-Lakhmī, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Edgar avait déjà fait quatre tours corrects. Il a coupé par le Ḥijr au cinquième, et s'en rend compte tout de suite. Que fait-il ?", choix: ["Il recommence les cinq", "Il sacrifie une bête", "Il continue comme si de rien n'était", "Il garde ses quatre tours et refait ce qu'il a coupé"], bonne: 3, explication: "« وَيَبْنِي عَلَى مَا طَافَ خَارِجًا مِنْهُ » (al-Moudawwana, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "71–74" },
+    alertes: [
+      "Mawāhib et al-Kharashī écrivent « وَسِتَّةُ » ; nous gardons « وَسِتَّةِ », à la suite des autres conditions (n° 2141).",
+      "Texte de ʿUlaysh (21614/766) : « خُرُوجُ كُلِّ الْيَدَيْنِ » (« toutes les mains ») ; lire « كُلِّ الْبَدَنِ », « tout le corps » (al-Dardīr) (n° 2261). Le sens change.",
+      "Texte d'al-Mawwāq (21611/1164–1165) : « مَحُوطِ الْحَجَرِ », « أَذْرُعٍ مِنْ الْحَجَرِ » (« la Pierre ») ; lire « الْحِجْرِ », le demi-cercle (al-Dardīr) (n° 2262). Le sens change.",
+      "Texte d'al-Dasūqī (21604/582) : « خُرُوجُهُ عَنْ الْحَجِّ » (« sortir du pèlerinage ») ; lire « عَنْ الْحِجْرِ », « passer en dehors du Ḥijr », d'après la suite (n° 2263). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 31–32 (Shamela 21604, pages 581–582) ; témoins : al-Kharashī et al-ʿAdawī (91/669) ; al-Mawwāq (21611/1164–1165) ; ʿUlaysh (21614/766–767) ; at-Tawḍīḥ (14442/1068)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-06-07",
+    kitab: "haj", bab: "01", fasl: "06", ordre: 7,
+    titre: "Celui qui a embrassé la Pierre noire se redresse avant d'avancer",
+    titre_ar: "وَنَصَبَ الْمُقَبِّلُ قَامَتَهُ",
+    objectif: "Savoir comment repartir après avoir embrassé la Pierre noire.",
+    matn: "وَنَصَبَ الْمُقَبِّلُ قَامَتَهُ",
+    regle_pratique: "Tu viens d'embrasser la Pierre noire, ou de toucher l'angle yéménite ? Garde les pieds sur place, redresse-toi bien droit, et seulement ensuite, avance. N'avance pas penché. Et ne recule pas : tu bousculerais ceux qui sont derrière.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Celui qui a avancé, penché au-dessus du rebord, revient refaire ces quelques pas. S'il s'en rend compte une fois loin de La Mecque, al-Ḥaṭṭāb pense qu'il n'est pas obligé de revenir."
+    },
+    explication: "C'est la suite logique de la fiche 05. Pour embrasser la Pierre, tu te penches : ta tête passe au-dessus du petit rebord. Si tes pieds avancent pendant ce temps, tu fais un bout de tour avec la tête « dans la maison ». D'où le conseil : embrasse, redresse-toi, marche. Trois temps. Al-Ḥaṭṭāb ajoute aussitôt les critiques, et elles sont savoureuses. « Une chose pareille aurait donc échappé aux compagnons du Prophète ? » demande Ibn Rouchayd. Al-Qabbāb tranche avec bon sens : mieux vaut faire attention ; mais dire que cela annule tout, c'est aller trop loin.",
+    aqwal: [
+      { auteur: "Khalīl, dans ses Manāsik (par al-Ḥaṭṭāb)", avis: "On ne tourne pas la tête penchée : on garde les pieds en place, on se redresse, puis on avance.", statut: "non_precise" },
+      { auteur: "Ibn Rouchayd et Ibn Farḥoūn (par al-Ḥaṭṭāb)", avis: "Il est très invraisemblable que personne n'en ait parlé avant les savants tardifs.", statut: "non_precise" },
+      { auteur: "al-Qabbāb (par al-Ḥaṭṭāb)", avis: "Il vaut mieux y faire attention ; mais que cela annule le tour, c'est peu probable.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : il se redresse « وُجُوبًا وَكَذَا مُسْتَلِمُ الْيَمَانِي », obligatoirement, et de même celui qui touche l'angle yéménite (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb veut que l'on tienne compte ici du désaccord sur le rebord : celui qui s'en aperçoit une fois loin de La Mecque n'est pas obligé de revenir.",
+    tanbihat: [
+      "Se redresser ne veut pas dire reculer. Certains font un pas en arrière et gênent ceux qui les suivent : al-Ḥaṭṭāb le signale, d'après Ibn Jamāʿa."
+    ],
+    divergences: [],
+    exemple: "Albert a attendu quarante minutes. Son front touche enfin la Pierre. Une seconde, pas plus. Derrière, on pousse. Sa première idée est de filer, plié en deux, sous les bras des gens. « Debout ! » crie Noëlle, trois mètres plus loin. Elle le lui a fait répéter à l'hôtel, avec l'armoire. Baiser. Debout. Marcher. Il plante ses pieds, se déplie, sent son dos craquer, prend tout le vent de la foule en pleine poitrine. Puis il avance. « Comme avec l'armoire ! » lui crie-t-il. Elle ne l'entend pas. Elle le voit, bien droit. Elle applaudit.",
+    erreurs_frequentes: [
+      "Repartir plié en deux, pour échapper à la foule.",
+      "Reculer d'un pas « pour être sûr », et écraser les pieds de quelqu'un."
+    ],
+    termes: [
+      { ar: "الْحَجَرُ الْأَسْوَدُ", translit: "al-hajarou l-aswad", def: "La Pierre noire, placée dans un angle de la Kaʿba : chaque tour part d'elle et se termine à elle." },
+      { ar: "الشَّاذَرْوَانُ", translit: "ach-châdharwân", def: "Petit rebord bâti au pied du mur de la Kaʿba." }
+    ],
+    quiz: [
+      { q: "Que fais-tu juste après avoir embrassé la Pierre noire ?", choix: ["Je me redresse sur place, puis j'avance", "J'avance penché", "Je recule de trois pas", "Je m'assois"], bonne: 0, explication: "« بِأَنْ يَعْتَدِلَ قَائِمًا عَلَى قَدَمَيْهِ ثُمَّ يَطُوفَ » (al-Dardīr)." },
+      { q: "Que dit al-Qabbāb de cette précaution ?", choix: ["Elle est inutile", "Elle est interdite", "Elle est préférable, mais l'oublier n'annule sans doute rien", "Elle est réservée aux hommes"], bonne: 2, explication: "« وَالتَّوَقِّي مِنْهُ أَوْلَى، أَمَّا أَنَّ ذَلِكَ مُبْطِلٌ فَبَعِيدٌ » (al-Qabbāb, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : un homme, devant Noëlle, recule d'un grand pas après avoir embrassé la Pierre, « par prudence ». Que faut-il en penser ?", choix: ["Il a raison", "Il gêne les autres, et on ne le lui demande pas", "Il doit reculer de deux pas", "Ses tours sont annulés"], bonne: 1, explication: "« فَرُبَّمَا آذَى مَنْ خَلْفَهُ بِتَأَخُّرِهِ فَلْيَحْذَرْ مِنْ ذَلِكَ » (Ibn Jamāʿa, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "74–75" },
+    alertes: [
+      "Al-Kharashī écrit « وَنَصْبِ الْمُقْبِلِ » (« celui qui arrive ») ; lire « الْمُقَبِّلُ », « celui qui embrasse », comme al-Dardīr (n° 2142). Le sens change.",
+      "Texte d'al-Dardīr (21604/581) : « وَرَأْسُهُ أَوْ يَدُهُ فِي هَوَاءِ الشَّاذَرْوَانِ، وَإِنْ لَمْ يَصِحَّ طَوَافُهُ » (« même si ses tours ne sont pas valables ») ; « وَإِنْ » est en trop : « ses tours ne sont pas valables » (al-Kharashī, 91/669) (n° 2264). Le sens change.",
+      "Texte d'al-Mawwāq (21611/1166) : « يَنْتَبِهُ … إلَى مَنْكِبِهِ » (« il fait attention à son épaule ») ; lire « إلَى نُكْتَةٍ », « à un point délicat » (569/1184) (n° 2265). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 31 (Shamela 21604, page 581) ; témoins : al-Kharashī et al-ʿAdawī (91/669) ; al-Mawwāq (21611/1165–1166) ; ʿUlaysh (21614/767) ; at-Tawḍīḥ (14442/1068)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-373 */
+  /* FIN-UNITE-374 */
 ]);
