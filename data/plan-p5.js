@@ -1,4 +1,4 @@
-/* Données — Plan du cours, suite 5 — v1.2 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
+/* Données — Plan du cours, suite 5 — v1.3 — appelée par data/manifeste.js juste après data/plan-p4.js (B0 v1.5, contrat v1.20).
    Complète le plan par App.data.completerPlan. Extrait du texte lu (étape 2), jamais écrit de mémoire.
    data/plan-p4.js (v1.1, le livre du jeûne) est figé.
    v1.0 : le livre du pèlerinage (préfixe haj). Bāb haj-01 (« بَابٌ فُرِضَ الْحَجُّ … »), trois premières parties, 81 segments :
@@ -8,7 +8,8 @@
           Les parties sont un découpage par thème, comme pour zak-01-01 à -06 et saw-01. La suite du bāb est à détailler, à partir
           de « وَرُكْنُهُمَا الْإِحْرَامُ » (t. 3, p. 7).
    v1.1 : unité 356 — titre de haj-01-03-04 corrigé (il parlait d'un lieu « de départ » ; il s'agit du lieu où l'on entre en état de pèlerinage).
-   v1.2 : titre de haj-01-03-24 précisé (unité 359) : l'année fixée est une condition dans les deux cas (al-Dardīr). */
+   v1.2 : titre de haj-01-03-24 précisé (unité 359) : l'année fixée est une condition dans les deux cas (al-Dardīr).
+   v1.3 : titre de haj-01-03-27b précisé (unité 360) : l'avis retenu (al-Dasūqī) va contre la lettre de Khalīl. */
 App.data.completerPlan({
   kutub: [
     {
@@ -108,7 +109,7 @@ App.data.completerPlan({
                 { id: "haj-01-03-25b", titre: "Mais s'il a fait la ʿoumra d'abord, puis le pèlerinage, il recommence l'année suivante", titre_ar: "وَأَعَادَ إنْ تَمَتَّعَ" }, /* même « ص » que 25 */
                 { id: "haj-01-03-26", titre: "L'envoyé a fait d'abord une ʿoumra pour lui-même : le contrat tient-il ? Deux lectures", titre_ar: "وَهَلْ تَنْفَسِخُ إنْ اعْتَمَرَ عَنْ نَفْسِهِ فِي الْمُعَيَّنِ أَوْ إلَّا أَنْ يَرْجِعَ لِلْمِيقَاتِ فَيُحْرِمَ عَنْ الْمَيِّتِ فَيُجْزِيَهُ تَأْوِيلَانِ" }, /* t. 2, p. 559 (n° 1985) */
                 { id: "haj-01-03-27", titre: "Celui qui est capable de partir n'a pas le droit d'envoyer quelqu'un pour son pèlerinage obligatoire", titre_ar: "وَمُنِعَ اسْتِنَابَةُ صَحِيحٍ فِي فَرْضٍ" }, /* t. 3, p. 2 (n° 1986) */
-                { id: "haj-01-03-27b", titre: "Pour un pèlerinage en plus, ou une ʿoumra, c'est déconseillé", titre_ar: "وَإِلَّا كُرِهَ" }, /* même « ص » que 27 */
+                { id: "haj-01-03-27b", titre: "Pour un pèlerinage en plus, ou une ʿoumra, Khalīl dit que c'est déconseillé ; l'avis retenu est plus strict", titre_ar: "وَإِلَّا كُرِهَ" }, /* même « ص » que 27 */
                 { id: "haj-01-03-27c", titre: "Partir pour un autre avant d'avoir fait son propre pèlerinage", titre_ar: "كَبَدْءِ مُسْتَطِيعٍ بِهِ عَنْ غَيْرِهِ" }, /* sans « ص » ; al-Dardīr, t. 2, p. 18 */
                 { id: "haj-01-03-28", titre: "Se faire payer pour un acte d'adoration est déconseillé", titre_ar: "وَإِجَارَةِ نَفْسِهِ" }, /* t. 3, p. 3 (n° 1987) */
                 { id: "haj-01-03-29", titre: "Si le défunt a demandé un pèlerinage dans son testament, on le paie, dans la limite du tiers", titre_ar: "وَنَفَذَتْ الْوَصِيَّةُ بِهِ مِنْ الثُّلُثِ" }, /* t. 3, p. 3 (n° 1988) */

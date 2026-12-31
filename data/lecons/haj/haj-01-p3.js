@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 3 — v1.0
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 3 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tomes 2 et 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p2.js — haj-01-03 (faire faire le pèlerinage par un autre), à partir de la fiche 21.
    v1.0 : unité 359 — haj-01-03-21 à -26 (Mawāhib, t. 2, p. 556–559 ; al-Dardīr / al-Dasūqī, t. 2, p. 16–17)
           (2026-12-31) ; n° 2076 à 2085 ; témoins : al-Kharashī et al-ʿAdawī (91/647–649), al-Mawwāq (21611/1110–1114),
-          ʿUlaysh (21614/731–735), at-Tawḍīḥ (14442/1001–1004). */
+          ʿUlaysh (21614/731–735), at-Tawḍīḥ (14442/1001–1004).
+   v1.1 : unité 360 — haj-01-03-27 à -31 (Mawāhib, t. 3, p. 2–4 ; al-Dardīr / al-Dasūqī, t. 2, p. 17–19)
+          (2026-12-31) ; n° 2086 à 2099 ; témoins : al-Kharashī et al-ʿAdawī (91/649–651), al-Mawwāq (21611/1115–1118),
+          ʿUlaysh (21614/735–738), at-Tawḍīḥ (14442/994–996, 1005–1006). */
 App.data.ajouterFiches([
   /* Unité 359 — haj-01-03-21 à -26 : l'envoyé qui ne respecte pas le contrat */
   {
@@ -363,6 +366,371 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 17 (Shamela 21604, page 567) ; témoins : al-Kharashī et al-ʿAdawī (91/649) ; al-Mawwāq (21611/1114) ; ʿUlaysh (21614/734–735) ; at-Tawḍīḥ (14442/1002)."
     ],
     verification: "verifie"
+  },
+  /* Unité 360 — haj-01-03-27 à -31 : envoyer quelqu'un à sa place, se faire payer, le testament */
+  {
+    id: "haj-01-03-27",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 27,
+    titre: "Celui qui est capable de partir n'a pas le droit d'envoyer quelqu'un pour son pèlerinage obligatoire",
+    titre_ar: "وَمُنِعَ اسْتِنَابَةُ صَحِيحٍ فِي فَرْضٍ",
+    objectif: "Savoir que l'on ne délègue pas son pèlerinage obligatoire.",
+    matn: "وَمُنِعَ اسْتِنَابَةُ صَحِيحٍ فِي فَرْضٍ",
+    regle_pratique: "Tu peux partir ? Alors pars toi-même : tu n'as pas le droit d'envoyer quelqu'un faire ton pèlerinage obligatoire, même gratuitement. Si tu es malade et que l'on espère ta guérison, attends d'aller mieux.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Le contrat est nul et on l'annule. Si l'envoyé est allé au bout, il reçoit le salaire habituel, et non la somme promise. Ton obligation reste entière."
+    },
+    explication: "Peux-tu demander à un ami de prier à ta place ? Non, et l'idée fait sourire. Le pèlerinage obligatoire suit la même logique : c'est ton corps, ta fatigue, ta présence à ʿArafa que l'on attend. Payer un autre, même très cher, n'y change rien. Et si tu es malade ? Tout dépend de l'avenir. Une jambe cassée se répare : on te compte parmi les bien portants, et tu attends. Pour celui qui ne guérira pas, la question est différente. Il n'a plus cette obligation : voir la fiche suivante.",
+    aqwal: [
+      { auteur: "Sanad (par al-Mawwāq)", avis: "Toutes les écoles sont d'accord : celui qui est en bonne santé ne peut pas envoyer quelqu'un pour le pèlerinage obligatoire.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "Celui qui en est capable et envoie un autre : ce n'est pas valable, d'un commun accord.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Ce n'est pas valable non plus pour un malade dont on espère la guérison.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "Si quelqu'un en bonne santé a engagé un pèlerin, le contrat l'engage.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : interdit à celui qui peut partir, « وَإِنْ كَانَ مَرِيضًا مَرْجُوًّا صِحَّتُهُ », même malade, si l'on espère sa guérison ; le contrat est « فَاسِدَةً يَتَعَيَّنُ فَسْخُهَا », nul, et il faut l'annuler (al-Dardīr).",
+    tarjih_hattab: "« وَالظَّاهِرُ: أَنَّهَا لَا تَصِحُّ وَتُفْسَخُ إذَا عُثِرَ عَلَيْهَا » : ce n'est pas valable, semble-t-il, et on l'annule dès qu'on le découvre.",
+    tanbihat: [
+      "Ashhab parlait peut-être d'un pèlerinage en plus, et non de l'obligatoire. Al-Ḥaṭṭāb y pense, puis remarque qu'Ibn ʿArafa ne l'a pas compris ainsi."
+    ],
+    divergences: [
+      "Un pèlerinage promis par vœu : ʿUlaysh le traite comme l'obligatoire, donc interdit de l'envoyer faire. Al-Dasūqī le traite comme un pèlerinage en plus."
+    ],
+    exemple: "« Mon chauffeur est très sérieux », explique Hyacinthe. « Je lui paie le voyage, il fait le pèlerinage pour moi. » Il montre son agenda, noir de rendez-vous. Le vieux maître hoche la tête avec intérêt. « Et pour ta visite chez le dentiste, tu l'envoies aussi ? » Hyacinthe rit, puis s'arrête de rire. Il tourne les pages de l'agenda, longtemps, et entoure trois semaines au stylo.",
+    erreurs_frequentes: [
+      "Penser que l'argent peut remplacer le voyage quand on est capable de partir.",
+      "Envoyer quelqu'un parce qu'on est malade, alors qu'on va guérir."
+    ],
+    termes: [
+      { ar: "اسْتِنَابَة", translit: "istinâba", def: "Fait de charger un autre d'accomplir à sa place une partie d'un acte." },
+      { ar: "حَجَّةُ الْإِسْلَامِ", translit: "hajjatou l-islâm", def: "Le pèlerinage obligatoire, celui que l'on doit une fois dans sa vie." }
+    ],
+    quiz: [
+      { q: "Tu es en bonne santé et tu as les moyens de partir. Peux-tu envoyer quelqu'un faire ton pèlerinage obligatoire ?", choix: ["Oui, si tu le paies bien", "Oui, si c'est ton frère", "Oui, une seule fois", "Non"], bonne: 3, explication: "« وَمُنِعَ اسْتِنَابَةُ صَحِيحٍ فِي فَرْضٍ » (Khalīl)." },
+      { q: "Un malade dont on espère la guérison : que fait-il ?", choix: ["Il envoie un ami", "Il attend d'aller mieux", "Il donne une aumône à la place", "Il paie deux pèlerins"], bonne: 1, explication: "« مَرْجُوَّ الصِّحَّةِ كَالصَّحِيحِ » (al-Ḥaṭṭāb) : il est compté parmi les bien portants." },
+      { q: "Mise en situation : Barnabé, chef d'entreprise en pleine forme, engage un étudiant pour son pèlerinage obligatoire. L'étudiant revient. Où en est Barnabé ?", choix: ["Il est quitte", "Il est quitte s'il a payé d'avance", "Il doit toujours faire le sien", "Il doit engager un second étudiant"], bonne: 2, explication: "« أَنَّهَا لَا تَصِحُّ » (al-Ḥaṭṭāb) : ce n'est pas valable, et son obligation demeure." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "2" },
+    alertes: [
+      "Texte d'al-Mawwāq (21611/1115) : « وَمَنْعُ اسْتِنَابَةِ » ; lire « وَمُنِعَ اسْتِنَابَةُ » (Mawāhib, al-Dardīr, ʿUlaysh) (n° 1986).",
+      "Texte d'al-Dasūqī (21604/568) : « أَرْبَابُ الْمَذْهَبِ », « les savants de l'école » ; lire « أَرْبَابُ الْمَذَاهِبِ », « les savants des écoles » (Mawāhib, al-Mawwāq, ʿUlaysh, at-Tawḍīḥ) (n° 2086). Le sens change.",
+      "Texte de Mawāhib (569/1111) : « أَنْ يَسْتَنِيبَ فِي مَرَضِهِ », « pour sa maladie » ; lire « فِي فَرْضِهِ », « pour son pèlerinage obligatoire » (al-Mawwāq, at-Tawḍīḥ, ʿUlaysh) (n° 2087). Le sens change.",
+      "Avis d'Ashhab : Mawāhib (569/1111) « لَزِمَ بِلَا خِلَافٍ », « sans désaccord » ; ʿUlaysh (21614/736) « لَزِمَ لِلْخِلَافَةِ ». Peut-être « لَزِمَ لِلْخِلَافِ », « à cause du désaccord » (n° 2088, non résolue). La règle pratique n'en dépend pas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 17–18 (Shamela 21604, pages 567–568) ; témoins : al-Kharashī et al-ʿAdawī (91/649–650) ; al-Mawwāq (21611/1115) ; ʿUlaysh (21614/735–736) ; at-Tawḍīḥ (14442/994)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-27b",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 27,
+    titre: "Pour un pèlerinage en plus, ou une ʿoumra, Khalīl dit que c'est déconseillé ; l'avis retenu est plus strict",
+    titre_ar: "وَإِلَّا كُرِهَ",
+    objectif: "Savoir si l'on peut envoyer quelqu'un quand le pèlerinage n'est pas obligatoire.",
+    matn: "وَإِلَّا كُرِهَ",
+    regle_pratique: "Pour un pèlerinage en plus, n'envoie personne à ta place : Khalīl dit que c'est déconseillé, et l'avis retenu l'interdit tant que l'on est en vie. De même pour celui qui est trop malade pour partir un jour : il n'a plus cette obligation.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Pour Khalīl, c'est seulement déconseillé, et le contrat est valable. L'avis retenu est plus strict."
+    },
+    explication: "L'obligation est faite, et l'on aimerait envoyer quelqu'un pour un pèlerinage de plus. Ou bien une mère, très âgée, ne pourra jamais prendre la route. Khalīl répond : c'est déconseillé. Mais les savants venus après lui ont repris les textes, et leur avis est plus ferme : on ne fait pas le pèlerinage à la place d'un vivant, malade ou non, payé ou non. Est-ce dur pour cette mère ? Au contraire. On ne lui demande rien. Celui qui ne peut pas partir n'a pas d'obligation, et donc pas de dette. Et si l'on veut lui faire du bien, une invocation et une aumône faites en son nom sont acceptées, sans aucun désaccord.",
+    aqwal: [
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Pour un pèlerinage en plus, l'école dit : déconseillé. Si c'est fait, le contrat est valable. La ʿoumra suit la même règle.", statut: "non_precise" },
+      { auteur: "Ibn al-Jallāb (par al-Dasūqī)", avis: "Le malade que l'on n'espère plus voir guérir : il est déconseillé qu'il engage quelqu'un. Si c'est fait, c'est fait.", statut: "non_precise" },
+      { auteur: "Mālik (al-Wāḍiḥa, par Ibn Farḥūn, chez al-Ḥaṭṭāb)", avis: "« Ce n'est pas permis. » Pour Ibn Farḥūn, le mot « déconseillé » doit donc se comprendre comme une interdiction.", statut: "non_precise" },
+      { auteur: "Ibn Wahb et Abū Muṣʿab (par at-Tawḍīḥ)", avis: "C'est permis à un enfant pour son parent, car un texte l'a autorisé.", statut: "non_precise" }
+    ],
+    muatamad: "Contre la lettre de Khalīl : « وَالْمُعْتَمَدُ مَنْعُ النِّيَابَةِ عَنْ الْحَيِّ مُطْلَقًا », l'avis retenu est l'interdiction pour une personne vivante, en bonne santé ou malade, pour l'obligatoire comme pour un pèlerinage en plus, payé ou gratuit (al-Dasūqī, d'après aṭ-Ṭafī).",
+    tarjih_hattab: "Pour la ʿoumra : « فَلَا يَكُونُ فِي الِاسْتِنَابَةِ فِي الْعُمْرَةِ إلَّا الْكَرَاهَةُ », y envoyer quelqu'un est seulement déconseillé, que l'on soit en bonne santé ou non.",
+    tanbihat: [
+      "Un commentaire d'al-ʿOumda dit que c'est une belle action quand personne n'est payé. Al-Bannānī comprend : pour un défunt, et non pour un vivant (al-Dasūqī).",
+      "Certains actes acceptent toujours d'être faits pour un autre : l'invocation, l'aumône, le paiement d'une dette. D'autres jamais, comme la foi (at-Tawḍīḥ, par al-Dasūqī)."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb et al-Dardīr suivent Khalīl : déconseillé. Al-Dasūqī et ʿUlaysh retiennent l'interdiction, et al-ʿAdawī la retient pour le malade.",
+      "Les textes lus ne disent pas expressément si l'interdiction retenue par al-Dasūqī vaut aussi pour la ʿoumra."
+    ],
+    exemple: "« Maman ne marche plus », dit Perrine. « J'ai pensé partir pour elle. » L'imam lui demande : « Elle est triste de ne pas y aller ? » « Elle pense qu'elle doit quelque chose. » Il secoue doucement la tête. « Dis-lui qu'elle ne doit rien. Puis fais une invocation pour elle, ce soir, à voix haute, à côté d'elle. » Perrine rentre. Le lendemain, elle raconte : « Elle a dit âmîn. Elle a dormi jusqu'à neuf heures. »",
+    erreurs_frequentes: [
+      "Croire qu'un parent trop malade pour voyager « doit » encore son pèlerinage.",
+      "Lire le mot « déconseillé » de Khalīl sans savoir que l'avis retenu est plus strict."
+    ],
+    termes: [
+      { ar: "اسْتِنَابَة", translit: "istinâba", def: "Fait de charger un autre d'accomplir à sa place une partie d'un acte." },
+      { ar: "تَطَوُّع", translit: "tatawwouʿ", def: "Acte d'adoration volontaire, que l'on fait en plus de ce qui est obligatoire." },
+      { ar: "عُمْرَة", translit: "ʿoumra", def: "Visite de la Kaʿba : les sept tours et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage, sans se tenir à ʿArafa." },
+      { ar: "صَدَقَة", translit: "sadaqa", def: "Aumône : don fait pour la récompense de l'au-delà." }
+    ],
+    quiz: [
+      { q: "Quel est l'avis retenu : peut-on faire le pèlerinage à la place d'une personne vivante ?", choix: ["Non, que l'on soit payé ou non", "Oui, si c'est gratuit", "Oui, si elle est riche", "Oui, si elle est malade"], bonne: 0, explication: "« وَالْمُعْتَمَدُ مَنْعُ النِّيَابَةِ عَنْ الْحَيِّ مُطْلَقًا » (al-Dasūqī)." },
+      { q: "Celui qui ne pourra plus jamais partir : que doit-il ?", choix: ["Il doit payer un pèlerin", "Il doit jeûner un mois", "Il doit envoyer son fils", "Rien : il n'a pas cette obligation"], bonne: 3, explication: "« الْعَاجِزَ لَا فَرِيضَةَ عَلَيْهِ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : le père d'Ulrich, très âgé, ne peut plus voyager. Ulrich veut faire quelque chose pour lui qui soit accepté sans aucun désaccord. Que choisit-il ?", choix: ["Un pèlerinage fait à sa place", "Une aumône et une invocation", "Une prière rituelle faite à sa place", "Un contrat avec un guide"], bonne: 1, explication: "« وَمِنْهَا مَا يَقْبَلُهَا إجْمَاعًا كَالدُّعَاءِ وَالصَّدَقَةِ » (at-Tawḍīḥ, par al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "2–3" },
+    alertes: [
+      "D'autres écoles ont un avis différent sur le pèlerinage pour un parent malade : cette fiche expose seulement l'école malikite. Celui qui l'a déjà fait en suivant un savant n'a pas à s'inquiéter ; il peut lui en reparler.",
+      "Texte de Mawāhib (569/1111) : « عَدَمُ الْجَوَازِ الَّذِي يُكْرَهُ » ; lire « أَيْ يُكْرَهُ », « c'est-à-dire : déconseillé » (at-Tawḍīḥ) (n° 2089).",
+      "Texte d'al-Kharashī (91/650) : « وَالْإِكْرَاهُ », « et la contrainte » ; lire « وَإِلَّا كُرِهَ », « sinon, c'est déconseillé » (al-ʿAdawī, même page) (n° 2090). Le sens change.",
+      "Texte de ʿUlaysh (21614/735) : « مِنْ أَكْمَلِ الدُّنْيَا » ; lire « مِنْ أَكْلِ الدُّنْيَا », « gagner sa vie avec un acte fait pour l'au-delà » (Mawāhib, al-Dasūqī) (n° 2091). Le sens change.",
+      "Texte de ʿUlaysh (21614/736) : « وَالْمَغْصُوبُ », « ce qui est usurpé » ; lire « وَالْمَعْضُوبُ », « l'infirme » : la définition qui suit le montre (n° 2092). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 18 (Shamela 21604, page 568) ; témoins : al-Kharashī et al-ʿAdawī (91/650) ; al-Mawwāq (21611/1115) ; ʿUlaysh (21614/735–736) ; at-Tawḍīḥ (14442/994–995)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-27c",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 27,
+    titre: "Partir pour un autre avant d'avoir fait son propre pèlerinage",
+    titre_ar: "كَبَدْءِ مُسْتَطِيعٍ بِهِ عَنْ غَيْرِهِ",
+    objectif: "Savoir par qui commencer : soi, ou les autres.",
+    matn: "كَبَدْءِ مُسْتَطِيعٍ بِهِ عَنْ غَيْرِهِ",
+    regle_pratique: "Tu n'as pas encore fait ton pèlerinage et tu peux partir ? Commence par le tien. Partir d'abord pour un autre est interdit selon l'avis le plus fort, car on n'attend pas pour s'acquitter du sien.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Celui qui l'a fait quand même : cela vaut pour l'autre, d'après Mālik, qui n'aimait pas cela. Son propre pèlerinage reste à faire."
+    },
+    explication: "Un défunt a demandé un pèlerinage dans son testament, et sa famille pense à toi. C'est un honneur. Mais une question vient d'abord : as-tu fait le tien ? Khalīl répond : partir pour un autre avant soi est déconseillé. Il parle comme ceux qui permettent d'attendre. Or l'avis le plus fort est que l'on n'attend pas : dès que tu peux, tu pars pour toi. Prendre ta première occasion pour quelqu'un d'autre, c'est retarder ton propre rendez-vous. Et celui qui n'a pas les moyens de faire le sien ? Il n'est pas en retard. S'il part pour un autre, gratuitement et en se donnant du mal, on ne le lui reproche pas.",
+    aqwal: [
+      { auteur: "Al-Kāfī (par al-Mawwāq)", avis: "On ne fait pas le pèlerinage pour un autre avant de l'avoir fait pour soi. Si c'est fait, cela compte pour l'autre selon Mālik, qui n'aimait pas cela.", statut: "non_precise" },
+      { auteur: "Mālik (al-Moudawwana, par al-Dasūqī)", avis: "Quand un défunt l'a demandé, je préfère que l'envoyé soit quelqu'un qui a déjà fait le pèlerinage.", statut: "non_precise" },
+      { auteur: "Ashhab (par at-Tawḍīḥ)", avis: "On peut engager quelqu'un qui ne l'a jamais fait, s'il n'a pas les moyens de partir pour lui-même. S'il les a, cela ne convient pas.", statut: "non_precise" }
+    ],
+    muatamad: "Contre la lettre de Khalīl : « وَالرَّاجِحُ الْحُرْمَةُ بِنَاءً عَلَى الْفَوْرِ », l'avis le plus fort est l'interdiction, parce que le pèlerinage se fait sans attendre (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui a déjà fait le sien peut partir pour un autre, sans être payé : ce n'est pas déconseillé (al-Dasūqī, al-ʿAdawī)."
+    ],
+    divergences: [
+      "Pour qui part-on, ici ? Aṭ-Ṭafī et al-Bannānī : pour un défunt qui l'a demandé, puisque l'on ne part pas pour un vivant. Al-Dasūqī trouve que la phrase peut aussi viser celui qui part de lui-même, sans qu'on l'envoie."
+    ],
+    exemple: "« On a pensé à toi pour le pèlerinage de grand-père », annonce la tante. Anatole rougit de plaisir. Puis il compte sur ses doigts. « J'ai économisé, tu sais. J'allais partir cette année. Pour la première fois. » La tante repose sa tasse. « Pour toi ? » « Pour moi. » Elle réfléchit à peine. « Alors va, et reviens nous raconter. Grand-père attendait toujours que les autres soient servis avant lui. »",
+    erreurs_frequentes: [
+      "Se croire généreux en passant après les autres, quand on doit encore son propre pèlerinage.",
+      "Croire qu'en partant pour un autre, on s'acquitte aussi du sien."
+    ],
+    termes: [
+      { ar: "فَوْر", translit: "fawr", def: "Immédiateté : faire une chose aussitôt, sans délai." },
+      { ar: "حَجَّةُ الْإِسْلَامِ", translit: "hajjatou l-islâm", def: "Le pèlerinage obligatoire, celui que l'on doit une fois dans sa vie." },
+      { ar: "صَرُورَة", translit: "saroûra", def: "Personne qui n'a encore jamais fait le pèlerinage." }
+    ],
+    quiz: [
+      { q: "Tu peux partir et tu n'as jamais fait le pèlerinage. Pour qui pars-tu d'abord ?", choix: ["Pour ton voisin", "Pour celui qui paie le mieux", "Pour toi", "Pour un ami défunt"], bonne: 2, explication: "« لَا يَحُجُّ عَنْ غَيْرِهِ حَتَّى يَحُجَّ عَنْ نَفْسِهِ » (al-Kāfī, par al-Mawwāq)." },
+      { q: "Pourquoi l'avis le plus fort est-il l'interdiction ?", choix: ["Parce que le pèlerinage se fait sans attendre", "Parce que la route est dangereuse", "Parce que l'argent est interdit", "Parce qu'il faut être deux"], bonne: 0, explication: "« وَالرَّاجِحُ الْحُرْمَةُ بِنَاءً عَلَى الْفَوْرِ » (al-Dardīr)." },
+      { q: "Mise en situation : Dorothée a fait son pèlerinage obligatoire il y a cinq ans. Une amie est morte en demandant un pèlerinage dans son testament. Dorothée propose de partir pour elle, sans être payée. Qu'en dit-on ?", choix: ["C'est interdit", "Elle doit refaire le sien avant", "Il faut d'abord qu'elle soit payée", "Ce n'est pas déconseillé"], bonne: 3, explication: "« بَعْدَ سُقُوطِ الْحَجِّ عَنْ ذَلِكَ الْمُتَطَوِّعِ لَا يُكْرَهُ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "3" },
+    alertes: [
+      "Cette phrase de Khalīl n'est pas relevée dans le « ص » de Mawāhib. La fiche suit al-Dardīr et les témoins.",
+      "Texte de ʿUlaysh (21614/736) : « وَإِلَّا فَهُوَ مُحْرِمٌ », « sinon, il est en état de pèlerinage » ; lire « مُحَرَّمٌ », « sinon, c'est interdit » (al-Dardīr) (n° 2093). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 18 (Shamela 21604, page 568) ; témoins : al-Kharashī et al-ʿAdawī (91/650) ; al-Mawwāq (21611/1115) ; ʿUlaysh (21614/736) ; at-Tawḍīḥ (14442/996)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-28",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 28,
+    titre: "Se faire payer pour un acte d'adoration est déconseillé",
+    titre_ar: "وَإِجَارَةِ نَفْسِهِ",
+    objectif: "Savoir ce que l'école pense d'un salaire pour un acte d'adoration.",
+    matn: "وَإِجَارَةِ نَفْسِهِ",
+    regle_pratique: "Il est déconseillé de se faire payer pour un acte d'adoration, comme le pèlerinage d'un autre. Un travail ordinaire vaut mieux. Deux exceptions connues : enseigner le Coran et faire l'appel à la prière.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Si le contrat est signé, il engage : l'envoyé doit tenir parole."
+    },
+    explication: "Mālik a une phrase restée célèbre : mouler des briques, couper du bois, conduire des chameaux, j'aime mieux cela que d'adorer Dieu contre un salaire. Il ne méprise pas l'argent. Il aime les choses à leur place. Un métier nourrit, et il n'y a aucune honte à cela. Une adoration se donne, et l'on attend sa récompense ailleurs. Quand on mêle les deux, on ne sait plus très bien pourquoi l'on est parti. Est-ce un péché ? Non : c'est déconseillé. Mais attention à celui qui doit encore son propre pèlerinage et qui peut partir : pour lui, l'avis le plus fort est l'interdiction (fiche 27c).",
+    aqwal: [
+      { auteur: "Mālik (par al-Kharashī)", avis: "Mouler des briques, porter du bois ou conduire des chameaux vaut mieux qu'une œuvre pour Dieu faite contre un salaire. Depuis le temps du Prophète, rien ne nous est parvenu de quelqu'un, à Médine, qui aurait fait le pèlerinage pour un autre.", statut: "non_precise" },
+      { auteur: "Khalīl (at-Tawḍīḥ, par al-Dasūqī)", avis: "L'avis le plus répandu : c'est déconseillé. Prendre un salaire pour une adoration n'est pas dans les habitudes des gens de bien.", statut: "mashhur" },
+      { auteur: "Avis rapporté sans attribution (par al-Kharashī)", avis: "C'est permis. Al-Kharashī suppose que l'on y voit une façon de s'entraider dans le bien.", statut: "shadh" }
+    ],
+    muatamad: "Confirmé : déconseillé « فِي عَمَلٍ لِلَّهِ تَعَالَى حَجًّا، أَوْ غَيْرَهُ », pour tout acte fait pour Dieu, pèlerinage ou autre. Pour celui qui peut partir et n'a pas fait le sien, « وَالرَّاجِحُ الْحُرْمَةُ », l'avis le plus fort est l'interdiction (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Enseigner le Coran aux enfants, faire l'appel à la prière : le salaire est permis, d'un commun accord (al-Dasūqī).",
+      "Si celui qui paie n'avait pas le droit de le faire (fiche 27), celui qui accepte l'argent n'en a pas le droit non plus (al-ʿAdawī, ʿUlaysh)."
+    ],
+    divergences: [
+      "At-Tawḍīḥ, Ibn al-Ḥājib et Ibn ʿAbd as-Salām rattachent cette phrase au testament : même quand on exécute le vœu d'un défunt, se faire engager reste déconseillé (al-Dasūqī)."
+    ],
+    exemple: "Deux propositions sont arrivées le même jour. La première : remplacer un pèlerin, bien payé. La seconde : remplacer Marcellin, le maçon, trois semaines, dos en compote garanti. Bastien pose les deux lettres côte à côte. Le samedi suivant, il est couvert de poussière de la tête aux pieds. « Tu ne regrettes pas ? » demande Marcellin. Bastien s'essuie le front. « Demande-le à mon dos. Moi, non. »",
+    erreurs_frequentes: [
+      "Faire du pèlerinage des autres un métier comme un autre.",
+      "Reprocher son salaire à celui qui enseigne le Coran : il est permis."
+    ],
+    termes: [
+      { ar: "إِجَارَة", translit: "ijâra", def: "Louage de services : contrat par lequel on engage quelqu'un pour un travail contre un salaire." },
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." },
+      { ar: "أَجِير", translit: "ajîr", def: "Salarié : celui qui travaille pour un autre contre un paiement." }
+    ],
+    quiz: [
+      { q: "Que dit l'avis le plus répandu de celui qui se fait payer pour le pèlerinage d'un autre ?", choix: ["C'est obligatoire", "C'est déconseillé", "C'est le meilleur métier", "C'est recommandé"], bonne: 1, explication: "« الْمَشْهُورُ كَرَاهَتُهُ » (at-Tawḍīḥ, par al-Dasūqī)." },
+      { q: "Pour quel travail le salaire est-il permis, d'un commun accord ?", choix: ["Prier à la place d'un autre", "Jeûner à la place d'un autre", "Faire les tours de la Kaʿba pour un vivant", "Enseigner le Coran aux enfants"], bonne: 3, explication: "« لِجَوَازِ الْإِجَارَةِ عَلَيْهِمَا اتِّفَاقًا » (al-Dasūqī) : cela, et l'appel à la prière." },
+      { q: "Mise en situation : Lambert a déjà fait son pèlerinage. Il a signé un contrat pour partir au nom d'un défunt, puis il apprend que c'est déconseillé. Que fait-il ?", choix: ["Il tient parole", "Il part sans prévenir", "Il garde l'argent et reste chez lui", "Il envoie un enfant"], bonne: 0, explication: "« تَلْزَمُهُ إنْ وَقَعَتْ » (al-Kharashī) : une fois signé, le contrat engage." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "3" },
+    alertes: [
+      "Texte de Mawāhib (569/1112) : « وَإِجَارَةٌ لِنَفْسِهِ » ; lire « وَإِجَارَةِ نَفْسِهِ » (al-Dardīr, al-Mawwāq, ʿUlaysh) (n° 1987).",
+      "Texte d'al-Mawwāq (21611/1115–1116) : « فِي سُوقِ الْإِبِلِ », « au marché des chameaux » ; lire « سَوْقِ الْإِبِلِ », « conduire les chameaux » (al-Kharashī, al-Dasūqī, at-Tawḍīḥ) (n° 2094). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 18 (Shamela 21604, page 568) ; témoins : al-Kharashī et al-ʿAdawī (91/650) ; al-Mawwāq (21611/1115–1116) ; ʿUlaysh (21614/736) ; at-Tawḍīḥ (14442/996)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-29",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 29,
+    titre: "Si le défunt a demandé un pèlerinage dans son testament, on le paie, dans la limite du tiers",
+    titre_ar: "وَنَفَذَتْ الْوَصِيَّةُ بِهِ مِنْ الثُّلُثِ",
+    objectif: "Savoir ce que l'on fait d'un testament qui demande un pèlerinage.",
+    matn: "وَنَفَذَتْ الْوَصِيَّةُ بِهِ مِنْ الثُّلُثِ",
+    regle_pratique: "Le défunt a demandé un pèlerinage dans son testament ? On le fait faire, en payant sur le tiers de ses biens au plus. S'il n'a rien demandé, la famille n'y est pas obligée, même s'il ne l'avait jamais fait.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Le tiers ne suffit pas à payer ce pèlerinage et un don d'argent demandé aussi : voir l'explication."
+    },
+    explication: "C'est étonnant. L'école n'aime pas que l'on parte pour un autre, et pourtant elle exécute ce testament ! Pourquoi ? D'autres savants, comme ash-Shāfiʿī, permettent d'envoyer quelqu'un pour un pèlerinage en plus. L'école en tient compte : ce que le défunt a demandé n'est pas une folie, on le respecte. Mais dans la limite du tiers, comme tout testament. Et s'il a demandé aussi de donner une somme à quelqu'un, et qu'il n'y a pas assez pour les deux ? Pour Ibn Rushd, on donne d'abord la somme : ce don est une bonne action sans aucun doute, le pèlerinage pour un autre est discuté. Dans la Moudawwana, on partage si le défunt n'avait jamais fait le pèlerinage.",
+    aqwal: [
+      { auteur: "Al-Moudawwana (par al-Ḥaṭṭāb)", avis: "On exécute ce testament, sur le tiers. C'est l'avis le plus répandu.", statut: "mashhur" },
+      { auteur: "Ibn Kināna (par al-Ḥaṭṭāb)", avis: "On ne l'exécute pas : un testament ne rend pas permis ce qui est interdit. La somme sert à acheter des bêtes à sacrifier.", statut: "non_precise" },
+      { auteur: "Ashhab (par al-Ḥaṭṭāb)", avis: "S'il n'avait jamais fait le pèlerinage, on paie sur tous ses biens, avant le partage.", statut: "non_precise" },
+      { auteur: "Mālik (al-ʿOutbiyya, par al-Ḥaṭṭāb)", avis: "Entre un don d'argent et le pèlerinage obligatoire, on commence par le pèlerinage.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : on l'exécute sur le tiers, que le défunt ait déjà fait le pèlerinage ou non, « سَمَّى مَالًا، أَوْ ثُلُثًا، أَوْ أَطْلَقَ », qu'il ait fixé une somme, le tiers, ou rien (al-Dardīr). Face à un don d'argent, si le tiers ne suffit pas, le don passe d'abord (al-Dasūqī, qui suit Ibn Rushd).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Si le défunt n'a rien demandé, personne n'est obligé de payer. L'avis contraire, que laissait entendre Ibn al-Ḥājib, est inconnu : Ibn ʿArafa le rejette (al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Al-ʿAdawī relève une difficulté : Ibn Kināna parle de « ce qui est interdit », alors qu'al-Ḥaṭṭāb et al-Kharashī parlent de « déconseillé ». Pour lui, l'avis juste est l'interdiction, et l'on exécute quand même le testament pour tenir compte du désaccord."
+    ],
+    exemple: "Le notaire a fini de lire. « Et un pèlerinage », répète Solange. « Papa ? Il ne parlait jamais de religion. » Son frère regarde ses mains. « Il m'en parlait, à moi. Il disait qu'il avait trop attendu. » Le notaire tourne une page. « Le tiers suffit largement. » Solange se tait un moment. « Alors on le fait bien, dit-elle. On choisit quelqu'un qui priera pour lui sans regarder l'heure. »",
+    erreurs_frequentes: [
+      "Croire que les enfants doivent payer un pèlerinage que le défunt n'a jamais demandé.",
+      "Dépasser le tiers, au détriment des héritiers, sans leur accord."
+    ],
+    termes: [
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." },
+      { ar: "ثُلُث", translit: "thoulouth", def: "Le tiers des biens du défunt : la part sur laquelle on exécute son testament." },
+      { ar: "صَرُورَة", translit: "saroûra", def: "Personne qui n'a encore jamais fait le pèlerinage." }
+    ],
+    quiz: [
+      { q: "Le défunt a demandé un pèlerinage dans son testament. Sur quel argent le paie-t-on ?", choix: ["Sur l'argent des voisins", "Sur le salaire de ses enfants", "Sur le tiers de ses biens au plus", "Sur la zakât"], bonne: 2, explication: "« وَنَفَذَتْ الْوَصِيَّةُ بِهِ مِنْ الثُّلُثِ » (Khalīl)." },
+      { q: "Il n'avait jamais fait le pèlerinage et n'a rien demandé. Sa famille doit-elle payer ?", choix: ["Oui, sur tous ses biens", "Non, elle n'y est pas obligée", "Oui, avant l'enterrement", "Oui, si elle est riche"], bonne: 1, explication: "« فَإِنْ لَمْ يُوصِ فَلَا يَلْزَمُ » (ʿUlaysh)." },
+      { q: "Mise en situation : le testament d'Edgar demande un pèlerinage et un don à une amie. Le tiers ne suffit que pour l'un des deux. Que fait-on d'abord, selon l'avis suivi par al-Dasūqī ?", choix: ["Le pèlerinage", "Rien du tout", "On tire au sort", "Le don à l'amie"], bonne: 3, explication: "« فَتُقَدَّمُ وَصِيَّةُ الْمَالِ عَلَى الْوَصِيَّةِ بِالْحَجِّ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "3" },
+    alertes: [
+      "Texte d'al-Dardīr : « وَنُفِّذَتْ » ; la fiche suit « وَنَفَذَتْ » (Mawāhib et les témoins) ; même sens (n° 1988).",
+      "Dans plusieurs livres (Mawāhib 569/1112, al-Kharashī 91/650, ʿUlaysh 21614/736), on lit « ضَرُورَة », « nécessité » ; lire « صَرُورَة », « celui qui n'a jamais fait le pèlerinage » (al-Dardīr, at-Tawḍīḥ) (n° 2095). Le sens change.",
+      "Pour un testament réel, on s'adresse à un notaire et à un savant : la fiche ne tranche aucun cas.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 19 (Shamela 21604, page 569) ; témoins : al-Kharashī et al-ʿAdawī (91/650) ; al-Mawwāq (21611/1116–1117) ; ʿUlaysh (21614/737) ; at-Tawḍīḥ (14442/995–996)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-30",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 30,
+    titre: "Un seul pèlerinage, ou plusieurs ? Cela dépend des mots du testament",
+    titre_ar: "وَحُجَّ عَنْهُ حِجَجٌ إنْ وَسِعَ وَقَالَ يُحَجُّ بِهِ لَا مِنْهُ وَإِلَّا فَمِيرَاثٌ",
+    objectif: "Comprendre comment un petit mot du testament change le nombre de pèlerinages.",
+    matn: "وَحُجَّ عَنْهُ حِجَجٌ إنْ وَسِعَ وَقَالَ يُحَجُّ بِهِ لَا مِنْهُ وَإِلَّا فَمِيرَاثٌ",
+    regle_pratique: "Le testament dit « avec le tiers de mes biens », et la somme est très grande ? On fait faire autant de pèlerinages qu'elle le permet. S'il dit « en prenant sur le tiers », on en fait faire un seul, et le reste revient aux héritiers.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "La somme correspond en gros à un seul pèlerinage : on en fait un, et le reste revient aux héritiers."
+    },
+    explication: "Deux petits mots, deux volontés. « Avec cet argent » : il donne tout, et l'on dépense tout. « En prenant sur cet argent » : il en donne une part, et une part suffit. Voilà pourquoi on lit un testament lentement. Il faut aussi regarder la somme. « Avec le tiers », et ce tiers paierait dix voyages ? Il ne pensait sûrement pas à un seul : on continue jusqu'au dernier sou. Mais si le tiers ressemble au prix d'un voyage, et que l'on en trouve un moins cher, on n'en fait pas deux pour autant. Il pensait à un seul.",
+    aqwal: [
+      { auteur: "Ibn Rushd (« avec le tiers », par al-Mawwāq)", avis: "Le tiers est très grand : on le dépense entièrement en pèlerinages, et rien ne revient aux héritiers.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (« sur le tiers », par al-Mawwāq)", avis: "Un seul pèlerinage, même si le tiers est très grand : « sur » veut dire une partie.", statut: "non_precise" },
+      { auteur: "Ibn Rushd (aucune précision, par al-Mawwāq)", avis: "Il a dit seulement : « Faites le pèlerinage pour moi. » Un seul, ou plusieurs ? Cela dépend d'une question : un ordre demande-t-il que l'on répète l'acte ?", statut: "non_precise" },
+      { auteur: "Ibn al-Mawwāz (par ʿUlaysh)", avis: "Il trouve bien de tout mettre dans un seul pèlerinage.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : plusieurs pèlerinages s'il a dit « avec » et que le tiers les permet ; s'il a dit « sur », « فَحَجَّةٌ وَاحِدَةٌ لِأَنَّ مِنْ لِلتَّبْعِيضِ », un seul, car ce mot désigne une partie (al-Dardīr). Il faut une somme vraiment grande, « كَثْرَتُهُ جِدًّا » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "On part du pays du défunt. À la fin, il reste une petite somme, trop faible pour ce trajet : on fait partir quelqu'un d'aussi loin qu'elle le permet, même de La Mecque (Ibn Rushd, par al-Dasūqī).",
+      "Tous la même année, ou une année après l'autre ? Al-ʿAdawī pense : la même année (al-Dasūqī)."
+    ],
+    divergences: [],
+    exemple: "« Avec, ou sur ? » Le vieux juriste a posé la question trois fois. Aliénor remonte ses lunettes et relit la page. « Avec le tiers de mes biens. » Il sort une calculatrice, l'éteint, la rallume. « Votre grand-père était dans l'huile d'olive, c'est cela ? » « Oui. Toute sa vie. » « Alors il va falloir trouver onze personnes. » Aliénor s'assoit. « Il a toujours vu grand », dit-elle enfin.",
+    erreurs_frequentes: [
+      "Lire un testament trop vite, sans s'arrêter sur les petits mots.",
+      "Faire deux pèlerinages au rabais avec une somme prévue pour un seul."
+    ],
+    termes: [
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." },
+      { ar: "ثُلُث", translit: "thoulouth", def: "Le tiers des biens du défunt : la part sur laquelle on exécute son testament." },
+      { ar: "وَارِث", translit: "wârith", def: "Héritier : celui à qui revient une part des biens du défunt." }
+    ],
+    quiz: [
+      { q: "Le testament dit « avec le tiers de mes biens », et ce tiers est immense. Combien de pèlerinages fait-on faire ?", choix: ["Autant que la somme le permet", "Aucun", "Un seul", "Un par héritier"], bonne: 0, explication: "« وَحُجَّ عَنْهُ حِجَجٌ إنْ وَسِعَ وَقَالَ يُحَجُّ بِهِ » (Khalīl)." },
+      { q: "Le testament dit « en prenant sur le tiers ». Combien ?", choix: ["Dix", "Autant que possible", "Un seul", "Un tous les ans"], bonne: 2, explication: "« فَحَجَّةٌ وَاحِدَةٌ لِأَنَّ مِنْ لِلتَّبْعِيضِ » (al-Dardīr)." },
+      { q: "Mise en situation : Blaise a laissé « le tiers de ses biens » pour un pèlerinage. Ce tiers est à peu près le prix d'un voyage. On trouve un envoyé un peu moins cher. Que devient la différence ?", choix: ["On la met de côté pour un second pèlerinage", "Elle revient aux héritiers", "L'envoyé la garde sans rien dire", "On la jette"], bonne: 1, explication: "« كَانَ الزَّائِدُ مِيرَاثًا » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "3" },
+    alertes: [
+      "Texte de Mawāhib (569/1112) : « حُجَجٌ », « des arguments » ; ʿUlaysh : « وَحَجَّ » ; al-Kharashī : « إنَّ وَسَّعَ » ; lire « وَحُجَّ عَنْهُ حِجَجٌ إنْ وَسِعَ », « des pèlerinages » (al-Dardīr) (n° 1989). Le sens change.",
+      "Texte d'al-Mawwāq (21611/1117) : « وَلَوْ مِنْ مِلْكِهِ », « même de sa propriété » ; lire « وَلَوْ مِنْ مَكَّةَ », « même de La Mecque » (al-Dasūqī, qui le cite) (n° 2096). Le sens change.",
+      "Texte d'al-Mawwāq (21611/1117) : « الْأَمْرَ الْمُعَلَّقَ », « l'ordre soumis à une condition » ; lire « الْمُطْلَقَ », « l'ordre sans précision » (même phrase, plus loin) (n° 2097). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 19 (Shamela 21604, page 569) ; témoins : al-Kharashī et al-ʿAdawī (91/650–651) ; al-Mawwāq (21611/1117) ; ʿUlaysh (21614/737)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-03-31",
+    kitab: "haj", bab: "01", fasl: "03", ordre: 31,
+    titre: "L'argent qui reste revient aux héritiers",
+    titre_ar: "كَوُجُودِهِ بِأَقَلَّ أَوْ تَطَوَّعَ غَيْرٌ",
+    objectif: "Savoir à qui revient l'argent que l'on n'a pas dépensé.",
+    matn: "كَوُجُودِهِ بِأَقَلَّ أَوْ تَطَوَّعَ غَيْرٌ",
+    regle_pratique: "Le défunt avait fixé une somme, et l'on trouve quelqu'un pour moins cher ? La différence revient aux héritiers. Quelqu'un part gratuitement ? Toute la somme leur revient.",
+    qualification: {
+      hukm: "wajib",
+      nature: "autre",
+      effet_si_omis: "Deux cas à part : il a dit « avec cette somme », sans parler d'un seul pèlerinage (fiche 32) ; il voulait donner toute la somme à une personne précise (fiche 32b)."
+    },
+    explication: "Cent pour le voyage, écrivait-il. On trouve un homme sérieux pour cinquante. Que faire des cinquante autres ? Les mettre dans la poche de l'envoyé ? Les donner à qui l'on veut ? Ni l'un, ni l'autre. Le défunt voulait un pèlerinage, et il l'a eu. Ce qui reste n'était pas pour le pèlerinage : c'est à la famille. Et si un ami dit : « Gardez votre argent, je pars pour lui » ? Alors le pèlerinage est fait, et rien n'est dépensé. Toute la somme revient aux héritiers. Personne ne s'est enrichi en cachette, et le défunt a ce qu'il voulait.",
+    aqwal: [
+      { auteur: "Al-Moudawwana (par al-Mawwāq)", avis: "Il avait dit : « Faites le pèlerinage pour moi avec ces quarante dinars. » On paie les frais de l'envoyé, et il en reste vingt : il les rend aux héritiers.", statut: "non_precise" },
+      { auteur: "Al-Qarāfī (par al-Mawwāq)", avis: "Quelqu'un part sans être payé : d'après la règle d'Ibn al-Qāsim, l'argent revient à l'héritage.", statut: "non_precise" },
+      { auteur: "Ashhab (par ʿUlaysh)", avis: "Si le défunt avait désigné l'envoyé, la différence est pour lui. Sinon, elle sert à d'autres pèlerinages.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « فَيَرْجِعُ الْبَاقِي فِي الْأُولَى وَالْكُلُّ فِي الثَّانِيَةِ مِيرَاثًا », le reste dans le premier cas, le tout dans le second, reviennent à l'héritage (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Même règle que pour un autre testament : il avait laissé cent pour acheter et libérer un esclave, on l'a eu pour quatre-vingts, le reste revient à l'héritage (Mālik, par al-Mawwāq ; droit ancien)."
+    ],
+    divergences: [
+      "Al-Ḥaṭṭāb limite la règle au défunt qui n'a désigné personne. Al-Dardīr et al-Kharashī l'appliquent même s'il avait désigné quelqu'un, tant que l'on ne comprend pas qu'il voulait lui donner toute la somme."
+    ],
+    exemple: "Sur la table, un petit tas de billets que personne n'attendait. « Il en reste la moitié », dit Ambroise, l'envoyé, en refermant son sac. « Et vous n'avez rien gardé ? » s'étonne la veuve. « On avait dit un prix. C'était le mien. » Elle partage les billets en quatre, un tas par enfant. Le plus petit regarde le sien. « C'est papa qui nous l'envoie ? » Ambroise lace ses chaussures sans lever la tête.",
+    erreurs_frequentes: [
+      "Garder la différence sans rien dire à la famille.",
+      "Donner à l'envoyé toute la somme, alors que le défunt n'avait pas voulu la lui offrir."
+    ],
+    termes: [
+      { ar: "وَارِث", translit: "wârith", def: "Héritier : celui à qui revient une part des biens du défunt." },
+      { ar: "وَصِيَّة", translit: "wasiyya", def: "Testament : ce que l'on demande de faire après sa mort, sur le tiers de ses biens au plus." },
+      { ar: "إِجَارَةُ الْبَلَاغِ", translit: "ijâratou l-balâgh", def: "Contrat où l'on paie au pèlerin envoyé ses frais, à l'aller et au retour." }
+    ],
+    quiz: [
+      { q: "Le défunt avait fixé cent pour un pèlerinage. On trouve un envoyé pour cinquante. À qui va le reste ?", choix: ["À l'envoyé", "À la mosquée", "Au notaire", "Aux héritiers"], bonne: 3, explication: "« كَوُجُودِهِ بِأَقَلَّ » (Khalīl) : là aussi, le reste revient à l'héritage." },
+      { q: "Quelqu'un part gratuitement pour le défunt. Que devient la somme ?", choix: ["Elle revient en entier aux héritiers", "Elle paie un second pèlerin", "On la rend à la banque", "Elle est perdue"], bonne: 0, explication: "« وَالْكُلُّ فِي الثَّانِيَةِ مِيرَاثًا » (al-Dardīr)." },
+      { q: "Mise en situation : Edwige exécute le testament de son oncle. Il voulait un seul pèlerinage, pour une somme fixée, sans nommer personne. L'envoyé a demandé moins. Que fait-elle de la différence ?", choix: ["Elle la garde pour sa peine", "Elle l'offre à l'envoyé", "Elle la rend aux héritiers", "Elle paie un voyage de plus"], bonne: 2, explication: "« فَلْيَرُدَّ إلَى الْوَرَثَةِ مَا فَضَلَ » (al-Moudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "4" },
+    alertes: [
+      "Texte de Mawāhib : « أَوْ تَطَوُّعِ غَيْرٍ » ; la fiche suit « أَوْ تَطَوَّعَ غَيْرٌ » (al-Dardīr, al-Mawwāq, ʿUlaysh) ; même sens.",
+      "Texte d'al-Mawwāq (21611/1117) : « بِوُجُودِهِ بِأَقَلَّ » ; lire « كَوُجُودِهِ » (Mawāhib, al-Dardīr, ʿUlaysh) (n° 2098).",
+      "Texte de ʿUlaysh (21614/738) : « يَكُونُ لَلْأَجِيرَانِ عَيْنُهُ » ; lire « يَكُونُ لِلْأَجِيرِ إنْ عَيَّنَهُ », « elle est pour l'envoyé, s'il l'a désigné » (même page, plus loin) (n° 2099). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 19 (Shamela 21604, page 569) ; témoins : al-Kharashī et al-ʿAdawī (91/651) ; al-Mawwāq (21611/1117–1118) ; ʿUlaysh (21614/737–738) ; at-Tawḍīḥ (14442/1005–1006)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-359 */
+  /* FIN-UNITE-360 */
 ]);
