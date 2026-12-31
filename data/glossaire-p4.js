@@ -1,4 +1,4 @@
-/* Données — Glossaire global, partie 4 — v1.36 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.37 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
@@ -36,7 +36,8 @@
    v1.33 : 2 termes de l'unité 397 (haj-01-13-16, -18).
    v1.34 : 3 termes de l'unité 402 (haj-01-15-01, -04, -06).
    v1.35 : 2 termes de l'unité 403 (haj-01-15-09, -12).
-   v1.36 : 2 termes de l'unité 405 (haj-01-15-25, -30). */
+   v1.36 : 2 termes de l'unité 405 (haj-01-15-25, -30).
+   v1.37 : 4 termes de l'unité 406 (haj-01-16-03, -04, -08). */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -159,6 +160,11 @@ App.data.ajouterTermes([
   { ar: "الِاسْتِظْلَالُ", translit: "al-istizlâl", def: "Se mettre à l'ombre." },
   /* Unité 405 */
   { ar: "هِمْيَان", translit: "himyân", def: "Ceinture creuse, comme une bourse, où l'on range son argent." },
-  { ar: "قُطْن", translit: "qoutn", def: "Coton." }
+  { ar: "قُطْن", translit: "qoutn", def: "Coton." },
+  /* Unité 406 */
+  { ar: "طِيب", translit: "tîb", def: "Parfum." },
+  { ar: "رَيْحَان", translit: "rayhân", def: "Basilic, et plus largement plante qui sent bon." },
+  { ar: "عُصْفُر", translit: "ʿousfour", def: "Carthame : plante dont on tire une teinture jaune ou rouge." },
+  { ar: "مِرْآة", translit: "mir'ât", def: "Miroir." }
 /* FIN-GLOSSAIRE */
 ]);

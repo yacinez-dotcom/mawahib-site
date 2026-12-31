@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 13 — v1.2
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 13 — v1.3
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p12.js — haj-01-15 (les vêtements, l'ombre, les pansements), à partir de la fiche 9.
@@ -11,7 +11,10 @@
           ce soit permis » est de Khalīl (at-Tawḍīḥ, 14442/1159), cité par al-Ḥaṭṭāb, et non d'al-Ḥaṭṭāb.
    v1.2 : unité 405 — haj-01-15-25 à -32 et la synthèse haj-01-15-syn (Mawāhib, t. 3, p. 146–147 ;
           al-Dardīr / al-Dasūqī, t. 2, p. 58–59) (2026-12-31) ; n° 2501 à 2505 ; témoins : al-Kharashī et al-ʿAdawī (91/703),
-          al-Mawwāq (21611/1247–1249), ʿUlaysh (21614/832–833), at-Tawḍīḥ (14442/1159–1162). */
+          al-Mawwāq (21611/1247–1249), ʿUlaysh (21614/832–833), at-Tawḍīḥ (14442/1159–1162).
+   v1.3 : unité 406 — haj-01-16-01 à -08 (Mawāhib, t. 3, p. 147–155 ; al-Dardīr / al-Dasūqī, t. 2, p. 59–60)
+          (2026-12-31) ; n° 2506 à 2511 ; témoins : al-Kharashī et al-ʿAdawī (91/703–705), al-Mawwāq (21611/1249–1252),
+          ʿUlaysh (21614/833–837), at-Tawḍīḥ (14442/1160, 1164–1173). */
 App.data.ajouterFiches([
   /* Unité 403 — haj-01-15-09 à -16 : travailler, se chausser, s'abriter, l'ongle cassé, la chemise et le pantalon */
   {
@@ -1198,6 +1201,391 @@ App.data.ajouterFiches([
       { q: "Mise en situation : un homme blessé à la tête a besoin d'un bandage. Que fait-il ?", choix: ["Il attend la fin du pèlerinage", "Il le met et ne doit rien", "Il le met et donne une compensation", "Il arrête son pèlerinage"], bonne: 2, explication: "« وَلَوْ جَازَ لِضَرُورَةٍ » (al-Dardīr) : permis, avec compensation. Fiche 27." }
     ],
     verification: "verifie"
+  },
+  /* Unité 406 — haj-01-16-01 à -08 : ce qui est déconseillé (argent au bras, oreiller, couleurs, parfums, ventouses, miroir) */
+  {
+    id: "haj-01-16-01",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 1,
+    titre: "Attacher son argent au bras ou à la cuisse",
+    titre_ar: "وَكُرِهَ شَدُّ نَفَقَتِهِ بِعَضُدِهِ أَوْ فَخِذِهِ",
+    objectif: "Savoir où il vaut mieux ne pas attacher son argent.",
+    matn: "وَكُرِهَ شَدُّ نَفَقَتِهِ بِعَضُدِهِ أَوْ فَخِذِهِ",
+    regle_pratique: "Homme, garde ta ceinture d'argent à la taille. L'attacher au bras, à la cuisse ou au mollet est déconseillé, mais tu ne dois rien.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Rien à payer si on le fait : c'est seulement déconseillé."
+    },
+    explication: "Nous entrons dans un nouveau pays, celui du « mieux vaut pas ». Ni interdit, ni compensation. Juste un sourcil qui se lève. Et la première chose, c'est ta ceinture ! On t'a permis de l'attacher à la taille, là où tout le monde la porte. Alors pourquoi irais-tu l'enrouler ailleurs ? Al-Ḥaṭṭāb a une belle façon de le dire : on te l'a accordée parce que tu en avais besoin, n'en fais donc pas autre chose. Une permission, c'est comme un prêt entre voisins. On rend l'échelle, on ne la repeint pas. Et si, dans ton pays, tous les hommes attachent leur argent au bras ? Alors le sourcil redescend.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par at-Tawḍīḥ)", avis: "C'est déconseillé, et il n'y a pas de compensation.", statut: "mashhur" },
+      { auteur: "Aṣbagh (par at-Tawḍīḥ, d'après al-Lakhmī)", avis: "Pour le bras, il doit une compensation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَكُرِهَ لِمُحْرِمٍ شَدُّ نَفَقَتِهِ بِعَضُدِهِ أَوْ فَخِذِهِ وَلَا فِدْيَةَ », c'est déconseillé, sans compensation (al-Dardīr). Pas même déconseillé si c'est l'habitude des gens (al-ʿAdawī, par al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "La taille, sous le tissu, est le seul endroit que Mālik ait vraiment ouvert (al-Dasūqī)."
+    ],
+    divergences: [
+      "Pour le bras : rien (l'avis le plus répandu), ou une compensation (Aṣbagh)."
+    ],
+    exemple: "Toussaint a vu trop de films. Il attache sa ceinture d'argent à sa cuisse, comme un cow-boy, et il traverse la chambre d'un pas lent. Mireille lève les yeux de sa valise. « Tu as mal à la jambe ? » « C'est ma sacoche. Personne n'ira la chercher là. » Il fait trois pas de plus, et la ceinture lui descend sur le genou. Il la remonte. Elle redescend. « À la taille, dit-elle. C'est mieux pour la règle, et c'est mieux pour nous tous. » Il soupire, il défait la boucle, il passe derrière le rideau. On l'entend marmonner : « Au moins, j'aurai essayé. »",
+    erreurs_frequentes: [
+      "Croire que « déconseillé » veut dire « interdit ».",
+      "Payer une compensation que personne ne demande."
+    ],
+    termes: [
+      { ar: "مِنْطَقَة", translit: "mintaqa", def: "Ceinture que l'on serre à la taille." },
+      { ar: "عَضُد", translit: "ʿadoud", def: "Bras, entre le coude et l'épaule." },
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." }
+    ],
+    quiz: [
+      { q: "Attacher son argent à la cuisse, en état de pèlerinage :", choix: ["Est déconseillé", "Est interdit", "Est recommandé", "Annule le pèlerinage"], bonne: 0, explication: "« وَكُرِهَ شَدُّ نَفَقَتِهِ بِعَضُدِهِ أَوْ فَخِذِهِ » (Khalīl)." },
+      { q: "Que doit-on si on l'a fait ?", choix: ["Une compensation", "Une bête", "Un jour de jeûne", "Rien"], bonne: 3, explication: "« وَلَا فِدْيَةَ » (al-Dardīr)." },
+      { q: "Mise en situation : Toussaint demande où mettre sa ceinture d'argent. Que lui réponds-tu ?", choix: ["« Autour du mollet »", "« À la taille, sur la peau, sous le tissu »", "« Autour du bras »", "« Par-dessus le tissu »"], bonne: 1, explication: "« إِلَّا فِي شَدِّهَا فِي الْوَسَطِ تَحْتَ الْمِئْزَرِ » (al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "147" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 59 (Shamela 21604, page 609) ; témoins : al-Kharashī et al-ʿAdawī (91/703) ; al-Mawwāq (21611/1249) ; ʿUlaysh (21614/833–834) ; at-Tawḍīḥ (14442/1160)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-02",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 2,
+    titre: "Enfouir son visage dans un oreiller",
+    titre_ar: "وَكَبُّ رَأْسٍ عَلَى وِسَادَةٍ",
+    objectif: "Savoir comment poser sa tête pour dormir.",
+    matn: "وَكَبُّ رَأْسٍ عَلَى وِسَادَةٍ",
+    regle_pratique: "Dors avec un oreiller si tu veux, la joue posée dessus. Ce qui est déconseillé, c'est d'y enfoncer tout le visage, à plat ventre.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Rien à payer si on le fait."
+    },
+    explication: "Khalīl écrit « la tête », et tout le monde lui répond : tu voulais dire le visage. C'est vrai, dormir la tête sur un oreiller, on ne fait que ça ! Alors al-Ḥaṭṭāb prend sa défense, avec une patience d'ami : le mot tête, dit-il, désigne tout ce qui est au-dessus du cou, donc le visage aussi. Et l'on trouve la même façon de parler dans d'autres livres. Pourquoi décourager ce geste ? Pour certains, c'est un petit confort de trop. Pour al-Jazūlī, dormir sur le ventre n'est une bonne façon de dormir pour personne, pèlerin ou non. Alors tourne la tête. La joue sur l'oreiller, un œil encore ouvert, et bonne nuit.",
+    aqwal: [
+      { auteur: "Ibn al-Qāsim (par al-Mawwāq)", avis: "Il n'aime pas que le pèlerin mette la tête sur un oreiller à cause de la chaleur ; y poser la joue, pas de mal.", statut: "non_precise" },
+      { auteur: "al-Jazūlī (par al-Ḥaṭṭāb)", avis: "Dormir sur le visage est une mauvaise façon de dormir, celle des gens de l'Enfer.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : déconseillé, « كَبُّ رَأْسٍ أَيْ وَجْهٍ… عَلَى وِسَادَةٍ وَأَمَّا وَضْعُ خَدِّهِ عَلَيْهَا فَجَائِزٌ », pour le visage ; la joue, c'est permis (al-Dardīr). Pas seulement pour le pèlerin (al-ʿAdawī, par al-Dasūqī).",
+    tarjih_hattab: "D'après les mots d'al-Jazūlī, dormir sur le visage serait déconseillé à tout le monde, et pas seulement au pèlerin : al-Ḥaṭṭāb trouve cela juste.",
+    tanbihat: [],
+    divergences: [
+      "Déconseillé au seul pèlerin (sens apparent d'Ibn Rouchd et de Khalīl), ou à tous (al-Jazūlī, al-Ḥaṭṭāb, al-ʿAdawī)."
+    ],
+    exemple: "Arsène a retiré tous les oreillers du lit. Il les a empilés sur une chaise, avec respect, comme des objets dangereux. Il s'allonge à plat, la nuque raide, il fixe le plafond. « Qu'est-ce que tu fais ? » demande Delphine. « Je ne couvre pas ma tête. » « Un oreiller, c'est dessous. » Il réfléchit. C'est un argument. Elle lui en rend un, il y pose la nuque avec méfiance, puis il se tourne, il y pose la joue. Son visage change. « Oh », dit-il. « La joue, oui. Pas le nez dedans. » « Pas le nez », répète-t-il docilement. Dix secondes plus tard, il dort, et il ronfle.",
+    erreurs_frequentes: [
+      "Se priver d'oreiller en croyant qu'il couvre la tête.",
+      "S'inquiéter parce qu'on s'est réveillé à plat ventre : on ne doit rien."
+    ],
+    termes: [
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." }
+    ],
+    quiz: [
+      { q: "Poser la joue sur un oreiller :", choix: ["Est interdit", "Coûte une compensation", "Est permis", "Est déconseillé"], bonne: 2, explication: "« وَأَمَّا وَضْعُ خَدِّهِ عَلَيْهَا فَجَائِزٌ » (al-Dardīr)." },
+      { q: "Quel geste est déconseillé ?", choix: ["Enfoncer le visage dans l'oreiller", "Dormir sur le dos", "Dormir sur le côté", "Dormir sans oreiller"], bonne: 0, explication: "« وَكَبُّ رَأْسٍ عَلَى وِسَادَةٍ » (Khalīl) : ici, la tête veut dire le visage." },
+      { q: "Mise en situation : Arsène a dormi le visage dans l'oreiller toute la nuit. Que doit-il ce matin ?", choix: ["Une compensation", "Un jour de jeûne", "Une poignée de nourriture", "Rien"], bonne: 3, explication: "« وَلَا فِدْيَةَ فِي ذَلِكَ كُلِّهِ » (ʿUlaysh) : c'est seulement déconseillé." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "147" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 59 (Shamela 21604, page 609) ; témoins : al-Kharashī et al-ʿAdawī (91/704) ; al-Mawwāq (21611/1249) ; ʿUlaysh (21614/834)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-03",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 3,
+    titre: "Un tissu teint, pour celui que l'on imite",
+    titre_ar: "وَمَصْبُوغٌ لِمُقْتَدًى بِهِ",
+    objectif: "Savoir quelles couleurs porter en état de pèlerinage.",
+    matn: "وَمَصْبُوغٌ لِمُقْتَدًى بِهِ",
+    regle_pratique: "Le blanc est le meilleur. Le noir, le bleu et le vert sont permis aussi. Évite ce qui a été teint avec un parfum, comme le safran : c'est interdit. Et si les gens te prennent pour modèle, ne porte pas non plus une couleur qui y ressemble.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Rien pour une couleur qui ressemble seulement au safran. Un tissu teint au safran, lui, coûte une compensation."
+    },
+    explication: "ʿOumar voit Ṭalḥa, en état de pèlerinage, dans un vêtement de couleur. « Qu'est-ce que c'est que ça ? » Ṭalḥa se défend : ce n'est que de la terre rouge ! Et il a raison, la terre ne parfume rien. ʿOumar ne dit pas le contraire. Il répond, en substance : les gens vous regardent, vous. Un homme qui ne sait pas passera, il verra la couleur, il ne verra pas la terre, et demain il portera du safran en citant ton nom. Te voilà donc responsable de ce que les autres croient voir. C'est lourd, et c'est magnifique. Plus on te suit, moins tu t'appartiens. Personne ne te regarde ? Alors profite, tu es libre.",
+    aqwal: [
+      { auteur: "ʿOumar (par al-Ḥaṭṭāb, d'après al-Mouwaṭṭaʾ)", avis: "Vous êtes des modèles que les gens suivent : ne portez pas de ces vêtements teints.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Pas de mal à toutes les couleurs, sauf le rouge très fort du carthame qui déteint, et ce qui est teint au wars ou au safran.", statut: "non_precise" },
+      { auteur: "al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Le blanc est recommandé ; le bleu et le vert sont permis.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : déconseillé à celui que l'on imite, imam ou savant, si la couleur, sans parfum, « يُشْبِهُ ذَا الطِّيبِ », ressemble à celle d'un tissu parfumé, « خَوْفَ تَطَرُّقِ الْجَاهِلِ », de peur que l'ignorant n'aille plus loin (al-Dardīr). Au safran ou au wars : interdit à tous, avec une compensation (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb : quand on demande au savant de s'abstenir d'une chose permise qui prête à confusion, c'est une recommandation, pas une obligation.",
+    tanbihat: [
+      "Un rouge très fort, teint plusieurs fois au carthame, est interdit aux hommes et aux femmes selon l'avis le plus répandu, avec une compensation (al-Kharashī, al-ʿAdawī)."
+    ],
+    divergences: [
+      "Toute couleur autre que le blanc est déconseillée à celui que l'on imite, selon al-Qarāfī et le sens apparent d'at-Tilimsānī ; non, pour al-Dasūqī et al-Kharashī."
+    ],
+    exemple: "L'imam du groupe s'appelle Hippolyte, et il a une faiblesse : une grande étoffe jaune d'or, teinte sans parfum, il a vérifié trois fois. « Elle est permise », annonce-t-il à Sabine. « À moi, oui, dit-elle. Vous, regardez derrière. » Derrière, il y a onze personnes. Elles s'arrêtent quand il s'arrête. Un jeune homme a même noué ses sandales comme lui, avec le même nœud raté. Hippolyte contemple son étoffe, il la caresse une dernière fois du pouce. Puis il la plie, il sort la blanche. Le jeune homme fouille aussitôt dans son sac. « Vous voyez », murmure Sabine. « Hélas », dit-il, et il refait son nœud, bien cette fois.",
+    erreurs_frequentes: [
+      "Croire que seul le blanc est permis.",
+      "Porter un tissu teint au safran, parce qu'il ne sent presque rien."
+    ],
+    termes: [
+      { ar: "زَعْفَرَان", translit: "zaʿfarân", def: "Safran : épice jaune, qui sert aussi à teindre et à parfumer les étoffes." },
+      { ar: "عُصْفُر", translit: "ʿousfour", def: "Carthame : plante dont on tire une teinture jaune ou rouge." },
+      { ar: "وَرْس", translit: "wars", def: "Plante jaune du Yémen, employée comme teinture et comme parfum." }
+    ],
+    quiz: [
+      { q: "Quelle couleur est la meilleure ?", choix: ["Le vert", "Le blanc", "Le jaune", "Le noir"], bonne: 1, explication: "« وَالْمَذْهَبُ اسْتِحْبَابُ الْبَيَاضِ » (at-Tawḍīḥ, par al-Ḥaṭṭāb)." },
+      { q: "Pourquoi demander à un savant d'éviter une couleur permise ?", choix: ["Elle coûte trop cher", "Elle attire les insectes", "Les gens pourraient l'imiter et se tromper", "Elle est réservée aux rois"], bonne: 2, explication: "« خَوْفَ تَطَرُّقِ الْجَاهِلِ » (al-Dardīr)." },
+      { q: "Mise en situation : Sabine, que personne ne prend pour modèle, veut une robe verte, teinte sans parfum. Que lui dis-tu ?", choix: ["« C'est permis »", "« C'est interdit »", "« Une compensation »", "« Seulement la nuit »"], bonne: 0, explication: "« جَائِزٌ إذَا كَانَ أَزْرَقَ أَوْ أَخْضَرَ » (al-Lakhmī, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "147–151" },
+    alertes: [
+      "ʿUlaysh (21614/834) imprime « مُقَدَّم » (« avancé ») ; lire « مُفَدَّم », « teint très fort » (al-Ḥaṭṭāb, 569/1257) (n° 2506). Le sens change.",
+      "Texte d'al-Ḥaṭṭāb (569/1259) : « يُشْبِهُ لَوْنَ الْمَصْبُوغِ بِغَيْرِ طِيبٍ » (« la couleur d'un tissu teint sans parfum ») ; lire « بِالطِّيبِ », « avec un parfum », comme il l'écrit plus haut dans la même page (n° 2507). Le sens s'inverse.",
+      "La réponse de ʿOumar est résumée ici, non citée mot pour mot.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 59 (Shamela 21604, page 609) ; témoins : al-Kharashī et al-ʿAdawī (91/704) ; al-Mawwāq (21611/1249) ; ʿUlaysh (21614/834)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-04",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 4,
+    titre: "Sentir une plante parfumée",
+    titre_ar: "وَشَمُّ كَرَيْحَانٍ",
+    objectif: "Savoir si l'on peut sentir une fleur en état de pèlerinage.",
+    matn: "وَشَمُّ كَرَيْحَانٍ",
+    regle_pratique: "Évite de respirer exprès une fleur parfumée, comme la rose, le jasmin ou le basilic : c'est déconseillé, mais tu ne dois rien. Les fruits, eux, ne posent pas de question.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Rien à payer si on a senti la fleur."
+    },
+    explication: "Les savants ont rangé les parfums en deux familles, et le critère est ravissant : est-ce que cela laisse une trace ? Le safran, le musc, tu les touches, et ta main s'en souvient. Ceux-là sont graves, on en reparlera. Mais la rose ? Tu la respires, tu la reposes, et il ne reste rien sur tes doigts. Un petit plaisir qui passe. Alors on ne l'interdit pas, on te demande seulement de t'en passer. Et l'orange que tu épluches, le citron, la pomme, qui sentent si bon ? Rien. Personne ne s'est jamais parfumé avec une pomme. Tu vois, on ne te demande pas de te boucher le nez. On te demande de ne pas courir après.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Ḥaṭṭāb)", avis: "Jasmin, rose, giroflée, violette et semblables : s'il les sent exprès, il ne doit pas de compensation.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Les herbes, le gingembre, la pomme, le citron et les autres fruits, que l'on sent sans se parfumer avec : pas de compensation.", statut: "non_precise" },
+      { auteur: "Ibn Farḥoūn (par al-Ḥaṭṭāb)", avis: "L'eau de rose demande une compensation, car sa trace reste sur le corps.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : déconseillé de sentir un parfum « وَهُوَ مَا يَخْفَى أَثَرُهُ وَيَظْهَرُ رِيحُهُ… كَرَيْحَانٍ وَوَرْدٍ وَيَاسَمِينٍ », dont l'odeur est nette et la trace légère ; sentir le musc ou le safran sans les toucher est aussi déconseillé (al-Dardīr). C'est ce que dit al-Moudawwana (al-Dasūqī).",
+    tarjih_hattab: "Pour l'eau de rose, al-Ḥaṭṭāb suit Sanad contre Ibn Farḥoūn : elle est traitée comme la rose elle-même, déconseillée sans compensation.",
+    tanbihat: [
+      "Le henné fait exception : c'est une plante, mais s'en enduire est interdit et demande une compensation (at-Tawḍīḥ, par al-Dasūqī)."
+    ],
+    divergences: [
+      "Sentir le musc sans le toucher : déconseillé (al-Moudawwana), ou interdit (al-Bājī, par al-Dasūqī).",
+      "Toucher une fleur sans la sentir : permis (al-Dardīr), ou déconseillé (al-Bannānī, par al-Dasūqī)."
+    ],
+    exemple: "Devant l'hôtel, il y a un jasmin, un vrai, qui déborde du mur. Clotilde s'arrête net. Youcef voit très bien ce qui va se passer. « Ne fais pas ça. » « Je ne fais rien. Je le regarde. » Elle le regarde de très près. « Clotilde. » « Il sent tout seul, je n'y suis pour rien. » C'est vrai, l'air entier est sucré. Elle fait un pas en arrière, bien droite, les mains dans le dos, comme devant une vitrine. « Dans quatre jours, dit-elle à la plante, je reviens. » Youcef lui tend la moitié de sa mandarine. Ça sent très fort aussi. Ils se regardent, et ils éclatent de rire.",
+    erreurs_frequentes: [
+      "Payer une compensation pour avoir senti une rose.",
+      "Éviter les fruits à cause de leur odeur."
+    ],
+    termes: [
+      { ar: "طِيب", translit: "tîb", def: "Parfum." },
+      { ar: "رَيْحَان", translit: "rayhân", def: "Basilic, et plus largement plante qui sent bon." },
+      { ar: "مِسْك", translit: "misk", def: "Musc : parfum ; selon al-Dardīr, un sang coagulé transformé en chose bonne, donc pur." }
+    ],
+    quiz: [
+      { q: "Respirer exprès une rose, en état de pèlerinage :", choix: ["Annule le pèlerinage", "Est obligatoire", "Coûte une bête", "Est déconseillé, sans rien devoir"], bonne: 3, explication: "« فَإِنْ تَعَمَّدَ شَمَّ شَيْءٍ مِنْ ذَلِكَ فَلَا فِدْيَةَ عَلَيْهِ » (al-Ḥaṭṭāb, d'après al-Moudawwana)." },
+      { q: "Qu'est-ce qui distingue le musc de la rose ?", choix: ["Il est plus rare", "Il laisse une trace forte sur ce qu'il touche", "Il vient d'un animal", "Il est plus doux"], bonne: 1, explication: "« تَعَلُّقُهُ بِمَا مَسَّهُ تَعَلُّقًا شَدِيدًا » (al-Dardīr)." },
+      { q: "Mise en situation : Youcef épluche une orange, et l'odeur est très forte. Que doit-il ?", choix: ["Une compensation", "Jeter l'orange", "Rien", "Se laver les mains trois fois"], bonne: 2, explication: "« فَلَا فِدْيَةَ فِيهِ عِنْدَ الْكَافَّةِ » (Sanad, par al-Ḥaṭṭāb) : les fruits en font partie." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "154–155" },
+    alertes: [
+      "Al-Kharashī (91/704) imprime « الطِّيبَ الْمَذْكُورَ » (« le parfum cité ») ; lire « الْمُذَكَّرَ », le nom des parfums à trace légère (n° 2508). Le sens change.",
+      "Texte d'al-Ḥaṭṭāb (569/1263) : « مَا يُغْتَفَرُ مِنْ هَذِهِ الرَّيَاحِينِ » (« ce que l'on pardonne ») ; lire « يُعْتَصَرُ », « ce que l'on presse » de ces plantes (al-Dasūqī, 21604/609) (n° 2509). Le sens change.",
+      "Ces textes ne parlent ni des savons, ni des lingettes, ni des crèmes d'aujourd'hui. Prends des produits sans parfum, et demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 59–60 (Shamela 21604, pages 609–610) ; témoins : al-Kharashī et al-ʿAdawī (91/704) ; al-Mawwāq (21611/1250) ; ʿUlaysh (21614/834–835) ; at-Tawḍīḥ (14442/1164–1165)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-05",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 5,
+    titre: "Rester dans un lieu parfumé, ou garder du parfum avec soi",
+    titre_ar: "وَمُكْثٌ بِمَكَانٍ بِهِ طِيبٌ وَاسْتِصْحَابُهُ",
+    objectif: "Savoir si l'on peut rester là où il y a du parfum.",
+    matn: "وَمُكْثٌ بِمَكَانٍ بِهِ طِيبٌ وَاسْتِصْحَابُهُ",
+    regle_pratique: "Ne t'attarde pas dans un endroit rempli de parfum, comme une boutique de parfumeur, et n'emporte pas de musc avec toi : c'est déconseillé, mais tu ne dois rien. Près de la Kaʿba, reste autant que tu veux, même si elle est parfumée.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Rien à payer, tant que l'on ne touche pas le parfum."
+    },
+    explication: "Tu n'y as pas touché. Tu es juste entré, tu es juste resté un peu, il faisait frais, le vendeur était bavard. Et te voilà qui sens le musc sans avoir ouvert un flacon ! C'est de ce « juste » que l'on te protège. Mais il y a une exception, et elle est superbe. La Kaʿba, elle aussi, est parfumée. Faudrait-il donc s'en éloigner ? Certainement pas, répondent-ils tous. Être près d'elle, c'est être près de Dieu. Voilà comment une règle sait se taire devant plus grand qu'elle. Passe donc vite devant le marchand, et ralentis en arrivant à la Kaʿba.",
+    aqwal: [
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "Pas de compensation s'il s'assoit dans la boutique d'un parfumeur, mais y rester longtemps est déconseillé.", statut: "non_precise" },
+      { auteur: "Mouḥammad (par al-Mawwāq)", avis: "Il est déconseillé de voyager dans un groupe qui transporte des charges de parfum.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : déconseillé de rester là où se trouve un parfum qui laisse une trace, comme le musc, et de l'emporter avec soi, « وَكُرِهَ اسْتِصْحَابُهُ أَيْ الْمُؤَنَّثِ أَيْضًا لَا الْمُذَكَّرِ » ; pour les fleurs à trace légère, ce n'est pas déconseillé (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Le toucher, en revanche, est interdit : c'est la fiche 16."
+    ],
+    divergences: [],
+    exemple: "Fabrice a une mission : du musc pour sa belle-mère. La petite boutique est là, porte ouverte, et une vapeur délicieuse en sort et le prend par la manche. « Je paye et je ressors », dit-il. Maud le regarde entrer. Une minute. Trois. Le vendeur a sorti du thé. Elle s'approche du seuil. « Fabrice. » « Il me raconte son mariage ! » « Fabrice, on est en état de pèlerinage. » Il se lève, confus, il s'excuse auprès du vendeur, il s'excuse auprès du thé. « Et le musc ? » demande-t-elle dehors. « On reviendra samedi, quand tout sera fini. » Il renifle son bras, inquiet. « Je sens ? » « Un peu », dit-elle. « Marche. »",
+    erreurs_frequentes: [
+      "S'éloigner de la Kaʿba parce qu'elle est parfumée.",
+      "Flâner chez les parfumeurs avant la fin du pèlerinage."
+    ],
+    termes: [
+      { ar: "طِيب", translit: "tîb", def: "Parfum." },
+      { ar: "مِسْك", translit: "misk", def: "Musc : parfum ; selon al-Dardīr, un sang coagulé transformé en chose bonne, donc pur." }
+    ],
+    quiz: [
+      { q: "Rester longtemps dans une boutique de parfums, sans rien toucher :", choix: ["Est obligatoire", "Est déconseillé, sans rien devoir", "Coûte une compensation", "Est recommandé"], bonne: 1, explication: "« لَا فِدْيَةَ عَلَيْهِ فِي جُلُوسِهِ فِي حَانُوتِ عَطَّارٍ مَعَ كَرَاهِيَةِ تَمَادِيهِ عَلَى ذَلِكَ » (Ibn Shās, par al-Mawwāq)." },
+      { q: "Quel lieu parfumé fait exception ?", choix: ["Le marché", "L'hôtel", "La tente", "La Kaʿba"], bonne: 3, explication: "« غَيْرَ الْبَيْتِ الشَّرِيفِ لِأَنَّ الْقُرْبَ مِنْهُ قُرْبَةٌ » (al-Kharashī)." },
+      { q: "Mise en situation : Fabrice veut acheter du musc à offrir. Que lui conseilles-tu ?", choix: ["D'attendre la fin de son pèlerinage", "De le garder sur lui", "De l'essayer sur son poignet", "De le verser dans son sac"], bonne: 0, explication: "L'emporter avec soi est déconseillé : « وَاسْتِصْحَابُهُ » (Khalīl) ; le toucher est interdit." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "155" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Al-Dardīr imprime « تَبَرُّدٌ بِمَكَانٍ » (« se rafraîchir dans un lieu ») ; nous gardons « وَمُكْثٌ بِمَكَانٍ », « rester », avec al-Kharashī et al-Mawwāq (n° 2460). Le sens change.",
+      "Ces textes ne parlent pas des halls d'hôtel ou des magasins où l'on diffuse du parfum. Demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 59–60 (Shamela 21604, pages 609–610) ; témoins : al-Kharashī et al-ʿAdawī (91/704) ; al-Mawwāq (21611/1250–1251) ; ʿUlaysh (21614/835)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-06",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 6,
+    titre: "Se faire poser des ventouses sans raison",
+    titre_ar: "وَحِجَامَةٌ بِلَا عُذْرٍ",
+    objectif: "Savoir si l'on peut se faire poser des ventouses.",
+    matn: "وَحِجَامَةٌ بِلَا عُذْرٍ",
+    regle_pratique: "Les ventouses, qui tirent un peu de sang, sont permises si tu en as vraiment besoin. Sans besoin, c'est déconseillé. Et si l'on te rase des cheveux ou des poils pour les poser, tu donnes une compensation, même si tu étais malade.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Rien si aucun poil n'est coupé et aucun pou tué. Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si l'on a rasé des poils ou tué beaucoup de poux ; une poignée de nourriture pour quelques poux."
+    },
+    explication: "Quel est le problème, au juste ? Le sang ? Non. La douleur ? Non plus. Les savants ont cherché, et ils n'ont pas tous trouvé la même chose. Pour les uns, on risque d'écraser un pou. Pour Sanad, c'est l'appareil : on le serre sur le corps, et un pèlerin ne serre rien sur son corps. Al-Ḥaṭṭāb trouve l'idée limpide. Moi, j'aime qu'ils aient continué à chercher alors que la réponse était déjà connue. Une règle sans raison, cela se retient mal. Et toi, si tu es malade, ne cherche rien du tout : va te soigner. S'il a fallu te raser un coin de peau, tu nourriras des pauvres, et tout sera en ordre.",
+    aqwal: [
+      { auteur: "al-Ḥaṭṭāb", avis: "Sans raison, c'est déconseillé, que l'on perde des poils ou non, que l'on craigne de tuer des poux ou non : c'est l'avis le plus répandu.", statut: "mashhur" },
+      { auteur: "Saḥnoūn (par al-Ḥaṭṭāb)", avis: "C'est permis, si l'on ne coupe pas de cheveux.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "Il rapporte un avis selon lequel, avec une raison, couper des poils ne coûte rien. Khalīl trouve cet avis étrange.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : sans raison, déconseillé ; si des poils tombent, « حَرُمَ بِلَا عُذْرٍ وَافْتَدَى مُطْلَقًا لِعُذْرٍ أَمْ لَا », interdit sans raison, et compensation dans tous les cas (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb trouve claire l'explication de Sanad : l'appareil se serre sur le corps, et le pèlerin ne doit rien y serrer.",
+    tanbihat: [
+      "Un pèlerin peut poser des ventouses à un autre qui en a besoin, et raser l'endroit, s'il est sûr de ne pas tuer de poux (al-Moudawwana, par at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Sûr qu'il n'y a pas de poux : pas même déconseillé (al-Dardīr), ou déconseillé quand même (al-Ḥaṭṭāb).",
+      "Des poils tombent, sans raison valable : interdit (al-Dardīr), ou déconseillé avec une compensation (al-Ḥaṭṭāb) ; al-Bannānī juge ce second avis difficile à comprendre (par al-Dasūqī)."
+    ],
+    exemple: "Rachid jure par les ventouses. Il en parle comme d'autres parlent de leur équipe de football. « Tu devrais essayer, ça te remettrait à neuf ! » « Je ne suis pas malade », dit Valentin. « Justement, tu ne le sauras jamais ! » Ils sont assis au bord du trottoir, dans leurs tissus blancs, avec chacun un sandwich. « Et toi, tu as mal quelque part ? » Rachid s'examine honnêtement. Le cou, les épaules, le dos. « Non », avoue-t-il, un peu déçu. « Alors attends d'être rentré. » Rachid mâche en silence. « Ils en font à la maison pour quinze euros », dit-il enfin. « Voilà », dit Valentin. Et il lui donne la moitié de ses frites.",
+    erreurs_frequentes: [
+      "Refuser un soin dont on a besoin.",
+      "Oublier la compensation quand on a rasé la peau, parce que le soin était nécessaire."
+    ],
+    termes: [
+      { ar: "حِجَامَة", translit: "hijâma", def: "Pose de ventouses avec incisions, pour tirer du sang." },
+      { ar: "عُذْر", translit: "ʿoudhr", def: "Excuse : circonstance qui justifie une dispense." },
+      { ar: "قَمْلَة", translit: "qamla", def: "Pou." }
+    ],
+    quiz: [
+      { q: "Des ventouses pour le plaisir, sans être malade :", choix: ["Obligatoires", "Recommandées", "Déconseillées", "Sans aucune règle"], bonne: 2, explication: "« وَحِجَامَةٌ بِلَا عُذْرٍ » (Khalīl)." },
+      { q: "On était malade, et il a fallu raser un peu la peau. Que doit-on ?", choix: ["Rien", "Une prière", "Un nouveau pèlerinage", "Une compensation"], bonne: 3, explication: "« وَإِنْ أَزَالَ بِسَبَبِهَا شَعْرًا فَعَلَيْهِ الْفِدْيَةُ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Valentin a très mal au dos, et on lui pose des ventouses sans couper un poil ni tuer un pou. Que doit-il ?", choix: ["Une compensation", "Rien", "Une bête", "Une poignée de nourriture"], bonne: 1, explication: "« فَإِنْ لَمْ يُزِلْ بِسَبَبِهَا شَعْرًا وَلَمْ يَقْتُلْ قَمْلًا فَلَا شَيْءَ عَلَيْهِ » (al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "155" },
+    alertes: [
+      "Un bandage posé ensuite a sa propre règle : haj-01-15-27.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 60 (Shamela 21604, page 610) ; témoins : al-Kharashī et al-ʿAdawī (91/704) ; al-Mawwāq (21611/1251) ; ʿUlaysh (21614/836) ; at-Tawḍīḥ (14442/1171–1172)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-07",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 7,
+    titre: "Plonger la tête dans l'eau, ou la frotter fort pour la sécher",
+    titre_ar: "وَغَمْسُ رَأْسٍ أَوْ تَجْفِيفُهُ بِشِدَّةٍ",
+    objectif: "Savoir comment se laver et se sécher la tête.",
+    matn: "وَغَمْسُ رَأْسٍ أَوْ تَجْفِيفُهُ بِشِدَّةٍ",
+    regle_pratique: "Tu peux te doucher et te verser de l'eau sur la tête. Évite de la plonger sous l'eau si tu as des cheveux, et ne la frotte pas fort pour la sécher : c'est déconseillé. Passe plutôt la main dans tes cheveux.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Plonger la tête : on donne un peu de nourriture. La sécher fort : rien n'est précisé, sauf si l'on tue des poux."
+    },
+    explication: "Tout cela pour un pou ! Plonge la tête, il se noie. Frotte trop fort, tu l'écrases. Mais voici le plus beau. On raconte qu'Ibn ʿAbbās a dit : ʿOumar m'appelait parfois, quand nous étions en état de pèlerinage, viens, on va voir lequel de nous deux retient son souffle le plus longtemps. Tu l'imagines, le grand ʿOumar, les joues gonflées sous l'eau ? Et plus tard, deux savants, Ibn Wahb et Ashhab, plongeaient ensemble pendant le pèlerinage, exprès, pour montrer à Ibn al-Qāsim qu'ils n'étaient pas d'accord. Le désaccord entre savants, parfois, ça éclabousse.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Il peut se verser de l'eau sur la tête et le corps, à cause de la chaleur ou non. Plonger la tête : il ne l'aime pas, de peur de tuer des bêtes ; s'il le fait, il donne un peu de nourriture.", statut: "non_precise" },
+      { auteur: "Ibn Wahb et Ashhab (par at-Tawḍīḥ)", avis: "Ils permettent de plonger la tête.", statut: "non_precise" },
+      { auteur: "Ibn Rouchd (par al-Mawwāq)", avis: "Sécher est déconseillé par peur de le faire fort ; doucement, ce n'est pas déconseillé.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَكُرِهَ غَمْسُ رَأْسٍ فِي الْمَاءِ خِيفَةَ قَتْلِ الدَّوَابِّ أَوْ تَجْفِيفُهُ… بِشِدَّةٍ », déconseillé de plonger la tête, ou de la sécher fort (al-Dardīr). La nourriture après avoir plongé : non départagé, obligatoire pour les uns, recommandée pour Sanad (al-Dasūqī).",
+    tarjih_hattab: "Al-Ḥaṭṭāb juge plus clair que se laver la tête pour se rafraîchir soit permis, contre ce que l'on rapporte de Mālik, qui l'aurait déconseillé sans nécessité.",
+    tanbihat: [
+      "Sans cheveux où un pou se cacherait, plonger la tête n'est pas déconseillé (al-Lakhmī et Sanad, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Sécher la tête : Ibn ʿArafa y voit plutôt une sorte de couverture de la tête (par al-Mawwāq)."
+    ],
+    exemple: "Quarante-trois degrés. Leïla sort de la douche, et elle a l'air d'une femme sauvée. Son frère Foucauld attend son tour, la serviette sur l'épaule, plein de scrupules. « On a le droit ? » « De l'eau qui coule, oui. » Il entre. On entend le jet, puis un cri, puis une chanson. Il ressort, ruisselant, et par habitude il attrape la serviette à deux mains pour se frotter la tête comme un chien mouillé. « Doucement ! » Il s'arrête, les bras en l'air. « Avec la main. » Il passe les doigts dans ses cheveux, il secoue un peu. Elle prend toutes les gouttes dans la figure. « Merci », dit-elle. Et elle le pense.",
+    erreurs_frequentes: [
+      "Se priver de douche pendant tout le pèlerinage.",
+      "Se couvrir la tête avec la serviette pour la sécher, quand on est un homme."
+    ],
+    termes: [
+      { ar: "قَمْلَة", translit: "qamla", def: "Pou." },
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." }
+    ],
+    quiz: [
+      { q: "Se verser de l'eau sur la tête à cause de la chaleur :", choix: ["Est permis", "Est interdit", "Coûte une compensation", "Coûte une bête"], bonne: 0, explication: "« أَمَّا صَبُّ الْمَاءِ عَلَى رَأْسِهِ فَجَائِزٌ » (al-Ḥaṭṭāb)." },
+      { q: "Comment sécher ses cheveux ?", choix: ["En frottant fort", "Au soleil seulement", "Doucement, avec la main", "On ne les mouille pas"], bonne: 2, explication: "« وَلَكِنْ يُحَرِّكُهُ بِيَدِهِ » (Mālik, par at-Tawḍīḥ)." },
+      { q: "Mise en situation : Foucauld, qui a les cheveux épais, a plongé la tête dans un bassin. Que fait-il ?", choix: ["Il offre une bête", "Il donne un peu de nourriture", "Il recommence son pèlerinage", "Il se rase la tête"], bonne: 1, explication: "« فَإِنْ فَعَلَ أَطْعَمَ شَيْئًا مِنْ طَعَامٍ » (al-Moudawwana, par al-Dasūqī)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "155" },
+    alertes: [
+      "Al-Kharashī et al-Mawwāq écrivent « وَتَجْفِيفُهُ », et Mawāhib « وَتَجْفِيفُهَا » : la tête au féminin, ce qu'al-Ḥaṭṭāb discute. Même sens (n° 2461).",
+      "Al-Kharashī (91/705) imprime « تَخْفِيفِ الرَّأْسِ » (« alléger la tête ») ; lire « تَجْفِيفِ », « sécher » (n° 2510). Le sens change.",
+      "Texte d'at-Tawḍīḥ (14442/1173) : « وَنَحْنُ مَحْرُومُونَ » (« privés ») ; lire « مُحْرِمُونَ », « en état de pèlerinage » (n° 2511). Le sens change. Les paroles d'Ibn ʿAbbās y sont rapportées sans source ; elles sont résumées ici.",
+      "Ces textes ne parlent pas du sèche-cheveux ; la piscine n'y est pas nommée non plus.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 60 (Shamela 21604, page 610) ; témoins : al-Kharashī et al-ʿAdawī (91/704–705) ; al-Mawwāq (21611/1251–1252) ; ʿUlaysh (21614/836–837) ; at-Tawḍīḥ (14442/1172–1173)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-08",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 8,
+    titre: "Se regarder dans un miroir",
+    titre_ar: "وَنَظَرٌ بِمِرْآةٍ",
+    objectif: "Savoir si l'on peut se regarder dans un miroir.",
+    matn: "وَنَظَرٌ بِمِرْآةٍ",
+    regle_pratique: "Évite de te regarder dans un miroir pendant le pèlerinage : c'est déconseillé, parce que tu aurais envie d'arranger ce que tu y vois. Si tu l'as fait, tu ne dois rien.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Rien à payer. On demande pardon à Dieu, a dit Mālik."
+    },
+    explication: "Le miroir n'a rien fait de mal. Mais tu te connais. Tu passes devant, tu jettes un œil, et voilà cette mèche. Juste la mèche. Et ce poil, là, qui dépasse. Et ta main est déjà partie ! Les savants n'ont pas peur du reflet, ils ont peur de la main. Il y a dans le pèlerinage un désordre voulu : des cheveux en bataille, de la poussière, un visage fatigué. Des milliers de gens, et personne n'est à son avantage. C'est peut-être le seul endroit au monde où l'on se présente ainsi, exprès, devant Celui qui nous connaît sans miroir. Quelques jours sans se voir. Tu découvriras que l'on s'oublie très bien.",
+    aqwal: [
+      { auteur: "Mālik (entendu par Ibn al-Qāsim, par al-Mawwāq)", avis: "Il n'aime pas que le pèlerin se regarde dans un miroir ; s'il le fait, il ne doit rien, et qu'il demande pardon à Dieu.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَكُرِهَ نَظَرٌ بِمِرْآةٍ أَيْ فِيهَا خِيفَةَ أَنْ يَرَى شَعَثًا فَيُزِيلَهُ », déconseillé, de peur de voir un désordre et de l'enlever (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [],
+    exemple: "Il y a un miroir dans l'ascenseur. Un miroir immense, éclairé comme une loge de théâtre. Amandine lève les yeux et pousse un petit cri. « C'est moi, ça ? » Ses cheveux sous le voile, ses cernes, une trace de confiture qui date sûrement du matin. Sa main monte toute seule. « Tut-tut », fait sa tante Joséphine, qui fixe obstinément la porte. « Tu as vu mon état ? » « Non, et je ne regarde pas le mien non plus. » Huit étages, c'est long. Elles comptent à voix haute, tournées vers les boutons. Au rez-de-chaussée, un vieux monsieur entre, tout ébouriffé, magnifique. « Bonjour, mesdames. » « Bonjour », disent-elles, et elles sourient.",
+    erreurs_frequentes: [
+      "Croire qu'un regard involontaire demande une compensation.",
+      "Se recoiffer devant le miroir en se disant que ce n'est rien : arracher un cheveu, c'est la partie 17."
+    ],
+    termes: [
+      { ar: "مِرْآة", translit: "mir'ât", def: "Miroir." },
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." }
+    ],
+    quiz: [
+      { q: "Pourquoi le miroir est-il déconseillé ?", choix: ["Il porte malheur", "Il est trop cher", "Il fait mal aux yeux", "On risque d'arranger ce que l'on y voit"], bonne: 3, explication: "« خِيفَةَ أَنْ يَرَى شَعَثًا فَيُزِيلَهُ » (al-Dardīr)." },
+      { q: "Que doit-on si l'on s'est regardé ?", choix: ["Rien", "Une compensation", "Une bête", "Un jour de jeûne"], bonne: 0, explication: "« فَإِنْ نَظَرَ فَلَا شَيْءَ عَلَيْهِ وَلْيَسْتَغْفِرِ اللَّهَ » (Mālik, par al-Mawwāq)." },
+      { q: "Mise en situation : l'ascenseur d'Amandine a un grand miroir. Que fait-elle ?", choix: ["Elle prend l'escalier, c'est obligatoire", "Elle donne une compensation", "Elle évite de s'y regarder, et monte tranquillement", "Elle le couvre d'un drap"], bonne: 2, explication: "« وَنَظَرٌ بِمِرْآةٍ » (Khalīl) : seul le regard est déconseillé." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "155" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Ces textes ne parlent pas des photos de soi avec un téléphone. Demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 60 (Shamela 21604, page 610) ; témoins : al-Kharashī (91/705) ; al-Mawwāq (21611/1252) ; ʿUlaysh (21614/837)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-405 */
+  /* FIN-UNITE-406 */
 ]);
