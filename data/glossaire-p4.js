@@ -1,4 +1,4 @@
-/* Données — Glossaire global, partie 4 — v1.22 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.23 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
@@ -22,7 +22,8 @@
    v1.19 : 4 termes de l'unité 374 (haj-01-06-01, -05, -06) ; les termes déjà définis restent dans les fiches seulement.
    v1.20 : 1 terme de l'unité 376 (haj-01-06-20) ; les termes déjà définis restent dans les fiches seulement.
    v1.21 : 2 termes de l'unité 378 (haj-01-06-29) ; les termes déjà définis restent dans les fiches seulement.
-   v1.22 : 2 termes de l'unité 380 (haj-01-07-01, -05) ; les termes déjà définis restent dans les fiches seulement. */
+   v1.22 : 2 termes de l'unité 380 (haj-01-07-01, -05) ; les termes déjà définis restent dans les fiches seulement.
+   v1.23 : 2 termes de l'unité 381 (haj-01-08-04, -05) ; les termes déjà définis restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -101,6 +102,9 @@ App.data.ajouterTermes([
   { ar: "التَّحَلُّلُ الْأَكْبَرُ", translit: "at-tahalloulou l-akbar", def: "La grande sortie : après le grand tour, et les trajets s'il en reste à faire, tout redevient permis." },
   /* Unité 380 */
   { ar: "لَيْلَةُ النَّحْرِ", translit: "laylatou n-nahr", def: "La nuit de la fête : la nuit qui suit le jour de ʿArafa, du coucher du soleil jusqu'à l'aube." },
-  { ar: "عُرَنَةُ", translit: "ʿourana", def: "Vallée située juste à côté de ʿArafa, du côté de La Mecque ; elle ne fait pas partie de ʿArafa." }
+  { ar: "عُرَنَةُ", translit: "ʿourana", def: "Vallée située juste à côté de ʿArafa, du côté de La Mecque ; elle ne fait pas partie de ʿArafa." },
+  /* Unité 381 */
+  { ar: "إِشْعَارُ الْهَدْيِ", translit: "ichʿârou l-hady", def: "Faire une petite entaille sur la bosse du chameau que l'on offrira, pour montrer qu'il est réservé au sacrifice." },
+  { ar: "التَّجَرُّدُ مِنَ الْمَخِيطِ", translit: "at-tajarroudou mina l-makhît", def: "Pour l'homme : retirer ses vêtements cousus pour entrer en état de pèlerinage." }
 /* FIN-GLOSSAIRE */
 ]);
