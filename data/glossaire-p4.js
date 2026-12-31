@@ -1,4 +1,4 @@
-/* Données — Glossaire global, partie 4 — v1.13 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.14 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
@@ -13,7 +13,8 @@
    v1.10 : 5 termes de l'unité 364 (haj-01-04-02, -04, -05, -06b) ; les termes déjà définis restent dans les fiches seulement.
    v1.11 : 4 termes de l'unité 365 (haj-01-04-10, -10b) ; les termes déjà définis restent dans les fiches seulement.
    v1.12 : 5 termes de l'unité 366 (haj-01-04-13, -15) ; les termes déjà définis restent dans les fiches seulement.
-   v1.13 : 2 termes de l'unité 367 (haj-01-04-20, -21) ; les termes déjà définis restent dans les fiches seulement. */
+   v1.13 : 2 termes de l'unité 367 (haj-01-04-20, -21) ; les termes déjà définis restent dans les fiches seulement.
+   v1.14 : 2 termes de l'unité 368 (haj-01-04-28, -30) ; les termes déjà définis restent dans les fiches seulement. */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -63,6 +64,9 @@ App.data.ajouterTermes([
   { ar: "مُحَاذَاةُ الْمِيقَاتِ", translit: "mouḥâdhâtou l-mîqât", def: "Passer à la hauteur d'un lieu d'entrée, en l'ayant sur sa droite ou sur sa gauche, sans y passer." },
   /* Unité 367 */
   { ar: "إِزَالَةُ الشَّعَثِ", translit: "izâlatou ch-chaʿath", def: "Se nettoyer avant d'entrer en état de pèlerinage : ongles, moustache, poils du corps." },
-  { ar: "التَّلَفُّظُ بِالنِّيَّةِ", translit: "at-talaffoudhou bi n-niyya", def: "Dire son intention avec des mots, au lieu de la garder dans son cœur." }
+  { ar: "التَّلَفُّظُ بِالنِّيَّةِ", translit: "at-talaffoudhou bi n-niyya", def: "Dire son intention avec des mots, au lieu de la garder dans son cœur." },
+  /* Unité 368 */
+  { ar: "فَوَاتُ الْحَجِّ", translit: "fawâtou l-hajj", def: "Pèlerinage manqué : on n'était pas à ʿArafa au moment fixé." },
+  { ar: "إِفْسَادُ الْحَجِّ", translit: "ifsâdou l-hajj", def: "Rendre son pèlerinage invalide, par exemple par un rapport conjugal : on le termine quand même, puis on le refait." }
 /* FIN-GLOSSAIRE */
 ]);
