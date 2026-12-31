@@ -1,4 +1,4 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 10 — v1.3
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 10 — v1.4
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p9.js — haj-01-11 (la nuit à Mouzdalifa), puis haj-01-12 (le jour de la fête).
@@ -13,7 +13,9 @@
           ʿUlaysh (21614/800–802), at-Tawḍīḥ (14442/1106–1107).
    v1.3 : unité 393 — haj-01-12-09 à -16 (Mawāhib, t. 3, p. 127–130 ; al-Dardīr / al-Dasūqī, t. 2, p. 46–47)
           (2026-12-31) ; n° 2421 à 2423 ; témoins : al-Kharashī et al-ʿAdawī (91/688–689), al-Mawwāq (21611/1218–1221),
-          ʿUlaysh (21614/802–804), at-Tawḍīḥ (14442/1107–1111). */
+          ʿUlaysh (21614/802–804), at-Tawḍīḥ (14442/1107–1111).
+   v1.4 : unité 394 — haj-01-12-16 corrigée : al-Mawwāq (21611/1222) s'est corrigé lui-même ; page ajoutée aux fiches 15 et 16.
+          Suite dans haj-01-p11.js. */
 App.data.ajouterFiches([
   /* Unité 390 — haj-01-11-01 à -04 : prier, dormir, s'arrêter à Mouzdalifa */
   {
@@ -1322,7 +1324,7 @@ App.data.ajouterFiches([
     alertes: [
       "Dans Mawāhib, la parenthèse qui ouvre ces mots manque. ʿUlaysh écrit « وَإِنْ حَلَقَ » (« même s'il s'est rasé ») ; nous gardons « إنْ حَلَقَ », « s'il s'est rasé » (n° 2389). Le sens change.",
       "La remarque sur la femme reprend ce qu'al-Dasūqī dit de la petite sortie (fiche 03).",
-      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 46–47 (Shamela 21604, pages 596–597) ; témoins : al-Kharashī (91/689) ; al-Mawwāq (21611/1221) ; ʿUlaysh (21614/804)."
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 46–47 (Shamela 21604, pages 596–597) ; témoins : al-Kharashī (91/689) ; al-Mawwāq (21611/1222) ; ʿUlaysh (21614/804)."
     ],
     verification: "verifie"
   },
@@ -1350,7 +1352,7 @@ App.data.ajouterFiches([
       "Pour les rapports avant le grand tour, la règle est plus grave et sera vue plus loin, avec les interdits du pèlerin."
     ],
     divergences: [
-      "Al-Mawwāq comprend « avant le grand tour » ; al-Dasūqī, d'après al-Bannānī, corrige : « avant les cheveux »."
+      "Al-Mawwāq avait d'abord compris « avant le grand tour », puis il s'est corrigé lui-même : il s'agit d'« avant les cheveux ». Al-Dasūqī, d'après al-Bannānī, le confirme."
     ],
     exemple: "Loup a retrouvé la paire de ciseaux sous le lit, le lendemain matin. Il s'assoit au bord du matelas, il la tourne entre ses doigts, et il ne dit rien pendant un long moment. « On avait tout fait, murmure Wilhelmine. Tout. » « Sauf ça. » Elle se cache le visage dans l'oreiller. Il voudrait rire, il n'y arrive pas tout à fait. « C'est perdu ? Dis-moi que ce n'est pas perdu. » « Ce n'est pas perdu. C'est une bête. » Elle relève la tête, les cheveux en bataille. Il lui tend les ciseaux. « Coupe d'abord. Après, on ira voir le marchand. »",
     erreurs_frequentes: [
@@ -1370,7 +1372,7 @@ App.data.ajouterFiches([
     ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "130" },
     alertes: [
       "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr, al-Dasūqī et al-Kharashī. La page indiquée est celle où ces mots prendraient place.",
-      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 47 (Shamela 21604, page 597) ; témoins : al-Kharashī et al-ʿAdawī (91/689) ; ʿUlaysh (21614/804)."
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 47 (Shamela 21604, page 597) ; témoins : al-Kharashī et al-ʿAdawī (91/689) ; al-Mawwāq (21611/1222) ; ʿUlaysh (21614/804)."
     ],
     verification: "verifie"
   }
