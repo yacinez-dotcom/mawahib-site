@@ -1,10 +1,13 @@
-/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 14 — v1.0
+/* Données — Kitāb al-Ḥajj, bāb 01 (haj-01) : « بَابٌ فُرِضَ الْحَجُّ وَسُنَّتْ الْعُمْرَةُ مَرَّةً » (le pèlerinage et la ʿoumra) — partie 14 — v1.1
    Source : Mawāhib al-Jalīl, al-Ḥaṭṭāb, éd. Dār al-Fikr, 3e éd., 1412 H / 1992, tome 3 (shamela.ws/book/569).
    Croisement : al-Sharḥ al-kabīr d'al-Dardīr et Ḥāshiyat al-Dasūqī (shamela.ws/book/21604), tome 2.
    Ce fichier : suite de haj-01-p13.js — haj-01-16 (l'huile, les poils, le parfum), à partir de la fiche 9.
    v1.0 : unité 407 — haj-01-16-09 à -16 (Mawāhib, t. 3, p. 155–158 ; al-Dardīr / al-Dasūqī, t. 2, p. 60–61)
           (2026-12-31) ; n° 2512 à 2518 ; témoins : al-Kharashī et al-ʿAdawī (91/705–706), al-Mawwāq (21611/1252–1255),
-          ʿUlaysh (21614/837–839), at-Tawḍīḥ (14442/1164–1172). */
+          ʿUlaysh (21614/837–839), at-Tawḍīḥ (14442/1164–1172).
+   v1.1 : unité 408 — haj-01-16-17 à -24 (Mawāhib, t. 3, p. 158–162 ; al-Dardīr / al-Dasūqī, t. 2, p. 61–63)
+          (2026-12-31) ; n° 2519 à 2524 ; témoins : al-Kharashī et al-ʿAdawī (91/706–707), al-Mawwāq (21611/1255–1260),
+          ʿUlaysh (21614/839–842), at-Tawḍīḥ (14442/1164–1171). */
 App.data.ajouterFiches([
   /* Unité 407 — haj-01-16-09 à -16 : manteau d'une femme, huile, ongles et poils, mains, parfum */
   {
@@ -392,6 +395,388 @@ App.data.ajouterFiches([
       "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 61 (Shamela 21604, page 611) ; témoins : al-Kharashī et al-ʿAdawī (91/706) ; al-Mawwāq (21611/1255) ; ʿUlaysh (21614/839) ; at-Tawḍīḥ (14442/1164–1167)."
     ],
     verification: "verifie"
+  },
+  /* Unité 408 — haj-01-16-17 à -24 : parfum sans odeur, khôl, plats, flacon, parfum d'avant, parfum reçu */
+  {
+    id: "haj-01-16-17",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 17,
+    titre: "Même si le parfum ne sent plus rien",
+    titre_ar: "وَإِنْ ذَهَبَ رِيحُهُ",
+    objectif: "Savoir ce qu'il en est d'un parfum qui a perdu son odeur.",
+    matn: "وَإِنْ ذَهَبَ رِيحُهُ",
+    regle_pratique: "Un vieux parfum qui ne sent plus rien reste interdit en état de pèlerinage : ne t'en mets pas. Mais si tu l'as fait, tu ne dois rien, puisqu'il ne sentait plus.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Rien à payer, si l'odeur a vraiment disparu."
+    },
+    explication: "Le flacon traîne au fond d'un tiroir depuis quinze ans. Tu l'ouvres : rien. De l'eau jaune. Est-ce encore du parfum ? Les savants te répondent avec une image qu'on n'attendait pas là : l'urine qui ne sent plus, est-elle devenue propre ? Non. Eh bien, c'est pareil. Une chose garde sa règle même quand elle a perdu ce qui la rendait remarquable. Mais alors, pourquoi ne rien payer ? Parce que la compensation, elle, regarde l'odeur, et qu'il n'y en a plus. Interdit d'un côté, gratuit de l'autre. C'est rare, et Khalīl a coincé tout cela dans quelques mots. On comprend qu'il ait fallu tant de professeurs pour les déplier.",
+    aqwal: [
+      { auteur: "al-Lakhmī (par al-Ḥaṭṭāb)", avis: "Un vêtement parfumé il y a longtemps, dont l'odeur est partie, ne demande pas de compensation.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Un tissu teint au safran, lavé ou vieilli, qui ne sent plus rien du tout : déconseillé de le porter, non interdit, et rien à payer.", statut: "non_precise" },
+      { auteur: "Ibn ʿAbd as-Salām (par at-Tawḍīḥ)", avis: "L'interdiction demeure, comme pour l'urine dont l'odeur est partie.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَإِنْ ذَهَبَ رِيحُهُ فَيَحْرُمُ وَإِنْ لَمْ يَكُنْ عَلَيْهِ فِدْيَةٌ », interdit même sans odeur, mais sans compensation (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb retient lui aussi qu'il n'y a pas de compensation : c'est ce qui lui paraît clair.",
+    tanbihat: [],
+    divergences: [
+      "Un tissu teint au safran qui ne sent plus rien : seulement déconseillé (Sanad), quand le parfum lui-même reste interdit."
+    ],
+    exemple: "Augustin a hérité d'un flacon. C'était celui de son père, un petit carré de verre, avec trois gouttes au fond. Il l'a emporté sans réfléchir, dans la poche de la valise. Un soir, il le débouche. Il respire, longtemps. Rien. Il recommence, les yeux fermés. Hermine le regarde. « Il sent encore ? » « Non. Plus depuis des années. » Il penche le flacon vers son poignet, puis il s'arrête. « Même sans odeur ? » demande-t-il. « Même sans odeur. » Il remet le bouchon avec soin, il l'essuie du pouce. « Ce n'est pas grave, dit-il. Je me souviens très bien de ce que ça sentait. » Et il le lui raconte.",
+    erreurs_frequentes: [
+      "Croire que ce qui n'est pas payant est permis.",
+      "Payer une compensation pour un parfum qui ne sentait plus rien."
+    ],
+    termes: [
+      { ar: "طِيب", translit: "tîb", def: "Parfum." },
+      { ar: "زَعْفَرَان", translit: "zaʿfarân", def: "Safran : épice jaune, qui sert aussi à teindre et à parfumer les étoffes." }
+    ],
+    quiz: [
+      { q: "Un parfum dont l'odeur a disparu, en état de pèlerinage :", choix: ["Est permis", "Reste interdit", "Est recommandé", "Coûte deux compensations"], bonne: 1, explication: "« وَإِنْ ذَهَبَ رِيحُهُ فَيَحْرُمُ » (al-Dardīr)." },
+      { q: "À quoi le compare-t-on ?", choix: ["À une fleur fanée", "À un vêtement usé", "À de l'eau de mer", "À de l'urine qui ne sent plus"], bonne: 3, explication: "« كَالْبَوْلِ إذَا ذَهَبَتْ رَائِحَتُهُ » (Ibn ʿAbd as-Salām, par at-Tawḍīḥ)." },
+      { q: "Mise en situation : Augustin a mis sur sa main le parfum de son père, qui ne sentait plus rien. Que doit-il ?", choix: ["Rien, mais il ne recommence pas", "Une compensation", "Une bête", "Un jour de jeûne"], bonne: 0, explication: "« وَإِنْ لَمْ يَكُنْ عَلَيْهِ فِدْيَةٌ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "158–159" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 61 (Shamela 21604, page 611) ; témoins : al-Kharashī et al-ʿAdawī (91/706) ; al-Mawwāq (21611/1255–1256) ; ʿUlaysh (21614/839) ; at-Tawḍīḥ (14442/1167)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-18",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 18,
+    titre: "Un collyre parfumé, même par nécessité",
+    titre_ar: "أَوْ لِضَرُورَةِ كُحْلٍ",
+    objectif: "Savoir si l'on peut se mettre quelque chose dans les yeux.",
+    matn: "أَوْ لِضَرُورَةِ كُحْلٍ",
+    regle_pratique: "Tes yeux te font mal ? Soigne-les. Avec un produit sans parfum, tu ne dois rien. Avec un produit parfumé, tu ne fais rien de mal, mais tu donnes une compensation. Et du khôl pour la beauté, homme ou femme, avec ou sans parfum : non.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne : pour un produit parfumé, même par besoin ; pour tout khôl mis sans besoin."
+    },
+    explication: "Le khôl est un drôle d'objet : un remède qui rend beau, ou une parure qui soigne. Alors, quand tu en mets, que fais-tu ? Toi seul le sais. Et Ibn al-Qāsim a prévu le petit malin qui a un peu mal aux yeux, et qui se trouve aussi très bien avec : les deux raisons à la fois ? Compensation. Le côté beauté l'emporte. Il ne te demande pas de mentir ou d'avouer, il te demande de te poser la question devant le miroir, celui que tu ne regardes plus. As-tu mal, oui ou non ? Si oui, prends le remède qui ne sent rien, et n'y pense plus. Tes yeux ont encore beaucoup à voir.",
+    aqwal: [
+      { auteur: "Khalīl, dans son livre sur le pèlerinage (par al-Ḥaṭṭāb)", avis: "Parfumé : une compensation. Sans parfum et par nécessité : rien. Sans parfum et sans nécessité : l'avis le plus répandu demande une compensation.", statut: "mashhur" },
+      { auteur: "ʿAbd al-Malik (par al-Ḥaṭṭāb, d'après al-Jallāb)", avis: "Sans parfum et sans nécessité : la femme donne une compensation, l'homme non.", statut: "non_precise" },
+      { auteur: "Ibn al-Qāsim (par al-Ḥaṭṭāb)", avis: "Pour se soigner et s'embellir à la fois : une compensation.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : parfumé et par nécessité, « فَالْفِدْيَةُ وَإِنْ لَمْ يَأْثَمْ », une compensation, sans péché (al-Dardīr) ; sans parfum, « فَلَا فِدْيَةَ مَعَ الضَّرُورَةِ وَافْتَدَى فِي غَيْرِهَا », rien par nécessité, une compensation sinon (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Une femme qui doit se soigner choisit autre chose que le khôl noir, sauf si c'est lui qu'il lui faut (al-Mawwāziyya, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Sans parfum et sans nécessité : une compensation pour tous ; pour la femme seule ; ou pour personne (al-Ḥaṭṭāb cite ces trois avis)."
+    ],
+    exemple: "Le sable. Depuis midi, Célia a l'impression d'avoir une plage entière sous la paupière gauche. Elle pleure d'un seul œil, ce qui donne à la conversation un ton très étrange. « Je ne suis pas triste », précise-t-elle à chacun. Désiré revient de l'infirmerie avec de petites gouttes. Il a lu la boîte, puis la notice, puis il a débouché le tube pour le sentir. « Rien. Ça ne sent rien. » « Et c'est bon signe ? » « Excellent. Penche la tête. » Une goutte tombe à côté, une dans l'oreille, la troisième au bon endroit. Elle cligne des yeux, elle regarde autour d'elle. « Oh ! dit-elle. Tu as une tache de sauce. »",
+    erreurs_frequentes: [
+      "Laisser ses yeux s'infecter par scrupule.",
+      "Mettre du khôl « pour soigner » quand on n'a mal nulle part."
+    ],
+    termes: [
+      { ar: "كُحْل", translit: "kouhl", def: "Khôl : fard ou remède que l'on met aux yeux." },
+      { ar: "ضَرُورَة", translit: "daroûra", def: "Nécessité : situation où la Loi permet ce qui est d'ordinaire interdit, dans la mesure du besoin." }
+    ],
+    quiz: [
+      { q: "Un remède sans parfum pour des yeux malades :", choix: ["Coûte une bête", "Est interdit", "Est permis, sans rien devoir", "Coûte une compensation"], bonne: 2, explication: "« وَإِنْ كَانَ غَيْرَ مُطَيَّبٍ وَكَانَ لِضَرُورَةٍ فَلَا شَيْءَ عَلَيْهِ » (Khalīl, par al-Ḥaṭṭāb)." },
+      { q: "Et si le remède est parfumé ?", choix: ["C'est permis, sans compensation", "C'est permis en cas de besoin, avec une compensation", "C'est interdit même au malade", "Cela annule le pèlerinage"], bonne: 1, explication: "« فَالْفِدْيَةُ وَإِنْ لَمْ يَأْثَمْ » (al-Dardīr)." },
+      { q: "Mise en situation : Célia n'a pas mal, elle veut juste un trait de khôl. Que lui dis-tu ?", choix: ["« Sans parfum, c'est permis »", "« Un seul œil »", "« C'est permis aux femmes »", "« Attends la fin, sinon tu dois une compensation »"], bonne: 3, explication: "« وَإِنْ كَانَ لِغَيْرِ ضَرُورَةٍ فَالْمَشْهُورُ وُجُوبُ الْفِدْيَةِ » (Khalīl, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "159" },
+    alertes: [
+      "Ces textes parlent du khôl. Ils ne nomment ni les gouttes pour les yeux, ni le mascara, ni les lentilles : pour les gouttes, la fiche les rapproche du remède sans parfum ; demande confirmation à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 61 (Shamela 21604, page 611) ; témoins : al-Kharashī et al-ʿAdawī (91/706) ; al-Mawwāq (21611/1256–1257) ; ʿUlaysh (21614/839) ; at-Tawḍīḥ (14442/1171)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-19",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 19,
+    titre: "Du parfum dans un plat, ou touché sans qu'il en reste",
+    titre_ar: "وَلَوْ فِي طَعَامٍ أَوْ لَمْ يَعْلَقْ",
+    objectif: "Savoir si l'on peut manger ou toucher un parfum.",
+    matn: "وَلَوْ فِي طَعَامٍ أَوْ لَمْ يَعْلَقْ",
+    regle_pratique: "Ne mange pas et ne bois pas ce où l'on a mis un parfum, comme le safran ou le musc, sans le cuire. Ne touche pas non plus un parfum de la main, même s'il n'en reste rien sur tes doigts. Dans les deux cas, tu devrais une compensation.",
+    qualification: {
+      hukm: "haram",
+      nature: "autre",
+      effet_si_omis: "Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne."
+    },
+    explication: "Boire son parfum ! On n'y aurait pas pensé. Mais eux, si : au temps de ces livres, on mettait du camphre dans l'eau que l'on buvait, et du safran dans ce que l'on mangeait. Alors la question se posait à table. Et la main ? Tu frôles un morceau de musc, tu regardes tes doigts : rien, pas une trace. Tu te crois sauvé. Al-Moudawwana ne laisse aucune sortie : que cela colle ou non, tu l'as touché. C'est sévère ? Un peu. C'est surtout une façon de te dire de passer au large. Quand on ne s'approche pas du bord, on n'a pas à mesurer la distance.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Si le plat au safran est passé sur le feu, il ne doit rien ; sinon, rien de bon là-dedans.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par at-Tawḍīḥ)", avis: "S'il boit une boisson au camphre, ou mange du safran cru, il donne une compensation. C'est l'avis le plus répandu.", statut: "mashhur" },
+      { auteur: "Ashhab (par at-Tawḍīḥ)", avis: "Pas de compensation pour un parfum mangé sans être cuit.", statut: "non_precise" },
+      { auteur: "Mālik (par Ibn Ḥabīb, par al-Mawwāq)", avis: "Toucher un parfum demande une compensation, qu'il en sente l'odeur ou non, qu'il colle à la main ou non.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : « وَلَوْ وُضِعَ فِي طَعَامٍ أَوْ شَرَابٍ مِنْ غَيْرِ طَبْخٍ فِيهِ فَالْفِدْيَةُ », une compensation si on l'a mis sans cuisson dans un plat ou une boisson (al-Dardīr) ; de même s'il l'a touché sans qu'il colle (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Cela vaut pour les parfums qui laissent une trace, comme le musc ; toucher une plante comme le basilic ne coûte rien (at-Toūnisī, par at-Tawḍīḥ)."
+    ],
+    divergences: [
+      "Toucher un parfum et l'enlever aussitôt : une compensation (al-Moudawwana), ou rien (Ibn al-Qaṣṣār, par at-Tawḍīḥ)."
+    ],
+    exemple: "La salade de fruits est magnifique, et dessus, en étoile, il y a des fils rouges. Bruno a déjà la cuillère en l'air. « Attends », dit Fatou. Elle se penche. « C'est du safran, ça. Cru. » La cuillère redescend de deux centimètres. « Trois petits fils. » « Trois petits fils. » « Je peux les enlever ? » « Avec quoi ? Tes doigts ? » Il étudie la situation comme un démineur. Il fait le tour du saladier, il cherche un angle. Finalement, il pousse un long soupir, et il échange avec le voisin, un monsieur en costume, qui n'est pas pèlerin et n'en revient pas de sa chance. Bruno se rabat sur une banane. « Au moins, dit-il en l'épluchant, je sais ce qu'il y a dedans. »",
+    erreurs_frequentes: [
+      "Vérifier si ses doigts sentent, au lieu de ne pas toucher.",
+      "Confondre le plat cuit au safran (fiche 21) et le safran cru."
+    ],
+    termes: [
+      { ar: "زَعْفَرَان", translit: "zaʿfarân", def: "Safran : épice jaune, qui sert aussi à teindre et à parfumer les étoffes." },
+      { ar: "مِسْك", translit: "misk", def: "Musc : parfum ; selon al-Dardīr, un sang coagulé transformé en chose bonne, donc pur." },
+      { ar: "كَافُور", translit: "kâfoûr", def: "Camphre : parfum blanc et frais, mis dans l'eau du dernier lavage du défunt." }
+    ],
+    quiz: [
+      { q: "Du safran cru saupoudré sur un plat, que l'on mange :", choix: ["Demande une compensation", "Est permis à tous", "Est permis le soir", "Demande une bête obligatoirement"], bonne: 0, explication: "« وَلَوْ فِي طَعَامٍ » (Khalīl)." },
+      { q: "On a touché du musc, et il n'en reste rien sur la main. Que doit-on ?", choix: ["Rien", "Se laver sept fois", "Une compensation", "Un jour de jeûne"], bonne: 2, explication: "« لَصِقَ بِيَدِهِ أَوْ لَمْ يَلْصَقْ » (Mālik, par al-Mawwāq)." },
+      { q: "Mise en situation : on propose à Bruno une boisson au camphre. Que fait-il ?", choix: ["Il en boit un peu", "Il la refuse poliment", "Il la boit, puis se rince la bouche", "Il la boit s'il a soif"], bonne: 1, explication: "« وَسُئِلَ إنْ شَرِبَ الْمُحْرِمُ مَا فِيهِ طِيبٌ… قَالَ عَلَيْهِ الْفِدْيَةُ » (Sanad, par al-Ḥaṭṭāb)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "159–160" },
+    alertes: [
+      "Ces textes ne parlent ni des arômes, ni des boissons parfumées d'aujourd'hui, ni de la vanille. Demande à un savant.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 61 (Shamela 21604, page 611) ; témoins : al-Kharashī (91/706) ; al-Mawwāq (21611/1257) ; ʿUlaysh (21614/839–840) ; at-Tawḍīḥ (14442/1165–1167)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-20",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 20,
+    titre: "Un flacon bien fermé : rien",
+    titre_ar: "إلَّا قَارُورَةً سُدَّتْ",
+    objectif: "Savoir si l'on peut transporter un parfum fermé.",
+    matn: "إلَّا قَارُورَةً سُدَّتْ",
+    regle_pratique: "Un flacon de parfum bien bouché, dont aucune odeur ne sort, ne te coûte rien si tu le touches ou le portes. Mais mieux vaut ne pas le garder avec toi : s'il fuit et que son odeur s'accroche à toi, tu risques une compensation.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Rien à payer, tant que le flacon est bien fermé et que son odeur ne s'accroche pas."
+    },
+    explication: "Du verre entre toi et l'interdit. Une épaisseur ridicule, et pourtant elle suffit ! Tu n'as pas touché le parfum, tu as touché un flacon. Mais les savants connaissent les bouchons. Ils posent tous la même condition, avec insistance : bien fermé, solidement, pour de vrai. Al-Ḥaṭṭāb ajoute son grain de sel. Tu ne dois rien, d'accord ; tu aurais quand même mieux fait de le laisser chez toi. Et la petite poche de musc naturelle, celle de la bête, que personne n'a ouverte ? Un savant la compare au flacon. Les autres protestent : elle embaume à travers la peau ! Tout le monde n'a pas de bouchon.",
+    aqwal: [
+      { auteur: "Ibn Shās (par al-Mawwāq)", avis: "S'il porte du musc dans un flacon au goulot bouché, il ne doit pas de compensation.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "S'il porte un sac ou une bourse avec du parfum, et le sent, il a mal fait, mais il ne doit rien, car rien ne s'est attaché à lui.", statut: "non_precise" },
+      { auteur: "Ibn ʿArafa (par al-Ḥaṭṭāb)", avis: "Si l'odeur s'est accrochée à lui, dire qu'il ne doit rien se discute.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : pas de compensation pour un flacon « سُدَّتْ سَدًّا وَثِيقًا بِحَيْثُ لَمْ يَظْهَرْ مِنْهَا رِيحٌ », bouché solidement, au point que rien ne se sent (al-Dardīr).",
+    tarjih_hattab: "Al-Ḥaṭṭāb : celui qui porte ce flacon a mal fait, même s'il ne doit rien ; et si l'odeur s'est accrochée à lui, ce que disent al-Lakhmī et d'autres mène à une compensation.",
+    tanbihat: [
+      "Emporter du parfum avec soi est déconseillé : fiche 05."
+    ],
+    divergences: [
+      "La poche de musc non ouverte : comme un flacon fermé (Ibn ʿAbd as-Salām) ; c'est déjà du parfum (Ibn ʿArafa, Ibn Farḥoūn, al-Ḥaṭṭāb)."
+    ],
+    exemple: "À l'aéroport, le vendeur a glissé un échantillon dans le sac de Nicole. Elle le découvre à l'hôtel, entre les biscuits et les pansements. Un tout petit tube, scellé, avec un ruban doré. Elle le tient à bout de bras, comme une grenade. « Serge ! Je l'ai porté toute la journée ! » Il arrive, il chausse ses lunettes, il inspecte le bouchon. Il l'approche de son nez, il renifle, il secoue la tête. « Rien ne sort. » « Alors je ne dois rien ? » « Rien. Mais on ne va pas le promener. » Il l'enferme dans un sachet, le sachet dans une chaussette, la chaussette dans la valise. Nicole réfléchit. « Et si on oublie quelle chaussette ? »",
+    erreurs_frequentes: [
+      "Paniquer pour un flacon scellé oublié au fond du sac.",
+      "Croire qu'un vaporisateur mal fermé est un flacon bouché."
+    ],
+    termes: [
+      { ar: "قَارُورَة", translit: "qâroûra", def: "Flacon." },
+      { ar: "مِسْك", translit: "misk", def: "Musc : parfum ; selon al-Dardīr, un sang coagulé transformé en chose bonne, donc pur." },
+      { ar: "فَأْرَةُ المِسْكِ", translit: "fa'ratou l-misk", def: "Poche du musc : la petite peau qui le contient ; appelée aussi nâfiha." }
+    ],
+    quiz: [
+      { q: "À quelle condition le flacon ne coûte-t-il rien ?", choix: ["Qu'il soit petit", "Qu'il soit neuf", "Qu'il soit cher", "Qu'il soit bien bouché, sans odeur"], bonne: 3, explication: "« إلَّا قَارُورَةً سُدَّتْ » (Khalīl)." },
+      { q: "Que pense al-Ḥaṭṭāb de celui qui porte ce flacon ?", choix: ["Il a mal fait, mais ne doit rien", "Il a bien fait", "Il doit une bête", "Il refait son pèlerinage"], bonne: 0, explication: "« فَلَا فِدْيَةَ عَلَيْهِ يُرِيدُ وَقَدْ أَسَاءَ فِي حَمْلِهِ لَهَا » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Nicole trouve dans son sac un échantillon scellé, sans aucune odeur. Que doit-elle ?", choix: ["Une compensation", "Un jour de jeûne", "Rien", "Jeter tout le sac"], bonne: 2, explication: "« بِحَيْثُ لَمْ يَظْهَرْ مِنْهَا رِيحٌ فَلَا فِدْيَةَ » (al-Dardīr)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "160" },
+    alertes: [
+      "Texte d'at-Tawḍīḥ (14442/1167) : « قَارُورَةُ الْمِسْكِ إذَا كَانَتْ غَيْرَ مَشْقُوقَةٍ » (« le flacon non fendu ») ; lire « فَأْرَةُ الْمِسْكِ », « la poche de musc » (al-Ḥaṭṭāb, 569/1269) (n° 2519). Le sens change.",
+      "Texte d'al-Ḥaṭṭāb (569/1269) : « غَيْرَ مَمْشُوقَةٍ » (« non élancée »), deux fois ; lire « مَشْقُوقَةٍ », « fendue » (al-Dasūqī, 21604/611) (n° 2520). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 61–62 (Shamela 21604, pages 611–612) ; témoins : al-Kharashī et al-ʿAdawī (91/706) ; al-Mawwāq (21611/1257–1258) ; ʿUlaysh (21614/840) ; at-Tawḍīḥ (14442/1167)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-21",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 21,
+    titre: "Un parfum cuit dans la nourriture : rien",
+    titre_ar: "وَمَطْبُوخًا",
+    objectif: "Savoir si l'on peut manger un plat cuit au safran.",
+    matn: "وَمَطْبُوخًا",
+    regle_pratique: "Tu peux manger un plat où le safran, ou un autre parfum, a cuit et s'est fondu, même s'il colore ta bouche. Tu ne dois rien.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien, si le parfum s'est fondu dans le plat en cuisant."
+    },
+    explication: "Bonne nouvelle pour la cuisine ! Le safran cru coûtait une compensation, et le voici libre. Qu'est-ce qui a changé ? Le feu. Il l'a pris, il l'a dissous, il en a fait autre chose. Ce n'est plus un parfum posé sur du riz, c'est du riz au safran. Et si tu ressors de table avec la langue jaune comme un tournesol ? Un savant s'en inquiétait. La plupart haussent les épaules. Mange. On peut aller plus loin, je crois, sans forcer le texte : le même safran, cru, attire l'attention sur lui ; cuit, il s'oublie pour que le plat soit bon. Il y a des gens comme cela. On les invite toujours.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "S'il mange un plat au safran ou au wars passé sur le feu, il ne doit rien.", statut: "non_precise" },
+      { auteur: "Ibn Bashīr (par al-Ḥaṭṭāb)", avis: "L'école ne demande pas de compensation, même si la bouche est colorée.", statut: "non_precise" },
+      { auteur: "Ibn Ḥabīb (par al-Dasūqī)", avis: "Il faut que le plat domine, et que rien ne colle à la main ni à la bouche.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : rien pour ce qui est cuit, « إنْ أَمَاتَهُ الطَّبْخُ وَلَوْ صَبَغَ الْفَمَ », si la cuisson l'a fait disparaître, même s'il colore la bouche ; sa couleur peut rester, comme le safran dans le riz (al-Dardīr). Si le parfum reste visible dans le plat : non départagé, une compensation (al-Dardīr), ou rien, « وَالْمَذْهَبُ خِلَافُهُ » (al-Dasūqī).",
+    tarjih_hattab: null,
+    tanbihat: [],
+    divergences: [
+      "Un parfum cuit, mais non fondu : une compensation (al-Bisāṭī, ʿAbd al-Wahhāb, al-Dardīr) ; rien (al-Abharī ; c'est l'école selon Ibn Bashīr)."
+    ],
+    exemple: "Le riz arrive dans un plat grand comme une roue de vélo. Jaune, fumant, avec des raisins. Prosper pose ses mains à plat sur la nappe, il se recule. « Safran », dit-il d'une voix d'enterrement. Tout le monde a déjà une assiette. Louane, sa petite-fille, mâche en le regardant. « Il a cuit, papi. » « Combien de temps ? » « Longtemps ! La dame a dit une heure. » Il se penche, il soulève trois grains avec sa fourchette, il cherche des fils. Rien que du riz. Il goûte. Il ferme les yeux. Puis il tend son assiette, et il la tend encore. À la fin, il a les dents jaunes, et la petite aussi, et ils se sourient de toutes leurs dents.",
+    erreurs_frequentes: [
+      "Refuser un plat cuit au safran.",
+      "Croire qu'ajouter du safran cru à la fin revient au même : voir la fiche 19."
+    ],
+    termes: [
+      { ar: "زَعْفَرَان", translit: "zaʿfarân", def: "Safran : épice jaune, qui sert aussi à teindre et à parfumer les étoffes." }
+    ],
+    quiz: [
+      { q: "Un riz où le safran a cuit et s'est fondu :", choix: ["Coûte une compensation", "Se mange sans rien devoir", "Est déconseillé aux hommes", "Est interdit le premier jour"], bonne: 1, explication: "« وَمَطْبُوخًا » (Khalīl), dans la liste de ce qui ne coûte rien." },
+      { q: "La bouche est devenue jaune. Est-ce grave ?", choix: ["Oui, une compensation", "Oui, il faut jeûner", "Non", "Seulement pour les femmes"], bonne: 2, explication: "« وَلَوْ صَبَغَ الْفَمَ » (al-Dardīr)." },
+      { q: "Mise en situation : Prosper hésite devant le riz jaune, cuit une heure. Que lui dis-tu ?", choix: ["« Mange, le safran s'est fondu en cuisant »", "« Demande un autre plat, c'est obligatoire »", "« Une seule bouchée »", "« Rince-le d'abord »"], bonne: 0, explication: "« إنْ أَكَلَ طَعَامًا مَسَّتْهُ النَّارُ فِيهِ زَعْفَرَانٌ أَوْ وَرْسٌ فَلَا شَيْءَ عَلَيْهِ » (al-Moudawwana, par al-Mawwāq)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "160" },
+    alertes: [
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 61–62 (Shamela 21604, pages 611–612) ; témoins : al-Kharashī et al-ʿAdawī (91/706) ; al-Mawwāq (21611/1257–1258) ; ʿUlaysh (21614/840) ; at-Tawḍīḥ (14442/1166–1167)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-22",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 22,
+    titre: "Ce qui reste du parfum mis avant d'entrer en état de pèlerinage",
+    titre_ar: "وَبَاقِيًا مِمَّا قَبْلَ إحْرَامِهِ",
+    objectif: "Savoir si l'on peut se parfumer juste avant d'entrer en état de pèlerinage.",
+    matn: "وَبَاقِيًا مِمَّا قَبْلَ إحْرَامِهِ",
+    regle_pratique: "Avant d'entrer en état de pèlerinage, ne mets pas un parfum qui sentira encore après : c'est déconseillé. Si une odeur légère te reste, tu ne dois rien. Mais s'il reste du parfum lui-même, de la matière sur ta peau ou ton tissu, tu dois une compensation.",
+    qualification: {
+      hukm: "makruh",
+      nature: "autre",
+      effet_si_omis: "Une odeur seule : rien. Du parfum en quantité, ou sa matière même : une compensation."
+    },
+    explication: "La veille du grand départ, on a envie de sentir bon. C'est humain, et d'autres écoles l'encouragent même, al-Ḥaṭṭāb le dit sans détour. Mālik, lui, n'aime pas cela. Il voit plus loin que la porte : tu te parfumes avant, d'accord, mais l'odeur, elle, entre avec toi. Et si c'est trop tard ? Lave-toi. Avec tes mains, s'il le faut, en frottant, et personne ne te dira que tu as touché du parfum : tu fais justement ce qu'on te demande. Un homme était venu ainsi, couvert de parfum. Le Prophète lui a dit de le laver. Il ne lui a rien réclamé d'autre, et Sanad l'a remarqué.",
+    aqwal: [
+      { auteur: "al-Bājī (par al-Ḥaṭṭāb)", avis: "Il ne doit rien, car il a usé le parfum avant ; sauf s'il en reste assez pour qu'on l'use ou qu'on le touche encore.", statut: "non_precise" },
+      { auteur: "un savant de Kairouan, non nommé (par al-Ḥaṭṭāb)", avis: "S'il met un parfum dont l'odeur dure, c'est comme s'il se parfumait après.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Déconseillé, sans compensation, et on lui demande de le laver.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour un léger reste : « فَلَا فِدْيَةَ عَلَيْهِ وَإِنْ كُرِهَ », rien, mais c'est déconseillé ; en quantité, une compensation même s'il l'enlève aussitôt, « وَإِنْ لَمْ يَتَرَاخَ عَلَى الْمُعْتَمَدِ » (al-Dardīr). Al-Dasūqī regarde plutôt la matière : s'il en reste, même peu, une compensation ; une odeur seule, rien ; pour la couleur seule, les avis diffèrent.",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Un tissu parfumé avant ne se porte pas en état de pèlerinage ; si on l'a retiré, on ne le remet pas (Sanad, par al-Ḥaṭṭāb).",
+      "Se mettre de l'huile sans parfum juste avant est permis (al-Moudawwana, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Se parfumer avant est recommandé pour Aboū Ḥanīfa, al-Chāfiʿī et Ibn Ḥanbal, fondateurs d'autres écoles (par al-Ḥaṭṭāb)."
+    ],
+    exemple: "Mehdi s'est surpassé. Trois pressions dans le cou, deux sur les poignets, une « pour la route ». Quand il entre dans le salon, le chat sort. « Tu pars quand ? » demande son oncle Igor, une main devant le nez. « Dans une heure. Je serai en état de pèlerinage dans l'avion. » « Et eux ? » « Qui, eux ? » « Tes voisins de rangée. » Mehdi renifle son poignet. Effectivement. Il retourne sous la douche, il frotte, il revient. Igor se penche comme un douanier. « Encore. » Troisième douche. Cette fois, l'oncle hoche la tête, et le chat accepte de revenir. « Tu sens le savon triste », dit Igor. « C'est parfait. »",
+    erreurs_frequentes: [
+      "Se parfumer beaucoup juste avant, en se disant que cela ne compte pas.",
+      "Ne pas oser laver le parfum, de peur de le toucher."
+    ],
+    termes: [
+      { ar: "طِيب", translit: "tîb", def: "Parfum." },
+      { ar: "مَكْرُوه", translit: "makroûh", def: "Déconseillé : ce dont l'abandon est récompensé et dont l'accomplissement n'est pas puni." }
+    ],
+    quiz: [
+      { q: "Mettre, juste avant, un parfum qui sentira encore après :", choix: ["Est obligatoire", "Annule le pèlerinage", "Est sans aucune règle", "Est déconseillé, selon cette école"], bonne: 3, explication: "« فَلَا فِدْيَةَ عَلَيْهِ وَإِنْ كُرِهَ » (al-Dardīr)." },
+      { q: "Il reste du parfum sur la peau. Peut-on le laver avec ses mains ?", choix: ["Non, jamais", "Oui, sans rien devoir pour ce geste", "Oui, contre une bête", "Seulement avec des gants"], bonne: 1, explication: "« وَإِنْ لَمْ يَقْدِرْ إلَّا بِمُبَاشَرَتِهِ فَعَلَ وَلَا شَيْءَ عَلَيْهِ لِأَنَّهُ فَعَلَ مَا أُمِرَ بِهِ » (Sanad, par al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : Mehdi s'est parfumé hier, il est en état de pèlerinage, et une légère odeur lui reste. Que doit-il ?", choix: ["Rien", "Une compensation", "Une bête", "Recommencer"], bonne: 0, explication: "« وَأَمَّا الِانْتِفَاعُ بِرِيحِهِ فَلَا تَجِبُ فِيهِ فِدْيَةٌ » (al-Bājī, par ʿUlaysh)." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "160–161" },
+    alertes: [
+      "Texte d'al-Ḥaṭṭāb (569/1270) : « بِمُجَرَّدِ صَبِّ الْمَاءِ فَجَلَسَ » (« il s'est assis ») ; lire « فَحَسَنٌ », « c'est bien » (al-ʿAdawī, 91/707) (n° 2521). Le sens change.",
+      "Texte d'al-Ḥaṭṭāb (569/1270) : « وَمَصْبُوغٌ لِغَيْرِ مُقْتَدًى بِهِ » (« celui que l'on n'imite pas ») ; lire « لِمُقْتَدًى بِهِ », « que l'on imite », le titre qu'il cite (n° 2522). Le sens s'inverse.",
+      "Texte d'al-Dasūqī (21604/612) : « حَرُمَ الطِّيبُ » (« le parfum est interdit ») ; lire « جِرْمَ الطِّيبِ », « la matière du parfum » (ʿUlaysh, 21614/842) (n° 2523). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 62–63 (Shamela 21604, pages 612–613) ; témoins : al-Kharashī et al-ʿAdawī (91/706–707) ; al-Mawwāq (21611/1258) ; ʿUlaysh (21614/840–842) ; at-Tawḍīḥ (14442/1164–1165)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-23",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 23,
+    titre: "Le parfum venu du vent, d'un autre, ou de la Kaʿba",
+    titre_ar: "وَمُصِيبًا مِنْ إلْقَاءِ رِيحٍ أَوْ غَيْرِهِ أَوْ خَلُوقِ كَعْبَةٍ",
+    objectif: "Savoir quoi faire d'un parfum reçu sans l'avoir cherché.",
+    matn: "وَمُصِيبًا مِنْ إلْقَاءِ رِيحٍ أَوْ غَيْرِهِ أَوْ خَلُوقِ كَعْبَةٍ",
+    regle_pratique: "Le vent, ou quelqu'un, a jeté du parfum sur toi ? Tu n'y es pour rien : enlève-le tout de suite, et tu ne dois rien. Le parfum qui se dépose sur toi en touchant la Kaʿba ne te coûte rien non plus.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Rien si on l'enlève tout de suite. Une compensation, au choix : un mouton, six pauvres à nourrir, ou trois jours de jeûne, si on tarde à l'enlever une fois qu'on le sait."
+    },
+    explication: "Il y a dans cette école une idée assez dure : en matière de compensation, l'oubli et l'ignorance n'excusent pas. Mais elle s'arrête quelque part, et c'est ici. Contre le vent, que veux-tu faire ? Contre l'enthousiaste qui asperge tout le monde à l'entrée ? On ne te demande pas l'impossible, on te demande la suite : maintenant que tu le sais, que fais-tu ? Le malheur n'est pas ta faute, le garder le devient. Quant à la Kaʿba, c'est autre chose. On la parfume, on se presse contre elle, et l'on repart avec un peu d'elle sur sa manche. On ne va tout de même pas te le reprocher.",
+    aqwal: [
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Si on parfume quelqu'un qui dort, il ne doit rien s'il se lave dès son réveil.", statut: "non_precise" },
+      { auteur: "al-Moudawwana (par al-Mawwāq)", avis: "Si le parfum de la Kaʿba le touche, j'espère que c'est léger.", statut: "non_precise" },
+      { auteur: "Ibn al-Ḥājib (par al-Mawwāq)", avis: "Volontaire, oubli, nécessité, ignorance : la compensation est la même, sauf dans une gêne qui touche tout le monde, comme le vent qui jette du parfum.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé : rien pour ce que le vent ou un autre jette, peu ou beaucoup, « إلَّا أَنْ يَتَرَاخَى », sauf s'il tarde ; rien pour celui de la Kaʿba, « وَلَوْ كَثُرَ لِطَلَبِ الْقُرْبِ مِنْهَا », même beaucoup, car on doit s'en approcher (al-Dardīr).",
+    tarjih_hattab: null,
+    tanbihat: [
+      "Celui qui a jeté du parfum sur un pèlerin endormi doit lui-même quelque chose : partie 17."
+    ],
+    divergences: [],
+    exemple: "Il voulait bien faire, l'homme au grand sourire. Il se tenait près de la porte avec son vaporisateur, et il offrait une bénédiction à chacun : pschitt, pschitt. Zaïna n'a même pas eu le temps de lever la main. Elle a maintenant une fleur géante sur l'épaule. « Il m'a eue », dit-elle, consternée. Kevin réagit comme un pompier : il la prend par le coude, il fend la foule, il ouvre une bouteille d'eau. Il verse, elle frotte. Toute sa manche dégouline. L'homme au vaporisateur arrive, désolé, il s'excuse dans trois langues. « Ce n'est rien, dit Zaïna, vous ne saviez pas. » Il pose la main sur son cœur. Puis il se retourne, et range l'appareil dans sa poche.",
+    erreurs_frequentes: [
+      "Garder le parfum reçu en se disant qu'on n'y est pour rien.",
+      "S'éloigner de la Kaʿba de peur d'être parfumé."
+    ],
+    termes: [
+      { ar: "طِيب", translit: "tîb", def: "Parfum." },
+      { ar: "خَلُوق", translit: "khaloûq", def: "Parfum composé, à base de safran, de couleur rouge et jaune ; on en mettait sur la Kaʿba." }
+    ],
+    quiz: [
+      { q: "Quelqu'un t'asperge de parfum. Que fais-tu ?", choix: ["Rien, ce n'est pas ta faute", "Tu attends le soir", "Tu paies d'abord", "Tu l'enlèves tout de suite"], bonne: 3, explication: "« فَيَجِبُ نَزْعُ يَسِيرِهِ وَكَثِيرِهِ فَوْرًا » (al-Dardīr)." },
+      { q: "Et si tu le gardes, le sachant ?", choix: ["Tu ne dois rien", "Tu dois une prière", "Tu dois une compensation", "Celui qui l'a jeté paie deux fois"], bonne: 2, explication: "« فَإِنْ تَرَاخَى فِيهِمَا افْتَدَى » (al-Dardīr)." },
+      { q: "Mise en situation : en touchant la Kaʿba, Zaïna sent un peu de parfum se poser sur sa main. Que doit-elle ?", choix: ["Une compensation", "Rien", "Une bête", "Quitter les lieux"], bonne: 1, explication: "« أَوْ خَلُوقِ كَعْبَةٍ » (Khalīl), dans la liste de ce qui ne coûte rien." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "161" },
+    alertes: [
+      "Al-Ḥaṭṭāb ne commente pas ces mots : la fiche s'appuie sur al-Dardīr et al-Mawwāq. La page indiquée est celle où ces mots prendraient place.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 62 (Shamela 21604, page 612) ; témoins : al-Kharashī et al-ʿAdawī (91/706–707) ; al-Mawwāq (21611/1259) ; ʿUlaysh (21614/841) ; at-Tawḍīḥ (14442/1166–1168)."
+    ],
+    verification: "verifie"
+  },
+  {
+    id: "haj-01-16-24",
+    kitab: "haj", bab: "01", fasl: "16", ordre: 24,
+    titre: "Faut-il l'enlever, et à quelle vitesse ?",
+    titre_ar: "وَخُيِّرَ فِي نَزْعِ يَسِيرِهِ وَإِلَّا افْتَدَى إنْ تَرَاخَى",
+    objectif: "Savoir quel parfum on doit enlever, et quand.",
+    matn: "وَخُيِّرَ فِي نَزْعِ يَسِيرِهِ وَإِلَّا افْتَدَى إنْ تَرَاخَى",
+    regle_pratique: "Un peu du parfum de la Kaʿba est resté sur toi ? Garde-le ou lave-le, comme tu veux. S'il y en a beaucoup, lave-le sans attendre. Et tout autre parfum reçu, même une goutte, s'enlève tout de suite.",
+    qualification: {
+      hukm: "mubah",
+      nature: "autre",
+      effet_si_omis: "Un peu du parfum de la Kaʿba : rien. Beaucoup, gardé longtemps : une compensation pour Khalīl, rien pour d'autres. Un autre parfum, si l'on tarde : une compensation."
+    },
+    explication: "Une goutte est une goutte, non ? Pas tout à fait. Celle du vaporisateur, tu l'enlèves en courant. Celle de la Kaʿba, tu la gardes si cela te fait plaisir. La même tache, le même safran ! Mais l'une t'est tombée dessus par hasard, et l'autre, tu l'as reçue en t'approchant de l'endroit où l'on t'a demandé d'aller. La Loi a de la tendresse pour ce qui arrive en chemin. Et s'il y en a beaucoup ? Khalīl demande une compensation à celui qui traîne. Un savant a fouillé les vieux livres, il n'y a trouvé que ceci : on te conseille de le laver, c'est tout. Alors lave. Tu seras d'accord avec tout le monde.",
+    aqwal: [
+      { auteur: "al-Mawwāziyya (par al-Ḥaṭṭāb)", avis: "Qu'il lave le parfum de la Kaʿba qui l'a touché ; il ne doit rien s'il le laisse, quand il y en a peu. S'il y en a beaucoup, j'aime mieux qu'il se lave la main.", statut: "non_precise" },
+      { auteur: "Sanad (par al-Ḥaṭṭāb)", avis: "Cela vaut pour ce parfum seul ; si l'on y a mêlé du musc ou du camphre, le pèlerin l'évite, et l'enlève vite s'il en reçoit.", statut: "non_precise" }
+    ],
+    muatamad: "Confirmé pour un peu du parfum de la Kaʿba : au choix, et tout autre parfum reçu, « يَجِبُ نَزْعُ يَسِيرِهِ وَكَثِيرِهِ فَوْرًا », s'enlève aussitôt (al-Dardīr). Non départagé si celui de la Kaʿba est abondant et qu'on tarde : une compensation (Khalīl), ou seulement une recommandation de le laver (al-Dasūqī le rapporte, al-Dardīr le mentionne).",
+    tarjih_hattab: "Al-Ḥaṭṭāb : ces mots de Khalīl ne parlent que du parfum de la Kaʿba ; pour celui que le vent ou un autre a jeté, il faut l'enlever, qu'il y en ait peu ou beaucoup.",
+    tanbihat: [
+      "Pas d'eau pour laver le parfum ? On l'enlève autrement, plutôt que d'attendre (Sanad, par al-Ḥaṭṭāb)."
+    ],
+    divergences: [
+      "Pour al-Kharashī, le choix vaut aussi pour les autres petits restes de parfum ; al-Ḥaṭṭāb et al-Dasūqī le limitent à celui de la Kaʿba."
+    ],
+    exemple: "Jacinthe est revenue de la Kaʿba avec une petite marque orangée, là, dans le creux de la paume. Elle tient sa main ouverte devant elle, comme si elle portait un œuf. Sa sœur Rosa fronce les sourcils. « Il faut l'enlever, non ? » « Celle-là, je peux la garder. » « Tu es sûre ? » « Il y en a si peu. » Elles marchent jusqu'à l'hôtel. Jacinthe ouvre les portes du coude, elle boit son thé de la main gauche. Au moment de dormir, elle hésite, elle regarde encore. La marque a presque disparu toute seule. « Tu vas la laver ? » demande Rosa dans le noir. « Demain », dit Jacinthe. Elle referme doucement les doigts.",
+    erreurs_frequentes: [
+      "Appliquer à un parfum ordinaire la facilité qui vaut pour celui de la Kaʿba.",
+      "Attendre d'être rentré pour laver un parfum reçu."
+    ],
+    termes: [
+      { ar: "خَلُوق", translit: "khaloûq", def: "Parfum composé, à base de safran, de couleur rouge et jaune ; on en mettait sur la Kaʿba." },
+      { ar: "طِيب", translit: "tîb", def: "Parfum." }
+    ],
+    quiz: [
+      { q: "Un petit peu du parfum de la Kaʿba est sur ta main :", choix: ["Tu dois une compensation", "Tu dois l'enlever en courant", "Tu refais tes tours", "Tu le laves ou tu le gardes, au choix"], bonne: 3, explication: "« وَخُيِّرَ فِي نَزْعِ يَسِيرِهِ » (Khalīl)." },
+      { q: "Et une goutte de parfum lancée par un passant ?", choix: ["On l'enlève tout de suite", "On la garde si l'on veut", "On attend qu'elle sèche", "On paie, même si on l'enlève"], bonne: 0, explication: "« وَأَنَّهُ إنْ لَمْ يَنْزِعْ مَا أَصَابَهُ مِنْ ذَلِكَ وَتَرَاخَى أَنَّ عَلَيْهِ الْفِدْيَةَ » (al-Ḥaṭṭāb)." },
+      { q: "Mise en situation : toute la manche de Rosa est couverte du parfum de la Kaʿba. Que lui conseilles-tu ?", choix: ["De ne rien faire", "D'offrir une bête", "De la laver sans attendre", "De la montrer à tous"], bonne: 2, explication: "« وَإِلَّا افْتَدَى إنْ تَرَاخَى » (Khalīl) : laver vite met d'accord tous les avis." }
+    ],
+    ref: { ouvrage: "Mawāhib al-Jalīl", tome: 3, pages: "161–162" },
+    alertes: [
+      "Texte d'al-Ḥaṭṭāb (569/1271) : « إلْقَاءِ الرِّيحِ أَوْ الْقِيرِ » (« le goudron ») ; lire « الْغَيْرِ », « quelqu'un d'autre » (al-Dardīr, 21604/612) (n° 2524). Le sens change.",
+      "Croisement : al-Sharḥ al-kabīr et Ḥāshiyat al-Dasūqī, t. 2, p. 62–63 (Shamela 21604, pages 612–613) ; témoins : al-Kharashī et al-ʿAdawī (91/707) ; al-Mawwāq (21611/1259–1260) ; ʿUlaysh (21614/841–842) ; at-Tawḍīḥ (14442/1166)."
+    ],
+    verification: "verifie"
   }
-  /* FIN-UNITE-407 */
+  /* FIN-UNITE-408 */
 ]);

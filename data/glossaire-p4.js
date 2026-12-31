@@ -1,4 +1,4 @@
-/* Données — Glossaire global, partie 4 — v1.38 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
+/* Données — Glossaire global, partie 4 — v1.39 — appelée par data/manifeste.js juste après data/glossaire-p3.js.
    data/glossaire-p3.js (v2.124, ≈ 196 Ko) est figé. Même format, même règle : un terme n'est défini qu'une fois dans tout le glossaire.
    v1.0 : unité 350 — quatre termes du pèlerinage (haj-01-01) ; les termes déjà définis restent dans les fiches seulement.
    v1.1 : 4 termes de l'unité 351 (haj-01-01-10 à -13b) ; les termes déjà définis restent dans les fiches seulement.
@@ -38,7 +38,8 @@
    v1.35 : 2 termes de l'unité 403 (haj-01-15-09, -12).
    v1.36 : 2 termes de l'unité 405 (haj-01-15-25, -30).
    v1.37 : 4 termes de l'unité 406 (haj-01-16-03, -04, -08).
-   v1.38 : 3 termes de l'unité 407 (haj-01-16-11, -15, -16). */
+   v1.38 : 3 termes de l'unité 407 (haj-01-16-11, -15, -16).
+   v1.39 : 2 termes de l'unité 408 (haj-01-16-20, -23). */
 App.data.ajouterTermes([
   /* Unité 350 */
   { ar: "حَجّ", translit: "hajj", def: "Pèlerinage : se tenir à ʿArafa la nuit de la fête, faire les sept tours de la Kaʿba et les sept trajets entre Ṣafā et Marwa, en état de pèlerinage." },
@@ -170,6 +171,9 @@ App.data.ajouterTermes([
   /* Unité 407 */
   { ar: "وَسَخ", translit: "wasakh", def: "Crasse, saleté." },
   { ar: "شُقُوق", translit: "chouqoûq", def: "Crevasses de la peau." },
-  { ar: "عُود", translit: "ʿoûd", def: "Bois parfumé que l'on brûle pour sa fumée." }
+  { ar: "عُود", translit: "ʿoûd", def: "Bois parfumé que l'on brûle pour sa fumée." },
+  /* Unité 408 */
+  { ar: "قَارُورَة", translit: "qâroûra", def: "Flacon." },
+  { ar: "خَلُوق", translit: "khaloûq", def: "Parfum composé, à base de safran, de couleur rouge et jaune ; on en mettait sur la Kaʿba." }
 /* FIN-GLOSSAIRE */
 ]);
